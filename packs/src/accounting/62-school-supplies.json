@@ -1,0 +1,539 @@
+{
+ "id": "accounting-school-supplies",
+ "text": "Name something you would find in a school bag or pencil case.",
+ "category": "misc",
+ "flavor": "A pencil case full of chewed pens and one sharpener that never works. The deep went to school once.",
+ "rules": "Anything a student might pack for school, in a pencil case or bag, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Pencil",
+   "aliases": [
+    "Pencils",
+    "Lead pencil",
+    "Grey lead",
+    "Pensil",
+    "HB pencil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Pens",
+    "Biro",
+    "Ballpoint",
+    "Ball point pen",
+    "Gel pen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rubber",
+   "aliases": [
+    "Eraser",
+    "Rubbers",
+    "Erasers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ruler",
+   "aliases": [
+    "Rulers",
+    "Rular"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sharpener",
+   "aliases": [
+    "Pencil sharpener",
+    "Sharpner",
+    "Sharpeners"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Book",
+   "aliases": [
+    "Books",
+    "Exercise book",
+    "Notebook",
+    "Workbook",
+    "Textbook",
+    "Excersize book"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lunchbox",
+   "aliases": [
+    "Lunch",
+    "Sandwiches",
+    "Lunch bag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Drink bottle",
+    "Bottle",
+    "Water"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glue stick",
+   "aliases": [
+    "Glue",
+    "Clag",
+    "PVA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scissors",
+   "aliases": [
+    "Sissors",
+    "Pair of scissors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coloured pencils",
+   "aliases": [
+    "Colour pencils",
+    "Colored pencils",
+    "Pencils colours",
+    "Crayons",
+    "Crayon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Textas",
+   "aliases": [
+    "Texta",
+    "Felt tips",
+    "Felt tip pens",
+    "Markers",
+    "Marker",
+    "Felt pens",
+    "Highlighter",
+    "Highlighters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calculator",
+   "aliases": [
+    "Scientific calculator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Protractor",
+   "aliases": [
+    "Compass",
+    "Set square",
+    "Maths set",
+    "Geometry set"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pencil case",
+   "aliases": [
+    "Pencil tin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diary",
+   "aliases": [
+    "School diary",
+    "Planner",
+    "Homework diary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "School hat",
+    "Bucket hat",
+    "Cap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jumper",
+   "aliases": [
+    "School jumper",
+    "Jacket",
+    "Raincoat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laptop",
+   "aliases": [
+    "Tablet",
+    "iPad",
+    "Chromebook",
+    "Computer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headphones",
+   "aliases": [
+    "Earphones",
+    "Earbuds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky tape",
+   "aliases": [
+    "Tape",
+    "Sellotape",
+    "Scotch tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whiteout",
+   "aliases": [
+    "Correction tape",
+    "Liquid paper",
+    "Tipp-Ex",
+    "Twink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Folder",
+   "aliases": [
+    "Folders",
+    "Plastic sleeve",
+    "Binder",
+    "Ring binder",
+    "Display folder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper",
+   "aliases": [
+    "Loose paper",
+    "Lined paper",
+    "Graph paper",
+    "Grid paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recess snack",
+   "aliases": [
+    "Snack",
+    "Snacks",
+    "Fruit",
+    "Apple",
+    "Muesli bar",
+    "Chips",
+    "Biscuits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Library book",
+   "aliases": [
+    "Library bag",
+    "Reader",
+    "Readers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand sanitiser",
+   "aliases": [
+    "Hand sanitizer",
+    "Tissues",
+    "Tissue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports uniform",
+   "aliases": [
+    "PE kit",
+    "Sports shoes",
+    "Runners",
+    "Sneakers",
+    "Gym clothes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming bag",
+   "aliases": [
+    "Swimmers",
+    "Towel",
+    "Goggles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mobile phone",
+   "aliases": [
+    "Phone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keys",
+   "aliases": [
+    "House key"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus pass",
+   "aliases": [
+    "Opal card",
+    "Myki",
+    "Go card",
+    "Travel pass",
+    "Bus ticket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Canteen money",
+    "Lunch order",
+    "Coins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Note",
+   "aliases": [
+    "Permission slip",
+    "Excursion note",
+    "Newsletter",
+    "Note from the teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mechanical pencil",
+   "aliases": [
+    "Clutch pencil",
+    "Propelling pencil",
+    "Leads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fountain pen",
+   "aliases": [
+    "Ink",
+    "Ink cartridges",
+    "Pen licence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "USB",
+   "aliases": [
+    "USB stick",
+    "Thumb drive",
+    "Flash drive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hole punch",
+   "aliases": [
+    "Stapler",
+    "Staples",
+    "Paperclips",
+    "Bulldog clip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky notes",
+   "aliases": [
+    "Post-it notes",
+    "Post-its"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pencil grip",
+   "aliases": [
+    "Stickers",
+    "Sticker",
+    "Stamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dictionary",
+   "aliases": [
+    "Thesaurus",
+    "Atlas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recorder",
+   "aliases": [
+    "Musical instrument",
+    "Violin",
+    "Instrument"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Art smock",
+   "aliases": [
+    "Smock",
+    "Paintbrush",
+    "Paints",
+    "Watercolours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mask",
+   "aliases": [
+    "Face mask"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Glasses case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toy",
+   "aliases": [
+    "Fidget spinner",
+    "Fidget toy",
+    "Pokemon cards",
+    "Footy cards",
+    "Marbles",
+    "Yo-yo",
+    "Hacky sack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chewing gum",
+   "aliases": [
+    "Lollies",
+    "Gum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella",
+   "tier": 2
+  },
+  {
+   "answer": "Slate",
+   "aliases": [
+    "Chalk",
+    "Slate pencil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blotting paper",
+   "aliases": [
+    "Blotter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ink well",
+   "aliases": [
+    "Quill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Times tables",
+   "aliases": [
+    "Times table chart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mini whiteboard",
+   "aliases": [
+    "Whiteboard marker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lunch wrap",
+   "aliases": [
+    "Cling wrap",
+    "Beeswax wrap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice brick",
+   "aliases": [
+    "Ice pack",
+    "Freezer block"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Name label",
+   "aliases": [
+    "Name tag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Satchel",
+   "tier": 6,
+   "lore": "The old leather school bag with a flap and buckles, worn over one shoulder long before backpacks."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "School",
+   "aliases": [
+    "Bag",
+    "School bag",
+    "Backpack",
+    "Teacher",
+    "Homework",
+    "Classroom"
+   ],
+   "reason": "The bag or the school. What is inside?"
+  }
+ ],
+ "section": "Starters"
+}

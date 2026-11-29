@@ -1,0 +1,49 @@
+id: accounting-units-of-measure
+text: Name a unit of measurement.
+flavor: The deep measures you in fathoms. How far you fell. How far you have left. How far you will never climb.
+rules: Any unit for measuring length, mass, volume, area, temperature, energy or anything else, metric or old.
+section: Starters
+---
+1 Metre | Metres | Meter | Meters | M
+1 Centimetre | Centimetres | Centimeter | Cm
+1 Kilometre | Kilometres | Kilometer | Km | Kms
+1 Kilogram | Kilograms | Kilo | Kilos | Kg
+1 Gram | Grams | G
+1 Litre | Litres | Liter | L
+1 Millimetre | Millimetres | Millimeter | Mm
+2 Millilitre | Millilitres | Milliliter | Ml
+2 Tonne | Tonnes | Ton | Tons
+2 Inch | Inches | Foot | Feet | Yard | Yards | Mile | Miles
+2 Pound | Pounds | Lb | Lbs | Ounce | Ounces | Oz | Stone | Stones
+2 Pint | Pints | Gallon | Gallons | Quart | Quarts
+2 Degrees | Degrees Celsius | Celsius | Fahrenheit | Kelvin
+2 Second | Seconds | Minute | Hour
+2 Cup | Cups | Teaspoon | Tablespoon | Tsp | Tbsp
+2 Hectare | Hectares | Acre | Acres | Square metre | Square metres
+2 Kilometres per hour | Km/h | Kph | Miles per hour | Mph
+2 Volt | Volts | Amp | Amps | Ampere | Watt | Watts | Ohm | Ohms
+2 Calorie | Calories | Kilojoule | Kilojoules | Kj | Joule | Joules
+2 Kilowatt-hour | Kilowatt hours | Kwh
+2 Decibel | Decibels | Db
+2 Byte | Bytes | Megabyte | Gigabyte | Terabyte | Kilobyte | Bit | Bits | Gb | Mb
+2 Newton | Newtons | Pascal | Pascals | Kilopascal | Kpa | Psi | Bar
+2 Light year | Light years | Parsec | Astronomical unit | AU
+2 Knot | Knots | Nautical mile | Nautical miles
+2 Fathom | Fathoms :: A fathom is six feet, about 1.8 metres, once the span of a sailor's outstretched arms; it is still used for sea depth.
+2 Carat | Carats | Karat
+2 Hertz | Hz | Megahertz | Gigahertz
+2 Mole | Moles | Candela | Lumen | Lux
+2 Pinch | Dash | Handful
+2 Hand | Hands :: Horses are measured in hands; one hand is four inches, about 10 centimetres.
+2 Furlong | Furlongs :: A furlong is an eighth of a mile, about 201 metres, once the length of a furrow in a ploughed field. Horse races still use it.
+2 Cubit | Cubits | Span
+2 Chain | Chains | Link | Rod | Perch | Pole :: A chain is 22 yards, about 20 metres: the length of a cricket pitch.
+2 Horsepower | Hp
+2 Richter scale | Magnitude
+2 BMI | Body mass index
+3 League | Leagues :: A league was roughly the distance a person could walk in an hour, about three miles; think of 20,000 Leagues Under the Sea.
+3 Angstrom | Ångström | Micron | Micrometre | Nanometre | Nanometer | Nm
+3 Bushel | Bushels | Peck | Hogshead | Barrel | Barrels
+3 Scoville | Scoville units | Scoville heat units :: Chilli heat is measured in Scoville units, named after the American chemist Wilbur Scoville, who devised the test in 1912.
+6 Smoot | Smoots :: In 1958, MIT students measured Boston's Harvard Bridge using their classmate Oliver Smoot. It is 364.4 smoots long.
+x Ruler | Tape measure | Scale | Scales | Thermometer :: That measures things. Name the unit it uses.

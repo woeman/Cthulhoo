@@ -1,0 +1,696 @@
+{
+ "id": "languages-shakespeare-plays",
+ "text": "Name a play by William Shakespeare.",
+ "category": "culture",
+ "flavor": "All the world's a stage. Down here the audience is very quiet, and very patient.",
+ "rules": "Any play Shakespeare wrote or co-wrote, including lost ones. A history in several parts counts once. His poems don't count.",
+ "answers": [
+  {
+   "answer": "Romeo and Juliet",
+   "aliases": [
+    "Romeo + Juliet",
+    "Romeo",
+    "The Tragedy of Romeo and Juliet",
+    "Juliet",
+    "Romeo and Juliette",
+    "R and J",
+    "Romeo y Julieta",
+    "The Most Excellent and Lamentable Tragedy of Romeo and Juliet"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Romeo",
+      "Juliet"
+     ],
+     "line": "Half a title. The other lover is left standing on the balcony. The deep counts it anyway, being a romantic."
+    }
+   ]
+  },
+  {
+   "answer": "Hamlet",
+   "aliases": [
+    "Hamlet, Prince of Denmark",
+    "The Tragedy of Hamlet",
+    "The Tragedy of Hamlet, Prince of Denmark",
+    "Prince Hamlet",
+    "Prince of Denmark",
+    "Hamlette"
+   ],
+   "tier": 1,
+   "lore": "Shakespeare's longest play, at over 4,000 lines.",
+   "lenient": [
+    {
+     "said": [
+      "Prince of Denmark"
+     ],
+     "line": "The subtitle. You knew the play well enough to avoid its name entirely. Impressive, in a way. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Macbeth",
+   "aliases": [
+    "The Scottish Play",
+    "The Tragedy of Macbeth",
+    "The Tragedie of Macbeth",
+    "McBeath",
+    "MacBeath"
+   ],
+   "tier": 1,
+   "lore": "Actors call it 'the Scottish Play', to dodge a curse said to follow its name.",
+   "lenient": [
+    {
+     "said": [
+      "The Scottish Play"
+     ],
+     "line": "Too superstitious to say it. The deep is a cosmic horror and even it thinks that is a bit much. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "A Midsummer Night's Dream",
+   "aliases": [
+    "Midsummer",
+    "A Midsummer's Night Dream",
+    "MND",
+    "Dream",
+    "A Midnight Summer's Dream",
+    "Midsummer Dream",
+    "Midsummer's Dream"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Othello",
+   "aliases": [
+    "Othello, the Moor of Venice",
+    "The Tragedy of Othello",
+    "The Moor of Venice",
+    "Otelo",
+    "Othello the Moor"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "The Moor of Venice"
+     ],
+     "line": "The subtitle. You knew the play well enough to avoid its name entirely. Impressive, in a way. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "King Lear",
+   "aliases": [
+    "Lear",
+    "The Tragedy of King Lear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Julius Caesar",
+   "aliases": [
+    "The Tragedy of Julius Caesar",
+    "Caesar",
+    "Julius",
+    "Ceaser",
+    "Julius Seizer",
+    "Julius Seazer",
+    "Julius Seezer"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Julius"
+     ],
+     "line": "First-name terms with Caesar. The last people that friendly brought knives. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Tempest",
+   "tier": 2,
+   "lore": "Storms, spirits and a sorcerer who promises to drown his book 'deeper than did ever plummet sound'."
+  },
+  {
+   "answer": "Twelfth Night",
+   "aliases": [
+    "Twelfth Night, or What You Will",
+    "What You Will",
+    "12th Night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Merchant of Venice",
+   "aliases": [
+    "The Jew of Venice",
+    "Merchant",
+    "The Comical History of the Merchant of Venice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Much Ado About Nothing",
+   "aliases": [
+    "Much Ado"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Taming of the Shrew",
+   "aliases": [
+    "Shrew",
+    "Taming of a Shrew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard III",
+   "aliases": [
+    "Richard 3",
+    "Richard the Third",
+    "King Richard III",
+    "Richard",
+    "The Tragedy of King Richard the Third",
+    "Richard Three",
+    "Richard Crookback"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Richard"
+     ],
+     "line": "There are two Richards. The deep is handing you the one who offered a kingdom for a horse. You may thank it later."
+    }
+   ]
+  },
+  {
+   "answer": "Henry V",
+   "aliases": [
+    "Henry 5",
+    "Henry the Fifth",
+    "King Henry V",
+    "The Life of Henry the Fifth",
+    "The Life of King Henry the Fifth",
+    "Henry"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Henry"
+     ],
+     "line": "Seven plays answer to Henry. You picked none of them, so the deep picked the Fifth. Counted, barely."
+    }
+   ]
+  },
+  {
+   "answer": "As You Like It",
+   "tier": 2
+  },
+  {
+   "answer": "Antony and Cleopatra",
+   "aliases": [
+    "Anthony and Cleopatra",
+    "The Tragedy of Antony and Cleopatra",
+    "Cleopatra",
+    "Mark Antony and Cleopatra",
+    "Marc Antony and Cleopatra",
+    "Mark Anthony and Cleopatra",
+    "Marc Anthony and Cleopatra"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cleopatra"
+     ],
+     "line": "Antony gets top billing and you left him out. He has sulked for four hundred years. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Winter's Tale",
+   "tier": 3
+  },
+  {
+   "answer": "The Comedy of Errors",
+   "aliases": [
+    "Errors"
+   ],
+   "tier": 3,
+   "lore": "Shakespeare's shortest play."
+  },
+  {
+   "answer": "Richard II",
+   "aliases": [
+    "Richard 2",
+    "Richard the Second",
+    "King Richard II",
+    "The Tragedy of King Richard the Second",
+    "Richard Two"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry IV",
+   "aliases": [
+    "Henry IV, Part 1",
+    "Henry IV, Part 2",
+    "Henry IV Part One",
+    "Henry IV Part Two",
+    "1 Henry IV",
+    "2 Henry IV",
+    "Henry 4",
+    "Henry the Fourth",
+    "King Henry IV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry VIII",
+   "aliases": [
+    "Henry 8",
+    "Henry the Eighth",
+    "All Is True",
+    "King Henry VIII",
+    "The Famous History of the Life of King Henry the Eighth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titus Andronicus",
+   "aliases": [
+    "Titus",
+    "The Tragedy of Titus Andronicus"
+   ],
+   "tier": 3,
+   "lore": "His bloodiest play: over a dozen deaths, and a pie with a dreadful filling."
+  },
+  {
+   "answer": "Coriolanus",
+   "aliases": [
+    "The Tragedy of Coriolanus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Measure for Measure",
+   "aliases": [
+    "Measure",
+    "Measure 4 Measure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Merry Wives of Windsor",
+   "aliases": [
+    "Merry Wives"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Love's Labour's Lost",
+   "aliases": [
+    "Love's Labor's Lost"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Two Gentlemen of Verona",
+   "aliases": [
+    "Two Gents"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "All's Well That Ends Well",
+   "aliases": [
+    "All's Well"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Troilus and Cressida",
+   "aliases": [
+    "Troilus",
+    "Troylus and Cressida"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry VI",
+   "aliases": [
+    "Henry VI, Part 1",
+    "Henry VI, Part 2",
+    "Henry VI, Part 3",
+    "1 Henry VI",
+    "2 Henry VI",
+    "3 Henry VI",
+    "Henry 6",
+    "Henry the Sixth",
+    "King Henry VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cymbeline",
+   "aliases": [
+    "Cymbeline, King of Britain"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pericles",
+   "aliases": [
+    "Pericles, Prince of Tyre"
+   ],
+   "tier": 4,
+   "lore": "Left out of the First Folio. Its first two acts are thought to be by George Wilkins."
+  },
+  {
+   "answer": "Timon of Athens",
+   "aliases": [
+    "Timon",
+    "The Tragedy of Timon of Athens"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "King John",
+   "aliases": [
+    "The Life and Death of King John"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Two Noble Kinsmen",
+   "aliases": [
+    "Noble Kinsmen",
+    "Kinsmen"
+   ],
+   "tier": 5,
+   "lore": "Written with John Fletcher, and left out of the First Folio."
+  },
+  {
+   "answer": "Edward III",
+   "aliases": [
+    "Edward 3",
+    "Edward the Third",
+    "King Edward III"
+   ],
+   "tier": 5,
+   "lore": "Published anonymously in 1596. Only in recent decades has Shakespeare been widely accepted as a co-author."
+  },
+  {
+   "answer": "Sir Thomas More",
+   "aliases": [
+    "Thomas More"
+   ],
+   "tier": 5,
+   "lore": "Survives in a manuscript by several writers. One passage, in 'Hand D', may be Shakespeare's own handwriting."
+  },
+  {
+   "answer": "Arden of Faversham",
+   "aliases": [
+    "The Tragedy of Master Arden of Faversham",
+    "Arden of Feversham"
+   ],
+   "tier": 5,
+   "lore": "A true-crime thriller from 1592. Some modern scholars credit Shakespeare with part of it."
+  },
+  {
+   "answer": "Cardenio",
+   "aliases": [
+    "The History of Cardenio"
+   ],
+   "tier": 6,
+   "lore": "A lost play by Shakespeare and John Fletcher, drawn from Don Quixote. No copy survives."
+  },
+  {
+   "answer": "Love's Labour's Won",
+   "aliases": [
+    "Love's Labor's Won"
+   ],
+   "tier": 6,
+   "lore": "Listed among his comedies in 1598, then lost. A lost sequel, or a known play under another name?"
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hamnet",
+   "reason": "Shakespeare's son, and the novel and film about him. Not one of his plays."
+  },
+  {
+   "answer": "Doctor Faustus",
+   "aliases": [
+    "Dr Faustus",
+    "Faustus",
+    "The Jew of Malta",
+    "Tamburlaine",
+    "Dido, Queen of Carthage",
+    "The Massacre at Paris",
+    "Hero and Leander",
+    "Tamburlaine the Great",
+    "The Tragical History of Doctor Faustus"
+   ],
+   "reason": "Christopher Marlowe's."
+  },
+  {
+   "answer": "Edward II",
+   "aliases": [
+    "Edward 2",
+    "Edward the Second"
+   ],
+   "reason": "Christopher Marlowe's, not Shakespeare's."
+  },
+  {
+   "answer": "Edward I",
+   "aliases": [
+    "Edward the First"
+   ],
+   "reason": "George Peele's play, not Shakespeare's."
+  },
+  {
+   "answer": "Edward IV",
+   "aliases": [
+    "Edward 4",
+    "Edward the Fourth"
+   ],
+   "reason": "Thomas Heywood wrote a two-part Edward IV. In Shakespeare he appears only in other kings' plays."
+  },
+  {
+   "answer": "Henry VII",
+   "aliases": [
+    "Henry 7",
+    "Henry the Seventh"
+   ],
+   "reason": "No play of his own, though he wins the crown at the end of Richard III."
+  },
+  {
+   "answer": "Henry III",
+   "aliases": [
+    "Henry 3",
+    "Henry the Third"
+   ],
+   "reason": "Shakespeare skipped him, though not every Henry."
+  },
+  {
+   "answer": "Richard I",
+   "aliases": [
+    "Richard 1",
+    "Richard the First",
+    "Richard the Lionheart"
+   ],
+   "reason": "No play of his own. The Lionheart is only a memory in his brother's play."
+  },
+  {
+   "answer": "Richard IV",
+   "aliases": [
+    "Richard 4",
+    "Richard the Fourth"
+   ],
+   "reason": "England never had a Richard IV, so neither did Shakespeare."
+  },
+  {
+   "answer": "The Duchess of Malfi",
+   "aliases": [
+    "The White Devil"
+   ],
+   "reason": "John Webster's."
+  },
+  {
+   "answer": "Volpone",
+   "aliases": [
+    "The Alchemist",
+    "Bartholomew Fair",
+    "Every Man in His Humour",
+    "Every Man Out of His Humour",
+    "Epicoene",
+    "Sejanus",
+    "Sejanus His Fall",
+    "Catiline",
+    "The Silent Woman"
+   ],
+   "reason": "Ben Jonson's."
+  },
+  {
+   "answer": "The Spanish Tragedy",
+   "reason": "Thomas Kyd's. Shakespeare may have added a scene or two years later, but it is Kyd's play."
+  },
+  {
+   "answer": "Double Falsehood",
+   "reason": "Lewis Theobald's 1727 play, which he claimed was based on a lost Shakespeare manuscript. The deep has its doubts."
+  },
+  {
+   "answer": "Venus and Adonis",
+   "aliases": [
+    "The Rape of Lucrece",
+    "The Sonnets",
+    "A Lover's Complaint",
+    "The Phoenix and the Turtle"
+   ],
+   "reason": "A long poem, not a play."
+  },
+  {
+   "answer": "West Side Story",
+   "reason": "Romeo and Juliet on the Upper West Side, by Bernstein and Sondheim."
+  },
+  {
+   "answer": "The Lion King",
+   "reason": "Hamlet with lions, arguably. Not by Shakespeare."
+  },
+  {
+   "answer": "10 Things I Hate About You",
+   "aliases": [
+    "Ten Things I Hate About You"
+   ],
+   "reason": "The Taming of the Shrew, moved to a 1999 high school."
+  },
+  {
+   "answer": "Rosencrantz and Guildenstern Are Dead",
+   "reason": "Tom Stoppard's play, set in the wings of Hamlet."
+  },
+  {
+   "answer": "Shakespeare in Love",
+   "reason": "A 1998 film about him, not by him."
+  },
+  {
+   "answer": "Edward",
+   "reason": "Which Edward? Give the number."
+  },
+  {
+   "answer": "Kiss Me, Kate",
+   "reason": "Cole Porter's 1948 musical, built around a staging of The Taming of the Shrew."
+  },
+  {
+   "answer": "The Changeling",
+   "aliases": [
+    "Women Beware Women",
+    "The Revenger's Tragedy",
+    "A Chaste Maid in Cheapside",
+    "A Game at Chess"
+   ],
+   "reason": "Thomas Middleton's."
+  },
+  {
+   "answer": "'Tis Pity She's a Whore",
+   "reason": "John Ford's."
+  },
+  {
+   "answer": "The Knight of the Burning Pestle",
+   "aliases": [
+    "Philaster",
+    "The Maid's Tragedy"
+   ],
+   "reason": "By Francis Beaumont, with or without John Fletcher."
+  },
+  {
+   "answer": "The Shoemaker's Holiday",
+   "reason": "Thomas Dekker's."
+  },
+  {
+   "answer": "Friar Bacon and Friar Bungay",
+   "reason": "Robert Greene's. He called Shakespeare an upstart crow."
+  },
+  {
+   "answer": "Locrine",
+   "aliases": [
+    "The London Prodigal",
+    "The Puritan",
+    "A Yorkshire Tragedy",
+    "Thomas Lord Cromwell",
+    "Sir John Oldcastle"
+   ],
+   "reason": "Added to the Third Folio in 1664, but no longer thought to be his."
+  },
+  {
+   "answer": "Mucedorus",
+   "aliases": [
+    "Fair Em",
+    "The Merry Devil of Edmonton",
+    "The Birth of Merlin",
+    "Edmund Ironside",
+    "Thomas of Woodstock",
+    "Woodstock",
+    "The Second Maiden's Tragedy"
+   ],
+   "reason": "Sometimes claimed for him, but most scholars credit it to others."
+  },
+  {
+   "answer": "Caesar and Cleopatra",
+   "reason": "George Bernard Shaw's, written in 1898."
+  },
+  {
+   "answer": "All for Love",
+   "reason": "John Dryden's retelling of Antony and Cleopatra."
+  },
+  {
+   "answer": "Faust",
+   "reason": "Goethe's. Marlowe told the story too, but Shakespeare never did."
+  },
+  {
+   "answer": "Falstaff",
+   "reason": "Verdi's opera about Shakespeare's fat knight, not one of the plays."
+  },
+  {
+   "answer": "Throne of Blood",
+   "reason": "Kurosawa's film of Macbeth, moved to feudal Japan."
+  },
+  {
+   "answer": "Ran",
+   "reason": "Kurosawa's film of King Lear, moved to feudal Japan."
+  },
+  {
+   "answer": "Gnomeo and Juliet",
+   "reason": "Romeo and Juliet with garden gnomes, from 2011."
+  },
+  {
+   "answer": "She's the Man",
+   "reason": "Twelfth Night, moved to a school football team in 2006."
+  },
+  {
+   "answer": "Forbidden Planet",
+   "reason": "The Tempest in outer space, from 1956."
+  },
+  {
+   "answer": "Upstart Crow",
+   "reason": "A sitcom about him, not by him."
+  },
+  {
+   "answer": "Sonnet 18",
+   "aliases": [
+    "Sonnet",
+    "Sonnet 116",
+    "Sonnet 130"
+   ],
+   "reason": "Fourteen lines of verse, not a play."
+  }
+ ],
+ "section": "Word play"
+}

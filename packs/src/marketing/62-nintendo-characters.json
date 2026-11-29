@@ -1,0 +1,1720 @@
+{
+ "id": "marketing-nintendo-characters",
+ "text": "Name a Nintendo character.",
+ "category": "culture",
+ "flavor": "A plumber, a princess and a pipe that leads somewhere deep. Some warp zones only go down.",
+ "rules": "Any character from a game made or published by Nintendo, including Mario, Zelda, Kirby, Pokémon and Smash Bros. guests.",
+ "answers": [
+  {
+   "answer": "Mario",
+   "aliases": [
+    "Super Mario",
+    "Mario Mario"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Luigi",
+   "tier": 1
+  },
+  {
+   "answer": "Princess Peach",
+   "aliases": [
+    "Peach",
+    "Princess Toadstool"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bowser",
+   "aliases": [
+    "King Koopa",
+    "Koopa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yoshi",
+   "tier": 1
+  },
+  {
+   "answer": "Donkey Kong",
+   "aliases": [
+    "DK"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Link",
+   "tier": 1
+  },
+  {
+   "answer": "Princess Zelda",
+   "aliases": [
+    "Zelda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pikachu",
+   "tier": 1
+  },
+  {
+   "answer": "Kirby",
+   "tier": 1
+  },
+  {
+   "answer": "Toad",
+   "tier": 1
+  },
+  {
+   "answer": "Wario",
+   "tier": 2
+  },
+  {
+   "answer": "Waluigi",
+   "tier": 2
+  },
+  {
+   "answer": "Princess Daisy",
+   "aliases": [
+    "Daisy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosalina",
+   "tier": 2
+  },
+  {
+   "answer": "Diddy Kong",
+   "aliases": [
+    "Diddy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowser Jr.",
+   "aliases": [
+    "Bowser Junior"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toadette",
+   "tier": 2
+  },
+  {
+   "answer": "Ganondorf",
+   "aliases": [
+    "Ganon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samus Aran",
+   "aliases": [
+    "Samus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fox McCloud",
+   "aliases": [
+    "Fox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain Falcon",
+   "tier": 2
+  },
+  {
+   "answer": "Ness",
+   "tier": 2
+  },
+  {
+   "answer": "Pit",
+   "tier": 2
+  },
+  {
+   "answer": "Marth",
+   "tier": 2
+  },
+  {
+   "answer": "Ike",
+   "tier": 2
+  },
+  {
+   "answer": "Villager",
+   "tier": 2
+  },
+  {
+   "answer": "Isabelle",
+   "tier": 2
+  },
+  {
+   "answer": "Tom Nook",
+   "aliases": [
+    "Nook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olimar",
+   "aliases": [
+    "Captain Olimar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inkling",
+   "aliases": [
+    "Inklings",
+    "Squid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King Dedede",
+   "aliases": [
+    "Dedede"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meta Knight",
+   "tier": 2
+  },
+  {
+   "answer": "Jigglypuff",
+   "tier": 2
+  },
+  {
+   "answer": "Mewtwo",
+   "tier": 2
+  },
+  {
+   "answer": "Charizard",
+   "tier": 2
+  },
+  {
+   "answer": "Lucario",
+   "tier": 2
+  },
+  {
+   "answer": "Greninja",
+   "tier": 2
+  },
+  {
+   "answer": "Ash Ketchum",
+   "aliases": [
+    "Ash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boo",
+   "aliases": [
+    "Boos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goomba",
+   "aliases": [
+    "Goombas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koopa Troopa",
+   "aliases": [
+    "Koopa Troopas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shy Guy",
+   "aliases": [
+    "Shy Guys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piranha Plant",
+   "aliases": [
+    "Piranha Plants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lakitu",
+   "tier": 2
+  },
+  {
+   "answer": "Kamek",
+   "tier": 2
+  },
+  {
+   "answer": "Birdo",
+   "tier": 2
+  },
+  {
+   "answer": "King Boo",
+   "tier": 2
+  },
+  {
+   "answer": "Dry Bones",
+   "tier": 2
+  },
+  {
+   "answer": "Chain Chomp",
+   "tier": 2
+  },
+  {
+   "answer": "Bullet Bill",
+   "aliases": [
+    "Bullet Bills"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blooper",
+   "aliases": [
+    "Bloopers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheep Cheep",
+   "tier": 2
+  },
+  {
+   "answer": "Thwomp",
+   "tier": 2
+  },
+  {
+   "answer": "Wiggler",
+   "tier": 2
+  },
+  {
+   "answer": "Cappy",
+   "tier": 2
+  },
+  {
+   "answer": "Pauline",
+   "tier": 2
+  },
+  {
+   "answer": "Professor E. Gadd",
+   "aliases": [
+    "E. Gadd",
+    "Professor Elvin Gadd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Navi",
+   "tier": 2
+  },
+  {
+   "answer": "Epona",
+   "tier": 2
+  },
+  {
+   "answer": "Impa",
+   "tier": 2
+  },
+  {
+   "answer": "Tingle",
+   "tier": 2
+  },
+  {
+   "answer": "Midna",
+   "tier": 2
+  },
+  {
+   "answer": "Sheik",
+   "tier": 2
+  },
+  {
+   "answer": "Cranky Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Dixie Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Funky Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Candy Kong",
+   "tier": 2
+  },
+  {
+   "answer": "King K. Rool",
+   "aliases": [
+    "K. Rool",
+    "Kaptain K. Rool",
+    "Baron K. Roolenstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ridley",
+   "tier": 2
+  },
+  {
+   "answer": "Mother Brain",
+   "tier": 2
+  },
+  {
+   "answer": "Falco",
+   "aliases": [
+    "Falco Lombardi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slippy",
+   "aliases": [
+    "Slippy Toad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peppy",
+   "aliases": [
+    "Peppy Hare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star Fox",
+   "tier": 3
+  },
+  {
+   "answer": "Lucas",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Toad",
+   "tier": 3
+  },
+  {
+   "answer": "Nabbit",
+   "tier": 3
+  },
+  {
+   "answer": "Petey Piranha",
+   "tier": 3
+  },
+  {
+   "answer": "Pom Pom",
+   "tier": 3
+  },
+  {
+   "answer": "Boom Boom",
+   "tier": 3
+  },
+  {
+   "answer": "Koopalings",
+   "aliases": [
+    "Larry Koopa",
+    "Morton Koopa",
+    "Wendy O. Koopa",
+    "Iggy Koopa",
+    "Roy Koopa",
+    "Lemmy Koopa",
+    "Ludwig von Koopa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat Mario",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Mario",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Luigi",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Peach",
+   "tier": 3
+  },
+  {
+   "answer": "Dry Bowser",
+   "tier": 3
+  },
+  {
+   "answer": "Metal Mario",
+   "tier": 3
+  },
+  {
+   "answer": "Lumas",
+   "aliases": [
+    "Luma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polterpup",
+   "tier": 3
+  },
+  {
+   "answer": "Toadsworth",
+   "tier": 3
+  },
+  {
+   "answer": "Shadow Mario",
+   "tier": 3
+  },
+  {
+   "answer": "Pianta",
+   "aliases": [
+    "Piantas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noki",
+   "tier": 3
+  },
+  {
+   "answer": "Magikoopa",
+   "aliases": [
+    "Magikoopas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hammer Bro",
+   "aliases": [
+    "Hammer Bros",
+    "Hammer Brother"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny",
+   "aliases": [
+    "Spinies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buzzy Beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Monty Mole",
+   "tier": 3
+  },
+  {
+   "answer": "Pokey",
+   "tier": 3
+  },
+  {
+   "answer": "Fuzzy",
+   "tier": 3
+  },
+  {
+   "answer": "Bob-omb",
+   "aliases": [
+    "Bob-ombs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paratroopa",
+   "tier": 3
+  },
+  {
+   "answer": "Banzai Bill",
+   "tier": 3
+  },
+  {
+   "answer": "Rex",
+   "tier": 3
+  },
+  {
+   "answer": "Whomp",
+   "tier": 3
+  },
+  {
+   "answer": "Sledge Bro",
+   "tier": 3
+  },
+  {
+   "answer": "Waddle Dee",
+   "aliases": [
+    "Bandana Waddle Dee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waddle Doo",
+   "tier": 3
+  },
+  {
+   "answer": "Magolor",
+   "tier": 3
+  },
+  {
+   "answer": "Marx",
+   "tier": 3
+  },
+  {
+   "answer": "Kracko",
+   "tier": 3
+  },
+  {
+   "answer": "Whispy Woods",
+   "tier": 3
+  },
+  {
+   "answer": "Gooey",
+   "tier": 3
+  },
+  {
+   "answer": "Ribbon",
+   "tier": 3
+  },
+  {
+   "answer": "Adeleine",
+   "tier": 3
+  },
+  {
+   "answer": "Daroach",
+   "tier": 3
+  },
+  {
+   "answer": "Elfilin",
+   "tier": 3
+  },
+  {
+   "answer": "Digby",
+   "tier": 3
+  },
+  {
+   "answer": "K.K. Slider",
+   "tier": 3
+  },
+  {
+   "answer": "Blathers",
+   "tier": 3
+  },
+  {
+   "answer": "Celeste",
+   "tier": 3
+  },
+  {
+   "answer": "Mabel",
+   "tier": 3
+  },
+  {
+   "answer": "Sable",
+   "tier": 3
+  },
+  {
+   "answer": "Label",
+   "tier": 3
+  },
+  {
+   "answer": "Reese",
+   "tier": 3
+  },
+  {
+   "answer": "Cyrus",
+   "tier": 3
+  },
+  {
+   "answer": "Timmy and Tommy",
+   "aliases": [
+    "Timmy",
+    "Tommy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kapp'n",
+   "tier": 3
+  },
+  {
+   "answer": "Resetti",
+   "aliases": [
+    "Mr. Resetti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Redd",
+   "aliases": [
+    "Crazy Redd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulliver",
+   "tier": 3
+  },
+  {
+   "answer": "Saharah",
+   "tier": 3
+  },
+  {
+   "answer": "Katrina",
+   "tier": 3
+  },
+  {
+   "answer": "Pascal",
+   "tier": 3
+  },
+  {
+   "answer": "Brewster",
+   "tier": 3
+  },
+  {
+   "answer": "Daisy Mae",
+   "tier": 3
+  },
+  {
+   "answer": "Joan",
+   "tier": 3
+  },
+  {
+   "answer": "Leif",
+   "tier": 3
+  },
+  {
+   "answer": "Raymond",
+   "tier": 3
+  },
+  {
+   "answer": "Marshal",
+   "tier": 3
+  },
+  {
+   "answer": "Ankha",
+   "tier": 3
+  },
+  {
+   "answer": "Bob",
+   "tier": 3
+  },
+  {
+   "answer": "Lolly",
+   "tier": 3
+  },
+  {
+   "answer": "Sherb",
+   "tier": 3
+  },
+  {
+   "answer": "Punchy",
+   "tier": 3
+  },
+  {
+   "answer": "Zucker",
+   "tier": 3
+  },
+  {
+   "answer": "Judy",
+   "tier": 3
+  },
+  {
+   "answer": "Audie",
+   "tier": 3
+  },
+  {
+   "answer": "Fauna",
+   "tier": 3
+  },
+  {
+   "answer": "Molly",
+   "tier": 3
+  },
+  {
+   "answer": "Marina",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl",
+   "tier": 3
+  },
+  {
+   "answer": "Callie",
+   "tier": 3
+  },
+  {
+   "answer": "Marie",
+   "tier": 3
+  },
+  {
+   "answer": "Frye",
+   "tier": 3
+  },
+  {
+   "answer": "Shiver",
+   "tier": 3
+  },
+  {
+   "answer": "Big Man",
+   "tier": 3
+  },
+  {
+   "answer": "Agent 3",
+   "tier": 3
+  },
+  {
+   "answer": "Agent 8",
+   "tier": 3
+  },
+  {
+   "answer": "DJ Octavio",
+   "tier": 3
+  },
+  {
+   "answer": "Little Mac",
+   "tier": 3
+  },
+  {
+   "answer": "Doc Louis",
+   "tier": 3
+  },
+  {
+   "answer": "Glass Joe",
+   "tier": 3
+  },
+  {
+   "answer": "King Hippo",
+   "tier": 3
+  },
+  {
+   "answer": "Ice Climbers",
+   "aliases": [
+    "Popo",
+    "Nana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Game & Watch",
+   "aliases": [
+    "Game & Watch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "R.O.B.",
+   "aliases": [
+    "Robotic Operating Buddy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duck Hunt Dog",
+   "aliases": [
+    "Duck Hunt Duo",
+    "The Dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wii Fit Trainer",
+   "tier": 3
+  },
+  {
+   "answer": "Mii",
+   "aliases": [
+    "Miis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shulk",
+   "tier": 3
+  },
+  {
+   "answer": "Pyra",
+   "tier": 3
+  },
+  {
+   "answer": "Mythra",
+   "tier": 3
+  },
+  {
+   "answer": "Noah",
+   "tier": 3
+  },
+  {
+   "answer": "Mio",
+   "tier": 3
+  },
+  {
+   "answer": "Robin",
+   "tier": 3
+  },
+  {
+   "answer": "Lucina",
+   "tier": 3
+  },
+  {
+   "answer": "Roy",
+   "tier": 3
+  },
+  {
+   "answer": "Chrom",
+   "tier": 3
+  },
+  {
+   "answer": "Corrin",
+   "tier": 3
+  },
+  {
+   "answer": "Byleth",
+   "tier": 3
+  },
+  {
+   "answer": "Edelgard",
+   "tier": 3
+  },
+  {
+   "answer": "Dimitri",
+   "tier": 3
+  },
+  {
+   "answer": "Claude",
+   "tier": 3
+  },
+  {
+   "answer": "Alear",
+   "tier": 3
+  },
+  {
+   "answer": "Eirika",
+   "tier": 3
+  },
+  {
+   "answer": "Lyn",
+   "tier": 3
+  },
+  {
+   "answer": "Hector",
+   "tier": 3
+  },
+  {
+   "answer": "Sigurd",
+   "tier": 3
+  },
+  {
+   "answer": "Palutena",
+   "tier": 3
+  },
+  {
+   "answer": "Dark Pit",
+   "aliases": [
+    "Pittoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Medusa",
+   "tier": 3
+  },
+  {
+   "answer": "Viridi",
+   "tier": 3
+  },
+  {
+   "answer": "Hades",
+   "tier": 3
+  },
+  {
+   "answer": "Kammy Koopa",
+   "tier": 3
+  },
+  {
+   "answer": "Count Bleck",
+   "tier": 3
+  },
+  {
+   "answer": "Dimentio",
+   "tier": 3
+  },
+  {
+   "answer": "Fawful",
+   "tier": 3
+  },
+  {
+   "answer": "Cackletta",
+   "tier": 3
+  },
+  {
+   "answer": "Prince Peasley",
+   "tier": 3
+  },
+  {
+   "answer": "Starlow",
+   "tier": 3
+  },
+  {
+   "answer": "Geno",
+   "tier": 3
+  },
+  {
+   "answer": "Mallow",
+   "tier": 3
+  },
+  {
+   "answer": "Smithy",
+   "tier": 3
+  },
+  {
+   "answer": "Tatanga",
+   "tier": 3
+  },
+  {
+   "answer": "Princess Shokora",
+   "tier": 3
+  },
+  {
+   "answer": "Fracktail",
+   "tier": 3
+  },
+  {
+   "answer": "Klaptrap",
+   "tier": 3
+  },
+  {
+   "answer": "Kritter",
+   "tier": 3
+  },
+  {
+   "answer": "Rambi",
+   "tier": 3
+  },
+  {
+   "answer": "Squawks",
+   "tier": 3
+  },
+  {
+   "answer": "Expresso",
+   "tier": 3
+  },
+  {
+   "answer": "Enguarde",
+   "tier": 3
+  },
+  {
+   "answer": "Kiddy Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Wrinkly Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Swanky Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Lanky Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Chunky Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Tiny Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Krow",
+   "tier": 3
+  },
+  {
+   "answer": "Tiki Tong",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Fredrik",
+   "tier": 3
+  },
+  {
+   "answer": "Zant",
+   "tier": 3
+  },
+  {
+   "answer": "Ghirahim",
+   "tier": 3
+  },
+  {
+   "answer": "Demise",
+   "tier": 3
+  },
+  {
+   "answer": "Vaati",
+   "tier": 3
+  },
+  {
+   "answer": "Majora",
+   "aliases": [
+    "Majora's Mask"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skull Kid",
+   "tier": 3
+  },
+  {
+   "answer": "Tatl",
+   "tier": 3
+  },
+  {
+   "answer": "Tael",
+   "tier": 3
+  },
+  {
+   "answer": "Fi",
+   "tier": 3
+  },
+  {
+   "answer": "Groose",
+   "tier": 3
+  },
+  {
+   "answer": "Daruk",
+   "tier": 3
+  },
+  {
+   "answer": "Mipha",
+   "tier": 3
+  },
+  {
+   "answer": "Revali",
+   "tier": 3
+  },
+  {
+   "answer": "Urbosa",
+   "tier": 3
+  },
+  {
+   "answer": "King Rhoam",
+   "tier": 3
+  },
+  {
+   "answer": "Sidon",
+   "aliases": [
+    "Prince Sidon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riju",
+   "tier": 3
+  },
+  {
+   "answer": "Yunobo",
+   "tier": 3
+  },
+  {
+   "answer": "Teba",
+   "tier": 3
+  },
+  {
+   "answer": "Hestu",
+   "tier": 3
+  },
+  {
+   "answer": "Kass",
+   "tier": 3
+  },
+  {
+   "answer": "Beedle",
+   "tier": 3
+  },
+  {
+   "answer": "Malon",
+   "tier": 3
+  },
+  {
+   "answer": "Talon",
+   "tier": 3
+  },
+  {
+   "answer": "Ingo",
+   "tier": 3
+  },
+  {
+   "answer": "Saria",
+   "tier": 3
+  },
+  {
+   "answer": "Darunia",
+   "tier": 3
+  },
+  {
+   "answer": "Ruto",
+   "aliases": [
+    "Princess Ruto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nabooru",
+   "tier": 3
+  },
+  {
+   "answer": "Rauru",
+   "tier": 3
+  },
+  {
+   "answer": "Sonia",
+   "tier": 3
+  },
+  {
+   "answer": "Mineru",
+   "tier": 3
+  },
+  {
+   "answer": "Purah",
+   "tier": 3
+  },
+  {
+   "answer": "Robbie",
+   "tier": 3
+  },
+  {
+   "answer": "Paya",
+   "tier": 3
+  },
+  {
+   "answer": "Great Deku Tree",
+   "aliases": [
+    "Deku Tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Korok",
+   "aliases": [
+    "Koroks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tetra",
+   "tier": 3
+  },
+  {
+   "answer": "King of Red Lions",
+   "tier": 3
+  },
+  {
+   "answer": "Linebeck",
+   "tier": 3
+  },
+  {
+   "answer": "Ravio",
+   "tier": 3
+  },
+  {
+   "answer": "Hilda",
+   "tier": 3
+  },
+  {
+   "answer": "Agahnim",
+   "tier": 3
+  },
+  {
+   "answer": "Moblin",
+   "aliases": [
+    "Moblins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bokoblin",
+   "aliases": [
+    "Bokoblins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lynel",
+   "tier": 3
+  },
+  {
+   "answer": "Guardian",
+   "tier": 3
+  },
+  {
+   "answer": "Calamity Ganon",
+   "tier": 3
+  },
+  {
+   "answer": "Octorok",
+   "tier": 3
+  },
+  {
+   "answer": "Like Like",
+   "tier": 3
+  },
+  {
+   "answer": "Dark Link",
+   "tier": 3
+  },
+  {
+   "answer": "Young Link",
+   "tier": 3
+  },
+  {
+   "answer": "Toon Link",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf Link",
+   "tier": 3
+  },
+  {
+   "answer": "Adam Malkovich",
+   "aliases": [
+    "Adam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metroid",
+   "tier": 3
+  },
+  {
+   "answer": "Dark Samus",
+   "tier": 3
+  },
+  {
+   "answer": "Kraid",
+   "tier": 3
+  },
+  {
+   "answer": "Sylux",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf O'Donnell",
+   "aliases": [
+    "Wolf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andross",
+   "tier": 3
+  },
+  {
+   "answer": "General Pepper",
+   "tier": 3
+  },
+  {
+   "answer": "ROB 64",
+   "tier": 3
+  },
+  {
+   "answer": "Krystal",
+   "tier": 3
+  },
+  {
+   "answer": "Porky Minch",
+   "aliases": [
+    "Porky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giygas",
+   "tier": 3
+  },
+  {
+   "answer": "Paula",
+   "tier": 3
+  },
+  {
+   "answer": "Jeff",
+   "tier": 3
+  },
+  {
+   "answer": "Poo",
+   "tier": 3
+  },
+  {
+   "answer": "Claus",
+   "tier": 3
+  },
+  {
+   "answer": "Duster",
+   "tier": 3
+  },
+  {
+   "answer": "Kumatora",
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Saturn",
+   "tier": 3
+  },
+  {
+   "answer": "Ninten",
+   "tier": 3
+  },
+  {
+   "answer": "Louie",
+   "tier": 3
+  },
+  {
+   "answer": "Alph",
+   "tier": 3
+  },
+  {
+   "answer": "Brittany",
+   "tier": 3
+  },
+  {
+   "answer": "Charlie",
+   "tier": 3
+  },
+  {
+   "answer": "The President",
+   "tier": 3
+  },
+  {
+   "answer": "Bulborb",
+   "tier": 3
+  },
+  {
+   "answer": "Pikmin",
+   "aliases": [
+    "Red Pikmin",
+    "Blue Pikmin",
+    "Yellow Pikmin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oatchi",
+   "tier": 3
+  },
+  {
+   "answer": "9-Volt",
+   "tier": 3
+  },
+  {
+   "answer": "18-Volt",
+   "tier": 3
+  },
+  {
+   "answer": "Mona",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy T.",
+   "tier": 3
+  },
+  {
+   "answer": "Ashley",
+   "tier": 3
+  },
+  {
+   "answer": "Red",
+   "tier": 3
+  },
+  {
+   "answer": "Kat & Ana",
+   "tier": 3
+  },
+  {
+   "answer": "Dribble and Spitz",
+   "aliases": [
+    "Dribble",
+    "Spitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orbulon",
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Crygor",
+   "tier": 3
+  },
+  {
+   "answer": "Penny Crygor",
+   "tier": 3
+  },
+  {
+   "answer": "Young Cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Master Mantis",
+   "tier": 3
+  },
+  {
+   "answer": "Lip",
+   "tier": 3
+  },
+  {
+   "answer": "Isaac",
+   "tier": 3
+  },
+  {
+   "answer": "Mia",
+   "tier": 3
+  },
+  {
+   "answer": "Felix",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Rainbow",
+   "tier": 3
+  },
+  {
+   "answer": "Chibi-Robo",
+   "tier": 3
+  },
+  {
+   "answer": "Dillon",
+   "tier": 3
+  },
+  {
+   "answer": "Takamaru",
+   "tier": 3
+  },
+  {
+   "answer": "Bayonetta",
+   "tier": 3
+  },
+  {
+   "answer": "Min Min",
+   "tier": 3
+  },
+  {
+   "answer": "Spring Man",
+   "tier": 3
+  },
+  {
+   "answer": "Ribbon Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Twintelle",
+   "tier": 3
+  },
+  {
+   "answer": "Pokemon Trainer",
+   "tier": 3
+  },
+  {
+   "answer": "Professor Oak",
+   "tier": 3
+  },
+  {
+   "answer": "Team Rocket",
+   "aliases": [
+    "Jessie",
+    "James"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meowth",
+   "tier": 3
+  },
+  {
+   "answer": "Eevee",
+   "tier": 3
+  },
+  {
+   "answer": "Bulbasaur",
+   "tier": 3
+  },
+  {
+   "answer": "Squirtle",
+   "tier": 3
+  },
+  {
+   "answer": "Charmander",
+   "tier": 3
+  },
+  {
+   "answer": "Snorlax",
+   "tier": 3
+  },
+  {
+   "answer": "Mew",
+   "tier": 3
+  },
+  {
+   "answer": "Psyduck",
+   "tier": 3
+  },
+  {
+   "answer": "Gengar",
+   "tier": 3
+  },
+  {
+   "answer": "Magikarp",
+   "tier": 3
+  },
+  {
+   "answer": "Gyarados",
+   "tier": 3
+  },
+  {
+   "answer": "Lugia",
+   "tier": 3
+  },
+  {
+   "answer": "Ho-Oh",
+   "tier": 3
+  },
+  {
+   "answer": "Rayquaza",
+   "tier": 3
+  },
+  {
+   "answer": "Arceus",
+   "tier": 3
+  },
+  {
+   "answer": "Ditto",
+   "tier": 3
+  },
+  {
+   "answer": "Togepi",
+   "tier": 3
+  },
+  {
+   "answer": "Pichu",
+   "tier": 3
+  },
+  {
+   "answer": "Raichu",
+   "tier": 3
+  },
+  {
+   "answer": "Machamp",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley the Bugman",
+   "aliases": [
+    "Stanley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mr. Video",
+   "tier": 5
+  },
+  {
+   "answer": "Mr. L",
+   "tier": 4
+  },
+  {
+   "answer": "Sonic",
+   "tier": 3,
+   "aliases": [
+    "Sonic the Hedgehog"
+   ]
+  },
+  {
+   "answer": "Solid Snake",
+   "tier": 3,
+   "aliases": [
+    "Snake"
+   ]
+  },
+  {
+   "answer": "Cloud Strife",
+   "tier": 3,
+   "aliases": [
+    "Cloud"
+   ]
+  },
+  {
+   "answer": "Steve",
+   "tier": 3
+  },
+  {
+   "answer": "Pac-Man",
+   "tier": 3
+  },
+  {
+   "answer": "Mega Man",
+   "tier": 3
+  },
+  {
+   "answer": "Ryu",
+   "tier": 3
+  },
+  {
+   "answer": "Terry Bogard",
+   "tier": 3
+  },
+  {
+   "answer": "Kazuya",
+   "tier": 3
+  },
+  {
+   "answer": "Sora",
+   "tier": 3
+  },
+  {
+   "answer": "Joker",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Belmont",
+   "tier": 3
+  },
+  {
+   "answer": "Jumpman",
+   "tier": 6,
+   "lore": "Mario's name in the 1981 arcade Donkey Kong. He was soon renamed, reportedly after Mario Segale, the landlord of Nintendo's US warehouse."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Nintendo",
+   "aliases": [
+    "Switch",
+    "Game Boy",
+    "Wii",
+    "Character"
+   ],
+   "reason": "Which character? The deep wants a name."
+  },
+  {
+   "answer": "Crash Bandicoot",
+   "aliases": [
+    "Spyro",
+    "Master Chief",
+    "Lara Croft",
+    "Kratos"
+   ],
+   "reason": "From another company's games, not Nintendo's."
+  }
+ ],
+ "section": "Brands"
+}

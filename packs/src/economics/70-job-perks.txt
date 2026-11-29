@@ -1,0 +1,40 @@
+id: economics-job-perks
+text: Name a perk or benefit some jobs come with.
+flavor: The drowned company still offers perks: free parking at the bottom of the sea, and a very long holiday.
+rules: Any benefit, extra or perk an employer gives workers beyond their basic pay.
+section: Business
+---
+1 Free food | Free lunch | Free snacks | Free coffee | Staff meals | Free drinks | Coffee
+1 Company car | Work car | Car | Car allowance | Fuel card
+1 Bonus | Bonuses | Christmas bonus | Performance bonus
+1 Staff discount | Employee discount | Discounts
+1 Work from home | Working from home | Remote work | Flexible hours | Flexible working | Four-day week
+1 Phone | Work phone | Laptop | Work laptop | Company phone
+2 Holidays | Extra leave | Annual leave | Paid holidays | Long service leave | Birthday leave | Paid leave
+2 Health insurance | Private health insurance | Gym membership | Free gym | Wellness programs
+2 Free parking | Parking | Car park
+2 Training | Free courses | Study leave | Paid study | Professional development
+2 Superannuation | Extra super | Super | Employer contributions
+2 Shares | Employee shares | Stock options | Share schemes
+2 Parental leave | Paid parental leave | Maternity leave | Paternity leave
+2 Uniform | Free uniform | Clothing allowance
+2 Travel | Work trips | Business class flights | Free flights :: Airline staff often get cheap or free standby flights, a perk that can extend to their families.
+2 Christmas party | Work parties | Team lunches | Team building
+2 Childcare | On-site childcare
+2 Free tickets | Concert tickets | Sporting tickets | Corporate box
+2 Pay rises | Overtime | Penalty rates | Commission
+2 Housing | Free accommodation | Rent assistance | Relocation
+2 Sick leave | Mental health days | Wellbeing days
+2 Pets at work | Dog-friendly office
+2 Salary sacrifice | Salary packaging
+2 Expense account | Company credit card
+2 Free samples | Free products | Product allowance
+2 Massages at work | Nap pods | Games room | Ping-pong table | Beanbags
+2 Volunteer leave | Paid volunteering
+2 Bike to work | Bike storage | Showers
+2 Life insurance | Income protection
+2 Sabbatical | Career break
+3 Fringe benefits tax | FBT :: Many perks in Australia attract fringe benefits tax, paid by the employer at the top income tax rate.
+3 Remote area allowance | Zone allowance | FIFO flights
+6 Novated lease :: A novated lease lets your employer pay for your car from your pre-tax salary, with you, the employer and the finance company all signing on.
+x Pay | Wages | Salary | Money :: That's the pay itself. Name an extra.

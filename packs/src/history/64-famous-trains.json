@@ -1,0 +1,444 @@
+{
+ "id": "history-famous-trains",
+ "text": "Name a famous train, railway or locomotive.",
+ "category": "history",
+ "flavor": "Steam, whistles and a night train that never reached its station. The deep hears the rails sing underwater.",
+ "rules": "Any famous named train, rail service, line or locomotive, real or fictional, by its name.",
+ "answers": [
+  {
+   "answer": "Orient Express",
+   "aliases": [
+    "Venice Simplon-Orient-Express",
+    "Orient Express train"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Ghan",
+   "tier": 1
+  },
+  {
+   "answer": "Hogwarts Express",
+   "tier": 1
+  },
+  {
+   "answer": "Thomas the Tank Engine",
+   "aliases": [
+    "Thomas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flying Scotsman",
+   "tier": 1
+  },
+  {
+   "answer": "Indian Pacific",
+   "tier": 1
+  },
+  {
+   "answer": "Bullet train",
+   "aliases": [
+    "Shinkansen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puffing Billy",
+   "tier": 2
+  },
+  {
+   "answer": "Trans-Siberian Railway",
+   "aliases": [
+    "Trans-Siberian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eurostar",
+   "tier": 2
+  },
+  {
+   "answer": "TGV",
+   "tier": 2
+  },
+  {
+   "answer": "Mallard",
+   "tier": 2
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Stephenson's Rocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Polar Express",
+   "tier": 2
+  },
+  {
+   "answer": "Glacier Express",
+   "tier": 2
+  },
+  {
+   "answer": "Bernina Express",
+   "tier": 2
+  },
+  {
+   "answer": "Rocky Mountaineer",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Train",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Scotsman",
+   "tier": 2
+  },
+  {
+   "answer": "Jacobite",
+   "aliases": [
+    "Jacobite steam train"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Darjeeling Himalayan Railway",
+   "aliases": [
+    "Toy Train"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palace on Wheels",
+   "tier": 2
+  },
+  {
+   "answer": "Eastern & Oriental Express",
+   "tier": 2
+  },
+  {
+   "answer": "Coast Starlight",
+   "tier": 2
+  },
+  {
+   "answer": "California Zephyr",
+   "tier": 2
+  },
+  {
+   "answer": "Twentieth Century Limited",
+   "aliases": [
+    "20th Century Limited"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spirit of Queensland",
+   "tier": 2
+  },
+  {
+   "answer": "Spirit of the Outback",
+   "tier": 2
+  },
+  {
+   "answer": "The Overland",
+   "tier": 2
+  },
+  {
+   "answer": "XPT",
+   "tier": 2
+  },
+  {
+   "answer": "Tilt Train",
+   "tier": 2
+  },
+  {
+   "answer": "Kuranda Scenic Railway",
+   "tier": 2
+  },
+  {
+   "answer": "Sunlander",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Aurora",
+   "tier": 2
+  },
+  {
+   "answer": "Tea and Sugar train",
+   "aliases": [
+    "Tea and Sugar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silverton Tramway",
+   "tier": 2
+  },
+  {
+   "answer": "Zig Zag Railway",
+   "tier": 2
+  },
+  {
+   "answer": "Skitube",
+   "tier": 2
+  },
+  {
+   "answer": "Maglev",
+   "aliases": [
+    "Shanghai Maglev"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acela",
+   "tier": 2
+  },
+  {
+   "answer": "Big Boy",
+   "aliases": [
+    "Union Pacific Big Boy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cannonball Express",
+   "aliases": [
+    "Casey Jones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brighton Belle",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Arrow",
+   "tier": 3
+  },
+  {
+   "answer": "Tornado",
+   "tier": 3
+  },
+  {
+   "answer": "City of New Orleans",
+   "tier": 3
+  },
+  {
+   "answer": "Chattanooga Choo Choo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A song, but a train all the same. The deep chugs along."
+    }
+   ]
+  },
+  {
+   "answer": "Snowpiercer",
+   "tier": 3
+  },
+  {
+   "answer": "Little Engine That Could",
+   "tier": 3
+  },
+  {
+   "answer": "Ivor the Engine",
+   "tier": 3
+  },
+  {
+   "answer": "Gordon",
+   "tier": 3
+  },
+  {
+   "answer": "Percy",
+   "tier": 3
+  },
+  {
+   "answer": "James",
+   "tier": 3
+  },
+  {
+   "answer": "Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Edward",
+   "tier": 3
+  },
+  {
+   "answer": "Toby",
+   "tier": 3
+  },
+  {
+   "answer": "Emily",
+   "tier": 3
+  },
+  {
+   "answer": "The General",
+   "tier": 3
+  },
+  {
+   "answer": "London Underground",
+   "aliases": [
+    "The Tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Central line",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria line",
+   "tier": 3
+  },
+  {
+   "answer": "Northern line",
+   "tier": 3
+  },
+  {
+   "answer": "Circle line",
+   "tier": 3
+  },
+  {
+   "answer": "Jubilee line",
+   "tier": 3
+  },
+  {
+   "answer": "New York subway",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost train",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A fairground ride, but the deep rides it every night."
+    }
+   ]
+  },
+  {
+   "answer": "Rajdhani Express",
+   "tier": 3
+  },
+  {
+   "answer": "Deccan Odyssey",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Eagle",
+   "aliases": [
+    "Golden Eagle Trans-Siberian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Al Andalus",
+   "tier": 3
+  },
+  {
+   "answer": "Hiram Bingham",
+   "tier": 3
+  },
+  {
+   "answer": "Belmond Andean Explorer",
+   "tier": 3,
+   "aliases": [
+    "Andean Explorer"
+   ]
+  },
+  {
+   "answer": "Tren a las Nubes",
+   "aliases": [
+    "Train to the Clouds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flåm Railway",
+   "tier": 3
+  },
+  {
+   "answer": "Settle-Carlisle",
+   "aliases": [
+    "Settle to Carlisle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pendolino",
+   "tier": 3
+  },
+  {
+   "answer": "Duchess of Hamilton",
+   "tier": 3
+  },
+  {
+   "answer": "City of Truro",
+   "tier": 3
+  },
+  {
+   "answer": "Locomotion No. 1",
+   "aliases": [
+    "Locomotion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puffing Devil",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Thumb",
+   "tier": 3
+  },
+  {
+   "answer": "Best Friend of Charleston",
+   "tier": 3
+  },
+  {
+   "answer": "Stourbridge Lion",
+   "tier": 3
+  },
+  {
+   "answer": "Spirit of Progress",
+   "tier": 3
+  },
+  {
+   "answer": "Jupiter",
+   "tier": 3
+  },
+  {
+   "answer": "No. 119",
+   "tier": 3
+  },
+  {
+   "answer": "Penydarren locomotive",
+   "aliases": [
+    "Trevithick's Penydarren"
+   ],
+   "tier": 6,
+   "lore": "In 1804 Richard Trevithick's engine hauled iron and 70 men along a Welsh tramway: the first railway journey by steam."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Train",
+   "aliases": [
+    "Trains",
+    "Railway",
+    "Railroad",
+    "Station",
+    "Locomotive",
+    "Engine",
+    "Steam train",
+    "Carriage",
+    "Tracks"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

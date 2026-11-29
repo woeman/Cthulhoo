@@ -1,0 +1,1188 @@
+{
+ "id": "psychology-horror-films",
+ "text": "Name a horror film.",
+ "category": "culture",
+ "flavor": "Don't go into the basement. Don't read the old book aloud. Don't, whatever you do, swim at night.",
+ "rules": "Any horror film, from any country or decade, by its title. Sequels and remakes count.",
+ "answers": [
+  {
+   "answer": "Jaws",
+   "tier": 1
+  },
+  {
+   "answer": "The Exorcist",
+   "tier": 1
+  },
+  {
+   "answer": "Halloween",
+   "tier": 1
+  },
+  {
+   "answer": "Scream",
+   "tier": 1
+  },
+  {
+   "answer": "It",
+   "aliases": [
+    "It Chapter Two"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Shining",
+   "tier": 1
+  },
+  {
+   "answer": "A Nightmare on Elm Street",
+   "aliases": [
+    "Nightmare on Elm St"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Friday the 13th",
+   "aliases": [
+    "Friday the Thirteenth",
+    "Friday 13th"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Psycho",
+   "tier": 1
+  },
+  {
+   "answer": "Saw",
+   "aliases": [
+    "Saw II"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Conjuring",
+   "aliases": [
+    "The Conjuring 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annabelle",
+   "tier": 2
+  },
+  {
+   "answer": "Insidious",
+   "tier": 2
+  },
+  {
+   "answer": "The Texas Chain Saw Massacre",
+   "tier": 2
+  },
+  {
+   "answer": "Child's Play",
+   "aliases": [
+    "Chucky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Ring",
+   "aliases": [
+    "Ringu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Grudge",
+   "aliases": [
+    "Ju-On"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paranormal Activity",
+   "tier": 2
+  },
+  {
+   "answer": "The Blair Witch Project",
+   "aliases": [
+    "Blair Witch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Get Out",
+   "tier": 2
+  },
+  {
+   "answer": "Us",
+   "tier": 2
+  },
+  {
+   "answer": "Nope",
+   "tier": 2
+  },
+  {
+   "answer": "A Quiet Place",
+   "tier": 2
+  },
+  {
+   "answer": "Hereditary",
+   "tier": 2
+  },
+  {
+   "answer": "Midsommar",
+   "tier": 2
+  },
+  {
+   "answer": "The Babadook",
+   "tier": 2
+  },
+  {
+   "answer": "Wolf Creek",
+   "tier": 2
+  },
+  {
+   "answer": "Talk to Me",
+   "tier": 2
+  },
+  {
+   "answer": "Final Destination",
+   "tier": 2
+  },
+  {
+   "answer": "Poltergeist",
+   "tier": 2
+  },
+  {
+   "answer": "Carrie",
+   "tier": 2
+  },
+  {
+   "answer": "The Omen",
+   "tier": 2
+  },
+  {
+   "answer": "Rosemary's Baby",
+   "tier": 2
+  },
+  {
+   "answer": "Alien",
+   "tier": 2
+  },
+  {
+   "answer": "The Thing",
+   "tier": 2
+  },
+  {
+   "answer": "The Fly",
+   "tier": 2
+  },
+  {
+   "answer": "Night of the Living Dead",
+   "tier": 2
+  },
+  {
+   "answer": "Dawn of the Dead",
+   "tier": 2
+  },
+  {
+   "answer": "28 Days Later",
+   "aliases": [
+    "28 Weeks Later"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaun of the Dead",
+   "tier": 2
+  },
+  {
+   "answer": "Zombieland",
+   "tier": 2
+  },
+  {
+   "answer": "World War Z",
+   "tier": 2
+  },
+  {
+   "answer": "Train to Busan",
+   "tier": 2
+  },
+  {
+   "answer": "The Evil Dead",
+   "aliases": [
+    "Evil Dead II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Silence of the Lambs",
+   "tier": 2
+  },
+  {
+   "answer": "Hellraiser",
+   "tier": 2
+  },
+  {
+   "answer": "Candyman",
+   "tier": 2
+  },
+  {
+   "answer": "The Purge",
+   "tier": 2
+  },
+  {
+   "answer": "Sinister",
+   "tier": 2
+  },
+  {
+   "answer": "The Nun",
+   "tier": 2
+  },
+  {
+   "answer": "M3GAN",
+   "aliases": [
+    "Megan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smile",
+   "tier": 2
+  },
+  {
+   "answer": "Terrifier",
+   "tier": 2
+  },
+  {
+   "answer": "Five Nights at Freddy's",
+   "aliases": [
+    "FNAF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dracula",
+   "aliases": [
+    "Bram Stoker's Dracula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frankenstein",
+   "aliases": [
+    "Bride of Frankenstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nosferatu",
+   "tier": 2
+  },
+  {
+   "answer": "The Wolf Man",
+   "tier": 2
+  },
+  {
+   "answer": "The Mummy",
+   "tier": 2
+  },
+  {
+   "answer": "King Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Godzilla",
+   "aliases": [
+    "Gojira"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Birds",
+   "tier": 2
+  },
+  {
+   "answer": "The Others",
+   "tier": 2
+  },
+  {
+   "answer": "The Sixth Sense",
+   "tier": 2
+  },
+  {
+   "answer": "Gremlins",
+   "tier": 2
+  },
+  {
+   "answer": "The Lost Boys",
+   "tier": 2
+  },
+  {
+   "answer": "An American Werewolf in London",
+   "tier": 2
+  },
+  {
+   "answer": "The Witch",
+   "aliases": [
+    "The VVitch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pet Sematary",
+   "aliases": [
+    "Pet Cemetery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Misery",
+   "tier": 2
+  },
+  {
+   "answer": "The Amityville Horror",
+   "aliases": [
+    "Amityville"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeepers Creepers",
+   "tier": 2
+  },
+  {
+   "answer": "Cabin in the Woods",
+   "tier": 2
+  },
+  {
+   "answer": "Tremors",
+   "tier": 2
+  },
+  {
+   "answer": "Arachnophobia",
+   "tier": 2
+  },
+  {
+   "answer": "Anaconda",
+   "tier": 2
+  },
+  {
+   "answer": "Piranha",
+   "tier": 2
+  },
+  {
+   "answer": "The Meg",
+   "tier": 2
+  },
+  {
+   "answer": "Lake Placid",
+   "tier": 2
+  },
+  {
+   "answer": "The Hills Have Eyes",
+   "tier": 2
+  },
+  {
+   "answer": "Wrong Turn",
+   "tier": 2
+  },
+  {
+   "answer": "The Strangers",
+   "tier": 2
+  },
+  {
+   "answer": "Barbarian",
+   "tier": 2
+  },
+  {
+   "answer": "X",
+   "tier": 2
+  },
+  {
+   "answer": "Pearl",
+   "tier": 2
+  },
+  {
+   "answer": "Late Night with the Devil",
+   "tier": 2
+  },
+  {
+   "answer": "Bring Her Back",
+   "tier": 2
+  },
+  {
+   "answer": "Evil Dead Rise",
+   "tier": 2
+  },
+  {
+   "answer": "Sinners",
+   "tier": 2
+  },
+  {
+   "answer": "Weapons",
+   "tier": 2
+  },
+  {
+   "answer": "The Substance",
+   "tier": 2
+  },
+  {
+   "answer": "Longlegs",
+   "tier": 2
+  },
+  {
+   "answer": "Fright Night",
+   "tier": 2
+  },
+  {
+   "answer": "Beetlejuice",
+   "tier": 2
+  },
+  {
+   "answer": "The Invisible Man",
+   "tier": 2
+  },
+  {
+   "answer": "Cloverfield",
+   "tier": 2
+  },
+  {
+   "answer": "The Mist",
+   "tier": 2
+  },
+  {
+   "answer": "Event Horizon",
+   "tier": 2
+  },
+  {
+   "answer": "Don't Breathe",
+   "tier": 2
+  },
+  {
+   "answer": "Happy Death Day",
+   "tier": 2
+  },
+  {
+   "answer": "Ready or Not",
+   "tier": 2
+  },
+  {
+   "answer": "Freaky",
+   "tier": 2
+  },
+  {
+   "answer": "Ma",
+   "tier": 2
+  },
+  {
+   "answer": "Lake Mungo",
+   "tier": 3
+  },
+  {
+   "answer": "Razorback",
+   "tier": 3
+  },
+  {
+   "answer": "Long Weekend",
+   "tier": 3
+  },
+  {
+   "answer": "Patrick",
+   "tier": 3
+  },
+  {
+   "answer": "Rogue",
+   "tier": 3
+  },
+  {
+   "answer": "Black Water",
+   "tier": 3
+  },
+  {
+   "answer": "Undead",
+   "tier": 3
+  },
+  {
+   "answer": "The Loved Ones",
+   "tier": 3
+  },
+  {
+   "answer": "Daybreakers",
+   "tier": 3
+  },
+  {
+   "answer": "Relic",
+   "tier": 3
+  },
+  {
+   "answer": "Run Rabbit Run",
+   "tier": 3
+  },
+  {
+   "answer": "The Tunnel",
+   "tier": 3
+  },
+  {
+   "answer": "Wyrmwood",
+   "aliases": [
+    "Wyrmwood: Road of the Dead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cargo",
+   "tier": 3
+  },
+  {
+   "answer": "Killing Ground",
+   "tier": 3
+  },
+  {
+   "answer": "The Dark",
+   "tier": 3
+  },
+  {
+   "answer": "Bait",
+   "tier": 3
+  },
+  {
+   "answer": "The Reef",
+   "tier": 3
+  },
+  {
+   "answer": "Storm Warning",
+   "tier": 3
+  },
+  {
+   "answer": "Dying Breed",
+   "tier": 3
+  },
+  {
+   "answer": "Suspiria",
+   "tier": 3
+  },
+  {
+   "answer": "Audition",
+   "tier": 3
+  },
+  {
+   "answer": "Dark Water",
+   "tier": 3
+  },
+  {
+   "answer": "The Devil's Backbone",
+   "tier": 3
+  },
+  {
+   "answer": "Pan's Labyrinth",
+   "tier": 3
+  },
+  {
+   "answer": "The Orphanage",
+   "aliases": [
+    "El Orfanato"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "REC",
+   "tier": 3
+  },
+  {
+   "answer": "Let the Right One In",
+   "aliases": [
+    "Let Me In"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martyrs",
+   "tier": 3
+  },
+  {
+   "answer": "Inside",
+   "tier": 3
+  },
+  {
+   "answer": "High Tension",
+   "aliases": [
+    "Haute Tension"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Descent",
+   "tier": 3
+  },
+  {
+   "answer": "Dog Soldiers",
+   "tier": 3
+  },
+  {
+   "answer": "The Wicker Man",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Look Now",
+   "tier": 3
+  },
+  {
+   "answer": "The Innocents",
+   "tier": 3
+  },
+  {
+   "answer": "The Haunting",
+   "aliases": [
+    "The Haunting of Hill House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Changeling",
+   "tier": 3
+  },
+  {
+   "answer": "The Legend of Hell House",
+   "tier": 3
+  },
+  {
+   "answer": "Peeping Tom",
+   "tier": 3
+  },
+  {
+   "answer": "Night of the Demon",
+   "aliases": [
+    "Curse of the Demon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Village of the Damned",
+   "tier": 3
+  },
+  {
+   "answer": "Invasion of the Body Snatchers",
+   "aliases": [
+    "Body Snatchers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Blob",
+   "tier": 3
+  },
+  {
+   "answer": "Them!",
+   "tier": 3
+  },
+  {
+   "answer": "The Creature from the Black Lagoon",
+   "tier": 3
+  },
+  {
+   "answer": "Phantom of the Opera",
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Jekyll and Mr. Hyde",
+   "aliases": [
+    "Jekyll and Hyde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freaks",
+   "tier": 3
+  },
+  {
+   "answer": "Cat People",
+   "tier": 3
+  },
+  {
+   "answer": "The Cabinet of Dr. Caligari",
+   "aliases": [
+    "Caligari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vampyr",
+   "tier": 3
+  },
+  {
+   "answer": "House on Haunted Hill",
+   "tier": 3
+  },
+  {
+   "answer": "The Fog",
+   "tier": 3
+  },
+  {
+   "answer": "Prince of Darkness",
+   "tier": 3
+  },
+  {
+   "answer": "In the Mouth of Madness",
+   "tier": 3
+  },
+  {
+   "answer": "They Live",
+   "tier": 3
+  },
+  {
+   "answer": "Christine",
+   "tier": 3
+  },
+  {
+   "answer": "Videodrome",
+   "tier": 3
+  },
+  {
+   "answer": "Scanners",
+   "tier": 3
+  },
+  {
+   "answer": "The Brood",
+   "tier": 3
+  },
+  {
+   "answer": "The Howling",
+   "tier": 3
+  },
+  {
+   "answer": "The Hitcher",
+   "tier": 3
+  },
+  {
+   "answer": "Re-Animator",
+   "tier": 3
+  },
+  {
+   "answer": "From Beyond",
+   "tier": 3
+  },
+  {
+   "answer": "Phantasm",
+   "tier": 3
+  },
+  {
+   "answer": "Black Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Sleepaway Camp",
+   "tier": 3
+  },
+  {
+   "answer": "My Bloody Valentine",
+   "tier": 3
+  },
+  {
+   "answer": "Prom Night",
+   "tier": 3
+  },
+  {
+   "answer": "Terror Train",
+   "tier": 3
+  },
+  {
+   "answer": "Day of the Dead",
+   "tier": 3
+  },
+  {
+   "answer": "Return of the Living Dead",
+   "tier": 3
+  },
+  {
+   "answer": "Braindead",
+   "aliases": [
+    "Dead Alive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Army of Darkness",
+   "tier": 3
+  },
+  {
+   "answer": "Drag Me to Hell",
+   "tier": 3
+  },
+  {
+   "answer": "Session 9",
+   "tier": 3
+  },
+  {
+   "answer": "The Ring Two",
+   "tier": 3
+  },
+  {
+   "answer": "Ginger Snaps",
+   "tier": 3
+  },
+  {
+   "answer": "Cube",
+   "tier": 3
+  },
+  {
+   "answer": "Hostel",
+   "tier": 3
+  },
+  {
+   "answer": "House of 1000 Corpses",
+   "tier": 3
+  },
+  {
+   "answer": "The Devil's Rejects",
+   "tier": 3
+  },
+  {
+   "answer": "Trick 'r Treat",
+   "tier": 3
+  },
+  {
+   "answer": "The Mothman Prophecies",
+   "tier": 3
+  },
+  {
+   "answer": "1408",
+   "tier": 3
+  },
+  {
+   "answer": "Silent Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Resident Evil",
+   "tier": 3
+  },
+  {
+   "answer": "Underworld",
+   "tier": 3
+  },
+  {
+   "answer": "Van Helsing",
+   "tier": 3
+  },
+  {
+   "answer": "Blade",
+   "tier": 3
+  },
+  {
+   "answer": "Interview with the Vampire",
+   "tier": 3
+  },
+  {
+   "answer": "30 Days of Night",
+   "tier": 3
+  },
+  {
+   "answer": "Slither",
+   "tier": 3
+  },
+  {
+   "answer": "The Ruins",
+   "tier": 3
+  },
+  {
+   "answer": "The Orphan",
+   "tier": 3
+  },
+  {
+   "answer": "The Last Exorcism",
+   "tier": 3
+  },
+  {
+   "answer": "The Exorcism of Emily Rose",
+   "tier": 3
+  },
+  {
+   "answer": "The Possession",
+   "tier": 3
+  },
+  {
+   "answer": "Oculus",
+   "tier": 3
+  },
+  {
+   "answer": "It Follows",
+   "tier": 3
+  },
+  {
+   "answer": "Mama",
+   "tier": 3
+  },
+  {
+   "answer": "Lights Out",
+   "tier": 3
+  },
+  {
+   "answer": "The Visit",
+   "tier": 3
+  },
+  {
+   "answer": "Split",
+   "tier": 3
+  },
+  {
+   "answer": "Unfriended",
+   "tier": 3
+  },
+  {
+   "answer": "Green Room",
+   "tier": 3
+  },
+  {
+   "answer": "Raw",
+   "tier": 3
+  },
+  {
+   "answer": "The Autopsy of Jane Doe",
+   "tier": 3
+  },
+  {
+   "answer": "Annihilation",
+   "tier": 3
+  },
+  {
+   "answer": "Mandy",
+   "tier": 3
+  },
+  {
+   "answer": "Doctor Sleep",
+   "tier": 3
+  },
+  {
+   "answer": "The Lighthouse",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Maud",
+   "tier": 3
+  },
+  {
+   "answer": "Malignant",
+   "tier": 3
+  },
+  {
+   "answer": "Fresh",
+   "tier": 3
+  },
+  {
+   "answer": "Men",
+   "tier": 3
+  },
+  {
+   "answer": "Speak No Evil",
+   "tier": 3
+  },
+  {
+   "answer": "Totally Killer",
+   "tier": 3
+  },
+  {
+   "answer": "Abigail",
+   "tier": 3
+  },
+  {
+   "answer": "Heretic",
+   "tier": 3
+  },
+  {
+   "answer": "The Monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Companion",
+   "tier": 3
+  },
+  {
+   "answer": "Infinity Pool",
+   "tier": 3
+  },
+  {
+   "answer": "Skinamarink",
+   "tier": 3
+  },
+  {
+   "answer": "Possessor",
+   "tier": 3
+  },
+  {
+   "answer": "The Black Phone",
+   "tier": 3
+  },
+  {
+   "answer": "Scream VI",
+   "tier": 3
+  },
+  {
+   "answer": "Fear Street",
+   "tier": 3
+  },
+  {
+   "answer": "Gerald's Game",
+   "tier": 3
+  },
+  {
+   "answer": "Hush",
+   "tier": 3
+  },
+  {
+   "answer": "Creep",
+   "tier": 3
+  },
+  {
+   "answer": "Bones and All",
+   "tier": 3
+  },
+  {
+   "answer": "Prey",
+   "tier": 3
+  },
+  {
+   "answer": "Aliens",
+   "tier": 3
+  },
+  {
+   "answer": "Predator",
+   "tier": 3
+  },
+  {
+   "answer": "Pitch Black",
+   "tier": 3
+  },
+  {
+   "answer": "The Host",
+   "tier": 3
+  },
+  {
+   "answer": "The Wailing",
+   "tier": 3
+  },
+  {
+   "answer": "Kairo",
+   "aliases": [
+    "Pulse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "One Missed Call",
+   "tier": 3
+  },
+  {
+   "answer": "Kwaidan",
+   "tier": 3
+  },
+  {
+   "answer": "Onibaba",
+   "tier": 3
+  },
+  {
+   "answer": "House",
+   "aliases": [
+    "Hausu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tetsuo: The Iron Man",
+   "aliases": [
+    "Tetsuo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shutter",
+   "tier": 3
+  },
+  {
+   "answer": "The Eye",
+   "tier": 3
+  },
+  {
+   "answer": "A Tale of Two Sisters",
+   "tier": 3
+  },
+  {
+   "answer": "Thirst",
+   "tier": 3
+  },
+  {
+   "answer": "Under the Skin",
+   "tier": 3
+  },
+  {
+   "answer": "The Ritual",
+   "tier": 3
+  },
+  {
+   "answer": "Kill List",
+   "tier": 3
+  },
+  {
+   "answer": "The Woman in Black",
+   "tier": 3
+  },
+  {
+   "answer": "The Hole",
+   "tier": 3
+  },
+  {
+   "answer": "The Cars That Ate Paris",
+   "tier": 4
+  },
+  {
+   "answer": "Next of Kin",
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin",
+   "tier": 4
+  },
+  {
+   "answer": "Howling III: The Marsupials",
+   "tier": 4
+  },
+  {
+   "answer": "Body Melt",
+   "tier": 4
+  },
+  {
+   "answer": "Houseboat Horror",
+   "tier": 4
+  },
+  {
+   "answer": "Häxan",
+   "tier": 6,
+   "lore": "A 1922 Swedish-Danish silent film about the history of witchcraft, staged like a lecture with shocking scenes. It was banned in the US for years."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Horror",
+   "aliases": [
+    "Horror film",
+    "Horror movie",
+    "Slasher",
+    "Monster movie",
+    "Zombie film"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Freddy",
+   "aliases": [
+    "Jason",
+    "Michael Myers",
+    "Pennywise",
+    "Ghostface",
+    "Leatherface"
+   ],
+   "reason": "A horror villain. Which film are they from?"
+  }
+ ],
+ "section": "Anxiety"
+}

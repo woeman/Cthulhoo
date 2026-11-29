@@ -1,0 +1,796 @@
+{
+ "id": "economics-farm-animals",
+ "text": "Name a farm animal.",
+ "category": "nature",
+ "flavor": "The animals in the barn all face the same wall at night. The farmer has stopped asking why.",
+ "rules": "Any animal commonly kept or bred on farms anywhere in the world for food, wool, work or eggs, including farmed fish and the farm's working animals. Words for the male, female or young count as the animal.",
+ "answers": [
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Cattle",
+    "Bull",
+    "Bulls",
+    "Calf",
+    "Calves",
+    "Heifer",
+    "Steer",
+    "Ox",
+    "Oxen",
+    "Bullock",
+    "Dairy cow",
+    "Beef cattle",
+    "Moo cow",
+    "Moo",
+    "Bovine",
+    "Friesian",
+    "Angus",
+    "Hereford",
+    "Jersey cow",
+    "Holstein",
+    "Highland cow",
+    "Brahman",
+    "Wagyu",
+    "Milking cow",
+    "Kine",
+    "Coow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Pigs",
+    "Hog",
+    "Hogs",
+    "Sow",
+    "Boar",
+    "Piglet",
+    "Piglets",
+    "Swine",
+    "Piggy",
+    "Porker",
+    "Oinker",
+    "Oink",
+    "Gilt",
+    "Porcine",
+    "Porke"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Ewe",
+    "Ewes",
+    "Ram",
+    "Rams",
+    "Lamb",
+    "Lambs",
+    "Merino",
+    "Hogget",
+    "Wether",
+    "Sheeps",
+    "Baa lamb",
+    "Jumbuck",
+    "Mutton",
+    "Shep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chickens",
+    "Hen",
+    "Hens",
+    "Rooster",
+    "Roosters",
+    "Cock",
+    "Cockerel",
+    "Chook",
+    "Chooks",
+    "Chick",
+    "Chicks",
+    "Fowl",
+    "Poultry",
+    "Broiler",
+    "Bantam",
+    "Pullet",
+    "Capon",
+    "Chicken hen",
+    "Chiken",
+    "Chickin",
+    "Chooky",
+    "Rhode Island Red",
+    "Leghorn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Horses",
+    "Mare",
+    "Stallion",
+    "Foal",
+    "Pony",
+    "Ponies",
+    "Colt",
+    "Filly",
+    "Gelding",
+    "Draught horse",
+    "Draft horse",
+    "Clydesdale",
+    "Shire horse",
+    "Carthorse",
+    "Plough horse",
+    "Workhorse",
+    "Stockhorse",
+    "Horsey",
+    "Nag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Goats",
+    "Billy goat",
+    "Nanny goat",
+    "Kid",
+    "Kids",
+    "Billy",
+    "Nanny",
+    "Angora goat",
+    "Dairy goat",
+    "Boer goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks",
+    "Drake",
+    "Duckling",
+    "Ducklings",
+    "Pekin duck",
+    "Muscovy duck",
+    "Muscovy",
+    "Quack",
+    "Runner duck",
+    "Indian Runner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donkey",
+   "aliases": [
+    "Donkeys",
+    "Ass",
+    "Jackass",
+    "Jenny",
+    "Burro",
+    "Moke",
+    "Neddy",
+    "Donky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Turkeys",
+    "Gobbler",
+    "Tom turkey",
+    "Poult"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Sheepdog",
+    "Farm dog",
+    "Cattle dog",
+    "Working dog",
+    "Kelpie",
+    "Border Collie",
+    "Collie",
+    "Blue Heeler",
+    "Heeler",
+    "Maremma",
+    "Dogs",
+    "Livestock guardian dog",
+    "Herding dog",
+    "Puppy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goose",
+   "aliases": [
+    "Geese",
+    "Gander",
+    "Gosling",
+    "Goslings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Farm cat",
+    "Barn cat",
+    "Mouser",
+    "Cats",
+    "Kitten",
+    "Moggy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "Bunny",
+    "Bunnies",
+    "Doe rabbit",
+    "Buck rabbit",
+    "Coney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpaca",
+   "aliases": [
+    "Alpacas",
+    "Alpacca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Llama",
+   "aliases": [
+    "Llamas",
+    "Lama",
+    "Cria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mule",
+   "aliases": [
+    "Mules",
+    "Hinny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Honey bee",
+    "Honeybees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deer",
+   "aliases": [
+    "Farmed deer",
+    "Venison",
+    "Red deer",
+    "Fallow deer",
+    "Stag",
+    "Hind",
+    "Fawn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buffalo",
+   "aliases": [
+    "Water buffalo",
+    "Carabao",
+    "Buffalos",
+    "Buffaloes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Camel",
+   "aliases": [
+    "Camels",
+    "Dromedary",
+    "Bactrian camel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ostrich",
+   "aliases": [
+    "Ostriches"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yak",
+   "aliases": [
+    "Yaks",
+    "Dzo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Caribou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Farmed salmon",
+    "Atlantic salmon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Rainbow trout"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bison",
+   "aliases": [
+    "American bison",
+    "Beefalo",
+    "Cattalo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guinea fowl",
+   "aliases": [
+    "Guinea hen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quail",
+   "aliases": [
+    "Quails"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pheasant",
+   "aliases": [
+    "Pheasants"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pigeon",
+   "aliases": [
+    "Pigeons",
+    "Squab",
+    "Dove"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guinea pig",
+   "aliases": [
+    "Cuy",
+    "Cavy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peafowl",
+    "Peahen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mink",
+   "tier": 4
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Saltwater crocodile",
+    "Alligator",
+    "Gator"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oyster",
+   "aliases": [
+    "Oysters",
+    "Pearl oyster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prawn",
+   "aliases": [
+    "Prawns",
+    "Shrimp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silkworm",
+   "aliases": [
+    "Silkworms",
+    "Silk moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zebu",
+   "aliases": [
+    "Zebu cattle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elk",
+   "aliases": [
+    "Wapiti",
+    "Moose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Wallaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barramundi",
+   "aliases": [
+    "Barra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tilapia",
+   "tier": 5
+  },
+  {
+   "answer": "Carp",
+   "aliases": [
+    "Koi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Catfish",
+   "tier": 5
+  },
+  {
+   "answer": "Mussel",
+   "aliases": [
+    "Mussels"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abalone",
+   "tier": 5
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Marron",
+    "Crayfish",
+    "Redclaw",
+    "Crawfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Southern bluefin tuna",
+    "Kingfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Escargot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Crickets",
+   "tier": 5
+  },
+  {
+   "answer": "Mealworm",
+   "tier": 5
+  },
+  {
+   "answer": "Mealworms",
+   "tier": 5
+  },
+  {
+   "answer": "Black soldier fly",
+   "tier": 5
+  },
+  {
+   "answer": "Worm",
+   "tier": 5
+  },
+  {
+   "answer": "Worms",
+   "tier": 5
+  },
+  {
+   "answer": "Earthworm",
+   "tier": 5
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Working elephant"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinchilla",
+   "tier": 5
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Silver fox",
+    "Arctic fox"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Partridge",
+   "aliases": [
+    "Grouse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Swan",
+   "aliases": [
+    "Mute swan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rhea",
+   "aliases": [
+    "Cassowary"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gayal",
+   "aliases": [
+    "Mithun",
+    "Banteng",
+    "Bali cattle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musk ox",
+   "tier": 5
+  },
+  {
+   "answer": "Eland",
+   "tier": 5
+  },
+  {
+   "answer": "Sturgeon",
+   "aliases": [
+    "Caviar sturgeon",
+    "Eel",
+    "Eels"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Bullfrog",
+    "Turtle",
+    "Softshell turtle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cochineal",
+   "aliases": [
+    "Lac insect"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nutria",
+   "aliases": [
+    "Coypu",
+    "Raccoon dog",
+    "Sable"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ferret",
+   "aliases": [
+    "Ferrets"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lobster",
+   "tier": 5
+  },
+  {
+   "answer": "Crab",
+   "tier": 5
+  },
+  {
+   "answer": "Scallop",
+   "tier": 5
+  },
+  {
+   "answer": "Scallops",
+   "tier": 5
+  },
+  {
+   "answer": "Clam",
+   "tier": 5
+  },
+  {
+   "answer": "Clams",
+   "tier": 5
+  },
+  {
+   "answer": "Sea cucumber",
+   "tier": 5
+  },
+  {
+   "answer": "Seahorse",
+   "tier": 5
+  },
+  {
+   "answer": "Vicuña",
+   "tier": 6,
+   "lore": "Never truly tamed: herds are rounded up in the Andes every few years, shorn of the world's costliest wool, and set free."
+  },
+  {
+   "answer": "Civet",
+   "aliases": [
+    "Asian palm civet",
+    "Luwak"
+   ],
+   "tier": 6,
+   "lore": "Kept in Indonesia to eat coffee cherries; the beans that pass through become kopi luwak, among the dearest coffee on Earth."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Animals",
+    "Livestock",
+    "Farm",
+    "Farm animal",
+    "Farmer",
+    "Stock",
+    "Herd",
+    "Flock",
+    "Mammal",
+    "Bird"
+   ],
+   "reason": "Which animal? The deep wants a name."
+  },
+  {
+   "answer": "Tractor",
+   "aliases": [
+    "Barn",
+    "Scarecrow",
+    "Hay",
+    "Wheat",
+    "Corn"
+   ],
+   "reason": "On the farm, but not an animal."
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Tiger",
+    "Bear",
+    "Giraffe",
+    "Zebra",
+    "Monkey",
+    "Hippo",
+    "Rhino",
+    "Penguin",
+    "Shark",
+    "Whale",
+    "Dolphin",
+    "Koala",
+    "Wombat",
+    "Gorilla",
+    "Panda"
+   ],
+   "reason": "Nobody farms those. One for the zoo."
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Rat",
+    "Crow",
+    "Snake",
+    "Spider",
+    "Fly",
+    "Magpie"
+   ],
+   "reason": "Found on a farm, but nobody is keeping it there on purpose."
+  },
+  {
+   "answer": "Beef",
+   "aliases": [
+    "Pork",
+    "Bacon",
+    "Ham",
+    "Milk",
+    "Eggs",
+    "Wool",
+    "Lamb chop"
+   ],
+   "reason": "What the farm makes, not what lives on it."
+  }
+ ],
+ "decoys": [
+  "Cod",
+  "Pug",
+  "Shop",
+  "God",
+  "Boat",
+  "Coat",
+  "Dock",
+  "Hose",
+  "House"
+ ],
+ "section": "Australia"
+}

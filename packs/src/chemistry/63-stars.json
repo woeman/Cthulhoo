@@ -1,0 +1,4984 @@
+{
+ "id": "chemistry-stars",
+ "text": "Name a star other than the Sun.",
+ "category": "science",
+ "flavor": "A thousand cold eyes open every night. Name one of them, and hope it never learns your name.",
+ "rules": "Any star except the Sun, alive or dead: its traditional or official IAU name, or a well-known catalogue name like Alpha Centauri. Planets, brown dwarfs, black holes, clusters and galaxies don't count.",
+ "answers": [
+  {
+   "answer": "Alpha Centauri",
+   "aliases": [
+    "Alpha Cen",
+    "Alpha Centaurus",
+    "Alpha Centauri AB",
+    "Alpha Centauri system",
+    "Bungula",
+    "Centauri"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Betelgeuse",
+   "aliases": [
+    "Betelgeux",
+    "Betelgeuze",
+    "Beetlejuice",
+    "Alpha Orionis",
+    "Ardra",
+    "Betelgeuse A",
+    "Alpha Orionis A"
+   ],
+   "tier": 1,
+   "lore": "A red supergiant so vast that, in the Sun's place, it would reach past the orbit of Mars. Its Great Dimming of 2019 to 2020 was mostly dust.",
+   "lenient": [
+    {
+     "said": [
+      "Beetlejuice"
+     ],
+     "line": "Spelt like the film, which was named after the star. Do not say it three times. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Polaris",
+   "aliases": [
+    "North Star",
+    "Pole Star",
+    "Northern Star",
+    "North Pole Star",
+    "Lodestar",
+    "Alpha Ursae Minoris",
+    "Stella Polaris",
+    "Cynosura",
+    "Dhruva",
+    "Dhruva Tara",
+    "Dhruv Tara",
+    "Polaris A"
+   ],
+   "tier": 1,
+   "lore": "Not the brightest star, only around 48th, but the most useful: it sits almost directly above Earth's North Pole."
+  },
+  {
+   "answer": "Proxima Centauri",
+   "aliases": [
+    "Proxima",
+    "Alpha Centauri C",
+    "Proxima Cen",
+    "Proxima Centaurus",
+    "Gliese 551",
+    "GJ 551"
+   ],
+   "tier": 1,
+   "openSecret": true,
+   "lore": "The nearest star to the Sun, 4.2 light years away, and far too faint to see with the naked eye."
+  },
+  {
+   "answer": "Rigel",
+   "aliases": [
+    "Beta Orionis",
+    "Rigel A",
+    "Puanga",
+    "Puaka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sirius",
+   "aliases": [
+    "Dog Star",
+    "Alpha Canis Majoris",
+    "Sirius A",
+    "Sothis",
+    "Sopdet",
+    "Canicula",
+    "Lubdhaka",
+    "Tianlang",
+    "Takurua"
+   ],
+   "tier": 1,
+   "lore": "The brightest star in the night sky. In ancient Egypt its first appearance before dawn heralded the yearly flooding of the Nile."
+  },
+  {
+   "answer": "Vega",
+   "aliases": [
+    "Alpha Lyrae",
+    "Wega",
+    "Abhijit",
+    "Zhinu",
+    "Weaver Girl",
+    "Orihime"
+   ],
+   "tier": 1,
+   "lore": "Earth's wobbling axis made it the pole star around 12,000 BC, and will make it the pole star again around AD 13,700."
+  },
+  {
+   "answer": "VY Canis Majoris",
+   "aliases": [
+    "VY CMa",
+    "VY Canis Major"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UY Scuti",
+   "aliases": [
+    "UY Sct"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Achernar",
+   "aliases": [
+    "Alpha Eridani"
+   ],
+   "tier": 2,
+   "lore": "It spins so fast that it bulges: measured across its equator, it is about a third wider than from pole to pole."
+  },
+  {
+   "answer": "Alcor",
+   "aliases": [
+    "80 Ursae Majoris",
+    "Arundhati"
+   ],
+   "tier": 2,
+   "lore": "With Mizar, it is said to have served as an ancient eyesight test: see the pair as two, and your eyes were sharp."
+  },
+  {
+   "answer": "Aldebaran",
+   "aliases": [
+    "Alpha Tauri",
+    "Eye of the Bull",
+    "Bull's Eye",
+    "Rohini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Algol",
+   "aliases": [
+    "Beta Persei",
+    "Demon Star",
+    "Demon's Head"
+   ],
+   "tier": 2,
+   "lore": "The Demon Star. Every 2.9 days it dims for about ten hours, as a fainter companion passes in front of it."
+  },
+  {
+   "answer": "Alnilam",
+   "aliases": [
+    "Epsilon Orionis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alnitak",
+   "aliases": [
+    "Zeta Orionis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Altair",
+   "aliases": [
+    "Alpha Aquilae",
+    "Shravana",
+    "Niulang",
+    "Cowherd",
+    "Hikoboshi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antares",
+   "aliases": [
+    "Alpha Scorpii",
+    "Heart of the Scorpion",
+    "Cor Scorpii",
+    "Jyeshtha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arcturus",
+   "aliases": [
+    "Alpha Boötis",
+    "Guardian of the Bear",
+    "Swati",
+    "Hokulea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barnard's Star",
+   "aliases": [
+    "Barnard's",
+    "Barnard's Runaway Star",
+    "Gliese 699",
+    "GJ 699"
+   ],
+   "tier": 2,
+   "lore": "The fastest-moving star across our sky: it shifts by the width of the full Moon in under two centuries."
+  },
+  {
+   "answer": "Bellatrix",
+   "aliases": [
+    "Gamma Orionis",
+    "Amazon Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canopus",
+   "aliases": [
+    "Alpha Carinae",
+    "Agastya",
+    "Atutahi",
+    "Old Man Star",
+    "Nanji Laoren"
+   ],
+   "tier": 2,
+   "lore": "The second-brightest star in the night sky. Spacecraft have long used it to keep their bearings."
+  },
+  {
+   "answer": "Capella",
+   "aliases": [
+    "Alpha Aurigae",
+    "Goat Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Castor",
+   "aliases": [
+    "Alpha Geminorum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deneb",
+   "aliases": [
+    "Alpha Cygni",
+    "Deneb Cygni",
+    "Arided"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dubhe",
+   "aliases": [
+    "Alpha Ursae Majoris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fomalhaut",
+   "aliases": [
+    "Alpha Piscis Austrini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mintaka",
+   "aliases": [
+    "Delta Orionis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mira",
+   "aliases": [
+    "Omicron Ceti",
+    "Mira Ceti"
+   ],
+   "tier": 2,
+   "lore": "Its name means 'wonderful'. Over about eleven months it fades from naked-eye brightness to invisibility, then comes back."
+  },
+  {
+   "answer": "Mizar",
+   "aliases": [
+    "Zeta Ursae Majoris",
+    "Vasishtha",
+    "Vashistha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pollux",
+   "aliases": [
+    "Beta Geminorum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Procyon",
+   "aliases": [
+    "Alpha Canis Minoris",
+    "Procyon A",
+    "Little Dog Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regulus",
+   "aliases": [
+    "Alpha Leonis",
+    "Cor Leonis",
+    "Heart of the Lion",
+    "Magha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spica",
+   "aliases": [
+    "Alpha Virginis",
+    "Chitra",
+    "Azimech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eta Carinae",
+   "aliases": [
+    "Eta Car",
+    "Eta Argus"
+   ],
+   "tier": 3,
+   "lore": "In the 1840s it flared to become the second-brightest star in the sky, then faded from naked-eye view."
+  },
+  {
+   "answer": "Sirius B",
+   "aliases": [
+    "The Pup",
+    "Alpha Canis Majoris B"
+   ],
+   "tier": 3,
+   "lore": "Predicted in 1844 from a wobble in Sirius, and first seen in 1862. Its nickname is the Pup."
+  },
+  {
+   "answer": "Tau Ceti",
+   "aliases": [
+    "Tau Cet",
+    "Gliese 71"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wolf 359",
+   "aliases": [
+    "CN Leonis",
+    "Gliese 406",
+    "GJ 406"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "61 Cygni",
+   "aliases": [
+    "Bessel's Star",
+    "Piazzi's Flying Star",
+    "61 Cyg",
+    "Gliese 820"
+   ],
+   "tier": 3,
+   "lore": "The first star beyond the Sun to have its distance measured, by Friedrich Bessel in 1838."
+  },
+  {
+   "answer": "TRAPPIST-1",
+   "aliases": [
+    "TRAPPIST"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tabby's Star",
+   "aliases": [
+    "Boyajian's Star",
+    "Boyajian",
+    "KIC 8462852",
+    "WTF Star",
+    "Tabby"
+   ],
+   "tier": 3,
+   "lore": "Its strange, deep dips in brightness once set people talking of alien megastructures. Uneven dust is the likelier culprit."
+  },
+  {
+   "answer": "Stephenson 2-18",
+   "aliases": [
+    "Stephenson 2 DFK 1",
+    "St2-18"
+   ],
+   "tier": 3,
+   "lore": "One estimate makes it so large that, in the Sun's place, it would reach beyond the orbit of Saturn."
+  },
+  {
+   "answer": "R136a1",
+   "aliases": [
+    "RMC 136a1"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zeta Reticuli",
+   "aliases": [
+    "Zeta Ret"
+   ],
+   "tier": 3,
+   "lore": "UFO lore names this pair of Sun-like stars as home to the aliens in Betty and Barney Hill's abduction story."
+  },
+  {
+   "answer": "Delta Cephei",
+   "aliases": [
+    "Delta Cep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beta Pictoris",
+   "aliases": [
+    "Beta Pic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acrux",
+   "aliases": [
+    "Alpha Crucis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adhara",
+   "aliases": [
+    "Epsilon Canis Majoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albireo",
+   "aliases": [
+    "Beta Cygni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alcyone",
+   "aliases": [
+    "Eta Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alderamin",
+   "aliases": [
+    "Alpha Cephei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algenib",
+   "aliases": [
+    "Gamma Pegasi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Algieba",
+   "aliases": [
+    "Gamma Leonis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alhena",
+   "aliases": [
+    "Gamma Geminorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alioth",
+   "aliases": [
+    "Epsilon Ursae Majoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alkaid",
+   "aliases": [
+    "Eta Ursae Majoris",
+    "Benetnash",
+    "Benetnasch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Almach",
+   "aliases": [
+    "Gamma Andromedae",
+    "Alamak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alnair",
+   "aliases": [
+    "Alpha Gruis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alphard",
+   "aliases": [
+    "Alpha Hydrae",
+    "Cor Hydrae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alphecca",
+   "aliases": [
+    "Alpha Coronae Borealis",
+    "Gemma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpheratz",
+   "aliases": [
+    "Alpha Andromedae",
+    "Sirrah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ankaa",
+   "aliases": [
+    "Alpha Phoenicis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asterope",
+   "aliases": [
+    "21 Tauri",
+    "Sterope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas",
+   "aliases": [
+    "27 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atria",
+   "aliases": [
+    "Alpha Trianguli Australis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avior",
+   "aliases": [
+    "Epsilon Carinae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caph",
+   "aliases": [
+    "Beta Cassiopeiae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celaeno",
+   "aliases": [
+    "16 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cor Caroli",
+   "aliases": [
+    "Alpha Canum Venaticorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Denebola",
+   "aliases": [
+    "Beta Leonis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diphda",
+   "aliases": [
+    "Beta Ceti",
+    "Deneb Kaitos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electra",
+   "aliases": [
+    "17 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elnath",
+   "aliases": [
+    "Beta Tauri",
+    "Alnath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eltanin",
+   "aliases": [
+    "Gamma Draconis",
+    "Etamin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enif",
+   "aliases": [
+    "Epsilon Pegasi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gacrux",
+   "aliases": [
+    "Gamma Crucis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gomeisa",
+   "aliases": [
+    "Beta Canis Minoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hadar",
+   "aliases": [
+    "Beta Centauri",
+    "Agena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamal",
+   "aliases": [
+    "Alpha Arietis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "51 Pegasi",
+   "aliases": [
+    "Helvetios",
+    "51 Peg"
+   ],
+   "tier": 3,
+   "lore": "In 1995 the first planet around a Sun-like star was found here, a discovery that won the 2019 Nobel Prize in Physics."
+  },
+  {
+   "answer": "Izar",
+   "aliases": [
+    "Epsilon Boötis",
+    "Pulcherrima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaus Australis",
+   "aliases": [
+    "Epsilon Sagittarii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kochab",
+   "aliases": [
+    "Beta Ursae Minoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maia",
+   "aliases": [
+    "20 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Markab",
+   "aliases": [
+    "Alpha Pegasi",
+    "Marchab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megrez",
+   "aliases": [
+    "Delta Ursae Majoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meissa",
+   "aliases": [
+    "Lambda Orionis",
+    "Heka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menkalinan",
+   "aliases": [
+    "Beta Aurigae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menkar",
+   "aliases": [
+    "Alpha Ceti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menkent",
+   "aliases": [
+    "Theta Centauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merak",
+   "aliases": [
+    "Beta Ursae Majoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merope",
+   "aliases": [
+    "23 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miaplacidus",
+   "aliases": [
+    "Beta Carinae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mimosa",
+   "aliases": [
+    "Beta Crucis",
+    "Becrux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mirach",
+   "aliases": [
+    "Beta Andromedae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mirfak",
+   "aliases": [
+    "Alpha Persei",
+    "Mirphak",
+    "Marfak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mirzam",
+   "aliases": [
+    "Beta Canis Majoris",
+    "Murzim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Naos",
+   "aliases": [
+    "Zeta Puppis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nunki",
+   "aliases": [
+    "Sigma Sagittarii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Alpha Pavonis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phecda",
+   "aliases": [
+    "Gamma Ursae Majoris",
+    "Phad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pleione",
+   "aliases": [
+    "28 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polaris Australis",
+   "aliases": [
+    "Sigma Octantis",
+    "South Star",
+    "South Pole Star",
+    "Southern Pole Star"
+   ],
+   "tier": 3,
+   "lore": "The southern pole star, so faint that it is barely visible to the naked eye."
+  },
+  {
+   "answer": "Epsilon Eridani",
+   "aliases": [
+    "Ran",
+    "Epsilon Eri",
+    "18 Eridani",
+    "Gliese 144"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rasalgethi",
+   "aliases": [
+    "Alpha Herculis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rasalhague",
+   "aliases": [
+    "Alpha Ophiuchi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rigil Kentaurus",
+   "aliases": [
+    "Alpha Centauri A",
+    "Rigil Kent",
+    "Rigel Kentaurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruchbah",
+   "aliases": [
+    "Delta Cassiopeiae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sadr",
+   "aliases": [
+    "Gamma Cygni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saiph",
+   "aliases": [
+    "Kappa Orionis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sargas",
+   "aliases": [
+    "Theta Scorpii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scheat",
+   "aliases": [
+    "Beta Pegasi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schedar",
+   "aliases": [
+    "Alpha Cassiopeiae",
+    "Shedir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaula",
+   "aliases": [
+    "Lambda Scorpii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suhail",
+   "aliases": [
+    "Lambda Velorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taygeta",
+   "aliases": [
+    "19 Tauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thuban",
+   "aliases": [
+    "Alpha Draconis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toliman",
+   "aliases": [
+    "Alpha Centauri B"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vindemiatrix",
+   "aliases": [
+    "Epsilon Virginis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wezen",
+   "aliases": [
+    "Delta Canis Majoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zubenelgenubi",
+   "aliases": [
+    "Alpha Librae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zubeneschamali",
+   "aliases": [
+    "Beta Librae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garnet Star",
+   "aliases": [
+    "Mu Cephei",
+    "Herschel's Garnet Star",
+    "Erakis"
+   ],
+   "tier": 3,
+   "lore": "William Herschel named it for its deep red colour. It is one of the largest stars visible to the naked eye."
+  },
+  {
+   "answer": "Blaze Star",
+   "aliases": [
+    "T Coronae Borealis",
+    "T CrB",
+    "T Cor Bor"
+   ],
+   "tier": 3,
+   "lore": "A recurring nova. It blazed into naked-eye view in 1866 and again in 1946, eighty years apart."
+  },
+  {
+   "answer": "Lalande 21185",
+   "aliases": [
+    "Gliese 411"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Luyten's Star",
+   "aliases": [
+    "Gliese 273",
+    "Luyten"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Van Maanen's Star",
+   "aliases": [
+    "Van Maanen 2",
+    "Van Maanen",
+    "Gliese 35"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kapteyn's Star",
+   "aliases": [
+    "Gliese 191",
+    "Kapteyn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teegarden's Star",
+   "aliases": [
+    "Teegarden"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ross 128",
+   "aliases": [
+    "FI Virginis",
+    "Gliese 447",
+    "GJ 447"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gliese 581",
+   "aliases": [
+    "GJ 581"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kepler-452",
+   "tier": 4
+  },
+  {
+   "answer": "Kepler-22",
+   "tier": 4
+  },
+  {
+   "answer": "Kepler-186",
+   "tier": 4
+  },
+  {
+   "answer": "K2-18",
+   "tier": 4
+  },
+  {
+   "answer": "Epsilon Indi",
+   "aliases": [
+    "Epsilon Ind",
+    "Gliese 845"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Procyon B",
+   "tier": 4
+  },
+  {
+   "answer": "Pistol Star",
+   "tier": 4
+  },
+  {
+   "answer": "P Cygni",
+   "aliases": [
+    "34 Cygni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rho Cassiopeiae",
+   "aliases": [
+    "Rho Cas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "VV Cephei",
+   "tier": 4
+  },
+  {
+   "answer": "RR Lyrae",
+   "tier": 4
+  },
+  {
+   "answer": "R Coronae Borealis",
+   "aliases": [
+    "R CrB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "T Tauri",
+   "tier": 4
+  },
+  {
+   "answer": "V838 Monocerotis",
+   "aliases": [
+    "V838 Mon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hind's Crimson Star",
+   "aliases": [
+    "R Leporis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crab Pulsar",
+   "aliases": [
+    "PSR B0531+21",
+    "SN 1054"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vela Pulsar",
+   "aliases": [
+    "PSR B0833-45"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "WR 124",
+   "aliases": [
+    "Wolf-Rayet 124"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plaskett's Star",
+   "aliases": [
+    "HR 2422",
+    "Plaskett"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gamma Velorum",
+   "aliases": [
+    "Regor",
+    "Gamma Vel"
+   ],
+   "tier": 4,
+   "lore": "Its nickname Regor is Roger spelt backwards, slipped into Apollo star charts by Gus Grissom for his crewmate Roger Chaffee."
+  },
+  {
+   "answer": "Acamar",
+   "aliases": [
+    "Theta Eridani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Achird",
+   "aliases": [
+    "Eta Cassiopeiae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Acrab",
+   "aliases": [
+    "Beta Scorpii",
+    "Graffias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Acubens",
+   "aliases": [
+    "Alpha Cancri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adhafera",
+   "aliases": [
+    "Zeta Leonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ain",
+   "aliases": [
+    "Epsilon Tauri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Albaldah",
+   "aliases": [
+    "Pi Sagittarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Albali",
+   "aliases": [
+    "Epsilon Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alchiba",
+   "aliases": [
+    "Alpha Corvi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aldhanab",
+   "aliases": [
+    "Gamma Gruis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aldhibah",
+   "aliases": [
+    "Zeta Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alfirk",
+   "aliases": [
+    "Beta Cephei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Algedi",
+   "aliases": [
+    "Alpha Capricorni",
+    "Giedi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Algorab",
+   "aliases": [
+    "Delta Corvi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aljanah",
+   "aliases": [
+    "Epsilon Cygni",
+    "Gienah Cygni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alkalurops",
+   "aliases": [
+    "Mu Boötis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alkarab",
+   "aliases": [
+    "Upsilon Pegasi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alkes",
+   "aliases": [
+    "Alpha Crateris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Almaaz",
+   "aliases": [
+    "Epsilon Aurigae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alnasl",
+   "aliases": [
+    "Gamma Sagittarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alniyat",
+   "aliases": [
+    "Sigma Scorpii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alpherg",
+   "aliases": [
+    "Eta Piscium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alrakis",
+   "aliases": [
+    "Mu Draconis",
+    "Arrakis",
+    "Errakis"
+   ],
+   "tier": 4,
+   "lore": "Its old Arabic name, also spelt Arrakis, is shared by the desert planet of Dune."
+  },
+  {
+   "answer": "Alrescha",
+   "aliases": [
+    "Alpha Piscium",
+    "Alrisha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alsafi",
+   "aliases": [
+    "Sigma Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alsephina",
+   "aliases": [
+    "Delta Velorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alshain",
+   "aliases": [
+    "Beta Aquilae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alshat",
+   "aliases": [
+    "Nu Capricorni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Altais",
+   "aliases": [
+    "Delta Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alterf",
+   "aliases": [
+    "Lambda Leonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aludra",
+   "aliases": [
+    "Eta Canis Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alula Australis",
+   "aliases": [
+    "Xi Ursae Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alula Borealis",
+   "aliases": [
+    "Nu Ursae Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alya",
+   "aliases": [
+    "Theta Serpentis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alzirr",
+   "aliases": [
+    "Xi Geminorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ancha",
+   "aliases": [
+    "Theta Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arkab Posterior",
+   "tier": 4
+  },
+  {
+   "answer": "Arkab Prior",
+   "tier": 4
+  },
+  {
+   "answer": "Arneb",
+   "aliases": [
+    "Alpha Leporis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ascella",
+   "aliases": [
+    "Zeta Sagittarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asellus Australis",
+   "aliases": [
+    "Delta Cancri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asellus Borealis",
+   "aliases": [
+    "Gamma Cancri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ashlesha",
+   "aliases": [
+    "Epsilon Hydrae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aspidiske",
+   "aliases": [
+    "Iota Carinae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atik",
+   "aliases": [
+    "Omicron Persei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Azha",
+   "aliases": [
+    "Eta Eridani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Azmidi",
+   "aliases": [
+    "Xi Puppis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Baten Kaitos",
+   "aliases": [
+    "Zeta Ceti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bharani",
+   "aliases": [
+    "41 Arietis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Biham",
+   "aliases": [
+    "Theta Pegasi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Botein",
+   "aliases": [
+    "Delta Arietis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brachium",
+   "aliases": [
+    "Sigma Librae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cebalrai",
+   "aliases": [
+    "Beta Ophiuchi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chara",
+   "aliases": [
+    "Beta Canum Venaticorum",
+    "Asterion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chertan",
+   "aliases": [
+    "Theta Leonis",
+    "Chort"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Copernicus",
+   "aliases": [
+    "55 Cancri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cursa",
+   "aliases": [
+    "Beta Eridani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dabih",
+   "aliases": [
+    "Beta Capricorni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deneb Algedi",
+   "aliases": [
+    "Delta Capricorni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diadem",
+   "aliases": [
+    "Alpha Comae Berenices"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dschubba",
+   "aliases": [
+    "Delta Scorpii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dziban",
+   "aliases": [
+    "Psi1 Draconis",
+    "Psi Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Edasich",
+   "aliases": [
+    "Iota Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Errai",
+   "aliases": [
+    "Gamma Cephei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fawaris",
+   "aliases": [
+    "Delta Cygni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fumalsamakah",
+   "aliases": [
+    "Beta Piscium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Furud",
+   "aliases": [
+    "Zeta Canis Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geminga",
+   "tier": 4,
+   "lore": "A pulsar whose name is said to mean 'it's not there' in Milanese dialect, as well as standing for 'Gemini gamma-ray source'."
+  },
+  {
+   "answer": "Giausar",
+   "aliases": [
+    "Lambda Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gienah",
+   "aliases": [
+    "Gamma Corvi",
+    "Gienah Corvi",
+    "Gienah Ghurab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ginan",
+   "aliases": [
+    "Epsilon Crucis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grumium",
+   "aliases": [
+    "Xi Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haedus",
+   "aliases": [
+    "Eta Aurigae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hassaleh",
+   "aliases": [
+    "Iota Aurigae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heze",
+   "aliases": [
+    "Zeta Virginis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Homam",
+   "aliases": [
+    "Zeta Pegasi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Iklil",
+   "aliases": [
+    "Rho Scorpii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Imai",
+   "aliases": [
+    "Delta Crucis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jabbah",
+   "aliases": [
+    "Nu Scorpii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaffaljidhma",
+   "aliases": [
+    "Gamma Ceti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaus Borealis",
+   "aliases": [
+    "Lambda Sagittarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaus Media",
+   "aliases": [
+    "Delta Sagittarii",
+    "Kaus Meridionalis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Keid",
+   "aliases": [
+    "40 Eridani A",
+    "Omicron2 Eridani",
+    "40 Eridani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kitalpha",
+   "aliases": [
+    "Alpha Equulei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kornephoros",
+   "aliases": [
+    "Beta Herculis",
+    "Rutilicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kraz",
+   "aliases": [
+    "Beta Corvi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kurhah",
+   "aliases": [
+    "Xi Cephei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "La Superba",
+   "aliases": [
+    "Y Canum Venaticorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lesath",
+   "aliases": [
+    "Upsilon Scorpii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maasym",
+   "aliases": [
+    "Lambda Herculis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mahasim",
+   "aliases": [
+    "Theta Aurigae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marfik",
+   "aliases": [
+    "Lambda Ophiuchi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Markeb",
+   "aliases": [
+    "Kappa Velorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Matar",
+   "aliases": [
+    "Eta Pegasi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mebsuta",
+   "aliases": [
+    "Epsilon Geminorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mekbuda",
+   "aliases": [
+    "Zeta Geminorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Menkib",
+   "aliases": [
+    "Xi Persei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meridiana",
+   "aliases": [
+    "Alpha Coronae Australis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mesarthim",
+   "aliases": [
+    "Gamma Arietis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Minchir",
+   "aliases": [
+    "Sigma Hydrae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Minelauva",
+   "aliases": [
+    "Delta Virginis",
+    "Auva"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Miram",
+   "aliases": [
+    "Eta Persei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Misam",
+   "aliases": [
+    "Kappa Persei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mothallah",
+   "aliases": [
+    "Alpha Trianguli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muliphein",
+   "aliases": [
+    "Gamma Canis Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muphrid",
+   "aliases": [
+    "Eta Boötis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muscida",
+   "aliases": [
+    "Omicron Ursae Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nashira",
+   "aliases": [
+    "Gamma Capricorni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nekkar",
+   "aliases": [
+    "Beta Boötis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nihal",
+   "aliases": [
+    "Beta Leporis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nusakan",
+   "aliases": [
+    "Beta Coronae Borealis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Okab",
+   "aliases": [
+    "Zeta Aquilae",
+    "Deneb el Okab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phact",
+   "aliases": [
+    "Alpha Columbae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pherkad",
+   "aliases": [
+    "Gamma Ursae Minoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porrima",
+   "aliases": [
+    "Gamma Virginis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prima Hyadum",
+   "aliases": [
+    "Gamma Tauri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Propus",
+   "aliases": [
+    "Eta Geminorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rana",
+   "aliases": [
+    "Delta Eridani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rasalas",
+   "aliases": [
+    "Mu Leonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rastaban",
+   "aliases": [
+    "Beta Draconis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Revati",
+   "aliases": [
+    "Zeta Piscium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rotanev",
+   "aliases": [
+    "Beta Delphini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rukbat",
+   "aliases": [
+    "Alpha Sagittarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sabik",
+   "aliases": [
+    "Eta Ophiuchi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saclateni",
+   "aliases": [
+    "Zeta Aurigae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sadachbia",
+   "aliases": [
+    "Gamma Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sadalbari",
+   "aliases": [
+    "Mu Pegasi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sadalmelik",
+   "aliases": [
+    "Alpha Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sadalsuud",
+   "aliases": [
+    "Beta Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salm",
+   "aliases": [
+    "Tau Pegasi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sarin",
+   "aliases": [
+    "Delta Herculis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Secunda Hyadum",
+   "aliases": [
+    "Delta1 Tauri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Segin",
+   "aliases": [
+    "Epsilon Cassiopeiae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seginus",
+   "aliases": [
+    "Gamma Boötis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheliak",
+   "aliases": [
+    "Beta Lyrae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheratan",
+   "aliases": [
+    "Beta Arietis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Situla",
+   "aliases": [
+    "Kappa Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skat",
+   "aliases": [
+    "Delta Aquarii",
+    "Scheat Aquarii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sualocin",
+   "aliases": [
+    "Alpha Delphini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Subra",
+   "aliases": [
+    "Omicron Leonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sulafat",
+   "aliases": [
+    "Gamma Lyrae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Syrma",
+   "aliases": [
+    "Iota Virginis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Talitha",
+   "aliases": [
+    "Iota Ursae Majoris",
+    "Dnoces"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tania Australis",
+   "aliases": [
+    "Mu Ursae Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tania Borealis",
+   "aliases": [
+    "Lambda Ursae Majoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tarazed",
+   "aliases": [
+    "Gamma Aquilae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tarf",
+   "aliases": [
+    "Beta Cancri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tejat",
+   "aliases": [
+    "Mu Geminorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tianguan",
+   "aliases": [
+    "Zeta Tauri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Titawin",
+   "aliases": [
+    "Upsilon Andromedae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Torcular",
+   "aliases": [
+    "Omicron Piscium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tureis",
+   "aliases": [
+    "Rho Puppis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ukdah",
+   "aliases": [
+    "Iota Hydrae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Unukalhai",
+   "aliases": [
+    "Alpha Serpentis",
+    "Cor Serpentis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wasat",
+   "aliases": [
+    "Delta Geminorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wazn",
+   "aliases": [
+    "Beta Columbae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yed Posterior",
+   "aliases": [
+    "Epsilon Ophiuchi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yed Prior",
+   "aliases": [
+    "Delta Ophiuchi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yildun",
+   "aliases": [
+    "Delta Ursae Minoris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zaniah",
+   "aliases": [
+    "Eta Virginis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zaurak",
+   "aliases": [
+    "Gamma Eridani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zavijava",
+   "aliases": [
+    "Beta Virginis",
+    "Zavijah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zosma",
+   "aliases": [
+    "Delta Leonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zubenelhakrabi",
+   "aliases": [
+    "Gamma Librae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gamma Cassiopeiae",
+   "aliases": [
+    "Tiansi",
+    "Navi",
+    "Gamma Cas"
+   ],
+   "tier": 4,
+   "lore": "Astronaut Gus Grissom nicknamed it Navi: Ivan, his middle name, spelt backwards."
+  },
+  {
+   "answer": "Epsilon Lyrae",
+   "aliases": [
+    "Double Double",
+    "Double Double star",
+    "Epsilon Lyr"
+   ],
+   "tier": 4,
+   "lore": "The Double Double: sharp eyes split it in two, and a small telescope splits each of those in two again."
+  },
+  {
+   "answer": "Ross 154",
+   "aliases": [
+    "V1216 Sagittarii",
+    "Gliese 729"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ross 248",
+   "aliases": [
+    "HH Andromedae",
+    "Gliese 905"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 1061",
+   "tier": 5
+  },
+  {
+   "answer": "Luyten 726-8",
+   "aliases": [
+    "UV Ceti",
+    "BL Ceti",
+    "Gliese 65"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "YZ Ceti",
+   "tier": 5
+  },
+  {
+   "answer": "Struve 2398",
+   "aliases": [
+    "Gliese 725"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Groombridge 34",
+   "aliases": [
+    "Gliese 15"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacaille 9352",
+   "aliases": [
+    "Gliese 887"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacaille 8760",
+   "aliases": [
+    "AX Microscopii",
+    "Gliese 825"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kruger 60",
+   "aliases": [
+    "Gliese 860"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wolf 1061",
+   "aliases": [
+    "Gliese 628"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "EZ Aquarii",
+   "tier": 5
+  },
+  {
+   "answer": "DX Cancri",
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 667 C",
+   "aliases": [
+    "Gliese 667"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 876",
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 710",
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 12",
+   "tier": 5
+  },
+  {
+   "answer": "Scholz's Star",
+   "aliases": [
+    "Scholz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "LHS 1140",
+   "tier": 5
+  },
+  {
+   "answer": "TOI-700",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-16",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-90",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-62",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-442",
+   "tier": 5
+  },
+  {
+   "answer": "HR 8799",
+   "tier": 5
+  },
+  {
+   "answer": "HD 209458",
+   "tier": 5
+  },
+  {
+   "answer": "HD 189733",
+   "tier": 5
+  },
+  {
+   "answer": "WASP-12",
+   "tier": 5
+  },
+  {
+   "answer": "AU Microscopii",
+   "aliases": [
+    "AU Mic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "18 Scorpii",
+   "tier": 5
+  },
+  {
+   "answer": "40 Eridani B",
+   "tier": 5
+  },
+  {
+   "answer": "BPM 37093",
+   "aliases": [
+    "Lucy",
+    "Diamond Star"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "WOH G64",
+   "tier": 5
+  },
+  {
+   "answer": "Westerlund 1-26",
+   "aliases": [
+    "W26"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "KY Cygni",
+   "tier": 5
+  },
+  {
+   "answer": "NML Cygni",
+   "tier": 5
+  },
+  {
+   "answer": "HR 5171",
+   "tier": 5
+  },
+  {
+   "answer": "RW Cephei",
+   "tier": 5
+  },
+  {
+   "answer": "LBV 1806-20",
+   "tier": 5
+  },
+  {
+   "answer": "Chi Cygni",
+   "tier": 5
+  },
+  {
+   "answer": "W Ursae Majoris",
+   "tier": 5
+  },
+  {
+   "answer": "FU Orionis",
+   "tier": 5
+  },
+  {
+   "answer": "Zeta Ophiuchi",
+   "tier": 5
+  },
+  {
+   "answer": "WR 104",
+   "tier": 5
+  },
+  {
+   "answer": "WR 140",
+   "tier": 5
+  },
+  {
+   "answer": "HDE 226868",
+   "tier": 5
+  },
+  {
+   "answer": "SS 433",
+   "tier": 5
+  },
+  {
+   "answer": "Sakurai's Object",
+   "aliases": [
+    "V4334 Sagittarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Babcock's Star",
+   "aliases": [
+    "HD 215441"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PSR B1919+21",
+   "aliases": [
+    "CP 1919",
+    "LGM-1"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hulse-Taylor Pulsar",
+   "aliases": [
+    "PSR B1913+16",
+    "Hulse-Taylor Binary"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SGR 1806-20",
+   "tier": 5
+  },
+  {
+   "answer": "RX J1856.5-3754",
+   "tier": 5
+  },
+  {
+   "answer": "Double Pulsar",
+   "aliases": [
+    "PSR J0737-3039"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tycho's Star",
+   "aliases": [
+    "Tycho's Supernova",
+    "Tycho's Nova",
+    "SN 1572",
+    "B Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kepler's Star",
+   "aliases": [
+    "Kepler's Supernova",
+    "Kepler's Nova",
+    "SN 1604",
+    "Kepler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sanduleak -69 202",
+   "aliases": [
+    "SN 1987A",
+    "Sanduleak",
+    "Supernova 1987A"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Earendel",
+   "aliases": [
+    "WHL0137-LS"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Absolutno",
+   "tier": 5
+  },
+  {
+   "answer": "Adhil",
+   "aliases": [
+    "Xi Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ainalrami",
+   "aliases": [
+    "Nu1 Sagittarii",
+    "Nu Sagittarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aladfar",
+   "aliases": [
+    "Eta Lyrae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alasia",
+   "tier": 5
+  },
+  {
+   "answer": "Aldulfin",
+   "tier": 5
+  },
+  {
+   "answer": "Alkaphrah",
+   "aliases": [
+    "Kappa Ursae Majoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alruba",
+   "tier": 5
+  },
+  {
+   "answer": "Alsciaukat",
+   "aliases": [
+    "31 Lyncis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amadioha",
+   "tier": 5
+  },
+  {
+   "answer": "Amansinaya",
+   "tier": 5
+  },
+  {
+   "answer": "Anadolu",
+   "tier": 5
+  },
+  {
+   "answer": "Angetenar",
+   "aliases": [
+    "Tau2 Eridani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aniara",
+   "tier": 5
+  },
+  {
+   "answer": "Anser",
+   "tier": 5
+  },
+  {
+   "answer": "Arcalis",
+   "tier": 5
+  },
+  {
+   "answer": "Atakoraka",
+   "tier": 5
+  },
+  {
+   "answer": "Athebyne",
+   "tier": 5
+  },
+  {
+   "answer": "Axolotl",
+   "tier": 5
+  },
+  {
+   "answer": "Ayeyarwady",
+   "tier": 5
+  },
+  {
+   "answer": "Azelfafage",
+   "tier": 5
+  },
+  {
+   "answer": "Baekdu",
+   "tier": 5
+  },
+  {
+   "answer": "Beemim",
+   "aliases": [
+    "Upsilon3 Eridani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beid",
+   "aliases": [
+    "Omicron1 Eridani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Belel",
+   "tier": 5
+  },
+  {
+   "answer": "Belenos",
+   "tier": 5
+  },
+  {
+   "answer": "Berehynia",
+   "tier": 5
+  },
+  {
+   "answer": "Bibha",
+   "tier": 5
+  },
+  {
+   "answer": "Bosona",
+   "tier": 5
+  },
+  {
+   "answer": "Bubup",
+   "tier": 5
+  },
+  {
+   "answer": "Buna",
+   "tier": 5
+  },
+  {
+   "answer": "Bunda",
+   "aliases": [
+    "Xi Aquarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Castula",
+   "aliases": [
+    "Upsilon2 Cassiopeiae",
+    "Upsilon Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ceibo",
+   "tier": 5
+  },
+  {
+   "answer": "Cervantes",
+   "aliases": [
+    "Mu Arae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chalawan",
+   "aliases": [
+    "47 Ursae Majoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chamukuy",
+   "aliases": [
+    "Theta2 Tauri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chaophraya",
+   "tier": 5
+  },
+  {
+   "answer": "Chason",
+   "tier": 5
+  },
+  {
+   "answer": "Chechia",
+   "tier": 5
+  },
+  {
+   "answer": "Citadelle",
+   "tier": 5
+  },
+  {
+   "answer": "Citala",
+   "tier": 5
+  },
+  {
+   "answer": "Cocibolca",
+   "tier": 5
+  },
+  {
+   "answer": "Cujam",
+   "tier": 5
+  },
+  {
+   "answer": "Dalim",
+   "aliases": [
+    "Alpha Fornacis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dingolay",
+   "tier": 5
+  },
+  {
+   "answer": "Diwo",
+   "tier": 5
+  },
+  {
+   "answer": "Diya",
+   "tier": 5
+  },
+  {
+   "answer": "Dofida",
+   "tier": 5
+  },
+  {
+   "answer": "Dombay",
+   "tier": 5
+  },
+  {
+   "answer": "Ebla",
+   "tier": 5
+  },
+  {
+   "answer": "Elgafar",
+   "aliases": [
+    "Phi Virginis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elkurud",
+   "aliases": [
+    "Theta Columbae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emiw",
+   "tier": 5
+  },
+  {
+   "answer": "Fafnir",
+   "aliases": [
+    "42 Draconis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fang",
+   "aliases": [
+    "Pi Scorpii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Felis",
+   "tier": 5
+  },
+  {
+   "answer": "Felixvarela",
+   "tier": 5
+  },
+  {
+   "answer": "Flegetonte",
+   "tier": 5
+  },
+  {
+   "answer": "Formosa",
+   "tier": 5
+  },
+  {
+   "answer": "Franz",
+   "tier": 5
+  },
+  {
+   "answer": "Fulu",
+   "aliases": [
+    "Zeta Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Funi",
+   "tier": 5
+  },
+  {
+   "answer": "Fuyue",
+   "tier": 5
+  },
+  {
+   "answer": "Gakyid",
+   "tier": 5
+  },
+  {
+   "answer": "Gloas",
+   "tier": 5
+  },
+  {
+   "answer": "Gudja",
+   "aliases": [
+    "Kappa Serpentis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gumala",
+   "tier": 5
+  },
+  {
+   "answer": "Guniibuu",
+   "aliases": [
+    "36 Ophiuchi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hatysa",
+   "aliases": [
+    "Iota Orionis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hoggar",
+   "tier": 5
+  },
+  {
+   "answer": "Horna",
+   "tier": 5
+  },
+  {
+   "answer": "Hunahpu",
+   "tier": 5
+  },
+  {
+   "answer": "Hunor",
+   "tier": 5
+  },
+  {
+   "answer": "Illyrian",
+   "tier": 5
+  },
+  {
+   "answer": "Inquill",
+   "tier": 5
+  },
+  {
+   "answer": "Intan",
+   "tier": 5
+  },
+  {
+   "answer": "Intercrus",
+   "aliases": [
+    "41 Lyncis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Irena",
+   "tier": 5
+  },
+  {
+   "answer": "Itonda",
+   "tier": 5
+  },
+  {
+   "answer": "Jishui",
+   "aliases": [
+    "Omicron Geminorum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalausi",
+   "tier": 5
+  },
+  {
+   "answer": "Kamuy",
+   "tier": 5
+  },
+  {
+   "answer": "Kang",
+   "aliases": [
+    "Kappa Virginis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karaka",
+   "tier": 5
+  },
+  {
+   "answer": "Kaveh",
+   "tier": 5
+  },
+  {
+   "answer": "Khambalia",
+   "aliases": [
+    "Lambda Virginis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Koeia",
+   "tier": 5
+  },
+  {
+   "answer": "Koit",
+   "tier": 5
+  },
+  {
+   "answer": "Larawag",
+   "aliases": [
+    "Epsilon Scorpii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lerna",
+   "tier": 5
+  },
+  {
+   "answer": "Libertas",
+   "aliases": [
+    "Xi Aquilae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lich",
+   "aliases": [
+    "PSR B1257+12"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liesma",
+   "tier": 5
+  },
+  {
+   "answer": "Lilii Borea",
+   "aliases": [
+    "39 Arietis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lionrock",
+   "tier": 5
+  },
+  {
+   "answer": "Lucilinburhuc",
+   "tier": 5
+  },
+  {
+   "answer": "Lusitania",
+   "tier": 5
+  },
+  {
+   "answer": "Macondo",
+   "tier": 5
+  },
+  {
+   "answer": "Mago",
+   "tier": 5
+  },
+  {
+   "answer": "Mahsati",
+   "tier": 5
+  },
+  {
+   "answer": "Malmok",
+   "tier": 5
+  },
+  {
+   "answer": "Marohu",
+   "tier": 5
+  },
+  {
+   "answer": "Marsic",
+   "aliases": [
+    "Kappa Herculis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mazaalai",
+   "tier": 5
+  },
+  {
+   "answer": "Meleph",
+   "aliases": [
+    "Epsilon Cancri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Merga",
+   "aliases": [
+    "38 Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moldoveanu",
+   "tier": 5
+  },
+  {
+   "answer": "Monch",
+   "tier": 5
+  },
+  {
+   "answer": "Montuno",
+   "tier": 5
+  },
+  {
+   "answer": "Morava",
+   "tier": 5
+  },
+  {
+   "answer": "Moriah",
+   "tier": 5
+  },
+  {
+   "answer": "Mouhoun",
+   "tier": 5
+  },
+  {
+   "answer": "Mpingo",
+   "tier": 5
+  },
+  {
+   "answer": "Musica",
+   "aliases": [
+    "18 Delphini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muspelheim",
+   "tier": 5
+  },
+  {
+   "answer": "Nahn",
+   "tier": 5
+  },
+  {
+   "answer": "Naledi",
+   "tier": 5
+  },
+  {
+   "answer": "Nasti",
+   "tier": 5
+  },
+  {
+   "answer": "Natasha",
+   "tier": 5
+  },
+  {
+   "answer": "Nembus",
+   "aliases": [
+    "51 Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nenque",
+   "tier": 5
+  },
+  {
+   "answer": "Nervia",
+   "tier": 5
+  },
+  {
+   "answer": "Nganurganity",
+   "aliases": [
+    "Sigma Canis Majoris",
+    "Unurgunite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nikawiy",
+   "tier": 5
+  },
+  {
+   "answer": "Nosaxa",
+   "tier": 5
+  },
+  {
+   "answer": "Nushagak",
+   "tier": 5
+  },
+  {
+   "answer": "Nyamien",
+   "tier": 5
+  },
+  {
+   "answer": "Ogma",
+   "tier": 5
+  },
+  {
+   "answer": "Paikauhale",
+   "aliases": [
+    "Tau Scorpii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parumleo",
+   "tier": 5
+  },
+  {
+   "answer": "Petra",
+   "tier": 5
+  },
+  {
+   "answer": "Phoenicia",
+   "tier": 5
+  },
+  {
+   "answer": "Piautos",
+   "tier": 5
+  },
+  {
+   "answer": "Pincoya",
+   "tier": 5
+  },
+  {
+   "answer": "Pipirima",
+   "aliases": [
+    "Mu2 Scorpii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pipoltr",
+   "tier": 5
+  },
+  {
+   "answer": "Poerava",
+   "tier": 5
+  },
+  {
+   "answer": "Polis",
+   "aliases": [
+    "Mu Sagittarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Praecipua",
+   "aliases": [
+    "46 Leonis Minoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rapeto",
+   "tier": 5
+  },
+  {
+   "answer": "Rosaliadecastro",
+   "tier": 5
+  },
+  {
+   "answer": "Sagarmatha",
+   "tier": 5
+  },
+  {
+   "answer": "Samaya",
+   "tier": 5
+  },
+  {
+   "answer": "Sansuna",
+   "tier": 5
+  },
+  {
+   "answer": "Sceptrum",
+   "aliases": [
+    "53 Eridani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sham",
+   "aliases": [
+    "Alpha Sagittae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shama",
+   "tier": 5
+  },
+  {
+   "answer": "Sharjah",
+   "tier": 5
+  },
+  {
+   "answer": "Sika",
+   "tier": 5
+  },
+  {
+   "answer": "Solaris",
+   "tier": 5
+  },
+  {
+   "answer": "Sterrennacht",
+   "tier": 5
+  },
+  {
+   "answer": "Stribor",
+   "tier": 5
+  },
+  {
+   "answer": "Tabit",
+   "aliases": [
+    "Pi3 Orionis",
+    "Pi Orionis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taika",
+   "tier": 5
+  },
+  {
+   "answer": "Taiyangshou",
+   "tier": 5
+  },
+  {
+   "answer": "Taiyi",
+   "tier": 5
+  },
+  {
+   "answer": "Tangra",
+   "tier": 5
+  },
+  {
+   "answer": "Tapecue",
+   "tier": 5
+  },
+  {
+   "answer": "Tegmine",
+   "aliases": [
+    "Zeta1 Cancri",
+    "Zeta Cancri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Terebellum",
+   "aliases": [
+    "Omega Sagittarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tevel",
+   "tier": 5
+  },
+  {
+   "answer": "Theemin",
+   "aliases": [
+    "Upsilon2 Eridani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiaki",
+   "aliases": [
+    "Beta Gruis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tianyi",
+   "tier": 5
+  },
+  {
+   "answer": "Timir",
+   "tier": 5
+  },
+  {
+   "answer": "Tislit",
+   "tier": 5
+  },
+  {
+   "answer": "Tojil",
+   "tier": 5
+  },
+  {
+   "answer": "Tonatiuh",
+   "aliases": [
+    "HD 104985"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuiren",
+   "tier": 5
+  },
+  {
+   "answer": "Tupa",
+   "tier": 5
+  },
+  {
+   "answer": "Tupi",
+   "tier": 5
+  },
+  {
+   "answer": "Uklun",
+   "tier": 5
+  },
+  {
+   "answer": "Uruk",
+   "tier": 5
+  },
+  {
+   "answer": "Veritate",
+   "aliases": [
+    "14 Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wurren",
+   "aliases": [
+    "Zeta Phoenicis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xamidimura",
+   "aliases": [
+    "Mu1 Scorpii",
+    "Mu Scorpii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xihe",
+   "tier": 5
+  },
+  {
+   "answer": "Xuange",
+   "aliases": [
+    "Lambda Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zhang",
+   "aliases": [
+    "Upsilon1 Hydrae",
+    "Upsilon Hydrae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zibal",
+   "aliases": [
+    "Zeta Eridani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orkaria",
+   "aliases": [
+    "Gliese 1214",
+    "GJ 1214"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaewkosin",
+   "aliases": [
+    "Gliese 3470",
+    "GJ 3470"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Añañuca",
+   "aliases": [
+    "Gliese 367",
+    "GJ 367"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Noquisi",
+   "aliases": [
+    "Gliese 436",
+    "GJ 436"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gar",
+   "aliases": [
+    "Gliese 486",
+    "GJ 486"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Komondor",
+   "aliases": [
+    "HAT-P-12"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guahayona",
+   "aliases": [
+    "HAT-P-26"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zembra",
+   "aliases": [
+    "HATS-72"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aiolos",
+   "aliases": [
+    "HD 95086"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Matza",
+   "aliases": [
+    "HIP 65426"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Danfeng",
+   "aliases": [
+    "L 168-9"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Batsũ̀",
+   "aliases": [
+    "LHS 3844"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uúba",
+   "aliases": [
+    "LTT 9779"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dilmun",
+   "aliases": [
+    "WASP-121"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Filetdor",
+   "aliases": [
+    "WASP-166"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wattle",
+   "aliases": [
+    "WASP-19"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gnomon",
+   "aliases": [
+    "WASP-43"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kosjenka",
+   "aliases": [
+    "WASP-63"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wouri",
+   "aliases": [
+    "WASP-69"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maru",
+   "aliases": [
+    "WD 0806-661"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antinous",
+   "aliases": [
+    "Theta Aquilae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bake-eo",
+   "aliases": [
+    "Gamma Ophiuchi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hoerikwaggo",
+   "aliases": [
+    "Alpha Mensae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lang-Exster",
+   "aliases": [
+    "Alpha Tucanae",
+    "Lang",
+    "Exster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leepwal",
+   "aliases": [
+    "Zeta Centauri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phyllon Kissinou",
+   "aliases": [
+    "23 Comae Berenices",
+    "Phyllon",
+    "Kissinou"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pipit",
+   "aliases": [
+    "HR 2451"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rhombus",
+   "aliases": [
+    "Alpha Reticuli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Safina",
+   "aliases": [
+    "88 Aquarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shaomin",
+   "aliases": [
+    "Rho Leonis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solitaire",
+   "aliases": [
+    "58 Hydrae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stellio",
+   "aliases": [
+    "Alpha Lacertae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tengshe",
+   "aliases": [
+    "V424 Lacertae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tianfu",
+   "aliases": [
+    "Tau Aquilae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uridim",
+   "aliases": [
+    "Alpha Lupi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xami",
+   "aliases": [
+    "Alpha Circini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yunü",
+   "aliases": [
+    "31 Leonis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zhou",
+   "aliases": [
+    "Beta Serpentis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alaybasan",
+   "aliases": [
+    "Beta Trianguli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Áldu",
+   "aliases": [
+    "Epsilon Persei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alfarasalkamil",
+   "aliases": [
+    "Omicron Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apamvatsa",
+   "aliases": [
+    "74 Virginis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apdu",
+   "aliases": [
+    "Gamma Trianguli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bagu",
+   "aliases": [
+    "Delta Aurigae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bodu",
+   "aliases": [
+    "95 Herculis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cexing",
+   "aliases": [
+    "Kappa Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Custos",
+   "aliases": [
+    "BE Camelopardalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dajiangjunbei",
+   "aliases": [
+    "Phi Persei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deltoton",
+   "aliases": [
+    "Delta Trianguli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gang",
+   "aliases": [
+    "50 Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heng",
+   "aliases": [
+    "Nu Centauri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Honores",
+   "aliases": [
+    "7 Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Huagai",
+   "aliases": [
+    "Iota Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hydor",
+   "aliases": [
+    "2 Ceti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Junnanmen",
+   "aliases": [
+    "Phi Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaffalmusalsala",
+   "aliases": [
+    "Kappa Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kamelos",
+   "aliases": [
+    "HR 2363"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kui",
+   "aliases": [
+    "Eta Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kulou",
+   "aliases": [
+    "Iota Centauri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paradys",
+   "aliases": [
+    "Alpha Apodis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quadrans",
+   "aliases": [
+    "44 Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ramus",
+   "aliases": [
+    "102 Herculis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rangifer",
+   "aliases": [
+    "49 Cassiopeiae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rasalnaqa",
+   "aliases": [
+    "Iota Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sarvvis",
+   "aliases": [
+    "Delta Persei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shangcheng",
+   "aliases": [
+    "HR 932"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shangwei",
+   "aliases": [
+    "HR 2209"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shaowei",
+   "aliases": [
+    "Gamma Camelopardalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shatabhisha",
+   "aliases": [
+    "Lambda Aquarii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shengong",
+   "aliases": [
+    "HR 6298"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shimu",
+   "aliases": [
+    "Zeta Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarandus",
+   "aliases": [
+    "2 Ursae Minoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Triminus",
+   "aliases": [
+    "6 Trianguli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tusizuo",
+   "aliases": [
+    "109 Herculis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Udkadua",
+   "aliases": [
+    "Lambda Andromedae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 229",
+   "aliases": [
+    "Gliese 229 A",
+    "GJ 229",
+    "GJ 229 A"
+   ],
+   "tier": 5,
+   "lore": "A red dwarf whose companion Gliese 229 B, found in 1995, was one of the first known brown dwarfs. In 2024 that companion turned out to be twins."
+  },
+  {
+   "answer": "Kappa Scorpii",
+   "aliases": [
+    "Girtab",
+    "Kappa Sco"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tyl",
+   "aliases": [
+    "Epsilon Draconis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zeta Herculis",
+   "tier": 5
+  },
+  {
+   "answer": "Algenubi",
+   "aliases": [
+    "Epsilon Leonis",
+    "Ras Elased Australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nova Persei 1901",
+   "aliases": [
+    "GK Persei",
+    "Nova Persei"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "U Geminorum",
+   "aliases": [
+    "U Gem"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eta Aquilae",
+   "aliases": [
+    "Eta Aql"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sigma Orionis",
+   "tier": 5
+  },
+  {
+   "answer": "Theta1 Orionis C",
+   "aliases": [
+    "Theta1 Ori C"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "VX Sagittarii",
+   "tier": 5
+  },
+  {
+   "answer": "Delta Pavonis",
+   "tier": 5
+  },
+  {
+   "answer": "Groombridge 1830",
+   "aliases": [
+    "Argelander's Star",
+    "Gliese 451"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Groombridge 1618",
+   "aliases": [
+    "Gliese 380"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Van Biesbroeck's Star",
+   "aliases": [
+    "VB 10",
+    "Gliese 752 B"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scorpius X-1",
+   "aliases": [
+    "Sco X-1"
+   ],
+   "tier": 5,
+   "lore": "The first X-ray source found beyond the Solar System, in 1962. In X-rays it is still the brightest thing in the sky after the Sun."
+  },
+  {
+   "answer": "SN 1006",
+   "aliases": [
+    "Supernova 1006"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SN 185",
+   "aliases": [
+    "Supernova 185"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "R Doradus",
+   "tier": 5,
+   "lore": "After the Sun, the star that looks widest from Earth."
+  },
+  {
+   "answer": "RS Ophiuchi",
+   "aliases": [
+    "RS Oph"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Cygni",
+   "tier": 5
+  },
+  {
+   "answer": "S Doradus",
+   "tier": 5
+  },
+  {
+   "answer": "AG Carinae",
+   "tier": 5
+  },
+  {
+   "answer": "Delta Scuti",
+   "tier": 5
+  },
+  {
+   "answer": "HL Tauri",
+   "aliases": [
+    "HL Tau"
+   ],
+   "tier": 5,
+   "lore": "A newborn star whose dusty disc, pictured in 2014, showed rings and gaps that young planets may be clearing."
+  },
+  {
+   "answer": "TW Hydrae",
+   "aliases": [
+    "TW Hya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "PDS 70",
+   "tier": 5
+  },
+  {
+   "answer": "Icarus",
+   "aliases": [
+    "MACS J1149 Lensed Star 1",
+    "MACS J1149+2223 Lensed Star 1"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beta Hydri",
+   "tier": 5
+  },
+  {
+   "answer": "82 Eridani",
+   "tier": 5
+  },
+  {
+   "answer": "70 Ophiuchi",
+   "tier": 5
+  },
+  {
+   "answer": "16 Cygni",
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 445",
+   "tier": 5
+  },
+  {
+   "answer": "Gliese 832",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-10",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-11",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-47",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-444",
+   "tier": 5
+  },
+  {
+   "answer": "Kepler-1649",
+   "tier": 5
+  },
+  {
+   "answer": "Cygnus OB2-12",
+   "tier": 5
+  },
+  {
+   "answer": "WR 102",
+   "tier": 5
+  },
+  {
+   "answer": "Kronos",
+   "aliases": [
+    "HD 240430"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Krios",
+   "aliases": [
+    "HD 240429"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calvera",
+   "aliases": [
+    "1RXS J141256.0+792204",
+    "PSR J1412+7922"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stella Ludoviciana",
+   "aliases": [
+    "Sidus Ludovicianum",
+    "Ludwig's Star",
+    "HD 116798"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pherkad Minor",
+   "aliases": [
+    "11 Ursae Minoris",
+    "11 UMi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maenalus",
+   "aliases": [
+    "109 Virginis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alrumh",
+   "aliases": [
+    "34 Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Genghe",
+   "aliases": [
+    "Sigma Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalasungsang",
+   "aliases": [
+    "Rho Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qigong",
+   "aliases": [
+    "Delta Boötis A",
+    "Delta Boötis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tepiamenit",
+   "tier": 5
+  },
+  {
+   "answer": "Sapaki",
+   "aliases": [
+    "WR 67a"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bajamar Star",
+   "aliases": [
+    "2MASS J20555125+4352246"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Holoea",
+   "aliases": [
+    "IRAS 05327+3404"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paloma",
+   "aliases": [
+    "2MASS J05243042+4244506"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ping",
+   "aliases": [
+    "Epsilon Leporis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bade",
+   "aliases": [
+    "Mu Leporis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Darlugal",
+   "aliases": [
+    "Zeta Leporis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Udang",
+   "tier": 5
+  },
+  {
+   "answer": "Gaja",
+   "aliases": [
+    "Tau Tauri Aa",
+    "Tau Tauri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lumbung",
+   "aliases": [
+    "CH Crucis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yuyu",
+   "tier": 5
+  },
+  {
+   "answer": "Naga",
+   "aliases": [
+    "Gamma Hydrae A",
+    "Gamma Hydrae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tonglingxing",
+   "aliases": [
+    "HIP 33694"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Przybylski's Star",
+   "aliases": [
+    "HD 101065",
+    "Przybylski",
+    "Pryzbylski's Star"
+   ],
+   "tier": 6,
+   "lore": "Its light shows rare elements, perhaps even short-lived radioactive ones. Some have half-jokingly wondered if aliens dump nuclear waste in it."
+  },
+  {
+   "answer": "Methuselah Star",
+   "aliases": [
+    "Methuselah",
+    "HD 140283"
+   ],
+   "tier": 6,
+   "lore": "In 2013 its age was put at 14.5 billion years, older than the universe. The margin of error, and later studies, let cosmology breathe again."
+  },
+  {
+   "answer": "Siwarha",
+   "aliases": [
+    "Betelgeuse's Companion",
+    "Companion of Betelgeuse"
+   ],
+   "tier": 6,
+   "lore": "Betelgeuse's faint companion, first glimpsed in 2025 with the Gemini North telescope. Its name means 'her bracelet'."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sol",
+    "Our Sun",
+    "Helios",
+    "Surya",
+    "Daystar"
+   ],
+   "reason": "The one star the question rules out."
+  },
+  {
+   "answer": "Venus",
+   "aliases": [
+    "Morning Star",
+    "Evening Star",
+    "Lucifer",
+    "Hesperus",
+    "Phosphorus",
+    "Vesper",
+    "Shukra"
+   ],
+   "reason": "A planet. It shines so brightly at dawn and dusk that it was called the morning and evening star."
+  },
+  {
+   "answer": "Jupiter",
+   "reason": "A planet, though it often outshines every star in the night sky."
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "Red Planet"
+   ],
+   "reason": "A planet. Its red glow is reflected sunlight."
+  },
+  {
+   "answer": "Saturn",
+   "aliases": [
+    "Mercury",
+    "Uranus",
+    "Neptune",
+    "Earth",
+    "Planet"
+   ],
+   "reason": "A planet, not a star."
+  },
+  {
+   "answer": "Pluto",
+   "aliases": [
+    "Ceres",
+    "Eris"
+   ],
+   "reason": "A dwarf planet, not a star."
+  },
+  {
+   "answer": "Planet Nine",
+   "aliases": [
+    "Planet X",
+    "Nibiru"
+   ],
+   "reason": "A planet that may or may not exist, and no star either way."
+  },
+  {
+   "answer": "Nemesis",
+   "reason": "A companion star for the Sun was once proposed, but it has never been found."
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Luna"
+   ],
+   "reason": "The Moon shines only by borrowed sunlight."
+  },
+  {
+   "answer": "Halley's Comet",
+   "aliases": [
+    "Halley",
+    "Comet",
+    "Hale-Bopp",
+    "Comet Hale-Bopp"
+   ],
+   "reason": "A comet, not a star."
+  },
+  {
+   "answer": "Shooting star",
+   "aliases": [
+    "Falling star",
+    "Meteor",
+    "Meteorite",
+    "Fireball"
+   ],
+   "reason": "A meteor: a speck of space dust burning up in the air."
+  },
+  {
+   "answer": "International Space Station",
+   "aliases": [
+    "ISS",
+    "Space station"
+   ],
+   "reason": "A space station, shining by reflected sunlight. It is often mistaken for a star."
+  },
+  {
+   "answer": "Orion",
+   "aliases": [
+    "The Hunter"
+   ],
+   "reason": "A constellation, the Hunter. Name one of its stars."
+  },
+  {
+   "answer": "Orion's Belt",
+   "aliases": [
+    "Belt of Orion"
+   ],
+   "reason": "Three stars in a row. Name one of them."
+  },
+  {
+   "answer": "Ursa Major",
+   "aliases": [
+    "Great Bear",
+    "Big Dipper",
+    "Plough",
+    "Plow",
+    "Saptarishi",
+    "Charles's Wain",
+    "Ursa Minor",
+    "Little Bear",
+    "Little Dipper"
+   ],
+   "reason": "A constellation, and its famous pattern of stars. Name one of the stars."
+  },
+  {
+   "answer": "Southern Cross",
+   "reason": "A constellation, not a single star. Name one of its stars."
+  },
+  {
+   "answer": "Pointers",
+   "aliases": [
+    "Southern Pointers"
+   ],
+   "reason": "Two stars, not one. Name either of them."
+  },
+  {
+   "answer": "Cassiopeia",
+   "aliases": [
+    "Scorpius",
+    "Scorpio",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Sagittarius",
+    "Capricorn",
+    "Capricornus",
+    "Aquarius",
+    "Pisces",
+    "Aries",
+    "Cygnus",
+    "Lyra",
+    "Pegasus",
+    "Perseus",
+    "Draco",
+    "Hercules",
+    "Aquila",
+    "Centaurus",
+    "Canis Major",
+    "Canis Minor",
+    "Auriga",
+    "Boötes",
+    "Cepheus",
+    "Ophiuchus",
+    "Eridanus",
+    "Carina",
+    "Phoenix",
+    "Constellation",
+    "Zodiac"
+   ],
+   "reason": "A constellation, not a single star. Name one of its stars."
+  },
+  {
+   "answer": "Andromeda",
+   "aliases": [
+    "Andromeda Galaxy",
+    "M31"
+   ],
+   "reason": "A constellation, and a galaxy, but not a star. Name one of its stars."
+  },
+  {
+   "answer": "Summer Triangle",
+   "aliases": [
+    "Winter Triangle",
+    "Spring Triangle",
+    "Winter Hexagon",
+    "Great Square of Pegasus",
+    "Asterism"
+   ],
+   "reason": "Three bright stars, not one. Name one of them."
+  },
+  {
+   "answer": "Pleiades",
+   "aliases": [
+    "Seven Sisters",
+    "Subaru",
+    "Matariki",
+    "Krittika",
+    "M45",
+    "Messier 45"
+   ],
+   "reason": "A cluster, the Seven Sisters. Name one of the sisters."
+  },
+  {
+   "answer": "Hyades",
+   "aliases": [
+    "Beehive Cluster",
+    "Praesepe",
+    "Jewel Box",
+    "Star cluster",
+    "Globular cluster",
+    "Open cluster",
+    "Trapezium",
+    "Trapezium Cluster",
+    "Theta Orionis",
+    "Theta1 Orionis"
+   ],
+   "reason": "A cluster of stars, not a single one."
+  },
+  {
+   "answer": "Omega Centauri",
+   "aliases": [
+    "Omega Cen"
+   ],
+   "reason": "A globular cluster of millions of stars. Ptolemy listed it as one star."
+  },
+  {
+   "answer": "47 Tucanae",
+   "aliases": [
+    "47 Tuc"
+   ],
+   "reason": "A globular cluster of about a million stars, not one star."
+  },
+  {
+   "answer": "Milky Way",
+   "aliases": [
+    "Galaxy",
+    "Magellanic Clouds",
+    "Large Magellanic Cloud",
+    "Small Magellanic Cloud",
+    "Triangulum Galaxy",
+    "Whirlpool Galaxy",
+    "Sombrero Galaxy"
+   ],
+   "reason": "Our galaxy, not a star. It holds a few hundred billion of them."
+  },
+  {
+   "answer": "Black hole",
+   "aliases": [
+    "Sagittarius A*",
+    "Sgr A*",
+    "Cygnus X-1",
+    "M87*",
+    "Powehi",
+    "Gargantua",
+    "Gaia BH1",
+    "Gaia BH2",
+    "Gaia BH3"
+   ],
+   "reason": "Not a star, though many began as one."
+  },
+  {
+   "answer": "Quasar",
+   "aliases": [
+    "Blazar",
+    "3C 273"
+   ],
+   "reason": "The blazing heart of a distant galaxy, not a star."
+  },
+  {
+   "answer": "Crab Nebula",
+   "aliases": [
+    "Nebula",
+    "Orion Nebula",
+    "Horsehead Nebula",
+    "Ring Nebula",
+    "Eagle Nebula",
+    "Pillars of Creation",
+    "Helix Nebula",
+    "Cat's Eye Nebula",
+    "Planetary nebula"
+   ],
+   "reason": "A nebula: a cloud of gas and dust, not a star."
+  },
+  {
+   "answer": "Red giant",
+   "aliases": [
+    "Red dwarf",
+    "Red supergiant",
+    "Blue giant",
+    "Blue supergiant",
+    "Yellow dwarf",
+    "White dwarf",
+    "Black dwarf",
+    "Neutron star",
+    "Pulsar",
+    "Magnetar",
+    "Supergiant",
+    "Hypergiant",
+    "Variable star",
+    "Binary star",
+    "Double star",
+    "Protostar",
+    "Nova",
+    "Supernova",
+    "Hypernova",
+    "Kilonova",
+    "Cepheid",
+    "Cepheid variable",
+    "Wolf-Rayet star",
+    "Main sequence star",
+    "Dwarf star",
+    "Giant star"
+   ],
+   "reason": "A kind of star, not a star's name. Name one."
+  },
+  {
+   "answer": "Brown dwarf",
+   "aliases": [
+    "Luhman 16",
+    "WISE 0855-0714",
+    "Gliese 229 B",
+    "Teide 1",
+    "Epsilon Indi B",
+    "Epsilon Indi Ba",
+    "Epsilon Indi Bb",
+    "WISE 0855",
+    "WISE J0855-0714"
+   ],
+   "reason": "A failed star, too small to shine by fusion."
+  },
+  {
+   "answer": "Star of Bethlehem",
+   "aliases": [
+    "Christmas Star",
+    "Bethlehem Star"
+   ],
+   "reason": "Nobody knows what it was: a comet, a conjunction or a miracle. It's no named star."
+  },
+  {
+   "answer": "Death Star",
+   "reason": "A fictional space station. That's no moon, and no star either."
+  },
+  {
+   "answer": "Tatooine",
+   "reason": "A fictional planet with two suns of its own."
+  },
+  {
+   "answer": "Gallifrey",
+   "aliases": [
+    "Krypton",
+    "Vulcan",
+    "Coruscant"
+   ],
+   "reason": "A planet from fiction, not a star."
+  },
+  {
+   "answer": "Gliese",
+   "aliases": [
+    "GJ"
+   ],
+   "reason": "Gliese's catalogue holds thousands of stars. Give the number."
+  },
+  {
+   "answer": "Wolf",
+   "reason": "Max Wolf's catalogue holds over a thousand stars. Give the number."
+  },
+  {
+   "answer": "Ross",
+   "reason": "Frank Ross's catalogue holds over a thousand stars. Give the number."
+  },
+  {
+   "answer": "Sirius Black",
+   "reason": "A wizard named after the star. The star alone will do."
+  },
+  {
+   "answer": "Proxima b",
+   "aliases": [
+    "Proxima Centauri b",
+    "51 Pegasi b",
+    "Kepler-22b",
+    "Kepler-452b",
+    "TRAPPIST-1e",
+    "Gliese 581g",
+    "Tau Ceti e",
+    "K2-18b",
+    "Exoplanet",
+    "Kepler-186f",
+    "Kepler-442b",
+    "Kepler-62e",
+    "Kepler-62f",
+    "Kepler-16b",
+    "Kepler-90i",
+    "Kepler-10b",
+    "Gliese 667 Cc",
+    "Gliese 12 b",
+    "Teegarden's Star b",
+    "Teegarden b",
+    "Ross 128 b",
+    "LHS 1140 b",
+    "TOI-700 d",
+    "Wolf 1061c",
+    "HD 209458 b",
+    "55 Cancri e",
+    "HR 8799 b",
+    "Epsilon Eridani b",
+    "Barnard's Star b",
+    "Barnard b",
+    "Gliese 1214 b",
+    "WASP-12b",
+    "HD 189733 b",
+    "Fomalhaut b",
+    "Beta Pictoris b",
+    "Gliese 876 d",
+    "LTT 9779 b",
+    "Alpha Centauri Bb"
+   ],
+   "reason": "A planet circling a star, not the star itself."
+  },
+  {
+   "answer": "Cassiopeia A",
+   "reason": "The wreck of a star that exploded: a cloud of debris, not the star itself."
+  }
+ ],
+ "section": "Starters"
+}

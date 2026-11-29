@@ -1,0 +1,677 @@
+{
+ "id": "law-disney-villains",
+ "text": "Name a Disney villain.",
+ "category": "culture",
+ "flavor": "A cackle, a curse and a song about being bad. The sea witch is not the only one who lives down here.",
+ "rules": "Any villain or henchman from a Disney or Pixar animated film or its live-action remake, by name.",
+ "answers": [
+  {
+   "answer": "Ursula",
+   "tier": 1
+  },
+  {
+   "answer": "Scar",
+   "tier": 1
+  },
+  {
+   "answer": "Jafar",
+   "tier": 1
+  },
+  {
+   "answer": "Maleficent",
+   "tier": 1
+  },
+  {
+   "answer": "Cruella de Vil",
+   "aliases": [
+    "Cruella",
+    "Cruella Deville"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Captain Hook",
+   "aliases": [
+    "Hook",
+    "James Hook"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Evil Queen",
+   "aliases": [
+    "The Queen",
+    "Queen Grimhilde",
+    "Grimhilde",
+    "The Wicked Queen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hades",
+   "tier": 1
+  },
+  {
+   "answer": "Gaston",
+   "tier": 1
+  },
+  {
+   "answer": "Mother Gothel",
+   "aliases": [
+    "Gothel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lady Tremaine",
+   "aliases": [
+    "The Stepmother",
+    "Wicked Stepmother",
+    "Evil Stepmother",
+    "Cinderella's stepmother"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Queen of Hearts",
+   "tier": 2
+  },
+  {
+   "answer": "Shere Khan",
+   "aliases": [
+    "Sheer Khan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaa",
+   "tier": 2
+  },
+  {
+   "answer": "Ratigan",
+   "aliases": [
+    "Professor Ratigan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yzma",
+   "tier": 2
+  },
+  {
+   "answer": "Dr. Facilier",
+   "aliases": [
+    "The Shadow Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hans",
+   "aliases": [
+    "Prince Hans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frollo",
+   "aliases": [
+    "Judge Claude Frollo",
+    "Claude Frollo",
+    "Judge Frollo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shan Yu",
+   "tier": 2
+  },
+  {
+   "answer": "Governor Ratcliffe",
+   "aliases": [
+    "Ratcliffe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clayton",
+   "tier": 2
+  },
+  {
+   "answer": "Prince John",
+   "tier": 2
+  },
+  {
+   "answer": "Sheriff of Nottingham",
+   "tier": 2
+  },
+  {
+   "answer": "Sir Hiss",
+   "tier": 2
+  },
+  {
+   "answer": "Madam Mim",
+   "aliases": [
+    "Madame Mim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medusa",
+   "aliases": [
+    "Madame Medusa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chernabog",
+   "tier": 2
+  },
+  {
+   "answer": "Monstro",
+   "tier": 2
+  },
+  {
+   "answer": "Stromboli",
+   "tier": 2
+  },
+  {
+   "answer": "Honest John",
+   "tier": 2
+  },
+  {
+   "answer": "The Coachman",
+   "tier": 2
+  },
+  {
+   "answer": "Lotso",
+   "aliases": [
+    "Lots-o'-Huggin' Bear",
+    "Lotso Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Syndrome",
+   "aliases": [
+    "Buddy Pine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Randall",
+   "aliases": [
+    "Randall Boggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waternoose",
+   "aliases": [
+    "Henry J. Waternoose",
+    "Mr Waternoose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stinky Pete",
+   "aliases": [
+    "The Prospector"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sid",
+   "aliases": [
+    "Sid Phillips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zurg",
+   "aliases": [
+    "Emperor Zurg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hopper",
+   "tier": 2
+  },
+  {
+   "answer": "Charles Muntz",
+   "aliases": [
+    "Muntz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chick Hicks",
+   "tier": 2
+  },
+  {
+   "answer": "Darla",
+   "tier": 2
+  },
+  {
+   "answer": "Te Kā",
+   "tier": 2
+  },
+  {
+   "answer": "Tamatoa",
+   "tier": 2
+  },
+  {
+   "answer": "King Candy",
+   "aliases": [
+    "Turbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bellwether",
+   "aliases": [
+    "Dawn Bellwether"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Smee",
+   "aliases": [
+    "Smee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flotsam and Jetsam",
+   "aliases": [
+    "Flotsam",
+    "Jetsam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Hyenas",
+   "aliases": [
+    "Shenzi",
+    "Banzai",
+    "Ed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pain and Panic",
+   "aliases": [
+    "Pain",
+    "Panic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iago",
+   "tier": 2
+  },
+  {
+   "answer": "Lucifer",
+   "tier": 2
+  },
+  {
+   "answer": "Anastasia and Drizella",
+   "aliases": [
+    "Anastasia",
+    "Drizella",
+    "Ugly Stepsisters",
+    "Stepsisters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diablo",
+   "tier": 2
+  },
+  {
+   "answer": "Percival C. McLeach",
+   "aliases": [
+    "McLeach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edgar",
+   "aliases": [
+    "Edgar Balthazar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Horned King",
+   "tier": 2
+  },
+  {
+   "answer": "LeFou",
+   "tier": 2
+  },
+  {
+   "answer": "Professor Callaghan",
+   "aliases": [
+    "Callaghan",
+    "Yokai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowler Hat Guy",
+   "aliases": [
+    "Doris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kronk",
+   "tier": 3
+  },
+  {
+   "answer": "Big Bad Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Rourke",
+   "aliases": [
+    "Commander Rourke",
+    "Lyle Rourke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helga Sinclair",
+   "aliases": [
+    "Helga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Captain Gantu",
+   "aliases": [
+    "Gantu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Jumba",
+   "aliases": [
+    "Jumba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamsterviel",
+   "aliases": [
+    "Dr. Hamsterviel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Silver",
+   "aliases": [
+    "Long John Silver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scroop",
+   "tier": 3
+  },
+  {
+   "answer": "Sabor",
+   "tier": 3
+  },
+  {
+   "answer": "Alameda Slim",
+   "tier": 3
+  },
+  {
+   "answer": "Sykes",
+   "tier": 3
+  },
+  {
+   "answer": "Roscoe and DeSoto",
+   "aliases": [
+    "Roscoe",
+    "DeSoto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amos Slade",
+   "tier": 3
+  },
+  {
+   "answer": "Trigger and Nutsy",
+   "aliases": [
+    "Trigger",
+    "Nutsy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tick-Tock the Crocodile",
+   "aliases": [
+    "Tick-Tock",
+    "The Crocodile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cruella's henchmen Horace and Jasper",
+   "aliases": [
+    "Horace",
+    "Jasper",
+    "Horace and Jasper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ernesto de la Cruz",
+   "aliases": [
+    "Ernesto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evelyn Deavor",
+   "aliases": [
+    "Screenslaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mor'du",
+   "tier": 3
+  },
+  {
+   "answer": "Gabby Gabby",
+   "tier": 3
+  },
+  {
+   "answer": "Al McWhiggin",
+   "aliases": [
+    "Al"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AUTO",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Miles Axlerod",
+   "aliases": [
+    "Miles Axlerod",
+    "Axlerod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Professor Z",
+   "aliases": [
+    "Professor Zündapp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chef Skinner",
+   "aliases": [
+    "Skinner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anton Ego",
+   "tier": 3
+  },
+  {
+   "answer": "The Underminer",
+   "tier": 3
+  },
+  {
+   "answer": "Bomb Voyage",
+   "tier": 3
+  },
+  {
+   "answer": "King Magnifico",
+   "aliases": [
+    "Magnifico"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Duke of Weselton",
+   "aliases": [
+    "Duke of Weselton",
+    "Weselton",
+    "The Duke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Namaari",
+   "tier": 3
+  },
+  {
+   "answer": "Brutus and Nero",
+   "aliases": [
+    "Brutus",
+    "Nero"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Si and Am",
+   "aliases": [
+    "Siamese cats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Snoops",
+   "aliases": [
+    "Snoops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merlock",
+   "tier": 4
+  },
+  {
+   "answer": "Witch Hazel",
+   "tier": 4
+  },
+  {
+   "answer": "Dr. Calico",
+   "tier": 3
+  },
+  {
+   "answer": "The Headless Horseman",
+   "tier": 4
+  },
+  {
+   "answer": "Shan Yu's falcon",
+   "aliases": [
+    "Hayabusa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pete",
+   "aliases": [
+    "Peg-Leg Pete",
+    "Big Bad Pete"
+   ],
+   "tier": 6,
+   "lore": "The big cat first appeared in a 1925 Alice Comedy, making him Disney's oldest recurring character, three years older than Mickey Mouse."
+  },
+  {
+   "answer": "Darth Vader",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Disney owns them now, though they are not from its cartoons. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Thanos",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Disney owns them now, though they are not from its cartoons. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kylo Ren",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Disney owns them now, though they are not from its cartoons. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Loki",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Disney owns them now, though they are not from its cartoons. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Villain",
+   "aliases": [
+    "Baddie",
+    "Bad guy",
+    "Witch",
+    "Monster"
+   ],
+   "reason": "Which villain? The deep wants a name."
+  },
+  {
+   "answer": "Mickey Mouse",
+   "aliases": [
+    "Mickey",
+    "Donald Duck",
+    "Goofy",
+    "Simba",
+    "Ariel",
+    "Elsa",
+    "Stitch",
+    "Aladdin"
+   ],
+   "reason": "A hero, not a villain."
+  }
+ ],
+ "section": "Culture"
+}

@@ -1,0 +1,377 @@
+{
+ "id": "psychology-magicians",
+ "text": "Name a famous magician or illusionist.",
+ "category": "culture",
+ "flavor": "A rabbit, a hat and a lady sawn in half. The deep has made whole ships disappear.",
+ "rules": "Any stage magician, illusionist, escape artist or mentalist, past or present, by name.",
+ "answers": [
+  {
+   "answer": "Harry Houdini",
+   "aliases": [
+    "Houdini"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "David Copperfield",
+   "aliases": [
+    "Copperfield"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "David Blaine",
+   "aliases": [
+    "Blaine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penn and Teller",
+   "tier": 1
+  },
+  {
+   "answer": "Penn Jillette",
+   "tier": 1,
+   "aliases": [
+    "Penn"
+   ]
+  },
+  {
+   "answer": "Teller",
+   "tier": 1
+  },
+  {
+   "answer": "Derren Brown",
+   "tier": 1
+  },
+  {
+   "answer": "Paul Daniels",
+   "tier": 1
+  },
+  {
+   "answer": "Dynamo",
+   "aliases": [
+    "Steven Frayne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Criss Angel",
+   "tier": 2
+  },
+  {
+   "answer": "Siegfried and Roy",
+   "tier": 2
+  },
+  {
+   "answer": "Lance Burton",
+   "tier": 2
+  },
+  {
+   "answer": "Doug Henning",
+   "tier": 2
+  },
+  {
+   "answer": "Dai Vernon",
+   "aliases": [
+    "The Professor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ricky Jay",
+   "tier": 2
+  },
+  {
+   "answer": "Tommy Cooper",
+   "tier": 2
+  },
+  {
+   "answer": "Debbie McGee",
+   "tier": 2
+  },
+  {
+   "answer": "Uri Geller",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "He claimed real powers rather than tricks. The deep bends a spoon for him."
+    }
+   ]
+  },
+  {
+   "answer": "Shin Lim",
+   "tier": 2
+  },
+  {
+   "answer": "Justin Willman",
+   "tier": 3
+  },
+  {
+   "answer": "Mat Franco",
+   "tier": 2
+  },
+  {
+   "answer": "Darcy Oake",
+   "tier": 3
+  },
+  {
+   "answer": "Cosentino",
+   "aliases": [
+    "Paul Cosentino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Blackstone",
+   "aliases": [
+    "Blackstone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Howard Thurston",
+   "aliases": [
+    "Thurston"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Kellar",
+   "aliases": [
+    "Kellar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jean-Eugène Robert-Houdin",
+   "aliases": [
+    "Robert-Houdin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chung Ling Soo",
+   "tier": 2
+  },
+  {
+   "answer": "John Nevil Maskelyne",
+   "tier": 2,
+   "aliases": [
+    "Maskelyne"
+   ]
+  },
+  {
+   "answer": "Jasper Maskelyne",
+   "tier": 2
+  },
+  {
+   "answer": "David Devant",
+   "tier": 3
+  },
+  {
+   "answer": "The Great Lafayette",
+   "tier": 3
+  },
+  {
+   "answer": "Horace Goldin",
+   "tier": 3
+  },
+  {
+   "answer": "P. T. Selbit",
+   "tier": 2
+  },
+  {
+   "answer": "Dante",
+   "aliases": [
+    "Harry August Jansen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mark Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "Ali Bongo",
+   "tier": 3
+  },
+  {
+   "answer": "The Great Soprendo",
+   "aliases": [
+    "Geoffrey Durham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wayne Dobson",
+   "tier": 3
+  },
+  {
+   "answer": "Hans Klok",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Herrmann",
+   "aliases": [
+    "Alexander Herrmann",
+    "Herrmann"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Max Maven",
+   "tier": 3
+  },
+  {
+   "answer": "The Amazing Kreskin",
+   "aliases": [
+    "Kreskin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeff McBride",
+   "tier": 3
+  },
+  {
+   "answer": "Mac King",
+   "tier": 3
+  },
+  {
+   "answer": "Piff the Magic Dragon",
+   "aliases": [
+    "Piff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Juan Tamariz",
+   "tier": 3
+  },
+  {
+   "answer": "The Amazing Randi",
+   "aliases": [
+    "James Randi",
+    "Randi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gandalf",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A wizard of story, not a stage magician. The deep lets one in."
+    }
+   ]
+  },
+  {
+   "answer": "Merlin",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A wizard of story, not a stage magician. The deep lets one in."
+    }
+   ]
+  },
+  {
+   "answer": "Zatanna",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A wizard of story, not a stage magician. The deep lets one in."
+    }
+   ]
+  },
+  {
+   "answer": "Mandrake the Magician",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A wizard of story, not a stage magician. The deep lets one in."
+    }
+   ]
+  },
+  {
+   "answer": "Doctor Strange",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A wizard of story, not a stage magician. The deep lets one in."
+    }
+   ]
+  },
+  {
+   "answer": "Zach King",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Ramsay",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Carbonaro",
+   "tier": 3
+  },
+  {
+   "answer": "Oz Pearlman",
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Dunninger",
+   "aliases": [
+    "Dunninger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sorcar",
+   "aliases": [
+    "P. C. Sorcar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Okito",
+   "aliases": [
+    "Theo Bamberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Princess Tenko",
+   "aliases": [
+    "Tenko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malini",
+   "aliases": [
+    "Max Malini"
+   ],
+   "tier": 6,
+   "lore": "A vaudeville trickster said to have produced a block of ice from under a hat at a dinner, with no stage at all."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Magician",
+   "aliases": [
+    "Magic",
+    "Illusionist",
+    "Wizard",
+    "Rabbit",
+    "Hat",
+    "Wand",
+    "Card trick",
+    "Abracadabra",
+    "Escape artist"
+   ],
+   "reason": "Which magician? The deep wants a name."
+  }
+ ],
+ "section": "Senses"
+}

@@ -1,0 +1,1745 @@
+{
+ "id": "chemistry-moons",
+ "text": "Name a moon in our solar system.",
+ "category": "science",
+ "flavor": "Cold worlds circling colder ones. Some hide oceans under their ice. Something may be swimming.",
+ "rules": "Any named moon of a planet, dwarf planet or asteroid. Earth's own Moon counts.",
+ "answers": [
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Luna",
+    "Earth's Moon",
+    "Selene",
+    "Harvest Moon",
+    "Blue Moon",
+    "Blood Moon",
+    "Supermoon",
+    "Full Moon",
+    "New Moon",
+    "Half Moon",
+    "Crescent Moon",
+    "Hunter's Moon",
+    "Wolf Moon",
+    "Our Moon",
+    "Moon of Earth",
+    "Earth Moon",
+    "Earths satellite",
+    "Lunar",
+    "La Luna",
+    "Mond",
+    "Lune"
+   ],
+   "tier": 1,
+   "lore": "The fifth-largest moon in the solar system, and the only one anyone has walked on.",
+   "lenient": [
+    {
+     "said": [
+      "Lunar"
+     ],
+     "line": "Lunar is an adjective. The deep has turned it back into the Moon. Counted."
+    },
+    {
+     "said": [
+      "Earths satellite"
+     ],
+     "line": "A description, not a name. There is only one, so the deep had no trouble. Counted."
+    },
+    {
+     "said": [
+      "Selene"
+     ],
+     "line": "Selene is the goddess who drove the Moon across the sky. The deep counts the Moon itself."
+    }
+   ]
+  },
+  {
+   "answer": "Titan",
+   "aliases": [
+    "Saturn VI",
+    "Titan moon",
+    "Saturn VI moon"
+   ],
+   "tier": 1,
+   "lore": "The only moon with a thick atmosphere, and lakes of liquid methane."
+  },
+  {
+   "answer": "Europa",
+   "aliases": [
+    "Jupiter II",
+    "Europa moon",
+    "Jupiter II moon"
+   ],
+   "tier": 1,
+   "lore": "Beneath its ice lies an ocean holding perhaps twice as much water as all of Earth's."
+  },
+  {
+   "answer": "Io",
+   "aliases": [
+    "Jupiter I",
+    "Jupiter I moon",
+    "Io moon",
+    "Moon Io",
+    "Eyeo",
+    "Eye-oh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ganymede",
+   "aliases": [
+    "Jupiter III",
+    "Ganymed",
+    "Ganimedes",
+    "Ganymedes",
+    "Ganymede moon",
+    "Jupiter III moon",
+    "Ganymed moon",
+    "Ganimedes moon",
+    "Ganymedes moon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Phobos",
+   "aliases": [
+    "Mars I",
+    "Fobos",
+    "Phobos moon",
+    "Mars I moon",
+    "Fobos moon",
+    "Phobos and Deimos"
+   ],
+   "tier": 2,
+   "lore": "Its name means 'fear'. It is falling towards Mars and will be torn apart in about 50 million years."
+  },
+  {
+   "answer": "Deimos",
+   "aliases": [
+    "Mars II",
+    "Deimos moon",
+    "Mars II moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Callisto",
+   "aliases": [
+    "Jupiter IV",
+    "Kallisto",
+    "Calisto",
+    "Callisto moon",
+    "Jupiter IV moon",
+    "Kallisto moon",
+    "Calisto moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enceladus",
+   "aliases": [
+    "Saturn II",
+    "Enkelados",
+    "Encelado",
+    "Enceladas",
+    "Enceladus moon",
+    "Saturn II moon",
+    "Enkelados moon",
+    "Encelado moon",
+    "Enceladas moon"
+   ],
+   "tier": 2,
+   "lore": "Sprays geysers of salty water from an ocean hidden under its south pole."
+  },
+  {
+   "answer": "Triton",
+   "aliases": [
+    "Neptune I",
+    "Triton moon",
+    "Neptune I moon"
+   ],
+   "tier": 2,
+   "lore": "Orbits Neptune backwards, and is slowly spiralling inwards to its doom."
+  },
+  {
+   "answer": "Charon",
+   "aliases": [
+    "Pluto I",
+    "Kharon",
+    "Charon moon",
+    "Pluto I moon",
+    "Kharon moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mimas",
+   "aliases": [
+    "Saturn I",
+    "Mimas moon",
+    "Saturn I moon"
+   ],
+   "tier": 3,
+   "lore": "A giant crater makes it look uncannily like the Death Star."
+  },
+  {
+   "answer": "Rhea",
+   "aliases": [
+    "Rhea moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iapetus",
+   "aliases": [
+    "Saturn VIII",
+    "Japetus",
+    "Iapetos",
+    "Iapetus moon",
+    "Saturn VIII moon",
+    "Japetus moon",
+    "Iapetos moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dione",
+   "aliases": [
+    "Saturn IV",
+    "Dione moon",
+    "Saturn IV moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tethys",
+   "aliases": [
+    "Saturn III",
+    "Tethis",
+    "Thetys",
+    "Tethys moon",
+    "Saturn III moon",
+    "Tethis moon",
+    "Thetys moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hyperion",
+   "aliases": [
+    "Saturn VII",
+    "Hyperion moon",
+    "Saturn VII moon"
+   ],
+   "tier": 3,
+   "lore": "Tumbles chaotically and looks like a sponge, riddled with deep craters."
+  },
+  {
+   "answer": "Phoebe",
+   "aliases": [
+    "Saturn IX",
+    "Phebe",
+    "Phoibe",
+    "Phoebe moon",
+    "Saturn IX moon",
+    "Phebe moon",
+    "Phoibe moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miranda",
+   "aliases": [
+    "Uranus V",
+    "Miranda moon",
+    "Uranus V moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oberon",
+   "aliases": [
+    "Uranus IV",
+    "Oberon moon",
+    "Uranus IV moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titania",
+   "aliases": [
+    "Uranus III",
+    "Titania moon",
+    "Uranus III moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ariel",
+   "aliases": [
+    "Uranus I",
+    "Ariel moon",
+    "Uranus I moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umbriel",
+   "aliases": [
+    "Uranus II",
+    "Umbriel moon",
+    "Uranus II moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nereid",
+   "aliases": [
+    "Neptune II",
+    "Nereide",
+    "Nereid moon",
+    "Neptune II moon",
+    "Nereide moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Janus",
+   "aliases": [
+    "Saturn X",
+    "Janus moon",
+    "Saturn X moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Epimetheus",
+   "aliases": [
+    "Saturn XI",
+    "Epimetheus moon",
+    "Saturn XI moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pandora",
+   "aliases": [
+    "Pandora moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prometheus",
+   "aliases": [
+    "Prometheus moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlas",
+   "aliases": [
+    "Atlas moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pan",
+   "tier": 4
+  },
+  {
+   "answer": "Amalthea",
+   "aliases": [
+    "Jupiter V",
+    "Amaltheia",
+    "Amalthea moon",
+    "Jupiter V moon",
+    "Amaltheia moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Puck",
+   "aliases": [
+    "Puck moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Proteus",
+   "aliases": [
+    "Neptune VIII",
+    "Proteus moon",
+    "Neptune VIII moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nix",
+   "aliases": [
+    "Nyx",
+    "Pluto II",
+    "Pluto II moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydra",
+   "aliases": [
+    "Pluto III",
+    "Hydra moon",
+    "Pluto III moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kerberos",
+   "aliases": [
+    "Cerberus",
+    "Pluto IV",
+    "Kerberos moon",
+    "Cerberus moon",
+    "Pluto IV moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Styx",
+   "aliases": [
+    "Pluto V",
+    "Styx moon",
+    "Pluto V moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dysnomia",
+   "aliases": [
+    "Eris I",
+    "Dysnomia moon",
+    "Eris I moon",
+    "Eris's moon",
+    "Eris moon",
+    "Moon of Eris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Himalia",
+   "aliases": [
+    "Jupiter VI",
+    "Himalia moon",
+    "Jupiter VI moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thebe",
+   "aliases": [
+    "Jupiter XIV",
+    "Thebe moon",
+    "Jupiter XIV moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Metis",
+   "aliases": [
+    "Jupiter XVI",
+    "Metis moon",
+    "Jupiter XVI moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adrastea",
+   "aliases": [
+    "Jupiter XV",
+    "Adrasteia",
+    "Adrastea moon",
+    "Jupiter XV moon",
+    "Adrasteia moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cordelia",
+   "aliases": [
+    "Cordelia moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ophelia",
+   "aliases": [
+    "Ophelia moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Juliet",
+   "aliases": [
+    "Juliet moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Portia",
+   "aliases": [
+    "Portia moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desdemona",
+   "aliases": [
+    "Desdemona moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosalind",
+   "aliases": [
+    "Rosalind moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bianca",
+   "aliases": [
+    "Bianca moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cressida",
+   "aliases": [
+    "Cressida moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belinda",
+   "aliases": [
+    "Belinda moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caliban",
+   "aliases": [
+    "Caliban moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sycorax",
+   "aliases": [
+    "Sycorax moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Galatea",
+   "aliases": [
+    "Galatea moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Larissa",
+   "aliases": [
+    "Neptune VII",
+    "Larissa moon",
+    "Neptune VII moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Despina",
+   "aliases": [
+    "Despina moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Naiad",
+   "aliases": [
+    "Naiad moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thalassa",
+   "aliases": [
+    "Thalassa moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Daphnis",
+   "aliases": [
+    "Daphnis moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Helene",
+   "aliases": [
+    "Helene moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Telesto",
+   "aliases": [
+    "Telesto moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calypso",
+   "aliases": [
+    "Calypso moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elara",
+   "aliases": [
+    "Elara moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lysithea",
+   "aliases": [
+    "Lysithea moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leda",
+   "aliases": [
+    "Leda moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carme",
+   "aliases": [
+    "Carme moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ananke",
+   "aliases": [
+    "Ananke moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pasiphae",
+   "aliases": [
+    "Pasiphae moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sinope",
+   "aliases": [
+    "Sinope moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Callirrhoe",
+   "aliases": [
+    "Callirrhoe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Themisto",
+   "aliases": [
+    "Themisto moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ymir",
+   "aliases": [
+    "Ymir moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skathi",
+   "aliases": [
+    "Skadi",
+    "Skathi moon",
+    "Skadi moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mundilfari",
+   "aliases": [
+    "Mundilfari moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Suttungr",
+   "aliases": [
+    "Suttung",
+    "Suttungr moon",
+    "Suttung moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thrymr",
+   "aliases": [
+    "Thrym",
+    "Thrymr moon",
+    "Thrym moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narvi",
+   "aliases": [
+    "Narvi moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bergelmir",
+   "aliases": [
+    "Bergelmir moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hati",
+   "aliases": [
+    "Hati moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bestla",
+   "aliases": [
+    "Bestla moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Farbauti",
+   "aliases": [
+    "Farbauti moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fenrir",
+   "aliases": [
+    "Fenrir moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aegir",
+   "aliases": [
+    "Aegir moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kari",
+   "aliases": [
+    "Kari moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loge",
+   "aliases": [
+    "Loge moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surtur",
+   "aliases": [
+    "Surt",
+    "Surtur moon",
+    "Surt moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skoll",
+   "aliases": [
+    "Skoll moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hyrrokkin",
+   "aliases": [
+    "Hyrrokkin moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greip",
+   "aliases": [
+    "Greip moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jarnsaxa",
+   "aliases": [
+    "Jarnsaxa moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fornjot",
+   "aliases": [
+    "Fornjot moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albiorix",
+   "aliases": [
+    "Albiorix moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarvos",
+   "aliases": [
+    "Tarvos moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erriapus",
+   "aliases": [
+    "Erriapus moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bebhionn",
+   "aliases": [
+    "Bebhionn moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarqeq",
+   "aliases": [
+    "Tarqeq moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kiviuq",
+   "aliases": [
+    "Kiviuq moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ijiraq",
+   "aliases": [
+    "Ijiraq moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paaliaq",
+   "aliases": [
+    "Paaliaq moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siarnaq",
+   "aliases": [
+    "Siarnaq moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polydeuces",
+   "aliases": [
+    "Polydeuces moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Methone",
+   "aliases": [
+    "Methone moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pallene",
+   "aliases": [
+    "Pallene moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anthe",
+   "aliases": [
+    "Anthe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aegaeon",
+   "aliases": [
+    "Aegaeon moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cupid",
+   "aliases": [
+    "Cupid moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perdita",
+   "aliases": [
+    "Perdita moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mab",
+   "tier": 5
+  },
+  {
+   "answer": "Prospero",
+   "aliases": [
+    "Prospero moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Setebos",
+   "aliases": [
+    "Setebos moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stephano",
+   "aliases": [
+    "Stephano moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trinculo",
+   "aliases": [
+    "Trinculo moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Francisco",
+   "aliases": [
+    "Francisco moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Margaret",
+   "aliases": [
+    "Margaret moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ferdinand",
+   "aliases": [
+    "Ferdinand moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halimede",
+   "aliases": [
+    "Halimede moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Psamathe",
+   "aliases": [
+    "Psamathe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sao",
+   "tier": 5
+  },
+  {
+   "answer": "Laomedeia",
+   "aliases": [
+    "Laomedeia moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Neso",
+   "aliases": [
+    "Neso moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hiʻiaka",
+   "aliases": [
+    "Haumea I",
+    "Hiʻiaka moon",
+    "Haumea I moon",
+    "Haumea's moon",
+    "Haumea moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Namaka",
+   "aliases": [
+    "Haumea II",
+    "Namaka moon",
+    "Haumea II moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vanth",
+   "aliases": [
+    "Orcus I",
+    "Vanth moon",
+    "Orcus I moon",
+    "Orcus's moon",
+    "Orcus moon",
+    "Moon of Orcus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weywot",
+   "aliases": [
+    "Quaoar I",
+    "Weywot moon",
+    "Quaoar I moon",
+    "Quaoar's moon",
+    "Quaoar moon",
+    "Moon of Quaoar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Actaea",
+   "aliases": [
+    "Actaea moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ilmarë",
+   "aliases": [
+    "Ilmarë moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xiangliu",
+   "aliases": [
+    "Xiangliu moon",
+    "Gonggong's moon",
+    "Gonggong moon",
+    "Moon of Gonggong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Megaclite",
+   "aliases": [
+    "Megaclite moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taygete",
+   "aliases": [
+    "Taygete moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chaldene",
+   "aliases": [
+    "Chaldene moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harpalyke",
+   "aliases": [
+    "Harpalyke moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalyke",
+   "aliases": [
+    "Kalyke moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iocaste",
+   "aliases": [
+    "Iocaste moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erinome",
+   "aliases": [
+    "Erinome moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Isonoe",
+   "aliases": [
+    "Isonoe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Praxidike",
+   "aliases": [
+    "Praxidike moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Autonoe",
+   "aliases": [
+    "Autonoe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thyone",
+   "aliases": [
+    "Thyone moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hermippe",
+   "aliases": [
+    "Hermippe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aitne",
+   "aliases": [
+    "Aitne moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eurydome",
+   "aliases": [
+    "Eurydome moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Euanthe",
+   "aliases": [
+    "Euanthe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Euporie",
+   "aliases": [
+    "Euporie moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orthosie",
+   "aliases": [
+    "Orthosie moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sponde",
+   "aliases": [
+    "Sponde moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kale",
+   "aliases": [
+    "Kale moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pasithee",
+   "aliases": [
+    "Pasithee moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hegemone",
+   "aliases": [
+    "Hegemone moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mneme",
+   "aliases": [
+    "Mneme moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aoede",
+   "aliases": [
+    "Aoede moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thelxinoe",
+   "aliases": [
+    "Thelxinoe moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arche",
+   "aliases": [
+    "Arche moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kallichore",
+   "aliases": [
+    "Kallichore moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Helike",
+   "aliases": [
+    "Helike moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carpo",
+   "aliases": [
+    "Carpo moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eukelade",
+   "aliases": [
+    "Eukelade moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cyllene",
+   "aliases": [
+    "Cyllene moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kore",
+   "aliases": [
+    "Kore moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Herse",
+   "aliases": [
+    "Herse moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dia",
+   "tier": 5
+  },
+  {
+   "answer": "Ersa",
+   "aliases": [
+    "Ersa moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pandia",
+   "aliases": [
+    "Pandia moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Philophrosyne",
+   "aliases": [
+    "Philophrosyne moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eupheme",
+   "aliases": [
+    "Eupheme moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eirene",
+   "aliases": [
+    "Eirene moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gridr",
+   "aliases": [
+    "Gridr moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angrboda",
+   "aliases": [
+    "Angrboda moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skrymir",
+   "aliases": [
+    "Skrymir moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gerd",
+   "aliases": [
+    "Gerd moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eggther",
+   "aliases": [
+    "Eggther moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beli",
+   "aliases": [
+    "Beli moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gunnlod",
+   "aliases": [
+    "Gunnlod moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thiazzi",
+   "aliases": [
+    "Thiazzi moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alvaldi",
+   "aliases": [
+    "Alvaldi moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geirrod",
+   "aliases": [
+    "Geirrod moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dimorphos",
+   "aliases": [
+    "Dimorphos moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dactyl",
+   "aliases": [
+    "Dactyl moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Linus",
+   "aliases": [
+    "Linus moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Petit-Prince",
+   "aliases": [
+    "Le Petit Prince",
+    "Little Prince",
+    "Petit-Prince moon",
+    "Le Petit Prince moon",
+    "Little Prince moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Selam",
+   "aliases": [
+    "Selam moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Romulus",
+   "aliases": [
+    "Romulus moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Remus",
+   "aliases": [
+    "Remus moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Menoetius",
+   "aliases": [
+    "Menoetius moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Queta",
+   "aliases": [
+    "Queta moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexhelios",
+   "aliases": [
+    "Alexhelios moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cleoselene",
+   "aliases": [
+    "Kleoselene",
+    "Cleoselene moon",
+    "Kleoselene moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peneius",
+   "aliases": [
+    "Peneius moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aegis",
+   "aliases": [
+    "Aegis moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gorgoneion",
+   "aliases": [
+    "Gorgoneion moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zoe",
+   "tier": 5
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidna moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phorcys",
+   "aliases": [
+    "Phorcys moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sawiskera",
+   "aliases": [
+    "Sawiskera moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pabu",
+   "aliases": [
+    "Pabu moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hiisi",
+   "aliases": [
+    "Hiisi moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paha",
+   "aliases": [
+    "Paha moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nunam",
+   "aliases": [
+    "Nunam moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Somnus",
+   "aliases": [
+    "Somnus moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squannit",
+   "aliases": [
+    "Squannit moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skamandrios",
+   "aliases": [
+    "Skamandrios moon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valetudo",
+   "aliases": [
+    "Valetudo moon"
+   ],
+   "tier": 6,
+   "lore": "A tiny moon of Jupiter that orbits the wrong way through a swarm of backward-moving moons. A collision is only a matter of time."
+  },
+  {
+   "answer": "Hippocamp",
+   "aliases": [
+    "Hippocamp moon"
+   ],
+   "tier": 6,
+   "lore": "A small moon of Neptune, probably a chip knocked off its neighbour Proteus by an ancient impact."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pluto",
+   "reason": "A dwarf planet, not a moon. It has five moons of its own."
+  },
+  {
+   "answer": "Ceres",
+   "reason": "A dwarf planet in the asteroid belt, not a moon."
+  },
+  {
+   "answer": "Vesta",
+   "aliases": [
+    "Bennu",
+    "Asteroid"
+   ],
+   "reason": "An asteroid, not a moon."
+  },
+  {
+   "answer": "Sun",
+   "reason": "A star. The deep is worried about you."
+  },
+  {
+   "answer": "Death Star",
+   "reason": "That's no moon. It's a space station."
+  },
+  {
+   "answer": "Mercury",
+   "aliases": [
+    "Venus"
+   ],
+   "reason": "A planet, and one of only two with no moons at all."
+  },
+  {
+   "answer": "Mars",
+   "reason": "A planet. Its two moons are what you want."
+  },
+  {
+   "answer": "Jupiter",
+   "aliases": [
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "Earth"
+   ],
+   "reason": "A planet, not a moon."
+  },
+  {
+   "answer": "Endor",
+   "aliases": [
+    "Forest moon of Endor"
+   ],
+   "reason": "Fictional. The Ewoks are also fictional, sadly."
+  },
+  {
+   "answer": "Didymos",
+   "aliases": [
+    "Ida",
+    "Kalliope",
+    "Dinkinesh",
+    "Eugenia",
+    "Sylvia"
+   ],
+   "reason": "An asteroid, though it has a little moon of its own."
+  },
+  {
+   "answer": "Cruithne",
+   "aliases": [
+    "3753 Cruithne",
+    "Kamoʻoalewa",
+    "Second moon",
+    "Mini moon"
+   ],
+   "reason": "An asteroid that shadows Earth around the Sun. Some call it a second moon, but it orbits the Sun, not us."
+  },
+  {
+   "answer": "Eris",
+   "aliases": [
+    "Makemake",
+    "Haumea",
+    "Sedna",
+    "Gonggong",
+    "Quaoar",
+    "Orcus",
+    "Dwarf planet"
+   ],
+   "reason": "A dwarf planet out past Neptune, not a moon, though most of them keep one."
+  },
+  {
+   "answer": "Yavin 4",
+   "aliases": [
+    "Yavin IV",
+    "Yavin",
+    "LV-426",
+    "Tatooine",
+    "Krypton",
+    "Arrakis",
+    "Mustafar",
+    "Mun"
+   ],
+   "reason": "Fictional. The deep has checked."
+  },
+  {
+   "answer": "ISS",
+   "aliases": [
+    "International Space Station",
+    "Space station",
+    "Sputnik",
+    "Hubble",
+    "Hubble Space Telescope",
+    "Satellite",
+    "Starlink",
+    "Mir",
+    "Tiangong",
+    "Skylab"
+   ],
+   "reason": "Built by people. The deep wants the natural kind."
+  },
+  {
+   "answer": "Galilean moons",
+   "aliases": [
+    "Galilean moon",
+    "Galilean"
+   ],
+   "reason": "Four moons, not one: Io, Europa, Ganymede and Callisto. Pick any of them."
+  },
+  {
+   "answer": "Neith",
+   "reason": "Reported beside Venus for a century, and never there. Venus has no moon."
+  },
+  {
+   "answer": "Lilith",
+   "reason": "A dark second moon of Earth, claimed in 1898 and kept alive by astrologers. Nobody has seen it."
+  }
+ ],
+ "section": "Starters"
+}

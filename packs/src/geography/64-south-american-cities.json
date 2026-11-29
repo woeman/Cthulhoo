@@ -1,0 +1,783 @@
+{
+ "id": "geography-south-american-cities",
+ "text": "Name a city in South America.",
+ "category": "geography",
+ "flavor": "Andes snow, Amazon heat, carnival drums at midnight. The river runs all the way down to us.",
+ "rules": "Any city or town in a South American country, by its local or English name.",
+ "answers": [
+  {
+   "answer": "Rio de Janeiro",
+   "aliases": [
+    "Rio",
+    "Rio de Janiero"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buenos Aires",
+   "aliases": [
+    "Buenos Aries",
+    "Bs As"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "São Paulo",
+   "aliases": [
+    "Sao Palo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lima",
+   "tier": 1
+  },
+  {
+   "answer": "Santiago",
+   "aliases": [
+    "Santiago de Chile"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bogotá",
+   "tier": 1
+  },
+  {
+   "answer": "Quito",
+   "tier": 1
+  },
+  {
+   "answer": "Caracas",
+   "tier": 1
+  },
+  {
+   "answer": "Brasília",
+   "tier": 2
+  },
+  {
+   "answer": "Montevideo",
+   "tier": 2
+  },
+  {
+   "answer": "La Paz",
+   "tier": 2
+  },
+  {
+   "answer": "Cusco",
+   "aliases": [
+    "Cuzco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medellín",
+   "tier": 2
+  },
+  {
+   "answer": "Cartagena",
+   "aliases": [
+    "Cartagena de Indias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cali",
+   "tier": 2
+  },
+  {
+   "answer": "Asunción",
+   "tier": 2
+  },
+  {
+   "answer": "Salvador",
+   "aliases": [
+    "Salvador da Bahia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recife",
+   "tier": 2
+  },
+  {
+   "answer": "Manaus",
+   "tier": 2
+  },
+  {
+   "answer": "Fortaleza",
+   "tier": 2
+  },
+  {
+   "answer": "Belo Horizonte",
+   "tier": 2
+  },
+  {
+   "answer": "Porto Alegre",
+   "tier": 2
+  },
+  {
+   "answer": "Curitiba",
+   "tier": 2
+  },
+  {
+   "answer": "Guayaquil",
+   "tier": 2
+  },
+  {
+   "answer": "Valparaíso",
+   "tier": 2
+  },
+  {
+   "answer": "Mendoza",
+   "tier": 2
+  },
+  {
+   "answer": "Córdoba",
+   "tier": 2
+  },
+  {
+   "answer": "Rosario",
+   "tier": 2
+  },
+  {
+   "answer": "Ushuaia",
+   "tier": 2
+  },
+  {
+   "answer": "Sucre",
+   "tier": 2
+  },
+  {
+   "answer": "Georgetown",
+   "tier": 2
+  },
+  {
+   "answer": "Paramaribo",
+   "tier": 2
+  },
+  {
+   "answer": "Cayenne",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Cruz",
+   "aliases": [
+    "Santa Cruz de la Sierra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arequipa",
+   "tier": 2
+  },
+  {
+   "answer": "Mar del Plata",
+   "tier": 2
+  },
+  {
+   "answer": "Florianópolis",
+   "aliases": [
+    "Floripa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belém",
+   "tier": 3
+  },
+  {
+   "answer": "Natal",
+   "tier": 3
+  },
+  {
+   "answer": "João Pessoa",
+   "tier": 3
+  },
+  {
+   "answer": "Maceió",
+   "tier": 3
+  },
+  {
+   "answer": "Aracaju",
+   "tier": 3
+  },
+  {
+   "answer": "Teresina",
+   "tier": 3
+  },
+  {
+   "answer": "São Luís",
+   "tier": 3
+  },
+  {
+   "answer": "Goiânia",
+   "tier": 3
+  },
+  {
+   "answer": "Campinas",
+   "tier": 3
+  },
+  {
+   "answer": "Santos",
+   "tier": 3
+  },
+  {
+   "answer": "Niterói",
+   "tier": 3
+  },
+  {
+   "answer": "Petrópolis",
+   "tier": 3
+  },
+  {
+   "answer": "Paraty",
+   "aliases": [
+    "Parati"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Búzios",
+   "tier": 3
+  },
+  {
+   "answer": "Ouro Preto",
+   "tier": 3
+  },
+  {
+   "answer": "Foz do Iguaçu",
+   "tier": 3
+  },
+  {
+   "answer": "Vitória",
+   "tier": 3
+  },
+  {
+   "answer": "Cuiabá",
+   "tier": 3
+  },
+  {
+   "answer": "Campo Grande",
+   "tier": 3
+  },
+  {
+   "answer": "Porto Velho",
+   "tier": 3
+  },
+  {
+   "answer": "Macapá",
+   "tier": 3
+  },
+  {
+   "answer": "Boa Vista",
+   "tier": 3
+  },
+  {
+   "answer": "Rio Branco",
+   "tier": 3
+  },
+  {
+   "answer": "Palmas",
+   "tier": 3
+  },
+  {
+   "answer": "Olinda",
+   "tier": 3
+  },
+  {
+   "answer": "Joinville",
+   "tier": 3
+  },
+  {
+   "answer": "Pelotas",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Iguazú",
+   "tier": 3
+  },
+  {
+   "answer": "Bariloche",
+   "aliases": [
+    "San Carlos de Bariloche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "El Calafate",
+   "tier": 3
+  },
+  {
+   "answer": "Salta",
+   "tier": 3
+  },
+  {
+   "answer": "Tucumán",
+   "aliases": [
+    "San Miguel de Tucumán"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Plata",
+   "tier": 3
+  },
+  {
+   "answer": "Bahía Blanca",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Madryn",
+   "tier": 3
+  },
+  {
+   "answer": "Punta Arenas",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Natales",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Montt",
+   "tier": 3
+  },
+  {
+   "answer": "Concepción",
+   "tier": 3
+  },
+  {
+   "answer": "Viña del Mar",
+   "tier": 3
+  },
+  {
+   "answer": "Antofagasta",
+   "tier": 3
+  },
+  {
+   "answer": "Arica",
+   "tier": 3
+  },
+  {
+   "answer": "Iquique",
+   "tier": 3
+  },
+  {
+   "answer": "Valdivia",
+   "tier": 3
+  },
+  {
+   "answer": "La Serena",
+   "tier": 3
+  },
+  {
+   "answer": "San Pedro de Atacama",
+   "tier": 3
+  },
+  {
+   "answer": "Punta del Este",
+   "tier": 3
+  },
+  {
+   "answer": "Colonia del Sacramento",
+   "aliases": [
+    "Colonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salto",
+   "tier": 3
+  },
+  {
+   "answer": "Ciudad del Este",
+   "tier": 3
+  },
+  {
+   "answer": "Encarnación",
+   "tier": 3
+  },
+  {
+   "answer": "Cochabamba",
+   "tier": 3
+  },
+  {
+   "answer": "Potosí",
+   "tier": 3
+  },
+  {
+   "answer": "Oruro",
+   "tier": 3
+  },
+  {
+   "answer": "El Alto",
+   "tier": 3
+  },
+  {
+   "answer": "Uyuni",
+   "tier": 3
+  },
+  {
+   "answer": "Trujillo",
+   "tier": 3
+  },
+  {
+   "answer": "Iquitos",
+   "tier": 3
+  },
+  {
+   "answer": "Puno",
+   "tier": 3
+  },
+  {
+   "answer": "Chiclayo",
+   "tier": 3
+  },
+  {
+   "answer": "Piura",
+   "tier": 3
+  },
+  {
+   "answer": "Nazca",
+   "aliases": [
+    "Nasca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuenca",
+   "tier": 3
+  },
+  {
+   "answer": "Baños",
+   "tier": 3
+  },
+  {
+   "answer": "Otavalo",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Ayora",
+   "tier": 3
+  },
+  {
+   "answer": "Barranquilla",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Marta",
+   "tier": 3
+  },
+  {
+   "answer": "Bucaramanga",
+   "tier": 3
+  },
+  {
+   "answer": "Cúcuta",
+   "tier": 3
+  },
+  {
+   "answer": "Pereira",
+   "tier": 3
+  },
+  {
+   "answer": "Manizales",
+   "tier": 3
+  },
+  {
+   "answer": "Leticia",
+   "tier": 3
+  },
+  {
+   "answer": "Maracaibo",
+   "tier": 3
+  },
+  {
+   "answer": "Valencia",
+   "tier": 3
+  },
+  {
+   "answer": "Barquisimeto",
+   "tier": 3
+  },
+  {
+   "answer": "Mérida",
+   "tier": 3
+  },
+  {
+   "answer": "Ciudad Bolívar",
+   "tier": 3
+  },
+  {
+   "answer": "Ciudad Guayana",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley",
+   "aliases": [
+    "Port Stanley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kourou",
+   "tier": 3
+  },
+  {
+   "answer": "Juliaca",
+   "tier": 4
+  },
+  {
+   "answer": "Aguas Calientes",
+   "aliases": [
+    "Machu Picchu Pueblo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ayacucho",
+   "tier": 4
+  },
+  {
+   "answer": "Huaraz",
+   "tier": 4
+  },
+  {
+   "answer": "Tacna",
+   "tier": 4
+  },
+  {
+   "answer": "Cajamarca",
+   "tier": 4
+  },
+  {
+   "answer": "Pucallpa",
+   "tier": 4
+  },
+  {
+   "answer": "Loja",
+   "tier": 4
+  },
+  {
+   "answer": "Ambato",
+   "tier": 4
+  },
+  {
+   "answer": "Riobamba",
+   "tier": 4
+  },
+  {
+   "answer": "Manta",
+   "tier": 4
+  },
+  {
+   "answer": "Esmeraldas",
+   "tier": 4
+  },
+  {
+   "answer": "Popayán",
+   "tier": 4
+  },
+  {
+   "answer": "Pasto",
+   "tier": 4
+  },
+  {
+   "answer": "Ibagué",
+   "tier": 4
+  },
+  {
+   "answer": "Villavicencio",
+   "tier": 4
+  },
+  {
+   "answer": "Mompox",
+   "aliases": [
+    "Mompós",
+    "Santa Cruz de Mompox"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maturín",
+   "tier": 4
+  },
+  {
+   "answer": "Cumaná",
+   "tier": 4
+  },
+  {
+   "answer": "Barcelona Venezuela",
+   "tier": 4
+  },
+  {
+   "answer": "Tarija",
+   "tier": 4
+  },
+  {
+   "answer": "Trinidad",
+   "tier": 4
+  },
+  {
+   "answer": "Copacabana",
+   "tier": 4
+  },
+  {
+   "answer": "Concepción Paraguay",
+   "tier": 4
+  },
+  {
+   "answer": "Paysandú",
+   "tier": 4
+  },
+  {
+   "answer": "Rivera",
+   "tier": 4
+  },
+  {
+   "answer": "Neuquén",
+   "tier": 4
+  },
+  {
+   "answer": "Comodoro Rivadavia",
+   "tier": 4
+  },
+  {
+   "answer": "Río Gallegos",
+   "tier": 4
+  },
+  {
+   "answer": "San Juan",
+   "tier": 4
+  },
+  {
+   "answer": "Santa Fe",
+   "tier": 4
+  },
+  {
+   "answer": "Posadas",
+   "tier": 4
+  },
+  {
+   "answer": "Corrientes",
+   "tier": 4
+  },
+  {
+   "answer": "Resistencia",
+   "tier": 4
+  },
+  {
+   "answer": "Temuco",
+   "tier": 4
+  },
+  {
+   "answer": "Rancagua",
+   "tier": 4
+  },
+  {
+   "answer": "Talca",
+   "tier": 4
+  },
+  {
+   "answer": "Calama",
+   "tier": 4
+  },
+  {
+   "answer": "Coyhaique",
+   "tier": 4
+  },
+  {
+   "answer": "Ribeirão Preto",
+   "tier": 4
+  },
+  {
+   "answer": "Londrina",
+   "tier": 4
+  },
+  {
+   "answer": "Uberlândia",
+   "tier": 4
+  },
+  {
+   "answer": "Juiz de Fora",
+   "tier": 4
+  },
+  {
+   "answer": "Sorocaba",
+   "tier": 4
+  },
+  {
+   "answer": "Blumenau",
+   "tier": 4
+  },
+  {
+   "answer": "Gramado",
+   "tier": 4
+  },
+  {
+   "answer": "Santarém",
+   "tier": 4
+  },
+  {
+   "answer": "Nieuw Nickerie",
+   "tier": 4
+  },
+  {
+   "answer": "Linden",
+   "tier": 4
+  },
+  {
+   "answer": "Saint-Laurent-du-Maroni",
+   "aliases": [
+    "St Laurent du Maroni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Puerto Williams",
+   "tier": 6,
+   "lore": "A small Chilean town on Navarino Island, south of the Beagle Channel. It is often called the southernmost city in the world."
+  },
+  {
+   "answer": "Fordlândia",
+   "tier": 6,
+   "lore": "A town Henry Ford built in the Brazilian Amazon in 1928 to grow rubber. The plantation failed, and the American-style town was largely abandoned."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "South America",
+    "Brazil",
+    "Argentina",
+    "Peru",
+    "Chile",
+    "Colombia",
+    "Amazon",
+    "Patagonia"
+   ],
+   "reason": "That is a country or a region. Which city?"
+  },
+  {
+   "answer": "Mexico City",
+   "aliases": [
+    "Havana",
+    "Panama City",
+    "Guadalajara"
+   ],
+   "reason": "A Latin American city, but not in South America."
+  },
+  {
+   "answer": "Machu Picchu",
+   "reason": "An Inca citadel, long empty. Which town or city?"
+  },
+  {
+   "answer": "El Dorado",
+   "reason": "A city of legend. No one has ever found it."
+  }
+ ],
+ "section": "World"
+}

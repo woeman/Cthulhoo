@@ -1,0 +1,37 @@
+id: finance-cash-jobs
+text: Name a job where you handle cash or money.
+flavor: The drowned cashier counts the till every night. It never balances. Something down here keeps taking a coin.
+rules: Any job or role that involves handling, counting, moving or looking after money.
+section: Careers
+---
+1 Cashier | Checkout operator | Checkout | Shop assistant | Retail worker
+1 Bank teller | Teller | Bank worker | Banker
+1 Waiter | Waitress | Bartender | Barista | Hospitality worker | Waitressing | Waiting tables | Bar work | Bar staff | Tips
+1 Accountant | Bookkeeper | Treasurer | Auditor
+1 Taxi driver | Bus driver | Tram conductor | Conductor | Ticket seller | Uber driver
+1 Shop owner | Shopkeeper | Small business owner | Store manager
+2 Casino dealer | Croupier | Dealer | Casino worker | Cashier at a casino
+2 Security guard | Cash-in-transit guard | Armoured car driver | Armaguard | Prosegur
+2 Market stall holder | Stallholder | Street vendor | Ice cream truck driver | Food truck owner | Market stall | Garage sale | Busking
+2 Toll booth operator | Car park attendant | Parking attendant
+2 Pawnbroker | Money lender | Loan officer
+2 Post office worker | Postie | Australia Post worker
+2 Fundraiser | Charity collector | Raffle seller | School fete volunteer | Canteen volunteer
+2 Tax collector | ATO officer | Customs officer
+2 Mint worker | Coin maker | Banknote printer | Note Printing Australia :: Australia's banknotes are printed by Note Printing Australia at Craigieburn in Melbourne.
+2 Currency exchange worker | Money changer | Foreign exchange teller
+2 Stockbroker | Trader | Fund manager | Investment banker | Financial planner
+2 Hairdresser | Barber | Busker | Tradie | Plumber | Cleaner | Painter | Handyman | Babysitter | Babysitting | Lawn mowing | Mowing lawns | Dog walker | Dog walking | Pet sitter | Pet sitting | Odd jobs | Car wash | Car washing | Fruit picker | Fruit picking | Tutor | Tutoring | Cleaning | Cash in hand | Cash jobs
+2 Real estate agent | Property manager | Rent collector
+2 Lottery seller | Newsagent | Newsagency worker | TAB worker | Bookmaker | Bookie
+2 Pharmacist | Chemist | Petrol station attendant | Servo worker
+2 Ticket office | Box office | Usher | Cinema worker
+2 Vending machine filler | ATM technician | ATM refiller
+2 Delivery driver | Pizza delivery | Courier | Delivery | Newspaper delivery | Paper round | Paper delivery | Removalist
+2 Payroll officer | Payroll clerk | Accounts clerk | Accounts payable
+2 Treasurer of a club | Club treasurer | Sports club treasurer
+2 Tour guide | Tour operator | Ferry worker
+3 Purser | Ship's purser :: A purser was the officer on a ship who kept the money, accounts and supplies; cruise ships still have one.
+3 Cash office worker | Counting room | Coin counter
+6 Exchequer clerk | Teller of the Exchequer :: England's Exchequer is named after its chequered counting cloth, used like an abacus to tally taxes from the 1100s.
+x Money | Cash | Coins | Notes :: That's what is handled. Name the job.

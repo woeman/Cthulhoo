@@ -1,0 +1,4734 @@
+{
+ "id": "marketing-superheroes",
+ "text": "Name a superhero.",
+ "category": "culture",
+ "flavor": "Capes, masks and secret names. Not everything that hides its face in the dark is a hero.",
+ "rules": "Any superhero, sidekick or antihero, from comics, film, TV, games or anime. Out-and-out villains don't count, and nor do other kinds of hero, like Jedi or wizards.",
+ "answers": [
+  {
+   "answer": "Superman",
+   "aliases": [
+    "Clark Kent",
+    "Kal-El",
+    "Man of Steel",
+    "Clark"
+   ],
+   "tier": 1,
+   "lore": "He debuted in Action Comics #1, dated June 1938: the comic that set off the superhero boom.",
+   "lenient": [
+    {
+     "said": [
+      "Clark Kent",
+      "Clark"
+     ],
+     "line": "That is the disguise, which is mostly glasses. The deep sees through it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Batman",
+   "aliases": [
+    "Bruce Wayne",
+    "The Dark Knight",
+    "Caped Crusader",
+    "Batman Beyond",
+    "Terry McGinnis",
+    "Bruce"
+   ],
+   "tier": 1,
+   "lore": "Created by Bob Kane and Bill Finger. Finger, who shaped much of the character, was only credited from 2015.",
+   "lenient": [
+    {
+     "said": [
+      "Bruce Wayne",
+      "Bruce"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Spider-Man",
+   "aliases": [
+    "Peter Parker",
+    "Spidey",
+    "Friendly Neighbourhood Spider-Man",
+    "Friendly Neighborhood Spider-Man",
+    "Iron Spider",
+    "Peter"
+   ],
+   "tier": 1,
+   "lore": "He debuted in Amazing Fantasy #15 in 1962, the last issue of a series that was being cancelled.",
+   "lenient": [
+    {
+     "said": [
+      "Peter Parker",
+      "Peter"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Wonder Woman",
+   "aliases": [
+    "Diana Prince",
+    "Diana",
+    "Diana of Themyscira"
+   ],
+   "tier": 1,
+   "lore": "Created by William Moulton Marston, a psychologist who helped develop an early lie detector. She carries a Lasso of Truth.",
+   "lenient": [
+    {
+     "said": [
+      "Diana Prince",
+      "Diana"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Iron Man",
+   "aliases": [
+    "Tony Stark",
+    "Stark",
+    "Tony",
+    "Ironan"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Tony Stark",
+      "Stark",
+      "Tony"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Captain America",
+   "aliases": [
+    "Steve Rogers",
+    "Cap",
+    "Capt America",
+    "Steve"
+   ],
+   "tier": 1,
+   "lore": "His first cover, dated March 1941, showed him punching Hitler, months before America joined the war.",
+   "lenient": [
+    {
+     "said": [
+      "Steve Rogers",
+      "Steve"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Hulk",
+   "aliases": [
+    "The Incredible Hulk",
+    "Bruce Banner",
+    "Banner",
+    "Baner"
+   ],
+   "tier": 1,
+   "lore": "Grey in his first issue in 1962. The printers struggled with grey, so he turned green.",
+   "lenient": [
+    {
+     "said": [
+      "Bruce Banner",
+      "Banner"
+     ],
+     "line": "{said} is the man before he gets angry. The deep counts the Hulk."
+    }
+   ]
+  },
+  {
+   "answer": "Thor",
+   "aliases": [
+    "Thor Odinson",
+    "God of Thunder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wolverine",
+   "aliases": [
+    "Logan",
+    "James Howlett",
+    "Weapon X"
+   ],
+   "tier": 1,
+   "lore": "He first appeared in 1974 in The Incredible Hulk, fighting the Hulk.",
+   "lenient": [
+    {
+     "said": [
+      "Logan",
+      "James Howlett"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "The Flash",
+   "aliases": [
+    "Barry Allen",
+    "Wally West",
+    "Jay Garrick",
+    "Barry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black Widow",
+   "aliases": [
+    "Natasha Romanoff",
+    "Natasha Romanova",
+    "Nat Romanoff",
+    "Natasha",
+    "Nat"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Natasha Romanoff",
+      "Natasha Romanova",
+      "Nat Romanoff",
+      "Natasha",
+      "Nat"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Aquaman",
+   "aliases": [
+    "Arthur Curry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Green Lantern",
+   "aliases": [
+    "Hal Jordan",
+    "John Stewart",
+    "Guy Gardner",
+    "Kyle Rayner",
+    "Alan Scott",
+    "Jessica Cruz",
+    "Simon Baz",
+    "Hal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black Panther",
+   "aliases": [
+    "T'Challa"
+   ],
+   "tier": 1,
+   "lore": "The first Black superhero in mainstream American comics, from Fantastic Four #52 in 1966."
+  },
+  {
+   "answer": "Deadpool",
+   "aliases": [
+    "Wade Wilson",
+    "Merc with a Mouth",
+    "Wade"
+   ],
+   "tier": 1,
+   "lore": "His real name, Wade Wilson, is an in-joke: he looked a lot like DC's Deathstroke, who is Slade Wilson.",
+   "lenient": [
+    {
+     "said": [
+      "Wade Wilson",
+      "Wade"
+     ],
+     "line": "{said} is the person under the mask. The deep counts the hero."
+    }
+   ]
+  },
+  {
+   "answer": "Robin",
+   "aliases": [
+    "Damian Wayne",
+    "Tim Drake",
+    "Carrie Kelley",
+    "Stephanie Brown",
+    "Boy Wonder",
+    "Damian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawkeye",
+   "aliases": [
+    "Clint Barton",
+    "Ronin",
+    "Clint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doctor Strange",
+   "aliases": [
+    "Stephen Strange",
+    "Sorcerer Supreme"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain Marvel",
+   "aliases": [
+    "Carol Danvers",
+    "Warbird",
+    "Binary",
+    "Carol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant-Man",
+   "aliases": [
+    "Scott Lang",
+    "Hank Pym",
+    "Giant-Man",
+    "Yellowjacket",
+    "Scott"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarlet Witch",
+   "aliases": [
+    "Wanda Maximoff",
+    "Wanda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vision",
+   "aliases": [
+    "White Vision"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Falcon",
+   "aliases": [
+    "Sam Wilson",
+    "Joaquin Torres",
+    "Sam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winter Soldier",
+   "aliases": [
+    "Bucky Barnes",
+    "Bucky",
+    "James Buchanan Barnes",
+    "White Wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star-Lord",
+   "aliases": [
+    "Peter Quill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Groot",
+   "aliases": [
+    "Baby Groot",
+    "I am Groot"
+   ],
+   "tier": 2,
+   "lore": "He began in 1960 as a tree monster from Planet X, out to carry off humans for study. Only later did his vocabulary shrink to three words."
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Rocket Raccoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyclops",
+   "aliases": [
+    "Scott Summers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Storm",
+   "aliases": [
+    "Ororo Munroe",
+    "Ororo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jean Grey",
+   "aliases": [
+    "Phoenix",
+    "Marvel Girl",
+    "Dark Phoenix",
+    "Jean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Professor X",
+   "aliases": [
+    "Charles Xavier",
+    "Professor Xavier",
+    "Xavier",
+    "Prof. X",
+    "Charles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daredevil",
+   "aliases": [
+    "Matt Murdock",
+    "The Man Without Fear",
+    "Matt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Punisher",
+   "aliases": [
+    "Frank Castle",
+    "Frank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venom",
+   "aliases": [
+    "Eddie Brock",
+    "Agent Venom",
+    "Flash Thompson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catwoman",
+   "aliases": [
+    "Selina Kyle",
+    "Selina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Supergirl",
+   "aliases": [
+    "Kara Zor-El",
+    "Kara Danvers",
+    "Linda Lee",
+    "Kara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batgirl",
+   "aliases": [
+    "Barbara Gordon",
+    "Cassandra Cain",
+    "Orphan",
+    "Barbara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green Arrow",
+   "aliases": [
+    "Oliver Queen",
+    "Ollie",
+    "The Arrow",
+    "Oliver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr. Incredible",
+   "aliases": [
+    "Mister Incredible",
+    "Bob Parr",
+    "Bob"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hellboy",
+   "aliases": [
+    "Anung Un Rama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silver Surfer",
+   "aliases": [
+    "Norrin Radd",
+    "Shalla-Bal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Human Torch",
+   "aliases": [
+    "Johnny Storm",
+    "Jim Hammond",
+    "Johnny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mister Fantastic",
+   "aliases": [
+    "Mr. Fantastic",
+    "Reed Richards",
+    "Reed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost Rider",
+   "aliases": [
+    "Johnny Blaze",
+    "Danny Ketch",
+    "Robbie Reyes",
+    "Spirit of Vengeance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shazam",
+   "aliases": [
+    "Billy Batson",
+    "Billy"
+   ],
+   "tier": 2,
+   "lore": "DC called him Captain Marvel until 2012. In the 1940s he outsold Superman."
+  },
+  {
+   "answer": "Gamora",
+   "tier": 3
+  },
+  {
+   "answer": "Drax",
+   "aliases": [
+    "Drax the Destroyer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mantis",
+   "tier": 3
+  },
+  {
+   "answer": "Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Yondu",
+   "aliases": [
+    "Yondu Udonta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rogue",
+   "aliases": [
+    "Anna Marie",
+    "Marie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gambit",
+   "aliases": [
+    "Remy LeBeau",
+    "Remy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beast",
+   "aliases": [
+    "Hank McCoy",
+    "Henry McCoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iceman",
+   "aliases": [
+    "Bobby Drake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nightcrawler",
+   "aliases": [
+    "Kurt Wagner",
+    "Kurt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colossus",
+   "aliases": [
+    "Piotr Rasputin",
+    "Peter Rasputin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jubilee",
+   "aliases": [
+    "Jubilation Lee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kitty Pryde",
+   "aliases": [
+    "Shadowcat",
+    "Katherine Pryde",
+    "Kitty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cable",
+   "aliases": [
+    "Nathan Summers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psylocke",
+   "aliases": [
+    "Betsy Braddock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emma Frost",
+   "aliases": [
+    "White Queen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "X-23",
+   "aliases": [
+    "Laura Kinney",
+    "Laura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angel",
+   "aliases": [
+    "Archangel",
+    "Warren Worthington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magneto",
+   "aliases": [
+    "Erik Lehnsherr",
+    "Max Eisenhardt"
+   ],
+   "tier": 3,
+   "lore": "He took charge of Xavier's school in the 1980s comics, and led the X-Men in the 2024 series X-Men '97."
+  },
+  {
+   "answer": "Quicksilver",
+   "aliases": [
+    "Pietro Maximoff",
+    "Peter Maximoff",
+    "Pietro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Janet van Dyne",
+    "Hope van Dyne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "War Machine",
+   "aliases": [
+    "James Rhodes",
+    "Rhodey",
+    "Iron Patriot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Canary",
+   "aliases": [
+    "Dinah Lance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyborg",
+   "aliases": [
+    "Victor Stone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martian Manhunter",
+   "aliases": [
+    "J'onn J'onzz",
+    "John Jones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nightwing",
+   "aliases": [
+    "Dick Grayson",
+    "Dick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Batwoman",
+   "aliases": [
+    "Kate Kane",
+    "Ryan Wilder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Hood",
+   "aliases": [
+    "Jason Todd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harley Quinn",
+   "aliases": [
+    "Harleen Quinzel",
+    "Harley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raven",
+   "aliases": [
+    "Rachel Roth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starfire",
+   "aliases": [
+    "Koriand'r",
+    "Kory Anders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beast Boy",
+   "aliases": [
+    "Garfield Logan",
+    "Changeling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kid Flash",
+   "aliases": [
+    "Impulse",
+    "Bart Allen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawkman",
+   "aliases": [
+    "Carter Hall",
+    "Katar Hol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawkgirl",
+   "aliases": [
+    "Shayera Hol",
+    "Kendra Saunders",
+    "Hawkwoman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Beetle",
+   "aliases": [
+    "Jaime Reyes",
+    "Ted Kord",
+    "Dan Garrett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Booster Gold",
+   "tier": 3
+  },
+  {
+   "answer": "Plastic Man",
+   "aliases": [
+    "Eel O'Brian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Atom",
+   "aliases": [
+    "Ray Palmer",
+    "Ryan Choi",
+    "Al Pratt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firestorm",
+   "aliases": [
+    "Ronnie Raymond",
+    "Jason Rusch",
+    "Martin Stein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zatanna",
+   "aliases": [
+    "Zatanna Zatara",
+    "Zatana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doctor Fate",
+   "aliases": [
+    "Kent Nelson",
+    "Khalid Nassour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Adam",
+   "aliases": [
+    "Teth-Adam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Thing",
+   "aliases": [
+    "Ben Grimm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Invisible Woman",
+   "aliases": [
+    "Sue Storm",
+    "Susan Storm",
+    "Invisible Girl",
+    "Sue Richards",
+    "Sue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "She-Hulk",
+   "aliases": [
+    "Jennifer Walters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ms. Marvel",
+   "aliases": [
+    "Kamala Khan",
+    "Miss Marvel",
+    "Kamala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miles Morales",
+   "aliases": [
+    "Miles",
+    "Spider-Man Miles Morales"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spider-Gwen",
+   "aliases": [
+    "Gwen Stacy",
+    "Ghost-Spider",
+    "Gwen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spider-Woman",
+   "aliases": [
+    "Jessica Drew",
+    "Julia Carpenter",
+    "Mattie Franklin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luke Cage",
+   "aliases": [
+    "Power Man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iron Fist",
+   "aliases": [
+    "Danny Rand",
+    "Danny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jessica Jones",
+   "aliases": [
+    "Jewel",
+    "Jessica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elektra",
+   "aliases": [
+    "Elektra Natchios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moon Knight",
+   "aliases": [
+    "Marc Spector",
+    "Steven Grant",
+    "Mr. Knight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shang-Chi",
+   "aliases": [
+    "Master of Kung Fu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blade",
+   "aliases": [
+    "Eric Brooks",
+    "Daywalker",
+    "Bade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Bolt",
+   "aliases": [
+    "Blackagar Boltagon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nova",
+   "aliases": [
+    "Richard Rider",
+    "Sam Alexander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Namor",
+   "aliases": [
+    "Namor the Sub-Mariner",
+    "Sub-Mariner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loki",
+   "aliases": [
+    "Loki Laufeyson",
+    "God of Mischief"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shuri",
+   "tier": 3
+  },
+  {
+   "answer": "Valkyrie",
+   "aliases": [
+    "Brunnhilde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yelena Belova",
+   "aliases": [
+    "Yelena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kate Bishop",
+   "aliases": [
+    "Kate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Captain Carter",
+   "aliases": [
+    "Peggy Carter",
+    "Agent Carter",
+    "Peggy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squirrel Girl",
+   "aliases": [
+    "Doreen Green"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "America Chavez",
+   "aliases": [
+    "Miss America"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ironheart",
+   "aliases": [
+    "Riri Williams",
+    "Riri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sentry",
+   "aliases": [
+    "Robert Reynolds",
+    "Bob Reynolds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wonder Man",
+   "aliases": [
+    "Simon Williams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Guardian",
+   "aliases": [
+    "Alexei Shostakov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elastigirl",
+   "aliases": [
+    "Helen Parr",
+    "Mrs. Incredible",
+    "Rita Farr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frozone",
+   "aliases": [
+    "Lucius Best"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dash",
+   "aliases": [
+    "Dash Parr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Violet",
+   "aliases": [
+    "Violet Parr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack-Jack",
+   "aliases": [
+    "Jack-Jack Parr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baymax",
+   "tier": 3
+  },
+  {
+   "answer": "Hancock",
+   "aliases": [
+    "John Hancock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kick-Ass",
+   "aliases": [
+    "Dave Lizewski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hit-Girl",
+   "aliases": [
+    "Mindy Macready"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spawn",
+   "aliases": [
+    "Al Simmons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Invincible",
+   "aliases": [
+    "Mark Grayson",
+    "Mark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rorschach",
+   "aliases": [
+    "Walter Kovacs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doctor Manhattan",
+   "aliases": [
+    "Jon Osterman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sailor Moon",
+   "aliases": [
+    "Usagi Tsukino",
+    "Serena",
+    "Usagi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "All Might",
+   "aliases": [
+    "Toshinori Yagi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deku",
+   "aliases": [
+    "Izuku Midoriya",
+    "Midoriya",
+    "Izuku"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saitama",
+   "aliases": [
+    "One-Punch Man",
+    "Caped Baldy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ben 10",
+   "aliases": [
+    "Ben Tennyson",
+    "Ben"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Static",
+   "aliases": [
+    "Static Shock",
+    "Virgil Hawkins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Power Girl",
+   "aliases": [
+    "Karen Starr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Superboy",
+   "aliases": [
+    "Conner Kent",
+    "Kon-El",
+    "Jon Kent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krypto",
+   "aliases": [
+    "Krypto the Superdog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wonder Girl",
+   "aliases": [
+    "Donna Troy",
+    "Cassie Sandsmark",
+    "Troia",
+    "Yara Flor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steel",
+   "aliases": [
+    "John Henry Irons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mister Terrific",
+   "aliases": [
+    "Mr. Terrific",
+    "Michael Holt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peacemaker",
+   "aliases": [
+    "Christopher Smith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Captain Planet",
+   "tier": 3
+  },
+  {
+   "answer": "The Tick",
+   "tier": 3
+  },
+  {
+   "answer": "Mighty Mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Danger Mouse",
+   "tier": 3,
+   "lore": "The world's greatest secret agent, from 1981. His sidekick Penfold is a hamster, not a mole."
+  },
+  {
+   "answer": "Bananaman",
+   "aliases": [
+    "Eric Twinge"
+   ],
+   "tier": 3,
+   "lore": "A schoolboy who turns into a muscle-bound hero by eating a banana. He first appeared in the comic Nutty in 1980."
+  },
+  {
+   "answer": "SuperTed",
+   "tier": 3,
+   "lore": "A teddy bear brought to life by cosmic dust, first shown on Welsh television in 1982."
+  },
+  {
+   "answer": "Blossom",
+   "tier": 3
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 3
+  },
+  {
+   "answer": "Buttercup",
+   "tier": 3
+  },
+  {
+   "answer": "He-Man",
+   "aliases": [
+    "Prince Adam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Captain Underpants",
+   "tier": 3
+  },
+  {
+   "answer": "Zorro",
+   "aliases": [
+    "Diego de la Vega",
+    "Don Diego de la Vega",
+    "Diego"
+   ],
+   "tier": 3,
+   "lore": "A masked swordsman with a secret identity, from 1919. In several versions, young Bruce Wayne had just seen The Mark of Zorro on the night his parents died."
+  },
+  {
+   "answer": "Leonardo",
+   "aliases": [
+    "Leo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Donatello",
+   "aliases": [
+    "Donnie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raphael",
+   "aliases": [
+    "Raph"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michelangelo",
+   "aliases": [
+    "Mikey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Havok",
+   "aliases": [
+    "Havoc",
+    "Alex Summers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Polaris",
+   "aliases": [
+    "Lorna Dane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banshee",
+   "aliases": [
+    "Sean Cassidy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Multiple Man",
+   "aliases": [
+    "Jamie Madrox"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forge",
+   "tier": 4
+  },
+  {
+   "answer": "Bishop",
+   "tier": 4
+  },
+  {
+   "answer": "Dazzler",
+   "aliases": [
+    "Alison Blaire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Domino",
+   "aliases": [
+    "Neena Thurman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cannonball",
+   "aliases": [
+    "Sam Guthrie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Magik",
+   "aliases": [
+    "Illyana Rasputina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blink",
+   "tier": 4
+  },
+  {
+   "answer": "Firestar",
+   "aliases": [
+    "Angelica Jones"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Morph",
+   "tier": 4
+  },
+  {
+   "answer": "Negasonic Teenage Warhead",
+   "tier": 4
+  },
+  {
+   "answer": "Mystique",
+   "aliases": [
+    "Raven Darkholme"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spider-Man 2099",
+   "aliases": [
+    "Miguel O'Hara"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spider-Ham",
+   "aliases": [
+    "Peter Porker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spider-Punk",
+   "aliases": [
+    "Hobie Brown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scarlet Spider",
+   "aliases": [
+    "Ben Reilly",
+    "Kaine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silk",
+   "aliases": [
+    "Cindy Moon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spider-Girl",
+   "aliases": [
+    "Mayday Parker",
+    "Anya Corazon",
+    "Araña"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madame Web",
+   "aliases": [
+    "Cassandra Webb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Cat",
+   "aliases": [
+    "Felicia Hardy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Morbius",
+   "tier": 4
+  },
+  {
+   "answer": "Werewolf by Night",
+   "aliases": [
+    "Jack Russell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moon Girl",
+   "aliases": [
+    "Lunella Lafayette"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cloak",
+   "tier": 4
+  },
+  {
+   "answer": "Dagger",
+   "tier": 4
+  },
+  {
+   "answer": "Howard the Duck",
+   "tier": 4
+  },
+  {
+   "answer": "Misty Knight",
+   "tier": 4
+  },
+  {
+   "answer": "White Tiger",
+   "aliases": [
+    "Hector Ayala",
+    "Angela del Toro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Echo",
+   "aliases": [
+    "Maya Lopez"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hellcat",
+   "aliases": [
+    "Patsy Walker",
+    "Trish Walker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigra",
+   "tier": 4
+  },
+  {
+   "answer": "Mockingbird",
+   "aliases": [
+    "Bobbi Morse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spectrum",
+   "aliases": [
+    "Monica Rambeau",
+    "Photon",
+    "Monica"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Knight",
+   "aliases": [
+    "Dane Whitman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sersi",
+   "tier": 4
+  },
+  {
+   "answer": "Ikaris",
+   "tier": 4
+  },
+  {
+   "answer": "Hercules",
+   "tier": 4
+  },
+  {
+   "answer": "Beta Ray Bill",
+   "tier": 4
+  },
+  {
+   "answer": "Lady Sif",
+   "aliases": [
+    "Sif"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jane Foster",
+   "aliases": [
+    "The Mighty Thor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mar-Vell",
+   "aliases": [
+    "Captain Mar-Vell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Okoye",
+   "tier": 4
+  },
+  {
+   "answer": "Medusa",
+   "tier": 4
+  },
+  {
+   "answer": "Lockjaw",
+   "tier": 4
+  },
+  {
+   "answer": "Cosmo",
+   "aliases": [
+    "Cosmo the Spacedog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adam Warlock",
+   "aliases": [
+    "Warlock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Captain Britain",
+   "aliases": [
+    "Brian Braddock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wiccan",
+   "aliases": [
+    "Billy Kaplan",
+    "Billy Maximoff"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hulkling",
+   "aliases": [
+    "Teddy Altman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Hulk",
+   "aliases": [
+    "Thaddeus Ross"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "U.S. Agent",
+   "aliases": [
+    "John Walker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Quake",
+   "aliases": [
+    "Daisy Johnson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rescue",
+   "aliases": [
+    "Pepper Potts",
+    "Pepper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wong",
+   "tier": 4
+  },
+  {
+   "answer": "Huntress",
+   "aliases": [
+    "Helena Bertinelli",
+    "Helena Wayne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oracle",
+   "tier": 4
+  },
+  {
+   "answer": "Ace the Bat-Hound",
+   "aliases": [
+    "Ace"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swamp Thing",
+   "tier": 4
+  },
+  {
+   "answer": "John Constantine",
+   "aliases": [
+    "Constantine",
+    "Hellblazer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Animal Man",
+   "aliases": [
+    "Buddy Baker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elongated Man",
+   "aliases": [
+    "Ralph Dibny"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vixen",
+   "aliases": [
+    "Mari McCabe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Lightning",
+   "aliases": [
+    "Jefferson Pierce"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Metamorpho",
+   "aliases": [
+    "Rex Mason"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mister Miracle",
+   "aliases": [
+    "Mr. Miracle",
+    "Scott Free"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Big Barda",
+   "tier": 4
+  },
+  {
+   "answer": "Stargirl",
+   "aliases": [
+    "Courtney Whitmore"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Speedy",
+   "aliases": [
+    "Roy Harper",
+    "Arsenal",
+    "Mia Dearden",
+    "Red Arrow",
+    "Thea Queen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Question",
+   "aliases": [
+    "Vic Sage",
+    "Renee Montoya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aqualad",
+   "aliases": [
+    "Kaldur'ahm",
+    "Jackson Hyde"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mera",
+   "tier": 4
+  },
+  {
+   "answer": "Kilowog",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Martian",
+   "aliases": [
+    "M'gann M'orzz",
+    "Megan Morse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bloodsport",
+   "tier": 4
+  },
+  {
+   "answer": "King Shark",
+   "aliases": [
+    "Nanaue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Katana",
+   "tier": 4
+  },
+  {
+   "answer": "Deadshot",
+   "tier": 4
+  },
+  {
+   "answer": "Lobo",
+   "tier": 4
+  },
+  {
+   "answer": "Nite Owl",
+   "aliases": [
+    "Dan Dreiberg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silk Spectre",
+   "aliases": [
+    "Laurie Juspeczyk"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ozymandias",
+   "aliases": [
+    "Adrian Veidt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Comedian",
+   "aliases": [
+    "Edward Blake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Omni-Man",
+   "aliases": [
+    "Nolan Grayson",
+    "Nolan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atom Eve",
+   "aliases": [
+    "Eve"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Starlight",
+   "aliases": [
+    "Annie January",
+    "Annie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Queen Maeve",
+   "tier": 4
+  },
+  {
+   "answer": "Hiro Hamada",
+   "aliases": [
+    "Hiro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megamind",
+   "tier": 4
+  },
+  {
+   "answer": "Metro Man",
+   "tier": 4
+  },
+  {
+   "answer": "Big Daddy",
+   "tier": 4
+  },
+  {
+   "answer": "Abe Sapien",
+   "tier": 4
+  },
+  {
+   "answer": "The Mask",
+   "aliases": [
+    "Stanley Ipkiss"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bloodshot",
+   "tier": 4
+  },
+  {
+   "answer": "The Phantom",
+   "tier": 4
+  },
+  {
+   "answer": "The Shadow",
+   "aliases": [
+    "Lamont Cranston"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Hornet",
+   "aliases": [
+    "Britt Reid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Darkwing Duck",
+   "tier": 4
+  },
+  {
+   "answer": "Underdog",
+   "tier": 4
+  },
+  {
+   "answer": "Space Ghost",
+   "tier": 4
+  },
+  {
+   "answer": "Hong Kong Phooey",
+   "tier": 4
+  },
+  {
+   "answer": "Danny Phantom",
+   "tier": 4
+  },
+  {
+   "answer": "Ladybug",
+   "aliases": [
+    "Marinette Dupain-Cheng"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cat Noir",
+   "aliases": [
+    "Chat Noir",
+    "Adrien Agreste"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "She-Ra",
+   "aliases": [
+    "Princess Adora",
+    "Adora"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Inspector Gadget",
+   "tier": 4
+  },
+  {
+   "answer": "Astro Boy",
+   "aliases": [
+    "Mighty Atom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ultraman",
+   "tier": 4
+  },
+  {
+   "answer": "Goku",
+   "aliases": [
+    "Son Goku"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bakugo",
+   "aliases": [
+    "Katsuki Bakugo",
+    "Bakugou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shoto Todoroki",
+   "aliases": [
+    "Todoroki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Ranger",
+   "aliases": [
+    "Jason Lee Scott",
+    "Jason Scott"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink Ranger",
+   "aliases": [
+    "Kimberly Hart"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Ranger",
+   "aliases": [
+    "Billy Cranston"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Ranger",
+   "aliases": [
+    "Trini Kwan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Ranger",
+   "aliases": [
+    "Zack Taylor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Ranger",
+   "aliases": [
+    "Tommy Oliver"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Judge Dredd",
+   "tier": 4
+  },
+  {
+   "answer": "Splinter",
+   "tier": 4
+  },
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ava Starr"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vigilante",
+   "tier": 4
+  },
+  {
+   "answer": "Poison Ivy",
+   "tier": 4
+  },
+  {
+   "answer": "Buffy",
+   "aliases": [
+    "Buffy Summers",
+    "Buffy the Vampire Slayer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Captain Boomerang",
+   "aliases": [
+    "Boomerang",
+    "Digger Harkness"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vibe",
+   "aliases": [
+    "Cisco Ramon",
+    "Cisco"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Canary",
+   "aliases": [
+    "Sara Lance"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Killer Frost",
+   "aliases": [
+    "Caitlin Snow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gwenpool",
+   "aliases": [
+    "Gwen Poole"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sylvie",
+   "tier": 4
+  },
+  {
+   "answer": "Krrish",
+   "tier": 4
+  },
+  {
+   "answer": "Shaktimaan",
+   "tier": 4
+  },
+  {
+   "answer": "Mirage",
+   "aliases": [
+    "Dani Moonstar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wolfsbane",
+   "aliases": [
+    "Rahne Sinclair"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunspot",
+   "aliases": [
+    "Roberto da Costa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longshot",
+   "tier": 5
+  },
+  {
+   "answer": "Armor",
+   "aliases": [
+    "Hisako Ichiki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pixie",
+   "tier": 5
+  },
+  {
+   "answer": "Hope Summers",
+   "tier": 5
+  },
+  {
+   "answer": "Rachel Summers",
+   "tier": 5
+  },
+  {
+   "answer": "Northstar",
+   "tier": 5
+  },
+  {
+   "answer": "Aurora",
+   "tier": 5
+  },
+  {
+   "answer": "Sunfire",
+   "tier": 5
+  },
+  {
+   "answer": "Thunderbird",
+   "tier": 5
+  },
+  {
+   "answer": "Doop",
+   "tier": 5
+  },
+  {
+   "answer": "Siryn",
+   "tier": 5
+  },
+  {
+   "answer": "Warpath",
+   "tier": 5
+  },
+  {
+   "answer": "Shatterstar",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Deadpool",
+   "tier": 5
+  },
+  {
+   "answer": "Dogpool",
+   "tier": 5
+  },
+  {
+   "answer": "Yukio",
+   "tier": 5
+  },
+  {
+   "answer": "Silver Sable",
+   "tier": 5
+  },
+  {
+   "answer": "Kraven",
+   "aliases": [
+    "Kraven the Hunter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Man-Thing",
+   "tier": 5
+  },
+  {
+   "answer": "Elsa Bloodstone",
+   "tier": 5
+  },
+  {
+   "answer": "Brother Voodoo",
+   "aliases": [
+    "Doctor Voodoo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Daimon Hellstrom",
+   "aliases": [
+    "Son of Satan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devil Dinosaur",
+   "tier": 5
+  },
+  {
+   "answer": "Colleen Wing",
+   "tier": 5
+  },
+  {
+   "answer": "Thena",
+   "tier": 5
+  },
+  {
+   "answer": "Kingo",
+   "tier": 5
+  },
+  {
+   "answer": "Makkari",
+   "tier": 5
+  },
+  {
+   "answer": "Gilgamesh",
+   "tier": 5
+  },
+  {
+   "answer": "Ajak",
+   "tier": 5
+  },
+  {
+   "answer": "Druig",
+   "tier": 5
+  },
+  {
+   "answer": "Phastos",
+   "tier": 5
+  },
+  {
+   "answer": "Sprite",
+   "tier": 5
+  },
+  {
+   "answer": "Heimdall",
+   "tier": 5
+  },
+  {
+   "answer": "Genis-Vell",
+   "tier": 5
+  },
+  {
+   "answer": "Phyla-Vell",
+   "tier": 5
+  },
+  {
+   "answer": "Quasar",
+   "tier": 5
+  },
+  {
+   "answer": "Moondragon",
+   "tier": 5
+  },
+  {
+   "answer": "Nighthawk",
+   "tier": 5
+  },
+  {
+   "answer": "Hyperion",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Marvel",
+   "tier": 5
+  },
+  {
+   "answer": "Patriot",
+   "tier": 5
+  },
+  {
+   "answer": "Speed",
+   "aliases": [
+    "Tommy Shepherd"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stature",
+   "aliases": [
+    "Cassie Lang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crystal",
+   "tier": 5
+  },
+  {
+   "answer": "Karnak",
+   "tier": 5
+  },
+  {
+   "answer": "Gorgon",
+   "tier": 5
+  },
+  {
+   "answer": "Franklin Richards",
+   "tier": 5
+  },
+  {
+   "answer": "Valeria Richards",
+   "tier": 5
+  },
+  {
+   "answer": "H.E.R.B.I.E.",
+   "tier": 5
+  },
+  {
+   "answer": "Union Jack",
+   "tier": 5
+  },
+  {
+   "answer": "Spitfire",
+   "tier": 5
+  },
+  {
+   "answer": "Miracleman",
+   "aliases": [
+    "Marvelman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kraglin",
+   "tier": 5
+  },
+  {
+   "answer": "Lockheed",
+   "tier": 5
+  },
+  {
+   "answer": "Goliath",
+   "aliases": [
+    "Bill Foster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speedball",
+   "tier": 5
+  },
+  {
+   "answer": "Mr. Immortal",
+   "aliases": [
+    "Mister Immortal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Flatman",
+   "tier": 5
+  },
+  {
+   "answer": "Big Bertha",
+   "tier": 5
+  },
+  {
+   "answer": "Isaiah Bradley",
+   "tier": 5
+  },
+  {
+   "answer": "Scarlet Scarab",
+   "aliases": [
+    "Layla El-Faouly"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spider-Man Noir",
+   "aliases": [
+    "Spider-Noir"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peni Parker",
+   "aliases": [
+    "SP//dr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spider-Man India",
+   "aliases": [
+    "Pavitr Prabhakar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clea",
+   "tier": 5
+  },
+  {
+   "answer": "Ka-Zar",
+   "tier": 5
+  },
+  {
+   "answer": "Deathlok",
+   "tier": 5
+  },
+  {
+   "answer": "Nomad",
+   "tier": 5
+  },
+  {
+   "answer": "Songbird",
+   "tier": 5
+  },
+  {
+   "answer": "Marvel Boy",
+   "aliases": [
+    "Noh-Varr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amadeus Cho",
+   "aliases": [
+    "Totally Awesome Hulk",
+    "Brawn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luna Snow",
+   "tier": 5
+  },
+  {
+   "answer": "Jeff the Land Shark",
+   "tier": 5
+  },
+  {
+   "answer": "Batwing",
+   "tier": 5
+  },
+  {
+   "answer": "Azrael",
+   "tier": 5
+  },
+  {
+   "answer": "Spoiler",
+   "tier": 5
+  },
+  {
+   "answer": "Red Robin",
+   "tier": 5
+  },
+  {
+   "answer": "Signal",
+   "aliases": [
+    "Duke Thomas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bat-Mite",
+   "tier": 5
+  },
+  {
+   "answer": "Mary Marvel",
+   "aliases": [
+    "Mary Bromfield"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Freddy Freeman",
+   "aliases": [
+    "Captain Marvel Jr.",
+    "Captain Marvel Junior"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Etrigan",
+   "aliases": [
+    "The Demon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deadman",
+   "aliases": [
+    "Boston Brand"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Spectre",
+   "aliases": [
+    "Specter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phantom Stranger",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Atom",
+   "tier": 5
+  },
+  {
+   "answer": "Orion",
+   "tier": 5
+  },
+  {
+   "answer": "Wildcat",
+   "tier": 5
+  },
+  {
+   "answer": "Jesse Quick",
+   "tier": 5
+  },
+  {
+   "answer": "Superwoman",
+   "tier": 5
+  },
+  {
+   "answer": "Streaky",
+   "tier": 5
+  },
+  {
+   "answer": "Bizarro",
+   "tier": 5
+  },
+  {
+   "answer": "Nubia",
+   "tier": 5
+  },
+  {
+   "answer": "Terra",
+   "tier": 5
+  },
+  {
+   "answer": "Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Dove",
+   "tier": 5
+  },
+  {
+   "answer": "Mogo",
+   "tier": 5,
+   "lore": "A living planet, and a Green Lantern. Alan Moore introduced him in a 1985 story called 'Mogo Doesn't Socialize'."
+  },
+  {
+   "answer": "Tomar-Re",
+   "tier": 5
+  },
+  {
+   "answer": "Abin Sur",
+   "tier": 5
+  },
+  {
+   "answer": "Saturn Girl",
+   "tier": 5
+  },
+  {
+   "answer": "Cosmic Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Lightning Lad",
+   "tier": 5
+  },
+  {
+   "answer": "Brainiac 5",
+   "tier": 5
+  },
+  {
+   "answer": "Mon-El",
+   "tier": 5
+  },
+  {
+   "answer": "Bouncing Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Chameleon Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Ultra Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Shrinking Violet",
+   "tier": 5
+  },
+  {
+   "answer": "Triplicate Girl",
+   "aliases": [
+    "Duo Damsel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phantom Girl",
+   "tier": 5
+  },
+  {
+   "answer": "Dream Girl",
+   "tier": 5
+  },
+  {
+   "answer": "Timber Wolf",
+   "tier": 5
+  },
+  {
+   "answer": "Element Lad",
+   "tier": 5
+  },
+  {
+   "answer": "Star Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Arm-Fall-Off-Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Ice",
+   "tier": 5
+  },
+  {
+   "answer": "Fire",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Devil",
+   "tier": 5
+  },
+  {
+   "answer": "Red Tornado",
+   "tier": 5
+  },
+  {
+   "answer": "Ratcatcher 2",
+   "aliases": [
+    "Ratcatcher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Polka-Dot Man",
+   "tier": 5
+  },
+  {
+   "answer": "El Diablo",
+   "tier": 5
+  },
+  {
+   "answer": "Jonah Hex",
+   "tier": 5
+  },
+  {
+   "answer": "Robotman",
+   "aliases": [
+    "Cliff Steele"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Negative Man",
+   "aliases": [
+    "Larry Trainor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crazy Jane",
+   "tier": 5
+  },
+  {
+   "answer": "Atom Smasher",
+   "tier": 5
+  },
+  {
+   "answer": "Cyclone",
+   "tier": 5
+  },
+  {
+   "answer": "Hourman",
+   "tier": 5
+  },
+  {
+   "answer": "Starman",
+   "tier": 5
+  },
+  {
+   "answer": "Sandman",
+   "aliases": [
+    "Wesley Dodds"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doctor Mid-Nite",
+   "tier": 5
+  },
+  {
+   "answer": "Liberty Belle",
+   "tier": 5
+  },
+  {
+   "answer": "Doll Man",
+   "tier": 5
+  },
+  {
+   "answer": "Phantom Lady",
+   "tier": 5
+  },
+  {
+   "answer": "The Ray",
+   "tier": 5
+  },
+  {
+   "answer": "Zan",
+   "tier": 5
+  },
+  {
+   "answer": "Jayna",
+   "tier": 5
+  },
+  {
+   "answer": "Ambush Bug",
+   "tier": 5
+  },
+  {
+   "answer": "Hooded Justice",
+   "tier": 5
+  },
+  {
+   "answer": "Sister Night",
+   "tier": 5
+  },
+  {
+   "answer": "Allen the Alien",
+   "tier": 5
+  },
+  {
+   "answer": "Battle Beast",
+   "tier": 5
+  },
+  {
+   "answer": "Rex Splode",
+   "tier": 5
+  },
+  {
+   "answer": "Dupli-Kate",
+   "tier": 5
+  },
+  {
+   "answer": "Monster Girl",
+   "tier": 5
+  },
+  {
+   "answer": "A-Train",
+   "tier": 5
+  },
+  {
+   "answer": "The Deep",
+   "tier": 5
+  },
+  {
+   "answer": "Black Noir",
+   "tier": 5
+  },
+  {
+   "answer": "Soldier Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Kimiko",
+   "tier": 5
+  },
+  {
+   "answer": "Translucent",
+   "tier": 5
+  },
+  {
+   "answer": "Number Five",
+   "aliases": [
+    "Five Hargreeves",
+    "Five",
+    "Hargreeves"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luther Hargreeves",
+   "aliases": [
+    "Spaceboy",
+    "Luther"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diego Hargreeves",
+   "aliases": [
+    "The Kraken"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Allison Hargreeves",
+   "aliases": [
+    "The Rumor",
+    "The Rumour",
+    "Allison"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Klaus Hargreeves",
+   "aliases": [
+    "The Séance",
+    "Klaus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vanya Hargreeves",
+   "aliases": [
+    "Viktor Hargreeves",
+    "The White Violin",
+    "Vanya",
+    "Viktor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ben Hargreeves",
+   "aliases": [
+    "The Horror"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Savage Dragon",
+   "tier": 5
+  },
+  {
+   "answer": "Witchblade",
+   "tier": 5
+  },
+  {
+   "answer": "X-O Manowar",
+   "tier": 5
+  },
+  {
+   "answer": "Ninjak",
+   "tier": 5
+  },
+  {
+   "answer": "Shadowman",
+   "tier": 5
+  },
+  {
+   "answer": "Faith",
+   "aliases": [
+    "Zephyr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Solar",
+   "tier": 5
+  },
+  {
+   "answer": "Turok",
+   "tier": 5
+  },
+  {
+   "answer": "Kato",
+   "tier": 5
+  },
+  {
+   "answer": "The Spirit",
+   "tier": 5
+  },
+  {
+   "answer": "Doc Savage",
+   "tier": 5
+  },
+  {
+   "answer": "The Shield",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Midnight",
+   "tier": 5
+  },
+  {
+   "answer": "Black Terror",
+   "tier": 5
+  },
+  {
+   "answer": "Liz Sherman",
+   "tier": 5
+  },
+  {
+   "answer": "Mandrake the Magician",
+   "aliases": [
+    "Mandrake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Lone Ranger",
+   "tier": 5
+  },
+  {
+   "answer": "RoboCop",
+   "tier": 5
+  },
+  {
+   "answer": "The Crow",
+   "aliases": [
+    "Eric Draven"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Darkman",
+   "tier": 5
+  },
+  {
+   "answer": "The Rocketeer",
+   "aliases": [
+    "Cliff Secord"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "David Dunn",
+   "aliases": [
+    "The Overseer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Popeye",
+   "tier": 5
+  },
+  {
+   "answer": "Atom Ant",
+   "tier": 5
+  },
+  {
+   "answer": "Birdman",
+   "tier": 5
+  },
+  {
+   "answer": "Super Chicken",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Caveman",
+   "tier": 5
+  },
+  {
+   "answer": "Freakazoid",
+   "tier": 5
+  },
+  {
+   "answer": "Batfink",
+   "tier": 5
+  },
+  {
+   "answer": "Kim Possible",
+   "tier": 5
+  },
+  {
+   "answer": "Catboy",
+   "tier": 5
+  },
+  {
+   "answer": "Owlette",
+   "tier": 5
+  },
+  {
+   "answer": "Gekko",
+   "tier": 5
+  },
+  {
+   "answer": "Penfold",
+   "tier": 5
+  },
+  {
+   "answer": "Spotty",
+   "tier": 5
+  },
+  {
+   "answer": "Supergran",
+   "tier": 5
+  },
+  {
+   "answer": "Billy the Cat",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Scarlet",
+   "tier": 5
+  },
+  {
+   "answer": "Bolt",
+   "tier": 5
+  },
+  {
+   "answer": "Gizmoduck",
+   "tier": 5
+  },
+  {
+   "answer": "Super Goof",
+   "tier": 5
+  },
+  {
+   "answer": "Duck Avenger",
+   "aliases": [
+    "Paperinik"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Casey Jones",
+   "tier": 5
+  },
+  {
+   "answer": "GoGo Tomago",
+   "aliases": [
+    "GoGo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Honey Lemon",
+   "tier": 5
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 5
+  },
+  {
+   "answer": "Supertato",
+   "tier": 5
+  },
+  {
+   "answer": "Superworm",
+   "tier": 5
+  },
+  {
+   "answer": "Super Grover",
+   "tier": 5
+  },
+  {
+   "answer": "Dog Man",
+   "tier": 5
+  },
+  {
+   "answer": "Kamen Rider",
+   "tier": 5
+  },
+  {
+   "answer": "Cyborg 009",
+   "tier": 5
+  },
+  {
+   "answer": "Great Saiyaman",
+   "aliases": [
+    "Gohan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Mercury",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Mars",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Jupiter",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Venus",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Saturn",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Uranus",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Neptune",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Pluto",
+   "tier": 5
+  },
+  {
+   "answer": "Sailor Chibi Moon",
+   "aliases": [
+    "Chibiusa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tuxedo Mask",
+   "tier": 5
+  },
+  {
+   "answer": "Ochaco Uraraka",
+   "aliases": [
+    "Uravity",
+    "Uraraka",
+    "Ochaco"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Endeavor",
+   "aliases": [
+    "Endeavour"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eraser Head",
+   "aliases": [
+    "Shota Aizawa",
+    "Aizawa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hawks",
+   "tier": 5
+  },
+  {
+   "answer": "Tenya Iida",
+   "aliases": [
+    "Ingenium",
+    "Iida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kirishima",
+   "aliases": [
+    "Red Riot",
+    "Eijiro Kirishima"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Froppy",
+   "aliases": [
+    "Tsuyu Asui",
+    "Tsuyu",
+    "Tsu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lemillion",
+   "aliases": [
+    "Mirio Togata",
+    "Mirio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Genos",
+   "tier": 5
+  },
+  {
+   "answer": "Mumen Rider",
+   "tier": 5
+  },
+  {
+   "answer": "Tatsumaki",
+   "tier": 5
+  },
+  {
+   "answer": "Cole MacGrath",
+   "tier": 5
+  },
+  {
+   "answer": "Delsin Rowe",
+   "tier": 5
+  },
+  {
+   "answer": "Viewtiful Joe",
+   "tier": 5
+  },
+  {
+   "answer": "The Greatest American Hero",
+   "aliases": [
+    "Ralph Hinkley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Six Million Dollar Man",
+   "aliases": [
+    "Steve Austin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Bionic Woman",
+   "aliases": [
+    "Jaime Sommers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hiro Nakamura",
+   "tier": 5
+  },
+  {
+   "answer": "Claire Bennet",
+   "tier": 5
+  },
+  {
+   "answer": "Peter Petrelli",
+   "tier": 5
+  },
+  {
+   "answer": "Throg",
+   "aliases": [
+    "Frog of Thunder",
+    "Simon Walterson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Captain Cold",
+   "tier": 5
+  },
+  {
+   "answer": "Killer Croc",
+   "tier": 5
+  },
+  {
+   "answer": "X-Man",
+   "aliases": [
+    "Nate Grey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Husk",
+   "aliases": [
+    "Paige Guthrie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marrow",
+   "tier": 5
+  },
+  {
+   "answer": "Angela",
+   "tier": 5
+  },
+  {
+   "answer": "Midnight",
+   "tier": 5
+  },
+  {
+   "answer": "King",
+   "tier": 5
+  },
+  {
+   "answer": "Meteor Man",
+   "tier": 5
+  },
+  {
+   "answer": "Condorman",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Barbell",
+   "tier": 5
+  },
+  {
+   "answer": "Spider-UK",
+   "aliases": [
+    "Billy Braddock"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Invisible Kid",
+   "tier": 5
+  },
+  {
+   "answer": "War Woman",
+   "tier": 5
+  },
+  {
+   "answer": "Snowbird",
+   "tier": 5
+  },
+  {
+   "answer": "The Immortal",
+   "tier": 5
+  },
+  {
+   "answer": "Lightning",
+   "aliases": [
+    "Jennifer Pierce"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thunder",
+   "aliases": [
+    "Anissa Pierce"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nico Minoru",
+   "aliases": [
+    "Sister Grimm",
+    "Nico"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karolina Dean",
+   "aliases": [
+    "Karolina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Molly Hayes",
+   "aliases": [
+    "Princess Powerful"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chase Stein",
+   "tier": 5
+  },
+  {
+   "answer": "Gert Yorkes",
+   "aliases": [
+    "Gert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Old Lace",
+   "tier": 5
+  },
+  {
+   "answer": "Kwame",
+   "tier": 5
+  },
+  {
+   "answer": "Wheeler",
+   "tier": 5
+  },
+  {
+   "answer": "Linka",
+   "tier": 5
+  },
+  {
+   "answer": "Gi",
+   "tier": 5
+  },
+  {
+   "answer": "Ma-Ti",
+   "tier": 5
+  },
+  {
+   "answer": "Guardian",
+   "aliases": [
+    "Vindicator",
+    "James Hudson",
+    "Heather Hudson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sasquatch",
+   "tier": 5
+  },
+  {
+   "answer": "Puck",
+   "tier": 5
+  },
+  {
+   "answer": "Shaman",
+   "tier": 5
+  },
+  {
+   "answer": "Apache Chief",
+   "tier": 5
+  },
+  {
+   "answer": "Black Vulcan",
+   "tier": 5
+  },
+  {
+   "answer": "Samurai",
+   "tier": 5
+  },
+  {
+   "answer": "El Dorado",
+   "tier": 5
+  },
+  {
+   "answer": "Gleek",
+   "tier": 5
+  },
+  {
+   "answer": "Doorman",
+   "tier": 5
+  },
+  {
+   "answer": "Dinah Soar",
+   "tier": 5
+  },
+  {
+   "answer": "Iron Lad",
+   "tier": 5
+  },
+  {
+   "answer": "Prodigy",
+   "tier": 5
+  },
+  {
+   "answer": "Fred",
+   "aliases": [
+    "Fredzilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Johnny Thunder",
+   "tier": 5
+  },
+  {
+   "answer": "Martinex",
+   "tier": 5
+  },
+  {
+   "answer": "Charlie-27",
+   "tier": 5
+  },
+  {
+   "answer": "Starhawk",
+   "aliases": [
+    "Stakar Ogord"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aleta",
+   "tier": 5
+  },
+  {
+   "answer": "Major Victory",
+   "aliases": [
+    "Vance Astro"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mr. Furious",
+   "aliases": [
+    "Mister Furious"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Shoveler",
+   "tier": 5
+  },
+  {
+   "answer": "The Blue Raja",
+   "tier": 5
+  },
+  {
+   "answer": "The Bowler",
+   "tier": 5
+  },
+  {
+   "answer": "Invisible Boy",
+   "tier": 5
+  },
+  {
+   "answer": "The Spleen",
+   "tier": 5
+  },
+  {
+   "answer": "The Sphinx",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Amazing",
+   "tier": 5
+  },
+  {
+   "answer": "Voyd",
+   "tier": 5
+  },
+  {
+   "answer": "Gazerbeam",
+   "tier": 5
+  },
+  {
+   "answer": "Dynaguy",
+   "tier": 5
+  },
+  {
+   "answer": "Thunderhead",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Metropolis",
+   "tier": 5
+  },
+  {
+   "answer": "Mothman",
+   "tier": 5
+  },
+  {
+   "answer": "Dollar Bill",
+   "tier": 5
+  },
+  {
+   "answer": "Silhouette",
+   "tier": 5
+  },
+  {
+   "answer": "Looking Glass",
+   "tier": 5
+  },
+  {
+   "answer": "Marie Moreau",
+   "tier": 5
+  },
+  {
+   "answer": "Jordan Li",
+   "tier": 5
+  },
+  {
+   "answer": "Robot",
+   "aliases": [
+    "Rudy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Samson",
+   "tier": 5
+  },
+  {
+   "answer": "Green Ghost",
+   "tier": 5
+  },
+  {
+   "answer": "Red Rush",
+   "tier": 5
+  },
+  {
+   "answer": "Darkwing",
+   "tier": 5
+  },
+  {
+   "answer": "Shrinking Rae",
+   "tier": 5
+  },
+  {
+   "answer": "Bulletproof",
+   "tier": 5
+  },
+  {
+   "answer": "Kid Omni-Man",
+   "aliases": [
+    "Oliver Grayson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Judomaster",
+   "aliases": [
+    "Rip Jagger"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Karate Kid",
+   "tier": 5
+  },
+  {
+   "answer": "Sun Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Colossal Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Ferro Lad",
+   "tier": 5
+  },
+  {
+   "answer": "Wildfire",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Projectra",
+   "tier": 5
+  },
+  {
+   "answer": "Dawnstar",
+   "tier": 5
+  },
+  {
+   "answer": "Light Lass",
+   "tier": 5
+  },
+  {
+   "answer": "Bluebird",
+   "aliases": [
+    "Harper Row"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tawky Tawny",
+   "tier": 5
+  },
+  {
+   "answer": "Darla Dudley",
+   "aliases": [
+    "Darla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eugene Choi",
+   "tier": 5
+  },
+  {
+   "answer": "Pedro Peña",
+   "tier": 5
+  },
+  {
+   "answer": "G'nort",
+   "tier": 5
+  },
+  {
+   "answer": "Ch'p",
+   "tier": 5
+  },
+  {
+   "answer": "Saint Walker",
+   "tier": 5
+  },
+  {
+   "answer": "Beppo",
+   "aliases": [
+    "Beppo the Super-Monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Comet the Super-Horse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jimmy Olsen",
+   "aliases": [
+    "Elastic Lad",
+    "Superman's Pal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rick Jones",
+   "aliases": [
+    "A-Bomb"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Toro",
+   "tier": 5
+  },
+  {
+   "answer": "Doc Samson",
+   "tier": 5
+  },
+  {
+   "answer": "Skaar",
+   "tier": 5
+  },
+  {
+   "answer": "Red She-Hulk",
+   "aliases": [
+    "Betty Ross"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thunderstrike",
+   "aliases": [
+    "Eric Masterson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Night Thrasher",
+   "tier": 5
+  },
+  {
+   "answer": "Namorita",
+   "tier": 5
+  },
+  {
+   "answer": "Darwin",
+   "tier": 5
+  },
+  {
+   "answer": "Chamber",
+   "tier": 5
+  },
+  {
+   "answer": "Sage",
+   "tier": 5
+  },
+  {
+   "answer": "Maggott",
+   "tier": 5
+  },
+  {
+   "answer": "Fantomex",
+   "tier": 5
+  },
+  {
+   "answer": "Hellion",
+   "tier": 5
+  },
+  {
+   "answer": "Anole",
+   "tier": 5
+  },
+  {
+   "answer": "Rockslide",
+   "tier": 5
+  },
+  {
+   "answer": "Surge",
+   "tier": 5
+  },
+  {
+   "answer": "Cecilia Reyes",
+   "tier": 5
+  },
+  {
+   "answer": "Omega Sentinel",
+   "tier": 5
+  },
+  {
+   "answer": "Karma",
+   "tier": 5
+  },
+  {
+   "answer": "Cypher",
+   "tier": 5
+  },
+  {
+   "answer": "Magma",
+   "tier": 5
+  },
+  {
+   "answer": "Boom-Boom",
+   "aliases": [
+    "Boomer",
+    "Meltdown"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Legion",
+   "aliases": [
+    "David Haller"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bumblebee",
+   "aliases": [
+    "Karen Beecher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jericho",
+   "tier": 5
+  },
+  {
+   "answer": "Artemis",
+   "aliases": [
+    "Artemis Crock"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spartan",
+   "aliases": [
+    "John Diggle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yo-Yo",
+   "aliases": [
+    "Elena Rodriguez"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kahhori",
+   "tier": 5
+  },
+  {
+   "answer": "Spider-Byte",
+   "tier": 5
+  },
+  {
+   "answer": "Spider-Boy",
+   "aliases": [
+    "Bailey Briggs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Superior Spider-Man",
+   "tier": 5
+  },
+  {
+   "answer": "Jocasta",
+   "tier": 5
+  },
+  {
+   "answer": "Kidpool",
+   "tier": 5
+  },
+  {
+   "answer": "Nicepool",
+   "tier": 5
+  },
+  {
+   "answer": "Headpool",
+   "tier": 5
+  },
+  {
+   "answer": "Korg",
+   "tier": 5
+  },
+  {
+   "answer": "White Ranger",
+   "tier": 5
+  },
+  {
+   "answer": "Mirko",
+   "aliases": [
+    "Rumi Usagiyama"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Momo Yaoyorozu",
+   "aliases": [
+    "Creati",
+    "Yaoyorozu",
+    "Momo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tokoyami",
+   "aliases": [
+    "Fumikage Tokoyami",
+    "Tsukuyomi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kaminari",
+   "aliases": [
+    "Denki Kaminari",
+    "Chargebolt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mt. Lady",
+   "aliases": [
+    "Mount Lady"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Best Jeanist",
+   "tier": 5
+  },
+  {
+   "answer": "Gran Torino",
+   "tier": 5
+  },
+  {
+   "answer": "Present Mic",
+   "tier": 5
+  },
+  {
+   "answer": "Shinso",
+   "aliases": [
+    "Hitoshi Shinso"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fat Gum",
+   "tier": 5
+  },
+  {
+   "answer": "Kamui Woods",
+   "tier": 5
+  },
+  {
+   "answer": "Edgeshot",
+   "tier": 5
+  },
+  {
+   "answer": "Silver Fang",
+   "aliases": [
+    "Bang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fubuki",
+   "aliases": [
+    "Blizzard of Hell"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Metal Bat",
+   "tier": 5
+  },
+  {
+   "answer": "Puri-Puri Prisoner",
+   "tier": 5
+  },
+  {
+   "answer": "Wild Tiger",
+   "aliases": [
+    "Kotetsu Kaburagi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anpanman",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Bat",
+   "tier": 5
+  },
+  {
+   "answer": "Arthur",
+   "tier": 5
+  },
+  {
+   "answer": "Launchpad McQuack",
+   "aliases": [
+    "Launchpad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gosalyn",
+   "aliases": [
+    "Gosalyn Mallard",
+    "Quiverwing Quack"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ron Stoppable",
+   "aliases": [
+    "Ron"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rufus",
+   "tier": 5
+  },
+  {
+   "answer": "Earthworm Jim",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Man",
+   "tier": 5
+  },
+  {
+   "answer": "Kid Danger",
+   "aliases": [
+    "Henry Hart"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rena Rouge",
+   "tier": 5
+  },
+  {
+   "answer": "Carapace",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Blankman",
+   "tier": 5
+  },
+  {
+   "answer": "Thermoman",
+   "tier": 5
+  },
+  {
+   "answer": "Mr. India",
+   "aliases": [
+    "Mister India"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Minnal Murali",
+   "tier": 5
+  },
+  {
+   "answer": "Nagraj",
+   "tier": 5
+  },
+  {
+   "answer": "Super Commando Dhruv",
+   "aliases": [
+    "Dhruv"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doga",
+   "tier": 5
+  },
+  {
+   "answer": "G.One",
+   "tier": 5
+  },
+  {
+   "answer": "Flying Jatt",
+   "tier": 5
+  },
+  {
+   "answer": "El Chapulín Colorado",
+   "aliases": [
+    "Chapulín Colorado"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kalimán",
+   "tier": 5
+  },
+  {
+   "answer": "Darna",
+   "tier": 5
+  },
+  {
+   "answer": "Lastikman",
+   "tier": 5
+  },
+  {
+   "answer": "Devilman",
+   "tier": 5
+  },
+  {
+   "answer": "Madman",
+   "tier": 5
+  },
+  {
+   "answer": "Flaming Carrot",
+   "tier": 5
+  },
+  {
+   "answer": "The Maxx",
+   "tier": 5
+  },
+  {
+   "answer": "Lobster Johnson",
+   "tier": 5
+  },
+  {
+   "answer": "Samaritan",
+   "tier": 5
+  },
+  {
+   "answer": "Midnighter",
+   "tier": 5
+  },
+  {
+   "answer": "Apollo",
+   "tier": 5
+  },
+  {
+   "answer": "Grifter",
+   "tier": 5
+  },
+  {
+   "answer": "Zenith",
+   "tier": 5
+  },
+  {
+   "answer": "Black Hammer",
+   "tier": 5
+  },
+  {
+   "answer": "The Utopian",
+   "tier": 5
+  },
+  {
+   "answer": "Adam Strange",
+   "tier": 5
+  },
+  {
+   "answer": "Jade",
+   "tier": 5
+  },
+  {
+   "answer": "Obsidian",
+   "tier": 5
+  },
+  {
+   "answer": "Rocket Red",
+   "tier": 5
+  },
+  {
+   "answer": "Uncle Sam",
+   "tier": 5
+  },
+  {
+   "answer": "Kid Devil",
+   "tier": 5
+  },
+  {
+   "answer": "Madame Xanadu",
+   "tier": 5
+  },
+  {
+   "answer": "G.I. Robot",
+   "tier": 5
+  },
+  {
+   "answer": "Eagly",
+   "tier": 5
+  },
+  {
+   "answer": "Emma Meyer",
+   "tier": 5
+  },
+  {
+   "answer": "Matter-Eater Lad",
+   "aliases": [
+    "Tenzil Kem"
+   ],
+   "tier": 6,
+   "lore": "Tenzil Kem of the Legion of Super-Heroes. On his home planet, Bismoll, everyone can eat any kind of matter."
+  },
+  {
+   "answer": "Detective Chimp",
+   "tier": 6,
+   "lore": "Bobo the chimpanzee has solved crimes in a deerstalker since 1952. He later joined DC's magical team, Shadowpact."
+  },
+  {
+   "answer": "Captain Carrot",
+   "aliases": [
+    "Rodney Rabbit"
+   ],
+   "tier": 6,
+   "lore": "Rodney Rabbit, a cartoonist on an Earth of talking animals, who gets his powers from eating cosmic carrots."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Joker",
+   "reason": "Batman's archenemy, and no hero."
+  },
+  {
+   "answer": "Lex Luthor",
+   "aliases": [
+    "Luthor",
+    "Lex"
+   ],
+   "reason": "Superman's archenemy, and no hero."
+  },
+  {
+   "answer": "Thanos",
+   "reason": "A villain with designs on half the universe."
+  },
+  {
+   "answer": "Green Goblin",
+   "aliases": [
+    "Norman Osborn",
+    "Hobgoblin",
+    "Carnage",
+    "Mysterio",
+    "Vulture",
+    "Electro",
+    "Rhino",
+    "Lizard",
+    "Scorpion",
+    "Shocker"
+   ],
+   "reason": "One of Spider-Man's foes, not a hero."
+  },
+  {
+   "answer": "Doctor Octopus",
+   "aliases": [
+    "Doc Ock",
+    "Otto Octavius"
+   ],
+   "reason": "A villain, though he once took over Spider-Man's body."
+  },
+  {
+   "answer": "Doctor Doom",
+   "aliases": [
+    "Victor von Doom"
+   ],
+   "reason": "The Fantastic Four's archenemy, not a hero."
+  },
+  {
+   "answer": "Two-Face",
+   "aliases": [
+    "Riddler",
+    "Penguin",
+    "Scarecrow",
+    "Mr. Freeze",
+    "Ra's al Ghul",
+    "Mad Hatter",
+    "Clayface",
+    "Bane",
+    "Hush",
+    "Black Mask",
+    "Man-Bat",
+    "Solomon Grundy"
+   ],
+   "reason": "One of Batman's foes, not a hero."
+  },
+  {
+   "answer": "Kingpin",
+   "aliases": [
+    "Wilson Fisk"
+   ],
+   "reason": "A crime lord, not a hero."
+  },
+  {
+   "answer": "Red Skull",
+   "aliases": [
+    "Ultron",
+    "Galactus",
+    "Mandarin",
+    "Kang the Conqueror",
+    "Dormammu",
+    "Apocalypse",
+    "Mister Sinister",
+    "Sabretooth",
+    "Sabertooth",
+    "Juggernaut",
+    "Bullseye",
+    "Abomination",
+    "Baron Zemo",
+    "Killmonger",
+    "MODOK",
+    "Annihilus",
+    "Taskmaster",
+    "Kang",
+    "Zemo",
+    "Helmut Zemo",
+    "Hela",
+    "Mephisto",
+    "Mole Man",
+    "Ego"
+   ],
+   "reason": "A Marvel villain, not a hero."
+  },
+  {
+   "answer": "Darkseid",
+   "aliases": [
+    "Brainiac",
+    "Sinestro",
+    "Reverse-Flash",
+    "Black Manta",
+    "Cheetah",
+    "Doomsday",
+    "General Zod",
+    "Zod",
+    "Deathstroke",
+    "Gorilla Grodd"
+   ],
+   "reason": "A DC villain, not a hero."
+  },
+  {
+   "answer": "Homelander",
+   "aliases": [
+    "Stormfront"
+   ],
+   "reason": "The Boys' villain, whatever Vought's marketing says."
+  },
+  {
+   "answer": "Syndrome",
+   "reason": "The Incredibles' villain, not a hero."
+  },
+  {
+   "answer": "Darth Vader",
+   "reason": "Star Wars, and hardly a hero."
+  },
+  {
+   "answer": "Edna Mode",
+   "aliases": [
+    "Edna"
+   ],
+   "reason": "She designs the suits. She doesn't wear them. No capes!"
+  },
+  {
+   "answer": "Alfred Pennyworth",
+   "aliases": [
+    "Alfred"
+   ],
+   "reason": "Batman's butler, not a hero in a cape."
+  },
+  {
+   "answer": "Commissioner Gordon",
+   "aliases": [
+    "Jim Gordon"
+   ],
+   "reason": "Gotham's police commissioner, not a superhero."
+  },
+  {
+   "answer": "Lois Lane",
+   "reason": "Superman's reporter, not usually a superhero herself."
+  },
+  {
+   "answer": "Nick Fury",
+   "reason": "S.H.I.E.L.D.'s spymaster, not a superhero."
+  },
+  {
+   "answer": "James Bond",
+   "aliases": [
+    "007",
+    "Jason Bourne",
+    "Ethan Hunt"
+   ],
+   "reason": "A spy, not a superhero."
+  },
+  {
+   "answer": "Sherlock Holmes",
+   "aliases": [
+    "Sherlock",
+    "Hercule Poirot"
+   ],
+   "reason": "A detective, not a superhero."
+  },
+  {
+   "answer": "Robin Hood",
+   "aliases": [
+    "William Tell"
+   ],
+   "reason": "A folk hero, not a superhero."
+  },
+  {
+   "answer": "Indiana Jones",
+   "aliases": [
+    "Lara Croft",
+    "Tarzan",
+    "Conan the Barbarian",
+    "Conan"
+   ],
+   "reason": "An adventurer, not a superhero."
+  },
+  {
+   "answer": "Flash Gordon",
+   "aliases": [
+    "Buck Rogers",
+    "Dan Dare"
+   ],
+   "reason": "A space-opera hero, not a superhero."
+  },
+  {
+   "answer": "Luke Skywalker",
+   "aliases": [
+    "Obi-Wan Kenobi"
+   ],
+   "reason": "A Jedi, not a superhero."
+  },
+  {
+   "answer": "Harry Potter",
+   "aliases": [
+    "Gandalf"
+   ],
+   "reason": "A wizard, not a superhero."
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "reason": "A space ranger toy, not a superhero."
+  },
+  {
+   "answer": "Optimus Prime",
+   "reason": "A Transformer, not a superhero."
+  },
+  {
+   "answer": "Doctor Who",
+   "aliases": [
+    "The Doctor"
+   ],
+   "reason": "A Time Lord, not a superhero."
+  },
+  {
+   "answer": "Godzilla",
+   "aliases": [
+    "King Kong"
+   ],
+   "reason": "A giant monster, not a superhero."
+  },
+  {
+   "answer": "Naruto",
+   "aliases": [
+    "Naruto Uzumaki"
+   ],
+   "reason": "A ninja, not a superhero."
+  },
+  {
+   "answer": "Kryptonite",
+   "reason": "Superman's weakness, not a hero."
+  },
+  {
+   "answer": "Wonder Twins",
+   "reason": "Pick one of the twins."
+  },
+  {
+   "answer": "Cloak and Dagger",
+   "reason": "Pick one of the pair."
+  },
+  {
+   "answer": "Hawk and Dove",
+   "reason": "Pick one of the pair."
+  },
+  {
+   "answer": "Marvel",
+   "aliases": [
+    "DC",
+    "DC Comics",
+    "Marvel Comics"
+   ],
+   "reason": "A publisher, not a hero. Name one of its heroes."
+  },
+  {
+   "answer": "Avengers",
+   "aliases": [
+    "X-Men",
+    "Justice League",
+    "Fantastic Four",
+    "Guardians of the Galaxy",
+    "Teen Titans",
+    "Titans",
+    "Thunderbolts",
+    "New Avengers",
+    "Defenders",
+    "Watchmen",
+    "The Incredibles",
+    "The Boys",
+    "Justice Society",
+    "Suicide Squad",
+    "Doom Patrol",
+    "Birds of Prey",
+    "Young Justice",
+    "Inhumans",
+    "Eternals",
+    "New Mutants",
+    "X-Force",
+    "Young Avengers",
+    "Great Lakes Avengers",
+    "Runaways",
+    "Alpha Flight",
+    "Power Rangers",
+    "Teenage Mutant Ninja Turtles",
+    "Ninja Turtles",
+    "TMNT",
+    "Turtles",
+    "Powerpuff Girls",
+    "Big Hero 6",
+    "Umbrella Academy",
+    "PJ Masks",
+    "Sailor Scouts",
+    "Sailor Guardians",
+    "Legion of Super-Heroes",
+    "Super Friends",
+    "Planeteers",
+    "Shadowpact",
+    "Mighty Morphin Power Rangers",
+    "Justice League of America",
+    "JLA",
+    "Justice Society of America",
+    "JSA",
+    "The Seven",
+    "Mystery Men",
+    "Excalibur",
+    "X-Factor",
+    "Champions",
+    "Justice League Dark",
+    "Outsiders",
+    "Morlocks",
+    "The Authority",
+    "WildC.A.T.s",
+    "Minutemen",
+    "Guardians of the Globe",
+    "Legion of Super-Pets",
+    "Guardians",
+    "West Coast Avengers",
+    "Secret Avengers"
+   ],
+   "reason": "A whole team. Name one of its members."
+  },
+  {
+   "answer": "Stan Lee",
+   "reason": "He made the heroes, and made cameos, but he wasn't one."
+  },
+  {
+   "answer": "Jack Kirby",
+   "aliases": [
+    "Steve Ditko",
+    "Bob Kane",
+    "Bill Finger",
+    "Jerry Siegel",
+    "Joe Shuster",
+    "Kevin Feige",
+    "James Gunn"
+   ],
+   "reason": "A real creator of superheroes, not one himself."
+  },
+  {
+   "answer": "Robert Downey Jr.",
+   "aliases": [
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Henry Cavill",
+    "Christopher Reeve",
+    "Hugh Jackman",
+    "Ryan Reynolds",
+    "Tom Holland",
+    "Gal Gadot",
+    "Lynda Carter",
+    "Christian Bale",
+    "Michael Keaton",
+    "Adam West",
+    "Robert Pattinson",
+    "Ben Affleck",
+    "Scarlett Johansson",
+    "Mark Ruffalo",
+    "Chadwick Boseman",
+    "Benedict Cumberbatch",
+    "Brie Larson",
+    "Tobey Maguire",
+    "Andrew Garfield",
+    "Tom Hiddleston",
+    "Jason Momoa",
+    "David Corenswet",
+    "Florence Pugh",
+    "Pedro Pascal"
+   ],
+   "reason": "A real actor, not a superhero. Try the part instead."
+  },
+  {
+   "answer": "Luffy",
+   "aliases": [
+    "Monkey D. Luffy"
+   ],
+   "reason": "A pirate, not a superhero, however far he can stretch."
+  },
+  {
+   "answer": "Ronan the Accuser",
+   "aliases": [
+    "Ronan"
+   ],
+   "reason": "A Kree villain, not a hero."
+  },
+  {
+   "answer": "Ichigo",
+   "aliases": [
+    "Ichigo Kurosaki"
+   ],
+   "reason": "A Soul Reaper, not a superhero."
+  }
+ ],
+ "section": "Brands"
+}

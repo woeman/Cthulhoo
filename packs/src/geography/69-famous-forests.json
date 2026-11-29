@@ -1,0 +1,837 @@
+{
+ "id": "geography-famous-forests",
+ "text": "Name a famous forest.",
+ "category": "geography",
+ "flavor": "Tall trunks, deep shade, a path that was there a moment ago. The forest floor is a seabed of leaves.",
+ "rules": "Any named forest, rainforest, woodland or jungle region anywhere in the world, real and by its usual name.",
+ "answers": [
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Amazon Rainforest",
+    "Amazonia",
+    "Amazon jungle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black Forest",
+   "aliases": [
+    "Schwarzwald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sherwood Forest",
+   "aliases": [
+    "Sherwood"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Daintree",
+   "aliases": [
+    "Daintree Rainforest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Congo Rainforest",
+   "aliases": [
+    "Congo",
+    "Congo Basin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Redwood",
+   "aliases": [
+    "Redwood Forest",
+    "Redwoods",
+    "Redwood National Park"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sequoia",
+   "aliases": [
+    "Sequoia National Park",
+    "Giant Forest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Borneo rainforest",
+   "aliases": [
+    "Borneo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "New Forest",
+   "tier": 1
+  },
+  {
+   "answer": "Epping Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Forest of Dean",
+   "tier": 2
+  },
+  {
+   "answer": "Kielder Forest",
+   "aliases": [
+    "Kielder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thetford Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Savernake Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Ashdown Forest",
+   "aliases": [
+    "Hundred Acre Wood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caledonian Forest",
+   "aliases": [
+    "Caledonian pinewoods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wistman's Wood",
+   "tier": 2
+  },
+  {
+   "answer": "Białowieża Forest",
+   "aliases": [
+    "Bialowieza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bavarian Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Teutoburg Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Forest of Fontainebleau",
+   "aliases": [
+    "Fontainebleau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brocéliande",
+   "aliases": [
+    "Paimpont Forest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ardennes",
+   "tier": 2
+  },
+  {
+   "answer": "Hoia Baciu Forest",
+   "aliases": [
+    "Hoia Baciu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aokigahara",
+   "aliases": [
+    "Sea of Trees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yakushima",
+   "tier": 2
+  },
+  {
+   "answer": "Sagano Bamboo Forest",
+   "aliases": [
+    "Arashiyama bamboo grove",
+    "Bamboo forest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tongass",
+   "tier": 2
+  },
+  {
+   "answer": "Muir Woods",
+   "tier": 2
+  },
+  {
+   "answer": "Olympic rainforest",
+   "aliases": [
+    "Hoh Rainforest",
+    "Hoh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Bear Rainforest",
+   "tier": 2
+  },
+  {
+   "answer": "Boreal forest",
+   "aliases": [
+    "Taiga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monteverde",
+   "aliases": [
+    "Monteverde Cloud Forest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlantic Forest",
+   "aliases": [
+    "Mata Atlântica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sundarbans",
+   "tier": 2
+  },
+  {
+   "answer": "Tarkine",
+   "aliases": [
+    "takayna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gondwana Rainforests",
+   "aliases": [
+    "Gondwana Rainforests of Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valley of the Giants",
+   "aliases": [
+    "Tree Top Walk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pilliga",
+   "aliases": [
+    "Pilliga Scrub",
+    "Pilliga Forest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waipoua Forest",
+   "aliases": [
+    "Tāne Mahuta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wollemi",
+   "aliases": [
+    "Wollemi pines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Otways",
+   "aliases": [
+    "Great Otway forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Styx Valley",
+   "aliases": [
+    "Valley of the Giants Tasmania"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barmah Forest",
+   "aliases": [
+    "Barmah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wet Tropics",
+   "aliases": [
+    "Wet Tropics of Queensland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iron Range",
+   "aliases": [
+    "Kutini-Payamu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamington rainforest",
+   "aliases": [
+    "Lamington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dorrigo rainforest",
+   "aliases": [
+    "Dorrigo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jarrah forest",
+   "aliases": [
+    "Northern Jarrah Forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karri forest",
+   "tier": 3
+  },
+  {
+   "answer": "Tingle forest",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain ash forest",
+   "aliases": [
+    "Central Highlands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toolangi",
+   "aliases": [
+    "Toolangi State Forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puzzlewood",
+   "tier": 3
+  },
+  {
+   "answer": "Grizedale Forest",
+   "aliases": [
+    "Grizedale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wyre Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Cannock Chase",
+   "tier": 3
+  },
+  {
+   "answer": "Delamere Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Rothiemurchus",
+   "tier": 3
+  },
+  {
+   "answer": "Abernethy Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Galloway Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Glen Affric",
+   "tier": 3
+  },
+  {
+   "answer": "Tollymore Forest",
+   "aliases": [
+    "Tollymore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Killarney oakwoods",
+   "aliases": [
+    "Killarney National Park"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burnham Beeches",
+   "tier": 3
+  },
+  {
+   "answer": "Wychwood",
+   "tier": 3
+  },
+  {
+   "answer": "Forêt de Compiègne",
+   "aliases": [
+    "Compiègne Forest",
+    "Compiegne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forêt de Tronçais",
+   "aliases": [
+    "Troncais"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Landes forest",
+   "aliases": [
+    "Landes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vosges",
+   "tier": 3
+  },
+  {
+   "answer": "Harz",
+   "tier": 3
+  },
+  {
+   "answer": "Thuringian Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Spessart",
+   "tier": 3
+  },
+  {
+   "answer": "Odenwald",
+   "tier": 3
+  },
+  {
+   "answer": "Grunewald",
+   "tier": 3
+  },
+  {
+   "answer": "Sonian Forest",
+   "aliases": [
+    "Forêt de Soignes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Veluwe",
+   "tier": 3
+  },
+  {
+   "answer": "Bohemian Forest",
+   "aliases": [
+    "Šumava"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carpathian forests",
+   "aliases": [
+    "Carpathian primeval beech forests"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hambach Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Sila",
+   "tier": 3
+  },
+  {
+   "answer": "Foresta Umbra",
+   "tier": 3
+  },
+  {
+   "answer": "Kakum Forest",
+   "aliases": [
+    "Kakum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bwindi",
+   "aliases": [
+    "Bwindi Impenetrable Forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kibale Forest",
+   "aliases": [
+    "Kibale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ituri Rainforest",
+   "aliases": [
+    "Ituri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knysna Forest",
+   "aliases": [
+    "Knysna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ranomafana",
+   "tier": 3
+  },
+  {
+   "answer": "Mau Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Kakamega Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Taman Negara",
+   "tier": 3
+  },
+  {
+   "answer": "Khao Sok",
+   "tier": 3
+  },
+  {
+   "answer": "Gunung Mulu",
+   "aliases": [
+    "Mulu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danum Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Leuser",
+   "aliases": [
+    "Gunung Leuser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sinharaja",
+   "aliases": [
+    "Sinharaja Forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Ghats",
+   "tier": 3
+  },
+  {
+   "answer": "Silent Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Gir Forest",
+   "aliases": [
+    "Gir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jim Corbett",
+   "aliases": [
+    "Corbett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kanha",
+   "aliases": [
+    "Kanha forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhangjiajie",
+   "tier": 3
+  },
+  {
+   "answer": "Xishuangbanna",
+   "tier": 3
+  },
+  {
+   "answer": "Shennongjia",
+   "tier": 3
+  },
+  {
+   "answer": "Ussuri taiga",
+   "aliases": [
+    "Ussuri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Komi forests",
+   "aliases": [
+    "Virgin Komi Forests"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mariposa Grove",
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt Redwoods",
+   "aliases": [
+    "Avenue of the Giants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ancient Bristlecone Pine Forest",
+   "aliases": [
+    "Bristlecone pines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petrified Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Pando",
+   "aliases": [
+    "Trembling Giant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Mountain National Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Great Smoky Mountains forest",
+   "aliases": [
+    "Great Smokies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pine Barrens",
+   "aliases": [
+    "New Jersey Pine Barrens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Hills",
+   "tier": 3
+  },
+  {
+   "answer": "El Yunque",
+   "tier": 3
+  },
+  {
+   "answer": "Sian Ka'an",
+   "tier": 3
+  },
+  {
+   "answer": "Lacandon Jungle",
+   "aliases": [
+    "Lacandona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darién Gap",
+   "aliases": [
+    "Darién"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corcovado",
+   "tier": 3
+  },
+  {
+   "answer": "Yasuní",
+   "tier": 3
+  },
+  {
+   "answer": "Manu",
+   "aliases": [
+    "Manu National Park"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madidi",
+   "tier": 3
+  },
+  {
+   "answer": "Valdivian rainforest",
+   "aliases": [
+    "Valdivian forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tijuca Forest",
+   "aliases": [
+    "Tijuca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chaco",
+   "aliases": [
+    "Gran Chaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockpit Country",
+   "tier": 3
+  },
+  {
+   "answer": "Bosque de Chapultepec",
+   "aliases": [
+    "Chapultepec Forest"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hallerbos",
+   "aliases": [
+    "Blue Forest"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crooked Forest",
+   "aliases": [
+    "Krzywy Las"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dancing Forest",
+   "tier": 4
+  },
+  {
+   "answer": "Forest of Arden",
+   "aliases": [
+    "Arden"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Selwood",
+   "tier": 4
+  },
+  {
+   "answer": "Hercynian Forest",
+   "aliases": [
+    "Hercynia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaingaroa",
+   "aliases": [
+    "Kaingaroa Forest"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whirinaki",
+   "tier": 4
+  },
+  {
+   "answer": "Pureora",
+   "tier": 4
+  },
+  {
+   "answer": "Andredes Weald",
+   "aliases": [
+    "Andredeswald"
+   ],
+   "tier": 6,
+   "lore": "The great Anglo-Saxon forest of the Weald, said to stretch 120 miles across Kent and Sussex. The word weald itself means forest."
+  },
+  {
+   "answer": "Hyrcanian forests",
+   "aliases": [
+    "Hyrcanian Forest"
+   ],
+   "tier": 6,
+   "lore": "Ancient broadleaf forests along Iran's Caspian coast, survivors from millions of years ago and now a World Heritage site."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Forest",
+   "aliases": [
+    "Woods",
+    "Jungle",
+    "Rainforest",
+    "Bush",
+    "Trees",
+    "Woodland"
+   ],
+   "reason": "Which forest? The deep wants a name."
+  },
+  {
+   "answer": "Fangorn",
+   "aliases": [
+    "Mirkwood",
+    "Forbidden Forest",
+    "Lothlórien",
+    "Enchanted Forest",
+    "Endor"
+   ],
+   "reason": "A forest from story. Which real one?"
+  }
+ ],
+ "section": "World"
+}

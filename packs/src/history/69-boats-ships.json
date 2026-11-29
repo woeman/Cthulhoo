@@ -1,0 +1,2405 @@
+{
+ "id": "history-boats-ships",
+ "text": "Name a type of boat or ship.",
+ "category": "misc",
+ "flavor": "The sea has swallowed every kind of vessel. It keeps a little of each, down there in the dark.",
+ "rules": "Any kind of vessel, from canoe to aircraft carrier. Named ships, like the Titanic, don't count.",
+ "answers": [
+  {
+   "answer": "Yacht",
+   "aliases": [
+    "Superyacht",
+    "Sailing yacht",
+    "Megayacht",
+    "Motor yacht",
+    "Racing yacht",
+    "Royal yacht",
+    "Steam yacht",
+    "Luxury yacht",
+    "Gigayacht",
+    "Yacht boat",
+    "Yot",
+    "Yatch",
+    "Yaught",
+    "Maxi yacht",
+    "Maxi",
+    "Supermaxi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canoe",
+   "aliases": [
+    "Canadian canoe",
+    "Open canoe",
+    "Racing canoe",
+    "Canoe boat",
+    "Kanu",
+    "Canu",
+    "Canew",
+    "Kanoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kayak",
+   "aliases": [
+    "Sea kayak",
+    "Folding kayak",
+    "Sit-on-top kayak",
+    "Whitewater kayak",
+    "Qajaq",
+    "Kayak boat",
+    "Kiak",
+    "Kyack"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Submarine",
+   "aliases": [
+    "Sub",
+    "Nuclear submarine",
+    "Nuclear sub",
+    "Attack submarine",
+    "Ballistic missile submarine",
+    "Hunter-killer submarine",
+    "Diesel submarine",
+    "Diesel-electric submarine",
+    "Submarine boat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ferry",
+   "aliases": [
+    "Ferryboat",
+    "Car ferry",
+    "Passenger ferry",
+    "Fast ferry",
+    "Foot ferry",
+    "Ferry ship",
+    "Ferrie",
+    "Manly ferry",
+    "Sydney ferry",
+    "Vehicular ferry"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Manly ferry",
+      "Sydney ferry"
+     ],
+     "line": "One ferry in particular. The deep hears it rumble overhead on the half hour. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Rowing boat",
+   "aliases": [
+    "Rowboat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sailing boat",
+   "aliases": [
+    "Sailboat",
+    "Sailing ship",
+    "Sailing vessel",
+    "Sailing dinghy",
+    "Sailing craft"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Speedboat",
+   "aliases": [
+    "Powerboat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cruise ship",
+   "aliases": [
+    "Cruise liner",
+    "Cruise boat",
+    "River cruise ship",
+    "Cruise vessel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raft",
+   "aliases": [
+    "Life raft",
+    "Log raft",
+    "Bamboo raft",
+    "River raft",
+    "Whitewater raft",
+    "Raft boat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dinghy",
+   "aliases": [
+    "Rowing dinghy",
+    "Dinghy boat",
+    "Dingee",
+    "Dingie",
+    "Dingi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catamaran",
+   "aliases": [
+    "Hobie Cat",
+    "Power catamaran",
+    "Catamaran boat",
+    "Cat",
+    "Hobie"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cat"
+     ],
+     "line": "The sailing kind, the deep presumes. The other kind wants nothing to do with water. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gondola",
+   "aliases": [
+    "Gondola boat",
+    "Venetian gondola",
+    "Gondoler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barge",
+   "aliases": [
+    "Canal barge",
+    "River barge",
+    "Dumb barge",
+    "Hopper barge",
+    "Dutch barge",
+    "Coal barge",
+    "Barge boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tugboat",
+   "aliases": [
+    "Tug",
+    "Harbour tug",
+    "Harbor tug",
+    "Tractor tug",
+    "Ocean tug",
+    "Salvage tug",
+    "Tug ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trawler",
+   "aliases": [
+    "Fishing trawler",
+    "Beam trawler",
+    "Stern trawler",
+    "Side trawler",
+    "Prawn trawler",
+    "Prawn boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tanker",
+   "aliases": [
+    "Oil tanker",
+    "Chemical tanker",
+    "Product tanker",
+    "Tanker ship",
+    "Crude carrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeboat",
+   "aliases": [
+    "Rescue boat",
+    "Inshore lifeboat",
+    "Lifeboat ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pedalo",
+   "aliases": [
+    "Pedal boat",
+    "Paddle boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narrowboat",
+   "aliases": [
+    "Canal boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aircraft carrier",
+   "aliases": [
+    "Carrier",
+    "Supercarrier",
+    "Flattop",
+    "Fleet carrier",
+    "Carrier ship",
+    "Nuclear carrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battleship",
+   "aliases": [
+    "Battlewagon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Destroyer",
+   "aliases": [
+    "Guided-missile destroyer",
+    "Torpedo boat destroyer",
+    "Tin can",
+    "Destroyer ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frigate",
+   "aliases": [
+    "Guided-missile frigate",
+    "Frigate ship",
+    "Frigit",
+    "Frigget"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galleon",
+   "aliases": [
+    "Spanish galleon",
+    "Manila galleon",
+    "Treasure galleon",
+    "Galleon ship",
+    "Gallion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longship",
+   "aliases": [
+    "Viking ship",
+    "Viking longship",
+    "Drakkar",
+    "Viking boat",
+    "Viking longboat",
+    "Dragon ship",
+    "Dreki",
+    "Drekar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pirate ship",
+   "aliases": [
+    "Pirate boat",
+    "Pirate galleon"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Any ship, with the right flag and a bad attitude. A type, if you squint. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Steamboat",
+   "aliases": [
+    "Steamship",
+    "Steamer",
+    "Mississippi steamboat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddle steamer",
+   "aliases": [
+    "Paddle wheeler",
+    "Side-wheeler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hovercraft",
+   "aliases": [
+    "Air-cushion vehicle",
+    "ACV"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "It never quite touches the water. The deep let it hover in. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Jet ski",
+   "aliases": [
+    "Personal watercraft",
+    "Waverunner",
+    "Sea-Doo",
+    "Water scooter",
+    "PWC"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A motorbike that floats. The law calls it a vessel, so the deep has to. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Punt",
+   "aliases": [
+    "Punt boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Houseboat",
+   "aliases": [
+    "Floating home"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishing boat",
+   "aliases": [
+    "Fishing vessel",
+    "Fishing ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Container ship",
+   "aliases": [
+    "Container vessel",
+    "Box ship",
+    "Container boat",
+    "Feeder ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocean liner",
+   "aliases": [
+    "Liner",
+    "Transatlantic liner",
+    "Passenger liner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Motorboat",
+   "aliases": [
+    "Motor launch",
+    "Launch",
+    "Steam launch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warship",
+   "tier": 2
+  },
+  {
+   "answer": "Cargo ship",
+   "aliases": [
+    "Freighter",
+    "Cargo vessel",
+    "Merchant ship",
+    "Merchantman",
+    "Merchant vessel",
+    "General cargo ship",
+    "Cargo boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tall ship",
+   "aliases": [
+    "Square-rigger",
+    "Windjammer",
+    "Full-rigger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trimaran",
+   "aliases": [
+    "Trimaran boat",
+    "Tri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sloop",
+   "tier": 3
+  },
+  {
+   "answer": "Ketch",
+   "tier": 3
+  },
+  {
+   "answer": "Yawl",
+   "tier": 3
+  },
+  {
+   "answer": "Cutter",
+   "aliases": [
+    "Revenue cutter",
+    "Coast Guard cutter",
+    "Pilot cutter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brig",
+   "aliases": [
+    "Brig ship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brigantine",
+   "aliases": [
+    "Hermaphrodite brig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barque",
+   "aliases": [
+    "Bark",
+    "Four-masted barque"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corvette",
+   "aliases": [
+    "Corvette ship",
+    "Corvet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gunboat",
+   "aliases": [
+    "Motor gunboat",
+    "River gunboat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ironclad",
+   "aliases": [
+    "Ironclad warship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Man-of-war",
+   "aliases": [
+    "Man o' war",
+    "Ship of the line",
+    "Line-of-battle ship",
+    "First-rate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dreadnought",
+   "aliases": [
+    "Super-dreadnought"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minesweeper",
+   "tier": 3
+  },
+  {
+   "answer": "Icebreaker",
+   "tier": 3
+  },
+  {
+   "answer": "Dredger",
+   "aliases": [
+    "Dredge",
+    "Hopper dredger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whaler",
+   "aliases": [
+    "Whaleship",
+    "Whaling ship",
+    "Whale catcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lugger",
+   "aliases": [
+    "Chasse-marée",
+    "Pearling lugger",
+    "Pearl lugger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Felucca",
+   "aliases": [
+    "Feluca",
+    "Felucca boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outrigger canoe",
+   "aliases": [
+    "Outrigger",
+    "Va'a",
+    "Waka ama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galley",
+   "aliases": [
+    "Roman galley",
+    "War galley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carrack",
+   "aliases": [
+    "Nao",
+    "Carrack ship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caravel",
+   "aliases": [
+    "Caravela",
+    "Caravel ship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrofoil",
+   "aliases": [
+    "Jetfoil",
+    "Hydrofoil boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Airboat",
+   "aliases": [
+    "Swamp boat",
+    "Fan boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Longboat",
+   "tier": 3
+  },
+  {
+   "answer": "Skiff",
+   "aliases": [
+    "Skiff boat",
+    "18 footer",
+    "18-foot skiff",
+    "18ft skiff",
+    "Eighteen footer",
+    "Eighteen-foot skiff",
+    "16 footer",
+    "16-foot skiff",
+    "12 footer",
+    "12-foot skiff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dory",
+   "aliases": [
+    "Dory boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Junk",
+   "aliases": [
+    "Chinese junk",
+    "Junk boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dhow",
+   "aliases": [
+    "Arab dhow",
+    "Dhow boat",
+    "Dow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sampan",
+   "aliases": [
+    "Sampan boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coracle",
+   "aliases": [
+    "Coracle boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clipper",
+   "aliases": [
+    "Clipper ship",
+    "Tea clipper",
+    "Baltimore clipper",
+    "Extreme clipper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schooner",
+   "aliases": [
+    "Topsail schooner",
+    "Grand Banks schooner",
+    "Pilot schooner",
+    "Schooner ship",
+    "Skooner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trireme",
+   "aliases": [
+    "Trieres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dragon boat",
+   "tier": 3
+  },
+  {
+   "answer": "Pontoon boat",
+   "aliases": [
+    "Pontoon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cruiser",
+   "aliases": [
+    "Heavy cruiser",
+    "Light cruiser",
+    "Guided-missile cruiser",
+    "Missile cruiser",
+    "Armoured cruiser",
+    "Armored cruiser",
+    "Protected cruiser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riverboat",
+   "tier": 3
+  },
+  {
+   "answer": "Supertanker",
+   "aliases": [
+    "Oil supertanker",
+    "VLCC",
+    "ULCC",
+    "Very large crude carrier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bulk carrier",
+   "aliases": [
+    "Bulker",
+    "Bulk freighter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inflatable boat",
+   "aliases": [
+    "Inflatable",
+    "Rubber dinghy",
+    "Zodiac",
+    "Rubber boat",
+    "Inflatable dinghy",
+    "IRB",
+    "Inflatable rescue boat",
+    "Rubber ducky",
+    "Rubber duckie",
+    "Rubber duck",
+    "Blow up boat"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Rubber ducky",
+      "Rubber duckie",
+      "Rubber duck"
+     ],
+     "line": "Surf lifesaver slang for their inflatable, not the one in your bath. The deep presumes. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "RIB",
+   "aliases": [
+    "Rigid inflatable boat",
+    "Rigid-hulled inflatable boat",
+    "RHIB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fireboat",
+   "tier": 3
+  },
+  {
+   "answer": "Lightship",
+   "aliases": [
+    "Light vessel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ark",
+   "tier": 3,
+   "lore": "Noah's was the famous one, but flat-bottomed arks once carried settlers and cargo down American rivers."
+  },
+  {
+   "answer": "U-boat",
+   "aliases": [
+    "Unterseeboot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patrol boat",
+   "tier": 3
+  },
+  {
+   "answer": "Torpedo boat",
+   "aliases": [
+    "PT boat",
+    "Motor torpedo boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Landing craft",
+   "aliases": [
+    "Higgins boat",
+    "LCVP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sternwheeler",
+   "tier": 3
+  },
+  {
+   "answer": "Showboat",
+   "tier": 3
+  },
+  {
+   "answer": "Ice yacht",
+   "aliases": [
+    "Iceboat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Logboat",
+   "aliases": [
+    "Dugout",
+    "Dugout canoe",
+    "Cayuco",
+    "Monoxylon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Submersible",
+   "aliases": [
+    "Deep-sea submersible",
+    "DSV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battlecruiser",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost ship",
+   "aliases": [
+    "Phantom ship",
+    "Derelict ship",
+    "Derelict"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Any ship once the crew has gone missing. The deep has a collection. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cabin cruiser",
+   "aliases": [
+    "Motor cruiser",
+    "Half cabin",
+    "Half cabin boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Police boat",
+   "aliases": [
+    "Police launch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Passenger ship",
+   "aliases": [
+    "Passenger vessel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pleasure boat",
+   "aliases": [
+    "Pleasure craft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour boat",
+   "aliases": [
+    "Sightseeing boat",
+    "Excursion boat",
+    "Tourist boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass-bottom boat",
+   "aliases": [
+    "Glass-bottomed boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jet boat",
+   "tier": 3
+  },
+  {
+   "answer": "Banana boat",
+   "tier": 3
+  },
+  {
+   "answer": "Bathysphere",
+   "tier": 3
+  },
+  {
+   "answer": "Flagship",
+   "tier": 3
+  },
+  {
+   "answer": "Midget submarine",
+   "aliases": [
+    "Midget sub",
+    "Mini-sub",
+    "Mini submarine",
+    "X-craft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cog",
+   "aliases": [
+    "Kogge",
+    "Hanseatic cog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pinnace",
+   "aliases": [
+    "Steam pinnace"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jolly boat",
+   "tier": 4
+  },
+  {
+   "answer": "Tender",
+   "tier": 4
+  },
+  {
+   "answer": "Bumboat",
+   "tier": 4
+  },
+  {
+   "answer": "Wherry",
+   "aliases": [
+    "Norfolk wherry",
+    "Thames wherry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Smack",
+   "aliases": [
+    "Fishing smack"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pirogue",
+   "aliases": [
+    "Piragua",
+    "Pirogue boat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Umiak",
+   "aliases": [
+    "Umiaq",
+    "Oomiak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Proa",
+   "aliases": [
+    "Prao",
+    "Prau",
+    "Prahu",
+    "Perahu",
+    "Flying proa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bireme",
+   "tier": 4
+  },
+  {
+   "answer": "Bathyscaphe",
+   "aliases": [
+    "Bathyscaph"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hospital ship",
+   "tier": 4
+  },
+  {
+   "answer": "Troopship",
+   "aliases": [
+    "Troop transport",
+    "Troop carrier",
+    "Transport ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fire ship",
+   "tier": 4
+  },
+  {
+   "answer": "Prison hulk",
+   "aliases": [
+    "Hulk",
+    "Prison ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Keelboat",
+   "tier": 4
+  },
+  {
+   "answer": "Flatboat",
+   "aliases": [
+    "Broadhorn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scow",
+   "tier": 4
+  },
+  {
+   "answer": "Lighter",
+   "tier": 4
+  },
+  {
+   "answer": "Collier",
+   "aliases": [
+    "Coal ship",
+    "Collier brig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ro-ro ferry",
+   "aliases": [
+    "Ro-ro",
+    "Roll-on roll-off ferry",
+    "Ropax",
+    "Roll-on roll-off",
+    "Roll on roll off ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Q-ship",
+   "aliases": [
+    "Q-boat",
+    "Mystery ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Currach",
+   "aliases": [
+    "Curragh",
+    "Naomhog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Waka",
+   "aliases": [
+    "Waka taua",
+    "Vaka"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drifter",
+   "aliases": [
+    "Steam drifter",
+    "Herring drifter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seiner",
+   "aliases": [
+    "Purse seiner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Factory ship",
+   "aliases": [
+    "Factory trawler",
+    "Fish factory ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Research vessel",
+   "aliases": [
+    "Research ship",
+    "Oceanographic vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amphibious vehicle",
+   "aliases": [
+    "DUKW",
+    "Duck boat",
+    "Amphibious car"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Half boat, half something with wheels. The deep counts the floating half."
+    }
+   ]
+  },
+  {
+   "answer": "Lake freighter",
+   "tier": 4
+  },
+  {
+   "answer": "Racing shell",
+   "aliases": [
+    "Rowing shell",
+    "Scull",
+    "Shell",
+    "Single scull",
+    "Sculling boat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swan boat",
+   "tier": 4
+  },
+  {
+   "answer": "Bark canoe",
+   "aliases": [
+    "Birchbark canoe",
+    "Nawi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reed boat",
+   "aliases": [
+    "Balsa raft",
+    "Totora boat",
+    "Caballito de totora",
+    "Papyrus boat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Slave ship",
+   "aliases": [
+    "Slaver"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "E-boat",
+   "aliases": [
+    "S-boat",
+    "Schnellboot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Towboat",
+   "aliases": [
+    "Pushboat",
+    "Pusher",
+    "Push tug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liberty ship",
+   "tier": 4
+  },
+  {
+   "answer": "Barquentine",
+   "aliases": [
+    "Barkentine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Minelayer",
+   "tier": 4
+  },
+  {
+   "answer": "Monitor",
+   "tier": 4
+  },
+  {
+   "answer": "East Indiaman",
+   "aliases": [
+    "Indiaman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Privateer",
+   "tier": 4
+  },
+  {
+   "answer": "Vaporetto",
+   "tier": 4
+  },
+  {
+   "answer": "Water taxi",
+   "tier": 4
+  },
+  {
+   "answer": "Tramp steamer",
+   "aliases": [
+    "Tramp ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sloop-of-war",
+   "tier": 4
+  },
+  {
+   "answer": "Escort carrier",
+   "aliases": [
+    "Jeep carrier",
+    "Baby flattop",
+    "Escort aircraft carrier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Helicopter carrier",
+   "tier": 4
+  },
+  {
+   "answer": "Amphibious assault ship",
+   "aliases": [
+    "Assault ship",
+    "LHD",
+    "LHA"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Landing ship",
+   "aliases": [
+    "LST",
+    "Tank landing ship",
+    "Landing ship tank"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pocket battleship",
+   "aliases": [
+    "Panzerschiff"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Destroyer escort",
+   "tier": 4
+  },
+  {
+   "answer": "Pre-dreadnought",
+   "tier": 4
+  },
+  {
+   "answer": "Minehunter",
+   "aliases": [
+    "Mine countermeasures vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Submarine chaser",
+   "aliases": [
+    "Sub chaser"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Missile boat",
+   "aliases": [
+    "Fast attack craft",
+    "Missile patrol boat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oiler",
+   "aliases": [
+    "Fleet oiler",
+    "Replenishment oiler",
+    "Replenishment ship",
+    "Fleet tanker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spy ship",
+   "aliases": [
+    "Intelligence ship",
+    "Surveillance ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Training ship",
+   "aliases": [
+    "Sail training ship",
+    "Training vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Full-rigged ship",
+   "aliases": [
+    "Fully rigged ship",
+    "Ship-rigged vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Catboat",
+   "tier": 4
+  },
+  {
+   "answer": "Whaleboat",
+   "tier": 4
+  },
+  {
+   "answer": "Gig",
+   "aliases": [
+    "Pilot gig",
+    "Cornish pilot gig",
+    "Captain's gig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jon boat",
+   "aliases": [
+    "Johnboat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drift boat",
+   "aliases": [
+    "McKenzie drift boat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bass boat",
+   "tier": 4
+  },
+  {
+   "answer": "Runabout",
+   "tier": 4
+  },
+  {
+   "answer": "Cigarette boat",
+   "aliases": [
+    "Go-fast boat",
+    "Offshore powerboat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hydroplane",
+   "aliases": [
+    "Hydroplane racer",
+    "Unlimited hydroplane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Party boat",
+   "aliases": [
+    "Party barge",
+    "Booze cruise boat"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A boat with a bar and a sound system. A type of boat, defined mostly by the noise coming off it. Counted. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bumper boat",
+   "tier": 4
+  },
+  {
+   "answer": "Water bus",
+   "aliases": [
+    "River bus",
+    "Sea bus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bateau mouche",
+   "aliases": [
+    "Bateaux mouches"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mail boat",
+   "aliases": [
+    "Royal Mail Ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Packet ship",
+   "aliases": [
+    "Packet boat",
+    "Packet",
+    "Steam packet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pilot boat",
+   "aliases": [
+    "Pilot vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coaster",
+   "aliases": [
+    "Coastal freighter",
+    "Coastal trader",
+    "Coastal vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Car carrier",
+   "aliases": [
+    "Car transporter",
+    "Vehicle carrier",
+    "PCTC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "LNG carrier",
+   "aliases": [
+    "Gas carrier",
+    "LNG tanker",
+    "LPG carrier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ore carrier",
+   "tier": 4
+  },
+  {
+   "answer": "Reefer ship",
+   "aliases": [
+    "Reefer",
+    "Refrigerated ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heavy-lift ship",
+   "aliases": [
+    "Heavy lift vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cable ship",
+   "aliases": [
+    "Cable layer",
+    "Cable-laying ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drillship",
+   "aliases": [
+    "Drilling ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Supply ship",
+   "aliases": [
+    "Supply vessel",
+    "Platform supply vessel",
+    "Offshore supply vessel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Survey ship",
+   "aliases": [
+    "Survey vessel",
+    "Hydrographic survey ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chain ferry",
+   "aliases": [
+    "Cable ferry",
+    "Floating bridge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Train ferry",
+   "aliases": [
+    "Rail ferry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longliner",
+   "tier": 4
+  },
+  {
+   "answer": "Crab boat",
+   "aliases": [
+    "Crabber"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lobster boat",
+   "tier": 4
+  },
+  {
+   "answer": "Shrimp boat",
+   "aliases": [
+    "Shrimper",
+    "Shrimp trawler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-tail boat",
+   "aliases": [
+    "Longtail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panga",
+   "tier": 4
+  },
+  {
+   "answer": "Gulet",
+   "tier": 4
+  },
+  {
+   "answer": "War canoe",
+   "tier": 4
+  },
+  {
+   "answer": "Multihull",
+   "tier": 4
+  },
+  {
+   "answer": "Monohull",
+   "tier": 4
+  },
+  {
+   "answer": "Treasure ship",
+   "tier": 4
+  },
+  {
+   "answer": "Mother ship",
+   "tier": 4
+  },
+  {
+   "answer": "Galway hooker",
+   "aliases": [
+    "Hooker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Galleass",
+   "aliases": [
+    "Galeass",
+    "Galeazza"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xebec",
+   "aliases": [
+    "Chebec",
+    "Zebec",
+    "Xebeck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Knarr",
+   "aliases": [
+    "Knorr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Birlinn",
+   "aliases": [
+    "Lymphad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quinquereme",
+   "aliases": [
+    "Quinquireme",
+    "Penteres"
+   ],
+   "tier": 5,
+   "lore": "A great war galley of the ancient world. John Masefield's poem Cargoes opens with a quinquireme of Nineveh."
+  },
+  {
+   "answer": "Turtle ship",
+   "aliases": [
+    "Geobukseon",
+    "Kobukson",
+    "Kobukseon"
+   ],
+   "tier": 5,
+   "lore": "Admiral Yi Sun-sin's armoured Korean warships of the 1590s."
+  },
+  {
+   "answer": "Coble",
+   "tier": 5
+  },
+  {
+   "answer": "Skipjack",
+   "tier": 5
+  },
+  {
+   "answer": "Sharpie",
+   "tier": 5
+  },
+  {
+   "answer": "Hoy",
+   "tier": 5
+  },
+  {
+   "answer": "Polacre",
+   "aliases": [
+    "Polacca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bilander",
+   "tier": 5
+  },
+  {
+   "answer": "Faering",
+   "tier": 5
+  },
+  {
+   "answer": "Flying Dutchman",
+   "tier": 5,
+   "lore": "A legendary ghost ship, and also a racing dinghy that was sailed at the Olympics until 1992."
+  },
+  {
+   "answer": "Baidarka",
+   "aliases": [
+    "Bidarka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tartane",
+   "aliases": [
+    "Tartana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink",
+   "aliases": [
+    "Pinky",
+    "Pinkie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bawley",
+   "tier": 5
+  },
+  {
+   "answer": "Nobby",
+   "tier": 5
+  },
+  {
+   "answer": "Thames barge",
+   "aliases": [
+    "Thames sailing barge",
+    "Spritsail barge",
+    "Sailing barge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bugeye",
+   "tier": 5
+  },
+  {
+   "answer": "Victory ship",
+   "tier": 5
+  },
+  {
+   "answer": "Ekranoplan",
+   "aliases": [
+    "Wing-in-ground craft",
+    "WIG craft",
+    "Ground-effect vehicle",
+    "Caspian Sea Monster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narco-submarine",
+   "aliases": [
+    "Narco sub",
+    "Drug sub"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Semi-submersible",
+   "aliases": [
+    "Semi-submersible ship"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Convict ship",
+   "tier": 5
+  },
+  {
+   "answer": "Solar barque",
+   "aliases": [
+    "Solar boat",
+    "Sun boat",
+    "Solar barge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Royal barge",
+   "aliases": [
+    "State barge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weather ship",
+   "aliases": [
+    "Ocean station vessel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Repair ship",
+   "tier": 5
+  },
+  {
+   "answer": "Depot ship",
+   "aliases": [
+    "Submarine tender",
+    "Destroyer tender"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seaplane tender",
+   "aliases": [
+    "Seaplane carrier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Command ship",
+   "tier": 5
+  },
+  {
+   "answer": "Ammunition ship",
+   "tier": 5
+  },
+  {
+   "answer": "Bomb vessel",
+   "aliases": [
+    "Bomb ketch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turret ship",
+   "tier": 5
+  },
+  {
+   "answer": "Littoral combat ship",
+   "tier": 5
+  },
+  {
+   "answer": "Livestock carrier",
+   "aliases": [
+    "Sheep ship",
+    "Live export ship"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pipe-laying ship",
+   "aliases": [
+    "Pipelayer",
+    "Pipe-laying vessel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crane vessel",
+   "aliases": [
+    "Crane ship",
+    "Floating crane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snagboat",
+   "tier": 5
+  },
+  {
+   "answer": "Whaleback",
+   "tier": 5
+  },
+  {
+   "answer": "York boat",
+   "tier": 5
+  },
+  {
+   "answer": "Durham boat",
+   "tier": 5
+  },
+  {
+   "answer": "Mackinaw boat",
+   "tier": 5
+  },
+  {
+   "answer": "Bateau",
+   "aliases": [
+    "Batteau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gundalow",
+   "tier": 5
+  },
+  {
+   "answer": "Shallop",
+   "aliases": [
+    "Chaloupe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Galiot",
+   "aliases": [
+    "Galliot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fusta",
+   "tier": 5
+  },
+  {
+   "answer": "Fluyt",
+   "aliases": [
+    "Fluit",
+    "Flute"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dogger",
+   "tier": 5
+  },
+  {
+   "answer": "Herring buss",
+   "aliases": [
+    "Buss"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gillnetter",
+   "tier": 5
+  },
+  {
+   "answer": "Caique",
+   "aliases": [
+    "Kaiki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dahabiya",
+   "aliases": [
+    "Dahabeah",
+    "Dahabiyeh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jangada",
+   "tier": 5
+  },
+  {
+   "answer": "Balangay",
+   "aliases": [
+    "Balanghai",
+    "Butuan boat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vinta",
+   "tier": 5
+  },
+  {
+   "answer": "Pinisi",
+   "aliases": [
+    "Phinisi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bangka",
+   "aliases": [
+    "Banca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dhoni",
+   "tier": 5
+  },
+  {
+   "answer": "Kettuvallam",
+   "aliases": [
+    "Kerala houseboat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shikara",
+   "tier": 5
+  },
+  {
+   "answer": "Yakatabune",
+   "tier": 5
+  },
+  {
+   "answer": "Atakebune",
+   "tier": 5
+  },
+  {
+   "answer": "Panokseon",
+   "tier": 5
+  },
+  {
+   "answer": "Lorcha",
+   "tier": 5
+  },
+  {
+   "answer": "Baghlah",
+   "tier": 5
+  },
+  {
+   "answer": "Sambuk",
+   "tier": 5
+  },
+  {
+   "answer": "Tomol",
+   "tier": 5
+  },
+  {
+   "answer": "Bullboat",
+   "tier": 5
+  },
+  {
+   "answer": "Basket boat",
+   "aliases": [
+    "Thung chai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quffa",
+   "aliases": [
+    "Guffa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dromon",
+   "tier": 5
+  },
+  {
+   "answer": "Liburna",
+   "aliases": [
+    "Liburnian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quadrireme",
+   "tier": 5
+  },
+  {
+   "answer": "Karve",
+   "tier": 5
+  },
+  {
+   "answer": "Snekkja",
+   "tier": 5
+  },
+  {
+   "answer": "Clyde puffer",
+   "aliases": [
+    "Puffer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Widebeam",
+   "aliases": [
+    "Widebeam narrowboat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Butty",
+   "aliases": [
+    "Butty boat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pram dinghy",
+   "aliases": [
+    "Pram"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cockboat",
+   "tier": 5
+  },
+  {
+   "answer": "Day sailer",
+   "aliases": [
+    "Daysailor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lakatoi",
+   "tier": 5
+  },
+  {
+   "answer": "Traghetto",
+   "tier": 5
+  },
+  {
+   "answer": "Tjalk",
+   "tier": 5
+  },
+  {
+   "answer": "Humber keel",
+   "tier": 5
+  },
+  {
+   "answer": "Motorsailer",
+   "tier": 5
+  },
+  {
+   "answer": "Pattamar",
+   "aliases": [
+    "Patamar",
+    "Patimar"
+   ],
+   "tier": 5,
+   "lore": "A lateen-rigged trader of India's west coast, with a keel that curves like a bow."
+  },
+  {
+   "answer": "Corbita",
+   "aliases": [
+    "Corbitae"
+   ],
+   "tier": 5,
+   "lore": "The round-bellied merchant ship that carried Rome's grain. Slow, and proud of it."
+  },
+  {
+   "answer": "Tinnie",
+   "aliases": [
+    "Tinny",
+    "Tinnies",
+    "Tinny boat",
+    "Tinnie boat",
+    "Aluminium dinghy",
+    "Aluminium boat"
+   ],
+   "tier": 5,
+   "lore": "Australian for a small aluminium boat: an outboard, two thwarts and somewhere to keep the bait."
+  },
+  {
+   "answer": "Surf boat",
+   "aliases": [
+    "Surf lifesaving boat",
+    "Surf rescue boat"
+   ],
+   "tier": 5,
+   "lore": "Four rowers and a sweep standing at the stern, straight out through the break. Australian surf clubs still race them."
+  },
+  {
+   "answer": "Surf ski",
+   "aliases": [
+    "Ocean ski",
+    "Spec ski"
+   ],
+   "tier": 5,
+   "lore": "A long, narrow sit-on-top kayak built for the surf, raced by lifesavers from Bondi to Durban."
+  },
+  {
+   "answer": "Ski boat",
+   "aliases": [
+    "Wakeboard boat",
+    "Wake boat",
+    "Water ski boat"
+   ],
+   "tier": 5,
+   "lore": "Built to tow a skier: a flat wake, an inboard engine amidships and a pylon to tie the rope to."
+  },
+  {
+   "answer": "Bowrider",
+   "tier": 5,
+   "lore": "A runabout with seats in the open bow, forward of the windscreen. The family boat of a thousand boat ramps."
+  },
+  {
+   "answer": "Laser",
+   "aliases": [
+    "Laser dinghy",
+    "ILCA",
+    "ILCA dinghy"
+   ],
+   "tier": 5,
+   "lore": "A one-person racing dinghy drawn in 1970 and sailed at every Olympics since 1996."
+  },
+  {
+   "answer": "Sabot",
+   "aliases": [
+    "Sabot dinghy"
+   ],
+   "tier": 5,
+   "lore": "A snub-nosed pram dinghy eight feet long, in which generations of Australian children learned to sail."
+  },
+  {
+   "answer": "Optimist",
+   "aliases": [
+    "Opti",
+    "Optimist dinghy",
+    "Oppy",
+    "Oppie"
+   ],
+   "tier": 5,
+   "lore": "A blunt little box of a dinghy for sailors under sixteen. A great many Olympic sailors started in one."
+  },
+  {
+   "answer": "Couta boat",
+   "aliases": [
+    "Barracouta boat"
+   ],
+   "tier": 5,
+   "lore": "An open, gaff-rigged fishing boat from Victoria's bays, built to race its catch of barracouta home to market."
+  },
+  {
+   "answer": "Putt-putt",
+   "aliases": [
+    "Putt-putt boat"
+   ],
+   "tier": 5,
+   "lore": "A small wooden launch with a one-cylinder inboard, named for the sound it makes crossing an Australian bay."
+  },
+  {
+   "answer": "Snow",
+   "tier": 6,
+   "lore": "A two-masted square-rigger of the 1700s, with a thin extra mast just behind the mainmast."
+  },
+  {
+   "answer": "Bucentaur",
+   "aliases": [
+    "Bucintoro"
+   ],
+   "tier": 6,
+   "lore": "The gilded state barge of the Doges of Venice, used each year to marry the city to the sea."
+  },
+  {
+   "answer": "Penteconter",
+   "aliases": [
+    "Pentekonter",
+    "Penteconteros"
+   ],
+   "tier": 6,
+   "lore": "A fifty-oared Greek galley. The Argo of legend is said to have been one."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Titanic",
+   "aliases": [
+    "Mary Rose",
+    "HMS Victory",
+    "Victory",
+    "Cutty Sark",
+    "Mayflower",
+    "Santa Maria",
+    "Lusitania",
+    "Bismarck",
+    "Endeavour",
+    "Golden Hind",
+    "Queen Mary",
+    "Noah's Ark",
+    "Black Pearl",
+    "Nautilus",
+    "Mary Celeste",
+    "Argo",
+    "Kon-Tiki",
+    "Enterprise",
+    "Bounty",
+    "HMS Bounty",
+    "HMS Endeavour",
+    "HMB Endeavour",
+    "Spirit of Tasmania",
+    "HMAS Sydney",
+    "Wild Oats",
+    "Wild Oats XI",
+    "Australia II",
+    "QE2",
+    "Batavia"
+   ],
+   "reason": "A named ship, not a type of ship."
+  },
+  {
+   "answer": "Boat",
+   "aliases": [
+    "Ship",
+    "Vessel",
+    "Watercraft",
+    "Craft"
+   ],
+   "reason": "Which kind of boat? The deep wants a name."
+  },
+  {
+   "answer": "Seaplane",
+   "aliases": [
+    "Flying boat",
+    "Floatplane"
+   ],
+   "reason": "An aircraft that lands on water. Close, but it flies."
+  },
+  {
+   "answer": "Spaceship",
+   "aliases": [
+    "Rocket",
+    "Spacecraft",
+    "Space shuttle",
+    "Starship"
+   ],
+   "reason": "It sails the void, not the sea."
+  },
+  {
+   "answer": "Surfboard",
+   "aliases": [
+    "Paddleboard",
+    "Stand-up paddleboard",
+    "Bodyboard",
+    "Windsurfer",
+    "Sailboard",
+    "Kiteboard",
+    "Water skis",
+    "Lilo"
+   ],
+   "reason": "A board, not a boat."
+  },
+  {
+   "answer": "Gravy boat",
+   "aliases": [
+    "Sauce boat"
+   ],
+   "reason": "Floats on gravy, and only just."
+  },
+  {
+   "answer": "Dreamboat",
+   "reason": "A handsome person, not a vessel."
+  },
+  {
+   "answer": "Zeppelin",
+   "aliases": [
+    "Blimp",
+    "Dirigible"
+   ],
+   "reason": "An airship. It sails the sky, not the sea."
+  }
+ ],
+ "section": "World"
+}

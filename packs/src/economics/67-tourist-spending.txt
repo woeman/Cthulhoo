@@ -1,0 +1,38 @@
+id: economics-tourist-spending
+text: Name something tourists spend money on.
+flavor: Tourists still come to the drowned city. They buy postcards. Nobody knows who sends them.
+rules: Any good, service or activity that tourists commonly pay for on holiday.
+section: Business
+---
+1 Hotels | Hotel | Accommodation | Motels | Airbnb | Hostels | Resorts | Caravan parks | Camping
+1 Food | Restaurants | Eating out | Meals | Cafes | Takeaway | Street food
+1 Souvenirs | Gifts | Keyrings | Magnets | T-shirts | Postcards | Stubby holders
+1 Flights | Plane tickets | Airfares | Travel
+1 Tours | Tour guides | Day trips | Bus tours | Guided tours | Boat tours | Cruises
+1 Shopping | Clothes | Duty free | Shoes
+2 Transport | Taxis | Uber | Car hire | Rental cars | Trains | Buses | Ferries | Petrol | Public transport
+2 Entry tickets | Museums | Galleries | Theme parks | Zoos | Aquariums | Attractions | Tickets
+2 Drinks | Alcohol | Bars | Pubs | Wine tours | Cocktails | Coffee
+2 Activities | Surfing lessons | Scuba diving | Snorkelling | Skydiving | Bungee jumping | Skiing | Ski passes
+2 Travel insurance | Insurance
+2 SIM cards | Phone plans | Roaming | Wi-Fi | Data
+2 Visas | Passports | Departure tax
+2 Shows | Concerts | Theatre | Opera House tickets | Events | Festivals | Sport tickets | Entertainment | Nightlife
+2 Photos | Cameras | Photo tours
+2 Spa | Massages | Day spa
+2 Tips | Tipping
+2 Sunscreen | Hats | Toiletries | Medicine
+2 Currency exchange | Exchange fees | ATM fees | Travel money
+2 Parking | National park fees | Park passes
+2 Luggage | Suitcases | Excess baggage
+2 Local crafts | Art | Aboriginal art | Opals | Jewellery
+2 Gambling | Casinos
+2 Helicopter rides | Scenic flights | Hot air balloon rides
+2 Fishing trips | Fishing charters
+2 Wildlife experiences | Koala holding | Whale watching | Swimming with dolphins
+2 Laundry | Laundromat
+2 Tourist traps | Overpriced food | Overpriced souvenirs
+3 Tourism levy | Hotel tax | Tourist tax | Bed tax :: Many cities, from Venice to Amsterdam, charge visitors a nightly tourist tax; Venice added a day-tripper fee in 2024.
+3 Reef tax | Great Barrier Reef levy | Environmental management charge :: Visitors to the Great Barrier Reef on tours pay a small environmental management charge that helps fund the Marine Park.
+6 Passenger Movement Charge :: Everyone leaving Australia pays the Passenger Movement Charge, $70 a trip since 2017, usually built into the plane ticket.
+x Money | Holiday | Tourism :: Name what the money goes on.

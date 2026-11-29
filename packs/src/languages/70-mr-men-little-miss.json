@@ -1,0 +1,821 @@
+{
+ "id": "languages-mr-men-little-miss",
+ "text": "Name a Mr. Men or Little Miss character.",
+ "category": "culture",
+ "flavor": "Round bodies, one big feeling each. The deep has only ever had the one mood.",
+ "rules": "Any Mr. Men or Little Miss character from Roger Hargreaves' books or the TV shows. \"Mr\" or \"Little Miss\" is optional when unique.",
+ "answers": [
+  {
+   "answer": "Mr Tickle",
+   "aliases": [
+    "Mister Tickle",
+    "Tickle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Happy",
+   "aliases": [
+    "Mister Happy",
+    "Happy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Greedy",
+   "aliases": [
+    "Mister Greedy",
+    "Greedy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Bump",
+   "aliases": [
+    "Mister Bump",
+    "Bump"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Messy",
+   "aliases": [
+    "Mister Messy",
+    "Messy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Strong",
+   "aliases": [
+    "Mister Strong",
+    "Strong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Silly",
+   "aliases": [
+    "Mister Silly",
+    "Silly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Grumpy",
+   "aliases": [
+    "Mister Grumpy",
+    "Grumpy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Lazy",
+   "aliases": [
+    "Mister Lazy",
+    "Lazy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Sunshine",
+   "aliases": [
+    "Miss Sunshine",
+    "Sunshine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Bossy",
+   "aliases": [
+    "Miss Bossy",
+    "Bossy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Naughty",
+   "aliases": [
+    "Miss Naughty",
+    "Naughty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Chatterbox",
+   "aliases": [
+    "Miss Chatterbox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Tiny",
+   "aliases": [
+    "Miss Tiny",
+    "Tiny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Trouble",
+   "aliases": [
+    "Miss Trouble",
+    "Trouble"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Little Miss Princess",
+   "aliases": [
+    "Miss Princess",
+    "Princess"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr Nosey",
+   "aliases": [
+    "Mister Nosey",
+    "Nosey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Sneeze",
+   "aliases": [
+    "Mister Sneeze",
+    "Sneeze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Snow",
+   "aliases": [
+    "Mister Snow",
+    "Snow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Small",
+   "aliases": [
+    "Mister Small",
+    "Small"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Clumsy",
+   "aliases": [
+    "Mister Clumsy",
+    "Clumsy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Noisy",
+   "aliases": [
+    "Mister Noisy",
+    "Noisy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Tall",
+   "aliases": [
+    "Mister Tall",
+    "Tall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Rush",
+   "aliases": [
+    "Mister Rush",
+    "Rush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Bounce",
+   "aliases": [
+    "Mister Bounce",
+    "Bounce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Mischief",
+   "aliases": [
+    "Mister Mischief",
+    "Mischief"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Clever",
+   "aliases": [
+    "Mister Clever",
+    "Clever"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Forgetful",
+   "aliases": [
+    "Mister Forgetful",
+    "Forgetful"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Funny",
+   "aliases": [
+    "Mister Funny",
+    "Funny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Mean",
+   "aliases": [
+    "Mister Mean",
+    "Mean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Chatterbox",
+   "aliases": [
+    "Mister Chatterbox",
+    "Chatterbox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Fussy",
+   "aliases": [
+    "Mister Fussy",
+    "Fussy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Uppity",
+   "aliases": [
+    "Mister Uppity",
+    "Uppity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Daydream",
+   "aliases": [
+    "Mister Daydream",
+    "Daydream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Topsy-Turvy",
+   "aliases": [
+    "Mister Topsy-Turvy",
+    "Topsy-Turvy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Jelly",
+   "aliases": [
+    "Mister Jelly",
+    "Jelly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Muddle",
+   "aliases": [
+    "Mister Muddle",
+    "Muddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Dizzy",
+   "aliases": [
+    "Mister Dizzy",
+    "Dizzy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Impossible",
+   "aliases": [
+    "Mister Impossible",
+    "Impossible"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Worry",
+   "aliases": [
+    "Mister Worry",
+    "Worry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Quiet",
+   "aliases": [
+    "Mister Quiet",
+    "Quiet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Nobody",
+   "aliases": [
+    "Mister Nobody",
+    "Nobody"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Helpful",
+   "aliases": [
+    "Miss Helpful",
+    "Helpful"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Magic",
+   "aliases": [
+    "Miss Magic",
+    "Magic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Shy",
+   "aliases": [
+    "Miss Shy",
+    "Shy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Splendid",
+   "aliases": [
+    "Miss Splendid",
+    "Splendid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Late",
+   "aliases": [
+    "Miss Late",
+    "Late"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Scatterbrain",
+   "aliases": [
+    "Miss Scatterbrain",
+    "Scatterbrain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Twins",
+   "aliases": [
+    "Miss Twins",
+    "Twins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Star",
+   "aliases": [
+    "Miss Star",
+    "Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Fun",
+   "aliases": [
+    "Miss Fun",
+    "Fun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Giggles",
+   "aliases": [
+    "Miss Giggles",
+    "Giggles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little Miss Neat",
+   "aliases": [
+    "Miss Neat",
+    "Neat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Wrong",
+   "aliases": [
+    "Mister Wrong",
+    "Wrong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Skinny",
+   "aliases": [
+    "Mister Skinny",
+    "Skinny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Busy",
+   "aliases": [
+    "Mister Busy",
+    "Busy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Slow",
+   "aliases": [
+    "Mister Slow",
+    "Slow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Brave",
+   "aliases": [
+    "Mister Brave",
+    "Brave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Perfect",
+   "aliases": [
+    "Mister Perfect",
+    "Perfect"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Cheerful",
+   "aliases": [
+    "Mister Cheerful",
+    "Cheerful"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Cool",
+   "aliases": [
+    "Mister Cool",
+    "Cool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Rude",
+   "aliases": [
+    "Mister Rude",
+    "Rude"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Good",
+   "aliases": [
+    "Mister Good",
+    "Good"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Nervous",
+   "aliases": [
+    "Mister Nervous",
+    "Nervous"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Nonsense",
+   "aliases": [
+    "Mister Nonsense",
+    "Nonsense"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Grumble",
+   "aliases": [
+    "Mister Grumble",
+    "Grumble"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Cheeky",
+   "aliases": [
+    "Mister Cheeky",
+    "Cheeky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Birthday",
+   "aliases": [
+    "Mister Birthday",
+    "Birthday"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Christmas",
+   "aliases": [
+    "Mister Christmas",
+    "Christmas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Calm",
+   "aliases": [
+    "Mister Calm",
+    "Calm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Marvellous",
+   "aliases": [
+    "Mister Marvellous",
+    "Marvellous"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Adventure",
+   "aliases": [
+    "Mister Adventure",
+    "Adventure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Busy",
+   "aliases": [
+    "Miss Busy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Tidy",
+   "aliases": [
+    "Miss Tidy",
+    "Tidy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Brainy",
+   "aliases": [
+    "Miss Brainy",
+    "Brainy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Stubborn",
+   "aliases": [
+    "Miss Stubborn",
+    "Stubborn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Curious",
+   "aliases": [
+    "Miss Curious",
+    "Curious"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Fickle",
+   "aliases": [
+    "Miss Fickle",
+    "Fickle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Dotty",
+   "aliases": [
+    "Miss Dotty",
+    "Dotty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Wise",
+   "aliases": [
+    "Miss Wise",
+    "Wise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Lucky",
+   "aliases": [
+    "Miss Lucky",
+    "Lucky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Quick",
+   "aliases": [
+    "Miss Quick",
+    "Quick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Bad",
+   "aliases": [
+    "Miss Bad",
+    "Bad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Somersault",
+   "aliases": [
+    "Miss Somersault",
+    "Somersault"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Contrary",
+   "aliases": [
+    "Miss Contrary",
+    "Contrary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Greedy",
+   "aliases": [
+    "Miss Greedy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Hug",
+   "aliases": [
+    "Miss Hug",
+    "Hug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Scary",
+   "aliases": [
+    "Miss Scary",
+    "Scary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Whoops",
+   "aliases": [
+    "Miss Whoops",
+    "Whoops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Fabulous",
+   "aliases": [
+    "Miss Fabulous",
+    "Fabulous"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Sparkle",
+   "aliases": [
+    "Miss Sparkle",
+    "Sparkle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Inventor",
+   "aliases": [
+    "Miss Inventor",
+    "Inventor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Grumpy",
+   "aliases": [
+    "Miss Grumpy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Show-off",
+   "aliases": [
+    "Miss Show-off",
+    "Show-off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Calamity",
+   "aliases": [
+    "Miss Calamity",
+    "Calamity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Miss Birthday",
+   "aliases": [
+    "Miss Birthday"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Persnickety",
+   "aliases": [
+    "Mister Persnickety",
+    "Persnickety"
+   ],
+   "tier": 6,
+   "lore": "A very fussy, tidy fellow created for The Mr. Men Show, the 2008 TV series, rather than the classic books."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mr Men",
+   "aliases": [
+    "Little Miss",
+    "Mister Men"
+   ],
+   "reason": "Which one? The deep wants a name, like Mr. Bump."
+  },
+  {
+   "answer": "Roger Hargreaves",
+   "aliases": [
+    "Adam Hargreaves",
+    "Hargreaves"
+   ],
+   "reason": "The author, not a character. Which one did he draw?"
+  },
+  {
+   "answer": "Mr Bean",
+   "aliases": [
+    "Mr Squiggle",
+    "Mr Potato Head",
+    "Mr Tumble",
+    "Mr Blobby",
+    "Mr Magoo",
+    "Mr Burns"
+   ],
+   "reason": "A famous mister, but not one of the Mr. Men."
+  },
+  {
+   "answer": "Little Miss Muffet",
+   "aliases": [
+    "Miss Muffet",
+    "Little Bo Peep",
+    "Miss Piggy"
+   ],
+   "reason": "A famous little lady, but not one of the Little Miss books."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,1549 @@
+{
+ "id": "ethics-old-testament-figures",
+ "text": "Name a person from the Old Testament or Hebrew Bible.",
+ "category": "myth",
+ "flavor": "Floods, plagues and a man who lived in a whale. The deep was very much involved in that last one.",
+ "rules": "Any person named in the Old Testament or Hebrew Bible, by any common English spelling.",
+ "answers": [
+  {
+   "answer": "Adam",
+   "tier": 1
+  },
+  {
+   "answer": "Eve",
+   "tier": 1
+  },
+  {
+   "answer": "Noah",
+   "aliases": [
+    "Noach",
+    "Nuh",
+    "Noe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moses",
+   "aliases": [
+    "Moshe",
+    "Mosheh",
+    "Musa",
+    "Moises"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Abraham",
+   "aliases": [
+    "Abram",
+    "Avraham",
+    "Ibrahim",
+    "Father Abraham"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "David",
+   "aliases": [
+    "King David",
+    "Dawid",
+    "Dovid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goliath",
+   "aliases": [
+    "Goliath of Gath",
+    "Goliah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Solomon",
+   "aliases": [
+    "King Solomon",
+    "Shlomo",
+    "Sulaiman",
+    "Salomon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jonah",
+   "aliases": [
+    "Jonas",
+    "Yonah",
+    "Yunus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samson",
+   "aliases": [
+    "Shimshon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Delilah",
+   "aliases": [
+    "Dalila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cain",
+   "tier": 2
+  },
+  {
+   "answer": "Abel",
+   "tier": 2
+  },
+  {
+   "answer": "Isaac",
+   "aliases": [
+    "Yitzhak",
+    "Itzhak",
+    "Ishaq",
+    "Isaak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacob",
+   "aliases": [
+    "Israel",
+    "Yaakov",
+    "Yakov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joseph",
+   "aliases": [
+    "Yosef",
+    "Yusuf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daniel",
+   "tier": 2
+  },
+  {
+   "answer": "Esther",
+   "aliases": [
+    "Queen Esther",
+    "Hadassah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruth",
+   "tier": 2
+  },
+  {
+   "answer": "Job",
+   "tier": 2
+  },
+  {
+   "answer": "Elijah",
+   "aliases": [
+    "Elias",
+    "Eliyahu",
+    "Ilyas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isaiah",
+   "aliases": [
+    "Isaias",
+    "Yeshayahu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeremiah",
+   "aliases": [
+    "Jeremias",
+    "Yirmiyahu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ezekiel",
+   "aliases": [
+    "Ezechiel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Methuselah",
+   "aliases": [
+    "Methusaleh",
+    "Methusela",
+    "Metushelach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sarah",
+   "aliases": [
+    "Sarai",
+    "Sara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rebecca",
+   "aliases": [
+    "Rebekah",
+    "Rivka",
+    "Rivkah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rachel",
+   "tier": 2
+  },
+  {
+   "answer": "Leah",
+   "tier": 2
+  },
+  {
+   "answer": "Aaron",
+   "tier": 2
+  },
+  {
+   "answer": "Miriam",
+   "tier": 2
+  },
+  {
+   "answer": "Joshua",
+   "tier": 2
+  },
+  {
+   "answer": "Gideon",
+   "tier": 2
+  },
+  {
+   "answer": "Deborah",
+   "tier": 2
+  },
+  {
+   "answer": "Samuel",
+   "tier": 2
+  },
+  {
+   "answer": "Saul",
+   "aliases": [
+    "King Saul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jonathan",
+   "tier": 2
+  },
+  {
+   "answer": "Bathsheba",
+   "tier": 2
+  },
+  {
+   "answer": "Uriah",
+   "aliases": [
+    "Uriah the Hittite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Absalom",
+   "tier": 2
+  },
+  {
+   "answer": "Jezebel",
+   "tier": 2
+  },
+  {
+   "answer": "Ahab",
+   "aliases": [
+    "King Ahab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elisha",
+   "tier": 3
+  },
+  {
+   "answer": "Nebuchadnezzar",
+   "aliases": [
+    "Nebuchadrezzar",
+    "Nebuchadnezzer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Belshazzar",
+   "tier": 3
+  },
+  {
+   "answer": "Shadrach",
+   "tier": 3
+  },
+  {
+   "answer": "Meshach",
+   "tier": 3
+  },
+  {
+   "answer": "Abednego",
+   "tier": 3
+  },
+  {
+   "answer": "Pharaoh",
+   "tier": 3
+  },
+  {
+   "answer": "Lot",
+   "aliases": [
+    "Lot's wife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Esau",
+   "tier": 3
+  },
+  {
+   "answer": "Ishmael",
+   "tier": 3
+  },
+  {
+   "answer": "Hagar",
+   "tier": 3
+  },
+  {
+   "answer": "Seth",
+   "tier": 3
+  },
+  {
+   "answer": "Enoch",
+   "tier": 3
+  },
+  {
+   "answer": "Lamech",
+   "tier": 3
+  },
+  {
+   "answer": "Shem",
+   "tier": 3
+  },
+  {
+   "answer": "Ham",
+   "tier": 3
+  },
+  {
+   "answer": "Japheth",
+   "tier": 3
+  },
+  {
+   "answer": "Nimrod",
+   "tier": 3
+  },
+  {
+   "answer": "Melchizedek",
+   "aliases": [
+    "Melchisedech",
+    "Melchizedeck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benjamin",
+   "tier": 3
+  },
+  {
+   "answer": "Judah",
+   "tier": 3
+  },
+  {
+   "answer": "Reuben",
+   "tier": 3
+  },
+  {
+   "answer": "Levi",
+   "tier": 3
+  },
+  {
+   "answer": "Simeon",
+   "tier": 3
+  },
+  {
+   "answer": "Dan",
+   "tier": 3
+  },
+  {
+   "answer": "Naphtali",
+   "tier": 3
+  },
+  {
+   "answer": "Gad",
+   "tier": 3
+  },
+  {
+   "answer": "Asher",
+   "tier": 3
+  },
+  {
+   "answer": "Issachar",
+   "tier": 3
+  },
+  {
+   "answer": "Zebulun",
+   "tier": 3
+  },
+  {
+   "answer": "Dinah",
+   "tier": 3
+  },
+  {
+   "answer": "Tamar",
+   "tier": 3
+  },
+  {
+   "answer": "Potiphar",
+   "aliases": [
+    "Potiphar's wife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balaam",
+   "tier": 3
+  },
+  {
+   "answer": "Rahab",
+   "tier": 3
+  },
+  {
+   "answer": "Caleb",
+   "tier": 3
+  },
+  {
+   "answer": "Manoah",
+   "tier": 3
+  },
+  {
+   "answer": "Naomi",
+   "tier": 3
+  },
+  {
+   "answer": "Boaz",
+   "tier": 3
+  },
+  {
+   "answer": "Hannah",
+   "tier": 3
+  },
+  {
+   "answer": "Eli",
+   "tier": 3
+  },
+  {
+   "answer": "Jesse",
+   "tier": 3
+  },
+  {
+   "answer": "Michal",
+   "tier": 3
+  },
+  {
+   "answer": "Abigail",
+   "tier": 3
+  },
+  {
+   "answer": "Nathan",
+   "tier": 3
+  },
+  {
+   "answer": "Joab",
+   "tier": 3
+  },
+  {
+   "answer": "Rehoboam",
+   "tier": 3
+  },
+  {
+   "answer": "Jeroboam",
+   "tier": 3
+  },
+  {
+   "answer": "Hezekiah",
+   "tier": 3
+  },
+  {
+   "answer": "Josiah",
+   "tier": 3
+  },
+  {
+   "answer": "Manasseh",
+   "tier": 3
+  },
+  {
+   "answer": "Ezra",
+   "tier": 3
+  },
+  {
+   "answer": "Nehemiah",
+   "tier": 3
+  },
+  {
+   "answer": "Mordecai",
+   "tier": 3
+  },
+  {
+   "answer": "Haman",
+   "tier": 3
+  },
+  {
+   "answer": "Ahasuerus",
+   "aliases": [
+    "Xerxes",
+    "King Xerxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyrus",
+   "aliases": [
+    "Cyrus the Great"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darius",
+   "tier": 3
+  },
+  {
+   "answer": "Hosea",
+   "tier": 3
+  },
+  {
+   "answer": "Joel",
+   "tier": 3
+  },
+  {
+   "answer": "Amos",
+   "tier": 3
+  },
+  {
+   "answer": "Obadiah",
+   "tier": 3
+  },
+  {
+   "answer": "Micah",
+   "tier": 3
+  },
+  {
+   "answer": "Nahum",
+   "tier": 3
+  },
+  {
+   "answer": "Habakkuk",
+   "tier": 4
+  },
+  {
+   "answer": "Zephaniah",
+   "tier": 4
+  },
+  {
+   "answer": "Haggai",
+   "tier": 4
+  },
+  {
+   "answer": "Zechariah",
+   "tier": 4
+  },
+  {
+   "answer": "Malachi",
+   "tier": 4
+  },
+  {
+   "answer": "Queen of Sheba",
+   "aliases": [
+    "Sheba"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jael",
+   "tier": 4
+  },
+  {
+   "answer": "Sisera",
+   "tier": 4
+  },
+  {
+   "answer": "Jephthah",
+   "tier": 4
+  },
+  {
+   "answer": "Ehud",
+   "tier": 4
+  },
+  {
+   "answer": "Othniel",
+   "tier": 4
+  },
+  {
+   "answer": "Achan",
+   "tier": 4
+  },
+  {
+   "answer": "Korah",
+   "tier": 4
+  },
+  {
+   "answer": "Zipporah",
+   "aliases": [
+    "Sepphora"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jethro",
+   "tier": 4
+  },
+  {
+   "answer": "Phinehas",
+   "tier": 4
+  },
+  {
+   "answer": "Naaman",
+   "tier": 4
+  },
+  {
+   "answer": "Gehazi",
+   "tier": 4
+  },
+  {
+   "answer": "Athaliah",
+   "tier": 4
+  },
+  {
+   "answer": "Jehu",
+   "tier": 4
+  },
+  {
+   "answer": "Omri",
+   "tier": 4
+  },
+  {
+   "answer": "Elkanah",
+   "tier": 4
+  },
+  {
+   "answer": "Vashti",
+   "tier": 4
+  },
+  {
+   "answer": "Tobit",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In the Catholic and Orthodox Old Testament, not the Hebrew Bible. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Judith",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In the Catholic and Orthodox Old Testament, not the Hebrew Bible. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Satan",
+   "aliases": [
+    "Lucifer"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The accuser in the Book of Job, if not quite a person. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "God",
+   "aliases": [
+    "Yahweh",
+    "Jehovah",
+    "The Lord"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Not usually counted among the people of the Bible, but the deep will not refuse the name."
+    }
+   ]
+  },
+  {
+   "answer": "Og",
+   "aliases": [
+    "Og of Bashan"
+   ],
+   "tier": 6,
+   "lore": "A giant king whose iron bed was nine cubits long, about four metres. Legend says he survived the Flood by riding on the roof of Noah's ark."
+  },
+  {
+   "answer": "Adah",
+   "tier": 4
+  },
+  {
+   "answer": "Zillah",
+   "tier": 4
+  },
+  {
+   "answer": "Tubal-cain",
+   "tier": 4
+  },
+  {
+   "answer": "Jubal",
+   "tier": 4
+  },
+  {
+   "answer": "Jabal",
+   "tier": 4
+  },
+  {
+   "answer": "Naamah",
+   "tier": 4
+  },
+  {
+   "answer": "Enosh",
+   "tier": 4,
+   "aliases": [
+    "Enos"
+   ]
+  },
+  {
+   "answer": "Kenan",
+   "tier": 4,
+   "aliases": [
+    "Cainan"
+   ]
+  },
+  {
+   "answer": "Mahalalel",
+   "tier": 4
+  },
+  {
+   "answer": "Jared",
+   "tier": 4
+  },
+  {
+   "answer": "Canaan",
+   "tier": 4
+  },
+  {
+   "answer": "Cush",
+   "tier": 4
+  },
+  {
+   "answer": "Mizraim",
+   "tier": 4
+  },
+  {
+   "answer": "Asshur",
+   "tier": 4
+  },
+  {
+   "answer": "Arphaxad",
+   "tier": 4
+  },
+  {
+   "answer": "Eber",
+   "tier": 4
+  },
+  {
+   "answer": "Peleg",
+   "tier": 4
+  },
+  {
+   "answer": "Terah",
+   "tier": 4
+  },
+  {
+   "answer": "Nahor",
+   "tier": 4
+  },
+  {
+   "answer": "Haran",
+   "tier": 4
+  },
+  {
+   "answer": "Milcah",
+   "tier": 4
+  },
+  {
+   "answer": "Keturah",
+   "tier": 4
+  },
+  {
+   "answer": "Bethuel",
+   "tier": 4
+  },
+  {
+   "answer": "Laban",
+   "tier": 4
+  },
+  {
+   "answer": "Eliezer",
+   "tier": 4
+  },
+  {
+   "answer": "Abimelech",
+   "tier": 4
+  },
+  {
+   "answer": "Ephraim",
+   "tier": 4
+  },
+  {
+   "answer": "Bilhah",
+   "tier": 4
+  },
+  {
+   "answer": "Zilpah",
+   "tier": 4
+  },
+  {
+   "answer": "Shechem",
+   "tier": 4
+  },
+  {
+   "answer": "Hamor",
+   "tier": 4
+  },
+  {
+   "answer": "Onan",
+   "tier": 4
+  },
+  {
+   "answer": "Perez",
+   "tier": 4
+  },
+  {
+   "answer": "Zerah",
+   "tier": 4
+  },
+  {
+   "answer": "Asenath",
+   "tier": 4
+  },
+  {
+   "answer": "Jochebed",
+   "tier": 4
+  },
+  {
+   "answer": "Amram",
+   "tier": 4
+  },
+  {
+   "answer": "Shiphrah",
+   "tier": 4
+  },
+  {
+   "answer": "Puah",
+   "tier": 4
+  },
+  {
+   "answer": "Nadab",
+   "tier": 4
+  },
+  {
+   "answer": "Abihu",
+   "tier": 4
+  },
+  {
+   "answer": "Eleazar",
+   "tier": 4
+  },
+  {
+   "answer": "Ithamar",
+   "tier": 4
+  },
+  {
+   "answer": "Hur",
+   "tier": 4
+  },
+  {
+   "answer": "Bezalel",
+   "tier": 4
+  },
+  {
+   "answer": "Oholiab",
+   "tier": 4
+  },
+  {
+   "answer": "Dathan",
+   "tier": 4
+  },
+  {
+   "answer": "Abiram",
+   "tier": 4
+  },
+  {
+   "answer": "Balak",
+   "tier": 4
+  },
+  {
+   "answer": "Zelophehad",
+   "tier": 4
+  },
+  {
+   "answer": "Hobab",
+   "tier": 4
+  },
+  {
+   "answer": "Sihon",
+   "tier": 4
+  },
+  {
+   "answer": "Eglon",
+   "tier": 4
+  },
+  {
+   "answer": "Shamgar",
+   "tier": 4
+  },
+  {
+   "answer": "Barak",
+   "tier": 4
+  },
+  {
+   "answer": "Tola",
+   "tier": 4
+  },
+  {
+   "answer": "Jair",
+   "tier": 4
+  },
+  {
+   "answer": "Ibzan",
+   "tier": 4
+  },
+  {
+   "answer": "Elon",
+   "tier": 4
+  },
+  {
+   "answer": "Abdon",
+   "tier": 4
+  },
+  {
+   "answer": "Orpah",
+   "tier": 4
+  },
+  {
+   "answer": "Obed",
+   "tier": 4
+  },
+  {
+   "answer": "Peninnah",
+   "tier": 4
+  },
+  {
+   "answer": "Hophni",
+   "tier": 4
+  },
+  {
+   "answer": "Ichabod",
+   "tier": 4
+  },
+  {
+   "answer": "Kish",
+   "tier": 4
+  },
+  {
+   "answer": "Abner",
+   "tier": 4
+  },
+  {
+   "answer": "Ish-bosheth",
+   "tier": 4
+  },
+  {
+   "answer": "Mephibosheth",
+   "tier": 4
+  },
+  {
+   "answer": "Ahinoam",
+   "tier": 4
+  },
+  {
+   "answer": "Agag",
+   "tier": 4
+  },
+  {
+   "answer": "Doeg",
+   "tier": 4
+  },
+  {
+   "answer": "Ahimelech",
+   "tier": 4
+  },
+  {
+   "answer": "Nabal",
+   "tier": 4
+  },
+  {
+   "answer": "Witch of Endor",
+   "tier": 4,
+   "aliases": [
+    "Medium of Endor"
+   ]
+  },
+  {
+   "answer": "Amnon",
+   "tier": 4
+  },
+  {
+   "answer": "Adonijah",
+   "tier": 4
+  },
+  {
+   "answer": "Zadok",
+   "tier": 4
+  },
+  {
+   "answer": "Abiathar",
+   "tier": 4
+  },
+  {
+   "answer": "Hiram",
+   "tier": 4
+  },
+  {
+   "answer": "Benaiah",
+   "tier": 4
+  },
+  {
+   "answer": "Ittai",
+   "tier": 4
+  },
+  {
+   "answer": "Hushai",
+   "tier": 4
+  },
+  {
+   "answer": "Ahithophel",
+   "tier": 4
+  },
+  {
+   "answer": "Shimei",
+   "tier": 4
+  },
+  {
+   "answer": "Barzillai",
+   "tier": 4
+  },
+  {
+   "answer": "Uzzah",
+   "tier": 4
+  },
+  {
+   "answer": "Abishai",
+   "tier": 4
+  },
+  {
+   "answer": "Asahel",
+   "tier": 4
+  },
+  {
+   "answer": "Amasa",
+   "tier": 4
+  },
+  {
+   "answer": "Ziba",
+   "tier": 4
+  },
+  {
+   "answer": "Abishag",
+   "tier": 4
+  },
+  {
+   "answer": "Naamah the Ammonite",
+   "tier": 4
+  },
+  {
+   "answer": "Abijah",
+   "tier": 4
+  },
+  {
+   "answer": "Asa",
+   "tier": 4
+  },
+  {
+   "answer": "Jehoshaphat",
+   "tier": 4
+  },
+  {
+   "answer": "Jehoram",
+   "tier": 4
+  },
+  {
+   "answer": "Ahaziah",
+   "tier": 4
+  },
+  {
+   "answer": "Joash",
+   "tier": 4,
+   "aliases": [
+    "Jehoash"
+   ]
+  },
+  {
+   "answer": "Amaziah",
+   "tier": 4
+  },
+  {
+   "answer": "Uzziah",
+   "tier": 4,
+   "aliases": [
+    "Azariah"
+   ]
+  },
+  {
+   "answer": "Jotham",
+   "tier": 4
+  },
+  {
+   "answer": "Ahaz",
+   "tier": 4
+  },
+  {
+   "answer": "Amon",
+   "tier": 4
+  },
+  {
+   "answer": "Jehoahaz",
+   "tier": 4
+  },
+  {
+   "answer": "Jehoiakim",
+   "tier": 4
+  },
+  {
+   "answer": "Jehoiachin",
+   "tier": 4
+  },
+  {
+   "answer": "Zedekiah",
+   "tier": 4
+  },
+  {
+   "answer": "Baasha",
+   "tier": 4
+  },
+  {
+   "answer": "Elah",
+   "tier": 4
+  },
+  {
+   "answer": "Zimri",
+   "tier": 4
+  },
+  {
+   "answer": "Tibni",
+   "tier": 4
+  },
+  {
+   "answer": "Jeroboam II",
+   "tier": 4
+  },
+  {
+   "answer": "Shallum",
+   "tier": 4
+  },
+  {
+   "answer": "Menahem",
+   "tier": 4
+  },
+  {
+   "answer": "Pekahiah",
+   "tier": 4
+  },
+  {
+   "answer": "Pekah",
+   "tier": 4
+  },
+  {
+   "answer": "Hoshea",
+   "tier": 4
+  },
+  {
+   "answer": "Ben-Hadad",
+   "tier": 4
+  },
+  {
+   "answer": "Hazael",
+   "tier": 4
+  },
+  {
+   "answer": "Rezin",
+   "tier": 4
+  },
+  {
+   "answer": "Tiglath-Pileser",
+   "tier": 4
+  },
+  {
+   "answer": "Shalmaneser",
+   "tier": 4
+  },
+  {
+   "answer": "Sargon",
+   "tier": 4
+  },
+  {
+   "answer": "Sennacherib",
+   "tier": 4
+  },
+  {
+   "answer": "Esarhaddon",
+   "tier": 4
+  },
+  {
+   "answer": "Merodach-Baladan",
+   "tier": 4
+  },
+  {
+   "answer": "Pharaoh Necho",
+   "tier": 4,
+   "aliases": [
+    "Necho"
+   ]
+  },
+  {
+   "answer": "Shishak",
+   "tier": 4
+  },
+  {
+   "answer": "Evil-Merodach",
+   "tier": 4
+  },
+  {
+   "answer": "Darius the Mede",
+   "tier": 4
+  },
+  {
+   "answer": "Artaxerxes",
+   "tier": 4
+  },
+  {
+   "answer": "Huldah",
+   "tier": 4
+  },
+  {
+   "answer": "Hilkiah",
+   "tier": 4
+  },
+  {
+   "answer": "Shaphan",
+   "tier": 4
+  },
+  {
+   "answer": "Baruch",
+   "tier": 4
+  },
+  {
+   "answer": "Ebed-Melech",
+   "tier": 4
+  },
+  {
+   "answer": "Gedaliah",
+   "tier": 4
+  },
+  {
+   "answer": "Pashhur",
+   "tier": 4
+  },
+  {
+   "answer": "Hananiah",
+   "tier": 4
+  },
+  {
+   "answer": "Mishael",
+   "tier": 4
+  },
+  {
+   "answer": "Ashpenaz",
+   "tier": 4
+  },
+  {
+   "answer": "Arioch",
+   "tier": 4
+  },
+  {
+   "answer": "Zerubbabel",
+   "tier": 4
+  },
+  {
+   "answer": "Joshua the High Priest",
+   "tier": 4
+  },
+  {
+   "answer": "Sheshbazzar",
+   "tier": 4
+  },
+  {
+   "answer": "Sanballat",
+   "tier": 4
+  },
+  {
+   "answer": "Tobiah",
+   "tier": 4
+  },
+  {
+   "answer": "Geshem",
+   "tier": 4
+  },
+  {
+   "answer": "Jeshua",
+   "tier": 4
+  },
+  {
+   "answer": "Bigthan",
+   "tier": 4
+  },
+  {
+   "answer": "Zeresh",
+   "tier": 4
+  },
+  {
+   "answer": "Hegai",
+   "tier": 4
+  },
+  {
+   "answer": "Elihu",
+   "tier": 4
+  },
+  {
+   "answer": "Eliphaz",
+   "tier": 4
+  },
+  {
+   "answer": "Bildad",
+   "tier": 4
+  },
+  {
+   "answer": "Zophar",
+   "tier": 4
+  },
+  {
+   "answer": "Jemima",
+   "tier": 4
+  },
+  {
+   "answer": "Keziah",
+   "tier": 4
+  },
+  {
+   "answer": "Keren-happuch",
+   "tier": 4
+  },
+  {
+   "answer": "Agur",
+   "tier": 4
+  },
+  {
+   "answer": "Lemuel",
+   "tier": 4
+  },
+  {
+   "answer": "Shulamite",
+   "tier": 4,
+   "aliases": [
+    "Shulammite"
+   ]
+  },
+  {
+   "answer": "Gomer",
+   "tier": 4
+  },
+  {
+   "answer": "Beeri",
+   "tier": 4
+  },
+  {
+   "answer": "Amittai",
+   "tier": 4
+  },
+  {
+   "answer": "Iddo",
+   "tier": 4
+  },
+  {
+   "answer": "Ahijah",
+   "tier": 4
+  },
+  {
+   "answer": "Micaiah",
+   "tier": 4
+  },
+  {
+   "answer": "Shemaiah",
+   "tier": 4
+  },
+  {
+   "answer": "Jahaziel",
+   "tier": 4
+  },
+  {
+   "answer": "Oded",
+   "tier": 4
+  },
+  {
+   "answer": "Gad the seer",
+   "tier": 4
+  },
+  {
+   "answer": "Asaph",
+   "tier": 4
+  },
+  {
+   "answer": "Heman",
+   "tier": 4
+  },
+  {
+   "answer": "Ethan",
+   "tier": 4
+  },
+  {
+   "answer": "Jabez",
+   "tier": 4
+  },
+  {
+   "answer": "Obed-Edom",
+   "tier": 4
+  },
+  {
+   "answer": "Ezer",
+   "tier": 4
+  },
+  {
+   "answer": "Tirzah",
+   "tier": 4
+  },
+  {
+   "answer": "Mahlah",
+   "tier": 4
+  },
+  {
+   "answer": "Noa",
+   "tier": 4
+  },
+  {
+   "answer": "Hoglah",
+   "tier": 4
+  },
+  {
+   "answer": "Cozbi",
+   "tier": 4
+  },
+  {
+   "answer": "Rizpah",
+   "tier": 4
+  },
+  {
+   "answer": "Achsah",
+   "tier": 4
+  },
+  {
+   "answer": "Heber",
+   "tier": 4
+  },
+  {
+   "answer": "Abital",
+   "tier": 4
+  },
+  {
+   "answer": "Haggith",
+   "tier": 4
+  },
+  {
+   "answer": "Maacah",
+   "tier": 4
+  },
+  {
+   "answer": "Holofernes",
+   "tier": 4
+  },
+  {
+   "answer": "Susanna",
+   "tier": 4
+  },
+  {
+   "answer": "Tobias",
+   "tier": 4
+  },
+  {
+   "answer": "Judas Maccabeus",
+   "tier": 4,
+   "aliases": [
+    "Judah Maccabee",
+    "Judas Maccabaeus"
+   ]
+  },
+  {
+   "answer": "Mattathias",
+   "tier": 4
+  },
+  {
+   "answer": "Antiochus Epiphanes",
+   "tier": 4,
+   "aliases": [
+    "Antiochus"
+   ]
+  },
+  {
+   "answer": "Eleazar the martyr",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Jesus",
+   "aliases": [
+    "Mary",
+    "Peter",
+    "Paul",
+    "Judas",
+    "John the Baptist",
+    "Pontius Pilate",
+    "Lazarus"
+   ],
+   "reason": "From the New Testament, not the Old."
+  },
+  {
+   "answer": "Bible",
+   "aliases": [
+    "Old Testament",
+    "Genesis",
+    "Exodus",
+    "Prophet",
+    "King",
+    "Israelite"
+   ],
+   "reason": "Which person? The deep wants a name."
+  }
+ ],
+ "section": "Foundations"
+}

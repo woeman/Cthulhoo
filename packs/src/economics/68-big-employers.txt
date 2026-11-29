@@ -1,0 +1,40 @@
+id: economics-big-employers
+text: Name a big employer in Australia.
+flavor: Every drowned town had one big employer. The cannery. The mine. The mill. Name a living one.
+rules: Any organisation or sector that employs very large numbers of people in Australia.
+section: Australia
+---
+1 Woolworths | Woolies | Woolworths Group :: Woolworths Group is Australia's biggest private employer, with around 200,000 staff.
+1 Coles | Coles Group
+1 Government | The government | Public service | Australian Public Service | State government | Council | Councils
+1 Hospitals | Health | Healthcare | NSW Health | Queensland Health | Health department | Nurses
+1 Schools | Education | Department of Education | Teachers | Universities | Unis
+1 McDonald's | Maccas | Fast food | KFC | Hungry Jack's
+2 Wesfarmers | Bunnings | Kmart | Target | Officeworks
+2 Australian Defence Force | Defence | Army | Navy | Air Force | ADF | Defence Force | The military | Military
+2 BHP | Rio Tinto | Fortescue | Mining companies | Mining
+2 Banks | Commonwealth Bank | CBA | Westpac | NAB | ANZ
+2 Telstra | Optus
+2 Qantas | Virgin Australia | Airlines
+2 Australia Post | Post office
+2 Police | NSW Police | Victoria Police
+2 Aldi | IGA | Metcash
+2 JB Hi-Fi | Harvey Norman | Myer | David Jones
+2 Retail | Hospitality | Construction | Tourism | Farming | Agriculture | Manufacturing
+2 Healthscope | Aged care | Aged care providers | Disability care | NDIS
+2 Catholic Church | Catholic schools | Catholic Education | Churches | Charities | Salvation Army | Vinnies
+2 Transport | Trains | Sydney Trains | Metro Trains | Bus companies
+2 Amazon | Google | Microsoft | Apple | Walmart
+2 Cleanaway | Downer | Lendlease | CIMIC | Construction companies
+2 Big W | BWS | Dan Murphy's | Endeavour Group
+2 Crown Resorts | The Star | Casinos
+2 Domino's | Guzman y Gomez | Subway | Starbucks
+2 ABC | SBS | Nine | Seven | News Corp | Media
+2 Westfield | Scentre Group | Shopping centres
+2 Services Australia | Centrelink | Medicare | ATO
+2 Accenture | Deloitte | PwC | KPMG | EY
+2 Linfox | Toll | Truck companies
+3 Spotless | ISS | Serco | Compass Group
+3 Programmed | Hays | Recruitment agencies
+6 Ramsay Health Care :: Ramsay Health Care, started by Paul Ramsay in Sydney in 1964, grew into one of the world's largest private hospital groups.
+x Me | My mum | My dad | My boss | Myself :: The deep means a big one.

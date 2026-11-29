@@ -1,0 +1,798 @@
+{
+ "id": "geography-irish-towns",
+ "text": "Name a city or town in Ireland.",
+ "category": "geography",
+ "flavor": "Soft rain, green hills, a pub fire glowing at the harbour. The Atlantic keeps its own tally of the drowned.",
+ "rules": "Any city, town or village on the island of Ireland, north or south, by its English or Irish name.",
+ "answers": [
+  {
+   "answer": "Dublin",
+   "aliases": [
+    "Baile Átha Cliath",
+    "Dublin City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cork",
+   "tier": 1
+  },
+  {
+   "answer": "Galway",
+   "tier": 1
+  },
+  {
+   "answer": "Limerick",
+   "tier": 1
+  },
+  {
+   "answer": "Belfast",
+   "tier": 1
+  },
+  {
+   "answer": "Kilkenny",
+   "tier": 1
+  },
+  {
+   "answer": "Waterford",
+   "tier": 1
+  },
+  {
+   "answer": "Killarney",
+   "tier": 1
+  },
+  {
+   "answer": "Derry",
+   "aliases": [
+    "Londonderry",
+    "Derry Londonderry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sligo",
+   "tier": 2
+  },
+  {
+   "answer": "Wexford",
+   "tier": 2
+  },
+  {
+   "answer": "Dundalk",
+   "tier": 2
+  },
+  {
+   "answer": "Drogheda",
+   "tier": 2
+  },
+  {
+   "answer": "Athlone",
+   "tier": 2
+  },
+  {
+   "answer": "Tralee",
+   "tier": 2
+  },
+  {
+   "answer": "Ennis",
+   "tier": 2
+  },
+  {
+   "answer": "Kinsale",
+   "tier": 2
+  },
+  {
+   "answer": "Cobh",
+   "aliases": [
+    "Queenstown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dingle",
+   "aliases": [
+    "An Daingean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westport",
+   "tier": 2
+  },
+  {
+   "answer": "Clifden",
+   "tier": 2
+  },
+  {
+   "answer": "Doolin",
+   "tier": 2
+  },
+  {
+   "answer": "Kenmare",
+   "tier": 2
+  },
+  {
+   "answer": "Bantry",
+   "tier": 2
+  },
+  {
+   "answer": "Youghal",
+   "tier": 2
+  },
+  {
+   "answer": "Carlow",
+   "tier": 2
+  },
+  {
+   "answer": "Tipperary",
+   "tier": 2
+  },
+  {
+   "answer": "Navan",
+   "tier": 2
+  },
+  {
+   "answer": "Mullingar",
+   "tier": 2
+  },
+  {
+   "answer": "Letterkenny",
+   "tier": 2
+  },
+  {
+   "answer": "Donegal",
+   "aliases": [
+    "Donegal Town"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armagh",
+   "tier": 2
+  },
+  {
+   "answer": "Newry",
+   "tier": 2
+  },
+  {
+   "answer": "Lisburn",
+   "tier": 2
+  },
+  {
+   "answer": "Bangor",
+   "tier": 2
+  },
+  {
+   "answer": "Portrush",
+   "tier": 2
+  },
+  {
+   "answer": "Bray",
+   "tier": 2
+  },
+  {
+   "answer": "Howth",
+   "tier": 2
+  },
+  {
+   "answer": "Dún Laoghaire",
+   "aliases": [
+    "Dunleary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swords",
+   "tier": 2
+  },
+  {
+   "answer": "Shannon",
+   "tier": 2
+  },
+  {
+   "answer": "Kildare",
+   "tier": 3
+  },
+  {
+   "answer": "Naas",
+   "tier": 3
+  },
+  {
+   "answer": "Newbridge",
+   "tier": 3
+  },
+  {
+   "answer": "Maynooth",
+   "tier": 3
+  },
+  {
+   "answer": "Celbridge",
+   "tier": 3
+  },
+  {
+   "answer": "Leixlip",
+   "tier": 3
+  },
+  {
+   "answer": "Malahide",
+   "tier": 3
+  },
+  {
+   "answer": "Skerries",
+   "tier": 3
+  },
+  {
+   "answer": "Dalkey",
+   "tier": 3
+  },
+  {
+   "answer": "Greystones",
+   "tier": 3
+  },
+  {
+   "answer": "Wicklow",
+   "tier": 3
+  },
+  {
+   "answer": "Arklow",
+   "tier": 3
+  },
+  {
+   "answer": "Glendalough",
+   "tier": 3
+  },
+  {
+   "answer": "Enniskerry",
+   "tier": 3
+  },
+  {
+   "answer": "Trim",
+   "tier": 3
+  },
+  {
+   "answer": "Kells",
+   "tier": 3
+  },
+  {
+   "answer": "Slane",
+   "tier": 3
+  },
+  {
+   "answer": "Balbriggan",
+   "tier": 3
+  },
+  {
+   "answer": "Ardee",
+   "tier": 3
+  },
+  {
+   "answer": "Carlingford",
+   "tier": 3
+  },
+  {
+   "answer": "Cavan",
+   "tier": 3
+  },
+  {
+   "answer": "Monaghan",
+   "tier": 3
+  },
+  {
+   "answer": "Longford",
+   "tier": 3
+  },
+  {
+   "answer": "Roscommon",
+   "tier": 3
+  },
+  {
+   "answer": "Boyle",
+   "tier": 3
+  },
+  {
+   "answer": "Carrick-on-Shannon",
+   "tier": 3
+  },
+  {
+   "answer": "Castlebar",
+   "tier": 3
+  },
+  {
+   "answer": "Ballina",
+   "tier": 3
+  },
+  {
+   "answer": "Knock",
+   "tier": 3
+  },
+  {
+   "answer": "Achill",
+   "tier": 3
+  },
+  {
+   "answer": "Tuam",
+   "tier": 3
+  },
+  {
+   "answer": "Athenry",
+   "tier": 3
+  },
+  {
+   "answer": "Oranmore",
+   "tier": 3
+  },
+  {
+   "answer": "Ballinasloe",
+   "tier": 3
+  },
+  {
+   "answer": "Loughrea",
+   "tier": 3
+  },
+  {
+   "answer": "Gort",
+   "tier": 3
+  },
+  {
+   "answer": "Kinvara",
+   "tier": 3
+  },
+  {
+   "answer": "Lisdoonvarna",
+   "tier": 3
+  },
+  {
+   "answer": "Kilkee",
+   "tier": 3
+  },
+  {
+   "answer": "Kilrush",
+   "tier": 3
+  },
+  {
+   "answer": "Lahinch",
+   "tier": 3
+  },
+  {
+   "answer": "Listowel",
+   "tier": 3
+  },
+  {
+   "answer": "Killorglin",
+   "tier": 3
+  },
+  {
+   "answer": "Cahersiveen",
+   "tier": 3
+  },
+  {
+   "answer": "Waterville",
+   "tier": 3
+  },
+  {
+   "answer": "Sneem",
+   "tier": 3
+  },
+  {
+   "answer": "Mallow",
+   "tier": 3
+  },
+  {
+   "answer": "Fermoy",
+   "tier": 3
+  },
+  {
+   "answer": "Midleton",
+   "tier": 3
+  },
+  {
+   "answer": "Clonakilty",
+   "tier": 3
+  },
+  {
+   "answer": "Skibbereen",
+   "tier": 3
+  },
+  {
+   "answer": "Macroom",
+   "tier": 3
+  },
+  {
+   "answer": "Bandon",
+   "tier": 3
+  },
+  {
+   "answer": "Dungarvan",
+   "tier": 3
+  },
+  {
+   "answer": "Tramore",
+   "tier": 3
+  },
+  {
+   "answer": "Lismore",
+   "tier": 3
+  },
+  {
+   "answer": "Clonmel",
+   "tier": 3
+  },
+  {
+   "answer": "Cashel",
+   "tier": 3
+  },
+  {
+   "answer": "Cahir",
+   "tier": 3
+  },
+  {
+   "answer": "Thurles",
+   "tier": 3
+  },
+  {
+   "answer": "Nenagh",
+   "tier": 3
+  },
+  {
+   "answer": "Roscrea",
+   "tier": 3
+  },
+  {
+   "answer": "Birr",
+   "tier": 3
+  },
+  {
+   "answer": "Tullamore",
+   "tier": 3
+  },
+  {
+   "answer": "Portlaoise",
+   "tier": 3
+  },
+  {
+   "answer": "Enniscorthy",
+   "tier": 3
+  },
+  {
+   "answer": "New Ross",
+   "tier": 3
+  },
+  {
+   "answer": "Gorey",
+   "tier": 3
+  },
+  {
+   "answer": "Rosslare",
+   "tier": 3
+  },
+  {
+   "answer": "Bundoran",
+   "tier": 3
+  },
+  {
+   "answer": "Ballyshannon",
+   "tier": 3
+  },
+  {
+   "answer": "Buncrana",
+   "tier": 3
+  },
+  {
+   "answer": "Strabane",
+   "tier": 3
+  },
+  {
+   "answer": "Omagh",
+   "tier": 3
+  },
+  {
+   "answer": "Enniskillen",
+   "tier": 3
+  },
+  {
+   "answer": "Dungannon",
+   "tier": 3
+  },
+  {
+   "answer": "Cookstown",
+   "tier": 3
+  },
+  {
+   "answer": "Coleraine",
+   "tier": 3
+  },
+  {
+   "answer": "Ballymena",
+   "tier": 3
+  },
+  {
+   "answer": "Antrim",
+   "tier": 3
+  },
+  {
+   "answer": "Larne",
+   "tier": 3
+  },
+  {
+   "answer": "Carrickfergus",
+   "tier": 3
+  },
+  {
+   "answer": "Newtownards",
+   "tier": 3
+  },
+  {
+   "answer": "Downpatrick",
+   "tier": 3
+  },
+  {
+   "answer": "Newcastle",
+   "tier": 3
+  },
+  {
+   "answer": "Banbridge",
+   "tier": 3
+  },
+  {
+   "answer": "Craigavon",
+   "tier": 3
+  },
+  {
+   "answer": "Portadown",
+   "tier": 3
+  },
+  {
+   "answer": "Lurgan",
+   "tier": 3
+  },
+  {
+   "answer": "Ballycastle",
+   "tier": 3
+  },
+  {
+   "answer": "Bushmills",
+   "tier": 3
+  },
+  {
+   "answer": "Portstewart",
+   "tier": 3
+  },
+  {
+   "answer": "Limavady",
+   "tier": 3
+  },
+  {
+   "answer": "Clones",
+   "tier": 4
+  },
+  {
+   "answer": "Carrickmacross",
+   "tier": 4
+  },
+  {
+   "answer": "Castleblayney",
+   "tier": 4
+  },
+  {
+   "answer": "Bailieborough",
+   "tier": 4
+  },
+  {
+   "answer": "Athy",
+   "tier": 4
+  },
+  {
+   "answer": "Abbeyleix",
+   "tier": 4
+  },
+  {
+   "answer": "Graiguenamanagh",
+   "tier": 4
+  },
+  {
+   "answer": "Thomastown",
+   "tier": 4
+  },
+  {
+   "answer": "Inistioge",
+   "tier": 4
+  },
+  {
+   "answer": "Carrick-on-Suir",
+   "tier": 4
+  },
+  {
+   "answer": "Ardmore",
+   "tier": 4
+  },
+  {
+   "answer": "Dunmore East",
+   "tier": 4
+  },
+  {
+   "answer": "Glengarriff",
+   "tier": 4
+  },
+  {
+   "answer": "Schull",
+   "tier": 4
+  },
+  {
+   "answer": "Baltimore",
+   "tier": 4
+  },
+  {
+   "answer": "Ballydehob",
+   "tier": 4
+  },
+  {
+   "answer": "Ballybunion",
+   "tier": 4
+  },
+  {
+   "answer": "Castleisland",
+   "tier": 4
+  },
+  {
+   "answer": "Portmagee",
+   "tier": 4
+  },
+  {
+   "answer": "Ballyvaughan",
+   "tier": 4
+  },
+  {
+   "answer": "Spiddal",
+   "aliases": [
+    "An Spidéal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carraroe",
+   "aliases": [
+    "An Cheathrú Rua"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roundstone",
+   "tier": 4
+  },
+  {
+   "answer": "Leenane",
+   "tier": 4
+  },
+  {
+   "answer": "Cong",
+   "tier": 4
+  },
+  {
+   "answer": "Belmullet",
+   "tier": 4
+  },
+  {
+   "answer": "Killala",
+   "tier": 4
+  },
+  {
+   "answer": "Enniscrone",
+   "tier": 4
+  },
+  {
+   "answer": "Strandhill",
+   "tier": 4
+  },
+  {
+   "answer": "Mullaghmore",
+   "tier": 4
+  },
+  {
+   "answer": "Glencolmcille",
+   "tier": 4
+  },
+  {
+   "answer": "Dunfanaghy",
+   "tier": 4
+  },
+  {
+   "answer": "Ardara",
+   "tier": 4
+  },
+  {
+   "answer": "Moville",
+   "tier": 4
+  },
+  {
+   "answer": "Cushendall",
+   "tier": 4
+  },
+  {
+   "answer": "Cushendun",
+   "tier": 4
+  },
+  {
+   "answer": "Glenarm",
+   "tier": 4
+  },
+  {
+   "answer": "Comber",
+   "tier": 4
+  },
+  {
+   "answer": "Holywood",
+   "tier": 4
+  },
+  {
+   "answer": "Strangford",
+   "tier": 4
+  },
+  {
+   "answer": "Portaferry",
+   "tier": 4
+  },
+  {
+   "answer": "Kilkeel",
+   "tier": 4
+  },
+  {
+   "answer": "Warrenpoint",
+   "tier": 4
+  },
+  {
+   "answer": "Rostrevor",
+   "tier": 4
+  },
+  {
+   "answer": "Douglas",
+   "tier": 3
+  },
+  {
+   "answer": "Ballyporeen",
+   "tier": 6,
+   "lore": "A Tipperary village where Ronald Reagan's great-grandfather was baptised before emigrating. Reagan visited in 1984 and had a drink in the local pub."
+  },
+  {
+   "answer": "Moneygall",
+   "tier": 6,
+   "lore": "An Offaly village where President Barack Obama's great-great-great-grandfather was a shoemaker's son. Obama dropped in for a pint in 2011."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "Ireland",
+    "Eire",
+    "Northern Ireland",
+    "Ulster",
+    "Munster",
+    "Leinster",
+    "Connacht",
+    "Kerry",
+    "Clare",
+    "Mayo",
+    "Connemara"
+   ],
+   "reason": "That is a province, county or region. Which town?"
+  },
+  {
+   "answer": "Glasgow",
+   "aliases": [
+    "Edinburgh",
+    "Liverpool",
+    "Cardiff"
+   ],
+   "reason": "A city across the Irish Sea, not in Ireland."
+  },
+  {
+   "answer": "Ballykissangel",
+   "aliases": [
+    "Craggy Island"
+   ],
+   "reason": "A town from TV. The deep wants one on the map."
+  }
+ ],
+ "section": "World"
+}

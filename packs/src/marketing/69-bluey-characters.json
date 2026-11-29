@@ -1,0 +1,339 @@
+{
+ "id": "marketing-bluey-characters",
+ "text": "Name a character from Bluey.",
+ "category": "culture",
+ "flavor": "For real life? A blue heeler pup from Brisbane, bobbing in the shallows. Even the deep watches it.",
+ "rules": "Any character from the Australian cartoon Bluey, by name or as the family calls them.",
+ "answers": [
+  {
+   "answer": "Bluey",
+   "aliases": [
+    "Bluey Heeler",
+    "Bluey Christine Heeler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bingo",
+   "aliases": [
+    "Bingo Heeler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bandit",
+   "aliases": [
+    "Bandit Heeler",
+    "Dad",
+    "Bluey's dad",
+    "Bluey's dad Bandit",
+    "Dad Heeler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chilli",
+   "aliases": [
+    "Chilli Heeler",
+    "Chili",
+    "Mum",
+    "Bluey's mum",
+    "Chilly",
+    "Bluey's mum Chilli",
+    "Mum Heeler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Muffin",
+   "aliases": [
+    "Muffin Heeler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Socks Heeler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stripe",
+   "aliases": [
+    "Stripe Heeler",
+    "Uncle Stripe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trixie",
+   "aliases": [
+    "Trixie Heeler",
+    "Aunt Trixie",
+    "Auntie Trixie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nana",
+   "aliases": [
+    "Chris",
+    "Chris Heeler",
+    "Nana Heeler",
+    "Bluey's nana",
+    "Nana Chris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bob",
+   "aliases": [
+    "Grandad Bob",
+    "Bob Heeler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mort",
+   "aliases": [
+    "Grandad Mort",
+    "Grandad",
+    "Grandpa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rad",
+   "aliases": [
+    "Uncle Rad",
+    "Rad Heeler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frisky",
+   "aliases": [
+    "Aunt Frisky",
+    "Auntie Frisky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brandy",
+   "aliases": [
+    "Aunt Brandy",
+    "Auntie Brandy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chloe",
+   "tier": 2
+  },
+  {
+   "answer": "Mackenzie",
+   "tier": 2
+  },
+  {
+   "answer": "Rusty",
+   "tier": 2
+  },
+  {
+   "answer": "Coco",
+   "tier": 2
+  },
+  {
+   "answer": "Snickers",
+   "tier": 2
+  },
+  {
+   "answer": "Honey",
+   "tier": 2
+  },
+  {
+   "answer": "Indy",
+   "tier": 2
+  },
+  {
+   "answer": "Judo",
+   "tier": 2
+  },
+  {
+   "answer": "Calypso",
+   "aliases": [
+    "Miss Calypso",
+    "Mrs Calypso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucky",
+   "tier": 2
+  },
+  {
+   "answer": "Pat",
+   "aliases": [
+    "Lucky's dad",
+    "Lucky's Dad Pat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "tier": 2
+  },
+  {
+   "answer": "Winton",
+   "tier": 2
+  },
+  {
+   "answer": "Pretzel",
+   "tier": 2
+  },
+  {
+   "answer": "Pom Pom",
+   "tier": 2
+  },
+  {
+   "answer": "Missy",
+   "tier": 2
+  },
+  {
+   "answer": "Buddy",
+   "tier": 2
+  },
+  {
+   "answer": "Captain",
+   "tier": 2
+  },
+  {
+   "answer": "Unicorse",
+   "tier": 2
+  },
+  {
+   "answer": "Chattermax",
+   "tier": 2
+  },
+  {
+   "answer": "Floppy",
+   "tier": 2
+  },
+  {
+   "answer": "Dougie",
+   "tier": 2
+  },
+  {
+   "answer": "Janet",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The grannies are Bluey and Bingo in disguise. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Rita",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The grannies are Bluey and Bingo in disguise. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "The grannies",
+   "tier": 2,
+   "aliases": [
+    "Janet and Rita"
+   ],
+   "lenient": [
+    {
+     "line": "The grannies are Bluey and Bingo in disguise. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Busker",
+   "tier": 2
+  },
+  {
+   "answer": "Jean-Luc",
+   "tier": 2
+  },
+  {
+   "answer": "Barky Boats",
+   "aliases": [
+    "Barky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bentley",
+   "tier": 3
+  },
+  {
+   "answer": "Wendy",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Monkeyjocks",
+   "tier": 3,
+   "aliases": [
+    "Monkey Jocks"
+   ]
+  },
+  {
+   "answer": "Lila",
+   "tier": 3
+  },
+  {
+   "answer": "Juniper",
+   "tier": 3
+  },
+  {
+   "answer": "Valerie",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Bilby",
+   "tier": 6,
+   "lore": "Bingo's toy bilby, who goes home with each child for a sleepover. Plush Bobs vanished from Australian shelves after his episode."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Heeler",
+    "Heelers",
+    "Blue heeler",
+    "Cattle dog",
+    "Puppy",
+    "Pup",
+    "Kid",
+    "Kids",
+    "Cartoon",
+    "Bluey's friend"
+   ],
+   "reason": "Which character? The deep wants a name."
+  },
+  {
+   "answer": "Keepy Uppy",
+   "aliases": [
+    "Sleepytime",
+    "The Sign",
+    "Cricket",
+    "Hammerbarn",
+    "Magic Xylophone",
+    "Shadowlands",
+    "Duck Cake",
+    "Baby Race",
+    "Grannies episode"
+   ],
+   "reason": "An episode or a place, not a character. Who's in it?"
+  }
+ ],
+ "section": "Brands"
+}

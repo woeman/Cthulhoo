@@ -1,0 +1,2450 @@
+{
+ "id": "chemistry-colours",
+ "text": "Name a colour.",
+ "category": "misc",
+ "flavor": "Below a thousand metres, sunlight gives up. Down here every colour is a rumour.",
+ "rules": "Any named colour or shade, including paints, pigments, dyes and heraldic tinctures. Patterns and finishes, like tartan or gloss, don't count.",
+ "answers": [
+  {
+   "answer": "Red",
+   "aliases": [
+    "Reds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue",
+   "tier": 1
+  },
+  {
+   "answer": "Green",
+   "aliases": [
+    "Gren"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yellow",
+   "tier": 1
+  },
+  {
+   "answer": "Orange",
+   "tier": 1
+  },
+  {
+   "answer": "Purple",
+   "tier": 1
+  },
+  {
+   "answer": "Pink",
+   "tier": 1
+  },
+  {
+   "answer": "Black",
+   "tier": 1
+  },
+  {
+   "answer": "White",
+   "aliases": [
+    "Wite",
+    "Snow white"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brown",
+   "tier": 1
+  },
+  {
+   "answer": "Grey",
+   "aliases": [
+    "Gray"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Violet",
+   "tier": 2
+  },
+  {
+   "answer": "Indigo",
+   "tier": 2
+  },
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Golden",
+    "Golden yellow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silver",
+   "aliases": [
+    "Silvery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turquoise",
+   "aliases": [
+    "Turquoise blue",
+    "Firozi",
+    "Ferozi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magenta",
+   "tier": 2
+  },
+  {
+   "answer": "Cyan",
+   "tier": 2
+  },
+  {
+   "answer": "Maroon",
+   "tier": 2
+  },
+  {
+   "answer": "Navy",
+   "aliases": [
+    "Navy blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beige",
+   "tier": 2
+  },
+  {
+   "answer": "Cream",
+   "aliases": [
+    "Creme"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lilac",
+   "tier": 2
+  },
+  {
+   "answer": "Lavender",
+   "tier": 2
+  },
+  {
+   "answer": "Teal",
+   "aliases": [
+    "Teal blue",
+    "Teal green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crimson",
+   "tier": 2
+  },
+  {
+   "answer": "Scarlet",
+   "tier": 2
+  },
+  {
+   "answer": "Burgundy",
+   "tier": 2
+  },
+  {
+   "answer": "Aqua",
+   "aliases": [
+    "Aqua blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Lime green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive",
+   "aliases": [
+    "Olive green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peach",
+   "tier": 2
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Coral pink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tan",
+   "tier": 2
+  },
+  {
+   "answer": "Khaki",
+   "aliases": [
+    "Khaki green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mauve",
+   "tier": 2
+  },
+  {
+   "answer": "Fuchsia",
+   "aliases": [
+    "Fuschia",
+    "Fushia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amber",
+   "tier": 2
+  },
+  {
+   "answer": "Ivory",
+   "tier": 2
+  },
+  {
+   "answer": "Bronze",
+   "tier": 2
+  },
+  {
+   "answer": "Copper",
+   "tier": 2
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Rose pink",
+    "Rose red",
+    "Old rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mint",
+   "aliases": [
+    "Mint green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emerald",
+   "aliases": [
+    "Emerald green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sky blue",
+   "aliases": [
+    "Sky",
+    "Azure blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal blue",
+   "tier": 2
+  },
+  {
+   "answer": "Baby blue",
+   "tier": 2
+  },
+  {
+   "answer": "Charcoal",
+   "aliases": [
+    "Charcoal grey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plum",
+   "tier": 2
+  },
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Salmon pink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mustard",
+   "aliases": [
+    "Mustard yellow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot pink",
+   "aliases": [
+    "Neon pink",
+    "Deep pink",
+    "Fluorescent pink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light blue",
+   "aliases": [
+    "Pale blue",
+    "Pastel blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark blue",
+   "aliases": [
+    "Deep blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark green",
+   "aliases": [
+    "Deep green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light green",
+   "aliases": [
+    "Pale green",
+    "Pastel green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light pink",
+   "aliases": [
+    "Pale pink",
+    "Pastel pink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light purple",
+   "aliases": [
+    "Pale purple",
+    "Pastel purple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark purple",
+   "aliases": [
+    "Deep purple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light brown",
+   "aliases": [
+    "Pale brown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark brown",
+   "aliases": [
+    "Deep brown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bright red",
+   "tier": 2
+  },
+  {
+   "answer": "Ochre",
+   "aliases": [
+    "Ocher",
+    "Yellow ochre",
+    "Red ochre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sienna",
+   "aliases": [
+    "Burnt sienna",
+    "Raw sienna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umber",
+   "aliases": [
+    "Burnt umber",
+    "Raw umber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vermilion",
+   "aliases": [
+    "Vermillion",
+    "Sindoor",
+    "Sindoori",
+    "Chinese red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cerulean",
+   "aliases": [
+    "Cerulean blue",
+    "Cerulian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ultramarine",
+   "tier": 3,
+   "lore": "Means 'beyond the sea'. It was ground from lapis lazuli shipped from Afghanistan, and once cost more than gold."
+  },
+  {
+   "answer": "Cobalt",
+   "aliases": [
+    "Cobalt blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sapphire",
+   "aliases": [
+    "Sapphire blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Azure",
+   "tier": 3
+  },
+  {
+   "answer": "Periwinkle",
+   "tier": 3
+  },
+  {
+   "answer": "Cornflower",
+   "aliases": [
+    "Cornflower blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Powder blue",
+   "tier": 3
+  },
+  {
+   "answer": "Electric blue",
+   "tier": 3
+  },
+  {
+   "answer": "Midnight blue",
+   "aliases": [
+    "Midnight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prussian blue",
+   "tier": 3
+  },
+  {
+   "answer": "Aquamarine",
+   "tier": 3
+  },
+  {
+   "answer": "Duck egg blue",
+   "aliases": [
+    "Duck egg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge blue",
+   "tier": 3
+  },
+  {
+   "answer": "Denim",
+   "aliases": [
+    "Denim blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue-green",
+   "aliases": [
+    "Bluish green",
+    "Green-blue",
+    "Greenish blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jade",
+   "aliases": [
+    "Jade green"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sage",
+   "aliases": [
+    "Sage green"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forest green",
+   "tier": 3
+  },
+  {
+   "answer": "Bottle green",
+   "tier": 3
+  },
+  {
+   "answer": "British racing green",
+   "aliases": [
+    "Racing green"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chartreuse",
+   "tier": 3
+  },
+  {
+   "answer": "Avocado",
+   "tier": 3
+  },
+  {
+   "answer": "Moss green",
+   "aliases": [
+    "Moss"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea green",
+   "tier": 3
+  },
+  {
+   "answer": "Neon green",
+   "aliases": [
+    "Fluorescent green",
+    "Lurid green"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemon",
+   "aliases": [
+    "Lemon yellow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canary yellow",
+   "aliases": [
+    "Canary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saffron",
+   "aliases": [
+    "Saffron yellow",
+    "Kesari",
+    "Kesariya",
+    "Bhagwa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tangerine",
+   "tier": 3
+  },
+  {
+   "answer": "Apricot",
+   "tier": 3
+  },
+  {
+   "answer": "Burnt orange",
+   "tier": 3
+  },
+  {
+   "answer": "Terracotta",
+   "tier": 3
+  },
+  {
+   "answer": "Rust",
+   "aliases": [
+    "Rust red",
+    "Rusty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brick red",
+   "aliases": [
+    "Brick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blood red",
+   "aliases": [
+    "Blood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cherry",
+   "aliases": [
+    "Cherry red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruby",
+   "aliases": [
+    "Ruby red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wine",
+   "aliases": [
+    "Wine red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claret",
+   "tier": 3
+  },
+  {
+   "answer": "Cerise",
+   "tier": 3
+  },
+  {
+   "answer": "Raspberry",
+   "tier": 3
+  },
+  {
+   "answer": "Baby pink",
+   "tier": 3
+  },
+  {
+   "answer": "Shocking pink",
+   "tier": 3
+  },
+  {
+   "answer": "Blush",
+   "aliases": [
+    "Blush pink"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rose gold",
+   "tier": 3
+  },
+  {
+   "answer": "Puce",
+   "tier": 3,
+   "lore": "French for 'flea'. It was a craze at the court of Louis XVI, and Marie Antoinette wore it."
+  },
+  {
+   "answer": "Aubergine",
+   "aliases": [
+    "Eggplant",
+    "Brinjal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amethyst",
+   "tier": 3
+  },
+  {
+   "answer": "Orchid",
+   "tier": 3
+  },
+  {
+   "answer": "Taupe",
+   "tier": 3,
+   "lore": "French for 'mole', the animal, whose velvety fur is that shade of grey-brown."
+  },
+  {
+   "answer": "Fawn",
+   "tier": 3
+  },
+  {
+   "answer": "Camel",
+   "tier": 3
+  },
+  {
+   "answer": "Caramel",
+   "aliases": [
+    "Carmel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate",
+   "aliases": [
+    "Chocolate brown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Coffee brown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chestnut",
+   "tier": 3
+  },
+  {
+   "answer": "Mahogany",
+   "tier": 3
+  },
+  {
+   "answer": "Auburn",
+   "tier": 3
+  },
+  {
+   "answer": "Hazel",
+   "aliases": [
+    "Hazelnut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sepia",
+   "tier": 3,
+   "lore": "Named after the Greek for cuttlefish, whose ink was used to make it."
+  },
+  {
+   "answer": "Ginger",
+   "tier": 3
+  },
+  {
+   "answer": "Champagne",
+   "tier": 3
+  },
+  {
+   "answer": "Off-white",
+   "tier": 3
+  },
+  {
+   "answer": "Eggshell",
+   "aliases": [
+    "Eggshell white"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pearl",
+   "aliases": [
+    "Pearl white",
+    "Mother of pearl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slate",
+   "aliases": [
+    "Slate grey",
+    "Slate blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jet",
+   "aliases": [
+    "Jet black",
+    "Pitch black",
+    "Coal black"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ebony",
+   "tier": 3
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Sandy",
+    "Sand colour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Light grey",
+   "aliases": [
+    "Light gray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dark grey",
+   "aliases": [
+    "Dark gray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dark red",
+   "aliases": [
+    "Deep red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nude",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean blue",
+   "aliases": [
+    "Sea blue",
+    "Marine blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ultra Violet",
+   "tier": 3
+  },
+  {
+   "answer": "Dark pink",
+   "tier": 3
+  },
+  {
+   "answer": "Light yellow",
+   "aliases": [
+    "Pale yellow",
+    "Pastel yellow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Light orange",
+   "aliases": [
+    "Pale orange",
+    "Pastel orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dark orange",
+   "aliases": [
+    "Deep orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bright yellow",
+   "tier": 3
+  },
+  {
+   "answer": "Bright pink",
+   "tier": 3
+  },
+  {
+   "answer": "Bright orange",
+   "tier": 3
+  },
+  {
+   "answer": "Bright green",
+   "tier": 3
+  },
+  {
+   "answer": "Bright blue",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-grey",
+   "aliases": [
+    "Blue-gray",
+    "Grey-blue",
+    "Gray-blue",
+    "Bluish grey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-orange",
+   "aliases": [
+    "Orange-red",
+    "Reddish orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petrol blue",
+   "tier": 4
+  },
+  {
+   "answer": "Air Force blue",
+   "aliases": [
+    "RAF blue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Steel blue",
+   "tier": 4
+  },
+  {
+   "answer": "Ice blue",
+   "aliases": [
+    "Icy blue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oxford blue",
+   "tier": 4
+  },
+  {
+   "answer": "Tiffany blue",
+   "aliases": [
+    "Tiffany"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Robin egg blue",
+   "aliases": [
+    "Robin's egg blue",
+    "Robin's egg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peacock blue",
+   "aliases": [
+    "Peacock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lapis lazuli",
+   "aliases": [
+    "Lapis",
+    "Lapis blue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Egyptian blue",
+   "tier": 4,
+   "lore": "Perhaps the oldest man-made pigment, made in Egypt over 4,500 years ago. Under ordinary light it gives off an infrared glow."
+  },
+  {
+   "answer": "Celeste",
+   "aliases": [
+    "Bleu celeste",
+    "Celeste blue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-violet",
+   "aliases": [
+    "Blue-purple",
+    "Purple-blue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pea green",
+   "tier": 4
+  },
+  {
+   "answer": "Apple green",
+   "tier": 4
+  },
+  {
+   "answer": "Hunter green",
+   "tier": 4
+  },
+  {
+   "answer": "Kelly green",
+   "tier": 4
+  },
+  {
+   "answer": "Seafoam",
+   "aliases": [
+    "Seafoam green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pine green",
+   "tier": 4
+  },
+  {
+   "answer": "Pistachio",
+   "aliases": [
+    "Pista",
+    "Pista green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olive drab",
+   "aliases": [
+    "Army green",
+    "Military green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viridian",
+   "tier": 4
+  },
+  {
+   "answer": "Celadon",
+   "tier": 4
+  },
+  {
+   "answer": "Eau de Nil",
+   "aliases": [
+    "Nile green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malachite",
+   "tier": 4
+  },
+  {
+   "answer": "Verdigris",
+   "tier": 4
+  },
+  {
+   "answer": "Lincoln green",
+   "tier": 4
+  },
+  {
+   "answer": "Spring green",
+   "tier": 4
+  },
+  {
+   "answer": "Grass green",
+   "aliases": [
+    "Leaf green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-green",
+   "aliases": [
+    "Yellowish green"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Primrose",
+   "tier": 4
+  },
+  {
+   "answer": "Daffodil",
+   "tier": 4
+  },
+  {
+   "answer": "Buttercup",
+   "tier": 4
+  },
+  {
+   "answer": "Butterscotch",
+   "tier": 4
+  },
+  {
+   "answer": "Honey",
+   "tier": 4
+  },
+  {
+   "answer": "Straw",
+   "tier": 4
+  },
+  {
+   "answer": "Wheat",
+   "tier": 4
+  },
+  {
+   "answer": "Blonde",
+   "aliases": [
+    "Blond"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chrome yellow",
+   "tier": 4
+  },
+  {
+   "answer": "Cadmium yellow",
+   "tier": 4
+  },
+  {
+   "answer": "Topaz",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin",
+   "tier": 4
+  },
+  {
+   "answer": "Marigold",
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon",
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal",
+   "tier": 4
+  },
+  {
+   "answer": "Carmine",
+   "tier": 4
+  },
+  {
+   "answer": "Cinnabar",
+   "tier": 4
+  },
+  {
+   "answer": "Oxblood",
+   "tier": 4
+  },
+  {
+   "answer": "Pillar box red",
+   "aliases": [
+    "Post box red"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fire engine red",
+   "tier": 4
+  },
+  {
+   "answer": "Candy apple red",
+   "aliases": [
+    "Candy red"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tomato",
+   "tier": 4
+  },
+  {
+   "answer": "Cadmium red",
+   "tier": 4
+  },
+  {
+   "answer": "Madder",
+   "aliases": [
+    "Madder red"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cochineal",
+   "aliases": [
+    "Cochineal red"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garnet",
+   "tier": 4
+  },
+  {
+   "answer": "Bordeaux",
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry",
+   "aliases": [
+    "Strawberry red"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bubblegum pink",
+   "aliases": [
+    "Bubblegum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dusky pink",
+   "aliases": [
+    "Dusty pink",
+    "Dusty rose",
+    "Dusky rose"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Millennial pink",
+   "aliases": [
+    "Millenial pink"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Heliotrope",
+   "tier": 4
+  },
+  {
+   "answer": "Wisteria",
+   "tier": 4
+  },
+  {
+   "answer": "Mulberry",
+   "tier": 4
+  },
+  {
+   "answer": "Royal purple",
+   "tier": 4
+  },
+  {
+   "answer": "Tyrian purple",
+   "aliases": [
+    "Imperial purple",
+    "Tyrian"
+   ],
+   "tier": 4,
+   "lore": "Made from the slime of murex sea snails, thousands of them for a single robe. Roman emperors kept it for themselves."
+  },
+  {
+   "answer": "Red-violet",
+   "aliases": [
+    "Reddish purple"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mocha",
+   "tier": 4
+  },
+  {
+   "answer": "Russet",
+   "tier": 4
+  },
+  {
+   "answer": "Tawny",
+   "tier": 4
+  },
+  {
+   "answer": "Buff",
+   "tier": 4
+  },
+  {
+   "answer": "Ecru",
+   "tier": 4
+  },
+  {
+   "answer": "Greige",
+   "tier": 4
+  },
+  {
+   "answer": "Stone",
+   "aliases": [
+    "Stone grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oatmeal",
+   "tier": 4
+  },
+  {
+   "answer": "Brunette",
+   "tier": 4
+  },
+  {
+   "answer": "Magnolia",
+   "tier": 4
+  },
+  {
+   "answer": "Alabaster",
+   "tier": 4
+  },
+  {
+   "answer": "Platinum",
+   "tier": 4
+  },
+  {
+   "answer": "Pewter",
+   "tier": 4
+  },
+  {
+   "answer": "Gunmetal",
+   "tier": 4
+  },
+  {
+   "answer": "Ash",
+   "aliases": [
+    "Ash grey",
+    "Ash blonde"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dove grey",
+   "aliases": [
+    "Dove",
+    "Dove gray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battleship grey",
+   "aliases": [
+    "Battleship gray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Steel grey",
+   "aliases": [
+    "Steel gray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Graphite",
+   "aliases": [
+    "Graphite grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Onyx",
+   "tier": 4
+  },
+  {
+   "answer": "Titanium white",
+   "tier": 4
+  },
+  {
+   "answer": "Bluebell",
+   "tier": 4
+  },
+  {
+   "answer": "Poppy",
+   "aliases": [
+    "Poppy red"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vanilla",
+   "tier": 4
+  },
+  {
+   "answer": "Or",
+   "tier": 4
+  },
+  {
+   "answer": "Argent",
+   "tier": 4
+  },
+  {
+   "answer": "Gules",
+   "tier": 4
+  },
+  {
+   "answer": "Vert",
+   "tier": 4
+  },
+  {
+   "answer": "Sable",
+   "tier": 4
+  },
+  {
+   "answer": "Sanguine",
+   "tier": 4
+  },
+  {
+   "answer": "Heather",
+   "aliases": [
+    "Heather purple"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neon yellow",
+   "aliases": [
+    "Fluorescent yellow",
+    "Highlighter yellow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dark yellow",
+   "tier": 4
+  },
+  {
+   "answer": "Light red",
+   "tier": 4
+  },
+  {
+   "answer": "Neon orange",
+   "aliases": [
+    "Fluorescent orange",
+    "Day-Glo orange"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neon blue",
+   "tier": 4
+  },
+  {
+   "answer": "Neon purple",
+   "tier": 4
+  },
+  {
+   "answer": "Neon red",
+   "tier": 4
+  },
+  {
+   "answer": "Grey-green",
+   "aliases": [
+    "Gray-green",
+    "Greenish grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-orange",
+   "aliases": [
+    "Orange-yellow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oyster",
+   "aliases": [
+    "Oyster white",
+    "Oyster grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bone white",
+   "aliases": [
+    "Bones"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brilliant white",
+   "aliases": [
+    "Pure white"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brass",
+   "tier": 4
+  },
+  {
+   "answer": "Barbie pink",
+   "tier": 4
+  },
+  {
+   "answer": "Parrot green",
+   "tier": 4
+  },
+  {
+   "answer": "Rani pink",
+   "aliases": [
+    "Rani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunflower",
+   "aliases": [
+    "Sunflower yellow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Butter yellow",
+   "aliases": [
+    "Butter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "School bus yellow",
+   "tier": 4
+  },
+  {
+   "answer": "Old gold",
+   "tier": 4
+  },
+  {
+   "answer": "Carrot",
+   "aliases": [
+    "Carrot orange"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Safety orange",
+   "aliases": [
+    "Blaze orange",
+    "Hunter orange",
+    "Hi-vis orange"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cranberry",
+   "tier": 4
+  },
+  {
+   "answer": "Merlot",
+   "tier": 4
+  },
+  {
+   "answer": "Cocoa",
+   "tier": 4
+  },
+  {
+   "answer": "Toffee",
+   "tier": 4
+  },
+  {
+   "answer": "Espresso",
+   "tier": 4
+  },
+  {
+   "answer": "Parchment",
+   "tier": 4
+  },
+  {
+   "answer": "Iris",
+   "tier": 4
+  },
+  {
+   "answer": "Electric purple",
+   "aliases": [
+    "Electric violet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry blonde",
+   "tier": 4
+  },
+  {
+   "answer": "Platinum blonde",
+   "tier": 4
+  },
+  {
+   "answer": "French blue",
+   "tier": 4
+  },
+  {
+   "answer": "French navy",
+   "tier": 4
+  },
+  {
+   "answer": "Carolina blue",
+   "tier": 4
+  },
+  {
+   "answer": "Wedgwood blue",
+   "tier": 4
+  },
+  {
+   "answer": "Delft blue",
+   "tier": 4
+  },
+  {
+   "answer": "Cadbury purple",
+   "tier": 4
+  },
+  {
+   "answer": "Eton blue",
+   "tier": 5
+  },
+  {
+   "answer": "Kingfisher blue",
+   "tier": 5
+  },
+  {
+   "answer": "Maya blue",
+   "tier": 5
+  },
+  {
+   "answer": "Smalt",
+   "tier": 5
+  },
+  {
+   "answer": "Zaffre",
+   "tier": 5
+  },
+  {
+   "answer": "Azurite",
+   "tier": 5
+  },
+  {
+   "answer": "Phthalo blue",
+   "aliases": [
+    "Phthalocyanine blue"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bleu de France",
+   "tier": 5
+  },
+  {
+   "answer": "Alice blue",
+   "tier": 5
+  },
+  {
+   "answer": "Dodger blue",
+   "tier": 5
+  },
+  {
+   "answer": "Cadet blue",
+   "tier": 5
+  },
+  {
+   "answer": "Bluetiful",
+   "tier": 5,
+   "lore": "A Crayola crayon of 2017, inspired by the YInMn blue pigment found by chemists in Oregon."
+  },
+  {
+   "answer": "Classic Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Shamrock",
+   "tier": 5
+  },
+  {
+   "answer": "Fern green",
+   "tier": 5
+  },
+  {
+   "answer": "Kendal green",
+   "tier": 5
+  },
+  {
+   "answer": "Scheele's green",
+   "tier": 5,
+   "lore": "A bright green made with arsenic. It coloured Victorian wallpapers, which in damp rooms were thought to give off a poisonous gas."
+  },
+  {
+   "answer": "Paris green",
+   "tier": 5
+  },
+  {
+   "answer": "Hooker's green",
+   "tier": 5
+  },
+  {
+   "answer": "Brunswick green",
+   "tier": 5
+  },
+  {
+   "answer": "Sap green",
+   "tier": 5
+  },
+  {
+   "answer": "Phthalo green",
+   "tier": 5
+  },
+  {
+   "answer": "Feldgrau",
+   "aliases": [
+    "Field grey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Asparagus",
+   "tier": 5
+  },
+  {
+   "answer": "Jungle green",
+   "tier": 5
+  },
+  {
+   "answer": "Inchworm",
+   "tier": 5
+  },
+  {
+   "answer": "Greenery",
+   "tier": 5
+  },
+  {
+   "answer": "Goldenrod",
+   "tier": 5
+  },
+  {
+   "answer": "Naples yellow",
+   "tier": 5
+  },
+  {
+   "answer": "Indian yellow",
+   "tier": 5
+  },
+  {
+   "answer": "Gamboge",
+   "tier": 5
+  },
+  {
+   "answer": "Orpiment",
+   "tier": 5
+  },
+  {
+   "answer": "Citrine",
+   "tier": 5
+  },
+  {
+   "answer": "Flaxen",
+   "tier": 5
+  },
+  {
+   "answer": "Isabelline",
+   "aliases": [
+    "Isabella",
+    "Isabelline grey"
+   ],
+   "tier": 5,
+   "lore": "Pale greyish-yellow. Legend says it's the colour of a royal Isabella's underwear, worn unchanged for the length of a siege."
+  },
+  {
+   "answer": "Mimosa",
+   "tier": 5
+  },
+  {
+   "answer": "Laser Lemon",
+   "tier": 5
+  },
+  {
+   "answer": "Unmellow Yellow",
+   "tier": 5
+  },
+  {
+   "answer": "Macaroni and Cheese",
+   "tier": 5
+  },
+  {
+   "answer": "Persimmon",
+   "tier": 5
+  },
+  {
+   "answer": "Mango",
+   "tier": 5
+  },
+  {
+   "answer": "Atomic Tangerine",
+   "tier": 5
+  },
+  {
+   "answer": "Tenné",
+   "aliases": [
+    "Tawny orange"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alizarin",
+   "aliases": [
+    "Alizarin crimson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rose madder",
+   "tier": 5
+  },
+  {
+   "answer": "Indian red",
+   "tier": 5
+  },
+  {
+   "answer": "Venetian red",
+   "tier": 5
+  },
+  {
+   "answer": "Sinopia",
+   "tier": 5
+  },
+  {
+   "answer": "Minium",
+   "aliases": [
+    "Red lead"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Titian",
+   "aliases": [
+    "Titian red"
+   ],
+   "tier": 5,
+   "lore": "The auburn red named after the Venetian painter Titian, who loved it in women's hair."
+  },
+  {
+   "answer": "Rosso corsa",
+   "aliases": [
+    "Ferrari red"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Ferrari red"
+     ],
+     "line": "Ferrari did not invent red. They did paint it on everything fast. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Marsala",
+   "tier": 5
+  },
+  {
+   "answer": "Viva Magenta",
+   "tier": 5
+  },
+  {
+   "answer": "Amaranth",
+   "tier": 5
+  },
+  {
+   "answer": "Coquelicot",
+   "tier": 5
+  },
+  {
+   "answer": "Damson",
+   "tier": 5
+  },
+  {
+   "answer": "Grape",
+   "tier": 5
+  },
+  {
+   "answer": "Thistle",
+   "tier": 5
+  },
+  {
+   "answer": "Byzantium",
+   "tier": 5
+  },
+  {
+   "answer": "Mauveine",
+   "aliases": [
+    "Perkin's mauve",
+    "Aniline purple"
+   ],
+   "tier": 5,
+   "lore": "The first synthetic dye, discovered by accident in 1856 by William Perkin, aged 18, while he was trying to make quinine."
+  },
+  {
+   "answer": "Han purple",
+   "tier": 5
+  },
+  {
+   "answer": "Very Peri",
+   "tier": 5
+  },
+  {
+   "answer": "Purpure",
+   "tier": 5
+  },
+  {
+   "answer": "Murrey",
+   "tier": 5
+  },
+  {
+   "answer": "Flamingo pink",
+   "tier": 5
+  },
+  {
+   "answer": "Carnation pink",
+   "tier": 5
+  },
+  {
+   "answer": "Tickle Me Pink",
+   "tier": 5
+  },
+  {
+   "answer": "Living Coral",
+   "tier": 5
+  },
+  {
+   "answer": "Peach Fuzz",
+   "tier": 5
+  },
+  {
+   "answer": "Rose Quartz",
+   "tier": 5
+  },
+  {
+   "answer": "Bistre",
+   "aliases": [
+    "Bister"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Van Dyke brown",
+   "tier": 5
+  },
+  {
+   "answer": "Caput mortuum",
+   "tier": 5
+  },
+  {
+   "answer": "Walnut",
+   "tier": 5
+  },
+  {
+   "answer": "Wenge",
+   "tier": 5
+  },
+  {
+   "answer": "Drab",
+   "tier": 5
+  },
+  {
+   "answer": "Mocha Mousse",
+   "tier": 5
+  },
+  {
+   "answer": "Mushroom",
+   "tier": 5
+  },
+  {
+   "answer": "Putty",
+   "tier": 5
+  },
+  {
+   "answer": "Biscuit",
+   "tier": 5
+  },
+  {
+   "answer": "Payne's grey",
+   "aliases": [
+    "Payne's gray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Davy's grey",
+   "aliases": [
+    "Davy's gray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lead white",
+   "aliases": [
+    "Flake white"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zinc white",
+   "aliases": [
+    "Chinese white"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ivory black",
+   "tier": 5
+  },
+  {
+   "answer": "Lamp black",
+   "tier": 5
+  },
+  {
+   "answer": "Vantablack",
+   "tier": 5,
+   "lore": "A coating of carbon nanotubes that soaks up almost all the light that falls on it."
+  },
+  {
+   "answer": "Elephant's Breath",
+   "tier": 5
+  },
+  {
+   "answer": "Seashell",
+   "tier": 5
+  },
+  {
+   "answer": "Linen",
+   "tier": 5
+  },
+  {
+   "answer": "Cloud Dancer",
+   "tier": 5,
+   "lore": "Pantone's colour of the year for 2026, and the first white it ever chose."
+  },
+  {
+   "answer": "Purple Mountains' Majesty",
+   "aliases": [
+    "Purple Mountain Majesty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Razzmatazz",
+   "tier": 5
+  },
+  {
+   "answer": "Jazzberry Jam",
+   "tier": 5
+  },
+  {
+   "answer": "Outer Space",
+   "tier": 5
+  },
+  {
+   "answer": "Timberwolf",
+   "tier": 5
+  },
+  {
+   "answer": "Maize",
+   "tier": 5
+  },
+  {
+   "answer": "Raven",
+   "aliases": [
+    "Raven black"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ermine",
+   "aliases": [
+    "Erminois"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vair",
+   "tier": 5
+  },
+  {
+   "answer": "Mehendi green",
+   "aliases": [
+    "Mehndi green",
+    "Henna green"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Onion pink",
+   "tier": 5
+  },
+  {
+   "answer": "Chalk",
+   "aliases": [
+    "Chalk white"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chrome",
+   "tier": 5
+  },
+  {
+   "answer": "Space grey",
+   "aliases": [
+    "Space gray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "International orange",
+   "tier": 5
+  },
+  {
+   "answer": "Turkey red",
+   "tier": 5
+  },
+  {
+   "answer": "Dragon's blood",
+   "tier": 5
+  },
+  {
+   "answer": "Crimson lake",
+   "tier": 5
+  },
+  {
+   "answer": "International Klein Blue",
+   "aliases": [
+    "IKB",
+    "Klein blue"
+   ],
+   "tier": 5,
+   "lore": "The deep ultramarine of the French artist Yves Klein, who registered his formula for it in 1960."
+  },
+  {
+   "answer": "Majorelle blue",
+   "tier": 5
+  },
+  {
+   "answer": "Saxe blue",
+   "tier": 5
+  },
+  {
+   "answer": "Bondi blue",
+   "tier": 5
+  },
+  {
+   "answer": "Columbia blue",
+   "tier": 5
+  },
+  {
+   "answer": "Yale blue",
+   "tier": 5
+  },
+  {
+   "answer": "Persian blue",
+   "tier": 5
+  },
+  {
+   "answer": "Mountbatten pink",
+   "tier": 5,
+   "lore": "A greyish mauve that Lord Mountbatten had painted on Royal Navy ships in the Second World War, believing it hid them at dawn and dusk."
+  },
+  {
+   "answer": "Rebecca purple",
+   "tier": 5,
+   "lore": "Added to the web's colour names in 2014 in memory of Rebecca Meyer, the six-year-old daughter of the web designer Eric Meyer."
+  },
+  {
+   "answer": "Firebrick",
+   "tier": 5
+  },
+  {
+   "answer": "Gainsboro",
+   "tier": 5
+  },
+  {
+   "answer": "Navajo white",
+   "tier": 5
+  },
+  {
+   "answer": "Antique white",
+   "tier": 5
+  },
+  {
+   "answer": "Café au lait",
+   "tier": 5
+  },
+  {
+   "answer": "Palomino",
+   "tier": 5
+  },
+  {
+   "answer": "Sorrel",
+   "tier": 5
+  },
+  {
+   "answer": "Aureolin",
+   "aliases": [
+    "Cobalt yellow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cadmium orange",
+   "tier": 5
+  },
+  {
+   "answer": "Serenity",
+   "tier": 5
+  },
+  {
+   "answer": "Illuminating",
+   "tier": 5
+  },
+  {
+   "answer": "Ultimate Gray",
+   "aliases": [
+    "Ultimate Grey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Honeysuckle",
+   "tier": 5
+  },
+  {
+   "answer": "Tangerine Tango",
+   "tier": 5
+  },
+  {
+   "answer": "Radiant Orchid",
+   "tier": 5
+  },
+  {
+   "answer": "Chili Pepper",
+   "tier": 5
+  },
+  {
+   "answer": "Sand Dollar",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Turquoise",
+   "tier": 5
+  },
+  {
+   "answer": "Tigerlily",
+   "tier": 5
+  },
+  {
+   "answer": "Aqua Sky",
+   "tier": 5
+  },
+  {
+   "answer": "True Red",
+   "tier": 5
+  },
+  {
+   "answer": "Fuchsia Rose",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Iris",
+   "tier": 5
+  },
+  {
+   "answer": "Dandelion",
+   "tier": 5,
+   "lore": "A Crayola yellow, retired with great ceremony in 2017 to make room for Bluetiful."
+  },
+  {
+   "answer": "Mango Tango",
+   "tier": 5
+  },
+  {
+   "answer": "Wild Blue Yonder",
+   "tier": 5
+  },
+  {
+   "answer": "Screamin' Green",
+   "aliases": [
+    "Screaming Green"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Granny Smith Apple",
+   "tier": 5
+  },
+  {
+   "answer": "Fuzzy Wuzzy",
+   "aliases": [
+    "Fuzzy Wuzzy Brown"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dead Salmon",
+   "tier": 5
+  },
+  {
+   "answer": "Hague Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Mouse's Back",
+   "tier": 5
+  },
+  {
+   "answer": "Sulking Room Pink",
+   "tier": 5
+  },
+  {
+   "answer": "Eigengrau",
+   "aliases": [
+    "Eigenlicht",
+    "Brain grey",
+    "Dark light"
+   ],
+   "tier": 6,
+   "lore": "German for 'intrinsic grey': the dark grey the eye sees in total darkness, when there is no light at all."
+  },
+  {
+   "answer": "Mummy brown",
+   "aliases": [
+    "Mummy",
+    "Egyptian brown"
+   ],
+   "tier": 6,
+   "lore": "A paint made from ground-up Egyptian mummies. The painter Burne-Jones, on learning this, is said to have given his tube a burial."
+  },
+  {
+   "answer": "YInMn blue",
+   "aliases": [
+    "YInMn",
+    "Oregon blue"
+   ],
+   "tier": 6,
+   "lore": "Found by accident in 2009 by chemists at Oregon State University: the first new inorganic blue pigment in about 200 years."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Colour",
+   "aliases": [
+    "Color",
+    "Colours",
+    "Colors",
+    "Hue",
+    "Shade",
+    "Tint",
+    "Primary colour",
+    "Primary color"
+   ],
+   "reason": "Which colour? The deep wants a name."
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Multicoloured",
+    "Multicolored",
+    "Rainbow colours",
+    "Tie-dye"
+   ],
+   "reason": "Every colour at once. The deep wants just one."
+  },
+  {
+   "answer": "Tartan",
+   "aliases": [
+    "Paisley",
+    "Polka dot",
+    "Stripes",
+    "Striped",
+    "Camouflage",
+    "Leopard print",
+    "Plaid",
+    "Check",
+    "Tortoiseshell",
+    "Tabby",
+    "Dappled",
+    "Pinstripe"
+   ],
+   "reason": "A pattern, not a colour."
+  },
+  {
+   "answer": "Gloss",
+   "aliases": [
+    "Matt",
+    "Matte",
+    "Glossy",
+    "Satin finish",
+    "Metallic",
+    "Glitter",
+    "Sparkly",
+    "Iridescent",
+    "Opalescent",
+    "Pearlescent",
+    "Shiny",
+    "Holographic"
+   ],
+   "reason": "A finish, not a colour."
+  },
+  {
+   "answer": "Neon",
+   "aliases": [
+    "Fluorescent",
+    "Fluoro",
+    "Day-Glo"
+   ],
+   "reason": "Bright, but which colour? Neon what?"
+  },
+  {
+   "answer": "Pastel",
+   "aliases": [
+    "Pastels",
+    "Light",
+    "Dark",
+    "Bright",
+    "Pale",
+    "Deep"
+   ],
+   "reason": "Light, dark, pale or pastel what? Name the colour."
+  },
+  {
+   "answer": "Transparent",
+   "aliases": [
+    "Clear",
+    "Colourless",
+    "Colorless",
+    "Invisible",
+    "See-through"
+   ],
+   "reason": "No colour at all."
+  },
+  {
+   "answer": "Infrared",
+   "aliases": [
+    "X-ray"
+   ],
+   "reason": "Rays beyond either end of the rainbow, invisible to our eyes."
+  },
+  {
+   "answer": "Octarine",
+   "reason": "The colour of magic, but only on the Discworld."
+  },
+  {
+   "answer": "Flesh",
+   "aliases": [
+    "Flesh colour",
+    "Flesh color",
+    "Flesh-coloured",
+    "Skin colour",
+    "Skin color",
+    "Skin tone"
+   ],
+   "reason": "Skin comes in every shade. Crayola renamed its flesh crayon peach in 1962."
+  }
+ ],
+ "section": "Starters"
+}

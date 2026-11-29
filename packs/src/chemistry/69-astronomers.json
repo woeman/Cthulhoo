@@ -1,0 +1,1473 @@
+{
+ "id": "chemistry-astronomers",
+ "text": "Name a famous astronomer or astrophysicist.",
+ "category": "science",
+ "flavor": "A cold night, a brass eyepiece, a sky full of distant fires. Some stars are looking back.",
+ "rules": "Any real person known for studying the sky: astronomers, astrophysicists, cosmologists and famous amateurs, from any era.",
+ "answers": [
+  {
+   "answer": "Galileo",
+   "aliases": [
+    "Galileo Galilei",
+    "Gallileo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nicolaus Copernicus",
+   "aliases": [
+    "Copernicus",
+    "Nicholas Copernicus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Johannes Kepler",
+   "aliases": [
+    "Kepler"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Edwin Hubble",
+   "aliases": [
+    "Hubble"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carl Sagan",
+   "aliases": [
+    "Sagan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stephen Hawking",
+   "aliases": [
+    "Hawking",
+    "Steven Hawking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Isaac Newton",
+   "aliases": [
+    "Newton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Neil deGrasse Tyson",
+   "aliases": [
+    "deGrasse Tyson",
+    "Neil Tyson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tycho Brahe",
+   "aliases": [
+    "Tycho",
+    "Brahe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ptolemy",
+   "aliases": [
+    "Claudius Ptolemy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edmond Halley",
+   "aliases": [
+    "Halley",
+    "Edmund Halley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Herschel",
+   "aliases": [
+    "Herschel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caroline Herschel",
+   "tier": 2
+  },
+  {
+   "answer": "John Herschel",
+   "tier": 2
+  },
+  {
+   "answer": "Brian Cox",
+   "tier": 2
+  },
+  {
+   "answer": "Patrick Moore",
+   "aliases": [
+    "Sir Patrick Moore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aristarchus",
+   "aliases": [
+    "Aristarchus of Samos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hipparchus",
+   "tier": 2
+  },
+  {
+   "answer": "Eratosthenes",
+   "tier": 2
+  },
+  {
+   "answer": "Charles Messier",
+   "aliases": [
+    "Messier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henrietta Swan Leavitt",
+   "aliases": [
+    "Henrietta Leavitt",
+    "Leavitt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annie Jump Cannon",
+   "aliases": [
+    "Annie Cannon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cecilia Payne-Gaposchkin",
+   "aliases": [
+    "Cecilia Payne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vera Rubin",
+   "aliases": [
+    "Rubin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jocelyn Bell Burnell",
+   "aliases": [
+    "Jocelyn Bell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clyde Tombaugh",
+   "aliases": [
+    "Tombaugh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Percival Lowell",
+   "aliases": [
+    "Lowell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giovanni Cassini",
+   "aliases": [
+    "Cassini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christiaan Huygens",
+   "aliases": [
+    "Huygens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Urbain Le Verrier",
+   "aliases": [
+    "Le Verrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Couch Adams",
+   "tier": 2
+  },
+  {
+   "answer": "Giordano Bruno",
+   "aliases": [
+    "Bruno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ulugh Beg",
+   "tier": 2
+  },
+  {
+   "answer": "Aryabhata",
+   "tier": 2
+  },
+  {
+   "answer": "Subrahmanyan Chandrasekhar",
+   "aliases": [
+    "Chandrasekhar",
+    "Chandra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georges Lemaître",
+   "aliases": [
+    "Lemaitre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fred Hoyle",
+   "aliases": [
+    "Hoyle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arthur Eddington",
+   "aliases": [
+    "Eddington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roger Penrose",
+   "aliases": [
+    "Penrose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kip Thorne",
+   "aliases": [
+    "Thorne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brian Schmidt",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Watson",
+   "tier": 2
+  },
+  {
+   "answer": "Lisa Harvey-Smith",
+   "tier": 2
+  },
+  {
+   "answer": "John Tebbutt",
+   "aliases": [
+    "Tebbutt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Payne-Scott",
+   "tier": 2
+  },
+  {
+   "answer": "Gene Shoemaker",
+   "tier": 2,
+   "aliases": [
+    "Shoemaker"
+   ]
+  },
+  {
+   "answer": "Carolyn Shoemaker",
+   "tier": 2
+  },
+  {
+   "answer": "David Levy",
+   "tier": 2
+  },
+  {
+   "answer": "Michel Mayor",
+   "tier": 2
+  },
+  {
+   "answer": "Didier Queloz",
+   "tier": 2
+  },
+  {
+   "answer": "Andrea Ghez",
+   "aliases": [
+    "Ghez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reinhard Genzel",
+   "aliases": [
+    "Genzel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jill Tarter",
+   "aliases": [
+    "Tarter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frank Drake",
+   "aliases": [
+    "Drake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mike Brown",
+   "aliases": [
+    "Michael Brown",
+    "Pluto killer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heather Couper",
+   "tier": 2
+  },
+  {
+   "answer": "Maggie Aderin-Pocock",
+   "tier": 2
+  },
+  {
+   "answer": "Anaximander",
+   "tier": 3
+  },
+  {
+   "answer": "Thales",
+   "tier": 3
+  },
+  {
+   "answer": "Pythagoras",
+   "tier": 3
+  },
+  {
+   "answer": "Philolaus",
+   "tier": 3
+  },
+  {
+   "answer": "Eudoxus",
+   "aliases": [
+    "Eudoxus of Cnidus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heraclides Ponticus",
+   "aliases": [
+    "Heraclides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypatia",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Battani",
+   "aliases": [
+    "Albategnius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Al-Sufi",
+   "aliases": [
+    "Abd al-Rahman al-Sufi",
+    "Azophi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Al-Biruni",
+   "tier": 3
+  },
+  {
+   "answer": "Ibn al-Shatir",
+   "tier": 3
+  },
+  {
+   "answer": "Nasir al-Din al-Tusi",
+   "aliases": [
+    "Al-Tusi",
+    "Tusi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omar Khayyam",
+   "aliases": [
+    "Khayyam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhang Heng",
+   "tier": 3
+  },
+  {
+   "answer": "Shen Kuo",
+   "tier": 3
+  },
+  {
+   "answer": "Guo Shoujing",
+   "tier": 3
+  },
+  {
+   "answer": "Brahmagupta",
+   "tier": 3
+  },
+  {
+   "answer": "Bhaskara",
+   "aliases": [
+    "Bhaskara II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Varahamihira",
+   "tier": 3
+  },
+  {
+   "answer": "Jai Singh",
+   "aliases": [
+    "Sawai Jai Singh",
+    "Jai Singh II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regiomontanus",
+   "tier": 3
+  },
+  {
+   "answer": "Georg Peuerbach",
+   "aliases": [
+    "Peuerbach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johannes Hevelius",
+   "aliases": [
+    "Hevelius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elisabeth Hevelius",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Marius",
+   "tier": 3
+  },
+  {
+   "answer": "David Fabricius",
+   "tier": 3
+  },
+  {
+   "answer": "Johannes Fabricius",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Harriot",
+   "tier": 3
+  },
+  {
+   "answer": "Jeremiah Horrocks",
+   "aliases": [
+    "Horrocks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Flamsteed",
+   "aliases": [
+    "Flamsteed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Bradley",
+   "tier": 3
+  },
+  {
+   "answer": "Ole Rømer",
+   "aliases": [
+    "Roemer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nevil Maskelyne",
+   "aliases": [
+    "Maskelyne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pierre-Simon Laplace",
+   "aliases": [
+    "Laplace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph-Louis Lagrange",
+   "aliases": [
+    "Lagrange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giuseppe Piazzi",
+   "aliases": [
+    "Piazzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heinrich Olbers",
+   "aliases": [
+    "Olbers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Friedrich Bessel",
+   "aliases": [
+    "Bessel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johann Galle",
+   "aliases": [
+    "Galle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wilhelm Struve",
+   "aliases": [
+    "Struve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Lassell",
+   "aliases": [
+    "Lassell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Rosse",
+   "aliases": [
+    "William Parsons",
+    "Earl of Rosse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angelo Secchi",
+   "aliases": [
+    "Secchi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giovanni Schiaparelli",
+   "aliases": [
+    "Schiaparelli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asaph Hall",
+   "tier": 3
+  },
+  {
+   "answer": "William Huggins",
+   "aliases": [
+    "Huggins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norman Lockyer",
+   "aliases": [
+    "Lockyer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph von Fraunhofer",
+   "aliases": [
+    "Fraunhofer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maria Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "Williamina Fleming",
+   "tier": 3
+  },
+  {
+   "answer": "Antonia Maury",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Pickering",
+   "aliases": [
+    "Pickering"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ejnar Hertzsprung",
+   "aliases": [
+    "Hertzsprung"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Norris Russell",
+   "tier": 3
+  },
+  {
+   "answer": "Harlow Shapley",
+   "aliases": [
+    "Shapley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heber Curtis",
+   "tier": 3
+  },
+  {
+   "answer": "Vesto Slipher",
+   "aliases": [
+    "Slipher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milton Humason",
+   "aliases": [
+    "Humason"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Ellery Hale",
+   "aliases": [
+    "Hale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karl Schwarzschild",
+   "aliases": [
+    "Schwarzschild"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fritz Zwicky",
+   "aliases": [
+    "Zwicky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Baade",
+   "aliases": [
+    "Baade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jan Oort",
+   "aliases": [
+    "Oort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerard Kuiper",
+   "aliases": [
+    "Kuiper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karl Jansky",
+   "aliases": [
+    "Jansky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grote Reber",
+   "tier": 3
+  },
+  {
+   "answer": "Bernard Lovell",
+   "aliases": [
+    "Lovell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martin Ryle",
+   "aliases": [
+    "Ryle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antony Hewish",
+   "aliases": [
+    "Hewish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arno Penzias",
+   "aliases": [
+    "Penzias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "George Gamow",
+   "aliases": [
+    "Gamow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ralph Alpher",
+   "tier": 3
+  },
+  {
+   "answer": "Alan Guth",
+   "aliases": [
+    "Guth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dennis Sciama",
+   "tier": 3
+  },
+  {
+   "answer": "Martin Rees",
+   "aliases": [
+    "Lord Rees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Burbidge",
+   "tier": 3
+  },
+  {
+   "answer": "Geoffrey Burbidge",
+   "tier": 3
+  },
+  {
+   "answer": "Beatrice Tinsley",
+   "aliases": [
+    "Tinsley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nancy Grace Roman",
+   "aliases": [
+    "Nancy Roman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandra Faber",
+   "tier": 3
+  },
+  {
+   "answer": "Wendy Freedman",
+   "tier": 3
+  },
+  {
+   "answer": "Saul Perlmutter",
+   "aliases": [
+    "Perlmutter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adam Riess",
+   "aliases": [
+    "Riess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerard de Vaucouleurs",
+   "tier": 3
+  },
+  {
+   "answer": "Allan Sandage",
+   "aliases": [
+    "Sandage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maarten Schmidt",
+   "tier": 3
+  },
+  {
+   "answer": "Halton Arp",
+   "aliases": [
+    "Arp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Van Allen",
+   "aliases": [
+    "Van Allen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eugene Parker",
+   "tier": 3
+  },
+  {
+   "answer": "Jayant Narlikar",
+   "aliases": [
+    "Narlikar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meghnad Saha",
+   "aliases": [
+    "Saha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vainu Bappu",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Peebles",
+   "aliases": [
+    "James Peebles",
+    "Peebles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rainer Weiss",
+   "aliases": [
+    "Weiss"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barry Barish",
+   "tier": 3
+  },
+  {
+   "answer": "Priyamvada Natarajan",
+   "aliases": [
+    "Natarajan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katie Bouman",
+   "aliases": [
+    "Bouman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sara Seager",
+   "aliases": [
+    "Seager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Debra Fischer",
+   "tier": 3
+  },
+  {
+   "answer": "Geoff Marcy",
+   "aliases": [
+    "Marcy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Borucki",
+   "aliases": [
+    "Borucki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alan Stern",
+   "aliases": [
+    "Stern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heidi Hammel",
+   "tier": 3
+  },
+  {
+   "answer": "Carolyn Porco",
+   "aliases": [
+    "Porco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steve Squyres",
+   "tier": 3
+  },
+  {
+   "answer": "Robert McNaught",
+   "aliases": [
+    "McNaught"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terry Lovejoy",
+   "aliases": [
+    "Lovejoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bernard Mills",
+   "aliases": [
+    "Mills Cross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ron Bracewell",
+   "aliases": [
+    "Bracewell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Wild",
+   "aliases": [
+    "John Paul Wild"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Pawsey",
+   "aliases": [
+    "Pawsey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Bolton",
+   "tier": 3
+  },
+  {
+   "answer": "Ken Freeman",
+   "aliases": [
+    "Kenneth Freeman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ray Norris",
+   "tier": 3
+  },
+  {
+   "answer": "Duane Hamacher",
+   "tier": 3
+  },
+  {
+   "answer": "Phil Plait",
+   "aliases": [
+    "Bad Astronomer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Becky Smethurst",
+   "aliases": [
+    "Dr Becky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chris Lintott",
+   "tier": 3
+  },
+  {
+   "answer": "Aglaonike",
+   "aliases": [
+    "Aganice"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meton",
+   "aliases": [
+    "Meton of Athens"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Callippus",
+   "tier": 4
+  },
+  {
+   "answer": "Seleucus of Seleucia",
+   "tier": 4
+  },
+  {
+   "answer": "Sosigenes",
+   "tier": 4
+  },
+  {
+   "answer": "Gan De",
+   "tier": 4
+  },
+  {
+   "answer": "Shi Shen",
+   "tier": 4
+  },
+  {
+   "answer": "Su Song",
+   "tier": 4
+  },
+  {
+   "answer": "Yi Xing",
+   "tier": 4
+  },
+  {
+   "answer": "Nilakantha Somayaji",
+   "tier": 4
+  },
+  {
+   "answer": "Madhava",
+   "tier": 4
+  },
+  {
+   "answer": "Taqi al-Din",
+   "tier": 4
+  },
+  {
+   "answer": "Al-Zarqali",
+   "aliases": [
+    "Arzachel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thabit ibn Qurra",
+   "tier": 4
+  },
+  {
+   "answer": "Habash al-Hasib",
+   "tier": 4
+  },
+  {
+   "answer": "Al-Farghani",
+   "aliases": [
+    "Alfraganus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ibn Yunus",
+   "tier": 4
+  },
+  {
+   "answer": "Abraham Zacuto",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Apian",
+   "aliases": [
+    "Petrus Apianus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Michael Maestlin",
+   "aliases": [
+    "Maestlin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christoph Scheiner",
+   "aliases": [
+    "Scheiner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pierre Gassendi",
+   "aliases": [
+    "Gassendi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giovanni Riccioli",
+   "aliases": [
+    "Riccioli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francesco Grimaldi",
+   "tier": 4
+  },
+  {
+   "answer": "Maria Cunitz",
+   "tier": 4
+  },
+  {
+   "answer": "Maria Margarethe Kirch",
+   "aliases": [
+    "Maria Kirch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gottfried Kirch",
+   "tier": 4
+  },
+  {
+   "answer": "Nicolas-Louis de Lacaille",
+   "aliases": [
+    "Lacaille"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joseph-Nicolas Delisle",
+   "aliases": [
+    "Delisle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jérôme Lalande",
+   "aliases": [
+    "Lalande"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pierre Méchain",
+   "aliases": [
+    "Mechain"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean-Baptiste Delambre",
+   "aliases": [
+    "Delambre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Johann Bode",
+   "aliases": [
+    "Bode"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Johann Titius",
+   "aliases": [
+    "Titius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Johann Schröter",
+   "aliases": [
+    "Schroter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Franz Xaver von Zach",
+   "aliases": [
+    "von Zach"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karl Harding",
+   "tier": 4
+  },
+  {
+   "answer": "Wilhelm Beer",
+   "tier": 4
+  },
+  {
+   "answer": "Johann Mädler",
+   "tier": 4,
+   "aliases": [
+    "Madler"
+   ]
+  },
+  {
+   "answer": "James Dunlop",
+   "aliases": [
+    "Dunlop"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Brisbane",
+   "aliases": [
+    "Brisbane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charles Todd",
+   "tier": 4
+  },
+  {
+   "answer": "Henry Chamberlain Russell",
+   "aliases": [
+    "H. C. Russell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Walter Gale",
+   "tier": 4
+  },
+  {
+   "answer": "Agnes Clerke",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Huggins",
+   "tier": 4
+  },
+  {
+   "answer": "Annie Maunder",
+   "tier": 4
+  },
+  {
+   "answer": "Walter Maunder",
+   "tier": 4,
+   "aliases": [
+    "Maunder"
+   ]
+  },
+  {
+   "answer": "Mary Proctor",
+   "tier": 4
+  },
+  {
+   "answer": "Richard Proctor",
+   "tier": 4
+  },
+  {
+   "answer": "Fiammetta Wilson",
+   "tier": 4
+  },
+  {
+   "answer": "Edward Emerson Barnard",
+   "aliases": [
+    "E. E. Barnard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "James Keeler",
+   "aliases": [
+    "Keeler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sherburne Burnham",
+   "aliases": [
+    "S. W. Burnham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henrietta Swope",
+   "tier": 4
+  },
+  {
+   "answer": "Ida Barney",
+   "tier": 4
+  },
+  {
+   "answer": "Charlotte Moore Sitterly",
+   "tier": 4
+  },
+  {
+   "answer": "Dorrit Hoffleit",
+   "tier": 4
+  },
+  {
+   "answer": "Antonín Bečvář",
+   "aliases": [
+    "Becvar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bernhard Schmidt",
+   "tier": 4
+  },
+  {
+   "answer": "Minoru Honda",
+   "tier": 4
+  },
+  {
+   "answer": "Kaoru Ikeya",
+   "tier": 4,
+   "aliases": [
+    "Ikeya"
+   ]
+  },
+  {
+   "answer": "Tsutomu Seki",
+   "tier": 4,
+   "aliases": [
+    "Seki"
+   ]
+  },
+  {
+   "answer": "Alan Hale",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Bopp",
+   "tier": 4
+  },
+  {
+   "answer": "Yuji Hyakutake",
+   "aliases": [
+    "Hyakutake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benjamin Banneker",
+   "aliases": [
+    "Banneker"
+   ],
+   "tier": 6,
+   "lore": "A free Black American from Maryland who taught himself astronomy, predicted a 1789 solar eclipse and published popular almanacs in the 1790s."
+  },
+  {
+   "answer": "Wang Zhenyi",
+   "tier": 6,
+   "lore": "A Qing dynasty scholar who died at 29 in 1797. She showed how lunar eclipses work using a lamp, a mirror and a round table as Earth."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Astronomer",
+   "aliases": [
+    "Astronomy",
+    "Astrologer",
+    "Stargazer",
+    "Telescope",
+    "Star",
+    "Planet"
+   ],
+   "reason": "Which astronomer? The deep wants a name."
+  },
+  {
+   "answer": "Nostradamus",
+   "aliases": [
+    "Mystic Meg"
+   ],
+   "reason": "An astrologer or seer. The deep wants someone who studied the sky, not fortunes."
+  },
+  {
+   "answer": "Neil Armstrong",
+   "aliases": [
+    "Buzz Aldrin",
+    "Yuri Gagarin"
+   ],
+   "reason": "An astronaut who flew in space, not an astronomer."
+  }
+ ],
+ "section": "History of chemistry"
+}

@@ -1,0 +1,4895 @@
+{
+ "id": "languages-shakespeare-characters",
+ "text": "Name a character from a Shakespeare play.",
+ "category": "culture",
+ "flavor": "Ghosts on the battlements, witches on the heath. His characters never quite stay buried.",
+ "rules": "Anyone in his plays, co-written ones included: kings, clowns, fairies, ghosts and the offstage figures the story turns on. Characters from his poems don't count.",
+ "answers": [
+  {
+   "answer": "Hamlet",
+   "aliases": [
+    "Prince Hamlet",
+    "Hamlet, Prince of Denmark",
+    "Prince of Denmark"
+   ],
+   "tier": 1,
+   "lore": "The longest part in Shakespeare, at about 1,500 lines."
+  },
+  {
+   "answer": "Romeo",
+   "aliases": [
+    "Romeo Montague",
+    "Romio"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Juliet",
+   "aliases": [
+    "Juliet Capulet",
+    "Juliette"
+   ],
+   "tier": 1,
+   "lore": "Not yet fourteen when the play begins. A second, rarer Juliet waits in Measure for Measure."
+  },
+  {
+   "answer": "Macbeth",
+   "aliases": [
+    "King Macbeth",
+    "Thane of Glamis",
+    "Thane of Cawdor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lady Macbeth",
+   "aliases": [
+    "Gruoch",
+    "Macbeth's Wife",
+    "Lady M"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Othello",
+   "aliases": [
+    "The Moor of Venice",
+    "The Moor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iago",
+   "aliases": [
+    "Honest Iago"
+   ],
+   "tier": 1,
+   "lore": "He has more lines than Othello, the hero of the play."
+  },
+  {
+   "answer": "King Lear",
+   "aliases": [
+    "Lear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ophelia",
+   "aliases": [
+    "Ofelia",
+    "Hamlet's girlfriend",
+    "Hamlet's lover"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Hamlet's girlfriend",
+      "Hamlet's lover"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Puck",
+   "aliases": [
+    "Robin Goodfellow",
+    "Goodfellow",
+    "Robin",
+    "Puk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prospero",
+   "tier": 1
+  },
+  {
+   "answer": "Falstaff",
+   "aliases": [
+    "Sir John Falstaff",
+    "John Falstaff",
+    "Jack Falstaff",
+    "Sir John",
+    "Fat Jack",
+    "Sir John Oldcastle",
+    "Oldcastle",
+    "John"
+   ],
+   "tier": 1,
+   "lore": "Legend says Elizabeth I so loved him that she asked to see him in love, and The Merry Wives of Windsor followed."
+  },
+  {
+   "answer": "Shylock",
+   "tier": 1
+  },
+  {
+   "answer": "Julius Caesar",
+   "aliases": [
+    "Caesar",
+    "Julius",
+    "Caesar's Ghost",
+    "Ghost of Caesar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cleopatra",
+   "aliases": [
+    "Queen of Egypt",
+    "Cleo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Desdemona",
+   "aliases": [
+    "Othello's wife"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Othello's wife"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mercutio",
+   "tier": 2,
+   "lore": "Dryden reported that Shakespeare had to kill Mercutio in the third act, or be killed by him."
+  },
+  {
+   "answer": "Tybalt",
+   "aliases": [
+    "Prince of Cats",
+    "King of Cats",
+    "Tibault",
+    "Tybault",
+    "Juliet's cousin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottom",
+   "aliases": [
+    "Nick Bottom",
+    "Bottom the Weaver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oberon",
+   "aliases": [
+    "King of the Fairies",
+    "Titania's husband"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Titania",
+   "aliases": [
+    "Queen of the Fairies",
+    "Fairy Queen",
+    "Tatiana",
+    "Titiana",
+    "Oberon's wife"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caliban",
+   "aliases": [
+    "Prospero's slave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ariel",
+   "aliases": [
+    "Aerial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Miranda",
+   "aliases": [
+    "Prospero's daughter"
+   ],
+   "tier": 2,
+   "lore": "Shakespeare seems to have coined the name, from the Latin for 'worthy to be wondered at'.",
+   "lenient": [
+    {
+     "said": [
+      "Prospero's daughter"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Brutus",
+   "aliases": [
+    "Marcus Brutus",
+    "Marcus Junius Brutus",
+    "Junius Brutus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mark Antony",
+   "aliases": [
+    "Antony",
+    "Marc Antony",
+    "Marcus Antonius",
+    "Anthony",
+    "Mark Anthony",
+    "Antonius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portia",
+   "aliases": [
+    "Porsha",
+    "Porcia",
+    "Brutus's wife"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Viola",
+   "aliases": [
+    "Cesario"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malvolio",
+   "tier": 2
+  },
+  {
+   "answer": "Polonius",
+   "aliases": [
+    "Ophelia's father"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Ophelia's father"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Horatio",
+   "aliases": [
+    "Hamlet's friend",
+    "Hamlet's best friend"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Hamlet's friend",
+      "Hamlet's best friend"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Laertes",
+   "aliases": [
+    "Ophelia's brother"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Ophelia's brother"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gertrude",
+   "aliases": [
+    "Queen Gertrude",
+    "Hamlet's Mother",
+    "Queen of Denmark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Claudius",
+   "aliases": [
+    "King Claudius",
+    "Hamlet's uncle",
+    "Hamlet's stepfather",
+    "King of Denmark"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Hamlet's uncle",
+      "Hamlet's stepfather"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Banquo",
+   "aliases": [
+    "Banquo's Ghost",
+    "Ghost of Banquo",
+    "Banko",
+    "Banqo",
+    "Macbeth's friend"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Macbeth's friend"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Macduff",
+   "aliases": [
+    "Thane of Fife"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cordelia",
+   "aliases": [
+    "Lear's youngest daughter"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Lear's youngest daughter"
+     ],
+     "line": "Described by who they are to someone else. Shakespeare did give them a name. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Goneril",
+   "tier": 2
+  },
+  {
+   "answer": "Regan",
+   "tier": 2
+  },
+  {
+   "answer": "Beatrice",
+   "tier": 2
+  },
+  {
+   "answer": "Benedick",
+   "aliases": [
+    "Benedict",
+    "Signior Benedick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosalind",
+   "aliases": [
+    "Ganymede",
+    "Rosalinde"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petruchio",
+   "tier": 2
+  },
+  {
+   "answer": "Katherina",
+   "aliases": [
+    "Kate",
+    "Katherine",
+    "Katharina",
+    "Katharine",
+    "Katherine Minola",
+    "Katherina Minola",
+    "The Shrew",
+    "Catherine",
+    "Princess Katherine",
+    "Katherine of France"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "The Shrew"
+     ],
+     "line": "That is the title, not her name. The deep counts Katherina, carefully."
+    }
+   ]
+  },
+  {
+   "answer": "The Three Witches",
+   "aliases": [
+    "Witches",
+    "Witch",
+    "Weird Sisters",
+    "Wyrd Sisters",
+    "Weyward Sisters",
+    "First Witch",
+    "Second Witch",
+    "Third Witch",
+    "Three Weird Sisters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yorick",
+   "aliases": [
+    "Poor Yorick",
+    "Yorick's Skull",
+    "Yorik",
+    "Hamlet's skull",
+    "The skull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Nurse",
+   "aliases": [
+    "Juliet's Nurse",
+    "Angelica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Friar Laurence",
+   "aliases": [
+    "Friar Lawrence",
+    "Brother Laurence",
+    "Laurence",
+    "The Friar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry V",
+   "aliases": [
+    "King Henry V",
+    "Prince Hal",
+    "Hal",
+    "Harry",
+    "King Harry",
+    "Henry of Monmouth",
+    "Harry Monmouth",
+    "Prince Henry",
+    "Harry of England",
+    "Henry",
+    "King Henry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard III",
+   "aliases": [
+    "King Richard III",
+    "Richard of Gloucester",
+    "Duke of Gloucester",
+    "Crookback",
+    "Crouchback",
+    "Richard",
+    "King Richard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosencrantz",
+   "tier": 2
+  },
+  {
+   "answer": "Guildenstern",
+   "tier": 2
+  },
+  {
+   "answer": "Lysander",
+   "tier": 2
+  },
+  {
+   "answer": "Hermia",
+   "tier": 2
+  },
+  {
+   "answer": "Helena",
+   "tier": 2
+  },
+  {
+   "answer": "Duncan",
+   "aliases": [
+    "King Duncan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cassius",
+   "aliases": [
+    "Caius Cassius",
+    "Gaius Cassius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orsino",
+   "aliases": [
+    "Duke Orsino",
+    "Count Orsino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olivia",
+   "aliases": [
+    "Countess Olivia",
+    "Lady Olivia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost of Hamlet's Father",
+   "aliases": [
+    "The Ghost",
+    "King Hamlet",
+    "Old Hamlet",
+    "Hamlet's Father",
+    "Hamlet's Ghost",
+    "Ghost of Hamlet",
+    "Hamlet's dad",
+    "Hamlet Sr",
+    "Hamlet Senior",
+    "Ghost of King Hamlet",
+    "Old King Hamlet",
+    "Hamlet's dead father"
+   ],
+   "tier": 2,
+   "lore": "Tradition says Shakespeare himself played the Ghost."
+  },
+  {
+   "answer": "Antonio",
+   "tier": 2,
+   "lore": "A name he kept reusing: there are Antonios in five plays, from a Venetian merchant to Prospero's treacherous brother."
+  },
+  {
+   "answer": "Paris",
+   "aliases": [
+    "County Paris",
+    "Count Paris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benvolio",
+   "aliases": [
+    "Romeo's cousin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Capulet",
+   "aliases": [
+    "Capulet",
+    "Old Capulet",
+    "Juliet's father",
+    "Juliet's dad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edmund",
+   "aliases": [
+    "Edmund the Bastard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edgar",
+   "aliases": [
+    "Poor Tom",
+    "Tom o' Bedlam",
+    "Mad Tom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Demetrius",
+   "tier": 2
+  },
+  {
+   "answer": "Sir Toby Belch",
+   "aliases": [
+    "Toby Belch",
+    "Sir Toby",
+    "Toby",
+    "Belch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bianca",
+   "tier": 2
+  },
+  {
+   "answer": "The Fool",
+   "aliases": [
+    "Lear's Fool",
+    "King Lear's Fool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Montague",
+   "aliases": [
+    "Montague",
+    "Old Montague",
+    "Romeo's father",
+    "Romeo's dad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Capulet",
+   "aliases": [
+    "Juliet's mother",
+    "Juliet's mum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Montague",
+   "aliases": [
+    "Romeo's mother",
+    "Romeo's mum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Escalus",
+   "aliases": [
+    "Prince Escalus",
+    "Prince of Verona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosaline",
+   "tier": 3
+  },
+  {
+   "answer": "Balthasar",
+   "aliases": [
+    "Balthazar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Apothecary",
+   "tier": 3
+  },
+  {
+   "answer": "Queen Mab",
+   "aliases": [
+    "Mab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fortinbras",
+   "aliases": [
+    "Prince Fortinbras",
+    "Prince of Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osric",
+   "tier": 3
+  },
+  {
+   "answer": "Marcellus",
+   "tier": 3
+  },
+  {
+   "answer": "The Gravedigger",
+   "aliases": [
+    "First Gravedigger",
+    "Sexton",
+    "First Clown",
+    "Second Clown",
+    "Second Gravedigger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malcolm",
+   "tier": 3
+  },
+  {
+   "answer": "Donalbain",
+   "tier": 3
+  },
+  {
+   "answer": "Fleance",
+   "aliases": [
+    "Banquo's son"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Macduff",
+   "tier": 3
+  },
+  {
+   "answer": "Ross",
+   "aliases": [
+    "Thane of Ross",
+    "Lord Ross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lennox",
+   "tier": 3
+  },
+  {
+   "answer": "Hecate",
+   "aliases": [
+    "Hecat"
+   ],
+   "tier": 3,
+   "lore": "Many scholars think her scenes in Macbeth were added later by Thomas Middleton."
+  },
+  {
+   "answer": "The Porter",
+   "tier": 3
+  },
+  {
+   "answer": "Gloucester",
+   "aliases": [
+    "Earl of Gloucester",
+    "Gloster",
+    "Earl of Gloster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kent",
+   "aliases": [
+    "Earl of Kent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albany",
+   "aliases": [
+    "Duke of Albany"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cornwall",
+   "aliases": [
+    "Duke of Cornwall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oswald",
+   "tier": 3
+  },
+  {
+   "answer": "Calpurnia",
+   "aliases": [
+    "Calphurnia",
+    "Caesar's wife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Octavius",
+   "aliases": [
+    "Octavius Caesar",
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Casca",
+   "tier": 3
+  },
+  {
+   "answer": "Cinna",
+   "aliases": [
+    "Cinna the Poet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Decius Brutus",
+   "aliases": [
+    "Decius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lepidus",
+   "tier": 3
+  },
+  {
+   "answer": "The Soothsayer",
+   "aliases": [
+    "Philarmonus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cicero",
+   "tier": 3
+  },
+  {
+   "answer": "Bassanio",
+   "tier": 3
+  },
+  {
+   "answer": "Jessica",
+   "aliases": [
+    "Shylock's daughter"
+   ],
+   "tier": 3,
+   "lore": "Possibly the name's first appearance in English, perhaps drawn from the biblical Iscah."
+  },
+  {
+   "answer": "Nerissa",
+   "tier": 3
+  },
+  {
+   "answer": "Gratiano",
+   "tier": 3
+  },
+  {
+   "answer": "Lorenzo",
+   "tier": 3
+  },
+  {
+   "answer": "Launcelot Gobbo",
+   "aliases": [
+    "Launcelot",
+    "Lancelot Gobbo",
+    "Lancelet Gobbo",
+    "Lancelot",
+    "Gobbo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tubal",
+   "tier": 3
+  },
+  {
+   "answer": "Prince of Morocco",
+   "aliases": [
+    "Morocco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sebastian",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Andrew Aguecheek",
+   "aliases": [
+    "Andrew Aguecheek",
+    "Sir Andrew",
+    "Aguecheek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feste",
+   "tier": 3
+  },
+  {
+   "answer": "Maria",
+   "tier": 3
+  },
+  {
+   "answer": "Fabian",
+   "tier": 3
+  },
+  {
+   "answer": "Hero",
+   "tier": 3
+  },
+  {
+   "answer": "Claudio",
+   "tier": 3
+  },
+  {
+   "answer": "Don Pedro",
+   "aliases": [
+    "Pedro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don John",
+   "tier": 3
+  },
+  {
+   "answer": "Leonato",
+   "tier": 3
+  },
+  {
+   "answer": "Dogberry",
+   "tier": 3
+  },
+  {
+   "answer": "Verges",
+   "tier": 3
+  },
+  {
+   "answer": "Borachio",
+   "tier": 3
+  },
+  {
+   "answer": "Orlando",
+   "aliases": [
+    "Orlando de Boys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celia",
+   "aliases": [
+    "Aliena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Touchstone",
+   "tier": 3
+  },
+  {
+   "answer": "Jaques",
+   "aliases": [
+    "Melancholy Jaques",
+    "Jacques",
+    "Jaques de Boys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oliver",
+   "aliases": [
+    "Oliver de Boys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duke Senior",
+   "tier": 3
+  },
+  {
+   "answer": "Duke Frederick",
+   "aliases": [
+    "Frederick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Audrey",
+   "tier": 3
+  },
+  {
+   "answer": "Silvius",
+   "tier": 3
+  },
+  {
+   "answer": "Phebe",
+   "aliases": [
+    "Phoebe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corin",
+   "tier": 3
+  },
+  {
+   "answer": "Adam",
+   "tier": 3
+  },
+  {
+   "answer": "Baptista",
+   "aliases": [
+    "Baptista Minola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucentio",
+   "tier": 3
+  },
+  {
+   "answer": "Tranio",
+   "tier": 3
+  },
+  {
+   "answer": "Gremio",
+   "tier": 3
+  },
+  {
+   "answer": "Hortensio",
+   "tier": 3
+  },
+  {
+   "answer": "Grumio",
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Sly",
+   "aliases": [
+    "Sly",
+    "Christophero Sly"
+   ],
+   "tier": 3,
+   "lore": "A drunken tinker tricked into thinking he's a lord. The whole of The Taming of the Shrew is a play put on for him."
+  },
+  {
+   "answer": "Enobarbus",
+   "aliases": [
+    "Domitius Enobarbus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charmian",
+   "tier": 3
+  },
+  {
+   "answer": "Iras",
+   "tier": 3
+  },
+  {
+   "answer": "Octavia",
+   "tier": 3
+  },
+  {
+   "answer": "Pompey",
+   "aliases": [
+    "Sextus Pompeius",
+    "Pompeius",
+    "Pompey Bum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leontes",
+   "tier": 3
+  },
+  {
+   "answer": "Hermione",
+   "tier": 3
+  },
+  {
+   "answer": "Perdita",
+   "tier": 3
+  },
+  {
+   "answer": "Polixenes",
+   "tier": 3
+  },
+  {
+   "answer": "Florizel",
+   "tier": 3
+  },
+  {
+   "answer": "Camillo",
+   "tier": 3
+  },
+  {
+   "answer": "Paulina",
+   "tier": 3
+  },
+  {
+   "answer": "Antigonus",
+   "tier": 3
+  },
+  {
+   "answer": "Autolycus",
+   "tier": 3
+  },
+  {
+   "answer": "Mamillius",
+   "tier": 3
+  },
+  {
+   "answer": "The Bear",
+   "tier": 3,
+   "lore": "Antigonus leaves the stage in The Winter's Tale by Shakespeare's most famous direction: 'Exit, pursued by a bear.'"
+  },
+  {
+   "answer": "Antipholus",
+   "aliases": [
+    "Antipholus of Syracuse",
+    "Antipholus of Ephesus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dromio",
+   "aliases": [
+    "Dromio of Syracuse",
+    "Dromio of Ephesus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adriana",
+   "tier": 3
+  },
+  {
+   "answer": "Luciana",
+   "tier": 3
+  },
+  {
+   "answer": "Egeon",
+   "aliases": [
+    "Aegeon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angelo",
+   "tier": 3
+  },
+  {
+   "answer": "Isabella",
+   "tier": 3
+  },
+  {
+   "answer": "Duke Vincentio",
+   "aliases": [
+    "Vincentio",
+    "Friar Lodowick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucio",
+   "tier": 3
+  },
+  {
+   "answer": "Mariana",
+   "tier": 3
+  },
+  {
+   "answer": "Mistress Overdone",
+   "aliases": [
+    "Overdone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mistress Quickly",
+   "aliases": [
+    "Quickly",
+    "Hostess Quickly",
+    "Nell Quickly",
+    "Mrs Quickly",
+    "The Hostess",
+    "Nell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bardolph",
+   "tier": 3
+  },
+  {
+   "answer": "Pistol",
+   "aliases": [
+    "Ancient Pistol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nym",
+   "aliases": [
+    "Corporal Nym"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mistress Ford",
+   "aliases": [
+    "Alice Ford",
+    "Mrs Ford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mistress Page",
+   "aliases": [
+    "Margaret Page",
+    "Meg Page",
+    "Mrs Page"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Master Ford",
+   "aliases": [
+    "Frank Ford",
+    "Master Brook",
+    "Brook",
+    "Ford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Master Page",
+   "aliases": [
+    "George Page",
+    "Page"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anne Page",
+   "aliases": [
+    "Sweet Anne Page"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fenton",
+   "tier": 3
+  },
+  {
+   "answer": "Slender",
+   "aliases": [
+    "Abraham Slender"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Justice Shallow",
+   "aliases": [
+    "Shallow",
+    "Robert Shallow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sir Hugh Evans",
+   "aliases": [
+    "Hugh Evans",
+    "Evans",
+    "Parson Evans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doctor Caius",
+   "aliases": [
+    "Caius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hotspur",
+   "aliases": [
+    "Harry Hotspur",
+    "Henry Percy",
+    "Harry Percy",
+    "Percy",
+    "Lord Percy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry IV",
+   "aliases": [
+    "King Henry IV",
+    "Bolingbroke",
+    "Henry Bolingbroke",
+    "Bullingbrook",
+    "Henry of Lancaster",
+    "Duke of Hereford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owen Glendower",
+   "aliases": [
+    "Glendower",
+    "Owain Glyndwr",
+    "Glyndwr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poins",
+   "aliases": [
+    "Ned Poins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doll Tearsheet",
+   "aliases": [
+    "Doll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fluellen",
+   "aliases": [
+    "Captain Fluellen",
+    "Llewellyn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chorus",
+   "tier": 3
+  },
+  {
+   "answer": "Henry VI",
+   "aliases": [
+    "King Henry VI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joan la Pucelle",
+   "aliases": [
+    "Joan of Arc",
+    "La Pucelle",
+    "Joan",
+    "Pucelle",
+    "Jeanne d'Arc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Talbot",
+   "aliases": [
+    "Lord Talbot",
+    "John Talbot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret",
+   "aliases": [
+    "Queen Margaret",
+    "Margaret of Anjou"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duke of York",
+   "aliases": [
+    "York",
+    "Richard Plantagenet",
+    "Richard, Duke of York",
+    "Edmund of Langley",
+    "Plantagenet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack Cade",
+   "aliases": [
+    "Cade",
+    "John Cade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward IV",
+   "aliases": [
+    "King Edward IV",
+    "Earl of March",
+    "Edward",
+    "King Edward"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clarence",
+   "aliases": [
+    "Duke of Clarence",
+    "George, Duke of Clarence",
+    "George Plantagenet",
+    "George"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Anne",
+   "aliases": [
+    "Anne Neville",
+    "Anne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Elizabeth",
+   "aliases": [
+    "Elizabeth Woodville",
+    "Lady Grey",
+    "Elizabeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buckingham",
+   "aliases": [
+    "Duke of Buckingham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richmond",
+   "aliases": [
+    "Earl of Richmond",
+    "Henry Tudor",
+    "Henry VII",
+    "King Henry VII"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hastings",
+   "aliases": [
+    "Lord Hastings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catesby",
+   "tier": 3
+  },
+  {
+   "answer": "Tyrrel",
+   "aliases": [
+    "Sir James Tyrrel",
+    "Tyrrell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Princes in the Tower",
+   "aliases": [
+    "Little Princes",
+    "Edward V"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richard II",
+   "aliases": [
+    "King Richard II",
+    "Richard of Bordeaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John of Gaunt",
+   "aliases": [
+    "Gaunt",
+    "Duke of Lancaster",
+    "Lancaster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aumerle",
+   "aliases": [
+    "Duke of Aumerle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mowbray",
+   "aliases": [
+    "Thomas Mowbray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King John",
+   "tier": 3
+  },
+  {
+   "answer": "Philip the Bastard",
+   "aliases": [
+    "The Bastard",
+    "Philip Faulconbridge",
+    "Faulconbridge",
+    "Falconbridge",
+    "Bastard Faulconbridge",
+    "Philip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prince Arthur",
+   "aliases": [
+    "Arthur",
+    "Arthur of Brittany"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Constance",
+   "tier": 3
+  },
+  {
+   "answer": "Hubert",
+   "aliases": [
+    "Hubert de Burgh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry VIII",
+   "aliases": [
+    "King Henry VIII"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cardinal Wolsey",
+   "aliases": [
+    "Wolsey",
+    "Thomas Wolsey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katherine of Aragon",
+   "aliases": [
+    "Queen Katherine",
+    "Catherine of Aragon",
+    "Katharine of Aragon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anne Boleyn",
+   "aliases": [
+    "Anne Bullen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cranmer",
+   "aliases": [
+    "Thomas Cranmer",
+    "Archbishop Cranmer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cromwell",
+   "aliases": [
+    "Cromwell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coriolanus",
+   "aliases": [
+    "Caius Martius",
+    "Martius",
+    "Caius Marcius",
+    "Marcius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volumnia",
+   "tier": 3
+  },
+  {
+   "answer": "Virgilia",
+   "tier": 3
+  },
+  {
+   "answer": "Menenius",
+   "aliases": [
+    "Menenius Agrippa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aufidius",
+   "aliases": [
+    "Tullus Aufidius",
+    "Tullus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titus Andronicus",
+   "aliases": [
+    "Titus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamora",
+   "tier": 3
+  },
+  {
+   "answer": "Aaron",
+   "aliases": [
+    "Aaron the Moor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lavinia",
+   "tier": 3
+  },
+  {
+   "answer": "Saturninus",
+   "tier": 3
+  },
+  {
+   "answer": "Bassianus",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Andronicus",
+   "aliases": [
+    "Marcus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chiron",
+   "tier": 3
+  },
+  {
+   "answer": "Lucius",
+   "aliases": [
+    "Caius Lucius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timon",
+   "aliases": [
+    "Timon of Athens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apemantus",
+   "tier": 3
+  },
+  {
+   "answer": "Alcibiades",
+   "tier": 3
+  },
+  {
+   "answer": "Cymbeline",
+   "tier": 3
+  },
+  {
+   "answer": "Imogen",
+   "aliases": [
+    "Innogen",
+    "Fidele"
+   ],
+   "tier": 3,
+   "lore": "Probably 'Innogen' in Shakespeare's draft. A misprint gave the world the name Imogen."
+  },
+  {
+   "answer": "Posthumus",
+   "aliases": [
+    "Posthumus Leonatus",
+    "Leonatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iachimo",
+   "aliases": [
+    "Giacomo",
+    "Jachimo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cloten",
+   "tier": 3
+  },
+  {
+   "answer": "Belarius",
+   "tier": 3
+  },
+  {
+   "answer": "Guiderius",
+   "aliases": [
+    "Polydore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arviragus",
+   "aliases": [
+    "Cadwal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pisanio",
+   "tier": 3
+  },
+  {
+   "answer": "Pericles",
+   "aliases": [
+    "Prince of Tyre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marina",
+   "tier": 3
+  },
+  {
+   "answer": "Thaisa",
+   "tier": 3
+  },
+  {
+   "answer": "Gower",
+   "aliases": [
+    "John Gower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antiochus",
+   "tier": 3
+  },
+  {
+   "answer": "Troilus",
+   "tier": 3
+  },
+  {
+   "answer": "Cressida",
+   "aliases": [
+    "Cressid",
+    "Criseyde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pandarus",
+   "tier": 3
+  },
+  {
+   "answer": "Hector",
+   "tier": 3
+  },
+  {
+   "answer": "Achilles",
+   "tier": 3
+  },
+  {
+   "answer": "Ajax",
+   "tier": 3
+  },
+  {
+   "answer": "Ulysses",
+   "aliases": [
+    "Odysseus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agamemnon",
+   "tier": 3
+  },
+  {
+   "answer": "Helen",
+   "aliases": [
+    "Helen of Troy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Priam",
+   "aliases": [
+    "King Priam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cassandra",
+   "tier": 3
+  },
+  {
+   "answer": "Andromache",
+   "tier": 3
+  },
+  {
+   "answer": "Thersites",
+   "tier": 3
+  },
+  {
+   "answer": "Patroclus",
+   "tier": 3
+  },
+  {
+   "answer": "Nestor",
+   "tier": 3
+  },
+  {
+   "answer": "Menelaus",
+   "tier": 3
+  },
+  {
+   "answer": "Aeneas",
+   "tier": 3
+  },
+  {
+   "answer": "Berowne",
+   "aliases": [
+    "Biron",
+    "Biroune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ferdinand",
+   "aliases": [
+    "King of Navarre",
+    "Ferdinand of Navarre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Longaville",
+   "tier": 3
+  },
+  {
+   "answer": "Dumaine",
+   "tier": 3
+  },
+  {
+   "answer": "Princess of France",
+   "aliases": [
+    "The Princess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don Armado",
+   "aliases": [
+    "Armado",
+    "Don Adriano de Armado",
+    "Adriano de Armado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Costard",
+   "tier": 3
+  },
+  {
+   "answer": "Holofernes",
+   "tier": 3
+  },
+  {
+   "answer": "Proteus",
+   "tier": 3
+  },
+  {
+   "answer": "Valentine",
+   "tier": 3
+  },
+  {
+   "answer": "Julia",
+   "tier": 3
+  },
+  {
+   "answer": "Silvia",
+   "tier": 3
+  },
+  {
+   "answer": "Launce",
+   "aliases": [
+    "Lance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speed",
+   "tier": 3
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crab the Dog"
+   ],
+   "tier": 3,
+   "lore": "Launce's dog in The Two Gentlemen of Verona, 'the sourest-natured dog that lives'. A famous scene-stealer."
+  },
+  {
+   "answer": "Bertram",
+   "aliases": [
+    "Count of Rossillion",
+    "Count of Roussillon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parolles",
+   "tier": 3
+  },
+  {
+   "answer": "Countess of Rossillion",
+   "aliases": [
+    "Countess of Roussillon",
+    "The Countess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diana",
+   "tier": 3
+  },
+  {
+   "answer": "Palamon",
+   "tier": 3
+  },
+  {
+   "answer": "Arcite",
+   "tier": 3
+  },
+  {
+   "answer": "Theseus",
+   "aliases": [
+    "Duke of Athens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hippolyta",
+   "aliases": [
+    "Queen of the Amazons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Egeus",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Quince",
+   "aliases": [
+    "Quince"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francis Flute",
+   "aliases": [
+    "Flute",
+    "Francis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tom Snout",
+   "aliases": [
+    "Snout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snug",
+   "aliases": [
+    "Snug the Joiner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robin Starveling",
+   "aliases": [
+    "Starveling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peaseblossom",
+   "aliases": [
+    "Peasblossom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobweb",
+   "tier": 3
+  },
+  {
+   "answer": "Moth",
+   "tier": 3
+  },
+  {
+   "answer": "Mustardseed",
+   "tier": 3
+  },
+  {
+   "answer": "Pyramus",
+   "tier": 3
+  },
+  {
+   "answer": "Thisbe",
+   "aliases": [
+    "Thisby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alonso",
+   "aliases": [
+    "King of Naples"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gonzalo",
+   "tier": 3
+  },
+  {
+   "answer": "Trinculo",
+   "tier": 3
+  },
+  {
+   "answer": "Stephano",
+   "tier": 3
+  },
+  {
+   "answer": "Sycorax",
+   "tier": 3
+  },
+  {
+   "answer": "Emilia",
+   "aliases": [
+    "Aemilia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cassio",
+   "aliases": [
+    "Michael Cassio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roderigo",
+   "tier": 3
+  },
+  {
+   "answer": "Brabantio",
+   "tier": 3
+  },
+  {
+   "answer": "Lodovico",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Percy",
+   "aliases": [
+    "Kate Percy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mortimer",
+   "aliases": [
+    "Edmund Mortimer",
+    "John Mortimer",
+    "Sir John Mortimer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northumberland",
+   "aliases": [
+    "Earl of Northumberland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warwick",
+   "aliases": [
+    "Earl of Warwick",
+    "Kingmaker",
+    "Warwick the Kingmaker",
+    "Richard Neville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Elinor",
+   "aliases": [
+    "Elinor",
+    "Eleanor of Aquitaine",
+    "Queen Eleanor",
+    "Eleanor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duchess of York",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Stanley",
+   "aliases": [
+    "Stanley",
+    "Earl of Derby",
+    "Derby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Dauphin",
+   "aliases": [
+    "Lewis the Dauphin",
+    "Louis the Dauphin",
+    "Charles the Dauphin",
+    "Lewis",
+    "Louis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Clown",
+   "aliases": [
+    "Young Shepherd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Murderers",
+   "aliases": [
+    "Murderer",
+    "First Murderer",
+    "Second Murderer",
+    "Third Murderer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reynaldo",
+   "aliases": [
+    "Rinaldo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bernardo",
+   "aliases": [
+    "Barnardo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francisco",
+   "tier": 4
+  },
+  {
+   "answer": "Player King",
+   "tier": 4
+  },
+  {
+   "answer": "Player Queen",
+   "tier": 4
+  },
+  {
+   "answer": "Angus",
+   "tier": 4
+  },
+  {
+   "answer": "Menteith",
+   "tier": 4
+  },
+  {
+   "answer": "Caithness",
+   "tier": 4
+  },
+  {
+   "answer": "Seyton",
+   "tier": 4
+  },
+  {
+   "answer": "Siward",
+   "tier": 4
+  },
+  {
+   "answer": "Young Siward",
+   "tier": 4
+  },
+  {
+   "answer": "Young Macduff",
+   "aliases": [
+    "Macduff's Son"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Friar John",
+   "tier": 4
+  },
+  {
+   "answer": "Sampson",
+   "tier": 4
+  },
+  {
+   "answer": "Gregory",
+   "tier": 4
+  },
+  {
+   "answer": "Peter",
+   "aliases": [
+    "Friar Peter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philostrate",
+   "tier": 4
+  },
+  {
+   "answer": "Adrian",
+   "tier": 4
+  },
+  {
+   "answer": "Boatswain",
+   "tier": 4
+  },
+  {
+   "answer": "Iris",
+   "tier": 4
+  },
+  {
+   "answer": "Ceres",
+   "tier": 4
+  },
+  {
+   "answer": "Juno",
+   "tier": 4
+  },
+  {
+   "answer": "Montano",
+   "tier": 4
+  },
+  {
+   "answer": "Duke of Venice",
+   "tier": 4
+  },
+  {
+   "answer": "King of France",
+   "aliases": [
+    "French King",
+    "Charles VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burgundy",
+   "aliases": [
+    "Duke of Burgundy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trebonius",
+   "tier": 4
+  },
+  {
+   "answer": "Metellus Cimber",
+   "aliases": [
+    "Metellus",
+    "Cimber"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ligarius",
+   "aliases": [
+    "Caius Ligarius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Titinius",
+   "tier": 4
+  },
+  {
+   "answer": "Messala",
+   "tier": 4
+  },
+  {
+   "answer": "Pindarus",
+   "tier": 4
+  },
+  {
+   "answer": "Flavius",
+   "tier": 4
+  },
+  {
+   "answer": "Marullus",
+   "aliases": [
+    "Murellus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Artemidorus",
+   "tier": 4
+  },
+  {
+   "answer": "Old Gobbo",
+   "tier": 4
+  },
+  {
+   "answer": "Salarino",
+   "tier": 4
+  },
+  {
+   "answer": "Solanio",
+   "aliases": [
+    "Salanio"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salerio",
+   "tier": 4
+  },
+  {
+   "answer": "Prince of Arragon",
+   "aliases": [
+    "Arragon",
+    "Prince of Aragon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Curio",
+   "tier": 4
+  },
+  {
+   "answer": "Conrade",
+   "tier": 4
+  },
+  {
+   "answer": "Friar Francis",
+   "tier": 4
+  },
+  {
+   "answer": "Ursula",
+   "tier": 4
+  },
+  {
+   "answer": "William",
+   "tier": 4
+  },
+  {
+   "answer": "Le Beau",
+   "tier": 4
+  },
+  {
+   "answer": "Charles the Wrestler",
+   "aliases": [
+    "Charles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amiens",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Oliver Martext",
+   "aliases": [
+    "Oliver Martext",
+    "Martext"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hymen",
+   "tier": 4
+  },
+  {
+   "answer": "Biondello",
+   "tier": 4
+  },
+  {
+   "answer": "The Widow",
+   "tier": 4
+  },
+  {
+   "answer": "Mardian",
+   "tier": 4
+  },
+  {
+   "answer": "Alexas",
+   "tier": 4
+  },
+  {
+   "answer": "Menas",
+   "tier": 4
+  },
+  {
+   "answer": "Agrippa",
+   "tier": 4
+  },
+  {
+   "answer": "Maecenas",
+   "aliases": [
+    "Mecaenas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dolabella",
+   "tier": 4
+  },
+  {
+   "answer": "Eros",
+   "tier": 4
+  },
+  {
+   "answer": "Scarus",
+   "tier": 4
+  },
+  {
+   "answer": "Diomedes",
+   "aliases": [
+    "Diomed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ventidius",
+   "tier": 4
+  },
+  {
+   "answer": "Old Shepherd",
+   "aliases": [
+    "Shepherd"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mopsa",
+   "tier": 4
+  },
+  {
+   "answer": "Dorcas",
+   "tier": 4
+  },
+  {
+   "answer": "Time",
+   "tier": 4
+  },
+  {
+   "answer": "Solinus",
+   "aliases": [
+    "Duke Solinus",
+    "Duke of Ephesus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Doctor Pinch",
+   "aliases": [
+    "Pinch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elbow",
+   "tier": 4
+  },
+  {
+   "answer": "Froth",
+   "tier": 4
+  },
+  {
+   "answer": "Abhorson",
+   "tier": 4
+  },
+  {
+   "answer": "Barnardine",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Simple",
+   "aliases": [
+    "Simple"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Rugby",
+   "aliases": [
+    "Rugby"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Host of the Garter",
+   "aliases": [
+    "Host of the Garter Inn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Herne the Hunter",
+   "aliases": [
+    "Herne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peto",
+   "tier": 4
+  },
+  {
+   "answer": "Gadshill",
+   "tier": 4
+  },
+  {
+   "answer": "Worcester",
+   "aliases": [
+    "Earl of Worcester",
+    "Thomas Percy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Douglas",
+   "aliases": [
+    "Earl of Douglas",
+    "Archibald Douglas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prince John",
+   "aliases": [
+    "John of Lancaster",
+    "Prince John of Lancaster",
+    "Duke of Bedford",
+    "Bedford"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Archbishop of York",
+   "tier": 4
+  },
+  {
+   "answer": "Scroop",
+   "aliases": [
+    "Lord Scroop",
+    "Archbishop Scroop",
+    "Sir Stephen Scroop"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sir Richard Vernon",
+   "aliases": [
+    "Vernon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sir Walter Blunt",
+   "aliases": [
+    "Blunt",
+    "Walter Blunt",
+    "Sir James Blunt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Westmorland",
+   "aliases": [
+    "Earl of Westmorland",
+    "Westmoreland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Justice Silence",
+   "aliases": [
+    "Silence"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mouldy",
+   "aliases": [
+    "Ralph Mouldy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Feeble",
+   "aliases": [
+    "Francis Feeble"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bullcalf",
+   "aliases": [
+    "Peter Bullcalf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lord Chief Justice",
+   "tier": 4
+  },
+  {
+   "answer": "Rumour",
+   "tier": 4
+  },
+  {
+   "answer": "Alice",
+   "tier": 4
+  },
+  {
+   "answer": "Constable of France",
+   "aliases": [
+    "Constable"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Montjoy",
+   "aliases": [
+    "Mountjoy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Exeter",
+   "aliases": [
+    "Duke of Exeter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Michael Williams",
+   "aliases": [
+    "Williams"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Macmorris",
+   "aliases": [
+    "Captain Macmorris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jamy",
+   "aliases": [
+    "Captain Jamy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Archbishop of Canterbury",
+   "aliases": [
+    "Canterbury"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sir Thomas Erpingham",
+   "aliases": [
+    "Erpingham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Queen Isabel",
+   "aliases": [
+    "Isabel",
+    "Queen of France"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duke Humphrey",
+   "aliases": [
+    "Humphrey",
+    "Humphrey of Gloucester"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eleanor Cobham",
+   "aliases": [
+    "Eleanor, Duchess of Gloucester"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal Beaufort",
+   "aliases": [
+    "Beaufort",
+    "Bishop of Winchester",
+    "Winchester",
+    "Henry Beaufort"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Somerset",
+   "aliases": [
+    "Duke of Somerset"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Suffolk",
+   "aliases": [
+    "Duke of Suffolk",
+    "Earl of Suffolk",
+    "William de la Pole"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dick the Butcher",
+   "aliases": [
+    "Dick"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clifford",
+   "aliases": [
+    "Lord Clifford",
+    "Young Clifford"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rutland",
+   "aliases": [
+    "Earl of Rutland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sir John Fastolf",
+   "aliases": [
+    "Fastolf",
+    "Fastolfe",
+    "Sir John Fastolfe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Countess of Auvergne",
+   "aliases": [
+    "Auvergne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prince Edward",
+   "aliases": [
+    "Edward, Prince of Wales",
+    "Edward of Westminster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ratcliffe",
+   "aliases": [
+    "Ratcliff",
+    "Sir Richard Ratcliffe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lovell",
+   "aliases": [
+    "Lord Lovel",
+    "Lovel",
+    "Sir Thomas Lovell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Earl Rivers",
+   "aliases": [
+    "Rivers",
+    "Lord Rivers",
+    "Anthony Woodville"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dorset",
+   "aliases": [
+    "Marquess of Dorset"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brakenbury",
+   "aliases": [
+    "Sir Robert Brakenbury"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk",
+   "aliases": [
+    "Duke of Norfolk",
+    "Jockey of Norfolk"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bushy",
+   "tier": 4
+  },
+  {
+   "answer": "Bagot",
+   "tier": 4
+  },
+  {
+   "answer": "Green",
+   "tier": 4
+  },
+  {
+   "answer": "Bishop of Carlisle",
+   "aliases": [
+    "Carlisle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sir Piers Exton",
+   "aliases": [
+    "Exton",
+    "Piers Exton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Gardener",
+   "tier": 4
+  },
+  {
+   "answer": "King Philip",
+   "aliases": [
+    "Philip of France",
+    "King Philip of France"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blanche",
+   "aliases": [
+    "Blanche of Castile",
+    "Blanch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal Pandulph",
+   "aliases": [
+    "Pandulph"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duke of Austria",
+   "aliases": [
+    "Austria",
+    "Limoges"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salisbury",
+   "aliases": [
+    "Earl of Salisbury"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gardiner",
+   "aliases": [
+    "Stephen Gardiner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal Campeius",
+   "aliases": [
+    "Campeius",
+    "Campeggio"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Griffith",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Chamberlain",
+   "tier": 4
+  },
+  {
+   "answer": "Princess Elizabeth",
+   "aliases": [
+    "Elizabeth I",
+    "Queen Elizabeth I",
+    "Baby Elizabeth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cominius",
+   "tier": 4
+  },
+  {
+   "answer": "Titus Lartius",
+   "aliases": [
+    "Lartius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sicinius",
+   "aliases": [
+    "Sicinius Velutus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Valeria",
+   "tier": 4
+  },
+  {
+   "answer": "Young Lucius",
+   "tier": 4
+  },
+  {
+   "answer": "Quintus",
+   "tier": 4
+  },
+  {
+   "answer": "Mutius",
+   "tier": 4
+  },
+  {
+   "answer": "Aemilius",
+   "tier": 4
+  },
+  {
+   "answer": "Alarbus",
+   "tier": 4
+  },
+  {
+   "answer": "Lucullus",
+   "tier": 4
+  },
+  {
+   "answer": "Sempronius",
+   "tier": 4
+  },
+  {
+   "answer": "Philario",
+   "tier": 4
+  },
+  {
+   "answer": "Jupiter",
+   "aliases": [
+    "Zeus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cymbeline's Queen",
+   "tier": 4
+  },
+  {
+   "answer": "Cleon",
+   "tier": 4
+  },
+  {
+   "answer": "Dionyza",
+   "tier": 4
+  },
+  {
+   "answer": "Simonides",
+   "tier": 4
+  },
+  {
+   "answer": "Helicanus",
+   "tier": 4
+  },
+  {
+   "answer": "Lysimachus",
+   "tier": 4
+  },
+  {
+   "answer": "Cerimon",
+   "tier": 4
+  },
+  {
+   "answer": "Leonine",
+   "tier": 4
+  },
+  {
+   "answer": "Boult",
+   "tier": 4
+  },
+  {
+   "answer": "Antenor",
+   "tier": 4
+  },
+  {
+   "answer": "Calchas",
+   "tier": 4
+  },
+  {
+   "answer": "Deiphobus",
+   "tier": 4
+  },
+  {
+   "answer": "Helenus",
+   "tier": 4
+  },
+  {
+   "answer": "Boyet",
+   "tier": 4
+  },
+  {
+   "answer": "Jaquenetta",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Nathaniel",
+   "aliases": [
+    "Nathaniel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dull",
+   "aliases": [
+    "Anthony Dull",
+    "Constable Dull"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marcadé",
+   "aliases": [
+    "Mercade"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thurio",
+   "tier": 4
+  },
+  {
+   "answer": "Lucetta",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Eglamour",
+   "aliases": [
+    "Eglamour"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lafew",
+   "aliases": [
+    "Lafeu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lavatch",
+   "aliases": [
+    "Lavache"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pirithous",
+   "tier": 4
+  },
+  {
+   "answer": "Jailer's Daughter",
+   "aliases": [
+    "Gaoler's Daughter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Edward III",
+   "aliases": [
+    "King Edward III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Prince",
+   "aliases": [
+    "Edward the Black Prince"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Countess of Salisbury",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas More",
+   "aliases": [
+    "Sir Thomas More"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lady Mortimer",
+   "tier": 4
+  },
+  {
+   "answer": "Fulvia",
+   "tier": 4
+  },
+  {
+   "answer": "Duke of Milan",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Philippa",
+   "aliases": [
+    "Philippa",
+    "Philippa of Hainault"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Doctor",
+   "aliases": [
+    "Doctor of Physic",
+    "Scottish Doctor",
+    "English Doctor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Watch",
+   "aliases": [
+    "Watchmen",
+    "Watchman",
+    "First Watchman",
+    "Second Watchman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Fairy",
+   "aliases": [
+    "First Fairy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prologue",
+   "aliases": [
+    "Epilogue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Voltemand",
+   "aliases": [
+    "Voltimand"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cornelius",
+   "tier": 5
+  },
+  {
+   "answer": "Lucianus",
+   "tier": 5
+  },
+  {
+   "answer": "Gonzago",
+   "aliases": [
+    "Duke Gonzago"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paddock",
+   "tier": 5
+  },
+  {
+   "answer": "Abraham",
+   "tier": 5
+  },
+  {
+   "answer": "Potpan",
+   "tier": 5
+  },
+  {
+   "answer": "Susan",
+   "tier": 5
+  },
+  {
+   "answer": "Wall",
+   "tier": 5
+  },
+  {
+   "answer": "Moonshine",
+   "tier": 5
+  },
+  {
+   "answer": "Lion",
+   "tier": 5
+  },
+  {
+   "answer": "The Changeling Boy",
+   "aliases": [
+    "Indian Boy",
+    "The Changeling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Claribel",
+   "tier": 5
+  },
+  {
+   "answer": "Barbary",
+   "tier": 5
+  },
+  {
+   "answer": "Curan",
+   "tier": 5
+  },
+  {
+   "answer": "Strato",
+   "tier": 5
+  },
+  {
+   "answer": "Popilius Lena",
+   "aliases": [
+    "Popilius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Publius",
+   "tier": 5
+  },
+  {
+   "answer": "Volumnius",
+   "tier": 5
+  },
+  {
+   "answer": "Lucilius",
+   "tier": 5
+  },
+  {
+   "answer": "Young Cato",
+   "aliases": [
+    "Cato"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clitus",
+   "tier": 5
+  },
+  {
+   "answer": "Varro",
+   "tier": 5
+  },
+  {
+   "answer": "Dardanius",
+   "tier": 5
+  },
+  {
+   "answer": "Leonardo",
+   "tier": 5
+  },
+  {
+   "answer": "Leah",
+   "tier": 5,
+   "lore": "Shylock's late wife, named once. Jessica swaps the turquoise ring Leah gave him for a monkey."
+  },
+  {
+   "answer": "George Seacoal",
+   "aliases": [
+    "Seacoal",
+    "Seacole"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hugh Oatcake",
+   "aliases": [
+    "Oatcake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dennis",
+   "tier": 5
+  },
+  {
+   "answer": "Curtis",
+   "tier": 5
+  },
+  {
+   "answer": "Bartholomew",
+   "tier": 5
+  },
+  {
+   "answer": "The Pedant",
+   "tier": 5
+  },
+  {
+   "answer": "Menecrates",
+   "tier": 5
+  },
+  {
+   "answer": "Proculeius",
+   "tier": 5
+  },
+  {
+   "answer": "Thidias",
+   "aliases": [
+    "Thyreus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dercetus",
+   "aliases": [
+    "Decretas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seleucus",
+   "tier": 5
+  },
+  {
+   "answer": "Silius",
+   "tier": 5
+  },
+  {
+   "answer": "Varrius",
+   "tier": 5
+  },
+  {
+   "answer": "Canidius",
+   "tier": 5
+  },
+  {
+   "answer": "Philo",
+   "tier": 5
+  },
+  {
+   "answer": "Taurus",
+   "tier": 5
+  },
+  {
+   "answer": "Archidamus",
+   "tier": 5
+  },
+  {
+   "answer": "Cleomenes",
+   "tier": 5
+  },
+  {
+   "answer": "Dion",
+   "tier": 5
+  },
+  {
+   "answer": "Luce",
+   "tier": 5
+  },
+  {
+   "answer": "Friar Thomas",
+   "tier": 5
+  },
+  {
+   "answer": "Francisca",
+   "tier": 5
+  },
+  {
+   "answer": "Kate Keepdown",
+   "tier": 5
+  },
+  {
+   "answer": "The Provost",
+   "tier": 5
+  },
+  {
+   "answer": "Davy",
+   "tier": 5
+  },
+  {
+   "answer": "Simon Shadow",
+   "aliases": [
+    "Shadow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thomas Wart",
+   "aliases": [
+    "Wart"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fang",
+   "tier": 5
+  },
+  {
+   "answer": "Snare",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Northumberland",
+   "tier": 5
+  },
+  {
+   "answer": "Coleville",
+   "aliases": [
+    "Sir John Coleville",
+    "Colville"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Morton",
+   "tier": 5
+  },
+  {
+   "answer": "Travers",
+   "tier": 5
+  },
+  {
+   "answer": "John Bates",
+   "aliases": [
+    "Bates"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexander Court",
+   "aliases": [
+    "Court"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Earl of Cambridge",
+   "aliases": [
+    "Cambridge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey",
+   "aliases": [
+    "Lord Grey",
+    "Sir Thomas Grey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bishop of Ely",
+   "aliases": [
+    "Ely"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duke of Orléans",
+   "aliases": [
+    "Orléans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bourbon",
+   "aliases": [
+    "Duke of Bourbon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Monsieur Le Fer",
+   "aliases": [
+    "Le Fer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rambures",
+   "tier": 5
+  },
+  {
+   "answer": "Grandpré",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Bona",
+   "aliases": [
+    "Bona"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King Lewis",
+   "aliases": [
+    "Lewis XI",
+    "Louis XI"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Basset",
+   "tier": 5
+  },
+  {
+   "answer": "Reignier",
+   "aliases": [
+    "René"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alençon",
+   "aliases": [
+    "Duke of Alençon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bastard of Orléans",
+   "tier": 5
+  },
+  {
+   "answer": "Simpcox",
+   "aliases": [
+    "Saunder Simpcox"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Margery Jourdain",
+   "aliases": [
+    "Jourdain",
+    "Jourdan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roger Bolingbroke",
+   "tier": 5
+  },
+  {
+   "answer": "Lord Saye",
+   "aliases": [
+    "Lord Say",
+    "Saye",
+    "Say"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alexander Iden",
+   "aliases": [
+    "Iden"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peter Thump",
+   "aliases": [
+    "Thump"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thomas Horner",
+   "aliases": [
+    "Horner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Walter Whitmore",
+   "aliases": [
+    "Whitmore"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir William Lucy",
+   "aliases": [
+    "Lucy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surrey",
+   "aliases": [
+    "Earl of Surrey",
+    "Duke of Surrey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oxford",
+   "aliases": [
+    "Earl of Oxford"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Christopher Urswick",
+   "aliases": [
+    "Urswick"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tressel",
+   "tier": 5
+  },
+  {
+   "answer": "Berkeley",
+   "tier": 5
+  },
+  {
+   "answer": "Duchess of Gloucester",
+   "tier": 5
+  },
+  {
+   "answer": "Abbot of Westminster",
+   "tier": 5
+  },
+  {
+   "answer": "Willoughby",
+   "tier": 5
+  },
+  {
+   "answer": "Fitzwater",
+   "tier": 5
+  },
+  {
+   "answer": "Melun",
+   "aliases": [
+    "Count Melun"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pembroke",
+   "aliases": [
+    "Earl of Pembroke"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Essex",
+   "aliases": [
+    "Earl of Essex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Bigot",
+   "aliases": [
+    "Bigot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peter of Pomfret",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Faulconbridge",
+   "tier": 5
+  },
+  {
+   "answer": "Robert Faulconbridge",
+   "tier": 5
+  },
+  {
+   "answer": "James Gurney",
+   "aliases": [
+    "Gurney"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chatillon",
+   "tier": 5
+  },
+  {
+   "answer": "Capuchius",
+   "aliases": [
+    "Capucius",
+    "Chapuys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Sands",
+   "aliases": [
+    "Sands",
+    "Sandys"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guildford",
+   "aliases": [
+    "Sir Henry Guildford"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abergavenny",
+   "tier": 5
+  },
+  {
+   "answer": "Old Lady",
+   "tier": 5
+  },
+  {
+   "answer": "Patience",
+   "tier": 5
+  },
+  {
+   "answer": "Doctor Butts",
+   "aliases": [
+    "Butts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Young Martius",
+   "tier": 5
+  },
+  {
+   "answer": "Nicanor",
+   "tier": 5
+  },
+  {
+   "answer": "Phrynia",
+   "tier": 5
+  },
+  {
+   "answer": "Timandra",
+   "tier": 5
+  },
+  {
+   "answer": "Caphis",
+   "tier": 5
+  },
+  {
+   "answer": "Philotus",
+   "tier": 5
+  },
+  {
+   "answer": "Hortensius",
+   "tier": 5
+  },
+  {
+   "answer": "Flaminius",
+   "tier": 5
+  },
+  {
+   "answer": "Servilius",
+   "tier": 5
+  },
+  {
+   "answer": "Cupid",
+   "tier": 5
+  },
+  {
+   "answer": "Sicilius Leonatus",
+   "aliases": [
+    "Sicilius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Escanes",
+   "tier": 5
+  },
+  {
+   "answer": "Thaliard",
+   "tier": 5
+  },
+  {
+   "answer": "Lychorida",
+   "tier": 5
+  },
+  {
+   "answer": "Pandar",
+   "tier": 5
+  },
+  {
+   "answer": "Philemon",
+   "tier": 5
+  },
+  {
+   "answer": "Margarelon",
+   "tier": 5
+  },
+  {
+   "answer": "Alexander",
+   "tier": 5
+  },
+  {
+   "answer": "Hecuba",
+   "tier": 5
+  },
+  {
+   "answer": "Gerrold",
+   "aliases": [
+    "Gerald"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Jailer",
+   "aliases": [
+    "Gaoler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Wooer",
+   "tier": 5
+  },
+  {
+   "answer": "Valerius",
+   "tier": 5
+  },
+  {
+   "answer": "Artesius",
+   "tier": 5
+  },
+  {
+   "answer": "Three Queens",
+   "tier": 5
+  },
+  {
+   "answer": "Lodowick",
+   "tier": 5
+  },
+  {
+   "answer": "King John of France",
+   "aliases": [
+    "John of France"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Audley",
+   "aliases": [
+    "Audley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Copland",
+   "aliases": [
+    "Copland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Lincoln",
+   "aliases": [
+    "Lincoln"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Doll Williamson",
+   "tier": 5
+  },
+  {
+   "answer": "Erasmus",
+   "tier": 5
+  },
+  {
+   "answer": "Alice Arden",
+   "tier": 5
+  },
+  {
+   "answer": "Thomas Arden",
+   "aliases": [
+    "Arden"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mosby",
+   "aliases": [
+    "Mosbie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Will",
+   "tier": 5
+  },
+  {
+   "answer": "Shakebag",
+   "tier": 5
+  },
+  {
+   "answer": "Cardenio",
+   "tier": 5,
+   "lore": "Hero of a lost play by Shakespeare and John Fletcher, taken from Don Quixote. No text survives."
+  },
+  {
+   "answer": "Panthino",
+   "aliases": [
+    "Pantino"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ragozine",
+   "tier": 5
+  },
+  {
+   "answer": "Gallus",
+   "tier": 5
+  },
+  {
+   "answer": "Euphronius",
+   "tier": 5
+  },
+  {
+   "answer": "Sir Michael",
+   "tier": 5
+  },
+  {
+   "answer": "Harcourt",
+   "tier": 5
+  },
+  {
+   "answer": "Woodville",
+   "aliases": [
+    "Woodvile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir Thomas Gargrave",
+   "aliases": [
+    "Gargrave"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir William Glansdale",
+   "aliases": [
+    "Glansdale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Hume",
+   "aliases": [
+    "Hume"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Southwell",
+   "aliases": [
+    "Southwell"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Asmath",
+   "aliases": [
+    "Asnath",
+    "The Spirit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vaux",
+   "aliases": [
+    "Sir William Vaux",
+    "Sir Nicholas Vaux"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "George Bevis",
+   "aliases": [
+    "Bevis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "John Holland",
+   "aliases": [
+    "Holland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smith the Weaver",
+   "aliases": [
+    "Smith"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Michael",
+   "tier": 5
+  },
+  {
+   "answer": "Sir Humphrey Stafford",
+   "aliases": [
+    "Stafford",
+    "Humphrey Stafford"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "William Stafford",
+   "tier": 5
+  },
+  {
+   "answer": "Lord Scales",
+   "aliases": [
+    "Scales"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emmanuel",
+   "aliases": [
+    "Clerk of Chatham",
+    "Clerk of Chartham"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir John Montgomery",
+   "aliases": [
+    "Montgomery"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir John Somerville",
+   "aliases": [
+    "Somerville",
+    "Somervile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brandon",
+   "tier": 5
+  },
+  {
+   "answer": "Sir Anthony Denny",
+   "aliases": [
+    "Denny"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bishop of Lincoln",
+   "tier": 5
+  },
+  {
+   "answer": "Sir Thomas Vaughan",
+   "aliases": [
+    "Vaughan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir Walter Herbert",
+   "aliases": [
+    "Walter Herbert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cardinal Bourchier",
+   "aliases": [
+    "Bourchier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Mayor of London",
+   "aliases": [
+    "Lord Mayor",
+    "Mayor of London"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Simon Catling",
+   "tier": 5
+  },
+  {
+   "answer": "Hugh Rebeck",
+   "tier": 5
+  },
+  {
+   "answer": "James Soundpost",
+   "tier": 5
+  },
+  {
+   "answer": "Harpier",
+   "tier": 5
+  },
+  {
+   "answer": "Duke of Florence",
+   "tier": 5
+  },
+  {
+   "answer": "William Page",
+   "tier": 5
+  },
+  {
+   "answer": "Joseph",
+   "tier": 5
+  },
+  {
+   "answer": "Nicholas",
+   "tier": 5
+  },
+  {
+   "answer": "Old Fortinbras",
+   "aliases": [
+    "King Fortinbras"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macdonwald",
+   "aliases": [
+    "Macdonald"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King David",
+   "aliases": [
+    "David of Scotland",
+    "King David of Scotland",
+    "King of Scotland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Robert of Artois",
+   "aliases": [
+    "Artois"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Villiers",
+   "tier": 5
+  },
+  {
+   "answer": "Duke of Lorraine",
+   "aliases": [
+    "Lorraine",
+    "Lorrain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King of Bohemia",
+   "tier": 5
+  },
+  {
+   "answer": "Earl of Montfort",
+   "aliases": [
+    "Montfort",
+    "Mountford"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gobin de Grey",
+   "aliases": [
+    "Gobin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Charles of Normandy",
+   "aliases": [
+    "Charles, Duke of Normandy",
+    "Duke of Normandy",
+    "Prince Charles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince Philip",
+   "tier": 5
+  },
+  {
+   "answer": "Sir William Montague",
+   "aliases": [
+    "William Montague",
+    "Mountague"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Earl of Shrewsbury",
+   "aliases": [
+    "Shrewsbury"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir Thomas Palmer",
+   "aliases": [
+    "Palmer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sir Roger Cholmeley",
+   "aliases": [
+    "Sir Roger Chomley",
+    "Cholmley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Suresby",
+   "tier": 5
+  },
+  {
+   "answer": "Bishop of Rochester",
+   "aliases": [
+    "Rochester",
+    "John Fisher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "William Roper",
+   "tier": 5
+  },
+  {
+   "answer": "Lady More",
+   "tier": 5
+  },
+  {
+   "answer": "Mistress Roper",
+   "aliases": [
+    "Margaret Roper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "George Betts",
+   "aliases": [
+    "Betts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clown Betts",
+   "aliases": [
+    "Ralph Betts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Williamson",
+   "tier": 5
+  },
+  {
+   "answer": "Sherwin",
+   "tier": 5
+  },
+  {
+   "answer": "Francis de Barde",
+   "aliases": [
+    "De Barde"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caveler",
+   "tier": 5
+  },
+  {
+   "answer": "Lifter",
+   "tier": 5
+  },
+  {
+   "answer": "Smart",
+   "tier": 5
+  },
+  {
+   "answer": "Morris",
+   "tier": 5
+  },
+  {
+   "answer": "Faulkner",
+   "tier": 5
+  },
+  {
+   "answer": "Gough",
+   "tier": 5
+  },
+  {
+   "answer": "Randall",
+   "tier": 5
+  },
+  {
+   "answer": "Crofts",
+   "tier": 5
+  },
+  {
+   "answer": "Downes",
+   "tier": 5
+  },
+  {
+   "answer": "Franklin",
+   "tier": 5
+  },
+  {
+   "answer": "Clarke",
+   "tier": 5
+  },
+  {
+   "answer": "Bradshaw",
+   "tier": 5
+  },
+  {
+   "answer": "Adam Fowle",
+   "tier": 5
+  },
+  {
+   "answer": "Dick Reede",
+   "aliases": [
+    "Richard Reede",
+    "Reede"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Cheyne",
+   "aliases": [
+    "Lord Cheiny"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Bavian",
+   "tier": 5
+  },
+  {
+   "answer": "The Taborer",
+   "aliases": [
+    "Timothy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jailer's Brother",
+   "aliases": [
+    "Gaoler's Brother"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arcas",
+   "tier": 5
+  },
+  {
+   "answer": "Sennois",
+   "tier": 5
+  },
+  {
+   "answer": "Rycas",
+   "tier": 5
+  },
+  {
+   "answer": "Friz",
+   "tier": 5
+  },
+  {
+   "answer": "Maudline",
+   "tier": 5
+  },
+  {
+   "answer": "The Gentlewoman",
+   "aliases": [
+    "Waiting-Gentlewoman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Sea Captain",
+   "aliases": [
+    "Viola's Captain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Courtesan",
+   "aliases": [
+    "Courtezan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Poet",
+   "tier": 5
+  },
+  {
+   "answer": "The Painter",
+   "tier": 5
+  },
+  {
+   "answer": "The Tailor",
+   "tier": 5
+  },
+  {
+   "answer": "Graymalkin",
+   "aliases": [
+    "Greymalkin"
+   ],
+   "tier": 6,
+   "lore": "The First Witch's familiar, a grey cat never seen. In the play's first scene she answers its call: 'I come, Graymalkin!'"
+  },
+  {
+   "answer": "Setebos",
+   "tier": 6,
+   "lore": "Caliban's god, borrowed from an account of Magellan's voyage, in which Patagonians were said to call on a great devil, Setebos."
+  },
+  {
+   "answer": "Violenta",
+   "tier": 6,
+   "lore": "Named in a single stage direction of All's Well That Ends Well. She enters once and never says a word."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Anne Hathaway",
+   "reason": "Shakespeare's wife, not one of his characters."
+  },
+  {
+   "answer": "William Shakespeare",
+   "aliases": [
+    "Shakespeare",
+    "The Bard",
+    "Will Shakespeare",
+    "Bard of Avon",
+    "Will"
+   ],
+   "reason": "The playwright himself. Tradition says he acted in his plays, but he isn't a character."
+  },
+  {
+   "answer": "Romeo and Juliet",
+   "aliases": [
+    "Antony and Cleopatra",
+    "Troilus and Cressida",
+    "Pyramus and Thisbe"
+   ],
+   "reason": "That's the play. Name one of the pair."
+  },
+  {
+   "answer": "Rosencrantz and Guildenstern",
+   "reason": "Two characters, famously interchangeable. Name one."
+  },
+  {
+   "answer": "Doctor Faustus",
+   "aliases": [
+    "Faustus",
+    "Dr Faustus",
+    "Mephistopheles",
+    "Mephistophilis",
+    "Tamburlaine",
+    "Barabas"
+   ],
+   "reason": "Christopher Marlowe's, not Shakespeare's."
+  },
+  {
+   "answer": "The Duchess of Malfi",
+   "aliases": [
+    "Bosola"
+   ],
+   "reason": "John Webster's, not Shakespeare's."
+  },
+  {
+   "answer": "Volpone",
+   "reason": "Ben Jonson's fox, not Shakespeare's."
+  },
+  {
+   "answer": "Robin Hood",
+   "reason": "Not in Shakespeare, though the exiles in As You Like It live 'like the old Robin Hood of England'."
+  },
+  {
+   "answer": "King Arthur",
+   "reason": "Camelot's king never reached Shakespeare's stage."
+  },
+  {
+   "answer": "Merlin",
+   "reason": "Not a character, though Lear's Fool jokes about a prophecy Merlin will one day make."
+  },
+  {
+   "answer": "Tinker Bell",
+   "reason": "J. M. Barrie's, not Shakespeare's."
+  },
+  {
+   "answer": "Venus",
+   "aliases": [
+    "Adonis",
+    "Lucrece"
+   ],
+   "reason": "From one of his long poems, not a play."
+  },
+  {
+   "answer": "Dark Lady",
+   "aliases": [
+    "Fair Youth",
+    "Rival Poet"
+   ],
+   "reason": "From the Sonnets, not the plays."
+  },
+  {
+   "answer": "Richard Burbage",
+   "aliases": [
+    "Burbage"
+   ],
+   "reason": "The actor who first played Hamlet, Lear and Othello. Not a character."
+  },
+  {
+   "answer": "Will Kemp",
+   "aliases": [
+    "Kemp",
+    "William Kempe",
+    "Kempe"
+   ],
+   "reason": "The star comic actor of Shakespeare's company. An actor, not a character."
+  },
+  {
+   "answer": "King",
+   "aliases": [
+    "Queen",
+    "Prince"
+   ],
+   "reason": "Just a title, and Shakespeare crowned dozens. Add a name."
+  },
+  {
+   "answer": "Duke",
+   "aliases": [
+    "Lord",
+    "Lady",
+    "Earl",
+    "Duchess"
+   ],
+   "reason": "Just a title, and Shakespeare has dozens. Add a name or a place."
+  },
+  {
+   "answer": "Mrs Malaprop",
+   "aliases": [
+    "Malaprop"
+   ],
+   "reason": "Sheridan's word-mangler, from The Rivals, 1775."
+  },
+  {
+   "answer": "Cyrano de Bergerac",
+   "aliases": [
+    "Cyrano"
+   ],
+   "reason": "Edmond Rostand's swordsman with the famous nose, from 1897."
+  },
+  {
+   "answer": "Eliza Doolittle",
+   "reason": "Shaw's flower girl, from Pygmalion."
+  },
+  {
+   "answer": "Don Quixote",
+   "aliases": [
+    "Sancho Panza"
+   ],
+   "reason": "Cervantes's, not Shakespeare's."
+  },
+  {
+   "answer": "Faust",
+   "reason": "Goethe's, and Marlowe's before him. Never Shakespeare's."
+  },
+  {
+   "answer": "James I",
+   "aliases": [
+    "King James",
+    "James VI"
+   ],
+   "reason": "The king of his later years, but never a character in a play."
+  },
+  {
+   "answer": "Messenger",
+   "aliases": [
+    "Herald",
+    "Servant",
+    "Soldier",
+    "Citizen",
+    "Gentleman",
+    "Officer",
+    "Attendant",
+    "Senator",
+    "Guard"
+   ],
+   "reason": "A nameless walk-on found in dozens of plays. Name a character."
+  },
+  {
+   "answer": "Nero",
+   "aliases": [
+    "Herod"
+   ],
+   "reason": "Named in passing, never on stage."
+  },
+  {
+   "answer": "Susanna Hall",
+   "aliases": [
+    "Judith Shakespeare",
+    "Susanna Shakespeare",
+    "Judith Quiney"
+   ],
+   "reason": "Shakespeare's daughter, not one of his characters."
+  },
+  {
+   "answer": "Edward Alleyn",
+   "aliases": [
+    "Alleyn"
+   ],
+   "reason": "The rival company's star, famous for Marlowe's heroes. An actor, not a character."
+  },
+  {
+   "answer": "Richard I",
+   "aliases": [
+    "King Richard I",
+    "Richard the Lionheart",
+    "Richard the Lionhearted",
+    "Richard Coeur de Lion",
+    "Coeur de Lion"
+   ],
+   "reason": "Richard the Lionheart is only mentioned, never seen. Check the number."
+  },
+  {
+   "answer": "The Tempest",
+   "aliases": [
+    "Twelfth Night",
+    "A Midsummer Night's Dream",
+    "Much Ado About Nothing",
+    "Much Ado",
+    "As You Like It",
+    "The Merchant of Venice",
+    "The Taming of the Shrew",
+    "The Winter's Tale",
+    "Measure for Measure",
+    "The Comedy of Errors",
+    "Love's Labour's Lost",
+    "All's Well That Ends Well",
+    "The Merry Wives of Windsor",
+    "The Two Gentlemen of Verona",
+    "The Two Noble Kinsmen"
+   ],
+   "reason": "A play, not a person. Name someone in it."
+  },
+  {
+   "answer": "Beatrice and Benedick",
+   "aliases": [
+    "Macbeth and Lady Macbeth",
+    "Montague and Capulet",
+    "Montagues and Capulets",
+    "Capulet and Montague",
+    "Capulets and Montagues",
+    "Oberon and Titania",
+    "Hermia and Lysander",
+    "Helena and Demetrius",
+    "Othello and Desdemona",
+    "Hamlet and Ophelia",
+    "Goneril and Regan",
+    "Viola and Sebastian"
+   ],
+   "reason": "Two characters. Name one of them."
+  },
+  {
+   "answer": "Simba",
+   "aliases": [
+    "Mufasa",
+    "Pumbaa"
+   ],
+   "reason": "Disney borrowed the plot from Hamlet, but the animals are its own."
+  },
+  {
+   "answer": "Frankenstein",
+   "aliases": [
+    "Dracula",
+    "Sherlock Holmes",
+    "Ebenezer Scrooge",
+    "Harry Potter",
+    "Mr Darcy",
+    "Elizabeth Bennet",
+    "Heathcliff",
+    "Peter Pan",
+    "Oliver Twist",
+    "Jane Eyre",
+    "Dorian Gray",
+    "Captain Ahab",
+    "Huckleberry Finn",
+    "Jay Gatsby",
+    "Atticus Finch"
+   ],
+   "reason": "From a later book, not a Shakespeare play."
+  },
+  {
+   "answer": "Oedipus",
+   "aliases": [
+    "Medea",
+    "Electra",
+    "Beowulf"
+   ],
+   "reason": "From a much older story, not a Shakespeare play."
+  },
+  {
+   "answer": "Kenneth Branagh",
+   "aliases": [
+    "Branagh",
+    "Laurence Olivier",
+    "Ian McKellen",
+    "Judi Dench",
+    "David Tennant",
+    "Leonardo DiCaprio",
+    "Claire Danes",
+    "Benedict Cumberbatch",
+    "Tom Hiddleston",
+    "Denzel Washington",
+    "John Gielgud",
+    "Patrick Stewart",
+    "Mel Gibson",
+    "Orson Welles"
+   ],
+   "reason": "An actor who has played his characters, not one of them."
+  },
+  {
+   "answer": "Christopher Marlowe",
+   "aliases": [
+    "Marlowe",
+    "Kit Marlowe",
+    "Ben Jonson",
+    "Jonson",
+    "Thomas Kyd",
+    "John Fletcher",
+    "Thomas Middleton",
+    "Francis Bacon"
+   ],
+   "reason": "A fellow playwright, not a character."
+  },
+  {
+   "answer": "Stratford-upon-Avon",
+   "aliases": [
+    "Stratford",
+    "Globe Theatre",
+    "The Globe",
+    "Elsinore",
+    "Birnam Wood",
+    "Dunsinane",
+    "Forest of Arden",
+    "Illyria"
+   ],
+   "reason": "A place, not a person."
+  }
+ ],
+ "section": "Word play"
+}

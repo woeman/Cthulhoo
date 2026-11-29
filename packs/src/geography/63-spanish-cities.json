@@ -1,0 +1,759 @@
+{
+ "id": "geography-spanish-cities",
+ "text": "Name a city or town in Spain.",
+ "category": "geography",
+ "flavor": "Siesta heat, orange trees, bells at dusk. Off the coast, the old galleons still lie listening.",
+ "rules": "Any city or town in Spain, its islands or its North African enclaves, by its Spanish, regional or English name.",
+ "answers": [
+  {
+   "answer": "Madrid",
+   "tier": 1
+  },
+  {
+   "answer": "Barcelona",
+   "aliases": [
+    "Barca",
+    "Barthelona"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seville",
+   "aliases": [
+    "Sevilla",
+    "Sevile"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Valencia",
+   "tier": 1
+  },
+  {
+   "answer": "Malaga",
+   "tier": 1
+  },
+  {
+   "answer": "Ibiza",
+   "aliases": [
+    "Eivissa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Granada",
+   "tier": 1
+  },
+  {
+   "answer": "Bilbao",
+   "tier": 1
+  },
+  {
+   "answer": "Pamplona",
+   "tier": 2
+  },
+  {
+   "answer": "San Sebastián",
+   "aliases": [
+    "Donostia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toledo",
+   "tier": 2
+  },
+  {
+   "answer": "Córdoba",
+   "aliases": [
+    "Cordova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salamanca",
+   "tier": 2
+  },
+  {
+   "answer": "Zaragoza",
+   "aliases": [
+    "Saragossa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alicante",
+   "tier": 2
+  },
+  {
+   "answer": "Benidorm",
+   "tier": 2
+  },
+  {
+   "answer": "Marbella",
+   "tier": 2
+  },
+  {
+   "answer": "Torremolinos",
+   "tier": 2
+  },
+  {
+   "answer": "Palma",
+   "aliases": [
+    "Palma de Mallorca",
+    "Palma de Majorca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cádiz",
+   "tier": 2
+  },
+  {
+   "answer": "Santiago de Compostela",
+   "aliases": [
+    "Santiago"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Segovia",
+   "tier": 2
+  },
+  {
+   "answer": "Ronda",
+   "tier": 2
+  },
+  {
+   "answer": "Murcia",
+   "tier": 2
+  },
+  {
+   "answer": "Valladolid",
+   "tier": 2
+  },
+  {
+   "answer": "Santander",
+   "tier": 2
+  },
+  {
+   "answer": "Oviedo",
+   "tier": 2
+  },
+  {
+   "answer": "Gijón",
+   "tier": 2
+  },
+  {
+   "answer": "A Coruña",
+   "aliases": [
+    "La Coruña",
+    "Corunna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vigo",
+   "tier": 2
+  },
+  {
+   "answer": "León",
+   "tier": 2
+  },
+  {
+   "answer": "Burgos",
+   "tier": 2
+  },
+  {
+   "answer": "Girona",
+   "aliases": [
+    "Gerona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarragona",
+   "tier": 2
+  },
+  {
+   "answer": "Las Palmas",
+   "aliases": [
+    "Las Palmas de Gran Canaria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santa Cruz de Tenerife",
+   "aliases": [
+    "Santa Cruz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magaluf",
+   "tier": 2
+  },
+  {
+   "answer": "Mahón",
+   "aliases": [
+    "Maó"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avila",
+   "tier": 2
+  },
+  {
+   "answer": "Jerez",
+   "aliases": [
+    "Jerez de la Frontera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Almería",
+   "tier": 3
+  },
+  {
+   "answer": "Huelva",
+   "tier": 3
+  },
+  {
+   "answer": "Jaén",
+   "tier": 3
+  },
+  {
+   "answer": "Nerja",
+   "tier": 3
+  },
+  {
+   "answer": "Estepona",
+   "tier": 3
+  },
+  {
+   "answer": "Fuengirola",
+   "tier": 3
+  },
+  {
+   "answer": "Mijas",
+   "tier": 3
+  },
+  {
+   "answer": "Algeciras",
+   "tier": 3
+  },
+  {
+   "answer": "Tarifa",
+   "tier": 3
+  },
+  {
+   "answer": "Antequera",
+   "tier": 3
+  },
+  {
+   "answer": "Úbeda",
+   "tier": 3
+  },
+  {
+   "answer": "Baeza",
+   "tier": 3
+  },
+  {
+   "answer": "Cartagena",
+   "tier": 3
+  },
+  {
+   "answer": "Lorca",
+   "tier": 3
+  },
+  {
+   "answer": "Elche",
+   "aliases": [
+    "Elx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benicàssim",
+   "tier": 3
+  },
+  {
+   "answer": "Castellón",
+   "aliases": [
+    "Castelló"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sitges",
+   "tier": 3
+  },
+  {
+   "answer": "Lloret de Mar",
+   "tier": 3
+  },
+  {
+   "answer": "Tossa de Mar",
+   "tier": 3
+  },
+  {
+   "answer": "Figueres",
+   "aliases": [
+    "Figueras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cadaqués",
+   "tier": 3
+  },
+  {
+   "answer": "Lleida",
+   "aliases": [
+    "Lérida"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reus",
+   "tier": 3
+  },
+  {
+   "answer": "Montserrat",
+   "tier": 3
+  },
+  {
+   "answer": "Badalona",
+   "tier": 3
+  },
+  {
+   "answer": "Sabadell",
+   "tier": 3
+  },
+  {
+   "answer": "Terrassa",
+   "tier": 3
+  },
+  {
+   "answer": "Huesca",
+   "tier": 3
+  },
+  {
+   "answer": "Teruel",
+   "tier": 3
+  },
+  {
+   "answer": "Logroño",
+   "tier": 3
+  },
+  {
+   "answer": "Vitoria",
+   "aliases": [
+    "Vitoria-Gasteiz",
+    "Gasteiz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guernica",
+   "aliases": [
+    "Gernika"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuenca",
+   "tier": 3
+  },
+  {
+   "answer": "Guadalajara",
+   "tier": 3
+  },
+  {
+   "answer": "Albacete",
+   "tier": 3
+  },
+  {
+   "answer": "Ciudad Real",
+   "tier": 3
+  },
+  {
+   "answer": "Mérida",
+   "tier": 3
+  },
+  {
+   "answer": "Cáceres",
+   "tier": 3
+  },
+  {
+   "answer": "Badajoz",
+   "tier": 3
+  },
+  {
+   "answer": "Trujillo",
+   "tier": 3
+  },
+  {
+   "answer": "Zamora",
+   "tier": 3
+  },
+  {
+   "answer": "Palencia",
+   "tier": 3
+  },
+  {
+   "answer": "Soria",
+   "tier": 3
+  },
+  {
+   "answer": "Lugo",
+   "tier": 3
+  },
+  {
+   "answer": "Ourense",
+   "aliases": [
+    "Orense"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pontevedra",
+   "tier": 3
+  },
+  {
+   "answer": "Ferrol",
+   "tier": 3
+  },
+  {
+   "answer": "Ceuta",
+   "tier": 3
+  },
+  {
+   "answer": "Melilla",
+   "tier": 3
+  },
+  {
+   "answer": "Arrecife",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto del Carmen",
+   "tier": 3
+  },
+  {
+   "answer": "Corralejo",
+   "tier": 3
+  },
+  {
+   "answer": "Maspalomas",
+   "tier": 3
+  },
+  {
+   "answer": "Playa de las Américas",
+   "tier": 3
+  },
+  {
+   "answer": "Los Cristianos",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto de la Cruz",
+   "tier": 3
+  },
+  {
+   "answer": "Alcúdia",
+   "tier": 3
+  },
+  {
+   "answer": "Sóller",
+   "tier": 3
+  },
+  {
+   "answer": "Ciutadella",
+   "tier": 3
+  },
+  {
+   "answer": "San Antonio",
+   "aliases": [
+    "Sant Antoni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aranjuez",
+   "tier": 3
+  },
+  {
+   "answer": "El Escorial",
+   "aliases": [
+    "San Lorenzo de El Escorial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alcalá de Henares",
+   "tier": 3
+  },
+  {
+   "answer": "Getafe",
+   "tier": 3
+  },
+  {
+   "answer": "Móstoles",
+   "tier": 3
+  },
+  {
+   "answer": "Leganés",
+   "tier": 3
+  },
+  {
+   "answer": "Villarreal",
+   "aliases": [
+    "Vila-real"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gandia",
+   "tier": 3
+  },
+  {
+   "answer": "Dénia",
+   "tier": 3
+  },
+  {
+   "answer": "Jávea",
+   "aliases": [
+    "Xàbia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calpe",
+   "aliases": [
+    "Calp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torrevieja",
+   "tier": 3
+  },
+  {
+   "answer": "Altea",
+   "tier": 3
+  },
+  {
+   "answer": "Ponferrada",
+   "tier": 4
+  },
+  {
+   "answer": "Astorga",
+   "tier": 4
+  },
+  {
+   "answer": "Sigüenza",
+   "tier": 4
+  },
+  {
+   "answer": "Tordesillas",
+   "tier": 4
+  },
+  {
+   "answer": "Medina del Campo",
+   "tier": 4
+  },
+  {
+   "answer": "Plasencia",
+   "tier": 4
+  },
+  {
+   "answer": "Zafra",
+   "tier": 4
+  },
+  {
+   "answer": "Linares",
+   "tier": 4
+  },
+  {
+   "answer": "Écija",
+   "tier": 4
+  },
+  {
+   "answer": "Osuna",
+   "tier": 4
+  },
+  {
+   "answer": "Carmona",
+   "tier": 4
+  },
+  {
+   "answer": "Arcos de la Frontera",
+   "tier": 4
+  },
+  {
+   "answer": "Sanlúcar de Barrameda",
+   "tier": 4
+  },
+  {
+   "answer": "El Puerto de Santa María",
+   "aliases": [
+    "Puerto de Santa Maria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vejer de la Frontera",
+   "aliases": [
+    "Vejer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Frigiliana",
+   "tier": 4
+  },
+  {
+   "answer": "Setenil de las Bodegas",
+   "aliases": [
+    "Setenil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guadix",
+   "tier": 4
+  },
+  {
+   "answer": "Motril",
+   "tier": 4
+  },
+  {
+   "answer": "Calatayud",
+   "tier": 4
+  },
+  {
+   "answer": "Tudela",
+   "tier": 4
+  },
+  {
+   "answer": "Olite",
+   "tier": 4
+  },
+  {
+   "answer": "Jaca",
+   "tier": 4
+  },
+  {
+   "answer": "Ripoll",
+   "tier": 4
+  },
+  {
+   "answer": "Vic",
+   "tier": 4
+  },
+  {
+   "answer": "Manresa",
+   "tier": 4
+  },
+  {
+   "answer": "Mataró",
+   "tier": 4
+  },
+  {
+   "answer": "Alcoy",
+   "aliases": [
+    "Alcoi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xàtiva",
+   "aliases": [
+    "Játiva"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orihuela",
+   "tier": 4
+  },
+  {
+   "answer": "Requena",
+   "tier": 4
+  },
+  {
+   "answer": "Haro",
+   "tier": 4
+  },
+  {
+   "answer": "Comillas",
+   "tier": 4
+  },
+  {
+   "answer": "Santillana del Mar",
+   "tier": 4
+  },
+  {
+   "answer": "Cangas de Onís",
+   "tier": 4
+  },
+  {
+   "answer": "Avilés",
+   "tier": 4
+  },
+  {
+   "answer": "Betanzos",
+   "tier": 4
+  },
+  {
+   "answer": "Ribadeo",
+   "tier": 4
+  },
+  {
+   "answer": "Buñol",
+   "tier": 6,
+   "lore": "A small town near Valencia that hosts La Tomatina each August, when crowds pelt each other with over 100 tonnes of overripe tomatoes."
+  },
+  {
+   "answer": "Albarracín",
+   "tier": 6,
+   "lore": "A pink-walled medieval town perched above a river gorge in Teruel, often called one of the most beautiful villages in Spain."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "Spain",
+    "España",
+    "Catalonia",
+    "Andalusia",
+    "Mallorca",
+    "Majorca",
+    "Tenerife",
+    "Lanzarote",
+    "Costa del Sol",
+    "Basque Country"
+   ],
+   "reason": "That is a region or an island. Which city or town?"
+  },
+  {
+   "answer": "Gibraltar",
+   "reason": "A British overseas territory on the Spanish coast, not a Spanish town."
+  },
+  {
+   "answer": "Andorra",
+   "aliases": [
+    "Lisbon",
+    "Porto",
+    "Mexico City",
+    "Buenos Aires"
+   ],
+   "reason": "That is not in Spain."
+  }
+ ],
+ "section": "World"
+}

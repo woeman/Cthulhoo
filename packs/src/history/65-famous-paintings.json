@@ -1,0 +1,1816 @@
+{
+ "id": "history-famous-paintings",
+ "text": "Name a famous painting.",
+ "category": "culture",
+ "flavor": "Oils, frames and eyes that follow you. The deep keeps a gallery of things that sank on the way to auction.",
+ "rules": "Any well-known painting, by its title or the name it is commonly known by.",
+ "answers": [
+  {
+   "answer": "Mona Lisa",
+   "aliases": [
+    "La Gioconda",
+    "La Joconde",
+    "Mona Liza",
+    "Gioconda",
+    "Joconde",
+    "Portrait of Lisa Gherardini"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Starry Night",
+   "aliases": [
+    "Starry Starry Night",
+    "The Starry Night Van Gogh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Scream",
+   "aliases": [
+    "Scream by Munch",
+    "Munch's Scream",
+    "The Cry",
+    "Skrik"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Last Supper",
+   "aliases": [
+    "Il Cenacolo",
+    "L'Ultima Cena",
+    "Ultima Cena"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Girl with a Pearl Earring",
+   "aliases": [
+    "Girl with the Pearl Earring",
+    "Pearl Earring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunflowers",
+   "aliases": [
+    "Van Gogh's Sunflowers",
+    "Vase with Fifteen Sunflowers",
+    "Twelve Sunflowers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Birth of Venus",
+   "tier": 2
+  },
+  {
+   "answer": "The Persistence of Memory",
+   "aliases": [
+    "Melting clocks",
+    "Soft watches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Creation of Adam",
+   "aliases": [
+    "Sistine Chapel ceiling",
+    "Sistine Chapel",
+    "Creation of Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guernica",
+   "tier": 2
+  },
+  {
+   "answer": "The Night Watch",
+   "tier": 2
+  },
+  {
+   "answer": "American Gothic",
+   "tier": 2
+  },
+  {
+   "answer": "The Kiss",
+   "tier": 2
+  },
+  {
+   "answer": "Water Lilies",
+   "aliases": [
+    "Nymphéas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Great Wave off Kanagawa",
+   "aliases": [
+    "The Great Wave",
+    "Under the Wave off Kanagawa",
+    "Kanagawa wave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Las Meninas",
+   "tier": 2
+  },
+  {
+   "answer": "The Garden of Earthly Delights",
+   "aliases": [
+    "Garden of Delights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nighthawks",
+   "tier": 2
+  },
+  {
+   "answer": "Whistler's Mother",
+   "aliases": [
+    "Arrangement in Grey and Black",
+    "Arrangement in Grey and Black No. 1",
+    "Portrait of the Artist's Mother"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Impression, Sunrise",
+   "tier": 2
+  },
+  {
+   "answer": "The Arnolfini Portrait",
+   "aliases": [
+    "Arnolfini Wedding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Son of Man",
+   "tier": 2
+  },
+  {
+   "answer": "Liberty Leading the People",
+   "aliases": [
+    "La Liberté guidant le peuple",
+    "Liberty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Raft of the Medusa",
+   "tier": 2
+  },
+  {
+   "answer": "The School of Athens",
+   "tier": 2
+  },
+  {
+   "answer": "The Hay Wain",
+   "tier": 2
+  },
+  {
+   "answer": "The Fighting Temeraire",
+   "aliases": [
+    "The Fighting Temeraire tugged to her last berth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wanderer above the Sea of Fog",
+   "aliases": [
+    "Wanderer Above the Mists",
+    "The Wanderer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Campbell's Soup Cans",
+   "aliases": [
+    "Soup Cans",
+    "Campbell's Soup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marilyn Diptych",
+   "aliases": [
+    "Marilyn Monroe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Les Demoiselles d'Avignon",
+   "aliases": [
+    "Demoiselles d'Avignon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A Sunday Afternoon on the Island of La Grande Jatte",
+   "aliases": [
+    "A Sunday on La Grande Jatte",
+    "La Grande Jatte",
+    "Sunday Afternoon",
+    "Grande Jatte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Third of May 1808",
+   "aliases": [
+    "The Third of May"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saturn Devouring His Son",
+   "tier": 2
+  },
+  {
+   "answer": "The Ambassadors",
+   "tier": 2
+  },
+  {
+   "answer": "Café Terrace at Night",
+   "tier": 2
+  },
+  {
+   "answer": "The Potato Eaters",
+   "tier": 2
+  },
+  {
+   "answer": "Bedroom in Arles",
+   "aliases": [
+    "The Bedroom",
+    "Van Gogh's Bedroom",
+    "Vincent's Bedroom in Arles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheatfield with Crows",
+   "tier": 2
+  },
+  {
+   "answer": "Self-Portrait with Bandaged Ear",
+   "tier": 2
+  },
+  {
+   "answer": "Olympia",
+   "tier": 2
+  },
+  {
+   "answer": "Luncheon on the Grass",
+   "aliases": [
+    "Le Déjeuner sur l'herbe",
+    "Dejeuner sur l'herbe",
+    "Picnic on the grass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A Bar at the Folies-Bergère",
+   "tier": 2
+  },
+  {
+   "answer": "Dance at Le Moulin de la Galette",
+   "aliases": [
+    "Bal du moulin de la Galette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luncheon of the Boating Party",
+   "tier": 3
+  },
+  {
+   "answer": "The Card Players",
+   "tier": 3
+  },
+  {
+   "answer": "Christina's World",
+   "tier": 3
+  },
+  {
+   "answer": "The Treachery of Images",
+   "aliases": [
+    "Ceci n'est pas une pipe",
+    "This is not a pipe",
+    "The pipe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Gleaners",
+   "tier": 3
+  },
+  {
+   "answer": "The Angelus",
+   "tier": 3
+  },
+  {
+   "answer": "Ophelia",
+   "tier": 3
+  },
+  {
+   "answer": "The Lady of Shalott",
+   "tier": 3
+  },
+  {
+   "answer": "The Nightmare",
+   "tier": 3
+  },
+  {
+   "answer": "Primavera",
+   "tier": 3
+  },
+  {
+   "answer": "Judith Slaying Holofernes",
+   "tier": 3
+  },
+  {
+   "answer": "The Tower of Babel",
+   "tier": 3
+  },
+  {
+   "answer": "Netherlandish Proverbs",
+   "tier": 3
+  },
+  {
+   "answer": "Hunters in the Snow",
+   "tier": 3
+  },
+  {
+   "answer": "The Swing",
+   "tier": 3
+  },
+  {
+   "answer": "Napoleon Crossing the Alps",
+   "tier": 3
+  },
+  {
+   "answer": "The Death of Marat",
+   "tier": 3
+  },
+  {
+   "answer": "Washington Crossing the Delaware",
+   "tier": 3
+  },
+  {
+   "answer": "Composition with Red, Blue and Yellow",
+   "aliases": [
+    "Mondrian composition",
+    "Composition II in Red, Blue, and Yellow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "No. 5, 1948",
+   "aliases": [
+    "Number 5"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Poles",
+   "tier": 3
+  },
+  {
+   "answer": "Portrait of Adele Bloch-Bauer I",
+   "aliases": [
+    "Adele Bloch-Bauer",
+    "Woman in Gold",
+    "Lady in Gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Two Fridas",
+   "tier": 3
+  },
+  {
+   "answer": "Self-Portrait with Thorn Necklace and Hummingbird",
+   "tier": 3
+  },
+  {
+   "answer": "Whaam!",
+   "tier": 3
+  },
+  {
+   "answer": "Dogs Playing Poker",
+   "aliases": [
+    "A Friend in Need",
+    "Dogs playing cards",
+    "Poker dogs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salvator Mundi",
+   "tier": 3
+  },
+  {
+   "answer": "The Laughing Cavalier",
+   "tier": 3
+  },
+  {
+   "answer": "Flaming June",
+   "tier": 3
+  },
+  {
+   "answer": "The Blue Boy",
+   "tier": 3
+  },
+  {
+   "answer": "The Milkmaid",
+   "tier": 3
+  },
+  {
+   "answer": "View of Delft",
+   "tier": 3
+  },
+  {
+   "answer": "Shearing the Rams",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Summer, Eaglemont",
+   "aliases": [
+    "Golden Summer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A Break Away!",
+   "tier": 3
+  },
+  {
+   "answer": "The Pioneer",
+   "tier": 3
+  },
+  {
+   "answer": "Ned Kelly",
+   "aliases": [
+    "Kelly series"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Down on His Luck",
+   "tier": 3
+  },
+  {
+   "answer": "The Bathers",
+   "aliases": [
+    "Bathers at Asnières",
+    "The Large Bathers",
+    "Les Grandes Baigneuses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rain, Steam and Speed",
+   "tier": 3
+  },
+  {
+   "answer": "Snow Storm",
+   "aliases": [
+    "Hannibal Crossing the Alps",
+    "The Slave Ship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Isle of the Dead",
+   "tier": 3
+  },
+  {
+   "answer": "Mr and Mrs Andrews",
+   "tier": 3
+  },
+  {
+   "answer": "Boulevard Montmartre",
+   "tier": 3
+  },
+  {
+   "answer": "The Basket of Apples",
+   "tier": 3
+  },
+  {
+   "answer": "The Dream",
+   "tier": 3
+  },
+  {
+   "answer": "The Sleeping Gypsy",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger in a Tropical Storm",
+   "aliases": [
+    "Surprised!"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Old Guitarist",
+   "tier": 3
+  },
+  {
+   "answer": "Weeping Woman",
+   "tier": 3
+  },
+  {
+   "answer": "Dora Maar au Chat",
+   "tier": 3
+  },
+  {
+   "answer": "Garçon à la pipe",
+   "aliases": [
+    "Boy with a Pipe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nude Descending a Staircase",
+   "tier": 3
+  },
+  {
+   "answer": "Broadway Boogie Woogie",
+   "tier": 3
+  },
+  {
+   "answer": "The Dance",
+   "aliases": [
+    "La Danse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Snail",
+   "tier": 3
+  },
+  {
+   "answer": "Black Square",
+   "tier": 3
+  },
+  {
+   "answer": "Composition VIII",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan the Terrible and His Son Ivan",
+   "aliases": [
+    "Ivan the Terrible and His Son"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacchus",
+   "tier": 3
+  },
+  {
+   "answer": "The Calling of Saint Matthew",
+   "aliases": [
+    "Calling of St Matthew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Medusa",
+   "tier": 3
+  },
+  {
+   "answer": "Lady with an Ermine",
+   "tier": 3
+  },
+  {
+   "answer": "Ginevra de' Benci",
+   "tier": 3
+  },
+  {
+   "answer": "The Virgin of the Rocks",
+   "tier": 3
+  },
+  {
+   "answer": "Sistine Madonna",
+   "tier": 3
+  },
+  {
+   "answer": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+   "aliases": [
+    "The Anatomy Lesson",
+    "Anatomy Lesson of Dr Tulp",
+    "Dr Tulp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Jewish Bride",
+   "tier": 3
+  },
+  {
+   "answer": "Self-Portrait with Two Circles",
+   "tier": 3
+  },
+  {
+   "answer": "The Lacemaker",
+   "tier": 3
+  },
+  {
+   "answer": "The Hireling Shepherd",
+   "tier": 3
+  },
+  {
+   "answer": "The Light of the World",
+   "tier": 3
+  },
+  {
+   "answer": "Christ in the House of His Parents",
+   "tier": 3
+  },
+  {
+   "answer": "Beata Beatrix",
+   "tier": 3
+  },
+  {
+   "answer": "Proserpine",
+   "tier": 3
+  },
+  {
+   "answer": "The Sleep of Reason Produces Monsters",
+   "tier": 3
+  },
+  {
+   "answer": "The Clothed Maja",
+   "aliases": [
+    "The Nude Maja",
+    "La Maja",
+    "La maja desnuda",
+    "La maja vestida",
+    "Naked Maja"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Execution of Lady Jane Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Portrait of Madame X",
+   "aliases": [
+    "Madame X"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carnation, Lily, Lily, Rose",
+   "tier": 3
+  },
+  {
+   "answer": "Gassed",
+   "tier": 3
+  },
+  {
+   "answer": "Shot Marilyns",
+   "aliases": [
+    "Shot Sage Blue Marilyn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interchange",
+   "tier": 3
+  },
+  {
+   "answer": "Portrait of Dr. Gachet",
+   "aliases": [
+    "Dr Gachet"
+   ],
+   "tier": 6,
+   "lore": "Van Gogh painted his doctor in 1890. A century later it sold for 82.5 million dollars, the record at the time, and then vanished from view."
+  },
+  {
+   "answer": "Saint Jerome",
+   "tier": 2,
+   "aliases": [
+    "St Jerome in the Wilderness"
+   ]
+  },
+  {
+   "answer": "Annunciation",
+   "tier": 2
+  },
+  {
+   "answer": "Adoration of the Magi",
+   "tier": 2
+  },
+  {
+   "answer": "Baptism of Christ",
+   "tier": 2
+  },
+  {
+   "answer": "Vitruvian Man",
+   "tier": 2
+  },
+  {
+   "answer": "La Belle Ferronnière",
+   "tier": 2
+  },
+  {
+   "answer": "Madonna of the Rocks",
+   "tier": 2
+  },
+  {
+   "answer": "Madonna of the Yarnwinder",
+   "tier": 2
+  },
+  {
+   "answer": "The Virgin and Child with Saint Anne",
+   "tier": 2,
+   "aliases": [
+    "Virgin and Child with St Anne"
+   ]
+  },
+  {
+   "answer": "Portrait of a Musician",
+   "tier": 2
+  },
+  {
+   "answer": "Leda and the Swan",
+   "tier": 2
+  },
+  {
+   "answer": "The Sistine Chapel Last Judgment",
+   "tier": 2,
+   "aliases": [
+    "The Last Judgment",
+    "Last Judgement"
+   ]
+  },
+  {
+   "answer": "Doni Tondo",
+   "tier": 2,
+   "aliases": [
+    "Holy Family"
+   ]
+  },
+  {
+   "answer": "The Entombment",
+   "tier": 2
+  },
+  {
+   "answer": "Transfiguration",
+   "tier": 2
+  },
+  {
+   "answer": "The Marriage of the Virgin",
+   "tier": 2
+  },
+  {
+   "answer": "La Fornarina",
+   "tier": 2
+  },
+  {
+   "answer": "Portrait of Baldassare Castiglione",
+   "tier": 2
+  },
+  {
+   "answer": "Madonna of the Meadow",
+   "tier": 2
+  },
+  {
+   "answer": "Madonna della Seggiola",
+   "tier": 2
+  },
+  {
+   "answer": "Galatea",
+   "tier": 2,
+   "aliases": [
+    "The Triumph of Galatea"
+   ]
+  },
+  {
+   "answer": "Sleeping Venus",
+   "tier": 2
+  },
+  {
+   "answer": "Venus of Urbino",
+   "tier": 2
+  },
+  {
+   "answer": "Bacchus and Ariadne",
+   "tier": 2
+  },
+  {
+   "answer": "Assumption of the Virgin",
+   "tier": 2,
+   "aliases": [
+    "Assunta"
+   ]
+  },
+  {
+   "answer": "Sacred and Profane Love",
+   "tier": 2
+  },
+  {
+   "answer": "Pesaro Madonna",
+   "tier": 2
+  },
+  {
+   "answer": "Tempest",
+   "tier": 2,
+   "aliases": [
+    "La Tempesta"
+   ]
+  },
+  {
+   "answer": "Feast in the House of Levi",
+   "tier": 2
+  },
+  {
+   "answer": "The Wedding at Cana",
+   "tier": 2
+  },
+  {
+   "answer": "Paradise",
+   "tier": 2,
+   "aliases": [
+    "Il Paradiso"
+   ]
+  },
+  {
+   "answer": "The Origin of the Milky Way",
+   "tier": 2
+  },
+  {
+   "answer": "The Flagellation",
+   "tier": 2,
+   "aliases": [
+    "Flagellation of Christ"
+   ]
+  },
+  {
+   "answer": "Brera Madonna",
+   "tier": 2
+  },
+  {
+   "answer": "The Dead Christ",
+   "tier": 2,
+   "aliases": [
+    "Lamentation over the Dead Christ"
+   ]
+  },
+  {
+   "answer": "Camera degli Sposi",
+   "tier": 2
+  },
+  {
+   "answer": "Battle of San Romano",
+   "tier": 2
+  },
+  {
+   "answer": "Saint George and the Dragon",
+   "tier": 2,
+   "aliases": [
+    "St George and the Dragon"
+   ]
+  },
+  {
+   "answer": "Allegory of Good and Bad Government",
+   "tier": 2
+  },
+  {
+   "answer": "Maestà",
+   "tier": 2
+  },
+  {
+   "answer": "Ognissanti Madonna",
+   "tier": 2
+  },
+  {
+   "answer": "Scrovegni Chapel",
+   "tier": 2
+  },
+  {
+   "answer": "Kiss of Judas",
+   "tier": 2
+  },
+  {
+   "answer": "Adoration of the Lamb",
+   "tier": 2,
+   "aliases": [
+    "Ghent Altarpiece"
+   ]
+  },
+  {
+   "answer": "Descent from the Cross",
+   "tier": 2
+  },
+  {
+   "answer": "Portrait of a Man in a Red Turban",
+   "tier": 2,
+   "aliases": [
+    "Man in a Red Turban"
+   ]
+  },
+  {
+   "answer": "The Madonna of Chancellor Rolin",
+   "tier": 2
+  },
+  {
+   "answer": "Seven Deadly Sins and the Four Last Things",
+   "tier": 2
+  },
+  {
+   "answer": "The Haywain Triptych",
+   "tier": 2
+  },
+  {
+   "answer": "The Ship of Fools",
+   "tier": 2
+  },
+  {
+   "answer": "Temptation of St Anthony",
+   "tier": 2
+  },
+  {
+   "answer": "The Hay Harvest",
+   "tier": 2,
+   "aliases": [
+    "The Harvesters"
+   ]
+  },
+  {
+   "answer": "Children's Games",
+   "tier": 2
+  },
+  {
+   "answer": "The Fight Between Carnival and Lent",
+   "tier": 2
+  },
+  {
+   "answer": "Landscape with the Fall of Icarus",
+   "tier": 2,
+   "aliases": [
+    "Fall of Icarus"
+   ]
+  },
+  {
+   "answer": "The Triumph of Death",
+   "tier": 2
+  },
+  {
+   "answer": "Dulle Griet",
+   "tier": 2,
+   "aliases": [
+    "Mad Meg"
+   ]
+  },
+  {
+   "answer": "The Peasant Wedding",
+   "tier": 2
+  },
+  {
+   "answer": "The Peasant Dance",
+   "tier": 2
+  },
+  {
+   "answer": "The Blind Leading the Blind",
+   "tier": 2
+  },
+  {
+   "answer": "Melencolia I",
+   "tier": 2,
+   "aliases": [
+    "Melancholia"
+   ]
+  },
+  {
+   "answer": "Young Hare",
+   "tier": 2,
+   "aliases": [
+    "Hare"
+   ]
+  },
+  {
+   "answer": "Praying Hands",
+   "tier": 2
+  },
+  {
+   "answer": "Rhinoceros",
+   "tier": 2,
+   "aliases": [
+    "Dürer's Rhinoceros"
+   ]
+  },
+  {
+   "answer": "Isenheim Altarpiece",
+   "tier": 2
+  },
+  {
+   "answer": "Portrait of Henry VIII",
+   "tier": 2
+  },
+  {
+   "answer": "The Body of the Dead Christ in the Tomb",
+   "tier": 2
+  },
+  {
+   "answer": "The Conversion of Saint Paul",
+   "tier": 2,
+   "aliases": [
+    "Conversion on the Way to Damascus"
+   ]
+  },
+  {
+   "answer": "Supper at Emmaus",
+   "tier": 2
+  },
+  {
+   "answer": "Boy Bitten by a Lizard",
+   "tier": 2
+  },
+  {
+   "answer": "Basket of Fruit",
+   "tier": 2
+  },
+  {
+   "answer": "The Cardsharps",
+   "tier": 2
+  },
+  {
+   "answer": "The Fortune Teller",
+   "tier": 2
+  },
+  {
+   "answer": "Judith Beheading Holofernes",
+   "tier": 2
+  },
+  {
+   "answer": "David with the Head of Goliath",
+   "tier": 2
+  },
+  {
+   "answer": "The Entombment of Christ",
+   "tier": 2
+  },
+  {
+   "answer": "Death of the Virgin",
+   "tier": 2
+  },
+  {
+   "answer": "Narcissus",
+   "tier": 2
+  },
+  {
+   "answer": "Amor Vincit Omnia",
+   "tier": 2,
+   "aliases": [
+    "Victorious Cupid"
+   ]
+  },
+  {
+   "answer": "The Lute Player",
+   "tier": 2
+  },
+  {
+   "answer": "Susanna and the Elders",
+   "tier": 2
+  },
+  {
+   "answer": "Self-Portrait as the Allegory of Painting",
+   "tier": 2
+  },
+  {
+   "answer": "Ecstasy of Saint Teresa",
+   "tier": 2
+  },
+  {
+   "answer": "The Judgement of Paris",
+   "tier": 2,
+   "aliases": [
+    "Judgment of Paris"
+   ]
+  },
+  {
+   "answer": "The Three Graces",
+   "tier": 2
+  },
+  {
+   "answer": "Massacre of the Innocents",
+   "tier": 2
+  },
+  {
+   "answer": "The Elevation of the Cross",
+   "tier": 2
+  },
+  {
+   "answer": "Garden of Love",
+   "tier": 2
+  },
+  {
+   "answer": "Samson and Delilah",
+   "tier": 2
+  },
+  {
+   "answer": "Charles I at the Hunt",
+   "tier": 2
+  },
+  {
+   "answer": "Equestrian Portrait of Charles I",
+   "tier": 2
+  },
+  {
+   "answer": "Las Hilanderas",
+   "tier": 2,
+   "aliases": [
+    "The Spinners"
+   ]
+  },
+  {
+   "answer": "The Surrender of Breda",
+   "tier": 2
+  },
+  {
+   "answer": "Portrait of Innocent X",
+   "tier": 2,
+   "aliases": [
+    "Pope Innocent X"
+   ]
+  },
+  {
+   "answer": "Rokeby Venus",
+   "tier": 2,
+   "aliases": [
+    "The Toilet of Venus"
+   ]
+  },
+  {
+   "answer": "Old Woman Frying Eggs",
+   "tier": 2
+  },
+  {
+   "answer": "The Waterseller of Seville",
+   "tier": 2
+  },
+  {
+   "answer": "Christ Crucified",
+   "tier": 2
+  },
+  {
+   "answer": "The Return of the Prodigal Son",
+   "tier": 2
+  },
+  {
+   "answer": "Belshazzar's Feast",
+   "tier": 2
+  },
+  {
+   "answer": "The Storm on the Sea of Galilee",
+   "tier": 2
+  },
+  {
+   "answer": "Danaë",
+   "tier": 2
+  },
+  {
+   "answer": "The Syndics of the Drapers' Guild",
+   "tier": 2,
+   "aliases": [
+    "The Syndics"
+   ]
+  },
+  {
+   "answer": "Self-Portrait with Beret",
+   "tier": 2
+  },
+  {
+   "answer": "Aristotle with a Bust of Homer",
+   "tier": 2
+  },
+  {
+   "answer": "The Polish Rider",
+   "tier": 2
+  },
+  {
+   "answer": "Bathsheba at Her Bath",
+   "tier": 2
+  },
+  {
+   "answer": "The Goldfinch",
+   "tier": 2
+  },
+  {
+   "answer": "The Little Street",
+   "tier": 2
+  },
+  {
+   "answer": "Woman Reading a Letter",
+   "tier": 2,
+   "aliases": [
+    "Girl Reading a Letter at an Open Window"
+   ]
+  },
+  {
+   "answer": "The Art of Painting",
+   "tier": 2,
+   "aliases": [
+    "The Allegory of Painting"
+   ]
+  },
+  {
+   "answer": "The Astronomer",
+   "tier": 2
+  },
+  {
+   "answer": "The Geographer",
+   "tier": 2
+  },
+  {
+   "answer": "Woman Holding a Balance",
+   "tier": 2
+  },
+  {
+   "answer": "The Procuress",
+   "tier": 2
+  },
+  {
+   "answer": "The Music Lesson",
+   "tier": 2
+  },
+  {
+   "answer": "The Concert",
+   "tier": 2
+  },
+  {
+   "answer": "Officer and Laughing Girl",
+   "tier": 2
+  },
+  {
+   "answer": "The Love Letter",
+   "tier": 2
+  },
+  {
+   "answer": "Mistress and Maid",
+   "tier": 2
+  },
+  {
+   "answer": "Girl with a Red Hat",
+   "tier": 2
+  },
+  {
+   "answer": "The Glass of Wine",
+   "tier": 2
+  },
+  {
+   "answer": "Woman with a Pearl Necklace",
+   "tier": 2
+  },
+  {
+   "answer": "The Courtyard of a House in Delft",
+   "tier": 2
+  },
+  {
+   "answer": "The Avenue at Middelharnis",
+   "tier": 2
+  },
+  {
+   "answer": "The Jolly Drinker",
+   "tier": 2
+  },
+  {
+   "answer": "The Merry Family",
+   "tier": 2
+  },
+  {
+   "answer": "Still Life with Gilt Goblet",
+   "tier": 2
+  },
+  {
+   "answer": "The Embarkation for Cythera",
+   "tier": 2,
+   "aliases": [
+    "Pilgrimage to Cythera"
+   ]
+  },
+  {
+   "answer": "Pierrot",
+   "tier": 2,
+   "aliases": [
+    "Gilles"
+   ]
+  },
+  {
+   "answer": "The Bolt",
+   "tier": 2
+  },
+  {
+   "answer": "The Reader",
+   "tier": 2,
+   "aliases": [
+    "Young Girl Reading"
+   ]
+  },
+  {
+   "answer": "Madame de Pompadour",
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Siddons",
+   "tier": 2
+  },
+  {
+   "answer": "The Morning Walk",
+   "tier": 2
+  },
+  {
+   "answer": "The Age of Innocence",
+   "tier": 2
+  },
+  {
+   "answer": "A Rake's Progress",
+   "tier": 2
+  },
+  {
+   "answer": "Marriage A-la-Mode",
+   "tier": 2
+  },
+  {
+   "answer": "Gin Lane",
+   "tier": 2
+  },
+  {
+   "answer": "Whistlejacket",
+   "tier": 2
+  },
+  {
+   "answer": "A Philosopher Lecturing on the Orrery",
+   "tier": 2,
+   "aliases": [
+    "The Orrery"
+   ]
+  },
+  {
+   "answer": "An Experiment on a Bird in the Air Pump",
+   "tier": 2
+  },
+  {
+   "answer": "The Blue Rigi",
+   "tier": 2
+  },
+  {
+   "answer": "Ulysses Deriding Polyphemus",
+   "tier": 2
+  },
+  {
+   "answer": "Norham Castle, Sunrise",
+   "tier": 2
+  },
+  {
+   "answer": "Flatford Mill",
+   "tier": 2
+  },
+  {
+   "answer": "Salisbury Cathedral from the Bishop's Grounds",
+   "tier": 2
+  },
+  {
+   "answer": "The White Horse",
+   "tier": 2
+  },
+  {
+   "answer": "Dedham Vale",
+   "tier": 2
+  },
+  {
+   "answer": "Wivenhoe Park",
+   "tier": 2
+  },
+  {
+   "answer": "The Lock",
+   "tier": 2
+  },
+  {
+   "answer": "Ancient of Days",
+   "tier": 2
+  },
+  {
+   "answer": "The Great Red Dragon",
+   "tier": 2,
+   "aliases": [
+    "The Great Red Dragon paintings"
+   ]
+  },
+  {
+   "answer": "Newton",
+   "tier": 2
+  },
+  {
+   "answer": "The Ghost of a Flea",
+   "tier": 2
+  },
+  {
+   "answer": "Pity",
+   "tier": 2
+  },
+  {
+   "answer": "Oath of the Horatii",
+   "tier": 2
+  },
+  {
+   "answer": "The Coronation of Napoleon",
+   "tier": 2
+  },
+  {
+   "answer": "Madame Récamier",
+   "tier": 2
+  },
+  {
+   "answer": "The Intervention of the Sabine Women",
+   "tier": 2
+  },
+  {
+   "answer": "Grande Odalisque",
+   "tier": 2,
+   "aliases": [
+    "La Grande Odalisque"
+   ]
+  },
+  {
+   "answer": "The Turkish Bath",
+   "tier": 2
+  },
+  {
+   "answer": "Napoleon on his Imperial Throne",
+   "tier": 2
+  },
+  {
+   "answer": "The Valpinçon Bather",
+   "tier": 2
+  },
+  {
+   "answer": "The Death of Sardanapalus",
+   "tier": 2
+  },
+  {
+   "answer": "Women of Algiers",
+   "tier": 2
+  },
+  {
+   "answer": "Massacre at Chios",
+   "tier": 2
+  },
+  {
+   "answer": "The Barque of Dante",
+   "tier": 2
+  },
+  {
+   "answer": "The Monk by the Sea",
+   "tier": 2
+  },
+  {
+   "answer": "Chalk Cliffs on Rügen",
+   "tier": 2
+  },
+  {
+   "answer": "The Abbey in the Oakwood",
+   "tier": 2
+  },
+  {
+   "answer": "Two Men Contemplating the Moon",
+   "tier": 2
+  },
+  {
+   "answer": "The Sea of Ice",
+   "tier": 2
+  },
+  {
+   "answer": "Moonrise over the Sea",
+   "tier": 2
+  },
+  {
+   "answer": "The Death of Chatterton",
+   "tier": 2
+  },
+  {
+   "answer": "Work",
+   "tier": 2
+  },
+  {
+   "answer": "The Last of England",
+   "tier": 2
+  },
+  {
+   "answer": "The Awakening Conscience",
+   "tier": 2
+  },
+  {
+   "answer": "The Scapegoat",
+   "tier": 2
+  },
+  {
+   "answer": "Isabella and the Pot of Basil",
+   "tier": 2
+  },
+  {
+   "answer": "The Shadow of Death",
+   "tier": 2
+  },
+  {
+   "answer": "Mariana",
+   "tier": 2
+  },
+  {
+   "answer": "The Vale of Rest",
+   "tier": 2
+  },
+  {
+   "answer": "Autumn Leaves",
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 2
+  },
+  {
+   "answer": "The Boyhood of Raleigh",
+   "tier": 2
+  },
+  {
+   "answer": "Lady Godiva",
+   "tier": 2
+  },
+  {
+   "answer": "Hylas and the Nymphs",
+   "tier": 2
+  },
+  {
+   "answer": "Echo and Narcissus",
+   "tier": 2
+  },
+  {
+   "answer": "La Belle Dame sans Merci",
+   "tier": 2
+  },
+  {
+   "answer": "The Magic Circle",
+   "tier": 2
+  },
+  {
+   "answer": "Lamia",
+   "tier": 2
+  },
+  {
+   "answer": "Saint Eulalia",
+   "tier": 2
+  },
+  {
+   "answer": "Miranda – The Tempest",
+   "tier": 2
+  },
+  {
+   "answer": "The Soul of the Rose",
+   "tier": 2
+  },
+  {
+   "answer": "The Roses of Heliogabalus",
+   "tier": 2
+  },
+  {
+   "answer": "The Golden Stairs",
+   "tier": 2
+  },
+  {
+   "answer": "King Cophetua and the Beggar Maid",
+   "tier": 2
+  },
+  {
+   "answer": "The Briar Rose",
+   "tier": 2
+  },
+  {
+   "answer": "The Mirror of Venus",
+   "tier": 2
+  },
+  {
+   "answer": "Love Among the Ruins",
+   "tier": 2
+  },
+  {
+   "answer": "Hope",
+   "tier": 2
+  },
+  {
+   "answer": "Pygmalion and Galatea",
+   "tier": 2
+  },
+  {
+   "answer": "Nymphs and Satyr",
+   "tier": 2
+  },
+  {
+   "answer": "The Oath of the Tennis Court",
+   "tier": 2
+  },
+  {
+   "answer": "Christ's Entry into Brussels",
+   "tier": 2,
+   "aliases": [
+    "Christ's Entry into Brussels in 1889"
+   ]
+  },
+  {
+   "answer": "The Intrigue",
+   "tier": 2
+  },
+  {
+   "answer": "Pierrot Lunaire",
+   "tier": 2
+  },
+  {
+   "answer": "The Large Blue Horses",
+   "tier": 2,
+   "aliases": [
+    "Blue Horses"
+   ]
+  },
+  {
+   "answer": "The Tower of Blue Horses",
+   "tier": 2
+  },
+  {
+   "answer": "Fate of the Animals",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow Cow",
+   "tier": 2
+  },
+  {
+   "answer": "The Blue Rider",
+   "tier": 2,
+   "aliases": [
+    "Der Blaue Reiter"
+   ]
+  },
+  {
+   "answer": "Composition VII",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-Red-Blue",
+   "tier": 2
+  },
+  {
+   "answer": "Several Circles",
+   "tier": 2
+  },
+  {
+   "answer": "On White II",
+   "tier": 2
+  },
+  {
+   "answer": "Improvisation 31",
+   "tier": 2
+  },
+  {
+   "answer": "Swinging",
+   "tier": 2
+  },
+  {
+   "answer": "The Lady with the Lapdog",
+   "tier": 2
+  },
+  {
+   "answer": "Death and Life",
+   "tier": 2
+  },
+  {
+   "answer": "The Tree of Life",
+   "tier": 2
+  },
+  {
+   "answer": "Judith and the Head of Holofernes",
+   "tier": 2,
+   "aliases": [
+    "Judith I"
+   ]
+  },
+  {
+   "answer": "The Beethoven Frieze",
+   "tier": 2
+  },
+  {
+   "answer": "Hope II",
+   "tier": 2
+  },
+  {
+   "answer": "The Virgin",
+   "tier": 2
+  },
+  {
+   "answer": "Water Serpents",
+   "tier": 2
+  },
+  {
+   "answer": "Portrait of Emilie Flöge",
+   "tier": 2
+  },
+  {
+   "answer": "Fritza Riedler",
+   "tier": 2
+  },
+  {
+   "answer": "The Embrace",
+   "tier": 2
+  },
+  {
+   "answer": "Self-Portrait with Physalis",
+   "tier": 2
+  },
+  {
+   "answer": "Death and the Maiden",
+   "tier": 2
+  },
+  {
+   "answer": "The Bride of the Wind",
+   "tier": 2
+  },
+  {
+   "answer": "Madonna",
+   "tier": 2
+  },
+  {
+   "answer": "The Sick Child",
+   "tier": 2
+  },
+  {
+   "answer": "Anxiety",
+   "tier": 2
+  },
+  {
+   "answer": "Vampire",
+   "tier": 2
+  },
+  {
+   "answer": "Melancholy",
+   "tier": 2
+  },
+  {
+   "answer": "The Dance of Life",
+   "tier": 2
+  },
+  {
+   "answer": "Puberty",
+   "tier": 2
+  },
+  {
+   "answer": "Jealousy",
+   "tier": 2
+  },
+  {
+   "answer": "The Girls on the Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Starry Night over the Rhône",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Painting",
+   "aliases": [
+    "Portrait",
+    "Landscape",
+    "Still life",
+    "Self-portrait",
+    "Masterpiece",
+    "Picasso",
+    "Van Gogh",
+    "Monet",
+    "Da Vinci",
+    "Leonardo",
+    "Rembrandt",
+    "Vermeer"
+   ],
+   "reason": "A painter or kind of picture. Which painting?"
+  },
+  {
+   "answer": "David",
+   "aliases": [
+    "The Thinker",
+    "Venus de Milo",
+    "Pietà",
+    "Statue of Liberty"
+   ],
+   "reason": "A sculpture, not a painting."
+  }
+ ],
+ "section": "World"
+}

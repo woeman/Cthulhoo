@@ -1,0 +1,3842 @@
+{
+ "id": "anatomy-primates",
+ "text": "Name a primate.",
+ "category": "nature",
+ "flavor": "Something in the canopy has your hands and your eyes. It has been studying you for quite some time.",
+ "rules": "Any kind of primate, living or extinct, as a group or a single species: apes, monkeys, lemurs, lorises, bushbabies and tarsiers. Humans count too; individual animals and fictional apes don't.",
+ "answers": [
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ape",
+   "aliases": [
+    "Apes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Silverback",
+    "Silverback gorilla"
+   ],
+   "tier": 1,
+   "lore": "The name comes from an ancient Greek account of a 'tribe of hairy women' met on a voyage down the African coast around 500 BC.",
+   "lenient": [
+    {
+     "said": [
+      "Silverback"
+     ],
+     "line": "A silverback is the grown male. The deep counts the whole gorilla."
+    }
+   ]
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimp",
+    "Common chimpanzee",
+    "Robust chimpanzee",
+    "Pan troglodytes",
+    "Pan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutang",
+    "Orang-outang",
+    "Orang",
+    "Pongo"
+   ],
+   "tier": 1,
+   "lore": "From the Malay 'orang hutan': person of the forest."
+  },
+  {
+   "answer": "Baboon",
+   "aliases": [
+    "Papio"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Lemurid"
+   ],
+   "tier": 1,
+   "lore": "Named by Linnaeus after the lemures, the restless ghosts of Roman myth."
+  },
+  {
+   "answer": "Gibbon",
+   "tier": 1
+  },
+  {
+   "answer": "Human",
+   "aliases": [
+    "Humans",
+    "Homo sapiens",
+    "Human being",
+    "Man",
+    "Men",
+    "Woman",
+    "Women",
+    "People",
+    "Person",
+    "Mankind",
+    "Humankind",
+    "Humanity",
+    "Modern human",
+    "Anatomically modern human",
+    "Homo",
+    "Homo sapiens sapiens",
+    "Caveman",
+    "Me",
+    "Myself",
+    "You",
+    "Us"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lenient": [
+    {
+     "said": [
+      "Me",
+      "Myself",
+      "You",
+      "Us"
+     ],
+     "line": "Yourself. Bold, and correct. Counted."
+    },
+    {
+     "said": [
+      "Caveman"
+     ],
+     "line": "A caveman is a human with poor housing. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bonobo",
+   "aliases": [
+    "Pygmy chimpanzee",
+    "Pygmy chimp",
+    "Gracile chimpanzee",
+    "Pan paniscus"
+   ],
+   "tier": 2,
+   "lore": "With the chimpanzee, our closest living relative. Bonobo groups are led by females."
+  },
+  {
+   "answer": "Macaque",
+   "aliases": [
+    "Macaque monkey",
+    "Macaca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandrill",
+   "aliases": [
+    "Mandrill monkey",
+    "Mandrill baboon",
+    "Mandrillus",
+    "Mandrillus sphinx"
+   ],
+   "tier": 2,
+   "lore": "The largest monkey in the world. The brighter a male's face, the higher his rank."
+  },
+  {
+   "answer": "Capuchin",
+   "aliases": [
+    "Capuchin monkey",
+    "Sapajou",
+    "Organ grinder monkey",
+    "Cebid"
+   ],
+   "tier": 2,
+   "lore": "Named after Capuchin friars, whose brown hooded robes it seems to wear. Cappuccino coffee is named after the friars too."
+  },
+  {
+   "answer": "Marmoset",
+   "aliases": [
+    "Marmoset monkey",
+    "Callithrix",
+    "Callitrichid",
+    "Marmost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamarin",
+   "aliases": [
+    "Tamarin monkey",
+    "Saguinus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Howler Monkey",
+   "aliases": [
+    "Howler",
+    "Alouatta"
+   ],
+   "tier": 2,
+   "lore": "Among the loudest land animals: its calls can carry about 5 km through the forest."
+  },
+  {
+   "answer": "Spider Monkey",
+   "aliases": [
+    "Ateles",
+    "Atelid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squirrel Monkey",
+   "aliases": [
+    "Saimiri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Proboscis Monkey",
+   "aliases": [
+    "Proboscis",
+    "Long-nosed monkey",
+    "Bekantan",
+    "Nasalis"
+   ],
+   "tier": 2,
+   "lore": "In Indonesia it is sometimes called 'monyet belanda', the Dutch monkey, for its big nose and belly."
+  },
+  {
+   "answer": "Rhesus Macaque",
+   "aliases": [
+    "Rhesus monkey",
+    "Rhesus",
+    "Macaca mulatta"
+   ],
+   "tier": 2,
+   "lore": "It gave its name to the Rhesus factor, the 'positive' or 'negative' of human blood groups."
+  },
+  {
+   "answer": "Japanese Macaque",
+   "aliases": [
+    "Snow monkey",
+    "Japanese snow monkey",
+    "Macaca fuscata"
+   ],
+   "tier": 2,
+   "lore": "The most northerly monkey in the world. In winter some soak in hot springs to keep warm."
+  },
+  {
+   "answer": "Barbary Macaque",
+   "aliases": [
+    "Barbary ape",
+    "Rock ape",
+    "Gibraltar ape",
+    "Barbary monkey",
+    "Gibraltar monkey"
+   ],
+   "tier": 2,
+   "lore": "Europe's only wild monkey. Legend says that if they ever leave Gibraltar, so will the British.",
+   "lenient": [
+    {
+     "said": [
+      "Rock ape",
+      "Gibraltar ape",
+      "Gibraltar monkey"
+     ],
+     "line": "Not an ape, whatever Gibraltar says. The deep counts the macaque."
+    }
+   ]
+  },
+  {
+   "answer": "Ring-tailed Lemur",
+   "aliases": [
+    "Ringtail lemur",
+    "Ringtail",
+    "Lemur catta"
+   ],
+   "tier": 2,
+   "lore": "Rival males hold 'stink fights', rubbing scent on their tails and wafting it at each other."
+  },
+  {
+   "answer": "Aye-aye",
+   "aliases": [
+    "Daubentonia"
+   ],
+   "tier": 2,
+   "lore": "It taps on wood and listens for grubs. In some Malagasy folklore, seeing one is an omen of death."
+  },
+  {
+   "answer": "Galago",
+   "aliases": [
+    "Bushbaby",
+    "Nagapie",
+    "Night ape",
+    "Galagid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loris",
+   "aliases": [
+    "Lorisid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slow Loris",
+   "aliases": [
+    "Nycticebus"
+   ],
+   "tier": 2,
+   "lore": "The only venomous primate. It licks a gland on its arm, and the oil turns its bite toxic."
+  },
+  {
+   "answer": "Tarsier",
+   "aliases": [
+    "Tarsius",
+    "Tarsiid"
+   ],
+   "tier": 2,
+   "lore": "Each eye is about as big as its brain. Its eyes can't move, so it turns its head 180 degrees to look behind it instead."
+  },
+  {
+   "answer": "Mountain Gorilla",
+   "aliases": [
+    "Gorilla beringei beringei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Lion Tamarin",
+   "aliases": [
+    "Golden marmoset",
+    "Leontopithecus rosalia"
+   ],
+   "tier": 2,
+   "lore": "Only a few hundred were left in the wild in the 1970s. Zoo breeding and replanted forest have brought it back to thousands."
+  },
+  {
+   "answer": "Pygmy Marmoset",
+   "aliases": [
+    "Finger monkey",
+    "Pocket monkey",
+    "Cebuella"
+   ],
+   "tier": 2,
+   "lore": "The smallest monkey in the world, about 100 g. Online it is sold as the 'finger monkey'.",
+   "lenient": [
+    {
+     "said": [
+      "Finger monkey",
+      "Pocket monkey"
+     ],
+     "line": "A pet-shop nickname. It does not fit in a pocket, and should not be put in one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Great Ape",
+   "aliases": [
+    "Pongid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neanderthal",
+   "aliases": [
+    "Neandertal",
+    "Neanderthal man",
+    "Homo neanderthalensis"
+   ],
+   "tier": 2,
+   "lore": "Most people with roots outside Africa carry about 1 to 2% Neanderthal DNA."
+  },
+  {
+   "answer": "Colobus",
+   "aliases": [
+    "Colobus monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lesser Ape",
+   "aliases": [
+    "Hylobatid",
+    "Hylobatidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old World Monkey",
+   "aliases": [
+    "Cercopithecid",
+    "Cercopithecidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New World Monkey",
+   "aliases": [
+    "Platyrrhine",
+    "Platyrrhini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simian",
+   "aliases": [
+    "Simiiformes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prosimian",
+   "aliases": [
+    "Prosimii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hominid",
+   "aliases": [
+    "Hominidae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guenon",
+   "aliases": [
+    "Cercopithecus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mangabey",
+   "aliases": [
+    "Lophocebus",
+    "Cercocebus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langur",
+   "aliases": [
+    "Langur monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snub-nosed Monkey",
+   "aliases": [
+    "Rhinopithecus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Douc",
+   "aliases": [
+    "Douc langur",
+    "Douc monkey",
+    "Pygathrix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion Tamarin",
+   "aliases": [
+    "Leontopithecus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Night Monkey",
+   "aliases": [
+    "Owl monkey",
+    "Douroucouli",
+    "Aotus",
+    "Aotid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titi Monkey",
+   "aliases": [
+    "Titi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saki",
+   "aliases": [
+    "Saki monkey",
+    "Pithecia",
+    "Pitheciid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uakari",
+   "aliases": [
+    "Uakari monkey",
+    "Cacajao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woolly Monkey",
+   "aliases": [
+    "Lagothrix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muriqui",
+   "aliases": [
+    "Woolly spider monkey",
+    "Brachyteles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sifaka",
+   "aliases": [
+    "Propithecus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse Lemur",
+   "aliases": [
+    "Microcebus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruffed Lemur",
+   "aliases": [
+    "Varecia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bamboo Lemur",
+   "aliases": [
+    "Gentle lemur",
+    "Hapalemur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brown Lemur",
+   "aliases": [
+    "True lemur",
+    "Eulemur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slender Loris",
+   "tier": 3
+  },
+  {
+   "answer": "Potto",
+   "aliases": [
+    "Perodicticus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoolock Gibbon",
+   "aliases": [
+    "Hoolock",
+    "White-browed gibbon",
+    "Bunopithecus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lowland Gorilla",
+   "tier": 3
+  },
+  {
+   "answer": "Indri",
+   "aliases": [
+    "Babakoto",
+    "Indri indri",
+    "Indriid"
+   ],
+   "tier": 3,
+   "lore": "The largest living lemur. Its eerie, wailing songs can carry for more than a kilometre."
+  },
+  {
+   "answer": "Siamang",
+   "aliases": [
+    "Symphalangus"
+   ],
+   "tier": 3,
+   "lore": "The largest gibbon. Its throat sac swells to the size of its head when it sings."
+  },
+  {
+   "answer": "Drill",
+   "aliases": [
+    "Drill monkey",
+    "Mandrillus leucophaeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gelada",
+   "aliases": [
+    "Gelada baboon",
+    "Gelada monkey",
+    "Bleeding-heart monkey",
+    "Theropithecus"
+   ],
+   "tier": 3,
+   "lore": "It lives almost entirely on grass. The red patch on its chest earns it the name 'bleeding-heart monkey'."
+  },
+  {
+   "answer": "Hamadryas Baboon",
+   "aliases": [
+    "Hamadryas",
+    "Sacred baboon"
+   ],
+   "tier": 3,
+   "lore": "Sacred in ancient Egypt, where it was linked with Thoth, the god of wisdom and writing."
+  },
+  {
+   "answer": "Olive Baboon",
+   "aliases": [
+    "Anubis baboon",
+    "Papio anubis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow Baboon",
+   "tier": 3
+  },
+  {
+   "answer": "Chacma Baboon",
+   "aliases": [
+    "Chacma",
+    "Cape baboon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guinea Baboon",
+   "tier": 3
+  },
+  {
+   "answer": "Vervet Monkey",
+   "aliases": [
+    "Vervet",
+    "African green monkey",
+    "Chlorocebus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green Monkey",
+   "aliases": [
+    "Sabaeus monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patas Monkey",
+   "aliases": [
+    "Patas",
+    "Hussar monkey",
+    "Red patas"
+   ],
+   "tier": 3,
+   "lore": "The fastest primate, able to sprint at about 55 km/h across the African grassland."
+  },
+  {
+   "answer": "De Brazza's Monkey",
+   "aliases": [
+    "De Brazza monkey",
+    "Brazza's monkey",
+    "De Brazza's guenon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diana Monkey",
+   "aliases": [
+    "Diana guenon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mona Monkey",
+   "aliases": [
+    "Mona guenon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Monkey",
+   "aliases": [
+    "Diademed monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Monkey",
+   "aliases": [
+    "Golden guenon"
+   ],
+   "tier": 3,
+   "lore": "Two monkeys share this name: a guenon of the Virunga volcanoes and a snub-nosed monkey of the Chinese mountains."
+  },
+  {
+   "answer": "Black-and-white Colobus",
+   "aliases": [
+    "Black and white colobus monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Colobus",
+   "aliases": [
+    "Piliocolobus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey Langur",
+   "aliases": [
+    "Hanuman langur",
+    "Hanuman",
+    "Hanuman monkey",
+    "Common langur",
+    "Sacred langur",
+    "Indian langur",
+    "Semnopithecus",
+    "Gray Langur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Langur",
+   "aliases": [
+    "Gee's golden langur",
+    "Gee's langur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-shanked Douc",
+   "aliases": [
+    "Red-shanked douc langur",
+    "Costumed ape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Snub-nosed Monkey",
+   "aliases": [
+    "Sichuan golden monkey",
+    "Rhinopithecus roxellana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crab-eating Macaque",
+   "aliases": [
+    "Long-tailed macaque",
+    "Crab-eating monkey",
+    "Cynomolgus monkey",
+    "Cynomolgus macaque",
+    "Java macaque",
+    "Macaca fascicularis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pig-tailed Macaque",
+   "aliases": [
+    "Southern pig-tailed macaque",
+    "Pigtail macaque",
+    "Pig-tailed monkey",
+    "Beruk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion-tailed Macaque",
+   "aliases": [
+    "Wanderoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonnet Macaque",
+   "aliases": [
+    "Bonnet monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celebes Crested Macaque",
+   "aliases": [
+    "Crested black macaque",
+    "Black crested macaque",
+    "Sulawesi crested macaque",
+    "Celebes macaque"
+   ],
+   "tier": 3,
+   "lore": "One of these macaques took a famous selfie in 2011, starting a years-long fight over who owned the copyright."
+  },
+  {
+   "answer": "Stump-tailed Macaque",
+   "aliases": [
+    "Bear macaque",
+    "Stumptail macaque"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lar Gibbon",
+   "aliases": [
+    "White-handed gibbon",
+    "Common gibbon",
+    "Lar",
+    "Hylobates lar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bornean Orangutan",
+   "aliases": [
+    "Pongo pygmaeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumatran Orangutan",
+   "aliases": [
+    "Pongo abelii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Lowland Gorilla",
+   "aliases": [
+    "Gorilla gorilla gorilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Lowland Gorilla",
+   "aliases": [
+    "Grauer's gorilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Gorilla",
+   "aliases": [
+    "Gorilla gorilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Gorilla",
+   "aliases": [
+    "Gorilla beringei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cross River Gorilla",
+   "tier": 3
+  },
+  {
+   "answer": "Common Marmoset",
+   "aliases": [
+    "White-tufted marmoset",
+    "White-tufted-ear marmoset",
+    "Callithrix jacchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cotton-top Tamarin",
+   "aliases": [
+    "Cotton-headed tamarin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emperor Tamarin",
+   "tier": 3
+  },
+  {
+   "answer": "White-faced Capuchin",
+   "aliases": [
+    "White-headed capuchin",
+    "White-throated capuchin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tufted Capuchin",
+   "aliases": [
+    "Brown capuchin",
+    "Black-capped capuchin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White-faced Saki",
+   "aliases": [
+    "Guianan saki",
+    "Golden-faced saki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bald Uakari",
+   "aliases": [
+    "Red uakari",
+    "Red-faced uakari",
+    "White uakari"
+   ],
+   "tier": 3,
+   "lore": "Its bright red face is a sign of good health. A pale face can mean it is ill."
+  },
+  {
+   "answer": "Black Howler",
+   "aliases": [
+    "Black-and-gold howler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mantled Howler",
+   "aliases": [
+    "Golden-mantled howler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Howler",
+   "aliases": [
+    "Venezuelan red howler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geoffroy's Spider Monkey",
+   "aliases": [
+    "Black-handed spider monkey",
+    "Central American spider monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Verreaux's Sifaka",
+   "aliases": [
+    "Dancing lemur",
+    "Dancing sifaka",
+    "White sifaka"
+   ],
+   "tier": 3,
+   "lore": "It crosses open ground by bounding sideways on its hind legs, as if dancing."
+  },
+  {
+   "answer": "Coquerel's Sifaka",
+   "aliases": [
+    "Coquerel sifaka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black-and-white Ruffed Lemur",
+   "tier": 3
+  },
+  {
+   "answer": "Red Ruffed Lemur",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Bamboo Lemur",
+   "tier": 3,
+   "lore": "Each day it eats bamboo holding roughly twelve times the dose of cyanide thought lethal for an animal its size."
+  },
+  {
+   "answer": "Mongoose Lemur",
+   "tier": 3
+  },
+  {
+   "answer": "Black Lemur",
+   "tier": 3
+  },
+  {
+   "answer": "Crowned Lemur",
+   "tier": 3
+  },
+  {
+   "answer": "Philippine Tarsier",
+   "tier": 3
+  },
+  {
+   "answer": "Spectral Tarsier",
+   "tier": 3
+  },
+  {
+   "answer": "Gigantopithecus",
+   "aliases": [
+    "Giganto",
+    "Gigantopithecus blacki",
+    "Giant ape"
+   ],
+   "tier": 3,
+   "lore": "The largest ape that ever lived, perhaps 3 m tall. It died out in southern China between about 295,000 and 215,000 years ago."
+  },
+  {
+   "answer": "Australopithecus",
+   "aliases": [
+    "Australopithecine",
+    "Australopith",
+    "Southern ape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Homo erectus",
+   "aliases": [
+    "Upright man",
+    "Java Man",
+    "Peking Man",
+    "Pithecanthropus",
+    "Sinanthropus",
+    "Erectus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Homo habilis",
+   "aliases": [
+    "Handy man",
+    "Habilis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Homo floresiensis",
+   "aliases": [
+    "Hobbit",
+    "Flores man",
+    "Floresiensis"
+   ],
+   "tier": 3,
+   "lore": "Nicknamed the Hobbit. About a metre tall, it lived on the Indonesian island of Flores until about 50,000 years ago."
+  },
+  {
+   "answer": "Denisovan",
+   "aliases": [
+    "Denisova hominin",
+    "Denisova man",
+    "Homo denisova"
+   ],
+   "tier": 3,
+   "lore": "First known from one finger bone found in a Siberian cave. In 2025 a skull from Harbin in China was shown to be Denisovan."
+  },
+  {
+   "answer": "Cro-Magnon",
+   "aliases": [
+    "Cro-Magnon man",
+    "Early modern human",
+    "European early modern human"
+   ],
+   "tier": 3,
+   "lore": "Named after a rock shelter in France where bones of early modern humans were found in 1868."
+  },
+  {
+   "answer": "Hominin",
+   "aliases": [
+    "Hominini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hominoid",
+   "aliases": [
+    "Hominoidea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthropoid",
+   "aliases": [
+    "Anthropoidea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leaf Monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Lutung",
+   "aliases": [
+    "Trachypithecus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Surili",
+   "aliases": [
+    "Presbytis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crested Gibbon",
+   "aliases": [
+    "Nomascus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf Lemur",
+   "aliases": [
+    "Cheirogaleus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sportive Lemur",
+   "aliases": [
+    "Weasel lemur",
+    "Lepilemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Woolly Lemur",
+   "aliases": [
+    "Avahi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bearded Saki",
+   "aliases": [
+    "Chiropotes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Lemur",
+   "aliases": [
+    "Subfossil lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Strepsirrhine",
+   "aliases": [
+    "Strepsirhine",
+    "Strepsirrhini",
+    "Wet-nosed primate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Haplorhine",
+   "aliases": [
+    "Haplorrhine",
+    "Haplorhini",
+    "Dry-nosed primate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Catarrhine",
+   "aliases": [
+    "Catarrhini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kipunji",
+   "aliases": [
+    "Highland mangabey",
+    "Rungwecebus",
+    "Rungwecebus kipunji"
+   ],
+   "tier": 4,
+   "lore": "Found in Tanzania in 2003, it was the first new genus of African monkey in more than 80 years."
+  },
+  {
+   "answer": "Sooty Mangabey",
+   "tier": 4
+  },
+  {
+   "answer": "Grey-cheeked Mangabey",
+   "aliases": [
+    "Gray-cheeked Mangabey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Collared Mangabey",
+   "aliases": [
+    "Red-capped mangabey",
+    "White-collared mangabey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kinda Baboon",
+   "aliases": [
+    "Kinda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grivet",
+   "aliases": [
+    "Grivet monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Samango Monkey",
+   "aliases": [
+    "Samango"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sykes' Monkey",
+   "aliases": [
+    "Sykes's monkey",
+    "White-throated guenon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-tailed Monkey",
+   "aliases": [
+    "Red-tailed guenon",
+    "Black-cheeked white-nosed monkey",
+    "Schmidt's guenon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "L'Hoest's Monkey",
+   "aliases": [
+    "L'Hoest monkey",
+    "Mountain monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Owl-faced Monkey",
+   "aliases": [
+    "Hamlyn's monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moustached Guenon",
+   "aliases": [
+    "Moustached monkey",
+    "Mustached Guenon",
+    "Mustached monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Allen's Swamp Monkey",
+   "aliases": [
+    "Allen's monkey",
+    "Swamp monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Talapoin",
+   "aliases": [
+    "Talapoin monkey",
+    "Angolan talapoin",
+    "Gabon talapoin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roloway Monkey",
+   "aliases": [
+    "Roloway",
+    "Roloway guenon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Campbell's Mona Monkey",
+   "aliases": [
+    "Campbell's monkey",
+    "Campbell's guenon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Putty-nosed Monkey",
+   "aliases": [
+    "Greater spot-nosed monkey",
+    "Putty-nosed guenon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lesser Spot-nosed Monkey",
+   "aliases": [
+    "Lesser spot-nosed guenon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lesula",
+   "aliases": [
+    "Lesula monkey",
+    "Cercopithecus lomamiensis"
+   ],
+   "tier": 4,
+   "lore": "Scientists first saw one in 2007, kept as a pet in a Congolese village. It was named in 2012."
+  },
+  {
+   "answer": "Toque Macaque",
+   "aliases": [
+    "Toque monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tibetan Macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Formosan Rock Macaque",
+   "aliases": [
+    "Taiwanese macaque",
+    "Formosan macaque",
+    "Taiwan macaque"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "King Colobus",
+   "aliases": [
+    "Western black-and-white colobus",
+    "Colobus polykomos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mantled Guereza",
+   "aliases": [
+    "Guereza",
+    "Mantled colobus",
+    "Abyssinian black-and-white colobus",
+    "Eastern black-and-white colobus",
+    "Colobus guereza"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angolan Colobus",
+   "aliases": [
+    "Angola colobus",
+    "Angolan black-and-white colobus",
+    "Colobus angolensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zanzibar Red Colobus",
+   "aliases": [
+    "Kirk's red colobus",
+    "Kirk's colobus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olive Colobus",
+   "aliases": [
+    "Van Beneden's colobus",
+    "Procolobus",
+    "Procolobus verus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Colobus",
+   "aliases": [
+    "Colobus satanas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nilgiri Langur",
+   "aliases": [
+    "Nilgiri black langur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Purple-faced Langur",
+   "aliases": [
+    "Purple-faced leaf monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Capped Langur",
+   "aliases": [
+    "Capped leaf monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dusky Langur",
+   "aliases": [
+    "Spectacled langur",
+    "Dusky leaf monkey",
+    "Spectacled leaf monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "François' Langur",
+   "aliases": [
+    "François's langur",
+    "François' leaf monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silvery Lutung",
+   "aliases": [
+    "Silvered leaf monkey",
+    "Silvery langur",
+    "Silvery leaf monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Javan Lutung",
+   "aliases": [
+    "Javan langur",
+    "Ebony lutung",
+    "Ebony langur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cat Ba Langur",
+   "aliases": [
+    "Golden-headed langur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Snub-nosed Monkey",
+   "aliases": [
+    "Yunnan snub-nosed monkey",
+    "Black-and-white snub-nosed monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tonkin Snub-nosed Monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Myanmar Snub-nosed Monkey",
+   "aliases": [
+    "Burmese snub-nosed monkey",
+    "Sneezing monkey"
+   ],
+   "tier": 4,
+   "lore": "Found by scientists in 2010. Locals say it sneezes when it rains, so it sits with its head tucked between its knees."
+  },
+  {
+   "answer": "Agile Gibbon",
+   "aliases": [
+    "Black-handed gibbon",
+    "Dark-handed gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Müller's Gibbon",
+   "aliases": [
+    "Mueller's gibbon",
+    "Bornean gibbon",
+    "Grey gibbon",
+    "Müller's Bornean gibbon",
+    "Gray gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silvery Gibbon",
+   "aliases": [
+    "Javan gibbon",
+    "Moloch gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pileated Gibbon",
+   "aliases": [
+    "Capped gibbon",
+    "Crowned gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Hoolock Gibbon",
+   "aliases": [
+    "Western hoolock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Hoolock Gibbon",
+   "aliases": [
+    "Eastern hoolock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Crested Gibbon",
+   "aliases": [
+    "Western black crested gibbon",
+    "Concolor gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hainan Gibbon",
+   "aliases": [
+    "Hainan black crested gibbon",
+    "Hainan crested gibbon"
+   ],
+   "tier": 4,
+   "lore": "The rarest ape on Earth. Just 13 were left in 2003, all in one forest on Hainan Island; by 2025 there were about 42."
+  },
+  {
+   "answer": "Northern White-cheeked Gibbon",
+   "aliases": [
+    "White-cheeked gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-cheeked Gibbon",
+   "aliases": [
+    "Golden-cheeked gibbon",
+    "Red-cheeked gibbon",
+    "Southern yellow-cheeked gibbon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tapanuli Orangutan",
+   "aliases": [
+    "Pongo tapanuliensis"
+   ],
+   "tier": 4,
+   "lore": "Named in 2017, the first new great ape species in nearly a century. Fewer than 800 are thought to survive."
+  },
+  {
+   "answer": "Black-tufted Marmoset",
+   "aliases": [
+    "Black-pencilled marmoset",
+    "Black-tufted-ear marmoset"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goeldi's Marmoset",
+   "aliases": [
+    "Goeldi's monkey",
+    "Callimico"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Lion Tamarin",
+   "aliases": [
+    "Golden-rumped lion tamarin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden-headed Lion Tamarin",
+   "tier": 4
+  },
+  {
+   "answer": "Saddle-back Tamarin",
+   "aliases": [
+    "Brown-mantled tamarin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pied Tamarin",
+   "aliases": [
+    "Bare-faced tamarin",
+    "Brazilian bare-faced tamarin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-fronted Capuchin",
+   "tier": 4
+  },
+  {
+   "answer": "Common Squirrel Monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Central American Squirrel Monkey",
+   "aliases": [
+    "Red-backed squirrel monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dusky Titi",
+   "aliases": [
+    "Red-bellied titi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coppery Titi",
+   "aliases": [
+    "Red titi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monk Saki",
+   "tier": 4
+  },
+  {
+   "answer": "Black-headed Uakari",
+   "tier": 4
+  },
+  {
+   "answer": "Brown Howler",
+   "tier": 4
+  },
+  {
+   "answer": "Guatemalan Black Howler",
+   "aliases": [
+    "Yucatán black howler",
+    "Mexican black howler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-headed Spider Monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Brown Spider Monkey",
+   "aliases": [
+    "Variegated spider monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-faced Spider Monkey",
+   "aliases": [
+    "Guiana spider monkey",
+    "Red-faced black spider monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Woolly Monkey",
+   "aliases": [
+    "Brown woolly monkey",
+    "Humboldt's woolly monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-tailed Woolly Monkey",
+   "aliases": [
+    "Peruvian yellow-tailed woolly monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diademed Sifaka",
+   "aliases": [
+    "Diademed simpona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silky Sifaka",
+   "aliases": [
+    "Simpona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grey Mouse Lemur",
+   "aliases": [
+    "Lesser mouse lemur",
+    "Gray Mouse Lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madame Berthe's Mouse Lemur",
+   "aliases": [
+    "Berthe's mouse lemur",
+    "Madame Berthe mouse lemur",
+    "Microcebus berthae"
+   ],
+   "tier": 4,
+   "lore": "The smallest primate on Earth, at about 30 g. It is named after the Malagasy primatologist Berthe Rakotosamimanana."
+  },
+  {
+   "answer": "Giant Mouse Lemur",
+   "aliases": [
+    "Coquerel's giant mouse lemur",
+    "Coquerel's dwarf lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fat-tailed Dwarf Lemur",
+   "aliases": [
+    "Fat-tailed lemur"
+   ],
+   "tier": 4,
+   "lore": "The first primate found to hibernate. It sleeps for up to seven months, living off fat stored in its tail."
+  },
+  {
+   "answer": "Greater Bamboo Lemur",
+   "aliases": [
+    "Broad-nosed bamboo lemur",
+    "Broad-nosed gentle lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Brown Lemur",
+   "tier": 4
+  },
+  {
+   "answer": "Red-fronted Lemur",
+   "aliases": [
+    "Red-fronted brown lemur",
+    "Rufous brown lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-bellied Lemur",
+   "tier": 4
+  },
+  {
+   "answer": "Blue-eyed Black Lemur",
+   "aliases": [
+    "Sclater's lemur",
+    "Blue-eyed lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megaladapis",
+   "aliases": [
+    "Koala lemur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunda Slow Loris",
+   "aliases": [
+    "Greater slow loris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bengal Slow Loris",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy Slow Loris",
+   "aliases": [
+    "Pygmy loris",
+    "Lesser slow loris",
+    "Xanthonycticebus",
+    "Xanthonycticebus pygmaeus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Slender Loris",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Lesser Galago",
+   "aliases": [
+    "Senegal bushbaby",
+    "Senegal galago",
+    "Lesser galago",
+    "Lesser bushbaby"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Lesser Galago",
+   "aliases": [
+    "Moholi bushbaby",
+    "Moholi galago",
+    "South African galago"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Greater Galago",
+   "aliases": [
+    "Thick-tailed bushbaby",
+    "Thick-tailed galago",
+    "Greater bushbaby",
+    "Brown greater galago"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Tarsier",
+   "aliases": [
+    "Horsfield's tarsier",
+    "Bornean tarsier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Homo naledi",
+   "aliases": [
+    "Naledi"
+   ],
+   "tier": 4,
+   "lore": "Found in a South African cave reached through a gap so narrow that the team had to recruit very slim scientists to dig."
+  },
+  {
+   "answer": "Homo heidelbergensis",
+   "aliases": [
+    "Heidelberg man",
+    "Heidelbergensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Homo ergaster",
+   "aliases": [
+    "Ergaster",
+    "Working man"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Homo antecessor",
+   "aliases": [
+    "Antecessor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australopithecus afarensis",
+   "aliases": [
+    "Afarensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australopithecus africanus",
+   "aliases": [
+    "Africanus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paranthropus",
+   "aliases": [
+    "Robust australopithecine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paranthropus boisei",
+   "aliases": [
+    "Nutcracker man",
+    "Zinjanthropus",
+    "Zinj",
+    "Australopithecus boisei",
+    "Boisei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ardipithecus",
+   "tier": 4
+  },
+  {
+   "answer": "Sahelanthropus",
+   "aliases": [
+    "Sahelanthropus tchadensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Proconsul",
+   "tier": 4
+  },
+  {
+   "answer": "Dryopithecus",
+   "tier": 4
+  },
+  {
+   "answer": "Darwinius",
+   "aliases": [
+    "Darwinius masillae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Colobine",
+   "aliases": [
+    "Colobinae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agile Mangabey",
+   "tier": 5
+  },
+  {
+   "answer": "Golden-bellied Mangabey",
+   "tier": 5
+  },
+  {
+   "answer": "Black Crested Mangabey",
+   "aliases": [
+    "Black mangabey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tana River Mangabey",
+   "tier": 5
+  },
+  {
+   "answer": "Sanje Mangabey",
+   "tier": 5
+  },
+  {
+   "answer": "White-naped Mangabey",
+   "tier": 5
+  },
+  {
+   "answer": "Malbrouck",
+   "aliases": [
+    "Malbrouck monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tantalus Monkey",
+   "aliases": [
+    "Tantalus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bale Mountains Vervet",
+   "aliases": [
+    "Bale vervet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lowe's Mona Monkey",
+   "aliases": [
+    "Lowe's monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wolf's Mona Monkey",
+   "aliases": [
+    "Wolf's monkey",
+    "Wolf's guenon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dent's Mona Monkey",
+   "aliases": [
+    "Dent's monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crested Mona Monkey",
+   "aliases": [
+    "Crowned guenon",
+    "Crowned monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Preuss's Monkey",
+   "aliases": [
+    "Preuss's guenon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun-tailed Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Silver Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Red-eared Guenon",
+   "aliases": [
+    "Red-eared monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sclater's Guenon",
+   "aliases": [
+    "Sclater's monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dryas Monkey",
+   "aliases": [
+    "Salonga monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Assam Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Arunachal Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "White-cheeked Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Moor Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Booted Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Tonkean Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Heck's Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Gorontalo Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Siberut Macaque",
+   "tier": 5
+  },
+  {
+   "answer": "Pagai Island Macaque",
+   "aliases": [
+    "Pagai macaque",
+    "Mentawai macaque"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Pig-tailed Macaque",
+   "aliases": [
+    "Northern pigtail macaque"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ursine Colobus",
+   "aliases": [
+    "White-thighed colobus",
+    "Colobus vellerosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Red Colobus",
+   "tier": 5
+  },
+  {
+   "answer": "Tana River Red Colobus",
+   "tier": 5
+  },
+  {
+   "answer": "Udzungwa Red Colobus",
+   "aliases": [
+    "Iringa red colobus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Miss Waldron's Red Colobus",
+   "tier": 5
+  },
+  {
+   "answer": "Phayre's Langur",
+   "aliases": [
+    "Phayre's leaf monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-headed Langur",
+   "tier": 5
+  },
+  {
+   "answer": "Delacour's Langur",
+   "tier": 5
+  },
+  {
+   "answer": "Hatinh Langur",
+   "tier": 5
+  },
+  {
+   "answer": "Popa Langur",
+   "tier": 5,
+   "lore": "Described in 2020, partly from a specimen collected over a century earlier. Only about 200 are thought to survive."
+  },
+  {
+   "answer": "Shortridge's Langur",
+   "tier": 5
+  },
+  {
+   "answer": "Banded Langur",
+   "aliases": [
+    "Banded surili",
+    "Banded leaf monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-shanked Douc",
+   "aliases": [
+    "Black-shanked douc langur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey-shanked Douc",
+   "aliases": [
+    "Grey-shanked douc langur",
+    "Gray-shanked Douc",
+    "Gray-shanked douc langur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey Snub-nosed Monkey",
+   "aliases": [
+    "Guizhou snub-nosed monkey",
+    "Gray Snub-nosed Monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pig-tailed Langur",
+   "aliases": [
+    "Simakobu",
+    "Pig-tailed snub-nosed monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bornean White-bearded Gibbon",
+   "aliases": [
+    "White-bearded gibbon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abbott's Grey Gibbon",
+   "aliases": [
+    "Abbott's Gray Gibbon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Grey Gibbon",
+   "aliases": [
+    "Northern Gray Gibbon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kloss's Gibbon",
+   "aliases": [
+    "Kloss gibbon",
+    "Mentawai gibbon",
+    "Bilou"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cao-vit Gibbon",
+   "aliases": [
+    "Eastern black crested gibbon",
+    "Eastern black gibbon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern White-cheeked Gibbon",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Buffed-cheeked Gibbon",
+   "aliases": [
+    "Northern yellow-cheeked gibbon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Junzi",
+   "aliases": [
+    "Junzi imperialis"
+   ],
+   "tier": 5,
+   "lore": "A gibbon known only from a skull in a 2,200-year-old Chinese tomb. It may be the first ape that people drove to extinction."
+  },
+  {
+   "answer": "Western Chimpanzee",
+   "tier": 5
+  },
+  {
+   "answer": "Central Chimpanzee",
+   "aliases": [
+    "Tschego"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Chimpanzee",
+   "tier": 5
+  },
+  {
+   "answer": "Nigeria-Cameroon Chimpanzee",
+   "aliases": [
+    "Nigerian chimpanzee"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buffy-tufted Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Geoffroy's Marmoset",
+   "aliases": [
+    "White-headed marmoset",
+    "White-faced marmoset"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buffy-headed Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Silvery Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Black-tailed Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Santarem Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Maués Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Rondon's Marmoset",
+   "tier": 5
+  },
+  {
+   "answer": "Superagui Lion Tamarin",
+   "aliases": [
+    "Black-faced lion tamarin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-handed Tamarin",
+   "aliases": [
+    "Golden-handed tamarin",
+    "Midas tamarin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-mantled Tamarin",
+   "tier": 5
+  },
+  {
+   "answer": "Moustached Tamarin",
+   "aliases": [
+    "Mustached Tamarin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geoffroy's Tamarin",
+   "aliases": [
+    "Rufous-naped tamarin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-footed Tamarin",
+   "tier": 5
+  },
+  {
+   "answer": "Mottle-faced Tamarin",
+   "tier": 5
+  },
+  {
+   "answer": "White-lipped Tamarin",
+   "tier": 5
+  },
+  {
+   "answer": "Panamanian White-faced Capuchin",
+   "aliases": [
+    "Panamanian capuchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Colombian White-faced Capuchin",
+   "aliases": [
+    "Colombian capuchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-striped Capuchin",
+   "aliases": [
+    "Bearded capuchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Capuchin",
+   "tier": 5
+  },
+  {
+   "answer": "Golden-bellied Capuchin",
+   "aliases": [
+    "Yellow-breasted capuchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blond Capuchin",
+   "aliases": [
+    "Blonde capuchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Weeper Capuchin",
+   "aliases": [
+    "Wedge-capped capuchin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ka'apor Capuchin",
+   "tier": 5
+  },
+  {
+   "answer": "Large-headed Capuchin",
+   "tier": 5
+  },
+  {
+   "answer": "Robust Capuchin",
+   "aliases": [
+    "Sapajus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gracile Capuchin",
+   "aliases": [
+    "Cebus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-capped Squirrel Monkey",
+   "aliases": [
+    "Bolivian squirrel monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Squirrel Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Three-striped Night Monkey",
+   "aliases": [
+    "Three-striped owl monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Azara's Night Monkey",
+   "aliases": [
+    "Azara's owl monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey-bellied Night Monkey",
+   "aliases": [
+    "Grey-bellied owl monkey",
+    "Gray-bellied Night Monkey",
+    "Gray-bellied owl monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panamanian Night Monkey",
+   "aliases": [
+    "Panamanian owl monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-fronted Titi",
+   "tier": 5
+  },
+  {
+   "answer": "Collared Titi",
+   "aliases": [
+    "Widow monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Masked Titi",
+   "tier": 5
+  },
+  {
+   "answer": "Madidi Titi",
+   "aliases": [
+    "GoldenPalace.com monkey",
+    "Golden Palace monkey",
+    "Golden Palace titi"
+   ],
+   "tier": 5,
+   "lore": "In 2005 the right to name it was auctioned for charity. An online casino paid $650,000, and its Latin name means 'of the golden palace'."
+  },
+  {
+   "answer": "Prince Bernhard's Titi",
+   "tier": 5
+  },
+  {
+   "answer": "Coimbra-Filho's Titi",
+   "tier": 5
+  },
+  {
+   "answer": "White-eared Titi",
+   "tier": 5
+  },
+  {
+   "answer": "Black-handed Titi",
+   "tier": 5
+  },
+  {
+   "answer": "Equatorial Saki",
+   "tier": 5
+  },
+  {
+   "answer": "Buffy Saki",
+   "aliases": [
+    "White-footed saki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Bearded Saki",
+   "tier": 5
+  },
+  {
+   "answer": "Red-backed Bearded Saki",
+   "tier": 5
+  },
+  {
+   "answer": "Brown-backed Bearded Saki",
+   "tier": 5
+  },
+  {
+   "answer": "White-nosed Saki",
+   "aliases": [
+    "White-nosed bearded saki"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uta Hick's Bearded Saki",
+   "tier": 5
+  },
+  {
+   "answer": "Neblina Uakari",
+   "tier": 5
+  },
+  {
+   "answer": "Aracá Uakari",
+   "tier": 5
+  },
+  {
+   "answer": "Red-handed Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Bolivian Red Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Guyanan Red Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Purus Red Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Amazon Black Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Spix's Red-handed Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Coiba Island Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Maranhão Red-handed Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Juruá Red Howler",
+   "tier": 5
+  },
+  {
+   "answer": "Alouatta iroi",
+   "tier": 5
+  },
+  {
+   "answer": "Alouatta matogrossensis",
+   "tier": 5
+  },
+  {
+   "answer": "White-bellied Spider Monkey",
+   "aliases": [
+    "White-fronted spider monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peruvian Spider Monkey",
+   "aliases": [
+    "Black-faced black spider monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-cheeked Spider Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Woolly Monkey",
+   "aliases": [
+    "Gray Woolly Monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silvery Woolly Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Colombian Woolly Monkey",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Muriqui",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Muriqui",
+   "tier": 5
+  },
+  {
+   "answer": "Golden-crowned Sifaka",
+   "aliases": [
+    "Tattersall's sifaka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Decken's Sifaka",
+   "tier": 5
+  },
+  {
+   "answer": "Crowned Sifaka",
+   "tier": 5
+  },
+  {
+   "answer": "Perrier's Sifaka",
+   "tier": 5
+  },
+  {
+   "answer": "Milne-Edwards's Sifaka",
+   "aliases": [
+    "Milne-Edwards' sifaka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown Mouse Lemur",
+   "aliases": [
+    "Rufous mouse lemur",
+    "Red mouse lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Goodman's Mouse Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Mouse Lemur",
+   "aliases": [
+    "Peters' mouse lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden-brown Mouse Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Greater Dwarf Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Hairy-eared Dwarf Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Bamboo Lemur",
+   "aliases": [
+    "Eastern lesser bamboo lemur",
+    "Lesser bamboo lemur",
+    "Grey gentle lemur",
+    "Gray Bamboo Lemur",
+    "Gray gentle lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alaotran Gentle Lemur",
+   "aliases": [
+    "Lac Alaotra bamboo lemur",
+    "Alaotra gentle lemur",
+    "Bandro"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-headed Lemur",
+   "aliases": [
+    "White-headed brown lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Collared Brown Lemur",
+   "aliases": [
+    "Collared lemur",
+    "Red-collared brown lemur",
+    "Red-collared lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sanford's Brown Lemur",
+   "aliases": [
+    "Sanford's lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Woolly Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Western Woolly Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Fork-marked Lemur",
+   "aliases": [
+    "Fork-crowned lemur",
+    "Phaner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Archaeoindris",
+   "tier": 5
+  },
+  {
+   "answer": "Palaeopropithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Sloth Lemur",
+   "tier": 5
+  },
+  {
+   "answer": "Archaeolemur",
+   "aliases": [
+    "Monkey lemur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hadropithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Aye-aye",
+   "aliases": [
+    "Daubentonia robusta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mesopropithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Babakotia",
+   "tier": 5
+  },
+  {
+   "answer": "Pachylemur",
+   "tier": 5
+  },
+  {
+   "answer": "Javan Slow Loris",
+   "tier": 5
+  },
+  {
+   "answer": "Bornean Slow Loris",
+   "tier": 5
+  },
+  {
+   "answer": "Philippine Slow Loris",
+   "tier": 5
+  },
+  {
+   "answer": "Kayan River Slow Loris",
+   "aliases": [
+    "Kayan slow loris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bangka Slow Loris",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Slender Loris",
+   "aliases": [
+    "Gray Slender Loris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angwantibo",
+   "aliases": [
+    "Golden potto",
+    "Calabar angwantibo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Greater Galago",
+   "aliases": [
+    "Garnett's greater galago",
+    "Small-eared greater galago"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silvery Greater Galago",
+   "tier": 5
+  },
+  {
+   "answer": "Demidoff's Galago",
+   "aliases": [
+    "Prince Demidoff's bushbaby",
+    "Demidoff's dwarf galago",
+    "Dwarf galago"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thomas's Dwarf Galago",
+   "aliases": [
+    "Thomas's galago"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rondo Dwarf Galago",
+   "aliases": [
+    "Rondo galago",
+    "Rondo bushbaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zanzibar Galago",
+   "aliases": [
+    "Zanzibar bushbaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Allen's Galago",
+   "aliases": [
+    "Allen's squirrel galago",
+    "Allen's bushbaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Needle-clawed Galago",
+   "aliases": [
+    "Needle-clawed bushbaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Somali Galago",
+   "aliases": [
+    "Somali bushbaby"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kenya Coast Galago",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Dwarf Galago",
+   "tier": 5
+  },
+  {
+   "answer": "Dian's Tarsier",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Tarsier",
+   "aliases": [
+    "Mountain tarsier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lariang Tarsier",
+   "tier": 5
+  },
+  {
+   "answer": "Siau Island Tarsier",
+   "aliases": [
+    "Siau tarsier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sangihe Tarsier",
+   "tier": 5
+  },
+  {
+   "answer": "Wallace's Tarsier",
+   "tier": 5
+  },
+  {
+   "answer": "Jatna's Tarsier",
+   "aliases": [
+    "Supriatna's tarsier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peleng Tarsier",
+   "tier": 5
+  },
+  {
+   "answer": "Niemitz's Tarsier",
+   "tier": 5
+  },
+  {
+   "answer": "Gursky's Spectral Tarsier",
+   "aliases": [
+    "Gursky's tarsier"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo rudolfensis",
+   "aliases": [
+    "Rudolfensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo rhodesiensis",
+   "aliases": [
+    "Rhodesian man",
+    "Kabwe man",
+    "Broken Hill man",
+    "Rhodesiensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo luzonensis",
+   "aliases": [
+    "Luzonensis",
+    "Callao man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo longi",
+   "aliases": [
+    "Dragon man",
+    "Harbin man",
+    "Longi"
+   ],
+   "tier": 5,
+   "lore": "The Harbin skull, said to have been hidden in a well from 1933 until 2018. In 2025 its proteins and DNA showed it was a Denisovan."
+  },
+  {
+   "answer": "Homo juluensis",
+   "aliases": [
+    "Juluensis",
+    "Juluren"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo georgicus",
+   "aliases": [
+    "Dmanisi man",
+    "Georgicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo bodoensis",
+   "aliases": [
+    "Bodoensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australopithecus sediba",
+   "aliases": [
+    "Sediba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australopithecus anamensis",
+   "aliases": [
+    "Anamensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australopithecus garhi",
+   "aliases": [
+    "Garhi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australopithecus bahrelghazali",
+   "tier": 5
+  },
+  {
+   "answer": "Australopithecus deyiremeda",
+   "tier": 5
+  },
+  {
+   "answer": "Paranthropus robustus",
+   "aliases": [
+    "Australopithecus robustus",
+    "Robustus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paranthropus aethiopicus",
+   "aliases": [
+    "Aethiopicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ardipithecus ramidus",
+   "aliases": [
+    "Ramidus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ardipithecus kadabba",
+   "aliases": [
+    "Kadabba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orrorin",
+   "aliases": [
+    "Orrorin tugenensis",
+    "Millennium man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kenyanthropus",
+   "aliases": [
+    "Kenyanthropus platyops"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sivapithecus",
+   "aliases": [
+    "Ramapithecus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ekembo",
+   "tier": 5
+  },
+  {
+   "answer": "Oreopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Ouranopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Pierolapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Danuvius",
+   "aliases": [
+    "Danuvius guggenmosi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Graecopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Lufengpithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Khoratpithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Morotopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Kenyapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Nakalipithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Chororapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Samburupithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Aegyptopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Apidium",
+   "tier": 5
+  },
+  {
+   "answer": "Parapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Catopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Notharctus",
+   "tier": 5
+  },
+  {
+   "answer": "Adapis",
+   "tier": 5
+  },
+  {
+   "answer": "Eosimias",
+   "tier": 5
+  },
+  {
+   "answer": "Archicebus",
+   "tier": 5
+  },
+  {
+   "answer": "Teilhardina",
+   "tier": 5
+  },
+  {
+   "answer": "Smilodectes",
+   "tier": 5
+  },
+  {
+   "answer": "Necrolemur",
+   "tier": 5
+  },
+  {
+   "answer": "Plesiadapis",
+   "tier": 5
+  },
+  {
+   "answer": "Purgatorius",
+   "tier": 5
+  },
+  {
+   "answer": "Mesopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Victoriapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Dinopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Paradolichopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Libypithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Theropithecus oswaldi",
+   "aliases": [
+    "Giant gelada"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xenothrix",
+   "aliases": [
+    "Jamaican monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Protopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Caipora",
+   "tier": 5
+  },
+  {
+   "answer": "Antillothrix",
+   "tier": 5
+  },
+  {
+   "answer": "Paralouatta",
+   "aliases": [
+    "Cuban monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homunculus",
+   "tier": 5
+  },
+  {
+   "answer": "Branisella",
+   "tier": 5
+  },
+  {
+   "answer": "Perupithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Ucayalipithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Homo soloensis",
+   "aliases": [
+    "Solo man",
+    "Ngandong man",
+    "Homo erectus soloensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anoiapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Amphipithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Rudapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Afropithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Griphopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Proteopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Propliopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Gorgopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Turkanapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Cercopithecoides",
+   "tier": 5
+  },
+  {
+   "answer": "Rhinocolobus",
+   "tier": 5
+  },
+  {
+   "answer": "Microcolobus",
+   "tier": 5
+  },
+  {
+   "answer": "Meganthropus",
+   "aliases": [
+    "Meganthropus palaeojavanicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pliopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Ankarapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Dendropithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Micropithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Limnopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Laccopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Oligopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Buronius",
+   "aliases": [
+    "Buronius manfredschmidi"
+   ],
+   "tier": 5,
+   "lore": "Named in 2024 from two teeth and a kneecap found in Bavaria. At about 10 kg, it is the smallest great ape known."
+  },
+  {
+   "answer": "Paranthropus capensis",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Pygmy Slow Loris",
+   "aliases": [
+    "Northern pygmy loris",
+    "Xanthonycticebus intermedius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo sapiens idaltu",
+   "aliases": [
+    "Idaltu",
+    "Herto man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo cepranensis",
+   "aliases": [
+    "Ceprano man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Homo gautengensis",
+   "tier": 5
+  },
+  {
+   "answer": "Homo mauritanicus",
+   "aliases": [
+    "Atlanthropus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australopithecus prometheus",
+   "tier": 5
+  },
+  {
+   "answer": "False Potto",
+   "aliases": [
+    "Pseudopotto"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Sportive Lemur",
+   "aliases": [
+    "Lepilemur septentrionalis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey-headed Lemur",
+   "aliases": [
+    "Gray-headed lemur",
+    "White-collared lemur",
+    "White-collared brown lemur",
+    "Eulemur cinereiceps"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saadanius",
+   "tier": 5
+  },
+  {
+   "answer": "Nyanzapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Pliobates",
+   "tier": 5
+  },
+  {
+   "answer": "Hispanopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Kapi",
+   "tier": 5
+  },
+  {
+   "answer": "Yuanmoupithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Nacholapithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Equatorius",
+   "tier": 5
+  },
+  {
+   "answer": "Epipliopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Omomys",
+   "tier": 5
+  },
+  {
+   "answer": "Tetonius",
+   "tier": 5
+  },
+  {
+   "answer": "Shoshonius",
+   "tier": 5
+  },
+  {
+   "answer": "Cantius",
+   "tier": 5
+  },
+  {
+   "answer": "Carpolestes",
+   "tier": 5
+  },
+  {
+   "answer": "Ignacius",
+   "tier": 5
+  },
+  {
+   "answer": "Altiatlasius",
+   "tier": 5
+  },
+  {
+   "answer": "Ganlea",
+   "tier": 5
+  },
+  {
+   "answer": "Pondaungia",
+   "tier": 5
+  },
+  {
+   "answer": "Biretia",
+   "tier": 5
+  },
+  {
+   "answer": "Afrotarsius",
+   "tier": 5
+  },
+  {
+   "answer": "Saharagalago",
+   "tier": 5
+  },
+  {
+   "answer": "Wadilemur",
+   "tier": 5
+  },
+  {
+   "answer": "Karanisia",
+   "tier": 5
+  },
+  {
+   "answer": "Godinotia",
+   "tier": 5
+  },
+  {
+   "answer": "Europolemur",
+   "tier": 5
+  },
+  {
+   "answer": "Dolichopithecus",
+   "tier": 5
+  },
+  {
+   "answer": "Procynocephalus",
+   "tier": 5
+  },
+  {
+   "answer": "Theropithecus brumpti",
+   "tier": 5
+  },
+  {
+   "answer": "Parapapio",
+   "tier": 5
+  },
+  {
+   "answer": "Paracolobus",
+   "tier": 5
+  },
+  {
+   "answer": "Prohylobates",
+   "tier": 5
+  },
+  {
+   "answer": "Cartelles",
+   "tier": 5
+  },
+  {
+   "answer": "Insulacebus",
+   "tier": 5
+  },
+  {
+   "answer": "Stirtonia",
+   "tier": 5
+  },
+  {
+   "answer": "Neosaimiri",
+   "tier": 5
+  },
+  {
+   "answer": "Cebupithecia",
+   "tier": 5
+  },
+  {
+   "answer": "Lagonimico",
+   "tier": 5
+  },
+  {
+   "answer": "Killikaike",
+   "tier": 5
+  },
+  {
+   "answer": "Tremacebus",
+   "tier": 5
+  },
+  {
+   "answer": "Dolichocebus",
+   "tier": 5
+  },
+  {
+   "answer": "Chilecebus",
+   "tier": 5
+  },
+  {
+   "answer": "Soriacebus",
+   "tier": 5
+  },
+  {
+   "answer": "Carlocebus",
+   "tier": 5
+  },
+  {
+   "answer": "Mohanamico",
+   "tier": 5
+  },
+  {
+   "answer": "Szalatavus",
+   "tier": 5
+  },
+  {
+   "answer": "Skywalker Hoolock Gibbon",
+   "aliases": [
+    "Skywalker gibbon",
+    "Skywalker hoolock",
+    "Gaoligong hoolock gibbon",
+    "Hoolock tianxing",
+    "Tianxing hoolock",
+    "Gaoligong gibbon"
+   ],
+   "tier": 6,
+   "lore": "Named in 2017, partly because its describers were Star Wars fans. Its Chinese name, tianxing, means 'heaven's movement'."
+  },
+  {
+   "answer": "Cleese's Woolly Lemur",
+   "aliases": [
+    "Cleese's avahi",
+    "Cleese's lemur",
+    "John Cleese's lemur",
+    "Bemaraha woolly lemur",
+    "Avahi cleesei"
+   ],
+   "tier": 6,
+   "lore": "Named in 2005 after John Cleese, who starred with lemurs in the film Fierce Creatures and campaigned to protect them."
+  },
+  {
+   "answer": "Likweli",
+   "aliases": [
+    "Likweli monkey",
+    "Likweli colobus",
+    "Colobus congoensis"
+   ],
+   "tier": 6,
+   "lore": "A black colobus with an orange mouth, described from the Congo forest in 2026. It took a decade to photograph, and few nearby villages knew it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Primate",
+   "reason": "That's the question, not an answer. Name a kind of primate."
+  },
+  {
+   "answer": "Flying lemur",
+   "aliases": [
+    "Flying lemurs",
+    "Colugo",
+    "Cobego"
+   ],
+   "reason": "A colugo, a gliding mammal and one of the primates' closest cousins. It is no lemur, and it can't fly."
+  },
+  {
+   "answer": "Tree shrew",
+   "reason": "Once filed with the primates, now given an order of its own."
+  },
+  {
+   "answer": "Sloth",
+   "aliases": [
+    "Three-toed sloth",
+    "Two-toed sloth"
+   ],
+   "reason": "A cousin of the anteaters, not a primate, however much time it spends in the trees."
+  },
+  {
+   "answer": "Kinkajou",
+   "aliases": [
+    "Honey bear"
+   ],
+   "reason": "A rainforest cousin of the raccoons, often mistaken for a monkey."
+  },
+  {
+   "answer": "Sea monkeys",
+   "aliases": [
+    "Brine shrimp"
+   ],
+   "reason": "Brine shrimp, sold as pets in a packet. A crustacean, not a primate."
+  },
+  {
+   "answer": "Monkey puzzle",
+   "aliases": [
+    "Monkey puzzle tree"
+   ],
+   "reason": "A spiky tree from Chile, not a primate."
+  },
+  {
+   "answer": "Marmots",
+   "reason": "A large ground squirrel, not a primate."
+  },
+  {
+   "answer": "Lucy",
+   "aliases": [
+    "Ardi",
+    "Ida",
+    "Turkana Boy",
+    "Taung Child",
+    "Little Foot",
+    "Toumai",
+    "Selam",
+    "Mrs Ples",
+    "Black Skull",
+    "Kabwe skull",
+    "Broken Hill skull",
+    "Udo",
+    "El Graeco"
+   ],
+   "reason": "A single famous fossil, not a kind of primate. Name the species it belongs to."
+  },
+  {
+   "answer": "Harambe",
+   "aliases": [
+    "Koko",
+    "Bubbles",
+    "Ham the Chimp",
+    "Guy the Gorilla",
+    "Kanzi",
+    "Washoe",
+    "Nim Chimpsky",
+    "Snowflake",
+    "Cheeta",
+    "Albert II",
+    "Naruto"
+   ],
+   "reason": "A famous individual, not a kind of primate. Name the species."
+  },
+  {
+   "answer": "King Kong",
+   "aliases": [
+    "Mighty Joe Young",
+    "Caesar",
+    "Cornelius",
+    "Zira",
+    "Dr Zaius",
+    "Planet of the Apes"
+   ],
+   "reason": "A monster of the cinema, not a species."
+  },
+  {
+   "answer": "Donkey Kong",
+   "aliases": [
+    "Diddy Kong",
+    "Dixie Kong",
+    "Cranky Kong",
+    "Funky Kong"
+   ],
+   "reason": "A video game ape, not a species."
+  },
+  {
+   "answer": "Curious George",
+   "aliases": [
+    "Rafiki",
+    "King Louie",
+    "Abu",
+    "King Julien",
+    "Mojo Jojo",
+    "Marcel the monkey",
+    "Grape Ape",
+    "Magilla Gorilla",
+    "Mr Nilsson"
+   ],
+   "reason": "A character from a book or cartoon, not a species."
+  },
+  {
+   "answer": "Tarzan",
+   "reason": "Raised by apes in the stories, but a fictional man, not a kind of primate."
+  },
+  {
+   "answer": "Monkey King",
+   "aliases": [
+    "Sun Wukong",
+    "Wukong"
+   ],
+   "reason": "Sun Wukong, the trickster hero of the Chinese legend Journey to the West. Not a species."
+  },
+  {
+   "answer": "Yeti",
+   "aliases": [
+    "Bigfoot",
+    "Sasquatch",
+    "Abominable Snowman",
+    "Yowie",
+    "Skunk ape",
+    "Orang pendek",
+    "Almas",
+    "Yeren"
+   ],
+   "reason": "A creature of legend. No one has ever caught one."
+  },
+  {
+   "answer": "Missing link",
+   "reason": "A phrase, not a species. Evolution never had just one."
+  },
+  {
+   "answer": "Piltdown Man",
+   "aliases": [
+    "Piltdown"
+   ],
+   "reason": "A famous fake, exposed in 1953: a human skull with an orangutan's jaw."
+  },
+  {
+   "answer": "Primeape",
+   "aliases": [
+    "Aipom",
+    "Ambipom",
+    "Infernape",
+    "Chimchar",
+    "Monferno",
+    "Oranguru",
+    "Passimians",
+    "Grookey",
+    "Thwackey",
+    "Rillaboom",
+    "Annihilape",
+    "Pansage",
+    "Pansear",
+    "Panpour",
+    "Simisage",
+    "Simisear",
+    "Simipour"
+   ],
+   "reason": "A Pokémon, not a primate of this world."
+  }
+ ],
+ "section": "Starters"
+}

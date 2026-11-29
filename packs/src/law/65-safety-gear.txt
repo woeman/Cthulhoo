@@ -1,0 +1,43 @@
+id: law-safety-gear
+text: Name a piece of safety gear or protective equipment.
+flavor: The diver's suit is still standing on the seabed. The helmet is fine. It's what came in through the hose.
+rules: Any gear worn or used to protect people at work, in sport, on the road or at home.
+section: Starters
+---
+1 Helmet | Helmets | Bike helmet | Motorbike helmet | Hard hat | Hard hats | Hardhat
+1 Seatbelt | Seat belt | Seatbelts
+1 Life jacket | Lifejacket | Life vest | Floaties | Personal flotation device | PFD
+1 Gloves | Safety gloves | Rubber gloves | Work gloves
+1 Goggles | Safety glasses | Safety goggles | Glasses | Eye protection
+1 High-vis vest | High vis | Hi vis | Hi-vis | High visibility vest | Fluoro vest | Reflective vest
+2 Face mask | Mask | Masks | N95 | P2 mask | Respirator | Dust mask
+2 Steel-capped boots | Steel caps | Steel cap boots | Work boots | Safety boots | Boots | Gumboots
+2 Earmuffs | Earplugs | Ear protection | Hearing protection
+2 Knee pads | Elbow pads | Wrist guards | Shin pads | Shin guards
+2 Mouthguard | Mouth guard
+2 Fire extinguisher | Fire blanket | Smoke alarm | Smoke detector
+2 Harness | Safety harness | Rope | Climbing harness
+2 Car seat | Booster seat | Baby seat | Capsule
+2 Apron | Lab coat | Overalls
+2 Welding mask | Welding helmet
+2 Sunscreen | Hat | Sunglasses | Sunnies | Rashie | Rash vest
+2 First aid kit | First aid
+2 Airbag | Airbags
+2 Hazmat suit | Protective suit | PPE | Personal protective equipment
+2 Face shield | Visor
+2 Pool fence | Safety gate | Baby gate
+2 Bike lights | Reflectors | Lights
+2 Protective cup | Box | Cricket box | Pads | Cricket pads | Batting gloves
+2 Fireproof suit | Fire suit | Turnout gear | Firefighter's suit
+2 Wetsuit | Stinger suit
+2 Oven mitts | Oven gloves
+2 Breathing apparatus | Oxygen mask | Scuba gear
+2 Bulletproof vest | Body armour | Stab vest
+2 Back brace | Wrist brace
+2 Chainsaw chaps | Chaps
+2 Lead apron | X-ray apron
+2 Safety net | Guard rail | Railing
+2 Back protector | Body protector
+2 EPIRB | Distress beacon | PLB | Personal locator beacon
+6 Davy lamp | Safety lamp | Miner's lamp :: Humphry Davy's 1815 safety lamp let miners see without igniting the gas, because its wire gauze cooled the flame.
+x Safety | Protection | Danger | Seat | Shoes :: Name the actual gear.

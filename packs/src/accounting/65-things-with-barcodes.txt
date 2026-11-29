@@ -1,0 +1,44 @@
+id: accounting-things-with-barcodes
+text: Name something that usually has a barcode on it.
+flavor: Everything that sinks still carries its stripes. The deep scans them, one by one, and adds them to the tally.
+rules: Any product, item or document that commonly carries a barcode or QR code.
+section: Starters
+---
+1 Food | Groceries | Food packets | Packets | Cans | Tins | Tinned food | Canned food | Bread | Eggs | Groceries items
+1 Drinks | Soft drink | Bottles | Water bottles | Milk | Juice | Cans of drink
+1 Books | Book | Library books | Textbooks
+1 Cereal | Cereal box | Chips | Packet of chips | Biscuits | Chocolate | Lollies
+1 Clothes | Clothing tags | Price tags | Tags | Labels
+1 Parcels | Packages | Post | Mail | Boxes | Delivery boxes
+2 Tickets | Concert tickets | Movie tickets | Boarding passes | Plane tickets | Train tickets | Event tickets
+2 Library cards | Membership cards | Loyalty cards | Rewards cards | Flybuys | Everyday Rewards card | Flybuys card | Loyalty card
+2 Receipts | Dockets
+2 Toys | Video games | Games | DVDs | CDs | Movies
+2 Medicine | Medicine boxes | Pills | Prescriptions | Vitamins | Medication
+2 Shampoo | Toothpaste | Soap | Toiletries | Deodorant | Makeup | Cosmetics
+2 Cleaning products | Detergent | Washing powder | Dishwashing liquid
+2 Magazines | Newspapers | Comics
+2 Electronics | Phones | Phone boxes | Laptops | Headphones | Batteries | Chargers
+2 Luggage tags | Bag tags | Suitcase tags
+2 Hospital wristbands | Patient wristbands | Wristbands
+2 Gift cards | Vouchers | Coupons
+2 Stationery | Pens | Notebooks | Exercise books
+2 Bills | Invoices | Electricity bills | Phone bills
+2 Student cards | ID cards | Staff cards | Name badges
+2 Shoes | Shoe boxes
+2 Pet food | Dog food | Cat food
+2 Alcohol | Wine | Beer
+2 Fruit stickers | Fruit | Bananas | Apples
+2 Meat | Meat trays | Deli items
+2 Frozen food | Ice cream | Frozen peas
+2 Equipment | School laptops | Library equipment | Asset tags
+2 Rental cars | Hire cars | Shopping trolleys
+2 Menus | Restaurant tables | QR codes
+2 Lab samples | Blood tests | Test tubes
+2 Pallets | Shipping containers | Freight
+3 Airport bag tags | Baggage tags
+3 Driver's licence | Drivers licence | Licence :: Australian driver's licences carry a barcode or a QR-style code that police and venues can scan.
+3 Passport | Passports
+3 Cattle | Cattle ear tags | Livestock tags | Ear tags :: Australian cattle wear NLIS ear tags with a chip and number, so each animal can be traced from farm to sale.
+6 Wrigley's gum | Juicy Fruit | Chewing gum | Gum :: The first product ever scanned at a shop checkout was a 10-pack of Wrigley's Juicy Fruit gum, in Troy, Ohio, on 26 June 1974.
+x Barcode | Barcodes | Scanner | Checkout | QR code :: That's the code or the machine. Name something that wears one.

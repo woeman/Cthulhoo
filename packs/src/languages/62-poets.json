@@ -1,0 +1,1099 @@
+{
+ "id": "languages-poets",
+ "text": "Name a famous poet.",
+ "category": "culture",
+ "flavor": "They wrote of the sea, of drowning, of what waits below. Some of their lines still wash ashore.",
+ "rules": "Any poet, from any country or era, by full name or surname. People best known as poets, not only as songwriters.",
+ "answers": [
+  {
+   "answer": "William Shakespeare",
+   "aliases": [
+    "Shakespeare",
+    "The Bard",
+    "Shakespear",
+    "Shakspeare"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Banjo Paterson",
+   "aliases": [
+    "A. B. Paterson",
+    "AB Paterson",
+    "Andrew Barton Paterson",
+    "Banjo Patterson",
+    "Paterson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Henry Lawson",
+   "aliases": [
+    "Lawson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Edgar Allan Poe",
+   "aliases": [
+    "Poe",
+    "Edgar Allen Poe",
+    "Edgar Poe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Robert Frost",
+   "aliases": [
+    "Frost"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "William Wordsworth",
+   "aliases": [
+    "Wordsworth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emily Dickinson",
+   "aliases": [
+    "Dickinson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dr. Seuss",
+   "aliases": [
+    "Theodor Geisel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Maya Angelou",
+   "aliases": [
+    "Angelou"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dorothea Mackellar",
+   "aliases": [
+    "Mackellar",
+    "Dorothea McKellar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lord Byron",
+   "aliases": [
+    "Byron",
+    "George Gordon Byron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Percy Bysshe Shelley",
+   "aliases": [
+    "Percy Shelley",
+    "Shelley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Keats",
+   "aliases": [
+    "Keats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samuel Taylor Coleridge",
+   "aliases": [
+    "Coleridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Blake",
+   "aliases": [
+    "Blake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alfred, Lord Tennyson",
+   "aliases": [
+    "Alfred Tennyson",
+    "Lord Tennyson",
+    "Tennyson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "T. S. Eliot",
+   "aliases": [
+    "Eliot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dylan Thomas",
+   "tier": 2
+  },
+  {
+   "answer": "W. B. Yeats",
+   "aliases": [
+    "Yeats",
+    "William Butler Yeats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walt Whitman",
+   "aliases": [
+    "Whitman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sylvia Plath",
+   "aliases": [
+    "Plath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Langston Hughes",
+   "tier": 2
+  },
+  {
+   "answer": "Rudyard Kipling",
+   "aliases": [
+    "Kipling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Burns",
+   "aliases": [
+    "Burns",
+    "Rabbie Burns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Milton",
+   "aliases": [
+    "Milton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geoffrey Chaucer",
+   "aliases": [
+    "Chaucer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homer",
+   "tier": 2
+  },
+  {
+   "answer": "Virgil",
+   "aliases": [
+    "Vergil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dante Alighieri",
+   "aliases": [
+    "Dante"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oodgeroo Noonuccal",
+   "aliases": [
+    "Oodgeroo",
+    "Kath Walker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lewis Carroll",
+   "aliases": [
+    "Carroll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edward Lear",
+   "aliases": [
+    "Lear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wilfred Owen",
+   "aliases": [
+    "Owen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siegfried Sassoon",
+   "aliases": [
+    "Sassoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rupert Brooke",
+   "tier": 2
+  },
+  {
+   "answer": "John Donne",
+   "aliases": [
+    "Donne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Barrett Browning",
+   "aliases": [
+    "Barrett Browning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Browning",
+   "tier": 2
+  },
+  {
+   "answer": "Christina Rossetti",
+   "aliases": [
+    "Rossetti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Wadsworth Longfellow",
+   "aliases": [
+    "Longfellow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "E. E. Cummings",
+   "aliases": [
+    "Cummings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "W. H. Auden",
+   "aliases": [
+    "Auden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seamus Heaney",
+   "aliases": [
+    "Heaney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pablo Neruda",
+   "aliases": [
+    "Neruda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rumi",
+   "tier": 2
+  },
+  {
+   "answer": "Spike Milligan",
+   "aliases": [
+    "Milligan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shel Silverstein",
+   "aliases": [
+    "Silverstein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roald Dahl",
+   "aliases": [
+    "Dahl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amanda Gorman",
+   "tier": 2
+  },
+  {
+   "answer": "Rupi Kaur",
+   "tier": 2
+  },
+  {
+   "answer": "Allen Ginsberg",
+   "aliases": [
+    "Ginsberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Les Murray",
+   "tier": 2
+  },
+  {
+   "answer": "Judith Wright",
+   "tier": 2
+  },
+  {
+   "answer": "C. J. Dennis",
+   "tier": 2
+  },
+  {
+   "answer": "Kenneth Slessor",
+   "aliases": [
+    "Slessor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A. D. Hope",
+   "aliases": [
+    "AD Hope",
+    "Alec Hope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adam Lindsay Gordon",
+   "tier": 3
+  },
+  {
+   "answer": "Henry Kendall",
+   "aliases": [
+    "Kendall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Gilmore",
+   "aliases": [
+    "Dame Mary Gilmore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Shaw Neilson",
+   "aliases": [
+    "Shaw Neilson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bruce Dawe",
+   "aliases": [
+    "Dawe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gwen Harwood",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy Porter",
+   "tier": 3
+  },
+  {
+   "answer": "John Kinsella",
+   "tier": 3
+  },
+  {
+   "answer": "Ali Cobby Eckermann",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Davis",
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Gilbert",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Dransfield",
+   "tier": 3
+  },
+  {
+   "answer": "Douglas Stewart",
+   "tier": 3
+  },
+  {
+   "answer": "David Campbell",
+   "tier": 3
+  },
+  {
+   "answer": "Francis Webb",
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Brennan",
+   "tier": 3
+  },
+  {
+   "answer": "Lionel Fogarty",
+   "tier": 3
+  },
+  {
+   "answer": "Ellen van Neerven",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Birch",
+   "tier": 3
+  },
+  {
+   "answer": "Omar Musa",
+   "tier": 3
+  },
+  {
+   "answer": "Pam Ayres",
+   "tier": 3
+  },
+  {
+   "answer": "Ogden Nash",
+   "tier": 3
+  },
+  {
+   "answer": "Hilaire Belloc",
+   "aliases": [
+    "Belloc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roger McGough",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Rosen",
+   "tier": 3
+  },
+  {
+   "answer": "Benjamin Zephaniah",
+   "tier": 3
+  },
+  {
+   "answer": "John Agard",
+   "tier": 3
+  },
+  {
+   "answer": "Grace Nichols",
+   "tier": 3
+  },
+  {
+   "answer": "Carol Ann Duffy",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Armitage",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Hughes",
+   "tier": 3
+  },
+  {
+   "answer": "Philip Larkin",
+   "aliases": [
+    "Larkin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Betjeman",
+   "aliases": [
+    "Betjeman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stevie Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Hardy",
+   "tier": 3
+  },
+  {
+   "answer": "Gerard Manley Hopkins",
+   "aliases": [
+    "Hopkins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Arnold",
+   "tier": 3
+  },
+  {
+   "answer": "A. E. Housman",
+   "aliases": [
+    "AE Housman",
+    "Housman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter de la Mare",
+   "aliases": [
+    "de la Mare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Masefield",
+   "aliases": [
+    "Masefield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Graves",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Thomas",
+   "tier": 3
+  },
+  {
+   "answer": "Isaac Rosenberg",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Gray",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Pope",
+   "aliases": [
+    "Pope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrew Marvell",
+   "aliases": [
+    "Marvell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ben Jonson",
+   "tier": 3
+  },
+  {
+   "answer": "Edmund Spenser",
+   "aliases": [
+    "Spenser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Marlowe",
+   "aliases": [
+    "Marlowe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sir Philip Sidney",
+   "aliases": [
+    "Philip Sidney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Herbert",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Herrick",
+   "tier": 3
+  },
+  {
+   "answer": "John Dryden",
+   "aliases": [
+    "Dryden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oscar Wilde",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Louis Stevenson",
+   "tier": 3
+  },
+  {
+   "answer": "Walter Scott",
+   "aliases": [
+    "Sir Walter Scott"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Bishop",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Lowell",
+   "tier": 3
+  },
+  {
+   "answer": "Anne Sexton",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Oliver",
+   "tier": 3
+  },
+  {
+   "answer": "Billy Collins",
+   "tier": 3
+  },
+  {
+   "answer": "Carl Sandburg",
+   "aliases": [
+    "Sandburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Carlos Williams",
+   "tier": 3
+  },
+  {
+   "answer": "Wallace Stevens",
+   "tier": 3
+  },
+  {
+   "answer": "Ezra Pound",
+   "tier": 3
+  },
+  {
+   "answer": "Hilda Doolittle",
+   "aliases": [
+    "H.D."
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marianne Moore",
+   "tier": 3
+  },
+  {
+   "answer": "Gwendolyn Brooks",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Service",
+   "tier": 3
+  },
+  {
+   "answer": "Joyce Kilmer",
+   "tier": 3
+  },
+  {
+   "answer": "Emma Lazarus",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Laurence Dunbar",
+   "tier": 3
+  },
+  {
+   "answer": "Ella Wheeler Wilcox",
+   "tier": 3
+  },
+  {
+   "answer": "Edna St. Vincent Millay",
+   "tier": 3
+  },
+  {
+   "answer": "Dorothy Parker",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Bukowski",
+   "aliases": [
+    "Bukowski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack Kerouac",
+   "tier": 3
+  },
+  {
+   "answer": "Lawrence Ferlinghetti",
+   "tier": 3
+  },
+  {
+   "answer": "Audre Lorde",
+   "tier": 3
+  },
+  {
+   "answer": "Nikki Giovanni",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Vuong",
+   "tier": 3
+  },
+  {
+   "answer": "Warsan Shire",
+   "tier": 3
+  },
+  {
+   "answer": "Kahlil Gibran",
+   "aliases": [
+    "Khalil Gibran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omar Khayyam",
+   "tier": 3
+  },
+  {
+   "answer": "Hafez",
+   "aliases": [
+    "Hafiz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ovid",
+   "tier": 3
+  },
+  {
+   "answer": "Sappho",
+   "tier": 3
+  },
+  {
+   "answer": "Horace",
+   "tier": 3
+  },
+  {
+   "answer": "Catullus",
+   "tier": 3
+  },
+  {
+   "answer": "Petrarch",
+   "tier": 3
+  },
+  {
+   "answer": "Goethe",
+   "aliases": [
+    "Johann Wolfgang von Goethe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Friedrich Schiller",
+   "aliases": [
+    "Schiller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heinrich Heine",
+   "aliases": [
+    "Heine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rainer Maria Rilke",
+   "aliases": [
+    "Rilke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Baudelaire",
+   "aliases": [
+    "Baudelaire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Rimbaud",
+   "aliases": [
+    "Rimbaud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Verlaine",
+   "aliases": [
+    "Verlaine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victor Hugo",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Pushkin",
+   "aliases": [
+    "Pushkin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anna Akhmatova",
+   "aliases": [
+    "Akhmatova"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federico García Lorca",
+   "aliases": [
+    "Lorca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Octavio Paz",
+   "tier": 3
+  },
+  {
+   "answer": "Gabriela Mistral",
+   "tier": 3
+  },
+  {
+   "answer": "Rabindranath Tagore",
+   "aliases": [
+    "Tagore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matsuo Bashō",
+   "aliases": [
+    "Basho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Li Bai",
+   "aliases": [
+    "Li Po"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Du Fu",
+   "tier": 3
+  },
+  {
+   "answer": "Wisława Szymborska",
+   "aliases": [
+    "Szymborska"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Czesław Miłosz",
+   "tier": 3
+  },
+  {
+   "answer": "Derek Walcott",
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Brodsky",
+   "tier": 3
+  },
+  {
+   "answer": "Leonard Cohen",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Dylan",
+   "tier": 3
+  },
+  {
+   "answer": "James K. Baxter",
+   "tier": 3
+  },
+  {
+   "answer": "Hone Tuwhare",
+   "tier": 3
+  },
+  {
+   "answer": "Patrick Kavanagh",
+   "tier": 3
+  },
+  {
+   "answer": "Eavan Boland",
+   "tier": 3
+  },
+  {
+   "answer": "Hugh MacDiarmid",
+   "tier": 3
+  },
+  {
+   "answer": "Edwin Morgan",
+   "tier": 3
+  },
+  {
+   "answer": "Jackie Kay",
+   "tier": 3
+  },
+  {
+   "answer": "R. S. Thomas",
+   "tier": 3
+  },
+  {
+   "answer": "John Clare",
+   "tier": 3
+  },
+  {
+   "answer": "Barcroft Boake",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Harpur",
+   "tier": 4
+  },
+  {
+   "answer": "John O'Brien",
+   "aliases": [
+    "Patrick Joseph Hartigan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Will Ogilvie",
+   "tier": 4
+  },
+  {
+   "answer": "Bernard O'Dowd",
+   "tier": 4
+  },
+  {
+   "answer": "Victor Daley",
+   "tier": 4
+  },
+  {
+   "answer": "Hugh McCrae",
+   "tier": 4
+  },
+  {
+   "answer": "Rosemary Dobson",
+   "tier": 4
+  },
+  {
+   "answer": "Judith Beveridge",
+   "tier": 4
+  },
+  {
+   "answer": "Robert Adamson",
+   "tier": 4
+  },
+  {
+   "answer": "John Tranter",
+   "tier": 4
+  },
+  {
+   "answer": "Kevin Hart",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Porter",
+   "tier": 4
+  },
+  {
+   "answer": "Vincent Buckley",
+   "tier": 4
+  },
+  {
+   "answer": "R. D. FitzGerald",
+   "aliases": [
+    "Robert D. FitzGerald"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lesbia Harford",
+   "tier": 4
+  },
+  {
+   "answer": "Anne Bradstreet",
+   "tier": 4
+  },
+  {
+   "answer": "Phillis Wheatley",
+   "tier": 4
+  },
+  {
+   "answer": "Enheduanna",
+   "tier": 6,
+   "lore": "A high priestess of the moon god in the Sumerian city of Ur, around 2300 BC. She is the earliest writer in history known by name."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Poet",
+   "aliases": [
+    "Poetry",
+    "Poem",
+    "Writer",
+    "Novelist"
+   ],
+   "reason": "Which poet? The deep wants a name."
+  },
+  {
+   "answer": "Charles Dickens",
+   "aliases": [
+    "Jane Austen",
+    "J. K. Rowling",
+    "Stephen King"
+   ],
+   "reason": "A novelist, not a poet."
+  },
+  {
+   "answer": "Taylor Swift",
+   "aliases": [
+    "Ed Sheeran",
+    "Paul Kelly"
+   ],
+   "reason": "A songwriter, and the deep wants a poet."
+  }
+ ],
+ "section": "Word play"
+}

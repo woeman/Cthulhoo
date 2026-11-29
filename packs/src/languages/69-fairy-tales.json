@@ -1,0 +1,4300 @@
+{
+ "id": "languages-fairy-tales",
+ "text": "Name a fairy tale.",
+ "category": "myth",
+ "flavor": "Stay on the path. Don't open the door. They were never meant to send you to sleep.",
+ "rules": "Any fairy tale or folk tale, traditional or literary, from the Grimms, Perrault and Andersen to the world's storytellers, by any common title. Fables, myths, epics, Robin Hood and King Arthur, nursery rhymes, novels and films don't count.",
+ "answers": [
+  {
+   "answer": "Cinderella",
+   "aliases": [
+    "Cendrillon",
+    "Aschenputtel",
+    "Cenerentola",
+    "Ashputtel",
+    "The Little Glass Slipper",
+    "The Cat Cinderella",
+    "La Cenicienta",
+    "Cinderella, or the Little Glass Slipper",
+    "The Glass Slipper",
+    "Aschenbrödel",
+    "Zolushka",
+    "Cinderella and the Glass Slipper"
+   ],
+   "tier": 1,
+   "lore": "Some claim Perrault's glass slipper was a misheard fur one, vair for verre. Most scholars say he meant glass all along."
+  },
+  {
+   "answer": "Snow White",
+   "aliases": [
+    "Snow White and the Seven Dwarfs",
+    "Snow White and the Seven Dwarves",
+    "Schneewittchen",
+    "Little Snow-White",
+    "Blancanieves",
+    "Biancaneve"
+   ],
+   "tier": 1,
+   "lore": "In the Grimms' first edition, the jealous queen was Snow White's own mother."
+  },
+  {
+   "answer": "Little Red Riding Hood",
+   "aliases": [
+    "Red Riding Hood",
+    "Little Red Cap",
+    "Rotkäppchen",
+    "Le Petit Chaperon Rouge",
+    "Caperucita Roja",
+    "Cappuccetto Rosso",
+    "Little Red Riding Hood and the Wolf",
+    "Red Riding Hood and the Wolf"
+   ],
+   "tier": 1,
+   "lore": "In Perrault's version of 1697 the wolf wins, and nobody comes to the rescue. The moral warns girls about charming strangers."
+  },
+  {
+   "answer": "Hansel and Gretel",
+   "aliases": [
+    "Hänsel und Gretel",
+    "Hansel",
+    "Gretel"
+   ],
+   "tier": 1,
+   "lore": "In the Grimms' first edition it was the children's own mother, not a stepmother, who wanted them lost in the woods."
+  },
+  {
+   "answer": "Rapunzel",
+   "tier": 1,
+   "lore": "Named after the plant her mother craved: rampion, a salad leaf."
+  },
+  {
+   "answer": "Sleeping Beauty",
+   "aliases": [
+    "Little Briar Rose",
+    "Briar Rose",
+    "Brier Rose",
+    "Dornröschen",
+    "La Belle au bois dormant",
+    "The Sleeping Beauty in the Wood"
+   ],
+   "tier": 1,
+   "lore": "Perrault's tale carries on past the happy ending: the prince's mother is an ogress with an appetite for her grandchildren."
+  },
+  {
+   "answer": "Goldilocks and the Three Bears",
+   "aliases": [
+    "Goldilocks",
+    "The Three Bears",
+    "The Story of the Three Bears"
+   ],
+   "tier": 1,
+   "lore": "In the first printed version, by the poet Robert Southey in 1837, the intruder was a bad-tempered old woman."
+  },
+  {
+   "answer": "Jack and the Beanstalk",
+   "aliases": [
+    "The Story of Jack and the Beanstalk",
+    "Jack and the Bean Tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Three Little Pigs",
+   "aliases": [
+    "Three Pigs",
+    "The Story of the Three Little Pigs",
+    "Los Tres Cerditos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beauty and the Beast",
+   "aliases": [
+    "La Belle et la Bête"
+   ],
+   "tier": 1,
+   "lore": "A 2016 study of how folk tales spread suggested its roots go back some four thousand years."
+  },
+  {
+   "answer": "Rumpelstiltskin",
+   "aliases": [
+    "Rumplestiltskin",
+    "Rumpelstilzchen",
+    "Rumpelstilskin",
+    "Rumplestiltzkin",
+    "Rumpelstiltzkin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Little Mermaid",
+   "aliases": [
+    "Den lille Havfrue"
+   ],
+   "tier": 1,
+   "lore": "Andersen's mermaid never gets her prince. She dissolves into sea foam and rises as a spirit of the air. Her statue has sat in Copenhagen harbour since 1913."
+  },
+  {
+   "answer": "The Frog Prince",
+   "aliases": [
+    "The Frog King",
+    "The Frog King, or Iron Henry",
+    "The Princess and the Frog",
+    "The Frog King, or Iron Heinrich",
+    "Der Froschkönig",
+    "Iron Heinrich",
+    "Iron Henry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Ugly Duckling",
+   "aliases": [
+    "Den grimme Ælling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Princess and the Pea",
+   "aliases": [
+    "The Princess on the Pea",
+    "The Real Princess",
+    "Prinsessen på Ærten"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Emperor's New Clothes",
+   "aliases": [
+    "The Emperor's New Suit",
+    "Kejserens nye Klæder"
+   ],
+   "tier": 2,
+   "lore": "Andersen added the child who points out the truth at the last moment, just before the tale went to print."
+  },
+  {
+   "answer": "Puss in Boots",
+   "aliases": [
+    "The Master Cat",
+    "Le Maître chat",
+    "Le Chat botté",
+    "Der gestiefelte Kater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three Billy Goats Gruff",
+   "aliases": [
+    "Billy Goats Gruff",
+    "Three Billy Goats",
+    "Billy Goat Gruff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Gingerbread Man",
+   "aliases": [
+    "The Gingerbread Boy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aladdin",
+   "aliases": [
+    "Aladdin and the Wonderful Lamp",
+    "Aladdin and the Magic Lamp",
+    "Aladdin's Lamp",
+    "Alladin",
+    "Alladdin",
+    "Aladin"
+   ],
+   "tier": 2,
+   "lore": "Not in any old manuscript of the Arabian Nights. A Syrian storyteller told it to the French translator Antoine Galland in 1709."
+  },
+  {
+   "answer": "The Snow Queen",
+   "aliases": [
+    "Snedronningen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thumbelina",
+   "aliases": [
+    "Thumbelisa",
+    "Tommelise",
+    "Inchelina",
+    "Thumblina",
+    "Thumbalina",
+    "Little Tiny",
+    "Little Tiny, or Thumbelina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Little Match Girl",
+   "aliases": [
+    "The Little Match Seller",
+    "The Match Girl",
+    "The Little Matchstick Girl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Pied Piper of Hamelin",
+   "aliases": [
+    "Pied Piper",
+    "The Ratcatcher of Hamelin"
+   ],
+   "tier": 2,
+   "lore": "Hamelin's old records mourned 130 children lost in 1284. Nobody knows what really happened to them."
+  },
+  {
+   "answer": "The Elves and the Shoemaker",
+   "aliases": [
+    "The Shoemaker and the Elves",
+    "The Elves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluebeard",
+   "aliases": [
+    "Barbe bleue",
+    "La Barbe bleue"
+   ],
+   "tier": 2,
+   "lore": "Some link him to Gilles de Rais, a French nobleman hanged in 1440. Most scholars doubt it."
+  },
+  {
+   "answer": "Tom Thumb",
+   "aliases": [
+    "Thumbling",
+    "Tom Thumbe",
+    "Thumbthick"
+   ],
+   "tier": 2,
+   "lore": "The History of Tom Thumbe, of 1621, is the oldest fairy tale known to have been printed in English."
+  },
+  {
+   "answer": "The Twelve Dancing Princesses",
+   "aliases": [
+    "The Shoes That Were Danced to Pieces",
+    "The Worn-Out Dancing Shoes",
+    "The Dancing Princesses",
+    "The Twelve Princesses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Steadfast Tin Soldier",
+   "aliases": [
+    "The Brave Tin Soldier",
+    "The Tin Soldier",
+    "The Constant Tin Soldier",
+    "The Hardy Tin Soldier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Red Shoes",
+   "tier": 2
+  },
+  {
+   "answer": "Ali Baba and the Forty Thieves",
+   "aliases": [
+    "Ali Baba",
+    "Ali Baba and the 40 Thieves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinbad the Sailor",
+   "aliases": [
+    "Sinbad",
+    "Sindbad",
+    "The Voyages of Sinbad",
+    "Sindbad the Sailor",
+    "The Seven Voyages of Sinbad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dick Whittington",
+   "aliases": [
+    "Dick Whittington and His Cat",
+    "Whittington and His Cat",
+    "Whittington"
+   ],
+   "tier": 2,
+   "lore": "Richard Whittington was real, and Lord Mayor of London four times. Nobody knows whether he had a cat."
+  },
+  {
+   "answer": "Jack the Giant Killer",
+   "tier": 2
+  },
+  {
+   "answer": "Chicken Licken",
+   "aliases": [
+    "Henny Penny",
+    "Chicken Little",
+    "Chicken Lickin",
+    "The Sky Is Falling"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "The Sky Is Falling"
+     ],
+     "line": "That is what the chicken keeps shouting. The deep has checked, and it is not. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Little Red Hen",
+   "tier": 2
+  },
+  {
+   "answer": "The Enormous Turnip",
+   "aliases": [
+    "The Giant Turnip",
+    "The Gigantic Turnip",
+    "Repka",
+    "The Great Big Enormous Turnip",
+    "The Turnip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Bremen Town Musicians",
+   "aliases": [
+    "The Town Musicians of Bremen",
+    "The Musicians of Bremen",
+    "The Bremen Musicians",
+    "Die Bremer Stadtmusikanten"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stone Soup",
+   "aliases": [
+    "Nail Soup",
+    "Button Soup",
+    "Axe Soup",
+    "Axe Porridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Nutcracker",
+   "aliases": [
+    "The Nutcracker and the Mouse King"
+   ],
+   "tier": 2,
+   "lore": "Hoffmann's tale of 1816 is far stranger than the ballet, with a Mouse King who has seven heads."
+  },
+  {
+   "answer": "The Golden Goose",
+   "aliases": [
+    "Die goldene Gans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Brave Little Tailor",
+   "aliases": [
+    "The Valiant Little Tailor",
+    "Seven at One Blow",
+    "The Gallant Tailor",
+    "Das tapfere Schneiderlein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow-White and Rose-Red",
+   "aliases": [
+    "Schneeweißchen und Rosenrot",
+    "Rose Red"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Goose Girl",
+   "aliases": [
+    "Die Gänsemagd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Fisherman and His Wife",
+   "aliases": [
+    "Von dem Fischer un syner Fru"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Wolf and the Seven Little Kids",
+   "aliases": [
+    "The Wolf and the Seven Young Goats",
+    "The Wolf and the Seven Kids",
+    "The Wolf and the Seven Goats",
+    "The Wolf and the Seven Young Kids",
+    "Der Wolf und die sieben jungen Geißlein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Six Swans",
+   "aliases": [
+    "Die sechs Schwäne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Twelve Brothers",
+   "aliases": [
+    "Die zwölf Brüder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Seven Ravens",
+   "aliases": [
+    "Die sieben Raben"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Juniper Tree",
+   "aliases": [
+    "The Almond Tree",
+    "Von dem Machandelboom"
+   ],
+   "tier": 3,
+   "lore": "The Grimms had it from a painter, Philipp Otto Runge, who wrote it down in Low German dialect."
+  },
+  {
+   "answer": "Mother Holle",
+   "aliases": [
+    "Mother Hulda",
+    "Frau Holle",
+    "Mother Holly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brother and Sister",
+   "aliases": [
+    "Little Brother and Little Sister",
+    "Brüderchen und Schwesterchen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Magic Porridge Pot",
+   "aliases": [
+    "Sweet Porridge",
+    "Der süße Brei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Nightingale",
+   "aliases": [
+    "The Emperor and the Nightingale",
+    "The Emperor's Nightingale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Tinderbox",
+   "tier": 3
+  },
+  {
+   "answer": "The Wild Swans",
+   "aliases": [
+    "The Eleven Wild Swans",
+    "The Eleven Swans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Fir Tree",
+   "aliases": [
+    "The Little Fir Tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Happy Prince",
+   "tier": 3
+  },
+  {
+   "answer": "The Selfish Giant",
+   "tier": 3
+  },
+  {
+   "answer": "Babes in the Wood",
+   "aliases": [
+    "The Children in the Wood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "East of the Sun and West of the Moon",
+   "aliases": [
+    "East o' the Sun and West o' the Moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasilisa the Beautiful",
+   "aliases": [
+    "Vasilisa the Fair",
+    "Vasilisa",
+    "Wassilissa the Beautiful",
+    "Vasilisa Prekrasnaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Frog Princess",
+   "aliases": [
+    "The Frog Tsarevna",
+    "The Frog Queen",
+    "Tsarevna Lyagushka",
+    "Vasilisa the Wise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Firebird",
+   "aliases": [
+    "Ivan Tsarevich, the Firebird and the Grey Wolf",
+    "Tsarevich Ivan, the Firebird and the Grey Wolf",
+    "Prince Ivan, the Firebird and the Grey Wolf",
+    "The Tale of the Firebird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Snow Maiden",
+   "aliases": [
+    "Snegurochka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baba Yaga",
+   "tier": 3,
+   "lore": "Her hut stands on chicken legs, and turns to face you only if you know the words to ask it."
+  },
+  {
+   "answer": "Masha and the Bear",
+   "aliases": [
+    "Masha i Medved"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Momotaro",
+   "aliases": [
+    "Peach Boy"
+   ],
+   "tier": 3,
+   "lore": "A boy found inside a giant peach, who sets off to fight ogres with a dog, a monkey and a pheasant."
+  },
+  {
+   "answer": "Urashima Taro",
+   "aliases": [
+    "Urashima"
+   ],
+   "tier": 3,
+   "lore": "A fisherman spends three days in a palace under the sea, and comes home to find three hundred years have passed."
+  },
+  {
+   "answer": "The Tale of the Bamboo Cutter",
+   "aliases": [
+    "Princess Kaguya",
+    "Kaguya-hime",
+    "The Tale of Princess Kaguya",
+    "Taketori Monogatari",
+    "Bamboo Cutter"
+   ],
+   "tier": 3,
+   "lore": "A princess found inside a glowing stalk of bamboo, who must at last return to the Moon. Japan's oldest surviving prose tale."
+  },
+  {
+   "answer": "King Thrushbeard",
+   "aliases": [
+    "King Grisly-Beard",
+    "König Drosselbart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iron John",
+   "aliases": [
+    "Iron Hans",
+    "Eisenhans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Water of Life",
+   "aliases": [
+    "Das Wasser des Lebens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Golden Bird",
+   "aliases": [
+    "Der goldene Vogel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hans in Luck",
+   "aliases": [
+    "Lucky Hans",
+    "Hans im Glück"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Robber Bridegroom",
+   "aliases": [
+    "Der Räuberbräutigam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anansi",
+   "aliases": [
+    "Anansi the Spider",
+    "Ananse",
+    "Anancy",
+    "Kwaku Ananse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brer Rabbit",
+   "aliases": [
+    "Brer Rabbit and the Tar-Baby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Velveteen Rabbit",
+   "aliases": [
+    "The Velveteen Rabbit, or How Toys Become Real",
+    "How Toys Become Real"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rip Van Winkle",
+   "tier": 3
+  },
+  {
+   "answer": "Mulan",
+   "aliases": [
+    "Hua Mulan",
+    "Fa Mulan",
+    "The Ballad of Mulan",
+    "The Legend of Mulan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saint George and the Dragon",
+   "aliases": [
+    "George and the Dragon",
+    "St George and the Dragon",
+    "Saint George",
+    "St George"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter and the Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "The Mitten",
+   "aliases": [
+    "Rukavychka",
+    "The Mitten: A Ukrainian Folktale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akbar and Birbal",
+   "aliases": [
+    "Akbar Birbal",
+    "Birbal",
+    "Akbar and Birbal Stories",
+    "Akbar-Birbal Tales"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Sorcerer's Apprentice",
+   "aliases": [
+    "Der Zauberlehrling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Girl Without Hands",
+   "aliases": [
+    "The Handless Maiden",
+    "The Maiden Without Hands",
+    "The Armless Maiden"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Faithful John",
+   "aliases": [
+    "Trusty John",
+    "Faithful Johannes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Devil with the Three Golden Hairs",
+   "aliases": [
+    "The Devil's Three Golden Hairs",
+    "The Three Golden Hairs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Three Spinners",
+   "aliases": [
+    "The Three Spinning Women"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The White Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Clever Elsie",
+   "tier": 4
+  },
+  {
+   "answer": "Fitcher's Bird",
+   "aliases": [
+    "Fitcher's Feathered Bird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Singing Bone",
+   "tier": 4
+  },
+  {
+   "answer": "The Boy Who Went Forth to Learn What Fear Was",
+   "aliases": [
+    "The Story of the Youth Who Went Forth to Learn What Fear Was",
+    "The Boy Who Wanted to Learn What Fear Was",
+    "The Youth Who Could Not Shudder",
+    "The Boy Who Left Home to Learn Fear",
+    "The Boy Who Could Not Shudder",
+    "The Boy Who Knew No Fear",
+    "The Youth Who Wanted to Learn What Fear Was",
+    "The Story of a Boy Who Went Forth to Learn Fear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Godfather Death",
+   "aliases": [
+    "Death as Godfather",
+    "Death the Godfather"
+   ],
+   "tier": 4,
+   "lore": "Death stands godfather to a poor boy and makes him a great doctor, then shows him a cave of candles, each one a life."
+  },
+  {
+   "answer": "The Wishing-Table",
+   "aliases": [
+    "The Table, the Ass and the Stick",
+    "Table-Be-Set",
+    "The Wishing Table, the Gold Donkey and the Cudgel",
+    "Tischlein deck dich",
+    "The Ass, the Table and the Stick",
+    "Table-Be-Set, Gold-Donkey, and Cudgel-out-of-the-Sack"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Three Little Men in the Wood",
+   "aliases": [
+    "The Three Little Men in the Woods"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jorinde and Joringel",
+   "aliases": [
+    "Jorinda and Jorindel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "All-Kinds-of-Fur",
+   "aliases": [
+    "Allerleirauh",
+    "Many-Furs",
+    "Thousandfurs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Star Money",
+   "aliases": [
+    "The Star Talers",
+    "The Star Coins",
+    "Sterntaler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Twelve Huntsmen",
+   "tier": 4
+  },
+  {
+   "answer": "The Three Feathers",
+   "tier": 4
+  },
+  {
+   "answer": "The Queen Bee",
+   "tier": 4
+  },
+  {
+   "answer": "The Blue Light",
+   "tier": 4
+  },
+  {
+   "answer": "Bearskin",
+   "tier": 4
+  },
+  {
+   "answer": "Hans My Hedgehog",
+   "aliases": [
+    "Hans the Hedgehog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Hare and the Hedgehog",
+   "aliases": [
+    "The Hedgehog and the Hare"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maid Maleen",
+   "tier": 4
+  },
+  {
+   "answer": "The Golden Key",
+   "tier": 4
+  },
+  {
+   "answer": "The Two Brothers",
+   "tier": 4
+  },
+  {
+   "answer": "The Snowman",
+   "tier": 4,
+   "lore": "Andersen's snowman falls hopelessly in love with a stove. Raymond Briggs's is a different fellow."
+  },
+  {
+   "answer": "The Swineherd",
+   "tier": 4
+  },
+  {
+   "answer": "Little Claus and Big Claus",
+   "aliases": [
+    "Big Claus and Little Claus",
+    "Little Klaus and Big Klaus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Shadow",
+   "tier": 4
+  },
+  {
+   "answer": "The Shepherdess and the Chimney Sweep",
+   "aliases": [
+    "The Shepherdess and the Sweep"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Story of a Mother",
+   "tier": 4
+  },
+  {
+   "answer": "The Nightingale and the Rose",
+   "tier": 4
+  },
+  {
+   "answer": "Molly Whuppie",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Fox",
+   "tier": 4
+  },
+  {
+   "answer": "Cap o' Rushes",
+   "tier": 4
+  },
+  {
+   "answer": "Tattercoats",
+   "tier": 4
+  },
+  {
+   "answer": "Kate Crackernuts",
+   "tier": 4
+  },
+  {
+   "answer": "Childe Rowland",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Tit Tot",
+   "tier": 4
+  },
+  {
+   "answer": "Tam Lin",
+   "aliases": [
+    "Tamlane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lazy Jack",
+   "tier": 4
+  },
+  {
+   "answer": "The Three Sillies",
+   "tier": 4
+  },
+  {
+   "answer": "The Lambton Worm",
+   "tier": 4
+  },
+  {
+   "answer": "The Princess on the Glass Hill",
+   "aliases": [
+    "The Princess on the Glass Mountain",
+    "The Glass Mountain"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Giant Who Had No Heart in His Body",
+   "aliases": [
+    "The Giant Who Had No Heart"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Why the Sea Is Salt",
+   "aliases": [
+    "Why the Sea Is Salty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Pancake",
+   "aliases": [
+    "The Runaway Pancake",
+    "The Fat Pancake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koschei the Deathless",
+   "aliases": [
+    "The Death of Koschei the Deathless",
+    "Koschei",
+    "Kashchey the Deathless"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Morozko",
+   "aliases": [
+    "Father Frost",
+    "Grandfather Frost"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maria Morevna",
+   "aliases": [
+    "Marya Morevna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Fool of the World and the Flying Ship",
+   "aliases": [
+    "The Flying Ship"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Little Humpbacked Horse",
+   "aliases": [
+    "The Humpbacked Horse",
+    "Konyok-Gorbunok"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Tale of Tsar Saltan",
+   "aliases": [
+    "Tsar Saltan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Tale of the Fisherman and the Fish",
+   "aliases": [
+    "The Fisherman and the Golden Fish",
+    "The Golden Fish",
+    "The Fisherman and the Fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Golden Cockerel",
+   "aliases": [
+    "The Tale of the Golden Cockerel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kolobok",
+   "aliases": [
+    "The Bun",
+    "The Little Bun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Twelve Months",
+   "tier": 4
+  },
+  {
+   "answer": "Ivan the Fool",
+   "aliases": [
+    "Ivan the Ninny"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Fisherman and the Jinni",
+   "aliases": [
+    "The Fisherman and the Genie",
+    "The Fisherman and the Djinn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hop-o'-My-Thumb",
+   "aliases": [
+    "Le Petit Poucet",
+    "Little Thumb",
+    "Little Poucet",
+    "Little Thumbling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Donkeyskin",
+   "aliases": [
+    "Peau d'Âne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diamonds and Toads",
+   "aliases": [
+    "The Fairies",
+    "Toads and Diamonds"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The White Cat",
+   "tier": 4
+  },
+  {
+   "answer": "The Love for Three Oranges",
+   "aliases": [
+    "The Three Oranges",
+    "The Three Citrons",
+    "The Love of Three Oranges"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Undine",
+   "aliases": [
+    "Ondine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Issun-boshi",
+   "aliases": [
+    "One-Inch Boy",
+    "Little One-Inch",
+    "The Inch-High Samurai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Crane Wife",
+   "aliases": [
+    "The Grateful Crane",
+    "Tsuru no Ongaeshi",
+    "Tsuru Nyobo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kintaro",
+   "aliases": [
+    "Golden Boy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Tongue-Cut Sparrow",
+   "aliases": [
+    "Shita-kiri Suzume"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ye Xian",
+   "aliases": [
+    "Yeh-Shen",
+    "Chinese Cinderella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lon Po Po",
+   "tier": 4
+  },
+  {
+   "answer": "The Cowherd and the Weaver Girl",
+   "aliases": [
+    "The Weaver Girl and the Cowherd",
+    "The Cowherd and the Weaver"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Butterfly Lovers",
+   "aliases": [
+    "Liang Zhu",
+    "Liang Shanbo and Zhu Yingtai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Legend of the White Snake",
+   "aliases": [
+    "Madame White Snake",
+    "The White Snake Lady",
+    "Lady White Snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Magic Paintbrush",
+   "aliases": [
+    "Ma Liang and the Magic Brush",
+    "The Magic Brush",
+    "Ma Liang"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cupid and Psyche",
+   "aliases": [
+    "Psyche and Cupid",
+    "Eros and Psyche"
+   ],
+   "tier": 4,
+   "lore": "Told in a Roman novel of the second century, it is often called one of the oldest fairy tales ever written down."
+  },
+  {
+   "answer": "Anansi and the Pot of Wisdom",
+   "tier": 4
+  },
+  {
+   "answer": "How Anansi Got the Stories",
+   "aliases": [
+    "A Story, a Story",
+    "Anansi and the Sky God",
+    "Anansi and Nyame"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Children of Lir",
+   "aliases": [
+    "The Fate of the Children of Lir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Teeny-Tiny",
+   "aliases": [
+    "The Teeny-Tiny Woman"
+   ],
+   "tier": 4,
+   "lore": "A teeny-tiny woman takes a bone from a churchyard, and a teeny-tiny voice from her cupboard keeps asking for it back."
+  },
+  {
+   "answer": "William Tell",
+   "aliases": [
+    "Wilhelm Tell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lady Godiva",
+   "aliases": [
+    "Godiva"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paul Bunyan",
+   "aliases": [
+    "Paul Bunyan and Babe the Blue Ox",
+    "Babe the Blue Ox"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John Henry",
+   "aliases": [
+    "John Henry the Steel-Driving Man",
+    "The Steel-Driving Man"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nasreddin",
+   "aliases": [
+    "Nasreddin Hodja",
+    "Nasreddin Hoca",
+    "Mullah Nasruddin",
+    "Mulla Nasruddin",
+    "Nasruddin",
+    "Mulla Nasreddin",
+    "Juha",
+    "Djuha",
+    "Goha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tenali Rama",
+   "aliases": [
+    "Tenali Raman",
+    "Tenali Ramakrishna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Why Mosquitoes Buzz in People's Ears",
+   "tier": 4
+  },
+  {
+   "answer": "Mufaro's Beautiful Daughters",
+   "tier": 4
+  },
+  {
+   "answer": "Goblin Market",
+   "tier": 4
+  },
+  {
+   "answer": "How the Leopard Got His Spots",
+   "tier": 4
+  },
+  {
+   "answer": "The Elephant's Child",
+   "aliases": [
+    "How the Elephant Got His Trunk"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "How the Camel Got His Hump",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas the Rhymer",
+   "aliases": [
+    "True Thomas",
+    "Thomas Rhymer",
+    "Thomas of Erceldoune"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Selkie Bride",
+   "aliases": [
+    "The Selkie Wife",
+    "The Seal Wife",
+    "The Seal Woman",
+    "The Seal Maiden"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Salmon of Knowledge",
+   "aliases": [
+    "The Salmon of Wisdom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Finn McCool and the Giant's Causeway",
+   "aliases": [
+    "Finn McCool",
+    "Finn MacCool",
+    "Fionn mac Cumhaill",
+    "Fin M'Coul",
+    "A Legend of Knockmany",
+    "The Giant's Causeway"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "La Llorona",
+   "aliases": [
+    "The Weeping Woman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tiddalik",
+   "aliases": [
+    "Tiddalick",
+    "Tiddalik the Frog",
+    "Tiddalick the Frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Spirit in the Bottle",
+   "aliases": [
+    "The Spirit in the Glass Bottle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "One-Eye, Two-Eyes and Three-Eyes",
+   "aliases": [
+    "Little One-Eye, Little Two-Eyes and Little Three-Eyes",
+    "Little Two-Eyes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Mouse, the Bird and the Sausage",
+   "tier": 5
+  },
+  {
+   "answer": "Clever Gretel",
+   "tier": 5
+  },
+  {
+   "answer": "Donkey Cabbages",
+   "aliases": [
+    "The Salad",
+    "Cabbage Donkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Old Woman in the Wood",
+   "tier": 5
+  },
+  {
+   "answer": "The Glass Coffin",
+   "tier": 5
+  },
+  {
+   "answer": "The Nixie of the Mill-Pond",
+   "aliases": [
+    "The Nixie in the Pond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frau Trude",
+   "aliases": [
+    "Mother Trudy",
+    "Old Mother Trudy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Clever Peasant Girl",
+   "aliases": [
+    "The Peasant's Wise Daughter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Three Snake-Leaves",
+   "tier": 5
+  },
+  {
+   "answer": "The Iron Stove",
+   "tier": 5
+  },
+  {
+   "answer": "The Drummer",
+   "tier": 5
+  },
+  {
+   "answer": "Doctor Know-All",
+   "aliases": [
+    "Doctor Know-it-all"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Master Thief",
+   "tier": 5
+  },
+  {
+   "answer": "The Donkey",
+   "aliases": [
+    "The Little Donkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Simeli Mountain",
+   "tier": 5
+  },
+  {
+   "answer": "How Six Made Their Way in the World",
+   "aliases": [
+    "How Six Men Got On in the World",
+    "Six Go Through the Whole World"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Gold-Children",
+   "tier": 5
+  },
+  {
+   "answer": "The Willful Child",
+   "aliases": [
+    "The Wilful Child",
+    "The Stubborn Child"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Wren and the Bear",
+   "aliases": [
+    "The Willow-Wren and the Bear"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Crystal Ball",
+   "tier": 5
+  },
+  {
+   "answer": "The Raven",
+   "tier": 5
+  },
+  {
+   "answer": "Strong Hans",
+   "tier": 5
+  },
+  {
+   "answer": "The Sea-Hare",
+   "tier": 5
+  },
+  {
+   "answer": "The Poor Miller's Boy and the Cat",
+   "tier": 5
+  },
+  {
+   "answer": "The Spindle, the Shuttle and the Needle",
+   "tier": 5
+  },
+  {
+   "answer": "The Water Nixie",
+   "tier": 5
+  },
+  {
+   "answer": "Old Sultan",
+   "tier": 5
+  },
+  {
+   "answer": "The Six Servants",
+   "tier": 5
+  },
+  {
+   "answer": "The Lazy Spinner",
+   "tier": 5
+  },
+  {
+   "answer": "The King of the Golden Mountain",
+   "aliases": [
+    "The Golden Mountain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Goose-Girl at the Well",
+   "tier": 5
+  },
+  {
+   "answer": "Old Rinkrank",
+   "tier": 5
+  },
+  {
+   "answer": "The Flying Trunk",
+   "tier": 5
+  },
+  {
+   "answer": "Ole Lukoie",
+   "aliases": [
+    "Ole Lukøje",
+    "Ole Shut-Eye",
+    "The Sandman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Garden of Paradise",
+   "tier": 5
+  },
+  {
+   "answer": "The Travelling Companion",
+   "tier": 5
+  },
+  {
+   "answer": "The Elf of the Rose",
+   "tier": 5
+  },
+  {
+   "answer": "The Bell",
+   "tier": 5
+  },
+  {
+   "answer": "The Old House",
+   "tier": 5
+  },
+  {
+   "answer": "The Galoshes of Fortune",
+   "aliases": [
+    "The Goloshes of Fortune"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Storks",
+   "tier": 5
+  },
+  {
+   "answer": "The Daisy",
+   "tier": 5
+  },
+  {
+   "answer": "The Snail and the Rosebush",
+   "aliases": [
+    "The Snail and the Rose-Tree"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Ice Maiden",
+   "tier": 5
+  },
+  {
+   "answer": "The Girl Who Trod on the Loaf",
+   "tier": 5
+  },
+  {
+   "answer": "Clumsy Hans",
+   "aliases": [
+    "Jack the Dullard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Marsh King's Daughter",
+   "tier": 5
+  },
+  {
+   "answer": "The Darning Needle",
+   "tier": 5
+  },
+  {
+   "answer": "The Top and the Ball",
+   "aliases": [
+    "The Sweethearts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Little Elder-Tree Mother",
+   "aliases": [
+    "The Elder-Tree Mother"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "What the Old Man Does Is Always Right",
+   "aliases": [
+    "What Father Does Is Always Right"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Drop of Water",
+   "tier": 5
+  },
+  {
+   "answer": "Five Peas from a Pod",
+   "aliases": [
+    "Five Peas in a Pod",
+    "Five Peas from One Pod",
+    "The Pea Blossom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Happy Family",
+   "tier": 5
+  },
+  {
+   "answer": "The Money Pig",
+   "aliases": [
+    "The Piggy Bank"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Auntie Toothache",
+   "tier": 5
+  },
+  {
+   "answer": "The Old Street Lamp",
+   "tier": 5
+  },
+  {
+   "answer": "The Star-Child",
+   "tier": 5
+  },
+  {
+   "answer": "The Young King",
+   "tier": 5
+  },
+  {
+   "answer": "The Fisherman and His Soul",
+   "tier": 5
+  },
+  {
+   "answer": "The Remarkable Rocket",
+   "tier": 5
+  },
+  {
+   "answer": "The Devoted Friend",
+   "tier": 5
+  },
+  {
+   "answer": "The Birthday of the Infanta",
+   "tier": 5
+  },
+  {
+   "answer": "The King of the Golden River",
+   "tier": 5
+  },
+  {
+   "answer": "The Rose and the Ring",
+   "tier": 5
+  },
+  {
+   "answer": "The Light Princess",
+   "tier": 5
+  },
+  {
+   "answer": "The Reluctant Dragon",
+   "tier": 5
+  },
+  {
+   "answer": "The Magic Fishbone",
+   "tier": 5
+  },
+  {
+   "answer": "Johnny-Cake",
+   "tier": 5
+  },
+  {
+   "answer": "Master of All Masters",
+   "tier": 5
+  },
+  {
+   "answer": "The Old Woman and Her Pig",
+   "tier": 5
+  },
+  {
+   "answer": "Mr Miacca",
+   "tier": 5
+  },
+  {
+   "answer": "Nix Nought Nothing",
+   "tier": 5
+  },
+  {
+   "answer": "The Well of the World's End",
+   "tier": 5
+  },
+  {
+   "answer": "The Fish and the Ring",
+   "tier": 5
+  },
+  {
+   "answer": "Binnorie",
+   "tier": 5
+  },
+  {
+   "answer": "Catskin",
+   "tier": 5
+  },
+  {
+   "answer": "Tom Hickathrift",
+   "tier": 5
+  },
+  {
+   "answer": "The Hobyahs",
+   "tier": 5
+  },
+  {
+   "answer": "Yallery Brown",
+   "tier": 5
+  },
+  {
+   "answer": "The Black Bull of Norroway",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Heads of the Well",
+   "tier": 5
+  },
+  {
+   "answer": "The Rose-Tree",
+   "tier": 5
+  },
+  {
+   "answer": "The Magpie's Nest",
+   "tier": 5
+  },
+  {
+   "answer": "Jack and His Golden Snuff-Box",
+   "tier": 5
+  },
+  {
+   "answer": "Mr Vinegar",
+   "aliases": [
+    "The Story of Mr Vinegar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Laidly Worm",
+   "aliases": [
+    "The Laidly Worm of Spindleston Heugh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soria Moria Castle",
+   "aliases": [
+    "Soria Moria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Lad Who Went to the North Wind",
+   "tier": 5
+  },
+  {
+   "answer": "The Mastermaid",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Princesses of Whiteland",
+   "tier": 5
+  },
+  {
+   "answer": "The Cat on the Dovrefell",
+   "tier": 5
+  },
+  {
+   "answer": "Tatterhood",
+   "tier": 5
+  },
+  {
+   "answer": "Butterball",
+   "tier": 5
+  },
+  {
+   "answer": "The Husband Who Was to Mind the House",
+   "tier": 5
+  },
+  {
+   "answer": "Kari Woodengown",
+   "tier": 5
+  },
+  {
+   "answer": "Boots and the Troll",
+   "tier": 5
+  },
+  {
+   "answer": "Finist the Bright Falcon",
+   "aliases": [
+    "The Feather of Finist the Falcon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Tale of the Dead Princess",
+   "tier": 5
+  },
+  {
+   "answer": "Teremok",
+   "tier": 5
+  },
+  {
+   "answer": "Emelya and the Pike",
+   "aliases": [
+    "At the Pike's Command",
+    "By the Pike's Wish",
+    "Emelya the Fool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sister Alyonushka and Brother Ivanushka",
+   "tier": 5
+  },
+  {
+   "answer": "Geese-Swans",
+   "aliases": [
+    "The Magic Swan Geese",
+    "Swan-Geese",
+    "Gusi-Lebedi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Scarlet Flower",
+   "aliases": [
+    "The Little Scarlet Flower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sivka-Burka",
+   "tier": 5
+  },
+  {
+   "answer": "The Ebony Horse",
+   "aliases": [
+    "The Enchanted Horse",
+    "The Magic Horse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince Ahmed and the Fairy Paribanou",
+   "aliases": [
+    "Prince Ahmed",
+    "Prince Ahmed and the Fairy Peri-Banu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The City of Brass",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Apples",
+   "tier": 5
+  },
+  {
+   "answer": "Riquet with the Tuft",
+   "tier": 5
+  },
+  {
+   "answer": "Griselda",
+   "aliases": [
+    "Patient Griselda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Ridiculous Wishes",
+   "tier": 5
+  },
+  {
+   "answer": "The Yellow Dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Finette Cendron",
+   "tier": 5
+  },
+  {
+   "answer": "Prince Darling",
+   "tier": 5
+  },
+  {
+   "answer": "The Green Serpent",
+   "tier": 5
+  },
+  {
+   "answer": "The Fair One with Golden Locks",
+   "aliases": [
+    "Pretty Goldilocks",
+    "The Story of Pretty Goldilocks",
+    "Beauty with the Golden Hair"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Princess Rosette",
+   "tier": 5
+  },
+  {
+   "answer": "The Hind in the Wood",
+   "tier": 5
+  },
+  {
+   "answer": "Melusine",
+   "tier": 5,
+   "lore": "A fairy who became half serpent every Saturday. The noble house of Lusignan claimed her as an ancestor."
+  },
+  {
+   "answer": "Sun, Moon and Talia",
+   "tier": 5
+  },
+  {
+   "answer": "Petrosinella",
+   "tier": 5
+  },
+  {
+   "answer": "Prezzemolina",
+   "tier": 5
+  },
+  {
+   "answer": "Little Muck",
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Nose",
+   "aliases": [
+    "Little Longnose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Cold Heart",
+   "tier": 5
+  },
+  {
+   "answer": "Caliph Stork",
+   "tier": 5
+  },
+  {
+   "answer": "Peter Schlemihl",
+   "aliases": [
+    "Peter Schlemihl's Wonderful Story",
+    "The Man Who Lost His Shadow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kachi-kachi Yama",
+   "tier": 5
+  },
+  {
+   "answer": "Bunbuku Chagama",
+   "aliases": [
+    "The Lucky Tea Kettle",
+    "The Magic Tea Kettle",
+    "The Wonderful Tea Kettle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hanasaka Jiisan",
+   "aliases": [
+    "The Old Man Who Made Dead Trees Blossom",
+    "The Old Man Who Made the Trees Bloom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Crab and the Monkey",
+   "aliases": [
+    "Saru Kani Gassen",
+    "The Monkey and the Crab"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kongjwi and Patjwi",
+   "aliases": [
+    "Kongjwi Patjwi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heungbu and Nolbu",
+   "aliases": [
+    "Heungbu Nolbu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Sun and the Moon",
+   "tier": 5
+  },
+  {
+   "answer": "Vikram and the Vetal",
+   "aliases": [
+    "Vikram and Betaal",
+    "Baital Pachisi",
+    "Vikram Betaal",
+    "Vetala Panchavimshati"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anansi and the Turtle",
+   "tier": 5
+  },
+  {
+   "answer": "Anansi and the Moss-Covered Rock",
+   "tier": 5
+  },
+  {
+   "answer": "The Little Cockroach Martina",
+   "aliases": [
+    "La Cucarachita Martina",
+    "Martina the Beautiful Cockroach"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juan Bobo",
+   "tier": 5
+  },
+  {
+   "answer": "Pecos Bill",
+   "tier": 5
+  },
+  {
+   "answer": "Johnny Appleseed",
+   "tier": 5
+  },
+  {
+   "answer": "Gopal Bhar",
+   "aliases": [
+    "Gopal Bhaar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sheikh Chilli",
+   "aliases": [
+    "Shaikh Chilli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lalkamal Neelkamal",
+   "aliases": [
+    "Lalkamal and Neelkamal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abiyoyo",
+   "tier": 5
+  },
+  {
+   "answer": "Why the Sun and the Moon Live in the Sky",
+   "tier": 5
+  },
+  {
+   "answer": "Zomo the Rabbit",
+   "aliases": [
+    "Zomo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Unanana and the Elephant",
+   "tier": 5
+  },
+  {
+   "answer": "How the Rhinoceros Got His Skin",
+   "tier": 5
+  },
+  {
+   "answer": "How the Whale Got His Throat",
+   "tier": 5
+  },
+  {
+   "answer": "The Cat That Walked by Himself",
+   "tier": 5
+  },
+  {
+   "answer": "The Butterfly That Stamped",
+   "tier": 5
+  },
+  {
+   "answer": "The Crab That Played with the Sea",
+   "tier": 5
+  },
+  {
+   "answer": "The Sing-Song of Old Man Kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "The Beginning of the Armadillos",
+   "tier": 5
+  },
+  {
+   "answer": "How the First Letter Was Written",
+   "tier": 5
+  },
+  {
+   "answer": "How the Alphabet Was Made",
+   "tier": 5
+  },
+  {
+   "answer": "The Wise Men of Gotham",
+   "aliases": [
+    "The Fools of Gotham",
+    "The Mad Men of Gotham"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Stonecutter",
+   "tier": 5
+  },
+  {
+   "answer": "The Empty Pot",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Meng Jiang",
+   "aliases": [
+    "Meng Jiangnu",
+    "Lady Meng Jiang Weeps at the Great Wall"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kasa Jizo",
+   "aliases": [
+    "The Grateful Statues",
+    "The Six Jizo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Omusubi Kororin",
+   "aliases": [
+    "The Rolling Rice Ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yuki-onna",
+   "aliases": [
+    "The Snow Woman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kobutori Jiisan",
+   "aliases": [
+    "The Old Man Who Lost His Wen",
+    "The Old Man and the Demons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Tiger and the Persimmon",
+   "aliases": [
+    "The Tiger and the Dried Persimmon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shim Cheong",
+   "aliases": [
+    "Shim Chung",
+    "Sim Cheong",
+    "Simcheongjeon",
+    "The Tale of Shim Cheong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Woodcutter and the Fairy",
+   "aliases": [
+    "The Fairy and the Woodcutter",
+    "The Woodcutter and the Heavenly Maiden"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tam and Cam",
+   "aliases": [
+    "Tam Cam",
+    "The Story of Tam and Cam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Timun Mas",
+   "aliases": [
+    "The Golden Cucumber"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malin Kundang",
+   "tier": 5
+  },
+  {
+   "answer": "Sang Kancil",
+   "aliases": [
+    "Kancil",
+    "The Mouse Deer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Juan Tamad",
+   "tier": 5
+  },
+  {
+   "answer": "The Merchant and the Jinni",
+   "aliases": [
+    "The Merchant and the Genie",
+    "The Trader and the Jinni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Porter and the Three Ladies of Baghdad",
+   "aliases": [
+    "The Porter and the Three Ladies"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Hunchback",
+   "aliases": [
+    "The Tale of the Hunchback",
+    "The Hunchback's Tale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Barber's Tale",
+   "aliases": [
+    "The Barber's Six Brothers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ma'ruf the Cobbler",
+   "tier": 5
+  },
+  {
+   "answer": "The Sleeper Awakened",
+   "aliases": [
+    "Abu Hasan the Wag",
+    "The Sleeper and the Waker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camaralzaman",
+   "aliases": [
+    "Qamar al-Zaman",
+    "Camaralzaman and Badoura",
+    "Prince Camaralzaman and the Princess Badoura"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Envious Sisters",
+   "aliases": [
+    "The Talking Bird",
+    "Princess Parizade",
+    "The Two Sisters Who Envied Their Cadette",
+    "The Talking Bird, the Singing Tree and the Golden Water"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abdullah the Fisherman and Abdullah the Merman",
+   "tier": 5
+  },
+  {
+   "answer": "Julnar the Sea-Born",
+   "tier": 5
+  },
+  {
+   "answer": "The Tale of the Shipwrecked Sailor",
+   "aliases": [
+    "The Shipwrecked Sailor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Tale of Two Brothers",
+   "aliases": [
+    "Anpu and Bata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rhodopis",
+   "aliases": [
+    "The Egyptian Cinderella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Doomed Prince",
+   "aliases": [
+    "The Tale of the Doomed Prince",
+    "The Enchanted Prince"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Medio Pollito",
+   "aliases": [
+    "The Half-Chick",
+    "The Little Half-Chick"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ratoncito Perez",
+   "aliases": [
+    "Raton Perez",
+    "Perez the Mouse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pedro Urdemales",
+   "aliases": [
+    "Pedro de Urdemales"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "It Could Always Be Worse",
+   "tier": 5
+  },
+  {
+   "answer": "The Wise Men of Chelm",
+   "aliases": [
+    "The Fools of Chelm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Rough-Face Girl",
+   "aliases": [
+    "The Invisible One",
+    "Little Burnt-Face"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Legend of the Bluebonnet",
+   "tier": 5
+  },
+  {
+   "answer": "Wiley and the Hairy Man",
+   "tier": 5
+  },
+  {
+   "answer": "Tailypo",
+   "tier": 5
+  },
+  {
+   "answer": "The Gunniwolf",
+   "tier": 5
+  },
+  {
+   "answer": "Sody Sallyratus",
+   "aliases": [
+    "Sody Saleratus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sadko",
+   "tier": 5
+  },
+  {
+   "answer": "The Tale of the Priest and of His Workman Balda",
+   "aliases": [
+    "The Priest and His Workman Balda",
+    "The Tale of the Priest and Balda",
+    "Balda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Stone Flower",
+   "aliases": [
+    "The Malachite Box",
+    "The Malachite Casket",
+    "The Mistress of the Copper Mountain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Go I Know Not Whither and Fetch I Know Not What",
+   "aliases": [
+    "Go I Know Not Whither",
+    "Go I Know Not Where, Bring I Know Not What"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sister Fox and the Wolf",
+   "aliases": [
+    "The Fox and the Wolf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Hare's Hut",
+   "aliases": [
+    "The Fox and the Hare",
+    "Zayushkina Izbushka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Straw Ox",
+   "aliases": [
+    "The Straw Bull"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ivasyk-Telesyk",
+   "aliases": [
+    "Ivasik-Telesik"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Wawel Dragon",
+   "aliases": [
+    "Smok Wawelski",
+    "The Dragon of Wawel Hill"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Long, Broad and Sharpsight",
+   "aliases": [
+    "Long, Broad and Quickeye"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bash Tchelik",
+   "aliases": [
+    "Bas Celik",
+    "Bash Chelik"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Egle the Queen of Serpents",
+   "aliases": [
+    "Egle, Queen of Serpents"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stribor's Forest",
+   "tier": 5
+  },
+  {
+   "answer": "White-Bear-King-Valemon",
+   "aliases": [
+    "King Valemon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Twelve Wild Ducks",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Aunts",
+   "tier": 5
+  },
+  {
+   "answer": "The Ash Lad",
+   "aliases": [
+    "Askeladden",
+    "Espen Askeladd"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gudbrand on the Hillside",
+   "aliases": [
+    "Gudbrand of the Hillside"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Squire's Bride",
+   "tier": 5
+  },
+  {
+   "answer": "Why the Bear Is Stumpy-Tailed",
+   "aliases": [
+    "How the Bear Lost Its Tail",
+    "How the Bear Lost His Tail",
+    "Why the Bear Has a Stumpy Tail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Seven Foals",
+   "tier": 5
+  },
+  {
+   "answer": "Taper Tom",
+   "tier": 5
+  },
+  {
+   "answer": "Lord Peter",
+   "tier": 5
+  },
+  {
+   "answer": "The Bushy Bride",
+   "tier": 5
+  },
+  {
+   "answer": "Shortshanks",
+   "tier": 5
+  },
+  {
+   "answer": "The Blue Bird",
+   "aliases": [
+    "L'Oiseau bleu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gracieuse and Percinet",
+   "tier": 5
+  },
+  {
+   "answer": "The Golden Branch",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Belle-Etoile",
+   "aliases": [
+    "Belle-Etoile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Wonderful Sheep",
+   "tier": 5
+  },
+  {
+   "answer": "The Island of Happiness",
+   "tier": 5
+  },
+  {
+   "answer": "The Orange Tree and the Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Babiole",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Mayblossom",
+   "tier": 5
+  },
+  {
+   "answer": "The Beneficent Frog",
+   "tier": 5
+  },
+  {
+   "answer": "The Good Little Mouse",
+   "tier": 5
+  },
+  {
+   "answer": "Peruonto",
+   "tier": 5
+  },
+  {
+   "answer": "Vardiello",
+   "tier": 5
+  },
+  {
+   "answer": "Cagliuso",
+   "tier": 5
+  },
+  {
+   "answer": "The Myrtle",
+   "tier": 5
+  },
+  {
+   "answer": "The Seven Doves",
+   "tier": 5
+  },
+  {
+   "answer": "The Canary Prince",
+   "tier": 5
+  },
+  {
+   "answer": "Giufa",
+   "tier": 5
+  },
+  {
+   "answer": "The Golden Pot",
+   "aliases": [
+    "Der goldne Topf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fair Eckbert",
+   "aliases": [
+    "Der blonde Eckbert",
+    "Blond Eckbert",
+    "Eckbert the Fair"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Green Snake and the Beautiful Lily",
+   "aliases": [
+    "The Fairy Tale of the Green Snake and the Beautiful Lily"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince Prigio",
+   "tier": 5
+  },
+  {
+   "answer": "The Day Boy and the Night Girl",
+   "tier": 5
+  },
+  {
+   "answer": "Little Daylight",
+   "tier": 5
+  },
+  {
+   "answer": "The Wise Woman",
+   "aliases": [
+    "The Lost Princess"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Giant's Heart",
+   "tier": 5
+  },
+  {
+   "answer": "Many Moons",
+   "tier": 5
+  },
+  {
+   "answer": "The Griffin and the Minor Canon",
+   "tier": 5
+  },
+  {
+   "answer": "The Bee-Man of Orn",
+   "tier": 5
+  },
+  {
+   "answer": "The Last of the Dragons",
+   "tier": 5
+  },
+  {
+   "answer": "Titty Mouse and Tatty Mouse",
+   "tier": 5
+  },
+  {
+   "answer": "The Master and His Pupil",
+   "tier": 5
+  },
+  {
+   "answer": "How Jack Went to Seek His Fortune",
+   "tier": 5
+  },
+  {
+   "answer": "Jack Hannaford",
+   "tier": 5
+  },
+  {
+   "answer": "Mouse and Mouser",
+   "tier": 5
+  },
+  {
+   "answer": "Earl Mar's Daughter",
+   "tier": 5
+  },
+  {
+   "answer": "The Strange Visitor",
+   "tier": 5
+  },
+  {
+   "answer": "The Cauld Lad of Hilton",
+   "tier": 5
+  },
+  {
+   "answer": "The Red Ettin",
+   "tier": 5
+  },
+  {
+   "answer": "The Golden Arm",
+   "tier": 5
+  },
+  {
+   "answer": "The Stars in the Sky",
+   "tier": 5
+  },
+  {
+   "answer": "Mossycoat",
+   "tier": 5
+  },
+  {
+   "answer": "The Pedlar of Swaffham",
+   "aliases": [
+    "The Peddler of Swaffham"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Hedley Kow",
+   "tier": 5
+  },
+  {
+   "answer": "Gobborn Seer",
+   "tier": 5
+  },
+  {
+   "answer": "The Wee Bannock",
+   "tier": 5
+  },
+  {
+   "answer": "Fairy Ointment",
+   "tier": 5
+  },
+  {
+   "answer": "My Own Self",
+   "tier": 5
+  },
+  {
+   "answer": "Habetrot",
+   "aliases": [
+    "Habetrot and Scantlie Mab"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duffy and the Devil",
+   "tier": 5
+  },
+  {
+   "answer": "The Old Woman Who Lived in a Vinegar Bottle",
+   "tier": 5
+  },
+  {
+   "answer": "Whippety Stourie",
+   "tier": 5
+  },
+  {
+   "answer": "Assipattle and the Mester Stoorworm",
+   "aliases": [
+    "Assipattle",
+    "The Mester Stoorworm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Brownie of Blednock",
+   "tier": 5
+  },
+  {
+   "answer": "Fair, Brown and Trembling",
+   "tier": 5
+  },
+  {
+   "answer": "Guleesh",
+   "tier": 5
+  },
+  {
+   "answer": "King O'Toole and His Goose",
+   "tier": 5
+  },
+  {
+   "answer": "Connla and the Fairy Maiden",
+   "tier": 5
+  },
+  {
+   "answer": "Munachar and Manachar",
+   "tier": 5
+  },
+  {
+   "answer": "The Field of Boliauns",
+   "tier": 5
+  },
+  {
+   "answer": "The Legend of Knockgrafton",
+   "tier": 5
+  },
+  {
+   "answer": "Oisin in Tir na nOg",
+   "aliases": [
+    "Oisin and Niamh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gelert",
+   "aliases": [
+    "Beddgelert",
+    "Gelert the Faithful Hound"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Lady of Llyn y Fan Fach",
+   "aliases": [
+    "The Lady of the Lake of Llyn y Fan Fach"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cat and Mouse in Partnership",
+   "aliases": [
+    "Cat and Mouse in Company",
+    "The Cat and the Mouse in Partnership"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mary's Child",
+   "aliases": [
+    "Our Lady's Child",
+    "Marienkind"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Good Bargain",
+   "tier": 5
+  },
+  {
+   "answer": "The Strange Musician",
+   "aliases": [
+    "The Wonderful Musician"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Pack of Scoundrels",
+   "aliases": [
+    "The Pack of Ragamuffins",
+    "The Riff-Raff"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Straw, the Coal and the Bean",
+   "aliases": [
+    "Straw, Coal and Bean"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Riddle",
+   "tier": 5
+  },
+  {
+   "answer": "The Louse and the Flea",
+   "aliases": [
+    "Little Louse and Little Flea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Clever Hans",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Languages",
+   "tier": 5
+  },
+  {
+   "answer": "The Tailor in Heaven",
+   "tier": 5
+  },
+  {
+   "answer": "Thumbling's Travels",
+   "aliases": [
+    "Thumbling as Journeyman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mrs Fox's Wedding",
+   "aliases": [
+    "The Wedding of Mrs Fox"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Herr Korbes",
+   "tier": 5
+  },
+  {
+   "answer": "Fundevogel",
+   "aliases": [
+    "Foundling-Bird",
+    "Bird-Foundling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Knapsack, the Hat and the Horn",
+   "tier": 5
+  },
+  {
+   "answer": "Sweetheart Roland",
+   "aliases": [
+    "Darling Roland",
+    "Dearest Roland",
+    "Beloved Roland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Dog and the Sparrow",
+   "tier": 5
+  },
+  {
+   "answer": "Frederick and Catherine",
+   "aliases": [
+    "Freddy and Katy Lizzy",
+    "Frieder and Catherlieschen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Little Peasant",
+   "aliases": [
+    "The Little Farmer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Hare's Bride",
+   "tier": 5
+  },
+  {
+   "answer": "The Thief and His Master",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Children of Fortune",
+   "aliases": [
+    "The Three Sons of Fortune"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Wolf and the Man",
+   "tier": 5
+  },
+  {
+   "answer": "The Wolf and the Fox",
+   "tier": 5
+  },
+  {
+   "answer": "The Fox and His Cousin",
+   "aliases": [
+    "The Fox and the Godmother"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Fox and the Cat",
+   "tier": 5
+  },
+  {
+   "answer": "The Carnation",
+   "aliases": [
+    "The Pink"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Old Man and His Grandson",
+   "aliases": [
+    "The Old Grandfather and His Grandson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Death of the Little Hen",
+   "tier": 5
+  },
+  {
+   "answer": "Brother Lustig",
+   "aliases": [
+    "Brother Merry"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gambling Hansel",
+   "tier": 5
+  },
+  {
+   "answer": "Hans Married",
+   "aliases": [
+    "Hans Gets Married"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Fox and the Geese",
+   "tier": 5
+  },
+  {
+   "answer": "The Poor Man and the Rich Man",
+   "tier": 5
+  },
+  {
+   "answer": "The Singing, Springing Lark",
+   "aliases": [
+    "The Singing, Soaring Lark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Young Giant",
+   "tier": 5
+  },
+  {
+   "answer": "Old Hildebrand",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Little Birds",
+   "tier": 5
+  },
+  {
+   "answer": "The Devil's Sooty Brother",
+   "tier": 5
+  },
+  {
+   "answer": "Wise Folks",
+   "aliases": [
+    "The Clever People"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tales of the Paddock",
+   "aliases": [
+    "Tales of the Toad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Two Travellers",
+   "tier": 5
+  },
+  {
+   "answer": "The Shroud",
+   "aliases": [
+    "The Burial Shirt"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Skilful Huntsman",
+   "aliases": [
+    "The Trained Huntsman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Flail from Heaven",
+   "aliases": [
+    "The Threshing-Flail from Heaven"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Two Kings' Children",
+   "tier": 5
+  },
+  {
+   "answer": "The Clever Little Tailor",
+   "tier": 5
+  },
+  {
+   "answer": "The Bright Sun Brings It to Light",
+   "aliases": [
+    "The Bright Sun Will Bring It to Light"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Three Army Surgeons",
+   "tier": 5
+  },
+  {
+   "answer": "The Seven Swabians",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Apprentices",
+   "aliases": [
+    "The Three Journeymen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The King's Son Who Feared Nothing",
+   "aliases": [
+    "The King's Son Who Is Afraid of Nothing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Three Brothers",
+   "tier": 5
+  },
+  {
+   "answer": "The Devil and His Grandmother",
+   "tier": 5
+  },
+  {
+   "answer": "Ferdinand the Faithful and Ferdinand the Unfaithful",
+   "tier": 5
+  },
+  {
+   "answer": "The Four Skilful Brothers",
+   "tier": 5
+  },
+  {
+   "answer": "Fair Katrinelje and Pif-Paf-Poltrie",
+   "tier": 5
+  },
+  {
+   "answer": "The Fox and the Horse",
+   "tier": 5
+  },
+  {
+   "answer": "The White Bride and the Black Bride",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Black Princesses",
+   "tier": 5
+  },
+  {
+   "answer": "Knoist and His Three Sons",
+   "tier": 5
+  },
+  {
+   "answer": "The Maid of Brakel",
+   "aliases": [
+    "The Girl from Brakel"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "My Household",
+   "aliases": [
+    "Household Servants"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Lambkin and the Little Fish",
+   "aliases": [
+    "The Little Lamb and the Little Fish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Going a-Travelling",
+   "aliases": [
+    "Going Traveling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Ungrateful Son",
+   "tier": 5
+  },
+  {
+   "answer": "The Old Man Made Young Again",
+   "aliases": [
+    "The Little Old Man Made Young by Fire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Lord's Animals and the Devil's",
+   "tier": 5
+  },
+  {
+   "answer": "The Rooster Beam",
+   "aliases": [
+    "The Cock's Beam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Old Beggar Woman",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Sluggards",
+   "aliases": [
+    "The Three Lazy Ones"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Twelve Idle Servants",
+   "aliases": [
+    "The Twelve Lazy Servants"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Shepherd Boy",
+   "aliases": [
+    "The Little Shepherd Boy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Stolen Farthings",
+   "tier": 5
+  },
+  {
+   "answer": "Looking for a Bride",
+   "aliases": [
+    "Choosing a Bride",
+    "Brides on Their Trial"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Hurds",
+   "tier": 5
+  },
+  {
+   "answer": "The Sparrow and His Four Children",
+   "tier": 5
+  },
+  {
+   "answer": "The Story of Schlauraffen Land",
+   "aliases": [
+    "The Tale of Cockaigne",
+    "The Land of Cockaigne"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Ditmarsch Tale of Wonders",
+   "aliases": [
+    "The Tall Tale from Ditmarsh"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "A Riddling Tale",
+   "tier": 5
+  },
+  {
+   "answer": "The Wise Servant",
+   "aliases": [
+    "The Clever Servant"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lazy Harry",
+   "aliases": [
+    "Lazy Heinz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Peasant in Heaven",
+   "tier": 5
+  },
+  {
+   "answer": "Lean Lisa",
+   "tier": 5
+  },
+  {
+   "answer": "The Hut in the Forest",
+   "aliases": [
+    "The Hut in the Woods",
+    "The Forest House"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sharing Joy and Sorrow",
+   "tier": 5
+  },
+  {
+   "answer": "The Willow-Wren",
+   "aliases": [
+    "The Wren"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Sole",
+   "aliases": [
+    "The Flounder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Bittern and the Hoopoe",
+   "tier": 5
+  },
+  {
+   "answer": "The Owl",
+   "tier": 5
+  },
+  {
+   "answer": "The Moon",
+   "tier": 5
+  },
+  {
+   "answer": "The Duration of Life",
+   "tier": 5
+  },
+  {
+   "answer": "Death's Messengers",
+   "tier": 5
+  },
+  {
+   "answer": "Master Pfriem",
+   "tier": 5
+  },
+  {
+   "answer": "Eve's Various Children",
+   "aliases": [
+    "Eve's Unequal Children"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Little Folks' Presents",
+   "aliases": [
+    "The Gifts of the Little People"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Giant and the Tailor",
+   "tier": 5
+  },
+  {
+   "answer": "The Nail",
+   "tier": 5
+  },
+  {
+   "answer": "The Poor Boy in the Grave",
+   "tier": 5
+  },
+  {
+   "answer": "The True Bride",
+   "tier": 5
+  },
+  {
+   "answer": "The Peasant and the Devil",
+   "tier": 5
+  },
+  {
+   "answer": "The Crumbs on the Table",
+   "tier": 5
+  },
+  {
+   "answer": "The Ear of Corn",
+   "aliases": [
+    "The Ear of Grain"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Grave-Mound",
+   "tier": 5
+  },
+  {
+   "answer": "The Boots of Buffalo Leather",
+   "tier": 5
+  },
+  {
+   "answer": "Little Ida's Flowers",
+   "tier": 5
+  },
+  {
+   "answer": "The Naughty Boy",
+   "tier": 5
+  },
+  {
+   "answer": "The Bronze Pig",
+   "aliases": [
+    "The Metal Pig"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Buckwheat",
+   "tier": 5
+  },
+  {
+   "answer": "The Angel",
+   "tier": 5
+  },
+  {
+   "answer": "The Elfin Hill",
+   "aliases": [
+    "The Elf Mound",
+    "The Elf Hill"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Jumpers",
+   "aliases": [
+    "The Leap-Frog",
+    "The Leaping Match",
+    "The High Jumpers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Holger Danske",
+   "aliases": [
+    "Holger the Dane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Neighbouring Families",
+   "tier": 5
+  },
+  {
+   "answer": "Little Tuk",
+   "tier": 5
+  },
+  {
+   "answer": "The Shirt Collar",
+   "aliases": [
+    "The False Collar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Flax",
+   "tier": 5
+  },
+  {
+   "answer": "The Phoenix Bird",
+   "tier": 5
+  },
+  {
+   "answer": "The Old Gravestone",
+   "tier": 5
+  },
+  {
+   "answer": "The Swan's Nest",
+   "tier": 5
+  },
+  {
+   "answer": "It's Quite True!",
+   "aliases": [
+    "It's Perfectly True",
+    "There Is No Doubt About It"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Goblin and the Huckster",
+   "aliases": [
+    "The Elf and the Grocer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "In a Thousand Years",
+   "tier": 5
+  },
+  {
+   "answer": "Under the Willow Tree",
+   "tier": 5
+  },
+  {
+   "answer": "The Last Pearl",
+   "tier": 5
+  },
+  {
+   "answer": "A Leaf from Heaven",
+   "tier": 5
+  },
+  {
+   "answer": "Ib and Little Christina",
+   "tier": 5
+  },
+  {
+   "answer": "The Bottle Neck",
+   "tier": 5
+  },
+  {
+   "answer": "The Philosopher's Stone",
+   "tier": 5
+  },
+  {
+   "answer": "Soup from a Sausage Peg",
+   "aliases": [
+    "Soup from a Sausage Skewer",
+    "Soup on a Sausage Peg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Beetle",
+   "aliases": [
+    "The Beetle Who Went on His Travels"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Butterfly",
+   "tier": 5
+  },
+  {
+   "answer": "The Teapot",
+   "tier": 5
+  },
+  {
+   "answer": "The Racers",
+   "tier": 5
+  },
+  {
+   "answer": "The Wicked Prince",
+   "aliases": [
+    "The Evil Prince"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Silver Shilling",
+   "tier": 5
+  },
+  {
+   "answer": "The Windmill",
+   "tier": 5
+  },
+  {
+   "answer": "The Most Incredible Thing",
+   "tier": 5
+  },
+  {
+   "answer": "The Thorny Road of Honour",
+   "tier": 5
+  },
+  {
+   "answer": "The Snowdrop",
+   "tier": 5
+  },
+  {
+   "answer": "The Conceited Apple-Branch",
+   "aliases": [
+    "The Apple Branch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The World's Fairest Rose",
+   "aliases": [
+    "The Loveliest Rose in the World"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twelve by the Mail",
+   "aliases": [
+    "The Mail-Coach Passengers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Old Church Bell",
+   "tier": 5
+  },
+  {
+   "answer": "The Pen and the Inkstand",
+   "tier": 5
+  },
+  {
+   "answer": "The Last Dream of the Old Oak",
+   "aliases": [
+    "The Old Oak Tree's Last Dream"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Porter's Son",
+   "tier": 5
+  },
+  {
+   "answer": "The Candles",
+   "tier": 5
+  },
+  {
+   "answer": "The Comet",
+   "tier": 5
+  },
+  {
+   "answer": "Great-Grandfather",
+   "tier": 5
+  },
+  {
+   "answer": "Luck May Lie in a Pin",
+   "tier": 5
+  },
+  {
+   "answer": "The Court Cards",
+   "tier": 5
+  },
+  {
+   "answer": "Chicken Grethe's Family",
+   "tier": 5
+  },
+  {
+   "answer": "What the Whole Family Said",
+   "tier": 5
+  },
+  {
+   "answer": "Sunshine Stories",
+   "tier": 5
+  },
+  {
+   "answer": "Everything in Its Proper Place",
+   "tier": 5
+  },
+  {
+   "answer": "The Story of the Year",
+   "tier": 5
+  },
+  {
+   "answer": "She Was Good for Nothing",
+   "tier": 5
+  },
+  {
+   "answer": "The Three Princes of Serendip",
+   "aliases": [
+    "The Three Princes of Serendippo",
+    "Three Princes of Sarandib"
+   ],
+   "tier": 6,
+   "lore": "A Persian tale whose heroes kept finding things they weren't looking for. In 1754 Horace Walpole coined serendipity after them."
+  },
+  {
+   "answer": "The Buried Moon",
+   "aliases": [
+    "The Dead Moon"
+   ],
+   "tier": 6,
+   "lore": "The moon comes down to walk a Lincolnshire bog in a black cloak, and the bog's evil things trap her under a great stone."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "The Tortoise and the Hare",
+   "aliases": [
+    "The Hare and the Tortoise",
+    "The Boy Who Cried Wolf",
+    "The Ant and the Grasshopper",
+    "The Fox and the Grapes",
+    "The Lion and the Mouse",
+    "The Town Mouse and the Country Mouse",
+    "The Goose That Laid the Golden Eggs",
+    "The North Wind and the Sun",
+    "The Crow and the Pitcher",
+    "The Wolf in Sheep's Clothing",
+    "The Fox and the Crow",
+    "The Dog and His Reflection",
+    "The Grasshopper and the Ant",
+    "The Ant and the Dove",
+    "The Mouse and the Lion",
+    "The Country Mouse and the Town Mouse",
+    "The City Mouse and the Country Mouse",
+    "Sour Grapes",
+    "The Thirsty Crow",
+    "The Fox and the Stork",
+    "The Frog and the Ox",
+    "The Dog in the Manger",
+    "The Milkmaid and Her Pail",
+    "The Fox and the Goat",
+    "The Wolf and the Crane",
+    "The Frogs Who Desired a King",
+    "Androcles and the Lion",
+    "The Wind and the Sun"
+   ],
+   "reason": "One of Aesop's fables, not a fairy tale."
+  },
+  {
+   "answer": "Panchatantra",
+   "aliases": [
+    "Jataka tales",
+    "Hitopadesha",
+    "The Monkey and the Crocodile",
+    "The Blue Jackal",
+    "The Lion and the Rabbit",
+    "The Talkative Tortoise",
+    "The Loyal Mongoose"
+   ],
+   "reason": "Indian fables, not fairy tales."
+  },
+  {
+   "answer": "Humpty Dumpty",
+   "aliases": [
+    "Old Mother Hubbard",
+    "Little Bo Peep",
+    "Jack and Jill",
+    "Little Miss Muffet",
+    "Three Blind Mice",
+    "Old King Cole",
+    "Simple Simon",
+    "Little Boy Blue",
+    "Hey Diddle Diddle",
+    "Baa Baa Black Sheep",
+    "Mary Had a Little Lamb",
+    "The Grand Old Duke of York",
+    "Hickory Dickory Dock",
+    "Little Jack Horner",
+    "Georgie Porgie",
+    "The Old Woman Who Lived in a Shoe",
+    "There Was an Old Woman Who Lived in a Shoe",
+    "Twinkle Twinkle Little Star",
+    "Ring a Ring o' Roses",
+    "Ring Around the Rosie",
+    "Sing a Song of Sixpence",
+    "Who Killed Cock Robin",
+    "The House That Jack Built",
+    "Wee Willie Winkie",
+    "Jack Sprat",
+    "Mary Mary Quite Contrary",
+    "Pop Goes the Weasel",
+    "London Bridge Is Falling Down",
+    "Incy Wincy Spider",
+    "Itsy Bitsy Spider",
+    "Rock-a-bye Baby",
+    "Oranges and Lemons",
+    "Polly Put the Kettle On",
+    "The Muffin Man",
+    "Doctor Foster",
+    "Solomon Grundy",
+    "Peter Piper",
+    "Goosey Goosey Gander",
+    "Ding Dong Bell",
+    "Tom Tom the Piper's Son",
+    "Little Tommy Tucker",
+    "Three Little Kittens"
+   ],
+   "reason": "A nursery rhyme, not a fairy tale."
+  },
+  {
+   "answer": "Mother Goose",
+   "aliases": [
+    "Tales of Mother Goose",
+    "Mother Goose Tales"
+   ],
+   "reason": "Perrault's tales went out under her name, but which tale?"
+  },
+  {
+   "answer": "Arabian Nights",
+   "aliases": [
+    "One Thousand and One Nights",
+    "1001 Nights",
+    "Thousand and One Nights",
+    "Grimms' Fairy Tales",
+    "Brothers Grimm",
+    "Grimm",
+    "Hans Christian Andersen",
+    "Andersen",
+    "Charles Perrault",
+    "Perrault",
+    "Andrew Lang",
+    "The Blue Fairy Book",
+    "Kinder- und Hausmärchen",
+    "Children's and Household Tales",
+    "Scheherazade",
+    "Shahrazad",
+    "Pentamerone",
+    "Il Pentamerone",
+    "Giambattista Basile",
+    "Basile",
+    "Madame d'Aulnoy",
+    "d'Aulnoy",
+    "Joseph Jacobs",
+    "English Fairy Tales",
+    "Alexander Afanasyev",
+    "Afanasyev",
+    "Russian Fairy Tales",
+    "Asbjornsen and Moe",
+    "Norwegian Folktales",
+    "Italo Calvino",
+    "Italian Folktales",
+    "Oscar Wilde",
+    "Wilhelm Hauff",
+    "Ludwig Bechstein",
+    "Rudyard Kipling",
+    "Kipling",
+    "Just So Stories",
+    "The Red Fairy Book",
+    "The Green Fairy Book",
+    "The Yellow Fairy Book",
+    "Thakurmar Jhuli",
+    "Kathasaritsagara",
+    "Lang's Fairy Books"
+   ],
+   "reason": "The whole collection, or its teller. Which tale?"
+  },
+  {
+   "answer": "Pinocchio",
+   "aliases": [
+    "The Adventures of Pinocchio"
+   ],
+   "reason": "A novel, first serialised in an Italian children's magazine."
+  },
+  {
+   "answer": "The Wizard of Oz",
+   "aliases": [
+    "The Wonderful Wizard of Oz"
+   ],
+   "reason": "A novel, though L. Frank Baum called it a modernised fairy tale."
+  },
+  {
+   "answer": "Peter Pan",
+   "aliases": [
+    "Peter and Wendy"
+   ],
+   "reason": "A play and a novel by J. M. Barrie."
+  },
+  {
+   "answer": "Alice in Wonderland",
+   "aliases": [
+    "Alice's Adventures in Wonderland",
+    "Through the Looking-Glass"
+   ],
+   "reason": "A novel by Lewis Carroll."
+  },
+  {
+   "answer": "The Water-Babies",
+   "reason": "A novel, though its subtitle calls it a fairy tale for a land-baby."
+  },
+  {
+   "answer": "The Little Prince",
+   "aliases": [
+    "Le Petit Prince"
+   ],
+   "reason": "A novella by Antoine de Saint-Exupéry."
+  },
+  {
+   "answer": "The Hobbit",
+   "aliases": [
+    "The Lord of the Rings"
+   ],
+   "reason": "A novel by J. R. R. Tolkien."
+  },
+  {
+   "answer": "A Christmas Carol",
+   "reason": "A ghost story by Charles Dickens."
+  },
+  {
+   "answer": "Shrek",
+   "aliases": [
+    "Enchanted",
+    "Into the Woods"
+   ],
+   "reason": "A film or a show that sends fairy tales up, not a fairy tale itself."
+  },
+  {
+   "answer": "Frozen",
+   "reason": "A Disney film, loosely based on The Snow Queen."
+  },
+  {
+   "answer": "Tangled",
+   "reason": "A Disney film of Rapunzel."
+  },
+  {
+   "answer": "Maleficent",
+   "reason": "A film, and the villain of Sleeping Beauty."
+  },
+  {
+   "answer": "Moana",
+   "aliases": [
+    "Encanto",
+    "Brave",
+    "Zootopia"
+   ],
+   "reason": "A Disney film, not a fairy tale."
+  },
+  {
+   "answer": "Prince Charming",
+   "aliases": [
+    "Fairy Godmother",
+    "Big Bad Wolf",
+    "Wicked Stepmother",
+    "Evil Queen",
+    "Seven Dwarfs",
+    "Wicked Witch",
+    "Belle",
+    "The Beast",
+    "Ariel",
+    "Tinker Bell",
+    "Geppetto",
+    "Jiminy Cricket",
+    "Captain Hook",
+    "Genie"
+   ],
+   "reason": "A character, not a tale. Which tale?"
+  },
+  {
+   "answer": "Pandora's Box",
+   "aliases": [
+    "King Midas",
+    "Midas",
+    "Icarus",
+    "Orpheus and Eurydice",
+    "Medusa",
+    "Perseus",
+    "Theseus and the Minotaur",
+    "Narcissus",
+    "Persephone",
+    "Hercules",
+    "Heracles",
+    "Jason and the Argonauts",
+    "Jason and the Golden Fleece",
+    "The Golden Fleece",
+    "Odysseus",
+    "The Odyssey",
+    "Trojan Horse",
+    "Prometheus",
+    "Daedalus and Icarus",
+    "Demeter and Persephone",
+    "Hades and Persephone",
+    "Pygmalion",
+    "Arachne",
+    "Echo and Narcissus",
+    "Baucis and Philemon",
+    "Atalanta",
+    "Pegasus"
+   ],
+   "reason": "A Greek myth, not a fairy tale."
+  },
+  {
+   "answer": "Robin Hood",
+   "aliases": [
+    "Maid Marian",
+    "Little John",
+    "Friar Tuck",
+    "Sheriff of Nottingham",
+    "Robin Hood and Little John"
+   ],
+   "reason": "Robin Hood's ballads and legends don't count here."
+  },
+  {
+   "answer": "The Call of Cthulhu",
+   "aliases": [
+    "Cthulhu"
+   ],
+   "reason": "A horror story by H. P. Lovecraft, not a fairy tale."
+  },
+  {
+   "answer": "Narnia",
+   "aliases": [
+    "The Lion, the Witch and the Wardrobe",
+    "The Chronicles of Narnia"
+   ],
+   "reason": "Novels by C. S. Lewis."
+  },
+  {
+   "answer": "The Canterville Ghost",
+   "reason": "A comic ghost story by Oscar Wilde, not one of his fairy tales."
+  },
+  {
+   "answer": "The Gruffalo",
+   "aliases": [
+    "The Very Hungry Caterpillar",
+    "Where the Wild Things Are",
+    "The Paper Bag Princess",
+    "The Tiger Who Came to Tea",
+    "Room on the Broom",
+    "The Snail and the Whale",
+    "Stick Man",
+    "The Cat in the Hat",
+    "Green Eggs and Ham",
+    "The Stinky Cheese Man",
+    "Possum Magic",
+    "Where Is the Green Sheep?",
+    "Wombat Stew",
+    "Edward the Emu",
+    "Diary of a Wombat",
+    "Pig the Pug",
+    "The Very Cranky Bear",
+    "Hairy Maclary",
+    "Hairy Maclary from Donaldson's Dairy",
+    "Peter Rabbit",
+    "The Tale of Peter Rabbit",
+    "The Little Engine That Could",
+    "Snugglepot and Cuddlepie",
+    "Blinky Bill"
+   ],
+   "reason": "A picture book, not a fairy tale."
+  },
+  {
+   "answer": "The Legend of Sleepy Hollow",
+   "aliases": [
+    "Sleepy Hollow",
+    "The Headless Horseman"
+   ],
+   "reason": "A ghost story by Washington Irving, not a fairy tale."
+  },
+  {
+   "answer": "King Arthur",
+   "aliases": [
+    "Merlin",
+    "Camelot",
+    "Excalibur",
+    "The Sword in the Stone",
+    "Lancelot",
+    "Guinevere",
+    "The Holy Grail",
+    "Sir Gawain and the Green Knight",
+    "The Green Knight",
+    "Knights of the Round Table"
+   ],
+   "reason": "From the legends of King Arthur, which don't count here."
+  },
+  {
+   "answer": "Beowulf",
+   "aliases": [
+    "Gilgamesh",
+    "The Epic of Gilgamesh",
+    "The Kalevala",
+    "The Nibelungenlied",
+    "The Song of Roland"
+   ],
+   "reason": "An epic poem, not a fairy tale."
+  },
+  {
+   "answer": "A Little Princess",
+   "aliases": [
+    "The Secret Garden",
+    "Sara Crewe"
+   ],
+   "reason": "A novel by Frances Hodgson Burnett."
+  },
+  {
+   "answer": "Swan Lake",
+   "aliases": [
+    "The Swan Princess"
+   ],
+   "reason": "A ballet and the films made from it, not a fairy tale, though it borrows from them."
+  },
+  {
+   "answer": "The Princess Bride",
+   "aliases": [
+    "Stardust",
+    "Coraline",
+    "The NeverEnding Story",
+    "Howl's Moving Castle",
+    "Ella Enchanted",
+    "The Princess and the Goblin",
+    "At the Back of the North Wind",
+    "The Wind in the Willows",
+    "The Wonderful Adventures of Nils",
+    "The Magic Pudding",
+    "Winnie-the-Pooh",
+    "Seven Little Australians",
+    "Dot and the Kangaroo",
+    "The Muddle-Headed Wombat"
+   ],
+   "reason": "A novel, not a fairy tale."
+  },
+  {
+   "answer": "Spirited Away",
+   "aliases": [
+    "Labyrinth",
+    "Pan's Labyrinth",
+    "Ever After",
+    "Mirror Mirror",
+    "Snow White and the Huntsman",
+    "Three Hazelnuts for Cinderella",
+    "Three Wishes for Cinderella",
+    "Princess Mononoke"
+   ],
+   "reason": "A film, not a fairy tale."
+  },
+  {
+   "answer": "Wicked",
+   "aliases": [
+    "Wicked: For Good"
+   ],
+   "reason": "A novel, a musical and two films spun from Oz, not a fairy tale."
+  },
+  {
+   "answer": "Struwwelpeter",
+   "aliases": [
+    "Shockheaded Peter",
+    "Slovenly Peter",
+    "Max and Moritz"
+   ],
+   "reason": "Cautionary tales in verse, not fairy tales."
+  },
+  {
+   "answer": "Romulus and Remus",
+   "aliases": [
+    "Pyramus and Thisbe"
+   ],
+   "reason": "A Roman myth, not a fairy tale."
+  },
+  {
+   "answer": "Thor",
+   "aliases": [
+    "Odin",
+    "Loki",
+    "Ragnarok",
+    "Norse Myths",
+    "Norse Mythology",
+    "Sigurd",
+    "Fafnir"
+   ],
+   "reason": "A Norse myth, not a fairy tale."
+  },
+  {
+   "answer": "Santa Claus",
+   "aliases": [
+    "Father Christmas",
+    "Tooth Fairy",
+    "Easter Bunny",
+    "Bogeyman",
+    "Boogeyman"
+   ],
+   "reason": "A figure of folklore, not a tale."
+  },
+  {
+   "answer": "La Fontaine",
+   "aliases": [
+    "Jean de La Fontaine",
+    "Ivan Krylov",
+    "Krylov",
+    "Aesop",
+    "Aesop's Fables"
+   ],
+   "reason": "Fables, and the writers who told them, don't count here."
+  },
+  {
+   "answer": "Fairy tale",
+   "aliases": [
+    "Fairy story",
+    "Folk tale",
+    "Once upon a time",
+    "Happily ever after"
+   ],
+   "reason": "Which one? The deep wants a title."
+  },
+  {
+   "answer": "Poisoned apple",
+   "aliases": [
+    "Magic mirror",
+    "Gingerbread house",
+    "Pumpkin carriage",
+    "Magic beans"
+   ],
+   "reason": "A thing from a tale, not the tale itself. Which tale?"
+  }
+ ],
+ "section": "Word play"
+}

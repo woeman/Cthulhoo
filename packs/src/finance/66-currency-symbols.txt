@@ -1,0 +1,53 @@
+id: finance-currency-symbols
+text: Name a currency symbol or sign.
+flavor: The drowned ledger is written in signs nobody uses any more. Name one still in use, or one that isn't.
+rules: Type the name of any currency symbol or sign (like "dollar sign"), or a currency code such as AUD.
+section: Money
+---
+1 Dollar sign | Dollar | $ | Dollars
+1 Euro sign | Euro | € | Euros
+1 Pound sign | Pound | £ | Pound sterling | Pounds
+1 Yen sign | Yen | ¥
+1 Cent sign | Cent | ¢ | Cents
+1 AUD | A$ | Australian dollar | AU$
+2 USD | US$ | US dollar
+2 Rupee sign | Rupee | ₹ | Indian rupee | Rs
+2 Yuan | Renminbi | RMB | CNY | Chinese yuan
+2 Bitcoin sign | Bitcoin | ₿ | BTC
+2 Won | ₩ | Korean won
+2 Peso | Peso sign | ₱ | Philippine peso
+2 Ruble | Rouble | ₽ | Russian ruble
+2 Lira | Turkish lira | ₺ | Lira sign
+2 Baht | ฿ | Thai baht
+2 Dong | ₫ | Vietnamese dong
+2 Shekel | ₪ | New shekel
+2 Naira | ₦
+2 Hryvnia | ₴
+2 Rand | R | South African rand
+2 Franc | CHF | Swiss franc | Fr
+2 Krona | Krone | kr | Swedish krona | Danish krone | Norwegian krone
+2 Real | R$ | Brazilian real
+2 NZD | NZ$ | New Zealand dollar
+2 GBP | EUR | JPY | ISO codes | Currency codes
+2 Pence | p | Penny | d :: Before 1971, Britain wrote pence as "d", from the Roman denarius.
+2 Shilling | s | /-
+2 Riyal | Dirham | Dinar
+2 Rupiah | Rp
+2 Ringgit | RM
+2 Zloty | zł
+2 Tenge | ₸
+2 Cedi | ₵
+2 Colón | ₡ | Colon
+2 Guarani | ₲
+2 Kip | ₭
+2 Manat | ₼
+2 Lari | ₾
+2 Tugrik | ₮
+2 Dram | ֏
+2 Afghani | ؋
+2 Ether | Ethereum | Ξ | ETH
+2 Generic currency sign | ¤
+2 Libra | L for libra :: The £ sign is a fancy L, for libra, the Roman pound weight.
+3 Deutsche Mark | Mark | DM | Peseta | Pts | Drachma | ₯
+6 Florin sign | ƒ | Florin | Guilder | Aruban florin :: The ƒ sign stands for the florin or guilder; Aruba's florin still uses it today.
+x Money | Coins | Notes | Cash | Currency :: Name the sign, not the money.

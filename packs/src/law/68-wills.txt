@@ -1,0 +1,40 @@
+id: law-wills
+text: Name something people often leave to someone in their will.
+flavor: The captain left everything to the sea in his will. The sea accepted. It is still collecting.
+rules: Any possession, money, gift, wish or instruction people commonly leave or set out in a will.
+section: Structures
+---
+1 Money | Cash | Savings | Their money | Bank account | Inheritance
+1 House | Home | Their house | Property | Land | Farm | Real estate
+1 Car | Cars | Their car | Ute | Motorbike | Boat
+1 Jewellery | Jewelry | Rings | Wedding ring | Necklace | Watch | Watches
+1 Pets | Their pet | Dog | Cat | Care of their pets
+1 Furniture | Belongings | Possessions | Stuff | Their things
+2 Shares | Stocks | Investments | Super | Superannuation
+2 Business | Family business | Company
+2 Paintings | Art | Artwork | Antiques | Heirlooms | Family heirlooms
+2 Photos | Photo albums | Letters | Diaries
+2 Books | Book collection | Records | Vinyl | Collection | Stamp collection | Coin collection
+2 Clothes | Dresses | Wedding dress | Medals | War medals
+2 Guardians for children | Guardianship | Who looks after the kids | Guardian
+2 Funeral wishes | Funeral | Burial | Cremation | Ashes
+2 Donation | Charity | Gift to charity | Money to charity | Bequest
+2 Debts | Who pays the debts | Bills
+2 Executor | Who carries it out
+2 Tools | Shed | Fishing gear | Golf clubs
+2 Musical instruments | Piano | Guitar | Violin
+2 Organs | Organ donation | Donate organs
+2 Recipes | Family recipes | Recipe book
+2 Holiday house | Beach house | Shack
+2 Gold | Silver | Bullion
+2 Crypto | Bitcoin | Passwords | Digital accounts
+2 Letter | Last words | Final message | Message to family
+2 Trust | Trust fund | Family trust
+2 Grudges | Nothing | Cut someone out | Disinherit
+2 Wine collection | Wine cellar
+2 Rights | Copyright | Royalties | Songs | Book royalties
+2 Debts forgiven | Forgive a loan
+3 Life insurance | Life insurance payout
+3 Codicil :: A codicil is a later add-on that changes part of a will without rewriting the whole thing.
+6 Body to science | Donate body to science | Body donation | Their body :: Some Australians leave their body to science, giving it to a university medical school to help train doctors.
+x Will | Lawyer | Death | Coffin :: Name something left in a will.

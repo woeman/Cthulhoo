@@ -1,0 +1,1886 @@
+{
+ "id": "marketing-disney-animated",
+ "text": "Name a Disney animated film that isn't from Pixar.",
+ "category": "culture",
+ "flavor": "Sea witches, sleeping curses, poisoned apples. Disney always understood the dark.",
+ "rules": "Any feature-length Disney animated film, including sequels and package films. Not Pixar, and not live-action films with cartoon scenes.",
+ "answers": [
+  {
+   "answer": "The Lion King",
+   "aliases": [
+    "Disney's The Lion King",
+    "Walt Disney's The Lion King"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frozen",
+   "aliases": [
+    "Frozen 1",
+    "Frozen One",
+    "La Reine des neiges",
+    "Disney's Frozen",
+    "Disney's Frozen 1",
+    "Disney's Frozen One",
+    "Disney's La Reine des neiges",
+    "Walt Disney's Frozen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aladdin",
+   "aliases": [
+    "Disney's Aladdin",
+    "Walt Disney's Aladdin",
+    "Alladin",
+    "Alladdin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beauty and the Beast",
+   "aliases": [
+    "Disney's Beauty and the Beast",
+    "Walt Disney's Beauty and the Beast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Little Mermaid",
+   "aliases": [
+    "Disney's The Little Mermaid",
+    "Walt Disney's The Little Mermaid"
+   ],
+   "tier": 1,
+   "lore": "The sea witch Ursula was modelled on the drag performer Divine."
+  },
+  {
+   "answer": "Snow White and the Seven Dwarfs",
+   "aliases": [
+    "Snow White",
+    "Seven Dwarfs",
+    "Disney's Snow White and the Seven Dwarfs",
+    "Disney's Snow White",
+    "Disney's Seven Dwarfs",
+    "Walt Disney's Snow White and the Seven Dwarfs"
+   ],
+   "tier": 1,
+   "lore": "Disney's first feature, in 1937. Doubters called it 'Disney's Folly' until it opened."
+  },
+  {
+   "answer": "Cinderella",
+   "aliases": [
+    "Disney's Cinderella",
+    "Walt Disney's Cinderella"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moana",
+   "aliases": [
+    "Vaiana",
+    "Oceania",
+    "Moana 1",
+    "Disney's Moana",
+    "Disney's Vaiana",
+    "Disney's Oceania",
+    "Disney's Moana 1",
+    "Walt Disney's Moana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tangled",
+   "aliases": [
+    "Rapunzel",
+    "Rapunzel: Tangled",
+    "Tangled (Rapunzel)",
+    "Disney's Tangled",
+    "Disney's Rapunzel",
+    "Disney's Rapunzel: Tangled",
+    "Disney's Tangled (Rapunzel)",
+    "Walt Disney's Tangled"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Rapunzel"
+     ],
+     "line": "That is the girl. Disney renamed the film so that boys would buy tickets too. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mulan",
+   "aliases": [
+    "Disney's Mulan",
+    "Walt Disney's Mulan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bambi",
+   "aliases": [
+    "Disney's Bambi",
+    "Walt Disney's Bambi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pinocchio",
+   "aliases": [
+    "Disney's Pinocchio",
+    "Walt Disney's Pinocchio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dumbo",
+   "aliases": [
+    "Disney's Dumbo",
+    "Walt Disney's Dumbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fantasia",
+   "aliases": [
+    "Disney's Fantasia",
+    "Walt Disney's Fantasia",
+    "The Sorcerer's Apprentice",
+    "Night on Bald Mountain"
+   ],
+   "tier": 2,
+   "lore": "Its 'Night on Bald Mountain' raises the demon Chernabog, one of the most frightening things Disney ever drew.",
+   "lenient": [
+    {
+     "said": [
+      "The Sorcerer's Apprentice",
+      "Night on Bald Mountain"
+     ],
+     "line": "That is one piece of the film. The deep counts the whole concert. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Pan",
+   "aliases": [
+    "Disney's Peter Pan",
+    "Walt Disney's Peter Pan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping Beauty",
+   "aliases": [
+    "Disney's Sleeping Beauty",
+    "Walt Disney's Sleeping Beauty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady and the Tramp",
+   "aliases": [
+    "Disney's Lady and the Tramp",
+    "Walt Disney's Lady and the Tramp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "One Hundred and One Dalmatians",
+   "aliases": [
+    "101 Dalmatians",
+    "A Hundred and One Dalmatians",
+    "Dalmatians",
+    "101 Dalmations",
+    "One Hundred and One Dalmations",
+    "Disney's One Hundred and One Dalmatians",
+    "Disney's 101 Dalmatians",
+    "Disney's A Hundred and One Dalmatians",
+    "Disney's Dalmatians",
+    "Disney's 101 Dalmations",
+    "Disney's One Hundred and One Dalmations",
+    "Walt Disney's One Hundred and One Dalmatians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Jungle Book",
+   "aliases": [
+    "Disney's The Jungle Book",
+    "Walt Disney's The Jungle Book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alice in Wonderland",
+   "aliases": [
+    "Disney's Alice in Wonderland",
+    "Walt Disney's Alice in Wonderland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robin Hood",
+   "aliases": [
+    "Disney's Robin Hood",
+    "Walt Disney's Robin Hood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Aristocats",
+   "aliases": [
+    "Disney's The Aristocats",
+    "Walt Disney's The Aristocats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pocahontas",
+   "aliases": [
+    "Disney's Pocahontas",
+    "Walt Disney's Pocahontas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hercules",
+   "aliases": [
+    "Disney's Hercules",
+    "Walt Disney's Hercules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarzan",
+   "aliases": [
+    "Disney's Tarzan",
+    "Walt Disney's Tarzan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lilo & Stitch",
+   "aliases": [
+    "Stitch",
+    "Lilo and Stich",
+    "Disney's Lilo & Stitch",
+    "Disney's Stitch",
+    "Disney's Lilo and Stich",
+    "Walt Disney's Lilo & Stitch",
+    "Lilo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zootopia",
+   "aliases": [
+    "Zootropolis",
+    "Zoomania",
+    "Zootopie",
+    "Zootopia 1",
+    "Disney's Zootopia",
+    "Disney's Zootropolis",
+    "Disney's Zoomania",
+    "Disney's Zootopie",
+    "Disney's Zootopia 1",
+    "Walt Disney's Zootopia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big Hero 6",
+   "aliases": [
+    "Big Hero Six",
+    "Disney's Big Hero 6",
+    "Disney's Big Hero Six",
+    "Walt Disney's Big Hero 6"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wreck-It Ralph",
+   "aliases": [
+    "Wreck It Ralph 1",
+    "Ralph",
+    "Disney's Wreck-It Ralph",
+    "Disney's Wreck It Ralph 1",
+    "Disney's Ralph",
+    "Walt Disney's Wreck-It Ralph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Encanto",
+   "aliases": [
+    "Disney's Encanto",
+    "Walt Disney's Encanto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frozen II",
+   "aliases": [
+    "Frozen 2",
+    "Disney's Frozen II",
+    "Disney's Frozen 2",
+    "Walt Disney's Frozen II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Princess and the Frog",
+   "aliases": [
+    "Disney's The Princess and the Frog",
+    "Walt Disney's The Princess and the Frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Hunchback of Notre Dame",
+   "aliases": [
+    "Hunchback",
+    "Le Bossu de Notre-Dame",
+    "Disney's The Hunchback of Notre Dame",
+    "Disney's Hunchback",
+    "Disney's Le Bossu de Notre-Dame",
+    "Walt Disney's The Hunchback of Notre Dame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Emperor's New Groove",
+   "aliases": [
+    "Disney's The Emperor's New Groove",
+    "Walt Disney's The Emperor's New Groove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moana 2",
+   "aliases": [
+    "Vaiana 2",
+    "Disney's Moana 2",
+    "Disney's Vaiana 2",
+    "Walt Disney's Moana 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zootopia 2",
+   "aliases": [
+    "Zootropolis 2",
+    "Disney's Zootopia 2",
+    "Disney's Zootropolis 2",
+    "Walt Disney's Zootopia 2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Sword in the Stone",
+   "aliases": [
+    "Disney's The Sword in the Stone",
+    "Walt Disney's The Sword in the Stone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Fox and the Hound",
+   "aliases": [
+    "Disney's The Fox and the Hound",
+    "Walt Disney's The Fox and the Hound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Nightmare Before Christmas",
+   "aliases": [
+    "Tim Burton's The Nightmare Before Christmas",
+    "Nightmare Before Xmas",
+    "Disney's The Nightmare Before Christmas",
+    "Disney's Tim Burton's The Nightmare Before Christmas",
+    "Disney's Nightmare Before Xmas",
+    "Walt Disney's The Nightmare Before Christmas"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "First released under another label, because Disney thought it too scary. It has since been claimed. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Black Cauldron",
+   "aliases": [
+    "Disney's The Black Cauldron",
+    "Walt Disney's The Black Cauldron"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "So dark it became Disney's first animated feature rated PG. It flopped, and the studio nearly buried it."
+  },
+  {
+   "answer": "The Rescuers",
+   "aliases": [
+    "Disney's The Rescuers",
+    "Walt Disney's The Rescuers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Rescuers Down Under",
+   "aliases": [
+    "Rescuers 2",
+    "Disney's The Rescuers Down Under",
+    "Disney's Rescuers 2",
+    "Walt Disney's The Rescuers Down Under"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oliver & Company",
+   "aliases": [
+    "Oliver and Co",
+    "Disney's Oliver & Company",
+    "Disney's Oliver and Co",
+    "Walt Disney's Oliver & Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Great Mouse Detective",
+   "aliases": [
+    "Basil the Great Mouse Detective",
+    "The Adventures of the Great Mouse Detective",
+    "Disney's The Great Mouse Detective",
+    "Disney's Basil the Great Mouse Detective",
+    "Disney's The Adventures of the Great Mouse Detective",
+    "Walt Disney's The Great Mouse Detective",
+    "Basil of Baker Street"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Many Adventures of Winnie the Pooh",
+   "aliases": [
+    "Disney's The Many Adventures of Winnie the Pooh",
+    "Walt Disney's The Many Adventures of Winnie the Pooh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlantis: The Lost Empire",
+   "aliases": [
+    "Atlantis",
+    "Disney's Atlantis: The Lost Empire",
+    "Disney's Atlantis",
+    "Walt Disney's Atlantis: The Lost Empire"
+   ],
+   "tier": 3,
+   "lore": "A drowned city, an ancient power, and a language invented for it by the linguist who created Klingon."
+  },
+  {
+   "answer": "Treasure Planet",
+   "aliases": [
+    "Disney's Treasure Planet",
+    "Walt Disney's Treasure Planet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brother Bear",
+   "aliases": [
+    "Disney's Brother Bear",
+    "Walt Disney's Brother Bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Home on the Range",
+   "aliases": [
+    "Disney's Home on the Range",
+    "Walt Disney's Home on the Range"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken Little",
+   "aliases": [
+    "Disney's Chicken Little",
+    "Walt Disney's Chicken Little"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meet the Robinsons",
+   "aliases": [
+    "The Robinsons",
+    "Disney's Meet the Robinsons",
+    "Disney's The Robinsons",
+    "Walt Disney's Meet the Robinsons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolt",
+   "aliases": [
+    "Volt",
+    "Disney's Bolt",
+    "Disney's Volt",
+    "Walt Disney's Bolt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winnie the Pooh",
+   "aliases": [
+    "Winnie the Pooh (2011)",
+    "Disney's Winnie the Pooh",
+    "Disney's Winnie the Pooh (2011)",
+    "Walt Disney's Winnie the Pooh",
+    "Pooh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ralph Breaks the Internet",
+   "aliases": [
+    "Wreck-It Ralph 2",
+    "Wreck-It Ralph Breaks the Internet",
+    "Ralph Breaks the Internet: Wreck-It Ralph 2",
+    "Disney's Ralph Breaks the Internet",
+    "Disney's Wreck-It Ralph 2",
+    "Disney's Wreck-It Ralph Breaks the Internet",
+    "Disney's Ralph Breaks the Internet: Wreck-It Ralph 2",
+    "Walt Disney's Ralph Breaks the Internet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raya and the Last Dragon",
+   "aliases": [
+    "Raya",
+    "Disney's Raya and the Last Dragon",
+    "Disney's Raya",
+    "Walt Disney's Raya and the Last Dragon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strange World",
+   "aliases": [
+    "Disney's Strange World",
+    "Walt Disney's Strange World"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wish",
+   "aliases": [
+    "Disney's Wish",
+    "Walt Disney's Wish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Disney's Dinosaur",
+    "Walt Disney's Dinosaur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fantasia 2000",
+   "aliases": [
+    "Fantasia 2",
+    "Disney's Fantasia 2000",
+    "Disney's Fantasia 2",
+    "Walt Disney's Fantasia 2000"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A Goofy Movie",
+   "aliases": [
+    "Disney's A Goofy Movie",
+    "Walt Disney's A Goofy Movie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Tigger Movie",
+   "aliases": [
+    "Disney's The Tigger Movie",
+    "Walt Disney's The Tigger Movie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Planes",
+   "aliases": [
+    "Disney's Planes",
+    "Walt Disney's Planes"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Set in the world of Cars, but made without Pixar, and it shows. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "James and the Giant Peach",
+   "aliases": [
+    "Disney's James and the Giant Peach",
+    "Walt Disney's James and the Giant Peach"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Part live action, part stop-motion, and Disney only distributed it. The deep is being generous. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Frankenweenie",
+   "aliases": [
+    "Disney's Frankenweenie",
+    "Walt Disney's Frankenweenie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hexed",
+   "aliases": [
+    "Disney's Hexed",
+    "Walt Disney's Hexed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Three Caballeros",
+   "aliases": [
+    "Los tres caballeros",
+    "Disney's The Three Caballeros",
+    "Disney's Los tres caballeros",
+    "Walt Disney's The Three Caballeros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Make Mine Music",
+   "aliases": [
+    "Disney's Make Mine Music",
+    "Walt Disney's Make Mine Music"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fun and Fancy Free",
+   "aliases": [
+    "Disney's Fun and Fancy Free",
+    "Walt Disney's Fun and Fancy Free"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Melody Time",
+   "aliases": [
+    "Disney's Melody Time",
+    "Walt Disney's Melody Time"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Adventures of Ichabod and Mr. Toad",
+   "aliases": [
+    "Ichabod and Mr. Toad",
+    "Ichabod",
+    "Mr. Toad",
+    "Disney's The Adventures of Ichabod and Mr. Toad",
+    "Disney's Ichabod and Mr. Toad",
+    "Disney's Ichabod",
+    "Disney's Mr. Toad",
+    "Walt Disney's The Adventures of Ichabod and Mr. Toad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "DuckTales the Movie: Treasure of the Lost Lamp",
+   "aliases": [
+    "DuckTales the Movie",
+    "Treasure of the Lost Lamp",
+    "Disney's DuckTales the Movie: Treasure of the Lost Lamp",
+    "Disney's DuckTales the Movie",
+    "Disney's Treasure of the Lost Lamp",
+    "Walt Disney's DuckTales the Movie: Treasure of the Lost Lamp",
+    "DuckTales"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Return to Never Land",
+   "aliases": [
+    "Peter Pan 2",
+    "Peter Pan: Return to Never Land",
+    "Peter Pan II",
+    "Peter Pan 2: Return to Neverland",
+    "Disney's Return to Never Land",
+    "Disney's Peter Pan 2",
+    "Disney's Peter Pan: Return to Never Land",
+    "Disney's Peter Pan II",
+    "Disney's Peter Pan 2: Return to Neverland",
+    "Walt Disney's Return to Never Land"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Peter Pan 2",
+      "Peter Pan II",
+      "Disney's Peter Pan 2",
+      "Disney's Peter Pan II"
+     ],
+     "line": "Not its title. The sequel has a proper name, which nobody remembers. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Jungle Book 2",
+   "aliases": [
+    "Disney's The Jungle Book 2",
+    "Walt Disney's The Jungle Book 2"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Piglet's Big Movie",
+   "aliases": [
+    "Disney's Piglet's Big Movie",
+    "Walt Disney's Piglet's Big Movie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pooh's Heffalump Movie",
+   "aliases": [
+    "Disney's Pooh's Heffalump Movie",
+    "Walt Disney's Pooh's Heffalump Movie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Planes: Fire & Rescue",
+   "aliases": [
+    "Planes 2",
+    "Disney's Planes: Fire & Rescue",
+    "Disney's Planes 2",
+    "Walt Disney's Planes: Fire & Rescue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Lion King II: Simba's Pride",
+   "aliases": [
+    "The Lion King 2",
+    "Simba's Pride",
+    "The Lion King II",
+    "Lion King 2: Simba's Pride",
+    "Disney's The Lion King II: Simba's Pride",
+    "Disney's The Lion King 2",
+    "Disney's Simba's Pride",
+    "Disney's The Lion King II",
+    "Disney's Lion King 2: Simba's Pride",
+    "Walt Disney's The Lion King II: Simba's Pride"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Return of Jafar",
+   "aliases": [
+    "Aladdin 2",
+    "Aladdin II",
+    "Disney's The Return of Jafar",
+    "Disney's Aladdin 2",
+    "Disney's Aladdin II",
+    "Walt Disney's The Return of Jafar"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Aladdin 2",
+      "Aladdin II",
+      "Disney's Aladdin 2",
+      "Disney's Aladdin II"
+     ],
+     "line": "Not its title. The sequel has a proper name, which nobody remembers. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Aladdin and the King of Thieves",
+   "aliases": [
+    "Aladdin 3",
+    "King of Thieves",
+    "Aladdin III",
+    "Disney's Aladdin and the King of Thieves",
+    "Disney's Aladdin 3",
+    "Disney's King of Thieves",
+    "Disney's Aladdin III",
+    "Walt Disney's Aladdin and the King of Thieves"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Lion King 1½",
+   "aliases": [
+    "The Lion King 3",
+    "The Lion King 1.5",
+    "Lion King 1 and a Half",
+    "Lion King One and a Half",
+    "Disney's The Lion King 1½",
+    "Disney's The Lion King 3",
+    "Disney's The Lion King 1.5",
+    "Disney's Lion King 1 and a Half",
+    "Disney's Lion King One and a Half",
+    "Walt Disney's The Lion King 1½"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bambi II",
+   "aliases": [
+    "Bambi 2",
+    "Disney's Bambi II",
+    "Disney's Bambi 2",
+    "Walt Disney's Bambi II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tinker Bell",
+   "aliases": [
+    "Disney's Tinker Bell",
+    "Walt Disney's Tinker Bell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mulan II",
+   "aliases": [
+    "Mulan 2",
+    "Disney's Mulan II",
+    "Disney's Mulan 2",
+    "Walt Disney's Mulan II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cinderella II: Dreams Come True",
+   "aliases": [
+    "Cinderella II",
+    "Cinderella 2",
+    "Dreams Come True",
+    "Disney's Cinderella II: Dreams Come True",
+    "Disney's Cinderella II",
+    "Disney's Cinderella 2",
+    "Disney's Dreams Come True",
+    "Walt Disney's Cinderella II: Dreams Come True"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lilo & Stitch 2: Stitch Has a Glitch",
+   "aliases": [
+    "Lilo & Stitch 2",
+    "Stitch Has a Glitch",
+    "Disney's Lilo & Stitch 2: Stitch Has a Glitch",
+    "Disney's Lilo & Stitch 2",
+    "Disney's Stitch Has a Glitch",
+    "Walt Disney's Lilo & Stitch 2: Stitch Has a Glitch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "An Extremely Goofy Movie",
+   "aliases": [
+    "Disney's An Extremely Goofy Movie",
+    "Walt Disney's An Extremely Goofy Movie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Little Mermaid II: Return to the Sea",
+   "aliases": [
+    "The Little Mermaid II",
+    "The Little Mermaid 2",
+    "Return to the Sea",
+    "Disney's The Little Mermaid II: Return to the Sea",
+    "Disney's The Little Mermaid II",
+    "Disney's The Little Mermaid 2",
+    "Disney's Return to the Sea",
+    "Walt Disney's The Little Mermaid II: Return to the Sea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pocahontas II: Journey to a New World",
+   "aliases": [
+    "Pocahontas II",
+    "Pocahontas 2",
+    "Journey to a New World",
+    "Disney's Pocahontas II: Journey to a New World",
+    "Disney's Pocahontas II",
+    "Disney's Pocahontas 2",
+    "Disney's Journey to a New World",
+    "Walt Disney's Pocahontas II: Journey to a New World"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tarzan II",
+   "aliases": [
+    "Tarzan 2",
+    "Disney's Tarzan II",
+    "Disney's Tarzan 2",
+    "Walt Disney's Tarzan II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brother Bear 2",
+   "aliases": [
+    "Disney's Brother Bear 2",
+    "Walt Disney's Brother Bear 2"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kronk's New Groove",
+   "aliases": [
+    "The Emperor's New Groove 2",
+    "Disney's Kronk's New Groove",
+    "Disney's The Emperor's New Groove 2",
+    "Walt Disney's Kronk's New Groove"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mickey's Once Upon a Christmas",
+   "aliases": [
+    "Disney's Mickey's Once Upon a Christmas",
+    "Walt Disney's Mickey's Once Upon a Christmas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "A Christmas Carol",
+   "aliases": [
+    "Disney's A Christmas Carol",
+    "Walt Disney's A Christmas Carol"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Motion capture: actors in dotted suits, animated afterwards. Animated, by a whisker. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mars Needs Moms",
+   "aliases": [
+    "Disney's Mars Needs Moms",
+    "Walt Disney's Mars Needs Moms"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Motion capture: actors in dotted suits, animated afterwards. Animated, by a whisker. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gnomeo & Juliet",
+   "aliases": [
+    "Disney's Gnomeo & Juliet",
+    "Walt Disney's Gnomeo & Juliet"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Released under a Disney label, made largely by someone else. The deep has read the small print. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Wild",
+   "aliases": [
+    "Disney's The Wild",
+    "Walt Disney's The Wild"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Released under a Disney label, made largely by someone else. The deep has read the small print. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Teacher's Pet",
+   "aliases": [
+    "Disney's Teacher's Pet",
+    "Walt Disney's Teacher's Pet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Doug's 1st Movie",
+   "aliases": [
+    "Disney's Doug's 1st Movie",
+    "Walt Disney's Doug's 1st Movie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "101 Dalmatians II: Patch's London Adventure",
+   "aliases": [
+    "101 Dalmatians 2",
+    "101 Dalmatians II",
+    "Patch's London Adventure",
+    "Disney's 101 Dalmatians II: Patch's London Adventure",
+    "Disney's 101 Dalmatians 2",
+    "Disney's 101 Dalmatians II",
+    "Disney's Patch's London Adventure",
+    "Walt Disney's 101 Dalmatians II: Patch's London Adventure"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Recess: School's Out",
+   "aliases": [
+    "Disney's Recess: School's Out",
+    "Walt Disney's Recess: School's Out"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Valiant",
+   "aliases": [
+    "Disney's Valiant",
+    "Walt Disney's Valiant"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Released under a Disney label, made largely by someone else. The deep has read the small print. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "The Brave Little Toaster",
+   "aliases": [
+    "Disney's The Brave Little Toaster",
+    "Walt Disney's The Brave Little Toaster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kim Possible: So the Drama",
+   "aliases": [
+    "Kim Possible Movie: So the Drama",
+    "So the Drama",
+    "Disney's Kim Possible: So the Drama",
+    "Disney's Kim Possible Movie: So the Drama",
+    "Disney's So the Drama",
+    "Walt Disney's Kim Possible: So the Drama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phineas and Ferb the Movie: Across the 2nd Dimension",
+   "aliases": [
+    "Across the 2nd Dimension",
+    "Phineas and Ferb: Across the Second Dimension",
+    "Disney's Phineas and Ferb the Movie: Across the 2nd Dimension",
+    "Disney's Across the 2nd Dimension",
+    "Disney's Phineas and Ferb: Across the Second Dimension",
+    "Walt Disney's Phineas and Ferb the Movie: Across the 2nd Dimension"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Proud Family Movie",
+   "aliases": [
+    "Disney's The Proud Family Movie",
+    "Walt Disney's The Proud Family Movie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tangled: Before Ever After",
+   "aliases": [
+    "Before Ever After",
+    "Disney's Tangled: Before Ever After",
+    "Disney's Before Ever After",
+    "Walt Disney's Tangled: Before Ever After"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Recess Christmas: Miracle on Third Street",
+   "aliases": [
+    "Miracle on Third Street",
+    "Disney's Recess Christmas: Miracle on Third Street",
+    "Disney's Miracle on Third Street",
+    "Walt Disney's Recess Christmas: Miracle on Third Street"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mickey's Magical Christmas: Snowed in at the House of Mouse",
+   "aliases": [
+    "Mickey's Magical Christmas",
+    "Disney's Mickey's Magical Christmas: Snowed in at the House of Mouse",
+    "Disney's Mickey's Magical Christmas",
+    "Walt Disney's Mickey's Magical Christmas: Snowed in at the House of Mouse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saludos Amigos",
+   "aliases": [
+    "Disney's Saludos Amigos",
+    "Walt Disney's Saludos Amigos"
+   ],
+   "tier": 5,
+   "lore": "At 42 minutes, Disney's shortest animated feature. It introduced the parrot José Carioca."
+  },
+  {
+   "answer": "Cinderella III: A Twist in Time",
+   "aliases": [
+    "Cinderella III",
+    "Cinderella 3",
+    "A Twist in Time",
+    "Disney's Cinderella III: A Twist in Time",
+    "Disney's Cinderella III",
+    "Disney's Cinderella 3",
+    "Disney's A Twist in Time",
+    "Walt Disney's Cinderella III: A Twist in Time"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Little Mermaid: Ariel's Beginning",
+   "aliases": [
+    "Ariel's Beginning",
+    "The Little Mermaid 3",
+    "Disney's The Little Mermaid: Ariel's Beginning",
+    "Disney's Ariel's Beginning",
+    "Disney's The Little Mermaid 3",
+    "Walt Disney's The Little Mermaid: Ariel's Beginning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lady and the Tramp II: Scamp's Adventure",
+   "aliases": [
+    "Lady and the Tramp II",
+    "Lady and the Tramp 2",
+    "Scamp's Adventure",
+    "Disney's Lady and the Tramp II: Scamp's Adventure",
+    "Disney's Lady and the Tramp II",
+    "Disney's Lady and the Tramp 2",
+    "Disney's Scamp's Adventure",
+    "Walt Disney's Lady and the Tramp II: Scamp's Adventure"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Fox and the Hound 2",
+   "aliases": [
+    "Disney's The Fox and the Hound 2",
+    "Walt Disney's The Fox and the Hound 2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantis: Milo's Return",
+   "aliases": [
+    "Disney's Atlantis: Milo's Return",
+    "Walt Disney's Atlantis: Milo's Return",
+    "Atlantis 2",
+    "Atlantis II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stitch! The Movie",
+   "aliases": [
+    "Disney's Stitch! The Movie",
+    "Walt Disney's Stitch! The Movie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leroy & Stitch",
+   "aliases": [
+    "Disney's Leroy & Stitch",
+    "Walt Disney's Leroy & Stitch"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Hunchback of Notre Dame II",
+   "aliases": [
+    "The Hunchback of Notre Dame 2",
+    "Disney's The Hunchback of Notre Dame II",
+    "Disney's The Hunchback of Notre Dame 2",
+    "Walt Disney's The Hunchback of Notre Dame II",
+    "Hunchback 2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beauty and the Beast: The Enchanted Christmas",
+   "aliases": [
+    "The Enchanted Christmas",
+    "Beauty and the Beast 2",
+    "Disney's Beauty and the Beast: The Enchanted Christmas",
+    "Disney's The Enchanted Christmas",
+    "Disney's Beauty and the Beast 2",
+    "Walt Disney's Beauty and the Beast: The Enchanted Christmas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Belle's Magical World",
+   "aliases": [
+    "Disney's Belle's Magical World",
+    "Walt Disney's Belle's Magical World"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mickey, Donald, Goofy: The Three Musketeers",
+   "aliases": [
+    "The Three Musketeers",
+    "Disney's Mickey, Donald, Goofy: The Three Musketeers",
+    "Disney's The Three Musketeers",
+    "Walt Disney's Mickey, Donald, Goofy: The Three Musketeers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tinker Bell and the Lost Treasure",
+   "aliases": [
+    "Disney's Tinker Bell and the Lost Treasure",
+    "Walt Disney's Tinker Bell and the Lost Treasure"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tinker Bell and the Great Fairy Rescue",
+   "aliases": [
+    "Disney's Tinker Bell and the Great Fairy Rescue",
+    "Walt Disney's Tinker Bell and the Great Fairy Rescue"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Secret of the Wings",
+   "aliases": [
+    "Disney's Secret of the Wings",
+    "Walt Disney's Secret of the Wings"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Pirate Fairy",
+   "aliases": [
+    "Tinker Bell and the Pirate Fairy",
+    "Disney's The Pirate Fairy",
+    "Disney's Tinker Bell and the Pirate Fairy",
+    "Walt Disney's The Pirate Fairy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tinker Bell and the Legend of the NeverBeast",
+   "aliases": [
+    "Disney's Tinker Bell and the Legend of the NeverBeast",
+    "Walt Disney's Tinker Bell and the Legend of the NeverBeast"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strange Magic",
+   "aliases": [
+    "Disney's Strange Magic",
+    "Walt Disney's Strange Magic"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Released under a Disney label, made largely by someone else. The deep has read the small print. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mickey's Twice Upon a Christmas",
+   "aliases": [
+    "Disney's Mickey's Twice Upon a Christmas",
+    "Walt Disney's Mickey's Twice Upon a Christmas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pooh's Grand Adventure: The Search for Christopher Robin",
+   "aliases": [
+    "Pooh's Grand Adventure",
+    "The Search for Christopher Robin",
+    "Disney's Pooh's Grand Adventure: The Search for Christopher Robin",
+    "Disney's Pooh's Grand Adventure",
+    "Disney's The Search for Christopher Robin",
+    "Walt Disney's Pooh's Grand Adventure: The Search for Christopher Robin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tarzan & Jane",
+   "aliases": [
+    "Disney's Tarzan & Jane",
+    "Walt Disney's Tarzan & Jane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buzz Lightyear of Star Command: The Adventure Begins",
+   "aliases": [
+    "Disney's Buzz Lightyear of Star Command: The Adventure Begins",
+    "Walt Disney's Buzz Lightyear of Star Command: The Adventure Begins"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pooh's Heffalump Halloween Movie",
+   "aliases": [
+    "Disney's Pooh's Heffalump Halloween Movie",
+    "Walt Disney's Pooh's Heffalump Halloween Movie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winnie the Pooh: Springtime with Roo",
+   "aliases": [
+    "Disney's Winnie the Pooh: Springtime with Roo",
+    "Walt Disney's Winnie the Pooh: Springtime with Roo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winnie the Pooh: Seasons of Giving",
+   "aliases": [
+    "Disney's Winnie the Pooh: Seasons of Giving",
+    "Walt Disney's Winnie the Pooh: Seasons of Giving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mickey's House of Villains",
+   "aliases": [
+    "Disney's Mickey's House of Villains",
+    "Walt Disney's Mickey's House of Villains"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Phineas and Ferb the Movie: Candace Against the Universe",
+   "aliases": [
+    "Candace Against the Universe",
+    "Disney's Phineas and Ferb the Movie: Candace Against the Universe",
+    "Disney's Candace Against the Universe",
+    "Walt Disney's Phineas and Ferb the Movie: Candace Against the Universe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kim Possible: A Sitch in Time",
+   "aliases": [
+    "A Sitch in Time",
+    "Disney's Kim Possible: A Sitch in Time",
+    "Disney's A Sitch in Time",
+    "Walt Disney's Kim Possible: A Sitch in Time"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winnie the Pooh: A Very Merry Pooh Year",
+   "aliases": [
+    "A Very Merry Pooh Year",
+    "Disney's Winnie the Pooh: A Very Merry Pooh Year",
+    "Disney's A Very Merry Pooh Year",
+    "Walt Disney's Winnie the Pooh: A Very Merry Pooh Year"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pooh's Super Sleuth Christmas Movie",
+   "aliases": [
+    "Super Sleuth Christmas Movie",
+    "Disney's Pooh's Super Sleuth Christmas Movie",
+    "Disney's Super Sleuth Christmas Movie",
+    "Walt Disney's Pooh's Super Sleuth Christmas Movie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tigger & Pooh and a Musical Too",
+   "aliases": [
+    "Disney's Tigger & Pooh and a Musical Too",
+    "Walt Disney's Tigger & Pooh and a Musical Too"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Super Duper Super Sleuths",
+   "aliases": [
+    "Disney's Super Duper Super Sleuths",
+    "Walt Disney's Super Duper Super Sleuths"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Recess: Taking the Fifth Grade",
+   "aliases": [
+    "Taking the Fifth Grade",
+    "Disney's Recess: Taking the Fifth Grade",
+    "Disney's Taking the Fifth Grade",
+    "Walt Disney's Recess: Taking the Fifth Grade"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Recess: All Growed Down",
+   "aliases": [
+    "All Growed Down",
+    "Disney's Recess: All Growed Down",
+    "Disney's All Growed Down",
+    "Walt Disney's Recess: All Growed Down"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Disney Princess Enchanted Tales: Follow Your Dreams",
+   "aliases": [
+    "Enchanted Tales: Follow Your Dreams",
+    "Follow Your Dreams",
+    "Disney's Enchanted Tales: Follow Your Dreams",
+    "Disney's Follow Your Dreams"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gargoyles the Movie: The Heroes Awaken",
+   "aliases": [
+    "Gargoyles: The Heroes Awaken",
+    "Disney's Gargoyles the Movie: The Heroes Awaken",
+    "Disney's Gargoyles: The Heroes Awaken",
+    "Walt Disney's Gargoyles the Movie: The Heroes Awaken"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hercules: Zero to Hero",
+   "aliases": [
+    "Zero to Hero",
+    "Disney's Hercules: Zero to Hero",
+    "Disney's Zero to Hero",
+    "Walt Disney's Hercules: Zero to Hero"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Lion Guard: Return of the Roar",
+   "aliases": [
+    "Return of the Roar",
+    "Disney's The Lion Guard: Return of the Roar",
+    "Disney's Return of the Roar",
+    "Walt Disney's The Lion Guard: Return of the Roar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sofia the First: Once Upon a Princess",
+   "aliases": [
+    "Once Upon a Princess",
+    "Disney's Sofia the First: Once Upon a Princess",
+    "Disney's Once Upon a Princess",
+    "Walt Disney's Sofia the First: Once Upon a Princess"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elena and the Secret of Avalor",
+   "aliases": [
+    "Secret of Avalor",
+    "Disney's Elena and the Secret of Avalor",
+    "Disney's Secret of Avalor",
+    "Walt Disney's Elena and the Secret of Avalor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Big City Greens the Movie: Spacecation",
+   "aliases": [
+    "Spacecation",
+    "Disney's Big City Greens the Movie: Spacecation",
+    "Disney's Spacecation",
+    "Walt Disney's Big City Greens the Movie: Spacecation"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Brave Little Toaster to the Rescue",
+   "aliases": [
+    "Disney's The Brave Little Toaster to the Rescue",
+    "Walt Disney's The Brave Little Toaster to the Rescue"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Brave Little Toaster Goes to Mars",
+   "aliases": [
+    "Disney's The Brave Little Toaster Goes to Mars",
+    "Walt Disney's The Brave Little Toaster Goes to Mars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Victory Through Air Power",
+   "aliases": [
+    "Victory Thru Air Power",
+    "Disney's Victory Through Air Power",
+    "Disney's Victory Thru Air Power",
+    "Walt Disney's Victory Through Air Power"
+   ],
+   "tier": 6,
+   "lore": "A 1943 wartime film arguing for long-range bombing. Churchill is said to have arranged for Roosevelt to see it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Toy Story",
+   "aliases": [
+    "Finding Nemo",
+    "Monsters, Inc.",
+    "The Incredibles",
+    "Cars",
+    "Up",
+    "Inside Out",
+    "Ratatouille",
+    "WALL-E",
+    "Coco",
+    "Toy Story 2",
+    "Toy Story 3",
+    "Toy Story 4",
+    "A Bug's Life",
+    "Brave",
+    "Finding Dory",
+    "Monsters University",
+    "Incredibles 2",
+    "Inside Out 2",
+    "Soul",
+    "Luca",
+    "Turning Red",
+    "Cars 2",
+    "Cars 3",
+    "Onward",
+    "Elemental",
+    "The Good Dinosaur",
+    "Lightyear",
+    "Toy Story 5",
+    "Elio",
+    "Hoppers"
+   ],
+   "reason": "Pixar's. So close."
+  },
+  {
+   "answer": "Shrek",
+   "aliases": [
+    "Kung Fu Panda",
+    "How to Train Your Dragon",
+    "Madagascar",
+    "The Prince of Egypt",
+    "The Wild Robot",
+    "Antz"
+   ],
+   "reason": "DreamWorks. Shrek would be offended."
+  },
+  {
+   "answer": "Despicable Me",
+   "aliases": [
+    "Minions",
+    "Sing",
+    "The Secret Life of Pets",
+    "The Super Mario Bros. Movie",
+    "Mario Movie"
+   ],
+   "reason": "Illumination, not Disney."
+  },
+  {
+   "answer": "Anastasia",
+   "reason": "Made by Fox and Don Bluth. Disney only acquired it later, along with the rest of Fox."
+  },
+  {
+   "answer": "Ice Age",
+   "aliases": [
+    "Rio"
+   ],
+   "reason": "Blue Sky Studios, at Fox. Disney bought it later and closed the studio."
+  },
+  {
+   "answer": "The Land Before Time",
+   "aliases": [
+    "An American Tail",
+    "All Dogs Go to Heaven",
+    "Thumbelina",
+    "The Secret of NIMH"
+   ],
+   "reason": "Don Bluth, not Disney."
+  },
+  {
+   "answer": "Spirited Away",
+   "aliases": [
+    "My Neighbor Totoro",
+    "Princess Mononoke",
+    "Howl's Moving Castle",
+    "Ponyo"
+   ],
+   "reason": "Studio Ghibli. Disney only brought it to America."
+  },
+  {
+   "answer": "The Iron Giant",
+   "aliases": [
+    "Space Jam",
+    "Quest for Camelot",
+    "The Lego Movie",
+    "Happy Feet",
+    "Scooby-Doo",
+    "The Polar Express"
+   ],
+   "reason": "Warner Bros."
+  },
+  {
+   "answer": "Coraline",
+   "reason": "Laika's stop-motion nightmare, not Disney."
+  },
+  {
+   "answer": "Corpse Bride",
+   "reason": "Tim Burton's, but for Warner Bros. The Nightmare Before Christmas is the Disney one."
+  },
+  {
+   "answer": "The Swan Princess",
+   "aliases": [
+    "FernGully",
+    "FernGully: The Last Rainforest"
+   ],
+   "reason": "Not Disney, despite appearances."
+  },
+  {
+   "answer": "Mary Poppins",
+   "aliases": [
+    "Mary Poppins Returns",
+    "Enchanted",
+    "Bedknobs and Broomsticks",
+    "Pete's Dragon",
+    "Song of the South",
+    "Who Framed Roger Rabbit",
+    "The Reluctant Dragon",
+    "Space Jam: A New Legacy",
+    "Chip 'n Dale: Rescue Rangers",
+    "Disenchanted",
+    "So Dear to My Heart",
+    "Roger Rabbit",
+    "Christopher Robin"
+   ],
+   "reason": "Live action with cartoon scenes. The deep wants the fully drawn kind."
+  },
+  {
+   "answer": "Mufasa",
+   "aliases": [
+    "Mufasa: The Lion King"
+   ],
+   "reason": "A photorealistic prequel, made to look like live action."
+  },
+  {
+   "answer": "Steamboat Willie",
+   "aliases": [
+    "The Old Mill",
+    "Flowers and Trees",
+    "Paperman",
+    "Feast",
+    "Get a Horse!",
+    "Mickey's Christmas Carol",
+    "Once Upon a Studio",
+    "Frozen Fever",
+    "Olaf's Frozen Adventure",
+    "Prep & Landing",
+    "Tangled Ever After",
+    "The Band Concert",
+    "Ferdinand the Bull",
+    "The Little House",
+    "Lorenzo",
+    "John Henry",
+    "Destino",
+    "The Ugly Duckling",
+    "The Tortoise and the Hare",
+    "Three Little Pigs",
+    "The Brave Engineer",
+    "Runaway Brain",
+    "Mickey's Trailer",
+    "Plane Crazy",
+    "Oswald the Lucky Rabbit"
+   ],
+   "reason": "A short, not a feature."
+  },
+  {
+   "answer": "Frozen III",
+   "aliases": [
+    "Frozen 3",
+    "Frozen 4",
+    "Frozen IV",
+    "Encanto 2",
+    "Moana 3",
+    "Zootopia 3"
+   ],
+   "reason": "Not out yet. The deep can wait."
+  },
+  {
+   "answer": "The Lion King (2019)",
+   "reason": "The photorealistic remake, made to look like live action."
+  },
+  {
+   "answer": "Spider-Man: Into the Spider-Verse",
+   "aliases": [
+    "Into the Spider-Verse",
+    "Spider-Verse",
+    "Across the Spider-Verse",
+    "Hotel Transylvania",
+    "Cloudy with a Chance of Meatballs",
+    "The Mitchells vs. the Machines",
+    "KPop Demon Hunters"
+   ],
+   "reason": "Sony's, not Disney's."
+  },
+  {
+   "answer": "Kingdom Hearts",
+   "aliases": [
+    "Epic Mickey",
+    "Disney Infinity"
+   ],
+   "reason": "A video game, though Disney's worlds are in it."
+  },
+  {
+   "answer": "Elsa",
+   "aliases": [
+    "Simba",
+    "Olaf",
+    "Ariel",
+    "Mowgli",
+    "Baloo",
+    "Belle",
+    "Jasmine",
+    "Aurora",
+    "Mickey Mouse",
+    "Mickey",
+    "Minnie Mouse",
+    "Donald Duck",
+    "Goofy",
+    "Elsa and Anna",
+    "Anna and Elsa"
+   ],
+   "reason": "A character, not a film. Name the film."
+  },
+  {
+   "answer": "Let It Go",
+   "aliases": [
+    "We Don't Talk About Bruno",
+    "Hakuna Matata",
+    "Circle of Life",
+    "A Whole New World",
+    "Under the Sea",
+    "Be Our Guest",
+    "You're Welcome",
+    "How Far I'll Go",
+    "Bibbidi-Bobbidi-Boo",
+    "Can You Feel the Love Tonight"
+   ],
+   "reason": "A song, not a film. Name the film it comes from."
+  },
+  {
+   "answer": "Disney",
+   "aliases": [
+    "Walt Disney",
+    "Disneyland",
+    "Disney World",
+    "Disney Plus"
+   ],
+   "reason": "The studio. Name one of its films."
+  },
+  {
+   "answer": "Maleficent",
+   "aliases": [
+    "Cruella",
+    "102 Dalmatians",
+    "Pirates of the Caribbean",
+    "High School Musical",
+    "Hocus Pocus",
+    "Tron",
+    "Tron Legacy",
+    "Oz the Great and Powerful",
+    "Descendants",
+    "Honey, I Shrunk the Kids",
+    "The Parent Trap",
+    "Freaky Friday",
+    "The Princess Diaries",
+    "Cool Runnings",
+    "The Mighty Ducks",
+    "Jungle Cruise",
+    "Haunted Mansion",
+    "Star Wars",
+    "The Avengers",
+    "Avatar"
+   ],
+   "reason": "Live action. The deep wants the drawn kind."
+  },
+  {
+   "answer": "The Simpsons Movie",
+   "aliases": [
+    "The Simpsons"
+   ],
+   "reason": "Made at Fox, long before Disney bought the studio."
+  },
+  {
+   "answer": "Chicken Run",
+   "aliases": [
+    "Wallace and Gromit",
+    "Flushed Away",
+    "Shaun the Sheep"
+   ],
+   "reason": "Aardman's plasticine, not Disney's ink."
+  },
+  {
+   "answer": "Blinky Bill",
+   "aliases": [
+    "Dot and the Kangaroo",
+    "The Magic Pudding"
+   ],
+   "reason": "Australian animation, and none of Disney's doing."
+  }
+ ],
+ "section": "Brands"
+}

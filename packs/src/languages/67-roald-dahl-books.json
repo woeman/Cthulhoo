@@ -1,0 +1,661 @@
+{
+ "id": "languages-roald-dahl-books",
+ "text": "Name a book by Roald Dahl.",
+ "category": "culture",
+ "flavor": "Witches who hate children, a giant who catches dreams. His bedtime stories were never meant to be safe.",
+ "rules": "Any book he wrote, for children or adults: novels, story collections, memoirs and verse. Single short stories, and the films he scripted, don't count.",
+ "answers": [
+  {
+   "answer": "Charlie and the Chocolate Factory",
+   "aliases": [
+    "The Chocolate Factory",
+    "Charlie"
+   ],
+   "tier": 1,
+   "lore": "Partly inspired by Cadbury's, which sent boxes of new chocolates to Repton School for the boys to test."
+  },
+  {
+   "answer": "Matilda",
+   "tier": 1,
+   "lore": "In Dahl's first draft, Matilda was a wicked child. He rewrote it from the start."
+  },
+  {
+   "answer": "The BFG",
+   "aliases": [
+    "The Big Friendly Giant"
+   ],
+   "tier": 1,
+   "lore": "The giant speaks gobblefunk, a language Dahl invented, full of words like 'snozzcumber' and 'whizzpopper'."
+  },
+  {
+   "answer": "The Witches",
+   "aliases": [
+    "The Witch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "James and the Giant Peach",
+   "aliases": [
+    "The Giant Peach",
+    "James"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fantastic Mr Fox",
+   "aliases": [
+    "Mr Fox",
+    "Fantastic Mister Fox",
+    "Mister Fox",
+    "Fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Twits",
+   "aliases": [
+    "Mr and Mrs Twit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "George's Marvellous Medicine",
+   "aliases": [
+    "George's Marvelous Medicine",
+    "Marvellous Medicine",
+    "Roald Dahl's Marvellous Medicine",
+    "George's Magic Medicine",
+    "George"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Danny, the Champion of the World",
+   "aliases": [
+    "Danny",
+    "Danny the Champion",
+    "The Champion of the World"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charlie and the Great Glass Elevator",
+   "aliases": [
+    "The Great Glass Elevator",
+    "Charlie and the Glass Elevator",
+    "The Glass Elevator",
+    "Charlie and the Great Glass Lift"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Enormous Crocodile",
+   "aliases": [
+    "The Giant Crocodile",
+    "The Enormous Croc",
+    "The Crocodile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Esio Trot",
+   "aliases": [
+    "Esio"
+   ],
+   "tier": 2,
+   "lore": "The title is 'tortoise' spelled backwards."
+  },
+  {
+   "answer": "Revolting Rhymes",
+   "aliases": [
+    "Roald Dahl's Revolting Rhymes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boy",
+   "aliases": [
+    "Boy: Tales of Childhood",
+    "More About Boy",
+    "More About Boy: Roald Dahl's Tales from Childhood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Magic Finger",
+   "tier": 2
+  },
+  {
+   "answer": "The Giraffe and the Pelly and Me",
+   "aliases": [
+    "The Giraffe and the Pelican and Me",
+    "The Giraffe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Going Solo",
+   "tier": 2,
+   "lore": "His memoir of flying fighters for the RAF in the Second World War, and surviving a crash in the desert."
+  },
+  {
+   "answer": "Tales of the Unexpected",
+   "tier": 2
+  },
+  {
+   "answer": "Dirty Beasts",
+   "tier": 2
+  },
+  {
+   "answer": "The Minpins",
+   "aliases": [
+    "Billy and the Minpins"
+   ],
+   "tier": 2,
+   "lore": "Published in 1991, the year after Dahl's death."
+  },
+  {
+   "answer": "The Vicar of Nibbleswicke",
+   "tier": 3,
+   "lore": "Written to help the Dyslexia Institute. The vicar says his key words backwards."
+  },
+  {
+   "answer": "The Wonderful Story of Henry Sugar and Six More",
+   "aliases": [
+    "The Wonderful Story of Henry Sugar",
+    "Henry Sugar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiss Kiss",
+   "tier": 3
+  },
+  {
+   "answer": "Someone Like You",
+   "tier": 3
+  },
+  {
+   "answer": "My Uncle Oswald",
+   "tier": 3
+  },
+  {
+   "answer": "Switch Bitch",
+   "tier": 3
+  },
+  {
+   "answer": "The Gremlins",
+   "tier": 3,
+   "lore": "His first children's book, from 1943, written for a Disney film that was never made."
+  },
+  {
+   "answer": "Rhyme Stew",
+   "tier": 3
+  },
+  {
+   "answer": "My Year",
+   "tier": 3
+  },
+  {
+   "answer": "More Tales of the Unexpected",
+   "tier": 3
+  },
+  {
+   "answer": "Over to You",
+   "aliases": [
+    "Over to You: Ten Stories of Flyers and Flying"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sometime Never",
+   "aliases": [
+    "Sometime Never: A Fable for Supermen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roald Dahl's Revolting Recipes",
+   "aliases": [
+    "Revolting Recipes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ah, Sweet Mystery of Life",
+   "aliases": [
+    "Ah, Sweet Mystery of Life: The Country Stories of Roald Dahl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Best of Roald Dahl",
+   "tier": 4
+  },
+  {
+   "answer": "The Collected Short Stories of Roald Dahl",
+   "aliases": [
+    "Collected Short Stories",
+    "Collected Stories",
+    "The Complete Short Stories"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roald Dahl's Book of Ghost Stories",
+   "aliases": [
+    "Book of Ghost Stories",
+    "Ghost Stories"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Twenty-Nine Kisses from Roald Dahl",
+   "aliases": [
+    "Twenty-Nine Kisses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Memories with Food at Gipsy House",
+   "aliases": [
+    "Roald Dahl's Cookbook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Great Automatic Grammatizator",
+   "aliases": [
+    "The Great Automatic Grammatizator and Other Stories"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skin and Other Stories",
+   "tier": 4
+  },
+  {
+   "answer": "The Umbrella Man and Other Stories",
+   "tier": 4
+  },
+  {
+   "answer": "The Complete Adventures of Charlie and Mr Willy Wonka",
+   "tier": 4
+  },
+  {
+   "answer": "Vile Verses",
+   "aliases": [
+    "Roald Dahl's Vile Verses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Two Fables",
+   "tier": 5
+  },
+  {
+   "answer": "Roald Dahl's Even More Revolting Recipes",
+   "aliases": [
+    "Even More Revolting Recipes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Selected Stories",
+   "tier": 5
+  },
+  {
+   "answer": "The Roald Dahl Treasury",
+   "tier": 5
+  },
+  {
+   "answer": "Songs and Verse",
+   "aliases": [
+    "Roald Dahl: Songs and Verse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "A Roald Dahl Selection",
+   "aliases": [
+    "A Roald Dahl Selection: Nine Short Stories"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madness",
+   "aliases": [
+    "Madness: Tales of Fear and Unreason"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lust",
+   "aliases": [
+    "Lust: Tales of Craving and Desire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cruelty",
+   "aliases": [
+    "Cruelty: Tales of Malice and Greed"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deception",
+   "aliases": [
+    "Deception: Tales of Intrigue and Lies"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trickery",
+   "aliases": [
+    "Trickery: Tales of Deceit and Cunning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "War",
+   "aliases": [
+    "War: Tales of Conflict and Strife"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fear",
+   "aliases": [
+    "Fear: Tales of Terror and Suspense"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Innocence",
+   "aliases": [
+    "Innocence: Tales of Youth and Guile"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Love from Boy",
+   "aliases": [
+    "Love from Boy: Roald Dahl's Letters to His Mother"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Great Mouse Plot",
+   "aliases": [
+    "The Great Mouse Plot and Other Tales of Childhood"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roald Dahl's Guide to Railway Safety",
+   "aliases": [
+    "Guide to Railway Safety"
+   ],
+   "tier": 6,
+   "lore": "Commissioned by British Rail, illustrated by Quentin Blake and handed out to primary schools in 1991, the year after Dahl died."
+  },
+  {
+   "answer": "The Mildenhall Treasure",
+   "tier": 6,
+   "lore": "His true account of a Suffolk ploughman who struck a hoard of Roman silver in 1942. Written in 1946, it became a book in 1999."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lamb to the Slaughter",
+   "aliases": [
+    "The Landlady",
+    "Man from the South",
+    "Taste",
+    "Royal Jelly",
+    "The Way Up to Heaven",
+    "William and Mary",
+    "Parson's Pleasure",
+    "Genesis and Catastrophe",
+    "Beware of the Dog",
+    "The Hitchhiker",
+    "The Swan",
+    "The Boy Who Talked with Animals",
+    "The Ratcatcher",
+    "Galloping Foxley",
+    "Dip in the Pool",
+    "Poison",
+    "The Sound Machine",
+    "Neck",
+    "Edward the Conqueror",
+    "Pig",
+    "Georgy Porgy",
+    "Mrs Bixby and the Colonel's Coat",
+    "Nunc Dimittis",
+    "The Bookseller",
+    "The Surgeon",
+    "The Butler",
+    "The Umbrella Man",
+    "The Visitor",
+    "Skin",
+    "Shot Down Over Libya",
+    "A Piece of Cake",
+    "Mr Botibol",
+    "The Wish",
+    "An African Story",
+    "Katina",
+    "The Great Switcheroo",
+    "The Last Act",
+    "The Princess and the Poacher",
+    "Princess Mammalia"
+   ],
+   "reason": "A short story, not a book. It's in one of his collections."
+  },
+  {
+   "answer": "Willy Wonka and the Chocolate Factory",
+   "reason": "The 1971 film's title. The book puts Charlie first."
+  },
+  {
+   "answer": "Wonka",
+   "reason": "A 2023 film prequel, not a Dahl book."
+  },
+  {
+   "answer": "Matilda the Musical",
+   "reason": "Tim Minchin and Dennis Kelly's stage musical. The book is plain Matilda."
+  },
+  {
+   "answer": "Chitty-Chitty-Bang-Bang",
+   "reason": "Ian Fleming wrote the book. Dahl wrote the 1968 film's screenplay."
+  },
+  {
+   "answer": "You Only Live Twice",
+   "reason": "Ian Fleming's novel. Dahl wrote the 1967 Bond film's screenplay."
+  },
+  {
+   "answer": "Charlie in the White House",
+   "reason": "An unfinished third Charlie book. Only a draft chapter survives."
+  },
+  {
+   "answer": "Willy Wonka",
+   "aliases": [
+    "Oompa-Loompa",
+    "Oompa-Loompas",
+    "Augustus Gloop",
+    "Veruca Salt",
+    "Violet Beauregarde",
+    "Mike Teavee",
+    "Charlie Bucket",
+    "Grandpa Joe",
+    "Miss Trunchbull",
+    "Trunchbull",
+    "Miss Honey",
+    "The Grand High Witch",
+    "Mr Twit",
+    "Mrs Twit",
+    "Sophie",
+    "Snozzcumber",
+    "Mr Fox's Family",
+    "Boggis, Bunce and Bean",
+    "Wonka bar",
+    "Golden ticket",
+    "Frobscottle",
+    "Whizzpopper",
+    "Vermicious Knids",
+    "Boggis",
+    "Bunce",
+    "Bruce Bogtrotter",
+    "Lavender",
+    "Pelly"
+   ],
+   "reason": "From one of his books, not the title of one. Name the book."
+  },
+  {
+   "answer": "Quentin Blake",
+   "reason": "His illustrator, not a book."
+  },
+  {
+   "answer": "Roald Dahl",
+   "aliases": [
+    "Dahl"
+   ],
+   "reason": "The author, not a book."
+  },
+  {
+   "answer": "Gangsta Granny",
+   "aliases": [
+    "Mr Stink",
+    "The Boy in the Dress",
+    "Billionaire Boy",
+    "Awful Auntie",
+    "Ratburger",
+    "Demon Dentist",
+    "Grandpa's Great Escape",
+    "The Midnight Gang",
+    "Bad Dad",
+    "The Ice Monster"
+   ],
+   "reason": "David Walliams, often called the new Dahl. Not the old one."
+  },
+  {
+   "answer": "The Gruffalo",
+   "aliases": [
+    "Room on the Broom",
+    "The Snail and the Whale",
+    "Zog",
+    "Stick Man"
+   ],
+   "reason": "Julia Donaldson's."
+  },
+  {
+   "answer": "Charlotte's Web",
+   "aliases": [
+    "Stuart Little"
+   ],
+   "reason": "E. B. White's."
+  },
+  {
+   "answer": "The Lion, the Witch and the Wardrobe",
+   "aliases": [
+    "Narnia",
+    "The Chronicles of Narnia"
+   ],
+   "reason": "C. S. Lewis's."
+  },
+  {
+   "answer": "Mary Poppins",
+   "reason": "P. L. Travers's."
+  },
+  {
+   "answer": "Peter Pan",
+   "reason": "J. M. Barrie's."
+  },
+  {
+   "answer": "Alice's Adventures in Wonderland",
+   "aliases": [
+    "Alice in Wonderland",
+    "Through the Looking-Glass"
+   ],
+   "reason": "Lewis Carroll's."
+  },
+  {
+   "answer": "Winnie-the-Pooh",
+   "reason": "A. A. Milne's."
+  },
+  {
+   "answer": "The Wind in the Willows",
+   "reason": "Kenneth Grahame's."
+  },
+  {
+   "answer": "Stig of the Dump",
+   "reason": "Clive King's."
+  },
+  {
+   "answer": "The Iron Man",
+   "aliases": [
+    "The Iron Giant"
+   ],
+   "reason": "Ted Hughes's."
+  },
+  {
+   "answer": "Harry Potter",
+   "aliases": [
+    "Fantastic Beasts"
+   ],
+   "reason": "J. K. Rowling's."
+  },
+  {
+   "answer": "The Cat in the Hat",
+   "aliases": [
+    "Green Eggs and Ham",
+    "The Grinch",
+    "How the Grinch Stole Christmas!"
+   ],
+   "reason": "Dr. Seuss's."
+  },
+  {
+   "answer": "Horrid Henry",
+   "reason": "Francesca Simon's."
+  },
+  {
+   "answer": "The Story of Tracy Beaker",
+   "aliases": [
+    "Tracy Beaker"
+   ],
+   "reason": "Jacqueline Wilson's."
+  },
+  {
+   "answer": "Where the Wild Things Are",
+   "reason": "Maurice Sendak's."
+  },
+  {
+   "answer": "The Very Hungry Caterpillar",
+   "reason": "Eric Carle's."
+  },
+  {
+   "answer": "Watership Down",
+   "reason": "Richard Adams's."
+  },
+  {
+   "answer": "The Hobbit",
+   "reason": "J. R. R. Tolkien's."
+  },
+  {
+   "answer": "Paddington",
+   "aliases": [
+    "A Bear Called Paddington"
+   ],
+   "reason": "Michael Bond's."
+  },
+  {
+   "answer": "Diary of a Wimpy Kid",
+   "reason": "Jeff Kinney's."
+  },
+  {
+   "answer": "The Witches of Eastwick",
+   "reason": "John Updike's."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,576 @@
+{
+ "id": "marketing-soap-operas",
+ "text": "Name a TV soap opera.",
+ "category": "culture",
+ "flavor": "Long-lost twins, amnesia, a wedding gone wrong. The tide brings back every character in the end.",
+ "rules": "Any long-running serial drama made for TV, daytime or evening, from any country, by its usual title.",
+ "answers": [
+  {
+   "answer": "Neighbours",
+   "aliases": [
+    "Neighbors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Home and Away",
+   "aliases": [
+    "Home n Away"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Days of Our Lives",
+   "aliases": [
+    "Days",
+    "DOOL"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Bold and the Beautiful",
+   "aliases": [
+    "B&B"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "EastEnders",
+   "tier": 1
+  },
+  {
+   "answer": "Coronation Street",
+   "aliases": [
+    "Corrie",
+    "Coro Street"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Young and the Restless",
+   "aliases": [
+    "Y&R"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "General Hospital",
+   "aliases": [
+    "GH"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emmerdale",
+   "aliases": [
+    "Emmerdale Farm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hollyoaks",
+   "tier": 2
+  },
+  {
+   "answer": "Brookside",
+   "tier": 2
+  },
+  {
+   "answer": "Dallas",
+   "tier": 2
+  },
+  {
+   "answer": "Dynasty",
+   "tier": 2
+  },
+  {
+   "answer": "Prisoner",
+   "aliases": [
+    "Prisoner: Cell Block H",
+    "Cell Block H"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A Country Practice",
+   "tier": 2
+  },
+  {
+   "answer": "Sons and Daughters",
+   "tier": 2
+  },
+  {
+   "answer": "The Sullivans",
+   "tier": 2
+  },
+  {
+   "answer": "Number 96",
+   "aliases": [
+    "Number Ninety-Six"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Packed to the Rafters",
+   "tier": 2
+  },
+  {
+   "answer": "McLeod's Daughters",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Heelers",
+   "tier": 2
+  },
+  {
+   "answer": "All Saints",
+   "tier": 2
+  },
+  {
+   "answer": "Shortland Street",
+   "aliases": [
+    "Shorty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melrose Place",
+   "tier": 2
+  },
+  {
+   "answer": "Beverly Hills, 90210",
+   "aliases": [
+    "90210"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knots Landing",
+   "tier": 2
+  },
+  {
+   "answer": "Falcon Crest",
+   "tier": 2
+  },
+  {
+   "answer": "Guiding Light",
+   "tier": 2
+  },
+  {
+   "answer": "As the World Turns",
+   "tier": 2
+  },
+  {
+   "answer": "All My Children",
+   "tier": 2
+  },
+  {
+   "answer": "One Life to Live",
+   "tier": 2
+  },
+  {
+   "answer": "Passions",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Barbara",
+   "tier": 2
+  },
+  {
+   "answer": "Crossroads",
+   "tier": 2
+  },
+  {
+   "answer": "Peyton Place",
+   "tier": 2
+  },
+  {
+   "answer": "Doctors",
+   "tier": 2
+  },
+  {
+   "answer": "Pobol y Cwm",
+   "tier": 2
+  },
+  {
+   "answer": "Fair City",
+   "tier": 2
+  },
+  {
+   "answer": "River City",
+   "tier": 2
+  },
+  {
+   "answer": "Sunset Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Dark Shadows",
+   "tier": 2
+  },
+  {
+   "answer": "The OC",
+   "tier": 2
+  },
+  {
+   "answer": "Desperate Housewives",
+   "tier": 2
+  },
+  {
+   "answer": "The Restless Years",
+   "tier": 3
+  },
+  {
+   "answer": "The Young Doctors",
+   "tier": 3
+  },
+  {
+   "answer": "E Street",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Echo Point",
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Breakers",
+   "tier": 3
+  },
+  {
+   "answer": "Something in the Air",
+   "tier": 3
+  },
+  {
+   "answer": "Out of the Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Headland",
+   "tier": 3
+  },
+  {
+   "answer": "Paradise Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Heartbreak High",
+   "tier": 3
+  },
+  {
+   "answer": "Cop Shop",
+   "tier": 3
+  },
+  {
+   "answer": "Skyways",
+   "tier": 3
+  },
+  {
+   "answer": "Bellbird",
+   "tier": 3
+  },
+  {
+   "answer": "Certain Women",
+   "tier": 3
+  },
+  {
+   "answer": "Return to Eden",
+   "tier": 3
+  },
+  {
+   "answer": "Carson's Law",
+   "tier": 3
+  },
+  {
+   "answer": "The Box",
+   "tier": 3
+  },
+  {
+   "answer": "Chances",
+   "tier": 3
+  },
+  {
+   "answer": "Winners and Losers",
+   "tier": 3
+  },
+  {
+   "answer": "Starting Out",
+   "tier": 3
+  },
+  {
+   "answer": "Taurus Rising",
+   "tier": 3
+  },
+  {
+   "answer": "Possession",
+   "tier": 3
+  },
+  {
+   "answer": "The Power, the Passion",
+   "tier": 3
+  },
+  {
+   "answer": "Family and Friends",
+   "tier": 3
+  },
+  {
+   "answer": "Prime Time",
+   "tier": 3
+  },
+  {
+   "answer": "Holiday Island",
+   "tier": 3
+  },
+  {
+   "answer": "Casualty",
+   "tier": 3
+  },
+  {
+   "answer": "Holby City",
+   "tier": 3
+  },
+  {
+   "answer": "The Bill",
+   "tier": 3
+  },
+  {
+   "answer": "Albion Market",
+   "tier": 3
+  },
+  {
+   "answer": "Eldorado",
+   "tier": 3
+  },
+  {
+   "answer": "Family Affairs",
+   "tier": 3
+  },
+  {
+   "answer": "Night and Day",
+   "tier": 3
+  },
+  {
+   "answer": "Ryan's Hope",
+   "tier": 3
+  },
+  {
+   "answer": "Search for Tomorrow",
+   "tier": 3
+  },
+  {
+   "answer": "The Edge of Night",
+   "tier": 3
+  },
+  {
+   "answer": "Another World",
+   "tier": 3
+  },
+  {
+   "answer": "Loving",
+   "tier": 3
+  },
+  {
+   "answer": "Port Charles",
+   "tier": 3
+  },
+  {
+   "answer": "The City",
+   "tier": 3
+  },
+  {
+   "answer": "Capitol",
+   "tier": 3
+  },
+  {
+   "answer": "Generations",
+   "tier": 3
+  },
+  {
+   "answer": "Isidingo",
+   "tier": 3
+  },
+  {
+   "answer": "Muvhango",
+   "tier": 3
+  },
+  {
+   "answer": "Skeem Saam",
+   "tier": 3
+  },
+  {
+   "answer": "Rhythm City",
+   "tier": 3
+  },
+  {
+   "answer": "Scandal!",
+   "tier": 3
+  },
+  {
+   "answer": "Gute Zeiten, schlechte Zeiten",
+   "aliases": [
+    "GZSZ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lindenstraße",
+   "tier": 3
+  },
+  {
+   "answer": "Verbotene Liebe",
+   "tier": 3
+  },
+  {
+   "answer": "Plus belle la vie",
+   "tier": 3
+  },
+  {
+   "answer": "Un posto al sole",
+   "tier": 3
+  },
+  {
+   "answer": "Goede tijden, slechte tijden",
+   "aliases": [
+    "GTST"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kyunki Saas Bhi Kabhi Bahu Thi",
+   "tier": 3
+  },
+  {
+   "answer": "Yo soy Betty, la fea",
+   "aliases": [
+    "Betty la fea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosalinda",
+   "tier": 3
+  },
+  {
+   "answer": "Marimar",
+   "tier": 3
+  },
+  {
+   "answer": "María la del Barrio",
+   "tier": 3
+  },
+  {
+   "answer": "Los ricos también lloran",
+   "aliases": [
+    "The Rich Also Cry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Colbys",
+   "tier": 3
+  },
+  {
+   "answer": "Flamingo Road",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Hartman, Mary Hartman",
+   "tier": 3
+  },
+  {
+   "answer": "Revenge",
+   "tier": 3
+  },
+  {
+   "answer": "Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Nashville",
+   "tier": 3
+  },
+  {
+   "answer": "The Grove Family",
+   "tier": 4
+  },
+  {
+   "answer": "Compact",
+   "tier": 4
+  },
+  {
+   "answer": "Emergency – Ward 10",
+   "tier": 4
+  },
+  {
+   "answer": "United!",
+   "tier": 4
+  },
+  {
+   "answer": "The Newcomers",
+   "tier": 4
+  },
+  {
+   "answer": "Motel",
+   "tier": 4
+  },
+  {
+   "answer": "Autumn Affair",
+   "tier": 5
+  },
+  {
+   "answer": "The Archers",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A radio soap, not TV, but it has run since 1951. The deep tunes in."
+    }
+   ]
+  },
+  {
+   "answer": "Faraway Hill",
+   "tier": 6,
+   "lore": "Aired on the DuMont network in 1946, it is usually called the first TV soap opera. Only a few hundred homes in New York could watch it."
+  },
+  {
+   "answer": "These Are My Children",
+   "tier": 6,
+   "lore": "A 1949 NBC serial from Chicago, often named the first daytime TV soap. It ran only about a month before it was cancelled."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Soapie",
+    "Drama",
+    "Telenovela"
+   ],
+   "reason": "Which one? The deep wants a title."
+  },
+  {
+   "answer": "Kath and Kim",
+   "aliases": [
+    "Friends",
+    "Seinfeld",
+    "The Simpsons"
+   ],
+   "reason": "A sitcom, not a soap opera."
+  },
+  {
+   "answer": "Big Brother",
+   "aliases": [
+    "The Bachelor",
+    "Married at First Sight"
+   ],
+   "reason": "A reality show, even if it plays like a soap."
+  }
+ ],
+ "section": "Promotion"
+}

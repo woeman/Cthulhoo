@@ -1,0 +1,1102 @@
+{
+ "id": "law-batman-villains",
+ "text": "Name a Batman villain.",
+ "category": "culture",
+ "flavor": "Gotham's rogues, all grins and gimmicks. The deep would like a word with the one who keeps the penguins.",
+ "rules": "Any recurring enemy of Batman from the comics, films, TV or games, by name or alias.",
+ "answers": [
+  {
+   "answer": "The Joker",
+   "aliases": [
+    "Mr J",
+    "Clown Prince of Crime",
+    "Jack Napier",
+    "Arthur Fleck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Penguin",
+   "aliases": [
+    "Oswald Cobblepot",
+    "Oz Cobb",
+    "Pengiun",
+    "Oswald Copplepot",
+    "Cobblepot",
+    "Ozzie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catwoman",
+   "aliases": [
+    "Selina Kyle",
+    "Selena Kyle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Riddler",
+   "aliases": [
+    "Edward Nygma",
+    "Edward Nashton",
+    "Riddle man",
+    "E. Nigma",
+    "Eddie Nygma",
+    "Edward Nigma",
+    "Nygma"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Two-Face",
+   "aliases": [
+    "Harvey Dent",
+    "Two Faced"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Harley Quinn",
+   "aliases": [
+    "Harleen Quinzel",
+    "Harley",
+    "Harlequin",
+    "Harley Quin",
+    "Harly Quinn",
+    "Dr Harleen Quinzel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bane",
+   "tier": 1
+  },
+  {
+   "answer": "Poison Ivy",
+   "aliases": [
+    "Pamela Isley",
+    "Ivy",
+    "Pamela Isely",
+    "Dr Pamela Isley"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mr. Freeze",
+   "aliases": [
+    "Victor Fries",
+    "Mister Freeze",
+    "Dr Freeze",
+    "Freeze",
+    "Dr Victor Fries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Scarecrow",
+   "aliases": [
+    "Jonathan Crane",
+    "Dr Jonathan Crane",
+    "Dr Crane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ra's al Ghul",
+   "aliases": [
+    "Rhas al Ghul",
+    "Ras Al Gul",
+    "Raz al Ghul",
+    "Ras al Ghoul",
+    "Demon's Head",
+    "Henri Ducard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talia al Ghul",
+   "aliases": [
+    "Talia",
+    "Miranda Tate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Killer Croc",
+   "aliases": [
+    "Croc",
+    "Waylon Jones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clayface",
+   "aliases": [
+    "Basil Karlo",
+    "Matt Hagen",
+    "Preston Payne",
+    "Sondra Fuller",
+    "Lady Clay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mad Hatter",
+   "aliases": [
+    "Jervis Tetch",
+    "Hatter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carmine Falcone",
+   "aliases": [
+    "Falcone",
+    "The Roman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sal Maroni",
+   "aliases": [
+    "Maroni",
+    "Salvatore Maroni"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hush",
+   "aliases": [
+    "Thomas Elliot",
+    "Tommy Elliot",
+    "Dr Thomas Elliot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Ventriloquist",
+   "aliases": [
+    "Scarface",
+    "Arnold Wesker",
+    "Peyton Riley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deadshot",
+   "aliases": [
+    "Floyd Lawton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hugo Strange",
+   "aliases": [
+    "Professor Hugo Strange",
+    "Dr Hugo Strange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Mask",
+   "aliases": [
+    "Roman Sionis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Man-Bat",
+   "aliases": [
+    "Kirk Langstrom",
+    "Dr Kirk Langstrom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Garfield Lynns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victor Zsasz",
+   "aliases": [
+    "Mr Zsasz",
+    "Zsasz",
+    "Szasz",
+    "Mister Zsasz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deathstroke",
+   "aliases": [
+    "Slade Wilson",
+    "Deathstroke the Terminator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Hood",
+   "aliases": [
+    "Jason Todd",
+    "Arkham Knight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Court of Owls",
+   "aliases": [
+    "Talon",
+    "Talons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calendar Man",
+   "aliases": [
+    "Julian Day"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Killer Moth",
+   "tier": 3
+  },
+  {
+   "answer": "Solomon Grundy",
+   "tier": 3
+  },
+  {
+   "answer": "Professor Pyg",
+   "aliases": [
+    "Lazlo Valentin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joe Chill",
+   "tier": 3
+  },
+  {
+   "answer": "Rupert Thorne",
+   "tier": 3
+  },
+  {
+   "answer": "The Batman Who Laughs",
+   "tier": 3
+  },
+  {
+   "answer": "Holiday",
+   "aliases": [
+    "Alberto Falcone",
+    "The Holiday Killer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Shiva",
+   "tier": 3
+  },
+  {
+   "answer": "KGBeast",
+   "tier": 3
+  },
+  {
+   "answer": "Anarky",
+   "tier": 3
+  },
+  {
+   "answer": "Azrael",
+   "aliases": [
+    "Jean-Paul Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punchline",
+   "tier": 3
+  },
+  {
+   "answer": "Kite Man",
+   "aliases": [
+    "Charles Brown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Condiment King",
+   "tier": 3
+  },
+  {
+   "answer": "Polka-Dot Man",
+   "tier": 3
+  },
+  {
+   "answer": "Clock King",
+   "aliases": [
+    "Temple Fugate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ratcatcher",
+   "aliases": [
+    "Otis Flannegan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrocutioner",
+   "tier": 3
+  },
+  {
+   "answer": "Copperhead",
+   "tier": 3
+  },
+  {
+   "answer": "Gentleman Ghost",
+   "tier": 3
+  },
+  {
+   "answer": "Egghead",
+   "tier": 3
+  },
+  {
+   "answer": "King Tut",
+   "tier": 3
+  },
+  {
+   "answer": "Bookworm",
+   "tier": 3
+  },
+  {
+   "answer": "Louie the Lilac",
+   "tier": 3
+  },
+  {
+   "answer": "The Archer",
+   "tier": 3
+  },
+  {
+   "answer": "False Face",
+   "tier": 3
+  },
+  {
+   "answer": "Chandell",
+   "tier": 3
+  },
+  {
+   "answer": "Ma Parker",
+   "tier": 3
+  },
+  {
+   "answer": "Shame",
+   "tier": 3
+  },
+  {
+   "answer": "The Siren",
+   "tier": 3
+  },
+  {
+   "answer": "Marsha, Queen of Diamonds",
+   "tier": 3
+  },
+  {
+   "answer": "The Minstrel",
+   "tier": 3
+  },
+  {
+   "answer": "The Sandman",
+   "tier": 3
+  },
+  {
+   "answer": "Tweedledum",
+   "tier": 3,
+   "aliases": [
+    "Tweedledee",
+    "Tweedledum and Tweedledee"
+   ]
+  },
+  {
+   "answer": "Simon Hurt",
+   "tier": 3,
+   "aliases": [
+    "Dr. Hurt"
+   ]
+  },
+  {
+   "answer": "Doctor Death",
+   "tier": 3,
+   "aliases": [
+    "Dr Death"
+   ]
+  },
+  {
+   "answer": "Professor Radium",
+   "tier": 3
+  },
+  {
+   "answer": "Signalman",
+   "tier": 3
+  },
+  {
+   "answer": "Cluemaster",
+   "tier": 3
+  },
+  {
+   "answer": "Blockbuster",
+   "tier": 3
+  },
+  {
+   "answer": "Doctor Phosphorus",
+   "tier": 3,
+   "aliases": [
+    "Dr Phosphorus"
+   ]
+  },
+  {
+   "answer": "Mr. Bloom",
+   "tier": 3
+  },
+  {
+   "answer": "The Reaper",
+   "tier": 3
+  },
+  {
+   "answer": "Lock-Up",
+   "tier": 3
+  },
+  {
+   "answer": "Great White Shark",
+   "tier": 3
+  },
+  {
+   "answer": "Humpty Dumpty",
+   "tier": 3
+  },
+  {
+   "answer": "Max Shreck",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Batman Returns' greedy tycoon, made up for the film. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Lex Luthor",
+   "tier": 2,
+   "aliases": [
+    "Luthor"
+   ],
+   "lenient": [
+    {
+     "line": "A foe in the crossovers, mostly Superman's. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Darkseid",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A foe in the crossovers, mostly Superman's. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Doomsday",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A foe in the crossovers, mostly Superman's. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Crazy Quilt",
+   "tier": 6,
+   "lore": "A painter who secretly ran a crime gang, Crazy Quilt was blinded in a shootout. Surgery left him seeing only vivid colours, and his mind went the same way."
+  },
+  {
+   "answer": "Mr Toad",
+   "tier": 3
+  },
+  {
+   "answer": "Jason Blood",
+   "tier": 3
+  },
+  {
+   "answer": "Spellbinder",
+   "tier": 3
+  },
+  {
+   "answer": "Inque",
+   "tier": 3
+  },
+  {
+   "answer": "Shriek",
+   "tier": 3
+  },
+  {
+   "answer": "Phantasm",
+   "tier": 3,
+   "aliases": [
+    "Andrea Beaumont"
+   ]
+  },
+  {
+   "answer": "Baby Doll",
+   "tier": 3
+  },
+  {
+   "answer": "Roxy Rocket",
+   "tier": 3
+  },
+  {
+   "answer": "Red Claw",
+   "tier": 3
+  },
+  {
+   "answer": "The Terrible Trio",
+   "tier": 3
+  },
+  {
+   "answer": "Mad Bomber",
+   "tier": 3
+  },
+  {
+   "answer": "The Mime",
+   "tier": 3
+  },
+  {
+   "answer": "Ragdoll",
+   "tier": 3
+  },
+  {
+   "answer": "Catman",
+   "tier": 3
+  },
+  {
+   "answer": "Cavalier",
+   "tier": 3
+  },
+  {
+   "answer": "Tally Man",
+   "tier": 3
+  },
+  {
+   "answer": "Kobra",
+   "tier": 3
+  },
+  {
+   "answer": "League of Shadows",
+   "tier": 3,
+   "aliases": [
+    "League of Assassins"
+   ]
+  },
+  {
+   "answer": "Ubu",
+   "tier": 3
+  },
+  {
+   "answer": "Nyssa al Ghul",
+   "tier": 3,
+   "aliases": [
+    "Nyssa Raatko"
+   ]
+  },
+  {
+   "answer": "Owlman",
+   "tier": 3
+  },
+  {
+   "answer": "Bat-Mite",
+   "tier": 3
+  },
+  {
+   "answer": "Prometheus",
+   "tier": 3
+  },
+  {
+   "answer": "Jane Doe",
+   "tier": 3
+  },
+  {
+   "answer": "Planet Master",
+   "tier": 3
+  },
+  {
+   "answer": "The Wrath",
+   "tier": 3
+  },
+  {
+   "answer": "Lord Death Man",
+   "tier": 3,
+   "aliases": [
+    "Death-Man"
+   ]
+  },
+  {
+   "answer": "Doctor No-Face",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra-Man",
+   "tier": 3
+  },
+  {
+   "answer": "Sportsmaster",
+   "tier": 3
+  },
+  {
+   "answer": "Abattoir",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Boomerang",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Camera",
+   "tier": 3
+  },
+  {
+   "answer": "Jerome Valeska",
+   "tier": 3,
+   "aliases": [
+    "Jeremiah Valeska"
+   ]
+  },
+  {
+   "answer": "Fish Mooney",
+   "tier": 3
+  },
+  {
+   "answer": "Theo Galavan",
+   "tier": 3,
+   "aliases": [
+    "Galavan"
+   ]
+  },
+  {
+   "answer": "Tabitha Galavan",
+   "tier": 3,
+   "aliases": [
+    "Tigress"
+   ]
+  },
+  {
+   "answer": "Barbara Kean",
+   "tier": 3
+  },
+  {
+   "answer": "Ivy Pepper",
+   "tier": 3
+  },
+  {
+   "answer": "Sofia Falcone",
+   "tier": 3,
+   "aliases": [
+    "Sofia Gigante"
+   ]
+  },
+  {
+   "answer": "Mario Falcone",
+   "tier": 3
+  },
+  {
+   "answer": "The Executioner",
+   "tier": 3
+  },
+  {
+   "answer": "Gillian Loeb",
+   "tier": 3,
+   "aliases": [
+    "Commissioner Loeb"
+   ]
+  },
+  {
+   "answer": "Flashpoint Batman",
+   "tier": 3,
+   "aliases": [
+    "Thomas Wayne Batman"
+   ]
+  },
+  {
+   "answer": "Zur-En-Arrh",
+   "tier": 3,
+   "aliases": [
+    "Batman of Zur-En-Arrh"
+   ]
+  },
+  {
+   "answer": "Barbatos",
+   "tier": 3
+  },
+  {
+   "answer": "The Dark Knights",
+   "tier": 3,
+   "aliases": [
+    "The Red Death",
+    "The Devastator",
+    "The Merciless",
+    "The Drowned",
+    "The Dawnbreaker",
+    "The Murder Machine"
+   ]
+  },
+  {
+   "answer": "Duela Dent",
+   "tier": 3,
+   "aliases": [
+    "Joker's Daughter"
+   ]
+  },
+  {
+   "answer": "Jokerz",
+   "tier": 3
+  },
+  {
+   "answer": "Brother Eye",
+   "tier": 3
+  },
+  {
+   "answer": "Brainiac",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "General Zod",
+   "tier": 2,
+   "aliases": [
+    "Zod"
+   ],
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Sinestro",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Black Adam",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Gorilla Grodd",
+   "tier": 2,
+   "aliases": [
+    "Grodd"
+   ],
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Reverse-Flash",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Captain Cold",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Heath Ledger",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Jack Nicholson",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Joaquin Phoenix",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Jared Leto",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Mark Hamill",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Cesar Romero",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Barry Keoghan",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Danny DeVito",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Michelle Pfeiffer",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Jim Carrey",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Tom Hardy",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Colin Farrell",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Paul Dano",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Cillian Murphy",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Liam Neeson",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Uma Thurman",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Arnold Schwarzenegger",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Tommy Lee Jones",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Aaron Eckhart",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Zoë Kravitz",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Anne Hathaway",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Eartha Kitt",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Julie Newmar",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Burgess Meredith",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Frank Gorshin",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Villain",
+   "aliases": [
+    "Supervillain",
+    "Gotham",
+    "Arkham",
+    "Arkham Asylum",
+    "Batman",
+    "Bruce Wayne",
+    "Batmobile",
+    "Rogues"
+   ],
+   "reason": "Which villain? The deep wants a name."
+  },
+  {
+   "answer": "Thanos",
+   "aliases": [
+    "Loki",
+    "Magneto",
+    "Green Goblin",
+    "Venom",
+    "Doctor Doom",
+    "Lord Voldemort",
+    "Darth Vader"
+   ],
+   "reason": "A villain, but not one of Batman's."
+  }
+ ],
+ "section": "Culture"
+}

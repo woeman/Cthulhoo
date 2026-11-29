@@ -1,0 +1,775 @@
+{
+ "id": "history-famous-curses",
+ "text": "Name a famous curse.",
+ "category": "myth",
+ "flavor": "Tombs, jewels and teams that cannot win. The deep has laid a few curses of its own, all on sailors.",
+ "rules": "Any curse from legend, history, sport or popular belief, by its usual name.",
+ "answers": [
+  {
+   "answer": "Curse of Tutankhamun",
+   "aliases": [
+    "Tutankhamun's curse",
+    "Tutankhamun",
+    "Tutankhamen",
+    "King Tut",
+    "Mummy",
+    "Pharaohs",
+    "Curse of the pharaohs",
+    "King Tut's curse",
+    "Mummy's curse",
+    "Pharaoh's curse",
+    "Tutankhamen's curse",
+    "Curse of Tutankhamen",
+    "Tut's curse",
+    "Curse of King Tut",
+    "Curse of the mummy",
+    "Carnarvon curse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hope Diamond",
+   "aliases": [
+    "Curse of the Hope Diamond",
+    "Hope Diamond curse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Macbeth",
+   "aliases": [
+    "The Scottish Play",
+    "Curse of Macbeth",
+    "Macbeth curse",
+    "Saying Macbeth in a theatre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Curse of the Bambino",
+   "aliases": [
+    "Bambino",
+    "Babe Ruth curse",
+    "Red Sox curse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Billy Goat curse",
+   "aliases": [
+    "Curse of the Billy Goat",
+    "Cubs curse",
+    "Curse of the Billy Goat Tavern",
+    "Chicago Cubs curse",
+    "Cubs billy goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curse of the Kennedys",
+   "aliases": [
+    "Kennedy curse",
+    "Kennedy family curse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "27 Club",
+   "aliases": [
+    "Curse of 27",
+    "Forever 27",
+    "Club 27"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Flying Dutchman",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A ghost ship doomed to sail forever, a curse of the sea. The deep knows it well."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of Tippecanoe",
+   "aliases": [
+    "Tecumseh's curse",
+    "Zero-year curse",
+    "Tippecanoe curse",
+    "Twenty-year curse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curse of the Black Pearl",
+   "aliases": [
+    "Black Pearl"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A pirate film's curse, but a famous one. The deep lets it aboard."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of Oak Island",
+   "aliases": [
+    "Oak Island",
+    "Oak Island money pit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superman curse",
+   "aliases": [
+    "Curse of Superman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poltergeist curse",
+   "aliases": [
+    "Curse of Poltergeist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Exorcist curse",
+   "aliases": [
+    "Curse of The Exorcist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ötzi curse",
+   "aliases": [
+    "Otzi's curse",
+    "Iceman's curse",
+    "Curse of Ötzi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamerlane's curse",
+   "aliases": [
+    "Curse of Tamerlane",
+    "Timur's tomb",
+    "Timur's curse",
+    "Curse of Timur",
+    "Tomb of Timur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shakespeare's curse",
+   "aliases": [
+    "Shakespeare's grave",
+    "Cursed be he that moves my bones",
+    "Curse on Shakespeare's grave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curse of the Ninth",
+   "aliases": [
+    "Ninth symphony curse",
+    "Curse of the 9th",
+    "Beethoven's ninth curse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Madden curse",
+   "aliases": [
+    "Madden NFL curse",
+    "Madden cover curse",
+    "Curse of Madden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports Illustrated cover jinx",
+   "aliases": [
+    "SI cover jinx",
+    "Sports Illustrated curse",
+    "SI jinx",
+    "Sports Illustrated jinx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bermuda Triangle",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A place of lost ships rather than a curse, but people say it is cursed. The deep has a hand in it."
+    }
+   ]
+  },
+  {
+   "answer": "Annabelle",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A cursed doll. The deep keeps several."
+    }
+   ]
+  },
+  {
+   "answer": "Annabelle doll",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A cursed doll. The deep keeps several."
+    }
+   ]
+  },
+  {
+   "answer": "Robert the Doll",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A cursed doll. The deep keeps several."
+    }
+   ]
+  },
+  {
+   "answer": "The Crying Boy",
+   "aliases": [
+    "Crying Boy painting",
+    "Crying Boy portrait"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koh-i-Noor",
+   "aliases": [
+    "Koh-i-noor curse",
+    "Koh-i-Noor diamond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Prince's Ruby",
+   "aliases": [
+    "Black Prince ruby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delhi Purple Sapphire",
+   "aliases": [
+    "Delhi sapphire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Dean's car",
+   "aliases": [
+    "Little Bastard",
+    "James Dean curse",
+    "James Dean Porsche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curse of Pele",
+   "aliases": [
+    "Pele's curse",
+    "Hawaiian lava rocks",
+    "Madame Pele's curse",
+    "Lava rock curse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uluru rocks",
+   "aliases": [
+    "Sorry rocks",
+    "Uluru curse",
+    "Ayers Rock curse",
+    "Ayers Rock rocks",
+    "Sorry rocks Uluru"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curse of Cain",
+   "aliases": [
+    "Mark of Cain",
+    "Cain's curse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pandora's box",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a box of troubles than a curse, but it fits. The deep has opened a few."
+    }
+   ]
+  },
+  {
+   "answer": "Midas touch",
+   "aliases": [
+    "Curse of Midas",
+    "King Midas"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The golden touch was a curse in the end. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of Atreus",
+   "aliases": [
+    "House of Atreus",
+    "Atreus curse",
+    "Curse of the Atreides",
+    "Curse of the House of Atreus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleeping Beauty curse",
+   "aliases": [
+    "Spinning wheel curse",
+    "Maleficent's curse",
+    "Curse of Sleeping Beauty",
+    "Sleeping Beauty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curse of the Templars",
+   "aliases": [
+    "Jacques de Molay's curse",
+    "Templar curse",
+    "Knights Templar curse",
+    "Molay curse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curse of the Lost Dutchman",
+   "aliases": [
+    "Lost Dutchman's Gold Mine",
+    "Lost Dutchman mine",
+    "Lost Dutchman curse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curse of La Llorona",
+   "aliases": [
+    "La Llorona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curse of Montezuma",
+   "aliases": [
+    "Montezuma's revenge"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Traveller's tummy, not a true curse. The deep laughs, and lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of the Colonel",
+   "aliases": [
+    "Colonel Sanders curse",
+    "Colonel curse",
+    "Hanshin Tigers curse",
+    "Colonel Sanders statue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Busby's Stoop Chair",
+   "aliases": [
+    "Busby's chair",
+    "Busby's curse",
+    "Busby chair curse",
+    "Dead Man's Chair",
+    "Chair of death"
+   ],
+   "tier": 6,
+   "lore": "Thomas Busby, hanged in 1702, is said to have cursed his pub chair in Yorkshire. So many sitters died that it now hangs high on a museum wall."
+  },
+  {
+   "answer": "Curse of Rocky Colavito",
+   "tier": 3,
+   "aliases": [
+    "Rocky Colavito curse"
+   ]
+  },
+  {
+   "answer": "Curse of Billy Penn",
+   "tier": 3,
+   "aliases": [
+    "Billy Penn curse"
+   ]
+  },
+  {
+   "answer": "Curse of the Black Sox",
+   "tier": 3,
+   "aliases": [
+    "Black Sox curse"
+   ]
+  },
+  {
+   "answer": "Ex-Cubs Factor",
+   "tier": 3
+  },
+  {
+   "answer": "Curse of Bobby Layne",
+   "tier": 3,
+   "aliases": [
+    "Bobby Layne curse"
+   ]
+  },
+  {
+   "answer": "Curse of Béla Guttmann",
+   "tier": 3,
+   "aliases": [
+    "Bela Guttmann curse",
+    "Guttmann curse",
+    "Benfica curse"
+   ]
+  },
+  {
+   "answer": "St Kilda curse",
+   "tier": 3,
+   "aliases": [
+    "Saints curse"
+   ]
+  },
+  {
+   "answer": "Curse of the Rainbow Jersey",
+   "tier": 3,
+   "aliases": [
+    "Rainbow jersey curse"
+   ]
+  },
+  {
+   "answer": "Socceroos curse",
+   "tier": 3,
+   "aliases": [
+    "Johnny Warren curse",
+    "John Moriarty curse",
+    "Witch doctor curse"
+   ]
+  },
+  {
+   "answer": "Colliwobbles",
+   "tier": 3
+  },
+  {
+   "answer": "Curse of the Lambton Worm",
+   "tier": 3,
+   "aliases": [
+    "Lambton Worm",
+    "Lambton curse"
+   ]
+  },
+  {
+   "answer": "Curse of the Mackenzies",
+   "tier": 3,
+   "aliases": [
+    "Brahan Seer",
+    "Seaforth curse"
+   ]
+  },
+  {
+   "answer": "Curse of Polycrates",
+   "tier": 3,
+   "aliases": [
+    "Ring of Polycrates"
+   ]
+  },
+  {
+   "answer": "Curse of Harmonia's necklace",
+   "tier": 3,
+   "aliases": [
+    "Necklace of Harmonia"
+   ]
+  },
+  {
+   "answer": "Curse of Andvari",
+   "tier": 3,
+   "aliases": [
+    "Andvari's ring",
+    "Andvaranaut"
+   ]
+  },
+  {
+   "answer": "Curse of the Nibelung",
+   "tier": 3,
+   "aliases": [
+    "Ring of the Nibelung",
+    "Nibelung's ring"
+   ]
+  },
+  {
+   "answer": "Curse of Tyrfing",
+   "tier": 3,
+   "aliases": [
+    "Tyrfing"
+   ]
+  },
+  {
+   "answer": "Curse of the Albatross",
+   "tier": 3,
+   "aliases": [
+    "Albatross",
+    "Rime of the Ancient Mariner",
+    "Ancient Mariner"
+   ]
+  },
+  {
+   "answer": "The Ring curse",
+   "tier": 3,
+   "aliases": [
+    "Ring",
+    "Samara",
+    "Sadako"
+   ]
+  },
+  {
+   "answer": "The Grudge",
+   "tier": 3,
+   "aliases": [
+    "Ju-On",
+    "Kayako"
+   ]
+  },
+  {
+   "answer": "Ouija board curse",
+   "tier": 3,
+   "aliases": [
+    "Ouija"
+   ]
+  },
+  {
+   "answer": "Dybbuk box",
+   "tier": 3,
+   "aliases": [
+    "Dybbuk"
+   ]
+  },
+  {
+   "answer": "Okiku doll",
+   "tier": 3,
+   "aliases": [
+    "Okiku"
+   ]
+  },
+  {
+   "answer": "Anguished Man painting",
+   "tier": 3,
+   "aliases": [
+    "The Anguished Man"
+   ]
+  },
+  {
+   "answer": "Hands Resist Him",
+   "tier": 3
+  },
+  {
+   "answer": "Basano Vase",
+   "tier": 3,
+   "aliases": [
+    "Basano vase curse"
+   ]
+  },
+  {
+   "answer": "Blue Diamond Affair",
+   "tier": 3,
+   "aliases": [
+    "Saudi blue diamond"
+   ]
+  },
+  {
+   "answer": "Cruciatus Curse",
+   "tier": 3,
+   "aliases": [
+    "Cruciatus"
+   ]
+  },
+  {
+   "answer": "Avada Kedavra",
+   "tier": 3,
+   "aliases": [
+    "Killing Curse"
+   ]
+  },
+  {
+   "answer": "Imperius Curse",
+   "tier": 3,
+   "aliases": [
+    "Imperius"
+   ]
+  },
+  {
+   "answer": "Curse of the Defence Against the Dark Arts job",
+   "tier": 3,
+   "aliases": [
+    "Defence Against the Dark Arts curse",
+    "DADA curse"
+   ]
+  },
+  {
+   "answer": "Yellow King",
+   "tier": 3,
+   "aliases": [
+    "The King in Yellow"
+   ]
+  },
+  {
+   "answer": "Curse of the Yellow Sign",
+   "tier": 3,
+   "aliases": [
+    "Yellow Sign"
+   ]
+  },
+  {
+   "answer": "Sarnath",
+   "tier": 3,
+   "aliases": [
+    "The Doom That Came to Sarnath"
+   ]
+  },
+  {
+   "answer": "Werewolf curse",
+   "tier": 3,
+   "aliases": [
+    "Werewolf",
+    "Lycanthropy"
+   ]
+  },
+  {
+   "answer": "Curse of Medusa",
+   "tier": 3,
+   "aliases": [
+    "Medusa"
+   ]
+  },
+  {
+   "answer": "Curse of Cassandra",
+   "tier": 3,
+   "aliases": [
+    "Cassandra"
+   ]
+  },
+  {
+   "answer": "Curse of Echo",
+   "tier": 3,
+   "aliases": [
+    "Echo"
+   ]
+  },
+  {
+   "answer": "Curse of Arachne",
+   "tier": 3,
+   "aliases": [
+    "Arachne"
+   ]
+  },
+  {
+   "answer": "Titanic curse",
+   "tier": 3,
+   "aliases": [
+    "Curse of the Titanic"
+   ]
+  },
+  {
+   "answer": "Habsburg curse",
+   "tier": 3,
+   "aliases": [
+    "Curse of the Habsburgs"
+   ]
+  },
+  {
+   "answer": "Romanov curse",
+   "tier": 3,
+   "aliases": [
+    "Curse of the Romanovs"
+   ]
+  },
+  {
+   "answer": "Fisher King",
+   "tier": 3,
+   "aliases": [
+    "Curse of the Fisher King"
+   ]
+  },
+  {
+   "answer": "Lady of Shalott",
+   "tier": 3
+  },
+  {
+   "answer": "Frog Prince",
+   "tier": 3
+  },
+  {
+   "answer": "Beast's curse",
+   "tier": 3,
+   "aliases": [
+    "Beauty and the Beast curse"
+   ]
+  },
+  {
+   "answer": "Swan Lake",
+   "tier": 3,
+   "aliases": [
+    "Swan Lake curse"
+   ]
+  },
+  {
+   "answer": "Bloody Mary",
+   "tier": 3
+  },
+  {
+   "answer": "The Black Spot",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a sailor's dread than a true curse. The deep, being fond of sailors, counts it."
+    }
+   ]
+  },
+  {
+   "answer": "A Jonah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More a sailor's dread than a true curse. The deep, being fond of sailors, counts it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Curse",
+   "aliases": [
+    "Hex",
+    "Jinx",
+    "Spell",
+    "Witch",
+    "Bad luck",
+    "Evil eye"
+   ],
+   "reason": "Which curse? The deep wants a name."
+  }
+ ],
+ "section": "World"
+}

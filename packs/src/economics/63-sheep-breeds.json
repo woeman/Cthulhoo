@@ -1,0 +1,949 @@
+{
+ "id": "economics-sheep-breeds",
+ "text": "Name a breed of sheep.",
+ "category": "nature",
+ "flavor": "The country once rode on the sheep's back. The deep counts them, endlessly, and never sleeps.",
+ "rules": "Any breed of domestic sheep, for wool, meat or milk, by its name.",
+ "answers": [
+  {
+   "answer": "Merino",
+   "aliases": [
+    "Merinos",
+    "Australian Merino",
+    "Saxon Merino",
+    "Spanish Merino",
+    "Superfine Merino",
+    "Merrino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Suffolk",
+   "tier": 2
+  },
+  {
+   "answer": "Dorper",
+   "aliases": [
+    "White Dorper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Border Leicester",
+   "tier": 2
+  },
+  {
+   "answer": "Corriedale",
+   "aliases": [
+    "Coriedale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poll Dorset",
+   "aliases": [
+    "Dorset",
+    "Dorset Horn",
+    "Polled Dorset"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Romney",
+   "aliases": [
+    "Romney Marsh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Texel",
+   "tier": 2
+  },
+  {
+   "answer": "Jacob",
+   "aliases": [
+    "Jacob sheep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herdwick",
+   "tier": 2
+  },
+  {
+   "answer": "Cheviot",
+   "aliases": [
+    "North Country Cheviot",
+    "Brecknock Hill Cheviot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southdown",
+   "tier": 2
+  },
+  {
+   "answer": "Wiltshire Horn",
+   "aliases": [
+    "Wiltshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackface",
+   "aliases": [
+    "Scottish Blackface"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shetland",
+   "tier": 2
+  },
+  {
+   "answer": "Leicester",
+   "aliases": [
+    "Leicester Longwool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lincoln",
+   "aliases": [
+    "Lincoln Longwool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polwarth",
+   "tier": 2
+  },
+  {
+   "answer": "Coopworth",
+   "tier": 2
+  },
+  {
+   "answer": "Perendale",
+   "tier": 2
+  },
+  {
+   "answer": "Drysdale",
+   "tier": 2
+  },
+  {
+   "answer": "Damara",
+   "tier": 2
+  },
+  {
+   "answer": "Awassi",
+   "tier": 2
+  },
+  {
+   "answer": "Karakul",
+   "aliases": [
+    "Astrakhan",
+    "Qaraqul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dohne",
+   "aliases": [
+    "Dohne Merino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SAMM",
+   "aliases": [
+    "South African Meat Merino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Suffolk",
+   "tier": 3
+  },
+  {
+   "answer": "Hampshire",
+   "aliases": [
+    "Hampshire Down"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shropshire",
+   "tier": 3
+  },
+  {
+   "answer": "Oxford",
+   "aliases": [
+    "Oxford Down"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ryeland",
+   "tier": 3
+  },
+  {
+   "answer": "Wensleydale",
+   "tier": 3
+  },
+  {
+   "answer": "Teeswater",
+   "tier": 3
+  },
+  {
+   "answer": "Swaledale",
+   "tier": 3
+  },
+  {
+   "answer": "Welsh Mountain",
+   "tier": 3
+  },
+  {
+   "answer": "Soay",
+   "tier": 3
+  },
+  {
+   "answer": "Manx Loaghtan",
+   "aliases": [
+    "Loaghtan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hebridean",
+   "tier": 3
+  },
+  {
+   "answer": "North Ronaldsay",
+   "aliases": [
+    "Orkney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Icelandic",
+   "tier": 3
+  },
+  {
+   "answer": "Faroese",
+   "tier": 3
+  },
+  {
+   "answer": "Finnsheep",
+   "aliases": [
+    "Finn",
+    "Finnish Landrace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gotland",
+   "tier": 3
+  },
+  {
+   "answer": "Rambouillet",
+   "tier": 3
+  },
+  {
+   "answer": "Navajo-Churro",
+   "aliases": [
+    "Churro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katahdin",
+   "tier": 3
+  },
+  {
+   "answer": "Barbados Blackbelly",
+   "tier": 3
+  },
+  {
+   "answer": "East Friesian",
+   "aliases": [
+    "Friesian milk sheep",
+    "East Friesland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lacaune",
+   "tier": 3
+  },
+  {
+   "answer": "Assaf",
+   "tier": 3
+  },
+  {
+   "answer": "Valais Blacknose",
+   "tier": 3
+  },
+  {
+   "answer": "Racka",
+   "aliases": [
+    "Hortobágy Racka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zwartbles",
+   "tier": 3
+  },
+  {
+   "answer": "Bluefaced Leicester",
+   "tier": 3
+  },
+  {
+   "answer": "Kerry Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Clun Forest",
+   "tier": 3
+  },
+  {
+   "answer": "Badger Face",
+   "tier": 3
+  },
+  {
+   "answer": "Lleyn",
+   "tier": 3
+  },
+  {
+   "answer": "Charollais",
+   "tier": 3
+  },
+  {
+   "answer": "Ile de France",
+   "tier": 3
+  },
+  {
+   "answer": "Bleu du Maine",
+   "tier": 3
+  },
+  {
+   "answer": "Rouge de l'Ouest",
+   "tier": 3
+  },
+  {
+   "answer": "Merinolandschaf",
+   "tier": 3
+  },
+  {
+   "answer": "Booroola",
+   "aliases": [
+    "Booroola Merino"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Camden Park Merino",
+   "aliases": [
+    "Camden Park"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peppin",
+   "aliases": [
+    "Peppin Merino"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elliottdale",
+   "tier": 4
+  },
+  {
+   "answer": "Wiltipoll",
+   "tier": 4
+  },
+  {
+   "answer": "Australian White",
+   "tier": 4
+  },
+  {
+   "answer": "Wairere",
+   "tier": 4
+  },
+  {
+   "answer": "Arapawa",
+   "tier": 4
+  },
+  {
+   "answer": "Babydoll",
+   "aliases": [
+    "Babydoll Southdown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dorset Down",
+   "tier": 4
+  },
+  {
+   "answer": "Fat-tailed sheep",
+   "aliases": [
+    "Fat-tailed",
+    "Fat tail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bighorn",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Mouflon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Argali",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Dall sheep",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Urial",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Shrek",
+   "aliases": [
+    "Shrek the sheep"
+   ],
+   "tier": 6,
+   "lore": "A New Zealand merino that hid in caves for six years. When found in 2004 he was shorn on live TV, and his fleece weighed 27 kg."
+  },
+  {
+   "answer": "Devon Closewool",
+   "tier": 4
+  },
+  {
+   "answer": "Devon and Cornwall Longwool",
+   "tier": 4
+  },
+  {
+   "answer": "Dartmoor",
+   "tier": 4
+  },
+  {
+   "answer": "Exmoor Horn",
+   "tier": 4
+  },
+  {
+   "answer": "Portland",
+   "tier": 4
+  },
+  {
+   "answer": "Cotswold",
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk Horn",
+   "tier": 4
+  },
+  {
+   "answer": "Whitefaced Woodland",
+   "tier": 4
+  },
+  {
+   "answer": "Derbyshire Gritstone",
+   "tier": 4
+  },
+  {
+   "answer": "Lonk",
+   "tier": 4
+  },
+  {
+   "answer": "Rough Fell",
+   "tier": 4
+  },
+  {
+   "answer": "Dalesbred",
+   "tier": 4
+  },
+  {
+   "answer": "Masham",
+   "tier": 4
+  },
+  {
+   "answer": "Beulah Speckled Face",
+   "tier": 4
+  },
+  {
+   "answer": "Llanwenog",
+   "tier": 4
+  },
+  {
+   "answer": "Welsh Hill Speckled",
+   "tier": 4
+  },
+  {
+   "answer": "Balwen",
+   "tier": 4
+  },
+  {
+   "answer": "Black Welsh Mountain",
+   "tier": 4
+  },
+  {
+   "answer": "Hill Radnor",
+   "tier": 4
+  },
+  {
+   "answer": "Castlemilk Moorit",
+   "tier": 4
+  },
+  {
+   "answer": "Boreray",
+   "tier": 4
+  },
+  {
+   "answer": "Greyface Dartmoor",
+   "tier": 4
+  },
+  {
+   "answer": "White Face Dartmoor",
+   "tier": 4
+  },
+  {
+   "answer": "Ouessant",
+   "tier": 4,
+   "aliases": [
+    "Ushant"
+   ]
+  },
+  {
+   "answer": "Vendéen",
+   "tier": 4
+  },
+  {
+   "answer": "Mouton Charollais",
+   "tier": 4
+  },
+  {
+   "answer": "Berrichon du Cher",
+   "tier": 4
+  },
+  {
+   "answer": "Manech",
+   "tier": 4
+  },
+  {
+   "answer": "Basco-béarnaise",
+   "tier": 4
+  },
+  {
+   "answer": "Comisana",
+   "tier": 4
+  },
+  {
+   "answer": "Bergamasca",
+   "tier": 4
+  },
+  {
+   "answer": "Biellese",
+   "tier": 4
+  },
+  {
+   "answer": "Churra",
+   "tier": 4
+  },
+  {
+   "answer": "Latxa",
+   "tier": 4
+  },
+  {
+   "answer": "Manchega",
+   "tier": 4
+  },
+  {
+   "answer": "Rasa Aragonesa",
+   "tier": 4
+  },
+  {
+   "answer": "Serra da Estrela",
+   "tier": 4
+  },
+  {
+   "answer": "Bordaleira",
+   "tier": 4
+  },
+  {
+   "answer": "Skudde",
+   "tier": 4
+  },
+  {
+   "answer": "Heidschnucke",
+   "tier": 4
+  },
+  {
+   "answer": "Rhön",
+   "tier": 4,
+   "aliases": [
+    "Rhoen"
+   ]
+  },
+  {
+   "answer": "Coburger Fuchsschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Bentheimer Landschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Pomeranian Coarsewool",
+   "tier": 4
+  },
+  {
+   "answer": "Merinofleischschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Drenthe Heath",
+   "tier": 4
+  },
+  {
+   "answer": "Kempen Heath",
+   "tier": 4
+  },
+  {
+   "answer": "Zeeland milk sheep",
+   "tier": 4
+  },
+  {
+   "answer": "Spælsau",
+   "tier": 4
+  },
+  {
+   "answer": "Norwegian White",
+   "tier": 4
+  },
+  {
+   "answer": "Villsau",
+   "tier": 4
+  },
+  {
+   "answer": "Gute",
+   "tier": 4,
+   "aliases": [
+    "Gutefår"
+   ]
+  },
+  {
+   "answer": "Rya",
+   "tier": 4
+  },
+  {
+   "answer": "Swedish Finewool",
+   "tier": 4
+  },
+  {
+   "answer": "Åland",
+   "tier": 4
+  },
+  {
+   "answer": "Romanov",
+   "tier": 4
+  },
+  {
+   "answer": "Edilbaev",
+   "tier": 4,
+   "aliases": [
+    "Edilbay"
+   ]
+  },
+  {
+   "answer": "Kalmyk",
+   "tier": 4
+  },
+  {
+   "answer": "Tsigai",
+   "tier": 4,
+   "aliases": [
+    "Tsigaya"
+   ]
+  },
+  {
+   "answer": "Pramenka",
+   "tier": 4
+  },
+  {
+   "answer": "Karakachan",
+   "tier": 4
+  },
+  {
+   "answer": "Ruda",
+   "tier": 4
+  },
+  {
+   "answer": "Chios",
+   "tier": 4
+  },
+  {
+   "answer": "Karagouniko",
+   "tier": 4
+  },
+  {
+   "answer": "Sfakia",
+   "tier": 4
+  },
+  {
+   "answer": "Kivircik",
+   "tier": 4
+  },
+  {
+   "answer": "Akkaraman",
+   "tier": 4
+  },
+  {
+   "answer": "Morkaraman",
+   "tier": 4
+  },
+  {
+   "answer": "Najdi",
+   "tier": 4
+  },
+  {
+   "answer": "Barbarine",
+   "tier": 4
+  },
+  {
+   "answer": "Ouled Djellal",
+   "tier": 4
+  },
+  {
+   "answer": "Beni Guil",
+   "tier": 4
+  },
+  {
+   "answer": "Sardi",
+   "tier": 4
+  },
+  {
+   "answer": "D'man",
+   "tier": 4
+  },
+  {
+   "answer": "Timahdite",
+   "tier": 4
+  },
+  {
+   "answer": "Djallonke",
+   "tier": 4
+  },
+  {
+   "answer": "West African Dwarf",
+   "tier": 4
+  },
+  {
+   "answer": "Red Maasai",
+   "tier": 4
+  },
+  {
+   "answer": "Blackhead Persian",
+   "tier": 4
+  },
+  {
+   "answer": "Van Rooy",
+   "tier": 4
+  },
+  {
+   "answer": "Meatmaster",
+   "tier": 4
+  },
+  {
+   "answer": "Afrino",
+   "tier": 4
+  },
+  {
+   "answer": "Namaqua Afrikaner",
+   "tier": 4
+  },
+  {
+   "answer": "Bikaneri",
+   "tier": 4
+  },
+  {
+   "answer": "Deccani",
+   "tier": 4
+  },
+  {
+   "answer": "Garole",
+   "tier": 4
+  },
+  {
+   "answer": "Nellore",
+   "tier": 4
+  },
+  {
+   "answer": "Chokla",
+   "tier": 4
+  },
+  {
+   "answer": "Changthangi",
+   "tier": 4
+  },
+  {
+   "answer": "Small-tailed Han",
+   "tier": 4
+  },
+  {
+   "answer": "Hu sheep",
+   "tier": 4
+  },
+  {
+   "answer": "Ujumqin",
+   "tier": 4
+  },
+  {
+   "answer": "Kazakh fat-rumped",
+   "tier": 4
+  },
+  {
+   "answer": "Hissar",
+   "tier": 4,
+   "aliases": [
+    "Hissardale"
+   ]
+  },
+  {
+   "answer": "Tuj",
+   "tier": 4
+  },
+  {
+   "answer": "Tushin",
+   "tier": 4
+  },
+  {
+   "answer": "Gissar",
+   "tier": 4
+  },
+  {
+   "answer": "Columbia",
+   "tier": 4
+  },
+  {
+   "answer": "Targhee",
+   "tier": 4
+  },
+  {
+   "answer": "Montadale",
+   "tier": 4
+  },
+  {
+   "answer": "Polypay",
+   "tier": 4
+  },
+  {
+   "answer": "Gulf Coast Native",
+   "tier": 4
+  },
+  {
+   "answer": "Hog Island",
+   "tier": 4
+  },
+  {
+   "answer": "St. Croix",
+   "tier": 4
+  },
+  {
+   "answer": "Poll Merino",
+   "tier": 4
+  },
+  {
+   "answer": "Tukidale",
+   "tier": 4
+  },
+  {
+   "answer": "Borderdale",
+   "tier": 4
+  },
+  {
+   "answer": "Cormo",
+   "tier": 4
+  },
+  {
+   "answer": "South Suffolk",
+   "tier": 4
+  },
+  {
+   "answer": "Poll Wiltshire",
+   "tier": 4,
+   "aliases": [
+    "Polled Wiltshire"
+   ]
+  },
+  {
+   "answer": "Badger Face Welsh Mountain",
+   "tier": 4,
+   "aliases": [
+    "Torddu",
+    "Torwen"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Lamb",
+    "Ram",
+    "Ewe",
+    "Wether",
+    "Hogget",
+    "Mutton",
+    "Wool",
+    "Fleece"
+   ],
+   "reason": "Which breed? The deep wants a name."
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Goats",
+    "Alpaca",
+    "Llama",
+    "Angora",
+    "Cashmere",
+    "Mohair"
+   ],
+   "reason": "Woolly, but not a sheep."
+  }
+ ],
+ "section": "Australia"
+}

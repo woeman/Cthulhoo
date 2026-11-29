@@ -1,0 +1,1392 @@
+{
+ "id": "chemistry-constellations",
+ "text": "Name a constellation.",
+ "category": "science",
+ "flavor": "The stars are not right yet. Name one of the shapes they make while we wait.",
+ "rules": "Any of the 88 official constellations. English names count, such as the Great Bear or the Southern Cross.",
+ "answers": [
+  {
+   "answer": "Orion",
+   "aliases": [
+    "Hunter",
+    "Orion the Hunter",
+    "Orionis",
+    "The Great Hunter",
+    "Oryon",
+    "Orien",
+    "Oryan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ursa Major",
+   "aliases": [
+    "Great Bear",
+    "Big Bear",
+    "Great She-Bear",
+    "Greater Bear",
+    "Larger Bear",
+    "Ursa Majoris",
+    "Ursa Mayor",
+    "Great Bear constellation",
+    "Ursa",
+    "Bear",
+    "Ursa Major and Minor"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Bear"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Andromeda",
+   "aliases": [
+    "Chained Maiden",
+    "Chained Princess",
+    "Andromedae",
+    "Andromeda the Chained Maiden",
+    "Princess Andromeda",
+    "Princess",
+    "Chained Lady",
+    "Chained Woman"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Princess"
+     ],
+     "line": "Just {said}? A whole royal family hangs in that part of the sky. The deep sorted out who is who. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cassiopeia",
+   "aliases": [
+    "Seated Queen",
+    "Queen",
+    "Cassiopea",
+    "Cassiopeiae",
+    "Kassiopeia",
+    "Casiopea",
+    "Cassiopeia the Queen",
+    "Queen Cassiopeia",
+    "Cassiopia"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Queen"
+     ],
+     "line": "Just {said}? A whole royal family hangs in that part of the sky. The deep sorted out who is who. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ursa Minor",
+   "aliases": [
+    "Little Bear",
+    "Lesser Bear",
+    "Small Bear",
+    "Smaller Bear",
+    "Ursa Minoris",
+    "Baby Bear"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Baby Bear"
+     ],
+     "line": "The Little Bear, the deep is told, and the porridge is fine. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Leo",
+   "aliases": [
+    "Lion",
+    "Leo the Lion",
+    "Leonis",
+    "Leo Major"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpius",
+   "aliases": [
+    "Scorpio",
+    "Scorpion",
+    "Scorpii",
+    "Scorpio the Scorpion",
+    "Scorpious",
+    "Maui's Fishhook",
+    "Maui's Hook",
+    "Fishhook",
+    "Manaiakalani",
+    "Te Matau a Maui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taurus",
+   "aliases": [
+    "Bull",
+    "Tauri",
+    "Taurus the Bull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gemini",
+   "aliases": [
+    "Twins",
+    "Geminorum",
+    "Gemini the Twins",
+    "Castor and Pollux",
+    "Heavenly Twins",
+    "Gemini twins"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Castor and Pollux"
+     ],
+     "line": "Those are its two brightest stars, and also the twins. The deep counts the pair as one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Sagittarius",
+   "aliases": [
+    "Archer",
+    "Sagittarii",
+    "Sagitarius",
+    "Sagittarius the Archer",
+    "Centaur Archer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aquarius",
+   "aliases": [
+    "Water Bearer",
+    "Water Carrier",
+    "Aquarii",
+    "Waterman",
+    "Aquarius the Water Bearer",
+    "Water Pourer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pegasus",
+   "aliases": [
+    "Winged Horse",
+    "Flying Horse",
+    "Pegasi",
+    "Pegasus the Winged Horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perseus",
+   "aliases": [
+    "Persei",
+    "Perseus the Hero",
+    "The Hero"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crux",
+   "aliases": [
+    "Southern Cross",
+    "Crucis",
+    "Crux Australis",
+    "Southern Crux",
+    "Cross",
+    "Crux the Southern Cross",
+    "Te Punga",
+    "Mahutonga",
+    "Southern Cross stars"
+   ],
+   "tier": 2,
+   "lore": "The smallest of all 88 constellations."
+  },
+  {
+   "answer": "Ophiuchus",
+   "aliases": [
+    "Serpent Bearer",
+    "Snake Bearer",
+    "Snake Holder",
+    "Serpent Holder",
+    "Serpentarius",
+    "Ophiuchi",
+    "Ophiucus",
+    "Ophicus",
+    "Ophiuchius",
+    "Ophiocus",
+    "Ophiuchus the Serpent Bearer",
+    "Asclepius",
+    "Thirteenth sign",
+    "13th zodiac sign"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "The Sun passes through it every year, which is why some call it the thirteenth sign of the zodiac.",
+   "lenient": [
+    {
+     "said": [
+      "Thirteenth sign",
+      "13th zodiac sign"
+     ],
+     "line": "The thirteenth sign, as the internet calls it. Horoscopes ignore it. The deep does not. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Draco",
+   "aliases": [
+    "Dragon",
+    "Draconis",
+    "Draco the Dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cygnus",
+   "aliases": [
+    "Swan",
+    "Cygni",
+    "Cygnus the Swan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hercules",
+   "aliases": [
+    "Heracles",
+    "Kneeler",
+    "Herakles",
+    "Herculis",
+    "Engonasin",
+    "Hercules the Hero"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pisces",
+   "aliases": [
+    "Fishes",
+    "Fish",
+    "Piscium",
+    "Pisces the Fishes",
+    "Two Fishes"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Fish"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Aries",
+   "aliases": [
+    "Ram",
+    "Arietis",
+    "Aries the Ram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virgo",
+   "aliases": [
+    "Virgin",
+    "Maiden",
+    "Virginis",
+    "Virgo the Virgin",
+    "Virgo the Maiden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Libra",
+   "aliases": [
+    "Scales",
+    "Librae",
+    "Balance",
+    "Libra the Scales",
+    "Weighing Scales",
+    "Claws of the Scorpion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cancer",
+   "aliases": [
+    "Crab",
+    "Cancri",
+    "Cancer the Crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capricornus",
+   "aliases": [
+    "Capricorn",
+    "Sea Goat",
+    "Goat",
+    "Capricorni",
+    "Capricorn the Goat",
+    "Capricornus the Sea Goat"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Goat"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Canis Major",
+   "aliases": [
+    "Great Dog",
+    "Greater Dog",
+    "Big Dog",
+    "Large Dog",
+    "Canis Majoris",
+    "Orion's Dog",
+    "Canis",
+    "Dog"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Dog"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lyra",
+   "aliases": [
+    "Lyre",
+    "Harp",
+    "Lyrae",
+    "Lyra the Harp",
+    "Lyra the Lyre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centaurus",
+   "aliases": [
+    "Centaur",
+    "Centauri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix",
+   "aliases": [
+    "Phoenicis",
+    "Phenix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydra",
+   "aliases": [
+    "Water Snake",
+    "Sea Serpent",
+    "Hydrae",
+    "Female Water Snake",
+    "Hydra the Water Snake",
+    "Water Serpent"
+   ],
+   "tier": 3,
+   "lore": "The largest of all 88 constellations."
+  },
+  {
+   "answer": "Aquila",
+   "aliases": [
+    "Eagle",
+    "Aquilae",
+    "Aquila the Eagle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canis Minor",
+   "aliases": [
+    "Little Dog",
+    "Lesser Dog",
+    "Small Dog",
+    "Canis Minoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lupus",
+   "aliases": [
+    "Wolf",
+    "Lupi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Auriga",
+   "aliases": [
+    "Charioteer",
+    "Aurigae",
+    "Wagoner",
+    "Waggoner",
+    "Auriga the Charioteer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boötes",
+   "aliases": [
+    "Herdsman",
+    "Bootis",
+    "Ox-driver",
+    "Ploughman",
+    "Plowman",
+    "Bear Watcher",
+    "Bear Keeper",
+    "Bear Driver",
+    "Bootes the Herdsman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cepheus",
+   "aliases": [
+    "King",
+    "Cephei",
+    "King Cepheus",
+    "Cepheus the King"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "King"
+     ],
+     "line": "Just {said}? A whole royal family hangs in that part of the sky. The deep sorted out who is who. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Corona Borealis",
+   "aliases": [
+    "Northern Crown",
+    "Crown",
+    "Coronae Borealis",
+    "Northern Crown constellation",
+    "Corona"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Crown"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Monoceros",
+   "aliases": [
+    "Unicorn",
+    "Monocerotis"
+   ],
+   "tier": 4,
+   "lore": "A unicorn, added to the sky only in the 1600s."
+  },
+  {
+   "answer": "Carina",
+   "aliases": [
+    "Keel",
+    "Carinae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vela",
+   "aliases": [
+    "Sails",
+    "Velorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lynx",
+   "aliases": [
+    "Lyncis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Delphinus",
+   "aliases": [
+    "Dolphin",
+    "Delphini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cetus",
+   "aliases": [
+    "Whale",
+    "Sea Monster",
+    "Ceti"
+   ],
+   "tier": 4,
+   "lore": "The sea monster sent to devour Andromeda, chained to a rock by the shore."
+  },
+  {
+   "answer": "Eridanus",
+   "aliases": [
+    "River",
+    "Eridani",
+    "River Eridanus",
+    "Eridanus River"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lepus",
+   "aliases": [
+    "Hare",
+    "Leporis",
+    "Rabbit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Corvus",
+   "aliases": [
+    "Crow",
+    "Raven",
+    "Corvi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Camelopardalis",
+   "aliases": [
+    "Giraffe",
+    "Camelopardus",
+    "Camelopard",
+    "Camelopardali"
+   ],
+   "tier": 4,
+   "lore": "A giraffe: the Greeks called it a 'camel-leopard', for its long neck and spotted coat."
+  },
+  {
+   "answer": "Coma Berenices",
+   "aliases": [
+    "Berenice's Hair",
+    "Comae Berenices",
+    "Coma Berenice",
+    "Hair of Berenice",
+    "Bernice's Hair"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canes Venatici",
+   "aliases": [
+    "Hunting Dogs",
+    "Canum Venaticorum",
+    "Hunting Hounds"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Triangulum",
+   "aliases": [
+    "Triangle",
+    "Trianguli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Serpens",
+   "aliases": [
+    "Serpent",
+    "Serpens Caput",
+    "Serpens Cauda",
+    "Serpentis",
+    "Snake"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Snake"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Columba",
+   "aliases": [
+    "Dove",
+    "Columbae",
+    "Columba Noae",
+    "Noah's Dove"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo Minor",
+   "aliases": [
+    "Little Lion",
+    "Leonis Minoris",
+    "Lesser Lion",
+    "Smaller Lion",
+    "Small Lion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sagitta",
+   "aliases": [
+    "Arrow",
+    "Sagittae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crater",
+   "aliases": [
+    "Cup",
+    "Crateris",
+    "Goblet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Puppis",
+   "aliases": [
+    "Stern",
+    "Poop Deck",
+    "Ship's Stern"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grus",
+   "aliases": [
+    "Crane",
+    "Gruis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pavo",
+   "aliases": [
+    "Peacock",
+    "Pavonis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tucana",
+   "aliases": [
+    "Toucan",
+    "Tucanae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chamaeleon",
+   "aliases": [
+    "Chameleon",
+    "Chamaeleontis",
+    "Chamaleon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dorado",
+   "aliases": [
+    "Swordfish",
+    "Dolphinfish",
+    "Doradus",
+    "Goldfish",
+    "Xiphias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vulpecula",
+   "aliases": [
+    "Little Fox",
+    "Fox",
+    "Vulpeculae",
+    "Vulpecula cum Ansere",
+    "Fox and Goose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lacerta",
+   "aliases": [
+    "Lizard",
+    "Lacertae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scutum",
+   "aliases": [
+    "Shield",
+    "Scuti",
+    "Scutum Sobiescianum",
+    "Sobieski's Shield"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Equuleus",
+   "aliases": [
+    "Little Horse",
+    "Foal",
+    "Equulei",
+    "Pony"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piscis Austrinus",
+   "aliases": [
+    "Southern Fish",
+    "Piscis Australis",
+    "Piscis Austrini",
+    "Southern Fishes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indus",
+   "aliases": [
+    "Indian",
+    "Indi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apus",
+   "aliases": [
+    "Bird of Paradise",
+    "Apodis",
+    "Paradise Bird",
+    "Avis Indica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Musca",
+   "aliases": [
+    "Fly",
+    "Muscae",
+    "Bee",
+    "Southern Fly",
+    "Musca Australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Volans",
+   "aliases": [
+    "Flying Fish",
+    "Volantis",
+    "Piscis Volans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Octans",
+   "aliases": [
+    "Octant",
+    "Octantis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hydrus",
+   "aliases": [
+    "Little Water Snake",
+    "Male Water Snake",
+    "Hydri",
+    "Lesser Water Snake",
+    "Small Water Snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reticulum",
+   "aliases": [
+    "Net",
+    "Reticle",
+    "Reticuli",
+    "Rhombus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horologium",
+   "aliases": [
+    "Clock",
+    "Pendulum Clock",
+    "Horologii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caelum",
+   "aliases": [
+    "Chisel",
+    "Caeli",
+    "Coelum",
+    "Engraving Tool",
+    "Graving Tool",
+    "Caela Sculptoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pictor",
+   "aliases": [
+    "Painter's Easel",
+    "Easel",
+    "Pictoris",
+    "Painter",
+    "Equuleus Pictoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pyxis",
+   "aliases": [
+    "Mariner's Compass",
+    "Pyxidis",
+    "Compass Box",
+    "Pyxis Nautica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antlia",
+   "aliases": [
+    "Air Pump",
+    "Antliae",
+    "Pump",
+    "Antlia Pneumatica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sextans",
+   "aliases": [
+    "Sextant",
+    "Sextantis",
+    "Sextans Uraniae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sculptor",
+   "aliases": [
+    "Sculptor's Workshop",
+    "Sculptoris",
+    "Apparatus Sculptoris",
+    "Sculptor's Studio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Telescopium",
+   "aliases": [
+    "Telescope",
+    "Telescopii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Microscopium",
+   "aliases": [
+    "Microscope",
+    "Microscopii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Norma",
+   "aliases": [
+    "Carpenter's Square",
+    "Level",
+    "Normae",
+    "Set Square",
+    "Norma et Regula",
+    "Carpenter's Level"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Circinus",
+   "aliases": [
+    "Compass",
+    "Compasses",
+    "Circini",
+    "Drawing Compass",
+    "Pair of Compasses"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Compass"
+     ],
+     "line": "Just {said}? The sky has more than one of those. The deep picked the likeliest and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Triangulum Australe",
+   "aliases": [
+    "Southern Triangle",
+    "Trianguli Australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ara",
+   "aliases": [
+    "Altar",
+    "Arae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corona Australis",
+   "aliases": [
+    "Southern Crown",
+    "Coronae Australis",
+    "Corona Austrina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mensa",
+   "aliases": [
+    "Table Mountain",
+    "Mensae",
+    "Mons Mensae",
+    "Table"
+   ],
+   "tier": 6,
+   "lore": "The only constellation named after a place on Earth: Table Mountain, above Cape Town."
+  },
+  {
+   "answer": "Fornax",
+   "aliases": [
+    "Furnace",
+    "Fornacis",
+    "Chemical Furnace",
+    "Fornax Chemica"
+   ],
+   "tier": 6,
+   "lore": "The Hubble Ultra Deep Field, which looked back more than 13 billion years, was taken inside it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Big Dipper",
+   "aliases": [
+    "Plough",
+    "The Plow",
+    "Charles's Wain",
+    "Charles' Wain",
+    "Great Wain",
+    "Saptarishi",
+    "Big Plough",
+    "Drinking Gourd",
+    "Dipper",
+    "Wain"
+   ],
+   "reason": "An asterism, a pattern inside Ursa Major. Try the bear itself."
+  },
+  {
+   "answer": "Little Dipper",
+   "aliases": [
+    "Little Plough",
+    "Little Wagon"
+   ],
+   "reason": "An asterism inside Ursa Minor. The bear counts; the dipper doesn't."
+  },
+  {
+   "answer": "Orion's Belt",
+   "aliases": [
+    "Belt of Orion",
+    "Orion's Sword",
+    "Sword of Orion",
+    "Three Kings",
+    "Tautoru"
+   ],
+   "reason": "Three stars in Orion. The hunter has more to him than his belt."
+  },
+  {
+   "answer": "Pleiades",
+   "aliases": [
+    "Seven Sisters",
+    "Subaru",
+    "Matariki",
+    "Messier 45"
+   ],
+   "reason": "A star cluster inside Taurus."
+  },
+  {
+   "answer": "Summer Triangle",
+   "aliases": [
+    "Winter Triangle",
+    "Spring Triangle"
+   ],
+   "reason": "An asterism made of stars from three different constellations."
+  },
+  {
+   "answer": "Milky Way",
+   "aliases": [
+    "Galaxy"
+   ],
+   "reason": "Our galaxy, not a constellation."
+  },
+  {
+   "answer": "Polaris",
+   "aliases": [
+    "North Star",
+    "Pole Star"
+   ],
+   "reason": "A star, the tip of Ursa Minor's tail."
+  },
+  {
+   "answer": "Sirius",
+   "aliases": [
+    "Dog Star"
+   ],
+   "reason": "A star, the brightest in the night sky, not a constellation."
+  },
+  {
+   "answer": "Betelgeuse",
+   "aliases": [
+    "Beetlejuice"
+   ],
+   "reason": "A red supergiant star in Orion's shoulder."
+  },
+  {
+   "answer": "Argo Navis",
+   "aliases": [
+    "Ship Argo",
+    "Argo the Ship",
+    "Ship of the Argonauts"
+   ],
+   "reason": "An ancient constellation, broken up in the 1750s. Its pieces count. It doesn't."
+  },
+  {
+   "answer": "Northern Cross",
+   "reason": "An asterism inside the Swan. The swan counts; the cross doesn't."
+  },
+  {
+   "answer": "Saucepan",
+   "aliases": [
+    "The Pot"
+   ],
+   "reason": "An asterism. Down under, it is Orion's belt and sword."
+  },
+  {
+   "answer": "Teapot",
+   "aliases": [
+    "Milk Dipper"
+   ],
+   "reason": "An asterism inside the Archer. The archer counts; the teapot doesn't."
+  },
+  {
+   "answer": "Vega",
+   "aliases": [
+    "Altair",
+    "Deneb"
+   ],
+   "reason": "A star, not a constellation, and one of the brightest in the summer sky."
+  },
+  {
+   "answer": "Rigel",
+   "aliases": [
+    "Aldebaran",
+    "Antares",
+    "Arcturus",
+    "Spica",
+    "Capella",
+    "Canopus",
+    "Procyon",
+    "Regulus",
+    "Fomalhaut",
+    "Achernar",
+    "Alpha Centauri",
+    "Proxima Centauri",
+    "Castor",
+    "Pollux",
+    "Mizar",
+    "Alcor",
+    "Algol",
+    "Bellatrix",
+    "Mintaka",
+    "Alnitak",
+    "Alnilam",
+    "Rigil Kentaurus",
+    "Dubhe",
+    "Merak",
+    "Alioth",
+    "Alkaid",
+    "Thuban",
+    "Kochab",
+    "Acrux",
+    "Shaula",
+    "Alphard",
+    "Gacrux",
+    "Albireo",
+    "Elnath",
+    "Alpheratz",
+    "Enif",
+    "Markab",
+    "Scheat",
+    "Hamal",
+    "Schedar",
+    "Mirfak",
+    "Saiph",
+    "Denebola",
+    "Rasalhague",
+    "Eltanin",
+    "Sadr",
+    "Alcyone",
+    "Electra",
+    "Merope",
+    "Taygeta",
+    "Barnard's Star",
+    "Tau Ceti",
+    "Eta Carinae",
+    "VY Canis Majoris",
+    "UY Scuti",
+    "Sun",
+    "Sol",
+    "Alpha Crucis",
+    "Beta Crucis",
+    "Mimosa"
+   ],
+   "reason": "A star, not a constellation."
+  },
+  {
+   "answer": "Great Square",
+   "aliases": [
+    "Great Square of Pegasus",
+    "Winter Hexagon",
+    "Winter Circle",
+    "False Cross",
+    "Diamond Cross",
+    "Coathanger",
+    "Keystone",
+    "Sickle",
+    "Job's Coffin",
+    "Southern Pointers",
+    "Pointers",
+    "Asterism"
+   ],
+   "reason": "An asterism, a star pattern inside the constellations. Name the constellation instead."
+  },
+  {
+   "answer": "Quadrans Muralis",
+   "aliases": [
+    "Antinous",
+    "Cerberus",
+    "Felis",
+    "Noctua",
+    "Rangifer",
+    "Tarandus",
+    "Taurus Poniatovii",
+    "Turdus Solitarius",
+    "Psalterium Georgii",
+    "Officina Typographica",
+    "Machina Electrica",
+    "Globus Aerostaticus",
+    "Sceptrum Brandenburgicum",
+    "Robur Carolinum",
+    "Custos Messium",
+    "Mons Maenalus",
+    "Gallus",
+    "Lilium",
+    "Jordanus",
+    "Tigris",
+    "Vespa",
+    "Polophylax",
+    "Telescopium Herschelii",
+    "Mural Quadrant"
+   ],
+   "reason": "An old constellation, dropped when the official 88 were fixed in 1922."
+  },
+  {
+   "answer": "Hyades",
+   "reason": "A star cluster, the V of the bull's face in Taurus."
+  },
+  {
+   "answer": "Andromeda Galaxy",
+   "aliases": [
+    "Andromeda Nebula",
+    "Messier 31",
+    "M31"
+   ],
+   "reason": "A galaxy, though it sits in the constellation it is named after. Drop the galaxy."
+  },
+  {
+   "answer": "Magellanic Clouds",
+   "aliases": [
+    "Large Magellanic Cloud",
+    "Small Magellanic Cloud",
+    "Magellanic Cloud",
+    "LMC",
+    "SMC"
+   ],
+   "reason": "Small galaxies near our own, not constellations."
+  },
+  {
+   "answer": "Coalsack",
+   "aliases": [
+    "Coalsack Nebula"
+   ],
+   "reason": "A dark cloud of dust beside the Southern Cross, not a constellation."
+  },
+  {
+   "answer": "Venus",
+   "aliases": [
+    "Mercury",
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "Pluto",
+    "Earth",
+    "Moon",
+    "Morning Star",
+    "Evening Star"
+   ],
+   "reason": "A planet, not a constellation. It wanders through them."
+  },
+  {
+   "answer": "Zodiac",
+   "aliases": [
+    "Star sign",
+    "Star signs",
+    "Constellation"
+   ],
+   "reason": "The whole band of star signs. Name one of its constellations."
+  },
+  {
+   "answer": "Emu in the Sky",
+   "aliases": [
+    "The Emu",
+    "Dark Emu",
+    "Gawarrgay",
+    "Tchingal",
+    "Djulpan"
+   ],
+   "reason": "A constellation of Australia's First Peoples, older than any name on the list, but not one of the official 88."
+  },
+  {
+   "answer": "Orion Nebula",
+   "aliases": [
+    "Nebula",
+    "Horsehead Nebula",
+    "Crab Nebula",
+    "Carina Nebula",
+    "Eagle Nebula",
+    "Pillars of Creation",
+    "Tarantula Nebula",
+    "Jewel Box",
+    "Omega Centauri",
+    "Southern Pleiades",
+    "47 Tucanae",
+    "Beehive Cluster"
+   ],
+   "reason": "Something inside a constellation, not the constellation itself. Name the pattern it sits in."
+  },
+  {
+   "answer": "Halley's Comet",
+   "aliases": [
+    "Comet",
+    "Shooting star",
+    "Meteor",
+    "Meteor shower",
+    "Satellite",
+    "International Space Station",
+    "ISS",
+    "Starlink"
+   ],
+   "reason": "A visitor passing through, not a pattern of stars."
+  },
+  {
+   "answer": "Aurora Australis",
+   "aliases": [
+    "Aurora Borealis",
+    "Southern Lights",
+    "Northern Lights"
+   ],
+   "reason": "Light in the upper air, not a pattern of stars. Worth staying up for, all the same."
+  },
+  {
+   "answer": "Chinese zodiac",
+   "aliases": [
+    "Year of the Dragon",
+    "Year of the Rat",
+    "Year of the Ox",
+    "Year of the Tiger",
+    "Year of the Rabbit",
+    "Year of the Snake",
+    "Year of the Horse",
+    "Year of the Goat",
+    "Year of the Monkey",
+    "Year of the Rooster",
+    "Year of the Dog",
+    "Year of the Pig",
+    "Rat",
+    "Ox",
+    "Monkey",
+    "Rooster",
+    "Pig"
+   ],
+   "reason": "The Chinese zodiac counts years, not stars."
+  }
+ ],
+ "section": "Starters"
+}

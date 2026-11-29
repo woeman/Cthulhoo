@@ -1,0 +1,1018 @@
+{
+ "id": "languages-famous-poems",
+ "text": "Name a famous poem.",
+ "category": "culture",
+ "flavor": "Some verses are read aloud only once, at the waterline. The rest are learned by heart in school.",
+ "rules": "Any well-known poem by its title or its famous first line, from any era or country. Song lyrics do not count.",
+ "answers": [
+  {
+   "answer": "The Raven",
+   "tier": 1
+  },
+  {
+   "answer": "The Man from Snowy River",
+   "tier": 1
+  },
+  {
+   "answer": "My Country",
+   "aliases": [
+    "I Love a Sunburnt Country",
+    "A Sunburnt Country",
+    "Core of My Heart"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Road Not Taken",
+   "aliases": [
+    "Two Roads Diverged"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Twas the Night Before Christmas",
+   "aliases": [
+    "A Visit from St. Nicholas",
+    "The Night Before Christmas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jabberwocky",
+   "tier": 1
+  },
+  {
+   "answer": "Daffodils",
+   "aliases": [
+    "I Wandered Lonely as a Cloud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "If—",
+   "aliases": [
+    "If by Rudyard Kipling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sonnet 18",
+   "aliases": [
+    "Shall I Compare Thee to a Summer's Day"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Do Not Go Gentle into That Good Night",
+   "aliases": [
+    "Do Not Go Gentle",
+    "Rage Against the Dying of the Light"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clancy of the Overflow",
+   "tier": 2
+  },
+  {
+   "answer": "Waltzing Matilda",
+   "tier": 2
+  },
+  {
+   "answer": "Mulga Bill's Bicycle",
+   "aliases": [
+    "Mulga Bill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Man from Ironbark",
+   "tier": 2
+  },
+  {
+   "answer": "Said Hanrahan",
+   "aliases": [
+    "We'll All Be Rooned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Geebung Polo Club",
+   "tier": 2
+  },
+  {
+   "answer": "The Owl and the Pussy-cat",
+   "tier": 2
+  },
+  {
+   "answer": "The Tyger",
+   "aliases": [
+    "The Tiger",
+    "Tyger Tyger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ozymandias",
+   "tier": 2
+  },
+  {
+   "answer": "The Charge of the Light Brigade",
+   "tier": 2
+  },
+  {
+   "answer": "Stopping by Woods on a Snowy Evening",
+   "aliases": [
+    "Stopping by Woods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Rime of the Ancient Mariner",
+   "aliases": [
+    "The Ancient Mariner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kubla Khan",
+   "tier": 2
+  },
+  {
+   "answer": "Ode to a Nightingale",
+   "tier": 2
+  },
+  {
+   "answer": "Ode on a Grecian Urn",
+   "tier": 2
+  },
+  {
+   "answer": "To Autumn",
+   "aliases": [
+    "Ode to Autumn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Waste Land",
+   "tier": 2
+  },
+  {
+   "answer": "Still I Rise",
+   "tier": 2
+  },
+  {
+   "answer": "Caged Bird",
+   "aliases": [
+    "I Know Why the Caged Bird Sings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phenomenal Woman",
+   "tier": 2
+  },
+  {
+   "answer": "Howl",
+   "tier": 2
+  },
+  {
+   "answer": "Because I could not stop for Death",
+   "tier": 2
+  },
+  {
+   "answer": "Hope is the thing with feathers",
+   "tier": 2
+  },
+  {
+   "answer": "Funeral Blues",
+   "aliases": [
+    "Stop All the Clocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dulce et Decorum Est",
+   "tier": 2
+  },
+  {
+   "answer": "In Flanders Fields",
+   "tier": 2
+  },
+  {
+   "answer": "For the Fallen",
+   "aliases": [
+    "They Shall Grow Not Old",
+    "Ode of Remembrance",
+    "The Ode"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Invictus",
+   "aliases": [
+    "I Am the Master of My Fate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paradise Lost",
+   "tier": 2
+  },
+  {
+   "answer": "The Iliad",
+   "tier": 2
+  },
+  {
+   "answer": "The Odyssey",
+   "tier": 2
+  },
+  {
+   "answer": "Beowulf",
+   "tier": 2
+  },
+  {
+   "answer": "The Canterbury Tales",
+   "tier": 2
+  },
+  {
+   "answer": "The Divine Comedy",
+   "aliases": [
+    "Inferno",
+    "Dante's Inferno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Love Song of J. Alfred Prufrock",
+   "aliases": [
+    "Prufrock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "O Captain! My Captain!",
+   "aliases": [
+    "Oh Captain My Captain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annabel Lee",
+   "tier": 2
+  },
+  {
+   "answer": "The Highwayman",
+   "tier": 2
+  },
+  {
+   "answer": "Casey at the Bat",
+   "tier": 2
+  },
+  {
+   "answer": "Fire and Ice",
+   "tier": 2
+  },
+  {
+   "answer": "Nothing Gold Can Stay",
+   "tier": 2
+  },
+  {
+   "answer": "The Lady of Shalott",
+   "tier": 2
+  },
+  {
+   "answer": "Sonnet 116",
+   "aliases": [
+    "Let Me Not to the Marriage of True Minds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "How Do I Love Thee?",
+   "aliases": [
+    "Sonnet 43",
+    "How do I love thee let me count the ways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "She Walks in Beauty",
+   "tier": 2
+  },
+  {
+   "answer": "Tintern Abbey",
+   "aliases": [
+    "Lines Composed a Few Miles Above Tintern Abbey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Second Coming",
+   "tier": 2
+  },
+  {
+   "answer": "The Lake Isle of Innisfree",
+   "tier": 2
+  },
+  {
+   "answer": "Leisure",
+   "aliases": [
+    "What is this life if full of care"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea-Fever",
+   "aliases": [
+    "I Must Go Down to the Seas Again"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Not Waving but Drowning",
+   "tier": 2
+  },
+  {
+   "answer": "This Be the Verse",
+   "tier": 2
+  },
+  {
+   "answer": "The Walrus and the Carpenter",
+   "tier": 2
+  },
+  {
+   "answer": "The Jumblies",
+   "tier": 2
+  },
+  {
+   "answer": "Leaves of Grass",
+   "tier": 2
+  },
+  {
+   "answer": "Song of Myself",
+   "tier": 2
+  },
+  {
+   "answer": "Hiawatha",
+   "aliases": [
+    "The Song of Hiawatha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Revere's Ride",
+   "tier": 2
+  },
+  {
+   "answer": "Faces in the Street",
+   "tier": 3
+  },
+  {
+   "answer": "The Teams",
+   "tier": 3
+  },
+  {
+   "answer": "Andy's Gone with Cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Bell-birds",
+   "tier": 3
+  },
+  {
+   "answer": "Five Bells",
+   "tier": 3
+  },
+  {
+   "answer": "We Are Going",
+   "tier": 3
+  },
+  {
+   "answer": "The Sick Stockrider",
+   "tier": 3
+  },
+  {
+   "answer": "A Bush Christening",
+   "tier": 3
+  },
+  {
+   "answer": "The Ballad of the Drover",
+   "tier": 3
+  },
+  {
+   "answer": "Up the Country",
+   "tier": 3
+  },
+  {
+   "answer": "How We Beat the Favourite",
+   "tier": 3
+  },
+  {
+   "answer": "The Women of the West",
+   "tier": 3
+  },
+  {
+   "answer": "Australia by A. D. Hope",
+   "aliases": [
+    "Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South of My Days",
+   "tier": 3
+  },
+  {
+   "answer": "The Bunyip and the Whistling Kettle",
+   "tier": 4
+  },
+  {
+   "answer": "The Ballad of Reading Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Elegy Written in a Country Churchyard",
+   "aliases": [
+    "Elegy in a Country Churchyard",
+    "Gray's Elegy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "To His Coy Mistress",
+   "tier": 3
+  },
+  {
+   "answer": "The Flea",
+   "tier": 3
+  },
+  {
+   "answer": "Death Be Not Proud",
+   "aliases": [
+    "Holy Sonnet 10"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A Valediction: Forbidding Mourning",
+   "tier": 3
+  },
+  {
+   "answer": "Lycidas",
+   "tier": 3
+  },
+  {
+   "answer": "An Essay on Man",
+   "tier": 3
+  },
+  {
+   "answer": "The Prelude",
+   "tier": 3
+  },
+  {
+   "answer": "Ode to the West Wind",
+   "tier": 3
+  },
+  {
+   "answer": "Adonais",
+   "tier": 3
+  },
+  {
+   "answer": "To a Mouse",
+   "aliases": [
+    "To a Mouse, on Turning Her Up in Her Nest with the Plough"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Auld Lang Syne",
+   "tier": 3
+  },
+  {
+   "answer": "A Red, Red Rose",
+   "aliases": [
+    "My Love Is Like a Red Red Rose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tam o' Shanter",
+   "tier": 3
+  },
+  {
+   "answer": "Address to a Haggis",
+   "tier": 3
+  },
+  {
+   "answer": "The Destruction of Sennacherib",
+   "tier": 3
+  },
+  {
+   "answer": "Don Juan",
+   "tier": 3
+  },
+  {
+   "answer": "Ulysses",
+   "tier": 3
+  },
+  {
+   "answer": "Crossing the Bar",
+   "tier": 3
+  },
+  {
+   "answer": "In Memoriam A.H.H.",
+   "aliases": [
+    "In Memoriam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Break, Break, Break",
+   "tier": 3
+  },
+  {
+   "answer": "My Last Duchess",
+   "tier": 3
+  },
+  {
+   "answer": "The Pied Piper of Hamelin",
+   "tier": 3
+  },
+  {
+   "answer": "Dover Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Goblin Market",
+   "tier": 3
+  },
+  {
+   "answer": "Remember",
+   "tier": 3
+  },
+  {
+   "answer": "In the Bleak Midwinter",
+   "tier": 3
+  },
+  {
+   "answer": "Pied Beauty",
+   "tier": 3
+  },
+  {
+   "answer": "The Windhover",
+   "tier": 3
+  },
+  {
+   "answer": "God's Grandeur",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Day in the Workhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Gunga Din",
+   "tier": 3
+  },
+  {
+   "answer": "Mandalay",
+   "tier": 3
+  },
+  {
+   "answer": "The Glory of the Garden",
+   "tier": 3
+  },
+  {
+   "answer": "Vitaï Lampada",
+   "aliases": [
+    "Play up! play up! and play the game"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drummer Hodge",
+   "tier": 3
+  },
+  {
+   "answer": "The Darkling Thrush",
+   "tier": 3
+  },
+  {
+   "answer": "Adlestrop",
+   "tier": 3
+  },
+  {
+   "answer": "Anthem for Doomed Youth",
+   "tier": 3
+  },
+  {
+   "answer": "The Soldier",
+   "aliases": [
+    "If I should die, think only this of me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Listeners",
+   "tier": 3
+  },
+  {
+   "answer": "Cargoes",
+   "tier": 3
+  },
+  {
+   "answer": "Silver",
+   "tier": 3
+  },
+  {
+   "answer": "Mending Wall",
+   "tier": 3
+  },
+  {
+   "answer": "The Hollow Men",
+   "tier": 3
+  },
+  {
+   "answer": "Macavity: The Mystery Cat",
+   "aliases": [
+    "Macavity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Night Mail",
+   "tier": 3
+  },
+  {
+   "answer": "September 1, 1939",
+   "tier": 3
+  },
+  {
+   "answer": "Musée des Beaux Arts",
+   "tier": 3
+  },
+  {
+   "answer": "Fern Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Daddy",
+   "tier": 3
+  },
+  {
+   "answer": "Morning Song",
+   "tier": 3
+  },
+  {
+   "answer": "The Fish",
+   "tier": 3
+  },
+  {
+   "answer": "One Art",
+   "tier": 3
+  },
+  {
+   "answer": "Digging",
+   "tier": 3
+  },
+  {
+   "answer": "Mid-Term Break",
+   "tier": 3
+  },
+  {
+   "answer": "The Whitsun Weddings",
+   "tier": 3
+  },
+  {
+   "answer": "An Arundel Tomb",
+   "tier": 3
+  },
+  {
+   "answer": "Warning",
+   "aliases": [
+    "When I Am an Old Woman I Shall Wear Purple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawk Roosting",
+   "tier": 3
+  },
+  {
+   "answer": "The Thought-Fox",
+   "tier": 3
+  },
+  {
+   "answer": "Valentine",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Midas",
+   "tier": 3
+  },
+  {
+   "answer": "Havisham",
+   "tier": 3
+  },
+  {
+   "answer": "We Real Cool",
+   "tier": 3
+  },
+  {
+   "answer": "Harlem",
+   "aliases": [
+    "A Dream Deferred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The New Colossus",
+   "aliases": [
+    "Give me your tired, your poor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mother to Son",
+   "tier": 3
+  },
+  {
+   "answer": "The Red Wheelbarrow",
+   "tier": 3
+  },
+  {
+   "answer": "This Is Just to Say",
+   "tier": 3
+  },
+  {
+   "answer": "Chicago",
+   "tier": 3
+  },
+  {
+   "answer": "Fog",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Cory",
+   "tier": 3
+  },
+  {
+   "answer": "Trees",
+   "tier": 3
+  },
+  {
+   "answer": "Snow-Bound",
+   "tier": 3
+  },
+  {
+   "answer": "The Village Blacksmith",
+   "tier": 3
+  },
+  {
+   "answer": "Thanatopsis",
+   "tier": 3
+  },
+  {
+   "answer": "The Bells",
+   "tier": 3
+  },
+  {
+   "answer": "A Dream Within a Dream",
+   "tier": 3
+  },
+  {
+   "answer": "Sympathy",
+   "tier": 3
+  },
+  {
+   "answer": "The Hill We Climb",
+   "tier": 3
+  },
+  {
+   "answer": "Aubade",
+   "tier": 3
+  },
+  {
+   "answer": "Wild Geese",
+   "tier": 3
+  },
+  {
+   "answer": "The Summer Day",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Had a Little Lamb",
+   "tier": 3
+  },
+  {
+   "answer": "Jerusalem",
+   "aliases": [
+    "And did those feet in ancient time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Lamb",
+   "tier": 3
+  },
+  {
+   "answer": "London",
+   "tier": 3
+  },
+  {
+   "answer": "The Sick Rose",
+   "tier": 3
+  },
+  {
+   "answer": "Abou Ben Adhem",
+   "tier": 3
+  },
+  {
+   "answer": "Solitude",
+   "aliases": [
+    "Laugh, and the world laughs with you"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Cremation of Sam McGee",
+   "tier": 3
+  },
+  {
+   "answer": "The Shooting of Dan McGrew",
+   "tier": 3
+  },
+  {
+   "answer": "The Spell of the Yukon",
+   "tier": 3
+  },
+  {
+   "answer": "The Ballad of East and West",
+   "tier": 3
+  },
+  {
+   "answer": "The Rubaiyat of Omar Khayyam",
+   "aliases": [
+    "Rubaiyat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Epic of Gilgamesh",
+   "aliases": [
+    "Gilgamesh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Aeneid",
+   "tier": 3
+  },
+  {
+   "answer": "Metamorphoses",
+   "tier": 3
+  },
+  {
+   "answer": "The Prophet",
+   "tier": 3
+  },
+  {
+   "answer": "The Faerie Queene",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Gawain and the Green Knight",
+   "tier": 3
+  },
+  {
+   "answer": "Piers Plowman",
+   "tier": 3
+  },
+  {
+   "answer": "Eugene Onegin",
+   "tier": 3
+  },
+  {
+   "answer": "Requiem",
+   "tier": 3
+  },
+  {
+   "answer": "Ode to Joy",
+   "aliases": [
+    "An die Freude"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Der Erlkönig",
+   "aliases": [
+    "Erlkönig",
+    "The Erl-King"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild Swans at Coole",
+   "tier": 4
+  },
+  {
+   "answer": "Easter, 1916",
+   "tier": 4
+  },
+  {
+   "answer": "Among School Children",
+   "tier": 4
+  },
+  {
+   "answer": "Sailing to Byzantium",
+   "tier": 4
+  },
+  {
+   "answer": "Spring and Fall",
+   "tier": 4
+  },
+  {
+   "answer": "The Passionate Shepherd to His Love",
+   "tier": 4
+  },
+  {
+   "answer": "Jenny Kiss'd Me",
+   "aliases": [
+    "Jenny Kissed Me"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Upon Westminster Bridge",
+   "aliases": [
+    "Composed upon Westminster Bridge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "She Dwelt Among the Untrodden Ways",
+   "tier": 4
+  },
+  {
+   "answer": "The Solitary Reaper",
+   "tier": 4
+  },
+  {
+   "answer": "Love's Philosophy",
+   "tier": 4
+  },
+  {
+   "answer": "Mutability",
+   "tier": 4
+  },
+  {
+   "answer": "Dream-Land",
+   "tier": 4
+  },
+  {
+   "answer": "Song of the Open Road",
+   "tier": 4
+  },
+  {
+   "answer": "When Lilacs Last in the Dooryard Bloom'd",
+   "aliases": [
+    "When Lilacs Last in the Dooryard Bloomed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "I Hear America Singing",
+   "tier": 4
+  },
+  {
+   "answer": "Cædmon's Hymn",
+   "tier": 6,
+   "lore": "Nine lines of praise said to have been sung by a cowherd at Whitby in the 600s, often called the oldest English poem whose maker is known."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Poem",
+   "aliases": [
+    "Poetry",
+    "Sonnet",
+    "Haiku",
+    "Limerick",
+    "Ballad",
+    "Verse"
+   ],
+   "reason": "Which poem? The deep wants a title."
+  },
+  {
+   "answer": "Hallelujah",
+   "aliases": [
+    "Bohemian Rhapsody",
+    "Advance Australia Fair",
+    "Imagine"
+   ],
+   "reason": "A song, not a poem. The deep wants verse that was written to be read."
+  }
+ ],
+ "section": "Word play"
+}

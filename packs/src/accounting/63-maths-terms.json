@@ -1,0 +1,991 @@
+{
+ "id": "accounting-maths-terms",
+ "text": "Name a maths term.",
+ "category": "science",
+ "flavor": "Numbers marching in rows, angles and proofs. The deep keeps count of everything that sinks, forever.",
+ "rules": "Any word or phrase used in school or university mathematics: operations, numbers, shapes, algebra, calculus, data and more.",
+ "answers": [
+  {
+   "answer": "Addition",
+   "aliases": [
+    "Add",
+    "Plus",
+    "Sum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Subtraction",
+   "aliases": [
+    "Subtract",
+    "Minus",
+    "Take away",
+    "Difference"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Multiplication",
+   "aliases": [
+    "Multiply",
+    "Times",
+    "Product"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Division",
+   "aliases": [
+    "Divide",
+    "Divided by",
+    "Quotient"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fraction",
+   "aliases": [
+    "Fractions"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Equation",
+   "aliases": [
+    "Equations"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Algebra",
+   "tier": 1
+  },
+  {
+   "answer": "Geometry",
+   "tier": 1
+  },
+  {
+   "answer": "Angle",
+   "aliases": [
+    "Angles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pi",
+   "tier": 1
+  },
+  {
+   "answer": "Decimal",
+   "aliases": [
+    "Decimals",
+    "Decimal point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Percentage",
+   "aliases": [
+    "Percent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ratio",
+   "tier": 2
+  },
+  {
+   "answer": "Integer",
+   "aliases": [
+    "Integers",
+    "Whole number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prime number",
+   "aliases": [
+    "Prime",
+    "Primes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square number",
+   "aliases": [
+    "Square",
+    "Squared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square root",
+   "aliases": [
+    "Root"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cube",
+   "aliases": [
+    "Cubed",
+    "Cube root"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power",
+   "aliases": [
+    "Exponent",
+    "Index",
+    "Indices"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Variable",
+   "aliases": [
+    "Unknown",
+    "X"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Formula",
+   "tier": 2
+  },
+  {
+   "answer": "Graph",
+   "aliases": [
+    "Axis",
+    "Axes",
+    "X-axis",
+    "Y-axis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coordinates",
+   "aliases": [
+    "Coordinate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Average",
+   "aliases": [
+    "Mean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Median",
+   "tier": 2
+  },
+  {
+   "answer": "Mode",
+   "tier": 2
+  },
+  {
+   "answer": "Range",
+   "tier": 2
+  },
+  {
+   "answer": "Probability",
+   "tier": 2
+  },
+  {
+   "answer": "Area",
+   "tier": 2
+  },
+  {
+   "answer": "Perimeter",
+   "tier": 2
+  },
+  {
+   "answer": "Volume",
+   "tier": 2
+  },
+  {
+   "answer": "Circumference",
+   "tier": 2
+  },
+  {
+   "answer": "Diameter",
+   "tier": 2
+  },
+  {
+   "answer": "Radius",
+   "tier": 2
+  },
+  {
+   "answer": "Triangle",
+   "tier": 2
+  },
+  {
+   "answer": "Hypotenuse",
+   "tier": 2
+  },
+  {
+   "answer": "Pythagoras' theorem",
+   "aliases": [
+    "Pythagoras",
+    "Pythagorean theorem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parallel",
+   "tier": 2
+  },
+  {
+   "answer": "Perpendicular",
+   "tier": 2
+  },
+  {
+   "answer": "Right angle",
+   "tier": 2
+  },
+  {
+   "answer": "Numerator",
+   "aliases": [
+    "Denominator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Factor",
+   "aliases": [
+    "Factors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Multiple",
+   "aliases": [
+    "Multiples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calculus",
+   "tier": 2
+  },
+  {
+   "answer": "Trigonometry",
+   "aliases": [
+    "Trig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sine",
+   "aliases": [
+    "Sin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cosine",
+   "aliases": [
+    "Cos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tangent",
+   "aliases": [
+    "Tan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SOH CAH TOA",
+   "tier": 3
+  },
+  {
+   "answer": "Acute angle",
+   "aliases": [
+    "Acute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Obtuse angle",
+   "aliases": [
+    "Obtuse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reflex angle",
+   "aliases": [
+    "Reflex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Degree",
+   "aliases": [
+    "Degrees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radian",
+   "aliases": [
+    "Radians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polygon",
+   "tier": 3
+  },
+  {
+   "answer": "Quadrilateral",
+   "tier": 3
+  },
+  {
+   "answer": "Pentagon",
+   "aliases": [
+    "Hexagon",
+    "Octagon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parallelogram",
+   "tier": 3
+  },
+  {
+   "answer": "Trapezium",
+   "aliases": [
+    "Trapezoid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhombus",
+   "tier": 3
+  },
+  {
+   "answer": "Symmetry",
+   "aliases": [
+    "Line of symmetry",
+    "Rotational symmetry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Congruent",
+   "tier": 3
+  },
+  {
+   "answer": "Similar",
+   "aliases": [
+    "Similarity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vertex",
+   "aliases": [
+    "Vertices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edge",
+   "aliases": [
+    "Edges"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Face",
+   "aliases": [
+    "Faces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prism",
+   "tier": 3
+  },
+  {
+   "answer": "Pyramid",
+   "tier": 3
+  },
+  {
+   "answer": "Sphere",
+   "tier": 3
+  },
+  {
+   "answer": "Cylinder",
+   "tier": 3
+  },
+  {
+   "answer": "Cone",
+   "tier": 3
+  },
+  {
+   "answer": "Net",
+   "tier": 3
+  },
+  {
+   "answer": "Tessellation",
+   "tier": 3
+  },
+  {
+   "answer": "Transformation",
+   "aliases": [
+    "Translation",
+    "Rotation",
+    "Reflection",
+    "Enlargement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scale factor",
+   "tier": 3
+  },
+  {
+   "answer": "Gradient",
+   "aliases": [
+    "Slope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intercept",
+   "aliases": [
+    "Y-intercept"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linear",
+   "aliases": [
+    "Linear equation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quadratic",
+   "aliases": [
+    "Quadratic equation",
+    "Quadratic formula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parabola",
+   "tier": 3
+  },
+  {
+   "answer": "Polynomial",
+   "tier": 3
+  },
+  {
+   "answer": "Expression",
+   "tier": 3
+  },
+  {
+   "answer": "Term",
+   "aliases": [
+    "Like terms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coefficient",
+   "tier": 3
+  },
+  {
+   "answer": "Constant",
+   "tier": 3
+  },
+  {
+   "answer": "Simplify",
+   "aliases": [
+    "Simplification"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Expand",
+   "aliases": [
+    "Factorise",
+    "Factorize"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inequality",
+   "tier": 3
+  },
+  {
+   "answer": "Simultaneous equations",
+   "tier": 3
+  },
+  {
+   "answer": "Function",
+   "tier": 3
+  },
+  {
+   "answer": "Domain",
+   "tier": 3
+  },
+  {
+   "answer": "Inverse",
+   "tier": 3
+  },
+  {
+   "answer": "Sequence",
+   "tier": 3
+  },
+  {
+   "answer": "Series",
+   "tier": 3
+  },
+  {
+   "answer": "Arithmetic sequence",
+   "aliases": [
+    "Arithmetic progression"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geometric sequence",
+   "aliases": [
+    "Geometric progression"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fibonacci",
+   "aliases": [
+    "Fibonacci sequence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pattern",
+   "tier": 3
+  },
+  {
+   "answer": "Rounding",
+   "aliases": [
+    "Round"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Estimate",
+   "aliases": [
+    "Estimation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Significant figures",
+   "aliases": [
+    "Sig figs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Place value",
+   "tier": 3
+  },
+  {
+   "answer": "Standard form",
+   "aliases": [
+    "Scientific notation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Negative number",
+   "aliases": [
+    "Negative numbers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Absolute value",
+   "aliases": [
+    "Modulus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reciprocal",
+   "tier": 3
+  },
+  {
+   "answer": "Improper fraction",
+   "aliases": [
+    "Mixed number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lowest common multiple",
+   "aliases": [
+    "LCM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Highest common factor",
+   "aliases": [
+    "HCF",
+    "Greatest common divisor",
+    "GCD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Remainder",
+   "tier": 3
+  },
+  {
+   "answer": "Long division",
+   "tier": 3
+  },
+  {
+   "answer": "Times tables",
+   "aliases": [
+    "Multiplication table"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Odd",
+   "aliases": [
+    "Even",
+    "Odd number",
+    "Even number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Infinity",
+   "aliases": [
+    "Infinite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zero",
+   "tier": 3
+  },
+  {
+   "answer": "Irrational number",
+   "aliases": [
+    "Irrational"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rational number",
+   "aliases": [
+    "Rational"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Real number",
+   "aliases": [
+    "Real numbers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imaginary number",
+   "aliases": [
+    "i",
+    "Complex number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Natural number",
+   "tier": 3
+  },
+  {
+   "answer": "Logarithm",
+   "aliases": [
+    "Log"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "e",
+   "aliases": [
+    "Euler's number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Differentiation",
+   "aliases": [
+    "Derivative"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Integration",
+   "aliases": [
+    "Integral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Limit",
+   "tier": 3
+  },
+  {
+   "answer": "Matrix",
+   "aliases": [
+    "Matrices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vector",
+   "aliases": [
+    "Vectors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Set",
+   "aliases": [
+    "Sets",
+    "Venn diagram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Union",
+   "aliases": [
+    "Intersection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proof",
+   "tier": 3
+  },
+  {
+   "answer": "Theorem",
+   "tier": 3
+  },
+  {
+   "answer": "Axiom",
+   "tier": 3
+  },
+  {
+   "answer": "Conjecture",
+   "tier": 3
+  },
+  {
+   "answer": "Statistics",
+   "tier": 3
+  },
+  {
+   "answer": "Standard deviation",
+   "tier": 3
+  },
+  {
+   "answer": "Bar graph",
+   "aliases": [
+    "Bar chart",
+    "Histogram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pie chart",
+   "tier": 3
+  },
+  {
+   "answer": "Scatter plot",
+   "aliases": [
+    "Scatter graph"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Line graph",
+   "tier": 3
+  },
+  {
+   "answer": "Frequency",
+   "tier": 3
+  },
+  {
+   "answer": "Tally",
+   "aliases": [
+    "Tally marks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outlier",
+   "tier": 3
+  },
+  {
+   "answer": "Correlation",
+   "tier": 3
+  },
+  {
+   "answer": "Permutation",
+   "aliases": [
+    "Permutations"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Combination",
+   "aliases": [
+    "Combinations"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Factorial",
+   "tier": 3
+  },
+  {
+   "answer": "Binary",
+   "tier": 3
+  },
+  {
+   "answer": "Base ten",
+   "tier": 3
+  },
+  {
+   "answer": "Algorithm",
+   "tier": 3
+  },
+  {
+   "answer": "Asymptote",
+   "tier": 4
+  },
+  {
+   "answer": "Hyperbola",
+   "aliases": [
+    "Ellipse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Locus",
+   "tier": 4
+  },
+  {
+   "answer": "Chord",
+   "aliases": [
+    "Arc",
+    "Sector",
+    "Segment"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bisector",
+   "aliases": [
+    "Perpendicular bisector"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Surd",
+   "aliases": [
+    "Surds"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Discriminant",
+   "tier": 4
+  },
+  {
+   "answer": "Determinant",
+   "tier": 4
+  },
+  {
+   "answer": "Eigenvalue",
+   "tier": 4
+  },
+  {
+   "answer": "Topology",
+   "tier": 4
+  },
+  {
+   "answer": "Fractal",
+   "tier": 4
+  },
+  {
+   "answer": "Prime factorisation",
+   "aliases": [
+    "Prime factorization"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Modulo",
+   "aliases": [
+    "Modular arithmetic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Binomial",
+   "aliases": [
+    "Binomial theorem"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pascal's triangle",
+   "tier": 4
+  },
+  {
+   "answer": "Golden ratio",
+   "aliases": [
+    "Phi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vinculum",
+   "tier": 6,
+   "lore": "The horizontal bar used in maths, such as the line in a fraction or the bar over repeating decimals. Its name is Latin for a bond."
+  },
+  {
+   "answer": "Obelus",
+   "tier": 6,
+   "lore": "The proper name of the division sign ÷. It began as a mark used by ancient scholars to flag doubtful passages in texts."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Maths",
+   "aliases": [
+    "Math",
+    "Mathematics",
+    "Homework",
+    "Calculator",
+    "Teacher"
+   ],
+   "reason": "That is the subject or its tools. Which maths word?"
+  }
+ ],
+ "section": "Concepts"
+}

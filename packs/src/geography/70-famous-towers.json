@@ -1,0 +1,892 @@
+{
+ "id": "geography-famous-towers",
+ "text": "Name a famous tower.",
+ "category": "history",
+ "flavor": "Stone or steel, climbing higher than anyone needed. From the top you can see the sea, and what moves in it.",
+ "rules": "Any real named tower, ancient or modern: bell towers, observation towers, broadcast towers, fortified towers, minarets and famous skyscrapers.",
+ "answers": [
+  {
+   "answer": "Eiffel Tower",
+   "aliases": [
+    "Tour Eiffel",
+    "Eifel Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leaning Tower of Pisa",
+   "aliases": [
+    "Tower of Pisa",
+    "Pisa",
+    "Leaning Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Big Ben",
+   "aliases": [
+    "Elizabeth Tower",
+    "Clock Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tower of London",
+   "aliases": [
+    "The Tower",
+    "White Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "CN Tower",
+   "tier": 1
+  },
+  {
+   "answer": "Sydney Tower",
+   "aliases": [
+    "Centrepoint",
+    "Centrepoint Tower",
+    "AMP Tower",
+    "Sydney Tower Eye"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Burj Khalifa",
+   "tier": 1
+  },
+  {
+   "answer": "Tokyo Tower",
+   "tier": 1
+  },
+  {
+   "answer": "Space Needle",
+   "tier": 1
+  },
+  {
+   "answer": "Tokyo Skytree",
+   "aliases": [
+    "Skytree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petronas Towers",
+   "aliases": [
+    "Petronas Twin Towers",
+    "Petronas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twin Towers",
+   "aliases": [
+    "World Trade Center",
+    "WTC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "One World Trade Center",
+   "aliases": [
+    "Freedom Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willis Tower",
+   "aliases": [
+    "Sears Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trump Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Shanghai Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Oriental Pearl Tower",
+   "aliases": [
+    "Oriental Pearl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canton Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Taipei 101",
+   "tier": 2
+  },
+  {
+   "answer": "Ostankino Tower",
+   "aliases": [
+    "Ostankino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Berlin TV Tower",
+   "aliases": [
+    "Fernsehturm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackpool Tower",
+   "tier": 2
+  },
+  {
+   "answer": "BT Tower",
+   "aliases": [
+    "Post Office Tower",
+    "Telecom Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spinnaker Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Belém Tower",
+   "aliases": [
+    "Torre de Belém"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tower of David",
+   "tier": 2
+  },
+  {
+   "answer": "Tower of Hercules",
+   "tier": 2
+  },
+  {
+   "answer": "Galata Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Maiden's Tower",
+   "aliases": [
+    "Kız Kulesi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qutub Minar",
+   "aliases": [
+    "Qutb Minar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giralda",
+   "aliases": [
+    "La Giralda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torre del Mangia",
+   "tier": 2
+  },
+  {
+   "answer": "Campanile di San Marco",
+   "aliases": [
+    "St Mark's Campanile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giotto's Campanile",
+   "tier": 2
+  },
+  {
+   "answer": "Tower Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Q1",
+   "aliases": [
+    "Q1 Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eureka Tower",
+   "aliases": [
+    "Eureka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Mountain Tower",
+   "aliases": [
+    "Telstra Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skytower Auckland",
+   "aliases": [
+    "Sky Tower",
+    "Auckland Sky Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rialto Towers",
+   "aliases": [
+    "Rialto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Jewel Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Clifford's Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Martello tower",
+   "aliases": [
+    "Martello towers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Round Tower",
+   "aliases": [
+    "Glendalough Round Tower",
+    "Irish round tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Michael's Tower",
+   "aliases": [
+    "Glastonbury Tor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wallace Monument",
+   "aliases": [
+    "National Wallace Monument"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scott Monument",
+   "tier": 3
+  },
+  {
+   "answer": "Salisbury Cathedral spire",
+   "aliases": [
+    "Salisbury spire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boston Stump",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln Cathedral tower",
+   "tier": 3
+  },
+  {
+   "answer": "ArcelorMittal Orbit",
+   "aliases": [
+    "Orbit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Shard",
+   "tier": 3
+  },
+  {
+   "answer": "Gherkin",
+   "aliases": [
+    "30 St Mary Axe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canary Wharf",
+   "aliases": [
+    "One Canada Square"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trellick Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Balfron Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Liver Building",
+   "aliases": [
+    "Royal Liver Building"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montparnasse Tower",
+   "aliases": [
+    "Tour Montparnasse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour Saint-Jacques",
+   "aliases": [
+    "Saint-Jacques Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour de la Lanterne",
+   "aliases": [
+    "Lantern Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atomium",
+   "tier": 3
+  },
+  {
+   "answer": "Euromast",
+   "tier": 3
+  },
+  {
+   "answer": "Domtoren",
+   "aliases": [
+    "Dom Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Munttoren",
+   "aliases": [
+    "Mint Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olympic Tower Munich",
+   "aliases": [
+    "Olympiaturm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stuttgart TV Tower",
+   "aliases": [
+    "Fernsehturm Stuttgart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rheinturm",
+   "tier": 3
+  },
+  {
+   "answer": "Danube Tower",
+   "aliases": [
+    "Donauturm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zimmer Tower",
+   "aliases": [
+    "Zimmertoren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asinelli Tower",
+   "aliases": [
+    "Due Torri",
+    "Two Towers of Bologna",
+    "Garisenda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torre Velasca",
+   "tier": 3
+  },
+  {
+   "answer": "Torrazzo",
+   "tier": 3
+  },
+  {
+   "answer": "Tower of the Winds",
+   "tier": 3
+  },
+  {
+   "answer": "White Tower of Thessaloniki",
+   "tier": 3
+  },
+  {
+   "answer": "Torre de Collserola",
+   "aliases": [
+    "Collserola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torre Agbar",
+   "aliases": [
+    "Torre Glòries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gediminas Tower",
+   "aliases": [
+    "Gediminas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiek in de Kök",
+   "aliases": [
+    "Fat Margaret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spasskaya Tower",
+   "aliases": [
+    "Saviour Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sukharev Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Shukhov Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan the Great Bell Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Lakhta Center",
+   "tier": 3
+  },
+  {
+   "answer": "Federation Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Milad Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Azadi Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Kuwait Towers",
+   "tier": 3
+  },
+  {
+   "answer": "Burj Al Arab",
+   "tier": 3
+  },
+  {
+   "answer": "Abraj Al Bait",
+   "aliases": [
+    "Makkah Royal Clock Tower",
+    "Mecca clock tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingdom Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Hassan Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Koutoubia",
+   "aliases": [
+    "Koutoubia Mosque minaret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minaret of Jam",
+   "tier": 3
+  },
+  {
+   "answer": "Kalyan Minaret",
+   "aliases": [
+    "Kalon Minaret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malwiya Minaret",
+   "aliases": [
+    "Spiral Minaret of Samarra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victory Tower",
+   "aliases": [
+    "Vijay Stambh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charminar",
+   "tier": 3
+  },
+  {
+   "answer": "Lotte World Tower",
+   "tier": 3
+  },
+  {
+   "answer": "N Seoul Tower",
+   "aliases": [
+    "Namsan Tower",
+    "Seoul Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macau Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Jin Mao Tower",
+   "aliases": [
+    "Jin Mao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shanghai World Financial Center",
+   "aliases": [
+    "Bottle opener"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ping An Finance Center",
+   "tier": 3
+  },
+  {
+   "answer": "Bank of China Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Central Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "Kuala Lumpur Tower",
+   "aliases": [
+    "KL Tower",
+    "Menara KL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baiyoke Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Landmark 81",
+   "tier": 3
+  },
+  {
+   "answer": "Tsutenkaku",
+   "tier": 3
+  },
+  {
+   "answer": "Kyoto Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Sapporo TV Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Goryokaku Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Stratosphere",
+   "aliases": [
+    "Strat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reunion Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Tower of the Americas",
+   "tier": 3
+  },
+  {
+   "answer": "Coit Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Transamerica Pyramid",
+   "aliases": [
+    "Transamerica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hancock Tower",
+   "aliases": [
+    "John Hancock Center",
+    "875 North Michigan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watts Towers",
+   "tier": 3
+  },
+  {
+   "answer": "Empire State Building",
+   "aliases": [
+    "Empire State"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chrysler Building",
+   "aliases": [
+    "Chrysler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woolworth Building",
+   "tier": 3
+  },
+  {
+   "answer": "Calgary Tower",
+   "tier": 3
+  },
+  {
+   "answer": "Harbour Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Torre Latinoamericana",
+   "tier": 3
+  },
+  {
+   "answer": "Torre Costanera",
+   "aliases": [
+    "Gran Torre Santiago"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torre Entel",
+   "tier": 3
+  },
+  {
+   "answer": "Shot Tower",
+   "aliases": [
+    "Coop's Shot Tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane City Hall clock tower",
+   "aliases": [
+    "City Hall clock tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australia 108",
+   "tier": 3
+  },
+  {
+   "answer": "Perth Bell Tower",
+   "aliases": [
+    "Swan Bells"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sydney GPO clock tower",
+   "aliases": [
+    "GPO tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tower of Jericho",
+   "tier": 6,
+   "lore": "A stone tower about 8.5 metres tall built in Jericho around 8000 BC, one of the oldest stone monuments on Earth."
+  },
+  {
+   "answer": "Broch of Mousa",
+   "aliases": [
+    "Mousa Broch",
+    "Mousa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pagoda of Fogong Temple",
+   "aliases": [
+    "Sakyamuni Pagoda",
+    "Yingxian Wooden Pagoda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porcelain Tower of Nanjing",
+   "aliases": [
+    "Porcelain Tower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belfry of Bruges",
+   "aliases": [
+    "Belfort"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Torre dei Lamberti",
+   "tier": 4
+  },
+  {
+   "answer": "Wardenclyffe Tower",
+   "aliases": [
+    "Tesla Tower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tatlin's Tower",
+   "aliases": [
+    "Monument to the Third International"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bismarck tower",
+   "aliases": [
+    "Bismarck towers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tower of Silence",
+   "aliases": [
+    "Towers of Silence",
+    "Dakhma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peel tower",
+   "aliases": [
+    "Pele tower"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wainhouse Tower",
+   "tier": 4
+  },
+  {
+   "answer": "Sway Tower",
+   "tier": 4
+  },
+  {
+   "answer": "Broadway Tower",
+   "tier": 4
+  },
+  {
+   "answer": "Leith Hill Tower",
+   "tier": 4
+  },
+  {
+   "answer": "Watkin's Tower",
+   "aliases": [
+    "Wembley Park Tower",
+    "Watkin's Folly"
+   ],
+   "tier": 6,
+   "lore": "A Victorian rival to the Eiffel Tower begun at Wembley in the 1890s. It sank, stalled at the first stage and was blown up in 1907; Wembley Stadium rose on the site."
+  },
+  {
+   "answer": "New Brighton Tower",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Skyscraper",
+   "aliases": [
+    "Spire",
+    "Steeple",
+    "Minaret",
+    "Turret",
+    "Belfry",
+    "Mast"
+   ],
+   "reason": "Which tower? The deep wants a name."
+  },
+  {
+   "answer": "Barad-dûr",
+   "aliases": [
+    "Orthanc",
+    "Dark Tower",
+    "Avengers Tower",
+    "Stark Tower",
+    "Rapunzel's tower",
+    "Tower of Babel"
+   ],
+   "reason": "A tower from story or legend. Which real one?"
+  }
+ ],
+ "section": "World"
+}
