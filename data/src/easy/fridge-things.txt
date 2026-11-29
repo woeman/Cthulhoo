@@ -1,0 +1,61 @@
+id: fridge-things
+text: Name something you would find in a fridge.
+category: food
+flavor: Open the door, the light comes on, the hum goes quiet. Something at the back has been there a while.
+rules: Any food, drink or thing you would usually keep in the fridge or freezer, by its everyday name.
+---
+1 Milk | Mylk | Milk bottle | Carton of milk | Almond milk | Oat milk | Soy milk
+1 Cheese | Chese | Cheddar | Cheese slices | Grated cheese | Tasty cheese
+1 Butter | Margarine | Marg | Spread | Buttter
+1 Eggs | Egg | Eggz | Carton of eggs
+1 Yoghurt | Yogurt | Yoghert | Yogourt | Yogurts | Yoghurts | Frozen yoghurt
+1 Juice | Orange juice | OJ | Apple juice | Juise | Fruit juice
+1 Ham | Bacon | Salami | Sliced meat | Deli meat | Cold meat | Devon | Fritz | Polony | Luncheon meat
+1 Vegetables | Veggies | Vegies | Veg | Vegetable | Vegtables | Vegetables drawer | Crisper
+1 Fruit | Fruits | Froot
+1 Ice cream | Icecream | Ice-cream | Gelato | Ice creem
+2 Water | Cold water | Water bottle | Water jug | Sparkling water | Soda water | Mineral water
+2 Soft drink | Coke | Lemonade | Fanta | Sprite | Pepsi | Fizzy drink | Soda | Pop | Cans
+2 Lettuce | Salad | Salad leaves | Spinach | Rocket | Iceberg lettuce | Cos lettuce
+2+ Carrot / Carrots | Celery | Cucumber | Tomato / Tomatoes | Capsicum | Broccoli / Brocolli | Zucchini | Mushrooms / Mushroom | Corn | Cauliflower | Cabbage | Beans | Spring onion | Herbs
+2+ Apple / Apples | Grapes | Strawberries / Strawberry | Blueberries | Watermelon | Rockmelon | Oranges / Orange | Lemon / Lemons | Lime / Limes | Kiwi fruit / Kiwifruit | Pear / Pears | Cherries | Peaches | Plums | Mango / Mangoes | Pineapple
+2 Chicken | Roast chicken | Chicken breast | Chicken nuggets | Nuggets
+2 Meat | Steak | Mince | Sausages | Snags | Lamb chops | Chops | Beef | Pork | Raw meat
+2 Fish | Salmon | Fish fingers | Prawns | Smoked salmon | Tuna
+2 Leftovers | Left overs | Leftover pizza | Leftover pasta | Last night's dinner | Takeaway
+2 Sauce | Tomato sauce | Ketchup | BBQ sauce | Barbecue sauce | Mayo | Mayonnaise | Aioli | Sweet chilli sauce | Soy sauce
+2 Mustard | Relish | Chutney | Pickles | Gherkins | Pickled onions | Olives
+2 Jam | Jams | Marmalade | Vegemite | Peanut butter | Honey
+2 Jelly | Custard | Pudding | Dessert | Trifle
+2 Cream | Thickened cream | Whipped cream | Sour cream | Cream cheese | Philadelphia
+2 Dip | Dips | Hummus | Houmous | Tzatziki | French onion dip | Guacamole | Salsa
+2+ Frozen peas / Peas | Frozen chips / Oven chips | Frozen pizza | Frozen veggies | Ice cubes / Ice | Ice blocks / Icy poles / Iceblock | Frozen berries
+2 Cake | Birthday cake | Cheesecake | Pavlova | Pav | Slice | Tart
+2 Chocolate | Chocolates | Chocolate bar | Choc
+2 Bread | Wraps | Tortillas | Pita | Bagels | Crumpets
+2 Pasta | Fresh pasta | Gnocchi | Noodles | Rice | Cooked rice
+2 Tofu | Tempeh | Falafel
+2 Sandwich | Sandwiches | School lunch | Lunchbox | Packed lunch
+2 Wine | Beer | Champagne | Bubbles | Cider | Drinks
+2 Iced coffee | Iced tea | Cold brew | Kombucha | Flavoured milk | Chocolate milk | Strawberry milk | Big M | Oak
+2 Medicine | Medication | Insulin | Antibiotics | Eye drops | Vaccine
+2 Magnets | Fridge magnets | Magnet | Drawings | Kids' drawings | Shopping list | Calendar | Photos | Notes
+2 Light | Fridge light | Shelves | Shelf | Crisper drawer | Door shelf | Egg tray | Ice tray | Ice cube tray
+2 Mould | Mold | Mouldy cheese | Old food | Something smelly | Science experiment
+2 Baking soda | Bicarb | Bicarbonate of soda | Box of bicarb
+2 Ice pack | Ice packs | Ice brick | Freezer pack | Cooler brick
+2 Garlic | Ginger | Chillies | Chilli | Lemongrass | Curry paste | Pesto
+2 Sushi | Dumplings | Spring rolls | Samosas
+2 Pie | Pies | Meat pie | Sausage rolls | Quiche
+2 Soup | Stock | Broth | Gravy
+2 Cordial | Jug of cordial | Iced water jug
+2 Tub | Tubs | Containers | Tupperware | Takeaway containers | Lunch boxes
+3+ Kimchi | Sauerkraut | Miso / Miso paste | Fish sauce | Oyster sauce | Hoisin | Tahini | Harissa | Wasabi
+3+ Feta | Haloumi / Halloumi | Brie | Camembert | Parmesan | Mozzarella / Mozarella | Ricotta | Blue cheese | Bocconcini | Cottage cheese
+3+ Pate / Pâté | Caviar | Anchovies | Capers | Smoked oysters | Mussels | Crab sticks / Seafood sticks
+3+ Yeast / Fresh yeast | Puff pastry / Pastry | Filo pastry | Pizza dough | Cookie dough
+3+ Film / Camera film | Nail polish | Batteries | Seeds | Flour | Chocolate chips | Nuts
+3+ Breast milk / Expressed milk | Baby food | Baby formula | Probiotics | Vitamin drinks
+3+ Butter dish | Egg holder
+6 Lumpfish roe :: Small dyed fish eggs sold in jars as cheap caviar. The lumpfish itself is a round sea fish that clings to rocks with a sucker on its belly.
+x Fridge | Freezer | Oven | Microwave | Kettle | Toaster | Kitchen :: The fridge itself, or something that lives outside it.

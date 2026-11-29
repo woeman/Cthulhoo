@@ -1,0 +1,68 @@
+id: hospital-things
+text: Name something you would find in a hospital.
+category: science
+flavor: Clean white halls and a quiet beep in the night. Down here, the ship's doctor keeps odd hours.
+rules: Any person, room, machine or thing you would find in a hospital, by its everyday name.
+---
+1 Doctor | Doctors | Docter | Doc | Dr | GP | Surgeon | Surgeons
+1 Nurse | Nurses | Nurce | Nursse
+1 Bed | Beds | Hospital bed | Hospital beds
+1 Patient | Patients | Sick people | Sick person | Pashent
+1 Wheelchair | Wheelchairs | Wheel chair | Weelchair
+1 Ambulance | Ambulances | Ambulence | Ambulanse | Ambo | Ambos | Paramedic | Paramedics
+1 Medicine | Medicines | Medication | Pills | Tablets | Drugs | Medecine | Meds
+1 Needle | Needles | Injection | Injections | Syringe | Syringes | Jab | Shot | Vaccine | Vaccination
+1 Bandage | Bandages | Band-Aid | Bandaid | Plaster | Plasters | Gauze | Dressing
+1 Stethoscope | Stethescope | Stethoscop | Stephoscope | Stethascope
+2 Thermometer | Thermometers | Temperature | Thermomiter
+2 X-ray | X-rays | Xray | X ray | X-ray machine | Scan | Scans
+2 Plaster cast | Cast | Casts | Broken arm | Broken leg | Sling | Splint
+2 Crutches | Crutch | Walking stick | Walker | Walking frame | Zimmer frame
+2 Drip | IV | IV drip | Intravenous drip | Cannula | Saline | Drip stand
+2 Mask | Masks | Face mask | Surgical mask | Gloves | Rubber gloves | Gown | Hospital gown | Scrubs
+2 Heart monitor | Monitor | Machine that beeps | Beeping machine | Heart rate monitor | ECG | EKG
+2 Oxygen | Oxygen mask | Oxygen tank | Ventilator | Breathing machine
+2 Operating theatre | Operating room | Theatre | Surgery | Operation | Operations | OR
+2 Emergency | Emergency room | ER | Emergency department | ED | A&E | Casualty
+2 Waiting room | Waiting area | Reception | Front desk | Receptionist
+2 Lift | Lifts | Elevator | Elevators
+2 Baby | Babies | Newborn | Newborns | Maternity ward | Nursery | Midwife | Midwives | Birth suite
+2 Ward | Wards | Children's ward | Kids' ward | ICU | Intensive care | Room | Hospital room
+2 Stretcher | Stretchers | Trolley | Gurney
+2 Blood | Blood test | Blood bag | Blood bank | Blood transfusion | Blood pressure cuff | Blood pressure machine
+2 Pharmacy | Chemist | Pharmacist | Dispensary
+2 Lab | Laboratory | Microscope | Test tubes | Samples
+2 Helicopter | Rescue helicopter | Helipad | Flying doctor | Royal Flying Doctor Service | RFDS
+2 Cafe | Cafeteria | Canteen | Kiosk | Vending machine | Coffee machine | Hospital food | Jelly | Jelly cups | Custard
+2 Flowers | Get well card | Get well cards | Get well soon card | Balloons | Visitors | Grapes | Fruit basket
+2 Teddy bear | Teddy | Toys | Play room | Playroom | Games room | Clown doctor | Clown doctors
+2 Gift shop | Newsagent | Shop
+2 Sick bag | Bucket | Vomit bag | Kidney dish | Bedpan | Bed pan
+2 Hand sanitiser | Hand sanitizer | Hand gel | Soap | Sanitiser
+2 Tissues | Tissue | Cotton balls | Cotton wool | Cotton buds | Swabs | Ice packs
+2 Clipboard | Chart | Charts | Notes | Medical records | Files | Forms | Computer | Computers
+2 Name band | Wristband | Hospital bracelet | ID bracelet | Name tag | Name tags | Badge
+2 Call button | Buzzer | Nurse call button | Remote | TV | Television
+2 Curtain | Curtains | Privacy curtain | Screen
+2 Scales | Weighing scales | Height chart | Eye chart
+2 Scalpel | Scalpels | Scissors | Tweezers | Forceps | Stitches | Sutures | Clamp
+2 Defibrillator | Defib | AED | Paddles | Shock paddles
+2 Cleaner | Cleaners | Wardsman | Orderly | Porter | Security guard | Volunteers | Chaplain
+2 Dentist | Physio | Physiotherapist | Radiographer | Anaesthetist | Anesthetist | Paediatrician | Pediatrician | Cardiologist | Specialist | Specialists | Dietitian | Social worker | Psychologist
+2 Car park | Parking | Hospital car park | Drop-off zone
+2 Signs | Sign | Maps | Exit sign | Hospital sign | H sign
+2 Corridor | Corridors | Hallway | Hallways | Long corridor
+2 Hospital smell | Disinfectant | Antiseptic | Bleach | Dettol
+2 Pillow | Pillows | Blanket | Blankets | Sheets | Hospital sheets
+2 Ice chips | Water jug | Cup of tea | Tea trolley | Meal tray | Tray
+3+ MRI / MRI machine / MRI scanner | CT scan / CAT scan / CT scanner | Ultrasound / Ultrasound machine | PET scan
+3+ Incubator / Humidicrib / Crib | Bassinet / Bassinets | Breast pump | Baby scales
+3+ Dialysis machine / Dialysis | Heart-lung machine / Bypass machine | Infusion pump | Pulse oximeter / Oximeter / Finger clip
+3+ Catheter | Nasogastric tube / Feeding tube | Tourniquet | Otoscope / Ear scope | Tongue depressor / Paddle pop stick | Reflex hammer / Tendon hammer
+3+ Sharps bin / Sharps container | Autoclave | Steriliser / Sterilizer | Biohazard bin / Yellow bin
+3+ Triage | Triage nurse | Recovery room / Recovery | Chapel / Prayer room | Day surgery
+3+ Hoist / Patient lift | Pressure mattress | Bed rails / Side rails | Overbed table
+3+ Hospital pass / Visitor pass | Medicare card | Discharge papers / Discharge
+3+ Stem cells | Plasma | Platelets | Bone marrow
+6 Sphygmomanometer :: The proper name for the cuff and dial that measure your blood pressure. It squeezes your arm while the nurse listens with a stethoscope.
+x Hotel | School | Shopping centre :: That is a different building. Name something in a hospital.
