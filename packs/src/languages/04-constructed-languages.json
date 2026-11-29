@@ -28,7 +28,12 @@
     "Elf language",
     "Elvin"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "Tolkien made at least two Elvish languages and they argue. The deep counts the family."
+    }
+   ]
   },
   {
    "answer": "Dothraki",
@@ -120,7 +125,15 @@
     "Dragon tongue",
     "Thu'um"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Thu'um"
+     ],
+     "line": "That is shouting it, not the language itself. The deep heard the dragon anyway. Counted."
+    }
+   ]
   },
   {
    "answer": "Huttese",
@@ -195,7 +208,17 @@
     "Angelical",
     "Language of angels"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Angelic",
+      "Angelical",
+      "Language of angels"
+     ],
+     "line": "Claimed to come from angels. It came from a man called John Dee in the 1580s. Counted."
+    }
+   ]
   },
   {
    "answer": "Basic English",
@@ -239,7 +262,17 @@
     "Wookieespeak",
     "Wookiee language"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Wookiee",
+      "Wookieespeak",
+      "Wookiee language"
+     ],
+     "line": "Mostly roaring, recorded from bears and walruses. A language, by the rules of the galaxy. Counted."
+    }
+   ]
   },
   {
    "answer": "Atlantean",

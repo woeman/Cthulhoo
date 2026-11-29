@@ -189,7 +189,16 @@
     "Repeating words",
     "Word repetition"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Repeated words",
+      "Repeating words"
+     ],
+     "line": "A description. A description. The deep has counted it. Twice."
+    }
+   ]
   },
   {
    "answer": "Cliché",
@@ -581,7 +590,15 @@
     "Inverted word order",
     "Yoda speak"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Yoda speak"
+     ],
+     "line": "Counted, this one is. Anastrophe, its proper name is."
+    }
+   ]
   },
   {
    "answer": "Hyperbaton",
@@ -789,7 +806,17 @@
     "Enumeration",
     "List"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Listing",
+      "List",
+      "Enumeration"
+     ],
+     "line": "A shopping list is not rhetoric. Piled up for effect, it can be. Counted."
+    }
+   ]
   },
   {
    "answer": "Antanagoge",

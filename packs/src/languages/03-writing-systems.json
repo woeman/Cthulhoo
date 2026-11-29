@@ -52,7 +52,22 @@
     "Early Cyrillic"
    ],
    "tier": 1,
-   "lore": "Named after Saint Cyril, though the alphabet he devised was the older Glagolitic."
+   "lore": "Named after Saint Cyril, though the alphabet he devised was the older Glagolitic.",
+   "lenient": [
+    {
+     "said": [
+      "Russian"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    },
+    {
+     "said": [
+      "Ukrainian alphabet",
+      "Bulgarian alphabet"
+     ],
+     "line": "One version of Cyrillic, with a letter or two of its own. The deep counts the whole script."
+    }
+   ]
   },
   {
    "answer": "Arabic script",
@@ -143,7 +158,17 @@
     "Assyrian cuneiform"
    ],
    "tier": 2,
-   "lore": "Pressed into wet clay with a cut reed, and used for more than 3,000 years."
+   "lore": "Pressed into wet clay with a cut reed, and used for more than 3,000 years.",
+   "lenient": [
+    {
+     "said": [
+      "Sumerian",
+      "Akkadian",
+      "Babylonian"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    }
+   ]
   },
   {
    "answer": "Hangul",
@@ -155,7 +180,15 @@
     "Chosongul"
    ],
    "tier": 2,
-   "lore": "Created in the 1440s under King Sejong so that ordinary Koreans could learn to read. South Korea gives it a holiday every October."
+   "lore": "Created in the 1440s under King Sejong so that ordinary Koreans could learn to read. South Korea gives it a holiday every October.",
+   "lenient": [
+    {
+     "said": [
+      "Korean"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    }
+   ]
   },
   {
    "answer": "Devanagari",
@@ -172,7 +205,17 @@
     "Balbodh"
    ],
    "tier": 2,
-   "lore": "Its letters hang from a line drawn along the top, called the shirorekha."
+   "lore": "Its letters hang from a line drawn along the top, called the shirorekha.",
+   "lenient": [
+    {
+     "said": [
+      "Hindi",
+      "Marathi",
+      "Nepali"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    }
+   ]
   },
   {
    "answer": "Kanji",
@@ -202,7 +245,12 @@
     "Stenography",
     "Tachygraphy"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A way of writing faster, rather than a script of its own. The rules let it in. Counted."
+    }
+   ]
   },
   {
    "answer": "Phoenician alphabet",
@@ -329,7 +377,17 @@
     "Ethiopian script",
     "Tigrinya"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Amharic",
+      "Tigrinya",
+      "Ethiopian"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    }
+   ]
   },
   {
    "answer": "Tibetan script",
@@ -561,7 +619,15 @@
     "Farsi",
     "Perso-Arabic"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Farsi"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    }
+   ]
   },
   {
    "answer": "Urdu alphabet",
@@ -626,7 +692,16 @@
     "Cursive script",
     "Cursive handwriting"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Joined-up writing",
+      "Joined-up handwriting"
+     ],
+     "line": "Joined-up writing is cursive, as your teacher kept telling you. Counted."
+    }
+   ]
   },
   {
    "answer": "Tengwar",
@@ -638,7 +713,17 @@
     "Sindarin"
    ],
    "tier": 3,
-   "lore": "Tolkien's Elvish letters. The inscription on the One Ring is written in them."
+   "lore": "Tolkien's Elvish letters. The inscription on the One Ring is written in them.",
+   "lenient": [
+    {
+     "said": [
+      "Elvish",
+      "Quenya",
+      "Sindarin"
+     ],
+     "line": "{said} is the language. The letters Tolkien wrote it in are Tengwar. Counted."
+    }
+   ]
   },
   {
    "answer": "Oracle bone script",
@@ -829,7 +914,15 @@
     "Dhivehi script",
     "Dhivehi"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Dhivehi"
+     ],
+     "line": "{said} is a language, not a script. The deep counts the script it is written in."
+    }
+   ]
   },
   {
    "answer": "Odia script",
@@ -1029,7 +1122,12 @@
     "Khipu"
    ],
    "tier": 4,
-   "lore": "Inca records kept in knotted cords. Whether they held words as well as numbers is still argued over."
+   "lore": "Inca records kept in knotted cords. Whether they held words as well as numbers is still argued over.",
+   "lenient": [
+    {
+     "line": "Knotted strings, and nobody is sure they spell words at all. The deep is being generous. Counted."
+    }
+   ]
   },
   {
    "answer": "Nsibidi",
@@ -1104,7 +1202,15 @@
     "Angerthas",
     "Dwarvish"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Dwarvish"
+     ],
+     "line": "Dwarvish is the language. The runes it is carved in are the Cirth. Counted."
+    }
+   ]
   },
   {
    "answer": "Aurebesh",
@@ -1857,7 +1963,16 @@
     "Galactic alphabet"
    ],
    "tier": 5,
-   "lore": "Made for the Commander Keen games in 1990. Minecraft players know it from the enchanting table."
+   "lore": "Made for the Commander Keen games in 1990. Minecraft players know it from the enchanting table.",
+   "lenient": [
+    {
+     "said": [
+      "Enchanting table",
+      "Enchanting table language"
+     ],
+     "line": "That is where Minecraft players meet it. It started in Commander Keen. Counted."
+    }
+   ]
   },
   {
    "answer": "Alienese",
