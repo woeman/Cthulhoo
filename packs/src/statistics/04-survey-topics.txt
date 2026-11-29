@@ -1,0 +1,50 @@
+id: statistics-survey-topics
+text: Name something a survey or poll might ask you about.
+flavor: The survey asks how you are feeling. Then it asks how deep you are. Then it asks who is standing behind you.
+rules: Any topic commonly asked about in surveys, questionnaires, polls or market research.
+section: Data
+---
+1 Age | How old you are | Your age | Date of birth | Birthday
+1 Favourite food | Food | Favourite meal | What you eat | Diet | Favourite fruit
+1 Favourite colour | Colour | Favorite color | Favourite color
+1 Voting | Who you'd vote for | Politics | Elections | Political party | Opinion poll | Prime Minister
+1 Pets | Do you have a pet | Favourite animal | Dogs or cats
+1 Sport | Favourite sport | Favourite team | Exercise | How much you exercise | Fitness | Favourite subject | School | School subjects
+2 Income | How much you earn | Salary | Wages | Money | Pocket money | Savings
+2 Gender | Sex | Male or female
+2 Job | Occupation | Work | Employment | What you do
+2 Where you live | Address | Postcode | Suburb | Town | State | Country
+2 Education | School | Highest level of schooling | University | Year level | Grade
+2 Customer satisfaction | Satisfaction | Service | Rate your experience | How did we do | Feedback | Net Promoter Score | NPS | Would you recommend us
+2 Favourite movie | Movies | TV shows | Favourite show | Music | Favourite song | Favourite band | Books | Favourite book
+2 Health | Sleep | Hours of sleep | Mental health | Happiness | How happy you are | Wellbeing | Stress
+2 Transport | How you get to school | How you travel | Car | Public transport | Commute
+2 Screen time | Phone use | Social media | Internet use | Video games | Apps
+2 Shopping | Brands | Favourite brand | Products | What you buy | Spending
+2 Family | How many siblings | Household | Number of people at home | Marital status | Children | Siblings | Brothers and sisters
+2 Religion | Beliefs | Faith
+2 Language | Languages you speak | Language spoken at home
+2 Holidays | Travel | Favourite holiday | Where you've been
+2 Opinions | Views | Agree or disagree | Your opinion | Strongly agree
+2 Hobbies | Interests | Free time | Weekend activities
+2 Climate change | Environment | Recycling
+2 Height | Weight | Shoe size | Hair colour | Eye colour
+3 Ethnicity | Ancestry | Cultural background | Country of birth | Heritage | Indigenous status
+3 Smoking | Drinking | Alcohol | Vaping
+3 Bullying | Safety | Feeling safe at school | School climate
+3 Housing | Renting | Home ownership | Mortgage | Rent
+3 Breakfast | What you had for breakfast | Lunch | Lunchbox
+3 Brand awareness | Advertising | Ads | Have you seen this ad
+3 Product testing | Taste test | New product | Packaging
+3 Trust | Trust in government | Confidence in leaders | Approval rating
+3 Volunteering | Charity | Donations | Unpaid work
+3 Disability | Long-term health conditions | Health conditions
+3 Internet access | Devices | Owns a computer | Owns a phone | Internet
+3 Census | Census questions | Household survey
+4 Life satisfaction | Gross National Happiness | World Happiness Report
+4 Likert scale | Rating scale | 1 to 10 | Star rating | Scale of 1 to 5
+4 Dream job | Future plans | What you want to be
+4 Superstitions | Belief in ghosts | Aliens | UFOs | Ghosts
+5 Kinsey survey | Gallup poll | Gallup | Newspoll | Roy Morgan | Essential poll | Resolve poll
+6 Mass Observation :: A British project from 1937 in which volunteers recorded everyday life in diaries and reports: one of the biggest surveys of ordinary life ever made.
+x Password | PIN | Bank details :: A real survey should never ask for these.

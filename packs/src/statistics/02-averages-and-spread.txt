@@ -1,0 +1,37 @@
+id: statistics-averages-and-spread
+text: Name a way to measure the average or the spread of a set of data.
+flavor: The average depth of a diver is no comfort. The trench only cares about the deepest.
+rules: Any measure of centre (average) or spread (variation) used in statistics.
+section: Averages and spread
+---
+1 Mean | Average | Arithmetic mean | The mean | Mean average
+1 Median | The median | Middle value | Middle number | Middle
+1 Mode | The mode | Most common | Most frequent | Modal value | Modal class
+1 Range | The range | Highest minus lowest
+2 Standard deviation | SD | Std dev | Sigma | Standard dev | Spread | Deviation | Variation
+2 Interquartile range | IQR | Inter-quartile range | Quartile range
+2 Variance | Sample variance | Population variance
+2 Quartiles | Quartile | Lower quartile | Upper quartile | Q1 | Q3 | First quartile | Third quartile
+2 Percentiles | Percentile | Centile | Deciles | Decile | Quantile | Quantiles
+2 Five-number summary | Five number summary | Minimum | Maximum | Min | Max
+2 Weighted mean | Weighted average
+3 Geometric mean | Harmonic mean
+3 Trimmed mean | Truncated mean | Winsorised mean | Winsorized mean | Interquartile mean
+3 Mean absolute deviation | MAD | Average deviation | Absolute deviation | Median absolute deviation
+3 Standard error | Standard error of the mean | SEM | Margin of error | Confidence interval
+3 Coefficient of variation | CV | Relative standard deviation | Index of dispersion
+3 Moving average | Rolling average | Running average | Exponential moving average | Smoothing
+3 Outlier | Outliers | Extreme values | 1.5 IQR rule
+3 Skewness | Skew | Kurtosis
+3 Z-score | Z score | Standard score
+3 Root mean square | RMS | Quadratic mean | Mean squared error | MSE | RMSE
+3 Expected value | Expectation
+3 Midrange | Mid-range
+4 Semi-interquartile range | Quartile deviation | Semi-IQR
+4 Gini coefficient | Gini index | Lorenz curve
+4 Entropy | Index of qualitative variation | Diversity index
+4 Mean deviation | Average absolute deviation
+4 Trimean | Tukey's trimean
+5 Pythagorean means | Power mean | Generalised mean | Lehmer mean
+6 Midhinge :: The midhinge is the average of the first and third quartiles: a seldom-used measure of the centre of a set of data.
+x Total | Sum | Add them up :: That's only half of working out a mean.

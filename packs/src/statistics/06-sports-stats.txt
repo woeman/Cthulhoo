@@ -1,0 +1,43 @@
+id: statistics-sports-stats
+text: Name a statistic or number that is kept in sport.
+flavor: The scoreboard at the drowned oval still ticks over. Runs: 0. Wickets: 0. Divers lost: rising.
+rules: Any statistic, score or measure commonly recorded about players or teams in any sport.
+section: Stats in life
+---
+1 Goals | Goals scored | Goal | Goal tally | Goals against | Hat tricks | Hat-tricks | Hat trick
+1 Points | Score | Scores | Points scored | Final score | Scoreline
+1 Runs | Runs scored | Batting average | Average | Strike rate | Centuries | Hundreds | Fifties | Half-centuries | Ducks | High score
+1 Wickets | Wickets taken | Bowling average | Economy rate | Economy | Five-wicket haul | Maidens | Bowling figures
+1 Wins | Losses | Draws | Win-loss record | Record | Win percentage | Wins and losses | Ladder position | Ladder | Premierships | Titles | Percentage | Points percentage
+1 Assists | Assist
+2 Disposals | Kicks | Handballs | Marks | Tackles | Contested possessions | Inside 50s | Clearances | Hitouts | Behinds | Goal accuracy | Contested marks
+2 Rebounds | Steals | Blocks | Turnovers | Free throws | Three-pointers | Field goals | Field goal percentage | Points per game | Double-double | Triple-double
+2 Tries | Conversions | Penalty goals | Line breaks | Metres gained | Run metres | Tackle busts | Offloads | Errors | Missed tackles
+2 Possession | Possession percentage | Shots | Shots on target | Corners | Fouls | Yellow cards | Red cards | Offsides | Clean sheets | Saves | Passes | Pass completion
+2 Aces | Double faults | First serve percentage | Winners | Unforced errors | Break points | Grand Slams | Ranking | Rankings | World ranking
+2 Times | Lap times | Personal best | PB | World record | Records | Fastest lap | Race time | Split times | Best time
+2 Height | Distance | Speed | Top speed | Kilometres run | Distance covered | GPS data | Sprints
+2 Games played | Matches played | Appearances | Caps | Games | Debut
+2 Batting order | Not outs | Run rate | Required run rate | Net run rate | Partnerships | Extras | Sixes | Fours | Boundaries
+2 Medals | Gold medals | Medal tally | Medal count | Olympic medals
+2 Brownlow votes | Votes | Coleman Medal | Best and fairest | Player of the match | MVP | Man of the match
+2 Penalties | Penalty count | Free kicks | Frees
+2 Strokes | Par | Birdies | Eagles | Bogeys | Handicap | Golf handicap | Holes in one | Under par
+3 Home runs | RBIs | Runs batted in | Batting average in baseball | ERA | Earned run average | Strikeouts | Hits | Stolen bases | On-base percentage | OPS | WAR
+3 Touchdowns | Passing yards | Rushing yards | Sacks | Interceptions | Completions | Quarterback rating | Passer rating | Yards
+3 Expected goals | xG | Expected assists | xA | Shot conversion | Big chances
+3 Plus-minus | +/- | Plus minus | Player efficiency rating | PER | Usage rate
+3 Heart rate | VO2 max | Watts | Power output | Cadence | Stroke rate | Max speed
+3 Supercoach score | Fantasy points | Dream Team score | AFL Fantasy | Ratings points | Player rating
+3 Attendance | Crowd | Crowd size | TV ratings
+3 Margin | Winning margin | Points difference | Goal difference | Percentage in the AFL | For and against
+3 Serves | Spikes | Digs | Kills in volleyball
+3 Centre pass conversion | Goal attempts | Goal percentage | Intercepts | Deflections | Feeds | Gains
+4 Duckworth-Lewis-Stern | DLS | Duckworth-Lewis | D/L method
+4 Elo rating | Elo | Glicko rating | FIDE rating | Chess rating
+4 Sabermetrics | Moneyball
+4 Corsi rating | Fenwick | Save percentage | Goals against average | GAA
+4 Batting average of 99.94 | 99.94 | Bradman's average
+5 Pythagorean expectation | Expected wins
+6 Corsi :: An ice-hockey stat counting every shot attempt made while a player is on the ice, named after goalie coach Jim Corsi.
+x Team colours | Mascot | Jersey number :: Those are labels, not statistics.

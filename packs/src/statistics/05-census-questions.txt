@@ -1,0 +1,42 @@
+id: statistics-census-questions
+text: Name something the Australian census asks about.
+flavor: The census counts everyone in the house on census night. Last time it counted one more than lived there.
+rules: Any topic asked in the Australian Census of Population and Housing, past or present.
+section: Data
+---
+1 Age | Date of birth | How old you are | Birthday
+1 Name | Names | Your name
+1 Address | Where you live | Usual address | Where you were on census night | Location
+1 Sex | Gender | Male or female
+1 Job | Occupation | Work | Employment | What you do for work | Industry | Hours worked
+1 Income | How much you earn | Weekly income | Salary | Money
+2 Language | Language spoken at home | Languages | English proficiency | How well you speak English
+2 Religion | Religious affiliation | Faith | Religion question
+2 Country of birth | Where you were born | Birthplace | Parents' country of birth
+2 Ancestry | Ethnicity | Cultural background | Heritage
+2 Aboriginal or Torres Strait Islander | Indigenous status | Aboriginal | Torres Strait Islander | First Nations
+2 Education | School | Highest year of school | Qualifications | University | Degree | TAFE | Studying
+2 Who lives in the house | Household | Number of people | People in the household | Relationships | Family | How many people live in the house | How many people live here | Number of people in the house
+2 Marital status | Married | Relationship status | Partner | De facto
+2 Rent | Mortgage | Rent or own | Home ownership | Housing | Renting
+2 Cars | Number of cars | Vehicles | Motor vehicles
+2 Bedrooms | Number of bedrooms | Type of dwelling | Dwelling | House or flat | Apartment
+2 Citizenship | Australian citizen | Citizen | Year of arrival | When you arrived in Australia
+2 Travel to work | How you get to work | Method of travel | Commute | Transport
+2 Unpaid work | Housework | Volunteering | Volunteer work | Caring for children | Unpaid care | Looking after someone
+2 Disability | Need for assistance | Help with daily activities | Core activity need for assistance
+2 Health conditions | Long-term health conditions | Long-term conditions | Asthma | Diabetes | Arthritis | Mental health condition
+3 Australian Defence Force service | ADF service | Military service | Defence service | Veterans | Served in the army
+3 Children born | How many children | Number of children ever born | Children
+3 Where you lived one year ago | Where you lived five years ago | Usual address one year ago | Address five years ago
+3 Internet | Internet access | Internet connection
+3 Employer | Business name | Workplace address
+3 Visitors | Visitors on census night | Who stayed overnight
+3 Sexual orientation | Gender identity | Sex characteristics | Variations of sex characteristics
+3 Student status | Full-time or part-time study | Type of school
+3 Year of arrival | Arrival year
+4 Field of study | Main field of study
+4 Landlord type | Rented from | Public housing
+4 Hours of unpaid domestic work
+6 Time Capsule | Census Time Capsule :: You can choose to have your named census form kept by the National Archives and released after 99 years, for future historians.
+x Phone number | Password | Bank account :: The census doesn't ask for these.

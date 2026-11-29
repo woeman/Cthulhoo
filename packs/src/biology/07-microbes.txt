@@ -1,0 +1,52 @@
+id: biology-microbes
+text: Name a microbe or tiny living thing you'd need a microscope to see.
+flavor: Put one drop of seawater under the microscope. Thousands of things swim in it. One of them looks back.
+rules: Any microorganism or tiny living thing (bacteria, viruses, fungi, algae, protists or tiny animals), by group or by name.
+section: Microbes and fungi
+---
+1 Bacteria | Bacterium | Germs | Germ | Bugs | Microbe | Microbes | Microorganism | Microorganisms
+1 Virus | Viruses
+1 Yeast | Yeasts | Baker's yeast | Brewer's yeast
+1 Mould | Mold | Moulds | Fungi | Fungus
+1 Plankton | Phytoplankton | Zooplankton
+1 Amoeba | Amoebas | Amoebae | Ameba
+2 Algae | Alga | Diatoms | Diatom | Green algae | Blue-green algae | Cyanobacteria
+2 E. coli | Escherichia coli | E coli
+2 Salmonella
+2 Paramecium | Paramecia | Slipper animalcule
+2 Tardigrade | Tardigrades | Water bear | Water bears | Moss piglet
+2 Streptococcus | Strep | Staphylococcus | Staph | Golden staph | MRSA
+2 Lactobacillus | Probiotics | Good bacteria | Gut bacteria | Bifidobacterium
+2 Euglena
+2 Dust mites | Dust mite | Mites | Mite | Demodex | Eyelash mites
+2 Protists | Protozoa | Protozoans | Protist
+2 Plasmodium | Malaria parasite
+2 Rotifers | Rotifer | Water flea | Daphnia | Copepods | Copepod
+2 Influenza | Flu virus | Coronavirus | COVID-19 | SARS-CoV-2 | Rhinovirus | Cold virus | HIV | Measles virus | COVID | Covid virus | Flu
+2 Penicillium | Aspergillus | Candida | Thrush
+2 Spores | Pollen | Pollen grains
+2 Archaea | Archaeon | Extremophiles | Extremophile
+2 Cells | Blood cells | Sperm | Red blood cells
+3 Volvox | Spirogyra | Chlamydomonas
+3 Giardia | Cryptosporidium | Trypanosome | Trypanosoma | Toxoplasma
+3 Bacillus | Bacilli | Cocci | Spirilla | Clostridium | C. diff | Listeria | Vibrio | Cholera | Helicobacter pylori | H. pylori
+3 Bacteriophage | Phage | Phages
+3 Foraminifera | Forams | Radiolarians | Coccolithophores | Dinoflagellates | Noctiluca
+3 Nematodes | Roundworms | Microscopic worms | C. elegans
+3 Slime mould | Slime mold | Physarum | Dictyostelium
+3 Mycoplasma | Rickettsia | Chlamydia | Legionella
+3 Prions | Prion :: Prions aren't alive, but they're tiny and infectious, so we'll allow it.
+3 Wolbachia | Mitochondria | Chloroplasts
+3 Stentor | Vorticella | Didinium | Ciliates
+3 Hydra | Gastrotrichs | Water mites
+3 Sourdough starter | Kombucha | SCOBY | Kefir grains
+3 Yersinia pestis | Plague bacterium | Anthrax | Tuberculosis bacterium | Mycobacterium | Plague | Black Death bacterium
+3 Deinococcus radiodurans | Conan the Bacterium | Deinococcus
+3 Mimivirus | Giant virus | Pandoravirus
+4 Pelagibacter | SAR11 | Prochlorococcus
+4 Loricifera | Mesozoa | Placozoa | Trichoplax
+4 Myxozoa | Myxobacteria
+4 Lokiarchaeota | Asgard archaea
+5 Halobacterium | Haloquadratum | Square bacteria
+6 Thiomargarita magnifica | Thiomargarita :: A bacterium found in Caribbean mangroves and described in 2022, up to 2 centimetres long: big enough to see without a microscope.
+x Ant | Grain of sand :: You can see those without a microscope (and sand isn't alive).

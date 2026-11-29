@@ -1,0 +1,2628 @@
+{
+ "id": "biology-crustaceans",
+ "text": "Name a crustacean.",
+ "category": "nature",
+ "flavor": "Armoured, many-legged and patient. Each time it sheds its shell, it comes back bigger.",
+ "rules": "Any crustacean, living or extinct, as a group or a single species: crabs, lobsters, prawns, krill, barnacles and the rest. Horseshoe crabs, sea spiders and molluscs don't count.",
+ "answers": [
+  {
+   "answer": "Crab",
+   "aliases": [
+    "True crab",
+    "Brachyuran",
+    "Kekda"
+   ],
+   "tier": 1,
+   "lore": "Crab-like bodies have evolved separately at least five times, a trend so common it has a name: carcinisation."
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Clawed lobster",
+    "True lobster",
+    "Homarus",
+    "Nephropidae",
+    "Nephropid"
+   ],
+   "tier": 1,
+   "lore": "Its blood is blue, coloured by copper rather than iron."
+  },
+  {
+   "answer": "Shrimp",
+   "aliases": [
+    "Ebi",
+    "Camarones",
+    "Camaron",
+    "Caridean",
+    "Jumbo shrimp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prawn",
+   "aliases": [
+    "Jhinga",
+    "Jheenga",
+    "Chingri",
+    "Udang",
+    "Gamba",
+    "Gambas",
+    "Penaeid",
+    "Penaeus",
+    "Penaeidae"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crayfish",
+   "aliases": [
+    "Crawfish",
+    "Crawdad",
+    "Crawdaddy",
+    "Mudbug",
+    "Freshwater crayfish",
+    "Freshwater lobster",
+    "Écrevisse",
+    "Cambarus",
+    "Procambarus",
+    "Cherax",
+    "Orconectes",
+    "Faxonius"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Krill",
+   "aliases": [
+    "Euphausiid",
+    "Euphausiacea"
+   ],
+   "tier": 1,
+   "lore": "The main food of the blue whale, the largest animal that has ever lived."
+  },
+  {
+   "answer": "Barnacle",
+   "aliases": [
+    "Cirripede",
+    "Cirripedia"
+   ],
+   "tier": 1,
+   "lore": "Charles Darwin spent eight years studying barnacles before he published On the Origin of Species."
+  },
+  {
+   "answer": "Woodlouse",
+   "aliases": [
+    "Woodlice",
+    "Slater",
+    "Sow bug",
+    "Chiggy pig",
+    "Cheesy bug",
+    "Cheeselog",
+    "Oniscidea",
+    "Granny grey",
+    "Gramersow",
+    "Grammersow",
+    "Chucky pig",
+    "Chisel pig",
+    "Wood pig",
+    "Wood bug",
+    "Butcher boy",
+    "Butchy boy",
+    "Boat-builder",
+    "Hog-louse",
+    "Potato bug"
+   ],
+   "tier": 1,
+   "openSecret": true,
+   "lore": "It has dozens of local names in Britain, among them cheesy bug, chiggy pig and slater.",
+   "lenient": [
+    {
+     "said": [
+      "Chiggy pig",
+      "Cheesy bug",
+      "Cheeselog",
+      "Granny grey",
+      "Gramersow",
+      "Grammersow",
+      "Chucky pig",
+      "Chisel pig",
+      "Wood pig",
+      "Butcher boy",
+      "Butchy boy",
+      "Boat-builder"
+     ],
+     "line": "One of the woodlouse's many local names. Nobody can agree on one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Hermit Crab",
+   "aliases": [
+    "Hermit",
+    "Common hermit crab",
+    "Pagurus",
+    "Pagurus bernhardus",
+    "Paguridae",
+    "Paguroidea"
+   ],
+   "tier": 1,
+   "lore": "When a bigger shell turns up, hermit crabs line up by size and swap, each moving into the next one up."
+  },
+  {
+   "answer": "King Crab",
+   "aliases": [
+    "Alaskan king crab",
+    "Alaska king crab",
+    "Lithodid",
+    "Paralithodes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Langoustine",
+   "aliases": [
+    "Norway lobster",
+    "Dublin Bay prawn",
+    "Scampi",
+    "Cigala",
+    "Nephrops",
+    "Nephrops norvegicus"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Scampi"
+     ],
+     "line": "Scampi is what happens to it in breadcrumbs. The deep counts the langoustine."
+    }
+   ]
+  },
+  {
+   "answer": "Spiny Lobster",
+   "aliases": [
+    "Rock lobster",
+    "Sea crayfish",
+    "Palinurid",
+    "Palinurus",
+    "Panulirus",
+    "Langosta",
+    "Langouste"
+   ],
+   "tier": 2,
+   "lore": "Migrates in long single-file lines along the seabed, each one touching the one in front."
+  },
+  {
+   "answer": "European Lobster",
+   "aliases": [
+    "Common lobster",
+    "Homard",
+    "Homarus gammarus",
+    "Bogavante"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "American Lobster",
+   "aliases": [
+    "Maine lobster",
+    "Atlantic lobster",
+    "Canadian lobster",
+    "Northern lobster",
+    "Homarus americanus"
+   ],
+   "tier": 2,
+   "lore": "The heaviest crustacean on record, a 20 kg giant caught off Nova Scotia in 1977."
+  },
+  {
+   "answer": "Spider Crab",
+   "aliases": [
+    "European spider crab",
+    "Spiny spider crab",
+    "Maja",
+    "Maja squinado",
+    "Majid",
+    "Majidae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japanese Spider Crab",
+   "aliases": [
+    "Giant spider crab",
+    "Taka-ashi-gani",
+    "Macrocheira",
+    "Macrocheira kaempferi"
+   ],
+   "tier": 2,
+   "lore": "Its legs can span about 3.7 m, the widest reach of any arthropod."
+  },
+  {
+   "answer": "Snow Crab",
+   "aliases": [
+    "Queen crab",
+    "Zuwaigani",
+    "Opilio",
+    "Chionoecetes opilio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Crab",
+   "aliases": [
+    "Atlantic blue crab",
+    "Chesapeake blue crab",
+    "Maryland blue crab",
+    "Soft-shell crab",
+    "Callinectes",
+    "Callinectes sapidus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dungeness Crab",
+   "aliases": [
+    "Dungeness",
+    "Metacarcinus magister",
+    "Cancer magister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brown Crab",
+   "aliases": [
+    "Edible crab",
+    "Cromer crab",
+    "Cancer pagurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shore Crab",
+   "aliases": [
+    "Green crab",
+    "European green crab",
+    "Common shore crab",
+    "Carcinus",
+    "Carcinus maenas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiddler Crab",
+   "aliases": [
+    "Fiddler",
+    "Uca"
+   ],
+   "tier": 2,
+   "lore": "The male waves one huge claw to court females. If he loses it, a new one grows on the same side, often as big but much weaker."
+  },
+  {
+   "answer": "Coconut Crab",
+   "aliases": [
+    "Robber crab",
+    "Palm thief",
+    "Birgus",
+    "Birgus latro"
+   ],
+   "tier": 2,
+   "lore": "The largest invertebrate that lives on land, with claws strong enough to crack open coconuts."
+  },
+  {
+   "answer": "Christmas Island Red Crab",
+   "aliases": [
+    "Christmas Island crab",
+    "Red crab",
+    "Gecarcoidea natalis",
+    "Christmas crab"
+   ],
+   "tier": 2,
+   "lore": "Each year tens of millions march from the forest to the sea to breed, and roads are closed to let them cross."
+  },
+  {
+   "answer": "Mantis Shrimp",
+   "aliases": [
+    "Stomatopod",
+    "Stomatopoda",
+    "Thumb splitter",
+    "Prawn killer",
+    "Shako",
+    "Squilla",
+    "Squilla mantis",
+    "Mantis prawn"
+   ],
+   "tier": 2,
+   "lore": "Its club strikes so fast that the water in front of it boils, and it can crack aquarium glass."
+  },
+  {
+   "answer": "Pistol Shrimp",
+   "aliases": [
+    "Snapping shrimp",
+    "Alpheus",
+    "Alpheid",
+    "Alpheidae"
+   ],
+   "tier": 2,
+   "lore": "Snaps its claw so fast that a bubble forms and bursts with a bang, briefly reaching thousands of degrees."
+  },
+  {
+   "answer": "Tiger Prawn",
+   "aliases": [
+    "Black tiger prawn",
+    "Giant tiger prawn",
+    "Tiger shrimp",
+    "Black tiger shrimp",
+    "Sugpo",
+    "Bagda chingri",
+    "Penaeus monodon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King Prawn",
+   "aliases": [
+    "King shrimp",
+    "Western king prawn",
+    "Eastern king prawn",
+    "Melicertus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brine Shrimp",
+   "aliases": [
+    "Sea monkey",
+    "Sea-Monkeys",
+    "Artemia",
+    "Artemia salina"
+   ],
+   "tier": 2,
+   "lore": "Sold to children as Sea-Monkeys since the 1960s. Their dried eggs can wait years before hatching."
+  },
+  {
+   "answer": "Tadpole Shrimp",
+   "aliases": [
+    "Triops",
+    "Shield shrimp",
+    "Notostracan",
+    "Notostraca",
+    "Triops cancriformis",
+    "Triops longicaudatus",
+    "Lepidurus"
+   ],
+   "tier": 2,
+   "lore": "Often called a living fossil, its kind is said to have barely changed in 200 million years."
+  },
+  {
+   "answer": "Water Flea",
+   "aliases": [
+    "Daphnia",
+    "Daphnia magna",
+    "Daphnia pulex",
+    "Cladoceran",
+    "Cladocera"
+   ],
+   "tier": 2,
+   "lore": "Females can make clones of themselves for generation after generation, with no males needed."
+  },
+  {
+   "answer": "Copepod",
+   "aliases": [
+    "Copepoda",
+    "Cyclopoid"
+   ],
+   "tier": 2,
+   "lore": "Tiny but countless, they may be the most numerous animals on Earth."
+  },
+  {
+   "answer": "Isopod",
+   "aliases": [
+    "Isopoda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant Isopod",
+   "aliases": [
+    "Giant deep-sea isopod",
+    "Bathynomus",
+    "Bathynomus giganteus",
+    "Bathynomus jamesi"
+   ],
+   "tier": 2,
+   "lore": "One in a Japanese aquarium went more than five years without eating."
+  },
+  {
+   "answer": "Pill Woodlouse",
+   "aliases": [
+    "Pill bug",
+    "Roly-poly",
+    "Rolly polly",
+    "Rollie pollie",
+    "Doodlebug",
+    "Armadillo bug",
+    "Common pill woodlouse",
+    "Armadillidium",
+    "Armadillidium vulgare",
+    "Roll up bug",
+    "Armadillidiidae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandhopper",
+   "aliases": [
+    "Beach hopper",
+    "Sand flea",
+    "Beach flea",
+    "Sea flea",
+    "Talitrid",
+    "Talitrus",
+    "Talitrus saltator",
+    "Orchestia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goose Barnacle",
+   "aliases": [
+    "Gooseneck barnacle",
+    "Percebes",
+    "Stalked barnacle",
+    "Lepas",
+    "Pollicipes",
+    "Pollicipes pollicipes"
+   ],
+   "tier": 2,
+   "lore": "A costly delicacy in Spain and Portugal, prised by hand from wave-battered rocks."
+  },
+  {
+   "answer": "Red King Crab",
+   "aliases": [
+    "Kamchatka crab",
+    "Russian king crab",
+    "Tarabagani",
+    "Paralithodes camtschaticus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stone Crab",
+   "aliases": [
+    "Florida stone crab",
+    "Menippe",
+    "Menippe mercenaria"
+   ],
+   "tier": 3,
+   "lore": "Fishers keep only the claws and put the crab back in the sea, where a lost claw can grow again."
+  },
+  {
+   "answer": "Mud Crab",
+   "aliases": [
+    "Mangrove crab",
+    "Giant mud crab",
+    "Scylla",
+    "Scylla serrata",
+    "Muddy",
+    "Muddie",
+    "Muddies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghost Crab",
+   "aliases": [
+    "Atlantic ghost crab",
+    "Horn-eyed ghost crab",
+    "Ocypode"
+   ],
+   "tier": 3,
+   "lore": "Some can growl at rivals by grinding teeth inside their stomachs."
+  },
+  {
+   "answer": "Sand Crab",
+   "aliases": [
+    "Mole crab",
+    "Emerita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Swimmer Crab",
+   "aliases": [
+    "Blue swimmer",
+    "Flower crab",
+    "Blue manna crab",
+    "Portunus pelagicus",
+    "Portunus armatus",
+    "Blue manna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Velvet Crab",
+   "aliases": [
+    "Velvet swimming crab",
+    "Devil crab",
+    "Necora",
+    "Necora puber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinese Mitten Crab",
+   "aliases": [
+    "Mitten crab",
+    "Hairy crab",
+    "Shanghai hairy crab",
+    "Eriocheir",
+    "Eriocheir sinensis"
+   ],
+   "tier": 3,
+   "lore": "A delicacy in Shanghai, but an invader in British rivers, where it burrows into the banks."
+  },
+  {
+   "answer": "Sally Lightfoot Crab",
+   "aliases": [
+    "Sally Lightfoot",
+    "Grapsus",
+    "Grapsus grapsus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pea Crab",
+   "aliases": [
+    "Oyster crab",
+    "Pinnotheres",
+    "Pinnotherid"
+   ],
+   "tier": 3,
+   "lore": "Lives inside the shells of living mussels and oysters."
+  },
+  {
+   "answer": "Decorator Crab",
+   "tier": 3,
+   "lore": "Sticks bits of seaweed and sponge onto its shell as camouflage."
+  },
+  {
+   "answer": "Yeti Crab",
+   "aliases": [
+    "Kiwa",
+    "Kiwa hirsuta",
+    "Kiwa puravida"
+   ],
+   "tier": 3,
+   "lore": "Found in 2005 at a deep-sea vent. It grows bacteria on its hairy arms, and is thought to eat them."
+  },
+  {
+   "answer": "Land Crab",
+   "aliases": [
+    "Blue land crab",
+    "Gecarcinid",
+    "Cardisoma",
+    "Cardisoma guanhumi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Land Hermit Crab",
+   "aliases": [
+    "Caribbean hermit crab",
+    "Purple pincher",
+    "Coenobita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soldier Crab",
+   "aliases": [
+    "Blue soldier crab",
+    "Mictyris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squat Lobster",
+   "aliases": [
+    "Galatheid",
+    "Galathea",
+    "Munida",
+    "Lobster krill",
+    "Langostino",
+    "Langostino lobster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slipper Lobster",
+   "aliases": [
+    "Shovel-nosed lobster",
+    "Flathead lobster",
+    "Spanish lobster",
+    "Scyllarid",
+    "Scyllarides",
+    "Bug"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Bug"
+     ],
+     "line": "A bug at the fish market, a slipper lobster at the bottom of the sea. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Moreton Bay Bug",
+   "aliases": [
+    "Bay bug",
+    "Bay lobster",
+    "Thenus",
+    "Thenus orientalis",
+    "Moreton bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balmain Bug",
+   "aliases": [
+    "Ibacus",
+    "Ibacus peronii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Lobster",
+   "tier": 3,
+   "lore": "A genetic quirk turns about one lobster in two million bright blue, by a common estimate."
+  },
+  {
+   "answer": "Signal Crayfish",
+   "aliases": [
+    "American signal crayfish",
+    "Pacifastacus",
+    "Pacifastacus leniusculus"
+   ],
+   "tier": 3,
+   "lore": "Brought to Britain for farming in the 1970s, it escaped and spread a plague deadly to native crayfish."
+  },
+  {
+   "answer": "White-clawed Crayfish",
+   "aliases": [
+    "Atlantic stream crayfish",
+    "Native crayfish",
+    "Austropotamobius",
+    "Austropotamobius pallipes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Swamp Crayfish",
+   "aliases": [
+    "Louisiana crayfish",
+    "Louisiana crawfish",
+    "Cajun crawfish",
+    "Red swamp crawfish",
+    "Procambarus clarkii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marbled Crayfish",
+   "aliases": [
+    "Marmorkrebs",
+    "Procambarus virginalis"
+   ],
+   "tier": 3,
+   "lore": "Every one is a female clone. The species seems to have arisen in the aquarium trade in the 1990s."
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbie",
+    "Common yabby",
+    "Cherax destructor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marron",
+   "aliases": [
+    "Cherax cainii",
+    "Cherax tenuimanus",
+    "Hairy marron",
+    "Smooth marron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tasmanian Giant Freshwater Crayfish",
+   "aliases": [
+    "Giant freshwater crayfish",
+    "Tasmanian giant crayfish",
+    "Astacopsis",
+    "Astacopsis gouldi",
+    "Tassie giant crayfish",
+    "Tassie giant freshwater crayfish"
+   ],
+   "tier": 3,
+   "lore": "The largest freshwater invertebrate in the world. Old ones can weigh several kilograms."
+  },
+  {
+   "answer": "Peacock Mantis Shrimp",
+   "aliases": [
+    "Harlequin mantis shrimp",
+    "Clown mantis shrimp",
+    "Odontodactylus",
+    "Odontodactylus scyllarus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleaner Shrimp",
+   "aliases": [
+    "Lysmata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghost Shrimp",
+   "aliases": [
+    "Glass shrimp",
+    "Burrowing ghost shrimp",
+    "Callianassa",
+    "Nipper",
+    "Pink nipper",
+    "Ghost nipper",
+    "Bass yabby",
+    "Trypaea",
+    "Trypaea australiensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cherry Shrimp",
+   "aliases": [
+    "Red cherry shrimp",
+    "Neocaridina",
+    "Neocaridina davidi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amano Shrimp",
+   "aliases": [
+    "Yamato shrimp",
+    "Caridina multidentata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banana Prawn",
+   "aliases": [
+    "Fenneropenaeus merguiensis",
+    "Penaeus merguiensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whiteleg Shrimp",
+   "aliases": [
+    "Whiteleg prawn",
+    "Pacific white shrimp",
+    "White shrimp",
+    "Vannamei",
+    "Litopenaeus vannamei",
+    "Penaeus vannamei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brown Shrimp",
+   "aliases": [
+    "Common shrimp",
+    "Sand shrimp",
+    "Morecambe Bay shrimp",
+    "Crangon",
+    "Crangon crangon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northern Prawn",
+   "aliases": [
+    "Northern shrimp",
+    "Cold-water prawn",
+    "Cold-water shrimp",
+    "Greenland prawn",
+    "Amaebi",
+    "Sweet shrimp",
+    "Pandalus borealis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spot Prawn",
+   "aliases": [
+    "Spot shrimp",
+    "Pandalus platyceros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant Freshwater Prawn",
+   "aliases": [
+    "Giant river prawn",
+    "Malaysian prawn",
+    "Golda chingri",
+    "Macrobrachium",
+    "Macrobrachium rosenbergii",
+    "Freshwater prawn",
+    "River prawn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skeleton Shrimp",
+   "aliases": [
+    "Caprellid",
+    "Caprella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fairy Shrimp",
+   "aliases": [
+    "Anostracan",
+    "Anostraca",
+    "Streptocephalus",
+    "Branchinecta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ostracod",
+   "aliases": [
+    "Ostracode",
+    "Ostracoda",
+    "Seed shrimp",
+    "Mussel shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antarctic Krill",
+   "aliases": [
+    "Euphausia superba"
+   ],
+   "tier": 3,
+   "lore": "All together they may outweigh any other wild animal species on Earth."
+  },
+  {
+   "answer": "Amphipod",
+   "aliases": [
+    "Amphipoda",
+    "Scud",
+    "Side-swimmer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freshwater Shrimp",
+   "aliases": [
+    "Freshwater scud",
+    "Gammarus",
+    "Gammarus pulex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclops",
+   "tier": 3,
+   "lore": "A tiny copepod named after the one-eyed giant, for its single eye."
+  },
+  {
+   "answer": "Sea Louse",
+   "aliases": [
+    "Sea lice",
+    "Salmon louse",
+    "Salmon lice",
+    "Lepeophtheirus",
+    "Lepeophtheirus salmonis",
+    "Caligus",
+    "Louse",
+    "Lice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acorn Barnacle",
+   "aliases": [
+    "Rock barnacle",
+    "Balanus",
+    "Semibalanus",
+    "Semibalanus balanoides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea Slater",
+   "aliases": [
+    "Wharf roach",
+    "Sea roach",
+    "Sea cockroach",
+    "Rock louse",
+    "Rock slater",
+    "Ligia",
+    "Ligia oceanica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tongue-eating Louse",
+   "aliases": [
+    "Tongue-eating isopod",
+    "Tongue biter",
+    "Cymothoa",
+    "Cymothoa exigua"
+   ],
+   "tier": 3,
+   "lore": "Eats a fish's tongue, then clings on in its place and serves as the tongue for the rest of the fish's life."
+  },
+  {
+   "answer": "Decapod",
+   "aliases": [
+    "Decapoda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue King Crab",
+   "aliases": [
+    "Paralithodes platypus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden King Crab",
+   "aliases": [
+    "Brown king crab",
+    "Lithodes aequispinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tanner Crab",
+   "aliases": [
+    "Bairdi",
+    "Chionoecetes",
+    "Chionoecetes bairdi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swimming Crab",
+   "aliases": [
+    "Portunid",
+    "Portunus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Porcelain Crab",
+   "aliases": [
+    "Porcellanid",
+    "Petrolisthes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sponge Crab",
+   "aliases": [
+    "Dromiid",
+    "Dromia",
+    "Dromiidae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boxer Crab",
+   "aliases": [
+    "Pom-pom crab",
+    "Lybia",
+    "Lybia tessellata"
+   ],
+   "tier": 4,
+   "lore": "Carries a tiny sea anemone in each claw and waves them at attackers like pom-poms."
+  },
+  {
+   "answer": "Box Crab",
+   "aliases": [
+    "Shame-faced crab",
+    "Calappa",
+    "Calappid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arrow Crab",
+   "aliases": [
+    "Stenorhynchus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spanner Crab",
+   "aliases": [
+    "Frog crab",
+    "Red frog crab",
+    "Ranina",
+    "Ranina ranina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sand Bubbler Crab",
+   "aliases": [
+    "Sand bubbler",
+    "Scopimera",
+    "Dotilla",
+    "Bubbler crab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vampire Crab",
+   "aliases": [
+    "Geosesarma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rainbow Crab",
+   "aliases": [
+    "Cardisoma armatum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Halloween Crab",
+   "aliases": [
+    "Halloween moon crab",
+    "Moon crab",
+    "Gecarcinus quadratus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freshwater Crab",
+   "aliases": [
+    "River crab",
+    "Potamon",
+    "Potamonautes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kelp Crab",
+   "aliases": [
+    "Pugettia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lady Crab",
+   "aliases": [
+    "Calico crab",
+    "Ovalipes",
+    "Ovalipes ocellatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jonah Crab",
+   "aliases": [
+    "Cancer borealis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock Crab",
+   "aliases": [
+    "Atlantic rock crab",
+    "Peekytoe",
+    "Peekytoe crab",
+    "Red rock crab",
+    "Pacific rock crab",
+    "Cancer irroratus",
+    "Cancer productus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Shore Crab",
+   "aliases": [
+    "Japanese shore crab",
+    "Hemigrapsus sanguineus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pelagic Red Crab",
+   "aliases": [
+    "Tuna crab",
+    "Pleuroncodes planipes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cancer",
+   "tier": 4
+  },
+  {
+   "answer": "European Spiny Lobster",
+   "aliases": [
+    "Common spiny lobster",
+    "Palinurus elephas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Argentine Red Shrimp",
+   "aliases": [
+    "Argentinian red shrimp",
+    "Argentinian prawn",
+    "Pleoticus muelleri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Painted Spiny Lobster",
+   "aliases": [
+    "Painted rock lobster",
+    "Panulirus versicolor",
+    "Painted crayfish",
+    "Painted cray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caribbean Spiny Lobster",
+   "aliases": [
+    "Florida lobster",
+    "Bahamian lobster",
+    "Panulirus argus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "California Spiny Lobster",
+   "aliases": [
+    "Californian spiny lobster",
+    "Panulirus interruptus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ornate Rock Lobster",
+   "aliases": [
+    "Tropical rock lobster",
+    "Ornate spiny lobster",
+    "Panulirus ornatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Rock Lobster",
+   "aliases": [
+    "Red rock lobster",
+    "Tasmanian rock lobster",
+    "Jasus",
+    "Jasus edwardsii",
+    "Tassie lobster",
+    "Tassie rock lobster",
+    "Tassie cray"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Rock Lobster",
+   "aliases": [
+    "Western crayfish",
+    "Panulirus cygnus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Noble Crayfish",
+   "aliases": [
+    "European crayfish",
+    "Broad-fingered crayfish",
+    "Astacus",
+    "Astacus astacus"
+   ],
+   "tier": 4,
+   "lore": "The traditional star of Sweden's late-summer crayfish parties."
+  },
+  {
+   "answer": "Narrow-clawed Crayfish",
+   "aliases": [
+    "Turkish crayfish",
+    "Galician crayfish",
+    "Danube crayfish",
+    "Astacus leptodactylus",
+    "Pontastacus leptodactylus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Redclaw",
+   "aliases": [
+    "Red claw crayfish",
+    "Australian redclaw",
+    "Cherax quadricarinatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murray Crayfish",
+   "aliases": [
+    "Murray cray",
+    "Euastacus armatus",
+    "Murray River crayfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rusty Crayfish",
+   "aliases": [
+    "Faxonius rusticus",
+    "Orconectes rusticus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Electric Blue Crayfish",
+   "aliases": [
+    "Blue crayfish",
+    "Florida blue crayfish",
+    "Procambarus alleni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Koura",
+   "aliases": [
+    "New Zealand crayfish",
+    "Paranephrops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crystal Red Shrimp",
+   "aliases": [
+    "Crystal shrimp",
+    "Bee shrimp",
+    "Caridina cantonensis",
+    "Caridina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bamboo Shrimp",
+   "aliases": [
+    "Wood shrimp",
+    "Atyopsis",
+    "Fan shrimp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peppermint Shrimp",
+   "aliases": [
+    "Lysmata wurdemanni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blood Red Shrimp",
+   "aliases": [
+    "Fire shrimp",
+    "Lysmata debelius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coral Banded Shrimp",
+   "aliases": [
+    "Banded coral shrimp",
+    "Boxer shrimp",
+    "Stenopus",
+    "Stenopus hispidus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin Shrimp",
+   "aliases": [
+    "Hymenocera",
+    "Hymenocera picta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skunk Cleaner Shrimp",
+   "aliases": [
+    "Skunk shrimp",
+    "Lysmata amboinensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kuruma Prawn",
+   "aliases": [
+    "Japanese tiger prawn",
+    "Kuruma ebi",
+    "Kuruma shrimp",
+    "Marsupenaeus japonicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Botan Shrimp",
+   "aliases": [
+    "Botan ebi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rock Shrimp",
+   "aliases": [
+    "Sicyonia",
+    "Sicyonia brevirostris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grass Shrimp",
+   "aliases": [
+    "Palaemonetes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Prawn",
+   "aliases": [
+    "Palaemon",
+    "Palaemon serratus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pink Shrimp",
+   "aliases": [
+    "Pink prawn",
+    "Aesop shrimp",
+    "Pandalus montagui"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mud Shrimp",
+   "aliases": [
+    "Upogebia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mysid",
+   "aliases": [
+    "Opossum shrimp",
+    "Mysis",
+    "Mysis shrimp",
+    "Mysida"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clam Shrimp",
+   "aliases": [
+    "Conchostracan",
+    "Spinicaudata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea Firefly",
+   "aliases": [
+    "Umi-hotaru",
+    "Vargula",
+    "Vargula hilgendorfii",
+    "Cypridina"
+   ],
+   "tier": 4,
+   "lore": "A glowing ostracod. Japanese soldiers in the Second World War are said to have used dried ones as a dim light."
+  },
+  {
+   "answer": "Calanus",
+   "aliases": [
+    "Calanoid",
+    "Calanus finmarchicus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anchor Worm",
+   "aliases": [
+    "Lernaea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fish Louse",
+   "aliases": [
+    "Fish lice",
+    "Carp louse",
+    "Branchiuran",
+    "Argulus",
+    "Carp lice"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whale Louse",
+   "aliases": [
+    "Whale lice",
+    "Cyamid",
+    "Cyamus",
+    "Cyamidae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phronima",
+   "aliases": [
+    "Pram bug",
+    "Phronima sedentaria"
+   ],
+   "tier": 4,
+   "lore": "Hollows out a jelly-like salp and lives inside it like a barrel. It is said to have inspired the creature in Alien."
+  },
+  {
+   "answer": "Whale Barnacle",
+   "aliases": [
+    "Coronula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Barnacle",
+   "aliases": [
+    "Picoroco",
+    "Austromegabalanus psittacus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sacculina",
+   "aliases": [
+    "Parasitic barnacle",
+    "Rhizocephalan",
+    "Rhizocephala",
+    "Sacculina carcini"
+   ],
+   "tier": 4,
+   "lore": "A barnacle that invades a crab, castrates it, and makes it care for the barnacle's eggs as if they were its own."
+  },
+  {
+   "answer": "Water Louse",
+   "aliases": [
+    "Water slater",
+    "Hog slater",
+    "Aquatic sow bug",
+    "Asellus",
+    "Asellus aquaticus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gribble",
+   "aliases": [
+    "Limnoria"
+   ],
+   "tier": 4,
+   "lore": "Tunnels into wooden piers and pilings, eating the wood as it goes."
+  },
+  {
+   "answer": "Rubber Ducky Isopod",
+   "aliases": [
+    "Rubber ducky",
+    "Cubaris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Branchiopod",
+   "aliases": [
+    "Branchiopoda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malacostracan",
+   "aliases": [
+    "Malacostraca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "School Prawn",
+   "aliases": [
+    "Metapenaeus macleayi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian giant crab",
+   "aliases": [
+    "Giant crab",
+    "Giant Tasmanian crab",
+    "Tasmanian king crab",
+    "Giant deepwater crab",
+    "Australian giant crab",
+    "Pseudocarcinus",
+    "Pseudocarcinus gigas"
+   ],
+   "tier": 4,
+   "lore": "One of the heaviest crabs on Earth, at up to 13 kilograms. It lives deep off southern Australia, where the shelf drops away."
+  },
+  {
+   "answer": "Brown Tiger Prawn",
+   "aliases": [
+    "Brown tiger",
+    "Penaeus esculentus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern King Crab",
+   "aliases": [
+    "Centolla",
+    "Lithodes santolla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coral Crab",
+   "aliases": [
+    "Guard crab",
+    "Trapezia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Crab",
+   "aliases": [
+    "Zebrida",
+    "Zebrida adamsii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Purple Shore Crab",
+   "aliases": [
+    "Hemigrapsus nudus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Masked Crab",
+   "aliases": [
+    "Corystes",
+    "Corystes cassivelaunus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emerald Crab",
+   "aliases": [
+    "Mithraculus",
+    "Mithraculus sculptus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thai Micro Crab",
+   "aliases": [
+    "Limnopilos naiyanetri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-clawed Crab",
+   "aliases": [
+    "Red claw crab",
+    "Perisesarma bidens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Rock Lobster",
+   "aliases": [
+    "Green rock lobster",
+    "Sagmariasus verreauxi",
+    "Packhorse lobster",
+    "Packhorse crayfish",
+    "Green crayfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Rock Lobster",
+   "aliases": [
+    "West Coast rock lobster",
+    "Jasus lalandii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mediterranean Slipper Lobster",
+   "aliases": [
+    "Scyllarides latus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Furry Lobster",
+   "aliases": [
+    "Coral lobster",
+    "Palinurellus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mud Lobster",
+   "aliases": [
+    "Thalassina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blind Lobster",
+   "aliases": [
+    "Deep-sea blind lobster",
+    "Polychelid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reef Lobster",
+   "aliases": [
+    "Enoplometopus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lobsterette",
+   "aliases": [
+    "Nephropsis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spiny-cheek Crayfish",
+   "aliases": [
+    "Faxonius limosus",
+    "Orconectes limosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Virile Crayfish",
+   "aliases": [
+    "Northern crayfish",
+    "Faxonius virilis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cave Crayfish",
+   "tier": 5
+  },
+  {
+   "answer": "Spiny Crayfish",
+   "aliases": [
+    "Euastacus",
+    "Spiny cray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Crayfish",
+   "aliases": [
+    "Mexican dwarf crayfish",
+    "Cambarellus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vampire Shrimp",
+   "aliases": [
+    "Viper shrimp",
+    "African fan shrimp",
+    "Atya gabonensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bumblebee Shrimp",
+   "aliases": [
+    "Gnathophyllum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sexy Shrimp",
+   "aliases": [
+    "Squat anemone shrimp",
+    "Thor amboinensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emperor Shrimp",
+   "aliases": [
+    "Zenopontonia rex",
+    "Periclimenes imperator"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Royal Red Shrimp",
+   "aliases": [
+    "Pleoticus robustus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sakura Shrimp",
+   "aliases": [
+    "Sakura ebi",
+    "Sergia lucens",
+    "Lucensosergia lucens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Krill",
+   "aliases": [
+    "Meganyctiphanes norvegica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigantocypris",
+   "tier": 5
+  },
+  {
+   "answer": "Pennella",
+   "aliases": [
+    "Pennella balaenoptera",
+    "Pennella balaenopterae"
+   ],
+   "tier": 5,
+   "lore": "The largest copepod, growing to about 30 cm with its head buried in a whale's blubber."
+  },
+  {
+   "answer": "Supergiant Amphipod",
+   "aliases": [
+    "Alicella",
+    "Alicella gigantea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hirondellea gigas",
+   "tier": 5
+  },
+  {
+   "answer": "Corophium",
+   "aliases": [
+    "Corophium volutator"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turtle Barnacle",
+   "aliases": [
+    "Chelonibia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Remipede",
+   "aliases": [
+    "Remipedia",
+    "Speleonectes"
+   ],
+   "tier": 5,
+   "lore": "Blind and venomous, it lives in flooded sea caves and was first found in 1979."
+  },
+  {
+   "answer": "Cephalocarid",
+   "aliases": [
+    "Horseshoe shrimp",
+    "Cephalocarida",
+    "Hutchinsoniella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tantulocarid",
+   "aliases": [
+    "Tantulocarida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mystacocarid",
+   "aliases": [
+    "Mystacocarida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leptostracan",
+   "aliases": [
+    "Leptostraca",
+    "Nebalia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cumacean",
+   "aliases": [
+    "Hooded shrimp",
+    "Cumacea",
+    "Comma shrimp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tanaid",
+   "aliases": [
+    "Tanaidacean",
+    "Tanaidacea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tongue Worm",
+   "aliases": [
+    "Pentastomid",
+    "Pentastomida",
+    "Linguatula"
+   ],
+   "tier": 5,
+   "lore": "Despite its name and looks, a crustacean. It lives in the lungs and airways of reptiles, dogs and other animals."
+  },
+  {
+   "answer": "Anomuran",
+   "aliases": [
+    "Anomura"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harpacticoid",
+   "aliases": [
+    "Harpacticoida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Rough Woodlouse",
+   "aliases": [
+    "Rough woodlouse",
+    "Porcellio",
+    "Porcellio scaber"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Shiny Woodlouse",
+   "aliases": [
+    "Shiny woodlouse",
+    "Oniscus",
+    "Oniscus asellus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Striped Woodlouse",
+   "aliases": [
+    "Striped woodlouse",
+    "Philoscia muscorum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rosy Woodlouse",
+   "aliases": [
+    "Androniscus dentiger"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ant Woodlouse",
+   "aliases": [
+    "Platyarthrus hoffmannseggii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dairy Cow Isopod",
+   "aliases": [
+    "Porcellio laevis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Isopod",
+   "aliases": [
+    "Armadillidium maculatum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Antarctic Giant Isopod",
+   "aliases": [
+    "Glyptonotus",
+    "Glyptonotus antarcticus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bathynomus vaderi",
+   "tier": 5,
+   "lore": "Described in 2025 from the South China Sea off Vietnam, and named after Darth Vader, whose helmet its head resembles."
+  },
+  {
+   "answer": "Bopyrid",
+   "aliases": [
+    "Bopyridae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Callichimaera",
+   "aliases": [
+    "Callichimaera perplexa"
+   ],
+   "tier": 5,
+   "lore": "A 95-million-year-old crab described in 2019, with big eyes and paddle legs. Scientists called it the platypus of crabs."
+  },
+  {
+   "answer": "Horsehair Crab",
+   "aliases": [
+    "Kegani",
+    "Erimacrus isenbeckii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic White Shrimp",
+   "aliases": [
+    "Gulf white shrimp",
+    "Gulf shrimp",
+    "Litopenaeus setiferus",
+    "Penaeus setiferus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian White Prawn",
+   "aliases": [
+    "Fenneropenaeus indicus",
+    "Penaeus indicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chinese White Shrimp",
+   "aliases": [
+    "Fleshy prawn",
+    "Fenneropenaeus chinensis",
+    "Penaeus chinensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carabinero",
+   "aliases": [
+    "Carabineros",
+    "Scarlet prawn",
+    "Scarlet shrimp",
+    "Aristaeopsis edwardsiana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gamba Roja",
+   "aliases": [
+    "Blue and red shrimp",
+    "Aristeus antennatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paste Shrimp",
+   "aliases": [
+    "Akiami",
+    "Acetes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cave Shrimp",
+   "aliases": [
+    "Palaemonias",
+    "Troglocaris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vent Shrimp",
+   "aliases": [
+    "Eyeless shrimp",
+    "Rimicaris",
+    "Rimicaris exoculata"
+   ],
+   "tier": 5,
+   "lore": "Swarms around scalding deep-sea vents. It has no proper eyes, only a light-sensing patch on its back."
+  },
+  {
+   "answer": "Anemone Shrimp",
+   "aliases": [
+    "Periclimenes",
+    "Holthuis's shrimp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Camel Shrimp",
+   "aliases": [
+    "Dancing shrimp",
+    "Hinge-beak shrimp",
+    "Rhynchocinetes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Mantis Shrimp",
+   "aliases": [
+    "Lysiosquillina",
+    "Lysiosquillina maculata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Spiny Lobster",
+   "aliases": [
+    "Ise ebi",
+    "Panulirus japonicus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calico Crayfish",
+   "aliases": [
+    "Faxonius immunis",
+    "Orconectes immunis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maxillopod",
+   "aliases": [
+    "Maxillopoda"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peracarid",
+   "aliases": [
+    "Peracarida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gazami Crab",
+   "aliases": [
+    "Japanese blue crab",
+    "Horse crab",
+    "Portunus trituberculatus",
+    "Gazami"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eocarcinus",
+   "aliases": [
+    "Eocarcinus praecursor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gilgie",
+   "aliases": [
+    "Gilgies",
+    "Cherax quinquecarinatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Koonac",
+   "aliases": [
+    "Cherax preissii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Endeavour Prawn",
+   "aliases": [
+    "Metapenaeus endeavouri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greasyback Prawn",
+   "aliases": [
+    "Metapenaeus bennettae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paddle Crab",
+   "aliases": [
+    "Ovalipes catharus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lamington Blue Crayfish",
+   "aliases": [
+    "Lamington spiny crayfish",
+    "Euastacus sulcatus",
+    "Blue spiny crayfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strawberry Hermit Crab",
+   "aliases": [
+    "Coenobita perlatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ecuadorian Hermit Crab",
+   "aliases": [
+    "Coenobita compressus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Three-spot Swimming Crab",
+   "aliases": [
+    "Three-spotted crab",
+    "Portunus sanguinolentus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crucifix Crab",
+   "aliases": [
+    "Charybdis feriata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep-sea Red Crab",
+   "aliases": [
+    "Chaceon quinquedens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden Crab",
+   "aliases": [
+    "Chaceon fenneri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marsh Crab",
+   "aliases": [
+    "Sesarma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spiny Water Flea",
+   "aliases": [
+    "Bythotrephes longimanus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Mountain Shrimp",
+   "aliases": [
+    "Anaspides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Krill",
+   "aliases": [
+    "Euphausia pacifica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice Krill",
+   "aliases": [
+    "Crystal krill",
+    "Euphausia crystallorophias"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gill Louse",
+   "aliases": [
+    "Salmincola"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hyperiid",
+   "aliases": [
+    "Hyperiid amphipod",
+    "Hyperiidea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eurythenes gryllus",
+   "tier": 5
+  },
+  {
+   "answer": "Volcano Barnacle",
+   "aliases": [
+    "Tetraclita"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Star Barnacle",
+   "aliases": [
+    "Chthamalus",
+    "Chthamalus stellatus",
+    "Chthamalus montagui"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dulcibella camanchaca",
+   "tier": 5,
+   "lore": "A hunting amphipod described in 2024 from nearly 8 km down in the Atacama Trench. Its species name is an Andean word for darkness."
+  },
+  {
+   "answer": "Royal red prawn",
+   "aliases": [
+    "Royal red",
+    "Haliporoides sibogae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hoff Crab",
+   "aliases": [
+    "Kiwa tyleri"
+   ],
+   "tier": 6,
+   "lore": "A yeti crab of Antarctic deep-sea vents, nicknamed after David Hasselhoff for its hairy chest."
+  },
+  {
+   "answer": "Eurythenes plasticus",
+   "tier": 6,
+   "lore": "Described in 2020 from the Mariana Trench and named for the plastic already found in its gut."
+  },
+  {
+   "answer": "Ommatokoita",
+   "aliases": [
+    "Ommatokoita elongata",
+    "Greenland shark copepod",
+    "Shark eye copepod"
+   ],
+   "tier": 6,
+   "lore": "A copepod that hangs from the eyes of Greenland sharks, often scarring them half-blind."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Crustacean",
+   "aliases": [
+    "Crustacea"
+   ],
+   "reason": "That's the question. Which one?"
+  },
+  {
+   "answer": "Shellfish",
+   "aliases": [
+    "Seafood"
+   ],
+   "reason": "That covers molluscs too. Which crustacean?"
+  },
+  {
+   "answer": "Arthropod",
+   "aliases": [
+    "Arthropoda"
+   ],
+   "reason": "That covers insects and spiders too. Which crustacean?"
+  },
+  {
+   "answer": "Horseshoe crab",
+   "aliases": [
+    "Atlantic horseshoe crab",
+    "Limulus",
+    "Tachypleus"
+   ],
+   "reason": "Closer to spiders and scorpions than to any crab."
+  },
+  {
+   "answer": "Sea spider",
+   "aliases": [
+    "Pycnogonid",
+    "Pycnogonida"
+   ],
+   "reason": "Not a crustacean, but a distant cousin of spiders."
+  },
+  {
+   "answer": "Trilobite",
+   "reason": "An extinct arthropod of its own, not a crustacean."
+  },
+  {
+   "answer": "Sea scorpion",
+   "aliases": [
+    "Eurypterid"
+   ],
+   "reason": "An extinct cousin of scorpions, not a crustacean."
+  },
+  {
+   "answer": "Anomalocaris",
+   "reason": "An ancient sea predator of its own, not a crustacean."
+  },
+  {
+   "answer": "Molluscs",
+   "aliases": [
+    "Mollusk",
+    "Oysters",
+    "Mussels",
+    "Clams",
+    "Scallops",
+    "Cockles",
+    "Whelks",
+    "Winkles",
+    "Periwinkles",
+    "Snails",
+    "Sea snail",
+    "Slugs",
+    "Sea slug",
+    "Squids",
+    "Octopus",
+    "Cuttlefish",
+    "Abalone",
+    "Conch",
+    "Limpets",
+    "Nautilus",
+    "Pipis",
+    "Pippies"
+   ],
+   "reason": "A mollusc, not a crustacean."
+  },
+  {
+   "answer": "Starfish",
+   "aliases": [
+    "Sea star",
+    "Sea urchin",
+    "Sea cucumber",
+    "Brittle star",
+    "Sand dollar"
+   ],
+   "reason": "An echinoderm, not a crustacean."
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Coral",
+    "Sea anemone",
+    "Anemone"
+   ],
+   "reason": "A cnidarian, not a crustacean."
+  },
+  {
+   "answer": "Crab louse",
+   "aliases": [
+    "Crab lice",
+    "Pubic louse",
+    "Pubic lice"
+   ],
+   "reason": "An insect, not a crustacean, whatever its name."
+  },
+  {
+   "answer": "Head louse",
+   "aliases": [
+    "Head lice",
+    "Body louse"
+   ],
+   "reason": "An insect, not a crustacean."
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Silverfish",
+    "Earwig",
+    "Beetle",
+    "Water boatman",
+    "Lobster moth",
+    "Flea"
+   ],
+   "reason": "An insect, not a crustacean."
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Spider",
+    "Tick",
+    "Mite"
+   ],
+   "reason": "An arachnid, not a crustacean."
+  },
+  {
+   "answer": "Crab spider",
+   "reason": "A spider that scuttles like a crab, not a crustacean."
+  },
+  {
+   "answer": "Millipede",
+   "aliases": [
+    "Centipede",
+    "Pill millipede"
+   ],
+   "reason": "A myriapod, not a crustacean, though it looks the part."
+  },
+  {
+   "answer": "Tardigrade",
+   "aliases": [
+    "Water bear",
+    "Moss piglet"
+   ],
+   "reason": "Tardigrades, or water bears, are animals of their own, not crustaceans."
+  },
+  {
+   "answer": "Earthworm",
+   "aliases": [
+    "Worm",
+    "Lugworm",
+    "Ragworm",
+    "Bristle worm",
+    "Tubeworm",
+    "Leech"
+   ],
+   "reason": "A worm, not a crustacean."
+  },
+  {
+   "answer": "Plankton",
+   "aliases": [
+    "Zooplankton"
+   ],
+   "reason": "A way of life shared by many kinds of drifter. Name one."
+  },
+  {
+   "answer": "Barnacle goose",
+   "reason": "A goose, named after the barnacles it was once thought to hatch from."
+  },
+  {
+   "answer": "Crab sticks",
+   "aliases": [
+    "Seafood sticks",
+    "Surimi",
+    "Kanikama",
+    "Imitation crab"
+   ],
+   "reason": "Made mostly from white fish, not crab."
+  },
+  {
+   "answer": "Lobster thermidor",
+   "aliases": [
+    "Lobster bisque",
+    "Lobster rolls",
+    "Crab cake",
+    "Prawn cocktail",
+    "Shrimp cocktail",
+    "Prawn crackers",
+    "Crab rangoon",
+    "Shrimp scampi",
+    "Potted shrimps",
+    "Popcorn shrimp",
+    "Scampi and chips",
+    "Chilli crab",
+    "Chili crab"
+   ],
+   "reason": "A dish, not an animal. Name what goes into it."
+  },
+  {
+   "answer": "Mr Krabs",
+   "aliases": [
+    "Eugene Krabs",
+    "Sebastian",
+    "Tamatoa",
+    "Larry the Lobster",
+    "Zoidberg",
+    "Pinchy"
+   ],
+   "reason": "A cartoon character, not a species. Name a real one."
+  },
+  {
+   "answer": "Krabby",
+   "aliases": [
+    "Kingler",
+    "Corphish",
+    "Crawdaunt",
+    "Clauncher",
+    "Clawitzer",
+    "Crabrawler",
+    "Crabominable",
+    "Dwebble",
+    "Crustle",
+    "Binacles",
+    "Barbaracle",
+    "Klawf",
+    "Kabuto",
+    "Kabutops",
+    "Wimpod",
+    "Golisopod"
+   ],
+   "reason": "A Pokémon, not a crustacean of this world."
+  },
+  {
+   "answer": "Crab Nebula",
+   "reason": "A cloud in space, not a crustacean."
+  },
+  {
+   "answer": "Crab apple",
+   "aliases": [
+    "Crabgrass"
+   ],
+   "reason": "A plant, not a crustacean."
+  },
+  {
+   "answer": "Mi-go",
+   "aliases": [
+    "Fungi from Yuggoth"
+   ],
+   "reason": "A creature from H. P. Lovecraft's stories, not a real crustacean."
+  },
+  {
+   "answer": "Woodlouse spider",
+   "aliases": [
+    "Woodlouse hunter",
+    "Dysdera crocata"
+   ],
+   "reason": "A spider that hunts woodlice, not a crustacean."
+  }
+ ],
+ "section": "Animals"
+}

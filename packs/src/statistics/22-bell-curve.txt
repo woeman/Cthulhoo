@@ -1,0 +1,47 @@
+id: statistics-bell-curve
+text: Name something that roughly follows a bell curve (a normal distribution).
+flavor: Measure the height of every diver who comes back. The curve is a perfect bell. Ask who didn't come back.
+rules: Any measurement that tends to bunch around an average with fewer values at the extremes, or a tool that shows a bell curve.
+section: Averages and spread
+---
+1 Height | Heights | Human height | Adult height | How tall people are | Heights of people | People's heights
+1 Test scores | Exam results | Marks | Test results | Grades | NAPLAN scores
+1 IQ | IQ scores | Intelligence | Intelligence scores
+1 Weight | Weights | Body weight
+1 Birth weight | Baby weight | Newborn weight | Baby length
+1 Shoe size | Shoe sizes | Foot size | Foot length
+2 Blood pressure | Heart rate | Resting heart rate | Body temperature | Cholesterol
+2 Measurement errors | Errors | Random errors | Measurement error
+2 Reaction times | Reaction time
+2 Dice totals | Sum of two dice | Rolling lots of dice | Dice rolls | Sum of dice
+2 Coin tosses | Number of heads | Many coin flips
+2 Arm span | Hand span | Head size | Head circumference | Finger length
+2 Lifespan | Life expectancy | Age at death
+2 Running times | Race times | Marathon times | 100 metre times
+2 Egg weights | Apple sizes | Fruit sizes | Leaf length | Plant height | Seed weight
+2 Rainfall | Temperature | Daily temperature | Temperatures
+2 Sizes of manufactured parts | Bolt sizes | Bottle volumes | Packet weights | Chip packet weight | Cereal box weight
+2 Wages | Incomes :: Incomes are usually lopsided (skewed), but we'll let you have it.
+2 Cricket scores | Sports scores | Goals per game
+2 Animal sizes | Wingspan | Fish length | Beak size | Dog weights
+2 Commute times | Travel time | Bus arrival times
+2 Sleep | Hours of sleep | Sleep duration
+2 Stock returns | Daily returns | Price changes :: Close enough, though real markets have fatter tails.
+3 Galton board | Bean machine | Quincunx | Plinko
+3 Sampling distribution | Sample means | Central limit theorem | Averages of samples
+3 Standard scores | Z-scores | Standard normal | Z distribution
+3 Errors in astronomy | Star position errors
+3 Grip strength | Lung capacity | Vital capacity | VO2 max
+3 Personality scores | Big Five scores | Extroversion | Personality | Personality traits
+3 Noise | Static | White noise | Thermal noise | Gaussian noise
+3 Particle speeds | Gas molecule speeds | Maxwell-Boltzmann
+3 Pixel brightness | Blur | Gaussian blur
+3 Bullet holes around a target | Darts around the bullseye | Archery scores | Shooting groups | Darts | Dart throws
+3 Tree heights | Tree trunk widths | Wood thickness
+3 Pregnancy length | Gestation | Due dates
+3 Wine ratings | Movie ratings | Review scores
+4 Rolling a d20 many times | Bell curve of 3d6 | 3d6
+4 Bell curve grading | Grading on a curve
+4 Brownian motion | Random walk | Diffusion
+6 Chest sizes of Scottish soldiers | Scottish soldiers' chests | Quetelet's soldiers | Soldiers' chest sizes | Scottish soldiers | Quetelet | Chest sizes | Chest size :: In 1846 Adolphe Quetelet showed that the chest sizes of 5,738 Scottish soldiers formed a near-perfect bell curve.
+x Lotto numbers | Birthdays in a year :: Those are spread evenly, not in a bell.

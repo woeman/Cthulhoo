@@ -1,0 +1,1345 @@
+{
+ "id": "biology-flightless-birds",
+ "text": "Name a bird that cannot fly.",
+ "category": "nature",
+ "flavor": "Some birds gave up the sky. The sky has not forgiven them.",
+ "rules": "Any flightless bird, living or extinct, as a group or a single species.",
+ "answers": [
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Spheniscidae",
+    "Sphenisciformes",
+    "Penguin bird",
+    "Pengwen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ostrich",
+   "aliases": [
+    "Common Ostrich",
+    "Struthio camelus",
+    "Struthio",
+    "African ostrich",
+    "Ostrich bird",
+    "Ostridge",
+    "Ostrige",
+    "Austrich"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Dromaius",
+    "Dromaius novaehollandiae",
+    "Emu bird",
+    "Emoo",
+    "Emew",
+    "Eemu",
+    "Emue",
+    "Eemoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kiwi",
+   "aliases": [
+    "Kiwi bird",
+    "Apteryx",
+    "Keewee",
+    "Kiwee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dodo",
+   "aliases": [
+    "Raphus",
+    "Dodo bird",
+    "Raphus cucullatus",
+    "Doe doe",
+    "Doh doh"
+   ],
+   "tier": 1,
+   "lore": "Last reliably seen on Mauritius in the 1660s. Its closest living relative is the Nicobar pigeon."
+  },
+  {
+   "answer": "Cassowary",
+   "aliases": [
+    "Casuarius",
+    "Cassowary bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhea",
+   "aliases": [
+    "Nandu",
+    "Rhea bird",
+    "Rea",
+    "Ria",
+    "Reah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emperor Penguin",
+   "aliases": [
+    "Emperor",
+    "Aptenodytes forsteri"
+   ],
+   "tier": 2,
+   "lore": "Dives deeper than any other bird, beyond 500 m."
+  },
+  {
+   "answer": "Kakapo",
+   "aliases": [
+    "Owl parrot",
+    "Strigops",
+    "Strigops habroptilus",
+    "Kakapo parrot",
+    "Cacapo",
+    "Cackapo",
+    "Flightless parrot"
+   ],
+   "tier": 2,
+   "lore": "The world's heaviest parrot: nocturnal, and said to smell faintly of honey."
+  },
+  {
+   "answer": "King Penguin",
+   "aliases": [
+    "King",
+    "Aptenodytes patagonicus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moa",
+   "aliases": [
+    "Dinornithiformes",
+    "Moa bird",
+    "Moah"
+   ],
+   "tier": 2,
+   "lore": "New Zealand's giants, some taller than a person, gone within a few centuries of human arrival."
+  },
+  {
+   "answer": "Great Auk",
+   "aliases": [
+    "Garefowl",
+    "Pinguinus",
+    "Pinguinus impennis",
+    "Penguin of the north"
+   ],
+   "tier": 2,
+   "lore": "The original 'penguin'; the name was its own before the southern birds borrowed it. The last pair was killed in 1844."
+  },
+  {
+   "answer": "Takahe",
+   "aliases": [
+    "South Island Takahe",
+    "Notornis",
+    "Porphyrio hochstetteri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weka",
+   "aliases": [
+    "Maori hen",
+    "Woodhen",
+    "Gallirallus australis",
+    "Weka rail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adélie Penguin",
+   "aliases": [
+    "Adelie",
+    "Pygoscelis adeliae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gentoo Penguin",
+   "aliases": [
+    "Gentoo",
+    "Pygoscelis papua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinstrap Penguin",
+   "aliases": [
+    "Chinstrap",
+    "Ringed penguin",
+    "Bearded penguin",
+    "Stonecracker penguin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macaroni Penguin",
+   "aliases": [
+    "Macaroni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rockhopper Penguin",
+   "aliases": [
+    "Rockhopper",
+    "Southern Rockhopper",
+    "Northern Rockhopper",
+    "Eastern Rockhopper",
+    "Moseley's penguin",
+    "Southern rockhopper penguin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Penguin",
+   "aliases": [
+    "Fairy Penguin",
+    "Little Blue Penguin",
+    "Blue Penguin",
+    "Korora",
+    "Little blue",
+    "Eudyptula",
+    "Phillip Island penguin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "African Penguin",
+   "aliases": [
+    "Jackass Penguin",
+    "Cape Penguin",
+    "Black-footed penguin",
+    "Spheniscus demersus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt Penguin",
+   "aliases": [
+    "Humboldt",
+    "Peruvian penguin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galápagos Penguin",
+   "aliases": [
+    "Galapagos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magellanic Penguin",
+   "aliases": [
+    "Magellanic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-eyed Penguin",
+   "aliases": [
+    "Yellow-eyed",
+    "Hoiho",
+    "Megadyptes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephant Bird",
+   "aliases": [
+    "Aepyornis",
+    "Aepyornis maximus",
+    "Vorompatra",
+    "Apyornis"
+   ],
+   "tier": 3,
+   "lore": "Madagascar's extinct giant laid eggs with the volume of more than 150 hens' eggs."
+  },
+  {
+   "answer": "Steamer Duck",
+   "aliases": [
+    "Tachyeres",
+    "Flightless duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flightless Cormorant",
+   "aliases": [
+    "Galápagos Cormorant",
+    "Phalacrocorax harrisi",
+    "Nannopterum harrisi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kagu",
+   "aliases": [
+    "Cagou",
+    "Rhynochetos jubatus"
+   ],
+   "tier": 3,
+   "lore": "New Caledonia's 'ghost of the forest', with a call like a barking dog."
+  },
+  {
+   "answer": "Terror Bird",
+   "aliases": [
+    "Terror birds",
+    "Phorusrhacid",
+    "Phorusrhacos",
+    "Phorusrhacidae"
+   ],
+   "tier": 3,
+   "lore": "Giant flightless predators of ancient South America, some taller than a person, with beaks like axes."
+  },
+  {
+   "answer": "Ratite",
+   "aliases": [
+    "Ratites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Penguin",
+   "aliases": [
+    "Eudyptes schlegeli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fiordland Penguin",
+   "aliases": [
+    "Fiordland",
+    "Tawaki",
+    "Fiordland crested penguin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snares Penguin",
+   "aliases": [
+    "Snares",
+    "Snares crested penguin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Erect-crested Penguin",
+   "aliases": [
+    "Erect-crested"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Greater Rhea",
+   "aliases": [
+    "American Rhea",
+    "Common rhea",
+    "Rhea americana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lesser Rhea",
+   "aliases": [
+    "Darwin's Rhea",
+    "Puna rhea",
+    "Rhea pennata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Southern Cassowary",
+   "aliases": [
+    "Double-wattled cassowary",
+    "Casuarius casuarius",
+    "Australian cassowary"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Cassowary",
+   "aliases": [
+    "Single-wattled cassowary",
+    "Casuarius unappendiculatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf Cassowary",
+   "aliases": [
+    "Bennett's cassowary",
+    "Casuarius bennetti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "North Island Brown Kiwi",
+   "aliases": [
+    "Brown Kiwi",
+    "North Island kiwi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great Spotted Kiwi",
+   "aliases": [
+    "Roroa",
+    "Great grey kiwi",
+    "Spotted kiwi",
+    "Roa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Little Spotted Kiwi",
+   "aliases": [
+    "Kiwi pukupuku",
+    "Little grey kiwi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tokoeka",
+   "aliases": [
+    "Southern Brown Kiwi",
+    "Haast tokoeka",
+    "Stewart Island tokoeka",
+    "Fiordland tokoeka"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rowi",
+   "aliases": [
+    "Okarito Kiwi",
+    "Okarito brown kiwi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rodrigues Solitaire",
+   "aliases": [
+    "Solitaire",
+    "Pezophaps",
+    "Pezophaps solitaria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Moa",
+   "aliases": [
+    "Dinornis",
+    "South Island giant moa",
+    "North Island giant moa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lord Howe Woodhen",
+   "aliases": [
+    "Lord Howe Island woodhen",
+    "Lord Howe rail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Guam Rail",
+   "aliases": [
+    "Ko'ko'",
+    "Koko bird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Titicaca Grebe",
+   "aliases": [
+    "Short-winged grebe",
+    "Titicaca flightless grebe",
+    "Flightless grebe"
+   ],
+   "tier": 4,
+   "lore": "Gave up flying on Lake Titicaca, high in the Andes."
+  },
+  {
+   "answer": "Gastornis",
+   "aliases": [
+    "Diatryma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dromornis",
+   "aliases": [
+    "Thunder bird",
+    "Mihirung",
+    "Stirton's thunderbird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hesperornis",
+   "aliases": [
+    "Hesperornithes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian Native-hen",
+   "aliases": [
+    "Narkie",
+    "Native hen",
+    "Tassie native hen",
+    "Turbo chook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silkie",
+   "aliases": [
+    "Silkie chicken",
+    "Silky chicken",
+    "Silkies"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chicken with fluff instead of feathers. It cannot fly and does not try. A breed, but counted."
+    }
+   ]
+  },
+  {
+   "answer": "Crested Penguin",
+   "aliases": [
+    "Crested penguins",
+    "Eudyptes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Okinawa Rail",
+   "aliases": [
+    "Yanbaru kuina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthropornis",
+   "aliases": [
+    "Giant penguin",
+    "Nordenskjold's giant penguin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kumimanu",
+   "tier": 4
+  },
+  {
+   "answer": "Titanis",
+   "aliases": [
+    "Titanis walleri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bullockornis",
+   "aliases": [
+    "Demon duck of doom",
+    "Demon duck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mullerornis",
+   "tier": 4
+  },
+  {
+   "answer": "Somali Ostrich",
+   "aliases": [
+    "Blue-necked ostrich",
+    "Struthio molybdophanes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aldabra Rail",
+   "aliases": [
+    "Aldabra white-throated rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Auckland Teal",
+   "aliases": [
+    "Auckland Islands teal",
+    "Flightless teal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Campbell Teal",
+   "aliases": [
+    "Campbell Island teal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gough Moorhen",
+   "aliases": [
+    "Gough Island moorhen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tristan Moorhen",
+   "aliases": [
+    "Tristan da Cunha moorhen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moa-nalo",
+   "tier": 5
+  },
+  {
+   "answer": "Adzebill",
+   "aliases": [
+    "Aptornis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Upland Moa",
+   "aliases": [
+    "Megalapteryx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Little Bush Moa",
+   "aliases": [
+    "Anomalopteryx",
+    "Bush moa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laysan Rail",
+   "aliases": [
+    "Laysan crake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wake Island Rail",
+   "aliases": [
+    "Wake rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chatham Rail",
+   "tier": 5
+  },
+  {
+   "answer": "Red Rail",
+   "aliases": [
+    "Mauritius red rail",
+    "Aphanapteryx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Falkland Steamer Duck",
+   "tier": 5
+  },
+  {
+   "answer": "Magellanic Steamer Duck",
+   "aliases": [
+    "Fuegian Steamer Duck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chubut Steamer Duck",
+   "aliases": [
+    "White-headed steamer duck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Genyornis",
+   "tier": 5
+  },
+  {
+   "answer": "Kelenken",
+   "tier": 5
+  },
+  {
+   "answer": "Brontornis",
+   "tier": 5
+  },
+  {
+   "answer": "Snipe-rail",
+   "aliases": [
+    "Capellirallus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hawaiian Rail",
+   "aliases": [
+    "Hawaiian crake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saint Helena Crake",
+   "aliases": [
+    "Saint Helena rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Makira Moorhen",
+   "aliases": [
+    "San Cristobal moorhen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sylviornis",
+   "tier": 5
+  },
+  {
+   "answer": "Vorombe",
+   "tier": 5
+  },
+  {
+   "answer": "King Island Emu",
+   "aliases": [
+    "Dwarf emu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kangaroo Island Emu",
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Emu",
+   "tier": 5
+  },
+  {
+   "answer": "Atitlán Grebe",
+   "aliases": [
+    "Giant Pied-billed Grebe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Apteribis",
+   "aliases": [
+    "Hawaiian Ibis",
+    "Hawaiian Flightless Ibis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-flippered Penguin",
+   "aliases": [
+    "White-flippered little penguin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brush-tailed Penguin",
+   "aliases": [
+    "Brush-tailed penguins",
+    "Pygoscelis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banded Penguin",
+   "aliases": [
+    "Banded penguins",
+    "Spheniscus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palaeeudyptes",
+   "aliases": [
+    "Colossus penguin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kairuku",
+   "tier": 5
+  },
+  {
+   "answer": "Waimanu",
+   "tier": 5
+  },
+  {
+   "answer": "Pachydyptes",
+   "tier": 5
+  },
+  {
+   "answer": "Icadyptes",
+   "tier": 5
+  },
+  {
+   "answer": "Inkayacu",
+   "tier": 5
+  },
+  {
+   "answer": "Chatham Penguin",
+   "aliases": [
+    "Chatham Islands penguin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Masai Ostrich",
+   "aliases": [
+    "Maasai ostrich",
+    "Pink-necked ostrich"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arabian Ostrich",
+   "aliases": [
+    "Syrian ostrich"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North African Ostrich",
+   "aliases": [
+    "Red-necked ostrich",
+    "Barbary ostrich"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "South African Ostrich",
+   "aliases": [
+    "Southern ostrich"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heavy-footed Moa",
+   "aliases": [
+    "Pachyornis elephantopus",
+    "Pachyornis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Moa",
+   "aliases": [
+    "Emeus",
+    "Emeus crassus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crested Moa",
+   "aliases": [
+    "Pachyornis australis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Broad-billed Moa",
+   "aliases": [
+    "Coastal moa",
+    "Stout-legged moa",
+    "Euryapteryx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mantell's Moa",
+   "aliases": [
+    "Pachyornis geranoides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "North Island Takahe",
+   "aliases": [
+    "Porphyrio mantelli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calayan Rail",
+   "tier": 5
+  },
+  {
+   "answer": "Bar-winged Rail",
+   "aliases": [
+    "Barred-wing rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dieffenbach's Rail",
+   "aliases": [
+    "Dieffenbach rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hawkins's Rail",
+   "aliases": [
+    "Hawkins' rail",
+    "Diaphorapteryx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ascension Crake",
+   "aliases": [
+    "Ascension rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rodrigues Rail",
+   "aliases": [
+    "Erythromachus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Henderson Crake",
+   "aliases": [
+    "Henderson rail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kosrae Crake",
+   "aliases": [
+    "Kusaie crake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "New Guinea Flightless Rail",
+   "aliases": [
+    "Megacrex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Invisible Rail",
+   "aliases": [
+    "Habroptila"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Roviana Rail",
+   "tier": 5
+  },
+  {
+   "answer": "Viti Levu Giant Pigeon",
+   "aliases": [
+    "Natunaornis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Xenicibis",
+   "aliases": [
+    "Jamaican ibis",
+    "Jamaican flightless ibis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Long-legged Bunting",
+   "aliases": [
+    "Emberiza alcoveri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cuban Giant Owl",
+   "aliases": [
+    "Ornimegalonyx"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patagopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Baptornis",
+   "tier": 5
+  },
+  {
+   "answer": "Mancalla",
+   "aliases": [
+    "Mancalline auk",
+    "Mancallines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chendytes",
+   "tier": 5
+  },
+  {
+   "answer": "Cnemiornis",
+   "aliases": [
+    "New Zealand goose"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Finsch's Duck",
+   "aliases": [
+    "Finsch duck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amsterdam Duck",
+   "aliases": [
+    "Amsterdam Island duck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kauai Mole Duck",
+   "aliases": [
+    "Talpanas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Junin Grebe",
+   "tier": 5,
+   "lore": "Found on one lake high in the Peruvian Andes and nowhere else. A few hundred are left."
+  },
+  {
+   "answer": "Giant Coot",
+   "tier": 5,
+   "lore": "The young ones can fly. The adults of the high Andes grow too heavy and give it up."
+  },
+  {
+   "answer": "Indian Runner Duck",
+   "aliases": [
+    "Runner duck",
+    "Indian runner"
+   ],
+   "tier": 5,
+   "lore": "A duck that stands upright like a wine bottle and runs instead of waddling. It cannot fly.",
+   "lenient": [
+    {
+     "line": "A duck bred to run, because farmers took the flying out of it. That is cheating, but counted."
+    }
+   ]
+  },
+  {
+   "answer": "Domestic Turkey",
+   "aliases": [
+    "Broad Breasted White",
+    "Farm turkey"
+   ],
+   "tier": 5,
+   "lore": "Bred so heavy that it cannot leave the ground. Its wild cousins fly well.",
+   "lenient": [
+    {
+     "line": "Flightless from overfeeding, not evolution. The deep makes no remarks about Christmas. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Stephens Island Wren",
+   "aliases": [
+    "Lyall's Wren"
+   ],
+   "tier": 6,
+   "lore": "A tiny wren wiped out around 1895. Its end is often blamed on a lighthouse keeper's cat."
+  },
+  {
+   "answer": "Inaccessible Island Rail",
+   "aliases": [
+    "Inaccessible rail",
+    "Flightless rail"
+   ],
+   "tier": 6,
+   "lore": "The smallest flightless bird alive, found on a single island in the South Atlantic."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Hen",
+    "Rooster",
+    "Cockerel",
+    "Chook",
+    "Chooks"
+   ],
+   "reason": "Chickens can fly, a little. Briefly, and without dignity."
+  },
+  {
+   "answer": "Turkey",
+   "reason": "Wild turkeys fly surprisingly well."
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peahen",
+    "Peafowl"
+   ],
+   "reason": "Peafowl fly up into trees to roost."
+  },
+  {
+   "answer": "Puffin",
+   "reason": "Puffins fly, beating their wings around 400 times a minute."
+  },
+  {
+   "answer": "Pigeon",
+   "aliases": [
+    "Dove"
+   ],
+   "reason": "The dodo's relatives fly perfectly well."
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Goose",
+    "Swan",
+    "Black swan"
+   ],
+   "reason": "Most ducks fly. A few steamer ducks don't."
+  },
+  {
+   "answer": "Roadrunner",
+   "reason": "It prefers to run, but it can fly."
+  },
+  {
+   "answer": "Bat",
+   "reason": "A mammal, and an excellent flier."
+  },
+  {
+   "answer": "Pterodactyl",
+   "reason": "A flying reptile. It definitely flew."
+  },
+  {
+   "answer": "Flamingo",
+   "reason": "Flamingos fly, in great flocks."
+  },
+  {
+   "answer": "Phoenix",
+   "aliases": [
+    "Roc",
+    "Griffin"
+   ],
+   "reason": "Mythical, and it flies."
+  },
+  {
+   "answer": "Dead parrot",
+   "aliases": [
+    "Norwegian Blue"
+   ],
+   "reason": "This parrot is no more. But it could fly, before."
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds"
+   ],
+   "reason": "Most birds fly. Name one that can't."
+  },
+  {
+   "answer": "Tinamou",
+   "aliases": [
+    "Tinamous"
+   ],
+   "reason": "Relatives of the emu, and they can fly, if only briefly."
+  },
+  {
+   "answer": "Pukeko",
+   "aliases": [
+    "Swamphen"
+   ],
+   "reason": "It would rather walk, but it flies well enough."
+  },
+  {
+   "answer": "Moorhen",
+   "aliases": [
+    "Common moorhen",
+    "Gallinule"
+   ],
+   "reason": "Most moorhens fly. A few island ones gave it up."
+  },
+  {
+   "answer": "Rail",
+   "aliases": [
+    "Rails",
+    "Crake",
+    "Crakes"
+   ],
+   "reason": "Most rails fly, though many island rails gave it up. Name one."
+  },
+  {
+   "answer": "Grebe",
+   "aliases": [
+    "Grebes"
+   ],
+   "reason": "Most grebes fly. A couple of lake grebes don't."
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Cormorants",
+    "Shag"
+   ],
+   "reason": "Most cormorants fly. One island cormorant doesn't."
+  },
+  {
+   "answer": "Little Auk",
+   "aliases": [
+    "Dovekie",
+    "Auk",
+    "Auks"
+   ],
+   "reason": "It flies, and dives. Only the great auk gave up the sky."
+  },
+  {
+   "answer": "Haast's Eagle",
+   "aliases": [
+    "Haast eagle",
+    "Harpagornis"
+   ],
+   "reason": "It flew, and it hunted moa."
+  },
+  {
+   "answer": "Flying Steamer Duck",
+   "reason": "Its name gives it away: this one still flies."
+  },
+  {
+   "answer": "Kea",
+   "reason": "The kakapo's mountain cousin, and it flies."
+  },
+  {
+   "answer": "Passenger Pigeon",
+   "reason": "Billions once flew over North America."
+  },
+  {
+   "answer": "Quail",
+   "reason": "Quail fly, in short fast bursts."
+  },
+  {
+   "answer": "Pheasant",
+   "reason": "Pheasants burst into the air when startled."
+  },
+  {
+   "answer": "Guinea fowl",
+   "reason": "Guinea fowl fly, if they must."
+  },
+  {
+   "answer": "Brush turkey",
+   "aliases": [
+    "Bush turkey",
+    "Scrub turkey",
+    "Australian brushturkey"
+   ],
+   "reason": "It flies up to roost every night, after a day of wrecking the garden."
+  },
+  {
+   "answer": "Lyrebird",
+   "aliases": [
+    "Superb lyrebird"
+   ],
+   "reason": "A poor flier, but it glides down from its roost each morning."
+  },
+  {
+   "answer": "Bin chicken",
+   "aliases": [
+    "Ibis",
+    "White ibis",
+    "Australian white ibis",
+    "Tip turkey"
+   ],
+   "reason": "The ibis flies well. That is how it reaches every bin in Sydney."
+  },
+  {
+   "answer": "Malleefowl",
+   "reason": "It prefers to walk, but it flies up into a tree when it must."
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Cockatoo",
+    "Magpie",
+    "Galah",
+    "Pelican",
+    "Brolga",
+    "Bustard",
+    "Rainbow lorikeet",
+    "Lorikeet"
+   ],
+   "reason": "It flies perfectly well. Australia's flightless ones are bigger."
+  },
+  {
+   "answer": "Pingu",
+   "aliases": [
+    "Mumble",
+    "Happy Feet",
+    "Skipper",
+    "Kowalski",
+    "Feathers McGraw",
+    "Big Bird",
+    "Tweety",
+    "Chicken Little",
+    "Foghorn Leghorn"
+   ],
+   "reason": "A character, not a kind of bird."
+  },
+  {
+   "answer": "Chick",
+   "aliases": [
+    "Chicks",
+    "Baby bird",
+    "Baby birds",
+    "Fledgling",
+    "Hatchling",
+    "Nestling",
+    "Egg"
+   ],
+   "reason": "Give it a few weeks. Name a bird that never will."
+  },
+  {
+   "answer": "Kiwi fruit",
+   "reason": "A fruit. The bird it was named after would have counted."
+  }
+ ],
+ "section": "Animals"
+}

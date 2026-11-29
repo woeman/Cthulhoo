@@ -1,0 +1,4716 @@
+{
+ "id": "biology-insects",
+ "text": "Name an insect.",
+ "category": "nature",
+ "flavor": "Six legs, compound eyes, and a quiet confidence that they will outlast you. They probably will.",
+ "rules": "Any insect, living or extinct, as a group or a single species, young ones such as caterpillars included. Spiders and other creepy-crawlies without six legs don't count.",
+ "answers": [
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Flying ant",
+    "Worker ant",
+    "Queen ant"
+   ],
+   "tier": 1,
+   "lore": "Some 20 quadrillion ants are thought to live on Earth, outweighing all the wild birds and mammals put together."
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Native bee",
+    "Native bees",
+    "Australian native bee"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Native bee",
+      "Native bees",
+      "Australian native bee"
+     ],
+     "line": "Every bee is native somewhere. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Lepidoptera",
+    "Rhopalocera"
+   ],
+   "tier": 1,
+   "lore": "Tastes with its feet."
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Beatle",
+    "Coleoptera"
+   ],
+   "tier": 1,
+   "lore": "About one in every four known species of animal is a beetle."
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flies",
+    "Diptera"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Hymenoptera"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Mozzie",
+    "Skeeter",
+    "Mossie",
+    "Mozzy",
+    "Mozzi"
+   ],
+   "tier": 1,
+   "lore": "Only the females bite. The males drink nectar."
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug",
+    "Lady beetle",
+    "Ladybird beetle"
+   ],
+   "tier": 1,
+   "lore": "Named after the Virgin Mary, 'Our Lady', in the Middle Ages."
+  },
+  {
+   "answer": "Grasshopper",
+   "aliases": [
+    "Chapulines",
+    "Chapulin",
+    "Orthoptera"
+   ],
+   "tier": 1,
+   "lore": "Hears through ears on the sides of its belly."
+  },
+  {
+   "answer": "Moth",
+   "aliases": [
+    "Moths"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dragonfly",
+   "aliases": [
+    "Odonata",
+    "Anisoptera"
+   ],
+   "tier": 1,
+   "lore": "Catches more than nine in ten of the insects it chases, one of the best hunting records of any animal."
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Roach",
+    "Cockroaches",
+    "Blattodea"
+   ],
+   "tier": 1,
+   "lore": "Can live for a week or more without its head."
+  },
+  {
+   "answer": "Cricket",
+   "tier": 1,
+   "lore": "Hears through ears on its front legs, and the warmer the night, the faster it chirps."
+  },
+  {
+   "answer": "Bumblebee",
+   "aliases": [
+    "Humblebee",
+    "Bombus"
+   ],
+   "tier": 2,
+   "lore": "Warms itself up for flight by shivering its flight muscles."
+  },
+  {
+   "answer": "Honeybee",
+   "aliases": [
+    "Western honeybee",
+    "Queen bee",
+    "Worker bee",
+    "Drone",
+    "Drone bee",
+    "Apis mellifera"
+   ],
+   "tier": 2,
+   "lore": "Tells the rest of its hive where to find flowers by dancing.",
+   "lenient": [
+    {
+     "said": [
+      "Queen bee",
+      "Worker bee",
+      "Drone"
+     ],
+     "line": "{said} is one job in the hive, not a species. The deep counts the honeybee."
+    }
+   ]
+  },
+  {
+   "answer": "Hornet",
+   "aliases": [
+    "Hornets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "White ant",
+    "Termites",
+    "Isoptera"
+   ],
+   "tier": 2,
+   "lore": "Some termite mounds in Brazil are nearly 4,000 years old, and can be seen from space.",
+   "lenient": [
+    {
+     "said": [
+      "White ant"
+     ],
+     "line": "Not an ant, though it eats your house like one. The deep counts the termite."
+    }
+   ]
+  },
+  {
+   "answer": "Flea",
+   "aliases": [
+    "Fleas",
+    "Siphonaptera"
+   ],
+   "tier": 2,
+   "lore": "Can jump about 100 times its own length."
+  },
+  {
+   "answer": "Louse",
+   "aliases": [
+    "Lice",
+    "Phthiraptera",
+    "Pediculus humanus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aphid",
+   "aliases": [
+    "Greenfly",
+    "Plant louse",
+    "Aphids"
+   ],
+   "tier": 2,
+   "lore": "Many are born pregnant, already carrying the next generation inside them."
+  },
+  {
+   "answer": "Cicada",
+   "aliases": [
+    "Cicadas"
+   ],
+   "tier": 2,
+   "lore": "Males buzz by buckling drum-like plates on their sides, as loud as a lawnmower."
+  },
+  {
+   "answer": "Praying Mantis",
+   "aliases": [
+    "Mantis",
+    "Mantid",
+    "Preying mantis",
+    "Mantodea"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Turns its head to look over its shoulder, and is the only insect known to see in 3D."
+  },
+  {
+   "answer": "Stick Insect",
+   "aliases": [
+    "Walking stick",
+    "Stick bug",
+    "Phasmid",
+    "Giant stick insect",
+    "Phasmatodea"
+   ],
+   "tier": 2,
+   "lore": "The longest insects alive. One collected in China in 2014 measured 62 cm with its legs outstretched."
+  },
+  {
+   "answer": "Earwig",
+   "aliases": [
+    "Common earwig",
+    "European earwig",
+    "Forficula",
+    "Dermaptera"
+   ],
+   "tier": 2,
+   "lore": "Despite the old story, it very rarely crawls into people's ears."
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Lightning bug",
+    "Fireflies",
+    "Firefly beetle",
+    "Lightning beetle"
+   ],
+   "tier": 2,
+   "lore": "Its glow is cold light: almost none of the energy is lost as heat."
+  },
+  {
+   "answer": "Housefly",
+   "aliases": [
+    "Musca domestica"
+   ],
+   "tier": 2,
+   "lore": "Tastes with its feet, and can only drink, so it spits on solid food to dissolve it first."
+  },
+  {
+   "answer": "Horsefly",
+   "aliases": [
+    "Cleg",
+    "Gadfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit Fly",
+   "aliases": [
+    "Drosophila",
+    "Vinegar fly",
+    "Drosophila melanogaster"
+   ],
+   "tier": 2,
+   "lore": "The first animal sent into space, aboard a rocket in 1947."
+  },
+  {
+   "answer": "Bluebottle",
+   "tier": 2
+  },
+  {
+   "answer": "Crane Fly",
+   "aliases": [
+    "Daddy longlegs",
+    "Leatherjacket"
+   ],
+   "tier": 2,
+   "lore": "In Britain it's the daddy-longlegs. In America that name usually means a harvestman, which isn't an insect at all.",
+   "lenient": [
+    {
+     "said": [
+      "Daddy longlegs"
+     ],
+     "line": "Depends who you ask: a crane fly in Britain, a spider elsewhere. Today the deep says crane fly. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gnat",
+   "aliases": [
+    "Gnats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midge",
+   "aliases": [
+    "Midges",
+    "Bloodworm",
+    "Chironomid",
+    "Non-biting midge",
+    "Mides",
+    "Miges"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bloodworm"
+     ],
+     "line": "A bloodworm is a baby midge, and not a worm at all. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Locust",
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silverfish",
+   "aliases": [
+    "Zygentoma",
+    "Thysanura"
+   ],
+   "tier": 2,
+   "lore": "One of the most ancient kinds of insect, and it can go for months without food."
+  },
+  {
+   "answer": "Damselfly",
+   "aliases": [
+    "Zygoptera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mayfly",
+   "aliases": [
+    "Mayflies",
+    "Ephemeroptera"
+   ],
+   "tier": 2,
+   "lore": "Some adults live for less than a day, and many have no working mouths."
+  },
+  {
+   "answer": "Weevil",
+   "aliases": [
+    "Weevils",
+    "Snout beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stag Beetle",
+   "aliases": [
+    "Giant stag beetle",
+    "Lucanus cervus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dung Beetle",
+   "aliases": [
+    "Dung roller"
+   ],
+   "tier": 2,
+   "lore": "Some steer by the Milky Way as they roll their balls of dung."
+  },
+  {
+   "answer": "Bed Bug",
+   "aliases": [
+    "Cimex lectularius",
+    "Cimex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monarch Butterfly",
+   "aliases": [
+    "Monarch",
+    "Wanderer",
+    "Danaus plexippus",
+    "Wanderer butterfly"
+   ],
+   "tier": 2,
+   "lore": "Flies up to 4,000 km from Canada to a few mountain forests in Mexico. The trip back north takes several generations."
+  },
+  {
+   "answer": "Red Admiral",
+   "aliases": [
+    "Vanessa atalanta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire Ant",
+   "aliases": [
+    "Red imported fire ant",
+    "Solenopsis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maggot",
+   "aliases": [
+    "Maggots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silkworm",
+   "aliases": [
+    "Bombyx mori",
+    "Beondegi",
+    "Silkworm pupae"
+   ],
+   "tier": 2,
+   "lore": "Spins its cocoon from a single thread of silk that can be nearly a kilometre long."
+  },
+  {
+   "answer": "Shield Bug",
+   "aliases": [
+    "Stink bug",
+    "Green shieldbug",
+    "Jumiles",
+    "Green stink bug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bug",
+   "tier": 2,
+   "lore": "Strictly, a bug is one order of insects, with beak-like mouths: shield bugs, aphids, cicadas and their kin."
+  },
+  {
+   "answer": "Water Boatman",
+   "aliases": [
+    "Water boatmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pond Skater",
+   "aliases": [
+    "Water strider",
+    "Jesus bug"
+   ],
+   "tier": 3,
+   "lore": "Walks on water, held up by the surface and its water-repellent legs."
+  },
+  {
+   "answer": "Cabbage White",
+   "aliases": [
+    "Large white",
+    "Small white",
+    "Cabbage butterfly",
+    "White butterfly",
+    "Pieris brassicae",
+    "Cabbage white butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peacock Butterfly",
+   "aliases": [
+    "Peacock"
+   ],
+   "tier": 3,
+   "lore": "Flashes the eyespots on its wings to scare off birds."
+  },
+  {
+   "answer": "Painted Lady",
+   "aliases": [
+    "Vanessa cardui"
+   ],
+   "tier": 3,
+   "lore": "Migrates from Africa to Britain and back, a round trip of up to 14,000 km over several generations."
+  },
+  {
+   "answer": "Swallowtail",
+   "aliases": [
+    "Swallowtail butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas Moth",
+   "aliases": [
+    "Attacus atlas",
+    "Atlas"
+   ],
+   "tier": 3,
+   "lore": "One of the largest moths. The adults have no working mouths and live for only a week or two."
+  },
+  {
+   "answer": "Hawk-moth",
+   "aliases": [
+    "Sphinx moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lacewing",
+   "aliases": [
+    "Green lacewing",
+    "Neuroptera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tsetse Fly",
+   "aliases": [
+    "Tsetse"
+   ],
+   "tier": 3,
+   "lore": "Gives birth to a single live larva at a time instead of laying eggs."
+  },
+  {
+   "answer": "Katydid",
+   "aliases": [
+    "Bush cricket"
+   ],
+   "tier": 3,
+   "lore": "Named after its call, said to sound like 'Katy did, Katy didn't'."
+  },
+  {
+   "answer": "Scarab",
+   "aliases": [
+    "Scarab beetle",
+    "Sacred scarab"
+   ],
+   "tier": 3,
+   "lore": "Sacred in ancient Egypt, where the god Khepri was pictured as a scarab rolling the sun across the sky."
+  },
+  {
+   "answer": "Leaf Insect",
+   "aliases": [
+    "Walking leaf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoverfly",
+   "aliases": [
+    "Flower fly",
+    "Syrphid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glow-worm",
+   "tier": 3,
+   "lore": "Not a worm but a beetle. The wingless females glow to attract the flying males."
+  },
+  {
+   "answer": "Greenbottle",
+   "tier": 3
+  },
+  {
+   "answer": "Blowfly",
+   "aliases": [
+    "Blowie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Botfly",
+   "aliases": [
+    "Horse botfly",
+    "Human botfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandfly",
+   "tier": 3
+  },
+  {
+   "answer": "Blackfly",
+   "aliases": [
+    "Buffalo gnat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mole Cricket",
+   "tier": 3,
+   "lore": "Digs with front legs like a mole's, and sings from a burrow shaped like a loudspeaker."
+  },
+  {
+   "answer": "Desert Locust",
+   "aliases": [
+    "Schistocerca gregaria"
+   ],
+   "tier": 3,
+   "lore": "A swarm covering one square kilometre can eat as much food in a day as 35,000 people."
+  },
+  {
+   "answer": "Cockchafer",
+   "aliases": [
+    "Maybug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "June Bug",
+   "aliases": [
+    "June beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhinoceros Beetle",
+   "aliases": [
+    "Rhino beetle",
+    "Ox beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hercules Beetle",
+   "aliases": [
+    "Dynastes hercules",
+    "Eastern Hercules beetle",
+    "Unicorn beetle",
+    "Hercules"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goliath Beetle",
+   "aliases": [
+    "Goliathus",
+    "Goliath"
+   ],
+   "tier": 3,
+   "lore": "One of the heaviest insects. Its grubs can weigh 100 g."
+  },
+  {
+   "answer": "Longhorn Beetle",
+   "aliases": [
+    "Longhorn",
+    "Long-horned beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Click Beetle",
+   "aliases": [
+    "Skipjack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bombardier Beetle",
+   "tier": 3,
+   "lore": "Fires a boiling, stinging spray from its rear, and can aim it in almost any direction."
+  },
+  {
+   "answer": "Tiger Beetle",
+   "tier": 3,
+   "lore": "Runs so fast that it goes briefly blind, and has to stop to find its prey again."
+  },
+  {
+   "answer": "Ground Beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Diving Beetle",
+   "aliases": [
+    "Great diving beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colorado Beetle",
+   "aliases": [
+    "Colorado potato beetle",
+    "Potato beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Japanese Beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Boll Weevil",
+   "tier": 3
+  },
+  {
+   "answer": "Woodworm",
+   "tier": 3
+  },
+  {
+   "answer": "Death-watch Beetle",
+   "tier": 3,
+   "lore": "Taps its head on the wood to call a mate. The sound was once taken as an omen of death."
+  },
+  {
+   "answer": "Mealworm",
+   "aliases": [
+    "Mealworms",
+    "Tenebrio molitor"
+   ],
+   "tier": 3,
+   "lore": "Can eat and digest polystyrene."
+  },
+  {
+   "answer": "Carpet Beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Bark Beetle",
+   "aliases": [
+    "Engraver beetle",
+    "Elm bark beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emerald Ash Borer",
+   "tier": 3
+  },
+  {
+   "answer": "Leafcutter Ant",
+   "aliases": [
+    "Leaf cutting ant",
+    "Atta"
+   ],
+   "tier": 3,
+   "lore": "Doesn't eat the leaves it cuts. It farms a fungus on them, and eats that."
+  },
+  {
+   "answer": "Army Ant",
+   "aliases": [
+    "Legionary ant",
+    "Soldier ant",
+    "Eciton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bullet Ant",
+   "aliases": [
+    "Paraponera"
+   ],
+   "tier": 3,
+   "lore": "Its sting is said to hurt like being shot, which gives it its name."
+  },
+  {
+   "answer": "Carpenter Ant",
+   "aliases": [
+    "Camponotus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wood Ant",
+   "aliases": [
+    "Red wood ant",
+    "Horse ant",
+    "Formica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Garden Ant",
+   "aliases": [
+    "Black ant",
+    "Garden ant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Ant",
+   "tier": 3
+  },
+  {
+   "answer": "Weaver Ant",
+   "aliases": [
+    "Green ant",
+    "Green tree ant",
+    "Oecophylla"
+   ],
+   "tier": 3,
+   "lore": "Builds its nest by gluing leaves together with silk from its own larvae."
+  },
+  {
+   "answer": "Honeypot Ant",
+   "aliases": [
+    "Honey ant"
+   ],
+   "tier": 3,
+   "lore": "Some workers hang in the nest as living larders, their bellies swollen with nectar."
+  },
+  {
+   "answer": "Carpenter Bee",
+   "tier": 3
+  },
+  {
+   "answer": "Mason Bee",
+   "aliases": [
+    "Red mason bee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leafcutter Bee",
+   "aliases": [
+    "Leafcutting bee",
+    "Megachile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Killer Bee",
+   "aliases": [
+    "Africanised bee",
+    "Africanised honeybee"
+   ],
+   "tier": 3,
+   "lore": "A hybrid bred in Brazil in the 1950s, which escaped and spread across the Americas."
+  },
+  {
+   "answer": "Yellowjacket",
+   "aliases": [
+    "Vespula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paper Wasp",
+   "aliases": [
+    "Red wasp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asian Hornet",
+   "aliases": [
+    "Yellow-legged hornet",
+    "Vespa velutina"
+   ],
+   "tier": 3,
+   "lore": "Hunts honeybees by hovering outside their hives. It reached Britain in 2016."
+  },
+  {
+   "answer": "Northern Giant Hornet",
+   "aliases": [
+    "Asian giant hornet",
+    "Murder hornet",
+    "Giant hornet",
+    "Japanese giant hornet",
+    "Vespa mandarinia"
+   ],
+   "tier": 3,
+   "lore": "The world's largest hornet. After it reached North America, the US declared it wiped out there in December 2024."
+  },
+  {
+   "answer": "European Hornet",
+   "aliases": [
+    "Vespa crabro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarantula Hawk",
+   "aliases": [
+    "Tarantula hawk wasp"
+   ],
+   "tier": 3,
+   "lore": "A wasp that paralyses tarantulas to feed its young, with one of the most painful stings known."
+  },
+  {
+   "answer": "Velvet Ant",
+   "aliases": [
+    "Cow killer"
+   ],
+   "tier": 3,
+   "lore": "Not an ant but a wingless wasp, nicknamed the cow killer for its sting."
+  },
+  {
+   "answer": "Mud Dauber",
+   "aliases": [
+    "Mud wasp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ichneumon",
+   "aliases": [
+    "Ichneumon wasp",
+    "Ichneumon fly",
+    "Giant ichneumon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sawfly",
+   "aliases": [
+    "Spitfire",
+    "Spitfires",
+    "Spitfire grub",
+    "Sawfly larvae",
+    "Sawfly larva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gall Wasp",
+   "tier": 3
+  },
+  {
+   "answer": "Fig Wasp",
+   "tier": 3,
+   "lore": "Each kind of fig depends on its own tiny wasp to pollinate it, from inside the fig."
+  },
+  {
+   "answer": "Spotted Lanternfly",
+   "aliases": [
+    "Lanternfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Froghopper",
+   "aliases": [
+    "Spittlebug"
+   ],
+   "tier": 3,
+   "lore": "One of the best jumpers of any animal, leaping about 100 times its own length."
+  },
+  {
+   "answer": "Leafhopper",
+   "tier": 3
+  },
+  {
+   "answer": "Treehopper",
+   "tier": 3
+  },
+  {
+   "answer": "Scale Insect",
+   "aliases": [
+    "Scale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mealybug",
+   "tier": 3
+  },
+  {
+   "answer": "Whitefly",
+   "tier": 3
+  },
+  {
+   "answer": "Cochineal",
+   "tier": 3,
+   "lore": "Crushed to make carmine, a red dye used in food and lipstick."
+  },
+  {
+   "answer": "Assassin Bug",
+   "tier": 3
+  },
+  {
+   "answer": "Kissing Bug",
+   "aliases": [
+    "Triatomine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water Scorpion",
+   "tier": 3
+  },
+  {
+   "answer": "Giant Water Bug",
+   "aliases": [
+    "Toe-biter",
+    "Electric light bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Backswimmer",
+   "tier": 3
+  },
+  {
+   "answer": "Head Louse",
+   "aliases": [
+    "Head lice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat Flea",
+   "tier": 3
+  },
+  {
+   "answer": "Booklouse",
+   "aliases": [
+    "Booklice",
+    "Psocoptera",
+    "Psocid",
+    "Psocids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thrips",
+   "aliases": [
+    "Thunderfly",
+    "Thunderbug",
+    "Thysanoptera"
+   ],
+   "tier": 3,
+   "lore": "The word 'thrips' is both singular and plural."
+  },
+  {
+   "answer": "Caddisfly",
+   "aliases": [
+    "Caddis",
+    "Trichoptera"
+   ],
+   "tier": 3,
+   "lore": "Its larva builds a case to live in out of sand grains, twigs or tiny shells."
+  },
+  {
+   "answer": "Stonefly",
+   "aliases": [
+    "Plecoptera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antlion",
+   "aliases": [
+    "Doodlebug"
+   ],
+   "tier": 3,
+   "lore": "Its larva digs a pit in the sand and waits at the bottom for ants to slide in."
+  },
+  {
+   "answer": "Dobsonfly",
+   "aliases": [
+    "Hellgrammite",
+    "Megaloptera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inchworm",
+   "aliases": [
+    "Looper",
+    "Measuring worm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orchid Mantis",
+   "tier": 3,
+   "lore": "Looks like an orchid flower, and lures in more insects than real flowers do."
+  },
+  {
+   "answer": "Madagascar Hissing Cockroach",
+   "aliases": [
+    "Hissing cockroach"
+   ],
+   "tier": 3,
+   "lore": "Hisses by forcing air out through the breathing holes along its body."
+  },
+  {
+   "answer": "German Cockroach",
+   "aliases": [
+    "Croton bug",
+    "Blattella germanica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "American Cockroach",
+   "aliases": [
+    "Palmetto bug",
+    "Periplaneta americana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weta",
+   "tier": 3
+  },
+  {
+   "answer": "Camel Cricket",
+   "aliases": [
+    "Cave cricket",
+    "Spider cricket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Field Cricket",
+   "aliases": [
+    "Black field cricket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morpho",
+   "aliases": [
+    "Blue morpho",
+    "Morpho butterfly",
+    "Morpho menelaus"
+   ],
+   "tier": 3,
+   "lore": "Its blue has no pigment. It comes from tiny scales that bend the light."
+  },
+  {
+   "answer": "Birdwing",
+   "aliases": [
+    "Birdwing butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Alexandra's Birdwing",
+   "aliases": [
+    "Ornithoptera alexandrae"
+   ],
+   "tier": 3,
+   "lore": "The largest butterfly in the world, with wings up to 25 cm across."
+  },
+  {
+   "answer": "Luna Moth",
+   "aliases": [
+    "Moon moth",
+    "Actias luna"
+   ],
+   "tier": 3,
+   "lore": "Its long tails twist as it flies, confusing the sonar of hunting bats."
+  },
+  {
+   "answer": "Death's-head Hawk-moth",
+   "aliases": [
+    "Deaths head moth",
+    "Acherontia atropos"
+   ],
+   "tier": 3,
+   "lore": "Has a skull-like pattern on its back, squeaks when handled, and raids beehives for honey."
+  },
+  {
+   "answer": "Hummingbird Hawk-moth",
+   "aliases": [
+    "Hummingbird moth",
+    "Macroglossum stellatarum"
+   ],
+   "tier": 3,
+   "lore": "Hovers at flowers like a tiny hummingbird, its long tongue uncurled."
+  },
+  {
+   "answer": "Elephant Hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Emperor Moth",
+   "tier": 3
+  },
+  {
+   "answer": "Peppered Moth",
+   "aliases": [
+    "Biston betularia"
+   ],
+   "tier": 3,
+   "lore": "Turned mostly black in sooty industrial Britain, a famous case of evolution seen in action."
+  },
+  {
+   "answer": "Clothes Moth",
+   "aliases": [
+    "Clothing moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiger Moth",
+   "tier": 3
+  },
+  {
+   "answer": "Cinnabar Moth",
+   "aliases": [
+    "Cinnabar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Comma",
+   "aliases": [
+    "Comma butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brimstone",
+   "aliases": [
+    "Brimstone butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange-tip",
+   "tier": 3
+  },
+  {
+   "answer": "Holly Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Common Blue",
+   "aliases": [
+    "Blue butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Small Tortoiseshell",
+   "aliases": [
+    "Tortoiseshell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meadow Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Fritillary",
+   "aliases": [
+    "Fritillary butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skipper",
+   "aliases": [
+    "Skipper butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "True Bug",
+   "aliases": [
+    "Hemiptera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Witchetty Grub",
+   "aliases": [
+    "Witchety grub",
+    "Witjuti grub",
+    "Bardi grub",
+    "Witchetty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oriental Cockroach",
+   "tier": 4
+  },
+  {
+   "answer": "Jerusalem Cricket",
+   "aliases": [
+    "Potato bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "House Cricket",
+   "tier": 4
+  },
+  {
+   "answer": "Migratory Locust",
+   "aliases": [
+    "Locusta migratoria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lubber Grasshopper",
+   "tier": 4
+  },
+  {
+   "answer": "Giant Weta",
+   "aliases": [
+    "Wetapunga"
+   ],
+   "tier": 4,
+   "lore": "One of the heaviest insects on Earth. One weighed 71 g, more than a sparrow."
+  },
+  {
+   "answer": "Chinese Mantis",
+   "tier": 4
+  },
+  {
+   "answer": "European Mantis",
+   "aliases": [
+    "Mantis religiosa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spongy Moth",
+   "aliases": [
+    "Lymantria dispar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Codling Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Bogong Moth",
+   "aliases": [
+    "Bogong"
+   ],
+   "tier": 4,
+   "lore": "Flies up to 1,000 km to cool caves in the Australian Alps, and in 2025 it was shown to steer by the stars."
+  },
+  {
+   "answer": "Purple Emperor",
+   "tier": 4
+  },
+  {
+   "answer": "Speckled Wood",
+   "tier": 4
+  },
+  {
+   "answer": "Gatekeeper",
+   "aliases": [
+    "Hedge brown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ringlet",
+   "tier": 4
+  },
+  {
+   "answer": "Marbled White",
+   "tier": 4
+  },
+  {
+   "answer": "Small Copper",
+   "tier": 4
+  },
+  {
+   "answer": "Large Blue",
+   "tier": 4
+  },
+  {
+   "answer": "Adonis Blue",
+   "tier": 4
+  },
+  {
+   "answer": "Hairstreak",
+   "tier": 4
+  },
+  {
+   "answer": "Clouded Yellow",
+   "tier": 4
+  },
+  {
+   "answer": "Camberwell Beauty",
+   "aliases": [
+    "Mourning cloak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Viceroy",
+   "tier": 4
+  },
+  {
+   "answer": "Tiger Swallowtail",
+   "aliases": [
+    "Eastern tiger swallowtail"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black Swallowtail",
+   "tier": 4
+  },
+  {
+   "answer": "Glasswing",
+   "aliases": [
+    "Glasswing butterfly"
+   ],
+   "tier": 4,
+   "lore": "Its wings are almost completely see-through."
+  },
+  {
+   "answer": "Owl Butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Zebra Longwing",
+   "aliases": [
+    "Zebra butterfly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sulphur",
+   "aliases": [
+    "Cloudless sulphur",
+    "Sulfur",
+    "Orange sulphur",
+    "Clouded sulphur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emperor Dragonfly",
+   "aliases": [
+    "Blue emperor dragonfly",
+    "Anax imperator"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Darter",
+   "aliases": [
+    "Common darter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hawker",
+   "aliases": [
+    "Darner",
+    "Aeshnid",
+    "Common hawker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skimmer",
+   "tier": 4
+  },
+  {
+   "answer": "Banded Demoiselle",
+   "tier": 4
+  },
+  {
+   "answer": "Meganeura",
+   "aliases": [
+    "Griffinfly"
+   ],
+   "tier": 4,
+   "lore": "A dragonfly-like giant of 300 million years ago, with wings about 70 cm across."
+  },
+  {
+   "answer": "Screwworm Fly",
+   "aliases": [
+    "Screwworm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flesh Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Robber Fly",
+   "aliases": [
+    "Assassin fly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bee Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Drone Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Soldier Fly",
+   "aliases": [
+    "Black soldier fly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fungus Gnat",
+   "tier": 4
+  },
+  {
+   "answer": "Biting Midge",
+   "aliases": [
+    "No-see-um",
+    "Punkie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stalk-eyed Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Dung Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Deer Fly",
+   "tier": 4
+  },
+  {
+   "answer": "Tiger Mosquito",
+   "aliases": [
+    "Asian tiger mosquito"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anopheles",
+   "aliases": [
+    "Malaria mosquito",
+    "Anopheles gambiae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aedes",
+   "aliases": [
+    "Yellow fever mosquito",
+    "Aedes aegypti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atlas Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Titan Beetle",
+   "aliases": [
+    "Titanus giganteus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rose Chafer",
+   "tier": 4
+  },
+  {
+   "answer": "Minotaur Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Dor Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Lesser Stag Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Devil's Coach Horse",
+   "tier": 4
+  },
+  {
+   "answer": "Rove Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Blister Beetle",
+   "aliases": [
+    "Spanish fly"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oil Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Soldier Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Sexton Beetle",
+   "aliases": [
+    "Burying beetle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carrion Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Darkling Beetle",
+   "aliases": [
+    "Stink beetle",
+    "Pinacate beetle",
+    "Mealworm beetle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flour Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Furniture Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Jewel Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Leaf Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Tortoise Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Flea Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Lily Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Rosemary Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Asian Longhorn Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Wasp Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Violin Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Giraffe Weevil",
+   "tier": 4
+  },
+  {
+   "answer": "Acorn Weevil",
+   "tier": 4
+  },
+  {
+   "answer": "Vine Weevil",
+   "tier": 4
+  },
+  {
+   "answer": "Grain Weevil",
+   "aliases": [
+    "Rice weevil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Christmas Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Whirligig Beetle",
+   "aliases": [
+    "Whirligig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Mountain Pine Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Seven-spot Ladybird",
+   "aliases": [
+    "Seven-spot ladybug",
+    "7-spot ladybird",
+    "Coccinella septempunctata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin Ladybird",
+   "aliases": [
+    "Harlequin ladybug",
+    "Harmonia axyridis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cardinal Beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Mining Bee",
+   "tier": 4
+  },
+  {
+   "answer": "Sweat Bee",
+   "tier": 4
+  },
+  {
+   "answer": "Stingless Bee",
+   "aliases": [
+    "Sugarbag bee",
+    "Australian stingless bee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orchid Bee",
+   "tier": 4
+  },
+  {
+   "answer": "Cuckoo Bee",
+   "tier": 4
+  },
+  {
+   "answer": "Spider Wasp",
+   "tier": 4
+  },
+  {
+   "answer": "Potter Wasp",
+   "aliases": [
+    "Mason wasp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jewel Wasp",
+   "aliases": [
+    "Emerald cockroach wasp",
+    "Emerald wasp"
+   ],
+   "tier": 4,
+   "lore": "Stings a cockroach in the brain, then leads it by an antenna, like a dog on a lead, to its burrow."
+  },
+  {
+   "answer": "Cuckoo Wasp",
+   "aliases": [
+    "Ruby-tailed wasp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Digger Wasp",
+   "aliases": [
+    "Thread-waisted wasp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cicada Killer",
+   "tier": 4
+  },
+  {
+   "answer": "Wood Wasp",
+   "aliases": [
+    "Horntail",
+    "Giant woodwasp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Parasitic Wasp",
+   "aliases": [
+    "Parasitoid wasp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "German Wasp",
+   "aliases": [
+    "European wasp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Wasp",
+   "tier": 4
+  },
+  {
+   "answer": "Pharaoh Ant",
+   "tier": 4
+  },
+  {
+   "answer": "Argentine Ant",
+   "tier": 4
+  },
+  {
+   "answer": "Driver Ant",
+   "aliases": [
+    "Siafu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trap-jaw Ant",
+   "tier": 4
+  },
+  {
+   "answer": "Jack Jumper",
+   "aliases": [
+    "Jack jumper ant",
+    "Jumping jack",
+    "Jumping jack ant",
+    "Hopper ant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bulldog Ant",
+   "aliases": [
+    "Bull ant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harvester Ant",
+   "tier": 4
+  },
+  {
+   "answer": "Squash Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Milkweed Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Box Elder Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Chinch Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Firebug",
+   "tier": 4
+  },
+  {
+   "answer": "Lace Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Lantern Bug",
+   "aliases": [
+    "Peanut-head bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Periodical Cicada",
+   "aliases": [
+    "17-year cicada",
+    "Seventeen-year locust",
+    "Magicicada",
+    "Thirteen-year cicada"
+   ],
+   "tier": 4,
+   "lore": "In 2024 two broods, one on a 13-year cycle and one on a 17-year cycle, emerged together for the first time since 1803."
+  },
+  {
+   "answer": "Planthopper",
+   "tier": 4
+  },
+  {
+   "answer": "Body Louse",
+   "tier": 4
+  },
+  {
+   "answer": "Crab Louse",
+   "aliases": [
+    "Pubic louse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dog Flea",
+   "tier": 4
+  },
+  {
+   "answer": "Chigoe Flea",
+   "aliases": [
+    "Jigger",
+    "Chigoe",
+    "Sand flea",
+    "Tunga penetrans"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rat Flea",
+   "aliases": [
+    "Oriental rat flea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alderfly",
+   "tier": 4
+  },
+  {
+   "answer": "Snakefly",
+   "aliases": [
+    "Raphidioptera"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scorpionfly",
+   "aliases": [
+    "Mecoptera"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bristletail",
+   "aliases": [
+    "Jumping bristletail",
+    "Archaeognatha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Firebrat",
+   "tier": 4
+  },
+  {
+   "answer": "Grub",
+   "aliases": [
+    "Grubs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wax Moth",
+   "aliases": [
+    "Greater wax moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Owlet Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Puss Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Lobster Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Buff-tip",
+   "tier": 4
+  },
+  {
+   "answer": "Garden Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Burnet Moth",
+   "aliases": [
+    "Six-spot burnet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Magpie Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Underwing",
+   "aliases": [
+    "Large yellow underwing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oak Processionary",
+   "aliases": [
+    "Oak processionary moth",
+    "Processionary caterpillar",
+    "Processionary moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ermine Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Leopard Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Goat Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Hornet Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Plume Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Silk Moth",
+   "aliases": [
+    "Domestic silk moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Polyphemus Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Cecropia Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Io Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Rosy Maple Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Comet Moth",
+   "aliases": [
+    "Madagascan moon moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Madagascan Sunset Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Hercules Moth",
+   "tier": 4
+  },
+  {
+   "answer": "White Witch",
+   "tier": 4
+  },
+  {
+   "answer": "Black Witch",
+   "tier": 4
+  },
+  {
+   "answer": "Vampire Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Wireworm",
+   "tier": 4
+  },
+  {
+   "answer": "Drain Fly",
+   "aliases": [
+    "Moth fly",
+    "Sewer fly",
+    "Owl midge",
+    "Psychodid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Louse Fly",
+   "aliases": [
+    "Ked",
+    "Sheep ked",
+    "Deer ked",
+    "Forest fly",
+    "Hippoboscid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ghost Moth",
+   "aliases": [
+    "Swift moth",
+    "Hepialid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Darner",
+   "aliases": [
+    "Common green darner",
+    "Anax junius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mopane Worm",
+   "aliases": [
+    "Mopani worm",
+    "Gonimbrasia belina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Woolly Bear",
+   "aliases": [
+    "Woolly bear caterpillar",
+    "Woolly worm",
+    "Isabella tiger moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hornworm",
+   "aliases": [
+    "Tomato hornworm",
+    "Tobacco hornworm",
+    "Manduca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Armyworm",
+   "aliases": [
+    "Fall armyworm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cutworm",
+   "tier": 4
+  },
+  {
+   "answer": "Bollworm",
+   "aliases": [
+    "Cotton bollworm",
+    "Corn earworm",
+    "Helicoverpa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bagworm",
+   "aliases": [
+    "Bagworm moth",
+    "Case moth",
+    "Case moths"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tent Caterpillar",
+   "tier": 4
+  },
+  {
+   "answer": "Leaf Miner",
+   "tier": 4
+  },
+  {
+   "answer": "Palm Weevil",
+   "aliases": [
+    "Red palm weevil",
+    "Sago grub",
+    "Sago worm",
+    "Rhynchophorus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bush Fly",
+   "aliases": [
+    "Musca vetustissima"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "March Fly",
+   "aliases": [
+    "Bibionid",
+    "Lovebug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cluster Fly",
+   "aliases": [
+    "Pollenia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Medfly",
+   "aliases": [
+    "Mediterranean fruit fly",
+    "Ceratitis capitata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gall Midge",
+   "tier": 4
+  },
+  {
+   "answer": "Buff-tailed Bumblebee",
+   "aliases": [
+    "Bombus terrestris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-tailed Bumblebee",
+   "aliases": [
+    "Bombus lapidarius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-tailed Bumblebee",
+   "aliases": [
+    "Bombus lucorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tree Bumblebee",
+   "aliases": [
+    "Bombus hypnorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Common Carder Bee",
+   "aliases": [
+    "Bombus pascuorum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian Honey Bee",
+   "aliases": [
+    "Eastern honey bee",
+    "Apis cerana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant Honey Bee",
+   "aliases": [
+    "Rock bee",
+    "Apis dorsata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cabbage Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Pantry Moth",
+   "aliases": [
+    "Indian meal moth",
+    "Plodia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Box Tree Moth",
+   "aliases": [
+    "Box moth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brown-tail Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Winter Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Silver Y",
+   "tier": 4
+  },
+  {
+   "answer": "Tussock Moth",
+   "tier": 4
+  },
+  {
+   "answer": "Clearwing Moth",
+   "aliases": [
+    "Clearwing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poplar Hawk-moth",
+   "tier": 4
+  },
+  {
+   "answer": "Lime Hawk-moth",
+   "tier": 4
+  },
+  {
+   "answer": "Privet Hawk-moth",
+   "tier": 4
+  },
+  {
+   "answer": "Eyed Hawk-moth",
+   "tier": 4
+  },
+  {
+   "answer": "Green-veined White",
+   "tier": 4
+  },
+  {
+   "answer": "Wall Brown",
+   "aliases": [
+    "Wall"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Small Heath",
+   "tier": 4
+  },
+  {
+   "answer": "Chalkhill Blue",
+   "tier": 4
+  },
+  {
+   "answer": "Small Skipper",
+   "tier": 4
+  },
+  {
+   "answer": "Large Skipper",
+   "tier": 4
+  },
+  {
+   "answer": "Purple Hairstreak",
+   "tier": 4
+  },
+  {
+   "answer": "Green Hairstreak",
+   "tier": 4
+  },
+  {
+   "answer": "Dark Green Fritillary",
+   "tier": 4
+  },
+  {
+   "answer": "Great Spangled Fritillary",
+   "tier": 4
+  },
+  {
+   "answer": "Rajah Brooke's Birdwing",
+   "tier": 4
+  },
+  {
+   "answer": "Apollo",
+   "aliases": [
+    "Apollo butterfly",
+    "Parnassius apollo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longwing",
+   "aliases": [
+    "Heliconius",
+    "Heliconian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Broad-bodied Chaser",
+   "tier": 4
+  },
+  {
+   "answer": "Four-spotted Chaser",
+   "tier": 4
+  },
+  {
+   "answer": "Migrant Hawker",
+   "tier": 4
+  },
+  {
+   "answer": "Large Red Damselfly",
+   "tier": 4
+  },
+  {
+   "answer": "Common Blue Damselfly",
+   "tier": 4
+  },
+  {
+   "answer": "Wheel Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Brown Marmorated Stink Bug",
+   "aliases": [
+    "Marmorated stink bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Grocer",
+   "aliases": [
+    "Greengrocer cicada"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rocky Mountain Locust",
+   "tier": 4,
+   "lore": "Swarms of trillions once darkened the American West, yet by 1902 it was gone for good."
+  },
+  {
+   "answer": "Field Grasshopper",
+   "tier": 4
+  },
+  {
+   "answer": "Tree Cricket",
+   "aliases": [
+    "Snowy tree cricket",
+    "Thermometer cricket",
+    "Oecanthus"
+   ],
+   "tier": 4,
+   "lore": "Its chirping speeds up with warmth so reliably that you can work out the temperature from it."
+  },
+  {
+   "answer": "Indian Stick Insect",
+   "aliases": [
+    "Laboratory stick insect",
+    "Carausius morosus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Queensland Fruit Fly",
+   "aliases": [
+    "Q-fly",
+    "Bactrocera tryoni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tree Weta",
+   "aliases": [
+    "Wellington tree weta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cave Weta",
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand Glow-worm",
+   "aliases": [
+    "NZ glow-worm",
+    "Arachnocampa",
+    "Arachnocampa luminosa",
+    "Titiwai",
+    "Waitomo glow-worm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Buckeye",
+   "aliases": [
+    "Common buckeye"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Question Mark",
+   "tier": 5
+  },
+  {
+   "answer": "Gulf Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Pipevine Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Karner Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Plain Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Common Crow",
+   "tier": 5
+  },
+  {
+   "answer": "Common Mormon",
+   "tier": 5
+  },
+  {
+   "answer": "Lime Butterfly",
+   "aliases": [
+    "Lime swallowtail",
+    "Chequered swallowtail",
+    "Lemon butterfly",
+    "Papilio demoleus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Jezebel",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Birdwing",
+   "tier": 5
+  },
+  {
+   "answer": "Kaiser-i-Hind",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Leafwing",
+   "aliases": [
+    "Oakleaf butterfly",
+    "Dead leaf butterfly",
+    "Orange oakleaf",
+    "Kallima"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ulysses Butterfly",
+   "aliases": [
+    "Blue emperor",
+    "Ulysses",
+    "Ulysses swallowtail",
+    "Papilio ulysses",
+    "Blue Mountain butterfly",
+    "Blue Mountain swallowtail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cairns Birdwing",
+   "tier": 5
+  },
+  {
+   "answer": "Duke of Burgundy",
+   "tier": 5
+  },
+  {
+   "answer": "Silver-washed Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Grayling",
+   "tier": 5
+  },
+  {
+   "answer": "Large Copper",
+   "tier": 5
+  },
+  {
+   "answer": "White Admiral",
+   "tier": 5
+  },
+  {
+   "answer": "Swallowtail Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Chaser",
+   "tier": 5
+  },
+  {
+   "answer": "Globe Skimmer",
+   "aliases": [
+    "Wandering glider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Golden-ringed Dragonfly",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Hawker",
+   "tier": 5
+  },
+  {
+   "answer": "Beautiful Demoiselle",
+   "tier": 5
+  },
+  {
+   "answer": "Azure Damselfly",
+   "tier": 5
+  },
+  {
+   "answer": "Blue-tailed Damselfly",
+   "tier": 5
+  },
+  {
+   "answer": "Stable Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Warble Fly",
+   "tier": 5
+  },
+  {
+   "answer": "St Mark's Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Snipe Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Culex",
+   "aliases": [
+    "Common house mosquito",
+    "Culex pipiens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elephant Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Two-spot Ladybird",
+   "tier": 5
+  },
+  {
+   "answer": "22-spot Ladybird",
+   "tier": 5
+  },
+  {
+   "answer": "Bloody-nosed Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Green Tiger Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Bess Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Namib Desert Beetle",
+   "aliases": [
+    "Fog-basking beetle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Superworm",
+   "tier": 5
+  },
+  {
+   "answer": "Waxworm",
+   "tier": 5
+  },
+  {
+   "answer": "Wallace's Giant Bee",
+   "aliases": [
+    "Megachile pluto"
+   ],
+   "tier": 5,
+   "lore": "The world's largest bee, lost to science for 38 years until it was found again in Indonesia in 2019."
+  },
+  {
+   "answer": "Wool Carder Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Ivy Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Tawny Mining Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Sand Wasp",
+   "tier": 5
+  },
+  {
+   "answer": "Bee-wolf",
+   "tier": 5
+  },
+  {
+   "answer": "Fairyfly",
+   "tier": 5,
+   "lore": "Among the smallest insects known: some are smaller than a single-celled amoeba."
+  },
+  {
+   "answer": "Bald-faced Hornet",
+   "tier": 5
+  },
+  {
+   "answer": "Panda Ant",
+   "tier": 5
+  },
+  {
+   "answer": "Crazy Ant",
+   "aliases": [
+    "Yellow crazy ant"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sugar Ant",
+   "tier": 5
+  },
+  {
+   "answer": "Meat Ant",
+   "tier": 5
+  },
+  {
+   "answer": "Dracula Ant",
+   "tier": 5
+  },
+  {
+   "answer": "Titanomyrma",
+   "tier": 5
+  },
+  {
+   "answer": "Water Measurer",
+   "tier": 5
+  },
+  {
+   "answer": "Hawthorn Shieldbug",
+   "tier": 5
+  },
+  {
+   "answer": "Psyllid",
+   "aliases": [
+    "Lerp",
+    "Jumping plant louse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lac Insect",
+   "tier": 5
+  },
+  {
+   "answer": "Woolly Aphid",
+   "tier": 5
+  },
+  {
+   "answer": "Great Green Bush-cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Meadow Grasshopper",
+   "tier": 5
+  },
+  {
+   "answer": "Groundhopper",
+   "aliases": [
+    "Pygmy grasshopper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "King Cricket",
+   "aliases": [
+    "Parktown prawn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mormon Cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Ghost Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Devil's Flower Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Prickly Stick Insect",
+   "aliases": [
+    "Macleay's spectre",
+    "Spiny leaf insect",
+    "Extatosoma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Webspinner",
+   "aliases": [
+    "Embioptera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice Crawler",
+   "aliases": [
+    "Rock crawler",
+    "Grylloblattid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barklouse",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Earwig",
+   "aliases": [
+    "Saint Helena earwig"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Human Flea",
+   "aliases": [
+    "Pulex irritans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chewing Louse",
+   "aliases": [
+    "Bird louse",
+    "Sheep louse"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fishfly",
+   "tier": 5
+  },
+  {
+   "answer": "Owlfly",
+   "tier": 5
+  },
+  {
+   "answer": "Mantisfly",
+   "tier": 5
+  },
+  {
+   "answer": "Hangingfly",
+   "tier": 5
+  },
+  {
+   "answer": "Formosan Termite",
+   "tier": 5
+  },
+  {
+   "answer": "Death's Head Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Burrowing Cockroach",
+   "aliases": [
+    "Rhinoceros cockroach"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thick-headed Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Picture-winged Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Squash Bee",
+   "aliases": [
+    "Peponapis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spider Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Larder Beetle",
+   "aliases": [
+    "Bacon beetle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pine Weevil",
+   "aliases": [
+    "Hylobius abietis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Forktail",
+   "aliases": [
+    "Eastern forktail",
+    "Ischnura"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Common Castor",
+   "tier": 5
+  },
+  {
+   "answer": "Common Sailer",
+   "tier": 5
+  },
+  {
+   "answer": "Dainty Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Common Brown",
+   "tier": 5
+  },
+  {
+   "answer": "Maguey Worm",
+   "aliases": [
+    "Agave worm",
+    "Mezcal worm",
+    "Gusano de maguey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucifer Bee",
+   "aliases": [
+    "Megachile lucifer"
+   ],
+   "tier": 5,
+   "lore": "Named in 2025 for the devil-like horns on the female's face. It was found in Western Australia, visiting a rare wildflower."
+  },
+  {
+   "answer": "Acrophylla alta",
+   "tier": 5,
+   "lore": "Named in 2025 from the treetops of north Queensland's rainforest. At about 44 g, it may be Australia's heaviest insect."
+  },
+  {
+   "answer": "Swiftiephylus",
+   "tier": 5,
+   "lore": "A genus of plant bugs that live on Australia's she-oaks, named in 2026 for Taylor Swift's fans, the Swifties."
+  },
+  {
+   "answer": "Budworm",
+   "aliases": [
+    "Spruce budworm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Webworm",
+   "tier": 5
+  },
+  {
+   "answer": "Cankerworm",
+   "tier": 5
+  },
+  {
+   "answer": "Huhu Grub",
+   "aliases": [
+    "Huhu beetle",
+    "Huhu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puriri Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Velvety Tree Ant",
+   "aliases": [
+    "Escamoles",
+    "Liometopum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lesser House Fly",
+   "aliases": [
+    "Fannia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scuttle Fly",
+   "aliases": [
+    "Phorid fly",
+    "Phorid",
+    "Coffin fly"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Olive Fly",
+   "aliases": [
+    "Olive fruit fly",
+    "Bactrocera oleae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Carrot Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Onion Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Cabbage Root Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Tachinid Fly",
+   "aliases": [
+    "Tachinid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tumbu Fly",
+   "aliases": [
+    "Mango fly",
+    "Cordylobia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hessian Fly",
+   "tier": 5
+  },
+  {
+   "answer": "Phantom Midge",
+   "aliases": [
+    "Chaoborus",
+    "Glassworm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gallinipper",
+   "aliases": [
+    "Psorophora"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bee Louse",
+   "aliases": [
+    "Braula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow Scorpionfly",
+   "aliases": [
+    "Boreus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angel Insect",
+   "aliases": [
+    "Zorapteran",
+    "Zoraptera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twisted-wing Parasite",
+   "aliases": [
+    "Strepsipteran",
+    "Strepsiptera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Great Yellow Bumblebee",
+   "tier": 5
+  },
+  {
+   "answer": "Rusty Patched Bumblebee",
+   "aliases": [
+    "Bombus affinis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwarf Honey Bee",
+   "aliases": [
+    "Apis florea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teddy Bear Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Blue-banded Bee",
+   "aliases": [
+    "Amegilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hairy-footed Flower Bee",
+   "aliases": [
+    "Anthophora plumipes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plasterer Bee",
+   "aliases": [
+    "Polyester bee",
+    "Colletes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow-faced Bee",
+   "aliases": [
+    "Hylaeus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Digger Bee",
+   "tier": 5
+  },
+  {
+   "answer": "Tree Wasp",
+   "tier": 5
+  },
+  {
+   "answer": "Median Wasp",
+   "tier": 5
+  },
+  {
+   "answer": "Saxon Wasp",
+   "tier": 5
+  },
+  {
+   "answer": "Executioner Wasp",
+   "aliases": [
+    "Polistes carnifex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ensign Wasp",
+   "tier": 5
+  },
+  {
+   "answer": "Scoliid Wasp",
+   "aliases": [
+    "Scoliid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Braconid Wasp",
+   "aliases": [
+    "Braconid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chalcid Wasp",
+   "aliases": [
+    "Chalcid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diamondback Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Corn Borer",
+   "aliases": [
+    "European corn borer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cabbage Looper",
+   "tier": 5
+  },
+  {
+   "answer": "Pine Processionary",
+   "tier": 5
+  },
+  {
+   "answer": "Lappet",
+   "aliases": [
+    "Lappet moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oak Eggar",
+   "tier": 5
+  },
+  {
+   "answer": "Fox Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Drinker",
+   "aliases": [
+    "Drinker moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kentish Glory",
+   "tier": 5
+  },
+  {
+   "answer": "Vapourer",
+   "aliases": [
+    "Vapourer moth",
+    "Rusty tussock moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Herald",
+   "aliases": [
+    "Herald moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angle Shades",
+   "tier": 5
+  },
+  {
+   "answer": "Old Lady",
+   "aliases": [
+    "Old lady moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Underwing",
+   "tier": 5
+  },
+  {
+   "answer": "Mother Shipton",
+   "tier": 5
+  },
+  {
+   "answer": "Scarlet Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Jersey Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Ruby Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Mottled Umber",
+   "tier": 5
+  },
+  {
+   "answer": "Brimstone Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Lackey",
+   "aliases": [
+    "Lackey moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "December Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Mint Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Pine Hawk-moth",
+   "tier": 5
+  },
+  {
+   "answer": "Convolvulus Hawk-moth",
+   "tier": 5
+  },
+  {
+   "answer": "Bee Hawk-moth",
+   "tier": 5
+  },
+  {
+   "answer": "Oleander Hawk-moth",
+   "tier": 5
+  },
+  {
+   "answer": "White-lined Sphinx",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Leopard Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Imperial Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Hickory Horned Devil",
+   "aliases": [
+    "Regal moth",
+    "Royal walnut moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Promethea Moth",
+   "aliases": [
+    "Promethea silkmoth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ailanthus Silkmoth",
+   "aliases": [
+    "Samia cynthia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indian Moon Moth",
+   "aliases": [
+    "Actias selene"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasar Silkworm",
+   "aliases": [
+    "Tussah",
+    "Tussar",
+    "Antheraea mylitta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Muga Silkmoth",
+   "aliases": [
+    "Antheraea assamensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eri Silkmoth",
+   "aliases": [
+    "Eri silkworm",
+    "Samia ricini"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Emperor Gum Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Zodiac Moth",
+   "tier": 5
+  },
+  {
+   "answer": "Puss Caterpillar",
+   "aliases": [
+    "Asp caterpillar",
+    "Southern flannel moth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saddleback Caterpillar",
+   "tier": 5
+  },
+  {
+   "answer": "Large Heath",
+   "tier": 5
+  },
+  {
+   "answer": "Silver-studded Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Small Blue",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Argus",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Brown Argus",
+   "tier": 5
+  },
+  {
+   "answer": "Essex Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "Dingy Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "Grizzled Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "Silver-spotted Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "Lulworth Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "Chequered Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "White-letter Hairstreak",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Hairstreak",
+   "tier": 5
+  },
+  {
+   "answer": "Black Hairstreak",
+   "tier": 5
+  },
+  {
+   "answer": "High Brown Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Pearl-bordered Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Small Pearl-bordered Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Marsh Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Glanville Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Heath Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Wood White",
+   "tier": 5
+  },
+  {
+   "answer": "Large Tortoiseshell",
+   "tier": 5
+  },
+  {
+   "answer": "Scotch Argus",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Ringlet",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Comma",
+   "tier": 5
+  },
+  {
+   "answer": "American Lady",
+   "aliases": [
+    "American painted lady"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pearl Crescent",
+   "tier": 5
+  },
+  {
+   "answer": "Variegated Fritillary",
+   "tier": 5
+  },
+  {
+   "answer": "Julia",
+   "aliases": [
+    "Julia butterfly",
+    "Julia heliconian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Queen Butterfly",
+   "tier": 5
+  },
+  {
+   "answer": "Spicebush Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Anise Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Checkered White",
+   "tier": 5
+  },
+  {
+   "answer": "Spring Azure",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Tailed-blue",
+   "tier": 5
+  },
+  {
+   "answer": "Gray Hairstreak",
+   "aliases": [
+    "Grey hairstreak"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-spotted Purple",
+   "tier": 5
+  },
+  {
+   "answer": "Hackberry Emperor",
+   "tier": 5
+  },
+  {
+   "answer": "Tawny Emperor",
+   "tier": 5
+  },
+  {
+   "answer": "Common Wood-nymph",
+   "tier": 5
+  },
+  {
+   "answer": "Baltimore Checkerspot",
+   "tier": 5
+  },
+  {
+   "answer": "Fiery Skipper",
+   "tier": 5
+  },
+  {
+   "answer": "Xerces Blue",
+   "tier": 5,
+   "lore": "Last seen in San Francisco in the early 1940s, the first American butterfly known to have been wiped out by a city's growth."
+  },
+  {
+   "answer": "Blue Mormon",
+   "tier": 5
+  },
+  {
+   "answer": "Common Rose",
+   "tier": 5
+  },
+  {
+   "answer": "Crimson Rose",
+   "tier": 5
+  },
+  {
+   "answer": "Tailed Jay",
+   "tier": 5
+  },
+  {
+   "answer": "Common Jay",
+   "tier": 5
+  },
+  {
+   "answer": "Common Emigrant",
+   "tier": 5
+  },
+  {
+   "answer": "Common Grass Yellow",
+   "tier": 5
+  },
+  {
+   "answer": "Great Eggfly",
+   "tier": 5
+  },
+  {
+   "answer": "Danaid Eggfly",
+   "tier": 5
+  },
+  {
+   "answer": "Tawny Coster",
+   "tier": 5
+  },
+  {
+   "answer": "Lemon Pansy",
+   "tier": 5
+  },
+  {
+   "answer": "Peacock Pansy",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Pansy",
+   "aliases": [
+    "Gray Pansy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chocolate Pansy",
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Pansy",
+   "tier": 5
+  },
+  {
+   "answer": "Common Evening Brown",
+   "tier": 5
+  },
+  {
+   "answer": "Common Palmfly",
+   "tier": 5
+  },
+  {
+   "answer": "Tamil Yeoman",
+   "tier": 5
+  },
+  {
+   "answer": "Malabar Banded Peacock",
+   "tier": 5
+  },
+  {
+   "answer": "Common Peacock",
+   "tier": 5
+  },
+  {
+   "answer": "Paris Peacock",
+   "tier": 5
+  },
+  {
+   "answer": "Malabar Tree Nymph",
+   "tier": 5
+  },
+  {
+   "answer": "Red Pierrot",
+   "tier": 5
+  },
+  {
+   "answer": "Common Pierrot",
+   "tier": 5
+  },
+  {
+   "answer": "Grass Jewel",
+   "tier": 5
+  },
+  {
+   "answer": "Striped Tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Richmond Birdwing",
+   "tier": 5
+  },
+  {
+   "answer": "Orchard Swallowtail",
+   "tier": 5
+  },
+  {
+   "answer": "Australian Painted Lady",
+   "tier": 5
+  },
+  {
+   "answer": "Caper White",
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Wanderer",
+   "tier": 5
+  },
+  {
+   "answer": "Meadow Argus",
+   "tier": 5
+  },
+  {
+   "answer": "Imperial Hairstreak",
+   "tier": 5
+  },
+  {
+   "answer": "Goliath Birdwing",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Birdwing",
+   "tier": 5
+  },
+  {
+   "answer": "Paradise Birdwing",
+   "tier": 5
+  },
+  {
+   "answer": "Postman Butterfly",
+   "aliases": [
+    "Postman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-tailed Skimmer",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Hawker",
+   "tier": 5
+  },
+  {
+   "answer": "Emerald Damselfly",
+   "tier": 5
+  },
+  {
+   "answer": "Twelve-spotted Skimmer",
+   "tier": 5
+  },
+  {
+   "answer": "Widow Skimmer",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Pondhawk",
+   "aliases": [
+    "Pondhawk"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Halloween Pennant",
+   "tier": 5
+  },
+  {
+   "answer": "Blue Dasher",
+   "tier": 5
+  },
+  {
+   "answer": "Ebony Jewelwing",
+   "aliases": [
+    "Jewelwing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meadowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Clubtail",
+   "tier": 5
+  },
+  {
+   "answer": "Petaltail",
+   "aliases": [
+    "Giant petaltail"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rubyspot",
+   "tier": 5
+  },
+  {
+   "answer": "Bluet",
+   "tier": 5
+  },
+  {
+   "answer": "Spreadwing",
+   "tier": 5
+  },
+  {
+   "answer": "Drugstore Beetle",
+   "aliases": [
+    "Biscuit beetle",
+    "Bread beetle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cigarette Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Hide Beetle",
+   "aliases": [
+    "Dermestes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Powderpost Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Ambrosia Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Asparagus Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Cucumber Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Bean Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Bean Weevil",
+   "tier": 5
+  },
+  {
+   "answer": "Pea Weevil",
+   "tier": 5
+  },
+  {
+   "answer": "Nut Weevil",
+   "tier": 5
+  },
+  {
+   "answer": "Screech Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Actaeon Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow Stag Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Golden Stag Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Water Penny",
+   "tier": 5
+  },
+  {
+   "answer": "Riffle Beetle",
+   "tier": 5
+  },
+  {
+   "answer": "Toktokkie",
+   "tier": 5
+  },
+  {
+   "answer": "Ambush Bug",
+   "tier": 5
+  },
+  {
+   "answer": "Leaf-footed Bug",
+   "tier": 5
+  },
+  {
+   "answer": "Capsid Bug",
+   "aliases": [
+    "Capsid",
+    "Plant bug",
+    "Mirid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seed Bug",
+   "tier": 5
+  },
+  {
+   "answer": "Grape Phylloxera",
+   "aliases": [
+    "Phylloxera"
+   ],
+   "tier": 5,
+   "lore": "A tiny aphid relative from America that wiped out most of Europe's vineyards in the late 1800s."
+  },
+  {
+   "answer": "Hemlock Woolly Adelgid",
+   "aliases": [
+    "Adelgid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cottony Cushion Scale",
+   "tier": 5
+  },
+  {
+   "answer": "Dog-day Cicada",
+   "aliases": [
+    "Annual cicada"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow Monday",
+   "tier": 5
+  },
+  {
+   "answer": "Black Prince",
+   "aliases": [
+    "Black Prince cicada"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cherry Nose",
+   "tier": 5
+  },
+  {
+   "answer": "Floury Baker",
+   "tier": 5
+  },
+  {
+   "answer": "Double Drummer",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Locust",
+   "tier": 5
+  },
+  {
+   "answer": "Red Locust",
+   "tier": 5
+  },
+  {
+   "answer": "Australian Plague Locust",
+   "aliases": [
+    "Plague locust"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spur-throated Locust",
+   "tier": 5
+  },
+  {
+   "answer": "Bombay Locust",
+   "tier": 5
+  },
+  {
+   "answer": "Common Green Grasshopper",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous Grasshopper",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow Grasshopper",
+   "aliases": [
+    "Painted grasshopper"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Two-spotted Cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Banded Cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Speckled Bush-cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Dark Bush-cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Oak Bush-cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Roesel's Bush-cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Wart-biter",
+   "tier": 5
+  },
+  {
+   "answer": "Leaf-mimic Katydid",
+   "tier": 5
+  },
+  {
+   "answer": "Peacock Katydid",
+   "tier": 5
+  },
+  {
+   "answer": "Conehead",
+   "aliases": [
+    "Conehead katydid"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shield-backed Katydid",
+   "tier": 5
+  },
+  {
+   "answer": "Pink Katydid",
+   "tier": 5
+  },
+  {
+   "answer": "Armoured Ground Cricket",
+   "aliases": [
+    "Koringkriek",
+    "Armored Ground Cricket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Giant Asian Mantis",
+   "aliases": [
+    "Hierodula"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dead Leaf Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Carolina Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Spiny Flower Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Flower Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "African Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Boxer Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Unicorn Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Shield Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Conehead Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Grass Mantis",
+   "tier": 5
+  },
+  {
+   "answer": "Jungle Nymph",
+   "aliases": [
+    "Malaysian jungle nymph",
+    "Heteropteryx dilatata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink-winged Stick Insect",
+   "tier": 5
+  },
+  {
+   "answer": "Thorny Devil Stick Insect",
+   "aliases": [
+    "Eurycantha calcarata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Annam Stick Insect",
+   "tier": 5
+  },
+  {
+   "answer": "Goliath Stick Insect",
+   "aliases": [
+    "Eurycnema goliath"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chan's Megastick",
+   "aliases": [
+    "Phobaeticus chani"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dubia Roach",
+   "aliases": [
+    "Dubia cockroach",
+    "Orange-spotted cockroach",
+    "Blaptica dubia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australian Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Smoky Brown Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Brown-banded Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Turkestan Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Surinam Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Asian Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Florida Woods Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Tawny Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Lobster Roach",
+   "aliases": [
+    "Nauphoeta cinerea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Glow-spot Cockroach",
+   "tier": 5
+  },
+  {
+   "answer": "Magnetic Termite",
+   "aliases": [
+    "Compass termite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cathedral Termite",
+   "tier": 5
+  },
+  {
+   "answer": "Drywood Termite",
+   "tier": 5
+  },
+  {
+   "answer": "Subterranean Termite",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Northern Termite",
+   "aliases": [
+    "Mastotermes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Razor Grinder",
+   "aliases": [
+    "Razor grinder cicada"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green-head Ant",
+   "aliases": [
+    "Metallic pony ant",
+    "Rhytidoponera metallica"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bag-shelter Moth",
+   "aliases": [
+    "Bag moth",
+    "Ochrogaster lunifer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cup Moth",
+   "aliases": [
+    "Cup moths",
+    "Chinese junk caterpillar",
+    "Mottled cup moth",
+    "Doratifera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grapevine Moth",
+   "aliases": [
+    "Phalaenoides glycinae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bush Cockroach",
+   "aliases": [
+    "Ellipsidion",
+    "Ellipsidion australe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Howe Island Stick Insect",
+   "aliases": [
+    "Lord Howe stick insect",
+    "Tree lobster",
+    "Dryococelus australis",
+    "Lord Howe Island phasmid",
+    "Dryococelus",
+    "Land lobster"
+   ],
+   "tier": 6,
+   "lore": "Thought extinct for 80 years until a few were found in 2001 under a single bush on Ball's Pyramid, a sea stack off Lord Howe Island."
+  },
+  {
+   "answer": "Heel-walker",
+   "aliases": [
+    "Gladiator",
+    "Mantophasmatodea",
+    "Mantophasmid"
+   ],
+   "tier": 6,
+   "lore": "Recognised in 2002 as a whole new order of insects, the first in almost 90 years."
+  },
+  {
+   "answer": "Diabolical Ironclad Beetle",
+   "aliases": [
+    "Ironclad beetle",
+    "Phloeodes diabolicus"
+   ],
+   "tier": 6,
+   "lore": "Its armour is so tough that it can survive being run over by a car."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Insect",
+   "aliases": [
+    "Insects"
+   ],
+   "reason": "That's the question. Name one."
+  },
+  {
+   "answer": "Creepy-crawly",
+   "aliases": [
+    "Minibeast",
+    "Critter"
+   ],
+   "reason": "A word for any small creature, not just insects. Name one."
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Tarantula",
+    "Black widow",
+    "Wolf spider",
+    "Money spider",
+    "Cellar spider",
+    "Daddy longlegs spider",
+    "Spiderling",
+    "Whip spider",
+    "Amblypygid",
+    "Book scorpion",
+    "Whip scorpion",
+    "Vinegaroon",
+    "Pseudoscorpion",
+    "Camel spider",
+    "Solifuge",
+    "Sun spider",
+    "Huntsman",
+    "Huntsman spider",
+    "Huntsmen",
+    "Redback",
+    "Redback spider",
+    "Funnel-web",
+    "Funnel-web spider",
+    "Sydney funnel-web",
+    "White-tail spider",
+    "White-tailed spider",
+    "Trapdoor spider",
+    "Peacock spider",
+    "Golden orb weaver",
+    "Orb weaver",
+    "St Andrew's Cross spider",
+    "Mouse spider",
+    "Jumping spider",
+    "Katipō"
+   ],
+   "reason": "An arachnid, with eight legs. Insects have six."
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions"
+   ],
+   "reason": "An arachnid, with eight legs and a sting in its tail."
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Ticks",
+    "Deer tick",
+    "Dog tick",
+    "Paralysis tick",
+    "Scrub tick",
+    "Bush tick",
+    "Cattle tick"
+   ],
+   "reason": "An arachnid, related to spiders. Count its legs: eight."
+  },
+  {
+   "answer": "Mites",
+   "aliases": [
+    "Dust mite",
+    "Spider mite",
+    "Red spider mite",
+    "Chigger",
+    "Harvest mite",
+    "Varroa mite"
+   ],
+   "reason": "An arachnid, a tiny cousin of the ticks."
+  },
+  {
+   "answer": "Harvestman",
+   "aliases": [
+    "Harvestmen",
+    "Harvest spider"
+   ],
+   "reason": "An arachnid, neither spider nor insect."
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes",
+    "Garden centipede",
+    "House centipede",
+    "Pauropod",
+    "Symphylan"
+   ],
+   "reason": "A myriapod, with far too many legs to be an insect."
+  },
+  {
+   "answer": "Millipede",
+   "aliases": [
+    "Millipedes",
+    "Arthropleura"
+   ],
+   "reason": "A myriapod, with two pairs of legs on most of its segments."
+  },
+  {
+   "answer": "Woodlouse",
+   "aliases": [
+    "Woodlice",
+    "Pill bug",
+    "Roly-poly",
+    "Slater",
+    "Sowbug",
+    "Pill woodlouse"
+   ],
+   "reason": "A crustacean, a land-living cousin of crabs and shrimps."
+  },
+  {
+   "answer": "Earthworm",
+   "aliases": [
+    "Worm",
+    "Worms",
+    "Leech"
+   ],
+   "reason": "An annelid, with no legs at all."
+  },
+  {
+   "answer": "Slug",
+   "aliases": [
+    "Snail",
+    "Slugs",
+    "Snails"
+   ],
+   "reason": "A mollusc, not an insect."
+  },
+  {
+   "answer": "Springtail",
+   "aliases": [
+    "Springtails",
+    "Proturan",
+    "Dipluran",
+    "Snow flea"
+   ],
+   "reason": "A six-legged cousin of the insects, but no longer counted as one."
+  },
+  {
+   "answer": "Tardigrade",
+   "aliases": [
+    "Water bear",
+    "Moss piglet"
+   ],
+   "reason": "A water bear, with eight stubby legs. Not an insect."
+  },
+  {
+   "answer": "Trilobite",
+   "aliases": [
+    "Trilobites",
+    "Sea scorpion",
+    "Eurypterid"
+   ],
+   "reason": "An ancient sea creature with jointed legs, not an insect."
+  },
+  {
+   "answer": "Crabs",
+   "aliases": [
+    "Lobster",
+    "Shrimp",
+    "Krill",
+    "Reef lobsters",
+    "Red lobsters",
+    "Green lobster",
+    "Rock lobster",
+    "Spiny lobster",
+    "Slipper lobster",
+    "Squat lobster",
+    "Blue lobster",
+    "Landhoppers",
+    "Sandhopper",
+    "Beach flea",
+    "Lawn shrimp",
+    "Sea louses",
+    "Fish louse",
+    "Barnacle",
+    "Water flea",
+    "Daphnia",
+    "Copepod",
+    "Brine shrimp",
+    "Sea monkey",
+    "Fairy shrimp",
+    "Tadpole shrimp",
+    "Sea slater",
+    "Isopod"
+   ],
+   "reason": "A crustacean, not an insect."
+  },
+  {
+   "answer": "Gypsy moth",
+   "reason": "Dropped in America in 2021 because it contains a slur. The moth's new name, from 2022, comes from its soft, sponge-like egg masses."
+  },
+  {
+   "answer": "Cuckoo spit",
+   "reason": "Froth, not an insect, though a young insect hides inside it."
+  },
+  {
+   "answer": "Chrysalis",
+   "aliases": [
+    "Pupa",
+    "Pupae",
+    "Cocoon",
+    "Larva",
+    "Larvae",
+    "Nymph"
+   ],
+   "reason": "A stage of life, not a kind of insect. Name the insect."
+  },
+  {
+   "answer": "Nit",
+   "reason": "A louse's egg. Name the insect that laid it."
+  },
+  {
+   "answer": "Jiminy Cricket",
+   "reason": "A character from Pinocchio, not a species."
+  },
+  {
+   "answer": "Maya the Bee",
+   "reason": "A cartoon bee, not a species."
+  },
+  {
+   "answer": "Very Hungry Caterpillar",
+   "aliases": [
+    "Hungry caterpillar"
+   ],
+   "reason": "A picture-book character, not a species."
+  },
+  {
+   "answer": "Mothra",
+   "reason": "A giant moth monster from Japanese films."
+  },
+  {
+   "answer": "Ant-Man",
+   "reason": "A Marvel superhero, not an ant."
+  },
+  {
+   "answer": "Beetlejuice",
+   "reason": "A ghost from the films, not a beetle."
+  },
+  {
+   "answer": "Betelgeuse",
+   "reason": "A red giant star in Orion, not a beetle."
+  },
+  {
+   "answer": "Butterfree",
+   "aliases": [
+    "Caterpie",
+    "Beedrill",
+    "Scyther",
+    "Heracross",
+    "Pinsir",
+    "Metapod",
+    "Weedle",
+    "Volcarona"
+   ],
+   "reason": "A Pokémon, not an insect of this world."
+  },
+  {
+   "answer": "Slow worms",
+   "aliases": [
+    "Blindworm"
+   ],
+   "reason": "A legless lizard, not a worm or an insect."
+  },
+  {
+   "answer": "Water spiders",
+   "aliases": [
+    "Diving bell spider"
+   ],
+   "reason": "A spider that lives under water in a bubble of air. Eight legs, so not an insect."
+  },
+  {
+   "answer": "Sea spider",
+   "aliases": [
+    "Pycnogonid"
+   ],
+   "reason": "A sea creature with long legs, neither spider nor insect."
+  },
+  {
+   "answer": "Velvet worm",
+   "aliases": [
+    "Peripatus",
+    "Onychophoran"
+   ],
+   "reason": "Neither worm nor insect, but an animal of its own kind, with far more than six legs."
+  },
+  {
+   "answer": "Horseshoe crab",
+   "reason": "A sea creature closer kin to spiders than to insects."
+  },
+  {
+   "answer": "Tapeworm",
+   "aliases": [
+    "Nematode",
+    "Roundworm",
+    "Flatworm",
+    "Planarian"
+   ],
+   "reason": "A worm with no legs at all, and not an insect."
+  },
+  {
+   "answer": "Arthropod",
+   "aliases": [
+    "Invertebrate",
+    "Hexapod"
+   ],
+   "reason": "Too broad. Name an insect."
+  }
+ ],
+ "section": "Animals"
+}

@@ -1,0 +1,48 @@
+id: biology-egg-layers
+text: Name an animal that lays eggs.
+flavor: Something laid eggs in the rock pools below the lighthouse. They are hatching now, one by one.
+rules: Any animal that lays eggs, by name or by group.
+section: Animals
+---
+1 Chicken | Chickens | Hen | Hens | Chook | Chooks
+1 Duck | Ducks | Goose | Geese | Swan | Swans
+1 Birds | Bird | Any bird
+1 Platypus
+1 Echidna | Echidnas | Spiny anteater
+1 Snake | Snakes | Python | Pythons
+2 Turtle | Turtles | Sea turtle | Tortoise | Tortoises
+2 Crocodile | Crocodiles | Alligator | Alligators | Caiman
+2 Lizard | Lizards | Gecko | Geckos | Goanna | Goannas | Iguana | Komodo dragon | Bearded dragon
+2 Fish | Salmon | Goldfish | Clownfish | Trout | Cod | Fishes
+2 Frog | Frogs | Toad | Toads | Amphibians | Salamander
+2 Insects | Insect | Bee | Ant | Butterfly | Moth | Mosquito | Fly | Beetle | Cockroach | Ladybird | Queen bee | Queen ant
+2 Spider | Spiders | Huntsman | Redback
+2 Ostrich | Emu | Emus | Cassowary | Kiwi | Penguin | Penguins | Parrot | Owl | Eagle | Robin | Magpie | Pigeon | Kookaburra | Seagull
+2 Octopus | Octopuses | Squid | Cuttlefish
+2 Shark | Sharks | Port Jackson shark | Horn shark | Ray | Skate :: Some sharks lay egg cases called mermaid's purses.
+2 Snail | Snails | Slug | Slugs
+2 Crab | Crabs | Lobster | Prawn | Shrimp | Crayfish | Yabby | Yabbies
+2 Monotremes | Monotreme
+2 Reptiles | Reptile
+2 Dinosaurs | Dinosaur | T. rex | Pterosaurs | Pterodactyl
+2 Worms | Earthworms | Tapeworms
+2 Quail | Turkey | Pheasant | Peacock
+3 Starfish | Sea urchin | Sea star | Coral | Jellyfish
+3 Scorpion | Scorpions | Tick | Ticks | Mite | Mites | Lice | Nits
+3 Seahorse :: Seahorse mums lay eggs into the dad's pouch, and he gives birth.
+3 Butterflies | Monarch | Silkworm
+3 Oyster | Oysters | Clam | Mussel | Scallop
+3 Malleefowl | Brush turkey | Mound builders | Megapodes | Scrubfowl
+3 Hummingbird | Hummingbirds | Cuckoo | Cuckoos
+3 Leatherback | Green turtle | Loggerhead | Flatback turtle
+3 Tuatara
+3 Axolotl | Newt | Newts
+3 Lungfish | Queensland lungfish
+3 Sea snake | Sea snakes | Olive python | Carpet python
+3 Elephant bird | Moa | Aepyornis | Dodo
+4 Mudskipper | Weedy seadragon | Leafy seadragon | Seadragon
+4 Long-beaked echidna | Short-beaked echidna | Puggle
+4 Velvet worm | Peripatus
+4 Horseshoe crab | Horseshoe crabs
+6 Caecilian | Caecilians :: Some caecilians, limbless burrowing amphibians, lay eggs and then feed the hatchlings on the outer layer of their own skin.
+x Cow | Dog | Cat | Kangaroo | Human | Whale | Dolphin :: Mammals like these give birth to live young.

@@ -1,0 +1,47 @@
+id: statistics-nutrition-label
+text: Name something you'd find on a nutrition label or food packet.
+flavor: The tin washed up on the beach lists its ingredients: salt, water, and something that has no name in English.
+rules: Anything printed on Australian food packaging: nutrition figures, health ratings, dates and labels.
+section: Stats in life
+---
+1 Energy | Kilojoules | kJ | Calories | Cal | Kilocalories
+1 Protein
+1 Fat | Total fat | Fats
+1 Sugar | Sugars | Added sugar
+1 Carbohydrates | Carbs | Carbohydrate
+1 Ingredients | Ingredients list | Ingredient list
+2 Saturated fat | Sat fat | Trans fat | Saturated
+2 Sodium | Salt
+2 Serving size | Servings per pack | Serve size | Per serve | Per 100g | Per 100 grams | Servings per package
+2 Use by date | Use-by date | Best before | Best before date | Expiry date | Expiry
+2 Health Star Rating | Health stars | Star rating
+2 Allergens | Allergy information | May contain traces | Contains nuts | Gluten free | Nut free | Contains milk | Allergy warning
+2 Fibre | Dietary fibre | Fiber
+2 Barcode | Bar code | Price | Weight | Net weight | Volume | Net contents
+2 Country of origin | Made in Australia | Product of Australia | Australian made | Kangaroo logo | Made from imported ingredients
+2 Percentage daily intake | Daily intake | % DI | DI | Daily intake guide
+2 Brand | Logo | Company name | Manufacturer | Address
+2 Storage instructions | Keep refrigerated | Store in a cool dry place | Refrigerate after opening | Keep frozen
+2 Cooking instructions | Directions | Microwave instructions | Preparation
+2 Vitamins | Minerals | Calcium | Iron | Vitamin C | Vitamin D | Potassium
+2 Recycling symbol | Recycling label | Australasian Recycling Label | ARL | Recycle | REDcycle
+2 Vegan | Vegetarian | Halal | Kosher | Organic | Certified organic | Free range | Plant-based | Dairy free
+2 Preservatives | Additives | Food additives | Colours | Flavours | E numbers | Numbers | MSG | 621
+3 Cholesterol | Polyunsaturated | Monounsaturated | Omega-3 | Omega 3
+3 Percentage of key ingredient | Percentage labelling | Characterising ingredient | 25% strawberries
+3 Batch number | Lot number | Production code | Packed on date
+3 Low fat | Reduced fat | Light | Lite | No added sugar | Sugar free | High protein | Low salt | Keto | Low carb | Wholegrain
+3 Glycaemic index | GI | Low GI
+3 Caffeine | Contains caffeine | Not suitable for children
+3 Heart Foundation tick | National Heart Foundation tick | The tick
+3 Choking warning | Small parts | Not suitable for children under 3
+3 Customer service number | Phone number | Website | QR code | Social media
+3 Sugar alcohols | Polyols | Laxative warning | Excess consumption may have a laxative effect
+3 Halal certification | Kosher certification | Fairtrade | Rainforest Alliance | RSPO | Dolphin safe | MSC | Sustainable seafood
+3 Alcohol content | Standard drinks | Pregnancy warning | Not for pregnant women
+4 Gluten-free symbol | Crossed grain symbol | Coeliac Australia
+4 Kilojoules per serve | Energy per 100g | Average quantity
+4 Antioxidants | Probiotics | Live cultures | Prebiotics
+4 Nutrition Information Panel | NIP | Nutrition panel
+5 Food Standards Code | FSANZ | Food Standards Australia New Zealand
+6 8700 kJ | 8,700 kJ | 8700 kilojoules | 8,700 kilojoules | Average adult diet :: Australian "% daily intake" figures are based on an average adult diet of 8,700 kilojoules a day.

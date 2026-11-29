@@ -1,0 +1,1809 @@
+{
+ "id": "biology-australian-birds",
+ "text": "Name a bird found in Australia.",
+ "category": "nature",
+ "flavor": "Laughing, screeching, swooping. The deep hears the magpies even down here, every spring.",
+ "rules": "Any bird species that lives in Australia, native or introduced, by its common name.",
+ "answers": [
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Laughing kookaburra",
+    "Kookaburras",
+    "Blue-winged kookaburra",
+    "Kookabura",
+    "Kooka",
+    "Laughing jackass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus",
+    "Emoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magpie",
+   "aliases": [
+    "Australian magpie",
+    "Maggie",
+    "Magpies",
+    "Swooping magpie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Sulphur-crested cockatoo",
+    "Cockatoos",
+    "Cocky",
+    "Sulfur-crested cockatoo",
+    "White cockatoo",
+    "Cockie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galah",
+   "aliases": [
+    "Galahs",
+    "Pink and grey galah",
+    "Rose-breasted cockatoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rainbow lorikeet",
+   "aliases": [
+    "Lorikeet",
+    "Lorikeets",
+    "Lorrikeet",
+    "Scaly-breasted lorikeet",
+    "Musk lorikeet",
+    "Little lorikeet",
+    "Red-collared lorikeet",
+    "Rainbow lory"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ibis",
+   "aliases": [
+    "Australian white ibis",
+    "Bin chicken",
+    "Tip turkey",
+    "Ibises",
+    "Bin chook",
+    "Straw-necked ibis",
+    "Glossy ibis",
+    "White ibis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cassowary",
+   "aliases": [
+    "Southern cassowary",
+    "Cassowaries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black swan",
+   "aliases": [
+    "Swan",
+    "Swans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Budgerigar",
+   "aliases": [
+    "Budgie",
+    "Budgies",
+    "Budgerigars",
+    "Budgy",
+    "Shell parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lyrebird",
+   "aliases": [
+    "Superb lyrebird",
+    "Lyrebirds",
+    "Albert's lyrebird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wedge-tailed eagle",
+   "aliases": [
+    "Wedgie",
+    "Wedge-tail",
+    "Wedgetail eagle",
+    "Eaglehawk",
+    "Eagle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelican",
+   "aliases": [
+    "Australian pelican",
+    "Pelicans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crow",
+   "aliases": [
+    "Raven",
+    "Australian raven",
+    "Torresian crow",
+    "Little raven",
+    "Forest raven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kingfisher",
+   "aliases": [
+    "Sacred kingfisher",
+    "Azure kingfisher",
+    "Red-backed kingfisher",
+    "Forest kingfisher",
+    "Collared kingfisher",
+    "Buff-breasted paradise kingfisher",
+    "Paradise kingfisher",
+    "Little kingfisher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crimson rosella",
+   "aliases": [
+    "Rosella",
+    "Eastern rosella",
+    "Rosellas",
+    "Pale-headed rosella",
+    "Green rosella",
+    "Western rosella",
+    "Adelaide rosella",
+    "Northern rosella",
+    "Mountain lowry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willie wagtail",
+   "aliases": [
+    "Wagtail",
+    "Willy wagtail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noisy miner",
+   "aliases": [
+    "Miner",
+    "Noisy myna",
+    "Yellow-throated miner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tawny frogmouth",
+   "aliases": [
+    "Frogmouth",
+    "Papuan frogmouth",
+    "Marbled frogmouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superb fairywren",
+   "aliases": [
+    "Fairy wren",
+    "Wren",
+    "Blue wren",
+    "Splendid fairywren",
+    "Variegated fairywren",
+    "Red-backed fairywren",
+    "Blue-breasted fairywren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowerbird",
+   "aliases": [
+    "Satin bowerbird",
+    "Great bowerbird",
+    "Regent bowerbird",
+    "Spotted bowerbird",
+    "Golden bowerbird",
+    "Tooth-billed bowerbird",
+    "Green catbird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brolga",
+   "aliases": [
+    "Crane",
+    "Native companion",
+    "Australian crane",
+    "Sarus crane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plover",
+   "aliases": [
+    "Masked lapwing",
+    "Spur-winged plover",
+    "Masked plover",
+    "Lapwing",
+    "Spurwing plover",
+    "Banded lapwing",
+    "Red-capped plover",
+    "Hooded plover",
+    "Black-fronted dotterel",
+    "Dotterel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pied currawong",
+   "aliases": [
+    "Currawong",
+    "Grey currawong",
+    "Black currawong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peewee",
+   "aliases": [
+    "Magpie-lark",
+    "Mudlark",
+    "Peewit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black cockatoo",
+   "aliases": [
+    "Red-tailed black cockatoo",
+    "Yellow-tailed black cockatoo",
+    "Gang-gang cockatoo",
+    "Carnaby's cockatoo",
+    "Glossy black cockatoo",
+    "Gang gang",
+    "Palm cockatoo",
+    "Baudin's cockatoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corella",
+   "aliases": [
+    "Little corella",
+    "Long-billed corella",
+    "Western corella",
+    "Short-billed corella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockatiel",
+   "aliases": [
+    "Cockatiels",
+    "Quarrion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Little penguin",
+    "Fairy penguin",
+    "Little blue penguin",
+    "Blue penguin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seagull",
+   "aliases": [
+    "Silver gull",
+    "Gull",
+    "Seagulls",
+    "Kelp gull",
+    "Pacific gull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brush turkey",
+   "aliases": [
+    "Australian brushturkey",
+    "Scrub turkey",
+    "Bush turkey",
+    "Turkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malleefowl",
+   "aliases": [
+    "Mallee hen",
+    "Lowan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jabiru",
+   "aliases": [
+    "Black-necked stork"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honeyeater",
+   "aliases": [
+    "New Holland honeyeater",
+    "Wattlebird",
+    "Red wattlebird",
+    "Blue-faced honeyeater",
+    "White-plumed honeyeater",
+    "Lewin's honeyeater",
+    "Yellow-faced honeyeater",
+    "Brown honeyeater",
+    "Singing honeyeater",
+    "Scarlet honeyeater",
+    "White-naped honeyeater",
+    "Little wattlebird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pardalote",
+   "aliases": [
+    "Spotted pardalote",
+    "Striated pardalote",
+    "Forty-spotted pardalote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silvereye",
+   "aliases": [
+    "Wax-eye",
+    "White-eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superb parrot",
+   "aliases": [
+    "King parrot",
+    "Australian king parrot",
+    "Eclectus parrot",
+    "Red-winged parrot",
+    "Red-rumped parrot",
+    "Mulga parrot",
+    "Blue bonnet",
+    "Turquoise parrot",
+    "Scarlet-chested parrot",
+    "Elegant parrot",
+    "Blue-winged parrot",
+    "Rock parrot",
+    "Bourke's parrot",
+    "Princess parrot",
+    "Regent parrot",
+    "Hooded parrot",
+    "Golden-shouldered parrot",
+    "Paradise parrot",
+    "Red-cheeked parrot",
+    "Double-eyed fig parrot",
+    "Fig parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Powerful owl",
+    "Morepork",
+    "Barn owl",
+    "Boobook",
+    "Southern boobook",
+    "Barking owl",
+    "Masked owl",
+    "Owls",
+    "Sooty owl",
+    "Grass owl",
+    "Rufous owl",
+    "Eastern grass owl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whistling kite",
+   "aliases": [
+    "Black kite",
+    "Kite",
+    "Brahminy kite",
+    "Black-shouldered kite",
+    "Square-tailed kite",
+    "Letter-winged kite",
+    "Black-breasted buzzard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peregrine falcon",
+   "aliases": [
+    "Nankeen kestrel",
+    "Brown falcon",
+    "Kestrel",
+    "Falcon",
+    "Black falcon",
+    "Grey falcon",
+    "Australian hobby",
+    "Hobby",
+    "Little falcon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osprey",
+   "aliases": [
+    "Eastern osprey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White-bellied sea eagle",
+   "aliases": [
+    "Sea eagle",
+    "Little eagle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spoonbill",
+   "aliases": [
+    "Royal spoonbill",
+    "Yellow-billed spoonbill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heron",
+   "aliases": [
+    "White-faced heron",
+    "Nankeen night heron",
+    "Night heron",
+    "Striated heron",
+    "Pacific heron",
+    "White-necked heron",
+    "Great-billed heron",
+    "Bittern",
+    "Australasian bittern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Egret",
+   "aliases": [
+    "Great egret",
+    "Cattle egret",
+    "Little egret",
+    "Intermediate egret",
+    "Eastern reef egret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Shag",
+    "Little pied cormorant",
+    "Pied cormorant",
+    "Little black cormorant",
+    "Great cormorant",
+    "Black shag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darter",
+   "aliases": [
+    "Snakebird",
+    "Australasian darter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Pacific black duck",
+    "Wood duck",
+    "Australian wood duck",
+    "Maned duck",
+    "Grey teal",
+    "Chestnut teal",
+    "Teal",
+    "Hardhead",
+    "Australasian shoveler",
+    "Shoveler",
+    "Plumed whistling duck",
+    "Wandering whistling duck",
+    "Whistling duck",
+    "Blue-billed duck",
+    "Shelduck",
+    "Australian shelduck",
+    "Mountain duck",
+    "Radjah shelduck",
+    "Burdekin duck",
+    "Magpie goose",
+    "Cape Barren goose",
+    "Pygmy goose",
+    "Green pygmy goose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musk duck",
+   "aliases": [
+    "Freckled duck",
+    "Pink-eared duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grebe",
+   "aliases": [
+    "Australasian grebe",
+    "Hoary-headed grebe",
+    "Great crested grebe",
+    "Dabchick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purple swamphen",
+   "aliases": [
+    "Swamphen",
+    "Pukeko",
+    "Australasian swamphen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coot",
+   "aliases": [
+    "Eurasian coot",
+    "Dusky moorhen",
+    "Moorhen",
+    "Australasian coot",
+    "Black-tailed native-hen",
+    "Tasmanian native-hen",
+    "Native hen",
+    "Crake",
+    "Rail",
+    "Buff-banded rail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush stone-curlew",
+   "aliases": [
+    "Stone-curlew",
+    "Curlew",
+    "Bush thick-knee",
+    "Beach stone-curlew",
+    "Far Eastern curlew",
+    "Eastern curlew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern whipbird",
+   "aliases": [
+    "Whipbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paradise riflebird",
+   "aliases": [
+    "Bird of paradise",
+    "Victoria's riflebird",
+    "Riflebird",
+    "Magnificent riflebird",
+    "Trumpet manucode"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regent honeyeater",
+   "tier": 3
+  },
+  {
+   "answer": "Gouldian finch",
+   "aliases": [
+    "Zebra finch",
+    "Finch",
+    "Double-barred finch",
+    "Red-browed finch",
+    "Gouldians",
+    "Rainbow finch",
+    "Painted finch",
+    "Star finch",
+    "Crimson finch",
+    "Plum-headed finch",
+    "Long-tailed finch",
+    "Masked finch",
+    "Chestnut-breasted mannikin",
+    "Mannikin",
+    "Zebra finches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diamond firetail",
+   "tier": 3
+  },
+  {
+   "answer": "Grey butcherbird",
+   "aliases": [
+    "Pied butcherbird",
+    "Butcherbird",
+    "Black butcherbird",
+    "Black-backed butcherbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apostlebird",
+   "tier": 3
+  },
+  {
+   "answer": "Chough",
+   "aliases": [
+    "White-winged chough"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Babbler",
+   "aliases": [
+    "Grey-crowned babbler",
+    "White-browed babbler",
+    "Chestnut-crowned babbler",
+    "Hall's babbler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dollarbird",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow bee-eater",
+   "aliases": [
+    "Bee-eater",
+    "Rainbowbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pitta",
+   "aliases": [
+    "Noisy pitta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koel",
+   "aliases": [
+    "Pacific koel",
+    "Storm bird",
+    "Channel-billed cuckoo",
+    "Cuckoo",
+    "Eastern koel",
+    "Common koel",
+    "Pallid cuckoo",
+    "Fan-tailed cuckoo",
+    "Shining bronze cuckoo",
+    "Horsfield's bronze cuckoo",
+    "Pheasant coucal",
+    "Coucal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fantail",
+   "aliases": [
+    "Grey fantail",
+    "Rufous fantail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robin",
+   "aliases": [
+    "Eastern yellow robin",
+    "Scarlet robin",
+    "Flame robin",
+    "Rose robin",
+    "Red-capped robin",
+    "Hooded robin",
+    "Pink robin",
+    "Pale-yellow robin",
+    "Jacky winter",
+    "Western yellow robin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thornbill",
+   "aliases": [
+    "Brown thornbill",
+    "Yellow-rumped thornbill",
+    "Striated thornbill",
+    "Weebill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Treecreeper",
+   "aliases": [
+    "White-throated treecreeper",
+    "Brown treecreeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sittella",
+   "aliases": [
+    "Varied sittella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shrike-thrush",
+   "aliases": [
+    "Grey shrike-thrush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden whistler",
+   "aliases": [
+    "Whistler",
+    "Rufous whistler",
+    "Gilbert's whistler",
+    "Crested bellbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mistletoebird",
+   "tier": 3
+  },
+  {
+   "answer": "Spinifexbird",
+   "tier": 3
+  },
+  {
+   "answer": "Emu-wren",
+   "aliases": [
+    "Southern emu-wren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grasswren",
+   "aliases": [
+    "Striated grasswren",
+    "Black grasswren",
+    "Carpentarian grasswren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bristlebird",
+   "aliases": [
+    "Eastern bristlebird",
+    "Rufous bristlebird",
+    "Western bristlebird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scrubwren",
+   "aliases": [
+    "White-browed scrubwren",
+    "Large-billed scrubwren",
+    "Yellow-throated scrubwren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellbird",
+   "aliases": [
+    "Bell miner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Friarbird",
+   "aliases": [
+    "Noisy friarbird",
+    "Little friarbird",
+    "Helmeted friarbird",
+    "Leatherhead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spinebill",
+   "aliases": [
+    "Eastern spinebill",
+    "Western spinebill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pied oystercatcher",
+   "aliases": [
+    "Oystercatcher",
+    "Sooty oystercatcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Wandering albatross",
+    "Albatrosses",
+    "Shy albatross",
+    "Black-browed albatross",
+    "Yellow-nosed albatross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shearwater",
+   "aliases": [
+    "Muttonbird",
+    "Short-tailed shearwater",
+    "Wedge-tailed shearwater",
+    "Flesh-footed shearwater",
+    "Fluttering shearwater"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gannet",
+   "aliases": [
+    "Booby",
+    "Australasian gannet",
+    "Brown booby",
+    "Masked booby",
+    "Red-footed booby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tern",
+   "aliases": [
+    "Crested tern",
+    "Caspian tern",
+    "Fairy tern",
+    "Little tern",
+    "Sooty tern",
+    "Noddy",
+    "Common noddy",
+    "Bridled tern",
+    "Gull-billed tern",
+    "Whiskered tern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frigatebird",
+   "aliases": [
+    "Great frigatebird",
+    "Lesser frigatebird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mallee ringneck",
+   "aliases": [
+    "Twenty-eight parrot",
+    "Port Lincoln parrot",
+    "Ringneck",
+    "Australian ringneck",
+    "Ring-necked parrot",
+    "Port Lincoln ringneck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Major Mitchell's cockatoo",
+   "aliases": [
+    "Pink cockatoo",
+    "Major Mitchell",
+    "Leadbeater's cockatoo",
+    "Major Mitchell cockatoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orange-bellied parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Swift parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Ground parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Indian myna",
+   "aliases": [
+    "Common myna",
+    "Myna",
+    "Mynah",
+    "Indian mynah",
+    "Common mynah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Common starling",
+    "Metallic starling",
+    "Shining starling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sparrow",
+   "aliases": [
+    "House sparrow",
+    "Tree sparrow",
+    "Eurasian tree sparrow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pigeon",
+   "aliases": [
+    "Rock dove",
+    "Feral pigeon",
+    "Spotted dove",
+    "Dove",
+    "Laughing dove",
+    "Emerald dove",
+    "Diamond dove",
+    "Bar-shouldered dove",
+    "Spinifex pigeon",
+    "Squatter pigeon",
+    "Partridge pigeon",
+    "Rock pigeon",
+    "Pied imperial pigeon",
+    "Torresian imperial pigeon",
+    "Rose-crowned fruit dove",
+    "Superb fruit dove",
+    "Fruit dove",
+    "Brown cuckoo-dove",
+    "White-headed pigeon",
+    "Flock bronzewing",
+    "Brush bronzewing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crested pigeon",
+   "aliases": [
+    "Topknot pigeon",
+    "Wonga pigeon",
+    "Wompoo fruit dove",
+    "Bronzewing",
+    "Common bronzewing",
+    "Peaceful dove"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Domestic chicken",
+    "Chook",
+    "Chooks"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Not exactly wild, but Australia has a lot of them. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Night parrot",
+   "tier": 6,
+   "lore": "A plump green parrot of the outback so secretive it was thought extinct for most of the 1900s. It was finally photographed alive in 2013."
+  },
+  {
+   "answer": "Rockwarbler",
+   "tier": 2,
+   "aliases": [
+    "Origma"
+   ]
+  },
+  {
+   "answer": "Pilotbird",
+   "tier": 2
+  },
+  {
+   "answer": "Fernwren",
+   "tier": 2
+  },
+  {
+   "answer": "Logrunner",
+   "tier": 2,
+   "aliases": [
+    "Australian logrunner"
+   ]
+  },
+  {
+   "answer": "Chowchilla",
+   "tier": 2
+  },
+  {
+   "answer": "Quail-thrush",
+   "tier": 2,
+   "aliases": [
+    "Spotted quail-thrush"
+   ]
+  },
+  {
+   "answer": "Wedgebill",
+   "tier": 2
+  },
+  {
+   "answer": "Chiming wedgebill",
+   "tier": 2
+  },
+  {
+   "answer": "Crested shrike-tit",
+   "tier": 2,
+   "aliases": [
+    "Shrike-tit"
+   ]
+  },
+  {
+   "answer": "Cuckooshrike",
+   "tier": 2,
+   "aliases": [
+    "Black-faced cuckooshrike",
+    "Blue jay"
+   ]
+  },
+  {
+   "answer": "Triller",
+   "tier": 2,
+   "aliases": [
+    "White-winged triller"
+   ]
+  },
+  {
+   "answer": "Cicadabird",
+   "tier": 2
+  },
+  {
+   "answer": "Woodswallow",
+   "tier": 2,
+   "aliases": [
+    "Woodswallows",
+    "Dusky woodswallow",
+    "White-breasted woodswallow",
+    "Masked woodswallow"
+   ]
+  },
+  {
+   "answer": "Restless flycatcher",
+   "tier": 2
+  },
+  {
+   "answer": "Leaden flycatcher",
+   "tier": 2
+  },
+  {
+   "answer": "Satin flycatcher",
+   "tier": 2
+  },
+  {
+   "answer": "Shining flycatcher",
+   "tier": 2
+  },
+  {
+   "answer": "Monarch",
+   "tier": 2,
+   "aliases": [
+    "Spectacled monarch",
+    "Black-faced monarch",
+    "Pied monarch"
+   ]
+  },
+  {
+   "answer": "Spangled drongo",
+   "tier": 2,
+   "aliases": [
+    "Drongo"
+   ]
+  },
+  {
+   "answer": "Figbird",
+   "tier": 2,
+   "aliases": [
+    "Australasian figbird"
+   ]
+  },
+  {
+   "answer": "Oriole",
+   "tier": 2,
+   "aliases": [
+    "Olive-backed oriole"
+   ]
+  },
+  {
+   "answer": "Yellow oriole",
+   "tier": 2
+  },
+  {
+   "answer": "Welcome swallow",
+   "tier": 2,
+   "aliases": [
+    "Swallow",
+    "Swallows"
+   ]
+  },
+  {
+   "answer": "Fairy martin",
+   "tier": 2,
+   "aliases": [
+    "Tree martin",
+    "Martin"
+   ]
+  },
+  {
+   "answer": "Skylark",
+   "tier": 2,
+   "aliases": [
+    "Australasian pipit",
+    "Pipit",
+    "Singing bushlark"
+   ]
+  },
+  {
+   "answer": "Bushlark",
+   "tier": 2
+  },
+  {
+   "answer": "Songlark",
+   "tier": 2,
+   "aliases": [
+    "Brown songlark",
+    "Rufous songlark"
+   ]
+  },
+  {
+   "answer": "Reed warbler",
+   "tier": 2,
+   "aliases": [
+    "Australian reed warbler"
+   ]
+  },
+  {
+   "answer": "Cisticola",
+   "tier": 2,
+   "aliases": [
+    "Golden-headed cisticola"
+   ]
+  },
+  {
+   "answer": "Grassbird",
+   "tier": 2,
+   "aliases": [
+    "Little grassbird",
+    "Tawny grassbird"
+   ]
+  },
+  {
+   "answer": "Gerygone",
+   "tier": 2,
+   "aliases": [
+    "White-throated gerygone",
+    "Brown gerygone",
+    "Mangrove gerygone"
+   ]
+  },
+  {
+   "answer": "Chat",
+   "tier": 2,
+   "aliases": [
+    "Crimson chat",
+    "Orange chat",
+    "White-fronted chat",
+    "Gibberbird"
+   ]
+  },
+  {
+   "answer": "Whiteface",
+   "tier": 2,
+   "aliases": [
+    "Southern whiteface"
+   ]
+  },
+  {
+   "answer": "Speckled warbler",
+   "tier": 2
+  },
+  {
+   "answer": "Heathwren",
+   "tier": 2,
+   "aliases": [
+    "Shy heathwren",
+    "Chestnut-rumped heathwren"
+   ]
+  },
+  {
+   "answer": "Hylacola",
+   "tier": 2
+  },
+  {
+   "answer": "Field wren",
+   "tier": 2,
+   "aliases": [
+    "Striated fieldwren"
+   ]
+  },
+  {
+   "answer": "Firetail",
+   "tier": 2,
+   "aliases": [
+    "Beautiful firetail",
+    "Red-eared firetail",
+    "Painted firetail"
+   ]
+  },
+  {
+   "answer": "Red-browed firetail",
+   "tier": 2,
+   "aliases": [
+    "Red-browed waxbill"
+   ]
+  },
+  {
+   "answer": "Nutmeg mannikin",
+   "tier": 2,
+   "aliases": [
+    "Scaly-breasted munia"
+   ]
+  },
+  {
+   "answer": "Pictorella mannikin",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-rumped mannikin",
+   "tier": 2
+  },
+  {
+   "answer": "Blackbird",
+   "tier": 2,
+   "aliases": [
+    "Common blackbird",
+    "Eurasian blackbird"
+   ]
+  },
+  {
+   "answer": "Song thrush",
+   "tier": 2,
+   "aliases": [
+    "Thrush"
+   ]
+  },
+  {
+   "answer": "Bassian thrush",
+   "tier": 2,
+   "aliases": [
+    "Russet-tailed thrush"
+   ]
+  },
+  {
+   "answer": "Goldfinch",
+   "tier": 2,
+   "aliases": [
+    "European goldfinch"
+   ]
+  },
+  {
+   "answer": "Greenfinch",
+   "tier": 2,
+   "aliases": [
+    "European greenfinch"
+   ]
+  },
+  {
+   "answer": "Red-whiskered bulbul",
+   "tier": 2,
+   "aliases": [
+    "Bulbul"
+   ]
+  },
+  {
+   "answer": "Peafowl",
+   "tier": 2,
+   "aliases": [
+    "Peacock"
+   ]
+  },
+  {
+   "answer": "Pheasant",
+   "tier": 2,
+   "aliases": [
+    "Common pheasant"
+   ]
+  },
+  {
+   "answer": "Guineafowl",
+   "tier": 2,
+   "aliases": [
+    "Helmeted guineafowl"
+   ]
+  },
+  {
+   "answer": "Mute swan",
+   "tier": 2
+  },
+  {
+   "answer": "Canada goose",
+   "tier": 2
+  },
+  {
+   "answer": "Brown quail",
+   "tier": 2,
+   "aliases": [
+    "Quail",
+    "Stubble quail",
+    "King quail",
+    "Button-quail",
+    "Painted button-quail"
+   ]
+  },
+  {
+   "answer": "Plains-wanderer",
+   "tier": 2
+  },
+  {
+   "answer": "Pratincole",
+   "tier": 2,
+   "aliases": [
+    "Australian pratincole"
+   ]
+  },
+  {
+   "answer": "Sandpiper",
+   "tier": 2,
+   "aliases": [
+    "Sharp-tailed sandpiper",
+    "Curlew sandpiper"
+   ]
+  },
+  {
+   "answer": "Godwit",
+   "tier": 2,
+   "aliases": [
+    "Bar-tailed godwit"
+   ]
+  },
+  {
+   "answer": "Red-necked stint",
+   "tier": 2,
+   "aliases": [
+    "Stint"
+   ]
+  },
+  {
+   "answer": "Whimbrel",
+   "tier": 2
+  },
+  {
+   "answer": "Greenshank",
+   "tier": 2
+  },
+  {
+   "answer": "Ruddy turnstone",
+   "tier": 2,
+   "aliases": [
+    "Turnstone"
+   ]
+  },
+  {
+   "answer": "Red knot",
+   "tier": 2,
+   "aliases": [
+    "Great knot",
+    "Knot"
+   ]
+  },
+  {
+   "answer": "Snipe",
+   "tier": 2,
+   "aliases": [
+    "Latham's snipe"
+   ]
+  },
+  {
+   "answer": "Stilt",
+   "tier": 2,
+   "aliases": [
+    "Black-winged stilt",
+    "Pied stilt",
+    "Banded stilt"
+   ]
+  },
+  {
+   "answer": "Avocet",
+   "tier": 2,
+   "aliases": [
+    "Red-necked avocet"
+   ]
+  },
+  {
+   "answer": "Comb-crested jacana",
+   "tier": 2,
+   "aliases": [
+    "Jacana",
+    "Lotusbird"
+   ]
+  },
+  {
+   "answer": "Painted-snipe",
+   "tier": 2
+  },
+  {
+   "answer": "Storm petrel",
+   "tier": 2,
+   "aliases": [
+    "Storm-petrels"
+   ]
+  },
+  {
+   "answer": "Diving-petrel",
+   "tier": 2,
+   "aliases": [
+    "Common diving-petrel"
+   ]
+  },
+  {
+   "answer": "Prion",
+   "tier": 2,
+   "aliases": [
+    "Fairy prion"
+   ]
+  },
+  {
+   "answer": "Giant petrel",
+   "tier": 2,
+   "aliases": [
+    "Southern giant petrel"
+   ]
+  },
+  {
+   "answer": "Cape petrel",
+   "tier": 2
+  },
+  {
+   "answer": "Tropicbird",
+   "tier": 2,
+   "aliases": [
+    "Red-tailed tropicbird",
+    "White-tailed tropicbird"
+   ]
+  },
+  {
+   "answer": "Grey goshawk",
+   "tier": 2,
+   "aliases": [
+    "Goshawk",
+    "Brown goshawk",
+    "Red goshawk",
+    "White goshawk"
+   ]
+  },
+  {
+   "answer": "Collared sparrowhawk",
+   "tier": 2,
+   "aliases": [
+    "Sparrowhawk"
+   ]
+  },
+  {
+   "answer": "Swamp harrier",
+   "tier": 2,
+   "aliases": [
+    "Harrier",
+    "Spotted harrier"
+   ]
+  },
+  {
+   "answer": "Pacific baza",
+   "tier": 2,
+   "aliases": [
+    "Baza",
+    "Crested hawk"
+   ]
+  },
+  {
+   "answer": "Eastern barn owl",
+   "tier": 2
+  },
+  {
+   "answer": "Lesser sooty owl",
+   "tier": 2
+  },
+  {
+   "answer": "Owlet-nightjar",
+   "tier": 2,
+   "aliases": [
+    "Australian owlet-nightjar"
+   ]
+  },
+  {
+   "answer": "Nightjar",
+   "tier": 2,
+   "aliases": [
+    "Spotted nightjar",
+    "White-throated nightjar",
+    "Large-tailed nightjar"
+   ]
+  },
+  {
+   "answer": "Swift",
+   "tier": 2,
+   "aliases": [
+    "White-throated needletail",
+    "Fork-tailed swift",
+    "Needletail"
+   ]
+  },
+  {
+   "answer": "Swiftlet",
+   "tier": 2,
+   "aliases": [
+    "Australian swiftlet"
+   ]
+  },
+  {
+   "answer": "Scrub-bird",
+   "tier": 2,
+   "aliases": [
+    "Noisy scrub-bird",
+    "Rufous scrub-bird"
+   ]
+  },
+  {
+   "answer": "Orange-footed scrubfowl",
+   "tier": 2,
+   "aliases": [
+    "Scrubfowl"
+   ]
+  },
+  {
+   "answer": "Megapode",
+   "tier": 2
+  },
+  {
+   "answer": "Black-throated finch",
+   "tier": 2
+  },
+  {
+   "answer": "Purple-crowned lorikeet",
+   "tier": 2
+  },
+  {
+   "answer": "Varied lorikeet",
+   "tier": 2
+  },
+  {
+   "answer": "Forest red-tailed black cockatoo",
+   "tier": 2
+  },
+  {
+   "answer": "Helmeted honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Painted honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Spiny-cheeked honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Striped honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-tufted honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Fuscous honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Tawny-crowned honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "White-eared honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Crescent honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Black honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Pied honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Banded honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Bar-breasted honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Macleay's honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Bridled honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Eungella honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Mangrove honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Varied honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Grey-headed honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Grey-fronted honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Purple-gaped honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-plumed honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Black-chinned honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Strong-billed honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Brown-headed honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "White-throated honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Black-headed honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-throated honeyeater",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow wattlebird",
+   "tier": 2
+  },
+  {
+   "answer": "Australian bustard",
+   "tier": 3,
+   "aliases": [
+    "Bustard",
+    "Plains turkey",
+    "Bustard bird"
+   ]
+  },
+  {
+   "answer": "Mallard",
+   "tier": 3
+  },
+  {
+   "answer": "Ostrich",
+   "tier": 3,
+   "aliases": [
+    "Feral ostrich"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds",
+    "Parrot",
+    "Raptor",
+    "Waterbird",
+    "Songbird"
+   ],
+   "reason": "Which bird? The deep wants a name."
+  },
+  {
+   "answer": "Kiwi",
+   "aliases": [
+    "Kea",
+    "Kakapo",
+    "Tui",
+    "Takahē",
+    "Bald eagle",
+    "Toucan",
+    "Flamingo",
+    "Puffin",
+    "Robin redbreast"
+   ],
+   "reason": "A real bird, but not one that lives in Australia."
+  }
+ ],
+ "section": "Animals"
+}

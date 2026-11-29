@@ -1,0 +1,57 @@
+id: statistics-data-organisations
+text: Name an organisation that collects data or statistics in Australia.
+flavor: Somewhere in Canberra a department counts the drowned. Its numbers never match the lighthouse keeper's.
+rules: Any Australian government body, company, poll or research group known for collecting or publishing data, past or present.
+section: Data
+---
+1 ABS | Australian Bureau of Statistics | Bureau of Statistics
+1 Bureau of Meteorology | BOM | BoM | Weather bureau | The Bureau
+1 Census | Australian Census | Census of Population and Housing
+1 ATO | Australian Taxation Office | Tax Office
+1 CSIRO
+1 Centrelink | Services Australia | Medicare
+2 Reserve Bank of Australia | RBA | Reserve Bank
+2 Australian Electoral Commission | AEC | Electoral commission
+2 Newspoll | Roy Morgan | Resolve Political Monitor | Essential Report | Ipsos | YouGov | Redbridge | Gallup | Opinion polls
+2 Nielsen | OzTAM | Oztam | TV ratings | Radio ratings | GfK
+2 Australian Institute of Health and Welfare | AIHW
+2 NAPLAN | ACARA | My School | Australian Curriculum, Assessment and Reporting Authority
+2 Treasury | Department of Treasury | Finance department | Department of Finance
+2 Productivity Commission
+2 ASX | Australian Securities Exchange | Stock exchange
+2 ASIC | ACCC | APRA | AUSTRAC
+2 Tourism Australia | Tourism Research Australia
+2 Universities | University | Research institutes | Monash | ANU | University of Melbourne | University of Sydney
+2 State statistics offices | Department of Education | Health department | Police | Crime statistics | BOCSAR | Crime Statistics Agency | Department of Health | Health Department
+2 Australian Institute of Family Studies | AIFS | Longitudinal Study of Australian Children | LSAC | Growing Up in Australia
+2 HILDA | HILDA Survey | Melbourne Institute
+2 ABARES | Department of Agriculture | Australian Bureau of Agricultural and Resource Economics and Sciences
+2 Geoscience Australia | Geoscience
+2 Australian Institute of Criminology | AIC
+2 Australian Institute of Sport | AIS | Champion Data | Fox Footy stats | Cricinfo | ESPNcricinfo
+2 Google | Facebook | Meta | Apple | Supermarkets | Woolworths | Coles | Flybuys | Everyday Rewards | Tech companies
+2 Real estate | CoreLogic | Cotality | Domain | REA | realestate.com.au | SQM Research | PropTrack
+2 Banks | Commonwealth Bank | CommBank | Westpac | NAB | ANZ | CommBank HSI
+3 Australian Institute of Marine Science | AIMS | Great Barrier Reef Marine Park Authority
+3 National Archives of Australia | National Archives | State Library | National Library | Trove
+3 Australian Antarctic Division | Bureau of Rural Sciences | Atlas of Living Australia | ALA
+3 Australian Energy Market Operator | AEMO | Clean Energy Regulator | Energy statistics
+3 Department of Home Affairs | Immigration department | Border Force | Arrivals and departures | Home Affairs
+3 Safe Work Australia | WorkSafe | Comcare
+3 Fair Work Commission | Fair Work Ombudsman | Workplace Gender Equality Agency | WGEA | Fair Work
+3 Australian Human Rights Commission | eSafety Commissioner | Office of the Australian Information Commissioner | OAIC | eSafety | eSafety Commission
+3 Australian Communications and Media Authority | ACMA | NBN Co | NBN
+3 Cancer Council | Heart Foundation | Diabetes Australia | Beyond Blue
+3 BirdLife Australia | Aussie Backyard Bird Count | Clean Up Australia | Citizen science
+3 Infrastructure Australia | BITRE | Transport for NSW | VicRoads | Department of Transport
+3 Grattan Institute | Australia Institute | Lowy Institute | McKell Institute | e61 Institute | Think tanks
+3 Menzies Institute | Murdoch Children's Research Institute | Garvan Institute | Telethon Kids | Walter and Eliza Hall Institute
+3 Austrade | DFAT
+3 Australian Sports Commission | AusPlay | Sport Australia | ASC
+4 Mission Australia Youth Survey | Youth Survey | Mission Australia
+4 Australian Bureau of Census and Statistics | Commonwealth Bureau of Census and Statistics :: The ABS's name until 1975.
+4 Colonial statisticians | Government Statist | Registrar-General | Births, Deaths and Marriages | BDM
+4 Australian Data Archive | Australian Research Data Commons | ARDC
+5 Queensland Government Statistician | NSW Government Statistician | Victorian Government Statist
+6 Timothy Coghlan | Coghlan | T. A. Coghlan :: As New South Wales' Government Statistician from 1886 to 1905, Coghlan wrote famous yearbooks that measured the colony's people and wealth.
+x NASA | FBI | CIA :: Data-hungry, but American.

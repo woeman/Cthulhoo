@@ -1,0 +1,3320 @@
+{
+ "id": "biology-snakes",
+ "text": "Name a snake.",
+ "category": "nature",
+ "flavor": "It cannot blink, so it never looks away. It saw you long before you saw it.",
+ "rules": "Any snake, living or extinct, as a group or a single species: cobras, pythons, vipers and the rest. Legless lizards and other snake-shaped animals don't count.",
+ "answers": [
+  {
+   "answer": "Cobra",
+   "aliases": [
+    "Cobras",
+    "Cobra snake",
+    "Naja"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "King Cobra",
+   "aliases": [
+    "Hamadryad",
+    "Ophiophagus hannah",
+    "King Cobra snake",
+    "Ophiophagus"
+   ],
+   "tier": 1,
+   "lore": "The longest venomous snake, at over 5 m, and it feeds mostly on other snakes. In 2024 it was split into four species."
+  },
+  {
+   "answer": "Python",
+   "aliases": [
+    "Python snake",
+    "Pythonidae",
+    "Pythonid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rattlesnake",
+   "aliases": [
+    "Rattler",
+    "Crotalus"
+   ],
+   "tier": 1,
+   "lore": "Each time it sheds its skin, it adds a new hollow segment to its rattle."
+  },
+  {
+   "answer": "Anaconda",
+   "aliases": [
+    "Anaconda snake",
+    "Eunectes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boa Constrictor",
+   "aliases": [
+    "Red-tailed boa",
+    "Red tail boa",
+    "Common boa",
+    "Boa Constrictor snake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black Mamba",
+   "aliases": [
+    "Black Mamba snake",
+    "Dendroaspis polylepis"
+   ],
+   "tier": 1,
+   "lore": "Named not for its skin, which is grey or olive, but for the inky black inside of its mouth."
+  },
+  {
+   "answer": "Viper",
+   "aliases": [
+    "True viper",
+    "Viper snake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Adder",
+   "aliases": [
+    "European adder",
+    "Common adder",
+    "Common European adder",
+    "Northern viper",
+    "Black adder",
+    "Vipera berus",
+    "Adder snake"
+   ],
+   "tier": 1,
+   "lore": "Britain's only native venomous snake."
+  },
+  {
+   "answer": "Grass Snake",
+   "aliases": [
+    "Ringed snake",
+    "Barred grass snake",
+    "Natrix",
+    "Natrix natrix",
+    "Natrix helvetica"
+   ],
+   "tier": 1,
+   "lore": "Britain's largest snake. When cornered it plays dead and gives off a foul smell."
+  },
+  {
+   "answer": "Garter Snake",
+   "aliases": [
+    "Garden snake",
+    "Gardener snake",
+    "Gartner snake",
+    "Garter",
+    "Common garter snake",
+    "Eastern garter snake",
+    "Red-sided garter snake",
+    "Thamnophis",
+    "Thamnophis sirtalis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boa",
+   "aliases": [
+    "Boa snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mamba",
+   "aliases": [
+    "Mamba snake",
+    "Dendroaspis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green Mamba",
+   "aliases": [
+    "Green Mamba snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corn Snake",
+   "aliases": [
+    "Red rat snake",
+    "Pantherophis guttatus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk Snake",
+   "aliases": [
+    "Eastern milk snake",
+    "Red milk snake",
+    "Lampropeltis triangulum"
+   ],
+   "tier": 2,
+   "lore": "Named for an old farm myth that it crept into barns to suck milk from cows."
+  },
+  {
+   "answer": "Kingsnake",
+   "aliases": [
+    "Lampropeltis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rat Snake",
+   "aliases": [
+    "Chicken snake",
+    "Pantherophis",
+    "Elaphe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water Snake",
+   "aliases": [
+    "Nerodia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea Snake",
+   "aliases": [
+    "Hydrophis",
+    "Hydrophiinae"
+   ],
+   "tier": 2,
+   "lore": "Most give birth at sea and never come ashore, and some can breathe partly through their skin."
+  },
+  {
+   "answer": "Coral Snake",
+   "aliases": [
+    "Micrurus"
+   ],
+   "tier": 2,
+   "lore": "'Red touches yellow, kills a fellow' tells coral snakes from harmless mimics in North America. Elsewhere, it doesn't work."
+  },
+  {
+   "answer": "Copperhead",
+   "aliases": [
+    "Highland moccasin",
+    "Copperhead snake",
+    "Northern copperhead",
+    "Southern copperhead",
+    "Agkistrodon contortrix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cottonmouth",
+   "aliases": [
+    "Water moccasin",
+    "Moccasin",
+    "Cottonmouth snake",
+    "Florida cottonmouth",
+    "Northern cottonmouth",
+    "Agkistrodon piscivorus"
+   ],
+   "tier": 2,
+   "lore": "Gapes to show the white lining of its mouth as a warning, which gives it its name."
+  },
+  {
+   "answer": "Sidewinder",
+   "aliases": [
+    "Horned rattlesnake",
+    "Sidewinder snake",
+    "Sidewinder rattlesnake",
+    "Crotalus cerastes"
+   ],
+   "tier": 2,
+   "lore": "Throws its body sideways across loose sand, leaving a trail of J-shaped tracks."
+  },
+  {
+   "answer": "Diamondback Rattlesnake",
+   "aliases": [
+    "Diamondback",
+    "Diamondback Rattler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pit Viper",
+   "aliases": [
+    "Pit Viper snake",
+    "Crotalinae",
+    "Crotaline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puff Adder",
+   "aliases": [
+    "Puff Adder snake",
+    "Bitis arietans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gaboon Viper",
+   "aliases": [
+    "Gaboon adder",
+    "Gabon viper",
+    "Gaboon Viper snake",
+    "Bitis gabonica"
+   ],
+   "tier": 2,
+   "lore": "Has the longest fangs of any snake, about 5 cm, and a pattern that vanishes among fallen leaves."
+  },
+  {
+   "answer": "Death Adder",
+   "aliases": [
+    "Common death adder",
+    "Death Adder snake",
+    "Northern death adder",
+    "Desert death adder",
+    "Acanthophis",
+    "Acanthophis antarcticus"
+   ],
+   "tier": 2,
+   "lore": "Not an adder at all but a cousin of the cobras. It wiggles its tail like a worm to lure prey."
+  },
+  {
+   "answer": "Taipan",
+   "aliases": [
+    "Taipan snake",
+    "Oxyuranus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inland Taipan",
+   "aliases": [
+    "Fierce snake",
+    "Small-scaled snake",
+    "Western taipan",
+    "Inland Taipan snake",
+    "Oxyuranus microlepidotus"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Has the most toxic venom of any land snake, but it is shy and lives in remote desert, so bites are very rare."
+  },
+  {
+   "answer": "Tiger Snake",
+   "aliases": [
+    "Mainland tiger snake",
+    "Eastern tiger snake",
+    "Black tiger snake",
+    "Notechis",
+    "Notechis scutatus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brown Snake",
+   "aliases": [
+    "DeKay's brown snake",
+    "Pseudonaja"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krait",
+   "aliases": [
+    "Krait snake",
+    "Bungarus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boomslang",
+   "aliases": [
+    "Boomslang snake",
+    "Dispholidus typus"
+   ],
+   "tier": 2,
+   "lore": "Its name is Afrikaans for 'tree snake'."
+  },
+  {
+   "answer": "Burmese Python",
+   "aliases": [
+    "Burmese Python snake",
+    "Python bivittatus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ball Python",
+   "aliases": [
+    "Royal python",
+    "Ball Python snake",
+    "Python regius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reticulated Python",
+   "aliases": [
+    "Retic",
+    "Reticulated Python snake",
+    "Malayopython reticulatus",
+    "Python reticulatus"
+   ],
+   "tier": 2,
+   "lore": "The longest snake in the world. One in captivity, named Medusa, measured 7.67 m."
+  },
+  {
+   "answer": "Green Anaconda",
+   "aliases": [
+    "Common anaconda",
+    "Southern green anaconda",
+    "Green Anaconda snake",
+    "Eunectes murinus"
+   ],
+   "tier": 2,
+   "lore": "The heaviest snake alive. In 2024 its northern populations were named as a species of their own."
+  },
+  {
+   "answer": "Green Tree Python",
+   "aliases": [
+    "Chondro",
+    "Green Tree Python snake",
+    "Morelia viridis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asp",
+   "aliases": [
+    "Asp snake"
+   ],
+   "tier": 2,
+   "lore": "Legend says Cleopatra died by the bite of an asp, probably an Egyptian cobra."
+  },
+  {
+   "answer": "Tree Snake",
+   "tier": 2
+  },
+  {
+   "answer": "Spitting Cobra",
+   "aliases": [
+    "Spitting Cobra snake"
+   ],
+   "tier": 2,
+   "lore": "Can spray venom into an attacker's eyes from 2 m away or more."
+  },
+  {
+   "answer": "Hognose Snake",
+   "aliases": [
+    "Hognose",
+    "Hog-nosed snake",
+    "Spreading adder",
+    "Heterodon"
+   ],
+   "tier": 2,
+   "lore": "When threatened it rolls over and plays dead, and if you turn it the right way up, it rolls straight back over."
+  },
+  {
+   "answer": "Titanoboa",
+   "aliases": [
+    "Titanoboa snake"
+   ],
+   "tier": 3,
+   "lore": "A giant of 60 million years ago, about 13 m long, found in a coal mine in Colombia."
+  },
+  {
+   "answer": "Indian Cobra",
+   "aliases": [
+    "Spectacled cobra",
+    "Naag",
+    "Naja naja",
+    "Indian Cobra snake",
+    "Nag",
+    "Nagin",
+    "Naagin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Egyptian Cobra",
+   "aliases": [
+    "Egyptian Cobra snake",
+    "Naja haje"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cobra",
+   "aliases": [
+    "Yellow cobra",
+    "Cape Cobra snake",
+    "Naja nivea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Common Krait",
+   "aliases": [
+    "Indian krait",
+    "Common Krait snake",
+    "Bungarus caeruleus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banded Krait",
+   "aliases": [
+    "Banded Krait snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea Krait",
+   "aliases": [
+    "Banded sea krait",
+    "Yellow-lipped sea krait",
+    "Sea Krait snake",
+    "Laticauda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russell's Viper",
+   "aliases": [
+    "Chain viper",
+    "Daboia",
+    "Russell's Viper snake",
+    "Daboia russelii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saw-scaled Viper",
+   "aliases": [
+    "Carpet viper",
+    "Echis",
+    "Saw-scaled Viper snake",
+    "Phoorsa",
+    "Echis carinatus"
+   ],
+   "tier": 3,
+   "lore": "Rubs its rough scales together to make a sizzling warning sound."
+  },
+  {
+   "answer": "Horned Viper",
+   "aliases": [
+    "Horned Viper snake",
+    "Cerastes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhinoceros Viper",
+   "aliases": [
+    "Rhino viper",
+    "River jack",
+    "Rhinoceros Viper snake",
+    "Bitis nasicornis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush Viper",
+   "aliases": [
+    "Bush Viper snake",
+    "Atheris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eyelash Viper",
+   "aliases": [
+    "Eyelash pit viper",
+    "Eyelash Viper snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fer-de-lance",
+   "aliases": [
+    "Terciopelo",
+    "Barba amarilla",
+    "Fer-de-lance snake",
+    "Bothrops asper",
+    "Bothrops atrox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bushmaster",
+   "aliases": [
+    "Surucucu",
+    "Bushmaster snake",
+    "Lachesis",
+    "Lachesis muta"
+   ],
+   "tier": 3,
+   "lore": "The longest viper in the Americas, reaching over 3 m."
+  },
+  {
+   "answer": "Sand Viper",
+   "aliases": [
+    "Sahara sand viper",
+    "Avicenna viper",
+    "Sand Viper snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Diamondback",
+   "aliases": [
+    "Eastern diamondback rattlesnake",
+    "Eastern Diamondback snake",
+    "Crotalus adamanteus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Diamondback",
+   "aliases": [
+    "Western diamondback rattlesnake",
+    "Western Diamondback snake",
+    "Crotalus atrox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timber Rattlesnake",
+   "aliases": [
+    "Canebrake rattlesnake",
+    "Canebrake",
+    "Banded rattlesnake",
+    "Timber Rattler",
+    "Crotalus horridus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prairie Rattlesnake",
+   "aliases": [
+    "Prairie Rattler",
+    "Hopi rattlesnake",
+    "Crotalus viridis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mojave Rattlesnake",
+   "aliases": [
+    "Mojave green",
+    "Mojave",
+    "Mohave rattlesnake",
+    "Mojave Rattler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smooth Snake",
+   "aliases": [
+    "Coronella",
+    "Coronella austriaca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aesculapian Snake",
+   "aliases": [
+    "Aesculapian",
+    "Zamenis",
+    "Zamenis longissimus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dice Snake",
+   "tier": 3
+  },
+  {
+   "answer": "Viperine Snake",
+   "aliases": [
+    "Viperine water snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whip Snake",
+   "tier": 3
+  },
+  {
+   "answer": "Racer",
+   "aliases": [
+    "Eastern racer",
+    "North American racer",
+    "Blue racer",
+    "Racer snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Racer",
+   "aliases": [
+    "Southern black racer",
+    "Black Racer snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coachwhip",
+   "aliases": [
+    "Coachwhip snake",
+    "Masticophis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indigo Snake",
+   "aliases": [
+    "Eastern indigo snake",
+    "Indigo",
+    "Drymarchon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gopher Snake",
+   "aliases": [
+    "Pituophis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bullsnake",
+   "tier": 3
+  },
+  {
+   "answer": "Pine Snake",
+   "tier": 3
+  },
+  {
+   "answer": "Ringneck Snake",
+   "aliases": [
+    "Ring-necked snake",
+    "Ringneck",
+    "Diadophis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ribbon Snake",
+   "tier": 3
+  },
+  {
+   "answer": "Green Snake",
+   "aliases": [
+    "Opheodrys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brown Tree Snake",
+   "aliases": [
+    "Night tiger",
+    "Boiga irregularis"
+   ],
+   "tier": 3,
+   "lore": "Reached Guam by accident after the Second World War and wiped out most of the island's native forest birds."
+  },
+  {
+   "answer": "Flying Snake",
+   "aliases": [
+    "Flying tree snake",
+    "Gliding snake",
+    "Chrysopelea"
+   ],
+   "tier": 3,
+   "lore": "Flattens its body into a ribbon and glides between trees, wriggling in mid-air to steer."
+  },
+  {
+   "answer": "Vine Snake",
+   "aliases": [
+    "Asian vine snake",
+    "Green vine snake",
+    "Oriental whip snake",
+    "Ahaetulla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tentacled Snake",
+   "aliases": [
+    "Erpeton",
+    "Erpeton tentaculatum"
+   ],
+   "tier": 3,
+   "lore": "Has two tentacles on its snout, and ambushes fish in murky water."
+  },
+  {
+   "answer": "Blind Snake",
+   "aliases": [
+    "Typhlops",
+    "Scolecophidia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worm Snake",
+   "tier": 3
+  },
+  {
+   "answer": "Egg-eating Snake",
+   "aliases": [
+    "Egg eater",
+    "Dasypeltis"
+   ],
+   "tier": 3,
+   "lore": "Swallows birds' eggs whole, cracks them with spines in its throat and spits out the shell."
+  },
+  {
+   "answer": "Mangrove Snake",
+   "aliases": [
+    "Gold-ringed cat snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keelback",
+   "aliases": [
+    "Keelback snake",
+    "Freshwater snake",
+    "Tropidonophis mairii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-bellied Black Snake",
+   "aliases": [
+    "Red-bellied black",
+    "Pseudechis porphyriacus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King Brown",
+   "aliases": [
+    "Mulga snake",
+    "King brown snake",
+    "Pseudechis australis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coastal Taipan",
+   "aliases": [
+    "Common taipan",
+    "Eastern taipan",
+    "Coastal Taipan snake",
+    "Oxyuranus scutellatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Brown Snake",
+   "aliases": [
+    "Common brown snake",
+    "Eastern brown",
+    "Pseudonaja textilis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carpet Python",
+   "aliases": [
+    "Jungle carpet python",
+    "Carpet Python snake",
+    "Coastal carpet python",
+    "Murray-Darling carpet python",
+    "Morelia spilota"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rock Python",
+   "aliases": [
+    "Rock Python snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand Boa",
+   "aliases": [
+    "Sand Boa snake",
+    "Javelin sand boa",
+    "Eryx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emerald Tree Boa",
+   "aliases": [
+    "Emerald Tree Boa snake",
+    "Corallus caninus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow Boa",
+   "aliases": [
+    "Brazilian rainbow boa",
+    "Rainbow Boa snake",
+    "Epicrates cenchria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow Anaconda",
+   "aliases": [
+    "Paraguayan anaconda",
+    "Yellow Anaconda snake",
+    "Eunectes notaeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "California Kingsnake",
+   "tier": 3
+  },
+  {
+   "answer": "Black Rat Snake",
+   "aliases": [
+    "Pilot snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eastern Coral Snake",
+   "aliases": [
+    "Harlequin coral snake",
+    "Micrurus fulvius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blacksnake",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-bellied Sea Snake",
+   "aliases": [
+    "Pelagic sea snake",
+    "Hydrophis platurus",
+    "Pelamis platura"
+   ],
+   "tier": 3,
+   "lore": "The most widespread snake on Earth, drifting across the Indian and Pacific Oceans."
+  },
+  {
+   "answer": "Habu",
+   "aliases": [
+    "Habu snake",
+    "Okinawa habu",
+    "Protobothrops flavoviridis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasuki",
+   "aliases": [
+    "Vasuki indicus",
+    "Vasuki snake"
+   ],
+   "tier": 4,
+   "lore": "Described in 2024 from fossils in Gujarat and named after the serpent king of Hindu myth. It may have been 15 m long."
+  },
+  {
+   "answer": "Monocled Cobra",
+   "aliases": [
+    "Monocled Cobra snake",
+    "Naja kaouthia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Forest Cobra",
+   "aliases": [
+    "Black and white cobra",
+    "Forest Cobra snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chinese Cobra",
+   "aliases": [
+    "Chinese Cobra snake",
+    "Naja atra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philippine Cobra",
+   "aliases": [
+    "Philippine Cobra snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mozambique Spitting Cobra",
+   "aliases": [
+    "Mozambique Spitting Cobra snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-necked Spitting Cobra",
+   "aliases": [
+    "Black-necked Spitting Cobra snake",
+    "Naja nigricollis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Spitting Cobra",
+   "aliases": [
+    "Red Spitting Cobra snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rinkhals",
+   "aliases": [
+    "Ringhals",
+    "Rinkhals snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Green Mamba",
+   "aliases": [
+    "Eastern Green Mamba snake",
+    "Dendroaspis angusticeps"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Green Mamba",
+   "aliases": [
+    "Western Green Mamba snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jameson's Mamba",
+   "aliases": [
+    "Jameson's Mamba snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malayan Krait",
+   "aliases": [
+    "Blue krait",
+    "Malayan Krait snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Many-banded Krait",
+   "aliases": [
+    "Chinese krait",
+    "Many-banded Krait snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert Horned Viper",
+   "aliases": [
+    "Saharan horned viper",
+    "Desert Horned Viper snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nose-horned Viper",
+   "aliases": [
+    "Long-nosed viper",
+    "Nose-horned Viper snake",
+    "Vipera ammodytes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asp Viper",
+   "aliases": [
+    "Aspic viper",
+    "Asp Viper snake",
+    "Vipera aspis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hairy Bush Viper",
+   "aliases": [
+    "Hairy Bush Viper snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Berg Adder",
+   "aliases": [
+    "Berg Adder snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Horned Adder",
+   "aliases": [
+    "Horned Adder snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Night Adder",
+   "aliases": [
+    "Night Adder snake",
+    "Causus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mole Viper",
+   "aliases": [
+    "Burrowing asp",
+    "Stiletto snake",
+    "Mole Viper snake",
+    "Atractaspis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy Rattlesnake",
+   "aliases": [
+    "Pigmy rattlesnake",
+    "Pygmy Rattler",
+    "Ground rattler",
+    "Sistrurus miliarius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Massasauga",
+   "aliases": [
+    "Massasauga snake",
+    "Swamp rattler",
+    "Sistrurus catenatus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cantil",
+   "aliases": [
+    "Cantil snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lancehead",
+   "aliases": [
+    "Lancehead snake",
+    "Bothrops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Lancehead",
+   "aliases": [
+    "Golden Lancehead snake",
+    "Bothrops insularis"
+   ],
+   "tier": 4,
+   "lore": "Lives only on Queimada Grande, an island off Brazil so crowded with snakes that visitors are banned."
+  },
+  {
+   "answer": "Jararaca",
+   "aliases": [
+    "Jararaca snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palm Viper",
+   "aliases": [
+    "Palm pit viper",
+    "Palm Viper snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mamushi",
+   "aliases": [
+    "Mamushi snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malayan Pit Viper",
+   "aliases": [
+    "Malayan Pit Viper snake",
+    "Calloselasma",
+    "Calloselasma rhodostoma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Temple Viper",
+   "aliases": [
+    "Wagler's pit viper",
+    "Temple Viper snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bamboo Viper",
+   "aliases": [
+    "Bamboo pit viper",
+    "White-lipped pit viper",
+    "Bamboo Viper snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Pit Viper",
+   "aliases": [
+    "Green Pit Viper snake",
+    "Trimeresurus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Brown Snake",
+   "aliases": [
+    "Gwardar",
+    "Western brown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dugite",
+   "aliases": [
+    "Dugite snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bandy-bandy",
+   "aliases": [
+    "Bandy-bandy snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diamond Python",
+   "aliases": [
+    "Diamond Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Children's Python",
+   "aliases": [
+    "Children's Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Woma",
+   "aliases": [
+    "Woma python",
+    "Woma snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-headed Python",
+   "aliases": [
+    "Black-headed Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olive Python",
+   "aliases": [
+    "Olive Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scrub Python",
+   "aliases": [
+    "Amethystine python",
+    "Scrub Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water Python",
+   "aliases": [
+    "Water Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "African Rock Python",
+   "aliases": [
+    "African Rock Python snake",
+    "Python sebae"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indian Python",
+   "aliases": [
+    "Indian rock python",
+    "Indian Python snake",
+    "Ajgar",
+    "Python molurus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blood Python",
+   "aliases": [
+    "Short-tailed python",
+    "Blood Python snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosy Boa",
+   "aliases": [
+    "Rosy Boa snake",
+    "Lichanura"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rubber Boa",
+   "aliases": [
+    "Rubber Boa snake",
+    "Charina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kenyan Sand Boa",
+   "aliases": [
+    "Kenyan Sand Boa snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Indian Sand Boa",
+   "aliases": [
+    "Red sand boa",
+    "Indian Sand Boa snake",
+    "Two-headed snake",
+    "Double-headed snake",
+    "Eryx johnii"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dumeril's Boa",
+   "aliases": [
+    "Dumeril's Boa snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amazon Tree Boa",
+   "aliases": [
+    "Amazon Tree Boa snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tree Boa",
+   "aliases": [
+    "Tree Boa snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Kingsnake",
+   "aliases": [
+    "Common kingsnake",
+    "Chain kingsnake",
+    "Chain snake",
+    "Lampropeltis getula"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scarlet Kingsnake",
+   "tier": 4
+  },
+  {
+   "answer": "Texas Rat Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow Rat Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Indian Rat Snake",
+   "aliases": [
+    "Dhaman",
+    "Oriental rat snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Water Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Banded Water Snake",
+   "aliases": [
+    "Southern water snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Checkered Keelback",
+   "aliases": [
+    "Chequered keelback",
+    "Asiatic water snake",
+    "Checkered Keelback snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Montpellier Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Western Hognose",
+   "aliases": [
+    "Western Hognose snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Hognose",
+   "aliases": [
+    "Eastern Hognose snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rough Green Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Smooth Green Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Mud Snake",
+   "aliases": [
+    "Hoop snake",
+    "Stinging snake",
+    "Eastern mud snake",
+    "Western mud snake",
+    "Farancia",
+    "Farancia abacura"
+   ],
+   "tier": 4,
+   "lore": "Sometimes called the hoop snake, after a frontier tale of a snake that bites its tail and rolls downhill like a wheel."
+  },
+  {
+   "answer": "Queen Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Cat Snake",
+   "aliases": [
+    "European cat snake",
+    "Telescopus fallax",
+    "Boiga"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green Tree Snake",
+   "aliases": [
+    "Common tree snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paradise Tree Snake",
+   "aliases": [
+    "Paradise flying snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Twig Snake",
+   "aliases": [
+    "Bird snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leaf-nosed Snake",
+   "tier": 4
+  },
+  {
+   "answer": "House Snake",
+   "aliases": [
+    "Brown house snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mole Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Wolf Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Kukri Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Mussurana",
+   "aliases": [
+    "Mussurana snake",
+    "Clelia"
+   ],
+   "tier": 4,
+   "lore": "Hunts other snakes, venomous pit vipers included, and shrugs off their venom."
+  },
+  {
+   "answer": "File Snake",
+   "aliases": [
+    "Wart snake",
+    "Elephant trunk snake",
+    "Acrochordus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sunbeam Snake",
+   "aliases": [
+    "Xenopeltis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pipe Snake",
+   "aliases": [
+    "Cylindrophis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thread Snake",
+   "aliases": [
+    "Slender blind snake",
+    "Leptotyphlops"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flowerpot Snake",
+   "aliases": [
+    "Brahminy blind snake",
+    "Indotyphlops braminus",
+    "Ramphotyphlops braminus"
+   ],
+   "tier": 4,
+   "lore": "Every one known is female. They breed without males and have spread round the world in the soil of potted plants."
+  },
+  {
+   "answer": "Beaked Sea Snake",
+   "aliases": [
+    "Hook-nosed sea snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Olive Sea Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Belcher's Sea Snake",
+   "aliases": [
+    "Faint-banded sea snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Texas Coral Snake",
+   "tier": 4
+  },
+  {
+   "answer": "Arizona Coral Snake",
+   "aliases": [
+    "Sonoran coral snake",
+    "Western coral snake",
+    "Micruroides euryxanthus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue Coral Snake",
+   "aliases": [
+    "Blue Malaysian coral snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elapid",
+   "aliases": [
+    "Elapidae",
+    "Elapid snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Colubrid",
+   "aliases": [
+    "Colubridae",
+    "Colubrid snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Rattlesnake",
+   "aliases": [
+    "Northern Pacific rattlesnake",
+    "Western Rattler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern Rat Snake",
+   "aliases": [
+    "Pantherophis alleghaniensis",
+    "Everglades rat snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western Rat Snake",
+   "aliases": [
+    "Pantherophis obsoletus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Earth Snake",
+   "aliases": [
+    "Smooth earth snake",
+    "Rough earth snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden Tree Snake",
+   "aliases": [
+    "Ornate flying snake",
+    "Golden flying snake",
+    "Chrysopelea ornata"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fox Snake",
+   "aliases": [
+    "Eastern fox snake",
+    "Western fox snake",
+    "Pantherophis vulpinus",
+    "Pantherophis gloydi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australian Copperhead",
+   "aliases": [
+    "Lowland copperhead",
+    "Highland copperhead",
+    "Pygmy copperhead",
+    "Austrelaps",
+    "Australian Copperhead snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Central American Boa",
+   "aliases": [
+    "Boa imperator",
+    "Central American Boa snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honduran Milk Snake",
+   "aliases": [
+    "Lampropeltis hondurensis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caspian Cobra",
+   "aliases": [
+    "Oxus cobra",
+    "Caspian Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snouted Cobra",
+   "aliases": [
+    "Snouted Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Equatorial Spitting Cobra",
+   "aliases": [
+    "Equatorial Spitting Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Water Cobra",
+   "aliases": [
+    "Water Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shield-nosed Cobra",
+   "aliases": [
+    "Shield-nosed Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Samar Cobra",
+   "aliases": [
+    "Samar Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Andaman Cobra",
+   "aliases": [
+    "Andaman Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern King Cobra",
+   "aliases": [
+    "Northern King Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sunda King Cobra",
+   "aliases": [
+    "Sunda King Cobra snake",
+    "Ophiophagus bungarus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Ghats King Cobra",
+   "aliases": [
+    "Kaalinga",
+    "Western Ghats King Cobra snake",
+    "Ophiophagus kaalinga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luzon King Cobra",
+   "aliases": [
+    "Luzon King Cobra snake",
+    "Ophiophagus salvatoris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Central Ranges Taipan",
+   "aliases": [
+    "Central Ranges Taipan snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Meadow Viper",
+   "aliases": [
+    "Orsini's viper",
+    "Meadow Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lataste's Viper",
+   "aliases": [
+    "Lataste's Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Seoane's Viper",
+   "aliases": [
+    "Seoane's Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ottoman Viper",
+   "aliases": [
+    "Ottoman Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Levant Viper",
+   "aliases": [
+    "Blunt-nosed viper",
+    "Levant Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Milos Viper",
+   "aliases": [
+    "Milos Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caucasian Viper",
+   "aliases": [
+    "Caucasian Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Many-horned Adder",
+   "aliases": [
+    "Many-horned Adder snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Peringuey's Adder",
+   "aliases": [
+    "Sidewinding adder",
+    "Peringuey's Adder snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Persian Horned Viper",
+   "aliases": [
+    "Persian Horned Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fea's Viper",
+   "aliases": [
+    "Fea's Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hump-nosed Viper",
+   "aliases": [
+    "Hump-nosed pit viper",
+    "Hump-nosed Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Rattlesnake",
+   "aliases": [
+    "Tiger Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speckled Rattlesnake",
+   "aliases": [
+    "Speckled Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-tailed Rattlesnake",
+   "aliases": [
+    "Black-tailed Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rock Rattlesnake",
+   "aliases": [
+    "Rock Rattler",
+    "Banded rock rattlesnake",
+    "Crotalus lepidus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red Diamond Rattlesnake",
+   "aliases": [
+    "Red Diamond Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tropical Rattlesnake",
+   "aliases": [
+    "South American rattlesnake",
+    "Cascabel",
+    "Tropical Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ridge-nosed Rattlesnake",
+   "aliases": [
+    "Ridge-nosed Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aruba Island Rattlesnake",
+   "aliases": [
+    "Aruba Island Rattler",
+    "Aruba rattlesnake",
+    "Crotalus unicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Santa Catalina Rattlesnake",
+   "aliases": [
+    "Rattleless rattlesnake",
+    "Santa Catalina Rattler"
+   ],
+   "tier": 5,
+   "lore": "A rattlesnake with no rattle, found on a single island in the Gulf of California."
+  },
+  {
+   "answer": "Great Basin Rattlesnake",
+   "aliases": [
+    "Great Basin Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jararacussu",
+   "aliases": [
+    "Jararacussu snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Urutu",
+   "aliases": [
+    "Urutu snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hognosed Pit Viper",
+   "aliases": [
+    "Hognosed Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jumping Viper",
+   "aliases": [
+    "Jumping pit viper",
+    "Jumping Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mangrove Pit Viper",
+   "aliases": [
+    "Mangrove Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malabar Pit Viper",
+   "aliases": [
+    "Malabar Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hundred-pace Viper",
+   "aliases": [
+    "Hundred pacer",
+    "Sharp-nosed viper",
+    "Hundred-pace Viper snake",
+    "Chinese moccasin",
+    "Deinagkistrodon acutus"
+   ],
+   "tier": 5,
+   "lore": "Legend says anyone it bites will die before they can walk a hundred paces."
+  },
+  {
+   "answer": "Himalayan Pit Viper",
+   "aliases": [
+    "Himalayan Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rough-scaled Snake",
+   "aliases": [
+    "Clarence River snake",
+    "Tropidechis carinatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Small-eyed Snake",
+   "aliases": [
+    "Eastern small-eyed snake",
+    "Cryptophis nigrescens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yellow-faced Whip Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Broad-headed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Stephens's Banded Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Collett's Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Curl Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Blue-bellied Black Snake",
+   "aliases": [
+    "Spotted black snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Python",
+   "aliases": [
+    "Spotted Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Stimson's Python",
+   "aliases": [
+    "Stimson's Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy Python",
+   "aliases": [
+    "Anthill python",
+    "Pygmy Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Angolan Python",
+   "aliases": [
+    "Angolan Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bismarck Ringed Python",
+   "aliases": [
+    "Bismarck Ringed Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-lipped Python",
+   "aliases": [
+    "D'Albertis python",
+    "White-lipped Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boelen's Python",
+   "aliases": [
+    "Boelen's Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Timor Python",
+   "aliases": [
+    "Timor Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Papuan Python",
+   "aliases": [
+    "Papuan Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calabar Python",
+   "aliases": [
+    "Calabar burrowing python",
+    "Calabar Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Tree Boa",
+   "aliases": [
+    "Madagascar Tree Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cook's Tree Boa",
+   "aliases": [
+    "Cook's Tree Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pacific Boa",
+   "aliases": [
+    "Pacific Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Round Island Boa",
+   "aliases": [
+    "Keel-scaled boa",
+    "Round Island Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dark-spotted Anaconda",
+   "aliases": [
+    "Dark-spotted Anaconda snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bolivian Anaconda",
+   "aliases": [
+    "Beni anaconda",
+    "Bolivian Anaconda snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northern Green Anaconda",
+   "aliases": [
+    "Eunectes akayima",
+    "Northern Green Anaconda snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Black Kingsnake",
+   "tier": 5
+  },
+  {
+   "answer": "Grey-banded Kingsnake",
+   "aliases": [
+    "Gray-banded Kingsnake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speckled Kingsnake",
+   "tier": 5
+  },
+  {
+   "answer": "Prairie Kingsnake",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Rat Snake",
+   "aliases": [
+    "Gray Rat Snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Rat Snake",
+   "aliases": [
+    "Aodaisho"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beauty Rat Snake",
+   "aliases": [
+    "Beauty snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mandarin Rat Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Leopard Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Ladder Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Four-lined Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Trans-Pecos Rat Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Diamondback Water Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Water Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Red-necked Keelback",
+   "aliases": [
+    "Red-necked Keelback snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Keelback",
+   "aliases": [
+    "Yamakagashi",
+    "Tiger Keelback snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Whip Snake",
+   "aliases": [
+    "Green whip snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Balkan Whip Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Caspian Whip Snake",
+   "aliases": [
+    "Large whip snake",
+    "Dolichophis caspius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horseshoe Whip Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Southern Smooth Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Scarlet Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Lyre Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Night Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Red-bellied Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Ground Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Black-headed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Glossy Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Long-nosed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Patch-nosed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Shovel-nosed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Hook-nosed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Sharp-tailed Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Crayfish Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Bronzeback",
+   "aliases": [
+    "Bronzeback snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parrot Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Blunt-headed Tree Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Sand Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Herald Snake",
+   "aliases": [
+    "Red-lipped snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trinket Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Slug-eating Snake",
+   "aliases": [
+    "Slug eater",
+    "Slug snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snail-eating Snake",
+   "aliases": [
+    "Snail eater"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shovel-snout",
+   "aliases": [
+    "Shovel-snout snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dog-faced Water Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Shieldtail",
+   "aliases": [
+    "Shield-tailed snake",
+    "Shieldtail snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Texas Blind Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Wood Snake",
+   "aliases": [
+    "Dwarf boa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Malagasy Giant Hognose",
+   "aliases": [
+    "Giant Malagasy hognose",
+    "Malagasy Giant Hognose snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turtle-headed Sea Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Dubois's Sea Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Stokes's Sea Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Elegant Sea Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Annulated Sea Snake",
+   "tier": 5
+  },
+  {
+   "answer": "False Coral Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Viperid",
+   "aliases": [
+    "Viperidae",
+    "Viperid snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boid",
+   "aliases": [
+    "Boidae",
+    "Boid snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gigantophis",
+   "aliases": [
+    "Gigantophis snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madtsoia",
+   "aliases": [
+    "Madtsoia snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wonambi",
+   "aliases": [
+    "Wonambi snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sanajeh",
+   "aliases": [
+    "Sanajeh snake"
+   ],
+   "tier": 5,
+   "lore": "A 67-million-year-old snake found coiled around a dinosaur egg in a nest in India."
+  },
+  {
+   "answer": "Najash",
+   "aliases": [
+    "Najash snake"
+   ],
+   "tier": 5,
+   "lore": "An early snake that still had hind legs, named after the serpent in the Book of Genesis."
+  },
+  {
+   "answer": "Pachyrhachis",
+   "aliases": [
+    "Pachyrhachis snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eupodophis",
+   "aliases": [
+    "Eupodophis snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Haasiophis",
+   "aliases": [
+    "Haasiophis snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tetrapodophis",
+   "aliases": [
+    "Tetrapodophis snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palaeophis",
+   "aliases": [
+    "Palaeophis snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dinilysia",
+   "aliases": [
+    "Dinilysia snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yurlunggur",
+   "aliases": [
+    "Yurlunggur snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Slash's Groundsnake",
+   "aliases": [
+    "Lielaphis slashi"
+   ],
+   "tier": 5,
+   "lore": "Named in 2026 after Slash, the Guns N' Roses guitarist and a lifelong reptile lover. It lives in the forests of New Guinea."
+  },
+  {
+   "answer": "Green Water Snake",
+   "aliases": [
+    "Florida green water snake",
+    "Mississippi green water snake",
+    "Nerodia floridana",
+    "Nerodia cyclopion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-naped Snake",
+   "aliases": [
+    "Furina diadema"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tiger Rat Snake",
+   "aliases": [
+    "Caninana",
+    "Spilotes pullatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lined Snake",
+   "aliases": [
+    "Tropidoclonion lineatum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marsh Snake",
+   "aliases": [
+    "Black-bellied swamp snake",
+    "Hemiaspis signata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pale-headed Snake",
+   "aliases": [
+    "Hoplocephalus bitorquatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Whip Snake",
+   "aliases": [
+    "Demansia vestigiata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Slaty-grey Snake",
+   "aliases": [
+    "Stegonotus cucullatus",
+    "Slaty-gray Snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oenpelli Python",
+   "aliases": [
+    "Nawaran",
+    "Simalia oenpelliensis",
+    "Morelia oenpelliensis",
+    "Oenpelli Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rough-scaled Python",
+   "aliases": [
+    "Morelia carinata",
+    "Rough-scaled Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Macklot's Python",
+   "aliases": [
+    "Freckled python",
+    "Liasis mackloti",
+    "Macklot's Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-headed Krait",
+   "aliases": [
+    "Bungarus flaviceps",
+    "Red-headed Krait snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Krait",
+   "aliases": [
+    "Bungarus niger",
+    "Black Krait snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sind Krait",
+   "aliases": [
+    "Bungarus sindanus",
+    "Sind Krait snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Striped Keelback",
+   "aliases": [
+    "Buff striped keelback",
+    "Amphiesma stolatum",
+    "Striped Keelback snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green Keelback",
+   "aliases": [
+    "Rhabdophis plumbicolor",
+    "Green Keelback snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red-tailed Racer",
+   "aliases": [
+    "Red-tailed green rat snake",
+    "Gonyosoma oxycephalum",
+    "Red-tailed Racer snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Radiated Rat Snake",
+   "aliases": [
+    "Copper-headed trinket snake",
+    "Coelognathus radiatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mangshan Pit Viper",
+   "aliases": [
+    "Protobothrops mangshanensis",
+    "Mangshan Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pope's Pit Viper",
+   "aliases": [
+    "Trimeresurus popeiorum",
+    "Pope's Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sri Lankan Pit Viper",
+   "aliases": [
+    "Trimeresurus trigonocephalus",
+    "Craspedocephalus trigonocephalus",
+    "Sri Lankan Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brown-spotted Pit Viper",
+   "aliases": [
+    "Protobothrops mucrosquamatus",
+    "Brown-spotted Pit Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zebra Spitting Cobra",
+   "aliases": [
+    "Western barred spitting cobra",
+    "Naja nigricincta",
+    "Zebra Spitting Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Indochinese Spitting Cobra",
+   "aliases": [
+    "Naja siamensis",
+    "Indochinese Spitting Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Javan Spitting Cobra",
+   "aliases": [
+    "Naja sputatrix",
+    "Javan Spitting Cobra snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Bush Snake",
+   "aliases": [
+    "Philothamnus semivariegatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skaapsteker",
+   "aliases": [
+    "Spotted skaapsteker",
+    "Psammophylax rhombeatus",
+    "Skaapsteker snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aurora House Snake",
+   "aliases": [
+    "Lamprophis aurora"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern African Python",
+   "aliases": [
+    "Natal rock python",
+    "Python natalensis",
+    "Southern African Python snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cuban Boa",
+   "aliases": [
+    "Chilabothrus angulifer",
+    "Cuban Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puerto Rican Boa",
+   "aliases": [
+    "Chilabothrus inornatus",
+    "Puerto Rican Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jamaican Boa",
+   "aliases": [
+    "Chilabothrus subflavus",
+    "Jamaican Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Ground Boa",
+   "aliases": [
+    "Acrantophis madagascariensis",
+    "Madagascar Ground Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Viper Boa",
+   "aliases": [
+    "Candoia aspera",
+    "Viper Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Round Island Burrowing Boa",
+   "aliases": [
+    "Bolyeria multocarinata",
+    "Round Island Burrowing Boa snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Steppe Viper",
+   "aliases": [
+    "Vipera renardi",
+    "Steppe Viper snake"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "False Smooth Snake",
+   "aliases": [
+    "Macroprotodon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dahl's Whip Snake",
+   "aliases": [
+    "Platyceps najadum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plains Garter Snake",
+   "aliases": [
+    "Thamnophis radix"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Checkered Garter Snake",
+   "aliases": [
+    "Thamnophis marcianus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western Terrestrial Garter Snake",
+   "aliases": [
+    "Wandering garter snake",
+    "Thamnophis elegans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "San Francisco Garter Snake",
+   "aliases": [
+    "Thamnophis sirtalis tetrataenia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Two-striped Garter Snake",
+   "aliases": [
+    "Thamnophis hammondii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Butler's Garter Snake",
+   "aliases": [
+    "Thamnophis butleri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Northwestern Garter Snake",
+   "aliases": [
+    "Thamnophis ordinoides"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plain-bellied Water Snake",
+   "aliases": [
+    "Nerodia erythrogaster"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Salt Marsh Snake",
+   "aliases": [
+    "Nerodia clarkii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kirtland's Snake",
+   "aliases": [
+    "Clonophis kirtlandii"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Hognose Snake",
+   "aliases": [
+    "Heterodon simus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican Hognose Snake",
+   "aliases": [
+    "Heterodon kennerlyi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Crowned Snake",
+   "aliases": [
+    "Tantilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Great Plains Rat Snake",
+   "aliases": [
+    "Pantherophis emoryi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Baird's Rat Snake",
+   "aliases": [
+    "Pantherophis bairdi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Kingsnake",
+   "aliases": [
+    "California mountain kingsnake",
+    "Arizona mountain kingsnake",
+    "Lampropeltis zonata",
+    "Lampropeltis pyromelana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Desert Kingsnake",
+   "aliases": [
+    "Lampropeltis splendida"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black Kingsnake",
+   "aliases": [
+    "Lampropeltis nigra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pueblan Milk Snake",
+   "aliases": [
+    "Lampropeltis campbelli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sinaloan Milk Snake",
+   "aliases": [
+    "Lampropeltis sinaloae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nelson's Milk Snake",
+   "tier": 5
+  },
+  {
+   "answer": "Arizona Black Rattlesnake",
+   "aliases": [
+    "Crotalus cerberus",
+    "Arizona Black Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Panamint Rattlesnake",
+   "aliases": [
+    "Crotalus stephensi",
+    "Panamint Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twin-spotted Rattlesnake",
+   "aliases": [
+    "Crotalus pricei",
+    "Twin-spotted Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Midget Faded Rattlesnake",
+   "aliases": [
+    "Crotalus oreganus concolor",
+    "Midget Faded Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mexican West Coast Rattlesnake",
+   "aliases": [
+    "Crotalus basiliscus",
+    "Mexican West Coast Rattler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lycodon irwini",
+   "tier": 5,
+   "lore": "A glossy black wolf snake of Great Nicobar, named in 2025 after the wildlife presenter Steve Irwin."
+  },
+  {
+   "answer": "DiCaprio's Himalayan Snake",
+   "aliases": [
+    "Anguiculus dicaprioi",
+    "DiCaprio's snake"
+   ],
+   "tier": 5,
+   "lore": "Named in 2024 after the actor Leonardo DiCaprio. Researchers first spotted it in a photo posted on Instagram."
+  },
+  {
+   "answer": "Tachymenoides goodallae",
+   "tier": 5,
+   "lore": "A small snake of the Peruvian Andes, named in 2025 after the primatologist Jane Goodall."
+  },
+  {
+   "answer": "Tachymenoides harrisonfordi",
+   "tier": 5,
+   "lore": "A small snake from the Peruvian Andes, named in 2023 after the actor Harrison Ford."
+  },
+  {
+   "answer": "Spider-tailed Horned Viper",
+   "aliases": [
+    "Spider-tailed viper",
+    "Pseudocerastes urarachnoides",
+    "Spider-tailed Horned Viper snake"
+   ],
+   "tier": 6,
+   "lore": "The tip of its tail looks just like a spider, and it wiggles it to lure birds within striking range."
+  },
+  {
+   "answer": "Barbados Threadsnake",
+   "aliases": [
+    "Leptotyphlops carlae",
+    "Tetracheilostoma carlae"
+   ],
+   "tier": 6,
+   "lore": "Among the smallest snakes known: adults are about 10 cm long and as thin as a strand of spaghetti."
+  },
+  {
+   "answer": "Salazar's Pit Viper",
+   "aliases": [
+    "Salazar pit viper",
+    "Trimeresurus salazar",
+    "Salazar's Pit Viper snake"
+   ],
+   "tier": 6,
+   "lore": "A green pit viper found in north-east India and named in 2020 after Salazar Slytherin of the Harry Potter books."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Serpent",
+    "Serpents",
+    "Ophidian",
+    "Ophidia"
+   ],
+   "reason": "That's the question. Name one."
+  },
+  {
+   "answer": "Slow worm",
+   "aliases": [
+    "Blindworm"
+   ],
+   "reason": "A legless lizard. It can blink, which no snake can."
+  },
+  {
+   "answer": "Glass lizard",
+   "aliases": [
+    "Glass snakes",
+    "Sheltopusik",
+    "Scheltopusik",
+    "European legless lizard"
+   ],
+   "reason": "A legless lizard, whatever it's called. It has eyelids and ear holes, which no snake has."
+  },
+  {
+   "answer": "Legless lizard",
+   "aliases": [
+    "Flap-footed lizard",
+    "Pygopod",
+    "Scaly-foot",
+    "Burton's legless lizard"
+   ],
+   "reason": "A lizard that lost its legs. It has eyelids and ear holes, which snakes don't."
+  },
+  {
+   "answer": "Worm lizard",
+   "aliases": [
+    "Amphisbaenian",
+    "Amphisbaena"
+   ],
+   "reason": "A burrowing reptile of its own kind, neither worm nor snake."
+  },
+  {
+   "answer": "Caecilian",
+   "reason": "A legless amphibian, closer to a frog than to any snake."
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Moray eel",
+    "Electric eel",
+    "Conger eel",
+    "Snake eel",
+    "Lamprey",
+    "Hagfish"
+   ],
+   "reason": "A fish, however much it looks the part."
+  },
+  {
+   "answer": "Snakehead",
+   "aliases": [
+    "Snakehead fish"
+   ],
+   "reason": "A fish, named for its head."
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Earthworm",
+    "Tapeworm",
+    "Ribbon worm",
+    "Bootlace worm"
+   ],
+   "reason": "No backbone at all, let alone a snake's."
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Komodo dragon",
+    "Gila monster",
+    "Iguana",
+    "Monitor lizard"
+   ],
+   "reason": "It has legs. Snakes gave theirs up long ago."
+  },
+  {
+   "answer": "Basilisk",
+   "aliases": [
+    "Cockatrice"
+   ],
+   "reason": "In legend, the king of serpents. In life, a lizard that runs on water."
+  },
+  {
+   "answer": "Jörmungandr",
+   "aliases": [
+    "Midgard Serpent",
+    "World Serpent"
+   ],
+   "reason": "The World Serpent of Norse myth."
+  },
+  {
+   "answer": "Ouroboros",
+   "aliases": [
+    "Uroboros"
+   ],
+   "reason": "A symbol: a serpent eating its own tail."
+  },
+  {
+   "answer": "Quetzalcoatl",
+   "aliases": [
+    "Feathered serpent",
+    "Kukulkan"
+   ],
+   "reason": "The Feathered Serpent, a god of the Aztecs."
+  },
+  {
+   "answer": "Hydra",
+   "aliases": [
+    "Lernaean Hydra"
+   ],
+   "reason": "A many-headed monster of Greek myth."
+  },
+  {
+   "answer": "Medusa",
+   "aliases": [
+    "Gorgon"
+   ],
+   "reason": "A Gorgon of Greek myth, with snakes for hair."
+  },
+  {
+   "answer": "Sea serpent",
+   "aliases": [
+    "Sea monster",
+    "Loch Ness Monster",
+    "Nessie"
+   ],
+   "reason": "A sailors' tale, never caught."
+  },
+  {
+   "answer": "Nagas",
+   "aliases": [
+    "Shesha",
+    "Ananta",
+    "Apep",
+    "Apophis",
+    "Nagaraja"
+   ],
+   "reason": "Serpent beings of myth, not of any field guide."
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Wyrm",
+    "Wyvern"
+   ],
+   "reason": "A creature of legend."
+  },
+  {
+   "answer": "Kaa",
+   "reason": "The python in The Jungle Book: a character, not a species."
+  },
+  {
+   "answer": "Naginis",
+   "reason": "Voldemort's snake in Harry Potter: a character, not a species."
+  },
+  {
+   "answer": "Sir Hiss",
+   "reason": "The snake in Disney's Robin Hood: a character, not a species."
+  },
+  {
+   "answer": "Monty Python",
+   "reason": "A comedy troupe, not a snake."
+  },
+  {
+   "answer": "Ekans",
+   "reason": "A Pokémon, and 'snake' spelt backwards."
+  },
+  {
+   "answer": "Arbok",
+   "reason": "A Pokémon, and 'kobra' spelt backwards."
+  },
+  {
+   "answer": "Seviper",
+   "aliases": [
+    "Serperior",
+    "Servine",
+    "Snivy",
+    "Onix",
+    "Silicobra"
+   ],
+   "reason": "A Pokémon, not a snake of this world."
+  },
+  {
+   "answer": "Snake plant",
+   "aliases": [
+    "Mother-in-law's tongue",
+    "Sansevieria"
+   ],
+   "reason": "A houseplant with tall, stiff leaves, not a snake."
+  },
+  {
+   "answer": "Snakefly",
+   "reason": "An insect with a long neck, not a snake."
+  },
+  {
+   "answer": "Viperfish",
+   "reason": "A deep-sea fish with fangs, not a viper."
+  },
+  {
+   "answer": "Big Four",
+   "reason": "India's four most dangerous snakes, together. Name one of them."
+  }
+ ],
+ "section": "Animals"
+}

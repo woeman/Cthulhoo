@@ -1,0 +1,53 @@
+id: statistics-parts-of-a-graph
+text: Name a part of a graph or chart.
+flavor: The chart from the deep-sea probe has a title, two axes and a key. The key opens something.
+rules: Any part, label or feature drawn on a graph or chart.
+section: Graphs
+---
+1 Title | Heading | Graph title | Chart title
+1 X-axis | Horizontal axis | X axis | Axis | Axes | Y-axis | Vertical axis | Y axis
+1 Key | Legend
+1 Labels | Axis labels | Label | Data labels
+1 Scale | Scales | Axis scale | Numbers on the axis | Numbers | Values
+1 Bars | Bar | Columns
+2 Origin | Zero | Starting point
+2 Gridlines | Grid lines | Grid | Graph paper
+2 Data points | Points | Dots | Plots | Markers | Crosses
+2 Line | Lines | Line of best fit | Trend line | Trendline | Best fit line | Regression line | Curve
+2 Units | Unit | Units of measurement
+2 Slices | Slice | Sectors | Segments | Wedges
+2 Tick marks | Ticks | Increments | Intervals
+2 Source | Data source | Caption | Footnote | Note
+2 Colours | Colour | Colour coding | Shading | Patterns
+2 Gaps | Spaces between bars | Bar width
+2 Plot area | Chart area | Background | Border | Frame
+2 Quadrants | Quadrant | First quadrant
+2 Intercept | Y-intercept | X-intercept
+2 Gradient | Slope | Steepness
+2 Coordinates | Ordered pairs | Points (x, y)
+2 Whiskers | Box | Median line | Quartiles
+2 Error bars | Error bar | Confidence interval | Confidence band
+2 Annotations | Arrows | Callouts | Text boxes | Notes
+2 Peak | Trough | Maximum | Minimum | Turning point
+3 Stems | Leaves | Stem | Leaf
+3 Bins | Class intervals | Classes | Buckets
+3 Outliers | Outlier
+3 Secondary axis | Second y-axis | Dual axis | Z-axis | Z axis
+3 Asymptote | Asymptotes
+3 Scale break | Axis break | Broken axis | Zigzag
+3 Bubbles | Bubble size | Marker size
+3 Data table | Table | Data values
+3 Shaded region | Area under the curve | Area | Fill
+3 Facets | Small multiples | Panels | Subplots
+3 Tooltip | Hover label | Data tooltip
+3 Logarithmic scale | Log scale | Linear scale
+3 Frequency | Frequency axis | Count
+3 Watermark | Logo | Branding
+3 Pictogram symbols | Icons | Symbols | Pictures
+3 Domain | Range | Independent variable | Dependent variable
+4 Inset | Inset map | Inset chart | Zoom box
+4 Jitter | Rug | Rug plot
+4 Hexbins | Contours | Contour lines | Isolines
+4 Ordinate | Y-coordinate
+6 Abscissa :: An old name for a point's x-coordinate (its distance along the horizontal axis); the y-coordinate is called the ordinate.
+x Pencil | Ruler | Paper :: Tools for drawing a graph, not parts of one.
