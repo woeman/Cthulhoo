@@ -1,0 +1,91 @@
+id: scary-words
+text: Give a word that means scary or frightening.
+category: language
+flavor: Eerie, uncanny, blood-curdling. The deep collects these words; it is described by most of them.
+rules: Any adjective meaning scary, frightening, creepy or horrifying.
+---
+1 Scary
+1 Frightening
+1 Creepy
+1 Spooky
+1 Terrifying
+1 Horrifying
+1 Eerie
+2 Petrifying
+2 Chilling
+2 Spine-chilling | Spine chilling
+2 Hair-raising | Hair raising
+2 Bloodcurdling | Blood-curdling
+2 Ghastly
+2 Gruesome
+2 Grisly
+2 Macabre
+2 Sinister
+2 Menacing
+2 Ominous
+2 Uncanny
+2 Unnerving
+2 Unsettling
+2 Disturbing
+2 Alarming
+2 Daunting
+2 Intimidating
+2 Fearsome
+2 Fearful
+2 Dreadful
+2 Horrible | Horrid
+2 Horrific
+2 Horrendous
+2 Hideous
+2 Monstrous
+2 Nightmarish
+2 Haunting
+2 Ghostly
+3 Ghoulish
+3 Spectral
+3 Weird
+3 Freaky
+3 Hellish
+3 Demonic
+3 Diabolical
+3 Fiendish
+3 Unholy
+3 Morbid
+3 Grim
+3 Dire
+3 Grotesque
+3 Shocking
+3 Startling
+3 Harrowing
+3 Bone-chilling | Bone chilling
+3 Heart-stopping | Heart stopping
+3 Nerve-racking | Nerve-wracking | Nerve wracking
+3 Scarifying
+3 Formidable
+3 Appalling
+3 Awful
+3 Terrible
+3 Baleful
+3 Malevolent
+3 Malignant
+3 Threatening
+3 Foreboding
+3 Portentous
+3 Unearthly
+3 Otherworldly
+3 Lurid
+3 Shivery
+3 Skin-crawling | Skin crawling
+3 Spine-tingling | Spine tingling
+3+ Gory | Bloody
+3 Abominable
+3 Abhorrent
+3+ Repulsive | Revolting | Repellent
+4+ Cthulhuesque | Lovecraftian
+4 Eldritch
+4+~ Squamous | Rugose :: Lovecraft's favourite words, meaning scaly and wrinkled. The deep is both.
+4~ Terrific :: It once meant terrifying, before it meant great. The deep remembers.
+4~ Awesome :: It once meant full of awe and dread. The deep allows it.
+4 Creepy-crawly | Creepy crawly
+6 Cyclopean :: Built of huge rough stones, as if by the Cyclopes. Lovecraft used it so often for R'lyeh's walls that it came to mean vast and terrifying.
+x Fear | Scared | Afraid | Frightened | Terrified | Horror | Monster | Ghost :: That describes the one who is scared, or the thing itself. Which word means scary?

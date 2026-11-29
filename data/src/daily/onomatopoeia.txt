@@ -1,0 +1,121 @@
+id: onomatopoeia
+text: Give a word that sounds like what it means.
+category: language
+flavor: Every word here makes a noise when you say it. The deep, for its part, prefers silence.
+rules: Any onomatopoeia: a word that imitates the sound it names, like bang or sizzle.
+---
+1 Bang
+1 Boom
+1 Buzz
+1 Splash
+1 Pop
+1 Crash
+1 Woof
+1 Meow | Miaow | Mew
+1 Moo
+1 Quack
+2 Sizzle
+2 Hiss
+2 Click
+2 Clap
+2 Ding | Ding dong | Dong
+2 Drip | Drip drop
+2 Thud
+2 Thump
+2 Whoosh | Swoosh
+2 Zoom
+2 Zap
+2 Slurp
+2 Gulp | Glug
+2 Gurgle
+2 Burp | Belch
+2 Hiccup
+2 Achoo | Atishoo | Sneeze
+2 Cough
+2 Snore | Zzz
+2 Tick | Tock | Tick-tock
+2 Knock | Knock knock
+2 Ring
+2 Beep
+2 Honk
+2 Toot
+2 Vroom
+2 Crunch
+2 Munch
+2 Chomp
+2 Crackle
+2 Snap
+2 Rustle
+2 Murmur
+2 Mumble
+2 Whisper
+2 Whistle
+2 Hum
+2 Roar
+2 Growl
+2 Grunt
+3 Oink
+3 Baa
+3 Neigh
+3 Cluck
+3 Cock-a-doodle-doo
+3 Tweet | Cheep | Chirp
+3 Hoot | Twit-twoo | Tu-whit tu-whoo
+3 Ribbit | Croak
+3 Squeak
+3 Squawk
+3 Caw
+3 Coo
+3 Purr
+3 Howl
+3 Bark
+3 Yap | Yelp
+3 Whimper
+3+ Wham | Bam | Pow / Kapow / Ka-pow | Biff | Boff | Wallop
+3 Kaboom | Ka-boom
+3+ Thwack | Whack | Smack | Slap
+3 Splat
+3 Plop
+3 Splosh | Sploosh
+3 Squelch
+3 Fizz
+3 Clang
+3 Clank
+3 Clatter
+3 Jingle | Jangle
+3 Tinkle
+3 Boing
+3 Twang
+3 Whirr | Whir
+3 Rumble
+3 Screech
+3 Shriek
+3 Wail
+3 Bleep
+3 Clip-clop
+3 Choo-choo
+3 Ka-ching | Cha-ching
+3 Plink | Plonk
+3 Pitter-patter
+3 Rat-a-tat | Rat-a-tat-tat
+3 Flutter
+3 Flap
+3 Swish
+3 Zip
+3 Zing
+3 Ping
+3 Ahem
+3 Shush | Shh | Hush
+3 Yawn
+3 Sniff
+3 Sob
+4 Blub
+4 Brrr
+4 Mwah
+4 Uh-oh
+4 Thunk
+4 Kerplunk
+4 Bloop
+4 Clunk
+6 Susurrus :: A soft whispering or rustling sound, from the Latin for hum. Poets love it for the wind in leaves, or the sea on sand.
+x Sound | Noise | Onomatopoeia | Word :: Which word? The deep wants to hear it.

@@ -1,0 +1,67 @@
+id: sea-words
+text: Give a word for the sea, or for a body of salt water.
+category: language
+flavor: The briny, the main, the drink. The deep answers to all of them, and to a few older names besides.
+rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water body like a bay or a lagoon.
+---
+1 Ocean
+1 Sea
+1 Bay
+1 Gulf
+1 Lagoon
+2 Main | The main | Briny | The briny
+2 Deep | The deep
+2 Drink | The drink
+2 Waves | Brine
+2 Blue | The big blue | Big blue
+2 High seas | Open sea | Open ocean | Offshore
+2 Seven seas
+2 Abyss | The abyss
+2 Strait | Straits
+2 Sound
+2 Channel
+2 Inlet
+2 Cove
+2 Harbour | Harbor
+2 Estuary
+2 Fjord | Fiord
+2 Firth
+2 Bight
+2 Sea loch | Loch
+2 Lough
+2 Atoll
+2 Reef
+2 Shoal | Shallows
+2 Shelf | Continental shelf
+3 Trench | Ocean trench
+3 Basin | Ocean basin
+3 Marina
+3 Roadstead | Roads
+3 Haven
+3 Port
+3 Oceanic
+3 Marine
+3 Maritime
+3 Saltwater | Salt water
+3 Billow | Billows
+3 Swell
+3 Surf
+3 Tide | Tides
+3+~ Neptune's realm | Poseidon's realm :: The gods' own address. The deep allows it.
+3 Davy Jones' locker | Davy Jones's locker
+3+ Whale-road / Whale road | Swan-road
+3~ Pond | The pond | Across the pond :: The Atlantic, as Brits and Americans joke. The deep allows it.
+3~ Ditch | The ditch :: The Tasman Sea, to Aussies and Kiwis. The deep allows it.
+3 Wine-dark sea | Wine dark sea
+3 Thalassa | Thalassic
+3 Pelagic
+3 Mare
+3+~ Pacific | Atlantic | Indian Ocean | Arctic | Southern Ocean | Mediterranean | Tasman Sea :: A particular sea. The deep counts it.
+3 Hydrosphere
+3 Littoral
+4+ Benthic | Abyssal | Hadal
+4 Sargasso | Sargasso Sea
+4 Polynya
+6 Thalassocracy :: A kingdom whose power rested on rule of the sea, like Minoan Crete or Venice. From thalassa, Greek for sea. The deep has its own.
+x Lake | River | Stream | Creek | Puddle | Pool :: Fresh water. The deep wants salt.
+x Water | Wet | Fish | Ship | Beach | Sand | Island :: Close, but a word for the sea itself?
