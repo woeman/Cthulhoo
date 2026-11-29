@@ -1,0 +1,1158 @@
+{
+ "id": "geography-us-states",
+ "text": "Name a US state.",
+ "category": "geography",
+ "flavor": "Fifty stars on one flag. Some burn brighter than others.",
+ "rules": "Any of the 50 states. Territories and Washington, D.C. don't count.",
+ "answers": [
+  {
+   "answer": "California",
+   "aliases": [
+    "CA",
+    "Cali",
+    "Calif",
+    "Cal",
+    "Golden State",
+    "State of California"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Golden State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Texas",
+   "aliases": [
+    "TX",
+    "Tex",
+    "Lone Star State",
+    "Tejas",
+    "State of Texas",
+    "Teksas"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Lone Star State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Florida",
+   "aliases": [
+    "FL",
+    "Fla",
+    "Sunshine State",
+    "State of Florida",
+    "Florider"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Sunshine State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New York",
+   "aliases": [
+    "NY",
+    "New York State",
+    "NYS",
+    "Empire State",
+    "Nueva York",
+    "State of New York"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Empire State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Alaska",
+   "aliases": [
+    "AK",
+    "Last Frontier",
+    "State of Alaska",
+    "Alasker"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Last Frontier"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Hawaii",
+   "aliases": [
+    "HI",
+    "Aloha State",
+    "Hawaiian Islands",
+    "Sandwich Islands",
+    "Hawai'i State",
+    "State of Hawaii"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Aloha State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Washington",
+   "aliases": [
+    "WA",
+    "Washington State",
+    "Wash",
+    "Evergreen State",
+    "State of Washington"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Evergreen State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ohio",
+   "aliases": [
+    "OH",
+    "Buckeye State",
+    "State of Ohio"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Buckeye State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Nevada",
+   "aliases": [
+    "NV",
+    "Nev",
+    "Silver State",
+    "Battle Born State",
+    "State of Nevada",
+    "Nevader"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Silver State",
+      "Battle Born State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Arizona",
+   "aliases": [
+    "AZ",
+    "Ariz",
+    "Grand Canyon State",
+    "State of Arizona",
+    "Arizoner"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Grand Canyon State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Colorado",
+   "aliases": [
+    "CO",
+    "Colo",
+    "Centennial State",
+    "State of Colorado"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Centennial State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Georgia",
+   "aliases": [
+    "GA",
+    "Peach State",
+    "State of Georgia",
+    "Jorja",
+    "Jorgia"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Peach State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Michigan",
+   "aliases": [
+    "MI",
+    "Mich",
+    "Great Lakes State",
+    "Wolverine State",
+    "State of Michigan"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Great Lakes State",
+      "Wolverine State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Illinois",
+   "aliases": [
+    "IL",
+    "Ill",
+    "Prairie State",
+    "Land of Lincoln",
+    "State of Illinois",
+    "Illinoy",
+    "Illanoy"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Prairie State",
+      "Land of Lincoln"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Massachusetts",
+   "aliases": [
+    "MA",
+    "Mass",
+    "Bay State",
+    "Commonwealth of Massachusetts",
+    "State of Massachusetts"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bay State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Rhode Island",
+   "aliases": [
+    "RI",
+    "Ocean State",
+    "Little Rhody",
+    "Road Island",
+    "Rhode Island and Providence Plantations",
+    "State of Rhode Island"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "The smallest state by area.",
+   "lenient": [
+    {
+     "said": [
+      "Ocean State",
+      "Little Rhody"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "Road Island"
+     ],
+     "line": "Spelt like a traffic island. Most of the state is not an island either, so you are both wrong together. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Wyoming",
+   "aliases": [
+    "WY",
+    "Wyo",
+    "Equality State",
+    "Cowboy State",
+    "State of Wyoming"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "The least populous state.",
+   "lenient": [
+    {
+     "said": [
+      "Equality State",
+      "Cowboy State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Delaware",
+   "aliases": [
+    "DE",
+    "Del",
+    "First State",
+    "Diamond State",
+    "State of Delaware"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "The first state to ratify the Constitution, in 1787.",
+   "lenient": [
+    {
+     "said": [
+      "First State",
+      "Diamond State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Oregon",
+   "aliases": [
+    "OR",
+    "Ore",
+    "Oreg",
+    "Beaver State",
+    "State of Oregon"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Beaver State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Utah",
+   "aliases": [
+    "UT",
+    "Beehive State",
+    "State of Utah",
+    "Youtah"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Beehive State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Montana",
+   "aliases": [
+    "MT",
+    "Mont",
+    "Treasure State",
+    "Big Sky Country",
+    "State of Montana",
+    "Montaner"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Treasure State",
+      "Big Sky Country"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Idaho",
+   "aliases": [
+    "ID",
+    "Ida",
+    "Gem State",
+    "State of Idaho"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Gem State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Vermont",
+   "aliases": [
+    "VT",
+    "Green Mountain State",
+    "State of Vermont"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Green Mountain State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Maine",
+   "aliases": [
+    "ME",
+    "Pine Tree State",
+    "State of Maine"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Pine Tree State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Louisiana",
+   "aliases": [
+    "LA",
+    "Pelican State",
+    "Luisiana",
+    "Louisiane",
+    "State of Louisiana"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Pelican State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "LA"
+     ],
+     "line": "LA is Louisiana to the post office. You meant the city, did you not? The deep will not tell. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Tennessee",
+   "aliases": [
+    "TN",
+    "Tenn",
+    "Volunteer State",
+    "Tenesee",
+    "Tenesse",
+    "State of Tennessee"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Volunteer State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Pennsylvania",
+   "aliases": [
+    "PA",
+    "Penn",
+    "Penna",
+    "Keystone State",
+    "Commonwealth of Pennsylvania",
+    "State of Pennsylvania",
+    "Pencilvania"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Keystone State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New Jersey",
+   "aliases": [
+    "NJ",
+    "Jersey",
+    "Garden State",
+    "N Jersey",
+    "Nueva Jersey",
+    "State of New Jersey"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Garden State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "Jersey"
+     ],
+     "line": "Jersey is an island in the English Channel. You were one word short of America. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Virginia",
+   "aliases": [
+    "VA",
+    "Old Dominion",
+    "Commonwealth of Virginia",
+    "State of Virginia"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Old Dominion"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "North Carolina",
+   "aliases": [
+    "NC",
+    "N Carolina",
+    "Carolina",
+    "Tar Heel State",
+    "Old North State",
+    "Carolina del Norte",
+    "State of North Carolina"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Tar Heel State",
+      "Old North State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "Carolina"
+     ],
+     "line": "There are two Dakotas. You named neither. The deep gave you the northern one and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Minnesota",
+   "aliases": [
+    "MN",
+    "Minn",
+    "North Star State",
+    "Gopher State",
+    "Land of 10,000 Lakes",
+    "State of Minnesota"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "North Star State",
+      "Gopher State",
+      "Land of 10,000 Lakes"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kentucky",
+   "aliases": [
+    "KY",
+    "Bluegrass State",
+    "Commonwealth of Kentucky",
+    "State of Kentucky"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Bluegrass State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "North Dakota",
+   "aliases": [
+    "ND",
+    "N Dakota",
+    "Dakota",
+    "Peace Garden State",
+    "N Dak",
+    "Dakota del Norte",
+    "State of North Dakota"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Peace Garden State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "Dakota"
+     ],
+     "line": "There are two Dakotas. You named neither. The deep gave you the northern one and moved on. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New Mexico",
+   "aliases": [
+    "NM",
+    "Land of Enchantment",
+    "N Mexico",
+    "N Mex",
+    "Nuevo Mexico",
+    "State of New Mexico"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Land of Enchantment"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Oklahoma",
+   "aliases": [
+    "OK",
+    "Okla",
+    "Sooner State",
+    "State of Oklahoma"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Sooner State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Alabama",
+   "aliases": [
+    "AL",
+    "Ala",
+    "Yellowhammer State",
+    "Heart of Dixie",
+    "Cotton State",
+    "State of Alabama",
+    "Alabamer"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Yellowhammer State",
+      "Heart of Dixie",
+      "Cotton State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mississippi",
+   "aliases": [
+    "MS",
+    "Miss",
+    "Magnolia State",
+    "Misisipi",
+    "Misisippi",
+    "State of Mississippi"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Magnolia State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Connecticut",
+   "aliases": [
+    "CT",
+    "Conn",
+    "Constitution State",
+    "Nutmeg State",
+    "State of Connecticut"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Constitution State",
+      "Nutmeg State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "South Dakota",
+   "aliases": [
+    "SD",
+    "S Dakota",
+    "Mount Rushmore State",
+    "S Dak",
+    "Dakota del Sur",
+    "State of South Dakota"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Mount Rushmore State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kansas",
+   "aliases": [
+    "KS",
+    "Kans",
+    "Kan",
+    "Sunflower State",
+    "State of Kansas"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Sunflower State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Iowa",
+   "aliases": [
+    "IA",
+    "Hawkeye State",
+    "State of Iowa"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Hawkeye State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Arkansas",
+   "aliases": [
+    "AR",
+    "Ark",
+    "Natural State",
+    "Arkansaw",
+    "State of Arkansas"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Natural State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Wisconsin",
+   "aliases": [
+    "WI",
+    "Wisc",
+    "Wis",
+    "Badger State",
+    "America's Dairyland",
+    "State of Wisconsin"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Badger State",
+      "America's Dairyland"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New Hampshire",
+   "aliases": [
+    "NH",
+    "Granite State",
+    "N Hampshire",
+    "Nuevo Hampshire",
+    "State of New Hampshire"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Granite State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Maryland",
+   "aliases": [
+    "MD",
+    "Old Line State",
+    "State of Maryland"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Old Line State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "South Carolina",
+   "aliases": [
+    "SC",
+    "S Carolina",
+    "Palmetto State",
+    "Carolina del Sur",
+    "State of South Carolina"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Palmetto State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "West Virginia",
+   "aliases": [
+    "WV",
+    "W Virginia",
+    "W Va",
+    "Mountain State",
+    "Virginia Occidental",
+    "State of West Virginia"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Mountain State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Indiana",
+   "aliases": [
+    "IN",
+    "Ind",
+    "Hoosier State",
+    "State of Indiana",
+    "Indianer"
+   ],
+   "tier": 5,
+   "lore": "Its name means 'land of the Indians'.",
+   "lenient": [
+    {
+     "said": [
+      "Hoosier State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Nebraska",
+   "aliases": [
+    "NE",
+    "Nebr",
+    "Neb",
+    "Cornhusker State",
+    "State of Nebraska"
+   ],
+   "tier": 5,
+   "lore": "The only state with a single-chamber legislature.",
+   "lenient": [
+    {
+     "said": [
+      "Cornhusker State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Missouri",
+   "aliases": [
+    "MO",
+    "Show-Me State",
+    "Misuri",
+    "Mizouri",
+    "State of Missouri"
+   ],
+   "tier": 6,
+   "lore": "Borders eight other states, tied with Tennessee for the most.",
+   "lenient": [
+    {
+     "said": [
+      "Show-Me State"
+     ],
+     "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Washington, D.C.",
+   "aliases": [
+    "DC",
+    "District of Columbia"
+   ],
+   "reason": "A federal district, not a state. Its licence plates still complain about it."
+  },
+  {
+   "answer": "Puerto Rico",
+   "reason": "A US territory, not a state."
+  },
+  {
+   "answer": "Guam",
+   "reason": "A US territory in the Pacific, not a state."
+  },
+  {
+   "answer": "US Virgin Islands",
+   "aliases": [
+    "Virgin Islands"
+   ],
+   "reason": "A US territory, not a state."
+  },
+  {
+   "answer": "American Samoa",
+   "reason": "A US territory, not a state."
+  },
+  {
+   "answer": "Northern Mariana Islands",
+   "aliases": [
+    "Northern Marianas"
+   ],
+   "reason": "A US territory, not a state."
+  },
+  {
+   "answer": "New England",
+   "reason": "A region of six states, not a state."
+  },
+  {
+   "answer": "New York City",
+   "aliases": [
+    "NYC",
+    "The Big Apple",
+    "Manhattan",
+    "Brooklyn",
+    "Long Island"
+   ],
+   "reason": "A city, not a state. The state around it would have counted."
+  },
+  {
+   "answer": "Los Angeles",
+   "aliases": [
+    "Chicago",
+    "Boston",
+    "Las Vegas",
+    "Miami",
+    "Seattle",
+    "San Francisco",
+    "Dallas",
+    "Houston",
+    "Atlanta",
+    "Detroit",
+    "Denver",
+    "Nashville",
+    "New Orleans",
+    "Honolulu",
+    "Philadelphia",
+    "Hollywood",
+    "San Diego",
+    "Phoenix",
+    "Orlando",
+    "Memphis"
+   ],
+   "reason": "A city, not a state."
+  },
+  {
+   "answer": "USA",
+   "aliases": [
+    "America",
+    "United States",
+    "United States of America",
+    "The States"
+   ],
+   "reason": "That is all fifty at once. Name one."
+  },
+  {
+   "answer": "Canada",
+   "aliases": [
+    "Mexico"
+   ],
+   "reason": "A neighbour, not a state."
+  },
+  {
+   "answer": "New South Wales",
+   "aliases": [
+    "NSW",
+    "Queensland",
+    "QLD",
+    "Victoria",
+    "Tasmania",
+    "South Australia",
+    "Western Australia",
+    "Northern Territory"
+   ],
+   "reason": "A state, but one of Australia's. Wrong federation."
+  },
+  {
+   "answer": "The South",
+   "aliases": [
+    "Deep South",
+    "Midwest",
+    "Dixie",
+    "Bible Belt",
+    "East Coast",
+    "West Coast",
+    "Pacific Northwest"
+   ],
+   "reason": "A region, not a state."
+  }
+ ],
+ "decoys": [
+  "Ontario",
+  "Quebec",
+  "British Columbia",
+  "Alberta",
+  "Manitoba",
+  "Saskatchewan",
+  "Nova Scotia",
+  "Columbia",
+  "Kansas City",
+  "Jefferson",
+  "Sonora",
+  "Chihuahua",
+  "Baja California",
+  "Yukon"
+ ],
+ "section": "World"
+}

@@ -1,0 +1,876 @@
+{
+ "id": "history-monarchies-today",
+ "text": "Name a country that has a monarch today.",
+ "category": "history",
+ "flavor": "Forty-three thrones still stand. One king alone sits on fifteen of them.",
+ "rules": "Any sovereign state with a monarch as head of state in November 2026, the Commonwealth realms included. Former monarchies, dependent territories and kingdoms within a country don't count.",
+ "answers": [
+  {
+   "answer": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Britain",
+    "Great Britain",
+    "GB",
+    "United Kingdom of Great Britain and Northern Ireland",
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "tier": 1,
+   "lore": "Its King is head of state of fifteen countries in all, this one included.",
+   "lenient": [
+    {
+     "said": [
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland"
+     ],
+     "line": "{said} is one part of the United Kingdom, which shares one monarch. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Spain",
+   "aliases": [
+    "España",
+    "Kingdom of Spain"
+   ],
+   "tier": 1,
+   "lore": "Spain restored its monarchy in 1975, after the death of Franco."
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Holland",
+    "Holand",
+    "Kingdom of the Netherlands",
+    "Nederland"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Holland",
+      "Holand"
+     ],
+     "line": "Holland is two provinces. The king has the other ten as well. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Sweden",
+   "aliases": [
+    "Sverige",
+    "Kingdom of Sweden"
+   ],
+   "tier": 1,
+   "lore": "Its King has no political power at all, and doesn't even sign the laws."
+  },
+  {
+   "answer": "Norway",
+   "aliases": [
+    "Norge",
+    "Kingdom of Norway"
+   ],
+   "tier": 1,
+   "lore": "In 1905 Norwegians voted for a monarchy, and a Danish prince took the throne as Haakon VII."
+  },
+  {
+   "answer": "Denmark",
+   "aliases": [
+    "Danmark",
+    "Kingdom of Denmark"
+   ],
+   "tier": 1,
+   "lore": "Margrethe II abdicated in January 2024, and her son became Frederik X."
+  },
+  {
+   "answer": "Belgium",
+   "aliases": [
+    "Belgique",
+    "Kingdom of Belgium",
+    "België",
+    "Belgien"
+   ],
+   "tier": 1,
+   "lore": "Its monarchs are King or Queen of the Belgians, not of Belgium."
+  },
+  {
+   "answer": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon"
+   ],
+   "tier": 1,
+   "lore": "The Emperor of Japan is the only reigning monarch in the world with the title of emperor."
+  },
+  {
+   "answer": "Monaco",
+   "aliases": [
+    "Principality of Monaco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saudi Arabia",
+   "aliases": [
+    "Saudi",
+    "KSA",
+    "Kingdom of Saudi Arabia"
+   ],
+   "tier": 2,
+   "lore": "The country takes its name from its ruling family, the House of Saud."
+  },
+  {
+   "answer": "Thailand",
+   "aliases": [
+    "Siam",
+    "Kingdom of Thailand"
+   ],
+   "tier": 2,
+   "lore": "King Bhumibol reigned for seventy years, from 1946 to 2016."
+  },
+  {
+   "answer": "Canada",
+   "tier": 2
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Commonwealth of Australia",
+    "Austrlia",
+    "Austraia"
+   ],
+   "tier": 2,
+   "lore": "In a referendum in 1999, Australians voted to keep the monarchy."
+  },
+  {
+   "answer": "Jordan",
+   "aliases": [
+    "Hashemite Kingdom of Jordan",
+    "Transjordan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morocco",
+   "aliases": [
+    "Maroc",
+    "Morroco",
+    "Kingdom of Morocco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luxembourg",
+   "aliases": [
+    "Luxemburg",
+    "Grand Duchy of Luxembourg",
+    "Lëtzebuerg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liechtenstein",
+   "aliases": [
+    "Lichtenstein",
+    "Principality of Liechtenstein"
+   ],
+   "tier": 2,
+   "lore": "Its prince holds more power than most European monarchs, including a veto over new laws."
+  },
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Aotearoa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bhutan",
+   "aliases": [
+    "Druk Yul",
+    "Kingdom of Bhutan"
+   ],
+   "tier": 2,
+   "lore": "It measures Gross National Happiness, an idea of its fourth king."
+  },
+  {
+   "answer": "Brunei",
+   "aliases": [
+    "Brunei Darussalam"
+   ],
+   "tier": 3,
+   "lore": "Its sultan is also its prime minister, and has reigned since 1967."
+  },
+  {
+   "answer": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Holy See",
+    "Vatican City State",
+    "Vatican State",
+    "State of the Vatican City",
+    "Città del Vaticano"
+   ],
+   "tier": 3,
+   "lore": "The world's smallest country, ruled by an elected monarch: the Pope."
+  },
+  {
+   "answer": "Qatar",
+   "aliases": [
+    "State of Qatar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Emirates"
+   ],
+   "tier": 3,
+   "lore": "Each of its seven emirates has its own ruler, and they choose the president from among them."
+  },
+  {
+   "answer": "Kuwait",
+   "aliases": [
+    "State of Kuwait"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oman",
+   "aliases": [
+    "Sultanate of Oman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bahrain",
+   "aliases": [
+    "Bahrein",
+    "Kingdom of Bahrain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambodia",
+   "aliases": [
+    "Kampuchea",
+    "Kingdom of Cambodia"
+   ],
+   "tier": 3,
+   "lore": "Its monarchy was abolished in 1970 and restored in 1993."
+  },
+  {
+   "answer": "Malaysia",
+   "aliases": [
+    "Malaya",
+    "Federation of Malaya"
+   ],
+   "tier": 3,
+   "lore": "Its king is chosen for five years from among nine hereditary state rulers.",
+   "lenient": [
+    {
+     "said": [
+      "Federation of Malaya"
+     ],
+     "line": "The old name, from before 1963. The deep counts Malaysia."
+    }
+   ]
+  },
+  {
+   "answer": "Jamaica",
+   "tier": 3
+  },
+  {
+   "answer": "Eswatini",
+   "aliases": [
+    "Swaziland",
+    "Kingdom of Eswatini"
+   ],
+   "tier": 3,
+   "lore": "Called Swaziland until 2018, it is often described as Africa's last absolute monarchy.",
+   "lenient": [
+    {
+     "said": [
+      "Swaziland"
+     ],
+     "line": "The old name, changed in 2018. Same king. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lesotho",
+   "aliases": [
+    "Kingdom of Lesotho"
+   ],
+   "tier": 3,
+   "lore": "Entirely surrounded by South Africa, it has the highest lowest point of any country, about 1,400 m."
+  },
+  {
+   "answer": "Tonga",
+   "aliases": [
+    "Kingdom of Tonga"
+   ],
+   "tier": 3,
+   "lore": "It was a British protected state until 1970, but never a colony: a rarity in the Pacific."
+  },
+  {
+   "answer": "Andorra",
+   "aliases": [
+    "Principality of Andorra"
+   ],
+   "tier": 4,
+   "lore": "It has two princes at once: the Bishop of Urgell and the President of France."
+  },
+  {
+   "answer": "Bahamas",
+   "aliases": [
+    "Commonwealth of the Bahamas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Belize",
+   "tier": 4
+  },
+  {
+   "answer": "Grenada",
+   "tier": 4
+  },
+  {
+   "answer": "Antigua and Barbuda",
+   "aliases": [
+    "Antigua",
+    "Barbuda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saint Lucia",
+   "tier": 4
+  },
+  {
+   "answer": "Solomon Islands",
+   "aliases": [
+    "Solomons"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saint Kitts and Nevis",
+   "aliases": [
+    "Saint Kitts",
+    "Saint Christopher and Nevis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Saint Vincent and the Grenadines",
+   "aliases": [
+    "Saint Vincent",
+    "Saint Vincent and Grenadines"
+   ],
+   "tier": 5,
+   "lore": "In 2009 its voters turned down a new constitution that would have made it a republic."
+  },
+  {
+   "answer": "Tuvalu",
+   "tier": 6,
+   "lore": "Its name means eight standing together. Twice, in 1986 and 2008, its people voted to keep the monarchy."
+  },
+  {
+   "answer": "Papua New Guinea",
+   "aliases": [
+    "PNG",
+    "Papua",
+    "New Guinea"
+   ],
+   "tier": 6,
+   "lore": "It chose to keep the British monarch at independence in 1975. Over 800 languages are spoken there, more than anywhere else."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cornwall",
+   "reason": "Part of the United Kingdom, whose monarch reigns over the whole. Name the whole country."
+  },
+  {
+   "answer": "Barbados",
+   "reason": "Barbados removed the Queen as head of state and became a republic in 2021."
+  },
+  {
+   "answer": "India",
+   "aliases": [
+    "Pakistan",
+    "South Africa",
+    "Mauritius",
+    "Trinidad and Tobago",
+    "Fiji",
+    "Malta",
+    "Guyana",
+    "Kenya",
+    "Nigeria",
+    "Ghana",
+    "Sri Lanka",
+    "Ceylon",
+    "Malawi",
+    "Gambia",
+    "Sierra Leone",
+    "Tanganyika",
+    "Uganda"
+   ],
+   "reason": "Once a realm of the British monarch, it has since become a republic."
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Republic of Ireland",
+    "Eire"
+   ],
+   "reason": "A republic, which left the Commonwealth in 1949."
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "America",
+    "United States of America"
+   ],
+   "reason": "A republic since it broke from George III in 1776."
+  },
+  {
+   "answer": "France",
+   "reason": "A republic since 1870, when its last emperor fell."
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "German Empire"
+   ],
+   "reason": "Its emperor abdicated in 1918."
+  },
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Russian Empire"
+   ],
+   "reason": "Its last tsar abdicated in 1917."
+  },
+  {
+   "answer": "Italy",
+   "reason": "It voted to become a republic in 1946."
+  },
+  {
+   "answer": "Austria",
+   "aliases": [
+    "Austria-Hungary",
+    "Austrian Empire"
+   ],
+   "reason": "A republic since its emperor's reign ended in 1918."
+  },
+  {
+   "answer": "Hungary",
+   "reason": "A republic since 1946."
+  },
+  {
+   "answer": "Greece",
+   "reason": "It voted to end its monarchy in 1974."
+  },
+  {
+   "answer": "Portugal",
+   "reason": "A republic since its revolution of 1910."
+  },
+  {
+   "answer": "Romania",
+   "reason": "Its king was forced to abdicate in 1947."
+  },
+  {
+   "answer": "Bulgaria",
+   "reason": "A referendum ended its monarchy in 1946."
+  },
+  {
+   "answer": "Serbia",
+   "aliases": [
+    "Yugoslavia"
+   ],
+   "reason": "Its monarchy, by then Yugoslavia's, was abolished in 1945."
+  },
+  {
+   "answer": "Montenegro",
+   "reason": "Its king was deposed in 1918."
+  },
+  {
+   "answer": "Albania",
+   "reason": "A republic since 1946."
+  },
+  {
+   "answer": "Iran",
+   "aliases": [
+    "Persia"
+   ],
+   "reason": "Its shah fell in the revolution of 1979."
+  },
+  {
+   "answer": "Iraq",
+   "reason": "Its monarchy was overthrown in 1958."
+  },
+  {
+   "answer": "Egypt",
+   "reason": "A republic since 1953."
+  },
+  {
+   "answer": "Libya",
+   "reason": "A coup overthrew its king in 1969."
+  },
+  {
+   "answer": "Afghanistan",
+   "reason": "Its king was overthrown in 1973."
+  },
+  {
+   "answer": "Ethiopia",
+   "aliases": [
+    "Abyssinia"
+   ],
+   "reason": "Its emperor was deposed in 1974."
+  },
+  {
+   "answer": "Nepal",
+   "reason": "It abolished its monarchy in 2008."
+  },
+  {
+   "answer": "Laos",
+   "reason": "Its king abdicated in 1975."
+  },
+  {
+   "answer": "Vietnam",
+   "reason": "Its last emperor abdicated in 1945."
+  },
+  {
+   "answer": "Korea",
+   "aliases": [
+    "South Korea",
+    "North Korea"
+   ],
+   "reason": "Its monarchy ended when Japan annexed it in 1910."
+  },
+  {
+   "answer": "China",
+   "reason": "Its last emperor abdicated in 1912."
+  },
+  {
+   "answer": "Brazil",
+   "reason": "Its emperor was overthrown in 1889."
+  },
+  {
+   "answer": "Mexico",
+   "reason": "Its second empire fell in 1867."
+  },
+  {
+   "answer": "Hawaii",
+   "reason": "Its queen was overthrown in 1893. It is now a US state."
+  },
+  {
+   "answer": "Tunisia",
+   "reason": "A republic since 1957."
+  },
+  {
+   "answer": "Yemen",
+   "reason": "Its imam was overthrown in 1962."
+  },
+  {
+   "answer": "Burundi",
+   "reason": "Its monarchy was overthrown in 1966."
+  },
+  {
+   "answer": "Rwanda",
+   "reason": "It became a republic in 1961."
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Ottoman Empire"
+   ],
+   "reason": "Its sultanate was abolished in 1922."
+  },
+  {
+   "answer": "Myanmar",
+   "aliases": [
+    "Burma"
+   ],
+   "reason": "Its last king was exiled by the British in 1885."
+  },
+  {
+   "answer": "Madagascar",
+   "reason": "France deposed its last queen in 1897."
+  },
+  {
+   "answer": "Central African Republic",
+   "aliases": [
+    "Central African Empire"
+   ],
+   "reason": "Its emperor was overthrown in 1979."
+  },
+  {
+   "answer": "Haiti",
+   "reason": "A republic since 1859, when its last emperor fell."
+  },
+  {
+   "answer": "Poland",
+   "reason": "A republic since 1918."
+  },
+  {
+   "answer": "Finland",
+   "reason": "A republic since 1919. The king it chose in 1918 never took the throne."
+  },
+  {
+   "answer": "Iceland",
+   "reason": "A republic since 1944, when it broke from the Danish crown."
+  },
+  {
+   "answer": "Sikkim",
+   "reason": "A kingdom until it joined India in 1975."
+  },
+  {
+   "answer": "Zanzibar",
+   "reason": "Its sultan was overthrown in 1964."
+  },
+  {
+   "answer": "Benin",
+   "aliases": [
+    "Dahomey"
+   ],
+   "reason": "A republic. The old Kingdom of Benin, whose oba still reigns, lies in Nigeria."
+  },
+  {
+   "answer": "Samoa",
+   "reason": "Its head of state is elected for five-year terms, so it isn't counted as a monarchy."
+  },
+  {
+   "answer": "San Marino",
+   "reason": "A republic, led by two captains regent who change every six months."
+  },
+  {
+   "answer": "Vanuatu",
+   "reason": "A republic since independence in 1980."
+  },
+  {
+   "answer": "Prussia",
+   "aliases": [
+    "Bavaria",
+    "Holy Roman Empire",
+    "Byzantine Empire",
+    "Byzantium",
+    "Mughal Empire",
+    "Persian Empire",
+    "Kingdom of the Two Sicilies",
+    "Papal States",
+    "Hejaz",
+    "Sardinia",
+    "Bohemia",
+    "Kingdom of England",
+    "Kingdom of Scotland",
+    "Kingdom of Great Britain"
+   ],
+   "reason": "A monarchy of the past, no longer a country."
+  },
+  {
+   "answer": "Zulu Kingdom",
+   "aliases": [
+    "Zululand",
+    "KwaZulu",
+    "Buganda",
+    "Ashanti",
+    "Asante",
+    "Bunyoro",
+    "Wallis and Futuna",
+    "Yogyakarta",
+    "Kingdom of Benin"
+   ],
+   "reason": "A kingdom within a larger country, not a sovereign state."
+  },
+  {
+   "answer": "Johor",
+   "aliases": [
+    "Kedah",
+    "Selangor",
+    "Perak",
+    "Pahang",
+    "Kelantan",
+    "Terengganu",
+    "Negeri Sembilan",
+    "Perlis",
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah",
+    "Fujairah",
+    "Ras Al Khaimah",
+    "Umm Al Quwain"
+   ],
+   "reason": "A state with its own ruler, inside a larger federation. Name the whole country."
+  },
+  {
+   "answer": "Jersey",
+   "aliases": [
+    "Guernsey",
+    "Isle of Man",
+    "Channel Islands",
+    "Sark",
+    "Alderney"
+   ],
+   "reason": "A Crown Dependency, not a sovereign state, though the King reigns there."
+  },
+  {
+   "answer": "Bermuda",
+   "aliases": [
+    "Gibraltar",
+    "Falkland Islands",
+    "Falklands",
+    "Cayman Islands",
+    "Turks and Caicos",
+    "British Virgin Islands",
+    "Anguilla",
+    "Montserrat",
+    "Saint Helena",
+    "Pitcairn Islands",
+    "Tokelau",
+    "Norfolk Island"
+   ],
+   "reason": "A dependent territory, not a sovereign state in its own right."
+  },
+  {
+   "answer": "Greenland",
+   "aliases": [
+    "Faroe Islands",
+    "Faroes"
+   ],
+   "reason": "Part of the Danish Realm. Name the whole kingdom."
+  },
+  {
+   "answer": "Aruba",
+   "aliases": [
+    "Curaçao",
+    "Sint Maarten",
+    "Bonaire"
+   ],
+   "reason": "Part of the Kingdom of the Netherlands. Name the whole kingdom."
+  },
+  {
+   "answer": "Cook Islands",
+   "aliases": [
+    "Niue"
+   ],
+   "reason": "Self-governing in free association with New Zealand, it shares that country's monarch but isn't counted as a sovereign state."
+  },
+  {
+   "answer": "Sealand",
+   "aliases": [
+    "Principality of Sealand",
+    "Seborga",
+    "Hutt River"
+   ],
+   "reason": "A self-proclaimed micronation, not a recognised country."
+  },
+  {
+   "answer": "Genovia",
+   "aliases": [
+    "Wakanda",
+    "Narnia",
+    "Ruritania",
+    "Zamunda",
+    "Arendelle",
+    "Westeros",
+    "Florin",
+    "Gondor",
+    "Grand Fenwick"
+   ],
+   "reason": "A kingdom of fiction."
+  },
+  {
+   "answer": "Commonwealth",
+   "aliases": [
+    "Commonwealth of Nations",
+    "British Commonwealth"
+   ],
+   "reason": "A family of nations, most of them republics."
+  },
+  {
+   "answer": "Commonwealth realms",
+   "reason": "A whole group of countries. Name one of them."
+  },
+  {
+   "answer": "Scandinavia",
+   "reason": "A region of three kingdoms. Name one of them."
+  },
+  {
+   "answer": "Benelux",
+   "reason": "Three monarchies together. Name one of them."
+  },
+  {
+   "answer": "Gulf states",
+   "aliases": [
+    "Arabia",
+    "Arabian Peninsula",
+    "Persian Gulf"
+   ],
+   "reason": "A region of several monarchies. Name one of them."
+  },
+  {
+   "answer": "Tasmania",
+   "reason": "An island state of a larger country. Name the whole country."
+  },
+  {
+   "answer": "Mauritania",
+   "reason": "A republic since independence in 1960."
+  },
+  {
+   "answer": "Zambia",
+   "reason": "A republic from the day of its independence in 1964."
+  },
+  {
+   "answer": "Maldives",
+   "reason": "Its sultanate ended in 1968."
+  },
+  {
+   "answer": "Switzerland",
+   "reason": "A federal republic, governed by a council of seven."
+  },
+  {
+   "answer": "Dominica",
+   "reason": "A republic since its independence in 1978."
+  },
+  {
+   "answer": "Dominican Republic",
+   "reason": "A republic, as its name says."
+  },
+  {
+   "answer": "Cyprus",
+   "aliases": [
+    "Botswana",
+    "Singapore",
+    "Kiribati",
+    "Nauru",
+    "Seychelles",
+    "Zimbabwe",
+    "Bangladesh",
+    "Cameroon",
+    "Namibia",
+    "Mozambique"
+   ],
+   "reason": "A republic from the day of its independence."
+  },
+  {
+   "answer": "Tanzania",
+   "reason": "Tanganyika, its mainland, was briefly a realm. Tanzania has always been a republic."
+  }
+ ],
+ "section": "World"
+}

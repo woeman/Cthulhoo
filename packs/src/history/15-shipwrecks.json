@@ -1,0 +1,3929 @@
+{
+ "id": "history-shipwrecks",
+ "text": "Name a famous shipwreck.",
+ "category": "history",
+ "flavor": "Some three million wrecks lie on the ocean floor, by one estimate. The deep keeps every one of them.",
+ "rules": "Any real ship that was wrecked, sank or was lost at sea, in any century. Submarines count.",
+ "answers": [
+  {
+   "answer": "Titanic",
+   "aliases": [
+    "RMS Titanic",
+    "Titanc",
+    "Titani",
+    "SS Titanic",
+    "HMS Titanic",
+    "Titanic wreck",
+    "Wreck of the Titanic"
+   ],
+   "tier": 1,
+   "lore": "Sank in 1912 on her maiden voyage. Her wreck lies 3,800 m down, slowly being eaten by bacteria."
+  },
+  {
+   "answer": "Lusitania",
+   "aliases": [
+    "RMS Lusitania",
+    "SS Lusitania",
+    "Lusitania wreck",
+    "Wreck of the Lusitania"
+   ],
+   "tier": 2,
+   "lore": "Torpedoed by a U-boat in 1915, helping to turn American opinion against Germany."
+  },
+  {
+   "answer": "Mary Rose",
+   "aliases": [
+    "Henry VIII's flagship",
+    "Henry VIII's ship",
+    "HMS Mary Rose",
+    "Mary Rose wreck",
+    "Wreck of the Mary Rose"
+   ],
+   "tier": 2,
+   "lore": "Henry VIII's warship, which sank in 1545 as he watched. Raised from the Solent in 1982.",
+   "lenient": [
+    {
+     "said": [
+      "Henry VIII's flagship",
+      "Henry VIII's ship"
+     ],
+     "line": "Henry VIII had a whole navy. The deep gave you the one that sank in front of him. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bismarck",
+   "aliases": [
+    "KMS Bismarck",
+    "DKM Bismarck",
+    "Battleship Bismarck",
+    "Bismarck wreck",
+    "Wreck of the Bismarck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edmund Fitzgerald",
+   "aliases": [
+    "SS Edmund Fitzgerald",
+    "The Fitz",
+    "Fitzgerald",
+    "Big Fitz",
+    "Mighty Fitz",
+    "Edmund Fitz",
+    "Edmund Fitzgerald wreck",
+    "Wreck of the Edmund Fitzgerald"
+   ],
+   "tier": 2,
+   "lore": "A Great Lakes freighter lost with all 29 crew in a 1975 storm, and remembered in a Gordon Lightfoot song."
+  },
+  {
+   "answer": "Endurance",
+   "aliases": [
+    "SY Endurance",
+    "Shackleton's ship",
+    "Shackleton's Endurance",
+    "HMS Endurance",
+    "Endurance wreck",
+    "Wreck of the Endurance"
+   ],
+   "tier": 2,
+   "lore": "Shackleton's ship, crushed by Antarctic ice in 1915. Found 3,000 m down in 2022, her name still on the stern.",
+   "lenient": [
+    {
+     "said": [
+      "Shackleton's ship"
+     ],
+     "line": "Shackleton had a few ships. The deep gave you the one the ice crushed. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Costa Concordia",
+   "aliases": [
+    "Concordia",
+    "Costa Concordia wreck",
+    "Wreck of the Costa Concordia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Celeste",
+   "aliases": [
+    "Marie Celeste",
+    "HMS Mary Celeste",
+    "Mary Celeste wreck",
+    "Wreck of the Mary Celeste"
+   ],
+   "tier": 2,
+   "lore": "Found drifting and deserted in 1872. Its end came later: wrecked off Haiti on purpose, in an insurance fraud."
+  },
+  {
+   "answer": "USS Arizona",
+   "aliases": [
+    "Arizona",
+    "Arizona Memorial",
+    "Arizona wreck",
+    "Wreck of the Arizona"
+   ],
+   "tier": 2,
+   "lore": "Sunk at Pearl Harbor in 1941. Oil still seeps from her hull, a drop at a time."
+  },
+  {
+   "answer": "Britannic",
+   "aliases": [
+    "HMHS Britannic",
+    "RMS Britannic",
+    "Britannic wreck",
+    "Wreck of the Britannic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrea Doria",
+   "aliases": [
+    "SS Andrea Doria",
+    "Andrea Doria wreck",
+    "Wreck of the Andrea Doria"
+   ],
+   "tier": 2,
+   "lore": "An Italian liner that sank in 1956 after a collision in fog. Almost everyone aboard was saved."
+  },
+  {
+   "answer": "Bounty",
+   "aliases": [
+    "HMS Bounty",
+    "HMAV Bounty",
+    "Bligh's ship",
+    "Mutiny on the Bounty",
+    "Bounty wreck",
+    "Wreck of the Bounty"
+   ],
+   "tier": 2,
+   "lore": "Seized by mutineers in 1789 and burned at Pitcairn Island. A replica sank in Hurricane Sandy in 2012.",
+   "lenient": [
+    {
+     "said": [
+      "Bligh's ship"
+     ],
+     "line": "Described by its owner, not named. The deep knows the one you mean. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Santa María",
+   "aliases": [
+    "La Santa María",
+    "La Gallega",
+    "Columbus's ship",
+    "Columbus's flagship",
+    "Santa María wreck",
+    "Wreck of the Santa María"
+   ],
+   "tier": 2,
+   "lore": "Columbus's flagship, wrecked off Haiti on Christmas Day 1492.",
+   "lenient": [
+    {
+     "said": [
+      "Columbus's ship",
+      "Columbus's flagship"
+     ],
+     "line": "Columbus had three ships, and only one was wrecked. Lucky guess. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Vasa",
+   "aliases": [
+    "Wasa",
+    "Vasa ship"
+   ],
+   "tier": 3,
+   "lore": "Sank in 1628 on its maiden voyage, barely a mile from the dock. Raised almost whole in 1961."
+  },
+  {
+   "answer": "Yamato",
+   "aliases": [
+    "IJN Yamato",
+    "Battleship Yamato"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HMS Hood",
+   "aliases": [
+    "Hood"
+   ],
+   "tier": 3,
+   "lore": "Blown apart by the Bismarck in 1941. Only three of her 1,418 crew survived."
+  },
+  {
+   "answer": "Wilhelm Gustloff",
+   "aliases": [
+    "MV Wilhelm Gustloff",
+    "Gustloff"
+   ],
+   "tier": 3,
+   "lore": "Torpedoed in 1945 while evacuating refugees. Perhaps 9,000 died, the deadliest sinking in history."
+  },
+  {
+   "answer": "Empress of Ireland",
+   "aliases": [
+    "RMS Empress of Ireland"
+   ],
+   "tier": 3,
+   "lore": "Sank in the St Lawrence in 1914 in just 14 minutes. More passengers died than on Titanic."
+  },
+  {
+   "answer": "Kursk",
+   "aliases": [
+    "K-141 Kursk"
+   ],
+   "tier": 3,
+   "lore": "A Russian nuclear submarine lost in the Barents Sea in 2000 with all 118 crew."
+  },
+  {
+   "answer": "USS Indianapolis",
+   "aliases": [
+    "Indianapolis",
+    "Indy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HMS Erebus",
+   "aliases": [
+    "Erebus",
+    "Franklin's ship",
+    "Franklin expedition"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Franklin's ship",
+      "Franklin expedition"
+     ],
+     "line": "Franklin had two ships, and both were lost. The deep gave you the Erebus. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "HMS Terror",
+   "aliases": [
+    "Terror"
+   ],
+   "tier": 3,
+   "lore": "Lost with Franklin's expedition to find the Northwest Passage. Found in an Arctic bay in 2016, eerily intact."
+  },
+  {
+   "answer": "Whydah Gally",
+   "aliases": [
+    "Whydah",
+    "Whydah Galley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Anne's Revenge",
+   "aliases": [
+    "Blackbeard's ship"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Blackbeard's ship"
+     ],
+     "line": "Described by its owner, not named. The deep knows the one you mean. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Batavia",
+   "aliases": [
+    "SS Batavia",
+    "HMS Batavia",
+    "Batavia wreck"
+   ],
+   "tier": 3,
+   "lore": "Wrecked off Australia in 1629, followed by a massacre among the survivors."
+  },
+  {
+   "answer": "MS Estonia",
+   "aliases": [
+    "Estonia",
+    "MV Estonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herald of Free Enterprise",
+   "aliases": [
+    "MS Herald of Free Enterprise",
+    "Zeebrugge ferry"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Zeebrugge ferry"
+     ],
+     "line": "Described by where it happened, not named. The deep knows the ferry you mean. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Essex",
+   "aliases": [
+    "Whaleship Essex",
+    "Whaler Essex",
+    "HMS Essex",
+    "USS Essex",
+    "SS Essex"
+   ],
+   "tier": 3,
+   "lore": "A whaleship rammed and sunk by an enraged sperm whale in 1820. It inspired Moby-Dick."
+  },
+  {
+   "answer": "Medusa",
+   "aliases": [
+    "Méduse",
+    "La Méduse",
+    "Raft of the Medusa"
+   ],
+   "tier": 3,
+   "lore": "Wrecked off West Africa in 1816. Its survivors' raft became Géricault's famous painting."
+  },
+  {
+   "answer": "Admiral Graf Spee",
+   "aliases": [
+    "Graf Spee",
+    "KMS Admiral Graf Spee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tirpitz",
+   "aliases": [
+    "KMS Tirpitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scharnhorst",
+   "aliases": [
+    "KMS Scharnhorst",
+    "SMS Scharnhorst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lancastria",
+   "aliases": [
+    "RMS Lancastria",
+    "HMT Lancastria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antikythera wreck",
+   "aliases": [
+    "Antikythera",
+    "Antikythera shipwreck"
+   ],
+   "tier": 3,
+   "lore": "A Roman-era wreck that gave up the Antikythera mechanism, an ancient Greek computer of bronze gears."
+  },
+  {
+   "answer": "Sultana",
+   "aliases": [
+    "SS Sultana"
+   ],
+   "tier": 3,
+   "lore": "A Mississippi steamboat whose boilers exploded in 1865, killing over 1,100 people, many of them freed prisoners of war."
+  },
+  {
+   "answer": "Eastland",
+   "aliases": [
+    "SS Eastland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doña Paz",
+   "aliases": [
+    "MV Doña Paz"
+   ],
+   "tier": 3,
+   "lore": "A Philippine ferry that collided with a tanker in 1987: the deadliest peacetime sinking ever."
+  },
+  {
+   "answer": "Torrey Canyon",
+   "aliases": [
+    "SS Torrey Canyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow Warrior",
+   "tier": 3
+  },
+  {
+   "answer": "SS Central America",
+   "aliases": [
+    "Central America",
+    "Ship of Gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HMS Birkenhead",
+   "aliases": [
+    "Birkenhead"
+   ],
+   "tier": 3,
+   "lore": "Wrecked off South Africa in 1852. Its soldiers stood firm so the women and children could escape."
+  },
+  {
+   "answer": "USS Maine",
+   "aliases": [
+    "Maine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "General Belgrano",
+   "aliases": [
+    "Belgrano",
+    "ARA General Belgrano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moskva",
+   "aliases": [
+    "Moskva cruiser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sewol",
+   "aliases": [
+    "MV Sewol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musashi",
+   "aliases": [
+    "IJN Musashi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titan",
+   "aliases": [
+    "OceanGate Titan",
+    "Titan submersible",
+    "Titan sub",
+    "OceanGate",
+    "OceanGate sub",
+    "Titan submarine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HMS Wager",
+   "aliases": [
+    "Wager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "USS Cyclops",
+   "aliases": [
+    "Cyclops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuestra Señora de Atocha",
+   "aliases": [
+    "Atocha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "San José",
+   "aliases": [
+    "San José galleon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Royal Charter",
+   "tier": 4
+  },
+  {
+   "answer": "General Slocum",
+   "aliases": [
+    "PS General Slocum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Royal Oak",
+   "aliases": [
+    "Royal Oak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Thresher",
+   "aliases": [
+    "Thresher"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goya",
+   "tier": 4
+  },
+  {
+   "answer": "Cap Arcona",
+   "tier": 4
+  },
+  {
+   "answer": "Princess Alice",
+   "aliases": [
+    "SS Princess Alice"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Thistlegorm",
+   "aliases": [
+    "Thistlegorm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Yongala",
+   "aliases": [
+    "Yongala"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amoco Cadiz",
+   "tier": 4
+  },
+  {
+   "answer": "Hunley",
+   "aliases": [
+    "H. L. Hunley",
+    "CSS Hunley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monitor",
+   "aliases": [
+    "USS Monitor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kronan",
+   "tier": 4
+  },
+  {
+   "answer": "Uluburun",
+   "aliases": [
+    "Uluburun shipwreck"
+   ],
+   "tier": 4,
+   "lore": "A Bronze Age merchant ship that sank off Turkey around 1300 BC, laden with copper, glass and ebony."
+  },
+  {
+   "answer": "Le Griffon",
+   "aliases": [
+    "Griffon"
+   ],
+   "tier": 4,
+   "lore": "La Salle's ship, lost on Lake Michigan in 1679: the holy grail of Great Lakes wrecks."
+  },
+  {
+   "answer": "SS Waratah",
+   "aliases": [
+    "Waratah"
+   ],
+   "tier": 4,
+   "lore": "Vanished off South Africa in 1909 with 211 aboard. No trace has ever been found."
+  },
+  {
+   "answer": "HMS Prince of Wales",
+   "aliases": [
+    "Prince of Wales"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Repulse",
+   "aliases": [
+    "Repulse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Akagi",
+   "aliases": [
+    "IJN Akagi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaga",
+   "aliases": [
+    "IJN Kaga"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Soryu",
+   "aliases": [
+    "IJN Soryu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hiryu",
+   "aliases": [
+    "IJN Hiryu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Yorktown",
+   "aliases": [
+    "Yorktown"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Lexington",
+   "aliases": [
+    "Lexington"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "PT-109",
+   "tier": 4
+  },
+  {
+   "answer": "Andrea Gail",
+   "aliases": [
+    "Perfect Storm"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Perfect Storm"
+     ],
+     "line": "That is the film. The boat it was about was real. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Carpathia",
+   "aliases": [
+    "RMS Carpathia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Scorpion",
+   "aliases": [
+    "Scorpion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "El Faro",
+   "aliases": [
+    "SS El Faro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Le Joola",
+   "aliases": [
+    "Joola",
+    "MV Le Joola"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Achille Lauro",
+   "aliases": [
+    "MS Achille Lauro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Laconia",
+   "aliases": [
+    "RMS Laconia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "CSS Alabama",
+   "aliases": [
+    "Alabama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Merrimack",
+   "aliases": [
+    "CSS Virginia",
+    "USS Merrimack",
+    "Virginia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Ship",
+   "aliases": [
+    "Blanche-Nef",
+    "La Blanche-Nef"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Californian",
+   "aliases": [
+    "Californian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "RMS Republic",
+   "aliases": [
+    "Republic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "RMS Leinster",
+   "aliases": [
+    "Leinster"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Morro Castle",
+   "aliases": [
+    "Morro Castle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS President Coolidge",
+   "aliases": [
+    "President Coolidge",
+    "Coolidge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zenobia",
+   "aliases": [
+    "MS Zenobia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Invincible",
+   "aliases": [
+    "Invincible"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Indefatigable",
+   "aliases": [
+    "Indefatigable"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Hampshire",
+   "aliases": [
+    "Hampshire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SMS Blücher",
+   "aliases": [
+    "Blücher"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Szent István",
+   "aliases": [
+    "SMS Szent István"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Mont-Blanc",
+   "aliases": [
+    "Mont-Blanc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shinano",
+   "aliases": [
+    "IJN Shinano"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Oklahoma",
+   "aliases": [
+    "Oklahoma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Hornet",
+   "aliases": [
+    "Hornet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Juneau",
+   "aliases": [
+    "Juneau"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Johnston",
+   "aliases": [
+    "Johnston"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USS Reuben James",
+   "aliases": [
+    "Reuben James"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Ark Royal",
+   "aliases": [
+    "Ark Royal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Barham",
+   "aliases": [
+    "Barham"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Glorious",
+   "aliases": [
+    "Glorious"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Edinburgh",
+   "aliases": [
+    "Edinburgh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Thetis",
+   "aliases": [
+    "Thetis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Sheffield",
+   "aliases": [
+    "Sheffield"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Athenia",
+   "aliases": [
+    "Athenia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS City of Benares",
+   "aliases": [
+    "City of Benares"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Montevideo Maru",
+   "tier": 4
+  },
+  {
+   "answer": "Arandora Star",
+   "tier": 4
+  },
+  {
+   "answer": "MV Struma",
+   "aliases": [
+    "Struma"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SS Richard Montgomery",
+   "aliases": [
+    "Richard Montgomery"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "USAT Dorchester",
+   "aliases": [
+    "Dorchester",
+    "SS Dorchester"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Armenia",
+   "aliases": [
+    "MV Armenia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Admiral Nakhimov",
+   "aliases": [
+    "SS Admiral Nakhimov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mikhail Lermontov",
+   "aliases": [
+    "MS Mikhail Lermontov",
+    "Lermontov"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Novorossiysk",
+   "aliases": [
+    "Giulio Cesare"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toya Maru",
+   "tier": 4
+  },
+  {
+   "answer": "Ertuğrul",
+   "aliases": [
+    "Ottoman frigate Ertuğrul",
+    "Ertogrul"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "MV Salem Express",
+   "aliases": [
+    "Salem Express"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "TEV Wahine",
+   "aliases": [
+    "Wahine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Loch Ard",
+   "aliases": [
+    "SS Loch Ard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMAS Sydney",
+   "aliases": [
+    "Sydney"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "AHS Centaur",
+   "aliases": [
+    "Centaur",
+    "HMAS Centaur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Orpheus",
+   "aliases": [
+    "Orpheus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mignonette",
+   "tier": 4
+  },
+  {
+   "answer": "Forfarshire",
+   "aliases": [
+    "SS Forfarshire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Eurydice",
+   "aliases": [
+    "Eurydice"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Victoria",
+   "aliases": [
+    "Victoria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Association",
+   "aliases": [
+    "Scilly naval disaster",
+    "Association"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "L'Orient",
+   "aliases": [
+    "Orient"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bonhomme Richard",
+   "aliases": [
+    "USS Bonhomme Richard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "HMS Endeavour",
+   "aliases": [
+    "Endeavour",
+    "Cook's ship",
+    "Lord Sandwich",
+    "HM Bark Endeavour"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Cook's ship"
+     ],
+     "line": "Cook had several ships. The deep gave you the Endeavour, scuttled off Rhode Island. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Karluk",
+   "tier": 4
+  },
+  {
+   "answer": "Carroll A. Deering",
+   "aliases": [
+    "Carroll Deering"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prestige",
+   "aliases": [
+    "MV Prestige"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deepwater Horizon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An oil rig, strictly, though it floated and was registered as a vessel. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "MV Derbyshire",
+   "aliases": [
+    "Derbyshire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bayesian",
+   "tier": 4
+  },
+  {
+   "answer": "Marchioness",
+   "tier": 4
+  },
+  {
+   "answer": "KRI Nanggala",
+   "aliases": [
+    "Nanggala"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "ROKS Cheonan",
+   "aliases": [
+    "Cheonan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "U-20",
+   "aliases": [
+    "SM U-20"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "U-869",
+   "tier": 4
+  },
+  {
+   "answer": "USS Housatonic",
+   "aliases": [
+    "Housatonic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "La Girona",
+   "aliases": [
+    "Girona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clotilda",
+   "tier": 4
+  },
+  {
+   "answer": "RMS Rhone",
+   "aliases": [
+    "Rhone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "SMS Emden",
+   "aliases": [
+    "Emden"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flor de la Mar",
+   "tier": 5
+  },
+  {
+   "answer": "Belitung wreck",
+   "aliases": [
+    "Belitung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nanhai One",
+   "aliases": [
+    "Nanhai No. 1"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mars",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Victory (1737)",
+   "aliases": [
+    "HMS Victory 1744",
+    "Victory 1744",
+    "Victory 1737",
+    "Balchin's Victory"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyrenia ship",
+   "aliases": [
+    "Kyrenia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "La Belle",
+   "tier": 5
+  },
+  {
+   "answer": "SS Atlantic",
+   "aliases": [
+    "Atlantic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Arctic",
+   "aliases": [
+    "Arctic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pamir",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Queen Mary",
+   "tier": 5,
+   "lore": "Not the liner: a battlecruiser that blew up at Jutland in 1916, with the loss of 1,266 men."
+  },
+  {
+   "answer": "K-129",
+   "tier": 5
+  },
+  {
+   "answer": "Komsomolets",
+   "aliases": [
+    "K-278 Komsomolets",
+    "K-278"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "ARA San Juan",
+   "aliases": [
+    "San Juan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Normandie",
+   "aliases": [
+    "SS Normandie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Royal George",
+   "aliases": [
+    "Royal George"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lutine",
+   "aliases": [
+    "HMS Lutine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea Venture",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Pandora",
+   "aliases": [
+    "Pandora"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mendi",
+   "aliases": [
+    "SS Mendi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gneisenau",
+   "aliases": [
+    "KMS Gneisenau",
+    "SMS Gneisenau"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "RMS Queen Elizabeth",
+   "aliases": [
+    "Queen Elizabeth",
+    "Seawise University"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Pacific",
+   "aliases": [
+    "Pacific"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Brother Jonathan",
+   "aliases": [
+    "Brother Jonathan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Vestris",
+   "aliases": [
+    "Vestris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Noronic",
+   "aliases": [
+    "Noronic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Daniel J. Morrell",
+   "aliases": [
+    "Daniel J. Morrell"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Carl D. Bradley",
+   "aliases": [
+    "Carl D. Bradley"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lady Elgin",
+   "aliases": [
+    "PS Lady Elgin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Princess Victoria",
+   "aliases": [
+    "Princess Victoria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fujikawa Maru",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Defence",
+   "aliases": [
+    "Defence"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Black Prince",
+   "aliases": [
+    "Black Prince"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SMS Lützow",
+   "aliases": [
+    "Lützow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SMS Pommern",
+   "aliases": [
+    "Pommern"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SMS Wiesbaden",
+   "aliases": [
+    "Wiesbaden"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Aboukir",
+   "aliases": [
+    "Aboukir"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Cressy",
+   "aliases": [
+    "Cressy"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Hogue",
+   "aliases": [
+    "Hogue"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Audacious",
+   "aliases": [
+    "Audacious"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Formidable",
+   "aliases": [
+    "Formidable"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Goliath",
+   "aliases": [
+    "Goliath"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Majestic",
+   "aliases": [
+    "Majestic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Triumph",
+   "aliases": [
+    "Triumph"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Irresistible",
+   "aliases": [
+    "Irresistible"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Ocean",
+   "tier": 5
+  },
+  {
+   "answer": "Bouvet",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Natal",
+   "aliases": [
+    "Natal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Vanguard (1909)",
+   "aliases": [
+    "HMS Vanguard",
+    "Vanguard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Bulwark",
+   "aliases": [
+    "Bulwark"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SMS Königsberg",
+   "aliases": [
+    "Königsberg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Léon Gambetta",
+   "tier": 5
+  },
+  {
+   "answer": "SS Persia",
+   "aliases": [
+    "Persia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "RMS Hesperian",
+   "aliases": [
+    "Hesperian"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Arabic",
+   "aliases": [
+    "Arabic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Ancona",
+   "aliases": [
+    "Ancona"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Sussex",
+   "aliases": [
+    "Sussex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Tuscania",
+   "aliases": [
+    "Tuscania"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMHS Rohilla",
+   "aliases": [
+    "Rohilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Laurentic",
+   "aliases": [
+    "Laurentic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shokaku",
+   "tier": 5
+  },
+  {
+   "answer": "Zuikaku",
+   "tier": 5
+  },
+  {
+   "answer": "Taiho",
+   "tier": 5
+  },
+  {
+   "answer": "Hiei",
+   "tier": 5
+  },
+  {
+   "answer": "Kirishima",
+   "tier": 5
+  },
+  {
+   "answer": "Fuso",
+   "tier": 5
+  },
+  {
+   "answer": "Yamashiro",
+   "tier": 5
+  },
+  {
+   "answer": "Mutsu",
+   "tier": 5
+  },
+  {
+   "answer": "Kongo",
+   "tier": 5
+  },
+  {
+   "answer": "Nagato",
+   "tier": 5
+  },
+  {
+   "answer": "USS Utah",
+   "aliases": [
+    "Utah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Wasp",
+   "aliases": [
+    "Wasp"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Houston",
+   "aliases": [
+    "Houston"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Samuel B. Roberts",
+   "aliases": [
+    "Samuel B. Roberts"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Liscome Bay",
+   "aliases": [
+    "Liscome Bay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Princeton",
+   "aliases": [
+    "Princeton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Saratoga",
+   "aliases": [
+    "Saratoga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Squalus",
+   "aliases": [
+    "Squalus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Tang",
+   "aliases": [
+    "Tang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Wahoo",
+   "aliases": [
+    "Wahoo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Grunion",
+   "aliases": [
+    "Grunion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Harder",
+   "aliases": [
+    "Harder"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Courageous",
+   "aliases": [
+    "Courageous"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Hermes",
+   "aliases": [
+    "Hermes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Eagle",
+   "aliases": [
+    "Eagle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Exeter",
+   "aliases": [
+    "Exeter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Dasher",
+   "aliases": [
+    "Dasher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Neptune",
+   "aliases": [
+    "Neptune"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Curacoa",
+   "aliases": [
+    "Curacoa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Affray",
+   "aliases": [
+    "Affray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Truculent",
+   "aliases": [
+    "Truculent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Glowworm",
+   "aliases": [
+    "Glowworm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Gloucester",
+   "aliases": [
+    "Gloucester"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Coventry",
+   "aliases": [
+    "Coventry"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Ardent",
+   "aliases": [
+    "Ardent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Antelope",
+   "aliases": [
+    "Antelope"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "RFA Sir Galahad",
+   "aliases": [
+    "Sir Galahad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic Conveyor",
+   "aliases": [
+    "SS Atlantic Conveyor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS General von Steuben",
+   "aliases": [
+    "General von Steuben",
+    "Steuben"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Junyo Maru",
+   "tier": 5
+  },
+  {
+   "answer": "Lisbon Maru",
+   "tier": 5
+  },
+  {
+   "answer": "Tsushima Maru",
+   "tier": 5
+  },
+  {
+   "answer": "SS Ceramic",
+   "aliases": [
+    "Ceramic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Leopoldville",
+   "aliases": [
+    "Leopoldville"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Patria",
+   "aliases": [
+    "Patria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMT Rohna",
+   "aliases": [
+    "Rohna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "K-8",
+   "tier": 5
+  },
+  {
+   "answer": "K-219",
+   "tier": 5
+  },
+  {
+   "answer": "K-159",
+   "tier": 5
+  },
+  {
+   "answer": "Petropavlovsk",
+   "tier": 5
+  },
+  {
+   "answer": "Varyag",
+   "tier": 5
+  },
+  {
+   "answer": "Knyaz Suvorov",
+   "tier": 5
+  },
+  {
+   "answer": "Oslyabya",
+   "tier": 5
+  },
+  {
+   "answer": "Imperatritsa Mariya",
+   "aliases": [
+    "Empress Maria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MS Princess of the Stars",
+   "aliases": [
+    "Princess of the Stars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Bukoba",
+   "aliases": [
+    "Bukoba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Spice Islander I",
+   "aliases": [
+    "Spice Islander",
+    "Spice Islander I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Nyerere",
+   "aliases": [
+    "Nyerere"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Kiangya",
+   "aliases": [
+    "Kiangya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taiping",
+   "aliases": [
+    "SS Taiping"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Star",
+   "aliases": [
+    "Dongfang zhi Xing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Al-Salam Boccaccio 98",
+   "aliases": [
+    "Al Salam Boccaccio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Admella",
+   "aliases": [
+    "SS Admella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dunbar",
+   "aliases": [
+    "SS Dunbar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cataraqui",
+   "tier": 5
+  },
+  {
+   "answer": "HSK Kormoran",
+   "aliases": [
+    "Kormoran"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMAS Perth",
+   "aliases": [
+    "Perth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMAS Voyager",
+   "aliases": [
+    "Voyager"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Gothenburg",
+   "aliases": [
+    "Gothenburg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Koombana",
+   "aliases": [
+    "Koombana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zuytdorp",
+   "tier": 5
+  },
+  {
+   "answer": "Vergulde Draeck",
+   "aliases": [
+    "Gilt Dragon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zeewijk",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Sirius",
+   "aliases": [
+    "Sirius"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Tararua",
+   "aliases": [
+    "Tararua"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Penguin",
+   "aliases": [
+    "Penguin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boyd",
+   "tier": 5
+  },
+  {
+   "answer": "Mahdia shipwreck",
+   "aliases": [
+    "Mahdia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cape Gelidonya wreck",
+   "aliases": [
+    "Cape Gelidonya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madrague de Giens",
+   "tier": 5
+  },
+  {
+   "answer": "Nemi ships",
+   "aliases": [
+    "Caligula's ships"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Skuldelev ships",
+   "aliases": [
+    "Skuldelev"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grace Dieu",
+   "tier": 5
+  },
+  {
+   "answer": "Svärdet",
+   "tier": 5
+  },
+  {
+   "answer": "Gribshunden",
+   "tier": 5
+  },
+  {
+   "answer": "Bremen cog",
+   "tier": 5
+  },
+  {
+   "answer": "Newport ship",
+   "tier": 5
+  },
+  {
+   "answer": "Quanzhou ship",
+   "tier": 5
+  },
+  {
+   "answer": "Sinan shipwreck",
+   "aliases": [
+    "Shinan wreck",
+    "Sinan wreck"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "San Juan de Sicilia",
+   "aliases": [
+    "Tobermory galleon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "El Gran Grifón",
+   "tier": 5
+  },
+  {
+   "answer": "La Trinidad Valencera",
+   "tier": 5
+  },
+  {
+   "answer": "Santa Margarita",
+   "tier": 5
+  },
+  {
+   "answer": "Nuestra Señora de las Mercedes",
+   "tier": 5
+  },
+  {
+   "answer": "Nuestra Señora de la Concepción",
+   "tier": 5
+  },
+  {
+   "answer": "Adventure Galley",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Stirling Castle",
+   "aliases": [
+    "Stirling Castle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Northumberland",
+   "aliases": [
+    "Northumberland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS London",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Colossus",
+   "aliases": [
+    "Colossus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Captain",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Atalanta",
+   "aliases": [
+    "Atalanta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Serpent",
+   "aliases": [
+    "Serpent"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Sussex",
+   "tier": 5
+  },
+  {
+   "answer": "HMS Investigator",
+   "aliases": [
+    "Investigator"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HMS Breadalbane",
+   "aliases": [
+    "Breadalbane"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "SY Aurora"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nimrod",
+   "tier": 5
+  },
+  {
+   "answer": "Terra Nova",
+   "aliases": [
+    "SS Terra Nova"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quest",
+   "tier": 5
+  },
+  {
+   "answer": "Polaris",
+   "tier": 5
+  },
+  {
+   "answer": "Belgica",
+   "tier": 5
+  },
+  {
+   "answer": "SS Antarctic",
+   "aliases": [
+    "Antarctic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ann Alexander",
+   "tier": 5
+  },
+  {
+   "answer": "Joyita",
+   "aliases": [
+    "MV Joyita"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lyubov Orlova",
+   "tier": 5
+  },
+  {
+   "answer": "SS Marine Electric",
+   "aliases": [
+    "Marine Electric"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Poet",
+   "aliases": [
+    "Poet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Marine Sulphur Queen",
+   "aliases": [
+    "Marine Sulphur Queen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Witchcraft",
+   "tier": 5
+  },
+  {
+   "answer": "SS Cotopaxi",
+   "aliases": [
+    "Cotopaxi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erika",
+   "tier": 5
+  },
+  {
+   "answer": "Braer",
+   "tier": 5
+  },
+  {
+   "answer": "MV Wakashio",
+   "aliases": [
+    "Wakashio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Atlantic Empress",
+   "tier": 5
+  },
+  {
+   "answer": "MV Golden Ray",
+   "aliases": [
+    "Golden Ray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MS Express Samina",
+   "aliases": [
+    "Express Samina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MS Scandinavian Star",
+   "aliases": [
+    "Scandinavian Star"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Tricolor",
+   "aliases": [
+    "Tricolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Rena",
+   "aliases": [
+    "Rena"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MS Sea Diamond",
+   "aliases": [
+    "Sea Diamond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MS Explorer",
+   "aliases": [
+    "Explorer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MV Hans Hedtoft",
+   "aliases": [
+    "Hans Hedtoft"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "TSMS Lakonia",
+   "aliases": [
+    "Lakonia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Yarmouth Castle",
+   "aliases": [
+    "Yarmouth Castle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Paris",
+   "aliases": [
+    "Paris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "RMS Tayleur",
+   "aliases": [
+    "Tayleur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS London",
+   "tier": 5
+  },
+  {
+   "answer": "SS Schiller",
+   "aliases": [
+    "Schiller"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Deutschland",
+   "aliases": [
+    "Wreck of the Deutschland",
+    "Deutschland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Elbe",
+   "aliases": [
+    "Elbe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "La Bourgogne",
+   "tier": 5
+  },
+  {
+   "answer": "SS Norge",
+   "aliases": [
+    "Norge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Valencia",
+   "aliases": [
+    "Valencia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Berlin",
+   "aliases": [
+    "Berlin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Stella",
+   "aliases": [
+    "Stella"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Mohegan",
+   "aliases": [
+    "Mohegan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Drummond Castle",
+   "aliases": [
+    "Drummond Castle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Utopia",
+   "aliases": [
+    "Utopia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Príncipe de Asturias",
+   "tier": 5
+  },
+  {
+   "answer": "SS Sirio",
+   "aliases": [
+    "Sirio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Valbanera",
+   "aliases": [
+    "Valbanera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Afrique",
+   "aliases": [
+    "Afrique"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Principessa Mafalda",
+   "tier": 5
+  },
+  {
+   "answer": "MV Neptune",
+   "tier": 5
+  },
+  {
+   "answer": "USS Kearsarge",
+   "aliases": [
+    "Kearsarge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "USS Cairo",
+   "aliases": [
+    "Cairo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SS Republic",
+   "tier": 5
+  },
+  {
+   "answer": "Gaspee",
+   "tier": 5
+  },
+  {
+   "answer": "Hamilton and Scourge",
+   "tier": 5
+  },
+  {
+   "answer": "Redoutable",
+   "tier": 5
+  },
+  {
+   "answer": "Santísima Trinidad",
+   "tier": 5
+  },
+  {
+   "answer": "Bucentaure",
+   "tier": 5
+  },
+  {
+   "answer": "Cospatrick",
+   "tier": 5
+  },
+  {
+   "answer": "Northfleet",
+   "tier": 5
+  },
+  {
+   "answer": "Grosvenor",
+   "tier": 5
+  },
+  {
+   "answer": "Halsewell",
+   "tier": 5
+  },
+  {
+   "answer": "Earl of Abergavenny",
+   "tier": 5
+  },
+  {
+   "answer": "Arniston",
+   "tier": 5
+  },
+  {
+   "answer": "Rothsay Castle",
+   "tier": 5
+  },
+  {
+   "answer": "Amphitrite",
+   "tier": 5
+  },
+  {
+   "answer": "Neva",
+   "tier": 5
+  },
+  {
+   "answer": "Schomberg",
+   "tier": 5
+  },
+  {
+   "answer": "Ly-ee-Moon",
+   "tier": 5
+  },
+  {
+   "answer": "SS Wairarapa",
+   "aliases": [
+    "Wairarapa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "General Grant",
+   "tier": 5
+  },
+  {
+   "answer": "Grafton",
+   "tier": 5
+  },
+  {
+   "answer": "SS Elingamite",
+   "aliases": [
+    "Elingamite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "William Brown",
+   "tier": 5
+  },
+  {
+   "answer": "Henrietta Marie",
+   "tier": 5
+  },
+  {
+   "answer": "São José Paquete de África",
+   "tier": 5
+  },
+  {
+   "answer": "Rouse Simmons",
+   "aliases": [
+    "Christmas Tree Ship"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calypso",
+   "tier": 5
+  },
+  {
+   "answer": "U-864",
+   "tier": 5
+  },
+  {
+   "answer": "U-85",
+   "tier": 5
+  },
+  {
+   "answer": "U-352",
+   "tier": 5
+  },
+  {
+   "answer": "U-166",
+   "tier": 5
+  },
+  {
+   "answer": "U-47",
+   "tier": 5
+  },
+  {
+   "answer": "Minerve",
+   "tier": 5
+  },
+  {
+   "answer": "INS Dakar",
+   "tier": 5
+  },
+  {
+   "answer": "INS Khukri",
+   "tier": 5
+  },
+  {
+   "answer": "PNS Ghazi",
+   "tier": 5
+  },
+  {
+   "answer": "Surcouf",
+   "tier": 5
+  },
+  {
+   "answer": "I-52",
+   "tier": 5
+  },
+  {
+   "answer": "I-400",
+   "tier": 5
+  },
+  {
+   "answer": "Ehime Maru",
+   "tier": 5
+  },
+  {
+   "answer": "Oceanos",
+   "aliases": [
+    "MTS Oceanos"
+   ],
+   "tier": 5,
+   "lore": "Sank off South Africa in 1991. The crew left early, the ship's entertainers ran the rescue, and all 571 aboard lived."
+  },
+  {
+   "answer": "München",
+   "aliases": [
+    "MS München",
+    "Muenchen",
+    "MS Muenchen",
+    "Munich",
+    "MS Munich"
+   ],
+   "tier": 5,
+   "lore": "A German cargo ship lost with all 28 hands in an Atlantic storm in 1978. A torn-off lifeboat pointed to a giant wave."
+  },
+  {
+   "answer": "Tek Sing",
+   "aliases": [
+    "Tek Sing junk",
+    "True Star"
+   ],
+   "tier": 5,
+   "lore": "A great Chinese junk wrecked in 1822 with some 1,600 lost. Its cargo of porcelain was raised in 1999."
+  },
+  {
+   "answer": "HMAS Canberra",
+   "aliases": [
+    "Canberra"
+   ],
+   "tier": 5,
+   "lore": "A heavy cruiser lost at the Battle of Savo Island in 1942. A later Canberra was sunk on purpose off Victoria for divers."
+  },
+  {
+   "answer": "SS Maheno",
+   "aliases": [
+    "Maheno",
+    "Maheno wreck"
+   ],
+   "tier": 5,
+   "lore": "A liner blown ashore on Queensland's K'gari in 1935 while under tow. Her rusting hull is the island's best-known sight."
+  },
+  {
+   "answer": "Tangalooma Wrecks",
+   "aliases": [
+    "Tangalooma"
+   ],
+   "tier": 5,
+   "lore": "Fifteen old dredges and barges sunk off Moreton Island from 1963 to shelter small boats. Now a snorkelling reef."
+  },
+  {
+   "answer": "HMAS Kuttabul",
+   "aliases": [
+    "Kuttabul"
+   ],
+   "tier": 5,
+   "lore": "A Sydney ferry turned navy depot ship, sunk at Garden Island by a Japanese midget submarine in 1942. Twenty-one sailors died."
+  },
+  {
+   "answer": "Tryall",
+   "aliases": [
+    "Trial"
+   ],
+   "tier": 5,
+   "lore": "An English East India ship wrecked off Western Australia in 1622: the oldest known shipwreck in Australian waters."
+  },
+  {
+   "answer": "Sydney Cove",
+   "tier": 5,
+   "lore": "Wrecked in Bass Strait in 1797. Survivors walked more than 600 kilometres to Sydney, and beer is brewed today from yeast in her bottles."
+  },
+  {
+   "answer": "SS Lake Illawarra",
+   "aliases": [
+    "Lake Illawarra"
+   ],
+   "tier": 5,
+   "lore": "A bulk carrier that struck Hobart's Tasman Bridge in 1975, brought the roadway down on herself and sank."
+  },
+  {
+   "answer": "Greycliffe",
+   "tier": 5,
+   "lore": "A Sydney Harbour ferry cut in two by the liner Tahiti in 1927. Forty people died."
+  },
+  {
+   "answer": "Rodney",
+   "tier": 5,
+   "lore": "A Sydney ferry that capsized in 1938 when her passengers crowded one side to wave off an American cruiser."
+  },
+  {
+   "answer": "SS Cheviot",
+   "aliases": [
+    "Cheviot"
+   ],
+   "tier": 5,
+   "lore": "Broke up at the mouth of Port Phillip in 1887. The beach named for her is where a prime minister later vanished."
+  },
+  {
+   "answer": "RMS Quetta",
+   "aliases": [
+    "Quetta"
+   ],
+   "tier": 5,
+   "lore": "A liner that struck an uncharted rock in Torres Strait in 1890 and sank within minutes."
+  },
+  {
+   "answer": "Blythe Star",
+   "aliases": [
+    "MV Blythe Star"
+   ],
+   "tier": 5,
+   "lore": "A Tasmanian coaster that capsized in 1973. Her crew drifted in a raft for days while the search looked elsewhere."
+  },
+  {
+   "answer": "Catterthun",
+   "aliases": [
+    "SS Catterthun"
+   ],
+   "tier": 5,
+   "lore": "Sank off Seal Rocks, New South Wales, in 1895 with a cargo of gold sovereigns. Divers brought most of them up."
+  },
+  {
+   "answer": "MV Malabar",
+   "aliases": [
+    "Malabar"
+   ],
+   "tier": 5,
+   "lore": "Ran onto the rocks at Long Bay, Sydney, in 1931. The suburb beside the wreck took her name."
+  },
+  {
+   "answer": "Hereward",
+   "tier": 5,
+   "lore": "A clipper driven onto Maroubra Beach in 1898. Storms still uncover her bones."
+  },
+  {
+   "answer": "Collaroy",
+   "aliases": [
+    "SS Collaroy"
+   ],
+   "tier": 5,
+   "lore": "A paddle steamer stranded north of Sydney from 1881 to 1884, long enough to name the beach. She was wrecked for good in California."
+  },
+  {
+   "answer": "Catherine Adamson",
+   "tier": 5,
+   "lore": "Wrecked inside Sydney Heads in 1857, nine weeks after another clipper was lost just outside them."
+  },
+  {
+   "answer": "Walter Hood",
+   "tier": 5,
+   "lore": "A clipper wrecked on the New South Wales south coast in 1870. A monument to her dead stands in the bush near Bendalong."
+  },
+  {
+   "answer": "HMAS Armidale",
+   "aliases": [
+    "Armidale"
+   ],
+   "tier": 5,
+   "lore": "A corvette sunk off Timor in 1942. Teddy Sheean, wounded, strapped himself to a gun and kept firing as she went down."
+  },
+  {
+   "answer": "HMAS Parramatta",
+   "aliases": [
+    "Parramatta"
+   ],
+   "tier": 5,
+   "lore": "A sloop torpedoed off Tobruk in 1941, with the loss of 138 men."
+  },
+  {
+   "answer": "HMAS Yarra",
+   "aliases": [
+    "Yarra"
+   ],
+   "tier": 5,
+   "lore": "A sloop that turned to face three Japanese cruisers in 1942 so that her convoy might escape."
+  },
+  {
+   "answer": "AE1",
+   "aliases": [
+    "HMAS AE1"
+   ],
+   "tier": 5,
+   "lore": "Australia's first submarine, lost with all hands off New Guinea in 1914 and not found until 2017."
+  },
+  {
+   "answer": "AE2",
+   "aliases": [
+    "HMAS AE2"
+   ],
+   "tier": 5,
+   "lore": "The Australian submarine that slipped through the Dardanelles in 1915 and was scuttled in the Sea of Marmara."
+  },
+  {
+   "answer": "M-24",
+   "aliases": [
+    "Japanese midget submarine",
+    "Midget submarine",
+    "M24 midget submarine"
+   ],
+   "tier": 5,
+   "lore": "The midget submarine that got away after the 1942 raid on Sydney Harbour. Divers found her off the northern beaches in 2006.",
+   "lenient": [
+    {
+     "said": [
+      "Japanese midget submarine",
+      "Midget submarine"
+     ],
+     "line": "There were dozens of midget submarines. The deep gave you the one found off Sydney in 2006. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "SIEV X",
+   "tier": 5,
+   "lore": "An overloaded boat carrying asylum seekers to Australia, which sank south of Java in 2001. 353 people drowned."
+  },
+  {
+   "answer": "SS Ventnor",
+   "aliases": [
+    "Ventnor"
+   ],
+   "tier": 5,
+   "lore": "Sank off New Zealand in 1902 while carrying the bones of 499 Chinese gold miners home for burial."
+  },
+  {
+   "answer": "RMS Niagara",
+   "aliases": [
+    "Niagara"
+   ],
+   "tier": 5,
+   "lore": "A liner sunk by a German mine off New Zealand in 1940 with eight tonnes of gold aboard. Nearly all of it was salvaged."
+  },
+  {
+   "answer": "SS Ayrfield",
+   "aliases": [
+    "Ayrfield",
+    "Homebush Bay wrecks",
+    "Homebush Bay wreck",
+    "Floating forest"
+   ],
+   "tier": 5,
+   "lore": "A rusting collier hull in Sydney's Homebush Bay, crowned with mangroves and known as the floating forest."
+  },
+  {
+   "answer": "MV Sygna",
+   "aliases": [
+    "Sygna"
+   ],
+   "tier": 5,
+   "lore": "A Norwegian bulk carrier driven onto Stockton Beach, near Newcastle, in the great storm of 1974."
+  },
+  {
+   "answer": "Adolphe",
+   "tier": 5,
+   "lore": "A French barque wrecked on the Newcastle breakwater in 1904. The lifeboat saved every sailor, and her hull is still there."
+  },
+  {
+   "answer": "SS Cawarra",
+   "aliases": [
+    "Cawarra"
+   ],
+   "tier": 5,
+   "lore": "A paddle steamer lost at the mouth of Newcastle harbour in 1866. One man lived."
+  },
+  {
+   "answer": "PS Maitland",
+   "aliases": [
+    "Maitland",
+    "SS Maitland"
+   ],
+   "tier": 5,
+   "lore": "A paddle steamer wrecked north of Sydney in the great gale of 1898. The bay where she struck is named for her."
+  },
+  {
+   "answer": "SS Wollongbar",
+   "aliases": [
+    "Wollongbar"
+   ],
+   "tier": 5,
+   "lore": "The first ran aground at Byron Bay in 1921. The second was torpedoed off New South Wales in 1943."
+  },
+  {
+   "answer": "SS Bombo",
+   "aliases": [
+    "Bombo"
+   ],
+   "tier": 5,
+   "lore": "A blue-metal carrier that capsized off Port Kembla in 1949."
+  },
+  {
+   "answer": "HMAS Adelaide",
+   "aliases": [
+    "Ex-HMAS Adelaide",
+    "Adelaide"
+   ],
+   "tier": 5,
+   "lore": "A frigate sunk on purpose off the New South Wales Central Coast in 2011, after a court fight, as a dive site."
+  },
+  {
+   "answer": "HMAS Brisbane",
+   "aliases": [
+    "Ex-HMAS Brisbane",
+    "Brisbane"
+   ],
+   "tier": 5,
+   "lore": "A destroyer scuttled off Queensland's Sunshine Coast in 2005 as a dive site."
+  },
+  {
+   "answer": "HMAS Swan",
+   "aliases": [
+    "Ex-HMAS Swan",
+    "Swan"
+   ],
+   "tier": 5,
+   "lore": "A destroyer escort scuttled off Dunsborough, Western Australia, in 1997 as a dive site."
+  },
+  {
+   "answer": "HMAS Hobart",
+   "aliases": [
+    "Ex-HMAS Hobart",
+    "Hobart"
+   ],
+   "tier": 5,
+   "lore": "A destroyer scuttled off South Australia in 2002 as a dive site."
+  },
+  {
+   "answer": "HMAS Tobruk",
+   "aliases": [
+    "Ex-HMAS Tobruk",
+    "Tobruk"
+   ],
+   "tier": 5,
+   "lore": "A landing ship scuttled off Queensland in 2018. She rolled as she sank and lies on her side."
+  },
+  {
+   "answer": "SS Dee Why",
+   "aliases": [
+    "Dee Why",
+    "Dee Why ferry"
+   ],
+   "tier": 5,
+   "lore": "A Manly ferry retired in 1968 and sunk off Long Reef in 1976 to make an artificial reef."
+  },
+  {
+   "answer": "MV Baragoola",
+   "aliases": [
+    "Baragoola"
+   ],
+   "tier": 5,
+   "lore": "A Manly ferry launched in 1922. Laid up for decades, she sank at her mooring on New Year's night, 2022."
+  },
+  {
+   "answer": "Bellubera",
+   "aliases": [
+    "MV Bellubera"
+   ],
+   "tier": 5,
+   "lore": "A Manly ferry scuttled off Sydney in 1980."
+  },
+  {
+   "answer": "SS Tuggerah",
+   "aliases": [
+    "Tuggerah"
+   ],
+   "tier": 5,
+   "lore": "A collier that rolled over off Sydney's Royal National Park in 1919."
+  },
+  {
+   "answer": "Birchgrove Park",
+   "aliases": [
+    "SS Birchgrove Park"
+   ],
+   "tier": 5,
+   "lore": "A collier that sank off Sydney's northern beaches in 1956."
+  },
+  {
+   "answer": "Duckenfield",
+   "aliases": [
+    "SS Duckenfield"
+   ],
+   "tier": 5,
+   "lore": "A collier wrecked on Long Reef, Sydney, in 1889."
+  },
+  {
+   "answer": "TSS Currajong",
+   "aliases": [
+    "Currajong"
+   ],
+   "tier": 5,
+   "lore": "A collier sunk in a collision in Sydney Harbour in 1910. She still lies off Bradleys Head."
+  },
+  {
+   "answer": "Centennial",
+   "aliases": [
+    "SS Centennial"
+   ],
+   "tier": 5,
+   "lore": "A steamer sunk in a collision in Sydney Harbour in 1889."
+  },
+  {
+   "answer": "Royal Shepherd",
+   "aliases": [
+    "SS Royal Shepherd"
+   ],
+   "tier": 5,
+   "lore": "A steamer sunk in a collision off Sydney Heads in 1890."
+  },
+  {
+   "answer": "SS Kelloe",
+   "aliases": [
+    "Kelloe"
+   ],
+   "tier": 5,
+   "lore": "A collier sunk in a collision off Botany Bay in 1902."
+  },
+  {
+   "answer": "SS Undola",
+   "aliases": [
+    "Undola"
+   ],
+   "tier": 5,
+   "lore": "A collier lost off Garie Beach, south of Sydney, in 1918, probably to a German mine."
+  },
+  {
+   "answer": "Annie M Miller",
+   "tier": 5,
+   "lore": "A collier that foundered off Sydney in 1929."
+  },
+  {
+   "answer": "Woniora",
+   "aliases": [
+    "SS Woniora"
+   ],
+   "tier": 5,
+   "lore": "A collier lost off Botany Bay in 1882."
+  },
+  {
+   "answer": "Valiant",
+   "tier": 5,
+   "lore": "A tug that sank off Palm Beach, Sydney, in 1981. A popular dive."
+  },
+  {
+   "answer": "Empire Gladstone",
+   "tier": 5,
+   "lore": "A freighter wrecked on a rock near Merimbula in 1950."
+  },
+  {
+   "answer": "SS Nord",
+   "aliases": [
+    "Nord"
+   ],
+   "tier": 5,
+   "lore": "Struck a pinnacle off Tasmania's Tasman Peninsula in 1915."
+  },
+  {
+   "answer": "Amsterdam",
+   "tier": 5,
+   "lore": "A Dutch East India ship beached near Hastings in 1749. Her hull still shows at the lowest tides."
+  },
+  {
+   "answer": "Princess Sophia",
+   "aliases": [
+    "SS Princess Sophia"
+   ],
+   "tier": 5,
+   "lore": "Sat on an Alaskan reef for forty hours in 1918 while rescuers waited for calmer seas. Then she slid off, and nobody lived."
+  },
+  {
+   "answer": "Revenge",
+   "tier": 5,
+   "lore": "Sir Richard Grenville's galleon, which fought a Spanish fleet alone in 1591 and sank in a storm days after her surrender."
+  },
+  {
+   "answer": "Chelyuskin",
+   "aliases": [
+    "SS Chelyuskin"
+   ],
+   "tier": 5,
+   "lore": "A Soviet steamer crushed by Arctic ice in 1934. Her castaways were flown off the floe, a few at a time, over two months."
+  },
+  {
+   "answer": "Felicity Ace",
+   "tier": 5,
+   "lore": "A car carrier that burned and sank in the Atlantic in 2022 with about 4,000 Porsches, Audis, Bentleys and Lamborghinis."
+  },
+  {
+   "answer": "X-Press Pearl",
+   "tier": 5,
+   "lore": "A container ship that burned and sank off Colombo in 2021, spilling billions of plastic pellets onto Sri Lanka's beaches."
+  },
+  {
+   "answer": "MV Conception",
+   "aliases": [
+    "Conception"
+   ],
+   "tier": 5,
+   "lore": "A dive boat that burned at anchor off California in 2019. Thirty-four people asleep below deck died."
+  },
+  {
+   "answer": "Rabaul Queen",
+   "aliases": [
+    "MV Rabaul Queen"
+   ],
+   "tier": 5,
+   "lore": "A ferry that capsized off Papua New Guinea in 2012 with far more passengers than she was built for."
+  },
+  {
+   "answer": "Princess Ashika",
+   "aliases": [
+    "MV Princess Ashika"
+   ],
+   "tier": 5,
+   "lore": "A Tongan ferry that sank in 2009, weeks after she entered service. An inquiry found her unseaworthy from the start."
+  },
+  {
+   "answer": "Preussen",
+   "tier": 5,
+   "lore": "The only five-masted full-rigged ship of the age of sail. Rammed by a steamer in 1910, she was wrecked below the cliffs of Dover."
+  },
+  {
+   "answer": "Peter Iredale",
+   "tier": 5,
+   "lore": "A four-masted barque run ashore in Oregon in 1906. Her bow still stands in the sand."
+  },
+  {
+   "answer": "USAT Liberty",
+   "aliases": [
+    "Liberty wreck",
+    "USS Liberty",
+    "Tulamben wreck",
+    "Liberty"
+   ],
+   "tier": 5,
+   "lore": "Torpedoed in 1942 and beached on Bali. An eruption in 1963 pushed her into the sea, where divers reach her from the shore."
+  },
+  {
+   "answer": "Prinz Eugen",
+   "tier": 5,
+   "lore": "The German cruiser that survived the war and two atomic tests at Bikini, then capsized at Kwajalein in 1946."
+  },
+  {
+   "answer": "San Francisco Maru",
+   "tier": 5,
+   "lore": "A Japanese freighter sunk at Truk in 1944, still carrying tanks on her deck fifty metres down."
+  },
+  {
+   "answer": "MSC Napoli",
+   "aliases": [
+    "Napoli"
+   ],
+   "tier": 5,
+   "lore": "Beached off Devon in 2007 after her hull cracked. Crowds carried off the cargo, motorbikes included."
+  },
+  {
+   "answer": "HMAS Australia",
+   "aliases": [
+    "Australia"
+   ],
+   "tier": 5,
+   "lore": "The navy's first flagship, a battlecruiser scuttled off Sydney Heads in 1924 to honour a disarmament treaty."
+  },
+  {
+   "answer": "HMAS Waterhen",
+   "aliases": [
+    "Waterhen"
+   ],
+   "tier": 5,
+   "lore": "A destroyer sunk off Libya in 1941: the first Australian warship lost to enemy action in the Second World War."
+  },
+  {
+   "answer": "HMAS Vampire",
+   "aliases": [
+    "Vampire"
+   ],
+   "tier": 5,
+   "lore": "A destroyer sunk by Japanese aircraft off Ceylon in 1942. A later Vampire is a museum ship in Sydney."
+  },
+  {
+   "answer": "HMAS Nestor",
+   "aliases": [
+    "Nestor"
+   ],
+   "tier": 5,
+   "lore": "A destroyer crippled by bombs in the Mediterranean in 1942 and scuttled the next morning."
+  },
+  {
+   "answer": "HMAS Goorangai",
+   "aliases": [
+    "Goorangai"
+   ],
+   "tier": 5,
+   "lore": "A minesweeper run down by a liner in Port Phillip in 1940. All 24 aboard died: the navy's first loss of the war."
+  },
+  {
+   "answer": "HMAS Patricia Cam",
+   "aliases": [
+    "Patricia Cam"
+   ],
+   "tier": 5,
+   "lore": "A small supply vessel bombed and sunk by a Japanese floatplane off Arnhem Land in 1943."
+  },
+  {
+   "answer": "USS Frank E. Evans",
+   "aliases": [
+    "Frank E. Evans",
+    "USS Evans",
+    "Evans"
+   ],
+   "tier": 5,
+   "lore": "An American destroyer cut in two by the carrier HMAS Melbourne in 1969. Her bow sank in minutes with 74 men."
+  },
+  {
+   "answer": "HMVS Cerberus",
+   "aliases": [
+    "Cerberus",
+    "HMAS Cerberus"
+   ],
+   "tier": 5,
+   "lore": "Victoria's ironclad of 1870, sunk as a breakwater off Melbourne in 1926. Her turrets still show above the water."
+  },
+  {
+   "answer": "Loch Vennachar",
+   "tier": 5,
+   "lore": "A clipper that vanished in 1905. Her wreck was found seventy years later under the cliffs of Kangaroo Island."
+  },
+  {
+   "answer": "Falls of Halladale",
+   "tier": 5,
+   "lore": "A four-masted barque that sailed onto a reef near Peterborough, Victoria, in 1908 and sat there for weeks under full sail."
+  },
+  {
+   "answer": "Fiji",
+   "tier": 5,
+   "lore": "A barque wrecked at Moonlight Head, Victoria, in 1891, on the stretch now called the Shipwreck Coast."
+  },
+  {
+   "answer": "Marie Gabrielle",
+   "tier": 5,
+   "lore": "A French barque wrecked near Moonlight Head, Victoria, in 1869. Her anchor still lies on Wreck Beach."
+  },
+  {
+   "answer": "Eric the Red",
+   "tier": 5,
+   "lore": "An American ship carrying exhibits to Melbourne's 1880 exhibition, wrecked on a reef off Cape Otway."
+  },
+  {
+   "answer": "City of Rayville",
+   "tier": 5,
+   "lore": "An American freighter sunk by a German mine off Cape Otway in 1940: the first United States ship lost in the Second World War."
+  },
+  {
+   "answer": "SS Cumberland",
+   "aliases": [
+    "Cumberland"
+   ],
+   "tier": 5,
+   "lore": "A freighter that struck a German raider's mine off Gabo Island in 1917."
+  },
+  {
+   "answer": "Mahogany Ship",
+   "tier": 5,
+   "lore": "A dark-timbered wreck reported in the dunes near Warrnambool until the 1880s and never found since. Legend calls her Portuguese."
+  },
+  {
+   "answer": "Speke",
+   "aliases": [
+    "SS Speke"
+   ],
+   "tier": 5,
+   "lore": "One of the largest three-masted ships ever built, wrecked on Phillip Island in 1906."
+  },
+  {
+   "answer": "Ozone",
+   "aliases": [
+    "PS Ozone"
+   ],
+   "tier": 5,
+   "lore": "A Port Phillip paddle steamer, sunk as a breakwater at Indented Head in 1925. Her paddle wheels still show."
+  },
+  {
+   "answer": "PS Clonmel",
+   "aliases": [
+    "Clonmel"
+   ],
+   "tier": 5,
+   "lore": "A paddle steamer wrecked in 1841 at Corner Inlet, Victoria. Her castaways' reports opened Gippsland to settlers."
+  },
+  {
+   "answer": "City of Launceston",
+   "aliases": [
+    "SS City of Launceston"
+   ],
+   "tier": 5,
+   "lore": "A steamer sunk in a collision in Port Phillip in 1865, and the first wreck Victoria protected by law."
+  },
+  {
+   "answer": "Star of Greece",
+   "tier": 5,
+   "lore": "A clipper wrecked within sight of the beach at Port Willunga, South Australia, in 1888."
+  },
+  {
+   "answer": "Clan Ranald",
+   "aliases": [
+    "SS Clan Ranald"
+   ],
+   "tier": 5,
+   "lore": "A turret-decked steamer that capsized off South Australia's Yorke Peninsula in 1909. Forty men died."
+  },
+  {
+   "answer": "Zanoni",
+   "tier": 5,
+   "lore": "A barque capsized by a squall in Gulf St Vincent in 1867, and among the best-preserved wrecks in South Australia."
+  },
+  {
+   "answer": "Ethel",
+   "tier": 5,
+   "lore": "A barque driven ashore on South Australia's Yorke Peninsula in 1904. Her iron ribs still lie on the beach named for her."
+  },
+  {
+   "answer": "SS Georgette",
+   "aliases": [
+    "Georgette"
+   ],
+   "tier": 5,
+   "lore": "Wrecked near Margaret River in 1876, when sixteen-year-old Grace Bussell rode into the surf to bring her people ashore."
+  },
+  {
+   "answer": "Alkimos",
+   "aliases": [
+    "SS Alkimos"
+   ],
+   "tier": 5,
+   "lore": "A Greek freighter wrecked north of Perth in 1963. The suburb that grew beside her took her name, and her ghost stories."
+  },
+  {
+   "answer": "SS Xantho",
+   "aliases": [
+    "Xantho"
+   ],
+   "tier": 5,
+   "lore": "A paddle steamer turned screw steamer, sunk at Port Gregory in 1872. Her raised engine is in the museum at Fremantle."
+  },
+  {
+   "answer": "SS Kwinana",
+   "aliases": [
+    "Kwinana"
+   ],
+   "tier": 5,
+   "lore": "A burnt-out steamer blown ashore south of Fremantle in 1922. The town that grew beside her took her name."
+  },
+  {
+   "answer": "SS Orizaba",
+   "aliases": [
+    "Orizaba"
+   ],
+   "tier": 5,
+   "lore": "A liner that ran onto a reef off Fremantle in 1905, lost in the smoke of bushfires."
+  },
+  {
+   "answer": "SS Pericles",
+   "aliases": [
+    "Pericles"
+   ],
+   "tier": 5,
+   "lore": "A liner that struck a rock off Cape Leeuwin in 1910. All 400 aboard reached the shore."
+  },
+  {
+   "answer": "Sanko Harvest",
+   "aliases": [
+    "MV Sanko Harvest"
+   ],
+   "tier": 5,
+   "lore": "A bulk carrier that sank off Esperance in 1991. One of the largest wrecks a diver can visit."
+  },
+  {
+   "answer": "Cherry Venture",
+   "aliases": [
+    "MV Cherry Venture"
+   ],
+   "tier": 5,
+   "lore": "A freighter blown onto a Queensland beach in 1973. She stood rusting on the sand for 34 years."
+  },
+  {
+   "answer": "SS Dicky",
+   "aliases": [
+    "Dicky",
+    "Dicky wreck"
+   ],
+   "tier": 5,
+   "lore": "A steamer driven ashore at Caloundra, Queensland, in 1893. The beach has been Dicky Beach ever since."
+  },
+  {
+   "answer": "Foam",
+   "tier": 5,
+   "lore": "A Queensland labour-trade schooner lost on the Great Barrier Reef in 1893 while taking South Sea Islanders home."
+  },
+  {
+   "answer": "HMS Porpoise",
+   "aliases": [
+    "Porpoise"
+   ],
+   "tier": 5,
+   "lore": "Wrecked on a Coral Sea reef in 1803 with Matthew Flinders aboard. He took an open boat 1,100 kilometres to Sydney for help."
+  },
+  {
+   "answer": "Cato",
+   "tier": 5,
+   "lore": "Wrecked beside HMS Porpoise on the same Coral Sea reef on the same night in 1803."
+  },
+  {
+   "answer": "HMS Mermaid",
+   "aliases": [
+    "Mermaid"
+   ],
+   "tier": 5,
+   "lore": "The cutter in which Phillip Parker King charted Australia's coast, wrecked off Queensland in 1829 and found in 2009."
+  },
+  {
+   "answer": "SS Kyarra",
+   "aliases": [
+    "Kyarra"
+   ],
+   "tier": 5,
+   "lore": "An Australian liner turned hospital ship, torpedoed off Dorset in 1918. One of Britain's most-dived wrecks."
+  },
+  {
+   "answer": "USS Peary",
+   "aliases": [
+    "Peary"
+   ],
+   "tier": 5,
+   "lore": "An American destroyer sunk in the first Japanese air raid on Darwin, on 19 February 1942. 88 of her crew died."
+  },
+  {
+   "answer": "MV Neptuna",
+   "aliases": [
+    "Neptuna"
+   ],
+   "tier": 5,
+   "lore": "A freighter loaded with depth charges, hit at the wharf in the first air raid on Darwin in 1942. She blew up."
+  },
+  {
+   "answer": "SS Zealandia",
+   "aliases": [
+    "Zealandia"
+   ],
+   "tier": 5,
+   "lore": "A troopship sunk in the first Japanese air raid on Darwin, on 19 February 1942."
+  },
+  {
+   "answer": "British Motorist",
+   "aliases": [
+    "MV British Motorist"
+   ],
+   "tier": 5,
+   "lore": "A tanker sunk in the first Japanese air raid on Darwin, on 19 February 1942."
+  },
+  {
+   "answer": "USAT Meigs",
+   "aliases": [
+    "Meigs"
+   ],
+   "tier": 5,
+   "lore": "An American transport sunk in the first Japanese air raid on Darwin, on 19 February 1942."
+  },
+  {
+   "answer": "Mauna Loa",
+   "aliases": [
+    "SS Mauna Loa"
+   ],
+   "tier": 5,
+   "lore": "An American freighter sunk in the first Japanese air raid on Darwin, on 19 February 1942."
+  },
+  {
+   "answer": "I-124",
+   "tier": 5,
+   "lore": "A Japanese submarine sunk off Darwin by HMAS Deloraine in January 1942, a month before the bombs fell on the town."
+  },
+  {
+   "answer": "Booya",
+   "tier": 5,
+   "lore": "A schooner lost with all aboard in Darwin Harbour on the night of Cyclone Tracy, 1974. Divers found her in 2003."
+  },
+  {
+   "answer": "MV Macdhui",
+   "aliases": [
+    "Macdhui"
+   ],
+   "tier": 5,
+   "lore": "Bombed and sunk in Port Moresby harbour in 1942. Her hull still shows above the water."
+  },
+  {
+   "answer": "SIEV 221",
+   "tier": 5,
+   "lore": "An asylum seekers' boat thrown onto the cliffs of Christmas Island in a storm in 2010. Forty-eight people died."
+  },
+  {
+   "answer": "HMNZS Canterbury",
+   "aliases": [
+    "Canterbury"
+   ],
+   "tier": 5,
+   "lore": "A New Zealand frigate scuttled in the Bay of Islands in 2007 as a dive site."
+  },
+  {
+   "answer": "HMNZS Wellington",
+   "aliases": [
+    "Wellington"
+   ],
+   "tier": 5,
+   "lore": "A New Zealand frigate scuttled off Wellington's south coast in 2005. Storms have since broken her in three."
+  },
+  {
+   "answer": "HMNZS Waikato",
+   "aliases": [
+    "Waikato"
+   ],
+   "tier": 5,
+   "lore": "A New Zealand frigate scuttled off Tutukaka in 2000 as a dive site."
+  },
+  {
+   "answer": "HMNZS Tui",
+   "aliases": [
+    "Tui"
+   ],
+   "tier": 5,
+   "lore": "A New Zealand research ship scuttled off Tutukaka in 1999 as a dive site."
+  },
+  {
+   "answer": "RMS Rangitane",
+   "aliases": [
+    "Rangitane"
+   ],
+   "tier": 5,
+   "lore": "A liner sunk by German raiders off New Zealand in 1940."
+  },
+  {
+   "answer": "Baychimo",
+   "aliases": [
+    "SS Baychimo"
+   ],
+   "tier": 6,
+   "lore": "Abandoned in Arctic ice in 1931, it drifted as a ghost ship for decades. The last sighting was in 1969."
+  },
+  {
+   "answer": "Jeannette",
+   "aliases": [
+    "USS Jeannette"
+   ],
+   "tier": 6,
+   "lore": "Crushed by Arctic ice in 1881 on a doomed voyage towards the North Pole. Its wreckage later washed up on Greenland."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Flying Dutchman",
+   "reason": "A ghost ship of legend, doomed never to make port."
+  },
+  {
+   "answer": "Ourang Medan",
+   "reason": "A legendary 'death ship' found with all its crew dead. There is no proof it ever existed."
+  },
+  {
+   "answer": "Black Pearl",
+   "reason": "Fictional, and cursed."
+  },
+  {
+   "answer": "Pequod",
+   "reason": "Captain Ahab's ship in Moby-Dick. Fictional."
+  },
+  {
+   "answer": "Poseidon",
+   "aliases": [
+    "SS Poseidon",
+    "Poseidon Adventure"
+   ],
+   "reason": "The upside-down liner of The Poseidon Adventure. Fictional."
+  },
+  {
+   "answer": "Nautilus",
+   "reason": "Captain Nemo's submarine is fiction, and the real USS Nautilus is a museum."
+  },
+  {
+   "answer": "HMS Victory",
+   "aliases": [
+    "Victory"
+   ],
+   "reason": "Nelson's flagship is still in dry dock at Portsmouth. An older Victory sank in 1744: add the year."
+  },
+  {
+   "answer": "Cutty Sark",
+   "reason": "A tea clipper, preserved at Greenwich. Never wrecked."
+  },
+  {
+   "answer": "Mayflower",
+   "reason": "It reached America safely in 1620, and was probably broken up for timber later."
+  },
+  {
+   "answer": "Noah's Ark",
+   "aliases": [
+    "Ark"
+   ],
+   "reason": "Legend says it came to rest on a mountain."
+  },
+  {
+   "answer": "Exxon Valdez",
+   "reason": "Ran aground and spilled its oil in 1989, but was repaired and sailed for decades."
+  },
+  {
+   "answer": "Sutton Hoo",
+   "reason": "A ship buried on land as a king's grave, not wrecked at sea."
+  },
+  {
+   "answer": "Queen Mary",
+   "aliases": [
+    "RMS Queen Mary"
+   ],
+   "reason": "Retired to Long Beach, California, as a hotel. Said to be haunted, but still afloat."
+  },
+  {
+   "answer": "Kon-Tiki",
+   "reason": "It ended on a reef in 1947, but survived and sits in a museum in Oslo."
+  },
+  {
+   "answer": "Argo",
+   "reason": "Jason's ship. Mythical."
+  },
+  {
+   "answer": "Olympic",
+   "aliases": [
+    "RMS Olympic"
+   ],
+   "reason": "Titanic's older sister. She survived and was scrapped in 1935."
+  },
+  {
+   "answer": "Hindenburg",
+   "reason": "An airship, not a ship. It burned in New Jersey in 1937."
+  },
+  {
+   "answer": "Golden Hind",
+   "reason": "Drake's ship was left to rot at Deptford. The one in London is a replica."
+  },
+  {
+   "answer": "Pinta",
+   "aliases": [
+    "Niña"
+   ],
+   "reason": "It made it home from Columbus's first voyage. His flagship was the one that wrecked."
+  },
+  {
+   "answer": "Hesperus",
+   "aliases": [
+    "Wreck of the Hesperus"
+   ],
+   "reason": "Longfellow's poem. The schooner is fiction, though its reef is real."
+  },
+  {
+   "answer": "Ever Given",
+   "aliases": [
+    "Suez Canal ship"
+   ],
+   "reason": "It blocked the Suez Canal for six days in 2021, then floated free."
+  },
+  {
+   "answer": "Dali",
+   "aliases": [
+    "Baltimore bridge ship"
+   ],
+   "reason": "It brought down Baltimore's Key Bridge in 2024, but stayed afloat."
+  },
+  {
+   "answer": "K-19",
+   "reason": "The 'Widowmaker' survived its 1961 reactor accident and was scrapped decades later."
+  },
+  {
+   "answer": "Flight 19",
+   "reason": "Five planes, not ships. They vanished in 1945."
+  },
+  {
+   "answer": "Spanish Armada",
+   "aliases": [
+    "Armada"
+   ],
+   "reason": "A whole fleet. Name one of the ships it lost in 1588."
+  },
+  {
+   "answer": "U-boat",
+   "aliases": [
+    "U-boats"
+   ],
+   "reason": "A whole class of German submarine. Name one by its number."
+  },
+  {
+   "answer": "Oseberg ship",
+   "aliases": [
+    "Gokstad ship"
+   ],
+   "reason": "Viking ships buried on land as graves, not wrecked at sea."
+  },
+  {
+   "answer": "Fram",
+   "reason": "Nansen's polar ship is safe in a museum in Oslo."
+  },
+  {
+   "answer": "HMS Beagle",
+   "aliases": [
+    "Beagle"
+   ],
+   "reason": "Darwin's ship ended as a coastguard watch vessel and was broken up in 1870."
+  },
+  {
+   "answer": "USS Constitution",
+   "aliases": [
+    "Old Ironsides"
+   ],
+   "reason": "Still afloat in Boston, and still in commission."
+  },
+  {
+   "answer": "Bermuda Triangle",
+   "aliases": [
+    "Pearl Harbor",
+    "Pearl Harbour",
+    "Scapa Flow",
+    "Truk Lagoon",
+    "Chuuk Lagoon",
+    "Bikini Atoll",
+    "Shipwreck Coast",
+    "Skeleton Coast",
+    "Graveyard of the Atlantic",
+    "Ironbottom Sound"
+   ],
+   "reason": "A stretch of sea, not a ship."
+  },
+  {
+   "answer": "Pasha Bulker",
+   "aliases": [
+    "MV Pasha Bulker"
+   ],
+   "reason": "Blown onto Nobbys Beach at Newcastle in 2007 and hauled off 25 days later. Stranded, never wrecked."
+  },
+  {
+   "answer": "Stockholm",
+   "aliases": [
+    "MS Stockholm"
+   ],
+   "reason": "The liner that rammed the Andrea Doria. She limped home and sailed on for decades."
+  },
+  {
+   "answer": "QE2",
+   "aliases": [
+    "Queen Elizabeth 2"
+   ],
+   "reason": "Retired, not wrecked: she is a floating hotel in Dubai."
+  },
+  {
+   "answer": "Shipwreck",
+   "aliases": [
+    "Wreck",
+    "Submarine",
+    "Battleship",
+    "Aircraft carrier",
+    "Pirate ship",
+    "Ghost ship",
+    "Cruise ship"
+   ],
+   "reason": "Which one? The deep keeps a list."
+  },
+  {
+   "answer": "SS Minnow",
+   "aliases": [
+    "Minnow",
+    "Orca",
+    "Hispaniola",
+    "Jolly Roger",
+    "African Queen",
+    "Red October",
+    "Going Merry",
+    "Thousand Sunny",
+    "Dawn Treader",
+    "Love Boat"
+   ],
+   "reason": "A ship of fiction. The deep keeps the real ones."
+  },
+  {
+   "answer": "HMAS Melbourne",
+   "aliases": [
+    "Melbourne"
+   ],
+   "reason": "The carrier that cut two destroyers in half and survived both collisions. She was scrapped in 1985."
+  },
+  {
+   "answer": "MV Tampa",
+   "aliases": [
+    "Tampa"
+   ],
+   "reason": "The Tampa rescued 433 people from a sinking boat in 2001, and sailed on."
+  }
+ ],
+ "section": "World"
+}

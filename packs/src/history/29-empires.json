@@ -1,0 +1,1075 @@
+{
+ "id": "history-empires",
+ "text": "Name an empire.",
+ "category": "history",
+ "flavor": "Every empire believes it will last forever. The deep has their crowns in a heap on the seabed.",
+ "rules": "Any historical empire, by its usual name or the people or dynasty that ruled it.",
+ "answers": [
+  {
+   "answer": "Roman Empire",
+   "aliases": [
+    "Rome",
+    "Roman",
+    "Romans",
+    "Roman Republic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "British Empire",
+   "aliases": [
+    "Britain",
+    "British",
+    "Empire on which the sun never sets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ottoman Empire",
+   "aliases": [
+    "Ottoman",
+    "Ottomans",
+    "Turkish Empire",
+    "Ottoman Turks",
+    "Sublime Porte"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mongol Empire",
+   "aliases": [
+    "Mongol",
+    "Mongols",
+    "Genghis Khan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Persian Empire",
+   "aliases": [
+    "Persia",
+    "Persian",
+    "Persians",
+    "Achaemenid Empire",
+    "Achaemenid",
+    "Achaemenids"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aztec Empire",
+   "aliases": [
+    "Aztec",
+    "Aztecs",
+    "Mexica",
+    "Triple Alliance"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inca Empire",
+   "aliases": [
+    "Inca",
+    "Incas",
+    "Tawantinsuyu",
+    "Inka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Byzantine Empire",
+   "aliases": [
+    "Byzantium",
+    "Byzantine",
+    "Byzantines",
+    "Eastern Roman Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holy Roman Empire",
+   "aliases": [
+    "HRE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russian Empire",
+   "aliases": [
+    "Russia",
+    "Tsarist Russia",
+    "Imperial Russia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanish Empire",
+   "aliases": [
+    "Spain",
+    "Spanish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "French Empire",
+   "aliases": [
+    "Napoleonic Empire",
+    "First French Empire",
+    "Second French Empire",
+    "Napoleon's empire",
+    "French colonial empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egyptian Empire",
+   "aliases": [
+    "Ancient Egypt",
+    "Egypt",
+    "New Kingdom",
+    "Pharaohs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese Empire",
+   "aliases": [
+    "China",
+    "Imperial China"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Han Empire",
+   "tier": 2,
+   "aliases": [
+    "Han",
+    "Han dynasty"
+   ]
+  },
+  {
+   "answer": "Qing Empire",
+   "tier": 2,
+   "aliases": [
+    "Qing"
+   ]
+  },
+  {
+   "answer": "Ming",
+   "tier": 2
+  },
+  {
+   "answer": "Tang",
+   "tier": 2
+  },
+  {
+   "answer": "Yuan",
+   "tier": 2
+  },
+  {
+   "answer": "Qin",
+   "tier": 2
+  },
+  {
+   "answer": "Japanese Empire",
+   "aliases": [
+    "Empire of Japan",
+    "Imperial Japan",
+    "Japan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "German Empire",
+   "tier": 2
+  },
+  {
+   "answer": "Kaiserreich",
+   "tier": 2
+  },
+  {
+   "answer": "Second Reich",
+   "tier": 2,
+   "aliases": [
+    "Third Reich"
+   ]
+  },
+  {
+   "answer": "Nazi Germany",
+   "tier": 2
+  },
+  {
+   "answer": "Reich",
+   "tier": 2
+  },
+  {
+   "answer": "Austro-Hungarian Empire",
+   "aliases": [
+    "Austria-Hungary",
+    "Austro Hungarian",
+    "Habsburg Empire",
+    "Habsburgs",
+    "Austrian Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portuguese Empire",
+   "aliases": [
+    "Portugal",
+    "Portuguese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dutch Empire",
+   "aliases": [
+    "Netherlands",
+    "Dutch",
+    "Dutch colonial empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mughal Empire",
+   "aliases": [
+    "Mughal",
+    "Mughals",
+    "Moghul",
+    "Mogul Empire",
+    "Moghul Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macedonian Empire",
+   "aliases": [
+    "Alexander the Great",
+    "Alexander's empire",
+    "Macedonia",
+    "Macedon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Babylonian Empire",
+   "aliases": [
+    "Babylon",
+    "Babylonian",
+    "Neo-Babylonian Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assyrian Empire",
+   "aliases": [
+    "Assyria",
+    "Assyrian",
+    "Neo-Assyrian Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carthaginian Empire",
+   "aliases": [
+    "Carthage",
+    "Carthaginian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maurya Empire",
+   "aliases": [
+    "Mauryan Empire",
+    "Maurya",
+    "Mauryan",
+    "Ashoka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gupta Empire",
+   "aliases": [
+    "Gupta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mali Empire",
+   "aliases": [
+    "Mali",
+    "Mansa Musa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Songhai Empire",
+   "aliases": [
+    "Songhai",
+    "Songhay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghana Empire",
+   "aliases": [
+    "Wagadou",
+    "Ghana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Khmer Empire",
+   "aliases": [
+    "Khmer",
+    "Angkor",
+    "Angkor Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ethiopian Empire",
+   "aliases": [
+    "Abyssinia",
+    "Ethiopia",
+    "Abyssinian Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zulu Empire",
+   "aliases": [
+    "Zulu Kingdom",
+    "Zulu",
+    "Shaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "Soviet Empire"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An empire in all but name, some say. The deep lets it march in."
+    }
+   ]
+  },
+  {
+   "answer": "American Empire",
+   "aliases": [
+    "USA",
+    "United States",
+    "America"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Some call it one. The deep stays out of the argument and lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Galactic Empire",
+   "tier": 2,
+   "aliases": [
+    "The Empire"
+   ],
+   "lenient": [
+    {
+     "line": "An empire from fiction. The deep lets it in, but keeps the Death Star out."
+    }
+   ]
+  },
+  {
+   "answer": "Klingon Empire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An empire from fiction. The deep lets it in, but keeps the Death Star out."
+    }
+   ]
+  },
+  {
+   "answer": "Romulan Empire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An empire from fiction. The deep lets it in, but keeps the Death Star out."
+    }
+   ]
+  },
+  {
+   "answer": "Seleucid Empire",
+   "aliases": [
+    "Seleucid",
+    "Seleucids",
+    "Ptolemaic",
+    "Ptolemaic Kingdom",
+    "Ptolemies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parthian Empire",
+   "aliases": [
+    "Parthia",
+    "Parthian",
+    "Sasanian Empire",
+    "Sassanid Empire",
+    "Sasanian",
+    "Sassanid",
+    "Sassanids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hittite Empire",
+   "aliases": [
+    "Hittite",
+    "Hittites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Akkadian Empire",
+   "aliases": [
+    "Akkad",
+    "Akkadian",
+    "Sargon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umayyad Caliphate",
+   "tier": 2,
+   "aliases": [
+    "Umayyad",
+    "Umayyads",
+    "Abbasid Caliphate",
+    "Abbasid",
+    "Abbasids",
+    "Caliphate",
+    "Islamic Caliphate"
+   ]
+  },
+  {
+   "answer": "Rashidun",
+   "tier": 2
+  },
+  {
+   "answer": "Fatimid",
+   "tier": 2,
+   "aliases": [
+    "Fatimids"
+   ]
+  },
+  {
+   "answer": "Arab Empire",
+   "tier": 2
+  },
+  {
+   "answer": "Seljuk Empire",
+   "aliases": [
+    "Seljuk",
+    "Seljuks",
+    "Timurid Empire",
+    "Timurid",
+    "Tamerlane",
+    "Timur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carolingian Empire",
+   "aliases": [
+    "Carolingian",
+    "Charlemagne",
+    "Frankish Empire",
+    "Franks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angevin Empire",
+   "aliases": [
+    "Angevin",
+    "Plantagenet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swedish Empire",
+   "aliases": [
+    "Sweden",
+    "Danish Empire",
+    "Denmark",
+    "Kalmar Union",
+    "North Sea Empire",
+    "Cnut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polish-Lithuanian Commonwealth",
+   "aliases": [
+    "Poland-Lithuania",
+    "Lithuania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venetian Empire",
+   "aliases": [
+    "Venice",
+    "Republic of Venice",
+    "Genoa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brazilian Empire",
+   "aliases": [
+    "Empire of Brazil",
+    "Mexican Empire",
+    "First Mexican Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Korean Empire",
+   "aliases": [
+    "Joseon",
+    "Goryeo",
+    "Silla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vijayanagara Empire",
+   "aliases": [
+    "Vijayanagara",
+    "Chola Empire",
+    "Chola",
+    "Cholas",
+    "Maratha Empire",
+    "Maratha",
+    "Marathas",
+    "Sikh Empire",
+    "Delhi Sultanate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Srivijaya",
+   "tier": 2
+  },
+  {
+   "answer": "Majapahit",
+   "tier": 2
+  },
+  {
+   "answer": "Ayutthaya",
+   "tier": 2
+  },
+  {
+   "answer": "Pagan Empire",
+   "tier": 2
+  },
+  {
+   "answer": "Bagan",
+   "tier": 2
+  },
+  {
+   "answer": "Champa",
+   "tier": 2
+  },
+  {
+   "answer": "Dai Viet",
+   "tier": 2
+  },
+  {
+   "answer": "Benin Empire",
+   "tier": 2,
+   "aliases": [
+    "Kingdom of Benin",
+    "Ashanti Empire"
+   ]
+  },
+  {
+   "answer": "Asante",
+   "tier": 2
+  },
+  {
+   "answer": "Kanem-Bornu",
+   "tier": 2,
+   "aliases": [
+    "Kanem",
+    "Bornu"
+   ]
+  },
+  {
+   "answer": "Oyo Empire",
+   "tier": 2
+  },
+  {
+   "answer": "Kongo",
+   "tier": 2,
+   "aliases": [
+    "Kingdom of Kongo"
+   ]
+  },
+  {
+   "answer": "Aksum",
+   "tier": 2,
+   "aliases": [
+    "Aksumite Empire"
+   ]
+  },
+  {
+   "answer": "Axum",
+   "tier": 2
+  },
+  {
+   "answer": "Kush",
+   "tier": 2,
+   "aliases": [
+    "Kushite"
+   ]
+  },
+  {
+   "answer": "Great Zimbabwe",
+   "tier": 2
+  },
+  {
+   "answer": "Mutapa",
+   "tier": 2
+  },
+  {
+   "answer": "Monomotapa",
+   "tier": 2
+  },
+  {
+   "answer": "Olmec",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Maya",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Mayan Empire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Mayans",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Toltec",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Toltec Empire",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Tiwanaku",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Wari",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Chimú",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More a civilisation than an empire, but the deep is in no mood to quibble."
+    }
+   ]
+  },
+  {
+   "answer": "Hunnic Empire",
+   "tier": 2
+  },
+  {
+   "answer": "Huns",
+   "tier": 2
+  },
+  {
+   "answer": "Attila",
+   "tier": 2,
+   "aliases": [
+    "Attila the Hun"
+   ]
+  },
+  {
+   "answer": "Avar Khaganate",
+   "tier": 2,
+   "aliases": [
+    "Avars"
+   ]
+  },
+  {
+   "answer": "Golden Horde",
+   "tier": 2
+  },
+  {
+   "answer": "Khazar Khaganate",
+   "tier": 2,
+   "aliases": [
+    "Khazars"
+   ]
+  },
+  {
+   "answer": "Xiongnu",
+   "tier": 2
+  },
+  {
+   "answer": "Göktürks",
+   "tier": 2
+  },
+  {
+   "answer": "Uyghur Khaganate",
+   "tier": 2
+  },
+  {
+   "answer": "Italian Empire",
+   "aliases": [
+    "Italy",
+    "Belgian Empire",
+    "Belgium",
+    "Congo Free State"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elamite Empire",
+   "tier": 3,
+   "aliases": [
+    "Elam"
+   ]
+  },
+  {
+   "answer": "Median Empire",
+   "tier": 3,
+   "aliases": [
+    "Medes"
+   ]
+  },
+  {
+   "answer": "Neo-Sumerian Empire",
+   "tier": 3,
+   "aliases": [
+    "Ur III"
+   ]
+  },
+  {
+   "answer": "Mitanni",
+   "tier": 3
+  },
+  {
+   "answer": "Urartu",
+   "tier": 3
+  },
+  {
+   "answer": "Kushan Empire",
+   "tier": 3,
+   "aliases": [
+    "Kushan"
+   ]
+  },
+  {
+   "answer": "Pala Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Rashtrakuta",
+   "tier": 3
+  },
+  {
+   "answer": "Chalukya",
+   "tier": 3
+  },
+  {
+   "answer": "Pallava",
+   "tier": 3
+  },
+  {
+   "answer": "Satavahana",
+   "tier": 3
+  },
+  {
+   "answer": "Hoysala",
+   "tier": 3
+  },
+  {
+   "answer": "Kanva",
+   "tier": 3
+  },
+  {
+   "answer": "Shunga",
+   "tier": 3
+  },
+  {
+   "answer": "Gurjara-Pratihara",
+   "tier": 3
+  },
+  {
+   "answer": "Ahom",
+   "tier": 3
+  },
+  {
+   "answer": "Durrani Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Afsharid",
+   "tier": 3
+  },
+  {
+   "answer": "Safavid Empire",
+   "tier": 3,
+   "aliases": [
+    "Safavid"
+   ]
+  },
+  {
+   "answer": "Qajar",
+   "tier": 3
+  },
+  {
+   "answer": "Ilkhanate",
+   "tier": 3
+  },
+  {
+   "answer": "Chagatai Khanate",
+   "tier": 3
+  },
+  {
+   "answer": "Mamluk Sultanate",
+   "tier": 3,
+   "aliases": [
+    "Mamluks"
+   ]
+  },
+  {
+   "answer": "Ayyubid",
+   "tier": 3,
+   "aliases": [
+    "Ayyubids"
+   ]
+  },
+  {
+   "answer": "Almohad",
+   "tier": 3,
+   "aliases": [
+    "Almohads"
+   ]
+  },
+  {
+   "answer": "Almoravid",
+   "tier": 3,
+   "aliases": [
+    "Almoravids"
+   ]
+  },
+  {
+   "answer": "Ghaznavid",
+   "tier": 3
+  },
+  {
+   "answer": "Khwarazmian Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Latin Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Nicaean Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Bulgarian Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Serbian Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Great Moravia",
+   "tier": 3
+  },
+  {
+   "answer": "Kievan Rus",
+   "tier": 3,
+   "aliases": [
+    "Kyivan Rus"
+   ]
+  },
+  {
+   "answer": "Tondo",
+   "tier": 3
+  },
+  {
+   "answer": "Sultanate of Malacca",
+   "tier": 3,
+   "aliases": [
+    "Malacca"
+   ]
+  },
+  {
+   "answer": "Mataram",
+   "tier": 3
+  },
+  {
+   "answer": "Brunei Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Sulu",
+   "tier": 3
+  },
+  {
+   "answer": "Toungoo Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Konbaung",
+   "tier": 3
+  },
+  {
+   "answer": "Lan Xang",
+   "tier": 3
+  },
+  {
+   "answer": "Funan",
+   "tier": 3
+  },
+  {
+   "answer": "Kingdom of Hawaii",
+   "tier": 3
+  },
+  {
+   "answer": "Kalinga",
+   "tier": 3
+  },
+  {
+   "answer": "Rouran Khaganate",
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Liao",
+   "tier": 3
+  },
+  {
+   "answer": "Jin",
+   "tier": 3
+  },
+  {
+   "answer": "Western Xia",
+   "tier": 3
+  },
+  {
+   "answer": "Nanzhao",
+   "tier": 3
+  },
+  {
+   "answer": "Dali",
+   "tier": 3
+  },
+  {
+   "answer": "Tuʻi Tonga Empire",
+   "aliases": [
+    "Tu'i Tonga",
+    "Tongan Empire"
+   ],
+   "tier": 6,
+   "lore": "From around 950 AD Tonga's sacred kings ruled or took tribute across much of western Polynesia, from Samoa to Niue, by great double-hulled canoe."
+  },
+  {
+   "answer": "Empire of Trebizond",
+   "aliases": [
+    "Trebizond"
+   ],
+   "tier": 6,
+   "lore": "A Byzantine breakaway on the Black Sea that outlived Constantinople, falling to the Ottomans only in 1461."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Kingdom",
+   "aliases": [
+    "Country",
+    "Nation",
+    "Colony",
+    "Colonies",
+    "Dynasty",
+    "Republic",
+    "Emperor"
+   ],
+   "reason": "Which empire? The deep wants it by name."
+  },
+  {
+   "answer": "Empire State Building",
+   "aliases": [
+    "Empire Strikes Back",
+    "Boardwalk Empire",
+    "Empire magazine"
+   ],
+   "reason": "That is only a namesake. Which real empire?"
+  }
+ ],
+ "section": "World"
+}

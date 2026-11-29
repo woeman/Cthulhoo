@@ -1,0 +1,621 @@
+{
+ "id": "languages-two-letter-words",
+ "text": "Give a two-letter word that is allowed in Scrabble.",
+ "category": "language",
+ "flavor": "Some words are very small. Small enough to slip through a crack and down into the dark.",
+ "rules": "Any two-letter word allowed in Collins Scrabble Words or the NASPA Word List. Abbreviations and names don't count unless those lists take them, as they do OK, and spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Am",
+   "tier": 1
+  },
+  {
+   "answer": "An",
+   "tier": 1
+  },
+  {
+   "answer": "As",
+   "tier": 1
+  },
+  {
+   "answer": "At",
+   "tier": 1
+  },
+  {
+   "answer": "Be",
+   "tier": 1
+  },
+  {
+   "answer": "By",
+   "tier": 1
+  },
+  {
+   "answer": "Do",
+   "tier": 1
+  },
+  {
+   "answer": "Go",
+   "tier": 1
+  },
+  {
+   "answer": "He",
+   "tier": 1
+  },
+  {
+   "answer": "If",
+   "tier": 1
+  },
+  {
+   "answer": "In",
+   "tier": 1
+  },
+  {
+   "answer": "Is",
+   "tier": 1
+  },
+  {
+   "answer": "It",
+   "tier": 1
+  },
+  {
+   "answer": "Me",
+   "tier": 1
+  },
+  {
+   "answer": "My",
+   "tier": 1
+  },
+  {
+   "answer": "No",
+   "tier": 1
+  },
+  {
+   "answer": "Of",
+   "tier": 1
+  },
+  {
+   "answer": "On",
+   "tier": 1
+  },
+  {
+   "answer": "Or",
+   "tier": 1
+  },
+  {
+   "answer": "So",
+   "tier": 1
+  },
+  {
+   "answer": "To",
+   "tier": 1
+  },
+  {
+   "answer": "Up",
+   "tier": 1
+  },
+  {
+   "answer": "Us",
+   "tier": 1
+  },
+  {
+   "answer": "We",
+   "tier": 1
+  },
+  {
+   "answer": "Ah",
+   "tier": 2
+  },
+  {
+   "answer": "Ax",
+   "tier": 2
+  },
+  {
+   "answer": "Ad",
+   "tier": 2
+  },
+  {
+   "answer": "Ab",
+   "tier": 2
+  },
+  {
+   "answer": "Ex",
+   "tier": 2
+  },
+  {
+   "answer": "Ha",
+   "tier": 2
+  },
+  {
+   "answer": "Hi",
+   "tier": 2
+  },
+  {
+   "answer": "Id",
+   "tier": 2
+  },
+  {
+   "answer": "La",
+   "tier": 2
+  },
+  {
+   "answer": "Lo",
+   "tier": 2
+  },
+  {
+   "answer": "Ma",
+   "tier": 2
+  },
+  {
+   "answer": "Oh",
+   "tier": 2
+  },
+  {
+   "answer": "Oi",
+   "tier": 2
+  },
+  {
+   "answer": "OK",
+   "tier": 2,
+   "lore": "First recorded in Boston in 1839, as a joke abbreviation of 'oll korrect'. Collins only let it in in 2019."
+  },
+  {
+   "answer": "Ow",
+   "tier": 2
+  },
+  {
+   "answer": "Ox",
+   "tier": 2
+  },
+  {
+   "answer": "Pa",
+   "tier": 2
+  },
+  {
+   "answer": "Pi",
+   "tier": 2
+  },
+  {
+   "answer": "Ta",
+   "tier": 2
+  },
+  {
+   "answer": "Uh",
+   "tier": 2
+  },
+  {
+   "answer": "Um",
+   "tier": 2
+  },
+  {
+   "answer": "Ya",
+   "tier": 2
+  },
+  {
+   "answer": "Ye",
+   "tier": 2
+  },
+  {
+   "answer": "Yo",
+   "tier": 2
+  },
+  {
+   "answer": "Ay",
+   "tier": 2
+  },
+  {
+   "answer": "Aw",
+   "tier": 2
+  },
+  {
+   "answer": "Eh",
+   "tier": 2
+  },
+  {
+   "answer": "Er",
+   "tier": 2
+  },
+  {
+   "answer": "Ew",
+   "tier": 2
+  },
+  {
+   "answer": "Aa",
+   "tier": 3,
+   "lore": "Rough, jagged lava, from Hawaiian. The smooth, ropy kind is pahoehoe."
+  },
+  {
+   "answer": "Ai",
+   "tier": 3,
+   "lore": "The three-toed sloth, said to be named after its cry."
+  },
+  {
+   "answer": "Bi",
+   "tier": 3
+  },
+  {
+   "answer": "Bo",
+   "tier": 3
+  },
+  {
+   "answer": "Da",
+   "tier": 3
+  },
+  {
+   "answer": "El",
+   "tier": 3
+  },
+  {
+   "answer": "Em",
+   "tier": 3
+  },
+  {
+   "answer": "En",
+   "tier": 3
+  },
+  {
+   "answer": "Es",
+   "tier": 3
+  },
+  {
+   "answer": "Ef",
+   "tier": 3
+  },
+  {
+   "answer": "Ed",
+   "tier": 3
+  },
+  {
+   "answer": "Fa",
+   "tier": 3
+  },
+  {
+   "answer": "Gi",
+   "tier": 3
+  },
+  {
+   "answer": "Hm",
+   "tier": 3
+  },
+  {
+   "answer": "Ho",
+   "tier": 3
+  },
+  {
+   "answer": "Ja",
+   "tier": 3
+  },
+  {
+   "answer": "Jo",
+   "tier": 3
+  },
+  {
+   "answer": "Mi",
+   "tier": 3
+  },
+  {
+   "answer": "Mm",
+   "tier": 3
+  },
+  {
+   "answer": "Mo",
+   "tier": 3
+  },
+  {
+   "answer": "Mu",
+   "tier": 3
+  },
+  {
+   "answer": "Na",
+   "tier": 3
+  },
+  {
+   "answer": "Nu",
+   "tier": 3
+  },
+  {
+   "answer": "Om",
+   "tier": 3
+  },
+  {
+   "answer": "Op",
+   "tier": 3
+  },
+  {
+   "answer": "Oy",
+   "tier": 3
+  },
+  {
+   "answer": "Po",
+   "tier": 3
+  },
+  {
+   "answer": "Qi",
+   "tier": 3,
+   "lore": "The life force of Chinese thought, and the best-known way to play a Q without a U."
+  },
+  {
+   "answer": "Re",
+   "tier": 3
+  },
+  {
+   "answer": "Sh",
+   "tier": 3
+  },
+  {
+   "answer": "Si",
+   "tier": 3
+  },
+  {
+   "answer": "Te",
+   "tier": 3
+  },
+  {
+   "answer": "Ti",
+   "tier": 3
+  },
+  {
+   "answer": "Un",
+   "tier": 3
+  },
+  {
+   "answer": "Xi",
+   "tier": 3,
+   "lore": "A Greek letter, and a handy home for an X."
+  },
+  {
+   "answer": "Za",
+   "tier": 3,
+   "lore": "American slang for pizza, and a Scrabble favourite."
+  },
+  {
+   "answer": "Ag",
+   "tier": 3
+  },
+  {
+   "answer": "Ar",
+   "tier": 3
+  },
+  {
+   "answer": "Ae",
+   "tier": 4
+  },
+  {
+   "answer": "Al",
+   "tier": 4
+  },
+  {
+   "answer": "Ba",
+   "tier": 4
+  },
+  {
+   "answer": "De",
+   "tier": 4
+  },
+  {
+   "answer": "Ee",
+   "tier": 4,
+   "lore": "Scots for an eye. The plural is een."
+  },
+  {
+   "answer": "Fe",
+   "tier": 4
+  },
+  {
+   "answer": "Ka",
+   "tier": 4
+  },
+  {
+   "answer": "Ki",
+   "tier": 4
+  },
+  {
+   "answer": "Li",
+   "tier": 4
+  },
+  {
+   "answer": "Ne",
+   "tier": 4
+  },
+  {
+   "answer": "Od",
+   "tier": 4
+  },
+  {
+   "answer": "Oe",
+   "tier": 4
+  },
+  {
+   "answer": "Os",
+   "tier": 4
+  },
+  {
+   "answer": "Pe",
+   "tier": 4
+  },
+  {
+   "answer": "St",
+   "tier": 4
+  },
+  {
+   "answer": "Ur",
+   "tier": 4
+  },
+  {
+   "answer": "Ut",
+   "tier": 4
+  },
+  {
+   "answer": "Wo",
+   "tier": 4
+  },
+  {
+   "answer": "Xu",
+   "tier": 4
+  },
+  {
+   "answer": "Ze",
+   "tier": 4
+  },
+  {
+   "answer": "Zo",
+   "tier": 4
+  },
+  {
+   "answer": "Oo",
+   "tier": 4,
+   "lore": "Scots for wool."
+  },
+  {
+   "answer": "Di",
+   "tier": 5
+  },
+  {
+   "answer": "Ea",
+   "tier": 5,
+   "lore": "An old word for a river."
+  },
+  {
+   "answer": "Et",
+   "tier": 5,
+   "lore": "A dialect form of 'ate', as in 'we et our tea'. Collins and the North American list both allow it."
+  },
+  {
+   "answer": "Fy",
+   "tier": 5
+  },
+  {
+   "answer": "Io",
+   "tier": 5,
+   "lore": "A cry of triumph in ancient Greece."
+  },
+  {
+   "answer": "Ko",
+   "tier": 5,
+   "lore": "A Maori digging stick."
+  },
+  {
+   "answer": "Ky",
+   "tier": 5
+  },
+  {
+   "answer": "Ny",
+   "tier": 5
+  },
+  {
+   "answer": "Ob",
+   "tier": 5
+  },
+  {
+   "answer": "Ou",
+   "tier": 5,
+   "lore": "South African slang for a man, a bloke."
+  },
+  {
+   "answer": "Ug",
+   "tier": 5
+  },
+  {
+   "answer": "Ch",
+   "tier": 6,
+   "lore": "Old West Country dialect for 'I'. In King Lear, Edgar says 'chill not let go', meaning I will not."
+  },
+  {
+   "answer": "Gu",
+   "tier": 6,
+   "lore": "A kind of fiddle once played in Shetland. It can also be spelt gju."
+  },
+  {
+   "answer": "Yu",
+   "tier": 6,
+   "lore": "Precious jade."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "TV",
+   "aliases": [
+    "PC",
+    "UK",
+    "EU",
+    "DJ",
+    "IQ",
+    "CD",
+    "GP",
+    "MP",
+    "PM",
+    "PR",
+    "PS",
+    "VR",
+    "BC",
+    "CV",
+    "DC",
+    "FM",
+    "GB",
+    "HQ",
+    "OJ",
+    "PH",
+    "RV",
+    "UV",
+    "VP",
+    "XL",
+    "OZ",
+    "CO",
+    "MR",
+    "MS",
+    "DR",
+    "VS",
+    "ML",
+    "KG",
+    "KM",
+    "CM",
+    "LB",
+    "AC",
+    "DM",
+    "TB",
+    "NB",
+    "HR"
+   ],
+   "reason": "An abbreviation, and Scrabble doesn't allow those."
+  },
+  {
+   "answer": "CU",
+   "aliases": [
+    "ZN",
+    "PB",
+    "SN",
+    "HG",
+    "MG",
+    "CA",
+    "KR",
+    "AU"
+   ],
+   "reason": "A chemical symbol, not a word."
+  },
+  {
+   "answer": "LE",
+   "aliases": [
+    "IL",
+    "DU",
+    "TU",
+    "JE",
+    "NI",
+    "SE",
+    "SU"
+   ],
+   "reason": "French, not English, so not allowed."
+  },
+  {
+   "answer": "XO",
+   "reason": "Hugs and kisses, but not a word Scrabble knows."
+  },
+  {
+   "answer": "I",
+   "aliases": [
+    "O"
+   ],
+   "reason": "One letter. The question wants two."
+  }
+ ],
+ "section": "Word play"
+}

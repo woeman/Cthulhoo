@@ -1,0 +1,580 @@
+{
+ "id": "history-soviet-republics",
+ "text": "Name a republic of the Soviet Union.",
+ "category": "history",
+ "flavor": "Fifteen republics went into the dark in 1991. The deep remembers a few that vanished long before.",
+ "rules": "Any union republic of the USSR, by its Soviet or modern name. Former union republics count too.",
+ "answers": [
+  {
+   "answer": "Russia",
+   "aliases": [
+    "Russian SFSR",
+    "RSFSR",
+    "Russian Soviet Federative Socialist Republic",
+    "Russian Federation",
+    "Rossiya",
+    "Russian SSR",
+    "Russian Republic",
+    "Russian Soviet Republic",
+    "Russian Soviet Federated Socialist Republic",
+    "Soviet Russia",
+    "Russia SSR",
+    "Rusha",
+    "Roosia"
+   ],
+   "tier": 1,
+   "lore": "The biggest of the fifteen, with about half the Soviet population and three-quarters of its land."
+  },
+  {
+   "answer": "Ukraine",
+   "aliases": [
+    "Ukrainian SSR",
+    "Ukrainian Soviet Socialist Republic",
+    "Ukraina",
+    "Ukrainian Republic",
+    "Ukrainian Socialist Soviet Republic",
+    "UkrSSR",
+    "Soviet Ukraine",
+    "Ukraine SSR",
+    "Ukrainian Soviet Republic",
+    "Yukrain",
+    "Youkraine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Belarus",
+   "aliases": [
+    "Byelorussia",
+    "Belorussia",
+    "Byelorussian SSR",
+    "Belarusian SSR",
+    "White Russia",
+    "Byelorussian Soviet Socialist Republic",
+    "Belarusian Soviet Socialist Republic",
+    "Belorussian SSR",
+    "Byelorussian Socialist Soviet Republic",
+    "BSSR",
+    "Belarussia",
+    "Bielorussia",
+    "Belorus",
+    "Byelarus",
+    "Belarusian Republic",
+    "Soviet Belarus",
+    "Soviet Byelorussia",
+    "Belarus SSR",
+    "Byelorussian Republic",
+    "Belorussian Soviet Socialist Republic",
+    "Belaroos",
+    "Bellaroos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kazakhstan",
+   "aliases": [
+    "Kazakh SSR",
+    "Kazakstan",
+    "Kazakh Soviet Socialist Republic",
+    "Kazakh",
+    "Qazaqstan",
+    "Kazakhstan SSR",
+    "Kazak SSR",
+    "Kazakh Republic",
+    "Soviet Kazakhstan",
+    "Kazakhskaya SSR",
+    "Kazakh Soviet Republic",
+    "Kazakstan SSR"
+   ],
+   "tier": 2,
+   "lore": "Home of Baikonur, where Sputnik and Yuri Gagarin were launched.",
+   "lenient": [
+    {
+     "said": [
+      "Kazakh"
+     ],
+     "line": "That is the people, not the republic. The deep has added the rest of the name for you. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Georgia",
+   "aliases": [
+    "Georgian SSR",
+    "Georgian Soviet Socialist Republic",
+    "Sakartvelo",
+    "Georgian Republic",
+    "Gruzia",
+    "Gruziya",
+    "Soviet Georgia",
+    "Georgia SSR",
+    "Georgian Soviet Republic",
+    "Jorgia",
+    "Jorja"
+   ],
+   "tier": 2,
+   "lore": "Stalin's birthplace."
+  },
+  {
+   "answer": "Lithuania",
+   "aliases": [
+    "Lithuanian SSR",
+    "Lithuanian Soviet Socialist Republic",
+    "Lietuva",
+    "Lithuania SSR",
+    "Lithuanian Republic",
+    "Soviet Lithuania",
+    "Lithuanian Soviet Republic"
+   ],
+   "tier": 2,
+   "lore": "The first republic to declare independence, in March 1990."
+  },
+  {
+   "answer": "Latvia",
+   "aliases": [
+    "Latvian SSR",
+    "Latvian Soviet Socialist Republic",
+    "Latvija",
+    "Latvia SSR",
+    "Latvian Republic",
+    "Soviet Latvia",
+    "Latvian Soviet Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Estonia",
+   "aliases": [
+    "Estonian SSR",
+    "Estonian Soviet Socialist Republic",
+    "Eesti",
+    "Esthonia",
+    "Estonia SSR",
+    "Estonian Republic",
+    "Soviet Estonia",
+    "Estonian Soviet Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armenia",
+   "aliases": [
+    "Armenian SSR",
+    "Armenian Soviet Socialist Republic",
+    "Hayastan",
+    "Armenia SSR",
+    "Armenian Republic",
+    "Soviet Armenia",
+    "Armenian Soviet Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uzbekistan",
+   "aliases": [
+    "Uzbek SSR",
+    "Uzbek Soviet Socialist Republic",
+    "Uzbek",
+    "Uzbekistan SSR",
+    "O'zbekiston",
+    "Uzbek Republic",
+    "Soviet Uzbekistan",
+    "Uzbek Soviet Republic"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Uzbek"
+     ],
+     "line": "That is the people, not the republic. The deep has added the rest of the name for you. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Azerbaijan",
+   "aliases": [
+    "Azerbaijan SSR",
+    "Azerbaijani SSR",
+    "Azerbaijan Soviet Socialist Republic",
+    "Azerbaidzhan",
+    "Azerbaidzhan SSR",
+    "Azərbaycan",
+    "Azerbaycan",
+    "Azerbaijani Republic",
+    "Azerbaidjan",
+    "Soviet Azerbaijan",
+    "Azerbaijan Republic",
+    "Azerbaijani Soviet Socialist Republic",
+    "Azerbaijan Soviet Republic",
+    "Azabajan",
+    "Azabijan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moldova",
+   "aliases": [
+    "Moldavia",
+    "Moldavian SSR",
+    "Moldavian Soviet Socialist Republic",
+    "Soviet Moldavia",
+    "Soviet Moldova",
+    "Moldavian Republic",
+    "Moldova SSR",
+    "Moldavia SSR",
+    "Moldovia",
+    "Moldovan SSR",
+    "Moldavian Soviet Republic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turkmenistan",
+   "aliases": [
+    "Turkmen SSR",
+    "Turkmenia",
+    "Turkmen Soviet Socialist Republic",
+    "Turkmen",
+    "Turkmenistan SSR",
+    "Turkmeniya",
+    "Turkmen Republic",
+    "Soviet Turkmenistan",
+    "Turkmenia SSR",
+    "Turkmen Soviet Republic"
+   ],
+   "tier": 3,
+   "lore": "Home of the Darvaza gas crater, which has burned for decades. Locals call it the Door to Hell.",
+   "lenient": [
+    {
+     "said": [
+      "Turkmen"
+     ],
+     "line": "That is the people, not the republic. The deep has added the rest of the name for you. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Tajikistan",
+   "aliases": [
+    "Tajik SSR",
+    "Tadzhikistan",
+    "Tajik Soviet Socialist Republic",
+    "Tadzhik SSR",
+    "Tadzhikistan SSR",
+    "Tajik",
+    "Tadjikistan",
+    "Tojikiston",
+    "Tajikistan SSR",
+    "Tadjik SSR",
+    "Tajik Republic",
+    "Tadzhik",
+    "Tajikstan",
+    "Soviet Tajikistan",
+    "Tadzhik Soviet Socialist Republic",
+    "Tajik Soviet Republic"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Tajik",
+      "Tadzhik"
+     ],
+     "line": "That is the people, not the republic. The deep has added the rest of the name for you. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kyrgyzstan",
+   "aliases": [
+    "Kirghizia",
+    "Kirghiz SSR",
+    "Kyrgyz SSR",
+    "Kirgizia",
+    "Kyrgyz Republic",
+    "Kirghiz Soviet Socialist Republic",
+    "Kyrgyz Soviet Socialist Republic",
+    "Kyrgyz",
+    "Kirghiz",
+    "Kirgiz",
+    "Kirghizstan",
+    "Kirgizstan",
+    "Kyrgyzstan SSR",
+    "Kirgiziya",
+    "Kirghiziya",
+    "Kyrgyzia",
+    "Kirgiz SSR",
+    "Soviet Kirghizia",
+    "Soviet Kyrgyzstan",
+    "Kirghizia SSR",
+    "Kyrgyz Soviet Republic",
+    "Kirghiz Soviet Republic"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Kyrgyz",
+      "Kirghiz",
+      "Kirgiz"
+     ],
+     "line": "That is the people, not the republic. The deep has added the rest of the name for you. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Karelo-Finnish SSR",
+   "aliases": [
+    "Karelo-Finnish Soviet Socialist Republic",
+    "Karelia",
+    "Karelian SSR",
+    "Karelo-Finnish Republic",
+    "Karelo-Finnish",
+    "KFSSR",
+    "Karelo-Finnish Soviet Republic"
+   ],
+   "tier": 6,
+   "lore": "The sixteenth union republic, from 1940 to 1956, before it was quietly folded back into Russia."
+  },
+  {
+   "answer": "Transcaucasian SFSR",
+   "aliases": [
+    "Transcaucasia",
+    "Transcaucasian Federation",
+    "Transcaucasian Socialist Federative Soviet Republic",
+    "TSFSR",
+    "Transcaucasian Soviet Federative Socialist Republic",
+    "Transcaucasian Republic",
+    "ZSFSR",
+    "Transcaucasian SSR",
+    "Transcaucasus",
+    "Transcaucasian Socialist Federative Republic"
+   ],
+   "tier": 6,
+   "lore": "One of the four republics that founded the USSR in 1922, split into Georgia, Armenia and Azerbaijan in 1936."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Poland",
+   "aliases": [
+    "East Germany",
+    "Hungary",
+    "Czechoslovakia",
+    "Romania",
+    "Albania"
+   ],
+   "reason": "A Soviet ally in the Warsaw Pact, never part of the USSR."
+  },
+  {
+   "answer": "Bulgaria",
+   "reason": "Its leader twice offered to join the USSR, earning it the nickname of the sixteenth republic. Moscow declined."
+  },
+  {
+   "answer": "Mongolia",
+   "reason": "A loyal Soviet satellite, but never part of the USSR."
+  },
+  {
+   "answer": "Finland",
+   "reason": "Part of the Russian Empire until 1917. Never Soviet."
+  },
+  {
+   "answer": "Yugoslavia",
+   "aliases": [
+    "Serbia",
+    "Slovenia",
+    "Croatia",
+    "Bosnia",
+    "Bosnia and Herzegovina",
+    "Montenegro",
+    "Macedonia",
+    "North Macedonia",
+    "Kosovo"
+   ],
+   "reason": "Communist, but defiantly independent of Moscow."
+  },
+  {
+   "answer": "Cuba",
+   "aliases": [
+    "North Korea",
+    "Vietnam",
+    "China",
+    "Laos",
+    "Angola",
+    "South Yemen"
+   ],
+   "reason": "A Soviet ally, never a republic of the USSR."
+  },
+  {
+   "answer": "Afghanistan",
+   "reason": "Invaded by the USSR in 1979, never part of it."
+  },
+  {
+   "answer": "Chechnya",
+   "aliases": [
+    "Chechen-Ingush ASSR",
+    "Tatarstan",
+    "Bashkortostan",
+    "Dagestan",
+    "Yakutia",
+    "Crimea",
+    "Abkhazia",
+    "South Ossetia",
+    "Adjara",
+    "Nakhchivan",
+    "Karakalpakstan",
+    "Volga German Republic",
+    "Jewish Autonomous Oblast",
+    "Birobidzhan",
+    "Nagorno-Karabakh",
+    "Karabakh",
+    "Artsakh",
+    "Kalmykia",
+    "Buryatia",
+    "Komi",
+    "North Ossetia",
+    "Ingushetia",
+    "Kabardino-Balkaria",
+    "Gorno-Badakhshan",
+    "Tatar ASSR",
+    "Bashkir ASSR",
+    "Crimean ASSR",
+    "Yakut ASSR",
+    "Abkhaz ASSR",
+    "Adjarian ASSR",
+    "Karakalpak ASSR",
+    "Nakhichevan ASSR",
+    "Kalmyk ASSR",
+    "Chuvashia",
+    "Udmurtia"
+   ],
+   "reason": "Part of a union republic, never one itself."
+  },
+  {
+   "answer": "Transnistria",
+   "reason": "A breakaway strip of land, born as the USSR collapsed. Never a union republic."
+  },
+  {
+   "answer": "Siberia",
+   "aliases": [
+    "Chukotka",
+    "Kamchatka",
+    "Kaliningrad"
+   ],
+   "reason": "A region of Russia, not a republic."
+  },
+  {
+   "answer": "Tuva",
+   "aliases": [
+    "Tannu Tuva"
+   ],
+   "reason": "An independent state until the USSR annexed it in 1944, then a region inside Russia."
+  },
+  {
+   "answer": "Prussia",
+   "aliases": [
+    "East Prussia"
+   ],
+   "reason": "A German state, abolished in 1947. Only a slice of it became Soviet, as Kaliningrad."
+  },
+  {
+   "answer": "Turkestan",
+   "aliases": [
+    "Turkestan ASSR"
+   ],
+   "reason": "A Soviet autonomous republic of the 1920s, later carved up into the Central Asian republics."
+  },
+  {
+   "answer": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "CCCP",
+    "Union of Soviet Socialist Republics"
+   ],
+   "reason": "That is the whole union. Name one of its republics."
+  },
+  {
+   "answer": "Bukhara",
+   "aliases": [
+    "Bukharan People's Soviet Republic",
+    "Bukharan SSR",
+    "Bukharan Republic",
+    "Khorezm",
+    "Khiva",
+    "Khorezm People's Soviet Republic",
+    "Khorezm SSR",
+    "Khwarazm"
+   ],
+   "reason": "A people's republic of the 1920s, tied to Moscow by treaty, then carved up among the Central Asian republics."
+  },
+  {
+   "answer": "Far Eastern Republic",
+   "reason": "A buffer state of 1920 to 1922, swallowed by Soviet Russia before the USSR was formed."
+  },
+  {
+   "answer": "Bessarabia",
+   "reason": "A historic region, carved up when the Soviets annexed it in 1940."
+  },
+  {
+   "answer": "Moscow",
+   "aliases": [
+    "Leningrad",
+    "St Petersburg",
+    "Stalingrad",
+    "Volgograd",
+    "Kiev",
+    "Kyiv",
+    "Minsk",
+    "Tashkent",
+    "Tbilisi",
+    "Baku",
+    "Yerevan",
+    "Riga",
+    "Tallinn",
+    "Vilnius",
+    "Chisinau",
+    "Kishinev",
+    "Almaty",
+    "Alma-Ata",
+    "Bishkek",
+    "Frunze",
+    "Dushanbe",
+    "Stalinabad",
+    "Ashgabat",
+    "Ashkhabad",
+    "Chernobyl",
+    "Odessa",
+    "Sevastopol"
+   ],
+   "reason": "A city, not a republic."
+  },
+  {
+   "answer": "Warsaw Pact",
+   "aliases": [
+    "Eastern Bloc",
+    "Iron Curtain",
+    "Comecon"
+   ],
+   "reason": "An alliance of Soviet satellites, not a republic."
+  },
+  {
+   "answer": "The Stans",
+   "aliases": [
+    "The five Stans",
+    "Central Asia",
+    "Central Asian republics"
+   ],
+   "reason": "Five republics answer to that. Name one."
+  },
+  {
+   "answer": "The Baltics",
+   "aliases": [
+    "Baltic states",
+    "Baltic republics"
+   ],
+   "reason": "Three republics share that shore. Name one."
+  }
+ ],
+ "section": "World"
+}

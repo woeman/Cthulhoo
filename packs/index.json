@@ -69,8 +69,8 @@
    "order": 6,
    "asOf": "2026-11-28",
    "file": "geography.json",
-   "prompts": 23,
-   "answers": 3609
+   "prompts": 30,
+   "answers": 4055
   },
   {
    "id": "languages",
@@ -81,8 +81,8 @@
    "order": 7,
    "asOf": "2026-11-28",
    "file": "languages.json",
-   "prompts": 19,
-   "answers": 4099
+   "prompts": 30,
+   "answers": 6684
   },
   {
    "id": "history",
@@ -93,8 +93,8 @@
    "order": 8,
    "asOf": "2026-11-28",
    "file": "history.json",
-   "prompts": 14,
-   "answers": 4031
+   "prompts": 30,
+   "answers": 7364
   },
   {
    "id": "accounting",

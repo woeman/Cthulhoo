@@ -1,0 +1,1669 @@
+{
+ "id": "languages-q-without-u",
+ "text": "Name a word with a Q that isn't followed by a U.",
+ "category": "language",
+ "flavor": "Down here the Q goes on alone. Its faithful U was lost somewhere in the dark.",
+ "rules": "Any word or name, from qwerty to Qatar, with a Q that has no U straight after it. Initials like IQ and the letter on its own don't count, and spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Qatar",
+   "aliases": [
+    "State of Qatar",
+    "Qatar Airways"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iraq",
+   "aliases": [
+    "Republic of Iraq"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iraqi",
+   "aliases": [
+    "Iraqis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Qatari",
+   "aliases": [
+    "Qataris"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Qi",
+   "aliases": [
+    "Qis"
+   ],
+   "tier": 1,
+   "lore": "The life force of Chinese tradition, and one of the most useful words in Scrabble."
+  },
+  {
+   "answer": "Qwerty",
+   "aliases": [
+    "Qwertys",
+    "Qwerties",
+    "Qwerty keyboard"
+   ],
+   "tier": 1,
+   "lore": "Named after the first six letters on the top row of the typewriter keyboard laid out in the 1870s."
+  },
+  {
+   "answer": "Qantas",
+   "aliases": [
+    "Qantas Airways"
+   ],
+   "tier": 1,
+   "lore": "Began in 1920 as Queensland and Northern Territory Aerial Services, which is where the letters came from."
+  },
+  {
+   "answer": "Burqa",
+   "aliases": [
+    "Burqas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Niqab",
+   "aliases": [
+    "Niqabs",
+    "Niqaab",
+    "Niqaabs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qat",
+   "aliases": [
+    "Qats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nasdaq",
+   "tier": 2
+  },
+  {
+   "answer": "Al-Qaeda",
+   "aliases": [
+    "Al-Qaida",
+    "Qaeda",
+    "Qaida"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qing",
+   "aliases": [
+    "Qing dynasty",
+    "Qings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qin",
+   "aliases": [
+    "Qin dynasty",
+    "Qins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qigong",
+   "aliases": [
+    "Qigongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Souq",
+   "aliases": [
+    "Souqs",
+    "Suq",
+    "Suqs",
+    "Sooq",
+    "Soq"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Q-tip",
+   "aliases": [
+    "Q-tips"
+   ],
+   "tier": 2,
+   "lore": "The Q stood for 'quality', according to its makers."
+  },
+  {
+   "answer": "Shaq",
+   "aliases": [
+    "Shaq O'Neal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sadiq",
+   "aliases": [
+    "Sadiq Khan"
+   ],
+   "tier": 2,
+   "lore": "Sadiq Khan became Mayor of London in 2016. His first name means 'truthful' in Arabic."
+  },
+  {
+   "answer": "Qaddafi",
+   "aliases": [
+    "Qadhafi",
+    "Qathafi",
+    "Qadafi",
+    "Muammar Qaddafi",
+    "Muammar al-Qaddafi",
+    "Colonel Qaddafi",
+    "Al-Qaddafi",
+    "Muammar el-Qaddafi",
+    "El-Qaddafi",
+    "Moammar Qaddafi",
+    "Moammar al-Qaddafi",
+    "Muammar Qadhafi",
+    "Muammar al-Qadhafi",
+    "Muammar Qadafi",
+    "Qadhdhafi",
+    "Al-Qadhafi",
+    "Qaddhafi",
+    "Qadaffi",
+    "Colonel Qadhafi"
+   ],
+   "tier": 2,
+   "lore": "Libya's ruler for 42 years, whose name has been spelled in English in dozens of different ways."
+  },
+  {
+   "answer": "Chongqing",
+   "tier": 2
+  },
+  {
+   "answer": "Qashqai",
+   "aliases": [
+    "Nissan Qashqai",
+    "Qashqais"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qabalah",
+   "aliases": [
+    "Qabala",
+    "Qabbala",
+    "Qabbalah",
+    "Qabalahs",
+    "Qabalas",
+    "Qabalism",
+    "Qabalisms",
+    "Qabalist",
+    "Qabalists",
+    "Qabalistic"
+   ],
+   "tier": 3,
+   "lore": "The spelling favoured by the Victorian occultists of the Golden Dawn for their magical take on Kabbalah."
+  },
+  {
+   "answer": "Qawwali",
+   "aliases": [
+    "Qawwalis"
+   ],
+   "tier": 3,
+   "lore": "Sufi devotional music, carried to the world by the singer Nusrat Fateh Ali Khan."
+  },
+  {
+   "answer": "Qanat",
+   "aliases": [
+    "Qanats"
+   ],
+   "tier": 3,
+   "lore": "An underground channel that carries water across the desert. Some in Iran are well over 2,000 years old."
+  },
+  {
+   "answer": "Qadi",
+   "aliases": [
+    "Qadis",
+    "Qadhi",
+    "Qazi",
+    "Qaadi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qibla",
+   "aliases": [
+    "Qiblas",
+    "Qiblah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qipao",
+   "aliases": [
+    "Qipaos"
+   ],
+   "tier": 3,
+   "lore": "The high-collared Chinese dress also known as the cheongsam."
+  },
+  {
+   "answer": "Faqir",
+   "aliases": [
+    "Faqirs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sheqel",
+   "aliases": [
+    "Sheqels",
+    "Sheqalim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tranq",
+   "aliases": [
+    "Tranqs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coq au vin",
+   "tier": 3
+  },
+  {
+   "answer": "Tariq",
+   "aliases": [
+    "Tariq Ali",
+    "Tariq Aziz",
+    "Tariq Ramadan",
+    "Tariq ibn Ziyad",
+    "Tariq bin Ziyad",
+    "Tariq Lamptey",
+    "Haitham bin Tariq"
+   ],
+   "tier": 3,
+   "lore": "Gibraltar is named after Tariq ibn Ziyad, who landed there in 711: Jabal Tariq, Tariq's mountain."
+  },
+  {
+   "answer": "Iqbal",
+   "aliases": [
+    "Allama Iqbal",
+    "Muhammad Iqbal",
+    "Iqbal Masih",
+    "Iqbal Qasim",
+    "Mohammad Iqbal",
+    "Tamim Iqbal",
+    "Asif Iqbal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qingdao",
+   "tier": 3
+  },
+  {
+   "answer": "Qinghai",
+   "tier": 3
+  },
+  {
+   "answer": "Qom",
+   "tier": 3
+  },
+  {
+   "answer": "Aqaba",
+   "aliases": [
+    "Gulf of Aqaba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iqaluit",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Aqsa",
+   "aliases": [
+    "Aqsa",
+    "Al-Aqsa Mosque",
+    "Aqsa Mosque",
+    "Masjid al-Aqsa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "QinetiQ",
+   "tier": 3,
+   "lore": "A British defence technology firm, spun out of the Ministry of Defence's research labs in 2001."
+  },
+  {
+   "answer": "Inzamam-ul-Haq",
+   "tier": 3
+  },
+  {
+   "answer": "Waqar Younis",
+   "aliases": [
+    "Waqar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saqlain Mushtaq",
+   "aliases": [
+    "Saqlain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mushtaq Ahmed",
+   "aliases": [
+    "Mushtaq",
+    "Mushtaq Mohammad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abdul Qadir",
+   "aliases": [
+    "Qadir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qasem Soleimani",
+   "aliases": [
+    "Qasem",
+    "Qassem Soleimani",
+    "Qassem",
+    "Qasim Soleimani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haqqani",
+   "aliases": [
+    "Haqqani network"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qassam",
+   "aliases": [
+    "Qassam rocket",
+    "Qassam Brigades",
+    "Izz ad-Din al-Qassam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qin Shi Huang",
+   "aliases": [
+    "Qin Shi Huangdi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qameez",
+   "aliases": [
+    "Qameezes",
+    "Shalwar qameez",
+    "Salwar qameez",
+    "Shalwar qameezes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raqqa",
+   "aliases": [
+    "Raqqah",
+    "Ar-Raqqa",
+    "Ar-Raqqah",
+    "Al-Raqqa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saqqara",
+   "aliases": [
+    "Saqqarah"
+   ],
+   "tier": 3,
+   "lore": "The burial ground of ancient Memphis, home of Djoser's Step Pyramid, the oldest of Egypt's pyramids."
+  },
+  {
+   "answer": "Xherdan Shaqiri",
+   "aliases": [
+    "Shaqiri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Le Coq Sportif",
+   "tier": 3
+  },
+  {
+   "answer": "QAnon",
+   "tier": 3
+  },
+  {
+   "answer": "Qaid",
+   "aliases": [
+    "Qaids"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qindar",
+   "aliases": [
+    "Qindars",
+    "Qindarka",
+    "Qintar",
+    "Qintars",
+    "Qintarka"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qoph",
+   "aliases": [
+    "Qophs",
+    "Qof"
+   ],
+   "tier": 4,
+   "lore": "A Hebrew letter. Its Phoenician ancestor is where the Roman Q came from."
+  },
+  {
+   "answer": "Talaq",
+   "aliases": [
+    "Talaqs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Waqf",
+   "aliases": [
+    "Waqfs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Umiaq",
+   "aliases": [
+    "Umiaqs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cinq",
+   "aliases": [
+    "Cinqs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fiqh",
+   "aliases": [
+    "Fiqhs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qiviut",
+   "aliases": [
+    "Qiviuts"
+   ],
+   "tier": 4,
+   "lore": "The soft under-wool of the musk ox, said to be far warmer than sheep's wool."
+  },
+  {
+   "answer": "Qasida",
+   "aliases": [
+    "Qasidas",
+    "Qasidah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mbaqanga",
+   "aliases": [
+    "Mbaqangas"
+   ],
+   "tier": 4,
+   "lore": "A style of South African township music. Paul Simon's Graceland drew on it."
+  },
+  {
+   "answer": "Yaqona",
+   "aliases": [
+    "Yaqonas"
+   ],
+   "tier": 4,
+   "lore": "The Fijian name for kava, the peppery root drink shared at ceremonies."
+  },
+  {
+   "answer": "Qanun",
+   "aliases": [
+    "Qanuns"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qawwal",
+   "aliases": [
+    "Qawwals"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yangqin",
+   "tier": 4
+  },
+  {
+   "answer": "Coq",
+   "tier": 4
+  },
+  {
+   "answer": "Qianlong",
+   "aliases": [
+    "Qianlong Emperor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qi Baishi",
+   "tier": 4
+  },
+  {
+   "answer": "Qiu Jin",
+   "tier": 4
+  },
+  {
+   "answer": "Muqtada al-Sadr",
+   "aliases": [
+    "Muqtada",
+    "Moqtada al-Sadr",
+    "Moqtada",
+    "Moqtada Sadr",
+    "Muqtada Sadr"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ishaq Dar",
+   "aliases": [
+    "Ishaq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saqib Mahmood",
+   "aliases": [
+    "Saqib"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aqib Javed",
+   "aliases": [
+    "Aqib"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qandeel Baloch",
+   "aliases": [
+    "Qandeel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rafiq Hariri",
+   "aliases": [
+    "Rafiq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sultan Qaboos",
+   "aliases": [
+    "Qaboos",
+    "Qaboos bin Said"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nizar Qabbani",
+   "aliases": [
+    "Qabbani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yusuf al-Qaradawi",
+   "aliases": [
+    "Qaradawi",
+    "Al-Qaradawi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Farooq",
+   "aliases": [
+    "Farooq Abdullah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tawfiq",
+   "tier": 4
+  },
+  {
+   "answer": "Siddiq",
+   "tier": 4
+  },
+  {
+   "answer": "Shafiq",
+   "aliases": [
+    "Asad Shafiq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Razzaq",
+   "aliases": [
+    "Abdul Razzaq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Waqas",
+   "tier": 4
+  },
+  {
+   "answer": "Aqeel",
+   "tier": 4
+  },
+  {
+   "answer": "Iqra",
+   "tier": 4
+  },
+  {
+   "answer": "Qasim",
+   "aliases": [
+    "Muhammad bin Qasim"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qamar",
+   "tier": 4
+  },
+  {
+   "answer": "Naqvi",
+   "tier": 4
+  },
+  {
+   "answer": "Qazvin",
+   "tier": 4
+  },
+  {
+   "answer": "Qana",
+   "tier": 4
+  },
+  {
+   "answer": "Kangerlussuaq",
+   "tier": 4
+  },
+  {
+   "answer": "Qaanaaq",
+   "tier": 4
+  },
+  {
+   "answer": "Qiqihar",
+   "tier": 4
+  },
+  {
+   "answer": "Daqing",
+   "tier": 4
+  },
+  {
+   "answer": "Aqtobe",
+   "tier": 4
+  },
+  {
+   "answer": "Aqtau",
+   "tier": 4
+  },
+  {
+   "answer": "Qaraghandy",
+   "aliases": [
+    "Qaraghandi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qyzylorda",
+   "tier": 4
+  },
+  {
+   "answer": "Qostanay",
+   "aliases": [
+    "Qostanai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qarshi",
+   "tier": 4
+  },
+  {
+   "answer": "Qadisiyyah",
+   "tier": 4
+  },
+  {
+   "answer": "Qwaqwa",
+   "tier": 4
+  },
+  {
+   "answer": "Guqin",
+   "aliases": [
+    "Guqins"
+   ],
+   "tier": 4,
+   "lore": "The seven-string zither of Chinese scholars. A guqin piece, Flowing Streams, is on the golden records carried by the Voyager probes."
+  },
+  {
+   "answer": "Qeema",
+   "aliases": [
+    "Qeemas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qari",
+   "aliases": [
+    "Qaris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Umm Qasr",
+   "tier": 4
+  },
+  {
+   "answer": "Zarqa",
+   "aliases": [
+    "Az-Zarqa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abu Musab al-Zarqawi",
+   "aliases": [
+    "Zarqawi",
+    "Al-Zarqawi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qajar",
+   "aliases": [
+    "Qajar dynasty",
+    "Qajars"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beqaa",
+   "aliases": [
+    "Beqaa Valley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abu Qatada",
+   "aliases": [
+    "Qatada"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zia-ul-Haq",
+   "aliases": [
+    "General Zia-ul-Haq",
+    "Muhammad Zia-ul-Haq"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Misbah-ul-Haq",
+   "tier": 4
+  },
+  {
+   "answer": "Naim Qassem",
+   "tier": 4
+  },
+  {
+   "answer": "Li Keqiang",
+   "aliases": [
+    "Keqiang"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Li Qiang",
+   "tier": 4
+  },
+  {
+   "answer": "Jiang Qing",
+   "tier": 4
+  },
+  {
+   "answer": "Zheng Qinwen",
+   "aliases": [
+    "Qinwen",
+    "Qinwen Zheng"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qarabag",
+   "aliases": [
+    "Qarabag FK",
+    "FK Qarabag"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xiangqi",
+   "tier": 4
+  },
+  {
+   "answer": "Qingming",
+   "aliases": [
+    "Qingming Festival"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qilin",
+   "aliases": [
+    "Qilins"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maqam",
+   "aliases": [
+    "Maqams",
+    "Maqamat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zulfiqar",
+   "aliases": [
+    "Dhu al-Fiqar",
+    "Dhul Fiqar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Q*bert",
+   "tier": 4
+  },
+  {
+   "answer": "Buqsha",
+   "aliases": [
+    "Buqshas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inqilab",
+   "aliases": [
+    "Inqilabs",
+    "Inqilab Zindabad"
+   ],
+   "tier": 5,
+   "lore": "Urdu for revolution, as in 'Inqilab Zindabad', 'long live the revolution', a cry of India's freedom struggle."
+  },
+  {
+   "answer": "Muqaddam",
+   "aliases": [
+    "Muqaddams"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Shoq",
+   "aliases": [
+    "Shoqs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tariqa",
+   "aliases": [
+    "Tariqas",
+    "Tariqat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tzaddiq",
+   "aliases": [
+    "Tzaddiqs",
+    "Tzaddiqim",
+    "Tsaddiq",
+    "Tsaddiqs",
+    "Tsaddiqim"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qaimaqam",
+   "aliases": [
+    "Qaimaqams"
+   ],
+   "tier": 5,
+   "lore": "An Ottoman official in charge of a district. Two Qs, and not a U in sight."
+  },
+  {
+   "answer": "Qalamdan",
+   "aliases": [
+    "Qalamdans"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qamutik",
+   "aliases": [
+    "Qamutiks",
+    "Kamotiq",
+    "Kamotiqs",
+    "Qamutiik"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qajaq",
+   "aliases": [
+    "Qajaqs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qapik",
+   "aliases": [
+    "Qapiks"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qorma",
+   "aliases": [
+    "Qormas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qaf",
+   "aliases": [
+    "Qafs",
+    "Qaph"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Faqih",
+   "aliases": [
+    "Faqihs",
+    "Fuqaha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nastaliq",
+   "aliases": [
+    "Nastaleeq",
+    "Nestaliq",
+    "Taliq"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taqiya",
+   "aliases": [
+    "Taqiyah",
+    "Taqiyya",
+    "Taqiyyah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taqlid",
+   "tier": 5
+  },
+  {
+   "answer": "Qere",
+   "aliases": [
+    "Qeri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qinah",
+   "aliases": [
+    "Qinot",
+    "Qinoth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taluq",
+   "aliases": [
+    "Taluqs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taluqdar",
+   "aliases": [
+    "Taluqdars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taluqdari",
+   "tier": 5
+  },
+  {
+   "answer": "Qaddish",
+   "tier": 5
+  },
+  {
+   "answer": "Qalandar",
+   "aliases": [
+    "Qalandars"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qantar",
+   "tier": 5
+  },
+  {
+   "answer": "Qiana",
+   "tier": 5
+  },
+  {
+   "answer": "Qibli",
+   "tier": 5
+  },
+  {
+   "answer": "Qinter",
+   "tier": 5
+  },
+  {
+   "answer": "Qiran",
+   "tier": 5
+  },
+  {
+   "answer": "Qirsh",
+   "tier": 5
+  },
+  {
+   "answer": "Qiyas",
+   "tier": 5
+  },
+  {
+   "answer": "Sambuq",
+   "tier": 5
+  },
+  {
+   "answer": "Bianqing",
+   "tier": 5
+  },
+  {
+   "answer": "Miqra",
+   "tier": 5
+  },
+  {
+   "answer": "Pontacq",
+   "tier": 5
+  },
+  {
+   "answer": "Qabab",
+   "tier": 5
+  },
+  {
+   "answer": "Qadariyah",
+   "aliases": [
+    "Qadariya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qadiriyah",
+   "aliases": [
+    "Qadiriya",
+    "Qadiriyya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cinqfoil",
+   "tier": 5
+  },
+  {
+   "answer": "Qhat",
+   "tier": 5,
+   "lore": "How some medieval Scots scribes spelled 'what'. They wrote qh where we write wh."
+  },
+  {
+   "answer": "Qhom",
+   "tier": 5
+  },
+  {
+   "answer": "Qheche",
+   "tier": 5
+  },
+  {
+   "answer": "Rencq",
+   "tier": 5
+  },
+  {
+   "answer": "Qhythsontyd",
+   "tier": 5
+  },
+  {
+   "answer": "Ishfaq",
+   "tier": 5
+  },
+  {
+   "answer": "Ashfaq",
+   "tier": 5
+  },
+  {
+   "answer": "Ikhlaq",
+   "tier": 5
+  },
+  {
+   "answer": "Afaq",
+   "tier": 5
+  },
+  {
+   "answer": "Haq",
+   "tier": 5
+  },
+  {
+   "answer": "Huq",
+   "tier": 5
+  },
+  {
+   "answer": "Taqi",
+   "tier": 5
+  },
+  {
+   "answer": "Aqil",
+   "tier": 5
+  },
+  {
+   "answer": "Faruq",
+   "tier": 5
+  },
+  {
+   "answer": "Mushfiq",
+   "tier": 5
+  },
+  {
+   "answer": "Qaiser",
+   "aliases": [
+    "Qaisar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qeshm",
+   "tier": 5
+  },
+  {
+   "answer": "Qatif",
+   "tier": 5
+  },
+  {
+   "answer": "Qassim",
+   "tier": 5
+  },
+  {
+   "answer": "Qena",
+   "tier": 5
+  },
+  {
+   "answer": "Qalqilya",
+   "tier": 5
+  },
+  {
+   "answer": "Qamishli",
+   "tier": 5
+  },
+  {
+   "answer": "Qardaha",
+   "tier": 5
+  },
+  {
+   "answer": "Qalamoun",
+   "tier": 5
+  },
+  {
+   "answer": "Qadisha",
+   "tier": 5
+  },
+  {
+   "answer": "Qalyubia",
+   "tier": 5
+  },
+  {
+   "answer": "Qantara",
+   "tier": 5
+  },
+  {
+   "answer": "Al-Qa'im",
+   "tier": 5
+  },
+  {
+   "answer": "Qasr-e Shirin",
+   "aliases": [
+    "Qasr-i Shirin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qalat",
+   "tier": 5
+  },
+  {
+   "answer": "Qadian",
+   "tier": 5
+  },
+  {
+   "answer": "Qinhuangdao",
+   "tier": 5
+  },
+  {
+   "answer": "Qinling",
+   "tier": 5
+  },
+  {
+   "answer": "Qiantang",
+   "tier": 5
+  },
+  {
+   "answer": "Qixi",
+   "tier": 5
+  },
+  {
+   "answer": "Qo'qon",
+   "tier": 5
+  },
+  {
+   "answer": "Aqmola",
+   "tier": 5
+  },
+  {
+   "answer": "Qaqortoq",
+   "tier": 5
+  },
+  {
+   "answer": "Qeqertarsuaq",
+   "tier": 5
+  },
+  {
+   "answer": "Narsaq",
+   "tier": 5
+  },
+  {
+   "answer": "Uummannaq",
+   "tier": 5
+  },
+  {
+   "answer": "Maniitsoq",
+   "tier": 5
+  },
+  {
+   "answer": "Qikiqtarjuaq",
+   "tier": 5
+  },
+  {
+   "answer": "Qacha's Nek",
+   "tier": 5
+  },
+  {
+   "answer": "Qdoba",
+   "tier": 5
+  },
+  {
+   "answer": "Qulliq",
+   "aliases": [
+    "Qulliqs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qattara Depression",
+   "aliases": [
+    "Qattara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Abu Qir",
+   "aliases": [
+    "Abu Qir Bay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Imam-ul-Haq",
+   "tier": 5
+  },
+  {
+   "answer": "Wang Qishan",
+   "tier": 5
+  },
+  {
+   "answer": "Qin Gang",
+   "tier": 5
+  },
+  {
+   "answer": "Weiqi",
+   "tier": 5
+  },
+  {
+   "answer": "Qomolangma",
+   "aliases": [
+    "Mount Qomolangma",
+    "Qomolangma Feng"
+   ],
+   "tier": 5,
+   "lore": "Everest's Tibetan name, Chomolungma, as China spells it in the Roman alphabet."
+  },
+  {
+   "answer": "Iqama",
+   "aliases": [
+    "Iqamah",
+    "Iqamas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Taqwa",
+   "tier": 5
+  },
+  {
+   "answer": "Sadaqah",
+   "aliases": [
+    "Sadaqa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Laylat al-Qadr",
+   "aliases": [
+    "Lailat al-Qadr",
+    "Qadr"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inupiaq",
+   "tier": 5
+  },
+  {
+   "answer": "Utqiagvik",
+   "tier": 5,
+   "lore": "Formerly Barrow, Alaska, the most northerly town in the United States. Its people voted in 2016 to take back the Iñupiaq name."
+  },
+  {
+   "answer": "Tasiilaq",
+   "tier": 5
+  },
+  {
+   "answer": "Narsarsuaq",
+   "tier": 5
+  },
+  {
+   "answer": "Kuujjuaq",
+   "tier": 5
+  },
+  {
+   "answer": "Shqip",
+   "aliases": [
+    "Shqipëria",
+    "Shqipëri",
+    "Shqiptar",
+    "Shqiptars"
+   ],
+   "tier": 5,
+   "lore": "Albanians call their language shqip and their country Shqipëria."
+  },
+  {
+   "answer": "Samarqand",
+   "tier": 5
+  },
+  {
+   "answer": "Qazaqstan",
+   "aliases": [
+    "Qazaq"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sumqayit",
+   "tier": 5
+  },
+  {
+   "answer": "Qobustan",
+   "tier": 5
+  },
+  {
+   "answer": "Qvevri",
+   "aliases": [
+    "Qvevris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maqluba",
+   "aliases": [
+    "Maqlouba",
+    "Maqloubeh",
+    "Maqlooba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qahwa",
+   "aliases": [
+    "Qahwah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qatayef",
+   "aliases": [
+    "Qatayif"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Qarth",
+   "tier": 5
+  },
+  {
+   "answer": "Qyburn",
+   "tier": 5
+  },
+  {
+   "answer": "Qi'ra",
+   "tier": 5
+  },
+  {
+   "answer": "Qo'noS",
+   "tier": 5
+  },
+  {
+   "answer": "Qinghaosu",
+   "aliases": [
+    "Qinghaosus"
+   ],
+   "tier": 6,
+   "lore": "The Chinese name for artemisinin, a malaria drug found in an ancient herbal remedy. It won Tu Youyou a Nobel Prize in 2015."
+  },
+  {
+   "answer": "Ittoqqortoormiit",
+   "tier": 6,
+   "lore": "A village in east Greenland, among the remotest places on Earth, whose name has two Qs side by side."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Queen",
+   "aliases": [
+    "Quiz",
+    "Quick",
+    "Quiet",
+    "Quite",
+    "Question",
+    "Queue",
+    "Mosque",
+    "Unique",
+    "Antique",
+    "Technique",
+    "Cheque",
+    "Plaque",
+    "Opaque",
+    "Equal",
+    "Square",
+    "Quran",
+    "Iroquois",
+    "Mozambique",
+    "Quebec",
+    "Quito",
+    "Albuquerque",
+    "Burqua",
+    "Inquilab",
+    "Siddiqui",
+    "Qureshi",
+    "Quinoa",
+    "Quorn",
+    "Quokka",
+    "Tranquil",
+    "Liquor",
+    "Quetta",
+    "Qumran",
+    "Qum",
+    "Umm al-Quwain",
+    "Quanzhou",
+    "Shaquille",
+    "Shaquille O'Neal",
+    "Quasar",
+    "Quark",
+    "Quay",
+    "Quill",
+    "Quilt",
+    "Quota",
+    "Quote",
+    "Squid",
+    "Squirrel",
+    "Banquet",
+    "Conquer",
+    "Racquet",
+    "Lacquer",
+    "Mosquito",
+    "Picturesque",
+    "Grotesque",
+    "Etiquette",
+    "Bouquet",
+    "Croquet",
+    "Turquoise",
+    "Masquerade",
+    "Quasimodo",
+    "Qualcomm",
+    "Quidditch",
+    "Quatar",
+    "Iraqui",
+    "Qutb",
+    "Qusay",
+    "Qutub Minar",
+    "Baqubah",
+    "Quantas",
+    "Al-Queda",
+    "Al-Quaeda",
+    "Al-Quaida",
+    "Quatari",
+    "Iraquis",
+    "Niquab"
+   ],
+   "reason": "There's a U right after the Q."
+  },
+  {
+   "answer": "Korma",
+   "aliases": [
+    "Kebab",
+    "Kabbalah",
+    "Khat",
+    "Shekel",
+    "Souk",
+    "Fakir",
+    "Umiak",
+    "Kayak",
+    "Chi",
+    "Kaddish",
+    "Kadi",
+    "Burka",
+    "Burkha",
+    "Gaddafi",
+    "Chungking",
+    "Peking",
+    "Koran"
+   ],
+   "reason": "No Q in that spelling."
+  },
+  {
+   "answer": "Q",
+   "aliases": [
+    "Qs"
+   ],
+   "reason": "Just the letter. The deep wants a word."
+  },
+  {
+   "answer": "QED",
+   "aliases": [
+    "QC",
+    "QR",
+    "QR code",
+    "QPR",
+    "QVC",
+    "Esq",
+    "Seq",
+    "Qid",
+    "QT",
+    "BBQ",
+    "HQ",
+    "IQ",
+    "FAQ",
+    "Q&A",
+    "SQL"
+   ],
+   "reason": "An abbreviation, so the deep won't take it."
+  }
+ ],
+ "section": "Word play"
+}

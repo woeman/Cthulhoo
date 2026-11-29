@@ -1,0 +1,3118 @@
+{
+ "id": "history-popes",
+ "text": "Name a pope.",
+ "category": "history",
+ "flavor": "The throne of Peter has seen 267 reigns. Once, a dead pope was dug up and put on trial. He lost.",
+ "rules": "Any pope recognised by the Catholic Church, from Peter to Leo XIV. A shared name counts as its best-known pope, or asks for the number. Antipopes don't count.",
+ "answers": [
+  {
+   "answer": "John Paul II",
+   "aliases": [
+    "John Paul the Great",
+    "Pope John Paul II",
+    "Pope John Paul the Great",
+    "Saint John Paul II",
+    "Saint John Paul the Great",
+    "Karol Wojtyła",
+    "Karol Józef Wojtyła",
+    "Wojtyła",
+    "JPII",
+    "JP2",
+    "Jan Paweł II",
+    "Juan Pablo II",
+    "Giovanni Paolo II",
+    "Pope John Paul",
+    "Saint John Paul",
+    "John Paul"
+   ],
+   "tier": 1,
+   "lore": "The first Polish pope, and the first non-Italian since 1523. He visited the man who shot him in 1981 in prison, and forgave him."
+  },
+  {
+   "answer": "Benedict XVI",
+   "aliases": [
+    "Pope Benedict XVI",
+    "Joseph Ratzinger",
+    "Joseph Aloisius Ratzinger",
+    "Ratzinger",
+    "Pope Emeritus",
+    "Benedikt XVI",
+    "Cardinal Ratzinger",
+    "Pope Emeritus Benedict",
+    "Pope Emeritus Benedict XVI",
+    "Pope Benedict",
+    "Benedict"
+   ],
+   "tier": 1,
+   "lore": "In 2013 he became the first pope to resign in nearly 600 years, then lived on in the Vatican as pope emeritus until 2022."
+  },
+  {
+   "answer": "Francis",
+   "aliases": [
+    "Franciscus",
+    "Francis I",
+    "Franciscus I",
+    "Pope Francis",
+    "Pope Franciscus",
+    "Pope Francis I",
+    "Pope Franciscus I",
+    "Jorge Bergoglio",
+    "Jorge Mario Bergoglio",
+    "Bergoglio",
+    "Papa Francesco"
+   ],
+   "tier": 1,
+   "lore": "The first pope from the Americas and the first Jesuit pope. He once said he had worked as a bouncer in Buenos Aires."
+  },
+  {
+   "answer": "Leo XIV",
+   "aliases": [
+    "Pope Leo XIV",
+    "Robert Prevost",
+    "Robert Francis Prevost",
+    "Prevost",
+    "León XIV",
+    "Cardinal Prevost",
+    "Bob Prevost",
+    "Papa Leone XIV",
+    "Pope Leo",
+    "Leo"
+   ],
+   "tier": 1,
+   "lore": "Robert Prevost of Chicago, elected in May 2025: the first pope from the United States. He is a citizen of Peru too, where he served for years."
+  },
+  {
+   "answer": "Peter",
+   "aliases": [
+    "Peter I",
+    "Pope Peter",
+    "Pope Peter I",
+    "Saint Peter",
+    "Saint Peter I",
+    "Simon Peter",
+    "Peter the Apostle",
+    "Apostle Peter",
+    "Saint Peter the Apostle",
+    "Cephas"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Traditionally counted as the first pope. St Peter's Basilica is said to stand over his grave."
+  },
+  {
+   "answer": "Leo I",
+   "aliases": [
+    "Leo the Great",
+    "Pope Leo I",
+    "Pope Leo the Great",
+    "Saint Leo I",
+    "Saint Leo the Great",
+    "Saint Leo"
+   ],
+   "tier": 2,
+   "lore": "Leo the Great rode out to meet Attila the Hun in 452. Attila turned back from Rome."
+  },
+  {
+   "answer": "Gregory I",
+   "aliases": [
+    "Gregory the Great",
+    "Pope Gregory I",
+    "Pope Gregory the Great",
+    "Saint Gregory I",
+    "Saint Gregory the Great",
+    "Saint Gregory",
+    "Gregory",
+    "Pope Gregory"
+   ],
+   "tier": 2,
+   "lore": "Sent missionaries to convert the English in 597, after seeing fair-haired slaves, legend says, whom he called not Angles but angels."
+  },
+  {
+   "answer": "Urban II",
+   "aliases": [
+    "Pope Urban II",
+    "Odo of Châtillon",
+    "Odo of Lagery",
+    "Otho of Lagery",
+    "Urban",
+    "Pope Urban"
+   ],
+   "tier": 2,
+   "lore": "Launched the First Crusade with a sermon at Clermont in 1095."
+  },
+  {
+   "answer": "Adrian IV",
+   "aliases": [
+    "Hadrian IV",
+    "Pope Adrian IV",
+    "Pope Hadrian IV",
+    "Nicholas Breakspear",
+    "Breakspear",
+    "Nicholas Breakspeare",
+    "Adrian",
+    "Pope Adrian",
+    "Pope Hadrian",
+    "Hadrian"
+   ],
+   "tier": 2,
+   "lore": "Nicholas Breakspear, the only English pope, from 1154 to 1159. Legend says he choked on a fly in his wine."
+  },
+  {
+   "answer": "Innocent III",
+   "aliases": [
+    "Pope Innocent III",
+    "Lotario dei Conti di Segni",
+    "Innocent",
+    "Pope Innocent"
+   ],
+   "tier": 2,
+   "lore": "The mightiest pope of the Middle Ages. He declared Magna Carta void in 1215, ten weeks after King John sealed it."
+  },
+  {
+   "answer": "Alexander VI",
+   "aliases": [
+    "Pope Alexander VI",
+    "Rodrigo Borgia",
+    "Rodrigo de Borja",
+    "Roderic Borgia",
+    "Alexander",
+    "Pope Alexander",
+    "Borgia",
+    "Pope Borgia",
+    "Borja"
+   ],
+   "tier": 2,
+   "lore": "Rodrigo Borgia, father of Cesare and Lucrezia. In 1493 he divided the New World between Spain and Portugal."
+  },
+  {
+   "answer": "Julius II",
+   "aliases": [
+    "Pope Julius II",
+    "Giuliano della Rovere",
+    "Warrior Pope",
+    "Il Papa Terribile",
+    "Fearsome Pope",
+    "Julius",
+    "Pope Julius",
+    "della Rovere",
+    "Rovere",
+    "Pope della Rovere"
+   ],
+   "tier": 2,
+   "lore": "The warrior pope, who led his armies in person. He hired Michelangelo to paint the Sistine Chapel ceiling."
+  },
+  {
+   "answer": "Leo X",
+   "aliases": [
+    "Pope Leo X",
+    "Giovanni de' Medici",
+    "Giovanni di Lorenzo de' Medici",
+    "Medici",
+    "Pope Medici",
+    "de Medici"
+   ],
+   "tier": 2,
+   "lore": "A Medici pope with a pet white elephant, Hanno, a gift from the King of Portugal. Luther's revolt began in his reign."
+  },
+  {
+   "answer": "Clement VII",
+   "aliases": [
+    "Pope Clement VII",
+    "Giulio de' Medici",
+    "Clement",
+    "Pope Clement"
+   ],
+   "tier": 2,
+   "lore": "A Medici, who refused to annul Henry VIII's first marriage. England broke with Rome soon after."
+  },
+  {
+   "answer": "Gregory XIII",
+   "aliases": [
+    "Pope Gregory XIII",
+    "Ugo Boncompagni"
+   ],
+   "tier": 2,
+   "lore": "Gave the world the Gregorian calendar in 1582. Catholic countries skipped ten days that October."
+  },
+  {
+   "answer": "Leo XIII",
+   "aliases": [
+    "Pope Leo XIII",
+    "Gioacchino Pecci",
+    "Vincenzo Gioacchino Pecci",
+    "Pecci"
+   ],
+   "tier": 2,
+   "lore": "Wrote the founding text of Catholic social teaching in 1891. Leo XIV chose his name partly in tribute."
+  },
+  {
+   "answer": "Pius XII",
+   "aliases": [
+    "Pio XII",
+    "Pope Pius XII",
+    "Pope Pio XII",
+    "Eugenio Pacelli",
+    "Pacelli",
+    "Pius",
+    "Pope Pius",
+    "Pope Pio",
+    "Pio"
+   ],
+   "tier": 2,
+   "lore": "Pope through the Second World War. The Vatican opened his archives to historians only in 2020."
+  },
+  {
+   "answer": "John XXIII",
+   "aliases": [
+    "Good Pope John",
+    "Pope John XXIII",
+    "Pope Good Pope John",
+    "Saint John XXIII",
+    "Saint Good Pope John",
+    "Angelo Roncalli",
+    "Angelo Giuseppe Roncalli",
+    "Roncalli",
+    "Saint John",
+    "John",
+    "Pope John",
+    "Pope Jon"
+   ],
+   "tier": 2,
+   "lore": "Took a number last used by a deposed rival claimant of the 1400s. He called the Second Vatican Council, and was made a saint in 2014."
+  },
+  {
+   "answer": "Paul VI",
+   "aliases": [
+    "Pope Paul VI",
+    "Saint Paul VI",
+    "Giovanni Battista Montini",
+    "Montini",
+    "Paul",
+    "Pope Paul"
+   ],
+   "tier": 2,
+   "lore": "The last pope to be crowned, in 1963. He gave the papal tiara away to raise money for the poor."
+  },
+  {
+   "answer": "John Paul I",
+   "aliases": [
+    "Pope John Paul I",
+    "Albino Luciani",
+    "Luciani",
+    "Smiling Pope",
+    "Blessed John Paul I",
+    "Saint John Paul I",
+    "JP1",
+    "JPI"
+   ],
+   "tier": 2,
+   "lore": "Reigned for just 33 days in 1978, the year of three popes. He was known as the smiling pope."
+  },
+  {
+   "answer": "Linus",
+   "aliases": [
+    "Linus I",
+    "Pope Linus",
+    "Pope Linus I",
+    "Saint Linus",
+    "Saint Linus I"
+   ],
+   "tier": 3,
+   "lore": "Peter's successor, traditionally the Linus who sends greetings in Paul's second letter to Timothy."
+  },
+  {
+   "answer": "Clement I",
+   "aliases": [
+    "Pope Clement I",
+    "Saint Clement I",
+    "Saint Clement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander I",
+   "aliases": [
+    "Pope Alexander I",
+    "Saint Alexander I",
+    "Saint Alexander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pius I",
+   "aliases": [
+    "Pio I",
+    "Pope Pius I",
+    "Pope Pio I",
+    "Saint Pius I",
+    "Saint Pio I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urban I",
+   "aliases": [
+    "Pope Urban I",
+    "Saint Urban I",
+    "Saint Urban"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen I",
+   "aliases": [
+    "Steven I",
+    "Pope Stephen I",
+    "Pope Steven I",
+    "Saint Stephen I",
+    "Saint Steven I",
+    "Saint Stephen",
+    "Saint Steven",
+    "Stephen",
+    "Pope Stephen",
+    "Pope Steven",
+    "Steven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sylvester I",
+   "aliases": [
+    "Silvester I",
+    "Pope Sylvester I",
+    "Pope Silvester I",
+    "Saint Sylvester I",
+    "Saint Silvester I",
+    "Saint Sylvester",
+    "Saint Silvester",
+    "Sylvester",
+    "Pope Sylvester",
+    "Pope Silvester",
+    "Silvester"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Julius I",
+   "aliases": [
+    "Pope Julius I",
+    "Saint Julius I",
+    "Saint Julius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Innocent I",
+   "aliases": [
+    "Pope Innocent I",
+    "Saint Innocent I",
+    "Saint Innocent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boniface I",
+   "aliases": [
+    "Pope Boniface I",
+    "Saint Boniface I",
+    "Saint Boniface"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John I",
+   "aliases": [
+    "Pope John I",
+    "Saint John I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John II",
+   "aliases": [
+    "Pope John II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benedict I",
+   "aliases": [
+    "Pope Benedict I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leo II",
+   "aliases": [
+    "Pope Leo II",
+    "Saint Leo II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benedict II",
+   "aliases": [
+    "Pope Benedict II",
+    "Saint Benedict II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gregory II",
+   "aliases": [
+    "Pope Gregory II",
+    "Saint Gregory II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul I",
+   "aliases": [
+    "Pope Paul I",
+    "Saint Paul I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adrian I",
+   "aliases": [
+    "Hadrian I",
+    "Pope Adrian I",
+    "Pope Hadrian I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leo III",
+   "aliases": [
+    "Pope Leo III",
+    "Saint Leo III"
+   ],
+   "tier": 3,
+   "lore": "Crowned Charlemagne emperor in St Peter's on Christmas Day, 800."
+  },
+  {
+   "answer": "Nicholas I",
+   "aliases": [
+    "Nicolas I",
+    "Nicholas the Great",
+    "Pope Nicholas I",
+    "Pope Nicolas I",
+    "Pope Nicholas the Great",
+    "Saint Nicholas I",
+    "Saint Nicolas I",
+    "Saint Nicholas the Great",
+    "Nicholas",
+    "Pope Nicholas",
+    "Pope Nicolas",
+    "Nicolas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clement II",
+   "aliases": [
+    "Pope Clement II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gregory VII",
+   "aliases": [
+    "Pope Gregory VII",
+    "Saint Gregory VII",
+    "Hildebrand",
+    "Hildebrand of Sovana"
+   ],
+   "tier": 3,
+   "lore": "In 1077 Emperor Henry IV is said to have waited three days barefoot in the snow at Canossa for his forgiveness."
+  },
+  {
+   "answer": "Innocent II",
+   "aliases": [
+    "Pope Innocent II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander III",
+   "aliases": [
+    "Pope Alexander III"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celestine V",
+   "aliases": [
+    "Pope Celestine V",
+    "Saint Celestine V",
+    "Pietro da Morrone",
+    "Peter of Morrone",
+    "Peter Celestine",
+    "Pietro Angelerio",
+    "Saint Celestine",
+    "Celestine",
+    "Pope Celestine"
+   ],
+   "tier": 3,
+   "lore": "A hermit who resigned after five months in 1294. His successor kept him locked up until he died."
+  },
+  {
+   "answer": "Boniface VIII",
+   "aliases": [
+    "Pope Boniface VIII",
+    "Benedetto Caetani",
+    "Boniface",
+    "Pope Boniface"
+   ],
+   "tier": 3,
+   "lore": "Declared in 1302 that every human being must submit to the pope. Dante reserved him a place in Hell."
+  },
+  {
+   "answer": "Clement V",
+   "aliases": [
+    "Pope Clement V",
+    "Bertrand de Got"
+   ],
+   "tier": 3,
+   "lore": "Moved the papacy to Avignon in 1309, and dissolved the Knights Templar at the French king's urging."
+  },
+  {
+   "answer": "Pius II",
+   "aliases": [
+    "Pio II",
+    "Pope Pius II",
+    "Pope Pio II",
+    "Aeneas Silvius Piccolomini",
+    "Enea Silvio Piccolomini",
+    "Piccolomini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sixtus IV",
+   "aliases": [
+    "Xystus IV",
+    "Pope Sixtus IV",
+    "Pope Xystus IV",
+    "Francesco della Rovere",
+    "Sixtus",
+    "Pope Sixtus",
+    "Pope Xystus",
+    "Xystus"
+   ],
+   "tier": 3,
+   "lore": "The Sistine Chapel is named after him: he had it built in the 1470s."
+  },
+  {
+   "answer": "Adrian VI",
+   "aliases": [
+    "Hadrian VI",
+    "Pope Adrian VI",
+    "Pope Hadrian VI",
+    "Adrian of Utrecht",
+    "Adriaan Florensz",
+    "Adriaan Boeyens"
+   ],
+   "tier": 3,
+   "lore": "A Dutchman, and the last non-Italian pope until John Paul II in 1978."
+  },
+  {
+   "answer": "Paul III",
+   "aliases": [
+    "Pope Paul III",
+    "Alessandro Farnese",
+    "Farnese"
+   ],
+   "tier": 3,
+   "lore": "Called the Council of Trent in 1545, and made two of his teenage grandsons cardinals."
+  },
+  {
+   "answer": "Pius V",
+   "aliases": [
+    "Pio V",
+    "Pope Pius V",
+    "Pope Pio V",
+    "Saint Pius V",
+    "Saint Pio V",
+    "Antonio Ghislieri",
+    "Michele Ghislieri",
+    "Ghislieri"
+   ],
+   "tier": 3,
+   "lore": "Excommunicated Elizabeth I in 1570. Popes wear white, it is said, because he kept his white Dominican habit."
+  },
+  {
+   "answer": "Sixtus V",
+   "aliases": [
+    "Xystus V",
+    "Pope Sixtus V",
+    "Pope Xystus V",
+    "Felice Peretti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urban VIII",
+   "aliases": [
+    "Pope Urban VIII",
+    "Maffeo Barberini",
+    "Barberini"
+   ],
+   "tier": 3,
+   "lore": "The pope who put Galileo on trial, in 1633. The bees of his family arms swarm over Rome's buildings."
+  },
+  {
+   "answer": "Pius VI",
+   "aliases": [
+    "Pio VI",
+    "Pope Pius VI",
+    "Pope Pio VI",
+    "Giovanni Angelo Braschi",
+    "Braschi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pius VII",
+   "aliases": [
+    "Pio VII",
+    "Pope Pius VII",
+    "Pope Pio VII",
+    "Barnaba Chiaramonti",
+    "Chiaramonti"
+   ],
+   "tier": 3,
+   "lore": "Watched Napoleon crown himself emperor in 1804, and later spent five years as his prisoner."
+  },
+  {
+   "answer": "Leo XII",
+   "aliases": [
+    "Pope Leo XII",
+    "Annibale della Genga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pius VIII",
+   "aliases": [
+    "Pio VIII",
+    "Pope Pius VIII",
+    "Pope Pio VIII",
+    "Francesco Saverio Castiglioni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gregory XVI",
+   "aliases": [
+    "Pope Gregory XVI",
+    "Bartolomeo Cappellari",
+    "Cappellari"
+   ],
+   "tier": 3,
+   "lore": "Legend says he banned railways from the Papal States, punning that chemins de fer were chemins d'enfer: roads to hell."
+  },
+  {
+   "answer": "Pius IX",
+   "aliases": [
+    "Pio IX",
+    "Pio Nono",
+    "Pope Pius IX",
+    "Pope Pio IX",
+    "Pope Pio Nono",
+    "Giovanni Maria Mastai-Ferretti",
+    "Mastai-Ferretti"
+   ],
+   "tier": 3,
+   "lore": "The longest reign since Peter's, almost 32 years. He lost Rome to Italy in 1870, the year his council declared popes infallible."
+  },
+  {
+   "answer": "Pius X",
+   "aliases": [
+    "Pio X",
+    "Pope Pius X",
+    "Pope Pio X",
+    "Saint Pius X",
+    "Saint Pio X",
+    "Giuseppe Sarto",
+    "Sarto",
+    "Giuseppe Melchiorre Sarto",
+    "Saint Pius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benedict XV",
+   "aliases": [
+    "Pope Benedict XV",
+    "Giacomo della Chiesa",
+    "della Chiesa"
+   ],
+   "tier": 3,
+   "lore": "Pope through the First World War, which he called the suicide of civilised Europe."
+  },
+  {
+   "answer": "Pius XI",
+   "aliases": [
+    "Pio XI",
+    "Pope Pius XI",
+    "Pope Pio XI",
+    "Achille Ratti",
+    "Ratti"
+   ],
+   "tier": 3,
+   "lore": "Signed the 1929 treaty that created Vatican City, and opened Vatican Radio, built by Marconi, in 1931."
+  },
+  {
+   "answer": "Anacletus",
+   "aliases": [
+    "Cletus",
+    "Anencletus",
+    "Anacletus I",
+    "Cletus I",
+    "Anencletus I",
+    "Pope Anacletus",
+    "Pope Cletus",
+    "Pope Anencletus",
+    "Pope Anacletus I",
+    "Pope Cletus I",
+    "Pope Anencletus I",
+    "Saint Anacletus",
+    "Saint Cletus",
+    "Saint Anencletus",
+    "Saint Anacletus I",
+    "Saint Cletus I",
+    "Saint Anencletus I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sixtus I",
+   "aliases": [
+    "Xystus I",
+    "Pope Sixtus I",
+    "Pope Xystus I",
+    "Saint Sixtus I",
+    "Saint Xystus I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Victor I",
+   "aliases": [
+    "Pope Victor I",
+    "Saint Victor I",
+    "Saint Victor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Callixtus I",
+   "aliases": [
+    "Calixtus I",
+    "Callistus I",
+    "Pope Callixtus I",
+    "Pope Calixtus I",
+    "Pope Callistus I",
+    "Saint Callixtus I",
+    "Saint Calixtus I",
+    "Saint Callistus I",
+    "Saint Callixtus",
+    "Saint Calixtus",
+    "Saint Callistus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cornelius",
+   "aliases": [
+    "Cornelius I",
+    "Pope Cornelius",
+    "Pope Cornelius I",
+    "Saint Cornelius",
+    "Saint Cornelius I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lucius I",
+   "aliases": [
+    "Pope Lucius I",
+    "Saint Lucius I",
+    "Saint Lucius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sixtus II",
+   "aliases": [
+    "Xystus II",
+    "Pope Sixtus II",
+    "Pope Xystus II",
+    "Saint Sixtus II",
+    "Saint Xystus II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Felix I",
+   "aliases": [
+    "Pope Felix I",
+    "Saint Felix I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marcellus I",
+   "aliases": [
+    "Pope Marcellus I",
+    "Saint Marcellus I",
+    "Saint Marcellus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Damasus I",
+   "aliases": [
+    "Pope Damasus I",
+    "Saint Damasus I",
+    "Saint Damasus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anastasius I",
+   "aliases": [
+    "Pope Anastasius I",
+    "Saint Anastasius I",
+    "Saint Anastasius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Celestine I",
+   "aliases": [
+    "Pope Celestine I",
+    "Saint Celestine I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sixtus III",
+   "aliases": [
+    "Xystus III",
+    "Pope Sixtus III",
+    "Pope Xystus III",
+    "Saint Sixtus III",
+    "Saint Xystus III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Felix III",
+   "aliases": [
+    "Pope Felix III",
+    "Saint Felix III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gelasius I",
+   "aliases": [
+    "Pope Gelasius I",
+    "Saint Gelasius I",
+    "Saint Gelasius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anastasius II",
+   "aliases": [
+    "Pope Anastasius II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Felix IV",
+   "aliases": [
+    "Pope Felix IV",
+    "Saint Felix IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boniface II",
+   "aliases": [
+    "Pope Boniface II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Agapetus I",
+   "aliases": [
+    "Agapitus I",
+    "Pope Agapetus I",
+    "Pope Agapitus I",
+    "Saint Agapetus I",
+    "Saint Agapitus I",
+    "Saint Agapetus",
+    "Saint Agapitus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pelagius I",
+   "aliases": [
+    "Pope Pelagius I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John III",
+   "aliases": [
+    "Pope John III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pelagius II",
+   "aliases": [
+    "Pope Pelagius II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boniface III",
+   "aliases": [
+    "Pope Boniface III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boniface IV",
+   "aliases": [
+    "Pope Boniface IV",
+    "Saint Boniface IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boniface V",
+   "aliases": [
+    "Pope Boniface V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honorius I",
+   "aliases": [
+    "Pope Honorius I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John IV",
+   "aliases": [
+    "Pope John IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Theodore I",
+   "aliases": [
+    "Theodorus I",
+    "Pope Theodore I",
+    "Pope Theodorus I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martin I",
+   "aliases": [
+    "Pope Martin I",
+    "Saint Martin I",
+    "Saint Martin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eugene I",
+   "aliases": [
+    "Eugenius I",
+    "Pope Eugene I",
+    "Pope Eugenius I",
+    "Saint Eugene I",
+    "Saint Eugenius I",
+    "Saint Eugene",
+    "Saint Eugenius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John V",
+   "aliases": [
+    "Pope John V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sergius I",
+   "aliases": [
+    "Pope Sergius I",
+    "Saint Sergius I",
+    "Saint Sergius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John VI",
+   "aliases": [
+    "Pope John VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John VII",
+   "aliases": [
+    "Pope John VII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Constantine",
+   "aliases": [
+    "Constantine I",
+    "Pope Constantine",
+    "Pope Constantine I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory III",
+   "aliases": [
+    "Pope Gregory III",
+    "Saint Gregory III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen II",
+   "aliases": [
+    "Steven II",
+    "Pope Stephen II",
+    "Pope Steven II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen III",
+   "aliases": [
+    "Steven III",
+    "Pope Stephen III",
+    "Pope Steven III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen IV",
+   "aliases": [
+    "Steven IV",
+    "Pope Stephen IV",
+    "Pope Steven IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paschal I",
+   "aliases": [
+    "Pascal I",
+    "Pope Paschal I",
+    "Pope Pascal I",
+    "Saint Paschal I",
+    "Saint Pascal I",
+    "Saint Paschal",
+    "Saint Pascal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eugene II",
+   "aliases": [
+    "Eugenius II",
+    "Pope Eugene II",
+    "Pope Eugenius II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory IV",
+   "aliases": [
+    "Pope Gregory IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sergius II",
+   "aliases": [
+    "Pope Sergius II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo IV",
+   "aliases": [
+    "Pope Leo IV",
+    "Saint Leo IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict III",
+   "aliases": [
+    "Pope Benedict III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adrian II",
+   "aliases": [
+    "Hadrian II",
+    "Pope Adrian II",
+    "Pope Hadrian II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John VIII",
+   "aliases": [
+    "Pope John VIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adrian III",
+   "aliases": [
+    "Hadrian III",
+    "Pope Adrian III",
+    "Pope Hadrian III",
+    "Saint Adrian III",
+    "Saint Hadrian III",
+    "Saint Adrian",
+    "Saint Hadrian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen V",
+   "aliases": [
+    "Steven V",
+    "Pope Stephen V",
+    "Pope Steven V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boniface VI",
+   "aliases": [
+    "Pope Boniface VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen VI",
+   "aliases": [
+    "Steven VI",
+    "Pope Stephen VI",
+    "Pope Steven VI"
+   ],
+   "tier": 4,
+   "lore": "Put a dead predecessor on trial in 897, in the Cadaver Synod. Rome turned on him within months."
+  },
+  {
+   "answer": "Theodore II",
+   "aliases": [
+    "Theodorus II",
+    "Pope Theodore II",
+    "Pope Theodorus II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John IX",
+   "aliases": [
+    "Pope John IX"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict IV",
+   "aliases": [
+    "Pope Benedict IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo V",
+   "aliases": [
+    "Pope Leo V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sergius III",
+   "aliases": [
+    "Pope Sergius III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anastasius III",
+   "aliases": [
+    "Pope Anastasius III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John X",
+   "aliases": [
+    "Pope John X"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo VI",
+   "aliases": [
+    "Pope Leo VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen VII",
+   "aliases": [
+    "Steven VII",
+    "Pope Stephen VII",
+    "Pope Steven VII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XI",
+   "aliases": [
+    "Pope John XI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo VII",
+   "aliases": [
+    "Pope Leo VII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen VIII",
+   "aliases": [
+    "Steven VIII",
+    "Pope Stephen VIII",
+    "Pope Steven VIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XII",
+   "aliases": [
+    "Pope John XII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo VIII",
+   "aliases": [
+    "Pope Leo VIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict V",
+   "aliases": [
+    "Pope Benedict V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XIII",
+   "aliases": [
+    "Pope John XIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict VI",
+   "aliases": [
+    "Pope Benedict VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict VII",
+   "aliases": [
+    "Pope Benedict VII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XIV",
+   "aliases": [
+    "Pope John XIV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XV",
+   "aliases": [
+    "Pope John XV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory V",
+   "aliases": [
+    "Pope Gregory V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sylvester II",
+   "aliases": [
+    "Silvester II",
+    "Pope Sylvester II",
+    "Pope Silvester II",
+    "Gerbert of Aurillac",
+    "Gerbert"
+   ],
+   "tier": 4,
+   "lore": "Gerbert of Aurillac, pope in the year 1000, who helped bring Arabic numerals to Europe. Legend said he had a pact with the Devil."
+  },
+  {
+   "answer": "John XVII",
+   "aliases": [
+    "Pope John XVII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XVIII",
+   "aliases": [
+    "Pope John XVIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sergius IV",
+   "aliases": [
+    "Pope Sergius IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict VIII",
+   "aliases": [
+    "Pope Benedict VIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XIX",
+   "aliases": [
+    "Pope John XIX"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sylvester III",
+   "aliases": [
+    "Silvester III",
+    "Pope Sylvester III",
+    "Pope Silvester III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory VI",
+   "aliases": [
+    "Pope Gregory VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo IX",
+   "aliases": [
+    "Pope Leo IX",
+    "Saint Leo IX"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Victor II",
+   "aliases": [
+    "Pope Victor II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen IX",
+   "aliases": [
+    "Steven IX",
+    "Pope Stephen IX",
+    "Pope Steven IX",
+    "Stephen X",
+    "Pope Stephen X"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nicholas II",
+   "aliases": [
+    "Nicolas II",
+    "Pope Nicholas II",
+    "Pope Nicolas II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexander II",
+   "aliases": [
+    "Pope Alexander II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Victor III",
+   "aliases": [
+    "Pope Victor III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paschal II",
+   "aliases": [
+    "Pascal II",
+    "Pope Paschal II",
+    "Pope Pascal II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Callixtus II",
+   "aliases": [
+    "Calixtus II",
+    "Callistus II",
+    "Pope Callixtus II",
+    "Pope Calixtus II",
+    "Pope Callistus II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honorius II",
+   "aliases": [
+    "Pope Honorius II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Celestine II",
+   "aliases": [
+    "Pope Celestine II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lucius II",
+   "aliases": [
+    "Pope Lucius II"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eugene III",
+   "aliases": [
+    "Eugenius III",
+    "Pope Eugene III",
+    "Pope Eugenius III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anastasius IV",
+   "aliases": [
+    "Pope Anastasius IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lucius III",
+   "aliases": [
+    "Pope Lucius III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Urban III",
+   "aliases": [
+    "Pope Urban III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory VIII",
+   "aliases": [
+    "Pope Gregory VIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement III",
+   "aliases": [
+    "Pope Clement III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Celestine III",
+   "aliases": [
+    "Pope Celestine III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honorius III",
+   "aliases": [
+    "Pope Honorius III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory IX",
+   "aliases": [
+    "Pope Gregory IX"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Celestine IV",
+   "aliases": [
+    "Pope Celestine IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent IV",
+   "aliases": [
+    "Pope Innocent IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexander IV",
+   "aliases": [
+    "Pope Alexander IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Urban IV",
+   "aliases": [
+    "Pope Urban IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement IV",
+   "aliases": [
+    "Pope Clement IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory X",
+   "aliases": [
+    "Pope Gregory X"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent V",
+   "aliases": [
+    "Pope Innocent V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adrian V",
+   "aliases": [
+    "Hadrian V",
+    "Pope Adrian V",
+    "Pope Hadrian V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XXI",
+   "aliases": [
+    "Pope John XXI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nicholas III",
+   "aliases": [
+    "Nicolas III",
+    "Pope Nicholas III",
+    "Pope Nicolas III"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martin IV",
+   "aliases": [
+    "Pope Martin IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honorius IV",
+   "aliases": [
+    "Pope Honorius IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nicholas IV",
+   "aliases": [
+    "Nicolas IV",
+    "Pope Nicholas IV",
+    "Pope Nicolas IV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict XI",
+   "aliases": [
+    "Pope Benedict XI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "John XXII",
+   "aliases": [
+    "Pope John XXII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict XII",
+   "aliases": [
+    "Pope Benedict XII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement VI",
+   "aliases": [
+    "Pope Clement VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent VI",
+   "aliases": [
+    "Pope Innocent VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Urban V",
+   "aliases": [
+    "Pope Urban V"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory XI",
+   "aliases": [
+    "Pope Gregory XI"
+   ],
+   "tier": 4,
+   "lore": "The last French pope. He took the papacy home from Avignon to Rome in 1377, urged on by Catherine of Siena."
+  },
+  {
+   "answer": "Urban VI",
+   "aliases": [
+    "Pope Urban VI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boniface IX",
+   "aliases": [
+    "Pope Boniface IX"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent VII",
+   "aliases": [
+    "Pope Innocent VII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory XII",
+   "aliases": [
+    "Pope Gregory XII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Martin V",
+   "aliases": [
+    "Pope Martin V",
+    "Oddone Colonna"
+   ],
+   "tier": 4,
+   "lore": "His election in 1417 ended the Western Schism, when three rivals had claimed the throne at once."
+  },
+  {
+   "answer": "Eugene IV",
+   "aliases": [
+    "Eugenius IV",
+    "Pope Eugene IV",
+    "Pope Eugenius IV",
+    "Gabriele Condulmer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nicholas V",
+   "aliases": [
+    "Nicolas V",
+    "Pope Nicholas V",
+    "Pope Nicolas V",
+    "Tommaso Parentucelli"
+   ],
+   "tier": 4,
+   "lore": "Founded the Vatican Library in the 1450s."
+  },
+  {
+   "answer": "Callixtus III",
+   "aliases": [
+    "Calixtus III",
+    "Callistus III",
+    "Pope Callixtus III",
+    "Pope Calixtus III",
+    "Pope Callistus III",
+    "Alfonso de Borja",
+    "Alfonso Borgia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paul II",
+   "aliases": [
+    "Pope Paul II",
+    "Pietro Barbo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent VIII",
+   "aliases": [
+    "Pope Innocent VIII",
+    "Giovanni Battista Cybo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pius III",
+   "aliases": [
+    "Pio III",
+    "Pope Pius III",
+    "Pope Pio III",
+    "Francesco Todeschini Piccolomini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Julius III",
+   "aliases": [
+    "Pope Julius III",
+    "Giovanni Maria del Monte",
+    "Giovanni Maria Ciocchi del Monte"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marcellus II",
+   "aliases": [
+    "Pope Marcellus II",
+    "Marcello Cervini"
+   ],
+   "tier": 4,
+   "lore": "Reigned 22 days in 1555. Palestrina's most famous Mass is named after him."
+  },
+  {
+   "answer": "Paul IV",
+   "aliases": [
+    "Pope Paul IV",
+    "Gian Pietro Carafa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pius IV",
+   "aliases": [
+    "Pio IV",
+    "Pope Pius IV",
+    "Pope Pio IV",
+    "Giovanni Angelo Medici"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Urban VII",
+   "aliases": [
+    "Pope Urban VII"
+   ],
+   "tier": 4,
+   "lore": "Reigned 13 days in 1590, the shortest reign of all. He is said to have issued the first smoking ban, in churches."
+  },
+  {
+   "answer": "Gregory XIV",
+   "aliases": [
+    "Pope Gregory XIV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent IX",
+   "aliases": [
+    "Pope Innocent IX"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement VIII",
+   "aliases": [
+    "Pope Clement VIII",
+    "Ippolito Aldobrandini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leo XI",
+   "aliases": [
+    "Pope Leo XI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paul V",
+   "aliases": [
+    "Pope Paul V",
+    "Camillo Borghese",
+    "Borghese"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gregory XV",
+   "aliases": [
+    "Pope Gregory XV",
+    "Alessandro Ludovisi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent X",
+   "aliases": [
+    "Pope Innocent X",
+    "Giovanni Battista Pamphili",
+    "Giovanni Battista Pamphilj"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexander VII",
+   "aliases": [
+    "Pope Alexander VII",
+    "Fabio Chigi",
+    "Chigi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement IX",
+   "aliases": [
+    "Pope Clement IX",
+    "Giulio Rospigliosi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement X",
+   "aliases": [
+    "Pope Clement X",
+    "Emilio Altieri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent XI",
+   "aliases": [
+    "Pope Innocent XI",
+    "Benedetto Odescalchi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexander VIII",
+   "aliases": [
+    "Pope Alexander VIII",
+    "Pietro Ottoboni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent XII",
+   "aliases": [
+    "Pope Innocent XII",
+    "Antonio Pignatelli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement XI",
+   "aliases": [
+    "Pope Clement XI",
+    "Giovanni Francesco Albani"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Innocent XIII",
+   "aliases": [
+    "Pope Innocent XIII"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict XIII",
+   "aliases": [
+    "Pope Benedict XIII",
+    "Pietro Francesco Orsini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement XII",
+   "aliases": [
+    "Pope Clement XII",
+    "Lorenzo Corsini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Benedict XIV",
+   "aliases": [
+    "Pope Benedict XIV",
+    "Prospero Lambertini",
+    "Lambertini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement XIII",
+   "aliases": [
+    "Pope Clement XIII",
+    "Carlo Rezzonico"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clement XIV",
+   "aliases": [
+    "Pope Clement XIV",
+    "Lorenzo Ganganelli",
+    "Ganganelli"
+   ],
+   "tier": 4,
+   "lore": "Suppressed the Jesuits in 1773. They were restored in 1814."
+  },
+  {
+   "answer": "Evaristus",
+   "aliases": [
+    "Evaristus I",
+    "Pope Evaristus",
+    "Pope Evaristus I",
+    "Saint Evaristus",
+    "Saint Evaristus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Telesphorus",
+   "aliases": [
+    "Telesphorus I",
+    "Pope Telesphorus",
+    "Pope Telesphorus I",
+    "Saint Telesphorus",
+    "Saint Telesphorus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hyginus",
+   "aliases": [
+    "Hyginus I",
+    "Pope Hyginus",
+    "Pope Hyginus I",
+    "Saint Hyginus",
+    "Saint Hyginus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anicetus",
+   "aliases": [
+    "Anicetus I",
+    "Pope Anicetus",
+    "Pope Anicetus I",
+    "Saint Anicetus",
+    "Saint Anicetus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soter",
+   "aliases": [
+    "Soter I",
+    "Pope Soter",
+    "Pope Soter I",
+    "Saint Soter",
+    "Saint Soter I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eleutherius",
+   "aliases": [
+    "Eleutherus",
+    "Eleutherius I",
+    "Eleutherus I",
+    "Pope Eleutherius",
+    "Pope Eleutherus",
+    "Pope Eleutherius I",
+    "Pope Eleutherus I",
+    "Saint Eleutherius",
+    "Saint Eleutherus",
+    "Saint Eleutherius I",
+    "Saint Eleutherus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zephyrinus",
+   "aliases": [
+    "Zephyrinus I",
+    "Pope Zephyrinus",
+    "Pope Zephyrinus I",
+    "Saint Zephyrinus",
+    "Saint Zephyrinus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pontian",
+   "aliases": [
+    "Pontianus",
+    "Pontian I",
+    "Pontianus I",
+    "Pope Pontian",
+    "Pope Pontianus",
+    "Pope Pontian I",
+    "Pope Pontianus I",
+    "Saint Pontian",
+    "Saint Pontianus",
+    "Saint Pontian I",
+    "Saint Pontianus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anterus",
+   "aliases": [
+    "Anteros",
+    "Anterus I",
+    "Anteros I",
+    "Pope Anterus",
+    "Pope Anteros",
+    "Pope Anterus I",
+    "Pope Anteros I",
+    "Saint Anterus",
+    "Saint Anteros",
+    "Saint Anterus I",
+    "Saint Anteros I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fabian",
+   "aliases": [
+    "Fabian I",
+    "Pope Fabian",
+    "Pope Fabian I",
+    "Saint Fabian",
+    "Saint Fabian I",
+    "Fabianus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dionysius",
+   "aliases": [
+    "Dionysius I",
+    "Pope Dionysius",
+    "Pope Dionysius I",
+    "Saint Dionysius",
+    "Saint Dionysius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eutychian",
+   "aliases": [
+    "Eutychianus",
+    "Eutychian I",
+    "Eutychianus I",
+    "Pope Eutychian",
+    "Pope Eutychianus",
+    "Pope Eutychian I",
+    "Pope Eutychianus I",
+    "Saint Eutychian",
+    "Saint Eutychianus",
+    "Saint Eutychian I",
+    "Saint Eutychianus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Caius",
+   "aliases": [
+    "Gaius",
+    "Caius I",
+    "Gaius I",
+    "Pope Caius",
+    "Pope Gaius",
+    "Pope Caius I",
+    "Pope Gaius I",
+    "Saint Caius",
+    "Saint Gaius",
+    "Saint Caius I",
+    "Saint Gaius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marcellinus",
+   "aliases": [
+    "Marcellinus I",
+    "Pope Marcellinus",
+    "Pope Marcellinus I",
+    "Saint Marcellinus",
+    "Saint Marcellinus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eusebius",
+   "aliases": [
+    "Eusebius I",
+    "Pope Eusebius",
+    "Pope Eusebius I",
+    "Saint Eusebius",
+    "Saint Eusebius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Miltiades",
+   "aliases": [
+    "Melchiades",
+    "Miltiades I",
+    "Melchiades I",
+    "Pope Miltiades",
+    "Pope Melchiades",
+    "Pope Miltiades I",
+    "Pope Melchiades I",
+    "Saint Miltiades",
+    "Saint Melchiades",
+    "Saint Miltiades I",
+    "Saint Melchiades I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mark",
+   "aliases": [
+    "Marcus",
+    "Mark I",
+    "Marcus I",
+    "Pope Mark",
+    "Pope Marcus",
+    "Pope Mark I",
+    "Pope Marcus I",
+    "Saint Mark",
+    "Saint Marcus",
+    "Saint Mark I",
+    "Saint Marcus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liberius",
+   "aliases": [
+    "Liberius I",
+    "Pope Liberius",
+    "Pope Liberius I",
+    "Saint Liberius",
+    "Saint Liberius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Siricius",
+   "aliases": [
+    "Siricius I",
+    "Pope Siricius",
+    "Pope Siricius I",
+    "Saint Siricius",
+    "Saint Siricius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zosimus",
+   "aliases": [
+    "Zosimus I",
+    "Pope Zosimus",
+    "Pope Zosimus I",
+    "Saint Zosimus",
+    "Saint Zosimus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hilarius",
+   "aliases": [
+    "Hilary",
+    "Hilarus",
+    "Hilarius I",
+    "Hilary I",
+    "Hilarus I",
+    "Pope Hilarius",
+    "Pope Hilary",
+    "Pope Hilarus",
+    "Pope Hilarius I",
+    "Pope Hilary I",
+    "Pope Hilarus I",
+    "Saint Hilarius",
+    "Saint Hilary",
+    "Saint Hilarus",
+    "Saint Hilarius I",
+    "Saint Hilary I",
+    "Saint Hilarus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Simplicius",
+   "aliases": [
+    "Simplicius I",
+    "Pope Simplicius",
+    "Pope Simplicius I",
+    "Saint Simplicius",
+    "Saint Simplicius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Symmachus",
+   "aliases": [
+    "Symmachus I",
+    "Pope Symmachus",
+    "Pope Symmachus I",
+    "Saint Symmachus",
+    "Saint Symmachus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silverius",
+   "aliases": [
+    "Silverius I",
+    "Pope Silverius",
+    "Pope Silverius I",
+    "Saint Silverius",
+    "Saint Silverius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vigilius",
+   "aliases": [
+    "Vigilius I",
+    "Pope Vigilius",
+    "Pope Vigilius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sabinian",
+   "aliases": [
+    "Sabinianus",
+    "Sabinian I",
+    "Sabinianus I",
+    "Pope Sabinian",
+    "Pope Sabinianus",
+    "Pope Sabinian I",
+    "Pope Sabinianus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adeodatus I",
+   "aliases": [
+    "Pope Adeodatus I",
+    "Saint Adeodatus I",
+    "Deusdedit",
+    "Pope Deusdedit",
+    "Saint Deusdedit",
+    "Saint Adeodatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Severinus",
+   "aliases": [
+    "Severinus I",
+    "Pope Severinus",
+    "Pope Severinus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vitalian",
+   "aliases": [
+    "Vitalianus",
+    "Vitalian I",
+    "Vitalianus I",
+    "Pope Vitalian",
+    "Pope Vitalianus",
+    "Pope Vitalian I",
+    "Pope Vitalianus I",
+    "Saint Vitalian",
+    "Saint Vitalianus",
+    "Saint Vitalian I",
+    "Saint Vitalianus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adeodatus II",
+   "aliases": [
+    "Pope Adeodatus II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Donus",
+   "aliases": [
+    "Domnus",
+    "Donus I",
+    "Domnus I",
+    "Pope Donus",
+    "Pope Domnus",
+    "Pope Donus I",
+    "Pope Domnus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agatho",
+   "aliases": [
+    "Agathon",
+    "Agatho I",
+    "Agathon I",
+    "Pope Agatho",
+    "Pope Agathon",
+    "Pope Agatho I",
+    "Pope Agathon I",
+    "Saint Agatho",
+    "Saint Agathon",
+    "Saint Agatho I",
+    "Saint Agathon I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Conon",
+   "aliases": [
+    "Conon I",
+    "Pope Conon",
+    "Pope Conon I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sisinnius",
+   "aliases": [
+    "Sisinnius I",
+    "Pope Sisinnius",
+    "Pope Sisinnius I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zachary",
+   "aliases": [
+    "Zacharias",
+    "Zachariah",
+    "Zachary I",
+    "Zacharias I",
+    "Zachariah I",
+    "Pope Zachary",
+    "Pope Zacharias",
+    "Pope Zachariah",
+    "Pope Zachary I",
+    "Pope Zacharias I",
+    "Pope Zachariah I",
+    "Saint Zachary",
+    "Saint Zacharias",
+    "Saint Zachariah",
+    "Saint Zachary I",
+    "Saint Zacharias I",
+    "Saint Zachariah I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Valentine",
+   "aliases": [
+    "Valentine I",
+    "Pope Valentine",
+    "Pope Valentine I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marinus I",
+   "aliases": [
+    "Pope Marinus I",
+    "Martin II",
+    "Pope Martin II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Romanus",
+   "aliases": [
+    "Romanus I",
+    "Pope Romanus",
+    "Pope Romanus I"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marinus II",
+   "aliases": [
+    "Pope Marinus II",
+    "Martin III",
+    "Pope Martin III"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Agapetus II",
+   "aliases": [
+    "Agapitus II",
+    "Pope Agapetus II",
+    "Pope Agapitus II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Benedict IX",
+   "aliases": [
+    "Pope Benedict IX"
+   ],
+   "tier": 5,
+   "lore": "The only man to be pope three times, between 1032 and 1048. He once sold the papacy to his own godfather."
+  },
+  {
+   "answer": "Damasus II",
+   "aliases": [
+    "Pope Damasus II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gelasius II",
+   "aliases": [
+    "Pope Gelasius II"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hormisdas",
+   "aliases": [
+    "Hormisdas I",
+    "Pope Hormisdas",
+    "Pope Hormisdas I",
+    "Saint Hormisdas",
+    "Saint Hormisdas I"
+   ],
+   "tier": 6,
+   "lore": "Married before he was ordained. His son Silverius became pope too, in 536."
+  },
+  {
+   "answer": "Formosus",
+   "aliases": [
+    "Formosus I",
+    "Pope Formosus",
+    "Pope Formosus I"
+   ],
+   "tier": 6,
+   "lore": "In 897 a later pope had him dug up, dressed in his robes and put on trial in the Cadaver Synod. The dead pope was found guilty."
+  },
+  {
+   "answer": "Lando",
+   "aliases": [
+    "Landus",
+    "Lando I",
+    "Landus I",
+    "Pope Lando",
+    "Pope Landus",
+    "Pope Lando I",
+    "Pope Landus I"
+   ],
+   "tier": 6,
+   "lore": "Pope around 913. No later pope took a name never used before until John Paul I in 1978."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Saint Sixtus",
+   "aliases": [
+    "Saint Xystus"
+   ],
+   "reason": "Three sainted popes took that name. Add the number."
+  },
+  {
+   "answer": "Victor",
+   "aliases": [
+    "Pope Victor"
+   ],
+   "reason": "Three popes took that name. Add the number."
+  },
+  {
+   "answer": "Callixtus",
+   "aliases": [
+    "Pope Callixtus",
+    "Pope Calixtus",
+    "Pope Callistus",
+    "Calixtus",
+    "Callistus"
+   ],
+   "reason": "Three popes took that name. Add the number."
+  },
+  {
+   "answer": "Lucius",
+   "aliases": [
+    "Pope Lucius"
+   ],
+   "reason": "Three popes took that name. Add the number."
+  },
+  {
+   "answer": "Felix",
+   "aliases": [
+    "Pope Felix",
+    "Saint Felix"
+   ],
+   "reason": "Three popes took that name. Add the number."
+  },
+  {
+   "answer": "Marcellus",
+   "aliases": [
+    "Pope Marcellus"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Damasus",
+   "aliases": [
+    "Pope Damasus"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Anastasius",
+   "aliases": [
+    "Pope Anastasius"
+   ],
+   "reason": "Four popes took that name. Add the number."
+  },
+  {
+   "answer": "Gelasius",
+   "aliases": [
+    "Pope Gelasius"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Agapetus",
+   "aliases": [
+    "Pope Agapetus",
+    "Pope Agapitus",
+    "Agapitus"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Pelagius",
+   "aliases": [
+    "Pope Pelagius"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Adeodatus",
+   "aliases": [
+    "Pope Adeodatus"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Honorius",
+   "aliases": [
+    "Pope Honorius"
+   ],
+   "reason": "Four popes took that name. Add the number."
+  },
+  {
+   "answer": "Theodore",
+   "aliases": [
+    "Pope Theodore",
+    "Pope Theodorus",
+    "Theodorus"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Martin",
+   "aliases": [
+    "Pope Martin"
+   ],
+   "reason": "Three popes took that name, though the numbers run to five. Add the number."
+  },
+  {
+   "answer": "Eugene",
+   "aliases": [
+    "Pope Eugene",
+    "Pope Eugenius",
+    "Eugenius"
+   ],
+   "reason": "Four popes took that name. Add the number."
+  },
+  {
+   "answer": "Sergius",
+   "aliases": [
+    "Pope Sergius"
+   ],
+   "reason": "Four popes took that name. Add the number."
+  },
+  {
+   "answer": "Paschal",
+   "aliases": [
+    "Pope Paschal",
+    "Pope Pascal",
+    "Pascal"
+   ],
+   "reason": "Two popes took that name. Add the number."
+  },
+  {
+   "answer": "Marinus",
+   "aliases": [
+    "Pope Marinus"
+   ],
+   "reason": "Two popes took that name, and some lists call them Martin. Add the number."
+  },
+  {
+   "answer": "Leo XV",
+   "aliases": [
+    "Pope Leo XV",
+    "Clement XV",
+    "Pope Clement XV",
+    "Alexander IX",
+    "Pope Alexander IX",
+    "Sixtus VI",
+    "Pope Sixtus VI",
+    "Victor V",
+    "Pope Victor V",
+    "Callixtus IV",
+    "Pope Callixtus IV",
+    "Urban IX",
+    "Pope Urban IX",
+    "Lucius IV",
+    "Pope Lucius IV",
+    "Felix VI",
+    "Pope Felix VI",
+    "Marcellus III",
+    "Pope Marcellus III",
+    "Sylvester V",
+    "Pope Sylvester V",
+    "Julius IV",
+    "Pope Julius IV",
+    "Damasus III",
+    "Pope Damasus III",
+    "Anastasius V",
+    "Pope Anastasius V",
+    "Innocent XIV",
+    "Pope Innocent XIV",
+    "Boniface X",
+    "Pope Boniface X",
+    "Celestine VI",
+    "Pope Celestine VI",
+    "Gelasius III",
+    "Pope Gelasius III",
+    "John XXIV",
+    "Pope John XXIV",
+    "Agapetus III",
+    "Pope Agapetus III",
+    "Pelagius III",
+    "Pope Pelagius III",
+    "Benedict XVII",
+    "Pope Benedict XVII",
+    "Gregory XVII",
+    "Pope Gregory XVII",
+    "Adeodatus III",
+    "Pope Adeodatus III",
+    "Honorius V",
+    "Pope Honorius V",
+    "Theodore III",
+    "Pope Theodore III",
+    "Martin VI",
+    "Pope Martin VI",
+    "Eugene V",
+    "Pope Eugene V",
+    "Sergius V",
+    "Pope Sergius V",
+    "Paul VII",
+    "Pope Paul VII",
+    "Paschal IV",
+    "Pope Paschal IV",
+    "Nicholas VI",
+    "Pope Nicholas VI",
+    "Marinus III",
+    "Pope Marinus III",
+    "Francis II",
+    "Pope Francis II"
+   ],
+   "reason": "No pope has taken that number. Yet."
+  },
+  {
+   "answer": "Pius XIII",
+   "aliases": [
+    "Pope Pius XIII",
+    "Lenny Belardo"
+   ],
+   "reason": "A pope of television, from The Young Pope. No real pope has taken that number yet."
+  },
+  {
+   "answer": "John Paul III",
+   "aliases": [
+    "Pope John Paul III"
+   ],
+   "reason": "A pope of television, from The New Pope. No real pope has taken that number yet."
+  },
+  {
+   "answer": "Adrian VII",
+   "aliases": [
+    "Hadrian VII",
+    "Pope Adrian VII",
+    "Pope Hadrian VII"
+   ],
+   "reason": "A pope of fiction, from Frederick Rolfe's 1904 novel. No real pope has taken that number."
+  },
+  {
+   "answer": "Hippolytus",
+   "aliases": [
+    "Antipope Hippolytus",
+    "Saint Hippolytus",
+    "Hippolytus of Rome"
+   ],
+   "reason": "The first antipope, a rival claimant. He died a martyr, and is now a saint."
+  },
+  {
+   "answer": "Felix V",
+   "aliases": [
+    "Antipope Felix V",
+    "Pope Felix V",
+    "Amadeus VIII"
+   ],
+   "reason": "The last antipope of the Middle Ages: a duke of Savoy, who gave up his claim in 1449."
+  },
+  {
+   "answer": "Felix II",
+   "aliases": [
+    "Antipope Felix II",
+    "Pope Felix II"
+   ],
+   "reason": "An antipope, a rival claimant. Later popes of that name kept his number all the same."
+  },
+  {
+   "answer": "Boniface VII",
+   "aliases": [
+    "Antipope Boniface VII",
+    "Pope Boniface VII"
+   ],
+   "reason": "An antipope, a rival claimant. Later popes of that name kept his number all the same."
+  },
+  {
+   "answer": "John XVI",
+   "aliases": [
+    "Antipope John XVI",
+    "Pope John XVI"
+   ],
+   "reason": "An antipope, a rival claimant. Later popes of that name kept his number all the same."
+  },
+  {
+   "answer": "Benedict X",
+   "aliases": [
+    "Antipope Benedict X",
+    "Pope Benedict X"
+   ],
+   "reason": "An antipope, a rival claimant. Later popes of that name kept his number all the same."
+  },
+  {
+   "answer": "Alexander V",
+   "aliases": [
+    "Antipope Alexander V",
+    "Pope Alexander V"
+   ],
+   "reason": "An antipope, a rival claimant. Later popes of that name kept his number all the same."
+  },
+  {
+   "answer": "Novatian",
+   "aliases": [
+    "Antipope Novatian",
+    "Pope Novatian",
+    "Ursicinus",
+    "Antipope Ursicinus",
+    "Pope Ursicinus",
+    "Eulalius",
+    "Antipope Eulalius",
+    "Pope Eulalius",
+    "Laurentius",
+    "Antipope Laurentius",
+    "Pope Laurentius",
+    "Dioscorus",
+    "Antipope Dioscorus",
+    "Pope Dioscorus",
+    "Philip",
+    "Antipope Philip",
+    "Pope Philip",
+    "Constantine II",
+    "Antipope Constantine II",
+    "Pope Constantine II",
+    "Christopher",
+    "Antipope Christopher",
+    "Pope Christopher",
+    "Theodoric",
+    "Antipope Theodoric",
+    "Pope Theodoric",
+    "Albert",
+    "Antipope Albert",
+    "Pope Albert",
+    "Sylvester IV",
+    "Antipope Sylvester IV",
+    "Pope Sylvester IV",
+    "Anacletus II",
+    "Antipope Anacletus II",
+    "Pope Anacletus II",
+    "Victor IV",
+    "Antipope Victor IV",
+    "Pope Victor IV",
+    "Paschal III",
+    "Antipope Paschal III",
+    "Pope Paschal III"
+   ],
+   "reason": "An antipope: a rival claimant, not counted among the popes."
+  },
+  {
+   "answer": "John XX",
+   "aliases": [
+    "Pope John XX"
+   ],
+   "reason": "There never was a John XX. A medieval muddle over the numbers skipped him."
+  },
+  {
+   "answer": "Pope Joan",
+   "aliases": [
+    "Joan",
+    "Popess Joan"
+   ],
+   "reason": "A medieval legend of a woman who reigned in disguise. Historians have found no trace of her."
+  },
+  {
+   "answer": "Peter II",
+   "aliases": [
+    "Pope Peter II",
+    "Petrus Romanus",
+    "Peter the Roman"
+   ],
+   "reason": "No pope has dared take the first pope's name. A dubious old prophecy says the last will be Peter the Roman."
+  },
+  {
+   "answer": "Saint Valentine",
+   "aliases": [
+    "Valentine of Rome",
+    "Valentine of Terni"
+   ],
+   "reason": "The saint of 14 February was a martyred priest, never pope. A ninth-century pope did share his name."
+  },
+  {
+   "answer": "Saint Nicholas",
+   "aliases": [
+    "Nicholas of Myra",
+    "Santa Claus",
+    "Father Christmas"
+   ],
+   "reason": "The bishop of Myra, the first Santa Claus, never became pope. Five popes have shared his name."
+  },
+  {
+   "answer": "Saint Paul",
+   "aliases": [
+    "Paul the Apostle",
+    "Apostle Paul",
+    "Saint Paul the Apostle",
+    "Paul of Tarsus"
+   ],
+   "reason": "The apostle Paul was never pope, though six popes took his name."
+  },
+  {
+   "answer": "Saint Francis",
+   "aliases": [
+    "Francis of Assisi",
+    "Saint Francis of Assisi"
+   ],
+   "reason": "Francis of Assisi never became pope, though a pope of our own century took his name."
+  },
+  {
+   "answer": "Constantine the Great",
+   "aliases": [
+    "Emperor Constantine"
+   ],
+   "reason": "The emperor who embraced Christianity, not a pope. A pope of the 700s shared his name."
+  },
+  {
+   "answer": "Cesare Borgia",
+   "aliases": [
+    "Lucrezia Borgia"
+   ],
+   "reason": "A pope's child, never pope."
+  },
+  {
+   "answer": "Cardinal Richelieu",
+   "aliases": [
+    "Richelieu",
+    "Cardinal Wolsey",
+    "Wolsey",
+    "Thomas Wolsey",
+    "Cardinal Mazarin",
+    "Mazarin",
+    "John Henry Newman",
+    "Cardinal Newman",
+    "Newman",
+    "Reginald Pole",
+    "Cardinal Pole",
+    "Cardinal Manning"
+   ],
+   "reason": "A cardinal, but never pope."
+  },
+  {
+   "answer": "Martin Luther",
+   "aliases": [
+    "Luther"
+   ],
+   "reason": "The great rebel against Rome, never its bishop."
+  },
+  {
+   "answer": "Pope Shenouda III",
+   "aliases": [
+    "Shenouda III",
+    "Shenouda",
+    "Pope Shenouda",
+    "Tawadros II",
+    "Pope Tawadros II",
+    "Tawadros",
+    "Pope Tawadros"
+   ],
+   "reason": "A pope of the Coptic Church of Alexandria. The deep wants a bishop of Rome."
+  },
+  {
+   "answer": "Jesus",
+   "aliases": [
+    "Jesus Christ",
+    "Christ"
+   ],
+   "reason": "The founder of the faith, not one of its bishops."
+  },
+  {
+   "answer": "Alexander Pope",
+   "reason": "A poet, not a pontiff."
+  },
+  {
+   "answer": "Saint Benedict",
+   "aliases": [
+    "Benedict of Nursia",
+    "Saint Benedict of Nursia"
+   ],
+   "reason": "Benedict of Nursia, father of Western monks, was never pope. Fifteen popes have shared his name."
+  },
+  {
+   "answer": "Padre Pio",
+   "aliases": [
+    "Saint Pio",
+    "Pio of Pietrelcina",
+    "Saint Pio of Pietrelcina"
+   ],
+   "reason": "A friar of the last century, and a saint, but never pope."
+  },
+  {
+   "answer": "Saint Pelagius",
+   "aliases": [
+    "Saint Honorius",
+    "Saint Theodore",
+    "Saint Theodorus",
+    "Saint Marinus"
+   ],
+   "reason": "No pope of that name was made a saint."
+  }
+ ],
+ "decoys": [
+  "Tiberius"
+ ],
+ "section": "World"
+}
