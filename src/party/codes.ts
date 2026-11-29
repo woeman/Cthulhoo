@@ -61,6 +61,14 @@ export function signKind(input: string): SignKind | null {
   return null;
 }
 
+/** Whether it is written like a sign at all (a word and a number), whether or not any sign has that word. */
+export const signShaped = (input: string): boolean =>
+  /^[A-Z]{3,8}\d{1,3}$/.test(
+    String(input ?? '')
+      .toUpperCase()
+      .replace(/[^A-Z0-9]/g, ''),
+  );
+
 /** The sign as it is spoken: "Dagon seven". */
 export function signSpoken(sign: string): string {
   const [word, n] = sign.split('-');

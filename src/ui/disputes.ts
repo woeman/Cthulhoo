@@ -1,8 +1,10 @@
 // "The deep is wrong": a refused answer the player can dispute, on the reveal and in
-// the log of the dive. Disputes are kept for the surveyors who tend the question bank.
+// the log of the dive. A dispute goes to the surveyors' desk on the surface relay, where
+// whoever tends the question bank reads them all; it is kept on this device too.
 
 import { addDispute, disputeKey, makeDispute } from '../game/disputes';
 import { loadDisputes, saveDisputes } from '../game/storage';
+import { disputesTravel, sendDisputes } from '../party/dispute-send';
 import type { PromptDef } from '../game/types';
 import { icon } from './art';
 import { h } from './dom';
@@ -43,7 +45,10 @@ export function disputeBlock(prompt: PromptDef | undefined, inputs: string[], da
       btn.addEventListener('click', () => {
         if (btn.classList.contains('done')) return;
         const d = makeDispute(prompt, input, day);
-        if (d) saveDisputes(addDispute(loadDisputes(), d));
+        if (d) {
+          saveDisputes(addDispute(loadDisputes(), d));
+          void sendDisputes();
+        }
         btn.classList.add('done');
         label(true);
         opts.onDispute?.(input, !!d);
@@ -57,6 +62,6 @@ export function disputeBlock(prompt: PromptDef | undefined, inputs: string[], da
     { class: 'dispute-block' },
     h('p', { class: 'dispute-k' }, refused.length === 1 ? 'The deep refused' : 'The deep refused these'),
     list,
-    opts.note === false ? null : h('p', { class: 'dispute-note' }, 'Sure it was right? Say so, and the surveyors will teach the deep the answers it should know.'),
+    opts.note === false ? null : h('p', { class: 'dispute-note' }, disputesTravel() ? 'Sure it was right? Say so. It is sent to the surveyors, who teach the deep the answers it should know.' : 'Sure it was right? Say so, and it is kept in Settings for you to send to the surveyors.'),
   );
 }

@@ -31,6 +31,10 @@ class_name = "Census"
 name = "CLASSROOM"
 class_name = "Classroom"
 
+[[durable_objects.bindings]]
+name = "DISPUTES"
+class_name = "Disputes"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Seance", "Cult", "Census"]
@@ -39,3 +43,7 @@ new_sqlite_classes = ["Seance", "Cult", "Census"]
 [[migrations]]
 tag = "v2"
 new_sqlite_classes = ["Classroom"]
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["Disputes"]

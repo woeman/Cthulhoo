@@ -327,9 +327,11 @@ export interface TableSeat {
 /** The table in words, for a screen reader: "A séance table: four of twelve chairs taken, by Wren, Harrow, Ilse and Bram." */
 export function tableWords(seats: TableSeat[]): string {
   const sat = seats.filter((s) => s.state !== 'empty' && seatOf(s.mark));
-  const names = (state: SeatState) => sat.filter((s) => s.state === state).map((s) => s.name);
+  const names = (state: SeatState) => sat.filter((s) => s.state === state && s.name.trim()).map((s) => s.name);
+  // The picture at the door seats nameless figures: they are counted, not listed.
+  const who = sat.map((s) => s.name.trim()).filter(Boolean);
   let out = sat.length
-    ? `A séance table: ${cardinal(sat.length)} of ${cardinal(SEATS)} chairs taken, by ${listNames(sat.map((s) => s.name))}.`
+    ? `A séance table: ${cardinal(sat.length)} of ${cardinal(SEATS)} chairs taken${who.length ? `, by ${listNames(who)}` : ''}.`
     : `A séance table: all ${cardinal(SEATS)} chairs empty.`;
   const sealed = names('sealed');
   const waiting = names('waiting');
