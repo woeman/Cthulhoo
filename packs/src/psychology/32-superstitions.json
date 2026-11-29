@@ -1,0 +1,554 @@
+{
+ "id": "psychology-superstitions",
+ "text": "Name a superstition.",
+ "category": "myth",
+ "flavor": "Salt over the shoulder, fingers crossed, never on a Friday. The deep was the reason sailors had most of these.",
+ "rules": "Any common superstition, lucky or unlucky belief or ritual, described in a few words.",
+ "answers": [
+  {
+   "answer": "Black cat",
+   "aliases": [
+    "Black cats",
+    "Black cat crossing your path"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Walking under a ladder",
+   "aliases": [
+    "Ladder",
+    "Ladders",
+    "Under a ladder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Breaking a mirror",
+   "aliases": [
+    "Broken mirror",
+    "Mirror",
+    "Seven years bad luck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Friday the 13th",
+   "aliases": [
+    "Friday 13th",
+    "Friday the thirteenth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knock on wood",
+   "aliases": [
+    "Touch wood",
+    "Knocking on wood",
+    "Touching wood"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crossing your fingers",
+   "aliases": [
+    "Fingers crossed",
+    "Crossed fingers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Four-leaf clover",
+   "aliases": [
+    "Clover"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horseshoe",
+   "aliases": [
+    "Lucky horseshoe",
+    "Horseshoes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Throwing salt over your shoulder",
+   "aliases": [
+    "Spilling salt",
+    "Salt",
+    "Spilt salt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opening an umbrella indoors",
+   "aliases": [
+    "Umbrella indoors",
+    "Umbrella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Number 13",
+   "aliases": [
+    "Thirteen",
+    "Unlucky 13",
+    "Triskaidekaphobia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit's foot",
+   "aliases": [
+    "Lucky rabbit's foot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wishbone",
+   "aliases": [
+    "Pulling the wishbone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make a wish on a star",
+   "aliases": [
+    "Shooting star",
+    "Wishing on a star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blowing out birthday candles",
+   "aliases": [
+    "Birthday candles",
+    "Birthday wish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wishing well",
+   "aliases": [
+    "Throwing a coin in a fountain",
+    "Coin in a fountain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bless you",
+   "aliases": [
+    "Sneezing",
+    "Saying bless you"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beginner's luck",
+   "tier": 2
+  },
+  {
+   "answer": "Lucky number seven",
+   "aliases": [
+    "Lucky seven",
+    "Seven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Number four",
+   "aliases": [
+    "Unlucky four",
+    "Tetraphobia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucky eight",
+   "aliases": [
+    "Number eight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Itchy palm",
+   "aliases": [
+    "Itchy hand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Itchy nose",
+   "tier": 2
+  },
+  {
+   "answer": "Ears burning",
+   "aliases": [
+    "Burning ears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penny",
+   "aliases": [
+    "Find a penny, pick it up",
+    "Lucky penny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magpies",
+   "aliases": [
+    "Saluting a magpie",
+    "One for sorrow",
+    "Good morning Mr Magpie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bad luck comes in threes",
+   "aliases": [
+    "Things come in threes",
+    "Third time lucky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Step on a crack",
+   "aliases": [
+    "Don't step on the cracks",
+    "Cracks in the pavement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Evil eye",
+   "aliases": [
+    "Nazar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tossing the bouquet",
+   "aliases": [
+    "Bridal bouquet",
+    "Something borrowed, something blue",
+    "Something old, something new"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seeing the bride before the wedding",
+   "aliases": [
+    "Groom seeing the bride"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carrying the bride over the threshold",
+   "tier": 2
+  },
+  {
+   "answer": "Rain on your wedding day",
+   "tier": 2
+  },
+  {
+   "answer": "Shoes on the table",
+   "aliases": [
+    "New shoes on the table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat on the bed",
+   "tier": 2
+  },
+  {
+   "answer": "Whistling indoors",
+   "aliases": [
+    "Whistling at night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saying Macbeth in a theatre",
+   "aliases": [
+    "Macbeth",
+    "The Scottish Play"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Break a leg",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost light",
+   "tier": 3
+  },
+  {
+   "answer": "Bananas on a boat",
+   "aliases": [
+    "Bananas on board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Women on ships",
+   "aliases": [
+    "Women on board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Renaming a boat",
+   "aliases": [
+    "Changing a boat's name"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Killing an albatross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red sky at night",
+   "aliases": [
+    "Red sky at morning",
+    "Red sky at night, shepherd's delight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Groundhog Day",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A forecast by marmot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Itchy feet",
+   "tier": 3
+  },
+  {
+   "answer": "Never cut your nails at night",
+   "aliases": [
+    "Cutting nails at night"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chopsticks upright in rice",
+   "aliases": [
+    "Chopsticks in rice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucky cat",
+   "aliases": [
+    "Maneki-neko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bird poo",
+   "aliases": [
+    "Bird poop on you"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug landing on you"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dropping cutlery",
+   "aliases": [
+    "Dropping a knife",
+    "Dropping a fork"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Empty rocking chair",
+   "tier": 3
+  },
+  {
+   "answer": "Pointing at a rainbow",
+   "aliases": [
+    "Pointing at the moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Full moon",
+   "aliases": [
+    "Lunacy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holding your breath past a cemetery",
+   "aliases": [
+    "Holding your breath at a graveyard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Covering mirrors after a death",
+   "aliases": [
+    "Covering mirrors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owl hooting",
+   "aliases": [
+    "Owls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crows",
+   "aliases": [
+    "A murder of crows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wearing lucky socks",
+   "aliases": [
+    "Lucky underwear",
+    "Lucky charm",
+    "Lucky jersey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nelson 111",
+   "aliases": [
+    "Nelson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wish on an eyelash",
+   "aliases": [
+    "Eyelash wish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dandelion wish",
+   "aliases": [
+    "Blowing a dandelion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First footing",
+   "aliases": [
+    "First foot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Garlic against vampires"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gifting a knife",
+   "aliases": [
+    "Giving knives as a gift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleeping with your feet facing the door",
+   "aliases": [
+    "Feet facing the door"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fan death",
+   "tier": 3
+  },
+  {
+   "answer": "Picking up a pin",
+   "aliases": [
+    "See a pin and pick it up"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eating grapes at midnight",
+   "aliases": [
+    "Twelve grapes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-eyed peas on New Year",
+   "aliases": [
+    "New Year's food"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rubbing a Buddha's belly",
+   "tier": 4
+  },
+  {
+   "answer": "Peacock feathers indoors",
+   "aliases": [
+    "Peacock feathers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burying a statue of Saint Joseph",
+   "aliases": [
+    "Saint Joseph statue"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cats sucking breath",
+   "aliases": [
+    "Cat steals a baby's breath"
+   ],
+   "tier": 6,
+   "lore": "An old European belief that cats would sit on a sleeping baby and suck its breath away. The deep blames the cats for many things too."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Superstition",
+   "aliases": [
+    "Luck",
+    "Good luck",
+    "Bad luck",
+    "Lucky",
+    "Unlucky",
+    "Curse",
+    "Omen",
+    "Charm"
+   ],
+   "reason": "Which superstition? The deep wants a few words."
+  }
+ ],
+ "section": "Cognition"
+}
