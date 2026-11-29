@@ -1,0 +1,220 @@
+id: countries
+text: Name a country.
+category: geography
+flavor: Lines drawn on a map by people long dead. From far enough below, none of them show.
+rules: Any country in the world today: the 193 members of the United Nations, others widely treated as countries, the four nations of the United Kingdom, and self-governing countries inside a kingdom.
+---
+1 Australia | Aus | Oz
+1 United States | USA | US | United States of America | America | The States | Estados Unidos
+1 China | People's Republic of China | PRC | Zhongguo | Mainland China | Cathay
+1 England
+1 France
+1 Japan | Nippon | Nihon
+1 New Zealand | NZ | Aotearoa
+1 Italy | Italia
+1 Germany | Deutschland
+1 India | Bharat | Republic of India | Hindustan
+1 Canada
+1 United Kingdom | UK | Great Britain | Britain | GB | United Kingdom of Great Britain and Northern Ireland
+1 Brazil | Brasil | Federative Republic of Brazil
+1 Spain | España
+1 Russia | Russian Federation | Rossiya
+2 Greece | Hellas | Hellenic Republic
+2 Portugal
+2 Ireland | Republic of Ireland | Eire | Éire | Irish Republic
+2 Netherlands | Holland
+2 Switzerland | Swiss Confederation | Schweiz | Suisse | Svizzera | Helvetia | Swiss | Confoederatio Helvetica | Svizra | Swissland
+2 Sweden
+2 Norway
+2 Poland
+2 Belgium
+2 Austria | Österreich | Oesterreich | Republic of Austria | Ostria | Austrier
+2 Denmark
+2 Scotland
+2 Ukraine
+2 Croatia
+2 Finland
+2 Turkey | Türkiye | Republic of Türkiye
+2 Wales | Cymru
+2 Iceland
+2 Thailand | Siam | Kingdom of Thailand | Prathet Thai
+2 Vietnam | South Vietnam | North Vietnam
+2 South Korea | Republic of Korea | ROK | S Korea | Hanguk | Daehan Minguk | Korea
+2 Indonesia | Republic of Indonesia | Dutch East Indies
+2 Philippines | Pilipinas | Filipinas | Philippine Islands | Republic of the Philippines
+2 Pakistan | Islamic Republic of Pakistan
+2 Malaysia | Malaya | Federation of Malaya
+2 North Korea | DPRK | Democratic People's Republic of Korea | N Korea
+2 Singapore | Republic of Singapore | Singapura
+2 Iran | Persia | Islamic Republic of Iran
+2 Iraq | Irak | Republic of Iraq
+2 Afghanistan | Islamic Emirate of Afghanistan | Islamic Republic of Afghanistan
+2 Saudi Arabia | Saudi | KSA | Kingdom of Saudi Arabia
+2 Nepal
+2 Sri Lanka | Ceylon
+2 Israel | State of Israel
+2 Egypt | Misr | Arab Republic of Egypt | United Arab Republic
+2 Nigeria | Naija | Federal Republic of Nigeria
+2 South Africa | RSA | Republic of South Africa | Union of South Africa | S Africa | SA | Mzansi
+2 Kenya | Kenya Colony | East Africa Protectorate
+2 Morocco | Maroc | Al-Maghrib | Kingdom of Morocco
+2 Mexico | Méjico | United Mexican States | Estados Unidos Mexicanos
+2 Argentina | Argentine Republic | The Argentine | República Argentina
+2 Chile
+2 Peru
+2 Colombia | Columbia | Republic of Colombia
+2 Cuba
+2 Jamaica
+2 Fiji
+2 Papua New Guinea | PNG | Papua Niugini
+2 Samoa | Western Samoa
+2 Tonga | Friendly Islands
+3 Hungary | Magyarország | Republic of Hungary | Hungaria
+3 Malta
+3 Cyprus | Kypros | Republic of Cyprus
+3 Luxembourg | Luxemburg | Lëtzebuerg | Grand Duchy of Luxembourg
+3 Vatican City | Vatican | Holy See | Vatican City State | Vatican State | State of the Vatican City | Città del Vaticano
+3 Liechtenstein | Principality of Liechtenstein | Lickenstein | Liktenstein | Lichtenstine | Likenstine | Lickenstine
+3 Andorra | Principality of Andorra
+3 Kazakhstan | Kazakstan | Qazaqstan | Kazakh SSR | Kazakh Soviet Socialist Republic | Republic of Kazakhstan
+3 Bangladesh | East Pakistan | East Bengal
+3 Cambodia | Kampuchea | Khmer Republic | Kingdom of Cambodia
+3 Mongolia | Outer Mongolia | Mongol Uls | Mongolier
+3 Taiwan | Republic of China | ROC | Formosa | Chinese Taipei
+3 Myanmar | Burma | Republic of the Union of Myanmar
+3 Laos | Lao PDR | Lao | Lao People's Democratic Republic
+3 United Arab Emirates | UAE | Emirates | Trucial States
+3 Qatar | State of Qatar | Katar
+3 Syria | Syrian Arab Republic
+3 Palestine | State of Palestine | Palestinian Territories | West Bank | Gaza | Gaza Strip
+3 Maldives | Maldive Islands
+3 Bahrain | Bahrein | Kingdom of Bahrain
+3 Ethiopia | Abyssinia | Ityopia | Ethiopier
+3 Ghana | Gold Coast
+3 Madagascar | Malagasy Republic | Madagasikara
+3 Algeria | Algérie | Al-Jazair
+3 Libya | Libyan Arab Jamahiriya | Jamahiriya | State of Libya
+3 Somalia | Soomaaliya | Somali Republic | Italian Somaliland
+3 Zimbabwe | Rhodesia | Southern Rhodesia | Zim | Zimbabwe Rhodesia
+3 Uganda | Republic of Uganda | Ugander
+3 Tanzania | Tanganyika | United Republic of Tanzania
+3 Sudan | North Sudan | Republic of the Sudan | Anglo-Egyptian Sudan
+3 Tunisia | Tunisie
+3 Rwanda | Ruanda | Republic of Rwanda | Rwander
+3 Democratic Republic of the Congo | DR Congo | DRC | Democratic Republic of Congo | Congo-Kinshasa | Zaire | Belgian Congo | Congo Free State | Congo | DROC | Congo DR | Congo-Léopoldville
+3 Mauritius
+3 Seychelles
+3 Venezuela | Bolivarian Republic of Venezuela
+3 Bolivia | Plurinational State of Bolivia | Republic of Bolivia | Bolivier
+3 Ecuador
+3 Uruguay | Oriental Republic of Uruguay
+3 Paraguay | Republic of Paraguay
+3 Panama
+3 Costa Rica
+3 Haiti | Ayiti | Saint-Domingue
+3 Dominican Republic | DR | Dominican | República Dominicana
+3 Bahamas | Commonwealth of the Bahamas
+3 Barbados
+3 Trinidad and Tobago | Trinidad | Tobago | T&T
+3 Vanuatu | New Hebrides
+3 Czechia | Czech Republic | Česko | Czech | Czech Rep | Česká republika | Czechoslovakia | Checkia
+4 Czech Republic | Czechia
+4 Romania
+4 Serbia | Srbija | Republic of Serbia | Servia
+4 Bulgaria
+4 Northern Ireland
+4 Slovakia | Slovak Republic | Slovensko
+4 Slovenia
+4 Albania
+4 Estonia
+4 Latvia
+4 Lithuania
+4 Belarus | Byelorussia | Belorussia | White Russia | Byelorussian SSR | Belarusian SSR | Byelorussian Soviet Socialist Republic | Belarusian Soviet Socialist Republic | Republic of Belarus
+4 Monaco
+4 Bosnia and Herzegovina | Bosnia | Bosnia-Herzegovina | BiH
+4 Georgia | Sakartvelo
+4 San Marino | Most Serene Republic of San Marino | Republic of San Marino
+4 Uzbekistan | O'zbekiston | Uzbek SSR | Uzbek Soviet Socialist Republic | Republic of Uzbekistan :: The other doubly landlocked country. Reaching the sea means crossing two borders.
+4 Jordan | Hashemite Kingdom of Jordan | Transjordan
+4 Lebanon | Lebanese Republic
+4 Kuwait | State of Kuwait
+4 Yemen | North Yemen | South Yemen | Republic of Yemen
+4 Oman | Sultanate of Oman | Muscat and Oman
+4 Bhutan | Druk Yul | Kingdom of Bhutan | Bootan :: Measures its progress by Gross National Happiness as well as money.
+4 Timor-Leste | East Timor :: Became independent in 2002, the first new sovereign state of the 21st century.
+4 Senegal
+4 Cameroon | Kamerun | Cameroun
+4 Namibia | South West Africa
+4 Chad | Tchad | Republic of Chad
+4 Mali | French Sudan | Republic of Mali
+4 Botswana | Bechuanaland | Republic of Botswana
+4 Angola | Portuguese West Africa
+4 Zambia | Northern Rhodesia | Republic of Zambia | Zambier
+4 Niger | Republic of Niger
+4 Côte d'Ivoire | Ivory Coast | Republic of Côte d'Ivoire
+4 Mozambique | Portuguese East Africa
+4 Liberia
+4 Sierra Leone | Salone
+4 Cabo Verde | Cape Verde | Cape Verde Islands :: In 2013 it asked the world to stop translating its name and call it Cabo Verde.
+4 Comoros | Comoro Islands | Union of the Comoros
+4 Guatemala
+4 Honduras
+4 Nicaragua
+4 El Salvador | Salvador
+4 Belize | British Honduras :: The only country in Central America with English as its official language.
+4 Grenada
+4 Saint Lucia | St Lucia
+4 Antigua and Barbuda | Antigua | Barbuda
+4 Dominica | Commonwealth of Dominica
+4 Saint Kitts and Nevis | St Kitts and Nevis | Saint Kitts | St Kitts | Saint Christopher and Nevis | St Christopher and Nevis | Nevis
+4 Saint Vincent and the Grenadines | St Vincent and the Grenadines | Saint Vincent | St Vincent | SVG
+4 Solomon Islands | Solomons
+4 Cook Islands | Rarotonga | Cooks :: Self-governing since 1965, in free association with New Zealand. Its people carry New Zealand passports.
+4 Kiribati | Gilbert Islands :: The only country that lies in all four hemispheres.
+5 Montenegro
+5 North Macedonia | Macedonia | Republic of Macedonia | FYROM | Republic of North Macedonia | Former Yugoslav Republic of Macedonia | Makedonija | Severna Makedonija
+5 Kosovo | Kosova | Republic of Kosovo :: Declared independence in 2008 and is recognised by roughly half the world's countries.
+5 Moldova | Moldavia | Republic of Moldova | Moldavian SSR | Moldavian Soviet Socialist Republic
+5 Armenia | Hayastan | Armenian SSR | Armenian Soviet Socialist Republic | Republic of Armenia
+5 Azerbaijan | Azerbaidzhan | Azerbaijan SSR | Azerbaijani SSR | Azerbaijan Soviet Socialist Republic | Azerbaycan | Republic of Azerbaijan :: Its long shoreline faces only the Caspian, usually counted as a lake, so it is landlocked after all.
+5 Tajikistan | Tadjikistan | Tadzhikistan | Tajik SSR | Tajik Soviet Socialist Republic | Tadzhik SSR
+5 Kyrgyzstan | Kirghizia | Kyrgyz Republic | Kirgizstan | Kyrgyzia | Kirgizia | Kirghizstan | Kirghiz SSR | Kyrgyz SSR | Kirghiz Soviet Socialist Republic | Kyrgyz Soviet Socialist Republic
+5 Turkmenistan | Turkmenia | Turkmen SSR | Turkmen Soviet Socialist Republic
+5 Brunei | Brunei Darussalam :: Ruled by the same sultan since 1967.
+5 Eritrea
+5 Malawi | Nyasaland | Republic of Malawi
+5 Gambia
+5 Gabon | Gabonese Republic
+5 Togo | Togoland | French Togoland
+5 Benin | Dahomey
+5 Burkina Faso | Burkina | Upper Volta | Haute-Volta | Republic of Upper Volta
+5 Guinea | Guinea-Conakry | French Guinea
+5 Mauritania
+5 South Sudan | S Sudan | Southern Sudan | Republic of South Sudan :: The world's newest country, independent since 2011.
+5 Burundi | Urundi | Republic of Burundi
+5 Central African Republic | CAR | Central African Empire | Ubangi-Shari | Oubangui-Chari | Centrafrique | Central African Rep | Central Africa
+5 Djibouti | French Somaliland | French Territory of the Afars and the Issas | Jibuti
+5 Eswatini | Swaziland | Kingdom of Eswatini | Kingdom of Swaziland :: Called Swaziland until 2018. Africa's last absolute monarchy.
+5 Republic of the Congo | Republic of Congo | Congo-Brazzaville | Congo Republic | French Congo | Middle Congo | People's Republic of the Congo
+5 Equatorial Guinea | Spanish Guinea :: The only African country with Spanish as an official language.
+5 Guinea-Bissau | Portuguese Guinea
+5 São Tomé and Príncipe | São Tomé :: Africa's second-smallest country: two volcanic islands, with the equator crossing a tiny islet just offshore.
+5 Guyana | British Guiana | Co-operative Republic of Guyana | Guiana
+5 Suriname | Surinam | Dutch Guiana :: South America's smallest country, and the only one where Dutch is the official language.
+5 Palau | Belau
+5 Marshall Islands | Marshalls | Republic of the Marshall Islands
+5 Micronesia | Federated States of Micronesia | FSM
+5 Niue | Savage Island :: One of the largest raised coral islands on Earth, home to fewer than 2,000 people. Captain Cook called it Savage Island.
+6 Lesotho | Basutoland | Kingdom of Lesotho | Lesuto | Lesutu | Lesootoo | Lasutu :: Entirely surrounded by South Africa.
+6 Nauru | Pleasant Island :: The smallest island country, and one of the few countries with no official capital.
+6 Tuvalu | Ellice Islands :: Earns part of its income by renting out its internet domain, .tv.
+5 Greenland | Kalaallit Nunaat | Gronland | Grønland
+5 Hong Kong | HK | Hongkong
+5 Puerto Rico | Porto Rico
+5+ Faroe Islands | Aruba | Curaçao | Sint Maarten | Macau | Western Sahara | Somaliland | Northern Cyprus | Abkhazia | South Ossetia | Transnistria | Bermuda | Gibraltar | Cayman Islands | Isle of Man | Jersey | Guernsey | New Caledonia | French Polynesia | Tahiti | Guam | American Samoa | Tokelau | Falkland Islands | Sealand | Hutt River
+x Country | Countries | Nation | State | Land | World | Earth | Overseas | Abroad | Home :: Which one? The deep wants a name.
+x Africa | Asia | Europe | Antarctica | South America | North America | Oceania | America | Americas | Arctic | Middle East | Scandinavia | Caribbean | Balkans | Central America | Latin America | Pacific | Polynesia :: A continent or a region, not a country.
+x Sydney | Melbourne | London | Paris | New York | Tokyo | Rome | Dubai | Los Angeles | Bali | Amsterdam | Barcelona | Venice | Las Vegas | Phuket | Brisbane | Perth | Auckland | Berlin | Moscow | Beijing | Shanghai :: A city or an island, not a country.
+x Hawaii | California | Texas | Florida | Alaska | Queensland | Victoria | New South Wales | Tasmania | Western Australia | Tibet | Siberia | Sicily | Catalonia | Bavaria | Quebec | Kashmir | Kurdistan | Punjab | Zanzibar | Crimea :: Part of a country, not a country of its own.
+x Soviet Union | USSR | Yugoslavia | Czechoslovakia | East Germany | West Germany | Prussia | Persia | Siam | Rhodesia | Zaire | Ottoman Empire | Roman Empire | British Empire | Austria-Hungary | Tanganyika | Abyssinia | Mesopotamia | Babylon :: It was once. It is not on the map any more.
+x Narnia | Wakanda | Atlantis | Mordor | Oz | Genovia | Neverland | Westeros | Hogwarts | Middle-earth | Gilead | Panem | Latveria | Ruritania | Freedonia :: The deep has looked. It is not on any chart.

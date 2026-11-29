@@ -1,0 +1,241 @@
+id: capital-cities
+text: Name a capital city.
+category: geography
+flavor: Every country keeps one city for its secrets. The oldest are built on older ones.
+rules: The capital of any country in the world, including the nations of the United Kingdom and self-governing territories. Where a country has more than one capital, any of them counts.
+---
+1 London | Westminster | City of London | Greater London | Londres | Londinium | London City
+1 Paris | Lutetia | Paree | Paris City
+1 Tokyo | Edo | Tokio
+1 Rome | Roma | Rome City
+1 Beijing | Peking | Peiping | Pekin
+1 Berlin | Berlin City
+1 Madrid | Madrid City
+1 Moscow | Moskva | Moskau | Moscow City
+2 Lisbon | Lisboa | Lisbon City
+2 Dublin | Baile Átha Cliath | Dublin City
+2 Amsterdam | Mokum | Amsterdam City
+2 Brussels | Bruxelles | Brussel | City of Brussels | Brussels-Capital | Bruxelles-Capitale | Brussels City
+2 Vienna | Wien | Vienne | Vienna City
+2 Athens | Athina | Athinai | Athenai | Athens City
+2 Stockholm | Stockholm City
+2 Oslo | Christiania | Kristiania | Oslo City
+2 Copenhagen | København | Kopenhagen | Copenhagen City
+2 Edinburgh | Edinborough | Edinburough | Dùn Èideann | Auld Reekie | Edinburgh City
+2 Kyiv | Kiev | Kyyiv | Kiyv | Kyiv City
+2 Cardiff | Caerdydd | Cardiff City
+2 Bangkok | Krung Thep | Krung Thep Maha Nakhon
+2 Seoul
+2 New Delhi | Delhi
+2 Hanoi
+2 Manila | Metro Manila
+2 Jakarta | Djakarta | Batavia
+2 Kuala Lumpur | KL
+2 Singapore | Singapore City
+2 Kabul
+2 Tehran | Teheran
+2 Baghdad | Bagdad
+2 Jerusalem | Yerushalayim
+3 Prague | Praha | Prag | Prague City
+3 Warsaw | Warszawa | Warschau | Warsaw City
+3 Budapest | Budapest City
+3 Bern | Berne | Bern City
+3 Ankara | Angora | Ankara City
+3 Islamabad
+3 Kathmandu | Katmandu
+3 Pyongyang
+3 Taipei | Taibei
+3 Riyadh | Riyad | Ar-Riyad
+3 Abu Dhabi
+3 Doha
+3 Damascus | Dimashq
+3 Beirut | Beyrouth
+3 Dhaka | Dacca
+4 Helsinki | Helsingfors | Helsinki City
+4 Reykjavík | Reykjavík City
+4 Bucharest | București | Bucharest City
+4 Belgrade | Beograd | Belgrade City
+4 Sofia | Sophia | Sofiya | Sofia City
+4 Zagreb | Agram | Zagreb City
+4 Luxembourg | Luxembourg City | Luxemburg | Lëtzebuerg | Luxembourg-Ville
+4 Valletta | La Valletta | Il-Belt | Valletta City :: Built by the Knights of St John after the Great Siege of 1565.
+4 Tallinn | Reval | Tallinn City
+4 Riga | Riga City
+4 Vilnius | Vilna | Wilno | Vilnius City
+4 Tbilisi | Tiflis | Tbilisi City
+4 Yerevan | Erivan | Yerevan City | Erevan
+4 Baku | Baku City
+4 Astana | Nur-Sultan | Akmola | Tselinograd | Akmolinsk | Astana City | Aqmola :: Renamed five times between 1961 and 2022: Tselinograd, Akmola, Astana, Nur-Sultan, then Astana again.
+4 Phnom Penh
+4 Vientiane | Viangchan
+4 Colombo
+4 Amman
+4 Kuwait City | Kuwait
+4 Muscat | Masqat
+4 Ulaanbaatar | Ulan Bator | Urga :: The coldest national capital on Earth.
+4 Tashkent | Toshkent
+4 Manama
+4 Malé
+4 Sanaa
+5 Bratislava | Pressburg | Pozsony | Bratislava City
+5 Ljubljana | Laibach | Ljubljana City
+5 Minsk | Minsk City
+5 Sarajevo | Sarajevo City
+5 Tirana | Tirana City
+5 Belfast | Béal Feirste | Belfast City
+5 Nicosia | Lefkosia | Lefkoşa | North Nicosia | Lefkosha | Nicosia City
+5 Vaduz | Vaduz City :: Liechtenstein's prince still lives in the castle above the town.
+5 San Marino | City of San Marino | San Marino City | Città di San Marino
+5 Andorra la Vella | Andorra | Andorra la Vieja | Andorre-la-Vieille | Andorra la Vella City
+5 Vatican City | Vatican | Città del Vaticano | Vatican City State | Holy See
+5 Monaco | Monaco-Ville | Monaco City
+5 Skopje | Skoplje | Skopje City
+5 Chișinău | Kishinev | Chișinău City
+5 Pristina | Prishtina | Pristina City
+5 Douglas | Doolish | Douglas City
+5 Saint Helier | St Helier | Saint Helier City
+5 Saint Peter Port | St Peter Port | Saint Peter Port City
+5 Mariehamn | Maarianhamina | Mariehamn City
+5 Gibraltar | Gibraltar City
+5 Saint Anne | St Anne | St Anne's | Saint Anne's | Saint Anne City :: The main town of Alderney, a Channel Island with its own parliament, the States of Alderney.
+5 Podgorica | Titograd | Podgorica City :: Called Titograd from 1946 to 1992, after the Yugoslav leader Tito.
+5 Tórshavn | Tórshavn City :: Capital of the Faroe Islands, a self-governing nation within the Danish realm. One of the smallest capitals anywhere.
+5 Bishkek | Frunze | Pishpek :: Called Frunze in Soviet times, after a Red Army commander born there.
+5 Dushanbe | Stalinabad :: Its name means 'Monday' in Tajik, after the market once held there on that day.
+5 Ashgabat | Ashkhabad | Asgabat | Poltoratsk :: Holds the world record for the most buildings clad in white marble.
+5 Thimphu | Thimpu :: One of the few capitals with no traffic lights. Police direct the traffic by hand.
+5 Bandar Seri Begawan | Brunei Town
+5 Dili
+5 Naypyidaw | Nay Pyi Taw | Pyinmana :: Unveiled as the capital in 2005. Its main road has up to 20 lanes and is often almost empty.
+5 Putrajaya :: Malaysia's purpose-built seat of government since 1999, though Kuala Lumpur is still the official capital.
+5 Ramallah :: The seat of the Palestinian Authority, though Palestine names East Jerusalem as its capital.
+5 East Jerusalem | Al-Quds
+5 Aden :: Declared Yemen's temporary capital in 2015, after rebels seized Sanaa.
+5 The New Capital | New Administrative Capital | NAC :: A purpose-built city east of Cairo. Egypt's ministries began moving in from 2023, and it took this name in 2025.
+5 Sri Jayawardenepura Kotte | Kotte | Sri Jayewardenepura Kotte | Sri Jayawardenepura | Sri Jayewardenepura :: Sri Lanka's official capital, where parliament has sat since 1982, though most people would say Colombo.
+1 Canberra | Canbera | Canberra ACT
+2 Washington, D.C. | Washington | Washington DC | DC | Washington D.C. | District of Columbia
+2 Wellington | Te Whanganui-a-Tara | Welly
+2 Ottawa | Otawa
+2 Cairo | Al-Qahira | El Qahira
+3 Mexico City | Ciudad de México | Ciudad de Mexico | CDMX | Mexico DF
+3 Buenos Aires | Baires | BA
+3 Brasília | Brasilia
+3 Lima
+3 Havana | La Habana | Habana
+3 Nairobi
+3 Suva
+3 Port Moresby | Moresby | POM
+3 Santiago | Santiago de Chile
+3 Bogotá | Bogota | Santa Fe de Bogotá
+3 Kingston
+3 Cape Town | Kaapstad
+3 Pretoria | Tshwane
+3 Addis Ababa | Addis | Addis Abeba
+4 Caracas
+4 Quito
+4 La Paz
+4 Sucre
+4 Montevideo
+4 Asunción | Asuncion
+4 Panama City | Panamá | Ciudad de Panamá
+4 San José | San Jose
+4 Nassau
+4 Port-au-Prince | Port au Prince
+4 Santo Domingo
+4 San Juan
+4 Bloemfontein | Mangaung
+4 Abuja
+4 Accra
+4 Rabat
+4 Tunis
+4 Algiers | Alger | Al Jazair
+4 Tripoli | Tarabulus
+4 Khartoum
+4 Dakar
+4 Kampala
+4 Kigali
+4 Harare | Salisbury
+4 Lusaka
+4 Luanda
+4 Kinshasa | Léopoldville | Leopoldville
+4 Mogadishu | Muqdisho
+4 Dar es Salaam | Dar
+4 Dodoma
+4 Antananarivo | Tana | Tananarive
+4 Windhoek
+4 Apia
+4 Nuku'alofa | Nukualofa
+4 Port Vila | Vila
+4 Honiara
+5 Guatemala City | Ciudad de Guatemala | Guatemala
+5 San Salvador
+5 Tegucigalpa
+5 Managua
+5 Belmopan
+5 Georgetown
+5 Paramaribo
+5 Port of Spain | Port-of-Spain
+5 Bridgetown
+5 Castries
+5 Kingstown
+5 St. George's | Saint George's | St Georges
+5 Roseau
+5 Basseterre
+5 St. John's | Saint John's | St Johns
+5 Bamako
+5 Ouagadougou | Ouaga | Wagadugu
+5 Niamey
+5 N'Djamena | Ndjamena | Fort-Lamy
+5 Nouakchott
+5 Conakry
+5 Freetown
+5 Monrovia
+5 Yamoussoukro
+5 Abidjan
+5 Lomé | Lome
+5 Porto-Novo | Porto Novo
+5 Cotonou
+5 Yaoundé | Yaounde
+5 Libreville
+5 Brazzaville
+5 Bangui
+5 Malabo
+5 São Tomé | Sao Tome
+5 Praia
+5 Banjul | Bathurst
+5 Bissau
+5 Juba
+5 Asmara
+5 Djibouti | Djibouti City
+5 Bujumbura
+5 Gitega
+5 Lilongwe
+5 Maputo | Lourenço Marques
+5 Gaborone
+5 Maseru
+5 Mbabane
+5 Lobamba
+5 Moroni
+5 Victoria
+5 Port Louis
+5 Funafuti | Fongafale
+5 Tarawa | South Tarawa | Bairiki
+5 Majuro
+5 Palikir
+5 Yaren
+5 Avarua
+5 Alofi
+5 Nuuk | Godthåb | Godthab
+5 Nouméa | Noumea
+5 Papeete
+5 Hamilton
+5 Stanley | Port Stanley
+5 El Aaiún | Laayoune | El Aaiun
+5 Hargeisa
+6 Ngerulmud | Melekeok :: Capital of Palau since 2006, with a domed capitol modelled on Washington's and only a few hundred people living nearby.
+x Capital | Capital city | City | Town | Country | Capitol :: Which one? The deep wants a name.
+x Sydney | Melbourne | Brisbane | Perth | Adelaide | Hobart | Darwin | Gold Coast :: An Australian city, but the capital of the country is another one, built so these two would stop arguing.
+x Auckland | Christchurch | Queenstown :: New Zealand's capital is further south than the first, further north than the others.
+x New York | New York City | NYC | Los Angeles | LA | Chicago | San Francisco | Las Vegas | Miami | Boston | Toronto | Vancouver | Montreal | Rio de Janeiro | Rio | São Paulo | Sao Paulo | Lagos | Johannesburg | Casablanca | Marrakesh | Dubai | Mumbai | Shanghai | Hong Kong | Istanbul | Barcelona | Milan | Venice | Munich | Frankfurt | Zurich | Geneva | Glasgow | Manchester | Liverpool | Saint Petersburg | Kyoto | Osaka | Ho Chi Minh City | Saigon | Bali | Phuket | Honolulu | Cancun | Sydney Harbour :: A famous city, but not its country's capital.
+x Australia | England | France | America | USA | Japan | China | Italy | New Zealand | Germany | India | Spain | Canada :: That's the country. The deep wants its capital.
