@@ -1903,7 +1903,10 @@ export class App {
   private storyNow(career: Career, days: ReturnType<typeof loadDays>) {
     const relics = collectRelics(days, (id) => this.bank.about(id), this.theme).length;
     const kept = loadStory(STORY.id);
-    return storyProgress(STORY, storyFacts(career, relics), kept.read, kept.told);
+    // ?story=all lays every page open, for reading the whole story in a preview.
+    const all = new URLSearchParams(location.search).get('story') === 'all';
+    const facts = all ? { career: Infinity, streak: Infinity, dives: Infinity, relics: Infinity } : storyFacts(career, relics);
+    return storyProgress(STORY, facts, kept.read, kept.told);
   }
 
   /** The results' word of any page to hand that the diver has not yet looked at: it stays until the story is opened. */

@@ -17,6 +17,7 @@ replace `story.json`; no code changes.
 - **Results of a daily dive:** "A page is recovered", with a button to read it. It stays until
   the story has been opened once.
 - Practice dives, the séance and the classroom never show it.
+- To read the whole story without earning it (in a preview, say), add `?story=all` to the address.
 
 ## The file
 
