@@ -363,3 +363,23 @@ export function forgetRevision(packId: string): void {
   for (const [id, r] of Object.entries(all)) if (r.pack === packId) delete all[id];
   write('revision', JSON.stringify(all));
 }
+
+// The story: which fragments have been read, and which the diver has been told of.
+export interface StoryKept {
+  read: string[];
+  told: string[];
+}
+
+export function loadStory(storyId: string): StoryKept {
+  const o = asObject(asObject(readJson('story'))[storyId]);
+  return { read: strings(o.read), told: strings(o.told) };
+}
+
+/** Add to what is kept for a story; ids already there are not repeated. */
+export function keepStory(storyId: string, add: Partial<StoryKept>): StoryKept {
+  const all = asObject(readJson('story'));
+  const was = loadStory(storyId);
+  const now: StoryKept = { read: [...new Set([...was.read, ...(add.read ?? [])])], told: [...new Set([...was.told, ...(add.told ?? [])])] };
+  write('story', JSON.stringify({ ...all, [storyId]: now }));
+  return now;
+}
