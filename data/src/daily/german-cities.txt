@@ -1,0 +1,119 @@
+id: german-cities
+text: Name a city in Germany.
+category: geography
+flavor: Cathedrals, beer halls and castles on the Rhine. The deep hears bells from villages drowned by dams.
+rules: Any city or town in Germany, by its English or German name.
+---
+1 Berlin
+1 Munich | München | Muenchen
+1 Hamburg
+1 Frankfurt | Frankfurt am Main
+1 Cologne | Köln | Koln | Koeln
+2 Düsseldorf | Dusseldorf | Duesseldorf
+2 Stuttgart
+2 Dresden
+2 Leipzig
+2 Bonn
+2 Heidelberg
+2 Nuremberg | Nürnberg | Nurnberg
+2 Hanover | Hannover
+2 Dortmund
+2 Bremen
+2 Essen
+3 Aachen | Aix-la-Chapelle
+3 Bamberg
+3 Bayreuth
+3 Würzburg | Wurzburg
+3 Rothenburg ob der Tauber | Rothenburg
+3 Regensburg
+3 Augsburg
+3 Freiburg | Freiburg im Breisgau
+3 Baden-Baden
+3 Karlsruhe
+3 Mannheim
+3 Mainz
+3 Wiesbaden
+3 Trier
+3 Koblenz
+3 Kiel
+3 Lübeck | Lubeck
+3 Rostock
+3 Potsdam
+3 Weimar
+3 Erfurt
+3 Jena
+3 Magdeburg
+3 Halle
+3 Wolfsburg
+3 Ingolstadt
+3 Gelsenkirchen
+3 Bochum
+3 Duisburg
+3 Wuppertal
+3 Münster | Munster
+3 Osnabrück | Osnabruck
+3 Göttingen | Gottingen
+3 Kassel
+3 Braunschweig | Brunswick
+3 Hamelin | Hameln
+3 Oberammergau
+3 Garmisch-Partenkirchen | Garmisch
+3 Berchtesgaden
+3 Füssen | Fussen
+3 Passau
+3 Ulm
+3 Konstanz | Constance
+3 Tübingen | Tubingen
+3 Chemnitz | Karl-Marx-Stadt
+3 Zwickau
+3 Görlitz | Gorlitz
+3 Meissen | Meißen
+3 Wittenberg | Lutherstadt Wittenberg
+3 Eisenach
+3 Worms
+3 Speyer
+3 Mönchengladbach | Monchengladbach
+3 Leverkusen
+3 Hoffenheim | Sinsheim
+3 Kaiserslautern
+3 Saarbrücken | Saarbrucken
+3 Oldenburg
+3 Schwerin
+3 Stralsund
+3 Wismar
+3 Flensburg
+3 Bremerhaven
+3 Cuxhaven
+3 Hildesheim
+3 Goslar
+3 Quedlinburg
+3 Dessau
+3 Marburg
+3 Gießen | Giessen
+3 Darmstadt
+3 Heilbronn
+3 Pforzheim
+3 Offenbach
+3 Herzogenaurach
+3 Dachau
+3 Nördlingen | Nordlingen
+3 Dinkelsbühl | Dinkelsbuhl
+3 Lindau
+3 Cochem
+3 Bacharach
+3 Rüdesheim | Rudesheim
+3 Bernkastel-Kues
+3 Solingen
+3 Krefeld
+3 Paderborn
+3 Siegen
+3 Fulda
+3 Coburg
+3 Erlangen
+3 Fürth | Furth
+3 Bautzen
+3 Cottbus
+3 Frankfurt an der Oder | Frankfurt Oder
+6 Bielefeld :: A long-running German joke says Bielefeld does not exist. In 2019 the city offered a million euros to anyone who could prove that. Nobody could.
+x Germany | Deutschland | Bavaria | Bayern | Saxony | Black Forest | Rhine | Ruhr | Prussia :: A state or region, not a city.
+x Vienna | Salzburg | Zurich | Prague | Strasbourg | Amsterdam :: A fine city near Germany, but not in it.
