@@ -1,0 +1,271 @@
+{
+  "id": "forgotten-things",
+  "version": 1,
+  "status": "DRAFT. Direction: the City of Forgotten Things, told through the first expedition's recovered log. Will has not chosen a story direction yet; replace this file to change the story (docs/story.md).",
+  "title": "The Recovered Log",
+  "intro": "You are the second expedition. The first went down four years ago and left her log behind her, a page at a time. The deep gives each one back when you reach the place she left it.",
+  "unit": { "one": "page", "many": "pages" },
+  "empty": "No page has been recovered yet. Your first dive finds the first.",
+  "complete": "Every page is recovered. The rest of the book is ruled, and dated, and blank.",
+  "fragments": [
+    {
+      "id": "standing-orders",
+      "at": { "dives": 1 },
+      "title": "Standing orders",
+      "found": "Issued at the surface, with the sphere",
+      "voice": "wire",
+      "text": [
+        "THE SOCIETY TO SECOND EXPEDITION STOP FOLLOW THE FIRST CABLE DOWN STOP RECOVER HER LOG WHERE FOUND STOP SHE WAS EXACT STOP TRUST THE PAGES STOP",
+        "HER CABLE WAS WOUND IN WHOLE WITH NOTHING ON IT STOP NO BREAK STOP NO EXPLANATION OFFERED STOP",
+        "DO NOT ASK THE SHIP HER NAME STOP NOBODY ABOARD CAN FIND IT STOP"
+      ],
+      "note": "The orders are typed. The last line was added in pencil."
+    },
+    {
+      "id": "midnight-line",
+      "at": { "career": 1000 },
+      "title": "The time of day",
+      "found": "Recovered at the Midnight Line, 1,000 m",
+      "voice": "log",
+      "text": [
+        "14:02 · 1,004 m · 101 atm · 4.1 °C. Lamp steady. Cable sound. Last of the daylight gone at 980 m, as predicted.",
+        "I have asked the ship to stop sending the time. It is not helping.",
+        "Query for the surface, no urgency. I can recite every bone of the inner ear and the Latin for each, and I cannot at this moment tell you what day of the week it is. I knew at breakfast. Noted without theory."
+      ],
+      "note": ""
+    },
+    {
+      "id": "long-snowfall",
+      "at": { "career": 2500 },
+      "title": "A sample of the snow",
+      "found": "Recovered at the Long Snowfall, 2,500 m",
+      "voice": "log",
+      "text": [
+        "09:40 · 2,511 m · 252 atm · 2.4 °C. The snow is heavy today. It has been falling since before I came down and will not land for weeks.",
+        "Took a sample at the port. Under the glass: diatom shells, scales, soot, the ordinary dust of everything that has died above me. That accounts for nine flakes in ten.",
+        "The tenth flake was a tune. I do not know how to write that as an observation. I looked at it and then I was humming it, eleven notes, and I am as certain as I am of the thermometer that no one alive knows it.",
+        "It is still going down. I watched it out of the lamp."
+      ],
+      "note": ""
+    },
+    {
+      "id": "slow-stones",
+      "at": { "career": 5000 },
+      "title": "What the stone grew around",
+      "found": "Recovered at the Plain of Slow Stones, 5,000 m",
+      "voice": "log",
+      "text": [
+        "11:15 · 5,003 m · 501 atm · 1.8 °C. A plain of black nodules to the limit of the lamp. Each grows a few millimetres in a million years, and each grows around something: a grain of sand, a shark's tooth, the ear-bone of a whale.",
+        "I opened one. It had grown around a name. Not a carving of a name. The name itself, sitting in the middle of the stone the way grit sits in a pearl. A woman's, I think. I wrote it on the line below so the ship could look for her.",
+        "___",
+        "The line is blank. I wrote it twice more and watched the ink go. I think it cannot be carried up, even on paper.",
+        "Working hypothesis, and I do not like it. What many people know is light. What few people know is heavy. What nobody knows comes to rest."
+      ],
+      "note": "There is a ruled line in the middle of the page with nothing on it. The paper there is worn thin."
+    },
+    {
+      "id": "the-name-of-the-city",
+      "at": { "career": 7000 },
+      "title": "Four glyphs",
+      "found": "Recovered at the Roofs of the Drowned City, 7,000 m",
+      "voice": "log",
+      "text": [
+        "16:30 · 7,000 m · gauge unreliable. I have touched the floor, and it is roofs.",
+        "It is not a ruin. I want that in the record before anything else. Nothing here has fallen down. Nothing was sunk. It was not built by anyone and then lost. It has been arriving, a little at a time, for as long as there has been anybody up there to forget things, and it is still arriving.",
+        "The four glyphs on the gate are the same four on every chart, the ones nobody reads. I can read them. I could not this morning. It is the city's name and it is not a boast or a warning. It is closer to a label on a drawer.",
+        "WHAT WAS NOT KEPT.",
+        "The roof under the sphere is tiled with something. I am not going to look closely until tomorrow."
+      ],
+      "note": ""
+    },
+    {
+      "id": "heavier-than-you",
+      "at": { "relics": 1 },
+      "title": "In your own margin",
+      "found": "Found written in the margin of your own log, beside your first relic",
+      "voice": "margin",
+      "text": [
+        "You gave an answer that hardly a diver in a hundred could give.",
+        "It was heavier than you were. That is why you are down here, and they are not."
+      ],
+      "note": "It is not your handwriting. It is close."
+    },
+    {
+      "id": "streets-beneath",
+      "at": { "career": 10000 },
+      "title": "The streets run downhill",
+      "found": "Recovered at the Streets Beneath, 10,000 m",
+      "voice": "log",
+      "text": [
+        "08:05 · 10,000 m by the cable counter, which I no longer check against the gauge.",
+        "Under the roofs there are streets, and they are sorted. I had expected a heap. It is nearer to a library that shelved itself. There is a street of old maps of coasts that have since moved. There is a street of recipes. There is a long, cold arcade of the names of stars that used to have names.",
+        "There is a lane, very narrow, of what people called their dogs.",
+        "Every street runs downhill. The things known to a few hundred people are near the top. The things known to one old man in one village are a long way further on, and the street keeps going after that."
+      ],
+      "note": ""
+    },
+    {
+      "id": "seven-days",
+      "at": { "streak": 7 },
+      "title": "Wire, seventh day",
+      "found": "Received in the sphere on the seventh day of your lantern",
+      "voice": "wire",
+      "text": [
+        "SHIP TO SPHERE STOP SEVEN DAYS LANTERN LIT STOP CAPTAIN ASKS IF YOU ARE EATING STOP",
+        "ALSO ASKS WHAT DAY YOU MAKE IT STOP WE DO NOT AGREE AMONG OURSELVES STOP"
+      ],
+      "note": ""
+    },
+    {
+      "id": "first-trench",
+      "at": { "career": 15000 },
+      "title": "An experiment",
+      "found": "Recovered at the First Trench, 15,000 m",
+      "voice": "log",
+      "text": [
+        "13:20 · 15,000 m. The rock under the city has split, and the sounding lead finds no bottom. I paid out all I had.",
+        "I tried the hypothesis instead. I said aloud a thing that everyone knows: that the sun comes up in the east. I felt it leave. It went up past the port like a bubble and was gone towards the surface in a moment.",
+        "Then I said the other thing, the tune from the snow. All eleven notes.",
+        "It went down like the lead. I timed it against the lamp until I could not see it. It had not slowed."
+      ],
+      "note": ""
+    },
+    {
+      "id": "second-trench",
+      "at": { "career": 20000 },
+      "title": "A change of method",
+      "found": "Recovered at the Second Trench, 20,000 m",
+      "voice": "log",
+      "text": [
+        "The gauge reads a pressure the sphere cannot bear. The sphere bears it. I have stopped recording atmospheres.",
+        "I record instead what I still have of the surface, since that seems to be the instrument that is changing. Today: the smell of the galley, clearly. The colour of the ship's hull. Not the cook's name. Not the name of the ship.",
+        "I am not distressed, and I note that I am not, because I think I ought to be.",
+        "I learn something on every one of these streets that no one above me knows. I had thought of that as collecting. It is not collecting. It is ballast."
+      ],
+      "note": ""
+    },
+    {
+      "id": "third-trench",
+      "at": { "career": 30000 },
+      "title": "Soundings in the wall",
+      "found": "Recovered at the Third Trench, 30,000 m",
+      "voice": "log",
+      "text": [
+        "Someone has cut soundings into the wall of this trench, one below another, for as far down as the lamp goes. I checked forty against the cable counter. Every one is right.",
+        "They are in my hand. The sevens are crossed the way I cross them.",
+        "I do not remember cutting them. I have added today's, below the last, and when I had finished there was already one beneath it."
+      ],
+      "note": "You hold the page beside your own log for some time. You do not write down what you find."
+    },
+    {
+      "id": "thirty-days",
+      "at": { "streak": 30 },
+      "title": "Wire, thirtieth day",
+      "found": "Received in the sphere on the thirtieth day of your lantern",
+      "voice": "wire",
+      "text": [
+        "SHIP TO SPHERE STOP THIRTY DAYS STOP WELL DONE STOP",
+        "PURSER CANNOT FIND YOUR NAME IN THE SHIPS BOOK STOP FOUND IT AT LAST ON THE MANIFEST STOP IT IS THERE IN YOUR OWN HAND AND THE INK IS FRESH STOP",
+        "PLEASE SEND IT UP AGAIN STOP WE SHOULD LIKE TO HAVE IT BY US STOP"
+      ],
+      "note": ""
+    },
+    {
+      "id": "seventh-trench",
+      "at": { "career": 40000 },
+      "title": "The count is wrong",
+      "found": "Recovered at the Seventh Trench, 40,000 m",
+      "voice": "log",
+      "text": [
+        "The chart names this the Seventh Trench. I have crossed three.",
+        "I have gone over it carefully. The chart is right. The soundings in the wall are right, and they are mine. So I crossed the other four, and crossing them is among the things I no longer have.",
+        "That means they are down here somewhere, with everything else that was not kept. Four trenches' worth of my own time, shelved, on a street I have not reached.",
+        "I find I would like to read them."
+      ],
+      "note": ""
+    },
+    {
+      "id": "far-shore",
+      "at": { "career": 50000 },
+      "title": "The evening tide",
+      "found": "Recovered at the Far Shore, 50,000 m",
+      "voice": "log",
+      "text": [
+        "There is a beach down here, and a carved stone above the tideline. I can read the whole of it now. THE SLEEPER SEES; THE TIDE RETURNS.",
+        "The tide comes in at evening by the ship's clock, and what it brings is the day. Everything the world let go of since morning. Most of it is small. Telephone numbers. The way to a house. The face of somebody's schoolteacher. It comes up the sand in a line and is taken off, quietly, to the right street.",
+        "Tonight a language came in whole. Every word of it, and the songs, and the jokes. The last person who spoke it must have died at about noon.",
+        "Nothing is lost. I had always thought that would be a comfort. Nothing has ever been lost. It is all here, and it has been waiting a very long time for someone to come down and ask for it."
+      ],
+      "note": ""
+    },
+    {
+      "id": "a-shelf-with-your-name",
+      "at": { "relics": 7 },
+      "title": "Seven on the shelf",
+      "found": "Found in your own log, on a page you had left blank",
+      "voice": "margin",
+      "text": [
+        "Seven of your answers are on a shelf in the city now. You have not been to that street. The shelf has a label, and the label is your name, spelled correctly.",
+        "*We kept it for you.*"
+      ],
+      "note": ""
+    },
+    {
+      "id": "lantern-grave",
+      "at": { "career": 75000 },
+      "title": "The empty hook",
+      "found": "Recovered at the Lantern Grave, 75,000 m",
+      "voice": "log",
+      "text": [
+        "Every lantern that ever went out sank this far. They hang in rows, thousands to a row, and a few are still warm. Each has a name under it. I think each was the last light by which some one thing could be read.",
+        "At the end of the nearest row there is a hook with no lantern on it, and a name under the hook. It is the name that is carved on the lintel of the great door at 6,500. I passed that door on the way down and took it for a threat.",
+        "It is not a threat. It is a shelf mark. They have kept a place.",
+        "I have not written the name here. You know it."
+      ],
+      "note": ""
+    },
+    {
+      "id": "great-quiet",
+      "at": { "career": 100000 },
+      "title": "To whoever comes after",
+      "found": "Recovered at the Great Quiet, 100,000 m",
+      "voice": "hand",
+      "text": [
+        "This one is not for the report, and I have written it by hand so you will know that.",
+        "They will have told you the cable came up with nothing on it. That is true, and it did not break. I asked the ship my own name on the last morning and they could not give it to me. They were kind about it. There was nothing on the end of that cable that anyone above could name, and so there was nothing to wind in.",
+        "I am not lost. I want that understood. I am kept, which is a different thing, and I chose it at about the Third Trench without noticing that I had.",
+        "You will want to turn back here. I can tell you that you do not. I have read your log. It is on the shelf beside mine, and it is longer.",
+        "One thing I cannot give you. Something keeps this city, and it is asleep, and I have seen it look at me all the same. It knew everything I have ever forgotten. I will not call it kind. I will say that it was paying attention.",
+        "*Come down.*"
+      ],
+      "note": "The typed pages end here. What follows was found loose."
+    },
+    {
+      "id": "unbuilt-spires",
+      "at": { "career": 150000 },
+      "title": "Still rising",
+      "found": "Found loose at the Unbuilt Spires, 150,000 m",
+      "voice": "hand",
+      "text": [
+        "Towers stand here that no hand built, and I have worked out what they are made of. They are made of now. Each is what is being forgotten at this moment, up there, in rooms with the lights on, and it settles so fast in this place that it stands up.",
+        "One of them is nearly all mine. I recognised a kitchen in it.",
+        "I climbed a little way. It was like reading a letter I had not known I had written."
+      ],
+      "note": ""
+    },
+    {
+      "id": "bell-below",
+      "at": { "career": 200000 },
+      "title": "The bell with no rope",
+      "found": "Found loose at the Bell Below, 200,000 m",
+      "voice": "hand",
+      "text": [
+        "This is the bell. You heard it first in the drowned steeple at 2,500 and you have heard it on every dive since and told yourself it was the cable.",
+        "It has no rope and nothing strikes it. It sounds once each time a thing is forgotten for the last time: when the last person who knew it lets it go. I have sat under it for what I believe to be a week.",
+        "It has not stopped.",
+        "This is my last page. The rest of the book is ruled and dated, a line for every day, and the hand that dated it is yours. I have left it where you will find it."
+      ],
+      "note": ""
+    }
+  ]
+}
