@@ -1,0 +1,254 @@
+/* The story's pages in the Logbook. A recovered page is always a slip of surface
+   paper, whatever the depth, so it reads the same in the Shallows and on the floor.
+   The voice decides the hand: typewritten log, pen, telegram, a pencilled margin. */
+
+.story-intro {
+  margin: 0;
+}
+
+.story-tally {
+  margin: var(--space-3) 0 var(--space-4);
+  font-family: var(--font-log);
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.story-tally b {
+  font-weight: 400;
+  font-size: var(--step-1);
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.story-empty,
+.story-next {
+  margin: var(--space-4) 0 0;
+  font-style: italic;
+  color: var(--color-ink-muted);
+}
+
+.story-next__k {
+  font-style: normal;
+  color: var(--color-ink);
+}
+
+.story-pages {
+  list-style: none;
+  display: grid;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--color-rule-soft);
+}
+
+.story-leaf > summary {
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  min-height: 48px;
+  padding: var(--space-3) var(--space-1);
+  border-top: 1px solid var(--color-rule-soft);
+  cursor: pointer;
+  color: var(--color-ink-muted);
+  transition: color var(--dur-quick);
+}
+
+.story-leaf > summary::-webkit-details-marker {
+  display: none;
+}
+
+.story-leaf > summary:hover,
+.story-leaf[open] > summary {
+  color: var(--color-ink);
+}
+
+.story-leaf__folio {
+  flex: none;
+  min-width: 4.4em;
+  font-family: var(--font-display-caps);
+  font-size: var(--step--1);
+  letter-spacing: var(--tracking-caps);
+  color: var(--color-ink);
+}
+
+.story-leaf__title {
+  min-width: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  line-height: 1.25;
+}
+
+.story-leaf__new {
+  display: none;
+  flex: none;
+  align-self: center;
+  padding: 1px var(--space-2);
+  border: 1px solid currentColor;
+  font-family: var(--font-display-caps);
+  font-size: var(--step--2);
+  letter-spacing: var(--tracking-caps);
+  color: var(--color-accent);
+}
+
+.story-leaf[data-unread] .story-leaf__new {
+  display: inline-block;
+}
+
+/* a small plus that turns to a minus, as on the Codex */
+.story-leaf > summary::after {
+  content: '';
+  flex: none;
+  align-self: center;
+  width: 11px;
+  height: 11px;
+  margin-left: auto;
+  background:
+    linear-gradient(currentColor, currentColor) center / 11px 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1px 11px no-repeat;
+  opacity: 0.8;
+}
+
+.story-leaf[open] > summary::after {
+  background: linear-gradient(currentColor, currentColor) center / 11px 1px no-repeat;
+}
+
+.sheet .story-leaf__note {
+  margin: 0 var(--space-2) var(--space-5);
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--color-ink-muted);
+}
+
+/* ------------------------------------------------------------ the paper */
+
+.story-page {
+  --paper: #efe7d4;
+  --ink: #1d1813;
+  --ink-soft: #5b5143;
+  position: relative;
+  margin: var(--space-1) 0 var(--space-4);
+  padding: var(--space-5) var(--space-5) var(--space-6);
+  color: var(--ink);
+  background: url('../../art/textures/paper-grain.png') var(--paper);
+  background-blend-mode: multiply;
+  box-shadow: 0 14px 30px -14px rgb(0 0 0 / 0.6);
+}
+
+.sheet .story-page p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.sheet .story-page__text p + p {
+  margin-top: 0.9em;
+}
+
+.sheet .story-page p.story-page__found {
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px dashed rgb(29 24 19 / 0.4);
+  font-family: var(--font-display-caps);
+  font-size: var(--step--2);
+  letter-spacing: var(--tracking-caps);
+  color: var(--ink-soft);
+}
+
+.story-page__text {
+  font: var(--step--1) / 1.6 var(--font-log);
+  letter-spacing: 0.01em;
+  overflow-wrap: break-word;
+}
+
+/* a line ruled for something that would not stay written */
+.story-page__ruled {
+  height: 1.6em;
+  border-bottom: 1px solid rgb(29 24 19 / 0.55);
+  background: linear-gradient(90deg, transparent, rgb(29 24 19 / 0.07) 30%, rgb(29 24 19 / 0.1) 55%, transparent);
+}
+
+/* words cut in stone, copied out */
+.story-page__inscription {
+  padding: var(--space-2) 0;
+  font-family: var(--font-display-caps);
+  font-size: var(--step-0);
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* the deep, which never says much */
+.story-page__deep {
+  padding-top: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-style: italic;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #123f44;
+}
+
+/* written by hand, and not for the report */
+.story-page[data-voice='hand'] .story-page__text {
+  font: italic var(--step-0) / 1.55 var(--font-display);
+  letter-spacing: 0;
+}
+
+/* a telegram from the ship */
+.story-page[data-voice='wire'] .story-page__text {
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.story-page[data-voice='wire'] b {
+  font-weight: 400;
+  color: #8e2b1d;
+  letter-spacing: 0.12em;
+}
+
+/* pencil, in the margin of your own log */
+.story-page[data-voice='margin'] {
+  padding-left: var(--space-6);
+  border-left: 1px solid rgb(142 43 29 / 0.5);
+}
+
+.story-page[data-voice='margin'] .story-page__text {
+  font: italic var(--step-0) / 1.5 var(--font-display);
+  color: #4a4f5c;
+  rotate: -0.6deg;
+}
+
+/* ------------------------------------------------------------ on the results */
+
+.story-notice {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  text-align: center;
+}
+
+.story-notice p {
+  margin: 0;
+}
+
+.story-notice__k {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  color: var(--color-ink);
+}
+
+.story-notice__title {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+.story-notice__found {
+  font-family: var(--font-log);
+  font-size: var(--step--2);
+  color: var(--color-ink-muted);
+}
+
+.story-notice .btn {
+  margin-top: var(--space-2);
+}

@@ -5,6 +5,7 @@
 
 import { cleanCount, type CensusCount } from './census';
 import type { CultBoard } from './cult';
+import { DISPUTES_BATCH, cleanDisputeRow, type DisputeReport, type DisputeRow } from './disputes';
 import type { ClientMsg, ErrorCode, SeanceView, ServerMsg, Verdict } from './types';
 
 export const RELAY_URL = String(import.meta.env.VITE_RELAY_URL ?? '').replace(/\/+$/, '');
@@ -266,3 +267,24 @@ export const censusRead = (day: number, id: string, items: Array<{ id: string; a
   call<{ counts: unknown }>(`/census/${day}/read`, post({ id, prompts: items })).then((r) =>
     (Array.isArray(r.counts) ? r.counts : []).map(cleanCount).filter((c): c is CensusCount => !!c),
   );
+
+// ------------------------------------------------------------------ the surveyors' desk
+
+/**
+ * Tell the surveyors of answers the deep refused that a diver says were right.
+ * Sent a few at a time; resolves to how many were sent, and rejects when the
+ * relay could not be reached (they are kept on the device and sent later).
+ */
+export async function disputesRaise(id: string, reports: DisputeReport[]): Promise<number> {
+  let sent = 0;
+  for (let i = 0; i < reports.length; i += DISPUTES_BATCH) {
+    const batch = reports.slice(i, i + DISPUTES_BATCH);
+    await call<{ counted: number }>('/disputes', post({ id, disputes: batch }));
+    sent += batch.length;
+  }
+  return sent;
+}
+
+/** The surveyors' desk: every disputed answer the relay holds, the most voiced first. */
+export const disputesRead = (since = 0): Promise<DisputeRow[]> =>
+  call<{ disputes: unknown }>(`/disputes${since > 0 ? `?since=${Math.floor(since)}` : ''}`).then((r) => (Array.isArray(r.disputes) ? r.disputes : []).map(cleanDisputeRow).filter((d): d is DisputeRow => !!d));

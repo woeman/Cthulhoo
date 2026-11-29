@@ -6,6 +6,9 @@
 import '../../styles/class-extras.css';
 import { addOwnAnswer, loadOwnSets, ownSetOf, saveOwnSet } from '../../game/ownsets';
 import { answersCsv, dropClassLog, givenBy, listClassLogs, logDivers, logFileName, marksCsv, questionCount, refusedOf, uncountedOf, type ClassLog, type ClassLogHead, type LogCell, type LogQuestion, type LogWords } from '../../party/class-log';
+import { raiseRefused } from '../../party/dispute-send';
+import { cleanDisputeReport, type DisputeReport } from '../../party/disputes';
+import { hasRelay } from '../../party/online';
 import { fmtMetres, h } from '../../ui/dom';
 import { listNames } from '../seance/model';
 import { sealEl, tierName } from '../seance/parts';
@@ -250,7 +253,28 @@ export class ResultsScene extends Scene {
         }
         return li;
       });
-      const d = h('details', { class: 'cr-refused' }, h('summary', {}, h('span', {}, `Refused: ${plural(refused.length, 'different answer')}`)), h('ul', { class: 'cr-refusals' }, ...items)) as HTMLDetailsElement;
+      // A question of the deep's own (not the teacher's): what the class was refused can go to whoever tends the bank.
+      let send: HTMLElement | null = null;
+      const reports = refused.map((r) => cleanDisputeReport({ prompt: q.prompt.id, input: r.text, verdict: 'unknown' })).filter((r): r is DisputeReport => !!r);
+      if (!set && reports.length && hasRelay()) {
+        const btn = h('button', { class: 'btn ghost cr-send no-print', type: 'button' }, 'Send these to the surveyors') as HTMLButtonElement;
+        btn.addEventListener('click', () => {
+          this.click();
+          btn.disabled = true;
+          raiseRefused(reports).then(
+            () => {
+              btn.textContent = 'Sent to the surveyors';
+              tell(`${plural(reports.length, 'refused answer')} to this question sent to the surveyors, who will add the ones that were right.`);
+            },
+            () => {
+              btn.disabled = false;
+              tell('The surface relay could not be reached. Check the connection and try again.');
+            },
+          );
+        });
+        send = h('p', { class: 'cr-send-row no-print' }, btn, h('span', { class: 'cr-send-note' }, 'If the class was right, the deep should learn it.'));
+      }
+      const d = h('details', { class: 'cr-refused' }, h('summary', {}, h('span', {}, `Refused: ${plural(refused.length, 'different answer')}`)), h('ul', { class: 'cr-refusals' }, ...items), send) as HTMLDetailsElement;
       details.push(d);
       refusedEl = d;
     }

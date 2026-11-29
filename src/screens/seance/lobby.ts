@@ -7,6 +7,7 @@ import { icon } from '../../ui/art';
 import { signSpoken } from '../../party/codes';
 import { CANDLE_CHOICES, MAX_SITTERS, SECONDS_CHOICES, type SeanceView } from '../../party/types';
 import { choiceNames } from '../../game/topics';
+import { qrSvg } from '../../ui/qr';
 import { topicPicker, type TopicPicker } from '../../ui/topics';
 import { cardinal, capitalise, configLine, seatsOf, shareLink, tablesOf } from './model';
 import { choiceRow, markEl, SeanceTable, shareButton, signEl, tableSeats } from './parts';
@@ -244,6 +245,13 @@ export class TableLobbyScene extends Scene {
     this.table.glass(view.sign, 'sign');
     this.wait = h('p', { class: 'sc-tl-wait' });
     this.read = h('p', { class: 'sc-tl-config' });
+    // The quickest way in from across the room: a square for a phone's camera.
+    let qr: HTMLElement | null = null;
+    try {
+      qr = h('div', { class: 'sc-tl-qr', html: qrSvg(shareLink(location.href, view.sign), { label: `A code to join the séance: ${linkText(view.sign)}` }) });
+    } catch {
+      /* an address too long for a code: the sign and the link still serve */
+    }
     this.el = h(
       'div',
       { class: 'sc-scene sc-table-lobby', 'aria-labelledby': titleId },
@@ -253,7 +261,8 @@ export class TableLobbyScene extends Scene {
         { class: 'sc-tl-side' },
         this.heading('h2', 'Join the séance', 'kicker sc-tl-k', titleId),
         signEl(view.sign, signSpoken(view.sign), 'sc-sign sc-sign-grand'),
-        h('p', { class: 'sc-tl-how' }, 'On a phone, open Cthulhoo, choose the Séance, then Join a séance, and give this sign.'),
+        h('p', { class: 'sc-tl-how' }, qr ? 'Point a phone’s camera at the square. Or open Cthulhoo, choose the Séance, then Join a séance, and give this sign.' : 'On a phone, open Cthulhoo, choose the Séance, then Join a séance, and give this sign.'),
+        qr,
         h('p', { class: 'sc-tl-url' }, linkText(view.sign)),
         this.wait,
         this.read,

@@ -92,7 +92,7 @@ export function careerStrip(career: Career, marks: MilestoneDef[], news: News | 
       'div',
       { class: 'cs-side' },
       lantern,
-      h('span', { class: 'visually-hidden' }, lit ? `Lantern lit for ${career.streak} days; your next dive counts ×${career.nextMult.toFixed(1)}.` : 'Lantern unlit; dive today to light it.'),
+      h('span', { class: 'visually-hidden' }, lit ? `Lantern lit for ${career.streak} ${career.streak === 1 ? 'day' : 'days'}; your next dive counts ×${career.nextMult.toFixed(1)}.` : 'Lantern unlit; dive today to light it.'),
       wards,
     ),
     nextMilestoneRow(career, marks),
