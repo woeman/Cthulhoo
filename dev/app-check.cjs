@@ -93,7 +93,9 @@ const answersFor = (text) => {
   if (facts.workers === 0) pass('No service worker: the game is read from the files inside the app.');
   else fail('A service worker was registered inside the app.');
 
-  // ---- the back button closes a sheet, and the app stays in front (tried at the first question, where the bar with Settings shows)
+  // ---- the back button closes a sheet, and the app stays in front. Tried at the first question of a
+  // throwaway dive, where the bar with Settings shows. A question gives 25 seconds of air and these
+  // steps take longer than that on the emulator, so the dive that is played comes afterwards, afresh.
   const backButton = async () => {
     await tap(page.getByRole('button', { name: 'Settings', exact: true }));
     await page.waitForSelector('.sheet', { timeout: 10000 });
@@ -111,34 +113,45 @@ const answersFor = (text) => {
     }
     if (closed && (await focus()).includes(PKG)) pass('The back button closes the sheet on top and the app stays open.');
     else fail(`The back button did not close the sheet (in front: ${await focus()}).`);
-    // Back again, mid-question: the game asks before the dive is left, and "Keep diving" stays.
-    if (closed) {
+    // Back again, in the dive: the game asks before the dive is left, and leaving returns to the title.
+    if (closed && (await page.locator('.prompt-screen, .reveal-screen').count())) {
       await toFront();
       await sh('input keyevent KEYCODE_BACK');
       const ask = page.locator('.sheet', { hasText: 'Leave the dive?' });
       if (await until(ask.waitFor({ timeout: 10000 }))) {
-        await tap(ask.getByRole('button', { name: 'Keep diving' }));
-        if (await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 8000 })) && (await page.locator('.prompt-screen').count()))
-          pass('Back during a question asks before leaving the dive, and "Keep diving" carries on.');
-        else fail('"Keep diving" did not return to the question.');
-      } else fail(`Back during a question did not ask before leaving the dive (in front: ${await focus()}).`);
+        await shot('02b-leave-the-dive');
+        await tap(ask.getByRole('button', { name: 'Return to the surface' }));
+        if (await until(page.getByRole('button', { name: /Begin the descent/ }).first().waitFor({ timeout: 20000 })))
+          pass('Back during a dive asks before leaving it, and leaving returns to the title.');
+        else fail('"Return to the surface" did not return to the title.');
+      } else fail(`Back during a dive did not ask before leaving it (in front: ${await focus()}).`);
     }
-    // whatever happened, carry on with the dive with nothing on top
-    if (await page.locator('.sheet').count()) await page.keyboard.press('Escape').catch(() => {});
-    await until(page.waitForSelector('.sheet', { state: 'detached', timeout: 3000 }));
   };
+  const origin = new URL(facts.href).origin;
+  const beginDive = async () => {
+    // The emulator has no graphics card: drawing the moving deep in software at full size takes
+    // seconds a frame once the keyboard opens, which starves the page (and this check) of time.
+    // ?scale=0.25 draws it at a quarter of the size, which a software GPU keeps up with. A real
+    // phone draws it with its own GPU and picks its own size. ?fresh: unsaved and uncounted.
+    await page.goto(`${origin}/?fresh&scale=0.25`);
+    await tap(page.getByRole('button', { name: /Begin the descent/ }).first(), 60000);
+    const howTo = page.locator('.sheet').getByRole('button', { name: /Begin the descent/ });
+    if (await until(howTo.waitFor({ timeout: 5000 }))) await tap(howTo);
+    await page.waitForSelector('.prompt-screen .question', { timeout: 45000 });
+  };
+  try {
+    await beginDive();
+    await shot('03-question');
+    await backButton();
+  } catch (e) {
+    await shot('02-back-failed');
+    fail(`Trying Settings and the back button stopped: ${e.message}`);
+  }
 
   // ---- a whole dive, unsaved and uncounted (?fresh), so the census never hears of it.
-  // The emulator has no graphics card: drawing the moving deep in software at full size takes
-  // seconds a frame once the keyboard opens, which starves the page (and this check) of time.
-  // ?scale=0.25 draws it at a quarter of the size, which a software GPU keeps up with. A real
-  // phone draws it with its own GPU and picks its own size.
-  await page.goto(`${new URL(facts.href).origin}/?fresh&scale=0.25`);
-  await tap(page.getByRole('button', { name: /Begin the descent/ }).first(), 60000);
-  const howTo = page.locator('.sheet').getByRole('button', { name: /Begin the descent/ });
-  if (await until(howTo.waitFor({ timeout: 5000 }))) await tap(howTo);
   const said = [];
   try {
+    await beginDive();
     for (let q = 0; q < 7; q++) {
       await page.waitForSelector('.prompt-screen .question', { timeout: 45000 });
       await page.waitForSelector('input.answer:not([disabled])', { timeout: 20000 });
@@ -147,10 +160,6 @@ const answersFor = (text) => {
       const list = answersFor(text);
       if (!list.length) throw new Error(`no answers known for the question "${flat(text)}"`);
       const word = list[(q * 3) % list.length];
-      if (q === 0) {
-        await shot('03-question');
-        await backButton();
-      }
       await page.fill('input.answer', word);
       await page.press('input.answer', 'Enter');
       await page.waitForSelector('.reveal-screen', { timeout: 30000 });
@@ -167,6 +176,13 @@ const answersFor = (text) => {
     pass(`A whole daily dive plays: ${said.join(', ')}. Total ${flat(await page.locator('#total').textContent().catch(() => ''))}.`);
   } catch (e) {
     await shot('05-dive-failed');
+    const where = await page.evaluate(() => ({
+      screens: [...document.querySelectorAll('.screen')].map((e) => e.className).join(' | '),
+      sheet: document.querySelector('.sheet')?.textContent?.slice(0, 120) ?? '',
+      input: (() => { const i = document.querySelector('input.answer'); return i ? `value="${i.value}" disabled=${i.disabled}` : 'none'; })(),
+      text: (document.querySelector('.screen:last-of-type')?.textContent ?? '').replace(/\s+/g, ' ').slice(0, 200),
+    })).catch((err) => ({ error: String(err) }));
+    info(`Where the dive stood: ${JSON.stringify(where)}`);
     fail(`The dive stopped after ${said.length} answers: ${e.message}`);
   }
   if (page.isClosed()) fail('The game\'s page closed during the dive (the app or its WebView stopped).');

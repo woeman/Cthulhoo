@@ -160,7 +160,7 @@ jobs:
             adb logcat -c || true
             nohup adb logcat -v time > app-check/logcat.txt 2>&1 &
             adb install -r out/cthulhoo-test.apk
-            node dev/app-check.cjs app-check || (echo "---- what the phone logged last ----"; grep -E -i "FATAL|crash|lowmemory|killing|ANR|cthulhoo|chromium|webview" app-check/logcat.txt | tail -n 80; exit 1)
+            node dev/app-check.cjs app-check || (echo "---- what the phone logged last ----"; grep -E -i "FATAL|crash|lowmemory|killing|ANR|cthulhoo|chromium|webview" app-check/logcat.txt | grep -v SafeAreaInset | tail -n 30; exit 1)
       - uses: actions/upload-artifact@v4
         if: always()
         with:
