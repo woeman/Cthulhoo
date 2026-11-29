@@ -1,0 +1,180 @@
+id: south-american-cities
+text: Name a city in South America.
+category: geography
+flavor: Andes snow, Amazon heat, carnival drums at midnight. The river runs all the way down to us.
+rules: Any city or town in a South American country, by its local or English name.
+---
+1 Rio de Janeiro | Rio | Rio de Janiero
+1 Buenos Aires | Buenos Aries | Bs As
+1 São Paulo | Sao Paulo | Sao Palo
+1 Lima
+1 Santiago | Santiago de Chile
+1 Bogotá | Bogota
+1 Quito
+1 Caracas
+2 Brasília | Brasilia
+2 Montevideo
+2 La Paz
+2 Cusco | Cuzco
+2 Medellín | Medellin
+2 Cartagena | Cartagena de Indias
+2 Cali
+2 Asunción | Asuncion
+2 Salvador | Salvador da Bahia
+2 Recife
+2 Manaus
+2 Fortaleza
+2 Belo Horizonte
+2 Porto Alegre
+2 Curitiba
+2 Guayaquil
+2 Valparaíso | Valparaiso
+2 Mendoza
+2 Córdoba | Cordoba
+2 Rosario
+2 Ushuaia
+2 Sucre
+2 Georgetown
+2 Paramaribo
+2 Cayenne
+2 Santa Cruz | Santa Cruz de la Sierra
+2 Arequipa
+2 Mar del Plata
+2 Florianópolis | Florianopolis | Floripa
+3 Belém | Belem
+3 Natal
+3 João Pessoa | Joao Pessoa
+3 Maceió | Maceio
+3 Aracaju
+3 Teresina
+3 São Luís | Sao Luis
+3 Goiânia | Goiania
+3 Campinas
+3 Santos
+3 Niterói | Niteroi
+3 Petrópolis | Petropolis
+3 Paraty | Parati
+3 Búzios | Buzios
+3 Ouro Preto
+3 Foz do Iguaçu | Foz do Iguacu
+3 Vitória | Vitoria
+3 Cuiabá | Cuiaba
+3 Campo Grande
+3 Porto Velho
+3 Macapá | Macapa
+3 Boa Vista
+3 Rio Branco
+3 Palmas
+3 Olinda
+3 Joinville
+3 Pelotas
+3 Puerto Iguazú | Puerto Iguazu
+3 Bariloche | San Carlos de Bariloche
+3 El Calafate
+3 Salta
+3 Tucumán | Tucuman | San Miguel de Tucumán
+3 La Plata
+3 Bahía Blanca | Bahia Blanca
+3 Puerto Madryn
+3 Punta Arenas
+3 Puerto Natales
+3 Puerto Montt
+3 Concepción | Concepcion
+3 Viña del Mar | Vina del Mar
+3 Antofagasta
+3 Arica
+3 Iquique
+3 Valdivia
+3 La Serena
+3 San Pedro de Atacama
+3 Punta del Este
+3 Colonia del Sacramento | Colonia
+3 Salto
+3 Ciudad del Este
+3 Encarnación | Encarnacion
+3 Cochabamba
+3 Potosí | Potosi
+3 Oruro
+3 El Alto
+3 Uyuni
+3 Trujillo
+3 Iquitos
+3 Puno
+3 Chiclayo
+3 Piura
+3 Nazca | Nasca
+3 Cuenca
+3 Baños | Banos
+3 Otavalo
+3 Puerto Ayora
+3 Barranquilla
+3 Santa Marta
+3 Bucaramanga
+3 Cúcuta | Cucuta
+3 Pereira
+3 Manizales
+3 Leticia
+3 Maracaibo
+3 Valencia
+3 Barquisimeto
+3 Mérida | Merida
+3 Ciudad Bolívar | Ciudad Bolivar
+3 Ciudad Guayana
+3 Stanley | Port Stanley
+3 Kourou
+4 Juliaca
+4 Aguas Calientes | Machu Picchu Pueblo
+4 Ayacucho
+4 Huaraz
+4 Tacna
+4 Cajamarca
+4 Pucallpa
+4 Loja
+4 Ambato
+4 Riobamba
+4 Manta
+4 Esmeraldas
+4 Popayán | Popayan
+4 Pasto
+4 Ibagué | Ibague
+4 Villavicencio
+4 Mompox | Mompós | Santa Cruz de Mompox
+4 Maturín | Maturin
+4 Cumaná | Cumana
+4 Barcelona Venezuela
+4 Tarija
+4 Trinidad
+4 Copacabana
+4 Concepción Paraguay
+4 Paysandú | Paysandu
+4 Rivera
+4 Neuquén | Neuquen
+4 Comodoro Rivadavia
+4 Río Gallegos | Rio Gallegos
+4 San Juan
+4 Santa Fe
+4 Posadas
+4 Corrientes
+4 Resistencia
+4 Temuco
+4 Rancagua
+4 Talca
+4 Calama
+4 Coyhaique
+4 Ribeirão Preto | Ribeirao Preto
+4 Londrina
+4 Uberlândia | Uberlandia
+4 Juiz de Fora
+4 Sorocaba
+4 Blumenau
+4 Gramado
+4 Santarém | Santarem
+4 Nieuw Nickerie
+4 Linden
+4 Saint-Laurent-du-Maroni | St Laurent du Maroni
+6 Puerto Williams :: A small Chilean town on Navarino Island, south of the Beagle Channel. It is often called the southernmost city in the world.
+6 Fordlândia | Fordlandia :: A town Henry Ford built in the Brazilian Amazon in 1928 to grow rubber. The plantation failed, and the American-style town was largely abandoned.
+x City | Town | South America | Brazil | Argentina | Peru | Chile | Colombia | Amazon | Patagonia :: That is a country or a region. Which city?
+x Mexico City | Havana | Panama City | Guadalajara :: A Latin American city, but not in South America.
+x Machu Picchu :: An Inca citadel, long empty. Which town or city?
+x El Dorado :: A city of legend. No one has ever found it.

@@ -1,0 +1,321 @@
+id: famous-islands
+text: Name a famous island.
+category: geography
+flavor: A green shape on the horizon, gulls overhead, surf on the reef. Some islands are not on any chart.
+rules: Any real island anywhere in the world, by its local or English name. Island nations count by their main island.
+---
+1 Hawaii | Hawai'i | Big Island
+1 Tasmania | Tassie | Tazzie | Van Diemen's Land
+1 Bali
+1 Greenland
+1 Iceland
+1 Madagascar
+1 Ireland | Eire
+1 Great Britain | Britain
+1 Sicily | Sicilia
+1 Fiji
+1 Jamaica
+1 Cuba
+2~ Australia :: Most call it a continent, though it is sometimes called the island continent. The deep counts it.
+2 North Island | Te Ika-a-Maui
+2 South Island | Te Waipounamu
+2 Borneo
+2 Sumatra
+2 Java
+2 New Guinea | Papua New Guinea | PNG | Papua
+2 Sri Lanka | Ceylon
+2 Honshu
+3 Hokkaido
+3 Okinawa
+2 Taiwan | Formosa
+3 Hong Kong Island | Hong Kong
+2 Singapore
+2 Phuket
+3 Ko Samui | Koh Samui | Samui
+3 Boracay
+3 Luzon
+3 Mindanao
+2 Maldives
+2 Mauritius
+3 Seychelles | Mahé | Mahe
+2 Zanzibar
+2 Crete
+2 Santorini | Thira | Thera
+2 Mykonos
+3 Corfu
+3 Rhodes
+2 Cyprus
+2 Malta
+2 Sardinia | Sardegna
+2 Corsica
+2 Capri
+2 Ibiza
+2 Mallorca | Majorca
+2 Tenerife
+3 Gran Canaria
+3 Lanzarote
+3 Madeira
+2 Isle of Man
+2 Isle of Wight
+3 Jersey
+3 Guernsey
+2 Skye | Isle of Skye
+2 Alcatraz
+2 Manhattan
+2 Long Island
+3 Ellis Island
+3 Staten Island
+3 Martha's Vineyard | Marthas Vineyard
+3 Nantucket
+3 Key West
+2 Puerto Rico
+2 Barbados
+2 Bermuda
+2 Bahamas | Nassau | New Providence
+3 Trinidad
+3 Tobago
+3 Hispaniola
+2 Galápagos | Galapagos | Galapagos Islands
+2 Easter Island | Rapa Nui
+2 Tahiti
+2 Bora Bora
+2 Samoa | Upolu | Savai'i
+3 Tonga | Tongatapu
+3 Vanuatu
+2 Christmas Island
+2 Norfolk Island
+2 Lord Howe Island | Lord Howe
+2 Rottnest | Rottnest Island | Rotto
+2 K'gari | Fraser Island | Kgari
+2 Kangaroo Island | KI
+2 Phillip Island
+3 Magnetic Island | Maggie
+2 Hamilton Island | Hammo
+3 Whitsunday Island
+3 Thursday Island | TI
+3 Cockatoo Island
+3 Stradbroke | North Stradbroke | Straddie
+3 Moreton Island
+2 Baffin Island
+2 Vancouver Island
+2 Newfoundland
+3 Prince Edward Island | PEI
+3 Robben Island
+3 St Helena | Saint Helena
+3 Elba
+3 Murano
+3 Burano
+3 Lindisfarne | Holy Island
+3 Iona
+3 Anglesey | Ynys Môn | Ynys Mon
+3 Orkney | Mainland Orkney
+3 Shetland
+3 Lewis | Isle of Lewis | Lewis and Harris | Harris
+3 Mull | Isle of Mull
+3 Islay
+3 Arran | Isle of Arran
+3 St Michael's Mount | Saint Michael's Mount
+3 Lundy
+3 Ascension Island | Ascension
+3 Tristan da Cunha
+3 Pitcairn | Pitcairn Island
+3 Falklands | Falkland Islands | East Falkland | West Falkland | Malvinas
+3 South Georgia
+3 Svalbard | Spitsbergen
+3 Faroe Islands | Faroes | Streymoy
+3 Gotland
+3 Bornholm
+3 Saaremaa
+3 Heligoland | Helgoland
+3 Sylt
+3 Rügen | Rugen
+3 Mont-Saint-Michel | Mont Saint Michel
+3 Belle-Île | Belle Ile
+3 Île de Ré | Ile de Re
+3 Ischia
+3 Lampedusa
+3 Stromboli
+3 Vulcano
+3 Lipari
+3 Hvar
+3 Korčula | Korcula
+3 Brač | Brac
+3 Krk
+3 Kefalonia | Cephalonia
+3 Zakynthos | Zante
+3 Lesbos | Lesvos
+3 Kos
+3 Naxos
+3 Paros
+3 Ithaca
+3 Delos
+3 Patmos
+3 Euboea | Evia
+3 Aegina
+3 Hydra
+3 Menorca | Minorca
+3 Formentera
+3 Fuerteventura
+3 La Palma
+3 Azores | São Miguel | Sao Miguel
+3 Cape Verde | Santiago Cape Verde
+3 Bioko
+3 Socotra
+3 Bahrain
+3 Hormuz | Hormuz Island
+3 Lakshadweep
+3 Andaman Islands | Andamans
+3 Langkawi
+3 Penang
+3 Lombok
+3 Komodo
+3 Flores
+3 Sulawesi | Celebes
+3 Timor
+3 Ambon
+3 Palawan
+3 Cebu
+3 Bohol
+3 Jeju | Jeju Island | Cheju
+3 Hainan
+3 Kyushu
+3 Shikoku
+3 Sakhalin
+3 Miyajima | Itsukushima
+3 Iwo Jima | Iwo To
+3 Guam
+3 Saipan
+3 Midway | Midway Atoll
+3 Wake Island
+3 Bikini Atoll | Bikini
+3 Tarawa
+3 Guadalcanal
+3 Bougainville
+3 New Caledonia | Grande Terre
+3 Rarotonga
+3 Aitutaki
+3 Moorea
+3 Nuku Hiva
+3 Maui
+3 Oahu | O'ahu
+3 Kauai | Kaua'i
+3 Molokai | Moloka'i
+3 Lanai | Lana'i
+3 Aleutian Islands | Aleutians
+3 Kodiak
+3 Victoria Island
+3 Ellesmere Island
+3 Cape Breton
+3 Montreal Island | Île de Montréal
+3 Roanoke
+3 Mackinac Island | Mackinac
+3 Catalina | Santa Catalina
+3 Angel Island
+3 Coney Island
+3 Rikers Island | Rikers
+3 Isla Margarita | Margarita
+3 Curaçao | Curacao
+3 Aruba
+3 Bonaire
+3 St Lucia | Saint Lucia
+3 Grenada
+3 Antigua
+3 St Kitts | Saint Kitts
+3 Martinique
+3 Guadeloupe
+3 Dominica
+3 Anguilla
+3 Montserrat
+3 Grand Cayman | Cayman Islands | Caymans
+3 Turks and Caicos | Providenciales
+3 Isla Mujeres
+3 Cozumel
+3 Chiloé | Chiloe
+3 Tierra del Fuego
+3 Marajó | Marajo
+3 Robinson Crusoe Island | Más a Tierra
+3 Devil's Island | Devils Island
+3 Bruny Island | Bruny
+3 Maria Island
+3 Flinders Island
+3 King Island
+3 Melville Island
+3 Groote Eylandt
+3 Heron Island
+3 Lizard Island
+3 Dunk Island
+3 Green Island
+3 Dirk Hartog Island
+3 Barrow Island
+3 Macquarie Island
+3 Heard Island
+3 Waiheke
+3 Stewart Island | Rakiura
+3 White Island | Whakaari
+3 Chatham Islands | Chatham Island | Rekohu
+3 Kiritimati | Christmas Island Kiribati
+3 Banaba
+3 Nauru
+3 Tuvalu | Funafuti
+3 Kiribati
+3 Palau
+3 Yap
+3 Pohnpei
+3 Diego Garcia
+3 Réunion | Reunion
+3 Rodrigues
+3 Fernando de Noronha
+3 Inishmore | Aran Islands | Inis Mór
+3 Skellig Michael | Skelligs
+3 Achill | Achill Island
+3 Rathlin Island | Rathlin
+3 St Kilda | Hirta
+3 Fair Isle
+3 Bass Rock
+3 Alderney
+3 Sark
+3 Herm
+3 Isles of Scilly | Scilly Isles | Scilly | Tresco | St Mary's
+4 Surtsey
+4 Heimaey
+4 Jan Mayen
+4 Bear Island | Bjørnøya
+4 Novaya Zemlya
+4 Wrangel Island
+4 Kerguelen | Kerguelen Islands
+4 Bouvet Island | Bouvet
+4 Clipperton Island | Clipperton
+4 Henderson Island
+4 Tromelin
+4 Ilha da Queimada Grande | Snake Island
+4 Hashima | Gunkanjima | Battleship Island
+4 Poveglia
+4 Okunoshima | Rabbit Island
+4 Aogashima
+4 Ganghwa | Ganghwado
+4 Kinmen | Quemoy
+4 Zealand | Sjælland
+4 Funen | Fyn
+4 Öland | Oland
+4 Åland | Aland
+4 Usedom
+4 Texel
+4 Walcheren
+4 Pantelleria
+4 Gozo
+4 Comino
+4 Mljet
+4 Vis
+4 Lastovo
+4 Ikaria
+4 Samos
+4 Chios
+4 Symi
+4 Karpathos
+4 Milos
+4 Spinalonga
+6 North Sentinel Island | North Sentinel | Sentinel Island :: In the Andamans, home to the Sentinelese, who refuse all contact. India forbids visits to the island and the waters around it.
+6 Isla de la Juventud | Isle of Youth | Isla de Pinos | Isle of Pines :: Cuba's second-largest island, once a haunt of pirates and said to be one inspiration for Treasure Island.
+x Island | Isle | Atoll | Archipelago | Reef | Peninsula :: Which island? The deep wants a name.
+x Atlantis | Neverland | Skull Island | Lilliput | Themyscira | Amity Island | Isla Nublar :: An island from story or legend. The deep wants one on the map.
+x Florida | Crimea | Cape York | Gallipoli | Jutland :: A peninsula, joined to the mainland.

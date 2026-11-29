@@ -1,0 +1,163 @@
+id: spanish-cities
+text: Name a city or town in Spain.
+category: geography
+flavor: Siesta heat, orange trees, bells at dusk. Off the coast, the old galleons still lie listening.
+rules: Any city or town in Spain, its islands or its North African enclaves, by its Spanish, regional or English name.
+---
+1 Madrid
+1 Barcelona | Barca | Barthelona
+1 Seville | Sevilla | Sevile
+1 Valencia
+1 Malaga | Málaga
+1 Ibiza | Eivissa
+1 Granada
+1 Bilbao
+2 Pamplona
+2 San Sebastián | San Sebastian | Donostia
+2 Toledo
+2 Córdoba | Cordoba | Cordova
+2 Salamanca
+2 Zaragoza | Saragossa
+2 Alicante
+2 Benidorm
+2 Marbella
+2 Torremolinos
+2 Palma | Palma de Mallorca | Palma de Majorca
+2 Cádiz | Cadiz
+2 Santiago de Compostela | Santiago
+2 Segovia
+2 Ronda
+2 Murcia
+2 Valladolid
+2 Santander
+2 Oviedo
+2 Gijón | Gijon
+2 A Coruña | La Coruña | La Coruna | A Coruna | Corunna
+2 Vigo
+2 León | Leon
+2 Burgos
+2 Girona | Gerona
+2 Tarragona
+2 Las Palmas | Las Palmas de Gran Canaria
+2 Santa Cruz de Tenerife | Santa Cruz
+2 Magaluf
+2 Mahón | Mahon | Maó
+2 Avila | Ávila
+3 Jerez | Jerez de la Frontera
+3 Almería | Almeria
+3 Huelva
+3 Jaén | Jaen
+3 Nerja
+3 Estepona
+3 Fuengirola
+3 Mijas
+3 Algeciras
+3 Tarifa
+3 Antequera
+3 Úbeda | Ubeda
+3 Baeza
+3 Cartagena
+3 Lorca
+3 Elche | Elx
+3 Benicàssim | Benicassim
+3 Castellón | Castellon | Castelló
+3 Sitges
+3 Lloret de Mar
+3 Tossa de Mar
+3 Figueres | Figueras
+3 Cadaqués | Cadaques
+3 Lleida | Lérida | Lerida
+3 Reus
+3 Montserrat
+3 Badalona
+3 Sabadell
+3 Terrassa
+3 Huesca
+3 Teruel
+3 Logroño | Logrono
+3 Vitoria | Vitoria-Gasteiz | Gasteiz
+3 Guernica | Gernika
+3 Cuenca
+3 Guadalajara
+3 Albacete
+3 Ciudad Real
+3 Mérida | Merida
+3 Cáceres | Caceres
+3 Badajoz
+3 Trujillo
+3 Zamora
+3 Palencia
+3 Soria
+3 Lugo
+3 Ourense | Orense
+3 Pontevedra
+3 Ferrol
+3 Ceuta
+3 Melilla
+3 Arrecife
+3 Puerto del Carmen
+3 Corralejo
+3 Maspalomas
+3 Playa de las Américas | Playa de las Americas
+3 Los Cristianos
+3 Puerto de la Cruz
+3 Alcúdia | Alcudia
+3 Sóller | Soller
+3 Ciutadella
+3 San Antonio | Sant Antoni
+3 Aranjuez
+3 El Escorial | San Lorenzo de El Escorial
+3 Alcalá de Henares | Alcala de Henares
+3 Getafe
+3 Móstoles | Mostoles
+3 Leganés | Leganes
+3 Villarreal | Vila-real
+3 Gandia | Gandía
+3 Dénia | Denia
+3 Jávea | Javea | Xàbia
+3 Calpe | Calp
+3 Torrevieja
+3 Altea
+4 Ponferrada
+4 Astorga
+4 Sigüenza | Siguenza
+4 Tordesillas
+4 Medina del Campo
+4 Plasencia
+4 Zafra
+4 Linares
+4 Écija | Ecija
+4 Osuna
+4 Carmona
+4 Arcos de la Frontera
+4 Sanlúcar de Barrameda | Sanlucar de Barrameda
+4 El Puerto de Santa María | Puerto de Santa Maria
+4 Vejer de la Frontera | Vejer
+4 Frigiliana
+4 Setenil de las Bodegas | Setenil
+4 Guadix
+4 Motril
+4 Calatayud
+4 Tudela
+4 Olite
+4 Jaca
+4 Ripoll
+4 Vic
+4 Manresa
+4 Mataró | Mataro
+4 Alcoy | Alcoi
+4 Xàtiva | Xativa | Játiva
+4 Orihuela
+4 Requena
+4 Haro
+4 Comillas
+4 Santillana del Mar
+4 Cangas de Onís | Cangas de Onis
+4 Avilés | Aviles
+4 Betanzos
+4 Ribadeo
+6 Buñol | Bunol :: A small town near Valencia that hosts La Tomatina each August, when crowds pelt each other with over 100 tonnes of overripe tomatoes.
+6 Albarracín | Albarracin :: A pink-walled medieval town perched above a river gorge in Teruel, often called one of the most beautiful villages in Spain.
+x City | Town | Spain | España | Catalonia | Andalusia | Mallorca | Majorca | Tenerife | Lanzarote | Costa del Sol | Basque Country :: That is a region or an island. Which city or town?
+x Gibraltar :: A British overseas territory on the Spanish coast, not a Spanish town.
+x Andorra | Lisbon | Porto | Mexico City | Buenos Aires :: That is not in Spain.

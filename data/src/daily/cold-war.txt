@@ -1,0 +1,285 @@
+id: cold-war
+text: Name something from the Cold War.
+category: history
+flavor: Two great powers, a long nervous silence, fingers over buttons. Submarines prowled the dark, listening.
+rules: Any event, crisis, leader, spy, place, weapon, treaty, alliance or term tied to the Cold War, roughly 1947 to 1991.
+---
+1 Berlin Wall | The Wall | Fall of the Berlin Wall | Berlin wall
+1 Cuban Missile Crisis | Cuban missile crisis | October Crisis | Missile crisis
+1 Space Race
+1 Iron Curtain
+1 Nuclear weapons | Nukes | Atomic bomb | Atom bomb | A-bomb | Nuclear bomb | Hydrogen bomb | H-bomb | Nuclear arms
+1 Arms race | Nuclear arms race
+1 USSR | Soviet Union | Soviets | CCCP
+1 KGB
+1 CIA
+1 Sputnik | Sputnik 1
+1 Korean War | Korea
+1 Vietnam War | Vietnam
+2 United States | USA | America | US | United States of America
+3 China | People's Republic of China | PRC
+3 Cuba
+2~ Russia :: Strictly it was the Soviet Union back then, with Russia the biggest part. Close enough.
+3+~ James Bond / 007 | George Smiley / Smiley | Dr. Strangelove / Dr Strangelove | Rocky IV | The Spy Who Came in from the Cold :: Fiction from the era rather than history, but it breathed the same air. The deep counts it.
+2 Mutually assured destruction | MAD
+2 Checkpoint Charlie
+2 Berlin Airlift | Berlin Blockade
+2 NATO
+2 Warsaw Pact
+2 Red Scare | McCarthyism | Joseph McCarthy | McCarthy
+3 Domino theory
+3 Containment
+3 Truman Doctrine
+2 Marshall Plan
+2 Bay of Pigs | Bay of Pigs invasion
+2 U-2 incident | U-2 | Gary Powers | Francis Gary Powers
+3 Hotline | Red telephone | Moscow-Washington hotline | Red phone
+3 Duck and cover
+2 Fallout shelter | Bomb shelter
+3 Détente | Detente
+2 Glasnost
+2 Perestroika
+2 Mikhail Gorbachev | Gorbachev | Gorby
+2 Ronald Reagan | Reagan
+2 Nikita Khrushchev | Khrushchev | Kruschev | Krushchev
+2 John F. Kennedy | JFK | Kennedy | John Kennedy
+2 Joseph Stalin | Stalin
+2 Harry Truman | Truman
+2 Richard Nixon | Nixon
+2 Fidel Castro | Castro
+2 Che Guevara | Che
+2 Mao Zedong | Mao | Chairman Mao | Mao Tse-tung
+3 Ho Chi Minh
+3 Leonid Brezhnev | Brezhnev
+2 Margaret Thatcher | Thatcher | Iron Lady
+3 Lech Wałęsa | Lech Walesa | Walesa
+3 Solidarity | Solidarność | Solidarnosc
+3 Prague Spring
+3 Hungarian Revolution | 1956 Hungarian uprising | Hungarian uprising
+3 Yuri Gagarin | Gagarin
+2 Moon landing | Apollo 11 | Apollo
+2 Star Wars | Strategic Defense Initiative | SDI
+2 Chernobyl
+3 Afghan war | Soviet-Afghan War | Soviet war in Afghanistan
+3 Proxy war
+2 East Germany | GDR | DDR | German Democratic Republic
+2 West Germany | FRG | BRD | Federal Republic of Germany
+2 Stasi
+3 MI6
+3 Cambridge Five | Kim Philby | Philby | Guy Burgess | Donald Maclean | Anthony Blunt | John Cairncross
+3 Rosenbergs | Julius Rosenberg | Ethel Rosenberg | Julius and Ethel Rosenberg
+3 Petrov Affair | Vladimir Petrov | Evdokia Petrov
+3 Tear down this wall
+3 Ich bin ein Berliner
+3 Reykjavík Summit | Reykjavik Summit
+3 Yalta | Yalta Conference
+3 Potsdam | Potsdam Conference
+3 Iron Curtain speech | Fulton speech
+2 Communism | Communist | Communists | Reds
+2 Capitalism
+3 Superpower | Superpowers
+2 ICBM | Intercontinental ballistic missile
+3 Doomsday Clock
+3 Nuclear test | Bikini Atoll | Castle Bravo | Maralinga | Monte Bello Islands
+3 Tsar Bomba
+3 Polaris | Trident | Minuteman | Titan missile | Pershing II | SS-20
+3 Nuclear submarine | Ballistic missile submarine | K-19 | Typhoon class
+3 Pine Gap
+3 Woomera
+3 ANZUS | ANZUS Treaty
+3 SEATO
+3 CENTO | Baghdad Pact
+3 Non-Aligned Movement | Non-aligned
+3 Comecon
+3 Cominform
+3 Eastern Bloc | Soviet Bloc | East Bloc
+3 Satellite state | Satellite states
+3 Third World
+3 SALT | SALT I | SALT II | Strategic Arms Limitation Talks
+3 START | START I | Strategic Arms Reduction Treaty
+3 INF Treaty | Intermediate-Range Nuclear Forces Treaty
+3 Nuclear Non-Proliferation Treaty | NPT | Non-Proliferation Treaty
+3 Partial Test Ban Treaty | Test Ban Treaty | Limited Test Ban Treaty
+3 Anti-Ballistic Missile Treaty | ABM Treaty
+3 Helsinki Accords | Helsinki Final Act
+3 Kitchen Debate
+3 Sino-Soviet split
+3 Ping-pong diplomacy | Ping pong diplomacy
+3 Nixon in China | Nixon visit to China
+3 Khrushchev shoe-banging | Shoe banging | Shoe incident
+3 We will bury you
+3 Secret Speech | On the Cult of Personality
+3 Able Archer | Able Archer 83
+3 Stanislav Petrov | Petrov incident | 1983 false alarm
+3 Vasili Arkhipov | Arkhipov
+3 Korean Air Lines Flight 007 | KAL 007 | KAL007
+3 Pueblo incident | USS Pueblo
+3 Gulf of Tonkin incident | Gulf of Tonkin
+3 Tet Offensive | Tet
+3 Fall of Saigon | Saigon
+3 Khmer Rouge | Pol Pot
+3 Iran-Contra affair | Iran-Contra | Iran Contra | Oliver North
+3 Contras | Sandinistas | Nicaragua
+3 Operation Condor
+3 Grenada invasion | Invasion of Grenada | Operation Urgent Fury
+3 Suez Crisis | Suez
+3 Berlin Crisis | Berlin crisis of 1961
+3 Malayan Emergency
+3 Konfrontasi | Indonesia-Malaysia confrontation
+3 Greek Civil War
+3 Chinese Civil War
+3 Angolan Civil War | Angola
+3 Ogaden War
+3 Velvet Revolution
+3 Baltic Way
+3 Pan-European Picnic
+3 Romanian Revolution | Ceaușescu | Ceausescu | Nicolae Ceaușescu
+3 Tiananmen Square | Tiananmen | Tiananmen protests
+3 August coup | 1991 coup | Soviet coup attempt
+3 Boris Yeltsin | Yeltsin
+3 Erich Honecker | Honecker
+3 Walter Ulbricht | Ulbricht
+3 Willy Brandt | Brandt | Ostpolitik
+3 Helmut Kohl | Kohl
+3 Konrad Adenauer | Adenauer
+3 Josip Broz Tito | Tito | Yugoslavia
+3 Enver Hoxha | Hoxha
+3 Imre Nagy
+3 Alexander Dubček | Dubcek | Alexander Dubcek
+3 Václav Havel | Vaclav Havel | Havel
+3 Pope John Paul II | John Paul II
+3 Kim Il Sung | Kim Il-sung
+3 Syngman Rhee
+3 Chiang Kai-shek
+3 Zhou Enlai | Chou En-lai
+3 Deng Xiaoping
+3 Dwight Eisenhower | Eisenhower | Ike
+3 Lyndon Johnson | LBJ | Lyndon B Johnson
+3 Gerald Ford
+3 Jimmy Carter | Carter
+3 George H. W. Bush | George Bush Senior | Bush Senior | George HW Bush
+3 Henry Kissinger | Kissinger
+3 John Foster Dulles | Dulles | Allen Dulles
+3 J. Edgar Hoover | Edgar Hoover | Hoover
+3 Douglas MacArthur | MacArthur
+3 Winston Churchill | Churchill
+3 Clement Attlee | Attlee
+3 Harold Macmillan | Macmillan | Supermac
+3 Robert Menzies | Menzies
+3 Yuri Andropov | Andropov
+3 Konstantin Chernenko | Chernenko
+3 Lavrentiy Beria | Beria
+3 Andrei Gromyko | Gromyko
+3 Eduard Shevardnadze | Shevardnadze
+3 Andrei Sakharov | Sakharov
+3 Aleksandr Solzhenitsyn | Solzhenitsyn
+3 Gulag
+3 Dissident | Dissidents | Samizdat
+3 Refusenik | Refuseniks
+3 Defector | Defection | Rudolf Nureyev | Nureyev
+3 Bobby Fischer | Boris Spassky | Fischer v Spassky | Match of the Century
+3 Miracle on Ice
+3 Olympic boycott | 1980 Olympic boycott | 1984 Olympic boycott | Moscow Olympics boycott
+3 Laika
+3 Vostok 1 | Vostok
+3 Explorer 1
+3 Apollo-Soyuz | Apollo Soyuz | Apollo-Soyuz Test Project
+3 NASA
+3 Mir
+3 Valentina Tereshkova | Tereshkova
+3 Alexei Leonov | Leonov
+3 Wernher von Braun | von Braun
+3 Sergei Korolev | Korolev
+3 Lunokhod
+3 Vela incident
+3 Bomber gap | Missile gap
+3 SR-71 Blackbird | SR-71 | Blackbird
+3 MiG | MiG-15 | MiG-21 | MiG-29
+3 Espionage | Spying | Spy | Spies | Double agent | Sleeper agent
+3 Aldrich Ames | Ames
+3 Robert Hanssen | Hanssen
+3 Oleg Gordievsky | Gordievsky
+3 Oleg Penkovsky | Penkovsky
+3 Rudolf Abel | Bridge of Spies | Glienicke Bridge
+3 Klaus Fuchs | Fuchs
+3 Alger Hiss | Hiss
+3 Whittaker Chambers
+3 Hollywood Ten | Hollywood blacklist | Blacklist
+3 HUAC | House Un-American Activities Committee
+3 Venona | Venona project
+3 Operation Gold | Berlin Tunnel
+3 Gladio | Operation Gladio
+3 Radio Free Europe | Voice of America
+3 Propaganda
+3 Agent Orange
+3 Napalm
+3 Ho Chi Minh Trail
+3 DMZ | Demilitarized Zone | 38th parallel
+3 Panmunjom
+3 Inchon | Incheon | Battle of Inchon
+3 Kapyong | Battle of Kapyong
+3 Long Tan | Battle of Long Tan
+3 Conscription | National Service | Draft | Birthday ballot
+3 Moratorium | Vietnam Moratorium | Anti-war protests
+3 Brezhnev Doctrine
+3 Reagan Doctrine
+3 Eisenhower Doctrine
+3 Nixon Doctrine | Guam Doctrine
+3 Carter Doctrine
+3 Peaceful coexistence
+3 Brinkmanship
+3 Massive retaliation
+3 Deterrence | Nuclear deterrence
+3 Second strike
+3 First strike
+3 Nuclear winter
+3 CND | Campaign for Nuclear Disarmament
+3 Greenham Common
+3 Bunker | Diefenbunker | Cheyenne Mountain | Burlington bunker
+3 NORAD
+3 DEFCON | DEFCON 2
+3 Strategic Air Command | SAC
+4 Operation Ajax | 1953 Iranian coup
+4 Operation PBSuccess | 1954 Guatemalan coup
+4 Congo Crisis | Patrice Lumumba | Lumumba
+4 Chilean coup | Salvador Allende | Allende | Augusto Pinochet | Pinochet
+4 Taiwan Strait Crisis | Quemoy | Matsu
+4 East German uprising | 1953 uprising | June 17 uprising
+4 Poznań protests | Poznan 1956
+4 Martial law in Poland | Jaruzelski | Wojciech Jaruzelski
+4 Gdańsk Shipyard | Gdansk shipyard | Lenin Shipyard
+4 Charter 77
+4 Sinatra Doctrine
+4 Two plus Four | Two Plus Four Treaty | German reunification | Reunification
+4 Belavezha Accords | CIS
+4 Trabant | Trabi
+4 Lada
+4 Ostalgie
+4 Tempelhof | Candy bombers | Raisin bombers | Gail Halvorsen
+4 Teufelsberg
+4 Spandau
+4 Hohenschönhausen | Hohenschonhausen
+4 Mitrokhin Archive | Vasili Mitrokhin | Mitrokhin
+4 Gouzenko Affair | Igor Gouzenko | Gouzenko
+4 Profumo affair | John Profumo | Profumo
+4 Portland Spy Ring
+4 Bulgarian umbrella | Georgi Markov | Markov
+4 SMERSH
+4 GRU
+4 Iron Felix | Felix Dzerzhinsky | Dzerzhinsky
+4 Lubyanka
+4 Kyshtym disaster | Kyshtym
+4 Semipalatinsk | Polygon
+4 Novaya Zemlya
+4 Thule | Thule Air Base
+4 Palomares | Palomares incident
+4 Goldsboro | Goldsboro B-52 crash
+4 Operation Chrome Dome | Chrome Dome
+4 DEW Line | Distant Early Warning Line
+4 Project Iceworm | Camp Century
+4 Operation Paperclip | Paperclip
+4 Mercury Seven | Mercury 7
+6 The Thing | Great Seal bug :: A listening device hidden inside a carved wooden Great Seal given to the US ambassador in Moscow in 1945. Powered by radio waves alone, it went unnoticed for seven years.
+6 Ivy Bells | Operation Ivy Bells :: A US Navy operation that tapped a Soviet undersea communications cable in the Sea of Okhotsk in the 1970s, using divers from a submarine.
+x War | World War | World War II | WW2 | World War 2 | World War One | WW1 :: A hot war, not the cold one.
+x Cold | Ice | Winter | Snow | Frozen :: A different sort of cold. The deep wants the history.

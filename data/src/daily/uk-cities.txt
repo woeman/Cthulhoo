@@ -1,0 +1,186 @@
+id: uk-cities
+text: Name a city or town in the United Kingdom.
+category: geography
+flavor: Rain on slate roofs, fog on the river, chimney smoke going grey. The tide remembers every harbour.
+rules: Any city or town in England, Scotland, Wales or Northern Ireland, by its usual name.
+---
+1 London | Londen | The Big Smoke
+1 Manchester | Manc | Manny
+1 Liverpool | Liverpol
+1 Birmingham | Brum | Birmingam
+1 Edinburgh | Edinborough | Edinburough | Edinborgh | Edinbrugh
+1 Glasgow
+1 Cardiff
+1 Belfast
+1 Leeds
+1 Bristol
+2 Oxford
+2 Cambridge
+2 Newcastle | Newcastle upon Tyne | Toon
+2 Sheffield
+2 Nottingham
+2 Leicester
+2 York
+2 Bath
+2 Brighton | Brighton and Hove
+2 Southampton
+2 Portsmouth | Pompey
+2 Aberdeen
+2 Dundee
+2 Inverness
+2 Swansea
+2 Coventry
+2 Plymouth
+2 Norwich
+2 Canterbury
+2 Exeter
+2 Hull | Kingston upon Hull
+2 Bradford
+2 Sunderland
+2 Stoke | Stoke-on-Trent | Stoke on Trent
+2 Derry | Londonderry | Derry Londonderry
+2 Reading
+2 Milton Keynes | MK
+2 Blackpool
+2 Wolverhampton | Wolves
+2 Chester
+2 Durham
+2 Winchester
+2 Salisbury
+2 Stirling
+2 Perth
+2 Newport
+2 Lincoln
+2 Gloucester
+2 Worcester
+2 Hereford
+2 Carlisle
+2 Lancaster
+2 Preston
+2 Wakefield
+2 Peterborough
+2 Ipswich
+2 Colchester
+2 Luton
+2 Watford
+2 Bournemouth
+3 St Andrews | Saint Andrews
+3 St Albans | Saint Albans
+3 St Davids | St David's | Saint Davids
+3 Wells
+3 Ely
+3 Truro
+3 Chichester
+3 Lichfield
+3 Ripon
+3 Armagh
+3 Lisburn
+3 Newry
+3 Bangor
+3 St Asaph
+3 Wrexham
+3 Dunfermline
+3 Middlesbrough | Middlesborough | Boro
+3 Huddersfield
+3 Halifax
+3 Doncaster
+3 Rotherham
+3 Barnsley
+3 Bolton
+3 Wigan
+3 Oldham
+3 Rochdale
+3 Stockport
+3 Salford
+3 Blackburn
+3 Burnley
+3 Warrington
+3 Northampton
+3 Swindon
+3 Slough
+3 Cheltenham
+3 Harrogate
+3 Scarborough
+3 Whitby
+3 Grimsby
+3 Southend | Southend-on-Sea
+3 Dover
+3 Folkestone
+3 Margate
+3 Hastings
+3 Eastbourne
+3 Torquay
+3 Penzance
+3 Falmouth
+3 Stratford-upon-Avon | Stratford upon Avon | Stratford
+3 Windsor
+3 Guildford
+3 Crawley
+3 Basingstoke
+3 Maidstone
+3 Chelmsford
+3 Derby
+3 Telford
+3 Shrewsbury
+3 Kendal
+3 Darlington
+3 Gateshead
+3 Hartlepool
+3 Paisley
+3 Livingston
+3 Kilmarnock
+3 Ayr
+3 Fort William
+3 Oban
+3 Aberystwyth
+3 Llandudno
+3 Merthyr Tydfil
+3 Caernarfon
+3 Carmarthen
+3 Brecon
+3 Bury
+3 Hove
+4 Lerwick
+4 Kirkwall
+4 Stornoway
+4 Elgin
+4 Enniskillen
+4 Coleraine
+4 Ballymena
+4 Portrush
+4 Llanelli
+4 Bridgend
+4 Barry
+4 Holyhead
+4 Berwick-upon-Tweed | Berwick
+4 Hexham
+4 Kingston upon Thames | Kingston
+4 Bedford
+4 High Wycombe
+4 Aylesbury
+4 Huntingdon
+4 King's Lynn | Kings Lynn
+4 Great Yarmouth
+4 Lowestoft
+4 Bury St Edmunds
+4 Taunton
+4 Yeovil
+4 Barnstaple
+4 Poole
+4 Weymouth
+4 Dorchester
+4 Bognor Regis
+4 Worthing
+4 Tunbridge Wells | Royal Tunbridge Wells
+4 Mansfield
+4 Chesterfield
+4 Macclesfield
+4 Crewe
+4 Kidderminster
+4 Grantham
+4 Boston
+6 Llanfairpwllgwyngyll | Llanfairpwll | Llanfair PG | Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch :: A village on Anglesey whose 58-letter railway-station name was dreamt up in the 1860s to draw tourists. It means St Mary's church in the hollow of white hazel, and more.
+6 Kirkcaldy :: A Fife town called the Lang Toun for its long main street. Economist Adam Smith was born there in 1723.
+x City | Town | England | Scotland | Wales | Northern Ireland | Britain | UK | Great Britain :: That is a country, not a city. Which city?
+x Dublin | Cork | Galway | Limerick :: A city in the Republic of Ireland, not the United Kingdom.
+x Yorkshire | Kent | Devon | Lancashire | Essex | Surrey :: That is a county. Which city or town in it?
