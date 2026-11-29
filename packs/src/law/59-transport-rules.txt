@@ -1,0 +1,45 @@
+id: law-transport-rules
+text: Name a rule on a bus, train or tram.
+flavor: The last tram to the deep runs every night. It has no driver. Passengers still tap on.
+rules: Any rule, by-law or etiquette commonly expected of passengers on public transport.
+section: Starters
+---
+1 Tap on | Tap off | Tap on and off | Pay your fare | Buy a ticket | Have a valid ticket | Use your Opal card | Use your Myki | Go card
+1 Give up your seat | Offer your seat to the elderly | Priority seats | Let older people sit | Stand for the elderly | Give your seat to pregnant women
+1 No eating | No food | No eating or drinking | No drinks
+1 No feet on seats | Feet off the seats | Keep your feet off the seats | No shoes on seats
+1 No smoking | No vaping
+1 Hold on | Hold the handrail | Hold onto the rail | Hold the strap | Stand behind the yellow line | Mind the gap
+2 Let people off first | Let passengers off before getting on | Don't block the doors
+2 No loud music | Use headphones | Keep music down | No speakerphone | Quiet please | Keep your voice down
+2 Move down the aisle | Move to the back | Don't block the aisle | Make room | Move down | Move along | Move back
+2 Take your bag off your back | Backpacks off | Bags off seats | Don't put bags on seats
+2 No alcohol | No drinking alcohol | No open containers
+2 Say thank you to the driver | Thank the driver | Wave to the driver
+2 Don't distract the driver | Don't talk to the driver | Stay behind the line
+2 Ring the bell | Press the button | Press the stop button | Signal your stop
+2 No pets | Assistance animals only | Pets in carriers
+2 Keep the bus clean | No littering | Take your rubbish
+2 No spitting | No swearing | No offensive behaviour | No graffiti | No vandalism
+2 Stay seated | Sit down while moving | Don't stand while moving
+2 No bikes in peak hour | Bikes on trains | Folding bikes only | No scooters
+2 Keep your hands inside | Don't lean out of the window | Don't hold the doors open | No holding doors
+2 Concession card | Show your concession | Carry your student card | Student pass
+2 Wear a mask | Masks
+2 Don't push | No pushing | Queue | Line up | Wait your turn
+2 No skateboarding | No riding on the platform
+2 Wear shoes | Wear a shirt
+2 Seatbelts on coaches | Wear your seatbelt
+2 Don't run for the bus | No running
+2 No sleeping across seats | One person per seat | Don't take up two seats
+2 Don't eat smelly food | No hot food
+2 Ticket inspectors | Show your ticket | Show your card to inspectors | Fare evasion fines
+2 Use the emergency button | Emergency help point | Help point
+2 Children must be with an adult | Kids with adults
+2 No standing on the stairs | No sitting on the stairs
+2 Don't cross the tracks | Use the pedestrian crossing | Don't walk on the tracks
+3 Quiet carriage | Quiet carriages :: NSW trains have quiet carriages where passengers are asked not to talk loudly, take calls or play music.
+3 Manspreading | No manspreading
+3 Rear door boarding | Front door boarding
+6 Durian ban | No durians :: Singapore's trains ban durian, the famously stinky fruit; signs show a crossed-out durian next to the smoking ban.
+x Bus | Train | Tram | Driver | Ticket :: Name the rule.

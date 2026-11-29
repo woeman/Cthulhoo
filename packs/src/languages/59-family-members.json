@@ -1,0 +1,453 @@
+{
+ "id": "languages-family-members",
+ "text": "Name a member of the family.",
+ "category": "misc",
+ "flavor": "Aunts, cousins and a great-uncle nobody mentions. Every family has one who went down to the sea.",
+ "rules": "Any family relation, by its usual word, including informal names like Nan or Pop.",
+ "answers": [
+  {
+   "answer": "Mum",
+   "aliases": [
+    "Mother",
+    "Mom",
+    "Mam",
+    "Mummy",
+    "Mommy",
+    "Ma",
+    "Mama",
+    "Mamma",
+    "Mumma",
+    "Mutha"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dad",
+   "aliases": [
+    "Father",
+    "Daddy",
+    "Pa",
+    "Papa",
+    "Pop",
+    "Da",
+    "Old man",
+    "Pater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brother",
+   "aliases": [
+    "Bro",
+    "Brothers",
+    "Big brother",
+    "Little brother",
+    "Bruv",
+    "Brotha"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sister",
+   "aliases": [
+    "Sis",
+    "Sisters",
+    "Big sister",
+    "Little sister",
+    "Sista"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grandma",
+   "aliases": [
+    "Grandmother",
+    "Nan",
+    "Nana",
+    "Nanna",
+    "Granny",
+    "Gran",
+    "Nonna",
+    "Oma",
+    "Yaya",
+    "Grandmum",
+    "Grandmom",
+    "Baba",
+    "Bubbe",
+    "Nanny",
+    "Mamie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grandpa",
+   "aliases": [
+    "Grandfather",
+    "Poppy",
+    "Grandad",
+    "Granddad",
+    "Gramps",
+    "Grandpop",
+    "Nonno",
+    "Opa",
+    "Pappou",
+    "Papou",
+    "Zaide",
+    "Pepere"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aunt",
+   "aliases": [
+    "Auntie",
+    "Aunty",
+    "Aunts",
+    "Zia",
+    "Tia",
+    "Tante"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Uncle",
+   "aliases": [
+    "Uncles",
+    "Unc",
+    "Zio",
+    "Tio",
+    "Onkel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cousin",
+   "aliases": [
+    "Cousins",
+    "Cuz",
+    "Coz",
+    "First cousin",
+    "Second cousin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Newborn",
+    "Bub",
+    "Bubba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Son",
+   "aliases": [
+    "Sons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daughter",
+   "aliases": [
+    "Daughters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Niece",
+   "aliases": [
+    "Nieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nephew",
+   "aliases": [
+    "Nephews"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Husband",
+   "aliases": [
+    "Hubby",
+    "Wife",
+    "Wifey",
+    "Spouse",
+    "Partner",
+    "Missus",
+    "Other half"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grandson",
+   "aliases": [
+    "Granddaughter",
+    "Grandchild",
+    "Grandchildren",
+    "Grandkid",
+    "Grandkids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great-grandmother",
+   "aliases": [
+    "Great-grandfather",
+    "Great-grandparent",
+    "Great-grandma",
+    "Great-grandpa",
+    "Great-nan",
+    "Great-gran",
+    "Great-grandparents"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great-aunt",
+   "aliases": [
+    "Great-uncle",
+    "Grand-uncle",
+    "Grand-aunt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twin",
+   "aliases": [
+    "Twins",
+    "Twin brother",
+    "Twin sister",
+    "Triplets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stepmum",
+   "aliases": [
+    "Stepmother",
+    "Stepmom",
+    "Stepdad",
+    "Stepfather",
+    "Step-parent",
+    "Stepbrother",
+    "Stepsister",
+    "Stepson",
+    "Stepdaughter",
+    "Stepkids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half-brother",
+   "aliases": [
+    "Half-sister",
+    "Half-sibling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother-in-law",
+   "aliases": [
+    "Father-in-law",
+    "In-laws",
+    "Brother-in-law",
+    "Sister-in-law",
+    "Son-in-law",
+    "Daughter-in-law",
+    "Outlaws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Godmother",
+   "aliases": [
+    "Godfather",
+    "Godparent",
+    "Godson",
+    "Goddaughter",
+    "Godchild",
+    "Godparents"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parents",
+   "aliases": [
+    "Parent",
+    "Folks",
+    "Oldies",
+    "The olds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grandparents",
+   "aliases": [
+    "Grandparent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sibling",
+   "aliases": [
+    "Siblings",
+    "Sibs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Children",
+   "aliases": [
+    "Child",
+    "Kids",
+    "Kid",
+    "Offspring",
+    "Kiddies",
+    "Rugrats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pet",
+   "aliases": [
+    "Dog",
+    "Cat",
+    "The family dog"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A furry member of the family. The deep would never leave it out."
+    }
+   ]
+  },
+  {
+   "answer": "Ancestor",
+   "aliases": [
+    "Ancestors",
+    "Forebears",
+    "Descendant",
+    "Descendants",
+    "Heir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiancé",
+   "aliases": [
+    "Fiancée",
+    "Bride",
+    "Groom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ex",
+   "aliases": [
+    "Ex-husband",
+    "Ex-wife"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foster parent",
+   "aliases": [
+    "Foster mum",
+    "Foster dad",
+    "Foster child",
+    "Adopted son",
+    "Adopted daughter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guardian",
+   "tier": 2
+  },
+  {
+   "answer": "Black sheep",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Every family has one. The deep counts them."
+    }
+   ]
+  },
+  {
+   "answer": "Second cousin once removed",
+   "aliases": [
+    "Once removed",
+    "Third cousin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matriarch",
+   "aliases": [
+    "Patriarch",
+    "Head of the family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Widow",
+   "aliases": [
+    "Widower",
+    "Orphan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firstborn",
+   "aliases": [
+    "Eldest",
+    "Youngest",
+    "Middle child",
+    "Baby of the family",
+    "Only child"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kin",
+   "aliases": [
+    "Kinfolk",
+    "Relatives",
+    "Relations",
+    "Rellies",
+    "Rellos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Co-parent",
+   "aliases": [
+    "Co-mother-in-law",
+    "Machatunim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cousin-german",
+   "tier": 6,
+   "lore": "An old phrase for a first cousin, from the Latin germanus, of the same stock."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Family",
+   "aliases": [
+    "Families",
+    "Family tree",
+    "Household",
+    "Home"
+   ],
+   "reason": "The family itself. Which member?"
+  }
+ ],
+ "section": "World languages"
+}

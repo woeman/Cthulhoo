@@ -1,0 +1,1469 @@
+{
+ "id": "languages-animal-idioms",
+ "text": "Name an idiom or saying that mentions an animal.",
+ "category": "language",
+ "flavor": "Something fishy is going on below. Let sleeping monsters lie, and never wake what dreams in the trench.",
+ "rules": "Any English idiom, saying or set phrase that names an animal, in its usual wording or a close variant.",
+ "answers": [
+  {
+   "answer": "Raining cats and dogs",
+   "aliases": [
+    "It's raining cats and dogs",
+    "Rain cats and dogs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Let the cat out of the bag",
+   "aliases": [
+    "Letting the cat out of the bag",
+    "Cat out of the bag",
+    "Cat's out of the bag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kill two birds with one stone",
+   "aliases": [
+    "Killing two birds with one stone",
+    "Two birds with one stone",
+    "Kill two birds with 1 stone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The elephant in the room",
+   "tier": 1
+  },
+  {
+   "answer": "Curiosity killed the cat",
+   "tier": 1
+  },
+  {
+   "answer": "Don't count your chickens before they hatch",
+   "aliases": [
+    "Don't count your chickens",
+    "Count your chickens before they hatch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The early bird catches the worm",
+   "aliases": [
+    "The early bird gets the worm",
+    "Early bird"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "A bird in the hand is worth two in the bush",
+   "aliases": [
+    "Bird in the hand"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hold your horses",
+   "tier": 1
+  },
+  {
+   "answer": "Straight from the horse's mouth",
+   "aliases": [
+    "From the horse's mouth",
+    "Horse's mouth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "When pigs fly",
+   "aliases": [
+    "Pigs might fly",
+    "And pigs might fly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "You can't teach an old dog new tricks",
+   "aliases": [
+    "Can't teach an old dog new tricks",
+    "Old dog new tricks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Let sleeping dogs lie",
+   "aliases": [
+    "Let sleeping dog lie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Like a fish out of water",
+   "aliases": [
+    "Fish out of water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Something fishy",
+   "aliases": [
+    "Something's fishy",
+    "Smells fishy",
+    "Fishy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "There are plenty more fish in the sea",
+   "aliases": [
+    "Plenty of fish in the sea",
+    "Plenty more fish in the sea",
+    "Other fish in the sea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A wolf in sheep's clothing",
+   "tier": 2
+  },
+  {
+   "answer": "Cry wolf",
+   "aliases": [
+    "Crying wolf",
+    "Don't cry wolf",
+    "The boy who cried wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile tears",
+   "tier": 2
+  },
+  {
+   "answer": "Busy as a bee",
+   "aliases": [
+    "As busy as a bee",
+    "Busy bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The bee's knees",
+   "tier": 2
+  },
+  {
+   "answer": "The cat's pyjamas",
+   "aliases": [
+    "Cat's pajamas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The cat's whiskers",
+   "tier": 2
+  },
+  {
+   "answer": "Has the cat got your tongue?",
+   "aliases": [
+    "Cat got your tongue",
+    "Cat's got your tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Like a bull in a china shop",
+   "aliases": [
+    "Bull in a china shop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Take the bull by the horns",
+   "aliases": [
+    "Grab the bull by the horns",
+    "Taking the bull by the horns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Don't look a gift horse in the mouth",
+   "aliases": [
+    "Look a gift horse in the mouth",
+    "Gift horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "You can lead a horse to water but you can't make it drink",
+   "aliases": [
+    "You can lead a horse to water",
+    "Lead a horse to water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flogging a dead horse",
+   "aliases": [
+    "Beating a dead horse",
+    "Flog a dead horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark horse",
+   "tier": 2
+  },
+  {
+   "answer": "Wild horses couldn't drag me away",
+   "aliases": [
+    "Wild horses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eat like a horse",
+   "aliases": [
+    "I could eat a horse",
+    "Hungry enough to eat a horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog's breakfast",
+   "tier": 2
+  },
+  {
+   "answer": "Dog eat dog",
+   "aliases": [
+    "It's a dog eat dog world"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sick as a dog",
+   "tier": 2
+  },
+  {
+   "answer": "Every dog has its day",
+   "aliases": [
+    "Every dog has his day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barking up the wrong tree",
+   "tier": 2
+  },
+  {
+   "answer": "His bark is worse than his bite",
+   "aliases": [
+    "Bark is worse than his bite",
+    "Bark is worse than its bite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Top dog",
+   "tier": 2
+  },
+  {
+   "answer": "Underdog",
+   "tier": 2
+  },
+  {
+   "answer": "In the doghouse",
+   "tier": 2
+  },
+  {
+   "answer": "Dog days",
+   "aliases": [
+    "The dog days of summer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Work like a dog",
+   "tier": 2
+  },
+  {
+   "answer": "Puppy love",
+   "tier": 2
+  },
+  {
+   "answer": "Like a dog with a bone",
+   "aliases": [
+    "Dog with a bone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Like herding cats",
+   "aliases": [
+    "Herding cats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Like the cat that got the cream",
+   "aliases": [
+    "Cat that got the cream",
+    "Cat that ate the canary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Not enough room to swing a cat",
+   "aliases": [
+    "No room to swing a cat",
+    "Room to swing a cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "When the cat's away the mice will play",
+   "aliases": [
+    "While the cat's away the mice will play",
+    "When the cat's away"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat nap",
+   "tier": 2
+  },
+  {
+   "answer": "Fat cat",
+   "aliases": [
+    "Fat cats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copycat",
+   "tier": 2
+  },
+  {
+   "answer": "Scaredy cat",
+   "aliases": [
+    "Fraidy cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat burglar",
+   "tier": 2
+  },
+  {
+   "answer": "Look what the cat dragged in",
+   "aliases": [
+    "What the cat dragged in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A cat has nine lives",
+   "aliases": [
+    "Nine lives",
+    "Cats have nine lives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Play cat and mouse",
+   "aliases": [
+    "Cat and mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quiet as a mouse",
+   "aliases": [
+    "As quiet as a mouse",
+    "Poor as a church mouse",
+    "Church mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smell a rat",
+   "tier": 2
+  },
+  {
+   "answer": "Rat race",
+   "tier": 2
+  },
+  {
+   "answer": "Like rats leaving a sinking ship",
+   "aliases": [
+    "Rats leaving a sinking ship",
+    "Rats deserting a sinking ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drowned rat",
+   "aliases": [
+    "Like a drowned rat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig out",
+   "tier": 3
+  },
+  {
+   "answer": "Pigs in mud",
+   "aliases": [
+    "Happy as a pig in mud",
+    "Like a pig in mud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Put lipstick on a pig",
+   "aliases": [
+    "Lipstick on a pig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guinea pig",
+   "tier": 3
+  },
+  {
+   "answer": "Buy a pig in a poke",
+   "aliases": [
+    "Pig in a poke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Make a pig's ear of it",
+   "aliases": [
+    "Pig's ear",
+    "Make a pigs ear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweat like a pig",
+   "tier": 3
+  },
+  {
+   "answer": "Hogwash",
+   "tier": 3
+  },
+  {
+   "answer": "Go the whole hog",
+   "aliases": [
+    "Whole hog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Road hog",
+   "tier": 3
+  },
+  {
+   "answer": "Holy cow",
+   "tier": 3
+  },
+  {
+   "answer": "Cash cow",
+   "tier": 3
+  },
+  {
+   "answer": "Sacred cow",
+   "tier": 3
+  },
+  {
+   "answer": "Till the cows come home",
+   "aliases": [
+    "Until the cows come home"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Have a cow",
+   "aliases": [
+    "Don't have a cow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo",
+   "aliases": [
+    "Gone cuckoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snake in the grass",
+   "tier": 3
+  },
+  {
+   "answer": "Snake oil",
+   "aliases": [
+    "Snake oil salesman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chicken out",
+    "Chickened out",
+    "Chickening out"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Like a headless chicken",
+   "aliases": [
+    "Running around like a headless chicken",
+    "Running around like a chicken with its head cut off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken and egg",
+   "aliases": [
+    "Which came first, the chicken or the egg",
+    "Chicken or the egg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mother hen",
+   "tier": 3
+  },
+  {
+   "answer": "Hen's teeth",
+   "aliases": [
+    "Rare as hen's teeth",
+    "Scarce as hen's teeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hen night",
+   "aliases": [
+    "Hens night",
+    "Hens party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stag do",
+   "aliases": [
+    "Stag night",
+    "Bucks night",
+    "Bucks party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rule the roost",
+   "tier": 3
+  },
+  {
+   "answer": "Cock and bull story",
+   "aliases": [
+    "Cock and bull"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pecking order",
+   "tier": 3
+  },
+  {
+   "answer": "Feather in your cap",
+   "tier": 3
+  },
+  {
+   "answer": "Birds of a feather flock together",
+   "aliases": [
+    "Birds of a feather"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Free as a bird",
+   "tier": 3
+  },
+  {
+   "answer": "Eat like a bird",
+   "tier": 3
+  },
+  {
+   "answer": "Bird's-eye view",
+   "tier": 3
+  },
+  {
+   "answer": "The birds and the bees",
+   "tier": 3
+  },
+  {
+   "answer": "A little bird told me",
+   "tier": 3
+  },
+  {
+   "answer": "Night owl",
+   "tier": 3
+  },
+  {
+   "answer": "Wise old owl",
+   "aliases": [
+    "Wise as an owl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swan song",
+   "tier": 3
+  },
+  {
+   "answer": "Ugly duckling",
+   "tier": 3
+  },
+  {
+   "answer": "Lame duck",
+   "tier": 3
+  },
+  {
+   "answer": "Sitting duck",
+   "aliases": [
+    "Sitting ducks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Like water off a duck's back",
+   "aliases": [
+    "Water off a duck's back"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Get your ducks in a row",
+   "aliases": [
+    "Ducks in a row"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lovey-dovey",
+   "tier": 3
+  },
+  {
+   "answer": "Cat among the pigeons",
+   "aliases": [
+    "Put the cat among the pigeons",
+    "Set the cat among the pigeons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stool pigeon",
+   "tier": 3
+  },
+  {
+   "answer": "Pigeonhole",
+   "tier": 3
+  },
+  {
+   "answer": "Kill the goose that lays the golden eggs",
+   "aliases": [
+    "Goose that lays the golden eggs",
+    "Golden goose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild goose chase",
+   "tier": 3
+  },
+  {
+   "answer": "What's good for the goose is good for the gander",
+   "aliases": [
+    "Good for the goose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cook someone's goose",
+   "aliases": [
+    "Your goose is cooked",
+    "Cooked his goose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eagle eye",
+   "aliases": [
+    "Eagle-eyed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parrot fashion",
+   "aliases": [
+    "Sick as a parrot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "As the crow flies",
+   "tier": 3
+  },
+  {
+   "answer": "Eat crow",
+   "tier": 3
+  },
+  {
+   "answer": "Don't put all your eggs in one basket",
+   "aliases": [
+    "All your eggs in one basket",
+    "Put all your eggs in one basket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monkey business",
+   "tier": 3
+  },
+  {
+   "answer": "Monkey see, monkey do",
+   "tier": 3
+  },
+  {
+   "answer": "Cheeky monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Make a monkey out of someone",
+   "aliases": [
+    "Make a monkey out of"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monkey on your back",
+   "tier": 3
+  },
+  {
+   "answer": "Go ape",
+   "aliases": [
+    "Going ape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bear with me",
+   "tier": 3
+  },
+  {
+   "answer": "Bear hug",
+   "tier": 3
+  },
+  {
+   "answer": "Like a bear with a sore head",
+   "aliases": [
+    "Bear with a sore head"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bull market",
+   "aliases": [
+    "Bear market"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Like a deer in headlights",
+   "aliases": [
+    "Deer in the headlights",
+    "Deer in headlights",
+    "Like a rabbit in headlights",
+    "Rabbit in the headlights",
+    "Kangaroo in the headlights"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Down the rabbit hole",
+   "aliases": [
+    "Rabbit hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pull a rabbit out of a hat",
+   "aliases": [
+    "Rabbit out of a hat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rabbit on",
+   "aliases": [
+    "Rabbiting on"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mad as a March hare",
+   "aliases": [
+    "March hare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hare-brained",
+   "aliases": [
+    "Hair-brained"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion's share",
+   "tier": 3
+  },
+  {
+   "answer": "Beard the lion in his den",
+   "tier": 3
+  },
+  {
+   "answer": "Into the lion's den",
+   "aliases": [
+    "Lion's den",
+    "Walk into the lion's den"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paper tiger",
+   "tier": 3
+  },
+  {
+   "answer": "A leopard can't change its spots",
+   "aliases": [
+    "Leopard never changes its spots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fox in the henhouse",
+   "aliases": [
+    "Fox guarding the henhouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crazy like a fox",
+   "aliases": [
+    "Sly as a fox",
+    "Sly fox",
+    "Cunning as a fox",
+    "Cunning fox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Like a moth to a flame",
+   "aliases": [
+    "Moth to a flame"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Butterflies in my stomach",
+   "aliases": [
+    "Butterflies in your stomach",
+    "Butterflies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social butterfly",
+   "tier": 3
+  },
+  {
+   "answer": "Ants in your pants",
+   "aliases": [
+    "Ants in my pants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A fly on the wall",
+   "tier": 3
+  },
+  {
+   "answer": "Wouldn't hurt a fly",
+   "aliases": [
+    "Wouldn't harm a fly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drop like flies",
+   "aliases": [
+    "Dropping like flies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A fly in the ointment",
+   "tier": 3
+  },
+  {
+   "answer": "No flies on him",
+   "aliases": [
+    "No flies on her",
+    "No flies on me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bee in your bonnet",
+   "aliases": [
+    "A bee in his bonnet",
+    "Bee in my bonnet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Make a beeline",
+   "aliases": [
+    "Beeline"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mind your own beeswax",
+   "tier": 3
+  },
+  {
+   "answer": "Can of worms",
+   "aliases": [
+    "Open a can of worms",
+    "Opening a can of worms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bookworm",
+   "tier": 3
+  },
+  {
+   "answer": "Snug as a bug in a rug",
+   "tier": 3
+  },
+  {
+   "answer": "Bug someone",
+   "aliases": [
+    "Bugging me"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crabby",
+   "tier": 3
+  },
+  {
+   "answer": "Clam up",
+   "tier": 3
+  },
+  {
+   "answer": "Happy as a clam",
+   "tier": 3
+  },
+  {
+   "answer": "Packed like sardines",
+   "aliases": [
+    "Like sardines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big fish in a small pond",
+   "aliases": [
+    "Big fish in a little pond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bigger fish to fry",
+   "aliases": [
+    "Other fish to fry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red herring",
+   "tier": 3
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Loan shark",
+    "Card shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jump the shark",
+   "aliases": [
+    "Jumped the shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whale of a time",
+   "aliases": [
+    "Having a whale of a time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Like shooting fish in a barrel",
+   "aliases": [
+    "Shooting fish in a barrel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neither fish nor fowl",
+   "tier": 3
+  },
+  {
+   "answer": "Goosebumps",
+   "aliases": [
+    "Goose pimples"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Get your goat",
+   "aliases": [
+    "Gets my goat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Separate the sheep from the goats",
+   "aliases": [
+    "Sheep from the goats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black sheep",
+   "aliases": [
+    "The black sheep of the family"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mutton dressed as lamb",
+   "tier": 3
+  },
+  {
+   "answer": "Like a lamb to the slaughter",
+   "aliases": [
+    "Lamb to the slaughter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "In two shakes of a lamb's tail",
+   "aliases": [
+    "Two shakes of a lamb's tail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Count sheep",
+   "aliases": [
+    "Counting sheep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Donkey's years",
+   "tier": 3
+  },
+  {
+   "answer": "Donkey work",
+   "tier": 3
+  },
+  {
+   "answer": "Stubborn as a mule",
+   "tier": 3
+  },
+  {
+   "answer": "Workhorse",
+   "tier": 3
+  },
+  {
+   "answer": "Horse around",
+   "aliases": [
+    "Horsing around"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horse sense",
+   "tier": 3
+  },
+  {
+   "answer": "Charley horse",
+   "tier": 3
+  },
+  {
+   "answer": "Change horses midstream",
+   "aliases": [
+    "Change horses in midstream"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Put the cart before the horse",
+   "aliases": [
+    "Cart before the horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Get off your high horse",
+   "aliases": [
+    "On your high horse",
+    "High horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "One-trick pony",
+   "tier": 3
+  },
+  {
+   "answer": "Pony up",
+   "tier": 3
+  },
+  {
+   "answer": "Strong as an ox",
+   "tier": 3
+  },
+  {
+   "answer": "Memory like an elephant",
+   "aliases": [
+    "An elephant never forgets",
+    "Elephants never forget"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White elephant",
+   "tier": 3
+  },
+  {
+   "answer": "Pink elephants",
+   "aliases": [
+    "Seeing pink elephants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blind as a bat",
+   "tier": 3
+  },
+  {
+   "answer": "Bats in the belfry",
+   "aliases": [
+    "Bats in your belfry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo court",
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroos loose in the top paddock",
+   "aliases": [
+    "A few kangaroos loose in the top paddock",
+    "Kangaroos in the top paddock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mad as a cut snake",
+   "aliases": [
+    "Madder than a cut snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flat out like a lizard drinking",
+   "aliases": [
+    "Flat out like a lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Happy as a possum up a gum tree",
+   "tier": 3
+  },
+  {
+   "answer": "Stone the crows",
+   "tier": 3
+  },
+  {
+   "answer": "Galah",
+   "aliases": [
+    "You galah",
+    "Silly galah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dingo's breakfast",
+   "tier": 3
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Keeping cockatoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lone wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf down",
+   "aliases": [
+    "Wolf your food"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keep the wolf from the door",
+   "aliases": [
+    "Wolf from the door"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thrown to the wolves",
+   "aliases": [
+    "Throw someone to the wolves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken feed",
+   "tier": 3
+  },
+  {
+   "answer": "Spring chicken",
+   "aliases": [
+    "No spring chicken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornet's nest",
+   "aliases": [
+    "Stir up a hornet's nest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "See you later, alligator",
+   "aliases": [
+    "In a while, crocodile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snail's pace",
+   "aliases": [
+    "At a snail's pace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frog in your throat",
+   "aliases": [
+    "Frog in my throat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 3
+  },
+  {
+   "answer": "Busy beaver",
+   "aliases": [
+    "Eager beaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squirrel away",
+   "aliases": [
+    "Squirreled away"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Badger someone",
+   "aliases": [
+    "Badgering"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ferret out",
+   "aliases": [
+    "Ferret around"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weasel words",
+   "aliases": [
+    "Weasel out"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hog the limelight",
+   "aliases": [
+    "Hogging"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lionhearted",
+   "tier": 3
+  },
+  {
+   "answer": "Pussyfoot",
+   "aliases": [
+    "Pussyfooting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puppy dog eyes",
+   "tier": 3
+  },
+  {
+   "answer": "Dogsbody",
+   "tier": 3
+  },
+  {
+   "answer": "Dog-tired",
+   "tier": 3
+  },
+  {
+   "answer": "Dog-eared",
+   "tier": 3
+  },
+  {
+   "answer": "Shaggy dog story",
+   "tier": 3
+  },
+  {
+   "answer": "Hound someone",
+   "aliases": [
+    "Hounded"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ratbag",
+   "tier": 3
+  },
+  {
+   "answer": "Bird brain",
+   "tier": 3
+  },
+  {
+   "answer": "Pigeon-toed",
+   "tier": 3
+  },
+  {
+   "answer": "Crow's feet",
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo in the nest",
+   "tier": 3
+  },
+  {
+   "answer": "Fishwife",
+   "tier": 3
+  },
+  {
+   "answer": "Cold fish",
+   "tier": 3
+  },
+  {
+   "answer": "Slippery as an eel",
+   "aliases": [
+    "Slippery eel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Who's she, the cat's mother?",
+   "aliases": [
+    "The cat's mother"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Have kittens",
+   "aliases": [
+    "Having kittens",
+    "Have a kitten"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pig's whisper",
+   "tier": 6,
+   "lore": "Old British and Australian slang for a very short time or distance, recorded since the 1800s. Back in a pig's whisper!"
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Idiom",
+   "aliases": [
+    "Saying",
+    "Proverb",
+    "Animal",
+    "Expression"
+   ],
+   "reason": "Which one? The deep wants the saying itself."
+  },
+  {
+   "answer": "Break a leg",
+   "aliases": [
+    "Piece of cake",
+    "Under the weather",
+    "Spill the beans"
+   ],
+   "reason": "An idiom, but no animal in it."
+  }
+ ],
+ "section": "Word play"
+}

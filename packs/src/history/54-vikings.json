@@ -1,0 +1,800 @@
+{
+ "id": "history-vikings",
+ "text": "Name a famous Viking.",
+ "category": "history",
+ "flavor": "A dragon prow out of the fog, oars dipping in time. The whale-road runs all the way down here.",
+ "rules": "Any real or saga Viking-age Norse person: raiders, explorers, kings, queens, warriors or settlers.",
+ "answers": [
+  {
+   "answer": "Ragnar Lothbrok",
+   "aliases": [
+    "Ragnar",
+    "Ragnar Lodbrok",
+    "Ragnar Lothbrock",
+    "Ragnar Hairy-Breeches"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Erik the Red",
+   "aliases": [
+    "Eric the Red",
+    "Erik Thorvaldsson",
+    "Eirik the Red"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leif Erikson",
+   "aliases": [
+    "Leif Ericson",
+    "Leif Eriksson",
+    "Leif Ericsson",
+    "Leif the Lucky",
+    "Leif"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Harald Hardrada",
+   "aliases": [
+    "Hardrada",
+    "Harald Sigurdsson",
+    "Harald III"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ivar the Boneless",
+   "aliases": [
+    "Ivar",
+    "Ivar Ragnarsson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lagertha",
+   "aliases": [
+    "Lagatha",
+    "Ladgerda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bjorn Ironside",
+   "aliases": [
+    "Bjorn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rollo",
+   "aliases": [
+    "Rollo of Normandy",
+    "Hrólfr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canute",
+   "aliases": [
+    "Cnut",
+    "Knut",
+    "King Canute",
+    "Cnut the Great",
+    "Knud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweyn Forkbeard",
+   "aliases": [
+    "Svein Forkbeard",
+    "Sweyn",
+    "Sven Forkbeard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harald Bluetooth",
+   "aliases": [
+    "Harald Gormsson",
+    "Bluetooth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harald Fairhair",
+   "aliases": [
+    "Harald Finehair",
+    "Harald Harfagre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olaf Tryggvason",
+   "aliases": [
+    "Olaf I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Olaf",
+   "aliases": [
+    "Olaf Haraldsson",
+    "St Olaf",
+    "Olaf II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gorm the Old",
+   "aliases": [
+    "Gorm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guthrum",
+   "tier": 2
+  },
+  {
+   "answer": "Ubba",
+   "aliases": [
+    "Ubbe",
+    "Hubba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halfdan Ragnarsson",
+   "aliases": [
+    "Halfdan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sigurd Snake-in-the-Eye",
+   "aliases": [
+    "Sigurd Ragnarsson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hvitserk",
+   "tier": 2
+  },
+  {
+   "answer": "Aslaug",
+   "aliases": [
+    "Kráka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freydís Eiríksdóttir",
+   "aliases": [
+    "Freydis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorfinn Karlsefni",
+   "aliases": [
+    "Karlsefni",
+    "Thorfinn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gudrid Thorbjarnardóttir",
+   "aliases": [
+    "Gudrid",
+    "Gudrid the Far-Traveller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bjarni Herjólfsson",
+   "tier": 2
+  },
+  {
+   "answer": "Erik Bloodaxe",
+   "aliases": [
+    "Eric Bloodaxe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egil Skallagrímsson",
+   "aliases": [
+    "Egil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floki",
+   "aliases": [
+    "Flóki Vilgerðarson",
+    "Raven-Floki",
+    "Hrafna-Flóki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ingólfur Arnarson",
+   "aliases": [
+    "Ingolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Naddodd",
+   "tier": 2
+  },
+  {
+   "answer": "Gunnar Hámundarson",
+   "aliases": [
+    "Gunnar of Hlidarendi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Njál",
+   "aliases": [
+    "Burnt Njal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grettir",
+   "aliases": [
+    "Grettir the Strong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olaf the White",
+   "aliases": [
+    "Olaf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aud the Deep-Minded",
+   "aliases": [
+    "Unn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorvald Eiriksson",
+   "aliases": [
+    "Thorvald Eriksson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorstein Eiriksson",
+   "tier": 3
+  },
+  {
+   "answer": "Hastein",
+   "aliases": [
+    "Hasting",
+    "Hastings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Godfred",
+   "aliases": [
+    "Gudfred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorkell the Tall",
+   "aliases": [
+    "Thorkell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harthacnut",
+   "aliases": [
+    "Hardicanute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harold Harefoot",
+   "tier": 3
+  },
+  {
+   "answer": "Magnus the Good",
+   "aliases": [
+    "Magnus I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnus Barefoot",
+   "aliases": [
+    "Magnus Barelegs",
+    "Magnus III"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigurd the Crusader",
+   "aliases": [
+    "Sigurd Jorsalfar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haakon the Good",
+   "aliases": [
+    "Haakon I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haakon Sigurdsson",
+   "aliases": [
+    "Haakon Jarl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eric the Victorious",
+   "aliases": [
+    "Erik the Victorious"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olof Skötkonung",
+   "tier": 3
+  },
+  {
+   "answer": "Sigrid the Haughty",
+   "aliases": [
+    "Sigrid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thyra",
+   "tier": 3
+  },
+  {
+   "answer": "Gunnhild",
+   "aliases": [
+    "Gunnhild Mother of Kings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ragnvald Eysteinsson",
+   "aliases": [
+    "Rognvald"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigurd the Mighty",
+   "aliases": [
+    "Sigurd Eysteinsson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorfinn the Mighty",
+   "tier": 3
+  },
+  {
+   "answer": "Einar",
+   "aliases": [
+    "Torf-Einarr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigtrygg Silkbeard",
+   "aliases": [
+    "Sitric Silkbeard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olaf Guthfrithson",
+   "tier": 3
+  },
+  {
+   "answer": "Ragnall",
+   "aliases": [
+    "Ragnall ua Ímair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorgest",
+   "aliases": [
+    "Turgesius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brodir",
+   "tier": 3
+  },
+  {
+   "answer": "Sigurd Hlodvirsson",
+   "aliases": [
+    "Sigurd the Stout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rurik",
+   "tier": 3
+  },
+  {
+   "answer": "Oleg",
+   "aliases": [
+    "Oleg of Novgorod",
+    "Helgi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Igor",
+   "aliases": [
+    "Igor of Kiev",
+    "Ingvar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olga of Kiev",
+   "aliases": [
+    "Saint Olga",
+    "Helga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Askold and Dir",
+   "aliases": [
+    "Askold",
+    "Dir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ingvar the Far-Travelled",
+   "tier": 3
+  },
+  {
+   "answer": "Harald Wartooth",
+   "aliases": [
+    "Harald Hildetand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ketil Flatnose",
+   "aliases": [
+    "Ketill Flatnose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hallgerd",
+   "aliases": [
+    "Hallgerður"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bergthora",
+   "tier": 3
+  },
+  {
+   "answer": "Kari Solmundarson",
+   "aliases": [
+    "Kari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hrafnkel",
+   "aliases": [
+    "Hrafnkell Freysgodi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snorri Godi",
+   "tier": 3
+  },
+  {
+   "answer": "Snorri Thorfinnsson",
+   "tier": 3
+  },
+  {
+   "answer": "Gisli Sursson",
+   "aliases": [
+    "Gisli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kjartan Olafsson",
+   "aliases": [
+    "Kjartan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gudrun Osvifursdottir",
+   "aliases": [
+    "Gudrun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorgils Skarthi",
+   "tier": 3
+  },
+  {
+   "answer": "Halfdan the Black",
+   "tier": 3
+  },
+  {
+   "answer": "Ohthere",
+   "aliases": [
+    "Ottar",
+    "Othere"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olaf Cuaran",
+   "aliases": [
+    "Amlaíb Cuarán"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Onund Treefoot",
+   "tier": 3
+  },
+  {
+   "answer": "Harald Klak",
+   "tier": 3
+  },
+  {
+   "answer": "Weland",
+   "aliases": [
+    "Weland the Viking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigfred",
+   "aliases": [
+    "Siegfried"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bagsecg",
+   "tier": 3
+  },
+  {
+   "answer": "Sviatoslav",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Rus prince of Norse descent, more Slav than Viking by then. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Vladimir the Great",
+   "tier": 4,
+   "aliases": [
+    "Vladimir"
+   ],
+   "lenient": [
+    {
+     "line": "A Rus prince of Norse descent, more Slav than Viking by then. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yaroslav the Wise",
+   "tier": 4,
+   "aliases": [
+    "Yaroslav"
+   ],
+   "lenient": [
+    {
+     "line": "A Rus prince of Norse descent, more Slav than Viking by then. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hrolf Kraki",
+   "aliases": [
+    "Hrólfr Kraki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Starkad",
+   "aliases": [
+    "Starkaðr"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palnatoke",
+   "aliases": [
+    "Palna-Toki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Styrbjörn the Strong",
+   "aliases": [
+    "Styrbjorn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vagn Akason",
+   "tier": 4
+  },
+  {
+   "answer": "Sigvaldi",
+   "tier": 4
+  },
+  {
+   "answer": "Ulf Jarl",
+   "aliases": [
+    "Ulf the Earl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eilaf",
+   "tier": 4
+  },
+  {
+   "answer": "Eyvind Skáldaspillir",
+   "aliases": [
+    "Eyvind the Plagiarist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sighvatr Thordarson",
+   "aliases": [
+    "Sigvat the Skald"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thorvald Asvaldsson",
+   "tier": 4
+  },
+  {
+   "answer": "Herjolf",
+   "tier": 4
+  },
+  {
+   "answer": "Thorhall the Hunter",
+   "tier": 4
+  },
+  {
+   "answer": "Harald Greycloak",
+   "aliases": [
+    "Harald Greyhide"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Erling Skjalgsson",
+   "tier": 4
+  },
+  {
+   "answer": "Tryggvi Olafsson",
+   "tier": 4
+  },
+  {
+   "answer": "Gizur the White",
+   "tier": 4
+  },
+  {
+   "answer": "Thorgeir Ljosvetningagodi",
+   "aliases": [
+    "Thorgeir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ari Thorgilsson",
+   "aliases": [
+    "Ari the Wise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Halfdan of Hagia Sophia",
+   "aliases": [
+    "Halvdan",
+    "Halfdan graffiti"
+   ],
+   "tier": 6,
+   "lore": "A Norse guard who scratched his name in runes on a balcony rail in Hagia Sophia, Istanbul, around the 9th century. Most is worn away, but the name is clear."
+  },
+  {
+   "answer": "Gunnbjörn Ulfsson",
+   "aliases": [
+    "Gunnbjorn"
+   ],
+   "tier": 6,
+   "lore": "A Norwegian blown off course west of Iceland around 900, the first European known to sight Greenland. Its highest peak is named after him."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Viking",
+   "aliases": [
+    "Vikings",
+    "Norseman",
+    "Dane",
+    "Berserker",
+    "Jarl",
+    "Longship",
+    "Valhalla"
+   ],
+   "reason": "Which Viking? The deep wants a name."
+  },
+  {
+   "answer": "Odin",
+   "aliases": [
+    "Thor",
+    "Loki",
+    "Freya",
+    "Freyja",
+    "Tyr"
+   ],
+   "reason": "A Norse god, not a Viking."
+  },
+  {
+   "answer": "Hagar the Horrible",
+   "aliases": [
+    "Hagar",
+    "Hiccup",
+    "Stoick",
+    "Vicky the Viking"
+   ],
+   "reason": "A cartoon Viking. Which one sailed for real, or in the sagas?"
+  },
+  {
+   "answer": "Alfred the Great",
+   "aliases": [
+    "Harold Godwinson",
+    "William the Conqueror",
+    "Charlemagne"
+   ],
+   "reason": "An enemy or neighbour of the Vikings, not one of them."
+  }
+ ],
+ "section": "World"
+}

@@ -1,0 +1,967 @@
+{
+ "id": "chemistry-measuring-instruments",
+ "text": "Name an instrument or tool used for measuring.",
+ "category": "science",
+ "flavor": "Needles twitching, mercury rising, a gauge creeping into the red. The pressure down here would break it.",
+ "rules": "Any device, gauge, meter or tool made to measure something: length, time, weight, heat, pressure, speed, sound and more.",
+ "answers": [
+  {
+   "answer": "Ruler",
+   "aliases": [
+    "Rule",
+    "Metre ruler",
+    "Meter stick",
+    "Ruller"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Thermometre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tape measure",
+   "aliases": [
+    "Measuring tape",
+    "Tape"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Scale",
+    "Weighing scales",
+    "Bathroom scales",
+    "Kitchen scales"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Watch",
+    "Wristwatch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stopwatch",
+   "aliases": [
+    "Timer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Speedometer",
+   "aliases": [
+    "Speedo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barometer",
+   "tier": 1
+  },
+  {
+   "answer": "Measuring cup",
+   "aliases": [
+    "Measuring jug",
+    "Measuring spoon",
+    "Measuring spoons",
+    "Cup measure"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Protractor",
+   "tier": 2
+  },
+  {
+   "answer": "Compass",
+   "tier": 2
+  },
+  {
+   "answer": "Balance",
+   "aliases": [
+    "Beam balance",
+    "Triple beam balance",
+    "Spring balance",
+    "Electronic balance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Measuring cylinder",
+   "aliases": [
+    "Graduated cylinder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Odometer",
+   "tier": 2
+  },
+  {
+   "answer": "Tachometer",
+   "aliases": [
+    "Rev counter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fuel gauge",
+   "aliases": [
+    "Petrol gauge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pressure gauge",
+   "aliases": [
+    "Tyre gauge",
+    "Tire pressure gauge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rain gauge",
+   "tier": 2
+  },
+  {
+   "answer": "Anemometer",
+   "tier": 2
+  },
+  {
+   "answer": "Wind vane",
+   "aliases": [
+    "Weather vane",
+    "Windsock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hygrometer",
+   "tier": 2
+  },
+  {
+   "answer": "Seismometer",
+   "aliases": [
+    "Seismograph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Voltmeter",
+   "tier": 2
+  },
+  {
+   "answer": "Ammeter",
+   "tier": 2
+  },
+  {
+   "answer": "Multimeter",
+   "tier": 2
+  },
+  {
+   "answer": "Ohmmeter",
+   "tier": 2
+  },
+  {
+   "answer": "Calipers",
+   "aliases": [
+    "Callipers",
+    "Vernier calipers",
+    "Vernier caliper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Micrometer",
+   "aliases": [
+    "Micrometer screw gauge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spirit level",
+   "aliases": [
+    "Level",
+    "Bubble level"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Set square",
+   "tier": 2
+  },
+  {
+   "answer": "Trundle wheel",
+   "aliases": [
+    "Measuring wheel",
+    "Surveyor's wheel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sundial",
+   "tier": 2
+  },
+  {
+   "answer": "Hourglass",
+   "aliases": [
+    "Egg timer",
+    "Sand timer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sphygmomanometer",
+   "aliases": [
+    "Blood pressure cuff",
+    "Blood pressure monitor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pedometer",
+   "aliases": [
+    "Step counter",
+    "Fitbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breathalyser",
+   "aliases": [
+    "Breathalyzer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speed camera",
+   "aliases": [
+    "Radar gun",
+    "Speed gun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geiger counter",
+   "tier": 2
+  },
+  {
+   "answer": "Light meter",
+   "aliases": [
+    "Exposure meter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sound level meter",
+   "aliases": [
+    "Decibel meter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "pH meter",
+   "aliases": [
+    "pH paper",
+    "Litmus paper",
+    "Universal indicator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sextant",
+   "tier": 2
+  },
+  {
+   "answer": "Altimeter",
+   "tier": 2
+  },
+  {
+   "answer": "Depth gauge",
+   "aliases": [
+    "Depth sounder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fathometer",
+   "aliases": [
+    "Echo sounder",
+    "Sonar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sounding line",
+   "aliases": [
+    "Lead line",
+    "Plumb line",
+    "Plumb bob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Log line",
+   "aliases": [
+    "Chip log",
+    "Ship's log"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chronometer",
+   "aliases": [
+    "Marine chronometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Astrolabe",
+   "tier": 3
+  },
+  {
+   "answer": "Quadrant",
+   "tier": 3
+  },
+  {
+   "answer": "Octant",
+   "tier": 3
+  },
+  {
+   "answer": "Theodolite",
+   "tier": 3
+  },
+  {
+   "answer": "Total station",
+   "tier": 3
+  },
+  {
+   "answer": "Dumpy level",
+   "tier": 3
+  },
+  {
+   "answer": "Surveyor's chain",
+   "aliases": [
+    "Gunter's chain",
+    "Chain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Range finder",
+   "aliases": [
+    "Laser distance meter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lidar",
+   "tier": 3
+  },
+  {
+   "answer": "GPS receiver",
+   "aliases": [
+    "GPS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inclinometer",
+   "aliases": [
+    "Clinometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gyroscope",
+   "tier": 3
+  },
+  {
+   "answer": "Accelerometer",
+   "tier": 3
+  },
+  {
+   "answer": "Airspeed indicator",
+   "aliases": [
+    "Pitot tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Variometer",
+   "tier": 3
+  },
+  {
+   "answer": "Artificial horizon",
+   "aliases": [
+    "Attitude indicator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mach meter",
+   "tier": 3
+  },
+  {
+   "answer": "Manometer",
+   "tier": 3
+  },
+  {
+   "answer": "Bourdon gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Aneroid barometer",
+   "tier": 3
+  },
+  {
+   "answer": "Barograph",
+   "tier": 3
+  },
+  {
+   "answer": "Thermograph",
+   "tier": 3
+  },
+  {
+   "answer": "Psychrometer",
+   "aliases": [
+    "Wet and dry bulb thermometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Campbell-Stokes recorder",
+   "aliases": [
+    "Sunshine recorder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyranometer",
+   "tier": 3
+  },
+  {
+   "answer": "Weather balloon",
+   "aliases": [
+    "Radiosonde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weather radar",
+   "aliases": [
+    "Doppler radar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ceilometer",
+   "tier": 3
+  },
+  {
+   "answer": "Snow gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Tide gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Current meter",
+   "aliases": [
+    "Flow meter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water meter",
+   "tier": 3
+  },
+  {
+   "answer": "Gas meter",
+   "tier": 3
+  },
+  {
+   "answer": "Electricity meter",
+   "aliases": [
+    "Smart meter",
+    "Power meter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wattmeter",
+   "tier": 3
+  },
+  {
+   "answer": "Galvanometer",
+   "tier": 3
+  },
+  {
+   "answer": "Oscilloscope",
+   "tier": 3
+  },
+  {
+   "answer": "Spectrum analyser",
+   "aliases": [
+    "Spectrum analyzer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frequency counter",
+   "tier": 3
+  },
+  {
+   "answer": "Electroscope",
+   "tier": 3
+  },
+  {
+   "answer": "Spectrometer",
+   "aliases": [
+    "Spectroscope",
+    "Spectrophotometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mass spectrometer",
+   "tier": 3
+  },
+  {
+   "answer": "Colorimeter",
+   "tier": 3
+  },
+  {
+   "answer": "Refractometer",
+   "tier": 3
+  },
+  {
+   "answer": "Polarimeter",
+   "tier": 3
+  },
+  {
+   "answer": "Hydrometer",
+   "tier": 3
+  },
+  {
+   "answer": "Saccharometer",
+   "tier": 3
+  },
+  {
+   "answer": "Viscometer",
+   "tier": 3
+  },
+  {
+   "answer": "Calorimeter",
+   "tier": 3
+  },
+  {
+   "answer": "Bomb calorimeter",
+   "tier": 3
+  },
+  {
+   "answer": "Burette",
+   "aliases": [
+    "Buret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipette",
+   "aliases": [
+    "Pipet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volumetric flask",
+   "tier": 3
+  },
+  {
+   "answer": "Dosimeter",
+   "tier": 3
+  },
+  {
+   "answer": "Scintillation counter",
+   "tier": 3
+  },
+  {
+   "answer": "Infrared thermometer",
+   "aliases": [
+    "Laser thermometer",
+    "Forehead thermometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermal camera",
+   "aliases": [
+    "Thermal imager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermocouple",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrometer",
+   "tier": 3
+  },
+  {
+   "answer": "Meat thermometer",
+   "tier": 3
+  },
+  {
+   "answer": "Candy thermometer",
+   "aliases": [
+    "Sugar thermometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clinical thermometer",
+   "aliases": [
+    "Digital thermometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pulse oximeter",
+   "aliases": [
+    "Oximeter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glucometer",
+   "aliases": [
+    "Blood glucose meter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ECG",
+   "aliases": [
+    "Electrocardiograph",
+    "EKG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "EEG",
+   "tier": 3
+  },
+  {
+   "answer": "Spirometer",
+   "aliases": [
+    "Peak flow meter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Audiometer",
+   "tier": 3
+  },
+  {
+   "answer": "Tonometer",
+   "tier": 3
+  },
+  {
+   "answer": "Eye chart",
+   "aliases": [
+    "Snellen chart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Height chart",
+   "aliases": [
+    "Stadiometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skinfold calipers",
+   "tier": 3
+  },
+  {
+   "answer": "Heart rate monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Smartwatch",
+   "tier": 3
+  },
+  {
+   "answer": "Metronome",
+   "tier": 3
+  },
+  {
+   "answer": "Chromatic tuner",
+   "aliases": [
+    "Tuner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feeler gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Torque wrench",
+   "tier": 3
+  },
+  {
+   "answer": "Dial indicator",
+   "aliases": [
+    "Dial gauge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Depth micrometer",
+   "tier": 3
+  },
+  {
+   "answer": "Bore gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Thread gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Steel rule",
+   "tier": 3
+  },
+  {
+   "answer": "Folding rule",
+   "tier": 3
+  },
+  {
+   "answer": "Yardstick",
+   "tier": 3
+  },
+  {
+   "answer": "Carpenter's square",
+   "aliases": [
+    "Try square",
+    "Speed square"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bevel gauge",
+   "aliases": [
+    "Sliding bevel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stud finder",
+   "tier": 3
+  },
+  {
+   "answer": "Moisture meter",
+   "tier": 3
+  },
+  {
+   "answer": "Soil thermometer",
+   "tier": 3
+  },
+  {
+   "answer": "Kitchen timer",
+   "tier": 3
+  },
+  {
+   "answer": "Oven thermometer",
+   "tier": 3
+  },
+  {
+   "answer": "Atomic clock",
+   "tier": 3
+  },
+  {
+   "answer": "Water clock",
+   "aliases": [
+    "Clepsydra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Candle clock",
+   "tier": 3
+  },
+  {
+   "answer": "Pendulum clock",
+   "tier": 3
+  },
+  {
+   "answer": "Calendar",
+   "tier": 3
+  },
+  {
+   "answer": "Taximeter",
+   "tier": 3
+  },
+  {
+   "answer": "Parking meter",
+   "tier": 3
+  },
+  {
+   "answer": "Weighbridge",
+   "tier": 3
+  },
+  {
+   "answer": "Steelyard",
+   "tier": 3
+  },
+  {
+   "answer": "Postal scale",
+   "tier": 3
+  },
+  {
+   "answer": "Load cell",
+   "tier": 3
+  },
+  {
+   "answer": "Strain gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Dynamometer",
+   "tier": 3
+  },
+  {
+   "answer": "Newton meter",
+   "aliases": [
+    "Force meter",
+    "Spring scale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interferometer",
+   "tier": 3
+  },
+  {
+   "answer": "Gravimeter",
+   "tier": 4
+  },
+  {
+   "answer": "Magnetometer",
+   "tier": 4
+  },
+  {
+   "answer": "Ammeter clamp",
+   "aliases": [
+    "Clamp meter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Megger",
+   "aliases": [
+    "Insulation tester"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Planimeter",
+   "tier": 4
+  },
+  {
+   "answer": "Opisometer",
+   "aliases": [
+    "Map measurer",
+    "Curvimeter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nilometer",
+   "tier": 4
+  },
+  {
+   "answer": "Gnomon",
+   "tier": 4
+  },
+  {
+   "answer": "Groma",
+   "tier": 4
+  },
+  {
+   "answer": "Dioptra",
+   "tier": 4
+  },
+  {
+   "answer": "Cross-staff",
+   "aliases": [
+    "Jacob's staff"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Backstaff",
+   "tier": 4
+  },
+  {
+   "answer": "Kamal",
+   "tier": 4
+  },
+  {
+   "answer": "Torquetum",
+   "tier": 4
+  },
+  {
+   "answer": "Cyanometer",
+   "tier": 6,
+   "lore": "A ring of 53 blue shades, invented by Horace-Bénédict de Saussure in 1789 to measure how blue the sky is. He used it in the Alps to compare the sky at different heights."
+  },
+  {
+   "answer": "Tempest Prognosticator",
+   "aliases": [
+    "Leech barometer"
+   ],
+   "tier": 6,
+   "lore": "A Victorian weather forecaster in which twelve leeches in jars rang a bell when they climbed in fear of storms. It was shown at the 1851 Great Exhibition."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Measurement",
+   "aliases": [
+    "Measure",
+    "Metre",
+    "Kilogram",
+    "Litre",
+    "Degree",
+    "Inch",
+    "Unit"
+   ],
+   "reason": "A unit, not the tool. What measures it?"
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Pencil",
+    "Eraser",
+    "Calculator",
+    "Scissors",
+    "Hammer"
+   ],
+   "reason": "A tool, but not one that measures."
+  }
+ ],
+ "section": "Practical skills"
+}

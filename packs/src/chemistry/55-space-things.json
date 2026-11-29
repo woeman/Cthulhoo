@@ -1,0 +1,928 @@
+{
+ "id": "chemistry-space-things",
+ "text": "Name something you might find in space.",
+ "category": "science",
+ "flavor": "Far above the waves there is another deep, colder and darker than this one, and just as quiet.",
+ "rules": "Anything in outer space, or anything people send there, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Star",
+   "aliases": [
+    "Stars",
+    "Starr",
+    "Shooting star",
+    "Shooting stars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Moons",
+    "Mooon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun",
+   "tier": 1
+  },
+  {
+   "answer": "Planet",
+   "aliases": [
+    "Planets",
+    "Plannet",
+    "Plannets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Rockets",
+    "Rocket ship",
+    "Spaceship",
+    "Spacecraft",
+    "Space shuttle",
+    "Shuttle",
+    "Rokket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Astronaut",
+   "aliases": [
+    "Astronauts",
+    "Astronot",
+    "Austronaut",
+    "Spaceman",
+    "Cosmonaut",
+    "Taikonaut"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alien",
+   "aliases": [
+    "Aliens",
+    "Martian",
+    "Martians",
+    "UFO",
+    "UFOs",
+    "Flying saucer",
+    "Little green men"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Comets",
+    "Commet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Asteroid",
+   "aliases": [
+    "Asteroids",
+    "Astroid",
+    "Asteriod"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Meteor",
+   "aliases": [
+    "Meteors",
+    "Meteorite",
+    "Meteorites",
+    "Meteoroid",
+    "Space rock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Planet Earth",
+    "Erth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "The Red Planet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jupiter",
+   "aliases": [
+    "Jupitor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saturn",
+   "aliases": [
+    "Saturn's rings",
+    "Rings of Saturn",
+    "Satern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mercury",
+   "tier": 2
+  },
+  {
+   "answer": "Venus",
+   "tier": 2
+  },
+  {
+   "answer": "Uranus",
+   "tier": 2
+  },
+  {
+   "answer": "Neptune",
+   "tier": 2,
+   "aliases": [
+    "Neptun"
+   ]
+  },
+  {
+   "answer": "Pluto",
+   "tier": 2
+  },
+  {
+   "answer": "Galaxy",
+   "aliases": [
+    "Galaxies",
+    "Galaxys",
+    "Milky Way"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black hole",
+   "aliases": [
+    "Black holes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Satellite",
+   "aliases": [
+    "Satellites",
+    "Satelite",
+    "Sattelite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space station",
+   "aliases": [
+    "International Space Station",
+    "ISS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rover",
+   "aliases": [
+    "Mars rover",
+    "Moon buggy",
+    "Lunar rover",
+    "Curiosity",
+    "Perseverance",
+    "Sojourner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telescope",
+   "aliases": [
+    "Space telescope",
+    "Hubble",
+    "Hubble telescope",
+    "James Webb",
+    "James Webb telescope",
+    "JWST"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space suit",
+   "aliases": [
+    "Helmet",
+    "Space helmet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nebula",
+   "aliases": [
+    "Nebulas",
+    "Nebulae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Constellation",
+   "aliases": [
+    "Constellations",
+    "Star sign",
+    "Southern Cross",
+    "Crux",
+    "Orion",
+    "Big Dipper",
+    "Saucepan",
+    "Plough",
+    "Ursa Major"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Supernova",
+   "aliases": [
+    "Supernovas",
+    "Exploding star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space junk",
+   "aliases": [
+    "Space debris",
+    "Old satellites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asteroid belt",
+   "aliases": [
+    "Kuiper belt",
+    "Oort cloud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon landing",
+   "aliases": [
+    "Apollo",
+    "Apollo 11",
+    "Lunar module",
+    "Eagle",
+    "Moon lander"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag",
+   "aliases": [
+    "Flag on the moon",
+    "American flag on the moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Craters",
+   "aliases": [
+    "Crater",
+    "Moon craters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gravity",
+   "aliases": [
+    "Zero gravity",
+    "Weightlessness",
+    "No gravity",
+    "Zero g"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vacuum",
+   "aliases": [
+    "Nothing",
+    "Emptiness",
+    "Darkness",
+    "The dark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark matter",
+   "aliases": [
+    "Dark energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunlight",
+   "aliases": [
+    "Light",
+    "Starlight",
+    "Solar wind",
+    "Radiation",
+    "Cosmic rays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space dust",
+   "aliases": [
+    "Dust",
+    "Stardust",
+    "Cosmic dust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gas",
+   "aliases": [
+    "Gas cloud",
+    "Hydrogen",
+    "Helium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Ice moons",
+    "Frozen water",
+    "Water ice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rings",
+   "aliases": [
+    "Planet rings",
+    "Ring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laika",
+   "aliases": [
+    "Space dog",
+    "Dog in space",
+    "Monkey in space",
+    "Space monkey",
+    "Ham the chimp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space food",
+   "aliases": [
+    "Astronaut food",
+    "Freeze-dried ice cream",
+    "Tang",
+    "Food tubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Probe",
+   "aliases": [
+    "Space probe",
+    "Voyager",
+    "Voyager 1",
+    "Voyager 2",
+    "Pioneer",
+    "New Horizons",
+    "Cassini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neil Armstrong",
+   "aliases": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "Michael Collins",
+    "Sally Ride",
+    "Valentina Tereshkova",
+    "Chris Hadfield",
+    "Andy Thomas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wormhole",
+   "aliases": [
+    "Wormholes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red giant",
+   "tier": 2
+  },
+  {
+   "answer": "White dwarf",
+   "tier": 2
+  },
+  {
+   "answer": "Neutron star",
+   "tier": 2
+  },
+  {
+   "answer": "Pulsar",
+   "tier": 2
+  },
+  {
+   "answer": "Quasar",
+   "tier": 2
+  },
+  {
+   "answer": "Brown dwarf",
+   "tier": 2
+  },
+  {
+   "answer": "Red dwarf",
+   "tier": 2
+  },
+  {
+   "answer": "Andromeda",
+   "tier": 2,
+   "aliases": [
+    "Andromeda Galaxy"
+   ]
+  },
+  {
+   "answer": "Magellanic Clouds",
+   "tier": 2,
+   "aliases": [
+    "Large Magellanic Cloud",
+    "Small Magellanic Cloud"
+   ]
+  },
+  {
+   "answer": "Polaris",
+   "tier": 2,
+   "aliases": [
+    "North Star",
+    "Pole Star"
+   ]
+  },
+  {
+   "answer": "Sirius",
+   "tier": 2,
+   "aliases": [
+    "Dog Star"
+   ]
+  },
+  {
+   "answer": "Alpha Centauri",
+   "tier": 2,
+   "aliases": [
+    "Proxima Centauri"
+   ]
+  },
+  {
+   "answer": "Betelgeuse",
+   "tier": 2
+  },
+  {
+   "answer": "Rigel",
+   "tier": 2
+  },
+  {
+   "answer": "Vega",
+   "tier": 2
+  },
+  {
+   "answer": "Star Wars",
+   "tier": 2,
+   "aliases": [
+    "Millennium Falcon",
+    "Death Star",
+    "X-wing"
+   ]
+  },
+  {
+   "answer": "Star Trek",
+   "tier": 2,
+   "aliases": [
+    "Enterprise",
+    "USS Enterprise"
+   ]
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "tier": 2
+  },
+  {
+   "answer": "E.T.",
+   "tier": 2
+  },
+  {
+   "answer": "Wall-E",
+   "tier": 2,
+   "aliases": [
+    "Eve"
+   ]
+  },
+  {
+   "answer": "Solar panels",
+   "aliases": [
+    "Solar panel",
+    "Solar sail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sputnik",
+   "aliases": [
+    "Sputnik 1"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SpaceX",
+   "aliases": [
+    "Starship",
+    "Falcon 9",
+    "Dragon capsule",
+    "Crew Dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NASA",
+   "aliases": [
+    "ESA",
+    "Roscosmos",
+    "ISRO",
+    "JAXA",
+    "CNSA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capsule",
+   "aliases": [
+    "Space capsule",
+    "Soyuz",
+    "Orion capsule",
+    "Mercury capsule",
+    "Gemini capsule"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon dust",
+   "aliases": [
+    "Moon rock",
+    "Moon rocks",
+    "Lunar dust",
+    "Regolith"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phobos",
+   "tier": 3
+  },
+  {
+   "answer": "Deimos",
+   "tier": 3
+  },
+  {
+   "answer": "Titan",
+   "tier": 3
+  },
+  {
+   "answer": "Europa",
+   "tier": 3
+  },
+  {
+   "answer": "Ganymede",
+   "tier": 3
+  },
+  {
+   "answer": "Io",
+   "tier": 3
+  },
+  {
+   "answer": "Callisto",
+   "tier": 3
+  },
+  {
+   "answer": "Enceladus",
+   "tier": 3
+  },
+  {
+   "answer": "Triton",
+   "tier": 3
+  },
+  {
+   "answer": "Charon",
+   "tier": 3
+  },
+  {
+   "answer": "Miranda",
+   "tier": 3
+  },
+  {
+   "answer": "Oberon",
+   "tier": 3
+  },
+  {
+   "answer": "Titania",
+   "tier": 3
+  },
+  {
+   "answer": "Ceres",
+   "tier": 3
+  },
+  {
+   "answer": "Vesta",
+   "tier": 3
+  },
+  {
+   "answer": "Eris",
+   "tier": 3
+  },
+  {
+   "answer": "Makemake",
+   "tier": 3
+  },
+  {
+   "answer": "Haumea",
+   "tier": 3
+  },
+  {
+   "answer": "Sedna",
+   "tier": 3
+  },
+  {
+   "answer": "Pallas",
+   "tier": 3
+  },
+  {
+   "answer": "Halley's Comet",
+   "tier": 3
+  },
+  {
+   "answer": "Comet Hale-Bopp",
+   "tier": 3,
+   "aliases": [
+    "Hale-Bopp"
+   ]
+  },
+  {
+   "answer": "Shoemaker-Levy 9",
+   "tier": 3
+  },
+  {
+   "answer": "Comet NEOWISE",
+   "tier": 3,
+   "aliases": [
+    "NEOWISE"
+   ]
+  },
+  {
+   "answer": "Great Red Spot",
+   "tier": 3
+  },
+  {
+   "answer": "Olympus Mons",
+   "tier": 3
+  },
+  {
+   "answer": "Valles Marineris",
+   "tier": 3
+  },
+  {
+   "answer": "Sea of Tranquility",
+   "tier": 3
+  },
+  {
+   "answer": "Exoplanet",
+   "tier": 3,
+   "aliases": [
+    "Exoplanets"
+   ]
+  },
+  {
+   "answer": "Hot Jupiter",
+   "tier": 3
+  },
+  {
+   "answer": "Super-Earth",
+   "tier": 3
+  },
+  {
+   "answer": "Event horizon",
+   "tier": 3
+  },
+  {
+   "answer": "Sagittarius A*",
+   "tier": 3,
+   "aliases": [
+    "Sgr A*"
+   ]
+  },
+  {
+   "answer": "Singularity",
+   "tier": 3
+  },
+  {
+   "answer": "Gamma-ray burst",
+   "tier": 3
+  },
+  {
+   "answer": "Magnetar",
+   "tier": 3
+  },
+  {
+   "answer": "Blazar",
+   "tier": 3
+  },
+  {
+   "answer": "Cosmic microwave background",
+   "tier": 3,
+   "aliases": [
+    "CMB"
+   ]
+  },
+  {
+   "answer": "Pillars of Creation",
+   "tier": 3
+  },
+  {
+   "answer": "Crab Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Orion Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Horsehead Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Eagle Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Ring Nebula",
+   "tier": 3
+  },
+  {
+   "answer": "Coalsack",
+   "tier": 3
+  },
+  {
+   "answer": "Tiangong",
+   "tier": 3
+  },
+  {
+   "answer": "Mir",
+   "tier": 3
+  },
+  {
+   "answer": "Skylab",
+   "tier": 3
+  },
+  {
+   "answer": "Salyut",
+   "tier": 3
+  },
+  {
+   "answer": "Lunokhod",
+   "tier": 3
+  },
+  {
+   "answer": "Chandrayaan",
+   "tier": 3
+  },
+  {
+   "answer": "Chang'e",
+   "tier": 3
+  },
+  {
+   "answer": "Rosetta",
+   "tier": 3
+  },
+  {
+   "answer": "Philae",
+   "tier": 3
+  },
+  {
+   "answer": "Juno",
+   "tier": 3
+  },
+  {
+   "answer": "Galileo probe",
+   "tier": 3
+  },
+  {
+   "answer": "Parker Solar Probe",
+   "tier": 3
+  },
+  {
+   "answer": "Kepler",
+   "tier": 3
+  },
+  {
+   "answer": "Spitzer",
+   "tier": 3
+  },
+  {
+   "answer": "Chandra",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Record",
+   "tier": 3,
+   "aliases": [
+    "Voyager Golden Record"
+   ]
+  },
+  {
+   "answer": "Tesla Roadster",
+   "tier": 3,
+   "aliases": [
+    "Starman"
+   ]
+  },
+  {
+   "answer": "Space toilet",
+   "tier": 3
+  },
+  {
+   "answer": "Tardigrade",
+   "tier": 3,
+   "aliases": [
+    "Tardigrades",
+    "Water bear"
+   ]
+  },
+  {
+   "answer": "Aurora",
+   "tier": 3,
+   "aliases": [
+    "Northern Lights",
+    "Southern Lights",
+    "Aurora Australis",
+    "Aurora Borealis"
+   ]
+  },
+  {
+   "answer": "Solar flare",
+   "tier": 3,
+   "aliases": [
+    "Solar flares"
+   ]
+  },
+  {
+   "answer": "Sunspot",
+   "tier": 3,
+   "aliases": [
+    "Sunspots"
+   ]
+  },
+  {
+   "answer": "Eclipse",
+   "tier": 3,
+   "aliases": [
+    "Solar eclipse"
+   ]
+  },
+  {
+   "answer": "Lunar eclipse",
+   "tier": 3
+  },
+  {
+   "answer": "Oumuamua",
+   "tier": 6,
+   "lore": "The first object seen passing through our solar system from another star, spotted in 2017. It was long, thin and tumbling."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sky",
+   "aliases": [
+    "Air",
+    "Clouds",
+    "Cloud",
+    "Birds",
+    "Plane",
+    "Aeroplane"
+   ],
+   "reason": "That is in our sky, not out in space."
+  }
+ ],
+ "section": "Starters"
+}

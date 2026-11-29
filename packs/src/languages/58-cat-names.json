@@ -1,0 +1,832 @@
+{
+ "id": "languages-cat-names",
+ "text": "Name a popular name for a pet cat.",
+ "category": "misc",
+ "flavor": "Every ship once kept a cat for the rats. Name one, and something below might answer to it.",
+ "rules": "Any name people often give a pet cat, or the name of a famous cat from books, film, TV or real life.",
+ "answers": [
+  {
+   "answer": "Tom",
+   "aliases": [
+    "Thomas",
+    "Tommy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kitty",
+   "aliases": [
+    "Kitty Cat",
+    "Kittie",
+    "Kity"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fluffy",
+   "aliases": [
+    "Fluffie",
+    "Fluff"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Garfield",
+   "aliases": [
+    "Garfeild",
+    "Garfiled"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whiskers",
+   "aliases": [
+    "Whisker",
+    "Whiskas",
+    "Wiskers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigger",
+    "Tigga"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ginger",
+   "aliases": [
+    "Ginge",
+    "Gingey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mittens",
+   "aliases": [
+    "Mitten",
+    "Mittins",
+    "Mitts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Smokey",
+   "aliases": [
+    "Smoky",
+    "Smokie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Felix",
+   "aliases": [
+    "Felix the Cat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Luna",
+   "aliases": [
+    "Lunar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bella",
+   "aliases": [
+    "Bela"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oliver",
+   "aliases": [
+    "Ollie",
+    "Olly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leo",
+   "aliases": [
+    "Leon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milo",
+   "aliases": [
+    "Mylo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simba",
+   "aliases": [
+    "Simbah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charlie",
+   "aliases": [
+    "Charli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucy",
+   "aliases": [
+    "Lucie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Max",
+   "aliases": [
+    "Maxie",
+    "Maximus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coco",
+   "aliases": [
+    "Koko",
+    "Cocoa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oscar",
+   "aliases": [
+    "Ozzie",
+    "Ossie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleo",
+   "aliases": [
+    "Cleopatra",
+    "Clio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Sox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shadow",
+   "aliases": [
+    "Shadows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salem",
+   "tier": 2
+  },
+  {
+   "answer": "Jasper",
+   "tier": 2
+  },
+  {
+   "answer": "Daisy",
+   "aliases": [
+    "Daisie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Molly",
+   "aliases": [
+    "Mollie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lily",
+   "aliases": [
+    "Lilly",
+    "Lili"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nala",
+   "aliases": [
+    "Nahla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chloe",
+   "aliases": [
+    "Cloe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sooty",
+   "aliases": [
+    "Sootie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pepper",
+   "aliases": [
+    "Peppa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowy",
+   "aliases": [
+    "Snowball",
+    "Snow",
+    "Snowflake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tabby",
+   "aliases": [
+    "Tabitha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "aliases": [
+    "Puss in Boots",
+    "Puss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitkat",
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Pumpkins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midnight",
+   "tier": 2
+  },
+  {
+   "answer": "Misty",
+   "aliases": [
+    "Misti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bob",
+   "aliases": [
+    "Street cat Bob",
+    "Bobby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sylvester",
+   "tier": 2
+  },
+  {
+   "answer": "Hello Kitty",
+   "tier": 2
+  },
+  {
+   "answer": "Grumpy Cat",
+   "aliases": [
+    "Grumpy",
+    "Tardar Sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pusheen",
+   "tier": 3
+  },
+  {
+   "answer": "Tiggy",
+   "aliases": [
+    "Tig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marie",
+   "tier": 2
+  },
+  {
+   "answer": "Duchess",
+   "tier": 2
+  },
+  {
+   "answer": "Berlioz",
+   "tier": 2
+  },
+  {
+   "answer": "Toulouse",
+   "tier": 2
+  },
+  {
+   "answer": "Thomas O'Malley",
+   "tier": 2,
+   "aliases": [
+    "O'Malley"
+   ]
+  },
+  {
+   "answer": "Cheshire Cat",
+   "aliases": [
+    "Cheshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crookshanks",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Norris",
+   "tier": 3
+  },
+  {
+   "answer": "Cat in the Hat",
+   "tier": 2
+  },
+  {
+   "answer": "Figaro",
+   "tier": 3
+  },
+  {
+   "answer": "Lucifer",
+   "tier": 3
+  },
+  {
+   "answer": "Scratchy",
+   "tier": 3
+  },
+  {
+   "answer": "Snowbell",
+   "tier": 3
+  },
+  {
+   "answer": "Hobbes",
+   "tier": 3
+  },
+  {
+   "answer": "Mog",
+   "aliases": [
+    "Mog the cat",
+    "Meg and Mog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pink Panther",
+   "tier": 2
+  },
+  {
+   "answer": "Top Cat",
+   "aliases": [
+    "TC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heathcliff",
+   "tier": 3
+  },
+  {
+   "answer": "Jiji",
+   "tier": 3
+  },
+  {
+   "answer": "Puss Puss",
+   "aliases": [
+    "Pussycat",
+    "Pusscat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chairman Meow",
+   "tier": 3
+  },
+  {
+   "answer": "Sassy",
+   "tier": 2
+  },
+  {
+   "answer": "Patches",
+   "aliases": [
+    "Patch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peanut",
+   "aliases": [
+    "Peanuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biscuit",
+   "aliases": [
+    "Biscuits",
+    "Bickie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muffin",
+   "aliases": [
+    "Muffins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "tier": 2
+  },
+  {
+   "answer": "Oreo",
+   "aliases": [
+    "Oreos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mochi",
+   "tier": 3
+  },
+  {
+   "answer": "Toffee",
+   "aliases": [
+    "Caramel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey",
+   "tier": 2
+  },
+  {
+   "answer": "Sugar",
+   "tier": 2
+  },
+  {
+   "answer": "Cookie",
+   "aliases": [
+    "Cookies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nemo",
+   "tier": 2
+  },
+  {
+   "answer": "Rocky",
+   "tier": 2
+  },
+  {
+   "answer": "Zeus",
+   "tier": 3
+  },
+  {
+   "answer": "Loki",
+   "tier": 3
+  },
+  {
+   "answer": "Milly",
+   "aliases": [
+    "Millie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosie",
+   "aliases": [
+    "Rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruby",
+   "tier": 2
+  },
+  {
+   "answer": "Poppy",
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "aliases": [
+    "Jacky",
+    "Jackie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry",
+   "tier": 2
+  },
+  {
+   "answer": "George",
+   "tier": 2
+  },
+  {
+   "answer": "Sam",
+   "aliases": [
+    "Sammy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buster",
+   "tier": 2
+  },
+  {
+   "answer": "Romeo",
+   "tier": 3
+  },
+  {
+   "answer": "Kiki",
+   "tier": 2
+  },
+  {
+   "answer": "Mimi",
+   "tier": 2
+  },
+  {
+   "answer": "Lulu",
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 2
+  },
+  {
+   "answer": "Princess",
+   "tier": 2
+  },
+  {
+   "answer": "Angel",
+   "tier": 2
+  },
+  {
+   "answer": "Pixie",
+   "tier": 3
+  },
+  {
+   "answer": "Ziggy",
+   "tier": 3
+  },
+  {
+   "answer": "Chester",
+   "tier": 3
+  },
+  {
+   "answer": "Stimpy",
+   "tier": 3
+  },
+  {
+   "answer": "Azrael",
+   "tier": 3
+  },
+  {
+   "answer": "Dinah",
+   "tier": 3
+  },
+  {
+   "answer": "Goose",
+   "tier": 3
+  },
+  {
+   "answer": "Orion",
+   "tier": 3
+  },
+  {
+   "answer": "Jonesy",
+   "aliases": [
+    "Jones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Bigglesworth",
+   "aliases": [
+    "Bigglesworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Jinx",
+   "aliases": [
+    "Jinx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sergeant Tibbs",
+   "tier": 3,
+   "aliases": [
+    "Tibbs"
+   ]
+  },
+  {
+   "answer": "Tibbles",
+   "tier": 3,
+   "aliases": [
+    "Tibby"
+   ]
+  },
+  {
+   "answer": "Meowth",
+   "tier": 3
+  },
+  {
+   "answer": "Nyan Cat",
+   "aliases": [
+    "Nyan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keyboard Cat",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Bub",
+   "tier": 3
+  },
+  {
+   "answer": "Larry",
+   "aliases": [
+    "Larry the Cat",
+    "Chief Mouser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hodge",
+   "tier": 3
+  },
+  {
+   "answer": "Orlando",
+   "tier": 3
+  },
+  {
+   "answer": "Slinky Malinki",
+   "tier": 3
+  },
+  {
+   "answer": "Splat",
+   "aliases": [
+    "Splat the Cat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pete the Cat",
+   "aliases": [
+    "Pete"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catbus",
+   "tier": 3
+  },
+  {
+   "answer": "Artemis",
+   "tier": 3
+  },
+  {
+   "answer": "Binx",
+   "aliases": [
+    "Thackery Binx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tom Kitten",
+   "tier": 3
+  },
+  {
+   "answer": "Tabitha Twitchit",
+   "tier": 3
+  },
+  {
+   "answer": "Mehitabel",
+   "tier": 3
+  },
+  {
+   "answer": "Macavity",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Mistoffelees",
+   "tier": 3,
+   "aliases": [
+    "Mistoffelees"
+   ]
+  },
+  {
+   "answer": "Rum Tum Tugger",
+   "tier": 3
+  },
+  {
+   "answer": "Grizabella",
+   "tier": 3
+  },
+  {
+   "answer": "Skimbleshanks",
+   "tier": 3
+  },
+  {
+   "answer": "Old Deuteronomy",
+   "tier": 3
+  },
+  {
+   "answer": "Jennyanydots",
+   "tier": 3
+  },
+  {
+   "answer": "Mungojerrie",
+   "tier": 3
+  },
+  {
+   "answer": "Rumpleteazer",
+   "tier": 3
+  },
+  {
+   "answer": "Bustopher Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Unsinkable Sam",
+   "aliases": [
+    "Oskar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trim",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Chippy",
+   "tier": 3
+  },
+  {
+   "answer": "Simon",
+   "tier": 3
+  },
+  {
+   "answer": "Dewey",
+   "tier": 3
+  },
+  {
+   "answer": "Choupette",
+   "tier": 3
+  },
+  {
+   "answer": "Tama",
+   "tier": 6,
+   "lore": "A calico cat who was made stationmaster of Kishi Station in Japan in 2007. She wore a little cap, and visitors flocked in to save the railway line."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Kitten",
+    "Moggy",
+    "Tabby cat",
+    "Meow"
+   ],
+   "reason": "That is a word for a cat, not a name."
+  }
+ ],
+ "section": "Word play"
+}

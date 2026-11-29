@@ -1,0 +1,1298 @@
+{
+ "id": "ethics-invasive-species-australia",
+ "text": "Name a pest or invasive species in Australia.",
+ "category": "nature",
+ "flavor": "Brought over on purpose or by accident, and now they will not leave. The deep knows uninvited guests.",
+ "rules": "Any introduced animal, plant, insect or disease that has become a pest in Australia.",
+ "answers": [
+  {
+   "answer": "Cane toad",
+   "aliases": [
+    "Cane toads",
+    "Toad",
+    "Toads",
+    "Bufo marinus",
+    "Rhinella marina",
+    "Giant toad",
+    "Marine toad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "European rabbit",
+    "Bunnies",
+    "Bunny",
+    "Wild rabbit",
+    "Feral rabbit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Foxes",
+    "Red fox",
+    "European red fox",
+    "Feral fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Feral cat",
+   "aliases": [
+    "Cats",
+    "Cat",
+    "Feral cats",
+    "Moggy",
+    "Domestic cat",
+    "Wild cat",
+    "Stray cat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Camel",
+   "aliases": [
+    "Camels",
+    "Feral camels",
+    "Dromedary",
+    "Dromedaries",
+    "One-humped camel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carp",
+   "aliases": [
+    "European carp",
+    "Common carp",
+    "Koi carp",
+    "Koi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feral pig",
+   "aliases": [
+    "Pigs",
+    "Wild boar",
+    "Feral pigs",
+    "Pig",
+    "Boar",
+    "Wild pig",
+    "Feral hog",
+    "Wild hog",
+    "Razorback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Goats",
+    "Feral goats",
+    "Wild goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deer",
+   "aliases": [
+    "Feral deer",
+    "Fallow deer",
+    "Red deer",
+    "Sambar",
+    "Chital",
+    "Wild deer",
+    "Rusa deer",
+    "Hog deer",
+    "Sambar deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Brumbies",
+    "Brumby",
+    "Wild horses",
+    "Feral horses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donkey",
+   "aliases": [
+    "Donkeys",
+    "Feral donkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water buffalo",
+   "aliases": [
+    "Buffalo",
+    "Feral buffalo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indian myna",
+   "aliases": [
+    "Common myna",
+    "Myna",
+    "Mynah",
+    "Indian mynah",
+    "Indian minor",
+    "Myna bird",
+    "Mynah bird",
+    "Common mynah",
+    "Indian myna bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Starlings",
+    "Common starling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House mouse",
+   "aliases": [
+    "Mice",
+    "Mouse",
+    "Mouse plague",
+    "Feral mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rats",
+   "aliases": [
+    "Rat",
+    "Black rat",
+    "Brown rat",
+    "Ship rat",
+    "Norway rat",
+    "Roof rat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prickly pear",
+   "aliases": [
+    "Opuntia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lantana",
+   "tier": 2
+  },
+  {
+   "answer": "Blackberry",
+   "aliases": [
+    "Blackberries",
+    "Wild blackberry",
+    "Bramble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire ants",
+   "aliases": [
+    "Red imported fire ant",
+    "Fire ant",
+    "Red fire ant",
+    "RIFA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "European wasp",
+   "aliases": [
+    "Wasps",
+    "Wasp",
+    "Yellowjacket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varroa mite",
+   "aliases": [
+    "Varroa",
+    "Varroa destructor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dingo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Arrived thousands of years ago and is now a native of sorts. The deep allows it, carefully."
+    }
+   ]
+  },
+  {
+   "answer": "Willow",
+   "aliases": [
+    "Willows",
+    "Crack willow",
+    "Weeping willow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gorse",
+   "tier": 2
+  },
+  {
+   "answer": "Paterson's curse",
+   "aliases": [
+    "Salvation Jane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Serrated tussock",
+   "aliases": [
+    "Tussock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber vine",
+   "tier": 2
+  },
+  {
+   "answer": "Mimosa pigra",
+   "aliases": [
+    "Giant sensitive plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gamba grass",
+   "tier": 2
+  },
+  {
+   "answer": "Bitou bush",
+   "tier": 3
+  },
+  {
+   "answer": "Boneseed",
+   "tier": 3
+  },
+  {
+   "answer": "Salvinia",
+   "aliases": [
+    "Salvinia molesta",
+    "Giant salvinia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water hyacinth",
+   "tier": 3
+  },
+  {
+   "answer": "Alligator weed",
+   "tier": 3
+  },
+  {
+   "answer": "Parthenium",
+   "aliases": [
+    "Parthenium weed",
+    "Famine weed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mesquite",
+   "aliases": [
+    "Prosopis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prickly acacia",
+   "tier": 3
+  },
+  {
+   "answer": "Chilean needle grass",
+   "tier": 3
+  },
+  {
+   "answer": "Buffel grass",
+   "tier": 3
+  },
+  {
+   "answer": "Asparagus fern",
+   "tier": 3
+  },
+  {
+   "answer": "Broom",
+   "aliases": [
+    "Scotch broom",
+    "English broom",
+    "French broom",
+    "Montpellier broom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crown of thorns starfish",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A native, but it explodes in plague numbers on the Reef. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Northern Pacific seastar",
+   "aliases": [
+    "Pacific seastar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asian green mussel",
+   "tier": 3
+  },
+  {
+   "answer": "European green crab",
+   "aliases": [
+    "European shore crab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mosquitofish",
+   "aliases": [
+    "Gambusia",
+    "Plague minnow",
+    "Gambusia holbrooki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tilapia",
+   "aliases": [
+    "Mozambique tilapia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Redfin",
+   "aliases": [
+    "Redfin perch",
+    "European perch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brown trout",
+   "aliases": [
+    "Rainbow trout",
+    "Trout"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Stocked for anglers, but they eat native fish. The deep counts them."
+    }
+   ]
+  },
+  {
+   "answer": "Asian house gecko",
+   "aliases": [
+    "House gecko",
+    "Asian geckos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-eared slider",
+   "aliases": [
+    "Slider turtle",
+    "Red-eared slider turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spotted dove",
+   "aliases": [
+    "Rock dove",
+    "Pigeons",
+    "Feral pigeon",
+    "Spotted turtle dove",
+    "Laughing dove"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "House sparrow",
+   "aliases": [
+    "Sparrows",
+    "Sparrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blackbird",
+   "aliases": [
+    "Common blackbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Song thrush",
+   "tier": 6,
+   "lore": "Released in Melbourne in the 1850s by acclimatisation societies keen to hear English birdsong. It still sings in a few gardens there."
+  },
+  {
+   "answer": "Red-whiskered bulbul",
+   "aliases": [
+    "Bulbul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mallard",
+   "tier": 3
+  },
+  {
+   "answer": "Banded snails",
+   "aliases": [
+    "Snails",
+    "Garden snail",
+    "European garden snail",
+    "Common garden snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow crazy ant",
+   "aliases": [
+    "Crazy ants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argentine ant",
+   "tier": 3
+  },
+  {
+   "answer": "Electric ant",
+   "aliases": [
+    "Little fire ant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asian honey bee",
+   "tier": 3
+  },
+  {
+   "answer": "Bumblebee",
+   "aliases": [
+    "Large earth bumblebee",
+    "Tasmanian bumblebee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fruit fly",
+   "aliases": [
+    "Queensland fruit fly",
+    "Mediterranean fruit fly",
+    "Medfly",
+    "Fruit flies",
+    "Qfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fall armyworm",
+   "tier": 4
+  },
+  {
+   "answer": "Myrtle rust",
+   "aliases": [
+    "Austropuccinia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phytophthora",
+   "aliases": [
+    "Dieback",
+    "Root rot",
+    "Phytophthora cinnamomi",
+    "Jarrah dieback",
+    "Cinnamon fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chytrid fungus",
+   "aliases": [
+    "Chytrid",
+    "Amphibian chytrid",
+    "Chytridiomycosis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Foot-and-mouth disease",
+   "aliases": [
+    "Foot and mouth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-green algae",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A native bloom, but a menace. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cats claw creeper",
+   "tier": 4
+  },
+  {
+   "answer": "Madeira vine",
+   "tier": 4
+  },
+  {
+   "answer": "Bridal creeper",
+   "tier": 4
+  },
+  {
+   "answer": "Blackberry nightshade",
+   "tier": 4
+  },
+  {
+   "answer": "Camphor laurel",
+   "tier": 4
+  },
+  {
+   "answer": "Privet",
+   "aliases": [
+    "Chinese privet",
+    "Broad-leaf privet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pampas grass",
+   "tier": 4
+  },
+  {
+   "answer": "Olive",
+   "aliases": [
+    "Wild olive",
+    "African olive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pine",
+   "aliases": [
+    "Wilding pines",
+    "Radiata pine",
+    "Pine trees"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rabbit calicivirus",
+   "tier": 3,
+   "aliases": [
+    "Calicivirus",
+    "RHDV"
+   ]
+  },
+  {
+   "answer": "Myxomatosis",
+   "tier": 3,
+   "aliases": [
+    "Myxoma virus"
+   ]
+  },
+  {
+   "answer": "Wild dog",
+   "tier": 3,
+   "aliases": [
+    "Wild dogs",
+    "Feral dog"
+   ]
+  },
+  {
+   "answer": "Ferret",
+   "tier": 3
+  },
+  {
+   "answer": "European hare",
+   "tier": 3,
+   "aliases": [
+    "Hare",
+    "Brown hare"
+   ]
+  },
+  {
+   "answer": "Blackbuck",
+   "tier": 3
+  },
+  {
+   "answer": "Banteng",
+   "tier": 3
+  },
+  {
+   "answer": "Feral cattle",
+   "tier": 3
+  },
+  {
+   "answer": "Feral chicken",
+   "tier": 3
+  },
+  {
+   "answer": "Indian peafowl",
+   "tier": 3,
+   "aliases": [
+    "Peafowl",
+    "Peacock"
+   ]
+  },
+  {
+   "answer": "Common pheasant",
+   "tier": 3,
+   "aliases": [
+    "Pheasant"
+   ]
+  },
+  {
+   "answer": "California quail",
+   "tier": 3
+  },
+  {
+   "answer": "Feral ostrich",
+   "tier": 3,
+   "aliases": [
+    "Ostrich"
+   ]
+  },
+  {
+   "answer": "Mute swan",
+   "tier": 3
+  },
+  {
+   "answer": "Eurasian tree sparrow",
+   "tier": 3,
+   "aliases": [
+    "Tree sparrow"
+   ]
+  },
+  {
+   "answer": "European goldfinch",
+   "tier": 3,
+   "aliases": [
+    "Goldfinch"
+   ]
+  },
+  {
+   "answer": "European greenfinch",
+   "tier": 3,
+   "aliases": [
+    "Greenfinch"
+   ]
+  },
+  {
+   "answer": "Eurasian skylark",
+   "tier": 3,
+   "aliases": [
+    "Skylark"
+   ]
+  },
+  {
+   "answer": "Nutmeg mannikin",
+   "tier": 3,
+   "aliases": [
+    "Scaly-breasted munia"
+   ]
+  },
+  {
+   "answer": "Laughing turtle dove",
+   "tier": 3
+  },
+  {
+   "answer": "Smooth newt",
+   "tier": 3
+  },
+  {
+   "answer": "Asian black-spined toad",
+   "tier": 3,
+   "aliases": [
+    "Black-spined toad"
+   ]
+  },
+  {
+   "answer": "Corn snake",
+   "tier": 3
+  },
+  {
+   "answer": "Brahminy blind snake",
+   "tier": 3,
+   "aliases": [
+    "Flowerpot snake"
+   ]
+  },
+  {
+   "answer": "Mourning gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Flat-tailed house gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Goldfish",
+   "tier": 3
+  },
+  {
+   "answer": "Oriental weatherloach",
+   "tier": 3,
+   "aliases": [
+    "Weatherloach"
+   ]
+  },
+  {
+   "answer": "Roach",
+   "tier": 3
+  },
+  {
+   "answer": "Tench",
+   "tier": 3
+  },
+  {
+   "answer": "Atlantic salmon",
+   "tier": 3
+  },
+  {
+   "answer": "Brook trout",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted tilapia",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing perch",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl cichlid",
+   "tier": 3
+  },
+  {
+   "answer": "Jewel cichlid",
+   "tier": 3
+  },
+  {
+   "answer": "Convict cichlid",
+   "tier": 3
+  },
+  {
+   "answer": "Guppy",
+   "tier": 3,
+   "aliases": [
+    "Guppies"
+   ]
+  },
+  {
+   "answer": "Platy",
+   "tier": 3
+  },
+  {
+   "answer": "Swordtail",
+   "tier": 3
+  },
+  {
+   "answer": "Sailfin molly",
+   "tier": 3
+  },
+  {
+   "answer": "Redclaw crayfish",
+   "tier": 3,
+   "aliases": [
+    "Redclaw"
+   ]
+  },
+  {
+   "answer": "Asian paddle crab",
+   "tier": 3
+  },
+  {
+   "answer": "Pacific oyster",
+   "tier": 3
+  },
+  {
+   "answer": "Mediterranean fanworm",
+   "tier": 3,
+   "aliases": [
+    "European fan worm"
+   ]
+  },
+  {
+   "answer": "Japanese kelp",
+   "tier": 3,
+   "aliases": [
+    "Wakame",
+    "Undaria"
+   ]
+  },
+  {
+   "answer": "Caulerpa taxifolia",
+   "tier": 3,
+   "aliases": [
+    "Caulerpa"
+   ]
+  },
+  {
+   "answer": "Black striped mussel",
+   "tier": 3
+  },
+  {
+   "answer": "New Zealand screwshell",
+   "tier": 3
+  },
+  {
+   "answer": "Browsing ant",
+   "tier": 3
+  },
+  {
+   "answer": "Big-headed ant",
+   "tier": 3,
+   "aliases": [
+    "Coastal brown ant"
+   ]
+  },
+  {
+   "answer": "Asian tiger mosquito",
+   "tier": 3,
+   "aliases": [
+    "Tiger mosquito"
+   ]
+  },
+  {
+   "answer": "Aedes aegypti",
+   "tier": 3,
+   "aliases": [
+    "Dengue mosquito"
+   ]
+  },
+  {
+   "answer": "Khapra beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Brown marmorated stink bug",
+   "tier": 3
+  },
+  {
+   "answer": "Polyphagous shot-hole borer",
+   "tier": 3,
+   "aliases": [
+    "Shot-hole borer"
+   ]
+  },
+  {
+   "answer": "West Indian drywood termite",
+   "tier": 3,
+   "aliases": [
+    "Drywood termite"
+   ]
+  },
+  {
+   "answer": "White Italian snail",
+   "tier": 3,
+   "aliases": [
+    "Mediterranean snail"
+   ]
+  },
+  {
+   "answer": "Portuguese millipede",
+   "tier": 3,
+   "aliases": [
+    "Black Portuguese millipede"
+   ]
+  },
+  {
+   "answer": "European earwig",
+   "tier": 3,
+   "aliases": [
+    "Earwig"
+   ]
+  },
+  {
+   "answer": "Codling moth",
+   "tier": 3
+  },
+  {
+   "answer": "Silverleaf whitefly",
+   "tier": 3
+  },
+  {
+   "answer": "Tomato potato psyllid",
+   "tier": 3
+  },
+  {
+   "answer": "Small hive beetle",
+   "tier": 3
+  },
+  {
+   "answer": "German wasp",
+   "tier": 3
+  },
+  {
+   "answer": "Honey bee",
+   "tier": 3,
+   "aliases": [
+    "European honey bee",
+    "Feral honey bees"
+   ]
+  },
+  {
+   "answer": "Water lettuce",
+   "tier": 3
+  },
+  {
+   "answer": "Cabomba",
+   "tier": 3
+  },
+  {
+   "answer": "Elodea",
+   "tier": 3
+  },
+  {
+   "answer": "Hydrilla",
+   "tier": 3
+  },
+  {
+   "answer": "Sagittaria",
+   "tier": 3
+  },
+  {
+   "answer": "Hymenachne",
+   "tier": 3,
+   "aliases": [
+    "Olive hymenachne"
+   ]
+  },
+  {
+   "answer": "Para grass",
+   "tier": 3
+  },
+  {
+   "answer": "Tropical soda apple",
+   "tier": 3
+  },
+  {
+   "answer": "Siam weed",
+   "tier": 3
+  },
+  {
+   "answer": "Miconia",
+   "tier": 3
+  },
+  {
+   "answer": "Mother of millions",
+   "tier": 3
+  },
+  {
+   "answer": "Balloon vine",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing asparagus",
+   "tier": 3
+  },
+  {
+   "answer": "Sea spurge",
+   "tier": 3
+  },
+  {
+   "answer": "Marram grass",
+   "tier": 3
+  },
+  {
+   "answer": "Spartina",
+   "tier": 3,
+   "aliases": [
+    "Rice grass"
+   ]
+  },
+  {
+   "answer": "Tree of heaven",
+   "tier": 3
+  },
+  {
+   "answer": "Desert ash",
+   "tier": 3
+  },
+  {
+   "answer": "Coral tree",
+   "tier": 3
+  },
+  {
+   "answer": "African tulip tree",
+   "tier": 3
+  },
+  {
+   "answer": "Leucaena",
+   "tier": 3
+  },
+  {
+   "answer": "Neem",
+   "tier": 3
+  },
+  {
+   "answer": "Parkinsonia",
+   "tier": 3,
+   "aliases": [
+    "Jerusalem thorn"
+   ]
+  },
+  {
+   "answer": "Chinee apple",
+   "tier": 3
+  },
+  {
+   "answer": "Bellyache bush",
+   "tier": 3
+  },
+  {
+   "answer": "Calotrope",
+   "tier": 3,
+   "aliases": [
+    "Rubber bush"
+   ]
+  },
+  {
+   "answer": "Athel pine",
+   "tier": 3,
+   "aliases": [
+    "Tamarisk"
+   ]
+  },
+  {
+   "answer": "Hudson pear",
+   "tier": 3
+  },
+  {
+   "answer": "Harrisia cactus",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger pear",
+   "tier": 3
+  },
+  {
+   "answer": "Wheel cactus",
+   "tier": 3
+  },
+  {
+   "answer": "African boxthorn",
+   "tier": 3,
+   "aliases": [
+    "Boxthorn"
+   ]
+  },
+  {
+   "answer": "Sweet briar",
+   "tier": 3
+  },
+  {
+   "answer": "Hawthorn",
+   "tier": 3
+  },
+  {
+   "answer": "English ivy",
+   "tier": 3,
+   "aliases": [
+    "Ivy"
+   ]
+  },
+  {
+   "answer": "Wandering trad",
+   "tier": 3,
+   "aliases": [
+    "Tradescantia",
+    "Wandering Jew"
+   ]
+  },
+  {
+   "answer": "Agapanthus",
+   "tier": 3
+  },
+  {
+   "answer": "Arum lily",
+   "tier": 3
+  },
+  {
+   "answer": "Watsonia",
+   "tier": 3
+  },
+  {
+   "answer": "St John's wort",
+   "tier": 3
+  },
+  {
+   "answer": "Horehound",
+   "tier": 3
+  },
+  {
+   "answer": "Scotch thistle",
+   "tier": 3,
+   "aliases": [
+    "Spear thistle",
+    "Thistle"
+   ]
+  },
+  {
+   "answer": "Nodding thistle",
+   "tier": 3
+  },
+  {
+   "answer": "Saffron thistle",
+   "tier": 3
+  },
+  {
+   "answer": "Bathurst burr",
+   "tier": 3
+  },
+  {
+   "answer": "Noogoora burr",
+   "tier": 3
+  },
+  {
+   "answer": "Capeweed",
+   "tier": 3
+  },
+  {
+   "answer": "Soursob",
+   "tier": 3,
+   "aliases": [
+    "Oxalis"
+   ]
+  },
+  {
+   "answer": "Wild radish",
+   "tier": 3
+  },
+  {
+   "answer": "Ragwort",
+   "tier": 3
+  },
+  {
+   "answer": "Hemlock",
+   "tier": 3
+  },
+  {
+   "answer": "Fennel",
+   "tier": 3
+  },
+  {
+   "answer": "Artichoke thistle",
+   "tier": 3
+  },
+  {
+   "answer": "Silverleaf nightshade",
+   "tier": 3
+  },
+  {
+   "answer": "Skeleton weed",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican feather grass",
+   "tier": 3
+  },
+  {
+   "answer": "African lovegrass",
+   "tier": 3
+  },
+  {
+   "answer": "Coolatai grass",
+   "tier": 3
+  },
+  {
+   "answer": "Giant rat's tail grass",
+   "tier": 3,
+   "aliases": [
+    "Giant Parramatta grass"
+   ]
+  },
+  {
+   "answer": "Mission grass",
+   "tier": 3
+  },
+  {
+   "answer": "Annual ryegrass",
+   "tier": 3
+  },
+  {
+   "answer": "Kudzu",
+   "tier": 3
+  },
+  {
+   "answer": "Lippia",
+   "tier": 3
+  },
+  {
+   "answer": "Fireweed",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pest",
+   "aliases": [
+    "Pests",
+    "Weed",
+    "Weeds",
+    "Feral",
+    "Invasive species",
+    "Vermin",
+    "Bugs"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Koala",
+    "Possum",
+    "Wombat",
+    "Emu",
+    "Platypus",
+    "Magpie",
+    "Ibis",
+    "Bin chicken"
+   ],
+   "reason": "A native, however much it annoys you. Not an invader."
+  }
+ ],
+ "section": "Sustainability"
+}

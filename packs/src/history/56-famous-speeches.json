@@ -1,0 +1,1141 @@
+{
+ "id": "history-famous-speeches",
+ "text": "Name a famous speech.",
+ "category": "history",
+ "flavor": "One voice, a hushed crowd, words that outlive the speaker. Down here, even echoes take years to fade.",
+ "rules": "Any real, well-known speech, by its usual title, its most famous line, or the speaker and occasion.",
+ "answers": [
+  {
+   "answer": "I Have a Dream",
+   "aliases": [
+    "I have a dream speech",
+    "MLK speech",
+    "Martin Luther King speech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gettysburg Address",
+   "aliases": [
+    "Gettysburg",
+    "Four score and seven years ago"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "We Shall Fight on the Beaches",
+   "aliases": [
+    "Fight on the beaches",
+    "We shall fight them on the beaches",
+    "We shall never surrender",
+    "Never surrender"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ask not what your country can do for you",
+   "aliases": [
+    "JFK inaugural",
+    "Kennedy inaugural address",
+    "Ask not"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ich bin ein Berliner",
+   "aliases": [
+    "I am a Berliner"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blood, toil, tears and sweat",
+   "aliases": [
+    "Blood sweat and tears"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Their finest hour",
+   "aliases": [
+    "Finest hour"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sermon on the Mount",
+   "aliases": [
+    "Beatitudes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Misogyny speech",
+   "aliases": [
+    "Gillard misogyny speech",
+    "I will not be lectured"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apology to the Stolen Generations",
+   "aliases": [
+    "Sorry speech",
+    "National Apology",
+    "Rudd apology",
+    "Apology speech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tear down this wall",
+   "aliases": [
+    "Mr Gorbachev tear down this wall",
+    "Brandenburg Gate speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "We choose to go to the Moon",
+   "aliases": [
+    "Moon speech",
+    "Rice University speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A date which will live in infamy",
+   "aliases": [
+    "Day of infamy",
+    "Infamy speech",
+    "Pearl Harbor speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The only thing we have to fear is fear itself",
+   "aliases": [
+    "Fear itself",
+    "Nothing to fear but fear itself",
+    "FDR first inaugural"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Give me liberty or give me death",
+   "aliases": [
+    "Give me liberty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "I Am Prepared to Die",
+   "aliases": [
+    "Rivonia speech",
+    "Mandela Rivonia trial speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandela release speech",
+   "aliases": [
+    "Release speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Never was so much owed by so many to so few",
+   "aliases": [
+    "So much owed by so many to so few",
+    "The Few"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron Curtain speech",
+   "aliases": [
+    "Sinews of Peace",
+    "Iron curtain",
+    "Fulton speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind of change",
+   "aliases": [
+    "Winds of change",
+    "Wind of Change speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tryst with Destiny",
+   "tier": 3
+  },
+  {
+   "answer": "Quit India speech",
+   "aliases": [
+    "Do or die",
+    "Quit India"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ain't I a Woman?",
+   "tier": 3
+  },
+  {
+   "answer": "The Ballot or the Bullet",
+   "tier": 3
+  },
+  {
+   "answer": "I've Been to the Mountaintop",
+   "aliases": [
+    "Mountaintop speech",
+    "I have been to the mountaintop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Women's rights are human rights",
+   "aliases": [
+    "Women's rights are human rights speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "How dare you",
+   "aliases": [
+    "How dare you speech",
+    "Greta Thunberg UN speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malala UN speech",
+   "aliases": [
+    "One child, one teacher, one book and one pen can change the world",
+    "Malala speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yes We Can",
+   "aliases": [
+    "Yes we can speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obama 2004 convention speech",
+   "aliases": [
+    "Audacity of hope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A house divided",
+   "aliases": [
+    "House Divided speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second inaugural",
+   "aliases": [
+    "With malice toward none",
+    "Lincoln second inaugural"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Farewell Address",
+   "aliases": [
+    "Washington's Farewell Address",
+    "Washington farewell"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Washington never spoke it aloud: it was printed in the papers in 1796. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Military-industrial complex",
+   "aliases": [
+    "Eisenhower farewell",
+    "Military industrial complex speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Checkers speech",
+   "aliases": [
+    "Checkers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "I am not a crook",
+   "tier": 2
+  },
+  {
+   "answer": "Nixon resignation speech",
+   "aliases": [
+    "Resignation speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Read my lips: no new taxes",
+   "aliases": [
+    "Read my lips",
+    "No new taxes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Evil empire",
+   "aliases": [
+    "Evil Empire speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Challenger speech",
+   "aliases": [
+    "Slipped the surly bonds of earth",
+    "Challenger address"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lou Gehrig farewell",
+   "aliases": [
+    "Luckiest man on the face of the earth",
+    "The luckiest man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duty, Honor, Country",
+   "aliases": [
+    "MacArthur West Point speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old soldiers never die",
+   "aliases": [
+    "Old soldiers never die they just fade away",
+    "MacArthur farewell address"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funeral oration of Pericles",
+   "aliases": [
+    "Pericles' funeral oration",
+    "Funeral oration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speech to the troops at Tilbury",
+   "aliases": [
+    "Tilbury speech",
+    "Heart and stomach of a king"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen's Christmas message",
+   "aliases": [
+    "King's Christmas message",
+    "Royal Christmas message",
+    "Christmas broadcast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annus horribilis",
+   "aliases": [
+    "Annus Horribilis speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King's Speech",
+   "aliases": [
+    "George VI declaration of war",
+    "1939 declaration of war broadcast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abdication speech",
+   "aliases": [
+    "Edward VIII abdication",
+    "The woman I love"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rivers of Blood",
+   "aliases": [
+    "Rivers of Blood speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The lady's not for turning",
+   "aliases": [
+    "You turn if you want to"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Well may we say God save the Queen",
+   "aliases": [
+    "Whitlam dismissal speech",
+    "Nothing will save the Governor-General",
+    "Well may we say"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Redfern Speech",
+   "aliases": [
+    "Keating Redfern speech",
+    "Redfern Park speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "It's time",
+   "tier": 2
+  },
+  {
+   "answer": "Menzies forgotten people",
+   "aliases": [
+    "The Forgotten People"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Light on the hill",
+   "aliases": [
+    "Chifley Light on the Hill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menzies declaration of war",
+   "aliases": [
+    "Melancholy duty",
+    "It is my melancholy duty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martin Luther Here I stand",
+   "aliases": [
+    "Here I stand",
+    "Diet of Worms speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Appeal of 18 June",
+   "aliases": [
+    "Appel du 18 juin",
+    "De Gaulle appeal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vive le Québec libre",
+   "tier": 3
+  },
+  {
+   "answer": "Kennedy civil rights address",
+   "aliases": [
+    "Report to the American People on Civil Rights"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Kennedy on the death of Martin Luther King",
+   "aliases": [
+    "RFK Indianapolis speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chief Joseph's surrender",
+   "aliases": [
+    "I will fight no more forever",
+    "From where the sun now stands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "What to the Slave Is the Fourth of July?",
+   "aliases": [
+    "Frederick Douglass Fourth of July"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlanta Compromise",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Jobs Stanford speech",
+   "aliases": [
+    "Stay hungry, stay foolish",
+    "Stanford commencement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "This is water",
+   "tier": 3
+  },
+  {
+   "answer": "Atoms for Peace",
+   "tier": 3
+  },
+  {
+   "answer": "Four Freedoms",
+   "aliases": [
+    "Four Freedoms speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fourteen Points",
+   "tier": 3
+  },
+  {
+   "answer": "Cross of Gold",
+   "aliases": [
+    "Cross of Gold speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Man in the Arena",
+   "aliases": [
+    "Citizenship in a Republic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speak softly and carry a big stick",
+   "aliases": [
+    "Big stick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inaugural address of Nelson Mandela",
+   "aliases": [
+    "Never, never and never again",
+    "Mandela inaugural"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln Cooper Union",
+   "aliases": [
+    "Cooper Union address",
+    "Right makes might"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope Urban II at Clermont",
+   "aliases": [
+    "Deus vult",
+    "Council of Clermont speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Socrates' Apology",
+   "aliases": [
+    "Apology of Socrates",
+    "The unexamined life is not worth living"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catilinarian Orations",
+   "aliases": [
+    "Against Catiline",
+    "Quousque tandem",
+    "O tempora o mores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philippics",
+   "aliases": [
+    "Philippic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Demosthenes on the Crown",
+   "aliases": [
+    "On the Crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solitude of Self",
+   "aliases": [
+    "Elizabeth Cady Stanton Solitude of Self"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freedom or Death",
+   "aliases": [
+    "Emmeline Pankhurst Freedom or Death"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woodrow Wilson war message",
+   "aliases": [
+    "War Message",
+    "Make the world safe for democracy",
+    "The world must be made safe for democracy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Truman Doctrine",
+   "aliases": [
+    "Truman Doctrine speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marshall Plan speech",
+   "aliases": [
+    "Harvard speech Marshall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kennedy Cuban Missile Crisis address",
+   "aliases": [
+    "Cuban missile crisis speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A Time for Choosing",
+   "tier": 3
+  },
+  {
+   "answer": "Carter malaise speech",
+   "aliases": [
+    "Crisis of Confidence",
+    "Malaise speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Great Society",
+   "aliases": [
+    "Great Society speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "We shall overcome",
+   "aliases": [
+    "We Shall Overcome speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mother Teresa Nobel speech",
+   "aliases": [
+    "Nobel lecture Mother Teresa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elie Wiesel Nobel speech",
+   "aliases": [
+    "Hope, Despair and Memory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faulkner Nobel speech",
+   "aliases": [
+    "I decline to accept the end of man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gandhi Kingsley Hall",
+   "aliases": [
+    "On God"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nehru Light has gone out",
+   "aliases": [
+    "The light has gone out of our lives"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jinnah 11 August speech",
+   "aliases": [
+    "11 August speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kwame Nkrumah independence speech",
+   "aliases": [
+    "Ghana is free forever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patrice Lumumba independence speech",
+   "aliases": [
+    "Lumumba independence speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haile Selassie UN speech",
+   "aliases": [
+    "Until the philosophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kennedy American University speech",
+   "aliases": [
+    "Strategy of Peace",
+    "Peace speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorbachev resignation speech",
+   "aliases": [
+    "Gorbachev resignation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Václav Havel New Year 1990",
+   "aliases": [
+    "Your government, my people, has returned to you"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yeltsin on the tank",
+   "aliases": [
+    "Yeltsin tank speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope John Paul II Be not afraid",
+   "aliases": [
+    "Be not afraid",
+    "Do not be afraid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chamberlain Peace for our time",
+   "aliases": [
+    "Peace for our time",
+    "Peace in our time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neville Chamberlain declaration of war",
+   "aliases": [
+    "This country is at war with Germany"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Churchill VE Day speech",
+   "aliases": [
+    "This is your victory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The end of the beginning",
+   "aliases": [
+    "Not even the beginning of the end"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln Lyceum address",
+   "aliases": [
+    "Lyceum address"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Douglass West India Emancipation speech",
+   "aliases": [
+    "If there is no struggle there is no progress"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Chisholm Equal Rights",
+   "aliases": [
+    "Equal Rights for Women"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barbara Jordan keynote 1976",
+   "aliases": [
+    "Who then will speak for the common good"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harvey Milk Hope speech",
+   "aliases": [
+    "You gotta give them hope",
+    "The Hope Speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jim Valvano ESPYs",
+   "aliases": [
+    "Don't give up, don't ever give up"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earl Spencer eulogy",
+   "aliases": [
+    "Spencer eulogy for Diana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tony Blair People's Princess",
+   "aliases": [
+    "The People's Princess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neil Kinnock I warn you",
+   "aliases": [
+    "I warn you not to be ordinary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geoffrey Howe resignation speech",
+   "aliases": [
+    "Howe resignation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robin Cook resignation speech",
+   "aliases": [
+    "Robin Cook resignation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thatcher Bruges speech",
+   "aliases": [
+    "Bruges speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keating Unknown Soldier eulogy",
+   "aliases": [
+    "Unknown Australian Soldier eulogy",
+    "He is one of them and he is all of us"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawke no child will be living in poverty",
+   "aliases": [
+    "By 1990 no Australian child will be living in poverty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ataturk Nutuk",
+   "aliases": [
+    "Nutuk",
+    "The Great Speech"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ataturk Anzac words",
+   "aliases": [
+    "Those heroes that shed their blood",
+    "Johnnies and the Mehmets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fidel Castro History will absolve me",
+   "aliases": [
+    "History will absolve me"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Salvador Allende last speech",
+   "aliases": [
+    "Allende last speech"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Evita balcony speech",
+   "aliases": [
+    "Eva Peron renunciation",
+    "Renunciamiento"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chief Seattle's speech",
+   "aliases": [
+    "Chief Seattle speech"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tecumseh to Harrison",
+   "aliases": [
+    "Tecumseh speech"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red Jacket reply to the missionary",
+   "aliases": [
+    "Red Jacket speech"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elizabeth II 21st birthday speech",
+   "aliases": [
+    "Whole life whether it be long or short",
+    "21st birthday broadcast"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elizabeth II Covid broadcast",
+   "aliases": [
+    "We will meet again"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "George VI Christmas 1939",
+   "aliases": [
+    "The Gate of the Year"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Learned Hand Spirit of Liberty",
+   "aliases": [
+    "The Spirit of Liberty"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mario Savio Machine speech",
+   "aliases": [
+    "Bodies upon the gears",
+    "Operation of the machine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Friends, Romans, countrymen",
+   "tier": 3,
+   "aliases": [
+    "Marc Antony"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Once more unto the breach",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "St Crispin's Day",
+   "tier": 3,
+   "aliases": [
+    "We few, we happy few",
+    "Band of brothers"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "To be or not to be",
+   "tier": 3,
+   "aliases": [
+    "Hamlet soliloquy"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Great Dictator speech",
+   "tier": 3,
+   "aliases": [
+    "Chaplin speech"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mad as hell",
+   "tier": 3,
+   "aliases": [
+    "I'm as mad as hell"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Braveheart speech",
+   "tier": 3,
+   "aliases": [
+    "They may take our lives"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Independence Day speech",
+   "tier": 3,
+   "aliases": [
+    "We will not go quietly into the night"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Inches speech",
+   "tier": 3,
+   "aliases": [
+    "Any Given Sunday"
+   ],
+   "lenient": [
+    {
+     "line": "A speech from stage or screen rather than history. Still famous, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Speech of Calgacus",
+   "aliases": [
+    "Calgacus",
+    "They make a desert and call it peace"
+   ],
+   "tier": 6,
+   "lore": "A speech Tacitus gives a Caledonian chief before the battle of Mons Graupius in AD 83. Its sharpest line attacks Rome's conquests."
+  },
+  {
+   "answer": "Gettysburg Everett oration",
+   "aliases": [
+    "Edward Everett oration",
+    "Everett"
+   ],
+   "tier": 6,
+   "lore": "The two-hour main speech at Gettysburg in 1863, by Edward Everett. Lincoln spoke for about two minutes after him, and is the one remembered."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Speech",
+   "aliases": [
+    "Address",
+    "Oration",
+    "Sermon",
+    "Lecture",
+    "Toast",
+    "Eulogy"
+   ],
+   "reason": "Which speech? The deep wants one it can name."
+  },
+  {
+   "answer": "Declaration of Independence",
+   "aliases": [
+    "Magna Carta",
+    "Communist Manifesto",
+    "Ninety-five Theses"
+   ],
+   "reason": "A written document, not a speech."
+  }
+ ],
+ "section": "World"
+}

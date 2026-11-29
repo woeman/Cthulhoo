@@ -1,0 +1,41 @@
+id: law-neighbour-disputes
+text: Name something neighbours often argue about.
+flavor: The drowned street still argues across its fences. The fences rotted in 1952. The argument didn't.
+rules: Any common cause of disputes between neighbours.
+section: Wrongs
+---
+1 Noise | Loud music | Parties | Loud parties | Noisy neighbours | Music | Loud TV | Power tools | Renovation noise
+1 Barking dogs | Dogs barking | Dogs | Pets | Barking | Cats | Roosters | Crowing roosters
+1 Trees | Overhanging branches | Branches | Tree roots | Leaves | Falling leaves | Trees blocking the view
+1 Fences | Fence | Boundary fence | Who pays for the fence | Fence repairs | Dividing fence
+1 Parking | Parking in front of their house | Blocking the driveway | Cars | Parking spots | Street parking
+1 Rubbish | Bins | Bins left out | Mess | Messy yard | Litter
+2 Boundaries | Property line | Boundary line | Land | Encroachment
+2 Pets getting in | Dog poo | Cat poo | Cats in the garden | Cats digging
+2 Smoke | Smoking | Barbecue smoke | Wood fires | Fire pits
+2 Kids | Kids playing | Balls over the fence | Ball in their yard | Trampolines
+2 Privacy | Looking over the fence | Cameras | Security cameras | Spying | Nosy neighbours
+2 Building | Extensions | Renovations | New buildings | Building work | Construction
+2 Views | Blocking the view | Blocking the sun | Shade | Sunlight
+2 Gardens | Lawn | Mowing | Overgrown gardens | Weeds | Hedges | Gutters
+2 Water | Drainage | Stormwater | Flooding | Run-off | Leaks | Burst pipes
+2 Lights | Bright lights | Security lights | Christmas lights | Floodlights
+2 Air conditioners | Pool pumps | Pool filters | Heat pumps
+2 Shared driveway | Shared walls | Shared spaces | Common areas | Strata
+2 Leaf blowers | Lawn mowers early | Mowing on Sunday morning
+2 Smells | Bad smells | Compost | Cooking smells | Chickens
+2 Gossip | Rumours | Rudeness | Being unfriendly | Ignoring each other
+2 Wi-Fi | Stealing Wi-Fi | Stealing parcels | Missing parcels
+2 Graffiti | Vandalism | Damage
+2 Visitors | Too many visitors | Airbnb | Short-term rentals | Tenants
+2 Clothes lines | Laundry | Washing on the line
+2 Bees | Possums | Rats | Mice | Pests | Cockroaches | Termites
+2 Snoring | Footsteps | Stomping | Upstairs neighbours | Thin walls
+2 Pool fences | Pools | Swimming pool noise
+2 Home businesses | Cars being repaired | Car repairs
+2 Rent | Strata fees | Body corporate | Shared costs
+3 Spite fence | Spite fences :: A spite fence is one built mainly to annoy the neighbour, often tall enough to block their light or view.
+3 Easements | Right of way | Easement
+3 Adverse possession | Squatting
+6 Trees (Disputes Between Neighbours) Act | Tree dispute act | Trees Act :: In NSW, the Trees (Disputes Between Neighbours) Act 2006 lets the Land and Environment Court sort out neighbours' tree fights.
+x Neighbours | Next door | Each other :: That's who argues. Name what about.

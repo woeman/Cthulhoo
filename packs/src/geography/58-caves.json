@@ -1,0 +1,997 @@
+{
+ "id": "geography-caves",
+ "text": "Name a famous cave.",
+ "category": "geography",
+ "flavor": "Drip, drip, drip in the dark, and somewhere below, a sound like breathing. Mind your head.",
+ "rules": "Any named cave, cavern, grotto or cave system anywhere in the world, real and by its usual name.",
+ "answers": [
+  {
+   "answer": "Jenolan Caves",
+   "aliases": [
+    "Jenolan",
+    "Jenolan Cave"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lascaux",
+   "aliases": [
+    "Lascaux Cave",
+    "Lascaux Caves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carlsbad Caverns",
+   "aliases": [
+    "Carlsbad",
+    "Carlsbad Cavern"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mammoth Cave",
+   "aliases": [
+    "Mammoth Caves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue Grotto",
+   "aliases": [
+    "Grotta Azzurra"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waitomo Caves",
+   "aliases": [
+    "Waitomo",
+    "Waitomo Glowworm Caves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Son Doong",
+   "aliases": [
+    "Hang Son Doong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tham Luang",
+   "aliases": [
+    "Tham Luang Nang Non",
+    "Thai cave"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chauvet",
+   "aliases": [
+    "Chauvet Cave",
+    "Chauvet-Pont-d'Arc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Altamira",
+   "aliases": [
+    "Cave of Altamira"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Naracoorte Caves",
+   "aliases": [
+    "Naracoorte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lake Cave",
+   "tier": 2
+  },
+  {
+   "answer": "Jewel Cave",
+   "tier": 2
+  },
+  {
+   "answer": "Buchan Caves",
+   "aliases": [
+    "Buchan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wombeyan Caves",
+   "aliases": [
+    "Wombeyan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abercrombie Caves",
+   "aliases": [
+    "Abercrombie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yarrangobilly Caves",
+   "aliases": [
+    "Yarrangobilly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capricorn Caves",
+   "tier": 2
+  },
+  {
+   "answer": "Undara Lava Tubes",
+   "aliases": [
+    "Undara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wellington Caves",
+   "tier": 2
+  },
+  {
+   "answer": "Mole Creek",
+   "aliases": [
+    "Marakoopa",
+    "King Solomons Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hastings Caves",
+   "aliases": [
+    "Newdegate Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gunns Plains Cave",
+   "aliases": [
+    "Gunns Plains"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kelly Hill Caves",
+   "aliases": [
+    "Kelly Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tantanoola Cave",
+   "aliases": [
+    "Tantanoola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cutta Cutta Caves",
+   "aliases": [
+    "Cutta Cutta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chillagoe Caves",
+   "aliases": [
+    "Chillagoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yanchep Caves",
+   "aliases": [
+    "Crystal Cave Yanchep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ngilgi Cave",
+   "aliases": [
+    "Ngilgi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fingal's Cave",
+   "aliases": [
+    "Fingal Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave of Swallows",
+   "aliases": [
+    "Sótano de las Golondrinas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave of the Crystals",
+   "aliases": [
+    "Naica",
+    "Cueva de los Cristales",
+    "Giant Crystal Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krubera Cave",
+   "aliases": [
+    "Krubera",
+    "Voronya Cave",
+    "Voronya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Veryovkina Cave",
+   "aliases": [
+    "Veryovkina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reed Flute Cave",
+   "tier": 2
+  },
+  {
+   "answer": "Elephanta Caves",
+   "aliases": [
+    "Elephanta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ajanta Caves",
+   "aliases": [
+    "Ajanta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ellora Caves",
+   "aliases": [
+    "Ellora"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batu Caves",
+   "aliases": [
+    "Batu Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mogao Caves",
+   "aliases": [
+    "Mogao",
+    "Caves of the Thousand Buddhas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longmen Grottoes",
+   "aliases": [
+    "Longmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yungang Grottoes",
+   "aliases": [
+    "Yungang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hang Én",
+   "tier": 3
+  },
+  {
+   "answer": "Phong Nha",
+   "aliases": [
+    "Phong Nha Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paradise Cave",
+   "aliases": [
+    "Thien Duong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deer Cave",
+   "tier": 2
+  },
+  {
+   "answer": "Clearwater Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Sarawak Chamber",
+   "aliases": [
+    "Gua Nasib Bagus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Niah Caves",
+   "aliases": [
+    "Niah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gomantong Caves",
+   "aliases": [
+    "Gomantong"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cave of Hira",
+   "aliases": [
+    "Hira",
+    "Ghar Hira"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qumran Caves",
+   "aliases": [
+    "Qumran"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave of the Patriarchs",
+   "aliases": [
+    "Cave of Machpelah",
+    "Tomb of the Patriarchs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grotto of Lourdes",
+   "aliases": [
+    "Massabielle",
+    "Lourdes Grotto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postojna Cave",
+   "aliases": [
+    "Postojna",
+    "Postojnska jama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Škocjan Caves",
+   "aliases": [
+    "Skocjan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eisriesenwelt",
+   "tier": 2
+  },
+  {
+   "answer": "Dachstein Ice Cave",
+   "aliases": [
+    "Dachstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caves of Drach",
+   "aliases": [
+    "Cuevas del Drach",
+    "Drach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cueva de Nerja",
+   "aliases": [
+    "Nerja Caves",
+    "Nerja Cave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Michael's Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Gorham's Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Wookey Hole",
+   "aliases": [
+    "Wookey Hole Caves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheddar Gorge Caves",
+   "aliases": [
+    "Gough's Cave",
+    "Cox's Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kents Cavern",
+   "tier": 3
+  },
+  {
+   "answer": "Blue John Cavern",
+   "aliases": [
+    "Blue John"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peak Cavern",
+   "tier": 3
+  },
+  {
+   "answer": "Speedwell Cavern",
+   "tier": 3
+  },
+  {
+   "answer": "White Scar Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Gaping Gill",
+   "tier": 3
+  },
+  {
+   "answer": "Smoo Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Dan yr Ogof",
+   "tier": 3
+  },
+  {
+   "answer": "Marble Arch Caves",
+   "tier": 3
+  },
+  {
+   "answer": "Aillwee Cave",
+   "aliases": [
+    "Aillwee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunmore Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Mitchelstown Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Grotte de Niaux",
+   "aliases": [
+    "Niaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gouffre de Padirac",
+   "aliases": [
+    "Padirac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grotte Cosquer",
+   "aliases": [
+    "Cosquer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Font-de-Gaume",
+   "tier": 3
+  },
+  {
+   "answer": "Gouffre Berger",
+   "tier": 4
+  },
+  {
+   "answer": "Grotta Gigante",
+   "tier": 4
+  },
+  {
+   "answer": "Frasassi Caves",
+   "aliases": [
+    "Frasassi",
+    "Grotte di Frasassi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castellana Caves",
+   "aliases": [
+    "Grotte di Castellana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neptune's Grotto",
+   "aliases": [
+    "Grotta di Nettuno"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ear of Dionysius",
+   "tier": 3
+  },
+  {
+   "answer": "Melissani Cave",
+   "aliases": [
+    "Melissani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petralona Cave",
+   "aliases": [
+    "Petralona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Franchthi Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Dictaean Cave",
+   "aliases": [
+    "Psychro Cave",
+    "Cave of Zeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ideon Cave",
+   "aliases": [
+    "Idaean Cave"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shanidar Cave",
+   "aliases": [
+    "Shanidar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Denisova Cave",
+   "aliases": [
+    "Denisova"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blombos Cave",
+   "aliases": [
+    "Blombos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sterkfontein Caves",
+   "aliases": [
+    "Sterkfontein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cango Caves",
+   "aliases": [
+    "Cango"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sudwala Caves",
+   "tier": 4
+  },
+  {
+   "answer": "Wonderwerk Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Rising Star Cave",
+   "aliases": [
+    "Rising Star"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kitum Cave",
+   "aliases": [
+    "Kitum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lechuguilla Cave",
+   "aliases": [
+    "Lechuguilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wind Cave",
+   "tier": 2
+  },
+  {
+   "answer": "Luray Caverns",
+   "aliases": [
+    "Luray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruby Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Howe Caverns",
+   "tier": 4
+  },
+  {
+   "answer": "Lost River Caverns",
+   "tier": 4
+  },
+  {
+   "answer": "Meramec Caverns",
+   "tier": 4
+  },
+  {
+   "answer": "Cave of the Winds",
+   "tier": 4
+  },
+  {
+   "answer": "Timpanogos Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Oregon Caves",
+   "tier": 4
+  },
+  {
+   "answer": "Kazumura Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Thurston Lava Tube",
+   "aliases": [
+    "Nahuku"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ape Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Bracken Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Actun Tunichil Muknal",
+   "aliases": [
+    "ATM Cave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sistema Sac Actun",
+   "aliases": [
+    "Sac Actun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sistema Ox Bel Ha",
+   "aliases": [
+    "Ox Bel Ha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dos Ojos",
+   "tier": 3
+  },
+  {
+   "answer": "Gran Cenote",
+   "tier": 4
+  },
+  {
+   "answer": "Great Blue Hole",
+   "aliases": [
+    "Blue Hole"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A sea sinkhole more than a cave, though caves hang in its depths. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Cueva de las Manos",
+   "aliases": [
+    "Cave of Hands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cueva del Guácharo",
+   "tier": 4
+  },
+  {
+   "answer": "Gruta do Lago Azul",
+   "aliases": [
+    "Lago Azul"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vatnshellir",
+   "tier": 4
+  },
+  {
+   "answer": "Raufarhólshellir",
+   "tier": 4
+  },
+  {
+   "answer": "Lofthellir",
+   "tier": 4
+  },
+  {
+   "answer": "Surtshellir",
+   "tier": 4
+  },
+  {
+   "answer": "Grjótagjá",
+   "tier": 4
+  },
+  {
+   "answer": "Sea Lion Caves",
+   "tier": 4
+  },
+  {
+   "answer": "Benagil Cave",
+   "aliases": [
+    "Benagil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruakuri Cave",
+   "aliases": [
+    "Ruakuri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aranui Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Te Anau Glowworm Caves",
+   "aliases": [
+    "Te Anau Caves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cathedral Cove",
+   "tier": 3
+  },
+  {
+   "answer": "Harwoods Hole",
+   "tier": 4
+  },
+  {
+   "answer": "Nettlebed",
+   "tier": 4
+  },
+  {
+   "answer": "Ellison's Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Tham Lod",
+   "aliases": [
+    "Tham Lot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tham Khao Luang",
+   "aliases": [
+    "Khao Luang"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phraya Nakhon Cave",
+   "aliases": [
+    "Phraya Nakhon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pak Ou Caves",
+   "aliases": [
+    "Pak Ou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tham Kong Lor",
+   "aliases": [
+    "Kong Lor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Princesa Underground River",
+   "aliases": [
+    "Puerto Princesa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akiyoshi-do",
+   "tier": 3
+  },
+  {
+   "answer": "Gyokusendo",
+   "tier": 4
+  },
+  {
+   "answer": "Manjanggul",
+   "aliases": [
+    "Manjanggul Lava Tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seokguram",
+   "aliases": [
+    "Seokguram Grotto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dambulla",
+   "aliases": [
+    "Dambulla Cave Temple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borra Caves",
+   "tier": 4
+  },
+  {
+   "answer": "Amarnath Cave",
+   "aliases": [
+    "Amarnath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mawsmai Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Krem Liat Prah",
+   "tier": 4
+  },
+  {
+   "answer": "Jeita Grotto",
+   "aliases": [
+    "Jeita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Al Hoota Cave",
+   "aliases": [
+    "Al Hoota"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Majlis al Jinn",
+   "tier": 4
+  },
+  {
+   "answer": "Ali-Sadr Cave",
+   "aliases": [
+    "Ali Sadr"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Karain Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Damlataş",
+   "tier": 4
+  },
+  {
+   "answer": "Movile Cave",
+   "tier": 6,
+   "lore": "A cave in Romania sealed off from the surface for millions of years. Its creatures live on food made by bacteria from chemicals, not sunlight."
+  },
+  {
+   "answer": "Cueva de los Tayos",
+   "aliases": [
+    "Tayos Cave"
+   ],
+   "tier": 6,
+   "lore": "A vast cave in the Ecuadorian Amazon, named for the oilbirds that roost there. Neil Armstrong joined a scientific expedition into it in 1976."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cave",
+   "aliases": [
+    "Cavern",
+    "Grotto",
+    "Stalactite",
+    "Stalagmite",
+    "Bat",
+    "Sinkhole",
+    "Mine"
+   ],
+   "reason": "Which cave? The deep wants a name."
+  },
+  {
+   "answer": "Plato's Cave",
+   "aliases": [
+    "Cave of Wonders",
+    "Lonely Mountain",
+    "Moria",
+    "Mines of Moria"
+   ],
+   "reason": "A cave from story or philosophy. Which real one?"
+  }
+ ],
+ "section": "World"
+}

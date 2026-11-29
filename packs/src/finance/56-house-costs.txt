@@ -1,0 +1,42 @@
+id: finance-house-costs
+text: Name a cost of buying a house.
+flavor: The house is cheap. It is under four hundred metres of water. The fees, somehow, are not.
+rules: Any payment, fee, tax or expense that comes with buying a home, before, on or soon after the day you buy.
+section: Personal finance
+---
+1 Deposit | House deposit | Down payment | The deposit
+1 Stamp duty | Transfer duty | Land transfer duty :: Stamp duty is named after the stamps once pressed onto documents to show the tax had been paid.
+1 Mortgage | Home loan | Loan repayments | Mortgage repayments | Repayments | The loan
+1 Interest | Interest on the loan | Mortgage interest | Interest rates
+1 Lawyer | Conveyancer | Conveyancing | Solicitor | Legal fees | Lawyer fees | Solicitor fees
+1 Building inspection | Pest inspection | Building and pest inspection | Inspection | Inspections | Termite inspection
+2 Lenders mortgage insurance | LMI | Mortgage insurance
+2 Home insurance | Building insurance | House insurance | Insurance | Contents insurance
+2 Council rates | Rates | Water rates
+2 Removalists | Moving | Moving costs | Removal truck | Movers | Truck hire
+2 Loan establishment fee | Application fee | Bank fees | Loan fees | Establishment fee
+2 Valuation | Valuation fee | Property valuation
+2 Mortgage broker | Broker | Broker fees
+2 Strata fees | Body corporate fees | Strata levies | Owners corporation fees | Strata report | Strata | Body corporate
+2 Real estate agent | Buyer's agent | Buyers agent | Agent fees
+2 Furniture | New furniture | Furnishing it | Appliances | Whitegoods
+2 Repairs | Renovations | Renovating | Maintenance | Painting | New carpet
+2 Connecting utilities | Electricity | Gas | Internet | Water | Utilities | Connection fees
+2 Land tax
+2 Title search | Searches | Property searches | Land title fees
+2 Auction | Auction deposit | Bidding
+2 Settlement | Settlement fees | Settlement adjustments | Adjustments
+2 Locksmith | Changing the locks | New locks
+2 Cleaning | Cleaners | End of lease clean
+2 Petrol | Driving to open homes | Open homes
+2 Surveyor | Survey | Land survey
+2 Building permit | Council approval | Development approval
+2 Garden | Landscaping | Lawn mower | Fences
+2 Pool inspection | Pool certificate | Pool safety certificate
+2 Foreign buyer duty | Foreign purchaser surcharge | Foreign investment fee
+2 Capital gains tax | CGT
+3 Discharge fee | Mortgage discharge fee
+3 Lender's legal fees
+3 Pre-purchase report | Strata inspection report
+6 Mortgage registration fee | Registration fee | Transfer registration fee :: Land titles offices charge a fee to record a mortgage on the title, so anyone who checks can see the bank has a claim on the house.
+x House | Home | Property | Real estate | Money :: That's what is bought. Name a cost of buying it.

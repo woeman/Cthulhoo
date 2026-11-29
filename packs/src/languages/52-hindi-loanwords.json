@@ -1,0 +1,654 @@
+{
+ "id": "languages-hindi-loanwords",
+ "text": "Name an English word borrowed from Hindi, Urdu or another language of India.",
+ "category": "language",
+ "flavor": "Words sailed home in the holds of ships from the subcontinent. A few sank and drifted down here.",
+ "rules": "Any English word that came from Hindi, Urdu, Sanskrit, Tamil, Bengali, Telugu or another Indian language, even via Persian or Portuguese.",
+ "answers": [
+  {
+   "answer": "Shampoo",
+   "tier": 1
+  },
+  {
+   "answer": "Pyjamas",
+   "aliases": [
+    "Pajamas",
+    "Pyjama",
+    "Pajama",
+    "PJs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jungle",
+   "tier": 1
+  },
+  {
+   "answer": "Bungalow",
+   "tier": 1
+  },
+  {
+   "answer": "Yoga",
+   "tier": 1
+  },
+  {
+   "answer": "Guru",
+   "tier": 1
+  },
+  {
+   "answer": "Karma",
+   "tier": 1
+  },
+  {
+   "answer": "Avatar",
+   "tier": 1
+  },
+  {
+   "answer": "Curry",
+   "tier": 1
+  },
+  {
+   "answer": "Chutney",
+   "tier": 1
+  },
+  {
+   "answer": "Bandana",
+   "aliases": [
+    "Bandanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loot",
+   "tier": 2
+  },
+  {
+   "answer": "Thug",
+   "tier": 2
+  },
+  {
+   "answer": "Cot",
+   "tier": 2
+  },
+  {
+   "answer": "Khaki",
+   "aliases": [
+    "Kharki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinghy",
+   "tier": 2
+  },
+  {
+   "answer": "Bangle",
+   "tier": 2
+  },
+  {
+   "answer": "Cushy",
+   "tier": 2
+  },
+  {
+   "answer": "Pukka",
+   "aliases": [
+    "Pucka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Verandah",
+   "aliases": [
+    "Veranda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juggernaut",
+   "tier": 2
+  },
+  {
+   "answer": "Mantra",
+   "tier": 2
+  },
+  {
+   "answer": "Nirvana",
+   "tier": 2
+  },
+  {
+   "answer": "Pundit",
+   "tier": 2
+  },
+  {
+   "answer": "Yogi",
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "tier": 2
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 2
+  },
+  {
+   "answer": "Mongoose",
+   "tier": 2
+  },
+  {
+   "answer": "Catamaran",
+   "tier": 2
+  },
+  {
+   "answer": "Chai",
+   "aliases": [
+    "Chai tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Naan",
+   "aliases": [
+    "Nan bread",
+    "Naan bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chapati",
+   "aliases": [
+    "Chapatti",
+    "Chappati"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samosa",
+   "tier": 2
+  },
+  {
+   "answer": "Dhal",
+   "aliases": [
+    "Dal",
+    "Daal",
+    "Dahl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghee",
+   "tier": 2
+  },
+  {
+   "answer": "Tandoori",
+   "tier": 2
+  },
+  {
+   "answer": "Masala",
+   "tier": 2
+  },
+  {
+   "answer": "Biryani",
+   "aliases": [
+    "Biriyani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Korma",
+   "tier": 2
+  },
+  {
+   "answer": "Pakora",
+   "tier": 2
+  },
+  {
+   "answer": "Raita",
+   "tier": 2
+  },
+  {
+   "answer": "Lassi",
+   "tier": 2
+  },
+  {
+   "answer": "Roti",
+   "tier": 2
+  },
+  {
+   "answer": "Poppadom",
+   "aliases": [
+    "Poppadum",
+    "Papadum",
+    "Pappadum",
+    "Papad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tikka",
+   "tier": 2
+  },
+  {
+   "answer": "Paneer",
+   "tier": 2
+  },
+  {
+   "answer": "Chakra",
+   "tier": 2
+  },
+  {
+   "answer": "Swami",
+   "tier": 2
+  },
+  {
+   "answer": "Ashram",
+   "tier": 2
+  },
+  {
+   "answer": "Maharaja",
+   "aliases": [
+    "Maharajah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raj",
+   "tier": 2
+  },
+  {
+   "answer": "Sari",
+   "aliases": [
+    "Saree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blighty",
+   "tier": 2
+  },
+  {
+   "answer": "Chit",
+   "tier": 2
+  },
+  {
+   "answer": "Dungarees",
+   "tier": 2
+  },
+  {
+   "answer": "Dekko",
+   "tier": 3
+  },
+  {
+   "answer": "Kedgeree",
+   "tier": 3
+  },
+  {
+   "answer": "Mulligatawny",
+   "tier": 3
+  },
+  {
+   "answer": "Toddy",
+   "tier": 3
+  },
+  {
+   "answer": "Mynah",
+   "aliases": [
+    "Myna",
+    "Mynah bird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jute",
+   "tier": 3
+  },
+  {
+   "answer": "Chintz",
+   "aliases": [
+    "Chintzy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cummerbund",
+   "tier": 3
+  },
+  {
+   "answer": "Rajah",
+   "aliases": [
+    "Raja"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sahib",
+   "tier": 3
+  },
+  {
+   "answer": "Mogul",
+   "aliases": [
+    "Mughal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nabob",
+   "tier": 3
+  },
+  {
+   "answer": "Cheroot",
+   "tier": 3
+  },
+  {
+   "answer": "Teak",
+   "tier": 3
+  },
+  {
+   "answer": "Coir",
+   "tier": 3
+  },
+  {
+   "answer": "Copra",
+   "tier": 3
+  },
+  {
+   "answer": "Betel",
+   "tier": 3
+  },
+  {
+   "answer": "Polo",
+   "tier": 3
+  },
+  {
+   "answer": "Tom-tom",
+   "tier": 3
+  },
+  {
+   "answer": "Shawl",
+   "tier": 3
+  },
+  {
+   "answer": "Sitar",
+   "tier": 3
+  },
+  {
+   "answer": "Tabla",
+   "tier": 3
+  },
+  {
+   "answer": "Raga",
+   "tier": 3
+  },
+  {
+   "answer": "Dharma",
+   "tier": 3
+  },
+  {
+   "answer": "Mahatma",
+   "tier": 3
+  },
+  {
+   "answer": "Bindi",
+   "tier": 3
+  },
+  {
+   "answer": "Mehndi",
+   "aliases": [
+    "Mehendi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langur",
+   "tier": 3
+  },
+  {
+   "answer": "Gaur",
+   "tier": 3
+  },
+  {
+   "answer": "Lakh",
+   "tier": 3
+  },
+  {
+   "answer": "Crore",
+   "tier": 3
+  },
+  {
+   "answer": "Basmati",
+   "tier": 3
+  },
+  {
+   "answer": "Jalebi",
+   "tier": 3
+  },
+  {
+   "answer": "Kulfi",
+   "tier": 3
+  },
+  {
+   "answer": "Gulab jamun",
+   "tier": 3
+  },
+  {
+   "answer": "Dosa",
+   "tier": 3
+  },
+  {
+   "answer": "Idli",
+   "tier": 3
+  },
+  {
+   "answer": "Vada",
+   "aliases": [
+    "Wada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Candy",
+   "tier": 3
+  },
+  {
+   "answer": "Sugar",
+   "tier": 3
+  },
+  {
+   "answer": "Orange",
+   "tier": 3
+  },
+  {
+   "answer": "Pepper",
+   "tier": 3
+  },
+  {
+   "answer": "Ginger",
+   "tier": 3
+  },
+  {
+   "answer": "Vindaloo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The name came from a Portuguese dish brought to Goa, but it reached English through India. The deep lets it burn."
+    }
+   ]
+  },
+  {
+   "answer": "Calico",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the Indian port of Calicut rather than borrowed from a language. The deep weaves it in."
+    }
+   ]
+  },
+  {
+   "answer": "Jodhpurs",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the city of Jodhpur rather than borrowed from a word. The deep saddles up anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Cashmere",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after Kashmir, a region rather than a word. The deep wraps up in it all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Doolally",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Army slang from Deolali, a camp town in India, rather than a borrowed word. The deep is a bit doolally too."
+    }
+   ]
+  },
+  {
+   "answer": "Gymkhana",
+   "tier": 4
+  },
+  {
+   "answer": "Pashmina",
+   "tier": 4
+  },
+  {
+   "answer": "Puttee",
+   "aliases": [
+    "Puttees"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seersucker",
+   "tier": 4
+  },
+  {
+   "answer": "Lacquer",
+   "aliases": [
+    "Lac"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charpoy",
+   "tier": 4
+  },
+  {
+   "answer": "Godown",
+   "tier": 4
+  },
+  {
+   "answer": "Punkah",
+   "tier": 4
+  },
+  {
+   "answer": "Howdah",
+   "tier": 4
+  },
+  {
+   "answer": "Chowkidar",
+   "tier": 4
+  },
+  {
+   "answer": "Mahout",
+   "tier": 4
+  },
+  {
+   "answer": "Wallah",
+   "aliases": [
+    "Wala"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bhaji",
+   "aliases": [
+    "Onion bhaji"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brinjal",
+   "tier": 4
+  },
+  {
+   "answer": "Chukka",
+   "aliases": [
+    "Chukker"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dhoti",
+   "tier": 5
+  },
+  {
+   "answer": "Chela",
+   "tier": 5
+  },
+  {
+   "answer": "Shikar",
+   "tier": 5
+  },
+  {
+   "answer": "Tussore",
+   "aliases": [
+    "Tussah"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cowrie",
+   "aliases": [
+    "Cowry"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bandicoot",
+   "tier": 6,
+   "lore": "From Telugu pandi-kokku, 'pig-rat', a big Indian rodent. Settlers in Australia later gave the name to our little marsupials."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hindi",
+   "aliases": [
+    "Urdu",
+    "Sanskrit",
+    "Tamil",
+    "Bengali",
+    "India"
+   ],
+   "reason": "A language or place, not a borrowed word. Which word?"
+  },
+  {
+   "answer": "Ketchup",
+   "aliases": [
+    "Kowtow",
+    "Tea"
+   ],
+   "reason": "From Chinese, not a language of India."
+  },
+  {
+   "answer": "Tsunami",
+   "aliases": [
+    "Karaoke",
+    "Emoji"
+   ],
+   "reason": "From Japanese, not a language of India."
+  },
+  {
+   "answer": "Safari",
+   "reason": "From Swahili, not a language of India."
+  }
+ ],
+ "section": "Borrowed words"
+}

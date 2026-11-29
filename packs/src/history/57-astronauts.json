@@ -1,0 +1,1317 @@
+{
+ "id": "history-astronauts",
+ "text": "Name an astronaut, cosmonaut or space traveller.",
+ "category": "science",
+ "flavor": "A long fall around the Earth, silence outside the glass. Some dark is deeper than any sea.",
+ "rules": "Anyone who has flown in space, from any country, including cosmonauts, taikonauts and space tourists.",
+ "answers": [
+  {
+   "answer": "Neil Armstrong",
+   "aliases": [
+    "Armstrong",
+    "Niel Armstrong",
+    "Neil Armstrog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buzz Aldrin",
+   "aliases": [
+    "Aldrin",
+    "Edwin Aldrin",
+    "Buzz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yuri Gagarin",
+   "aliases": [
+    "Gagarin",
+    "Yuri Gargarin",
+    "Gargarin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Michael Collins",
+   "aliases": [
+    "Mike Collins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "John Glenn",
+   "aliases": [
+    "Glenn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sally Ride",
+   "aliases": [
+    "Ride"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Valentina Tereshkova",
+   "aliases": [
+    "Tereshkova"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chris Hadfield",
+   "aliases": [
+    "Hadfield"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Andy Thomas",
+   "aliases": [
+    "Andrew Thomas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alan Shepard",
+   "aliases": [
+    "Shepard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gus Grissom",
+   "aliases": [
+    "Virgil Grissom",
+    "Grissom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scott Carpenter",
+   "tier": 3
+  },
+  {
+   "answer": "Wally Schirra",
+   "aliases": [
+    "Walter Schirra",
+    "Schirra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gordon Cooper",
+   "aliases": [
+    "Gordo Cooper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deke Slayton",
+   "aliases": [
+    "Slayton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jim Lovell",
+   "aliases": [
+    "James Lovell",
+    "Lovell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Swigert",
+   "aliases": [
+    "Swigert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fred Haise",
+   "aliases": [
+    "Haise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Borman",
+   "aliases": [
+    "Borman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bill Anders",
+   "aliases": [
+    "William Anders",
+    "Anders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pete Conrad",
+   "aliases": [
+    "Charles Conrad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alan Bean",
+   "aliases": [
+    "Bean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edgar Mitchell",
+   "tier": 3
+  },
+  {
+   "answer": "David Scott",
+   "aliases": [
+    "Dave Scott"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Irwin",
+   "aliases": [
+    "Jim Irwin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Young",
+   "tier": 3
+  },
+  {
+   "answer": "Charlie Duke",
+   "aliases": [
+    "Charles Duke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eugene Cernan",
+   "aliases": [
+    "Gene Cernan",
+    "Cernan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harrison Schmitt",
+   "aliases": [
+    "Jack Schmitt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ed White",
+   "aliases": [
+    "Edward White"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roger Chaffee",
+   "aliases": [
+    "Chaffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexei Leonov",
+   "aliases": [
+    "Alexey Leonov",
+    "Leonov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christa McAuliffe",
+   "aliases": [
+    "McAuliffe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judith Resnik",
+   "tier": 3
+  },
+  {
+   "answer": "Ronald McNair",
+   "tier": 3
+  },
+  {
+   "answer": "Ellison Onizuka",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Scobee",
+   "aliases": [
+    "Francis Scobee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael J. Smith",
+   "aliases": [
+    "Michael Smith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gregory Jarvis",
+   "tier": 3
+  },
+  {
+   "answer": "Kalpana Chawla",
+   "tier": 2
+  },
+  {
+   "answer": "Rick Husband",
+   "tier": 3
+  },
+  {
+   "answer": "Ilan Ramon",
+   "tier": 2
+  },
+  {
+   "answer": "Laurel Clark",
+   "tier": 3
+  },
+  {
+   "answer": "David Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "William McCool",
+   "tier": 3
+  },
+  {
+   "answer": "Mae Jemison",
+   "aliases": [
+    "Jemison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eileen Collins",
+   "tier": 3
+  },
+  {
+   "answer": "Peggy Whitson",
+   "aliases": [
+    "Whitson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scott Kelly",
+   "tier": 2
+  },
+  {
+   "answer": "Mark Kelly",
+   "tier": 2
+  },
+  {
+   "answer": "Christina Koch",
+   "tier": 3
+  },
+  {
+   "answer": "Jessica Meir",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Peake",
+   "aliases": [
+    "Peake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helen Sharman",
+   "aliases": [
+    "Sharman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Pesquet",
+   "aliases": [
+    "Pesquet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samantha Cristoforetti",
+   "aliases": [
+    "Cristoforetti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yang Liwei",
+   "tier": 3
+  },
+  {
+   "answer": "Rakesh Sharma",
+   "tier": 3
+  },
+  {
+   "answer": "Sunita Williams",
+   "aliases": [
+    "Suni Williams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butch Wilmore",
+   "aliases": [
+    "Barry Wilmore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bob Behnken",
+   "aliases": [
+    "Robert Behnken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doug Hurley",
+   "aliases": [
+    "Douglas Hurley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reid Wiseman",
+   "tier": 3
+  },
+  {
+   "answer": "Victor Glover",
+   "tier": 3
+  },
+  {
+   "answer": "Jared Isaacman",
+   "aliases": [
+    "Isaacman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dennis Tito",
+   "aliases": [
+    "Tito"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Branson",
+   "aliases": [
+    "Branson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeff Bezos",
+   "aliases": [
+    "Bezos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Shatner",
+   "aliases": [
+    "Shatner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katy Perry",
+   "tier": 2
+  },
+  {
+   "answer": "Story Musgrave",
+   "aliases": [
+    "Musgrave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Scully-Power",
+   "aliases": [
+    "Scully-Power"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gherman Titov",
+   "aliases": [
+    "German Titov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valery Polyakov",
+   "aliases": [
+    "Polyakov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sergei Krikalev",
+   "aliases": [
+    "Krikalev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gennady Padalka",
+   "aliases": [
+    "Padalka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oleg Kononenko",
+   "aliases": [
+    "Kononenko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Svetlana Savitskaya",
+   "aliases": [
+    "Savitskaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir Komarov",
+   "aliases": [
+    "Komarov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Georgy Dobrovolsky",
+   "aliases": [
+    "Dobrovolsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vladislav Volkov",
+   "tier": 3
+  },
+  {
+   "answer": "Viktor Patsayev",
+   "aliases": [
+    "Patsayev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pavel Belyayev",
+   "aliases": [
+    "Pavel Belyaev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valery Bykovsky",
+   "tier": 3
+  },
+  {
+   "answer": "Andriyan Nikolayev",
+   "aliases": [
+    "Nikolayev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pavel Popovich",
+   "tier": 3
+  },
+  {
+   "answer": "Konstantin Feoktistov",
+   "tier": 3
+  },
+  {
+   "answer": "Boris Yegorov",
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir Titov",
+   "tier": 3
+  },
+  {
+   "answer": "Musa Manarov",
+   "tier": 3
+  },
+  {
+   "answer": "Yuri Romanenko",
+   "tier": 3
+  },
+  {
+   "answer": "Elena Kondakova",
+   "tier": 3
+  },
+  {
+   "answer": "Yelena Serova",
+   "tier": 3
+  },
+  {
+   "answer": "Anna Kikina",
+   "tier": 3
+  },
+  {
+   "answer": "Yulia Peresild",
+   "tier": 3
+  },
+  {
+   "answer": "Klim Shipenko",
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir Remek",
+   "aliases": [
+    "Remek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mirosław Hermaszewski",
+   "tier": 3
+  },
+  {
+   "answer": "Sigmund Jähn",
+   "tier": 3
+  },
+  {
+   "answer": "Bertalan Farkas",
+   "tier": 3
+  },
+  {
+   "answer": "Phạm Tuân",
+   "tier": 3
+  },
+  {
+   "answer": "Arnaldo Tamayo Méndez",
+   "tier": 3
+  },
+  {
+   "answer": "Jean-Loup Chrétien",
+   "tier": 3
+  },
+  {
+   "answer": "Claudie Haigneré",
+   "tier": 3
+  },
+  {
+   "answer": "Ulf Merbold",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Gerst",
+   "tier": 3
+  },
+  {
+   "answer": "Matthias Maurer",
+   "tier": 3
+  },
+  {
+   "answer": "Christer Fuglesang",
+   "tier": 3
+  },
+  {
+   "answer": "André Kuipers",
+   "tier": 3
+  },
+  {
+   "answer": "Frank De Winne",
+   "tier": 3
+  },
+  {
+   "answer": "Luca Parmitano",
+   "aliases": [
+    "Parmitano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paolo Nespoli",
+   "tier": 3
+  },
+  {
+   "answer": "Umberto Guidoni",
+   "tier": 3
+  },
+  {
+   "answer": "Pedro Duque",
+   "tier": 3
+  },
+  {
+   "answer": "Marcos Pontes",
+   "tier": 3
+  },
+  {
+   "answer": "Sultan bin Salman",
+   "aliases": [
+    "Sultan bin Salman Al Saud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rayyanah Barnawi",
+   "tier": 3
+  },
+  {
+   "answer": "Hazza Al Mansouri",
+   "tier": 3
+  },
+  {
+   "answer": "Sultan Al Neyadi",
+   "tier": 3
+  },
+  {
+   "answer": "Yi So-yeon",
+   "tier": 3
+  },
+  {
+   "answer": "Mamoru Mohri",
+   "tier": 3
+  },
+  {
+   "answer": "Chiaki Mukai",
+   "tier": 3
+  },
+  {
+   "answer": "Koichi Wakata",
+   "tier": 3
+  },
+  {
+   "answer": "Soichi Noguchi",
+   "tier": 3
+  },
+  {
+   "answer": "Akihiko Hoshide",
+   "tier": 3
+  },
+  {
+   "answer": "Yusaku Maezawa",
+   "aliases": [
+    "Maezawa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toyohiro Akiyama",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Yaping",
+   "tier": 3
+  },
+  {
+   "answer": "Liu Yang",
+   "tier": 3
+  },
+  {
+   "answer": "Zhai Zhigang",
+   "tier": 3
+  },
+  {
+   "answer": "Jing Haipeng",
+   "tier": 3
+  },
+  {
+   "answer": "Gui Haichao",
+   "tier": 3
+  },
+  {
+   "answer": "Marc Garneau",
+   "tier": 3
+  },
+  {
+   "answer": "Roberta Bondar",
+   "tier": 3
+  },
+  {
+   "answer": "Julie Payette",
+   "tier": 3
+  },
+  {
+   "answer": "David Saint-Jacques",
+   "tier": 3
+  },
+  {
+   "answer": "Franz Viehböck",
+   "tier": 3
+  },
+  {
+   "answer": "Shubhanshu Shukla",
+   "tier": 3
+  },
+  {
+   "answer": "Sławosz Uznański",
+   "tier": 3
+  },
+  {
+   "answer": "Tibor Kapu",
+   "tier": 3
+  },
+  {
+   "answer": "Rodolfo Neri Vela",
+   "tier": 3
+  },
+  {
+   "answer": "Franklin Chang-Díaz",
+   "tier": 3
+  },
+  {
+   "answer": "Ellen Ochoa",
+   "tier": 3
+  },
+  {
+   "answer": "Guion Bluford",
+   "tier": 3
+  },
+  {
+   "answer": "Bernard Harris",
+   "tier": 3
+  },
+  {
+   "answer": "Leland Melvin",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Bolden",
+   "tier": 3
+  },
+  {
+   "answer": "Jerry Ross",
+   "tier": 3
+  },
+  {
+   "answer": "Shannon Lucid",
+   "tier": 3
+  },
+  {
+   "answer": "Kathryn Sullivan",
+   "aliases": [
+    "Kathy Sullivan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anna Lee Fisher",
+   "aliases": [
+    "Anna Fisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Cleave",
+   "tier": 3
+  },
+  {
+   "answer": "Bruce McCandless",
+   "tier": 3
+  },
+  {
+   "answer": "John Blaha",
+   "tier": 3
+  },
+  {
+   "answer": "Jerry Linenger",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Foale",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Massimino",
+   "tier": 3
+  },
+  {
+   "answer": "Clayton Anderson",
+   "tier": 3
+  },
+  {
+   "answer": "Don Pettit",
+   "tier": 3
+  },
+  {
+   "answer": "Ed Lu",
+   "tier": 3
+  },
+  {
+   "answer": "Leroy Chiao",
+   "tier": 3
+  },
+  {
+   "answer": "Frank Rubio",
+   "tier": 3
+  },
+  {
+   "answer": "Kate Rubins",
+   "tier": 3
+  },
+  {
+   "answer": "Anne McClain",
+   "tier": 3
+  },
+  {
+   "answer": "Nicole Stott",
+   "tier": 3
+  },
+  {
+   "answer": "Karen Nyberg",
+   "tier": 3
+  },
+  {
+   "answer": "Tracy Caldwell Dyson",
+   "tier": 3
+  },
+  {
+   "answer": "Stephanie Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "Jasmin Moghbeli",
+   "tier": 3
+  },
+  {
+   "answer": "Loral O'Hara",
+   "tier": 3
+  },
+  {
+   "answer": "Raja Chari",
+   "tier": 3
+  },
+  {
+   "answer": "Kayla Barron",
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Dominick",
+   "tier": 3
+  },
+  {
+   "answer": "Nick Hague",
+   "tier": 3
+  },
+  {
+   "answer": "Anousheh Ansari",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Shuttleworth",
+   "tier": 3
+  },
+  {
+   "answer": "Guy Laliberté",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Garriott",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Simonyi",
+   "tier": 3
+  },
+  {
+   "answer": "Greg Olsen",
+   "tier": 3
+  },
+  {
+   "answer": "Wally Funk",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Strahan",
+   "tier": 3
+  },
+  {
+   "answer": "Hayley Arceneaux",
+   "tier": 3
+  },
+  {
+   "answer": "Sian Proctor",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Sembroski",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Gillis",
+   "tier": 3
+  },
+  {
+   "answer": "Scott Poteet",
+   "tier": 3
+  },
+  {
+   "answer": "Chun Wang",
+   "tier": 3
+  },
+  {
+   "answer": "Rabea Rogge",
+   "tier": 3
+  },
+  {
+   "answer": "Eric Philips",
+   "tier": 3
+  },
+  {
+   "answer": "Jannicke Mikkelsen",
+   "tier": 3
+  },
+  {
+   "answer": "Gayle King",
+   "tier": 3
+  },
+  {
+   "answer": "Lauren Sánchez",
+   "tier": 3
+  },
+  {
+   "answer": "Aisha Bowe",
+   "tier": 3
+  },
+  {
+   "answer": "Amanda Nguyen",
+   "tier": 3
+  },
+  {
+   "answer": "Kerianne Flynn",
+   "tier": 3
+  },
+  {
+   "answer": "Jake Garn",
+   "tier": 3
+  },
+  {
+   "answer": "Bill Nelson",
+   "tier": 3
+  },
+  {
+   "answer": "Rusty Schweickart",
+   "aliases": [
+    "Russell Schweickart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James McDivitt",
+   "tier": 3
+  },
+  {
+   "answer": "Walter Cunningham",
+   "tier": 3
+  },
+  {
+   "answer": "Donn Eisele",
+   "tier": 3
+  },
+  {
+   "answer": "Stuart Roosa",
+   "tier": 3
+  },
+  {
+   "answer": "Al Worden",
+   "aliases": [
+    "Alfred Worden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ken Mattingly",
+   "aliases": [
+    "Thomas Mattingly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ron Evans",
+   "aliases": [
+    "Ronald Evans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tom Stafford",
+   "aliases": [
+    "Thomas Stafford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vance Brand",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Engle",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Truly",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Crippen",
+   "aliases": [
+    "Robert Crippen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Kerwin",
+   "tier": 3
+  },
+  {
+   "answer": "Owen Garriott",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Lousma",
+   "tier": 3
+  },
+  {
+   "answer": "Gerald Carr",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Gibson",
+   "tier": 3
+  },
+  {
+   "answer": "William Pogue",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Weitz",
+   "tier": 3
+  },
+  {
+   "answer": "Chris Cassidy",
+   "tier": 4
+  },
+  {
+   "answer": "Drew Feustel",
+   "tier": 4
+  },
+  {
+   "answer": "Ricky Arnold",
+   "tier": 4
+  },
+  {
+   "answer": "Shane Kimbrough",
+   "tier": 4
+  },
+  {
+   "answer": "Jeff Williams",
+   "tier": 4
+  },
+  {
+   "answer": "Terry Virts",
+   "tier": 4
+  },
+  {
+   "answer": "Andrew Morgan",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Hopkins",
+   "tier": 4
+  },
+  {
+   "answer": "Shannon Walker",
+   "tier": 4
+  },
+  {
+   "answer": "Kjell Lindgren",
+   "tier": 4
+  },
+  {
+   "answer": "Bob Hines",
+   "tier": 4
+  },
+  {
+   "answer": "Warren Hoburg",
+   "tier": 4
+  },
+  {
+   "answer": "Stephen Bowen",
+   "tier": 4
+  },
+  {
+   "answer": "Andreas Mogensen",
+   "tier": 4
+  },
+  {
+   "answer": "Satoshi Furukawa",
+   "tier": 4
+  },
+  {
+   "answer": "Takuya Onishi",
+   "tier": 4
+  },
+  {
+   "answer": "Norishige Kanai",
+   "tier": 4
+  },
+  {
+   "answer": "Alexander Skvortsov",
+   "tier": 4
+  },
+  {
+   "answer": "Anton Shkaplerov",
+   "tier": 4
+  },
+  {
+   "answer": "Sergey Prokopyev",
+   "tier": 4
+  },
+  {
+   "answer": "Dmitri Petelin",
+   "tier": 4
+  },
+  {
+   "answer": "Andrey Fedyaev",
+   "tier": 4
+  },
+  {
+   "answer": "Oleg Novitsky",
+   "tier": 4
+  },
+  {
+   "answer": "Pyotr Dubrov",
+   "tier": 4
+  },
+  {
+   "answer": "Alexey Ovchinin",
+   "tier": 4
+  },
+  {
+   "answer": "Nikolai Chub",
+   "tier": 4
+  },
+  {
+   "answer": "Ivan Vagner",
+   "tier": 4
+  },
+  {
+   "answer": "Ye Guangfu",
+   "tier": 4
+  },
+  {
+   "answer": "Tang Hongbo",
+   "tier": 4
+  },
+  {
+   "answer": "Nie Haisheng",
+   "tier": 4
+  },
+  {
+   "answer": "Fei Junlong",
+   "tier": 4
+  },
+  {
+   "answer": "Chen Dong",
+   "tier": 4
+  },
+  {
+   "answer": "Tang Shengjie",
+   "tier": 4
+  },
+  {
+   "answer": "Wang Haoze",
+   "tier": 4
+  },
+  {
+   "answer": "Muhammad Faris",
+   "tier": 4
+  },
+  {
+   "answer": "Alper Gezeravcı",
+   "tier": 4
+  },
+  {
+   "answer": "Walter Villadei",
+   "tier": 4
+  },
+  {
+   "answer": "Marcus Wandt",
+   "tier": 4
+  },
+  {
+   "answer": "Michael López-Alegría",
+   "tier": 4
+  },
+  {
+   "answer": "Abdul Ahad Mohmand",
+   "tier": 6,
+   "lore": "The first Afghan in space, who flew to the Mir station in 1988. He later settled in Germany."
+  },
+  {
+   "answer": "Toktar Aubakirov",
+   "tier": 6,
+   "lore": "The first Kazakh cosmonaut, who flew to Mir in 1991 a couple of months before the Soviet Union broke apart."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Astronaut",
+   "aliases": [
+    "Cosmonaut",
+    "Spaceman",
+    "Rocket",
+    "NASA",
+    "Spacesuit",
+    "Moon"
+   ],
+   "reason": "Which astronaut? The deep wants a name."
+  },
+  {
+   "answer": "Laika",
+   "aliases": [
+    "Ham",
+    "Belka",
+    "Strelka",
+    "Félicette"
+   ],
+   "reason": "An animal that flew in space, not a person. The deep salutes it all the same."
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "aliases": [
+    "Major Tom",
+    "Han Solo",
+    "Captain Kirk",
+    "Elon Musk",
+    "Wernher von Braun",
+    "Sergei Korolev",
+    "Katherine Johnson"
+   ],
+   "reason": "Never flew in space, real or not."
+  }
+ ],
+ "section": "World"
+}

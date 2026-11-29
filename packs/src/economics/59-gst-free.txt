@@ -1,0 +1,43 @@
+id: economics-gst-free
+text: Name something that is GST-free in Australia.
+flavor: Every coin that sinks is taxed at ten per cent. A few things sink free. Name them.
+rules: Any good or service on which no GST is charged in Australia, because it is GST-free or input-taxed.
+section: Government
+---
+1 Fresh fruit | Fruit | Apples | Bananas | Oranges
+1 Fresh vegetables | Vegetables | Veggies | Vegies | Fresh veg | Fruit and veg | Fresh produce
+1 Bread | Plain bread | Loaf of bread
+1 Milk | Plain milk | Fresh milk
+1 Meat | Fresh meat | Chicken | Beef | Lamb | Pork | Mince | Steak | Sausages | Raw meat | Fish | Fresh fish | Seafood
+1 Fresh food | Basic food | Groceries | Most food | Food | Basic groceries | Unprocessed food
+2 Eggs
+2 Water | Plain water | Bottled water | Tap water :: Plain water is GST-free, but add flavour or bubbles and GST applies.
+2 Medical services | Doctor | GP | Seeing a doctor | Doctors' visits | Hospital | Hospital treatment | Surgery | Medicare services
+2 Prescription medicines | Prescriptions | PBS medicines | Medicine on prescription
+2 Education | School fees | University | Uni fees | TAFE | Education courses | Tuition
+2 Childcare | Daycare | Child care
+2 Rent | Residential rent | Renting a house | Rent on a home
+2 Bank fees | Interest | Loans | Financial services | Mortgages | Bank interest | Insurance-linked loans
+2 Dental | Dentist | Dental care | Physio | Physiotherapy | Optometrist | Allied health
+2 Disability aids | Wheelchairs | Mobility aids | Hearing aids | Medical aids
+2 Aged care | Nursing homes | Residential aged care
+2 Religious services | Church services
+2 Charity sales | Second-hand goods sold by charities | Donated goods
+2 Overseas travel | International flights | Flights overseas | International travel
+2 Cheese | Butter | Yoghurt | Plain yoghurt | Cream
+2 Rice | Flour | Pasta | Oats | Cereal | Plain cereal | Muesli
+2 Tea | Coffee | Ground coffee | Coffee beans | Tea leaves
+2 Baby formula | Infant formula
+2 Nuts | Raw nuts | Plain nuts
+2 Cooking oil | Olive oil | Spices | Herbs | Salt | Sugar | Honey
+2 Water and sewerage | Water rates | Water bills | Sewerage
+2 Government fees | Fines | Council rates | Rates | Licence fees
+2 Sunscreen | SPF 15+ sunscreen | Sunscreen SPF 15 :: Sunscreen of SPF 15 or more is GST-free in Australia as a health good.
+2 Sanitary products | Pads | Tampons | Period products :: Tampons and pads became GST-free in Australia on 1 January 2019, after a long campaign against the "tampon tax".
+2 Residential property sales | Selling your home | Existing houses
+2 Farmland | Selling a farm
+2 Wages | Salary | Pay
+3 Precious metals | Gold bullion | Investment gold :: The first sale of refined investment-grade gold, silver or platinum is GST-free in Australia.
+3 Going concern | Sale of a going concern
+6 Exports | Exported goods | Goods sold overseas | Things sold overseas | Exported services :: GST is a tax on things used in Australia, so goods and services sold to buyers overseas are GST-free.
+x Chocolate | Lollies | Soft drink | Takeaway | Restaurant meals | Chips | Ice cream | Biscuits | Cakes | Alcohol | Beer | Wine :: That one carries GST. Snacks, treats, takeaway and drinks with fizz or flavour are taxed.

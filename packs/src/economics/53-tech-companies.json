@@ -1,0 +1,2292 @@
+{
+ "id": "economics-tech-companies",
+ "text": "Name a tech company.",
+ "category": "misc",
+ "flavor": "Glass towers full of humming servers, dreaming. Some say the machines already worship something.",
+ "rules": "Any company best known for computers, software, phones, chips, the internet or electronics, past or present.",
+ "answers": [
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Apple Inc",
+    "Apple Computer",
+    "Apple Computers",
+    "Apple Computer Inc",
+    "Apple Corp",
+    "Aple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Google",
+   "aliases": [
+    "Alphabet",
+    "Google LLC",
+    "Googel",
+    "Gogle",
+    "Alphabet Inc",
+    "Google Inc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Microsoft",
+   "aliases": [
+    "MS",
+    "MSFT",
+    "Microsoft Corporation",
+    "Micosoft",
+    "Mircosoft",
+    "Microsft"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Amazon Web Services",
+    "AWS",
+    "Amazon.com",
+    "Amazon Inc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Meta",
+   "aliases": [
+    "Facebook",
+    "Meta Platforms",
+    "FB",
+    "Facebook Inc",
+    "Meta Inc",
+    "Facebook Meta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Samsung",
+   "aliases": [
+    "Samsung Electronics",
+    "Samsung Group"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tesla",
+   "aliases": [
+    "Tesla Inc",
+    "Tesla Motors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "IBM",
+   "aliases": [
+    "International Business Machines",
+    "Big Blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Intel",
+   "aliases": [
+    "Intel Corporation",
+    "Intel Corp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nvidia",
+   "aliases": [
+    "Invidia",
+    "Nvidea",
+    "Nvidia Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sony",
+   "aliases": [
+    "Sony Corporation",
+    "Sony Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netflix",
+   "tier": 2
+  },
+  {
+   "answer": "Atlassian",
+   "tier": 2
+  },
+  {
+   "answer": "Canva",
+   "tier": 2
+  },
+  {
+   "answer": "Dell",
+   "aliases": [
+    "Dell Technologies",
+    "Dell Computers",
+    "Dell Inc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "HP",
+   "aliases": [
+    "Hewlett-Packard",
+    "HPE",
+    "HP Inc",
+    "Hewlett Packard Enterprise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oracle",
+   "aliases": [
+    "Oracle Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twitter",
+   "aliases": [
+    "X",
+    "X Corp",
+    "Twitter Inc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "OpenAI",
+   "aliases": [
+    "ChatGPT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthropic",
+   "aliases": [
+    "Claude"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huawei",
+   "aliases": [
+    "Hauwei",
+    "Huawai",
+    "Hwawei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xiaomi",
+   "aliases": [
+    "Xiomi",
+    "Xaomi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lenovo",
+   "aliases": [
+    "Lenova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uber",
+   "aliases": [
+    "Uber Technologies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Airbnb",
+   "aliases": [
+    "Air B&B"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spotify",
+   "aliases": [
+    "Spotify Technology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adobe",
+   "aliases": [
+    "Adobe Systems",
+    "Adobe Inc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cisco",
+   "aliases": [
+    "Cisco Systems",
+    "Cisco Inc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nintendo",
+   "tier": 2
+  },
+  {
+   "answer": "Tencent",
+   "tier": 2
+  },
+  {
+   "answer": "Alibaba",
+   "aliases": [
+    "Alibaba Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ByteDance",
+   "aliases": [
+    "TikTok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salesforce",
+   "tier": 3
+  },
+  {
+   "answer": "SAP",
+   "tier": 3
+  },
+  {
+   "answer": "Qualcomm",
+   "tier": 3
+  },
+  {
+   "answer": "Broadcom",
+   "tier": 3
+  },
+  {
+   "answer": "TSMC",
+   "tier": 3,
+   "aliases": [
+    "Taiwan Semiconductor"
+   ]
+  },
+  {
+   "answer": "ASML",
+   "tier": 3
+  },
+  {
+   "answer": "Arm",
+   "tier": 3,
+   "aliases": [
+    "ARM Holdings"
+   ]
+  },
+  {
+   "answer": "Micron",
+   "tier": 3
+  },
+  {
+   "answer": "Texas Instruments",
+   "tier": 3,
+   "aliases": [
+    "TI"
+   ]
+  },
+  {
+   "answer": "Siemens",
+   "tier": 3
+  },
+  {
+   "answer": "Philips",
+   "tier": 3
+  },
+  {
+   "answer": "Panasonic",
+   "tier": 3
+  },
+  {
+   "answer": "Toshiba",
+   "tier": 3
+  },
+  {
+   "answer": "Hitachi",
+   "tier": 3
+  },
+  {
+   "answer": "Fujitsu",
+   "tier": 3
+  },
+  {
+   "answer": "NEC",
+   "tier": 3
+  },
+  {
+   "answer": "Sharp",
+   "tier": 3
+  },
+  {
+   "answer": "LG",
+   "tier": 3,
+   "aliases": [
+    "LG Electronics"
+   ]
+  },
+  {
+   "answer": "Nokia",
+   "tier": 3
+  },
+  {
+   "answer": "Ericsson",
+   "tier": 3
+  },
+  {
+   "answer": "Motorola",
+   "tier": 3
+  },
+  {
+   "answer": "BlackBerry",
+   "tier": 3,
+   "aliases": [
+    "RIM",
+    "Research in Motion"
+   ]
+  },
+  {
+   "answer": "Asus",
+   "tier": 3
+  },
+  {
+   "answer": "Acer",
+   "tier": 3
+  },
+  {
+   "answer": "Logitech",
+   "tier": 3
+  },
+  {
+   "answer": "Canon",
+   "tier": 3
+  },
+  {
+   "answer": "Nikon",
+   "tier": 3
+  },
+  {
+   "answer": "Kodak",
+   "tier": 3
+  },
+  {
+   "answer": "Xerox",
+   "tier": 3
+  },
+  {
+   "answer": "Snapchat",
+   "tier": 3,
+   "aliases": [
+    "Snap"
+   ]
+  },
+  {
+   "answer": "Pinterest",
+   "tier": 3
+  },
+  {
+   "answer": "Reddit",
+   "tier": 3
+  },
+  {
+   "answer": "LinkedIn",
+   "tier": 3
+  },
+  {
+   "answer": "Instagram",
+   "tier": 3
+  },
+  {
+   "answer": "WhatsApp",
+   "tier": 3
+  },
+  {
+   "answer": "YouTube",
+   "tier": 3
+  },
+  {
+   "answer": "Discord",
+   "tier": 3
+  },
+  {
+   "answer": "Slack",
+   "tier": 3
+  },
+  {
+   "answer": "Zoom",
+   "tier": 3
+  },
+  {
+   "answer": "Dropbox",
+   "tier": 3
+  },
+  {
+   "answer": "PayPal",
+   "tier": 3
+  },
+  {
+   "answer": "Stripe",
+   "tier": 3
+  },
+  {
+   "answer": "Square",
+   "tier": 3,
+   "aliases": [
+    "Block"
+   ]
+  },
+  {
+   "answer": "Shopify",
+   "tier": 3
+  },
+  {
+   "answer": "eBay",
+   "tier": 3
+  },
+  {
+   "answer": "Yahoo",
+   "tier": 3
+  },
+  {
+   "answer": "AOL",
+   "tier": 3,
+   "aliases": [
+    "America Online"
+   ]
+  },
+  {
+   "answer": "MySpace",
+   "tier": 3
+  },
+  {
+   "answer": "Netscape",
+   "tier": 3
+  },
+  {
+   "answer": "Mozilla",
+   "tier": 3,
+   "aliases": [
+    "Firefox"
+   ]
+  },
+  {
+   "answer": "Wikipedia",
+   "tier": 3,
+   "aliases": [
+    "Wikimedia"
+   ]
+  },
+  {
+   "answer": "Telegram",
+   "tier": 3
+  },
+  {
+   "answer": "Signal",
+   "tier": 3
+  },
+  {
+   "answer": "Twitch",
+   "tier": 3
+  },
+  {
+   "answer": "Roblox",
+   "tier": 3
+  },
+  {
+   "answer": "Epic Games",
+   "tier": 3
+  },
+  {
+   "answer": "Valve",
+   "tier": 3
+  },
+  {
+   "answer": "Steam",
+   "tier": 3
+  },
+  {
+   "answer": "Electronic Arts",
+   "tier": 3,
+   "aliases": [
+    "EA"
+   ]
+  },
+  {
+   "answer": "Activision",
+   "tier": 3,
+   "aliases": [
+    "Activision Blizzard"
+   ]
+  },
+  {
+   "answer": "Blizzard",
+   "tier": 3
+  },
+  {
+   "answer": "Ubisoft",
+   "tier": 3
+  },
+  {
+   "answer": "Rockstar",
+   "tier": 3,
+   "aliases": [
+    "Take-Two"
+   ]
+  },
+  {
+   "answer": "Mojang",
+   "tier": 3
+  },
+  {
+   "answer": "Afterpay",
+   "tier": 3
+  },
+  {
+   "answer": "Xero",
+   "tier": 3
+  },
+  {
+   "answer": "WiseTech",
+   "tier": 3,
+   "aliases": [
+    "WiseTech Global"
+   ]
+  },
+  {
+   "answer": "Seek",
+   "tier": 3
+  },
+  {
+   "answer": "REA Group",
+   "tier": 3,
+   "aliases": [
+    "realestate.com.au"
+   ]
+  },
+  {
+   "answer": "Domain",
+   "tier": 3
+  },
+  {
+   "answer": "Carsales",
+   "tier": 3
+  },
+  {
+   "answer": "Xinja",
+   "tier": 3
+  },
+  {
+   "answer": "Airwallex",
+   "tier": 3
+  },
+  {
+   "answer": "Zip",
+   "tier": 3
+  },
+  {
+   "answer": "SafetyCulture",
+   "tier": 3
+  },
+  {
+   "answer": "Culture Amp",
+   "tier": 3
+  },
+  {
+   "answer": "Envato",
+   "tier": 3
+  },
+  {
+   "answer": "99designs",
+   "tier": 3
+  },
+  {
+   "answer": "Freelancer",
+   "tier": 3
+  },
+  {
+   "answer": "Campaign Monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Nearmap",
+   "tier": 3
+  },
+  {
+   "answer": "Appen",
+   "tier": 3
+  },
+  {
+   "answer": "Megaport",
+   "tier": 3
+  },
+  {
+   "answer": "NextDC",
+   "tier": 3
+  },
+  {
+   "answer": "Cochlear",
+   "tier": 3
+  },
+  {
+   "answer": "Computershare",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Smith",
+   "tier": 3
+  },
+  {
+   "answer": "JB Hi-Fi",
+   "tier": 3
+  },
+  {
+   "answer": "Telstra",
+   "tier": 3
+  },
+  {
+   "answer": "Optus",
+   "tier": 3
+  },
+  {
+   "answer": "TPG",
+   "tier": 3
+  },
+  {
+   "answer": "Aussie Broadband",
+   "tier": 3
+  },
+  {
+   "answer": "Vocus",
+   "tier": 3
+  },
+  {
+   "answer": "iiNet",
+   "tier": 3
+  },
+  {
+   "answer": "Kogan",
+   "tier": 3
+  },
+  {
+   "answer": "Linktree",
+   "tier": 3
+  },
+  {
+   "answer": "Employment Hero",
+   "tier": 3
+  },
+  {
+   "answer": "Rokt",
+   "tier": 3
+  },
+  {
+   "answer": "Judo",
+   "tier": 3
+  },
+  {
+   "answer": "Tyro",
+   "tier": 3
+  },
+  {
+   "answer": "Palantir",
+   "tier": 3
+  },
+  {
+   "answer": "Snowflake",
+   "tier": 3
+  },
+  {
+   "answer": "Databricks",
+   "tier": 3
+  },
+  {
+   "answer": "ServiceNow",
+   "tier": 3
+  },
+  {
+   "answer": "Workday",
+   "tier": 3
+  },
+  {
+   "answer": "Intuit",
+   "tier": 3
+  },
+  {
+   "answer": "Autodesk",
+   "tier": 3
+  },
+  {
+   "answer": "VMware",
+   "tier": 3
+  },
+  {
+   "answer": "Red Hat",
+   "tier": 3
+  },
+  {
+   "answer": "Unity",
+   "tier": 3
+  },
+  {
+   "answer": "Twilio",
+   "tier": 3
+  },
+  {
+   "answer": "Okta",
+   "tier": 3
+  },
+  {
+   "answer": "CrowdStrike",
+   "tier": 3
+  },
+  {
+   "answer": "Palo Alto Networks",
+   "tier": 3
+  },
+  {
+   "answer": "Fortinet",
+   "tier": 3
+  },
+  {
+   "answer": "Cloudflare",
+   "tier": 3
+  },
+  {
+   "answer": "Akamai",
+   "tier": 3
+  },
+  {
+   "answer": "DigitalOcean",
+   "tier": 3
+  },
+  {
+   "answer": "GitHub",
+   "tier": 3
+  },
+  {
+   "answer": "GitLab",
+   "tier": 3
+  },
+  {
+   "answer": "Atari",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore",
+   "tier": 3
+  },
+  {
+   "answer": "Sinclair",
+   "tier": 3,
+   "aliases": [
+    "Sinclair Research"
+   ]
+  },
+  {
+   "answer": "Amstrad",
+   "tier": 3
+  },
+  {
+   "answer": "Acorn",
+   "tier": 3,
+   "aliases": [
+    "Acorn Computers"
+   ]
+  },
+  {
+   "answer": "Compaq",
+   "tier": 3
+  },
+  {
+   "answer": "Gateway",
+   "tier": 3
+  },
+  {
+   "answer": "Packard Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Microsystems",
+   "tier": 3,
+   "aliases": [
+    "Sun"
+   ]
+  },
+  {
+   "answer": "Silicon Graphics",
+   "tier": 3,
+   "aliases": [
+    "SGI"
+   ]
+  },
+  {
+   "answer": "Digital Equipment",
+   "tier": 3,
+   "aliases": [
+    "DEC"
+   ]
+  },
+  {
+   "answer": "Wang",
+   "tier": 3,
+   "aliases": [
+    "Wang Laboratories"
+   ]
+  },
+  {
+   "answer": "Novell",
+   "tier": 3
+  },
+  {
+   "answer": "Lotus",
+   "tier": 3,
+   "aliases": [
+    "Lotus Development"
+   ]
+  },
+  {
+   "answer": "WordPerfect",
+   "tier": 3
+  },
+  {
+   "answer": "Borland",
+   "tier": 3
+  },
+  {
+   "answer": "Fairchild",
+   "tier": 3,
+   "aliases": [
+    "Fairchild Semiconductor"
+   ]
+  },
+  {
+   "answer": "Bell Labs",
+   "tier": 3
+  },
+  {
+   "answer": "Baidu",
+   "tier": 3
+  },
+  {
+   "answer": "JD.com",
+   "tier": 3
+  },
+  {
+   "answer": "Meituan",
+   "tier": 3
+  },
+  {
+   "answer": "Pinduoduo",
+   "tier": 3,
+   "aliases": [
+    "PDD"
+   ]
+  },
+  {
+   "answer": "NetEase",
+   "tier": 3
+  },
+  {
+   "answer": "DJI",
+   "tier": 3
+  },
+  {
+   "answer": "BYD",
+   "tier": 3
+  },
+  {
+   "answer": "Oppo",
+   "tier": 3
+  },
+  {
+   "answer": "Vivo",
+   "tier": 3
+  },
+  {
+   "answer": "OnePlus",
+   "tier": 3
+  },
+  {
+   "answer": "Realme",
+   "tier": 3
+  },
+  {
+   "answer": "Honor",
+   "tier": 3
+  },
+  {
+   "answer": "ZTE",
+   "tier": 3
+  },
+  {
+   "answer": "SMIC",
+   "tier": 3
+  },
+  {
+   "answer": "Foxconn",
+   "tier": 3,
+   "aliases": [
+    "Hon Hai"
+   ]
+  },
+  {
+   "answer": "MediaTek",
+   "tier": 3
+  },
+  {
+   "answer": "HTC",
+   "tier": 3
+  },
+  {
+   "answer": "Rakuten",
+   "tier": 3
+  },
+  {
+   "answer": "SoftBank",
+   "tier": 3
+  },
+  {
+   "answer": "Line",
+   "tier": 3
+  },
+  {
+   "answer": "Kakao",
+   "tier": 3
+  },
+  {
+   "answer": "Naver",
+   "tier": 3
+  },
+  {
+   "answer": "Coupang",
+   "tier": 3
+  },
+  {
+   "answer": "SK Hynix",
+   "tier": 3,
+   "aliases": [
+    "Hynix"
+   ]
+  },
+  {
+   "answer": "Infosys",
+   "tier": 3
+  },
+  {
+   "answer": "Wipro",
+   "tier": 3
+  },
+  {
+   "answer": "TCS",
+   "tier": 3,
+   "aliases": [
+    "Tata Consultancy",
+    "Tata Consultancy Services"
+   ]
+  },
+  {
+   "answer": "Flipkart",
+   "tier": 3
+  },
+  {
+   "answer": "Paytm",
+   "tier": 3
+  },
+  {
+   "answer": "Grab",
+   "tier": 3
+  },
+  {
+   "answer": "Sea",
+   "tier": 3,
+   "aliases": [
+    "Shopee",
+    "Sea Limited"
+   ]
+  },
+  {
+   "answer": "Gojek",
+   "tier": 3,
+   "aliases": [
+    "GoTo"
+   ]
+  },
+  {
+   "answer": "Yandex",
+   "tier": 3
+  },
+  {
+   "answer": "Kaspersky",
+   "tier": 3
+  },
+  {
+   "answer": "Spotify Sweden",
+   "tier": 3
+  },
+  {
+   "answer": "Skype",
+   "tier": 3
+  },
+  {
+   "answer": "Klarna",
+   "tier": 3
+  },
+  {
+   "answer": "Revolut",
+   "tier": 3
+  },
+  {
+   "answer": "Wise",
+   "tier": 3,
+   "aliases": [
+    "TransferWise"
+   ]
+  },
+  {
+   "answer": "N26",
+   "tier": 3
+  },
+  {
+   "answer": "Booking.com",
+   "tier": 3
+  },
+  {
+   "answer": "Zalando",
+   "tier": 3
+  },
+  {
+   "answer": "Delivery Hero",
+   "tier": 3
+  },
+  {
+   "answer": "Rovio",
+   "tier": 3
+  },
+  {
+   "answer": "Supercell",
+   "tier": 3
+  },
+  {
+   "answer": "King",
+   "tier": 3,
+   "aliases": [
+    "King Digital"
+   ]
+  },
+  {
+   "answer": "Arm Cambridge",
+   "tier": 3
+  },
+  {
+   "answer": "Raspberry Pi",
+   "tier": 3
+  },
+  {
+   "answer": "Dyson",
+   "tier": 3
+  },
+  {
+   "answer": "Ocado",
+   "tier": 3
+  },
+  {
+   "answer": "Darktrace",
+   "tier": 3
+  },
+  {
+   "answer": "DeepMind",
+   "tier": 3,
+   "aliases": [
+    "Google DeepMind"
+   ]
+  },
+  {
+   "answer": "Uber Eats",
+   "tier": 3
+  },
+  {
+   "answer": "DoorDash",
+   "tier": 3
+  },
+  {
+   "answer": "Lyft",
+   "tier": 3
+  },
+  {
+   "answer": "Instacart",
+   "tier": 3
+  },
+  {
+   "answer": "Robinhood",
+   "tier": 3
+  },
+  {
+   "answer": "Coinbase",
+   "tier": 3
+  },
+  {
+   "answer": "Binance",
+   "tier": 3
+  },
+  {
+   "answer": "Oculus",
+   "tier": 3
+  },
+  {
+   "answer": "Fitbit",
+   "tier": 3
+  },
+  {
+   "answer": "GoPro",
+   "tier": 3
+  },
+  {
+   "answer": "Garmin",
+   "tier": 3
+  },
+  {
+   "answer": "TomTom",
+   "tier": 3
+  },
+  {
+   "answer": "Sonos",
+   "tier": 3
+  },
+  {
+   "answer": "Bose",
+   "tier": 3
+  },
+  {
+   "answer": "Beats",
+   "tier": 3
+  },
+  {
+   "answer": "Peloton",
+   "tier": 3
+  },
+  {
+   "answer": "Ring",
+   "tier": 3
+  },
+  {
+   "answer": "Nest",
+   "tier": 3
+  },
+  {
+   "answer": "Tile",
+   "tier": 3
+  },
+  {
+   "answer": "Theranos",
+   "tier": 3
+  },
+  {
+   "answer": "WeWork",
+   "tier": 3
+  },
+  {
+   "answer": "Juicero",
+   "tier": 3
+  },
+  {
+   "answer": "Quibi",
+   "tier": 3
+  },
+  {
+   "answer": "Vine",
+   "tier": 3
+  },
+  {
+   "answer": "Friendster",
+   "tier": 3
+  },
+  {
+   "answer": "Bebo",
+   "tier": 3
+  },
+  {
+   "answer": "Pets.com",
+   "tier": 3
+  },
+  {
+   "answer": "Webvan",
+   "tier": 3
+  },
+  {
+   "answer": "Enron Online",
+   "tier": 3
+  },
+  {
+   "answer": "Napster",
+   "tier": 3
+  },
+  {
+   "answer": "LimeWire",
+   "tier": 3
+  },
+  {
+   "answer": "Kazaa",
+   "tier": 3
+  },
+  {
+   "answer": "Pirate Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Hugging Face",
+   "tier": 3
+  },
+  {
+   "answer": "Mistral",
+   "tier": 3
+  },
+  {
+   "answer": "Cohere",
+   "tier": 3
+  },
+  {
+   "answer": "Stability AI",
+   "tier": 3
+  },
+  {
+   "answer": "Midjourney",
+   "tier": 3
+  },
+  {
+   "answer": "xAI",
+   "tier": 3
+  },
+  {
+   "answer": "Perplexity",
+   "tier": 3
+  },
+  {
+   "answer": "Inflection",
+   "tier": 3
+  },
+  {
+   "answer": "Scale AI",
+   "tier": 3
+  },
+  {
+   "answer": "Character.AI",
+   "tier": 3
+  },
+  {
+   "answer": "Runway",
+   "tier": 3
+  },
+  {
+   "answer": "Cerebras",
+   "tier": 3
+  },
+  {
+   "answer": "Graphcore",
+   "tier": 3
+  },
+  {
+   "answer": "SambaNova",
+   "tier": 3
+  },
+  {
+   "answer": "CoreWeave",
+   "tier": 3
+  },
+  {
+   "answer": "Burroughs",
+   "tier": 4
+  },
+  {
+   "answer": "Sperry",
+   "tier": 4,
+   "aliases": [
+    "Sperry Rand"
+   ]
+  },
+  {
+   "answer": "UNIVAC",
+   "tier": 4
+  },
+  {
+   "answer": "Remington Rand",
+   "tier": 4
+  },
+  {
+   "answer": "Control Data",
+   "tier": 4
+  },
+  {
+   "answer": "Cray",
+   "tier": 4
+  },
+  {
+   "answer": "Honeywell",
+   "tier": 4
+  },
+  {
+   "answer": "Olivetti",
+   "tier": 4
+  },
+  {
+   "answer": "ICL",
+   "tier": 4
+  },
+  {
+   "answer": "Ferranti",
+   "tier": 4
+  },
+  {
+   "answer": "LEO",
+   "tier": 4,
+   "aliases": [
+    "Lyons Electronic Office"
+   ]
+  },
+  {
+   "answer": "Zuse KG",
+   "tier": 4
+  },
+  {
+   "answer": "Osborne",
+   "tier": 4
+  },
+  {
+   "answer": "Kaypro",
+   "tier": 4
+  },
+  {
+   "answer": "Tandy",
+   "tier": 4,
+   "aliases": [
+    "RadioShack"
+   ]
+  },
+  {
+   "answer": "Texas Instruments calculators",
+   "tier": 4
+  },
+  {
+   "answer": "Psion",
+   "tier": 4
+  },
+  {
+   "answer": "Palm",
+   "tier": 4
+  },
+  {
+   "answer": "Handspring",
+   "tier": 4
+  },
+  {
+   "answer": "General Magic",
+   "tier": 4
+  },
+  {
+   "answer": "Be Inc",
+   "tier": 4
+  },
+  {
+   "answer": "NeXT",
+   "tier": 4
+  },
+  {
+   "answer": "Thinking Machines",
+   "tier": 4
+  },
+  {
+   "answer": "Xerox PARC",
+   "tier": 4
+  },
+  {
+   "answer": "Shockley Semiconductor",
+   "tier": 4
+  },
+  {
+   "answer": "Hewlett-Packard garage",
+   "aliases": [
+    "HP Garage",
+    "Addison Avenue garage"
+   ],
+   "tier": 6,
+   "lore": "In 1939 Bill Hewlett and Dave Packard started out in a Palo Alto garage on Addison Avenue, now called the birthplace of Silicon Valley."
+  },
+  {
+   "answer": "Tabulating Machine Company",
+   "aliases": [
+    "Computing-Tabulating-Recording Company",
+    "CTR"
+   ],
+   "tier": 6,
+   "lore": "Herman Hollerith's punched-card firm tallied the 1890 US census. It merged into CTR, which was renamed IBM in 1924."
+  },
+  {
+   "answer": "Olympus",
+   "tier": 2
+  },
+  {
+   "answer": "Epson",
+   "tier": 2
+  },
+  {
+   "answer": "Brother",
+   "tier": 2
+  },
+  {
+   "answer": "Ricoh",
+   "tier": 2
+  },
+  {
+   "answer": "Kyocera",
+   "tier": 2
+  },
+  {
+   "answer": "Casio",
+   "tier": 2
+  },
+  {
+   "answer": "Sega",
+   "tier": 2
+  },
+  {
+   "answer": "Bandai Namco",
+   "tier": 2
+  },
+  {
+   "answer": "Square Enix",
+   "tier": 2
+  },
+  {
+   "answer": "Capcom",
+   "tier": 2
+  },
+  {
+   "answer": "Konami",
+   "tier": 2
+  },
+  {
+   "answer": "Mercari",
+   "tier": 2
+  },
+  {
+   "answer": "Krafton",
+   "tier": 2
+  },
+  {
+   "answer": "NCSoft",
+   "tier": 2
+  },
+  {
+   "answer": "HCL",
+   "tier": 2,
+   "aliases": [
+    "HCLTech"
+   ]
+  },
+  {
+   "answer": "Tech Mahindra",
+   "tier": 2
+  },
+  {
+   "answer": "Zomato",
+   "tier": 2
+  },
+  {
+   "answer": "Swiggy",
+   "tier": 2
+  },
+  {
+   "answer": "Ola",
+   "tier": 2
+  },
+  {
+   "answer": "Reliance Jio",
+   "tier": 2,
+   "aliases": [
+    "Jio"
+   ]
+  },
+  {
+   "answer": "Tokopedia",
+   "tier": 2
+  },
+  {
+   "answer": "Lazada",
+   "tier": 2
+  },
+  {
+   "answer": "Razer",
+   "tier": 2
+  },
+  {
+   "answer": "Garena",
+   "tier": 2
+  },
+  {
+   "answer": "Bosch",
+   "tier": 2
+  },
+  {
+   "answer": "Imagination Technologies",
+   "tier": 2
+  },
+  {
+   "answer": "Wolfson",
+   "tier": 2
+  },
+  {
+   "answer": "Autonomy",
+   "tier": 2
+  },
+  {
+   "answer": "Sage",
+   "tier": 2
+  },
+  {
+   "answer": "Deliveroo",
+   "tier": 2
+  },
+  {
+   "answer": "Monzo",
+   "tier": 2
+  },
+  {
+   "answer": "Shazam",
+   "tier": 2
+  },
+  {
+   "answer": "Opera",
+   "tier": 2
+  },
+  {
+   "answer": "Brave",
+   "tier": 2
+  },
+  {
+   "answer": "DuckDuckGo",
+   "tier": 2
+  },
+  {
+   "answer": "Tumblr",
+   "tier": 2
+  },
+  {
+   "answer": "Flickr",
+   "tier": 2
+  },
+  {
+   "answer": "Symantec",
+   "tier": 2,
+   "aliases": [
+    "Norton",
+    "NortonLifeLock",
+    "Gen Digital"
+   ]
+  },
+  {
+   "answer": "McAfee",
+   "tier": 2
+  },
+  {
+   "answer": "Avast",
+   "tier": 2
+  },
+  {
+   "answer": "AVG",
+   "tier": 2
+  },
+  {
+   "answer": "Bitdefender",
+   "tier": 2
+  },
+  {
+   "answer": "ESET",
+   "tier": 2
+  },
+  {
+   "answer": "Trend Micro",
+   "tier": 2
+  },
+  {
+   "answer": "Check Point",
+   "tier": 2
+  },
+  {
+   "answer": "Zscaler",
+   "tier": 2
+  },
+  {
+   "answer": "Fastly",
+   "tier": 2
+  },
+  {
+   "answer": "Rackspace",
+   "tier": 2
+  },
+  {
+   "answer": "Equinix",
+   "tier": 2
+  },
+  {
+   "answer": "Digital Realty",
+   "tier": 2
+  },
+  {
+   "answer": "Vodafone",
+   "tier": 2
+  },
+  {
+   "answer": "Verizon",
+   "tier": 2
+  },
+  {
+   "answer": "AT&T",
+   "tier": 2
+  },
+  {
+   "answer": "T-Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "Sprint",
+   "tier": 2
+  },
+  {
+   "answer": "Comcast",
+   "tier": 2
+  },
+  {
+   "answer": "Charter",
+   "tier": 2
+  },
+  {
+   "answer": "BT",
+   "tier": 2
+  },
+  {
+   "answer": "Orange",
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Telekom",
+   "tier": 2
+  },
+  {
+   "answer": "Telefonica",
+   "tier": 2
+  },
+  {
+   "answer": "China Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "NTT",
+   "tier": 2,
+   "aliases": [
+    "NTT Docomo"
+   ]
+  },
+  {
+   "answer": "KDDI",
+   "tier": 2
+  },
+  {
+   "answer": "Singtel",
+   "tier": 2
+  },
+  {
+   "answer": "Nothing",
+   "tier": 2,
+   "aliases": [
+    "Nothing Technology"
+   ]
+  },
+  {
+   "answer": "Fairphone",
+   "tier": 2
+  },
+  {
+   "answer": "Essential",
+   "tier": 2
+  },
+  {
+   "answer": "Jolla",
+   "tier": 2
+  },
+  {
+   "answer": "Polaroid",
+   "tier": 2
+  },
+  {
+   "answer": "Lucent",
+   "tier": 2
+  },
+  {
+   "answer": "Nortel",
+   "tier": 2
+  },
+  {
+   "answer": "Alcatel",
+   "tier": 2,
+   "aliases": [
+    "Alcatel-Lucent"
+   ]
+  },
+  {
+   "answer": "3Com",
+   "tier": 2
+  },
+  {
+   "answer": "Juniper",
+   "tier": 2,
+   "aliases": [
+    "Juniper Networks"
+   ]
+  },
+  {
+   "answer": "Arista",
+   "tier": 2
+  },
+  {
+   "answer": "Dell EMC",
+   "tier": 2,
+   "aliases": [
+    "EMC"
+   ]
+  },
+  {
+   "answer": "NetApp",
+   "tier": 2
+  },
+  {
+   "answer": "Seagate",
+   "tier": 2
+  },
+  {
+   "answer": "Western Digital",
+   "tier": 2
+  },
+  {
+   "answer": "SanDisk",
+   "tier": 2
+  },
+  {
+   "answer": "Kingston",
+   "tier": 2
+  },
+  {
+   "answer": "Corsair",
+   "tier": 2
+  },
+  {
+   "answer": "Alienware",
+   "tier": 2
+  },
+  {
+   "answer": "MSI",
+   "tier": 2
+  },
+  {
+   "answer": "Gigabyte",
+   "tier": 2
+  },
+  {
+   "answer": "Zotac",
+   "tier": 2
+  },
+  {
+   "answer": "EVGA",
+   "tier": 2
+  },
+  {
+   "answer": "Asrock",
+   "tier": 2
+  },
+  {
+   "answer": "Supermicro",
+   "tier": 2
+  },
+  {
+   "answer": "GlobalFoundries",
+   "tier": 2
+  },
+  {
+   "answer": "Applied Materials",
+   "tier": 2
+  },
+  {
+   "answer": "Lam Research",
+   "tier": 2
+  },
+  {
+   "answer": "KLA",
+   "tier": 2
+  },
+  {
+   "answer": "Tokyo Electron",
+   "tier": 2
+  },
+  {
+   "answer": "Infineon",
+   "tier": 2
+  },
+  {
+   "answer": "STMicroelectronics",
+   "tier": 2,
+   "aliases": [
+    "ST"
+   ]
+  },
+  {
+   "answer": "NXP",
+   "tier": 2
+  },
+  {
+   "answer": "Renesas",
+   "tier": 2
+  },
+  {
+   "answer": "Analog Devices",
+   "tier": 2
+  },
+  {
+   "answer": "Marvell",
+   "tier": 2
+  },
+  {
+   "answer": "Microchip",
+   "tier": 2
+  },
+  {
+   "answer": "ON Semiconductor",
+   "tier": 2,
+   "aliases": [
+    "onsemi"
+   ]
+  },
+  {
+   "answer": "Skyworks",
+   "tier": 2
+  },
+  {
+   "answer": "Xilinx",
+   "tier": 2
+  },
+  {
+   "answer": "Altera",
+   "tier": 2
+  },
+  {
+   "answer": "Lattice",
+   "tier": 2
+  },
+  {
+   "answer": "Synopsys",
+   "tier": 2
+  },
+  {
+   "answer": "Cadence",
+   "tier": 2
+  },
+  {
+   "answer": "Ansys",
+   "tier": 2
+  },
+  {
+   "answer": "Dassault Systèmes",
+   "tier": 2
+  },
+  {
+   "answer": "PTC",
+   "tier": 2
+  },
+  {
+   "answer": "Bentley",
+   "tier": 2
+  },
+  {
+   "answer": "Esri",
+   "tier": 2
+  },
+  {
+   "answer": "Trimble",
+   "tier": 2
+  },
+  {
+   "answer": "Bigtincan",
+   "tier": 2
+  },
+  {
+   "answer": "Nuix",
+   "tier": 2
+  },
+  {
+   "answer": "Altium",
+   "tier": 2
+  },
+  {
+   "answer": "Pro Medicus",
+   "tier": 2
+  },
+  {
+   "answer": "Technology One",
+   "tier": 2
+  },
+  {
+   "answer": "Iress",
+   "tier": 2
+  },
+  {
+   "answer": "Openpay",
+   "tier": 2
+  },
+  {
+   "answer": "Prospa",
+   "tier": 2
+  },
+  {
+   "answer": "Immutable",
+   "tier": 2
+  },
+  {
+   "answer": "Harrison.ai",
+   "tier": 2
+  },
+  {
+   "answer": "Catapult",
+   "tier": 2
+  },
+  {
+   "answer": "Zilog",
+   "tier": 2
+  },
+  {
+   "answer": "MOS Technology",
+   "tier": 2
+  },
+  {
+   "answer": "Stack Overflow",
+   "tier": 2
+  },
+  {
+   "answer": "Notion",
+   "tier": 2
+  },
+  {
+   "answer": "Figma",
+   "tier": 2
+  },
+  {
+   "answer": "Miro",
+   "tier": 2
+  },
+  {
+   "answer": "Asana",
+   "tier": 2
+  },
+  {
+   "answer": "Monday.com",
+   "tier": 2
+  },
+  {
+   "answer": "ClickUp",
+   "tier": 2
+  },
+  {
+   "answer": "Airtable",
+   "tier": 2
+  },
+  {
+   "answer": "Zapier",
+   "tier": 2
+  },
+  {
+   "answer": "HubSpot",
+   "tier": 2
+  },
+  {
+   "answer": "Mailchimp",
+   "tier": 2
+  },
+  {
+   "answer": "Squarespace",
+   "tier": 2
+  },
+  {
+   "answer": "Wix",
+   "tier": 2
+  },
+  {
+   "answer": "WordPress",
+   "tier": 2,
+   "aliases": [
+    "Automattic"
+   ]
+  },
+  {
+   "answer": "GoDaddy",
+   "tier": 2
+  },
+  {
+   "answer": "Namecheap",
+   "tier": 2
+  },
+  {
+   "answer": "Grammarly",
+   "tier": 2
+  },
+  {
+   "answer": "Duolingo",
+   "tier": 2
+  },
+  {
+   "answer": "Coursera",
+   "tier": 2
+  },
+  {
+   "answer": "Udemy",
+   "tier": 2
+  },
+  {
+   "answer": "Chegg",
+   "tier": 2
+  },
+  {
+   "answer": "Quizlet",
+   "tier": 2
+  },
+  {
+   "answer": "Kahoot!",
+   "tier": 2
+  },
+  {
+   "answer": "Riot Games",
+   "tier": 2
+  },
+  {
+   "answer": "Bungie",
+   "tier": 2
+  },
+  {
+   "answer": "Bethesda",
+   "tier": 2
+  },
+  {
+   "answer": "CD Projekt",
+   "tier": 2
+  },
+  {
+   "answer": "Unity Technologies",
+   "tier": 2
+  },
+  {
+   "answer": "Niantic",
+   "tier": 2
+  },
+  {
+   "answer": "Zynga",
+   "tier": 2
+  },
+  {
+   "answer": "Rovio Entertainment",
+   "tier": 2
+  },
+  {
+   "answer": "Quora",
+   "tier": 2
+  },
+  {
+   "answer": "Viber",
+   "tier": 2
+  },
+  {
+   "answer": "Alipay",
+   "tier": 2,
+   "aliases": [
+    "Ant Group",
+    "Ant Financial"
+   ]
+  },
+  {
+   "answer": "Venmo",
+   "tier": 2
+  },
+  {
+   "answer": "Cash App",
+   "tier": 2
+  },
+  {
+   "answer": "Zelle",
+   "tier": 2
+  },
+  {
+   "answer": "Nubank",
+   "tier": 2
+  },
+  {
+   "answer": "Chime",
+   "tier": 2
+  },
+  {
+   "answer": "SoFi",
+   "tier": 2
+  },
+  {
+   "answer": "Affirm",
+   "tier": 2
+  },
+  {
+   "answer": "Adyen",
+   "tier": 2
+  },
+  {
+   "answer": "Worldpay",
+   "tier": 2
+  },
+  {
+   "answer": "Fiserv",
+   "tier": 2
+  },
+  {
+   "answer": "FIS",
+   "tier": 2
+  },
+  {
+   "answer": "Global Payments",
+   "tier": 2
+  },
+  {
+   "answer": "Etsy",
+   "tier": 3
+  },
+  {
+   "answer": "Expedia",
+   "tier": 3
+  },
+  {
+   "answer": "Zillow",
+   "tier": 3
+  },
+  {
+   "answer": "Yelp",
+   "tier": 3
+  },
+  {
+   "answer": "Groupon",
+   "tier": 3
+  },
+  {
+   "answer": "Tripadvisor",
+   "tier": 3
+  },
+  {
+   "answer": "Match Group",
+   "tier": 3,
+   "aliases": [
+    "Tinder"
+   ]
+  },
+  {
+   "answer": "Bumble",
+   "tier": 3
+  },
+  {
+   "answer": "Hinge",
+   "tier": 3
+  },
+  {
+   "answer": "Grindr",
+   "tier": 3
+  },
+  {
+   "answer": "Medium",
+   "tier": 3
+  },
+  {
+   "answer": "Substack",
+   "tier": 3
+  },
+  {
+   "answer": "Patreon",
+   "tier": 3
+  },
+  {
+   "answer": "OnlyFans",
+   "tier": 3
+  },
+  {
+   "answer": "FTX",
+   "tier": 3
+  },
+  {
+   "answer": "Bluesky",
+   "tier": 3
+  },
+  {
+   "answer": "Rumble",
+   "tier": 3
+  },
+  {
+   "answer": "Craigslist",
+   "tier": 3
+  },
+  {
+   "answer": "Redbubble",
+   "tier": 3
+  },
+  {
+   "answer": "Catch",
+   "tier": 3,
+   "aliases": [
+    "Catch.com.au"
+   ]
+  },
+  {
+   "answer": "Temple & Webster",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Tech",
+   "aliases": [
+    "Technology",
+    "Tech company",
+    "Big Tech",
+    "Startup",
+    "Silicon Valley",
+    "Computer",
+    "Phone",
+    "Internet",
+    "App",
+    "Software",
+    "AI",
+    "Robot",
+    "Social media"
+   ],
+   "reason": "Which company? The deep wants a name on the server farm."
+  }
+ ],
+ "section": "Business"
+}

@@ -1,0 +1,765 @@
+{
+ "id": "geography-african-cities",
+ "text": "Name a city in Africa.",
+ "category": "geography",
+ "flavor": "Heat shimmer, market drums, a great river sliding to the sea. The old trade winds still blow here.",
+ "rules": "Any city or large town in an African country, including its islands, by its local or English name.",
+ "answers": [
+  {
+   "answer": "Cairo",
+   "aliases": [
+    "Al-Qahira",
+    "Kairo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Town",
+   "tier": 1
+  },
+  {
+   "answer": "Johannesburg",
+   "aliases": [
+    "Joburg",
+    "Jozi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nairobi",
+   "tier": 1
+  },
+  {
+   "answer": "Lagos",
+   "tier": 1
+  },
+  {
+   "answer": "Marrakesh",
+   "aliases": [
+    "Marrakech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Casablanca",
+   "tier": 1
+  },
+  {
+   "answer": "Alexandria",
+   "tier": 1
+  },
+  {
+   "answer": "Durban",
+   "tier": 1
+  },
+  {
+   "answer": "Pretoria",
+   "aliases": [
+    "Tshwane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Addis Ababa",
+   "tier": 2
+  },
+  {
+   "answer": "Accra",
+   "tier": 2
+  },
+  {
+   "answer": "Dakar",
+   "tier": 2
+  },
+  {
+   "answer": "Tunis",
+   "tier": 2
+  },
+  {
+   "answer": "Algiers",
+   "aliases": [
+    "Alger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tripoli",
+   "tier": 2
+  },
+  {
+   "answer": "Khartoum",
+   "tier": 2
+  },
+  {
+   "answer": "Kinshasa",
+   "tier": 2
+  },
+  {
+   "answer": "Luanda",
+   "tier": 2
+  },
+  {
+   "answer": "Dar es Salaam",
+   "aliases": [
+    "Dar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zanzibar City",
+   "aliases": [
+    "Stone Town",
+    "Zanzibar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kampala",
+   "tier": 2
+  },
+  {
+   "answer": "Kigali",
+   "tier": 2
+  },
+  {
+   "answer": "Mombasa",
+   "tier": 2
+  },
+  {
+   "answer": "Harare",
+   "tier": 2
+  },
+  {
+   "answer": "Lusaka",
+   "tier": 2
+  },
+  {
+   "answer": "Maputo",
+   "tier": 2
+  },
+  {
+   "answer": "Windhoek",
+   "tier": 2
+  },
+  {
+   "answer": "Gaborone",
+   "tier": 2
+  },
+  {
+   "answer": "Abuja",
+   "tier": 2
+  },
+  {
+   "answer": "Timbuktu",
+   "aliases": [
+    "Tombouctou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fez",
+   "aliases": [
+    "Fes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tangier",
+   "aliases": [
+    "Tangiers",
+    "Tanger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabat",
+   "tier": 2
+  },
+  {
+   "answer": "Luxor",
+   "aliases": [
+    "Thebes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aswan",
+   "tier": 2
+  },
+  {
+   "answer": "Port Elizabeth",
+   "aliases": [
+    "Gqeberha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antananarivo",
+   "aliases": [
+    "Tana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mogadishu",
+   "tier": 2
+  },
+  {
+   "answer": "Freetown",
+   "tier": 2
+  },
+  {
+   "answer": "Monrovia",
+   "tier": 2
+  },
+  {
+   "answer": "Giza",
+   "tier": 3
+  },
+  {
+   "answer": "Port Said",
+   "tier": 3
+  },
+  {
+   "answer": "Suez",
+   "tier": 3
+  },
+  {
+   "answer": "Sharm el-Sheikh",
+   "aliases": [
+    "Sharm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hurghada",
+   "tier": 3
+  },
+  {
+   "answer": "Benghazi",
+   "tier": 3
+  },
+  {
+   "answer": "Sfax",
+   "tier": 3
+  },
+  {
+   "answer": "Sousse",
+   "tier": 3
+  },
+  {
+   "answer": "Kairouan",
+   "tier": 3
+  },
+  {
+   "answer": "Carthage",
+   "tier": 3
+  },
+  {
+   "answer": "Oran",
+   "tier": 3
+  },
+  {
+   "answer": "Constantine",
+   "tier": 3
+  },
+  {
+   "answer": "Meknes",
+   "tier": 3
+  },
+  {
+   "answer": "Agadir",
+   "tier": 3
+  },
+  {
+   "answer": "Essaouira",
+   "tier": 3
+  },
+  {
+   "answer": "Chefchaouen",
+   "tier": 3
+  },
+  {
+   "answer": "Ouarzazate",
+   "tier": 3
+  },
+  {
+   "answer": "Nouakchott",
+   "tier": 3
+  },
+  {
+   "answer": "Bamako",
+   "tier": 3
+  },
+  {
+   "answer": "Djenné",
+   "tier": 3
+  },
+  {
+   "answer": "Ouagadougou",
+   "tier": 3
+  },
+  {
+   "answer": "Niamey",
+   "tier": 3
+  },
+  {
+   "answer": "Agadez",
+   "tier": 3
+  },
+  {
+   "answer": "N'Djamena",
+   "tier": 3
+  },
+  {
+   "answer": "Abidjan",
+   "tier": 3
+  },
+  {
+   "answer": "Yamoussoukro",
+   "tier": 3
+  },
+  {
+   "answer": "Kumasi",
+   "tier": 3
+  },
+  {
+   "answer": "Lomé",
+   "tier": 3
+  },
+  {
+   "answer": "Cotonou",
+   "tier": 3
+  },
+  {
+   "answer": "Porto-Novo",
+   "tier": 3
+  },
+  {
+   "answer": "Ibadan",
+   "tier": 3
+  },
+  {
+   "answer": "Kano",
+   "tier": 3
+  },
+  {
+   "answer": "Port Harcourt",
+   "tier": 3
+  },
+  {
+   "answer": "Banjul",
+   "tier": 3
+  },
+  {
+   "answer": "Bissau",
+   "tier": 3
+  },
+  {
+   "answer": "Conakry",
+   "tier": 3
+  },
+  {
+   "answer": "Praia",
+   "tier": 3
+  },
+  {
+   "answer": "Douala",
+   "tier": 3
+  },
+  {
+   "answer": "Yaoundé",
+   "tier": 3
+  },
+  {
+   "answer": "Libreville",
+   "tier": 3
+  },
+  {
+   "answer": "Malabo",
+   "tier": 3
+  },
+  {
+   "answer": "Bangui",
+   "tier": 3
+  },
+  {
+   "answer": "Brazzaville",
+   "tier": 3
+  },
+  {
+   "answer": "Lubumbashi",
+   "tier": 3
+  },
+  {
+   "answer": "Goma",
+   "tier": 3
+  },
+  {
+   "answer": "Kisangani",
+   "tier": 3
+  },
+  {
+   "answer": "Juba",
+   "tier": 3
+  },
+  {
+   "answer": "Asmara",
+   "tier": 3
+  },
+  {
+   "answer": "Djibouti",
+   "tier": 3
+  },
+  {
+   "answer": "Hargeisa",
+   "tier": 3
+  },
+  {
+   "answer": "Gondar",
+   "tier": 3
+  },
+  {
+   "answer": "Lalibela",
+   "tier": 3
+  },
+  {
+   "answer": "Arusha",
+   "tier": 3
+  },
+  {
+   "answer": "Dodoma",
+   "tier": 3
+  },
+  {
+   "answer": "Kisumu",
+   "tier": 3
+  },
+  {
+   "answer": "Lamu",
+   "tier": 3
+  },
+  {
+   "answer": "Entebbe",
+   "tier": 3
+  },
+  {
+   "answer": "Bujumbura",
+   "tier": 3
+  },
+  {
+   "answer": "Gitega",
+   "tier": 3
+  },
+  {
+   "answer": "Lilongwe",
+   "tier": 3
+  },
+  {
+   "answer": "Blantyre",
+   "tier": 3
+  },
+  {
+   "answer": "Bulawayo",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Livingstone",
+   "tier": 3
+  },
+  {
+   "answer": "Beira",
+   "tier": 3
+  },
+  {
+   "answer": "Maseru",
+   "tier": 3
+  },
+  {
+   "answer": "Mbabane",
+   "tier": 3
+  },
+  {
+   "answer": "Lobamba",
+   "tier": 3
+  },
+  {
+   "answer": "Bloemfontein",
+   "tier": 3
+  },
+  {
+   "answer": "Pietermaritzburg",
+   "tier": 3
+  },
+  {
+   "answer": "Soweto",
+   "tier": 3
+  },
+  {
+   "answer": "Stellenbosch",
+   "tier": 3
+  },
+  {
+   "answer": "East London",
+   "tier": 3
+  },
+  {
+   "answer": "Kimberley",
+   "tier": 3
+  },
+  {
+   "answer": "Polokwane",
+   "tier": 3
+  },
+  {
+   "answer": "Nelspruit",
+   "aliases": [
+    "Mbombela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swakopmund",
+   "tier": 3
+  },
+  {
+   "answer": "Walvis Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Port Louis",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Seychelles",
+   "aliases": [
+    "Victoria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moroni",
+   "tier": 3
+  },
+  {
+   "answer": "São Tomé",
+   "tier": 3
+  },
+  {
+   "answer": "Siwa",
+   "tier": 4
+  },
+  {
+   "answer": "Ghadames",
+   "tier": 4
+  },
+  {
+   "answer": "Tamanrasset",
+   "tier": 4
+  },
+  {
+   "answer": "Ghardaïa",
+   "tier": 4
+  },
+  {
+   "answer": "Gao",
+   "tier": 4
+  },
+  {
+   "answer": "Mopti",
+   "tier": 4
+  },
+  {
+   "answer": "Ségou",
+   "tier": 4
+  },
+  {
+   "answer": "Bobo-Dioulasso",
+   "tier": 4
+  },
+  {
+   "answer": "Maiduguri",
+   "tier": 4
+  },
+  {
+   "answer": "Enugu",
+   "tier": 4
+  },
+  {
+   "answer": "Benin City",
+   "tier": 4
+  },
+  {
+   "answer": "Calabar",
+   "tier": 4
+  },
+  {
+   "answer": "Tamale",
+   "tier": 4
+  },
+  {
+   "answer": "Cape Coast",
+   "tier": 4
+  },
+  {
+   "answer": "Saint-Louis Senegal",
+   "aliases": [
+    "Saint-Louis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pointe-Noire",
+   "tier": 4
+  },
+  {
+   "answer": "Ndola",
+   "tier": 4
+  },
+  {
+   "answer": "Mutare",
+   "tier": 4
+  },
+  {
+   "answer": "Nampula",
+   "tier": 4
+  },
+  {
+   "answer": "Bahir Dar",
+   "tier": 4
+  },
+  {
+   "answer": "Harar",
+   "tier": 4
+  },
+  {
+   "answer": "Axum",
+   "aliases": [
+    "Aksum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Omdurman",
+   "tier": 4
+  },
+  {
+   "answer": "Port Sudan",
+   "tier": 4
+  },
+  {
+   "answer": "Wadi Halfa",
+   "tier": 4
+  },
+  {
+   "answer": "Berbera",
+   "tier": 4
+  },
+  {
+   "answer": "Massawa",
+   "tier": 4
+  },
+  {
+   "answer": "Gulu",
+   "tier": 4
+  },
+  {
+   "answer": "Jinja",
+   "tier": 4
+  },
+  {
+   "answer": "Mwanza",
+   "tier": 4
+  },
+  {
+   "answer": "Moshi",
+   "tier": 4
+  },
+  {
+   "answer": "Nakuru",
+   "tier": 4
+  },
+  {
+   "answer": "Malindi",
+   "tier": 4
+  },
+  {
+   "answer": "George",
+   "tier": 4
+  },
+  {
+   "answer": "Knysna",
+   "tier": 4
+  },
+  {
+   "answer": "Upington",
+   "tier": 4
+  },
+  {
+   "answer": "Mahikeng",
+   "aliases": [
+    "Mafikeng"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francistown",
+   "tier": 4
+  },
+  {
+   "answer": "Maun",
+   "tier": 4
+  },
+  {
+   "answer": "Lüderitz",
+   "tier": 4
+  },
+  {
+   "answer": "Chinguetti",
+   "tier": 6,
+   "lore": "An old caravan town in Mauritania's desert, once a holy city of learning. Its families still guard libraries of medieval manuscripts as sand creeps in."
+  },
+  {
+   "answer": "Kerma",
+   "tier": 6,
+   "lore": "A town in northern Sudan beside the ruins of one of Africa's oldest cities, capital of the Kingdom of Kush around 2000 BC, with a huge mudbrick temple."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "Africa",
+    "Egypt",
+    "Nigeria",
+    "South Africa",
+    "Kenya",
+    "Morocco",
+    "Sahara"
+   ],
+   "reason": "That is a country or a region. Which city?"
+  },
+  {
+   "answer": "Wakanda",
+   "aliases": [
+    "Zamunda"
+   ],
+   "reason": "A place from the films. The deep wants one on the map."
+  },
+  {
+   "answer": "Dubai",
+   "aliases": [
+    "Riyadh",
+    "Mecca",
+    "Jerusalem"
+   ],
+   "reason": "A city in the Middle East, not Africa."
+  }
+ ],
+ "section": "World"
+}

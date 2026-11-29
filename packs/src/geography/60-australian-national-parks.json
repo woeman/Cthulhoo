@@ -1,0 +1,1122 @@
+{
+ "id": "geography-australian-national-parks",
+ "text": "Name a national park in Australia.",
+ "category": "geography",
+ "flavor": "Red rock, old gums, a track that fades into scrub. Take water, and tell someone where you are going.",
+ "rules": "Any Australian national park, by its official, former or everyday name. The words National Park are optional.",
+ "answers": [
+  {
+   "answer": "Kakadu",
+   "aliases": [
+    "Kakadu National Park",
+    "Kakkadu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Uluru-Kata Tjuta",
+   "aliases": [
+    "Uluru",
+    "Ayers Rock",
+    "Kata Tjuta",
+    "The Olgas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue Mountains",
+   "aliases": [
+    "Blue Mountains National Park",
+    "Blue Mountians"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Royal National Park",
+   "aliases": [
+    "Royal",
+    "Royal NP"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Daintree",
+   "aliases": [
+    "Daintree National Park",
+    "Daintree Rainforest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grampians",
+   "aliases": [
+    "Gariwerd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wilsons Promontory",
+   "aliases": [
+    "Wilsons Prom",
+    "The Prom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kosciuszko",
+   "aliases": [
+    "Kosciusko",
+    "Kosciuszko National Park",
+    "Kozzie",
+    "Mount Kosciuszko"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cradle Mountain-Lake St Clair",
+   "aliases": [
+    "Cradle Mountain",
+    "Lake St Clair"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Litchfield",
+   "tier": 2
+  },
+  {
+   "answer": "Freycinet",
+   "aliases": [
+    "Wineglass Bay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ku-ring-gai Chase",
+   "aliases": [
+    "Ku ring gai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "O'Reilly's",
+    "Binna Burra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Springbrook",
+   "tier": 2
+  },
+  {
+   "answer": "Nambung",
+   "aliases": [
+    "The Pinnacles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karijini",
+   "tier": 2
+  },
+  {
+   "answer": "Purnululu",
+   "aliases": [
+    "Bungle Bungles",
+    "Bungle Bungle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kalbarri",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Le Grand",
+   "aliases": [
+    "Lucky Bay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ikara-Flinders Ranges",
+   "aliases": [
+    "Flinders Ranges",
+    "Wilpena Pound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Port Campbell",
+   "aliases": [
+    "Twelve Apostles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Otway",
+   "aliases": [
+    "Otways",
+    "Otway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dandenong Ranges",
+   "aliases": [
+    "Dandenongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Field",
+   "aliases": [
+    "Mt Field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southwest",
+   "aliases": [
+    "Southwest National Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Franklin-Gordon Wild Rivers",
+   "aliases": [
+    "Franklin Gordon",
+    "Franklin River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carnarvon",
+   "aliases": [
+    "Carnarvon Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Girraween",
+   "tier": 2
+  },
+  {
+   "answer": "Noosa",
+   "tier": 2
+  },
+  {
+   "answer": "Great Sandy",
+   "aliases": [
+    "K'gari",
+    "Fraser Island",
+    "Cooloola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watarrka",
+   "aliases": [
+    "Kings Canyon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nitmiluk",
+   "aliases": [
+    "Katherine Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barrington Tops",
+   "tier": 2
+  },
+  {
+   "answer": "Dorrigo",
+   "tier": 2
+  },
+  {
+   "answer": "Myall Lakes",
+   "tier": 2
+  },
+  {
+   "answer": "Booderee",
+   "tier": 2
+  },
+  {
+   "answer": "Namadgi",
+   "tier": 2
+  },
+  {
+   "answer": "Alpine",
+   "aliases": [
+    "Alpine National Park",
+    "Victorian Alps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mount Buffalo",
+   "aliases": [
+    "Mt Buffalo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Croajingolong",
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Harbour",
+   "aliases": [
+    "Sydney Harbour National Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lane Cove",
+   "tier": 2
+  },
+  {
+   "answer": "Wollemi",
+   "tier": 2
+  },
+  {
+   "answer": "Whitsunday Islands",
+   "aliases": [
+    "Whitsundays",
+    "Whitsunday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hinchinbrook",
+   "aliases": [
+    "Hinchinbrook Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass House Mountains",
+   "tier": 2
+  },
+  {
+   "answer": "Flinders Chase",
+   "tier": 2
+  },
+  {
+   "answer": "Tasman",
+   "aliases": [
+    "Tasman National Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maria Island",
+   "tier": 2
+  },
+  {
+   "answer": "Mungo",
+   "aliases": [
+    "Lake Mungo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warrumbungle",
+   "aliases": [
+    "Warrumbungles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morton",
+   "tier": 3
+  },
+  {
+   "answer": "Murramarang",
+   "tier": 3
+  },
+  {
+   "answer": "Garigal",
+   "tier": 3
+  },
+  {
+   "answer": "Dharug",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Water",
+   "tier": 3
+  },
+  {
+   "answer": "Bouddi",
+   "tier": 3
+  },
+  {
+   "answer": "Kamay Botany Bay",
+   "aliases": [
+    "Botany Bay",
+    "Kurnell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heathcote",
+   "tier": 3
+  },
+  {
+   "answer": "Berowra Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Marramarra",
+   "tier": 3
+  },
+  {
+   "answer": "Yengo",
+   "tier": 3
+  },
+  {
+   "answer": "Gardens of Stone",
+   "tier": 3
+  },
+  {
+   "answer": "Kanangra-Boyd",
+   "tier": 3
+  },
+  {
+   "answer": "Thirlmere Lakes",
+   "tier": 3
+  },
+  {
+   "answer": "Watagans",
+   "tier": 3
+  },
+  {
+   "answer": "Jervis Bay National Park",
+   "aliases": [
+    "Jervis Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seven Mile Beach National Park",
+   "aliases": [
+    "Seven Mile Beach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Budderoo",
+   "tier": 3
+  },
+  {
+   "answer": "Beowa",
+   "aliases": [
+    "Ben Boyd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mimosa Rocks",
+   "tier": 3
+  },
+  {
+   "answer": "Biamanga",
+   "tier": 3
+  },
+  {
+   "answer": "Deua",
+   "tier": 3
+  },
+  {
+   "answer": "Budawang",
+   "tier": 3
+  },
+  {
+   "answer": "Kinchega",
+   "tier": 3
+  },
+  {
+   "answer": "Sturt",
+   "tier": 3
+  },
+  {
+   "answer": "Mutawintji",
+   "tier": 3
+  },
+  {
+   "answer": "Gibraltar Range",
+   "tier": 3
+  },
+  {
+   "answer": "Washpool",
+   "tier": 3
+  },
+  {
+   "answer": "Border Ranges",
+   "tier": 3
+  },
+  {
+   "answer": "Nightcap",
+   "tier": 3
+  },
+  {
+   "answer": "Wollumbin",
+   "aliases": [
+    "Mount Warning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arakwal",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Kaputar",
+   "tier": 3
+  },
+  {
+   "answer": "Werrikimbe",
+   "tier": 3
+  },
+  {
+   "answer": "Oxley Wild Rivers",
+   "tier": 3
+  },
+  {
+   "answer": "New England",
+   "tier": 3
+  },
+  {
+   "answer": "Yuraygir",
+   "tier": 3
+  },
+  {
+   "answer": "Bundjalung",
+   "tier": 3
+  },
+  {
+   "answer": "Hat Head",
+   "tier": 3
+  },
+  {
+   "answer": "Crowdy Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Wyrrabalong",
+   "tier": 3
+  },
+  {
+   "answer": "Eungella",
+   "tier": 3
+  },
+  {
+   "answer": "Paluma Range",
+   "aliases": [
+    "Paluma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wooroonooran",
+   "aliases": [
+    "Josephine Falls",
+    "Bellenden Ker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barron Gorge",
+   "aliases": [
+    "Kuranda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "D'Aguilar",
+   "tier": 3
+  },
+  {
+   "answer": "Main Range",
+   "tier": 3
+  },
+  {
+   "answer": "Bunya Mountains",
+   "tier": 3
+  },
+  {
+   "answer": "Burleigh Head",
+   "aliases": [
+    "Burleigh Heads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamborine",
+   "aliases": [
+    "Mount Tamborine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conondale",
+   "tier": 3
+  },
+  {
+   "answer": "Magnetic Island",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Hillsborough",
+   "tier": 3
+  },
+  {
+   "answer": "Mulgumpin",
+   "aliases": [
+    "Moreton Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Naree Budjong Djara",
+   "aliases": [
+    "North Stradbroke Island",
+    "Straddie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalkajaka",
+   "aliases": [
+    "Black Mountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boodjamulla",
+   "aliases": [
+    "Lawn Hill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Undara Volcanic",
+   "aliases": [
+    "Undara",
+    "Undara lava tubes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porcupine Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Chillagoe-Mungana Caves",
+   "aliases": [
+    "Chillagoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Munga-Thirri",
+   "aliases": [
+    "Simpson Desert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kati Thanda-Lake Eyre",
+   "aliases": [
+    "Lake Eyre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coorong",
+   "tier": 3
+  },
+  {
+   "answer": "Innes",
+   "aliases": [
+    "Dhilba Guuranda-Innes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coffin Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Belair",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 3
+  },
+  {
+   "answer": "Gawler Ranges",
+   "tier": 3
+  },
+  {
+   "answer": "Naracoorte Caves",
+   "aliases": [
+    "Naracoorte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Remarkable",
+   "tier": 3
+  },
+  {
+   "answer": "Nullarbor",
+   "tier": 3
+  },
+  {
+   "answer": "Murray River National Park",
+   "tier": 3
+  },
+  {
+   "answer": "Witjira",
+   "tier": 3
+  },
+  {
+   "answer": "Leeuwin-Naturaliste",
+   "tier": 3
+  },
+  {
+   "answer": "Walpole-Nornalup",
+   "aliases": [
+    "Valley of the Giants",
+    "Tree Top Walk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Torndirrup",
+   "tier": 3
+  },
+  {
+   "answer": "Stirling Range",
+   "tier": 3
+  },
+  {
+   "answer": "Porongurup",
+   "tier": 3
+  },
+  {
+   "answer": "Fitzgerald River",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Arid",
+   "tier": 3
+  },
+  {
+   "answer": "Francois Peron",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Range",
+   "tier": 3
+  },
+  {
+   "answer": "Millstream Chichester",
+   "tier": 3
+  },
+  {
+   "answer": "Mirima",
+   "aliases": [
+    "Hidden Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danggu Geikie Gorge",
+   "aliases": [
+    "Geikie Gorge",
+    "Danggu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bandilngan",
+   "aliases": [
+    "Windjana Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mitchell River",
+   "tier": 3
+  },
+  {
+   "answer": "John Forrest",
+   "tier": 3
+  },
+  {
+   "answer": "Yanchep",
+   "tier": 3
+  },
+  {
+   "answer": "Kennedy Range",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfe Creek Crater",
+   "aliases": [
+    "Wolfe Creek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "D'Entrecasteaux",
+   "tier": 3
+  },
+  {
+   "answer": "Mornington Peninsula",
+   "tier": 3
+  },
+  {
+   "answer": "Point Nepean",
+   "tier": 3
+  },
+  {
+   "answer": "Organ Pipes",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Ranges",
+   "tier": 3
+  },
+  {
+   "answer": "Kinglake",
+   "tier": 3
+  },
+  {
+   "answer": "Yarra Ranges",
+   "tier": 3
+  },
+  {
+   "answer": "Baw Baw",
+   "tier": 3
+  },
+  {
+   "answer": "Snowy River",
+   "tier": 3
+  },
+  {
+   "answer": "Errinundra",
+   "tier": 3
+  },
+  {
+   "answer": "Little Desert",
+   "tier": 3
+  },
+  {
+   "answer": "Wyperfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Murray-Sunset",
+   "tier": 3
+  },
+  {
+   "answer": "Hattah-Kulkyne",
+   "tier": 3
+  },
+  {
+   "answer": "Lower Glenelg",
+   "tier": 3
+  },
+  {
+   "answer": "Budj Bim",
+   "aliases": [
+    "Mount Eccles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarra-Bulga",
+   "tier": 3
+  },
+  {
+   "answer": "Tjoritja",
+   "aliases": [
+    "West MacDonnell",
+    "West MacDonnell Ranges",
+    "West Macs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Judbarra",
+   "aliases": [
+    "Gregory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keep River",
+   "tier": 3
+  },
+  {
+   "answer": "Elsey",
+   "tier": 3
+  },
+  {
+   "answer": "Finke Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Limmen",
+   "tier": 3
+  },
+  {
+   "answer": "Narawntapu",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Lomond",
+   "tier": 3
+  },
+  {
+   "answer": "Douglas-Apsley",
+   "tier": 3
+  },
+  {
+   "answer": "Hartz Mountains",
+   "tier": 3
+  },
+  {
+   "answer": "Mole Creek Karst",
+   "aliases": [
+    "Mole Creek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walls of Jerusalem",
+   "tier": 3
+  },
+  {
+   "answer": "Mount William",
+   "tier": 3
+  },
+  {
+   "answer": "Rocky Cape",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Island",
+   "tier": 3
+  },
+  {
+   "answer": "Norfolk Island",
+   "tier": 3
+  },
+  {
+   "answer": "Sundown",
+   "tier": 4
+  },
+  {
+   "answer": "Blackdown Tableland",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Barney",
+   "tier": 4
+  },
+  {
+   "answer": "Kroombit Tops",
+   "tier": 4
+  },
+  {
+   "answer": "Crows Nest",
+   "tier": 4
+  },
+  {
+   "answer": "Byfield",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Etna Caves",
+   "tier": 4
+  },
+  {
+   "answer": "Capricornia Cays",
+   "tier": 4
+  },
+  {
+   "answer": "Kutini-Payamu",
+   "aliases": [
+    "Iron Range"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rinyirru",
+   "aliases": [
+    "Lakefield"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mungkan Kandju",
+   "tier": 4
+  },
+  {
+   "answer": "Djukbinj",
+   "tier": 4
+  },
+  {
+   "answer": "Cattai",
+   "tier": 4
+  },
+  {
+   "answer": "Scheyville",
+   "tier": 4
+  },
+  {
+   "answer": "Goulburn River",
+   "tier": 4
+  },
+  {
+   "answer": "Wadbilliga",
+   "tier": 4
+  },
+  {
+   "answer": "South East Forest",
+   "tier": 4
+  },
+  {
+   "answer": "Bournda",
+   "tier": 4
+  },
+  {
+   "answer": "Gundabooka",
+   "tier": 4
+  },
+  {
+   "answer": "Toorale",
+   "tier": 4
+  },
+  {
+   "answer": "Paroo-Darling",
+   "tier": 4
+  },
+  {
+   "answer": "Canunda",
+   "tier": 4
+  },
+  {
+   "answer": "Onkaparinga River",
+   "tier": 4
+  },
+  {
+   "answer": "Lesueur",
+   "tier": 4
+  },
+  {
+   "answer": "Shannon",
+   "tier": 4
+  },
+  {
+   "answer": "Beedelup",
+   "tier": 4
+  },
+  {
+   "answer": "Serpentine",
+   "tier": 4
+  },
+  {
+   "answer": "Avon Valley",
+   "tier": 4
+  },
+  {
+   "answer": "Greater Bendigo",
+   "tier": 4
+  },
+  {
+   "answer": "Chiltern-Mt Pilot",
+   "tier": 4
+  },
+  {
+   "answer": "Lake Eildon",
+   "tier": 4
+  },
+  {
+   "answer": "Strzelecki",
+   "tier": 4
+  },
+  {
+   "answer": "Savage River",
+   "tier": 4
+  },
+  {
+   "answer": "Kent Group",
+   "tier": 4
+  },
+  {
+   "answer": "Pulu Keeling",
+   "tier": 6,
+   "lore": "Australia's only national park on a coral atoll, North Keeling Island in the Cocos Islands. The cruiser Emden was run aground on its reef in 1914."
+  },
+  {
+   "answer": "Garig Gunak Barlu",
+   "aliases": [
+    "Cobourg"
+   ],
+   "tier": 6,
+   "lore": "A park on the Cobourg Peninsula in Arnhem Land, owned by its Aboriginal people. It holds the ruins of Victoria, a failed British settlement of the 1840s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "National park",
+   "aliases": [
+    "Park",
+    "Bush",
+    "Outback",
+    "Rainforest",
+    "Great Barrier Reef"
+   ],
+   "reason": "Which national park? The deep wants a name."
+  },
+  {
+   "answer": "Yellowstone",
+   "aliases": [
+    "Yosemite",
+    "Grand Canyon",
+    "Banff",
+    "Fiordland",
+    "Kruger",
+    "Serengeti"
+   ],
+   "reason": "A national park, but not in Australia."
+  },
+  {
+   "answer": "Centennial Park",
+   "aliases": [
+    "Kings Park",
+    "Hyde Park",
+    "Royal Botanic Garden",
+    "Tidbinbilla"
+   ],
+   "reason": "A city park, garden or reserve, not a national park."
+  }
+ ],
+ "section": "Australia"
+}

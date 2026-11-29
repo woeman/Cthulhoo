@@ -1,0 +1,956 @@
+{
+ "id": "history-palaces",
+ "text": "Name a famous palace.",
+ "category": "history",
+ "flavor": "Gilded halls, mirrored ballrooms, a thousand rooms and a thousand secrets. Some corridors lead underwater.",
+ "rules": "Any real royal, imperial, presidential or noble palace, past or present, by its usual name.",
+ "answers": [
+  {
+   "answer": "Buckingham Palace",
+   "aliases": [
+    "Buck House",
+    "Buckingham"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Versailles",
+   "aliases": [
+    "Palace of Versailles",
+    "Château de Versailles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Forbidden City",
+   "aliases": [
+    "Palace Museum",
+    "Imperial Palace Beijing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kensington Palace",
+   "aliases": [
+    "Kensington"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Windsor Castle",
+   "aliases": [
+    "Windsor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kremlin",
+   "aliases": [
+    "Grand Kremlin Palace",
+    "Moscow Kremlin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alhambra",
+   "tier": 1
+  },
+  {
+   "answer": "Hampton Court",
+   "aliases": [
+    "Hampton Court Palace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Louvre",
+   "aliases": [
+    "Louvre Palace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "White House",
+   "tier": 1
+  },
+  {
+   "answer": "Schönbrunn",
+   "aliases": [
+    "Schoenbrunn",
+    "Schönbrunn Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hofburg",
+   "tier": 2
+  },
+  {
+   "answer": "Belvedere",
+   "aliases": [
+    "Belvedere Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winter Palace",
+   "aliases": [
+    "Hermitage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peterhof",
+   "aliases": [
+    "Peterhof Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catherine Palace",
+   "aliases": [
+    "Amber Room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neuschwanstein",
+   "tier": 2
+  },
+  {
+   "answer": "Sanssouci",
+   "tier": 2
+  },
+  {
+   "answer": "Charlottenburg",
+   "aliases": [
+    "Charlottenburg Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Linderhof",
+   "tier": 2
+  },
+  {
+   "answer": "Nymphenburg",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Palace of Madrid",
+   "aliases": [
+    "Palacio Real",
+    "Madrid Royal Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pena Palace",
+   "aliases": [
+    "Palácio da Pena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topkapı",
+   "aliases": [
+    "Topkapi Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolmabahçe",
+   "tier": 2
+  },
+  {
+   "answer": "Doge's Palace",
+   "aliases": [
+    "Palazzo Ducale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palazzo Pitti",
+   "aliases": [
+    "Pitti Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palazzo Vecchio",
+   "tier": 2
+  },
+  {
+   "answer": "Caserta",
+   "aliases": [
+    "Royal Palace of Caserta",
+    "Reggia di Caserta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palace of Westminster",
+   "aliases": [
+    "Houses of Parliament"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holyrood",
+   "aliases": [
+    "Palace of Holyroodhouse",
+    "Holyroodhouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blenheim",
+   "aliases": [
+    "Blenheim Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St James's Palace",
+   "aliases": [
+    "St James Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandringham",
+   "tier": 2
+  },
+  {
+   "answer": "Balmoral",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Pavilion",
+   "aliases": [
+    "Brighton Pavilion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potala Palace",
+   "aliases": [
+    "Potala"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Palace",
+   "aliases": [
+    "Grand Palace Bangkok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tokyo Imperial Palace",
+   "aliases": [
+    "Imperial Palace Tokyo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gyeongbokgung",
+   "tier": 2
+  },
+  {
+   "answer": "Mysore Palace",
+   "tier": 2
+  },
+  {
+   "answer": "Hawa Mahal",
+   "aliases": [
+    "Palace of the Winds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "City Palace",
+   "aliases": [
+    "City Palace Jaipur",
+    "City Palace Udaipur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lake Palace",
+   "aliases": [
+    "Jag Niwas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rashtrapati Bhavan",
+   "tier": 2
+  },
+  {
+   "answer": "Palace of Knossos",
+   "aliases": [
+    "Knossos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diocletian's Palace",
+   "tier": 2
+  },
+  {
+   "answer": "Palatine",
+   "aliases": [
+    "Palatine Hill",
+    "Domus Aurea",
+    "Golden House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Government House Sydney",
+   "aliases": [
+    "Government House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Admiralty House",
+   "tier": 3
+  },
+  {
+   "answer": "Kirribilli House",
+   "tier": 3
+  },
+  {
+   "answer": "The Lodge",
+   "tier": 3
+  },
+  {
+   "answer": "Clarence House",
+   "tier": 3
+  },
+  {
+   "answer": "Kew Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Eltham Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Greenwich Palace",
+   "aliases": [
+    "Palace of Placentia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whitehall Palace",
+   "aliases": [
+    "Palace of Whitehall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nonsuch Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Lambeth Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Fulham Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Osborne House",
+   "tier": 3
+  },
+  {
+   "answer": "Linlithgow Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Falkland Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Scone Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Dunfermline Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Hillsborough Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Élysée Palace",
+   "aliases": [
+    "Élysée"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fontainebleau",
+   "aliases": [
+    "Palace of Fontainebleau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuileries",
+   "aliases": [
+    "Tuileries Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palais-Royal",
+   "tier": 3
+  },
+  {
+   "answer": "Luxembourg Palace",
+   "aliases": [
+    "Palais du Luxembourg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palais des Papes",
+   "aliases": [
+    "Palace of the Popes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Trianon",
+   "tier": 3
+  },
+  {
+   "answer": "Petit Trianon",
+   "tier": 3
+  },
+  {
+   "answer": "Chambord",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Chantilly",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Brussels",
+   "tier": 3
+  },
+  {
+   "answer": "Laeken",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Amsterdam",
+   "aliases": [
+    "Paleis op de Dam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Het Loo",
+   "aliases": [
+    "Paleis Het Loo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huis ten Bosch",
+   "tier": 3
+  },
+  {
+   "answer": "Amalienborg",
+   "tier": 3
+  },
+  {
+   "answer": "Christiansborg",
+   "tier": 3
+  },
+  {
+   "answer": "Frederiksborg",
+   "tier": 3
+  },
+  {
+   "answer": "Rosenborg",
+   "tier": 3
+  },
+  {
+   "answer": "Drottningholm",
+   "tier": 3
+  },
+  {
+   "answer": "Stockholm Palace",
+   "aliases": [
+    "Royal Palace Stockholm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace Oslo",
+   "tier": 3
+  },
+  {
+   "answer": "Wilanów",
+   "tier": 3
+  },
+  {
+   "answer": "Łazienki",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Castle Warsaw",
+   "tier": 3
+  },
+  {
+   "answer": "Prague Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Buda Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Gödöllő",
+   "tier": 3
+  },
+  {
+   "answer": "Esterházy Palace",
+   "aliases": [
+    "Esterhazy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peleș",
+   "tier": 3
+  },
+  {
+   "answer": "Palace of the Parliament",
+   "aliases": [
+    "House of the People",
+    "Ceausescu Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Livadia Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Vorontsov Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Pavlovsk",
+   "tier": 3
+  },
+  {
+   "answer": "Zwinger",
+   "tier": 3
+  },
+  {
+   "answer": "Würzburg Residence",
+   "aliases": [
+    "Residenz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Munich Residenz",
+   "tier": 3
+  },
+  {
+   "answer": "Herrenchiemsee",
+   "tier": 3
+  },
+  {
+   "answer": "Mirabell",
+   "tier": 3
+  },
+  {
+   "answer": "Escorial",
+   "aliases": [
+    "El Escorial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aranjuez",
+   "aliases": [
+    "Royal Palace of Aranjuez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Granja",
+   "tier": 3
+  },
+  {
+   "answer": "Alcázar of Seville",
+   "aliases": [
+    "Real Alcázar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aljafería",
+   "tier": 3
+  },
+  {
+   "answer": "Queluz",
+   "tier": 3
+  },
+  {
+   "answer": "Mafra",
+   "aliases": [
+    "Mafra Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sintra National Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Quirinal",
+   "aliases": [
+    "Quirinale",
+    "Quirinal Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Farnese",
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Barberini",
+   "tier": 3
+  },
+  {
+   "answer": "Villa d'Este",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Naples",
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo dei Normanni",
+   "aliases": [
+    "Norman Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reggia di Venaria",
+   "aliases": [
+    "Venaria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Te",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Master's Palace",
+   "aliases": [
+    "Palace of the Grand Masters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achilleion",
+   "tier": 3
+  },
+  {
+   "answer": "Beylerbeyi",
+   "tier": 3
+  },
+  {
+   "answer": "Çırağan",
+   "tier": 3
+  },
+  {
+   "answer": "Ishak Pasha Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Golestan Palace",
+   "aliases": [
+    "Golestan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ali Qapu",
+   "tier": 3
+  },
+  {
+   "answer": "Persepolis",
+   "tier": 3
+  },
+  {
+   "answer": "Palace of the Shirvanshahs",
+   "tier": 3
+  },
+  {
+   "answer": "Azm Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Beiteddine",
+   "tier": 3
+  },
+  {
+   "answer": "Abdeen Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Montaza Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Bahia Palace",
+   "tier": 3
+  },
+  {
+   "answer": "El Badi",
+   "aliases": [
+    "Badi Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Summer Palace",
+   "aliases": [
+    "Yiheyuan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Summer Palace",
+   "aliases": [
+    "Yuanmingyuan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mukden Palace",
+   "aliases": [
+    "Shenyang Imperial Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Changdeokgung",
+   "tier": 3
+  },
+  {
+   "answer": "Kyoto Imperial Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Katsura Imperial Villa",
+   "aliases": [
+    "Katsura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shuri Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Malacañang",
+   "aliases": [
+    "Malacañang Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Istana Nurul Iman",
+   "tier": 3
+  },
+  {
+   "answer": "Istana Negara",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace Phnom Penh",
+   "tier": 3
+  },
+  {
+   "answer": "Mandalay Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Amber Palace",
+   "aliases": [
+    "Amer Fort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umaid Bhawan",
+   "tier": 3
+  },
+  {
+   "answer": "Red Fort",
+   "tier": 3
+  },
+  {
+   "answer": "Falaknuma",
+   "aliases": [
+    "Falaknuma Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Narayanhiti",
+   "tier": 3
+  },
+  {
+   "answer": "Iolani Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Rideau Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Casa Rosada",
+   "tier": 3
+  },
+  {
+   "answer": "Palácio da Alvorada",
+   "aliases": [
+    "Alvorada Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palácio do Planalto",
+   "aliases": [
+    "Planalto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Moneda",
+   "aliases": [
+    "Palacio de La Moneda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chapultepec Castle",
+   "tier": 3
+  },
+  {
+   "answer": "National Palace Mexico",
+   "aliases": [
+    "Palacio Nacional"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palacio de Bellas Artes",
+   "aliases": [
+    "Bellas Artes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hearst Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Ctesiphon",
+   "aliases": [
+    "Taq Kasra",
+    "Arch of Ctesiphon"
+   ],
+   "tier": 6,
+   "lore": "The Sasanian palace near Baghdad whose great brick arch, built in the 500s, is still among the widest unreinforced brick vaults on Earth."
+  },
+  {
+   "answer": "Fishbourne",
+   "aliases": [
+    "Fishbourne Roman Palace"
+   ],
+   "tier": 6,
+   "lore": "The largest Roman house found in Britain, in Sussex, built around AD 75. Its floors still hold some of the finest mosaics in the country."
+  },
+  {
+   "answer": "Crystal Palace",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A palace in name only, a great hall or a casino. The deep lets it in anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Alexandra Palace",
+   "tier": 3,
+   "aliases": [
+    "Ally Pally"
+   ],
+   "lenient": [
+    {
+     "line": "A palace in name only, a great hall or a casino. The deep lets it in anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Caesars Palace",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A palace in name only, a great hall or a casino. The deep lets it in anyway."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Palace",
+   "aliases": [
+    "Castle",
+    "Mansion",
+    "Manor",
+    "Château",
+    "Throne room",
+    "Crown"
+   ],
+   "reason": "Which palace? The deep wants a name."
+  },
+  {
+   "answer": "Cinderella's Castle",
+   "aliases": [
+    "Arendelle",
+    "Hogwarts",
+    "Emerald City"
+   ],
+   "reason": "A palace from story. Which real one?"
+  }
+ ],
+ "section": "World"
+}

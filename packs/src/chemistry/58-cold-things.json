@@ -1,0 +1,849 @@
+{
+ "id": "chemistry-cold-things",
+ "text": "Name something that is cold.",
+ "category": "misc",
+ "flavor": "The deeper you go, the colder it gets. Name what chills you before the trench does.",
+ "rules": "Anything that is cold, keeps things cold, or is a cold place, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Ice cube",
+    "Ice cubes",
+    "Ise"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snow",
+   "aliases": [
+    "Snowflake",
+    "Snowflakes",
+    "Snowball",
+    "Snowballs",
+    "Sno"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Icecreem",
+    "Ice creme",
+    "Gelato",
+    "Soft serve"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Refrigerator",
+    "Refridgerator",
+    "Frige",
+    "Frig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Freezer",
+   "aliases": [
+    "Deep freezer",
+    "Chest freezer",
+    "Freezer box"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Winter",
+   "aliases": [
+    "Wintertime"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snowman",
+   "aliases": [
+    "Snowmen",
+    "Frosty the Snowman",
+    "Frosty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice block",
+   "aliases": [
+    "Icy pole",
+    "Ice lolly",
+    "Popsicle",
+    "Paddle pop",
+    "Ice pop",
+    "Zooper Dooper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Pengiun",
+    "Pengwin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antarctica",
+   "aliases": [
+    "South Pole",
+    "Antartica",
+    "Antarctic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "North Pole",
+   "aliases": [
+    "Arctic",
+    "Artic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Polar bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iceberg",
+   "aliases": [
+    "Icebergs",
+    "Glacier",
+    "Glaciers",
+    "Ice shelf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icicle",
+   "aliases": [
+    "Icicles",
+    "Icecicle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frost",
+   "aliases": [
+    "Frosty morning",
+    "Frosty grass",
+    "Jack Frost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hail",
+   "aliases": [
+    "Hailstones",
+    "Hailstone",
+    "Sleet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Igloo",
+   "aliases": [
+    "Igloos",
+    "Iglu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elsa",
+   "aliases": [
+    "Frozen",
+    "Olaf",
+    "Anna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Esky",
+   "aliases": [
+    "Cooler",
+    "Ice box",
+    "Chilly bin",
+    "Ice pack",
+    "Ice packs",
+    "Cool box",
+    "Freezer brick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slushie",
+   "aliases": [
+    "Slushy",
+    "Slurpee",
+    "Frozen Coke",
+    "Slush puppy",
+    "Thickshake",
+    "Milkshake",
+    "Smoothie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold drink",
+   "aliases": [
+    "Cold water",
+    "Iced water",
+    "Ice water",
+    "Iced tea",
+    "Iced coffee",
+    "Cold milk",
+    "Ice cold drink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frozen peas",
+   "aliases": [
+    "Frozen food",
+    "Frozen chips",
+    "Frozen pizza",
+    "Ice cream cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow cone",
+   "aliases": [
+    "Shaved ice",
+    "Bingsu",
+    "Granita",
+    "Sorbet",
+    "Frozen yoghurt",
+    "Froyo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air conditioner",
+   "aliases": [
+    "Air con",
+    "Air conditioning",
+    "AC",
+    "Fan",
+    "Cooler fan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold shower",
+   "aliases": [
+    "Cold bath",
+    "Ice bath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocean",
+   "aliases": [
+    "Sea",
+    "Cold sea",
+    "Cold water swim",
+    "Beach in winter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain",
+   "aliases": [
+    "Mountains",
+    "Snowy mountains",
+    "Mountain top",
+    "Snow fields",
+    "Ski slopes",
+    "Ski field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind",
+   "aliases": [
+    "Cold wind",
+    "Breeze",
+    "Blizzard",
+    "Snowstorm",
+    "Cold front",
+    "Southerly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rain",
+   "aliases": [
+    "Cold rain",
+    "Rainy day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night",
+   "aliases": [
+    "Night time",
+    "Cold night",
+    "Morning",
+    "Early morning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold hands",
+   "tier": 2,
+   "aliases": [
+    "Cold fingers"
+   ]
+  },
+  {
+   "answer": "Cold feet",
+   "tier": 2,
+   "aliases": [
+    "Cold toes"
+   ]
+  },
+  {
+   "answer": "Cold nose",
+   "tier": 2
+  },
+  {
+   "answer": "Runny nose",
+   "tier": 2
+  },
+  {
+   "answer": "A cold",
+   "aliases": [
+    "Common cold",
+    "Flu",
+    "Sniffles",
+    "Chills",
+    "Shivers",
+    "Shivering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seal",
+   "tier": 2,
+   "aliases": [
+    "Seals"
+   ]
+  },
+  {
+   "answer": "Walrus",
+   "tier": 2
+  },
+  {
+   "answer": "Arctic fox",
+   "tier": 2
+  },
+  {
+   "answer": "Snowy owl",
+   "tier": 2
+  },
+  {
+   "answer": "Narwhal",
+   "tier": 2
+  },
+  {
+   "answer": "Orca",
+   "tier": 2,
+   "aliases": [
+    "Killer whale"
+   ]
+  },
+  {
+   "answer": "Reindeer",
+   "tier": 2
+  },
+  {
+   "answer": "Husky",
+   "tier": 2,
+   "aliases": [
+    "Huskies"
+   ]
+  },
+  {
+   "answer": "Yak",
+   "tier": 2
+  },
+  {
+   "answer": "Snow leopard",
+   "tier": 2
+  },
+  {
+   "answer": "Beluga",
+   "tier": 2,
+   "aliases": [
+    "Beluga whale"
+   ]
+  },
+  {
+   "answer": "Musk ox",
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Lizard",
+    "Cold-blooded animals",
+    "Reptile",
+    "Frog",
+    "Fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice rink",
+   "aliases": [
+    "Ice skating rink",
+    "Ice skating",
+    "Ice skates",
+    "Skating rink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ski",
+   "tier": 2,
+   "aliases": [
+    "Skis",
+    "Skiing"
+   ]
+  },
+  {
+   "answer": "Snowboard",
+   "tier": 2,
+   "aliases": [
+    "Snowboarding"
+   ]
+  },
+  {
+   "answer": "Sled",
+   "tier": 2,
+   "aliases": [
+    "Sledge",
+    "Toboggan"
+   ]
+  },
+  {
+   "answer": "Metal",
+   "aliases": [
+    "Metal pole",
+    "Spoon",
+    "Cold spoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frosty window",
+   "aliases": [
+    "Window",
+    "Glass window",
+    "Car windscreen",
+    "Frosted windscreen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiles",
+   "aliases": [
+    "Bathroom floor",
+    "Kitchen floor",
+    "Cold floor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet seat",
+   "aliases": [
+    "Cold toilet seat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Cold side of the pillow",
+    "Other side of the pillow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ghosts",
+    "Cold spot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Pluto",
+    "Space",
+    "Outer space",
+    "Neptune",
+    "Uranus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold weather",
+   "aliases": [
+    "Weather",
+    "Cold day",
+    "Chilly day",
+    "Freezing",
+    "Freezing cold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canada",
+   "aliases": [
+    "Alaska",
+    "Russia",
+    "Siberia",
+    "Greenland",
+    "Iceland",
+    "Norway",
+    "Finland",
+    "Lapland",
+    "Tasmania",
+    "Antarctic stations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lettuce",
+   "aliases": [
+    "Cucumber",
+    "Salad",
+    "Watermelon",
+    "Grapes",
+    "Frozen grapes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yoghurt",
+   "aliases": [
+    "Yogurt",
+    "Milk",
+    "Butter",
+    "Cheese",
+    "Jelly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gazpacho",
+   "aliases": [
+    "Cold soup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold pizza",
+   "aliases": [
+    "Leftovers",
+    "Cold chips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mint",
+   "aliases": [
+    "Peppermint",
+    "Minty",
+    "Toothpaste",
+    "Mints",
+    "Chewing gum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold compress",
+   "aliases": [
+    "Cold pack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dry ice",
+   "tier": 2
+  },
+  {
+   "answer": "Frozen lake",
+   "aliases": [
+    "Frozen pond",
+    "Frozen river",
+    "Ice sheet",
+    "Permafrost",
+    "Tundra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yeti",
+   "aliases": [
+    "Abominable snowman",
+    "Bigfoot in the snow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow globe",
+   "tier": 2
+  },
+  {
+   "answer": "Beanie",
+   "aliases": [
+    "Gloves",
+    "Scarf",
+    "Mittens",
+    "Winter coat",
+    "Puffer jacket",
+    "Earmuffs",
+    "Ugg boots",
+    "Uggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liquid nitrogen",
+   "tier": 3
+  },
+  {
+   "answer": "Cryogenics",
+   "tier": 3
+  },
+  {
+   "answer": "Absolute zero",
+   "tier": 3
+  },
+  {
+   "answer": "Kelvin",
+   "tier": 3
+  },
+  {
+   "answer": "Vostok",
+   "tier": 3,
+   "aliases": [
+    "Vostok Station"
+   ]
+  },
+  {
+   "answer": "Oymyakon",
+   "tier": 3
+  },
+  {
+   "answer": "Yakutsk",
+   "tier": 3
+  },
+  {
+   "answer": "Dome A",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Everest",
+   "tier": 3
+  },
+  {
+   "answer": "Everest",
+   "tier": 3
+  },
+  {
+   "answer": "K2",
+   "tier": 3
+  },
+  {
+   "answer": "Denali",
+   "tier": 3
+  },
+  {
+   "answer": "Thredbo",
+   "tier": 3
+  },
+  {
+   "answer": "Perisher",
+   "tier": 3
+  },
+  {
+   "answer": "Falls Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Buller",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Hotham",
+   "tier": 3
+  },
+  {
+   "answer": "Charlotte Pass",
+   "tier": 3
+  },
+  {
+   "answer": "Emperor penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard seal",
+   "tier": 3
+  },
+  {
+   "answer": "Weddell seal",
+   "tier": 3
+  },
+  {
+   "answer": "Krill",
+   "tier": 3
+  },
+  {
+   "answer": "Icefish",
+   "tier": 3
+  },
+  {
+   "answer": "Arctic tern",
+   "tier": 3
+  },
+  {
+   "answer": "Ptarmigan",
+   "tier": 3
+  },
+  {
+   "answer": "Lemming",
+   "tier": 3
+  },
+  {
+   "answer": "Wind chill",
+   "tier": 3
+  },
+  {
+   "answer": "Cold snap",
+   "tier": 3
+  },
+  {
+   "answer": "Polar vortex",
+   "tier": 3
+  },
+  {
+   "answer": "Black ice",
+   "tier": 3
+  },
+  {
+   "answer": "Brain freeze",
+   "tier": 3
+  },
+  {
+   "answer": "Frostbite",
+   "tier": 3
+  },
+  {
+   "answer": "Hypothermia",
+   "tier": 3
+  },
+  {
+   "answer": "Ice hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Ice palace",
+   "tier": 3
+  },
+  {
+   "answer": "Ice sculpture",
+   "tier": 3
+  },
+  {
+   "answer": "Cold storage",
+   "tier": 3,
+   "aliases": [
+    "Cold room"
+   ]
+  },
+  {
+   "answer": "Cool room",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Freeze",
+   "tier": 3
+  },
+  {
+   "answer": "Iceman",
+   "tier": 3
+  },
+  {
+   "answer": "Frozone",
+   "tier": 3
+  },
+  {
+   "answer": "Sub-Zero",
+   "tier": 3
+  },
+  {
+   "answer": "White Witch",
+   "tier": 3
+  },
+  {
+   "answer": "Snow Queen",
+   "tier": 3
+  },
+  {
+   "answer": "Ice King",
+   "tier": 3
+  },
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Comets",
+    "Kuiper belt",
+    "Oort cloud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice age",
+   "aliases": [
+    "Woolly mammoth",
+    "Mammoth",
+    "Sabre-tooth tiger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boomerang Nebula",
+   "tier": 6,
+   "lore": "The coldest known natural place in the universe, about minus 272 degrees Celsius, just one degree above absolute zero."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hot",
+   "aliases": [
+    "Warm",
+    "Fire",
+    "Sun",
+    "Summer"
+   ],
+   "reason": "That is the opposite. Name something cold."
+  }
+ ],
+ "section": "States of matter"
+}

@@ -1,0 +1,754 @@
+{
+ "id": "chemistry-hot-things",
+ "text": "Name something that is hot.",
+ "category": "misc",
+ "flavor": "Down in the dark, vents in the seabed spit out boiling water. Name something hot up top.",
+ "rules": "Anything that is hot, makes heat, or is a hot place, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sunshine",
+    "Son"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Fires",
+    "Flames",
+    "Flame",
+    "Campfire",
+    "Bonfire",
+    "Fire place"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oven",
+   "aliases": [
+    "Ovens",
+    "Stove",
+    "Cooktop",
+    "Hotplate",
+    "Stovetop",
+    "Oven tray"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Summer",
+   "aliases": [
+    "Summertime",
+    "Summer day",
+    "Hot day",
+    "Heatwave"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lava",
+   "aliases": [
+    "Volcano",
+    "Volcanoes",
+    "Magma",
+    "Volcanos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Hot coffee",
+    "Cofee",
+    "Cappuccino",
+    "Latte",
+    "Flat white"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Hot tea",
+    "Cup of tea",
+    "Cuppa",
+    "Chai"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hot chocolate",
+   "aliases": [
+    "Hot choc",
+    "Hot chocolat",
+    "Hot cocoa",
+    "Cocoa",
+    "Milo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soup",
+   "aliases": [
+    "Hot soup",
+    "Pumpkin soup",
+    "Chicken soup",
+    "Tomato soup",
+    "Soop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chilli",
+   "aliases": [
+    "Chili",
+    "Chillies",
+    "Chilies",
+    "Hot chilli",
+    "Jalapeno",
+    "Hot sauce",
+    "Sriracha",
+    "Tabasco",
+    "Spicy food"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kettle",
+   "aliases": [
+    "Jug",
+    "Electric kettle",
+    "Boiling water",
+    "Hot water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toaster",
+   "aliases": [
+    "Toast",
+    "Hot toast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microwave",
+   "aliases": [
+    "Microwave oven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heater",
+   "aliases": [
+    "Heaters",
+    "Radiator",
+    "Heat pump",
+    "Fan heater",
+    "Space heater",
+    "Heating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot water bottle",
+   "aliases": [
+    "Heat pack",
+    "Wheat bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric blanket",
+   "aliases": [
+    "Heated blanket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Clothes iron",
+    "Hair straightener",
+    "Straighteners",
+    "Curling iron",
+    "Hair dryer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bath",
+   "aliases": [
+    "Hot bath",
+    "Shower",
+    "Hot shower",
+    "Spa",
+    "Hot tub",
+    "Jacuzzi",
+    "Sauna",
+    "Steam room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot spring",
+   "aliases": [
+    "Hot springs",
+    "Geyser",
+    "Geysers",
+    "Thermal pool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desert",
+   "aliases": [
+    "Deserts",
+    "Sahara",
+    "Outback",
+    "Sand dunes",
+    "Hot sand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Beach in summer",
+    "Sand at the beach",
+    "Hot pavement",
+    "Road",
+    "Footpath",
+    "Car seat",
+    "Seatbelt buckle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Grill",
+    "Barbeque",
+    "Sausage sizzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Hot pizza",
+    "Pizza oven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pie",
+   "aliases": [
+    "Meat pie",
+    "Sausage roll",
+    "Hot pie",
+    "Pastie",
+    "Pasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Hot chips",
+    "French fries",
+    "Fries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curry",
+   "aliases": [
+    "Spicy curry",
+    "Vindaloo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasabi",
+   "aliases": [
+    "Mustard",
+    "Hot mustard",
+    "Horseradish",
+    "Pepper",
+    "Black pepper",
+    "Ginger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noodles",
+   "aliases": [
+    "Ramen",
+    "Two-minute noodles",
+    "Instant noodles",
+    "Pho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porridge",
+   "aliases": [
+    "Oats",
+    "Hot porridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "aliases": [
+    "Fresh popcorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candle",
+   "aliases": [
+    "Candles",
+    "Match",
+    "Matches",
+    "Lighter",
+    "Fireworks",
+    "Sparkler",
+    "Sparklers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Lamp",
+    "Globe",
+    "Heat lamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car engine",
+   "aliases": [
+    "Engine",
+    "Exhaust",
+    "Exhaust pipe",
+    "Car bonnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laptop",
+   "aliases": [
+    "Phone charger",
+    "Computer",
+    "Phone",
+    "Hot phone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fever",
+   "aliases": [
+    "Temperature",
+    "High temperature",
+    "Hot forehead",
+    "Sunburn",
+    "Sunburnt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "tier": 2,
+   "aliases": [
+    "Dragons",
+    "Dragon breath"
+   ]
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 2
+  },
+  {
+   "answer": "Fire-breathing dragon",
+   "tier": 2
+  },
+  {
+   "answer": "Hot sauce bottle",
+   "aliases": [
+    "Salsa",
+    "Peri peri",
+    "Nando's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot dog",
+   "aliases": [
+    "Hot dogs",
+    "Sausage",
+    "Sausages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot cross bun",
+   "aliases": [
+    "Hot cross buns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fried egg",
+   "aliases": [
+    "Frying pan",
+    "Fry pan",
+    "Saucepan",
+    "Pot",
+    "Wok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steam",
+   "aliases": [
+    "Steamy",
+    "Hot steam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mercury",
+   "aliases": [
+    "Venus",
+    "Hottest planet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star",
+   "aliases": [
+    "Stars",
+    "Lightning",
+    "Lightning bolt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blacksmith",
+   "aliases": [
+    "Forge",
+    "Furnace",
+    "Kiln",
+    "Smelter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire engine",
+   "aliases": [
+    "Firefighter",
+    "Firefighters",
+    "Bushfire",
+    "Wildfire",
+    "Forest fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coals",
+   "aliases": [
+    "Hot coals",
+    "Charcoal",
+    "Embers",
+    "Ash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egypt",
+   "aliases": [
+    "Australia",
+    "Darwin",
+    "Africa",
+    "India",
+    "Dubai",
+    "Death Valley",
+    "Arizona",
+    "Mexico",
+    "Spain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jungle",
+   "aliases": [
+    "Rainforest",
+    "Tropics",
+    "Tropical island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot air balloon",
+   "tier": 2
+  },
+  {
+   "answer": "Hot Wheels",
+   "aliases": [
+    "Hot wheels car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gravy",
+   "aliases": [
+    "Custard",
+    "Hot custard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rice",
+   "aliases": [
+    "Fried rice",
+    "Hot rice",
+    "Dumplings",
+    "Bao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jumper",
+   "aliases": [
+    "Hoodie",
+    "Coat",
+    "Puffer jacket",
+    "Wool",
+    "Ugg boots",
+    "Blanket",
+    "Doona",
+    "Duvet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot glue gun",
+   "aliases": [
+    "Glue gun",
+    "Soldering iron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tandoori",
+   "aliases": [
+    "Tandoor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydrothermal vent",
+   "aliases": [
+    "Black smoker",
+    "Deep sea vent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earth's core",
+   "tier": 3,
+   "aliases": [
+    "The core",
+    "Inner core"
+   ]
+  },
+  {
+   "answer": "Mantle",
+   "tier": 3
+  },
+  {
+   "answer": "Molten rock",
+   "tier": 3,
+   "aliases": [
+    "Molten metal"
+   ]
+  },
+  {
+   "answer": "Molten glass",
+   "tier": 3
+  },
+  {
+   "answer": "Carolina Reaper",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost pepper",
+   "tier": 3,
+   "aliases": [
+    "Bhut jolokia"
+   ]
+  },
+  {
+   "answer": "Scotch bonnet",
+   "tier": 3
+  },
+  {
+   "answer": "Habanero",
+   "tier": 3
+  },
+  {
+   "answer": "Bird's eye chilli",
+   "tier": 3
+  },
+  {
+   "answer": "Cayenne",
+   "tier": 3
+  },
+  {
+   "answer": "Kilauea",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Etna",
+   "tier": 3
+  },
+  {
+   "answer": "Vesuvius",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Fuji",
+   "tier": 3
+  },
+  {
+   "answer": "Krakatoa",
+   "tier": 3
+  },
+  {
+   "answer": "Plasma",
+   "tier": 3
+  },
+  {
+   "answer": "Welding torch",
+   "tier": 3,
+   "aliases": [
+    "Welder"
+   ]
+  },
+  {
+   "answer": "Blowtorch",
+   "tier": 3
+  },
+  {
+   "answer": "Bunsen burner",
+   "tier": 3
+  },
+  {
+   "answer": "Marble Bar",
+   "tier": 3
+  },
+  {
+   "answer": "Oodnadatta",
+   "tier": 3
+  },
+  {
+   "answer": "Coober Pedy",
+   "tier": 3
+  },
+  {
+   "answer": "Alice Springs",
+   "tier": 3
+  },
+  {
+   "answer": "Lut Desert",
+   "tier": 3
+  },
+  {
+   "answer": "Furnace Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Solar flare",
+   "tier": 3
+  },
+  {
+   "answer": "Sunspot",
+   "tier": 3
+  },
+  {
+   "answer": "Corona",
+   "tier": 3
+  },
+  {
+   "answer": "Red giant",
+   "tier": 3
+  },
+  {
+   "answer": "Blue giant",
+   "tier": 3
+  },
+  {
+   "answer": "Supernova",
+   "tier": 3
+  },
+  {
+   "answer": "Glass blowing",
+   "tier": 3
+  },
+  {
+   "answer": "Hothouse",
+   "tier": 3,
+   "aliases": [
+    "Greenhouse"
+   ]
+  },
+  {
+   "answer": "Compost heap",
+   "tier": 3
+  },
+  {
+   "answer": "Hot compost",
+   "tier": 3
+  },
+  {
+   "answer": "Human body",
+   "tier": 3,
+   "aliases": [
+    "Body heat"
+   ]
+  },
+  {
+   "answer": "Armpit",
+   "tier": 3
+  },
+  {
+   "answer": "Hot breath",
+   "tier": 3
+  },
+  {
+   "answer": "Thermosphere",
+   "tier": 6,
+   "lore": "A layer of air high above Earth that can reach over 2,000 degrees Celsius, yet it would feel freezing because the air is so thin."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cold",
+   "aliases": [
+    "Ice",
+    "Snow",
+    "Winter",
+    "Freezer"
+   ],
+   "reason": "That is the opposite. Name something hot."
+  }
+ ],
+ "section": "States of matter"
+}

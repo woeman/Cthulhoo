@@ -1,0 +1,1617 @@
+{
+ "id": "history-famous-generals",
+ "text": "Name a famous general or army commander.",
+ "category": "history",
+ "flavor": "Maps on the table, candles low, a decision before dawn. The deep keeps the names of the fallen.",
+ "rules": "Any real general, marshal or land commander from any era, by name or well-known title. Admirals do not count.",
+ "answers": [
+  {
+   "answer": "Napoleon",
+   "aliases": [
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napolean",
+    "Napoleon I"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Julius Caesar",
+   "aliases": [
+    "Caesar",
+    "Julius Ceasar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alexander the Great",
+   "aliases": [
+    "Alexander",
+    "Alexander of Macedon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hannibal",
+   "aliases": [
+    "Hannibal Barca"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "George Washington",
+   "aliases": [
+    "Washington"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duke of Wellington",
+   "aliases": [
+    "Wellington",
+    "Arthur Wellesley",
+    "The Iron Duke"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "George Patton",
+   "aliases": [
+    "Patton",
+    "General Patton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dwight Eisenhower",
+   "aliases": [
+    "Eisenhower",
+    "Ike"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Douglas MacArthur",
+   "aliases": [
+    "MacArthur"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun Tzu",
+   "aliases": [
+    "Sun Zi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "John Monash",
+   "aliases": [
+    "Monash",
+    "Sir John Monash"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Robert E. Lee",
+   "aliases": [
+    "Robert Lee",
+    "General Lee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ulysses S. Grant",
+   "aliases": [
+    "Ulysses Grant",
+    "General Grant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stonewall Jackson",
+   "aliases": [
+    "Thomas Jackson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Tecumseh Sherman",
+   "aliases": [
+    "Sherman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Erwin Rommel",
+   "aliases": [
+    "Rommel",
+    "Desert Fox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bernard Montgomery",
+   "aliases": [
+    "Montgomery",
+    "Monty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgy Zhukov",
+   "aliases": [
+    "Zhukov",
+    "Georgi Zhukov"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Genghis Khan",
+   "aliases": [
+    "Chinggis Khan",
+    "Temujin",
+    "Ghengis Khan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Attila",
+   "aliases": [
+    "Attila the Hun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saladin",
+   "aliases": [
+    "Salah ad-Din",
+    "Salahuddin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charlemagne",
+   "tier": 2
+  },
+  {
+   "answer": "William the Conqueror",
+   "aliases": [
+    "William I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joan of Arc",
+   "aliases": [
+    "Jeanne d'Arc",
+    "Saint Joan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scipio Africanus",
+   "aliases": [
+    "Scipio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spartacus",
+   "tier": 2
+  },
+  {
+   "answer": "Mark Antony",
+   "aliases": [
+    "Marc Antony",
+    "Antony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pompey",
+   "aliases": [
+    "Pompey the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leonidas",
+   "aliases": [
+    "King Leonidas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xerxes",
+   "tier": 2
+  },
+  {
+   "answer": "Cyrus the Great",
+   "aliases": [
+    "Cyrus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ramesses II",
+   "aliases": [
+    "Ramses II",
+    "Ramesses the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles de Gaulle",
+   "aliases": [
+    "De Gaulle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferdinand Foch",
+   "aliases": [
+    "Foch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Douglas Haig",
+   "aliases": [
+    "Haig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitchener",
+   "aliases": [
+    "Lord Kitchener",
+    "Herbert Kitchener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colin Powell",
+   "aliases": [
+    "Powell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norman Schwarzkopf",
+   "aliases": [
+    "Stormy Norman",
+    "Schwarzkopf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Omar Bradley",
+   "aliases": [
+    "Bradley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Custer",
+   "aliases": [
+    "Custer",
+    "George Armstrong Custer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simón Bolívar",
+   "aliases": [
+    "Bolivar",
+    "El Libertador"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "José de San Martín",
+   "aliases": [
+    "San Martin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giuseppe Garibaldi",
+   "aliases": [
+    "Garibaldi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oliver Cromwell",
+   "aliases": [
+    "Cromwell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vo Nguyen Giap",
+   "aliases": [
+    "Giap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tokugawa Ieyasu",
+   "aliases": [
+    "Ieyasu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oda Nobunaga",
+   "aliases": [
+    "Nobunaga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toyotomi Hideyoshi",
+   "aliases": [
+    "Hideyoshi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaka Zulu",
+   "aliases": [
+    "Shaka",
+    "Chaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crazy Horse",
+   "tier": 2
+  },
+  {
+   "answer": "Sitting Bull",
+   "tier": 2
+  },
+  {
+   "answer": "Geronimo",
+   "tier": 2
+  },
+  {
+   "answer": "Harry Chauvel",
+   "aliases": [
+    "Chauvel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Cosgrove",
+   "aliases": [
+    "Cosgrove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Blamey",
+   "aliases": [
+    "Blamey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pompey Elliott",
+   "aliases": [
+    "Harold Elliott"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belisarius",
+   "tier": 3
+  },
+  {
+   "answer": "Khalid ibn al-Walid",
+   "aliases": [
+    "Khalid ibn Walid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tariq ibn Ziyad",
+   "aliases": [
+    "Tariq"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timur",
+   "aliases": [
+    "Tamerlane",
+    "Tamburlaine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Subutai",
+   "aliases": [
+    "Subotai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kublai Khan",
+   "tier": 3
+  },
+  {
+   "answer": "Baybars",
+   "tier": 3
+  },
+  {
+   "answer": "El Cid",
+   "aliases": [
+    "Rodrigo Díaz de Vivar",
+    "Rodrigo Diaz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Martel",
+   "tier": 3
+  },
+  {
+   "answer": "Richard the Lionheart",
+   "aliases": [
+    "Richard I",
+    "Lionheart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward the Black Prince",
+   "aliases": [
+    "Black Prince"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry V",
+   "tier": 3
+  },
+  {
+   "answer": "Robert the Bruce",
+   "aliases": [
+    "Robert Bruce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Wallace",
+   "aliases": [
+    "Wallace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owain Glyndŵr",
+   "aliases": [
+    "Owen Glendower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boudica",
+   "aliases": [
+    "Boadicea",
+    "Boudicca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vercingetorix",
+   "tier": 3
+  },
+  {
+   "answer": "Arminius",
+   "aliases": [
+    "Hermann"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marius",
+   "aliases": [
+    "Gaius Marius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sulla",
+   "tier": 3
+  },
+  {
+   "answer": "Agrippa",
+   "aliases": [
+    "Marcus Agrippa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Germanicus",
+   "tier": 3
+  },
+  {
+   "answer": "Trajan",
+   "tier": 3
+  },
+  {
+   "answer": "Epaminondas",
+   "tier": 3
+  },
+  {
+   "answer": "Themistocles",
+   "tier": 3
+  },
+  {
+   "answer": "Miltiades",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrrhus",
+   "aliases": [
+    "Pyrrhus of Epirus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip II of Macedon",
+   "aliases": [
+    "Philip II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamilcar Barca",
+   "aliases": [
+    "Hamilcar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hasdrubal",
+   "tier": 3
+  },
+  {
+   "answer": "Fabius Maximus",
+   "aliases": [
+    "Fabius",
+    "Cunctator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thutmose III",
+   "tier": 3
+  },
+  {
+   "answer": "Sargon of Akkad",
+   "aliases": [
+    "Sargon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashurbanipal",
+   "tier": 3
+  },
+  {
+   "answer": "Nebuchadnezzar",
+   "tier": 3
+  },
+  {
+   "answer": "Chandragupta Maurya",
+   "aliases": [
+    "Chandragupta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashoka",
+   "aliases": [
+    "Asoka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Babur",
+   "tier": 3
+  },
+  {
+   "answer": "Akbar",
+   "tier": 3
+  },
+  {
+   "answer": "Shivaji",
+   "tier": 3
+  },
+  {
+   "answer": "Ranjit Singh",
+   "tier": 3
+  },
+  {
+   "answer": "Tipu Sultan",
+   "tier": 3
+  },
+  {
+   "answer": "Bai Qi",
+   "tier": 3
+  },
+  {
+   "answer": "Han Xin",
+   "tier": 3
+  },
+  {
+   "answer": "Cao Cao",
+   "tier": 3
+  },
+  {
+   "answer": "Zhuge Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Guan Yu",
+   "tier": 3
+  },
+  {
+   "answer": "Yue Fei",
+   "tier": 3
+  },
+  {
+   "answer": "Qi Jiguang",
+   "tier": 3
+  },
+  {
+   "answer": "Zhu De",
+   "tier": 3
+  },
+  {
+   "answer": "Lin Biao",
+   "tier": 3
+  },
+  {
+   "answer": "Takeda Shingen",
+   "tier": 3
+  },
+  {
+   "answer": "Uesugi Kenshin",
+   "tier": 3
+  },
+  {
+   "answer": "Minamoto no Yoshitsune",
+   "aliases": [
+    "Yoshitsune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomoyuki Yamashita",
+   "aliases": [
+    "Yamashita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gustavus Adolphus",
+   "tier": 3
+  },
+  {
+   "answer": "Wallenstein",
+   "aliases": [
+    "Albrecht von Wallenstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tilly",
+   "aliases": [
+    "Count Tilly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turenne",
+   "tier": 3
+  },
+  {
+   "answer": "Condé",
+   "aliases": [
+    "Great Condé"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vauban",
+   "tier": 3
+  },
+  {
+   "answer": "Marlborough",
+   "aliases": [
+    "Duke of Marlborough",
+    "John Churchill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prince Eugene",
+   "aliases": [
+    "Eugene of Savoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frederick the Great",
+   "aliases": [
+    "Frederick II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Suvorov",
+   "aliases": [
+    "Suvorov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mikhail Kutuzov",
+   "aliases": [
+    "Kutuzov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blücher",
+   "tier": 3
+  },
+  {
+   "answer": "Michel Ney",
+   "aliases": [
+    "Marshal Ney",
+    "Ney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joachim Murat",
+   "aliases": [
+    "Murat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Louis-Nicolas Davout",
+   "aliases": [
+    "Davout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jean Lannes",
+   "aliases": [
+    "Lannes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archduke Charles",
+   "tier": 3
+  },
+  {
+   "answer": "Carl von Clausewitz",
+   "aliases": [
+    "Clausewitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helmuth von Moltke",
+   "aliases": [
+    "Moltke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul von Hindenburg",
+   "aliases": [
+    "Hindenburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erich Ludendorff",
+   "aliases": [
+    "Ludendorff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philippe Pétain",
+   "aliases": [
+    "Petain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Joffre",
+   "aliases": [
+    "Joffre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Nivelle",
+   "aliases": [
+    "Nivelle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Pershing",
+   "aliases": [
+    "Pershing",
+    "Black Jack Pershing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allenby",
+   "aliases": [
+    "Edmund Allenby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "T. E. Lawrence",
+   "aliases": [
+    "Lawrence of Arabia"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A colonel, not a general, though he led a desert army of sorts. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Mustafa Kemal Atatürk",
+   "aliases": [
+    "Ataturk",
+    "Mustafa Kemal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Otto Liman von Sanders",
+   "aliases": [
+    "Liman von Sanders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ian Hamilton",
+   "tier": 3
+  },
+  {
+   "answer": "William Birdwood",
+   "aliases": [
+    "Birdwood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brudenell White",
+   "aliases": [
+    "Cyril Brudenell White"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Bridges",
+   "tier": 3
+  },
+  {
+   "answer": "Leslie Morshead",
+   "aliases": [
+    "Morshead",
+    "Ming the Merciless"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Rowell",
+   "tier": 3
+  },
+  {
+   "answer": "George Vasey",
+   "tier": 3
+  },
+  {
+   "answer": "Bernard Freyberg",
+   "aliases": [
+    "Freyberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Currie",
+   "aliases": [
+    "Currie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Slim",
+   "aliases": [
+    "Slim",
+    "Uncle Bill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claude Auchinleck",
+   "aliases": [
+    "Auchinleck",
+    "The Auk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archibald Wavell",
+   "aliases": [
+    "Wavell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harold Alexander",
+   "aliases": [
+    "Alexander of Tunis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orde Wingate",
+   "aliases": [
+    "Wingate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alan Brooke",
+   "tier": 3
+  },
+  {
+   "answer": "Heinz Guderian",
+   "aliases": [
+    "Guderian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erich von Manstein",
+   "aliases": [
+    "Manstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerd von Rundstedt",
+   "aliases": [
+    "Rundstedt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Friedrich Paulus",
+   "aliases": [
+    "Paulus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Model",
+   "aliases": [
+    "Model"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Konstantin Rokossovsky",
+   "aliases": [
+    "Rokossovsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivan Konev",
+   "aliases": [
+    "Konev"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasily Chuikov",
+   "aliases": [
+    "Chuikov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aleksandr Vasilevsky",
+   "aliases": [
+    "Vasilevsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mark Clark",
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Stilwell",
+   "aliases": [
+    "Vinegar Joe",
+    "Stilwell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Ridgway",
+   "aliases": [
+    "Ridgway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jonathan Wainwright",
+   "aliases": [
+    "Wainwright"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claire Chennault",
+   "aliases": [
+    "Chennault"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curtis LeMay",
+   "aliases": [
+    "LeMay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hap Arnold",
+   "aliases": [
+    "Henry Arnold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chiang Kai-shek",
+   "tier": 3
+  },
+  {
+   "answer": "William Westmoreland",
+   "aliases": [
+    "Westmoreland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Creighton Abrams",
+   "aliases": [
+    "Abrams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Petraeus",
+   "aliases": [
+    "Petraeus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stanley McChrystal",
+   "aliases": [
+    "McChrystal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moshe Dayan",
+   "aliases": [
+    "Dayan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ariel Sharon",
+   "tier": 3
+  },
+  {
+   "answer": "Yitzhak Rabin",
+   "tier": 3
+  },
+  {
+   "answer": "Gamal Abdel Nasser",
+   "aliases": [
+    "Nasser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toussaint Louverture",
+   "tier": 3
+  },
+  {
+   "answer": "Bernardo O'Higgins",
+   "aliases": [
+    "O'Higgins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antonio José de Sucre",
+   "aliases": [
+    "Sucre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antonio López de Santa Anna",
+   "aliases": [
+    "Santa Anna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pancho Villa",
+   "tier": 3
+  },
+  {
+   "answer": "Emiliano Zapata",
+   "aliases": [
+    "Zapata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winfield Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Andrew Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Nathanael Greene",
+   "tier": 3
+  },
+  {
+   "answer": "Benedict Arnold",
+   "tier": 3
+  },
+  {
+   "answer": "Lafayette",
+   "aliases": [
+    "Marquis de Lafayette"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cornwallis",
+   "aliases": [
+    "Charles Cornwallis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Wolfe",
+   "aliases": [
+    "Wolfe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montcalm",
+   "tier": 3
+  },
+  {
+   "answer": "Isaac Brock",
+   "aliases": [
+    "Brock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tecumseh",
+   "tier": 3
+  },
+  {
+   "answer": "Philip Sheridan",
+   "aliases": [
+    "Sheridan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George McClellan",
+   "aliases": [
+    "McClellan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Meade",
+   "aliases": [
+    "Meade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Longstreet",
+   "aliases": [
+    "Longstreet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "J.E.B. Stuart",
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Hooker",
+   "aliases": [
+    "Hooker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ambrose Burnside",
+   "aliases": [
+    "Burnside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joshua Chamberlain",
+   "tier": 3
+  },
+  {
+   "answer": "Red Cloud",
+   "tier": 3
+  },
+  {
+   "answer": "Cetshwayo",
+   "tier": 3
+  },
+  {
+   "answer": "Menelik II",
+   "aliases": [
+    "Menelik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samori Ture",
+   "aliases": [
+    "Samory Touré"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yaa Asantewaa",
+   "tier": 3
+  },
+  {
+   "answer": "Rani of Jhansi",
+   "aliases": [
+    "Lakshmibai",
+    "Rani Lakshmibai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Narses",
+   "tier": 4
+  },
+  {
+   "answer": "Aetius",
+   "aliases": [
+    "Flavius Aetius"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stilicho",
+   "tier": 4
+  },
+  {
+   "answer": "Aurelian",
+   "tier": 4
+  },
+  {
+   "answer": "Sertorius",
+   "tier": 4
+  },
+  {
+   "answer": "Lucullus",
+   "tier": 4
+  },
+  {
+   "answer": "Lysander",
+   "tier": 4
+  },
+  {
+   "answer": "Brasidas",
+   "tier": 4
+  },
+  {
+   "answer": "Xenophon",
+   "tier": 4
+  },
+  {
+   "answer": "Iphicrates",
+   "tier": 4
+  },
+  {
+   "answer": "Parmenion",
+   "tier": 4
+  },
+  {
+   "answer": "Seleucus",
+   "aliases": [
+    "Seleucus I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ptolemy I",
+   "aliases": [
+    "Ptolemy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antigonus",
+   "aliases": [
+    "Antigonus One-Eyed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jan Žižka",
+   "tier": 4
+  },
+  {
+   "answer": "John Hunyadi",
+   "aliases": [
+    "Hunyadi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Skanderbeg",
+   "tier": 4
+  },
+  {
+   "answer": "Jan Sobieski",
+   "aliases": [
+    "John III Sobieski",
+    "Sobieski"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bertrand du Guesclin",
+   "aliases": [
+    "du Guesclin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gonzalo de Córdoba",
+   "aliases": [
+    "Gran Capitán"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duke of Alba",
+   "aliases": [
+    "Alba"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hernán Cortés",
+   "aliases": [
+    "Cortes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Francisco Pizarro",
+   "aliases": [
+    "Pizarro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nader Shah",
+   "tier": 4
+  },
+  {
+   "answer": "Zheng Chenggong",
+   "aliases": [
+    "Koxinga"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lachit Borphukan",
+   "tier": 4
+  },
+  {
+   "answer": "Bajirao",
+   "aliases": [
+    "Bajirao I"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tran Hung Dao",
+   "tier": 4
+  },
+  {
+   "answer": "Le Loi",
+   "tier": 4
+  },
+  {
+   "answer": "Eulji Mundeok",
+   "tier": 4
+  },
+  {
+   "answer": "Józef Piłsudski",
+   "aliases": [
+    "Pilsudski"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Carl Gustaf Mannerheim",
+   "aliases": [
+    "Mannerheim"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tadeusz Kościuszko",
+   "tier": 4
+  },
+  {
+   "answer": "Casimir Pulaski",
+   "aliases": [
+    "Pulaski"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Friedrich von Steuben",
+   "aliases": [
+    "von Steuben",
+    "Baron von Steuben"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Horatio Gates",
+   "tier": 4
+  },
+  {
+   "answer": "Daniel Morgan",
+   "tier": 4
+  },
+  {
+   "answer": "Paul von Lettow-Vorbeck",
+   "aliases": [
+    "Lettow-Vorbeck"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henri Guisan",
+   "tier": 4
+  },
+  {
+   "answer": "Philippe Leclerc",
+   "aliases": [
+    "Leclerc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jean de Lattre de Tassigny",
+   "aliases": [
+    "de Lattre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alphonse Juin",
+   "aliases": [
+    "Juin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Władysław Anders",
+   "tier": 4
+  },
+  {
+   "answer": "Fu Hao",
+   "tier": 6,
+   "lore": "A queen and general of China's Shang dynasty around 1200 BC who led armies of thousands. Her untouched tomb was found at Anyang in 1976."
+  },
+  {
+   "answer": "Zenobia",
+   "tier": 6,
+   "lore": "A queen of Palmyra in Syria who led her armies against Rome around AD 270 and took Egypt, before the emperor Aurelian defeated her."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "General",
+   "aliases": [
+    "Commander",
+    "Marshal",
+    "Field marshal",
+    "Colonel",
+    "Captain",
+    "Soldier",
+    "Army"
+   ],
+   "reason": "Which general? The deep wants a name."
+  },
+  {
+   "answer": "Horatio Nelson",
+   "aliases": [
+    "Nelson",
+    "Francis Drake",
+    "Drake",
+    "Isoroku Yamamoto",
+    "Yamamoto",
+    "Chester Nimitz",
+    "Nimitz",
+    "Yi Sun-sin",
+    "Admiral Yi"
+   ],
+   "reason": "An admiral or sea captain. The deep wants a commander on land."
+  },
+  {
+   "answer": "Colonel Sanders",
+   "aliases": [
+    "Major Tom",
+    "General Grievous",
+    "Captain America",
+    "Captain Hook"
+   ],
+   "reason": "A rank in a name, not a real commander."
+  }
+ ],
+ "section": "World"
+}

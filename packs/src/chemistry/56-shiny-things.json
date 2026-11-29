@@ -1,0 +1,1055 @@
+{
+ "id": "chemistry-shiny-things",
+ "text": "Name something that is shiny.",
+ "category": "misc",
+ "flavor": "Glints in the dark draw the diver on: a coin, a buckle, a lure. Not every shiny thing down here is treasure.",
+ "rules": "Anything shiny, glossy, sparkly or gleaming, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Golden",
+    "Gold coin",
+    "Gold coins",
+    "Gold bar",
+    "Gold bars",
+    "Goald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Diamond",
+   "aliases": [
+    "Diamonds",
+    "Dimond",
+    "Diamon",
+    "Diamond ring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silver",
+   "aliases": [
+    "Silverware",
+    "Silver coin",
+    "Sterling silver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Miror",
+    "Looking glass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glitter",
+   "aliases": [
+    "Glitters",
+    "Gliter",
+    "Sparkles",
+    "Sparkle",
+    "Sequins",
+    "Sequin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jewellery",
+   "aliases": [
+    "Jewelry",
+    "Jewels",
+    "Jewel",
+    "Gems",
+    "Gem",
+    "Gemstones",
+    "Jewlery",
+    "Jewelery"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coin",
+   "aliases": [
+    "Coins",
+    "Money",
+    "New coin",
+    "Shiny coin",
+    "Penny",
+    "Pennies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trophy",
+   "aliases": [
+    "Trophies",
+    "Cup",
+    "Gold cup",
+    "Medal",
+    "Medals",
+    "Gold medal",
+    "Silver medal",
+    "Bronze medal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crown",
+   "aliases": [
+    "Crowns",
+    "Tiara",
+    "Tiaras",
+    "Kings crown",
+    "Queen's crown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Star",
+   "aliases": [
+    "Stars",
+    "Twinkle",
+    "Twinkling stars",
+    "Shooting star"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ring",
+   "aliases": [
+    "Rings",
+    "Wedding ring",
+    "Necklace",
+    "Necklaces",
+    "Bracelet",
+    "Bracelets",
+    "Earrings",
+    "Earring",
+    "Chain",
+    "Locket",
+    "Brooch",
+    "Watch",
+    "Watches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treasure",
+   "aliases": [
+    "Treasure chest",
+    "Pirate treasure",
+    "Pirate gold",
+    "Doubloons",
+    "Gold doubloons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crystal",
+   "aliases": [
+    "Crystals",
+    "Quartz",
+    "Amethyst",
+    "Ruby",
+    "Rubies",
+    "Emerald",
+    "Emeralds",
+    "Sapphire",
+    "Sapphires",
+    "Opal",
+    "Opals",
+    "Pearl",
+    "Pearls",
+    "Topaz",
+    "Crystal ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tinsel",
+   "aliases": [
+    "Christmas tinsel",
+    "Bauble",
+    "Baubles",
+    "Christmas baubles",
+    "Christmas lights",
+    "Fairy lights",
+    "Christmas tree star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tin foil",
+   "aliases": [
+    "Foil",
+    "Aluminium foil",
+    "Aluminum foil",
+    "Alfoil",
+    "Chocolate wrapper",
+    "Lolly wrapper",
+    "Shiny wrapper",
+    "Easter egg foil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "New car",
+    "Shiny car",
+    "Polished car",
+    "Sports car",
+    "Car paint",
+    "Hubcap",
+    "Hubcaps",
+    "Chrome",
+    "Chrome rims"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metal",
+   "aliases": [
+    "Steel",
+    "Stainless steel",
+    "Iron",
+    "Copper",
+    "Brass",
+    "Bronze",
+    "Platinum",
+    "Aluminium",
+    "Aluminum",
+    "Tin",
+    "Titanium",
+    "Mercury",
+    "Quicksilver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spoon",
+   "aliases": [
+    "Spoons",
+    "Fork",
+    "Forks",
+    "Knife",
+    "Knives",
+    "Cutlery",
+    "Silver spoon",
+    "Teapot",
+    "Kettle",
+    "Saucepan",
+    "Pots and pans",
+    "Tap",
+    "Taps",
+    "Kitchen sink",
+    "Sink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass",
+   "aliases": [
+    "Glasses",
+    "Wine glass",
+    "Window",
+    "Windows",
+    "Clean window",
+    "Glass bottle",
+    "Marble",
+    "Marbles",
+    "Glass marbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Wet road",
+    "Lake",
+    "Pond",
+    "Puddle",
+    "Ocean",
+    "Sea",
+    "Sunlight on water",
+    "Ripples",
+    "Ice",
+    "Wet rock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Moon",
+    "Full moon",
+    "Sunshine",
+    "Light",
+    "Lights",
+    "Torch",
+    "Lamp",
+    "Lightbulb",
+    "Disco ball",
+    "Mirror ball",
+    "Glitter ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble",
+   "aliases": [
+    "Bubbles",
+    "Soap bubble",
+    "Soap bubbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon",
+   "aliases": [
+    "Balloons",
+    "Foil balloon",
+    "Foil balloons",
+    "Helium balloon",
+    "Party balloon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas decorations",
+   "aliases": [
+    "Party decorations",
+    "Streamers",
+    "Confetti",
+    "Party hat",
+    "Party popper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shiny shoes",
+   "aliases": [
+    "Shoes",
+    "Patent leather",
+    "Patent leather shoes",
+    "School shoes",
+    "Tap shoes",
+    "Dancing shoes",
+    "Ruby slippers",
+    "Glass slipper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lip gloss",
+   "aliases": [
+    "Nail polish",
+    "Nail varnish",
+    "Shiny nails",
+    "Glitter nails",
+    "Lipstick",
+    "Highlighter makeup",
+    "Hair gel",
+    "Shiny hair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robot",
+   "aliases": [
+    "Robots",
+    "Tin Man",
+    "Knight's armour",
+    "Armour",
+    "Armor",
+    "Sword",
+    "Swords",
+    "Shield",
+    "Helmet",
+    "Knight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Rockets",
+    "Spaceship",
+    "Space suit",
+    "Astronaut helmet",
+    "Visor",
+    "Satellite",
+    "Space shuttle",
+    "Silver rocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phones",
+    "Phone screen",
+    "Screen",
+    "TV screen",
+    "iPad",
+    "Tablet",
+    "Laptop",
+    "CD",
+    "CDs",
+    "DVD",
+    "DVDs",
+    "Disc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pokemon card",
+   "aliases": [
+    "Shiny Pokemon",
+    "Holographic card",
+    "Holo card",
+    "Shiny card",
+    "Trading card",
+    "Shiny sticker",
+    "Holographic sticker",
+    "Sticker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magpie",
+   "aliases": [
+    "Magpies",
+    "Crow",
+    "Raven",
+    "Bowerbird",
+    "Satin bowerbird",
+    "Starling",
+    "Starlings",
+    "Peacock",
+    "Peacocks",
+    "Hummingbird",
+    "Kingfisher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Christmas beetle",
+    "Jewel beetle",
+    "Scarab",
+    "Scarab beetle",
+    "Ladybird",
+    "Ladybug",
+    "Dragonfly",
+    "Dragonflies",
+    "Fly",
+    "Blowfly",
+    "Butterfly",
+    "Butterflies",
+    "Blue butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Fish scales",
+    "Scales",
+    "Goldfish",
+    "Silver fish",
+    "Mackerel",
+    "Sardine",
+    "Salmon",
+    "Herring",
+    "Dolphin",
+    "Seal",
+    "Wet seal",
+    "Orca",
+    "Shark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Snake skin",
+    "Lizard",
+    "Gecko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shell",
+   "aliases": [
+    "Shells",
+    "Seashell",
+    "Seashells",
+    "Mother of pearl",
+    "Abalone",
+    "Abalone shell",
+    "Paua",
+    "Paua shell",
+    "Oyster shell",
+    "Pearl shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Shiny apple",
+    "Red apple",
+    "Cherry",
+    "Cherries",
+    "Toffee apple",
+    "Candy apple",
+    "Glazed donut",
+    "Glazed doughnut",
+    "Jelly",
+    "Jelly beans",
+    "Lollies",
+    "Lollipop",
+    "Lollypop",
+    "Boiled lollies",
+    "Gummy bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyes",
+   "aliases": [
+    "Eye",
+    "Shiny eyes",
+    "Teeth",
+    "White teeth",
+    "Smile",
+    "Bald head",
+    "Shiny bald head",
+    "Nose",
+    "Shiny nose",
+    "Rudolph's nose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tears",
+   "aliases": [
+    "Sweat",
+    "Raindrop",
+    "Raindrops",
+    "Dew",
+    "Dewdrops",
+    "Dew drop",
+    "Icicle",
+    "Icicles",
+    "Snow",
+    "Frost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floor",
+   "aliases": [
+    "Polished floor",
+    "Clean floor",
+    "Waxed floor",
+    "Wet floor",
+    "Tiles",
+    "Marble floor",
+    "Ice rink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trumpet",
+   "aliases": [
+    "Trombone",
+    "Tuba",
+    "Saxophone",
+    "Cymbals",
+    "Bell",
+    "Bells",
+    "French horn",
+    "Flute",
+    "Triangle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticker chart",
+   "aliases": [
+    "Gold star",
+    "Gold stars",
+    "Star sticker",
+    "Merit award",
+    "Gold coin chocolate",
+    "Chocolate coins",
+    "Chocolate money"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wand",
+   "aliases": [
+    "Magic wand",
+    "Fairy wand",
+    "Fairy wings",
+    "Fairy",
+    "Tiara wand",
+    "Unicorn horn",
+    "Unicorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sparkler",
+   "aliases": [
+    "Sparklers",
+    "Fireworks",
+    "Glow stick",
+    "Glowsticks",
+    "Lava lamp",
+    "Neon sign",
+    "Neon lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car keys",
+   "aliases": [
+    "Key",
+    "Keys",
+    "Padlock",
+    "Lock",
+    "Zip",
+    "Zipper",
+    "Buckle",
+    "Belt buckle",
+    "Buttons",
+    "Studs",
+    "Badge",
+    "Badges",
+    "Pin",
+    "Safety pin",
+    "Paper clip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saucepan lid",
+   "aliases": [
+    "Frying pan",
+    "Wok",
+    "Bin lid",
+    "Trophy cabinet",
+    "Dog bowl",
+    "Can",
+    "Cans",
+    "Soft drink can",
+    "Tin can",
+    "Baking tray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elsa's dress",
+   "tier": 2,
+   "aliases": [
+    "Elsa"
+   ]
+  },
+  {
+   "answer": "Cinderella",
+   "tier": 2,
+   "aliases": [
+    "Cinderella's dress"
+   ]
+  },
+  {
+   "answer": "Princess dress",
+   "tier": 2,
+   "aliases": [
+    "Ballgown"
+   ]
+  },
+  {
+   "answer": "Costume",
+   "tier": 2,
+   "aliases": [
+    "Superhero costume"
+   ]
+  },
+  {
+   "answer": "Silver Surfer",
+   "tier": 2
+  },
+  {
+   "answer": "Iron Man",
+   "tier": 2
+  },
+  {
+   "answer": "C-3PO",
+   "tier": 2
+  },
+  {
+   "answer": "Tin Woodman",
+   "tier": 2
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "tier": 2
+  },
+  {
+   "answer": "Eve",
+   "tier": 2,
+   "aliases": [
+    "Wall-E's Eve"
+   ]
+  },
+  {
+   "answer": "Motorbike",
+   "aliases": [
+    "Motorcycle",
+    "Bike bell",
+    "Bicycle",
+    "Scooter",
+    "Skateboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Satin",
+   "aliases": [
+    "Silk",
+    "Silk dress",
+    "Ribbon",
+    "Ribbons",
+    "Velvet",
+    "Leather",
+    "Leather jacket",
+    "Raincoat",
+    "Vinyl",
+    "Plastic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sequin dress",
+   "aliases": [
+    "Disco",
+    "Disco outfit",
+    "Glitter shoes",
+    "Sparkly shoes",
+    "Sparkly dress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pyrite",
+   "tier": 3,
+   "aliases": [
+    "Fool's gold"
+   ]
+  },
+  {
+   "answer": "Mica",
+   "tier": 3
+  },
+  {
+   "answer": "Hematite",
+   "tier": 3,
+   "aliases": [
+    "Haematite"
+   ]
+  },
+  {
+   "answer": "Galena",
+   "tier": 3
+  },
+  {
+   "answer": "Obsidian",
+   "tier": 3
+  },
+  {
+   "answer": "Mercury droplets",
+   "tier": 3
+  },
+  {
+   "answer": "Selenite",
+   "tier": 3
+  },
+  {
+   "answer": "Labradorite",
+   "tier": 3
+  },
+  {
+   "answer": "Moonstone",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger's eye",
+   "tier": 3
+  },
+  {
+   "answer": "Lacquer",
+   "tier": 3,
+   "aliases": [
+    "Lacquerware"
+   ]
+  },
+  {
+   "answer": "Varnish",
+   "tier": 3
+  },
+  {
+   "answer": "Wax",
+   "tier": 3,
+   "aliases": [
+    "Car wax"
+   ]
+  },
+  {
+   "answer": "Polish",
+   "tier": 3,
+   "aliases": [
+    "Shoe polish",
+    "Silver polish"
+   ]
+  },
+  {
+   "answer": "Gloss paint",
+   "tier": 3
+  },
+  {
+   "answer": "Resin",
+   "tier": 3
+  },
+  {
+   "answer": "Enamel",
+   "tier": 3
+  },
+  {
+   "answer": "Glaze",
+   "tier": 3,
+   "aliases": [
+    "Pottery glaze"
+   ]
+  },
+  {
+   "answer": "Hologram",
+   "tier": 3
+  },
+  {
+   "answer": "Holograms",
+   "tier": 3
+  },
+  {
+   "answer": "Prism",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow prism",
+   "tier": 3
+  },
+  {
+   "answer": "Kaleidoscope",
+   "tier": 3
+  },
+  {
+   "answer": "Mirror maze",
+   "tier": 3
+  },
+  {
+   "answer": "Golden tortoise beetle",
+   "tier": 3,
+   "aliases": [
+    "Tortoise beetle"
+   ]
+  },
+  {
+   "answer": "Morpho butterfly",
+   "tier": 3,
+   "aliases": [
+    "Blue morpho"
+   ]
+  },
+  {
+   "answer": "Peacock spider",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow lorikeet",
+   "tier": 3,
+   "aliases": [
+    "Lorikeet"
+   ]
+  },
+  {
+   "answer": "Sunbird",
+   "tier": 3
+  },
+  {
+   "answer": "Quetzal",
+   "tier": 3
+  },
+  {
+   "answer": "Glossy ibis",
+   "tier": 3
+  },
+  {
+   "answer": "Glossy black cockatoo",
+   "tier": 3
+  },
+  {
+   "answer": "Lantern fish",
+   "tier": 3
+  },
+  {
+   "answer": "Hatchetfish",
+   "tier": 3
+  },
+  {
+   "answer": "Flashlight fish",
+   "tier": 3
+  },
+  {
+   "answer": "Barreleye",
+   "tier": 3
+  },
+  {
+   "answer": "Firefly squid",
+   "tier": 3
+  },
+  {
+   "answer": "Comb jelly",
+   "tier": 3
+  },
+  {
+   "answer": "Fabergé egg",
+   "tier": 3,
+   "aliases": [
+    "Faberge eggs"
+   ]
+  },
+  {
+   "answer": "Crown Jewels",
+   "tier": 3
+  },
+  {
+   "answer": "Koh-i-Noor",
+   "tier": 3
+  },
+  {
+   "answer": "Hope Diamond",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Snitch",
+   "tier": 3,
+   "aliases": [
+    "Snitch"
+   ]
+  },
+  {
+   "answer": "One Ring",
+   "tier": 3
+  },
+  {
+   "answer": "Golden fleece",
+   "tier": 3
+  },
+  {
+   "answer": "Golden goose",
+   "tier": 3,
+   "aliases": [
+    "Golden egg"
+   ]
+  },
+  {
+   "answer": "Oil slick",
+   "tier": 3
+  },
+  {
+   "answer": "Soap film",
+   "tier": 3
+  },
+  {
+   "answer": "Petrol on a puddle",
+   "tier": 3,
+   "aliases": [
+    "Petrol puddle"
+   ]
+  },
+  {
+   "answer": "Iridescence",
+   "tier": 3
+  },
+  {
+   "answer": "Polished stones",
+   "tier": 3
+  },
+  {
+   "answer": "Gemstone tumbler",
+   "tier": 3,
+   "aliases": [
+    "Rock tumbler"
+   ]
+  },
+  {
+   "answer": "Geode",
+   "tier": 3
+  },
+  {
+   "answer": "Geodes",
+   "tier": 3
+  },
+  {
+   "answer": "Burnished copper",
+   "tier": 3
+  },
+  {
+   "answer": "Gold leaf",
+   "tier": 3
+  },
+  {
+   "answer": "Silver leaf",
+   "tier": 3
+  },
+  {
+   "answer": "Gilt",
+   "tier": 3
+  },
+  {
+   "answer": "Gilding",
+   "tier": 3
+  },
+  {
+   "answer": "Pollia condensata",
+   "aliases": [
+    "Marble berry"
+   ],
+   "tier": 6,
+   "lore": "An African berry with the most intense colour of any living thing known. Its blue shine comes from layered cells, not dye, and lasts for decades."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dull",
+   "aliases": [
+    "Matte",
+    "Dust",
+    "Chalk"
+   ],
+   "reason": "That is not shiny. Name something that shines."
+  }
+ ],
+ "section": "Starters"
+}

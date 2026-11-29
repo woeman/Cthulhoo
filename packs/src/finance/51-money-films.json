@@ -1,0 +1,1028 @@
+{
+ "id": "finance-money-films",
+ "text": "Name a film about money, business or Wall Street.",
+ "category": "culture",
+ "flavor": "Lunch is for wimps, said the man on the screen. The deep has never once stopped for lunch.",
+ "rules": "Any film, drama or documentary, whose story turns on money, markets, business, fraud or a company.",
+ "answers": [
+  {
+   "answer": "The Wolf of Wall Street",
+   "tier": 1
+  },
+  {
+   "answer": "Wall Street",
+   "aliases": [
+    "Wall Street Money Never Sleeps",
+    "Money Never Sleeps",
+    "Gordon Gekko",
+    "Wall Street 2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Big Short",
+   "tier": 1
+  },
+  {
+   "answer": "The Social Network",
+   "tier": 1
+  },
+  {
+   "answer": "Margin Call",
+   "tier": 1
+  },
+  {
+   "answer": "Trading Places",
+   "tier": 1
+  },
+  {
+   "answer": "Moneyball",
+   "tier": 2
+  },
+  {
+   "answer": "Glengarry Glen Ross",
+   "aliases": [
+    "Glengarry",
+    "Glengary Glen Ross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boiler Room",
+   "tier": 2
+  },
+  {
+   "answer": "Too Big to Fail",
+   "tier": 2
+  },
+  {
+   "answer": "Inside Job",
+   "tier": 2
+  },
+  {
+   "answer": "Enron: The Smartest Guys in the Room",
+   "aliases": [
+    "Enron",
+    "Smartest Guys in the Room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rogue Trader",
+   "tier": 2
+  },
+  {
+   "answer": "American Psycho",
+   "tier": 2
+  },
+  {
+   "answer": "Jerry Maguire",
+   "aliases": [
+    "Show me the money"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Pursuit of Happyness",
+   "aliases": [
+    "Pursuit of Happiness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catch Me If You Can",
+   "tier": 2
+  },
+  {
+   "answer": "Dumb Money",
+   "tier": 2
+  },
+  {
+   "answer": "Air",
+   "tier": 2
+  },
+  {
+   "answer": "BlackBerry",
+   "tier": 2
+  },
+  {
+   "answer": "Steve Jobs",
+   "aliases": [
+    "Jobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pirates of Silicon Valley",
+   "tier": 2
+  },
+  {
+   "answer": "The Founder",
+   "tier": 2
+  },
+  {
+   "answer": "Joy",
+   "tier": 2
+  },
+  {
+   "answer": "Tetris",
+   "tier": 2
+  },
+  {
+   "answer": "Flamin' Hot",
+   "tier": 2
+  },
+  {
+   "answer": "The Wizard of Lies",
+   "aliases": [
+    "Madoff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bad Education",
+   "tier": 2
+  },
+  {
+   "answer": "Money Monster",
+   "tier": 2
+  },
+  {
+   "answer": "Arbitrage",
+   "tier": 2
+  },
+  {
+   "answer": "Equity",
+   "tier": 2
+  },
+  {
+   "answer": "Barbarians at the Gate",
+   "tier": 2
+  },
+  {
+   "answer": "Other People's Money",
+   "tier": 2
+  },
+  {
+   "answer": "Working Girl",
+   "tier": 2
+  },
+  {
+   "answer": "Big",
+   "tier": 2
+  },
+  {
+   "answer": "Brewster's Millions",
+   "tier": 2
+  },
+  {
+   "answer": "Richie Rich",
+   "tier": 2
+  },
+  {
+   "answer": "Indecent Proposal",
+   "tier": 2
+  },
+  {
+   "answer": "Sabrina",
+   "tier": 3
+  },
+  {
+   "answer": "Citizen Kane",
+   "tier": 3
+  },
+  {
+   "answer": "There Will Be Blood",
+   "tier": 3
+  },
+  {
+   "answer": "The Godfather",
+   "aliases": [
+    "The Godfather Part II"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The family business. The deep accepts it as a corporate drama, with extra horse heads."
+    }
+   ]
+  },
+  {
+   "answer": "Scarface",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A business story, of a sort. The deep does not ask where the money came from."
+    }
+   ]
+  },
+  {
+   "answer": "Succession",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but the deep would not dare refuse the Roys."
+    }
+   ]
+  },
+  {
+   "answer": "Parasite",
+   "tier": 3
+  },
+  {
+   "answer": "Squid Game",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, and a game, but money is all it is about. The deep lets it play."
+    }
+   ]
+  },
+  {
+   "answer": "Charlie and the Chocolate Factory",
+   "aliases": [
+    "Willy Wonka and the Chocolate Factory",
+    "Wonka",
+    "Willy Wonka"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A business story at heart: a factory, a succession, a hostile takeover by a boy."
+    }
+   ]
+  },
+  {
+   "answer": "It's a Wonderful Life",
+   "aliases": [
+    "Bailey Building and Loan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Poppins",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A run on the Fidelity Fiduciary Bank, started over tuppence. A finance film, if you squint. The deep is squinting."
+    }
+   ]
+  },
+  {
+   "answer": "A Christmas Carol",
+   "aliases": [
+    "Scrooge",
+    "The Muppet Christmas Carol"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Greed, ghosts and a change of heart. The deep finds it very relatable."
+    }
+   ]
+  },
+  {
+   "answer": "The Devil Wears Prada",
+   "tier": 3
+  },
+  {
+   "answer": "The Intern",
+   "tier": 3
+  },
+  {
+   "answer": "Up in the Air",
+   "tier": 3
+  },
+  {
+   "answer": "Office Space",
+   "tier": 3
+  },
+  {
+   "answer": "Thank You for Smoking",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Clayton",
+   "tier": 3
+  },
+  {
+   "answer": "Erin Brockovich",
+   "tier": 3
+  },
+  {
+   "answer": "The Insider",
+   "tier": 3
+  },
+  {
+   "answer": "Dark Waters",
+   "tier": 3
+  },
+  {
+   "answer": "The Corporation",
+   "tier": 3
+  },
+  {
+   "answer": "Super Size Me",
+   "tier": 3
+  },
+  {
+   "answer": "Fyre",
+   "aliases": [
+    "Fyre Festival",
+    "Fyre: The Greatest Party That Never Happened"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Inventor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A documentary or series on Theranos. The deep accepts the blood test."
+    }
+   ]
+  },
+  {
+   "answer": "The Dropout",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A documentary or series on Theranos. The deep accepts the blood test."
+    }
+   ]
+  },
+  {
+   "answer": "Bad Blood",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A documentary or series on Theranos. The deep accepts the blood test."
+    }
+   ]
+  },
+  {
+   "answer": "WeCrashed",
+   "tier": 3
+  },
+  {
+   "answer": "Super Pumped",
+   "tier": 3
+  },
+  {
+   "answer": "Startup.com",
+   "tier": 3
+  },
+  {
+   "answer": "The Billion Dollar Code",
+   "tier": 3
+  },
+  {
+   "answer": "Pain Hustlers",
+   "tier": 3
+  },
+  {
+   "answer": "Molly's Game",
+   "tier": 3
+  },
+  {
+   "answer": "21",
+   "tier": 3
+  },
+  {
+   "answer": "Rounders",
+   "tier": 3
+  },
+  {
+   "answer": "Uncut Gems",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean's Eleven",
+   "aliases": [
+    "Ocean's Twelve",
+    "Ocean's Thirteen",
+    "Ocean's 8"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A heist film: money, if not business. The deep lets it walk out of the casino."
+    }
+   ]
+  },
+  {
+   "answer": "Limitless",
+   "tier": 3
+  },
+  {
+   "answer": "Nightcrawler",
+   "tier": 3
+  },
+  {
+   "answer": "Hustlers",
+   "tier": 3
+  },
+  {
+   "answer": "American Hustle",
+   "tier": 3
+  },
+  {
+   "answer": "The Firm",
+   "tier": 3
+  },
+  {
+   "answer": "Owning Mahowny",
+   "tier": 3
+  },
+  {
+   "answer": "The Castle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A film about a house, a lawyer and \"the vibe\". Not money exactly. The deep tells him he's dreamin', then lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Industry",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, not a film. The deep binge-watched it anyway and lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "Billions",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, not a film. The deep binge-watched it anyway and lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "Mad Men",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, not a film. The deep binge-watched it anyway and lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "The Apprentice",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, not a film. The deep binge-watched it anyway and lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "Shark Tank",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, not a film. The deep binge-watched it anyway and lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "Dragons' Den",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A series, not a film. The deep binge-watched it anyway and lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "The Hudsucker Proxy",
+   "tier": 3
+  },
+  {
+   "answer": "Executive Suite",
+   "tier": 3
+  },
+  {
+   "answer": "Patterns",
+   "tier": 3
+  },
+  {
+   "answer": "Network",
+   "tier": 3
+  },
+  {
+   "answer": "Rollerball",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Smell of Success",
+   "tier": 3
+  },
+  {
+   "answer": "How to Succeed in Business Without Really Trying",
+   "tier": 3
+  },
+  {
+   "answer": "The Apartment",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Boom",
+   "tier": 3
+  },
+  {
+   "answer": "Tucker",
+   "tier": 3,
+   "aliases": [
+    "Tucker: The Man and His Dream"
+   ]
+  },
+  {
+   "answer": "The Aviator",
+   "tier": 3
+  },
+  {
+   "answer": "The Men Who Built America",
+   "tier": 3
+  },
+  {
+   "answer": "The Merchant of Venice",
+   "tier": 3
+  },
+  {
+   "answer": "Bulworth",
+   "tier": 3
+  },
+  {
+   "answer": "Regarding Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Deeds",
+   "tier": 3,
+   "aliases": [
+    "Mr. Deeds Goes to Town"
+   ]
+  },
+  {
+   "answer": "Mr Smith Goes to Washington",
+   "tier": 3
+  },
+  {
+   "answer": "Meet John Doe",
+   "tier": 3
+  },
+  {
+   "answer": "Master of the Game",
+   "tier": 3
+  },
+  {
+   "answer": "Quiz Show",
+   "tier": 3
+  },
+  {
+   "answer": "The Informant!",
+   "tier": 3
+  },
+  {
+   "answer": "The International",
+   "tier": 3
+  },
+  {
+   "answer": "Duplicity",
+   "tier": 3
+  },
+  {
+   "answer": "Cosmopolis",
+   "tier": 3
+  },
+  {
+   "answer": "Two for the Money",
+   "tier": 3
+  },
+  {
+   "answer": "Freakonomics",
+   "tier": 3
+  },
+  {
+   "answer": "Capitalism: A Love Story",
+   "tier": 3
+  },
+  {
+   "answer": "Roger & Me",
+   "tier": 3
+  },
+  {
+   "answer": "Food Inc",
+   "tier": 3
+  },
+  {
+   "answer": "The Money Pit",
+   "tier": 3
+  },
+  {
+   "answer": "Silicon Cowboys",
+   "tier": 3
+  },
+  {
+   "answer": "General Magic",
+   "tier": 3
+  },
+  {
+   "answer": "Print the Legend",
+   "tier": 3
+  },
+  {
+   "answer": "Banking on Bitcoin",
+   "tier": 3
+  },
+  {
+   "answer": "Becoming Warren Buffett",
+   "tier": 3
+  },
+  {
+   "answer": "Madoff: The Monster of Wall Street",
+   "tier": 3
+  },
+  {
+   "answer": "Trust Me",
+   "tier": 3
+  },
+  {
+   "answer": "Chasing Madoff",
+   "tier": 3
+  },
+  {
+   "answer": "Bitconned",
+   "tier": 3
+  },
+  {
+   "answer": "Hard Times",
+   "tier": 3
+  },
+  {
+   "answer": "Modern Times",
+   "tier": 3
+  },
+  {
+   "answer": "Wall-E",
+   "tier": 3
+  },
+  {
+   "answer": "Brazil",
+   "tier": 3
+  },
+  {
+   "answer": "Sorry to Bother You",
+   "tier": 3
+  },
+  {
+   "answer": "Triangle of Sadness",
+   "tier": 3
+  },
+  {
+   "answer": "Glass Onion",
+   "tier": 3
+  },
+  {
+   "answer": "Knives Out",
+   "tier": 3
+  },
+  {
+   "answer": "The Menu",
+   "tier": 3
+  },
+  {
+   "answer": "Saltburn",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Jasmine",
+   "tier": 3
+  },
+  {
+   "answer": "The Great Gatsby",
+   "tier": 3,
+   "aliases": [
+    "Gatsby"
+   ]
+  },
+  {
+   "answer": "Pretty Woman",
+   "tier": 3
+  },
+  {
+   "answer": "Coming to America",
+   "tier": 3
+  },
+  {
+   "answer": "Arthur",
+   "tier": 3
+  },
+  {
+   "answer": "Crazy Rich Asians",
+   "tier": 3
+  },
+  {
+   "answer": "Clueless",
+   "tier": 3
+  },
+  {
+   "answer": "Greed",
+   "aliases": [
+    "Greed 1924"
+   ],
+   "tier": 6,
+   "lore": "Erich von Stroheim's 1924 epic about a dentist ruined by a lottery win ran nearly eight hours. The studio cut it to two and burned the rest."
+  },
+  {
+   "answer": "Metropolis",
+   "tier": 6,
+   "lore": "Fritz Lang's 1927 vision of a city where the rich play in gardens above and workers toil in machines below. A robot Maria stirs the workers to riot."
+  },
+  {
+   "answer": "Floored",
+   "tier": 4
+  },
+  {
+   "answer": "The China Hustle",
+   "tier": 4
+  },
+  {
+   "answer": "Betting on Zero",
+   "tier": 4
+  },
+  {
+   "answer": "Inside Man",
+   "tier": 4
+  },
+  {
+   "answer": "The Bank Job",
+   "tier": 4
+  },
+  {
+   "answer": "The Italian Job",
+   "tier": 4
+  },
+  {
+   "answer": "Hell or High Water",
+   "tier": 4
+  },
+  {
+   "answer": "A Simple Plan",
+   "tier": 4
+  },
+  {
+   "answer": "Shallow Grave",
+   "tier": 4
+  },
+  {
+   "answer": "Lock, Stock and Two Smoking Barrels",
+   "tier": 4,
+   "aliases": [
+    "Lock Stock"
+   ]
+  },
+  {
+   "answer": "Snatch",
+   "tier": 4
+  },
+  {
+   "answer": "Layer Cake",
+   "tier": 4
+  },
+  {
+   "answer": "Blow",
+   "tier": 4
+  },
+  {
+   "answer": "American Gangster",
+   "tier": 4
+  },
+  {
+   "answer": "Casino",
+   "tier": 4
+  },
+  {
+   "answer": "Goodfellas",
+   "tier": 4
+  },
+  {
+   "answer": "The Laundromat",
+   "tier": 4
+  },
+  {
+   "answer": "The Big Kahuna",
+   "tier": 4
+  },
+  {
+   "answer": "Tin Men",
+   "tier": 4
+  },
+  {
+   "answer": "Blank Check",
+   "tier": 4
+  },
+  {
+   "answer": "Fun with Dick and Jane",
+   "tier": 4
+  },
+  {
+   "answer": "Tower Heist",
+   "tier": 4
+  },
+  {
+   "answer": "Ruthless People",
+   "tier": 4
+  },
+  {
+   "answer": "Dirty Rotten Scoundrels",
+   "tier": 4
+  },
+  {
+   "answer": "Matchstick Men",
+   "tier": 4
+  },
+  {
+   "answer": "The Sting",
+   "tier": 4
+  },
+  {
+   "answer": "Paper Moon",
+   "tier": 4
+  },
+  {
+   "answer": "The Producers",
+   "tier": 4
+  },
+  {
+   "answer": "The Thomas Crown Affair",
+   "tier": 4
+  },
+  {
+   "answer": "How to Steal a Million",
+   "tier": 4
+  },
+  {
+   "answer": "Rififi",
+   "tier": 4
+  },
+  {
+   "answer": "The Banker",
+   "tier": 4
+  },
+  {
+   "answer": "The Company Men",
+   "tier": 4
+  },
+  {
+   "answer": "In Good Company",
+   "tier": 4
+  },
+  {
+   "answer": "Disclosure",
+   "tier": 4
+  },
+  {
+   "answer": "Nine to Five",
+   "tier": 4
+  },
+  {
+   "answer": "The Secret of My Success",
+   "tier": 4
+  },
+  {
+   "answer": "A Face in the Crowd",
+   "tier": 4
+  },
+  {
+   "answer": "The Fountainhead",
+   "tier": 4
+  },
+  {
+   "answer": "Giant",
+   "tier": 4
+  },
+  {
+   "answer": "Chinatown",
+   "tier": 4
+  },
+  {
+   "answer": "The Treasure of the Sierra Madre",
+   "tier": 4
+  },
+  {
+   "answer": "Money Train",
+   "tier": 4
+  },
+  {
+   "answer": "Wrath of Man",
+   "tier": 4
+  },
+  {
+   "answer": "Easy Money",
+   "tier": 4,
+   "aliases": [
+    "Snabba Cash"
+   ]
+  },
+  {
+   "answer": "99 Homes",
+   "tier": 4
+  },
+  {
+   "answer": "The Beanie Bubble",
+   "tier": 4
+  },
+  {
+   "answer": "Ford v Ferrari",
+   "tier": 4,
+   "aliases": [
+    "Le Mans '66"
+   ]
+  },
+  {
+   "answer": "Big Eyes",
+   "tier": 4
+  },
+  {
+   "answer": "House of Gucci",
+   "tier": 4
+  },
+  {
+   "answer": "Confessions of a Shopaholic",
+   "tier": 4
+  },
+  {
+   "answer": "Eat the Rich: The GameStop Saga",
+   "tier": 4
+  },
+  {
+   "answer": "Trust No One: The Hunt for the Crypto King",
+   "tier": 4
+  },
+  {
+   "answer": "Fyre Fraud",
+   "tier": 4
+  },
+  {
+   "answer": "Bad Vegan",
+   "tier": 4
+  },
+  {
+   "answer": "The Tinder Swindler",
+   "tier": 4
+  },
+  {
+   "answer": "Downfall: The Case Against Boeing",
+   "tier": 4
+  },
+  {
+   "answer": "American Made",
+   "tier": 4
+  },
+  {
+   "answer": "War Dogs",
+   "tier": 4
+  },
+  {
+   "answer": "Lord of War",
+   "tier": 4
+  },
+  {
+   "answer": "Blood Diamond",
+   "tier": 4
+  },
+  {
+   "answer": "Syriana",
+   "tier": 4
+  },
+  {
+   "answer": "Wall Street Warriors",
+   "tier": 4
+  },
+  {
+   "answer": "Cash McCall",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Film",
+   "aliases": [
+    "Movie",
+    "Documentary",
+    "Money",
+    "Business",
+    "Wall Street film",
+    "Netflix",
+    "Hollywood"
+   ],
+   "reason": "Which film? The deep wants a title."
+  }
+ ],
+ "section": "Money in culture"
+}

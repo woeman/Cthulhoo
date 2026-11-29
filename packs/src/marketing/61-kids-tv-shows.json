@@ -1,0 +1,753 @@
+{
+ "id": "marketing-kids-tv-shows",
+ "text": "Name a children's TV show.",
+ "category": "culture",
+ "flavor": "Afternoon cartoons and a big red car. Even the deep had a favourite show after school.",
+ "rules": "Any television show made for children, from any era or country, by its title.",
+ "answers": [
+  {
+   "answer": "Play School",
+   "tier": 1
+  },
+  {
+   "answer": "Sesame Street",
+   "tier": 1
+  },
+  {
+   "answer": "Bluey",
+   "tier": 1
+  },
+  {
+   "answer": "The Wiggles",
+   "tier": 1
+  },
+  {
+   "answer": "Peppa Pig",
+   "aliases": [
+    "Peppa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bananas in Pyjamas",
+   "aliases": [
+    "Bananas in Pajamas",
+    "B1 and B2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teletubbies",
+   "tier": 1
+  },
+  {
+   "answer": "Thomas the Tank Engine",
+   "aliases": [
+    "Thomas & Friends"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hi-5",
+   "tier": 2
+  },
+  {
+   "answer": "Round the Twist",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Squiggle",
+   "aliases": [
+    "Mister Squiggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Humphrey B. Bear",
+   "aliases": [
+    "Here's Humphrey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skippy",
+   "aliases": [
+    "Skippy the Bush Kangaroo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift Off",
+   "tier": 2
+  },
+  {
+   "answer": "Johnson and Friends",
+   "tier": 2
+  },
+  {
+   "answer": "Hey Duggee",
+   "tier": 2
+  },
+  {
+   "answer": "Paw Patrol",
+   "tier": 2
+  },
+  {
+   "answer": "Dora the Explorer",
+   "aliases": [
+    "Dora"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue's Clues",
+   "tier": 2
+  },
+  {
+   "answer": "Barney",
+   "aliases": [
+    "Barney & Friends"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bob the Builder",
+   "tier": 2
+  },
+  {
+   "answer": "Fireman Sam",
+   "tier": 2
+  },
+  {
+   "answer": "Postman Pat",
+   "tier": 2
+  },
+  {
+   "answer": "Noddy",
+   "tier": 2
+  },
+  {
+   "answer": "Rugrats",
+   "tier": 2
+  },
+  {
+   "answer": "SpongeBob SquarePants",
+   "aliases": [
+    "SpongeBob"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arthur",
+   "tier": 2
+  },
+  {
+   "answer": "Hey Arnold!",
+   "tier": 2
+  },
+  {
+   "answer": "The Magic School Bus",
+   "tier": 2
+  },
+  {
+   "answer": "Bill Nye the Science Guy",
+   "aliases": [
+    "Bill Nye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mister Rogers' Neighborhood",
+   "aliases": [
+    "Mr Rogers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain Planet",
+   "aliases": [
+    "Captain Planet and the Planeteers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teenage Mutant Ninja Turtles",
+   "aliases": [
+    "Ninja Turtles",
+    "TMNT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power Rangers",
+   "aliases": [
+    "Mighty Morphin Power Rangers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pokémon",
+   "tier": 2
+  },
+  {
+   "answer": "Doctor Who",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A family show the whole house watched from behind the sofa. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Blue Peter",
+   "tier": 2
+  },
+  {
+   "answer": "Grange Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Byker Grove",
+   "tier": 2
+  },
+  {
+   "answer": "Art Attack",
+   "tier": 2
+  },
+  {
+   "answer": "The Tweenies",
+   "tier": 2
+  },
+  {
+   "answer": "In the Night Garden",
+   "aliases": [
+    "Igglepiggle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balamory",
+   "tier": 2
+  },
+  {
+   "answer": "The Clangers",
+   "tier": 3
+  },
+  {
+   "answer": "The Magic Roundabout",
+   "tier": 3
+  },
+  {
+   "answer": "Bagpuss",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow",
+   "tier": 3
+  },
+  {
+   "answer": "Button Moon",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Benn",
+   "tier": 3
+  },
+  {
+   "answer": "The Wombles",
+   "tier": 3
+  },
+  {
+   "answer": "Danger Mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Count Duckula",
+   "tier": 3
+  },
+  {
+   "answer": "Fraggle Rock",
+   "tier": 3
+  },
+  {
+   "answer": "The Muppet Show",
+   "aliases": [
+    "Muppets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shortland Street",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A soap, not a kids' show, but plenty of kids watched it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Neighbours",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A soap, not a kids' show, but every kid watched it after school. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Home and Away",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A soap, not a kids' show, but every kid watched it after school. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Totally Wild",
+   "tier": 3
+  },
+  {
+   "answer": "Agro's Cartoon Connection",
+   "aliases": [
+    "Agro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheez TV",
+   "tier": 3
+  },
+  {
+   "answer": "Saturday Disney",
+   "tier": 3
+  },
+  {
+   "answer": "Wonder World",
+   "tier": 3
+  },
+  {
+   "answer": "Hey Dad..!",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A family sitcom rather than a kids' show. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Ferals",
+   "tier": 3
+  },
+  {
+   "answer": "Ship to Shore",
+   "tier": 3
+  },
+  {
+   "answer": "Lockie Leonard",
+   "tier": 3
+  },
+  {
+   "answer": "Mortified",
+   "tier": 3
+  },
+  {
+   "answer": "Dance Academy",
+   "tier": 3
+  },
+  {
+   "answer": "H2O: Just Add Water",
+   "aliases": [
+    "H2O"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mako: Island of Secrets",
+   "aliases": [
+    "Mako Mermaids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blinky Bill",
+   "aliases": [
+    "The Adventures of Blinky Bill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dot and the Kangaroo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A film, not a series, but kids watched it again and again. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Romper Room",
+   "tier": 3
+  },
+  {
+   "answer": "Dinosaur Train",
+   "tier": 3
+  },
+  {
+   "answer": "Octonauts",
+   "tier": 3
+  },
+  {
+   "answer": "Ben and Holly's Little Kingdom",
+   "aliases": [
+    "Ben and Holly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter Rabbit",
+   "tier": 3
+  },
+  {
+   "answer": "Bing",
+   "tier": 3
+  },
+  {
+   "answer": "Puffin Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Tiger's Neighborhood",
+   "aliases": [
+    "Daniel Tiger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Curious George",
+   "tier": 4
+  },
+  {
+   "answer": "Clifford the Big Red Dog",
+   "aliases": [
+    "Clifford"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Franklin",
+   "tier": 4
+  },
+  {
+   "answer": "Caillou",
+   "tier": 4
+  },
+  {
+   "answer": "Maisy",
+   "tier": 4
+  },
+  {
+   "answer": "Pingu",
+   "tier": 4
+  },
+  {
+   "answer": "Timmy Time",
+   "tier": 4
+  },
+  {
+   "answer": "Shaun the Sheep",
+   "tier": 4
+  },
+  {
+   "answer": "Something Special",
+   "tier": 4,
+   "aliases": [
+    "Mr Tumble"
+   ]
+  },
+  {
+   "answer": "Gigglebiz",
+   "tier": 4
+  },
+  {
+   "answer": "Andy's Adventures",
+   "aliases": [
+    "Andy's Wild Adventures"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thunderbirds",
+   "tier": 4
+  },
+  {
+   "answer": "Captain Scarlet",
+   "tier": 4
+  },
+  {
+   "answer": "Astro Boy",
+   "tier": 4
+  },
+  {
+   "answer": "Inspector Gadget",
+   "tier": 4
+  },
+  {
+   "answer": "The Smurfs",
+   "tier": 4
+  },
+  {
+   "answer": "He-Man",
+   "tier": 4,
+   "aliases": [
+    "He-Man and the Masters of the Universe"
+   ]
+  },
+  {
+   "answer": "She-Ra",
+   "tier": 4
+  },
+  {
+   "answer": "The Care Bears",
+   "tier": 4
+  },
+  {
+   "answer": "My Little Pony",
+   "tier": 4
+  },
+  {
+   "answer": "Transformers",
+   "tier": 4
+  },
+  {
+   "answer": "Mighty Max",
+   "tier": 4
+  },
+  {
+   "answer": "Animaniacs",
+   "tier": 4
+  },
+  {
+   "answer": "Pinky and the Brain",
+   "tier": 4
+  },
+  {
+   "answer": "Recess",
+   "tier": 4
+  },
+  {
+   "answer": "Doug",
+   "tier": 4
+  },
+  {
+   "answer": "Kim Possible",
+   "tier": 4
+  },
+  {
+   "answer": "Lizzie McGuire",
+   "tier": 4
+  },
+  {
+   "answer": "Hannah Montana",
+   "tier": 4
+  },
+  {
+   "answer": "iCarly",
+   "tier": 4
+  },
+  {
+   "answer": "Drake & Josh",
+   "tier": 4
+  },
+  {
+   "answer": "Zoey 101",
+   "tier": 4
+  },
+  {
+   "answer": "Sabrina the Teenage Witch",
+   "aliases": [
+    "Sabrina"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goosebumps",
+   "tier": 4
+  },
+  {
+   "answer": "Are You Afraid of the Dark?",
+   "tier": 4
+  },
+  {
+   "answer": "The Saddle Club",
+   "tier": 4
+  },
+  {
+   "answer": "Ocean Girl",
+   "tier": 4
+  },
+  {
+   "answer": "Spellbinder",
+   "tier": 4
+  },
+  {
+   "answer": "Lab Rats",
+   "tier": 4
+  },
+  {
+   "answer": "Wizards of Waverly Place",
+   "tier": 4
+  },
+  {
+   "answer": "Gravity Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Adventure Time",
+   "tier": 4
+  },
+  {
+   "answer": "Avatar: The Last Airbender",
+   "aliases": [
+    "Avatar",
+    "The Last Airbender"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phineas and Ferb",
+   "tier": 4
+  },
+  {
+   "answer": "Paddington",
+   "tier": 4
+  },
+  {
+   "answer": "Adventure Island",
+   "tier": 3
+  },
+  {
+   "answer": "Fat Cat and Friends",
+   "aliases": [
+    "Fat Cat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Curiosity Show",
+   "tier": 3
+  },
+  {
+   "answer": "Shirl's Neighbourhood",
+   "tier": 3
+  },
+  {
+   "answer": "Professor Poopsnagle",
+   "tier": 3
+  },
+  {
+   "answer": "Bright Sparks",
+   "tier": 3
+  },
+  {
+   "answer": "The Genie from Down Under",
+   "tier": 3
+  },
+  {
+   "answer": "Pugwall",
+   "tier": 3
+  },
+  {
+   "answer": "Clowning Around",
+   "tier": 3
+  },
+  {
+   "answer": "Silversun",
+   "tier": 3
+  },
+  {
+   "answer": "Escape from Jupiter",
+   "tier": 3
+  },
+  {
+   "answer": "The Book Place",
+   "tier": 3
+  },
+  {
+   "answer": "Puzzle Play",
+   "tier": 3
+  },
+  {
+   "answer": "Jigsaw",
+   "tier": 3
+  },
+  {
+   "answer": "Andy Pandy",
+   "tier": 3
+  },
+  {
+   "answer": "Bill and Ben",
+   "tier": 3,
+   "aliases": [
+    "Flower Pot Men"
+   ]
+  },
+  {
+   "answer": "Trumpton",
+   "tier": 3
+  },
+  {
+   "answer": "Camberwick Green",
+   "tier": 3
+  },
+  {
+   "answer": "Chigley",
+   "tier": 3
+  },
+  {
+   "answer": "Ivor the Engine",
+   "tier": 3
+  },
+  {
+   "answer": "Rentaghost",
+   "tier": 3
+  },
+  {
+   "answer": "Chorlton and the Wheelies",
+   "tier": 3
+  },
+  {
+   "answer": "Tiswas",
+   "tier": 3
+  },
+  {
+   "answer": "Why Don't You?",
+   "tier": 3
+  },
+  {
+   "answer": "Grotbags",
+   "tier": 3
+  },
+  {
+   "answer": "Howdy Doody",
+   "tier": 6,
+   "lore": "An early American puppet show from 1947, one of the first hit children's programmes on television."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cartoon",
+   "aliases": [
+    "Kids' show",
+    "TV",
+    "Show",
+    "ABC Kids",
+    "Nickelodeon",
+    "Disney Channel",
+    "Cartoon Network"
+   ],
+   "reason": "A channel or the word itself. Which show?"
+  }
+ ],
+ "section": "Promotion"
+}

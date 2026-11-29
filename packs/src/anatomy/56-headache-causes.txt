@@ -1,0 +1,44 @@
+id: anatomy-headache-causes
+text: Name something that can give you a headache.
+flavor: The pressure down here is enormous. Everyone has a headache. Name another cause, for the record.
+rules: Any common cause or trigger of headaches.
+section: Medicine
+---
+1 Not drinking enough water | Dehydration | Dehydrated | Not enough water | Thirst | Not drinking water | No water | Not enough fluids
+1 Stress | Being stressed | Worry | Anxiety | Exams | Tests | Homework
+1 Not enough sleep | Lack of sleep | Tiredness | Being tired | Too much sleep | Staying up late
+1 Screens | Too much screen time | Looking at a screen | Phone | Computer | Eye strain | Video games
+1 Loud noise | Noise | Loud music | Yelling | Screaming kids | Siblings
+1 Brain freeze | Ice cream | Cold drinks | Slushie | Eating ice cream too fast
+2 Hunger | Skipping meals | Not eating | Being hungry | Low blood sugar
+2 Caffeine | Too much coffee | Caffeine withdrawal | No coffee | Energy drinks
+2 Alcohol | Hangover | Drinking | Red wine
+2 Sun | Heat | Too much sun | Sunstroke | Heatstroke | Hot weather | Bright light | Glare
+2 Hitting your head | Head injury | Bump on the head | Concussion
+2 Cold | Flu | Sinus infection | Sinusitis | Blocked nose | Being sick | Fever | COVID
+2 Migraine | Migraines
+2 Bad posture | Neck pain | Tense muscles | Tension | Slouching
+2 Needing glasses | Bad eyesight | Squinting | Reading
+2 Strong smells | Perfume | Smoke | Paint fumes | Petrol fumes
+2 Hormones | Period | Periods
+2 Allergies | Hay fever | Pollen
+2 Weather changes | Storms | Air pressure | Flying | Altitude | Diving
+2 Grinding teeth | Clenching your jaw | Jaw pain | Toothache
+2 Tight hats | Tight ponytail | Ponytail | Goggles | Headphones
+2 Medicines | Too many painkillers | Rebound headache | Medication overuse
+2 Exercise | Sport | Running | Heading the ball
+2 Crying
+2 Chocolate | Cheese | Food triggers | MSG | Salty food | Sugar
+2 Smoking | Second-hand smoke
+2 Carbon monoxide | Gas leak
+2 Annoying people | My brother | My sister | Teachers | Maths | Parents
+2 Shouting | Arguments | Fights
+2 Flashing lights | Strobe lights | Fluorescent lights
+2 Overthinking | Thinking too hard | Concentrating
+2 Holding your breath | Laughing too hard
+2 Long car rides | Travel | Car sickness | Motion sickness
+3 Cluster headache | Cluster headaches :: Cluster headaches strike in bouts, often at the same time each day, and are said to be among the worst pains people feel.
+3 Ice pick headache
+3 High blood pressure | Blood pressure
+6 Sphenopalatine ganglioneuralgia | Sphenopalatine ganglion :: Brain freeze's medical name is sphenopalatine ganglioneuralgia, from the nerve bundle that reacts when something cold hits the roof of your mouth.
+x Head | Brain | Headache | Pain :: That's where it hurts. Name what caused it.

@@ -1,0 +1,1417 @@
+{
+ "id": "chemistry-minerals",
+ "text": "Name a mineral.",
+ "category": "science",
+ "flavor": "Crystals growing in the dark for a million years, one atom at a time. Nothing down here is in a hurry.",
+ "rules": "Any naturally occurring mineral, by its mineral name or a common gem or ore name. Native elements count.",
+ "answers": [
+  {
+   "answer": "Quartz",
+   "aliases": [
+    "Quarts",
+    "Rose quartz",
+    "Smoky quartz",
+    "Rock crystal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Diamond",
+   "aliases": [
+    "Diamonds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Native gold"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salt",
+   "aliases": [
+    "Halite",
+    "Rock salt",
+    "Table salt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mica",
+   "aliases": [
+    "Micas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Feldspar",
+   "aliases": [
+    "Feldspars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Opal",
+   "aliases": [
+    "Opals",
+    "Black opal",
+    "Boulder opal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calcite",
+   "tier": 1
+  },
+  {
+   "answer": "Talc",
+   "tier": 1
+  },
+  {
+   "answer": "Graphite",
+   "tier": 1
+  },
+  {
+   "answer": "Silver",
+   "aliases": [
+    "Native silver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copper",
+   "aliases": [
+    "Native copper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sulfur",
+   "aliases": [
+    "Sulphur",
+    "Brimstone",
+    "Native sulfur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platinum",
+   "aliases": [
+    "Native platinum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Native iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyrite",
+   "aliases": [
+    "Fool's gold",
+    "Iron pyrite",
+    "Pyrites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gypsum",
+   "aliases": [
+    "Selenite",
+    "Alabaster",
+    "Desert rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fluorite",
+   "aliases": [
+    "Fluorspar",
+    "Blue John"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corundum",
+   "aliases": [
+    "Ruby",
+    "Sapphire",
+    "Rubies",
+    "Sapphires"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beryl",
+   "aliases": [
+    "Emerald",
+    "Aquamarine",
+    "Morganite",
+    "Heliodor",
+    "Emeralds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topaz",
+   "tier": 2
+  },
+  {
+   "answer": "Garnet",
+   "aliases": [
+    "Garnets",
+    "Almandine",
+    "Pyrope",
+    "Grossular",
+    "Andradite",
+    "Spessartine",
+    "Uvarovite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tourmaline",
+   "aliases": [
+    "Schorl",
+    "Elbaite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olivine",
+   "aliases": [
+    "Peridot",
+    "Forsterite",
+    "Fayalite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zircon",
+   "tier": 3
+  },
+  {
+   "answer": "Amethyst",
+   "tier": 2
+  },
+  {
+   "answer": "Citrine",
+   "tier": 2
+  },
+  {
+   "answer": "Agate",
+   "tier": 2
+  },
+  {
+   "answer": "Jasper",
+   "tier": 2
+  },
+  {
+   "answer": "Onyx",
+   "tier": 2
+  },
+  {
+   "answer": "Chalcedony",
+   "aliases": [
+    "Carnelian",
+    "Cornelian",
+    "Chrysoprase",
+    "Bloodstone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flint",
+   "aliases": [
+    "Chert"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Strictly a rock made of tiny quartz crystals, but nearly pure. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Jade",
+   "aliases": [
+    "Jadeite",
+    "Nephrite",
+    "Greenstone",
+    "Pounamu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turquoise",
+   "tier": 2
+  },
+  {
+   "answer": "Lazurite",
+   "aliases": [
+    "Lapis lazuli",
+    "Lapis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malachite",
+   "tier": 2
+  },
+  {
+   "answer": "Azurite",
+   "tier": 2
+  },
+  {
+   "answer": "Hematite",
+   "aliases": [
+    "Haematite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnetite",
+   "aliases": [
+    "Lodestone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bauxite",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Strictly a rock, a mix of aluminium minerals like gibbsite. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Galena",
+   "tier": 2
+  },
+  {
+   "answer": "Cinnabar",
+   "tier": 2
+  },
+  {
+   "answer": "Asbestos",
+   "aliases": [
+    "Chrysotile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apatite",
+   "tier": 3
+  },
+  {
+   "answer": "Orthoclase",
+   "tier": 3
+  },
+  {
+   "answer": "Kaolinite",
+   "aliases": [
+    "Kaolin",
+    "China clay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornblende",
+   "tier": 3
+  },
+  {
+   "answer": "Augite",
+   "tier": 3
+  },
+  {
+   "answer": "Pyroxene",
+   "aliases": [
+    "Pyroxenes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amphibole",
+   "aliases": [
+    "Amphiboles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garnierite",
+   "tier": 3
+  },
+  {
+   "answer": "Muscovite",
+   "tier": 3
+  },
+  {
+   "answer": "Biotite",
+   "tier": 3
+  },
+  {
+   "answer": "Serpentine",
+   "tier": 3
+  },
+  {
+   "answer": "Dolomite",
+   "tier": 2
+  },
+  {
+   "answer": "Aragonite",
+   "tier": 3
+  },
+  {
+   "answer": "Borax",
+   "tier": 3
+  },
+  {
+   "answer": "Uraninite",
+   "aliases": [
+    "Pitchblende"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cassiterite",
+   "aliases": [
+    "Tinstone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chalcopyrite",
+   "tier": 3
+  },
+  {
+   "answer": "Sphalerite",
+   "aliases": [
+    "Zinc blende"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bornite",
+   "aliases": [
+    "Peacock ore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moonstone",
+   "tier": 2
+  },
+  {
+   "answer": "Labradorite",
+   "tier": 2
+  },
+  {
+   "answer": "Sunstone",
+   "tier": 3
+  },
+  {
+   "answer": "Spinel",
+   "tier": 3
+  },
+  {
+   "answer": "Tanzanite",
+   "aliases": [
+    "Zoisite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kunzite",
+   "aliases": [
+    "Spodumene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexandrite",
+   "aliases": [
+    "Chrysoberyl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhodochrosite",
+   "tier": 3
+  },
+  {
+   "answer": "Rhodonite",
+   "tier": 3
+  },
+  {
+   "answer": "Sodalite",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger's eye",
+   "aliases": [
+    "Tiger eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aventurine",
+   "tier": 3
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Water ice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plagioclase",
+   "aliases": [
+    "Albite",
+    "Anorthite",
+    "Oligoclase",
+    "Andesine",
+    "Bytownite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microcline",
+   "aliases": [
+    "Amazonite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sanidine",
+   "tier": 3
+  },
+  {
+   "answer": "Nepheline",
+   "tier": 3
+  },
+  {
+   "answer": "Leucite",
+   "tier": 3
+  },
+  {
+   "answer": "Zeolite",
+   "aliases": [
+    "Zeolites",
+    "Natrolite",
+    "Stilbite",
+    "Heulandite",
+    "Chabazite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kyanite",
+   "tier": 3
+  },
+  {
+   "answer": "Andalusite",
+   "aliases": [
+    "Chiastolite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sillimanite",
+   "tier": 3
+  },
+  {
+   "answer": "Staurolite",
+   "aliases": [
+    "Fairy cross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Epidote",
+   "tier": 3
+  },
+  {
+   "answer": "Vesuvianite",
+   "aliases": [
+    "Idocrase"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titanite",
+   "aliases": [
+    "Sphene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rutile",
+   "tier": 3
+  },
+  {
+   "answer": "Ilmenite",
+   "tier": 3
+  },
+  {
+   "answer": "Chromite",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrolusite",
+   "tier": 3
+  },
+  {
+   "answer": "Wolframite",
+   "tier": 3
+  },
+  {
+   "answer": "Scheelite",
+   "tier": 3
+  },
+  {
+   "answer": "Molybdenite",
+   "tier": 3
+  },
+  {
+   "answer": "Stibnite",
+   "tier": 3
+  },
+  {
+   "answer": "Realgar",
+   "tier": 3
+  },
+  {
+   "answer": "Orpiment",
+   "tier": 3
+  },
+  {
+   "answer": "Arsenopyrite",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrrhotite",
+   "tier": 3
+  },
+  {
+   "answer": "Pentlandite",
+   "tier": 3
+  },
+  {
+   "answer": "Marcasite",
+   "tier": 3
+  },
+  {
+   "answer": "Cuprite",
+   "tier": 3
+  },
+  {
+   "answer": "Chalcocite",
+   "tier": 3
+  },
+  {
+   "answer": "Covellite",
+   "tier": 3
+  },
+  {
+   "answer": "Tetrahedrite",
+   "tier": 3
+  },
+  {
+   "answer": "Enargite",
+   "tier": 3
+  },
+  {
+   "answer": "Smithsonite",
+   "tier": 3
+  },
+  {
+   "answer": "Hemimorphite",
+   "tier": 3
+  },
+  {
+   "answer": "Cerussite",
+   "tier": 3
+  },
+  {
+   "answer": "Anglesite",
+   "tier": 3
+  },
+  {
+   "answer": "Pyromorphite",
+   "tier": 3
+  },
+  {
+   "answer": "Vanadinite",
+   "tier": 3
+  },
+  {
+   "answer": "Wulfenite",
+   "tier": 3
+  },
+  {
+   "answer": "Crocoite",
+   "tier": 3
+  },
+  {
+   "answer": "Barite",
+   "aliases": [
+    "Baryte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celestine",
+   "aliases": [
+    "Celestite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anhydrite",
+   "tier": 3
+  },
+  {
+   "answer": "Siderite",
+   "tier": 3
+  },
+  {
+   "answer": "Magnesite",
+   "tier": 3
+  },
+  {
+   "answer": "Rhodolite",
+   "tier": 3
+  },
+  {
+   "answer": "Witherite",
+   "tier": 3
+  },
+  {
+   "answer": "Strontianite",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvite",
+   "tier": 3
+  },
+  {
+   "answer": "Carnallite",
+   "tier": 3
+  },
+  {
+   "answer": "Trona",
+   "tier": 3
+  },
+  {
+   "answer": "Natron",
+   "tier": 3
+  },
+  {
+   "answer": "Nitratine",
+   "aliases": [
+    "Chile saltpetre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Niter",
+   "aliases": [
+    "Nitre",
+    "Saltpetre",
+    "Saltpeter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cryolite",
+   "tier": 3
+  },
+  {
+   "answer": "Monazite",
+   "tier": 3
+  },
+  {
+   "answer": "Bastnäsite",
+   "tier": 3
+  },
+  {
+   "answer": "Xenotime",
+   "tier": 3
+  },
+  {
+   "answer": "Columbite",
+   "aliases": [
+    "Tantalite",
+    "Coltan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pollucite",
+   "tier": 3
+  },
+  {
+   "answer": "Lepidolite",
+   "tier": 3
+  },
+  {
+   "answer": "Petalite",
+   "tier": 3
+  },
+  {
+   "answer": "Amblygonite",
+   "tier": 3
+  },
+  {
+   "answer": "Lazulite",
+   "tier": 3
+  },
+  {
+   "answer": "Variscite",
+   "tier": 3
+  },
+  {
+   "answer": "Chrysocolla",
+   "tier": 3
+  },
+  {
+   "answer": "Dioptase",
+   "tier": 3
+  },
+  {
+   "answer": "Prehnite",
+   "tier": 3
+  },
+  {
+   "answer": "Datolite",
+   "tier": 3
+  },
+  {
+   "answer": "Axinite",
+   "tier": 3
+  },
+  {
+   "answer": "Benitoite",
+   "tier": 3
+  },
+  {
+   "answer": "Cordierite",
+   "aliases": [
+    "Iolite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diopside",
+   "aliases": [
+    "Chrome diopside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enstatite",
+   "tier": 3
+  },
+  {
+   "answer": "Hypersthene",
+   "tier": 3
+  },
+  {
+   "answer": "Wollastonite",
+   "tier": 3
+  },
+  {
+   "answer": "Tremolite",
+   "tier": 3
+  },
+  {
+   "answer": "Actinolite",
+   "tier": 3
+  },
+  {
+   "answer": "Glaucophane",
+   "tier": 3
+  },
+  {
+   "answer": "Chlorite",
+   "tier": 3
+  },
+  {
+   "answer": "Vermiculite",
+   "tier": 3
+  },
+  {
+   "answer": "Montmorillonite",
+   "aliases": [
+    "Bentonite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Illite",
+   "tier": 3
+  },
+  {
+   "answer": "Glauconite",
+   "tier": 3
+  },
+  {
+   "answer": "Halloysite",
+   "tier": 3
+  },
+  {
+   "answer": "Gibbsite",
+   "tier": 3
+  },
+  {
+   "answer": "Boehmite",
+   "tier": 3
+  },
+  {
+   "answer": "Goethite",
+   "tier": 3
+  },
+  {
+   "answer": "Limonite",
+   "tier": 3
+  },
+  {
+   "answer": "Lepidocrocite",
+   "tier": 3
+  },
+  {
+   "answer": "Psilomelane",
+   "tier": 3
+  },
+  {
+   "answer": "Manganite",
+   "tier": 3
+  },
+  {
+   "answer": "Cobaltite",
+   "tier": 3
+  },
+  {
+   "answer": "Erythrite",
+   "aliases": [
+    "Cobalt bloom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Annabergite",
+   "tier": 3
+  },
+  {
+   "answer": "Nickeline",
+   "aliases": [
+    "Niccolite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Millerite",
+   "tier": 3
+  },
+  {
+   "answer": "Proustite",
+   "aliases": [
+    "Ruby silver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyrargyrite",
+   "tier": 3
+  },
+  {
+   "answer": "Argentite",
+   "aliases": [
+    "Acanthite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrum",
+   "tier": 3
+  },
+  {
+   "answer": "Sperrylite",
+   "tier": 3
+  },
+  {
+   "answer": "Calaverite",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvanite",
+   "tier": 3
+  },
+  {
+   "answer": "Krennerite",
+   "tier": 3
+  },
+  {
+   "answer": "Native bismuth",
+   "aliases": [
+    "Bismuth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native arsenic",
+   "aliases": [
+    "Arsenic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native mercury",
+   "aliases": [
+    "Mercury",
+    "Quicksilver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native lead",
+   "aliases": [
+    "Lead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native zinc",
+   "aliases": [
+    "Zinc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Native tin",
+   "aliases": [
+    "Tin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palladium",
+   "aliases": [
+    "Native palladium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osmiridium",
+   "aliases": [
+    "Iridosmine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moissanite",
+   "tier": 3
+  },
+  {
+   "answer": "Lonsdaleite",
+   "tier": 3
+  },
+  {
+   "answer": "Stishovite",
+   "tier": 3
+  },
+  {
+   "answer": "Coesite",
+   "tier": 3
+  },
+  {
+   "answer": "Tridymite",
+   "tier": 3
+  },
+  {
+   "answer": "Cristobalite",
+   "tier": 3
+  },
+  {
+   "answer": "Ulexite",
+   "aliases": [
+    "TV rock",
+    "Television stone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colemanite",
+   "tier": 3
+  },
+  {
+   "answer": "Kernite",
+   "tier": 3
+  },
+  {
+   "answer": "Hanksite",
+   "tier": 3
+  },
+  {
+   "answer": "Thenardite",
+   "tier": 3
+  },
+  {
+   "answer": "Mirabilite",
+   "aliases": [
+    "Glauber's salt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Epsomite",
+   "aliases": [
+    "Epsom salt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alunite",
+   "tier": 3
+  },
+  {
+   "answer": "Jarosite",
+   "tier": 3
+  },
+  {
+   "answer": "Atacamite",
+   "tier": 3
+  },
+  {
+   "answer": "Brochantite",
+   "tier": 3
+  },
+  {
+   "answer": "Linarite",
+   "tier": 3
+  },
+  {
+   "answer": "Boleite",
+   "tier": 3
+  },
+  {
+   "answer": "Torbernite",
+   "tier": 3
+  },
+  {
+   "answer": "Autunite",
+   "tier": 3
+  },
+  {
+   "answer": "Carnotite",
+   "tier": 3
+  },
+  {
+   "answer": "Coffinite",
+   "tier": 3
+  },
+  {
+   "answer": "Thorianite",
+   "tier": 3
+  },
+  {
+   "answer": "Thorite",
+   "tier": 3
+  },
+  {
+   "answer": "Painite",
+   "tier": 4
+  },
+  {
+   "answer": "Taaffeite",
+   "tier": 4
+  },
+  {
+   "answer": "Grandidierite",
+   "tier": 4
+  },
+  {
+   "answer": "Jeremejevite",
+   "tier": 4
+  },
+  {
+   "answer": "Poudretteite",
+   "tier": 4
+  },
+  {
+   "answer": "Musgravite",
+   "tier": 4
+  },
+  {
+   "answer": "Serendibite",
+   "tier": 4
+  },
+  {
+   "answer": "Red beryl",
+   "aliases": [
+    "Bixbite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Larimar",
+   "aliases": [
+    "Pectolite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Charoite",
+   "tier": 4
+  },
+  {
+   "answer": "Sugilite",
+   "tier": 4
+  },
+  {
+   "answer": "Seraphinite",
+   "aliases": [
+    "Clinochlore"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kammererite",
+   "tier": 4
+  },
+  {
+   "answer": "Cavansite",
+   "tier": 4
+  },
+  {
+   "answer": "Pentagonite",
+   "tier": 4
+  },
+  {
+   "answer": "Apophyllite",
+   "tier": 4
+  },
+  {
+   "answer": "Okenite",
+   "tier": 4
+  },
+  {
+   "answer": "Thomsonite",
+   "tier": 4
+  },
+  {
+   "answer": "Scolecite",
+   "tier": 4
+  },
+  {
+   "answer": "Mesolite",
+   "tier": 4
+  },
+  {
+   "answer": "Analcime",
+   "tier": 4
+  },
+  {
+   "answer": "Hauyne",
+   "tier": 4
+  },
+  {
+   "answer": "Scapolite",
+   "tier": 4
+  },
+  {
+   "answer": "Cancrinite",
+   "tier": 4
+  },
+  {
+   "answer": "Pyrophyllite",
+   "tier": 4
+  },
+  {
+   "answer": "Sepiolite",
+   "aliases": [
+    "Meerschaum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Palygorskite",
+   "aliases": [
+    "Attapulgite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zunyite",
+   "tier": 4
+  },
+  {
+   "answer": "Hambergite",
+   "tier": 4
+  },
+  {
+   "answer": "Phenakite",
+   "aliases": [
+    "Phenacite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Euclase",
+   "tier": 4
+  },
+  {
+   "answer": "Bertrandite",
+   "tier": 4
+  },
+  {
+   "answer": "Antigorite",
+   "tier": 4
+  },
+  {
+   "answer": "Lizardite",
+   "tier": 4
+  },
+  {
+   "answer": "Brucite",
+   "tier": 4
+  },
+  {
+   "answer": "Periclase",
+   "tier": 4
+  },
+  {
+   "answer": "Bridgmanite",
+   "tier": 4
+  },
+  {
+   "answer": "Ringwoodite",
+   "tier": 4
+  },
+  {
+   "answer": "Wadsleyite",
+   "tier": 4
+  },
+  {
+   "answer": "Majorite",
+   "tier": 4
+  },
+  {
+   "answer": "Davemaoite",
+   "tier": 4
+  },
+  {
+   "answer": "Zabuyelite",
+   "tier": 4
+  },
+  {
+   "answer": "Schreibersite",
+   "tier": 4
+  },
+  {
+   "answer": "Troilite",
+   "tier": 4
+  },
+  {
+   "answer": "Kamacite",
+   "tier": 4
+  },
+  {
+   "answer": "Taenite",
+   "tier": 4
+  },
+  {
+   "answer": "Tranquillityite",
+   "tier": 4
+  },
+  {
+   "answer": "Armalcolite",
+   "tier": 4
+  },
+  {
+   "answer": "Pyroxferroite",
+   "tier": 4
+  },
+  {
+   "answer": "Jadarite",
+   "tier": 6,
+   "lore": "A borate mineral found in Serbia's Jadar valley in 2004. Its formula matched the fictional kryptonite in a Superman film, though it is white and not glowing."
+  },
+  {
+   "answer": "Edscottite",
+   "tier": 6,
+   "lore": "An iron carbide first described in 2019 from the Wedderburn meteorite, found in Victoria in 1951. It had never been seen in nature before."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mineral",
+   "aliases": [
+    "Minerals",
+    "Crystal",
+    "Gem",
+    "Gemstone",
+    "Rock",
+    "Ore",
+    "Stone"
+   ],
+   "reason": "Which mineral? The deep wants a name."
+  },
+  {
+   "answer": "Granite",
+   "aliases": [
+    "Basalt",
+    "Marble",
+    "Limestone",
+    "Sandstone",
+    "Slate",
+    "Shale",
+    "Pumice",
+    "Chalk",
+    "Coal",
+    "Lava",
+    "Gneiss"
+   ],
+   "reason": "A rock, made of several minerals or of no single one. Which mineral is in it?"
+  },
+  {
+   "answer": "Pearl",
+   "aliases": [
+    "Amber",
+    "Coral",
+    "Jet",
+    "Ivory"
+   ],
+   "reason": "Made by a living thing, not a true mineral."
+  },
+  {
+   "answer": "Kryptonite",
+   "aliases": [
+    "Vibranium",
+    "Adamantium",
+    "Mithril",
+    "Dilithium"
+   ],
+   "reason": "A mineral from fiction. The deep wants one from the ground."
+  },
+  {
+   "answer": "Steel",
+   "aliases": [
+    "Bronze",
+    "Brass",
+    "Aluminium foil",
+    "Concrete",
+    "Glass"
+   ],
+   "reason": "Made by people, not found in nature."
+  }
+ ],
+ "section": "Starters"
+}

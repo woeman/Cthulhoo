@@ -1,0 +1,827 @@
+{
+ "id": "geography-uk-cities",
+ "text": "Name a city or town in the United Kingdom.",
+ "category": "geography",
+ "flavor": "Rain on slate roofs, fog on the river, chimney smoke going grey. The tide remembers every harbour.",
+ "rules": "Any city or town in England, Scotland, Wales or Northern Ireland, by its usual name.",
+ "answers": [
+  {
+   "answer": "London",
+   "aliases": [
+    "Londen",
+    "The Big Smoke"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Manchester",
+   "aliases": [
+    "Manc",
+    "Manny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liverpool",
+   "aliases": [
+    "Liverpol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Birmingham",
+   "aliases": [
+    "Brum",
+    "Birmingam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Edinburgh",
+   "aliases": [
+    "Edinborough",
+    "Edinburough",
+    "Edinborgh",
+    "Edinbrugh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glasgow",
+   "tier": 1
+  },
+  {
+   "answer": "Cardiff",
+   "tier": 1
+  },
+  {
+   "answer": "Belfast",
+   "tier": 1
+  },
+  {
+   "answer": "Leeds",
+   "tier": 1
+  },
+  {
+   "answer": "Bristol",
+   "tier": 1
+  },
+  {
+   "answer": "Oxford",
+   "tier": 2
+  },
+  {
+   "answer": "Cambridge",
+   "tier": 2
+  },
+  {
+   "answer": "Newcastle",
+   "aliases": [
+    "Newcastle upon Tyne",
+    "Toon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheffield",
+   "tier": 2
+  },
+  {
+   "answer": "Nottingham",
+   "tier": 2
+  },
+  {
+   "answer": "Leicester",
+   "tier": 2
+  },
+  {
+   "answer": "York",
+   "tier": 2
+  },
+  {
+   "answer": "Bath",
+   "tier": 2
+  },
+  {
+   "answer": "Brighton",
+   "aliases": [
+    "Brighton and Hove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southampton",
+   "tier": 2
+  },
+  {
+   "answer": "Portsmouth",
+   "aliases": [
+    "Pompey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aberdeen",
+   "tier": 2
+  },
+  {
+   "answer": "Dundee",
+   "tier": 2
+  },
+  {
+   "answer": "Inverness",
+   "tier": 2
+  },
+  {
+   "answer": "Swansea",
+   "tier": 2
+  },
+  {
+   "answer": "Coventry",
+   "tier": 2
+  },
+  {
+   "answer": "Plymouth",
+   "tier": 2
+  },
+  {
+   "answer": "Norwich",
+   "tier": 2
+  },
+  {
+   "answer": "Canterbury",
+   "tier": 2
+  },
+  {
+   "answer": "Exeter",
+   "tier": 2
+  },
+  {
+   "answer": "Hull",
+   "aliases": [
+    "Kingston upon Hull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bradford",
+   "tier": 2
+  },
+  {
+   "answer": "Sunderland",
+   "tier": 2
+  },
+  {
+   "answer": "Stoke",
+   "aliases": [
+    "Stoke-on-Trent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Derry",
+   "aliases": [
+    "Londonderry",
+    "Derry Londonderry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reading",
+   "tier": 2
+  },
+  {
+   "answer": "Milton Keynes",
+   "aliases": [
+    "MK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackpool",
+   "tier": 2
+  },
+  {
+   "answer": "Wolverhampton",
+   "aliases": [
+    "Wolves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chester",
+   "tier": 2
+  },
+  {
+   "answer": "Durham",
+   "tier": 2
+  },
+  {
+   "answer": "Winchester",
+   "tier": 2
+  },
+  {
+   "answer": "Salisbury",
+   "tier": 2
+  },
+  {
+   "answer": "Stirling",
+   "tier": 2
+  },
+  {
+   "answer": "Perth",
+   "tier": 2
+  },
+  {
+   "answer": "Newport",
+   "tier": 2
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 2
+  },
+  {
+   "answer": "Gloucester",
+   "tier": 2
+  },
+  {
+   "answer": "Worcester",
+   "tier": 2
+  },
+  {
+   "answer": "Hereford",
+   "tier": 2
+  },
+  {
+   "answer": "Carlisle",
+   "tier": 2
+  },
+  {
+   "answer": "Lancaster",
+   "tier": 2
+  },
+  {
+   "answer": "Preston",
+   "tier": 2
+  },
+  {
+   "answer": "Wakefield",
+   "tier": 2
+  },
+  {
+   "answer": "Peterborough",
+   "tier": 2
+  },
+  {
+   "answer": "Ipswich",
+   "tier": 2
+  },
+  {
+   "answer": "Colchester",
+   "tier": 2
+  },
+  {
+   "answer": "Luton",
+   "tier": 2
+  },
+  {
+   "answer": "Watford",
+   "tier": 2
+  },
+  {
+   "answer": "Bournemouth",
+   "tier": 2
+  },
+  {
+   "answer": "St Andrews",
+   "tier": 3
+  },
+  {
+   "answer": "St Albans",
+   "tier": 3
+  },
+  {
+   "answer": "St Davids",
+   "tier": 3
+  },
+  {
+   "answer": "Wells",
+   "tier": 3
+  },
+  {
+   "answer": "Ely",
+   "tier": 3
+  },
+  {
+   "answer": "Truro",
+   "tier": 3
+  },
+  {
+   "answer": "Chichester",
+   "tier": 3
+  },
+  {
+   "answer": "Lichfield",
+   "tier": 3
+  },
+  {
+   "answer": "Ripon",
+   "tier": 3
+  },
+  {
+   "answer": "Armagh",
+   "tier": 3
+  },
+  {
+   "answer": "Lisburn",
+   "tier": 3
+  },
+  {
+   "answer": "Newry",
+   "tier": 3
+  },
+  {
+   "answer": "Bangor",
+   "tier": 3
+  },
+  {
+   "answer": "St Asaph",
+   "tier": 3
+  },
+  {
+   "answer": "Wrexham",
+   "tier": 3
+  },
+  {
+   "answer": "Dunfermline",
+   "tier": 3
+  },
+  {
+   "answer": "Middlesbrough",
+   "aliases": [
+    "Middlesborough",
+    "Boro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huddersfield",
+   "tier": 3
+  },
+  {
+   "answer": "Halifax",
+   "tier": 3
+  },
+  {
+   "answer": "Doncaster",
+   "tier": 3
+  },
+  {
+   "answer": "Rotherham",
+   "tier": 3
+  },
+  {
+   "answer": "Barnsley",
+   "tier": 3
+  },
+  {
+   "answer": "Bolton",
+   "tier": 3
+  },
+  {
+   "answer": "Wigan",
+   "tier": 3
+  },
+  {
+   "answer": "Oldham",
+   "tier": 3
+  },
+  {
+   "answer": "Rochdale",
+   "tier": 3
+  },
+  {
+   "answer": "Stockport",
+   "tier": 3
+  },
+  {
+   "answer": "Salford",
+   "tier": 3
+  },
+  {
+   "answer": "Blackburn",
+   "tier": 3
+  },
+  {
+   "answer": "Burnley",
+   "tier": 3
+  },
+  {
+   "answer": "Warrington",
+   "tier": 3
+  },
+  {
+   "answer": "Northampton",
+   "tier": 3
+  },
+  {
+   "answer": "Swindon",
+   "tier": 3
+  },
+  {
+   "answer": "Slough",
+   "tier": 3
+  },
+  {
+   "answer": "Cheltenham",
+   "tier": 3
+  },
+  {
+   "answer": "Harrogate",
+   "tier": 3
+  },
+  {
+   "answer": "Scarborough",
+   "tier": 3
+  },
+  {
+   "answer": "Whitby",
+   "tier": 3
+  },
+  {
+   "answer": "Grimsby",
+   "tier": 3
+  },
+  {
+   "answer": "Southend",
+   "aliases": [
+    "Southend-on-Sea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dover",
+   "tier": 3
+  },
+  {
+   "answer": "Folkestone",
+   "tier": 3
+  },
+  {
+   "answer": "Margate",
+   "tier": 3
+  },
+  {
+   "answer": "Hastings",
+   "tier": 3
+  },
+  {
+   "answer": "Eastbourne",
+   "tier": 3
+  },
+  {
+   "answer": "Torquay",
+   "tier": 3
+  },
+  {
+   "answer": "Penzance",
+   "tier": 3
+  },
+  {
+   "answer": "Falmouth",
+   "tier": 3
+  },
+  {
+   "answer": "Stratford-upon-Avon",
+   "aliases": [
+    "Stratford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Windsor",
+   "tier": 3
+  },
+  {
+   "answer": "Guildford",
+   "tier": 3
+  },
+  {
+   "answer": "Crawley",
+   "tier": 3
+  },
+  {
+   "answer": "Basingstoke",
+   "tier": 3
+  },
+  {
+   "answer": "Maidstone",
+   "tier": 3
+  },
+  {
+   "answer": "Chelmsford",
+   "tier": 3
+  },
+  {
+   "answer": "Derby",
+   "tier": 3
+  },
+  {
+   "answer": "Telford",
+   "tier": 3
+  },
+  {
+   "answer": "Shrewsbury",
+   "tier": 3
+  },
+  {
+   "answer": "Kendal",
+   "tier": 3
+  },
+  {
+   "answer": "Darlington",
+   "tier": 3
+  },
+  {
+   "answer": "Gateshead",
+   "tier": 3
+  },
+  {
+   "answer": "Hartlepool",
+   "tier": 3
+  },
+  {
+   "answer": "Paisley",
+   "tier": 3
+  },
+  {
+   "answer": "Livingston",
+   "tier": 3
+  },
+  {
+   "answer": "Kilmarnock",
+   "tier": 3
+  },
+  {
+   "answer": "Ayr",
+   "tier": 3
+  },
+  {
+   "answer": "Fort William",
+   "tier": 3
+  },
+  {
+   "answer": "Oban",
+   "tier": 3
+  },
+  {
+   "answer": "Aberystwyth",
+   "tier": 3
+  },
+  {
+   "answer": "Llandudno",
+   "tier": 3
+  },
+  {
+   "answer": "Merthyr Tydfil",
+   "tier": 3
+  },
+  {
+   "answer": "Caernarfon",
+   "tier": 3
+  },
+  {
+   "answer": "Carmarthen",
+   "tier": 3
+  },
+  {
+   "answer": "Brecon",
+   "tier": 3
+  },
+  {
+   "answer": "Bury",
+   "tier": 3
+  },
+  {
+   "answer": "Hove",
+   "tier": 3
+  },
+  {
+   "answer": "Lerwick",
+   "tier": 4
+  },
+  {
+   "answer": "Kirkwall",
+   "tier": 4
+  },
+  {
+   "answer": "Stornoway",
+   "tier": 4
+  },
+  {
+   "answer": "Elgin",
+   "tier": 4
+  },
+  {
+   "answer": "Enniskillen",
+   "tier": 4
+  },
+  {
+   "answer": "Coleraine",
+   "tier": 4
+  },
+  {
+   "answer": "Ballymena",
+   "tier": 4
+  },
+  {
+   "answer": "Portrush",
+   "tier": 4
+  },
+  {
+   "answer": "Llanelli",
+   "tier": 4
+  },
+  {
+   "answer": "Bridgend",
+   "tier": 4
+  },
+  {
+   "answer": "Barry",
+   "tier": 4
+  },
+  {
+   "answer": "Holyhead",
+   "tier": 4
+  },
+  {
+   "answer": "Berwick-upon-Tweed",
+   "aliases": [
+    "Berwick"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hexham",
+   "tier": 4
+  },
+  {
+   "answer": "Kingston upon Thames",
+   "aliases": [
+    "Kingston"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bedford",
+   "tier": 4
+  },
+  {
+   "answer": "High Wycombe",
+   "tier": 4
+  },
+  {
+   "answer": "Aylesbury",
+   "tier": 4
+  },
+  {
+   "answer": "Huntingdon",
+   "tier": 4
+  },
+  {
+   "answer": "King's Lynn",
+   "tier": 4
+  },
+  {
+   "answer": "Great Yarmouth",
+   "tier": 4
+  },
+  {
+   "answer": "Lowestoft",
+   "tier": 4
+  },
+  {
+   "answer": "Bury St Edmunds",
+   "tier": 4
+  },
+  {
+   "answer": "Taunton",
+   "tier": 4
+  },
+  {
+   "answer": "Yeovil",
+   "tier": 4
+  },
+  {
+   "answer": "Barnstaple",
+   "tier": 4
+  },
+  {
+   "answer": "Poole",
+   "tier": 4
+  },
+  {
+   "answer": "Weymouth",
+   "tier": 4
+  },
+  {
+   "answer": "Dorchester",
+   "tier": 4
+  },
+  {
+   "answer": "Bognor Regis",
+   "tier": 4
+  },
+  {
+   "answer": "Worthing",
+   "tier": 4
+  },
+  {
+   "answer": "Tunbridge Wells",
+   "aliases": [
+    "Royal Tunbridge Wells"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mansfield",
+   "tier": 4
+  },
+  {
+   "answer": "Chesterfield",
+   "tier": 4
+  },
+  {
+   "answer": "Macclesfield",
+   "tier": 4
+  },
+  {
+   "answer": "Crewe",
+   "tier": 4
+  },
+  {
+   "answer": "Kidderminster",
+   "tier": 4
+  },
+  {
+   "answer": "Grantham",
+   "tier": 4
+  },
+  {
+   "answer": "Boston",
+   "tier": 4
+  },
+  {
+   "answer": "Llanfairpwllgwyngyll",
+   "aliases": [
+    "Llanfairpwll",
+    "Llanfair PG",
+    "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch"
+   ],
+   "tier": 6,
+   "lore": "A village on Anglesey whose 58-letter railway-station name was dreamt up in the 1860s to draw tourists. It means St Mary's church in the hollow of white hazel, and more."
+  },
+  {
+   "answer": "Kirkcaldy",
+   "tier": 6,
+   "lore": "A Fife town called the Lang Toun for its long main street. Economist Adam Smith was born there in 1723."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland",
+    "Britain",
+    "UK",
+    "Great Britain"
+   ],
+   "reason": "That is a country, not a city. Which city?"
+  },
+  {
+   "answer": "Dublin",
+   "aliases": [
+    "Cork",
+    "Galway",
+    "Limerick"
+   ],
+   "reason": "A city in the Republic of Ireland, not the United Kingdom."
+  },
+  {
+   "answer": "Yorkshire",
+   "aliases": [
+    "Kent",
+    "Devon",
+    "Lancashire",
+    "Essex",
+    "Surrey"
+   ],
+   "reason": "That is a county. Which city or town in it?"
+  }
+ ],
+ "section": "World"
+}

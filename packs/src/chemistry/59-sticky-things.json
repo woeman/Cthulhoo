@@ -1,0 +1,750 @@
+{
+ "id": "chemistry-sticky-things",
+ "text": "Name something that is sticky.",
+ "category": "misc",
+ "flavor": "Tar on the rocks and something on the hull that will not let go. Name what sticks.",
+ "rules": "Anything sticky, gluey or gooey that sticks to your fingers or to other things.",
+ "answers": [
+  {
+   "answer": "Glue",
+   "aliases": [
+    "Glu",
+    "Glue stick",
+    "PVA",
+    "Clag",
+    "Superglue",
+    "Glue gun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honey",
+   "aliases": [
+    "Huney",
+    "Hunny",
+    "Honey comb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tape",
+   "aliases": [
+    "Sticky tape",
+    "Sellotape",
+    "Scotch tape",
+    "Sticky tap",
+    "Masking tape",
+    "Duct tape",
+    "Gaffer tape",
+    "Packing tape"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gum",
+   "aliases": [
+    "Chewing gum",
+    "Bubble gum",
+    "Chewie",
+    "Chuddy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Slime",
+   "aliases": [
+    "Slimes",
+    "Slyme",
+    "Goo",
+    "Gloop",
+    "Gak"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sticker",
+   "aliases": [
+    "Stickers",
+    "Stickas",
+    "Stiker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Syrup",
+   "aliases": [
+    "Maple syrup",
+    "Golden syrup",
+    "Pancake syrup",
+    "Treacle",
+    "Cordial"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jam",
+   "aliases": [
+    "Jelly",
+    "Strawberry jam",
+    "Jams",
+    "Marmalade"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toffee",
+   "aliases": [
+    "Caramel",
+    "Caramels",
+    "Butterscotch",
+    "Fudge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peanut butter",
+   "aliases": [
+    "Penut butter",
+    "PB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nutella",
+   "aliases": [
+    "Chocolate spread",
+    "Melted chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blu Tack",
+   "aliases": [
+    "Blue tack",
+    "Poster putty",
+    "Blu tak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky note",
+   "aliases": [
+    "Sticky notes",
+    "Post-it",
+    "Post-it note",
+    "Post-its"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Band-Aid",
+   "aliases": [
+    "Plaster",
+    "Bandage",
+    "Elastoplast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollipop",
+   "aliases": [
+    "Lollipops",
+    "Lollypop",
+    "Lolly",
+    "Lollies",
+    "Candy",
+    "Gummy bears",
+    "Gummies",
+    "Jelly beans",
+    "Snakes",
+    "Allen's snakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice block juice",
+   "aliases": [
+    "Melted ice cream",
+    "Melting ice cream",
+    "Drippy ice block",
+    "Icy pole drips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marshmallow",
+   "aliases": [
+    "Marshmallows",
+    "Toasted marshmallow",
+    "Marshmellow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sap",
+   "aliases": [
+    "Tree sap",
+    "Tree gum",
+    "Resin",
+    "Pine sap",
+    "Amber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider web",
+   "aliases": [
+    "Cobweb",
+    "Cobwebs",
+    "Spider silk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snail trail",
+   "aliases": [
+    "Snail slime",
+    "Slug",
+    "Slugs",
+    "Snail",
+    "Snails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Tree frog",
+    "Frog feet",
+    "Gecko",
+    "Gecko feet",
+    "Gecko toes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Velcro",
+   "aliases": [
+    "Velcro strap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mud",
+   "aliases": [
+    "Muddy",
+    "Clay",
+    "Play-Doh",
+    "Playdough",
+    "Plasticine",
+    "Putty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paint",
+   "aliases": [
+    "Wet paint",
+    "Finger paint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fly paper",
+   "aliases": [
+    "Fly trap",
+    "Fly strip",
+    "Venus flytrap",
+    "Sundew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tar",
+   "aliases": [
+    "Bitumen",
+    "Hot road",
+    "Asphalt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky rice",
+   "aliases": [
+    "Rice",
+    "Glutinous rice",
+    "Mochi",
+    "Sushi rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dates",
+   "aliases": [
+    "Date",
+    "Sticky date pudding",
+    "Sticky date",
+    "Figs",
+    "Dried fruit",
+    "Raisins",
+    "Sultanas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky buns",
+   "aliases": [
+    "Cinnamon roll",
+    "Cinnamon scroll",
+    "Chelsea bun",
+    "Iced bun",
+    "Glazed donut",
+    "Glazed doughnut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky toffee pudding",
+   "aliases": [
+    "Pudding",
+    "Caramel sauce",
+    "Chocolate sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sauce",
+   "aliases": [
+    "Tomato sauce",
+    "Ketchup",
+    "BBQ sauce",
+    "Barbecue sauce",
+    "Sweet chilli sauce",
+    "Soy sauce",
+    "Hoisin sauce",
+    "Plum sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky fingers",
+   "aliases": [
+    "Dirty hands",
+    "Sticky hands",
+    "Grubby hands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soft drink",
+   "aliases": [
+    "Spilt soft drink",
+    "Coke",
+    "Lemonade",
+    "Fizzy drink",
+    "Spilled drink",
+    "Juice",
+    "Spilt juice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Condensed milk",
+   "aliases": [
+    "Sweetened condensed milk",
+    "Dulce de leche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar",
+   "aliases": [
+    "Icing",
+    "Frosting",
+    "Icing sugar",
+    "Sprinkles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toffee apple",
+   "aliases": [
+    "Candy apple",
+    "Caramel apple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky floor",
+   "aliases": [
+    "Cinema floor",
+    "Movie theatre floor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair gel",
+   "aliases": [
+    "Gel",
+    "Hairspray",
+    "Wax",
+    "Hair wax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lip gloss",
+   "aliases": [
+    "Lip balm",
+    "Vaseline",
+    "Lip stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream",
+    "Zinc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky hand toy",
+   "aliases": [
+    "Sticky hand",
+    "Sticky hands toy",
+    "Wall crawler",
+    "Sticky ball",
+    "Sticky frog toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cling wrap",
+   "aliases": [
+    "Glad wrap",
+    "Cling film",
+    "Plastic wrap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envelope",
+   "aliases": [
+    "Stamp",
+    "Stamps",
+    "Envelope flap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Label",
+   "aliases": [
+    "Labels",
+    "Name tag",
+    "Name label",
+    "Price tag",
+    "Price sticker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nappy tabs",
+   "aliases": [
+    "Nappy",
+    "Nappies",
+    "Diaper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snot",
+   "aliases": [
+    "Boogers",
+    "Bogey",
+    "Boogie",
+    "Bogeys",
+    "Mucus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earwax",
+   "aliases": [
+    "Sweat",
+    "Sweaty skin",
+    "Humid day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea cucumber",
+   "aliases": [
+    "Octopus",
+    "Octopus suckers",
+    "Suckers",
+    "Squid",
+    "Barnacles",
+    "Barnacle",
+    "Limpet",
+    "Limpets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burr",
+   "aliases": [
+    "Burrs",
+    "Bindi",
+    "Bindies",
+    "Bindi-eye",
+    "Cobbler's pegs",
+    "Sticky weed",
+    "Cleavers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pine cone",
+   "aliases": [
+    "Pine cones",
+    "Pine needles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frozen pole",
+   "aliases": [
+    "Tongue on a frozen pole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plaster cast",
+   "aliases": [
+    "Paper mache",
+    "Papier mache",
+    "Wallpaper paste",
+    "Paste"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cement",
+   "aliases": [
+    "Concrete",
+    "Wet cement",
+    "Grout",
+    "Silicone",
+    "Sealant",
+    "Caulk",
+    "No More Gaps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber cement",
+   "tier": 3
+  },
+  {
+   "answer": "Epoxy",
+   "tier": 3
+  },
+  {
+   "answer": "Araldite",
+   "tier": 3
+  },
+  {
+   "answer": "Contact cement",
+   "tier": 3
+  },
+  {
+   "answer": "Hot glue",
+   "tier": 3
+  },
+  {
+   "answer": "Wood glue",
+   "tier": 3
+  },
+  {
+   "answer": "Tile glue",
+   "tier": 3
+  },
+  {
+   "answer": "Gecko tape",
+   "tier": 3
+  },
+  {
+   "answer": "Sticky trap",
+   "tier": 3
+  },
+  {
+   "answer": "Glue trap",
+   "tier": 3
+  },
+  {
+   "answer": "Bird lime",
+   "tier": 3
+  },
+  {
+   "answer": "Molasses",
+   "tier": 3
+  },
+  {
+   "answer": "Agave syrup",
+   "tier": 3
+  },
+  {
+   "answer": "Rice malt syrup",
+   "tier": 3
+  },
+  {
+   "answer": "Date syrup",
+   "tier": 3
+  },
+  {
+   "answer": "Pomegranate molasses",
+   "tier": 3
+  },
+  {
+   "answer": "Beeswax",
+   "tier": 3
+  },
+  {
+   "answer": "Candle wax",
+   "tier": 3
+  },
+  {
+   "answer": "Sealing wax",
+   "tier": 3
+  },
+  {
+   "answer": "Propolis",
+   "tier": 3,
+   "aliases": [
+    "Bee glue"
+   ]
+  },
+  {
+   "answer": "Pitch",
+   "tier": 3
+  },
+  {
+   "answer": "Shellac",
+   "tier": 3
+  },
+  {
+   "answer": "Lacquer",
+   "tier": 3
+  },
+  {
+   "answer": "Varnish",
+   "tier": 3
+  },
+  {
+   "answer": "Barnacle glue",
+   "tier": 3
+  },
+  {
+   "answer": "Mussel threads",
+   "tier": 3,
+   "aliases": [
+    "Byssus"
+   ]
+  },
+  {
+   "answer": "Sundew leaves",
+   "tier": 3
+  },
+  {
+   "answer": "Pitcher plant",
+   "tier": 3
+  },
+  {
+   "answer": "Mistletoe berries",
+   "tier": 3
+  },
+  {
+   "answer": "Gummy worms",
+   "tier": 3
+  },
+  {
+   "answer": "Jelly snakes",
+   "tier": 3
+  },
+  {
+   "answer": "Turkish delight",
+   "tier": 3
+  },
+  {
+   "answer": "Nougat",
+   "tier": 3
+  },
+  {
+   "answer": "Mochi ice cream",
+   "tier": 3
+  },
+  {
+   "answer": "Marzipan",
+   "tier": 3
+  },
+  {
+   "answer": "Halva",
+   "tier": 3
+  },
+  {
+   "answer": "Chikki",
+   "tier": 3
+  },
+  {
+   "answer": "Treacle tart",
+   "tier": 3
+  },
+  {
+   "answer": "Baklava",
+   "tier": 3
+  },
+  {
+   "answer": "Gulab jamun",
+   "tier": 3
+  },
+  {
+   "answer": "Pecan pie",
+   "tier": 3
+  },
+  {
+   "answer": "Anzac biscuits",
+   "tier": 3
+  },
+  {
+   "answer": "Pitch drop experiment",
+   "aliases": [
+    "Pitch drop"
+   ],
+   "tier": 6,
+   "lore": "Since 1927 a funnel at the University of Queensland has dripped thick black pitch. Only nine drops have fallen, the last in 2014."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Glass",
+   "aliases": [
+    "Paper",
+    "Water",
+    "Smooth",
+    "Stick"
+   ],
+   "reason": "Not sticky. Name something that sticks."
+  }
+ ],
+ "section": "Starters"
+}

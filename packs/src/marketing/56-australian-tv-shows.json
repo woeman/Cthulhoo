@@ -1,0 +1,1842 @@
+{
+ "id": "marketing-australian-tv-shows",
+ "text": "Name an Australian TV show.",
+ "category": "culture",
+ "flavor": "Soaps, quiz shows and a kangaroo who could work a radio. The deep picks up Channel 9 on a clear night.",
+ "rules": "Any television series made in Australia, from any era or genre, by its title.",
+ "answers": [
+  {
+   "answer": "Neighbours",
+   "aliases": [
+    "Neighbors",
+    "Neighbours TV show",
+    "Neighbors TV"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Home and Away",
+   "aliases": [
+    "Home n Away",
+    "H&A"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bluey",
+   "aliases": [
+    "Bluey Heeler",
+    "Bluey cartoon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kath & Kim",
+   "aliases": [
+    "Kath n Kim",
+    "Kath & Kim Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "MasterChef Australia",
+   "aliases": [
+    "MasterChef",
+    "Junior MasterChef",
+    "Junior MasterChef Australia",
+    "MasterChef Junior Australia",
+    "Celebrity MasterChef",
+    "MasterChef All Stars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Block",
+   "aliases": [
+    "The Block Australia",
+    "The Block Glasshouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Play School",
+   "aliases": [
+    "Play School Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Wiggles",
+   "aliases": [
+    "Wiggles TV",
+    "Ready Steady Wiggle",
+    "Wiggle Time"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skippy",
+   "aliases": [
+    "Skippy the Bush Kangaroo",
+    "Skippy the bush kangeroo",
+    "The Adventures of Skippy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prisoner",
+   "aliases": [
+    "Prisoner Cell Block H",
+    "Cell Block H"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A Country Practice",
+   "tier": 2
+  },
+  {
+   "answer": "The Sullivans",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Heelers",
+   "tier": 2
+  },
+  {
+   "answer": "Water Rats",
+   "tier": 2
+  },
+  {
+   "answer": "McLeod's Daughters",
+   "aliases": [
+    "McCleod's Daughters",
+    "McLeod Daughters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Packed to the Rafters",
+   "tier": 2
+  },
+  {
+   "answer": "Offspring",
+   "tier": 2
+  },
+  {
+   "answer": "Underbelly",
+   "aliases": [
+    "Underbelly: Razor",
+    "Underbelly: A Tale of Two Cities",
+    "Underbelly: The Golden Mile",
+    "Underbelly: Badness",
+    "Underbelly: Squizzy",
+    "Underbelly: Vanishing Act",
+    "Underbelly Files"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wentworth",
+   "aliases": [
+    "Wentworth Prison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rake",
+   "tier": 2
+  },
+  {
+   "answer": "The Secret Life of Us",
+   "tier": 2
+  },
+  {
+   "answer": "Round the Twist",
+   "tier": 2
+  },
+  {
+   "answer": "H2O: Just Add Water",
+   "aliases": [
+    "H2O"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hey Hey It's Saturday",
+   "aliases": [
+    "Hey Hey",
+    "Hey Hey it is Saturday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Survivor",
+   "aliases": [
+    "Survivor",
+    "Survivor Australia",
+    "Australian Survivor: All Stars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Married at First Sight",
+   "aliases": [
+    "MAFS",
+    "Married at First Sight Australia",
+    "Married at 1st Sight",
+    "MAFS Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Bachelor",
+   "aliases": [
+    "The Bachelorette",
+    "Bachelor in Paradise",
+    "The Bachelor Australia",
+    "The Bachelorette Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "My Kitchen Rules",
+   "aliases": [
+    "MKR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gogglebox",
+   "aliases": [
+    "Gogglebox Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hard Quiz",
+   "tier": 2
+  },
+  {
+   "answer": "Have You Been Paying Attention?",
+   "aliases": [
+    "HYBPA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Chaser's War on Everything",
+   "aliases": [
+    "The Chaser",
+    "CNNNN",
+    "The Chaser Decides",
+    "The Hamster Wheel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gruen",
+   "aliases": [
+    "Gruen Transfer",
+    "Gruen Planet",
+    "Gruen Nation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother and Son",
+   "tier": 2
+  },
+  {
+   "answer": "Upper Middle Bogan",
+   "tier": 2
+  },
+  {
+   "answer": "Utopia",
+   "tier": 2
+  },
+  {
+   "answer": "Frontline",
+   "tier": 2
+  },
+  {
+   "answer": "Summer Heights High",
+   "tier": 2
+  },
+  {
+   "answer": "Housos",
+   "aliases": [
+    "Housos vs Authority"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fat Pizza",
+   "aliases": [
+    "Fat Pizza vs Housos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Inbetween",
+   "aliases": [
+    "Mister Inbetween"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mystery Road",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Irish",
+   "aliases": [
+    "Jack Irish: Bad Debts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halifax f.p.",
+   "aliases": [
+    "Halifax",
+    "Halifax: Retribution"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Total Control",
+   "tier": 3
+  },
+  {
+   "answer": "Heartbreak High",
+   "tier": 3
+  },
+  {
+   "answer": "Puberty Blues",
+   "tier": 3
+  },
+  {
+   "answer": "Love My Way",
+   "tier": 3
+  },
+  {
+   "answer": "Seachange",
+   "tier": 3
+  },
+  {
+   "answer": "Romper Room",
+   "tier": 3
+  },
+  {
+   "answer": "Hi-5",
+   "aliases": [
+    "Hi Five"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bananas in Pyjamas",
+   "aliases": [
+    "Bananas in Pajamas",
+    "B1 and B2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sale of the Century",
+   "tier": 3
+  },
+  {
+   "answer": "Wheel of Fortune",
+   "tier": 3
+  },
+  {
+   "answer": "Family Feud",
+   "tier": 3
+  },
+  {
+   "answer": "Millionaire Hot Seat",
+   "aliases": [
+    "Who Wants to Be a Millionaire",
+    "Hot Seat",
+    "Who Wants to Be a Millionaire Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Chase Australia",
+   "aliases": [
+    "The Chase",
+    "The Chase Aus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Better Homes and Gardens",
+   "aliases": [
+    "BHG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Backyard Blitz",
+   "tier": 3
+  },
+  {
+   "answer": "Getaway",
+   "tier": 3
+  },
+  {
+   "answer": "Burke's Backyard",
+   "tier": 3
+  },
+  {
+   "answer": "The Footy Show",
+   "aliases": [
+    "The AFL Footy Show",
+    "The NRL Footy Show"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A Current Affair",
+   "aliases": [
+    "ACA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "60 Minutes",
+   "tier": 3
+  },
+  {
+   "answer": "Four Corners",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Story",
+   "tier": 3
+  },
+  {
+   "answer": "Q&A",
+   "tier": 3
+  },
+  {
+   "answer": "Media Watch",
+   "tier": 3
+  },
+  {
+   "answer": "Insiders",
+   "tier": 3
+  },
+  {
+   "answer": "The Project",
+   "tier": 3
+  },
+  {
+   "answer": "Sunrise",
+   "tier": 3
+  },
+  {
+   "answer": "Today",
+   "aliases": [
+    "The Today Show"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hey Dad..!",
+   "tier": 3
+  },
+  {
+   "answer": "Kingswood Country",
+   "tier": 3
+  },
+  {
+   "answer": "The Paul Hogan Show",
+   "tier": 3
+  },
+  {
+   "answer": "Comedy Company",
+   "tier": 3
+  },
+  {
+   "answer": "Fast Forward",
+   "tier": 3
+  },
+  {
+   "answer": "Full Frontal",
+   "tier": 3
+  },
+  {
+   "answer": "The Late Show",
+   "aliases": [
+    "The Late Show (Australia)",
+    "D-Generation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Good News Week",
+   "aliases": [
+    "GNW"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spicks and Specks",
+   "tier": 3
+  },
+  {
+   "answer": "Rockwiz",
+   "tier": 3
+  },
+  {
+   "answer": "Countdown",
+   "tier": 3
+  },
+  {
+   "answer": "The Micallef Programme",
+   "aliases": [
+    "Mad as Hell",
+    "Shaun Micallef's Mad as Hell",
+    "The Micallef Program",
+    "Micallef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wanted Down Under",
+   "tier": 3
+  },
+  {
+   "answer": "Border Security",
+   "tier": 3
+  },
+  {
+   "answer": "RPA",
+   "aliases": [
+    "Royal Prince Alfred"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bondi Rescue",
+   "tier": 3
+  },
+  {
+   "answer": "The Doctor Blake Mysteries",
+   "aliases": [
+    "Doctor Blake",
+    "Dr Blake",
+    "Dr Blake Mysteries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Miss Fisher's Murder Mysteries",
+   "aliases": [
+    "Miss Fisher",
+    "Miss Fisher's Modern Murder Mysteries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "City Homicide",
+   "tier": 3
+  },
+  {
+   "answer": "Stingers",
+   "tier": 3
+  },
+  {
+   "answer": "Police Rescue",
+   "tier": 3
+  },
+  {
+   "answer": "All Saints",
+   "tier": 3
+  },
+  {
+   "answer": "Flying Doctors",
+   "tier": 3
+  },
+  {
+   "answer": "Return to Eden",
+   "tier": 3
+  },
+  {
+   "answer": "The Thorn Birds",
+   "tier": 3
+  },
+  {
+   "answer": "Bodyline",
+   "tier": 3
+  },
+  {
+   "answer": "Brides of Christ",
+   "tier": 3
+  },
+  {
+   "answer": "Kings in Grass Castles",
+   "tier": 3
+  },
+  {
+   "answer": "Number 96",
+   "aliases": [
+    "Number Ninety-Six"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Young Doctors",
+   "tier": 3
+  },
+  {
+   "answer": "Sons and Daughters",
+   "tier": 3
+  },
+  {
+   "answer": "E Street",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Glenview High",
+   "tier": 3
+  },
+  {
+   "answer": "Ship to Shore",
+   "tier": 3
+  },
+  {
+   "answer": "Lift Off",
+   "tier": 3
+  },
+  {
+   "answer": "Mortified",
+   "aliases": [
+    "Mortified (TV series)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dance Academy",
+   "tier": 3
+  },
+  {
+   "answer": "Blinky Bill",
+   "aliases": [
+    "The Adventures of Blinky Bill",
+    "Blinky Bill's Extraordinary Excursion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dot and the Kangaroo",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Squiggle",
+   "tier": 4
+  },
+  {
+   "answer": "The Ferals",
+   "tier": 4
+  },
+  {
+   "answer": "Johnson and Friends",
+   "tier": 4
+  },
+  {
+   "answer": "Totally Wild",
+   "tier": 4
+  },
+  {
+   "answer": "Agro's Cartoon Connection",
+   "aliases": [
+    "Agro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cheez TV",
+   "aliases": [
+    "Cheez"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Saturday Disney",
+   "tier": 4
+  },
+  {
+   "answer": "Rove",
+   "aliases": [
+    "Rove Live",
+    "Rove McManus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thank God You're Here",
+   "aliases": [
+    "TGYH"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ja'mie: Private School Girl",
+   "aliases": [
+    "Ja'mie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "We Can Be Heroes",
+   "aliases": [
+    "We Can Be Heroes: Finding the Australian of the Year"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angry Boys",
+   "tier": 4
+  },
+  {
+   "answer": "Please Like Me",
+   "tier": 4
+  },
+  {
+   "answer": "Rosehaven",
+   "tier": 4
+  },
+  {
+   "answer": "Colin from Accounts",
+   "tier": 4
+  },
+  {
+   "answer": "Fisk",
+   "tier": 4
+  },
+  {
+   "answer": "Squinters",
+   "tier": 4
+  },
+  {
+   "answer": "Aunty Donna's Big Ol' House of Fun",
+   "aliases": [
+    "Aunty Donna"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wakefield",
+   "tier": 4
+  },
+  {
+   "answer": "Glitch",
+   "tier": 4
+  },
+  {
+   "answer": "The Kettering Incident",
+   "tier": 4
+  },
+  {
+   "answer": "Cleverman",
+   "tier": 4
+  },
+  {
+   "answer": "Redfern Now",
+   "tier": 4
+  },
+  {
+   "answer": "The Heights",
+   "tier": 4
+  },
+  {
+   "answer": "The Newsreader",
+   "tier": 4
+  },
+  {
+   "answer": "Bay of Fires",
+   "tier": 4
+  },
+  {
+   "answer": "Black Snow",
+   "tier": 4
+  },
+  {
+   "answer": "Harrow",
+   "tier": 4
+  },
+  {
+   "answer": "Secret City",
+   "tier": 4
+  },
+  {
+   "answer": "The Code",
+   "tier": 4
+  },
+  {
+   "answer": "Les Norton",
+   "tier": 4
+  },
+  {
+   "answer": "Bump",
+   "tier": 4
+  },
+  {
+   "answer": "Diary of an Uber Driver",
+   "tier": 4
+  },
+  {
+   "answer": "Deadloch",
+   "tier": 4
+  },
+  {
+   "answer": "Boy Swallows Universe",
+   "aliases": [
+    "Boy Swallows the Universe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Apple Cider Vinegar",
+   "aliases": [
+    "Apple Cider Vinegar (TV)"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Twelve",
+   "tier": 4
+  },
+  {
+   "answer": "Population 11",
+   "tier": 4
+  },
+  {
+   "answer": "Territory",
+   "tier": 4
+  },
+  {
+   "answer": "The Magic Boomerang",
+   "tier": 6,
+   "lore": "A 1960s ABC children's show about a boy whose boomerang stopped time for everyone but him for as long as it flew."
+  },
+  {
+   "answer": "Rage",
+   "tier": 3
+  },
+  {
+   "answer": "Video Hits",
+   "tier": 3
+  },
+  {
+   "answer": "Fireflies",
+   "tier": 2
+  },
+  {
+   "answer": "Grass Roots",
+   "tier": 2
+  },
+  {
+   "answer": "Kath & Kimderella",
+   "tier": 2
+  },
+  {
+   "answer": "Lowdown",
+   "tier": 2
+  },
+  {
+   "answer": "The Librarians",
+   "tier": 2
+  },
+  {
+   "answer": "Review with Myles Barlow",
+   "tier": 2
+  },
+  {
+   "answer": "The Moodys",
+   "tier": 2
+  },
+  {
+   "answer": "Very Small Business",
+   "tier": 2
+  },
+  {
+   "answer": "Black Comedy",
+   "tier": 2
+  },
+  {
+   "answer": "Get Krack!n",
+   "tier": 2
+  },
+  {
+   "answer": "Get Krackin",
+   "tier": 2
+  },
+  {
+   "answer": "The Hollowmen",
+   "tier": 2
+  },
+  {
+   "answer": "Hamish & Andy's Gap Year",
+   "tier": 2
+  },
+  {
+   "answer": "Hamish & Andy",
+   "tier": 2
+  },
+  {
+   "answer": "True Story with Hamish & Andy",
+   "tier": 2,
+   "aliases": [
+    "True Story"
+   ]
+  },
+  {
+   "answer": "Hughesy We Have a Problem",
+   "tier": 2
+  },
+  {
+   "answer": "Taskmaster Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Taskmaster AU",
+   "tier": 2
+  },
+  {
+   "answer": "The Cheap Seats",
+   "tier": 2
+  },
+  {
+   "answer": "Celebrity Name Game",
+   "tier": 2
+  },
+  {
+   "answer": "Talkin' 'Bout Your Generation",
+   "tier": 2
+  },
+  {
+   "answer": "Weekend Sunrise",
+   "tier": 2
+  },
+  {
+   "answer": "Today Extra",
+   "tier": 2
+  },
+  {
+   "answer": "Selling Houses Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Location Location Location Australia",
+   "tier": 2
+  },
+  {
+   "answer": "House Rules",
+   "tier": 2
+  },
+  {
+   "answer": "The Renovators",
+   "tier": 2
+  },
+  {
+   "answer": "Room for Improvement",
+   "tier": 2
+  },
+  {
+   "answer": "Hot Auctions",
+   "tier": 2
+  },
+  {
+   "answer": "Bargain Hunt Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Gardening Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Behind the News",
+   "tier": 2,
+   "aliases": [
+    "BTN"
+   ]
+  },
+  {
+   "answer": "Foreign Correspondent",
+   "tier": 2
+  },
+  {
+   "answer": "You Can't Ask That",
+   "tier": 2
+  },
+  {
+   "answer": "Old People's Home for 4 Year Olds",
+   "tier": 2,
+   "aliases": [
+    "Old People's Home for 4 Year Olds Australia"
+   ]
+  },
+  {
+   "answer": "Ask the Doctor",
+   "tier": 2
+  },
+  {
+   "answer": "Back Roads",
+   "tier": 2
+  },
+  {
+   "answer": "Muster Dogs",
+   "tier": 2
+  },
+  {
+   "answer": "War on Waste",
+   "tier": 2
+  },
+  {
+   "answer": "Fight for Planet A",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Ninja Warrior",
+   "tier": 2,
+   "aliases": [
+    "Ninja Warrior Australia"
+   ]
+  },
+  {
+   "answer": "The Voice Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Idol",
+   "tier": 2
+  },
+  {
+   "answer": "Australia's Got Talent",
+   "tier": 2
+  },
+  {
+   "answer": "X Factor Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Young Talent Time",
+   "tier": 2,
+   "aliases": [
+    "YTT"
+   ]
+  },
+  {
+   "answer": "The Masked Singer Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Dancing with the Stars Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Big Brother Australia",
+   "tier": 2
+  },
+  {
+   "answer": "I'm a Celebrity... Get Me Out of Here! Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Amazing Race Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Biggest Loser Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Farmer Wants a Wife",
+   "tier": 2
+  },
+  {
+   "answer": "First Dates Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Lego Masters Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Instant Hotel",
+   "tier": 2
+  },
+  {
+   "answer": "Beauty and the Geek Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Mole Australia",
+   "tier": 2
+  },
+  {
+   "answer": "SAS Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Alone Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Traitors Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Love Island Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Seven Year Switch",
+   "tier": 2
+  },
+  {
+   "answer": "Ready Steady Cook",
+   "tier": 2
+  },
+  {
+   "answer": "Plate of Origin",
+   "tier": 2
+  },
+  {
+   "answer": "Snackmasters",
+   "tier": 2
+  },
+  {
+   "answer": "Zumbo's Just Desserts",
+   "tier": 2
+  },
+  {
+   "answer": "Iron Chef Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Poh's Kitchen",
+   "tier": 2
+  },
+  {
+   "answer": "The Cook and the Chef",
+   "tier": 2
+  },
+  {
+   "answer": "Bert's Family Feud",
+   "tier": 2
+  },
+  {
+   "answer": "Deal or No Deal Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Price is Right Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Million Dollar Minute",
+   "tier": 2
+  },
+  {
+   "answer": "The Rich List",
+   "tier": 2,
+   "aliases": [
+    "The Rich List Australia"
+   ]
+  },
+  {
+   "answer": "1 vs 100",
+   "tier": 2
+  },
+  {
+   "answer": "Letters and Numbers",
+   "tier": 2
+  },
+  {
+   "answer": "Mastermind Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Einstein Factor",
+   "tier": 2
+  },
+  {
+   "answer": "Hard Quiz Kids",
+   "tier": 2
+  },
+  {
+   "answer": "Australian Gladiators",
+   "tier": 2
+  },
+  {
+   "answer": "The Great Australian Spelling Bee",
+   "tier": 2
+  },
+  {
+   "answer": "The Great Australian Bake Off",
+   "tier": 2
+  },
+  {
+   "answer": "Hotel Hotel",
+   "tier": 2
+  },
+  {
+   "answer": "Bondi Vet",
+   "tier": 2
+  },
+  {
+   "answer": "Bondi Ink",
+   "tier": 2
+  },
+  {
+   "answer": "Highway Patrol",
+   "tier": 2
+  },
+  {
+   "answer": "Nightmare Neighbour Next Door",
+   "tier": 2
+  },
+  {
+   "answer": "Gold Coast Medical",
+   "tier": 2
+  },
+  {
+   "answer": "Kings Cross ER",
+   "tier": 2
+  },
+  {
+   "answer": "Embarrassing Bodies Down Under",
+   "tier": 2
+  },
+  {
+   "answer": "Coastwatch",
+   "tier": 2
+  },
+  {
+   "answer": "Bondi Rescue Bali",
+   "tier": 2
+  },
+  {
+   "answer": "Outback Truckers",
+   "tier": 2
+  },
+  {
+   "answer": "Outback Wrangler",
+   "tier": 2
+  },
+  {
+   "answer": "Aussie Gold Hunters",
+   "tier": 2
+  },
+  {
+   "answer": "The Real Housewives of Melbourne",
+   "tier": 2
+  },
+  {
+   "answer": "The Real Housewives of Sydney",
+   "tier": 2
+  },
+  {
+   "answer": "Cloudstreet",
+   "tier": 2
+  },
+  {
+   "answer": "The Dismissal",
+   "tier": 2
+  },
+  {
+   "answer": "The Man from Snowy River",
+   "tier": 2,
+   "aliases": [
+    "Snowy River: The McGregor Saga"
+   ]
+  },
+  {
+   "answer": "A Town Like Alice",
+   "tier": 2
+  },
+  {
+   "answer": "The Shiralee",
+   "tier": 2
+  },
+  {
+   "answer": "Power Without Glory",
+   "tier": 2
+  },
+  {
+   "answer": "Against the Wind",
+   "tier": 2
+  },
+  {
+   "answer": "The Last Bastion",
+   "tier": 2
+  },
+  {
+   "answer": "The Petrov Affair",
+   "tier": 2
+  },
+  {
+   "answer": "Division 4",
+   "tier": 2
+  },
+  {
+   "answer": "Matlock Police",
+   "tier": 2
+  },
+  {
+   "answer": "Cop Shop",
+   "tier": 2
+  },
+  {
+   "answer": "Carson's Law",
+   "tier": 2
+  },
+  {
+   "answer": "The Restless Years",
+   "tier": 2
+  },
+  {
+   "answer": "Class of '74",
+   "tier": 2
+  },
+  {
+   "answer": "Chopper Squad",
+   "tier": 2
+  },
+  {
+   "answer": "Hampton Court",
+   "tier": 2
+  },
+  {
+   "answer": "G.P.",
+   "tier": 2
+  },
+  {
+   "answer": "Murder Call",
+   "tier": 2
+  },
+  {
+   "answer": "Young Lions",
+   "tier": 2
+  },
+  {
+   "answer": "Small Claims",
+   "tier": 2
+  },
+  {
+   "answer": "Rescue Special Ops",
+   "tier": 2
+  },
+  {
+   "answer": "East West 101",
+   "tier": 2
+  },
+  {
+   "answer": "The Straits",
+   "tier": 2
+  },
+  {
+   "answer": "Crownies",
+   "tier": 2
+  },
+  {
+   "answer": "Janet King",
+   "tier": 2
+  },
+  {
+   "answer": "House Husbands",
+   "tier": 2
+  },
+  {
+   "answer": "Winners & Losers",
+   "tier": 2
+  },
+  {
+   "answer": "Love Child",
+   "tier": 2
+  },
+  {
+   "answer": "A Place to Call Home",
+   "tier": 2
+  },
+  {
+   "answer": "Party Tricks",
+   "tier": 2
+  },
+  {
+   "answer": "The Time of Our Lives",
+   "tier": 2
+  },
+  {
+   "answer": "Hyde & Seek",
+   "tier": 2
+  },
+  {
+   "answer": "Doctor Doctor",
+   "tier": 2
+  },
+  {
+   "answer": "800 Words",
+   "tier": 2
+  },
+  {
+   "answer": "Five Bedrooms",
+   "tier": 2
+  },
+  {
+   "answer": "Picnic at Hanging Rock",
+   "tier": 2
+  },
+  {
+   "answer": "Stateless",
+   "tier": 2
+  },
+  {
+   "answer": "The Unusual Suspects",
+   "tier": 2
+  },
+  {
+   "answer": "Pine Gap",
+   "tier": 2
+  },
+  {
+   "answer": "Mystery Road: Origin",
+   "tier": 2
+  },
+  {
+   "answer": "Savage River",
+   "tier": 2
+  },
+  {
+   "answer": "Significant Others",
+   "tier": 2
+  },
+  {
+   "answer": "Ten Pound Poms",
+   "tier": 2
+  },
+  {
+   "answer": "Erotic Stories",
+   "tier": 2
+  },
+  {
+   "answer": "High Country",
+   "tier": 2
+  },
+  {
+   "answer": "Thou Shalt Not Steal",
+   "tier": 2
+  },
+  {
+   "answer": "Fake Gods",
+   "tier": 2
+  },
+  {
+   "answer": "The Narrow Road to the Deep North",
+   "tier": 2
+  },
+  {
+   "answer": "Ladies in Black",
+   "tier": 2
+  },
+  {
+   "answer": "Return to Paradise",
+   "tier": 2
+  },
+  {
+   "answer": "The Lost Flowers of Alice Hart",
+   "tier": 2
+  },
+  {
+   "answer": "Last King of the Cross",
+   "tier": 2
+  },
+  {
+   "answer": "Underbelly: The Hard Line",
+   "tier": 2
+  },
+  {
+   "answer": "The Gloaming",
+   "tier": 2
+  },
+  {
+   "answer": "Operation Buffalo",
+   "tier": 2
+  },
+  {
+   "answer": "Why Are You Like This",
+   "tier": 2
+  },
+  {
+   "answer": "Ms Represented",
+   "tier": 2
+  },
+  {
+   "answer": "Shaun Micallef's On the Couch",
+   "tier": 2
+  },
+  {
+   "answer": "Hungry Ghosts",
+   "tier": 2
+  },
+  {
+   "answer": "Nowhere Boys",
+   "tier": 2
+  },
+  {
+   "answer": "Mustangs FC",
+   "tier": 2
+  },
+  {
+   "answer": "Little Lunch",
+   "tier": 2
+  },
+  {
+   "answer": "The Day My Butt Went Psycho",
+   "tier": 2
+  },
+  {
+   "answer": "MaveriX",
+   "tier": 2
+  },
+  {
+   "answer": "Thalu",
+   "tier": 2
+  },
+  {
+   "answer": "Bluey's Big Play",
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Beep and Mort",
+   "tier": 2
+  },
+  {
+   "answer": "100% Wolf",
+   "tier": 2,
+   "aliases": [
+    "100% Wolf: Legend of the Moonstone"
+   ]
+  },
+  {
+   "answer": "Dorothy the Dinosaur",
+   "tier": 2
+  },
+  {
+   "answer": "Giggle and Hoot",
+   "tier": 2
+  },
+  {
+   "answer": "Hoopla Doopla",
+   "tier": 2
+  },
+  {
+   "answer": "Mister Maker",
+   "tier": 2
+  },
+  {
+   "answer": "Lah-Lah's Big Live Band",
+   "tier": 2
+  },
+  {
+   "answer": "Emma!",
+   "tier": 2
+  },
+  {
+   "answer": "The Hooley Dooleys",
+   "tier": 2
+  },
+  {
+   "answer": "Here's Humphrey",
+   "tier": 2,
+   "aliases": [
+    "Humphrey B. Bear"
+   ]
+  },
+  {
+   "answer": "Fat Cat and Friends",
+   "tier": 2
+  },
+  {
+   "answer": "Simon Townsend's Wonder World",
+   "tier": 2,
+   "aliases": [
+    "Wonder World"
+   ]
+  },
+  {
+   "answer": "The Curiosity Show",
+   "tier": 2
+  },
+  {
+   "answer": "C/o The Bartons",
+   "tier": 2
+  },
+  {
+   "answer": "The Henderson Kids",
+   "tier": 2
+  },
+  {
+   "answer": "Pugwall",
+   "tier": 2
+  },
+  {
+   "answer": "The Genie from Down Under",
+   "tier": 2
+  },
+  {
+   "answer": "Spellbinder",
+   "tier": 2
+  },
+  {
+   "answer": "Ocean Girl",
+   "tier": 2
+  },
+  {
+   "answer": "The Girl from Tomorrow",
+   "tier": 2
+  },
+  {
+   "answer": "Escape from Jupiter",
+   "tier": 2
+  },
+  {
+   "answer": "Mirror, Mirror",
+   "tier": 2
+  },
+  {
+   "answer": "Silversun",
+   "tier": 2
+  },
+  {
+   "answer": "Worst Best Friends",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Water High",
+   "tier": 2
+  },
+  {
+   "answer": "The Saddle Club",
+   "tier": 2
+  },
+  {
+   "answer": "Wicked Science",
+   "tier": 2
+  },
+  {
+   "answer": "The Elephant Princess",
+   "tier": 2
+  },
+  {
+   "answer": "Lockie Leonard",
+   "tier": 2
+  },
+  {
+   "answer": "Dead Gorgeous",
+   "tier": 2
+  },
+  {
+   "answer": "The Sleepover Club",
+   "tier": 2
+  },
+  {
+   "answer": "Mako: Island of Secrets",
+   "tier": 2,
+   "aliases": [
+    "Mako Mermaids"
+   ]
+  },
+  {
+   "answer": "Lightning Point",
+   "tier": 2
+  },
+  {
+   "answer": "The Bureau of Magical Things",
+   "tier": 2
+  },
+  {
+   "answer": "Grace Beside Me",
+   "tier": 2
+  },
+  {
+   "answer": "Are You Tougher Than Your Ancestors",
+   "tier": 2
+  },
+  {
+   "answer": "Living Black",
+   "tier": 2
+  },
+  {
+   "answer": "Who Do You Think You Are? Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Go Back to Where You Came From",
+   "tier": 2
+  },
+  {
+   "answer": "First Contact",
+   "tier": 2
+  },
+  {
+   "answer": "Struggle Street",
+   "tier": 2
+  },
+  {
+   "answer": "The Checkout",
+   "tier": 2
+  },
+  {
+   "answer": "Hungry Beast",
+   "tier": 2
+  },
+  {
+   "answer": "Good Game Spawn Point",
+   "tier": 2
+  },
+  {
+   "answer": "The Big Breakfast",
+   "tier": 2
+  },
+  {
+   "answer": "Countdown Revolution",
+   "tier": 2
+  },
+  {
+   "answer": "In Melbourne Tonight",
+   "tier": 2,
+   "aliases": [
+    "IMT"
+   ]
+  },
+  {
+   "answer": "The Don Lane Show",
+   "tier": 2
+  },
+  {
+   "answer": "The Graham Kennedy Show",
+   "tier": 2,
+   "aliases": [
+    "Graham Kennedy's Coast to Coast"
+   ]
+  },
+  {
+   "answer": "The Mike Walsh Show",
+   "tier": 2
+  },
+  {
+   "answer": "Midday",
+   "tier": 2,
+   "aliases": [
+    "Midday with Ray Martin"
+   ]
+  },
+  {
+   "answer": "The Ernie Sigley Show",
+   "tier": 2
+  },
+  {
+   "answer": "Tonight Live with Steve Vizard",
+   "tier": 2,
+   "aliases": [
+    "Tonight Live"
+   ]
+  },
+  {
+   "answer": "The Glass House",
+   "tier": 2
+  },
+  {
+   "answer": "Spontaneous Combustion",
+   "tier": 2
+  },
+  {
+   "answer": "The Sunday Footy Show",
+   "tier": 2
+  },
+  {
+   "answer": "The Front Bar",
+   "tier": 2
+  },
+  {
+   "answer": "Marngrook",
+   "tier": 2,
+   "aliases": [
+    "The Marngrook Footy Show"
+   ]
+  },
+  {
+   "answer": "The Back Page",
+   "tier": 2
+  },
+  {
+   "answer": "Offsiders",
+   "tier": 2
+  },
+  {
+   "answer": "Before the Game",
+   "tier": 2
+  },
+  {
+   "answer": "Sports Tonight",
+   "tier": 2
+  },
+  {
+   "answer": "Wide World of Sports",
+   "tier": 2,
+   "aliases": [
+    "Wide World of Sport"
+   ]
+  },
+  {
+   "answer": "Saturday Night Footy",
+   "tier": 2
+  }
+ ],
+ "traps": [
+  {
+   "answer": "TV",
+   "aliases": [
+    "TV show",
+    "Channel 9",
+    "Channel Nine",
+    "Channel 7",
+    "Channel Seven",
+    "ABC",
+    "SBS",
+    "Network Ten",
+    "Foxtel",
+    "Stan"
+   ],
+   "reason": "A channel, not a show. Which show?"
+  },
+  {
+   "answer": "Doctor Who",
+   "aliases": [
+    "Coronation Street",
+    "EastEnders",
+    "Friends",
+    "The Simpsons",
+    "Shortland Street",
+    "Outrageous Fortune"
+   ],
+   "reason": "A good show, but not made in Australia."
+  }
+ ],
+ "section": "Promotion"
+}

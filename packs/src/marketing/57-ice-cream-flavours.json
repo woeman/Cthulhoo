@@ -1,0 +1,4654 @@
+{
+ "id": "marketing-ice-cream-flavours",
+ "text": "Name a flavour of ice cream.",
+ "category": "food",
+ "flavor": "Something cold and sweet to hold while the sun is out. It never lasts. Nothing up there does.",
+ "rules": "Any flavour of ice cream, gelato or sorbet you could buy in a shop or scoop from a tub. Named products on a stick, such as a Magnum, don't count.",
+ "answers": [
+  {
+   "answer": "Vanilla",
+   "aliases": [
+    "Vanila",
+    "Vanilla bean",
+    "French vanilla",
+    "Vannila",
+    "Vanella",
+    "Plain",
+    "Vaniglia",
+    "Madagascar vanilla",
+    "Old fashioned vanilla",
+    "Vanilla pod"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chocolate",
+   "aliases": [
+    "Choc",
+    "Choccy",
+    "Chocolat",
+    "Milk chocolate",
+    "Cioccolato",
+    "Choclate",
+    "Chocolate fudge",
+    "Double chocolate",
+    "Triple chocolate",
+    "Death by chocolate",
+    "Belgian chocolate",
+    "Chocolate fudge brownie",
+    "Double choc",
+    "Choc fudge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Strawberry",
+   "aliases": [
+    "Strawbery",
+    "Strawberries",
+    "Strawberries and cream",
+    "Fragola",
+    "Stawberry",
+    "Strawbs",
+    "Strawb",
+    "Strawbies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mint choc chip",
+   "aliases": [
+    "Mint chocolate chip",
+    "Mint choc",
+    "Choc mint",
+    "Mint",
+    "Peppermint",
+    "Mint chip",
+    "Choc chip mint",
+    "Chocolate mint",
+    "Peppermint choc chip",
+    "Menta",
+    "After dinner mint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cookies and cream",
+   "aliases": [
+    "Cookies n cream",
+    "Cookie and cream",
+    "Oreo",
+    "Cookies and creme"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caramel",
+   "aliases": [
+    "Salted caramel",
+    "Caramel swirl",
+    "Carmel",
+    "Salted carmel",
+    "Caramello",
+    "Sea salt caramel",
+    "Burnt caramel",
+    "Caramel fudge",
+    "Toffee",
+    "Butter toffee",
+    "English toffee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neapolitan",
+   "aliases": [
+    "Napolitan",
+    "Neopolitan",
+    "Napoleon",
+    "Neapolitian",
+    "Harlequin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Choc chip",
+   "aliases": [
+    "Chocolate chip",
+    "Chocolate chips",
+    "Chip",
+    "Stracciatella",
+    "Straciatella",
+    "Choc chunk",
+    "Chocolate chunk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Rainbow swirl",
+    "Paddle Pop rainbow",
+    "Superman",
+    "Unicorn",
+    "Fairy floss",
+    "Cotton candy",
+    "Candy floss",
+    "Tutti frutti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubblegum",
+   "aliases": [
+    "Bubble o Bill",
+    "Blue heaven",
+    "Blue moon",
+    "Smurf",
+    "Blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananna",
+    "Banana split",
+    "Banana caramel",
+    "Chunky Monkey",
+    "Bananas",
+    "Cavendish",
+    "Cavendish banana",
+    "Lady finger banana",
+    "Red banana",
+    "Gros Michel",
+    "Nana",
+    "Lady finger",
+    "Sugar banana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cookie dough",
+   "aliases": [
+    "Choc chip cookie dough",
+    "Chocolate chip cookie dough",
+    "Cookie doh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemon",
+   "aliases": [
+    "Lemon sorbet",
+    "Lemon gelato",
+    "Limone",
+    "Lemon lime",
+    "Lemon meringue",
+    "Lemon curd",
+    "Lemon cheesecake",
+    "Sicilian lemon",
+    "Bush lemon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hokey pokey",
+   "aliases": [
+    "Honeycomb",
+    "Crunchie",
+    "Violet Crumble",
+    "Golden Gaytime",
+    "Gaytime",
+    "Cinder toffee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Espresso",
+    "Mocha",
+    "Cappuccino",
+    "Caffe",
+    "Coffee bean",
+    "Latte",
+    "Affogato",
+    "Kahlua",
+    "Vietnamese coffee",
+    "Coffee choc",
+    "Irish coffee",
+    "Coffee cherry",
+    "Coffee berry",
+    "Coffee fruit",
+    "Cascara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "aliases": [
+    "Mango sorbet",
+    "Mango gelato",
+    "Weis bar",
+    "Mango and cream",
+    "Alphonso mango",
+    "Bowen mango",
+    "Kensington Pride",
+    "Kensington Pride mango",
+    "R2E2",
+    "R2E2 mango",
+    "Honey Gold",
+    "Honey Gold mango",
+    "Calypso mango",
+    "Calypso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rum and raisin",
+   "aliases": [
+    "Rum raisin",
+    "Rum n raisin",
+    "Malaga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pistachio",
+   "aliases": [
+    "Pistacchio",
+    "Pistachio nut",
+    "Pistacio",
+    "Pistaccio",
+    "Pistachio almond",
+    "Pista",
+    "Pista nut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raspberry",
+   "aliases": [
+    "Raspberry ripple",
+    "Raspberry sorbet",
+    "Raspberry swirl",
+    "Rasberry",
+    "Lampone",
+    "White chocolate raspberry",
+    "White choc raspberry",
+    "Red raspberry",
+    "Golden raspberry",
+    "Yellow raspberry",
+    "Native raspberry",
+    "Atherton raspberry",
+    "Rasberries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coconut",
+   "aliases": [
+    "Coconut rough",
+    "Cocco",
+    "Toasted coconut",
+    "Coconut milk",
+    "Bounty",
+    "Pina colada",
+    "Coco",
+    "Nariyal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hazelnut",
+   "aliases": [
+    "Nocciola",
+    "Nutella",
+    "Gianduja",
+    "Bacio",
+    "Baci",
+    "Ferrero Rocher",
+    "Hazlenut",
+    "Chocolate hazelnut",
+    "Choc hazelnut",
+    "Filbert",
+    "Hazel",
+    "Cob",
+    "Barcelona nut",
+    "Filbert nut",
+    "Noisette"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boysenberry",
+   "aliases": [
+    "Boysenberry swirl",
+    "Boysenberry ripple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macadamia",
+   "aliases": [
+    "Macadamia nut",
+    "Honey macadamia",
+    "Maple macadamia",
+    "White chocolate macadamia",
+    "Queensland nut",
+    "Bush nut",
+    "Bauple nut",
+    "Mac nut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peanut butter",
+   "aliases": [
+    "Peanut butter cup",
+    "Peanut",
+    "Peanut butter chocolate",
+    "Snickers",
+    "Reese's",
+    "Chocolate peanut butter",
+    "Peanut brittle",
+    "Peanut butter swirl",
+    "Groundnut",
+    "Monkey nut",
+    "Goober",
+    "Goober pea",
+    "Salted peanut",
+    "Roasted peanut",
+    "Dry roasted peanut",
+    "Honey roasted peanut",
+    "Spanish peanut",
+    "Virginia peanut",
+    "Moongphali",
+    "Mungfali",
+    "Maní",
+    "Cacahuete",
+    "Pinder",
+    "Boiled peanut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Butterscotch",
+   "aliases": [
+    "Scotch",
+    "Buttered scotch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rocky road",
+   "aliases": [
+    "Rocky rd",
+    "Heavenly hash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Passionfruit",
+   "aliases": [
+    "Passionfruit sorbet",
+    "Maracuja",
+    "Granadilla",
+    "Maypop",
+    "Lilikoi",
+    "Purple granadilla",
+    "Wild passionfruit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cherry",
+   "aliases": [
+    "Black cherry",
+    "Cherry ripe",
+    "Cherry Garcia",
+    "Black forest",
+    "Amarena",
+    "Cherries",
+    "Sour cherry",
+    "Cherry vanilla",
+    "Maraschino",
+    "Sweet cherry",
+    "Bing cherry",
+    "Rainier cherry",
+    "Maraschino cherry",
+    "Glacé cherry",
+    "Wild cherry",
+    "Morello",
+    "Morello cherry",
+    "Tart cherry",
+    "Montmorency cherry",
+    "Amarena cherry",
+    "Morella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Orange sorbet",
+    "Blood orange",
+    "Jaffa",
+    "Choc orange",
+    "Chocolate orange",
+    "Orange choc chip",
+    "Mandarin",
+    "Orange creamsicle",
+    "Arancia",
+    "Tangerine",
+    "Clementine",
+    "Navel orange",
+    "Valencia orange",
+    "Jaffa orange",
+    "Sweet orange",
+    "Cara Cara orange",
+    "Navel",
+    "Valencia",
+    "Cara Cara",
+    "Orinj",
+    "Mandarin orange",
+    "Mandarine",
+    "Mandy",
+    "Mandie",
+    "Imperial mandarin",
+    "Afourer",
+    "Afourer mandarin",
+    "Murcott",
+    "Honey Murcott",
+    "Ellendale",
+    "Hickson",
+    "Moro orange",
+    "Tarocco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Lime sorbet",
+    "Key lime",
+    "Key lime pie",
+    "Lime and coconut",
+    "Lemon and lime",
+    "Persian lime",
+    "Tahiti lime",
+    "Mexican lime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dark chocolate",
+   "aliases": [
+    "Dark choc",
+    "Cioccolato fondente",
+    "Fondente",
+    "Bitter chocolate",
+    "70% chocolate",
+    "Chocolate sorbet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White chocolate",
+   "aliases": [
+    "White choc",
+    "Cioccolato bianco",
+    "Milkybar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blueberry",
+   "aliases": [
+    "Blueberries",
+    "Blueberry cheesecake",
+    "Mixed berry",
+    "Berry",
+    "Mixed berries",
+    "Forest berries",
+    "Frutti di bosco",
+    "Wild berry",
+    "Triple berry",
+    "Berries",
+    "Summer berries",
+    "Blackberry",
+    "Blackcurrant",
+    "Cassis",
+    "Mulberry",
+    "Cranberry",
+    "Loganberry",
+    "Bramble",
+    "Wild blueberry",
+    "Highbush blueberry",
+    "Lowbush blueberry",
+    "Brambles",
+    "Currant",
+    "Currants",
+    "Black mulberry",
+    "White mulberry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watermelon",
+   "aliases": [
+    "Melon",
+    "Rockmelon",
+    "Cantaloupe",
+    "Honeydew",
+    "Muskmelon",
+    "Cantaloup",
+    "Spanspek",
+    "Honeydew melon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Pineapple sorbet",
+    "Ananas",
+    "Pine lime",
+    "Splice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheesecake",
+   "aliases": [
+    "Strawberry cheesecake",
+    "New York cheesecake",
+    "Baked cheesecake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green tea",
+   "aliases": [
+    "Matcha",
+    "Macha",
+    "Matcha green tea",
+    "Hojicha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fudge",
+   "aliases": [
+    "Fudge swirl",
+    "Hot fudge",
+    "Fudge brownie",
+    "Brownie",
+    "Chocolate brownie",
+    "Fudge ripple",
+    "Choc ripple",
+    "Chocolate ripple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peach",
+   "aliases": [
+    "Peaches and cream",
+    "Peach melba",
+    "Nectarine",
+    "Apricot",
+    "Pesca",
+    "White peach",
+    "Yellow peach",
+    "Dried apricot",
+    "Dried apricots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maple",
+   "aliases": [
+    "Maple walnut",
+    "Maple syrup",
+    "Maple pecan",
+    "Maple bacon",
+    "Walnut",
+    "Pecan",
+    "Butter pecan",
+    "Pecan pie",
+    "Pralines and cream",
+    "Praline",
+    "Almond",
+    "Toasted almond",
+    "Burnt almond",
+    "Mandorla",
+    "Amaretto",
+    "Amaretti",
+    "Marzipan",
+    "Cashew",
+    "Nut",
+    "Nuts",
+    "Brazil nut",
+    "Chestnut",
+    "Marron glacé",
+    "Pine nut",
+    "Pinoli",
+    "Burnt fig honeycomb and caramelised walnut",
+    "Sweet almond",
+    "Bitter almond",
+    "Marcona almond",
+    "Jordan almond",
+    "Sugared almond",
+    "Roasted almond",
+    "Smoked almond",
+    "Flaked almond",
+    "Badam",
+    "Almond nut",
+    "Kaju",
+    "Salted cashew",
+    "Roasted cashew",
+    "Cashew nut",
+    "Salted cashew nut",
+    "Roasted cashew nut",
+    "English walnut",
+    "Persian walnut",
+    "Common walnut",
+    "Carpathian walnut",
+    "Pickled walnut",
+    "Akhrot",
+    "Cream nut",
+    "Castanha-do-pará",
+    "Para nut",
+    "Brazil",
+    "Castanha-do-pará nut",
+    "Candied pecan",
+    "Pecan nut",
+    "Candied pecan nut",
+    "Sweet chestnut",
+    "Spanish chestnut",
+    "Chinese chestnut",
+    "Marron",
+    "Roast chestnut",
+    "Roasted chestnut",
+    "Castaña",
+    "Châtaigne",
+    "Pine kernel",
+    "Pignoli",
+    "Pignolia",
+    "Piñon",
+    "Pinyon",
+    "Cedar nut",
+    "Chilgoza",
+    "Chilgoza pine nut",
+    "Neoza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fior di latte",
+   "tier": 4
+  },
+  {
+   "answer": "Milk",
+   "tier": 4
+  },
+  {
+   "answer": "Sweet cream",
+   "tier": 4
+  },
+  {
+   "answer": "Clotted cream",
+   "tier": 4
+  },
+  {
+   "answer": "Panna",
+   "tier": 4
+  },
+  {
+   "answer": "Crema",
+   "tier": 4
+  },
+  {
+   "answer": "Custard",
+   "tier": 4
+  },
+  {
+   "answer": "Egg custard",
+   "tier": 4
+  },
+  {
+   "answer": "Zabaglione",
+   "tier": 4
+  },
+  {
+   "answer": "Zabaione",
+   "tier": 4
+  },
+  {
+   "answer": "Malt",
+   "tier": 4
+  },
+  {
+   "answer": "Malted milk",
+   "tier": 4
+  },
+  {
+   "answer": "Malteser",
+   "tier": 4
+  },
+  {
+   "answer": "Maltesers",
+   "tier": 4
+  },
+  {
+   "answer": "Milo",
+   "tier": 4
+  },
+  {
+   "answer": "Ovaltine",
+   "tier": 4
+  },
+  {
+   "answer": "Horlicks",
+   "tier": 4
+  },
+  {
+   "answer": "Condensed milk",
+   "tier": 4
+  },
+  {
+   "answer": "Dulce de leche",
+   "tier": 4
+  },
+  {
+   "answer": "Cajeta",
+   "tier": 4
+  },
+  {
+   "answer": "Caramelised milk",
+   "tier": 4
+  },
+  {
+   "answer": "Buttermilk",
+   "tier": 4
+  },
+  {
+   "answer": "Yoghurt",
+   "tier": 4
+  },
+  {
+   "answer": "Yogurt",
+   "tier": 4
+  },
+  {
+   "answer": "Frozen yoghurt",
+   "tier": 4
+  },
+  {
+   "answer": "Greek yoghurt",
+   "tier": 4
+  },
+  {
+   "answer": "Honey",
+   "tier": 4
+  },
+  {
+   "answer": "Honey and yoghurt",
+   "tier": 4
+  },
+  {
+   "answer": "Milk and honey",
+   "tier": 4
+  },
+  {
+   "answer": "Leatherwood honey",
+   "tier": 4
+  },
+  {
+   "answer": "Manuka honey",
+   "tier": 4
+  },
+  {
+   "answer": "Tiramisu",
+   "tier": 4
+  },
+  {
+   "answer": "Trifle",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Plum pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Sticky date",
+   "tier": 4
+  },
+  {
+   "answer": "Sticky toffee pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Pavlova",
+   "tier": 4
+  },
+  {
+   "answer": "Lamington",
+   "tier": 4
+  },
+  {
+   "answer": "Apple pie",
+   "tier": 4
+  },
+  {
+   "answer": "Apple crumble",
+   "tier": 4
+  },
+  {
+   "answer": "Banoffee",
+   "tier": 4
+  },
+  {
+   "answer": "Banoffee pie",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin pie",
+   "tier": 4
+  },
+  {
+   "answer": "Birthday cake",
+   "tier": 4
+  },
+  {
+   "answer": "Cake batter",
+   "tier": 4
+  },
+  {
+   "answer": "Red velvet",
+   "tier": 4
+  },
+  {
+   "answer": "Carrot cake",
+   "tier": 4
+  },
+  {
+   "answer": "Black Forest cake",
+   "tier": 4
+  },
+  {
+   "answer": "Crème brûlée",
+   "tier": 4
+  },
+  {
+   "answer": "Creme caramel",
+   "tier": 4
+  },
+  {
+   "answer": "Eton mess",
+   "tier": 4
+  },
+  {
+   "answer": "Bread and butter pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon bun",
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon roll",
+   "tier": 4
+  },
+  {
+   "answer": "Doughnut",
+   "tier": 4
+  },
+  {
+   "answer": "Donut",
+   "tier": 4
+  },
+  {
+   "answer": "Jam doughnut",
+   "tier": 4
+  },
+  {
+   "answer": "Waffle",
+   "tier": 4
+  },
+  {
+   "answer": "Waffle cone",
+   "tier": 4
+  },
+  {
+   "answer": "Pancake",
+   "tier": 4
+  },
+  {
+   "answer": "French toast",
+   "tier": 4
+  },
+  {
+   "answer": "S'mores",
+   "tier": 4
+  },
+  {
+   "answer": "Vanilla slice",
+   "tier": 4
+  },
+  {
+   "answer": "Anzac biscuit",
+   "tier": 4
+  },
+  {
+   "answer": "Tim Tam",
+   "tier": 4
+  },
+  {
+   "answer": "Gingerbread",
+   "tier": 4
+  },
+  {
+   "answer": "Shortbread",
+   "tier": 4
+  },
+  {
+   "answer": "Speculoos",
+   "tier": 4
+  },
+  {
+   "answer": "Biscoff",
+   "tier": 4
+  },
+  {
+   "answer": "Cookie butter",
+   "tier": 4
+  },
+  {
+   "answer": "Baklava",
+   "tier": 4
+  },
+  {
+   "answer": "Cannoli",
+   "tier": 4
+  },
+  {
+   "answer": "Churro",
+   "tier": 4
+  },
+  {
+   "answer": "Churros",
+   "tier": 4
+  },
+  {
+   "answer": "Caramel slice",
+   "tier": 4
+  },
+  {
+   "answer": "Iced VoVo",
+   "tier": 4
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 4
+  },
+  {
+   "answer": "Mince pie",
+   "tier": 4
+  },
+  {
+   "answer": "Hot cross bun",
+   "tier": 4
+  },
+  {
+   "answer": "Lemon tart",
+   "tier": 4
+  },
+  {
+   "answer": "Jelly",
+   "tier": 4
+  },
+  {
+   "answer": "Peanut butter and jelly",
+   "tier": 4
+  },
+  {
+   "answer": "Popcorn",
+   "tier": 4
+  },
+  {
+   "answer": "Caramel popcorn",
+   "tier": 4
+  },
+  {
+   "answer": "Cereal milk",
+   "tier": 4
+  },
+  {
+   "answer": "Froot Loops",
+   "tier": 4
+  },
+  {
+   "answer": "Coco Pops",
+   "tier": 4
+  },
+  {
+   "answer": "Weet-Bix",
+   "tier": 4
+  },
+  {
+   "answer": "Liquorice",
+   "tier": 4
+  },
+  {
+   "answer": "Licorice",
+   "tier": 4
+  },
+  {
+   "answer": "Black liquorice",
+   "tier": 4
+  },
+  {
+   "answer": "Aniseed",
+   "tier": 4
+  },
+  {
+   "answer": "Sambuca",
+   "tier": 4
+  },
+  {
+   "answer": "Salmiak",
+   "tier": 4
+  },
+  {
+   "answer": "Salmiakki",
+   "tier": 4
+  },
+  {
+   "answer": "Ginger",
+   "aliases": [
+    "Stem ginger",
+    "Ginger nut",
+    "Ginger and honey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon",
+   "tier": 4
+  },
+  {
+   "answer": "Cardamom",
+   "tier": 4
+  },
+  {
+   "answer": "Chai",
+   "tier": 4
+  },
+  {
+   "answer": "Masala chai",
+   "tier": 4
+  },
+  {
+   "answer": "Saffron",
+   "tier": 4
+  },
+  {
+   "answer": "Kesar",
+   "tier": 4
+  },
+  {
+   "answer": "Kesar pista",
+   "tier": 4
+  },
+  {
+   "answer": "Nutmeg",
+   "tier": 4
+  },
+  {
+   "answer": "Clove",
+   "tier": 4
+  },
+  {
+   "answer": "Star anise",
+   "tier": 4
+  },
+  {
+   "answer": "Turmeric",
+   "tier": 4
+  },
+  {
+   "answer": "Golden milk",
+   "tier": 4
+  },
+  {
+   "answer": "Vanilla chai",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin spice",
+   "tier": 4
+  },
+  {
+   "answer": "Spiced pumpkin",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpkin",
+   "tier": 4,
+   "aliases": [
+    "Kabocha",
+    "Japanese pumpkin"
+   ]
+  },
+  {
+   "answer": "Lavender",
+   "tier": 4
+  },
+  {
+   "answer": "Rose",
+   "tier": 4
+  },
+  {
+   "answer": "Rosewater",
+   "tier": 4
+  },
+  {
+   "answer": "Rose petal",
+   "tier": 4
+  },
+  {
+   "answer": "Violet",
+   "tier": 4
+  },
+  {
+   "answer": "Elderflower",
+   "tier": 4
+  },
+  {
+   "answer": "Jasmine",
+   "tier": 4
+  },
+  {
+   "answer": "Orange blossom",
+   "tier": 4
+  },
+  {
+   "answer": "Hibiscus",
+   "tier": 4
+  },
+  {
+   "answer": "Honey lavender",
+   "tier": 4
+  },
+  {
+   "answer": "Chamomile",
+   "tier": 4
+  },
+  {
+   "answer": "Earl Grey",
+   "tier": 4
+  },
+  {
+   "answer": "Tea",
+   "tier": 4
+  },
+  {
+   "answer": "Black tea",
+   "tier": 4
+  },
+  {
+   "answer": "Thai tea",
+   "tier": 4
+  },
+  {
+   "answer": "Milk tea",
+   "tier": 4
+  },
+  {
+   "answer": "Bubble tea",
+   "tier": 4
+  },
+  {
+   "answer": "Boba",
+   "tier": 4
+  },
+  {
+   "answer": "Brown sugar boba",
+   "tier": 4
+  },
+  {
+   "answer": "Brown sugar",
+   "tier": 4
+  },
+  {
+   "answer": "Kulfi",
+   "tier": 4
+  },
+  {
+   "answer": "Malai",
+   "tier": 4
+  },
+  {
+   "answer": "Mawa",
+   "tier": 4
+  },
+  {
+   "answer": "Falooda",
+   "tier": 4
+  },
+  {
+   "answer": "Paan",
+   "tier": 4
+  },
+  {
+   "answer": "Gulkand",
+   "tier": 4
+  },
+  {
+   "answer": "Rabri",
+   "tier": 4
+  },
+  {
+   "answer": "Tender coconut",
+   "tier": 4
+  },
+  {
+   "answer": "Sitaphal",
+   "tier": 4
+  },
+  {
+   "answer": "Custard apple",
+   "tier": 4,
+   "aliases": [
+    "Sugar apple",
+    "Sweetsop",
+    "Bullock's heart",
+    "Atis"
+   ]
+  },
+  {
+   "answer": "Chikoo",
+   "tier": 4,
+   "aliases": [
+    "Sapodilla",
+    "Chiku",
+    "Chico",
+    "Naseberry",
+    "Sapodilla plum"
+   ]
+  },
+  {
+   "answer": "Sapota",
+   "tier": 4
+  },
+  {
+   "answer": "Jackfruit",
+   "tier": 4,
+   "aliases": [
+    "Jakfruit",
+    "Kathal"
+   ]
+  },
+  {
+   "answer": "Guava",
+   "tier": 4
+  },
+  {
+   "answer": "Lychee",
+   "tier": 4,
+   "aliases": [
+    "Litchi",
+    "Lichee",
+    "Lichi"
+   ]
+  },
+  {
+   "answer": "Rambutan",
+   "tier": 4
+  },
+  {
+   "answer": "Longan",
+   "tier": 4,
+   "aliases": [
+    "Dragon's eye",
+    "Dragon eye"
+   ]
+  },
+  {
+   "answer": "Dragonfruit",
+   "tier": 4,
+   "aliases": [
+    "Pitaya",
+    "Pitahaya"
+   ]
+  },
+  {
+   "answer": "Durian",
+   "tier": 4
+  },
+  {
+   "answer": "Papaya",
+   "tier": 4,
+   "aliases": [
+    "Pawpaw",
+    "Papaw"
+   ]
+  },
+  {
+   "answer": "Soursop",
+   "tier": 4,
+   "aliases": [
+    "Guanabana",
+    "Graviola"
+   ]
+  },
+  {
+   "answer": "Tamarind",
+   "tier": 4
+  },
+  {
+   "answer": "Calamansi",
+   "tier": 4,
+   "aliases": [
+    "Calamondin",
+    "Kalamansi",
+    "Philippine lime"
+   ]
+  },
+  {
+   "answer": "Yuzu",
+   "tier": 4
+  },
+  {
+   "answer": "Ube",
+   "tier": 4
+  },
+  {
+   "answer": "Purple yam",
+   "tier": 4
+  },
+  {
+   "answer": "Taro",
+   "tier": 4
+  },
+  {
+   "answer": "Pandan",
+   "tier": 4
+  },
+  {
+   "answer": "Black sesame",
+   "tier": 4
+  },
+  {
+   "answer": "Sesame",
+   "tier": 4
+  },
+  {
+   "answer": "Red bean",
+   "tier": 4
+  },
+  {
+   "answer": "Azuki",
+   "tier": 4
+  },
+  {
+   "answer": "Adzuki",
+   "tier": 4
+  },
+  {
+   "answer": "Sweet potato",
+   "tier": 4
+  },
+  {
+   "answer": "Sakura",
+   "tier": 4
+  },
+  {
+   "answer": "Cherry blossom",
+   "tier": 4
+  },
+  {
+   "answer": "Kinako",
+   "tier": 4
+  },
+  {
+   "answer": "Mochi",
+   "tier": 4
+  },
+  {
+   "answer": "Halo-halo",
+   "tier": 4
+  },
+  {
+   "answer": "Coconut pandan",
+   "tier": 4
+  },
+  {
+   "answer": "Mango sticky rice",
+   "tier": 4
+  },
+  {
+   "answer": "Thai tea ice cream",
+   "tier": 4
+  },
+  {
+   "answer": "Queso",
+   "tier": 4
+  },
+  {
+   "answer": "Mais con queso",
+   "tier": 4
+  },
+  {
+   "answer": "Corn",
+   "tier": 4
+  },
+  {
+   "answer": "Sweetcorn",
+   "tier": 4
+  },
+  {
+   "answer": "Avocado",
+   "tier": 4,
+   "aliases": [
+    "Avo",
+    "Avocado pear",
+    "Alligator pear",
+    "Hass avocado",
+    "Hass"
+   ]
+  },
+  {
+   "answer": "Lucuma",
+   "tier": 4
+  },
+  {
+   "answer": "Açaí",
+   "tier": 4,
+   "aliases": [
+    "Açaí berry"
+   ]
+  },
+  {
+   "answer": "Mamey",
+   "tier": 4,
+   "aliases": [
+    "Mamey sapote",
+    "Sapote",
+    "Zapote"
+   ]
+  },
+  {
+   "answer": "Tres leches",
+   "tier": 4
+  },
+  {
+   "answer": "Horchata",
+   "tier": 4
+  },
+  {
+   "answer": "Tequila",
+   "tier": 4
+  },
+  {
+   "answer": "Mexican chocolate",
+   "tier": 4
+  },
+  {
+   "answer": "Chilli chocolate",
+   "tier": 4
+  },
+  {
+   "answer": "Chili chocolate",
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate chilli",
+   "tier": 4
+  },
+  {
+   "answer": "Mole",
+   "tier": 4
+  },
+  {
+   "answer": "Apple",
+   "tier": 4,
+   "aliases": [
+    "Apples",
+    "Red apple",
+    "Green apple",
+    "Cooking apple",
+    "Eating apple",
+    "Granny Smith",
+    "Pink Lady",
+    "Cripps Pink",
+    "Gala",
+    "Royal Gala",
+    "Golden Delicious",
+    "Red Delicious",
+    "Braeburn",
+    "Fuji",
+    "Bramley",
+    "Bramley apple",
+    "Jazz apple",
+    "Honeycrisp",
+    "Cox's Orange Pippin",
+    "Cox",
+    "Cox's",
+    "McIntosh",
+    "Macintosh",
+    "Jonagold",
+    "Empire apple",
+    "Cortland",
+    "Egremont Russet",
+    "Russet apple",
+    "Envy apple",
+    "Cosmic Crisp",
+    "Ambrosia apple",
+    "Kanzi",
+    "Discovery apple",
+    "Spartan apple",
+    "Jonathan apple",
+    "Northern Spy",
+    "Winesap",
+    "Crispin apple",
+    "Mutsu",
+    "Newtown Pippin",
+    "Pippin",
+    "Elstar",
+    "Boskoop",
+    "Rome Beauty",
+    "Granny Smith apple",
+    "Gala apple",
+    "Fuji apple",
+    "Pink Lady apple",
+    "Golden apple",
+    "Jazz",
+    "Bravo apple",
+    "Sundowner",
+    "Jonathan"
+   ]
+  },
+  {
+   "answer": "Pear",
+   "tier": 4,
+   "aliases": [
+    "Pears",
+    "Conference pear",
+    "Conference",
+    "Williams pear",
+    "Bartlett",
+    "Bartlett pear",
+    "Comice",
+    "Comice pear",
+    "Bosc",
+    "Bosc pear",
+    "Anjou",
+    "Anjou pear",
+    "Concorde pear",
+    "Packham pear",
+    "Packham",
+    "Beurre Bosc",
+    "Corella pear",
+    "Corella"
+   ]
+  },
+  {
+   "answer": "Plum",
+   "tier": 4,
+   "aliases": [
+    "Prune",
+    "Victoria plum",
+    "Santa Rosa plum",
+    "Red plum",
+    "Blood plum"
+   ]
+  },
+  {
+   "answer": "Grape",
+   "tier": 4,
+   "aliases": [
+    "Grapes",
+    "Raisin",
+    "Sultana",
+    "Red grape",
+    "Green grape",
+    "White grape",
+    "Black grape",
+    "Seedless grape",
+    "Concord grape",
+    "Muscat",
+    "Muscat grape",
+    "Zante currant",
+    "Thompson seedless",
+    "Cotton candy grape"
+   ]
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 4,
+   "aliases": [
+    "Kiwifruit",
+    "Chinese gooseberry",
+    "Gold kiwi",
+    "Golden kiwi"
+   ]
+  },
+  {
+   "answer": "Fig",
+   "tier": 4,
+   "aliases": [
+    "Sandpaper fig",
+    "Port Jackson fig",
+    "Moreton Bay fig",
+    "Desert fig",
+    "Rock fig"
+   ]
+  },
+  {
+   "answer": "Fig and honey",
+   "tier": 4
+  },
+  {
+   "answer": "Date",
+   "tier": 4,
+   "aliases": [
+    "Medjool",
+    "Medjool date"
+   ]
+  },
+  {
+   "answer": "Pomegranate",
+   "tier": 4
+  },
+  {
+   "answer": "Rhubarb",
+   "tier": 4
+  },
+  {
+   "answer": "Rhubarb and custard",
+   "tier": 4
+  },
+  {
+   "answer": "Feijoa",
+   "tier": 4,
+   "aliases": [
+    "Pineapple guava",
+    "Guavasteen"
+   ]
+  },
+  {
+   "answer": "Quince",
+   "tier": 4
+  },
+  {
+   "answer": "Persimmon",
+   "tier": 4,
+   "aliases": [
+    "Sharon fruit",
+    "Kaki",
+    "Hachiya",
+    "Fuyu"
+   ]
+  },
+  {
+   "answer": "Grapefruit",
+   "tier": 4,
+   "aliases": [
+    "Pink grapefruit",
+    "Ruby grapefruit",
+    "Ruby Red grapefruit",
+    "White grapefruit"
+   ]
+  },
+  {
+   "answer": "Bergamot",
+   "tier": 4,
+   "aliases": [
+    "Bergamot orange"
+   ]
+  },
+  {
+   "answer": "Finger lime",
+   "tier": 4
+  },
+  {
+   "answer": "Davidson plum",
+   "tier": 4
+  },
+  {
+   "answer": "Lemon myrtle",
+   "tier": 4
+  },
+  {
+   "answer": "Wattleseed",
+   "tier": 4
+  },
+  {
+   "answer": "Quandong",
+   "tier": 4,
+   "aliases": [
+    "Native peach",
+    "Desert quandong",
+    "Desert peach",
+    "Sweet quandong"
+   ]
+  },
+  {
+   "answer": "Riberry",
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry gum",
+   "tier": 4
+  },
+  {
+   "answer": "Bush honey",
+   "tier": 4
+  },
+  {
+   "answer": "Fruit salad",
+   "tier": 4
+  },
+  {
+   "answer": "Tropical",
+   "tier": 4
+  },
+  {
+   "answer": "Fruit",
+   "tier": 4
+  },
+  {
+   "answer": "Tropical fruit",
+   "tier": 4
+  },
+  {
+   "answer": "Fruits of the forest",
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry banana",
+   "tier": 4
+  },
+  {
+   "answer": "Banana choc chip",
+   "tier": 4
+  },
+  {
+   "answer": "Strawberry sorbet",
+   "tier": 4
+  },
+  {
+   "answer": "Coconut sorbet",
+   "tier": 4
+  },
+  {
+   "answer": "Berry sorbet",
+   "tier": 4
+  },
+  {
+   "answer": "Whisky",
+   "tier": 4
+  },
+  {
+   "answer": "Whiskey",
+   "tier": 4
+  },
+  {
+   "answer": "Bourbon",
+   "tier": 4
+  },
+  {
+   "answer": "Rum",
+   "tier": 4
+  },
+  {
+   "answer": "Brandy",
+   "tier": 4
+  },
+  {
+   "answer": "Baileys",
+   "tier": 4
+  },
+  {
+   "answer": "Irish cream",
+   "tier": 4
+  },
+  {
+   "answer": "Champagne",
+   "tier": 4
+  },
+  {
+   "answer": "Prosecco",
+   "tier": 4
+  },
+  {
+   "answer": "Gin and tonic",
+   "tier": 4
+  },
+  {
+   "answer": "Gin",
+   "tier": 4
+  },
+  {
+   "answer": "Guinness",
+   "tier": 4
+  },
+  {
+   "answer": "Stout",
+   "tier": 4
+  },
+  {
+   "answer": "Beer",
+   "tier": 4
+  },
+  {
+   "answer": "Wine",
+   "tier": 4
+  },
+  {
+   "answer": "Red wine",
+   "tier": 4
+  },
+  {
+   "answer": "Marsala",
+   "tier": 4
+  },
+  {
+   "answer": "Limoncello",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Marnier",
+   "tier": 4
+  },
+  {
+   "answer": "Cointreau",
+   "tier": 4
+  },
+  {
+   "answer": "Frangelico",
+   "tier": 4
+  },
+  {
+   "answer": "Tia Maria",
+   "tier": 4
+  },
+  {
+   "answer": "Eggnog",
+   "tier": 4
+  },
+  {
+   "answer": "Mojito",
+   "tier": 4
+  },
+  {
+   "answer": "Margarita",
+   "tier": 4
+  },
+  {
+   "answer": "Aperol spritz",
+   "tier": 4
+  },
+  {
+   "answer": "Cola",
+   "tier": 4
+  },
+  {
+   "answer": "Coke",
+   "tier": 4
+  },
+  {
+   "answer": "Root beer",
+   "tier": 4
+  },
+  {
+   "answer": "Creaming soda",
+   "tier": 4
+  },
+  {
+   "answer": "Cream soda",
+   "tier": 4
+  },
+  {
+   "answer": "Lemonade",
+   "tier": 4,
+   "aliases": [
+    "Lemonade fruit",
+    "Lemonade lemon"
+   ]
+  },
+  {
+   "answer": "Ginger beer",
+   "tier": 4
+  },
+  {
+   "answer": "Sarsaparilla",
+   "tier": 4
+  },
+  {
+   "answer": "Spider",
+   "tier": 4
+  },
+  {
+   "answer": "Bubbly",
+   "tier": 4
+  },
+  {
+   "answer": "Turkish delight",
+   "tier": 4
+  },
+  {
+   "answer": "Marshmallow",
+   "tier": 4
+  },
+  {
+   "answer": "Musk",
+   "tier": 4
+  },
+  {
+   "answer": "Musk stick",
+   "tier": 4
+  },
+  {
+   "answer": "Jelly bean",
+   "tier": 4
+  },
+  {
+   "answer": "Gummy bear",
+   "tier": 4
+  },
+  {
+   "answer": "Lolly",
+   "tier": 4
+  },
+  {
+   "answer": "Sherbet",
+   "tier": 4
+  },
+  {
+   "answer": "Sherbert",
+   "tier": 4
+  },
+  {
+   "answer": "Wizz Fizz",
+   "tier": 4
+  },
+  {
+   "answer": "Popping candy",
+   "tier": 4
+  },
+  {
+   "answer": "Redskin",
+   "tier": 4
+  },
+  {
+   "answer": "Fantales",
+   "tier": 4
+  },
+  {
+   "answer": "Minties",
+   "tier": 4
+  },
+  {
+   "answer": "Jaffas",
+   "tier": 4
+  },
+  {
+   "answer": "Freckles",
+   "tier": 4
+  },
+  {
+   "answer": "Smarties",
+   "tier": 4
+  },
+  {
+   "answer": "M&Ms",
+   "tier": 4
+  },
+  {
+   "answer": "Kit Kat",
+   "tier": 4
+  },
+  {
+   "answer": "Mars bar",
+   "tier": 4
+  },
+  {
+   "answer": "Twix",
+   "tier": 4
+  },
+  {
+   "answer": "Toblerone",
+   "tier": 4
+  },
+  {
+   "answer": "Maltesers flavour",
+   "tier": 4
+  },
+  {
+   "answer": "Caramilk",
+   "tier": 4
+  },
+  {
+   "answer": "Cadbury",
+   "tier": 4
+  },
+  {
+   "answer": "Flake",
+   "tier": 4
+  },
+  {
+   "answer": "Picnic",
+   "tier": 4
+  },
+  {
+   "answer": "Milky Way",
+   "tier": 4
+  },
+  {
+   "answer": "After Eight",
+   "tier": 4
+  },
+  {
+   "answer": "Kinder",
+   "tier": 4
+  },
+  {
+   "answer": "Kinder Bueno",
+   "tier": 4
+  },
+  {
+   "answer": "Bueno",
+   "tier": 4
+  },
+  {
+   "answer": "Raffaello",
+   "tier": 4
+  },
+  {
+   "answer": "Lindt",
+   "tier": 4
+  },
+  {
+   "answer": "Nougat",
+   "tier": 4
+  },
+  {
+   "answer": "Torrone",
+   "tier": 4
+  },
+  {
+   "answer": "Halva",
+   "tier": 4
+  },
+  {
+   "answer": "Halvah",
+   "tier": 4
+  },
+  {
+   "answer": "Fig and pistachio",
+   "tier": 4
+  },
+  {
+   "answer": "Honey nougat",
+   "tier": 4
+  },
+  {
+   "answer": "Candy cane",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas",
+   "tier": 4
+  },
+  {
+   "answer": "Easter egg",
+   "tier": 4
+  },
+  {
+   "answer": "Hundreds and thousands",
+   "tier": 4
+  },
+  {
+   "answer": "Sprinkles",
+   "tier": 4
+  },
+  {
+   "answer": "Olive oil",
+   "tier": 5
+  },
+  {
+   "answer": "Balsamic",
+   "tier": 5
+  },
+  {
+   "answer": "Balsamic vinegar",
+   "tier": 5
+  },
+  {
+   "answer": "Strawberry balsamic",
+   "tier": 5
+  },
+  {
+   "answer": "Basil",
+   "tier": 5
+  },
+  {
+   "answer": "Rosemary",
+   "tier": 5
+  },
+  {
+   "answer": "Thyme",
+   "tier": 5
+  },
+  {
+   "answer": "Sage",
+   "tier": 5
+  },
+  {
+   "answer": "Tomato",
+   "tier": 5,
+   "aliases": [
+    "Tomatoes",
+    "Cherry tomato",
+    "Plum tomato",
+    "Beefsteak tomato",
+    "Heirloom tomato",
+    "Roma tomato",
+    "Love apple"
+   ]
+  },
+  {
+   "answer": "Beetroot",
+   "tier": 5
+  },
+  {
+   "answer": "Carrot",
+   "tier": 5
+  },
+  {
+   "answer": "Cucumber",
+   "tier": 5,
+   "aliases": [
+    "Cuke",
+    "English cucumber"
+   ]
+  },
+  {
+   "answer": "Celery",
+   "tier": 5
+  },
+  {
+   "answer": "Sweet pea",
+   "tier": 5
+  },
+  {
+   "answer": "Pea",
+   "tier": 5
+  },
+  {
+   "answer": "Garlic",
+   "tier": 5
+  },
+  {
+   "answer": "Onion",
+   "tier": 5
+  },
+  {
+   "answer": "Mushroom",
+   "tier": 5
+  },
+  {
+   "answer": "Truffle",
+   "tier": 5
+  },
+  {
+   "answer": "Black truffle",
+   "tier": 5
+  },
+  {
+   "answer": "Parmesan",
+   "tier": 5
+  },
+  {
+   "answer": "Blue cheese",
+   "tier": 5
+  },
+  {
+   "answer": "Gorgonzola",
+   "tier": 5
+  },
+  {
+   "answer": "Goat's cheese",
+   "tier": 5
+  },
+  {
+   "answer": "Goat cheese",
+   "tier": 5
+  },
+  {
+   "answer": "Cheese",
+   "tier": 5
+  },
+  {
+   "answer": "Cheddar",
+   "tier": 5
+  },
+  {
+   "answer": "Cream cheese",
+   "tier": 5
+  },
+  {
+   "answer": "Mascarpone",
+   "tier": 5
+  },
+  {
+   "answer": "Ricotta",
+   "tier": 5
+  },
+  {
+   "answer": "Brown bread",
+   "tier": 5
+  },
+  {
+   "answer": "Brown butter",
+   "tier": 5
+  },
+  {
+   "answer": "Butter",
+   "tier": 5
+  },
+  {
+   "answer": "Toast",
+   "tier": 5
+  },
+  {
+   "answer": "Burnt toast",
+   "tier": 5
+  },
+  {
+   "answer": "Vegemite",
+   "tier": 5
+  },
+  {
+   "answer": "Marmite",
+   "tier": 5
+  },
+  {
+   "answer": "Bacon",
+   "tier": 5
+  },
+  {
+   "answer": "Bacon and egg",
+   "tier": 5
+  },
+  {
+   "answer": "Candied bacon",
+   "tier": 5
+  },
+  {
+   "answer": "Prosciutto",
+   "tier": 5
+  },
+  {
+   "answer": "Foie gras",
+   "tier": 5
+  },
+  {
+   "answer": "Lobster",
+   "tier": 5
+  },
+  {
+   "answer": "Crab",
+   "tier": 5
+  },
+  {
+   "answer": "Oyster",
+   "tier": 5
+  },
+  {
+   "answer": "Squid ink",
+   "tier": 5
+  },
+  {
+   "answer": "Fish",
+   "tier": 5
+  },
+  {
+   "answer": "Smoked salmon",
+   "tier": 5
+  },
+  {
+   "answer": "Octopus",
+   "tier": 5
+  },
+  {
+   "answer": "Eel",
+   "tier": 5
+  },
+  {
+   "answer": "Shark fin",
+   "tier": 5
+  },
+  {
+   "answer": "Seaweed",
+   "tier": 5
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 5
+  },
+  {
+   "answer": "Soy sauce",
+   "tier": 5
+  },
+  {
+   "answer": "Miso",
+   "tier": 5
+  },
+  {
+   "answer": "Curry",
+   "tier": 5
+  },
+  {
+   "answer": "Mustard",
+   "tier": 5
+  },
+  {
+   "answer": "Horseradish",
+   "tier": 5
+  },
+  {
+   "answer": "Chilli",
+   "tier": 5,
+   "aliases": [
+    "Chili",
+    "Chilli pepper",
+    "Jalapeño",
+    "Habanero",
+    "Scotch bonnet",
+    "Cayenne pepper",
+    "Bird's eye chilli",
+    "Ghost pepper",
+    "Carolina Reaper",
+    "Hot pepper",
+    "Chile",
+    "Chili pepper"
+   ]
+  },
+  {
+   "answer": "Sriracha",
+   "tier": 5
+  },
+  {
+   "answer": "Pepper",
+   "tier": 5,
+   "aliases": [
+    "Bell pepper",
+    "Capsicum",
+    "Sweet pepper",
+    "Pimento",
+    "Pimiento",
+    "Red pepper",
+    "Green pepper",
+    "Yellow pepper"
+   ]
+  },
+  {
+   "answer": "Black pepper",
+   "tier": 5
+  },
+  {
+   "answer": "Pink peppercorn",
+   "tier": 5
+  },
+  {
+   "answer": "Sea salt",
+   "tier": 5
+  },
+  {
+   "answer": "Salt",
+   "tier": 5
+  },
+  {
+   "answer": "Salt and vinegar",
+   "tier": 5
+  },
+  {
+   "answer": "Tomato sauce",
+   "tier": 5
+  },
+  {
+   "answer": "Ketchup",
+   "tier": 5
+  },
+  {
+   "answer": "Pizza",
+   "tier": 5
+  },
+  {
+   "answer": "Fried chicken",
+   "tier": 5
+  },
+  {
+   "answer": "Chicken wing",
+   "tier": 5
+  },
+  {
+   "answer": "Hot dog",
+   "tier": 5
+  },
+  {
+   "answer": "Haggis",
+   "tier": 5
+  },
+  {
+   "answer": "Pork pie",
+   "tier": 5
+  },
+  {
+   "answer": "Sausage",
+   "tier": 5
+  },
+  {
+   "answer": "Mashed potato",
+   "tier": 5
+  },
+  {
+   "answer": "Baked beans",
+   "tier": 5
+  },
+  {
+   "answer": "Potato",
+   "tier": 5
+  },
+  {
+   "answer": "Chips",
+   "tier": 5
+  },
+  {
+   "answer": "Pickle",
+   "tier": 5
+  },
+  {
+   "answer": "Dill pickle",
+   "tier": 5
+  },
+  {
+   "answer": "Sauerkraut",
+   "tier": 5
+  },
+  {
+   "answer": "Charcoal",
+   "tier": 5
+  },
+  {
+   "answer": "Activated charcoal",
+   "tier": 5
+  },
+  {
+   "answer": "Black",
+   "tier": 5
+  },
+  {
+   "answer": "Gold",
+   "tier": 5
+  },
+  {
+   "answer": "Hay",
+   "tier": 5
+  },
+  {
+   "answer": "Grass",
+   "tier": 5
+  },
+  {
+   "answer": "Pine",
+   "tier": 5
+  },
+  {
+   "answer": "Pine needle",
+   "tier": 5
+  },
+  {
+   "answer": "Tobacco",
+   "tier": 5
+  },
+  {
+   "answer": "Cedar",
+   "tier": 5
+  },
+  {
+   "answer": "Smoke",
+   "tier": 5
+  },
+  {
+   "answer": "Smoked",
+   "tier": 5
+  },
+  {
+   "answer": "Incense",
+   "tier": 5
+  },
+  {
+   "answer": "Breast milk",
+   "tier": 5
+  },
+  {
+   "answer": "Horse meat",
+   "tier": 5
+  },
+  {
+   "answer": "Raw horse",
+   "tier": 5
+  },
+  {
+   "answer": "Cicada",
+   "tier": 5
+  },
+  {
+   "answer": "Cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Insect",
+   "tier": 5
+  },
+  {
+   "answer": "Brown bread ice cream",
+   "tier": 6,
+   "lore": "A Victorian favourite: caramelised wholemeal crumbs folded through cream. Fashionable in London from the 1890s."
+  },
+  {
+   "answer": "Oyster ice cream",
+   "tier": 6,
+   "lore": "One of the first ice cream recipes printed in America, in 1824, was for oyster. Mark Twain put it on Tom Sawyer's table."
+  },
+  {
+   "answer": "Akutaq",
+   "aliases": [
+    "Eskimo ice cream",
+    "Agutak"
+   ],
+   "tier": 6,
+   "lore": "An Alaskan Native dish of whipped fat, once from reindeer or seal, mixed with berries and snow."
+  },
+  {
+   "answer": "Satsuma",
+   "tier": 4,
+   "aliases": [
+    "Mikan",
+    "Unshu mikan"
+   ]
+  },
+  {
+   "answer": "Gooseberry",
+   "tier": 4,
+   "aliases": [
+    "Goosegog",
+    "Goosegogs"
+   ]
+  },
+  {
+   "answer": "Makrut lime",
+   "tier": 4,
+   "aliases": [
+    "Makrut",
+    "Thai lime",
+    "Magrood",
+    "Kaffir lime",
+    "Kaffir"
+   ]
+  },
+  {
+   "answer": "Redcurrant",
+   "tier": 4
+  },
+  {
+   "answer": "Kumquat",
+   "tier": 4,
+   "aliases": [
+    "Cumquat"
+   ]
+  },
+  {
+   "answer": "Star fruit",
+   "tier": 4,
+   "aliases": [
+    "Carambola",
+    "Balimbing",
+    "Five corner",
+    "Five corners"
+   ]
+  },
+  {
+   "answer": "Elderberry",
+   "tier": 4
+  },
+  {
+   "answer": "Damson",
+   "tier": 4,
+   "aliases": [
+    "Damson plum"
+   ]
+  },
+  {
+   "answer": "Greengage",
+   "tier": 4,
+   "aliases": [
+    "Gage",
+    "Reine Claude",
+    "Greengage plum"
+   ]
+  },
+  {
+   "answer": "Sloe",
+   "tier": 4,
+   "aliases": [
+    "Blackthorn",
+    "Sloe berry"
+   ]
+  },
+  {
+   "answer": "Mangosteen",
+   "tier": 4
+  },
+  {
+   "answer": "Physalis",
+   "tier": 4,
+   "aliases": [
+    "Cape gooseberry",
+    "Golden berry",
+    "Ground cherry",
+    "Husk cherry",
+    "Inca berry",
+    "Poha",
+    "Poha berry"
+   ]
+  },
+  {
+   "answer": "Prickly pear",
+   "tier": 4,
+   "aliases": [
+    "Cactus fruit",
+    "Cactus pear",
+    "Sabra",
+    "Barbary fig",
+    "Indian fig",
+    "Opuntia",
+    "Nopal fruit",
+    "Tuna",
+    "Tuna fruit"
+   ]
+  },
+  {
+   "answer": "Pomelo",
+   "tier": 4,
+   "aliases": [
+    "Pummelo",
+    "Shaddock"
+   ]
+  },
+  {
+   "answer": "Ugli fruit",
+   "tier": 4,
+   "aliases": [
+    "Ugli",
+    "Uniq fruit",
+    "Uniq"
+   ]
+  },
+  {
+   "answer": "Plantain",
+   "tier": 4,
+   "aliases": [
+    "Cooking banana"
+   ]
+  },
+  {
+   "answer": "Goji berry",
+   "tier": 4,
+   "aliases": [
+    "Goji",
+    "Wolfberry"
+   ]
+  },
+  {
+   "answer": "Crab apple",
+   "tier": 4
+  },
+  {
+   "answer": "Olive",
+   "tier": 4
+  },
+  {
+   "answer": "Aubergine",
+   "tier": 4,
+   "aliases": [
+    "Eggplant",
+    "Brinjal"
+   ]
+  },
+  {
+   "answer": "Courgette",
+   "tier": 4,
+   "aliases": [
+    "Zucchini"
+   ]
+  },
+  {
+   "answer": "Butternut squash",
+   "tier": 4,
+   "aliases": [
+    "Butternut"
+   ]
+  },
+  {
+   "answer": "Whitecurrant",
+   "tier": 4
+  },
+  {
+   "answer": "Nashi",
+   "tier": 4,
+   "aliases": [
+    "Asian pear",
+    "Nashi pear",
+    "Korean pear",
+    "Sand pear",
+    "Apple pear"
+   ]
+  },
+  {
+   "answer": "Bitter orange",
+   "tier": 4,
+   "aliases": [
+    "Seville orange",
+    "Sour orange"
+   ]
+  },
+  {
+   "answer": "Squash",
+   "tier": 4,
+   "aliases": [
+    "Acorn squash",
+    "Spaghetti squash",
+    "Patty pan",
+    "Pattypan squash",
+    "Delicata",
+    "Hubbard squash",
+    "Gem squash",
+    "Winter squash",
+    "Summer squash"
+   ]
+  },
+  {
+   "answer": "Meyer lemon",
+   "tier": 4
+  },
+  {
+   "answer": "Galia",
+   "tier": 4,
+   "aliases": [
+    "Galia melon",
+    "Halia"
+   ]
+  },
+  {
+   "answer": "Flat peach",
+   "tier": 4,
+   "aliases": [
+    "Doughnut peach",
+    "Donut peach",
+    "Saturn peach",
+    "Paraguayo",
+    "Peento"
+   ]
+  },
+  {
+   "answer": "Gherkin",
+   "tier": 4,
+   "aliases": [
+    "Cornichon"
+   ]
+  },
+  {
+   "answer": "Wild strawberry",
+   "tier": 4,
+   "aliases": [
+    "Alpine strawberry",
+    "Fraise des bois",
+    "Woodland strawberry"
+   ]
+  },
+  {
+   "answer": "Kiwi berry",
+   "tier": 4,
+   "aliases": [
+    "Hardy kiwi",
+    "Baby kiwi"
+   ]
+  },
+  {
+   "answer": "Tomatillo",
+   "tier": 4,
+   "aliases": [
+    "Husk tomato"
+   ]
+  },
+  {
+   "answer": "Tayberry",
+   "tier": 5
+  },
+  {
+   "answer": "Cloudberry",
+   "tier": 5,
+   "aliases": [
+    "Bakeapple",
+    "Knotberry"
+   ]
+  },
+  {
+   "answer": "Lingonberry",
+   "tier": 5,
+   "aliases": [
+    "Cowberry",
+    "Lingon",
+    "Partridgeberry"
+   ]
+  },
+  {
+   "answer": "Huckleberry",
+   "tier": 5
+  },
+  {
+   "answer": "Bilberry",
+   "tier": 5,
+   "aliases": [
+    "Whortleberry",
+    "Blaeberry",
+    "Whinberry",
+    "Hurtleberry",
+    "European blueberry"
+   ]
+  },
+  {
+   "answer": "Tamarillo",
+   "tier": 5,
+   "aliases": [
+    "Tree tomato"
+   ]
+  },
+  {
+   "answer": "Kiwano",
+   "tier": 5,
+   "aliases": [
+    "Horned melon",
+    "African horned cucumber",
+    "Jelly melon"
+   ]
+  },
+  {
+   "answer": "Citron",
+   "tier": 5,
+   "aliases": [
+    "Etrog",
+    "Cedrat"
+   ]
+  },
+  {
+   "answer": "Medlar",
+   "tier": 5
+  },
+  {
+   "answer": "Loquat",
+   "tier": 5,
+   "aliases": [
+    "Japanese medlar",
+    "Nispero"
+   ]
+  },
+  {
+   "answer": "Cherimoya",
+   "tier": 5,
+   "aliases": [
+    "Chirimoya"
+   ]
+  },
+  {
+   "answer": "Breadfruit",
+   "tier": 5,
+   "aliases": [
+    "Ulu"
+   ]
+  },
+  {
+   "answer": "Ackee",
+   "tier": 5,
+   "aliases": [
+    "Akee",
+    "Achee"
+   ]
+  },
+  {
+   "answer": "Jujube",
+   "tier": 5,
+   "aliases": [
+    "Red date",
+    "Chinese date",
+    "Ber",
+    "Indian jujube"
+   ]
+  },
+  {
+   "answer": "Sea buckthorn",
+   "tier": 5,
+   "aliases": [
+    "Seaberry",
+    "Sandthorn"
+   ]
+  },
+  {
+   "answer": "Rose hip",
+   "tier": 5,
+   "aliases": [
+    "Hip",
+    "Rose haw"
+   ]
+  },
+  {
+   "answer": "Noni",
+   "tier": 5
+  },
+  {
+   "answer": "Amla",
+   "tier": 5,
+   "aliases": [
+    "Indian gooseberry"
+   ]
+  },
+  {
+   "answer": "Chokeberry",
+   "tier": 5,
+   "aliases": [
+    "Aronia"
+   ]
+  },
+  {
+   "answer": "Muscadine",
+   "tier": 5
+  },
+  {
+   "answer": "Pluot",
+   "tier": 5
+  },
+  {
+   "answer": "Tangelo",
+   "tier": 5,
+   "aliases": [
+    "Minneola",
+    "Minneola tangelo",
+    "Honeybell"
+   ]
+  },
+  {
+   "answer": "Buddha's hand",
+   "tier": 5,
+   "aliases": [
+    "Fingered citron"
+   ]
+  },
+  {
+   "answer": "Okra",
+   "tier": 5,
+   "aliases": [
+    "Ladies' fingers",
+    "Bhindi"
+   ]
+  },
+  {
+   "answer": "Mirabelle",
+   "tier": 5,
+   "aliases": [
+    "Mirabelle plum"
+   ]
+  },
+  {
+   "answer": "Jamun",
+   "tier": 5,
+   "aliases": [
+    "Java plum",
+    "Duhat",
+    "Jambolan"
+   ]
+  },
+  {
+   "answer": "Marrow",
+   "tier": 5,
+   "aliases": [
+    "Vegetable marrow"
+   ]
+  },
+  {
+   "answer": "Bitter melon",
+   "tier": 5,
+   "aliases": [
+    "Bitter gourd",
+    "Karela",
+    "Ampalaya"
+   ]
+  },
+  {
+   "answer": "Gourd",
+   "tier": 5,
+   "aliases": [
+    "Bottle gourd",
+    "Calabash",
+    "Lauki",
+    "Opo squash"
+   ]
+  },
+  {
+   "answer": "Dewberry",
+   "tier": 5
+  },
+  {
+   "answer": "Barberry",
+   "tier": 5,
+   "aliases": [
+    "Zereshk"
+   ]
+  },
+  {
+   "answer": "Chayote",
+   "tier": 5,
+   "aliases": [
+    "Choko",
+    "Chocho",
+    "Mirliton",
+    "Christophine",
+    "Christophene"
+   ]
+  },
+  {
+   "answer": "Luffa",
+   "tier": 5,
+   "aliases": [
+    "Loofah",
+    "Sponge gourd",
+    "Loofa",
+    "Ridge gourd"
+   ]
+  },
+  {
+   "answer": "Cucamelon",
+   "tier": 5,
+   "aliases": [
+    "Mouse melon",
+    "Mexican sour gherkin",
+    "Mexican sour cucumber"
+   ]
+  },
+  {
+   "answer": "Charentais",
+   "tier": 5,
+   "aliases": [
+    "Charentais melon"
+   ]
+  },
+  {
+   "answer": "Canary melon",
+   "tier": 5
+  },
+  {
+   "answer": "Casaba",
+   "tier": 5,
+   "aliases": [
+    "Casaba melon"
+   ]
+  },
+  {
+   "answer": "Piel de sapo",
+   "tier": 5,
+   "aliases": [
+    "Santa Claus melon",
+    "Christmas melon"
+   ]
+  },
+  {
+   "answer": "Ume",
+   "tier": 5,
+   "aliases": [
+    "Japanese plum",
+    "Japanese apricot",
+    "Mume",
+    "Umeboshi"
+   ]
+  },
+  {
+   "answer": "Cherry plum",
+   "tier": 5,
+   "aliases": [
+    "Myrobalan",
+    "Myrobalan plum"
+   ]
+  },
+  {
+   "answer": "Dekopon",
+   "tier": 5,
+   "aliases": [
+    "Sumo citrus",
+    "Sumo mandarin",
+    "Hallabong"
+   ]
+  },
+  {
+   "answer": "Marionberry",
+   "tier": 5
+  },
+  {
+   "answer": "Black raspberry",
+   "tier": 5,
+   "aliases": [
+    "Blackcap"
+   ]
+  },
+  {
+   "answer": "Yangmei",
+   "tier": 5,
+   "aliases": [
+    "Chinese bayberry",
+    "Red bayberry",
+    "Waxberry",
+    "Yamamomo"
+   ]
+  },
+  {
+   "answer": "Juniper berry",
+   "tier": 5,
+   "aliases": [
+    "Juniper"
+   ]
+  },
+  {
+   "answer": "Wax apple",
+   "tier": 5,
+   "aliases": [
+    "Water apple",
+    "Java apple",
+    "Jambu",
+    "Chomphu",
+    "Bell fruit",
+    "Jambu air"
+   ]
+  },
+  {
+   "answer": "Kakadu plum",
+   "tier": 5,
+   "aliases": [
+    "Gubinge",
+    "Billygoat plum"
+   ]
+  },
+  {
+   "answer": "American pawpaw",
+   "tier": 5,
+   "aliases": [
+    "Asimina",
+    "Indiana banana",
+    "Hoosier banana",
+    "Prairie banana"
+   ]
+  },
+  {
+   "answer": "Salak",
+   "tier": 5,
+   "aliases": [
+    "Snake fruit"
+   ]
+  },
+  {
+   "answer": "Acerola",
+   "tier": 5,
+   "aliases": [
+    "Barbados cherry",
+    "West Indian cherry"
+   ]
+  },
+  {
+   "answer": "Miracle fruit",
+   "tier": 5,
+   "aliases": [
+    "Miracle berry"
+   ]
+  },
+  {
+   "answer": "Jabuticaba",
+   "tier": 5
+  },
+  {
+   "answer": "Marula",
+   "tier": 5
+  },
+  {
+   "answer": "Baobab",
+   "tier": 5
+  },
+  {
+   "answer": "Cupuaçu",
+   "tier": 5
+  },
+  {
+   "answer": "Black sapote",
+   "tier": 5,
+   "aliases": [
+    "Chocolate pudding fruit"
+   ]
+  },
+  {
+   "answer": "Juneberry",
+   "tier": 5,
+   "aliases": [
+    "Serviceberry",
+    "Saskatoon berry",
+    "Saskatoon"
+   ]
+  },
+  {
+   "answer": "Langsat",
+   "tier": 5,
+   "aliases": [
+    "Lanzones",
+    "Duku"
+   ]
+  },
+  {
+   "answer": "Santol",
+   "tier": 5
+  },
+  {
+   "answer": "Cempedak",
+   "tier": 5
+  },
+  {
+   "answer": "Marang",
+   "tier": 5
+  },
+  {
+   "answer": "Bael",
+   "tier": 5
+  },
+  {
+   "answer": "Wood apple",
+   "tier": 5
+  },
+  {
+   "answer": "Kokum",
+   "tier": 5
+  },
+  {
+   "answer": "Phalsa",
+   "tier": 5,
+   "aliases": [
+    "Halsa",
+    "Phala"
+   ]
+  },
+  {
+   "answer": "Cornelian cherry",
+   "tier": 5
+  },
+  {
+   "answer": "Monstera",
+   "tier": 5,
+   "aliases": [
+    "Monstera deliciosa",
+    "Fruit salad plant",
+    "Mexican breadfruit",
+    "Swiss cheese plant",
+    "Ceriman"
+   ]
+  },
+  {
+   "answer": "Hawthorn",
+   "tier": 5,
+   "aliases": [
+    "Haw",
+    "Hawthorn berry",
+    "Mayhaw"
+   ]
+  },
+  {
+   "answer": "Rowan berry",
+   "tier": 5,
+   "aliases": [
+    "Rowan",
+    "Mountain ash berry"
+   ]
+  },
+  {
+   "answer": "Mangaba",
+   "tier": 5
+  },
+  {
+   "answer": "Pitanga",
+   "tier": 5,
+   "aliases": [
+    "Surinam cherry",
+    "Brazilian cherry"
+   ]
+  },
+  {
+   "answer": "Wineberry",
+   "tier": 5
+  },
+  {
+   "answer": "Star apple",
+   "tier": 5,
+   "aliases": [
+    "Caimito"
+   ]
+  },
+  {
+   "answer": "Crenshaw",
+   "tier": 5,
+   "aliases": [
+    "Crenshaw melon"
+   ]
+  },
+  {
+   "answer": "Hami melon",
+   "tier": 5
+  },
+  {
+   "answer": "Ogen melon",
+   "tier": 5,
+   "aliases": [
+    "Ogen"
+   ]
+  },
+  {
+   "answer": "Korean melon",
+   "tier": 5,
+   "aliases": [
+    "Chamoe"
+   ]
+  },
+  {
+   "answer": "Winter melon",
+   "tier": 5,
+   "aliases": [
+    "Wax gourd",
+    "Ash gourd",
+    "Petha"
+   ]
+  },
+  {
+   "answer": "Snake gourd",
+   "tier": 5
+  },
+  {
+   "answer": "Bullace",
+   "tier": 5
+  },
+  {
+   "answer": "Aprium",
+   "tier": 5
+  },
+  {
+   "answer": "Plumcot",
+   "tier": 5
+  },
+  {
+   "answer": "Limequat",
+   "tier": 5
+  },
+  {
+   "answer": "Sudachi",
+   "tier": 5
+  },
+  {
+   "answer": "Kabosu",
+   "tier": 5
+  },
+  {
+   "answer": "Ortanique",
+   "tier": 5
+  },
+  {
+   "answer": "Rangpur",
+   "tier": 5,
+   "aliases": [
+    "Rangpur lime"
+   ]
+  },
+  {
+   "answer": "Citrange",
+   "tier": 5
+  },
+  {
+   "answer": "Kinnow",
+   "tier": 5
+  },
+  {
+   "answer": "Sweet lime",
+   "tier": 5,
+   "aliases": [
+    "Mosambi",
+    "Sweet lemon",
+    "Limetta"
+   ]
+  },
+  {
+   "answer": "Chinotto",
+   "tier": 5
+  },
+  {
+   "answer": "Oroblanco",
+   "tier": 5,
+   "aliases": [
+    "Sweetie",
+    "Pomelit"
+   ]
+  },
+  {
+   "answer": "Salmonberry",
+   "tier": 5
+  },
+  {
+   "answer": "Thimbleberry",
+   "tier": 5
+  },
+  {
+   "answer": "Olallieberry",
+   "tier": 5
+  },
+  {
+   "answer": "Youngberry",
+   "tier": 5
+  },
+  {
+   "answer": "Jostaberry",
+   "tier": 5
+  },
+  {
+   "answer": "Haskap",
+   "tier": 5,
+   "aliases": [
+    "Honeyberry",
+    "Haskap berry",
+    "Blue honeysuckle"
+   ]
+  },
+  {
+   "answer": "Pineberry",
+   "tier": 5
+  },
+  {
+   "answer": "Bearberry",
+   "tier": 5,
+   "aliases": [
+    "Kinnikinnick"
+   ]
+  },
+  {
+   "answer": "Crowberry",
+   "tier": 5
+  },
+  {
+   "answer": "Hackberry",
+   "tier": 5
+  },
+  {
+   "answer": "Buffaloberry",
+   "tier": 5
+  },
+  {
+   "answer": "Schisandra",
+   "tier": 5,
+   "aliases": [
+    "Magnolia berry",
+    "Five-flavour berry"
+   ]
+  },
+  {
+   "answer": "Sea grape",
+   "tier": 5
+  },
+  {
+   "answer": "Cashew apple",
+   "tier": 5,
+   "aliases": [
+    "Caju",
+    "Cashew fruit"
+   ]
+  },
+  {
+   "answer": "Carob",
+   "tier": 5,
+   "aliases": [
+    "Carob pod"
+   ]
+  },
+  {
+   "answer": "Cacao",
+   "tier": 5,
+   "aliases": [
+    "Cacao pod",
+    "Cocoa pod",
+    "Cocoa fruit",
+    "Cacao fruit",
+    "Cocoa"
+   ]
+  },
+  {
+   "answer": "Atemoya",
+   "tier": 5
+  },
+  {
+   "answer": "Ilama",
+   "tier": 5
+  },
+  {
+   "answer": "Biriba",
+   "tier": 5,
+   "aliases": [
+    "Rollinia"
+   ]
+  },
+  {
+   "answer": "Rose apple",
+   "tier": 5
+  },
+  {
+   "answer": "Malay apple",
+   "tier": 5,
+   "aliases": [
+    "Otaheite apple"
+   ]
+  },
+  {
+   "answer": "Pulasan",
+   "tier": 5
+  },
+  {
+   "answer": "Mamoncillo",
+   "tier": 5,
+   "aliases": [
+    "Spanish lime",
+    "Genip",
+    "Quenepa",
+    "Guinep",
+    "Limoncillo"
+   ]
+  },
+  {
+   "answer": "Rambai",
+   "tier": 5
+  },
+  {
+   "answer": "Abiu",
+   "tier": 5
+  },
+  {
+   "answer": "Canistel",
+   "tier": 5,
+   "aliases": [
+    "Egg fruit",
+    "Yellow sapote"
+   ]
+  },
+  {
+   "answer": "Green sapote",
+   "tier": 5
+  },
+  {
+   "answer": "White sapote",
+   "tier": 5,
+   "aliases": [
+    "Casimiroa"
+   ]
+  },
+  {
+   "answer": "Mammee apple",
+   "tier": 5,
+   "aliases": [
+    "Mamey apple"
+   ]
+  },
+  {
+   "answer": "Bilimbi",
+   "tier": 5,
+   "aliases": [
+    "Kamias",
+    "Cucumber tree"
+   ]
+  },
+  {
+   "answer": "Pepino",
+   "tier": 5,
+   "aliases": [
+    "Pepino melon",
+    "Pepino dulce",
+    "Melon pear"
+   ]
+  },
+  {
+   "answer": "Naranjilla",
+   "tier": 5,
+   "aliases": [
+    "Lulo"
+   ]
+  },
+  {
+   "answer": "Babaco",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain papaya",
+   "tier": 5
+  },
+  {
+   "answer": "Cocoplum",
+   "tier": 5,
+   "aliases": [
+    "Icaco"
+   ]
+  },
+  {
+   "answer": "Ambarella",
+   "tier": 5,
+   "aliases": [
+    "June plum",
+    "Kedondong"
+   ]
+  },
+  {
+   "answer": "Jocote",
+   "tier": 5,
+   "aliases": [
+    "Red mombin",
+    "Purple mombin",
+    "Spanish plum"
+   ]
+  },
+  {
+   "answer": "Yellow mombin",
+   "tier": 5,
+   "aliases": [
+    "Cajá",
+    "Hog plum"
+   ]
+  },
+  {
+   "answer": "Nance",
+   "tier": 5,
+   "aliases": [
+    "Nanche",
+    "Nane",
+    "Nanc"
+   ]
+  },
+  {
+   "answer": "Grumichama",
+   "tier": 5
+  },
+  {
+   "answer": "Camu camu",
+   "tier": 5
+  },
+  {
+   "answer": "Buriti",
+   "tier": 5
+  },
+  {
+   "answer": "Umbu",
+   "tier": 5
+  },
+  {
+   "answer": "Bacuri",
+   "tier": 5
+  },
+  {
+   "answer": "Kei apple",
+   "tier": 5
+  },
+  {
+   "answer": "Natal plum",
+   "tier": 5,
+   "aliases": [
+    "Carissa",
+    "Num-num"
+   ]
+  },
+  {
+   "answer": "Karonda",
+   "tier": 5
+  },
+  {
+   "answer": "Monkey orange",
+   "tier": 5
+  },
+  {
+   "answer": "African star apple",
+   "tier": 5,
+   "aliases": [
+    "Agbalumo",
+    "Udara",
+    "White star apple"
+   ]
+  },
+  {
+   "answer": "Safou",
+   "tier": 5,
+   "aliases": [
+    "African pear",
+    "Bush butter"
+   ]
+  },
+  {
+   "answer": "Davidson's plum",
+   "tier": 5
+  },
+  {
+   "answer": "Lilly pilly",
+   "tier": 5,
+   "aliases": [
+    "Lilli pilli",
+    "Brush cherry",
+    "Magenta lilly pilly",
+    "Magenta cherry",
+    "Tucker bush cherry"
+   ]
+  },
+  {
+   "answer": "Muntries",
+   "tier": 5,
+   "aliases": [
+    "Emu apple",
+    "Munthari",
+    "Muntari",
+    "Native cranberry",
+    "Muntrie"
+   ]
+  },
+  {
+   "answer": "Bush tomato",
+   "tier": 5,
+   "aliases": [
+    "Kutjera",
+    "Desert raisin",
+    "Akudjura"
+   ]
+  },
+  {
+   "answer": "Strawberry tree",
+   "tier": 5,
+   "aliases": [
+    "Arbutus",
+    "Madroño",
+    "Arbutus berry"
+   ]
+  },
+  {
+   "answer": "Chokecherry",
+   "tier": 5
+  },
+  {
+   "answer": "Beach plum",
+   "tier": 5
+  },
+  {
+   "answer": "Sorb",
+   "tier": 5,
+   "aliases": [
+    "Service tree",
+    "Sorb apple"
+   ]
+  },
+  {
+   "answer": "Azarole",
+   "tier": 5,
+   "aliases": [
+    "Mediterranean medlar"
+   ]
+  },
+  {
+   "answer": "Japanese quince",
+   "tier": 5,
+   "aliases": [
+    "Flowering quince",
+    "Chaenomeles"
+   ]
+  },
+  {
+   "answer": "Date plum",
+   "tier": 5
+  },
+  {
+   "answer": "Hala fruit",
+   "tier": 5,
+   "aliases": [
+    "Hala",
+    "Pandanus fruit",
+    "Pandanus",
+    "Screwpine fruit"
+   ]
+  },
+  {
+   "answer": "Akebia",
+   "tier": 5,
+   "aliases": [
+    "Akebi",
+    "Chocolate vine fruit",
+    "Chocolate vine"
+   ]
+  },
+  {
+   "answer": "Gac",
+   "tier": 5,
+   "aliases": [
+    "Baby jackfruit",
+    "Spiny bitter gourd"
+   ]
+  },
+  {
+   "answer": "Pitangatuba",
+   "tier": 5
+  },
+  {
+   "answer": "Mabolo",
+   "tier": 5,
+   "aliases": [
+    "Velvet apple",
+    "Kamagong"
+   ]
+  },
+  {
+   "answer": "Bacupari",
+   "tier": 5
+  },
+  {
+   "answer": "Bignay",
+   "tier": 5,
+   "aliases": [
+    "Bugnay",
+    "Queensland cherry"
+   ]
+  },
+  {
+   "answer": "Illawarra plum",
+   "tier": 5,
+   "aliases": [
+    "Plum pine"
+   ]
+  },
+  {
+   "answer": "Burdekin plum",
+   "tier": 5
+  },
+  {
+   "answer": "Midyim",
+   "tier": 5,
+   "aliases": [
+    "Midyim berry",
+    "Midgen berry",
+    "Midjim berry"
+   ]
+  },
+  {
+   "answer": "Desert lime",
+   "tier": 5,
+   "aliases": [
+    "Outback lime",
+    "Bush lime",
+    "Native cumquat",
+    "Native kumquat"
+   ]
+  },
+  {
+   "answer": "Blood lime",
+   "tier": 5,
+   "aliases": [
+    "Australian blood lime",
+    "Red centre lime"
+   ]
+  },
+  {
+   "answer": "Sunrise lime",
+   "tier": 5,
+   "aliases": [
+    "Australian sunrise lime"
+   ]
+  },
+  {
+   "answer": "Dooja",
+   "tier": 5,
+   "aliases": [
+    "Round lime",
+    "Gympie lime",
+    "Australian round lime"
+   ]
+  },
+  {
+   "answer": "Bush banana",
+   "tier": 5
+  },
+  {
+   "answer": "Wild orange",
+   "tier": 5,
+   "aliases": [
+    "Bush orange",
+    "Native orange"
+   ]
+  },
+  {
+   "answer": "Appleberry",
+   "tier": 5,
+   "aliases": [
+    "Apple dumpling"
+   ]
+  },
+  {
+   "answer": "Lemon aspen",
+   "tier": 5
+  },
+  {
+   "answer": "Blue quandong",
+   "tier": 5,
+   "aliases": [
+    "Blue fig",
+    "Silver quandong"
+   ]
+  },
+  {
+   "answer": "Cedar Bay cherry",
+   "tier": 5,
+   "aliases": [
+    "Beach cherry"
+   ]
+  },
+  {
+   "answer": "Native tamarind",
+   "tier": 5
+  },
+  {
+   "answer": "Pigface",
+   "tier": 5,
+   "aliases": [
+    "Karkalla",
+    "Pigface fruit"
+   ]
+  },
+  {
+   "answer": "Native cherry",
+   "tier": 5,
+   "aliases": [
+    "Cherry ballart"
+   ]
+  },
+  {
+   "answer": "Geebung",
+   "tier": 5,
+   "aliases": [
+    "Snotty gobble"
+   ]
+  },
+  {
+   "answer": "Conkerberry",
+   "tier": 5,
+   "aliases": [
+    "Conkleberry",
+    "Bush plum"
+   ]
+  },
+  {
+   "answer": "Peacharine",
+   "tier": 5
+  },
+  {
+   "answer": "Ponkan",
+   "tier": 5
+  },
+  {
+   "answer": "Iyokan",
+   "tier": 5
+  },
+  {
+   "answer": "Hassaku",
+   "tier": 5
+  },
+  {
+   "answer": "Natsumikan",
+   "tier": 5,
+   "aliases": [
+    "Amanatsu"
+   ]
+  },
+  {
+   "answer": "Shikuwasa",
+   "tier": 5,
+   "aliases": [
+    "Shequasar",
+    "Hirami lemon"
+   ]
+  },
+  {
+   "answer": "Monk fruit",
+   "tier": 5,
+   "aliases": [
+    "Luo han guo"
+   ]
+  },
+  {
+   "answer": "Wampee",
+   "tier": 5,
+   "aliases": [
+    "Wampi"
+   ]
+  },
+  {
+   "answer": "Saguaro fruit",
+   "tier": 5,
+   "aliases": [
+    "Saguaro"
+   ]
+  },
+  {
+   "answer": "Guarana",
+   "tier": 5
+  },
+  {
+   "answer": "Peach palm",
+   "tier": 5,
+   "aliases": [
+    "Pejibaye",
+    "Pupunha",
+    "Chontaduro"
+   ]
+  },
+  {
+   "answer": "Pepperberry",
+   "tier": 5,
+   "aliases": [
+    "Mountain pepper",
+    "Tasmanian pepperberry",
+    "Mountain pepperberry",
+    "Native pepper"
+   ]
+  },
+  {
+   "answer": "Native currant",
+   "tier": 5,
+   "aliases": [
+    "Wild currant"
+   ]
+  },
+  {
+   "answer": "Zig zag vine",
+   "tier": 5
+  },
+  {
+   "answer": "Small-leaved tamarind",
+   "tier": 5
+  },
+  {
+   "answer": "Boonjie tamarind",
+   "tier": 5
+  },
+  {
+   "answer": "Bolwarra",
+   "tier": 5,
+   "aliases": [
+    "Native guava",
+    "Copper laurel"
+   ]
+  },
+  {
+   "answer": "Green plum",
+   "tier": 5
+  },
+  {
+   "answer": "Wombat berry",
+   "tier": 5
+  },
+  {
+   "answer": "Ruby saltbush",
+   "tier": 5
+  },
+  {
+   "answer": "Doum palm fruit",
+   "tier": 5,
+   "aliases": [
+    "Doum",
+    "Doum palm",
+    "Doum fruit",
+    "Gingerbread palm"
+   ]
+  },
+  {
+   "answer": "Jelly palm fruit",
+   "tier": 5,
+   "aliases": [
+    "Jelly palm",
+    "Pindo",
+    "Pindo palm",
+    "Pindo palm fruit",
+    "Butia"
+   ]
+  },
+  {
+   "answer": "Pequi",
+   "tier": 5
+  },
+  {
+   "answer": "Ice cream bean",
+   "tier": 5,
+   "aliases": [
+    "Inga"
+   ]
+  },
+  {
+   "answer": "Acorn",
+   "tier": 4,
+   "aliases": [
+    "Oak nut",
+    "Acorn nut"
+   ]
+  },
+  {
+   "answer": "Black walnut",
+   "tier": 4,
+   "aliases": [
+    "American black walnut",
+    "Eastern black walnut"
+   ]
+  },
+  {
+   "answer": "Hickory nut",
+   "tier": 4,
+   "aliases": [
+    "Shagbark hickory",
+    "Shellbark hickory",
+    "Shagbark",
+    "Shellbark",
+    "Mockernut",
+    "Hickory",
+    "Shagbark hickory nut",
+    "Shellbark hickory nut",
+    "Shagbark nut",
+    "Shellbark nut"
+   ]
+  },
+  {
+   "answer": "Cobnut",
+   "tier": 4,
+   "aliases": [
+    "Kentish cobnut",
+    "Kentish cob"
+   ]
+  },
+  {
+   "answer": "Beechnut",
+   "tier": 4,
+   "aliases": [
+    "Beech mast"
+   ]
+  },
+  {
+   "answer": "Conker",
+   "tier": 4,
+   "aliases": [
+    "Horse chestnut",
+    "Buckeye"
+   ]
+  },
+  {
+   "answer": "Kola nut",
+   "tier": 4,
+   "aliases": [
+    "Cola nut",
+    "Bissy nut",
+    "Obi",
+    "Kola"
+   ]
+  },
+  {
+   "answer": "White walnut",
+   "tier": 4
+  },
+  {
+   "answer": "Betel nut",
+   "tier": 4,
+   "aliases": [
+    "Areca nut",
+    "Areca",
+    "Supari",
+    "Betel"
+   ]
+  },
+  {
+   "answer": "Tiger nut",
+   "tier": 4,
+   "aliases": [
+    "Chufa",
+    "Earth almond"
+   ]
+  },
+  {
+   "answer": "Candlenut",
+   "tier": 4,
+   "aliases": [
+    "Kukui nut",
+    "Kukui",
+    "Kemiri",
+    "Indian walnut",
+    "Kemiri nut",
+    "Buah keras"
+   ]
+  },
+  {
+   "answer": "Shea nut",
+   "tier": 4,
+   "aliases": [
+    "Karité",
+    "Shea"
+   ]
+  },
+  {
+   "answer": "Ginkgo nut",
+   "tier": 4,
+   "aliases": [
+    "Gingko nut",
+    "Ginkgo seed",
+    "Ginnan",
+    "Ginkgo",
+    "Ginnan nut"
+   ]
+  },
+  {
+   "answer": "Pili nut",
+   "tier": 4,
+   "aliases": [
+    "Pili"
+   ]
+  },
+  {
+   "answer": "Soy nut",
+   "tier": 4,
+   "aliases": [
+    "Soya nut",
+    "Roasted soybean",
+    "Roasted soybean nut"
+   ]
+  },
+  {
+   "answer": "Chinquapin",
+   "tier": 5,
+   "aliases": [
+    "Chinkapin"
+   ]
+  },
+  {
+   "answer": "Heartnut",
+   "tier": 5,
+   "aliases": [
+    "Japanese walnut"
+   ]
+  },
+  {
+   "answer": "Bunya nut",
+   "tier": 5,
+   "aliases": [
+    "Bunya pine nut",
+    "Bunya"
+   ]
+  },
+  {
+   "answer": "Sacha inchi",
+   "tier": 5,
+   "aliases": [
+    "Inca peanut",
+    "Inca inchi",
+    "Sacha peanut",
+    "Mountain peanut"
+   ]
+  },
+  {
+   "answer": "Fox nut",
+   "tier": 5,
+   "aliases": [
+    "Makhana",
+    "Phool makhana",
+    "Gorgon nut"
+   ]
+  },
+  {
+   "answer": "Baru nut",
+   "tier": 5,
+   "aliases": [
+    "Baru almond",
+    "Barukas",
+    "Baru"
+   ]
+  },
+  {
+   "answer": "Marula nut",
+   "tier": 5
+  },
+  {
+   "answer": "Indian almond",
+   "tier": 5,
+   "aliases": [
+    "Tropical almond",
+    "Sea almond",
+    "Country almond"
+   ]
+  },
+  {
+   "answer": "Charoli",
+   "tier": 5,
+   "aliases": [
+    "Chironji",
+    "Cuddapah almond",
+    "Almondette"
+   ]
+  },
+  {
+   "answer": "Pignut",
+   "tier": 5,
+   "aliases": [
+    "Earthnut",
+    "Earth chestnut"
+   ]
+  },
+  {
+   "answer": "Water caltrop",
+   "tier": 5,
+   "aliases": [
+    "Singhara",
+    "Devil pod",
+    "Water caltrop nut",
+    "Devil pod nut",
+    "Ling nut",
+    "Buffalo nut",
+    "Jesuit nut"
+   ]
+  },
+  {
+   "answer": "Malabar chestnut",
+   "tier": 5,
+   "aliases": [
+    "Saba nut",
+    "Guiana chestnut",
+    "Pachira nut"
+   ]
+  },
+  {
+   "answer": "Nangai nut",
+   "tier": 5,
+   "aliases": [
+    "Galip nut",
+    "Canarium nut",
+    "Ngali nut",
+    "Nangai",
+    "Kenari",
+    "Kenari nut",
+    "Java almond"
+   ]
+  },
+  {
+   "answer": "Mongongo",
+   "tier": 5,
+   "aliases": [
+    "Manketti nut",
+    "Manketti"
+   ]
+  },
+  {
+   "answer": "Lotus nut",
+   "tier": 5,
+   "aliases": [
+    "Lotus seed"
+   ]
+  },
+  {
+   "answer": "Apricot kernel",
+   "tier": 5,
+   "aliases": [
+    "Apricot seed",
+    "Chinese almond",
+    "Apricot nut"
+   ]
+  },
+  {
+   "answer": "Paradise nut",
+   "tier": 5,
+   "aliases": [
+    "Sapucaia",
+    "Sapucaia nut",
+    "Monkey pot nut"
+   ]
+  },
+  {
+   "answer": "Breadnut",
+   "tier": 5
+  },
+  {
+   "answer": "Monkey puzzle nut",
+   "tier": 5,
+   "aliases": [
+    "Monkey puzzle seed",
+    "Pehuén",
+    "Monkey puzzle"
+   ]
+  },
+  {
+   "answer": "Yeheb nut",
+   "tier": 5,
+   "aliases": [
+    "Yeheb"
+   ]
+  },
+  {
+   "answer": "Chilean hazelnut",
+   "tier": 5,
+   "aliases": [
+    "Gevuina",
+    "Avellano"
+   ]
+  },
+  {
+   "answer": "Bambara groundnut",
+   "tier": 5,
+   "aliases": [
+    "Bambara nut",
+    "Bambara bean",
+    "Jugo bean",
+    "Bambara bean nut",
+    "Jugo bean nut"
+   ]
+  },
+  {
+   "answer": "Bitter kola",
+   "tier": 5,
+   "aliases": [
+    "Garcinia kola",
+    "Bitter kola nut"
+   ]
+  },
+  {
+   "answer": "Tahitian chestnut",
+   "tier": 5,
+   "aliases": [
+    "Polynesian chestnut",
+    "Mape"
+   ]
+  },
+  {
+   "answer": "Dika nut",
+   "tier": 5,
+   "aliases": [
+    "Ogbono",
+    "Dika",
+    "Ogbono nut"
+   ]
+  },
+  {
+   "answer": "African walnut",
+   "tier": 5,
+   "aliases": [
+    "Asala",
+    "Ukpa",
+    "Awusa",
+    "Conophor nut",
+    "Nigerian walnut",
+    "Asala nut",
+    "Ukpa nut",
+    "Awusa nut"
+   ]
+  },
+  {
+   "answer": "Coula nut",
+   "tier": 5,
+   "aliases": [
+    "Coula",
+    "Gabon nut"
+   ]
+  },
+  {
+   "answer": "Tagua nut",
+   "tier": 5,
+   "aliases": [
+    "Tagua",
+    "Ivory nut",
+    "Vegetable ivory",
+    "Corozo nut",
+    "Vegetable ivory nut"
+   ]
+  },
+  {
+   "answer": "Hican",
+   "tier": 5,
+   "aliases": [
+    "Hican nut"
+   ]
+  },
+  {
+   "answer": "Okari nut",
+   "tier": 5,
+   "aliases": [
+    "Okari"
+   ]
+  },
+  {
+   "answer": "Manchurian walnut",
+   "tier": 5
+  },
+  {
+   "answer": "Physic nut",
+   "tier": 5,
+   "aliases": [
+    "Jatropha",
+    "Physic",
+    "Jatropha nut"
+   ]
+  },
+  {
+   "answer": "Tung nut",
+   "tier": 5,
+   "aliases": [
+    "Tung"
+   ]
+  },
+  {
+   "answer": "Coco de mer",
+   "tier": 5,
+   "aliases": [
+    "Double coconut",
+    "Sea coconut",
+    "Seychelles nut"
+   ]
+  },
+  {
+   "answer": "Buah keluak",
+   "tier": 5,
+   "aliases": [
+    "Keluak",
+    "Kluwak",
+    "Pangium"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Flavour",
+    "Flavor",
+    "Gelato",
+    "Sorbet",
+    "Cone",
+    "Cup",
+    "Scoop",
+    "Soft serve",
+    "Sundae"
+   ],
+   "reason": "Which flavour? The deep wants a name."
+  },
+  {
+   "answer": "Magnum",
+   "aliases": [
+    "Cornetto",
+    "Drumstick",
+    "Paddle Pop",
+    "Calippo",
+    "Zooper Dooper",
+    "Icy Pole",
+    "Maxibon",
+    "Golden North",
+    "Peters",
+    "Streets",
+    "Ben and Jerry's",
+    "Haagen-Dazs",
+    "Connoisseur",
+    "Messina",
+    "Bulla",
+    "Mr Whippy",
+    "Choc top",
+    "Choc wedge",
+    "Frosty Fruit",
+    "Twister",
+    "Fab",
+    "Solero",
+    "99",
+    "Feast",
+    "Viennetta",
+    "Billabong"
+   ],
+   "reason": "A brand or a product, not a flavour."
+  },
+  {
+   "answer": "Cold",
+   "aliases": [
+    "Frozen",
+    "Sweet",
+    "Yum",
+    "Yummy",
+    "Delicious"
+   ],
+   "reason": "True, but not a flavour."
+  }
+ ],
+ "decoys": [
+  "Chocolate cake",
+  "Strawberry jam"
+ ],
+ "section": "Brands"
+}

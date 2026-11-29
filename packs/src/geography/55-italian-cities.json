@@ -1,0 +1,741 @@
+{
+ "id": "geography-italian-cities",
+ "text": "Name a city or town in Italy.",
+ "category": "geography",
+ "flavor": "Bells, piazzas and canals that sink a little more each year. The lagoon is patient.",
+ "rules": "Any city or town in Italy, Sicily or Sardinia, by its Italian or English name.",
+ "answers": [
+  {
+   "answer": "Rome",
+   "aliases": [
+    "Roma"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Venice",
+   "aliases": [
+    "Venezia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Milan",
+   "aliases": [
+    "Milano"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Florence",
+   "aliases": [
+    "Firenze"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Naples",
+   "aliases": [
+    "Napoli"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pisa",
+   "tier": 1
+  },
+  {
+   "answer": "Turin",
+   "aliases": [
+    "Torino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Verona",
+   "tier": 1
+  },
+  {
+   "answer": "Bologna",
+   "aliases": [
+    "Bolonia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Genoa",
+   "aliases": [
+    "Genova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palermo",
+   "tier": 2
+  },
+  {
+   "answer": "Siena",
+   "aliases": [
+    "Sienna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sorrento",
+   "tier": 2
+  },
+  {
+   "answer": "Pompeii",
+   "aliases": [
+    "Pompei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amalfi",
+   "tier": 2
+  },
+  {
+   "answer": "Positano",
+   "tier": 2
+  },
+  {
+   "answer": "Capri",
+   "tier": 2
+  },
+  {
+   "answer": "Bari",
+   "tier": 2
+  },
+  {
+   "answer": "Catania",
+   "tier": 2
+  },
+  {
+   "answer": "Messina",
+   "tier": 2
+  },
+  {
+   "answer": "Syracuse",
+   "aliases": [
+    "Siracusa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taormina",
+   "tier": 2
+  },
+  {
+   "answer": "Parma",
+   "tier": 2
+  },
+  {
+   "answer": "Modena",
+   "tier": 2
+  },
+  {
+   "answer": "Padua",
+   "aliases": [
+    "Padova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bergamo",
+   "tier": 2
+  },
+  {
+   "answer": "Brescia",
+   "tier": 2
+  },
+  {
+   "answer": "Como",
+   "tier": 2
+  },
+  {
+   "answer": "Assisi",
+   "tier": 2
+  },
+  {
+   "answer": "Perugia",
+   "tier": 2
+  },
+  {
+   "answer": "Lucca",
+   "tier": 2
+  },
+  {
+   "answer": "San Gimignano",
+   "tier": 2
+  },
+  {
+   "answer": "Cagliari",
+   "tier": 2
+  },
+  {
+   "answer": "Trieste",
+   "tier": 2
+  },
+  {
+   "answer": "Ravenna",
+   "tier": 2
+  },
+  {
+   "answer": "Rimini",
+   "tier": 2
+  },
+  {
+   "answer": "Reggio Calabria",
+   "aliases": [
+    "Reggio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salerno",
+   "tier": 2
+  },
+  {
+   "answer": "Portofino",
+   "tier": 2
+  },
+  {
+   "answer": "Cinque Terre",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Five cliffside villages, not one town. The deep lets all five in."
+    }
+   ]
+  },
+  {
+   "answer": "Matera",
+   "tier": 3
+  },
+  {
+   "answer": "Lecce",
+   "tier": 3
+  },
+  {
+   "answer": "Brindisi",
+   "tier": 3
+  },
+  {
+   "answer": "Taranto",
+   "tier": 3
+  },
+  {
+   "answer": "Foggia",
+   "tier": 3
+  },
+  {
+   "answer": "Alberobello",
+   "tier": 3
+  },
+  {
+   "answer": "Polignano a Mare",
+   "tier": 3
+  },
+  {
+   "answer": "Agrigento",
+   "tier": 3
+  },
+  {
+   "answer": "Trapani",
+   "tier": 3
+  },
+  {
+   "answer": "Marsala",
+   "tier": 3
+  },
+  {
+   "answer": "Cefalù",
+   "tier": 3
+  },
+  {
+   "answer": "Ragusa",
+   "tier": 3
+  },
+  {
+   "answer": "Noto",
+   "tier": 3
+  },
+  {
+   "answer": "Modica",
+   "tier": 3
+  },
+  {
+   "answer": "Corleone",
+   "tier": 3
+  },
+  {
+   "answer": "Sassari",
+   "tier": 3
+  },
+  {
+   "answer": "Olbia",
+   "tier": 3
+  },
+  {
+   "answer": "Alghero",
+   "tier": 3
+  },
+  {
+   "answer": "Ferrara",
+   "tier": 3
+  },
+  {
+   "answer": "Mantua",
+   "aliases": [
+    "Mantova"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cremona",
+   "tier": 3
+  },
+  {
+   "answer": "Pavia",
+   "tier": 3
+  },
+  {
+   "answer": "Vicenza",
+   "tier": 3
+  },
+  {
+   "answer": "Treviso",
+   "tier": 3
+  },
+  {
+   "answer": "Udine",
+   "tier": 3
+  },
+  {
+   "answer": "Trento",
+   "tier": 3
+  },
+  {
+   "answer": "Bolzano",
+   "tier": 3
+  },
+  {
+   "answer": "Cortina d'Ampezzo",
+   "aliases": [
+    "Cortina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aosta",
+   "tier": 3
+  },
+  {
+   "answer": "Asti",
+   "tier": 3
+  },
+  {
+   "answer": "Alba",
+   "tier": 3
+  },
+  {
+   "answer": "Cuneo",
+   "tier": 3
+  },
+  {
+   "answer": "Sanremo",
+   "tier": 3
+  },
+  {
+   "answer": "La Spezia",
+   "tier": 3
+  },
+  {
+   "answer": "Livorno",
+   "aliases": [
+    "Leghorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arezzo",
+   "tier": 3
+  },
+  {
+   "answer": "Cortona",
+   "tier": 3
+  },
+  {
+   "answer": "Montepulciano",
+   "tier": 3
+  },
+  {
+   "answer": "Montalcino",
+   "tier": 3
+  },
+  {
+   "answer": "Orvieto",
+   "tier": 3
+  },
+  {
+   "answer": "Spoleto",
+   "tier": 3
+  },
+  {
+   "answer": "Urbino",
+   "tier": 3
+  },
+  {
+   "answer": "Ancona",
+   "tier": 3
+  },
+  {
+   "answer": "Pescara",
+   "tier": 3
+  },
+  {
+   "answer": "L'Aquila",
+   "aliases": [
+    "Aquila"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benevento",
+   "tier": 3
+  },
+  {
+   "answer": "Caserta",
+   "tier": 3
+  },
+  {
+   "answer": "Ercolano",
+   "aliases": [
+    "Herculaneum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ostia",
+   "tier": 3
+  },
+  {
+   "answer": "Tivoli",
+   "tier": 3
+  },
+  {
+   "answer": "Frascati",
+   "tier": 3
+  },
+  {
+   "answer": "Anzio",
+   "tier": 3
+  },
+  {
+   "answer": "Monte Cassino",
+   "aliases": [
+    "Cassino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reggio Emilia",
+   "tier": 3
+  },
+  {
+   "answer": "Piacenza",
+   "tier": 3
+  },
+  {
+   "answer": "Faenza",
+   "tier": 3
+  },
+  {
+   "answer": "Murano",
+   "tier": 3
+  },
+  {
+   "answer": "Burano",
+   "tier": 3
+  },
+  {
+   "answer": "Lido",
+   "aliases": [
+    "Venice Lido"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellagio",
+   "tier": 3
+  },
+  {
+   "answer": "Varese",
+   "tier": 3
+  },
+  {
+   "answer": "Monza",
+   "tier": 3
+  },
+  {
+   "answer": "Imola",
+   "tier": 3
+  },
+  {
+   "answer": "Maranello",
+   "tier": 3
+  },
+  {
+   "answer": "Carrara",
+   "tier": 3
+  },
+  {
+   "answer": "Viareggio",
+   "tier": 3
+  },
+  {
+   "answer": "Vinci",
+   "tier": 3
+  },
+  {
+   "answer": "Ravello",
+   "tier": 3
+  },
+  {
+   "answer": "Stresa",
+   "tier": 3
+  },
+  {
+   "answer": "Sirmione",
+   "tier": 3
+  },
+  {
+   "answer": "Novara",
+   "tier": 4
+  },
+  {
+   "answer": "Vercelli",
+   "tier": 4
+  },
+  {
+   "answer": "Biella",
+   "tier": 4
+  },
+  {
+   "answer": "Lodi",
+   "tier": 4
+  },
+  {
+   "answer": "Lecco",
+   "tier": 4
+  },
+  {
+   "answer": "Sondrio",
+   "tier": 4
+  },
+  {
+   "answer": "Belluno",
+   "tier": 4
+  },
+  {
+   "answer": "Rovigo",
+   "tier": 4
+  },
+  {
+   "answer": "Pordenone",
+   "tier": 4
+  },
+  {
+   "answer": "Gorizia",
+   "tier": 4
+  },
+  {
+   "answer": "Rovereto",
+   "tier": 4
+  },
+  {
+   "answer": "Merano",
+   "tier": 4
+  },
+  {
+   "answer": "Bressanone",
+   "aliases": [
+    "Brixen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Savona",
+   "tier": 4
+  },
+  {
+   "answer": "Imperia",
+   "tier": 4
+  },
+  {
+   "answer": "Massa",
+   "tier": 4
+  },
+  {
+   "answer": "Pistoia",
+   "tier": 4
+  },
+  {
+   "answer": "Prato",
+   "tier": 4
+  },
+  {
+   "answer": "Grosseto",
+   "tier": 4
+  },
+  {
+   "answer": "Volterra",
+   "tier": 4
+  },
+  {
+   "answer": "Terni",
+   "tier": 4
+  },
+  {
+   "answer": "Gubbio",
+   "tier": 4
+  },
+  {
+   "answer": "Pesaro",
+   "tier": 4
+  },
+  {
+   "answer": "Macerata",
+   "tier": 4
+  },
+  {
+   "answer": "Ascoli Piceno",
+   "tier": 4
+  },
+  {
+   "answer": "Teramo",
+   "tier": 4
+  },
+  {
+   "answer": "Chieti",
+   "tier": 4
+  },
+  {
+   "answer": "Campobasso",
+   "tier": 4
+  },
+  {
+   "answer": "Isernia",
+   "tier": 4
+  },
+  {
+   "answer": "Avellino",
+   "tier": 4
+  },
+  {
+   "answer": "Potenza",
+   "tier": 4
+  },
+  {
+   "answer": "Cosenza",
+   "tier": 4
+  },
+  {
+   "answer": "Catanzaro",
+   "tier": 4
+  },
+  {
+   "answer": "Crotone",
+   "tier": 4
+  },
+  {
+   "answer": "Tropea",
+   "tier": 4
+  },
+  {
+   "answer": "Enna",
+   "tier": 4
+  },
+  {
+   "answer": "Caltanissetta",
+   "tier": 4
+  },
+  {
+   "answer": "Nuoro",
+   "tier": 4
+  },
+  {
+   "answer": "Oristano",
+   "tier": 4
+  },
+  {
+   "answer": "Latina",
+   "tier": 4
+  },
+  {
+   "answer": "Viterbo",
+   "tier": 4
+  },
+  {
+   "answer": "Rieti",
+   "tier": 4
+  },
+  {
+   "answer": "Gaeta",
+   "tier": 4
+  },
+  {
+   "answer": "Amatrice",
+   "tier": 4
+  },
+  {
+   "answer": "Norcia",
+   "tier": 4
+  },
+  {
+   "answer": "Craco",
+   "tier": 6,
+   "lore": "A hilltop town in Basilicata abandoned after landslides in the 1960s. Its empty medieval streets have been used as a film set many times."
+  },
+  {
+   "answer": "Civita di Bagnoregio",
+   "tier": 6,
+   "lore": "A village on a crumbling clay hill near Viterbo, reached only by a long footbridge and nicknamed the dying town."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "City",
+   "aliases": [
+    "Town",
+    "Italy",
+    "Tuscany",
+    "Sicily",
+    "Sardinia",
+    "Lombardy",
+    "Sicilia"
+   ],
+   "reason": "That is a region. Which city or town?"
+  },
+  {
+   "answer": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "San Marino",
+    "Monaco",
+    "Malta"
+   ],
+   "reason": "A tiny country of its own, not an Italian town."
+  },
+  {
+   "answer": "Dubrovnik",
+   "aliases": [
+    "Split",
+    "Nice"
+   ],
+   "reason": "Once linked to Italian states, but not in Italy today."
+  }
+ ],
+ "section": "World"
+}

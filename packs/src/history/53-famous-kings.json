@@ -1,0 +1,1087 @@
+{
+ "id": "history-famous-kings",
+ "text": "Name a famous king from outside England and Britain.",
+ "category": "history",
+ "flavor": "A crown, a throne, a kingdom stretching to the sea. Some kings sleep under it still, waiting to return.",
+ "rules": "Any real king or king-like ruler (shah, tsar, khan, sultan, emperor) from anywhere except England, Scotland and Britain.",
+ "answers": [
+  {
+   "answer": "Louis XIV",
+   "aliases": [
+    "Sun King",
+    "Louis the Fourteenth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Charlemagne",
+   "aliases": [
+    "Charles the Great"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alexander the Great",
+   "aliases": [
+    "Alexander"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tutankhamun",
+   "aliases": [
+    "King Tut",
+    "Tutankhamen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "King Solomon",
+   "aliases": [
+    "Solomon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "King David",
+   "aliases": [
+    "David"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Genghis Khan",
+   "aliases": [
+    "Chinggis Khan",
+    "Ghengis Khan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Louis XVI",
+   "aliases": [
+    "Louis the Sixteenth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ramesses II",
+   "aliases": [
+    "Ramses II",
+    "Ramesses the Great",
+    "Rameses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leonidas",
+   "aliases": [
+    "King Leonidas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xerxes",
+   "aliases": [
+    "Xerxes I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Darius",
+   "aliases": [
+    "Darius the Great",
+    "Darius I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyrus the Great",
+   "aliases": [
+    "Cyrus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nebuchadnezzar",
+   "aliases": [
+    "Nebuchadnezzar II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammurabi",
+   "tier": 2
+  },
+  {
+   "answer": "Gilgamesh",
+   "tier": 2
+  },
+  {
+   "answer": "Croesus",
+   "tier": 3
+  },
+  {
+   "answer": "Midas",
+   "aliases": [
+    "King Midas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philip II of Macedon",
+   "aliases": [
+    "Philip of Macedon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herod",
+   "aliases": [
+    "Herod the Great",
+    "King Herod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saul",
+   "aliases": [
+    "King Saul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khufu",
+   "aliases": [
+    "Cheops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akhenaten",
+   "tier": 3
+  },
+  {
+   "answer": "Montezuma",
+   "aliases": [
+    "Moctezuma",
+    "Moctezuma II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atahualpa",
+   "tier": 2
+  },
+  {
+   "answer": "Pachacuti",
+   "tier": 3
+  },
+  {
+   "answer": "Kublai Khan",
+   "tier": 2
+  },
+  {
+   "answer": "Attila",
+   "aliases": [
+    "Attila the Hun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clovis",
+   "aliases": [
+    "Clovis I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Louis XIII",
+   "tier": 3
+  },
+  {
+   "answer": "Henry IV of France",
+   "aliases": [
+    "Henri IV",
+    "Good King Henry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis I",
+   "aliases": [
+    "François I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ferdinand and Isabella",
+   "aliases": [
+    "Ferdinand II of Aragon",
+    "Ferdinand of Aragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philip II of Spain",
+   "aliases": [
+    "Philip II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles V",
+   "aliases": [
+    "Carlos I",
+    "Holy Roman Emperor Charles V"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frederick the Great",
+   "aliases": [
+    "Frederick II of Prussia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter the Great",
+   "aliases": [
+    "Peter I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ivan the Terrible",
+   "aliases": [
+    "Ivan IV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nicholas II",
+   "aliases": [
+    "Tsar Nicholas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ludwig II",
+   "aliases": [
+    "Mad King Ludwig",
+    "Ludwig of Bavaria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gustavus Adolphus",
+   "tier": 2
+  },
+  {
+   "answer": "Harald Hardrada",
+   "tier": 2
+  },
+  {
+   "answer": "Canute",
+   "aliases": [
+    "Cnut",
+    "Knut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olaf",
+   "aliases": [
+    "Saint Olaf",
+    "Olaf II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wenceslas",
+   "aliases": [
+    "Good King Wenceslas",
+    "Saint Wenceslas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen I of Hungary",
+   "aliases": [
+    "Saint Stephen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suleiman the Magnificent",
+   "aliases": [
+    "Suleiman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mehmed II",
+   "aliases": [
+    "Mehmed the Conqueror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saladin",
+   "tier": 2
+  },
+  {
+   "answer": "Shah Jahan",
+   "tier": 2
+  },
+  {
+   "answer": "Akbar",
+   "aliases": [
+    "Akbar the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ashoka",
+   "aliases": [
+    "Asoka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bhumibol",
+   "aliases": [
+    "Rama IX",
+    "King Bhumibol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chulalongkorn",
+   "aliases": [
+    "Rama V"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kamehameha",
+   "aliases": [
+    "Kamehameha I",
+    "Kamehameha the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaka",
+   "aliases": [
+    "Shaka Zulu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mansa Musa",
+   "aliases": [
+    "Musa I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haile Selassie",
+   "tier": 2
+  },
+  {
+   "answer": "Hirohito",
+   "aliases": [
+    "Emperor Hirohito",
+    "Showa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sargon of Akkad",
+   "aliases": [
+    "Sargon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashurbanipal",
+   "tier": 3
+  },
+  {
+   "answer": "Sennacherib",
+   "tier": 3
+  },
+  {
+   "answer": "Belshazzar",
+   "tier": 3
+  },
+  {
+   "answer": "Ahab",
+   "tier": 3
+  },
+  {
+   "answer": "Pyrrhus",
+   "tier": 3
+  },
+  {
+   "answer": "Agamemnon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A king of legend, perhaps real and perhaps not. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Menelaus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A king of legend, perhaps real and perhaps not. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Priam",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A king of legend, perhaps real and perhaps not. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Minos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A king of legend, perhaps real and perhaps not. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Romulus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A king of legend, perhaps real and perhaps not. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Jimmu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A king of legend, perhaps real and perhaps not. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Ptolemy I",
+   "aliases": [
+    "Ptolemy Soter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seleucus",
+   "aliases": [
+    "Seleucus I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mithridates",
+   "aliases": [
+    "Mithridates VI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarquin",
+   "aliases": [
+    "Tarquinius Superbus",
+    "Tarquin the Proud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Numa Pompilius",
+   "aliases": [
+    "Numa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vercingetorix",
+   "tier": 3
+  },
+  {
+   "answer": "Theodoric the Great",
+   "aliases": [
+    "Theodoric"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alaric",
+   "tier": 3
+  },
+  {
+   "answer": "Louis IX",
+   "aliases": [
+    "Saint Louis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip IV",
+   "aliases": [
+    "Philip the Fair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip Augustus",
+   "aliases": [
+    "Philip II of France"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles VII",
+   "tier": 3
+  },
+  {
+   "answer": "Louis XV",
+   "tier": 3
+  },
+  {
+   "answer": "Louis-Philippe",
+   "tier": 3
+  },
+  {
+   "answer": "Otto the Great",
+   "aliases": [
+    "Otto I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frederick Barbarossa",
+   "aliases": [
+    "Barbarossa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frederick II Holy Roman Emperor",
+   "aliases": [
+    "Stupor Mundi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rudolf II",
+   "tier": 3
+  },
+  {
+   "answer": "Maximilian I",
+   "tier": 3
+  },
+  {
+   "answer": "Franz Joseph",
+   "aliases": [
+    "Francis Joseph"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaiser Wilhelm",
+   "aliases": [
+    "Wilhelm II",
+    "Kaiser Bill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles XII",
+   "aliases": [
+    "Karl XII"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gustav Vasa",
+   "tier": 3
+  },
+  {
+   "answer": "Harald Bluetooth",
+   "tier": 3
+  },
+  {
+   "answer": "Harald Fairhair",
+   "tier": 3
+  },
+  {
+   "answer": "Sweyn Forkbeard",
+   "tier": 3
+  },
+  {
+   "answer": "Alfonso X",
+   "aliases": [
+    "Alfonso the Wise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Juan Carlos",
+   "aliases": [
+    "Juan Carlos I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Felipe VI",
+   "tier": 3
+  },
+  {
+   "answer": "Afonso Henriques",
+   "aliases": [
+    "Afonso I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sebastian of Portugal",
+   "aliases": [
+    "King Sebastian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leopold II",
+   "aliases": [
+    "Leopold II of Belgium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willem-Alexander",
+   "tier": 3
+  },
+  {
+   "answer": "William of Orange",
+   "aliases": [
+    "William the Silent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Casimir the Great",
+   "aliases": [
+    "Casimir III"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John III Sobieski",
+   "aliases": [
+    "Jan Sobieski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matthias Corvinus",
+   "tier": 3
+  },
+  {
+   "answer": "Vlad the Impaler",
+   "aliases": [
+    "Vlad Dracula",
+    "Vlad III"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen the Great",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan the Great",
+   "aliases": [
+    "Ivan III"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Nevsky",
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir the Great",
+   "tier": 3
+  },
+  {
+   "answer": "Yaroslav the Wise",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander II",
+   "tier": 3
+  },
+  {
+   "answer": "Boris Godunov",
+   "tier": 3
+  },
+  {
+   "answer": "Osman I",
+   "aliases": [
+    "Osman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Selim I",
+   "aliases": [
+    "Selim the Grim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abbas the Great",
+   "aliases": [
+    "Shah Abbas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nader Shah",
+   "tier": 3
+  },
+  {
+   "answer": "Mohammad Reza Shah",
+   "aliases": [
+    "Shah of Iran",
+    "Mohammad Reza Pahlavi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibn Saud",
+   "aliases": [
+    "Abdulaziz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hussein of Jordan",
+   "aliases": [
+    "King Hussein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Farouk",
+   "aliases": [
+    "King Farouk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mohammed VI",
+   "tier": 3
+  },
+  {
+   "answer": "Timur",
+   "aliases": [
+    "Tamerlane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Babur",
+   "tier": 3
+  },
+  {
+   "answer": "Aurangzeb",
+   "tier": 3
+  },
+  {
+   "answer": "Chandragupta Maurya",
+   "tier": 3
+  },
+  {
+   "answer": "Rajaraja Chola",
+   "tier": 3
+  },
+  {
+   "answer": "Krishnadevaraya",
+   "tier": 3
+  },
+  {
+   "answer": "Ranjit Singh",
+   "tier": 3
+  },
+  {
+   "answer": "Tipu Sultan",
+   "tier": 3
+  },
+  {
+   "answer": "Qin Shi Huang",
+   "aliases": [
+    "First Emperor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangxi",
+   "tier": 3
+  },
+  {
+   "answer": "Qianlong",
+   "tier": 3
+  },
+  {
+   "answer": "Puyi",
+   "aliases": [
+    "Last Emperor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emperor Meiji",
+   "aliases": [
+    "Meiji"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sejong the Great",
+   "aliases": [
+    "King Sejong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jayavarman VII",
+   "tier": 3
+  },
+  {
+   "answer": "Suryavarman II",
+   "tier": 3
+  },
+  {
+   "answer": "Ramkhamhaeng",
+   "tier": 3
+  },
+  {
+   "answer": "Mongkut",
+   "aliases": [
+    "Rama IV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tāwhiao",
+   "tier": 3,
+   "aliases": [
+    "King Tawhiao"
+   ]
+  },
+  {
+   "answer": "Pōtatau Te Wherowhero",
+   "tier": 3
+  },
+  {
+   "answer": "George Tupou I",
+   "tier": 3
+  },
+  {
+   "answer": "Kalākaua",
+   "tier": 3
+  },
+  {
+   "answer": "Menelik II",
+   "aliases": [
+    "Menelik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ezana",
+   "tier": 3
+  },
+  {
+   "answer": "Lalibela",
+   "tier": 3
+  },
+  {
+   "answer": "Sundiata Keita",
+   "aliases": [
+    "Sundiata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sonni Ali",
+   "tier": 3
+  },
+  {
+   "answer": "Askia Muhammad",
+   "tier": 3
+  },
+  {
+   "answer": "Cetshwayo",
+   "tier": 3
+  },
+  {
+   "answer": "Moshoeshoe",
+   "tier": 3
+  },
+  {
+   "answer": "Mswati III",
+   "tier": 3
+  },
+  {
+   "answer": "Osei Tutu",
+   "tier": 3
+  },
+  {
+   "answer": "Huayna Capac",
+   "tier": 3
+  },
+  {
+   "answer": "Pacal the Great",
+   "aliases": [
+    "K'inich Janaab Pakal",
+    "Pakal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nezahualcoyotl",
+   "tier": 3
+  },
+  {
+   "answer": "Cuauhtémoc",
+   "tier": 3
+  },
+  {
+   "answer": "Pedro II of Brazil",
+   "aliases": [
+    "Pedro II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maximilian of Mexico",
+   "tier": 3
+  },
+  {
+   "answer": "Sobhuza II",
+   "tier": 4
+  },
+  {
+   "answer": "Njoya",
+   "aliases": [
+    "Ibrahim Njoya"
+   ],
+   "tier": 6,
+   "lore": "A king of the Bamum people in Cameroon who, around 1900, invented a new writing system for his language and set up schools to teach it."
+  },
+  {
+   "answer": "Ewuare",
+   "tier": 4
+  },
+  {
+   "answer": "Suppiluliuma I",
+   "tier": 4
+  },
+  {
+   "answer": "Piye",
+   "aliases": [
+    "Piankhi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taharqa",
+   "tier": 4
+  },
+  {
+   "answer": "Shapur I",
+   "tier": 4
+  },
+  {
+   "answer": "Khosrow I",
+   "aliases": [
+    "Chosroes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigranes the Great",
+   "tier": 4
+  },
+  {
+   "answer": "Kanishka",
+   "tier": 4
+  },
+  {
+   "answer": "King Zog",
+   "aliases": [
+    "Zog I",
+    "Zog"
+   ],
+   "tier": 6,
+   "lore": "Albania's only king, crowned in 1928. He left for exile in 1939 when Italy invaded, and never returned."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "King",
+   "aliases": [
+    "Kings",
+    "Queen",
+    "Monarch",
+    "Emperor",
+    "Crown",
+    "Throne",
+    "Royal"
+   ],
+   "reason": "Which king? The deep wants a name."
+  },
+  {
+   "answer": "Henry VIII",
+   "aliases": [
+    "Elizabeth I",
+    "Richard the Lionheart",
+    "Alfred the Great",
+    "Arthur",
+    "King Arthur",
+    "Charles III",
+    "George III",
+    "Robert the Bruce",
+    "Macbeth",
+    "James VI"
+   ],
+   "reason": "A ruler of England, Scotland or Britain, or of legend there. The deep wants one from elsewhere."
+  },
+  {
+   "answer": "Simba",
+   "aliases": [
+    "Mufasa",
+    "King Julien",
+    "Aragorn",
+    "Elvis",
+    "Lion King",
+    "Burger King"
+   ],
+   "reason": "A king from story, song or nickname. Which real one?"
+  }
+ ],
+ "section": "World"
+}

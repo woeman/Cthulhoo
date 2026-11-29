@@ -1,0 +1,1566 @@
+{
+ "id": "languages-action-words",
+ "text": "Name an action word, a verb like run or jump.",
+ "category": "language",
+ "flavor": "Down here every verb gets slower the deeper you go. Name one from up in the light.",
+ "rules": "Any doing word, an action you can do, in its plain form (run, not running) or any common form.",
+ "answers": [
+  {
+   "answer": "Run",
+   "aliases": [
+    "Running",
+    "Ran",
+    "Runs",
+    "Runing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jump",
+   "aliases": [
+    "Jumping",
+    "Jumped",
+    "Jumps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Walk",
+   "aliases": [
+    "Walking",
+    "Walked",
+    "Walks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swim",
+   "aliases": [
+    "Swimming",
+    "Swam",
+    "Swims",
+    "Swiming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skip",
+   "aliases": [
+    "Skipping",
+    "Skipped",
+    "Skips",
+    "Skiping"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hop",
+   "aliases": [
+    "Hopping",
+    "Hopped",
+    "Hops"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dance",
+   "aliases": [
+    "Dancing",
+    "Danced",
+    "Dances",
+    "Danse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eat",
+   "aliases": [
+    "Eating",
+    "Ate",
+    "Eats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleep",
+   "aliases": [
+    "Sleeping",
+    "Slept",
+    "Sleeps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Climb",
+   "aliases": [
+    "Climbing",
+    "Climbed",
+    "Climbs",
+    "Clime"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kick",
+   "aliases": [
+    "Kicking",
+    "Kicked",
+    "Kicks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Throw",
+   "aliases": [
+    "Throwing",
+    "Threw",
+    "Throws",
+    "Thrown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catch",
+   "aliases": [
+    "Catching",
+    "Caught",
+    "Catches"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sing",
+   "aliases": [
+    "Singing",
+    "Sang",
+    "Sings"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clap",
+   "aliases": [
+    "Clapping",
+    "Clapped",
+    "Claps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crawl",
+   "aliases": [
+    "Crawling",
+    "Crawled",
+    "Crawls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flying",
+    "Flew",
+    "Flies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Read",
+   "aliases": [
+    "Reading",
+    "Reads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Write",
+   "aliases": [
+    "Writing",
+    "Wrote",
+    "Writes",
+    "Written"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Draw",
+   "aliases": [
+    "Drawing",
+    "Drew",
+    "Draws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paint",
+   "aliases": [
+    "Painting",
+    "Painted",
+    "Paints"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Play",
+   "aliases": [
+    "Playing",
+    "Played",
+    "Plays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laugh",
+   "aliases": [
+    "Laughing",
+    "Laughed",
+    "Laughs",
+    "Larf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cry",
+   "aliases": [
+    "Crying",
+    "Cried",
+    "Cries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smile",
+   "aliases": [
+    "Smiling",
+    "Smiled",
+    "Smiles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talk",
+   "aliases": [
+    "Talking",
+    "Talked",
+    "Talks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shout",
+   "aliases": [
+    "Shouting",
+    "Shouted",
+    "Shouts",
+    "Yell",
+    "Yelling",
+    "Yelled",
+    "Scream",
+    "Screaming",
+    "Screamed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whisper",
+   "aliases": [
+    "Whispering",
+    "Whispered"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drink",
+   "aliases": [
+    "Drinking",
+    "Drank",
+    "Drinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cook",
+   "aliases": [
+    "Cooking",
+    "Cooked",
+    "Cooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bake",
+   "aliases": [
+    "Baking",
+    "Baked",
+    "Bakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sit",
+   "aliases": [
+    "Sitting",
+    "Sat",
+    "Sits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stand",
+   "aliases": [
+    "Standing",
+    "Stood",
+    "Stands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Push",
+   "aliases": [
+    "Pushing",
+    "Pushed",
+    "Pushes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pull",
+   "aliases": [
+    "Pulling",
+    "Pulled",
+    "Pulls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Lifting",
+    "Lifted",
+    "Lifts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carry",
+   "aliases": [
+    "Carrying",
+    "Carried",
+    "Carries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hit",
+   "aliases": [
+    "Hitting",
+    "Hits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bounce",
+   "aliases": [
+    "Bouncing",
+    "Bounced",
+    "Bounces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roll",
+   "aliases": [
+    "Rolling",
+    "Rolled",
+    "Rolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spin",
+   "aliases": [
+    "Spinning",
+    "Spun",
+    "Spins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twirl",
+   "aliases": [
+    "Twirling",
+    "Twirled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slide",
+   "aliases": [
+    "Sliding",
+    "Slid",
+    "Slides"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skate",
+   "aliases": [
+    "Skating",
+    "Skated"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ride",
+   "aliases": [
+    "Riding",
+    "Rode",
+    "Rides",
+    "Ridden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drive",
+   "aliases": [
+    "Driving",
+    "Drove",
+    "Drives",
+    "Driven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hide",
+   "aliases": [
+    "Hiding",
+    "Hid",
+    "Hides",
+    "Hidden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seek",
+   "aliases": [
+    "Seeking",
+    "Sought",
+    "Search",
+    "Searching",
+    "Look",
+    "Looking",
+    "Looked",
+    "Find",
+    "Finding",
+    "Found"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chase",
+   "aliases": [
+    "Chasing",
+    "Chased"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tag",
+   "aliases": [
+    "Tagging",
+    "Tagged",
+    "Tip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hug",
+   "aliases": [
+    "Hugging",
+    "Hugged",
+    "Hugs",
+    "Cuddle",
+    "Cuddling",
+    "Cuddled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiss",
+   "aliases": [
+    "Kissing",
+    "Kissed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wave",
+   "aliases": [
+    "Waving",
+    "Waved",
+    "Waves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Point",
+   "aliases": [
+    "Pointing",
+    "Pointed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Touch",
+   "aliases": [
+    "Touching",
+    "Touched"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grab",
+   "aliases": [
+    "Grabbing",
+    "Grabbed",
+    "Hold",
+    "Holding",
+    "Held"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Open",
+   "aliases": [
+    "Opening",
+    "Opened",
+    "Close",
+    "Closing",
+    "Closed",
+    "Shut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wash",
+   "aliases": [
+    "Washing",
+    "Washed",
+    "Clean",
+    "Cleaning",
+    "Cleaned",
+    "Scrub",
+    "Scrubbing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brush",
+   "aliases": [
+    "Brushing",
+    "Brushed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cut",
+   "aliases": [
+    "Cutting",
+    "Chop",
+    "Chopping",
+    "Chopped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Build",
+   "aliases": [
+    "Building",
+    "Built"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make",
+   "aliases": [
+    "Making",
+    "Made"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dig",
+   "aliases": [
+    "Digging",
+    "Dug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plant",
+   "aliases": [
+    "Planting",
+    "Planted",
+    "Grow",
+    "Growing",
+    "Grew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Think",
+   "aliases": [
+    "Thinking",
+    "Thought"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Learn",
+   "aliases": [
+    "Learning",
+    "Learnt",
+    "Learned",
+    "Study",
+    "Studying",
+    "Studied"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Listen",
+   "aliases": [
+    "Listening",
+    "Listened",
+    "Hear",
+    "Hearing",
+    "Heard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "See",
+   "aliases": [
+    "Seeing",
+    "Saw",
+    "Watch",
+    "Watching",
+    "Watched"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smell",
+   "aliases": [
+    "Smelling",
+    "Smelled",
+    "Smelt",
+    "Sniff",
+    "Sniffing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taste",
+   "aliases": [
+    "Tasting",
+    "Tasted",
+    "Lick",
+    "Licking",
+    "Licked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bite",
+   "aliases": [
+    "Biting",
+    "Bit",
+    "Chew",
+    "Chewing",
+    "Chewed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blink",
+   "aliases": [
+    "Blinking",
+    "Wink",
+    "Winking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sneeze",
+   "aliases": [
+    "Sneezing",
+    "Sneezed",
+    "Cough",
+    "Coughing",
+    "Coughed",
+    "Yawn",
+    "Yawning",
+    "Yawned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breathe",
+   "aliases": [
+    "Breathing",
+    "Breathed",
+    "Breath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stretch",
+   "aliases": [
+    "Stretching",
+    "Stretched",
+    "Bend",
+    "Bending",
+    "Bent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kneel",
+   "aliases": [
+    "Kneeling",
+    "Knelt",
+    "Squat",
+    "Squatting",
+    "Crouch",
+    "Crouching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiptoe",
+   "aliases": [
+    "Tiptoeing",
+    "Sneak",
+    "Sneaking",
+    "Snuck",
+    "Creep",
+    "Creeping",
+    "Crept"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gallop",
+   "aliases": [
+    "Galloping",
+    "Galloped",
+    "March",
+    "Marching",
+    "Marched",
+    "Jog",
+    "Jogging",
+    "Jogged",
+    "Sprint",
+    "Sprinting",
+    "Sprinted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leap",
+   "aliases": [
+    "Leaping",
+    "Leapt",
+    "Leaped",
+    "Bound",
+    "Bounding",
+    "Spring",
+    "Springing",
+    "Sprang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shake",
+   "aliases": [
+    "Shaking",
+    "Shook",
+    "Wiggle",
+    "Wiggling",
+    "Wriggle",
+    "Wriggling",
+    "Jiggle",
+    "Wobble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stomp",
+   "aliases": [
+    "Stomping",
+    "Stamp",
+    "Stamping",
+    "Tap",
+    "Tapping",
+    "Clap hands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fall",
+   "aliases": [
+    "Falling",
+    "Fell",
+    "Trip",
+    "Tripping",
+    "Tripped",
+    "Slip",
+    "Slipping",
+    "Slipped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dive",
+   "aliases": [
+    "Diving",
+    "Dived",
+    "Dove",
+    "Splash",
+    "Splashing",
+    "Float",
+    "Floating",
+    "Paddle",
+    "Paddling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sail",
+   "aliases": [
+    "Sailing",
+    "Row",
+    "Rowing",
+    "Surf",
+    "Surfing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shop",
+   "aliases": [
+    "Shopping",
+    "Buy",
+    "Buying",
+    "Bought",
+    "Pay",
+    "Paying",
+    "Paid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Give",
+   "aliases": [
+    "Giving",
+    "Gave",
+    "Take",
+    "Taking",
+    "Took",
+    "Share",
+    "Sharing",
+    "Shared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Help",
+   "aliases": [
+    "Helping",
+    "Helped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tidy",
+   "aliases": [
+    "Tidying",
+    "Sweep",
+    "Sweeping",
+    "Mop",
+    "Mopping",
+    "Vacuum",
+    "Vacuuming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Type",
+   "aliases": [
+    "Typing",
+    "Click",
+    "Clicking",
+    "Text",
+    "Texting",
+    "Call",
+    "Calling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Count",
+   "aliases": [
+    "Counting",
+    "Spell",
+    "Spelling",
+    "Add",
+    "Adding",
+    "Subtract"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knock",
+   "aliases": [
+    "Knocking",
+    "Ring",
+    "Ringing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fetch",
+   "aliases": [
+    "Fetching",
+    "Bring",
+    "Bringing",
+    "Brought"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wait",
+   "aliases": [
+    "Waiting",
+    "Stop",
+    "Stopping",
+    "Go",
+    "Going",
+    "Went"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Come",
+   "aliases": [
+    "Coming",
+    "Came",
+    "Leave",
+    "Leaving",
+    "Left"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Win",
+   "aliases": [
+    "Winning",
+    "Won",
+    "Lose",
+    "Losing",
+    "Lost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Score",
+   "aliases": [
+    "Scoring",
+    "Shoot",
+    "Shooting",
+    "Shot",
+    "Pass",
+    "Passing",
+    "Tackle",
+    "Tackling",
+    "Dribble",
+    "Dribbling",
+    "Bowl",
+    "Bowling",
+    "Bat",
+    "Batting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wear",
+   "aliases": [
+    "Wearing",
+    "Wore",
+    "Dress",
+    "Dressing",
+    "Tie",
+    "Tying",
+    "Zip",
+    "Zipping",
+    "Button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pour",
+   "aliases": [
+    "Pouring",
+    "Stir",
+    "Stirring",
+    "Mix",
+    "Mixing",
+    "Fry",
+    "Frying",
+    "Boil",
+    "Boiling",
+    "Toast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swing",
+   "aliases": [
+    "Swinging",
+    "Swung",
+    "Rock",
+    "Rocking",
+    "Balance",
+    "Balancing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juggle",
+   "aliases": [
+    "Juggling",
+    "Cartwheel",
+    "Cartwheels",
+    "Somersault",
+    "Handstand",
+    "Flip",
+    "Flipping",
+    "Tumble",
+    "Tumbling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hum",
+   "aliases": [
+    "Humming",
+    "Whistle",
+    "Whistling",
+    "Drum",
+    "Drumming",
+    "Strum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Love",
+   "aliases": [
+    "Like",
+    "Hate",
+    "Want",
+    "Need",
+    "Wish",
+    "Hope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dream",
+   "aliases": [
+    "Dreaming",
+    "Dreamt",
+    "Dreamed",
+    "Wake",
+    "Waking",
+    "Woke",
+    "Rest",
+    "Resting",
+    "Nap",
+    "Napping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saunter",
+   "tier": 3
+  },
+  {
+   "answer": "Stroll",
+   "tier": 3,
+   "aliases": [
+    "Strolling"
+   ]
+  },
+  {
+   "answer": "Amble",
+   "tier": 3
+  },
+  {
+   "answer": "Meander",
+   "tier": 3
+  },
+  {
+   "answer": "Trudge",
+   "tier": 3
+  },
+  {
+   "answer": "Plod",
+   "tier": 3
+  },
+  {
+   "answer": "Stride",
+   "tier": 3
+  },
+  {
+   "answer": "Stagger",
+   "tier": 3
+  },
+  {
+   "answer": "Lurch",
+   "tier": 3
+  },
+  {
+   "answer": "Shuffle",
+   "tier": 3
+  },
+  {
+   "answer": "Hobble",
+   "tier": 3
+  },
+  {
+   "answer": "Waddle",
+   "tier": 3
+  },
+  {
+   "answer": "Strut",
+   "tier": 3
+  },
+  {
+   "answer": "Prance",
+   "tier": 3
+  },
+  {
+   "answer": "Scamper",
+   "tier": 3
+  },
+  {
+   "answer": "Scurry",
+   "tier": 3
+  },
+  {
+   "answer": "Dash",
+   "tier": 3
+  },
+  {
+   "answer": "Dart",
+   "tier": 3
+  },
+  {
+   "answer": "Bolt",
+   "tier": 3
+  },
+  {
+   "answer": "Zoom",
+   "tier": 3
+  },
+  {
+   "answer": "Hurtle",
+   "tier": 3
+  },
+  {
+   "answer": "Slither",
+   "tier": 3
+  },
+  {
+   "answer": "Wade",
+   "tier": 3
+  },
+  {
+   "answer": "Glide",
+   "tier": 3
+  },
+  {
+   "answer": "Soar",
+   "tier": 3
+  },
+  {
+   "answer": "Swoop",
+   "tier": 3
+  },
+  {
+   "answer": "Hover",
+   "tier": 3
+  },
+  {
+   "answer": "Flutter",
+   "tier": 3
+  },
+  {
+   "answer": "Drift",
+   "tier": 3
+  },
+  {
+   "answer": "Plunge",
+   "tier": 3
+  },
+  {
+   "answer": "Sink",
+   "tier": 3
+  },
+  {
+   "answer": "Bob",
+   "tier": 3
+  },
+  {
+   "answer": "Clamber",
+   "tier": 3
+  },
+  {
+   "answer": "Scramble",
+   "tier": 3
+  },
+  {
+   "answer": "Vault",
+   "tier": 3
+  },
+  {
+   "answer": "Hurdle",
+   "tier": 3
+  },
+  {
+   "answer": "Pounce",
+   "tier": 3
+  },
+  {
+   "answer": "Lunge",
+   "tier": 3
+  },
+  {
+   "answer": "Dodge",
+   "tier": 3
+  },
+  {
+   "answer": "Duck",
+   "tier": 3
+  },
+  {
+   "answer": "Swerve",
+   "tier": 3
+  },
+  {
+   "answer": "Mumble",
+   "tier": 3
+  },
+  {
+   "answer": "Mutter",
+   "tier": 3
+  },
+  {
+   "answer": "Murmur",
+   "tier": 3
+  },
+  {
+   "answer": "Giggle",
+   "tier": 3
+  },
+  {
+   "answer": "Chuckle",
+   "tier": 3
+  },
+  {
+   "answer": "Snort",
+   "tier": 3
+  },
+  {
+   "answer": "Sob",
+   "tier": 3
+  },
+  {
+   "answer": "Wail",
+   "tier": 3
+  },
+  {
+   "answer": "Howl",
+   "tier": 3
+  },
+  {
+   "answer": "Groan",
+   "tier": 3
+  },
+  {
+   "answer": "Grumble",
+   "tier": 3
+  },
+  {
+   "answer": "Sigh",
+   "tier": 3
+  },
+  {
+   "answer": "Gobble",
+   "tier": 3
+  },
+  {
+   "answer": "Nibble",
+   "tier": 3
+  },
+  {
+   "answer": "Munch",
+   "tier": 3
+  },
+  {
+   "answer": "Slurp",
+   "tier": 3
+  },
+  {
+   "answer": "Gulp",
+   "tier": 3
+  },
+  {
+   "answer": "Sip",
+   "tier": 3
+  },
+  {
+   "answer": "Swallow",
+   "tier": 3
+  },
+  {
+   "answer": "Devour",
+   "tier": 3
+  },
+  {
+   "answer": "Graze",
+   "tier": 3
+  },
+  {
+   "answer": "Feast",
+   "tier": 3
+  },
+  {
+   "answer": "Scribble",
+   "tier": 3
+  },
+  {
+   "answer": "Doodle",
+   "tier": 3
+  },
+  {
+   "answer": "Sketch",
+   "tier": 3
+  },
+  {
+   "answer": "Trace",
+   "tier": 3
+  },
+  {
+   "answer": "Colour",
+   "tier": 3,
+   "aliases": [
+    "Color"
+   ]
+  },
+  {
+   "answer": "Glue",
+   "tier": 3
+  },
+  {
+   "answer": "Fold",
+   "tier": 3
+  },
+  {
+   "answer": "Snip",
+   "tier": 3
+  },
+  {
+   "answer": "Tear",
+   "tier": 3,
+   "aliases": [
+    "Rip"
+   ]
+  },
+  {
+   "answer": "Crumple",
+   "tier": 3
+  },
+  {
+   "answer": "Scrunch",
+   "tier": 3
+  },
+  {
+   "answer": "Whittle",
+   "tier": 3
+  },
+  {
+   "answer": "Knit",
+   "tier": 3
+  },
+  {
+   "answer": "Sew",
+   "tier": 3
+  },
+  {
+   "answer": "Weave",
+   "tier": 3
+  },
+  {
+   "answer": "Hammer",
+   "tier": 3
+  },
+  {
+   "answer": "Drill",
+   "tier": 3
+  },
+  {
+   "answer": "Sand",
+   "tier": 3
+  },
+  {
+   "answer": "Polish",
+   "tier": 3
+  },
+  {
+   "answer": "Carve",
+   "tier": 3
+  },
+  {
+   "answer": "Squeeze",
+   "tier": 3
+  },
+  {
+   "answer": "Squash",
+   "tier": 3
+  },
+  {
+   "answer": "Squish",
+   "tier": 3
+  },
+  {
+   "answer": "Pinch",
+   "tier": 3
+  },
+  {
+   "answer": "Poke",
+   "tier": 3
+  },
+  {
+   "answer": "Prod",
+   "tier": 3
+  },
+  {
+   "answer": "Tickle",
+   "tier": 3
+  },
+  {
+   "answer": "Pat",
+   "tier": 3
+  },
+  {
+   "answer": "Stroke",
+   "tier": 3
+  },
+  {
+   "answer": "Rub",
+   "tier": 3
+  },
+  {
+   "answer": "Scratch",
+   "tier": 3
+  },
+  {
+   "answer": "Hurl",
+   "tier": 3
+  },
+  {
+   "answer": "Fling",
+   "tier": 3
+  },
+  {
+   "answer": "Toss",
+   "tier": 3
+  },
+  {
+   "answer": "Lob",
+   "tier": 3
+  },
+  {
+   "answer": "Chuck",
+   "tier": 3
+  },
+  {
+   "answer": "Pelt",
+   "tier": 3
+  },
+  {
+   "answer": "Ponder",
+   "tier": 3
+  },
+  {
+   "answer": "Wonder",
+   "tier": 3
+  },
+  {
+   "answer": "Imagine",
+   "tier": 3
+  },
+  {
+   "answer": "Guess",
+   "tier": 3
+  },
+  {
+   "answer": "Remember",
+   "tier": 3
+  },
+  {
+   "answer": "Forget",
+   "tier": 3
+  },
+  {
+   "answer": "Decide",
+   "tier": 3
+  },
+  {
+   "answer": "Explore",
+   "tier": 3
+  },
+  {
+   "answer": "Discover",
+   "tier": 3
+  },
+  {
+   "answer": "Invent",
+   "tier": 3
+  },
+  {
+   "answer": "Galumph",
+   "aliases": [
+    "Galumphing"
+   ],
+   "tier": 6,
+   "lore": "To bound along in a clumsy, heavy, happy way. Lewis Carroll made it up for his 1871 poem Jabberwocky, and it stuck."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Happy",
+   "aliases": [
+    "Big",
+    "Red",
+    "Quickly",
+    "Slowly",
+    "Tall"
+   ],
+   "reason": "That is a describing word or a thing, not an action word."
+  }
+ ],
+ "section": "Grammar"
+}

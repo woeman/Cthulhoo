@@ -1,0 +1,1071 @@
+{
+ "id": "history-knights-and-castles",
+ "text": "Name a word to do with knights and castles.",
+ "category": "history",
+ "flavor": "Banners snapping, hooves on the drawbridge, torchlight on the moat. The water there is deeper than it looks.",
+ "rules": "Any word for a part of a castle, a knight's arms, armour or horse, a medieval rank, or something knights did.",
+ "answers": [
+  {
+   "answer": "Moat",
+   "tier": 1
+  },
+  {
+   "answer": "Drawbridge",
+   "tier": 1
+  },
+  {
+   "answer": "Armour",
+   "aliases": [
+    "Armor",
+    "Suit of armour",
+    "Suit of armor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sword",
+   "aliases": [
+    "Swords",
+    "Longsword",
+    "Broadsword"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shield",
+   "aliases": [
+    "Shields"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lance",
+   "aliases": [
+    "Lances"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Helmet",
+   "aliases": [
+    "Helm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tower",
+   "aliases": [
+    "Towers",
+    "Turret",
+    "Turrets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dungeon",
+   "aliases": [
+    "Dungeons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Steed",
+    "Warhorse",
+    "Charger",
+    "Destrier"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jousting",
+   "aliases": [
+    "Joust",
+    "Tournament",
+    "Tourney"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battlements",
+   "aliases": [
+    "Crenellations",
+    "Crenels",
+    "Merlons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keep",
+   "aliases": [
+    "Donjon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portcullis",
+   "tier": 2
+  },
+  {
+   "answer": "Gatehouse",
+   "aliases": [
+    "Gate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curtain wall",
+   "aliases": [
+    "Walls",
+    "Castle wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arrow slit",
+   "aliases": [
+    "Arrow slits",
+    "Arrow loop",
+    "Loophole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bailey",
+   "aliases": [
+    "Motte",
+    "Motte and bailey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Courtyard",
+   "aliases": [
+    "Inner ward",
+    "Ward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great hall",
+   "aliases": [
+    "Hall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throne",
+   "aliases": [
+    "Throne room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chainmail",
+   "aliases": [
+    "Mail",
+    "Hauberk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plate armour",
+   "aliases": [
+    "Plate armor",
+    "Breastplate",
+    "Cuirass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gauntlet",
+   "aliases": [
+    "Gauntlets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Visor",
+   "tier": 2
+  },
+  {
+   "answer": "Spurs",
+   "tier": 2
+  },
+  {
+   "answer": "Saddle",
+   "tier": 2
+  },
+  {
+   "answer": "Squire",
+   "aliases": [
+    "Squires"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Page",
+   "aliases": [
+    "Pages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knighthood",
+   "aliases": [
+    "Dubbing",
+    "Knighted",
+    "Sir",
+    "Dub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chivalry",
+   "aliases": [
+    "Chivalrous",
+    "Code of chivalry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King",
+   "aliases": [
+    "Queen",
+    "Prince",
+    "Princess"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord",
+   "aliases": [
+    "Lady",
+    "Baron",
+    "Duke",
+    "Earl",
+    "Count"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peasant",
+   "aliases": [
+    "Serf",
+    "Peasants",
+    "Serfs",
+    "Villein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feudalism",
+   "aliases": [
+    "Feudal system",
+    "Fief",
+    "Vassal",
+    "Fealty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crusade",
+   "aliases": [
+    "Crusades",
+    "Crusader",
+    "Crusaders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege",
+   "aliases": [
+    "Besiege"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catapult",
+   "aliases": [
+    "Trebuchet",
+    "Mangonel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battering ram",
+   "aliases": [
+    "Ram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege tower",
+   "tier": 2
+  },
+  {
+   "answer": "Longbow",
+   "aliases": [
+    "Bow",
+    "Crossbow",
+    "Bow and arrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archer",
+   "aliases": [
+    "Archers",
+    "Bowman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coat of arms",
+   "aliases": [
+    "Heraldry",
+    "Crest",
+    "Herald"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banner",
+   "aliases": [
+    "Pennant",
+    "Standard",
+    "Flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quest",
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "tier": 2
+  },
+  {
+   "answer": "Damsel",
+   "aliases": [
+    "Damsel in distress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Round Table",
+   "aliases": [
+    "Knights of the Round Table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mace",
+   "aliases": [
+    "Flail",
+    "Morning star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Axe",
+   "aliases": [
+    "Battle axe",
+    "Poleaxe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dagger",
+   "tier": 2
+  },
+  {
+   "answer": "Barbican",
+   "tier": 3
+  },
+  {
+   "answer": "Machicolations",
+   "aliases": [
+    "Machicolation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murder holes",
+   "aliases": [
+    "Murder hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parapet",
+   "tier": 3
+  },
+  {
+   "answer": "Wall walk",
+   "aliases": [
+    "Allure",
+    "Chemin de ronde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bastion",
+   "tier": 3
+  },
+  {
+   "answer": "Postern",
+   "aliases": [
+    "Postern gate",
+    "Sally port"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garderobe",
+   "tier": 3
+  },
+  {
+   "answer": "Solar",
+   "tier": 3
+  },
+  {
+   "answer": "Chapel",
+   "tier": 3
+  },
+  {
+   "answer": "Buttery",
+   "aliases": [
+    "Pantry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Undercroft",
+   "tier": 3
+  },
+  {
+   "answer": "Oubliette",
+   "tier": 3
+  },
+  {
+   "answer": "Spiral staircase",
+   "aliases": [
+    "Newel stair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoarding",
+   "aliases": [
+    "Hoardings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bartizan",
+   "tier": 3
+  },
+  {
+   "answer": "Embrasure",
+   "tier": 3
+  },
+  {
+   "answer": "Glacis",
+   "tier": 3
+  },
+  {
+   "answer": "Talus",
+   "aliases": [
+    "Batter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Concentric castle",
+   "tier": 3
+  },
+  {
+   "answer": "Shell keep",
+   "tier": 3
+  },
+  {
+   "answer": "Fortress",
+   "aliases": [
+    "Citadel",
+    "Stronghold",
+    "Fort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rampart",
+   "aliases": [
+    "Ramparts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ditch",
+   "aliases": [
+    "Dry moat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palisade",
+   "aliases": [
+    "Stockade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Well",
+   "tier": 3
+  },
+  {
+   "answer": "Larder",
+   "aliases": [
+    "Kitchen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tapestry",
+   "aliases": [
+    "Tapestries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Torches",
+    "Sconce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banquet",
+   "aliases": [
+    "Feast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minstrel",
+   "aliases": [
+    "Jester",
+    "Troubadour",
+    "Bard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falconry",
+   "aliases": [
+    "Falconer",
+    "Hawk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hunting",
+   "aliases": [
+    "Hunt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steward",
+   "aliases": [
+    "Chamberlain",
+    "Constable",
+    "Castellan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marshal",
+   "tier": 3
+  },
+  {
+   "answer": "Knight errant",
+   "tier": 3
+  },
+  {
+   "answer": "Paladin",
+   "tier": 3
+  },
+  {
+   "answer": "Templar",
+   "aliases": [
+    "Knights Templar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hospitaller",
+   "aliases": [
+    "Knights Hospitaller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teutonic Knights",
+   "aliases": [
+    "Teutonic Order"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Order of the Garter",
+   "aliases": [
+    "Garter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vigil",
+   "aliases": [
+    "Night vigil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accolade",
+   "tier": 3
+  },
+  {
+   "answer": "Oath",
+   "aliases": [
+    "Pledge",
+    "Vow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honour",
+   "aliases": [
+    "Honor",
+    "Valour",
+    "Valor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Courtly love",
+   "tier": 3
+  },
+  {
+   "answer": "Ransom",
+   "tier": 3
+  },
+  {
+   "answer": "Pilgrimage",
+   "aliases": [
+    "Pilgrim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tabard",
+   "aliases": [
+    "Surcoat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gambeson",
+   "aliases": [
+    "Aketon",
+    "Padded jacket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coif",
+   "tier": 3
+  },
+  {
+   "answer": "Bascinet",
+   "aliases": [
+    "Great helm",
+    "Sallet",
+    "Armet",
+    "Barbute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pauldron",
+   "aliases": [
+    "Pauldrons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vambrace",
+   "aliases": [
+    "Vambraces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greaves",
+   "aliases": [
+    "Greave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sabaton",
+   "aliases": [
+    "Sabatons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuisse",
+   "aliases": [
+    "Cuisses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorget",
+   "tier": 3
+  },
+  {
+   "answer": "Codpiece",
+   "tier": 3
+  },
+  {
+   "answer": "Plume",
+   "tier": 3
+  },
+  {
+   "answer": "Scabbard",
+   "aliases": [
+    "Sheath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hilt",
+   "aliases": [
+    "Pommel",
+    "Crossguard",
+    "Blade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heater shield",
+   "aliases": [
+    "Kite shield",
+    "Buckler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barding",
+   "aliases": [
+    "Caparison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stirrups",
+   "tier": 3
+  },
+  {
+   "answer": "Reins",
+   "aliases": [
+    "Bridle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halberd",
+   "aliases": [
+    "Pike",
+    "Glaive",
+    "Bill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warhammer",
+   "tier": 3
+  },
+  {
+   "answer": "Arrows",
+   "aliases": [
+    "Quiver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege engine",
+   "aliases": [
+    "Siege engines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sapper",
+   "aliases": [
+    "Sapping",
+    "Mining"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greek fire",
+   "tier": 3
+  },
+  {
+   "answer": "Boiling oil",
+   "tier": 3
+  },
+  {
+   "answer": "Garrison",
+   "tier": 3
+  },
+  {
+   "answer": "Men-at-arms",
+   "aliases": [
+    "Man-at-arms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yeoman",
+   "aliases": [
+    "Yeomen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liege",
+   "aliases": [
+    "Liege lord"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manor",
+   "aliases": [
+    "Manor house"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tithe",
+   "aliases": [
+    "Tax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sheriff",
+   "tier": 3
+  },
+  {
+   "answer": "Tilt",
+   "aliases": [
+    "Tilting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melee",
+   "tier": 3
+  },
+  {
+   "answer": "Quintain",
+   "tier": 3
+  },
+  {
+   "answer": "Ring tilt",
+   "aliases": [
+    "Tilting at the ring"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blazon",
+   "tier": 3
+  },
+  {
+   "answer": "Gules",
+   "aliases": [
+    "Azure",
+    "Or",
+    "Argent",
+    "Sable",
+    "Vert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Escutcheon",
+   "tier": 3
+  },
+  {
+   "answer": "Lion rampant",
+   "aliases": [
+    "Rampant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fleur-de-lis",
+   "tier": 3
+  },
+  {
+   "answer": "Brattice",
+   "tier": 4
+  },
+  {
+   "answer": "Bretèche",
+   "aliases": [
+    "Bretache"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mantlet",
+   "tier": 4
+  },
+  {
+   "answer": "Sow",
+   "aliases": [
+    "Cat",
+    "Tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Couched lance",
+   "aliases": [
+    "Couching"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lance rest",
+   "aliases": [
+    "Arret"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Besagew",
+   "tier": 4
+  },
+  {
+   "answer": "Fauld",
+   "aliases": [
+    "Tasset",
+    "Tassets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poleyn",
+   "aliases": [
+    "Poleyns"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Couter",
+   "aliases": [
+    "Couters"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aventail",
+   "tier": 4
+  },
+  {
+   "answer": "Haubergeon",
+   "tier": 4
+  },
+  {
+   "answer": "Brigandine",
+   "tier": 4
+  },
+  {
+   "answer": "Palfrey",
+   "aliases": [
+    "Courser",
+    "Rouncey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bachelor",
+   "aliases": [
+    "Knight bachelor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banneret",
+   "aliases": [
+    "Knight banneret"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scutage",
+   "tier": 4
+  },
+  {
+   "answer": "Chatelaine",
+   "tier": 4
+  },
+  {
+   "answer": "Pas d'armes",
+   "aliases": [
+    "Passage of arms"
+   ],
+   "tier": 6,
+   "lore": "A staged medieval challenge where a knight vowed to hold a bridge, road or gate against all comers, fighting each in turn for honour."
+  },
+  {
+   "answer": "Misericorde",
+   "tier": 6,
+   "lore": "A slim dagger knights carried at the belt. Its name comes from the Latin for mercy."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Castle",
+   "aliases": [
+    "Knight",
+    "Knights",
+    "Medieval",
+    "Middle Ages"
+   ],
+   "reason": "That is the topic itself. Name a word from it."
+  },
+  {
+   "answer": "Gun",
+   "aliases": [
+    "Rifle",
+    "Pistol",
+    "Tank",
+    "Laser"
+   ],
+   "reason": "Far too modern for knights."
+  }
+ ],
+ "section": "World"
+}

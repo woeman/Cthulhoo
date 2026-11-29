@@ -1,0 +1,1606 @@
+{
+ "id": "geography-famous-islands",
+ "text": "Name a famous island.",
+ "category": "geography",
+ "flavor": "A green shape on the horizon, gulls overhead, surf on the reef. Some islands are not on any chart.",
+ "rules": "Any real island anywhere in the world, by its local or English name. Island nations count by their main island.",
+ "answers": [
+  {
+   "answer": "Hawaii",
+   "aliases": [
+    "Big Island"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tasmania",
+   "aliases": [
+    "Tassie",
+    "Tazzie",
+    "Van Diemen's Land"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bali",
+   "tier": 1
+  },
+  {
+   "answer": "Greenland",
+   "tier": 1
+  },
+  {
+   "answer": "Iceland",
+   "tier": 1
+  },
+  {
+   "answer": "Madagascar",
+   "tier": 1
+  },
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Eire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Great Britain",
+   "aliases": [
+    "Britain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sicily",
+   "aliases": [
+    "Sicilia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fiji",
+   "tier": 1
+  },
+  {
+   "answer": "Jamaica",
+   "tier": 1
+  },
+  {
+   "answer": "Cuba",
+   "tier": 1
+  },
+  {
+   "answer": "Australia",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Most call it a continent, though it is sometimes called the island continent. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "North Island",
+   "aliases": [
+    "Te Ika-a-Maui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Island",
+   "aliases": [
+    "Te Waipounamu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borneo",
+   "tier": 2
+  },
+  {
+   "answer": "Sumatra",
+   "tier": 2
+  },
+  {
+   "answer": "Java",
+   "tier": 2
+  },
+  {
+   "answer": "New Guinea",
+   "aliases": [
+    "Papua New Guinea",
+    "PNG",
+    "Papua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sri Lanka",
+   "aliases": [
+    "Ceylon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honshu",
+   "tier": 2
+  },
+  {
+   "answer": "Hokkaido",
+   "tier": 3
+  },
+  {
+   "answer": "Okinawa",
+   "tier": 3
+  },
+  {
+   "answer": "Taiwan",
+   "aliases": [
+    "Formosa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong Island",
+   "aliases": [
+    "Hong Kong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Singapore",
+   "tier": 2
+  },
+  {
+   "answer": "Phuket",
+   "tier": 2
+  },
+  {
+   "answer": "Ko Samui",
+   "aliases": [
+    "Koh Samui",
+    "Samui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boracay",
+   "tier": 3
+  },
+  {
+   "answer": "Luzon",
+   "tier": 3
+  },
+  {
+   "answer": "Mindanao",
+   "tier": 3
+  },
+  {
+   "answer": "Maldives",
+   "tier": 2
+  },
+  {
+   "answer": "Mauritius",
+   "tier": 2
+  },
+  {
+   "answer": "Seychelles",
+   "aliases": [
+    "Mahé"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zanzibar",
+   "tier": 2
+  },
+  {
+   "answer": "Crete",
+   "tier": 2
+  },
+  {
+   "answer": "Santorini",
+   "aliases": [
+    "Thira",
+    "Thera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mykonos",
+   "tier": 2
+  },
+  {
+   "answer": "Corfu",
+   "tier": 3
+  },
+  {
+   "answer": "Rhodes",
+   "tier": 3
+  },
+  {
+   "answer": "Cyprus",
+   "tier": 2
+  },
+  {
+   "answer": "Malta",
+   "tier": 2
+  },
+  {
+   "answer": "Sardinia",
+   "aliases": [
+    "Sardegna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corsica",
+   "tier": 2
+  },
+  {
+   "answer": "Capri",
+   "tier": 2
+  },
+  {
+   "answer": "Ibiza",
+   "tier": 2
+  },
+  {
+   "answer": "Mallorca",
+   "aliases": [
+    "Majorca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tenerife",
+   "tier": 2
+  },
+  {
+   "answer": "Gran Canaria",
+   "tier": 3
+  },
+  {
+   "answer": "Lanzarote",
+   "tier": 3
+  },
+  {
+   "answer": "Madeira",
+   "tier": 3
+  },
+  {
+   "answer": "Isle of Man",
+   "tier": 2
+  },
+  {
+   "answer": "Isle of Wight",
+   "tier": 2
+  },
+  {
+   "answer": "Jersey",
+   "tier": 3
+  },
+  {
+   "answer": "Guernsey",
+   "tier": 3
+  },
+  {
+   "answer": "Skye",
+   "aliases": [
+    "Isle of Skye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alcatraz",
+   "tier": 2
+  },
+  {
+   "answer": "Manhattan",
+   "tier": 2
+  },
+  {
+   "answer": "Long Island",
+   "tier": 2
+  },
+  {
+   "answer": "Ellis Island",
+   "tier": 3
+  },
+  {
+   "answer": "Staten Island",
+   "tier": 3
+  },
+  {
+   "answer": "Martha's Vineyard",
+   "tier": 3
+  },
+  {
+   "answer": "Nantucket",
+   "tier": 3
+  },
+  {
+   "answer": "Key West",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Rico",
+   "tier": 2
+  },
+  {
+   "answer": "Barbados",
+   "tier": 2
+  },
+  {
+   "answer": "Bermuda",
+   "tier": 2
+  },
+  {
+   "answer": "Bahamas",
+   "aliases": [
+    "Nassau",
+    "New Providence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trinidad",
+   "tier": 3
+  },
+  {
+   "answer": "Tobago",
+   "tier": 3
+  },
+  {
+   "answer": "Hispaniola",
+   "tier": 3
+  },
+  {
+   "answer": "Galápagos",
+   "aliases": [
+    "Galapagos Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Easter Island",
+   "aliases": [
+    "Rapa Nui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tahiti",
+   "tier": 2
+  },
+  {
+   "answer": "Bora Bora",
+   "tier": 2
+  },
+  {
+   "answer": "Samoa",
+   "aliases": [
+    "Upolu",
+    "Savai'i"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tonga",
+   "aliases": [
+    "Tongatapu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vanuatu",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Island",
+   "tier": 2
+  },
+  {
+   "answer": "Norfolk Island",
+   "tier": 2
+  },
+  {
+   "answer": "Lord Howe Island",
+   "aliases": [
+    "Lord Howe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rottnest",
+   "aliases": [
+    "Rottnest Island",
+    "Rotto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "K'gari",
+   "aliases": [
+    "Fraser Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo Island",
+   "aliases": [
+    "KI"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phillip Island",
+   "tier": 2
+  },
+  {
+   "answer": "Magnetic Island",
+   "aliases": [
+    "Maggie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamilton Island",
+   "aliases": [
+    "Hammo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitsunday Island",
+   "tier": 3
+  },
+  {
+   "answer": "Thursday Island",
+   "aliases": [
+    "TI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockatoo Island",
+   "tier": 3
+  },
+  {
+   "answer": "Stradbroke",
+   "aliases": [
+    "North Stradbroke",
+    "Straddie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moreton Island",
+   "tier": 3
+  },
+  {
+   "answer": "Baffin Island",
+   "tier": 2
+  },
+  {
+   "answer": "Vancouver Island",
+   "tier": 2
+  },
+  {
+   "answer": "Newfoundland",
+   "tier": 2
+  },
+  {
+   "answer": "Prince Edward Island",
+   "aliases": [
+    "PEI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robben Island",
+   "tier": 3
+  },
+  {
+   "answer": "St Helena",
+   "tier": 3
+  },
+  {
+   "answer": "Elba",
+   "tier": 3
+  },
+  {
+   "answer": "Murano",
+   "tier": 3
+  },
+  {
+   "answer": "Burano",
+   "tier": 3
+  },
+  {
+   "answer": "Lindisfarne",
+   "aliases": [
+    "Holy Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iona",
+   "tier": 3
+  },
+  {
+   "answer": "Anglesey",
+   "aliases": [
+    "Ynys Môn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orkney",
+   "aliases": [
+    "Mainland Orkney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shetland",
+   "tier": 3
+  },
+  {
+   "answer": "Lewis",
+   "aliases": [
+    "Isle of Lewis",
+    "Lewis and Harris",
+    "Harris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mull",
+   "aliases": [
+    "Isle of Mull"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Islay",
+   "tier": 3
+  },
+  {
+   "answer": "Arran",
+   "aliases": [
+    "Isle of Arran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Michael's Mount",
+   "tier": 3
+  },
+  {
+   "answer": "Lundy",
+   "tier": 3
+  },
+  {
+   "answer": "Ascension Island",
+   "aliases": [
+    "Ascension"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tristan da Cunha",
+   "tier": 3
+  },
+  {
+   "answer": "Pitcairn",
+   "aliases": [
+    "Pitcairn Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falklands",
+   "aliases": [
+    "Falkland Islands",
+    "East Falkland",
+    "West Falkland",
+    "Malvinas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South Georgia",
+   "tier": 3
+  },
+  {
+   "answer": "Svalbard",
+   "aliases": [
+    "Spitsbergen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faroe Islands",
+   "aliases": [
+    "Faroes",
+    "Streymoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gotland",
+   "tier": 3
+  },
+  {
+   "answer": "Bornholm",
+   "tier": 3
+  },
+  {
+   "answer": "Saaremaa",
+   "tier": 3
+  },
+  {
+   "answer": "Heligoland",
+   "aliases": [
+    "Helgoland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sylt",
+   "tier": 3
+  },
+  {
+   "answer": "Rügen",
+   "tier": 3
+  },
+  {
+   "answer": "Mont-Saint-Michel",
+   "tier": 3
+  },
+  {
+   "answer": "Belle-Île",
+   "tier": 3
+  },
+  {
+   "answer": "Île de Ré",
+   "tier": 3
+  },
+  {
+   "answer": "Ischia",
+   "tier": 3
+  },
+  {
+   "answer": "Lampedusa",
+   "tier": 3
+  },
+  {
+   "answer": "Stromboli",
+   "tier": 3
+  },
+  {
+   "answer": "Vulcano",
+   "tier": 3
+  },
+  {
+   "answer": "Lipari",
+   "tier": 3
+  },
+  {
+   "answer": "Hvar",
+   "tier": 3
+  },
+  {
+   "answer": "Korčula",
+   "tier": 3
+  },
+  {
+   "answer": "Brač",
+   "tier": 3
+  },
+  {
+   "answer": "Krk",
+   "tier": 3
+  },
+  {
+   "answer": "Kefalonia",
+   "aliases": [
+    "Cephalonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zakynthos",
+   "aliases": [
+    "Zante"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lesbos",
+   "aliases": [
+    "Lesvos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kos",
+   "tier": 3
+  },
+  {
+   "answer": "Naxos",
+   "tier": 3
+  },
+  {
+   "answer": "Paros",
+   "tier": 3
+  },
+  {
+   "answer": "Ithaca",
+   "tier": 3
+  },
+  {
+   "answer": "Delos",
+   "tier": 3
+  },
+  {
+   "answer": "Patmos",
+   "tier": 3
+  },
+  {
+   "answer": "Euboea",
+   "aliases": [
+    "Evia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aegina",
+   "tier": 3
+  },
+  {
+   "answer": "Hydra",
+   "tier": 3
+  },
+  {
+   "answer": "Menorca",
+   "aliases": [
+    "Minorca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Formentera",
+   "tier": 3
+  },
+  {
+   "answer": "Fuerteventura",
+   "tier": 3
+  },
+  {
+   "answer": "La Palma",
+   "tier": 3
+  },
+  {
+   "answer": "Azores",
+   "aliases": [
+    "São Miguel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Verde",
+   "aliases": [
+    "Santiago Cape Verde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bioko",
+   "tier": 3
+  },
+  {
+   "answer": "Socotra",
+   "tier": 3
+  },
+  {
+   "answer": "Bahrain",
+   "tier": 3
+  },
+  {
+   "answer": "Hormuz",
+   "aliases": [
+    "Hormuz Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lakshadweep",
+   "tier": 3
+  },
+  {
+   "answer": "Andaman Islands",
+   "aliases": [
+    "Andamans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langkawi",
+   "tier": 3
+  },
+  {
+   "answer": "Penang",
+   "tier": 3
+  },
+  {
+   "answer": "Lombok",
+   "tier": 3
+  },
+  {
+   "answer": "Komodo",
+   "tier": 3
+  },
+  {
+   "answer": "Flores",
+   "tier": 3
+  },
+  {
+   "answer": "Sulawesi",
+   "aliases": [
+    "Celebes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timor",
+   "tier": 3
+  },
+  {
+   "answer": "Ambon",
+   "tier": 3
+  },
+  {
+   "answer": "Palawan",
+   "tier": 3
+  },
+  {
+   "answer": "Cebu",
+   "tier": 3
+  },
+  {
+   "answer": "Bohol",
+   "tier": 3
+  },
+  {
+   "answer": "Jeju",
+   "aliases": [
+    "Jeju Island",
+    "Cheju"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hainan",
+   "tier": 3
+  },
+  {
+   "answer": "Kyushu",
+   "tier": 3
+  },
+  {
+   "answer": "Shikoku",
+   "tier": 3
+  },
+  {
+   "answer": "Sakhalin",
+   "tier": 3
+  },
+  {
+   "answer": "Miyajima",
+   "aliases": [
+    "Itsukushima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iwo Jima",
+   "aliases": [
+    "Iwo To"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guam",
+   "tier": 3
+  },
+  {
+   "answer": "Saipan",
+   "tier": 3
+  },
+  {
+   "answer": "Midway",
+   "aliases": [
+    "Midway Atoll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wake Island",
+   "tier": 3
+  },
+  {
+   "answer": "Bikini Atoll",
+   "aliases": [
+    "Bikini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarawa",
+   "tier": 3
+  },
+  {
+   "answer": "Guadalcanal",
+   "tier": 3
+  },
+  {
+   "answer": "Bougainville",
+   "tier": 3
+  },
+  {
+   "answer": "New Caledonia",
+   "aliases": [
+    "Grande Terre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rarotonga",
+   "tier": 3
+  },
+  {
+   "answer": "Aitutaki",
+   "tier": 3
+  },
+  {
+   "answer": "Moorea",
+   "tier": 3
+  },
+  {
+   "answer": "Nuku Hiva",
+   "tier": 3
+  },
+  {
+   "answer": "Maui",
+   "tier": 3
+  },
+  {
+   "answer": "Oahu",
+   "tier": 3
+  },
+  {
+   "answer": "Kauai",
+   "tier": 3
+  },
+  {
+   "answer": "Molokai",
+   "tier": 3
+  },
+  {
+   "answer": "Lanai",
+   "tier": 3
+  },
+  {
+   "answer": "Aleutian Islands",
+   "aliases": [
+    "Aleutians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kodiak",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Island",
+   "tier": 3
+  },
+  {
+   "answer": "Ellesmere Island",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Breton",
+   "tier": 3
+  },
+  {
+   "answer": "Montreal Island",
+   "aliases": [
+    "Île de Montréal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roanoke",
+   "tier": 3
+  },
+  {
+   "answer": "Mackinac Island",
+   "aliases": [
+    "Mackinac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catalina",
+   "aliases": [
+    "Santa Catalina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angel Island",
+   "tier": 3
+  },
+  {
+   "answer": "Coney Island",
+   "tier": 3
+  },
+  {
+   "answer": "Rikers Island",
+   "aliases": [
+    "Rikers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla Margarita",
+   "aliases": [
+    "Margarita"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curaçao",
+   "tier": 3
+  },
+  {
+   "answer": "Aruba",
+   "tier": 3
+  },
+  {
+   "answer": "Bonaire",
+   "tier": 3
+  },
+  {
+   "answer": "St Lucia",
+   "tier": 3
+  },
+  {
+   "answer": "Grenada",
+   "tier": 3
+  },
+  {
+   "answer": "Antigua",
+   "tier": 3
+  },
+  {
+   "answer": "St Kitts",
+   "tier": 3
+  },
+  {
+   "answer": "Martinique",
+   "tier": 3
+  },
+  {
+   "answer": "Guadeloupe",
+   "tier": 3
+  },
+  {
+   "answer": "Dominica",
+   "tier": 3
+  },
+  {
+   "answer": "Anguilla",
+   "tier": 3
+  },
+  {
+   "answer": "Montserrat",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Cayman",
+   "aliases": [
+    "Cayman Islands",
+    "Caymans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turks and Caicos",
+   "aliases": [
+    "Providenciales"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla Mujeres",
+   "tier": 3
+  },
+  {
+   "answer": "Cozumel",
+   "tier": 3
+  },
+  {
+   "answer": "Chiloé",
+   "tier": 3
+  },
+  {
+   "answer": "Tierra del Fuego",
+   "tier": 3
+  },
+  {
+   "answer": "Marajó",
+   "tier": 3
+  },
+  {
+   "answer": "Robinson Crusoe Island",
+   "aliases": [
+    "Más a Tierra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devil's Island",
+   "tier": 3
+  },
+  {
+   "answer": "Bruny Island",
+   "aliases": [
+    "Bruny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maria Island",
+   "tier": 3
+  },
+  {
+   "answer": "Flinders Island",
+   "tier": 3
+  },
+  {
+   "answer": "King Island",
+   "tier": 3
+  },
+  {
+   "answer": "Melville Island",
+   "tier": 3
+  },
+  {
+   "answer": "Groote Eylandt",
+   "tier": 3
+  },
+  {
+   "answer": "Heron Island",
+   "tier": 3
+  },
+  {
+   "answer": "Lizard Island",
+   "tier": 3
+  },
+  {
+   "answer": "Dunk Island",
+   "tier": 3
+  },
+  {
+   "answer": "Green Island",
+   "tier": 3
+  },
+  {
+   "answer": "Dirk Hartog Island",
+   "tier": 3
+  },
+  {
+   "answer": "Barrow Island",
+   "tier": 3
+  },
+  {
+   "answer": "Macquarie Island",
+   "tier": 3
+  },
+  {
+   "answer": "Heard Island",
+   "tier": 3
+  },
+  {
+   "answer": "Waiheke",
+   "tier": 3
+  },
+  {
+   "answer": "Stewart Island",
+   "aliases": [
+    "Rakiura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White Island",
+   "aliases": [
+    "Whakaari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chatham Islands",
+   "aliases": [
+    "Chatham Island",
+    "Rekohu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiritimati",
+   "aliases": [
+    "Christmas Island Kiribati"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banaba",
+   "tier": 3
+  },
+  {
+   "answer": "Nauru",
+   "tier": 3
+  },
+  {
+   "answer": "Tuvalu",
+   "aliases": [
+    "Funafuti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiribati",
+   "tier": 3
+  },
+  {
+   "answer": "Palau",
+   "tier": 3
+  },
+  {
+   "answer": "Yap",
+   "tier": 3
+  },
+  {
+   "answer": "Pohnpei",
+   "tier": 3
+  },
+  {
+   "answer": "Diego Garcia",
+   "tier": 3
+  },
+  {
+   "answer": "Réunion",
+   "tier": 3
+  },
+  {
+   "answer": "Rodrigues",
+   "tier": 3
+  },
+  {
+   "answer": "Fernando de Noronha",
+   "tier": 3
+  },
+  {
+   "answer": "Inishmore",
+   "aliases": [
+    "Aran Islands",
+    "Inis Mór"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skellig Michael",
+   "aliases": [
+    "Skelligs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achill",
+   "aliases": [
+    "Achill Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rathlin Island",
+   "aliases": [
+    "Rathlin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Kilda",
+   "aliases": [
+    "Hirta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fair Isle",
+   "tier": 3
+  },
+  {
+   "answer": "Bass Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Alderney",
+   "tier": 3
+  },
+  {
+   "answer": "Sark",
+   "tier": 3
+  },
+  {
+   "answer": "Herm",
+   "tier": 3
+  },
+  {
+   "answer": "Isles of Scilly",
+   "aliases": [
+    "Scilly Isles",
+    "Scilly",
+    "Tresco",
+    "St Mary's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surtsey",
+   "tier": 4
+  },
+  {
+   "answer": "Heimaey",
+   "tier": 4
+  },
+  {
+   "answer": "Jan Mayen",
+   "tier": 4
+  },
+  {
+   "answer": "Bear Island",
+   "aliases": [
+    "Bjørnøya"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Novaya Zemlya",
+   "tier": 4
+  },
+  {
+   "answer": "Wrangel Island",
+   "tier": 4
+  },
+  {
+   "answer": "Kerguelen",
+   "aliases": [
+    "Kerguelen Islands"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bouvet Island",
+   "aliases": [
+    "Bouvet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clipperton Island",
+   "aliases": [
+    "Clipperton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Henderson Island",
+   "tier": 4
+  },
+  {
+   "answer": "Tromelin",
+   "tier": 4
+  },
+  {
+   "answer": "Ilha da Queimada Grande",
+   "aliases": [
+    "Snake Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hashima",
+   "aliases": [
+    "Gunkanjima",
+    "Battleship Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poveglia",
+   "tier": 4
+  },
+  {
+   "answer": "Okunoshima",
+   "aliases": [
+    "Rabbit Island"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aogashima",
+   "tier": 4
+  },
+  {
+   "answer": "Ganghwa",
+   "aliases": [
+    "Ganghwado"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kinmen",
+   "aliases": [
+    "Quemoy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zealand",
+   "aliases": [
+    "Sjælland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Funen",
+   "aliases": [
+    "Fyn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Öland",
+   "tier": 4
+  },
+  {
+   "answer": "Åland",
+   "tier": 4
+  },
+  {
+   "answer": "Usedom",
+   "tier": 4
+  },
+  {
+   "answer": "Texel",
+   "tier": 4
+  },
+  {
+   "answer": "Walcheren",
+   "tier": 4
+  },
+  {
+   "answer": "Pantelleria",
+   "tier": 4
+  },
+  {
+   "answer": "Gozo",
+   "tier": 4
+  },
+  {
+   "answer": "Comino",
+   "tier": 4
+  },
+  {
+   "answer": "Mljet",
+   "tier": 4
+  },
+  {
+   "answer": "Vis",
+   "tier": 4
+  },
+  {
+   "answer": "Lastovo",
+   "tier": 4
+  },
+  {
+   "answer": "Ikaria",
+   "tier": 4
+  },
+  {
+   "answer": "Samos",
+   "tier": 4
+  },
+  {
+   "answer": "Chios",
+   "tier": 4
+  },
+  {
+   "answer": "Symi",
+   "tier": 4
+  },
+  {
+   "answer": "Karpathos",
+   "tier": 4
+  },
+  {
+   "answer": "Milos",
+   "tier": 4
+  },
+  {
+   "answer": "Spinalonga",
+   "tier": 4
+  },
+  {
+   "answer": "North Sentinel Island",
+   "aliases": [
+    "North Sentinel",
+    "Sentinel Island"
+   ],
+   "tier": 6,
+   "lore": "In the Andamans, home to the Sentinelese, who refuse all contact. India forbids visits to the island and the waters around it."
+  },
+  {
+   "answer": "Isla de la Juventud",
+   "aliases": [
+    "Isle of Youth",
+    "Isla de Pinos",
+    "Isle of Pines"
+   ],
+   "tier": 6,
+   "lore": "Cuba's second-largest island, once a haunt of pirates and said to be one inspiration for Treasure Island."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Island",
+   "aliases": [
+    "Isle",
+    "Atoll",
+    "Archipelago",
+    "Reef",
+    "Peninsula"
+   ],
+   "reason": "Which island? The deep wants a name."
+  },
+  {
+   "answer": "Atlantis",
+   "aliases": [
+    "Neverland",
+    "Skull Island",
+    "Lilliput",
+    "Themyscira",
+    "Amity Island",
+    "Isla Nublar"
+   ],
+   "reason": "An island from story or legend. The deep wants one on the map."
+  },
+  {
+   "answer": "Florida",
+   "aliases": [
+    "Crimea",
+    "Cape York",
+    "Gallipoli",
+    "Jutland"
+   ],
+   "reason": "A peninsula, joined to the mainland."
+  }
+ ],
+ "section": "World"
+}

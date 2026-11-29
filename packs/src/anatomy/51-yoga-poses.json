@@ -1,0 +1,973 @@
+{
+ "id": "anatomy-yoga-poses",
+ "text": "Name a yoga pose.",
+ "category": "sport",
+ "flavor": "Bend, breathe and hold. In the deep, the cephalopods have been doing this for millennia.",
+ "rules": "Any yoga posture (asana), by its English or Sanskrit name.",
+ "answers": [
+  {
+   "answer": "Downward Dog",
+   "aliases": [
+    "Downward-Facing Dog",
+    "Down Dog",
+    "Adho Mukha Svanasana",
+    "Adho Mukha Shvanasana",
+    "Downwards dog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Child's Pose",
+   "aliases": [
+    "Child Pose",
+    "Balasana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tree Pose",
+   "aliases": [
+    "Tree",
+    "Vrksasana",
+    "Vrikshasana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Warrior",
+   "aliases": [
+    "Warrior Pose",
+    "Warrior One",
+    "Warrior I",
+    "Warrior Two",
+    "Warrior II",
+    "Warrior Three",
+    "Warrior III",
+    "Virabhadrasana",
+    "Virabhadrasana I",
+    "Virabhadrasana II",
+    "Virabhadrasana III"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lotus",
+   "aliases": [
+    "Lotus Pose",
+    "Padmasana",
+    "Full lotus",
+    "Half lotus",
+    "Ardha Padmasana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cobra",
+   "aliases": [
+    "Cobra Pose",
+    "Bhujangasana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Corpse Pose",
+   "aliases": [
+    "Corpse",
+    "Savasana",
+    "Shavasana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mountain Pose",
+   "aliases": [
+    "Mountain",
+    "Tadasana",
+    "Samasthiti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Upward Dog",
+   "aliases": [
+    "Upward-Facing Dog",
+    "Up Dog",
+    "Urdhva Mukha Svanasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat Pose",
+   "aliases": [
+    "Cat",
+    "Cow Pose",
+    "Cow",
+    "Cat-Cow",
+    "Marjaryasana",
+    "Bitilasana",
+    "Cat-cow stretch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plank",
+   "aliases": [
+    "Plank Pose",
+    "Phalakasana",
+    "High plank",
+    "Forearm plank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridge Pose",
+   "aliases": [
+    "Bridge",
+    "Setu Bandhasana",
+    "Setu Bandha Sarvangasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triangle Pose",
+   "aliases": [
+    "Triangle",
+    "Trikonasana",
+    "Utthita Trikonasana",
+    "Extended Triangle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chair Pose",
+   "aliases": [
+    "Chair",
+    "Utkatasana",
+    "Fierce pose",
+    "Awkward pose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pigeon Pose",
+   "aliases": [
+    "Pigeon",
+    "Kapotasana",
+    "Eka Pada Rajakapotasana",
+    "Half pigeon",
+    "Sleeping pigeon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boat Pose",
+   "aliases": [
+    "Boat",
+    "Navasana",
+    "Paripurna Navasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crow Pose",
+   "aliases": [
+    "Crow",
+    "Bakasana",
+    "Crane",
+    "Kakasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headstand",
+   "aliases": [
+    "Sirsasana",
+    "Shirshasana",
+    "Salamba Sirsasana",
+    "Tripod headstand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoulder Stand",
+   "aliases": [
+    "Sarvangasana",
+    "Salamba Sarvangasana",
+    "Candle pose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plough Pose",
+   "aliases": [
+    "Plow Pose",
+    "Plough",
+    "Plow",
+    "Halasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camel Pose",
+   "aliases": [
+    "Camel",
+    "Ustrasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bow Pose",
+   "aliases": [
+    "Bow",
+    "Dhanurasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish Pose",
+   "aliases": [
+    "Fish",
+    "Matsyasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheel Pose",
+   "aliases": [
+    "Wheel",
+    "Upward Bow",
+    "Urdhva Dhanurasana",
+    "Chakrasana",
+    "Full wheel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Happy Baby",
+   "aliases": [
+    "Happy Baby Pose",
+    "Ananda Balasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eagle Pose",
+   "aliases": [
+    "Eagle",
+    "Garudasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half Moon",
+   "aliases": [
+    "Half Moon Pose",
+    "Ardha Chandrasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forward Fold",
+   "aliases": [
+    "Forward Bend",
+    "Standing Forward Bend",
+    "Uttanasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seated Forward Bend",
+   "aliases": [
+    "Seated Forward Fold",
+    "Paschimottanasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Easy Pose",
+   "aliases": [
+    "Cross-Legged",
+    "Sukhasana",
+    "Easy seat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard Pose",
+   "aliases": [
+    "Lizard",
+    "Utthan Pristhasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sphinx Pose",
+   "aliases": [
+    "Sphinx",
+    "Salamba Bhujangasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dancer Pose",
+   "aliases": [
+    "Dancer",
+    "Lord of the Dance",
+    "Natarajasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Bound Angle",
+    "Bound Angle Pose",
+    "Cobbler's Pose",
+    "Baddha Konasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Locust",
+   "aliases": [
+    "Locust Pose",
+    "Salabhasana",
+    "Shalabhasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garland Pose",
+   "aliases": [
+    "Garland",
+    "Yogi Squat",
+    "Malasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Side Plank",
+   "aliases": [
+    "Vasisthasana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hero Pose",
+   "aliases": [
+    "Hero",
+    "Virasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reclining Hero",
+   "aliases": [
+    "Supta Virasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frog Pose",
+   "aliases": [
+    "Frog",
+    "Mandukasana",
+    "Bhekasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Low Lunge",
+   "aliases": [
+    "Crescent Lunge",
+    "Crescent",
+    "Anjaneyasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "High Lunge",
+   "aliases": [
+    "Ashta Chandrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Extended Side Angle",
+   "aliases": [
+    "Side Angle",
+    "Utthita Parsvakonasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reverse Warrior",
+   "aliases": [
+    "Peaceful Warrior",
+    "Viparita Virabhadrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Legs Up the Wall",
+   "aliases": [
+    "Viparita Karani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cow Face",
+   "aliases": [
+    "Cow Face Pose",
+    "Gomukhasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seated Twist",
+   "aliases": [
+    "Half Lord of the Fishes",
+    "Ardha Matsyendrasana",
+    "Lord of the Fishes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gate Pose",
+   "aliases": [
+    "Gate",
+    "Parighasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Firefly Pose",
+    "Tittibhasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Handstand",
+   "aliases": [
+    "Adho Mukha Vrksasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpion Pose",
+    "Vrschikasana",
+    "Vrischikasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peacock Pose",
+    "Mayurasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Staff Pose",
+   "aliases": [
+    "Staff",
+    "Dandasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thunderbolt",
+   "aliases": [
+    "Diamond Pose",
+    "Vajrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sun Salutation",
+   "aliases": [
+    "Surya Namaskar",
+    "Sun salutation A",
+    "Sun salutation B"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sequence of poses, not one. The deep salutes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Wide-Legged Forward Bend",
+   "aliases": [
+    "Prasarita Padottanasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyramid",
+   "aliases": [
+    "Pyramid Pose",
+    "Intense Side Stretch",
+    "Parsvottanasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Revolved Triangle",
+   "aliases": [
+    "Parivrtta Trikonasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Revolved Chair",
+   "aliases": [
+    "Parivrtta Utkatasana",
+    "Twisted chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Head-to-Knee",
+   "aliases": [
+    "Janu Sirsasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Supine Twist",
+   "aliases": [
+    "Reclined Twist",
+    "Supta Matsyendrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reclining Bound Angle",
+   "aliases": [
+    "Supta Baddha Konasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Four-Limbed Staff",
+   "aliases": [
+    "Chaturanga",
+    "Chaturanga Dandasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Dolphin Pose",
+    "Ardha Pincha Mayurasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forearm Stand",
+   "aliases": [
+    "Pincha Mayurasana",
+    "Feathered Peacock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Side Crow",
+   "aliases": [
+    "Parsva Bakasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eight-Angle",
+   "aliases": [
+    "Astavakrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying Pigeon",
+   "aliases": [
+    "Eka Pada Galavasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compass",
+   "aliases": [
+    "Compass Pose",
+    "Parivrtta Surya Yantrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bird of Paradise",
+   "aliases": [
+    "Svarga Dvijasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King Pigeon",
+   "aliases": [
+    "One-Legged King Pigeon",
+    "Rajakapotasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild Thing",
+   "aliases": [
+    "Camatkarasana",
+    "Flip Dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monkey Pose",
+   "aliases": [
+    "Splits",
+    "Hanumanasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion Pose",
+   "aliases": [
+    "Lion",
+    "Simhasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Tortoise Pose",
+    "Kurmasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire Log",
+   "aliases": [
+    "Double Pigeon",
+    "Agnistambhasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noose",
+   "aliases": [
+    "Pasasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Upward Plank",
+   "aliases": [
+    "Reverse Plank",
+    "Purvottanasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Extended Hand-to-Big-Toe",
+   "aliases": [
+    "Hand to Big Toe",
+    "Utthita Hasta Padangusthasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reclining Hand-to-Big-Toe",
+   "aliases": [
+    "Supta Padangusthasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Standing Split",
+   "aliases": [
+    "Urdhva Prasarita Eka Padasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sage Pose",
+   "aliases": [
+    "Marichyasana",
+    "Marichi's pose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Embryo",
+   "aliases": [
+    "Garbha Pindasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ear Pressure",
+   "aliases": [
+    "Karnapidasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbit Pose",
+    "Sasangasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accomplished Pose",
+   "aliases": [
+    "Siddhasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Auspicious Pose",
+   "aliases": [
+    "Svastikasana",
+    "Swastikasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Mermaid Pose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puppy",
+   "aliases": [
+    "Puppy Pose",
+    "Extended Puppy",
+    "Uttana Shishosana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Three-Legged Dog",
+   "aliases": [
+    "Eka Pada Adho Mukha Svanasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goddess",
+   "aliases": [
+    "Goddess Pose",
+    "Utkata Konasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humble Warrior",
+   "aliases": [
+    "Baddha Virabhadrasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thread the Needle",
+   "tier": 3
+  },
+  {
+   "answer": "Archer",
+   "aliases": [
+    "Akarna Dhanurasana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kukkutasana",
+   "aliases": [
+    "Rooster",
+    "Cockerel"
+   ],
+   "tier": 6,
+   "lore": "The rooster pose threads both arms through the legs of a lotus and lifts the body off the floor on the palms alone."
+  },
+  {
+   "answer": "Yoganidrasana",
+   "aliases": [
+    "Yogic Sleep Pose"
+   ],
+   "tier": 6,
+   "lore": "Both feet are tucked behind the head while lying on the back. Its name means the pose of yogic sleep."
+  },
+  {
+   "answer": "Parivrtta Parsvakonasana",
+   "tier": 4,
+   "aliases": [
+    "Revolved Side Angle"
+   ]
+  },
+  {
+   "answer": "Ardha Uttanasana",
+   "tier": 4,
+   "aliases": [
+    "Halfway lift"
+   ]
+  },
+  {
+   "answer": "Urdhva Hastasana",
+   "tier": 4,
+   "aliases": [
+    "Upward Salute"
+   ]
+  },
+  {
+   "answer": "Eka Pada Koundinyasana",
+   "tier": 4
+  },
+  {
+   "answer": "Bhujapidasana",
+   "tier": 4
+  },
+  {
+   "answer": "Uttana Padasana",
+   "tier": 4
+  },
+  {
+   "answer": "Jathara Parivartanasana",
+   "tier": 4
+  },
+  {
+   "answer": "Ardha Chandra Chapasana",
+   "tier": 4,
+   "aliases": [
+    "Sugarcane pose"
+   ]
+  },
+  {
+   "answer": "Anahatasana",
+   "tier": 4
+  },
+  {
+   "answer": "Salamba Kapotasana",
+   "tier": 4
+  },
+  {
+   "answer": "Tolasana",
+   "tier": 4,
+   "aliases": [
+    "Scale pose"
+   ]
+  },
+  {
+   "answer": "Lolasana",
+   "tier": 4
+  },
+  {
+   "answer": "Chandra Namaskar",
+   "tier": 4,
+   "aliases": [
+    "Moon salutation"
+   ]
+  },
+  {
+   "answer": "Tabletop",
+   "tier": 4,
+   "aliases": [
+    "Table pose"
+   ]
+  },
+  {
+   "answer": "Bird dog",
+   "tier": 4
+  },
+  {
+   "answer": "Knees to chest",
+   "tier": 4,
+   "aliases": [
+    "Apanasana"
+   ]
+  },
+  {
+   "answer": "Wind-relieving pose",
+   "tier": 4,
+   "aliases": [
+    "Pavanamuktasana"
+   ]
+  },
+  {
+   "answer": "Revolved Head-to-Knee",
+   "tier": 4
+  },
+  {
+   "answer": "Visvamitrasana",
+   "tier": 4
+  },
+  {
+   "answer": "Koundinyasana",
+   "tier": 4
+  },
+  {
+   "answer": "Bhairavasana",
+   "tier": 4
+  },
+  {
+   "answer": "Durvasasana",
+   "tier": 4
+  },
+  {
+   "answer": "Kala Bhairavasana",
+   "tier": 4
+  },
+  {
+   "answer": "Padangusthasana",
+   "tier": 4,
+   "aliases": [
+    "Big toe pose"
+   ]
+  },
+  {
+   "answer": "Padahastasana",
+   "tier": 4,
+   "aliases": [
+    "Hand under foot"
+   ]
+  },
+  {
+   "answer": "Exalted Warrior",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Yoga",
+   "aliases": [
+    "Asana",
+    "Pose",
+    "Stretch",
+    "Namaste",
+    "Om",
+    "Pilates",
+    "Hot yoga",
+    "Bikram",
+    "Vinyasa",
+    "Hatha",
+    "Ashtanga",
+    "Pranayama"
+   ],
+   "reason": "A style or a word, not a pose. Which pose?"
+  }
+ ],
+ "section": "Muscles"
+}

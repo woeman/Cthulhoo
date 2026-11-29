@@ -1,0 +1,50 @@
+id: accounting-percentages
+text: Name something that is often measured or shown as a percentage.
+flavor: Battery: four per cent. Oxygen: four per cent. Hope: the deep does not measure hope.
+rules: Any everyday or technical quantity that is commonly given as a percentage.
+section: Concepts
+---
+1 Battery | Phone battery | Battery life | Charge | Battery level
+1 Test scores | Marks | Grades | Exam results | Test results | Scores
+1 Interest rate | Interest | Interest rates | Mortgage rate | Home loan rate
+1 Discounts | Sales | Percent off | 50% off | Sale | Discount
+1 Chance of rain | Rain | Rain chance | Weather forecast | Probability
+1 Tax | GST | Income tax | Tax rate
+2 Alcohol | Alcohol content | Alcohol percentage | ABV | Wine | Beer | Spirits
+2 Humidity | Relative humidity
+2 Body fat | Body fat percentage
+2 Milk fat | Fat content | Full cream milk | Light milk | Percentage of fat
+2 Unemployment | Unemployment rate | Jobless rate
+2 Inflation | Inflation rate | Price rises | CPI
+2 Download | Downloading | Loading | Progress bar | Installing | Upload | Update
+2 Votes | Polls | Election results | Opinion polls | Approval rating | Swing
+2 Cocoa | Dark chocolate | Cocoa content | 70% chocolate
+2 Juice | Fruit juice | Real fruit | Percentage of fruit
+2 Profit margin | Margin | Profit | Mark-up | Return | Growth | Share price change
+2 Commission | Tip | Tips | Service charge | Agent's fee
+2 Attendance | School attendance
+2 Ingredients | Australian ingredients | Australian made | Made in Australia from local ingredients
+2 Accuracy | Shooting percentage | Goal accuracy | Free throw percentage | Win percentage | Batting average
+2 Possession | Ball possession | Territory | Completion rate
+2 Super | Superannuation | Super guarantee
+2 Population | Population growth | Birth rate | Death rate | Literacy rate
+2 Effort | 110% | Hundred and ten percent | Give 100%
+2 Storage | Disk space | Storage space | Phone storage | Memory used | CPU usage
+2 Brightness | Volume | Screen brightness
+2 Opacity | Transparency | Zoom | Zoom level
+2 Tread | Tyre wear | Fuel | Fuel tank
+2 Oxygen | Oxygen saturation | Blood oxygen
+2 Cotton | Fabric content | Wool | Polyester | 100% cotton
+2 Water | Body water | Water in your body | Earth covered by water
+2 Cloud cover | UV | Pollen
+2 Survival rate | Success rate | Pass rate | Vaccination rate
+2 Deposit | House deposit | 20% deposit
+2 Approval | Ratings | Rotten Tomatoes | Reviews | Match percentage
+2 Completion | Game completion | 100% completion
+2 Efficiency | Solar panel efficiency
+2 Cashback | Rewards | Points
+3 Gross margin | Net margin | Return on investment | ROI | Yield | Dividend yield
+3 Hit rate | Click-through rate | CTR | Conversion rate | Open rate
+3 Loan to value ratio | LVR
+6 ATAR | Percentile | Percentile rank :: An ATAR isn't a mark out of 100: it's a rank, showing the percentage of students your age you did better than.
+x Number | Numbers | Maths | Fractions | Decimals :: Name the thing being measured.

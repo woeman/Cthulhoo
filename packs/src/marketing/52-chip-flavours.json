@@ -1,0 +1,485 @@
+{
+ "id": "marketing-chip-flavours",
+ "text": "Name a flavour of potato chips (crisps).",
+ "category": "food",
+ "flavor": "The crinkle of a packet opening in the dark. Every flavour on the shelf, and one that tastes of brine.",
+ "rules": "Any flavour that packet potato chips or crisps have been sold in, in Australia or anywhere else.",
+ "answers": [
+  {
+   "answer": "Salt and vinegar",
+   "aliases": [
+    "Salt n vinegar",
+    "Vinegar",
+    "Salt and vinager",
+    "Sea salt and vinegar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chicken chips",
+    "Roast chicken",
+    "Barbecue chicken",
+    "Chicken salt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plain",
+   "aliases": [
+    "Original",
+    "Lightly salted",
+    "Salted",
+    "Ready salted",
+    "Sea salt",
+    "Salt",
+    "Natural"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Bar-b-que",
+    "Barbeque",
+    "Smoky barbecue",
+    "Smokey BBQ",
+    "Barbecue flavour"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sour cream and chives",
+   "aliases": [
+    "Sour cream and chive"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sour cream and onion",
+   "aliases": [
+    "Cream and onion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese and onion",
+   "aliases": [
+    "Cheese n onion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salt and pepper",
+   "aliases": [
+    "Sea salt and pepper",
+    "Sea salt and cracked pepper",
+    "Cracked pepper",
+    "Sea salt and black pepper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheddar",
+    "Cheesy",
+    "Cheddar cheese",
+    "Tasty cheese"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honey soy chicken",
+   "aliases": [
+    "Honey soy",
+    "Honey soy chicken flavour"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweet chilli",
+   "aliases": [
+    "Sweet chili",
+    "Thai sweet chilli",
+    "Sweet chilli and sour cream",
+    "Thai sweet chilli and sour cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chilli",
+   "aliases": [
+    "Chili",
+    "Hot chilli",
+    "Spicy",
+    "Hot and spicy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea salt and balsamic vinegar",
+   "aliases": [
+    "Balsamic",
+    "Balsamic vinegar",
+    "Sea salt and balsamic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prawn cocktail",
+   "aliases": [
+    "Prawn",
+    "Shrimp cocktail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoky bacon",
+   "aliases": [
+    "Bacon",
+    "Smokey bacon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roast beef and mustard",
+   "aliases": [
+    "Beef and mustard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beef",
+   "aliases": [
+    "Roast beef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beef and onion",
+   "tier": 2
+  },
+  {
+   "answer": "Pickled onion",
+   "tier": 2
+  },
+  {
+   "answer": "Worcestershire sauce",
+   "aliases": [
+    "Worcester sauce",
+    "Worcestershire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tomato sauce",
+   "aliases": [
+    "Ketchup",
+    "Tomato",
+    "Tomato ketchup",
+    "Ketchup chips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sour cream",
+   "aliases": [
+    "Sour cream and herbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jalapeño",
+   "aliases": [
+    "Jalapeño cheddar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lime and black pepper",
+   "aliases": [
+    "Lime and pepper",
+    "Lime and cracked pepper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chilli and lime",
+   "aliases": [
+    "Lime and chilli",
+    "Chili lime",
+    "Chilli lime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Roasted garlic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gravy",
+   "aliases": [
+    "Roast gravy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steak and onion",
+   "tier": 2
+  },
+  {
+   "answer": "Lamb and mint",
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "tier": 2
+  },
+  {
+   "answer": "Cheeseburger",
+   "aliases": [
+    "Burger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Truffle",
+   "aliases": [
+    "Truffle and sea salt",
+    "Black truffle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea salt and rosemary",
+   "aliases": [
+    "Rosemary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sriracha",
+   "tier": 2
+  },
+  {
+   "answer": "Peri peri",
+   "aliases": [
+    "Piri piri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buffalo wings",
+   "aliases": [
+    "Buffalo",
+    "Hot wings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ranch",
+   "tier": 2
+  },
+  {
+   "answer": "Dill pickle",
+   "aliases": [
+    "Pickle",
+    "Dill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey mustard",
+   "aliases": [
+    "Mustard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 2
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Nori"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tom yum",
+   "aliases": [
+    "Tom yam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vegemite",
+   "tier": 2
+  },
+  {
+   "answer": "Paprika",
+   "tier": 2
+  },
+  {
+   "answer": "All dressed",
+   "tier": 2
+  },
+  {
+   "answer": "Magic masala",
+   "aliases": [
+    "Masala"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmite",
+   "tier": 2
+  },
+  {
+   "answer": "Malt vinegar",
+   "aliases": [
+    "Sea salt and malt vinegar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Habanero",
+   "tier": 3
+  },
+  {
+   "answer": "Chipotle",
+   "tier": 3
+  },
+  {
+   "answer": "Lime",
+   "aliases": [
+    "Zesty lime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haggis and black pepper",
+   "aliases": [
+    "Haggis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pigs in blankets",
+   "tier": 3
+  },
+  {
+   "answer": "Brussels sprouts",
+   "aliases": [
+    "Brussels sprout",
+    "Sprouts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Builder's breakfast",
+   "tier": 3
+  },
+  {
+   "answer": "Cheese and Branston pickle",
+   "aliases": [
+    "Branston pickle",
+    "Cheese and pickle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken tikka masala",
+   "aliases": [
+    "Tikka masala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cappuccino",
+   "tier": 3
+  },
+  {
+   "answer": "Cucumber",
+   "tier": 3
+  },
+  {
+   "answer": "Old Bay",
+   "aliases": [
+    "Crab spice",
+    "Crab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salted egg",
+   "aliases": [
+    "Salted egg yolk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biscuits and gravy",
+   "tier": 3
+  },
+  {
+   "answer": "Honey butter",
+   "tier": 3
+  },
+  {
+   "answer": "Mentaiko",
+   "aliases": [
+    "Cod roe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consommé",
+   "tier": 3
+  },
+  {
+   "answer": "Poutine",
+   "tier": 3
+  },
+  {
+   "answer": "Cajun squirrel",
+   "tier": 6,
+   "lore": "A flavour put forward by the public in a 2008 Walkers competition in Britain. The chips contained no squirrel."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Crisps",
+    "Potato",
+    "Flavour",
+    "Flavours"
+   ],
+   "reason": "Which flavour? The deep wants a taste."
+  },
+  {
+   "answer": "Smith's",
+   "aliases": [
+    "Doritos",
+    "Pringles",
+    "Kettle",
+    "Red Rock Deli",
+    "Thins",
+    "Lay's",
+    "Walkers",
+    "Burger Rings",
+    "Twisties"
+   ],
+   "reason": "A brand, not a flavour. Which flavour?"
+  }
+ ],
+ "section": "Brands"
+}

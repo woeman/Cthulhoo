@@ -1,0 +1,877 @@
+{
+ "id": "chemistry-simple-machines",
+ "text": "Name a simple machine, or an everyday thing that works as one.",
+ "category": "science",
+ "flavor": "Push here, pull there, and the heavy thing rises. Something heavier still rests on the seafloor.",
+ "rules": "One of the six classic simple machines, or a common object that works mainly as a lever, wheel and axle, pulley, inclined plane, wedge or screw.",
+ "answers": [
+  {
+   "answer": "Lever",
+   "aliases": [
+    "Levers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pulley",
+   "aliases": [
+    "Pulleys",
+    "Block and tackle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wheel and axle",
+   "aliases": [
+    "Wheel",
+    "Axle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inclined plane",
+   "aliases": [
+    "Ramp",
+    "Slope",
+    "Incline"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wedge",
+   "aliases": [
+    "Wedges"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Screw",
+   "aliases": [
+    "Screws"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seesaw",
+   "aliases": [
+    "Teeter-totter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scissors",
+   "aliases": [
+    "Pair of scissors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crowbar",
+   "aliases": [
+    "Pry bar",
+    "Jemmy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow",
+   "aliases": [
+    "Barrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammer claw",
+   "aliases": [
+    "Claw hammer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottle opener",
+   "tier": 2
+  },
+  {
+   "answer": "Can opener",
+   "aliases": [
+    "Tin opener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pliers",
+   "tier": 2
+  },
+  {
+   "answer": "Nutcracker",
+   "tier": 2
+  },
+  {
+   "answer": "Tongs",
+   "aliases": [
+    "Kitchen tongs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tweezers",
+   "tier": 2
+  },
+  {
+   "answer": "Stapler",
+   "tier": 3
+  },
+  {
+   "answer": "Shovel",
+   "aliases": [
+    "Spade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Broom",
+   "tier": 3
+  },
+  {
+   "answer": "Fishing rod",
+   "tier": 3
+  },
+  {
+   "answer": "Oar",
+   "aliases": [
+    "Oars",
+    "Paddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket bat",
+   "aliases": [
+    "Bat",
+    "Baseball bat",
+    "Tennis racquet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arm",
+   "aliases": [
+    "Forearm",
+    "Elbow",
+    "Jaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nail clippers",
+   "tier": 2
+  },
+  {
+   "answer": "Wrench",
+   "aliases": [
+    "Spanner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Screwdriver",
+   "tier": 2
+  },
+  {
+   "answer": "Doorknob",
+   "aliases": [
+    "Door handle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steering wheel",
+   "tier": 2
+  },
+  {
+   "answer": "Tap",
+   "aliases": [
+    "Faucet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rolling pin",
+   "tier": 3
+  },
+  {
+   "answer": "Bicycle",
+   "aliases": [
+    "Bike pedals",
+    "Pedal",
+    "Crank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gears",
+   "aliases": [
+    "Gear",
+    "Cog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferris wheel",
+   "tier": 3
+  },
+  {
+   "answer": "Flagpole",
+   "tier": 2
+  },
+  {
+   "answer": "Crane",
+   "tier": 2
+  },
+  {
+   "answer": "Well",
+   "aliases": [
+    "Wishing well",
+    "Windlass",
+    "Winch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Elevator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blinds",
+   "aliases": [
+    "Window blind",
+    "Curtain pulley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Knives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Axe",
+   "aliases": [
+    "Hatchet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chisel",
+   "tier": 2
+  },
+  {
+   "answer": "Doorstop",
+   "aliases": [
+    "Door wedge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nail",
+   "tier": 2
+  },
+  {
+   "answer": "Zip",
+   "aliases": [
+    "Zipper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teeth",
+   "aliases": [
+    "Incisors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plough",
+   "aliases": [
+    "Plow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stairs",
+   "aliases": [
+    "Staircase",
+    "Steps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheelchair ramp",
+   "tier": 2
+  },
+  {
+   "answer": "Slide",
+   "aliases": [
+    "Playground slide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Road up a mountain",
+   "aliases": [
+    "Switchback",
+    "Zigzag road"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bolt",
+   "aliases": [
+    "Nut and bolt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jar lid",
+   "aliases": [
+    "Bottle cap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First-class lever",
+   "aliases": [
+    "Class 1 lever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second-class lever",
+   "aliases": [
+    "Class 2 lever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Third-class lever",
+   "aliases": [
+    "Class 3 lever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fulcrum",
+   "aliases": [
+    "Pivot"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The pivot point of a lever, not a machine itself. Close enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Fixed pulley",
+   "tier": 3
+  },
+  {
+   "answer": "Movable pulley",
+   "aliases": [
+    "Moveable pulley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compound pulley",
+   "tier": 3
+  },
+  {
+   "answer": "Compound machine",
+   "tier": 3
+  },
+  {
+   "answer": "Archimedes screw",
+   "aliases": [
+    "Archimedean screw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corkscrew",
+   "tier": 3
+  },
+  {
+   "answer": "Car jack",
+   "aliases": [
+    "Screw jack",
+    "Jack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vice",
+   "aliases": [
+    "Vise",
+    "Clamp",
+    "G-clamp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drill bit",
+   "aliases": [
+    "Drill",
+    "Auger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiral staircase",
+   "tier": 3
+  },
+  {
+   "answer": "Piano stool",
+   "aliases": [
+    "Office chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garlic press",
+   "tier": 3
+  },
+  {
+   "answer": "Stapler remover",
+   "aliases": [
+    "Staple remover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hole punch",
+   "tier": 3
+  },
+  {
+   "answer": "Paper guillotine",
+   "aliases": [
+    "Guillotine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Secateurs",
+   "aliases": [
+    "Pruning shears",
+    "Shears"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolt cutters",
+   "tier": 3
+  },
+  {
+   "answer": "Wire strippers",
+   "tier": 3
+  },
+  {
+   "answer": "Wire cutters",
+   "tier": 3
+  },
+  {
+   "answer": "Pizza cutter",
+   "tier": 3
+  },
+  {
+   "answer": "Potato peeler",
+   "aliases": [
+    "Peeler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grater",
+   "tier": 3
+  },
+  {
+   "answer": "Fork",
+   "aliases": [
+    "Spoon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chopsticks",
+   "tier": 3
+  },
+  {
+   "answer": "Hockey stick",
+   "aliases": [
+    "Golf club"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catapult",
+   "aliases": [
+    "Trebuchet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaduf",
+   "aliases": [
+    "Shadoof"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wheel of a car",
+   "aliases": [
+    "Car wheel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skateboard",
+   "aliases": [
+    "Scooter",
+    "Roller skates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trolley",
+   "aliases": [
+    "Shopping trolley",
+    "Wagon",
+    "Cart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rolling suitcase",
+   "aliases": [
+    "Wheelie bin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pencil sharpener",
+   "tier": 3
+  },
+  {
+   "answer": "Egg beater",
+   "aliases": [
+    "Whisk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salad spinner",
+   "tier": 3
+  },
+  {
+   "answer": "Pepper grinder",
+   "aliases": [
+    "Pepper mill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hand drill",
+   "aliases": [
+    "Brace and bit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Windmill",
+   "tier": 3
+  },
+  {
+   "answer": "Water wheel",
+   "tier": 3
+  },
+  {
+   "answer": "Capstan",
+   "tier": 3
+  },
+  {
+   "answer": "Rake",
+   "tier": 3
+  },
+  {
+   "answer": "Hoe",
+   "tier": 3
+  },
+  {
+   "answer": "Pick",
+   "aliases": [
+    "Pickaxe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Splitting maul",
+   "aliases": [
+    "Maul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hand plane",
+   "aliases": [
+    "Wood plane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saw",
+   "aliases": [
+    "Saw teeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arrowhead",
+   "aliases": [
+    "Spear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice axe",
+   "tier": 3
+  },
+  {
+   "answer": "Bulldozer blade",
+   "aliases": [
+    "Snowplough",
+    "Snowplow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ship's bow",
+   "aliases": [
+    "Bow of a ship",
+    "Prow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boat ramp",
+   "tier": 3
+  },
+  {
+   "answer": "Loading ramp",
+   "aliases": [
+    "Truck ramp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skate ramp",
+   "aliases": [
+    "Half-pipe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski jump",
+   "tier": 3
+  },
+  {
+   "answer": "Funnel",
+   "tier": 3
+  },
+  {
+   "answer": "Tyre lever",
+   "aliases": [
+    "Tire lever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paint can opener",
+   "tier": 3
+  },
+  {
+   "answer": "Hand truck",
+   "aliases": [
+    "Dolly",
+    "Sack truck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toilet flush lever",
+   "aliases": [
+    "Toilet handle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Car pedal",
+   "aliases": [
+    "Brake pedal",
+    "Accelerator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gearstick",
+   "aliases": [
+    "Gear lever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joystick",
+   "tier": 3
+  },
+  {
+   "answer": "Light switch",
+   "tier": 3
+  },
+  {
+   "answer": "Mousetrap",
+   "tier": 3
+  },
+  {
+   "answer": "Mortar and pestle",
+   "aliases": [
+    "Pestle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemon squeezer",
+   "tier": 3
+  },
+  {
+   "answer": "Ice tongs",
+   "tier": 3
+  },
+  {
+   "answer": "Bow and arrow",
+   "aliases": [
+    "Bow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Screw cap",
+   "aliases": [
+    "Screw-top lid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lightbulb base",
+   "aliases": [
+    "Bulb thread"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wood screw",
+   "tier": 3
+  },
+  {
+   "answer": "Differential pulley",
+   "aliases": [
+    "Chain hoist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spanish burton",
+   "tier": 4
+  },
+  {
+   "answer": "Bell crank",
+   "tier": 4
+  },
+  {
+   "answer": "Cam",
+   "tier": 4
+  },
+  {
+   "answer": "Ratchet",
+   "tier": 4
+  },
+  {
+   "answer": "Treadwheel",
+   "aliases": [
+    "Treadwheel crane"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Persian wheel",
+   "aliases": [
+    "Saqiyah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Noria",
+   "tier": 4
+  },
+  {
+   "answer": "Screw press",
+   "aliases": [
+    "Wine press",
+    "Olive press"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Archimedes' claw",
+   "aliases": [
+    "Claw of Archimedes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crank handle",
+   "tier": 4
+  },
+  {
+   "answer": "Polyspaston",
+   "tier": 6,
+   "lore": "A Roman crane worked by several men, whose many-pulley design let it lift loads of about three tonnes for temples and columns."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Machine",
+   "aliases": [
+    "Engine",
+    "Motor",
+    "Robot",
+    "Computer",
+    "Car"
+   ],
+   "reason": "A complicated machine with many parts. Which simple one?"
+  },
+  {
+   "answer": "Electricity",
+   "aliases": [
+    "Battery",
+    "Magnet",
+    "Spring"
+   ],
+   "reason": "Not one of the simple machines. Which one does the lifting?"
+  }
+ ],
+ "section": "Starters"
+}
