@@ -10,7 +10,12 @@
    "aliases": [
     "Alfa",
     "Alpher",
-    "Alfer"
+    "Alfer",
+    "Capital alpha",
+    "Uppercase alpha",
+    "Lowercase alpha",
+    "Small alpha",
+    "Alpha symbol"
    ],
    "tier": 1,
    "lore": "The first, paired with the last: 'I am the Alpha and the Omega,' says the Book of Revelation.",
@@ -30,7 +35,12 @@
     "Vita",
     "Beater",
     "Bayta",
-    "Beeta"
+    "Beeta",
+    "Capital beta",
+    "Uppercase beta",
+    "Lowercase beta",
+    "Small beta",
+    "Beta symbol"
    ],
    "tier": 1,
    "lenient": [
@@ -47,7 +57,13 @@
    "aliases": [
     "Gama",
     "Ghamma",
-    "Ghama"
+    "Ghama",
+    "Gammer",
+    "Capital gamma",
+    "Uppercase gamma",
+    "Lowercase gamma",
+    "Small gamma",
+    "Gamma symbol"
    ],
    "tier": 1
   },
@@ -55,7 +71,12 @@
    "answer": "Delta",
    "aliases": [
     "Dhelta",
-    "Delter"
+    "Delter",
+    "Capital delta",
+    "Uppercase delta",
+    "Lowercase delta",
+    "Small delta",
+    "Delta symbol"
    ],
    "tier": 1,
    "lore": "Its triangle gave its name to river deltas, starting with the Nile's.",
@@ -71,7 +92,14 @@
   {
    "answer": "Omega",
    "aliases": [
-    "Omeger"
+    "Omeger",
+    "Capital omega",
+    "Uppercase omega",
+    "Lowercase omega",
+    "Small omega",
+    "Omega symbol",
+    "Big omega",
+    "Little omega"
    ],
    "tier": 1,
    "lore": "Means 'great O'. Its little sister is Omicron.",
@@ -89,7 +117,12 @@
    "aliases": [
     "Pie",
     "Pye",
-    "Py"
+    "Py",
+    "Capital pi",
+    "Uppercase pi",
+    "Lowercase pi",
+    "Small pi",
+    "Pi symbol"
    ],
    "tier": 1,
    "lore": "Its digits have been worked out into the hundreds of trillions, and they never fall into a pattern.",
@@ -108,7 +141,12 @@
    "aliases": [
     "Final Sigma",
     "Lunate sigma",
-    "Sigmer"
+    "Sigmer",
+    "Capital sigma",
+    "Uppercase sigma",
+    "Lowercase sigma",
+    "Small sigma",
+    "Sigma symbol"
    ],
    "tier": 2,
    "lore": "It has two lower-case forms: one for the end of a word, and one for everywhere else.",
@@ -127,7 +165,12 @@
     "Thita",
     "Thayta",
     "Theter",
-    "Theeta"
+    "Theeta",
+    "Capital theta",
+    "Uppercase theta",
+    "Lowercase theta",
+    "Small theta",
+    "Theta symbol"
    ],
    "tier": 2,
    "lore": "The Greeks marked the names of the dead with it, for thanatos, death.",
@@ -147,7 +190,12 @@
     "Lamda",
     "Lamvda",
     "Lamder",
-    "Lambder"
+    "Lambder",
+    "Capital lambda",
+    "Uppercase lambda",
+    "Lowercase lambda",
+    "Small lambda",
+    "Lambda symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -162,6 +210,13 @@
   },
   {
    "answer": "Epsilon",
+   "aliases": [
+    "Capital epsilon",
+    "Uppercase epsilon",
+    "Lowercase epsilon",
+    "Small epsilon",
+    "Epsilon symbol"
+   ],
    "tier": 2
   },
   {
@@ -170,7 +225,12 @@
     "Zita",
     "Zeter",
     "Zayta",
-    "Zeeta"
+    "Zeeta",
+    "Capital zeta",
+    "Uppercase zeta",
+    "Lowercase zeta",
+    "Small zeta",
+    "Zeta symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -187,7 +247,13 @@
    "aliases": [
     "Kapa",
     "Cappa",
-    "Capa"
+    "Capa",
+    "Kapper",
+    "Capital kappa",
+    "Uppercase kappa",
+    "Lowercase kappa",
+    "Small kappa",
+    "Kappa symbol"
    ],
    "tier": 2
   },
@@ -199,7 +265,12 @@
     "Fie",
     "Fy",
     "Phy",
-    "Fee"
+    "Fee",
+    "Capital phi",
+    "Uppercase phi",
+    "Lowercase phi",
+    "Small phi",
+    "Phi symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -221,7 +292,12 @@
     "Sai",
     "Sy",
     "Psai",
-    "Sigh"
+    "Sigh",
+    "Capital psi",
+    "Uppercase psi",
+    "Lowercase psi",
+    "Small psi",
+    "Psi symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -242,7 +318,12 @@
     "Myu",
     "Moo",
     "Mue",
-    "Miu"
+    "Miu",
+    "Capital mu",
+    "Uppercase mu",
+    "Lowercase mu",
+    "Small mu",
+    "Mu symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -269,7 +350,13 @@
     "Khee",
     "Ky",
     "Kye",
-    "Chy"
+    "Chy",
+    "Ki",
+    "Capital chi",
+    "Uppercase chi",
+    "Lowercase chi",
+    "Small chi",
+    "Chi symbol"
    ],
    "tier": 2,
    "lore": "Its X shape is why Christmas can be written Xmas, from Christos.",
@@ -289,7 +376,12 @@
     "Taw",
     "Tow",
     "Tor",
-    "Tao"
+    "Tao",
+    "Capital tau",
+    "Uppercase tau",
+    "Lowercase tau",
+    "Small tau",
+    "Tau symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -308,7 +400,12 @@
     "Ro",
     "Roe",
     "Row",
-    "Roh"
+    "Roh",
+    "Capital rho",
+    "Uppercase rho",
+    "Lowercase rho",
+    "Small rho",
+    "Rho symbol"
    ],
    "tier": 2,
    "lenient": [
@@ -334,7 +431,12 @@
     "Yiota",
     "Jota",
     "Eyeota",
-    "Ayota"
+    "Ayota",
+    "Capital iota",
+    "Uppercase iota",
+    "Lowercase iota",
+    "Small iota",
+    "Iota symbol"
    ],
    "tier": 3,
    "lore": "The smallest letter, which gave us 'not one iota'."
@@ -344,7 +446,12 @@
    "aliases": [
     "Ita",
     "Ayta",
-    "Eeta"
+    "Eeta",
+    "Capital eta",
+    "Uppercase eta",
+    "Lowercase eta",
+    "Small eta",
+    "Eta symbol"
    ],
    "tier": 3
   },
@@ -356,7 +463,12 @@
     "New",
     "Nyu",
     "Noo",
-    "Niu"
+    "Niu",
+    "Capital nu",
+    "Uppercase nu",
+    "Lowercase nu",
+    "Small nu",
+    "Nu symbol"
    ],
    "tier": 3,
    "lenient": [
@@ -378,14 +490,25 @@
     "Zai",
     "Zy",
     "Ksai",
-    "Xee"
+    "Xee",
+    "Zye",
+    "Capital xi",
+    "Uppercase xi",
+    "Lowercase xi",
+    "Small xi",
+    "Xi symbol"
    ],
    "tier": 3
   },
   {
    "answer": "Omicron",
    "aliases": [
-    "Omikron"
+    "Omikron",
+    "Capital omicron",
+    "Uppercase omicron",
+    "Lowercase omicron",
+    "Small omicron",
+    "Omicron symbol"
    ],
    "tier": 3,
    "lore": "Means 'little O'. Its big sister is Omega."
@@ -395,7 +518,12 @@
    "aliases": [
     "Ypsilon",
     "Ipsilon",
-    "Oopsilon"
+    "Oopsilon",
+    "Capital upsilon",
+    "Uppercase upsilon",
+    "Lowercase upsilon",
+    "Small upsilon",
+    "Upsilon symbol"
    ],
    "tier": 3
   },
@@ -428,6 +556,11 @@
   {
    "answer": "Sho",
    "tier": 5
+  },
+  {
+   "answer": "Yot",
+   "tier": 5,
+   "lore": "A Greek letter borrowed from the Latin J, used to write the y sound in Greek dialects."
   },
   {
    "answer": "San",
@@ -515,9 +648,17 @@
    "answer": "Alpha and Omega",
    "aliases": [
     "Alpha Omega",
-    "Alpha to Omega"
+    "Alpha to Omega",
+    "Alpha Beta"
    ],
    "reason": "That is two letters. One at a time."
+  },
+  {
+   "answer": "Alphabet",
+   "aliases": [
+    "Alphabets"
+   ],
+   "reason": "That's all twenty-four at once. Name one letter."
   }
  ],
  "section": "Languages",

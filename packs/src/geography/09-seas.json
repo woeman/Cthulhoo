@@ -361,7 +361,9 @@
     "Sea of Chinnereth",
     "Sea of Kinneret",
     "Yam Kinneret",
-    "Galilee"
+    "Galilee",
+    "Gennesaret",
+    "Lake Gennesaret"
    ],
    "tier": 3,
    "lenient": [
@@ -1489,7 +1491,8 @@
    "aliases": [
     "Antarctic Ocean",
     "Great Southern Ocean",
-    "Antarctic Sea"
+    "Antarctic Sea",
+    "Antarctic"
    ],
    "reason": "That is an ocean, not a sea."
   },
@@ -1510,7 +1513,17 @@
     "Hauraki Gulf",
     "Gulf of Oman",
     "Gulf of St Lawrence",
-    "Gulf St Vincent"
+    "Gulf St Vincent",
+    "Gulf of Finland",
+    "Gulf of Thailand",
+    "Gulf of Siam",
+    "Gulf of Aden",
+    "Gulf of Guinea",
+    "Gulf of Alaska",
+    "Gulf of Riga",
+    "Gulf of Aqaba",
+    "Gulf of Suez",
+    "Gulf of Tonkin"
    ],
    "reason": "A gulf, not a sea."
   },
@@ -1528,14 +1541,20 @@
     "Botany Bay",
     "Shark Bay",
     "Moreton Bay",
-    "Port Phillip"
+    "Port Phillip",
+    "Bay of Fundy",
+    "Bay of Plenty",
+    "Chesapeake Bay",
+    "Tokyo Bay",
+    "Bay of Naples"
    ],
    "reason": "A bay, not a sea."
   },
   {
    "answer": "English Channel",
    "aliases": [
-    "La Manche"
+    "La Manche",
+    "Channel"
    ],
    "reason": "A channel, not a sea."
   },
@@ -1594,7 +1613,18 @@
     "Cook Strait",
     "Foveaux Strait",
     "Strait of Malacca",
-    "Dardanelles"
+    "Dardanelles",
+    "Hellespont",
+    "Skagerrak",
+    "Bosphorus",
+    "Bosporus",
+    "Strait of Gibraltar",
+    "Strait of Hormuz",
+    "Bering Strait",
+    "Strait of Magellan",
+    "Taiwan Strait",
+    "Korea Strait",
+    "Strait of Dover"
    ],
    "reason": "A strait, not a sea."
   },
@@ -1617,24 +1647,62 @@
   {
    "answer": "Sea World",
    "reason": "A theme park on the Gold Coast, among other places. Not a sea."
+  },
+  {
+   "answer": "Narrow Sea",
+   "aliases": [
+    "Shivering Sea",
+    "Summer Sea",
+    "Sunset Sea",
+    "Sea of Dorne",
+    "Sea of Rhûn",
+    "Sunless Sea",
+    "Sea of Holes",
+    "Sea of Green",
+    "Sea of Science"
+   ],
+   "reason": "A sea from a story, on no real chart."
+  },
+  {
+   "answer": "Cerenerian Sea",
+   "reason": "A sea of Lovecraft's Dreamlands. The deep knows it well, but it is on no waking chart."
+  },
+  {
+   "answer": "Lake Superior",
+   "aliases": [
+    "Great Lakes",
+    "Lake Michigan",
+    "Lake Huron",
+    "Lake Erie",
+    "Lake Ontario",
+    "Lake Baikal",
+    "Loch Ness",
+    "Lake Victoria",
+    "Lake Titicaca",
+    "Lake Eyre",
+    "Kati Thanda",
+    "Lake Taupo",
+    "Lake Geneva",
+    "Lake Tahoe",
+    "Lake Burley Griffin",
+    "Lake Macquarie",
+    "Great Salt Lake"
+   ],
+   "reason": "Named a lake, not a sea. The seas that are really lakes count; the lakes don't."
+  },
+  {
+   "answer": "Great Barrier Reef",
+   "aliases": [
+    "Barrier Reef",
+    "Coral reef",
+    "Reef"
+   ],
+   "reason": "A reef, not a sea. The Coral Sea around it would have counted."
   }
  ],
  "decoys": [
-  "Lake Superior",
-  "Lake Victoria",
-  "Lake Baikal",
-  "Lake Titicaca",
-  "Great Salt Lake",
-  "Gulf of Aden",
-  "Gulf of Thailand",
-  "Gulf of Finland",
-  "Bay of Fundy",
-  "Strait of Gibraltar",
-  "Bosphorus",
   "Red River",
   "Black River",
-  "Coral Reef",
-  "Great Barrier Reef",
   "Sea of Sand",
   "Sea of Grass"
  ],

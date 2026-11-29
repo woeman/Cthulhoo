@@ -12,10 +12,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (4)
 
-- California — CA | Cali | Calif | Cal | Golden State | State of California
-- Texas — TX | Tex | Lone Star State | Tejas | State of Texas | Teksas
+- California — CA | Cali | Calif | Cal | Golden State | State of California | Southern California | SoCal | Northern California | NorCal
+- Texas — TX | Tex | Lone Star State | Tejas | State of Texas | Teksas | West Texas | East Texas | South Texas | North Texas | Central Texas
 - Florida — FL | Fla | Sunshine State | State of Florida | Florider
-- New York — NY | New York State | NYS | Empire State | Nueva York | State of New York
+- New York — NY | New York State | NYS | Empire State | Nueva York | State of New York | Upstate New York | Upstate NY | Western New York
 
 ### Tier 2: common (14)
 
@@ -78,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Missouri — MO | Show-Me State | Misuri | Mizouri | State of Missouri
 
-## Refused on purpose (27)
+## Refused on purpose (26)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -87,12 +87,21 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Guam — "A US territory in the Pacific, not a state."
 - US Virgin Islands | Virgin Islands — "A US territory, not a state."
 - American Samoa — "A US territory, not a state."
-- Northern Mariana Islands | Northern Marianas — "A US territory, not a state."
+- Northern Mariana Islands | Northern Marianas | Marianas | Mariana Islands | Saipan — "A US territory, not a state."
 - New England — "A region of six states, not a state."
-- New York City | NYC | The Big Apple | Manhattan | Brooklyn | Long Island — "A city, not a state. The state around it would have counted."
-- Los Angeles | Chicago | Boston | Las Vegas | Miami | Seattle | San Francisco | Dallas | Houston | Atlanta | Detroit | Denver | Nashville | New Orleans | Honolulu | Philadelphia | Hollywood | San Diego | Phoenix | Orlando | Memphis — "A city, not a state."
+- New York City | NYC | The Big Apple — "A city, not a state. The state around it would have counted."
+- Los Angeles | Chicago | Boston | Las Vegas | Miami | Seattle | San Francisco | Dallas | Houston | Atlanta | Detroit | Denver | Nashville | New Orleans | Honolulu | Philadelphia | Hollywood | San Diego | Phoenix | Orlando | Memphis | Austin | Portland | Philly | Pittsburgh | Salt Lake City | Baltimore | Cleveland | Cincinnati | St Louis | Minneapolis | Anchorage | Juneau | Sacramento | Albany | Key West | San Antonio | Charlotte | Columbus | Milwaukee | Tampa | Buffalo | Savannah | Boise | Tucson | Albuquerque | Santa Fe | Malibu | Beverly Hills — "A city, not a state."
 - USA | America | United States | United States of America | The States — "That is all fifty at once. Name one."
 - Canada | Mexico — "A neighbour, not a state."
 - New South Wales | NSW | Queensland | QLD | Victoria | Tasmania | South Australia | Western Australia | Northern Territory — "A state, but one of Australia's. Wrong federation."
-- The South | Deep South | Midwest | Dixie | Bible Belt | East Coast | West Coast | Pacific Northwest — "A region, not a state."
-- Refused without a reason (near misses of real answers): Ontario | Quebec | British Columbia | Alberta | Manitoba | Saskatchewan | Nova Scotia | Columbia | Kansas City | Jefferson | Sonora | Chihuahua | Baja California | Yukon
+- The South | Deep South | Midwest | Dixie | Bible Belt | East Coast | West Coast | Pacific Northwest | Appalachia | Southwest | Northeast | Southeast | Northwest | Great Plains | Rust Belt | Sun Belt | Silicon Valley | Bay Area | Cape Cod | Mid-Atlantic | Gulf Coast | Four Corners — "A region, not a state."
+- Kansas City — "A city, and most of it sits in a different state from its name. Either state would have counted."
+- Oklahoma City — "A city: the capital of the state you nearly named, which would have counted."
+- Iowa City — "A city. The state you nearly named would have counted."
+- Virginia Beach — "A city. The state it sits in would have counted."
+- Manhattan | Brooklyn | Queens | Bronx | Staten Island — "A borough of New York City, not a state. The state around it would have counted."
+- Long Island — "An island, not a state. It belongs to New York, which would have counted."
+- Samoa | Western Samoa — "An independent country. Its neighbour American Samoa is a US territory, but neither is a state."
+- Ontario | Quebec | British Columbia | Alberta | Manitoba | Saskatchewan | Nova Scotia | New Brunswick | Newfoundland | Prince Edward Island | Yukon | Nunavut — "A Canadian province, not a US state."
+- Baja California | Baja | Baja California Sur — "A state, but Mexico's. California is the one just over the border."
+- Refused without a reason (near misses of real answers): Columbia | Jefferson | Sonora | Chihuahua

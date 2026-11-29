@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weddell Sea — Weddell | King George IV Sea
 - Ross Sea — Ross
 - Aral Sea — Aral
-- Sea of Galilee — Lake of Galilee | Kinneret | Lake Tiberias | Galilee Sea | Sea of Tiberias | Sea of Gennesaret | Lake Kinneret | Lake of Gennesaret | Lake Galilee | Sea of Chinnereth | Sea of Kinneret | Yam Kinneret | Galilee
+- Sea of Galilee — Lake of Galilee | Kinneret | Lake Tiberias | Galilee Sea | Sea of Tiberias | Sea of Gennesaret | Lake Kinneret | Lake of Gennesaret | Lake Galilee | Sea of Chinnereth | Sea of Kinneret | Yam Kinneret | Galilee | Gennesaret | Lake Gennesaret
 - Sea of Marmara — Marmara Sea | Marmara | Propontis | Sea of Marmora | Marmora | Marmara Denizi
 - Andaman Sea — Andaman | Burma Sea
 - Java Sea — Java
@@ -186,7 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea of Crises — Mare Crisium | Crises Sea
 - Kraken Mare — Kraken Sea
 
-## Refused on purpose (40)
+## Refused on purpose (31)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -194,13 +194,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Pacific Ocean | Pacific | Pacific Sea | South Pacific — "That is an ocean. The deep is offended by the confusion."
 - Indian Ocean — "That is an ocean, not a sea."
 - Arctic Ocean | Arctic Sea | Arctic — "That is an ocean, the smallest one, but still not a sea."
-- Southern Ocean | Antarctic Ocean | Great Southern Ocean | Antarctic Sea — "That is an ocean, not a sea."
+- Southern Ocean | Antarctic Ocean | Great Southern Ocean | Antarctic Sea | Antarctic — "That is an ocean, not a sea."
 - Bay of Bengal — "A bay, though it is larger than most seas."
 - Bay of Biscay — "A bay, not a sea."
-- Gulf of Mexico | Gulf of America | Gulf of Carpentaria | Spencer Gulf | Hauraki Gulf | Gulf of Oman | Gulf of St Lawrence | Gulf St Vincent — "A gulf, not a sea."
+- Gulf of Mexico | Gulf of America | Gulf of Carpentaria | Spencer Gulf | Hauraki Gulf | Gulf of Oman | Gulf of St Lawrence | Gulf St Vincent | Gulf of Finland | Gulf of Thailand | Gulf of Siam | Gulf of Aden | Gulf of Guinea | Gulf of Alaska | Gulf of Riga | Gulf of Aqaba | Gulf of Suez | Gulf of Tonkin — "A gulf, not a sea."
 - Persian Gulf | Arabian Gulf — "A gulf, not a sea."
-- Hudson Bay | Port Phillip Bay | Botany Bay | Shark Bay | Moreton Bay | Port Phillip — "A bay, not a sea."
-- English Channel | La Manche — "A channel, not a sea."
+- Hudson Bay | Port Phillip Bay | Botany Bay | Shark Bay | Moreton Bay | Port Phillip | Bay of Fundy | Bay of Plenty | Chesapeake Bay | Tokyo Bay | Bay of Naples — "A bay, not a sea."
+- English Channel | La Manche | Channel — "A channel, not a sea."
 - Ocean of Storms | Oceanus Procellarum — "On the Moon, but it is an ocean, not a sea."
 - Seven Seas — "That is all of them at once. Pick one."
 - Sea of Thieves | Sea of Stars — "A video game, not a sea."
@@ -209,8 +209,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sea | Seas | Ocean | Oceans | High seas | Open sea — "Name one. The deep knows dozens."
 - Baffin Bay — "A bay, not a sea."
 - Gulf of Bothnia — "A gulf, though its southern half is a sea in its own right."
-- Bass Strait | Torres Strait | Cook Strait | Foveaux Strait | Strait of Malacca | Dardanelles — "A strait, not a sea."
+- Bass Strait | Torres Strait | Cook Strait | Foveaux Strait | Strait of Malacca | Dardanelles | Hellespont | Skagerrak | Bosphorus | Bosporus | Strait of Gibraltar | Strait of Hormuz | Bering Strait | Strait of Magellan | Taiwan Strait | Korea Strait | Strait of Dover — "A strait, not a sea."
 - Great Australian Bight | The Bight | Australian Bight — "A bight: a great open bay, not a sea."
 - Sydney Harbour | Port Jackson | The Harbour — "A harbour, and a fine one. Not a sea."
 - Sea World — "A theme park on the Gold Coast, among other places. Not a sea."
-- Refused without a reason (near misses of real answers): Lake Superior | Lake Victoria | Lake Baikal | Lake Titicaca | Great Salt Lake | Gulf of Aden | Gulf of Thailand | Gulf of Finland | Bay of Fundy | Strait of Gibraltar | Bosphorus | Red River | Black River | Coral Reef | Great Barrier Reef | Sea of Sand | Sea of Grass
+- Narrow Sea | Shivering Sea | Summer Sea | Sunset Sea | Sea of Dorne | Sea of Rhûn | Sunless Sea | Sea of Holes | Sea of Green | Sea of Science — "A sea from a story, on no real chart."
+- Cerenerian Sea — "A sea of Lovecraft's Dreamlands. The deep knows it well, but it is on no waking chart."
+- Lake Superior | Great Lakes | Lake Michigan | Lake Huron | Lake Erie | Lake Ontario | Lake Baikal | Loch Ness | Lake Victoria | Lake Titicaca | Lake Eyre | Kati Thanda | Lake Taupo | Lake Geneva | Lake Tahoe | Lake Burley Griffin | Lake Macquarie | Great Salt Lake — "Named a lake, not a sea. The seas that are really lakes count; the lakes don't."
+- Great Barrier Reef | Barrier Reef | Coral reef | Reef — "A reef, not a sea. The Coral Sea around it would have counted."
+- Refused without a reason (near misses of real answers): Red River | Black River | Sea of Sand | Sea of Grass

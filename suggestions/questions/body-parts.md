@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thumb — Thumbs
 - Nails — Nail | Fingernail | Fingernails | Toenail | Toenails | Cuticle
 - Toe — Toes | Big toe | Little toe | Pinky toe | Tootsie | Piggies
-- Knee — Knees | Kneecap | Patella | Nee | Patella bone | Knee bone | Kneepan | Patellae
+- Knee — Knees | Kneecap | Patella | Nee | Patella bone | Knee bone | Kneepan | Patellae | Pattela | Patela
 - Elbow — Elbows | Funny bone | Elbo | Ulnar nerve | Ulnar | Funny bone nerve
 - Shoulder — Shoulders | Deltoid | Deltoids | Delts | Shoulder muscle | Delt
 - Neck — Nape | Scruff
@@ -108,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vocal cords — Vocal cord | Vocal chords | Vocal chord | Vocal folds | Vocal fold
 - Oesophagus — Esophagus | Food pipe
 - Jugular
-- Tailbone — Coccyx | Coccyx bone | Os coccygis | Coccygeal vertebrae | Coxyx | Coxix | Coccyks | Cocksix | Koksix
+- Tailbone — Coccyx | Coccyx bone | Os coccygis | Coccygeal vertebrae | Coxyx | Coxix | Coccyks | Cocksix | Koksix | Butt bone | Bum bone
 - Nipple — Nipples | Areola
 - Sternum — Breastbone | Sternum bone | Chest bone | Sterna
 - Beard
@@ -120,7 +120,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cheekbone — Zygomatic | Zygoma | Malar bone | Zygomatic bone | Zygomatic arch | Jugal | Jugal bone | Os zygomaticum | Cheekbones
 - Dimple
 - Mandible — Jawbone | Lower jaw | Mandible bone | Chin bone | Mandibula | Lower jawbone | Mandable
-- Pelvis — Hip bone | Os coxae | Innominate bone | Coxal bone | Pelvic bone | Pelvis bone | Pelvic girdle | Os innominatum | Ossa coxae | Pelvic bones | Hip bones | Innominate
+- Pelvis — Hip bone | Os coxae | Innominate bone | Coxal bone | Pelvic bone | Pelvis bone | Pelvic girdle | Os innominatum | Ossa coxae | Pelvic bones | Hip bones | Innominate | Hip girdle
 - Groin — Adductors | Hip adductors
 - Loins
 - Lap

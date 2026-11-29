@@ -27,13 +27,16 @@
     "Carcharhinus leucas",
     "White death",
     "Great white pointer",
+    "Pointer",
     "Sphyrnidae",
     "Tiger",
     "Bull",
     "Lake Nicaragua shark",
     "Nicaragua shark",
     "Bullie",
-    "River whaler"
+    "River whaler",
+    "Freshwater whaler",
+    "Swan River whaler"
    ],
    "tier": 1
   },
@@ -7710,7 +7713,9 @@
     "Odontaspididae",
     "Grey nurses",
     "Gray nurse",
-    "Ragged tooth"
+    "Ragged tooth",
+    "Spotted ragged-tooth",
+    "Spotted raggie"
    ]
   },
   {
@@ -7761,7 +7766,8 @@
    "answer": "Hexanchus griseus",
    "tier": 4,
    "aliases": [
-    "Hexanchidae"
+    "Hexanchidae",
+    "Bluntnose shark"
    ]
   },
   {
@@ -7769,7 +7775,8 @@
    "tier": 4,
    "aliases": [
     "Notorynchus",
-    "Broadnose sevengill"
+    "Broadnose sevengill",
+    "Broadnose shark"
    ]
   },
   {
@@ -7984,7 +7991,9 @@
    "answer": "Lamnidae",
    "tier": 4,
    "aliases": [
-    "Lamniformes"
+    "Lamniformes",
+    "Lamnid",
+    "Lamnids"
    ]
   },
   {
@@ -8114,7 +8123,8 @@
    "tier": 5,
    "aliases": [
     "Nebrius",
-    "Tawny nurse"
+    "Tawny nurse",
+    "Tawny shark"
    ]
   },
   {
@@ -8138,7 +8148,10 @@
   },
   {
    "answer": "Orectolobus ornatus",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Ornate wobby"
+   ]
   },
   {
    "answer": "Squatina japonica",
@@ -8775,7 +8788,9 @@
    "tier": 5,
    "aliases": [
     "Chiloscyllium griseum",
-    "Gray Bamboo Shark"
+    "Gray Bamboo Shark",
+    "Grey carpet shark",
+    "Gray carpet shark"
    ]
   },
   {

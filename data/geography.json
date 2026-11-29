@@ -239,10 +239,10 @@
       "flavor": "Fifty stars on one flag. Some burn brighter than others.",
       "rules": "Any of the 50 states. Territories and Washington, D.C. don't count.",
       "answers": [
-        {"answer": "California", "aliases": ["CA", "Cali", "Calif", "Cal", "Golden State", "State of California"], "tier": 1, "lenient": [{"said": ["Golden State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
-        {"answer": "Texas", "aliases": ["TX", "Tex", "Lone Star State", "Tejas", "State of Texas", "Teksas"], "tier": 1, "lenient": [{"said": ["Lone Star State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
+        {"answer": "California", "aliases": ["CA", "Cali", "Calif", "Cal", "Golden State", "State of California", "Southern California", "SoCal", "Northern California", "NorCal"], "tier": 1, "lenient": [{"said": ["Golden State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}, {"said": ["Southern California", "SoCal", "Northern California", "NorCal"], "line": "Half of California, and the deep hands you the whole state."}]},
+        {"answer": "Texas", "aliases": ["TX", "Tex", "Lone Star State", "Tejas", "State of Texas", "Teksas", "West Texas", "East Texas", "South Texas", "North Texas", "Central Texas"], "tier": 1, "lenient": [{"said": ["Lone Star State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}, {"said": ["West Texas", "East Texas", "South Texas", "North Texas", "Central Texas"], "line": "Part of Texas, and the deep hands you the whole state."}]},
         {"answer": "Florida", "aliases": ["FL", "Fla", "Sunshine State", "State of Florida", "Florider"], "tier": 1, "lenient": [{"said": ["Sunshine State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
-        {"answer": "New York", "aliases": ["NY", "New York State", "NYS", "Empire State", "Nueva York", "State of New York"], "tier": 1, "lenient": [{"said": ["Empire State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
+        {"answer": "New York", "aliases": ["NY", "New York State", "NYS", "Empire State", "Nueva York", "State of New York", "Upstate New York", "Upstate NY", "Western New York"], "tier": 1, "lenient": [{"said": ["Empire State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}, {"said": ["Upstate New York", "Upstate NY", "Western New York"], "line": "Part of New York, and the deep hands you the whole state."}]},
         {"answer": "Alaska", "aliases": ["AK", "Last Frontier", "State of Alaska", "Alasker"], "tier": 2, "lenient": [{"said": ["Last Frontier"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
         {"answer": "Hawaii", "aliases": ["HI", "Aloha State", "Hawaiian Islands", "Sandwich Islands", "Hawai'i State", "State of Hawaii"], "tier": 2, "lenient": [{"said": ["Aloha State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
         {"answer": "Washington", "aliases": ["WA", "Washington State", "Wash", "Evergreen State", "State of Washington"], "tier": 2, "lenient": [{"said": ["Evergreen State"], "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."}]},
@@ -296,18 +296,26 @@
         {"answer": "Guam", "reason": "A US territory in the Pacific, not a state."},
         {"answer": "US Virgin Islands", "aliases": ["Virgin Islands"], "reason": "A US territory, not a state."},
         {"answer": "American Samoa", "reason": "A US territory, not a state."},
-        {"answer": "Northern Mariana Islands", "aliases": ["Northern Marianas"], "reason": "A US territory, not a state."},
+        {"answer": "Northern Mariana Islands", "aliases": ["Northern Marianas", "Marianas", "Mariana Islands", "Saipan"], "reason": "A US territory, not a state."},
         {"answer": "New England", "reason": "A region of six states, not a state."},
-        {"answer": "New York City", "aliases": ["NYC", "The Big Apple", "Manhattan", "Brooklyn", "Long Island"], "reason": "A city, not a state. The state around it would have counted."},
-        {"answer": "Los Angeles", "aliases": ["Chicago", "Boston", "Las Vegas", "Miami", "Seattle", "San Francisco", "Dallas", "Houston", "Atlanta", "Detroit", "Denver", "Nashville", "New Orleans", "Honolulu", "Philadelphia", "Hollywood", "San Diego", "Phoenix", "Orlando", "Memphis"], "reason": "A city, not a state."},
+        {"answer": "New York City", "aliases": ["NYC", "The Big Apple"], "reason": "A city, not a state. The state around it would have counted."},
+        {"answer": "Los Angeles", "aliases": ["Chicago", "Boston", "Las Vegas", "Miami", "Seattle", "San Francisco", "Dallas", "Houston", "Atlanta", "Detroit", "Denver", "Nashville", "New Orleans", "Honolulu", "Philadelphia", "Hollywood", "San Diego", "Phoenix", "Orlando", "Memphis", "Austin", "Portland", "Philly", "Pittsburgh", "Salt Lake City", "Baltimore", "Cleveland", "Cincinnati", "St Louis", "Minneapolis", "Anchorage", "Juneau", "Sacramento", "Albany", "Key West", "San Antonio", "Charlotte", "Columbus", "Milwaukee", "Tampa", "Buffalo", "Savannah", "Boise", "Tucson", "Albuquerque", "Santa Fe", "Malibu", "Beverly Hills"], "reason": "A city, not a state."},
         {"answer": "USA", "aliases": ["America", "United States", "United States of America", "The States"], "reason": "That is all fifty at once. Name one."},
         {"answer": "Canada", "aliases": ["Mexico"], "reason": "A neighbour, not a state."},
         {"answer": "New South Wales", "aliases": ["NSW", "Queensland", "QLD", "Victoria", "Tasmania", "South Australia", "Western Australia", "Northern Territory"], "reason": "A state, but one of Australia's. Wrong federation."},
-        {"answer": "The South", "aliases": ["Deep South", "Midwest", "Dixie", "Bible Belt", "East Coast", "West Coast", "Pacific Northwest"], "reason": "A region, not a state."}
+        {"answer": "The South", "aliases": ["Deep South", "Midwest", "Dixie", "Bible Belt", "East Coast", "West Coast", "Pacific Northwest", "Appalachia", "Southwest", "Northeast", "Southeast", "Northwest", "Great Plains", "Rust Belt", "Sun Belt", "Silicon Valley", "Bay Area", "Cape Cod", "Mid-Atlantic", "Gulf Coast", "Four Corners"], "reason": "A region, not a state."},
+        {"answer": "Kansas City", "reason": "A city, and most of it sits in a different state from its name. Either state would have counted."},
+        {"answer": "Oklahoma City", "reason": "A city: the capital of the state you nearly named, which would have counted."},
+        {"answer": "Iowa City", "reason": "A city. The state you nearly named would have counted."},
+        {"answer": "Virginia Beach", "reason": "A city. The state it sits in would have counted."},
+        {"answer": "Manhattan", "aliases": ["Brooklyn", "Queens", "Bronx", "Staten Island"], "reason": "A borough of New York City, not a state. The state around it would have counted."},
+        {"answer": "Long Island", "reason": "An island, not a state. It belongs to New York, which would have counted."},
+        {"answer": "Samoa", "aliases": ["Western Samoa"], "reason": "An independent country. Its neighbour American Samoa is a US territory, but neither is a state."},
+        {"answer": "Ontario", "aliases": ["Quebec", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Nova Scotia", "New Brunswick", "Newfoundland", "Prince Edward Island", "Yukon", "Nunavut"], "reason": "A Canadian province, not a US state."},
+        {"answer": "Baja California", "aliases": ["Baja", "Baja California Sur"], "reason": "A state, but Mexico's. California is the one just over the border."}
       ],
       "decoys": [
-        "Ontario", "Quebec", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Nova Scotia",
-        "Columbia", "Kansas City", "Jefferson", "Sonora", "Chihuahua", "Baja California", "Yukon"
+        "Columbia", "Jefferson", "Sonora", "Chihuahua"
       ]
     },
     {
@@ -622,7 +630,7 @@
         {"answer": "Weddell Sea", "aliases": ["Weddell", "King George IV Sea"], "tier": 3, "lore": "The ice there crushed Shackleton's ship Endurance in 1915. The wreck was found in 2022, 3,000 m down."},
         {"answer": "Ross Sea", "aliases": ["Ross"], "tier": 3},
         {"answer": "Aral Sea", "aliases": ["Aral"], "tier": 3, "lore": "Once one of the four largest lakes in the world, now mostly dust after its rivers were diverted.", "lenient": [{"line": "A lake, and these days mostly desert. Naming something a sea does not keep the water in. Counted."}]},
-        {"answer": "Sea of Galilee", "aliases": ["Lake of Galilee", "Kinneret", "Lake Tiberias", "Galilee Sea", "Sea of Tiberias", "Sea of Gennesaret", "Lake Kinneret", "Lake of Gennesaret", "Lake Galilee", "Sea of Chinnereth", "Sea of Kinneret", "Yam Kinneret", "Galilee"], "tier": 3, "lenient": [{"line": "A freshwater lake you can see across. It has been called a sea for two thousand years. The deep is outnumbered. Counted."}]},
+        {"answer": "Sea of Galilee", "aliases": ["Lake of Galilee", "Kinneret", "Lake Tiberias", "Galilee Sea", "Sea of Tiberias", "Sea of Gennesaret", "Lake Kinneret", "Lake of Gennesaret", "Lake Galilee", "Sea of Chinnereth", "Sea of Kinneret", "Yam Kinneret", "Galilee", "Gennesaret", "Lake Gennesaret"], "tier": 3, "lenient": [{"line": "A freshwater lake you can see across. It has been called a sea for two thousand years. The deep is outnumbered. Counted."}]},
         {"answer": "Sea of Marmara", "aliases": ["Marmara Sea", "Marmara", "Propontis", "Sea of Marmora", "Marmora", "Marmara Denizi"], "tier": 3},
         {"answer": "Andaman Sea", "aliases": ["Andaman", "Burma Sea"], "tier": 3},
         {"answer": "Java Sea", "aliases": ["Java"], "tier": 3},
@@ -755,13 +763,13 @@
         {"answer": "Pacific Ocean", "aliases": ["Pacific", "Pacific Sea", "South Pacific"], "reason": "That is an ocean. The deep is offended by the confusion."},
         {"answer": "Indian Ocean", "reason": "That is an ocean, not a sea."},
         {"answer": "Arctic Ocean", "aliases": ["Arctic Sea", "Arctic"], "reason": "That is an ocean, the smallest one, but still not a sea."},
-        {"answer": "Southern Ocean", "aliases": ["Antarctic Ocean", "Great Southern Ocean", "Antarctic Sea"], "reason": "That is an ocean, not a sea."},
+        {"answer": "Southern Ocean", "aliases": ["Antarctic Ocean", "Great Southern Ocean", "Antarctic Sea", "Antarctic"], "reason": "That is an ocean, not a sea."},
         {"answer": "Bay of Bengal", "reason": "A bay, though it is larger than most seas."},
         {"answer": "Bay of Biscay", "reason": "A bay, not a sea."},
-        {"answer": "Gulf of Mexico", "aliases": ["Gulf of America", "Gulf of Carpentaria", "Spencer Gulf", "Hauraki Gulf", "Gulf of Oman", "Gulf of St Lawrence", "Gulf St Vincent"], "reason": "A gulf, not a sea."},
+        {"answer": "Gulf of Mexico", "aliases": ["Gulf of America", "Gulf of Carpentaria", "Spencer Gulf", "Hauraki Gulf", "Gulf of Oman", "Gulf of St Lawrence", "Gulf St Vincent", "Gulf of Finland", "Gulf of Thailand", "Gulf of Siam", "Gulf of Aden", "Gulf of Guinea", "Gulf of Alaska", "Gulf of Riga", "Gulf of Aqaba", "Gulf of Suez", "Gulf of Tonkin"], "reason": "A gulf, not a sea."},
         {"answer": "Persian Gulf", "aliases": ["Arabian Gulf"], "reason": "A gulf, not a sea."},
-        {"answer": "Hudson Bay", "aliases": ["Port Phillip Bay", "Botany Bay", "Shark Bay", "Moreton Bay", "Port Phillip"], "reason": "A bay, not a sea."},
-        {"answer": "English Channel", "aliases": ["La Manche"], "reason": "A channel, not a sea."},
+        {"answer": "Hudson Bay", "aliases": ["Port Phillip Bay", "Botany Bay", "Shark Bay", "Moreton Bay", "Port Phillip", "Bay of Fundy", "Bay of Plenty", "Chesapeake Bay", "Tokyo Bay", "Bay of Naples"], "reason": "A bay, not a sea."},
+        {"answer": "English Channel", "aliases": ["La Manche", "Channel"], "reason": "A channel, not a sea."},
         {"answer": "Ocean of Storms", "aliases": ["Oceanus Procellarum"], "reason": "On the Moon, but it is an ocean, not a sea."},
         {"answer": "Seven Seas", "reason": "That is all of them at once. Pick one."},
         {"answer": "Sea of Thieves", "aliases": ["Sea of Stars"], "reason": "A video game, not a sea."},
@@ -770,15 +778,17 @@
         {"answer": "Sea", "aliases": ["Seas", "Ocean", "Oceans", "High seas", "Open sea"], "reason": "Name one. The deep knows dozens."},
         {"answer": "Baffin Bay", "reason": "A bay, not a sea."},
         {"answer": "Gulf of Bothnia", "reason": "A gulf, though its southern half is a sea in its own right."},
-        {"answer": "Bass Strait", "aliases": ["Torres Strait", "Cook Strait", "Foveaux Strait", "Strait of Malacca", "Dardanelles"], "reason": "A strait, not a sea."},
+        {"answer": "Bass Strait", "aliases": ["Torres Strait", "Cook Strait", "Foveaux Strait", "Strait of Malacca", "Dardanelles", "Hellespont", "Skagerrak", "Bosphorus", "Bosporus", "Strait of Gibraltar", "Strait of Hormuz", "Bering Strait", "Strait of Magellan", "Taiwan Strait", "Korea Strait", "Strait of Dover"], "reason": "A strait, not a sea."},
         {"answer": "Great Australian Bight", "aliases": ["The Bight", "Australian Bight"], "reason": "A bight: a great open bay, not a sea."},
         {"answer": "Sydney Harbour", "aliases": ["Port Jackson", "The Harbour"], "reason": "A harbour, and a fine one. Not a sea."},
-        {"answer": "Sea World", "reason": "A theme park on the Gold Coast, among other places. Not a sea."}
+        {"answer": "Sea World", "reason": "A theme park on the Gold Coast, among other places. Not a sea."},
+        {"answer": "Narrow Sea", "aliases": ["Shivering Sea", "Summer Sea", "Sunset Sea", "Sea of Dorne", "Sea of Rhûn", "Sunless Sea", "Sea of Holes", "Sea of Green", "Sea of Science"], "reason": "A sea from a story, on no real chart."},
+        {"answer": "Cerenerian Sea", "reason": "A sea of Lovecraft's Dreamlands. The deep knows it well, but it is on no waking chart."},
+        {"answer": "Lake Superior", "aliases": ["Great Lakes", "Lake Michigan", "Lake Huron", "Lake Erie", "Lake Ontario", "Lake Baikal", "Loch Ness", "Lake Victoria", "Lake Titicaca", "Lake Eyre", "Kati Thanda", "Lake Taupo", "Lake Geneva", "Lake Tahoe", "Lake Burley Griffin", "Lake Macquarie", "Great Salt Lake"], "reason": "Named a lake, not a sea. The seas that are really lakes count; the lakes don't."},
+        {"answer": "Great Barrier Reef", "aliases": ["Barrier Reef", "Coral reef", "Reef"], "reason": "A reef, not a sea. The Coral Sea around it would have counted."}
       ],
       "decoys": [
-        "Lake Superior", "Lake Victoria", "Lake Baikal", "Lake Titicaca", "Great Salt Lake", "Gulf of Aden",
-        "Gulf of Thailand", "Gulf of Finland", "Bay of Fundy", "Strait of Gibraltar", "Bosphorus",
-        "Red River", "Black River", "Coral Reef", "Great Barrier Reef", "Sea of Sand", "Sea of Grass"
+        "Red River", "Black River", "Sea of Sand", "Sea of Grass"
       ]
     },
     {

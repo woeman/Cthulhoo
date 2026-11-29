@@ -12,11 +12,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (5)
 
-- Great White Shark — Great White | White Shark | White Pointer | Carcharodon | Carcharodon carcharias | White death | Great white pointer
+- Great White Shark — Great White | White Shark | White Pointer | Carcharodon | Carcharodon carcharias | White death | Great white pointer | Pointer
 - Hammerhead Shark — Hammerhead | Sphyrna | Sphyrnidae
 - Tiger Shark — Galeocerdo | Galeocerdo cuvier | Tiger
 - Whale Shark — Rhincodon | Rhincodon typus | Whale | Rhincodontidae
-- Bull Shark — Zambezi Shark | Carcharhinus leucas | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler
+- Bull Shark — Zambezi Shark | Carcharhinus leucas | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler | Freshwater whaler | Swan River whaler
 
 ### Tier 2: common (21)
 
@@ -34,12 +34,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whitetip Reef Shark — Whitetip Reef | Triaenodon obesus | Triaenodon | Whitetip
 - Megamouth Shark — Megamouth | Megachasma | Megachasma pelagios
 - Wobbegong — Wobbegong Shark | Wobby | Orectolobus | Orectolobidae | Wobbie
-- Angel Shark — Squatina | Angel | Squatinidae | Squatina squatina
+- Angel Shark — Squatina | Angel | Squatinidae | Squatina squatina | Monkfish
 - Leopard Shark — Leopard | Triakis semifasciata | Triakis
 - Zebra Shark — Zebra | Stegostoma | Stegostoma tigrinum | Stegostoma fasciatum
 - Cookiecutter Shark — Cookiecutter | Cigar Shark | Isistius | Isistius brasiliensis
 - Frilled Shark — Frill Shark | Chlamydoselachus | Frilled | Chlamydoselachus anguineus
-- Sand Tiger Shark — Sand Tiger | Grey Nurse Shark | Ragged-tooth Shark | Raggie | Carcharias | Carcharias taurus | Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurse | Grey nurses | Gray nurse | Ragged tooth
+- Sand Tiger Shark — Sand Tiger | Grey Nurse Shark | Ragged-tooth Shark | Raggie | Carcharias | Carcharias taurus | Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurse | Grey nurses | Gray nurse | Ragged tooth | Spotted ragged-tooth | Spotted raggie
 - Dogfish — Dogfish shark | Squalidae | Dog shark
 
 ### Tier 3: known to fans (44)
@@ -50,8 +50,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sandbar Shark — Sandbar | Carcharhinus plumbeus | Brown shark | Thickskin shark
 - Porbeagle Shark — Porbeagle | Lamna nasus | Lamna
 - Salmon Shark — Lamna ditropis
-- Sixgill Shark — Sixgill | Cow Shark | Hexanchus | Bluntnose Sixgill Shark | Hexanchus griseus | Hexanchidae
-- Sevengill Shark — Sevengill | Broadnose Sevengill Shark | Notorynchus cepedianus | Notorynchus | Broadnose sevengill
+- Sixgill Shark — Sixgill | Cow Shark | Hexanchus | Bluntnose Sixgill Shark | Hexanchus griseus | Hexanchidae | Bluntnose sixgill | Bluntnose shark
+- Sevengill Shark — Sevengill | Broadnose Sevengill Shark | Notorynchus cepedianus | Notorynchus | Broadnose sevengill | Broadnose shark
 - Horn Shark — Heterodontus | Heterodontus francisci
 - Port Jackson Shark — Port Jackson | Heterodontus portusjacksoni | PJ | PJ shark
 - Epaulette Shark — Epaulette | Walking Shark | Hemiscyllium | Hemiscyllium ocellatum | Epaulet shark
@@ -87,7 +87,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hybodus — Hybodont
 - Silvertip Shark — Carcharhinus albimarginatus | Silvertip
 - Bullhead Shark — Heterodontiformes | Heterodontidae
-- Mackerel Shark — Lamnidae | Lamniformes
+- Mackerel Shark — Lamnidae | Lamniformes | Lamnid | Lamnids
 
 ### Tier 4: obscure (66)
 
@@ -117,12 +117,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weasel Shark — Hemigaleidae
 - Hooktooth Shark — Chaenogaleus macrostoma
 - Snaggletooth Shark — Hemipristis elongata | Hemipristis
-- Tawny Nurse Shark — Nebrius ferrugineus | Nebrius | Tawny nurse
+- Tawny Nurse Shark — Nebrius ferrugineus | Nebrius | Tawny nurse | Tawny shark
 - Blind Shark — Brachaelurus waddi
 - Necklace Carpetshark — Parascyllium variolatum
 - Collared Carpetshark — Parascyllium collare
 - Tasselled Wobbegong — Eucrossorhinus dasypogon | Tasseled Wobbegong
-- Ornate Wobbegong — Orectolobus ornatus
+- Ornate Wobbegong — Orectolobus ornatus | Ornate wobby
 - Japanese Angelshark — Squatina japonica
 - Pacific Sleeper Shark — Somniosus pacificus
 - Portuguese Dogfish — Centroscymnus coelolepis | Portuguese shark
@@ -251,7 +251,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Short-tail Nurse Shark — Pseudoginglymostoma brevicaudatum
 - Rusty Carpetshark — Parascyllium ferrugineum
 - Bluegrey Carpetshark — Brachaelurus colcloughi | Colclough's shark
-- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark
+- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark | Grey carpet shark | Gray carpet shark
 - Slender Bamboo Shark — Chiloscyllium indicum
 - Papuan Epaulette Shark — Hemiscyllium hallstromi
 - Speckled Carpetshark — Hemiscyllium trispeculare
@@ -314,7 +314,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Ghost Shark | Chimaera | Ratfish | Elephant shark | Elephantfish — "Not a true shark: a chimaera, a cousin that split away hundreds of millions of years ago."
 - Stingray | Manta ray | Ray | Skate | Eagle ray | Guitarfish | Banjo shark | Fiddler ray | Shovelnose shark | Shovelnose ray | Shovelnose — "A ray. A cousin of sharks, flattened."
 - Sawfish — "A ray with a saw. The sawshark is the shark."
-- Jaws | Bruce — "Fictional. A great white, if you want the species."
+- Jaws | Bruce | Lenny | Lenny the shark | Don Lino | Frankie | Jabberjaw — "Fictional. A great white, if you want the species."
 - Sharknado — "Fictional, thankfully."
 - Loan shark | Card shark | Pool shark — "Dangerous, but not a fish."
 - Killer whale | Orca — "A dolphin, and it eats sharks."

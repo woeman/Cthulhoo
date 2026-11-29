@@ -141,7 +141,10 @@
     "Spheniscidae",
     "Sphenisciformes",
     "Penguin bird",
-    "Pengwen"
+    "Pengwen",
+    "Penguin chick",
+    "Baby penguin",
+    "Manchot"
    ],
    "tier": 1
   },
@@ -395,6 +398,8 @@
     "Eemu",
     "Emue",
     "Eemoo",
+    "Emu chick",
+    "Baby emu",
     "Casuarius",
     "Cassowary bird"
    ],
@@ -798,6 +803,8 @@
     "Apteryx",
     "Keewee",
     "Kiwee",
+    "Kiwi chick",
+    "Baby kiwi",
     "Owl parrot",
     "Strigops",
     "Strigops habroptilus",
@@ -12997,7 +13004,8 @@
    "tier": 4,
    "aliases": [
     "Tachyeres",
-    "Flightless duck"
+    "Flightless duck",
+    "Flightless steamer duck"
    ]
   },
   {
@@ -13472,7 +13480,8 @@
    "tier": 5,
    "aliases": [
     "Hawaiian Ibis",
-    "Hawaiian Flightless Ibis"
+    "Hawaiian Flightless Ibis",
+    "Flightless ibis"
    ]
   },
   {
@@ -13794,6 +13803,13 @@
    "aliases": [
     "Inaccessible rail",
     "Flightless rail"
+   ]
+  },
+  {
+   "answer": "New Caledonian Rail",
+   "tier": 5,
+   "aliases": [
+    "New Caledonian wood rail"
    ]
   },
   {

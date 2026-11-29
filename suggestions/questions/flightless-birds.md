@@ -6,16 +6,16 @@ Rules: Any flightless bird, living or extinct, as a group or a single species.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (142 answers)
+## Accepted now (143 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen
+- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen | Penguin chick | Baby penguin | Manchot
 - Ostrich — Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich
-- Emu — Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo
-- Kiwi — Kiwi bird | Apteryx | Keewee | Kiwee
+- Emu — Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Emu chick | Baby emu
+- Kiwi — Kiwi bird | Apteryx | Keewee | Kiwee | Kiwi chick | Baby kiwi
 - Dodo — Raphus | Dodo bird | Raphus cucullatus | Doe doe | Doh doh
 
 ### Tier 2: common (7)
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Magellanic Penguin — Magellanic
 - Yellow-eyed Penguin — Yellow-eyed | Hoiho | Megadyptes
 - Elephant Bird — Aepyornis | Aepyornis maximus | Vorompatra | Apyornis
-- Steamer Duck — Tachyeres | Flightless duck
+- Steamer Duck — Tachyeres | Flightless duck | Flightless steamer duck
 - Flightless Cormorant — Galápagos Cormorant | Phalacrocorax harrisi | Nannopterum harrisi
 - Kagu — Cagou | Rhynochetos jubatus
 - Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo Island Emu
 - Tasmanian Emu
 - Atitlán Grebe — Giant Pied-billed Grebe
-- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis
+- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis | Flightless ibis
 - White-flippered Penguin — White-flippered little penguin
 - Brush-tailed Penguin — Brush-tailed penguins | Pygoscelis
 - Banded Penguin — Banded penguins | Spheniscus
@@ -165,10 +165,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indian Runner Duck — Runner duck | Indian runner
 - Domestic Turkey — Broad Breasted White | Farm turkey
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Stephens Island Wren — Lyall's Wren
 - Inaccessible Island Rail — Inaccessible rail | Flightless rail
+- New Caledonian Rail — New Caledonian wood rail
 
 ## Refused on purpose (35)
 
@@ -205,7 +206,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lyrebird | Superb lyrebird — "A poor flier, but it glides down from its roost each morning."
 - Bin chicken | Ibis | White ibis | Australian white ibis | Tip turkey — "The ibis flies well. That is how it reaches every bin in Sydney."
 - Malleefowl — "It prefers to walk, but it flies up into a tree when it must."
-- Kookaburra | Cockatoo | Magpie | Galah | Pelican | Brolga | Bustard | Rainbow lorikeet | Lorikeet — "It flies perfectly well. Australia's flightless ones are bigger."
-- Pingu | Mumble | Happy Feet | Skipper | Kowalski | Feathers McGraw | Big Bird | Tweety | Chicken Little | Foghorn Leghorn — "A character, not a kind of bird."
+- Kookaburra | Cockatoo | Magpie | Galah | Pelican | Brolga | Bustard | Rainbow lorikeet | Lorikeet | Seagull | Sparrow | Albatross | Wedge-tailed eagle | Eagle | Night parrot | Ground parrot — "It flies perfectly well. Australia's flightless ones are bigger."
+- Pingu | Mumble | Happy Feet | Skipper | Kowalski | Feathers McGraw | Big Bird | Tweety | Chicken Little | Foghorn Leghorn | Tux — "A character, not a kind of bird."
 - Chick | Chicks | Baby bird | Baby birds | Fledgling | Hatchling | Nestling | Egg — "Give it a few weeks. Name a bird that never will."
 - Kiwi fruit — "A fruit. The bird it was named after would have counted."

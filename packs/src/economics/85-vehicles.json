@@ -215,6 +215,9 @@
     "Cutter",
     "Runabout",
     "Cabin cruiser",
+    "Paper boat",
+    "Toy boat",
+    "Model boat",
     "Superyacht",
     "Sailing yacht",
     "Megayacht",
@@ -236,6 +239,8 @@
     "Sailing dinghy",
     "Sailing craft",
     "Powerboat",
+    "F1 powerboat",
+    "Racing powerboat",
     "Cruise liner",
     "Cruise boat",
     "River cruise ship",
@@ -260,6 +265,7 @@
     "Dutch barge",
     "Coal barge",
     "Barge boat",
+    "Crane barge",
     "Harbour tug",
     "Harbor tug",
     "Tractor tug",
@@ -272,6 +278,7 @@
     "Side trawler",
     "Prawn trawler",
     "Prawn boat",
+    "Prawner",
     "Oil tanker",
     "Chemical tanker",
     "Product tanker",
@@ -355,7 +362,15 @@
     "Tinny boat",
     "Tinnie boat",
     "Aluminium dinghy",
-    "Aluminium boat"
+    "Aluminium boat",
+    "Tin boat",
+    "Newspaper boat",
+    "Origami boat",
+    "Model ship",
+    "RC boat",
+    "Remote control boat",
+    "Radio-controlled boat",
+    "Pond yacht"
    ],
    "tier": 1
   },
@@ -464,7 +479,8 @@
     "Jeepney",
     "Songthaew",
     "Maxi taxi",
-    "Water taxi"
+    "Water taxi",
+    "River taxi"
    ],
    "tier": 2
   },
@@ -503,6 +519,10 @@
     "Manly ferry",
     "Sydney ferry",
     "Vehicular ferry",
+    "First Fleet ferry",
+    "Harbour ferry",
+    "River ferry",
+    "JetCat",
     "Air-cushion vehicle",
     "ACV",
     "Jetfoil",
@@ -579,6 +599,7 @@
     "Diesel submarine",
     "Diesel-electric submarine",
     "Submarine boat",
+    "Yellow submarine",
     "Unterseeboot",
     "Deep-sea submersible",
     "DSV",
@@ -694,6 +715,8 @@
     "Canu",
     "Canew",
     "Kanoo",
+    "Sprint canoe",
+    "Slalom canoe",
     "Sea kayak",
     "Folding kayak",
     "Sit-on-top kayak",
@@ -702,11 +725,15 @@
     "Kayak boat",
     "Kiak",
     "Kyack",
+    "Inflatable kayak",
+    "Pedal kayak",
+    "Fishing kayak",
     "Log raft",
     "Bamboo raft",
     "River raft",
     "Whitewater raft",
     "Raft boat",
+    "Packraft",
     "Pedal boat",
     "Personal watercraft",
     "Waverunner",
@@ -738,6 +765,13 @@
     "Shell",
     "Single scull",
     "Sculling boat",
+    "Rowing eight",
+    "Coxed eight",
+    "Coxless four",
+    "Coxed four",
+    "Quad scull",
+    "Double scull",
+    "Coxless pair",
     "Ocean ski",
     "Spec ski"
    ],
@@ -893,7 +927,9 @@
    "aliases": [
     "DUKW",
     "Duck boat",
-    "Amphibious car"
+    "Amphibious car",
+    "Duck tour",
+    "Duck tour boat"
    ]
   },
   {
@@ -1409,7 +1445,10 @@
   },
   {
    "answer": "Riverboat",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Riverboat casino"
+   ]
   },
   {
    "answer": "Showboat",
@@ -1472,12 +1511,18 @@
    "tier": 4,
    "aliases": [
     "PT boat",
-    "Motor torpedo boat"
+    "Motor torpedo boat",
+    "MTB"
    ]
   },
   {
    "answer": "Patrol boat",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Customs boat",
+    "Customs launch",
+    "Border Force cutter"
+   ]
   },
   {
    "answer": "Rescue helicopter",
@@ -1755,7 +1800,8 @@
    "answer": "Smack",
    "tier": 5,
    "aliases": [
-    "Fishing smack"
+    "Fishing smack",
+    "Lobster smack"
    ]
   },
   {
@@ -2237,7 +2283,11 @@
   },
   {
    "answer": "Lobster boat",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Cray boat",
+    "Crayfish boat"
+   ]
   },
   {
    "answer": "Shrimp boat",
@@ -2287,6 +2337,14 @@
    "tier": 5,
    "aliases": [
     "Hooker"
+   ]
+  },
+  {
+   "answer": "Wave-piercer",
+   "tier": 5,
+   "aliases": [
+    "Wave-piercing catamaran",
+    "SeaCat"
    ]
   },
   {
@@ -2854,6 +2912,56 @@
    "tier": 5,
    "aliases": [
     "Putt-putt boat"
+   ]
+  },
+  {
+   "answer": "International Moth",
+   "tier": 5,
+   "aliases": [
+    "Foiling Moth",
+    "Moth dinghy"
+   ]
+  },
+  {
+   "answer": "Mirror dinghy",
+   "tier": 5
+  },
+  {
+   "answer": "49er",
+   "tier": 5,
+   "aliases": [
+    "49er skiff",
+    "Forty-niner"
+   ]
+  },
+  {
+   "answer": "Etchells",
+   "tier": 5,
+   "aliases": [
+    "Etchells 22"
+   ]
+  },
+  {
+   "answer": "Finn dinghy",
+   "tier": 5
+  },
+  {
+   "answer": "Tasar",
+   "tier": 5
+  },
+  {
+   "answer": "Manly Junior",
+   "tier": 5
+  },
+  {
+   "answer": "Jukung",
+   "tier": 5
+  },
+  {
+   "answer": "Drua",
+   "tier": 5,
+   "aliases": [
+    "Fijian drua"
    ]
   },
   {

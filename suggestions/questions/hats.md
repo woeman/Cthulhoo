@@ -6,7 +6,7 @@ Rules: Any hat, cap, helmet or other headwear, worn today or long ago.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (232 answers)
+## Accepted now (236 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,14 +15,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baseball cap — Cap | Ball cap | Fitted cap | Baseball | Dad hat | Dad cap | Strapback | Five-panel cap | Six-panel cap | Fitted hat | Baseball hat
 - Top hat — Topper | Silk hat | Topper hat | Magician's hat | Chimney pot hat
 - Cowboy hat — Stetson | Ten-gallon hat | Stetson hat | Cowboy | Western hat | Cattleman hat | Rodeo hat
-- Beanie — Woolly hat | Wooly hat | Knit cap | Watch cap | Tuque | Toboggan | Stocking cap | Ski hat | Knit hat | Winter hat | Beanie hat | Tuque hat | Toboggan hat | Wool hat | Woollen hat | Ski cap | Sock hat | Slouchy beanie | Knitted hat | Bobble beanie | Beany | Bini | Beeny | Touque | Fisherman beanie
+- Beanie — Woolly hat | Wooly hat | Knit cap | Watch cap | Tuque | Toboggan | Stocking cap | Ski hat | Knit hat | Winter hat | Beanie hat | Tuque hat | Toboggan hat | Wool hat | Woollen hat | Ski cap | Sock hat | Slouchy beanie | Knitted hat | Bobble beanie | Beany | Bini | Beeny | Touque | Fisherman beanie | Docker hat | Docker beanie
 - Bowler hat — Bowler | Derby | Derby hat | Billycock | Billycock hat | Bombin
 - Fedora — Fedora hat | Indiana Jones hat
-- Beret — Beret hat | Basque beret | Txapela | Boina | Green beret | Red beret | Military beret | Beray | Baray
+- Beret — Beret hat | Basque beret | Txapela | Boina | Green beret | Red beret | Military beret | Beray | Baray | Maroon beret
 - Sombrero — Mariachi hat | Sombrero hat | Mexican hat | Charro hat
 - Trilby — Trilby hat
 - Bobble hat — Pom-pom hat | Bobble | Pom pom beanie
-- Bucket hat — Fisherman's hat | Bucket | Gilligan hat | Fishing hat | Terry towelling hat | Towelling hat | Bob hat
+- Bucket hat — Fisherman's hat | Bucket | Gilligan hat | Fishing hat | Terry towelling hat | Towelling hat | Bob hat | Surf hat | Surf bucket hat | School hat
 - Flat cap — Ivy cap | Cloth cap | Driving cap | Scally cap | Flat | Golf cap | Duckbill cap | Paddy cap | Ascot cap | Cheese cutter | Tweed cap
 - Panama hat — Panama | Montecristi hat | Jipijapa | Toquilla hat | Toquilla straw hat
 
@@ -41,12 +41,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tam o' shanter — Tam | Tammy | Tam o' shanter hat | Tammy hat
 - Pith helmet — Sola topee | Topee | Sun helmet | Safari helmet | Topi | Sola topee hat | Topee hat | Topi hat | Pith
 - Hard hat — Safety helmet | Hard | Miner's helmet | Miner's hat | Construction hat | Builder's hat | Safety hat
-- Helmet — Crash helmet | Bike helmet | Motorcycle helmet | Bicycle helmet | Football helmet | Combat helmet | Army helmet | Military helmet | Ski helmet | Riding helmet | Batting helmet | Hockey helmet | Cycling helmet | Climbing helmet | Racing helmet | Helm | Stackhat | Cricket helmet | Welding helmet
-- Bonnet — Bonnet hat | Easter bonnet | Baby bonnet | Satin bonnet | Hair bonnet | Sleep bonnet | Easter hat
+- Helmet — Crash helmet | Bike helmet | Motorcycle helmet | Bicycle helmet | Football helmet | Combat helmet | Army helmet | Military helmet | Ski helmet | Riding helmet | Batting helmet | Hockey helmet | Cycling helmet | Climbing helmet | Racing helmet | Helm | Stackhat | Cricket helmet | Welding helmet | Motorbike helmet | Gladiator helmet | Riding hat | Scooter helmet
+- Bonnet — Bonnet hat | Easter bonnet | Baby bonnet | Satin bonnet | Hair bonnet | Sleep bonnet | Easter hat | Silk bonnet | Christening bonnet
 - Mitre — Miter | Pope hat | Bishop's hat | Mitre hat | Miter hat | Bishop's mitre
 - Busby — Busby hat
 - Bearskin — Bearskin hat
-- Mortarboard — Graduation cap | Square cap | Trencher | Mortarboard hat | Trencher hat | Academic cap | Cap and gown
+- Mortarboard — Graduation cap | Square cap | Trencher | Mortarboard hat | Trencher hat | Academic cap | Cap and gown | Grad cap | Graduation hat
 - Witch's hat — Witch hat | Witch's | Witches' hat
 - Wizard hat — Wizard's hat | Wizard
 - Party hat — Party | Birthday hat | Cone hat | Party cone
@@ -54,13 +54,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chef's hat — Toque | Toque blanche | Chef hat | Toque hat | Toque blanche hat | Chef's | Cook's hat | Chef's toque
 - Sailor hat — Sailor's hat | Dixie cup hat | Sailor | Sailor cap | Navy hat | Gob hat | Dixie cup
 - Tricorne — Tricorn | Three-cornered hat | Pirate hat | Tricorne hat | Tricorn hat
-- Fascinator — Fascinator hat | Hatinator
+- Fascinator — Fascinator hat | Hatinator | Melbourne Cup hat | Racing hat | Race day hat | Races hat | Spring racing hat | Kentucky Derby hat
 - Santa hat — Father Christmas hat | Christmas hat | Santa | Santa Claus hat | Santa cap
 - Sun hat — Beach hat | Garden hat
 - Straw hat — Straw | Raffia hat | Straw sun hat
 - Fur hat — Mink hat | Fur cap | Fox fur hat
 - Conical hat — Rice hat | Non la | Asian conical hat | Non la hat | Conical | Vietnamese hat | Paddy hat | Rice paddy hat | Bamboo hat | Douli
-- Crown — Crown hat | King's crown | Queen's crown | Royal crown | Imperial crown
+- Crown — Crown hat | King's crown | Queen's crown | Royal crown | Imperial crown | Bridal crown
 
 ### Tier 3: known to fans (34)
 
@@ -71,8 +71,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kippah — Yarmulke | Kipa | Kippa | Yamaka | Kippot | Kippah hat | Yarmulke hat | Kipa hat | Kippa hat | Yamaka hat | Kippot hat | Yarmulka | Yarmulkah
 - Skullcap
 - Keffiyeh — Kufiya | Shemagh | Ghutra | Keffiyeh hat | Kufiya hat | Shemagh hat | Ghutra hat | Kaffiyeh | Kafiya | Keffiya | Shemag | Hattah
-- Pillbox hat — Pillbox
-- Bush hat — Boonie hat | Boonie | Safari hat | Outback hat | Bushman's hat | Giggle hat | Booney hat
+- Pillbox hat — Pillbox | Bellhop hat | Bellboy hat | Bellhop cap
+- Bush hat — Boonie hat | Boonie | Safari hat | Outback hat | Bushman's hat | Giggle hat | Booney hat | Jungle hat | Explorer hat
 - Sou'wester — Southwester | Sou'wester hat | Southwester hat | Rain hat | Oilskin hat
 - Newsboy cap — Baker boy cap | Gatsby cap | Newsboy | Cabbie hat | Cabbie cap | Paperboy hat | Applejack cap | Eight-panel cap | Newsie cap | Baker boy hat | Bakerboy | Peaky Blinders cap | Peaky Blinders hat | Peaky blinder
 - Peaked cap — Captain's hat | Officer's cap | Skipper cap | Peaked | Police hat | Police cap | Policeman's hat | Pilot's hat | Chauffeur's cap | Conductor's cap | Service cap | Combination cap | Officer's hat | Yachting cap | Peak cap | Captain hat
@@ -94,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Burqa — Burka | Burqa hat | Burka hat | Burkha
 - Viking helmet — Horned helmet | Viking hat
 - Fireman's helmet — Firefighter helmet | Firefighter's helmet | Fire helmet | Fireman's hat
-- Floppy hat — Floppy sun hat | Wide-brimmed hat | Wide brim hat | Broad brim | Broad-brimmed hat | Broad brim hat
+- Floppy hat — Floppy sun hat | Wide-brimmed hat | Wide brim hat | Broad brim | Broad-brimmed hat | Broad brim hat | Floppy
 - Elf hat — Elf's hat | Elf cap | Pixie hat | Gnome hat
 - Headwrap — Head tie | Doek
 - Flower crown — Floral crown | Flower wreath | Floral wreath | Flower garland | Daisy crown
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Akubra — Akubra hat | Akoobra | Crocodile Dundee hat | Croc Dundee hat | Stockman's hat | Stockman hat | Drover's hat
 - Kepi — Kepi hat
 - Shako — Shako hat
-- Slouch hat — Digger hat
+- Slouch hat — Digger hat | Slouch | Army slouch hat
 - Glengarry — Glengarry hat | Glengarry bonnet
 - Balmoral — Balmoral hat | Balmoral bonnet | Scottish bonnet
 - Garrison cap — Side cap | Forage cap | Overseas cap | Envelope cap | Flight cap | Wedge cap
@@ -113,7 +113,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pickelhaube — Pickelhaube hat | Spiked helmet
 - Papal tiara — Triregnum | Papal tiara hat | Triregnum hat | Triple crown | Triple tiara
 - Davy Crockett hat — Coonskin cap | Raccoon-skin cap | Raccoon hat | Coonskin hat
-- Paper crown — Paper hat | Cracker hat | Paper crown hat | Newspaper hat | Christmas cracker hat | Bon bon hat
+- Paper crown — Paper hat | Cracker hat | Paper crown hat | Newspaper hat | Christmas cracker hat | Bon bon hat | Burger King crown | Paper boat hat | Origami hat
 - Mob cap — Dust cap
 - Wimple — Wimple hat | Nun's headdress | Nun's wimple
 - Snood — Snood hat
@@ -123,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mantilla — Mantilla hat
 - Diadem — Diadem hat
 - Coronet — Coronet hat
-- Laurel wreath — Laurel crown | Laurel wreath hat | Laurel crown hat | Wreath | Olive wreath | Laurels
+- Laurel wreath — Laurel crown | Laurel wreath hat | Laurel crown hat | Wreath | Olive wreath | Laurels | Chaplet
 - Cocktail hat
 - Nurse's cap — Nurse cap | Nursing cap
 - Propeller beanie — Propeller hat | Beanie copter | Propeller beanie hat | Beanie copter hat | Whirlybird hat | Propeller cap
@@ -148,7 +148,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tudor bonnet — Beefeater hat | Yeoman's bonnet
 - Patrol cap — Field cap | Army cap | Fatigue cap | Castro cap | Military cap
 - Cycling cap — Casquette | Cycling hat
-- Cricket cap — Baggy green | Baggy green cap
+- Cricket cap — Baggy green | Baggy green cap | Test cap
 - Flying helmet — Aviator cap | Leather flying helmet | Flying cap
 - Hairnet
 - Scrub cap — Surgical cap | Surgeon's cap | Theatre cap | Bouffant cap
@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Welsh hat — Welsh tall hat | Welsh chimney hat
 - Pschent — Double Crown | Double crown of Egypt
 
-### Tier 5: expert (89)
+### Tier 5: expert (92)
 
 - Zucchetto — Zucchetto hat | Pileolus | Solideo
 - Biretta — Biretta hat | Berretta
@@ -186,7 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Picture hat — Gainsborough hat
 - Cartwheel hat
 - Cordobés — Sombrero cordobés | Cordobés hat | Sombrero cordobés hat | Flamenco hat
-- Custodian helmet — Bobby helmet | Police helmet | British police helmet
+- Custodian helmet — Bobby helmet | Police helmet | British police helmet | Bobby's helmet
 - Morion — Morion hat | Conquistador helmet
 - Kabuto — Kabuto hat | Samurai helmet
 - Stahlhelm — Stahlhelm hat | Coal scuttle helmet | German helmet
@@ -253,12 +253,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Legionnaire hat — Legionnaire cap | Legionnaires hat | Legionnaires cap | Flap hat | Hat with flap | Neck flap hat
 - Surf lifesaving cap — Lifesaver cap | Lifesaver's cap | Surf cap | Red and yellow cap
 - Cabbage tree hat
+- Smoking cap — Smoking hat
+- Terai hat — Terai
+- Porcupine roach — Roach headdress
 
-### Tier 6: rare jackpots (3)
+### Tier 6: rare jackpots (4)
 
 - Merry Widow hat
 - Camauro — Camauro hat
 - Gibus — Opera hat | Chapeau claque | Collapsible top hat | Gibus hat | Chapeau claque hat
+- Cappello romano — Saturno
 
 ## Refused on purpose (12)
 

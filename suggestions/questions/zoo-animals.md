@@ -6,7 +6,7 @@ Rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2379 answers)
+## Accepted now (2380 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiger — Tigers | Bengal tiger | Sumatran tiger | Siberian tiger | White Tiger | Tigress | Panthera tigris | Golden tiger | Tyger | Toger | Tiiger | Royal Bengal Tiger | Indian Tiger | Bengal | Panthera tigris tigris | Amur Tiger | Korean Tiger | Manchurian Tiger | Ussuri Tiger | Siberian | Panthera tigris altaica | Panthera tigris sumatrae
 - Zebra — Zebras
 - Kangaroo — Kangaroos | Roo | Wallaby | Wallabies | Kanga | Kangas | Joey | Joeys | Kangaru | Kangoroo | Kangarroo | Kanguroo | Gangaroo | Kangooroo | Känguru | Kangourou | Canguro | Canguru | Boomer | Flyer | Old man kangaroo | Old man roo | Big roo | Skippy | Skippy the bush kangaroo | Kangro | Wallabee | Wallabie | Wallabees | Wallabi | Wallabys | Wolaby | Wallerby
-- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen
+- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen | Penguin chick | Baby penguin | Manchot
 
 ### Tier 2: common (29)
 
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Otter — Otters | Sea otter
 - Lemur — Lemurs | Ring-tailed lemur | Lemurid | Ringtail lemur | Ringtail | Lemur catta
 - Wombat — Wombats | Vombatus | Vombatidae | Vombatid
-- Emu — Emus | Ostrich | Cassowary | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Casuarius | Cassowary bird
+- Emu — Emus | Ostrich | Cassowary | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Emu chick | Baby emu | Casuarius | Cassowary bird
 - Tortoise — Giant tortoise | Galapagos tortoise | Turtle
 - Parrot — Parrots | Macaw | Cockatoo
 - Deer — Reindeer | Moose | Elk
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Takin
 - Gharial
 - Tuatara
-- Kakapo — Kiwi | Kiwi bird | Apteryx | Keewee | Kiwee | Owl parrot | Strigops | Strigops habroptilus | Kakapo parrot | Cacapo | Cackapo | Flightless parrot
+- Kakapo — Kiwi | Kiwi bird | Apteryx | Keewee | Kiwee | Kiwi chick | Baby kiwi | Owl parrot | Strigops | Strigops habroptilus | Kakapo parrot | Cacapo | Cackapo | Flightless parrot
 - Shoebill
 - Opossum — Opposum | Opposums | American opossum | Didelphid | Didelphidae
 - Possum — Australian possum | Posom
@@ -485,7 +485,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Magellanic Penguin — Magellanic
 - Yellow-eyed Penguin — Yellow-eyed | Hoiho | Megadyptes
 - Elephant Bird — Aepyornis | Aepyornis maximus | Vorompatra | Apyornis
-- Steamer Duck — Tachyeres | Flightless duck
+- Steamer Duck — Tachyeres | Flightless duck | Flightless steamer duck
 - Flightless Cormorant — Galápagos Cormorant | Phalacrocorax harrisi | Nannopterum harrisi
 - Kagu — Cagou | Rhynochetos jubatus
 - Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
@@ -606,7 +606,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
 - Owlet — Owlets
 
-### Tier 5: expert (1794)
+### Tier 5: expert (1795)
 
 - Antilopine Kangaroo — Antilopine wallaroo | Antelope kangaroo | Osphranter antilopinus
 - Spotted-tailed Quoll — Tiger Quoll | Spot-tailed Quoll | Tiger cat | Dasyurus maculatus
@@ -2049,7 +2049,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo Island Emu
 - Tasmanian Emu
 - Atitlán Grebe — Giant Pied-billed Grebe
-- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis
+- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis | Flightless ibis
 - White-flippered Penguin — White-flippered little penguin
 - Brush-tailed Penguin — Brush-tailed penguins | Pygoscelis
 - Banded Penguin — Banded penguins | Spheniscus
@@ -2099,6 +2099,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Domestic Turkey — Broad Breasted White | Farm turkey
 - Stephens Island Wren — Lyall's Wren
 - Inaccessible Island Rail — Inaccessible rail | Flightless rail
+- New Caledonian Rail — New Caledonian wood rail
 - Accipiter — Accipiters
 - Buteo — Buteos
 - Falconet — Falconets

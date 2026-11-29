@@ -533,7 +533,9 @@
     "Patella bone",
     "Knee bone",
     "Kneepan",
-    "Patellae"
+    "Patellae",
+    "Pattela",
+    "Patela"
    ],
    "tier": 2
   },
@@ -707,7 +709,9 @@
     "Coxix",
     "Coccyks",
     "Cocksix",
-    "Koksix"
+    "Koksix",
+    "Butt bone",
+    "Bum bone"
    ],
    "tier": 3
   },
@@ -1063,7 +1067,8 @@
     "Ossa coxae",
     "Pelvic bones",
     "Hip bones",
-    "Innominate"
+    "Innominate",
+    "Hip girdle"
    ]
   },
   {

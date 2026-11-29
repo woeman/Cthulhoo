@@ -9,24 +9,60 @@
    "answer": "Oxygen",
    "aliases": [
     "Oxygen gas",
-    "Liquid oxygen"
+    "Liquid oxygen",
+    "Oxygen-16",
+    "Oxygen-18"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Oxygen-16",
+      "Oxygen-18"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Hydrogen",
    "aliases": [
     "Hydrogen gas",
-    "Liquid hydrogen"
+    "Liquid hydrogen",
+    "Deuterium",
+    "Tritium",
+    "Protium",
+    "Heavy hydrogen",
+    "Hydrogen-1",
+    "Hydrogen-2",
+    "Hydrogen-3"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Deuterium",
+      "Tritium",
+      "Protium",
+      "Heavy hydrogen",
+      "Hydrogen-1",
+      "Hydrogen-2",
+      "Hydrogen-3"
+     ],
+     "line": "Hydrogen by another name: an isotope. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Carbon",
    "aliases": [
     "Carbon 14",
     "Carbon 12",
-    "Radiocarbon"
+    "Radiocarbon",
+    "C-14",
+    "Carbon-13",
+    "C-13",
+    "C-12"
    ],
    "tier": 1,
    "lenient": [
@@ -34,7 +70,11 @@
      "said": [
       "Carbon 14",
       "Carbon 12",
-      "Radiocarbon"
+      "Radiocarbon",
+      "C-14",
+      "Carbon-13",
+      "C-13",
+      "C-12"
      ],
      "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
     }
@@ -67,9 +107,20 @@
    "aliases": [
     "Azote",
     "Nitrogen gas",
-    "Liquid nitrogen"
+    "Liquid nitrogen",
+    "Nitrogen-14",
+    "Nitrogen-15"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Nitrogen-14",
+      "Nitrogen-15"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Silver",
@@ -219,9 +270,18 @@
   {
    "answer": "Potassium",
    "aliases": [
-    "Kalium"
+    "Kalium",
+    "Potassium-40"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Potassium-40"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Magnesium",
@@ -274,17 +334,35 @@
    "answer": "Iodine",
    "aliases": [
     "Ioden",
-    "Eyeodine"
+    "Eyeodine",
+    "Iodine-131"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Iodine-131"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Fluorine",
    "aliases": [
     "Fluorine gas",
-    "Florine"
+    "Florine",
+    "Fluorine-18"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Fluorine-18"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Radon",
@@ -293,18 +371,38 @@
     "Radium emanation",
     "Emanation",
     "Thoron",
-    "Radon gas"
+    "Radon gas",
+    "Radon-222"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Radon-222"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Phosphorus",
    "aliases": [
     "Phosphorous",
     "Phosphor",
-    "Fosforus"
+    "Fosforus",
+    "Phosphorus-32",
+    "P-32"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Phosphorus-32",
+      "P-32"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Nickel",
@@ -312,7 +410,18 @@
   },
   {
    "answer": "Cobalt",
-   "tier": 4
+   "aliases": [
+    "Cobalt-60"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Cobalt-60"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Xenon",
@@ -324,7 +433,18 @@
   },
   {
    "answer": "Radium",
-   "tier": 4
+   "aliases": [
+    "Radium-226"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Radium-226"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Boron",
@@ -372,17 +492,39 @@
   },
   {
    "answer": "Polonium",
+   "aliases": [
+    "Polonium-210"
+   ],
    "tier": 4,
-   "lore": "Named by Marie Curie after her homeland, Poland."
+   "lore": "Named by Marie Curie after her homeland, Poland.",
+   "lenient": [
+    {
+     "said": [
+      "Polonium-210"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Caesium",
    "aliases": [
     "Cesium",
     "Seesium",
-    "Seezium"
+    "Seezium",
+    "Caesium-137",
+    "Cesium-137"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Caesium-137",
+      "Cesium-137"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Bismuth",
@@ -390,7 +532,20 @@
   },
   {
    "answer": "Strontium",
-   "tier": 4
+   "aliases": [
+    "Strontium-90",
+    "Sr-90"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Strontium-90",
+      "Sr-90"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Barium",
@@ -427,11 +582,33 @@
   },
   {
    "answer": "Thorium",
-   "tier": 4
+   "aliases": [
+    "Thorium-232"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Thorium-232"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Americium",
-   "tier": 4
+   "aliases": [
+    "Americium-241"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Americium-241"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Californium",
@@ -510,10 +687,21 @@
    "answer": "Technetium",
    "aliases": [
     "Eka-manganese",
-    "Masurium"
+    "Masurium",
+    "Technetium-99m",
+    "Technetium-99"
    ],
    "tier": 5,
-   "lore": "The first element made artificially, in 1937."
+   "lore": "The first element made artificially, in 1937.",
+   "lenient": [
+    {
+     "said": [
+      "Technetium-99m",
+      "Technetium-99"
+     ],
+     "line": "An isotope: the element with a neutron count. The deep rounds off. Counted."
+    }
+   ]
   },
   {
    "answer": "Ruthenium",
@@ -835,6 +1023,10 @@
   },
   {
    "answer": "Steel",
+   "aliases": [
+    "Cast iron",
+    "Pig iron"
+   ],
    "reason": "An alloy of iron and carbon, not an element."
   },
   {
@@ -847,10 +1039,21 @@
   },
   {
    "answer": "Water",
+   "aliases": [
+    "H2O",
+    "Heavy water"
+   ],
    "reason": "A compound: two hydrogens and an oxygen."
   },
   {
    "answer": "Salt",
+   "aliases": [
+    "Sodium chloride",
+    "NaCl",
+    "Table salt",
+    "Sea salt",
+    "Rock salt"
+   ],
    "reason": "A compound, not an element. Half of it is sodium."
   },
   {
@@ -1014,14 +1217,6 @@
    "reason": "A molecule of three oxygen atoms. Plain oxygen would have counted."
   },
   {
-   "answer": "Deuterium",
-   "aliases": [
-    "Tritium",
-    "Protium"
-   ],
-   "reason": "An isotope of hydrogen: heavier, but the same element."
-  },
-  {
    "answer": "Bauxite",
    "aliases": [
     "Iron ore",
@@ -1032,7 +1227,14 @@
     "Galena",
     "Cinnabar",
     "Haematite",
-    "Hematite"
+    "Hematite",
+    "Magnetite",
+    "Lodestone",
+    "Malachite",
+    "Pitchblende",
+    "Uraninite",
+    "Cassiterite",
+    "Chalcopyrite"
    ],
    "reason": "An ore. The element is still locked inside it."
   },
@@ -1053,7 +1255,19 @@
     "Actinides",
     "Transition metal",
     "Metal",
-    "Gas"
+    "Gas",
+    "Alkaline earth metal",
+    "Alkaline earth metals",
+    "Metalloid",
+    "Metalloids",
+    "Precious metal",
+    "Precious metals",
+    "Heavy metal",
+    "Heavy metals",
+    "Noble metal",
+    "Inert gas",
+    "Inert gases",
+    "Chalcogen"
    ],
    "reason": "A family of elements. Name one member."
   },
@@ -1066,9 +1280,149 @@
     "White gold",
     "Rose gold",
     "Sterling silver",
-    "Stainless steel"
+    "Stainless steel",
+    "Nickel silver",
+    "Gunmetal",
+    "Cupronickel"
    ],
    "reason": "An alloy: a blend of metals, not an element."
+  },
+  {
+   "answer": "Carbon dioxide",
+   "aliases": [
+    "CO2",
+    "Dry ice"
+   ],
+   "reason": "A compound: one carbon and two oxygens. Either on its own would have counted."
+  },
+  {
+   "answer": "Carbon monoxide",
+   "reason": "A compound: one carbon and one oxygen. Either on its own would have counted."
+  },
+  {
+   "answer": "Ammonia",
+   "aliases": [
+    "Methane",
+    "Methanol",
+    "Ethanol",
+    "Alcohol",
+    "Acetone",
+    "Glucose",
+    "Sugar",
+    "Rust",
+    "Iron oxide",
+    "Hydrogen peroxide",
+    "Peroxide",
+    "Bleach",
+    "Baking soda",
+    "Bicarb soda",
+    "Sodium bicarbonate",
+    "Caffeine",
+    "Nitrous oxide",
+    "Laughing gas",
+    "Propane",
+    "Butane",
+    "Copper sulphate",
+    "Copper sulfate",
+    "Zinc oxide",
+    "Titanium dioxide",
+    "Calcium carbonate",
+    "Limestone",
+    "Chalk",
+    "Hydrogen sulphide",
+    "Hydrogen sulfide",
+    "Sulphuric acid",
+    "Sulfuric acid",
+    "Hydrochloric acid",
+    "Nitric acid",
+    "Nitroglycerin",
+    "Potash",
+    "Saltpetre",
+    "Saltpeter",
+    "Ammonium nitrate",
+    "Vinegar",
+    "TNT",
+    "Sodium hydroxide",
+    "Caustic soda",
+    "Lye"
+   ],
+   "reason": "A compound: several elements joined together. Any one of them alone would have counted."
+  },
+  {
+   "answer": "Proton",
+   "aliases": [
+    "Protons",
+    "Electron",
+    "Electrons",
+    "Neutron",
+    "Neutrons",
+    "Quark",
+    "Positron",
+    "Neutrino",
+    "Higgs boson"
+   ],
+   "reason": "A particle inside every atom, not an element."
+  },
+  {
+   "answer": "Atom",
+   "aliases": [
+    "Atoms",
+    "Molecule",
+    "Molecules",
+    "Isotope",
+    "Isotopes"
+   ],
+   "reason": "A building block, not an element. Name the element it belongs to."
+  },
+  {
+   "answer": "Element",
+   "aliases": [
+    "Elements",
+    "Chemical element",
+    "Chemical elements",
+    "Periodic table"
+   ],
+   "reason": "Which one? There are 118 to choose from."
+  },
+  {
+   "answer": "Phlogiston",
+   "reason": "Not an element, nor anything at all: a theory of fire that chemistry dropped in the 1780s."
+  },
+  {
+   "answer": "Orichalcum",
+   "reason": "A metal of legend, said to come from Atlantis. Not on the table."
+  },
+  {
+   "answer": "Naquadah",
+   "reason": "Fictional, from Stargate."
+  },
+  {
+   "answer": "Tiberium",
+   "reason": "Fictional: the green crystal of Command & Conquer."
+  },
+  {
+   "answer": "Carbonite",
+   "reason": "Fictional. Han Solo was frozen in it."
+  },
+  {
+   "answer": "Beskar",
+   "reason": "Fictional. Mandalorian armour is made of it."
+  },
+  {
+   "answer": "Uru",
+   "reason": "Fictional. Thor's hammer was forged from it."
+  },
+  {
+   "answer": "Valyrian steel",
+   "reason": "Fictional, and an alloy even in Westeros."
+  },
+  {
+   "answer": "Neptune",
+   "reason": "A planet. The element named after it would have counted."
+  },
+  {
+   "answer": "Pluto",
+   "reason": "A dwarf planet these days. The element named after it would have counted."
   }
  ],
  "section": "Periodic table",

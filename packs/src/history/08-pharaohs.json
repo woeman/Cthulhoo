@@ -1452,7 +1452,8 @@
    "answer": "Peribsen",
    "aliases": [
     "Pharaoh Peribsen",
-    "King Peribsen"
+    "King Peribsen",
+    "Seth-Peribsen"
    ],
    "tier": 4
   },
@@ -3445,6 +3446,21 @@
    "tier": 5
   },
   {
+   "answer": "Augustus",
+   "aliases": [
+    "Octavian",
+    "Caesar Augustus",
+    "Augustus Caesar"
+   ],
+   "tier": 5,
+   "lore": "Rome's first emperor. After Cleopatra, Egypt's priests carved him into their temples as pharaoh, cartouche and all.",
+   "lenient": [
+    {
+     "line": "Rome's emperor, not a king of Egypt, but Egypt's temples carved him as pharaoh. The deep lets him in."
+    }
+   ]
+  },
+  {
    "answer": "Nitocris",
    "aliases": [
     "Nitokris",
@@ -3458,6 +3474,20 @@
    ],
    "tier": 6,
    "lore": "Herodotus says she drowned her brother's killers in a flooded banquet hall. She may never have existed."
+  },
+  {
+   "answer": "Khentkaus I",
+   "aliases": [
+    "Khentkaus",
+    "Khentkawes"
+   ],
+   "tier": 6,
+   "lore": "A queen of the Fourth Dynasty whose title can be read as 'king of Upper and Lower Egypt'. Scholars still argue whether she ruled.",
+   "lenient": [
+    {
+     "line": "Her title may say she ruled, and the deep gives her the benefit of the doubt."
+    }
+   ]
   }
  ],
  "traps": [
@@ -3496,7 +3526,8 @@
     "Hathor",
     "Sekhmet",
     "Atum",
-    "Khnum"
+    "Khnum",
+    "Nephthys"
    ],
    "reason": "A god, not a king."
   },
@@ -3572,6 +3603,27 @@
   {
    "answer": "Joseph",
    "reason": "Pharaoh's right hand in Genesis, never pharaoh himself."
+  },
+  {
+   "answer": "Ahkmenrah",
+   "aliases": [
+    "Kahmunrah"
+   ],
+   "reason": "A pharaoh of Night at the Museum, and only there."
+  },
+  {
+   "answer": "Yami Yugi",
+   "reason": "Yu-Gi-Oh!'s pharaoh, and only there."
+  },
+  {
+   "answer": "Mutnedjmet",
+   "aliases": [
+    "Isetnofret",
+    "Hetepheres",
+    "Ahmose-Nefertari",
+    "Ahhotep"
+   ],
+   "reason": "A royal wife, a queen, but never pharaoh."
   }
  ],
  "section": "World history",

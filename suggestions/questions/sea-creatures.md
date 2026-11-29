@@ -12,7 +12,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (7)
 
-- Shark — Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark | Shark fish | White pointer | Carcharodon | Carcharodon carcharias | Hammerhead Shark | Sphyrna | Galeocerdo | Galeocerdo cuvier | Zambezi shark | Carcharhinus leucas | White death | Great white pointer | Sphyrnidae | Tiger | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler
+- Shark — Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark | Shark fish | White pointer | Carcharodon | Carcharodon carcharias | Hammerhead Shark | Sphyrna | Galeocerdo | Galeocerdo cuvier | Zambezi shark | Carcharhinus leucas | White death | Great white pointer | Pointer | Sphyrnidae | Tiger | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler | Freshwater whaler | Swan River whaler
 - Whale — Whales | Blue whale | Humpback | Humpback whale | Sperm whale | Blue | Sibbald's rorqual | Sulphur-bottom | Sulphur-bottom whale | Balaenoptera musculus | Blue wail | Migaloo | Megaptera novaeangliae | Megaptera | Humphrey | Humpy | Humpie | Cachalot | Moby Dick | Sperm | Physeter macrocephalus | Spermaceti whale | Mocha Dick | Moby | Monstro | Physeter
 - Dolphin — Dolphins | Bottlenose dolphin | Porpoise | Delfin | Delphin | Dolfin | Dholphin | Olphin | Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin | Porpoises | Porpus | Porpose
 - Octopus — Octopuses | Octopi | Octopusses | Octopodes | Octopod | Devil fish | Pulpo | Polpo | Tako | Octopoda | Occy | Occie | Baby octopus | Moscardini | Pieuvre | Poulpe | Wheke
@@ -254,7 +254,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zebra — Stegostoma | Stegostoma tigrinum | Stegostoma fasciatum
 - Cigar Shark — Isistius brasiliensis
 - Frilled — Chlamydoselachus anguineus
-- Carcharias — Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurses | Gray nurse | Ragged tooth
+- Carcharias — Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurses | Gray nurse | Ragged tooth | Spotted ragged-tooth | Spotted raggie
 - Squalidae — Dog shark
 - Whitetip shark
 - Carcharhinus falciformis
@@ -262,8 +262,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sandbar — Carcharhinus plumbeus | Brown shark | Thickskin shark
 - Lamna nasus — Lamna
 - Lamna ditropis
-- Hexanchus griseus — Hexanchidae
-- Notorynchus cepedianus — Notorynchus | Broadnose sevengill
+- Hexanchus griseus — Hexanchidae | Bluntnose shark
+- Notorynchus cepedianus — Notorynchus | Broadnose sevengill | Broadnose shark
 - Heterodontus francisci
 - Heterodontus portusjacksoni — PJ | PJ shark
 - Hemiscyllium ocellatum — Epaulet shark
@@ -298,7 +298,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hybodont
 - Carcharhinus albimarginatus
 - Heterodontiformes — Heterodontidae
-- Lamnidae — Lamniformes
+- Lamnidae — Lamniformes | Lamnid | Lamnids
 - Pilot Whale — Pothead Whale | Pilot | Globicephala | Caaing whale | Ca'ing whale
 - Harbour Porpoise — Harbor Porpoise | Common Porpoise | Phocoena phocoena | Puffing pig | Herring hog | Mereswine
 - Pink River Dolphin — Amazon River Dolphin | Boto | Amazon Dolphin | Pink Dolphin | Inia geoffrensis | Inia | Bouto | Bufeo
@@ -1375,12 +1375,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hemigaleidae
 - Chaenogaleus macrostoma
 - Hemipristis elongata — Hemipristis
-- Nebrius ferrugineus — Nebrius | Tawny nurse
+- Nebrius ferrugineus — Nebrius | Tawny nurse | Tawny shark
 - Brachaelurus waddi
 - Parascyllium variolatum
 - Parascyllium collare
 - Eucrossorhinus dasypogon — Tasseled Wobbegong
-- Orectolobus ornatus
+- Orectolobus ornatus — Ornate wobby
 - Squatina japonica
 - Somniosus pacificus
 - Centroscymnus coelolepis — Portuguese shark
@@ -1495,7 +1495,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Short-tail Nurse Shark — Pseudoginglymostoma brevicaudatum
 - Rusty Carpetshark — Parascyllium ferrugineum
 - Bluegrey Carpetshark — Brachaelurus colcloughi | Colclough's shark
-- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark
+- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark | Grey carpet shark | Gray carpet shark
 - Slender Bamboo Shark — Chiloscyllium indicum
 - Papuan Epaulette Shark — Hemiscyllium hallstromi
 - Speckled Carpetshark — Hemiscyllium trispeculare

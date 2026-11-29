@@ -22,7 +22,7 @@
    "group": "Business",
    "file": "economics.json",
    "prompts": 90,
-   "answers": 9953
+   "answers": 9963
   },
   {
    "id": "ethics",
@@ -70,7 +70,7 @@
    "asOf": "2026-11-28",
    "file": "geography.json",
    "prompts": 90,
-   "answers": 19972
+   "answers": 19974
   },
   {
    "id": "languages",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 90,
-   "answers": 17434
+   "answers": 17435
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 90,
-   "answers": 19261
+   "answers": 19275
   },
   {
    "id": "accounting",
@@ -118,7 +118,7 @@
    "asOf": "2026-11-28",
    "file": "marketing.json",
    "prompts": 90,
-   "answers": 19494
+   "answers": 19498
   },
   {
    "id": "law",

@@ -6,7 +6,7 @@ Rules: Any king or queen who ruled Egypt as pharaoh, from the first dynasties to
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (198 answers)
+## Accepted now (200 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qa'a — Pharaoh Qa'a | King Qa'a | Bieneches | Pharaoh Bieneches | King Bieneches
 - Semerkhet — Pharaoh Semerkhet | King Semerkhet | Semempses | Pharaoh Semempses | King Semempses
 - Anedjib — Pharaoh Anedjib | King Anedjib | Adjib | Enezib | Miebis | Pharaoh Adjib | Pharaoh Enezib | Pharaoh Miebis | King Adjib | King Enezib | King Miebis
-- Peribsen — Pharaoh Peribsen | King Peribsen
+- Peribsen — Pharaoh Peribsen | King Peribsen | Seth-Peribsen
 - Tausret — Twosret | Pharaoh Tausret | Pharaoh Twosret | Queen Tausret | Queen Twosret | Tawosret | Twosre | Pharaoh Tawosret | Pharaoh Twosre | Queen Tawosret | Queen Twosre
 - Siptah — Pharaoh Siptah | King Siptah | Merenptah Siptah | Ramesses Siptah | Pharaoh Merenptah Siptah | Pharaoh Ramesses Siptah | King Merenptah Siptah | King Ramesses Siptah
 - Kamose — Pharaoh Kamose | King Kamose | Wadjkheperre | Pharaoh Wadjkheperre | King Wadjkheperre
@@ -111,7 +111,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scorpion — Scorpion King | King Scorpion | Scorpion I | Scorpion II | Pharaoh Scorpion | Pharaoh Scorpion I | Pharaoh Scorpion II | King Scorpion I | King Scorpion II
 - Djet — Wadj | Uadji | Pharaoh Djet | Pharaoh Wadj | Pharaoh Uadji | King Djet | King Wadj | King Uadji | Serpent King
 
-### Tier 5: expert (108)
+### Tier 5: expert (109)
 
 - Ptolemy IV — Ptolemy 4 | Ptolemy the Fourth | Pharaoh Ptolemy IV | King Ptolemy IV | Ptolemy IV Philopator | Ptolemy Philopator | Pharaoh Ptolemy IV Philopator | Pharaoh Ptolemy Philopator | King Ptolemy IV Philopator | King Ptolemy Philopator
 - Ptolemy VI — Ptolemy 6 | Ptolemy the Sixth | Pharaoh Ptolemy VI | King Ptolemy VI | Ptolemy VI Philometor | Ptolemy Philometor | Pharaoh Ptolemy VI Philometor | Pharaoh Ptolemy Philometor | King Ptolemy VI Philometor | King Ptolemy Philometor
@@ -221,12 +221,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Berenice III — Cleopatra Berenice | Pharaoh Berenice III | Pharaoh Cleopatra Berenice | Queen Berenice III | Queen Cleopatra Berenice
 - Arsinoe IV — Pharaoh Arsinoe IV | Queen Arsinoe IV
 - Cleopatra V Tryphaena — Cleopatra V | Cleopatra VI | Cleopatra Tryphaena | Cleopatra VI Tryphaena | Pharaoh Cleopatra V Tryphaena | Pharaoh Cleopatra V | Pharaoh Cleopatra VI | Pharaoh Cleopatra Tryphaena | Pharaoh Cleopatra VI Tryphaena | Queen Cleopatra V Tryphaena | Queen Cleopatra V | Queen Cleopatra VI | Queen Cleopatra Tryphaena | Queen Cleopatra VI Tryphaena
+- Augustus — Octavian | Caesar Augustus | Augustus Caesar
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (2)
 
 - Nitocris — Nitokris | Neitiqerty | Pharaoh Nitocris | Pharaoh Nitokris | Pharaoh Neitiqerty | Queen Nitocris | Queen Nitokris | Queen Neitiqerty
+- Khentkaus I — Khentkaus | Khentkawes
 
-## Refused on purpose (16)
+## Refused on purpose (19)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -234,7 +236,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Imhotep — "The genius behind Djoser's pyramid, later worshipped as a god. Never pharaoh."
 - Nefertari — "Ramesses II's beloved queen, with a stunning tomb. A queen, never pharaoh."
 - Tiye — "Amenhotep III's powerful queen, never pharaoh."
-- Anubis | Ra | Osiris | Horus | Set | Seth | Isis | Amun | Amun-Ra | Aten | Thoth | Bastet | Sobek | Ptah | Hathor | Sekhmet | Atum | Khnum — "A god, not a king."
+- Anubis | Ra | Osiris | Horus | Set | Seth | Isis | Amun | Amun-Ra | Aten | Thoth | Bastet | Sobek | Ptah | Hathor | Sekhmet | Atum | Khnum | Nephthys — "A god, not a king."
 - Sphinx | Great Sphinx — "A monument, not a king. It probably wears Khafre's face."
 - Mark Antony | Marc Antony — "Cleopatra's Roman lover, never pharaoh."
 - Julius Caesar | Caesar — "Cleopatra's lover and, she said, Caesarion's father. Never pharaoh."
@@ -246,3 +248,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cleopatra Selene | Cleopatra Selene II — "Cleopatra's daughter. She became queen of Mauretania, not Egypt."
 - Pharaoh | Pharoah | Pharaohs | Faro | King | Queen | King of Egypt — "That is the job. Name someone who held it."
 - Joseph — "Pharaoh's right hand in Genesis, never pharaoh himself."
+- Ahkmenrah | Kahmunrah — "A pharaoh of Night at the Museum, and only there."
+- Yami Yugi — "Yu-Gi-Oh!'s pharaoh, and only there."
+- Mutnedjmet | Isetnofret | Hetepheres | Ahmose-Nefertari | Ahhotep — "A royal wife, a queen, but never pharaoh."

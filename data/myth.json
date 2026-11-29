@@ -33,7 +33,7 @@
         {"answer": "Helios", "aliases": ["Helius"], "tier": 2},
         {"answer": "Uranus", "aliases": ["Ouranos", "Uranos"], "tier": 2, "lore": "The sky itself, overthrown by his son Cronus with a sickle."},
         {"answer": "Heracles", "aliases": ["Herakles", "Hercules", "Alcides"], "tier": 2, "lore": "Born a mortal hero, made a god at his death, and married to Hebe on Olympus.", "lenient": [{"said": ["Hercules"], "line": "The Roman name, in a Greek question. You saw the Disney film. Counted."}]},
-        {"answer": "Rhea", "aliases": ["Rheia", "Rea", "Ria"], "tier": 3},
+        {"answer": "Rhea", "aliases": ["Rheia", "Rea", "Ria", "Reya"], "tier": 3},
         {"answer": "Selene", "aliases": ["Mene", "Selini"], "tier": 3},
         {"answer": "Eos", "tier": 3},
         {"answer": "Hypnos", "tier": 3},
@@ -154,6 +154,7 @@
         {"answer": "Cybele", "aliases": ["Kybele", "Mother of the Gods", "Meter Theon"], "tier": 4},
         {"answer": "Typhon", "aliases": ["Typhoeus", "Typhaon", "Typhos"], "tier": 4, "lore": "Gaia's last and most fearsome son, a storm giant crowned with a hundred serpent heads, who fought Zeus for the throne of the cosmos and lost.", "lenient": [{"line": "More monster than god. Its family is divine, which is how it got in. Counted."}]},
         {"answer": "Echidna", "tier": 4, "lore": "Half woman, half serpent, the nymph Hesiod made mother of monsters: Cerberus, the Hydra and the Chimera were among her brood.", "lenient": [{"line": "More monster than god. Its family is divine, which is how it got in. Counted."}]},
+        {"answer": "Chiron", "aliases": ["Cheiron"], "tier": 4, "lore": "The wise centaur who taught Achilles, Asclepius and Jason. A son of Cronus, he was immortal until he gave it up.", "lenient": [{"line": "A centaur, not a god, but a son of Cronus and immortal until he chose otherwise. The deep lets him in."}]},
         {"answer": "Aglaea", "aliases": ["Aglaia"], "tier": 5},
         {"answer": "Euphrosyne", "tier": 5},
         {"answer": "Eunomia", "tier": 5},
@@ -252,8 +253,13 @@
         {"answer": "Cymopoleia", "aliases": ["Kymopoleia"], "tier": 5},
         {"answer": "Pandia", "tier": 5},
         {"answer": "Amphiaraus", "aliases": ["Amphiaraos"], "tier": 5},
+        {"answer": "Electra", "aliases": ["Elektra"], "tier": 5, "lore": "An Oceanid, a sea nymph, and mother of Iris the rainbow and of the Harpies."},
+        {"answer": "Ladon", "tier": 5, "lore": "A river god of Arcadia, and in some tellings Daphne's father. He shares his name with the dragon of the golden apples."},
+        {"answer": "Tithonus", "aliases": ["Tithonos"], "tier": 5, "lore": "A Trojan prince. Eos won him eternal life but forgot eternal youth, so he withered into a cicada.", "lenient": [{"line": "A mortal made immortal, if not young, so the deep lets him in."}]},
+        {"answer": "Medea", "tier": 5, "lore": "The sorceress of Colchis, granddaughter of Helios. Some poets made her immortal, Achilles's bride in Elysium.", "lenient": [{"line": "A sorceress with the Sun for a grandfather. Some poets made her immortal, so the deep lets her in."}]},
         {"answer": "Ophion", "tier": 6, "lore": "A serpent who ruled Olympus before Cronus did, until he was cast down into the ocean."},
-        {"answer": "Phanes", "aliases": ["Protogonos"], "tier": 6, "lore": "A golden-winged god who hatched from a cosmic egg at the start of time, in Orphic myth."}
+        {"answer": "Phanes", "aliases": ["Protogonos"], "tier": 6, "lore": "A golden-winged god who hatched from a cosmic egg at the start of time, in Orphic myth."},
+        {"answer": "Dolos", "tier": 6, "lore": "The spirit of trickery. In one of Aesop's fables he copied Truth in clay and ran out before the feet."}
       ],
       "traps": [
         {"answer": "Jupiter", "aliases": ["Jove"], "reason": "His Roman name. The Greeks had another."},
@@ -275,18 +281,21 @@
         {"answer": "Faunus", "reason": "Roman, though he has a Greek look-alike."},
         {"answer": "Sol", "aliases": ["Luna", "Terra", "Tellus", "Somnus", "Fortuna", "Liber", "Bellona", "Nox", "Latona", "Discordia", "Lucina", "Juventas", "Salacia", "Victoria", "Libera", "Dis Pater", "Lucifer", "Vesper", "Parcae", "Gratiae", "Aquilo", "Favonius", "Auster"], "reason": "A Roman name. The Greeks had their own."},
         {"answer": "Achilles", "reason": "Half-divine, wholly mortal. Ask his heel."},
-        {"answer": "Odysseus", "aliases": ["Ulysses", "Perseus", "Theseus", "Jason", "Orpheus", "Hector", "Ajax", "Bellerophon", "Agamemnon", "Oedipus", "Icarus", "Daedalus", "Narcissus", "Midas", "Paris", "Helen of Troy", "Sisyphus", "Tantalus", "Atalanta"], "reason": "A mortal hero, however cunning."},
+        {"answer": "Odysseus", "aliases": ["Ulysses", "Perseus", "Theseus", "Jason", "Orpheus", "Hector", "Ajax", "Bellerophon", "Agamemnon", "Oedipus", "Icarus", "Daedalus", "Narcissus", "Midas", "Paris", "Helen of Troy", "Sisyphus", "Tantalus", "Atalanta", "Philoctetes"], "reason": "A mortal hero, however cunning."},
         {"answer": "Pandora", "reason": "The first mortal woman. The jar was her undoing."},
         {"answer": "Medusa", "aliases": ["Gorgon", "Gorgons"], "reason": "A Gorgon. A monster, not a goddess."},
-        {"answer": "Minotaur", "aliases": ["Cerberus", "Hydra", "Cyclops", "Chimera", "Pegasus", "Sphinx", "Centaur", "Harpy", "Siren", "Scylla", "Charybdis", "Python", "Satyr", "Brontes", "Steropes", "Cyclopes"], "reason": "A monster, not a god."},
+        {"answer": "Minotaur", "aliases": ["Cerberus", "Hydra", "Cyclops", "Chimera", "Pegasus", "Sphinx", "Centaur", "Harpy", "Siren", "Scylla", "Charybdis", "Python", "Satyr", "Brontes", "Steropes", "Cyclopes", "Polyphemus"], "reason": "A monster, not a god."},
         {"answer": "Titan", "aliases": ["Titans"], "reason": "Which Titan? There were twelve in the first generation alone."},
         {"answer": "Olympus", "aliases": ["Mount Olympus"], "reason": "The mountain, not a god."},
-        {"answer": "Odin", "aliases": ["Thor", "Loki", "Freya"], "reason": "Norse, not Greek."},
+        {"answer": "Odin", "aliases": ["Thor", "Loki", "Freya", "Mimir", "Baldur", "Heimdall", "Frigg"], "reason": "Norse, not Greek."},
         {"answer": "Ra", "aliases": ["Osiris", "Isis", "Anubis", "Horus"], "reason": "Egyptian, not Greek."},
         {"answer": "Cthulhu", "reason": "Not Greek. A monster from H. P. Lovecraft's stories."},
         {"answer": "Xena", "reason": "A warrior princess from 1990s television."},
         {"answer": "Olympians", "aliases": ["Olympian", "Twelve Olympians", "Olympian gods"], "reason": "Which Olympian? There were twelve on the mountain."},
-        {"answer": "God of war", "aliases": ["Goddess of war", "God of the sea", "God of thunder", "God of the underworld", "God of wine", "God of love", "Goddess of love", "Goddess of wisdom", "Goddess of the hunt", "King of the gods", "Queen of the gods", "Sun god", "Messenger god", "Messenger of the gods"], "reason": "That is a title, not a name. Who held it?"}
+        {"answer": "God of war", "aliases": ["Goddess of war", "God of the sea", "God of thunder", "God of the underworld", "God of wine", "God of love", "Goddess of love", "Goddess of wisdom", "Goddess of the hunt", "King of the gods", "Queen of the gods", "Sun god", "Messenger god", "Messenger of the gods"], "reason": "That is a title, not a name. Who held it?"},
+        {"answer": "Endymion", "reason": "A mortal shepherd. The Moon loved him and he sleeps forever, but he never became a god."},
+        {"answer": "Percy Jackson", "aliases": ["Annabeth", "Annabeth Chase"], "reason": "A demigod of modern books. Half a god doesn't count."},
+        {"answer": "Death", "aliases": ["Victory", "Night", "Rainbow", "Sleep", "Strife", "Discord", "Fortune", "Justice", "Peace", "Chance", "Revenge", "Wisdom", "Sun", "Dawn", "Sea", "Sky"], "reason": "A translation, not a name. Name the god in Greek and it counts."}
       ]
     },
     {
