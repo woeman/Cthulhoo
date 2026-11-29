@@ -1,0 +1,97 @@
+id: statistics-terms
+text: Name a term from statistics.
+category: science
+flavor: Means, medians and lies, damned lies. The deep is an outlier, and proud of it.
+rules: Any word or phrase used in statistics or probability, by its usual name.
+---
+1 Mean | Average | Arithmetic mean
+1 Median
+1 Mode
+1 Range
+1 Standard deviation | SD | Std dev
+1 Percentage | Percent
+2 Variance
+2 Probability
+2 Correlation | Correlation coefficient
+2 Outlier
+2 Sample | Sampling | Sample size
+2 Population
+2 Normal distribution | Bell curve | Gaussian distribution | Gaussian
+2 Percentile | Quartile | Interquartile range | IQR | Decile
+2 Regression | Linear regression | Line of best fit
+2 Hypothesis | Null hypothesis | Hypothesis test | Alternative hypothesis
+2 P-value | P value
+2 Confidence interval
+2 Margin of error
+2 Bias | Sampling bias | Selection bias
+2 Histogram
+2 Bar chart | Bar graph
+2 Pie chart
+2 Scatter plot | Scatterplot | Scatter graph
+2 Box plot | Box and whisker plot | Box-and-whisker
+2 Frequency | Frequency table
+2 Data | Dataset | Data set
+2 Variable | Independent variable | Dependent variable
+2 Causation | Correlation is not causation
+2 Statistical significance | Significance | Significant
+2 Random sample | Randomisation | Randomization
+2 Control group
+2 Skew | Skewness | Skewed
+2 Distribution
+2 Standard error
+2 Z-score | Z score
+3 T-test | T test | Student's t-test
+3 Chi-squared | Chi-square | Chi squared test
+3 Weighted average | Weighted mean
+3 Index | Index number
+3 Trend
+3 Moving average
+3 Expected value | Expectation
+3 Odds
+3 Survey | Census | Poll
+3 Bayes' theorem | Bayes theorem | Bayesian
+3 Central limit theorem
+3 Law of large numbers
+3 Kurtosis
+3 Binomial distribution | Binomial
+3 Poisson distribution | Poisson
+3 Degrees of freedom
+3 Type I error | False positive | Type 1 error
+3 Type II error | False negative | Type 2 error
+3 Covariance
+3 R-squared | R squared | Coefficient of determination
+3 ANOVA | Analysis of variance
+3 Geometric mean
+3 Harmonic mean
+3 Stem and leaf plot | Stem-and-leaf
+3 Cumulative frequency | Ogive
+3 Stratified sampling | Cluster sampling | Systematic sampling | Quota sampling | Convenience sampling
+3 Simpson's paradox
+3 Regression to the mean
+3 Survivorship bias
+3 Confounding variable | Confounder | Lurking variable
+3 Placebo
+3 Double-blind | Double blind | Blind trial | Randomised controlled trial | RCT
+3 Monte Carlo | Monte Carlo simulation
+3 Bootstrapping | Bootstrap
+3 Markov chain
+3 Random variable
+3 Conditional probability
+3 Independent events | Mutually exclusive
+3 Uniform distribution
+3 Exponential distribution
+3 Log-normal distribution | Lognormal
+3 Student's t-distribution | T-distribution
+3 Overfitting
+3 Multicollinearity
+3 Heteroskedasticity | Heteroscedasticity
+3 Autocorrelation
+3 Time series
+3 Seasonally adjusted | Seasonal adjustment
+3 Interpolation | Extrapolation
+3 Sigma | Six sigma
+3 Gini coefficient
+3 Likelihood | Maximum likelihood
+3 Prior | Posterior
+6 Student | William Sealy Gosset | Gosset :: The t-test's inventor, William Gosset, worked for Guinness, which barred staff from publishing. So he signed his papers Student.
+x Maths | Mathematics | Number | Numbers | Graph | Chart | Table | Calculator | Spreadsheet | Excel :: Which term? The deep wants a word from statistics.
