@@ -277,6 +277,16 @@ if (existsSync(easyDir)) {
   if (prompts.length) {
     writeFileSync(join(root, "data", "easy.json"), JSON.stringify({ prompts }) + "\n");
     console.log(`easy daily questions: ${prompts.length} prompts, ${prompts.reduce((n, q) => n + q.answers.length, 0)} answers`);
+    // data/difficulty.json: every easy daily question is easy and kept out of
+    // Classic ("easyOnly"); data/src/difficulty.json labels the rest by hand.
+    const handPath = join(root, "data", "src", "difficulty.json");
+    const hand = existsSync(handPath) ? JSON.parse(readFileSync(handPath, "utf8")) : { easy: [], hard: [] };
+    const difficulty = {};
+    for (const id of hand.easy ?? []) difficulty[id] = "easy";
+    for (const id of hand.hard ?? []) difficulty[id] = "hard";
+    for (const q of prompts) difficulty[q.id] = "easy";
+    const easyOnly = prompts.map((q) => q.id);
+    writeFileSync(join(root, "data", "difficulty.json"), JSON.stringify({ difficulty, easyOnly }, null, 1) + "\n");
   }
 }
 
