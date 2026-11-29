@@ -12,23 +12,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (9)
 
-- Psycho — Psycho 1960
+- Psycho — Psycho 1960 | Physco | Phsyco | Pshyco | Physcho
 - The Birds — The Birds 1963
 - Vertigo — Vertigo 1958
 - Rear Window — Rear Window 1954
 - North by Northwest — North by Northwest 1959
-- Rebecca — Rebecca 1940
+- Rebecca — Rebecca 1940 | Rebbeca | Rebekah | Rebeccah
 - The 39 Steps — The Thirty-Nine Steps | The 39 Steps 1935 | The Thirty-Nine Steps 1935
-- Dial M for Murder — Dial M | Dial M for Murder 1954 | Dial M 1954
-- Strangers on a Train — Strangers on a Train 1951
+- Dial M for Murder — Dial M | Dial M for Murder 1954 | Dial M 1954 | Dial M Murder
+- Strangers on a Train — Strangers on a Train 1951 | Strangers on the Train | Stranger on a Train | Stranger on the Train
 
 ### Tier 2: common (21)
 
 - Rope — Rope 1948
 - Notorious — Notorious 1946
 - The Lady Vanishes — The Lady Vanishes 1938
-- Marnie — Marnie 1964
-- Frenzy — Frenzy 1972
+- Marnie — Marnie 1964 | Marney
+- Frenzy — Frenzy 1972 | Frenzie
 - To Catch a Thief — To Catch a Thief 1955
 - Spellbound — Spellbound 1945
 - Shadow of a Doubt — Shadow of a Doubt 1943
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juno and the Paycock — The Shame of Mary Boyle | Juno and the Paycock 1930 | The Shame of Mary Boyle 1930
 - The Skin Game — The Skin Game 1931
 - Rich and Strange — East of Shanghai | Rich and Strange 1931 | East of Shanghai 1931 | Rich and Strange 1932 | East of Shanghai 1932
-- Number Seventeen — Number 17 | Number Seventeen 1932 | Number 17 1932
+- Number Seventeen — Number 17 | Number Seventeen 1932 | Number 17 1932 | No. 17
 - Waltzes from Vienna — Strauss' Great Waltz | Waltzes from Vienna 1934 | Strauss' Great Waltz 1934
 
 ### Tier 5: expert (6)
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 6: rare jackpots (3)
 
 - The Mountain Eagle — Fear o' God | Der Bergadler | The Mountain Eagle 1926 | Fear o' God 1926 | Der Bergadler 1926
-- Number 13 — Number Thirteen | Mrs. Peabody | Number 13 1922 | Number Thirteen 1922 | Mrs. Peabody 1922
+- Number 13 — Number Thirteen | Mrs. Peabody | Number 13 1922 | Number Thirteen 1922 | Mrs. Peabody 1922 | No. 13
 - Aventure Malgache — The Malgache Adventure | Madagascar Landing | Malagasy Adventure | Aventure Malgache 1944 | The Malgache Adventure 1944 | Madagascar Landing 1944 | Malagasy Adventure 1944
 
 ## Refused on purpose (29)

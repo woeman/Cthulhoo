@@ -1,0 +1,39 @@
+id: finance-card-details
+text: Name something printed or found on a bank card or credit card.
+flavor: The card glows faintly in the dark. The numbers on it change when no one is looking.
+rules: Any detail, mark or part you might find on a physical debit or credit card.
+section: Banking
+---
+1 Card number | Number | Long number | 16 digit number | 16-digit number | Account number | PAN
+1 Name | Cardholder name | Your name | Card holder name
+1 Expiry date | Expiry | Expiration date | Exp date | Valid thru | Valid until | Valid to | Expires
+1 Chip | Microchip | EMV chip | Smart chip | Gold chip
+1 Logo | Bank logo | Bank name | Bank's name
+2 CVV | CVC | Security code | 3 digit code | Three digit code | Card verification value | CVV2 | CSC | Security number
+2 Visa | Mastercard | Amex | American Express | eftpos | EFTPOS | Discover | Diners Club | Diners | JCB | UnionPay | Card network | Scheme logo
+2 Magnetic strip | Magnetic stripe | Magstripe | Mag stripe | Black strip | Stripe
+2 Signature | Signature strip | Signature panel | Signature box
+2 Contactless symbol | Tap symbol | PayWave | PayPass | Tap and go | Wifi symbol | Wi-Fi symbol | Contactless | Tap to pay
+2 Hologram | Holographic | Dove hologram | Security hologram
+2 BSB | Account details
+2 Phone number | Customer service number | Help number | Bank phone number
+2 Member since | Customer since | Start date | Valid from
+2 Debit | Credit | Card type | Platinum | Gold | Black | Rewards | Debit card label | Credit card label
+2 Plastic | Metal | Rounded corners | Recycled plastic
+2 Design | Picture | Artwork | Colour | Color | Pattern
+2 Braille | Notch | Tactile notch | Accessibility notch
+3 Fine print | Terms | Terms and conditions | Small print | Legal text | Issued by
+3 Issuing bank | Issuer | Issuer details
+3 Bank website | Website | URL
+3 Raised numbers | Embossed numbers | Embossing | Raised letters | Embossed name
+3 Business name | Company name
+3 Serial number | Card serial | Issue number
+3 Fingerprint sensor | Biometric sensor
+3 Barcode | QR code
+3 Photo | Cardholder photo
+3 Scratches | Wear | Scuffs
+4 Ultraviolet mark | UV mark | UV logo | UV dove | Hidden mark
+4 Microprinting | Micro text
+5 Mastercard circles | Two circles | Red and yellow circles | Overlapping circles
+6 Card verification number | Four digit code on Amex | Amex CID | CID :: American Express prints its security code as four digits on the front, not three on the back.
+x PIN | PIN number :: Your PIN should never be on the card. If it is, please stop reading and go fix that.

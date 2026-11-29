@@ -6,20 +6,20 @@ Rules: Any word for a ghost or a spirit of the dead, English or borrowed from an
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (118 answers)
+## Accepted now (130 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Ghost — Ghostie | Ghosty
-- Spirit — Evil spirit | Restless spirit | Departed spirit | Sprit
+- Ghost — Ghostie | Ghosty | Goast | Ghaist
+- Spirit — Evil spirit | Restless spirit | Departed spirit | Sprit | Wandering spirit
 - Phantom — Fantom
 - Spectre — Specter
-- Spook
+- Spook — Spookie
 - Poltergeist
 - Apparition
-- Wraith
+- Wraith — Wreath | Ringwraith | Nazgûl
 
 ### Tier 2: common (10)
 
@@ -27,18 +27,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shade
 - Revenant
 - Soul — Departed soul
-- Phantasm — Phantasma
+- Phantasm — Phantasma | Fantasm
 - Entity
-- Lost soul
-- Doppelgänger — Doppleganger
+- Lost soul — Restless soul | Tormented soul | Wandering soul
+- Doppelgänger — Doppleganger | Double
 - Will-o'-the-wisp — Jack-o'-lantern | Ignis fatuus | Wisp | Hinkypunk | Friar's lantern | Will-o'-wisp | Spunkie | Feu follet
-- Headless horseman — Headless rider
+- Headless horseman — Headless rider | Headless Horseman of Sleepy Hollow
 
 ### Tier 3: known to fans (18)
 
 - Dybbuk — Dibbuk | Dybbuck
 - Yūrei
-- Bhoot — Bhut | Bhuta | Bhoota
+- Bhoot — Bhut | Bhuta | Bhoota | Bhoot pret
 - Hungry ghost — Egui
 - Wight — Barrow-wight
 - Presence
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eidolon
 - Shadow person — Shadow people | Shadow figure | Shadow | Shadow man | Hat Man
 - Geist
-- Duppy
+- Duppy — Duppie
 - Haint
 - Manifestation
 
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Onryō
 - Obake — Bakemono
-- Gui — Kuei
+- Gui — Kuei | Gwai
 - Gwisin
 - Phi
 - Multo
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dullahan — Gan ceann
 - Boggart
 - Bogle
-- Bogey — Bogy
+- Bogey — Bogy | Bogie
 - Barghest — Barguest | Bargest
 - Black Shuck — Shuck | Old Shuck
 - Corpse candle — Canwyll corff | Corpse light
@@ -88,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spirit guide
 - Ancestral spirit — Ancestor spirit
 
-### Tier 5: expert (49)
+### Tier 5: expert (61)
 
 - Funayūrei
 - Ubume
@@ -127,11 +127,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Church grim — Kirk grim
 - Skriker — Shriker
 - Cadejo
-- Taibhse — Taidhbhse | Tannasg
+- Taibhse — Taidhbhse | Tannasg | Taish
 - Ysbryd
 - Aitu
 - Douen
-- Min Min light
+- Min Min light — Min Min
 - Goryō
 - Brahmarakshasa — Brahmarakshas | Brahmadaitya
 - Fylgja
@@ -139,6 +139,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Psyche
 - Discarnate — Discarnate entity | Discarnate spirit
 - Sundel bolong
+- Phi Pop
+- Ruh — Rooh
+- Spettro
+- Aparecido
+- Spöke
+- Spøkelse
+- Duch
+- Prizrak
+- Privideniye — Prividenie
+- Cyhyraeth
+- Wairua
+- Mokuy
 
 ### Tier 6: rare jackpots (3)
 
@@ -146,24 +158,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ankou
 - Lemures — Lemur
 
-## Refused on purpose (22)
+## Refused on purpose (28)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Demon | Devil | Incubus | Succubus | Fiend | Evil | Satan | Lucifer — "An evil spirit, but never anyone's ghost."
-- Genie | Jinn | Djinn | Djinni | Jinni | Ifrit | Efreet | Marid — "A spirit of smokeless fire in Arabian lore, never a person's ghost."
+- Genie | Jinn | Djinn | Djinni | Jinni | Ifrit | Efreet | Marid | Qareen | Qarin — "A spirit of smokeless fire in Arabian lore, never a person's ghost."
 - Angel | Guardian angel | Archangel | Cherub | Seraph — "In Christian teaching, angels were never people, so not ghosts."
 - Holy Ghost | Holy Spirit — "A person of the Christian Trinity, not a ghost."
-- Fairy | Faerie | Elf | Pixie | Brownie | Leprechaun | Goblin | Hobgoblin | Imp | Gnome | Puck | Nymph | Dryad | Kelpie — "One of the fair folk, not a ghost."
+- Fairy | Faerie | Elf | Pixie | Brownie | Leprechaun | Goblin | Hobgoblin | Imp | Gnome | Puck | Nymph | Dryad | Kelpie | Bwbach | Púca — "One of the fair folk, not a ghost."
 - God | Deity | Goddess — "A deity, not a ghost."
 - Zombie | Zombi | Vampire | Mummy | Draugr | Draugar | Lich | Jiangshi | Strigoi | Undead | Werewolf — "Undead, but with a body. Ghosts travel light."
 - Ghoul | Ghouls — "A corpse-eating fiend from Arabian folklore, not a ghost."
 - Skeleton | Skull | Corpse — "Bones, not a ghost."
-- Grim Reaper | Death | Reaper | Angel of Death — "Death himself, not the ghost of anyone."
+- Grim Reaper | Death | Reaper | Angel of Death | Shinigami — "Death himself, not the ghost of anyone."
 - Witch | Warlock | Wizard | Necromancer | Skinwalker — "Very much alive, usually."
 - Ectoplasm | Slime — "The goo a ghost is said to leave behind, not the ghost itself."
 - Medium | Seance | Ouija | Ouija board | Psychic | Spiritualist | Exorcist — "How the living try to reach ghosts, not a ghost."
-- Casper | Slimer | Moaning Myrtle | Nearly Headless Nick | Bloody Mary | Jacob Marley | Marley | Canterville Ghost | La Llorona | Blinky | Hamlet's father | Banquo | Sadako | Samara | Kayako | Beetlejuice | Bell Witch | Ghost of Christmas Past | Weeping Woman — "A ghost with a name of its own. Name a word for the kind."
+- Casper | Slimer | Moaning Myrtle | Nearly Headless Nick | Bloody Mary | Jacob Marley | Marley | Canterville Ghost | La Llorona | Blinky | Hamlet's father | Banquo | Sadako | Samara | Kayako | Beetlejuice | Bell Witch | Ghost of Christmas Past | Weeping Woman | Pinky | Inky | Clyde — "A ghost with a name of its own. Name a word for the kind."
 - Yōkai — "Japan's monsters and spirits in general. Most were never alive."
 - Bogeyman | Boogeyman | Boogieman | Bogyman — "A monster to frighten children, not a ghost."
 - Familiar — "A witch's helper, often an animal, not a ghost."
@@ -172,3 +184,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Boo — "What a ghost says, not what it is."
 - Tokoloshe | Tikoloshe | Tokolosh — "A mischievous little creature of Zulu lore, not a ghost."
 - Ghost ship | Phantom ship | Flying Dutchman — "A haunted vessel. Name what haunts it."
+- Kitsune — "A fox spirit of Japanese lore, never a person's ghost."
+- Haunting — "What a ghost does, not what it is."
+- Dementor — "A Harry Potter creature that feeds on happiness. Never alive, so never a ghost."
+- Bunyip — "A monster said to lurk in billabongs, not a ghost."
+- Yowie — "Australia's answer to Bigfoot. Hairy, not haunted."
+- Ghostface — "The masked killer of the Scream films, and very much alive."

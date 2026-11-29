@@ -19,7 +19,12 @@
     "Modern English",
     "Standard English",
     "Queen's English",
-    "King's English"
+    "King's English",
+    "Aussie English",
+    "Kiwi English",
+    "NZ English",
+    "New Zealand English",
+    "Aboriginal English"
    ],
    "tier": 1,
    "lore": "The most spoken language on Earth once learners are counted, though Mandarin and Spanish both have more native speakers."
@@ -81,10 +86,26 @@
     "Mandain",
     "Mandair",
     "Chinese Mandarin",
-    "Taiwanese Mandarin"
+    "Taiwanese Mandarin",
+    "Sichuanese",
+    "Sichuanese Mandarin",
+    "Szechuanese",
+    "Sichuan",
+    "Szechuan",
+    "Szechwan"
    ],
    "tier": 1,
-   "lore": "Has more native speakers than any other language: close to a billion."
+   "lore": "Has more native speakers than any other language: close to a billion.",
+   "lenient": [
+    {
+     "said": [
+      "Sichuan",
+      "Szechuan",
+      "Szechwan"
+     ],
+     "line": "That is the province. The deep heard Sichuanese, which is a kind of Mandarin. Counted."
+    }
+   ]
   },
   {
    "answer": "Chinese",
@@ -123,9 +144,19 @@
    "aliases": [
     "Modern Standard Arabic",
     "Standard Arabic",
-    "Al-Arabiyya"
+    "Al-Arabiyya",
+    "Arabian",
+    "Arab"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Arab"
+     ],
+     "line": "Arab is the people. The deep counts their language, Arabic."
+    }
+   ]
   },
   {
    "answer": "Hindi",
@@ -173,7 +204,8 @@
    "answer": "Greek",
    "aliases": [
     "Modern Greek",
-    "Ellinika"
+    "Ellinika",
+    "Cypriot Greek"
    ],
    "tier": 2
   },
@@ -261,7 +293,8 @@
   {
    "answer": "Bengali",
    "aliases": [
-    "Bangla"
+    "Bangla",
+    "Bengalese"
    ],
    "tier": 2
   },
@@ -314,7 +347,8 @@
   {
    "answer": "Vietnamese",
    "aliases": [
-    "Tiếng Việt"
+    "Tiếng Việt",
+    "Viet"
    ],
    "tier": 2
   },
@@ -328,6 +362,10 @@
   },
   {
    "answer": "Tamil",
+   "aliases": [
+    "Tamizh",
+    "Thamizh"
+   ],
    "tier": 2,
    "lore": "One of the oldest living languages, with poetry around 2,000 years old."
   },
@@ -362,7 +400,8 @@
   {
    "answer": "Catalan",
    "aliases": [
-    "Català"
+    "Català",
+    "Catalonian"
    ],
    "tier": 2
   },
@@ -559,9 +598,20 @@
   {
    "answer": "Sicilian",
    "aliases": [
-    "Sicilianu"
+    "Sicilianu",
+    "Calabrian",
+    "Calabrese"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Calabrian",
+      "Calabrese"
+     ],
+     "line": "Close enough to Sicilian for the deep. The linguists can keep arguing. Counted."
+    }
+   ]
   },
   {
    "answer": "Breton",
@@ -724,7 +774,8 @@
     "Sureth",
     "Suret",
     "Chaldean",
-    "Aramic"
+    "Aramic",
+    "Chaldean Neo-Aramaic"
    ],
    "tier": 3,
    "lore": "Jesus spoke it. Its modern forms live on in northern Iraq, a few Syrian villages and the Assyrian diaspora."
@@ -762,7 +813,9 @@
   {
    "answer": "Xhosa",
    "aliases": [
-    "isiXhosa"
+    "isiXhosa",
+    "Kosa",
+    "Khosa"
    ],
    "tier": 3
   },
@@ -915,7 +968,9 @@
     "Taiwanese",
     "Taiwanese Hokkien",
     "Amoy",
-    "Fukienese"
+    "Fukienese",
+    "Fukien",
+    "Fookien"
    ],
    "tier": 3
   },
@@ -1001,7 +1056,8 @@
     "Haitian",
     "Kreyòl",
     "Kreyol Ayisyen",
-    "Creole"
+    "Creole",
+    "French Creole"
    ],
    "tier": 3
   },
@@ -1369,7 +1425,8 @@
   {
    "answer": "Tetum",
    "aliases": [
-    "Tetun"
+    "Tetun",
+    "Timorese"
    ],
    "tier": 4
   },
@@ -2280,7 +2337,10 @@
     "Lebanese Arabic",
     "Palestinian Arabic",
     "Lebanese",
-    "Levantine"
+    "Levantine",
+    "Syrian",
+    "Jordanian",
+    "Palestinian"
    ],
    "tier": 5
   },
@@ -3841,6 +3901,10 @@
   },
   {
    "answer": "Pijin",
+   "aliases": [
+    "Solomons Pijin",
+    "Solomon Islands Pijin"
+   ],
    "tier": 5
   },
   {
@@ -3855,14 +3919,17 @@
    "answer": "Arrernte",
    "aliases": [
     "Aranda",
-    "Arrarnta"
+    "Arrarnta",
+    "Western Arrarnta"
    ],
    "tier": 5
   },
   {
    "answer": "Yolngu",
    "aliases": [
-    "Yolngu Matha"
+    "Yolngu Matha",
+    "Yolŋu",
+    "Yolŋu Matha"
    ],
    "tier": 5
   },
@@ -3927,7 +3994,9 @@
   {
    "answer": "Gamilaraay",
    "aliases": [
-    "Kamilaroi"
+    "Kamilaroi",
+    "Gomeroi",
+    "Gamilaroi"
    ],
    "tier": 5
   },
@@ -4780,6 +4849,284 @@
    "tier": 5
   },
   {
+   "answer": "Motu",
+   "aliases": [
+    "True Motu",
+    "Pure Motu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inuktun",
+   "aliases": [
+    "Polar Eskimo",
+    "Avanersuarmiutut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dharug",
+   "aliases": [
+    "Darug",
+    "Dharuk",
+    "Daruk",
+    "Dharrug",
+    "Sydney language",
+    "Eora",
+    "Iyora",
+    "Gadigal",
+    "Cadigal"
+   ],
+   "tier": 5,
+   "lore": "The language of the Sydney area, now being woken up again. Its coastal form is often called the Sydney language.",
+   "lenient": [
+    {
+     "said": [
+      "Gadigal",
+      "Cadigal"
+     ],
+     "line": "The Gadigal are a people of the Eora nation. The deep counts their language, the Sydney language."
+    }
+   ]
+  },
+  {
+   "answer": "Dharawal",
+   "aliases": [
+    "Tharawal",
+    "Thurawal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gumbaynggirr",
+   "aliases": [
+    "Gumbaingirr",
+    "Gumbainggir",
+    "Kumbainggar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yuwaalaraay",
+   "aliases": [
+    "Yuwaalayaay",
+    "Euahlayi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Awabakal",
+   "tier": 5
+  },
+  {
+   "answer": "Yorta Yorta",
+   "aliases": [
+    "Yota Yota"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Woiwurrung",
+   "aliases": [
+    "Wurundjeri"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Wurundjeri"
+     ],
+     "line": "The Wurundjeri are the people. The deep counts their language, Woi-wurrung."
+    }
+   ]
+  },
+  {
+   "answer": "Boonwurrung",
+   "aliases": [
+    "Bunwurrung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ngarrindjeri",
+   "aliases": [
+    "Ngarrinyeri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adnyamathanha",
+   "aliases": [
+    "Adnyamathana",
+    "Yura Ngawarla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yindjibarndi",
+   "tier": 5
+  },
+  {
+   "answer": "Barngarla",
+   "aliases": [
+    "Parnkalla",
+    "Pangkala"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paakantyi",
+   "aliases": [
+    "Barkindji",
+    "Paakantji",
+    "Bagandji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gunai",
+   "aliases": [
+    "Kurnai",
+    "Gunaikurnai",
+    "Ganai",
+    "Gunnai"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yugambeh",
+   "tier": 5
+  },
+  {
+   "answer": "Wajarri",
+   "aliases": [
+    "Wadjari"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nyangumarta",
+   "tier": 5
+  },
+  {
+   "answer": "Bunuba",
+   "aliases": [
+    "Bunaba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gooniyandi",
+   "aliases": [
+    "Konejandi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jaru",
+   "aliases": [
+    "Djaru"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kukatja",
+   "tier": 5
+  },
+  {
+   "answer": "Iwaidja",
+   "tier": 5
+  },
+  {
+   "answer": "Yanyuwa",
+   "tier": 5
+  },
+  {
+   "answer": "Kaytetye",
+   "tier": 5
+  },
+  {
+   "answer": "Miriwoong",
+   "aliases": [
+    "Miriuwung"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narungga",
+   "aliases": [
+    "Narangga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Garrwa",
+   "aliases": [
+    "Garawa",
+    "Garrawa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dhurga",
+   "aliases": [
+    "Thurga"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yugara",
+   "aliases": [
+    "Yuggera",
+    "Jagera",
+    "Jagara",
+    "Yagara",
+    "Yugarabul"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Turrbal",
+   "aliases": [
+    "Turubul"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wangkatha",
+   "aliases": [
+    "Wangkatja"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wangkumara",
+   "aliases": [
+    "Wangkumarra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dhudhuroa",
+   "tier": 5
+  },
+  {
+   "answer": "Dhauwurd Wurrung",
+   "aliases": [
+    "Dhauwurd Wurrong",
+    "Gunditjmara"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Gunditjmara"
+     ],
+     "line": "The Gunditjmara are the people. The deep counts their language, Dhauwurd Wurrung."
+    }
+   ]
+  },
+  {
    "answer": "Tsakonian",
    "tier": 6,
    "lore": "Descended from Doric, the Greek of ancient Sparta, not from the Greek of Athens. A few hundred to a few thousand people, mostly elderly, still speak it."
@@ -5094,7 +5441,8 @@
    "aliases": [
     "Aborigine",
     "Aboriginal Australian",
-    "Indigenous Australian"
+    "Indigenous Australian",
+    "Torres Strait Islander"
    ],
    "reason": "Australia has many First Nations languages. Pick one."
   },

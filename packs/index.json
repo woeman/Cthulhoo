@@ -9,8 +9,8 @@
    "asOf": "2026-11-28",
    "group": "Business",
    "file": "finance.json",
-   "prompts": 22,
-   "answers": 11391
+   "prompts": 37,
+   "answers": 12218
   },
   {
    "id": "economics",
@@ -21,8 +21,8 @@
    "asOf": "2026-11-28",
    "group": "Business",
    "file": "economics.json",
-   "prompts": 22,
-   "answers": 2486
+   "prompts": 37,
+   "answers": 3202
   },
   {
    "id": "ethics",
@@ -33,8 +33,8 @@
    "asOf": "2026-11-28",
    "group": "Business",
    "file": "ethics.json",
-   "prompts": 21,
-   "answers": 2164
+   "prompts": 36,
+   "answers": 3076
   },
   {
    "id": "anatomy",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 19,
-   "answers": 4039
+   "answers": 4075
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 14,
-   "answers": 4018
+   "answers": 4031
   },
   {
    "id": "accounting",

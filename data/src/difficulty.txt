@@ -49,6 +49,14 @@ easy: finance-banks, finance-cryptocurrencies, finance-asx-companies, finance-na
 easy: finance-saving-goals
 hard: finance-financial-risks, finance-dow-jones
 hard: finance-ratios, finance-models, finance-nasdaq-tickers, finance-statement-items
+easy: economics-price-rises, economics-shop-types, economics-natural-resources, economics-industries, economics-free-things
+easy: economics-australian-money, economics-business-departments, economics-moving-goods, economics-reasons-prices-rise, economics-things-to-rent
+hard: economics-apec
+easy: finance-wallet, finance-vault, finance-payslip, finance-bank-accounts, finance-scams, finance-depreciating
+easy: finance-appreciating, finance-rich-characters, finance-card-details, finance-finance-jobs, finance-ways-to-earn
+hard: finance-old-australian-banks
+easy: ethics-good-deeds, ethics-volunteering, ethics-ethical-debates, ethics-animal-welfare, ethics-private-info, ethics-online-wrongs
+easy: ethics-world-religions, ethics-good-manners, ethics-punishments, ethics-good-causes, ethics-resolving-conflict, ethics-ai-ethics
 easy: geography-countries-europe, geography-countries-americas, geography-australian-towns, geography-rivers
 hard: geography-australian-rivers
 easy: history-wars, history-us-presidents, history-australian-prime-ministers, history-ancient-civilisations

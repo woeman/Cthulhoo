@@ -13,7 +13,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (15)
 
 - Homer Simpson — Homer | Homer J. Simpson | Homer Jay Simpson | Max Power | Mr. Plow | Pie Man | Homer Thompson | Homie | Homer Jay | Simpson
-- Marge Simpson — Marge | Marjorie Simpson | Marjorie Bouvier | Marge Bouvier | Bouvier
+- Marge Simpson — Marge | Marjorie Simpson | Marjorie Bouvier | Marge Bouvier | Bouvier | Marjorie
 - Bart Simpson — Bart | Bartholomew Simpson | Bartholomew | Bartman | El Barto | Bartholomew JoJo Simpson | Bart JoJo Simpson
 - Lisa Simpson — Lisa | Lisa Marie Simpson | Lisa Marie
 - Maggie Simpson — Maggie | Margaret Simpson | Baby Maggie
@@ -22,9 +22,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ned Flanders — Flanders | Nedward | Ned | Neddy | Neddie
 - Moe Szyslak — Moe Syzlak | Moe | Szyslak
 - Apu Nahasapeemapetilon — Nahasapeemapetilon | Apu
-- Krusty the Clown — Krusty | Krusty the Klown | Herschel Krustofski | Krustofski
+- Krusty the Clown — Krusty | Krusty the Klown | Herschel Krustofski | Krustofski | Krusty Clown
 - Milhouse Van Houten — Millhouse | Milhouse | Van Houten
-- Abe Simpson — Grampa | Grandpa | Grampa Simpson | Grandpa Simpson | Abraham Simpson | Abe
+- Abe Simpson — Grampa | Grandpa | Grampa Simpson | Grandpa Simpson | Abraham Simpson | Abe | Old Man Simpson
 - Chief Wiggum — Clancy Wiggum | Wiggum | Clancy
 - Ralph Wiggum — Ralph | Ralphie
 
@@ -36,7 +36,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nelson Muntz — Nelson | Muntz
 - Patty Bouvier — Patty
 - Selma Bouvier — Selma
-- Comic Book Guy — Jeff Albertson | Comic | Albertson
+- Comic Book Guy — Jeff Albertson | Comic | Albertson | CBG
 - Groundskeeper Willie — Willie | Groundskeeper Willy | Willy
 - Otto Mann — Otto
 - Edna Krabappel — Mrs. Krabappel | Miss Krabappel | Edna | Krabappel
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Martin Prince — Martin
 - Maude Flanders — Maude
 - Hans Moleman — Hans | Moleman
-- Professor Frink — Frink | John Frink | Professor John Frink
+- Professor Frink — Frink | John Frink | Professor John Frink | Prof Frink
 - Superintendent Chalmers — Chalmers | Gary Chalmers
 - Cletus — Cletus Spuckler | Cletus the Slack-Jawed Yokel | Spuckler
 - Snake — Snake Jailbird | Jailbird
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scratchy
 - Kang
 - Kodos
-- Santa's Little Helper — Santa's Helper
+- Santa's Little Helper — Santa's Helper | SLH
 - Snowball II — Snowball | Snowball I | Snowball III | Snowball IV | Snowball V | Coltrane
 
 ### Tier 3: known to fans (80)
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fallout Boy
 - Poochie
 - Mr. Teeny
-- Blinky
+- Blinky — Blinky the three-eyed fish | Three-eyed fish
 - Pinchy
 - Stampy
 - Plopper — Spider-Pig | Harry Plopper
@@ -220,7 +220,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brunella Pommelhorst — Ms. Pommelhorst | Pommelhorst
 - Shelbyville Manhattan — Manhattan
 - Gunter and Ernst — Ernst | Gunter | Gunther | Ernst and Gunter
-- Abbie
+- Abbie — Abbey
 - Dr. Colossus
 - Samantha Stanky — Stanky
 - Aunt Gladys — Gladys Bouvier | Gladys
@@ -283,7 +283,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Octuplets | Apu's octuplets — "Eight babies born at once. Name one of them."
 - The Be Sharps — "A barbershop quartet: Homer, Apu, Skinner and Barney."
 - Matt Groening | Dan Castellaneta | Julie Kavner | Nancy Cartwright | Yeardley Smith | Hank Azaria | Harry Shearer | Phil Hartman | Kelsey Grammer | Tress MacNeille | Pamela Hayden | James L. Brooks | Sam Simon | Al Jean | Danny Elfman — "A real person behind the show, not a character."
-- Stephen Hawking | Paul McCartney | Ringo Starr | Mick Jagger | Elon Musk | Lady Gaga | Tony Blair | Buzz Aldrin | Stephen King | Thomas Pynchon | Tom Hanks | Mark Hamill | Johnny Carson | Bob Hope | Leonard Nimoy | Elizabeth Taylor | Mr. T | Barry White | Green Day | Ramones | U2 | Aerosmith — "A real person playing themselves, not a character."
+- Stephen Hawking | Paul McCartney | Ringo Starr | Mick Jagger | Elon Musk | Lady Gaga | Tony Blair | Buzz Aldrin | Stephen King | Thomas Pynchon | Tom Hanks | Mark Hamill | Johnny Carson | Bob Hope | Leonard Nimoy | Elizabeth Taylor | Mr. T | Barry White | Green Day | Ramones | U2 | Aerosmith | Tony Hawk | Conan O'Brien — "A real person playing themselves, not a character."
 - Michael Jackson — "A real singer, not a character, though he secretly voiced one in 1991."
 - Peter Griffin | Stewie Griffin | Stewie | Brian Griffin | Lois Griffin | Meg Griffin | Chris Griffin | Quagmire | Glenn Quagmire | Cleveland Brown | Joe Swanson | Brian | Meg — "Family Guy, not The Simpsons, though the families did meet once, on Family Guy."
 - Eric Cartman | Cartman | Kenny McCormick | Stan Marsh | Kyle Broflovski | Butters | Kenny | Kyle | Stan | Randy Marsh | Randy — "South Park, not The Simpsons."

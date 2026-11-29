@@ -12,21 +12,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (15)
 
-- King's Cross St Pancras — King's Cross | St Pancras | London King's Cross | London St Pancras | KX | King's X
+- King's Cross St Pancras — King's Cross | St Pancras | London King's Cross | London St Pancras | KX | King's X | St Pancras International
 - Oxford Circus
 - Piccadilly Circus — Piccadilly
-- Baker Street — Baker St
+- Baker Street — Baker St | 221B Baker Street
 - Victoria — London Victoria
 - Waterloo — London Waterloo
-- Paddington — London Paddington
+- Paddington — London Paddington | Bishop's Road
 - Liverpool Street — London Liverpool Street | Bishopsgate | Liverpool St
-- Leicester Square
+- Leicester Square — Leicester Sq | Lester Sq | Lester Square
 - Covent Garden
 - Euston — London Euston
 - Bank
 - London Bridge
 - Westminster — Westminster Bridge
-- Tottenham Court Road — Oxford Street | TCR | Tottenham | Tottenham Court Rd
+- Tottenham Court Road — Oxford Street | TCR | Tottenham | Tottenham Court Rd | Oxford St
 
 ### Tier 2: common (50)
 
@@ -35,19 +35,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Green Park — Dover Street
 - Marble Arch
 - Holborn
-- Charing Cross — London Charing Cross | Trafalgar Square | Strand
+- Charing Cross — London Charing Cross | Trafalgar Square | Strand | Charing X | Charring X
 - Embankment — Charing Cross Embankment
 - Knightsbridge
-- South Kensington — Kensington
-- Earl's Court
+- South Kensington — Kensington | South Ken
+- Earl's Court — Earls Ct
 - Notting Hill Gate — Notting Hill
 - Camden Town — Camden
-- Angel
+- Angel — Angel Islington
 - Old Street — Old St
 - Moorgate — Moorgate Street
 - Monument — Eastcheap
 - Tower Hill
-- St Paul's — Post Office
+- St Paul's — Post Office | St Paul's Cathedral
 - Brixton
 - Clapham Common — Clapham
 - Wimbledon
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stratford
 - Canary Wharf
 - Mornington Crescent
-- Highbury & Islington — Highbury
+- Highbury & Islington — Highbury | Islington
 - Finsbury Park
 - Arsenal — Gillespie Road
 - Russell Square
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whitechapel
 - Mile End
 - Farringdon — Farringdon Street
-- Hyde Park Corner
+- Hyde Park Corner — Hyde Park
 - St James's Park
 - Swiss Cottage
 - Golders Green
@@ -84,18 +84,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (95)
 
 - Barbican — Aldersgate | Aldersgate Street
-- Euston Square — Gower Street
+- Euston Square — Gower Street | Euston Sq
 - Goodge Street — Goodge St
 - Warren Street — Euston Road | Warren St
 - Holland Park
 - Queensway — Queen's Road
-- High Street Kensington — Kensington High Street
+- High Street Kensington — Kensington High Street | High St Kensington | High St Ken | High Street Ken
 - Gloucester Road — Gloucester Rd
 - Pimlico
 - Temple
 - Chancery Lane
 - White City
-- Kew Gardens
+- Kew Gardens — Kew
 - Wembley Central
 - North Greenwich
 - Battersea Power Station — Battersea
@@ -114,7 +114,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bayswater
 - Heathrow Terminal 4 — Heathrow T4
 - Heathrow Terminal 5 — Heathrow T5
-- Fulham Broadway — Walham Green
+- Fulham Broadway — Walham Green | Fulham
 - Putney Bridge — Putney
 - Parsons Green
 - West Brompton
@@ -154,7 +154,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canning Town
 - Canada Water
 - Bermondsey
-- Lambeth North — Kennington Road | Westminster Bridge Road
+- Lambeth North — Kennington Road | Westminster Bridge Road | Lambeth
 - Stockwell
 - Clapham North — Clapham Road
 - Clapham South
@@ -165,7 +165,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Southfields
 - East Putney
 - Edgware
-- High Barnet
+- High Barnet — Barnet
 - East Finchley
 - Finchley Central — Church End | Finchley Church End
 - Brent Cross — Brent
@@ -183,7 +183,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Blackhorse Road — Blackhorse Rd
 - Bounds Green
-- Bow Road — Bow Rd
+- Bow Road — Bow Rd | Bow
 - Bromley-by-Bow
 - Burnt Oak
 - Chigwell
@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Roding Valley
 - Chesham
 
-## Refused on purpose (40)
+## Refused on purpose (44)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -314,9 +314,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Wapping | Rotherhithe | Surrey Quays | Surrey Docks | Shadwell | New Cross | New Cross Gate — "On the Tube until 2007, when its line was handed over to the Overground."
 - Hackney — "The Overground serves Hackney. The Tube barely touches it."
 - Dalston Junction | Hoxton | Haggerston | Dalston Kingsland | Dalston | Canonbury | Honor Oak Park | Forest Hill | Sydenham | Penge West | Anerley | Norwood Junction | Denmark Hill | Clapham High Street | Wandsworth Road | Hackney Central | Hackney Wick | Homerton | Hackney Downs | London Fields | Cambridge Heath | Camden Road | Caledonian Road & Barnsbury | Gospel Oak | Hampstead Heath | Finchley Road & Frognal | South Hampstead | Kilburn High Road | Brondesbury | Brondesbury Park | Kensal Rise | Acton Central | South Acton | Imperial Wharf | Kentish Town West | Watford High Street | Bushey | Carpenders Park | Hatch End | Headstone Lane | Leytonstone High Road | Leyton Midland Road | Walthamstow Queen's Road | South Tottenham | Harringay Green Lanes | Crouch Hill | Upper Holloway | Woodgrange Park | Wanstead Park | Barking Riverside | Chingford | Highams Park | Wood Street | St James Street | Clapton | Rectory Road | Stoke Newington | Stamford Hill | Bruce Grove | Silver Street | Edmonton Green | Southbury | Turkey Street | Theobalds Grove | Cheshunt | Enfield Town | Bush Hill Park | Emerson Park | Shoreditch High Street | Queens Road Peckham | Peckham Rye | Peckham — "An Overground station, not the Underground."
-- Cutty Sark | Island Gardens | Mudchute | Crossharbour | South Quay | Heron Quays | West India Quay | Westferry | Limehouse | Tower Gateway | Poplar | All Saints | Langdon Park | Devons Road | Bow Church | Pudding Mill Lane | Stratford High Street | Beckton | Gallions Reach | Cyprus | Beckton Park | Royal Albert | Prince Regent | Royal Victoria | West Silvertown | Pontoon Dock | London City Airport | King George V | Woolwich Arsenal | Star Lane | Stratford International | Elverson Road | Deptford Bridge | East India | Blackwall | Greenwich | Lewisham — "A DLR station, not the Underground."
+- Cutty Sark | Island Gardens | Mudchute | Crossharbour | South Quay | Heron Quays | West India Quay | Westferry | Limehouse | Tower Gateway | Poplar | All Saints | Langdon Park | Devons Road | Bow Church | Pudding Mill Lane | Stratford High Street | Beckton | Gallions Reach | Cyprus | Beckton Park | Royal Albert | Prince Regent | Royal Victoria | West Silvertown | Pontoon Dock | London City Airport | King George V | Woolwich Arsenal | Star Lane | Stratford International | Elverson Road | Deptford Bridge | East India | Blackwall | Greenwich | Lewisham | City Airport — "A DLR station, not the Underground."
 - Custom House | Woolwich | Abbey Wood | Ilford | Romford | Shenfield | Maryland | Forest Gate | Manor Park | Seven Kings | Goodmayes | Chadwell Heath | Gidea Park | Harold Wood | Brentwood | Southall | Hanwell | West Ealing | Acton Main Line | Hayes & Harlington | West Drayton | Iver | Langley | Slough | Burnham | Taplow | Maidenhead | Twyford | Reading — "An Elizabeth line station, not the Underground."
-- City Thameslink | Battersea Park | Queenstown Road | Waterloo East | Wandsworth Town | Wandsworth Common | Kingston | Surbiton | Twickenham | Sutton | Bromley South | Hampton Court | Wembley Stadium | Hendon | Cricklewood | Mill Hill Broadway | New Barnet | Alexandra Palace | Tulse Hill | Herne Hill | Catford | Gatwick Airport | Stansted Airport | Luton Airport | Brent Cross West — "A main-line station with no Tube."
+- City Thameslink | Battersea Park | Queenstown Road | Waterloo East | Wandsworth Town | Wandsworth Common | Kingston | Surbiton | Twickenham | Sutton | Bromley South | Hampton Court | Wembley Stadium | Hendon | Cricklewood | Mill Hill Broadway | New Barnet | Alexandra Palace | Tulse Hill | Herne Hill | Catford | Gatwick Airport | Stansted Airport | Luton Airport | Brent Cross West | Gatwick | Stansted — "A main-line station with no Tube."
 - East Croydon | West Croydon | Croydon | Morden Road | Mitcham | Therapia Lane | Sandilands | Elmers End | Beckenham Junction | New Addington | Woodside | Lloyd Park — "A tram stop or main-line station. No Tube reaches it."
 - Watford Junction — "A main-line and Overground station, not the Tube's."
 - Aldwych | Strand (Aldwych) — "Closed in 1994. Its platforms are now hired out for filming."
@@ -340,4 +340,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Big Ben — "A bell, not a station. Try Westminster."
 - Old Kent Road | Park Lane | Mayfair | Pall Mall | Whitehall | Fleet Street | Regent Street | Northumberland Avenue | Vine Street | Marlborough Street | Coventry Street | Pentonville Road | Whitechapel Road — "On the Monopoly board, but not a Tube station."
 - Buckingham Palace — "A palace. Try Green Park, or St James's Park."
+- Bank and Monument | Bank Monument | Monument and Bank — "Two stations joined by tunnels. Name one of them."
+- Tower of London — "A castle. The nearest Tube is Tower Hill."
+- Grand Central — "New York's terminal, not London's."
+- Central — "The Central line has plenty of stations, but none called just Central."
 - Refused without a reason (near misses of real answers): Liverpool

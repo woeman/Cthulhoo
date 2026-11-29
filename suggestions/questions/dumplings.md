@@ -6,42 +6,42 @@ Rules: Any dumpling, filled or plain, steamed, boiled, fried or baked, filled pa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (139 answers)
+## Accepted now (140 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
 - Gyoza — Yaki gyoza | Japanese dumpling | Gyoza dumpling | Yaki gyoza dumpling | Hanetsuki gyoza
-- Wonton — Wantan | Wanton | Huntun | Fried wonton | Wantan dumpling | Wanton dumpling | Huntun dumpling | Chao shou | Hoành thánh | Pangsit
+- Wonton — Wantan | Wanton | Huntun | Fried wonton | Wantan dumpling | Wanton dumpling | Huntun dumpling | Chao shou | Hoành thánh | Pangsit | Wonton soup
 - Pierogi — Pierogies | Pirogi | Perogies | Perogy | Pyrohy | Pirohy | Pierogi ruskie | Polish dumpling | Pierogi dumpling | Pierogies dumpling | Pirogi dumpling | Perogies dumpling | Perogy dumpling | Pyrohy dumpling | Pirohy dumpling | Pierogi ruskie dumpling
-- Gnocchi — Gnocchi alla romana | Potato gnocchi | Italian dumpling | Gnocchi dumpling | Gnocchi alla romana dumpling | Potato gnocchi dumpling
-- Suet dumpling — Suet | Herb dumpling | Stew dumpling | Dumplings and stew | Stew and dumplings | Doughboy | Doughboy dumpling
-- Momo — Jhol momo | Kothey | Nepalese dumpling | Tibetan dumpling | Momo dumpling | Jhol momo dumpling | Kothey dumpling
-- Jiaozi — Chinese dumpling | Shuijiao | Boiled dumpling | Zhengjiao | Steamed dumpling | Pork dumpling | Gow gee | Gau ji | Jiaozi dumpling | Shuijiao dumpling | Zhengjiao dumpling | Gow gee dumpling | Gau ji dumpling | Water dumpling | Sui gow | Chive dumpling | Pork and chive dumpling | Beef dumpling | Lamb dumpling | Vegetable dumpling | Veggie dumpling
+- Gnocchi — Gnocchi alla romana | Potato gnocchi | Italian dumpling | Gnocchi dumpling | Gnocchi alla romana dumpling | Potato gnocchi dumpling | Niokki | Nyokki | Nyoki | Gnocchi alla sorrentina | Gnocchi sorrentina | Gnocchi parisienne
+- Suet dumpling — Suet | Herb dumpling | Stew dumpling | Dumplings and stew | Stew and dumplings | Doughboy | Doughboy dumpling | English dumpling | British dumpling
+- Momo — Jhol momo | Kothey | Nepalese dumpling | Tibetan dumpling | Momo dumpling | Jhol momo dumpling | Kothey dumpling | Tibetan momo | Nepali momo | Nepalese momo | Chicken momo | Buff momo | Veg momo | Fried momo | Steamed momo
+- Jiaozi — Chinese dumpling | Shuijiao | Boiled dumpling | Zhengjiao | Steamed dumpling | Pork dumpling | Gow gee | Gau ji | Jiaozi dumpling | Shuijiao dumpling | Zhengjiao dumpling | Gow gee dumpling | Gau ji dumpling | Water dumpling | Sui gow | Chive dumpling | Pork and chive dumpling | Beef dumpling | Lamb dumpling | Vegetable dumpling | Veggie dumpling | Chicken dumpling | Mushroom dumpling | Seafood dumpling | Peking dumpling
 - Potsticker — Guotie | Kuo tieh | Fried dumpling | Pan-fried dumpling | Potsticker dumpling | Guotie dumpling | Kuo tieh dumpling
-- Xiaolongbao — XLB | Soup dumpling | Tangbao | Shanghai soup dumpling
+- Xiaolongbao — XLB | Soup dumpling | Tangbao | Shanghai soup dumpling | Shanghai dumpling | Siu long bao | Siu lung bao
 
 ### Tier 2: common (19)
 
-- Har gow — Ha gow | Ha gau | Har kau | Hakaw | Xiajiao | Shrimp dumpling | Prawn dumpling | Crystal dumpling | Har gow dumpling | Ha gow dumpling | Ha gau dumpling | Har kau dumpling | Hakaw dumpling | Xiajiao dumpling
-- Siu mai — Shumai | Shao mai | Siomai | Siomay | Sui mai | Siu mai dumpling | Shumai dumpling | Shao mai dumpling | Siomai dumpling | Siomay dumpling | Sui mai dumpling
-- Baozi — Bao | Bao bun | Steamed bun | Char siu bao | Cha siu bao | Pork bun | Bánh bao | Bakpao | Siopao | Nikuman | Pau | Bakpao dumpling | Siopao dumpling | Nikuman dumpling | Gua bao | Manapua | BBQ pork bun | Custard bun
+- Har gow — Ha gow | Ha gau | Har kau | Hakaw | Xiajiao | Shrimp dumpling | Prawn dumpling | Crystal dumpling | Har gow dumpling | Ha gow dumpling | Ha gau dumpling | Har kau dumpling | Hakaw dumpling | Xiajiao dumpling | Har gao | Ha gao
+- Siu mai — Shumai | Shao mai | Siomai | Siomay | Sui mai | Siu mai dumpling | Shumai dumpling | Shao mai dumpling | Siomai dumpling | Siomay dumpling | Sui mai dumpling | Siew mai | Shiu mai | Shui mai
+- Baozi — Bao | Bao bun | Steamed bun | Char siu bao | Cha siu bao | Pork bun | Bánh bao | Bakpao | Siopao | Nikuman | Pau | Bakpao dumpling | Siopao dumpling | Nikuman dumpling | Gua bao | Manapua | BBQ pork bun | Custard bun | Lai wong bao | Nai wong bao | Liu sha bao | Lau sa bao
 - Pelmeni — Pelmen | Pelmeny | Russian dumpling | Siberian dumpling | Pelmeni dumpling | Pelmen dumpling | Pelmeny dumpling
 - Vareniki — Varenyky | Varenyki | Ukrainian dumpling | Virtiniai | Vareniki dumpling | Varenyky dumpling | Varenyki dumpling | Virtiniai dumpling
 - Mandu — Mandoo | Korean dumpling | Gun-mandu | Mul-mandu | Jjin-mandu | Wang-mandu | Kimchi mandu | Mandu dumpling | Mandoo dumpling | Gun-mandu dumpling | Mul-mandu dumpling | Jjin-mandu dumpling | Wang-mandu dumpling | Kimchi mandu dumpling
-- Manti — Mantu | Manty | Turkish dumpling | Afghan dumpling | Manti dumpling | Mantu dumpling | Manty dumpling
-- Matzo ball — Matzah ball | Matza ball | Kneidlach | Knaidlach | Kneidel | Knaidel | Kneidlach dumpling | Knaidlach dumpling | Kneidel dumpling | Knaidel dumpling
-- Knödel — Knoedel | Knödl | Kloß | Klöße | Knedlík | Knedlíky | Knedle | German dumpling | Czech dumpling | Knödl dumpling
+- Manti — Mantu | Manty | Turkish dumpling | Afghan dumpling | Manti dumpling | Mantu dumpling | Manty dumpling | Turkish manti
+- Matzo ball — Matzah ball | Matza ball | Kneidlach | Knaidlach | Kneidel | Knaidel | Kneidlach dumpling | Knaidlach dumpling | Kneidel dumpling | Knaidel dumpling | Matzo ball soup | Matzah ball soup
+- Knödel — Knoedel | Knödl | Kloß | Klöße | Knedlík | Knedlíky | Knedle | German dumpling | Czech dumpling | Knödl dumpling | Bavarian dumpling
 - Potato dumpling — Kartoffelknödel | Kartoffelkloß | Kartoffelklöße | Bramborové knedlíky | Thüringer Klöße
-- Spätzle — Spaetzle | Spätzli | Knöpfle | Knöpfli | Knepfle | Nokedli | Spätzle dumpling | Spaetzle dumpling | Spätzli dumpling | Knöpfle dumpling | Knöpfli dumpling | Knepfle dumpling | Nokedli dumpling
-- Ravioli — Raviolo | Ravioli dumpling | Raviolo dumpling | Raviolini
+- Spätzle — Spaetzle | Spätzli | Knöpfle | Knöpfli | Knepfle | Nokedli | Spätzle dumpling | Spaetzle dumpling | Spätzli dumpling | Knöpfle dumpling | Knöpfli dumpling | Knepfle dumpling | Nokedli dumpling | Spaetzle noodles | Spätzle noodles
+- Ravioli — Raviolo | Ravioli dumpling | Raviolo dumpling | Raviolini | Ravioli pasta
 - Tortellini — Tortellino | Tortellini dumpling | Tortellino dumpling
 - Apple dumpling
-- Drop dumpling — Chicken and dumplings | Chicken and dumpling | Slick dumpling | Rolled dumpling | Southern dumpling
+- Drop dumpling — Chicken and dumplings | Chicken and dumpling | Slick dumpling | Rolled dumpling | Southern dumpling | Chicken n dumplings
 - Khinkali — Hinkali | Georgian dumpling | Khinkali dumpling | Hinkali dumpling
 - Tangyuan — Tong yuen | Yuanxiao | Glutinous rice ball | Sweet rice ball | Tangyuan dumpling | Tong yuen dumpling | Yuanxiao dumpling
-- Zongzi — Joong | Bak chang | Bakcang | Rice dumpling | Sticky rice dumpling | Zongzi dumpling | Joong dumpling | Bak chang dumpling | Bakcang dumpling
+- Zongzi — Joong | Bak chang | Bakcang | Rice dumpling | Sticky rice dumpling | Zongzi dumpling | Joong dumpling | Bak chang dumpling | Bakcang dumpling | Jung
 - Dango — Mitarashi dango | Hanami dango | Kibi dango | Dango dumpling | Mitarashi dango dumpling | Hanami dango dumpling | Kibi dango dumpling
 
 ### Tier 3: known to fans (12)
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shengjian bao — Shengjian | Pan-fried bun | Shengjian dumpling
 - Fun guo — Fun gor | Chiu Chow dumpling | Teochew dumpling | Fun guo dumpling | Fun gor dumpling
 - Crab rangoon — Crab puff | Cheese wonton
-- Dim sim — Dim sim dumpling
+- Dim sim — Dim sim dumpling | South Melbourne dim sim | Steamed dim sim | Fried dim sim
 
 ### Tier 4: obscure (30)
 
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dampfnudel — Dampfnudeln | Dampfnudel dumpling | Dampfnudeln dumpling
 - Takoyaki — Octopus ball | Octopus dumpling | Takoyaki dumpling
 - Kubba — Kubbeh | Kibbeh | Kubba soup | Kubba dumpling | Kubbeh dumpling
-- Jamaican dumpling — Jamaican fried dumpling | Jamaican boiled dumpling | Spinners | Spinner dumpling | Johnny cake
+- Jamaican dumpling — Jamaican fried dumpling | Jamaican boiled dumpling | Spinners | Spinner dumpling | Johnny cake | Trini dumpling | Trinidad dumpling | Caribbean dumpling
 - Tortelli — Tortelli di zucca | Tortelli dumpling | Tortelli di zucca dumpling
 - Gulab jamun — Gulaab jamun | Gulab jaman | Kala jamun | Lal mohan | Gulab jamun dumpling | Gulaab jamun dumpling | Gulab jaman dumpling | Kala jamun dumpling | Lal mohan dumpling | Pantua
 - Rasgulla — Rasagola | Rasagolla | Rosogolla | Roshogolla | Rossogolla | Rasgulla dumpling | Rasagola dumpling | Rasagolla dumpling | Rosogolla dumpling | Roshogolla dumpling | Rossogolla dumpling
@@ -90,18 +90,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manicotti — Manicotti dumpling
 - Ras malai — Rossomalai | Ras malai dumpling | Rossomalai dumpling
 - Golden syrup dumplings — Syrup dumplings
-- Mantou — Chinese steamed bread | Plain steamed bun | Mantou dumpling
+- Mantou — Chinese steamed bread | Plain steamed bun | Mantou dumpling | Mantou bun
 
-### Tier 5: expert (67)
+### Tier 5: expert (68)
 
-- Wu gok — Woo kok | Wu kok | Taro dumpling | Wu gok dumpling | Woo kok dumpling | Wu kok dumpling
+- Wu gok — Woo kok | Wu kok | Taro dumpling | Wu gok dumpling | Woo kok dumpling | Wu kok dumpling | Taro puff
 - Haam sui gok — Ham sui gok | Fried glutinous dumpling | Haam sui gok dumpling | Ham sui gok dumpling
 - Khuushuur — Huushuur | Khuushuur dumpling | Huushuur dumpling
 - Bansh — Bansh dumpling
 - Chuchvara — Chuchpara | Chuchvara dumpling | Chuchpara dumpling
 - Dushbara — Tushbera | Tushpara | Dushpara | Joshpara | Dushbara dumpling | Tushbera dumpling | Tushpara dumpling | Dushpara dumpling | Joshpara dumpling
 - Kalduny — Koldūnai | Kołduny | Kalduny dumpling | Koldūnai dumpling | Kołduny dumpling
-- Lazy dumplings — Leniwe | Pierogi leniwe | Lenivye vareniki | Leniwe dumpling | Pierogi leniwe dumpling | Lenivye vareniki dumpling
+- Lazy dumplings — Leniwe | Pierogi leniwe | Lenivye vareniki | Leniwe dumpling | Pierogi leniwe dumpling | Lenivye vareniki dumpling | Lazy pierogi | Lazy vareniki
 - Pyzy — Pyzy dumpling
 - Kluski śląskie — Silesian dumplings | Kluski | Kluski śląskie dumpling | Kluski dumpling
 - Kroppkaka — Kroppkakor | Kroppkaka dumpling | Kroppkakor dumpling
@@ -113,7 +113,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Speckknödel — Bacon dumpling | Tiroler Knödel
 - Kaspressknödel
 - Spinatknödel — Spinach dumpling
-- Topfenknödel — Quark dumpling | Curd cheese dumpling | Túrógombóc | Túrógombóc dumpling
+- Topfenknödel — Quark dumpling | Curd cheese dumpling | Túrógombóc | Túrógombóc dumpling | Cheese dumpling
 - Grießnockerl — Semolina dumpling | Nockerl
 - Malfatti — Malfatti dumpling
 - Strangolapreti — Strangolapreti dumpling
@@ -136,7 +136,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Schlutzkrapfen — Schlutzer | Schlutzkrapfen dumpling | Schlutzer dumpling
 - Csipetke — Csipetke dumpling
 - Puli pitha — Pitha | Pithe | Puli pithe | Puli pitha dumpling | Pitha dumpling | Pithe dumpling | Puli pithe dumpling
-- Stuffed shells — Conchiglioni ripieni | Stuffed shells dumpling | Conchiglioni ripieni dumpling
+- Stuffed shells — Conchiglioni ripieni | Stuffed shells dumpling | Conchiglioni ripieni dumpling | Conchiglioni
 - Cappellacci — Cappellacci di zucca | Cappellacci dumpling | Cappellacci di zucca dumpling
 - Caramelle — Caramelle dumpling
 - Fagottini — Fagottini dumpling
@@ -161,6 +161,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rohrnudeln — Rohrnudeln dumpling
 - Bilo-bilo — Ginataang bilo-bilo | Bilo-bilo dumpling | Ginataang bilo-bilo dumpling
 - Bua loy — Bua loy dumpling
+- Gondi — Persian gondi | Gondi dumpling | Persian chickpea dumpling
 
 ### Tier 6: rare jackpots (2)
 
@@ -173,8 +174,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Dumpling | Sweet dumpling — "Which dumpling?"
 - Dim sum | Yum cha — "A whole meal of small dishes: which dumpling?"
-- Pasty | Cornish pasty | Samosa | Samsa | Empanada | Calzone | Knish | Pirozhki | Piroshki | Jamaican patty | Sausage roll | Pastel | Börek | Chebureki | Kachori — "A pastry, not a dumpling."
-- Spring roll | Egg roll | Summer roll | Lumpia | Cheung fun | Rice noodle roll — "A roll, not a dumpling."
+- Pasty | Cornish pasty | Samosa | Samsa | Empanada | Calzone | Knish | Pirozhki | Piroshki | Jamaican patty | Sausage roll | Pastel | Börek | Chebureki | Kachori | Empanadilla | Meat pie — "A pastry, not a dumpling."
+- Spring roll | Egg roll | Summer roll | Lumpia | Cheung fun | Rice noodle roll | Rice paper roll | Chiko Roll — "A roll, not a dumpling."
 - Meatball | Meatballs | Kofta | Polpette | Köttbullar — "A meatball, not a dumpling."
 - Doughnut | Donut | Beignet | Churro | Hush puppy | Fritter — "A fried cake, not a dumpling."
 - Mochi | Tteok | Tteokbokki | Rice cake — "A rice cake, not a dumpling."

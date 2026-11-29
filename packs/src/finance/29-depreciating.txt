@@ -1,0 +1,58 @@
+id: finance-depreciating
+text: Name something you can buy that usually loses value over time.
+flavor: It glittered in the shop. Now it rusts in the dark, worth less with every tide.
+rules: Anything people buy that is usually worth less as it ages or gets used.
+section: Personal finance
+---
+1 Car | Cars | New car | Vehicle | Ute | SUV | Motorbike | Motorcycle | Scooter
+1 Phone | Phones | Mobile phone | Smartphone | iPhone | Mobile
+1 Computer | Laptop | Computers | PC | Tablet | iPad | MacBook
+1 Clothes | Clothing | Shoes | Fashion | Sneakers | Jeans
+1 TV | Television | Telly | Smart TV
+2 Furniture | Couch | Sofa | Bed | Mattress | Table | Chairs | Desk
+2 Electronics | Gadgets | Tech | Headphones | Camera | Speaker | Smartwatch | Apple Watch
+2 Video game console | Game console | Console | PlayStation | Xbox | Nintendo Switch | Video games | Games
+2 Boat | Boats | Jet ski | Jetski | Yacht | Tinny
+2 Caravan | Campervan | Motorhome | RV | Camper trailer | Trailer
+2 Appliances | Fridge | Washing machine | Dryer | Dishwasher | Oven | Microwave | Air conditioner | Air con | Vacuum | Vacuum cleaner | Kettle | Toaster
+2 Bicycle | Bike | E-bike | Ebike
+2 Tools | Power tools | Lawn mower | Mower | Drill
+2 Software | Apps | Software licence
+2 Food | Groceries | Fresh food | Bread | Milk | Fruit
+2 Flowers | Bouquet
+2 Makeup | Cosmetics | Perfume
+2 Toys | Kids' toys
+2 Books | Textbooks | Textbook
+2 Sports gear | Sports equipment | Golf clubs | Surfboard | Treadmill | Gym equipment | Exercise bike
+2 Tyres | Tires | Car parts | Batteries | Battery
+2 Wedding dress | Bridal gown | Suit | Formal dress
+2 Engagement ring | Diamond ring | Diamonds | Jewellery | Jewelry
+2 Solar panels | Solar | Hot water system | Pool | Spa
+2 Drone | Drones | VR headset | 3D printer
+2 Machinery | Equipment | Tractor | Office equipment | Plant and equipment | Trucks | Forklift
+2 Mattress topper | Linen | Sheets | Towels | Curtains | Carpet | Rugs
+2 Glasses | Sunglasses | Contact lenses
+2 Timeshare | Timeshares :: Timeshares are famous for selling cheaply second-hand, since the ongoing fees can outweigh the holidays.
+2 Lawn | Garden plants | Plants
+2 Kitchenware | Pots and pans | Cutlery | Crockery | Plates
+2 Musical instruments | Keyboard | Electric guitar | Digital piano
+3 Buildings | Building | House | Home | Apartment | Unit | Off-the-plan apartment :: Land tends to rise in value while the building on it wears out. Tax rules let owners claim depreciation on the building and fittings.
+3 Movie tickets | Concert tickets | Airline tickets | Tickets | Event tickets
+3 Printer | Printers | Ink | Printer ink
+3 Fitness tracker | Fitbit | Smart speaker | Alexa | Echo
+3 Prams | Pram | Stroller | Cot | Car seat | Baby gear | Baby clothes
+3 Hearing aids | Wheelchair | Mobility scooter
+3 Electric car | EV | Tesla | Hybrid
+3 Patents | Leases | Lease | Franchise | Licence
+3 Domain name | Domain names
+3 Gift cards | Gift card | Vouchers
+3 Currency | Cash | Money | Banknotes :: Inflation slowly eats cash. A dollar from 1970 buys less than a tenth as much today.
+3 Cryptocurrency | Crypto | NFTs | NFT | Meme coins | Memecoins
+3 Mobile home | Manufactured home | Prefab home | Transportable home
+3 Horse | Racehorse | Pets | Puppy
+3 Wine | Cheap wine | Beer | Fresh coffee
+4 Beanie Babies | Beanie Baby :: Beanie Babies were a 1990s collecting craze. Many people paid hundreds for bags of them that are now worth a few dollars.
+4 Shares | Shares in a failing company | Penny stocks
+5 Season pass | Ski pass | Gym membership | Subscription | Streaming subscription
+6 Fresh fish | Seafood | Prawns | Oysters :: Fresh seafood loses value by the hour, which is why fish markets mark prices down late in the day.
+x Land | Gold :: Land and gold usually hold or grow their value. Name something that wears out.
