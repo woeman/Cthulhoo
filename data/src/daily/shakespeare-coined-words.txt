@@ -4,20 +4,20 @@ category: language
 flavor: The bard gave us bedroom, swagger and a wild-goose chase. The deep gave him a shipwreck or two.
 rules: Any word or phrase first recorded in, or made famous by, Shakespeare's plays and poems.
 ---
-1 To be or not to be | To be, or not to be
-1 Break the ice
+1 To be or not to be | To be, or not to be | To be or not to be that is the question | That is the question
+1 Break the ice | Breaking the ice | Broke the ice | Ice breaker
 1 Wild-goose chase | Wild goose chase
-1 All that glitters is not gold | All that glisters is not gold
-1 Green-eyed monster | Green eyed monster
+1 All that glitters is not gold | All that glisters is not gold | All that glitters isn't gold | Not all that glitters is gold | All that glistens is not gold
+1 Green-eyed monster | Green eyed monster | Green with envy | Jealousy is the green-eyed monster
 2 Bedroom
-2 Swagger
-2 Lonely
+2 Swagger | Swaggering
+2 Lonely | Loneliness
 2 Eyeball
 2 Fashionable
-2 Gossip
-2 Assassination
+2 Gossip | Gossiping
+2 Assassination | Assassinate
 2 Bandit
-2 Puking
+2 Puking | Puke
 2 Zany
 2 Laughable
 2 Majestic
@@ -38,17 +38,17 @@ rules: Any word or phrase first recorded in, or made famous by, Shakespeare's pl
 2 Bloodstained
 2 Countless
 2 Critic
-2 Dishearten
+2 Dishearten | Disheartened | Disheartening
 3 Elbow
 3 Generous
-3 Hobnob
+3 Hobnob | Hobnobbing
 3 Inaudible
 3 Madcap
 3 Mimic
 3 Negotiate
 3 Rant
 3 Scuffle
-3 Skim milk
+3 Skim milk | Skimmed milk
 3 Torture
 3 Uncomfortable
 3 Unreal
@@ -57,55 +57,55 @@ rules: Any word or phrase first recorded in, or made famous by, Shakespeare's pl
 3 Arch-villain
 3 Champion
 3 Cold-blooded
-3 Bated breath | With bated breath
+3 Bated breath | With bated breath | Baited breath
 3 Heart of gold
 3 Fair play
 3 Foul play
 3 Good riddance
-3 In a pickle
+3 In a pickle | Pickle
 3 Set your teeth on edge
 3 Too much of a good thing
 3 Love is blind
-3 Wear your heart on your sleeve
+3 Wear your heart on your sleeve | Heart on your sleeve | Heart on my sleeve | Wear my heart upon my sleeve
 3 Vanish into thin air | Into thin air
 3 Dead as a doornail
-3 Kill with kindness
+3 Kill with kindness | Kill them with kindness | Killing with kindness
 3 Laughing stock
 3 One fell swoop | In one fell swoop
-3 Brave new world
+3 Brave new world | O brave new world
 3 Forever and a day
 3 Neither here nor there
-3 Off with his head
+3 Off with his head | Off with her head | Off with their heads
 3 Knock knock! Who's there? | Knock knock
-3 The world's your oyster | The world is your oyster
+3 The world's your oyster | The world is your oyster | The world is mine oyster
 3 Sorry sight
-3 Seen better days
+3 Seen better days | Have seen better days | We have seen better days
 3 Lie low
 3 Elbow room
-3 Fight fire with fire
-3 Eaten out of house and home
-3 Fair is foul
-3 Something wicked this way comes
-3 Star-crossed lovers | Star-crossed
+3 Fight fire with fire | Fight fire
+3 Eaten out of house and home | Eat out of house and home | Out of house and home
+3 Fair is foul | Fair is foul and foul is fair
+3 Something wicked this way comes | By the pricking of my thumbs
+3 Star-crossed lovers | Star-crossed | A pair of star-crossed lovers
 3 What's in a name
-3 A rose by any other name
-4 Parting is such sweet sorrow
-4 Et tu, Brute | Et tu Brute
+3 A rose by any other name | A rose by any other name would smell as sweet
+4 Parting is such sweet sorrow | Sweet sorrow
+4 Et tu, Brute | Et tu Brute | Et tu Brutus | And you, Brutus
 4 Beware the Ides of March | Ides of March
-4 Friends, Romans, countrymen
-4 Now is the winter of our discontent
-4 A horse, a horse, my kingdom for a horse
-4 Double, double toil and trouble
+4 Friends, Romans, countrymen | Lend me your ears
+4 Now is the winter of our discontent | Winter of discontent | The winter of our discontent
+4 A horse, a horse, my kingdom for a horse | My kingdom for a horse
+4 Double, double toil and trouble | Toil and trouble | Hubble bubble toil and trouble
 4 Out, damned spot | Out damned spot
 4 Exit, pursued by a bear
-4 The lady doth protest too much
+4 The lady doth protest too much | The lady doth protest too much, methinks | Methinks the lady doth protest too much | Doth protest too much | Protest too much
 4 Brevity is the soul of wit
-4 Method in the madness | Method in my madness
-4 Something is rotten in the state of Denmark
-4 Alas, poor Yorick
+4 Method in the madness | Method in my madness | Method to the madness | Method to my madness | There's method in it
+4 Something is rotten in the state of Denmark | Something's rotten in Denmark | Rotten in the state of Denmark
+4 Alas, poor Yorick | I knew him well | Alas poor Yorick I knew him well
 4 Full fathom five
 4 Sea change | Sea-change
-4 Such stuff as dreams are made on
+4 Such stuff as dreams are made on | Such stuff as dreams are made of | The stuff dreams are made of
 4 Salad days
 4 The be-all and the end-all | Be-all and end-all
 4 Primrose path
@@ -114,3 +114,8 @@ rules: Any word or phrase first recorded in, or made famous by, Shakespeare's pl
 4 Cruel to be kind
 6 Honorificabilitudinitatibus :: The longest word in Shakespeare, said by Costard in Love's Labour's Lost. It means the state of being able to achieve honours.
 x Shakespeare | Hamlet | Macbeth | Romeo | Juliet | Play | Sonnet | Bard :: A play, a person or the bard himself. Which word or phrase?
+# Widened 29 Nov 2026
+2+ Amazement | Bedazzled / Bedazzle | Belongings | Cater / Caterwaul | Compromise | Courtship | Dewdrop | Dexterously | Downstairs | Employer | Engagements | Enrapt | Epileptic | Equivocal | Eventful | Exposure | Fitful | Flawed | Frugal | Gnarled | Grovel | Gust | Hot-blooded / Hot blooded | Hunchbacked | Impartial | Inauspicious | Indistinguishable | Invulnerable | Jaded | Label | Luggage | Manager | Marketable | Misplaced | Mountaineer | Noiseless | Obsequiously | Olympian | Pageantry | Pedant | Perusal | Reclusive | Refractory | Remorseless | Rumination | Sanctimonious | Savagery | Secure | Shooting star | Submerge | Summit | Suspicious | Tranquil | Undress | Unearthly | Unmitigated | Varied | Watchdog | Well-read
+2+ Advertising | Anchovy | Antipodes | Apostrophe | Auspicious | Barefaced / Bare-faced | Birthplace | Blanket | Bloodsucking / Bloodsucker | Bump | Buzzer | Circumstantial | Coldhearted / Cold-hearted | Consign | Deafening | Distasteful | Dwindle | Eyesore | Fairyland | Fixture | Foppish | Frugality | Gallantry | Go-between | Hereditary | Honey-tongued | Hurry | Ill-tempered | Impede | Kickshaws | Lackey | Lustrous | Malignancy | Metamorphize | Mewling | Nervy | New-fangled / Newfangled | Overgrowth | Pedantical | Pell-mell | Rancorous | Rival | Sacrificial | Schoolboy | Slugabed | Soft-hearted | Spectacled | Spongy | Tardiness | Time-honoured / Time-honored | Traditional | Unaware | Unchanging | Unhelpful | Unpolluted | Unsolicited | Vaulting | Wormhole
+2+ A foregone conclusion / Foregone conclusion | All's well that ends well | As good luck would have it | As merry as the day is long | Bag and baggage | Beast with two backs / The beast with two backs | Budge an inch / Not budge an inch | Dog will have its day / Every dog will have his day / Every dog has its day | Flesh and blood | Full circle / Come full circle / The wheel is come full circle | Give the devil his due | Heart's content / To your heart's content | Hoist with his own petard / Hoist by his own petard / Hoisted by your own petard | Household words / Household word | It's Greek to me / It was Greek to me / Greek to me | Knit brow / Knitted brow | Live long day / The livelong day | Make your hair stand on end / Hair stand on end | Mum's the word | Naked truth | Not slept one wink / Not a wink / Not sleep a wink | Pound of flesh / A pound of flesh | Play fast and loose / Fast and loose | Short shrift | Strange bedfellows / Misery acquaints a man with strange bedfellows | Swift as a shadow | The game is afoot / Game is afoot | The course of true love never did run smooth / Course of true love | The crack of doom / Crack of doom | The devil can cite scripture | The more fool you | The short and the long of it / Long and the short of it | There's the rub / Ay, there's the rub | Tower of strength | Truth will out | We few, we happy few / Band of brothers / We band of brothers | What the dickens | Wish is father to the thought | Woe is me | Your own flesh and blood | Neither a borrower nor a lender be | This above all: to thine own self be true / To thine own self be true | Frailty, thy name is woman | Get thee to a nunnery | Good night, sweet prince | The rest is silence | Though this be madness | There are more things in heaven and earth | To sleep, perchance to dream / Perchance to dream | Shuffle off this mortal coil / Mortal coil | Slings and arrows / The slings and arrows of outrageous fortune | The undiscovered country | Words, words, words | Once more unto the breach / Once more unto the breach, dear friends | Cry havoc / Cry havoc and let slip the dogs of war / Dogs of war | The fault, dear Brutus / The fault is not in our stars | Cowards die many times before their deaths | Lord, what fools these mortals be / What fools these mortals be | If music be the food of love / If music be the food of love, play on | Some are born great / Some are born great, some achieve greatness | All the world's a stage | Shall I compare thee to a summer's day / Shall I compare thee | Romeo, Romeo, wherefore art thou Romeo / Wherefore art thou Romeo | But soft, what light | Is this a dagger which I see before me / Is this a dagger | Tomorrow and tomorrow and tomorrow | Out, out, brief candle / Brief candle | Sound and fury / Full of sound and fury / Signifying nothing | Uneasy lies the head that wears a crown | The better part of valour is discretion / Discretion is the better part of valour | The quality of mercy / The quality of mercy is not strained | If you prick us, do we not bleed | Hell is empty and all the devils are here
+3 Apparel oft proclaims the man | Clothes make the man
