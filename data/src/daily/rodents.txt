@@ -1,0 +1,69 @@
+id: rodents
+text: Name a rodent.
+category: nature
+flavor: Gnawers, nibblers and things in the walls. The deep is fond of the ones that drowned with the ships.
+rules: Any rodent, wild or kept as a pet, by its common name.
+---
+1 Mouse | Mice | House mouse
+1 Rat | Rats | Brown rat | Black rat
+1 Squirrel | Squirrels | Red squirrel | Grey squirrel
+1 Hamster | Hamsters | Syrian hamster | Dwarf hamster
+1 Guinea pig | Guinea pigs | Cavy
+1 Beaver | Beavers
+2 Gerbil | Gerbils
+2 Chipmunk | Chipmunks
+2 Porcupine | Porcupines
+2 Capybara | Capybaras
+2 Chinchilla | Chinchillas
+2 Dormouse | Dormice | Hazel dormouse
+2 Vole | Voles | Water vole
+2 Lemming | Lemmings
+2 Marmot | Marmots
+2 Groundhog | Woodchuck
+2 Prairie dog | Prairie dogs
+2 Gopher | Pocket gopher
+2 Muskrat
+2 Naked mole-rat | Naked mole rat | Mole rat | Mole-rat
+2 Jerboa
+2 Degu
+2 Coypu | Nutria
+2 Agouti
+2 Paca
+2 Mara | Patagonian mara
+2 Flying squirrel
+2 Water rat | Rakali
+2 Hopping mouse | Spinifex hopping mouse
+2 Kangaroo rat
+2 Pack rat | Woodrat
+2 Hutia
+3 Viscacha
+3 Tuco-tuco
+3 Gundi
+3 Springhare
+3 Cane rat | Grasscutter
+3 Bandicoot rat
+3~ Giant pouched rat | Gambian pouched rat | Hero rat :: These rats are trained to sniff out landmines. The deep salutes them.
+3~ Pika :: A cousin of rabbits, not a rodent, though it looks like one. The deep allows it.
+3+~ Rabbit | Hare :: A lagomorph, not a rodent, but often mistaken. The deep is generous.
+3~ Shrew :: An insect-eater, not a rodent, but the deep will not argue with something so small.
+3~ Mole :: Not a rodent, but it lives underground like one. The deep allows it.
+3~ Hedgehog :: Not a rodent at all, but the deep is fond of it.
+3 Ground squirrel | Gopher squirrel | Souslik
+3 Bush rat | Swamp rat
+3 Stick-nest rat | Greater stick-nest rat
+3 Plains mouse | Plains rat
+3 Smoky mouse | Pebble-mound mouse
+3 Mosaic-tailed rat | Melomys
+3 Fawn hopping mouse | Dusky hopping mouse
+3 Broad-toothed rat
+3 Black-footed tree-rat | Tree rat
+3 Giant white-tailed rat
+3 Harvest mouse
+3 Deer mouse
+3 Field mouse | Wood mouse
+3 Spiny mouse
+3 Fat-tailed gerbil | Duprasi
+3~ Sugar glider :: A marsupial, not a rodent, though it glides like a flying squirrel. The deep allows it.
+6 Bramble Cay melomys :: A small rat of one Torres Strait islet, declared extinct in 2019, the first mammal lost to rising seas. The deep took it.
+x Rodent | Rodents | Vermin | Pest | Pet | Critter :: Which rodent? The deep wants a name.
+x Possum | Ferret | Weasel | Stoat | Bat | Mongoose | Meerkat | Wombat :: Small and furry, but not a rodent.

@@ -1,0 +1,66 @@
+id: polar-animals
+text: Name an animal that lives in the Arctic or Antarctic.
+category: nature
+flavor: Life at the ends of the Earth, under ice and long night. The deep's coldest neighbours.
+rules: Any animal that lives in the Arctic or the Antarctic, on land, ice or sea, by its common name.
+---
+1 Polar bear | Polar bears
+1 Penguin | Penguins | Emperor penguin | Adélie penguin | Adelie penguin | King penguin | Chinstrap penguin | Gentoo penguin
+1 Seal | Seals | Leopard seal | Harp seal | Weddell seal | Ringed seal | Bearded seal | Crabeater seal | Elephant seal
+1 Walrus | Walruses
+1 Arctic fox | Polar fox | White fox
+1 Reindeer | Caribou
+2 Orca | Killer whale
+2 Narwhal | Narwhals
+2 Beluga | Beluga whale | White whale
+2 Snowy owl
+2 Arctic hare
+2 Musk ox | Muskox | Musk oxen
+2 Lemming | Lemmings
+2 Arctic wolf | White wolf | Wolf
+2 Wolverine
+2 Ermine | Stoat
+2 Krill | Antarctic krill
+2 Albatross | Wandering albatross
+2 Bowhead whale | Bowhead
+2 Blue whale
+2 Humpback whale | Humpback
+2 Minke whale
+2 Arctic tern
+2 Puffin | Atlantic puffin
+2 Snow goose
+2 Ptarmigan | Rock ptarmigan | Willow ptarmigan
+2 Skua | South polar skua
+2 Petrel | Snow petrel | Giant petrel
+2~ Greenland shark :: It may live 400 years in the cold dark. The deep's own kind of creature.
+2 Arctic char
+2 Icefish | Antarctic icefish
+2 Antarctic toothfish | Toothfish | Patagonian toothfish
+3 Arctic cod | Polar cod
+3 Sea spider
+3 Ice worm
+3 Springtail
+3~ Tardigrade | Water bear :: They live almost everywhere, polar ice included. The deep salutes the tough little thing.
+3 Sea butterfly | Sea angel
+3 Colossal squid
+3 Sea star | Starfish
+3 Arctic ground squirrel
+3 Dall sheep
+3 Moose | Elk
+3 Gyrfalcon
+3 Raven | Common raven
+3 Ivory gull
+3 Little auk | Dovekie
+3 Guillemot | Murre
+3 Eider | Eider duck
+3 Snow bunting
+3 Arctic woolly bear moth | Woolly bear
+3 Sheathbill | Snowy sheathbill
+3 Cormorant | Antarctic shag
+3 Sea lion | Antarctic fur seal | Fur seal | Steller sea lion
+3 Ribbon seal | Hooded seal | Spotted seal
+3 Hourglass dolphin
+3 Arctic jellyfish | Lion's mane jellyfish
+6 Belgica antarctica | Antarctic midge :: A wingless midge, the largest animal that lives only on land in Antarctica, at about 6 mm long. It can survive being frozen solid.
+x Animal | Bird | Fish | Whale | Mammal :: Which animal? The deep wants a name.
+x Mammoth | Woolly mammoth | Sabre-tooth tiger | Yeti :: Long gone, or never was. Not a polar animal today.
