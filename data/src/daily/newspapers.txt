@@ -1,0 +1,182 @@
+id: newspapers
+text: Name a newspaper.
+category: culture
+flavor: Ink on the fingers, the headline on the doorstep. Wet pages drift down here, still telling yesterday's news.
+rules: Any daily or weekly newspaper, past or present, from any country, by its usual name.
+---
+1 The Sydney Morning Herald | Sydney Morning Herald | SMH | The Herald
+1 The Age | Age
+1 The Australian | Australian
+1 The Daily Telegraph | Daily Telegraph | The Telegraph | Telegraph | The Tele | Daily Tele
+1 Herald Sun | The Herald Sun | Herald-Sun
+1 The New York Times | New York Times | NY Times | NYT
+1 The Guardian | Guardian | Guardian Australia
+1 The Times | Times | The Times of London
+1 The Courier-Mail | Courier-Mail | Courier Mail | The Courier Mail
+1 The Washington Post | Washington Post
+2 The Advertiser | Advertiser | The Tiser
+2 The West Australian | West Australian | The West
+2 The Mercury | Mercury | Hobart Mercury
+2 NT News | Northern Territory News | The NT News
+2 The Canberra Times | Canberra Times
+2 The Australian Financial Review | Australian Financial Review | AFR | Financial Review | The Fin
+2 The Saturday Paper | Saturday Paper
+2 The Sun | Sun
+2 Daily Mail | The Daily Mail
+2 The Mirror | Daily Mirror | Mirror
+2 The Daily Express | Daily Express | Express
+2 The Independent | Independent
+2 The Observer | Observer
+2 Financial Times | FT | The Financial Times
+2 The Wall Street Journal | Wall Street Journal | WSJ
+2 USA Today
+2 Los Angeles Times | LA Times | The LA Times
+2 Chicago Tribune
+2 The Boston Globe | Boston Globe
+2 New York Post | NY Post
+2 Le Monde
+2 Le Figaro
+2 Bild | Bild-Zeitung
+2 The Times of India | Times of India
+3 The Economist | Economist
+2 The New Zealand Herald | NZ Herald | New Zealand Herald
+2 The Dominion Post | Dominion Post
+2 The Press
+2 The Globe and Mail | Globe and Mail
+2 Toronto Star
+2 The Irish Times | Irish Times
+2 The Scotsman | Scotsman
+2 Evening Standard | London Evening Standard
+2 Metro
+2 The i | i newspaper | The i Paper
+2 News of the World
+2 The Sunday Times | Sunday Times
+2 The Sun-Herald | Sun-Herald | Sun Herald
+2 The Sunday Telegraph | Sunday Telegraph
+2 Sunday Herald Sun
+2 The Sunday Mail | Sunday Mail
+2 Sunday Age | The Sunday Age
+2 The Newcastle Herald | Newcastle Herald
+2 Illawarra Mercury
+2 Geelong Advertiser | Geelong Addy
+2 Gold Coast Bulletin
+2 Townsville Bulletin
+2 The Cairns Post | Cairns Post
+2 The Border Mail | Border Mail
+2 The Examiner | Launceston Examiner
+2 The Advocate
+2 The Daily Mercury
+2 Toowoomba Chronicle | The Chronicle
+2 The Weekly Times | Weekly Times
+2 The Land
+2 Koori Mail
+2 The Manly Daily | Manly Daily
+2 The Wentworth Courier | Wentworth Courier
+2 Green Left | Green Left Weekly
+2 Daily Star
+2 The Guardian Weekly
+3 The Argus
+3 The Sydney Gazette | Sydney Gazette | The Sydney Gazette and New South Wales Advertiser
+3 The Sun News-Pictorial | Sun News-Pictorial
+3 The Melbourne Herald | The Herald (Melbourne)
+3 The Truth | Truth
+4 Smith's Weekly | Smiths Weekly
+4 The National Times
+4 The Sydney Sun
+4 The Brisbane Telegraph
+4 The News (Adelaide)
+3 The Bendigo Advertiser | Bendigo Advertiser
+3 The Ballarat Courier | Ballarat Courier | The Courier
+4 The Shepparton News
+3 The Daily Advertiser | Wagga Daily Advertiser
+3 The Northern Star | Northern Star
+3 The Sunshine Coast Daily | Sunshine Coast Daily
+3 The Kalgoorlie Miner | Kalgoorlie Miner
+4 Centralian Advocate
+4 The Moree Champion
+3 Le Parisien
+3 Libération | Liberation
+3 Die Zeit
+3 Frankfurter Allgemeine Zeitung | FAZ
+3 Süddeutsche Zeitung | Suddeutsche Zeitung
+3 Die Welt
+3 Corriere della Sera
+3 La Repubblica
+3 La Gazzetta dello Sport | Gazzetta dello Sport
+3 El País | El Pais
+3 El Mundo
+3 Marca
+3 L'Équipe | L'Equipe
+3 De Telegraaf
+4 Aftenposten
+4 Dagens Nyheter
+4 Helsingin Sanomat
+3 Pravda
+4 Izvestia
+4 Kommersant
+3 Asahi Shimbun | The Asahi Shimbun
+3 Yomiuri Shimbun | The Yomiuri Shimbun
+4 Mainichi Shimbun
+3 People's Daily
+3 China Daily
+3 South China Morning Post | SCMP
+3 The Straits Times | Straits Times
+3 The Hindu
+3 Hindustan Times
+3 Dawn
+3 The Jakarta Post | Jakarta Post
+3 Haaretz
+3 The Jerusalem Post | Jerusalem Post
+4 Al-Ahram
+4 Clarín | Clarin
+4 O Globo
+3 Folha de S.Paulo | Folha de Sao Paulo
+3 The Daily Nation | Daily Nation
+3 Mail & Guardian | Mail and Guardian
+3 The Fiji Times | Fiji Times
+4 The Post-Courier | Post-Courier
+3 Otago Daily Times
+3 The Daily Record | Daily Record
+3 The Belfast Telegraph | Belfast Telegraph
+3 The Western Mail | Western Mail
+3 Manchester Evening News
+3 The Yorkshire Post | Yorkshire Post
+3 Liverpool Echo
+3 The Morning Star | Morning Star
+4 The Daily Herald
+3 The Daily Sport
+3 The Racing Post | Racing Post
+3 The Philadelphia Inquirer | Philadelphia Inquirer
+3 The San Francisco Chronicle | San Francisco Chronicle
+3 The Miami Herald | Miami Herald
+3 The Seattle Times | Seattle Times
+3 The Denver Post | Denver Post
+3 The Dallas Morning News | Dallas Morning News
+3 The Houston Chronicle | Houston Chronicle
+3 The Atlanta Journal-Constitution
+3 The Detroit Free Press | Detroit Free Press
+3 The Star Tribune | Star Tribune
+3 The Christian Science Monitor | Christian Science Monitor
+3 The Village Voice | Village Voice
+3 The Onion | Onion
+3 New York Daily News | Daily News
+3 Newsday
+3 The New York Herald | New York Herald
+4 The New York World
+4 The New York Sun
+3 The Baltimore Sun | Baltimore Sun
+4 The Pennsylvania Gazette
+3 The Times-Picayune | Times-Picayune
+3 The Arizona Republic | Arizona Republic
+3 The Oregonian
+3 The Toronto Sun
+4 Le Devoir
+3 La Presse
+3 The Vancouver Sun | Vancouver Sun
+3 The Montreal Gazette | Montreal Gazette
+3 National Post
+6 Acta Diurna :: Daily notices carved on stone or metal and posted in the Roman Forum from about 131 BC, with news of trials, battles and births. Often called the first newspaper.
+6 Relation :: Printed by Johann Carolus in Strasbourg from 1605, it is recognised as the first newspaper. He bought a press because copying the news by hand was too slow.
+x Newspaper | Paper | Tabloid | Broadsheet | Magazine | News :: Which paper? The deep wants a name.
+x Time magazine | Vogue | National Geographic | Woman's Day | New Idea | Der Spiegel | The Monthly :: A magazine, not a newspaper.
+x ABC News | BBC | CNN | Sky News | Fox News | Channel 9 | Nine News :: A broadcaster, not a newspaper.
