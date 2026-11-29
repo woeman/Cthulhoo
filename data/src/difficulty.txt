@@ -46,6 +46,15 @@ hard: cattle-breeds, sheep-breeds, chicken-breeds, polynesian-gods, trade-routes
 hard: economic-policies, shakespeare-coined-words, yiddish-loanwords, shipping-ports, telescopes
 hard: famous-diamonds, old-currencies, famous-canals, lovecraft-mythos
 
+# more daily questions, batch 2, 29 Nov 2026
+easy: australian-beaches, berries, boy-bands, chip-flavours, christmas-films, christmas-songs, citrus-fruits
+easy: desert-animals, detectives, disney-villains, dog-names, game-shows, girl-groups, horror-films
+easy: jungle-animals, kids-tv-shows, nintendo-characters, party-foods, pies, reality-tv-shows, rock-bands
+easy: salads, soap-operas, sports-equipment, street-foods, texting-abbreviations, us-cities, uk-cities, video-games
+hard: arabic-loanwords, astronomers, ballets, cockney-rhyming-slang, cold-war, famous-generals, minerals
+hard: south-american-cities, freshwater-fish, seabirds, middle-eastern-dishes, korean-dishes, famous-speeches
+hard: comic-strips, vikings
+
 # ---------------------------------------------------------------- class packs
 easy: anatomy-bones, anatomy-specialties
 hard: anatomy-nerves, anatomy-hormones

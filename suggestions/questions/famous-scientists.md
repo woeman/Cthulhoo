@@ -1,0 +1,344 @@
+# Name a famous scientist.
+
+Question id: `famous-scientists` · category: science · source: `data/daily-more.json`
+
+Rules: Any real scientist from any field and era, by name or a well-known nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (310 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Albert Einstein — Einstein | Albert Einstien | Einstien
+- Isaac Newton — Newton | Sir Isaac Newton
+- Charles Darwin — Darwin
+- Marie Curie — Curie | Madame Curie | Marie Skłodowska-Curie
+- Galileo — Galileo Galilei | Gallileo
+- Stephen Hawking — Hawking | Steven Hawking
+- Nikola Tesla — Tesla
+- Thomas Edison — Edison
+- Louis Pasteur — Pasteur
+- Alexander Fleming — Fleming
+
+### Tier 2: common (39)
+
+- Nicolaus Copernicus — Copernicus
+- Johannes Kepler — Kepler
+- Aristotle
+- Archimedes
+- Pythagoras
+- Leonardo da Vinci — Da Vinci | Leonardo
+- Michael Faraday — Faraday
+- James Clerk Maxwell — Maxwell
+- Gregor Mendel — Mendel
+- Dmitri Mendeleev — Mendeleev | Mendeleyev
+- Ernest Rutherford — Rutherford
+- Niels Bohr — Bohr
+- Max Planck — Planck
+- Richard Feynman — Feynman
+- Robert Oppenheimer — Oppenheimer | J. Robert Oppenheimer
+- Enrico Fermi — Fermi
+- Werner Heisenberg — Heisenberg
+- Erwin Schrödinger — Schrodinger | Schroedinger
+- Alan Turing — Turing
+- Rosalind Franklin
+- James Watson — Watson
+- Francis Crick — Crick
+- Jane Goodall — Goodall
+- David Attenborough — Attenborough
+- Carl Sagan — Sagan
+- Karl Kruszelnicki — Dr Karl
+- Edwin Hubble — Hubble
+- Benjamin Franklin — Franklin | Ben Franklin
+- Alfred Nobel — Nobel
+- Edward Jenner — Jenner
+- Florence Nightingale — Nightingale
+- Howard Florey — Florey
+- Ada Lovelace — Lovelace
+- Charles Babbage — Babbage
+- Sigmund Freud — Freud
+- Alexander Graham Bell — Graham Bell
+- Wright brothers — Orville Wright | Wilbur Wright
+- Tim Berners-Lee — Berners-Lee
+- Fred Hollows
+
+### Tier 3: known to fans (170)
+
+- Paul Dirac — Dirac
+- Neil deGrasse Tyson — deGrasse Tyson
+- Bill Nye — Bill Nye the Science Guy
+- Brian Cox
+- Robert Hooke — Hooke
+- Robert Boyle — Boyle
+- Antoine Lavoisier — Lavoisier
+- John Dalton — Dalton
+- Amedeo Avogadro — Avogadro
+- Alessandro Volta — Volta
+- André-Marie Ampère — Ampere
+- Georg Ohm — Ohm
+- James Watt — Watt
+- Joseph Lister — Lister
+- Hippocrates
+- Ivan Pavlov — Pavlov
+- Guglielmo Marconi — Marconi
+- Jonas Salk — Salk
+- Rachel Carson — Carson
+- Fiona Wood
+- Elizabeth Blackburn
+- Barry Marshall
+- Robin Warren
+- Ian Frazer
+- Frank Fenner
+- Euclid
+- Ptolemy
+- Eratosthenes
+- Democritus
+- Thales
+- Hipparchus
+- Galen
+- Avicenna — Ibn Sina
+- Alhazen — Ibn al-Haytham
+- Al-Khwarizmi — Khwarizmi
+- Al-Biruni
+- Jabir ibn Hayyan — Geber
+- Zhang Heng
+- Shen Kuo
+- Aryabhata
+- Brahmagupta
+- Tycho Brahe — Tycho | Brahe
+- William Harvey
+- Andreas Vesalius — Vesalius
+- Paracelsus
+- Francis Bacon
+- René Descartes — Descartes
+- Blaise Pascal — Pascal
+- Christiaan Huygens — Huygens
+- Antonie van Leeuwenhoek — Leeuwenhoek | Van Leeuwenhoek
+- Gottfried Leibniz — Leibniz
+- Carl Linnaeus — Linnaeus
+- Edmond Halley — Halley | Edmund Halley
+- Henry Cavendish — Cavendish
+- Joseph Priestley — Priestley
+- Daniel Bernoulli — Bernoulli
+- Leonhard Euler — Euler
+- Carl Friedrich Gauss — Gauss
+- Pierre-Simon Laplace — Laplace
+- Joseph Fourier — Fourier
+- Humphry Davy — Davy
+- Jöns Jacob Berzelius — Berzelius
+- Hans Christian Ørsted — Oersted | Orsted
+- James Prescott Joule — Joule
+- Lord Kelvin — Kelvin | William Thomson
+- Rudolf Clausius — Clausius
+- Ludwig Boltzmann — Boltzmann
+- Hermann von Helmholtz — Helmholtz
+- Heinrich Hertz — Hertz
+- Wilhelm Röntgen — Roentgen | Rontgen | Wilhelm Roentgen
+- Henri Becquerel — Becquerel
+- Pierre Curie
+- Irène Joliot-Curie
+- J. J. Thomson
+- James Chadwick — Chadwick
+- Lise Meitner — Meitner
+- Otto Hahn — Hahn
+- Wolfgang Pauli — Pauli
+- Louis de Broglie — de Broglie
+- Max Born — Born
+- Satyendra Nath Bose — Bose
+- C. V. Raman — Raman
+- Subrahmanyan Chandrasekhar — Chandrasekhar
+- Srinivasa Ramanujan — Ramanujan
+- Emmy Noether — Noether
+- Peter Higgs — Higgs
+- Murray Gell-Mann — Gell-Mann
+- Edward Teller — Teller
+- John von Neumann — von Neumann
+- Linus Pauling — Pauling
+- Dorothy Hodgkin — Hodgkin
+- Barbara McClintock — McClintock
+- Chien-Shiung Wu — Madame Wu
+- Katherine Johnson
+- Grace Hopper
+- Hedy Lamarr — Lamarr
+- Mary Anning — Anning
+- Caroline Herschel
+- William Herschel — Herschel
+- Henrietta Leavitt — Leavitt
+- Cecilia Payne-Gaposchkin — Cecilia Payne
+- Vera Rubin
+- Jocelyn Bell Burnell — Jocelyn Bell
+- Lynn Margulis
+- Alfred Russel Wallace — Wallace
+- Jean-Baptiste Lamarck — Lamarck
+- Georges Cuvier — Cuvier
+- Charles Lyell — Lyell
+- James Hutton — Hutton
+- Alfred Wegener — Wegener
+- Alexander von Humboldt — Humboldt
+- Joseph Banks — Banks | Sir Joseph Banks
+- Thomas Huxley — Huxley
+- Richard Dawkins — Dawkins
+- E. O. Wilson
+- Dian Fossey — Fossey
+- Birutė Galdikas
+- Robert Koch — Koch
+- Paul Ehrlich — Ehrlich
+- Ignaz Semmelweis — Semmelweis
+- Santiago Ramón y Cajal — Ramon y Cajal | Cajal
+- Camillo Golgi — Golgi
+- Frederick Banting — Banting
+- Albert Sabin — Sabin
+- Robert Edwards
+- Kary Mullis — Mullis
+- Craig Venter — Venter
+- Jennifer Doudna — Doudna
+- Emmanuelle Charpentier — Charpentier
+- Katalin Karikó — Kariko
+- Tu Youyou
+- Fritz Haber — Haber
+- Gertrude Elion — Elion
+- Wernher von Braun — von Braun
+- Robert Goddard — Goddard
+- Konstantin Tsiolkovsky — Tsiolkovsky
+- Sergei Korolev — Korolev
+- Andrei Sakharov — Sakharov
+- Lev Landau — Landau
+- Pyotr Kapitsa — Kapitsa
+- Mikhail Lomonosov — Lomonosov
+- Hideki Yukawa — Yukawa
+- Shinya Yamanaka — Yamanaka
+- Abdus Salam — Salam
+- Homi Bhabha — Bhabha
+- Jagadish Chandra Bose — J. C. Bose
+- A. P. J. Abdul Kalam — Abdul Kalam | APJ Abdul Kalam
+- George Washington Carver — Carver
+- Charles Drew
+- Percy Julian
+- Mae Jemison
+- Claude Shannon — Shannon
+- Kip Thorne — Thorne
+- Roger Penrose — Penrose
+- Jim Al-Khalili — Al-Khalili
+- Michio Kaku — Kaku
+- Lawrence Krauss
+- Mark Oliphant — Oliphant
+- William Lawrence Bragg — Lawrence Bragg
+- William Henry Bragg — Bragg
+- Macfarlane Burnet — Burnet
+- John Eccles — Eccles
+- Brian Schmidt
+- Ruby Payne-Scott
+- John Tebbutt
+- David Unaipon — Unaipon
+- Graeme Clark
+- Tim Flannery — Flannery
+- Suzanne Cory
+- Michelle Simmons
+
+### Tier 4: obscure (89)
+
+- Ibn Rushd — Averroes
+- Hypatia
+- Hero of Alexandria — Heron
+- Anaximander
+- Empedocles
+- Theophrastus
+- Pliny the Elder
+- Roger Bacon
+- Hildegard of Bingen
+- Robert Grosseteste
+- Nicole Oresme
+- Ulugh Beg
+- Gerolamo Cardano — Cardano
+- Evangelista Torricelli — Torricelli
+- Marcello Malpighi — Malpighi
+- Jan Swammerdam
+- Maria Sibylla Merian — Merian
+- Émilie du Châtelet
+- Laura Bassi
+- Luigi Galvani — Galvani
+- Lazzaro Spallanzani
+- Carl Wilhelm Scheele — Scheele
+- Joseph Black
+- Mary Somerville
+- Sophie Germain
+- Augustin-Jean Fresnel — Fresnel
+- Thomas Young
+- Sadi Carnot — Carnot
+- Christian Doppler — Doppler
+- Justus von Liebig — Liebig
+- Friedrich Wöhler — Wohler
+- August Kekulé — Kekule
+- Robert Bunsen — Bunsen
+- Gustav Kirchhoff — Kirchhoff
+- Josiah Willard Gibbs — Willard Gibbs
+- Albert Michelson — Michelson
+- Edward Morley
+- Pieter Zeeman — Zeeman
+- Hendrik Lorentz — Lorentz
+- Heike Kamerlingh Onnes — Kamerlingh Onnes
+- Svante Arrhenius — Arrhenius
+- Marie-Anne Lavoisier
+- Nettie Stevens
+- Alice Ball
+- Inge Lehmann
+- Marie Tharp — Tharp
+- Mary Leakey
+- Louis Leakey — Leakey
+- Richard Leakey
+- Raymond Dart — Dart
+- Rita Levi-Montalcini
+- Gerty Cori
+- Tikvah Alper
+- Ernest Walton — Walton
+- John Cockcroft — Cockcroft
+- Fred Hoyle — Hoyle
+- Georges Lemaître — Lemaitre
+- Alexander Friedmann
+- Karl Schwarzschild — Schwarzschild
+- Arthur Eddington — Eddington
+- Fritz Zwicky — Zwicky
+- George Gamow — Gamow
+- Hans Bethe — Bethe
+- Leo Szilard — Szilard
+- Eugene Wigner — Wigner
+- Freeman Dyson — Dyson
+- Chen Ning Yang — C. N. Yang
+- Tsung-Dao Lee — T. D. Lee
+- Nevill Mott
+- Ernst Mayr
+- Theodosius Dobzhansky
+- Sewall Wright
+- Ronald Fisher — R. A. Fisher
+- J. B. S. Haldane — Haldane
+- Konrad Lorenz — Lorenz
+- Niko Tinbergen — Tinbergen
+- Karl von Frisch — von Frisch
+- Thomas Hunt Morgan
+- Oswald Avery
+- Frederick Sanger — Sanger
+- Har Gobind Khorana — Khorana
+- Rosalyn Yalow
+- Françoise Barré-Sinoussi — Barre-Sinoussi
+- Luc Montagnier — Montagnier
+- Peter Doherty — Doherty
+- Nancy Millis
+- Isobel Bennett
+- Gustav Nossal — Nossal
+- John Cade
+
+### Tier 6: rare jackpots (2)
+
+- Ibn al-Nafis
+- Lawrence Hargrave — Hargrave
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Scientist | Science | Physicist | Chemist | Biologist | Doctor | Professor | Lab coat — "Which scientist? The deep wants a name."
+- Doc Brown | Emmett Brown | Victor Frankenstein | Frankenstein | Dr Jekyll | Rick Sanchez | Dexter | Sheldon Cooper | Bruce Banner | Professor Frink — "A scientist from fiction. Which real one?"
+- Steve Jobs | Bill Gates | Elon Musk | Mark Zuckerberg — "A tech businessman, not a scientist."
