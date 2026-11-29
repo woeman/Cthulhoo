@@ -1,0 +1,2767 @@
+{
+ "id": "anatomy-infectious-diseases",
+ "text": "Name an infectious disease.",
+ "category": "science",
+ "flavor": "Small things, invisible things, patient things. They were here first, and they intend to stay.",
+ "rules": "Any disease caused by a germ, in people, animals or plants, under any name, old or new. Conditions nobody can catch, like diabetes, don't count.",
+ "answers": [
+  {
+   "answer": "Common cold",
+   "aliases": [
+    "Cold",
+    "Head cold",
+    "Rhinovirus",
+    "Colds",
+    "Upper respiratory tract infection",
+    "URTI",
+    "URI"
+   ],
+   "tier": 1,
+   "lore": "More than 200 different viruses can cause it.",
+   "lenient": [
+    {
+     "said": [
+      "Rhinovirus"
+     ],
+     "line": "That is one of the germs, and colds have several. The deep counts the cold."
+    }
+   ]
+  },
+  {
+   "answer": "Influenza",
+   "aliases": [
+    "Flu",
+    "Flu virus",
+    "Grippe",
+    "La grippe",
+    "Asian flu",
+    "Hong Kong flu",
+    "Russian flu",
+    "Seasonal flu",
+    "Flu A",
+    "Flu B",
+    "H3N2"
+   ],
+   "tier": 1,
+   "lore": "From the Italian for 'influence': it was once blamed on the stars.",
+   "lenient": [
+    {
+     "said": [
+      "Asian flu",
+      "Hong Kong flu",
+      "Russian flu"
+     ],
+     "line": "{said} was one outbreak, not the disease. The deep counts the flu."
+    }
+   ]
+  },
+  {
+   "answer": "COVID-19",
+   "aliases": [
+    "Covid",
+    "Coronavirus",
+    "SARS-CoV-2",
+    "Corona",
+    "Long Covid",
+    "Covid-19 virus",
+    "Omicron",
+    "Delta variant"
+   ],
+   "tier": 1,
+   "lore": "Declared a pandemic by the World Health Organization on 11 March 2020.",
+   "lenient": [
+    {
+     "said": [
+      "Omicron",
+      "Delta variant"
+     ],
+     "line": "{said} is one variant, not the disease. The deep counts COVID-19."
+    }
+   ]
+  },
+  {
+   "answer": "Chickenpox",
+   "aliases": [
+    "Varicella"
+   ],
+   "tier": 1,
+   "lore": "Nothing to do with chickens. The name may come from the chickpea."
+  },
+  {
+   "answer": "Measles",
+   "aliases": [
+    "Rubeola"
+   ],
+   "tier": 1,
+   "lore": "So contagious that about nine in ten people without immunity who are near a case will catch it."
+  },
+  {
+   "answer": "Malaria",
+   "aliases": [
+    "Ague",
+    "Marsh fever",
+    "Paludism",
+    "Roman fever",
+    "Plasmodium"
+   ],
+   "tier": 1,
+   "lore": "From the Italian for 'bad air', once blamed on the mists over marshes.",
+   "lenient": [
+    {
+     "said": [
+      "Plasmodium"
+     ],
+     "line": "That is the parasite, not the disease. The deep counts the malaria it causes."
+    }
+   ]
+  },
+  {
+   "answer": "Tuberculosis",
+   "aliases": [
+    "TB",
+    "Consumption",
+    "Phthisis",
+    "White plague",
+    "Great white plague",
+    "Pulmonary tuberculosis"
+   ],
+   "tier": 1,
+   "lore": "Called consumption for the way it wasted its victims away."
+  },
+  {
+   "answer": "HIV/AIDS",
+   "aliases": [
+    "HIV",
+    "AIDS",
+    "HIV virus",
+    "Human immunodeficiency virus",
+    "Acquired immunodeficiency syndrome",
+    "Acquired immune deficiency syndrome",
+    "AIDS virus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ebola",
+   "aliases": [
+    "Ebola virus",
+    "Ebola virus disease",
+    "Ebola haemorrhagic fever",
+    "Ebola hemorrhagic fever",
+    "EVD"
+   ],
+   "tier": 1,
+   "lore": "Named after the Ebola River in the Democratic Republic of the Congo, near where it was found in 1976."
+  },
+  {
+   "answer": "Plague",
+   "aliases": [
+    "Black Death",
+    "Bubonic plague",
+    "Pneumonic plague",
+    "Septicaemic plague",
+    "Septicemic plague",
+    "Great Plague",
+    "Plague of Justinian",
+    "Yersinia pestis",
+    "Great Plague of London",
+    "Plague of London",
+    "Justinian plague",
+    "Justinianic plague",
+    "Sylvatic plague",
+    "Pestis",
+    "Yersinia",
+    "Bubonic"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Yersinia pestis",
+      "Yersinia"
+     ],
+     "line": "That is the germ, not the disease. The deep counts the plague it causes."
+    }
+   ]
+  },
+  {
+   "answer": "Cholera",
+   "tier": 1,
+   "lore": "In 1854 John Snow traced a London outbreak to one water pump in Soho, and had its handle removed."
+  },
+  {
+   "answer": "Smallpox",
+   "aliases": [
+    "Variola",
+    "Speckled monster",
+    "Alastrim",
+    "Variola minor",
+    "Variola major",
+    "Pox"
+   ],
+   "tier": 1,
+   "lore": "The only human disease ever eradicated. The last natural case was in Somalia in 1977."
+  },
+  {
+   "answer": "Mumps",
+   "tier": 2
+  },
+  {
+   "answer": "Rubella",
+   "aliases": [
+    "German measles"
+   ],
+   "tier": 2,
+   "lore": "Called German measles because German doctors were the first to describe it."
+  },
+  {
+   "answer": "Polio",
+   "aliases": [
+    "Poliomyelitis",
+    "Infantile paralysis",
+    "Poliovirus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabies",
+   "aliases": [
+    "Rabies virus",
+    "Hydrophobia",
+    "Lyssavirus",
+    "Bat lyssavirus",
+    "Australian bat lyssavirus",
+    "European bat lyssavirus"
+   ],
+   "tier": 2,
+   "lore": "Once called hydrophobia, because its victims dread water."
+  },
+  {
+   "answer": "Leprosy",
+   "aliases": [
+    "Hansen's disease",
+    "Hansen's"
+   ],
+   "tier": 2,
+   "lore": "One of the least contagious infections: most people are naturally immune to it."
+  },
+  {
+   "answer": "Tetanus",
+   "aliases": [
+    "Lockjaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diphtheria",
+   "aliases": [
+    "Strangling angel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whooping cough",
+   "aliases": [
+    "Pertussis",
+    "Hundred-day cough",
+    "100-day cough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hepatitis",
+   "aliases": [
+    "Hep",
+    "Viral hepatitis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herpes",
+   "aliases": [
+    "Herpes virus",
+    "Cold sores",
+    "Cold sore",
+    "Genital herpes",
+    "Herpes simplex",
+    "Fever blister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shingles",
+   "aliases": [
+    "Herpes zoster",
+    "Zoster"
+   ],
+   "tier": 2,
+   "lore": "Chickenpox's sequel: the same virus, waking after decades asleep in the nerves."
+  },
+  {
+   "answer": "Syphilis",
+   "aliases": [
+    "Great pox",
+    "French pox",
+    "French disease",
+    "Lues",
+    "Morbus gallicus",
+    "Syph"
+   ],
+   "tier": 2,
+   "lore": "Named after a shepherd in a poem of 1530. Each nation blamed another: the French called it the Neapolitan disease."
+  },
+  {
+   "answer": "Gonorrhoea",
+   "aliases": [
+    "Gonorrhea",
+    "Clap",
+    "Gleet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chlamydia",
+   "tier": 2
+  },
+  {
+   "answer": "Meningitis",
+   "aliases": [
+    "Bacterial meningitis",
+    "Viral meningitis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pneumonia",
+   "aliases": [
+    "Walking pneumonia",
+    "Double pneumonia",
+    "Pneumococcal disease",
+    "Lung infection",
+    "Pneumococcus",
+    "Pneumococcal pneumonia",
+    "Streptococcus pneumoniae",
+    "Mycoplasma pneumonia",
+    "Mycoplasma pneumoniae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarlet fever",
+   "aliases": [
+    "Scarlatina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Typhoid",
+   "aliases": [
+    "Typhoid fever",
+    "Enteric fever"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Typhus",
+   "aliases": [
+    "Epidemic typhus",
+    "Gaol fever",
+    "Jail fever",
+    "Ship fever",
+    "Camp fever",
+    "Spotted fever",
+    "Murine typhus",
+    "Endemic typhus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow fever",
+   "aliases": [
+    "Yellow jack",
+    "Bronze John",
+    "Black vomit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dengue",
+   "aliases": [
+    "Dengue fever",
+    "Dengue virus",
+    "Breakbone fever"
+   ],
+   "tier": 2,
+   "lore": "Nicknamed breakbone fever, for the pain in the joints."
+  },
+  {
+   "answer": "Zika",
+   "aliases": [
+    "Zika virus",
+    "Zika fever"
+   ],
+   "tier": 2,
+   "lore": "Named after the Zika Forest in Uganda, where it was found in a monkey in 1947."
+  },
+  {
+   "answer": "Lyme disease",
+   "aliases": [
+    "Lyme",
+    "Lyme borreliosis",
+    "Borreliosis"
+   ],
+   "tier": 2,
+   "lore": "Named after Lyme, Connecticut, where a cluster of cases was studied in the 1970s."
+  },
+  {
+   "answer": "Salmonellosis",
+   "aliases": [
+    "Salmonella",
+    "Salmonella poisoning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "E. coli infection",
+   "aliases": [
+    "E. coli",
+    "Escherichia coli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norovirus",
+   "aliases": [
+    "Winter vomiting bug",
+    "Winter vomiting disease",
+    "Norwalk virus",
+    "Noro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mpox",
+   "aliases": [
+    "Monkeypox",
+    "Clade I mpox",
+    "Clade Ib mpox"
+   ],
+   "tier": 2,
+   "lore": "Renamed by the World Health Organization in 2022. It was monkeypox before that."
+  },
+  {
+   "answer": "Glandular fever",
+   "aliases": [
+    "Mono",
+    "Mononucleosis",
+    "Infectious mononucleosis",
+    "Kissing disease",
+    "Epstein-Barr virus",
+    "EBV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strep throat",
+   "aliases": [
+    "Streptococcal pharyngitis",
+    "Strep",
+    "Group A strep",
+    "Group A streptococcus",
+    "Streptococcus",
+    "Streptococcal infection",
+    "Strethroat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthrax",
+   "aliases": [
+    "Woolsorters' disease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dysentery",
+   "aliases": [
+    "Bloody flux",
+    "Flux",
+    "Bacillary dysentery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food poisoning",
+   "tier": 2
+  },
+  {
+   "answer": "Bird flu",
+   "aliases": [
+    "Avian flu",
+    "Avian influenza",
+    "H5N1",
+    "Fowl plague",
+    "Bird plague",
+    "H7N9",
+    "H5N8",
+    "HPAI",
+    "Highly pathogenic avian influenza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swine flu",
+   "aliases": [
+    "H1N1",
+    "Pig flu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanish flu",
+   "aliases": [
+    "1918 flu",
+    "Spanish influenza",
+    "Spanish Lady"
+   ],
+   "tier": 2,
+   "lore": "Called Spanish because neutral Spain's newspapers reported it freely while wartime censors elsewhere did not."
+  },
+  {
+   "answer": "SARS",
+   "aliases": [
+    "Severe acute respiratory syndrome",
+    "SARS-CoV",
+    "SARS coronavirus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foot-and-mouth disease",
+   "aliases": [
+    "Foot and mouth",
+    "FMD",
+    "Hoof-and-mouth disease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mad cow disease",
+   "aliases": [
+    "Mad cow",
+    "BSE",
+    "Bovine spongiform encephalopathy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hepatitis A",
+   "aliases": [
+    "Hep A"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hepatitis B",
+   "aliases": [
+    "Hep B"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hepatitis C",
+   "aliases": [
+    "Hep C"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tonsillitis",
+   "aliases": [
+    "Tonsilitis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bronchitis",
+   "tier": 3
+  },
+  {
+   "answer": "Conjunctivitis",
+   "aliases": [
+    "Pink eye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gastroenteritis",
+   "aliases": [
+    "Gastro",
+    "Stomach bug",
+    "Stomach flu",
+    "Tummy bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Impetigo",
+   "tier": 3
+  },
+  {
+   "answer": "Cellulitis",
+   "tier": 3
+  },
+  {
+   "answer": "Sepsis",
+   "aliases": [
+    "Septicaemia",
+    "Septicemia",
+    "Blood poisoning",
+    "Septic shock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MRSA",
+   "aliases": [
+    "Methicillin-resistant Staphylococcus aureus",
+    "Meticillin-resistant Staphylococcus aureus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "C. difficile",
+   "aliases": [
+    "C. diff",
+    "Clostridium difficile",
+    "Clostridioides difficile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Legionnaires' disease",
+   "aliases": [
+    "Legionnaires",
+    "Legionellosis",
+    "Legionella"
+   ],
+   "tier": 3,
+   "lore": "Named after an outbreak at an American Legion convention in Philadelphia in 1976."
+  },
+  {
+   "answer": "Toxoplasmosis",
+   "aliases": [
+    "Toxoplasma",
+    "Toxo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Listeriosis",
+   "aliases": [
+    "Listeria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Campylobacteriosis",
+   "aliases": [
+    "Campylobacter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rotavirus",
+   "aliases": [
+    "Rota"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hand, foot and mouth disease",
+   "aliases": [
+    "Hand foot and mouth",
+    "HFMD",
+    "Coxsackievirus",
+    "Coxsackie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Athlete's foot",
+   "aliases": [
+    "Tinea pedis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ringworm",
+   "aliases": [
+    "Tinea",
+    "Tinea corporis",
+    "Tinea capitis",
+    "Scalp ringworm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thrush",
+   "aliases": [
+    "Candidiasis",
+    "Yeast infection",
+    "Candida",
+    "Oral thrush",
+    "Vaginal thrush",
+    "Vaginal candidiasis",
+    "Vaginal yeast infection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scabies",
+   "aliases": [
+    "Seven-year itch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Head lice",
+   "aliases": [
+    "Lice",
+    "Nits",
+    "Pediculosis",
+    "Body lice",
+    "Pubic lice",
+    "Crabs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warts",
+   "aliases": [
+    "Wart",
+    "Verruca",
+    "Verrucas",
+    "Verrucae",
+    "Plantar warts",
+    "Genital warts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HPV",
+   "aliases": [
+    "Human papillomavirus",
+    "Papillomavirus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trichomoniasis",
+   "aliases": [
+    "Trich",
+    "Trichomonas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleeping sickness",
+   "aliases": [
+    "African trypanosomiasis",
+    "Trypanosomiasis",
+    "Trypanosome",
+    "Trypanosoma",
+    "Trypanosomes",
+    "African sleeping sickness"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chagas disease",
+   "aliases": [
+    "Chagas",
+    "American trypanosomiasis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leishmaniasis",
+   "aliases": [
+    "Kala-azar",
+    "Black fever",
+    "Oriental sore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schistosomiasis",
+   "aliases": [
+    "Bilharzia",
+    "Bilharziasis",
+    "Snail fever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "River blindness",
+   "aliases": [
+    "Onchocerciasis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephantiasis",
+   "aliases": [
+    "Lymphatic filariasis",
+    "Filariasis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guinea worm disease",
+   "aliases": [
+    "Guinea worm",
+    "Dracunculiasis"
+   ],
+   "tier": 3,
+   "lore": "Once millions of cases a year, now only a handful. It may be the first disease wiped out without a vaccine or a cure."
+  },
+  {
+   "answer": "Leptospirosis",
+   "aliases": [
+    "Weil's disease",
+    "Lepto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lassa fever",
+   "aliases": [
+    "Lassa",
+    "Lassa virus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marburg virus disease",
+   "aliases": [
+    "Marburg",
+    "Marburg fever",
+    "Marburg virus"
+   ],
+   "tier": 3,
+   "lore": "Named after the German town where it struck laboratory workers handling monkeys in 1967."
+  },
+  {
+   "answer": "Hantavirus",
+   "aliases": [
+    "Hantavirus pulmonary syndrome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "West Nile fever",
+   "aliases": [
+    "West Nile virus",
+    "West Nile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chikungunya",
+   "tier": 3
+  },
+  {
+   "answer": "MERS",
+   "aliases": [
+    "Middle East respiratory syndrome",
+    "Camel flu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Creutzfeldt-Jakob disease",
+   "aliases": [
+    "CJD",
+    "Variant CJD",
+    "vCJD",
+    "Creutzfeldt-Jakob"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myxomatosis",
+   "aliases": [
+    "Myxo"
+   ],
+   "tier": 3,
+   "lore": "Released on purpose in Australia in 1950 and in France in 1952 to control rabbits. It reached Britain in 1953."
+  },
+  {
+   "answer": "Distemper",
+   "aliases": [
+    "Canine distemper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canine parvovirus",
+   "aliases": [
+    "Parvo",
+    "Parvovirus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kennel cough",
+   "tier": 3
+  },
+  {
+   "answer": "Dutch elm disease",
+   "tier": 3,
+   "lore": "Not Dutch at all: it was named after the Dutch scientists who studied it. It killed most of Britain's elms."
+  },
+  {
+   "answer": "Potato blight",
+   "aliases": [
+    "Late blight",
+    "Phytophthora",
+    "Blight"
+   ],
+   "tier": 3,
+   "lore": "The water mould behind the Great Famine in Ireland in the 1840s."
+  },
+  {
+   "answer": "Botulism",
+   "tier": 3
+  },
+  {
+   "answer": "Urinary tract infection",
+   "aliases": [
+    "UTI",
+    "Cystitis",
+    "Bladder infection",
+    "Water infection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tapeworm infection",
+   "aliases": [
+    "Tapeworm",
+    "Taeniasis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worms",
+   "aliases": [
+    "Intestinal worms",
+    "Helminthiasis",
+    "Worm infection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Staph infection",
+   "aliases": [
+    "Staphylococcus",
+    "Staph",
+    "Staphylococcal infection",
+    "Staphylococcus aureus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hepatitis D",
+   "aliases": [
+    "Hep D"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hepatitis E",
+   "aliases": [
+    "Hep E"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Encephalitis",
+   "tier": 4
+  },
+  {
+   "answer": "Gangrene",
+   "aliases": [
+    "Gas gangrene",
+    "Wet gangrene"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sinusitis",
+   "aliases": [
+    "Sinus infection"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Laryngitis",
+   "tier": 4
+  },
+  {
+   "answer": "Bronchiolitis",
+   "tier": 4
+  },
+  {
+   "answer": "RSV",
+   "aliases": [
+    "Respiratory syncytial virus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Croup",
+   "tier": 4
+  },
+  {
+   "answer": "Chest infection",
+   "aliases": [
+    "Respiratory infection",
+    "Respiratory tract infection",
+    "Lower respiratory tract infection",
+    "LRTI"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ear infection",
+   "aliases": [
+    "Otitis media",
+    "Middle ear infection"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kidney infection",
+   "aliases": [
+    "Pyelonephritis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Slapped cheek syndrome",
+   "aliases": [
+    "Slapped cheek",
+    "Fifth disease",
+    "Erythema infectiosum",
+    "Parvovirus B19"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fungal nail infection",
+   "aliases": [
+    "Onychomycosis",
+    "Nail fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jock itch",
+   "aliases": [
+    "Tinea cruris"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aspergillosis",
+   "aliases": [
+    "Aspergillus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brucellosis",
+   "aliases": [
+    "Malta fever",
+    "Undulant fever",
+    "Bang's disease"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Q fever",
+   "tier": 4,
+   "lore": "The Q stands for 'query': for years nobody knew what caused it."
+  },
+  {
+   "answer": "Tularaemia",
+   "aliases": [
+    "Tularemia",
+    "Rabbit fever"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Psittacosis",
+   "aliases": [
+    "Parrot fever",
+    "Ornithosis"
+   ],
+   "tier": 4,
+   "lore": "Parrot fever. A scare in 1930 led the United States to ban imported parrots."
+  },
+  {
+   "answer": "Cat scratch disease",
+   "aliases": [
+    "Cat scratch fever",
+    "Bartonellosis",
+    "Cat scratch",
+    "Bartonella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rocky Mountain spotted fever",
+   "aliases": [
+    "RMSF"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trench fever",
+   "tier": 4,
+   "lore": "Spread by lice in the trenches of the First World War. J. R. R. Tolkien was sent home with it in 1916."
+  },
+  {
+   "answer": "Paratyphoid",
+   "tier": 4
+  },
+  {
+   "answer": "Shigellosis",
+   "aliases": [
+    "Shigella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meningococcal disease",
+   "aliases": [
+    "Meningococcal septicaemia",
+    "Meningococcal septicemia",
+    "Meningococcus",
+    "Meningococcal meningitis",
+    "MenB",
+    "MenC",
+    "Neisseria meningitidis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Necrotising fasciitis",
+   "aliases": [
+    "Necrotizing fasciitis",
+    "Flesh-eating disease"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Toxic shock syndrome",
+   "aliases": [
+    "TSS",
+    "Toxic shock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yaws",
+   "aliases": [
+    "Framboesia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trachoma",
+   "tier": 4
+  },
+  {
+   "answer": "Giardiasis",
+   "aliases": [
+    "Giardia",
+    "Beaver fever"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cryptosporidiosis",
+   "aliases": [
+    "Cryptosporidium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amoebic dysentery",
+   "aliases": [
+    "Amoebiasis",
+    "Amebiasis",
+    "Amebic dysentery"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hookworm",
+   "aliases": [
+    "Hookworm disease",
+    "Ancylostomiasis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roundworm",
+   "aliases": [
+    "Ascariasis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Threadworm",
+   "aliases": [
+    "Pinworm",
+    "Enterobiasis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trichinosis",
+   "aliases": [
+    "Trichinellosis",
+    "Trichinella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mange",
+   "aliases": [
+    "Sarcoptic mange",
+    "Demodectic mange"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nipah virus",
+   "aliases": [
+    "Nipah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Japanese encephalitis",
+   "tier": 4
+  },
+  {
+   "answer": "Tick-borne encephalitis",
+   "tier": 4
+  },
+  {
+   "answer": "Kuru",
+   "tier": 4,
+   "lore": "A prion disease once common among the Fore people of Papua New Guinea, spread through funeral rites. Its name means 'trembling'."
+  },
+  {
+   "answer": "Scrapie",
+   "tier": 4
+  },
+  {
+   "answer": "Chronic wasting disease",
+   "aliases": [
+    "CWD",
+    "Zombie deer disease"
+   ],
+   "tier": 4,
+   "lore": "A prion disease of deer and elk, nicknamed zombie deer disease in the papers."
+  },
+  {
+   "answer": "Rinderpest",
+   "aliases": [
+    "Cattle plague"
+   ],
+   "tier": 4,
+   "lore": "Declared eradicated in 2011, only the second disease ever wiped out, after smallpox."
+  },
+  {
+   "answer": "African swine fever",
+   "aliases": [
+    "Swine fever"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bluetongue",
+   "tier": 4
+  },
+  {
+   "answer": "Bovine tuberculosis",
+   "aliases": [
+    "Bovine TB",
+    "bTB"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Feline leukaemia",
+   "aliases": [
+    "Feline leukemia",
+    "FeLV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Feline immunodeficiency virus",
+   "aliases": [
+    "FIV",
+    "Cat AIDS",
+    "Feline AIDS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chytridiomycosis",
+   "aliases": [
+    "Chytrid",
+    "Chytrid fungus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ash dieback",
+   "aliases": [
+    "Chalara"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Powdery mildew",
+   "aliases": [
+    "Mildew"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cowpox",
+   "tier": 4
+  },
+  {
+   "answer": "Puerperal fever",
+   "aliases": [
+    "Childbed fever",
+    "Puerperal sepsis"
+   ],
+   "tier": 4,
+   "lore": "In 1847 Ignaz Semmelweis showed that doctors washing their hands could prevent it. Few listened."
+  },
+  {
+   "answer": "Traveller's diarrhoea",
+   "aliases": [
+    "Traveler's diarrhea",
+    "Traveller's diarrhea",
+    "Delhi belly",
+    "Montezuma's revenge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eye infection",
+   "aliases": [
+    "Eye infections",
+    "Keratitis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wound infection",
+   "aliases": [
+    "Infected wound",
+    "Surgical site infection"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Invasive group A strep",
+   "aliases": [
+    "iGAS",
+    "Invasive group A streptococcal disease"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bacterial vaginosis",
+   "aliases": [
+    "BV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pelvic inflammatory disease",
+   "aliases": [
+    "PID"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abscess",
+   "aliases": [
+    "Abscesses",
+    "Dental abscess",
+    "Tooth abscess",
+    "Skin abscess"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cat flu",
+   "aliases": [
+    "Feline flu",
+    "Feline calicivirus",
+    "Feline herpesvirus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Squirrelpox",
+   "aliases": [
+    "Squirrelpox virus"
+   ],
+   "tier": 4,
+   "lore": "Grey squirrels carry it unharmed. For Britain's red squirrels it is almost always fatal."
+  },
+  {
+   "answer": "Sweating sickness",
+   "aliases": [
+    "English sweat",
+    "English sweating sickness",
+    "Sudor anglicus"
+   ],
+   "tier": 5,
+   "lore": "Swept Tudor England five times between 1485 and 1551, then vanished. Its cause is still unknown."
+  },
+  {
+   "answer": "Scrofula",
+   "aliases": [
+    "King's evil"
+   ],
+   "tier": 5,
+   "lore": "Called the King's evil: monarchs claimed to cure it by touch. Queen Anne touched the infant Samuel Johnson in 1712."
+  },
+  {
+   "answer": "Quinsy",
+   "aliases": [
+    "Peritonsillar abscess"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erysipelas",
+   "aliases": [
+    "St Anthony's fire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Endocarditis",
+   "tier": 5
+  },
+  {
+   "answer": "Osteomyelitis",
+   "tier": 5
+  },
+  {
+   "answer": "Septic arthritis",
+   "tier": 5
+  },
+  {
+   "answer": "Peritonitis",
+   "tier": 5
+  },
+  {
+   "answer": "Stye",
+   "aliases": [
+    "Styes",
+    "Hordeolum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Boils",
+   "aliases": [
+    "Boil",
+    "Furuncle",
+    "Carbuncle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Actinomycosis",
+   "aliases": [
+    "Lumpy jaw"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nocardiosis",
+   "tier": 5
+  },
+  {
+   "answer": "Whipple's disease",
+   "tier": 5
+  },
+  {
+   "answer": "Glanders",
+   "tier": 5,
+   "lore": "Used as a weapon in the First World War, when German agents spread it among horses bound for the Allies."
+  },
+  {
+   "answer": "Melioidosis",
+   "tier": 5
+  },
+  {
+   "answer": "Scrub typhus",
+   "tier": 5
+  },
+  {
+   "answer": "Relapsing fever",
+   "tier": 5
+  },
+  {
+   "answer": "Rat-bite fever",
+   "tier": 5
+  },
+  {
+   "answer": "Carrion's disease",
+   "aliases": [
+    "Oroya fever",
+    "Verruga peruana"
+   ],
+   "tier": 5,
+   "lore": "Named after Daniel Carrión, a Peruvian student who infected himself in 1885 to study it, and died."
+  },
+  {
+   "answer": "Ehrlichiosis",
+   "tier": 5
+  },
+  {
+   "answer": "Anaplasmosis",
+   "tier": 5
+  },
+  {
+   "answer": "Rickettsialpox",
+   "tier": 5
+  },
+  {
+   "answer": "Pontiac fever",
+   "tier": 5
+  },
+  {
+   "answer": "Chancroid",
+   "tier": 5
+  },
+  {
+   "answer": "Lymphogranuloma venereum",
+   "tier": 5
+  },
+  {
+   "answer": "Donovanosis",
+   "aliases": [
+    "Granuloma inguinale"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Buruli ulcer",
+   "tier": 5
+  },
+  {
+   "answer": "Pinta",
+   "tier": 5
+  },
+  {
+   "answer": "Bejel",
+   "tier": 5
+  },
+  {
+   "answer": "Swimmer's ear",
+   "aliases": [
+    "Otitis externa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pharyngitis",
+   "tier": 5
+  },
+  {
+   "answer": "Roseola",
+   "aliases": [
+    "Sixth disease"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Molluscum contagiosum",
+   "aliases": [
+    "Molluscum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cytomegalovirus",
+   "aliases": [
+    "CMV"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Adenovirus",
+   "tier": 5
+  },
+  {
+   "answer": "Enterovirus",
+   "aliases": [
+    "Enterovirus D68",
+    "EV-D68",
+    "Enterovirus 71",
+    "EV71"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hendra virus",
+   "aliases": [
+    "Hendra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rift Valley fever",
+   "tier": 5
+  },
+  {
+   "answer": "Crimean-Congo haemorrhagic fever",
+   "aliases": [
+    "Crimean-Congo hemorrhagic fever",
+    "CCHF"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyasanur Forest disease",
+   "tier": 5
+  },
+  {
+   "answer": "Omsk haemorrhagic fever",
+   "aliases": [
+    "Omsk hemorrhagic fever"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Oropouche fever",
+   "aliases": [
+    "Oropouche"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ross River fever",
+   "aliases": [
+    "Ross River virus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mayaro fever",
+   "tier": 5
+  },
+  {
+   "answer": "Murray Valley encephalitis",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern equine encephalitis",
+   "aliases": [
+    "Triple E",
+    "EEE"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Western equine encephalitis",
+   "tier": 5
+  },
+  {
+   "answer": "Venezuelan equine encephalitis",
+   "tier": 5
+  },
+  {
+   "answer": "La Crosse encephalitis",
+   "tier": 5
+  },
+  {
+   "answer": "St. Louis encephalitis",
+   "tier": 5
+  },
+  {
+   "answer": "Powassan virus",
+   "tier": 5
+  },
+  {
+   "answer": "Colorado tick fever",
+   "tier": 5
+  },
+  {
+   "answer": "Sandfly fever",
+   "tier": 5
+  },
+  {
+   "answer": "Bolivian haemorrhagic fever",
+   "aliases": [
+    "Bolivian hemorrhagic fever",
+    "Machupo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Argentine haemorrhagic fever",
+   "aliases": [
+    "Argentine hemorrhagic fever",
+    "Junin virus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orf",
+   "tier": 5
+  },
+  {
+   "answer": "Histoplasmosis",
+   "tier": 5
+  },
+  {
+   "answer": "Coccidioidomycosis",
+   "aliases": [
+    "Valley fever"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cryptococcosis",
+   "tier": 5
+  },
+  {
+   "answer": "Candida auris",
+   "aliases": [
+    "C. auris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mucormycosis",
+   "aliases": [
+    "Black fungus",
+    "Zygomycosis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blastomycosis",
+   "tier": 5
+  },
+  {
+   "answer": "Pneumocystis pneumonia",
+   "aliases": [
+    "PCP",
+    "Pneumocystis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sporotrichosis",
+   "aliases": [
+    "Rose gardener's disease"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mycetoma",
+   "aliases": [
+    "Madura foot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chromoblastomycosis",
+   "tier": 5
+  },
+  {
+   "answer": "Tinea versicolor",
+   "aliases": [
+    "Pityriasis versicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Primary amoebic meningoencephalitis",
+   "aliases": [
+    "Naegleria",
+    "Naegleria fowleri",
+    "Brain-eating amoeba",
+    "PAM"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Babesiosis",
+   "tier": 5
+  },
+  {
+   "answer": "Cysticercosis",
+   "tier": 5
+  },
+  {
+   "answer": "Hydatid disease",
+   "aliases": [
+    "Echinococcosis",
+    "Hydatid",
+    "Hydatid cyst"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whipworm",
+   "aliases": [
+    "Trichuriasis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strongyloidiasis",
+   "tier": 5
+  },
+  {
+   "answer": "Toxocariasis",
+   "aliases": [
+    "Toxocara"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loiasis",
+   "aliases": [
+    "Eye worm",
+    "Loa loa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Myiasis",
+   "aliases": [
+    "Screwworm",
+    "New World screwworm"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tungiasis",
+   "aliases": [
+    "Jiggers",
+    "Chigoe flea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liver fluke",
+   "aliases": [
+    "Fascioliasis",
+    "Clonorchiasis",
+    "Fluke",
+    "Flukes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anisakiasis",
+   "tier": 5
+  },
+  {
+   "answer": "Fatal familial insomnia",
+   "tier": 5
+  },
+  {
+   "answer": "Classical swine fever",
+   "aliases": [
+    "Hog cholera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Equine influenza",
+   "aliases": [
+    "Horse flu",
+    "Equine flu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Strangles",
+   "tier": 5
+  },
+  {
+   "answer": "Newcastle disease",
+   "tier": 5
+  },
+  {
+   "answer": "White-nose syndrome",
+   "tier": 5
+  },
+  {
+   "answer": "Heartworm",
+   "tier": 5
+  },
+  {
+   "answer": "Johne's disease",
+   "tier": 5
+  },
+  {
+   "answer": "Equine infectious anaemia",
+   "aliases": [
+    "Equine infectious anemia",
+    "Swamp fever"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mastitis",
+   "tier": 5
+  },
+  {
+   "answer": "Lumpy skin disease",
+   "tier": 5
+  },
+  {
+   "answer": "Peste des petits ruminants",
+   "aliases": [
+    "Goat plague",
+    "PPR",
+    "Ovine rinderpest"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schmallenberg virus",
+   "tier": 5
+  },
+  {
+   "answer": "Sheep pox",
+   "tier": 5
+  },
+  {
+   "answer": "Marek's disease",
+   "aliases": [
+    "Marek's"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Feline infectious peritonitis",
+   "aliases": [
+    "FIP"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rabbit haemorrhagic disease",
+   "aliases": [
+    "Rabbit hemorrhagic disease",
+    "Rabbit calicivirus",
+    "RHD",
+    "RHDV2",
+    "Viral haemorrhagic disease"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "American foulbrood",
+   "aliases": [
+    "Foulbrood"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chestnut blight",
+   "tier": 5
+  },
+  {
+   "answer": "Panama disease",
+   "aliases": [
+    "Fusarium wilt",
+    "Fusarium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Citrus greening",
+   "aliases": [
+    "Huanglongbing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wheat rust",
+   "aliases": [
+    "Stem rust",
+    "Rust",
+    "Rust fungus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coffee rust",
+   "aliases": [
+    "Coffee leaf rust",
+    "Hemileia vastatrix"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tobacco mosaic disease",
+   "aliases": [
+    "Tobacco mosaic virus",
+    "Tobacco mosaic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black spot",
+   "tier": 5
+  },
+  {
+   "answer": "Downy mildew",
+   "tier": 5
+  },
+  {
+   "answer": "Clubroot",
+   "tier": 5
+  },
+  {
+   "answer": "Fire blight",
+   "tier": 5
+  },
+  {
+   "answer": "Crown gall",
+   "tier": 5
+  },
+  {
+   "answer": "Sudden oak death",
+   "tier": 5
+  },
+  {
+   "answer": "Rice blast",
+   "tier": 5
+  },
+  {
+   "answer": "Olive quick decline",
+   "aliases": [
+    "Xylella",
+    "Olive quick decline syndrome"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ergot",
+   "tier": 5
+  },
+  {
+   "answer": "Peach leaf curl",
+   "aliases": [
+    "Leaf curl"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grey mould",
+   "aliases": [
+    "Gray mold",
+    "Botrytis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Damping off",
+   "tier": 5
+  },
+  {
+   "answer": "Cordyceps",
+   "aliases": [
+    "Ophiocordyceps",
+    "Zombie ant fungus"
+   ],
+   "tier": 5,
+   "lore": "Real, and it really does take over insects' bodies. Humans are safe, whatever the video games say."
+  },
+  {
+   "answer": "H. pylori infection",
+   "aliases": [
+    "H. pylori",
+    "Helicobacter pylori",
+    "Stomach ulcer",
+    "Peptic ulcer",
+    "Gastric ulcer"
+   ],
+   "tier": 5,
+   "lore": "In 1984 Barry Marshall drank a flask of it to prove it harms the stomach, and came down with gastritis. He later shared a Nobel Prize for it."
+  },
+  {
+   "answer": "Tooth decay",
+   "aliases": [
+    "Dental caries",
+    "Caries"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gum disease",
+   "aliases": [
+    "Periodontitis",
+    "Gingivitis",
+    "Periodontal disease"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lungworm",
+   "aliases": [
+    "Lungworms"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black rot",
+   "tier": 5
+  },
+  {
+   "answer": "Group B strep",
+   "aliases": [
+    "GBS",
+    "Strep B",
+    "Group B streptococcus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mycoplasma genitalium",
+   "aliases": [
+    "Mgen",
+    "M. genitalium",
+    "Mycoplasma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Non-specific urethritis",
+   "aliases": [
+    "NSU",
+    "Non-gonococcal urethritis",
+    "NGU",
+    "Urethritis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Folliculitis",
+   "tier": 5
+  },
+  {
+   "answer": "Whitlow",
+   "aliases": [
+    "Herpetic whitlow",
+    "Paronychia"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hib",
+   "aliases": [
+    "Haemophilus influenzae",
+    "Hemophilus influenzae",
+    "Haemophilus influenzae type b",
+    "Hib disease"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trench mouth",
+   "aliases": [
+    "Vincent's angina",
+    "Vincent's disease",
+    "Acute necrotising ulcerative gingivitis",
+    "ANUG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Noma",
+   "aliases": [
+    "Cancrum oris"
+   ],
+   "tier": 5,
+   "lore": "A gangrene of the mouth that strikes malnourished children. In 2023 the World Health Organization named it a neglected tropical disease."
+  },
+  {
+   "answer": "O'nyong-nyong fever",
+   "aliases": [
+    "O'nyong-nyong"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "African tick bite fever",
+   "tier": 5
+  },
+  {
+   "answer": "Mediterranean spotted fever",
+   "aliases": [
+    "Boutonneuse fever"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "HTLV-1",
+   "aliases": [
+    "HTLV",
+    "Human T-lymphotropic virus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foot rot",
+   "tier": 5
+  },
+  {
+   "answer": "Fowl pox",
+   "aliases": [
+    "Avian pox"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blackleg",
+   "tier": 5
+  },
+  {
+   "answer": "Crayfish plague",
+   "tier": 5
+  },
+  {
+   "answer": "Avian malaria",
+   "aliases": [
+    "Bird malaria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Duck plague",
+   "aliases": [
+    "Duck viral enteritis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Epizootic haemorrhagic disease",
+   "aliases": [
+    "Epizootic hemorrhagic disease",
+    "EHD"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "European foulbrood",
+   "tier": 5
+  },
+  {
+   "answer": "Varroosis",
+   "aliases": [
+    "Varroa",
+    "Varroa mite",
+    "Varroatosis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nosemosis",
+   "aliases": [
+    "Nosema"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sea lice",
+   "aliases": [
+    "Salmon lice"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White spot disease",
+   "aliases": [
+    "Ich",
+    "Ick",
+    "Ichthyophthiriasis",
+    "White spot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Whirling disease",
+   "tier": 5
+  },
+  {
+   "answer": "Snake fungal disease",
+   "tier": 5
+  },
+  {
+   "answer": "Tulip breaking virus",
+   "aliases": [
+    "Tulip breaking",
+    "TBV"
+   ],
+   "tier": 5,
+   "lore": "It streaked the prized tulips of the Dutch tulip mania in the 1630s. Nobody then knew the flames were a disease."
+  },
+  {
+   "answer": "Citrus canker",
+   "tier": 5
+  },
+  {
+   "answer": "Verticillium wilt",
+   "tier": 5
+  },
+  {
+   "answer": "Bacterial wilt",
+   "tier": 5
+  },
+  {
+   "answer": "Banana bunchy top",
+   "aliases": [
+    "Bunchy top"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cassava mosaic disease",
+   "aliases": [
+    "Cassava mosaic"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Early blight",
+   "tier": 5
+  },
+  {
+   "answer": "Potato wart",
+   "tier": 5
+  },
+  {
+   "answer": "Ring rot",
+   "tier": 5
+  },
+  {
+   "answer": "Corn smut",
+   "aliases": [
+    "Huitlacoche",
+    "Smut"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Devil facial tumour disease",
+   "aliases": [
+    "Devil facial tumor disease",
+    "DFTD",
+    "Devil facial tumour",
+    "Devil facial tumor",
+    "Tasmanian devil facial tumour disease",
+    "Tasmanian devil disease"
+   ],
+   "tier": 6,
+   "lore": "A cancer that spreads from one Tasmanian devil to another through bites. Since 1996 it has killed most of the wild devils."
+  },
+  {
+   "answer": "Cocoliztli",
+   "tier": 6,
+   "lore": "Epidemics that killed millions in Mexico in the 1500s. In 2018, ancient DNA pointed to a kind of salmonella."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Virus",
+   "aliases": [
+    "Bacteria",
+    "Bacterium",
+    "Germ",
+    "Germs",
+    "Fungus",
+    "Parasite",
+    "Prion",
+    "Infection",
+    "Disease",
+    "Pathogen",
+    "Microbe",
+    "Bug",
+    "Fungal infection",
+    "Bacterial infection",
+    "Viral infection",
+    "Parasitic infection",
+    "Yeast"
+   ],
+   "reason": "That covers a whole group of diseases. Name one."
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Tick",
+    "Flea",
+    "Rat",
+    "Tsetse fly",
+    "Tsetse",
+    "Tick bite",
+    "Deer tick"
+   ],
+   "reason": "It carries diseases. It isn't one."
+  },
+  {
+   "answer": "Pandemic",
+   "aliases": [
+    "Epidemic",
+    "Outbreak",
+    "Endemic"
+   ],
+   "reason": "A spread of disease, not a disease. Name what spread."
+  },
+  {
+   "answer": "Sexually transmitted infection",
+   "aliases": [
+    "STI",
+    "STD",
+    "VD",
+    "Venereal disease",
+    "Sexually transmitted disease"
+   ],
+   "reason": "A whole group of diseases. Name one."
+  },
+  {
+   "answer": "Fever",
+   "aliases": [
+    "High temperature",
+    "Temperature"
+   ],
+   "reason": "A symptom, not a disease in itself. Many diseases are named for it: name one."
+  },
+  {
+   "answer": "Cough",
+   "aliases": [
+    "Rash",
+    "Diarrhoea",
+    "Diarrhea",
+    "Vomiting",
+    "Sneezing",
+    "Runny nose",
+    "Headache",
+    "Sore throat"
+   ],
+   "reason": "A symptom of many infections, not a disease in itself."
+  },
+  {
+   "answer": "Disease X",
+   "reason": "A placeholder the World Health Organization uses for a pandemic not yet known."
+  },
+  {
+   "answer": "Typhoid Mary",
+   "aliases": [
+    "Mary Mallon"
+   ],
+   "reason": "A cook who carried typhoid without falling ill. A person, not a disease."
+  },
+  {
+   "answer": "Cancer",
+   "aliases": [
+    "Leukaemia",
+    "Leukemia",
+    "Tumour",
+    "Tumor",
+    "Lymphoma",
+    "Melanoma"
+   ],
+   "reason": "Not catching: it's your own cells gone wrong."
+  },
+  {
+   "answer": "Diabetes",
+   "aliases": [
+    "Type 1 diabetes",
+    "Type 2 diabetes",
+    "Obesity",
+    "High blood pressure",
+    "Hypertension"
+   ],
+   "reason": "A condition nobody can catch."
+  },
+  {
+   "answer": "Heart disease",
+   "aliases": [
+    "Heart attack",
+    "Stroke",
+    "Heart failure",
+    "Coronary heart disease"
+   ],
+   "reason": "Not catching."
+  },
+  {
+   "answer": "Asthma",
+   "aliases": [
+    "Allergy",
+    "Hay fever",
+    "Eczema",
+    "Psoriasis"
+   ],
+   "reason": "Not catching, though a cold can set it off."
+  },
+  {
+   "answer": "Acne",
+   "aliases": [
+    "Spots",
+    "Pimples"
+   ],
+   "reason": "Not catching, whatever the playground says."
+  },
+  {
+   "answer": "Arthritis",
+   "aliases": [
+    "Rheumatoid arthritis",
+    "Osteoarthritis",
+    "Osteoporosis",
+    "Lupus"
+   ],
+   "reason": "Wear, tear or the immune system, not a germ."
+  },
+  {
+   "answer": "Gout",
+   "reason": "Too much uric acid, not a germ. Port takes the blame."
+  },
+  {
+   "answer": "Alzheimer's disease",
+   "aliases": [
+    "Alzheimer's",
+    "Dementia",
+    "Parkinson's disease",
+    "Parkinson's",
+    "Motor neurone disease",
+    "Motor neuron disease",
+    "ALS",
+    "Epilepsy",
+    "Migraine"
+   ],
+   "reason": "Not catching."
+  },
+  {
+   "answer": "Multiple sclerosis",
+   "aliases": [
+    "MS"
+   ],
+   "reason": "Not catching, though a common virus may help to trigger it."
+  },
+  {
+   "answer": "Cystic fibrosis",
+   "aliases": [
+    "Haemophilia",
+    "Hemophilia",
+    "Sickle cell disease",
+    "Sickle cell anaemia",
+    "Sickle cell",
+    "Down syndrome",
+    "Muscular dystrophy",
+    "Huntington's disease",
+    "Huntington's"
+   ],
+   "reason": "Inherited, not caught."
+  },
+  {
+   "answer": "Crohn's disease",
+   "aliases": [
+    "Crohn's",
+    "Coeliac disease",
+    "Celiac disease",
+    "Irritable bowel syndrome",
+    "IBS",
+    "Ulcerative colitis"
+   ],
+   "reason": "Not catching."
+  },
+  {
+   "answer": "Scurvy",
+   "aliases": [
+    "Rickets",
+    "Beriberi",
+    "Pellagra",
+    "Kwashiorkor",
+    "Anaemia",
+    "Anemia",
+    "Goitre",
+    "Goiter"
+   ],
+   "reason": "A lack of something in the diet, not a germ."
+  },
+  {
+   "answer": "Dropsy",
+   "aliases": [
+    "Oedema",
+    "Edema"
+   ],
+   "reason": "An old name for swelling with fluid, not an infection."
+  },
+  {
+   "answer": "Apoplexy",
+   "reason": "An old name for a stroke, not an infection."
+  },
+  {
+   "answer": "Appendicitis",
+   "reason": "A blocked, inflamed appendix. Germs join in later, but they don't start it."
+  },
+  {
+   "answer": "Rheumatic fever",
+   "reason": "A reaction that can follow strep throat, not an infection itself."
+  },
+  {
+   "answer": "Trench foot",
+   "aliases": [
+    "Frostbite"
+   ],
+   "reason": "Damage from cold and wet, not a germ."
+  },
+  {
+   "answer": "Milk sickness",
+   "reason": "Poisoning from the milk of cows that ate white snakeroot. It killed Abraham Lincoln's mother."
+  },
+  {
+   "answer": "Ergotism",
+   "reason": "Poisoning from eating infected rye, not an infection of the eater."
+  },
+  {
+   "answer": "Dancing plague",
+   "aliases": [
+    "Dancing mania",
+    "Choreomania"
+   ],
+   "reason": "A mystery of 1518, probably mass hysteria, not a germ."
+  },
+  {
+   "answer": "Mercury poisoning",
+   "aliases": [
+    "Lead poisoning",
+    "Radiation sickness",
+    "Altitude sickness",
+    "Motion sickness",
+    "Seasickness",
+    "Sunstroke",
+    "Heatstroke",
+    "Hangover"
+   ],
+   "reason": "Poisoning, not infection."
+  },
+  {
+   "answer": "Man flu",
+   "reason": "A cold, with complaining. Not a recognised disease."
+  },
+  {
+   "answer": "Zombie virus",
+   "aliases": [
+    "T-virus",
+    "Rage virus",
+    "Zombieism",
+    "Greyscale",
+    "Dragon pox",
+    "Captain Trips",
+    "Red Death",
+    "Lycanthropy",
+    "Vampirism",
+    "Simian flu",
+    "Andromeda strain"
+   ],
+   "reason": "Fictional, thankfully."
+  },
+  {
+   "answer": "Jaundice",
+   "reason": "Yellowed skin and eyes: a symptom, not a disease. Hepatitis is one cause."
+  },
+  {
+   "answer": "MMR",
+   "reason": "The jab, not the disease. It guards against measles, mumps and rubella."
+  },
+  {
+   "answer": "Cooties",
+   "reason": "Playground make-believe. Nobody has ever caught them."
+  },
+  {
+   "answer": "Lurgy",
+   "aliases": [
+    "Dreaded lurgy",
+    "Lurgi"
+   ],
+   "reason": "Made up for The Goon Show in 1954. Now it means whatever bug is going round."
+  },
+  {
+   "answer": "Bed bugs",
+   "aliases": [
+    "Bed bug"
+   ],
+   "reason": "Biting pests that live in your bed, not on you, and they spread no disease."
+  },
+  {
+   "answer": "Colony collapse disorder",
+   "aliases": [
+    "CCD"
+   ],
+   "reason": "Honeybees vanishing from their hives, with no single germ to blame."
+  },
+  {
+   "answer": "Hepatitis G",
+   "aliases": [
+    "Hep G",
+    "GB virus C"
+   ],
+   "reason": "Named for hepatitis, but the virus turned out not to cause it."
+  },
+  {
+   "answer": "Mouth ulcer",
+   "aliases": [
+    "Mouth ulcers",
+    "Canker sore",
+    "Aphthous ulcer"
+   ],
+   "reason": "Not catching. Cold sores, from a virus, are a different thing."
+  },
+  {
+   "answer": "Cervical cancer",
+   "reason": "Nearly always started by a virus, but the cancer itself isn't caught. Name the virus."
+  },
+  {
+   "answer": "Plague of Athens",
+   "aliases": [
+    "Antonine plague",
+    "Plague of Cyprian"
+   ],
+   "reason": "An ancient epidemic, not a disease. Its germ is still argued over."
+  }
+ ],
+ "section": "Medicine"
+}

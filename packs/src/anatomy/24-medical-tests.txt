@@ -1,0 +1,66 @@
+id: anatomy-medical-tests
+text: Name a medical test, scan or check-up.
+flavor: The scan of the diver's chest showed his heart, his lungs, and something else, curled up and sleeping.
+rules: Any test, scan, measurement or examination a doctor, nurse or lab might do.
+section: Medicine
+---
+1 X-ray | X-rays | Chest X-ray
+1 Blood test | Blood tests | Bloods | Blood work | Blood sample
+1 Blood pressure | Blood pressure test | BP | Blood pressure check
+1 MRI | MRI scan | Magnetic resonance imaging
+1 Ultrasound | Sonogram | Baby scan | Pregnancy scan
+1 CT scan | CAT scan | CT | Computed tomography
+1 Temperature | Taking your temperature | Thermometer
+1 Eye test | Eye exam | Vision test | Sight test | Eye chart
+1 Hearing test | Audiogram | Hearing check
+2 Urine test | Urine sample | Wee test | Urinalysis
+2 ECG | EKG | Electrocardiogram | Heart test :: An ECG records the heart's electrical signals through stickers on the chest.
+2 Pregnancy test
+2 Pulse | Heart rate | Taking your pulse
+2 COVID test | RAT | Rapid antigen test | PCR test | PCR | Nose swab | Swab
+2 Biopsy
+2 Colonoscopy | Endoscopy | Gastroscopy | Scope
+2 Mammogram | Breast screening | BreastScreen
+2 Pap smear | Cervical screening test | Pap test
+2 Skin check | Mole check | Skin cancer check :: Australia has the world's highest skin cancer rates, so a yearly skin check is common advice.
+2 Allergy test | Skin prick test | Patch test
+2 PET scan
+2 EEG | Electroencephalogram | Brain wave test
+2 Spirometry | Lung function test | Breathing test | Peak flow
+2 Bone density scan | DEXA scan | DEXA
+2 Heel prick test | Newborn screening | Guthrie test :: Almost every baby born in Australia has a heel-prick blood test in the first days, checking for rare conditions.
+2 Glucose test | Blood sugar test | Finger prick | HbA1c | Glucose tolerance test
+2 Cholesterol test | Lipid test
+2 Stool test | Poo test | Bowel cancer screening | Bowel screening test | FOBT
+2 Echocardiogram | Echo | Heart ultrasound
+2 Stress test | Treadmill test | Exercise stress test
+2 Reflex test | Knee reflex | Hammer test
+2 Physical exam | Physical | Check-up | Medical | General check-up
+2 Height and weight | BMI | Weighing | Weight check
+2 Oxygen saturation | Pulse oximeter | Pulse ox | Sats
+2 Genetic test | DNA test | Genetic testing
+2 Throat swab | Strep test
+2 Drug test | Drug screen
+2 Lumbar puncture | Spinal tap
+2 Angiogram | Angiography
+2 Amniocentesis
+2 Holter monitor | 24-hour heart monitor
+2 Sleep study | Polysomnography
+2 Tuberculin test | TB test | Mantoux test
+2 Liver function test | LFT | Kidney function test
+2 Full blood count | FBC | Complete blood count | CBC
+2 Iron test | Iron studies | Ferritin
+2 Vitamin D test
+2 Prostate check | PSA test | PSA
+2 Dental check-up | Dental X-ray
+2 Glaucoma test | Puff test | Eye pressure test | Tonometry
+2 Colour blindness test | Ishihara test :: The Ishihara test, plates of coloured dots hiding a number, was published in Japan in 1917.
+2 Breathalyser | Breath test
+2 Apgar score | Apgar test
+3 Rinne test | Weber test | Tuning fork test
+3 Romberg test
+3 Babinski reflex | Babinski sign
+3 Tilt table test
+3 Nerve conduction study | EMG
+4 Snellen chart :: The Snellen chart, with its big E at the top, was created by Dutch eye doctor Herman Snellen in 1862.
+6 Urine tasting | Tasting urine :: Doctors once tasted urine to diagnose diabetes. "Mellitus" means "honey-sweet".

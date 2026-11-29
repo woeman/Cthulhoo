@@ -85,3 +85,13 @@ hard: accounting-audit-terms, accounting-accounting-history, accounting-accounti
 easy: law-road-rules, law-over-18, law-on-screen, law-fines, law-scams, law-courtroom-things, law-evidence, law-school-rules
 easy: law-police-gear, law-fictional-detectives, law-crimes, law-court-words, law-punishments, law-human-rights
 hard: law-legal-latin, law-historic-codes, law-intellectual-property
+# bigger packs, batch 2 (anatomy, psychology, chemistry), 29 Nov 2026
+easy: anatomy-first-aid-kit, anatomy-injuries, anatomy-symptoms, anatomy-hospital-things, anatomy-body-systems, anatomy-healthy-habits
+easy: anatomy-body-fluids, anatomy-automatic-actions, anatomy-medical-jobs, anatomy-fictional-doctors, anatomy-medicines
+hard: anatomy-joints, anatomy-digestive-system, anatomy-medical-pioneers
+easy: psychology-dreams, psychology-sleep, psychology-study-tips, psychology-stress-relief, psychology-body-language, psychology-everyday-words
+easy: psychology-baby-milestones, psychology-happiness, psychology-common-fears, psychology-motivators, psychology-mental-health-help
+hard: psychology-brain-chemicals, psychology-learning, psychology-social
+easy: chemistry-household-chemicals, chemistry-things-that-burn, chemistry-lab-safety, chemistry-famous-scientists, chemistry-fuels
+easy: chemistry-acidic-things, chemistry-words, chemistry-things-that-dissolve, chemistry-made-from-oil, chemistry-science-demos
+hard: chemistry-reaction-types, chemistry-element-names

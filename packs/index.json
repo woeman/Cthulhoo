@@ -45,8 +45,8 @@
    "order": 4,
    "asOf": "2026-11-28",
    "file": "anatomy.json",
-   "prompts": 12,
-   "answers": 2366
+   "prompts": 30,
+   "answers": 3637
   },
   {
    "id": "chemistry",
@@ -57,8 +57,8 @@
    "order": 5,
    "asOf": "2026-11-28",
    "file": "chemistry.json",
-   "prompts": 11,
-   "answers": 1697
+   "prompts": 30,
+   "answers": 5007
   },
   {
    "id": "geography",
@@ -141,8 +141,8 @@
    "order": 12,
    "asOf": "2026-11-28",
    "file": "psychology.json",
-   "prompts": 11,
-   "answers": 1484
+   "prompts": 30,
+   "answers": 2468
   }
  ]
 }

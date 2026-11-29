@@ -1,0 +1,83 @@
+id: chemistry-common-compounds
+text: Name a chemical compound, by its everyday name or its chemical name.
+flavor: The sea is a soup of compounds. Most are harmless. One is a message.
+rules: Any chemical compound (two or more elements joined), by its everyday name, chemical name or formula.
+section: Starters
+---
+1 Water | H2O | Dihydrogen monoxide
+1 Salt | Table salt | Sodium chloride | NaCl
+1 Carbon dioxide | CO2
+1 Sugar | Sucrose | Glucose | Fructose | C6H12O6
+1 Baking soda | Sodium bicarbonate | Bicarb | Bicarbonate of soda | NaHCO3
+1 Ammonia | NH3
+1 Methane | CH4
+1 Rust | Iron oxide | Iron(III) oxide | Fe2O3
+1 Vinegar | Acetic acid | Ethanoic acid
+1 Alcohol | Ethanol | C2H5OH | Ethyl alcohol
+2 Carbon monoxide | CO :: Carbon monoxide has no smell or colour, which is why homes with gas heaters need CO alarms.
+2 Hydrogen peroxide | H2O2
+2 Chalk | Limestone | Marble | Calcium carbonate | CaCO3
+2 Bleach | Sodium hypochlorite | NaOCl
+2 Caustic soda | Sodium hydroxide | NaOH | Lye
+2 Hydrochloric acid | HCl
+2 Sulfuric acid | Sulphuric acid | H2SO4
+2 Nitric acid | HNO3
+2 Quartz | Sand | Silica | Silicon dioxide | SiO2
+2 Ozone | O3
+2 Laughing gas | Nitrous oxide | N2O
+2 Propane | Butane | Octane
+2 Starch | Cellulose
+2 Caffeine :: Caffeine is a natural insecticide. Coffee and tea plants make it to poison insects that nibble their leaves.
+2 Aspirin | Acetylsalicylic acid
+2 Paracetamol | Acetaminophen
+2 Plaster of Paris | Gypsum | Calcium sulfate | Calcium sulphate
+2 Lime | Quicklime | Calcium oxide | Slaked lime | Calcium hydroxide
+2 Epsom salt | Epsom salts | Magnesium sulfate | Magnesium sulphate
+2 Washing soda | Sodium carbonate | Soda ash
+2 Saltpetre | Saltpeter | Potassium nitrate
+2 Copper sulfate | Copper sulphate | Blue vitriol
+2 Sulfur dioxide | Sulphur dioxide | SO2
+2 Nitrogen dioxide | NO2
+2 Hydrogen sulfide | Hydrogen sulphide | H2S | Rotten egg gas
+2 Ethylene | Ethene
+2 Acetone | Propanone
+2 Formaldehyde | Formalin
+2 Chloroform
+2 Urea
+2 Citric acid
+2 Ascorbic acid | Vitamin C
+2 Glycerol | Glycerine
+2 Silver nitrate
+2 Potassium permanganate | Condy's crystals
+2 Fluoride | Sodium fluoride
+2 Zinc oxide | Zinc cream :: Zinc cream, coloured zinc oxide, became an Australian cricket and beach staple from the 1980s.
+2 Titanium dioxide
+2 Iron sulfide | Fool's gold | Pyrite
+2 Haemoglobin | Hemoglobin
+2 DNA | Deoxyribonucleic acid
+2 Chlorophyll
+2 Cholesterol
+2 Morphine | Nicotine
+2 TNT | Trinitrotoluene
+2 Teflon | PTFE | Polytetrafluoroethylene
+2 Freon | CFCs | Chlorofluorocarbons :: CFCs from old fridges and spray cans tore the ozone hole over Antarctica. The 1987 Montreal Protocol banned them.
+2 Ammonium nitrate
+2 Sodium nitrate
+2 Methanol | Methyl alcohol
+2 Benzene
+2 Toluene
+2 Phenol | Carbolic acid
+2 Ethylene glycol | Antifreeze
+2 Hydrogen cyanide | Cyanide | Prussic acid
+2 Calcium phosphate | Hydroxyapatite
+2 Lactic acid
+2 Ethyl acetate
+3 Borax | Sodium borate
+3 Alum | Potassium alum
+3 Prussian blue :: Prussian blue, made by accident in Berlin around 1706, was the first modern synthetic pigment.
+3 Verdigris | Copper carbonate :: Verdigris is the blue-green crust that forms on copper, brass and bronze left out in the weather.
+3 Galena | Lead sulfide
+3 Cinnabar | Mercury sulfide
+4 Aqua regia :: Aqua regia, "royal water", a mix of nitric and hydrochloric acids, can dissolve gold.
+6 Buckminsterfullerene | Buckyball | C60 :: Buckminsterfullerene, a football-shaped cage of 60 carbon atoms, won its discoverers the 1996 Nobel Prize.
+x Gold | Oxygen | Iron | Helium :: That's an element, not a compound.

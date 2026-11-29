@@ -1,0 +1,64 @@
+id: chemistry-reaction-types
+text: Name a type of chemical reaction or chemical change.
+flavor: Something is reacting at the bottom of the sea. It has been fizzing quietly since before the first fish.
+rules: Any kind of chemical reaction or chemical change, by its textbook or everyday name.
+section: Reactions
+---
+1 Combustion | Burning | Fire
+1 Rusting | Rust | Corrosion | Oxidation of iron
+1 Neutralisation | Neutralization | Acid-base reaction | Acid and base
+1 Photosynthesis :: Photosynthesis turns carbon dioxide and water into sugar and oxygen, using the energy of light.
+1 Explosion | Explosions | Exploding
+1 Cooking | Baking | Toasting | Frying an egg
+1 Digestion
+2 Oxidation | Oxidising | Oxidizing
+2 Reduction
+2 Redox | Redox reaction | Oxidation-reduction
+2 Decomposition | Breaking down | Thermal decomposition
+2 Synthesis | Combination | Combination reaction | Synthesis reaction
+2 Displacement | Single displacement | Single replacement
+2 Double displacement | Double replacement | Metathesis
+2 Precipitation | Precipitate
+2 Exothermic | Exothermic reaction
+2 Endothermic | Endothermic reaction :: Instant ice packs work by an endothermic reaction: ammonium nitrate dissolving in water soaks up heat.
+2 Fermentation :: Fermentation by yeast turns sugar into alcohol and carbon dioxide. It makes bread rise and beer fizz.
+2 Respiration | Cellular respiration | Aerobic respiration | Anaerobic respiration
+2 Polymerisation | Polymerization
+2 Hydrolysis
+2 Electrolysis
+2 Esterification
+2 Saponification | Soap making :: Saponification, boiling fat with an alkali like lye, is how soap is made.
+2 Tarnishing | Tarnish
+2 Browning | Maillard reaction | Caramelisation | Caramelization :: The Maillard reaction, between sugars and proteins, browns toast, steak and coffee beans.
+2 Rotting | Decay | Decomposing | Going off
+2 Acid rain
+2 Effervescence | Fizzing
+2 Catalysis | Catalytic reaction | Catalyst
+2 Enzyme reaction | Enzymes
+2 Hydrogenation
+2 Cracking :: Cracking breaks big oil molecules into smaller ones, like petrol. It's how refineries get more fuel from crude oil.
+2 Halogenation | Chlorination
+2 Nuclear fission | Fission | Nuclear fusion | Fusion
+2 Radioactive decay
+2 Chemiluminescence | Glow sticks :: A glow stick glows by chemiluminescence: snapping it mixes chemicals that give off light instead of heat.
+2 Bioluminescence
+2 Dehydration
+2 Hydration
+2 Substitution | Addition | Elimination
+2 Reversible reaction | Equilibrium | Irreversible reaction
+2 Thermite reaction | Thermite
+2 Haber process :: The Haber process makes ammonia for fertiliser from nitrogen in the air. It feeds roughly half the world.
+2 Contact process
+2 Smelting
+2 Galvanising | Galvanizing | Electroplating
+2 Nitrogen fixation
+2 Ripening | Fruit ripening | Ethylene
+2 Curdling | Milk going sour
+2 Setting of concrete | Cement setting
+3 Disproportionation
+3 Nucleophilic substitution | SN1 | SN2
+3 Diels-Alder reaction | Diels-Alder
+3 Grignard reaction
+3 Belousov-Zhabotinsky reaction | BZ reaction :: The Belousov-Zhabotinsky reaction swings back and forth between colours on its own. Journals first refused to believe it.
+4 Wöhler synthesis | Wohler synthesis :: In 1828 Friedrich Wöhler made urea from inorganic chemicals, breaking the belief that only living things could make organic compounds.
+6 Briggs-Rauscher reaction :: The Briggs-Rauscher "oscillating clock" turns clear, amber and deep blue over and over, all by itself.
