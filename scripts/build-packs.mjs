@@ -291,6 +291,20 @@ if (existsSync(easyDir)) {
   }
 }
 
+// ---------------------------------------------------- more daily file ----
+// More Classic daily questions, written in the same plain-text format in
+// data/src/daily/*.txt (each names its own category), are built into
+// data/daily-more.json. Unlike the easy file they are planned into Classic
+// dives like any question in data/<category>.json.
+const moreDir = join(root, "data", "src", "daily");
+if (existsSync(moreDir)) {
+  const prompts = readdirSync(moreDir).filter((f) => f.endsWith(".txt")).sort().map((f) => buildPrompt(join(moreDir, f), null));
+  if (prompts.length) {
+    writeFileSync(join(root, "data", "daily-more.json"), JSON.stringify({ prompts }) + "\n");
+    console.log(`more daily questions: ${prompts.length} prompts, ${prompts.reduce((n, q) => n + q.answers.length, 0)} answers`);
+  }
+}
+
 // Every daily question in data/, by id, for the reused questions below.
 const daily = new Map();
 for (const f of readdirSync(join(root, "data")).filter((f) => f.endsWith(".json"))) {
