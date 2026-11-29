@@ -1,0 +1,484 @@
+{
+ "id": "finance-camping-gear",
+ "text": "Name something you would take camping.",
+ "category": "misc",
+ "flavor": "A tent, a torch and a sound outside you would rather not name. The deep camps by the water.",
+ "rules": "Anything you would pack for a camping trip, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Tent",
+   "aliases": [
+    "Tents",
+    "Swag",
+    "Teepee",
+    "Tarp",
+    "Tarpaulin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleeping bag",
+   "aliases": [
+    "Sleeping bags",
+    "Doona"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Flashlight",
+    "Headlamp",
+    "Head torch",
+    "Lantern",
+    "Lamp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Camp pillow",
+    "Pillows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Food",
+   "aliases": [
+    "Snacks",
+    "Tinned food",
+    "Cans",
+    "Baked beans",
+    "Sausages",
+    "Snags",
+    "Marshmallows",
+    "Damper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Water bottle",
+    "Drink bottle",
+    "Water bottles",
+    "Jerry can of water"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Matches",
+   "aliases": [
+    "Lighter",
+    "Firelighters",
+    "Fire starter",
+    "Flint"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Esky",
+   "aliases": [
+    "Cooler",
+    "Cool box",
+    "Chilly bin",
+    "Ice",
+    "Ice packs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camp stove",
+   "aliases": [
+    "Stove",
+    "Gas stove",
+    "Gas bottle",
+    "Burner",
+    "Trangia",
+    "Billy",
+    "Billycan",
+    "Pots",
+    "Pans",
+    "Frying pan",
+    "Camp oven",
+    "Kettle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chair",
+   "aliases": [
+    "Camp chair",
+    "Camping chair",
+    "Folding chair",
+    "Table",
+    "Camp table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air mattress",
+   "aliases": [
+    "Mattress",
+    "Blow-up mattress",
+    "Sleeping mat",
+    "Roll mat",
+    "Camp bed",
+    "Stretcher",
+    "Pump"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insect repellent",
+   "aliases": [
+    "Bug spray",
+    "Mozzie spray",
+    "Aerogard",
+    "Repellent",
+    "Citronella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Hat",
+    "Sunglasses",
+    "Sunnies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First aid kit",
+   "aliases": [
+    "First aid",
+    "Band-Aids",
+    "Bandages",
+    "Medicine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Backpack",
+   "aliases": [
+    "Rucksack",
+    "Pack",
+    "Daypack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Map",
+   "aliases": [
+    "Compass",
+    "GPS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pocket knife",
+   "aliases": [
+    "Knife",
+    "Swiss Army knife",
+    "Multitool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rope",
+   "aliases": [
+    "Cord",
+    "Tent pegs",
+    "Pegs",
+    "Mallet",
+    "Hammer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Axe",
+   "aliases": [
+    "Hatchet",
+    "Saw",
+    "Firewood",
+    "Wood",
+    "Kindling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothes",
+   "aliases": [
+    "Warm clothes",
+    "Jumper",
+    "Beanie",
+    "Jacket",
+    "Raincoat",
+    "Poncho",
+    "Thermals",
+    "Socks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "aliases": [
+    "Hiking boots",
+    "Thongs",
+    "Sandals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "Toilet roll",
+    "Shovel",
+    "Trowel",
+    "Portaloo",
+    "Camp toilet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plates",
+   "aliases": [
+    "Cups",
+    "Cutlery",
+    "Mugs",
+    "Bowls",
+    "Sporks",
+    "Spork",
+    "Tin plates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Coffee",
+    "Billy tea",
+    "Hot chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cards",
+   "aliases": [
+    "Playing cards",
+    "Board games",
+    "Games",
+    "Book",
+    "Guitar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Power bank",
+    "Charger",
+    "Batteries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishing rod",
+   "aliases": [
+    "Rod",
+    "Fishing gear",
+    "Bait",
+    "Tackle box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Toiletries",
+    "Toothbrush",
+    "Soap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin bags",
+   "aliases": [
+    "Rubbish bags",
+    "Garbage bags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticks for marshmallows",
+   "aliases": [
+    "Skewers",
+    "Marshmallow sticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammock",
+   "tier": 2
+  },
+  {
+   "answer": "Gazebo",
+   "aliases": [
+    "Annexe",
+    "Awning",
+    "Shade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camper",
+   "tier": 2
+  },
+  {
+   "answer": "Caravan",
+   "tier": 2
+  },
+  {
+   "answer": "Campervan",
+   "tier": 2
+  },
+  {
+   "answer": "Ute",
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "tier": 2
+  },
+  {
+   "answer": "Four-wheel drive",
+   "tier": 2
+  },
+  {
+   "answer": "4WD",
+   "tier": 2
+  },
+  {
+   "answer": "Trailer",
+   "tier": 2
+  },
+  {
+   "answer": "Bike",
+   "aliases": [
+    "Kayak",
+    "Canoe",
+    "Surfboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Binoculars",
+   "aliases": [
+    "Camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radio",
+   "aliases": [
+    "Speaker",
+    "UHF radio",
+    "Walkie-talkies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water purifier",
+   "aliases": [
+    "Water filter",
+    "Purifying tablets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "tier": 2
+  },
+  {
+   "answer": "Family",
+   "tier": 2
+  },
+  {
+   "answer": "Friends",
+   "tier": 2
+  },
+  {
+   "answer": "Toolkit",
+   "aliases": [
+    "Duct tape",
+    "Gaffer tape",
+    "Cable ties",
+    "Zip ties"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaffle iron",
+   "aliases": [
+    "Pie iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush shower",
+   "aliases": [
+    "Solar shower",
+    "Camp shower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snake bite kit",
+   "aliases": [
+    "Compression bandage",
+    "EPIRB",
+    "Personal locator beacon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Billy cart",
+   "tier": 3
+  },
+  {
+   "answer": "Fly net",
+   "aliases": [
+    "Fly veil",
+    "Mosquito net"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bedroll",
+   "aliases": [
+    "Bluey"
+   ],
+   "tier": 6,
+   "lore": "Old Australian swagmen carried a bedroll called a bluey, after its blue blanket, slung across the back."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Camping",
+   "aliases": [
+    "Campsite",
+    "Camp",
+    "Bush",
+    "Outdoors",
+    "Holiday",
+    "Nature",
+    "Fire",
+    "Campfire"
+   ],
+   "reason": "The trip or the fire itself. What do you pack?"
+  }
+ ],
+ "section": "Money in culture"
+}

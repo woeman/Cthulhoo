@@ -1,0 +1,851 @@
+{
+ "id": "economics-lunchbox-foods",
+ "text": "Name a food you might find in a school lunchbox.",
+ "category": "food",
+ "flavor": "Squashed sandwiches and a banana gone brown by recess. The gulls are already watching.",
+ "rules": "Any food or drink you might pack for school lunch or recess, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Sandwich",
+   "aliases": [
+    "Sandwiches",
+    "Sandwhich",
+    "Sangas",
+    "Sanga",
+    "Sanger",
+    "Sarnie",
+    "Sammy",
+    "Sammich",
+    "Sandwitch",
+    "Sandwiche"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Apples",
+    "Aple",
+    "Green apple",
+    "Red apple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas",
+    "Bananna",
+    "Banannas",
+    "Bannana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yoghurt",
+   "aliases": [
+    "Yogurt",
+    "Yoghurt tube",
+    "Yoghurt tubes",
+    "Yogurt tube",
+    "Go-Gurt",
+    "Yoghurt pouch",
+    "Yogourt",
+    "Yoghert"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Crisps",
+    "Packet of chips",
+    "Potato chips",
+    "Smiths",
+    "Twisties",
+    "Cheezels",
+    "Corn chips",
+    "Burger Rings",
+    "Grain Waves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Muesli bar",
+   "aliases": [
+    "Muesli bars",
+    "Granola bar",
+    "Cereal bar",
+    "Musli bar",
+    "Mueslie bar",
+    "Uncle Tobys bar",
+    "Roll-up",
+    "Fruit roll-up"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheese stick",
+    "Cheese sticks",
+    "Cheese string",
+    "Cheese strings",
+    "Babybel",
+    "Cheese slice",
+    "Cheese cubes",
+    "Cheestring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crackers",
+   "aliases": [
+    "Rice crackers",
+    "Shapes",
+    "Jatz",
+    "Cruskits",
+    "Saladas",
+    "Vita-Weats",
+    "Vita Weat",
+    "Ritz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Biscuits",
+   "aliases": [
+    "Biscuit",
+    "Cookies",
+    "Cookie",
+    "Bikkies",
+    "Bickies",
+    "Tiny Teddies",
+    "Tiny Teddy",
+    "Oreos",
+    "Scotch Finger",
+    "Arnott's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Fruits",
+    "Fruit salad",
+    "Fruit cup",
+    "Fruit cups",
+    "Froot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Oranges",
+    "Mandarin",
+    "Mandarins",
+    "Mandarine",
+    "Orange wedges",
+    "Clementine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grapes",
+   "aliases": [
+    "Grape",
+    "Green grapes",
+    "Red grapes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strawberries",
+   "aliases": [
+    "Strawberry",
+    "Blueberries",
+    "Blueberry",
+    "Raspberries",
+    "Berries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pear",
+   "aliases": [
+    "Pears",
+    "Kiwi fruit",
+    "Kiwi",
+    "Peach",
+    "Plum",
+    "Apricot",
+    "Nectarine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "aliases": [
+    "Rockmelon",
+    "Melon",
+    "Honeydew",
+    "Cantaloupe",
+    "Pineapple",
+    "Mango"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carrot sticks",
+   "aliases": [
+    "Carrots",
+    "Carrot",
+    "Baby carrots",
+    "Celery",
+    "Celery sticks",
+    "Cucumber",
+    "Cucumber sticks",
+    "Capsicum strips",
+    "Veggie sticks",
+    "Snow peas",
+    "Cherry tomatoes",
+    "Corn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sultanas",
+   "aliases": [
+    "Raisins",
+    "Box of sultanas",
+    "Dried fruit",
+    "Dried apricots",
+    "Trail mix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "aliases": [
+    "Pretzels",
+    "Rice cakes",
+    "Corn thins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrap",
+   "aliases": [
+    "Wraps",
+    "Tortilla",
+    "Burrito",
+    "Roll",
+    "Bread roll",
+    "Rolls",
+    "Pita",
+    "Pita pocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ham sandwich",
+   "aliases": [
+    "Ham",
+    "Ham and cheese",
+    "Ham and cheese sandwich",
+    "Toastie",
+    "Cheese toastie",
+    "Jaffle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vegemite sandwich",
+   "aliases": [
+    "Vegemite",
+    "Vegemite and cheese",
+    "Cheese and Vegemite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jam sandwich",
+   "aliases": [
+    "Jam",
+    "Jam sanga",
+    "Honey sandwich",
+    "Honey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peanut butter sandwich",
+   "aliases": [
+    "Peanut butter",
+    "Nutella sandwich",
+    "Nutella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salad sandwich",
+   "aliases": [
+    "Salad roll",
+    "Lettuce",
+    "Tomato",
+    "Salad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chicken sandwich",
+    "Chicken wrap",
+    "Chicken nuggets",
+    "Nuggets",
+    "Chicken drumstick",
+    "Drumsticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Eggs",
+    "Boiled egg",
+    "Hard-boiled egg",
+    "Egg sandwich",
+    "Egg and lettuce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sushi",
+   "aliases": [
+    "Sushi roll",
+    "Sushi rolls",
+    "Onigiri",
+    "Rice ball",
+    "Rice paper rolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pasta",
+   "aliases": [
+    "Pasta salad",
+    "Noodles",
+    "Mac and cheese",
+    "Fried rice",
+    "Rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Pizza slice",
+    "Leftover pizza",
+    "Pizza scroll",
+    "Pizza scrolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sausage roll",
+   "aliases": [
+    "Sausage rolls",
+    "Party pies",
+    "Pie",
+    "Meat pie",
+    "Pastie",
+    "Pasty",
+    "Spinach roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leftovers",
+   "aliases": [
+    "Leftover dinner",
+    "Last night's dinner",
+    "Thermos",
+    "Soup",
+    "Thermos of soup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Slice",
+    "Cupcake",
+    "Cupcakes",
+    "Muffin",
+    "Muffins",
+    "Banana bread",
+    "Brownie",
+    "Brownies",
+    "Zucchini muffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scroll",
+   "aliases": [
+    "Scrolls",
+    "Cheese and Vegemite scroll",
+    "Cinnamon scroll",
+    "Scone",
+    "Scones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pikelets",
+   "aliases": [
+    "Pikelet",
+    "Pancakes",
+    "Crumpets",
+    "Crumpet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Lolly",
+    "Chocolate",
+    "Choc",
+    "Chocolate bar",
+    "Freddo",
+    "Fruit snacks",
+    "Fruit sticks",
+    "Roll-ups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juice",
+   "aliases": [
+    "Juice box",
+    "Popper",
+    "Poppers",
+    "Apple juice",
+    "Orange juice",
+    "Prima",
+    "Cordial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Water bottle",
+    "Drink bottle",
+    "Bottle of water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Flavoured milk",
+    "Chocolate milk",
+    "Strawberry milk",
+    "Up and Go",
+    "Milk box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dip",
+   "aliases": [
+    "Hummus",
+    "Hummous",
+    "Cheese and crackers",
+    "Dip and crackers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "aliases": [
+    "Jelly cup",
+    "Custard",
+    "Custard cup",
+    "Pudding",
+    "Fruit puree",
+    "Fruit pouch",
+    "Apple puree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuts",
+   "aliases": [
+    "Peanuts",
+    "Almonds",
+    "Cashews",
+    "Nut bar",
+    "Seeds",
+    "Sunflower seeds",
+    "Pumpkin seeds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pickles",
+   "aliases": [
+    "Olives",
+    "Gherkins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meatballs",
+   "aliases": [
+    "Rissoles",
+    "Sausage",
+    "Sausages",
+    "Frankfurt",
+    "Cocktail frankfurts",
+    "Cheerios",
+    "Saveloy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Tuna sandwich",
+    "Tuna and crackers",
+    "Salmon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edamame",
+   "aliases": [
+    "Peas",
+    "Corn cob",
+    "Corn on the cob"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avocado",
+   "aliases": [
+    "Avo",
+    "Guacamole",
+    "Avocado sandwich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy bread",
+   "aliases": [
+    "Lamington",
+    "Lamingtons",
+    "Anzac biscuits",
+    "Anzac biscuit",
+    "Bliss balls",
+    "Bliss ball",
+    "Protein balls",
+    "Energy balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quiche",
+   "aliases": [
+    "Frittata",
+    "Mini quiche",
+    "Zucchini slice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dumplings",
+   "aliases": [
+    "Spring rolls",
+    "Samosa",
+    "Samosas",
+    "Gyoza",
+    "Bao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mini Cheddars",
+   "aliases": [
+    "Goldfish crackers",
+    "Cheese balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish fingers",
+   "aliases": [
+    "Salmon patty",
+    "Fish cakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bento",
+   "tier": 3,
+   "aliases": [
+    "Bento box"
+   ]
+  },
+  {
+   "answer": "Kimbap",
+   "tier": 3,
+   "aliases": [
+    "Gimbap"
+   ]
+  },
+  {
+   "answer": "Banh mi",
+   "tier": 3
+  },
+  {
+   "answer": "Roti",
+   "tier": 3,
+   "aliases": [
+    "Roti wrap"
+   ]
+  },
+  {
+   "answer": "Paratha",
+   "tier": 3
+  },
+  {
+   "answer": "Dosa",
+   "tier": 3
+  },
+  {
+   "answer": "Idli",
+   "tier": 3
+  },
+  {
+   "answer": "Falafel",
+   "tier": 3,
+   "aliases": [
+    "Falafel wrap"
+   ]
+  },
+  {
+   "answer": "Spanakopita",
+   "tier": 3
+  },
+  {
+   "answer": "Dolmades",
+   "tier": 3
+  },
+  {
+   "answer": "Pide",
+   "tier": 3
+  },
+  {
+   "answer": "Gozleme",
+   "tier": 3
+  },
+  {
+   "answer": "Empanada",
+   "tier": 3,
+   "aliases": [
+    "Empanadas"
+   ]
+  },
+  {
+   "answer": "Arancini",
+   "tier": 3
+  },
+  {
+   "answer": "Wagon Wheel",
+   "tier": 3
+  },
+  {
+   "answer": "Paddle Pop",
+   "tier": 3
+  },
+  {
+   "answer": "Le Snak",
+   "tier": 3
+  },
+  {
+   "answer": "Kinder Surprise",
+   "tier": 3
+  },
+  {
+   "answer": "LCMs",
+   "tier": 3,
+   "aliases": [
+    "LCM bar"
+   ]
+  },
+  {
+   "answer": "Rice Bubble slice",
+   "tier": 3,
+   "aliases": [
+    "Chocolate crackle"
+   ]
+  },
+  {
+   "answer": "Honey joys",
+   "tier": 3
+  },
+  {
+   "answer": "Persimmon",
+   "tier": 3
+  },
+  {
+   "answer": "Lychee",
+   "tier": 3,
+   "aliases": [
+    "Lychees"
+   ]
+  },
+  {
+   "answer": "Rambutan",
+   "tier": 3
+  },
+  {
+   "answer": "Dragon fruit",
+   "tier": 3
+  },
+  {
+   "answer": "Passionfruit",
+   "tier": 3
+  },
+  {
+   "answer": "Feijoa",
+   "tier": 3
+  },
+  {
+   "answer": "Pomegranate seeds",
+   "tier": 3
+  },
+  {
+   "answer": "Starfruit",
+   "tier": 3
+  },
+  {
+   "answer": "Figs",
+   "tier": 3
+  },
+  {
+   "answer": "Dates",
+   "tier": 3
+  },
+  {
+   "answer": "Cottage pie",
+   "tier": 3
+  },
+  {
+   "answer": "Shepherd's pie",
+   "tier": 3
+  },
+  {
+   "answer": "Lasagne",
+   "tier": 3
+  },
+  {
+   "answer": "Curry and rice",
+   "tier": 3
+  },
+  {
+   "answer": "Dal",
+   "tier": 3,
+   "aliases": [
+    "Dhal"
+   ]
+  },
+  {
+   "answer": "Biryani",
+   "tier": 3
+  },
+  {
+   "answer": "Seaweed snacks",
+   "tier": 3,
+   "aliases": [
+    "Nori snacks",
+    "Seaweed"
+   ]
+  },
+  {
+   "answer": "Wasabi peas",
+   "tier": 3
+  },
+  {
+   "answer": "Prawn crackers",
+   "tier": 3
+  },
+  {
+   "answer": "Vegemite Cheesybite",
+   "tier": 3,
+   "aliases": [
+    "Cheesybite"
+   ]
+  },
+  {
+   "answer": "Primo",
+   "tier": 3
+  },
+  {
+   "answer": "Chicken loaf",
+   "tier": 3
+  },
+  {
+   "answer": "Spam",
+   "tier": 3
+  },
+  {
+   "answer": "Boiled potatoes",
+   "tier": 3
+  },
+  {
+   "answer": "Potato salad",
+   "tier": 3
+  },
+  {
+   "answer": "Coleslaw",
+   "tier": 3
+  },
+  {
+   "answer": "Corn fritters",
+   "tier": 3
+  },
+  {
+   "answer": "Hash brown",
+   "tier": 3,
+   "aliases": [
+    "Hash browns"
+   ]
+  },
+  {
+   "answer": "Spam musubi",
+   "aliases": [
+    "Musubi"
+   ],
+   "tier": 6,
+   "lore": "A block of rice topped with fried Spam and wrapped in seaweed. It is a lunchbox favourite in Hawaii, sold in corner shops there."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lunchbox",
+   "aliases": [
+    "Lunch",
+    "Recess",
+    "Food"
+   ],
+   "reason": "That is the box or the meal. Name a food in it."
+  }
+ ],
+ "section": "Business"
+}

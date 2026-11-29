@@ -1,0 +1,709 @@
+{
+ "id": "chemistry-pink-things",
+ "text": "Name something that is usually pink.",
+ "category": "misc",
+ "flavor": "Coral in shallow water, and a blush of light at dawn. Pink never makes it this far down.",
+ "rules": "Anything that is pink, or mostly pink, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Flamingo",
+   "aliases": [
+    "Flamingos",
+    "Flamingoes",
+    "Flamingo bird",
+    "Flamigo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Pigs",
+    "Piglet",
+    "Piglets",
+    "Peppa Pig",
+    "Peppa",
+    "Piggy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy",
+    "Candy floss"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Strawberry milk",
+   "aliases": [
+    "Strawberry milkshake",
+    "Pink milk",
+    "Strawberry Big M",
+    "Milkshake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bubblegum",
+   "aliases": [
+    "Chewing gum",
+    "Hubba Bubba",
+    "Bubblegum ice cream"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Pink flowers",
+    "Rose",
+    "Roses",
+    "Pink rose",
+    "Tulip",
+    "Carnation",
+    "Peony",
+    "Peonies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cherry blossom",
+   "aliases": [
+    "Cherry blossoms",
+    "Sakura",
+    "Blossom",
+    "Blossoms",
+    "Pink blossom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbie",
+   "aliases": [
+    "Barbie doll",
+    "Barbie's car",
+    "Barbie Dreamhouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tongue",
+   "aliases": [
+    "Tongues",
+    "Gums"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pink Panther",
+   "tier": 1
+  },
+  {
+   "answer": "Prawn",
+   "aliases": [
+    "Prawns",
+    "Shrimp",
+    "Cooked prawns",
+    "Salmon",
+    "Smoked salmon",
+    "Lobster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ham",
+   "aliases": [
+    "Bacon",
+    "Pork",
+    "Salami",
+    "Devon",
+    "Fritz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "aliases": [
+    "Watermelon flesh",
+    "Inside of a watermelon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon fruit",
+   "aliases": [
+    "Pink grapefruit",
+    "Guava",
+    "Lychee",
+    "Pink Lady apple",
+    "Pink lady",
+    "Rhubarb",
+    "Raspberry",
+    "Raspberries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strawberry ice cream",
+   "aliases": [
+    "Pink ice cream",
+    "Neapolitan",
+    "Strawberry yoghurt",
+    "Pink yoghurt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iced donut",
+   "aliases": [
+    "Pink donut",
+    "Pink doughnut",
+    "Iced doughnut",
+    "Pink iced bun",
+    "Iced bun",
+    "Cupcake",
+    "Pink cupcake",
+    "Pink icing",
+    "Icing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marshmallow",
+   "aliases": [
+    "Marshmallows",
+    "Pink marshmallows",
+    "Musk sticks",
+    "Musk stick",
+    "Pink lollies",
+    "Turkish delight",
+    "Fairy bread sprinkles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "Raspberry lamington",
+    "Pink lamington",
+    "Pink coconut ice",
+    "Coconut ice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink lemonade",
+   "aliases": [
+    "Lemonade",
+    "Rose wine",
+    "Raspberry cordial",
+    "Pink cordial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galah",
+   "aliases": [
+    "Galahs",
+    "Pink cockatoo",
+    "Major Mitchell's cockatoo",
+    "Major Mitchell cockatoo",
+    "Roseate spoonbill",
+    "Spoonbill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Axolotl",
+   "aliases": [
+    "Axolotls",
+    "Axalotl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink dolphin",
+   "aliases": [
+    "River dolphin",
+    "Amazon river dolphin",
+    "Pink river dolphin",
+    "Boto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Worms",
+    "Earthworm",
+    "Earthworms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby mouse",
+   "aliases": [
+    "Baby mice",
+    "Pinkie",
+    "Pinkies",
+    "Newborn mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Naked mole rat",
+   "aliases": [
+    "Mole rat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink salmon",
+   "aliases": [
+    "Pink fish",
+    "Pink snapper",
+    "Snapper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Pink coral",
+    "Sea anemone",
+    "Anemone",
+    "Starfish",
+    "Sea star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Sunrise",
+    "Pink sky",
+    "Dawn",
+    "Pink clouds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lips",
+   "aliases": [
+    "Lip",
+    "Lipstick",
+    "Lip gloss",
+    "Blush",
+    "Blusher",
+    "Makeup",
+    "Nail polish",
+    "Pink nails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheeks",
+   "aliases": [
+    "Rosy cheeks",
+    "Blushing",
+    "Pink cheeks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ballet shoes",
+   "aliases": [
+    "Ballet slippers",
+    "Tutu",
+    "Ballerina",
+    "Leotard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tooth brush",
+   "aliases": [
+    "Pink toothbrush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eraser",
+   "aliases": [
+    "Rubber",
+    "Pink eraser",
+    "Pink rubber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "aliases": [
+    "Pink highlighter",
+    "Pink texta",
+    "Pink crayon",
+    "Pink pen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piggy bank",
+   "aliases": [
+    "Money box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dress",
+   "aliases": [
+    "Pink dress",
+    "Tutu dress",
+    "Princess dress",
+    "Fairy dress",
+    "Pink tutu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hello Kitty",
+   "tier": 2
+  },
+  {
+   "answer": "My Little Pony",
+   "tier": 2
+  },
+  {
+   "answer": "Pinkie Pie",
+   "tier": 2,
+   "aliases": [
+    "Pinky Pie"
+   ]
+  },
+  {
+   "answer": "Princess Peach",
+   "tier": 2,
+   "aliases": [
+    "Peach"
+   ]
+  },
+  {
+   "answer": "Kirby",
+   "tier": 2
+  },
+  {
+   "answer": "Jigglypuff",
+   "tier": 2
+  },
+  {
+   "answer": "Patrick",
+   "tier": 2,
+   "aliases": [
+    "Patrick Star"
+   ]
+  },
+  {
+   "answer": "Strawberry Shortcake",
+   "tier": 2
+  },
+  {
+   "answer": "Miss Piggy",
+   "tier": 2
+  },
+  {
+   "answer": "Pink ribbon",
+   "aliases": [
+    "Ribbon",
+    "Bow",
+    "Hair bow",
+    "Hair clip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble bath",
+   "aliases": [
+    "Pink soap",
+    "Soap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink Floyd",
+   "aliases": [
+    "P!nk",
+    "Pink",
+    "Pink the singer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Newborn",
+    "Baby girl",
+    "Baby shower",
+    "Gender reveal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink lake",
+   "aliases": [
+    "Lake Hillier",
+    "Hutt Lagoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salmon sushi",
+   "aliases": [
+    "Pickled ginger",
+    "Sushi ginger",
+    "Gari",
+    "Beetroot dip",
+    "Taramasalata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink sand",
+   "aliases": [
+    "Pink beach",
+    "Pink Sands Beach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teddy",
+   "aliases": [
+    "Pink teddy",
+    "Pink bunny",
+    "Pink unicorn",
+    "Unicorn",
+    "Unicorns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valentine's Day",
+   "aliases": [
+    "Valentine",
+    "Valentine card",
+    "Love heart",
+    "Heart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig's nose",
+   "aliases": [
+    "Snout",
+    "Pig snout"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink pyjamas",
+   "aliases": [
+    "Pink slippers",
+    "Pink fluffy slippers",
+    "Onesie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink Ladies",
+   "aliases": [
+    "Grease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hibiscus",
+   "aliases": [
+    "Bougainvillea",
+    "Azalea",
+    "Camellia",
+    "Fuchsia",
+    "Magnolia",
+    "Orchid",
+    "Lotus",
+    "Waterlily",
+    "Pink lily",
+    "Sweet pea",
+    "Dahlia",
+    "Cosmos",
+    "Hydrangea",
+    "Geranium",
+    "Petunia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rose quartz",
+   "aliases": [
+    "Pink diamond",
+    "Pink sapphire",
+    "Tourmaline",
+    "Pink tourmaline",
+    "Morganite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink slime",
+   "aliases": [
+    "Pink Play-Doh",
+    "Pink playdough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooked crab",
+   "aliases": [
+    "Crab",
+    "Crabs",
+    "Cooked crayfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink fairy armadillo",
+   "tier": 3
+  },
+  {
+   "answer": "Pink katydid",
+   "tier": 3
+  },
+  {
+   "answer": "Orchid mantis",
+   "tier": 3
+  },
+  {
+   "answer": "Pink grasshopper",
+   "tier": 3
+  },
+  {
+   "answer": "Rosy maple moth",
+   "tier": 3
+  },
+  {
+   "answer": "Pink robin",
+   "tier": 3
+  },
+  {
+   "answer": "Pink pigeon",
+   "tier": 3
+  },
+  {
+   "answer": "Pink-eared duck",
+   "tier": 3
+  },
+  {
+   "answer": "Rose-breasted cockatoo",
+   "tier": 3
+  },
+  {
+   "answer": "Roseate tern",
+   "tier": 3
+  },
+  {
+   "answer": "Himalayan salt",
+   "tier": 3,
+   "aliases": [
+    "Pink salt",
+    "Himalayan pink salt"
+   ]
+  },
+  {
+   "answer": "Sakura mochi",
+   "tier": 3
+  },
+  {
+   "answer": "Rose water",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Turkish delight",
+   "tier": 3
+  },
+  {
+   "answer": "Raspberry coulis",
+   "tier": 3
+  },
+  {
+   "answer": "Pink peppercorns",
+   "tier": 3
+  },
+  {
+   "answer": "Argyle pink diamond",
+   "tier": 3,
+   "aliases": [
+    "Argyle diamond"
+   ]
+  },
+  {
+   "answer": "Pink Star diamond",
+   "tier": 3
+  },
+  {
+   "answer": "Ruby chocolate",
+   "tier": 3
+  },
+  {
+   "answer": "Pink champagne",
+   "tier": 3
+  },
+  {
+   "answer": "Rhubarb crumble",
+   "tier": 3
+  },
+  {
+   "answer": "Flamingo flower",
+   "tier": 3,
+   "aliases": [
+    "Anthurium"
+   ]
+  },
+  {
+   "answer": "Pink heath",
+   "tier": 3
+  },
+  {
+   "answer": "Boronia",
+   "tier": 3
+  },
+  {
+   "answer": "Pink rock orchid",
+   "tier": 3
+  },
+  {
+   "answer": "Pink trigger plant",
+   "tier": 3
+  },
+  {
+   "answer": "Dunaliella salina",
+   "aliases": [
+    "Dunaliella"
+   ],
+   "tier": 6,
+   "lore": "A tiny salt-loving alga that makes some Australian lakes bubblegum pink. It is farmed for beta-carotene, the colour in carrots."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Red",
+   "aliases": [
+    "Purple",
+    "Pink colour",
+    "Colour",
+    "Magenta"
+   ],
+   "reason": "Name a thing, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

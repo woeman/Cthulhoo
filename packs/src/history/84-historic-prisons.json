@@ -1,0 +1,997 @@
+{
+ "id": "history-historic-prisons",
+ "text": "Name a famous prison or jail.",
+ "category": "history",
+ "flavor": "High walls, iron doors, a long count every night. Some cells were built below the tideline.",
+ "rules": "Any real, named prison, jail, gaol or penal colony, past or present, anywhere in the world.",
+ "answers": [
+  {
+   "answer": "Alcatraz",
+   "aliases": [
+    "The Rock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Port Arthur",
+   "aliases": [
+    "Port Arthur Historic Site"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Robben Island",
+   "tier": 1
+  },
+  {
+   "answer": "Tower of London",
+   "aliases": [
+    "The Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bastille",
+   "tier": 1
+  },
+  {
+   "answer": "Guantanamo Bay",
+   "aliases": [
+    "Guantánamo",
+    "Gitmo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Long Bay",
+   "aliases": [
+    "Long Bay Correctional Centre",
+    "Long Bay Gaol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pentridge",
+   "aliases": [
+    "Pentridge Prison"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sing Sing",
+   "tier": 1
+  },
+  {
+   "answer": "Fremantle Prison",
+   "aliases": [
+    "Fremantle Gaol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rikers Island",
+   "aliases": [
+    "Rikers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "San Quentin",
+   "tier": 2
+  },
+  {
+   "answer": "Folsom",
+   "aliases": [
+    "Folsom Prison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leavenworth",
+   "tier": 2
+  },
+  {
+   "answer": "Attica",
+   "tier": 2
+  },
+  {
+   "answer": "Eastern State Penitentiary",
+   "aliases": [
+    "Eastern State"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angola",
+   "aliases": [
+    "Louisiana State Penitentiary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ADX Florence",
+   "aliases": [
+    "Supermax",
+    "ADX"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ohio State Reformatory",
+   "aliases": [
+    "Mansfield Reformatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devil's Island",
+   "aliases": [
+    "Île du Diable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Château d'If",
+   "tier": 2
+  },
+  {
+   "answer": "Newgate",
+   "aliases": [
+    "Newgate Prison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fleet Prison",
+   "aliases": [
+    "The Fleet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marshalsea",
+   "tier": 2
+  },
+  {
+   "answer": "Clink",
+   "tier": 2
+  },
+  {
+   "answer": "Wormwood Scrubs",
+   "aliases": [
+    "The Scrubs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pentonville",
+   "tier": 2
+  },
+  {
+   "answer": "Holloway",
+   "aliases": [
+    "Holloway Prison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strangeways",
+   "aliases": [
+    "HMP Manchester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dartmoor",
+   "aliases": [
+    "Dartmoor Prison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belmarsh",
+   "tier": 2
+  },
+  {
+   "answer": "Brixton Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Wandsworth",
+   "tier": 3
+  },
+  {
+   "answer": "Barlinnie",
+   "aliases": [
+    "Bar-L"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kilmainham Gaol",
+   "aliases": [
+    "Kilmainham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maze Prison",
+   "aliases": [
+    "Long Kesh",
+    "The Maze",
+    "H-Blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crumlin Road Gaol",
+   "aliases": [
+    "Crumlin Road"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spandau Prison",
+   "aliases": [
+    "Spandau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colditz",
+   "tier": 2
+  },
+  {
+   "answer": "Lubyanka",
+   "tier": 2
+  },
+  {
+   "answer": "Butyrka",
+   "tier": 3
+  },
+  {
+   "answer": "Black Dolphin",
+   "tier": 3
+  },
+  {
+   "answer": "Hỏa Lò",
+   "aliases": [
+    "Hanoi Hilton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Changi",
+   "aliases": [
+    "Changi Prison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abu Ghraib",
+   "tier": 2
+  },
+  {
+   "answer": "Evin",
+   "aliases": [
+    "Evin Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Insein Prison",
+   "aliases": [
+    "Insein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuol Sleng",
+   "aliases": [
+    "S-21"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bang Kwang",
+   "aliases": [
+    "Bangkok Hilton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kerobokan",
+   "aliases": [
+    "Hotel K"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carandiru",
+   "tier": 3
+  },
+  {
+   "answer": "Lecumberri",
+   "aliases": [
+    "Black Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hyde Park Barracks",
+   "tier": 2
+  },
+  {
+   "answer": "Old Melbourne Gaol",
+   "aliases": [
+    "Melbourne Gaol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boggo Road",
+   "aliases": [
+    "Boggo Road Gaol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parramatta Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Darlinghurst Gaol",
+   "aliases": [
+    "National Art School"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maitland Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Goulburn",
+   "aliases": [
+    "Goulburn Supermax",
+    "Goulburn Correctional Centre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silverwater",
+   "tier": 3
+  },
+  {
+   "answer": "Grafton Gaol",
+   "aliases": [
+    "Grafton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Berrima Gaol",
+   "aliases": [
+    "Berrima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bathurst Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Trial Bay Gaol",
+   "aliases": [
+    "Trial Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockatoo Island",
+   "tier": 3
+  },
+  {
+   "answer": "Norfolk Island",
+   "aliases": [
+    "Kingston"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Island",
+   "aliases": [
+    "Macquarie Harbour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maria Island",
+   "aliases": [
+    "Darlington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cascades Female Factory",
+   "aliases": [
+    "Female Factory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rottnest",
+   "aliases": [
+    "Quod",
+    "Wadjemup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Gaol",
+   "aliases": [
+    "Old Adelaide Gaol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yatala",
+   "aliases": [
+    "Yatala Labour Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fannie Bay Gaol",
+   "aliases": [
+    "Fannie Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barwon",
+   "aliases": [
+    "Barwon Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HM Prison Risdon",
+   "aliases": [
+    "Risdon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Helena Island",
+   "aliases": [
+    "St Helena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountjoy",
+   "aliases": [
+    "Mountjoy Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spike Island",
+   "tier": 3
+  },
+  {
+   "answer": "Peterhead",
+   "aliases": [
+    "Peterhead Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inveraray Jail",
+   "tier": 3
+  },
+  {
+   "answer": "Lancaster Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Bodmin Jail",
+   "aliases": [
+    "Bodmin Gaol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shrewsbury Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Reading Gaol",
+   "aliases": [
+    "Reading Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Millbank",
+   "aliases": [
+    "Millbank Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prison hulks",
+   "aliases": [
+    "Hulks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conciergerie",
+   "tier": 3
+  },
+  {
+   "answer": "La Santé",
+   "tier": 3
+  },
+  {
+   "answer": "Fresnes",
+   "tier": 3
+  },
+  {
+   "answer": "Mamertine Prison",
+   "aliases": [
+    "Mamertine",
+    "Tullianum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regina Coeli",
+   "tier": 3
+  },
+  {
+   "answer": "Poggioreale",
+   "tier": 3
+  },
+  {
+   "answer": "Asinara",
+   "tier": 3
+  },
+  {
+   "answer": "Piombi",
+   "aliases": [
+    "The Leads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moabit",
+   "tier": 3
+  },
+  {
+   "answer": "Stammheim",
+   "tier": 3
+  },
+  {
+   "answer": "Hohenschönhausen",
+   "tier": 3
+  },
+  {
+   "answer": "Plötzensee",
+   "tier": 3
+  },
+  {
+   "answer": "Landsberg",
+   "aliases": [
+    "Landsberg Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pawiak",
+   "tier": 3
+  },
+  {
+   "answer": "Peter and Paul Fortress",
+   "aliases": [
+    "Trubetskoy Bastion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kresty",
+   "tier": 3
+  },
+  {
+   "answer": "Shlisselburg",
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir Central",
+   "tier": 3
+  },
+  {
+   "answer": "Solovki",
+   "aliases": [
+    "Solovetsky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "İmralı",
+   "tier": 3
+  },
+  {
+   "answer": "Yedikule",
+   "aliases": [
+    "Yedikule Fortress"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silivri",
+   "tier": 3
+  },
+  {
+   "answer": "Halden",
+   "aliases": [
+    "Halden Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bastøy",
+   "tier": 3
+  },
+  {
+   "answer": "Pollsmoor",
+   "tier": 3
+  },
+  {
+   "answer": "Constitution Hill",
+   "aliases": [
+    "Old Fort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kamiti",
+   "tier": 3
+  },
+  {
+   "answer": "Fuchu Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Abashiri Prison",
+   "aliases": [
+    "Abashiri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugamo",
+   "aliases": [
+    "Sugamo Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qincheng",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Cellular Jail",
+   "aliases": [
+    "Kala Pani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tihar",
+   "aliases": [
+    "Tihar Jail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yerwada",
+   "aliases": [
+    "Yerawada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mandalay Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Côn Sơn",
+   "aliases": [
+    "Con Dao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Okalla",
+   "tier": 3
+  },
+  {
+   "answer": "Kingston Penitentiary",
+   "tier": 3
+  },
+  {
+   "answer": "Libertad Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Islas Marías",
+   "tier": 3
+  },
+  {
+   "answer": "Presidio Modelo",
+   "tier": 3
+  },
+  {
+   "answer": "La Cabaña",
+   "tier": 3
+  },
+  {
+   "answer": "Tacumbú",
+   "tier": 3
+  },
+  {
+   "answer": "Ushuaia Prison",
+   "aliases": [
+    "Prison of the End of the World"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tadmor",
+   "aliases": [
+    "Palmyra Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sednaya",
+   "aliases": [
+    "Saydnaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camp X-Ray",
+   "tier": 3
+  },
+  {
+   "answer": "Bagram",
+   "aliases": [
+    "Bagram prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Auburn",
+   "aliases": [
+    "Auburn Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dannemora",
+   "aliases": [
+    "Clinton Correctional"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joliet",
+   "aliases": [
+    "Joliet Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cook County Jail",
+   "tier": 3
+  },
+  {
+   "answer": "Tombs",
+   "tier": 3
+  },
+  {
+   "answer": "Yuma Territorial Prison",
+   "aliases": [
+    "Yuma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Idaho Penitentiary",
+   "tier": 3
+  },
+  {
+   "answer": "Missouri State Penitentiary",
+   "tier": 3
+  },
+  {
+   "answer": "Huntsville Unit",
+   "aliases": [
+    "Walls Unit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parchman",
+   "aliases": [
+    "Parchman Farm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pelican Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Marion",
+   "aliases": [
+    "USP Marion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "McNeil Island",
+   "tier": 3
+  },
+  {
+   "answer": "Terminal Island",
+   "tier": 3
+  },
+  {
+   "answer": "Andersonville",
+   "tier": 3
+  },
+  {
+   "answer": "Libby Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Fort Jefferson",
+   "aliases": [
+    "Dry Tortugas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fort Delaware",
+   "tier": 3
+  },
+  {
+   "answer": "Old Dubbo Gaol",
+   "aliases": [
+    "Dubbo Gaol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moreton Bay penal settlement",
+   "aliases": [
+    "Moreton Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coal River",
+   "aliases": [
+    "Newcastle penal settlement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Puer",
+   "tier": 3
+  },
+  {
+   "answer": "Ross Female Factory",
+   "tier": 3
+  },
+  {
+   "answer": "Beechworth Gaol",
+   "aliases": [
+    "Beechworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geelong Gaol",
+   "aliases": [
+    "Old Geelong Gaol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mount Gambier Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Roebourne Gaol",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Eden",
+   "aliases": [
+    "Mount Eden Prison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paremoremo",
+   "tier": 3
+  },
+  {
+   "answer": "Napier Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Dunedin Prison",
+   "tier": 3
+  },
+  {
+   "answer": "Château de Joux",
+   "aliases": [
+    "Fort de Joux"
+   ],
+   "tier": 6,
+   "lore": "A mountain fortress in eastern France where the Haitian revolutionary leader Toussaint Louverture was held in a cold cell until his death in 1803."
+  },
+  {
+   "answer": "Hulk Success",
+   "aliases": [
+    "Success"
+   ],
+   "tier": 6,
+   "lore": "An old ship used as a prison hulk in Victoria, later toured overseas as a convict ship show. It burned in Lake Erie in 1946."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Prison",
+   "aliases": [
+    "Jail",
+    "Gaol",
+    "Penitentiary",
+    "Cell",
+    "Dungeon",
+    "Convict",
+    "Police station"
+   ],
+   "reason": "Which prison? The deep wants a name."
+  },
+  {
+   "answer": "Shawshank",
+   "aliases": [
+    "Azkaban",
+    "Arkham Asylum",
+    "Arkham",
+    "Litchfield",
+    "Wentworth",
+    "Fox River",
+    "Slade Prison"
+   ],
+   "reason": "A prison from a film, show or book. Which real one?"
+  }
+ ],
+ "section": "World"
+}

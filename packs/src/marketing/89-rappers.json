@@ -1,0 +1,1067 @@
+{
+ "id": "marketing-rappers",
+ "text": "Name a rapper.",
+ "category": "culture",
+ "flavor": "A beat drops in the dark and someone starts to rhyme. The deep keeps time with the swell.",
+ "rules": "Any rapper or MC, by stage name or real name. Hip-hop groups count too.",
+ "answers": [
+  {
+   "answer": "Eminem",
+   "aliases": [
+    "Slim Shady",
+    "Marshall Mathers",
+    "Eminen",
+    "Emenem"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drake",
+   "aliases": [
+    "Drizzy",
+    "Aubrey Graham"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jay-Z",
+   "aliases": [
+    "Hova",
+    "Shawn Carter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kanye West",
+   "aliases": [
+    "Kanye",
+    "Ye"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snoop Dogg",
+   "aliases": [
+    "Snoop Dog",
+    "Snoop",
+    "Snoop Doggy Dogg",
+    "Snoop Lion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tupac",
+   "aliases": [
+    "2Pac",
+    "Tupac Shakur",
+    "Pac"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Notorious B.I.G.",
+   "aliases": [
+    "Biggie",
+    "Biggie Smalls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kendrick Lamar",
+   "aliases": [
+    "Kendrick",
+    "K Dot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nicki Minaj",
+   "aliases": [
+    "Nikki Minaj",
+    "Nicki Minage"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "50 Cent",
+   "aliases": [
+    "Fifty Cent",
+    "Fiddy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dr. Dre",
+   "aliases": [
+    "Dre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice Cube",
+   "tier": 2
+  },
+  {
+   "answer": "Ice-T",
+   "tier": 2
+  },
+  {
+   "answer": "Lil Wayne",
+   "aliases": [
+    "Weezy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Travis Scott",
+   "tier": 2
+  },
+  {
+   "answer": "Post Malone",
+   "aliases": [
+    "Posty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cardi B",
+   "tier": 2
+  },
+  {
+   "answer": "Megan Thee Stallion",
+   "aliases": [
+    "Megan the Stallion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Missy Elliott",
+   "aliases": [
+    "Missy Elliot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lauryn Hill",
+   "aliases": [
+    "Ms. Lauryn Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Latifah",
+   "tier": 2
+  },
+  {
+   "answer": "Will Smith",
+   "aliases": [
+    "The Fresh Prince"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MC Hammer",
+   "aliases": [
+    "Hammer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanilla Ice",
+   "tier": 2
+  },
+  {
+   "answer": "LL Cool J",
+   "tier": 2
+  },
+  {
+   "answer": "Busta Rhymes",
+   "tier": 2
+  },
+  {
+   "answer": "Nas",
+   "tier": 2
+  },
+  {
+   "answer": "Ludacris",
+   "tier": 2
+  },
+  {
+   "answer": "Pitbull",
+   "aliases": [
+    "Mr. Worldwide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flo Rida",
+   "tier": 2
+  },
+  {
+   "answer": "Lil Nas X",
+   "tier": 2
+  },
+  {
+   "answer": "Iggy Azalea",
+   "tier": 2
+  },
+  {
+   "answer": "Macklemore",
+   "tier": 2
+  },
+  {
+   "answer": "Childish Gambino",
+   "aliases": [
+    "Donald Glover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J. Cole",
+   "tier": 2
+  },
+  {
+   "answer": "Tyler, the Creator",
+   "tier": 2
+  },
+  {
+   "answer": "A$AP Rocky",
+   "aliases": [
+    "ASAP Rocky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doja Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Lizzo",
+   "tier": 2
+  },
+  {
+   "answer": "Kid Cudi",
+   "tier": 2
+  },
+  {
+   "answer": "Wiz Khalifa",
+   "tier": 2
+  },
+  {
+   "answer": "Pharrell Williams",
+   "aliases": [
+    "Pharrell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Run-DMC",
+   "tier": 2
+  },
+  {
+   "answer": "Beastie Boys",
+   "tier": 2
+  },
+  {
+   "answer": "Public Enemy",
+   "tier": 2
+  },
+  {
+   "answer": "N.W.A",
+   "tier": 2
+  },
+  {
+   "answer": "Wu-Tang Clan",
+   "aliases": [
+    "Wu-Tang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Outkast",
+   "tier": 2
+  },
+  {
+   "answer": "The Fugees",
+   "tier": 2
+  },
+  {
+   "answer": "Black Eyed Peas",
+   "aliases": [
+    "will.i.am"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salt-N-Pepa",
+   "aliases": [
+    "Salt and Pepa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hilltop Hoods",
+   "tier": 2
+  },
+  {
+   "answer": "Bliss n Eso",
+   "aliases": [
+    "Bliss and Eso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kid Laroi",
+   "tier": 2
+  },
+  {
+   "answer": "Stormzy",
+   "tier": 2
+  },
+  {
+   "answer": "Dizzee Rascal",
+   "tier": 3
+  },
+  {
+   "answer": "Tinie Tempah",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Kim",
+   "tier": 3
+  },
+  {
+   "answer": "Coolio",
+   "tier": 2
+  },
+  {
+   "answer": "Future",
+   "tier": 3
+  },
+  {
+   "answer": "21 Savage",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Uzi Vert",
+   "tier": 3
+  },
+  {
+   "answer": "Juice WRLD",
+   "aliases": [
+    "Juice World"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mac Miller",
+   "tier": 3
+  },
+  {
+   "answer": "Chance the Rapper",
+   "tier": 3
+  },
+  {
+   "answer": "Ice Spice",
+   "tier": 3
+  },
+  {
+   "answer": "Latto",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Baby",
+   "tier": 3
+  },
+  {
+   "answer": "DaBaby",
+   "tier": 3
+  },
+  {
+   "answer": "Rae Sremmurd",
+   "tier": 3
+  },
+  {
+   "answer": "Migos",
+   "tier": 3
+  },
+  {
+   "answer": "Offset",
+   "tier": 3
+  },
+  {
+   "answer": "Quavo",
+   "tier": 3
+  },
+  {
+   "answer": "Takeoff",
+   "tier": 3
+  },
+  {
+   "answer": "Gunna",
+   "tier": 3
+  },
+  {
+   "answer": "Young Thug",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Yachty",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Harlow",
+   "tier": 3
+  },
+  {
+   "answer": "Polo G",
+   "tier": 3
+  },
+  {
+   "answer": "Roddy Ricch",
+   "tier": 3
+  },
+  {
+   "answer": "Pop Smoke",
+   "tier": 3
+  },
+  {
+   "answer": "Nipsey Hussle",
+   "tier": 3
+  },
+  {
+   "answer": "Big Sean",
+   "tier": 3
+  },
+  {
+   "answer": "T.I.",
+   "tier": 3
+  },
+  {
+   "answer": "Nelly",
+   "tier": 3
+  },
+  {
+   "answer": "Mos Def",
+   "aliases": [
+    "Yasiin Bey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Common",
+   "tier": 3
+  },
+  {
+   "answer": "Q-Tip",
+   "tier": 3
+  },
+  {
+   "answer": "A Tribe Called Quest",
+   "tier": 3
+  },
+  {
+   "answer": "De La Soul",
+   "tier": 3
+  },
+  {
+   "answer": "Rakim",
+   "aliases": [
+    "Eric B. & Rakim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KRS-One",
+   "tier": 3
+  },
+  {
+   "answer": "Grandmaster Flash",
+   "aliases": [
+    "Grandmaster Flash and the Furious Five"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugarhill Gang",
+   "tier": 3
+  },
+  {
+   "answer": "Kurtis Blow",
+   "tier": 4
+  },
+  {
+   "answer": "Slick Rick",
+   "tier": 3
+  },
+  {
+   "answer": "Big Daddy Kane",
+   "tier": 3
+  },
+  {
+   "answer": "Method Man",
+   "tier": 3
+  },
+  {
+   "answer": "Ghostface Killah",
+   "tier": 3
+  },
+  {
+   "answer": "RZA",
+   "tier": 3
+  },
+  {
+   "answer": "GZA",
+   "tier": 3
+  },
+  {
+   "answer": "Redman",
+   "tier": 3
+  },
+  {
+   "answer": "Xzibit",
+   "tier": 3
+  },
+  {
+   "answer": "Warren G",
+   "tier": 3
+  },
+  {
+   "answer": "Nate Dogg",
+   "tier": 3
+  },
+  {
+   "answer": "The Game",
+   "tier": 3
+  },
+  {
+   "answer": "Eve",
+   "tier": 3
+  },
+  {
+   "answer": "Foxy Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Jon",
+   "tier": 3
+  },
+  {
+   "answer": "Fat Joe",
+   "tier": 3
+  },
+  {
+   "answer": "Big Pun",
+   "aliases": [
+    "Big Punisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ja Rule",
+   "tier": 3
+  },
+  {
+   "answer": "DMX",
+   "tier": 3
+  },
+  {
+   "answer": "Mobb Deep",
+   "tier": 3
+  },
+  {
+   "answer": "Cypress Hill",
+   "tier": 3
+  },
+  {
+   "answer": "House of Pain",
+   "tier": 3
+  },
+  {
+   "answer": "Naughty by Nature",
+   "tier": 3
+  },
+  {
+   "answer": "Bone Thugs-n-Harmony",
+   "tier": 3
+  },
+  {
+   "answer": "Three 6 Mafia",
+   "tier": 3
+  },
+  {
+   "answer": "UGK",
+   "tier": 3
+  },
+  {
+   "answer": "Juvenile",
+   "tier": 3
+  },
+  {
+   "answer": "Master P",
+   "tier": 3
+  },
+  {
+   "answer": "Lil Dicky",
+   "tier": 3
+  },
+  {
+   "answer": "Logic",
+   "tier": 3
+  },
+  {
+   "answer": "Joey Bada$$",
+   "aliases": [
+    "Joey Badass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earl Sweatshirt",
+   "tier": 3
+  },
+  {
+   "answer": "Danny Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Run the Jewels",
+   "tier": 3
+  },
+  {
+   "answer": "Killer Mike",
+   "tier": 3
+  },
+  {
+   "answer": "El-P",
+   "tier": 3
+  },
+  {
+   "answer": "MF DOOM",
+   "aliases": [
+    "Doom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madlib",
+   "tier": 3
+  },
+  {
+   "answer": "Aesop Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Atmosphere",
+   "tier": 3
+  },
+  {
+   "answer": "Lupe Fiasco",
+   "tier": 3
+  },
+  {
+   "answer": "Kid Ink",
+   "tier": 3
+  },
+  {
+   "answer": "Tyga",
+   "tier": 3
+  },
+  {
+   "answer": "YG",
+   "tier": 3
+  },
+  {
+   "answer": "Schoolboy Q",
+   "tier": 3
+  },
+  {
+   "answer": "Vince Staples",
+   "tier": 3
+  },
+  {
+   "answer": "Denzel Curry",
+   "tier": 3
+  },
+  {
+   "answer": "JID",
+   "tier": 3
+  },
+  {
+   "answer": "Metro Boomin",
+   "tier": 3
+  },
+  {
+   "answer": "Central Cee",
+   "tier": 3
+  },
+  {
+   "answer": "Dave",
+   "tier": 3
+  },
+  {
+   "answer": "Skepta",
+   "tier": 3
+  },
+  {
+   "answer": "Little Simz",
+   "tier": 3
+  },
+  {
+   "answer": "Kano",
+   "tier": 3
+  },
+  {
+   "answer": "Wiley",
+   "tier": 3
+  },
+  {
+   "answer": "Giggs",
+   "tier": 3
+  },
+  {
+   "answer": "AJ Tracey",
+   "tier": 3
+  },
+  {
+   "answer": "Aitch",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Leshurr",
+   "tier": 3
+  },
+  {
+   "answer": "Ms. Dynamite",
+   "tier": 3
+  },
+  {
+   "answer": "The Streets",
+   "aliases": [
+    "Mike Skinner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Professor Green",
+   "tier": 3
+  },
+  {
+   "answer": "Example",
+   "tier": 3
+  },
+  {
+   "answer": "Plan B",
+   "tier": 3
+  },
+  {
+   "answer": "Sean Paul",
+   "tier": 3
+  },
+  {
+   "answer": "Shaggy",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Bunny",
+   "tier": 3
+  },
+  {
+   "answer": "Daddy Yankee",
+   "tier": 3
+  },
+  {
+   "answer": "J Balvin",
+   "tier": 3
+  },
+  {
+   "answer": "Anuel AA",
+   "tier": 3
+  },
+  {
+   "answer": "MC Solaar",
+   "tier": 3
+  },
+  {
+   "answer": "Stromae",
+   "tier": 3
+  },
+  {
+   "answer": "IAM",
+   "tier": 3
+  },
+  {
+   "answer": "Booba",
+   "tier": 3
+  },
+  {
+   "answer": "PNL",
+   "tier": 3
+  },
+  {
+   "answer": "Sido",
+   "tier": 3
+  },
+  {
+   "answer": "Bushido",
+   "tier": 3
+  },
+  {
+   "answer": "Falco",
+   "tier": 3
+  },
+  {
+   "answer": "RM",
+   "tier": 3
+  },
+  {
+   "answer": "Suga",
+   "aliases": [
+    "Agust D"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "J-Hope",
+   "tier": 3
+  },
+  {
+   "answer": "CL",
+   "tier": 3
+  },
+  {
+   "answer": "Psy",
+   "tier": 3
+  },
+  {
+   "answer": "Briggs",
+   "aliases": [
+    "Adam Briggs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baker Boy",
+   "tier": 3
+  },
+  {
+   "answer": "360",
+   "aliases": [
+    "Three Sixty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Illy",
+   "tier": 3
+  },
+  {
+   "answer": "Seth Sentry",
+   "tier": 3
+  },
+  {
+   "answer": "Allday",
+   "tier": 3
+  },
+  {
+   "answer": "Kerser",
+   "tier": 3
+  },
+  {
+   "answer": "Tkay Maidza",
+   "tier": 3
+  },
+  {
+   "answer": "ONEFOUR",
+   "tier": 3
+  },
+  {
+   "answer": "Chillinit",
+   "tier": 3
+  },
+  {
+   "answer": "Thundamentals",
+   "tier": 3
+  },
+  {
+   "answer": "Horrorshow",
+   "tier": 3
+  },
+  {
+   "answer": "Drapht",
+   "tier": 3
+  },
+  {
+   "answer": "Pez",
+   "tier": 4
+  },
+  {
+   "answer": "Urthboy",
+   "tier": 3
+  },
+  {
+   "answer": "The Herd",
+   "tier": 4
+  },
+  {
+   "answer": "Spit Syndicate",
+   "tier": 4
+  },
+  {
+   "answer": "Koolism",
+   "tier": 4
+  },
+  {
+   "answer": "Def Wish Cast",
+   "tier": 4
+  },
+  {
+   "answer": "Downsyde",
+   "tier": 4
+  },
+  {
+   "answer": "Muph 3 Muph & Plutonic Plutonic",
+   "aliases": [
+    "Muph and Plutonic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Remi",
+   "tier": 3
+  },
+  {
+   "answer": "Sampa the Great",
+   "tier": 3
+  },
+  {
+   "answer": "Genesis Owusu",
+   "tier": 3
+  },
+  {
+   "answer": "Barkaa",
+   "tier": 3
+  },
+  {
+   "answer": "Kobie Dee",
+   "tier": 3
+  },
+  {
+   "answer": "Hau Latukefu",
+   "aliases": [
+    "Hau"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Joelistics",
+   "tier": 4
+  },
+  {
+   "answer": "Phrase",
+   "tier": 4
+  },
+  {
+   "answer": "Tuka",
+   "tier": 3
+  },
+  {
+   "answer": "Suffa",
+   "tier": 3
+  },
+  {
+   "answer": "MC Pressure",
+   "aliases": [
+    "Pressure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mantra",
+   "tier": 4
+  },
+  {
+   "answer": "L-FRESH the LION",
+   "aliases": [
+    "L-Fresh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivan Ooze",
+   "tier": 4
+  },
+  {
+   "answer": "Tasman Keith",
+   "tier": 3
+  },
+  {
+   "answer": "Nooky",
+   "tier": 3
+  },
+  {
+   "answer": "Dallas Woods",
+   "tier": 3
+  },
+  {
+   "answer": "Jesswar",
+   "tier": 3
+  },
+  {
+   "answer": "Masked Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Lisi",
+   "tier": 3
+  },
+  {
+   "answer": "Hooligan Hefs",
+   "tier": 4
+  },
+  {
+   "answer": "Manu Crook$",
+   "aliases": [
+    "Manu Crooks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Youngn Lipz",
+   "tier": 4
+  },
+  {
+   "answer": "Kid Mac",
+   "tier": 4
+  },
+  {
+   "answer": "Coke La Rock",
+   "tier": 6,
+   "lore": "Often called hip-hop's first MC, he rhymed over DJ Kool Herc's breaks at a Bronx party in August 1973."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rap",
+   "aliases": [
+    "Rapper",
+    "MC",
+    "DJ",
+    "Hip hop",
+    "Beatboxer"
+   ],
+   "reason": "Which rapper? The deep wants a name."
+  },
+  {
+   "answer": "Justin Bieber",
+   "aliases": [
+    "Ed Sheeran",
+    "Taylor Swift",
+    "Rihanna",
+    "Beyoncé"
+   ],
+   "reason": "A pop singer, not a rapper."
+  }
+ ],
+ "section": "Brands"
+}

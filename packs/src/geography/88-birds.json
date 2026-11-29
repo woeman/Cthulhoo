@@ -1,0 +1,4219 @@
+{
+ "id": "geography-birds",
+ "text": "Name a bird.",
+ "category": "nature",
+ "flavor": "They were dinosaurs once. On the wire outside your window, some of them still remember.",
+ "rules": "Any kind of bird, wild or tame, by its everyday name or its species. Birds from fiction don't count.",
+ "answers": [
+  {
+   "answer": "Robin",
+   "aliases": [
+    "Robins",
+    "Robin redbreast",
+    "European robin",
+    "American robin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sparrow",
+   "aliases": [
+    "Sparrows",
+    "House sparrow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eagle",
+   "aliases": [
+    "Eagles",
+    "Bald eagle",
+    "Golden eagle",
+    "Wedge-tailed eagle",
+    "Wedgie",
+    "Aquila",
+    "American Eagle",
+    "American Bald Eagle",
+    "Haliaeetus leucocephalus",
+    "Berkut",
+    "Aquila chrysaetos",
+    "Eaglehawk",
+    "Wedge-tail",
+    "Aquila audax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Parrots",
+    "Polly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pigeon",
+   "aliases": [
+    "Pigeons",
+    "Dove",
+    "Doves",
+    "Rock dove",
+    "Rock pigeon",
+    "Turtle dove",
+    "Wood pigeon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Barn owl",
+    "Snowy owl",
+    "Tawny owl",
+    "Hoot owl",
+    "Ullu",
+    "Strigiformes",
+    "Strigidae",
+    "Strigid",
+    "Western Barn Owl",
+    "American Barn Owl",
+    "Common Barn Owl",
+    "Tyto",
+    "White owl",
+    "Australian barn owl",
+    "Tyto alba",
+    "Tytonidae",
+    "Tytonid",
+    "Brown Owl",
+    "Strix aluco",
+    "Arctic Owl",
+    "Bubo scandiacus",
+    "Nyctea scandiaca",
+    "Snowy",
+    "Snow owl",
+    "Great Horned Owl",
+    "Tiger Owl",
+    "Horned owl",
+    "Bubo virginianus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Emperor penguin",
+    "Little penguin",
+    "Fairy penguin",
+    "King penguin",
+    "Spheniscidae",
+    "Sphenisciformes",
+    "Penguin bird",
+    "Pengwen",
+    "Emperor",
+    "Aptenodytes forsteri",
+    "King",
+    "Aptenodytes patagonicus",
+    "Little Blue Penguin",
+    "Blue Penguin",
+    "Korora",
+    "Little blue",
+    "Eudyptula",
+    "Phillip Island penguin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crow",
+   "aliases": [
+    "Crows",
+    "Raven",
+    "Ravens",
+    "Rook",
+    "Jackdaw",
+    "Magpie",
+    "Magpies",
+    "Australian magpie",
+    "Currawong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks",
+    "Duckling",
+    "Mallard",
+    "Drake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swan",
+   "aliases": [
+    "Swans",
+    "Black swan",
+    "Mute swan",
+    "Cygnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seagull",
+   "aliases": [
+    "Gull",
+    "Gulls",
+    "Seagulls",
+    "Silver gull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Hen",
+    "Rooster",
+    "Cockerel",
+    "Chook",
+    "Chooks",
+    "Chickens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Laughing kookaburra",
+    "Kookaburras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Sulphur-crested cockatoo",
+    "Galah",
+    "Corella",
+    "Cocky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Budgie",
+   "aliases": [
+    "Budgerigar",
+    "Budgies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus",
+    "Dromaius",
+    "Dromaius novaehollandiae",
+    "Emu bird",
+    "Emoo",
+    "Emew",
+    "Eemu",
+    "Emue",
+    "Eemoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ostrich",
+   "aliases": [
+    "Ostriches",
+    "Common Ostrich",
+    "Struthio camelus",
+    "Struthio",
+    "African ostrich",
+    "Ostrich bird",
+    "Ostridge",
+    "Ostrige",
+    "Austrich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flamingo",
+   "aliases": [
+    "Flamingos",
+    "Flamingoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hummingbird",
+   "aliases": [
+    "Hummingbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peafowl",
+    "Peahen",
+    "Peacocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawk",
+   "aliases": [
+    "Hawks",
+    "Falcon",
+    "Falcons",
+    "Peregrine falcon",
+    "Kestrel",
+    "Chicken Hawk",
+    "Hen Hawk",
+    "Baaz",
+    "Baz",
+    "Accipitridae",
+    "Accipitrid",
+    "Accipitriformes",
+    "Tiercel",
+    "Tercel",
+    "Falco",
+    "Falconid",
+    "Falconidae",
+    "Falconiformes",
+    "Common Kestrel",
+    "Eurasian Kestrel",
+    "Windhover",
+    "Kestrel falcon",
+    "Kestrel hawk",
+    "Falco tinnunculus",
+    "Peregrine",
+    "Duck Hawk",
+    "Shaheen",
+    "Shaheen Falcon",
+    "Shahin",
+    "Black shaheen",
+    "Falco peregrinus",
+    "Paragon falcon",
+    "Peregrin",
+    "Perigrine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackbird",
+   "aliases": [
+    "Blackbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woodpecker",
+   "aliases": [
+    "Woodpeckers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Turkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goose",
+   "aliases": [
+    "Geese",
+    "Gander",
+    "Gosling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwi",
+   "aliases": [
+    "Kiwis",
+    "Kiwi bird",
+    "Apteryx",
+    "Keewee",
+    "Kiwee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelican",
+   "aliases": [
+    "Pelicans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lorikeet",
+   "aliases": [
+    "Rainbow lorikeet",
+    "Lorikeets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Starlings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canary",
+   "aliases": [
+    "Canaries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue jay",
+   "aliases": [
+    "Jay",
+    "Jays"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cardinal",
+   "aliases": [
+    "Northern cardinal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wren",
+   "aliases": [
+    "Wrens",
+    "Fairy-wren",
+    "Superb fairy-wren",
+    "Blue wren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Finch",
+   "aliases": [
+    "Finches",
+    "Goldfinch",
+    "Zebra finch",
+    "Chaffinch",
+    "Bullfinch",
+    "Greenfinch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swallow",
+   "aliases": [
+    "Swallows",
+    "Welcome swallow",
+    "Martin",
+    "House martin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swift",
+   "aliases": [
+    "Swifts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thrush",
+   "aliases": [
+    "Song thrush",
+    "Mistle thrush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heron",
+   "aliases": [
+    "Herons",
+    "Egret",
+    "Egrets",
+    "Grey heron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stork",
+   "aliases": [
+    "Storks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crane",
+   "aliases": [
+    "Cranes",
+    "Brolga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibis",
+   "aliases": [
+    "Bin chicken",
+    "Australian white ibis",
+    "Tip turkey",
+    "Ibises"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toucan",
+   "aliases": [
+    "Toucans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macaw",
+   "aliases": [
+    "Macaws"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockatiel",
+   "aliases": [
+    "Cockatiels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vulture",
+   "aliases": [
+    "Vultures",
+    "Condor",
+    "Buzzard",
+    "Gidh",
+    "Giddh",
+    "Vulcher",
+    "Vultcher",
+    "Condors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Albatrosses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puffin",
+   "aliases": [
+    "Puffins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingfisher",
+   "aliases": [
+    "Kingfishers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lyrebird",
+   "aliases": [
+    "Superb lyrebird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cassowary",
+   "aliases": [
+    "Cassowaries",
+    "Casuarius",
+    "Cassowary bird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pheasant",
+   "aliases": [
+    "Pheasants"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quail",
+   "aliases": [
+    "Quails"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lark",
+   "aliases": [
+    "Skylark",
+    "Larks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nightingale",
+   "aliases": [
+    "Nightingales"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tit",
+   "aliases": [
+    "Blue tit",
+    "Great tit",
+    "Chickadee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myna",
+   "aliases": [
+    "Mynah",
+    "Indian myna",
+    "Noisy miner",
+    "Miner bird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willie wagtail",
+   "aliases": [
+    "Wagtail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo",
+   "aliases": [
+    "Cuckoos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosella",
+   "aliases": [
+    "Crimson rosella",
+    "Eastern rosella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tawny frogmouth",
+   "aliases": [
+    "Frogmouth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Shag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oriole",
+   "aliases": [
+    "Baltimore oriole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bowerbird",
+   "aliases": [
+    "Satin bowerbird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kea",
+   "tier": 4
+  },
+  {
+   "answer": "Kakapo",
+   "tier": 4,
+   "aliases": [
+    "Owl parrot",
+    "Strigops",
+    "Strigops habroptilus",
+    "Kakapo parrot",
+    "Cacapo",
+    "Cackapo",
+    "Flightless parrot"
+   ]
+  },
+  {
+   "answer": "Tui",
+   "tier": 4
+  },
+  {
+   "answer": "Dodo",
+   "tier": 4,
+   "lore": "Gone from Mauritius by about 1690, not a century after sailors first came ashore.",
+   "aliases": [
+    "Raphus",
+    "Dodo bird",
+    "Raphus cucullatus",
+    "Doe doe",
+    "Doh doh"
+   ]
+  },
+  {
+   "answer": "Bird of paradise",
+   "aliases": [
+    "Birds of paradise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Roadrunner",
+   "tier": 4
+  },
+  {
+   "answer": "Mockingbird",
+   "tier": 4
+  },
+  {
+   "answer": "Grouse",
+   "aliases": [
+    "Ptarmigan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Partridge",
+   "tier": 4
+  },
+  {
+   "answer": "Sandpiper",
+   "aliases": [
+    "Curlew",
+    "Plover",
+    "Lapwing",
+    "Masked lapwing",
+    "Spur-winged plover"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Osprey",
+   "tier": 4,
+   "aliases": [
+    "Fish Hawk",
+    "Sea Hawk",
+    "Western Osprey",
+    "Eastern Osprey",
+    "Pandion",
+    "Pandion haliaetus",
+    "Pandionidae"
+   ]
+  },
+  {
+   "answer": "Tern",
+   "aliases": [
+    "Arctic tern"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gannet",
+   "aliases": [
+    "Booby",
+    "Blue-footed booby"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hornbill",
+   "tier": 4
+  },
+  {
+   "answer": "Nuthatch",
+   "tier": 4
+  },
+  {
+   "answer": "Treecreeper",
+   "tier": 4
+  },
+  {
+   "answer": "Warbler",
+   "tier": 4
+  },
+  {
+   "answer": "Pardalote",
+   "tier": 4
+  },
+  {
+   "answer": "Honeyeater",
+   "tier": 4
+  },
+  {
+   "answer": "Moorhen",
+   "aliases": [
+    "Coot",
+    "Swamphen",
+    "Purple swamphen",
+    "Pukeko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grebe",
+   "tier": 4
+  },
+  {
+   "answer": "Loon",
+   "aliases": [
+    "Diver"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bittern",
+   "tier": 4
+  },
+  {
+   "answer": "Spoonbill",
+   "tier": 4
+  },
+  {
+   "answer": "Frigatebird",
+   "tier": 4
+  },
+  {
+   "answer": "Shoebill",
+   "tier": 4
+  },
+  {
+   "answer": "Secretary bird",
+   "tier": 4,
+   "aliases": [
+    "Sagittarius serpentarius",
+    "Sagittariidae"
+   ]
+  },
+  {
+   "answer": "Quetzal",
+   "tier": 4
+  },
+  {
+   "answer": "Hoatzin",
+   "tier": 4
+  },
+  {
+   "answer": "Bee hummingbird",
+   "tier": 5,
+   "lore": "The smallest bird alive, about five centimetres long, with a nest the size of a thimble."
+  },
+  {
+   "answer": "Passenger pigeon",
+   "tier": 5,
+   "lore": "Once perhaps the commonest bird in North America. The last, named Martha, died in a zoo in 1914."
+  },
+  {
+   "answer": "Huia",
+   "tier": 6,
+   "lore": "A New Zealand bird gone since about 1907. The male's beak was short and stout, the female's long and curved, as if two birds shared one name."
+  },
+  {
+   "answer": "Kite",
+   "tier": 4,
+   "aliases": [
+    "Milvus"
+   ]
+  },
+  {
+   "answer": "Red Kite",
+   "tier": 4,
+   "aliases": [
+    "Glede",
+    "Milvus milvus"
+   ]
+  },
+  {
+   "answer": "Sparrowhawk",
+   "tier": 4,
+   "aliases": [
+    "Eurasian Sparrowhawk",
+    "Accipiter nisus"
+   ]
+  },
+  {
+   "answer": "Harrier",
+   "tier": 4,
+   "aliases": [
+    "Circus"
+   ]
+  },
+  {
+   "answer": "Hen Harrier",
+   "tier": 4,
+   "aliases": [
+    "Circus cyaneus"
+   ]
+  },
+  {
+   "answer": "Marsh Harrier",
+   "tier": 4,
+   "aliases": [
+    "Western Marsh Harrier"
+   ]
+  },
+  {
+   "answer": "Merlin",
+   "tier": 4,
+   "aliases": [
+    "Pigeon Hawk",
+    "Merlin falcon",
+    "Falco columbarius"
+   ]
+  },
+  {
+   "answer": "Hobby",
+   "tier": 4,
+   "aliases": [
+    "Eurasian Hobby",
+    "Hobby falcon",
+    "Falco subbuteo"
+   ]
+  },
+  {
+   "answer": "Goshawk",
+   "tier": 4,
+   "aliases": [
+    "Northern Goshawk",
+    "Eurasian Goshawk",
+    "Accipiter gentilis",
+    "Astur gentilis",
+    "Astur"
+   ]
+  },
+  {
+   "answer": "Eagle Owl",
+   "tier": 4,
+   "aliases": [
+    "Eurasian Eagle-Owl",
+    "Bubo",
+    "Bubo bubo"
+   ]
+  },
+  {
+   "answer": "Little Owl",
+   "tier": 4,
+   "aliases": [
+    "Athene",
+    "Athene noctua"
+   ]
+  },
+  {
+   "answer": "Harpy Eagle",
+   "tier": 4,
+   "aliases": [
+    "Harpy",
+    "American Harpy Eagle",
+    "Harpia harpyja"
+   ]
+  },
+  {
+   "answer": "Andean Condor",
+   "tier": 4,
+   "aliases": [
+    "Vultur gryphus"
+   ]
+  },
+  {
+   "answer": "California Condor",
+   "tier": 4,
+   "aliases": [
+    "Gymnogyps",
+    "Gymnogyps californianus"
+   ]
+  },
+  {
+   "answer": "Red-tailed Hawk",
+   "tier": 4,
+   "aliases": [
+    "Redtail",
+    "Red-tailed buzzard",
+    "Buteo jamaicensis"
+   ]
+  },
+  {
+   "answer": "White-tailed Eagle",
+   "tier": 4,
+   "aliases": [
+    "White-tailed Sea Eagle",
+    "Erne",
+    "Grey Sea Eagle",
+    "Eurasian Sea Eagle"
+   ]
+  },
+  {
+   "answer": "Sea Eagle",
+   "tier": 4,
+   "aliases": [
+    "Haliaeetus"
+   ]
+  },
+  {
+   "answer": "Griffon Vulture",
+   "tier": 4,
+   "aliases": [
+    "Griffon",
+    "Eurasian Griffon",
+    "Gyps",
+    "Gyps fulvus"
+   ]
+  },
+  {
+   "answer": "Turkey Vulture",
+   "tier": 4,
+   "aliases": [
+    "Turkey Buzzard",
+    "Cathartes",
+    "Cathartes aura"
+   ]
+  },
+  {
+   "answer": "Caracara",
+   "tier": 4
+  },
+  {
+   "answer": "Gyrfalcon",
+   "tier": 4,
+   "aliases": [
+    "Gyr",
+    "Gryfalcon",
+    "Falco rusticolus"
+   ]
+  },
+  {
+   "answer": "Bearded Vulture",
+   "tier": 4,
+   "aliases": [
+    "Lammergeier",
+    "Lammergeyer",
+    "Ossifrage",
+    "Lammergeier vulture",
+    "Gypaetus",
+    "Gypaetus barbatus"
+   ]
+  },
+  {
+   "answer": "Common Buzzard",
+   "tier": 4,
+   "aliases": [
+    "Eurasian Buzzard",
+    "Steppe Buzzard",
+    "Buteo buteo"
+   ]
+  },
+  {
+   "answer": "Honey Buzzard",
+   "tier": 4,
+   "aliases": [
+    "European Honey Buzzard",
+    "Pernis",
+    "Pernis apivorus"
+   ]
+  },
+  {
+   "answer": "Rough-legged Buzzard",
+   "tier": 4,
+   "aliases": [
+    "Rough-legged Hawk",
+    "Roughleg"
+   ]
+  },
+  {
+   "answer": "Black Kite",
+   "tier": 4,
+   "aliases": [
+    "Pariah Kite",
+    "Cheel",
+    "Chil",
+    "Fork-tailed kite",
+    "Black-eared kite",
+    "Milvus migrans",
+    "Firehawk",
+    "Firehawks"
+   ]
+  },
+  {
+   "answer": "Montagu's Harrier",
+   "tier": 4,
+   "aliases": [
+    "Montague's Harrier"
+   ]
+  },
+  {
+   "answer": "Northern Harrier",
+   "tier": 4,
+   "aliases": [
+    "Marsh Hawk"
+   ]
+  },
+  {
+   "answer": "Pallid Harrier",
+   "tier": 4
+  },
+  {
+   "answer": "Cooper's Hawk",
+   "tier": 4
+  },
+  {
+   "answer": "Sharp-shinned Hawk",
+   "tier": 4,
+   "aliases": [
+    "Sharpie"
+   ]
+  },
+  {
+   "answer": "Red-shouldered Hawk",
+   "tier": 4
+  },
+  {
+   "answer": "Broad-winged Hawk",
+   "tier": 4
+  },
+  {
+   "answer": "Swainson's Hawk",
+   "tier": 4
+  },
+  {
+   "answer": "Ferruginous Hawk",
+   "tier": 4
+  },
+  {
+   "answer": "Harris's Hawk",
+   "tier": 4,
+   "aliases": [
+    "Harris Hawk",
+    "Bay-winged Hawk"
+   ]
+  },
+  {
+   "answer": "American Kestrel",
+   "tier": 4,
+   "aliases": [
+    "American sparrowhawk",
+    "Falco sparverius"
+   ]
+  },
+  {
+   "answer": "Lesser Kestrel",
+   "tier": 4
+  },
+  {
+   "answer": "Saker Falcon",
+   "tier": 4,
+   "aliases": [
+    "Saker"
+   ]
+  },
+  {
+   "answer": "Lanner Falcon",
+   "tier": 4,
+   "aliases": [
+    "Lanner",
+    "Lanneret",
+    "Falco biarmicus"
+   ]
+  },
+  {
+   "answer": "Prairie Falcon",
+   "tier": 4
+  },
+  {
+   "answer": "Red-footed Falcon",
+   "tier": 4
+  },
+  {
+   "answer": "Eleonora's Falcon",
+   "tier": 4
+  },
+  {
+   "answer": "Steppe Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Imperial Eagle",
+   "tier": 4,
+   "aliases": [
+    "Eastern Imperial Eagle"
+   ]
+  },
+  {
+   "answer": "Spanish Imperial Eagle",
+   "tier": 4,
+   "aliases": [
+    "Iberian Imperial Eagle",
+    "Adalbert's Eagle"
+   ]
+  },
+  {
+   "answer": "Booted Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Bonelli's Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Short-toed Eagle",
+   "tier": 4,
+   "aliases": [
+    "Short-toed Snake Eagle"
+   ]
+  },
+  {
+   "answer": "Martial Eagle",
+   "tier": 4,
+   "aliases": [
+    "Polemaetus",
+    "Polemaetus bellicosus"
+   ]
+  },
+  {
+   "answer": "Crowned Eagle",
+   "tier": 4,
+   "aliases": [
+    "African Crowned Eagle",
+    "Crowned Hawk-Eagle",
+    "Stephanoaetus",
+    "Stephanoaetus coronatus"
+   ]
+  },
+  {
+   "answer": "Tawny Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Verreaux's Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Black Eagle",
+   "tier": 4,
+   "aliases": [
+    "Indian black eagle",
+    "Ictinaetus malaiensis"
+   ]
+  },
+  {
+   "answer": "Philippine Eagle",
+   "tier": 4,
+   "aliases": [
+    "Monkey-eating Eagle",
+    "Great Philippine Eagle",
+    "Haribon",
+    "Pithecophaga",
+    "Pithecophaga jefferyi"
+   ]
+  },
+  {
+   "answer": "Steller's Sea Eagle",
+   "tier": 4,
+   "aliases": [
+    "Steller's Eagle",
+    "Pacific Sea Eagle",
+    "Kamchatka sea eagle",
+    "Kamchatkan sea eagle",
+    "Haliaeetus pelagicus"
+   ]
+  },
+  {
+   "answer": "African Fish Eagle",
+   "tier": 4,
+   "aliases": [
+    "African Sea Eagle",
+    "African eagle"
+   ]
+  },
+  {
+   "answer": "Fish Eagle",
+   "tier": 4,
+   "aliases": [
+    "Fishing Eagle"
+   ]
+  },
+  {
+   "answer": "Bateleur",
+   "tier": 4,
+   "aliases": [
+    "Bateleur Eagle",
+    "Terathopius",
+    "Terathopius ecaudatus"
+   ]
+  },
+  {
+   "answer": "Snake Eagle",
+   "tier": 4,
+   "aliases": [
+    "Circaetus"
+   ]
+  },
+  {
+   "answer": "Serpent Eagle",
+   "tier": 4,
+   "aliases": [
+    "Spilornis"
+   ]
+  },
+  {
+   "answer": "Hawk-Eagle",
+   "tier": 4,
+   "aliases": [
+    "Spizaetus",
+    "Nisaetus"
+   ]
+  },
+  {
+   "answer": "Crested Caracara",
+   "tier": 4,
+   "aliases": [
+    "Northern Crested Caracara",
+    "Southern Crested Caracara",
+    "Mexican eagle",
+    "Mexican buzzard",
+    "Audubon's caracara",
+    "Northern caracara",
+    "Southern caracara"
+   ]
+  },
+  {
+   "answer": "Egyptian Vulture",
+   "tier": 4,
+   "aliases": [
+    "Pharaoh's Chicken",
+    "White Scavenger Vulture",
+    "Scavenger Vulture",
+    "Neophron",
+    "Neophron percnopterus"
+   ]
+  },
+  {
+   "answer": "Black Vulture",
+   "tier": 4,
+   "aliases": [
+    "American Black Vulture",
+    "Coragyps",
+    "Coragyps atratus"
+   ]
+  },
+  {
+   "answer": "Cinereous Vulture",
+   "tier": 4,
+   "aliases": [
+    "Monk Vulture",
+    "Eurasian Black Vulture",
+    "Aegypius",
+    "Aegypius monachus"
+   ]
+  },
+  {
+   "answer": "King Vulture",
+   "tier": 4,
+   "aliases": [
+    "Sarcoramphus",
+    "Sarcoramphus papa"
+   ]
+  },
+  {
+   "answer": "Hooded Vulture",
+   "tier": 4
+  },
+  {
+   "answer": "Lappet-faced Vulture",
+   "tier": 4,
+   "aliases": [
+    "Nubian Vulture"
+   ]
+  },
+  {
+   "answer": "White-backed Vulture",
+   "tier": 4,
+   "aliases": [
+    "African White-backed Vulture"
+   ]
+  },
+  {
+   "answer": "Rüppell's Vulture",
+   "tier": 4,
+   "aliases": [
+    "Rüppell's Griffon"
+   ]
+  },
+  {
+   "answer": "Cape Vulture",
+   "tier": 4,
+   "aliases": [
+    "Cape Griffon"
+   ]
+  },
+  {
+   "answer": "Snail Kite",
+   "tier": 4,
+   "aliases": [
+    "Everglade Kite"
+   ]
+  },
+  {
+   "answer": "Swallow-tailed Kite",
+   "tier": 4
+  },
+  {
+   "answer": "Mississippi Kite",
+   "tier": 4
+  },
+  {
+   "answer": "Black-winged Kite",
+   "tier": 4,
+   "aliases": [
+    "Elanus",
+    "Elanus caeruleus"
+   ]
+  },
+  {
+   "answer": "Brahminy Kite",
+   "tier": 4,
+   "aliases": [
+    "Red-backed Sea Eagle"
+   ]
+  },
+  {
+   "answer": "Whistling Kite",
+   "tier": 4
+  },
+  {
+   "answer": "White-tailed Kite",
+   "tier": 4
+  },
+  {
+   "answer": "Haast's Eagle",
+   "tier": 4,
+   "aliases": [
+    "Harpagornis",
+    "Pouakai",
+    "Hokioi",
+    "Hieraaetus moorei"
+   ]
+  },
+  {
+   "answer": "Shikra",
+   "tier": 4
+  },
+  {
+   "answer": "Old World Vulture",
+   "tier": 4,
+   "aliases": [
+    "Old World Vultures"
+   ]
+  },
+  {
+   "answer": "New World Vulture",
+   "tier": 4,
+   "aliases": [
+    "New World Vultures",
+    "Cathartidae",
+    "Cathartid",
+    "Cathartiformes"
+   ]
+  },
+  {
+   "answer": "Long-eared Owl",
+   "tier": 4,
+   "aliases": [
+    "Asio otus"
+   ]
+  },
+  {
+   "answer": "Short-eared Owl",
+   "tier": 4,
+   "aliases": [
+    "Pueo",
+    "Asio flammeus"
+   ]
+  },
+  {
+   "answer": "Burrowing Owl",
+   "tier": 4,
+   "aliases": [
+    "Burrowing Owls"
+   ]
+  },
+  {
+   "answer": "Screech Owl",
+   "tier": 4,
+   "aliases": [
+    "Megascops"
+   ]
+  },
+  {
+   "answer": "Elf Owl",
+   "tier": 4,
+   "aliases": [
+    "Micrathene",
+    "Micrathene whitneyi"
+   ]
+  },
+  {
+   "answer": "Great Grey Owl",
+   "tier": 4,
+   "aliases": [
+    "Lapland Owl",
+    "Great Gray Owl"
+   ]
+  },
+  {
+   "answer": "Barred Owl",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted Owl",
+   "tier": 4,
+   "aliases": [
+    "Northern Spotted Owl",
+    "Mexican Spotted Owl",
+    "California spotted owl",
+    "Strix occidentalis"
+   ]
+  },
+  {
+   "answer": "Pygmy Owl",
+   "tier": 4,
+   "aliases": [
+    "Glaucidium"
+   ]
+  },
+  {
+   "answer": "Scops Owl",
+   "tier": 4,
+   "aliases": [
+    "Eurasian Scops Owl",
+    "Common Scops Owl",
+    "Otus",
+    "Otus scops"
+   ]
+  },
+  {
+   "answer": "Hawk Owl",
+   "tier": 4,
+   "aliases": [
+    "Northern Hawk-Owl",
+    "Surnia",
+    "Surnia ulula"
+   ]
+  },
+  {
+   "answer": "Fish Owl",
+   "tier": 4,
+   "aliases": [
+    "Fishing Owl",
+    "Ketupa"
+   ]
+  },
+  {
+   "answer": "Saw-whet Owl",
+   "tier": 4,
+   "aliases": [
+    "Northern Saw-whet Owl",
+    "Aegolius",
+    "Aegolius acadicus"
+   ]
+  },
+  {
+   "answer": "Tengmalm's Owl",
+   "tier": 4,
+   "aliases": [
+    "Boreal Owl"
+   ]
+  },
+  {
+   "answer": "Ural Owl",
+   "tier": 4
+  },
+  {
+   "answer": "Morepork",
+   "tier": 4,
+   "aliases": [
+    "Ruru",
+    "Morepork owl"
+   ]
+  },
+  {
+   "answer": "Boobook",
+   "tier": 4,
+   "aliases": [
+    "Southern Boobook",
+    "Mopoke",
+    "Ninox",
+    "Boobook owl",
+    "Southern boobook owl",
+    "Mopoke owl"
+   ]
+  },
+  {
+   "answer": "Owlet",
+   "tier": 4,
+   "aliases": [
+    "Owlets"
+   ]
+  },
+  {
+   "answer": "Accipiter",
+   "tier": 5,
+   "aliases": [
+    "Accipiters"
+   ]
+  },
+  {
+   "answer": "Buteo",
+   "tier": 5,
+   "aliases": [
+    "Buteos"
+   ]
+  },
+  {
+   "answer": "Falconet",
+   "tier": 5,
+   "aliases": [
+    "Falconets"
+   ]
+  },
+  {
+   "answer": "Forest Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Bat Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Bat Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Aplomado Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Barbary Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Sooty Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Amur Falcon",
+   "tier": 5,
+   "aliases": [
+    "Eastern red-footed falcon",
+    "Falco amurensis"
+   ]
+  },
+  {
+   "answer": "New Zealand Falcon",
+   "tier": 5,
+   "aliases": [
+    "Kārearea",
+    "Bush Falcon"
+   ]
+  },
+  {
+   "answer": "Brown Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Black Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Falcon",
+   "tier": 5,
+   "aliases": [
+    "Gray Falcon"
+   ]
+  },
+  {
+   "answer": "Australian Hobby",
+   "tier": 5,
+   "aliases": [
+    "Little Falcon"
+   ]
+  },
+  {
+   "answer": "Pygmy Falcon",
+   "tier": 5,
+   "aliases": [
+    "African Pygmy Falcon"
+   ]
+  },
+  {
+   "answer": "Nankeen Kestrel",
+   "tier": 5,
+   "aliases": [
+    "Australian Kestrel"
+   ]
+  },
+  {
+   "answer": "Mauritius Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Striated Caracara",
+   "tier": 5,
+   "aliases": [
+    "Johnny Rook",
+    "Forster's Caracara"
+   ]
+  },
+  {
+   "answer": "Chimango Caracara",
+   "tier": 5,
+   "aliases": [
+    "Chimango"
+   ]
+  },
+  {
+   "answer": "Yellow-headed Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "White-headed Vulture",
+   "tier": 5
+  },
+  {
+   "answer": "Himalayan Vulture",
+   "tier": 5,
+   "aliases": [
+    "Himalayan Griffon"
+   ]
+  },
+  {
+   "answer": "Indian Vulture",
+   "tier": 5,
+   "aliases": [
+    "Long-billed Vulture"
+   ]
+  },
+  {
+   "answer": "White-rumped Vulture",
+   "tier": 5,
+   "aliases": [
+    "Oriental White-backed Vulture"
+   ]
+  },
+  {
+   "answer": "Teratorn",
+   "tier": 5,
+   "aliases": [
+    "Teratornis",
+    "Aiolornis",
+    "Teratornithidae"
+   ]
+  },
+  {
+   "answer": "Argentavis",
+   "tier": 5,
+   "aliases": [
+    "Argentavis magnificens",
+    "Giant Teratorn"
+   ]
+  },
+  {
+   "answer": "White-bellied Sea Eagle",
+   "tier": 5,
+   "aliases": [
+    "White-breasted Sea Eagle"
+   ]
+  },
+  {
+   "answer": "Pallas's Fish Eagle",
+   "tier": 5,
+   "aliases": [
+    "Pallas's Sea Eagle"
+   ]
+  },
+  {
+   "answer": "Little Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Spotted Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Greater Spotted Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Spotted Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Wahlberg's Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Long-crested Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "African Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Ornate Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Black Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Changeable Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Crested Hawk-Eagle",
+    "Nisaetus cirrhatus"
+   ]
+  },
+  {
+   "answer": "Mountain Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Hodgson's Hawk-Eagle"
+   ]
+  },
+  {
+   "answer": "Crested Serpent Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Snake Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Black-chested Snake Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Crested Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Black-chested Buzzard-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Grey Eagle-Buzzard"
+   ]
+  },
+  {
+   "answer": "Buzzard-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Augur Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Jackal Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Long-legged Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Upland Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Lizard Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Grasshopper Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Grasshopper Buzzard-Eagle"
+   ]
+  },
+  {
+   "answer": "White-eyed Buzzard",
+   "tier": 5,
+   "aliases": [
+    "White-eyed Buzzard-Eagle"
+   ]
+  },
+  {
+   "answer": "Grey-faced Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Grey-faced Buzzard-Eagle",
+    "Gray-faced Buzzard"
+   ]
+  },
+  {
+   "answer": "Black-breasted Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Black-breasted kite",
+    "Hamirostra melanosternon"
+   ]
+  },
+  {
+   "answer": "Crested Honey Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Oriental Honey Buzzard"
+   ]
+  },
+  {
+   "answer": "Zone-tailed Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Short-tailed Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Hawk",
+   "tier": 5,
+   "aliases": [
+    "Gray Hawk"
+   ]
+  },
+  {
+   "answer": "Roadside Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Common Black Hawk",
+   "tier": 5,
+   "aliases": [
+    "Black hawk",
+    "Buteogallus anthracinus"
+   ]
+  },
+  {
+   "answer": "Great Black Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Savanna Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Crane Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "White Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Galápagos Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Hawaiian Hawk",
+   "tier": 5,
+   "aliases": [
+    "ʻIo"
+   ]
+  },
+  {
+   "answer": "Ridgway's Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "White-tailed Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Variable Hawk",
+   "tier": 5,
+   "aliases": [
+    "Red-backed Hawk",
+    "Puna Hawk"
+   ]
+  },
+  {
+   "answer": "American Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Goshawk",
+   "tier": 5,
+   "aliases": [
+    "White Goshawk",
+    "Gray Goshawk"
+   ]
+  },
+  {
+   "answer": "Chanting Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Dark Chanting Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Pale Chanting Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Gabar Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Crested Goshawk",
+   "tier": 5
+  },
+  {
+   "answer": "Black Sparrowhawk",
+   "tier": 5,
+   "aliases": [
+    "Black Goshawk"
+   ]
+  },
+  {
+   "answer": "Levant Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Besra",
+   "tier": 5
+  },
+  {
+   "answer": "Collared Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Baza",
+   "tier": 5,
+   "aliases": [
+    "Cuckoo-Hawk"
+   ]
+  },
+  {
+   "answer": "Pacific Baza",
+   "tier": 5,
+   "aliases": [
+    "Crested Hawk",
+    "Crested Baza"
+   ]
+  },
+  {
+   "answer": "Black-shouldered Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Hook-billed Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Letter-winged Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Square-tailed Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Plumbeous Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp Harrier",
+   "tier": 5,
+   "aliases": [
+    "Australasian Harrier",
+    "Kāhu"
+   ]
+  },
+  {
+   "answer": "Pied Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "African Marsh Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Marsh Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "African Harrier-Hawk",
+   "tier": 5,
+   "aliases": [
+    "Gymnogene",
+    "Harrier-Hawk"
+   ]
+  },
+  {
+   "answer": "Collared Forest Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Oriental Hobby",
+   "tier": 5
+  },
+  {
+   "answer": "Taita Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Orange-breasted Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "Laggar Falcon",
+   "tier": 5,
+   "aliases": [
+    "Laggar",
+    "Jugger",
+    "Falco jugger"
+   ]
+  },
+  {
+   "answer": "Red-necked Falcon",
+   "tier": 5,
+   "aliases": [
+    "Turumti",
+    "Red-headed merlin",
+    "Falco chicquera"
+   ]
+  },
+  {
+   "answer": "Greater Kestrel",
+   "tier": 5,
+   "aliases": [
+    "White-eyed Kestrel"
+   ]
+  },
+  {
+   "answer": "Rock Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Collared Falconet",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Yellow-headed Vulture",
+   "tier": 5
+  },
+  {
+   "answer": "Greater Yellow-headed Vulture",
+   "tier": 5
+  },
+  {
+   "answer": "Slender-billed Vulture",
+   "tier": 5
+  },
+  {
+   "answer": "Red-headed Vulture",
+   "tier": 5,
+   "aliases": [
+    "Asian King Vulture",
+    "Pondicherry Vulture"
+   ]
+  },
+  {
+   "answer": "Eastern Screech Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Western Screech Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Whiskered Screech Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Flammulated Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Northern Pygmy Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Eurasian Pygmy Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Ferruginous Pygmy Owl",
+   "tier": 5,
+   "aliases": [
+    "Cactus ferruginous pygmy owl",
+    "Glaucidium brasilianum"
+   ]
+  },
+  {
+   "answer": "Barking Owl",
+   "tier": 5,
+   "aliases": [
+    "Winking owl",
+    "Ninox connivens"
+   ]
+  },
+  {
+   "answer": "Powerful Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Masked Owl",
+   "tier": 5,
+   "aliases": [
+    "Australian masked owl",
+    "Tasmanian masked owl",
+    "Tyto novaehollandiae"
+   ]
+  },
+  {
+   "answer": "Grass Owl",
+   "tier": 5,
+   "aliases": [
+    "Australasian Grass Owl",
+    "African Grass Owl",
+    "Eastern grass owl",
+    "Tyto longimembris",
+    "Tyto capensis"
+   ]
+  },
+  {
+   "answer": "Sooty Owl",
+   "tier": 5,
+   "aliases": [
+    "Greater sooty owl",
+    "Tyto tenebricosa"
+   ]
+  },
+  {
+   "answer": "Spectacled Owl",
+   "tier": 5,
+   "aliases": [
+    "Pulsatrix",
+    "Pulsatrix perspicillata"
+   ]
+  },
+  {
+   "answer": "Mottled Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Crested Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Striped Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Stygian Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Eagle-Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Verreaux's Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Milky Eagle-Owl",
+    "Giant Eagle-Owl"
+   ]
+  },
+  {
+   "answer": "Pharaoh Eagle-Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Cape Eagle-Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Rock Eagle-Owl",
+    "Bengal Eagle-Owl"
+   ]
+  },
+  {
+   "answer": "Blakiston's Fish Owl",
+   "tier": 5,
+   "aliases": [
+    "Blakiston's Eagle-Owl"
+   ]
+  },
+  {
+   "answer": "Pel's Fishing Owl",
+   "tier": 5,
+   "aliases": [
+    "Scotopelia",
+    "Scotopelia peli"
+   ]
+  },
+  {
+   "answer": "Brown Fish Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Buffy Fish Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Owlet",
+   "tier": 5,
+   "aliases": [
+    "Indian Spotted Owlet"
+   ]
+  },
+  {
+   "answer": "Jungle Owlet",
+   "tier": 5
+  },
+  {
+   "answer": "Forest Owlet",
+   "tier": 5
+  },
+  {
+   "answer": "Wood Owl",
+   "tier": 5,
+   "aliases": [
+    "Strix"
+   ]
+  },
+  {
+   "answer": "Brown Wood Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Collared Scops Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Oriental Scops Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Brown Hawk-Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Desert Owl",
+   "tier": 5,
+   "aliases": [
+    "Hume's Owl"
+   ]
+  },
+  {
+   "answer": "Laughing Owl",
+   "tier": 5,
+   "aliases": [
+    "Whēkau"
+   ]
+  },
+  {
+   "answer": "Marsh Owl",
+   "tier": 5
+  },
+  {
+   "answer": "White-faced Owl",
+   "tier": 5,
+   "aliases": [
+    "Southern White-faced Owl",
+    "Northern White-faced Owl"
+   ]
+  },
+  {
+   "answer": "African Wood Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Pearl-spotted Owlet",
+   "tier": 5
+  },
+  {
+   "answer": "Red Goshawk",
+   "tier": 5,
+   "aliases": [
+    "Erythrotriorchis radiatus"
+   ]
+  },
+  {
+   "answer": "African Goshawk",
+   "tier": 5,
+   "aliases": [
+    "Accipiter tachiro"
+   ]
+  },
+  {
+   "answer": "Spotted Eagle",
+   "tier": 5,
+   "aliases": [
+    "Spotted eagles",
+    "Clanga"
+   ]
+  },
+  {
+   "answer": "Yellow-headed Vulture",
+   "tier": 5,
+   "aliases": [
+    "Yellow-headed vultures"
+   ]
+  },
+  {
+   "answer": "Yellow-billed Kite",
+   "tier": 5,
+   "aliases": [
+    "Milvus aegyptius"
+   ]
+  },
+  {
+   "answer": "Javan Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Cassin's Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Ayres's Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Black-and-white Hawk-Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Solitary Eagle",
+   "tier": 5,
+   "aliases": [
+    "Black Solitary Eagle"
+   ]
+  },
+  {
+   "answer": "Chaco Eagle",
+   "tier": 5,
+   "aliases": [
+    "Crowned Solitary Eagle"
+   ]
+  },
+  {
+   "answer": "Gurney's Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Sanford's Sea Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Fish Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Grey-headed Fish Eagle",
+   "tier": 5,
+   "aliases": [
+    "Gray-headed Fish Eagle"
+   ]
+  },
+  {
+   "answer": "Lesser Fish Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Beaudouin's Snake Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Congo Serpent Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Philippine Serpent Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Serpent Eagle",
+   "tier": 5
+  },
+  {
+   "answer": "Malagasy Crowned Eagle",
+   "tier": 5,
+   "aliases": [
+    "Stephanoaetus mahery"
+   ]
+  },
+  {
+   "answer": "Forest Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Mountain Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Red-necked Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous-winged Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Rufous-winged Buzzard-Eagle"
+   ]
+  },
+  {
+   "answer": "Himalayan Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Japanese Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Grey-lined Hawk",
+   "tier": 5,
+   "aliases": [
+    "Gray-lined Hawk"
+   ]
+  },
+  {
+   "answer": "Bicoloured Hawk",
+   "tier": 5,
+   "aliases": [
+    "Bicolored Hawk"
+   ]
+  },
+  {
+   "answer": "Tiny Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Semicollared Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Plumbeous Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Slate-coloured Hawk",
+   "tier": 5,
+   "aliases": [
+    "Slate-colored Hawk"
+   ]
+  },
+  {
+   "answer": "Black-collared Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Mantled Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Barred Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous Crab Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Chinese Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Ovambo Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Little Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Frances's Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Rufous-breasted Sparrowhawk",
+   "tier": 5
+  },
+  {
+   "answer": "Black Baza",
+   "tier": 5
+  },
+  {
+   "answer": "Jerdon's Baza",
+   "tier": 5
+  },
+  {
+   "answer": "African Cuckoo-Hawk",
+   "tier": 5,
+   "aliases": [
+    "African Baza"
+   ]
+  },
+  {
+   "answer": "Double-toothed Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Grey-headed Kite",
+   "tier": 5,
+   "aliases": [
+    "Gray-headed Kite"
+   ]
+  },
+  {
+   "answer": "Pearl Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Slender-billed Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Scissor-tailed Kite",
+   "tier": 5,
+   "aliases": [
+    "African Swallow-tailed Kite"
+   ]
+  },
+  {
+   "answer": "Cuban Kite",
+   "tier": 5
+  },
+  {
+   "answer": "Cinereous Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Long-winged Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Black Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Réunion Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Malagasy Harrier",
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Harrier-Hawk",
+   "tier": 5
+  },
+  {
+   "answer": "Barred Forest Falcon",
+   "tier": 5
+  },
+  {
+   "answer": "African Hobby",
+   "tier": 5
+  },
+  {
+   "answer": "Seychelles Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Fox Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Grey Kestrel",
+   "tier": 5,
+   "aliases": [
+    "Gray Kestrel"
+   ]
+  },
+  {
+   "answer": "Dickinson's Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Banded Kestrel",
+   "tier": 5
+  },
+  {
+   "answer": "Spotted Kestrel",
+   "tier": 5,
+   "aliases": [
+    "Moluccan kestrel",
+    "Falco moluccensis"
+   ]
+  },
+  {
+   "answer": "Philippine Falconet",
+   "tier": 5
+  },
+  {
+   "answer": "Pied Falconet",
+   "tier": 5
+  },
+  {
+   "answer": "White-rumped Falcon",
+   "tier": 5,
+   "aliases": [
+    "White-rumped pygmy falcon",
+    "Polihierax insignis"
+   ]
+  },
+  {
+   "answer": "Carunculated Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "White-throated Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "Black Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "Red-throated Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "Guadalupe Caracara",
+   "tier": 5
+  },
+  {
+   "answer": "Titanohierax",
+   "tier": 5
+  },
+  {
+   "answer": "Least Pygmy Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Mottled Wood Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Seychelles Scops Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Philippine Eagle-Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Dusky Eagle-Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Tawny Fish Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Oriental Bay Owl",
+   "tier": 5,
+   "aliases": [
+    "Phodilus",
+    "Phodilus badius"
+   ]
+  },
+  {
+   "answer": "Long-whiskered Owlet",
+   "tier": 5
+  },
+  {
+   "answer": "Asian Barred Owlet",
+   "tier": 5,
+   "aliases": [
+    "Barred Owlet"
+   ]
+  },
+  {
+   "answer": "Collared Owlet",
+   "tier": 5
+  },
+  {
+   "answer": "Cuban Giant Owl",
+   "tier": 5,
+   "aliases": [
+    "Ornimegalonyx",
+    "Giant Cuban Owl"
+   ]
+  },
+  {
+   "answer": "Omani Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Scops Owl",
+   "tier": 5
+  },
+  {
+   "answer": "African Scops Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Tropical Screech Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Sokoke Scops Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Lesser Sooty Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Ashy-faced Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Madagascar Red Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Fearful Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Maned Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Black-and-white Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Chaco Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Rusty-barred Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Variable Goshawk",
+   "tier": 5,
+   "aliases": [
+    "Accipiter hiogaster"
+   ]
+  },
+  {
+   "answer": "Barred Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Malay eagle-owl",
+    "Ketupa sumatrana",
+    "Bubo sumatranus"
+   ]
+  },
+  {
+   "answer": "Spotted Wood Owl",
+   "tier": 5,
+   "aliases": [
+    "Strix seloputo"
+   ]
+  },
+  {
+   "answer": "Papuan Eagle",
+   "tier": 5,
+   "aliases": [
+    "New Guinea harpy eagle",
+    "New Guinea eagle",
+    "Harpyopsis novaeguineae"
+   ]
+  },
+  {
+   "answer": "Black-and-chestnut Eagle",
+   "tier": 5,
+   "aliases": [
+    "Isidor's eagle",
+    "Spizaetus isidori"
+   ]
+  },
+  {
+   "answer": "Rufous-bellied Eagle",
+   "tier": 5,
+   "aliases": [
+    "Rufous-bellied hawk-eagle",
+    "Lophotriorchis kienerii"
+   ]
+  },
+  {
+   "answer": "Pygmy Eagle",
+   "tier": 5,
+   "aliases": [
+    "Hieraaetus weiskei"
+   ]
+  },
+  {
+   "answer": "Western Banded Snake Eagle",
+   "tier": 5,
+   "aliases": [
+    "Banded snake eagle",
+    "Circaetus cinerascens"
+   ]
+  },
+  {
+   "answer": "Southern Banded Snake Eagle",
+   "tier": 5,
+   "aliases": [
+    "Circaetus fasciolatus"
+   ]
+  },
+  {
+   "answer": "Andaman Serpent Eagle",
+   "tier": 5,
+   "aliases": [
+    "Spilornis elgini"
+   ]
+  },
+  {
+   "answer": "Great Nicobar Serpent Eagle",
+   "tier": 5,
+   "aliases": [
+    "Spilornis klossi"
+   ]
+  },
+  {
+   "answer": "Mountain Serpent Eagle",
+   "tier": 5,
+   "aliases": [
+    "Kinabalu serpent eagle",
+    "Spilornis kinabaluensis"
+   ]
+  },
+  {
+   "answer": "Wallace's Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus nanus"
+   ]
+  },
+  {
+   "answer": "Blyth's Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus alboniger"
+   ]
+  },
+  {
+   "answer": "Sulawesi Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus lanceolatus"
+   ]
+  },
+  {
+   "answer": "Philippine Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus philippensis"
+   ]
+  },
+  {
+   "answer": "Legge's Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus kelaarti"
+   ]
+  },
+  {
+   "answer": "Flores Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus floris"
+   ]
+  },
+  {
+   "answer": "Pinsker's Hawk-Eagle",
+   "tier": 5,
+   "aliases": [
+    "Nisaetus pinskeri"
+   ]
+  },
+  {
+   "answer": "Barred Honey Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Pernis celebensis"
+   ]
+  },
+  {
+   "answer": "Socotra Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Buteo socotraensis"
+   ]
+  },
+  {
+   "answer": "Archer's Buzzard",
+   "tier": 5,
+   "aliases": [
+    "Buteo archeri"
+   ]
+  },
+  {
+   "answer": "Papuan Harrier",
+   "tier": 5,
+   "aliases": [
+    "Circus spilothorax"
+   ]
+  },
+  {
+   "answer": "Lined Forest Falcon",
+   "tier": 5,
+   "aliases": [
+    "Micrastur gilvicollis"
+   ]
+  },
+  {
+   "answer": "Slaty-backed Forest Falcon",
+   "tier": 5,
+   "aliases": [
+    "Micrastur mirandollei"
+   ]
+  },
+  {
+   "answer": "Spot-winged Falconet",
+   "tier": 5,
+   "aliases": [
+    "Spiziapteryx circumcincta"
+   ]
+  },
+  {
+   "answer": "Rufous-thighed Kite",
+   "tier": 5,
+   "aliases": [
+    "Harpagus diodon"
+   ]
+  },
+  {
+   "answer": "Gundlach's Hawk",
+   "tier": 5,
+   "aliases": [
+    "Astur gundlachi",
+    "Accipiter gundlachi"
+   ]
+  },
+  {
+   "answer": "Rufous-tailed Hawk",
+   "tier": 5,
+   "aliases": [
+    "Buteo ventralis"
+   ]
+  },
+  {
+   "answer": "Andean Pygmy Owl",
+   "tier": 5,
+   "aliases": [
+    "Glaucidium jardinii"
+   ]
+  },
+  {
+   "answer": "Pallid Scops Owl",
+   "tier": 5,
+   "aliases": [
+    "Striated scops owl",
+    "Otus brucei"
+   ]
+  },
+  {
+   "answer": "Mountain Scops Owl",
+   "tier": 5,
+   "aliases": [
+    "Otus spilocephalus"
+   ]
+  },
+  {
+   "answer": "Rajah Scops Owl",
+   "tier": 5,
+   "aliases": [
+    "Otus brookii"
+   ]
+  },
+  {
+   "answer": "Moluccan Scops Owl",
+   "tier": 5,
+   "aliases": [
+    "Otus magicus"
+   ]
+  },
+  {
+   "answer": "Príncipe Scops Owl",
+   "tier": 5,
+   "aliases": [
+    "Otus bikegila"
+   ]
+  },
+  {
+   "answer": "Rufous Fishing Owl",
+   "tier": 5,
+   "aliases": [
+    "Scotopelia ussheri"
+   ]
+  },
+  {
+   "answer": "Vermiculated Fishing Owl",
+   "tier": 5,
+   "aliases": [
+    "Scotopelia bouvieri"
+   ]
+  },
+  {
+   "answer": "Fraser's Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Bubo poensis",
+    "Ketupa poensis"
+   ]
+  },
+  {
+   "answer": "Akun Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Bubo leucostictus",
+    "Ketupa leucosticta"
+   ]
+  },
+  {
+   "answer": "Shelley's Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Bubo shelleyi",
+    "Ketupa shelleyi"
+   ]
+  },
+  {
+   "answer": "Spot-bellied Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Forest eagle-owl",
+    "Bubo nipalensis",
+    "Ketupa nipalensis"
+   ]
+  },
+  {
+   "answer": "Usambara Eagle-Owl",
+   "tier": 5,
+   "aliases": [
+    "Bubo vosseleri"
+   ]
+  },
+  {
+   "answer": "Chestnut-backed Owlet",
+   "tier": 5,
+   "aliases": [
+    "Glaucidium castanotum"
+   ]
+  },
+  {
+   "answer": "Himalayan Wood Owl",
+   "tier": 5,
+   "aliases": [
+    "Himalayan owl",
+    "Strix nivicolum"
+   ]
+  },
+  {
+   "answer": "Hume's Hawk-Owl",
+   "tier": 5,
+   "aliases": [
+    "Ninox obscura"
+   ]
+  },
+  {
+   "answer": "Christmas Island Hawk-Owl",
+   "tier": 5,
+   "aliases": [
+    "Christmas boobook",
+    "Ninox natalis"
+   ]
+  },
+  {
+   "answer": "Papuan Hawk-Owl",
+   "tier": 5,
+   "aliases": [
+    "Uroglaux dimorpha"
+   ]
+  },
+  {
+   "answer": "Tawny-bellied Screech Owl",
+   "tier": 5,
+   "aliases": [
+    "Megascops watsonii"
+   ]
+  },
+  {
+   "answer": "Jalca Horned Owl",
+   "tier": 5,
+   "aliases": [
+    "Bubo jalca"
+   ]
+  },
+  {
+   "answer": "Palm-nut Vulture",
+   "tier": 5,
+   "aliases": [
+    "Vulturine Fish Eagle"
+   ]
+  },
+  {
+   "answer": "Black-thighed Falconet",
+   "tier": 5
+  },
+  {
+   "answer": "Laughing Falcon",
+   "tier": 5,
+   "aliases": [
+    "Herpetotheres"
+   ]
+  },
+  {
+   "answer": "Rhea",
+   "tier": 4,
+   "aliases": [
+    "Nandu",
+    "Rhea bird",
+    "Rea",
+    "Ria",
+    "Reah"
+   ]
+  },
+  {
+   "answer": "Moa",
+   "tier": 4,
+   "aliases": [
+    "Dinornithiformes",
+    "Moa bird",
+    "Moah"
+   ]
+  },
+  {
+   "answer": "Great Auk",
+   "tier": 4,
+   "aliases": [
+    "Garefowl",
+    "Pinguinus",
+    "Pinguinus impennis",
+    "Penguin of the north"
+   ]
+  },
+  {
+   "answer": "Takahe",
+   "tier": 4,
+   "aliases": [
+    "South Island Takahe",
+    "Notornis",
+    "Porphyrio hochstetteri"
+   ]
+  },
+  {
+   "answer": "Weka",
+   "tier": 4,
+   "aliases": [
+    "Maori hen",
+    "Woodhen",
+    "Gallirallus australis",
+    "Weka rail"
+   ]
+  },
+  {
+   "answer": "Adélie Penguin",
+   "tier": 4,
+   "aliases": [
+    "Adelie",
+    "Pygoscelis adeliae"
+   ]
+  },
+  {
+   "answer": "Gentoo Penguin",
+   "tier": 4,
+   "aliases": [
+    "Gentoo",
+    "Pygoscelis papua"
+   ]
+  },
+  {
+   "answer": "Chinstrap Penguin",
+   "tier": 4,
+   "aliases": [
+    "Chinstrap",
+    "Ringed penguin",
+    "Bearded penguin",
+    "Stonecracker penguin"
+   ]
+  },
+  {
+   "answer": "Macaroni Penguin",
+   "tier": 4,
+   "aliases": [
+    "Macaroni"
+   ]
+  },
+  {
+   "answer": "Rockhopper Penguin",
+   "tier": 4,
+   "aliases": [
+    "Rockhopper",
+    "Southern Rockhopper",
+    "Northern Rockhopper",
+    "Eastern Rockhopper",
+    "Moseley's penguin",
+    "Southern rockhopper penguin"
+   ]
+  },
+  {
+   "answer": "African Penguin",
+   "tier": 4,
+   "aliases": [
+    "Jackass Penguin",
+    "Cape Penguin",
+    "Black-footed penguin",
+    "Spheniscus demersus"
+   ]
+  },
+  {
+   "answer": "Humboldt Penguin",
+   "tier": 4,
+   "aliases": [
+    "Humboldt",
+    "Peruvian penguin"
+   ]
+  },
+  {
+   "answer": "Galápagos Penguin",
+   "tier": 4,
+   "aliases": [
+    "Galapagos"
+   ]
+  },
+  {
+   "answer": "Magellanic Penguin",
+   "tier": 4,
+   "aliases": [
+    "Magellanic"
+   ]
+  },
+  {
+   "answer": "Yellow-eyed Penguin",
+   "tier": 4,
+   "aliases": [
+    "Yellow-eyed",
+    "Hoiho",
+    "Megadyptes"
+   ]
+  },
+  {
+   "answer": "Elephant Bird",
+   "tier": 4,
+   "aliases": [
+    "Aepyornis",
+    "Aepyornis maximus",
+    "Vorompatra",
+    "Apyornis"
+   ]
+  },
+  {
+   "answer": "Steamer Duck",
+   "tier": 4,
+   "aliases": [
+    "Tachyeres",
+    "Flightless duck"
+   ]
+  },
+  {
+   "answer": "Flightless Cormorant",
+   "tier": 4,
+   "aliases": [
+    "Galápagos Cormorant",
+    "Phalacrocorax harrisi",
+    "Nannopterum harrisi"
+   ]
+  },
+  {
+   "answer": "Kagu",
+   "tier": 4,
+   "aliases": [
+    "Cagou",
+    "Rhynochetos jubatus"
+   ]
+  },
+  {
+   "answer": "Terror Bird",
+   "tier": 4,
+   "aliases": [
+    "Terror birds",
+    "Phorusrhacid",
+    "Phorusrhacos",
+    "Phorusrhacidae"
+   ]
+  },
+  {
+   "answer": "Ratite",
+   "tier": 4,
+   "aliases": [
+    "Ratites"
+   ]
+  },
+  {
+   "answer": "Royal Penguin",
+   "tier": 5,
+   "aliases": [
+    "Eudyptes schlegeli"
+   ]
+  },
+  {
+   "answer": "Fiordland Penguin",
+   "tier": 5,
+   "aliases": [
+    "Fiordland",
+    "Tawaki",
+    "Fiordland crested penguin"
+   ]
+  },
+  {
+   "answer": "Snares Penguin",
+   "tier": 5,
+   "aliases": [
+    "Snares",
+    "Snares crested penguin"
+   ]
+  },
+  {
+   "answer": "Erect-crested Penguin",
+   "tier": 5,
+   "aliases": [
+    "Erect-crested"
+   ]
+  },
+  {
+   "answer": "Greater Rhea",
+   "tier": 5,
+   "aliases": [
+    "American Rhea",
+    "Common rhea",
+    "Rhea americana"
+   ]
+  },
+  {
+   "answer": "Lesser Rhea",
+   "tier": 5,
+   "aliases": [
+    "Darwin's Rhea",
+    "Puna rhea",
+    "Rhea pennata"
+   ]
+  },
+  {
+   "answer": "Southern Cassowary",
+   "tier": 5,
+   "aliases": [
+    "Double-wattled cassowary",
+    "Casuarius casuarius",
+    "Australian cassowary"
+   ]
+  },
+  {
+   "answer": "Northern Cassowary",
+   "tier": 5,
+   "aliases": [
+    "Single-wattled cassowary",
+    "Casuarius unappendiculatus"
+   ]
+  },
+  {
+   "answer": "Dwarf Cassowary",
+   "tier": 5,
+   "aliases": [
+    "Bennett's cassowary",
+    "Casuarius bennetti"
+   ]
+  },
+  {
+   "answer": "North Island Brown Kiwi",
+   "tier": 5,
+   "aliases": [
+    "Brown Kiwi",
+    "North Island kiwi"
+   ]
+  },
+  {
+   "answer": "Great Spotted Kiwi",
+   "tier": 5,
+   "aliases": [
+    "Roroa",
+    "Great grey kiwi",
+    "Spotted kiwi",
+    "Roa"
+   ]
+  },
+  {
+   "answer": "Little Spotted Kiwi",
+   "tier": 5,
+   "aliases": [
+    "Kiwi pukupuku",
+    "Little grey kiwi"
+   ]
+  },
+  {
+   "answer": "Tokoeka",
+   "tier": 5,
+   "aliases": [
+    "Southern Brown Kiwi",
+    "Haast tokoeka",
+    "Stewart Island tokoeka",
+    "Fiordland tokoeka"
+   ]
+  },
+  {
+   "answer": "Rowi",
+   "tier": 5,
+   "aliases": [
+    "Okarito Kiwi",
+    "Okarito brown kiwi"
+   ]
+  },
+  {
+   "answer": "Rodrigues Solitaire",
+   "tier": 5,
+   "aliases": [
+    "Solitaire",
+    "Pezophaps",
+    "Pezophaps solitaria"
+   ]
+  },
+  {
+   "answer": "Giant Moa",
+   "tier": 5,
+   "aliases": [
+    "Dinornis",
+    "South Island giant moa",
+    "North Island giant moa"
+   ]
+  },
+  {
+   "answer": "Lord Howe Woodhen",
+   "tier": 5,
+   "aliases": [
+    "Lord Howe Island woodhen",
+    "Lord Howe rail"
+   ]
+  },
+  {
+   "answer": "Guam Rail",
+   "tier": 5,
+   "aliases": [
+    "Ko'ko'",
+    "Koko bird"
+   ]
+  },
+  {
+   "answer": "Titicaca Grebe",
+   "tier": 5,
+   "aliases": [
+    "Short-winged grebe",
+    "Titicaca flightless grebe",
+    "Flightless grebe"
+   ]
+  },
+  {
+   "answer": "Gastornis",
+   "tier": 5,
+   "aliases": [
+    "Diatryma"
+   ]
+  },
+  {
+   "answer": "Dromornis",
+   "tier": 5,
+   "aliases": [
+    "Mihirung",
+    "Stirton's thunderbird"
+   ]
+  },
+  {
+   "answer": "Hesperornis",
+   "tier": 5,
+   "aliases": [
+    "Hesperornithes"
+   ]
+  },
+  {
+   "answer": "Tasmanian Native-hen",
+   "tier": 5,
+   "aliases": [
+    "Narkie",
+    "Native hen",
+    "Tassie native hen",
+    "Turbo chook"
+   ]
+  },
+  {
+   "answer": "Silkie",
+   "tier": 5,
+   "aliases": [
+    "Silkie chicken",
+    "Silky chicken",
+    "Silkies"
+   ]
+  },
+  {
+   "answer": "Crested Penguin",
+   "tier": 5,
+   "aliases": [
+    "Crested penguins",
+    "Eudyptes"
+   ]
+  },
+  {
+   "answer": "Okinawa Rail",
+   "tier": 5,
+   "aliases": [
+    "Yanbaru kuina"
+   ]
+  },
+  {
+   "answer": "Anthropornis",
+   "tier": 5,
+   "aliases": [
+    "Giant penguin",
+    "Nordenskjold's giant penguin"
+   ]
+  },
+  {
+   "answer": "Kumimanu",
+   "tier": 5
+  },
+  {
+   "answer": "Titanis",
+   "tier": 5,
+   "aliases": [
+    "Titanis walleri"
+   ]
+  },
+  {
+   "answer": "Bullockornis",
+   "tier": 5,
+   "aliases": [
+    "Demon duck of doom",
+    "Demon duck"
+   ]
+  },
+  {
+   "answer": "Mullerornis",
+   "tier": 5
+  },
+  {
+   "answer": "Somali Ostrich",
+   "tier": 5,
+   "aliases": [
+    "Blue-necked ostrich",
+    "Struthio molybdophanes"
+   ]
+  },
+  {
+   "answer": "Aldabra Rail",
+   "tier": 5,
+   "aliases": [
+    "Aldabra white-throated rail"
+   ]
+  },
+  {
+   "answer": "Auckland Teal",
+   "tier": 5,
+   "aliases": [
+    "Auckland Islands teal",
+    "Flightless teal"
+   ]
+  },
+  {
+   "answer": "Campbell Teal",
+   "tier": 5,
+   "aliases": [
+    "Campbell Island teal"
+   ]
+  },
+  {
+   "answer": "Gough Moorhen",
+   "tier": 5,
+   "aliases": [
+    "Gough Island moorhen"
+   ]
+  },
+  {
+   "answer": "Tristan Moorhen",
+   "tier": 5,
+   "aliases": [
+    "Tristan da Cunha moorhen"
+   ]
+  },
+  {
+   "answer": "Moa-nalo",
+   "tier": 5
+  },
+  {
+   "answer": "Adzebill",
+   "tier": 5,
+   "aliases": [
+    "Aptornis"
+   ]
+  },
+  {
+   "answer": "Upland Moa",
+   "tier": 5,
+   "aliases": [
+    "Megalapteryx"
+   ]
+  },
+  {
+   "answer": "Little Bush Moa",
+   "tier": 5,
+   "aliases": [
+    "Anomalopteryx",
+    "Bush moa"
+   ]
+  },
+  {
+   "answer": "Laysan Rail",
+   "tier": 5,
+   "aliases": [
+    "Laysan crake"
+   ]
+  },
+  {
+   "answer": "Wake Island Rail",
+   "tier": 5,
+   "aliases": [
+    "Wake rail"
+   ]
+  },
+  {
+   "answer": "Chatham Rail",
+   "tier": 5
+  },
+  {
+   "answer": "Red Rail",
+   "tier": 5,
+   "aliases": [
+    "Mauritius red rail",
+    "Aphanapteryx"
+   ]
+  },
+  {
+   "answer": "Falkland Steamer Duck",
+   "tier": 5
+  },
+  {
+   "answer": "Magellanic Steamer Duck",
+   "tier": 5,
+   "aliases": [
+    "Fuegian Steamer Duck"
+   ]
+  },
+  {
+   "answer": "Chubut Steamer Duck",
+   "tier": 5,
+   "aliases": [
+    "White-headed steamer duck"
+   ]
+  },
+  {
+   "answer": "Genyornis",
+   "tier": 5
+  },
+  {
+   "answer": "Kelenken",
+   "tier": 5
+  },
+  {
+   "answer": "Brontornis",
+   "tier": 5
+  },
+  {
+   "answer": "Snipe-rail",
+   "tier": 5,
+   "aliases": [
+    "Capellirallus"
+   ]
+  },
+  {
+   "answer": "Hawaiian Rail",
+   "tier": 5,
+   "aliases": [
+    "Hawaiian crake"
+   ]
+  },
+  {
+   "answer": "Saint Helena Crake",
+   "tier": 5,
+   "aliases": [
+    "Saint Helena rail"
+   ]
+  },
+  {
+   "answer": "Makira Moorhen",
+   "tier": 5,
+   "aliases": [
+    "San Cristobal moorhen"
+   ]
+  },
+  {
+   "answer": "Sylviornis",
+   "tier": 5
+  },
+  {
+   "answer": "Vorombe",
+   "tier": 5
+  },
+  {
+   "answer": "King Island Emu",
+   "tier": 5,
+   "aliases": [
+    "Dwarf emu"
+   ]
+  },
+  {
+   "answer": "Kangaroo Island Emu",
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Emu",
+   "tier": 5
+  },
+  {
+   "answer": "Atitlán Grebe",
+   "tier": 5,
+   "aliases": [
+    "Giant Pied-billed Grebe"
+   ]
+  },
+  {
+   "answer": "Apteribis",
+   "tier": 5,
+   "aliases": [
+    "Hawaiian Ibis",
+    "Hawaiian Flightless Ibis"
+   ]
+  },
+  {
+   "answer": "White-flippered Penguin",
+   "tier": 5,
+   "aliases": [
+    "White-flippered little penguin"
+   ]
+  },
+  {
+   "answer": "Brush-tailed Penguin",
+   "tier": 5,
+   "aliases": [
+    "Brush-tailed penguins",
+    "Pygoscelis"
+   ]
+  },
+  {
+   "answer": "Banded Penguin",
+   "tier": 5,
+   "aliases": [
+    "Banded penguins",
+    "Spheniscus"
+   ]
+  },
+  {
+   "answer": "Palaeeudyptes",
+   "tier": 5,
+   "aliases": [
+    "Colossus penguin"
+   ]
+  },
+  {
+   "answer": "Kairuku",
+   "tier": 5
+  },
+  {
+   "answer": "Waimanu",
+   "tier": 5
+  },
+  {
+   "answer": "Pachydyptes",
+   "tier": 5
+  },
+  {
+   "answer": "Icadyptes",
+   "tier": 5
+  },
+  {
+   "answer": "Inkayacu",
+   "tier": 5
+  },
+  {
+   "answer": "Chatham Penguin",
+   "tier": 5,
+   "aliases": [
+    "Chatham Islands penguin"
+   ]
+  },
+  {
+   "answer": "Masai Ostrich",
+   "tier": 5,
+   "aliases": [
+    "Maasai ostrich",
+    "Pink-necked ostrich"
+   ]
+  },
+  {
+   "answer": "Arabian Ostrich",
+   "tier": 5,
+   "aliases": [
+    "Syrian ostrich"
+   ]
+  },
+  {
+   "answer": "North African Ostrich",
+   "tier": 5,
+   "aliases": [
+    "Red-necked ostrich",
+    "Barbary ostrich"
+   ]
+  },
+  {
+   "answer": "South African Ostrich",
+   "tier": 5,
+   "aliases": [
+    "Southern ostrich"
+   ]
+  },
+  {
+   "answer": "Heavy-footed Moa",
+   "tier": 5,
+   "aliases": [
+    "Pachyornis elephantopus",
+    "Pachyornis"
+   ]
+  },
+  {
+   "answer": "Eastern Moa",
+   "tier": 5,
+   "aliases": [
+    "Emeus",
+    "Emeus crassus"
+   ]
+  },
+  {
+   "answer": "Crested Moa",
+   "tier": 5,
+   "aliases": [
+    "Pachyornis australis"
+   ]
+  },
+  {
+   "answer": "Broad-billed Moa",
+   "tier": 5,
+   "aliases": [
+    "Coastal moa",
+    "Stout-legged moa",
+    "Euryapteryx"
+   ]
+  },
+  {
+   "answer": "Mantell's Moa",
+   "tier": 5,
+   "aliases": [
+    "Pachyornis geranoides"
+   ]
+  },
+  {
+   "answer": "North Island Takahe",
+   "tier": 5,
+   "aliases": [
+    "Porphyrio mantelli"
+   ]
+  },
+  {
+   "answer": "Calayan Rail",
+   "tier": 5
+  },
+  {
+   "answer": "Bar-winged Rail",
+   "tier": 5,
+   "aliases": [
+    "Barred-wing rail"
+   ]
+  },
+  {
+   "answer": "Dieffenbach's Rail",
+   "tier": 5,
+   "aliases": [
+    "Dieffenbach rail"
+   ]
+  },
+  {
+   "answer": "Hawkins's Rail",
+   "tier": 5,
+   "aliases": [
+    "Hawkins' rail",
+    "Diaphorapteryx"
+   ]
+  },
+  {
+   "answer": "Ascension Crake",
+   "tier": 5,
+   "aliases": [
+    "Ascension rail"
+   ]
+  },
+  {
+   "answer": "Rodrigues Rail",
+   "tier": 5,
+   "aliases": [
+    "Erythromachus"
+   ]
+  },
+  {
+   "answer": "Henderson Crake",
+   "tier": 5,
+   "aliases": [
+    "Henderson rail"
+   ]
+  },
+  {
+   "answer": "Kosrae Crake",
+   "tier": 5,
+   "aliases": [
+    "Kusaie crake"
+   ]
+  },
+  {
+   "answer": "New Guinea Flightless Rail",
+   "tier": 5,
+   "aliases": [
+    "Megacrex"
+   ]
+  },
+  {
+   "answer": "Invisible Rail",
+   "tier": 5,
+   "aliases": [
+    "Habroptila"
+   ]
+  },
+  {
+   "answer": "Roviana Rail",
+   "tier": 5
+  },
+  {
+   "answer": "Viti Levu Giant Pigeon",
+   "tier": 5,
+   "aliases": [
+    "Natunaornis"
+   ]
+  },
+  {
+   "answer": "Xenicibis",
+   "tier": 5,
+   "aliases": [
+    "Jamaican ibis",
+    "Jamaican flightless ibis"
+   ]
+  },
+  {
+   "answer": "Long-legged Bunting",
+   "tier": 5,
+   "aliases": [
+    "Emberiza alcoveri"
+   ]
+  },
+  {
+   "answer": "Patagopteryx",
+   "tier": 5
+  },
+  {
+   "answer": "Baptornis",
+   "tier": 5
+  },
+  {
+   "answer": "Mancalla",
+   "tier": 5,
+   "aliases": [
+    "Mancalline auk",
+    "Mancallines"
+   ]
+  },
+  {
+   "answer": "Chendytes",
+   "tier": 5
+  },
+  {
+   "answer": "Cnemiornis",
+   "tier": 5,
+   "aliases": [
+    "New Zealand goose"
+   ]
+  },
+  {
+   "answer": "Finsch's Duck",
+   "tier": 5,
+   "aliases": [
+    "Finsch duck"
+   ]
+  },
+  {
+   "answer": "Amsterdam Duck",
+   "tier": 5,
+   "aliases": [
+    "Amsterdam Island duck"
+   ]
+  },
+  {
+   "answer": "Kauai Mole Duck",
+   "tier": 5,
+   "aliases": [
+    "Talpanas"
+   ]
+  },
+  {
+   "answer": "Junin Grebe",
+   "tier": 5
+  },
+  {
+   "answer": "Giant Coot",
+   "tier": 5
+  },
+  {
+   "answer": "Indian Runner Duck",
+   "tier": 5,
+   "aliases": [
+    "Runner duck",
+    "Indian runner"
+   ]
+  },
+  {
+   "answer": "Domestic Turkey",
+   "tier": 5,
+   "aliases": [
+    "Broad Breasted White",
+    "Farm turkey"
+   ]
+  },
+  {
+   "answer": "Stephens Island Wren",
+   "tier": 5,
+   "aliases": [
+    "Lyall's Wren"
+   ]
+  },
+  {
+   "answer": "Inaccessible Island Rail",
+   "tier": 5,
+   "aliases": [
+    "Inaccessible rail",
+    "Flightless rail"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Flying fox"
+   ],
+   "reason": "A bat is a mammal, not a bird."
+  },
+  {
+   "answer": "Pterodactyl",
+   "aliases": [
+    "Pterosaur",
+    "Pteranodon"
+   ],
+   "reason": "A flying reptile, not a bird."
+  },
+  {
+   "answer": "Phoenix",
+   "aliases": [
+    "Thunderbird",
+    "Roc",
+    "Griffin",
+    "Big Bird",
+    "Tweety",
+    "Woody Woodpecker",
+    "Daffy Duck",
+    "Donald Duck"
+   ],
+   "reason": "A bird of story. The deep wants a real one."
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Bee",
+    "Dragonfly",
+    "Moth"
+   ],
+   "reason": "An insect, not a bird."
+  }
+ ],
+ "section": "World"
+}

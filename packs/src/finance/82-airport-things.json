@@ -1,0 +1,768 @@
+{
+ "id": "finance-airport-things",
+ "text": "Name something you would find at an airport.",
+ "category": "misc",
+ "flavor": "Planes rumble out over the bay at dusk. From the seabed they look like slow, bright fish.",
+ "rules": "Any person, place, machine or thing you would find at an airport, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Plane",
+   "aliases": [
+    "Planes",
+    "Aeroplane",
+    "Aeroplanes",
+    "Airplane",
+    "Airplanes",
+    "Jet",
+    "Jets",
+    "Aircraft",
+    "Jumbo jet",
+    "Plain",
+    "Aeroplain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Pilots",
+    "Captain",
+    "Co-pilot",
+    "First officer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Suitcase",
+   "aliases": [
+    "Suitcases",
+    "Luggage",
+    "Baggage",
+    "Bags",
+    "Bag",
+    "Case",
+    "Lugage",
+    "Carry-on",
+    "Hand luggage",
+    "Cabin bag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Runway",
+   "aliases": [
+    "Runways",
+    "Airstrip",
+    "Tarmac"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flight attendant",
+   "aliases": [
+    "Flight attendants",
+    "Air hostess",
+    "Hostess",
+    "Steward",
+    "Stewardess",
+    "Cabin crew",
+    "Crew",
+    "Air steward"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Passport",
+   "aliases": [
+    "Passports",
+    "Pasport",
+    "Passport control"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ticket",
+   "aliases": [
+    "Tickets",
+    "Boarding pass",
+    "Boarding passes",
+    "Plane ticket",
+    "E-ticket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Security",
+   "aliases": [
+    "Security check",
+    "Security guard",
+    "Security guards",
+    "Metal detector",
+    "Scanner",
+    "X-ray machine",
+    "Body scanner",
+    "Bag scanner",
+    "Airport security"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Check-in",
+   "aliases": [
+    "Check-in desk",
+    "Check-in counter",
+    "Bag drop",
+    "Kiosk",
+    "Self check-in"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Control tower",
+   "aliases": [
+    "Air traffic control",
+    "Tower",
+    "Air traffic controller",
+    "Air traffic controllers",
+    "ATC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gate",
+   "aliases": [
+    "Gates",
+    "Departure gate",
+    "Boarding gate",
+    "Aerobridge",
+    "Air bridge",
+    "Jet bridge",
+    "Jetway",
+    "Stairs",
+    "Boarding stairs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baggage claim",
+   "aliases": [
+    "Baggage carousel",
+    "Carousel",
+    "Luggage carousel",
+    "Conveyor belt",
+    "Baggage belt",
+    "Lost luggage",
+    "Baggage reclaim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Departures board",
+   "aliases": [
+    "Departure board",
+    "Arrivals board",
+    "Flight board",
+    "Screens",
+    "Flight information",
+    "Timetable",
+    "Departures",
+    "Arrivals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terminal",
+   "aliases": [
+    "Terminals",
+    "International terminal",
+    "Domestic terminal",
+    "Lounge",
+    "Lounges",
+    "Qantas Club",
+    "Departure lounge",
+    "Waiting area"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duty free",
+   "aliases": [
+    "Duty free shop",
+    "Shops",
+    "Shopping",
+    "Newsagent",
+    "Bookshop",
+    "Souvenir shop",
+    "Souvenirs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cafe",
+   "aliases": [
+    "Cafes",
+    "Coffee",
+    "Coffee shop",
+    "Food court",
+    "Restaurant",
+    "Restaurants",
+    "McDonald's",
+    "Hungry Jack's",
+    "Bar",
+    "Vending machine",
+    "Snacks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilets",
+   "aliases": [
+    "Toilet",
+    "Bathroom",
+    "Restroom",
+    "Loos",
+    "Baby change room",
+    "Showers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trolley",
+   "aliases": [
+    "Trolleys",
+    "Luggage trolley",
+    "Baggage trolley",
+    "Cart",
+    "Carts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Escalator",
+   "aliases": [
+    "Escalators",
+    "Travelator",
+    "Moving walkway",
+    "Travelators",
+    "Lift",
+    "Lifts",
+    "Elevator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Customs",
+   "aliases": [
+    "Customs officer",
+    "Border force",
+    "Immigration",
+    "Border control",
+    "SmartGate",
+    "Passport scanner",
+    "Visa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sniffer dog",
+   "aliases": [
+    "Sniffer dogs",
+    "Beagle",
+    "Detector dog",
+    "Drug dog",
+    "Police dog",
+    "Police",
+    "Federal police",
+    "Police officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helicopter",
+   "aliases": [
+    "Helicopters",
+    "Cargo plane",
+    "Private jet",
+    "Small plane",
+    "Light aircraft",
+    "Seaplane",
+    "Glider",
+    "A380",
+    "Airbus",
+    "Boeing",
+    "747",
+    "Dreamliner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Airline",
+   "aliases": [
+    "Airlines",
+    "Qantas",
+    "Virgin",
+    "Virgin Australia",
+    "Jetstar",
+    "Rex",
+    "Emirates",
+    "Singapore Airlines",
+    "Air New Zealand",
+    "Cathay Pacific"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fuel truck",
+   "aliases": [
+    "Fuel tanker",
+    "Baggage train",
+    "Tug",
+    "Tow tractor",
+    "Pushback tug",
+    "Catering truck",
+    "Fire truck",
+    "Airport fire engine",
+    "Bus",
+    "Shuttle bus",
+    "Shuttle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ground crew",
+   "aliases": [
+    "Baggage handler",
+    "Baggage handlers",
+    "Marshaller",
+    "Marshal",
+    "Ramp worker",
+    "Engineer",
+    "Engineers",
+    "Mechanic",
+    "Cleaners",
+    "Cleaner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hangar",
+   "aliases": [
+    "Hangars",
+    "Hanger",
+    "Workshop",
+    "Maintenance hangar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Windsock",
+   "aliases": [
+    "Runway lights",
+    "Landing lights",
+    "Radar",
+    "Beacon",
+    "Taxiway",
+    "Apron",
+    "Helipad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taxi",
+   "aliases": [
+    "Taxis",
+    "Taxi rank",
+    "Uber",
+    "Car park",
+    "Parking",
+    "Long-term parking",
+    "Drop-off zone",
+    "Kiss and drop",
+    "Pick-up zone",
+    "Airport train",
+    "Skybus",
+    "Bus stop",
+    "Hire car",
+    "Rental car",
+    "Car hire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Families",
+   "aliases": [
+    "People",
+    "Travellers",
+    "Travelers",
+    "Tourists",
+    "Business people",
+    "Backpackers",
+    "Crowds",
+    "Queue",
+    "Queues",
+    "Line",
+    "Lines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hugs",
+   "aliases": [
+    "Hugging",
+    "Crying",
+    "Goodbyes",
+    "Hellos",
+    "Welcome sign",
+    "Name sign",
+    "Balloons",
+    "Flowers",
+    "Reunion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neck pillow",
+   "aliases": [
+    "Travel pillow",
+    "Headphones",
+    "Earphones",
+    "Eye mask",
+    "Book",
+    "Magazine",
+    "Phone",
+    "Phone charger",
+    "Charging station",
+    "Laptop",
+    "Tablet",
+    "iPad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Passport photo",
+   "aliases": [
+    "Visa papers",
+    "Arrival card",
+    "Incoming passenger card",
+    "Customs form",
+    "Tag",
+    "Luggage tag",
+    "Bag tag",
+    "Name tag",
+    "Sticker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Luggage scales",
+    "Weighing scales",
+    "Overweight bag",
+    "Excess baggage",
+    "Liquids bag",
+    "Clear bag",
+    "Tray",
+    "Trays",
+    "Plastic tray",
+    "Boarding call",
+    "Announcement",
+    "Announcements",
+    "Loudspeaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Delay",
+   "aliases": [
+    "Delays",
+    "Delayed flight",
+    "Cancelled flight",
+    "Cancellation",
+    "Late flight",
+    "Waiting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "Big windows",
+    "Viewing deck",
+    "Observation deck",
+    "Plane spotting",
+    "Plane spotters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money exchange",
+   "aliases": [
+    "Currency exchange",
+    "ATM",
+    "Travelex",
+    "Money changer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chairs",
+   "aliases": [
+    "Seats",
+    "Seat",
+    "Benches",
+    "Rows of seats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheelchair",
+   "aliases": [
+    "Wheelchairs",
+    "Pram",
+    "Prams",
+    "Stroller",
+    "Strollers",
+    "Buggy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Airport hotel",
+   "aliases": [
+    "Hotel",
+    "Hotels",
+    "Motel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trolley collector",
+   "aliases": [
+    "Information desk",
+    "Help desk",
+    "Lost and found",
+    "Lost property",
+    "Customer service"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birds",
+   "aliases": [
+    "Birds on the runway",
+    "Seagulls",
+    "Pigeons",
+    "Sparrows",
+    "Ibis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air marshal",
+   "tier": 3
+  },
+  {
+   "answer": "Duty manager",
+   "tier": 3
+  },
+  {
+   "answer": "Bird scarer",
+   "tier": 3,
+   "aliases": [
+    "Bird control",
+    "Falconer"
+   ]
+  },
+  {
+   "answer": "Jet blast",
+   "tier": 3
+  },
+  {
+   "answer": "Jet blast deflector",
+   "tier": 3,
+   "aliases": [
+    "Blast fence"
+   ]
+  },
+  {
+   "answer": "Instrument landing system",
+   "tier": 3,
+   "aliases": [
+    "ILS"
+   ]
+  },
+  {
+   "answer": "VOR",
+   "tier": 3
+  },
+  {
+   "answer": "Approach lights",
+   "tier": 3
+  },
+  {
+   "answer": "PAPI lights",
+   "tier": 3,
+   "aliases": [
+    "PAPI"
+   ]
+  },
+  {
+   "answer": "Arresting gear",
+   "tier": 3
+  },
+  {
+   "answer": "Black box",
+   "tier": 3,
+   "aliases": [
+    "Flight recorder"
+   ]
+  },
+  {
+   "answer": "Cockpit",
+   "tier": 3
+  },
+  {
+   "answer": "Galley",
+   "tier": 3
+  },
+  {
+   "answer": "Overhead locker",
+   "tier": 3,
+   "aliases": [
+    "Overhead bin",
+    "Overhead lockers"
+   ]
+  },
+  {
+   "answer": "Life jacket",
+   "tier": 3
+  },
+  {
+   "answer": "Oxygen mask",
+   "tier": 3
+  },
+  {
+   "answer": "Tray table",
+   "tier": 3
+  },
+  {
+   "answer": "Sick bag",
+   "tier": 3,
+   "aliases": [
+    "Airsick bag"
+   ]
+  },
+  {
+   "answer": "Toblerone",
+   "tier": 3
+  },
+  {
+   "answer": "Frequent flyer card",
+   "tier": 3
+  },
+  {
+   "answer": "Priority lane",
+   "tier": 3,
+   "aliases": [
+    "Fast track"
+   ]
+  },
+  {
+   "answer": "Quarantine",
+   "tier": 3,
+   "aliases": [
+    "Biosecurity"
+   ]
+  },
+  {
+   "answer": "Biosecurity bin",
+   "tier": 3,
+   "aliases": [
+    "Amnesty bin"
+   ]
+  },
+  {
+   "answer": "De-icing truck",
+   "tier": 3,
+   "aliases": [
+    "De-icer"
+   ]
+  },
+  {
+   "answer": "Snow plough",
+   "tier": 3
+  },
+  {
+   "answer": "Runway sweeper",
+   "tier": 3
+  },
+  {
+   "answer": "Kingsford Smith",
+   "tier": 3,
+   "aliases": [
+    "Sydney Airport"
+   ]
+  },
+  {
+   "answer": "Tullamarine",
+   "tier": 3,
+   "aliases": [
+    "Melbourne Airport"
+   ]
+  },
+  {
+   "answer": "Heathrow",
+   "tier": 3
+  },
+  {
+   "answer": "JFK",
+   "tier": 3
+  },
+  {
+   "answer": "LAX",
+   "tier": 3
+  },
+  {
+   "answer": "Dubai Airport",
+   "tier": 3
+  },
+  {
+   "answer": "Haneda",
+   "tier": 3
+  },
+  {
+   "answer": "Narita",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Airport",
+   "tier": 3
+  },
+  {
+   "answer": "Perth Airport",
+   "tier": 3
+  },
+  {
+   "answer": "Rain Vortex",
+   "aliases": [
+    "HSBC Rain Vortex",
+    "Jewel waterfall"
+   ],
+   "tier": 6,
+   "lore": "The world's tallest indoor waterfall, about 40 metres high, pours from a glass roof at Jewel Changi Airport in Singapore."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Train station",
+   "aliases": [
+    "Bus station",
+    "Harbour"
+   ],
+   "reason": "That is a different place to travel from. Name something at an airport."
+  }
+ ],
+ "section": "Money in culture"
+}

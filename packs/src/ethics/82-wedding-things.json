@@ -1,0 +1,857 @@
+{
+ "id": "ethics-wedding-things",
+ "text": "Name something you would see at a wedding.",
+ "category": "misc",
+ "flavor": "A wedding on the clifftop, veils lifting in the sea wind. Every guest is smiling, and one of them is wet.",
+ "rules": "Any person, thing, food or tradition you would usually see at a wedding, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Bride",
+   "aliases": [
+    "Brides",
+    "Bridee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Groom",
+   "aliases": [
+    "Grooms",
+    "Bridegroom",
+    "Husband",
+    "Wife",
+    "Husband and wife"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wedding dress",
+   "aliases": [
+    "Wedding gown",
+    "White dress",
+    "Bridal gown",
+    "Dress",
+    "Weding dress"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wedding cake",
+   "aliases": [
+    "Cake",
+    "Wedding cakes",
+    "Tiered cake",
+    "Weding cake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rings",
+   "aliases": [
+    "Ring",
+    "Wedding ring",
+    "Wedding rings",
+    "Wedding band",
+    "Wedding bands",
+    "Engagement ring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Flower",
+    "Bouquet",
+    "Bouquets",
+    "Boquet",
+    "Bokay",
+    "Bunch of flowers",
+    "Posy",
+    "Roses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Veil",
+   "aliases": [
+    "Veils",
+    "Bridal veil",
+    "Vail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kiss",
+   "aliases": [
+    "Kissing",
+    "First kiss",
+    "You may kiss the bride"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Suit",
+   "aliases": [
+    "Suits",
+    "Tuxedo",
+    "Tux",
+    "Tuxedos",
+    "Bow tie",
+    "Tie",
+    "Waistcoat",
+    "Buttonhole",
+    "Boutonniere",
+    "Corsage"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Photographer",
+   "aliases": [
+    "Photos",
+    "Photo",
+    "Photographs",
+    "Camera",
+    "Wedding photos",
+    "Videographer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bridesmaid",
+   "aliases": [
+    "Bridesmaids",
+    "Maid of honour",
+    "Maid of honor",
+    "Matron of honour",
+    "Bridesmaid dress",
+    "Bridesmaid dresses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Best man",
+   "aliases": [
+    "Groomsman",
+    "Groomsmen",
+    "Usher",
+    "Ushers",
+    "Best man's speech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flower girl",
+   "aliases": [
+    "Flower girls",
+    "Page boy",
+    "Page boys",
+    "Ring bearer",
+    "Petals",
+    "Rose petals",
+    "Flower petals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guests",
+   "aliases": [
+    "Guest",
+    "Family",
+    "Friends",
+    "Relatives",
+    "Aunties",
+    "Uncles",
+    "Cousins",
+    "Grandparents",
+    "Parents",
+    "Mother of the bride",
+    "Father of the bride"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celebrant",
+   "aliases": [
+    "Marriage celebrant",
+    "Minister",
+    "Priest",
+    "Vicar",
+    "Rabbi",
+    "Imam",
+    "Officiant",
+    "Pastor",
+    "Registrar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vows",
+   "aliases": [
+    "Wedding vows",
+    "I do",
+    "I do's",
+    "Promises"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aisle",
+   "aliases": [
+    "Walking down the aisle",
+    "Red carpet",
+    "Aisle runner",
+    "Arch",
+    "Wedding arch",
+    "Flower arch",
+    "Altar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Church",
+   "aliases": [
+    "Chapel",
+    "Garden",
+    "Beach wedding",
+    "Vineyard",
+    "Reception centre",
+    "Venue",
+    "Marquee",
+    "Tent",
+    "Barn",
+    "Function room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Band",
+    "DJ",
+    "Wedding march",
+    "Here Comes the Bride",
+    "Organ",
+    "Organist",
+    "String quartet",
+    "Violin",
+    "Harp",
+    "Pianist",
+    "Singer",
+    "Choir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First dance",
+   "aliases": [
+    "Dance",
+    "Dancing",
+    "Dance floor",
+    "Bridal waltz",
+    "Waltz",
+    "Chicken Dance",
+    "Nutbush",
+    "Macarena",
+    "Conga line",
+    "YMCA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speech",
+   "aliases": [
+    "Speeches",
+    "Toast",
+    "Toasts",
+    "Microphone",
+    "Mic",
+    "MC",
+    "Master of ceremonies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Champagne",
+   "aliases": [
+    "Bubbly",
+    "Prosecco",
+    "Wine",
+    "Drinks",
+    "Bar",
+    "Glasses",
+    "Champagne glasses",
+    "Champagne tower",
+    "Cocktails",
+    "Punch",
+    "Mocktails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food",
+   "aliases": [
+    "Dinner",
+    "Buffet",
+    "Canapes",
+    "Entree",
+    "Main course",
+    "Dessert",
+    "Platters",
+    "Finger food",
+    "Cheese platter",
+    "Grazing table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Lolly buffet",
+    "Lolly bar",
+    "Sugared almonds",
+    "Bomboniere",
+    "Bonbonniere",
+    "Favours",
+    "Wedding favours",
+    "Party favours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table",
+   "aliases": [
+    "Tables",
+    "Chairs",
+    "Seating plan",
+    "Seating chart",
+    "Place cards",
+    "Name cards",
+    "Tablecloth",
+    "Centrepiece",
+    "Centerpieces",
+    "Candles",
+    "Candle",
+    "Fairy lights",
+    "Lanterns",
+    "Bunting",
+    "Balloons",
+    "Decorations",
+    "Streamers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throwing the bouquet",
+   "aliases": [
+    "Bouquet toss",
+    "Garter",
+    "Garter toss",
+    "Catching the bouquet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cutting the cake",
+   "aliases": [
+    "Cake cutting",
+    "Cake knife",
+    "Cake topper",
+    "Cake toppers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Confetti",
+   "aliases": [
+    "Rice",
+    "Throwing rice",
+    "Bubbles",
+    "Sparklers",
+    "Bubbles send-off",
+    "Petal toss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Wedding car",
+    "Limo",
+    "Limousine",
+    "Horse and carriage",
+    "Carriage",
+    "Just Married sign",
+    "Cans on the car",
+    "Tin cans",
+    "Vintage car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Invitation",
+   "aliases": [
+    "Invitations",
+    "Invites",
+    "Wedding invitation",
+    "RSVP",
+    "Save the date"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gifts",
+   "aliases": [
+    "Gift",
+    "Presents",
+    "Present",
+    "Wedding presents",
+    "Gift table",
+    "Card box",
+    "Wishing well",
+    "Envelopes",
+    "Cards",
+    "Wedding cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guest book",
+   "aliases": [
+    "Signing the register",
+    "Marriage certificate",
+    "Register",
+    "Certificate",
+    "Signing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "High heels",
+    "Heels",
+    "Fancy shoes",
+    "Something old",
+    "Something new",
+    "Something borrowed",
+    "Something blue",
+    "Sixpence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiara",
+   "aliases": [
+    "Hairpiece",
+    "Flower crown",
+    "Fascinator",
+    "Fascinators",
+    "Hat",
+    "Hats",
+    "Hair clips",
+    "Updo",
+    "Makeup",
+    "Hairdresser",
+    "Make-up artist",
+    "Jewellery",
+    "Necklace",
+    "Earrings",
+    "Pearls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tears",
+   "aliases": [
+    "Crying",
+    "Happy tears",
+    "Laughing",
+    "Smiling",
+    "Hugs",
+    "Hugging",
+    "Clapping",
+    "Cheering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honeymoon",
+   "aliases": [
+    "Going away",
+    "Getaway car",
+    "Send-off",
+    "Holiday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photo booth",
+   "aliases": [
+    "Props",
+    "Selfies",
+    "Polaroids",
+    "Instax",
+    "Disposable cameras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kids table",
+   "aliases": [
+    "Children",
+    "Kids",
+    "Babies",
+    "Baby crying",
+    "Running around"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Love heart",
+   "aliases": [
+    "Hearts",
+    "Heart",
+    "Love",
+    "Doves",
+    "White doves",
+    "Dove release",
+    "Butterflies",
+    "Butterfly release",
+    "Swans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wedding planner",
+   "aliases": [
+    "Planner",
+    "Caterer",
+    "Catering",
+    "Waiter",
+    "Waiters",
+    "Waitress",
+    "Florist",
+    "Baker",
+    "Cake maker",
+    "Staff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bucks party",
+   "aliases": [
+    "Hens party",
+    "Hens night",
+    "Bucks night",
+    "Engagement party",
+    "Rehearsal dinner",
+    "Kitchen tea",
+    "Bridal shower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gown train",
+   "aliases": [
+    "Train",
+    "Lace",
+    "Silk",
+    "Satin",
+    "Tulle",
+    "Beading",
+    "Sequins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breaking the glass",
+   "tier": 3
+  },
+  {
+   "answer": "Chuppah",
+   "tier": 3,
+   "aliases": [
+    "Huppah"
+   ]
+  },
+  {
+   "answer": "Hora",
+   "tier": 3,
+   "aliases": [
+    "Chair dance"
+   ]
+  },
+  {
+   "answer": "Ketubah",
+   "tier": 3
+  },
+  {
+   "answer": "Mehndi",
+   "tier": 3,
+   "aliases": [
+    "Henna"
+   ]
+  },
+  {
+   "answer": "Sangeet",
+   "tier": 3
+  },
+  {
+   "answer": "Baraat",
+   "tier": 3
+  },
+  {
+   "answer": "Mandap",
+   "tier": 3
+  },
+  {
+   "answer": "Lehenga",
+   "tier": 3
+  },
+  {
+   "answer": "Sherwani",
+   "tier": 3
+  },
+  {
+   "answer": "Sari",
+   "tier": 3,
+   "aliases": [
+    "Saree"
+   ]
+  },
+  {
+   "answer": "Garland exchange",
+   "tier": 3,
+   "aliases": [
+    "Jaimala",
+    "Varmala"
+   ]
+  },
+  {
+   "answer": "Tea ceremony",
+   "tier": 3
+  },
+  {
+   "answer": "Qipao",
+   "tier": 3,
+   "aliases": [
+    "Cheongsam"
+   ]
+  },
+  {
+   "answer": "Red envelopes",
+   "tier": 3,
+   "aliases": [
+    "Hongbao"
+   ]
+  },
+  {
+   "answer": "Double happiness",
+   "tier": 3
+  },
+  {
+   "answer": "Haka",
+   "tier": 3
+  },
+  {
+   "answer": "Kava ceremony",
+   "tier": 3
+  },
+  {
+   "answer": "Money dance",
+   "tier": 3,
+   "aliases": [
+    "Dollar dance"
+   ]
+  },
+  {
+   "answer": "Sword arch",
+   "tier": 3
+  },
+  {
+   "answer": "Bagpiper",
+   "tier": 3,
+   "aliases": [
+    "Bagpipes",
+    "Piper"
+   ]
+  },
+  {
+   "answer": "Kilt",
+   "tier": 3,
+   "aliases": [
+    "Kilts"
+   ]
+  },
+  {
+   "answer": "Handfasting",
+   "tier": 3
+  },
+  {
+   "answer": "Jumping the broom",
+   "tier": 3
+  },
+  {
+   "answer": "Lasso",
+   "tier": 3
+  },
+  {
+   "answer": "Arras",
+   "tier": 3,
+   "aliases": [
+    "Wedding coins"
+   ]
+  },
+  {
+   "answer": "Croquembouche",
+   "tier": 3
+  },
+  {
+   "answer": "Naked cake",
+   "tier": 3
+  },
+  {
+   "answer": "Groom's cake",
+   "tier": 3
+  },
+  {
+   "answer": "Fruitcake",
+   "tier": 3
+  },
+  {
+   "answer": "Donut wall",
+   "tier": 3,
+   "aliases": [
+    "Doughnut wall"
+   ]
+  },
+  {
+   "answer": "Cupcake tower",
+   "tier": 3
+  },
+  {
+   "answer": "Cheese wheel cake",
+   "tier": 3
+  },
+  {
+   "answer": "Pavlova",
+   "tier": 3
+  },
+  {
+   "answer": "Cravat",
+   "tier": 3
+  },
+  {
+   "answer": "Morning suit",
+   "tier": 3
+  },
+  {
+   "answer": "Top hat",
+   "tier": 3
+  },
+  {
+   "answer": "Cummerbund",
+   "tier": 3
+  },
+  {
+   "answer": "Cufflinks",
+   "tier": 3
+  },
+  {
+   "answer": "Pocket square",
+   "tier": 3
+  },
+  {
+   "answer": "Waistcoat chain",
+   "tier": 3
+  },
+  {
+   "answer": "Chair covers",
+   "tier": 3,
+   "aliases": [
+    "Chair sashes"
+   ]
+  },
+  {
+   "answer": "Table numbers",
+   "tier": 3
+  },
+  {
+   "answer": "Menu cards",
+   "tier": 3
+  },
+  {
+   "answer": "Monogram",
+   "tier": 3
+  },
+  {
+   "answer": "Neon sign",
+   "tier": 3
+  },
+  {
+   "answer": "Flower wall",
+   "tier": 3
+  },
+  {
+   "answer": "Hay bales",
+   "tier": 3
+  },
+  {
+   "answer": "Festoon lights",
+   "tier": 3
+  },
+  {
+   "answer": "Bridal party",
+   "tier": 3
+  },
+  {
+   "answer": "Wedding party",
+   "tier": 3
+  },
+  {
+   "answer": "Plus one",
+   "tier": 3
+  },
+  {
+   "answer": "Wedding crasher",
+   "tier": 3
+  },
+  {
+   "answer": "Ring cushion",
+   "tier": 3,
+   "aliases": [
+    "Ring pillow"
+   ]
+  },
+  {
+   "answer": "Unity candle",
+   "tier": 3
+  },
+  {
+   "answer": "Sand ceremony",
+   "tier": 3
+  },
+  {
+   "answer": "Tree planting",
+   "tier": 3
+  },
+  {
+   "answer": "Koumbaros",
+   "tier": 6,
+   "lore": "In a Greek Orthodox wedding, the sponsor who swaps crowns called stefana between the couple three times. It is a great honour, like a best man."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Birthday",
+   "aliases": [
+    "Graduation",
+    "School",
+    "Halloween"
+   ],
+   "reason": "That is a different occasion. Name something at a wedding."
+  }
+ ],
+ "section": "Foundations"
+}

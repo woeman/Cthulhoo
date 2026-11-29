@@ -1,0 +1,819 @@
+{
+ "id": "chemistry-yellow-things",
+ "text": "Name something that is usually yellow.",
+ "category": "misc",
+ "flavor": "Bright as a lamp on a buoy, bright as a warning. Down here the only gold is in old wrecks.",
+ "rules": "Anything that is yellow, or mostly yellow, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas",
+    "Bananna",
+    "Banannas",
+    "Bannana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sunshine",
+    "Sunlight"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lemon",
+   "aliases": [
+    "Lemons",
+    "Lemmon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Rubber duck",
+    "Rubber ducky",
+    "Rubber duckie",
+    "Duckling",
+    "Ducklings",
+    "Ducky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chick",
+   "aliases": [
+    "Chicks",
+    "Baby chick",
+    "Baby chicken"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheddar",
+    "Cheese slice",
+    "Swiss cheese",
+    "Chese"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunflower",
+   "aliases": [
+    "Sunflowers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "School bus",
+   "aliases": [
+    "Yellow bus",
+    "Skool bus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Taxi",
+   "aliases": [
+    "Taxis",
+    "Cab",
+    "Yellow cab",
+    "Taxi cab"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Egg yolk",
+   "aliases": [
+    "Yolk",
+    "Yoke",
+    "Egg yoke",
+    "Yolks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Corn",
+   "aliases": [
+    "Sweetcorn",
+    "Corn on the cob",
+    "Popcorn",
+    "Maize"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butter",
+   "aliases": [
+    "Margarine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Custard",
+   "aliases": [
+    "Custerd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mustard",
+   "aliases": [
+    "Mustad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Pineapples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "tier": 2,
+   "aliases": [
+    "Mangoes",
+    "Mangos"
+   ]
+  },
+  {
+   "answer": "Banana split",
+   "tier": 2
+  },
+  {
+   "answer": "Lemon tart",
+   "tier": 2,
+   "aliases": [
+    "Lemon meringue"
+   ]
+  },
+  {
+   "answer": "Passionfruit pulp",
+   "tier": 2
+  },
+  {
+   "answer": "Honey",
+   "aliases": [
+    "Honey bee",
+    "Honeycomb",
+    "Hunny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Bumblebee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daffodil",
+   "tier": 2,
+   "aliases": [
+    "Daffodils"
+   ]
+  },
+  {
+   "answer": "Dandelion",
+   "tier": 2,
+   "aliases": [
+    "Dandelions"
+   ]
+  },
+  {
+   "answer": "Buttercup",
+   "tier": 2,
+   "aliases": [
+    "Buttercups"
+   ]
+  },
+  {
+   "answer": "Wattle",
+   "tier": 2,
+   "aliases": [
+    "Golden wattle"
+   ]
+  },
+  {
+   "answer": "Canary",
+   "tier": 2,
+   "aliases": [
+    "Canaries"
+   ]
+  },
+  {
+   "answer": "Budgie",
+   "tier": 2,
+   "aliases": [
+    "Yellow budgie"
+   ]
+  },
+  {
+   "answer": "Cockatoo crest",
+   "tier": 2,
+   "aliases": [
+    "Sulphur-crested cockatoo"
+   ]
+  },
+  {
+   "answer": "Goldfinch",
+   "tier": 2
+  },
+  {
+   "answer": "Pikachu",
+   "tier": 2
+  },
+  {
+   "answer": "Minions",
+   "aliases": [
+    "Minion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SpongeBob",
+   "aliases": [
+    "SpongeBob SquarePants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Simpsons",
+   "tier": 2,
+   "aliases": [
+    "Homer",
+    "Bart",
+    "Homer Simpson"
+   ]
+  },
+  {
+   "answer": "Big Bird",
+   "tier": 2
+  },
+  {
+   "answer": "Tweety",
+   "tier": 2,
+   "aliases": [
+    "Tweety Bird"
+   ]
+  },
+  {
+   "answer": "Pac-Man",
+   "tier": 2
+  },
+  {
+   "answer": "Smiley face",
+   "aliases": [
+    "Smiley",
+    "Emoji",
+    "Smiley emoji",
+    "Happy face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "aliases": [
+    "Highlighters",
+    "Yellow highlighter",
+    "Texta",
+    "Highlighter pen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticky note",
+   "aliases": [
+    "Sticky notes",
+    "Post-it",
+    "Post-it note"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pencil",
+   "aliases": [
+    "Pencils",
+    "Lead pencil",
+    "HB pencil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tennis ball",
+   "aliases": [
+    "Tennis balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Traffic light",
+   "aliases": [
+    "Amber light",
+    "Orange light",
+    "Yellow light",
+    "Amber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hi-vis",
+   "aliases": [
+    "High-vis",
+    "Hi-vis vest",
+    "Safety vest",
+    "Fluoro vest",
+    "Fluro vest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hard hat",
+   "aliases": [
+    "Builder's hat",
+    "Construction hat",
+    "Safety helmet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raincoat",
+   "aliases": [
+    "Rain jacket",
+    "Gumboots",
+    "Yellow gumboots",
+    "Sou'wester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Gold coin",
+    "Gold bar",
+    "Gold medal",
+    "Gold coins",
+    "Golden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star",
+   "aliases": [
+    "Stars",
+    "Gold star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning",
+   "aliases": [
+    "Lightning bolt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Desert sand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasp",
+   "tier": 2
+  },
+  {
+   "answer": "Hornet",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow jacket",
+   "tier": 2
+  },
+  {
+   "answer": "Lemonade",
+   "tier": 2
+  },
+  {
+   "answer": "Lemon juice",
+   "tier": 2
+  },
+  {
+   "answer": "Pineapple juice",
+   "tier": 2
+  },
+  {
+   "answer": "Banana smoothie",
+   "tier": 2
+  },
+  {
+   "answer": "Egg nog",
+   "tier": 2
+  },
+  {
+   "answer": "Chips",
+   "tier": 2,
+   "aliases": [
+    "Hot chips",
+    "French fries",
+    "Fries"
+   ]
+  },
+  {
+   "answer": "Crisps",
+   "tier": 2,
+   "aliases": [
+    "Potato chips"
+   ]
+  },
+  {
+   "answer": "Cheese and Bacon ball",
+   "aliases": [
+    "Cheezels",
+    "Twisties",
+    "Cheese Twisties"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scrambled eggs",
+   "aliases": [
+    "Fried egg",
+    "Omelette",
+    "Omelet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pasta",
+   "tier": 2,
+   "aliases": [
+    "Spaghetti",
+    "Noodles",
+    "Mac and cheese"
+   ]
+  },
+  {
+   "answer": "Rice",
+   "tier": 2,
+   "aliases": [
+    "Fried rice"
+   ]
+  },
+  {
+   "answer": "Banana bread",
+   "tier": 2
+  },
+  {
+   "answer": "Sponge cake",
+   "tier": 2
+  },
+  {
+   "answer": "Cake",
+   "tier": 2
+  },
+  {
+   "answer": "Pancakes",
+   "tier": 2
+  },
+  {
+   "answer": "Pikelets",
+   "tier": 2
+  },
+  {
+   "answer": "Caution sign",
+   "tier": 2,
+   "aliases": [
+    "Warning sign"
+   ]
+  },
+  {
+   "answer": "Wet floor sign",
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo sign",
+   "tier": 2,
+   "aliases": [
+    "Road sign"
+   ]
+  },
+  {
+   "answer": "Brazil jersey",
+   "aliases": [
+    "Brazil",
+    "Wallabies",
+    "Wallaby jersey",
+    "Australian cricket shirt",
+    "Socceroos jersey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow card",
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "tier": 2
+  },
+  {
+   "answer": "Lion's mane",
+   "tier": 2
+  },
+  {
+   "answer": "Giraffe",
+   "tier": 2
+  },
+  {
+   "answer": "Leopard",
+   "tier": 2
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 2
+  },
+  {
+   "answer": "Goldfish",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow tang",
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Python",
+    "Yellow snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bananas in Pyjamas",
+   "tier": 2,
+   "aliases": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "answer": "Winnie the Pooh",
+   "tier": 2,
+   "aliases": [
+    "Pooh Bear",
+    "Pooh"
+   ]
+  },
+  {
+   "answer": "Big Yellow Taxi",
+   "tier": 2
+  },
+  {
+   "answer": "Crayon",
+   "aliases": [
+    "Yellow crayon",
+    "Paint",
+    "Yellow paint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Blonde hair",
+    "Blond hair",
+    "Blonde",
+    "Blond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teeth",
+   "aliases": [
+    "Yellow teeth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Autumn leaves",
+   "aliases": [
+    "Leaves",
+    "Yellow leaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bulldozer",
+   "aliases": [
+    "Digger",
+    "Excavator",
+    "Tractor",
+    "Dump truck",
+    "Crane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Kitchen sponge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheese sauce",
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Yellow butterfly",
+    "Caterpillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quince",
+   "tier": 3
+  },
+  {
+   "answer": "Starfruit",
+   "tier": 3,
+   "aliases": [
+    "Carambola"
+   ]
+  },
+  {
+   "answer": "Durian",
+   "tier": 3
+  },
+  {
+   "answer": "Papaya",
+   "tier": 3,
+   "aliases": [
+    "Pawpaw"
+   ]
+  },
+  {
+   "answer": "Lemon curd",
+   "tier": 3
+  },
+  {
+   "answer": "Turmeric",
+   "tier": 3
+  },
+  {
+   "answer": "Saffron",
+   "tier": 3
+  },
+  {
+   "answer": "Curry powder",
+   "tier": 3
+  },
+  {
+   "answer": "Polenta",
+   "tier": 3
+  },
+  {
+   "answer": "Semolina",
+   "tier": 3
+  },
+  {
+   "answer": "Sulfur",
+   "tier": 3,
+   "aliases": [
+    "Sulphur"
+   ]
+  },
+  {
+   "answer": "Pyrite",
+   "tier": 3,
+   "aliases": [
+    "Fool's gold"
+   ]
+  },
+  {
+   "answer": "Citrine",
+   "tier": 3
+  },
+  {
+   "answer": "Topaz",
+   "tier": 3
+  },
+  {
+   "answer": "Amber gemstone",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow submarine",
+   "aliases": [
+    "Submarine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden retriever",
+   "tier": 3
+  },
+  {
+   "answer": "Labrador",
+   "tier": 3,
+   "aliases": [
+    "Yellow Lab"
+   ]
+  },
+  {
+   "answer": "DHL van",
+   "aliases": [
+    "DHL truck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ochre",
+   "aliases": [
+    "Yellow ochre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Full moon",
+    "Harvest moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banana slug",
+   "tier": 3
+  },
+  {
+   "answer": "Golden poison frog",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-bellied sea snake",
+   "tier": 3
+  },
+  {
+   "answer": "Tour de France leader",
+   "aliases": [
+    "Yellow jersey",
+    "Maillot jaune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tennis court lines",
+   "aliases": [
+    "Lines on the road",
+    "Road lines",
+    "Yellow lines",
+    "No parking lines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stop-go lollipop",
+   "aliases": [
+    "Lollipop sign",
+    "Lollipop man sign",
+    "Crossing guard sign"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xanthophyll",
+   "tier": 6,
+   "lore": "The yellow pigment in leaves. It is there all summer, hidden by green, and shows up when chlorophyll fades in autumn."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "White",
+   "aliases": [
+    "Gold colour",
+    "Orange",
+    "Colour",
+    "Yellow",
+    "Light",
+    "Bright"
+   ],
+   "reason": "Name a thing, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

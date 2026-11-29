@@ -1,0 +1,1219 @@
+{
+ "id": "law-playground-games",
+ "text": "Name a game children play in the playground or the backyard.",
+ "category": "sport",
+ "flavor": "Children's games have rules nobody wrote and rhymes nobody remembers learning. Ask who taught the first child.",
+ "rules": "Any game children play outdoors or at a party without a screen, including chasing, ball, clapping and skipping games. Organised sports with a league don't count.",
+ "answers": [
+  {
+   "answer": "Tag",
+   "aliases": [
+    "Tip",
+    "Tiggy",
+    "Chasey",
+    "Chasies",
+    "Chasings",
+    "Tig",
+    "It",
+    "Chase",
+    "Tips",
+    "Tiggy tiggy touchwood",
+    "Catch and kiss",
+    "Kiss chasey",
+    "Kiss chase",
+    "Playing chasey",
+    "Tick",
+    "Tag you're it",
+    "Touch and run",
+    "Chasing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hide and seek",
+   "aliases": [
+    "Hide and go seek",
+    "Hidey",
+    "Hide n seek",
+    "Hidings",
+    "Hide and seak",
+    "Sardines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hopscotch",
+   "aliases": [
+    "Hoppy",
+    "Hopskotch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Handball",
+   "aliases": [
+    "Four square",
+    "Two square",
+    "King ball",
+    "Downball",
+    "Schoolyard handball",
+    "Ace king queen",
+    "Kings",
+    "Wall ball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skipping",
+   "aliases": [
+    "Skipping rope",
+    "Jump rope",
+    "Skip rope",
+    "Double Dutch",
+    "Skippy",
+    "Skip",
+    "Jumping rope",
+    "French skipping"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duck duck goose",
+   "aliases": [
+    "Duck duck gray duck",
+    "Duck goose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stuck in the mud",
+   "aliases": [
+    "Freeze tag",
+    "Scarecrow tiggy",
+    "Scarecrow tag",
+    "Stick in the mud",
+    "Frozen tag",
+    "Ice and water",
+    "Statues tag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red rover",
+   "aliases": [
+    "Red Rover cross over",
+    "Red rover red rover",
+    "British bulldog",
+    "Bullrush",
+    "British bulldogs",
+    "Cockylora",
+    "Bulldog",
+    "Octopus",
+    "Red rover come over",
+    "Brandy",
+    "Brandings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marbles",
+   "aliases": [
+    "Marble",
+    "Alleys",
+    "Taws",
+    "Ringer",
+    "Marbels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simon says",
+   "aliases": [
+    "Simon sez",
+    "O'Grady says"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "What's the time, Mr Wolf?",
+   "aliases": [
+    "Mr Wolf",
+    "Whats the time Mister Wolf",
+    "Grandma's footsteps",
+    "Grandmother's footsteps",
+    "What time is it Mr Fox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red light, green light",
+   "aliases": [
+    "Statues",
+    "Musical statues",
+    "Freeze",
+    "Sly fox",
+    "Squid Game"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elastics",
+   "aliases": [
+    "Elastic",
+    "Chinese jump rope",
+    "Chinese skipping",
+    "French elastic",
+    "Jumpsies",
+    "England Ireland Scotland Wales"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 2
+  },
+  {
+   "answer": "Tug of war",
+   "aliases": [
+    "Tug o war",
+    "Tug a war"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musical chairs",
+   "tier": 3
+  },
+  {
+   "answer": "Musical bumps",
+   "tier": 3
+  },
+  {
+   "answer": "Pass the parcel",
+   "tier": 3
+  },
+  {
+   "answer": "Pin the tail on the donkey",
+   "tier": 3
+  },
+  {
+   "answer": "Piñata",
+   "tier": 3
+  },
+  {
+   "answer": "Blind man's bluff",
+   "tier": 3
+  },
+  {
+   "answer": "Blind man's buff",
+   "tier": 3
+  },
+  {
+   "answer": "Marco Polo",
+   "tier": 3
+  },
+  {
+   "answer": "Bobbing for apples",
+   "tier": 3
+  },
+  {
+   "answer": "Apple bobbing",
+   "tier": 3
+  },
+  {
+   "answer": "Egg and spoon race",
+   "tier": 3
+  },
+  {
+   "answer": "Sack race",
+   "tier": 3
+  },
+  {
+   "answer": "Three-legged race",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelbarrow race",
+   "tier": 3
+  },
+  {
+   "answer": "Limbo",
+   "tier": 3
+  },
+  {
+   "answer": "Chinese whispers",
+   "tier": 3
+  },
+  {
+   "answer": "Telephone",
+   "tier": 3
+  },
+  {
+   "answer": "Wink murder",
+   "tier": 3
+  },
+  {
+   "answer": "Murder in the dark",
+   "tier": 3
+  },
+  {
+   "answer": "Spin the bottle",
+   "tier": 3
+  },
+  {
+   "answer": "Truth or dare",
+   "tier": 3
+  },
+  {
+   "answer": "Charades",
+   "tier": 3
+  },
+  {
+   "answer": "Dead fish",
+   "tier": 3
+  },
+  {
+   "answer": "Sleeping lions",
+   "tier": 3
+  },
+  {
+   "answer": "Heads down thumbs up",
+   "tier": 3
+  },
+  {
+   "answer": "Seven up",
+   "tier": 3
+  },
+  {
+   "answer": "Four corners",
+   "tier": 3
+  },
+  {
+   "answer": "Corners",
+   "tier": 3
+  },
+  {
+   "answer": "Hot potato",
+   "tier": 3
+  },
+  {
+   "answer": "Poison ball",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit salad",
+   "tier": 3
+  },
+  {
+   "answer": "Captain's coming",
+   "tier": 3
+  },
+  {
+   "answer": "Doggy doggy where's your bone",
+   "tier": 3
+  },
+  {
+   "answer": "Heads and tails",
+   "tier": 3
+  },
+  {
+   "answer": "Silent ball",
+   "tier": 3
+  },
+  {
+   "answer": "Buzz",
+   "tier": 3
+  },
+  {
+   "answer": "Bang",
+   "tier": 3
+  },
+  {
+   "answer": "Celebrity heads",
+   "tier": 3
+  },
+  {
+   "answer": "I spy",
+   "tier": 3
+  },
+  {
+   "answer": "Twenty questions",
+   "tier": 3
+  },
+  {
+   "answer": "Hangman",
+   "tier": 3
+  },
+  {
+   "answer": "Noughts and crosses",
+   "tier": 3
+  },
+  {
+   "answer": "Tic-tac-toe",
+   "tier": 3
+  },
+  {
+   "answer": "Dodgeball",
+   "aliases": [
+    "Brandy ball",
+    "Bombardment",
+    "Gaga ball",
+    "Ga-ga",
+    "Prisoner ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monkey bars",
+   "tier": 3
+  },
+  {
+   "answer": "Swings",
+   "tier": 3
+  },
+  {
+   "answer": "Slide",
+   "tier": 3
+  },
+  {
+   "answer": "Slippery dip",
+   "tier": 3
+  },
+  {
+   "answer": "Seesaw",
+   "tier": 3
+  },
+  {
+   "answer": "Sandpit",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing trees",
+   "tier": 3
+  },
+  {
+   "answer": "Flying fox",
+   "tier": 3
+  },
+  {
+   "answer": "Cubby house",
+   "tier": 3
+  },
+  {
+   "answer": "Cubbies",
+   "tier": 3
+  },
+  {
+   "answer": "Trampoline",
+   "tier": 3
+  },
+  {
+   "answer": "Totem tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Swingball",
+   "tier": 3
+  },
+  {
+   "answer": "Tetherball",
+   "tier": 3
+  },
+  {
+   "answer": "Slip 'n slide",
+   "tier": 3
+  },
+  {
+   "answer": "Slip and slide",
+   "tier": 3
+  },
+  {
+   "answer": "Sprinkler",
+   "tier": 3
+  },
+  {
+   "answer": "Running through the sprinkler",
+   "tier": 3
+  },
+  {
+   "answer": "Water fight",
+   "tier": 3
+  },
+  {
+   "answer": "Water bombs",
+   "tier": 3
+  },
+  {
+   "answer": "Water balloons",
+   "tier": 3
+  },
+  {
+   "answer": "Mud pies",
+   "tier": 3
+  },
+  {
+   "answer": "Making daisy chains",
+   "tier": 3
+  },
+  {
+   "answer": "Roly poly",
+   "tier": 3
+  },
+  {
+   "answer": "Cartwheels",
+   "tier": 3
+  },
+  {
+   "answer": "Handstands",
+   "tier": 3
+  },
+  {
+   "answer": "Somersaults",
+   "tier": 3
+  },
+  {
+   "answer": "Wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Play fighting",
+   "tier": 3
+  },
+  {
+   "answer": "Piggyback",
+   "tier": 3
+  },
+  {
+   "answer": "Bike riding",
+   "tier": 3
+  },
+  {
+   "answer": "Scooter",
+   "tier": 3
+  },
+  {
+   "answer": "Billy carts",
+   "tier": 3
+  },
+  {
+   "answer": "Capture the flag",
+   "tier": 3
+  },
+  {
+   "answer": "Kick the can",
+   "tier": 3
+  },
+  {
+   "answer": "Spotlight",
+   "tier": 3
+  },
+  {
+   "answer": "Forty forty",
+   "tier": 3
+  },
+  {
+   "answer": "44 home",
+   "tier": 3
+  },
+  {
+   "answer": "Manhunt",
+   "tier": 3
+  },
+  {
+   "answer": "Cops and robbers",
+   "tier": 3
+  },
+  {
+   "answer": "Cowboys and Indians",
+   "tier": 3
+  },
+  {
+   "answer": "Goodies and baddies",
+   "tier": 3
+  },
+  {
+   "answer": "Armies",
+   "tier": 3
+  },
+  {
+   "answer": "Wars",
+   "tier": 3
+  },
+  {
+   "answer": "Spies",
+   "tier": 3
+  },
+  {
+   "answer": "Mums and dads",
+   "tier": 3
+  },
+  {
+   "answer": "House",
+   "tier": 3
+  },
+  {
+   "answer": "Playing house",
+   "tier": 3
+  },
+  {
+   "answer": "Shops",
+   "tier": 3
+  },
+  {
+   "answer": "Schools",
+   "tier": 3
+  },
+  {
+   "answer": "Doctors and nurses",
+   "tier": 3
+  },
+  {
+   "answer": "Dress-ups",
+   "tier": 3
+  },
+  {
+   "answer": "Superheroes",
+   "tier": 3
+  },
+  {
+   "answer": "Make-believe",
+   "tier": 3
+  },
+  {
+   "answer": "Pirates",
+   "tier": 3
+  },
+  {
+   "answer": "The floor is lava",
+   "tier": 3
+  },
+  {
+   "answer": "Lava",
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile crocodile",
+   "tier": 3
+  },
+  {
+   "answer": "Please Mr Crocodile",
+   "tier": 3
+  },
+  {
+   "answer": "Follow the leader",
+   "tier": 3
+  },
+  {
+   "answer": "Mother may I",
+   "tier": 3
+  },
+  {
+   "answer": "Captain's orders",
+   "tier": 3
+  },
+  {
+   "answer": "Ring a ring o' roses",
+   "tier": 3
+  },
+  {
+   "answer": "Ring a Rosie",
+   "tier": 3
+  },
+  {
+   "answer": "Ring around the rosie",
+   "tier": 3
+  },
+  {
+   "answer": "Oranges and lemons",
+   "tier": 3
+  },
+  {
+   "answer": "The farmer in the dell",
+   "tier": 3
+  },
+  {
+   "answer": "London Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "London Bridge is falling down",
+   "tier": 3
+  },
+  {
+   "answer": "Here we go round the mulberry bush",
+   "tier": 3
+  },
+  {
+   "answer": "Hokey pokey",
+   "tier": 3
+  },
+  {
+   "answer": "Hokey cokey",
+   "tier": 3
+  },
+  {
+   "answer": "Punch and Judy",
+   "tier": 3
+  },
+  {
+   "answer": "Pat-a-cake",
+   "tier": 3
+  },
+  {
+   "answer": "Patty cake",
+   "tier": 3
+  },
+  {
+   "answer": "Miss Mary Mack",
+   "tier": 3
+  },
+  {
+   "answer": "A sailor went to sea",
+   "tier": 3
+  },
+  {
+   "answer": "Clapping games",
+   "tier": 3
+  },
+  {
+   "answer": "Hand clapping games",
+   "tier": 3
+  },
+  {
+   "answer": "Cat's cradle",
+   "tier": 3
+  },
+  {
+   "answer": "Knucklebones",
+   "tier": 3
+  },
+  {
+   "answer": "Jacks",
+   "tier": 3
+  },
+  {
+   "answer": "Fivestones",
+   "tier": 3
+  },
+  {
+   "answer": "Jackstones",
+   "tier": 3
+  },
+  {
+   "answer": "Conkers",
+   "tier": 3
+  },
+  {
+   "answer": "Pick-up sticks",
+   "tier": 3
+  },
+  {
+   "answer": "Tiddlywinks",
+   "tier": 3
+  },
+  {
+   "answer": "Yo-yo",
+   "tier": 3
+  },
+  {
+   "answer": "Hula hoop",
+   "tier": 3
+  },
+  {
+   "answer": "Hula hooping",
+   "tier": 3
+  },
+  {
+   "answer": "Spinning tops",
+   "tier": 3
+  },
+  {
+   "answer": "Tops",
+   "tier": 3
+  },
+  {
+   "answer": "Tazos",
+   "tier": 3
+  },
+  {
+   "answer": "Pogs",
+   "tier": 3
+  },
+  {
+   "answer": "Footy cards",
+   "tier": 3
+  },
+  {
+   "answer": "Swap cards",
+   "tier": 3
+  },
+  {
+   "answer": "Beyblades",
+   "tier": 3
+  },
+  {
+   "answer": "Bottle flip",
+   "tier": 3
+  },
+  {
+   "answer": "Paper planes",
+   "tier": 3
+  },
+  {
+   "answer": "Paper aeroplanes",
+   "tier": 3
+  },
+  {
+   "answer": "Chatterbox",
+   "tier": 3
+  },
+  {
+   "answer": "Fortune teller",
+   "tier": 3
+  },
+  {
+   "answer": "Thumb war",
+   "tier": 3
+  },
+  {
+   "answer": "Thumb wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Rock paper scissors",
+   "tier": 3
+  },
+  {
+   "answer": "Paper scissors rock",
+   "tier": 3
+  },
+  {
+   "answer": "Scissors paper rock",
+   "tier": 3
+  },
+  {
+   "answer": "Slaps",
+   "tier": 3
+  },
+  {
+   "answer": "Red hands",
+   "tier": 3
+  },
+  {
+   "answer": "Bloody knuckles",
+   "tier": 3
+  },
+  {
+   "answer": "Arm wrestle",
+   "tier": 3
+  },
+  {
+   "answer": "Mercy",
+   "tier": 3
+  },
+  {
+   "answer": "Peanuts",
+   "tier": 3
+  },
+  {
+   "answer": "Jinx",
+   "tier": 3
+  },
+  {
+   "answer": "Punch buggy",
+   "tier": 3
+  },
+  {
+   "answer": "Slug bug",
+   "tier": 3
+  },
+  {
+   "answer": "Spotto",
+   "tier": 3
+  },
+  {
+   "answer": "Odds and evens",
+   "tier": 3
+  },
+  {
+   "answer": "Eeny meeny miny moe",
+   "tier": 3
+  },
+  {
+   "answer": "Thumbs",
+   "tier": 3
+  },
+  {
+   "answer": "Staring contest",
+   "tier": 3
+  },
+  {
+   "answer": "Stacks on",
+   "tier": 3
+  },
+  {
+   "answer": "Stacks on the mill",
+   "tier": 3
+  },
+  {
+   "answer": "Pile on",
+   "tier": 3
+  },
+  {
+   "answer": "King of the castle",
+   "tier": 3
+  },
+  {
+   "answer": "King of the hill",
+   "tier": 3
+  },
+  {
+   "answer": "Cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Backyard cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Beach cricket",
+   "tier": 3
+  },
+  {
+   "answer": "French cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Kick-to-kick",
+   "tier": 3
+  },
+  {
+   "answer": "Footy",
+   "tier": 3
+  },
+  {
+   "answer": "Kick a footy",
+   "tier": 3
+  },
+  {
+   "answer": "Soccer",
+   "tier": 3
+  },
+  {
+   "answer": "World Cup soccer",
+   "tier": 3
+  },
+  {
+   "answer": "Basketball",
+   "tier": 3
+  },
+  {
+   "answer": "Horse",
+   "tier": 3
+  },
+  {
+   "answer": "Knockout",
+   "tier": 3
+  },
+  {
+   "answer": "Around the world",
+   "tier": 3
+  },
+  {
+   "answer": "Netball",
+   "tier": 3
+  },
+  {
+   "answer": "Rounders",
+   "tier": 3
+  },
+  {
+   "answer": "Softball",
+   "tier": 3
+  },
+  {
+   "answer": "T-ball",
+   "tier": 3
+  },
+  {
+   "answer": "Tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Totem",
+   "tier": 3
+  },
+  {
+   "answer": "Frisbee",
+   "tier": 3
+  },
+  {
+   "answer": "Catch",
+   "tier": 3
+  },
+  {
+   "answer": "Piggy in the middle",
+   "tier": 3
+  },
+  {
+   "answer": "Pig in the middle",
+   "tier": 3
+  },
+  {
+   "answer": "Monkey in the middle",
+   "tier": 3
+  },
+  {
+   "answer": "Keepings off",
+   "tier": 3
+  },
+  {
+   "answer": "Keepy uppy",
+   "tier": 3
+  },
+  {
+   "answer": "Keepie uppie",
+   "tier": 3
+  },
+  {
+   "answer": "Hacky sack",
+   "tier": 3
+  },
+  {
+   "answer": "Wall tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Bat tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Newcombe ball",
+   "tier": 3
+  },
+  {
+   "answer": "Tunnel ball",
+   "tier": 3
+  },
+  {
+   "answer": "Captain ball",
+   "tier": 3
+  },
+  {
+   "answer": "Leader ball",
+   "tier": 3
+  },
+  {
+   "answer": "Over under",
+   "tier": 3
+  },
+  {
+   "answer": "Relay",
+   "tier": 3
+  },
+  {
+   "answer": "Running races",
+   "tier": 3
+  },
+  {
+   "answer": "Races",
+   "tier": 3
+  },
+  {
+   "answer": "Long jump",
+   "tier": 3
+  },
+  {
+   "answer": "High jump",
+   "tier": 3
+  },
+  {
+   "answer": "Skimming stones",
+   "tier": 3
+  },
+  {
+   "answer": "Stone skipping",
+   "tier": 3
+  },
+  {
+   "answer": "Hoops",
+   "tier": 3
+  },
+  {
+   "answer": "Quoits",
+   "tier": 3
+  },
+  {
+   "answer": "Horseshoes",
+   "tier": 3
+  },
+  {
+   "answer": "Bocce",
+   "tier": 3
+  },
+  {
+   "answer": "Finska",
+   "tier": 3
+  },
+  {
+   "answer": "Mölkky",
+   "tier": 3
+  },
+  {
+   "answer": "Croquet",
+   "tier": 3
+  },
+  {
+   "answer": "Badminton",
+   "tier": 3
+  },
+  {
+   "answer": "Shuttlecock",
+   "tier": 3
+  },
+  {
+   "answer": "Kite flying",
+   "tier": 3
+  },
+  {
+   "answer": "Flying a kite",
+   "tier": 3
+  },
+  {
+   "answer": "Kites",
+   "tier": 3
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 3
+  },
+  {
+   "answer": "Blowing bubbles",
+   "tier": 3
+  },
+  {
+   "answer": "Chalk drawing",
+   "tier": 3
+  },
+  {
+   "answer": "Skating",
+   "tier": 3
+  },
+  {
+   "answer": "Skateboarding",
+   "tier": 3
+  },
+  {
+   "answer": "Rollerblading",
+   "tier": 3
+  },
+  {
+   "answer": "Go-karts",
+   "tier": 3
+  },
+  {
+   "answer": "Buck buck",
+   "aliases": [
+    "Johnny on the pony",
+    "High cockalorum",
+    "Hunch cuddy hunch"
+   ],
+   "tier": 6,
+   "lore": "One team bends in a line against a wall; the other leaps on until the pile collapses. Bruegel painted it in 1560."
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Sticks"
+   ],
+   "tier": 6,
+   "lore": "An Australian schoolyard game: run a line of sticks one step per gap, then leap from the last. The leaper moves a stick to where they land."
+  },
+  {
+   "answer": "Nuts in May",
+   "aliases": [
+    "Here we go gathering nuts in May"
+   ],
+   "tier": 6,
+   "lore": "A singing tug-of-war for two rows of children. No nuts grow in May: the words are thought to have been \"knots of may\", hawthorn blossom."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Game",
+   "aliases": [
+    "Games",
+    "Play",
+    "Playing",
+    "Playground",
+    "Recess",
+    "Lunchtime",
+    "Fun",
+    "Toys",
+    "Sport"
+   ],
+   "reason": "Which game? The deep wants a name."
+  },
+  {
+   "answer": "Fortnite",
+   "aliases": [
+    "Minecraft",
+    "Roblox",
+    "Pokemon",
+    "Mario",
+    "Mario Kart",
+    "Among Us",
+    "PlayStation",
+    "Xbox",
+    "Nintendo",
+    "Switch",
+    "iPad",
+    "Phone",
+    "TikTok",
+    "YouTube",
+    "TV",
+    "Video games",
+    "Computer games",
+    "FIFA",
+    "Call of Duty",
+    "Zelda"
+   ],
+   "reason": "A game on a screen. The deep wants one played outside or at a party."
+  },
+  {
+   "answer": "Monopoly",
+   "aliases": [
+    "Chess",
+    "Checkers",
+    "Scrabble",
+    "Cluedo",
+    "Uno",
+    "Snap",
+    "Go Fish",
+    "Snakes and ladders",
+    "Connect Four",
+    "Jenga",
+    "Operation",
+    "Battleship",
+    "Lego",
+    "Barbie",
+    "Dolls",
+    "Jigsaw",
+    "Cards"
+   ],
+   "reason": "A board game, a card game or a toy, for the kitchen table and not the playground."
+  }
+ ],
+ "decoys": [
+  "Tap",
+  "Top",
+  "Tug",
+  "Hid",
+  "Ship"
+ ],
+ "section": "Culture"
+}

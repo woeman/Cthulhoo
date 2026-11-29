@@ -1,0 +1,540 @@
+{
+ "id": "accounting-chores",
+ "text": "Name a household chore.",
+ "category": "misc",
+ "flavor": "Dishes, washing, and a bin that never stays empty. Even in the deep, someone has to sweep.",
+ "rules": "Any job done around the house or yard, the kind kids might get pocket money for, in a few words.",
+ "answers": [
+  {
+   "answer": "Washing up",
+   "aliases": [
+    "Wash the dishes",
+    "Washing the dishes",
+    "Dishes",
+    "Doing the dishes",
+    "Do the dishes",
+    "Wash up",
+    "Washing dishes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vacuuming",
+   "aliases": [
+    "Vacuum",
+    "Vacuum the floor",
+    "Hoovering",
+    "Hoover",
+    "Vaccuming",
+    "Vacumming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Washing",
+   "aliases": [
+    "Laundry",
+    "Doing the washing",
+    "Do the washing",
+    "Wash clothes",
+    "Washing clothes",
+    "Do the laundry",
+    "Doing laundry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Make the bed",
+   "aliases": [
+    "Making the bed",
+    "Making beds",
+    "Make your bed",
+    "Bed making"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Take out the bin",
+   "aliases": [
+    "Taking out the bins",
+    "Bins",
+    "Put the bins out",
+    "Take out the rubbish",
+    "Rubbish",
+    "Take out the trash",
+    "Trash",
+    "Bin night",
+    "Empty the bin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cooking",
+   "aliases": [
+    "Cook dinner",
+    "Cooking dinner",
+    "Make dinner",
+    "Making dinner",
+    "Cook"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweeping",
+   "aliases": [
+    "Sweep",
+    "Sweep the floor",
+    "Sweep up"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mopping",
+   "aliases": [
+    "Mop",
+    "Mop the floor",
+    "Mop the floors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dusting",
+   "aliases": [
+    "Dust",
+    "Dust the shelves"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ironing",
+   "aliases": [
+    "Iron",
+    "Iron clothes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mowing",
+   "aliases": [
+    "Mow the lawn",
+    "Mowing the lawn",
+    "Lawn",
+    "Cut the grass",
+    "Cutting the grass",
+    "Lawn mowing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tidy your room",
+   "aliases": [
+    "Tidy room",
+    "Clean your room",
+    "Cleaning my room",
+    "Tidying",
+    "Tidy up",
+    "Clean up",
+    "Cleaning up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Set the table",
+   "aliases": [
+    "Setting the table",
+    "Lay the table",
+    "Laying the table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clear the table",
+   "aliases": [
+    "Clearing the table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hang out the washing",
+   "aliases": [
+    "Hanging out washing",
+    "Peg out the washing",
+    "Washing line",
+    "Bring in the washing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fold the washing",
+   "aliases": [
+    "Folding clothes",
+    "Folding washing",
+    "Folding",
+    "Fold clothes",
+    "Put clothes away"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Load the dishwasher",
+   "aliases": [
+    "Dishwasher",
+    "Empty the dishwasher",
+    "Unpack the dishwasher",
+    "Unload the dishwasher",
+    "Stack the dishwasher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dry the dishes",
+   "aliases": [
+    "Drying up",
+    "Dry up",
+    "Drying dishes",
+    "Wiping up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feed the dog",
+   "aliases": [
+    "Feed the cat",
+    "Feed the pets",
+    "Feeding the pets",
+    "Feed the fish",
+    "Feed the chooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walk the dog",
+   "aliases": [
+    "Walking the dog",
+    "Dog walking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the toilet",
+   "aliases": [
+    "Cleaning the toilet",
+    "Scrub the toilet",
+    "Toilet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the bathroom",
+   "aliases": [
+    "Bathroom",
+    "Clean the shower",
+    "Scrub the bath",
+    "Clean the bath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the windows",
+   "aliases": [
+    "Window cleaning",
+    "Washing windows",
+    "Windows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wash the car",
+   "aliases": [
+    "Washing the car",
+    "Car wash",
+    "Clean the car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weeding",
+   "aliases": [
+    "Pull weeds",
+    "Pulling weeds",
+    "Weed the garden",
+    "Weed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water the plants",
+   "aliases": [
+    "Watering",
+    "Water the garden",
+    "Watering the garden",
+    "Water plants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grocery shopping",
+   "aliases": [
+    "Shopping",
+    "Do the shopping",
+    "Groceries",
+    "Food shopping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rake the leaves",
+   "aliases": [
+    "Raking",
+    "Raking leaves",
+    "Leaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the kitchen",
+   "aliases": [
+    "Wipe the benches",
+    "Wipe down benches",
+    "Wipe the table",
+    "Wiping benches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Change the sheets",
+   "aliases": [
+    "Changing sheets",
+    "Wash the sheets",
+    "Strip the bed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pick up toys",
+   "aliases": [
+    "Pack away toys",
+    "Put toys away",
+    "Tidy toys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the fridge",
+   "aliases": [
+    "Clean the oven",
+    "Defrost the freezer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scoop the poop",
+   "aliases": [
+    "Pick up dog poo",
+    "Dog poo",
+    "Clean the litter box",
+    "Litter tray",
+    "Kitty litter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the fish tank",
+   "aliases": [
+    "Fish tank",
+    "Clean the cage",
+    "Clean the hutch",
+    "Clean the chook pen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sort the recycling",
+   "aliases": [
+    "Recycling",
+    "Recycle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unpack the shopping",
+   "aliases": [
+    "Put the shopping away"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polish shoes",
+   "aliases": [
+    "Shoe polishing",
+    "Clean shoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gardening",
+   "aliases": [
+    "Garden",
+    "Prune",
+    "Pruning",
+    "Trim the hedge",
+    "Hedge trimming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweep the leaves",
+   "aliases": [
+    "Leaf blowing",
+    "Blow the leaves",
+    "Sweep the driveway",
+    "Sweep the path"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clean the gutters",
+   "aliases": [
+    "Gutters",
+    "Clear the gutters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Collect the mail",
+   "aliases": [
+    "Get the mail",
+    "Check the letterbox",
+    "Bring in the mail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Babysitting",
+   "aliases": [
+    "Look after siblings",
+    "Mind the baby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pack lunches",
+   "aliases": [
+    "Make lunches",
+    "Make the lunches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Change the light bulb",
+   "aliases": [
+    "Light bulb",
+    "Fix things",
+    "Odd jobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dust the blinds",
+   "aliases": [
+    "Clean the skirting boards",
+    "Skirting boards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clean the barbecue",
+   "aliases": [
+    "Clean the BBQ",
+    "Scrub the barbie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wash the dog",
+   "aliases": [
+    "Bath the dog",
+    "Brush the dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shovel snow",
+   "aliases": [
+    "Shovelling snow",
+    "Clear the snow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chop wood",
+   "aliases": [
+    "Chopping wood",
+    "Stack the wood",
+    "Firewood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clean the pool",
+   "aliases": [
+    "Pool cleaning",
+    "Skim the pool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Declutter",
+   "aliases": [
+    "Decluttering",
+    "Spring cleaning",
+    "Spring clean"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darning",
+   "aliases": [
+    "Sewing",
+    "Mending",
+    "Sew on a button"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beat the rugs",
+   "aliases": [
+    "Rug beating",
+    "Beating carpets"
+   ],
+   "tier": 6,
+   "lore": "Before vacuums, carpets were hung on a line outside and thrashed with a wicker rug beater."
+  },
+  {
+   "answer": "Blacking the grate",
+   "aliases": [
+    "Black the grate",
+    "Black leading"
+   ],
+   "tier": 6,
+   "lore": "Victorian housemaids polished the iron fireplace with black lead every morning."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chore",
+   "aliases": [
+    "Chores",
+    "Housework",
+    "Cleaning",
+    "Clean",
+    "Jobs",
+    "Job",
+    "Work",
+    "Pocket money"
+   ],
+   "reason": "Which chore? The deep wants a job."
+  }
+ ],
+ "section": "Starters"
+}

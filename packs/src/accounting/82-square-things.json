@@ -1,0 +1,776 @@
+{
+ "id": "accounting-square-things",
+ "text": "Name something that is square.",
+ "category": "misc",
+ "flavor": "A hatch on the deck, a porthole that should be round. Square things look wrong this far down.",
+ "rules": "Anything that is square, or a cube, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Box",
+   "aliases": [
+    "Boxes",
+    "Cardboard box",
+    "Square box",
+    "Gift box",
+    "Present",
+    "Presents"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "Window pane",
+    "Windo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dice",
+   "aliases": [
+    "Die",
+    "Dices",
+    "Dise"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rubik's cube",
+   "aliases": [
+    "Rubix cube",
+    "Rubics cube",
+    "Rubik cube",
+    "Puzzle cube"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sandwich",
+   "aliases": [
+    "Sandwiches",
+    "Toast",
+    "Slice of bread",
+    "Sandwhich",
+    "Bread",
+    "Slice of toast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tile",
+   "aliases": [
+    "Tiles",
+    "Floor tile",
+    "Floor tiles",
+    "Bathroom tiles",
+    "Tiling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chessboard",
+   "aliases": [
+    "Checkerboard",
+    "Draughts board",
+    "Chess squares"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sticky note",
+   "aliases": [
+    "Sticky notes",
+    "Post-it",
+    "Post-it note",
+    "Post-its"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cracker",
+   "aliases": [
+    "Crackers",
+    "Jatz",
+    "Saladas",
+    "Cruskits",
+    "Sao"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice cube",
+   "aliases": [
+    "Ice cubes",
+    "Ice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese slice",
+   "aliases": [
+    "Cheese slices",
+    "Sliced cheese",
+    "Kraft single",
+    "Kraft singles",
+    "Cheese cube",
+    "Cheese cubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Napkin",
+   "aliases": [
+    "Serviette",
+    "Napkins",
+    "Tissue",
+    "Tissues",
+    "Hanky",
+    "Handkerchief",
+    "Tea towel",
+    "Face washer",
+    "Face cloth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Cushion",
+    "Cushions",
+    "Square pillow",
+    "Square cushion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Book",
+   "aliases": [
+    "Books",
+    "Picture book",
+    "Board book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photo",
+   "aliases": [
+    "Photos",
+    "Picture",
+    "Photograph",
+    "Polaroid",
+    "Instagram post",
+    "Picture frame",
+    "Frame",
+    "Photo frame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Screen",
+   "aliases": [
+    "TV",
+    "Television",
+    "Computer screen",
+    "Monitor",
+    "Tablet",
+    "iPad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calculator button",
+   "aliases": [
+    "Button",
+    "Buttons",
+    "Key",
+    "Keys",
+    "Keyboard keys",
+    "Keyboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar cube",
+   "aliases": [
+    "Sugar cubes",
+    "Stock cube",
+    "Stock cubes",
+    "Oxo cube",
+    "Tofu",
+    "Tofu cubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brownie",
+   "aliases": [
+    "Brownies",
+    "Slice",
+    "Caramel slice",
+    "Lamington",
+    "Lamingtons",
+    "Waffle",
+    "Waffles",
+    "Cake slice",
+    "Fudge",
+    "Rocky road",
+    "Weet-Bix",
+    "Shredded wheat",
+    "Chocolate square",
+    "Chocolate block",
+    "Chocolate bar",
+    "Cadbury block",
+    "Ravioli",
+    "Wonton",
+    "Wontons",
+    "Hash brown",
+    "Hash browns",
+    "Pizza square"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lego",
+   "aliases": [
+    "Lego brick",
+    "Lego bricks",
+    "Duplo",
+    "Building blocks",
+    "Blocks",
+    "Block",
+    "Wooden blocks",
+    "Alphabet blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minecraft",
+   "aliases": [
+    "Minecraft block",
+    "Minecraft Steve",
+    "Steve",
+    "Creeper",
+    "Pixel",
+    "Pixels",
+    "Tetris",
+    "Tetris block",
+    "Tetris blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SpongeBob",
+   "aliases": [
+    "SpongeBob SquarePants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Sponges",
+    "Kitchen sponge",
+    "Dish sponge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square",
+   "aliases": [
+    "Squares"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cube",
+   "aliases": [
+    "Cubes",
+    "Cuboid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box of tissues",
+   "aliases": [
+    "Tissue box",
+    "Cereal box",
+    "Juice box",
+    "Milk carton",
+    "Lunch box",
+    "Shoebox",
+    "Pizza box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envelope",
+   "aliases": [
+    "Card",
+    "Cards",
+    "Birthday card",
+    "Christmas card",
+    "Gift card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper",
+   "aliases": [
+    "Origami paper",
+    "Origami",
+    "Notepad",
+    "Graph paper",
+    "Grid paper",
+    "Grid",
+    "Graph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Checkers",
+   "aliases": [
+    "Draughts",
+    "Board game",
+    "Board games",
+    "Scrabble board",
+    "Scrabble tiles",
+    "Scrabble tile",
+    "Bingo card",
+    "Noughts and crosses",
+    "Tic-tac-toe",
+    "Hopscotch squares",
+    "Four square",
+    "Four square court",
+    "Handball court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quilt",
+   "aliases": [
+    "Patchwork",
+    "Patchwork quilt",
+    "Blanket",
+    "Picnic rug",
+    "Gingham",
+    "Tablecloth",
+    "Checked tablecloth",
+    "Tartan",
+    "Plaid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table",
+   "aliases": [
+    "Square table",
+    "Coffee table",
+    "Desk",
+    "Stool",
+    "Ottoman",
+    "Footstool",
+    "Crate",
+    "Milk crate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Square clock",
+    "Digital clock",
+    "Alarm clock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Square mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Door",
+   "aliases": [
+    "Doors",
+    "Hatch",
+    "Trapdoor",
+    "Cupboard door",
+    "Cupboard",
+    "Cabinet",
+    "Drawer",
+    "Drawers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Microwave",
+    "Washing machine",
+    "Dishwasher",
+    "Oven",
+    "Dryer",
+    "Air fryer",
+    "Toaster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House",
+   "aliases": [
+    "Houses",
+    "Building",
+    "Buildings",
+    "Wall",
+    "Walls",
+    "Room",
+    "Rooms",
+    "Floor",
+    "Ceiling",
+    "Bricks",
+    "Brick",
+    "Concrete block",
+    "Besser block",
+    "Cinder block"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garden bed",
+   "aliases": [
+    "Veggie patch",
+    "Sandpit",
+    "Sandbox",
+    "Lawn",
+    "Paddock",
+    "Field",
+    "Plot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stamp",
+   "aliases": [
+    "Stamps",
+    "Sticker",
+    "Stickers",
+    "Label",
+    "Badge",
+    "Patch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "QR code",
+   "aliases": [
+    "Barcode",
+    "QR codes",
+    "Microchip",
+    "Computer chip",
+    "SIM card",
+    "Memory card",
+    "SD card",
+    "Floppy disk",
+    "Floppy disc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speaker",
+   "aliases": [
+    "Speakers",
+    "Amp",
+    "Amplifier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pin pad",
+   "aliases": [
+    "Number pad",
+    "Keypad",
+    "Phone keypad",
+    "Light switch",
+    "Power point",
+    "Switch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Mattress",
+    "Pillow case",
+    "Square bed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Napoleon pastry",
+   "aliases": [
+    "Pop-Tart",
+    "Square biscuit",
+    "Cheese crackers",
+    "Wheat Thins",
+    "Cheez-Its"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hay bale",
+   "aliases": [
+    "Hay bales",
+    "Bale of hay",
+    "Straw bale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cube tray",
+   "aliases": [
+    "Ice tray",
+    "Muffin tray",
+    "Baking tray",
+    "Tray",
+    "Trays",
+    "Cake tin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tissue paper",
+   "aliases": [
+    "Wrapping paper",
+    "Gift wrap",
+    "Present box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandaid",
+   "aliases": [
+    "Square bandaid",
+    "Gauze pad",
+    "Plaster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sail",
+   "aliases": [
+    "Square sail",
+    "Kite",
+    "Kites",
+    "Flag",
+    "Flags",
+    "Swiss flag",
+    "Banner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Town square",
+   "aliases": [
+    "Square in a city",
+    "Plaza",
+    "Piazza",
+    "Courtyard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming pool",
+   "aliases": [
+    "Pool",
+    "Square pool",
+    "Pond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate box",
+   "aliases": [
+    "Box of chocolates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Mobile",
+    "Phone case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square number",
+   "tier": 3,
+   "aliases": [
+    "Square numbers"
+   ]
+  },
+  {
+   "answer": "Squared paper",
+   "tier": 3,
+   "aliases": [
+    "Graph book"
+   ]
+  },
+  {
+   "answer": "Times Square",
+   "tier": 3
+  },
+  {
+   "answer": "Red Square",
+   "tier": 3
+  },
+  {
+   "answer": "St Peter's Square",
+   "tier": 3
+  },
+  {
+   "answer": "Trafalgar Square",
+   "tier": 3
+  },
+  {
+   "answer": "Federation Square",
+   "tier": 3,
+   "aliases": [
+    "Fed Square"
+   ]
+  },
+  {
+   "answer": "Cube houses",
+   "tier": 3,
+   "aliases": [
+    "Cube house"
+   ]
+  },
+  {
+   "answer": "Apple Store cube",
+   "tier": 3
+  },
+  {
+   "answer": "Sudoku",
+   "tier": 3,
+   "aliases": [
+    "Sudoku grid"
+   ]
+  },
+  {
+   "answer": "Crossword",
+   "tier": 3,
+   "aliases": [
+    "Crossword puzzle"
+   ]
+  },
+  {
+   "answer": "Magic square",
+   "tier": 3
+  },
+  {
+   "answer": "Pixel art",
+   "tier": 3
+  },
+  {
+   "answer": "Mosaic",
+   "tier": 3,
+   "aliases": [
+    "Mosaics"
+   ]
+  },
+  {
+   "answer": "Mortarboard",
+   "aliases": [
+    "Graduation cap",
+    "Graduation hat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wombat poo",
+   "tier": 3,
+   "aliases": [
+    "Wombat poop",
+    "Cube poo"
+   ]
+  },
+  {
+   "answer": "Salt crystal",
+   "tier": 3,
+   "aliases": [
+    "Salt crystals",
+    "Halite"
+   ]
+  },
+  {
+   "answer": "Pyrite cube",
+   "tier": 3,
+   "aliases": [
+    "Pyrite"
+   ]
+  },
+  {
+   "answer": "Fluorite cube",
+   "tier": 3
+  },
+  {
+   "answer": "Furoshiki",
+   "tier": 3
+  },
+  {
+   "answer": "Bandana",
+   "tier": 3
+  },
+  {
+   "answer": "Tea bag",
+   "tier": 3
+  },
+  {
+   "answer": "Coaster",
+   "tier": 3,
+   "aliases": [
+    "Coasters"
+   ]
+  },
+  {
+   "answer": "Placemat",
+   "tier": 3
+  },
+  {
+   "answer": "Boxfish",
+   "aliases": [
+    "Cowfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haloquadratum walsbyi",
+   "aliases": [
+    "Square archaea",
+    "Walsby's square bacterium"
+   ],
+   "tier": 6,
+   "lore": "A tiny salt-loving microbe from salty pools that is flat and square, like a postage stamp. Most microbes are round or rod-shaped."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Circle",
+   "aliases": [
+    "Triangle",
+    "Ball",
+    "Oval",
+    "Round",
+    "Star",
+    "Heart"
+   ],
+   "reason": "That shape is not a square. Name a square thing."
+  }
+ ],
+ "section": "Starters"
+}

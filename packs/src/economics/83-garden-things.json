@@ -1,0 +1,873 @@
+{
+ "id": "economics-garden-things",
+ "text": "Name something you might find in a garden.",
+ "category": "nature",
+ "flavor": "Roses, a shed and a gnome that watches. The deep's gardens grow in the dark.",
+ "rules": "Anything found in a garden or backyard: plants, creatures, tools or furniture, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Flower",
+    "Flowerbed",
+    "Flowers bed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grass",
+   "aliases": [
+    "Lawn",
+    "Turf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tree",
+   "aliases": [
+    "Trees",
+    "Fruit tree",
+    "Lemon tree",
+    "Apple tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shed",
+   "aliases": [
+    "Garden shed",
+    "Tool shed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hose",
+   "aliases": [
+    "Garden hose",
+    "Hosepipe",
+    "Sprinkler",
+    "Sprinklers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Roses",
+    "Rose bush"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Worms",
+    "Earthworm",
+    "Earthworms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gnome",
+   "aliases": [
+    "Gnomes",
+    "Garden gnome"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds",
+    "Birdbath",
+    "Bird feeder",
+    "Birdhouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lawnmower",
+   "aliases": [
+    "Mower",
+    "Ride-on mower",
+    "Whipper snipper",
+    "Edger",
+    "Brushcutter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spade",
+   "tier": 2,
+   "aliases": [
+    "Shovel"
+   ]
+  },
+  {
+   "answer": "Trowel",
+   "tier": 2
+  },
+  {
+   "answer": "Fork",
+   "tier": 2
+  },
+  {
+   "answer": "Garden fork",
+   "tier": 2
+  },
+  {
+   "answer": "Rake",
+   "tier": 2
+  },
+  {
+   "answer": "Hoe",
+   "tier": 2
+  },
+  {
+   "answer": "Secateurs",
+   "tier": 2
+  },
+  {
+   "answer": "Shears",
+   "tier": 2
+  },
+  {
+   "answer": "Pruners",
+   "tier": 2
+  },
+  {
+   "answer": "Clippers",
+   "tier": 2
+  },
+  {
+   "answer": "Watering can",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow",
+   "tier": 2,
+   "aliases": [
+    "Barrow"
+   ]
+  },
+  {
+   "answer": "Gardening gloves",
+   "tier": 2,
+   "aliases": [
+    "Gloves"
+   ]
+  },
+  {
+   "answer": "Vegetable patch",
+   "tier": 2,
+   "aliases": [
+    "Veggie patch",
+    "Vegie garden",
+    "Vegetable garden",
+    "Veggies"
+   ]
+  },
+  {
+   "answer": "Tomatoes",
+   "tier": 2
+  },
+  {
+   "answer": "Tomato",
+   "tier": 2
+  },
+  {
+   "answer": "Carrots",
+   "tier": 2
+  },
+  {
+   "answer": "Lettuce",
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin",
+   "tier": 2
+  },
+  {
+   "answer": "Zucchini",
+   "tier": 2
+  },
+  {
+   "answer": "Beans",
+   "tier": 2
+  },
+  {
+   "answer": "Peas",
+   "tier": 2
+  },
+  {
+   "answer": "Potatoes",
+   "tier": 2
+  },
+  {
+   "answer": "Herbs",
+   "tier": 2,
+   "aliases": [
+    "Herb garden"
+   ]
+  },
+  {
+   "answer": "Basil",
+   "tier": 2
+  },
+  {
+   "answer": "Mint",
+   "tier": 2
+  },
+  {
+   "answer": "Parsley",
+   "tier": 2
+  },
+  {
+   "answer": "Rosemary",
+   "tier": 2
+  },
+  {
+   "answer": "Thyme",
+   "tier": 2
+  },
+  {
+   "answer": "Coriander",
+   "tier": 2
+  },
+  {
+   "answer": "Weeds",
+   "aliases": [
+    "Weed",
+    "Dandelion",
+    "Dandelions",
+    "Clover",
+    "Thistle",
+    "Bindi",
+    "Prickles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Beehive",
+    "Hive",
+    "Bumblebee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Caterpillar",
+    "Caterpillars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Slug",
+    "Slugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant",
+   "tier": 2,
+   "aliases": [
+    "Ants",
+    "Ant nest"
+   ]
+  },
+  {
+   "answer": "Spider",
+   "tier": 2,
+   "aliases": [
+    "Spiders",
+    "Spider web"
+   ]
+  },
+  {
+   "answer": "Ladybird",
+   "tier": 2,
+   "aliases": [
+    "Ladybug"
+   ]
+  },
+  {
+   "answer": "Beetle",
+   "tier": 2
+  },
+  {
+   "answer": "Grasshopper",
+   "tier": 2
+  },
+  {
+   "answer": "Cricket",
+   "tier": 2
+  },
+  {
+   "answer": "Moth",
+   "tier": 2
+  },
+  {
+   "answer": "Fly",
+   "tier": 2
+  },
+  {
+   "answer": "Mozzie",
+   "tier": 2
+  },
+  {
+   "answer": "Bush",
+   "aliases": [
+    "Bushes",
+    "Shrub",
+    "Shrubs",
+    "Hedge",
+    "Hedges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pot plant",
+   "aliases": [
+    "Pot",
+    "Pots",
+    "Plant pot",
+    "Planter",
+    "Hanging basket",
+    "Window box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soil",
+   "aliases": [
+    "Dirt",
+    "Mud",
+    "Compost",
+    "Compost bin",
+    "Manure",
+    "Mulch",
+    "Potting mix",
+    "Fertiliser",
+    "Fertilizer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seeds",
+   "aliases": [
+    "Seed",
+    "Seedlings",
+    "Bulbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fence",
+   "aliases": [
+    "Gate",
+    "Wall",
+    "Trellis",
+    "Arch",
+    "Pergola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Path",
+   "aliases": [
+    "Pathway",
+    "Stepping stones",
+    "Paving",
+    "Pavers",
+    "Gravel",
+    "Pebbles",
+    "Rocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pond",
+   "aliases": [
+    "Fish pond",
+    "Fountain",
+    "Water feature",
+    "Frog",
+    "Frogs",
+    "Toad",
+    "Goldfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bench",
+   "aliases": [
+    "Garden bench",
+    "Chair",
+    "Table",
+    "Outdoor setting",
+    "Hammock",
+    "Swing",
+    "Seat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Fire pit",
+    "Pizza oven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothesline",
+   "aliases": [
+    "Hills Hoist",
+    "Washing line",
+    "Pegs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline",
+   "tier": 2
+  },
+  {
+   "answer": "Swing set",
+   "tier": 2
+  },
+  {
+   "answer": "Cubby house",
+   "tier": 2,
+   "aliases": [
+    "Cubby"
+   ]
+  },
+  {
+   "answer": "Treehouse",
+   "tier": 2
+  },
+  {
+   "answer": "Sandpit",
+   "tier": 2
+  },
+  {
+   "answer": "Slide",
+   "tier": 2
+  },
+  {
+   "answer": "Paddling pool",
+   "tier": 2
+  },
+  {
+   "answer": "Swimming pool",
+   "tier": 2,
+   "aliases": [
+    "Pool"
+   ]
+  },
+  {
+   "answer": "Greenhouse",
+   "aliases": [
+    "Glasshouse",
+    "Hothouse",
+    "Shade house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarecrow",
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "tier": 2
+  },
+  {
+   "answer": "Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit",
+   "tier": 2
+  },
+  {
+   "answer": "Chickens",
+   "tier": 2,
+   "aliases": [
+    "Chooks",
+    "Chook pen",
+    "Hen house"
+   ]
+  },
+  {
+   "answer": "Kennel",
+   "tier": 2,
+   "aliases": [
+    "Dog kennel"
+   ]
+  },
+  {
+   "answer": "Possum",
+   "tier": 2,
+   "aliases": [
+    "Possums"
+   ]
+  },
+  {
+   "answer": "Lizard",
+   "tier": 2
+  },
+  {
+   "answer": "Blue tongue",
+   "tier": 2
+  },
+  {
+   "answer": "Skink",
+   "tier": 2
+  },
+  {
+   "answer": "Magpie",
+   "tier": 2,
+   "aliases": [
+    "Magpies"
+   ]
+  },
+  {
+   "answer": "Rainbow lorikeet",
+   "tier": 2
+  },
+  {
+   "answer": "Bird of paradise",
+   "tier": 2
+  },
+  {
+   "answer": "Daisy",
+   "tier": 2,
+   "aliases": [
+    "Daisies"
+   ]
+  },
+  {
+   "answer": "Sunflower",
+   "tier": 2,
+   "aliases": [
+    "Sunflowers"
+   ]
+  },
+  {
+   "answer": "Tulip",
+   "tier": 2,
+   "aliases": [
+    "Tulips"
+   ]
+  },
+  {
+   "answer": "Lavender",
+   "tier": 2
+  },
+  {
+   "answer": "Hydrangea",
+   "tier": 2
+  },
+  {
+   "answer": "Geranium",
+   "tier": 2
+  },
+  {
+   "answer": "Marigold",
+   "tier": 2
+  },
+  {
+   "answer": "Petunia",
+   "tier": 2
+  },
+  {
+   "answer": "Camellia",
+   "tier": 2
+  },
+  {
+   "answer": "Lily",
+   "tier": 2
+  },
+  {
+   "answer": "Orchid",
+   "tier": 2
+  },
+  {
+   "answer": "Pansy",
+   "tier": 2
+  },
+  {
+   "answer": "Violet",
+   "tier": 2
+  },
+  {
+   "answer": "Daffodil",
+   "tier": 2
+  },
+  {
+   "answer": "Vine",
+   "aliases": [
+    "Ivy",
+    "Climbing plant",
+    "Creeper",
+    "Passionfruit vine",
+    "Grapevine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cactus",
+   "tier": 2
+  },
+  {
+   "answer": "Succulent",
+   "tier": 2,
+   "aliases": [
+    "Succulents"
+   ]
+  },
+  {
+   "answer": "Aloe vera",
+   "tier": 2
+  },
+  {
+   "answer": "Palm tree",
+   "tier": 2,
+   "aliases": [
+    "Palm"
+   ]
+  },
+  {
+   "answer": "Fern",
+   "tier": 2,
+   "aliases": [
+    "Ferns"
+   ]
+  },
+  {
+   "answer": "Leaves",
+   "aliases": [
+    "Leaf",
+    "Fallen leaves",
+    "Twigs",
+    "Sticks",
+    "Branches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit",
+   "tier": 2
+  },
+  {
+   "answer": "Lemons",
+   "tier": 2
+  },
+  {
+   "answer": "Oranges",
+   "tier": 2
+  },
+  {
+   "answer": "Apples",
+   "tier": 2
+  },
+  {
+   "answer": "Figs",
+   "tier": 2
+  },
+  {
+   "answer": "Mulberries",
+   "tier": 2
+  },
+  {
+   "answer": "Strawberries",
+   "tier": 2
+  },
+  {
+   "answer": "Berries",
+   "tier": 2
+  },
+  {
+   "answer": "Mandarins",
+   "tier": 2
+  },
+  {
+   "answer": "Tap",
+   "aliases": [
+    "Garden tap",
+    "Rainwater tank",
+    "Water tank",
+    "Tank",
+    "Bucket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lights",
+   "aliases": [
+    "Solar lights",
+    "Fairy lights",
+    "Lanterns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue",
+   "tier": 2
+  },
+  {
+   "answer": "Garden ornament",
+   "tier": 2,
+   "aliases": [
+    "Ornament"
+   ]
+  },
+  {
+   "answer": "Sundial",
+   "tier": 2
+  },
+  {
+   "answer": "Wind chimes",
+   "tier": 2,
+   "aliases": [
+    "Wind chime"
+   ]
+  },
+  {
+   "answer": "Pink flamingo",
+   "tier": 2
+  },
+  {
+   "answer": "Letterbox",
+   "aliases": [
+    "Mailbox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Footy",
+    "Cricket stumps",
+    "Toys",
+    "Bike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topiary",
+   "aliases": [
+    "Bonsai",
+    "Espalier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mushroom",
+   "aliases": [
+    "Mushrooms",
+    "Toadstool",
+    "Fungi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gazebo",
+   "aliases": [
+    "Summerhouse",
+    "Folly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rockery",
+   "aliases": [
+    "Rock garden",
+    "Zen garden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worm farm",
+   "aliases": [
+    "Bokashi bin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mole",
+   "aliases": [
+    "Moles",
+    "Wombat hole",
+    "Burrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weeping willow",
+   "tier": 3
+  },
+  {
+   "answer": "Wisteria",
+   "tier": 3
+  },
+  {
+   "answer": "Jacaranda",
+   "tier": 3
+  },
+  {
+   "answer": "Frangipani",
+   "tier": 3
+  },
+  {
+   "answer": "Bougainvillea",
+   "tier": 3
+  },
+  {
+   "answer": "Banksia",
+   "tier": 3
+  },
+  {
+   "answer": "Grevillea",
+   "tier": 3
+  },
+  {
+   "answer": "Wattle",
+   "tier": 3
+  },
+  {
+   "answer": "Ha-ha",
+   "tier": 6,
+   "lore": "A sunken wall and ditch that keeps cattle out of a grand garden without spoiling the view. Startled walkers said \"ha-ha\" on finding it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Garden",
+   "aliases": [
+    "Gardens",
+    "Backyard",
+    "Yard",
+    "Outside",
+    "Nature",
+    "Gardening",
+    "Plant",
+    "Plants"
+   ],
+   "reason": "The garden itself. What is in it?"
+  }
+ ],
+ "section": "Business"
+}

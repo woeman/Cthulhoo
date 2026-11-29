@@ -1,0 +1,981 @@
+{
+ "id": "geography-parrots",
+ "text": "Name a kind of parrot.",
+ "category": "nature",
+ "flavor": "Bright feathers, a curved beak and a voice that copies yours. Something below has learned your words too.",
+ "rules": "Any parrot, cockatoo, lorikeet, macaw or other member of the parrot order, by its common name or a famous kind.",
+ "answers": [
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Cockatoos",
+    "Cocky",
+    "Cockie",
+    "Cockatoo parrot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sulphur-crested cockatoo",
+   "aliases": [
+    "Sulfur-crested cockatoo",
+    "White cockatoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galah",
+   "aliases": [
+    "Galahs",
+    "Rose-breasted cockatoo",
+    "Pink and grey galah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Budgie",
+   "aliases": [
+    "Budgerigar",
+    "Budgies",
+    "Budgerigars",
+    "Shell parrot",
+    "Parakeet",
+    "Budgy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rainbow lorikeet",
+   "aliases": [
+    "Lorikeet",
+    "Lorikeets",
+    "Rainbow lorikeets",
+    "Rainbow lory"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Macaw",
+   "aliases": [
+    "Macaws"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cockatiel",
+   "aliases": [
+    "Cockatiels",
+    "Quarrion",
+    "Weero"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "African grey",
+   "aliases": [
+    "African grey parrot",
+    "African gray",
+    "African gray parrot",
+    "Grey parrot",
+    "Gray parrot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scarlet macaw",
+   "aliases": [
+    "Red macaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue-and-gold macaw",
+   "aliases": [
+    "Blue and yellow macaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyacinth macaw",
+   "aliases": [
+    "Hyacinthine macaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kea",
+   "aliases": [
+    "Keas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kakapo",
+   "aliases": [
+    "Owl parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kākā",
+   "tier": 2
+  },
+  {
+   "answer": "Lovebird",
+   "aliases": [
+    "Lovebirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosella",
+   "aliases": [
+    "Rosellas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crimson rosella",
+   "aliases": [
+    "Red rosella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eastern rosella",
+   "tier": 2
+  },
+  {
+   "answer": "Corella",
+   "aliases": [
+    "Corellas",
+    "Little corella",
+    "Long-billed corella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black cockatoo",
+   "aliases": [
+    "Black cockatoos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-tailed black cockatoo",
+   "aliases": [
+    "Redtail black cockatoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-tailed black cockatoo",
+   "tier": 2
+  },
+  {
+   "answer": "Gang-gang cockatoo",
+   "aliases": [
+    "Gang-gang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Major Mitchell's cockatoo",
+   "aliases": [
+    "Major Mitchell cockatoo",
+    "Major Mitchell",
+    "Pink cockatoo",
+    "Leadbeater's cockatoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palm cockatoo",
+   "aliases": [
+    "Goliath cockatoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King parrot",
+   "aliases": [
+    "Australian king parrot",
+    "King parrots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amazon parrot",
+   "aliases": [
+    "Amazon",
+    "Amazons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conure",
+   "aliases": [
+    "Conures"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sun conure",
+   "aliases": [
+    "Sun parakeet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eclectus",
+   "aliases": [
+    "Eclectus parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quaker parrot",
+   "aliases": [
+    "Quaker",
+    "Monk parakeet",
+    "Monk parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring-necked parakeet",
+   "aliases": [
+    "Ringneck",
+    "Ringneck parakeet",
+    "Rose-ringed parakeet",
+    "Indian ringneck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Ground parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Swift parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Orange-bellied parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Musk lorikeet",
+   "tier": 2
+  },
+  {
+   "answer": "Scaly-breasted lorikeet",
+   "tier": 2
+  },
+  {
+   "answer": "Red-winged parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Superb parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Princess parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Mulga parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Ringneck parrot",
+   "aliases": [
+    "Australian ringneck",
+    "Port Lincoln parrot",
+    "Twenty-eight parrot",
+    "Mallee ringneck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bourke's parrot",
+   "aliases": [
+    "Bourke parrot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-rumped parrot",
+   "aliases": [
+    "Grass parrot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lory",
+   "aliases": [
+    "Lories"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caique",
+   "aliases": [
+    "Caiques"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parrotlet",
+   "aliases": [
+    "Parrotlets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawk-headed parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Glossy black cockatoo",
+   "aliases": [
+    "Glossy black"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carnaby's black cockatoo",
+   "aliases": [
+    "Carnaby's cockatoo",
+    "Short-billed black cockatoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spix's macaw",
+   "aliases": [
+    "Spix macaw",
+    "Little blue macaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green-winged macaw",
+   "aliases": [
+    "Red-and-green macaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Military macaw",
+   "tier": 3
+  },
+  {
+   "answer": "Pale-headed rosella",
+   "tier": 4
+  },
+  {
+   "answer": "Western rosella",
+   "tier": 4
+  },
+  {
+   "answer": "Green rosella",
+   "aliases": [
+    "Tasmanian rosella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern rosella",
+   "tier": 4
+  },
+  {
+   "answer": "Adelaide rosella",
+   "tier": 4
+  },
+  {
+   "answer": "Hooded parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Golden-shouldered parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Regent parrot",
+   "aliases": [
+    "Rock pebbler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elegant parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Blue-winged parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Turquoise parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Scarlet-chested parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Rock parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Red-capped parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Blue bonnet",
+   "aliases": [
+    "Greater bluebonnet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Varied lorikeet",
+   "tier": 4
+  },
+  {
+   "answer": "Purple-crowned lorikeet",
+   "tier": 4
+  },
+  {
+   "answer": "Little lorikeet",
+   "tier": 4
+  },
+  {
+   "answer": "Red-collared lorikeet",
+   "tier": 4
+  },
+  {
+   "answer": "Double-eyed fig parrot",
+   "aliases": [
+    "Fig parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moluccan cockatoo",
+   "aliases": [
+    "Salmon-crested cockatoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Umbrella cockatoo",
+   "tier": 4
+  },
+  {
+   "answer": "Goffin's cockatoo",
+   "aliases": [
+    "Tanimbar corella"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-crested cockatoo",
+   "aliases": [
+    "Lesser sulphur-crested cockatoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philippine cockatoo",
+   "aliases": [
+    "Red-vented cockatoo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Western corella",
+   "tier": 4
+  },
+  {
+   "answer": "Red-fronted parakeet",
+   "aliases": [
+    "Kākāriki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk Island green parrot",
+   "aliases": [
+    "Tasman parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lord Howe parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Carolina parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Lear's macaw",
+   "aliases": [
+    "Indigo macaw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great green macaw",
+   "aliases": [
+    "Buffon's macaw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-throated macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Red-fronted macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Chestnut-fronted macaw",
+   "aliases": [
+    "Severe macaw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hahn's macaw",
+   "aliases": [
+    "Red-shouldered macaw",
+    "Mini macaw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glaucous macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Cuban macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-naped amazon",
+   "tier": 4
+  },
+  {
+   "answer": "Blue-fronted amazon",
+   "aliases": [
+    "Turquoise-fronted amazon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Double yellow-headed amazon",
+   "aliases": [
+    "Yellow-headed amazon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orange-winged amazon",
+   "tier": 4
+  },
+  {
+   "answer": "Puerto Rican amazon",
+   "aliases": [
+    "Puerto Rican parrot",
+    "Iguaca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Imperial amazon",
+   "aliases": [
+    "Sisserou"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "St Vincent amazon",
+   "tier": 4
+  },
+  {
+   "answer": "St Lucia amazon",
+   "aliases": [
+    "Jacquot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thick-billed parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Jenday conure",
+   "aliases": [
+    "Jandaya parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Green-cheeked conure",
+   "aliases": [
+    "Green-cheeked parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nanday conure",
+   "aliases": [
+    "Black-hooded parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Patagonian conure",
+   "aliases": [
+    "Burrowing parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden conure",
+   "aliases": [
+    "Golden parakeet",
+    "Queen of Bavaria conure"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Senegal parrot",
+   "aliases": [
+    "Senegal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meyer's parrot",
+   "aliases": [
+    "Brown parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-bellied parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Cape parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Timneh parrot",
+   "aliases": [
+    "Timneh grey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pionus",
+   "aliases": [
+    "Pionus parrot",
+    "Blue-headed parrot",
+    "Blue-headed pionus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-headed caique",
+   "aliases": [
+    "White-bellied caique"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pacific parrotlet",
+   "aliases": [
+    "Celestial parrotlet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lineolated parakeet",
+   "aliases": [
+    "Linnie",
+    "Barred parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alexandrine parakeet",
+   "aliases": [
+    "Alexandrine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plum-headed parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Moustached parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Derbyan parakeet",
+   "aliases": [
+    "Lord Derby's parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Echo parakeet",
+   "aliases": [
+    "Mauritius parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vasa parrot",
+   "aliases": [
+    "Greater vasa parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pesquet's parrot",
+   "aliases": [
+    "Vulturine parrot",
+    "Dracula parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hanging parrot",
+   "aliases": [
+    "Vernal hanging parrot",
+    "Blue-crowned hanging parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy parrot",
+   "aliases": [
+    "Buff-faced pygmy parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fischer's lovebird",
+   "tier": 4
+  },
+  {
+   "answer": "Peach-faced lovebird",
+   "aliases": [
+    "Rosy-faced lovebird",
+    "Peachface lovebird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Masked lovebird",
+   "aliases": [
+    "Yellow-collared lovebird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antipodes parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Chattering lory",
+   "tier": 4
+  },
+  {
+   "answer": "Black-capped lory",
+   "tier": 4
+  },
+  {
+   "answer": "Dusky lory",
+   "tier": 4
+  },
+  {
+   "answer": "Red lory",
+   "tier": 4
+  },
+  {
+   "answer": "Blue-streaked lory",
+   "tier": 4
+  },
+  {
+   "answer": "Kuhl's lorikeet",
+   "aliases": [
+    "Rimatara lorikeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ultramarine lorikeet",
+   "tier": 4
+  },
+  {
+   "answer": "Blue lorikeet",
+   "aliases": [
+    "Tahiti lorikeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Horned parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Red-shining parrot",
+   "aliases": [
+    "Fiji shining parrot",
+    "Shining parrot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great-billed parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Red-cheeked parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-crowned amazon",
+   "tier": 4
+  },
+  {
+   "answer": "Mealy amazon",
+   "tier": 4
+  },
+  {
+   "answer": "Grey-cheeked parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Canary-winged parakeet",
+   "aliases": [
+    "White-winged parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plain parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Brown-throated parakeet",
+   "tier": 4
+  },
+  {
+   "answer": "Mitred conure",
+   "aliases": [
+    "Mitred parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dusky-headed conure",
+   "tier": 4
+  },
+  {
+   "answer": "Maroon-bellied conure",
+   "tier": 4
+  },
+  {
+   "answer": "Crimson-bellied conure",
+   "tier": 4
+  },
+  {
+   "answer": "Red-masked parakeet",
+   "aliases": [
+    "Cherry-headed conure"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-crowned conure",
+   "aliases": [
+    "Blue-crowned parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paradise parrot",
+   "tier": 6,
+   "lore": "An Australian parrot last confirmed in Queensland in 1927 and now thought to be extinct. It nested in holes it dug in termite mounds."
+  },
+  {
+   "answer": "Norfolk kākā",
+   "tier": 6,
+   "lore": "A big parrot of Norfolk and Phillip Islands that died out in the 1800s. The last known bird is said to have died in captivity in London."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Bird",
+    "Birds",
+    "Pet bird"
+   ],
+   "reason": "Which parrot? The deep wants a kind."
+  },
+  {
+   "answer": "Toucan",
+   "aliases": [
+    "Toucans"
+   ],
+   "reason": "A toucan has a big beak but is not a parrot. Which parrot?"
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Magpie",
+    "Myna",
+    "Mynah",
+    "Crow",
+    "Raven"
+   ],
+   "reason": "A clever bird, but not a parrot. Which parrot?"
+  },
+  {
+   "answer": "Puffin",
+   "aliases": [
+    "Puffins"
+   ],
+   "reason": "Sometimes called a sea parrot, but a puffin is an auk. Which parrot?"
+  },
+  {
+   "answer": "Parrotfish",
+   "reason": "A reef fish, not a bird. Which parrot?"
+  },
+  {
+   "answer": "Polly",
+   "aliases": [
+    "Iago",
+    "Captain Flint"
+   ],
+   "reason": "A famous parrot's name. The deep wants a kind of parrot."
+  }
+ ],
+ "section": "World"
+}

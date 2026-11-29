@@ -1,0 +1,640 @@
+{
+ "id": "anatomy-turtles-and-tortoises",
+ "text": "Name a kind of turtle or tortoise.",
+ "category": "nature",
+ "flavor": "A shell for a house and all the time in the world. Some sea turtles dive deeper than you would think.",
+ "rules": "Any turtle, tortoise or terrapin species or well-known kind, by its common name.",
+ "answers": [
+  {
+   "answer": "Green sea turtle",
+   "aliases": [
+    "Green turtle",
+    "Green sea turtles",
+    "Green turtles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leatherback",
+   "aliases": [
+    "Leatherback turtle",
+    "Leatherback sea turtle",
+    "Leathery turtle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Loggerhead",
+   "aliases": [
+    "Loggerhead turtle",
+    "Loggerhead sea turtle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hawksbill",
+   "aliases": [
+    "Hawksbill turtle",
+    "Hawksbill sea turtle",
+    "Hawkbill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galápagos tortoise",
+   "aliases": [
+    "Galapagos giant tortoise",
+    "Giant tortoise"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sea turtle",
+   "aliases": [
+    "Sea turtles",
+    "Marine turtle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snapping turtle",
+   "aliases": [
+    "Snapper",
+    "Common snapping turtle",
+    "Snapping turtles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Box turtle",
+   "aliases": [
+    "Eastern box turtle",
+    "Box turtles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flatback",
+   "aliases": [
+    "Flatback turtle",
+    "Flatback sea turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive ridley",
+   "aliases": [
+    "Olive ridley turtle",
+    "Pacific ridley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kemp's ridley",
+   "aliases": [
+    "Ridley",
+    "Atlantic ridley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alligator snapping turtle",
+   "aliases": [
+    "Alligator snapper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aldabra giant tortoise",
+   "aliases": [
+    "Aldabra tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leopard tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Sulcata",
+   "aliases": [
+    "Sulcata tortoise",
+    "African spurred tortoise",
+    "Spurred tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hermann's tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Greek tortoise",
+   "aliases": [
+    "Spur-thighed tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russian tortoise",
+   "aliases": [
+    "Horsfield's tortoise",
+    "Steppe tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indian star tortoise",
+   "aliases": [
+    "Star tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radiated tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Red-footed tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Desert tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Gopher tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Red-eared slider",
+   "aliases": [
+    "Slider",
+    "Red-eared terrapin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Painted turtle",
+   "tier": 2
+  },
+  {
+   "answer": "Map turtle",
+   "aliases": [
+    "Mississippi map turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musk turtle",
+   "aliases": [
+    "Stinkpot",
+    "Common musk turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mud turtle",
+   "tier": 2
+  },
+  {
+   "answer": "Softshell turtle",
+   "aliases": [
+    "Soft-shelled turtle",
+    "Softshell",
+    "Chinese softshell turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig-nosed turtle",
+   "aliases": [
+    "Fly River turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary River turtle",
+   "aliases": [
+    "Green-haired turtle",
+    "Punk turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long-necked turtle",
+   "aliases": [
+    "Eastern long-necked turtle",
+    "Snake-necked turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saw-shelled turtle",
+   "aliases": [
+    "Murray River turtle",
+    "Short-necked turtle",
+    "Macquarie turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Western swamp turtle",
+   "aliases": [
+    "Western swamp tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mata mata",
+   "tier": 2
+  },
+  {
+   "answer": "Terrapin",
+   "aliases": [
+    "Terrapins",
+    "Diamondback terrapin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pancake tortoise",
+   "tier": 2
+  },
+  {
+   "answer": "Wood turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Bog turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Blanding's turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Cooter",
+   "aliases": [
+    "River cooter",
+    "Florida cooter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-bellied cooter",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-bellied slider",
+   "tier": 3
+  },
+  {
+   "answer": "Chicken turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Ornate box turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Asian box turtle",
+   "aliases": [
+    "Chinese box turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Big-headed turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Asian leaf turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-headed temple turtle",
+   "aliases": [
+    "Temple turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reeves' turtle",
+   "aliases": [
+    "Chinese pond turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "European pond turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Spanish pond turtle",
+   "aliases": [
+    "Mediterranean pond turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caspian turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Indian roofed turtle",
+   "aliases": [
+    "Roofed turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indian flapshell turtle",
+   "aliases": [
+    "Flapshell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny softshell",
+   "tier": 3
+  },
+  {
+   "answer": "Florida softshell",
+   "tier": 3
+  },
+  {
+   "answer": "Asian giant softshell",
+   "aliases": [
+    "Cantor's giant softshell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yangtze giant softshell",
+   "aliases": [
+    "Swinhoe's softshell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Narrow-headed softshell",
+   "tier": 3
+  },
+  {
+   "answer": "Arrau turtle",
+   "aliases": [
+    "Giant South American river turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-spotted river turtle",
+   "aliases": [
+    "Yellow-spotted Amazon river turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-headed Amazon river turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Big-headed Amazon river turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Twist-necked turtle",
+   "tier": 3
+  },
+  {
+   "answer": "African helmeted turtle",
+   "aliases": [
+    "Helmeted turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "African side-necked turtle",
+   "aliases": [
+    "Side-necked turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madagascan big-headed turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Bell's turtle",
+   "aliases": [
+    "Bellinger River turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krefft's turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Northern snapping turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Irwin's turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Broad-shelled turtle",
+   "aliases": [
+    "Giant snake-necked turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oblong turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Painted terrapin",
+   "tier": 4
+  },
+  {
+   "answer": "Northern river terrapin",
+   "aliases": [
+    "Batagur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black pond turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Ploughshare tortoise",
+   "aliases": [
+    "Angonoka"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spider tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Flat-tailed tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Burmese star tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Elongated tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Impressed tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Burmese mountain tortoise",
+   "aliases": [
+    "Asian forest tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Travancore tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Marginated tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Egyptian tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Speckled padloper",
+   "aliases": [
+    "Padloper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Geometric tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Tent tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Angulate tortoise",
+   "aliases": [
+    "Bowsprit tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hingeback tortoise",
+   "aliases": [
+    "Bell's hinge-back tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-footed tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Chaco tortoise",
+   "aliases": [
+    "Argentine tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Texas tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Bolson tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Seychelles giant tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Pinta Island tortoise",
+   "aliases": [
+    "Lonesome George"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fernandina giant tortoise",
+   "aliases": [
+    "Fernandina tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meiolania",
+   "tier": 6,
+   "lore": "A giant horned turtle of Australia and Lord Howe Island, long extinct. A relative lived on in Vanuatu until about 3,000 years ago."
+  },
+  {
+   "answer": "Fitzroy River turtle",
+   "aliases": [
+    "Bum-breathing turtle"
+   ],
+   "tier": 6,
+   "lore": "A Queensland river turtle that can take in oxygen through its rear end, letting it stay under water for days."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Tortoise",
+    "Turtles",
+    "Tortoises"
+   ],
+   "reason": "Which turtle or tortoise? The deep wants a kind."
+  },
+  {
+   "answer": "Leonardo",
+   "aliases": [
+    "Donatello",
+    "Raphael",
+    "Michelangelo",
+    "Crush",
+    "Squirtle",
+    "Bowser",
+    "Koopa"
+   ],
+   "reason": "A cartoon or game turtle. Which real kind?"
+  },
+  {
+   "answer": "Tortoiseshell cat",
+   "aliases": [
+    "Turtle dove",
+    "Turtleneck"
+   ],
+   "reason": "Not a reptile at all. Which turtle or tortoise?"
+  }
+ ],
+ "section": "Starters"
+}

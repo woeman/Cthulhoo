@@ -1,0 +1,806 @@
+{
+ "id": "psychology-loud-things",
+ "text": "Name something that is loud.",
+ "category": "misc",
+ "flavor": "Sound carries far under water. A whale call can cross an ocean, and other things down here can hear you.",
+ "rules": "Anything that makes a loud noise, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Thunder",
+   "aliases": [
+    "Thunderstorm",
+    "Thunderclap",
+    "Storm",
+    "Thundder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drum",
+   "aliases": [
+    "Drums",
+    "Drum kit",
+    "Drumming",
+    "Bass drum",
+    "Snare drum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fireworks",
+   "aliases": [
+    "Firework",
+    "Crackers",
+    "Firecrackers",
+    "Bungers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Siren",
+   "aliases": [
+    "Sirens",
+    "Police siren",
+    "Ambulance siren",
+    "Fire engine siren",
+    "Fire truck",
+    "Fire engine",
+    "Police car",
+    "Ambulance"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alarm",
+   "aliases": [
+    "Alarms",
+    "Alarm clock",
+    "Fire alarm",
+    "Smoke alarm",
+    "Car alarm",
+    "Burglar alarm",
+    "School bell",
+    "Bell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Crying baby",
+    "Baby crying",
+    "Screaming baby"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions",
+    "Lion's roar",
+    "Roar",
+    "Roaring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Concert",
+   "aliases": [
+    "Concerts",
+    "Rock concert",
+    "Band",
+    "Rock band",
+    "Live music",
+    "Music festival",
+    "Gig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Loud music",
+    "Speakers",
+    "Speaker",
+    "Stereo",
+    "Boom box",
+    "Subwoofer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aeroplane",
+   "aliases": [
+    "Airplane",
+    "Plane",
+    "Planes",
+    "Jet",
+    "Jets",
+    "Jet engine",
+    "Fighter jet",
+    "Areoplane"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Car horn",
+   "aliases": [
+    "Horn",
+    "Horns",
+    "Beeping",
+    "Honking",
+    "Truck horn",
+    "Air horn",
+    "Foghorn",
+    "Ship's horn",
+    "Train horn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Train",
+   "aliases": [
+    "Trains",
+    "Steam train",
+    "Freight train",
+    "Train whistle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Motorbike",
+   "aliases": [
+    "Motorbikes",
+    "Motorcycle",
+    "Motorcycles",
+    "Harley",
+    "Dirt bike",
+    "Racing car",
+    "Race car",
+    "Formula 1",
+    "F1",
+    "V8 Supercars",
+    "Supercars",
+    "Drag racing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Truck",
+   "aliases": [
+    "Trucks",
+    "Garbage truck",
+    "Rubbish truck",
+    "Bin truck",
+    "Semi-trailer",
+    "Road train",
+    "Monster truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helicopter",
+   "aliases": [
+    "Helicopters",
+    "Chopper",
+    "Rocket launch",
+    "Rocket",
+    "Space shuttle launch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lawn mower",
+   "aliases": [
+    "Mower",
+    "Leaf blower",
+    "Whipper snipper",
+    "Brush cutter",
+    "Chainsaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackhammer",
+   "aliases": [
+    "Drill",
+    "Power drill",
+    "Hammer",
+    "Hammering",
+    "Angle grinder",
+    "Grinder",
+    "Building site",
+    "Construction",
+    "Roadworks",
+    "Bulldozer",
+    "Excavator",
+    "Digger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vacuum cleaner",
+   "aliases": [
+    "Vacuum",
+    "Hoover",
+    "Blender",
+    "Hair dryer",
+    "Washing machine",
+    "Dishwasher",
+    "Coffee grinder",
+    "Smoothie maker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shouting",
+   "aliases": [
+    "Shout",
+    "Yelling",
+    "Yell",
+    "Screaming",
+    "Scream",
+    "Screams",
+    "Cheering",
+    "Cheer",
+    "Crowd",
+    "Crowds",
+    "Clapping",
+    "Applause"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teacher",
+   "aliases": [
+    "Teachers",
+    "Coach",
+    "Whistle",
+    "Whistles",
+    "Referee's whistle",
+    "PE teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kids",
+   "aliases": [
+    "Children",
+    "Classroom",
+    "School playground",
+    "Playground",
+    "Lunchtime",
+    "Recess",
+    "Party",
+    "Birthday party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Barking",
+    "Bark",
+    "Barking dog",
+    "Howling",
+    "Howl",
+    "Wolf",
+    "Wolves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rooster",
+   "aliases": [
+    "Roosters",
+    "Cock-a-doodle-doo",
+    "Cockerel",
+    "Chook",
+    "Chickens",
+    "Geese",
+    "Goose",
+    "Donkey",
+    "Donkeys",
+    "Hee-haw",
+    "Cow mooing",
+    "Pig squealing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds",
+    "Kookaburra",
+    "Kookaburras",
+    "Cockatoo",
+    "Cockatoos",
+    "Galah",
+    "Galahs",
+    "Corella",
+    "Corellas",
+    "Parrot",
+    "Parrots",
+    "Seagulls",
+    "Magpies",
+    "Noisy miner",
+    "Peacock",
+    "Crows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Elephants",
+    "Trumpeting",
+    "Monkey",
+    "Monkeys",
+    "Howler monkey",
+    "Gorilla",
+    "Hyena",
+    "Sea lion",
+    "Seal",
+    "Walrus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Whales",
+    "Blue whale",
+    "Sperm whale",
+    "Humpback whale",
+    "Whale song"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frogs",
+   "aliases": [
+    "Frog",
+    "Croaking",
+    "Toads",
+    "Cicada",
+    "Cicadas",
+    "Crickets",
+    "Cricket",
+    "Bees",
+    "Mosquito",
+    "Mozzie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trumpet",
+   "aliases": [
+    "Trumpets",
+    "Trombone",
+    "Tuba",
+    "Bugle",
+    "Bagpipes",
+    "Bagpipe",
+    "Electric guitar",
+    "Guitar",
+    "Cymbals",
+    "Cymbal",
+    "Gong",
+    "Tambourine",
+    "Recorder",
+    "Brass band",
+    "Marching band",
+    "Orchestra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microphone",
+   "aliases": [
+    "Microphones",
+    "Mic",
+    "Megaphone",
+    "Loudspeaker",
+    "PA system",
+    "Loud hailer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karaoke",
+   "aliases": [
+    "Singing",
+    "Singer",
+    "Opera",
+    "Opera singer",
+    "Choir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports game",
+   "aliases": [
+    "Footy game",
+    "Footy",
+    "Football game",
+    "Stadium",
+    "Grand final",
+    "Cricket match",
+    "Crowd at the footy",
+    "Mexican wave",
+    "Goal horn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Explosion",
+   "aliases": [
+    "Explosions",
+    "Bang",
+    "Boom",
+    "Blast",
+    "Volcano",
+    "Volcanic eruption",
+    "Earthquake",
+    "Avalanche",
+    "Landslide",
+    "Demolition"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waterfall",
+   "aliases": [
+    "Waves",
+    "Crashing waves",
+    "Surf",
+    "Wind",
+    "Gale",
+    "Cyclone",
+    "Hurricane",
+    "Tornado",
+    "Hail",
+    "Hail storm",
+    "Heavy rain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snoring",
+   "aliases": [
+    "Snore",
+    "Snores"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burp",
+   "aliases": [
+    "Burping",
+    "Fart",
+    "Farts",
+    "Sneeze",
+    "Sneezing",
+    "Cough",
+    "Coughing",
+    "Hiccups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Door slam",
+   "aliases": [
+    "Slamming door",
+    "Slam",
+    "Doorbell",
+    "Knocking",
+    "Knock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon popping",
+   "aliases": [
+    "Balloon pop",
+    "Popping balloon",
+    "Party popper",
+    "Party poppers",
+    "Bubble wrap popping",
+    "Cap gun",
+    "Starting gun",
+    "Starter's pistol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "aliases": [
+    "Popcorn popping",
+    "Kettle",
+    "Whistling kettle",
+    "Microwave beep",
+    "Pressure cooker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Ringtone",
+    "Phone ringing",
+    "Mobile ringing",
+    "Notification"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TV",
+   "aliases": [
+    "Television",
+    "Movie",
+    "Cinema",
+    "Movie theatre",
+    "Video game",
+    "Video games",
+    "Gaming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nightclub",
+   "aliases": [
+    "Disco",
+    "Club",
+    "DJ",
+    "Rave",
+    "Dance party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Buses",
+    "Tram",
+    "Trams",
+    "Traffic",
+    "Motorway",
+    "Freeway",
+    "Highway",
+    "City",
+    "Peak hour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thunder sticks",
+   "aliases": [
+    "Vuvuzela",
+    "Vuvuzelas",
+    "Air horns",
+    "Clapper",
+    "Rattle",
+    "Noisemaker",
+    "Kazoo",
+    "Whoopee cushion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cannon",
+   "aliases": [
+    "Cannons",
+    "Cannon fire",
+    "Gun salute",
+    "Twenty-one gun salute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Ships",
+    "Cruise ship",
+    "Boat horn",
+    "Speedboat",
+    "Jet ski"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tantrum",
+   "aliases": [
+    "Tantrums",
+    "Toddler",
+    "Toddlers",
+    "Argument",
+    "Fight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krakatoa",
+   "tier": 3
+  },
+  {
+   "answer": "Mount St Helens",
+   "tier": 3
+  },
+  {
+   "answer": "Sonic boom",
+   "tier": 3
+  },
+  {
+   "answer": "Concorde",
+   "tier": 3
+  },
+  {
+   "answer": "Saturn V",
+   "tier": 3
+  },
+  {
+   "answer": "Pistol shrimp",
+   "tier": 3,
+   "aliases": [
+    "Snapping shrimp"
+   ]
+  },
+  {
+   "answer": "Tiger pistol shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Howler monkeys",
+   "tier": 3
+  },
+  {
+   "answer": "Kakapo boom",
+   "tier": 3
+  },
+  {
+   "answer": "Bellbird",
+   "tier": 3,
+   "aliases": [
+    "Three-wattled bellbird"
+   ]
+  },
+  {
+   "answer": "Lyrebird",
+   "tier": 3
+  },
+  {
+   "answer": "Kea",
+   "tier": 3
+  },
+  {
+   "answer": "Coqui frog",
+   "tier": 3
+  },
+  {
+   "answer": "Bittern",
+   "tier": 3
+  },
+  {
+   "answer": "Pipe organ",
+   "tier": 3,
+   "aliases": [
+    "Church organ",
+    "Organ"
+   ]
+  },
+  {
+   "answer": "Timpani",
+   "tier": 3
+  },
+  {
+   "answer": "Taiko",
+   "tier": 3,
+   "aliases": [
+    "Taiko drums"
+   ]
+  },
+  {
+   "answer": "Didgeridoo",
+   "tier": 3
+  },
+  {
+   "answer": "Bullroarer",
+   "tier": 3
+  },
+  {
+   "answer": "Steam whistle",
+   "tier": 3
+  },
+  {
+   "answer": "Calliope",
+   "tier": 3
+  },
+  {
+   "answer": "Air raid siren",
+   "tier": 3,
+   "aliases": [
+    "Tornado siren"
+   ]
+  },
+  {
+   "answer": "Ship's bell",
+   "tier": 3
+  },
+  {
+   "answer": "Big Ben",
+   "tier": 3
+  },
+  {
+   "answer": "Church bells",
+   "tier": 3,
+   "aliases": [
+    "Church bell"
+   ]
+  },
+  {
+   "answer": "Top Fuel dragster",
+   "tier": 3,
+   "aliases": [
+    "Dragster"
+   ]
+  },
+  {
+   "answer": "Truck pull",
+   "tier": 3
+  },
+  {
+   "answer": "Mosh pit",
+   "tier": 3
+  },
+  {
+   "answer": "Heavy metal",
+   "tier": 3
+  },
+  {
+   "answer": "AC/DC",
+   "tier": 3
+  },
+  {
+   "answer": "Metallica",
+   "tier": 3
+  },
+  {
+   "answer": "KISS",
+   "tier": 3
+  },
+  {
+   "answer": "Motörhead",
+   "tier": 3
+  },
+  {
+   "answer": "Manowar",
+   "tier": 3
+  },
+  {
+   "answer": "Lesser water boatman",
+   "aliases": [
+    "Water boatman",
+    "Micronecta scholtzi"
+   ],
+   "tier": 6,
+   "lore": "A tiny pond insect, the lesser water boatman, makes a song about as loud as a passing train by rubbing its body parts together. It is only 2 mm long."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Whisper",
+   "aliases": [
+    "Silence",
+    "Quiet",
+    "Library",
+    "Mouse",
+    "Feather",
+    "Snail"
+   ],
+   "reason": "That is quiet. Name something loud."
+  }
+ ],
+ "section": "Starters"
+}

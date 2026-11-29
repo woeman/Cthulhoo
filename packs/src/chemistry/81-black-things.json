@@ -1,0 +1,814 @@
+{
+ "id": "chemistry-black-things",
+ "text": "Name something that is usually black.",
+ "category": "misc",
+ "flavor": "Ink from a squid, the gap between stars, the water below you now. Black is all there is down here.",
+ "rules": "Anything that is black, or mostly black, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Night",
+   "aliases": [
+    "Night sky",
+    "Nighttime",
+    "Midnight",
+    "Dark",
+    "Darkness",
+    "Nite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crow",
+   "aliases": [
+    "Crows",
+    "Raven",
+    "Ravens",
+    "Blackbird",
+    "Magpie",
+    "Magpies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Black cat",
+    "Cats",
+    "Black cats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coal",
+   "aliases": [
+    "Lump of coal",
+    "Charcoal",
+    "Soot",
+    "Ash"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tyre",
+   "aliases": [
+    "Tyres",
+    "Tire",
+    "Tires",
+    "Car tyre",
+    "Wheel",
+    "Wheels",
+    "Rubber"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shadow",
+   "aliases": [
+    "Shadows",
+    "Shaddow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Black spider",
+    "Redback",
+    "Funnel-web",
+    "Black widow",
+    "Trapdoor spider"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Black ants",
+    "Bull ant",
+    "Bull ants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Black hair",
+    "Dark hair"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liquorice",
+   "aliases": [
+    "Licorice",
+    "Black jelly bean",
+    "Black jellybeans",
+    "Liquorice allsorts",
+    "Licorice allsorts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Orca",
+    "Killer whale",
+    "Panda",
+    "Pandas",
+    "Skunk",
+    "Zebra",
+    "Dalmatian",
+    "Badger",
+    "Puffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Gorillas",
+    "Black panther",
+    "Panther",
+    "Black jaguar",
+    "Black bear",
+    "Bear",
+    "Bat",
+    "Bats",
+    "Mole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Black cockatoo",
+    "Red-tailed black cockatoo",
+    "Yellow-tailed black cockatoo",
+    "Black swan",
+    "Black swans",
+    "Cormorant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black dog",
+   "aliases": [
+    "Labrador",
+    "Black Labrador",
+    "Kelpie",
+    "Rottweiler",
+    "Scottie dog",
+    "Scottish terrier",
+    "Doberman",
+    "Great Dane",
+    "Poodle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Black horse",
+    "Black Beauty",
+    "Stallion",
+    "Pony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Dung beetle",
+    "Cockroach",
+    "Cockroaches",
+    "Fly",
+    "Flies",
+    "Blowfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Black snake",
+    "Red-bellied black snake",
+    "Python",
+    "Cobra",
+    "Black mamba",
+    "Tiger snake",
+    "Eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tadpole",
+   "aliases": [
+    "Tadpoles",
+    "Mussels",
+    "Mussel shell",
+    "Sea urchin",
+    "Urchin",
+    "Squid ink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive",
+   "aliases": [
+    "Olives",
+    "Black olives",
+    "Blackberry",
+    "Blackberries",
+    "Blackcurrant",
+    "Prunes",
+    "Raisins",
+    "Black grapes",
+    "Black sesame",
+    "Chia seeds",
+    "Poppy seeds",
+    "Black beans",
+    "Black rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Black coffee",
+    "Espresso",
+    "Cola",
+    "Coke",
+    "Pepsi",
+    "Black tea",
+    "Soy sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vegemite",
+   "aliases": [
+    "Marmite",
+    "Promite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oreo",
+   "aliases": [
+    "Oreos",
+    "Chocolate",
+    "Dark chocolate",
+    "Burnt toast",
+    "Burnt food",
+    "Charred sausage",
+    "Black pudding",
+    "Squid ink pasta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pepper",
+   "aliases": [
+    "Black pepper",
+    "Peppercorns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Road",
+   "aliases": [
+    "Roads",
+    "Asphalt",
+    "Bitumen",
+    "Tar",
+    "Tarmac",
+    "Footpath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oil",
+   "aliases": [
+    "Crude oil",
+    "Motor oil",
+    "Petrol",
+    "Oil spill",
+    "Grease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Black pen",
+    "Black texta",
+    "Marker",
+    "Black marker",
+    "Sharpie",
+    "Permanent marker",
+    "Pencil lead",
+    "Graphite",
+    "Crayon",
+    "Black crayon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackboard",
+   "aliases": [
+    "Chalkboard",
+    "Board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piano keys",
+   "aliases": [
+    "Black keys",
+    "Piano",
+    "Grand piano"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chess pieces",
+   "aliases": [
+    "Black pieces",
+    "Checkers",
+    "Draughts",
+    "Dominoes",
+    "Domino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keyboard",
+   "aliases": [
+    "Phone",
+    "Mobile",
+    "TV",
+    "Television",
+    "Screen",
+    "Laptop",
+    "Computer",
+    "Remote",
+    "Controller",
+    "Headphones",
+    "Speaker",
+    "Camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suit",
+   "aliases": [
+    "Tuxedo",
+    "Black suit",
+    "Dinner suit",
+    "Bow tie",
+    "Tie",
+    "Top hat",
+    "Bowler hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "School shoes",
+    "Black shoes",
+    "Boots",
+    "Black boots",
+    "Leather shoes",
+    "Leather jacket",
+    "Leather"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Black socks",
+    "Tights",
+    "Leggings",
+    "Black jeans",
+    "Jeans",
+    "Hoodie",
+    "Beanie",
+    "Gloves",
+    "Sunglasses",
+    "Sunnies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Witch",
+   "aliases": [
+    "Witch hat",
+    "Witch's hat",
+    "Witches",
+    "Cauldron",
+    "Broomstick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batman",
+   "tier": 2
+  },
+  {
+   "answer": "Darth Vader",
+   "tier": 2,
+   "aliases": [
+    "Vader"
+   ]
+  },
+  {
+   "answer": "Venom",
+   "tier": 2
+  },
+  {
+   "answer": "Toothless",
+   "tier": 2
+  },
+  {
+   "answer": "Maleficent",
+   "tier": 2
+  },
+  {
+   "answer": "Wednesday Addams",
+   "tier": 2
+  },
+  {
+   "answer": "Mickey Mouse",
+   "tier": 2,
+   "aliases": [
+    "Mickey Mouse ears"
+   ]
+  },
+  {
+   "answer": "Zorro",
+   "tier": 2
+  },
+  {
+   "answer": "Ninja",
+   "tier": 2,
+   "aliases": [
+    "Ninjas"
+   ]
+  },
+  {
+   "answer": "Dracula",
+   "tier": 2,
+   "aliases": [
+    "Vampire"
+   ]
+  },
+  {
+   "answer": "Cruella's coat",
+   "tier": 2
+  },
+  {
+   "answer": "Pirate flag",
+   "aliases": [
+    "Jolly Roger",
+    "Pirate hat",
+    "Eye patch",
+    "Pirate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black hole",
+   "aliases": [
+    "Black holes",
+    "Space",
+    "Outer space"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave",
+   "aliases": [
+    "Caves",
+    "Tunnel",
+    "Tunnels",
+    "Mine",
+    "Mines",
+    "Basement",
+    "Cupboard",
+    "Closet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volcanic rock",
+   "aliases": [
+    "Lava rock",
+    "Obsidian",
+    "Basalt",
+    "Pumice",
+    "Black sand",
+    "Black sand beach",
+    "Jet",
+    "Onyx",
+    "Black opal",
+    "Black pearl",
+    "Tahitian pearl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frying pan",
+   "aliases": [
+    "Fry pan",
+    "Wok",
+    "Cast iron",
+    "Pot",
+    "Barbecue grill",
+    "BBQ",
+    "Stove",
+    "Oven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin bag",
+   "aliases": [
+    "Garbage bag",
+    "Rubbish bag",
+    "Wheelie bin",
+    "Bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Black car",
+    "Limousine",
+    "Limo",
+    "Taxi in London",
+    "London cab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella",
+   "aliases": [
+    "Black umbrella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Seals",
+    "Sea lion",
+    "Sea lions",
+    "Whale",
+    "Whales",
+    "Pilot whale",
+    "Dolphin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pupil",
+   "aliases": [
+    "Pupils",
+    "Eyelashes",
+    "Eyebrows",
+    "Eyeliner",
+    "Mascara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burnt match",
+   "aliases": [
+    "Match",
+    "Matches",
+    "Smoke",
+    "Black smoke",
+    "Thundercloud",
+    "Storm cloud",
+    "Storm clouds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag",
+   "aliases": [
+    "All Blacks",
+    "All Blacks jersey",
+    "German flag",
+    "Black flag",
+    "Collingwood",
+    "Collingwood jersey",
+    "Magpies jersey",
+    "Penrith Panthers",
+    "Panthers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mud",
+   "aliases": [
+    "Dirt",
+    "Soil",
+    "Black soil",
+    "Compost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Crickets",
+    "Black cricket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ink",
+   "aliases": [
+    "Printer ink",
+    "Ink pot",
+    "Ink cartridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black sapote",
+   "tier": 3,
+   "aliases": [
+    "Chocolate pudding fruit"
+   ]
+  },
+  {
+   "answer": "Black garlic",
+   "tier": 3
+  },
+  {
+   "answer": "Black truffle",
+   "tier": 3,
+   "aliases": [
+    "Truffle"
+   ]
+  },
+  {
+   "answer": "Nori",
+   "tier": 3,
+   "aliases": [
+    "Seaweed sheets"
+   ]
+  },
+  {
+   "answer": "Black sesame ice cream",
+   "tier": 3
+  },
+  {
+   "answer": "Squid ink risotto",
+   "tier": 3
+  },
+  {
+   "answer": "Black-necked stork",
+   "tier": 3,
+   "aliases": [
+    "Jabiru"
+   ]
+  },
+  {
+   "answer": "Black kite",
+   "tier": 3
+  },
+  {
+   "answer": "Currawong",
+   "tier": 3,
+   "aliases": [
+    "Pied currawong"
+   ]
+  },
+  {
+   "answer": "Raven bird",
+   "tier": 3,
+   "aliases": [
+    "Australian raven"
+   ]
+  },
+  {
+   "answer": "Choughs",
+   "tier": 3,
+   "aliases": [
+    "White-winged chough"
+   ]
+  },
+  {
+   "answer": "Satin bowerbird",
+   "tier": 3
+  },
+  {
+   "answer": "Black-throated finch",
+   "tier": 3
+  },
+  {
+   "answer": "Glossy black cockatoo",
+   "tier": 3
+  },
+  {
+   "answer": "Black heron",
+   "tier": 3
+  },
+  {
+   "answer": "Black house spider",
+   "tier": 3
+  },
+  {
+   "answer": "Black-headed python",
+   "tier": 3
+  },
+  {
+   "answer": "Anglerfish",
+   "tier": 3
+  },
+  {
+   "answer": "Black dragonfish",
+   "tier": 3,
+   "aliases": [
+    "Dragonfish"
+   ]
+  },
+  {
+   "answer": "Vampire squid",
+   "tier": 3
+  },
+  {
+   "answer": "Black swallower",
+   "tier": 3
+  },
+  {
+   "answer": "Gulper eel",
+   "tier": 3
+  },
+  {
+   "answer": "Black seadevil",
+   "tier": 3
+  },
+  {
+   "answer": "Blackfish",
+   "tier": 3,
+   "aliases": [
+    "Luderick"
+   ]
+  },
+  {
+   "answer": "Black diamond",
+   "tier": 3,
+   "aliases": [
+    "Carbonado"
+   ]
+  },
+  {
+   "answer": "Graphene",
+   "tier": 3
+  },
+  {
+   "answer": "Carbon",
+   "tier": 3
+  },
+  {
+   "answer": "Graphite powder",
+   "tier": 3
+  },
+  {
+   "answer": "Black Forest cake",
+   "aliases": [
+    "Black Forest gateau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vantablack",
+   "tier": 6,
+   "lore": "A coating made of tiny carbon tubes that soaks up over 99.9 percent of light. Things painted in it look like flat holes cut out of the world."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "White",
+   "aliases": [
+    "Grey",
+    "Gray",
+    "Colour",
+    "Black"
+   ],
+   "reason": "Name a thing that is black, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

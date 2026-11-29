@@ -1,0 +1,729 @@
+{
+ "id": "marketing-eighties-pop-songs",
+ "text": "Name a pop song released in the 1980s.",
+ "category": "culture",
+ "flavor": "Big hair, shoulder pads and a synth that never ends. Some cassettes are still playing down here.",
+ "rules": "Any pop, rock or dance hit first released from 1980 to 1989, by its title.",
+ "answers": [
+  {
+   "answer": "Thriller",
+   "tier": 1
+  },
+  {
+   "answer": "Billie Jean",
+   "tier": 1
+  },
+  {
+   "answer": "Like a Prayer",
+   "tier": 1
+  },
+  {
+   "answer": "Take On Me",
+   "tier": 1
+  },
+  {
+   "answer": "Don't Stop Believin'",
+   "aliases": [
+    "Don't Stop Believing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweet Child o' Mine",
+   "aliases": [
+    "Sweet Child of Mine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Never Gonna Give You Up",
+   "tier": 1
+  },
+  {
+   "answer": "Livin' on a Prayer",
+   "aliases": [
+    "Living on a Prayer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Girls Just Want to Have Fun",
+   "tier": 1
+  },
+  {
+   "answer": "Down Under",
+   "tier": 1
+  },
+  {
+   "answer": "Beat It",
+   "tier": 2
+  },
+  {
+   "answer": "Material Girl",
+   "tier": 2
+  },
+  {
+   "answer": "Like a Virgin",
+   "tier": 2
+  },
+  {
+   "answer": "Total Eclipse of the Heart",
+   "tier": 2
+  },
+  {
+   "answer": "Every Breath You Take",
+   "tier": 2
+  },
+  {
+   "answer": "Eye of the Tiger",
+   "tier": 2
+  },
+  {
+   "answer": "Jump",
+   "tier": 2
+  },
+  {
+   "answer": "Africa",
+   "tier": 2
+  },
+  {
+   "answer": "Wake Me Up Before You Go-Go",
+   "tier": 2
+  },
+  {
+   "answer": "Careless Whisper",
+   "tier": 2
+  },
+  {
+   "answer": "Last Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Do They Know It's Christmas?",
+   "tier": 2
+  },
+  {
+   "answer": "We Are the World",
+   "tier": 2
+  },
+  {
+   "answer": "I Wanna Dance with Somebody",
+   "aliases": [
+    "I Wanna Dance With Somebody (Who Loves Me)"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greatest Love of All",
+   "tier": 2
+  },
+  {
+   "answer": "Footloose",
+   "tier": 2
+  },
+  {
+   "answer": "Ghostbusters",
+   "tier": 2
+  },
+  {
+   "answer": "Don't You (Forget About Me)",
+   "tier": 2
+  },
+  {
+   "answer": "Tainted Love",
+   "tier": 2
+  },
+  {
+   "answer": "Come On Eileen",
+   "tier": 2
+  },
+  {
+   "answer": "Karma Chameleon",
+   "tier": 2
+  },
+  {
+   "answer": "Relax",
+   "tier": 2
+  },
+  {
+   "answer": "Into the Groove",
+   "tier": 2
+  },
+  {
+   "answer": "Purple Rain",
+   "tier": 2
+  },
+  {
+   "answer": "When Doves Cry",
+   "tier": 2
+  },
+  {
+   "answer": "Walk Like an Egyptian",
+   "tier": 2
+  },
+  {
+   "answer": "Here I Go Again",
+   "tier": 2
+  },
+  {
+   "answer": "The Final Countdown",
+   "tier": 2
+  },
+  {
+   "answer": "I Should Be So Lucky",
+   "tier": 2
+  },
+  {
+   "answer": "The Loco-Motion",
+   "tier": 2
+  },
+  {
+   "answer": "You're the Voice",
+   "tier": 2
+  },
+  {
+   "answer": "Need You Tonight",
+   "tier": 2
+  },
+  {
+   "answer": "Beds Are Burning",
+   "tier": 2
+  },
+  {
+   "answer": "Original Sin",
+   "tier": 3
+  },
+  {
+   "answer": "What You Need",
+   "tier": 3
+  },
+  {
+   "answer": "Never Tear Us Apart",
+   "tier": 3
+  },
+  {
+   "answer": "Kiss",
+   "tier": 3
+  },
+  {
+   "answer": "Uptown Girl",
+   "tier": 3
+  },
+  {
+   "answer": "We Didn't Start the Fire",
+   "tier": 3
+  },
+  {
+   "answer": "Under Pressure",
+   "tier": 3
+  },
+  {
+   "answer": "Another One Bites the Dust",
+   "tier": 3
+  },
+  {
+   "answer": "Radio Ga Ga",
+   "tier": 3
+  },
+  {
+   "answer": "I Want to Break Free",
+   "tier": 3
+  },
+  {
+   "answer": "Don't You Want Me",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Dreams (Are Made of This)",
+   "aliases": [
+    "Sweet Dreams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hungry Like the Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Rio",
+   "tier": 3
+  },
+  {
+   "answer": "Gold",
+   "tier": 3
+  },
+  {
+   "answer": "True",
+   "tier": 3
+  },
+  {
+   "answer": "Tell It to My Heart",
+   "tier": 3
+  },
+  {
+   "answer": "Heaven Is a Place on Earth",
+   "tier": 3
+  },
+  {
+   "answer": "Faith",
+   "tier": 3
+  },
+  {
+   "answer": "Everybody Wants to Rule the World",
+   "tier": 3
+  },
+  {
+   "answer": "Shout",
+   "tier": 3
+  },
+  {
+   "answer": "Mad World",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Leave Me This Way",
+   "tier": 3
+  },
+  {
+   "answer": "Smalltown Boy",
+   "tier": 3
+  },
+  {
+   "answer": "West End Girls",
+   "tier": 3
+  },
+  {
+   "answer": "It's a Sin",
+   "tier": 3
+  },
+  {
+   "answer": "Always on My Mind",
+   "tier": 3
+  },
+  {
+   "answer": "Hold Me Now",
+   "tier": 3
+  },
+  {
+   "answer": "Take My Breath Away",
+   "tier": 3
+  },
+  {
+   "answer": "Danger Zone",
+   "tier": 3
+  },
+  {
+   "answer": "Flashdance... What a Feeling",
+   "aliases": [
+    "Flashdance",
+    "What a Feeling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maniac",
+   "tier": 3
+  },
+  {
+   "answer": "Fame",
+   "tier": 3
+  },
+  {
+   "answer": "Let's Dance",
+   "tier": 3
+  },
+  {
+   "answer": "Modern Love",
+   "tier": 3
+  },
+  {
+   "answer": "Ashes to Ashes",
+   "tier": 3
+  },
+  {
+   "answer": "Dancing in the Dark",
+   "tier": 3
+  },
+  {
+   "answer": "Born in the U.S.A.",
+   "tier": 3
+  },
+  {
+   "answer": "Pour Some Sugar on Me",
+   "tier": 3
+  },
+  {
+   "answer": "Here Comes the Rain Again",
+   "tier": 3
+  },
+  {
+   "answer": "Love Is a Battlefield",
+   "tier": 3
+  },
+  {
+   "answer": "Hit Me with Your Best Shot",
+   "tier": 3
+  },
+  {
+   "answer": "Physical",
+   "tier": 3
+  },
+  {
+   "answer": "Xanadu",
+   "tier": 3
+  },
+  {
+   "answer": "Bette Davis Eyes",
+   "tier": 3
+  },
+  {
+   "answer": "Jessie's Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Celebration",
+   "tier": 3
+  },
+  {
+   "answer": "Fast Car",
+   "tier": 3
+  },
+  {
+   "answer": "9 to 5",
+   "aliases": [
+    "Nine to Five"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Islands in the Stream",
+   "tier": 3
+  },
+  {
+   "answer": "Time After Time",
+   "tier": 3
+  },
+  {
+   "answer": "True Colors",
+   "aliases": [
+    "True Colours"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manic Monday",
+   "tier": 3
+  },
+  {
+   "answer": "Eternal Flame",
+   "tier": 3
+  },
+  {
+   "answer": "Venus",
+   "tier": 3
+  },
+  {
+   "answer": "Love Shack",
+   "tier": 3
+  },
+  {
+   "answer": "The Power of Love",
+   "tier": 3
+  },
+  {
+   "answer": "Back in Black",
+   "tier": 3
+  },
+  {
+   "answer": "You Shook Me All Night Long",
+   "tier": 3
+  },
+  {
+   "answer": "Paradise City",
+   "tier": 3
+  },
+  {
+   "answer": "Welcome to the Jungle",
+   "tier": 3
+  },
+  {
+   "answer": "Pump Up the Jam",
+   "tier": 3
+  },
+  {
+   "answer": "Ride on Time",
+   "tier": 3
+  },
+  {
+   "answer": "Wild Thing",
+   "tier": 3
+  },
+  {
+   "answer": "Push It",
+   "tier": 3
+  },
+  {
+   "answer": "Walk This Way",
+   "tier": 3
+  },
+  {
+   "answer": "Fight for Your Right",
+   "aliases": [
+    "(You Gotta) Fight for Your Right (to Party!)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Way You Make Me Feel",
+   "tier": 3
+  },
+  {
+   "answer": "Bad",
+   "tier": 3
+  },
+  {
+   "answer": "Man in the Mirror",
+   "tier": 3
+  },
+  {
+   "answer": "Smooth Criminal",
+   "tier": 3
+  },
+  {
+   "answer": "Holiday",
+   "tier": 3
+  },
+  {
+   "answer": "Papa Don't Preach",
+   "tier": 3
+  },
+  {
+   "answer": "La Isla Bonita",
+   "tier": 3
+  },
+  {
+   "answer": "Express Yourself",
+   "tier": 3
+  },
+  {
+   "answer": "Cherish",
+   "tier": 3
+  },
+  {
+   "answer": "Especially for You",
+   "tier": 3
+  },
+  {
+   "answer": "Too Many Broken Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "Got My Mind Set on You",
+   "tier": 3
+  },
+  {
+   "answer": "Respectable",
+   "tier": 3
+  },
+  {
+   "answer": "Together Forever",
+   "tier": 3
+  },
+  {
+   "answer": "Nothing's Gonna Stop Us Now",
+   "tier": 3
+  },
+  {
+   "answer": "We Built This City",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Worry, Be Happy",
+   "tier": 3
+  },
+  {
+   "answer": "Red Red Wine",
+   "tier": 3
+  },
+  {
+   "answer": "Is This Love",
+   "tier": 3
+  },
+  {
+   "answer": "Buffalo Soldier",
+   "tier": 3
+  },
+  {
+   "answer": "99 Luftballons",
+   "aliases": [
+    "99 Red Balloons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rock Me Amadeus",
+   "tier": 3
+  },
+  {
+   "answer": "Safety Dance",
+   "tier": 3
+  },
+  {
+   "answer": "Mickey",
+   "tier": 3
+  },
+  {
+   "answer": "Who Can It Be Now?",
+   "tier": 3
+  },
+  {
+   "answer": "Overkill",
+   "tier": 3
+  },
+  {
+   "answer": "It's a Mistake",
+   "tier": 3
+  },
+  {
+   "answer": "Reckless",
+   "tier": 3
+  },
+  {
+   "answer": "Throw Your Arms Around Me",
+   "tier": 3
+  },
+  {
+   "answer": "Better Be Home Soon",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Dream It's Over",
+   "tier": 3
+  },
+  {
+   "answer": "Up Where We Belong",
+   "tier": 3
+  },
+  {
+   "answer": "Run to Paradise",
+   "tier": 3
+  },
+  {
+   "answer": "Solid Rock",
+   "tier": 3
+  },
+  {
+   "answer": "Electric Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Great Southern Land",
+   "tier": 3
+  },
+  {
+   "answer": "Hey Little Girl",
+   "tier": 3
+  },
+  {
+   "answer": "Chained to the Wheel",
+   "tier": 3
+  },
+  {
+   "answer": "Electric Avenue",
+   "tier": 3
+  },
+  {
+   "answer": "Ebony and Ivory",
+   "tier": 3
+  },
+  {
+   "answer": "Say Say Say",
+   "tier": 3
+  },
+  {
+   "answer": "I Just Called to Say I Love You",
+   "tier": 3
+  },
+  {
+   "answer": "All Night Long",
+   "tier": 3
+  },
+  {
+   "answer": "Hello",
+   "tier": 3
+  },
+  {
+   "answer": "Endless Love",
+   "tier": 3
+  },
+  {
+   "answer": "Against All Odds",
+   "tier": 3
+  },
+  {
+   "answer": "In the Air Tonight",
+   "tier": 3
+  },
+  {
+   "answer": "Sussudio",
+   "tier": 3
+  },
+  {
+   "answer": "Easy Lover",
+   "tier": 3
+  },
+  {
+   "answer": "Owner of a Lonely Heart",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Stand So Close to Me",
+   "tier": 3
+  },
+  {
+   "answer": "Every Little Thing She Does Is Magic",
+   "tier": 3
+  },
+  {
+   "answer": "Money for Nothing",
+   "tier": 3
+  },
+  {
+   "answer": "Walking on Sunshine",
+   "tier": 3
+  },
+  {
+   "answer": "Funkytown",
+   "tier": 3
+  },
+  {
+   "answer": "Shaddap You Face",
+   "tier": 6,
+   "lore": "Joe Dolce's 1980 novelty hit, recorded in Melbourne, topped the UK chart in 1981 and kept Ultravox's Vienna stuck at number two."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Song",
+   "aliases": [
+    "80s song",
+    "Hit",
+    "Number one",
+    "Single"
+   ],
+   "reason": "Which song? The deep wants a title."
+  },
+  {
+   "answer": "Bohemian Rhapsody",
+   "aliases": [
+    "Dancing Queen",
+    "Hotel California",
+    "Stayin' Alive",
+    "Smells Like Teen Spirit",
+    "Wannabe"
+   ],
+   "reason": "A hit from another decade, not the 1980s."
+  }
+ ],
+ "section": "Brands"
+}

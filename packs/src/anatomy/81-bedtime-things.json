@@ -1,0 +1,763 @@
+{
+ "id": "anatomy-bedtime-things",
+ "text": "Name something to do with bedtime.",
+ "category": "misc",
+ "flavor": "Lights out, and the ship creaks in the swell. Something is breathing slowly in the dark.",
+ "rules": "Anything you use, do or see at bedtime or while sleeping, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Beds",
+    "Bunk bed",
+    "Bunk beds",
+    "Cot",
+    "Crib"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Pillows",
+    "Pilow",
+    "Pillowcase"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blanket",
+   "aliases": [
+    "Blankets",
+    "Blankie",
+    "Doona",
+    "Duvet",
+    "Quilt",
+    "Comforter",
+    "Doonah",
+    "Blankit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pyjamas",
+   "aliases": [
+    "Pajamas",
+    "PJs",
+    "Jammies",
+    "Jim-jams",
+    "Nightie",
+    "Nightgown",
+    "Nightdress"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Teddies",
+    "Teddy bears",
+    "Soft toy",
+    "Stuffed animal",
+    "Plushie",
+    "Cuddly toy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bedtime story",
+   "aliases": [
+    "Story",
+    "Stories",
+    "Book",
+    "Books",
+    "Storybook",
+    "Reading"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brush teeth",
+   "aliases": [
+    "Brushing teeth",
+    "Brush your teeth",
+    "Toothbrush",
+    "Toothpaste",
+    "Teeth",
+    "Brushing your teeth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleep",
+   "aliases": [
+    "Sleeping",
+    "Asleep",
+    "Sleepy",
+    "Slumber"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dreams",
+   "aliases": [
+    "Dream",
+    "Dreaming",
+    "Nightmare",
+    "Nightmares",
+    "Bad dream",
+    "Good dream"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Night light",
+   "aliases": [
+    "Lamp",
+    "Bedside lamp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lullaby",
+   "aliases": [
+    "Lullabies",
+    "Lulaby",
+    "Song",
+    "Singing",
+    "Twinkle Twinkle Little Star",
+    "Rock-a-bye Baby",
+    "Brahms' lullaby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goodnight",
+   "aliases": [
+    "Night night",
+    "Nighty night",
+    "Sleep tight",
+    "Goodnight kiss",
+    "Kiss goodnight",
+    "Sweet dreams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hug",
+   "aliases": [
+    "Hugs",
+    "Cuddle",
+    "Cuddles",
+    "Snuggle",
+    "Snuggles",
+    "Tuck in",
+    "Tucked in",
+    "Tucking in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bath",
+   "aliases": [
+    "Bath time",
+    "Shower",
+    "Bubble bath",
+    "Wash face",
+    "Washing face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Go to the toilet",
+    "Wee",
+    "Last wee",
+    "Potty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass of water",
+   "aliases": [
+    "Water",
+    "Drink of water",
+    "Warm milk",
+    "Milk",
+    "Cup of milk",
+    "Hot chocolate",
+    "Milo",
+    "Chamomile tea",
+    "Sleepy tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Stars",
+    "Night sky",
+    "Dark",
+    "Darkness",
+    "Night",
+    "Night time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lights out",
+   "aliases": [
+    "Lights off",
+    "Turn off the light",
+    "Switch off the light",
+    "Light switch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alarm clock",
+   "aliases": [
+    "Alarm",
+    "Clock",
+    "Wake up",
+    "Waking up",
+    "Morning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yawn",
+   "aliases": [
+    "Yawning",
+    "Yawns",
+    "Tired",
+    "Sleepy eyes",
+    "Rubbing eyes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snore",
+   "aliases": [
+    "Snoring",
+    "Snores",
+    "Zzz",
+    "Zzzz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slippers",
+   "aliases": [
+    "Bed socks",
+    "Socks",
+    "Dressing gown",
+    "Robe",
+    "Bathrobe",
+    "Ugg boots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheets",
+   "aliases": [
+    "Sheet",
+    "Bed sheets",
+    "Fitted sheet",
+    "Flannelette sheets",
+    "Mattress",
+    "Mattress protector"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric blanket",
+   "aliases": [
+    "Hot water bottle",
+    "Wheat bag",
+    "Heat pack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monster under the bed",
+   "aliases": [
+    "Monsters",
+    "Monster",
+    "Boogeyman",
+    "Bogeyman",
+    "Under the bed",
+    "Closet monster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prayers",
+   "aliases": [
+    "Saying prayers",
+    "Prayer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tooth fairy",
+   "aliases": [
+    "Lost tooth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandman",
+   "aliases": [
+    "Mr Sandman",
+    "Sleep in your eyes",
+    "Eye crust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Counting sheep",
+   "aliases": [
+    "Count sheep",
+    "Sheep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Rocking",
+    "Rocking chair",
+    "Rocking the baby",
+    "Bassinet",
+    "Cradle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dummy",
+   "aliases": [
+    "Pacifier",
+    "Binky",
+    "Bottle",
+    "Baby bottle",
+    "Feeding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Ceiling fan",
+    "Air conditioner",
+    "Heater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curtains",
+   "aliases": [
+    "Blinds",
+    "Window",
+    "Close the curtains",
+    "Blackout curtains"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping bag",
+   "aliases": [
+    "Sleepover",
+    "Slumber party",
+    "Camping",
+    "Tent",
+    "Air mattress",
+    "Blow-up mattress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bedroom",
+   "aliases": [
+    "Room",
+    "My room",
+    "Bedside table",
+    "Bed head"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eye mask",
+   "aliases": [
+    "Sleep mask",
+    "Ear plugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "White noise",
+    "Rain sounds",
+    "Sleep music",
+    "Audiobook",
+    "Podcast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Bats",
+    "Possums",
+    "Crickets",
+    "Moths",
+    "Fireflies",
+    "Nocturnal animals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nap",
+   "aliases": [
+    "Naps",
+    "Nap time",
+    "Rest",
+    "Resting",
+    "Siesta",
+    "Lie down",
+    "Lie-in",
+    "Sleep in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bedtime routine",
+   "aliases": [
+    "Routine",
+    "Getting ready for bed",
+    "Bedtime",
+    "Go to bed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phone charger",
+    "Charger",
+    "Tablet",
+    "iPad",
+    "Screen time",
+    "Phone off"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Cat",
+    "Pet",
+    "Pets",
+    "Dog in the bed",
+    "Cat on the bed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mum",
+   "aliases": [
+    "Mom",
+    "Dad",
+    "Parents",
+    "Mummy",
+    "Daddy",
+    "Grandma",
+    "Grandpa",
+    "Babysitter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairbrush",
+   "aliases": [
+    "Brush hair",
+    "Hair tie",
+    "Plait",
+    "Braid",
+    "Bonnet",
+    "Hair bonnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floss",
+   "aliases": [
+    "Flossing",
+    "Mouthwash",
+    "Retainer",
+    "Plate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stuffed bunny",
+   "aliases": [
+    "Bunny",
+    "Comfort blanket",
+    "Security blanket",
+    "Blankie toy",
+    "Comforter toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goodnight Moon",
+   "aliases": [
+    "Where the Wild Things Are",
+    "The Very Hungry Caterpillar",
+    "The Gruffalo",
+    "Guess How Much I Love You",
+    "Peppa Pig",
+    "Bluey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night nappy",
+   "aliases": [
+    "Pull-ups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shooting star",
+   "aliases": [
+    "Wish",
+    "Wishes",
+    "Make a wish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midnight",
+   "aliases": [
+    "Late",
+    "Staying up late",
+    "Stay up late",
+    "Can't sleep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insomnia",
+   "tier": 3
+  },
+  {
+   "answer": "Sleepwalking",
+   "tier": 3,
+   "aliases": [
+    "Sleepwalker"
+   ]
+  },
+  {
+   "answer": "Sleep talking",
+   "tier": 3
+  },
+  {
+   "answer": "Jet lag",
+   "tier": 3
+  },
+  {
+   "answer": "Restless legs",
+   "tier": 3
+  },
+  {
+   "answer": "REM sleep",
+   "tier": 3,
+   "aliases": [
+    "REM"
+   ]
+  },
+  {
+   "answer": "Deep sleep",
+   "tier": 3
+  },
+  {
+   "answer": "Light sleep",
+   "tier": 3
+  },
+  {
+   "answer": "Body clock",
+   "tier": 3,
+   "aliases": [
+    "Circadian rhythm"
+   ]
+  },
+  {
+   "answer": "Melatonin",
+   "tier": 3
+  },
+  {
+   "answer": "Hammock",
+   "tier": 3
+  },
+  {
+   "answer": "Futon",
+   "tier": 3
+  },
+  {
+   "answer": "Trundle bed",
+   "tier": 3
+  },
+  {
+   "answer": "Four-poster bed",
+   "tier": 3
+  },
+  {
+   "answer": "Waterbed",
+   "tier": 3
+  },
+  {
+   "answer": "Canopy bed",
+   "tier": 3
+  },
+  {
+   "answer": "Day bed",
+   "tier": 3
+  },
+  {
+   "answer": "Sofa bed",
+   "tier": 3
+  },
+  {
+   "answer": "Murphy bed",
+   "tier": 3
+  },
+  {
+   "answer": "Swag",
+   "tier": 3
+  },
+  {
+   "answer": "Nightcap",
+   "tier": 3
+  },
+  {
+   "answer": "Bed jacket",
+   "tier": 3
+  },
+  {
+   "answer": "Nightshirt",
+   "tier": 3
+  },
+  {
+   "answer": "Hot milk with honey",
+   "tier": 3
+  },
+  {
+   "answer": "Mosquito net",
+   "tier": 3
+  },
+  {
+   "answer": "Bed bugs",
+   "tier": 3
+  },
+  {
+   "answer": "Mozzie coil",
+   "tier": 3
+  },
+  {
+   "answer": "Dreamcatcher",
+   "tier": 3
+  },
+  {
+   "answer": "Glow-in-the-dark stars",
+   "tier": 3,
+   "aliases": [
+    "Glow stars"
+   ]
+  },
+  {
+   "answer": "Star projector",
+   "tier": 3
+  },
+  {
+   "answer": "Lava lamp",
+   "tier": 3
+  },
+  {
+   "answer": "Mobile",
+   "tier": 3,
+   "aliases": [
+    "Cot mobile"
+   ]
+  },
+  {
+   "answer": "Wee Willie Winkie",
+   "tier": 3
+  },
+  {
+   "answer": "Ole Lukoje",
+   "tier": 3
+  },
+  {
+   "answer": "Morpheus",
+   "tier": 3
+  },
+  {
+   "answer": "Hypnos",
+   "tier": 3
+  },
+  {
+   "answer": "Nyx",
+   "tier": 3
+  },
+  {
+   "answer": "Hush Little Baby",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Slumbers",
+   "tier": 3
+  },
+  {
+   "answer": "Hot cocoa",
+   "tier": 3
+  },
+  {
+   "answer": "Ovaltine",
+   "tier": 3
+  },
+  {
+   "answer": "Warm bath",
+   "tier": 3
+  },
+  {
+   "answer": "Lavender oil",
+   "tier": 3,
+   "aliases": [
+    "Lavender spray"
+   ]
+  },
+  {
+   "answer": "Hypnagogia",
+   "tier": 6,
+   "lore": "The drifting state just as you fall asleep, when you may see shapes, hear your name called, or feel like you are falling and jerk awake."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Breakfast",
+   "aliases": [
+    "School",
+    "Lunch",
+    "Recess"
+   ],
+   "reason": "That is daytime. Name something to do with bedtime."
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,431 @@
+{
+ "id": "history-chess-pieces",
+ "text": "Name a chess piece.",
+ "category": "sport",
+ "flavor": "Thirty-two pieces on a board of night and bone. The game was already in progress when you sat down.",
+ "rules": "Any of the six pieces, by any common name, or a piece from an older or regional form of chess, such as shogi or fairy chess.",
+ "answers": [
+  {
+   "answer": "King",
+   "aliases": [
+    "Kings",
+    "K",
+    "Monarch",
+    "Rey",
+    "Roi",
+    "Konig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queen",
+   "aliases": [
+    "Queens",
+    "Q",
+    "Lady",
+    "Dame",
+    "Reina"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knight",
+   "aliases": [
+    "Knights",
+    "Horse",
+    "Horsey",
+    "Horsie",
+    "Night",
+    "N",
+    "Kt",
+    "Springer",
+    "Cavalier",
+    "Steed",
+    "Knite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pawn",
+   "aliases": [
+    "Pawns",
+    "Prawn",
+    "Peon",
+    "Foot soldier",
+    "Pon",
+    "Porn",
+    "Bauer",
+    "Pion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rook",
+   "aliases": [
+    "Rooks",
+    "Castle",
+    "Castles",
+    "Tower",
+    "R",
+    "Rock",
+    "Ruk",
+    "Rukh",
+    "Turret",
+    "Torre",
+    "Tour",
+    "Turm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bishop",
+   "aliases": [
+    "Bishops",
+    "B",
+    "Bishup",
+    "Laufer",
+    "Fou",
+    "Runner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fers",
+   "aliases": [
+    "Ferz",
+    "Firzan",
+    "Vizier",
+    "Counsellor",
+    "Advisor",
+    "Adviser",
+    "General",
+    "Wazir"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Alfil",
+   "aliases": [
+    "Elephant",
+    "Fil",
+    "Pil",
+    "Aufin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Maharaja",
+    "Superqueen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chancellor",
+   "aliases": [
+    "Marshal",
+    "Marshall",
+    "Empress"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Archbishop",
+   "aliases": [
+    "Cardinal",
+    "Princess",
+    "Janus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nightrider",
+   "aliases": [
+    "Knightrider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grasshopper",
+   "tier": 5
+  },
+  {
+   "answer": "Camel",
+   "tier": 5
+  },
+  {
+   "answer": "Zebra",
+   "tier": 5
+  },
+  {
+   "answer": "Giraffe",
+   "tier": 5
+  },
+  {
+   "answer": "Dabbaba",
+   "aliases": [
+    "War machine",
+    "Dabaaba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mann",
+   "aliases": [
+    "Commoner",
+    "Man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cannon",
+   "aliases": [
+    "Pao",
+    "Catapult"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chariot",
+   "aliases": [
+    "Ratha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lance",
+   "aliases": [
+    "Kyosha",
+    "Incense chariot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gold general",
+   "aliases": [
+    "Gold",
+    "Kinsho"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silver general",
+   "aliases": [
+    "Silver",
+    "Ginsho"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dragon king",
+   "aliases": [
+    "Ryuo",
+    "Dragon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dragon horse",
+   "aliases": [
+    "Ryuma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jade general",
+   "aliases": [
+    "Gyokusho",
+    "King general"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soldier",
+   "aliases": [
+    "Zu",
+    "Bing",
+    "Foot"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Minister",
+   "aliases": [
+    "Xiang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Guard",
+   "aliases": [
+    "Shi",
+    "Mandarin"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Berolina pawn",
+   "tier": 5
+  },
+  {
+   "answer": "Unicorn",
+   "tier": 5
+  },
+  {
+   "answer": "Wizard",
+   "aliases": [
+    "Champion"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hawk",
+   "aliases": [
+    "Falcon",
+    "Hunter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Boat",
+    "Roka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince",
+   "aliases": [
+    "Crown prince"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leo",
+   "aliases": [
+    "Vao",
+    "Mao",
+    "Moa",
+    "Nao"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kraken",
+   "aliases": [
+    "Joker",
+    "Fool",
+    "Jester"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lion",
+   "tier": 5
+  },
+  {
+   "answer": "Kirin",
+   "tier": 5
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 5
+  },
+  {
+   "answer": "Drunk elephant",
+   "tier": 5
+  },
+  {
+   "answer": "Blind tiger",
+   "tier": 5
+  },
+  {
+   "answer": "Ferocious leopard",
+   "tier": 5
+  },
+  {
+   "answer": "Copper general",
+   "tier": 5
+  },
+  {
+   "answer": "Go-between",
+   "tier": 5
+  },
+  {
+   "answer": "Courier",
+   "aliases": [
+    "Schleich",
+    "Sage",
+    "Smuggler",
+    "Sneak"
+   ],
+   "tier": 6,
+   "lore": "Pieces of Courier chess, played on a board twelve squares wide in Germany for six hundred years from about 1200."
+  },
+  {
+   "answer": "Tokin",
+   "aliases": [
+    "Promoted pawn",
+    "To"
+   ],
+   "tier": 6,
+   "lore": "A shogi pawn that reaches the far ranks turns over and becomes a tokin, moving like a gold general."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Piece",
+   "aliases": [
+    "Pieces",
+    "Chess piece",
+    "Chessman",
+    "Board",
+    "Chessboard",
+    "Square",
+    "Black",
+    "White"
+   ],
+   "reason": "Which piece? The deep wants a name."
+  },
+  {
+   "answer": "Check",
+   "aliases": [
+    "Checkmate",
+    "Stalemate",
+    "Castling",
+    "En passant",
+    "Gambit",
+    "Fork",
+    "Pin",
+    "Promotion"
+   ],
+   "reason": "A move or a state of play, not a piece."
+  },
+  {
+   "answer": "Checker",
+   "aliases": [
+    "Checkers",
+    "Draughts",
+    "Draught",
+    "Counter",
+    "Dice",
+    "Die",
+    "Domino",
+    "Ace",
+    "Jack"
+   ],
+   "reason": "Wrong game."
+  }
+ ],
+ "decoys": [
+  "Kind",
+  "Quern",
+  "Nights",
+  "Paw",
+  "Roof",
+  "Brook"
+ ],
+ "section": "World"
+}

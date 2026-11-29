@@ -1,0 +1,544 @@
+{
+ "id": "languages-seven-dwarfs",
+ "text": "Name one of Snow White's seven dwarfs.",
+ "category": "culture",
+ "flavor": "Seven small men who dig all day in the dark, and whistle so they need not hear what digs back.",
+ "rules": "Any of the seven from Disney's 1937 film, or a dwarf's name from another telling of Snow White on stage or screen.",
+ "answers": [
+  {
+   "answer": "Grumpy",
+   "aliases": [
+    "Grumpy Dwarf",
+    "Grump",
+    "Gumpy",
+    "Grumy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dopey",
+   "aliases": [
+    "Dopy",
+    "Dopey Dwarf",
+    "Dopie",
+    "Dopi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleepy",
+   "aliases": [
+    "Sleepy Dwarf",
+    "Sleepey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Happy",
+   "aliases": [
+    "Happy Dwarf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sneezy",
+   "aliases": [
+    "Sneezey",
+    "Sneezy Dwarf",
+    "Sneazy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doc",
+   "aliases": [
+    "Doctor",
+    "Doc Dwarf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bashful",
+   "aliases": [
+    "Bashfull",
+    "Bashful Dwarf",
+    "Shy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blick",
+   "aliases": [
+    "Flick",
+    "Glick",
+    "Snick",
+    "Plick",
+    "Whick",
+    "Quee"
+   ],
+   "tier": 5,
+   "lore": "The seven in the 1912 Broadway play of Snow White, a quarter of a century before Disney named his."
+  },
+  {
+   "answer": "Butch",
+   "tier": 5
+  },
+  {
+   "answer": "Half Pint",
+   "tier": 5
+  },
+  {
+   "answer": "Grimm",
+   "tier": 5
+  },
+  {
+   "answer": "Napoleon",
+   "tier": 5
+  },
+  {
+   "answer": "Wolf",
+   "tier": 5
+  },
+  {
+   "answer": "Gus",
+   "tier": 5
+  },
+  {
+   "answer": "Gorm",
+   "tier": 5
+  },
+  {
+   "answer": "Beith",
+   "tier": 5
+  },
+  {
+   "answer": "Muir",
+   "tier": 5
+  },
+  {
+   "answer": "Gort",
+   "tier": 5
+  },
+  {
+   "answer": "Nion",
+   "tier": 5
+  },
+  {
+   "answer": "Duir",
+   "tier": 5
+  },
+  {
+   "answer": "Coll",
+   "tier": 5
+  },
+  {
+   "answer": "Quert",
+   "tier": 5
+  },
+  {
+   "answer": "Monday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Tuesday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Wednesday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Thursday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Friday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Saturday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Sunday dwarf",
+   "tier": 5
+  },
+  {
+   "answer": "Jumpy",
+   "tier": 5
+  },
+  {
+   "answer": "Baldy",
+   "tier": 5
+  },
+  {
+   "answer": "Wheezy",
+   "tier": 5
+  },
+  {
+   "answer": "Lazy",
+   "tier": 5
+  },
+  {
+   "answer": "Puffy",
+   "tier": 5
+  },
+  {
+   "answer": "Stuffy",
+   "tier": 5
+  },
+  {
+   "answer": "Tubby",
+   "tier": 5
+  },
+  {
+   "answer": "Shorty",
+   "tier": 5
+  },
+  {
+   "answer": "Burpy",
+   "tier": 5
+  },
+  {
+   "answer": "Dizzy",
+   "tier": 5
+  },
+  {
+   "answer": "Hickey",
+   "tier": 5
+  },
+  {
+   "answer": "Gabby",
+   "tier": 5
+  },
+  {
+   "answer": "Nifty",
+   "tier": 5
+  },
+  {
+   "answer": "Sniffy",
+   "tier": 5
+  },
+  {
+   "answer": "Swift",
+   "tier": 5
+  },
+  {
+   "answer": "Jaunty",
+   "tier": 5
+  },
+  {
+   "answer": "Awful",
+   "tier": 5
+  },
+  {
+   "answer": "Biggy",
+   "tier": 5
+  },
+  {
+   "answer": "Blabby",
+   "tier": 5
+  },
+  {
+   "answer": "Dirty",
+   "tier": 5
+  },
+  {
+   "answer": "Gloomy",
+   "tier": 5
+  },
+  {
+   "answer": "Hoppy",
+   "tier": 5
+  },
+  {
+   "answer": "Hotsy",
+   "tier": 5
+  },
+  {
+   "answer": "Scrappy",
+   "tier": 5
+  },
+  {
+   "answer": "Silly",
+   "tier": 5
+  },
+  {
+   "answer": "Soulful",
+   "tier": 5
+  },
+  {
+   "answer": "Snoopy",
+   "tier": 5
+  },
+  {
+   "answer": "Thrifty",
+   "tier": 5
+  },
+  {
+   "answer": "Weepy",
+   "tier": 5
+  },
+  {
+   "answer": "Hungry",
+   "tier": 5
+  },
+  {
+   "answer": "Dippy",
+   "tier": 5
+  },
+  {
+   "answer": "Graceful",
+   "tier": 5
+  },
+  {
+   "answer": "Neurtsy",
+   "tier": 5
+  },
+  {
+   "answer": "Sappy",
+   "tier": 5
+  },
+  {
+   "answer": "Gaspy",
+   "tier": 5
+  },
+  {
+   "answer": "Flabby",
+   "tier": 5
+  },
+  {
+   "answer": "Crabby",
+   "tier": 5
+  },
+  {
+   "answer": "Daffy",
+   "tier": 5
+  },
+  {
+   "answer": "Tearful",
+   "tier": 5
+  },
+  {
+   "answer": "Busy",
+   "tier": 5
+  },
+  {
+   "answer": "Chesty",
+   "tier": 5
+  },
+  {
+   "answer": "Cranky",
+   "tier": 5
+  },
+  {
+   "answer": "Goopy",
+   "tier": 5
+  },
+  {
+   "answer": "Doleful",
+   "tier": 5
+  },
+  {
+   "answer": "Wistful",
+   "tier": 5
+  },
+  {
+   "answer": "Woeful",
+   "tier": 5
+  },
+  {
+   "answer": "Snappy",
+   "tier": 5
+  },
+  {
+   "answer": "Dumpy",
+   "tier": 5
+  },
+  {
+   "answer": "Strutty",
+   "tier": 5
+  },
+  {
+   "answer": "Hoppy-Jumpy",
+   "tier": 5
+  },
+  {
+   "answer": "Big-Ego",
+   "tier": 5
+  },
+  {
+   "answer": "Biggo-Ego",
+   "tier": 5
+  },
+  {
+   "answer": "Sunny",
+   "tier": 5
+  },
+  {
+   "answer": "Tick",
+   "tier": 5
+  },
+  {
+   "answer": "Doc Junior",
+   "tier": 5
+  },
+  {
+   "answer": "Bubba",
+   "tier": 5
+  },
+  {
+   "answer": "Sheldon",
+   "tier": 5
+  },
+  {
+   "answer": "Wolfgang",
+   "tier": 5
+  },
+  {
+   "answer": "Ferdinand",
+   "tier": 5
+  },
+  {
+   "answer": "Bossy",
+   "tier": 5
+  },
+  {
+   "answer": "Dreamy",
+   "tier": 5
+  },
+  {
+   "answer": "Sweety",
+   "tier": 5
+  },
+  {
+   "answer": "Speedy",
+   "tier": 5
+  },
+  {
+   "answer": "Chuckles",
+   "tier": 5
+  },
+  {
+   "answer": "Stretch",
+   "tier": 5
+  },
+  {
+   "answer": "Stubby",
+   "tier": 5
+  },
+  {
+   "answer": "Spooky",
+   "tier": 5
+  },
+  {
+   "answer": "Grouchy",
+   "tier": 5
+  },
+  {
+   "answer": "Smiley",
+   "tier": 5
+  },
+  {
+   "answer": "Cloudy",
+   "tier": 5
+  },
+  {
+   "answer": "Blossom",
+   "tier": 5
+  },
+  {
+   "answer": "Marigold",
+   "tier": 5
+  },
+  {
+   "answer": "Critterina",
+   "tier": 5
+  },
+  {
+   "answer": "Muddy",
+   "tier": 5
+  },
+  {
+   "answer": "Moonbeam",
+   "tier": 5
+  },
+  {
+   "answer": "Thunderella",
+   "tier": 5
+  },
+  {
+   "answer": "Tschakko",
+   "aliases": [
+    "Cookie",
+    "Bubi",
+    "Ralfie",
+    "Brummboss",
+    "Sunny Zwerg"
+   ],
+   "tier": 6,
+   "lore": "Dwarfs of the German comedy 7 Zwerge (2004), in which all seven are played by well-known stand-up comedians."
+  },
+  {
+   "answer": "Deafy",
+   "tier": 6,
+   "lore": "Walt Disney's team listed about fifty candidate names. Deafy was a finalist, dropped late for Sneezy."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dwarf",
+   "aliases": [
+    "Dwarfs",
+    "Dwarves",
+    "Seven dwarfs",
+    "Snow White",
+    "Prince",
+    "Evil Queen",
+    "Huntsman",
+    "Magic Mirror"
+   ],
+   "reason": "Which dwarf? The deep wants a name."
+  },
+  {
+   "answer": "Gimli",
+   "aliases": [
+    "Thorin",
+    "Balin",
+    "Dwalin",
+    "Kili",
+    "Fili",
+    "Bombur",
+    "Bofur",
+    "Bifur",
+    "Oin",
+    "Gloin",
+    "Dori",
+    "Nori",
+    "Ori",
+    "Tyrion"
+   ],
+   "reason": "A dwarf, but from a different tale entirely."
+  },
+  {
+   "answer": "Horny",
+   "aliases": [
+    "Stumpy",
+    "Lumpy",
+    "Smelly",
+    "Stinky",
+    "Tipsy",
+    "Drunky"
+   ],
+   "reason": "A fine guess at an eighth dwarf. There are only seven."
+  }
+ ],
+ "decoys": [
+  "Hippy",
+  "Snoozy",
+  "Dozy",
+  "Angry",
+  "Sad"
+ ],
+ "section": "Word play"
+}

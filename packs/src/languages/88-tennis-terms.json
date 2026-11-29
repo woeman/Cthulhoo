@@ -1,0 +1,1575 @@
+{
+ "id": "languages-tennis-terms",
+ "text": "Name a tennis term.",
+ "category": "sport",
+ "flavor": "Love means nothing, and deuce means it goes on. The deep has served faults since time began.",
+ "rules": "Any word or phrase used in tennis for scoring, shots, play, rules or the court.",
+ "answers": [
+  {
+   "answer": "Ace",
+   "aliases": [
+    "Aces",
+    "Service ace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Love",
+   "aliases": [
+    "Love-fifteen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Deuce",
+   "aliases": [
+    "Duece",
+    "Deuse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Serve",
+   "aliases": [
+    "Service",
+    "Serving",
+    "Service game"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Volley",
+   "aliases": [
+    "Volleying",
+    "Forehand volley",
+    "Backhand volley",
+    "Drive volley",
+    "Swinging volley",
+    "Stop volley"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Forehand",
+   "aliases": [
+    "Forehand drive"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Backhand",
+   "aliases": [
+    "Backhand slice",
+    "Backhand drive"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Advantage",
+   "aliases": [
+    "Ad",
+    "Ad in",
+    "Ad out",
+    "Advantage in",
+    "Advantage out",
+    "Advantage server",
+    "Advantage receiver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lob",
+   "aliases": [
+    "Topspin lob",
+    "Defensive lob",
+    "Offensive lob"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smash",
+   "aliases": [
+    "Overhead",
+    "Overhead smash",
+    "Slam dunk",
+    "Skyhook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drop shot",
+   "tier": 2
+  },
+  {
+   "answer": "Fault",
+   "aliases": [
+    "Net fault"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Double fault",
+   "tier": 2
+  },
+  {
+   "answer": "Let",
+   "aliases": [
+    "Let serve",
+    "Let ball",
+    "Net cord",
+    "Net cord let"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiebreak",
+   "aliases": [
+    "Tiebreaker",
+    "Seven-point tiebreak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Set",
+   "tier": 2
+  },
+  {
+   "answer": "Match point",
+   "aliases": [
+    "Championship point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Break point",
+   "tier": 2
+  },
+  {
+   "answer": "Break",
+   "aliases": [
+    "Break of serve",
+    "Service break",
+    "Break back",
+    "Double break"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Game",
+   "aliases": [
+    "Game point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Set point",
+   "tier": 2
+  },
+  {
+   "answer": "Baseline",
+   "tier": 2
+  },
+  {
+   "answer": "Net",
+   "aliases": [
+    "Net post",
+    "Net cord shot",
+    "Singles sticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rally",
+   "aliases": [
+    "Rallies",
+    "Baseline rally"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slice",
+   "aliases": [
+    "Sliced",
+    "Slice serve",
+    "Slice backhand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topspin",
+   "aliases": [
+    "Heavy topspin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Backspin",
+   "aliases": [
+    "Underspin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Return",
+   "aliases": [
+    "Return of serve"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Slam",
+   "aliases": [
+    "Slam",
+    "Major"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seed",
+   "aliases": [
+    "Seeding",
+    "Top seed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wildcard",
+   "tier": 2
+  },
+  {
+   "answer": "Umpire",
+   "tier": 2,
+   "aliases": [
+    "Chair umpire"
+   ]
+  },
+  {
+   "answer": "Line judge",
+   "tier": 2,
+   "aliases": [
+    "Linesman",
+    "Linesmen"
+   ]
+  },
+  {
+   "answer": "Ball boy",
+   "tier": 2,
+   "aliases": [
+    "Ball girl",
+    "Ball kid"
+   ]
+  },
+  {
+   "answer": "Hawk-Eye",
+   "aliases": [
+    "Challenge",
+    "Electronic line calling",
+    "Player challenge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baseliner",
+   "tier": 2
+  },
+  {
+   "answer": "Serve and volley",
+   "tier": 2
+  },
+  {
+   "answer": "Passing shot",
+   "tier": 2
+  },
+  {
+   "answer": "Half volley",
+   "tier": 2
+  },
+  {
+   "answer": "Approach shot",
+   "aliases": [
+    "Approach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Groundstroke",
+   "tier": 2
+  },
+  {
+   "answer": "Two-handed backhand",
+   "tier": 2
+  },
+  {
+   "answer": "One-handed backhand",
+   "tier": 2
+  },
+  {
+   "answer": "Unforced error",
+   "aliases": [
+    "Forced error"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winner",
+   "aliases": [
+    "Clean winner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bagel",
+   "tier": 3,
+   "aliases": [
+    "6-0"
+   ]
+  },
+  {
+   "answer": "Breadstick",
+   "tier": 3,
+   "aliases": [
+    "6-1"
+   ]
+  },
+  {
+   "answer": "Golden set",
+   "tier": 3
+  },
+  {
+   "answer": "Doubles",
+   "tier": 3,
+   "aliases": [
+    "Men's doubles",
+    "Women's doubles"
+   ]
+  },
+  {
+   "answer": "Singles",
+   "tier": 3
+  },
+  {
+   "answer": "Mixed doubles",
+   "tier": 3
+  },
+  {
+   "answer": "Tramlines",
+   "aliases": [
+    "Alley",
+    "Doubles alley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Service line",
+   "tier": 3
+  },
+  {
+   "answer": "Service box",
+   "tier": 3
+  },
+  {
+   "answer": "Centre mark",
+   "tier": 3,
+   "aliases": [
+    "Center mark"
+   ]
+  },
+  {
+   "answer": "Foot fault",
+   "tier": 3
+  },
+  {
+   "answer": "Clay court",
+   "tier": 3,
+   "aliases": [
+    "Clay"
+   ]
+  },
+  {
+   "answer": "Grass court",
+   "tier": 3,
+   "aliases": [
+    "Grass"
+   ]
+  },
+  {
+   "answer": "Hard court",
+   "tier": 3
+  },
+  {
+   "answer": "Racquet",
+   "tier": 3,
+   "aliases": [
+    "Racket"
+   ]
+  },
+  {
+   "answer": "Strings",
+   "tier": 3
+  },
+  {
+   "answer": "Grip",
+   "tier": 3
+  },
+  {
+   "answer": "Fifteen",
+   "tier": 3
+  },
+  {
+   "answer": "Thirty",
+   "tier": 3
+  },
+  {
+   "answer": "Forty",
+   "tier": 3
+  },
+  {
+   "answer": "All",
+   "tier": 3,
+   "aliases": [
+    "Love all"
+   ]
+  },
+  {
+   "answer": "Fifteen all",
+   "tier": 3
+  },
+  {
+   "answer": "Thirty all",
+   "tier": 3
+  },
+  {
+   "answer": "Hold",
+   "aliases": [
+    "Hold serve",
+    "Held serve",
+    "Holding serve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Love game",
+   "aliases": [
+    "Love hold",
+    "Love service game"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Retirement",
+   "tier": 3
+  },
+  {
+   "answer": "Walkover",
+   "tier": 3
+  },
+  {
+   "answer": "Bye",
+   "tier": 3
+  },
+  {
+   "answer": "Rankings",
+   "tier": 3
+  },
+  {
+   "answer": "ATP",
+   "tier": 3
+  },
+  {
+   "answer": "WTA",
+   "tier": 3
+  },
+  {
+   "answer": "Tweener",
+   "aliases": [
+    "Between the legs",
+    "Hot dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moonball",
+   "tier": 3
+  },
+  {
+   "answer": "Kick serve",
+   "aliases": [
+    "Kicker serve",
+    "Kicker",
+    "Kick",
+    "American twist",
+    "Twist serve",
+    "Topspin serve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flat serve",
+   "tier": 3
+  },
+  {
+   "answer": "Body serve",
+   "tier": 3
+  },
+  {
+   "answer": "Bagel set",
+   "aliases": [
+    "Double bagel",
+    "Bagel job"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bounce",
+   "tier": 3
+  },
+  {
+   "answer": "Second serve",
+   "tier": 3,
+   "aliases": [
+    "Second service"
+   ]
+  },
+  {
+   "answer": "First serve",
+   "tier": 3,
+   "aliases": [
+    "First service"
+   ]
+  },
+  {
+   "answer": "Dead rubber",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Slam",
+   "aliases": [
+    "Calendar Slam",
+    "Golden Grand Slam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Career Slam",
+   "aliases": [
+    "Career Grand Slam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyclops",
+   "tier": 3
+  },
+  {
+   "answer": "Chip and charge",
+   "aliases": [
+    "Chip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inside out",
+   "aliases": [
+    "Inside-out forehand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Down the line",
+   "tier": 3
+  },
+  {
+   "answer": "Cross court",
+   "tier": 3
+  },
+  {
+   "answer": "Short angle",
+   "tier": 3
+  },
+  {
+   "answer": "Junk ball",
+   "tier": 3
+  },
+  {
+   "answer": "Pusher",
+   "tier": 3
+  },
+  {
+   "answer": "Grinder",
+   "tier": 3
+  },
+  {
+   "answer": "Counterpuncher",
+   "tier": 3
+  },
+  {
+   "answer": "Split step",
+   "tier": 3
+  },
+  {
+   "answer": "Continental grip",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern grip",
+   "tier": 3
+  },
+  {
+   "answer": "Western grip",
+   "tier": 3
+  },
+  {
+   "answer": "Semi-western",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet spot",
+   "tier": 3
+  },
+  {
+   "answer": "Frame",
+   "aliases": [
+    "Shank",
+    "Mishit",
+    "Framed it",
+    "Frame shot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Code violation",
+   "tier": 3
+  },
+  {
+   "answer": "Time violation",
+   "tier": 3
+  },
+  {
+   "answer": "Warning",
+   "tier": 3
+  },
+  {
+   "answer": "Point penalty",
+   "tier": 3
+  },
+  {
+   "answer": "Coaching",
+   "tier": 3
+  },
+  {
+   "answer": "Hindrance",
+   "tier": 3
+  },
+  {
+   "answer": "Super tiebreak",
+   "aliases": [
+    "Match tiebreak",
+    "Champions tiebreak",
+    "10-point tiebreak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "No-ad",
+   "aliases": [
+    "No ad scoring",
+    "Sudden death deuce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucky loser",
+   "tier": 3
+  },
+  {
+   "answer": "Qualifier",
+   "tier": 3
+  },
+  {
+   "answer": "Dirtballer",
+   "tier": 3
+  },
+  {
+   "answer": "Real tennis",
+   "aliases": [
+    "Royal tennis",
+    "Jeu de paume"
+   ],
+   "tier": 6,
+   "lore": "The indoor ancestor of tennis, still played in a few courts like Hampton Court. Its odd scoring by fifteens may come from a clock face."
+  },
+  {
+   "answer": "Chase",
+   "tier": 6,
+   "lore": "In real tennis, a chase is where a ball's second bounce lands, a mark that can later be played off for the point."
+  },
+  {
+   "answer": "Returnr",
+   "aliases": [
+    "Receive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breaker",
+   "tier": 2
+  },
+  {
+   "answer": "Mini-break",
+   "tier": 2
+  },
+  {
+   "answer": "Breadstick set",
+   "tier": 2
+  },
+  {
+   "answer": "Golden match",
+   "tier": 2
+  },
+  {
+   "answer": "Dead net",
+   "tier": 2
+  },
+  {
+   "answer": "Net rusher",
+   "tier": 2,
+   "aliases": [
+    "Net player"
+   ]
+  },
+  {
+   "answer": "All-court player",
+   "tier": 2,
+   "aliases": [
+    "All-courter"
+   ]
+  },
+  {
+   "answer": "Out",
+   "tier": 2,
+   "aliases": [
+    "Out ball"
+   ]
+  },
+  {
+   "answer": "Overrule",
+   "tier": 2,
+   "aliases": [
+    "Overruled"
+   ]
+  },
+  {
+   "answer": "Line call",
+   "tier": 2
+  },
+  {
+   "answer": "Ball mark",
+   "tier": 2
+  },
+  {
+   "answer": "Clay mark",
+   "tier": 2
+  },
+  {
+   "answer": "Let cord",
+   "tier": 2
+  },
+  {
+   "answer": "Service winner",
+   "tier": 2
+  },
+  {
+   "answer": "Unreturnable",
+   "tier": 2
+  },
+  {
+   "answer": "Return winner",
+   "tier": 2
+  },
+  {
+   "answer": "Return of service",
+   "tier": 2
+  },
+  {
+   "answer": "Second serve ace",
+   "tier": 2
+  },
+  {
+   "answer": "Serve toss",
+   "tier": 2,
+   "aliases": [
+    "Ball toss",
+    "Toss"
+   ]
+  },
+  {
+   "answer": "Racket face",
+   "tier": 2
+  },
+  {
+   "answer": "Windshield wiper",
+   "tier": 2
+  },
+  {
+   "answer": "Buggy whip",
+   "tier": 2,
+   "aliases": [
+    "Reverse forehand"
+   ]
+  },
+  {
+   "answer": "Lasso forehand",
+   "tier": 2
+  },
+  {
+   "answer": "Squash shot",
+   "tier": 2
+  },
+  {
+   "answer": "Defensive slice",
+   "tier": 2
+  },
+  {
+   "answer": "Short ball",
+   "tier": 2
+  },
+  {
+   "answer": "Deep ball",
+   "tier": 2
+  },
+  {
+   "answer": "Bounce smash",
+   "tier": 2
+  },
+  {
+   "answer": "Jump smash",
+   "tier": 2
+  },
+  {
+   "answer": "Flat forehand",
+   "tier": 2
+  },
+  {
+   "answer": "Heavy ball",
+   "tier": 2
+  },
+  {
+   "answer": "Sidespin",
+   "tier": 2
+  },
+  {
+   "answer": "Underspin slice",
+   "tier": 2
+  },
+  {
+   "answer": "Dropper",
+   "tier": 2
+  },
+  {
+   "answer": "Drop volley",
+   "tier": 2
+  },
+  {
+   "answer": "Lob volley",
+   "tier": 2
+  },
+  {
+   "answer": "Angle",
+   "tier": 2,
+   "aliases": [
+    "Sharp angle"
+   ]
+  },
+  {
+   "answer": "Body shot",
+   "tier": 2
+  },
+  {
+   "answer": "Body serve return",
+   "tier": 2
+  },
+  {
+   "answer": "T serve",
+   "tier": 2,
+   "aliases": [
+    "Down the T",
+    "Down the T serve"
+   ]
+  },
+  {
+   "answer": "Wide serve",
+   "tier": 2
+  },
+  {
+   "answer": "Serve out wide",
+   "tier": 2
+  },
+  {
+   "answer": "Underarm serve",
+   "tier": 2,
+   "aliases": [
+    "Underhand serve"
+   ]
+  },
+  {
+   "answer": "First serve percentage",
+   "tier": 2
+  },
+  {
+   "answer": "Service hold",
+   "tier": 2
+  },
+  {
+   "answer": "Service line judge",
+   "tier": 2
+  },
+  {
+   "answer": "Centre service line",
+   "tier": 2,
+   "aliases": [
+    "Center service line"
+   ]
+  },
+  {
+   "answer": "Centre line",
+   "tier": 2
+  },
+  {
+   "answer": "Sideline",
+   "tier": 2,
+   "aliases": [
+    "Sidelines",
+    "Singles sideline",
+    "Doubles sideline"
+   ]
+  },
+  {
+   "answer": "Net band",
+   "tier": 2
+  },
+  {
+   "answer": "Net strap",
+   "tier": 2
+  },
+  {
+   "answer": "No man's land",
+   "tier": 2
+  },
+  {
+   "answer": "Service court",
+   "tier": 2
+  },
+  {
+   "answer": "Deuce court",
+   "tier": 2,
+   "aliases": [
+    "Deuce side"
+   ]
+  },
+  {
+   "answer": "Ad court",
+   "tier": 2,
+   "aliases": [
+    "Ad side",
+    "Advantage court"
+   ]
+  },
+  {
+   "answer": "Backcourt",
+   "tier": 2
+  },
+  {
+   "answer": "Forecourt",
+   "tier": 2,
+   "aliases": [
+    "Frontcourt"
+   ]
+  },
+  {
+   "answer": "Mid-court",
+   "tier": 2
+  },
+  {
+   "answer": "Baseline T",
+   "tier": 2
+  },
+  {
+   "answer": "Red clay",
+   "tier": 2
+  },
+  {
+   "answer": "Green clay",
+   "tier": 2,
+   "aliases": [
+    "Har-Tru"
+   ]
+  },
+  {
+   "answer": "Blue clay",
+   "tier": 2
+  },
+  {
+   "answer": "Carpet",
+   "tier": 2,
+   "aliases": [
+    "Carpet court"
+   ]
+  },
+  {
+   "answer": "Indoor court",
+   "tier": 2
+  },
+  {
+   "answer": "Rebound Ace",
+   "tier": 2
+  },
+  {
+   "answer": "Plexicushion",
+   "tier": 2
+  },
+  {
+   "answer": "GreenSet",
+   "tier": 2
+  },
+  {
+   "answer": "DecoTurf",
+   "tier": 2
+  },
+  {
+   "answer": "Synthetic grass",
+   "tier": 2,
+   "aliases": [
+    "Astro grass"
+   ]
+  },
+  {
+   "answer": "New balls",
+   "tier": 2,
+   "aliases": [
+    "New balls please"
+   ]
+  },
+  {
+   "answer": "Racquet head",
+   "tier": 2,
+   "aliases": [
+    "Head"
+   ]
+  },
+  {
+   "answer": "Handle",
+   "tier": 2,
+   "aliases": [
+    "Butt cap"
+   ]
+  },
+  {
+   "answer": "Grip size",
+   "tier": 2
+  },
+  {
+   "answer": "Overgrip",
+   "tier": 2
+  },
+  {
+   "answer": "Replacement grip",
+   "tier": 2
+  },
+  {
+   "answer": "Dampener",
+   "tier": 2,
+   "aliases": [
+    "Vibration dampener"
+   ]
+  },
+  {
+   "answer": "String tension",
+   "tier": 2
+  },
+  {
+   "answer": "Strings broken",
+   "tier": 2,
+   "aliases": [
+    "Broken string"
+   ]
+  },
+  {
+   "answer": "Gut",
+   "tier": 2,
+   "aliases": [
+    "Natural gut",
+    "Polyester strings",
+    "Poly",
+    "Synthetic gut"
+   ]
+  },
+  {
+   "answer": "Wristband",
+   "tier": 2,
+   "aliases": [
+    "Sweatband",
+    "Headband"
+   ]
+  },
+  {
+   "answer": "Net judge",
+   "tier": 2
+  },
+  {
+   "answer": "Shot clock",
+   "tier": 2,
+   "aliases": [
+    "Serve clock"
+   ]
+  },
+  {
+   "answer": "Time violation warning",
+   "tier": 2
+  },
+  {
+   "answer": "Code of conduct",
+   "tier": 2
+  },
+  {
+   "answer": "Racquet abuse",
+   "tier": 2,
+   "aliases": [
+    "Racket abuse"
+   ]
+  },
+  {
+   "answer": "Ball abuse",
+   "tier": 2
+  },
+  {
+   "answer": "Audible obscenity",
+   "tier": 2
+  },
+  {
+   "answer": "Unsportsmanlike conduct",
+   "tier": 2
+  },
+  {
+   "answer": "Default",
+   "tier": 2,
+   "aliases": [
+    "Defaulted"
+   ]
+  },
+  {
+   "answer": "Medical timeout",
+   "tier": 2,
+   "aliases": [
+    "MTO"
+   ]
+  },
+  {
+   "answer": "Changeover",
+   "tier": 2,
+   "aliases": [
+    "Change of ends"
+   ]
+  },
+  {
+   "answer": "Set break",
+   "tier": 2
+  },
+  {
+   "answer": "Retire",
+   "tier": 2,
+   "aliases": [
+    "Retired",
+    "Retired hurt"
+   ]
+  },
+  {
+   "answer": "W/O",
+   "tier": 2
+  },
+  {
+   "answer": "Qualifying",
+   "tier": 2,
+   "aliases": [
+    "Qualies"
+   ]
+  },
+  {
+   "answer": "Main draw",
+   "tier": 2,
+   "aliases": [
+    "Draw"
+   ]
+  },
+  {
+   "answer": "Protected ranking",
+   "tier": 2
+  },
+  {
+   "answer": "Alternate",
+   "tier": 2
+  },
+  {
+   "answer": "Round robin",
+   "tier": 2
+  },
+  {
+   "answer": "Round of 16",
+   "tier": 2,
+   "aliases": [
+    "Fourth round"
+   ]
+  },
+  {
+   "answer": "Quarterfinal",
+   "tier": 2,
+   "aliases": [
+    "Quarterfinals"
+   ]
+  },
+  {
+   "answer": "Semifinal",
+   "tier": 2,
+   "aliases": [
+    "Semis"
+   ]
+  },
+  {
+   "answer": "Exhibition",
+   "tier": 2,
+   "aliases": [
+    "Exho"
+   ]
+  },
+  {
+   "answer": "Challenger",
+   "tier": 2,
+   "aliases": [
+    "Challenger tour"
+   ]
+  },
+  {
+   "answer": "ITF",
+   "tier": 2,
+   "aliases": [
+    "ITF Futures",
+    "Futures"
+   ]
+  },
+  {
+   "answer": "ATP Tour",
+   "tier": 2
+  },
+  {
+   "answer": "WTA Tour",
+   "tier": 2
+  },
+  {
+   "answer": "Masters 1000",
+   "tier": 2,
+   "aliases": [
+    "Masters"
+   ]
+  },
+  {
+   "answer": "ATP 500",
+   "tier": 2,
+   "aliases": [
+    "ATP 250"
+   ]
+  },
+  {
+   "answer": "Davis Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Billie Jean King Cup",
+   "tier": 2,
+   "aliases": [
+    "Fed Cup"
+   ]
+  },
+  {
+   "answer": "Laver Cup",
+   "tier": 2
+  },
+  {
+   "answer": "United Cup",
+   "tier": 2,
+   "aliases": [
+    "Hopman Cup"
+   ]
+  },
+  {
+   "answer": "ATP Finals",
+   "tier": 2,
+   "aliases": [
+    "Year-end championships"
+   ]
+  },
+  {
+   "answer": "Ranking points",
+   "tier": 2
+  },
+  {
+   "answer": "World number one",
+   "tier": 2,
+   "aliases": [
+    "Number one",
+    "No. 1"
+   ]
+  },
+  {
+   "answer": "Year-end number one",
+   "tier": 2
+  },
+  {
+   "answer": "Head-to-head",
+   "tier": 2
+  },
+  {
+   "answer": "Career Golden Slam",
+   "tier": 2
+  },
+  {
+   "answer": "Channel Slam",
+   "tier": 2
+  },
+  {
+   "answer": "Sunshine Double",
+   "tier": 2
+  },
+  {
+   "answer": "Serve-volleyer",
+   "tier": 2
+  },
+  {
+   "answer": "Tennis elbow",
+   "tier": 2
+  },
+  {
+   "answer": "Moonballer",
+   "tier": 2
+  },
+  {
+   "answer": "Junkballer",
+   "tier": 2
+  },
+  {
+   "answer": "Retriever",
+   "tier": 2
+  },
+  {
+   "answer": "Choke",
+   "tier": 2,
+   "aliases": [
+    "Choking"
+   ]
+  },
+  {
+   "answer": "Tanking",
+   "tier": 2,
+   "aliases": [
+    "Tank"
+   ]
+  },
+  {
+   "answer": "Cyclops machine",
+   "tier": 2
+  },
+  {
+   "answer": "Advantage set",
+   "tier": 2,
+   "aliases": [
+    "Advantage sets"
+   ]
+  },
+  {
+   "answer": "Five-setter",
+   "tier": 2,
+   "aliases": [
+    "Five sets"
+   ]
+  },
+  {
+   "answer": "Best of five",
+   "tier": 2,
+   "aliases": [
+    "Best of three"
+   ]
+  },
+  {
+   "answer": "Third set",
+   "tier": 2,
+   "aliases": [
+    "Fifth set",
+    "Decider",
+    "Deciding set"
+   ]
+  },
+  {
+   "answer": "40-love",
+   "tier": 2,
+   "aliases": [
+    "Forty-love"
+   ]
+  },
+  {
+   "answer": "15-love",
+   "tier": 2,
+   "aliases": [
+    "Fifteen-love"
+   ]
+  },
+  {
+   "answer": "Love-40",
+   "tier": 2,
+   "aliases": [
+    "Love-forty"
+   ]
+  },
+  {
+   "answer": "Game, set and match",
+   "tier": 2,
+   "aliases": [
+    "Game set match"
+   ]
+  },
+  {
+   "answer": "Game set",
+   "tier": 2
+  },
+  {
+   "answer": "Let first service",
+   "tier": 2
+  },
+  {
+   "answer": "Not up",
+   "tier": 2,
+   "aliases": [
+    "Double bounce"
+   ]
+  },
+  {
+   "answer": "Touch",
+   "tier": 2,
+   "aliases": [
+    "Touching the net"
+   ]
+  },
+  {
+   "answer": "Through the net",
+   "tier": 2
+  },
+  {
+   "answer": "Hindrance call",
+   "tier": 2
+  },
+  {
+   "answer": "Carry",
+   "tier": 2,
+   "aliases": [
+    "Double hit"
+   ]
+  },
+  {
+   "answer": "Reach over",
+   "tier": 2
+  },
+  {
+   "answer": "Point penalty warning",
+   "tier": 2
+  },
+  {
+   "answer": "Point",
+   "tier": 2,
+   "aliases": [
+    "Points"
+   ]
+  },
+  {
+   "answer": "Ball",
+   "tier": 2,
+   "aliases": [
+    "Tennis ball"
+   ]
+  },
+  {
+   "answer": "In",
+   "tier": 2
+  },
+  {
+   "answer": "Long",
+   "tier": 2
+  },
+  {
+   "answer": "Wide",
+   "tier": 2
+  },
+  {
+   "answer": "Drive",
+   "tier": 2
+  },
+  {
+   "answer": "Flat",
+   "tier": 2,
+   "aliases": [
+    "Flat shot"
+   ]
+  },
+  {
+   "answer": "Spin",
+   "tier": 2
+  },
+  {
+   "answer": "Final",
+   "tier": 2,
+   "aliases": [
+    "Finals"
+   ]
+  },
+  {
+   "answer": "Grunt",
+   "tier": 2,
+   "aliases": [
+    "Grunting"
+   ]
+  },
+  {
+   "answer": "Server",
+   "tier": 2
+  },
+  {
+   "answer": "Receiver",
+   "tier": 2
+  },
+  {
+   "answer": "Big server",
+   "tier": 2
+  },
+  {
+   "answer": "Lefty",
+   "tier": 2,
+   "aliases": [
+    "Left-hander"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Wimbledon",
+    "US Open",
+    "French Open",
+    "Roland Garros",
+    "Australian Open",
+    "Federer",
+    "Nadal",
+    "Djokovic",
+    "Serena Williams"
+   ],
+   "reason": "A tournament or player, not a term. What do they call it?"
+  }
+ ],
+ "section": "Word play"
+}

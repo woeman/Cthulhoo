@@ -1,0 +1,52 @@
+id: law-government-payments
+text: Name a payment, benefit or scheme the Australian Government gives people.
+flavor: The government sends a cheque to every diver who reaches the bottom. None has ever been cashed.
+rules: Any federal government payment, benefit, rebate or support scheme in Australia, current or past (Centrelink, Medicare, the ATO and so on).
+section: Legislation
+---
+1 Age Pension | Pension | Old age pension | Aged pension | The pension
+1 JobSeeker | JobSeeker Payment | Unemployment benefits | Dole | The dole | Newstart | Unemployment
+1 Medicare | Medicare rebate | Bulk billing | Free hospital care | Public health care
+1 Youth Allowance | Youth allowance | Student allowance
+1 Family Tax Benefit | FTB | Family payments | Family Tax Benefit A | Family Tax Benefit B
+1 Centrelink | Centrelink payment | Welfare | Social security | Government benefits | Payments
+2 Disability Support Pension | DSP | Disability pension
+2 NDIS | National Disability Insurance Scheme
+2 Paid Parental Leave | Parental Leave Pay | Dad and Partner Pay | Parental leave
+2 Child Care Subsidy | Childcare subsidy | CCS | Childcare rebate | Child care rebate
+2 Austudy | ABSTUDY | Abstudy
+2 Carer Payment | Carer Allowance | Carer pension | Carer's allowance
+2 Rent Assistance | Commonwealth Rent Assistance | CRA | Rental assistance
+2 Tax refund | Tax return | Tax offset | Low income tax offset | LITO | Tax rebate
+2 HECS | HECS-HELP | HELP loan | Student loan | FEE-HELP | VET Student Loans
+2 Pharmaceutical Benefits Scheme | PBS | Cheap medicine | Cheaper medicines
+2 Baby Bonus | Baby bonus
+2 Parenting Payment | Single parent payment | Sole parent pension
+2 Energy Bill Relief Fund | Energy rebate | Power bill rebate | Electricity rebate | Energy bill relief | Cost of living payment | Cost of living relief
+2 JobKeeper | JobKeeper Payment | COVID payment | Pandemic payment | Coronavirus supplement
+2 First Home Owner Grant | First home buyer grant | First Home Guarantee | Home Guarantee Scheme | Help to Buy | First home grant
+2 DVA pension | Veterans' pension | War widows pension | Veterans' payments | Gold Card | DVA Gold Card
+2 Pensioner Concession Card | Health Care Card | Concession card | Seniors Card | Commonwealth Seniors Health Card
+3 Private health insurance rebate | Health insurance rebate | Medicare safety net
+3 Super co-contribution | Government co-contribution | Low income super tax offset | LISTO
+3 Crisis Payment | Special Benefit | Hardship payment | Advance payment | Centrelink advance
+3 Disaster Recovery Payment | Australian Government Disaster Recovery Payment | Disaster payment | Bushfire payment | Flood payment
+3 Double Orphan Pension | Orphan pension
+3 Bereavement Payment | Funeral benefit | Bereavement allowance
+3 Mobility Allowance | Pension Supplement | Energy Supplement | Clean Energy Supplement | Remote Area Allowance
+3 Newborn Upfront Payment | Newborn Supplement | Maternity Payment | Large Family Supplement
+3 Schoolkids Bonus | School Kids Bonus | Education tax refund
+3 Home Care Package | Aged care | My Aged Care | Commonwealth Home Support Programme
+3 Fee-free TAFE | Free TAFE | Apprenticeship incentive | Australian Apprenticeship Support Loan | Trade Support Loan
+3 Tax-free threshold | Instant asset write-off | Small business grant
+3 Child Dental Benefits Schedule | Kids' dental | Free dental for kids | Child dental
+3 Immunisation incentive | No Jab No Pay | Childhood immunisation
+3 Work for the Dole | Mutual obligations | Workforce Australia | Jobactive | Job Network
+3 Stimulus payment | Economic stimulus payment | Cash splash | Rudd cash | $900 payment | COVID stimulus
+4 Widow Allowance | Wife Pension | Partner Allowance | Sickness Allowance | Mature Age Allowance
+4 Telephone Allowance | Utilities Allowance | Essential Medical Equipment Payment | Continence Aids Payment
+4 Child Endowment | Child endowment
+4 Paid jury duty | Jury allowance
+5 Invalid Pension | Invalid and Old-age Pensions Act | Widow's pension | Unemployment and Sickness Benefits Act
+6 Maternity Allowance :: Australia's first federal baby payment: from 1912, the government paid mothers five pounds for each baby born.
+x Lotto | Lottery | Scratchies :: Those are run by lottery companies, not handed out by the government.

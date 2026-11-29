@@ -1,0 +1,1105 @@
+{
+ "id": "accounting-round-things",
+ "text": "Name something that is round.",
+ "category": "misc",
+ "flavor": "A porthole, a pearl, an eye that does not blink. Down here, round things stare back.",
+ "rules": "Anything that is round, like a circle or a ball, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Balls",
+    "Footy",
+    "Football",
+    "Soccer ball",
+    "Basketball",
+    "Netball",
+    "Beach ball",
+    "Bouncy ball",
+    "Tennis ball",
+    "Cricket ball",
+    "Golf ball",
+    "Volleyball",
+    "Bal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun",
+   "tier": 1
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Full moon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Planet",
+    "Planets",
+    "Globe",
+    "World"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wheel",
+   "aliases": [
+    "Wheels",
+    "Tyre",
+    "Tyres",
+    "Tire",
+    "Tires",
+    "Bike wheel",
+    "Car wheel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plate",
+   "aliases": [
+    "Plates",
+    "Dinner plate",
+    "Bowl",
+    "Bowls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Pizzas",
+    "Piza",
+    "Pitza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Oranges",
+    "Mandarin",
+    "Mandarine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Clocks",
+    "Clock face",
+    "Watch",
+    "Wall clock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coin",
+   "aliases": [
+    "Coins",
+    "Money",
+    "Gold coin",
+    "Dollar coin",
+    "Two dollar coin",
+    "Penny",
+    "Cent"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Apples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon",
+   "aliases": [
+    "Balloons",
+    "Ballon",
+    "Baloon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble",
+   "aliases": [
+    "Bubbles",
+    "Soap bubble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doughnut",
+   "aliases": [
+    "Donut",
+    "Doughnuts",
+    "Donuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biscuit",
+   "aliases": [
+    "Biscuits",
+    "Cookie",
+    "Cookies",
+    "Bikkie",
+    "Bickie",
+    "Oreo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Birthday cake",
+    "Pie",
+    "Tart",
+    "Cheesecake",
+    "Pavlova",
+    "Pav"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pancake",
+   "aliases": [
+    "Pancakes",
+    "Pikelet",
+    "Pikelets",
+    "Crumpet",
+    "Crumpets",
+    "Crepe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burger",
+   "aliases": [
+    "Hamburger",
+    "Burger bun",
+    "Bun",
+    "Bread roll",
+    "Roll",
+    "Bagel",
+    "Bagels",
+    "Muffin",
+    "English muffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Eggs",
+    "Fried egg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring",
+   "aliases": [
+    "Rings",
+    "Wedding ring",
+    "Bracelet",
+    "Hoop earring",
+    "Hoop earrings",
+    "Bangle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Button",
+   "aliases": [
+    "Buttons",
+    "Butten"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hula hoop",
+   "aliases": [
+    "Hoop",
+    "Basketball hoop",
+    "Basketball ring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frisbee",
+   "aliases": [
+    "Frisbees",
+    "Flying disc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marble",
+   "aliases": [
+    "Marbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pearl",
+   "aliases": [
+    "Pearls",
+    "Pearl necklace",
+    "Bead",
+    "Beads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grape",
+   "tier": 2,
+   "aliases": [
+    "Grapes"
+   ]
+  },
+  {
+   "answer": "Cherry",
+   "tier": 2,
+   "aliases": [
+    "Cherries"
+   ]
+  },
+  {
+   "answer": "Pea",
+   "tier": 2,
+   "aliases": [
+    "Peas"
+   ]
+  },
+  {
+   "answer": "Blueberry",
+   "tier": 2,
+   "aliases": [
+    "Blueberries"
+   ]
+  },
+  {
+   "answer": "Melon",
+   "tier": 2,
+   "aliases": [
+    "Watermelon",
+    "Rockmelon",
+    "Cantaloupe"
+   ]
+  },
+  {
+   "answer": "Tomato",
+   "tier": 2,
+   "aliases": [
+    "Tomatoes"
+   ]
+  },
+  {
+   "answer": "Lemon",
+   "tier": 2,
+   "aliases": [
+    "Lime"
+   ]
+  },
+  {
+   "answer": "Grapefruit",
+   "tier": 2
+  },
+  {
+   "answer": "Peach",
+   "tier": 2,
+   "aliases": [
+    "Plum",
+    "Apricot"
+   ]
+  },
+  {
+   "answer": "Coconut",
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin",
+   "tier": 2
+  },
+  {
+   "answer": "Eye",
+   "aliases": [
+    "Eyes",
+    "Eyeball",
+    "Eyeballs",
+    "Pupil",
+    "Iris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head",
+   "aliases": [
+    "Heads",
+    "Face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belly button",
+   "aliases": [
+    "Navel",
+    "Belly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circle",
+   "aliases": [
+    "Circles",
+    "Sircle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sphere",
+   "aliases": [
+    "Spheres",
+    "Orb",
+    "Globe shape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CD",
+   "aliases": [
+    "CDs",
+    "DVD",
+    "DVDs",
+    "Disc",
+    "Disk",
+    "Record",
+    "Vinyl record"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steering wheel",
+   "tier": 2
+  },
+  {
+   "answer": "Lid",
+   "aliases": [
+    "Lids",
+    "Jar lid",
+    "Bottle cap",
+    "Bottle top",
+    "Cap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cup",
+   "aliases": [
+    "Mug",
+    "Glass",
+    "Cups",
+    "Mugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drum",
+   "aliases": [
+    "Drums",
+    "Tambourine",
+    "Cymbal",
+    "Cymbals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porthole",
+   "aliases": [
+    "Portholes",
+    "Round window",
+    "Window"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manhole",
+   "aliases": [
+    "Manhole cover",
+    "Drain cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roundabout",
+   "aliases": [
+    "Traffic circle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Target",
+   "aliases": [
+    "Dartboard",
+    "Bullseye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wreath",
+   "aliases": [
+    "Christmas wreath",
+    "Bauble",
+    "Baubles",
+    "Christmas bauble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollipop",
+   "aliases": [
+    "Lollipops",
+    "Lolly pop",
+    "Chupa Chups",
+    "Gobstopper",
+    "Jawbreaker",
+    "Malteser",
+    "Maltesers",
+    "M&M",
+    "M&Ms",
+    "Smarties",
+    "Jaffa",
+    "Jaffas",
+    "Gumball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meatball",
+   "aliases": [
+    "Meatballs",
+    "Rissole",
+    "Arancini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheese wheel",
+   "aliases": [
+    "Babybel",
+    "Round cheese",
+    "Camembert",
+    "Brie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hole",
+   "aliases": [
+    "Holes",
+    "Tunnel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pipe",
+   "aliases": [
+    "Pipes",
+    "Tube",
+    "Straw",
+    "Straws",
+    "Toilet roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferris wheel",
+   "aliases": [
+    "Big wheel",
+    "Merry-go-round",
+    "Carousel",
+    "Roundabout at the park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline",
+   "aliases": [
+    "Round trampoline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool",
+   "aliases": [
+    "Wading pool",
+    "Paddling pool",
+    "Round pool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plughole",
+   "aliases": [
+    "Drain",
+    "Sink plug",
+    "Plug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Ceiling fan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light",
+   "aliases": [
+    "Light bulb",
+    "Lamp",
+    "Round light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Round mirror",
+    "Compact mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drawing pin",
+   "aliases": [
+    "Thumbtack",
+    "Pushpin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tape",
+   "aliases": [
+    "Roll of tape",
+    "Sticky tape",
+    "Masking tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smiley face",
+   "aliases": [
+    "Emoji",
+    "Smiley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble wrap",
+   "tier": 2
+  },
+  {
+   "answer": "Snowball",
+   "tier": 2,
+   "aliases": [
+    "Snowballs"
+   ]
+  },
+  {
+   "answer": "Snowman",
+   "tier": 2
+  },
+  {
+   "answer": "Hailstone",
+   "tier": 2,
+   "aliases": [
+    "Hail"
+   ]
+  },
+  {
+   "answer": "Pac-Man",
+   "tier": 2
+  },
+  {
+   "answer": "Kirby",
+   "tier": 2
+  },
+  {
+   "answer": "Jigglypuff",
+   "tier": 2
+  },
+  {
+   "answer": "Humpty Dumpty",
+   "tier": 2
+  },
+  {
+   "answer": "Bowling ball",
+   "tier": 2
+  },
+  {
+   "answer": "Pool ball",
+   "tier": 2,
+   "aliases": [
+    "Pool balls",
+    "Billiard ball"
+   ]
+  },
+  {
+   "answer": "Bocce ball",
+   "tier": 2,
+   "aliases": [
+    "Boules"
+   ]
+  },
+  {
+   "answer": "Ping pong ball",
+   "tier": 2,
+   "aliases": [
+    "Table tennis ball"
+   ]
+  },
+  {
+   "answer": "Medicine ball",
+   "tier": 2,
+   "aliases": [
+    "Gym ball",
+    "Fitness ball",
+    "Exercise ball"
+   ]
+  },
+  {
+   "answer": "Gong",
+   "tier": 2
+  },
+  {
+   "answer": "Stopwatch",
+   "aliases": [
+    "Compass",
+    "Magnifying glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamster ball",
+   "aliases": [
+    "Hamster wheel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sprinkler",
+   "aliases": [
+    "Garden hose reel",
+    "Hose reel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pot",
+   "aliases": [
+    "Saucepan",
+    "Frying pan",
+    "Pan",
+    "Wok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber band",
+   "aliases": [
+    "Elastic band",
+    "Hair tie",
+    "Scrunchie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Life ring",
+   "aliases": [
+    "Life buoy",
+    "Buoy",
+    "Rubber ring",
+    "Swim ring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wedding cake",
+   "aliases": [
+    "Tiered cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "Bowler hat",
+    "Sombrero",
+    "Bucket hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shield",
+   "aliases": [
+    "Round shield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea urchin",
+   "aliases": [
+    "Puffer fish",
+    "Blowfish",
+    "Jellyfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug",
+    "Pill bug",
+    "Slater",
+    "Roly poly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider web",
+   "aliases": [
+    "Cobweb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nest",
+   "aliases": [
+    "Bird's nest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ripple",
+   "aliases": [
+    "Ripples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Halo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble tea pearls",
+   "aliases": [
+    "Tapioca pearls",
+    "Boba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dot",
+   "tier": 2,
+   "aliases": [
+    "Dots"
+   ]
+  },
+  {
+   "answer": "Polka dot",
+   "tier": 2,
+   "aliases": [
+    "Polka dots"
+   ]
+  },
+  {
+   "answer": "Full stop",
+   "tier": 2
+  },
+  {
+   "answer": "Spot",
+   "tier": 2,
+   "aliases": [
+    "Spots"
+   ]
+  },
+  {
+   "answer": "Ball bearing",
+   "tier": 3
+  },
+  {
+   "answer": "Washer",
+   "tier": 3
+  },
+  {
+   "answer": "Nut",
+   "tier": 3
+  },
+  {
+   "answer": "Cog",
+   "tier": 3,
+   "aliases": [
+    "Gear"
+   ]
+  },
+  {
+   "answer": "Coil",
+   "tier": 3
+  },
+  {
+   "answer": "Spring",
+   "tier": 3
+  },
+  {
+   "answer": "Cell",
+   "tier": 3
+  },
+  {
+   "answer": "Atom",
+   "tier": 3
+  },
+  {
+   "answer": "Bacteria",
+   "tier": 3,
+   "aliases": [
+    "Coccus"
+   ]
+  },
+  {
+   "answer": "Stonehenge",
+   "tier": 3
+  },
+  {
+   "answer": "Dome",
+   "tier": 3,
+   "aliases": [
+    "Pantheon dome"
+   ]
+  },
+  {
+   "answer": "Igloo",
+   "tier": 3
+  },
+  {
+   "answer": "Yurt",
+   "tier": 3
+  },
+  {
+   "answer": "Hobbit door",
+   "tier": 3
+  },
+  {
+   "answer": "Round table",
+   "tier": 3,
+   "aliases": [
+    "King Arthur's table"
+   ]
+  },
+  {
+   "answer": "Bass drum",
+   "tier": 3
+  },
+  {
+   "answer": "Timpani",
+   "tier": 3
+  },
+  {
+   "answer": "Kettle drum",
+   "tier": 3
+  },
+  {
+   "answer": "Banjo",
+   "tier": 3
+  },
+  {
+   "answer": "Lily pad",
+   "tier": 3,
+   "aliases": [
+    "Water lily"
+   ]
+  },
+  {
+   "answer": "Sunflower head",
+   "tier": 3
+  },
+  {
+   "answer": "Dandelion clock",
+   "tier": 3,
+   "aliases": [
+    "Dandelion seed head"
+   ]
+  },
+  {
+   "answer": "Puffball mushroom",
+   "tier": 3,
+   "aliases": [
+    "Puffball"
+   ]
+  },
+  {
+   "answer": "Mandala",
+   "tier": 3
+  },
+  {
+   "answer": "Dreamcatcher",
+   "tier": 3
+  },
+  {
+   "answer": "Yin yang",
+   "tier": 3
+  },
+  {
+   "answer": "Zero",
+   "tier": 3,
+   "aliases": [
+    "Number zero"
+   ]
+  },
+  {
+   "answer": "Letter O",
+   "tier": 3,
+   "aliases": [
+    "O"
+   ]
+  },
+  {
+   "answer": "Wheel of Fortune",
+   "tier": 3
+  },
+  {
+   "answer": "Spinning top",
+   "tier": 3,
+   "aliases": [
+    "Top"
+   ]
+  },
+  {
+   "answer": "Yo-yo",
+   "tier": 3
+  },
+  {
+   "answer": "Fidget spinner",
+   "tier": 3
+  },
+  {
+   "answer": "Beyblade",
+   "tier": 3
+  },
+  {
+   "answer": "Snail shell",
+   "tier": 3,
+   "aliases": [
+    "Sea snail shell"
+   ]
+  },
+  {
+   "answer": "Ammonite",
+   "tier": 3
+  },
+  {
+   "answer": "Hockey puck",
+   "tier": 3,
+   "aliases": [
+    "Puck"
+   ]
+  },
+  {
+   "answer": "Quoit",
+   "tier": 3
+  },
+  {
+   "answer": "Discus",
+   "tier": 3
+  },
+  {
+   "answer": "Shot put",
+   "tier": 3
+  },
+  {
+   "answer": "Saturn's rings",
+   "tier": 3,
+   "aliases": [
+    "Rings of Saturn"
+   ]
+  },
+  {
+   "answer": "Black hole",
+   "tier": 3
+  },
+  {
+   "answer": "Crater",
+   "tier": 3,
+   "aliases": [
+    "Craters"
+   ]
+  },
+  {
+   "answer": "Ball of wool",
+   "tier": 3,
+   "aliases": [
+    "Ball of yarn",
+    "Yarn ball"
+   ]
+  },
+  {
+   "answer": "Pom pom",
+   "tier": 3
+  },
+  {
+   "answer": "Tortilla",
+   "tier": 3
+  },
+  {
+   "answer": "Pita bread",
+   "tier": 3,
+   "aliases": [
+    "Pita"
+   ]
+  },
+  {
+   "answer": "Naan",
+   "tier": 3
+  },
+  {
+   "answer": "Roti",
+   "tier": 3
+  },
+  {
+   "answer": "Pappadum",
+   "tier": 3,
+   "aliases": [
+    "Pappadam",
+    "Poppadom"
+   ]
+  },
+  {
+   "answer": "Sea gooseberry",
+   "tier": 6,
+   "lore": "A comb jelly, round and see-through, that flashes rainbow ripples as its tiny hairs beat. Not a fruit at all, despite the name."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Square",
+   "aliases": [
+    "Triangle",
+    "Box",
+    "Shape",
+    "Rectangle",
+    "Cube"
+   ],
+   "reason": "Not round. Name a round thing."
+  }
+ ],
+ "section": "Starters"
+}

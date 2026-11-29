@@ -1,0 +1,632 @@
+{
+ "id": "ethics-birthday-party",
+ "text": "Name something you might see at a birthday party.",
+ "category": "misc",
+ "flavor": "Balloons, candles and one cake that leans. The deep has had a great many birthdays.",
+ "rules": "Anything you might find, eat, play or do at a birthday party, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Birthday cake",
+    "Cakes",
+    "Cupcakes",
+    "Cupcake",
+    "Sponge cake",
+    "Chocolate cake",
+    "Ice cream cake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Candles",
+   "aliases": [
+    "Candle",
+    "Birthday candles",
+    "Blowing out candles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Balloons",
+   "aliases": [
+    "Balloon",
+    "Baloons",
+    "Ballons",
+    "Helium balloon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Presents",
+   "aliases": [
+    "Present",
+    "Gifts",
+    "Gift",
+    "Pressies",
+    "Prezzies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Party hats",
+   "aliases": [
+    "Party hat",
+    "Hats",
+    "Paper hats",
+    "Crowns"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Happy Birthday",
+   "aliases": [
+    "Singing Happy Birthday",
+    "Happy Birthday song",
+    "Song",
+    "Singing",
+    "Hip hip hooray"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Friends",
+   "aliases": [
+    "Guests",
+    "Family",
+    "Kids",
+    "Children"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 2
+  },
+  {
+   "answer": "Party pies",
+   "tier": 2
+  },
+  {
+   "answer": "Sausage rolls",
+   "tier": 2
+  },
+  {
+   "answer": "Chips",
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "tier": 2
+  },
+  {
+   "answer": "Lolly bags",
+   "tier": 2
+  },
+  {
+   "answer": "Cocktail frankfurts",
+   "tier": 2
+  },
+  {
+   "answer": "Cheerios",
+   "tier": 2
+  },
+  {
+   "answer": "Little boys",
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "tier": 2
+  },
+  {
+   "answer": "Sausages",
+   "tier": 2
+  },
+  {
+   "answer": "Hot dogs",
+   "tier": 2
+  },
+  {
+   "answer": "Fairy cakes",
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate crackles",
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "tier": 2
+  },
+  {
+   "answer": "Jelly cups",
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "tier": 2
+  },
+  {
+   "answer": "Snakes",
+   "tier": 2
+  },
+  {
+   "answer": "Lolly bag",
+   "aliases": [
+    "Party bag",
+    "Party bags",
+    "Goody bag",
+    "Loot bag",
+    "Favours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card",
+   "aliases": [
+    "Cards",
+    "Birthday card",
+    "Birthday cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Streamers",
+   "tier": 2
+  },
+  {
+   "answer": "Bunting",
+   "tier": 2
+  },
+  {
+   "answer": "Banner",
+   "tier": 2
+  },
+  {
+   "answer": "Decorations",
+   "tier": 2
+  },
+  {
+   "answer": "Confetti",
+   "tier": 2
+  },
+  {
+   "answer": "Party poppers",
+   "tier": 2
+  },
+  {
+   "answer": "Party popper",
+   "tier": 2
+  },
+  {
+   "answer": "Party blowers",
+   "tier": 2
+  },
+  {
+   "answer": "Blowers",
+   "tier": 2
+  },
+  {
+   "answer": "Whistles",
+   "tier": 2
+  },
+  {
+   "answer": "Noisemakers",
+   "tier": 2
+  },
+  {
+   "answer": "Pass the parcel",
+   "tier": 2
+  },
+  {
+   "answer": "Musical chairs",
+   "tier": 2
+  },
+  {
+   "answer": "Musical statues",
+   "tier": 2
+  },
+  {
+   "answer": "Musical bumps",
+   "tier": 2
+  },
+  {
+   "answer": "Pin the tail on the donkey",
+   "tier": 2
+  },
+  {
+   "answer": "Treasure hunt",
+   "tier": 2
+  },
+  {
+   "answer": "Egg and spoon race",
+   "tier": 2
+  },
+  {
+   "answer": "Sack race",
+   "tier": 2
+  },
+  {
+   "answer": "Hide and seek",
+   "tier": 2
+  },
+  {
+   "answer": "Statues",
+   "tier": 2
+  },
+  {
+   "answer": "Duck duck goose",
+   "tier": 2
+  },
+  {
+   "answer": "Simon says",
+   "tier": 2
+  },
+  {
+   "answer": "Games",
+   "tier": 2
+  },
+  {
+   "answer": "Party games",
+   "tier": 2
+  },
+  {
+   "answer": "Piñata",
+   "tier": 2
+  },
+  {
+   "answer": "Bouncy castle",
+   "aliases": [
+    "Jumping castle",
+    "Trampoline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clown",
+   "tier": 2
+  },
+  {
+   "answer": "Magician",
+   "tier": 2
+  },
+  {
+   "answer": "Magic show",
+   "tier": 2
+  },
+  {
+   "answer": "Face painting",
+   "tier": 2
+  },
+  {
+   "answer": "Face painter",
+   "tier": 2
+  },
+  {
+   "answer": "Entertainer",
+   "tier": 2
+  },
+  {
+   "answer": "Fairy",
+   "tier": 2
+  },
+  {
+   "answer": "Princess",
+   "tier": 2
+  },
+  {
+   "answer": "Superhero",
+   "tier": 2
+  },
+  {
+   "answer": "Character visit",
+   "tier": 2
+  },
+  {
+   "answer": "Soft drink",
+   "tier": 2
+  },
+  {
+   "answer": "Lemonade",
+   "tier": 2
+  },
+  {
+   "answer": "Cordial",
+   "tier": 2
+  },
+  {
+   "answer": "Juice",
+   "tier": 2
+  },
+  {
+   "answer": "Fizzy drink",
+   "tier": 2
+  },
+  {
+   "answer": "Punch",
+   "tier": 2
+  },
+  {
+   "answer": "Fanta",
+   "tier": 2
+  },
+  {
+   "answer": "Coke",
+   "tier": 2
+  },
+  {
+   "answer": "Champagne",
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Sundae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photos",
+   "aliases": [
+    "Camera",
+    "Photo booth",
+    "Selfies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Dancing",
+    "Disco",
+    "DJ",
+    "Karaoke",
+    "Speaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper plates",
+   "aliases": [
+    "Plates",
+    "Cups",
+    "Napkins",
+    "Serviettes",
+    "Tablecloth",
+    "Plastic forks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrapping paper",
+   "aliases": [
+    "Ribbon",
+    "Bows",
+    "Tissue paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Sausage sizzle",
+    "Snags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleepover",
+   "aliases": [
+    "Slumber party",
+    "Pyjama party",
+    "Pajama party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Theme",
+   "aliases": [
+    "Fancy dress",
+    "Costumes",
+    "Dress-up",
+    "Costume"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wish",
+   "aliases": [
+    "Make a wish",
+    "Birthday wish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badge",
+   "aliases": [
+    "Birthday badge",
+    "Number badge",
+    "Sash",
+    "Birthday girl",
+    "Birthday boy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age",
+   "aliases": [
+    "Number candles",
+    "Number balloon",
+    "Turning ten",
+    "Sweet sixteen",
+    "21st",
+    "Twenty-first",
+    "Key",
+    "Big 50"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speech",
+   "aliases": [
+    "Speeches",
+    "Toast",
+    "Cheers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake knife",
+   "aliases": [
+    "Cutting the cake",
+    "Kiss the bottom of the plate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bumps",
+   "aliases": [
+    "Birthday bumps",
+    "Birthday spanks",
+    "Birthday punches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venue",
+   "tier": 2
+  },
+  {
+   "answer": "Party room",
+   "tier": 2
+  },
+  {
+   "answer": "Bowling",
+   "tier": 2
+  },
+  {
+   "answer": "Laser tag",
+   "tier": 2
+  },
+  {
+   "answer": "Ice skating",
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline park",
+   "tier": 2
+  },
+  {
+   "answer": "Play centre",
+   "tier": 2
+  },
+  {
+   "answer": "McDonald's party",
+   "tier": 2
+  },
+  {
+   "answer": "Park",
+   "tier": 2
+  },
+  {
+   "answer": "Backyard",
+   "tier": 2
+  },
+  {
+   "answer": "Pool party",
+   "tier": 2
+  },
+  {
+   "answer": "Thank-you card",
+   "aliases": [
+    "Thank you cards",
+    "RSVP",
+    "Invitation",
+    "Invitations",
+    "Invite",
+    "Invites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tears",
+   "aliases": [
+    "Tantrum",
+    "Sugar rush",
+    "Crying"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy",
+    "Snow cones",
+    "Chocolate fountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Candelabra",
+   "aliases": [
+    "Sparklers",
+    "Sparkler",
+    "Fireworks",
+    "Cake sparkler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coin in the cake",
+   "aliases": [
+    "Lucky coin",
+    "Pudding coin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grandma's sponge",
+   "aliases": [
+    "Women's Weekly cake",
+    "Duck cake",
+    "Train cake",
+    "Swimming pool cake",
+    "Dolly Varden cake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speech from Dad",
+   "aliases": [
+    "Embarrassing photos",
+    "Slideshow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Women's Weekly Children's Birthday Cake Book",
+   "tier": 6,
+   "lore": "The 1980 Australian cookbook of novelty cakes, from the duck to the swimming pool, still in print."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Birthday",
+   "aliases": [
+    "Party",
+    "Celebration",
+    "Fun",
+    "Born",
+    "Older"
+   ],
+   "reason": "The day itself. What is at the party?"
+  }
+ ],
+ "section": "Foundations"
+}

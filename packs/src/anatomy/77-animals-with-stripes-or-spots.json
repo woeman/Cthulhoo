@@ -1,0 +1,773 @@
+{
+ "id": "anatomy-animals-with-stripes-or-spots",
+ "text": "Name an animal with stripes or spots.",
+ "category": "nature",
+ "flavor": "Some fish down here wear spots that glow, so their friends can find them in the dark.",
+ "rules": "Any animal known for having stripes, spots, bands or rings on its body or fur.",
+ "answers": [
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Zebras",
+    "Zeebra",
+    "Zebbra"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Tigre",
+    "Bengal tiger",
+    "Siberian tiger",
+    "Sumatran tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Leopards",
+    "Lepard",
+    "Leapord",
+    "Leperd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheetah",
+   "aliases": [
+    "Cheetahs",
+    "Cheeta",
+    "Cheetha",
+    "Chetah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes",
+    "Girafe",
+    "Jiraffe",
+    "Giraf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybirds",
+    "Ladybug",
+    "Ladybugs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Bumblebee",
+    "Honey bee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dalmatian",
+   "aliases": [
+    "Dalmatians",
+    "Dalmation",
+    "Dalmations",
+    "Dalmashun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars",
+    "Jagwar",
+    "Jagwah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skunk",
+   "aliases": [
+    "Skunks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Wasps",
+    "Hornet",
+    "Hornets",
+    "Yellow jacket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clownfish",
+   "aliases": [
+    "Nemo",
+    "Anemonefish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tabby cat",
+   "aliases": [
+    "Tabby",
+    "Tabby cats",
+    "Tiger cat",
+    "Striped cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Dairy cow",
+    "Friesian",
+    "Holstein",
+    "Spotted cow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Coral snake",
+    "Sea snake",
+    "Banded sea snake",
+    "Tiger snake",
+    "Python",
+    "Carpet python",
+    "Diamond python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Ring-tailed lemur",
+    "Lemurs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raccoon",
+   "aliases": [
+    "Racoon",
+    "Raccoons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyena",
+   "aliases": [
+    "Hyenas",
+    "Spotted hyena",
+    "Striped hyena",
+    "Hyaena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fawn",
+   "aliases": [
+    "Deer",
+    "Spotted deer",
+    "Chital",
+    "Baby deer",
+    "Bambi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Okapi",
+   "tier": 2
+  },
+  {
+   "answer": "Tapir",
+   "aliases": [
+    "Baby tapir",
+    "Tapirs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocelot",
+   "aliases": [
+    "Ocelots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow leopard",
+   "aliases": [
+    "Snow leopards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Numbat",
+   "aliases": [
+    "Numbats",
+    "Banded anteater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tasmanian tiger",
+   "aliases": [
+    "Thylacine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quoll",
+   "aliases": [
+    "Quolls",
+    "Spotted-tailed quoll",
+    "Tiger quoll",
+    "Eastern quoll",
+    "Northern quoll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Monarch",
+    "Monarch butterfly",
+    "Swallowtail",
+    "Zebra butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Poison dart frog",
+    "Poison frog",
+    "Leopard frog",
+    "Striped frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Angelfish",
+    "Zebrafish",
+    "Tiger barb",
+    "Lionfish",
+    "Butterfly fish",
+    "Moorish idol",
+    "Pufferfish",
+    "Boxfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whale shark",
+   "aliases": [
+    "Whale sharks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Tiger shark",
+    "Leopard shark",
+    "Zebra shark",
+    "Wobbegong",
+    "Port Jackson shark",
+    "Epaulette shark",
+    "Bamboo shark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Spotted eagle ray",
+    "Blue-spotted stingray",
+    "Ray",
+    "Rays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Leopard gecko",
+    "Geckos",
+    "Lizard",
+    "Lizards",
+    "Goanna",
+    "Lace monitor",
+    "Shingleback",
+    "Skink",
+    "Blue tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salamander",
+   "aliases": [
+    "Fire salamander",
+    "Spotted salamander",
+    "Newt",
+    "Axolotl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Spotted pig",
+    "Wild boar piglet",
+    "Piglet",
+    "Boar piglet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Appaloosa",
+    "Pinto",
+    "Paint horse",
+    "Dapple grey",
+    "Spotted horse",
+    "Pony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spotted dog",
+   "aliases": [
+    "Brindle",
+    "Brindle dog",
+    "Spotty dog",
+    "Blue heeler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chipmunk",
+   "aliases": [
+    "Chipmunks",
+    "Squirrel",
+    "Striped squirrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badger",
+   "aliases": [
+    "Badgers",
+    "Honey badger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bongo",
+   "aliases": [
+    "Kudu",
+    "Nyala",
+    "Zebra duiker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woodpecker",
+   "aliases": [
+    "Owl",
+    "Barn owl",
+    "Spotted owl",
+    "Snowy owl",
+    "Guinea fowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pardalote",
+   "aliases": [
+    "Spotted pardalote",
+    "Striated pardalote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zebra finch",
+   "aliases": [
+    "Zebra finches",
+    "Finch",
+    "Finches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Huntsman",
+    "Redback",
+    "Jumping spider",
+    "Peacock spider",
+    "Wolf spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Leopard beetle",
+    "Tiger beetle",
+    "Christmas beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Leopard seal",
+    "Harbour seal",
+    "Spotted seal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Blue-ringed octopus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moth",
+   "aliases": [
+    "Moths",
+    "Tiger moth",
+    "Leopard moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lynx",
+   "aliases": [
+    "Bobcat",
+    "Serval",
+    "Margay",
+    "Caracal",
+    "Wildcat",
+    "Bengal cat",
+    "Savannah cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toad",
+   "aliases": [
+    "Toads",
+    "Cane toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Rainbow trout",
+    "Brown trout",
+    "Speckled trout"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koi",
+   "aliases": [
+    "Koi carp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandicoot",
+   "aliases": [
+    "Eastern barred bandicoot",
+    "Barred bandicoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Striped possum",
+   "aliases": [
+    "Possum",
+    "Sugar glider",
+    "Ringtail possum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Speckled hen",
+    "Chook",
+    "Barred Rock",
+    "Chickens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Moray eel",
+    "Snowflake moray",
+    "Ribbon eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banded mongoose",
+   "tier": 3
+  },
+  {
+   "answer": "Meerkat",
+   "tier": 3,
+   "aliases": [
+    "Meerkats"
+   ]
+  },
+  {
+   "answer": "Aardwolf",
+   "tier": 3
+  },
+  {
+   "answer": "Zorilla",
+   "tier": 3,
+   "aliases": [
+    "Striped polecat"
+   ]
+  },
+  {
+   "answer": "Striped skunk",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted skunk",
+   "tier": 3
+  },
+  {
+   "answer": "Civet",
+   "tier": 3
+  },
+  {
+   "answer": "Genet",
+   "tier": 3
+  },
+  {
+   "answer": "Sable antelope",
+   "tier": 3
+  },
+  {
+   "answer": "Gemsbok",
+   "tier": 3
+  },
+  {
+   "answer": "Thomson's gazelle",
+   "tier": 3
+  },
+  {
+   "answer": "Dhole",
+   "tier": 3
+  },
+  {
+   "answer": "African wild dog",
+   "tier": 3,
+   "aliases": [
+    "Painted dog",
+    "Painted wolf"
+   ]
+  },
+  {
+   "answer": "Clouded leopard",
+   "tier": 3
+  },
+  {
+   "answer": "Fishing cat",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard cat",
+   "tier": 3
+  },
+  {
+   "answer": "Marbled cat",
+   "tier": 3
+  },
+  {
+   "answer": "Banded rail",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted dove",
+   "tier": 3,
+   "aliases": [
+    "Spotted turtle dove"
+   ]
+  },
+  {
+   "answer": "Diamond firetail",
+   "tier": 3
+  },
+  {
+   "answer": "Striated heron",
+   "tier": 3
+  },
+  {
+   "answer": "Painted button-quail",
+   "tier": 3
+  },
+  {
+   "answer": "Ornate burrowing frog",
+   "tier": 3
+  },
+  {
+   "answer": "Corroboree frog",
+   "tier": 3,
+   "aliases": [
+    "Southern corroboree frog"
+   ]
+  },
+  {
+   "answer": "Striped marsh frog",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted grass frog",
+   "tier": 3
+  },
+  {
+   "answer": "Harlequin shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Mandarin fish",
+   "tier": 3
+  },
+  {
+   "answer": "Sergeant major",
+   "tier": 3,
+   "aliases": [
+    "Sergeant major fish"
+   ]
+  },
+  {
+   "answer": "Convict cichlid",
+   "tier": 3
+  },
+  {
+   "answer": "Banded coral shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted cuscus",
+   "tier": 3
+  },
+  {
+   "answer": "Red panda",
+   "tier": 3
+  },
+  {
+   "answer": "Malayan tapir",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra mussel",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra snail",
+   "tier": 3
+  },
+  {
+   "answer": "Gila monster",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Diamondback terrapin",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger salamander",
+   "tier": 3
+  },
+  {
+   "answer": "Hellbender",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger cowrie",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard slug",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger snail",
+   "tier": 3
+  },
+  {
+   "answer": "Nudibranch",
+   "tier": 3,
+   "aliases": [
+    "Sea slug"
+   ]
+  },
+  {
+   "answer": "Quagga",
+   "tier": 6,
+   "lore": "A kind of zebra from South Africa with stripes only on its front half, the back plain brown. The last one died in a Dutch zoo in 1883."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Polar bear",
+    "Crow",
+    "Hippo",
+    "Rhino"
+   ],
+   "reason": "Usually one plain colour, no stripes or spots."
+  }
+ ],
+ "section": "Starters"
+}

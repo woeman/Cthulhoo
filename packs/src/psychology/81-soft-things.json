@@ -1,0 +1,781 @@
+{
+ "id": "psychology-soft-things",
+ "text": "Name something that is soft.",
+ "category": "misc",
+ "flavor": "A pillow, a kitten, a cloud. Soft things are rare down here, where even the mud has teeth.",
+ "rules": "Anything soft to touch, squish or snuggle, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Pillows",
+    "Pilow",
+    "Cushion",
+    "Cushions",
+    "Pillowcase"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Teddies",
+    "Teddy bears",
+    "Tedy bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blanket",
+   "aliases": [
+    "Blankets",
+    "Blankie",
+    "Doona",
+    "Duvet",
+    "Quilt",
+    "Comforter",
+    "Throw rug",
+    "Rug",
+    "Blankit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Cats",
+    "Kitten",
+    "Kittens",
+    "Kitty",
+    "Kitty cat",
+    "Fur",
+    "Cat fur"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Beds",
+    "Mattress",
+    "Matress",
+    "Bunk bed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cotton wool",
+   "aliases": [
+    "Cotton balls",
+    "Cotton ball",
+    "Cotton",
+    "Cotton buds",
+    "Cotton candy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Feather",
+   "aliases": [
+    "Feathers",
+    "Fether",
+    "Down",
+    "Feather duvet",
+    "Feather pillow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marshmallow",
+   "aliases": [
+    "Marshmallows",
+    "Marshmellow",
+    "Marshmellows",
+    "Mallow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cloud",
+   "aliases": [
+    "Clouds",
+    "Fluffy cloud"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soft toy",
+   "aliases": [
+    "Soft toys",
+    "Plush",
+    "Plushie",
+    "Plushies",
+    "Stuffed animal",
+    "Stuffed animals",
+    "Stuffed toy",
+    "Squishmallow",
+    "Squishmallows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puppy",
+   "aliases": [
+    "Puppies",
+    "Dog",
+    "Dogs",
+    "Fluffy dog",
+    "Puppy fur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bunny",
+   "aliases": [
+    "Bunnies",
+    "Rabbit",
+    "Rabbits",
+    "Bunny rabbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Lamb",
+    "Wool",
+    "Lambswool",
+    "Fleece",
+    "Merino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chick",
+   "aliases": [
+    "Chicks",
+    "Duckling",
+    "Ducklings",
+    "Baby bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Guinea pig",
+    "Mouse",
+    "Chinchilla",
+    "Ferret",
+    "Koala",
+    "Wombat",
+    "Panda",
+    "Alpaca",
+    "Llama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slippers",
+   "aliases": [
+    "Slipper",
+    "Ugg boots",
+    "Uggs",
+    "Fluffy slippers",
+    "Socks",
+    "Bed socks",
+    "Fluffy socks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dressing gown",
+   "aliases": [
+    "Bathrobe",
+    "Robe",
+    "Pyjamas",
+    "Pajamas",
+    "PJs",
+    "Onesie",
+    "Onesies",
+    "Trackies",
+    "Tracksuit",
+    "Hoodie",
+    "Jumper",
+    "Sweater",
+    "Cardigan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Towels",
+    "Bath towel",
+    "Fluffy towel",
+    "Face washer",
+    "Flannel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarf",
+   "aliases": [
+    "Scarves",
+    "Beanie",
+    "Gloves",
+    "Mittens",
+    "Earmuffs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Velvet",
+   "aliases": [
+    "Silk",
+    "Satin",
+    "Fleece blanket",
+    "Faux fur",
+    "Fluffy fabric",
+    "Felt",
+    "Flannelette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Fresh bread",
+    "White bread",
+    "Bread roll",
+    "Brioche",
+    "Croissant",
+    "Crumpet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Sponge cake",
+    "Cupcake",
+    "Muffin",
+    "Pancake",
+    "Pancakes",
+    "Fairy floss",
+    "Fairy bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Soft serve",
+    "Jelly",
+    "Pudding",
+    "Custard",
+    "Mousse",
+    "Whipped cream",
+    "Cream",
+    "Yoghurt",
+    "Yogurt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butter",
+   "aliases": [
+    "Soft butter",
+    "Cream cheese",
+    "Brie",
+    "Camembert",
+    "Soft cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas",
+    "Ripe banana",
+    "Avocado",
+    "Peach",
+    "Mango",
+    "Ripe fruit",
+    "Kiwi fruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tofu",
+   "aliases": [
+    "Mashed potato",
+    "Mash",
+    "Scrambled eggs",
+    "Porridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Play-Doh",
+   "aliases": [
+    "Playdough",
+    "Clay",
+    "Plasticine",
+    "Slime",
+    "Kinetic sand",
+    "Putty",
+    "Silly putty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stress ball",
+   "aliases": [
+    "Squishy",
+    "Squishies",
+    "Squishy toy",
+    "Squeeze ball",
+    "Foam ball",
+    "Nerf ball",
+    "Sponge ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Sponges",
+    "Kitchen sponge",
+    "Bath sponge",
+    "Loofah",
+    "Sea sponge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble",
+   "aliases": [
+    "Bubbles",
+    "Foam",
+    "Bubble bath",
+    "Soap suds",
+    "Suds",
+    "Shaving cream",
+    "Shaving foam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beanbag",
+   "aliases": [
+    "Bean bags",
+    "Couch",
+    "Sofa",
+    "Lounge",
+    "Armchair",
+    "Recliner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpet",
+   "aliases": [
+    "Carpets",
+    "Bath mat",
+    "Fluffy rug",
+    "Shag pile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grass",
+   "aliases": [
+    "Moss",
+    "Lawn",
+    "Fresh grass",
+    "Clover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Beach sand",
+    "Mud",
+    "Snow",
+    "Fresh snow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Baby's skin",
+    "Baby skin",
+    "Baby's cheeks",
+    "Cheeks",
+    "Skin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Soft hair",
+    "Baby hair",
+    "Fluffy hair",
+    "Eyelashes",
+    "Beard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ear",
+   "aliases": [
+    "Ears",
+    "Earlobe",
+    "Lips",
+    "Tummy",
+    "Belly",
+    "Nose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tissue",
+   "aliases": [
+    "Tissues",
+    "Toilet paper",
+    "Toilet roll",
+    "Loo paper",
+    "Kleenex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot water bottle",
+   "aliases": [
+    "Wheat bag",
+    "Heat pack",
+    "Gel pad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping bag",
+   "aliases": [
+    "Sleeping bags",
+    "Swag",
+    "Air mattress",
+    "Lilo",
+    "Yoga mat",
+    "Gym mat",
+    "Crash mat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby blanket",
+   "aliases": [
+    "Swaddle",
+    "Muslin wrap",
+    "Muslin",
+    "Bunny rug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peach fuzz",
+   "aliases": [
+    "Peach skin",
+    "Kiwi fuzz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pom pom",
+   "aliases": [
+    "Pom poms",
+    "Fluffy ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars",
+    "Fuzzy caterpillar",
+    "Bumblebee",
+    "Moth",
+    "Woolly bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Jellyfish",
+    "Slug",
+    "Sea cucumber",
+    "Worms",
+    "Worm",
+    "Snail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dough",
+   "aliases": [
+    "Pizza dough",
+    "Bread dough",
+    "Cookie dough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy",
+   "aliases": [
+    "Fairies",
+    "Fluffy unicorn",
+    "Unicorn toy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sock puppet",
+   "aliases": [
+    "Puppet",
+    "Muppet",
+    "Puppets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elmo",
+   "aliases": [
+    "Snoopy",
+    "Pooh",
+    "Winnie the Pooh",
+    "Paddington",
+    "Care Bears",
+    "Care Bear",
+    "Totoro",
+    "Kirby",
+    "Baby Yoda",
+    "Grogu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dandelion fluff",
+   "aliases": [
+    "Dandelion",
+    "Dandelion seeds",
+    "Thistledown",
+    "Wattle flowers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petals",
+   "aliases": [
+    "Flower petals",
+    "Rose petals",
+    "Flowers",
+    "Rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butter cake",
+   "aliases": [
+    "Lamington",
+    "Lamingtons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cashmere",
+   "tier": 3
+  },
+  {
+   "answer": "Angora",
+   "tier": 3
+  },
+  {
+   "answer": "Mohair",
+   "tier": 3
+  },
+  {
+   "answer": "Alpaca wool",
+   "tier": 3
+  },
+  {
+   "answer": "Chenille",
+   "tier": 3
+  },
+  {
+   "answer": "Vicuña",
+   "tier": 3
+  },
+  {
+   "answer": "Eiderdown",
+   "tier": 3
+  },
+  {
+   "answer": "Goose down",
+   "tier": 3
+  },
+  {
+   "answer": "Duck down",
+   "tier": 3
+  },
+  {
+   "answer": "Kapok",
+   "tier": 3
+  },
+  {
+   "answer": "Memory foam",
+   "tier": 3
+  },
+  {
+   "answer": "Latex mattress",
+   "tier": 3
+  },
+  {
+   "answer": "Mochi",
+   "tier": 3
+  },
+  {
+   "answer": "Marshmallow fluff",
+   "tier": 3,
+   "aliases": [
+    "Fluff"
+   ]
+  },
+  {
+   "answer": "Meringue",
+   "tier": 3
+  },
+  {
+   "answer": "Soufflé",
+   "tier": 3
+  },
+  {
+   "answer": "Panna cotta",
+   "tier": 3
+  },
+  {
+   "answer": "Pavlova",
+   "tier": 3,
+   "aliases": [
+    "Pav"
+   ]
+  },
+  {
+   "answer": "Chinchilla fur",
+   "tier": 3
+  },
+  {
+   "answer": "Sea otter fur",
+   "tier": 3
+  },
+  {
+   "answer": "Snow leopard",
+   "tier": 3
+  },
+  {
+   "answer": "Arctic fox",
+   "tier": 3
+  },
+  {
+   "answer": "Angora rabbit",
+   "tier": 3
+  },
+  {
+   "answer": "Persian cat",
+   "tier": 3
+  },
+  {
+   "answer": "Ragdoll",
+   "tier": 3
+  },
+  {
+   "answer": "Samoyed",
+   "tier": 3
+  },
+  {
+   "answer": "Pomeranian",
+   "tier": 3
+  },
+  {
+   "answer": "Lamb's ear",
+   "tier": 3,
+   "aliases": [
+    "Lambs ears"
+   ]
+  },
+  {
+   "answer": "Cotton plant",
+   "tier": 3,
+   "aliases": [
+    "Cotton boll"
+   ]
+  },
+  {
+   "answer": "Bulrush",
+   "tier": 3,
+   "aliases": [
+    "Cattail"
+   ]
+  },
+  {
+   "answer": "Moss balls",
+   "tier": 3,
+   "aliases": [
+    "Marimo"
+   ]
+  },
+  {
+   "answer": "Soft-boiled egg",
+   "tier": 3
+  },
+  {
+   "answer": "Futon",
+   "tier": 3
+  },
+  {
+   "answer": "Ottoman",
+   "tier": 3
+  },
+  {
+   "answer": "Pouffe",
+   "tier": 3,
+   "aliases": [
+    "Pouf"
+   ]
+  },
+  {
+   "answer": "Qiviut",
+   "tier": 6,
+   "lore": "The soft under-wool of the musk ox, finer than cashmere and about eight times warmer than sheep's wool. The animals shed it every spring."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Brick",
+    "Stone",
+    "Concrete",
+    "Hard",
+    "Metal"
+   ],
+   "reason": "That is hard. Name something soft."
+  }
+ ],
+ "section": "Starters"
+}

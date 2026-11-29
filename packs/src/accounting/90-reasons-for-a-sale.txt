@@ -1,0 +1,35 @@
+id: accounting-reasons-for-a-sale
+text: Name a reason a shop might have a sale.
+flavor: Everything must go, says the sign in the drowned shop. Everything did go. Into the water, all at once.
+rules: Any reason a shop or business commonly cuts its prices for a while.
+section: Concepts
+---
+1 Christmas | Boxing Day | Black Friday | Christmas sale | Boxing Day sales
+1 Closing down | Shop closing | Going out of business | Closing down sale
+1 End of season | New season | Seasons change | Winter sale | Summer sale
+1 Clear old stock | Clearance | Make room for new stock | Too much stock | Old stock | New stock | Last season | Last season's stock | Seasonal | Seasonal sale
+1 Get more customers | Attract customers | Bring people in | More shoppers
+1 Make more money | Sell more | Boost sales | More sales | Profit
+2 Moving | Relocating | Moving shop | Renovation | Renovating
+2 End of financial year | EOFY | Tax time | End of year
+2 Stocktake | Stocktake sale
+2 Competition | Beat competitors | Price war | Match prices
+2 Birthday | Store anniversary | Anniversary sale | Grand opening | Opening sale | Anniversary
+2 Holidays | Easter | Mother's Day | Father's Day | Valentine's Day | Back to school
+2 Damaged goods | Faulty items | Scratch and dent | Ex-display | Seconds | Damaged | Faulty | Faulty goods
+2 Slow sales | Nobody's buying | Not selling | Quiet times | Bad economy
+2 Food going off | Use-by date | Best before | Expiring | Marked down | Out of date | Expired | Expiring
+2 Cash flow | Need money | Pay bills | Debts | Need cash | Need the money
+2 New models | New version | Old models | Last year's model
+2 Loyalty | Members' sale | VIP sale | Reward customers
+2 Online sale | Click Frenzy | Cyber Monday | Amazon Prime Day | Singles' Day
+2 Advertising | Publicity | Marketing | Get noticed
+2 Weather | Too hot | Too cold | Rainy day sale
+2 Midnight madness | Late night shopping | Flash sale
+2 Discontinued | No longer stocked | Line ended
+2 Bulk buy | Buy one get one free | Two for one | Multi-buy
+2 Shop full | Warehouse full | Overstock
+3 Loss leader :: A loss leader is something sold below cost, like cheap milk, to get you into the shop, where you'll buy other things at full price.
+3 Price anchoring | Was and now prices :: Showing a "was" price next to the sale price makes the deal look bigger; it's called price anchoring.
+6 Shop-soiled | Shopworn :: "Shop-soiled" goods are a little marked or faded from being on display, so they're sold cheaply even though they're new.
+x Prices | Discount | Cheap | Sale :: That's the sale. Name a reason for it.

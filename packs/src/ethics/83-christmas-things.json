@@ -1,0 +1,523 @@
+{
+ "id": "ethics-christmas-things",
+ "text": "Name something you think of at Christmas.",
+ "category": "misc",
+ "flavor": "Tinsel, carols and a pudding with a coin in it. In the deep, the stockings are hung by the vents.",
+ "rules": "Anything linked with Christmas: food, decorations, characters, songs, customs or gifts, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Christmas tree",
+   "aliases": [
+    "Tree",
+    "Xmas tree",
+    "Pine tree",
+    "Fir tree",
+    "Chrissy tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Santa",
+   "aliases": [
+    "Santa Claus",
+    "Father Christmas",
+    "St Nick",
+    "Kris Kringle",
+    "Santy",
+    "Santa Clause"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Presents",
+   "aliases": [
+    "Present",
+    "Gifts",
+    "Gift",
+    "Pressies",
+    "Prezzies",
+    "Pressie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Rudolph",
+    "Rudolf",
+    "Rudolph the Red-Nosed Reindeer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stocking",
+   "aliases": [
+    "Stockings",
+    "Christmas stocking",
+    "Santa sack",
+    "Sack"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tinsel",
+   "tier": 1
+  },
+  {
+   "answer": "Baubles",
+   "aliases": [
+    "Bauble",
+    "Ornaments",
+    "Ornament",
+    "Decorations",
+    "Decoration",
+    "Christmas decorations"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lights",
+   "aliases": [
+    "Christmas lights",
+    "Fairy lights",
+    "Light display"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carols",
+   "aliases": [
+    "Carol",
+    "Christmas carols",
+    "Carols by Candlelight",
+    "Christmas songs",
+    "Jingle Bells",
+    "Silent Night"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Roast turkey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ham",
+   "aliases": [
+    "Christmas ham",
+    "Glazed ham"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pudding",
+   "aliases": [
+    "Christmas pudding",
+    "Plum pudding",
+    "Figgy pudding",
+    "Christmas pud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pavlova",
+   "aliases": [
+    "Pav",
+    "Trifle",
+    "Christmas cake",
+    "Fruit cake",
+    "Mince pies",
+    "Mince pie",
+    "Gingerbread",
+    "Gingerbread man",
+    "Gingerbread house",
+    "Candy cane",
+    "Candy canes",
+    "Shortbread",
+    "Panettone",
+    "Yule log",
+    "Stollen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bon bons",
+   "aliases": [
+    "Crackers",
+    "Christmas crackers",
+    "Paper hats",
+    "Paper crown",
+    "Bad jokes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elves",
+   "aliases": [
+    "Elf",
+    "Santa's elves",
+    "Elf on the Shelf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow",
+   "aliases": [
+    "Snowman",
+    "Snowflake",
+    "Snowflakes",
+    "Sleigh",
+    "Sleigh bells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star",
+   "aliases": [
+    "Angel",
+    "Tree topper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wreath",
+   "aliases": [
+    "Holly",
+    "Mistletoe",
+    "Ivy",
+    "Poinsettia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nativity",
+   "aliases": [
+    "Nativity scene",
+    "Manger",
+    "Baby Jesus",
+    "Jesus",
+    "Mary",
+    "Joseph",
+    "Wise men",
+    "Three wise men",
+    "Three kings",
+    "Shepherds",
+    "Star of Bethlehem",
+    "Stable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Church",
+   "aliases": [
+    "Midnight mass",
+    "Christmas service"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prawns",
+   "aliases": [
+    "Seafood",
+    "Prawns on the barbie",
+    "Barbecue",
+    "BBQ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Cricket",
+    "Backyard cricket",
+    "Pool",
+    "Swimming",
+    "Sunburn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Family",
+   "aliases": [
+    "Family lunch",
+    "Christmas lunch",
+    "Christmas dinner",
+    "Feast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing Day",
+   "aliases": [
+    "Boxing Day sales",
+    "Boxing Day Test",
+    "Sydney to Hobart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas Eve",
+   "aliases": [
+    "Christmas Day",
+    "Twelve days of Christmas",
+    "25 December",
+    "25th of December"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Advent calendar",
+   "aliases": [
+    "Advent",
+    "Countdown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrapping paper",
+   "aliases": [
+    "Ribbon",
+    "Bows",
+    "Gift tags",
+    "Sticky tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas card",
+   "aliases": [
+    "Christmas cards",
+    "Cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Pole",
+   "aliases": [
+    "Workshop",
+    "Toy workshop",
+    "Naughty list",
+    "Nice list",
+    "Naughty or nice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimney",
+   "aliases": [
+    "Fireplace",
+    "Milk and cookies",
+    "Carrots for the reindeer",
+    "Biscuits for Santa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grinch",
+   "aliases": [
+    "Scrooge",
+    "Ebenezer Scrooge",
+    "Frosty",
+    "Frosty the Snowman",
+    "Mrs Claus",
+    "Kevin McCallister",
+    "Home Alone",
+    "Elf film",
+    "Love Actually"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eggnog",
+   "aliases": [
+    "Mulled wine",
+    "Champagne",
+    "Bubbly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas jumper",
+   "aliases": [
+    "Ugly sweater",
+    "Christmas sweater",
+    "Santa hat",
+    "Reindeer antlers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Secret Santa",
+   "aliases": [
+    "Kris Kringle swap",
+    "White elephant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holidays",
+   "aliases": [
+    "School holidays",
+    "Summer holidays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shopping",
+   "aliases": [
+    "Christmas shopping",
+    "Shopping centre Santa",
+    "Photos with Santa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas pageant",
+   "aliases": [
+    "Parade",
+    "Christmas parade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cherries",
+   "aliases": [
+    "Mangoes",
+    "Christmas bush",
+    "Christmas beetle",
+    "Christmas beetles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bells",
+   "aliases": [
+    "Candles",
+    "Candle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "Bike",
+    "New bike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merry Christmas",
+   "aliases": [
+    "Happy Christmas",
+    "Feliz Navidad",
+    "Ho ho ho",
+    "Season's greetings",
+    "Happy holidays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanukkah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A winter festival of its own, close in time. The deep celebrates them all."
+    }
+   ]
+  },
+  {
+   "answer": "Kwanzaa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A winter festival of its own, close in time. The deep celebrates them all."
+    }
+   ]
+  },
+  {
+   "answer": "Yule",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A winter festival of its own, close in time. The deep celebrates them all."
+    }
+   ]
+  },
+  {
+   "answer": "Saturnalia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A winter festival of its own, close in time. The deep celebrates them all."
+    }
+   ]
+  },
+  {
+   "answer": "Krampus",
+   "tier": 3
+  },
+  {
+   "answer": "Boxing Day leftovers",
+   "aliases": [
+    "Leftovers",
+    "Turkey sandwich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Island",
+   "tier": 3
+  },
+  {
+   "answer": "Nutcracker",
+   "tier": 3
+  },
+  {
+   "answer": "Myrrh",
+   "aliases": [
+    "Frankincense",
+    "Gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pantomime",
+   "aliases": [
+    "Panto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King's speech",
+   "aliases": [
+    "Queen's speech",
+    "Royal Christmas message"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Befana",
+   "aliases": [
+    "La Befana"
+   ],
+   "tier": 6,
+   "lore": "In Italy an old witch on a broomstick brings sweets to good children on the night before Epiphany, and coal to the rest."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Christmas",
+   "aliases": [
+    "Xmas",
+    "Holiday",
+    "December",
+    "Festive",
+    "Season"
+   ],
+   "reason": "The day itself. What do you think of?"
+  }
+ ],
+ "section": "Foundations"
+}
