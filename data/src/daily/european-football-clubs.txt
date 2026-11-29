@@ -4,19 +4,19 @@ category: sport
 flavor: Ultras, anthems and centuries-old rivalries. The deep remembers when footballs were made of pig's bladder.
 rules: Any football (soccer) club from a European country other than England, by its name or common short name.
 ---
-1 Real Madrid | Real
-1 Barcelona | Barca | Barça | FC Barcelona
-1 Bayern Munich | Bayern | Bayern München | FC Bayern
-1 Juventus | Juve
-1 AC Milan | Milan
-1 Paris Saint-Germain | PSG | Paris SG
-2 Inter Milan | Inter | Internazionale
-2 Celtic
-2 Rangers
-2 Ajax
-2 Borussia Dortmund | Dortmund | BVB
+1 Real Madrid | Real | Real Madrid CF | Los Blancos | Real Madird
+1 Barcelona | Barca | Barça | FC Barcelona | Barcellona | Blaugrana | Barcalona | Barca FC
+1 Bayern Munich | Bayern | Bayern München | FC Bayern | Bayern Muenchen | FC Bayern Munich | FC Bayern München | Bayern Munchin | Bayern Munique
+1 Juventus | Juve | Juventus FC | Juventus Turin | La Vecchia Signora | Juventis
+1 AC Milan | Milan | Milan AC | Rossoneri
+1 Paris Saint-Germain | PSG | Paris SG | Paris St Germain | Paris
+2 Inter Milan | Inter | Internazionale | Inter Milano | FC Internazionale | Internazionale Milano | Nerazzurri
+2 Celtic | Celtic FC | Glasgow Celtic | The Bhoys | Celtic Glasgow
+2 Rangers | Glasgow Rangers | Rangers FC | The Gers
+2 Ajax | Ajax Amsterdam | AFC Ajax
+2 Borussia Dortmund | Dortmund | BVB | Borussia Dortmund FC
 2 Atlético Madrid | Atletico Madrid | Atletico | Atleti
-2 Benfica
+2 Benfica | SL Benfica | Sport Lisboa e Benfica | Benfica Lisbon
 2 Porto | FC Porto
 2 Sporting | Sporting CP | Sporting Lisbon
 2 Napoli
@@ -64,10 +64,10 @@ rules: Any football (soccer) club from a European country other than England, by
 3+ Spartak Moscow | CSKA Moscow | Zenit / Zenit St Petersburg | Lokomotiv Moscow
 3 Steaua Bucharest | FCSB
 3 Ferencváros | Ferencvaros
-3 Sparta Prague | Slavia Prague
+3 Sparta Prague | Slavia Prague | Slavia Praha
 3 Legia Warsaw
 3 Red Bull Salzburg | Salzburg
-3 Rapid Vienna | Austria Vienna
+3 Rapid Vienna | Austria Vienna | Austria Wien
 3+ Basel | Young Boys | FC Zürich | Grasshoppers
 3+ Copenhagen / FC Copenhagen | Brøndby
 3+ Malmö / Malmo | AIK | IFK Göteborg
@@ -93,3 +93,5 @@ rules: Any football (soccer) club from a European country other than England, by
 6 Dukla Prague :: The Czechoslovak army's club, made famous for British fans by a 1986 Half Man Half Biscuit song about wanting its away kit for Christmas.
 x Manchester United | Man United | Liverpool | Arsenal | Chelsea | Manchester City | Tottenham | Spurs | Newcastle | Everton | Aston Villa | West Ham :: An English club. The deep asked for one from anywhere else in Europe.
 x Football | Soccer | Club | Team | Champions League | Europa League | Serie A | La Liga | Bundesliga :: A league or the game. Which club?
+# Widened 29 Nov 2026
+4+ Rapid Bucharest / Rapid București | Dinamo Bucharest / Dinamo București | CFR Cluj | Universitatea Craiova | Viktoria Plzeň / Viktoria Plzen / Plzen | Baník Ostrava / Banik Ostrava | Slovan Bratislava | Spartak Trnava | Wisła Kraków / Wisla Krakow | Lech Poznań / Lech Poznan | Górnik Zabrze / Gornik Zabrze | Raków Częstochowa / Rakow | Ruch Chorzów | Widzew Łódź / Widzew Lodz | Újpest / Ujpest | Honvéd / Honved / Budapest Honvéd | MTK Budapest | Videoton / Fehérvár | Debrecen | Sturm Graz | LASK | Wacker Innsbruck | Vojvodina | Olimpija Ljubljana | Maribor | Rijeka | Osijek | Željezničar / Zeljeznicar | Sarajevo / FK Sarajevo | Zrinjski Mostar | Budućnost | Vardar / Vardar Skopje | Shkëndija | Partizani Tirana | Levski Sofia | CSKA Sofia | Botev Plovdiv | Lokomotiv Plovdiv | APOEL | Omonia / Omonia Nicosia | Anorthosis | AEL Limassol / Apollon Limassol | PAOK | Aris / Aris Thessaloniki | Asteras Tripolis | OFI Crete | Göztepe / Goztepe | Bursaspor | Başakşehir / Basaksehir / Istanbul Basaksehir | Sivasspor | Kayserispor | Konyaspor | Antalyaspor | Dinamo Tbilisi | Torpedo Kutaisi | Pyunik | Ararat Yerevan | Neftçi / Neftchi Baku | Astana / FC Astana | Kairat | BATE Borisov / BATE | Dinamo Minsk | Dnipro | Metalist Kharkiv | Zorya Luhansk | Chornomorets Odesa / Chornomorets | Karpaty Lviv | Vorskla | Rubin Kazan | Krasnodar | Dynamo Moscow | Torpedo Moscow | Rostov | Zimbru Chișinău / Zimbru | Žalgiris / Zalgiris | FK Ventspils | Skonto Riga | Riga FC | Flora Tallinn / Flora | Levadia Tallinn | KuPS | Inter Turku | FC Honka | Djurgården / Djurgarden | Hammarby | Häcken / BK Häcken | Elfsborg | Helsingborg | Norrköping / IFK Norrköping | Brann | Viking / Viking Stavanger | Vålerenga / Valerenga | Lillestrøm / Lillestrom | Tromsø / Tromso | Strømsgodset / Stromsgodset | FC Midtjylland / Midtjylland | Aarhus / AGF | AaB / Aalborg | OB / Odense | Nordsjælland / Nordsjaelland | Silkeborg | Randers | KR Reykjavík / KR | Valur | FH / Hafnarfjörður | Breiðablik / Breidablik | Víkingur / Vikingur Reykjavik | HB Tórshavn / HB Torshavn | KÍ Klaksvík / KI Klaksvik | Cliftonville | Crusaders | Larne | Coleraine | Derry City | St Patrick's Athletic / St Pats | Dundalk | Cork City | Sligo Rovers | The New Saints / TNS | Bala Town | Connah's Quay Nomads | Newport County | Barry Town | Merthyr Town | Kilmarnock | Motherwell | St Mirren | St Johnstone | Ross County | Livingston | Partick Thistle | Queen's Park | Falkirk | Inverness Caledonian Thistle / Inverness CT | Raith Rovers | Dunfermline | Greenock Morton / Morton | Ayr United | Hamilton Academical | Airdrieonians | Clyde | Queen of the South | Stenhousemuir | Cowdenbeath | Forfar Athletic | Arbroath | Montrose | Elgin City | Brechin City | Peterhead | East Fife | Alloa Athletic | Stirling Albion | Albion Rovers | Berwick Rangers | Gretna | F91 Dudelange | Valletta FC | Hibernians FC | Hamrun Spartans | Lincoln Red Imps | Sant Julià | FC Santa Coloma | Tre Penne | Vaduz / FC Vaduz | Lorient | Montpellier | Toulouse | Strasbourg | Metz | Nancy | Auxerre | Sochaux | Guingamp | Caen | Bastia | Ajaccio | Reims / Stade de Reims | Brest / Stade Brestois | Angers | Troyes | Red Star FC / Red Star Paris | Paris FC | Nîmes / Nimes | Grenoble | Valenciennes | Sedan | 1860 Munich / TSV 1860 | Nuremberg / Nürnberg / FC Nürnberg | Kaiserslautern | Hannover 96 / Hannover | Fortuna Düsseldorf / Fortuna Dusseldorf | Bochum / VfL Bochum | Hoffenheim | Augsburg | Darmstadt | Heidenheim | Paderborn | Karlsruhe / Karlsruher SC | Dynamo Dresden | Hansa Rostock | Arminia Bielefeld | Eintracht Braunschweig | MSV Duisburg | Energie Cottbus | Carl Zeiss Jena | 1. FC Magdeburg / Magdeburg | Alemannia Aachen | Rot-Weiss Essen | Holstein Kiel | Greuther Fürth | Jahn Regensburg | Sandhausen | Wehen Wiesbaden | Hellas Verona / Verona | Chievo | Empoli | Sassuolo | Lecce | Salernitana | Spezia | Palermo | Bari | Brescia | Venezia | Como | Monza | Cremonese | Frosinone | Pescara | Perugia | Ternana | Reggina | Catania | Livorno | Siena | Vicenza | Padova | Triestina | Pro Vercelli | Ascoli | Real Valladolid | Alavés / Alaves | Levante | Elche | Cádiz / Cadiz | Granada | Almería / Almeria | Leganés / Leganes | Eibar | Huesca | Tenerife | Sporting Gijón / Sporting Gijon | Real Oviedo | Racing Santander | Real Murcia | Hércules / Hercules | Córdoba / Cordoba | Recreativo Huelva / Recreativo | Numancia | Mirandés | Burgos | Albacete | Xerez | Tarragona / Nàstic | Vitória Guimarães / Vitoria Guimaraes | Vitória Setúbal / Vitoria Setubal | Boavista | Belenenses | Marítimo / Maritimo | Nacional / CD Nacional | Rio Ave | Gil Vicente | Famalicão / Famalicao | Moreirense | Estoril | Arouca | Casa Pia | Académica / Academica | Estrela da Amadora | Farense | Portimonense | Chaves | Heerenveen | Groningen | NEC / NEC Nijmegen | Sparta Rotterdam | Willem II | Roda JC | NAC Breda | Heracles | Go Ahead Eagles | Fortuna Sittard | PEC Zwolle | Excelsior | ADO Den Haag | Cambuur | De Graafschap | FC Den Bosch | Mechelen / KV Mechelen | Royal Antwerp / Antwerp | Union Saint-Gilloise / Union SG | Cercle Brugge | Charleroi | Westerlo | Oostende | Beveren | Lokeren | Lierse | Zulte Waregem | St. Gallen / St Gallen | Lugano | Lausanne | Servette | Sion | Luzern / Lucerne | Thun | Winterthur | Neuchâtel Xamax / Xamax

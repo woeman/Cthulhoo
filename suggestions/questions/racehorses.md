@@ -6,18 +6,18 @@ Rules: Any famous racehorse, thoroughbred or harness, from any era, by its racin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (102 answers)
+## Accepted now (356 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Phar Lap
-- Black Caviar
-- Winx
-- Makybe Diva
-- Seabiscuit
-- Secretariat
+- Phar Lap — Far Lap
+- Black Caviar — Black Caviare
+- Winx — Winks
+- Makybe Diva — Makybie Diva
+- Seabiscuit — Seabisquit
+- Secretariat — Secretariet
 
 ### Tier 2: common (28)
 
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hyperion
 - Ribot
 
-### Tier 4: obscure (25)
+### Tier 4: obscure (279)
 
 - Sea-Bird
 - Dancing Brave
@@ -122,6 +122,260 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blacks A Fake
 - Lazarus
 - Maori's Idol
+- Light Fingers
+- Galilee
+- Gala Supreme
+- Think Big
+- Van Der Hum
+- Gold and Black
+- Hyperno
+- Kingston Rule
+- Let's Elope
+- Just A Dash
+- Gurner's Lane
+- Subzero
+- Rogan Josh
+- Better Loosen Up
+- Bonecrusher
+- Super Impose
+- Rough Habit
+- Sacred Kingdom
+- Fields of Omagh
+- Sky Heights
+- Rubiton
+- Manikato
+- Todman
+- Wenona Girl
+- Tobin Bronze
+- Dulcify
+- Bletchingly
+- Strawberry Road
+- Pierro
+- All Too Hard
+- Atlantic Jewel
+- Dissident
+- Hartnell
+- Pinatubo
+- Anamoe
+- Golden Sixty
+- Romantic Warrior
+- Beauty Generation
+- Able Friend
+- Silent Achiever
+- Sepoy
+- Redkirk Warrior
+- Extreme Choice
+- Shamus Award
+- Pride of Dubai
+- Vow and Declare
+- Incentivise
+- Mr Brightside
+- Via Sistina
+- Pride of Jenni
+- Imperatriz
+- Lunar Flare
+- Kovalica
+- Hayasugi
+- Militarize
+- Ka Ying Rising
+- Bella Nipotina
+- Joliestar
+- Giga Kick
+- I Wish I Win
+- Eremein
+- Classique Legend
+- Yes Yes Yes
+- Buckpasser
+- Kelso
+- Native Dancer
+- Spectacular Bid
+- Swaps
+- Count Fleet
+- Whirlaway
+- Gallant Fox
+- Omaha
+- Sir Barton
+- Assault
+- Exterminator
+- Forego
+- Ruffian
+- Personal Ensign
+- Alydar
+- John Henry
+- Curlin
+- Arrogate
+- California Chrome
+- Ghostzapper
+- Smarty Jones
+- Funny Cide
+- Big Brown
+- Rich Strike
+- Mage
+- Mystik Dan
+- Sovereignty
+- Silky Sullivan
+- Northern Dancer
+- Bold Ruler
+- Nasrullah
+- Sunday Silence
+- Easy Goer
+- Unbridled
+- Go for Gin
+- Lil E. Tee
+- Nyquist
+- Medina Spirit
+- Country House
+- Maximum Security
+- Goldikova
+- Treve
+- Zarkava
+- Dahlia
+- Allez France
+- Danedream
+- Golden Horn
+- Montjeu
+- Sadler's Wells
+- Shirley Heights
+- Bustino
+- Lammtarra
+- Sinndar
+- Dalakhani
+- Wings of Eagles
+- Adayar
+- Desert Crown
+- Auguste Rodin
+- City of Troy
+- Lambourn
+- Kingman
+- Roaring Lion
+- Cracksman
+- Thunder Snow
+- Mishriff
+- Contrail
+- Gentildonna
+- Kitasan Black
+- Gold Ship
+- Oguri Cap
+- Symboli Rudolf
+- Haru Urara
+- Special Week
+- El Condor Pasa
+- Taiki Shuttle
+- Do Deuce
+- Panthalassa
+- Ushba Tesoro
+- Mill House
+- L'Escargot
+- Aldaniti
+- Corbiere
+- Rule The World
+- Many Clouds
+- One For Arthur
+- Minella Times
+- Noble Yeats
+- Corach Rambler
+- I Am Maximus
+- Nick Rockett
+- Mr Frisk
+- Party Politics
+- Earth Summit
+- Bobbyjo
+- Bindaree
+- Monty's Pass
+- Amberleigh House
+- Hedgehunter
+- Numbersixvalverde
+- Silver Birch
+- Comply or Die
+- Mon Mome
+- Don't Push It
+- Ballabriggs
+- Neptune Collonges
+- Auroras Encore
+- Pineau de Re
+- Denman
+- Sprinter Sacre
+- Altior
+- Istabraq
+- Hurricane Fly
+- Faugheen
+- Annie Power
+- Honeysuckle
+- Constitution Hill
+- Galopin des Champs
+- Coneygree
+- Native River
+- Al Boum Photo
+- Minella Indo
+- A Plus Tard
+- Long Run
+- Imperial Call
+- See More Business
+- Florida Pearl
+- Moscow Flyer
+- Kicking King
+- War of Attrition
+- Imperial Commander
+- Cue Card
+- Thistlecrack
+- Sizing John
+- Synchronised
+- Lord Windermere
+- Bobs Worth
+- Don Cossack
+- Niatross
+- Cam Fella
+- Nihilator
+- Smoken Up
+- Christian Cullen
+- Lord Module
+- Westburn Grant
+- Hondo Grattan
+- Gammalite
+- Popular Alm
+- Caduceus
+- Dancer's Hope
+- Captain Sandy
+- Merchant Navy
+- Te Akau Shark
+- Melody Belle
+- Probabeel
+- Sweynesse
+- Horlicks
+- Our Waverley Star
+- Grey Way
+- Ajax
+- Vain
+- Shannon
+- Leilani
+- Troy
+- Grundy
+- Workforce
+- Camelot
+- Authentic
+- Masar
+- Forever Young
+- Silent Witness
+- Hay List
+- Crisp
+- Papillon
+- Kiwi
+- Jeune
+- Brew
+- Mahogany
+- Avantage
+- Danehill
+- Zabeel
+- Sir Tristram
+- Redoute's Choice
+- Fastnet Rock
+- Snitzel
+- I Am Invincible
+- Exceed and Excel
+- Sixties Icon
+- Home Affairs
+- Private Eye
+- Sunlight
 
 ### Tier 6: rare jackpots (1)
 

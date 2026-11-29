@@ -6,75 +6,76 @@ Rules: Any professional wrestler, past or present, by ring name or real name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (139 answers)
+## Accepted now (381 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Hulk Hogan — Hogan | Hulkster | Terry Bollea
-- The Rock — Dwayne Johnson | Rocky Maivia
-- John Cena — Cena
-- Stone Cold Steve Austin — Stone Cold | Steve Austin
-- The Undertaker — Taker | Mark Calaway
-- Randy Savage — Macho Man | Macho Man Randy Savage
-- André the Giant — Andre
+- Hulk Hogan — Hogan | Hulkster | Terry Bollea | Hulk | Hollywood Hogan | Hollywood Hulk Hogan | Hulkamania
+- The Rock — Dwayne Johnson | Rocky Maivia | Dwayne The Rock Johnson | The People's Champion
+- John Cena — Cena | Jon Cena | You can't see me
+- Stone Cold Steve Austin — Stone Cold | Steve Austin | Stone Cold Steve | Austin 3:16
+- The Undertaker — Taker | Mark Calaway | The Deadman
+- Randy Savage — Macho Man | Macho Man Randy Savage | Macho Man Savage | Randy Macho Man Savage
+- André the Giant — Andre | Andre Roussimoff | The Eighth Wonder of the World
 
-### Tier 2: common (30)
+### Tier 2: common (31)
 
-- Ric Flair — Nature Boy | Flair
-- Triple H — HHH | Hunter Hearst Helmsley | Paul Levesque
-- Shawn Michaels — HBK | Heartbreak Kid
-- Bret Hart — Bret the Hitman Hart | The Hitman
+- Ric Flair — Nature Boy | Flair | Rick Flair | Naitch
+- Triple H — HHH | Hunter Hearst Helmsley | Paul Levesque | Hunter | The Game | Trips
+- Shawn Michaels — HBK | Heartbreak Kid | Mr WrestleMania | The Showstopper
+- Bret Hart — Bret the Hitman Hart | The Hitman | Bret Hitman Hart | Brett Hart
 - The Ultimate Warrior — Warrior
-- Rey Mysterio — Rey Mysterio Jr | Mysterio
-- Kane
-- Mick Foley — Mankind | Cactus Jack | Dude Love
+- Rey Mysterio — Rey Mysterio Jr | Mysterio | Rey Misterio | Ray Mysterio
+- Kane — Big Red Machine | Glenn Jacobs
+- Mick Foley — Mankind | Cactus Jack | Dude Love | Foley | Mrs Foley's baby boy
 - Batista — Dave Bautista
-- Brock Lesnar — Lesnar
-- Roman Reigns — Reigns
-- Randy Orton — Orton
-- Edge — Adam Copeland
-- Chris Jericho — Y2J | Jericho
-- Eddie Guerrero — Eddie
-- Kurt Angle
-- Goldberg — Bill Goldberg
-- Sting
-- Big Show — Paul Wight
-- The Iron Sheik
+- Brock Lesnar — Lesnar | The Beast Incarnate | The Beast
+- Roman Reigns — Reigns | The Tribal Chief | Head of the Table
+- Randy Orton — Orton | The Viper | Legend Killer
+- Edge — Adam Copeland | The Rated R Superstar
+- Chris Jericho — Y2J | Jericho | Le Champion | Lionheart
+- Eddie Guerrero — Eddie | Latino Heat | Eddie Guerero
+- Kurt Angle — Olympic hero
+- Goldberg — Bill Goldberg | Da Man
+- Sting — The Stinger | Steve Borden
+- Big Show — Paul Wight | The Giant
+- The Iron Sheik — Sheik
 - Jake the Snake Roberts — Jake Roberts | Jake the Snake
-- Rowdy Roddy Piper — Roddy Piper
+- Rowdy Roddy Piper — Roddy Piper | Hot Rod
 - Mr. T
-- CM Punk — Punk
-- Daniel Bryan — Bryan Danielson
-- Seth Rollins — Rollins
-- Dean Ambrose — Jon Moxley | Moxley
-- Bray Wyatt — The Fiend
-- Becky Lynch — The Man
-- Charlotte Flair — Charlotte
+- CM Punk — Punk | Phil Brooks | The Best in the World
+- Daniel Bryan — Bryan Danielson | Bryan | Yes Man | American Dragon
+- Seth Rollins — Rollins | Seth Freakin Rollins | Tyler Black
+- Dean Ambrose — Jon Moxley | Moxley | Lunatic Fringe
+- Bray Wyatt — The Fiend | Windham Rotunda | Husky Harris
+- Becky Lynch — The Man | Becky | Big Time Becks
+- Charlotte Flair — Charlotte | The Queen
+- Donald Trump — Trump
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (282)
 
-- Ronda Rousey — Rousey
-- Trish Stratus
-- Lita
-- Chyna
-- Sasha Banks — Mercedes Moné
-- Bianca Belair
-- Rhea Ripley
+- Ronda Rousey — Rousey | Rowdy Ronda
+- Trish Stratus — Trish
+- Lita — Amy Dumas
+- Chyna — Joanie Laurer | Ninth Wonder of the World
+- Sasha Banks — Mercedes Moné | The Boss
+- Bianca Belair — The EST
+- Rhea Ripley — Mami | Rhea
 - Asuka
 - Bayley
 - Alexa Bliss
 - Liv Morgan
-- Cody Rhodes
-- Dusty Rhodes
-- Goldust
-- AJ Styles
-- Kevin Owens
-- Sami Zayn
-- Finn Bálor
-- Drew McIntyre
-- Gunther
+- Cody Rhodes — American Nightmare | Stardust
+- Dusty Rhodes — The American Dream
+- Goldust — Dustin Rhodes
+- AJ Styles — The Phenomenal One
+- Kevin Owens — KO
+- Sami Zayn — El Generico
+- Finn Bálor — Prince Devitt | The Demon
+- Drew McIntyre — The Scottish Warrior
+- Gunther — Walter | Ring General
 - Jey Uso
 - Jimmy Uso
 - The Usos
@@ -84,29 +85,261 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bad Bunny
 - The British Bulldog — Davey Boy Smith
 - Dynamite Kid
-- Kenny Omega
-- Kazuchika Okada — Okada
-- Hiroshi Tanahashi
-- Big Daddy
-- Giant Haystacks
+- Kenny Omega — The Cleaner
+- Kazuchika Okada — Okada | Rainmaker
+- Hiroshi Tanahashi — Ace
+- Big Daddy — Shirley Crabtree
+- Giant Haystacks — Martin Ruane
 - Mr. Perfect — Curt Hennig
 - Razor Ramon — Scott Hall
-- Diesel — Kevin Nash
-- Booker T
-- Junkyard Dog
+- Diesel — Kevin Nash | Big Daddy Cool
+- Booker T — King Booker
+- Junkyard Dog — JYD
 - Ted DiBiase — Million Dollar Man
 - Yokozuna
-- Vader
+- Vader — Big Van Vader
 - Bam Bam Bigelow
 - Jerry Lawler — The King | Jerry the King Lawler
 - The Hardy Boyz — Hardys
 - Jeff Hardy
-- Matt Hardy
-- The Dudley Boyz
-- Bubba Ray Dudley
+- Matt Hardy — Broken Matt
+- The Dudley Boyz — Dudleys
+- Bubba Ray Dudley — Bully Ray
 - D-Von Dudley
+- Iyo Sky — Io Shirai
+- Bron Breakker
+- Jade Cargill
+- Tiffany Stratton
+- Nia Jax
+- Naomi
+- Natalya — Nattie
+- Nikki Bella — Brie Bella | The Bella Twins | Bellas
+- Paige — Saraya
+- Carmella
+- Zelina Vega
+- Dakota Kai
+- Candice LeRae
+- Johnny Gargano
+- Tommaso Ciampa
+- Adam Cole
+- Karrion Kross
+- Dominik Mysterio — Dom Mysterio | Dirty Dom
+- Damian Priest — Archer of Infamy
+- LA Knight — Yeah
+- Ilja Dragunov
+- Carmelo Hayes
+- Trick Williams
+- Oba Femi
+- Chad Gable
+- Otis
+- Ludwig Kaiser
+- Grayson Waller
+- Austin Theory
+- The New Day — Kofi Kingston | Kofi | Xavier Woods | Big E
+- The Shield
+- The Bloodline
+- The Judgment Day
+- The Wyatt Family — Wyatt Sicks | Uncle Howdy
+- Erick Rowan
+- Luke Harper — Brodie Lee
+- Big E Langston
+- MJF — Maxwell Jacob Friedman
+- Orange Cassidy
+- Darby Allin
+- Hangman Adam Page — Adam Page | Hangman Page
+- The Young Bucks — Matt Jackson | Nick Jackson
+- Will Ospreay — Ospreay
+- Swerve Strickland — Swerve
+- Toni Storm
+- Mariah May
+- Hikaru Shida
+- Britt Baker
+- Thunder Rosa
+- Kris Statlander
+- Jamie Hayter
+- Eddie Kingston
+- Wardlow
+- Powerhouse Hobbs
+- Ricky Starks
+- Malakai Black — Aleister Black
+- Penta — Penta El Zero Miedo | Pentagon Jr | Penta Zero M
+- Rey Fenix — Fénix
+- Bandido
+- Kenta
+- Shingo Takagi
+- Tetsuya Naito — Naito
+- Minoru Suzuki
+- Zack Sabre Jr — ZSJ
+- Jay White — Switchblade
+- Tama Tonga
+- Hikuleo
+- El Desperado
+- Hiromu Takahashi
+- Kota Ibushi — Ibushi
+- Shinsuke Nakamura — Nakamura | King of Strong Style
+- Keiji Mutoh — The Great Muta
+- Mitsuharu Misawa — Misawa
+- Kenta Kobashi — Kobashi
+- Toshiaki Kawada
+- Akira Taue
+- Jumbo Tsuruta
+- Stan Hansen
+- Terry Funk — Funker
+- Dory Funk Jr
+- Harley Race
+- Lou Thesz
+- Verne Gagne
+- Nick Bockwinkel
+- Peter Maivia — High Chief Peter Maivia
+- Afa and Sika — Wild Samoans
+- Jimmy Snuka — Superfly Jimmy Snuka | Superfly
+- Mr. Fuji
+- Bobby Heenan — The Brain | Weasel
+- Jimmy Hart — Mouth of the South
+- Paul Bearer — Percy Pringle
+- Paul Heyman — Heyman
+- Jim Cornette
+- Miss Elizabeth — Elizabeth
+- Sensational Sherri — Sherri Martel
+- Sunny — Tammy Sytch
+- Sable
+- Torrie Wilson
+- Stacy Keibler
+- Mickie James
+- Beth Phoenix
+- Melina
+- Kelly Kelly
+- Michelle McCool
+- Maryse
+- Eve Torres
+- AJ Lee
+- Kaitlyn
+- Nikki Cross
+- Ember Moon — Athena
+- Shayna Baszler
+- Molly Holly
+- Gail Kim
+- Awesome Kong — Kharma
+- Jazz
+- Victoria — Tara
+- Ivory
+- Wendi Richter — Wendy Richter
+- Alundra Blayze — Madusa
+- Bull Nakano
+- Manami Toyota
+- Chigusa Nagayo
+- Lioness Asuka
+- Scott Steiner — Big Poppa Pump | Rick Steiner | Steiner Brothers | Steiners
+- Lex Luger — Luger
+- Diamond Dallas Page — DDP
+- Rob Van Dam — RVD
+- Sabu
+- Tommy Dreamer
+- Sandman
+- Raven
+- Taz — Tazz
+- Shane Douglas
+- Tajiri
+- Ultimo Dragon
+- Psicosis
+- Juventud Guerrera
+- La Parka
+- Konnan
+- Eddie Gilbert
+- Chavo Guerrero — Chavo
+- Vickie Guerrero
+- Brian Pillman
+- Owen Hart — Owen | The King of Harts
+- Stu Hart — Hart Foundation
+- Jim Neidhart — The Anvil
+- Tyson Kidd
+- Big Boss Man — Boss Man
+- Earthquake
+- Typhoon — Tugboat
+- One Man Gang — Akeem
+- Papa Shango
+- Kamala — Kamala the Ugandan Giant
+- Mabel — Viscera | Big Daddy V
+- Bob Backlund
+- Pedro Morales
+- Superstar Billy Graham — Billy Graham
+- Ivan Koloff
+- Nikolai Volkoff
+- Killer Kowalski
+- Freddie Blassie — Classy Freddie Blassie
+- Gorilla Monsoon — Monsoon
+- Arn Anderson — The Enforcer
+- Tully Blanchard
+- Barry Windham
+- Four Horsemen
+- nWo — New World Order
+- Degeneration X — D-Generation X | DX
+- Evolution
+- The Nation of Domination
+- The Corporation
+- The Ministry of Darkness
+- The Brood
+- Gangrel
+- Edge and Christian
+- APA — Acolytes | Bradshaw | JBL | John Bradshaw Layfield | Faarooq | Ron Simmons | Damn
+- Test
+- Albert — Tensai | A-Train
+- Val Venis
+- Al Snow — Head
+- Too Cool — Scotty 2 Hotty | Grandmaster Sexay
+- Hurricane — Gregory Helms
+- Spike Dudley
+- Funaki — Kaientai
+- Essa Rios
+- Crash Holly — Hardcore Holly
+- Steve Blackman
+- Ken Shamrock — World's Most Dangerous Man
+- Dan Severn
+- Tyson Fury — Fury
+- Mike Tyson
+- Floyd Mayweather — Mayweather
+- Shaquille O'Neal — Shaq
+- Dennis Rodman — Rodman
+- Karl Malone
+- Cyndi Lauper
+- Lawrence Taylor — LT
+- Pete Rose
+- Jay Leno
+- Kevin Federline
+- Snoop Dogg
+- Johnny Knoxville
+- Pat McAfee — McAfee
+- Michael Cole
+- Jim Ross — JR | Good ol' JR
+- Howard Finkel — The Fink
+- Mean Gene — Mean Gene Okerlund | Gene Okerlund
+- Vince Russo
+- Eric Bischoff — Bischoff
+- Tony Khan
+- Nick Khan
+- Jesse Ventura — The Body | Jesse The Body Ventura
+- Nathan Jones — Nathan Jones the Colossus | The Colossus of Boggo Road
+- Indi Hartwell
+- Steph De Lander
+- Buddy Murphy — Buddy Matthews | Murphy
+- Emma — Tenille Dashwood
+- Billie Kay — Jessie McKay | Peyton Royce | Cassie Lee | The IIconics
+- Ron Miller
+- Mark Lewin
+- King Curtis Iaukea — King Curtis
+- Spiros Arion
+- Tiger Jeet Singh
+- Killer Karl Kox
+- Brute Bernard
+- Skull Murphy
+- Mario Milano
+- Larry O'Dea
+- Mr McMahon
+- Shane O'Mac
+- Bruiser Brody — Brody
+- Rocky Johnson — Soulman Rocky Johnson
 
-### Tier 4: obscure (50)
+### Tier 4: obscure (59)
 
 - Rikishi
 - Umaga
@@ -136,7 +369,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dolph Ziggler
 - Zack Ryder
 - MVP
-- Sheamus
 - Wade Barrett — Bad News Barrett
 - William Regal
 - Mark Henry
@@ -158,6 +390,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shane McMahon
 - Vince McMahon
 - Stephanie McMahon
+- Sumo wrestler — Sumo wrestlers | Rikishi sumo
+- Hakuho
+- Akebono
+- Konishiki — The Dump Truck
+- Chiyonofuji
+- Takanohana
+- Asashoryu
+- Olympic wrestler — Greco-Roman | Freestyle wrestler | Dan Gable | Aleksandr Karelin | Karelin | Jordan Burroughs | Buvaisar Saitiev
+- Nacho Libre — Ignacio | Randy the Ram | The Ram | Mickey Rourke | Macho Man Spider-Man | Bonesaw | Bone Saw McGraw | GLOW | Ruth Wilder | Debbie Eagan | Liberty Belle | Zoya the Destroya
+- Sheamus
 
 ### Tier 6: rare jackpots (2)
 

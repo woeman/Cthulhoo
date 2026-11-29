@@ -6,66 +6,308 @@ Rules: Any well-known painting, by its title or the name it is commonly known by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (128 answers)
+## Accepted now (371 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Mona Lisa — La Gioconda | La Joconde
-- The Starry Night
-- The Scream
-- The Last Supper
-- Girl with a Pearl Earring
-- Sunflowers
+- Mona Lisa — La Gioconda | La Joconde | Mona Liza | Gioconda | Joconde | Portrait of Lisa Gherardini
+- The Starry Night — Starry Starry Night | The Starry Night Van Gogh
+- The Scream — Scream by Munch | Munch's Scream | The Cry | Skrik
+- The Last Supper — Il Cenacolo | L'Ultima Cena | Ultima Cena
+- Girl with a Pearl Earring — Girl with the Pearl Earring | Pearl Earring
+- Sunflowers — Van Gogh's Sunflowers | Vase with Fifteen Sunflowers | Twelve Sunflowers
 
-### Tier 2: common (38)
+### Tier 2: common (280)
 
 - The Birth of Venus
-- The Persistence of Memory — Melting clocks
-- The Creation of Adam — Sistine Chapel ceiling | Sistine Chapel
+- The Persistence of Memory — Melting clocks | Soft watches
+- The Creation of Adam — Sistine Chapel ceiling | Sistine Chapel | Creation of Man
 - Guernica
 - The Night Watch
 - American Gothic
 - The Kiss
 - Water Lilies — Nymphéas
-- The Great Wave off Kanagawa — The Great Wave
+- The Great Wave off Kanagawa — The Great Wave | Under the Wave off Kanagawa | Kanagawa wave
 - Las Meninas
-- The Garden of Earthly Delights
+- The Garden of Earthly Delights — Garden of Delights
 - Nighthawks
-- Whistler's Mother — Arrangement in Grey and Black
+- Whistler's Mother — Arrangement in Grey and Black | Arrangement in Grey and Black No. 1 | Portrait of the Artist's Mother
 - Impression, Sunrise
 - The Arnolfini Portrait — Arnolfini Wedding
 - The Son of Man
-- Liberty Leading the People
+- Liberty Leading the People — La Liberté guidant le peuple | Liberty
 - The Raft of the Medusa
 - The School of Athens
 - The Hay Wain
-- The Fighting Temeraire
-- Wanderer above the Sea of Fog
-- Campbell's Soup Cans — Soup Cans
+- The Fighting Temeraire — The Fighting Temeraire tugged to her last berth
+- Wanderer above the Sea of Fog — Wanderer Above the Mists | The Wanderer
+- Campbell's Soup Cans — Soup Cans | Campbell's Soup
 - Marilyn Diptych — Marilyn Monroe
 - Les Demoiselles d'Avignon — Demoiselles d'Avignon
-- A Sunday Afternoon on the Island of La Grande Jatte — A Sunday on La Grande Jatte | La Grande Jatte | Sunday Afternoon
+- A Sunday Afternoon on the Island of La Grande Jatte — A Sunday on La Grande Jatte | La Grande Jatte | Sunday Afternoon | Grande Jatte
 - The Third of May 1808 — The Third of May
 - Saturn Devouring His Son
 - The Ambassadors
 - Café Terrace at Night
 - The Potato Eaters
-- Bedroom in Arles — The Bedroom
+- Bedroom in Arles — The Bedroom | Van Gogh's Bedroom | Vincent's Bedroom in Arles
 - Wheatfield with Crows
 - Self-Portrait with Bandaged Ear
 - Olympia
-- Luncheon on the Grass — Le Déjeuner sur l'herbe | Dejeuner sur l'herbe
+- Luncheon on the Grass — Le Déjeuner sur l'herbe | Dejeuner sur l'herbe | Picnic on the grass
 - A Bar at the Folies-Bergère
 - Dance at Le Moulin de la Galette — Bal du moulin de la Galette
+- Saint Jerome — St Jerome in the Wilderness
+- Annunciation
+- Adoration of the Magi
+- Baptism of Christ
+- Vitruvian Man
+- La Belle Ferronnière
+- Madonna of the Rocks
+- Madonna of the Yarnwinder
+- The Virgin and Child with Saint Anne — Virgin and Child with St Anne
+- Portrait of a Musician
+- Leda and the Swan
+- The Sistine Chapel Last Judgment — The Last Judgment | Last Judgement
+- Doni Tondo — Holy Family
+- The Entombment
+- Transfiguration
+- The Marriage of the Virgin
+- La Fornarina
+- Portrait of Baldassare Castiglione
+- Madonna of the Meadow
+- Madonna della Seggiola
+- Galatea — The Triumph of Galatea
+- Sleeping Venus
+- Venus of Urbino
+- Bacchus and Ariadne
+- Assumption of the Virgin — Assunta
+- Sacred and Profane Love
+- Pesaro Madonna
+- Tempest — La Tempesta
+- Feast in the House of Levi
+- The Wedding at Cana
+- Paradise — Il Paradiso
+- The Origin of the Milky Way
+- The Flagellation — Flagellation of Christ
+- Brera Madonna
+- The Dead Christ — Lamentation over the Dead Christ
+- Camera degli Sposi
+- Battle of San Romano
+- Saint George and the Dragon — St George and the Dragon
+- Allegory of Good and Bad Government
+- Maestà
+- Ognissanti Madonna
+- Scrovegni Chapel
+- Kiss of Judas
+- Adoration of the Lamb — Ghent Altarpiece
+- Descent from the Cross
+- Portrait of a Man in a Red Turban — Man in a Red Turban
+- The Madonna of Chancellor Rolin
+- Seven Deadly Sins and the Four Last Things
+- The Haywain Triptych
+- The Ship of Fools
+- Temptation of St Anthony
+- The Hay Harvest — The Harvesters
+- Children's Games
+- The Fight Between Carnival and Lent
+- Landscape with the Fall of Icarus — Fall of Icarus
+- The Triumph of Death
+- Dulle Griet — Mad Meg
+- The Peasant Wedding
+- The Peasant Dance
+- The Blind Leading the Blind
+- Melencolia I — Melancholia
+- Young Hare — Hare
+- Praying Hands
+- Rhinoceros — Dürer's Rhinoceros
+- Isenheim Altarpiece
+- Portrait of Henry VIII
+- The Body of the Dead Christ in the Tomb
+- The Conversion of Saint Paul — Conversion on the Way to Damascus
+- Supper at Emmaus
+- Boy Bitten by a Lizard
+- Basket of Fruit
+- The Cardsharps
+- The Fortune Teller
+- Judith Beheading Holofernes
+- David with the Head of Goliath
+- The Entombment of Christ
+- Death of the Virgin
+- Narcissus
+- Amor Vincit Omnia — Victorious Cupid
+- The Lute Player
+- Susanna and the Elders
+- Self-Portrait as the Allegory of Painting
+- Ecstasy of Saint Teresa
+- The Judgement of Paris — Judgment of Paris
+- The Three Graces
+- Massacre of the Innocents
+- The Elevation of the Cross
+- Garden of Love
+- Samson and Delilah
+- Charles I at the Hunt
+- Equestrian Portrait of Charles I
+- Las Hilanderas — The Spinners
+- The Surrender of Breda
+- Portrait of Innocent X — Pope Innocent X
+- Rokeby Venus — The Toilet of Venus
+- Old Woman Frying Eggs
+- The Waterseller of Seville
+- Christ Crucified
+- The Return of the Prodigal Son
+- Belshazzar's Feast
+- The Storm on the Sea of Galilee
+- Danaë
+- The Syndics of the Drapers' Guild — The Syndics
+- Self-Portrait with Beret
+- Aristotle with a Bust of Homer
+- The Polish Rider
+- Bathsheba at Her Bath
+- The Goldfinch
+- The Little Street
+- Woman Reading a Letter — Girl Reading a Letter at an Open Window
+- The Art of Painting — The Allegory of Painting
+- The Astronomer
+- The Geographer
+- Woman Holding a Balance
+- The Procuress
+- The Music Lesson
+- The Concert
+- Officer and Laughing Girl
+- The Love Letter
+- Mistress and Maid
+- Girl with a Red Hat
+- The Glass of Wine
+- Woman with a Pearl Necklace
+- The Courtyard of a House in Delft
+- The Avenue at Middelharnis
+- The Jolly Drinker
+- The Merry Family
+- Still Life with Gilt Goblet
+- The Embarkation for Cythera — Pilgrimage to Cythera
+- Pierrot — Gilles
+- The Bolt
+- The Reader — Young Girl Reading
+- Madame de Pompadour
+- Mrs Siddons
+- The Morning Walk
+- The Age of Innocence
+- A Rake's Progress
+- Marriage A-la-Mode
+- Gin Lane
+- Whistlejacket
+- A Philosopher Lecturing on the Orrery — The Orrery
+- An Experiment on a Bird in the Air Pump
+- The Blue Rigi
+- Ulysses Deriding Polyphemus
+- Norham Castle, Sunrise
+- Flatford Mill
+- Salisbury Cathedral from the Bishop's Grounds
+- The White Horse
+- Dedham Vale
+- Wivenhoe Park
+- The Lock
+- Ancient of Days
+- The Great Red Dragon — The Great Red Dragon paintings
+- Newton
+- The Ghost of a Flea
+- Pity
+- Oath of the Horatii
+- The Coronation of Napoleon
+- Madame Récamier
+- The Intervention of the Sabine Women
+- Grande Odalisque — La Grande Odalisque
+- The Turkish Bath
+- Napoleon on his Imperial Throne
+- The Valpinçon Bather
+- The Death of Sardanapalus
+- Women of Algiers
+- Massacre at Chios
+- The Barque of Dante
+- The Monk by the Sea
+- Chalk Cliffs on Rügen
+- The Abbey in the Oakwood
+- Two Men Contemplating the Moon
+- The Sea of Ice
+- Moonrise over the Sea
+- The Death of Chatterton
+- Work
+- The Last of England
+- The Awakening Conscience
+- The Scapegoat
+- Isabella and the Pot of Basil
+- The Shadow of Death
+- Mariana
+- The Vale of Rest
+- Autumn Leaves
+- Bubbles
+- The Boyhood of Raleigh
+- Lady Godiva
+- Hylas and the Nymphs
+- Echo and Narcissus
+- La Belle Dame sans Merci
+- The Magic Circle
+- Lamia
+- Saint Eulalia
+- Miranda – The Tempest
+- The Soul of the Rose
+- The Roses of Heliogabalus
+- The Golden Stairs
+- King Cophetua and the Beggar Maid
+- The Briar Rose
+- The Mirror of Venus
+- Love Among the Ruins
+- Hope
+- Pygmalion and Galatea
+- Nymphs and Satyr
+- The Oath of the Tennis Court
+- Christ's Entry into Brussels — Christ's Entry into Brussels in 1889
+- The Intrigue
+- Pierrot Lunaire
+- The Large Blue Horses — Blue Horses
+- The Tower of Blue Horses
+- Fate of the Animals
+- Yellow Cow
+- The Blue Rider — Der Blaue Reiter
+- Composition VII
+- Yellow-Red-Blue
+- Several Circles
+- On White II
+- Improvisation 31
+- Swinging
+- The Lady with the Lapdog
+- Death and Life
+- The Tree of Life
+- Judith and the Head of Holofernes — Judith I
+- The Beethoven Frieze
+- Hope II
+- The Virgin
+- Water Serpents
+- Portrait of Emilie Flöge
+- Fritza Riedler
+- The Embrace
+- Self-Portrait with Physalis
+- Death and the Maiden
+- The Bride of the Wind
+- Madonna
+- The Sick Child
+- Anxiety
+- Vampire
+- Melancholy
+- The Dance of Life
+- Puberty
+- Jealousy
+- The Girls on the Bridge
 
-### Tier 3: known to fans (83)
+### Tier 3: known to fans (84)
 
 - Luncheon of the Boating Party
 - The Card Players
 - Christina's World
-- The Treachery of Images — Ceci n'est pas une pipe | This is not a pipe
+- The Treachery of Images — Ceci n'est pas une pipe | This is not a pipe | The pipe
 - The Gleaners
 - The Angelus
 - Ophelia
@@ -80,14 +322,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Napoleon Crossing the Alps
 - The Death of Marat
 - Washington Crossing the Delaware
-- Composition with Red, Blue and Yellow
+- Composition with Red, Blue and Yellow — Mondrian composition | Composition II in Red, Blue, and Yellow
 - No. 5, 1948 — Number 5
 - Blue Poles
-- Portrait of Adele Bloch-Bauer I — Adele Bloch-Bauer | Woman in Gold
+- Portrait of Adele Bloch-Bauer I — Adele Bloch-Bauer | Woman in Gold | Lady in Gold
 - The Two Fridas
 - Self-Portrait with Thorn Necklace and Hummingbird
 - Whaam!
-- Dogs Playing Poker — A Friend in Need
+- Dogs Playing Poker — A Friend in Need | Dogs playing cards | Poker dogs
 - Salvator Mundi
 - The Laughing Cavalier
 - Flaming June
@@ -100,7 +342,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Pioneer
 - Ned Kelly — Kelly series
 - Down on His Luck
-- The Bathers — Bathers at Asnières | The Large Bathers
+- The Bathers — Bathers at Asnières | The Large Bathers | Les Grandes Baigneuses
 - Rain, Steam and Speed
 - Snow Storm — Hannibal Crossing the Alps | The Slave Ship
 - The Isle of the Dead
@@ -128,7 +370,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ginevra de' Benci
 - The Virgin of the Rocks
 - Sistine Madonna
-- The Anatomy Lesson of Dr. Nicolaes Tulp — The Anatomy Lesson
+- The Anatomy Lesson of Dr. Nicolaes Tulp — The Anatomy Lesson | Anatomy Lesson of Dr Tulp | Dr Tulp
 - The Jewish Bride
 - Self-Portrait with Two Circles
 - The Lacemaker
@@ -138,13 +380,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beata Beatrix
 - Proserpine
 - The Sleep of Reason Produces Monsters
-- The Clothed Maja — The Nude Maja | La Maja
+- The Clothed Maja — The Nude Maja | La Maja | La maja desnuda | La maja vestida | Naked Maja
 - The Execution of Lady Jane Grey
 - Portrait of Madame X — Madame X
 - Carnation, Lily, Lily, Rose
 - Gassed
 - Shot Marilyns — Shot Sage Blue Marilyn
 - Interchange
+- Starry Night over the Rhône
 
 ### Tier 6: rare jackpots (1)
 

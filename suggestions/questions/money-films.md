@@ -6,14 +6,14 @@ Rules: Any film, drama or documentary, whose story turns on money, markets, busi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (146 answers)
+## Accepted now (210 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
 - The Wolf of Wall Street
-- Wall Street — Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko
+- Wall Street — Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko | Wall Street 2
 - The Big Short
 - The Social Network
 - Margin Call
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (32)
 
 - Moneyball
-- Glengarry Glen Ross — Glengarry
+- Glengarry Glen Ross — Glengarry | Glengary Glen Ross
 - Boiler Room
 - Too Big to Fail
 - Inside Job
@@ -59,12 +59,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sabrina
 - Citizen Kane
 - There Will Be Blood
-- The Godfather
+- The Godfather — The Godfather Part II
 - Scarface
 - Succession
 - Parasite
 - Squid Game
-- Charlie and the Chocolate Factory — Willy Wonka and the Chocolate Factory | Wonka
+- Charlie and the Chocolate Factory — Willy Wonka and the Chocolate Factory | Wonka | Willy Wonka
 - It's a Wonderful Life — Bailey Building and Loan
 - Mary Poppins
 - A Christmas Carol — Scrooge | The Muppet Christmas Carol
@@ -156,12 +156,79 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Menu
 - Saltburn
 - Blue Jasmine
-- The Great Gatsby
+- The Great Gatsby — Gatsby
 - Pretty Woman
 - Coming to America
 - Arthur
 - Crazy Rich Asians
 - Clueless
+
+### Tier 4: obscure (64)
+
+- Floored
+- The China Hustle
+- Betting on Zero
+- Inside Man
+- The Bank Job
+- The Italian Job
+- Hell or High Water
+- A Simple Plan
+- Shallow Grave
+- Lock, Stock and Two Smoking Barrels — Lock Stock
+- Snatch
+- Layer Cake
+- Blow
+- American Gangster
+- Casino
+- Goodfellas
+- The Laundromat
+- The Big Kahuna
+- Tin Men
+- Blank Check
+- Fun with Dick and Jane
+- Tower Heist
+- Ruthless People
+- Dirty Rotten Scoundrels
+- Matchstick Men
+- The Sting
+- Paper Moon
+- The Producers
+- The Thomas Crown Affair
+- How to Steal a Million
+- Rififi
+- The Banker
+- The Company Men
+- In Good Company
+- Disclosure
+- Nine to Five
+- The Secret of My Success
+- A Face in the Crowd
+- The Fountainhead
+- Giant
+- Chinatown
+- The Treasure of the Sierra Madre
+- Money Train
+- Wrath of Man
+- Easy Money — Snabba Cash
+- 99 Homes
+- The Beanie Bubble
+- Ford v Ferrari — Le Mans '66
+- Big Eyes
+- House of Gucci
+- Confessions of a Shopaholic
+- Eat the Rich: The GameStop Saga
+- Trust No One: The Hunt for the Crypto King
+- Fyre Fraud
+- Bad Vegan
+- The Tinder Swindler
+- Downfall: The Case Against Boeing
+- American Made
+- War Dogs
+- Lord of War
+- Blood Diamond
+- Syriana
+- Wall Street Warriors
+- Cash McCall
 
 ### Tier 6: rare jackpots (2)
 

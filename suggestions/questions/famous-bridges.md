@@ -6,7 +6,7 @@ Rules: Any notable bridge in the world, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (99 answers)
+## Accepted now (361 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Golden Gate Bridge — Golden Gate
 - Sydney Harbour Bridge — Harbour Bridge | The Coathanger | Sydney Harbor Bridge
-- Tower Bridge
+- Tower Bridge — London Tower Bridge
 - Brooklyn Bridge
 - London Bridge
 
@@ -26,22 +26,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Charles Bridge — Karlův most
 - Forth Bridge — Forth Rail Bridge | Forth Road Bridge | Queensferry Crossing
 - Pont Neuf
-- Story Bridge
+- Story Bridge — Brisbane Story Bridge
 - West Gate Bridge
 - Bolte Bridge
 - Anzac Bridge
 - Tasman Bridge
 - Auckland Harbour Bridge
-- Millau Viaduct — Millau
-- Øresund Bridge — The Bridge
-- Akashi Kaikyō Bridge — Akashi Bridge
+- Millau Viaduct — Millau | Viaduc de Millau
+- Øresund Bridge — The Bridge | Øresundsbron
+- Akashi Kaikyō Bridge — Akashi Bridge | Pearl Bridge
 - Rainbow Bridge
 - Mackinac Bridge
-- Verrazzano-Narrows Bridge — Verrazano Bridge | Verrazzano Bridge
+- Verrazzano-Narrows Bridge — Verrazano Bridge | Verrazzano Bridge | Verrazano-Narrows Bridge
 - George Washington Bridge
 - Manhattan Bridge
 - Williamsburg Bridge
-- Bay Bridge — San Francisco–Oakland Bay Bridge
+- Bay Bridge — San Francisco–Oakland Bay Bridge | Oakland Bay Bridge
 - Chesapeake Bay Bridge
 - Tacoma Narrows Bridge — Galloping Gertie
 - Hoover Dam Bridge
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (61)
 
-- Menai Suspension Bridge — Menai Bridge
+- Menai Suspension Bridge — Menai Bridge | Britannia Bridge
 - Humber Bridge
 - Severn Bridge
 - Millennium Bridge — Wobbly Bridge
@@ -65,16 +65,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pont du Gard
 - Pont Alexandre III
 - Pont des Arts
-- Stari Most — Mostar Bridge
-- Széchenyi Chain Bridge — Chain Bridge | Szechenyi Bridge
+- Stari Most — Mostar Bridge | Old Bridge Mostar
+- Széchenyi Chain Bridge — Chain Bridge | Szechenyi Bridge | Budapest Chain Bridge
 - Galata Bridge
-- Bosphorus Bridge — 15 July Martyrs Bridge
-- Bridge on the River Kwai — River Kwai Bridge | Death Railway Bridge
+- Bosphorus Bridge — 15 July Martyrs Bridge | Bosporus Bridge
+- Bridge on the River Kwai — River Kwai Bridge | Death Railway Bridge | Kwai bridge
 - Helix Bridge
-- Gateshead Millennium Bridge — Tyne Bridge
+- Gateshead Millennium Bridge — Tyne Bridge | Blinking Eye Bridge | Winking Eye Bridge
 - Erasmus Bridge — Erasmusbrug
 - Ponte Sant'Angelo — Sant'Angelo Bridge
-- Khaju Bridge — Si-o-se-pol
+- Khaju Bridge — Si-o-se-pol | Allahverdi Khan Bridge | 33 Arches Bridge
 - Danyang–Kunshan Grand Bridge
 - Hong Kong–Zhuhai–Macau Bridge — HZMB
 - Zhangjiajie Glass Bridge — Glass Bridge
@@ -116,6 +116,271 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hornibrook Bridge
 - Hawkesbury River Bridge
 - Batman Bridge
+
+### Tier 4: obscure (262)
+
+- Sunshine Skyway Bridge — Sunshine Skyway
+- Ambassador Bridge
+- Peace Bridge
+- Thousand Islands Bridge
+- Jacques Cartier Bridge
+- Pont Jacques-Cartier
+- Champlain Bridge
+- Lethbridge Viaduct
+- Queensboro Bridge — 59th Street Bridge
+- Throgs Neck Bridge
+- Bronx–Whitestone Bridge
+- Triborough Bridge — RFK Bridge
+- Bayonne Bridge
+- Goethals Bridge
+- Tappan Zee Bridge — Mario Cuomo Bridge
+- Ben Franklin Bridge — Benjamin Franklin Bridge
+- Walt Whitman Bridge
+- Delaware Memorial Bridge
+- Arlington Memorial Bridge
+- Key Bridge — Francis Scott Key Bridge
+- Natchez Trace Bridge
+- Hernando de Soto Bridge
+- Tunkhannock Viaduct
+- Smithfield Street Bridge
+- Roberto Clemente Bridge
+- Gold Star Bridge
+- Zakim Bridge — Leonard P. Zakim Bunker Hill Memorial Bridge
+- Longfellow Bridge
+- Ravenel Bridge — Arthur Ravenel Jr. Bridge
+- Pennybacker Bridge
+- Congress Avenue Bridge
+- Margaret Hunt Hill Bridge
+- Coronado Bridge — San Diego–Coronado Bridge
+- Bixby Creek Bridge — Bixby Bridge
+- Foresthill Bridge
+- Richmond–San Rafael Bridge
+- San Mateo Bridge
+- Dumbarton Bridge
+- Carquinez Bridge
+- Colorado Street Bridge
+- Vincent Thomas Bridge
+- Sixth Street Viaduct
+- Astoria–Megler Bridge
+- St. Johns Bridge
+- Hawthorne Bridge
+- Steel Bridge
+- Fremont Bridge
+- Tilikum Crossing
+- Deception Pass Bridge
+- Lacey V. Murrow Bridge
+- Evergreen Point Floating Bridge
+- Mike O'Callaghan–Pat Tillman Bridge
+- Navajo Bridge
+- Glen Canyon Bridge
+- Perrine Bridge
+- Big Four Bridge
+- Chain of Rocks Bridge
+- Covered bridges of Madison County — Roseman Bridge
+- Mathematical Bridge
+- Pulteney Bridge
+- Severn Crossing — Second Severn Crossing | Prince of Wales Bridge
+- Transporter Bridge — Middlesbrough Transporter Bridge
+- Newport Transporter Bridge
+- Pontcysyllte Aqueduct
+- Tarr Steps
+- Skye Bridge
+- Tay Bridge — Tay Rail Bridge
+- Kessock Bridge
+- Glenfinnan Viaduct — Harry Potter bridge
+- Ribblehead Viaduct
+- Royal Albert Bridge
+- Hammersmith Bridge
+- Albert Bridge
+- Chelsea Bridge
+- Battersea Bridge
+- Blackfriars Bridge
+- Southwark Bridge
+- Vauxhall Bridge
+- Lambeth Bridge
+- Hungerford Bridge — Golden Jubilee Bridges
+- Putney Bridge
+- Kew Bridge
+- Queen Elizabeth II Bridge — Dartford Crossing
+- Ha'penny Bridge — Ha'penny
+- Samuel Beckett Bridge
+- O'Connell Bridge
+- Carrick-a-Rede Rope Bridge — Carrick-a-Rede
+- Pont d'Avignon — Pont Saint-Bénézet
+- Pont de Normandie
+- Pont de Tancarville
+- Pont Valentré
+- Pont Mirabeau
+- Pont de l'Alma
+- Pont Saint-Michel
+- Pont au Change
+- Passerelle Simone-de-Beauvoir
+- Pont de Bir-Hakeim
+- Pont des Invalides
+- Pont de la Concorde
+- Pont Royal
+- Viaduc de Garabit — Garabit Viaduct
+- Pont de Saint-Nazaire
+- Ponte della Costituzione — Calatrava bridge
+- Ponte dell'Accademia
+- Ponte degli Scalzi
+- Ponte Milvio
+- Ponte Fabricio — Pons Fabricius
+- Ponte Sisto
+- Ponte Rotto
+- Ponte Pietra
+- Ponte Coperto
+- Ponte San Giorgio
+- Puente de Alcántara
+- Puente Romano Córdoba — Roman bridge of Córdoba
+- Puente Nuevo — Ronda bridge
+- Puente de Vizcaya — Vizcaya Bridge
+- Puente del Alamillo — Alamillo Bridge
+- Puente de Triana
+- Ponte Luís I — Dom Luís I Bridge | Luis I Bridge
+- Ponte da Arrábida
+- Ponte Dona Maria Pia
+- Kapellbrücke — Chapel Bridge
+- Spreuerbrücke
+- Krämerbrücke
+- Hohenzollern Bridge — Hohenzollernbrücke
+- Glienicke Bridge — Bridge of Spies
+- Oberbaum Bridge — Oberbaumbrücke
+- Köhlbrand Bridge
+- Old Bridge Heidelberg — Alte Brücke
+- Steinerne Brücke — Stone Bridge Regensburg
+- Fehmarn Sound Bridge
+- Magdeburg Water Bridge
+- Great Belt Bridge — Storebælt Bridge
+- Little Belt Bridge
+- Svinesund Bridge
+- Høga Kusten Bridge — High Coast Bridge
+- Tromsø Bridge
+- Atlantic Ocean Road — Storseisundet Bridge
+- Hålogaland Bridge
+- Russky Bridge
+- Crimean Bridge — Kerch Bridge
+- Palace Bridge — Dvortsovy Bridge
+- Bolshoy Moskvoretsky Bridge
+- Patriarshy Bridge
+- Yavuz Sultan Selim Bridge
+- 1915 Çanakkale Bridge — Canakkale Bridge
+- Fatih Sultan Mehmet Bridge
+- Osman Gazi Bridge
+- King Fahd Causeway
+- Sheikh Zayed Bridge
+- Al Maqta Bridge
+- Dubai Creek Bridge — Al Maktoum Bridge
+- 6th October Bridge
+- Qasr al-Nil Bridge
+- Victoria Falls Bridge
+- Mandela Bridge — Nelson Mandela Bridge
+- Bloukrans Bridge
+- Third Mainland Bridge
+- Lekki–Ikoyi Link Bridge
+- Bandra–Worli Sea Link — Rajiv Gandhi Sea Link
+- Atal Setu — Mumbai Trans Harbour Link
+- Vidyasagar Setu — Second Hooghly Bridge
+- Pamban Bridge
+- Chenab Bridge
+- Bogibeel Bridge
+- Mahatma Gandhi Setu
+- Lakshman Jhula
+- Ram Jhula
+- Padma Bridge
+- Hussaini Hanging Bridge
+- Penang Bridge
+- Sultan Abdul Halim Muadzam Shah Bridge — Penang Second Bridge
+- Langkawi Sky Bridge
+- Henderson Waves
+- Rama VIII Bridge
+- Bhumibol Bridge
+- My Thuan Bridge
+- Dragon Bridge — Cầu Rồng
+- Long Bien Bridge
+- Huc Bridge
+- Japanese Bridge Hoi An — Japanese Covered Bridge
+- Suramadu Bridge
+- Jembatan Ampera — Ampera Bridge
+- San Juanico Bridge
+- Nanpu Bridge
+- Yangpu Bridge
+- Lupu Bridge
+- Donghai Bridge
+- Hangzhou Bay Bridge
+- Jiaozhou Bay Bridge
+- Sutong Bridge
+- Runyang Bridge
+- Jiangyin Bridge
+- Nanjing Yangtze River Bridge
+- Wuhan Yangtze River Bridge
+- Chaotianmen Bridge
+- Lugou Bridge — Marco Polo Bridge
+- Zhaozhou Bridge — Anji Bridge
+- Baodai Bridge
+- Xihoumen Bridge
+- Duge Bridge
+- Beipanjiang Bridge
+- Siduhe Bridge
+- Tsing Ma Bridge
+- Stonecutters Bridge
+- Ting Kau Bridge
+- Kap Shui Mun Bridge
+- Gwangan Bridge — Diamond Bridge
+- Banpo Bridge — Moonlight Rainbow Fountain
+- Incheon Bridge
+- Seohae Bridge
+- Yi Sun-sin Bridge
+- Great Seto Bridge — Seto Ohashi
+- Kurushima-Kaikyō Bridge — Kurushima Bridge
+- Tatara Bridge
+- Eshima Ohashi
+- Nihonbashi
+- Kachidoki Bridge
+- Kiyosu Bridge
+- Togetsukyo Bridge
+- Kazurabashi
+- Saruhashi — Monkey Bridge
+- Tsutenkyo Bridge
+- Megane Bridge Nagasaki — Spectacles Bridge
+- Te Rewa Rewa Bridge
+- Kawarau Bridge — Kawarau Gorge Suspension Bridge
+- Bridge to Nowhere
+- Shakespear Bridge
+- Glebe Island Bridge
+- Spit Bridge
+- Sandridge Bridge
+- Webb Bridge
+- Swan Street Bridge
+- Morell Bridge
+- Seafarers Bridge
+- Evan Walker Bridge
+- Hindmarsh Island Bridge
+- Matagarup Bridge
+- Narrows Bridge Perth — Narrows Bridge
+- Fremantle Traffic Bridge
+- Elizabeth Quay Bridge
+- Sea Cliff Bridge
+- Burdekin Bridge
+- Puente de Boyacá
+- Puente Centenario
+- Bridge of the Americas — Puente de las Américas
+- Puente Baluarte
+- Ponte Hercílio Luz — Hercílio Luz Bridge
+- Ponte Estaiada — Octávio Frias de Oliveira Bridge
+- Ponte JK — Juscelino Kubitschek Bridge
+- Puente Inca — Q'eswachaka
+- Q'eswachaka rope bridge
+- Puente General Rafael Urdaneta
+- Chacao Channel Bridge
+- Sino-Korean Friendship Bridge
+- Bridge of No Return
+- Pegasus Bridge
+- Ludendorff Bridge — Bridge at Remagen
+- Arnhem Bridge — John Frost Bridge
+- Waalbrug
+- Magere Brug — Skinny Bridge
+- Brig of Doon
 
 ### Tier 6: rare jackpots (1)
 

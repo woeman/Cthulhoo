@@ -4,76 +4,76 @@ category: nature
 flavor: Fields of gold and green that feed the world. The deep grows only one crop, and it is not for eating.
 rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 ---
-1 Wheat
-1 Rice
-1 Corn | Maize | Sweetcorn | Sweet corn
-1 Potatoes | Potato | Spuds
-1 Barley
-2 Soybeans | Soy | Soya | Soybean | Soya beans
-2 Sugar cane | Sugarcane | Cane
+1 Wheat | Winter wheat | Spring wheat | Bread wheat
+1 Rice | Paddy | Paddy rice | Rice paddy | Basmati | Jasmine rice
+1 Corn | Maize | Sweetcorn | Sweet corn | Maize corn | Corn on the cob | Field corn | Popcorn
+1 Potatoes | Potato | Spuds | Tater
+1 Barley | Malting barley
+2 Soybeans | Soy | Soya | Soybean | Soya beans | Soja | Edamame
+2 Sugar cane | Sugarcane | Cane | Sugar-cane
 2 Cotton
-2 Oats
-2 Canola | Rapeseed | Oilseed rape
-2 Sorghum
-2 Coffee
-2 Tea
-2 Cocoa | Cacao
+2 Oats | Oat
+2 Canola | Rapeseed | Oilseed rape | Oilseed
+2 Sorghum | Milo | Jowar | Broomcorn
+2 Coffee | Coffee beans | Arabica | Robusta
+2 Tea | Tea leaves | Tea plant
+2 Cocoa | Cacao | Cocoa beans | Cacao beans
 2 Tobacco
 2 Sugar beet | Beet | Beetroot
 2 Tomatoes | Tomato
-2 Grapes | Grapevines | Vines
-2 Apples | Apple
-2 Bananas | Banana
-2 Oranges | Citrus
-2 Carrots | Carrot
-2 Onions | Onion
-2 Peanuts | Groundnuts
-2 Sunflowers | Sunflower
+2 Grapes | Grapevines | Vines | Wine grapes
+2 Apples | Apple | Apple trees
+2 Bananas | Banana | Plantains
+2 Oranges | Citrus | Lemons | Limes | Mandarins | Grapefruit | Citrus fruit
+2 Carrots | Carrot | Carrotts
+2 Onions | Onion | Shallots | Spring onions | Leeks
+2 Peanuts | Groundnuts | Monkey nuts
+2 Sunflowers | Sunflower | Sunflower seeds
 2 Rye
 2 Lettuce
-2 Cabbage
-2 Pumpkin | Pumpkins
+2 Cabbage | Brussels sprouts | Kale
+2 Pumpkin | Pumpkins | Squash | Butternut | Zucchini | Courgette | Marrow
 2 Avocados | Avocado
-2 Almonds | Macadamias | Nuts
-2 Olives | Olive
-2 Chickpeas | Lentils | Peas | Beans | Pulses | Lupins
-2 Hay | Lucerne | Alfalfa | Pasture
-2 Hemp | Cannabis
-2 Flax | Linseed
-3 Millet
+2 Almonds | Macadamias | Nuts | Walnuts | Pecans | Pistachios | Hazelnuts | Cashews | Chestnuts
+2 Olives | Olive | Olive trees
+2 Chickpeas | Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans
+2 Hay | Lucerne | Alfalfa | Pasture | Clover | Silage | Fodder | Ryegrass
+2 Hemp | Cannabis | Industrial hemp
+2 Flax | Linseed | Flaxseed
+3 Millet | Pearl millet | Finger millet
 3 Quinoa
 3 Buckwheat
 3 Triticale
-3 Cassava | Tapioca | Manioc | Yuca
-3 Sweet potato | Sweet potatoes | Kumara | Yam | Yams
+3 Cassava | Tapioca | Manioc | Yuca | Yucca
+3 Sweet potato | Sweet potatoes | Kumara | Yam | Yams | Kumera
 3 Taro
-3 Palm oil | Oil palm
-3 Coconuts | Coconut
-3 Rubber
+3 Palm oil | Oil palm | Palm | Date palm
+3 Coconuts | Coconut | Copra
+3 Rubber | Rubber trees
 3 Jute
 3 Sisal
-3 Hops
+3 Hops | Hop
 3 Saffron
 3 Vanilla
-3 Pepper | Black pepper
-3 Chillies | Chilli | Capsicum
+3 Pepper | Black pepper | Peppercorns
+3 Chillies | Chilli | Capsicum | Chili | Chilies | Chili peppers | Bell peppers | Jalapenos
 3 Garlic
 3 Ginger
 3 Turmeric
 3 Mustard
-3 Sesame
+3 Sesame | Sesame seeds
 3 Safflower
-3 Pineapples | Pineapple
+3 Pineapples | Pineapple | Pinapple
 3 Mangoes | Mango
-3 Strawberries | Berries | Blueberries
-3 Cherries | Plums | Peaches | Apricots | Stone fruit
+3 Strawberries | Berries | Blueberries | Strawberry | Raspberries | Blackberries | Cranberries | Gooseberries | Currants
+3 Cherries | Plums | Peaches | Apricots | Stone fruit | Cherry | Peach | Nectarines
 3 Pears
-3 Watermelon | Melons | Rockmelon
-3 Broccoli | Cauliflower
+3 Watermelon | Melons | Rockmelon | Cantaloupe | Honeydew
+3 Broccoli | Cauliflower | Cauli
 3 Spinach
 3 Celery
 3 Cucumbers | Cucumber
-3 Asparagus
+3 Asparagus | Aspargus
 3~ Mushrooms :: A fungus, not a plant, but farmed all the same. The deep counts it.
 3+~ Tulips | Flowers :: Grown for beauty, not food. The deep accepts the bouquet.
 3 Lavender
@@ -89,3 +89,5 @@ rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 6 Indigo :: A plant farmed for its deep blue dye. In 1700s South Carolina it was second only to rice as an export, grown by enslaved people.
 x Crop | Crops | Farm | Field | Grain | Cereal | Vegetable | Fruit | Food | Plant | Harvest :: Which crop? The deep wants a name.
 x Cattle | Cows | Sheep | Pigs | Chickens | Wool | Milk | Eggs :: From a farm, but an animal or what it gives, not a crop.
+# Widened 29 Nov 2026
+2+ Lychees | Papaya | Pawpaw | Guava | Passionfruit / Passion fruit | Kiwifruit / Kiwi fruit / Kiwi | Figs / Fig | Dates | Pomegranates / Pomegranate | Persimmons | Quinces / Quince | Rhubarb | Radishes / Radish | Turnips / Turnip | Swedes / Swede / Rutabaga | Parsnips / Parsnip | Celeriac | Fennel | Artichokes / Artichoke | Eggplant / Aubergine / Eggplants | Okra | Bok choy / Pak choi | Chinese cabbage / Wombok / Napa cabbage | Silverbeet / Chard / Swiss chard | Rocket / Arugula | Basil | Parsley | Coriander / Cilantro | Mint | Peppermint | Oregano | Thyme | Rosemary | Dill | Cumin | Fenugreek | Cardamom | Cloves | Nutmeg | Cinnamon | Allspice | Star anise / Anise | Poppies / Opium poppy / Poppy | Coca | Khat | Betel / Betel nut / Areca nut | Kava | Yerba mate / Mate | Guarana | Kola nut / Cola nut | Brazil nuts | Wattleseed | Bush tomato | Quandong | Finger lime | Lemon myrtle | Kakadu plum | Breadfruit | Jackfruit | Durian | Rambutan | Mangosteen | Dragon fruit | Starfruit | Custard apple | Feijoa | Boysenberries | Mulberries | Elderberries | Cotton seed / Cottonseed | Sugar palm | Jojoba | Castor / Castor beans / Castor oil plant | Bamboo | Willow | Poplar | Teak | Mahogany | Cork oak / Cork | Ramie | Abaca / Manila hemp | Coir | Kapok | Henna | Woad | Madder | Pyrethrum | Tea tree | Sandalwood | Bluegrass | Switchgrass | Miscanthus | Sugar maple / Maple | Ginseng | Wasabi | Horseradish | Lotus | Water chestnuts | Arrowroot | Sago | Yam bean / Jicama | Vetch | Field beans | Cowpeas / Black-eyed peas | Pigeon peas | Adzuki beans | Lima beans / Butter beans | Pinto beans | Black beans | Microgreens | Wild rice | Amaranth | Chia | Oyster mushrooms | Shiitake | Saltbush

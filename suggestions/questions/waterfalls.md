@@ -6,48 +6,48 @@ Rules: Any named waterfall or falls in the world.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (83 answers)
+## Accepted now (625 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Niagara Falls — Niagara | Horseshoe Falls
-- Victoria Falls — Mosi-oa-Tunya
-- Angel Falls — Kerepakupai Merú | Salto Ángel
+- Niagara Falls — Niagara | Horseshoe Falls | Niagra Falls | Niagra | American Falls | Canadian Falls
+- Victoria Falls — Mosi-oa-Tunya | Vic Falls | The Smoke that Thunders
+- Angel Falls — Kerepakupai Merú | Salto Ángel | Angel's Falls | Parakupá Vená
 
 ### Tier 2: common (28)
 
-- Iguazu Falls — Iguaçu Falls | Iguazu | Iguassu Falls
+- Iguazu Falls — Iguaçu Falls | Iguazu | Iguassu Falls | Iguassu | Cataratas del Iguazú | Foz do Iguaçu
 - Yosemite Falls
-- Jim Jim Falls
+- Jim Jim Falls — Jim Jim
 - Wallaman Falls
 - Wentworth Falls
 - Russell Falls
 - Florence Falls
 - Wangi Falls
-- Mitchell Falls
-- Gullfoss
+- Mitchell Falls — Punamii-Unpuu
+- Gullfoss — Golden Falls | Gulfoss
 - Skógafoss
 - Seljalandsfoss
 - Dettifoss
 - Rhine Falls
-- Plitvice Falls — Plitvice Lakes | Plitvice
+- Plitvice Falls — Plitvice Lakes | Plitvice | Veliki Slap | Plitvička jezera
 - Kaieteur Falls
 - Tugela Falls
-- Sutherland Falls
-- Huka Falls
-- Bridal Veil Falls — Bridalveil Fall
+- Sutherland Falls — Sutherland
+- Huka Falls — Huka
+- Bridal Veil Falls — Bridalveil Fall | Bridal Veil | Bridal Falls
 - Havasu Falls
 - Multnomah Falls
-- Dunn's River Falls
-- Kuang Si Falls
+- Dunn's River Falls — Dunn's River
+- Kuang Si Falls — Kuang Si | Tat Kuang Si
 - Purling Brook Falls
 - Millaa Millaa Falls
 - Barron Falls
 - Horizontal Falls
 
-### Tier 3: known to fans (51)
+### Tier 3: known to fans (593)
 
 - Twin Falls
 - Ellenborough Falls
@@ -66,14 +66,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Khone Falls — Khone Phapheng
 - Erawan Falls
 - Murchison Falls
-- Blue Nile Falls
+- Blue Nile Falls — Tis Issat | Tis Abay
 - Ouzoud Falls
 - Reichenbach Falls
 - Trümmelbach Falls — Trummelbach
 - Staubbach Falls
 - Kjosfossen
 - Vøringsfossen
-- Seven Sisters — De Syv Søstrene
+- Seven Sisters — De Syv Søstrene | Seven Sisters Falls | Syv søstre
 - Aysgarth Falls
 - Swallow Falls
 - Pistyll Rhaeadr
@@ -100,6 +100,548 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - King George Falls
 - Edith Falls
 - Trentham Falls
+- Ramnefjellsfossen
+- Mongefossen
+- Tyssestrengene
+- Langfossen
+- Låtefossen
+- Steinsdalsfossen
+- Skjervsfossen
+- Brudesløret
+- Svartifoss
+- Háifoss
+- Hraunfossar
+- Barnafoss
+- Dynjandi
+- Glymur
+- Öxarárfoss
+- Kirkjufellsfoss
+- Hengifoss
+- Aldeyjarfoss
+- Hafragilsfoss
+- Bruarfoss
+- Gljúfrabúi
+- Kvernufoss
+- Fagrifoss
+- Krimml Waterfalls — Krimml Falls | Krimmler Wasserfälle
+- Gollinger Wasserfall — Golling Falls
+- Triberg Falls — Triberg Waterfalls
+- Gavarnie Falls — Cirque de Gavarnie
+- Cascade du Hérisson — Hérisson
+- Cascata delle Marmore — Marmore Falls
+- Cascate del Mulino — Saturnia
+- Serio Falls — Cascate del Serio
+- Toce Falls
+- Giessbach Falls
+- Mürrenbachfall
+- Engstligen Falls
+- Schleierfall
+- Sgwd yr Eira
+- Sgwd Henrhyd — Henrhyd Falls
+- Aber Falls — Rhaeadr Fawr
+- Devil's Bridge Falls — Mynach Falls
+- High Force
+- Low Force
+- Cauldron Snout
+- Hardraw Force
+- Thornton Force
+- Janet's Foss
+- Gordale Scar
+- Lodore Falls
+- Aira Force
+- Stock Ghyll Force
+- Scale Force
+- Falls of Clyde — Cora Linn
+- Falls of Foyers — Foyers
+- Falls of Measach — Corrieshalloch
+- Eas a' Chual Aluinn
+- Falls of Shin
+- Grey Mare's Tail
+- Mealt Falls
+- Glenariff
+- Assaranca
+- Glencar Waterfall
+- Ess-na-Larach
+- Gleno
+- Augrabies Falls — Augrabies
+- Howick Falls
+- Mac Mac Falls
+- Lisbon Falls
+- Berlin Falls
+- Lone Creek Falls
+- Chamarel Falls
+- Tamarind Falls
+- Ruacana Falls
+- Epupa Falls
+- Kalambo Falls
+- Chishimba Falls
+- Kalandula Falls
+- Lumangwe Falls
+- Ngonye Falls — Sioma Falls
+- Mutarazi Falls
+- Thomson's Falls — Thomson Falls
+- Karuru Falls
+- Sezibwa Falls
+- Sipi Falls
+- Wli Waterfalls — Wli Falls
+- Kintampo Falls
+- Boali Falls
+- Lofoi Falls
+- Inga Falls — Inga Rapids
+- Livingstone Falls
+- Stanley Falls — Boyoma Falls
+- Bujagali Falls
+- Owen Falls
+- Ripon Falls
+- Rusumo Falls
+- Sakaleona Falls
+- Akchour — Akchour waterfalls
+- Banias — Banias Falls
+- Jezzine — Jezzine Falls
+- David's Waterfall — Ein Gedi
+- Gali Ali Beg — Gali Ali Beg Waterfall
+- Bekhal
+- Salto La Llovizna
+- Salto Kukenán — Kukenan
+- Salto Yutajé
+- Salto Pará
+- Salto Sapo
+- Salto Hacha
+- Salto del Laja — Laja Falls
+- Salto del Huilo Huilo — Huilo Huilo
+- Salto Grande
+- Salto del Petrohué — Petrohue
+- Salto Monday
+- Salto del Guairá — Guairá Falls | Sete Quedas
+- Salto Cristal
+- Yumbilla Falls
+- Las Tres Hermanas — Tres Hermanas
+- Cataratas de Ahuashiyacu
+- San Rafael Falls — Cascada San Rafael
+- Pailón del Diablo
+- Peguche
+- La Chorrera
+- Salto del Tequendama — Tequendama Falls
+- Caño Cristales
+- Salto de Bordones
+- Cascada de Basaseachi — Basaseachic Falls
+- Piedra Volada
+- Cascada de Tamul — Tamul
+- Agua Azul — Cascadas de Agua Azul
+- Misol-Ha
+- El Chiflón
+- Hierve el Agua
+- Cola de Caballo
+- Cascada de Cola de Caballo
+- La Fortuna Waterfall — La Fortuna
+- Río Celeste
+- Nauyaca Falls
+- La Paz Waterfall
+- Big Rock Falls
+- Thousand Foot Falls — Hidden Valley Falls
+- Semuc Champey
+- El Salto de Chilascó
+- Pulhapanzak
+- Reach Falls — Reach
+- YS Falls
+- Mayfield Falls
+- Somerset Falls
+- Trafalgar Falls
+- Middleham Falls
+- Sari Sari
+- Annandale Falls
+- Concord Falls
+- La Mina Falls
+- Salto de Jimenoa — Jimenoa
+- El Limón — Salto El Limón
+- 27 Waterfalls of Damajagua — Damajagua
+- Orinduik Falls
+- Yellowstone Falls — Lower Yellowstone Falls
+- Tower Fall
+- Gibbon Falls
+- Kepler Cascades
+- Fairy Falls
+- Mesa Falls — Upper Mesa Falls
+- Palouse Falls
+- Snoqualmie Falls — Snoqualmie
+- Wallace Falls
+- Sol Duc Falls
+- Marymere Falls
+- Comet Falls
+- Myrtle Falls
+- Christine Falls
+- Narada Falls
+- Latourell Falls
+- Horsetail Falls — Horsetail Fall
+- Wahkeena Falls
+- Punch Bowl Falls
+- Silver Falls — South Falls
+- Toketee Falls
+- Watson Falls
+- Sahalie Falls
+- Koosah Falls
+- Proxy Falls
+- Tumalo Falls
+- McWay Falls
+- Vernal Fall — Vernal Falls
+- Nevada Fall — Nevada Falls
+- Ribbon Fall — Ribbon Falls
+- Chilnualna Falls
+- Wapama Falls
+- Rainbow Falls
+- Mooney Falls
+- Beaver Falls
+- Navajo Falls
+- Fifty Foot Falls
+- Calf Creek Falls
+- Grotto Falls
+- Laurel Falls
+- Fall Creek Falls
+- Cumberland Falls
+- Yahoo Falls
+- Amicalola Falls
+- Tallulah Falls
+- Anna Ruby Falls
+- Looking Glass Falls
+- Whitewater Falls
+- Linville Falls
+- Crabtree Falls
+- Dry Falls
+- Cullasaja Falls
+- Blackwater Falls
+- Sandstone Falls
+- Great Falls — Great Falls of the Potomac
+- Paterson Great Falls
+- Bushkill Falls
+- Kaaterskill Falls
+- Taughannock Falls
+- Watkins Glen falls
+- Letchworth falls — Middle Falls
+- High Falls
+- Cohoes Falls
+- Tahquamenon Falls — Tahquamenon
+- Munising Falls
+- Miners Falls
+- Bond Falls
+- Minnehaha Falls — Minnehaha
+- Gooseberry Falls
+- Big Manitou Falls
+- Brandywine Falls
+- Cascade Falls
+- Cedar Falls
+- Burgess Falls
+- Elk River Falls
+- Falling Water Falls
+- Hickory Nut Falls
+- Mingo Falls
+- Waianuenue
+- Waimoku Falls
+- Manoa Falls
+- Hanakapiai Falls
+- Opaekaa Falls
+- Waipo'o Falls
+- Hi'ilawe — Hiilawe Falls
+- Kahiwa Falls
+- Papalaua Falls
+- Sacred Falls
+- Manchewe Falls
+- Kakadu Twin Falls
+- Gunlom Falls — Gunlom
+- Motor Car Falls
+- Tolmer Falls
+- Sandy Creek Falls — Tjaynera Falls
+- Cascades Litchfield — Buley Rockhole
+- Joffre Falls
+- Fortescue Falls
+- Bell Gorge — Bell Gorge Falls
+- Manning Gorge Falls
+- Serpentine Falls
+- Lesmurdie Falls
+- Beedelup Falls
+- Hamersley Falls
+- Mena Creek Falls — Paronella Park
+- Zillie Falls
+- Elinjaa Falls
+- Mungalli Falls
+- Malanda Falls
+- Dinner Falls
+- Tchupala Falls
+- Nandroya Falls
+- Crystal Cascades
+- Stoney Creek Falls
+- Davies Creek Falls
+- Emerald Creek Falls
+- Kondalilla Falls
+- Gardners Falls
+- Buderim Falls — Serenity Falls
+- Mapleton Falls
+- Gheerulla Falls
+- Natural Bridge
+- Coomera Falls
+- Elabana Falls
+- Queen Mary Falls
+- Daggs Falls
+- Cedar Creek Falls
+- Jourama Falls
+- Murray Falls
+- Blencoe Falls
+- Wollomombi Falls — Wollomombi
+- Tia Falls
+- Rawson Falls
+- Minyon Falls
+- Protesters Falls
+- Killen Falls
+- Crystal Shower Falls
+- Carrington Falls
+- Katoomba Falls
+- Leura Cascades — Leura Falls
+- Govetts Leap
+- Empress Falls
+- Gordon Falls
+- Kanangra Falls
+- Erskine Falls
+- Triplet Falls
+- Beauchamp Falls
+- Sabine Falls
+- Lilydale Falls
+- Turpins Falls
+- Masons Falls
+- Keppel Falls
+- Stevensons Falls
+- Agnes Falls
+- Lal Lal Falls
+- Silverband Falls
+- Broken Falls
+- Waterfall Gully — First Falls
+- Morialta Falls
+- Hindmarsh Falls
+- Ingalalla Falls
+- Liffey Falls
+- Dip Falls
+- St Columba Falls
+- Guide Falls
+- Nelson Falls
+- Hogarth Falls
+- Lady Barron Falls
+- Mathinna Falls
+- Ralph Falls
+- Meander Falls
+- Snug Falls
+- Strickland Falls
+- Waireinga
+- Purakaunui Falls
+- McLean Falls
+- Matai Falls
+- Thunder Creek Falls
+- Fantail Falls
+- Roaring Billy Falls
+- Stirling Falls
+- Lady Bowen Falls — Bowen Falls
+- Browne Falls
+- Humboldt Falls
+- Marokopa Falls
+- Wairere Falls
+- Okere Falls
+- Tutea Falls
+- Mangawhero Falls
+- Tawhai Falls
+- Taranaki Falls
+- Dawson Falls
+- Bells Falls
+- Wainui Falls
+- Whangarei Falls
+- Haruru Falls
+- Waianiwaniwa
+- Kitekite Falls
+- Karekare Falls
+- Hunua Falls
+- Omanawa Falls
+- Kaiate Falls
+- Tarawera Falls
+- Waipunga Falls
+- Mangatini Falls
+- Devil's Punchbowl Falls — Devils Punchbowl
+- Mokoroa Falls
+- Fukuroda Falls — Fukuroda
+- Shiraito Falls — Shiraito
+- Shomyo Falls — Shomyo
+- Hannoki Falls
+- Ryuzu Falls
+- Yudaki Falls
+- Kirifuri Falls
+- Sounkyo Falls — Ryusei Falls | Ginga Falls
+- Oshinkoshin Falls
+- Furepe Falls
+- Amida Falls
+- Fukiware Falls
+- Yoro Falls
+- Minoo Falls — Minoh Falls
+- Nunobiki Falls
+- Akame 48 Falls
+- Mitaki Falls
+- Sanbon Falls
+- Taishaku Falls
+- Jeongbang Falls — Jeongbang
+- Cheonjiyeon Falls — Cheonjiyeon
+- Cheonjeyeon Falls
+- Guryong Falls
+- Biryong Falls
+- Shifen Waterfall — Shifen
+- Huangguoshu Falls — Huangguoshu
+- Nuorilang Falls — Nuorilang
+- Pearl Shoal Waterfall — Pearl Shoal
+- Shuzheng Falls
+- Diaoshuilou
+- Jiulong Falls — Nine Dragons Falls
+- Pongour Falls
+- Datanla Falls — Datanla
+- Elephant Falls
+- Prenn Falls
+- Dray Nur
+- Dray Sap
+- Thac Bac — Silver Waterfall
+- Tad Fane
+- Tad Lo
+- Tad Yuang
+- Li Phi Falls — Somphamit
+- Kbal Chhay
+- Popokvil
+- Bou Sra Falls — Bousra
+- Huai Mae Khamin
+- Thi Lo Su — Thee Lor Sue
+- Mae Ya Falls
+- Wachirathan Falls
+- Mae Klang
+- Sirithan
+- Haew Narok
+- Haew Suwat
+- Namtok Phlio
+- Sai Yok Yai — Sai Yok
+- Pala-U
+- Ton Sai Falls
+- Bang Pae Falls
+- Than Mayom
+- Chiang Mai Sticky Waterfall — Sticky Waterfall | Bua Tong
+- Anisakan Falls
+- Dat Taw Gyaint
+- Pwe Kauk
+- Gokteik
+- Tegenungan Waterfall — Tegenungan
+- Gitgit Waterfall — Gitgit
+- Sekumpul Waterfall — Sekumpul
+- Tukad Cepung
+- Tibumana
+- Kanto Lampo
+- Nungnung
+- Banyumala
+- Munduk Waterfall — Munduk
+- Leke Leke
+- Aling-Aling
+- Tiu Kelep — Sendang Gile
+- Tumpak Sewu — Tumpak Sewu Waterfall
+- Coban Rondo
+- Madakaripura
+- Sipiso-piso
+- Curug Cikaso
+- Curug Leuwi Hejo
+- Moramo
+- Sri Gethuk
+- Kawasan Falls — Kawasan
+- Tinago Falls
+- Maria Cristina Falls
+- Pagsanjan Falls — Pagsanjan
+- Tappiya Falls
+- Bomod-ok Falls
+- Asik-Asik Falls
+- Tinuy-an Falls
+- Hinulugang Taktak
+- Dodiongan
+- Aliwagwag
+- Lata Iskandar
+- Sekayu
+- Chiling
+- Sungai Pisang
+- Temurun
+- Mahua
+- Jerangkang
+- Kanching
+- Athirappilly Falls — Athirapally | Athirappilly
+- Shivanasamudra Falls — Shivanasamudra
+- Hogenakkal Falls — Hogenakkal
+- Courtallam — Kutralam
+- Nohkalikai Falls — Nohkalikai
+- Nohsngithiang — Seven Sisters Falls (Meghalaya)
+- Kynrem Falls
+- Langshiang
+- Bishop Falls
+- Dainthlen
+- Wei Sawdong
+- Vantawng Falls
+- Nuranang — Jang Falls
+- Bhagsu
+- Jogini
+- Rahala
+- Vasudhara
+- Kempty Falls — Kempty
+- Jharipani
+- Hundru Falls — Hundru
+- Dassam Falls
+- Jonha
+- Lodh Falls
+- Chitrakote Falls — Chitrakote
+- Tirathgarh
+- Bee Falls
+- Duduma
+- Khandadhar
+- Barehipani
+- Kune Falls
+- Thoseghar
+- Lingmala
+- Vajrai
+- Bhivpuri
+- Dabhosa
+- Kunchikal Falls
+- Barkana
+- Unchalli
+- Magod
+- Sathodi
+- Abbey Falls — Abbi Falls
+- Iruppu
+- Mallalli
+- Hebbe
+- Kalhatti
+- Catherine Falls
+- Meenmutty
+- Soochipara
+- Thommankuthu
+- Palaruvi
+- Vazhachal
+- Kumbakkarai
+- Kiliyur
+- Pykara
+- Thalaiyar
+- Bambarakanda — Bambarakanda Falls
+- Diyaluma Falls — Diyaluma
+- Ravana Falls — Ravana Ella
+- Dunhinda Falls — Dunhinda
+- St Clair's Falls
+- Devon Falls
+- Baker's Falls
+- Laxapana
+- Bopath Ella
+- Aberdeen Falls
+- Ramboda Falls
+- Devi's Falls — Davis Falls | Patale Chhango
+- Hyatung Falls
+- Rupse Falls
+- Jhor
+- Kakani
+- Chhahare
+- Narayanthan
+- Montezuma Falls
+- Mossman Gorge
+- Bhedaghat — Dhuandhar Falls | Dhuandhar
+- Na Mueang Waterfall — Hin Lat
 
 ### Tier 6: rare jackpots (1)
 

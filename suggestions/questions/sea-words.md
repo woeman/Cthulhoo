@@ -6,42 +6,42 @@ Rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (69 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Ocean
-- Sea
-- Bay
+- Ocean — World ocean
+- Sea — Seas
+- Bay — Bays | Embayment
 - Gulf
 - Lagoon
 
 ### Tier 2: common (24)
 
 - Main — Briny
-- Deep
+- Deep — Deepwater
 - Drink
-- Waves — Brine
-- Blue — The big blue
-- High seas — Open sea | Open ocean | Offshore
+- Waves — Brine | Breakers | Rollers | Whitecaps | White horses
+- Blue — The big blue | Bluewater
+- High seas — Open sea | Open ocean | Offshore | International waters
 - Seven seas
 - Abyss
 - Strait — Straits
 - Sound
 - Channel
-- Inlet
+- Inlet — Arm of the sea
 - Cove
 - Harbour — Harbor
-- Estuary
+- Estuary — Estuaries
 - Fjord — Fiord
 - Firth
 - Bight
 - Sea loch — Loch
 - Lough
 - Atoll
-- Reef
+- Reef — Coral reef
 - Shoal — Shallows
 - Shelf — Continental shelf
 
@@ -58,13 +58,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Maritime
 - Saltwater
 - Billow — Billows
-- Swell
+- Swell — Ocean swell | Groundswell
 - Surf
-- Tide — Tides
+- Tide — Tides | High tide | Low tide | Ebb tide | Flood tide
 - Neptune's realm
 - Poseidon's realm
 - Davy Jones' locker — Davy Jones's locker
-- Whale-road
+- Whale-road — Gannet's bath
 - Swan-road
 - Pond — Across the pond
 - Ditch
@@ -82,13 +82,41 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hydrosphere
 - Littoral
 
-### Tier 4: obscure (5)
+### Tier 4: obscure (33)
 
 - Benthic
 - Abyssal
-- Hadal
+- Hadal — Hadal zone
 - Sargasso — Sargasso Sea
 - Polynya
+- Deep blue sea — Deep blue
+- Into the drink
+- Old briny
+- Briny deep
+- Offing — In the offing
+- Open water — Open waters
+- Pelagic zone
+- Narrows
+- Seaway
+- Kyle — Kyles
+- Voe
+- Ria
+- Tidal creek
+- Mar — El mar
+- Meer — Zee
+- Umi
+- Moana
+- Inland sea
+- Marginal sea
+- Epeiric sea — Epicontinental sea
+- Mare Nostrum
+- Mare Tenebrosum — Sea of Darkness
+- Neptune's kingdom — Neptune's domain
+- Deep sea — Deep ocean
+- Salt chuck
+- Big pond
+- Herring pond
+- Oggin
 
 ### Tier 6: rare jackpots (1)
 

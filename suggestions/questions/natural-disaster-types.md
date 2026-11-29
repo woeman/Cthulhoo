@@ -1,6 +1,6 @@
 # Name a type of natural disaster, or a famous one.
 
-Question id: `natural-disasters` · category: science · source: `data/daily-more.json`
+Question id: `natural-disaster-types` · category: science · source: `data/daily-more.json`
 
 Rules: Any kind of natural hazard that can cause a disaster, or a specific, well-known natural disaster by name, place or year.
 

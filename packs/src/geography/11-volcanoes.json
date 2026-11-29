@@ -10,7 +10,10 @@
    "aliases": [
     "Vesuvio",
     "Mount Vesuvius",
-    "Vesuvius Volcano"
+    "Vesuvius Volcano",
+    "Vesuvius Italy",
+    "Mount Vesuvius Italy",
+    "Vesuvius volcano Italy"
    ],
    "tier": 1,
    "lore": "It buried Pompeii and Herculaneum in AD 79. It last erupted in 1944."
@@ -20,7 +23,11 @@
    "aliases": [
     "Mongibello",
     "Mount Etna",
-    "Etna Volcano"
+    "Etna Volcano",
+    "Etna Sicily",
+    "Mount Etna Sicily",
+    "Etna Italy",
+    "Etna volcano Italy"
    ],
    "tier": 1,
    "lore": "The tallest active volcano in Europe outside the Caucasus, and one of the busiest on Earth."
@@ -31,7 +38,9 @@
     "Fujiyama",
     "Fuji-san",
     "Fuji Volcano",
-    "Fuji"
+    "Fuji",
+    "Mount Fuji Japan",
+    "Fuji Japan"
    ],
    "tier": 1,
    "lore": "It last erupted in 1707, and pilgrims have climbed it for centuries."
@@ -41,10 +50,21 @@
    "aliases": [
     "Krakatau",
     "Mount Krakatoa",
-    "Krakatoa Volcano"
+    "Krakatoa Volcano",
+    "Krakatau Indonesia",
+    "Krakatoa Indonesia",
+    "Krakatoa East of Java"
    ],
    "tier": 1,
-   "lore": "Its 1883 eruption was heard nearly 5,000 km away, perhaps the loudest sound in recorded history."
+   "lore": "Its 1883 eruption was heard nearly 5,000 km away, perhaps the loudest sound in recorded history.",
+   "lenient": [
+    {
+     "said": [
+      "Krakatoa East of Java"
+     ],
+     "line": "That's the film, and the film got it wrong: Krakatoa is west of Java. Counted."
+    }
+   ]
   },
   {
    "answer": "Mount St. Helens",
@@ -86,10 +106,23 @@
    "aliases": [
     "Eyjafjalla",
     "Mount Eyjafjallajökull",
-    "Eyjafjallajökull Volcano"
+    "Eyjafjallajökull Volcano",
+    "That Icelandic one",
+    "The Icelandic one",
+    "The Icelandic volcano"
    ],
    "tier": 2,
-   "lore": "Its ash closed much of Europe's airspace for days in April 2010."
+   "lore": "Its ash closed much of Europe's airspace for days in April 2010.",
+   "lenient": [
+    {
+     "said": [
+      "That Icelandic one",
+      "The Icelandic one",
+      "The Icelandic volcano"
+     ],
+     "line": "The one nobody can say. Eyjafjallajökull, counted."
+    }
+   ]
   },
   {
    "answer": "Stromboli",
@@ -112,7 +145,8 @@
     "Puʻu ʻŌʻō",
     "Mauna Ulu",
     "Mount Kīlauea",
-    "Kīlauea Volcano"
+    "Kīlauea Volcano",
+    "Kileaua"
    ],
    "tier": 2,
    "lore": "Hawaiian tradition says the goddess Pele makes her home in its crater."
@@ -163,11 +197,20 @@
   {
    "answer": "Olympus Mons",
    "aliases": [
-    "Nix Olympica"
+    "Nix Olympica",
+    "Mons Olympus"
    ],
    "tier": 2,
    "openSecret": true,
-   "lore": "A volcano on Mars about two and a half times the height of Everest."
+   "lore": "A volcano on Mars about two and a half times the height of Everest.",
+   "lenient": [
+    {
+     "said": [
+      "Mons Olympus"
+     ],
+     "line": "Olympus Mons, back to front. Mars doesn't mind. Counted."
+    }
+   ]
   },
   {
    "answer": "Mauna Kea",
@@ -187,7 +230,8 @@
    "answer": "Hekla",
    "aliases": [
     "Mount Hekla",
-    "Hekla Volcano"
+    "Hekla Volcano",
+    "Hekla Iceland"
    ],
    "tier": 3,
    "lore": "In medieval Europe it was said to be a gateway to hell."
@@ -226,7 +270,8 @@
    "aliases": [
     "Tahoma",
     "Rainier Volcano",
-    "Rainier"
+    "Rainier",
+    "Mount Rainier Washington"
    ],
    "tier": 3
   },
@@ -291,7 +336,9 @@
    "aliases": [
     "White Island",
     "Mount Whakaari",
-    "Whakaari Volcano"
+    "Whakaari Volcano",
+    "Whakaari White Island",
+    "White Island volcano"
    ],
    "tier": 3,
    "lore": "Also called White Island. Its 2019 eruption killed 22 people visiting the crater."
@@ -300,7 +347,9 @@
    "answer": "Hunga Tonga–Hunga Haʻapai",
    "aliases": [
     "Hunga Tonga",
-    "Hunga Haʻapai"
+    "Hunga Haʻapai",
+    "Tonga volcano",
+    "Hunga Tonga volcano"
    ],
    "tier": 3,
    "lore": "Its 2022 eruption was the largest explosion in the atmosphere ever recorded by modern instruments."
@@ -343,7 +392,9 @@
    "answer": "Taal",
    "aliases": [
     "Mount Taal",
-    "Taal Volcano"
+    "Taal Volcano",
+    "Volcano Island",
+    "Taal Volcano Island"
    ],
    "tier": 3
   },
@@ -359,7 +410,8 @@
    "answer": "Nyiragongo",
    "aliases": [
     "Mount Nyiragongo",
-    "Nyiragongo Volcano"
+    "Nyiragongo Volcano",
+    "Nyiragongo Congo"
    ],
    "tier": 3,
    "lore": "Home to one of the largest lava lakes on Earth."
@@ -430,7 +482,8 @@
   {
    "answer": "Campi Flegrei",
    "aliases": [
-    "Phlegraean Fields"
+    "Phlegraean Fields",
+    "Solfatara"
    ],
    "tier": 3,
    "lore": "A vast caldera under the suburbs of Naples, where the ground rises and falls by metres."
@@ -442,13 +495,29 @@
   },
   {
    "answer": "Soufrière Hills",
-   "tier": 3
+   "aliases": [
+    "Montserrat volcano"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Montserrat volcano"
+     ],
+     "line": "Montserrat's volcano has a name: the Soufrière Hills. Counted."
+    }
+   ]
   },
   {
    "answer": "La Soufrière",
    "aliases": [
     "Soufrière",
-    "La Grande Soufrière"
+    "La Grande Soufrière",
+    "Soufrière St Vincent",
+    "Soufrière Saint Vincent",
+    "Soufrière Guadeloupe",
+    "La Soufrière St Vincent",
+    "La Soufrière Guadeloupe"
    ],
    "tier": 3
   },
@@ -514,7 +583,8 @@
    "answer": "Mount Hood",
    "aliases": [
     "Wy'east",
-    "Hood Volcano"
+    "Hood Volcano",
+    "Mount Hood Oregon"
    ],
    "tier": 3
   },
@@ -559,7 +629,8 @@
     "Lake Toba",
     "Toba Caldera",
     "Mount Toba",
-    "Toba Volcano"
+    "Toba Volcano",
+    "Toba supervolcano"
    ],
    "tier": 3,
    "lore": "Its eruption about 74,000 years ago was one of the largest of the last two million years."
@@ -582,7 +653,8 @@
    "answer": "Lake Taupō",
    "aliases": [
     "Taupō",
-    "Taupō Volcano"
+    "Taupō Volcano",
+    "Taupo NZ"
    ],
    "tier": 3,
    "lenient": [
@@ -788,7 +860,8 @@
    "aliases": [
     "Ponta do Pico",
     "Mount Pico",
-    "Pico Volcano"
+    "Pico Volcano",
+    "Pico do Pico"
    ],
    "tier": 4,
    "lore": "Portugal's highest mountain, on an island in the Azores."
@@ -806,10 +879,21 @@
    "answer": "Ngauruhoe",
    "aliases": [
     "Mount Ngauruhoe",
-    "Ngauruhoe Volcano"
+    "Ngauruhoe Volcano",
+    "Mount Doom NZ",
+    "Mount Doom New Zealand"
    ],
    "tier": 4,
-   "lore": "It played Mount Doom in The Lord of the Rings films."
+   "lore": "It played Mount Doom in The Lord of the Rings films.",
+   "lenient": [
+    {
+     "said": [
+      "Mount Doom NZ",
+      "Mount Doom New Zealand"
+     ],
+     "line": "Tolkien's Mount Doom was played by Ngauruhoe. Counted."
+    }
+   ]
   },
   {
    "answer": "Tarawera",
@@ -824,7 +908,8 @@
    "answer": "Rangitoto",
    "aliases": [
     "Mount Rangitoto",
-    "Rangitoto Volcano"
+    "Rangitoto Volcano",
+    "Rangitoto Island"
    ],
    "tier": 4,
    "lore": "Auckland's youngest volcano, risen from the sea about 600 years ago."
@@ -874,7 +959,8 @@
    "answer": "Ijen",
    "aliases": [
     "Mount Ijen",
-    "Ijen Volcano"
+    "Ijen Volcano",
+    "Kawah Ijen"
    ],
    "tier": 4,
    "lore": "Famous for blue flames, from sulphur gas burning as it leaves the ground."
@@ -1256,12 +1342,17 @@
   {
    "answer": "El Chichón",
    "aliases": [
-    "Chichonal"
+    "Chichonal",
+    "Chichon"
    ],
    "tier": 5
   },
   {
    "answer": "Volcán de Agua",
+   "aliases": [
+    "Agua",
+    "Agua Volcano"
+   ],
    "tier": 5
   },
   {
@@ -1315,7 +1406,8 @@
   {
    "answer": "Mount Redoubt",
    "aliases": [
-    "Redoubt Volcano"
+    "Redoubt Volcano",
+    "Redoubt"
    ],
    "tier": 5
   },
@@ -1673,7 +1765,8 @@
   {
    "answer": "Mount Lamington",
    "aliases": [
-    "Lamington Volcano"
+    "Lamington Volcano",
+    "Lamington"
    ],
    "tier": 5
   },
@@ -1706,16 +1799,29 @@
   {
    "answer": "Mount Gambier",
    "aliases": [
-    "Gambier Volcano"
+    "Gambier Volcano",
+    "Blue Lake",
+    "Blue Lake Mount Gambier"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Blue Lake",
+      "Blue Lake Mount Gambier"
+     ],
+     "line": "The Blue Lake fills one of Mount Gambier's craters. Counted."
+    }
+   ]
   },
   {
    "answer": "Wollumbin",
    "aliases": [
     "Mount Warning",
     "Mount Wollumbin",
-    "Wollumbin Volcano"
+    "Wollumbin Volcano",
+    "Tweed Volcano",
+    "Tweed Shield Volcano"
    ],
    "tier": 5
   },
@@ -2123,7 +2229,8 @@
    "aliases": [
     "Izu Ōshima",
     "Mihara Volcano",
-    "Mihara"
+    "Mihara",
+    "Oshima"
    ],
    "tier": 5
   },
@@ -2518,6 +2625,9 @@
   },
   {
    "answer": "Medicine Lake Volcano",
+   "aliases": [
+    "Medicine Lake"
+   ],
    "tier": 5
   },
   {
@@ -2777,7 +2887,8 @@
   {
    "answer": "Nemrut Caldera",
    "aliases": [
-    "Nemrut"
+    "Nemrut",
+    "Nemrut Dağı"
    ],
    "tier": 5
   },
@@ -3123,7 +3234,9 @@
    "answer": "Banks Peninsula",
    "aliases": [
     "Lyttelton Volcano",
-    "Akaroa Volcano"
+    "Akaroa Volcano",
+    "Lyttelton",
+    "Akaroa"
    ],
    "tier": 5
   },
@@ -3155,7 +3268,9 @@
    "answer": "Undara",
    "aliases": [
     "Mount Undara",
-    "Undara Volcano"
+    "Undara Volcano",
+    "Undara lava tubes",
+    "Undara Crater"
    ],
    "tier": 5
   },
@@ -3176,9 +3291,18 @@
   {
    "answer": "Castle Rock",
    "aliases": [
-    "Edinburgh Castle Rock"
+    "Edinburgh Castle Rock",
+    "Edinburgh Castle"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Edinburgh Castle"
+     ],
+     "line": "The castle sits on Castle Rock, the plug of a long-dead volcano. Counted."
+    }
+   ]
   },
   {
    "answer": "North Berwick Law",
@@ -3287,6 +3411,382 @@
    "answer": "Mons Rümker",
    "tier": 5,
    "lore": "A cluster of volcanic domes on the Moon. China's Chang'e 5 landed nearby in 2020 and brought rock back to Earth."
+  },
+  {
+   "answer": "Mount Canobolas",
+   "aliases": [
+    "Canobolas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Warrumbungles",
+   "aliases": [
+    "Warrumbungle",
+    "Warrumbungle Volcano",
+    "Warrumbungle Range",
+    "The Breadknife"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mount Kaputar",
+   "aliases": [
+    "Kaputar",
+    "Nandewar Volcano",
+    "Nandewar Range"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gulaga",
+   "aliases": [
+    "Mount Gulaga",
+    "Mount Dromedary"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prospect Hill",
+   "tier": 5
+  },
+  {
+   "answer": "Glass House Mountains",
+   "aliases": [
+    "Mount Beerwah",
+    "Mount Tibrogargan",
+    "Mount Coonowrin",
+    "Crookneck",
+    "Mount Ngungun",
+    "Mount Beerburrum",
+    "Mount Coochin",
+    "Mount Tibberoowuccum",
+    "Mount Tunbubudla"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Volcanic plugs: the cores of volcanoes long since worn away. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bunya Mountains",
+   "aliases": [
+    "Bunya Mountains volcano"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "What's left of an old shield volcano. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lake Eacham",
+   "tier": 5
+  },
+  {
+   "answer": "Lake Barrine",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Hypipamee",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Quincan",
+   "tier": 5
+  },
+  {
+   "answer": "Kinrara",
+   "aliases": [
+    "Kinrara Volcano"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mer",
+   "aliases": [
+    "Murray Island",
+    "Mer Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tower Hill",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Napier",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Elephant",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Buninyong",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Macedon",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Rouse",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Leura",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Noorat",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Franklin",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Kooroocheang",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Warrenheip",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Porndon",
+   "tier": 5
+  },
+  {
+   "answer": "Lake Purrumbete",
+   "tier": 5
+  },
+  {
+   "answer": "Lake Bullen Merri",
+   "tier": 5
+  },
+  {
+   "answer": "Lake Gnotuk",
+   "tier": 5
+  },
+  {
+   "answer": "Red Rock",
+   "aliases": [
+    "Red Rock Volcanic Complex"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Anakies",
+   "aliases": [
+    "Anakie Hills"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mount Schank",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Burr",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Muirhead",
+   "tier": 5
+  },
+  {
+   "answer": "The Nut",
+   "tier": 5
+  },
+  {
+   "answer": "Table Cape",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Stromlo",
+   "tier": 5
+  },
+  {
+   "answer": "McDonald Islands",
+   "aliases": [
+    "McDonald Island"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anzac Peak",
+   "tier": 5
+  },
+  {
+   "answer": "Ball's Pyramid",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Gower",
+   "tier": 5
+  },
+  {
+   "answer": "Lord Howe Island",
+   "aliases": [
+    "Lord Howe"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Lord Howe Island is what's left of a shield volcano. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Norfolk Island",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Norfolk Island is the worn-down top of an old shield volcano. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gaussberg",
+   "tier": 5
+  },
+  {
+   "answer": "Maungarei",
+   "aliases": [
+    "Mount Wellington Auckland",
+    "Mount Wellington"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Mount Wellington"
+     ],
+     "line": "Auckland's Mount Wellington is a volcano. Hobart's isn't. We'll assume you meant Auckland."
+    }
+   ]
+  },
+  {
+   "answer": "Ōwairaka",
+   "aliases": [
+    "Mount Albert"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Puketāpapa",
+   "aliases": [
+    "Mount Roskill"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maungauika",
+   "aliases": [
+    "North Head"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Auckland volcanic field",
+   "aliases": [
+    "Auckland volcanoes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Okataina",
+   "aliases": [
+    "Okataina Caldera",
+    "Okataina Volcanic Centre"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rotorua Caldera",
+   "aliases": [
+    "Rotorua",
+    "Lake Rotorua"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Rotorua",
+      "Lake Rotorua"
+     ],
+     "line": "Rotorua sits in the caldera of a volcano that blew itself apart. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fernandina",
+   "tier": 5
+  },
+  {
+   "answer": "Sierra Negra",
+   "tier": 5
+  },
+  {
+   "answer": "Cerro Azul",
+   "tier": 5
+  },
+  {
+   "answer": "Furnas",
+   "tier": 5
+  },
+  {
+   "answer": "Reykjanes",
+   "tier": 5
+  },
+  {
+   "answer": "Bazman",
+   "tier": 5
+  },
+  {
+   "answer": "Mount Garet",
+   "tier": 5
+  },
+  {
+   "answer": "Slemish",
+   "tier": 5
+  },
+  {
+   "answer": "Nevis Peak",
+   "tier": 5
+  },
+  {
+   "answer": "Morne Diablotins",
+   "tier": 5
+  },
+  {
+   "answer": "Wolf Volcano",
+   "aliases": [
+    "Wolf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iwo Jima",
+   "aliases": [
+    "Mount Suribachi",
+    "Iōtō"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eifel",
+   "aliases": [
+    "Volcanic Eifel",
+    "Vulkaneifel",
+    "Eifel volcanic field"
+   ],
+   "tier": 5
   },
   {
    "answer": "Ol Doinyo Lengai",
@@ -3465,7 +3965,12 @@
     "Shield Volcano",
     "Caldera",
     "Cinder Cone",
-    "Seamount"
+    "Seamount",
+    "Cryovolcano",
+    "Mud volcano",
+    "Lava dome",
+    "Guyot",
+    "Scoria cone"
    ],
    "reason": "That's a kind of volcano. Name one."
   },
@@ -3517,7 +4022,9 @@
    "answer": "Virunga",
    "aliases": [
     "Virunga Mountains",
-    "Virungas"
+    "Virungas",
+    "Tharsis Montes",
+    "Tharsis"
    ],
    "reason": "A chain of volcanoes. Name one of them."
   },
@@ -3528,6 +4035,32 @@
   {
    "answer": "Cappadocia",
    "reason": "A landscape carved from old volcanic ash, not a volcano. The peaks that laid it down would count."
+  },
+  {
+   "answer": "Io",
+   "aliases": [
+    "Io volcano",
+    "Enceladus"
+   ],
+   "reason": "A moon with volcanoes, not a volcano itself."
+  },
+  {
+   "answer": "Mantle plume",
+   "aliases": [
+    "Hotspot"
+   ],
+   "reason": "What feeds a volcano, not a volcano itself."
+  },
+  {
+   "answer": "Old Faithful",
+   "aliases": [
+    "Strokkur",
+    "Geysir",
+    "Great Geysir",
+    "Geyser",
+    "Yellowstone Old Faithful"
+   ],
+   "reason": "A geyser, not a volcano, though the same underground heat drives it."
   }
  ],
  "decoys": [

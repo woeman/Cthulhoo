@@ -42,7 +42,8 @@
     "Comic Sans Bold",
     "Comic Sans Italic",
     "Comic Sans Light",
-    "Comic Sans Regular"
+    "Comic Sans Regular",
+    "Comic Sans Pro"
    ],
    "tier": 1,
    "lore": "Vincent Connare drew it in 1994 for the speech bubbles of a cartoon dog in Microsoft Bob."
@@ -79,7 +80,8 @@
     "Verdana Bold",
     "Verdana Italic",
     "Verdana Light",
-    "Verdana Regular"
+    "Verdana Regular",
+    "Verdana Pro"
    ],
    "tier": 1
   },
@@ -100,7 +102,8 @@
     "Georgia Bold",
     "Georgia Italic",
     "Georgia Light",
-    "Georgia Regular"
+    "Georgia Regular",
+    "Georgia Pro"
    ],
    "tier": 1
   },
@@ -117,10 +120,19 @@
     "Garamond Bold",
     "Garamond Italic",
     "Garamond Light",
-    "Garamond Regular"
+    "Garamond Regular",
+    "Claude Garamond"
    ],
    "tier": 1,
-   "lore": "Named after Claude Garamond, a 16th-century Paris punchcutter, though many Garamonds are really based on Jean Jannon's types."
+   "lore": "Named after Claude Garamond, a 16th-century Paris punchcutter, though many Garamonds are really based on Jean Jannon's types.",
+   "lenient": [
+    {
+     "said": [
+      "Claude Garamond"
+     ],
+     "line": "That's the man, not the typeface, but the typeface wears his name. Counted."
+    }
+   ]
   },
   {
    "answer": "Wingdings",
@@ -202,9 +214,18 @@
     "Baskerville Bold",
     "Baskerville Italic",
     "Baskerville Light",
-    "Baskerville Regular"
+    "Baskerville Regular",
+    "John Baskerville"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "John Baskerville"
+     ],
+     "line": "That's the man, not the typeface, but the typeface wears his name. Counted."
+    }
+   ]
   },
   {
    "answer": "Tahoma",
@@ -284,9 +305,18 @@
     "Bodoni Bold",
     "Bodoni Italic",
     "Bodoni Light",
-    "Bodoni Regular"
+    "Bodoni Regular",
+    "Giambattista Bodoni"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Giambattista Bodoni"
+     ],
+     "line": "That's the man, not the typeface, but the typeface wears his name. Counted."
+    }
+   ]
   },
   {
    "answer": "Rockwell",
@@ -306,7 +336,8 @@
     "Franklin Gothic Bold",
     "Franklin Gothic Italic",
     "Franklin Gothic Light",
-    "Franklin Gothic Regular"
+    "Franklin Gothic Regular",
+    "Franklin"
    ],
    "tier": 2
   },
@@ -320,7 +351,8 @@
     "Segoe UI Bold",
     "Segoe UI Italic",
     "Segoe UI Light",
-    "Segoe UI Regular"
+    "Segoe UI Regular",
+    "Segoe Pro"
    ],
    "tier": 2
   },
@@ -345,7 +377,8 @@
     "Open Sans Bold",
     "Open Sans Italic",
     "Open Sans Light",
-    "Open Sans Regular"
+    "Open Sans Regular",
+    "Open Sans Condensed"
    ],
    "tier": 2
   },
@@ -406,9 +439,18 @@
    "answer": "Frutiger",
    "aliases": [
     "Frutiger Next",
-    "Neue Frutiger"
+    "Neue Frutiger",
+    "Adrian Frutiger"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Adrian Frutiger"
+     ],
+     "line": "That's the man, not the typeface, but the typeface wears his name. Counted."
+    }
+   ]
   },
   {
    "answer": "Univers",
@@ -431,31 +473,49 @@
     "Adobe Caslon",
     "Caslon Old Face",
     "Big Caslon",
-    "Caslon 540"
+    "Caslon 540",
+    "William Caslon"
    ],
    "tier": 3,
-   "lore": "The first printing of the US Declaration of Independence, in 1776, was set in it."
+   "lore": "The first printing of the US Declaration of Independence, in 1776, was set in it.",
+   "lenient": [
+    {
+     "said": [
+      "William Caslon"
+     ],
+     "line": "That's the man, not the typeface, but the typeface wears his name. Counted."
+    }
+   ]
   },
   {
    "answer": "Optima",
+   "aliases": [
+    "Optima Nova"
+   ],
    "tier": 3
   },
   {
    "answer": "Gotham",
    "aliases": [
-    "Gotham Rounded"
+    "Gotham Rounded",
+    "Gotham Narrow",
+    "Gotham Bold"
    ],
    "tier": 3
   },
   {
    "answer": "Avenir",
    "aliases": [
-    "Avenir Next"
+    "Avenir Next",
+    "Avenir Book"
    ],
    "tier": 3
   },
   {
    "answer": "Proxima Nova",
+   "aliases": [
+    "Proxima"
+   ],
    "tier": 3
   },
   {
@@ -512,7 +572,9 @@
   {
    "answer": "Aptos",
    "aliases": [
-    "Bierstadt"
+    "Bierstadt",
+    "Aptos Display",
+    "Aptos Narrow"
    ],
    "tier": 3
   },
@@ -569,6 +631,9 @@
   },
   {
    "answer": "Trajan",
+   "aliases": [
+    "Trajan Pro"
+   ],
    "tier": 3,
    "lore": "Based on the capitals carved on Trajan's Column in Rome, and a favourite of film posters."
   },
@@ -636,6 +701,9 @@
   },
   {
    "answer": "Bebas Neue",
+   "aliases": [
+    "Bebas"
+   ],
    "tier": 3
   },
   {
@@ -740,6 +808,9 @@
   },
   {
    "answer": "Sabon",
+   "aliases": [
+    "Sabon Next"
+   ],
    "tier": 4
   },
   {
@@ -767,6 +838,9 @@
   },
   {
    "answer": "Clarendon",
+   "aliases": [
+    "Clarendon Bold"
+   ],
    "tier": 4
   },
   {
@@ -783,6 +857,9 @@
   },
   {
    "answer": "Hoefler Text",
+   "aliases": [
+    "Hoefler"
+   ],
    "tier": 4
   },
   {
@@ -930,6 +1007,9 @@
   },
   {
    "answer": "Playfair Display",
+   "aliases": [
+    "Playfair"
+   ],
    "tier": 4
   },
   {
@@ -1068,7 +1148,8 @@
   {
    "answer": "Arial Rounded",
    "aliases": [
-    "Arial Rounded MT"
+    "Arial Rounded MT",
+    "Arial Rounded MT Bold"
    ],
    "tier": 4
   },
@@ -2093,6 +2174,9 @@
   },
   {
    "answer": "Operator Mono",
+   "aliases": [
+    "Operator"
+   ],
    "tier": 5
   },
   {
@@ -2260,7 +2344,8 @@
   {
    "answer": "Museo Sans",
    "aliases": [
-    "Museo"
+    "Museo",
+    "Museo Slab"
    ],
    "tier": 5
   },
@@ -2548,6 +2633,196 @@
    "tier": 5
   },
   {
+   "answer": "Aktiv Grotesk",
+   "tier": 5
+  },
+  {
+   "answer": "Benton Sans",
+   "tier": 5
+  },
+  {
+   "answer": "Carlito",
+   "tier": 5
+  },
+  {
+   "answer": "Courier 10 Pitch",
+   "tier": 5
+  },
+  {
+   "answer": "Orator",
+   "tier": 5
+  },
+  {
+   "answer": "Sharp Sans",
+   "tier": 5
+  },
+  {
+   "answer": "Domaine",
+   "tier": 5
+  },
+  {
+   "answer": "Pitch",
+   "tier": 5
+  },
+  {
+   "answer": "Tungsten",
+   "tier": 5
+  },
+  {
+   "answer": "Ringside",
+   "tier": 5
+  },
+  {
+   "answer": "Akira",
+   "tier": 5
+  },
+  {
+   "answer": "Neue Montreal",
+   "tier": 5
+  },
+  {
+   "answer": "Selawik",
+   "tier": 5
+  },
+  {
+   "answer": "Century Expanded",
+   "tier": 5
+  },
+  {
+   "answer": "Antique Olive",
+   "tier": 5
+  },
+  {
+   "answer": "Rotis",
+   "tier": 5
+  },
+  {
+   "answer": "Thesis",
+   "tier": 5
+  },
+  {
+   "answer": "Officina",
+   "tier": 5
+  },
+  {
+   "answer": "Fedra",
+   "tier": 5
+  },
+  {
+   "answer": "Greta",
+   "tier": 5
+  },
+  {
+   "answer": "Arnhem",
+   "tier": 5
+  },
+  {
+   "answer": "Fresco",
+   "tier": 5
+  },
+  {
+   "answer": "Collis",
+   "tier": 5
+  },
+  {
+   "answer": "Calluna",
+   "tier": 5
+  },
+  {
+   "answer": "Lyon",
+   "aliases": [
+    "Lyon Text",
+    "Lyon Display"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "MICR",
+   "aliases": [
+    "E-13B",
+    "MICR E-13B"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "National",
+   "aliases": [
+    "National 2"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FF Unit",
+   "tier": 5
+  },
+  {
+   "answer": "FF Dax",
+   "aliases": [
+    "Dax"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FF Scala",
+   "aliases": [
+    "Scala"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FF Quadraat",
+   "aliases": [
+    "Quadraat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "FF Fago",
+   "tier": 5
+  },
+  {
+   "answer": "VAG Rounded",
+   "aliases": [
+    "VAG"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "NSW Foundation",
+   "aliases": [
+    "NSW Foundation Font",
+    "NSW Foundation Style",
+    "Foundation Font",
+    "Foundation Handwriting",
+    "NSW Foundation Handwriting"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Victorian Modern Cursive",
+   "aliases": [
+    "Victorian Cursive",
+    "Vic Modern Cursive"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Queensland Modern Cursive",
+   "aliases": [
+    "Queensland Beginners",
+    "Queensland Cursive",
+    "QLD Beginners"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "SA Pre-cursive",
+   "aliases": [
+    "South Australian Pre-cursive"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Doves Type",
    "aliases": [
     "Doves",
@@ -2596,7 +2871,9 @@
     "Small caps",
     "Lowercase",
     "Uppercase",
-    "Roman"
+    "Roman",
+    "Fat Face",
+    "Egyptian"
    ],
    "reason": "A family trait, not a typeface. Name one."
   },
@@ -2618,7 +2895,8 @@
     "Semaphore",
     "Shorthand",
     "Emoji",
-    "Hieroglyphics"
+    "Hieroglyphics",
+    "Cuneiform"
    ],
    "reason": "A code or a script, not a typeface."
   },
@@ -2636,6 +2914,16 @@
   {
    "answer": "William Caxton",
    "reason": "The printer who brought the press to England in 1476, not a typeface."
+  },
+  {
+   "answer": "Monotype",
+   "aliases": [
+    "Linotype",
+    "Adobe",
+    "Adobe Fonts",
+    "Google Fonts"
+   ],
+   "reason": "A type foundry, not a typeface. Name one of its fonts."
   }
  ],
  "section": "Design"

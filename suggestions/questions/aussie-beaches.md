@@ -1,6 +1,6 @@
 # Name a beach in Australia.
 
-Question id: `australian-beaches` · category: geography · source: `data/daily-more.json`
+Question id: `aussie-beaches` · category: geography · source: `data/daily-more.json`
 
 Rules: Any named beach or surf break in Australia, or a seaside town best known for its beach. The word Beach is optional.
 

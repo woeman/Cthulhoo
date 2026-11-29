@@ -4,41 +4,41 @@ category: food
 flavor: Mashed, roasted, fried or baked. The deep has never had a chip, and it is bitter about it.
 rules: Any dish or snack where potato is the main part, from any cuisine, by its name.
 ---
-1 Chips | Hot chips | Fries | French fries | Shoestring fries
-1 Mashed potato | Mash | Mashed potatoes | Potato mash
-1 Roast potatoes | Roast potato | Roasties | Roast spuds
-1 Baked potato | Jacket potato | Potato in its jacket
-1 Potato salad
-1 Hash browns | Hash brown
+1 Chips | Hot chips | Fries | French fries | Shoestring fries | French fry | Frites | Pommes frites | Chunky chips | Steak fries | Shoestrings | Thick-cut chips | Triple-cooked chips | Beer-battered chips | Oven chips | Chippy | Kettle chips
+1 Mashed potato | Mash | Mashed potatoes | Potato mash | Mashed spuds | Mashed taters | Creamed potatoes | Whipped potatoes | Pomme purée | Pommes purée | Potato purée | Buttery mash | Garlic mash
+1 Roast potatoes | Roast potato | Roasties | Roast spuds | Roasted potatoes | Roasted spuds | Crispy roast potatoes | Duck fat potatoes | Duck fat roast potatoes
+1 Baked potato | Jacket potato | Potato in its jacket | Jacket potatoes | Baked potatoes | Jacket spud | Spud in its jacket | Baked spud
+1 Potato salad | Potatoe salad | Tater salad
+1 Hash browns | Hash brown | Hash brown potatoes
 1 Potato chips | Crisps | Chippies
-2 Potato gems | Gems | Tater tots | Potato puffs
-2 Wedges | Potato wedges
-2 Scalloped potatoes | Potato bake | Potatoes au gratin | Gratin dauphinois | Dauphinoise | Au gratin
-2 Rösti | Rosti
-2 Latkes | Latke | Potato pancakes
+2 Potato gems | Gems | Tater tots | Potato puffs | Gem potatoes
+2 Wedges | Potato wedges | Spicy wedges
+2 Scalloped potatoes | Potato bake | Potatoes au gratin | Gratin dauphinois | Dauphinoise | Au gratin | Scalloped potato | Potatoes dauphinoise | Gratin dauphinoise | Potato gratin
+2 Rösti | Rosti | Roesti | Rösti potatoes
+2 Latkes | Latke | Potato pancakes | Latkas | Kartoffelpuffer | Reibekuchen | Placki ziemniaczane
 2 Gnocchi
 2~ Shepherd's pie | Cottage pie :: Topped with mash. The deep allows it.
 2 Bubble and squeak
-2 Colcannon | Champ
+2 Colcannon | Champ | Champ potatoes
 2 Boxty
 2 Potato scallops | Potato cakes | Scallops | Potato fritters
-2 Duchess potatoes
-2 Hasselback potatoes | Hasselback
-2 Smashed potatoes | Crushed potatoes
-2 Potato croquettes | Croquettes
+2 Duchess potatoes | Pommes duchesse
+2 Hasselback potatoes | Hasselback | Accordion potatoes
+2 Smashed potatoes | Crushed potatoes | Crispy smashed potatoes
+2 Potato croquettes | Croquettes | Croquetas | Croquette potatoes
 2+ Pommes Anna | Pommes boulangère | Fondant potatoes
-2 Patatas bravas
-2 Tortilla española | Spanish omelette | Spanish tortilla
+2 Patatas bravas | Papas bravas
+2 Tortilla española | Spanish omelette | Spanish tortilla | Tortilla de patatas | Spanish potato omelette | Potato omelette
 2+ Aloo gobi | Aloo matar | Aloo paratha | Bombay potatoes
 2~ Samosa | Samosas :: Usually potato inside. The deep allows it.
 2~ Masala dosa :: Filled with spiced potato. The deep allows it.
 2+ Vada pav | Aloo tikki
 2~ Pierogi :: Often stuffed with potato. The deep allows it.
-2 Poutine
-2 Loaded fries | Cheesy chips | Chilli cheese fries
-2 Curly fries
-3 Potato soup | Vichyssoise | Leek and potato soup
-3 Twice-baked potatoes | Loaded baked potato
+2 Poutine | Poutine fries
+2 Loaded fries | Cheesy chips | Chilli cheese fries | Dirty fries | Cheese fries | Chilli fries | Gravy chips | Chips and gravy | Chips and cheese | Halal snack pack | Snack pack
+2 Curly fries | Curly chips | Twister fries
+3 Potato soup | Vichyssoise | Leek and potato soup | Potato and leek soup | Cream of potato soup | Kartoffelsuppe
+3 Twice-baked potatoes | Loaded baked potato | Twice baked potato | Stuffed potato | Stuffed potatoes | Loaded potato
 3 Tartiflette
 3 Aligot
 3 Kumpir
@@ -51,15 +51,21 @@ rules: Any dish or snack where potato is the main part, from any cuisine, by its
 3+ Rumbledethumps | Clapshot | Stovies
 3 Hot pot | Lancashire hotpot
 3+~ Fish and chips | Chip butty / Chip sandwich :: Potato is half of it. The deep allows it.
-3 Potato skins
-3 Hash | Corned beef hash
-3 Potato bread | Farl | Potato farls | Lefse
-3 Knish
+3 Potato skins | Loaded potato skins
+3 Hash | Corned beef hash | Red flannel hash
+3 Potato bread | Farl | Potato farls | Lefse | Tattie scones | Potato scones
+3 Knish | Knishes
 3 Kugel | Potato kugel
-3 Draniki | Deruny
-3 Cepelinai | Zeppelins
+3 Draniki | Deruny | Draniki potato pancakes
+3 Cepelinai | Zeppelins | Didžkukuliai
 3 Hutspot
 3 Llapingachos
-3 Pommes soufflées
+3 Pommes soufflées | Souffle potatoes
 6 Saratoga chips :: Fried potato slices said to be first made in 1853 at Saratoga Springs, New York, when a fussy diner kept sending his fries back as too thick.
 x Potato | Potatoes | Spud | Spuds | Sweet potato | Kumara | Yam | Vegetable :: Which dish? The deep wants a name.
+# Widened 29 Nov 2026
+2+ Aloo tikki chaat | Aloo chaat | Aloo jeera / Jeera aloo | Dum aloo | Aloo bhaji | Aloo bonda / Batata vada | Aloo baingan | Saag aloo / Sag aloo | Aloo methi | Aloo curry / Potato curry | Masala potatoes | Bombay aloo | Aloo posto | Chips masala / Chipsi mayai | Begedil / Perkedel | Kroket kentang | Gamja jeon | Korokke / Japanese croquette | Nikujaga | Potato mochi / Imo mochi | Tudou si / Shredded potato / Chinese shredded potato / Hot and sour shredded potato | Pommes Lyonnaise / Lyonnaise potatoes | Pommes château | Pommes parisienne / Parisienne potatoes | Pommes dauphine / Dauphine potatoes | Pommes Macaire | Pommes de terre sautées / Sautéed potatoes / Sauteed potatoes | Pommes allumettes / Matchstick potatoes / Straw potatoes | Pommes gaufrettes / Waffle fries / Waffle chips | Pommes noisette / Noisette potatoes | Pomme purée Robuchon / Robuchon mash | Truffade | Gratin savoyard | Hachis Parmentier / Parmentier | Galette / Potato galette | Crique / Criques | Bratkartoffeln / German fried potatoes | Kartoffelknödel / Potato dumplings / Kartoffelklöße | Kartoffelkäse | Himmel und Erde | Raggmunk | Kroppkakor | Palt / Kumla / Raspeball / Komle | Janssons frestelse / Jansson's temptation | Hasselbackspotatis | Stamppot boerenkool | Hete bliksem | Rösti Bernese | Pierogi ruskie / Ruskie | Kopytka | Pyzy | Babka ziemniaczana / Kugelis | Bramborák | Halušky / Bryndzové halušky | Bramboračka | Krumpli / Rakott krumpli | Paprikás krumpli | Batata harra | Patates kızartması | Patatosalata | Lemon potatoes / Greek lemon potatoes / Patates lemonates | Patatas a lo pobre | Patatas revolconas | Papas arrugadas con mojo | Papas a la huancaína | Papa rellena | Causa rellena | Carapulcra | Pastel de papa | Salchipapas | Papas chorreadas | Escondidinho | Batata palha | Batata frita | Purê de batata | Fadge | Pan haggerty | Home fries | Cottage fries | Lattice fries | Crinkle-cut chips / Crinkle cut fries / Crinkle chips | Potato smiles / Smiley fries / Smileys | Potato waffles / Birds Eye potato waffles | Potato royals | Potato cones | Spiral potato / Tornado potato / Twister potato / Hurricane potato | Potato on a stick | Chips on a stick | Jojos | Funeral potatoes | Scalloped potato casserole | Tater tot casserole / Tater tot hotdish | Boulangère potatoes | Fondant potato | Potato terrine / Pressed potatoes / Potato pavé / Pommes pavé | Mille-feuille potato | Swabian potato salad | Aloo puri / Puri bhaji | Batata bhaji | Potato bhaji | Duck fat chips | Chicken salt chips
+# Widened 29 Nov 2026
+3+ Olivier salad / Russian salad / Salade Olivier / Ensaladilla rusa | Caldo verde | Pav bhaji | Aloo gosht | Aloo keema / Keema aloo | Ajiaco | Locro de papa / Locro | Chuño | Dublin coddle / Coddle | Neeps and tatties / Haggis, neeps and tatties | Tocană de cartofi | Lokše | Potato vareniki / Vareniki | Gamja jorim / Braised potatoes | Di san xian | Scouse
+3+~ Bangers and mash / Sausage and mash | Steak and chips | Chicken and chips | Bacalhau à Brás / Bacalhau a Bras | Cullen skink | Raclette :: Potato is half of it. The deep allows it.
+3+~ Fish pie | Cornish pasty / Pasty :: Potato does much of the work in there. The deep allows it.

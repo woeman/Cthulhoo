@@ -6,55 +6,55 @@ Rules: Any historical empire, by its usual name or the people or dynasty that ru
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (155 answers)
+## Accepted now (353 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Roman Empire — Rome | Roman | Romans | Roman Republic
-- British Empire — Britain | British | Empire on which the sun never sets
-- Ottoman Empire — Ottoman | Ottomans | Turkish Empire | Ottoman Turks | Sublime Porte
-- Mongol Empire — Mongol | Mongols | Genghis Khan
-- Persian Empire — Persia | Persian | Persians | Achaemenid Empire | Achaemenid | Achaemenids
-- Aztec Empire — Aztec | Aztecs | Mexica | Triple Alliance
-- Inca Empire — Inca | Incas | Tawantinsuyu | Inka
+- Roman Empire — Rome | Roman | Romans | Roman Republic | Ancient Rome | Western Roman Empire | Imperium Romanum | SPQR
+- British Empire — Britain | British | Empire on which the sun never sets | Great Britain | England | English Empire | United Kingdom | UK | Britannia | British Raj | The Raj
+- Ottoman Empire — Ottoman | Ottomans | Turkish Empire | Ottoman Turks | Sublime Porte | Ottomon Empire | Otoman Empire | Turkey | Osmanli
+- Mongol Empire — Mongol | Mongols | Genghis Khan | Mongolian Empire | Mongolia | Great Mongol Empire | Khanate
+- Persian Empire — Persia | Persian | Persians | Achaemenid Empire | Achaemenid | Achaemenids | Achaemenid Persian Empire | Achaemenian Empire | Iran | Cyrus the Great
+- Aztec Empire — Aztec | Aztecs | Mexica | Triple Alliance | Tenochtitlan
+- Inca Empire — Inca | Incas | Tawantinsuyu | Inka | Incan Empire | Inca civilisation
 
 ### Tier 2: common (94)
 
-- Byzantine Empire — Byzantium | Byzantine | Byzantines | Eastern Roman Empire
-- Holy Roman Empire — HRE
-- Russian Empire — Russia | Tsarist Russia | Imperial Russia
-- Spanish Empire — Spain | Spanish
-- French Empire — Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire
-- Egyptian Empire — Ancient Egypt | Egypt | New Kingdom | Pharaohs
+- Byzantine Empire — Byzantium | Byzantine | Byzantines | Eastern Roman Empire | East Roman Empire | Constantinople
+- Holy Roman Empire — HRE | Sacrum Imperium Romanum
+- Russian Empire — Russia | Tsarist Russia | Imperial Russia | Russian Tsardom | Tsardom of Russia | Romanov Empire
+- Spanish Empire — Spain | Spanish | Spanish colonial empire | Castile | Crown of Castile
+- French Empire — Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire | Napoleon Bonaparte | Second Empire
+- Egyptian Empire — Ancient Egypt | Egypt | New Kingdom | Pharaohs | Pharaonic Egypt | New Kingdom of Egypt
 - Chinese Empire — China | Imperial China
 - Han Empire — Han | Han dynasty
-- Qing Empire — Qing
-- Ming
-- Tang
-- Yuan
-- Qin
-- Japanese Empire — Empire of Japan | Imperial Japan | Japan
+- Qing Empire — Qing | Qing dynasty | Manchu Empire
+- Ming — Ming dynasty
+- Tang — Tang dynasty
+- Yuan — Yuan dynasty
+- Qin — Qin dynasty
+- Japanese Empire — Empire of Japan | Imperial Japan | Japan | Greater Japan
 - German Empire
 - Kaiserreich
 - Second Reich — Third Reich
 - Nazi Germany
 - Reich
-- Austro-Hungarian Empire — Austria-Hungary | Austro Hungarian | Habsburg Empire | Habsburgs | Austrian Empire
+- Austro-Hungarian Empire — Austria-Hungary | Austro Hungarian | Habsburg Empire | Habsburgs | Austrian Empire | Austro-Hungary | Dual Monarchy
 - Portuguese Empire — Portugal | Portuguese
 - Dutch Empire — Netherlands | Dutch | Dutch colonial empire
-- Mughal Empire — Mughal | Mughals | Moghul | Mogul Empire | Moghul Empire
-- Macedonian Empire — Alexander the Great | Alexander's empire | Macedonia | Macedon
+- Mughal Empire — Mughal | Mughals | Moghul | Mogul Empire | Moghul Empire | Moghal Empire | Mughal India | Akbar
+- Macedonian Empire — Alexander the Great | Alexander's empire | Macedonia | Macedon | Hellenistic empire
 - Babylonian Empire — Babylon | Babylonian | Neo-Babylonian Empire
 - Assyrian Empire — Assyria | Assyrian | Neo-Assyrian Empire
-- Carthaginian Empire — Carthage | Carthaginian
+- Carthaginian Empire — Carthage | Carthaginian | Punic Empire
 - Maurya Empire — Mauryan Empire | Maurya | Mauryan | Ashoka
 - Gupta Empire — Gupta
-- Mali Empire — Mali | Mansa Musa
+- Mali Empire — Mali | Mansa Musa | Malian Empire
 - Songhai Empire — Songhai | Songhay
 - Ghana Empire — Wagadou | Ghana
-- Khmer Empire — Khmer | Angkor | Angkor Empire
+- Khmer Empire — Khmer | Angkor | Angkor Empire | Angkor Wat
 - Ethiopian Empire — Abyssinia | Ethiopia | Abyssinian Empire
 - Zulu Empire — Zulu Kingdom | Zulu | Shaka
 - Soviet Union — USSR | Soviet Empire
@@ -68,10 +68,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Akkadian Empire — Akkad | Akkadian | Sargon
 - Umayyad Caliphate — Umayyad | Umayyads | Abbasid Caliphate | Abbasid | Abbasids | Caliphate | Islamic Caliphate
 - Rashidun
-- Fatimid — Fatimids
+- Fatimid — Fatimids | Fatimid Caliphate
 - Arab Empire
 - Seljuk Empire — Seljuk | Seljuks | Timurid Empire | Timurid | Tamerlane | Timur
-- Carolingian Empire — Carolingian | Charlemagne | Frankish Empire | Franks
+- Carolingian Empire — Carolingian | Charlemagne | Frankish Empire | Franks | Frankish Empire of Charlemagne
 - Angevin Empire — Angevin | Plantagenet
 - Swedish Empire — Sweden | Danish Empire | Denmark | Kalmar Union | North Sea Empire | Cnut
 - Polish-Lithuanian Commonwealth — Poland-Lithuania | Lithuania
@@ -86,16 +86,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bagan
 - Champa
 - Dai Viet
-- Benin Empire — Kingdom of Benin | Ashanti Empire
-- Asante
+- Benin Empire — Kingdom of Benin
+- Asante — Ashanti Empire | Asante Empire | Ashanti
 - Kanem-Bornu — Kanem | Bornu
 - Oyo Empire
 - Kongo — Kingdom of Kongo
 - Aksum — Aksumite Empire
 - Axum
-- Kush — Kushite
+- Kush — Kushite | Kingdom of Kush | Meroë | Nubia
 - Great Zimbabwe
-- Mutapa
+- Mutapa — Kingdom of Mutapa
 - Monomotapa
 - Olmec
 - Maya
@@ -105,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toltec Empire
 - Tiwanaku
 - Wari
-- Chimú
+- Chimú — Chimor
 - Hunnic Empire
 - Huns
 - Attila — Attila the Hun
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uyghur Khaganate
 - Italian Empire — Italy | Belgian Empire | Belgium | Congo Free State
 
-### Tier 3: known to fans (52)
+### Tier 3: known to fans (250)
 
 - Elamite Empire — Elam
 - Median Empire — Medes
@@ -162,15 +162,213 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Konbaung
 - Lan Xang
 - Funan
-- Kingdom of Hawaii
+- Kingdom of Hawaii — Hawaiian Kingdom
 - Kalinga
 - Rouran Khaganate
 - Tibetan Empire
 - Liao
-- Jin
+- Jin — Jin dynasty
 - Western Xia
 - Nanzhao
 - Dali
+- Old Babylonian
+- Kassite — Kassites
+- Phoenicia — Phoenicians
+- Minoans — Minoan
+- Mycenae — Mycenaeans
+- Athenian Empire — Delian League | Athens
+- Spartan hegemony — Sparta
+- Etruscans
+- Dacia
+- Numidia
+- Pontus
+- Armenian Empire — Kingdom of Armenia | Tigranes
+- Nabataean Kingdom — Nabataeans
+- Palmyrene Empire — Palmyra | Zenobia
+- Gallic Empire
+- Hephthalite Empire — Hephthalites
+- Kidarites
+- Sogdia
+- Bactria — Greco-Bactrian Kingdom
+- Indo-Greek Kingdom
+- Indo-Scythians
+- Western Satraps
+- Pandya — Pandyan
+- Chera
+- Kakatiya
+- Kadamba
+- Vakataka
+- Harsha — Harsha's empire
+- Bengal Sultanate
+- Bahmani Sultanate
+- Deccan Sultanates
+- Mysore — Kingdom of Mysore | Tipu Sultan
+- Sur Empire — Sher Shah Suri
+- Lodi
+- Tughlaq
+- Khalji
+- Mamluk dynasty
+- Ghurid
+- Gorkha — Kingdom of Nepal
+- Zhou — Zhou dynasty
+- Shang — Shang dynasty
+- Sui
+- Northern Wei
+- Xia
+- Empire of China
+- Taiping Heavenly Kingdom
+- Manchukuo
+- Goguryeo — Koguryo
+- Baekje
+- Balhae — Bohai
+- Yamato — Yamato Japan
+- Tokugawa shogunate — Tokugawa | Edo Japan
+- Ashikaga shogunate
+- Kamakura shogunate
+- Ryukyu Kingdom — Ryukyu
+- Sailendra
+- Mataram Sultanate
+- Aceh Sultanate
+- Johor Sultanate
+- Pagan Kingdom
+- Taungoo
+- Hanthawaddy
+- Mrauk U
+- Lanna
+- Sukhothai
+- Rattanakosin — Siam
+- Nguyen dynasty — Nguyễn
+- Le dynasty
+- Tran dynasty
+- Vietnamese Empire — Đại Nam
+- Shaybanids
+- Kazakh Khanate
+- Khiva — Khanate of Khiva
+- Bukhara — Emirate of Bukhara
+- Kokand
+- Kara-Khanid
+- Tangut — Tangut Empire
+- Jurchen — Jurchens
+- Kara Khitai — Qara Khitai
+- Yuezhi
+- Sakas — Scythians | Scythia
+- Sarmatians
+- Cumans
+- Pechenegs
+- Bulgars — Volga Bulgaria
+- Purépecha — Tarascan Empire | Tarascans
+- Comanche Empire — Comancheria | Comanche
+- Haitian Empire — Empire of Haiti
+- Second Mexican Empire — Maximilian
+- Dahomey — Kingdom of Dahomey
+- Sokoto Caliphate — Sokoto
+- Wadai
+- Darfur Sultanate
+- Funj Sultanate
+- Zagwe
+- Solomonic dynasty
+- Adal Sultanate
+- Ajuran Sultanate
+- Kilwa Sultanate
+- Rozvi Empire — Rozvi
+- Mapungubwe
+- Lunda Empire — Lunda
+- Luba Empire — Luba
+- Kuba Kingdom
+- Buganda — Kingdom of Buganda
+- Bunyoro — Bunyoro-Kitara
+- Merina — Merina Kingdom | Madagascar
+- Ayyubid Sultanate
+- Almohad Caliphate
+- Marinid — Marinids
+- Saadi — Saadian
+- Alaouite
+- Hafsid
+- Ziyanid
+- Idrisid
+- Aghlabid
+- Tulunid
+- Ikhshidid
+- Muhammad Ali dynasty — Khedivate of Egypt
+- Mahdist State — Mahdist Sudan
+- Umayyad Caliphate of Córdoba — Caliphate of Córdoba | Cordoba Caliphate | Al-Andalus
+- Nasrid — Emirate of Granada | Granada
+- Ottoman Caliphate
+- Islamic empire — Muslim empire
+- Buyid — Buyids
+- Samanid — Samanids
+- Tahirid
+- Saffarid
+- Hamdanid
+- Zengid
+- Seljuk Sultanate of Rum — Sultanate of Rum
+- Great Seljuk Empire
+- Ak Koyunlu — Aq Qoyunlu
+- Kara Koyunlu — Qara Qoyunlu
+- Afsharid dynasty — Nader Shah
+- Zand — Zand dynasty
+- Pahlavi
+- Parthian Arsacid — Arsacid Empire
+- Antigonid — Antigonid Macedonia
+- Attalid — Pergamon
+- Kingdom of Pontus
+- Bosporan Kingdom
+- Neo-Hittite
+- Phrygia
+- Urartian
+- Merovingian — Merovingians
+- Ostrogothic Kingdom — Ostrogoths
+- Visigothic Kingdom — Visigoths
+- Vandal Kingdom — Vandals
+- Lombards — Lombard Kingdom
+- Burgundians — Burgundy | Duchy of Burgundy | Burgundian State
+- Gothic Empire — Goths
+- Norman Empire — Normans
+- Prussia — Kingdom of Prussia | Prussian Empire
+- Brandenburg-Prussia
+- Habsburg Monarchy
+- Grand Duchy of Lithuania
+- Teutonic Order — Teutonic Knights
+- Muscovy — Grand Duchy of Moscow
+- Crimean Khanate
+- Kazan Khanate
+- Astrakhan Khanate
+- Sibir Khanate
+- First Bulgarian Empire — Second Bulgarian Empire
+- Despotate of Epirus
+- Venice Republic — Venetian Republic | Serenissima
+- Genoese Empire — Republic of Genoa
+- Papal States — Papacy
+- Kingdom of Naples — Kingdom of the Two Sicilies | Two Sicilies
+- Kingdom of Sicily
+- Aragon — Crown of Aragon | Aragonese Empire
+- Iberian Union
+- Napoleonic France
+- Italian colonial empire
+- Spanish Habsburgs
+- Austrian Habsburgs
+- Norwegian Empire — Norway
+- Courland — Duchy of Courland
+- Brandenburg
+- Belgian colonial empire
+- German colonial empire
+- Song dynasty — Song Empire
+- Ndebele Kingdom — Mthwakazi | Matabele Kingdom
+- Omani Empire — Zanzibar Sultanate | Sultanate of Zanzibar
+- Kingdom of Israel — United Monarchy | Davidic kingdom
+- Hasmonean Kingdom — Hasmoneans
+- Sumer — Sumerians | Sumerian Empire
+- Lydia — Lydian Empire | Croesus
+- Teotihuacan
+- Zapotec — Zapotecs
+- Mixtec — Mixtecs
+- Moche
+- Nazca
+- Muisca
+- Cahokia — Mississippian culture
+- Iroquois Confederacy — Haudenosaunee
+- Powhatan Confederacy
+- Vikings — Viking Empire
 
 ### Tier 6: rare jackpots (2)
 

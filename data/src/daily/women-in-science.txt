@@ -4,51 +4,51 @@ category: science
 flavor: They counted stars, cracked codes and split atoms, often unthanked. The deep has a long memory.
 rules: Any woman known for her work in science, medicine, maths or engineering, past or present, by name.
 ---
-1 Marie Curie | Curie | Madame Curie | Marie Skłodowska-Curie | Marie Sklodowska Curie
-1 Ada Lovelace | Lovelace | Augusta Ada King
-2 Rosalind Franklin | Franklin
-2 Jane Goodall | Goodall
-2 Florence Nightingale | Nightingale
-2 Katherine Johnson
-2 Grace Hopper | Admiral Grace Hopper
-2 Hedy Lamarr | Lamarr
-2 Rachel Carson | Carson
+1 Marie Curie | Curie | Madame Curie | Marie Skłodowska-Curie | Marie Sklodowska Curie | Marie Currie | Maria Skłodowska | Maria Sklodowska | Marie Sklodowska | Mme Curie | Marie Curry
+1 Ada Lovelace | Lovelace | Augusta Ada King | Ada Byron | Countess of Lovelace | Ada King | Lady Lovelace
+2 Rosalind Franklin | Franklin | Rosalind Frankin | Rosaline Franklin
+2 Jane Goodall | Goodall | Dame Jane Goodall | Jane Goodal
+2 Florence Nightingale | Nightingale | Lady with the Lamp | Florence Nightengale
+2 Katherine Johnson | Katherine Johnston | Katharine Johnson | Katherine Goble
+2 Grace Hopper | Admiral Grace Hopper | Grace Murray Hopper | Amazing Grace | Rear Admiral Grace Hopper
+2 Hedy Lamarr | Lamarr | Hedy Lamar | Hedwig Kiesler
+2 Rachel Carson | Carson | Rachael Carson
 2 Mary Anning | Anning
-2 Lise Meitner | Meitner
-2 Emmy Noether | Noether
-2 Dorothy Hodgkin | Dorothy Crowfoot Hodgkin
+2 Lise Meitner | Meitner | Lisa Meitner
+2 Emmy Noether | Noether | Emmy Nöther | Amalie Noether
+2 Dorothy Hodgkin | Dorothy Crowfoot Hodgkin | Hodgkin
 2 Barbara McClintock | McClintock
 2 Jennifer Doudna | Doudna
-2 Valentina Tereshkova | Tereshkova
-2 Sally Ride | Ride
+2 Valentina Tereshkova | Tereshkova | Valentina Tereshkova cosmonaut
+2 Sally Ride | Ride | Sally Kristen Ride
 2 Mae Jemison | Jemison
-2 Dian Fossey | Fossey
+2 Dian Fossey | Fossey | Diane Fossey
 2 Henrietta Swan Leavitt | Henrietta Leavitt | Leavitt
-2 Caroline Herschel
+2 Caroline Herschel | Caroline Hershel
 2 Cecilia Payne | Cecilia Payne-Gaposchkin
 2 Vera Rubin | Rubin
 2 Jocelyn Bell Burnell | Jocelyn Bell
-2 Chien-Shiung Wu | C. S. Wu
-2 Gertrude Elion | Elion
+2 Chien-Shiung Wu | C. S. Wu | Wu Chien-Shiung | Madame Wu
+2 Gertrude Elion | Elion | Trudy Elion | Gertrude B. Elion
 2 Tu Youyou
-2 Elizabeth Blackburn | Blackburn
-2 Fiona Wood
-2 Katalin Karikó | Katalin Kariko | Kariko
+2 Elizabeth Blackburn | Blackburn | Liz Blackburn
+2 Fiona Wood | Dr Fiona Wood | Spray-on skin
+2 Katalin Karikó | Katalin Kariko | Kariko | Kati Kariko
 2 Emmanuelle Charpentier | Charpentier
 2 Donna Strickland | Strickland
 3 Andrea Ghez | Ghez
-3 Maryam Mirzakhani | Mirzakhani
+3 Maryam Mirzakhani | Mirzakhani | Maryam Mirzakani
 3 Hypatia
 3 Sophie Germain | Germain
 3 Mary Somerville | Somerville
-3 Irène Joliot-Curie | Irene Joliot-Curie
-3 Gerty Cori | Cori
-3 Rita Levi-Montalcini
+3 Irène Joliot-Curie | Irene Joliot-Curie | Irene Curie
+3 Gerty Cori | Cori | Gerty Theresa Cori
+3 Rita Levi-Montalcini | Levi-Montalcini
 3 Françoise Barré-Sinoussi | Barre-Sinoussi
-3 Margaret Hamilton
-3+ Dorothy Vaughan | Mary Jackson
+3 Margaret Hamilton | Margaret Hamilton NASA
+3+ Dorothy Vaughan / Dorothy Vaughn | Mary Jackson
 3 Elizabeth Garrett Anderson
-3 Elizabeth Blackwell
+3 Elizabeth Blackwell | Dr Elizabeth Blackwell
 3 Mary Seacole | Seacole
 3 Nettie Stevens
 3 Lise Meitner
@@ -64,7 +64,7 @@ rules: Any woman known for her work in science, medicine, maths or engineering, 
 3 Peggy Whitson
 3 Eileen Collins
 3 Shirley Ann Jackson
-3 Temple Grandin | Grandin
+3 Temple Grandin | Grandin | Mary Temple Grandin
 3 Gladys West
 3 Rosalind Picard
 3 Fei-Fei Li
@@ -76,9 +76,9 @@ rules: Any woman known for her work in science, medicine, maths or engineering, 
 3 Patricia Bath
 3 Virginia Apgar | Apgar score
 3 Hildegard of Bingen
-3 Émilie du Châtelet | Emilie du Chatelet
+3 Émilie du Châtelet | Emilie du Chatelet | Du Chatelet
 3 Maria Gaetana Agnesi | Agnesi
-3 Sofia Kovalevskaya | Kovalevskaya
+3 Sofia Kovalevskaya | Kovalevskaya | Sofya Kovalevskaya | Sonya Kovalevsky
 3 Mary Cartwright
 3 Karen Uhlenbeck
 3 Hattie Alexander
@@ -88,3 +88,6 @@ rules: Any woman known for her work in science, medicine, maths or engineering, 
 6 Wang Zhenyi :: A Qing dynasty astronomer who, in the 1700s, used a lamp, a mirror and a round table to show how eclipses work. She died at 29.
 x Scientist | Science | Doctor | Nurse | Engineer | Mathematician | Astronaut :: Which woman? The deep wants a name.
 x Albert Einstein | Isaac Newton | Charles Darwin | Stephen Hawking | Nikola Tesla :: A great scientist, but not a woman.
+# Widened 29 Nov 2026
+2+ Margaret Mead | Jane Cooke Wright | Elizabeth Fulhame | Margaret Burbidge | Beatrice Tinsley | Vera Gede | Jane Marcet | Marie-Anne Paulze Lavoisier / Marie-Anne Lavoisier | Anna Atkins | Marianne North | Maria Sibylla Merian / Merian | Mary Leakey | Lynn Margulis | Esther Lederberg | Rosalyn Yalow / Rosalyn Sussman Yalow | May-Britt Moser | Ada Yonath | Carol Greider | Linda Buck | Christiane Nüsslein-Volhard / Christiane Nusslein-Volhard | Frances Arnold | Anne L'Huillier / Anne L'Huiller | Claudia Goldin | Elinor Ostrom | Esther Duflo | Wangari Maathai | Jane Lubchenco | Sylvia Earle | Eugenie Clark / Shark Lady | Biruté Galdikas / Birute Galdikas | Cynthia Moss | Joy Adamson | Louise Leakey | Meave Leakey | Ruth Benedict | Marie Stopes | Sophia Jex-Blake | Constance Stone | Lilian Cooper | Dame Jean Macnamara / Jean Macnamara | Elizabeth Kenny / Sister Kenny | Isobel Bennett | Georgina Sweet | Ida Brown | Dorothy Hill | Pauline Ladiges | Nancy Millis | Marilyn Renfree | Emma Johnston | Tanya Monro | Lisa Harvey-Smith | Veena Sahajwalla | Cathy Foley | Amanda Barnard | Jenny Graves / Jennifer Graves | Ingrid Scheffer | Ruth Bishop | Frances Separovic | Nancy Grace Roman | Jill Tarter | Carolyn Porco | Carolyn Shoemaker | Annie Easley | Christine Darden | Mary Golda Ross | Valerie Thomas | Radia Perlman | Frances Allen / Fran Allen | Barbara Liskov | Adele Goldberg | Shafi Goldwasser | Jean Bartik / Betty Jean Jennings | Kathleen Booth | Mary Kenneth Keller | Karen Spärck Jones / Karen Sparck Jones | Evelyn Boyd Granville | Joan Feynman | Hertha Ayrton | Madam C. J. Walker / Madam C.J. Walker | Aglaonice | Trotula / Trota of Salerno | Merit-Ptah / Merit Ptah | Tapputi | En Hedu'anna / Enheduanna | Maria the Jewess / Mary the Jewess | Theano | Fatima al-Fihri | Laura Bassi | Maria Winkelmann | Elena Cornaro Piscopia | Mary Agnes Chase | Florence Bascom | Alice Hamilton | Florence Sabin | Mary Putnam Jacobi | Rebecca Lee Crumpler | Mary Edwards Walker | Antonia Novello | Helen Taussig | Leta Hollingworth | Mamie Phipps Clark | Mary Whiton Calkins | Margaret Floy Washburn | Karen Horney | Anna Freud | Melanie Klein | Mary Ainsworth | Elisabeth Kübler-Ross / Elisabeth Kubler-Ross | Virginia Johnson | Jane Wright | Antonia Maury | Annie Maunder | Margaret Lindsay Huggins | Agnes Clerke | Mary Proctor | Maria Cunitz | Elisabeth Hevelius | Hu Hesheng | Xie Xide | Tessy Thomas | Asima Chatterjee | Janaki Ammal / E. K. Janaki Ammal | Anandibai Joshi | Kamala Sohonie | Gagandeep Kang | Shakuntala Devi | Ritu Karidhal | Rana el Kaliouby | Samira Moussa | Hannah Fry | Sara Seager | Maggie Aderin-Pocock | Alice Roberts | Jo Dunkley | Sabine Hossenfelder | Lisa Randall | Janna Levin | Katie Bouman / Katherine Bouman | Tabetha Boyajian / Tabby's star | Natalie Batalha | Heidi Hammel | Margaret Geller | Sandra Faber | Wendy Freedman | Frances Kelsey | Dorothy Horstmann | Isabel Morgan | Pearl Kendrick | Grace Eldering | June Almeida | Sarah Gilbert / Dame Sarah Gilbert | Kizzmekia Corbett | Özlem Türeci / Ozlem Tureci | Carolyn Bertozzi | Marie Maynard Daly | Marguerite Perey | Harriet Brooks | Ida Noddack | Clara Immerwahr | Agnes Pockels | Edith Humphrey | Martha Chase | Mary-Claire King | Janet Rowley | Elizabeth Stern | Rachel Fuller Brown | Elizabeth Lee Hazen | Mary Sherman Morgan | Yvonne Brill | Edith Flanigen | Ellen Swallow Richards | Emily Roebling | Beatrice Shilling | Henrietta Vansittart | Sarah Guppy | Elsie Eaves | Kate Gleason | Olive Dennis | Mária Telkes / Maria Telkes | Dorothy Garrod | Gertrude Caton-Thompson | Kathleen Kenyon | Zelia Nuttall | Joy Buolamwini | Timnit Gebru | Daphne Koller | Cynthia Breazeal | Ayanna Howard | Regina Barzilay | Kathleen Antonelli | Ruth Teitelbaum | Marlyn Meltzer | Frances Spence | Betty Holberton | Lynn Conway | Sophie Wilson | Mary Lee Woods | Stephanie Shirley / Dame Stephanie Shirley | Wendy Hall | Sue Black | Virginia Henderson | Florence Wald | Cicely Saunders | Mary Breckinridge# Widened 29 Nov 2026
+3+ Hilde Mangold | Kalpana Chawla | Sunita Williams | Christina Koch | Jessica Meir | Kathryn Sullivan | Shannon Lucid | Judith Resnik | Helen Sharman | Samantha Cristoforetti | Chiaki Mukai | Svetlana Savitskaya | Stephanie Wilson | Tracy Caldwell Dyson | Anne McClain | Jessica Watkins | Kayla Barron | Wang Yaping | Liu Yang | Mary Anderson | Margaret Knight | Josephine Cochrane | Marion Donovan | Bette Nesmith Graham | Beulah Louise Henry | Martha Coston | Tabitha Babbitt | Sarah Boone | Edith Cavell | Clara Barton | Dorothea Dix | Clara Maass | Lillian Wald | Linda Richards | Mary Eliza Mahoney | Lucy Osburn | Vivian Bullwinkel | Helen Caldicott | Ruth Sanger | Tessa Wheeler | Emily Calandrelli

@@ -6,29 +6,29 @@ Rules: Any company or bank founded before 1900, still trading or long gone, by i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (289 answers)
+## Accepted now (713 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- East India Company — British East India Company
+- East India Company — British East India Company | English East India Company | East India Co
 - EIC
 - Honourable East India Company
 - John Company
 - HEIC
 - Dutch East India Company — VOC | Vereenigde Oostindische Compagnie | Dutch East India Co
-- Hudson's Bay Company — HBC | Hudson's Bay | The Bay
+- Hudson's Bay Company — HBC | Hudson's Bay | The Bay | Hudson Bay Company
 - Coca-Cola — Coke | The Coca-Cola Company
 - Ford — Ford Motor Company
-- Nintendo — Nintendo Koppai
-- Bank of England — The Old Lady of Threadneedle Street
+- Nintendo — Nintendo Koppai | Nintendo Co
+- Bank of England — The Old Lady of Threadneedle Street | BoE
 
-### Tier 2: common (231)
+### Tier 2: common (655)
 
-- Levi's — Levi Strauss | Levi Strauss & Co
-- Cadbury — Cadburys | Cadbury Brothers
-- Guinness — Arthur Guinness | Guinness brewery
+- Levi's — Levi Strauss | Levi Strauss & Co | Levi's jeans
+- Cadbury — Cadburys | Cadbury Brothers | Cadbury Schweppes
+- Guinness — Arthur Guinness | Guinness brewery | Guinness Storehouse | St James's Gate
 - Twinings — Twinings tea
 - Lloyd's of London — Lloyd's | Lloyd's Coffee House | Lloyds Bank | Lloyds TSB
 - Barclays — Barclays Bank
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - NAB — National Bank of Australasia | National Australia Bank
 - BHP — Broken Hill Proprietary | Broken Hill Proprietary Company | BHP Billiton
 - CSR — Colonial Sugar Refining | Colonial Sugar Refining Company
-- David Jones — DJs
+- David Jones — DJs | David Jones Limited
 - Myer
 - Arnott's — Arnott's Biscuits
 - Cascade — Cascade Brewery
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Henschke
 - Wolf Blass
 - AMP — Australian Mutual Provident | Australian Mutual Provident Society
-- Cobb & Co
+- Cobb & Co — Cobb & Co coaches
 - Bushells — Bushells tea
 - IXL — Henry Jones IXL
 - Rosella
@@ -79,13 +79,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boots
 - WHSmith
 - Debenhams
-- Rothschild — N M Rothschild | Rothschild & Co | Rothschilds
+- Rothschild — N M Rothschild | Rothschild & Co | Rothschilds | Rothschild bank
 - Coutts
 - Hoare's
 - C. Hoare & Co
 - Child & Co
 - Barings — Baring Brothers | Barings Bank
-- HSBC — Hongkong and Shanghai Banking Corporation | Hong Kong and Shanghai Bank
+- HSBC — Hongkong and Shanghai Banking Corporation | Hong Kong and Shanghai Bank | Hongkong Bank
 - Standard Chartered
 - Jardine Matheson — Jardines
 - Swire — Butterfield & Swire
@@ -110,21 +110,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hershey — Hershey's
 - Pepsi — Pepsi-Cola
 - Dr Pepper
-- Quaker Oats
+- Quaker Oats — Quaker
 - Wrigley — Wrigley's
 - Gillette
 - Kodak — Eastman Kodak
 - General Electric — GE
 - Westinghouse
-- AT&T
+- AT&T — American Telephone and Telegraph
 - Bell — Bell Telephone
 - Western Union
-- Singer
+- Singer — Singer sewing machines
 - Remington
 - Smith & Wesson
 - Colt
 - Winchester
-- Steinway
+- Steinway — Steinway & Sons
 - DuPont
 - Dow — Dow Chemical
 - Pfizer
@@ -257,6 +257,430 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Van Diemen's Land Company
 - Australian Agricultural Company
 - South Australian Company
+- Lea & Perrins
+- Colman's
+- Bovril
+- Marmite
+- Lyle's — Tate & Lyle
+- Rowntree's — Rowntree
+- Fry's — J S Fry | Fry's chocolate
+- Huntley & Palmers
+- McVitie's
+- Jacob's
+- Crosse & Blackwell
+- Gordon's — Gordon's gin
+- Tanqueray
+- Beefeater
+- Plymouth Gin
+- Jameson
+- Bushmills
+- Glenfiddich
+- Glenlivet
+- Johnnie Walker
+- Chivas Regal — Chivas
+- Dewar's
+- Laphroaig
+- Macallan
+- Bacardi
+- Hennessy
+- Rémy Martin
+- Martell
+- Courvoisier
+- Taittinger
+- Bollinger
+- Krug
+- Pommery
+- Laurent-Perrier
+- Mumm — G.H. Mumm
+- Piper-Heidsieck
+- Ruinart
+- Codorníu
+- Freixenet
+- Sandeman
+- Taylor's — Taylor's Port
+- Graham's — Graham's Port
+- Angostura
+- Jägermeister
+- Löwenbräu
+- Paulaner
+- Spaten
+- Weihenstephan
+- Erdinger
+- Warsteiner
+- Bitburger
+- Krombacher
+- Pilsner Urquell
+- Budweiser Budvar
+- Miller — Miller Brewing
+- Coors
+- Pabst — Pabst Blue Ribbon
+- Schlitz
+- Yuengling
+- Stella Artois — Stella
+- Leffe
+- Duvel
+- Chimay
+- Westmalle
+- Grolsch
+- Kronenbourg
+- San Pellegrino — S.Pellegrino
+- Evian
+- Perrier
+- Vichy
+- Moxie
+- Hires
+- Canada Dry
+- Pillsbury
+- Nabisco
+- Jell-O
+- Tootsie Roll
+- Ghirardelli
+- Baker's Chocolate
+- Folgers
+- Maxwell House
+- Lipton
+- Tetley
+- PG Tips — Brooke Bond
+- Ty-phoo
+- Dilmah
+- Lever Brothers
+- Reckitt — Reckitt & Colman
+- Vaseline — Chesebrough
+- Pond's
+- Burroughs Wellcome — Wellcome
+- Smith Kline
+- Squibb
+- Parke-Davis
+- Wyeth
+- Schering
+- Hoechst
+- Agfa
+- Edison — Edison Electric
+- Western Electric
+- NCR — National Cash Register
+- Burroughs
+- Sturm
+- Standard Oil
+- Carnegie Steel
+- Bethlehem Steel
+- Union Pacific
+- Central Pacific
+- Canadian Pacific
+- Grand Trunk
+- Great Western Railway — GWR
+- London and North Western Railway
+- Midland Railway
+- P&O — Peninsular and Oriental
+- Cunard
+- White Star Line — White Star
+- Blue Funnel
+- Adelaide Steamship
+- Huddart Parker
+- Montgomery Ward
+- Bloomingdale's
+- Woolworth — Woolworths | F W Woolworth
+- Lord & Taylor
+- Brooks Brothers
+- Abercrombie & Fitch — Abercrombie
+- L.L. Bean
+- Burberry
+- Aquascutum
+- Barbour
+- Clarks
+- Turnbull & Asser
+- Gieves & Hawkes
+- Truefitt & Hill
+- Yardley
+- Crabtree
+- Paxton & Whitfield
+- Prestat
+- Charbonnel et Walker
+- Ladurée
+- Fauchon
+- Le Bon Marché — Bon Marché
+- Galeries Lafayette
+- Printemps
+- Au Printemps
+- La Samaritaine
+- KaDeWe
+- El Corte Inglés
+- Citroën
+- Dunlop
+- Goodyear
+- Firestone
+- Bridgestone
+- Continental
+- Rover — Rover Company
+- Raleigh
+- BSA — Birmingham Small Arms
+- Vickers
+- Armstrong Whitworth
+- Dow Jones & Company — Wall Street Journal
+- John Murray
+- Longman — Longmans
+- Houghton Mifflin
+- Wiley — John Wiley & Sons
+- Elsevier
+- Springer
+- Bonhams
+- Bechstein
+- Bösendorfer
+- Martin — C. F. Martin
+- Selmer
+- Hohner
+- Ludwig
+- Boosey & Hawkes
+- Decca
+- Pathé
+- Otis — Otis Elevator
+- Kohler
+- Stanley — Stanley Works
+- John Deere — Deere
+- McCormick
+- Sunshine Harvester — H V McKay
+- Elders — Elder Smith
+- Dalgety
+- Goldsbrough Mort
+- Grace Bros — Grace Brothers
+- Anthony Hordern's
+- Mark Foy's
+- Farmer's
+- Boans
+- Foy & Gibson
+- Buckley & Nunn
+- Georges
+- Ball & Welch
+- Harris Scarfe
+- Angus & Robertson
+- Dymocks
+- Rigby
+- Sands & McDougall
+- Allen's
+- Hoadley's
+- Hardys — Thomas Hardy
+- Wynns — Wynns Coonawarra
+- Tahbilk — Chateau Tahbilk
+- McWilliam's
+- Bank of Adelaide
+- Bank of Victoria
+- Bank of Queensland — BOQ
+- Queensland National Bank
+- Colonial Mutual
+- MLC — Mutual Life Association
+- National Mutual
+- Perpetual — Perpetual Trustee
+- Trust Company
+- Bank of New Zealand — BNZ
+- Union Steam Ship
+- Bank of Montreal
+- Royal Bank of Canada — RBC
+- Scotiabank — Bank of Nova Scotia
+- TD — Toronto-Dominion
+- CIBC
+- Molson
+- Labatt
+- Hiram Walker
+- Bank of Ireland
+- Allied Irish
+- Hambros
+- Schroders
+- Kleinwort
+- Lazard
+- Warburg
+- Morgan Grenfell
+- Brown Shipley
+- Cazenove
+- Prudential
+- Aviva — Norwich Union
+- Legal & General
+- Standard Life
+- Scottish Widows
+- Sun Fire Office — Sun Alliance
+- Aetna
+- Travelers
+- MetLife — Metropolitan Life
+- New York Life
+- Hartford
+- Cigna
+- Chase — Chase Manhattan | Manhattan Company
+- Wachovia
+- Mellon
+- Northern Trust
+- State Street
+- PNC
+- Brown Brothers Harriman
+- Kuhn, Loeb
+- Moody's
+- Standard & Poor's — S&P
+- Dun & Bradstreet
+- Deloitte
+- PwC — Price Waterhouse | Coopers & Lybrand
+- KPMG — Peat Marwick
+- Ernst & Young — EY
+- Arthur Andersen
+- Linklaters
+- Freshfields
+- Slaughter and May
+- New York Stock Exchange — NYSE
+- London Stock Exchange — LSE
+- Amsterdam Stock Exchange
+- Christofle
+- Baccarat
+- Lalique
+- Guerlain
+- Houbigant
+- Caron
+- Boucheron
+- Chaumet
+- Mellerio
+- Breguet
+- Vacheron Constantin
+- Audemars Piguet
+- Jaeger-LeCoultre
+- Longines
+- TAG Heuer — Heuer
+- Zenith
+- Tissot
+- IWC
+- Blancpain
+- Ulysse Nardin
+- Victorinox
+- Maggi
+- Knorr
+- Suchard
+- Cailler
+- Sprüngli
+- Läderach
+- Droste
+- Neuhaus
+- Stollwerck
+- Milka
+- Bahlsen
+- Dr. Oetker
+- Kühne
+- Henkel
+- Beiersdorf — Nivea
+- 4711
+- Wella
+- Steiff
+- Märklin
+- Rosenthal
+- WMF
+- Zwilling — Zwilling J.A. Henckels | Henckels
+- Wüsthof
+- Voigtländer
+- Rodenstock
+- Hapag
+- Norddeutscher Lloyd
+- Hamburg Süd
+- Bertelsmann
+- AEG
+- Linde
+- Merck KGaA
+- Boehringer
+- Staedtler
+- Pelikan
+- Waterman
+- Cross — A.T. Cross
+- Milton Bradley
+- Parker Brothers
+- Spalding
+- Rawlings
+- Sherrin
+- Fyffes
+- Del Monte
+- Hormel
+- Tabasco — McIlhenny
+- Horlicks
+- Cerebos
+- Saxa
+- Hovis
+- Warburtons
+- Allinson
+- Ralston Purina — Purina
+- Oxo
+- HP Sauce
+- Branston
+- Baxters
+- Bassett's
+- Terry's
+- Peek Frean — Peek Freans
+- Taylors of Harrogate — Bettys
+- Lyons — J. Lyons
+- The Times — Times of London
+- Reuters
+- Oxford University Press — OUP
+- Cambridge University Press — CUP
+- Encyclopaedia Britannica — Britannica
+- Sotheby's
+- Christie's
+- Carl Zeiss — Zeiss
+- Royal Bank of Scotland — RBS
+- Bank of Scotland
+- Midland Bank
+- Clydesdale Bank
+- Lloyd's Register
+- Baltic Exchange
+- The Economist
+- Sydney Morning Herald — SMH
+- The Age
+- John Fairfax — Fairfax
+- New York Times
+- Thomas Cook
+- Burns Philp
+- Pony Express
+- Sanitarium
+- Holden — Holden & Frost
+- Armour
+- Swift & Company
+- William Collins — Collins
+- Hachette
+- Macmillan
+- Harper & Brothers — Harper
+- Gaumont
+- Deutz
+- Mannesmann
+- Sandoz
+- Ciba — Geigy
+- Upjohn
+- Beecham's — Beecham
+- Amstel
+- Birra Moretti — Moretti
+- Lanson
+- Pimm's
+- Pears — Pears soap
+- Orlando Wines
+- Hardy Brothers
+- Angus & Coote
+- Equitable Life
+- Phoenix Assurance
+- Royal Exchange Assurance
+- Chubb
+- Mutual of New York
+- Express Dairy
+- Fox's Biscuits
+- Carr's
+- Bird's Custard
+- Royal Dutch Petroleum
+- Shell Transport and Trading
+- Joseph Rank — Rank Hovis
+- Pennsylvania Railroad
+- Baltimore and Ohio Railroad — B&O Railroad
+- Brockhaus
+- Langenscheidt
+- Bundaberg Rum — Bundy
+- J. I. Case — Case
+- Massey-Harris
+- Holt Manufacturing
+- Gramophone Company
+- Columbia Records
+- Marconi
+- Royal Enfield
+- Triumph
+- Vauxhall
+- Alcoa
+- Avon
+- Washburn-Crosby
 
 ### Tier 3: known to fans (45)
 
@@ -299,7 +723,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Berry Bros. & Rudd — Berry Bros
 - Justerini & Brooks
 - Schweppes
-- Bass
+- Bass — Bass Brewery
 - Whitbread
 - Truman's — Truman
 - Courage

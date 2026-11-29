@@ -4,17 +4,17 @@ category: nature
 flavor: The country once rode on the sheep's back. The deep counts them, endlessly, and never sleeps.
 rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 ---
-1 Merino | Merinos | Australian Merino
+1 Merino | Merinos | Australian Merino | Saxon Merino | Spanish Merino | Superfine Merino | Merrino
 2 Suffolk
-2 Dorper
+2 Dorper | White Dorper
 2 Border Leicester
-2 Corriedale
-2 Poll Dorset | Dorset | Dorset Horn
+2 Corriedale | Coriedale
+2 Poll Dorset | Dorset | Dorset Horn | Polled Dorset
 2 Romney | Romney Marsh
 2 Texel
 2 Jacob | Jacob sheep
 2 Herdwick
-2 Cheviot
+2 Cheviot | North Country Cheviot | Brecknock Hill Cheviot
 2 Southdown
 2 Wiltshire Horn | Wiltshire
 2 Blackface | Scottish Blackface
@@ -27,7 +27,7 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 2 Drysdale
 2 Damara
 2 Awassi
-2 Karakul | Astrakhan
+2 Karakul | Astrakhan | Qaraqul
 2 Dohne | Dohne Merino
 3 SAMM | South African Meat Merino
 3 White Suffolk
@@ -51,7 +51,7 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 3 Navajo-Churro | Churro
 3 Katahdin
 3 Barbados Blackbelly
-3 East Friesian | Friesian milk sheep
+3 East Friesian | Friesian milk sheep | East Friesland
 3 Lacaune
 3 Assaf
 3 Valais Blacknose
@@ -82,3 +82,5 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 6 Shrek | Shrek the sheep :: A New Zealand merino that hid in caves for six years. When found in 2004 he was shorn on live TV, and his fleece weighed 27 kg.
 x Sheep | Lamb | Ram | Ewe | Wether | Hogget | Mutton | Wool | Fleece :: Which breed? The deep wants a name.
 x Goat | Goats | Alpaca | Llama | Angora | Cashmere | Mohair :: Woolly, but not a sheep.
+# Widened 29 Nov 2026
+4+ Devon Closewool | Devon and Cornwall Longwool | Dartmoor | Exmoor Horn | Portland | Cotswold | Norfolk Horn | Whitefaced Woodland | Derbyshire Gritstone | Lonk | Rough Fell | Dalesbred | Masham | Beulah Speckled Face | Llanwenog | Welsh Hill Speckled | Balwen | Black Welsh Mountain | Hill Radnor | Castlemilk Moorit | Boreray | Greyface Dartmoor | White Face Dartmoor | Ouessant / Ushant | Vendéen / Vendeen | Mouton Charollais | Berrichon du Cher | Manech | Basco-béarnaise | Comisana | Bergamasca | Biellese | Churra | Latxa | Manchega | Rasa Aragonesa | Serra da Estrela | Bordaleira | Skudde | Heidschnucke | Rhön / Rhoen | Coburger Fuchsschaf | Bentheimer Landschaf | Pomeranian Coarsewool | Merinofleischschaf | Drenthe Heath | Kempen Heath | Zeeland milk sheep | Spælsau / Spaelsau | Norwegian White | Villsau | Gute / Gutefår | Rya | Swedish Finewool | Åland | Romanov | Edilbaev / Edilbay | Kalmyk | Tsigai / Tsigaya | Pramenka | Karakachan | Ruda | Chios | Karagouniko | Sfakia | Kivircik | Akkaraman | Morkaraman | Najdi | Barbarine | Ouled Djellal | Beni Guil | Sardi | D'man | Timahdite | Djallonke | West African Dwarf | Red Maasai | Blackhead Persian | Van Rooy | Meatmaster | Afrino | Namaqua Afrikaner | Bikaneri | Deccani | Garole | Nellore | Chokla | Changthangi | Small-tailed Han | Hu sheep | Ujumqin | Kazakh fat-rumped | Hissar / Hissardale | Tuj | Tushin | Gissar | Columbia | Targhee | Montadale | Polypay | Gulf Coast Native | Hog Island | St. Croix / St Croix | Poll Merino | Tukidale | Borderdale | Cormo | South Suffolk | Poll Wiltshire / Polled Wiltshire | Badger Face Welsh Mountain / Torddu / Torwen

@@ -4,45 +4,45 @@ category: science
 flavor: Coal, sun, wind and atoms split in half. The deep still runs on the oldest one: pressure and darkness.
 rules: Any fuel or source used to make power or heat, renewable or not.
 ---
-1 Solar | Solar power | Solar energy | Sun | Sunlight | Solar panels
-1 Wind | Wind power | Wind energy | Wind turbines | Wind farm
-1 Coal
-1 Nuclear | Nuclear power | Nuclear energy | Nuclear fission | Fission | Uranium
-1 Oil | Petroleum | Crude oil | Petrol | Gasoline | Diesel
-1 Gas | Natural gas | LNG | Methane
-1 Hydro | Hydroelectric | Hydroelectricity | Hydropower | Water | Dams | Hydro power
-2 Geothermal | Geothermal energy | Geothermal power
-2 Tidal | Tidal power | Tidal energy | Tides
+1 Solar | Solar power | Solar energy | Sun | Sunlight | Solar panels | Photovoltaic | PV | Solar PV | Rooftop solar
+1 Wind | Wind power | Wind energy | Wind turbines | Wind farm | Offshore wind
+1 Coal | Coal power | Bituminous coal
+1 Nuclear | Nuclear power | Nuclear energy | Nuclear fission | Fission | Uranium | Atomic energy | Atomic power
+1 Oil | Petroleum | Crude oil | Petrol | Gasoline | Diesel | Crude | Fuel oil | Heating oil | Black gold
+1 Gas | Natural gas | LNG | Methane | Liquefied natural gas | CNG | Town gas
+1 Hydro | Hydroelectric | Hydroelectricity | Hydropower | Water | Dams | Hydro power | Hydroelectric power | Water power | Water wheel
+2 Geothermal | Geothermal energy | Geothermal power | Hot rocks
+2 Tidal | Tidal power | Tidal energy | Tides | Tidal stream
 2 Wave | Wave power | Wave energy | Waves
-2 Biomass | Biofuel | Biofuels | Bioenergy
-2 Wood | Firewood | Timber | Logs
-2 Hydrogen | Green hydrogen | Fuel cell | Hydrogen fuel cell
-2 Nuclear fusion | Fusion
-2 Ethanol | Bioethanol
+2 Biomass | Biofuel | Biofuels | Bioenergy | Wood pellets | Pellets
+2 Wood | Firewood | Timber | Logs | Wood fire
+2 Hydrogen | Green hydrogen | Fuel cell | Hydrogen fuel cell | Blue hydrogen
+2 Nuclear fusion | Fusion | Fusion power
+2 Ethanol | Bioethanol | E10 | E85
 2 Biodiesel
 2 Biogas
-2 Batteries | Battery
-2 Food | Calories
-2 Kerosene | Paraffin | Jet fuel
-2 LPG | Propane | Butane | Autogas
+2 Batteries | Battery | Lithium battery | Lithium-ion battery | Battery storage
+2 Food | Calories | Kilojoules
+2 Kerosene | Paraffin | Jet fuel | Lamp oil
+2 LPG | Propane | Butane | Autogas | Liquefied petroleum gas | Bottled gas
 2 Charcoal
 2 Peat
 2 Muscle power | Human power | Pedal power | Elbow grease
-2 Animal power | Horses | Oxen
-2 Coal seam gas | Fracking | Shale gas | Coal seam
-2 Oil sands | Tar sands | Shale oil
+2 Animal power | Horses | Oxen | Horse power
+2 Coal seam gas | Fracking | Shale gas | Coal seam | CSG | Coalbed methane
+2 Oil sands | Tar sands | Shale oil | Bitumen | Oil shale
 3 Thorium
 3 Plutonium
 3 Lignite | Brown coal
 3 Anthracite | Black coal | Coke
-3 Dung | Cow dung | Manure
+3 Dung | Cow dung | Manure | Cow pats
 3 Tallow
 3 Landfill gas
 3 Waste-to-energy | Rubbish | Garbage | Incineration
-3 Ocean thermal energy | OTEC
+3 Ocean thermal energy | OTEC | Ocean thermal energy conversion
 3 Osmotic power | Blue energy | Salinity gradient
-3 Pumped hydro | Snowy 2.0
-3 Concentrated solar | Solar thermal | CSP
+3 Pumped hydro | Snowy 2.0 | Pumped storage
+3 Concentrated solar | Solar thermal | CSP | Concentrated solar power
 3 Solar hot water
 3 Heat pump
 3 Static electricity
@@ -59,3 +59,5 @@ rules: Any fuel or source used to make power or heat, renewable or not.
 3 Ammonia
 6 Whale oil | Sperm oil | Spermaceti :: Oil from whales lit the lamps of the 1800s and sent whalers to every ocean. The deep remembers what it cost the whales.
 x Energy | Power | Electricity | Fuel | Power station | Power plant | Grid | Renewable | Renewables | Fossil fuel | Fossil fuels :: Which source? The deep wants a name.
+# Widened 29 Nov 2026
+4+ Uranium-235 / U-235 | Deuterium | Tritium | Helium-3 | Antimatter | Candle / Candles / Wax | Beeswax | Whale blubber | Seal oil | Fish oil | Vegetable oil / Used cooking oil / Cooking oil | Palm oil | Canola oil / Rapeseed oil | Straw | Switchgrass | Wood chips | Camel dung | Yak dung | Sewage / Sewage gas | Methanol | Butanol | Synthetic fuel / Synfuel / E-fuel / E-fuels | Sustainable aviation fuel / SAF | Biochar | Coal gas | Coke oven gas | Producer gas | Water gas | Acetylene | Naphtha | Bunker fuel | Heavy fuel oil | Gunpowder / Black powder | Rocket fuel / Liquid hydrogen / Liquid oxygen | Space solar / Space-based solar power | Kite power / Airborne wind | Run-of-river | Micro hydro | Dynamo / Hand crank / Wind-up | Fire | Steam / Steam power | Flow battery

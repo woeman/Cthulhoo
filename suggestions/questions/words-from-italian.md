@@ -1,6 +1,6 @@
 # Name a word English has borrowed from Italian.
 
-Question id: `italian-loanwords` · category: language · source: `data/daily-more.json`
+Question id: `words-from-italian` · category: language · source: `data/daily-more.json`
 
 Rules: Any English word taken from Italian, including food, music, art and everyday words.
 

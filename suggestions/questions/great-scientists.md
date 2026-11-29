@@ -1,6 +1,6 @@
 # Name a famous scientist.
 
-Question id: `famous-scientists` · category: science · source: `data/daily-more.json`
+Question id: `great-scientists` · category: science · source: `data/daily-more.json`
 
 Rules: Any real scientist from any field and era, by name or a well-known nickname.
 

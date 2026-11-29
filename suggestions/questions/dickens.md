@@ -6,64 +6,68 @@ Rules: Any novel, novella or story by Charles Dickens, or any of his characters,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (176 answers)
+## Accepted now (417 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (7)
+### Tier 1: what most people say (8)
 
-- Oliver Twist — Oliver
-- A Christmas Carol
-- Great Expectations
-- David Copperfield — Copperfield
+- Oliver Twist — Oliver | Oliver Twist book | Oliver the musical | Oliver Twiss
+- A Christmas Carol — Christmas Carroll | A Christmas Carrol
+- Great Expectations — Great Expectation
+- David Copperfield — Copperfield | Davy Copperfield | Copperfeild
 - A Tale of Two Cities
-- Ebenezer Scrooge — Scrooge
-- Fagin
+- Ebenezer Scrooge — Scrooge | Ebeneezer Scrooge | Ebenezer | Scrooge McDuck
+- Fagin — Fagan | Fagen
+- Charles Dickens — Dickens | Boz the writer
 
-### Tier 2: common (32)
+### Tier 2: common (35)
 
 - Bleak House
-- Hard Times
-- Little Dorrit — Amy Dorrit | Dorrit
-- Nicholas Nickleby — Nickleby
-- The Pickwick Papers — Pickwick | Mr Pickwick | Samuel Pickwick
-- The Old Curiosity Shop — Little Nell | Nell Trent
-- Our Mutual Friend
-- Dombey and Son — Dombey | Paul Dombey | Florence Dombey
-- Martin Chuzzlewit — Chuzzlewit
-- Barnaby Rudge
-- The Mystery of Edwin Drood — Edwin Drood | Drood
+- Hard Times — Hard Time
+- Little Dorrit — Amy Dorrit | Dorrit | Little Dorritt | Little Dorit | Little Dorrit herself
+- Nicholas Nickleby — Nickleby | Nicholas | Nicholas Nickelby | Nicolas Nickleby
+- The Pickwick Papers — Pickwick | Mr Pickwick | Samuel Pickwick | Pickwick Club | The Posthumous Papers of the Pickwick Club
+- The Old Curiosity Shop — Little Nell | Nell Trent | Old Curiousity Shop | Nell
+- Our Mutual Friend — Mutual Friend
+- Dombey and Son — Dombey | Paul Dombey | Florence Dombey | Little Paul
+- Martin Chuzzlewit — Chuzzlewit | Martin Chuzzelwit
+- Barnaby Rudge — Barnaby Rudge book
+- The Mystery of Edwin Drood — Edwin Drood | Drood | Edwin Drood mystery
 - Artful Dodger — Dodger | Jack Dawkins
-- Bill Sikes — Sikes
-- Nancy
-- Mr Bumble — Bumble
-- Pip — Philip Pirrip
-- Miss Havisham — Havisham
+- Bill Sikes — Sikes | Bill Sykes | Sykes
+- Nancy — Nancy from Oliver
+- Mr Bumble — Bumble | Beadle Bumble | The Beadle
+- Pip — Philip Pirrip | Phillip Pirrip
+- Miss Havisham — Havisham | Miss Haversham | Havesham
 - Estella
 - Magwitch — Abel Magwitch | Provis
 - Joe Gargery — Joe
-- Tiny Tim — Tim Cratchit
-- Bob Cratchit — Cratchit | Cratchits
-- Jacob Marley — Marley | Marley's Ghost
-- Ghost of Christmas Past — Ghost of Christmas Present | Ghost of Christmas Yet to Come | Ghost of Christmas Future
-- Uriah Heep — Heep
-- Mr Micawber — Micawber | Wilkins Micawber
-- Betsey Trotwood — Aunt Betsey
+- Tiny Tim — Tim Cratchit | Tiny Tim Cratchit
+- Bob Cratchit — Cratchit | Cratchits | Bob Crachit | Bob Cratchett | Cratchett | Mrs Cratchit
+- Jacob Marley — Marley | Marley's Ghost | Ghost of Jacob Marley
+- Ghost of Christmas Past — Ghost of Christmas Present | Ghost of Christmas Yet to Come | Ghost of Christmas Future | Christmas Past | Christmas Present | Christmas Yet to Come | Christmas Future | Ghosts of Christmas | The three ghosts | Three spirits
+- Uriah Heep — Heep | Uriah Heap | Uriah
+- Mr Micawber — Micawber | Wilkins Micawber | Mrs Micawber
+- Betsey Trotwood — Aunt Betsey | Betsy Trotwood | Trotwood
 - Peggotty — Clara Peggotty | Dan Peggotty | Little Em'ly
 - Steerforth — James Steerforth
 - Agnes Wickfield — Agnes
-- Sydney Carton — Carton
+- Sydney Carton — Carton | Sidney Carton
 - Charles Darnay — Darnay
+- Scrooged
+- Mickey's Christmas Carol
+- Bah humbug
 
-### Tier 3: known to fans (135)
+### Tier 3: known to fans (368)
 
-- Madame Defarge — Defarge
+- Madame Defarge — Defarge | Madam Defarge | Ernest Defarge | Monsieur Defarge | Defarges
 - Lucie Manette — Doctor Manette | Dr Manette
 - Wackford Squeers — Squeers | Smike
 - Sam Weller — Weller
 - Quilp — Daniel Quilp
 - Esther Summerson
-- Lady Dedlock
+- Lady Dedlock — Honoria Dedlock
 - Jarndyce — Jarndyce and Jarndyce
 - Mr Tulkinghorn — Tulkinghorn
 - Krook
@@ -84,18 +88,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Charley Bates
 - Mr Jaggers — Jaggers
 - Wemmick
-- Herbert Pocket
+- Herbert Pocket — Herbert
 - Pumblechook
 - Orlick
 - Biddy
 - Mrs Joe
 - Mr Murdstone — Murdstone
 - Dora Spenlow
-- Mr Dick
+- Mr Dick — Richard Babley
 - Traddles
 - Barkis
 - Mr Wickfield
-- Mr Fezziwig — Fezziwig | Fred | Belle
+- Mr Fezziwig — Fezziwig | Fred | Belle | Scrooge's nephew Fred
 - Mr Turveydrop
 - Mr Sleary
 - Mrs Sparsit
@@ -159,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fanny Dorrit
 - Tip Dorrit — Tip
 - Edward Dorrit
-- Simon Tappertit
+- Simon Tappertit — Sim Tappertit
 - Dolly Varden
 - Gabriel Varden
 - Miggs
@@ -192,6 +196,246 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sloppy
 - Betty Higden
 - Charley Hexam
+- Mrs Joe Gargery
+- Mr Pumblechook
+- Mr Wopsle — Wopsle
+- Bentley Drummle — Drummle
+- Startop
+- Compeyson
+- Molly
+- Clara Barley
+- Mr Wemmick — Wemmick's Aged | The Aged P | Aged Parent
+- Matthew Pocket
+- Sarah Pocket
+- Camilla
+- Miss Murdstone — Jane Murdstone
+- Clara Copperfield
+- Mr Creakle — Creakle
+- Tommy Traddles
+- Mr Spenlow
+- Dora
+- Rosa Dartle
+- Littimer
+- Ham Peggotty — Ham
+- Mr Barkis — Barkis is willin'
+- Mrs Gummidge
+- Martha Endell
+- Mr Omer
+- Mr Chillip
+- Dr Strong
+- Annie Strong
+- Jack Maldon
+- Mr Mell
+- Fan — Fan Scrooge
+- Mrs Fezziwig
+- Martha Cratchit
+- Peter Cratchit
+- Old Joe
+- Mrs Dilber
+- Topper
+- Ignorance and Want
+- Mr Sowerberry — Sowerberry
+- Mrs Sowerberry
+- Charlotte
+- Rose Maylie — Mrs Maylie | Harry Maylie
+- Mr Grimwig
+- Toby Crackit
+- Mr Fang
+- Mrs Bedwin
+- Agnes Fleming
+- Edward Leeford
+- Mr Gamfield
+- Jerry Cruncher — Cruncher
+- Miss Pross
+- Mr Lorry — Jarvis Lorry
+- Marquis St Evrémonde — Evremonde
+- Stryver
+- John Barsad — Barsad
+- The Vengeance
+- Gaspard
+- Little Lucie
+- Sir Leicester Dedlock — Leicester Dedlock
+- Ada Clare
+- Richard Carstone
+- John Jarndyce
+- Mr Snagsby
+- Miss Flite
+- Grandfather Smallweed — Smallweed
+- Mr Vholes
+- Mr Chadband
+- Caddy Jellyby
+- Mrs Pardiggle
+- Hortense
+- Allan Woodcourt
+- Mrs Rouncewell
+- George Rouncewell — Trooper George
+- Guster
+- Phil Squod
+- Louisa Gradgrind
+- Tom Gradgrind
+- Bitzer
+- Mr M'Choakumchild — M'Choakumchild
+- Rachael
+- Mrs Pegler
+- James Harthouse
+- Mr Sleary's circus
+- Mr Pecksniff
+- Charity Pecksniff
+- Mercy Pecksniff
+- Mrs Todgers
+- Betsey Prig
+- Mrs Harris
+- Old Martin Chuzzlewit
+- Mary Graham
+- Ruth Pinch
+- John Westlock
+- Chevy Slyme
+- Mr Mould
+- Lewsome
+- Bailey
+- Mr Dombey
+- Susan Nipper
+- Mrs Pipchin
+- Dr Blimber
+- Cornelia Blimber
+- Solomon Gills — Sol Gills
+- Mrs Skewton
+- Rob the Grinder
+- Polly Toodle
+- Diogenes
+- Mr Morfin
+- James Carker
+- Abel Garland
+- Mr Garland
+- Grandfather Trent — Nell's grandfather
+- Fred Trent
+- Codlin and Short — Codlin | Short
+- Tom Scott
+- The Single Gentleman
+- Mrs Quilp
+- Mrs Jiniwin
+- Tony Weller
+- Mr Weller
+- Nathaniel Winkle
+- Augustus Snodgrass
+- Tracy Tupman
+- Alfred Jingle
+- Job Trotter
+- Mr Wardle
+- Rachael Wardle
+- Mrs Leo Hunter
+- Dodson and Fogg
+- Serjeant Buzfuz — Sergeant Buzfuz
+- Bob Sawyer
+- Ben Allen
+- Mr Stiggins
+- Mr Nupkins
+- Arabella Allen
+- Miss Twinkleton
+- Mr Grewgious
+- Mr Crisparkle
+- Helena Landless
+- Durdles
+- Mr Sapsea
+- Datchery — Dick Datchery
+- Princess Puffer
+- Mr Tartar
+- Mr Haredale
+- Geoffrey Haredale
+- Barnaby Rudge senior
+- Mrs Rudge
+- Mrs Varden
+- Ned Chester
+- Stagg
+- Old Sally
+- Mrs Mann
+- Mr Limbkins
+- Fagin's gang
+- Mrs Squeers
+- Wackford Squeers junior — Young Wackford
+- The Infant Phenomenon — Ninetta Crummles
+- Mrs Crummles
+- Mr Folair
+- Miss Snevellicci
+- Arthur Gride
+- Peg Sliderskew
+- Tim Linkinwater
+- Frank Cheeryble
+- Mr Kenwigs — The Kenwigses
+- Brooker
+- Mr Lenville
+- Mr Wititterly
+- Affery — Affery Flintwinch
+- Jeremiah Flintwinch — Flintwinch
+- Henry Gowan
+- Mr Plornish
+- Mrs Plornish
+- Daniel Doyce
+- Cavalletto
+- Maggy
+- Miss Wade
+- Clarence Barnacle
+- Mr Rugg
+- Jenny Wren the dolls' dressmaker
+- Mrs Wilfer
+- Reginald Wilfer
+- Lavinia Wilfer
+- Mortimer Lightwood
+- Georgiana Podsnap
+- Miss Peecher
+- Mr Wegg
+- Mrs Boffin
+- Twemlow
+- The Uncommercial Traveller essays
+- Mugby Junction
+- Doctor Marigold
+- The Haunted House
+- A Christmas Tree
+- The Lamplighter
+- Hunted Down
+- George Silverman's Explanation
+- Holiday Romance
+- No Thoroughfare
+- The Perils of Certain English Prisoners
+- Tom Tiddler's Ground
+- A House to Let
+- The Seven Poor Travellers
+- The Holly-Tree
+- The Wreck of the Golden Mary
+- Mrs Lirriper — Mrs Lirriper's Lodgings
+- Somebody's Luggage
+- The Strange Gentleman
+- The Village Coquettes
+- Is She His Wife?
+- The Frozen Deep
+- Memoirs of Joseph Grimaldi
+- The Life of Our Lord
+- Mudfog Papers
+- Sketches of Young Gentlemen
+- Sketches of Young Couples
+- Sunday Under Three Heads
+- Trotty Veck — Toby Veck
+- Meg Veck
+- Alderman Cute
+- Sir Joseph Bowley
+- Will Fern
+- John Peerybingle — Peerybingle
+- Dot Peerybingle — Dot
+- Caleb Plummer
+- Bertha Plummer
+- Tackleton
+- Redlaw
+- Milly Swidger
+- Doctor Jeddler
+- Marion Jeddler
+- Bull's-eye — Bullseye the dog
+
+### Tier 4: obscure (4)
+
+- The Muppet Christmas Carol
+- Dickensian London
+- Marshalsea
+- Marshalsea prison
 
 ### Tier 6: rare jackpots (2)
 

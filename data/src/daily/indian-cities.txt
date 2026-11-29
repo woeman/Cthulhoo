@@ -4,20 +4,20 @@ category: geography
 flavor: Spice markets, temple bells and a billion stories. The deep hears the Ganges arriving, every day.
 rules: Any city in India, by its current or former name.
 ---
-1 Mumbai | Bombay
-1 Delhi | New Delhi
-1 Kolkata | Calcutta
-1 Chennai | Madras
-1 Bangalore | Bengaluru
-2 Hyderabad
+1 Mumbai | Bombay | Mumbay | Bombai
+1 Delhi | New Delhi | Dilli | Old Delhi | Dehli | New Dehli | Nayi Dilli
+1 Kolkata | Calcutta | Kolkatta | Calcuta | Kalkata
+1 Chennai | Madras | Chenai | Chennei
+1 Bangalore | Bengaluru | Bengalooru | Banglore | Bangaluru
+2 Hyderabad | Hyderbad | Hydrabad | Secunderabad
 2 Agra
-2 Jaipur
-2 Goa | Panaji | Panjim
-2 Varanasi | Benares | Banaras
+2 Jaipur | Jeypore | Pink City
+2 Goa | Panaji | Panjim | Margao | Madgaon | Mapusa
+2 Varanasi | Benares | Banaras | Benaras | Banares | Varnasi | Kashi
 2 Pune | Poona
-2 Ahmedabad
+2 Ahmedabad | Amdavad | Ahmadabad
 2 Amritsar
-2 Kochi | Cochin
+2 Kochi | Cochin | Ernakulam
 2 Mysore | Mysuru
 3 Lucknow
 3 Kanpur
@@ -29,11 +29,11 @@ rules: Any city in India, by its current or former name.
 3 Darjeeling
 3 Rishikesh
 3 Haridwar
-3 Pondicherry | Puducherry
+3 Pondicherry | Puducherry | Pondy
 3 Madurai
 3 Coimbatore
-3 Thiruvananthapuram | Trivandrum
-3 Visakhapatnam | Vizag
+3 Thiruvananthapuram | Trivandrum | Tiruvananthapuram | Trivandram
+3 Visakhapatnam | Vizag | Vishakhapatnam | Waltair
 3 Bhopal
 3 Indore
 3 Nagpur
@@ -48,14 +48,18 @@ rules: Any city in India, by its current or former name.
 3 Bhubaneswar
 3 Mangalore | Mangaluru
 3 Ooty | Ootacamandalam | Udhagamandalam
-3 Allahabad | Prayagraj
+3 Allahabad | Prayagraj | Prayag | Illahabad
 3 Ranchi
 3 Raipur
 3 Dehradun
-3 Mathura | Vrindavan
+3 Mathura | Vrindavan | Vrindaban | Brindavan
 3 Bodh Gaya | Gaya
 3 Hampi
 4+ Nashik | Aurangabad / Chhatrapati Sambhajinagar | Rajkot | Ludhiana | Jalandhar | Meerut | Ghaziabad | Faridabad | Jabalpur | Gwalior | Kota | Ajmer | Pushkar | Bikaner | Tirupati | Vijayawada | Guntur | Warangal | Kozhikode / Calicut | Thrissur | Alappuzha / Alleppey | Kollam | Salem | Tiruchirappalli / Trichy | Thanjavur / Tanjore | Kanchipuram | Hubli | Belgaum / Belagavi | Shillong | Gangtok | Imphal | Aizawl | Kohima | Agartala | Itanagar | Port Blair | Jamshedpur | Dhanbad | Cuttack | Puri | Konark | Siliguri | Howrah | Durgapur | Asansol | Jammu | Manali | Dharamshala / McLeod Ganj | Mussoorie | Nainital | Khajuraho | Ujjain | Dwarka | Somnath | Porbandar | Bhuj | Kolhapur | Solapur | Aligarh | Bareilly | Gorakhpur | Ayodhya
 6 Fatehpur Sikri :: Akbar built it as his Mughal capital in the 1570s, then left it about fourteen years later, possibly because the water ran short. It stands almost whole.
 x India | Kerala | Rajasthan | Punjab | Bengal | Kashmir | Tamil Nadu | Gujarat | Maharashtra | Uttar Pradesh | Bihar | Assam | Ganges | Himalayas :: A state, region or river, not a city.
 x Karachi | Lahore | Islamabad | Dhaka | Kathmandu | Colombo :: A great city, but not in India.
+# Widened 29 Nov 2026
+2+ Thane | Navi Mumbai | Pimpri-Chinchwad / Pimpri Chinchwad | Kalyan | Vasai-Virar | Bhiwandi | Amravati | Akola | Nanded | Jalgaon | Latur | Sangli | Satara | Ratnagiri | Alibag | Lonavala | Mahabaleshwar | Shirdi | Matheran | Pandharpur | Gandhinagar | Bhavnagar | Jamnagar | Junagadh | Anand | Navsari | Valsad | Vapi | Mehsana | Palanpur | Gandhidham | Morbi | Surendranagar | Daman | Diu | Silvassa | Udupi | Manipal | Hassan | Shimoga / Shivamogga | Davangere | Bellary / Ballari | Gulbarga / Kalaburagi | Bijapur / Vijayapura | Bidar | Hubballi | Tumkur / Tumakuru | Mandya | Chikmagalur / Chikkamagaluru | Karwar | Gokarna | Badami | Hospet / Hosapete | Bhatkal | Kasaragod | Kannur / Cannanore | Palakkad / Palghat | Malappuram | Kottayam | Pathanamthitta | Munnar | Varkala | Kovalam | Guruvayur | Thekkady / Kumily | Nagercoil | Kanyakumari / Cape Comorin | Tirunelveli | Thoothukudi / Tuticorin | Rameswaram | Erode | Tiruppur | Vellore | Hosur | Krishnagiri | Dindigul | Karur | Namakkal | Kumbakonam | Chidambaram | Cuddalore | Mahabalipuram / Mamallapuram | Kodaikanal | Yercaud | Coonoor | Nellore | Kurnool | Kakinada | Rajahmundry / Rajamahendravaram | Anantapur | Kadapa | Eluru | Ongole | Srikakulam | Vizianagaram | Amaravati | Puttaparthi | Karimnagar | Nizamabad | Khammam | Nalgonda | Mahbubnagar | Adilabad | Ramagundam | Bhilai | Durg | Bilaspur | Korba | Jagdalpur | Rourkela | Sambalpur | Berhampur / Brahmapur | Balasore | Bokaro | Hazaribagh | Deoghar | Muzaffarpur | Bhagalpur | Darbhanga | Purnia | Hajipur | Arrah | Begusarai | Chhapra | Motihari | Kharagpur | Haldia | Bardhaman / Burdwan | Malda | Kalimpong | Krishnanagar | Shantiniketan / Santiniketan | Bolpur | Serampore | Chandannagar / Chandernagore | Barrackpore | Digha | Jorhat | Dibrugarh | Silchar | Tezpur | Nagaon | Tinsukia | Dimapur | Tura | Cherrapunji / Sohra | Tawang | Pasighat | Ziro | Namchi | Pelling | Greater Noida | Firozabad | Moradabad | Saharanpur | Muzaffarnagar | Jhansi | Mirzapur | Rae Bareli | Sultanpur | Etawah | Mainpuri | Shahjahanpur | Rampur | Bulandshahr | Hapur | Sitapur | Lakhimpur | Banda | Gonda | Bahraich | Basti | Azamgarh | Ballia | Jaunpur | Ghazipur | Deoria | Haldwani | Rudrapur | Roorkee | Almora | Ranikhet | Kasauli | Solan | Mandi | Kullu | Dalhousie | Chamba | Palampur | Kangra | Una | Patiala | Bathinda | Mohali | Pathankot | Hoshiarpur | Moga | Firozpur | Kapurthala | Anandpur Sahib | Panipat | Karnal | Ambala | Rohtak | Hisar | Sonipat | Panchkula | Kurukshetra | Bhiwani | Sirsa | Rewari | Yamunanagar | Udhampur | Katra | Anantnag | Baramulla | Gulmarg | Pahalgam | Sonamarg | Kargil | Alwar | Bharatpur | Sikar | Chittorgarh / Chittor | Bhilwara | Mount Abu | Barmer | Nathdwara | Bundi | Jhunjhunu | Mandawa | Tonk | Sri Ganganagar | Sagar | Rewa | Satna | Ratlam | Dewas | Mandu / Mandav | Orchha | Pachmarhi | Omkareshwar | Maheshwar | Burhanpur | Chhindwara | Katni | Singrauli | Vidisha | Raigarh | Ambikapur | Patan | Palitana | Saputara
+# Widened 29 Nov 2026
+2+ Vasco da Gama / Vasco | Faizabad | Ahmednagar / Ahilyanagar | Madikeri | Kedarnath | Badrinath | Rajgir | Sawai Madhopur | Murshidabad | Chitrakoot

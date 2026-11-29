@@ -6,56 +6,56 @@ Rules: Any named volcano, active, dormant or long extinct, on land, under the se
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (434 answers)
+## Accepted now (497 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Vesuvius — Vesuvio | Mount Vesuvius | Vesuvius Volcano
-- Etna — Mongibello | Mount Etna | Etna Volcano
-- Mount Fuji — Fujiyama | Fuji-san | Fuji Volcano | Fuji
-- Krakatoa — Krakatau | Mount Krakatoa | Krakatoa Volcano
+- Vesuvius — Vesuvio | Mount Vesuvius | Vesuvius Volcano | Vesuvius Italy | Mount Vesuvius Italy | Vesuvius volcano Italy
+- Etna — Mongibello | Mount Etna | Etna Volcano | Etna Sicily | Mount Etna Sicily | Etna Italy | Etna volcano Italy
+- Mount Fuji — Fujiyama | Fuji-san | Fuji Volcano | Fuji | Mount Fuji Japan | Fuji Japan
+- Krakatoa — Krakatau | Mount Krakatoa | Krakatoa Volcano | Krakatau Indonesia | Krakatoa Indonesia | Krakatoa East of Java
 - Mount St. Helens — Mount Saint Helens | Saint Helens | Saint Helen | St. Helens Volcano | St. Helens
 
 ### Tier 2: common (12)
 
 - Kilimanjaro — Kibo | Mawenzi | Shira | Mount Kilimanjaro | Kilimanjaro Volcano
 - Yellowstone — Yellowstone Caldera | Yellowstone Supervolcano | Mount Yellowstone | Yellowstone Volcano
-- Eyjafjallajökull — Eyjafjalla | Mount Eyjafjallajökull | Eyjafjallajökull Volcano
+- Eyjafjallajökull — Eyjafjalla | Mount Eyjafjallajökull | Eyjafjallajökull Volcano | That Icelandic one | The Icelandic one | The Icelandic volcano
 - Stromboli — Mount Stromboli | Stromboli Volcano
 - Mauna Loa
-- Kīlauea — Halemaʻumaʻu | Puʻu ʻŌʻō | Mauna Ulu | Mount Kīlauea | Kīlauea Volcano
+- Kīlauea — Halemaʻumaʻu | Puʻu ʻŌʻō | Mauna Ulu | Mount Kīlauea | Kīlauea Volcano | Kileaua
 - Pinatubo — Mount Pinatubo | Pinatubo Volcano
 - Popocatépetl — Popo | El Popo | Mount Popocatépetl | Popocatépetl Volcano
 - Santorini — Thera | Santorini Caldera | Nea Kameni | Mount Santorini | Santorini Volcano
 - Teide — Pico del Teide | El Teide | Mount Teide | Teide Volcano
-- Olympus Mons — Nix Olympica
+- Olympus Mons — Nix Olympica | Mons Olympus
 - Mauna Kea
 
 ### Tier 3: known to fans (48)
 
 - Tambora — Mount Tambora | Tambora Volcano
-- Hekla — Mount Hekla | Hekla Volcano
+- Hekla — Mount Hekla | Hekla Volcano | Hekla Iceland
 - Mount Pelée — Montagne Pelée | Mont Pelée | Mount Pele | Pelée Volcano | Pelée
 - Mount Erebus — Erebus Volcano | Erebus
 - Cotopaxi — Mount Cotopaxi | Cotopaxi Volcano
-- Mount Rainier — Tahoma | Rainier Volcano | Rainier
+- Mount Rainier — Tahoma | Rainier Volcano | Rainier | Mount Rainier Washington
 - Mount Kenya — Kirinyaga | Kenya Volcano
 - Mount Ararat — Ağrı Dağı | Masis | Ararat Volcano | Ararat
 - Mount Elbrus — Elbrus Volcano | Elbrus
 - Mount Taranaki — Taranaki Maunga | Mount Egmont | Egmont | Taranaki Volcano | Taranaki
 - Ruapehu — Mount Ruapehu | Ruapehu Volcano
 - Tongariro — Mount Tongariro | Tongariro Volcano
-- Whakaari — White Island | Mount Whakaari | Whakaari Volcano
-- Hunga Tonga–Hunga Haʻapai — Hunga Tonga | Hunga Haʻapai
+- Whakaari — White Island | Mount Whakaari | Whakaari Volcano | Whakaari White Island | White Island volcano
+- Hunga Tonga–Hunga Haʻapai — Hunga Tonga | Hunga Haʻapai | Tonga volcano | Hunga Tonga volcano
 - Mount Agung — Gunung Agung | Agung Volcano | Agung
 - Merapi — Gunung Merapi | Mount Merapi | Merapi Volcano
 - Mount Bromo — Bromo Volcano | Bromo
 - Mayon — Mount Mayon | Mayon Volcano
-- Taal — Mount Taal | Taal Volcano
+- Taal — Mount Taal | Taal Volcano | Volcano Island | Taal Volcano Island
 - Sakurajima — Mount Sakurajima | Sakurajima Volcano
-- Nyiragongo — Mount Nyiragongo | Nyiragongo Volcano
+- Nyiragongo — Mount Nyiragongo | Nyiragongo Volcano | Nyiragongo Congo
 - Mount Cameroon — Cameroon Volcano
 - Katla — Mount Katla | Katla Volcano
 - Laki — Lakagígar | Laki Fissure | Mount Laki | Laki Volcano
@@ -63,10 +63,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fagradalsfjall — Geldingadalir | Litli-Hrútur | Meradalir | Mount Fagradalsfjall | Fagradalsfjall Volcano
 - Grímsvötn — Mount Grímsvötn | Grímsvötn Volcano
 - Vulcano — Mount Vulcano | Vulcano Volcano
-- Campi Flegrei — Phlegraean Fields
+- Campi Flegrei — Phlegraean Fields | Solfatara
 - Cumbre Vieja
-- Soufrière Hills
-- La Soufrière — Soufrière | La Grande Soufrière
+- Soufrière Hills — Montserrat volcano
+- La Soufrière — Soufrière | La Grande Soufrière | Soufrière St Vincent | Soufrière Saint Vincent | Soufrière Guadeloupe | La Soufrière St Vincent | La Soufrière Guadeloupe
 - Parícutin — Mount Parícutin | Parícutin Volcano
 - Pico de Orizaba — Citlaltépetl | Orizaba
 - Volcán de Fuego — Fuego | Fuego Volcano
@@ -74,14 +74,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nevado del Ruiz — Ruiz
 - Chimborazo — Mount Chimborazo | Chimborazo Volcano
 - Mount Shasta — Shasta Volcano | Shasta
-- Mount Hood — Wy'east | Hood Volcano
+- Mount Hood — Wy'east | Hood Volcano | Mount Hood Oregon
 - Mount Mazama — Crater Lake | Mazama Volcano | Mazama
 - Haleakalā — Mount Haleakalā | Haleakalā Volcano
 - Diamond Head — Lēʻahi
-- Toba — Lake Toba | Toba Caldera | Mount Toba | Toba Volcano
+- Toba — Lake Toba | Toba Caldera | Mount Toba | Toba Volcano | Toba supervolcano
 - Arthur's Seat
 - Anak Krakatau — Anak Krakatoa | Child of Krakatoa
-- Lake Taupō — Taupō | Taupō Volcano
+- Lake Taupō — Taupō | Taupō Volcano | Taupo NZ
 - Ngorongoro — Ngorongoro Crater | Mount Ngorongoro | Ngorongoro Volcano
 
 ### Tier 4: obscure (77)
@@ -108,18 +108,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eldfell — Mount Eldfell | Eldfell Volcano
 - Snæfellsjökull — Mount Snæfellsjökull | Snæfellsjökull Volcano
 - Timanfaya — Montañas del Fuego | Mountains of Fire | Mount Timanfaya | Timanfaya Volcano
-- Pico — Ponta do Pico | Mount Pico | Pico Volcano
+- Pico — Ponta do Pico | Mount Pico | Pico Volcano | Pico do Pico
 - Puy de Dôme
 - Chaîne des Puys
-- Ngauruhoe — Mount Ngauruhoe | Ngauruhoe Volcano
+- Ngauruhoe — Mount Ngauruhoe | Ngauruhoe Volcano | Mount Doom NZ | Mount Doom New Zealand
 - Tarawera — Mount Tarawera | Tarawera Volcano
-- Rangitoto — Mount Rangitoto | Rangitoto Volcano
+- Rangitoto — Mount Rangitoto | Rangitoto Volcano | Rangitoto Island
 - Yasur — Mount Yasur | Yasur Volcano
 - Rabaul — Mount Rabaul | Rabaul Volcano
 - Semeru — Mount Semeru | Semeru Volcano
 - Rinjani — Mount Rinjani | Rinjani Volcano
 - Batur — Mount Batur | Batur Volcano
-- Ijen — Mount Ijen | Ijen Volcano
+- Ijen — Mount Ijen | Ijen Volcano | Kawah Ijen
 - Mount Apo — Apo | Apo Volcano
 - Paektu — Paektusan | Changbai | Changbaishan | Baekdu | Baekdusan | Mount Paektu | Paektu Volcano
 - Hallasan — Halla | Mount Halla | Mount Hallasan | Hallasan Volcano
@@ -164,20 +164,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ischia — Monte Epomeo | Epomeo | Mount Ischia | Ischia Volcano
 - Doom Mons — Mount Doom
 
-### Tier 5: expert (289)
+### Tier 5: expert (352)
 
 - Cerro Negro
 - Izalco — Mount Izalco | Izalco Volcano
 - Santa María
-- El Chichón — Chichonal
-- Volcán de Agua
+- El Chichón — Chichonal | Chichon
+- Volcán de Agua — Agua | Agua Volcano
 - Puyehue — Mount Puyehue | Puyehue Volcano
 - Licancabur — Mount Licancabur | Licancabur Volcano
 - Ubinas — Mount Ubinas | Ubinas Volcano
 - Sabancaya — Mount Sabancaya | Sabancaya Volcano
 - Parinacota — Mount Parinacota | Parinacota Volcano
 - Mount Adams — Pahto | Adams Volcano
-- Mount Redoubt — Redoubt Volcano
+- Mount Redoubt — Redoubt Volcano | Redoubt
 - Augustine Volcano — Augustine | Mount Augustine
 - Pavlof — Mount Pavlof | Pavlof Volcano
 - Mount Spurr — Spurr Volcano | Spurr
@@ -225,11 +225,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Maungawhau — Mount Eden | Mount Maungawhau | Maungawhau Volcano
 - Ambrym — Mount Ambrym | Ambrym Volcano
 - Manam — Mount Manam | Manam Volcano
-- Mount Lamington — Lamington Volcano
+- Mount Lamington — Lamington Volcano | Lamington
 - Ulawun — Mount Ulawun | Ulawun Volcano
 - Kavachi — Sharkcano | Mount Kavachi | Kavachi Volcano
-- Mount Gambier — Gambier Volcano
-- Wollumbin — Mount Warning | Mount Wollumbin | Wollumbin Volcano
+- Mount Gambier — Gambier Volcano | Blue Lake | Blue Lake Mount Gambier
+- Wollumbin — Mount Warning | Mount Wollumbin | Wollumbin Volcano | Tweed Volcano | Tweed Shield Volcano
 - Budj Bim — Mount Eccles
 - Big Ben — Mawson Peak | Heard Island
 - Mount Terror — Terror Volcano
@@ -285,7 +285,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yōtei — Mount Yōtei | Ezo Fuji | Yōtei Volcano
 - Kaimon — Kaimondake | Mount Kaimon | Kaimon Volcano
 - Miyakejima — Mount Miyakejima | Miyakejima Volcano
-- Mount Mihara — Izu Ōshima | Mihara Volcano | Mihara
+- Mount Mihara — Izu Ōshima | Mihara Volcano | Mihara | Oshima
 - Suwanosejima — Mount Suwanosejima | Suwanosejima Volcano
 - Hakusan — Mount Haku | Mount Hakusan | Hakusan Volcano
 - Koryaksky — Mount Koryaksky | Koryaksky Volcano
@@ -339,7 +339,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mount Bachelor — Bachelor Volcano
 - Newberry Volcano — Newberry
 - Glacier Peak
-- Medicine Lake Volcano
+- Medicine Lake Volcano — Medicine Lake
 - Mount Edgecumbe — Edgecumbe Volcano | Edgecumbe
 - Veniaminof — Mount Veniaminof | Veniaminof Volcano
 - Shishaldin — Mount Shishaldin | Shishaldin Volcano
@@ -375,7 +375,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vogelsberg — Mount Vogelsberg | Vogelsberg Volcano
 - Kaiserstuhl — Mount Kaiserstuhl | Kaiserstuhl Volcano
 - Hohentwiel — Mount Hohentwiel | Hohentwiel Volcano
-- Nemrut Caldera — Nemrut
+- Nemrut Caldera — Nemrut | Nemrut Dağı
 - Süphan — Mount Süphan | Süphan Volcano
 - Tendürek — Mount Tendürek | Tendürek Volcano
 - Suswa — Mount Suswa | Suswa Volcano
@@ -420,15 +420,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Savo — Mount Savo | Savo Volcano
 - Raoul Island
 - Maungakiekie — One Tree Hill | Mount Maungakiekie | Maungakiekie Volcano
-- Banks Peninsula — Lyttelton Volcano | Akaroa Volcano
+- Banks Peninsula — Lyttelton Volcano | Akaroa Volcano | Lyttelton | Akaroa
 - Dunedin Volcano
 - Putauaki — Mount Putauaki | Putauaki Volcano
 - Mayor Island — Tūhua
 - Hanging Rock
-- Undara — Mount Undara | Undara Volcano
+- Undara — Mount Undara | Undara Volcano | Undara lava tubes | Undara Crater
 - Mount Melbourne — Melbourne Volcano
 - Mount Takahe — Takahe Volcano
-- Castle Rock — Edinburgh Castle Rock
+- Castle Rock — Edinburgh Castle Rock | Edinburgh Castle
 - North Berwick Law
 - Bass Rock
 - Dumbarton Rock
@@ -455,6 +455,69 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piccard Mons
 - Sotra Patera
 - Mons Rümker
+- Mount Canobolas — Canobolas
+- Warrumbungles — Warrumbungle | Warrumbungle Volcano | Warrumbungle Range | The Breadknife
+- Mount Kaputar — Kaputar | Nandewar Volcano | Nandewar Range
+- Gulaga — Mount Gulaga | Mount Dromedary
+- Prospect Hill
+- Glass House Mountains — Mount Beerwah | Mount Tibrogargan | Mount Coonowrin | Crookneck | Mount Ngungun | Mount Beerburrum | Mount Coochin | Mount Tibberoowuccum | Mount Tunbubudla
+- Bunya Mountains — Bunya Mountains volcano
+- Lake Eacham
+- Lake Barrine
+- Mount Hypipamee
+- Mount Quincan
+- Kinrara — Kinrara Volcano
+- Mer — Murray Island | Mer Island
+- Tower Hill
+- Mount Napier
+- Mount Elephant
+- Mount Buninyong
+- Mount Macedon
+- Mount Rouse
+- Mount Leura
+- Mount Noorat
+- Mount Franklin
+- Mount Kooroocheang
+- Mount Warrenheip
+- Mount Porndon
+- Lake Purrumbete
+- Lake Bullen Merri
+- Lake Gnotuk
+- Red Rock — Red Rock Volcanic Complex
+- The Anakies — Anakie Hills
+- Mount Schank
+- Mount Burr
+- Mount Muirhead
+- The Nut
+- Table Cape
+- Mount Stromlo
+- McDonald Islands — McDonald Island
+- Anzac Peak
+- Ball's Pyramid
+- Mount Gower
+- Lord Howe Island — Lord Howe
+- Norfolk Island
+- Gaussberg
+- Maungarei — Mount Wellington Auckland | Mount Wellington
+- Ōwairaka — Mount Albert
+- Puketāpapa — Mount Roskill
+- Maungauika — North Head
+- Auckland volcanic field — Auckland volcanoes
+- Okataina — Okataina Caldera | Okataina Volcanic Centre
+- Rotorua Caldera — Rotorua | Lake Rotorua
+- Fernandina
+- Sierra Negra
+- Cerro Azul
+- Furnas
+- Reykjanes
+- Bazman
+- Mount Garet
+- Slemish
+- Nevis Peak
+- Morne Diablotins
+- Wolf Volcano — Wolf
+- Iwo Jima — Mount Suribachi | Iōtō
+- Eifel — Volcanic Eifel | Vulkaneifel | Eifel volcanic field
 
 ### Tier 6: rare jackpots (3)
 
@@ -462,7 +525,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kamaʻehuakanaloa — Lōʻihi | Lōʻihi Seamount | Kamaʻehuakanaloa Seamount | Mount Kamaʻehuakanaloa | Kamaʻehuakanaloa Volcano
 - Ferdinandea — Graham Island | Isola Ferdinandea | Empedocles | Mount Ferdinandea | Ferdinandea Volcano
 
-## Refused on purpose (36)
+## Refused on purpose (39)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -484,14 +547,17 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Orodruin | Amon Amarth — "Tolkien's. A real New Zealand volcano played it in the films."
 - Dante's Peak — "A film's volcano, and a fictional one."
 - Ring of Fire | Pacific Ring of Fire — "Hundreds of volcanoes around the Pacific. Name one."
-- Supervolcano | Volcano | Stratovolcano | Shield Volcano | Caldera | Cinder Cone | Seamount — "That's a kind of volcano. Name one."
+- Supervolcano | Volcano | Stratovolcano | Shield Volcano | Caldera | Cinder Cone | Seamount | Cryovolcano | Mud volcano | Lava dome | Guyot | Scoria cone — "That's a kind of volcano. Name one."
 - Hawaii | Big Island | Hawaiian Islands — "Islands built by volcanoes. Name one of the volcanoes."
 - Iceland — "An island built by volcanoes. Name one of them."
 - Montserrat — "An island. Its volcano has a name of its own."
 - Tenerife | La Palma | Lanzarote | Gran Canaria | Sicily | Bali | Java | Sumatra | Kamchatka — "An island or a land with volcanoes on it, not a volcano itself. Name one of them."
 - Saint Helena | St Helena — "An island built by long-dead volcanoes, not a volcano itself."
 - Vatnajökull | Mýrdalsjökull — "A glacier, not a volcano, though volcanoes lie beneath it."
-- Virunga | Virunga Mountains | Virungas — "A chain of volcanoes. Name one of them."
+- Virunga | Virunga Mountains | Virungas | Tharsis Montes | Tharsis — "A chain of volcanoes. Name one of them."
 - Naples — "A city in the shadow of volcanoes, not a volcano itself."
 - Cappadocia — "A landscape carved from old volcanic ash, not a volcano. The peaks that laid it down would count."
+- Io | Io volcano | Enceladus — "A moon with volcanoes, not a volcano itself."
+- Mantle plume | Hotspot — "What feeds a volcano, not a volcano itself."
+- Old Faithful | Strokkur | Geysir | Great Geysir | Geyser | Yellowstone Old Faithful — "A geyser, not a volcano, though the same underground heat drives it."
 - Refused without a reason (near misses of real answers): Fiji | Peru | Togo | Karachi | Shanghai | Chiang Mai | Hiroshima | Madras

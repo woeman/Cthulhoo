@@ -6,43 +6,72 @@ Rules: Any named diamond in history or legend, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (129 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Hope Diamond — Hope | Blue Hope | French Blue | Tavernier Blue | Le bleu de France
-- Koh-i-Noor — Kohinur | Mountain of Light | Kohinoor diamond
-- Cullinan — Cullinan Diamond | Great Star of Africa | Star of Africa | Cullinan I | Cullinan II | Lesser Star of Africa | Second Star of Africa
+- Hope Diamond — Hope | Blue Hope | French Blue | Tavernier Blue | Le bleu de France | Hope Diamon | Hope blue diamond
+- Koh-i-Noor — Kohinur | Mountain of Light | Kohinoor diamond | Kohinor | Koh-e-Noor | Kooh-i-Noor
+- Cullinan — Cullinan Diamond | Great Star of Africa | Star of Africa | Cullinan I | Cullinan II | Lesser Star of Africa | Second Star of Africa | Cullinan III | Cullinan IV | Cullinan V | Cullinan VI | Cullinan VII | Cullinan VIII | Cullinan IX
 
-### Tier 2: common (18)
+### Tier 2: common (47)
 
 - Heart of the Ocean — Le Coeur de la Mer | Coeur de la Mer | Titanic diamond
-- Regent — Regent Diamond | Pitt Diamond | Pitt
-- Orlov — Orloff | Orlov Diamond | Orloff Diamond
+- Regent — Regent Diamond | Pitt Diamond | Pitt | Le Régent
+- Orlov — Orloff | Orlov Diamond | Orloff Diamond | Amsterdam Orlov
 - Sancy — Sancy Diamond | Le Sancy
-- Dresden Green — Dresden Green Diamond | Dresden
+- Dresden Green — Dresden Green Diamond | Dresden | Green Dresden
 - Florentine — Florentine Diamond | Tuscan | Austrian Yellow | Grand Duke of Tuscany
-- Taylor-Burton — Taylor-Burton Diamond | Elizabeth Taylor diamond | Krupp Diamond | Krupp
+- Taylor-Burton — Taylor-Burton Diamond | Elizabeth Taylor diamond | Krupp Diamond | Krupp | Burton-Taylor
 - Golden Jubilee — Golden Jubilee Diamond | Unnamed Brown
-- Pink Star — Steinmetz Pink | Pink Star Diamond
+- Pink Star — Steinmetz Pink | Pink Star Diamond | CTF Pink Star
 - Great Mogul — Great Mughal | Great Mogul Diamond
 - Idol's Eye — Idol Eye
 - Tiffany Yellow — Tiffany Diamond | Tiffany Yellow Diamond | Tiffany
-- Wittelsbach — Wittelsbach Diamond | Wittelsbach-Graff | Blue Wittelsbach
-- Darya-ye Noor — Darya-i-Noor | Darya-e Noor | Sea of Light | Daria-i-Noor
-- Millennium Star — Millennium Star Diamond
+- Wittelsbach — Wittelsbach Diamond | Wittelsbach-Graff | Blue Wittelsbach | Wittelsbach Blue | Der Blaue Wittelsbacher
+- Darya-ye Noor — Darya-i-Noor | Darya-e Noor | Sea of Light | Daria-i-Noor | Daria-e-Noor | Darya-i-Nur
+- Millennium Star — Millennium Star Diamond | Millenium Star
 - Argyle Pink Jubilee — Pink Jubilee | Argyle Pink | Argyle Library Pink | Argyle diamond | Argyle Pink diamond | Argyle Violet | Argyle Phoenix
 - Oppenheimer Blue — Oppenheimer
 - Blue Moon — Blue Moon of Josephine | Josephine Blue
+- Dresden White
+- Moussaieff Blue
+- De Beers Diamond
+- Hope of Africa
+- Perfect Pink
+- Premier Rose
+- Red Cross — Red Cross Diamond
+- Unique Pink
+- Zoe Diamond
+- Blue Heart — Unzue Blue Heart
+- Mouawad Splendour
+- Tiffany Blue
+- Grand Condé — Le Grand Condé | Condé Pink
+- Rajah of Mattan
+- Braganza — Braganza Diamond
+- Portuguese
+- Holland — Holland Diamond
+- Cleveland — Cleveland Diamond
+- Ashberg
+- Star of Arkansas
+- Uncle Sam — Uncle Sam Diamond
+- Kahn Canary
+- Argyle Cardinal
+- Argyle Everglow
+- Argyle Muse
+- Sefadu
+- Lesotho Brown — Lesotho Diamond
+- Lady Mary — Lady Mary Diamond
+- Dudley — Dudley Diamond
 
 ### Tier 3: known to fans (20)
 
 - Excelsior — Excelsior Diamond
 - Star of the South — Estrela do Sul
 - Nur-ul-Ain — Noor-ol-Ain | Light of the Eye
-- Centenary — Centenary Diamond
+- Centenary — Centenary Diamond | De Beers Centenary
 - Sergio — Carbonado do Sergio | Sergio Diamond
 - Lesedi La Rona — Our Light
 - Hortensia — Hortensia Diamond
@@ -89,7 +118,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 5: expert (35)
 
 - Archduke Joseph
-- Ahmedabad
+- Ahmedabad — Ahmadabad Diamond
 - Akbar Shah — Shepherd's Stone
 - Arcot — Arcots
 - Briolette of India — Briolette
@@ -97,13 +126,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Earth Star
 - Emperor Maximilian
 - English Dresden
-- Eugenie — Eugenie Blue
+- Eugenie — Eugenie Blue | Empress Eugenie
 - Graff Pink Legacy — Pink Legacy
 - Great Chrysanthemum
 - Hancock Red
 - Heart of Eternity
 - Incomparable
-- Juliette Pink
+- Juliette Pink — Juliet Pink
 - Kimberley
 - Le Grand Mazarin — Grand Mazarin
 - Mazarin — Mazarin diamonds

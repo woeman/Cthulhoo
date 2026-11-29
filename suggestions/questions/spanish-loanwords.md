@@ -6,7 +6,7 @@ Rules: Any English word taken from Spanish, or through Spanish from the language
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (120 answers)
+## Accepted now (215 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,20 +15,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fiesta
 - Siesta
 - Patio
-- Tornado
+- Tornado — Tornadoes
 - Plaza
-- Mosquito
+- Mosquito — Mosquitoes
 - Tortilla
 - Taco
 - Salsa
 
-### Tier 2: common (35)
+### Tier 2: common (129)
 
 - Armada
 - Flotilla
-- Guerrilla
+- Guerrilla — Guerilla
 - Hurricane
-- Barbecue
+- Barbecue — Barbeque | Barbacoa
 - Canoe
 - Hammock
 - Tobacco
@@ -36,7 +36,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Potato
 - Chocolate
 - Avocado
-- Chilli — Chili
+- Chilli — Chili | Chile | Chilli pepper
 - Vanilla
 - Banana
 - Cockroach
@@ -47,8 +47,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Desperado
 - Bonanza
 - Rodeo
-- Lasso
-- Ranch
+- Lasso — Lassoo
+- Ranch — Rancho
 - Corral
 - Stampede
 - Mustang
@@ -57,10 +57,104 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canyon
 - Mesa
 - Sierra
-- Savannah
+- Savannah — Savanna
 - Cafeteria
+- Adobe
+- Alfalfa
+- Arroyo
+- Barrio
+- Bonito
+- Burro
+- Caballero
+- Cacao
+- Calaboose
+- Caiman — Cayman
+- Cay — Key
+- Chaparral
+- Chaps
+- Chimichanga
+- Chipotle
+- Cigar
+- Cigarillo
+- Cilantro
+- Cinch
+- Coca
+- Dengue
+- Dorado
+- El Dorado
+- El Niño
+- La Niña
+- Embarcadero
+- Empanada
+- Enchilada
+- Fajita — Fajitas
+- Fandango
+- Filibuster
+- Frijoles
+- Gaucho
+- Grandee
+- Guano
+- Guava
+- Habanero
+- Hacienda
+- Hackamore
+- Jerky
+- Lariat
+- Machete
+- Maize
+- Mariachi
+- Mesquite
+- Mescal — Mezcal
+- Olé
+- Oregano
+- Padre
+- Palomino
+- Pampas
+- Paso doble
+- Peyote
+- Picador
+- Picante
+- Pimento — Pimiento
+- Piñata
+- Pinto
+- Poblano
+- Pueblo
+- Quesadilla
+- Quinine
+- Quixotic
+- Sangria
+- Sarsaparilla
+- Serape
+- Tamale
+- Tequila
+- Tilde
+- Tomatillo
+- Vamoose
+- Vicuña
+- Alpaca
+- Ocelot
+- Alcatraz
+- Yucca
+- Quinoa
+- Merengue
+- Chihuahua
+- Mojito
+- Gazpacho
+- Comrade
+- Sassafras
+- Daiquiri
+- Guanaco
+- Manatee
+- Cassava
+- Cannibal
+- Don
+- Peon
+- Hidalgo
+- Cacique
+- Placer
+- Huevos rancheros — Rancheros
 
-### Tier 3: known to fans (65)
+### Tier 3: known to fans (66)
 
 - Macho
 - Machismo
@@ -100,7 +194,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Conquistador
 - Flamenco
 - Tango
-- Cha-cha
+- Cha-cha — Cha-cha-cha
 - Mambo
 - Rumba
 - Conga
@@ -127,13 +221,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Condor
 - Chinchilla
 - Iguana
+- Señor / Senor — Senora / Señora
 
 ### Tier 4: obscure (10)
 
 - Armadillo
 - Barracuda
 - Tuna
-- Anchovy
+- Anchovy — Anchovies
 - Mango
 - Platinum
 - Stevedore

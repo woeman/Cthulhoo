@@ -6,32 +6,32 @@ Rules: Any situation comedy made for television, from anywhere, by its title.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (179 answers)
+## Accepted now (591 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Friends
+- Friends — Freinds
 - The Simpsons
-- Seinfeld
-- The Office
+- Seinfeld — Seinfield | Sienfeld
+- The Office — The Office US | The Office UK | US Office | UK Office
 - Fawlty Towers
-- Mr. Bean
-- The Big Bang Theory
+- Mr. Bean — Mister Bean
+- The Big Bang Theory — TBBT | Big Bang
 - Modern Family
-- How I Met Your Mother — HIMYM
+- How I Met Your Mother — HIMYM | How I Met Ur Mother
 
-### Tier 2: common (40)
+### Tier 2: common (419)
 
-- Frasier
+- Frasier — Fraiser | Frazier
 - Cheers
 - Parks and Recreation — Parks and Rec
-- Brooklyn Nine-Nine
+- Brooklyn Nine-Nine — B99
 - Arrested Development
-- Curb Your Enthusiasm — Curb
-- It's Always Sunny in Philadelphia — Always Sunny | It's Always Sunny
-- Blackadder
+- Curb Your Enthusiasm — Curb | Curb Your Enthusiam
+- It's Always Sunny in Philadelphia — Always Sunny | It's Always Sunny | Sunny
+- Blackadder — Blackadder Goes Forth | Blackadder II | Blackadder the Third
 - Only Fools and Horses
 - Father Ted
 - The IT Crowd
@@ -41,13 +41,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mother and Son
 - Upper Middle Bogan
 - Utopia
-- Schitt's Creek
+- Schitt's Creek — Schitt Creek
 - Ted Lasso
 - Community
 - Scrubs
 - 30 Rock
 - Two and a Half Men
-- That '70s Show
+- That '70s Show — That Seventies Show
 - Malcolm in the Middle
 - Everybody Loves Raymond
 - The Fresh Prince of Bel-Air — Fresh Prince
@@ -59,13 +59,392 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rick and Morty
 - New Girl
 - The Good Place
-- What We Do in the Shadows
+- What We Do in the Shadows — WWDITS
 - Abbott Elementary
 - Veep
 - Silicon Valley
 - Superstore
+- Unbreakable Kimmy Schmidt — Kimmy Schmidt
+- The Mindy Project
+- Happy Endings
+- Don't Trust the B---- in Apartment 23 — Apartment 23
+- Cougar Town
+- Suburgatory
+- The Goldbergs
+- Speechless
+- Single Parents
+- Selfie
+- Man with a Plan
+- The Neighborhood
+- Bob Hearts Abishola
+- B Positive
+- United States of Al
+- Mike & Molly
+- The Millers
+- Dharma & Greg
+- Spin City
+- Just Shoot Me
+- Murphy Brown
+- NewsRadio
+- Ellen
+- The Ellen Show
+- Mad About You
+- Grace Under Fire
+- Caroline in the City
+- Coach
+- Designing Women
+- The Nanny
+- Sister, Sister
+- Family Matters
+- Moesha
+- Martin
+- Living Single
+- A Different World
+- The Jeffersons
+- Sanford and Son
+- Good Times
+- All in the Family
+- Maude
+- The Mary Tyler Moore Show — Mary Tyler Moore
+- Rhoda
+- The Bob Newhart Show — Newhart
+- Barney Miller
+- WKRP in Cincinnati — WKRP
+- Soap
+- Benson
+- Alf
+- Perfect Strangers
+- Small Wonder
+- Punky Brewster
+- The Facts of Life
+- Silver Spoons
+- Webster
+- Gimme a Break!
+- Charles in Charge
+- Head of the Class
+- Empty Nest
+- Major Dad
+- Evening Shade
+- Dinosaurs
+- Step by Step
+- Hangin' with Mr. Cooper
+- Blossom
+- Clarissa Explains It All
+- Kenan & Kel
+- Even Stevens
+- Lizzie McGuire
+- That's So Raven
+- The Suite Life of Zack & Cody — Suite Life
+- Wizards of Waverly Place
+- Good Luck Charlie
+- Victorious
+- Sam & Cat
+- Jessie
+- Austin & Ally
+- Liv and Maddie
+- Girl Meets World
+- Bunk'd
+- Raven's Home
+- Henry Danger
+- The Thundermans
+- Big Time Rush
+- Zoey 101
+- Ned's Declassified — Ned's Declassified School Survival Guide
+- Unfabulous
+- True Jackson VP
+- 3rd Rock from the Sun — Third Rock from the Sun | 3rd Rock
+- That '80s Show
+- The Drew Carey Show — Drew Carey
+- According to Jim
+- Yes, Dear
+- My Wife and Kids
+- Reba
+- George Lopez
+- The Bernie Mac Show — Bernie Mac
+- 8 Simple Rules — 8 Simple Rules for Dating My Teenage Daughter
+- Still Standing
+- Grounded for Life
+- Titus
+- Andy Richter Controls the Universe
+- Sports Night
+- Ed
+- The Comeback
+- Episodes
+- Louie
+- Wilfred
+- Girls
+- Broad City
+- Master of None
+- Ramy
+- Barry
+- The Last Man on Earth
+- Man Seeking Woman
+- You're the Worst
+- Catastrophe
+- Lady Dynamite
+- Love
+- Russian Doll
+- Grace and Frankie
+- The Kominsky Method
+- Hacks
+- Only Murders in the Building
+- Reservation Dogs
+- Somebody Somewhere
+- Shrinking
+- Poker Face
+- Jury Duty
+- Party Down
+- Childrens Hospital
+- Reno 911!
+- Eastbound & Down
+- Vice Principals
+- The Righteous Gemstones
+- Detroiters
+- Review
+- Corporate
+- Big Mouth
+- BoJack Horseman — Bojack
+- Archer
+- American Dad!
+- The Cleveland Show
+- Solar Opposites
+- Central Park
+- Duncanville
+- F Is for Family
+- Paradise PD
+- Daria
+- Beavis and Butt-Head
+- The Critic
+- Clone High
+- Home Movies
+- Squidbillies
+- Aqua Teen Hunger Force
+- The Boondocks
+- Disenchantment
+- Inside Job
+- Krapopolis
+- Harley Quinn
+- Hit-Monkey
+- Velma
+- Fresh Meat
+- Lovesick
+- Toast
+- Uncle
+- Cuckoo
+- Man Down
+- Stella
+- Two Doors Down
+- Motherland
+- Here We Go
+- This Country
+- People Just Do Nothing
+- Famalam
+- Chewing Gum
+- Crashing
+- Back to Life
+- Starstruck
+- Such Brave Girls
+- Juice
+- The League of Gentlemen
+- Psychoville
+- Inside No. 9
+- Nighty Night
+- Green Wing
+- Toast of Tinseltown
+- Early Doors
+- dinnerladies
+- Jam & Jerusalem
+- The Vicar
+- Gimme Gimme Gimme
+- Absolutely
+- I'm Alan Partridge — Alan Partridge | This Time with Alan Partridge
+- Knowing Me Knowing You
+- Mid Morning Matters
+- Nathan Barley
+- Ideal
+- The Mighty Boosh
+- Count Arthur Strong
+- Rev
+- Twenty Twelve
+- W1A
+- The Wrong Mans
+- Cradle to Grave
+- Hold the Sunset
+- Still Open All Hours
+- Citizen Smith
+- Butterflies
+- Ever Decreasing Circles
+- To the Manor Born
+- Sorry!
+- Bread
+- Brush Strokes
+- Only When I Laugh
+- George and Mildred
+- Man About the House
+- Robin's Nest
+- On the Buses
+- Please Sir!
+- Mind Your Language
+- It Ain't Half Hot Mum
+- Some Mothers Do 'Ave 'Em
+- Terry and June
+- Duty Free
+- Just Good Friends
+- Dear John
+- May to December
+- As Time Goes By
+- Keeping Mum
+- Men of a Certain Age
+- Coupling
+- Game On
+- Babes in the Wood
+- Desmond's
+- The Fosters
+- The Kumars at No. 42 — The Kumars
+- Citizen Khan
+- Man Like Mobeen
+- Porters
+- Sick Note
+- Bad Education
+- Big School
+- Blackadder Back & Forth
+- Upstart Crow
+- Mum
+- Acropolis Now
+- All Together Now
+- Bingles
+- Welcher & Welcher
+- Mr Black
+- The Librarians
+- Very Small Business
+- The Games
+- Swift and Shift Couriers
+- The Moodys
+- Squinters
+- Bad Mothers
+- Fisk
+- Aftertaste
+- Frayed
+- Wakefield
+- The Letdown
+- Diary of an Uber Driver
+- Content
+- Superwog
+- The Family Law
+- Here Come the Habibs
+- Upright
+- Why Are You Like This
+- Deadloch
+- Bump
+- Funny Girls
+- Golden Boy
+- Willy Nilly
+- Educators
+- Super City
+- Hounds
+- Find Me a Maori Bride
+- Corner Gas Animated
+- Trailer Park Boys
+- Little Mosque on the Prairie
+- Workin' Moms
+- Run the Burbs
+- Son of a Critch
+- Shoresy
+- Jann
+- Mr. D
+- Sunnyside
+- Dan for Mayor
+- Call Me Fitz
+- Seed
+- Spun Out
+- Mohawk Girls
+- The Flintstones
+- The Jetsons
+- Top Cat
+- Wait Till Your Father Gets Home
+- Mission Hill
+- Georgie & Mandy's First Marriage
+- How I Met Your Father
+- Fuller House
+- That '90s Show
+- Bel-Air
+- Kevin Can Wait
+- Kevin Can F**k Himself — Kevin Can F Himself
+- The Ranch
+- Disjointed
+- Mr. Iglesias
+- The Upshaws
+- Family Reunion
+- Dad Stop Embarrassing Me
+- Uncoupled
+- Space Force
+- Living with Yourself
+- Mo
+- Rutherford Falls
+- Grand Crew
+- Mr. Mayor
+- Kenan
+- Great News
+- Trial & Error
+- A.P. Bio — AP Bio
+- Abby's
+- Perfect Couples
+- Up All Night
+- Go On
+- The New Normal
+- Whitney
+- Are You There, Chelsea?
+- Outsourced
+- Free Agents
+- Animal Practice
+- 1600 Penn
+- Bent
+- Undateable
+- Telenovela
+- Powerless
+- Marry Me
+- About a Boy
+- The Michael J. Fox Show
+- Sean Saves the World
+- Welcome to Sweden
+- Truth Be Told
+- Mixology
+- Trophy Wife
+- Super Fun Night
+- Back in the Game
+- The Crazy Ones
+- We Are Men
+- Dads
+- Enlisted
+- Ben and Kate
+- The Mick
+- Life in Pieces
+- Angie Tribeca
+- Bless This Mess
+- Carol's Second Act
+- Indebted
+- Call Your Mother
+- Home Economics
+- Pivoting
+- The Kids Are Alright
+- American Housewife
+- Alex, Inc.
+- Splitting Up Together
+- The Real O'Neals
+- Dr. Ken
+- Manhattan Love Story
+- Cristela
+- Galavant
+- Downward Dog
+- Imaginary Mary
+- Not Dead Yet
+- Extended Family
+- St. Denis Medical
+- Shifting Gears
+- Clipped
+- Gliding On
 
-### Tier 3: known to fans (60)
+### Tier 3: known to fans (93)
 
 - Young Sheldon
 - The Golden Girls
@@ -89,7 +468,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Absolutely Fabulous — Ab Fab
 - Red Dwarf
 - The Young Ones
-- Yes Minister — Yes, Prime Minister
+- Yes Minister — Yes, Prime Minister | Yes Minster
 - Dad's Army
 - Are You Being Served?
 - Keeping Up Appearances
@@ -118,7 +497,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Summer Heights High
 - We Can Be Heroes
 - Angry Boys
-- Ja'mie: Private School Girl
+- Ja'mie: Private School Girl — Ja'mie
 - Please Like Me
 - Rosehaven
 - Colin from Accounts
@@ -127,13 +506,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wellington Paranormal
 - Bro'Town
 - The Thick of It
+- Gilmore Girls
+- Ugly Betty
+- Weeds
+- Nurse Jackie
+- Californication
+- Dead to Me
+- Sex Education
+- Shameless
+- Outrageous Fortune
+- The End of the F***ing World
+- The Almighty Johnsons
+- Rake
+- Never Have I Ever
+- Entourage
+- Thou Shalt Not Steal
+- Mr Inbetween
+- The Bear
+- Bluey
+- Peppa Pig
+- SpongeBob SquarePants — Spongebob
+- Kim Possible
+- Phineas and Ferb
+- Gravity Falls
+- The Fairly OddParents
+- Rugrats
+- Doug
+- Rocko's Modern Life
+- The Ren & Stimpy Show — Ren and Stimpy
+- Animaniacs
+- Pinky and the Brain
+- The Proud Family
+- Hey Arnold!
+- Big City Greens
 
 ### Tier 4: obscure (59)
 
 - The Larry Sanders Show
 - Atlanta
 - Insecure
-- Black-ish
+- Black-ish — Grown-ish | Mixed-ish
 - Everybody Hates Chris
 - Fresh Off the Boat
 - Kim's Convenience
@@ -147,10 +559,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Becker
 - Wings
 - Night Court
-- Mork & Mindy
+- Mork & Mindy — Mork n Mindy
 - Laverne & Shirley
 - Three's Company
-- Diff'rent Strokes
+- Diff'rent Strokes — Different Strokes
 - Family Ties
 - Who's the Boss?
 - Growing Pains
@@ -183,7 +595,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Waiting for God
 - Birds of a Feather
 - Goodnight Sweetheart
-- 2point4 Children
+- 2point4 Children — 2.4 Children | Two Point Four Children
 - My Family
 - Two Pints of Lager and a Packet of Crisps
 - Him & Her

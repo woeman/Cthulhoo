@@ -6,42 +6,42 @@ Rules: Any feature film based on Marvel Comics, from the MCU, the X-Men and Spid
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (101 answers)
+## Accepted now (105 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Avengers: Endgame — Endgame
-- Avengers: Infinity War — Infinity War
-- The Avengers — Avengers Assemble | Marvel's The Avengers
-- Iron Man
+- Avengers: Endgame — Endgame | Avengers 4
+- Avengers: Infinity War — Infinity War | Avengers 3
+- The Avengers — Avengers Assemble | Marvel's The Avengers | Avengers 1 | The Avengers 2012
+- Iron Man — Iron Man 1
 - Black Panther
-- Spider-Man
-- Guardians of the Galaxy — Guardians | GOTG
-- Thor
-- Thor: Ragnarok — Ragnarok
+- Spider-Man — Spider-Man 2002 | Spiderman 1
+- Guardians of the Galaxy — Guardians | GOTG | Guardians of the Galaxy Vol. 1 | Guardians of the Galaxy 1 | Guardians of Galaxy | GOTG 1
+- Thor — Thor 2011 | Thor 1
+- Thor: Ragnarok — Ragnarok | Thor 3
 
-### Tier 2: common (62)
+### Tier 2: common (66)
 
-- Captain America: The First Avenger — Captain America | The First Avenger
-- Captain America: The Winter Soldier — Winter Soldier
-- Captain America: Civil War — Civil War
-- Captain America: Brave New World — Brave New World
-- Iron Man 2
-- Iron Man 3
+- Captain America: The First Avenger — Captain America | The First Avenger | Captain America First Avenger | Captain America 1
+- Captain America: The Winter Soldier — Winter Soldier | Captain America Winter Soldier | Captain America 2
+- Captain America: Civil War — Civil War | Captain America 3
+- Captain America: Brave New World — Brave New World | Captain America 4
+- Iron Man 2 — Iron Man Two
+- Iron Man 3 — Iron Man Three
 - The Incredible Hulk
 - Thor: The Dark World — The Dark World | Thor 2
-- Thor: Love and Thunder — Love and Thunder
-- Avengers: Age of Ultron — Age of Ultron
-- Black Panther: Wakanda Forever — Wakanda Forever
+- Thor: Love and Thunder — Love and Thunder | Thor 4
+- Avengers: Age of Ultron — Age of Ultron | Avengers 2
+- Black Panther: Wakanda Forever — Wakanda Forever | Black Panther 2
 - Ant-Man
-- Ant-Man and the Wasp
-- Ant-Man and the Wasp: Quantumania — Quantumania
+- Ant-Man and the Wasp — Ant-Man 2
+- Ant-Man and the Wasp: Quantumania — Quantumania | Ant-Man 3 | Antman Quantumania
 - Doctor Strange — Dr Strange
-- Doctor Strange in the Multiverse of Madness — Multiverse of Madness
+- Doctor Strange in the Multiverse of Madness — Multiverse of Madness | Doctor Strange 2 | Dr Strange 2 | Doctor Strange Multiverse of Madness | Dr Strange Multiverse of Madness
 - Captain Marvel
-- The Marvels
+- The Marvels — Captain Marvel 2
 - Black Widow
 - Shang-Chi — Shang-Chi and the Legend of the Ten Rings
 - Eternals
@@ -54,38 +54,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spider-Man 3
 - The Amazing Spider-Man
 - The Amazing Spider-Man 2
-- Guardians of the Galaxy Vol. 2 — Guardians 2
-- Guardians of the Galaxy Vol. 3 — Guardians 3
+- Guardians of the Galaxy Vol. 2 — Guardians 2 | Guardians of the Galaxy Volume 2 | GOTG 2 | GOTG Vol 2
+- Guardians of the Galaxy Vol. 3 — Guardians 3 | Guardians of the Galaxy Volume 3 | GOTG 3 | GOTG Vol 3
 - Deadpool
 - Deadpool 2
-- Deadpool & Wolverine
-- Logan
+- Deadpool & Wolverine — Deadpool 3
+- Logan — Wolverine 3
 - X-Men
-- X2 — X2: X-Men United | X-Men United
-- X-Men: The Last Stand — The Last Stand | X3
+- X2 — X2: X-Men United | X-Men United | X-Men 2
+- X-Men: The Last Stand — The Last Stand | X3 | X-Men 3
 - X-Men: First Class — First Class
 - X-Men: Days of Future Past — Days of Future Past
 - X-Men: Apocalypse
 - Dark Phoenix — X-Men: Dark Phoenix
-- X-Men Origins: Wolverine — Wolverine
+- X-Men Origins: Wolverine — Wolverine | X-Men Origins | Wolverine Origins
 - Fantastic Four
-- Fantastic Four: Rise of the Silver Surfer — Rise of the Silver Surfer
-- The Fantastic Four: First Steps
+- Fantastic Four: Rise of the Silver Surfer — Rise of the Silver Surfer | Fantastic Four 2
+- The Fantastic Four: First Steps — Fantastic 4 First Steps
 - Thunderbolts — The New Avengers
 - Blade
 - Blade II
-- Blade: Trinity
+- Blade: Trinity — Blade 3
 - Venom
-- Venom: Let There Be Carnage — Let There Be Carnage
-- Venom: The Last Dance
+- Venom: Let There Be Carnage — Let There Be Carnage | Venom 2
+- Venom: The Last Dance — Venom 3
 - Daredevil
 - Elektra
 - Ghost Rider
-- Ghost Rider: Spirit of Vengeance — Spirit of Vengeance
+- Ghost Rider: Spirit of Vengeance — Spirit of Vengeance | Ghost Rider 2
 - The Punisher
 - Punisher: War Zone
 - Hulk — Ang Lee's Hulk
 - Big Hero 6
+- Spider-Man: Beyond the Spider-Verse — Beyond the Spider-Verse
+- Spider-Man: Brand New Day
+- Avengers: Doomsday
+- Avengers: Secret Wars
 
 ### Tier 3: known to fans (18)
 

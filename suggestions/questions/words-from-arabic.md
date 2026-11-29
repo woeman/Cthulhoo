@@ -1,6 +1,6 @@
 # Name a word English has borrowed from Arabic.
 
-Question id: `arabic-loanwords` · category: language · source: `data/daily-more.json`
+Question id: `words-from-arabic` · category: language · source: `data/daily-more.json`
 
 Rules: Any English word taken from Arabic, directly or through Spanish, Italian, French, Turkish or Latin.
 

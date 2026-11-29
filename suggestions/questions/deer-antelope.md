@@ -6,82 +6,118 @@ Rules: Any species of deer, antelope, gazelle or their close kin, by common name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (101 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Reindeer — Caribou
-- Red deer
-- Moose — Elk
-- Gazelle — Gazelles | Thomson's gazelle | Grant's gazelle
-- Impala
-- Fallow deer — Fallow
+- Reindeer — Caribou | Rain deer | Barren-ground caribou | Woodland caribou
+- Red deer — Red stag | Scottish red deer | Monarch of the Glen
+- Moose — Elk | Eurasian elk | Alces
+- Gazelle — Gazelles | Thomson's gazelle | Grant's gazelle | Thomson gazelle | Tommy | Tommies | Grant gazelle | Dorcas gazelle | Goitered gazelle | Mongolian gazelle | Dama gazelle | Mountain gazelle | Speke's gazelle | Red-fronted gazelle | Soemmerring's gazelle | Rhim gazelle | Slender-horned gazelle | Cuvier's gazelle
+- Impala — Black-faced impala
+- Fallow deer — Fallow | Fallow buck | Fallow doe | White fallow deer
 
 ### Tier 2: common (26)
 
-- Roe deer — Roe
-- Wapiti — American elk
-- White-tailed deer — Whitetail
-- Mule deer
-- Sika deer — Sika
-- Muntjac — Barking deer
-- Chital — Spotted deer | Axis deer
-- Sambar — Sambar deer
-- Rusa deer — Rusa
-- Hog deer
-- Water deer — Chinese water deer
-- Musk deer
-- Père David's deer — Milu
-- Pudu
-- Wildebeest — Gnu
-- Springbok
-- Oryx — Gemsbok | Arabian oryx | Scimitar oryx
-- Kudu — Greater kudu | Lesser kudu
-- Eland
-- Pronghorn — Pronghorn antelope
-- Gerenuk
-- Dik-dik
-- Duiker
-- Bongo
-- Nyala
-- Sable antelope — Sable
+- Roe deer — Roe | Roebuck | Siberian roe deer
+- Wapiti — American elk | Rocky Mountain elk | Roosevelt elk | Tule elk | Manitoban elk
+- White-tailed deer — Whitetail | Virginia deer | Key deer
+- Mule deer — Black-tailed deer | Blacktail | Sitka deer
+- Sika deer — Sika | Japanese deer | Spotted sika
+- Muntjac — Barking deer | Muntjak | Reeves's muntjac | Indian muntjac
+- Chital — Spotted deer | Axis deer | Cheetal
+- Sambar — Sambar deer | Sambhar | Sambur
+- Rusa deer — Rusa | Javan rusa | Timor deer | Sunda sambar
+- Hog deer — Indian hog deer
+- Water deer — Chinese water deer | Vampire deer | Korean water deer
+- Musk deer — Siberian musk deer
+- Père David's deer — Milu | David's deer
+- Pudu — Southern pudu | Northern pudu
+- Wildebeest — Gnu | Blue wildebeest | Black wildebeest | White-tailed gnu | Brindled gnu
+- Springbok — Springbuck
+- Oryx — Gemsbok | Arabian oryx | Scimitar oryx | Gemsbuck | Beisa oryx | Fringe-eared oryx | White oryx
+- Kudu — Greater kudu | Lesser kudu | Koodoo
+- Eland — Common eland | Giant eland | Cape eland | Lord Derby eland
+- Pronghorn — Pronghorn antelope | American antelope | Prongbuck
+- Gerenuk — Giraffe gazelle | Waller's gazelle
+- Dik-dik — Kirk's dik-dik | Günther's dik-dik
+- Duiker — Common duiker | Blue duiker | Red duiker | Grey duiker | Bush duiker | Zebra duiker | Yellow-backed duiker | Bay duiker
+- Bongo — Mountain bongo
+- Nyala — Mountain nyala | Lowland nyala
+- Sable antelope — Sable | Giant sable | Palanca negra
 
-### Tier 3: known to fans (32)
+### Tier 3: known to fans (68)
 
 - Roan antelope — Roan
-- Hartebeest — Topi
-- Addax
+- Hartebeest — Topi | Red hartebeest | Lichtenstein's hartebeest | Coke's hartebeest | Kongoni | Tsessebe | Sassaby | Bontebok | Blesbok | Hirola | Hunter's antelope | Tiang
+- Addax — White antelope | Screwhorn antelope
 - Saiga
-- Chamois
-- Ibex
-- Blackbuck
-- Nilgai — Blue bull
+- Chamois — Pyrenean chamois | Izard | Apennine chamois
+- Ibex — Alpine ibex | Nubian ibex | Siberian ibex | Spanish ibex | Iberian ibex | Walia ibex | Steinbock
+- Blackbuck — Indian antelope
+- Nilgai — Blue bull | Nilgau | Neelgai
 - Chinkara — Indian gazelle
 - Klipspringer
-- Steenbok
-- Waterbuck
-- Reedbuck
-- Bushbuck
-- Sitatunga
-- Lechwe
+- Steenbok — Steinbok | Steenbuck
+- Waterbuck — Defassa waterbuck | Ellipsen waterbuck
+- Reedbuck — Mountain reedbuck | Bohor reedbuck | Southern reedbuck
+- Bushbuck — Harnessed antelope | Imbabala
+- Sitatunga — Marshbuck
+- Lechwe — Red lechwe | Kafue lechwe | Nile lechwe | Mrs Gray's lechwe
 - Puku
-- Kob — Uganda kob
-- Okapi
-- Chevrotain — Mouse deer
-- Brocket deer
-- Marsh deer
-- Huemul — Taruca
-- Barasingha — Swamp deer
-- Thamin — Eld's deer
+- Kob — Uganda kob | White-eared kob
+- Okapi — Forest giraffe
+- Chevrotain — Mouse deer | Lesser mouse-deer | Greater mouse-deer | Kanchil | Water chevrotain | Indian spotted chevrotain
+- Brocket deer — Red brocket | Grey brocket | Gray brocket | Little red brocket
+- Marsh deer — Pampas deer
+- Huemul — Taruca | South Andean deer | North Andean deer | Andean deer
+- Barasingha — Swamp deer | Barasinga
+- Thamin — Eld's deer | Brow-antlered deer | Sangai | Dancing deer
 - Tufted deer
-- Takin
+- Takin — Golden takin
 - Tibetan antelope — Chiru
-- Goral — Serow
-- Mountain goat
-- Rudolph
-- Bambi
+- Goral — Serow | Himalayan goral | Long-tailed goral | Japanese serow | Sumatran serow | Mainland serow
+- Mountain goat — Rocky Mountain goat
+- Rudolph — Rudolph the Red-Nosed Reindeer | Rudolf
+- Bambi — Faline | Ronno | The Great Prince | Great Prince of the Forest
+- Four-horned antelope — Chousingha
+- Grysbok — Cape grysbok | Sharpe's grysbok
+- Oribi
+- Suni
+- Royal antelope
+- Pygmy antelope — Bates's pygmy antelope
+- Beira
+- Dibatag
+- Rhebok — Grey rhebok | Vaal rhebok
+- Tibetan gazelle — Goa
+- Przewalski's gazelle
+- Philippine deer — Visayan spotted deer | Calamian deer | Bawean deer | Kuhl's deer
+- Thorold's deer — White-lipped deer
+- Schomburgk's deer
+- Barbary stag — Atlas deer
+- Corsican red deer
+- Bactrian deer — Bukhara deer | Yarkand deer
+- Hangul — Kashmir stag
+- Shou — Tibetan red deer
+- Maral — Caspian red deer
+- Altai wapiti — Siberian wapiti | Izubra | Manchurian wapiti
+- Formosan sika
+- Persian fallow deer — Mesopotamian fallow deer
+- Chilean pudu
+- Guemal
+- Taruka
+- Bubal hartebeest
+- Dasher — Dancer | Prancer | Vixen | Comet | Cupid | Donner | Donder | Blitzen | Santa's reindeer
+- Sven — Sven from Frozen
+- Bucky
+- Pronk
+- Bambi's mother
+- Markhor — Tahr | Himalayan tahr | Nilgiri tahr | Arabian tahr | Bharal | Blue sheep | Aoudad | Barbary sheep | Muskox
+- Antelope jackrabbit — Jackalope
+- Megaloceros giganteus — Great elk
+- Bluebuck — Blue antelope
 
 ### Tier 6: rare jackpots (1)
 

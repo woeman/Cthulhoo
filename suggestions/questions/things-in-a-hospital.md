@@ -1,6 +1,6 @@
 # Name something you would find in a hospital.
 
-Question id: `hospital-things` · category: science · source: `data/easy.json`
+Question id: `things-in-a-hospital` · category: science · source: `data/easy.json`
 
 Rules: Any person, room, machine or thing you would find in a hospital, by its everyday name.
 

@@ -6,7 +6,7 @@ Rules: Any genre or style of music, from classical and folk to the newest corner
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (673 answers)
+## Accepted now (825 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,10 +14,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Rock — Rock music
 - Pop — Popular music | Chart music | Top 40 | Pop music | Top 40 music
-- Jazz — Jazz music
+- Jazz — Jazz music | Jazz standards
 - Classical — Classical music | Western classical | Western classical music | Classical period | Classical era | Classical period music | Classical era music
 - Hip-hop — Hip-hop music
-- Rap — Rapping | Rap music | Rapping music
+- Rap — Rapping | Rap music | Rapping music | Battle rap | Freestyle rap | Battle rapping
 - Blues — Blues music
 - Country — Country and western | C&W | Country music | Country and western music | C&W music
 - Reggae — Reggae music
@@ -40,9 +40,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dance — Dance music | Club music
 - Grunge — Grunge music
 - Ska — Ska music
-- Motown — Motown sound | Motown music | Motown sound music
+- Motown — Motown sound | Motown music | Motown sound music | Motown Records
 - Rock and roll — Rock 'n' roll | Rock and roll music | Rock 'n' roll music
-- Swing — Swing music
+- Swing — Swing music | Big band swing | Swing era
 - Big band — Big band music
 - Trance — Trance music
 - Drum and bass — Drum 'n' bass | DnB | D&B | Drum and bass music | Drum 'n' bass music | DnB music | D&B music
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goth — Goth rock | Gothic rock | Gothic | Goth music | Goth rock music | Gothic rock music | Gothic music
 - Britpop — Britpop music
 - New wave — New wave music
-- Punk rock — Punk rock music
+- Punk rock — Punk rock music | Aussie punk | Australian punk
 - Hard rock — Hard rock music
 - Alternative rock — Alternative | Alt-rock | Alternative rock music | Alternative music | Alt-rock music
 - Death metal — Death metal music
@@ -63,15 +63,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Psychedelic rock — Psychedelia | Psychedelic | Psych rock | Psychedelic rock music | Psychedelia music | Psychedelic music | Psych rock music
 - Bluegrass — Bluegrass music
 - Salsa — Salsa music
-- Reggaeton — Reggaeton music
+- Reggaeton — Reggaeton music | Reggaeton romántico
 - Latin — Latin music | Latin American | Latin American music
-- Flamenco — Flamenco music
+- Flamenco — Flamenco music | Rumba flamenca
 - Calypso — Calypso music
 - Ambient — Ambient music
-- Lo-fi — Low-fi | Lo-fi hip hop | Lo-fi music | Low-fi music | Lo-fi hip hop music | Chillhop | Lo-fi beats | Chillhop music | Lo-fi beats music
+- Lo-fi — Low-fi | Lo-fi hip hop | Lo-fi music | Low-fi music | Lo-fi hip hop music | Chillhop | Lo-fi beats | Chillhop music | Lo-fi beats music | Lo-fi rock | Lo-fi indie
 - EDM — Electronic dance music | EDM music
 - Trap — Trap music
-- Drill — UK drill | Chicago drill | Drill music | UK drill music | Chicago drill music
+- Drill — UK drill | Chicago drill | Drill music | UK drill music | Chicago drill music | Brooklyn drill | Aussie drill | Australian drill | NY drill | New York drill
 - Afrobeats — Afropop | Afrobeats music | Afropop music
 - Jungle — Jungle music
 - Acid house — Acid house music
@@ -119,8 +119,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dance-pop — Dance-pop music
 - Electropop — Electropop music
 - Indie pop — Indie pop music
-- Hyperpop — Hyperpop music
-- Europop — Europop music
+- Hyperpop — Hyperpop music | PC Music
+- Europop — Europop music | Eurovision pop
 - Eurodance — Eurodance music
 - Italo disco — Italo | Italo disco music | Italo music
 - Easy listening — Middle of the road | MOR | Easy listening music | Middle of the road music | MOR music
@@ -135,8 +135,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Big beat — Big beat music
 - Trip hop — Bristol sound | Trip hop music | Bristol sound music
 - Chillout — Chill | Chillout music | Chill music
-- Electro — Electro music
-- Chiptune — 8-bit music | Chip music | Chiptune music
+- Electro — Electro music | Electro-funk
+- Chiptune — 8-bit music | Chip music | Chiptune music | 8-bit
 - Electro swing — Electro swing music
 - Phonk — Phonk music | Drift phonk | Drift phonk music
 - Amapiano — Amapiano music
@@ -145,7 +145,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Neo soul — Neo soul music
 - New jack swing — New jack swing music
 - Doo-wop — Doo-wop music
-- Spirituals — Spiritual | Spirituals music | Spiritual music
+- Spirituals — Spiritual | Spirituals music | Spiritual music | Negro spirituals | Negro spiritual | African American spirituals
 - Delta blues — Delta blues music
 - Chicago blues — Chicago blues music
 - Boogie-woogie — Boogie-woogie music
@@ -175,19 +175,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bachata — Bachata music
 - Mambo — Mambo music
 - Soca — Soca music
-- Dancehall — Dancehall music | Bashment | Bashment music
+- Dancehall — Dancehall music | Bashment | Bashment music | Dancehall pop
 - Dub — Dub music
 - Two-tone — 2 Tone | Two-tone music | 2 Tone music
 - Afrobeat — Afrobeat music
 - Bhangra — Bhangra music
-- Qawwali — Qawwali music
-- Bollywood — Filmi | Bollywood music | Filmi music
+- Qawwali — Qawwali music | Qawali
+- Bollywood — Filmi | Bollywood music | Filmi music | Filmy | Bollywood songs
 - Indian classical — Raga | Indian classical music | Raga music
 - J-pop — Japanese pop | J-pop music | Japanese pop music
 - Gamelan — Gamelan music
 - Klezmer — Klezmer music
 - Polka — Polka music
-- Chanson — Chanson music
+- Chanson — Chanson music | Chanson française
 - Gregorian chant — Plainsong | Plainchant | Chant | Gregorian chant music | Plainsong music | Plainchant music | Chant music
 - Romantic — Romanticism | Romantic era | Romantic music | Romanticism music | Romantic era music
 - Minimalism — Minimalist | Minimal music | Minimalism music | Minimalist music
@@ -201,9 +201,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Orchestral — Symphonic | Orchestral music | Symphony | Symphonies | Symphonic music | Symphony music | Symphonies music
 - Film score — Soundtrack | Film music | Movie soundtrack | Soundtracks | Film score music | Soundtrack music | Movie soundtrack music | Soundtracks music
 - Video game music — Game music | VGM | VGM music
-- Elevator music — Muzak | Lift music | Muzak music | Background music
-- Lounge — Lounge music
-- New-age — Meditation music | New-age music
+- Elevator music — Muzak | Lift music | Muzak music | Background music | Hold music | On-hold music
+- Lounge — Lounge music | Loungecore | Lounge music revival
+- New-age — Meditation music | New-age music | Relaxation music | Spa music | Yoga music | Healing music
 - Noise — Noise music | Japanoise | Japanoise music
 - Experimental — Experimental music
 - Marching band — Military music | Marches | March | Military band | Marching band music | Marches music | March music | Military band music
@@ -216,7 +216,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oldies — Golden oldies | Oldies music | Golden oldies music
 - Ballad — Ballads | Ballad music | Ballads music
 
-### Tier 4: obscure (217)
+### Tier 4: obscure (218)
 
 - Acid rock — Acid rock music
 - Art rock — Art rock music
@@ -225,7 +225,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Screamo — Screamo music
 - Noise rock — Noise rock music
 - Math rock — Math rock music
-- Stoner rock — Stoner rock music
+- Stoner rock — Stoner rock music | Stoner metal
 - Space rock — Space rock music
 - Darkwave — Darkwave music
 - Post-grunge — Post-grunge music
@@ -236,7 +236,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Folk metal — Folk metal music
 - Viking metal — Viking metal music
 - Speed metal — Speed metal music
-- Sludge metal — Sludge metal music
+- Sludge metal — Sludge metal music | Sludge
 - Deathcore — Deathcore music
 - Djent — Djent music
 - Symphonic metal — Symphonic metal music
@@ -251,7 +251,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Psychobilly — Psychobilly music
 - Jangle pop — Jangle pop music
 - Power pop — Power pop music
-- Pub rock — Pub rock music
+- Pub rock — Pub rock music | Aussie pub rock | Australian pub rock
 - Roots rock — Roots rock music
 - Jam band — Jam bands | Jam band music | Jam bands music
 - Post-hardcore — Post-hardcore music
@@ -259,12 +259,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Art pop — Art pop music
 - Baroque pop — Baroque pop music
 - Bedroom pop — Bedroom pop music
-- Hi-NRG — High energy | Hi-NRG music | High energy music
+- Hi-NRG — High energy | Hi-NRG music | High energy music | Hi-energy
 - Eurobeat — Eurobeat music
 - Latin pop — Latin pop music
 - Power ballad — Power ballads | Power ballad music | Power ballads music
 - Adult contemporary — Adult contemporary music
-- Schlager — Schlager music
+- Schlager — Schlager music | Schlager pop
 - Yé-yé — Yé-yé music
 - City pop — City pop music
 - Chillwave — Chillwave music
@@ -273,7 +273,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Electro house — Electro house music
 - Chicago house — Chicago house music
 - Detroit techno — Detroit techno music
-- Minimal techno — Minimal techno music
+- Minimal techno — Minimal techno music | Minimal
 - Goa trance — Goa trance music
 - Gabber — Gabber music
 - Speed garage — Speed garage music
@@ -282,9 +282,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Downtempo — Downtempo music
 - Dark ambient — Dark ambient music
 - Drone — Drone music
-- IDM — IDM music
+- IDM — IDM music | Intelligent dance music | Intelligent dance
 - Electroclash — Electroclash music
-- EBM — EBM music
+- EBM — EBM music | Electronic body music
 - Nu-disco — Nu-disco music
 - French house — French touch | French house music | French touch music
 - Balearic — Balearic music
@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jazz rap — Jazz rap music
 - Crunk — Crunk music
 - G-funk — G-funk music
-- Old-school hip-hop — Old school | Old-school hip-hop music | Old school music
+- Old-school hip-hop — Old school | Old-school hip-hop music | Old school music | Old skool | Old skool hip-hop
 - Mumble rap — Mumble rap music
 - Emo rap — Emo rap music
 - SoundCloud rap — SoundCloud rap music
@@ -305,7 +305,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Latin trap — Latin trap music
 - P-Funk — Parliament-Funkadelic | P-Funk music | Parliament-Funkadelic music
 - Go-go — Go-go music
-- Philly soul — Philadelphia soul | Philly soul music | Philadelphia soul music
+- Philly soul — Philadelphia soul | Philly soul music | Philadelphia soul music | Philly | Philly sound
 - Southern soul — Southern soul music
 - Blue-eyed soul — Blue-eyed soul music
 - Electric blues — Electric blues music
@@ -318,7 +318,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alt-country — Alt-country music
 - Western swing — Western swing music
 - Country pop — Country pop music
-- Old-time — Old-time music
+- Old-time — Old-time music | Hillbilly | Hillbilly music
 - Indie folk — Indie folk music
 - Protest music
 - Christmas music — Christmas carols | Carols | Christmas songs | Christmas carols music | Carols music | Christmas | Xmas music | Holiday music
@@ -352,9 +352,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - C-pop — C-pop music
 - Cantopop — Cantopop music
 - Mandopop — Mandopop music
-- Chinese opera — Peking opera | Beijing opera | Cantonese opera | Chinese opera music | Peking opera music | Beijing opera music | Cantonese opera music
+- Chinese opera — Peking opera | Beijing opera | Cantonese opera | Chinese opera music | Peking opera music | Beijing opera music | Cantonese opera music | Huangmei opera | Huangmei | Kunqu | Kun opera
 - Taiko — Taiko drumming | Taiko music | Taiko drumming music
-- Throat singing — Tuvan throat singing | Overtone singing | Throat singing music | Tuvan throat singing music | Overtone singing music
+- Throat singing — Tuvan throat singing | Overtone singing | Throat singing music | Tuvan throat singing music | Overtone singing music | Mongolian throat singing | Khoomei | Höömii
 - Yodelling — Yodeling | Yodel | Yodelling music | Yodeling music | Yodel music
 - Pipe band — Bagpipe music | Pipe band music
 - Rebetiko — Rembetiko | Rebetiko music | Rembetiko music
@@ -365,7 +365,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corrido — Corridos | Corrido music | Corridos music
 - Tejano — Tejano music
 - Son cubano — Son | Son cubano music | Son music
-- Cha-cha — Cha-cha music
+- Cha-cha — Cha-cha music | Cha-cha-cha
 - Rumba — Rumba music
 - Bolero — Bolero music
 - Zouk — Zouk music
@@ -378,19 +378,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lovers rock — Lovers rock music
 - Roots reggae — Roots reggae music
 - Ragga — Raggamuffin | Ragga music | Raggamuffin music
-- Highlife — Highlife music
+- Highlife — Highlife music | Highlife jazz
 - Soukous — Soukous music
 - Raï — Raï music
-- Waltz — Waltz music
+- Waltz — Waltz music | Viennese waltz
 - Mashup — Bastard pop | Mashup music | Bastard pop music
 - Concerto — Concerto music
 - Sonata — Sonata music
 - Requiem — Requiem music
 - Girl group — Girl group sound | Girl group music | Girl group sound music
-- Traditional pop — Trad pop | Traditional pop music | Trad pop music
+- Traditional pop — Trad pop | Traditional pop music | Trad pop music | Great American Songbook | Standards | Crooner | Crooning | Crooners
 - Light music — Light orchestral | Light classical | Light orchestral music | Light classical music
 - Spoken word — Spoken word music
-- Acoustic — Acoustic music
+- Acoustic — Acoustic music | Unplugged
 - Alternative metal — Alt-metal | Alternative metal music | Alt-metal music
 - NWOBHM — New Wave of British Heavy Metal | NWOBHM music | New Wave of British Heavy Metal music
 - Melodic death metal — Melodeath | Melodic death metal music | Melodeath music
@@ -407,9 +407,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nightcore — Nightcore music
 - Future house — Future house music
 - Big room — Big room house | Big room music | Big room house music
-- Freestyle — Latin freestyle | Freestyle music | Latin freestyle music
+- Freestyle — Latin freestyle | Freestyle music | Latin freestyle music | Miami freestyle
 - East Coast hip-hop — East Coast rap | East Coast hip-hop music | East Coast rap music
-- West Coast hip-hop — West Coast rap | West Coast hip-hop music | West Coast rap music
+- West Coast hip-hop — West Coast rap | West Coast hip-hop music | West Coast rap music | Bay Area hip-hop | Bay Area rap
 - Southern hip-hop — Dirty South | Southern rap | Southern hip-hop music | Dirty South music | Southern rap music
 - UK hip-hop — UK rap | British hip-hop | UK hip-hop music | UK rap music | British hip-hop music
 - Country rap — Hick-hop | Country hip-hop | Country rap music | Hick-hop music | Country hip-hop music
@@ -420,23 +420,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Memphis soul — Stax sound | Memphis soul music | Stax sound music
 - Jazz-funk — Jazz-funk music
 - English folk — English folk music
-- Irish traditional music — Irish trad | Irish folk | Irish music | Trad | Irish trad music | Irish folk music | Trad music
-- Ceilidh — Ceilidh music | Scottish country dance music
+- Irish traditional music — Irish trad | Irish folk | Irish music | Trad | Irish trad music | Irish folk music | Trad music | Irish traditional
+- Ceilidh — Ceilidh music | Scottish country dance music | Barn dance | Barn dancing
 - Regional Mexican — Música mexicana | Regional Mexican music | Música mexicana music
-- Latin rock — Rock en español | Latin rock music | Rock en español music
+- Latin rock — Rock en español | Latin rock music | Rock en español music | Rock nacional | Argentine rock
 - Kizomba — Kizomba music
-- Congolese rumba — Rumba congolaise | African rumba | Congolese rumba music | Rumba congolaise music | African rumba music
+- Congolese rumba — Rumba congolaise | African rumba | Congolese rumba music | Rumba congolaise music | African rumba music | Congo music | Congolese music | Congo
 - Punjabi pop — Punjabi music | Punjabi pop music
 - Indian pop — Hindi pop | Indian pop music | Hindi pop music
-- Hawaiian music — Hawaiian | Slack-key | Slack-key music
+- Hawaiian music — Hawaiian | Slack-key | Slack-key music | Slack-key guitar
 - Art song — Lieder | Lied | Mélodie | Art song music | Lieder music | Lied music | Mélodie music
 - Sacred music — Church music | Religious music
 - Oratorio — Oratorio music
 - Cantata — Cantata music
 - Nasheed — Nasheeds | Anasheed | Nasheed music | Nasheeds music | Anasheed music
 - Lambada — Lambada music
+- Aboriginal music — Indigenous music | Indigenous Australian music | Aboriginal Australian music | Yolngu music | First Nations music | Didgeridoo music | Didgeridoo songs
 
-### Tier 5: expert (257)
+### Tier 5: expert (408)
 
 - Coldwave — Coldwave music
 - Drone metal — Drone metal music
@@ -455,7 +456,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sunshine pop — Sunshine pop music
 - Chamber pop — Orchestral pop | Chamber pop music | Orchestral pop music
 - Sophisti-pop — Sophisti-pop music
-- Space age pop — Space age | Space age pop music | Space age music
+- Space age pop — Space age | Space age pop music | Space age music | Bachelor pad
 - Plunderphonics — Plunderphonics music
 - Witch house — Witch house music
 - Liquid funk — Liquid funk music
@@ -466,16 +467,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jersey club — Jersey club music
 - Moombahton — Moombahton music
 - Kuduro — Kuduro music
-- Gqom — Gqom music
+- Gqom — Gqom music | Gqom house
 - Horrorcore — Horrorcore music
 - Hyphy — Hyphy music
-- Bounce — Bounce music
+- Bounce — Bounce music | New Orleans bounce | Bounce rap
 - Chopped and screwed — Screwed and chopped | Chopped and screwed music | Screwed and chopped music
 - Cloud rap — Cloud rap music
 - Nerdcore — Nerdcore music
 - Dembow — Dembow music
 - Quiet storm — Quiet storm music
-- Jump blues — Jump blues music
+- Jump blues — Jump blues music | Jump jive
 - Spiritual jazz — Spiritual jazz music
 - Stride — Stride piano | Stride music | Stride piano music
 - Bro-country — Bro-country music
@@ -495,15 +496,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mbalax — Mbalax music
 - Makossa — Makossa music
 - Kwaito — Kwaito music
-- Mbaqanga — Mbaqanga music
+- Mbaqanga — Mbaqanga music | Township jive
 - Isicathamiya — Iscathamiya | Isicathamiya music | Iscathamiya music
 - Chimurenga — Chimurenga music
 - Gnawa — Gnawa music
 - Chaabi — Chaabi music
 - Taarab — Taarab music
-- Bongo Flava — Bongo Flava music
+- Bongo Flava — Bongo Flava music | Bongo | Bongos
 - Benga — Benga music
-- Desert blues — Desert blues music
+- Desert blues — Desert blues music | Tishoumaren | Assouf | Tuareg guitar | Tuareg rock
 - Coupé-décalé — Coupé-décalé music
 - Mahraganat — Mahraganat music
 - Khaleeji — Khaleeji music
@@ -514,7 +515,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kroncong — Kroncong music
 - Anisong — Anisong music | Anime music | Anime songs | Anime song | Anime song music
 - Kayōkyoku — Kayōkyoku music
-- Trot — Trot music
+- Trot — Trot music | Korean trot | Teuroteu
 - Pansori — Pansori music
 - Gagaku — Gagaku music
 - Laïko — Laïko music
@@ -523,8 +524,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manele — Manele music
 - Disco polo — Disco polo music
 - Sevdalinka — Sevdalinka music
-- Volksmusik — Volksmusik music
-- Musette — Musette music
+- Volksmusik — Volksmusik music | Volkstümliche Musik | Alpine folk | Alpine folk music
+- Musette — Musette music | Bal-musette
 - Minuet — Minuet music
 - Mazurka — Mazurka music
 - Corridos tumbados — Corridos tumbados music
@@ -555,7 +556,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dub techno — Dub techno music
 - Darksynth — Darksynth music
 - Minimal wave — Minimal wave music
-- New beat — New beat music
+- New beat — New beat music | Belgian new beat
 - Jumpstyle — Jumpstyle music
 - Hard dance — Hard dance music
 - Jump-up — Jump-up music
@@ -577,13 +578,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Riddim — Riddim music
 - Road rap — Road rap music
 - Desi hip-hop — Gully rap | Desi rap | Desi hip-hop music | Gully rap music | Desi rap music
-- Australian hip-hop — Aussie hip-hop | Australian hip-hop music | Aussie hip-hop music
+- Australian hip-hop — Aussie hip-hop | Australian hip-hop music | Aussie hip-hop music | Ozhop | Oz hip-hop | Australian rap | Aussie rap | Skip hop
 - Rage — Rage rap | Rage music | Rage rap music
 - Plugg — Pluggnb | Plugg music | Pluggnb music
 - Jerk — Jerk rap | Jerk music | Jerk rap music
 - Memphis rap — Memphis rap music
 - Miami bass — Booty bass | Miami bass music | Booty bass music
-- Turntablism — Turntablism music
+- Turntablism — Turntablism music | Scratching | Scratch music
 - Hip house — Hip house music
 - Snap — Snap music
 - Christian hip-hop — Holy hip-hop | Gospel rap | Christian hip-hop music | Holy hip-hop music | Gospel rap music
@@ -598,14 +599,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ethio-jazz — Ethio-jazz music
 - Piedmont blues — Piedmont blues music
 - Texas blues — Texas blues music
-- Country blues — Country blues music
+- Country blues — Country blues music | Folk blues
 - British blues — British blues music
 - Appalachian music — Mountain music
 - Red dirt — Red dirt country | Red dirt music | Red dirt country music
 - Texas country — Texas country music
 - Countrypolitan — Countrypolitan music
 - Western music — Cowboy music | Cowboy songs
-- Bush ballad — Bush music | Bush band | Bush ballad music | Bush band music
+- Bush ballad — Bush music | Bush band | Bush ballad music | Bush band music | Bush dance | Bush dancing
 - Folk punk — Folk punk music
 - Neofolk — Neofolk music
 - Folktronica — Folktronica music
@@ -656,13 +657,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dabke — Dabke music
 - Joik — Yoik | Joik music | Yoik music
 - Balkan brass — Balkan brass music
-- Romani music
+- Romani music — Gypsy music | Roma music
 - Sevillanas — Sevillanas music
 - Copla — Copla music
 - Rumba catalana — Catalan rumba | Rumba catalana music | Catalan rumba music
 - Neapolitan song — Canzone napoletana | Neapolitan song music | Canzone napoletana music
 - Neue Deutsche Welle — NDW | Neue Deutsche Welle music | NDW music
-- Variété — Variété française | Variété music | Variété française music
+- Variété — Variété française | Variété music | Variété française music | French pop | French variety
 - Programme music — Program music
 - Galant — Galant style | Galant music | Galant style music
 - Modernism — Modernist music | Modernism music
@@ -695,13 +696,164 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Luk thung — Luk thoong | Luk thung music | Luk thoong music
 - Mor lam — Molam | Mor lam music | Molam music
 - Kundiman — Kundiman music
+- Torres Strait Islander music — Torres Strait music
+- Desert reggae
+- Pacific music — Pacific Island music | Pacific Islander music | Pasifika | Pasifika music | Polynesian music | Island music | Fijian music | Samoan music | Tongan music | Melanesian music
+- Pacific reggae — Island reggae | Aotearoa reggae | Pasifika reggae | Pacific roots reggae
+- Māori music — Waiata
+- Kapa haka — Haka
+- Hapa haole
+- Dad rock
+- No wave
+- Melodic hardcore
+- Pagan metal
+- D-beat
+- Queercore
+- Garage punk
+- Crunkcore
+- Electronicore
+- Nintendocore
+- Sufi rock
+- War metal
+- Anatolian rock
+- Instrumental rock
+- Neoclassical metal
+- Brutal death metal
+- Goregrind
+- Atmospheric black metal
+- Cowpunk
+- Grindie
+- Nu-gaze
+- Khmer rock — Cambodian rock
+- Technical death metal — Tech death
+- Avant-garde metal — Experimental metal
+- Crossover thrash — Crossover
+- Synth-punk — Electropunk
+- Neue Deutsche Härte — NDH
+- Acid techno
+- Industrial techno
+- Ambient techno
+- Uplifting trance
+- Vocal trance
+- Acid trance
+- Tech trance
+- Dream trance
+- Hard trance
+- Makina
+- Speedcore
+- Microhouse
+- Deep tech
+- Slap house
+- Futurepop
+- Spacesynth
+- Bubblegum bass
+- Merenhouse
+- Euro disco
+- G-house — Gangsta house
+- Berlin school — Berlin school of electronic music
+- Space music
+- Ethereal wave — Ethereal darkwave | Heavenly voices
+- Dark cabaret
+- Golden age hip-hop — Golden age rap
+- Midwest hip-hop — Midwest rap
+- Political hip-hop — Political rap
+- Experimental hip-hop — Abstract hip-hop | Experimental rap
+- Instrumental hip-hop
+- Hardcore hip-hop — Hardcore rap
+- French hip-hop — Rap français | French rap
+- German hip-hop — Deutschrap | German rap
+- Swamp pop
+- Jug band
+- Hill country blues
+- Soul blues
+- Swamp blues
+- Gospel blues
+- Urban blues
+- Neotraditional country
+- Progressive country
+- Gothic country — Gothic Americana
+- Ballroom music — Ballroom | Ballroom dance music
+- Marabi
+- Cape jazz
+- Sungura
+- Bikutsi
+- Zouglou
+- Mapouka
+- Kwela
+- Apala
+- Waka
+- Sakara
+- 3-step — Three-step
+- Worldbeat
+- Guaracha
+- Habanera
+- Contradanza — Contradance | Contredanse | Contra dancing | Contra dance music
+- Guajira
+- Punto guajiro
+- Huayno
+- Andean music
+- Música criolla
+- Murga
+- Candombe
+- Milonga
+- Chamamé
+- Tecnobrega
+- Maracatu
+- Brega
+- Arrocha
+- Piseiro
+- Songo
+- Afro-Cuban music — Afro-Cuban
+- Joropo — Música llanera | Llanera
+- Tropical music — Tropical | Música tropical
+- Chicha — Peruvian cumbia
+- Fandango
+- Nuevo flamenco
+- Jota
+- Muiñeira
+- Sardana
+- Tarantella
+- Stornello
+- Singspiel
+- Nouvelle chanson
+- Kulning
+- Humppa
+- Iskelmä
+- Dansband
+- Ländler
+- Polonaise
+- Csárdás
+- Verbunkos
+- Entekhno
+- Zarzuela
+- Comic opera — Opera buffa | Opéra bouffe
+- Italian pop — Italo pop | Musica leggera
+- Nordic folk — Scandinavian folk
+- Scottish folk — Scottish traditional | Scottish trad | Scottish traditional music
+- Hamburg school — Hamburger Schule
+- Balkan music — Balkan | Balkan folk
+- Oompah — Oompah band
+- Turkish pop
+- Persian pop
+- Arabic pop
+- Pakistani pop
+- Chinese folk
+- Chinese classical
+- Jaipongan
+- Cải lương
+- Sanjo
+- Israeli folk
+- Turkish folk — Türkü
+- Mugham — Mugam
+- Cantorial music — Cantorial | Hazzanut | Chazzanut
+- Indonesian pop — Indo pop | Pop Indonesia
 
 ### Tier 6: rare jackpots (2)
 
 - Hauntology — Hauntological | Hauntology music | Hauntological music
 - Sacred Harp — Shape note | Shape-note singing | Sacred Harp singing | Sacred Harp music | Shape note music | Shape-note singing music | Sacred Harp singing music
 
-## Refused on purpose (11)
+## Refused on purpose (13)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -716,3 +868,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Spotify | iTunes | Apple Music | YouTube | SoundCloud | Radio | Vinyl | CD | MP3 — "A way of listening, not a genre."
 - Karaoke | Busking | Beatboxing | DJing | Remix | Cover — "Something you do with music, not a genre."
 - Silence — "Not a genre, though John Cage's 4'33" comes close."
+- White noise | ASMR | Nature sounds | Rain sounds | Binaural beats | Sound bath — "Sound, but not music."
+- Triple J | JJJ | Triple J Unearthed | Hottest 100 | Triple J Hottest 100 | Like a Version — "A radio station and its countdowns, not a genre."

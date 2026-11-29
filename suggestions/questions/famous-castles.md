@@ -1,6 +1,6 @@
 # Name a famous castle.
 
-Question id: `castles` · category: history · source: `data/daily-more.json`
+Question id: `famous-castles` · category: history · source: `data/daily-more.json`
 
 Rules: Any real castle, palace-fortress or citadel known as a castle, anywhere in the world, by its usual name.
 

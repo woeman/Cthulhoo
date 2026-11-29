@@ -6,30 +6,30 @@ Rules: Any opera from any era or country, including operettas, zarzuelas and oth
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (992 answers)
+## Accepted now (1004 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Carmen
-- The Magic Flute — Die Zauberflöte | Zauberflöte
-- La Bohème — Bohème
-- Madama Butterfly — Madame Butterfly | Butterfly
-- The Marriage of Figaro — Le nozze di Figaro | Nozze di Figaro | Le nozze | Nozze | Figaro
-- La Traviata — Traviata
-- Tosca
-- Don Giovanni — Don Juan
-- Aida
-- The Barber of Seville — Il barbiere di Siviglia | Barbiere di Siviglia | Il barbiere | Barbiere
-- Rigoletto
-- Turandot
+- Carmen — Carmen Bizet | Bizet's Carmen
+- The Magic Flute — Die Zauberflöte | Zauberflöte | La flûte enchantée | Il flauto magico | The Magic Flute Mozart | Mozart's The Magic Flute | Mozart's Magic Flute
+- La Bohème — Bohème | The Bohemians | Bohemian Life | La Bohème Puccini | Puccini's La Bohème
+- Madama Butterfly — Madame Butterfly | Butterfly | Madama Butterfly Puccini | Madame Butterfly Puccini | Puccini's Madama Butterfly | Puccini's Madame Butterfly
+- The Marriage of Figaro — Le nozze di Figaro | Nozze di Figaro | Le nozze | Nozze | Figaro | The Wedding of Figaro | The Marriage of Figaro Mozart | Mozart's The Marriage of Figaro | Mozart's Marriage of Figaro
+- La Traviata — Traviata | The Fallen Woman | The Woman Who Strayed | La Traviata Verdi | Traviata Verdi | Verdi's La Traviata | Verdi's Traviata
+- Tosca — Tosca Puccini | Puccini's Tosca
+- Don Giovanni — Don Juan | Don Giovanni Mozart | Mozart's Don Giovanni
+- Aida — Aida Verdi | Verdi's Aida
+- The Barber of Seville — Il barbiere di Siviglia | Barbiere di Siviglia | Il barbiere | Barbiere | The Barber of Seville Rossini | Rossini's The Barber of Seville | Rossini's Barber of Seville
+- Rigoletto — Rigoletto Verdi | Verdi's Rigoletto
+- Turandot — Turandot Puccini | Puccini's Turandot | Turandot Busoni | Busoni's Turandot
 
 ### Tier 2: common (34)
 
-- Nabucco — Nabucodonosor
-- Otello — Othello
-- Fidelio — Leonore
+- Nabucco — Nabucodonosor | Nabucco Verdi | Verdi's Nabucco
+- Otello — Othello | Otello Verdi | Verdi's Otello | Otello Rossini | Rossini's Otello
+- Fidelio — Leonore | Fidelio Beethoven | Beethoven's Fidelio
 - Il trovatore — Trovatore | The Troubadour
 - Pagliacci — I Pagliacci | Clowns | Pag
 - Cavalleria rusticana — Cavalleria | Rustic Chivalry | Cav | Cav and Pag
@@ -40,11 +40,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parsifal
 - Tannhäuser
 - The Flying Dutchman — Der fliegende Holländer | Dutchman
-- Così fan tutte — Cosi
+- Così fan tutte — Cosi | Women Are Like That | Thus Do They All | The School for Lovers
 - Eugene Onegin — Yevgeny Onegin | Onegin
-- Dido and Aeneas — Dido
-- Peter Grimes — Grimes
-- Porgy and Bess — Porgy
+- Dido and Aeneas — Dido | Dido and Aeneas Purcell | Purcell's Dido and Aeneas
+- Peter Grimes — Grimes | Peter Grimes Britten | Britten's Peter Grimes
+- Porgy and Bess — Porgy | Porgy and Bess Gershwin | Gershwin's Porgy and Bess
 - Hansel and Gretel — Hänsel und Gretel
 - Der Rosenkavalier — Rosenkavalier | The Knight of the Rose
 - Salome
@@ -132,10 +132,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lady Macbeth of the Mtsensk District — Lady Macbeth of Mtsensk | Lady Macbeth
 - War and Peace
 - Einstein on the Beach — Einstein
-- Akhnaten
-- Satyagraha
+- Akhnaten — Akhenaten | Akhnaten Glass | Glass's Akhnaten
+- Satyagraha — Satyagraha Glass | Glass's Satyagraha
 - Doctor Atomic
-- Candide
+- Candide — Candide Bernstein | Bernstein's Candide
 - The Gondoliers — The King of Barataria
 - Iolanthe
 - The Yeomen of the Guard — Yeomen | The Merryman and His Maid
@@ -175,7 +175,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - La Gioconda — Gioconda
 - Mefistofele
 - Mignon
-- Hamlet
+- Hamlet — Brett Dean Hamlet | Brett Dean's Hamlet | Hamlet Brett Dean
 - Don Quichotte — Don Quixote
 - Cendrillon
 - Louise
@@ -250,7 +250,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Háry János
 - Brundibár
 
-### Tier 5: expert (761)
+### Tier 5: expert (773)
 
 - Euridice
 - Il ritorno d'Ulisse in patria — The Return of Ulysses | Il ritorno d'Ulisse
@@ -706,7 +706,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Italian Straw Hat — Il cappello di paglia di Firenze
 - Siberia
 - La cena delle beffe
-- Loreley
+- Loreley — Lorelei
 - Isabeau
 - Il piccolo Marat
 - Lodoletta
@@ -897,7 +897,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Voss
 - Bliss
 - Batavia
-- Summer of the Seventeenth Doll
+- Summer of the Seventeenth Doll — The Doll
 - The Love of the Nightingale
 - Rites of Passage
 - Quiros
@@ -1013,14 +1013,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Loving v. Virginia
 - Lincoln in the Bardo
 - Morgiane
+- Whiteley
+- The Divorce
+- The Children's Bach
+- Fly Away Peter
+- Biographica
+- Mer de Glace
+- The Riders
+- Ned Kelly
+- Madeline Lee
+- Midnight Son
+- Kullervo
+- The Eighth Wonder
 
 ### Tier 6: rare jackpots (3)
 
 - Dafne — La Dafne
 - Le devin du village — The Village Soothsayer
-- Treemonisha
+- Treemonisha — Treemonisha Joplin | Joplin's Treemonisha
 
-## Refused on purpose (64)
+## Refused on purpose (65)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -1032,13 +1044,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Soap opera | Space opera | Horse opera — "Not that kind of opera."
 - Peking opera | Chinese opera | Cantonese opera | Kunqu | Kabuki | Noh | Beijing opera — "A whole theatre tradition, not one opera."
 - Swan Lake | The Nutcracker | Giselle | Coppélia | The Sleeping Beauty | The Rite of Spring | The Firebird | Petrushka | Spartacus | La Bayadère — "A ballet, not an opera."
-- Messiah | The Creation | Elijah | St Matthew Passion | The Dream of Gerontius | Belshazzar's Feast — "An oratorio, not an opera: no sets, no costumes."
+- Messiah | The Creation | Elijah | St Matthew Passion | The Dream of Gerontius | Belshazzar's Feast | Handel's Messiah | Messiah Handel — "An oratorio, not an opera: no sets, no costumes."
 - Carmina Burana — "A cantata, not an opera."
 - Requiem | War Requiem | Verdi's Requiem | Mozart's Requiem — "A requiem mass, not an opera."
 - Peter and the Wolf | The Planets | The Four Seasons | Boléro — "A concert piece, not an opera."
 - Mozart | Verdi | Giuseppe Verdi | Puccini | Giacomo Puccini | Wagner | Richard Wagner | Rossini | Handel | Bizet | Donizetti | Bellini | Monteverdi | Britten | Benjamin Britten | Richard Strauss | Strauss | Tchaikovsky | Gilbert and Sullivan | Philip Glass | Purcell | Gluck | Beethoven | Offenbach | Janáček | Massenet | Gounod | Wolfgang Amadeus Mozart — "The name behind the operas, not an opera."
 - Pavarotti | Luciano Pavarotti | Maria Callas | Callas | Plácido Domingo | Domingo | José Carreras | The Three Tenors | Andrea Bocelli | Bocelli | Katherine Jenkins | Kiri Te Kanawa | Enrico Caruso | Caruso | Joan Sutherland | Jenny Lind | Renée Fleming | Bryn Terfel | Montserrat Caballé — "A singer, not an opera."
-- La Scala | Teatro alla Scala | The Met | Metropolitan Opera | Covent Garden | Royal Opera House | Glyndebourne | Sydney Opera House | Bayreuth | English National Opera | Palais Garnier | Paris Opera | Vienna State Opera | La Fenice — "An opera house or company, not an opera."
+- La Scala | Teatro alla Scala | The Met | Metropolitan Opera | Covent Garden | Royal Opera House | Glyndebourne | Sydney Opera House | Bayreuth | English National Opera | Palais Garnier | Paris Opera | Vienna State Opera | La Fenice | Opera Australia | The Australian Opera | Victorian Opera | Opera Queensland | State Opera South Australia | West Australian Opera | New Zealand Opera | Welsh National Opera | Scottish Opera | Opera North | San Francisco Opera | Bolshoi Theatre | Bolshoi | Mariinsky Theatre — "An opera house or company, not an opera."
 - Iphigénie | Iphigenia — "Gluck wrote two Iphigénie operas. Give the full title."
 - Nessun dorma — "An aria, from Turandot. Name the opera."
 - Habanera | Toreador Song | Toreador — "An aria, from Carmen. Name the opera."
@@ -1046,7 +1058,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Queen of the Night | Der Hölle Rache — "A role in The Magic Flute. Name the opera."
 - Ride of the Valkyries — "Music from Die Walküre, part of the Ring. Name the opera."
 - O mio babbino caro — "An aria, not an opera. It comes from a one-act Puccini comedy."
-- Largo al factotum — "An aria, from The Barber of Seville. Name the opera."
+- Largo al factotum | Figaro Figaro | Figaro Figaro Figaro — "An aria, from The Barber of Seville. Name the opera."
 - Un bel dì | One Fine Day — "An aria, from Madama Butterfly. Name the opera."
 - Va, pensiero | Chorus of the Hebrew Slaves — "The Hebrew slaves' chorus, from Nabucco. Name the opera."
 - Casta diva — "An aria, from Norma. Name the opera."
@@ -1088,3 +1100,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bell Song — "An aria, from a Delibes opera set in India. Name the opera."
 - Bohemian Rhapsody — "A Queen song with an operatic stretch, not an opera."
 - Judas Maccabaeus | Israel in Egypt | Saul | Solomon | Jephtha | Athalia | Deborah | Belshazzar | Theodora | St John Passion | Christmas Oratorio | A Child of Our Time — "An oratorio, not an opera: no sets, no costumes."
+- Opera | Operas | Operetta | Zarzuela | Grand opera | Light opera | Comic opera | Chamber opera | Opera seria | Opera buffa | Opéra comique | Singspiel | Verismo — "Which one? The deep wants a title."
