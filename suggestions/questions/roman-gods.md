@@ -6,14 +6,14 @@ Rules: Any god, goddess or spirit of Roman myth or worship, by a name the Romans
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (264 answers)
+## Accepted now (265 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Jupiter — Jove | Iuppiter | Juppiter | Jupiter Optimus Maximus | Diespiter | Jupiter Capitolinus | Jovis | Iovis | Diovis | Jupiter Stator | Jupiter Tonans | Jupiter Feretrius | Jupiter Latiaris | Jupiter Pluvius
-- Mars — Mars Ultor | Mars Gradivus | Mavors | Marspiter | Gradivus
+- Jupiter — Jove | Iuppiter | Juppiter | Jupiter Optimus Maximus | Diespiter | Jupiter Capitolinus | Jovis | Iovis | Diovis | Jupiter Stator | Jupiter Tonans | Jupiter Feretrius | Jupiter Latiaris | Jupiter Pluvius | Jupiter Ammon
+- Mars — Mars Ultor | Mars Gradivus | Mavors | Marspiter | Gradivus | Marmar
 - Venus — Venus Genetrix | Venus Victrix | Venus Erycina | Venus Verticordia | Venus Felix | Venus Obsequens | Veus
 - Neptune — Neptunus
 - Mercury — Mercurius
@@ -33,11 +33,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vesta
 - Janus — Ianus | Janus Bifrons
 - Aurora — Aroura
-- Fortuna — Fors Fortuna | Fortuna Primigenia | Fortuna Redux | Lady Fortune
+- Fortuna — Fors Fortuna | Fortuna Primigenia | Fortuna Redux | Lady Fortune | Fortune | Lady Luck
 - Hercules — Hercles | Hercle | Hercules Victor | Hercules Invictus | Herucles | Hercales
 - Sol — Sol Invictus | Sol Indiges
 - Luna
-- Terra — Tellus | Terra Mater | Tellus Mater | Tera | Mother Earth
+- Terra — Tellus | Terra Mater | Tellus Mater | Tera | Mother Earth | Earth
 - Victoria — Victory
 - Flora
 
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salacia
 - Volturnus — Vulturnus
 - Fons — Fontus
-- Tiberinus — Father Tiber | Pater Tiberinus
+- Tiberinus — Father Tiber | Pater Tiberinus | Tiber | Tiberis
 - Pietas
 - Virtus
 - Honos — Honor
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nymphs — Nymph | Nymphae | Naiads | Naiad | Dryads | Dryad | Lymphae | Lympha
 - Luperca — Lupa | She-wolf
 
-### Tier 5: expert (133)
+### Tier 5: expert (134)
 
 - Mania
 - Lemures — Larvae
@@ -283,8 +283,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jupiter Dolichenus — Dolichenus
 - Anubis
 - Osiris
-- Harpocrates
+- Harpocrates — Horus
 - Gratiae — Graces | Three Graces
+- Mutunus Tutunus — Mutinus Titinus | Mutunus
 
 ### Tier 6: rare jackpots (3)
 
@@ -292,7 +293,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cloacina — Venus Cloacina | Cluacina
 - Summanus
 
-## Refused on purpose (67)
+## Refused on purpose (72)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -333,7 +334,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Parcae | Fates | Fate | Moirai — "Which Fate? The Romans had three."
 - Furies | Furiae | Dirae | Fury | Erinyes — "Which Fury? There were three."
 - Muses | Muse — "Which Muse? There were nine."
-- Dioscuri | Castores | Gemini — "Which twin? There were two."
+- Dioscuri | Castores | Gemini | Castor and Pollux | Pollux and Castor — "Which twin? There were two."
 - Titan | Titans — "Which Titan?"
 - Julius Caesar | Caesar | Divus Julius | Divus Iulius — "Declared a god by the Senate after his murder, which doesn't count here."
 - Caligula — "He said he was a god. The Senate disagreed."
@@ -360,6 +361,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Polydeuces | Polydeukes — "Greek. The Romans had their own name for him."
 - Amphitrite — "Greek. The Romans had their own queen of the sea."
 - Zephyrus | Zephyr | Boreas | Notus | Eurus | Anemoi — "Greek. The Romans had their own names for the winds."
-- Di Consentes | Dii Consentes | Dei Consentes — "Which one? There were twelve."
+- Di Consentes | Dii Consentes | Dei Consentes | Twelve Olympians | Olympians — "Which one? There were twelve."
 - Charites — "Greek. The Romans had their own name for them."
+- Romulus and Remus | Remus and Romulus — "Only one of the twins was made a god, under a new name. The other never was."
+- Capitoline Triad — "Three gods: Jupiter, Juno and Minerva. Name one."
+- Ulysses — "Odysseus by his Roman name: a hero, not a god."
+- Achilles | Odysseus | Theseus | Jason | Hector | Ajax — "A hero, not a god."
+- Minotaur | Pegasus | Cyclops | Centaur | Chimera — "A monster, not a god."
 - Refused without a reason (near misses of real answers): Rome

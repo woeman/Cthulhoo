@@ -6,23 +6,23 @@ Rules: Any language with native speakers today, sign languages included, or one 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (809 answers)
+## Accepted now (845 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- English — British English | American English | Australian English | Canadian English | Indian English | Irish English | Hiberno-English | Scottish English | Modern English | Standard English | Queen's English | King's English
+- English — British English | American English | Australian English | Canadian English | Indian English | Irish English | Hiberno-English | Scottish English | Modern English | Standard English | Queen's English | King's English | Aussie English | Kiwi English | NZ English | New Zealand English | Aboriginal English
 - French — Français | Québécois | Quebec French | Canadian French | Belgian French | Swiss French | Acadian French | Acadian
 - Spanish — Español | Castilian | Castellano | Mexican Spanish | Latin American Spanish | Argentine Spanish | Rioplatense Spanish
 - German — Deutsch | High German | Standard German | Hochdeutsch | Austrian German
 - Italian — Italiano
-- Mandarin — Mandarin Chinese | Putonghua | Standard Chinese | Standard Mandarin | Guoyu | Mandari | Mandain | Mandair | Chinese Mandarin | Taiwanese Mandarin
+- Mandarin — Mandarin Chinese | Putonghua | Standard Chinese | Standard Mandarin | Guoyu | Mandari | Mandain | Mandair | Chinese Mandarin | Taiwanese Mandarin | Sichuanese | Sichuanese Mandarin | Szechuanese | Sichuan | Szechuan | Szechwan
 - Chinese — Zhongwen
 - Japanese — Nihongo
 - Russian — Russkiy | Russky
 - Portuguese — Português | Brazilian Portuguese | European Portuguese
-- Arabic — Modern Standard Arabic | Standard Arabic | Al-Arabiyya
+- Arabic — Modern Standard Arabic | Standard Arabic | Al-Arabiyya | Arabian | Arab
 - Hindi — Hind
 
 ### Tier 2: common (31)
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Irish — Gaeilge | Irish Gaelic | Erse | Gaelic Irish
 - Scottish Gaelic — Gàidhlig | Scots Gaelic | Scottish
 - Dutch — Nederlands
-- Greek — Modern Greek | Ellinika
+- Greek — Modern Greek | Ellinika | Cypriot Greek
 - Korean — Hangugeo | Hangukeo | Chosonmal | Koren
 - Cantonese — Yue | Yue Chinese | Cantonese Chinese | Guangdonghua | Hong Kong Cantonese
 - Polish — Polski
@@ -42,21 +42,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turkish — Türkçe
 - Hebrew — Ivrit | Modern Hebrew | Israeli Hebrew | Israeli
 - Urdu
-- Bengali — Bangla
+- Bengali — Bangla | Bengalese
 - Punjabi — Panjabi
 - Swahili — Kiswahili
 - Hungarian — Magyar
 - Icelandic — Íslenska
 - Ukrainian — Ukrainska
 - Persian — Farsi | Iranian Persian
-- Vietnamese — Tiếng Việt
+- Vietnamese — Tiếng Việt | Viet
 - Thai — Siamese | Central Thai
-- Tamil
+- Tamil — Tamizh | Thamizh
 - Afrikaans
 - Czech — Čeština | Bohemian
 - Zulu — isiZulu
 - Basque — Euskara | Euskera
-- Catalan — Català
+- Catalan — Català | Catalonian
 - Gaelic
 
 ### Tier 3: known to fans (84)
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flemish — Vlaams
 - Galician — Galego
 - Corsican — Corsu
-- Sicilian — Sicilianu
+- Sicilian — Sicilianu | Calabrian | Calabrese
 - Breton — Brezhoneg
 - Cornish — Kernewek | Kernowek
 - Manx — Manx Gaelic | Gaelg | Gailck
@@ -103,13 +103,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tibetan — Standard Tibetan | Lhasa Tibetan
 - Kurdish — Kurdi
 - Pashto — Pashtu | Pushto | Pakhto
-- Aramaic — Neo-Aramaic | Assyrian | Assyrian Neo-Aramaic | Syriac | Sureth | Suret | Chaldean | Aramic
+- Aramaic — Neo-Aramaic | Assyrian | Assyrian Neo-Aramaic | Syriac | Sureth | Suret | Chaldean | Aramic | Chaldean Neo-Aramaic
 - Amharic — Amarigna | Amarinya
 - Somali — Somalian
 - Yoruba
 - Igbo — Ibo
 - Hausa
-- Xhosa — isiXhosa
+- Xhosa — isiXhosa | Kosa | Khosa
 - Shona — chiShona
 - Tamazight — Berber | Amazigh
 - Gujarati — Gujerati
@@ -127,7 +127,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indonesian — Bahasa Indonesia | Bahasa
 - Malay — Bahasa Melayu | Bahasa Malaysia | Malaysian | Melayu
 - Javanese — Basa Jawa
-- Hokkien — Min Nan | Southern Min | Taiwanese | Taiwanese Hokkien | Amoy | Fukienese
+- Hokkien — Min Nan | Southern Min | Taiwanese | Taiwanese Hokkien | Amoy | Fukienese | Fukien | Fookien
 - Maori — Te Reo Maori | Te Reo
 - Hawaiian — Olelo Hawaii
 - Samoan — Gagana Samoa
@@ -138,7 +138,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cherokee — Tsalagi
 - Inuktitut — Inuit
 - Greenlandic — Kalaallisut
-- Haitian Creole — Haitian | Kreyòl | Kreyol Ayisyen | Creole
+- Haitian Creole — Haitian | Kreyòl | Kreyol Ayisyen | Creole | French Creole
 - Jamaican Patois — Patois | Patwa | Jamaican | Jamaican Creole
 - Tok Pisin — Pidgin | Pidgin English
 - Maya — Mayan | Mayan languages
@@ -192,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Karen — S'gaw Karen
 - Shan
 - Hmong — Miao | Hmong Daw | Mong
-- Tetum — Tetun
+- Tetum — Tetun | Timorese
 - Sundanese
 - Balinese
 - Cebuano — Bisaya | Binisaya | Visayan
@@ -247,7 +247,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kriol
 - Singlish
 
-### Tier 5: expert (581)
+### Tier 5: expert (617)
 
 - Lombard — Lumbaart
 - Piedmontese — Piemontèis
@@ -355,7 +355,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turoyo — Surayt
 - Mandaic
 - Judeo-Arabic — Judaeo-Arabic
-- Levantine Arabic — Shami | Syrian Arabic | Lebanese Arabic | Palestinian Arabic | Lebanese | Levantine
+- Levantine Arabic — Shami | Syrian Arabic | Lebanese Arabic | Palestinian Arabic | Lebanese | Levantine | Syrian | Jordanian | Palestinian
 - Gulf Arabic — Khaleeji | Emirati Arabic | Kuwaiti Arabic | Qatari Arabic
 - Iraqi Arabic — Iraqi
 - Sudanese Arabic — Sudanese
@@ -643,11 +643,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marquesan
 - Pitkern — Pitcairnese | Norfuk
 - Hiri Motu
-- Pijin
+- Pijin — Solomons Pijin | Solomon Islands Pijin
 - Enga
 - Huli
-- Arrernte — Aranda | Arrarnta
-- Yolngu — Yolngu Matha
+- Arrernte — Aranda | Arrarnta | Western Arrarnta
+- Yolngu — Yolngu Matha | Yolŋu | Yolŋu Matha
 - Tiwi
 - Murrinh-Patha
 - Kala Lagaw Ya
@@ -661,7 +661,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kaurna
 - Wiradjuri
 - Noongar — Nyungar
-- Gamilaraay — Kamilaroi
+- Gamilaraay — Kamilaroi | Gomeroi | Gamilaroi
 - Kunwinjku — Bininj Kunwok
 - Luritja
 - Warumungu
@@ -830,6 +830,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Omani Arabic
 - Palawa kani
 - Myaamia — Miami-Illinois
+- Motu — True Motu | Pure Motu
+- Inuktun — Polar Eskimo | Avanersuarmiutut
+- Dharug — Darug | Dharuk | Daruk | Dharrug | Sydney language | Eora | Iyora | Gadigal | Cadigal
+- Dharawal — Tharawal | Thurawal
+- Gumbaynggirr — Gumbaingirr | Gumbainggir | Kumbainggar
+- Yuwaalaraay — Yuwaalayaay | Euahlayi
+- Awabakal
+- Yorta Yorta — Yota Yota
+- Woiwurrung — Wurundjeri
+- Boonwurrung — Bunwurrung
+- Ngarrindjeri — Ngarrinyeri
+- Adnyamathanha — Adnyamathana | Yura Ngawarla
+- Yindjibarndi
+- Barngarla — Parnkalla | Pangkala
+- Paakantyi — Barkindji | Paakantji | Bagandji
+- Gunai — Kurnai | Gunaikurnai | Ganai | Gunnai
+- Yugambeh
+- Wajarri — Wadjari
+- Nyangumarta
+- Bunuba — Bunaba
+- Gooniyandi — Konejandi
+- Jaru — Djaru
+- Kukatja
+- Iwaidja
+- Yanyuwa
+- Kaytetye
+- Miriwoong — Miriuwung
+- Narungga — Narangga
+- Garrwa — Garawa | Garrawa
+- Dhurga — Thurga
+- Yugara — Yuggera | Jagera | Jagara | Yagara | Yugarabul
+- Turrbal — Turubul
+- Wangkatha — Wangkatja
+- Wangkumara — Wangkumarra
+- Dhudhuroa
+- Dhauwurd Wurrung — Dhauwurd Wurrong | Gunditjmara
 
 ### Tier 6: rare jackpots (3)
 
@@ -873,7 +909,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Nigerian — "Nigeria has over 500 languages. Pick one."
 - African — "Africa has some 2,000 languages. Pick one."
 - Native American | American Indian | First Nations | Amerindian | Indigenous — "There are hundreds of them. Pick one."
-- Aboriginal | Aborigine | Aboriginal Australian | Indigenous Australian — "Australia has many First Nations languages. Pick one."
+- Aboriginal | Aborigine | Aboriginal Australian | Indigenous Australian | Torres Strait Islander — "Australia has many First Nations languages. Pick one."
 - Iranian — "A nationality. Iranians mostly speak Persian."
 - Afghan — "A nationality. Afghanistan has two main languages. Pick one."
 - Czechoslovak | Czechoslovakian — "Two close cousins were spoken there. Name one."

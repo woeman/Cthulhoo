@@ -14,7 +14,9 @@
     "Peace of Versailles",
     "Versailles 1919",
     "Versailles Treaty 1919",
-    "Peace of Versailles 1919"
+    "Peace of Versailles 1919",
+    "Versai",
+    "Treaty of Versai"
    ],
    "tier": 1,
    "lore": "Signed on 28 June 1919, five years to the day after the shots at Sarajevo."
@@ -65,7 +67,8 @@
     "Treaty of Warsaw 1955",
     "Warsaw Treaty of 1955",
     "Warsaw Pact 1955",
-    "Treaty of Friendship, Cooperation and Mutual Assistance"
+    "Treaty of Friendship, Cooperation and Mutual Assistance",
+    "Warsaw"
    ],
    "tier": 1
   },
@@ -79,7 +82,8 @@
     "Geneva Conventions of 1949",
     "Geneva Convention 1864",
     "Geneva",
-    "Treaty of Geneva"
+    "Treaty of Geneva",
+    "Convention of Geneva"
    ],
    "tier": 1,
    "lore": "The first was signed in 1864, inspired by Henry Dunant, founder of the Red Cross."
@@ -92,7 +96,8 @@
     "Good Friday Accord",
     "Good Friday Accords",
     "Good Friday Agreement 1998",
-    "Belfast Agreement 1998"
+    "Belfast Agreement 1998",
+    "Good Friday Peace Agreement"
    ],
    "tier": 1,
    "lore": "Signed on Good Friday, 10 April 1998, and approved by voters on both sides of the Irish border."
@@ -160,7 +165,8 @@
     "Peace of Waitangi",
     "Te Tiriti",
     "Tiriti o Waitangi",
-    "Treaty of Waitangi 1840"
+    "Treaty of Waitangi 1840",
+    "Tiriti"
    ],
    "tier": 2,
    "lore": "Signed in 1840 by Māori chiefs and the British Crown, in English and Māori texts that don't say quite the same thing."
@@ -186,7 +192,10 @@
     "Paris Accords",
     "Paris Agreement 2015",
     "Paris Climate Agreement 2015",
-    "Paris Accord 2015"
+    "Paris Accord 2015",
+    "Paris climate deal",
+    "Paris climate treaty",
+    "COP21"
    ],
    "tier": 2
   },
@@ -210,7 +219,11 @@
     "Treaty of Non-Aggression between Germany and the Soviet Union",
     "Molotov–Ribbentrop",
     "Molotov–Ribbentrop Pact 1939",
-    "Nazi-Soviet Pact 1939"
+    "Nazi-Soviet Pact 1939",
+    "Ribbentrop–Molotov Pact",
+    "Ribbentrop–Molotov",
+    "Nazi-Soviet Non-Aggression Pact",
+    "German-Soviet Non-Aggression Pact"
    ],
    "tier": 2,
    "lore": "Its secret protocol divided eastern Europe between Nazi Germany and the Soviet Union, days before the war began."
@@ -241,7 +254,8 @@
    "aliases": [
     "Oslo",
     "Oslo Agreement",
-    "Oslo Accords 1993"
+    "Oslo Accords 1993",
+    "Oslo peace accords"
    ],
    "tier": 2
   },
@@ -252,7 +266,9 @@
     "Brest-Litovsk Treaty",
     "Peace of Brest-Litovsk",
     "Treaty of Brest-Litovsk 1918",
-    "Brest-Litovsk 1918"
+    "Brest-Litovsk 1918",
+    "Treaty of Brest",
+    "Brest"
    ],
    "tier": 2
   },
@@ -404,7 +420,8 @@
     "Dayton Peace Agreement",
     "Dayton Accord",
     "Dayton Agreement 1995",
-    "Dayton Accords 1995"
+    "Dayton Accords 1995",
+    "Dayton Peace Accords"
    ],
    "tier": 2
   },
@@ -613,7 +630,8 @@
    "aliases": [
     "the Pyrenees Treaty",
     "Peace of the Pyrenees",
-    "Treaty of the Pyrenees 1659"
+    "Treaty of the Pyrenees 1659",
+    "Pyrenees"
    ],
    "tier": 3
   },
@@ -642,7 +660,8 @@
    "aliases": [
     "Verdun Treaty",
     "Peace of Verdun",
-    "Treaty of Verdun 843"
+    "Treaty of Verdun 843",
+    "Verdun"
    ],
    "tier": 3,
    "lore": "In 843 it split Charlemagne's empire between three of his grandsons."
@@ -806,7 +825,8 @@
     "Helsinki Final Act",
     "Helsinki Declaration",
     "Helsinki Agreement",
-    "Helsinki Accords 1975"
+    "Helsinki Accords 1975",
+    "Helsinki"
    ],
    "tier": 3
   },
@@ -821,7 +841,8 @@
   {
    "answer": "Outer Space Treaty",
    "aliases": [
-    "Outer Space Treaty 1967"
+    "Outer Space Treaty 1967",
+    "Space Treaty"
    ],
    "tier": 3,
    "lore": "It bans nuclear weapons from orbit, and says no nation may claim the Moon."
@@ -860,7 +881,8 @@
    "answer": "INF Treaty",
    "aliases": [
     "Intermediate-Range Nuclear Forces Treaty",
-    "INF Treaty 1987"
+    "INF Treaty 1987",
+    "INF"
    ],
    "tier": 3
   },
@@ -886,7 +908,8 @@
    "aliases": [
     "Nice Treaty",
     "Peace of Nice",
-    "Treaty of Nice 2001"
+    "Treaty of Nice 2001",
+    "Nice"
    ],
    "tier": 3
   },
@@ -895,7 +918,8 @@
    "aliases": [
     "Amsterdam Treaty",
     "Peace of Amsterdam",
-    "Treaty of Amsterdam 1997"
+    "Treaty of Amsterdam 1997",
+    "Amsterdam"
    ],
    "tier": 3
   },
@@ -1000,7 +1024,8 @@
     "Withdrawal Agreement",
     "Brexit deal",
     "Brexit Withdrawal Accord",
-    "Brexit Withdrawal Accords"
+    "Brexit Withdrawal Accords",
+    "Brexit agreement"
    ],
    "tier": 3
   },
@@ -1017,7 +1042,8 @@
    "aliases": [
     "JCPOA",
     "Iran nuclear deal",
-    "Iran deal"
+    "Iran deal",
+    "Iran nuclear agreement"
    ],
    "tier": 3
   },
@@ -1033,7 +1059,12 @@
    "answer": "AUKUS",
    "aliases": [
     "AUKUS pact",
-    "AUKUS 2021"
+    "AUKUS 2021",
+    "AUKUS deal",
+    "AUKUS agreement",
+    "AUKUS treaty",
+    "AUKUS partnership",
+    "AUKUS alliance"
    ],
    "tier": 3
   },
@@ -2797,7 +2828,8 @@
    "answer": "Durand Line Agreement",
    "aliases": [
     "Durand Line Accord",
-    "Durand Line Accords"
+    "Durand Line Accords",
+    "Durand Line"
    ],
    "tier": 5
   },
@@ -3145,12 +3177,16 @@
    "answer": "Treaty on the Prohibition of Nuclear Weapons",
    "aliases": [
     "TPNW",
-    "Nuclear Weapon Ban Treaty"
+    "Nuclear Weapon Ban Treaty",
+    "Nuclear Ban Treaty"
    ],
    "tier": 5
   },
   {
    "answer": "Convention on Cluster Munitions",
+   "aliases": [
+    "Cluster Munitions Convention"
+   ],
    "tier": 5
   },
   {
@@ -3328,7 +3364,8 @@
    "answer": "Treaty of Le Touquet",
    "aliases": [
     "Le Touquet Treaty",
-    "Le Touquet agreement"
+    "Le Touquet agreement",
+    "Le Touquet"
    ],
    "tier": 5
   },
@@ -3809,7 +3846,8 @@
    "aliases": [
     "Five Eyes agreement",
     "UKUSA Accord",
-    "UKUSA Accords"
+    "UKUSA Accords",
+    "UKUSA"
    ],
    "tier": 5
   },
@@ -4025,6 +4063,9 @@
   },
   {
    "answer": "Timor Gap Treaty",
+   "aliases": [
+    "Timor Gap"
+   ],
    "tier": 5
   },
   {
@@ -4136,7 +4177,8 @@
    "answer": "Four Power Agreement on Berlin",
    "aliases": [
     "Quadripartite Agreement on Berlin",
-    "Berlin Agreement 1971"
+    "Berlin Agreement 1971",
+    "Four Power Agreement"
    ],
    "tier": 5
   },
@@ -4308,6 +4350,153 @@
    "tier": 5
   },
   {
+   "answer": "Constitution of Medina",
+   "aliases": [
+    "Treaty of Medina",
+    "Charter of Medina",
+    "Medina Charter",
+    "Covenant of Medina",
+    "Pact of Medina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canberra Pact",
+   "aliases": [
+    "ANZAC Pact",
+    "ANZAC Agreement",
+    "Australian–New Zealand Agreement",
+    "Australia–New Zealand Agreement",
+    "Canberra Agreement"
+   ],
+   "tier": 5,
+   "lore": "Signed by Australia and New Zealand in January 1944, to claim a say in the Pacific after the war."
+  },
+  {
+   "answer": "Timor Sea Treaty",
+   "aliases": [
+    "Timor Sea Treaty 2002",
+    "Timor Sea Treaty 2018",
+    "CMATS",
+    "Timor Sea maritime boundary treaty",
+    "Timor-Leste maritime boundary treaty",
+    "Australia–Timor-Leste maritime boundary treaty"
+   ],
+   "tier": 5,
+   "lore": "Australia and East Timor's treaties over the oil and gas beneath the sea between them, from 2002 to the border they finally agreed in 2018."
+  },
+  {
+   "answer": "Closer Economic Relations",
+   "aliases": [
+    "CER",
+    "ANZCERTA",
+    "CER Agreement",
+    "Closer Economic Relations Trade Agreement",
+    "Australia–New Zealand Closer Economic Relations Trade Agreement"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australia–United States Free Trade Agreement",
+   "aliases": [
+    "AUSFTA",
+    "Australia–US Free Trade Agreement",
+    "US–Australia Free Trade Agreement",
+    "Australia–US FTA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "China–Australia Free Trade Agreement",
+   "aliases": [
+    "ChAFTA",
+    "Australia–China Free Trade Agreement",
+    "China–Australia FTA",
+    "Australia–China FTA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Korea–Australia Free Trade Agreement",
+   "aliases": [
+    "KAFTA",
+    "Australia–Korea Free Trade Agreement",
+    "Korea–Australia FTA",
+    "Australia–Korea FTA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Australia–UK Free Trade Agreement",
+   "aliases": [
+    "A-UKFTA",
+    "UK–Australia Free Trade Agreement",
+    "Australia–United Kingdom Free Trade Agreement",
+    "Australia–UK FTA",
+    "UK–Australia FTA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Falepili Union",
+   "aliases": [
+    "Falepili",
+    "Falepili Union Treaty",
+    "Australia–Tuvalu Falepili Union",
+    "Australia–Tuvalu treaty"
+   ],
+   "tier": 5,
+   "lore": "Signed in 2023, it offers Tuvaluans a path to live in Australia as the sea rises around their islands."
+  },
+  {
+   "answer": "Pukpuk Treaty",
+   "aliases": [
+    "Pukpuk",
+    "Pukpuk Mutual Defence Treaty",
+    "Australia–Papua New Guinea Mutual Defence Treaty",
+    "Australia–PNG Mutual Defence Treaty",
+    "Australia–PNG defence treaty",
+    "Australia–PNG treaty"
+   ],
+   "tier": 5,
+   "lore": "A mutual defence treaty between Australia and Papua New Guinea, signed in 2025. Pukpuk is Tok Pisin for crocodile."
+  },
+  {
+   "answer": "Nauru–Australia Treaty",
+   "aliases": [
+    "Nauru Treaty",
+    "Australia–Nauru Treaty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Japan–Australia Economic Partnership Agreement",
+   "aliases": [
+    "JAEPA",
+    "Australia–Japan Economic Partnership Agreement",
+    "Japan–Australia Free Trade Agreement",
+    "Australia–Japan Free Trade Agreement",
+    "Japan–Australia FTA",
+    "Australia–Japan FTA"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Five Power Defence Arrangements",
+   "aliases": [
+    "FPDA",
+    "Five Power Defence Arrangement",
+    "Five Powers Defence Arrangements",
+    "Five Power Defense Arrangements"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Arrangements, not a treaty, if you ask a lawyer. The deep did not ask one. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Treaty of Kadesh",
    "aliases": [
     "Kadesh",
@@ -4367,7 +4556,6 @@
     "Schuman Declaration",
     "Downing Street Declaration",
     "Declaration of Arbroath",
-    "Uluru Statement from the Heart",
     "Panmunjom Declaration"
    ],
    "reason": "A declaration, not a treaty."
@@ -4383,7 +4571,8 @@
     "New Deal",
     "Appeasement",
     "Containment",
-    "Detente"
+    "Detente",
+    "White Australia Policy"
    ],
    "reason": "A policy, not a treaty."
   },
@@ -4399,7 +4588,10 @@
     "Stamp Act",
     "Reform Act",
     "US Constitution",
-    "Constitution"
+    "Constitution",
+    "Native Title Act",
+    "Australia Act",
+    "Australian Constitution"
    ],
    "reason": "A decree or a law, not a treaty between powers."
   },
@@ -4435,7 +4627,11 @@
     "Five Eyes",
     "CARICOM",
     "ECOWAS",
-    "SAARC"
+    "SAARC",
+    "ICC",
+    "International Criminal Court",
+    "Colombo Plan",
+    "Pacific Islands Forum"
    ],
    "reason": "An organisation, not the treaty behind it."
   },
@@ -4535,6 +4731,14 @@
   {
    "answer": "Edict of Milan",
    "reason": "An edict: two emperors agreed it, but it bound their subjects, not each other."
+  },
+  {
+   "answer": "Uluru Statement from the Heart",
+   "aliases": [
+    "Uluru Statement",
+    "Statement from the Heart"
+   ],
+   "reason": "It calls for a treaty but isn't one itself."
   }
  ],
  "section": "World history",

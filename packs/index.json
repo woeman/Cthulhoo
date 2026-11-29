@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 19,
-   "answers": 4039
+   "answers": 4075
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 14,
-   "answers": 4018
+   "answers": 4031
   },
   {
    "id": "accounting",
