@@ -39,6 +39,13 @@ for (const name of readdirSync(`${root}data`).filter((f) => f.endsWith(".json"))
     if (d && typeof d.date === "string" && Array.isArray(d.prompts)) fixed.push({ date: d.date, prompts: d.prompts });
   }
 }
+// Easy mode's own questions are never in the Classic plan (data/difficulty.json, "easyOnly").
+const easyOnly = new Set();
+for (const name of readdirSync(`${root}data`).filter((f) => f.endsWith(".json"))) {
+  const data = JSON.parse(readFileSync(`${root}data/${name}`, "utf8"));
+  for (const id of Array.isArray(data.easyOnly) ? data.easyOnly : []) easyOnly.add(id);
+}
+const classic = prompts.filter((p) => !easyOnly.has(p.id));
 const byId = new Map(prompts.map((p) => [p.id, p]));
 
 const TIER = {
@@ -95,7 +102,7 @@ for (let day = from; day < from + count; day++) {
   const date = dateForDay(day);
   const key = date.toISOString().slice(0, 10);
   up.push(`## ${fmt.format(date)}`, "");
-  promptsForDay(prompts, day, fixed, key).forEach((id, i) => {
+  promptsForDay(classic, day, fixed, key).forEach((id, i) => {
     const p = byId.get(id);
     up.push(`${i + 1}. [${p.text}](questions/${id}.md) (\`${id}\`, ${p.answers.length} answers so far)`);
   });

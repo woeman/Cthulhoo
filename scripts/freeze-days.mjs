@@ -46,6 +46,13 @@ for (const file of git("ls-tree", "--name-only", ref, "data/").split("\n").filte
     if (d && typeof d.date === "string" && Array.isArray(d.prompts)) fixed.push({ date: d.date, prompts: d.prompts });
   }
 }
+// Easy mode's own questions (data/difficulty.json, "easyOnly") are never in the Classic plan.
+const easyOnly = new Set();
+for (const file of git("ls-tree", "--name-only", ref, "data/").split("\n").filter((f) => f.endsWith(".json"))) {
+  const data = JSON.parse(git("show", `${ref}:${file}`));
+  for (const id of Array.isArray(data.easyOnly) ? data.easyOnly : []) easyOnly.add(id);
+}
+for (let i = prompts.length - 1; i >= 0; i--) if (easyOnly.has(prompts[i].id)) prompts.splice(i, 1);
 if (!prompts.length) {
   console.error(`no prompts in data/ at ${ref}`);
   process.exit(1);

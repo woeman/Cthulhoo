@@ -14,12 +14,26 @@ import { questionBlock } from '../seance/candle';
 import { listNames, shareLink } from '../seance/model';
 import { CandleRow, shareButton, signEl, unsaidList } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
+import { readStore, writeStore } from '../seance/parts';
 import { answerList, boutLine, classStandings, lanternsEl, MODE_COPY, pickRow, plural, questionOf, tableBoard, tableName, tableRows, tableStyle, type Choice, type PickRow } from './parts';
 
 /** The game's own address with the class's sign on it: what the QR code holds. */
 export const classLink = (sign: string): string => shareLink(location.href, sign, 'class');
 
 const linkText = (sign: string) => classLink(sign).replace(/^https?:\/\//, '');
+
+/** How hard the host's questions are: kept on the host's device, since only the host chooses them. */
+export type ClassLevel = 'mixed' | 'easy' | 'hard';
+const LEVEL_KEY = 'cthulhoo.class.level';
+export const loadClassLevel = (): ClassLevel => {
+  const v = readStore(LEVEL_KEY);
+  return v === 'easy' || v === 'hard' ? v : 'mixed';
+};
+const LEVELS: Array<{ value: ClassLevel; v: string; u: string }> = [
+  { value: 'mixed', v: 'Mixed', u: 'every kind' },
+  { value: 'easy', v: 'Easy', u: 'anyone can answer' },
+  { value: 'hard', v: 'Hard', u: 'for those who know' },
+];
 
 const secondsChoices = (mode: ClassMode) => CLASS_SECONDS[mode].map((s) => ({ value: s, v: String(s), u: 'seconds' }));
 
@@ -165,6 +179,11 @@ export class HostLobbyScene extends Scene {
           'section',
           { class: 'plate sc-config sc-topics cv-topics', 'aria-label': 'What the class is asked about' },
           h('h3', { class: 'sc-h' }, 'The questions'),
+          pickRow<ClassLevel>('How hard', LEVELS, loadClassLevel(), (level) => {
+            this.click();
+            writeStore(LEVEL_KEY, level);
+          }).el,
+          h('p', { class: 'cv-own-hint' }, 'Easy and Hard draw on questions of that level first, and fill up with medium ones when a topic runs short. Your own sets are always asked as written.'),
           this.picker.el,
           this.own.length ? null : h('p', { class: 'cv-own-hint' }, 'Questions of your own? Write a set under “Your question sets” on the Convocation’s first page, and it is offered here to tick.'),
         ),

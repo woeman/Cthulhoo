@@ -198,6 +198,8 @@ export interface ActivePrompt {
   startedAt: number;
   rejects: string[];
   whisperUsed?: boolean;
+  /** Easy mode: the free first-letter hint has been shown for this question. */
+  hinted?: boolean;
 }
 
 export interface DayRecord {
@@ -211,6 +213,8 @@ export interface DayRecord {
   active?: ActivePrompt | null;
   whisperUsed?: boolean;
   practice?: boolean;
+  /** An Easy mode dive: easy questions, 40 seconds each and a first-letter hint. It counts like any other. */
+  easy?: boolean;
   /** Wall-clock ms when the dive began (for the Logbook's synopsis). */
   playedAt?: number;
 }

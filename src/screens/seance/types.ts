@@ -45,6 +45,10 @@ export interface SeanceEnv {
   onDepth?(metres: number): void;
   /** The topics a séance can be held on, when the app offers the choice. */
   topics?: SeanceTopics;
+  /** Easy mode's questions (every daily question labelled easy), for a class held on Easy. */
+  easy?: PromptMeta[];
+  /** A question's level, daily or class pack: easy, medium or hard. */
+  level?(id: string): 'easy' | 'medium' | 'hard';
 }
 
 /** The topic tick-boxes' supply: the daily categories at once, the class packs once fetched. */

@@ -327,3 +327,41 @@ for (const packId of readdirSync(srcDir).sort()) {
 index.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 writeFileSync(join(outDir, "index.json"), JSON.stringify({ packs: index }, null, 1) + "\n");
 if (!quiet) for (const n of notes) console.log(`note  ${n}`);
+
+// ---------------------------------------------------- difficulty labels ----
+// data/difficulty.json is built, never edited by hand, from data/src/difficulty.txt
+// (lines "easy: id, id, ..." and "hard: id, id, ..."; # starts a comment) and the
+// easy daily file: every question in data/easy.json is easy and asked only in
+// Easy mode ("easyOnly"), so the Classic plan never moves for them. A class
+// pack's copy of a daily question (<pack>-<daily id>) takes the daily label
+// unless it has its own. Anything unlabelled is medium.
+{
+  const labels = new Map();
+  const src = join(root, "data", "src", "difficulty.txt");
+  if (existsSync(src)) {
+    for (const raw of readFileSync(src, "utf8").split("\n")) {
+      const line = raw.replace(/#.*/, "").trim();
+      if (!line) continue;
+      const m = line.match(/^(easy|hard):\s*(.*)$/);
+      if (!m) throw new Error(`data/src/difficulty.txt: cannot read line "${line}"`);
+      for (const id of m[2].split(",").map((x) => x.trim()).filter(Boolean)) {
+        if (labels.has(id) && labels.get(id) !== m[1]) throw new Error(`data/src/difficulty.txt: "${id}" is labelled both easy and hard`);
+        labels.set(id, m[1]);
+      }
+    }
+  }
+  const easyFile = join(root, "data", "easy.json");
+  const easyOnly = existsSync(easyFile) ? JSON.parse(readFileSync(easyFile, "utf8")).prompts.map((p) => p.id) : [];
+  for (const id of easyOnly) labels.set(id, "easy");
+  for (const entry of index) {
+    const packId = entry.file.replace(/\.json$/, "");
+    for (const p of JSON.parse(readFileSync(join(outDir, entry.file), "utf8")).prompts) {
+      const daily = p.id.slice(packId.length + 1);
+      if (!labels.has(p.id) && labels.has(daily)) labels.set(p.id, labels.get(daily));
+    }
+  }
+  const difficulty = Object.fromEntries([...labels].sort(([a], [b]) => (a < b ? -1 : 1)));
+  writeFileSync(join(root, "data", "difficulty.json"), JSON.stringify({ difficulty, easyOnly: [...easyOnly].sort() }, null, 1) + "\n");
+  const count = (lv) => [...labels.values()].filter((v) => v === lv).length;
+  console.log(`difficulty: ${count("easy")} easy, ${count("hard")} hard (${easyOnly.length} asked only in Easy mode)`);
+}

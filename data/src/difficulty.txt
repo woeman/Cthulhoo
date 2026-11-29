@@ -1,0 +1,59 @@
+# Difficulty labels for the daily questions and the class packs. Built into
+# data/difficulty.json by node scripts/build-packs.mjs (never edit that file).
+#
+#   easy: anybody could name a few, child or adult, without special knowledge.
+#   hard: needs real knowledge of the field; most people would struggle.
+#   Unlisted questions are medium. Every question in data/src/easy/ is easy
+#   already and is asked only in Easy mode. A word-play ("exact") question is
+#   never easy: Easy mode's first-letter hint cannot serve it.
+#   A class pack's copy of a daily question takes the daily label unless it is
+#   listed here under its pack id.
+
+# ---------------------------------------------------------------- daily
+easy: colours, shapes, fruits, vegetables, flowers, trees, insects, musical-instruments
+easy: superheroes, cheeses, herbs-spices, sauces, cakes, chocolate-bars, nuts, sandwiches
+easy: soups, breads, pasta-shapes, coffee-drinks, car-makes, board-games, card-games
+easy: hand-tools, furniture, music-genres, hats, shoes, fabrics, dances, boats-ships
+easy: mythical-creatures, fairy-tales, zodiac-signs, dog-breeds, cat-breeds, fish, snakes
+easy: crustaceans, amphibians, wild-cats, marsupials, birds-of-prey, primates, organs
+easy: dinosaurs, gemstones, units, olympic-sports, ball-sports, water-sports, winter-sports
+easy: martial-arts, racket-bat-sports, disney-animated, pixar-films, us-states
+easy: living-languages, punctuation-marks, video-game-consoles, harry-potter-characters
+easy: simpsons-characters, star-wars-characters
+
+hard: pharaohs, soviet-republics, popes, treaties, royal-houses, roman-emperors
+hard: mesopotamian-myth, mesoamerican-gods, slavic-folklore, chinese-myth, celtic-myth, yokai
+hard: nobel-physics, subatomic-particles, acids, comets, stars, brain-parts
+hard: tour-de-france-winners, snooker-world-champions, cricket-fielding-positions
+hard: chess-openings, golf-major-champions, f1-champions, ballon-dor-winners
+hard: typefaces, knots, wine-grapes, beer-styles, operas, art-movements, agatha-christie
+hard: hitchcock-films, english-counties, straits, london-underground, us-state-capitals
+hard: capitals-asia, greek-islands, writing-systems, latin-phrases, german-loanwords
+hard: dead-languages, apple-varieties, tarot-major-arcana, lost-countries, demons
+hard: q-without-u, two-letter-words, no-vowel-words, nobel-peace-laureates
+
+# ---------------------------------------------------------------- class packs
+easy: anatomy-bones, anatomy-specialties
+hard: anatomy-nerves, anatomy-hormones
+easy: chemistry-chemical-elements, chemistry-gases, chemistry-lab-equipment
+hard: chemistry-organic-families, chemistry-element-symbols, chemistry-chemists
+easy: economics-taxes, economics-euro-countries, economics-dollar-countries, economics-australian-exports
+hard: economics-nobel-laureates, economics-schools-systems, economics-biases, economics-treasurers
+easy: ethics-virtues-vices, ethics-stakeholders, ethics-human-rights
+hard: ethics-theories, ethics-whistleblowers, ethics-white-collar-criminals, ethics-regulators, ethics-thought-experiments
+easy: finance-banks, finance-cryptocurrencies, finance-asx-companies, finance-nasdaq-companies, finance-commodities
+hard: finance-ratios, finance-models, finance-nasdaq-tickers, finance-statement-items
+easy: geography-countries-europe, geography-countries-americas, geography-australian-towns, geography-rivers
+hard: geography-australian-rivers
+easy: history-wars, history-us-presidents, history-australian-prime-ministers, history-ancient-civilisations
+hard: history-bushrangers
+easy: languages-hello, languages-grammar-terms
+hard: languages-families, languages-first-languages
+easy: law-courtroom-roles, law-torts-crimes
+hard: law-cases, law-acts, law-contract-terms
+easy: marketing-fast-food, marketing-social-platforms, marketing-australian-brands
+hard: marketing-pricing, marketing-concepts
+easy: psychology-emotions
+hard: psychology-experiments, psychology-biases-defences, psychology-approaches
+easy: accounting-software
+hard: accounting-principles, accounting-methods

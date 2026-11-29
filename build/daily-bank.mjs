@@ -14,6 +14,8 @@
 //   riddleFiles  every file with a "riddles" list, as written (less any questions)
 //   bundled      null, or every question whole by id when the build asks for that
 //                (the one-file preview and the tests, which can fetch nothing)
+//   difficulty   { "<id>": "easy" | "hard" } from data/difficulty.json (unlisted = medium)
+//   easyOnly     ids asked only in Easy mode, never in the Classic plan
 
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -56,6 +58,9 @@ export function bankOf(texts) {
   const riddleFiles = [];
   const errors = [];
   let theme = null;
+  /** @type {Record<string, string>} */
+  const difficulty = {};
+  const easyOnly = [];
   const files = texts.filter(([f]) => f.endsWith('.json')).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
   for (const [f, text] of files) {
     let j;
@@ -70,6 +75,11 @@ export function bankOf(texts) {
       continue;
     }
     if (!isObj(j)) continue;
+    // Difficulty labels: { "difficulty": { id: "easy" | "hard" }, "easyOnly": [ids] }.
+    if (isObj(j.difficulty)) {
+      for (const [id, level] of Object.entries(j.difficulty)) if ((level === 'easy' || level === 'hard') && !(id in difficulty)) difficulty[id] = level;
+      for (const id of Array.isArray(j.easyOnly) ? j.easyOnly : []) if (typeof id === 'string' && !easyOnly.includes(id)) easyOnly.push(id);
+    }
     if (Array.isArray(j.riddles)) {
       const { prompts: _questions, ...rest } = j;
       riddleFiles.push(rest);
@@ -88,7 +98,7 @@ export function bankOf(texts) {
     // A riddle file's days name riddles: the game tells the two kinds apart.
     for (const d of Array.isArray(j.days) ? j.days : []) days.push(d);
   }
-  return { files: files.map(([f]) => f), prompts, days, theme, riddleFiles, errors };
+  return { files: files.map(([f]) => f), prompts, days, theme, riddleFiles, difficulty, easyOnly, errors };
 }
 
 /** Everything in data/ (see bankOf). */
@@ -120,6 +130,8 @@ export function dailyBank({ dir = DIR, bundled = false, texts = () => bankTexts(
         `export const theme = ${JSON.stringify(bank.theme)};`,
         `export const riddleFiles = ${JSON.stringify(bank.riddleFiles)};`,
         `export const bundled = ${JSON.stringify(whole)};`,
+        `export const difficulty = ${JSON.stringify(bank.difficulty)};`,
+        `export const easyOnly = ${JSON.stringify(bank.easyOnly)};`,
       ].join('\n');
     },
     configureServer(server) {
