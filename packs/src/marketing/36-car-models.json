@@ -1,0 +1,4028 @@
+{
+ "id": "marketing-car-models",
+ "text": "Name a model of car.",
+ "category": "misc",
+ "flavor": "Headlights on a wet coast road at midnight, and something keeping pace in the water beside you.",
+ "rules": "A model, not just the maker: Corolla, Commodore, Model T. The make may be typed too.",
+ "answers": [
+  {
+   "answer": "Corolla",
+   "aliases": [
+    "Toyota Corolla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Commodore",
+   "aliases": [
+    "Holden Commodore",
+    "VB Commodore",
+    "VE Commodore",
+    "VF Commodore",
+    "VL Commodore",
+    "VN Commodore",
+    "VT Commodore",
+    "VZ Commodore",
+    "Commo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Falcon",
+   "aliases": [
+    "Ford Falcon",
+    "XY Falcon",
+    "GT Falcon",
+    "FG Falcon",
+    "BA Falcon",
+    "AU Falcon",
+    "XR6",
+    "XR8",
+    "Falcon GT"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hilux",
+   "aliases": [
+    "Toyota Hilux",
+    "Hilux ute"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ranger",
+   "aliases": [
+    "Ford Ranger",
+    "Raptor",
+    "Ranger Raptor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Model T",
+   "aliases": [
+    "Ford Model T",
+    "Tin Lizzie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mustang",
+   "aliases": [
+    "Ford Mustang",
+    "Stang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Camry",
+   "aliases": [
+    "Toyota Camry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beetle",
+   "tier": 1,
+   "aliases": [
+    "Volkswagen Beetle",
+    "VW Beetle"
+   ]
+  },
+  {
+   "answer": "Bug",
+   "tier": 1
+  },
+  {
+   "answer": "Kafer",
+   "tier": 1
+  },
+  {
+   "answer": "Type 1",
+   "tier": 1
+  },
+  {
+   "answer": "Super Beetle",
+   "tier": 1
+  },
+  {
+   "answer": "Vee Dub",
+   "tier": 1
+  },
+  {
+   "answer": "Mini",
+   "aliases": [
+    "Mini Cooper",
+    "Austin Mini",
+    "Morris Mini",
+    "Mini Minor",
+    "Cooper S"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Golf",
+   "aliases": [
+    "VW Golf",
+    "Volkswagen Golf",
+    "Golf GTI",
+    "GTI",
+    "Rabbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Civic",
+   "aliases": [
+    "Honda Civic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Accord",
+   "aliases": [
+    "Honda Accord"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RAV4",
+   "aliases": [
+    "Toyota RAV4"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "LandCruiser",
+   "tier": 2,
+   "aliases": [
+    "Toyota LandCruiser",
+    "Cruiser"
+   ]
+  },
+  {
+   "answer": "Troopy",
+   "tier": 2,
+   "aliases": [
+    "Troop Carrier"
+   ]
+  },
+  {
+   "answer": "Prado",
+   "tier": 2,
+   "aliases": [
+    "LandCruiser Prado"
+   ]
+  },
+  {
+   "answer": "Sahara",
+   "tier": 2
+  },
+  {
+   "answer": "Model 3",
+   "aliases": [
+    "Tesla Model 3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Model S",
+   "aliases": [
+    "Tesla Model S"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Model Y",
+   "aliases": [
+    "Tesla Model Y"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Model X",
+   "aliases": [
+    "Tesla Model X",
+    "Cybertruck",
+    "Roadster",
+    "Tesla Roadster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kingswood",
+   "tier": 2,
+   "aliases": [
+    "Holden Kingswood"
+   ]
+  },
+  {
+   "answer": "HQ",
+   "tier": 2
+  },
+  {
+   "answer": "HQ Holden",
+   "tier": 2
+  },
+  {
+   "answer": "HZ Holden",
+   "tier": 2
+  },
+  {
+   "answer": "HJ Holden",
+   "tier": 2
+  },
+  {
+   "answer": "HX Holden",
+   "tier": 2
+  },
+  {
+   "answer": "HK Holden",
+   "tier": 2
+  },
+  {
+   "answer": "HT Holden",
+   "tier": 2
+  },
+  {
+   "answer": "HG Holden",
+   "tier": 2
+  },
+  {
+   "answer": "Premier",
+   "tier": 2,
+   "aliases": [
+    "Holden Premier"
+   ]
+  },
+  {
+   "answer": "Belmont",
+   "tier": 2
+  },
+  {
+   "answer": "Monaro",
+   "tier": 2,
+   "aliases": [
+    "Holden Monaro"
+   ]
+  },
+  {
+   "answer": "HSV",
+   "tier": 2
+  },
+  {
+   "answer": "Torana",
+   "aliases": [
+    "Holden Torana",
+    "A9X",
+    "SLR 5000",
+    "LJ Torana",
+    "LH Torana",
+    "GTR XU-1"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FJ Holden",
+   "tier": 3
+  },
+  {
+   "answer": "FJ",
+   "tier": 3
+  },
+  {
+   "answer": "FX Holden",
+   "tier": 3
+  },
+  {
+   "answer": "FX",
+   "tier": 3
+  },
+  {
+   "answer": "48-215",
+   "tier": 3
+  },
+  {
+   "answer": "Humpy Holden",
+   "tier": 3
+  },
+  {
+   "answer": "EH",
+   "tier": 3
+  },
+  {
+   "answer": "EH Holden",
+   "tier": 3
+  },
+  {
+   "answer": "EJ Holden",
+   "tier": 3
+  },
+  {
+   "answer": "FB Holden",
+   "tier": 3
+  },
+  {
+   "answer": "EK Holden",
+   "tier": 3
+  },
+  {
+   "answer": "Barina",
+   "tier": 2,
+   "aliases": [
+    "Holden Barina"
+   ]
+  },
+  {
+   "answer": "Astra",
+   "tier": 2,
+   "aliases": [
+    "Holden Astra"
+   ]
+  },
+  {
+   "answer": "Cruze",
+   "tier": 2,
+   "aliases": [
+    "Holden Cruze"
+   ]
+  },
+  {
+   "answer": "Captiva",
+   "tier": 2,
+   "aliases": [
+    "Holden Captiva"
+   ]
+  },
+  {
+   "answer": "Colorado",
+   "tier": 2,
+   "aliases": [
+    "Holden Colorado"
+   ]
+  },
+  {
+   "answer": "Rodeo",
+   "tier": 2,
+   "aliases": [
+    "Holden Rodeo"
+   ]
+  },
+  {
+   "answer": "Statesman",
+   "tier": 2
+  },
+  {
+   "answer": "Caprice",
+   "tier": 2
+  },
+  {
+   "answer": "Calais",
+   "tier": 2
+  },
+  {
+   "answer": "Berlina",
+   "tier": 2
+  },
+  {
+   "answer": "Gemini",
+   "tier": 2,
+   "aliases": [
+    "Holden Gemini"
+   ]
+  },
+  {
+   "answer": "Camira",
+   "tier": 2
+  },
+  {
+   "answer": "Vectra",
+   "tier": 2
+  },
+  {
+   "answer": "Jackaroo",
+   "tier": 2
+  },
+  {
+   "answer": "Territory",
+   "tier": 2,
+   "aliases": [
+    "Ford Territory"
+   ]
+  },
+  {
+   "answer": "Fairlane",
+   "tier": 2,
+   "aliases": [
+    "Ford Fairlane"
+   ]
+  },
+  {
+   "answer": "LTD",
+   "tier": 2
+  },
+  {
+   "answer": "Ford LTD",
+   "tier": 2
+  },
+  {
+   "answer": "Laser",
+   "tier": 2,
+   "aliases": [
+    "Ford Laser"
+   ]
+  },
+  {
+   "answer": "Festiva",
+   "tier": 2
+  },
+  {
+   "answer": "Telstar",
+   "tier": 2
+  },
+  {
+   "answer": "Cortina",
+   "tier": 2,
+   "aliases": [
+    "Ford Cortina"
+   ]
+  },
+  {
+   "answer": "Escort",
+   "tier": 2,
+   "aliases": [
+    "Ford Escort"
+   ]
+  },
+  {
+   "answer": "Capri",
+   "tier": 2,
+   "aliases": [
+    "Ford Capri"
+   ]
+  },
+  {
+   "answer": "Fiesta",
+   "tier": 2,
+   "aliases": [
+    "Ford Fiesta"
+   ]
+  },
+  {
+   "answer": "Focus",
+   "tier": 2,
+   "aliases": [
+    "Ford Focus"
+   ]
+  },
+  {
+   "answer": "Mondeo",
+   "tier": 2,
+   "aliases": [
+    "Ford Mondeo"
+   ]
+  },
+  {
+   "answer": "Everest",
+   "tier": 2,
+   "aliases": [
+    "Ford Everest"
+   ]
+  },
+  {
+   "answer": "Courier",
+   "tier": 2,
+   "aliases": [
+    "Ford Courier"
+   ]
+  },
+  {
+   "answer": "Kuga",
+   "tier": 2
+  },
+  {
+   "answer": "Puma",
+   "tier": 2
+  },
+  {
+   "answer": "Bronco",
+   "tier": 2
+  },
+  {
+   "answer": "F-150",
+   "tier": 2
+  },
+  {
+   "answer": "F-Series",
+   "tier": 2
+  },
+  {
+   "answer": "Thunderbird",
+   "tier": 2
+  },
+  {
+   "answer": "T-Bird",
+   "tier": 2
+  },
+  {
+   "answer": "Model A",
+   "tier": 2
+  },
+  {
+   "answer": "Ka",
+   "tier": 2
+  },
+  {
+   "answer": "Sierra",
+   "tier": 2
+  },
+  {
+   "answer": "Granada",
+   "tier": 2
+  },
+  {
+   "answer": "Anglia",
+   "tier": 2
+  },
+  {
+   "answer": "Zephyr",
+   "tier": 2
+  },
+  {
+   "answer": "Taurus",
+   "tier": 2
+  },
+  {
+   "answer": "Explorer",
+   "tier": 2
+  },
+  {
+   "answer": "Expedition",
+   "tier": 2
+  },
+  {
+   "answer": "Transit",
+   "tier": 2,
+   "aliases": [
+    "Ford Transit"
+   ]
+  },
+  {
+   "answer": "Maverick",
+   "tier": 2
+  },
+  {
+   "answer": "GT40",
+   "tier": 2
+  },
+  {
+   "answer": "Ford GT",
+   "tier": 2
+  },
+  {
+   "answer": "Edsel",
+   "tier": 2
+  },
+  {
+   "answer": "Pinto",
+   "tier": 2
+  },
+  {
+   "answer": "Galaxie",
+   "tier": 2
+  },
+  {
+   "answer": "Crown Victoria",
+   "tier": 2
+  },
+  {
+   "answer": "Probe",
+   "tier": 2
+  },
+  {
+   "answer": "Fusion",
+   "tier": 2
+  },
+  {
+   "answer": "Mach-E",
+   "tier": 2,
+   "aliases": [
+    "Mustang Mach-E"
+   ]
+  },
+  {
+   "answer": "Yaris",
+   "tier": 2,
+   "aliases": [
+    "Toyota Yaris"
+   ]
+  },
+  {
+   "answer": "Echo",
+   "tier": 2
+  },
+  {
+   "answer": "Prius",
+   "tier": 2,
+   "aliases": [
+    "Toyota Prius"
+   ]
+  },
+  {
+   "answer": "Kluger",
+   "tier": 2
+  },
+  {
+   "answer": "Highlander",
+   "tier": 2
+  },
+  {
+   "answer": "Tarago",
+   "tier": 2
+  },
+  {
+   "answer": "HiAce",
+   "tier": 2
+  },
+  {
+   "answer": "Coaster",
+   "tier": 2
+  },
+  {
+   "answer": "Celica",
+   "tier": 2
+  },
+  {
+   "answer": "Supra",
+   "tier": 2
+  },
+  {
+   "answer": "MR2",
+   "tier": 2
+  },
+  {
+   "answer": "Corona",
+   "tier": 2
+  },
+  {
+   "answer": "Crown",
+   "tier": 2
+  },
+  {
+   "answer": "Cressida",
+   "tier": 2
+  },
+  {
+   "answer": "Starlet",
+   "tier": 2
+  },
+  {
+   "answer": "Tercel",
+   "tier": 2
+  },
+  {
+   "answer": "Aurion",
+   "tier": 2
+  },
+  {
+   "answer": "Avalon",
+   "tier": 2
+  },
+  {
+   "answer": "C-HR",
+   "tier": 2
+  },
+  {
+   "answer": "Fortuner",
+   "tier": 2
+  },
+  {
+   "answer": "86",
+   "tier": 2
+  },
+  {
+   "answer": "GR86",
+   "tier": 2
+  },
+  {
+   "answer": "Lexus",
+   "tier": 2
+  },
+  {
+   "answer": "Century",
+   "tier": 2
+  },
+  {
+   "answer": "Sienna",
+   "tier": 2
+  },
+  {
+   "answer": "Tacoma",
+   "tier": 2
+  },
+  {
+   "answer": "Tundra",
+   "tier": 2
+  },
+  {
+   "answer": "4Runner",
+   "tier": 2
+  },
+  {
+   "answer": "FJ Cruiser",
+   "tier": 2
+  },
+  {
+   "answer": "Kijang",
+   "tier": 2
+  },
+  {
+   "answer": "Innova",
+   "tier": 2
+  },
+  {
+   "answer": "Previa",
+   "tier": 2
+  },
+  {
+   "answer": "Lancer",
+   "tier": 2,
+   "aliases": [
+    "Mitsubishi Lancer"
+   ]
+  },
+  {
+   "answer": "Evo",
+   "tier": 2
+  },
+  {
+   "answer": "Lancer Evolution",
+   "tier": 2
+  },
+  {
+   "answer": "Pajero",
+   "tier": 2,
+   "aliases": [
+    "Mitsubishi Pajero"
+   ]
+  },
+  {
+   "answer": "Triton",
+   "tier": 2,
+   "aliases": [
+    "Mitsubishi Triton"
+   ]
+  },
+  {
+   "answer": "Outlander",
+   "tier": 2
+  },
+  {
+   "answer": "Magna",
+   "tier": 2
+  },
+  {
+   "answer": "Verada",
+   "tier": 2
+  },
+  {
+   "answer": "Sigma",
+   "tier": 2
+  },
+  {
+   "answer": "Colt",
+   "tier": 2
+  },
+  {
+   "answer": "Galant",
+   "tier": 2
+  },
+  {
+   "answer": "Starion",
+   "tier": 2
+  },
+  {
+   "answer": "3000GT",
+   "tier": 2
+  },
+  {
+   "answer": "ASX",
+   "tier": 2
+  },
+  {
+   "answer": "Eclipse",
+   "tier": 2
+  },
+  {
+   "answer": "Express",
+   "tier": 2
+  },
+  {
+   "answer": "L300",
+   "tier": 2
+  },
+  {
+   "answer": "Delica",
+   "tier": 2
+  },
+  {
+   "answer": "Mirage",
+   "tier": 2
+  },
+  {
+   "answer": "Navara",
+   "tier": 2,
+   "aliases": [
+    "Nissan Navara"
+   ]
+  },
+  {
+   "answer": "Patrol",
+   "tier": 2,
+   "aliases": [
+    "Nissan Patrol",
+    "GU Patrol",
+    "GQ Patrol"
+   ]
+  },
+  {
+   "answer": "X-Trail",
+   "tier": 2
+  },
+  {
+   "answer": "Pulsar",
+   "tier": 2
+  },
+  {
+   "answer": "Skyline",
+   "tier": 2
+  },
+  {
+   "answer": "GT-R",
+   "tier": 2
+  },
+  {
+   "answer": "Godzilla",
+   "tier": 2
+  },
+  {
+   "answer": "240Z",
+   "tier": 2
+  },
+  {
+   "answer": "300ZX",
+   "tier": 2
+  },
+  {
+   "answer": "350Z",
+   "tier": 2
+  },
+  {
+   "answer": "370Z",
+   "tier": 2
+  },
+  {
+   "answer": "Silvia",
+   "tier": 2
+  },
+  {
+   "answer": "180SX",
+   "tier": 2
+  },
+  {
+   "answer": "200SX",
+   "tier": 2
+  },
+  {
+   "answer": "Micra",
+   "tier": 2
+  },
+  {
+   "answer": "Leaf",
+   "tier": 2
+  },
+  {
+   "answer": "Qashqai",
+   "tier": 2
+  },
+  {
+   "answer": "Juke",
+   "tier": 2
+  },
+  {
+   "answer": "Pathfinder",
+   "tier": 2
+  },
+  {
+   "answer": "Bluebird",
+   "tier": 2
+  },
+  {
+   "answer": "Sunny",
+   "tier": 2
+  },
+  {
+   "answer": "Maxima",
+   "tier": 2
+  },
+  {
+   "answer": "Altima",
+   "tier": 2
+  },
+  {
+   "answer": "Stagea",
+   "tier": 2
+  },
+  {
+   "answer": "Cedric",
+   "tier": 2
+  },
+  {
+   "answer": "Laurel",
+   "tier": 2
+  },
+  {
+   "answer": "Cube",
+   "tier": 2
+  },
+  {
+   "answer": "Note",
+   "tier": 2
+  },
+  {
+   "answer": "Tiida",
+   "tier": 2
+  },
+  {
+   "answer": "Mazda3",
+   "tier": 2
+  },
+  {
+   "answer": "MX-5",
+   "tier": 2
+  },
+  {
+   "answer": "Miata",
+   "tier": 2
+  },
+  {
+   "answer": "RX-7",
+   "tier": 2
+  },
+  {
+   "answer": "RX-8",
+   "tier": 2
+  },
+  {
+   "answer": "Mazda 2",
+   "tier": 2,
+   "aliases": [
+    "Mazda 6"
+   ]
+  },
+  {
+   "answer": "CX-5",
+   "tier": 2
+  },
+  {
+   "answer": "CX-3",
+   "tier": 2
+  },
+  {
+   "answer": "CX-9",
+   "tier": 2
+  },
+  {
+   "answer": "CX-30",
+   "tier": 2
+  },
+  {
+   "answer": "BT-50",
+   "tier": 2
+  },
+  {
+   "answer": "323",
+   "tier": 2
+  },
+  {
+   "answer": "626",
+   "tier": 2
+  },
+  {
+   "answer": "929",
+   "tier": 2
+  },
+  {
+   "answer": "RX-3",
+   "tier": 2
+  },
+  {
+   "answer": "Capella",
+   "tier": 2
+  },
+  {
+   "answer": "Familia",
+   "tier": 2
+  },
+  {
+   "answer": "Tribute",
+   "tier": 2
+  },
+  {
+   "answer": "Bongo",
+   "tier": 2
+  },
+  {
+   "answer": "Eunos",
+   "tier": 2
+  },
+  {
+   "answer": "WRX",
+   "tier": 2,
+   "aliases": [
+    "Subaru WRX"
+   ]
+  },
+  {
+   "answer": "Impreza",
+   "tier": 2,
+   "aliases": [
+    "Subaru Impreza"
+   ]
+  },
+  {
+   "answer": "STI",
+   "tier": 2
+  },
+  {
+   "answer": "Forester",
+   "tier": 2,
+   "aliases": [
+    "Subaru Forester"
+   ]
+  },
+  {
+   "answer": "Outback",
+   "tier": 2,
+   "aliases": [
+    "Subaru Outback"
+   ]
+  },
+  {
+   "answer": "Liberty",
+   "tier": 2
+  },
+  {
+   "answer": "Legacy",
+   "tier": 2
+  },
+  {
+   "answer": "XV",
+   "tier": 2
+  },
+  {
+   "answer": "Crosstrek",
+   "tier": 2
+  },
+  {
+   "answer": "Brumby",
+   "tier": 2
+  },
+  {
+   "answer": "BRZ",
+   "tier": 2
+  },
+  {
+   "answer": "Levorg",
+   "tier": 2
+  },
+  {
+   "answer": "Tribeca",
+   "tier": 2
+  },
+  {
+   "answer": "Swift",
+   "tier": 3,
+   "aliases": [
+    "Suzuki Swift"
+   ]
+  },
+  {
+   "answer": "Jimny",
+   "tier": 3,
+   "aliases": [
+    "Suzuki Jimny"
+   ]
+  },
+  {
+   "answer": "Vitara",
+   "tier": 3,
+   "aliases": [
+    "Grand Vitara"
+   ]
+  },
+  {
+   "answer": "Alto",
+   "tier": 3
+  },
+  {
+   "answer": "Baleno",
+   "tier": 3
+  },
+  {
+   "answer": "Ignis",
+   "tier": 3
+  },
+  {
+   "answer": "Carry",
+   "tier": 3
+  },
+  {
+   "answer": "Hayabusa",
+   "tier": 3
+  },
+  {
+   "answer": "Jazz",
+   "tier": 2,
+   "aliases": [
+    "Honda Jazz"
+   ]
+  },
+  {
+   "answer": "Fit",
+   "tier": 2
+  },
+  {
+   "answer": "CR-V",
+   "tier": 2
+  },
+  {
+   "answer": "HR-V",
+   "tier": 2
+  },
+  {
+   "answer": "Odyssey",
+   "tier": 2
+  },
+  {
+   "answer": "Integra",
+   "tier": 2
+  },
+  {
+   "answer": "Prelude",
+   "tier": 2
+  },
+  {
+   "answer": "NSX",
+   "tier": 2
+  },
+  {
+   "answer": "Legend",
+   "tier": 2
+  },
+  {
+   "answer": "City",
+   "tier": 2
+  },
+  {
+   "answer": "Insight",
+   "tier": 2
+  },
+  {
+   "answer": "S2000",
+   "tier": 2
+  },
+  {
+   "answer": "Pilot",
+   "tier": 2
+  },
+  {
+   "answer": "Ridgeline",
+   "tier": 2
+  },
+  {
+   "answer": "Element",
+   "tier": 2
+  },
+  {
+   "answer": "i30",
+   "tier": 2,
+   "aliases": [
+    "Hyundai i30"
+   ]
+  },
+  {
+   "answer": "Excel",
+   "tier": 2,
+   "aliases": [
+    "Hyundai Excel"
+   ]
+  },
+  {
+   "answer": "Getz",
+   "tier": 2
+  },
+  {
+   "answer": "Accent",
+   "tier": 2
+  },
+  {
+   "answer": "Elantra",
+   "tier": 2
+  },
+  {
+   "answer": "Sonata",
+   "tier": 2
+  },
+  {
+   "answer": "Tucson",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Fe",
+   "tier": 2
+  },
+  {
+   "answer": "Kona",
+   "tier": 2
+  },
+  {
+   "answer": "Ioniq",
+   "tier": 2,
+   "aliases": [
+    "Ioniq 5"
+   ]
+  },
+  {
+   "answer": "Veloster",
+   "tier": 2
+  },
+  {
+   "answer": "Palisade",
+   "tier": 2
+  },
+  {
+   "answer": "Venue",
+   "tier": 2
+  },
+  {
+   "answer": "Staria",
+   "tier": 2
+  },
+  {
+   "answer": "iLoad",
+   "tier": 2
+  },
+  {
+   "answer": "i20",
+   "tier": 2
+  },
+  {
+   "answer": "i40",
+   "tier": 2
+  },
+  {
+   "answer": "Grandeur",
+   "tier": 2
+  },
+  {
+   "answer": "Kia Rio",
+   "tier": 3,
+   "aliases": [
+    "Rio"
+   ]
+  },
+  {
+   "answer": "Cerato",
+   "tier": 3
+  },
+  {
+   "answer": "Picanto",
+   "tier": 3
+  },
+  {
+   "answer": "Sportage",
+   "tier": 3
+  },
+  {
+   "answer": "Sorento",
+   "tier": 3
+  },
+  {
+   "answer": "Carnival",
+   "tier": 3
+  },
+  {
+   "answer": "Stinger",
+   "tier": 3
+  },
+  {
+   "answer": "Seltos",
+   "tier": 3
+  },
+  {
+   "answer": "EV6",
+   "tier": 3
+  },
+  {
+   "answer": "EV9",
+   "tier": 3
+  },
+  {
+   "answer": "Soul",
+   "tier": 3
+  },
+  {
+   "answer": "Optima",
+   "tier": 3
+  },
+  {
+   "answer": "Niro",
+   "tier": 3
+  },
+  {
+   "answer": "Stonic",
+   "tier": 3
+  },
+  {
+   "answer": "Polo",
+   "tier": 2,
+   "aliases": [
+    "VW Polo"
+   ]
+  },
+  {
+   "answer": "Passat",
+   "tier": 2
+  },
+  {
+   "answer": "Jetta",
+   "tier": 2
+  },
+  {
+   "answer": "Tiguan",
+   "tier": 2
+  },
+  {
+   "answer": "Touareg",
+   "tier": 2
+  },
+  {
+   "answer": "Amarok",
+   "tier": 2
+  },
+  {
+   "answer": "Kombi",
+   "tier": 2,
+   "aliases": [
+    "Kombi van"
+   ]
+  },
+  {
+   "answer": "Combi",
+   "tier": 2
+  },
+  {
+   "answer": "Transporter",
+   "tier": 2
+  },
+  {
+   "answer": "Microbus",
+   "tier": 2
+  },
+  {
+   "answer": "Type 2",
+   "tier": 2
+  },
+  {
+   "answer": "Splitty",
+   "tier": 2,
+   "aliases": [
+    "Splitscreen"
+   ]
+  },
+  {
+   "answer": "Bay Window",
+   "tier": 2
+  },
+  {
+   "answer": "Scirocco",
+   "tier": 2
+  },
+  {
+   "answer": "Corrado",
+   "tier": 2
+  },
+  {
+   "answer": "Karmann Ghia",
+   "tier": 2
+  },
+  {
+   "answer": "Thing",
+   "tier": 2
+  },
+  {
+   "answer": "Up",
+   "tier": 2
+  },
+  {
+   "answer": "Arteon",
+   "tier": 2
+  },
+  {
+   "answer": "T-Roc",
+   "tier": 2
+  },
+  {
+   "answer": "ID.3",
+   "tier": 2
+  },
+  {
+   "answer": "ID.4",
+   "tier": 2
+  },
+  {
+   "answer": "ID Buzz",
+   "tier": 2
+  },
+  {
+   "answer": "Phaeton",
+   "tier": 2
+  },
+  {
+   "answer": "Caddy",
+   "tier": 2
+  },
+  {
+   "answer": "Fox",
+   "tier": 2
+  },
+  {
+   "answer": "Lupo",
+   "tier": 2
+  },
+  {
+   "answer": "Bora",
+   "tier": 2
+  },
+  {
+   "answer": "Vento",
+   "tier": 2
+  },
+  {
+   "answer": "Sharan",
+   "tier": 2
+  },
+  {
+   "answer": "Touran",
+   "tier": 2
+  },
+  {
+   "answer": "Multivan",
+   "tier": 2
+  },
+  {
+   "answer": "Caravelle",
+   "tier": 2
+  },
+  {
+   "answer": "911",
+   "tier": 2,
+   "aliases": [
+    "Porsche 911"
+   ]
+  },
+  {
+   "answer": "Carrera",
+   "tier": 2
+  },
+  {
+   "answer": "Cayenne",
+   "tier": 2
+  },
+  {
+   "answer": "Macan",
+   "tier": 2
+  },
+  {
+   "answer": "Boxster",
+   "tier": 2
+  },
+  {
+   "answer": "Cayman",
+   "tier": 2
+  },
+  {
+   "answer": "Panamera",
+   "tier": 2
+  },
+  {
+   "answer": "Taycan",
+   "tier": 2
+  },
+  {
+   "answer": "356",
+   "tier": 2
+  },
+  {
+   "answer": "959",
+   "tier": 2
+  },
+  {
+   "answer": "918",
+   "tier": 2
+  },
+  {
+   "answer": "944",
+   "tier": 2
+  },
+  {
+   "answer": "928",
+   "tier": 2
+  },
+  {
+   "answer": "924",
+   "tier": 2
+  },
+  {
+   "answer": "914",
+   "tier": 2
+  },
+  {
+   "answer": "Carrera GT",
+   "tier": 2
+  },
+  {
+   "answer": "Countach",
+   "tier": 2,
+   "aliases": [
+    "Lamborghini Countach"
+   ]
+  },
+  {
+   "answer": "Diablo",
+   "tier": 2
+  },
+  {
+   "answer": "Murcielago",
+   "tier": 2
+  },
+  {
+   "answer": "Gallardo",
+   "tier": 2
+  },
+  {
+   "answer": "Aventador",
+   "tier": 2
+  },
+  {
+   "answer": "Huracan",
+   "tier": 2
+  },
+  {
+   "answer": "Urus",
+   "tier": 2
+  },
+  {
+   "answer": "Miura",
+   "tier": 2
+  },
+  {
+   "answer": "Revuelto",
+   "tier": 2
+  },
+  {
+   "answer": "Reventon",
+   "tier": 2
+  },
+  {
+   "answer": "Veneno",
+   "tier": 2
+  },
+  {
+   "answer": "Espada",
+   "tier": 2
+  },
+  {
+   "answer": "Jalpa",
+   "tier": 2
+  },
+  {
+   "answer": "LM002",
+   "tier": 2
+  },
+  {
+   "answer": "Testarossa",
+   "tier": 2,
+   "aliases": [
+    "Ferrari Testarossa"
+   ]
+  },
+  {
+   "answer": "F40",
+   "tier": 2
+  },
+  {
+   "answer": "F50",
+   "tier": 2
+  },
+  {
+   "answer": "Enzo",
+   "tier": 2
+  },
+  {
+   "answer": "LaFerrari",
+   "tier": 2
+  },
+  {
+   "answer": "458",
+   "tier": 2
+  },
+  {
+   "answer": "488",
+   "tier": 2
+  },
+  {
+   "answer": "F8",
+   "tier": 2
+  },
+  {
+   "answer": "812",
+   "tier": 2
+  },
+  {
+   "answer": "Roma",
+   "tier": 2
+  },
+  {
+   "answer": "Portofino",
+   "tier": 2
+  },
+  {
+   "answer": "SF90",
+   "tier": 2
+  },
+  {
+   "answer": "296",
+   "tier": 2
+  },
+  {
+   "answer": "California",
+   "tier": 2
+  },
+  {
+   "answer": "Dino",
+   "tier": 2
+  },
+  {
+   "answer": "250 GTO",
+   "tier": 2
+  },
+  {
+   "answer": "Daytona",
+   "tier": 2
+  },
+  {
+   "answer": "308",
+   "tier": 2
+  },
+  {
+   "answer": "328",
+   "tier": 2
+  },
+  {
+   "answer": "348",
+   "tier": 2
+  },
+  {
+   "answer": "355",
+   "tier": 2
+  },
+  {
+   "answer": "360",
+   "tier": 2
+  },
+  {
+   "answer": "430",
+   "tier": 2
+  },
+  {
+   "answer": "F12",
+   "tier": 2
+  },
+  {
+   "answer": "Purosangue",
+   "tier": 2
+  },
+  {
+   "answer": "Monza",
+   "tier": 2
+  },
+  {
+   "answer": "Superfast",
+   "tier": 2
+  },
+  {
+   "answer": "Herbie",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "General Lee",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "KITT",
+   "tier": 2,
+   "aliases": [
+    "Knight Rider"
+   ],
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Batmobile",
+   "tier": 2,
+   "aliases": [
+    "Tumbler"
+   ],
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Mystery Machine",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Ecto-1",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Lightning McQueen",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Christine",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Eleanor",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Pursuit Special",
+   "tier": 2,
+   "aliases": [
+    "Interceptor"
+   ],
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Bumblebee",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Chitty Chitty Bang Bang",
+   "tier": 2,
+   "aliases": [
+    "Chitty"
+   ],
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Genevieve",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Greased Lightning",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Mach 5",
+   "tier": 2,
+   "aliases": [
+    "Mach Five"
+   ],
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Bluesmobile",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "Wagon Queen Family Truckster",
+   "tier": 2,
+   "aliases": [
+    "Truckster"
+   ],
+   "lenient": [
+    {
+     "line": "A famous car from the screen, even if it never rolled off a line. The deep has had a ride."
+    }
+   ]
+  },
+  {
+   "answer": "DeLorean",
+   "aliases": [
+    "DMC-12"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aston Martin DB5",
+   "tier": 3,
+   "aliases": [
+    "DB5"
+   ]
+  },
+  {
+   "answer": "DB9",
+   "tier": 3
+  },
+  {
+   "answer": "DB11",
+   "tier": 3
+  },
+  {
+   "answer": "DB12",
+   "tier": 3
+  },
+  {
+   "answer": "Vantage",
+   "tier": 3
+  },
+  {
+   "answer": "Vanquish",
+   "tier": 3
+  },
+  {
+   "answer": "DBS",
+   "tier": 3
+  },
+  {
+   "answer": "Lagonda",
+   "tier": 3
+  },
+  {
+   "answer": "DBX",
+   "tier": 3
+  },
+  {
+   "answer": "Valkyrie",
+   "tier": 3
+  },
+  {
+   "answer": "Rapide",
+   "tier": 3
+  },
+  {
+   "answer": "Virage",
+   "tier": 3
+  },
+  {
+   "answer": "E-Type",
+   "tier": 3
+  },
+  {
+   "answer": "Jaguar E-Type",
+   "tier": 3
+  },
+  {
+   "answer": "XKE",
+   "tier": 3
+  },
+  {
+   "answer": "XJ",
+   "tier": 3
+  },
+  {
+   "answer": "XJ6",
+   "tier": 3
+  },
+  {
+   "answer": "XJS",
+   "tier": 3
+  },
+  {
+   "answer": "XK",
+   "tier": 3
+  },
+  {
+   "answer": "XK120",
+   "tier": 3
+  },
+  {
+   "answer": "XF",
+   "tier": 3
+  },
+  {
+   "answer": "XE",
+   "tier": 3
+  },
+  {
+   "answer": "F-Type",
+   "tier": 3
+  },
+  {
+   "answer": "F-Pace",
+   "tier": 3,
+   "aliases": [
+    "E-Pace",
+    "I-Pace"
+   ]
+  },
+  {
+   "answer": "Mark 2",
+   "tier": 3
+  },
+  {
+   "answer": "Mk2",
+   "tier": 3
+  },
+  {
+   "answer": "D-Type",
+   "tier": 3
+  },
+  {
+   "answer": "C-Type",
+   "tier": 3
+  },
+  {
+   "answer": "XJ220",
+   "tier": 3
+  },
+  {
+   "answer": "S-Type",
+   "tier": 3
+  },
+  {
+   "answer": "X-Type",
+   "tier": 3
+  },
+  {
+   "answer": "Range Rover",
+   "tier": 2
+  },
+  {
+   "answer": "Defender",
+   "tier": 2,
+   "aliases": [
+    "Land Rover Defender"
+   ]
+  },
+  {
+   "answer": "Discovery",
+   "tier": 2
+  },
+  {
+   "answer": "Freelander",
+   "tier": 2
+  },
+  {
+   "answer": "Evoque",
+   "tier": 2
+  },
+  {
+   "answer": "Velar",
+   "tier": 2
+  },
+  {
+   "answer": "Series I",
+   "tier": 2,
+   "aliases": [
+    "Series IIa",
+    "Series III"
+   ]
+  },
+  {
+   "answer": "Rolls-Royce Phantom",
+   "tier": 3,
+   "aliases": [
+    "Phantom"
+   ]
+  },
+  {
+   "answer": "Silver Ghost",
+   "tier": 3,
+   "aliases": [
+    "Silver Shadow",
+    "Silver Cloud",
+    "Silver Spirit"
+   ]
+  },
+  {
+   "answer": "Corniche",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost",
+   "tier": 3
+  },
+  {
+   "answer": "Wraith",
+   "tier": 3
+  },
+  {
+   "answer": "Dawn",
+   "tier": 3
+  },
+  {
+   "answer": "Cullinan",
+   "tier": 3
+  },
+  {
+   "answer": "Spectre",
+   "tier": 3
+  },
+  {
+   "answer": "Continental",
+   "tier": 3,
+   "aliases": [
+    "Bentley Continental",
+    "Continental GT",
+    "Bentayga"
+   ]
+  },
+  {
+   "answer": "Flying Spur",
+   "tier": 3
+  },
+  {
+   "answer": "Mulsanne",
+   "tier": 3
+  },
+  {
+   "answer": "Arnage",
+   "tier": 3
+  },
+  {
+   "answer": "Blower",
+   "tier": 3
+  },
+  {
+   "answer": "Corvette",
+   "tier": 2,
+   "aliases": [
+    "Chevrolet Corvette"
+   ]
+  },
+  {
+   "answer": "Vette",
+   "tier": 2
+  },
+  {
+   "answer": "Stingray",
+   "tier": 2
+  },
+  {
+   "answer": "Camaro",
+   "tier": 2,
+   "aliases": [
+    "Chevy Camaro"
+   ]
+  },
+  {
+   "answer": "Impala",
+   "tier": 2
+  },
+  {
+   "answer": "Bel Air",
+   "tier": 2
+  },
+  {
+   "answer": "Chevelle",
+   "tier": 2
+  },
+  {
+   "answer": "Nova",
+   "tier": 2
+  },
+  {
+   "answer": "Malibu",
+   "tier": 2
+  },
+  {
+   "answer": "El Camino",
+   "tier": 2
+  },
+  {
+   "answer": "Silverado",
+   "tier": 2
+  },
+  {
+   "answer": "Tahoe",
+   "tier": 2
+  },
+  {
+   "answer": "Suburban",
+   "tier": 2
+  },
+  {
+   "answer": "Corvair",
+   "tier": 2
+  },
+  {
+   "answer": "Spark",
+   "tier": 2
+  },
+  {
+   "answer": "Volt",
+   "tier": 2
+  },
+  {
+   "answer": "Bolt",
+   "tier": 2
+  },
+  {
+   "answer": "Monte Carlo",
+   "tier": 2
+  },
+  {
+   "answer": "Blazer",
+   "tier": 2
+  },
+  {
+   "answer": "Charger",
+   "tier": 2,
+   "aliases": [
+    "Dodge Charger"
+   ]
+  },
+  {
+   "answer": "Challenger",
+   "tier": 2
+  },
+  {
+   "answer": "Viper",
+   "tier": 2
+  },
+  {
+   "answer": "Ram",
+   "tier": 2,
+   "aliases": [
+    "Dodge Ram"
+   ]
+  },
+  {
+   "answer": "Durango",
+   "tier": 2
+  },
+  {
+   "answer": "Dart",
+   "tier": 2
+  },
+  {
+   "answer": "Caravan",
+   "tier": 2,
+   "aliases": [
+    "Grand Caravan"
+   ]
+  },
+  {
+   "answer": "Avenger",
+   "tier": 2
+  },
+  {
+   "answer": "Journey",
+   "tier": 2
+  },
+  {
+   "answer": "Neon",
+   "tier": 2
+  },
+  {
+   "answer": "Coronet",
+   "tier": 2
+  },
+  {
+   "answer": "Super Bee",
+   "tier": 2
+  },
+  {
+   "answer": "Demon",
+   "tier": 2
+  },
+  {
+   "answer": "Wrangler",
+   "tier": 2,
+   "aliases": [
+    "Jeep Wrangler"
+   ]
+  },
+  {
+   "answer": "Cherokee",
+   "tier": 2,
+   "aliases": [
+    "Grand Cherokee"
+   ]
+  },
+  {
+   "answer": "Compass",
+   "tier": 2
+  },
+  {
+   "answer": "Renegade",
+   "tier": 2
+  },
+  {
+   "answer": "Gladiator",
+   "tier": 2
+  },
+  {
+   "answer": "Wagoneer",
+   "tier": 2
+  },
+  {
+   "answer": "Willys",
+   "tier": 2,
+   "aliases": [
+    "Willys Jeep"
+   ]
+  },
+  {
+   "answer": "CJ",
+   "tier": 2
+  },
+  {
+   "answer": "CJ-7",
+   "tier": 2
+  },
+  {
+   "answer": "Commander",
+   "tier": 2
+  },
+  {
+   "answer": "Patriot",
+   "tier": 2
+  },
+  {
+   "answer": "Cadillac Escalade",
+   "tier": 3,
+   "aliases": [
+    "Escalade"
+   ]
+  },
+  {
+   "answer": "Eldorado",
+   "tier": 3
+  },
+  {
+   "answer": "DeVille",
+   "tier": 3
+  },
+  {
+   "answer": "Coupe de Ville",
+   "tier": 3
+  },
+  {
+   "answer": "Fleetwood",
+   "tier": 3
+  },
+  {
+   "answer": "Seville",
+   "tier": 3
+  },
+  {
+   "answer": "CTS",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln Continental",
+   "tier": 3
+  },
+  {
+   "answer": "Navigator",
+   "tier": 3
+  },
+  {
+   "answer": "Town Car",
+   "tier": 3
+  },
+  {
+   "answer": "Model K",
+   "tier": 3
+  },
+  {
+   "answer": "3 Series",
+   "tier": 2
+  },
+  {
+   "answer": "BMW 3 Series",
+   "tier": 2
+  },
+  {
+   "answer": "5 Series",
+   "tier": 2
+  },
+  {
+   "answer": "7 Series",
+   "tier": 2
+  },
+  {
+   "answer": "1 Series",
+   "tier": 2
+  },
+  {
+   "answer": "X5",
+   "tier": 2
+  },
+  {
+   "answer": "X3",
+   "tier": 2
+  },
+  {
+   "answer": "X1",
+   "tier": 2
+  },
+  {
+   "answer": "X6",
+   "tier": 2
+  },
+  {
+   "answer": "X7",
+   "tier": 2
+  },
+  {
+   "answer": "M3",
+   "tier": 2
+  },
+  {
+   "answer": "M5",
+   "tier": 2
+  },
+  {
+   "answer": "M2",
+   "tier": 2
+  },
+  {
+   "answer": "M4",
+   "tier": 2
+  },
+  {
+   "answer": "Z4",
+   "tier": 2
+  },
+  {
+   "answer": "Z3",
+   "tier": 2
+  },
+  {
+   "answer": "Z8",
+   "tier": 2
+  },
+  {
+   "answer": "i3",
+   "tier": 2
+  },
+  {
+   "answer": "i8",
+   "tier": 2
+  },
+  {
+   "answer": "iX",
+   "tier": 2
+  },
+  {
+   "answer": "2002",
+   "tier": 2
+  },
+  {
+   "answer": "E30",
+   "tier": 2
+  },
+  {
+   "answer": "E36",
+   "tier": 2
+  },
+  {
+   "answer": "E46",
+   "tier": 2
+  },
+  {
+   "answer": "320i",
+   "tier": 2
+  },
+  {
+   "answer": "325i",
+   "tier": 2
+  },
+  {
+   "answer": "330i",
+   "tier": 2
+  },
+  {
+   "answer": "318i",
+   "tier": 2
+  },
+  {
+   "answer": "520d",
+   "tier": 2
+  },
+  {
+   "answer": "Isetta",
+   "tier": 2
+  },
+  {
+   "answer": "C-Class",
+   "tier": 2
+  },
+  {
+   "answer": "Mercedes C-Class",
+   "tier": 2
+  },
+  {
+   "answer": "E-Class",
+   "tier": 2
+  },
+  {
+   "answer": "S-Class",
+   "tier": 2
+  },
+  {
+   "answer": "A-Class",
+   "tier": 2
+  },
+  {
+   "answer": "G-Class",
+   "tier": 2
+  },
+  {
+   "answer": "G-Wagon",
+   "tier": 2
+  },
+  {
+   "answer": "Gelandewagen",
+   "tier": 2
+  },
+  {
+   "answer": "SLK",
+   "tier": 2
+  },
+  {
+   "answer": "SL",
+   "tier": 2
+  },
+  {
+   "answer": "SLS",
+   "tier": 2
+  },
+  {
+   "answer": "300SL",
+   "tier": 2
+  },
+  {
+   "answer": "Gullwing",
+   "tier": 2
+  },
+  {
+   "answer": "AMG GT",
+   "tier": 2
+  },
+  {
+   "answer": "CLA",
+   "tier": 2
+  },
+  {
+   "answer": "CLS",
+   "tier": 2
+  },
+  {
+   "answer": "GLA",
+   "tier": 2
+  },
+  {
+   "answer": "GLC",
+   "tier": 2
+  },
+  {
+   "answer": "GLE",
+   "tier": 2
+  },
+  {
+   "answer": "GLS",
+   "tier": 2
+  },
+  {
+   "answer": "Sprinter",
+   "tier": 2
+  },
+  {
+   "answer": "Vito",
+   "tier": 2
+  },
+  {
+   "answer": "Unimog",
+   "tier": 2
+  },
+  {
+   "answer": "Maybach",
+   "tier": 2
+  },
+  {
+   "answer": "190E",
+   "tier": 2
+  },
+  {
+   "answer": "W123",
+   "tier": 2
+  },
+  {
+   "answer": "Pagoda",
+   "tier": 2
+  },
+  {
+   "answer": "EQS",
+   "tier": 2
+  },
+  {
+   "answer": "Smart",
+   "tier": 2,
+   "aliases": [
+    "Smart ForTwo"
+   ]
+  },
+  {
+   "answer": "A4",
+   "tier": 2
+  },
+  {
+   "answer": "Audi A4",
+   "tier": 2
+  },
+  {
+   "answer": "A3",
+   "tier": 2
+  },
+  {
+   "answer": "A6",
+   "tier": 2
+  },
+  {
+   "answer": "A8",
+   "tier": 2
+  },
+  {
+   "answer": "A1",
+   "tier": 2
+  },
+  {
+   "answer": "A5",
+   "tier": 2
+  },
+  {
+   "answer": "A7",
+   "tier": 2
+  },
+  {
+   "answer": "Q5",
+   "tier": 2
+  },
+  {
+   "answer": "Q7",
+   "tier": 2
+  },
+  {
+   "answer": "Q3",
+   "tier": 2
+  },
+  {
+   "answer": "Q8",
+   "tier": 2
+  },
+  {
+   "answer": "TT",
+   "tier": 2
+  },
+  {
+   "answer": "R8",
+   "tier": 2
+  },
+  {
+   "answer": "RS6",
+   "tier": 2
+  },
+  {
+   "answer": "RS4",
+   "tier": 2
+  },
+  {
+   "answer": "S4",
+   "tier": 2
+  },
+  {
+   "answer": "Quattro",
+   "tier": 2,
+   "aliases": [
+    "Ur-Quattro"
+   ]
+  },
+  {
+   "answer": "e-tron",
+   "tier": 2
+  },
+  {
+   "answer": "100",
+   "tier": 2
+  },
+  {
+   "answer": "80",
+   "tier": 2
+  },
+  {
+   "answer": "2CV",
+   "tier": 3,
+   "aliases": [
+    "Citroen 2CV"
+   ]
+  },
+  {
+   "answer": "Deux Chevaux",
+   "tier": 3
+  },
+  {
+   "answer": "DS",
+   "tier": 3
+  },
+  {
+   "answer": "Citroen DS",
+   "tier": 3
+  },
+  {
+   "answer": "Goddess",
+   "tier": 3
+  },
+  {
+   "answer": "Traction Avant",
+   "tier": 3
+  },
+  {
+   "answer": "H Van",
+   "tier": 3
+  },
+  {
+   "answer": "Xsara",
+   "tier": 3
+  },
+  {
+   "answer": "Picasso",
+   "tier": 3
+  },
+  {
+   "answer": "C4",
+   "tier": 3
+  },
+  {
+   "answer": "C3",
+   "tier": 3
+  },
+  {
+   "answer": "Berlingo",
+   "tier": 3
+  },
+  {
+   "answer": "CX",
+   "tier": 3
+  },
+  {
+   "answer": "BX",
+   "tier": 3
+  },
+  {
+   "answer": "SM",
+   "tier": 3
+  },
+  {
+   "answer": "Mehari",
+   "tier": 3
+  },
+  {
+   "answer": "Saxo",
+   "tier": 3
+  },
+  {
+   "answer": "Peugeot 205",
+   "tier": 3,
+   "aliases": [
+    "205"
+   ]
+  },
+  {
+   "answer": "206",
+   "tier": 3
+  },
+  {
+   "answer": "207",
+   "tier": 3
+  },
+  {
+   "answer": "208",
+   "tier": 3
+  },
+  {
+   "answer": "306",
+   "tier": 3
+  },
+  {
+   "answer": "307",
+   "tier": 3
+  },
+  {
+   "answer": "405",
+   "tier": 3
+  },
+  {
+   "answer": "406",
+   "tier": 3
+  },
+  {
+   "answer": "407",
+   "tier": 3
+  },
+  {
+   "answer": "504",
+   "tier": 3
+  },
+  {
+   "answer": "505",
+   "tier": 3
+  },
+  {
+   "answer": "3008",
+   "tier": 3
+  },
+  {
+   "answer": "5008",
+   "tier": 3
+  },
+  {
+   "answer": "2008",
+   "tier": 3
+  },
+  {
+   "answer": "403",
+   "tier": 3
+  },
+  {
+   "answer": "203",
+   "tier": 3
+  },
+  {
+   "answer": "404",
+   "tier": 3
+  },
+  {
+   "answer": "Partner",
+   "tier": 3
+  },
+  {
+   "answer": "Boxer",
+   "tier": 3
+  },
+  {
+   "answer": "Renault Clio",
+   "tier": 3,
+   "aliases": [
+    "Clio"
+   ]
+  },
+  {
+   "answer": "Megane",
+   "tier": 3
+  },
+  {
+   "answer": "Laguna",
+   "tier": 3
+  },
+  {
+   "answer": "Twingo",
+   "tier": 3
+  },
+  {
+   "answer": "Kangoo",
+   "tier": 3
+  },
+  {
+   "answer": "Espace",
+   "tier": 3
+  },
+  {
+   "answer": "Scenic",
+   "tier": 3
+  },
+  {
+   "answer": "Captur",
+   "tier": 3
+  },
+  {
+   "answer": "Koleos",
+   "tier": 3
+  },
+  {
+   "answer": "Duster",
+   "tier": 3
+  },
+  {
+   "answer": "Zoe",
+   "tier": 3
+  },
+  {
+   "answer": "Alpine",
+   "tier": 3
+  },
+  {
+   "answer": "A110",
+   "tier": 3
+  },
+  {
+   "answer": "R5",
+   "tier": 3
+  },
+  {
+   "answer": "Renault 5",
+   "tier": 3,
+   "aliases": [
+    "Renault 4"
+   ]
+  },
+  {
+   "answer": "4L",
+   "tier": 3
+  },
+  {
+   "answer": "R4",
+   "tier": 3
+  },
+  {
+   "answer": "Dauphine",
+   "tier": 3
+  },
+  {
+   "answer": "Fuego",
+   "tier": 3
+  },
+  {
+   "answer": "Safrane",
+   "tier": 3
+  },
+  {
+   "answer": "Trafic",
+   "tier": 3
+  },
+  {
+   "answer": "Master",
+   "tier": 3
+  },
+  {
+   "answer": "Fiat 500",
+   "tier": 3,
+   "aliases": [
+    "500"
+   ]
+  },
+  {
+   "answer": "Cinquecento",
+   "tier": 3
+  },
+  {
+   "answer": "Panda",
+   "tier": 3
+  },
+  {
+   "answer": "Uno",
+   "tier": 3
+  },
+  {
+   "answer": "Punto",
+   "tier": 3
+  },
+  {
+   "answer": "Multipla",
+   "tier": 3
+  },
+  {
+   "answer": "Bravo",
+   "tier": 3
+  },
+  {
+   "answer": "Tipo",
+   "tier": 3
+  },
+  {
+   "answer": "124 Spider",
+   "tier": 3
+  },
+  {
+   "answer": "126",
+   "tier": 3
+  },
+  {
+   "answer": "127",
+   "tier": 3
+  },
+  {
+   "answer": "128",
+   "tier": 3
+  },
+  {
+   "answer": "Croma",
+   "tier": 3
+  },
+  {
+   "answer": "Ritmo",
+   "tier": 3
+  },
+  {
+   "answer": "Strada",
+   "tier": 3
+  },
+  {
+   "answer": "Topolino",
+   "tier": 3
+  },
+  {
+   "answer": "X1/9",
+   "tier": 3
+  },
+  {
+   "answer": "Doblo",
+   "tier": 3
+  },
+  {
+   "answer": "Ducato",
+   "tier": 3
+  },
+  {
+   "answer": "Volvo 240",
+   "tier": 3,
+   "aliases": [
+    "240"
+   ]
+  },
+  {
+   "answer": "740",
+   "tier": 3
+  },
+  {
+   "answer": "940",
+   "tier": 3
+  },
+  {
+   "answer": "850",
+   "tier": 3
+  },
+  {
+   "answer": "XC90",
+   "tier": 3
+  },
+  {
+   "answer": "XC60",
+   "tier": 3
+  },
+  {
+   "answer": "XC40",
+   "tier": 3
+  },
+  {
+   "answer": "V70",
+   "tier": 3
+  },
+  {
+   "answer": "V40",
+   "tier": 3
+  },
+  {
+   "answer": "V60",
+   "tier": 3
+  },
+  {
+   "answer": "V90",
+   "tier": 3
+  },
+  {
+   "answer": "S60",
+   "tier": 3
+  },
+  {
+   "answer": "S80",
+   "tier": 3
+  },
+  {
+   "answer": "S40",
+   "tier": 3
+  },
+  {
+   "answer": "Amazon",
+   "tier": 3
+  },
+  {
+   "answer": "P1800",
+   "tier": 3
+  },
+  {
+   "answer": "PV444",
+   "tier": 3
+  },
+  {
+   "answer": "144",
+   "tier": 3
+  },
+  {
+   "answer": "164",
+   "tier": 3
+  },
+  {
+   "answer": "EX30",
+   "tier": 3
+  },
+  {
+   "answer": "Saab 900",
+   "tier": 4,
+   "aliases": [
+    "900"
+   ]
+  },
+  {
+   "answer": "9-3",
+   "tier": 4
+  },
+  {
+   "answer": "9-5",
+   "tier": 4
+  },
+  {
+   "answer": "96",
+   "tier": 4
+  },
+  {
+   "answer": "99",
+   "tier": 4
+  },
+  {
+   "answer": "Sonett",
+   "tier": 4
+  },
+  {
+   "answer": "Saab 9000",
+   "tier": 4,
+   "aliases": [
+    "9000"
+   ]
+  },
+  {
+   "answer": "Skoda Octavia",
+   "tier": 3,
+   "aliases": [
+    "Octavia"
+   ]
+  },
+  {
+   "answer": "Superb",
+   "tier": 3
+  },
+  {
+   "answer": "Fabia",
+   "tier": 3
+  },
+  {
+   "answer": "Kodiaq",
+   "tier": 3
+  },
+  {
+   "answer": "Karoq",
+   "tier": 3
+  },
+  {
+   "answer": "Yeti",
+   "tier": 3
+  },
+  {
+   "answer": "Felicia",
+   "tier": 3
+  },
+  {
+   "answer": "Favorit",
+   "tier": 3
+  },
+  {
+   "answer": "Estelle",
+   "tier": 3
+  },
+  {
+   "answer": "Enyaq",
+   "tier": 3
+  },
+  {
+   "answer": "Scala",
+   "tier": 3
+  },
+  {
+   "answer": "Kamiq",
+   "tier": 3
+  },
+  {
+   "answer": "Trabant",
+   "tier": 4,
+   "aliases": [
+    "Trabi",
+    "Trabant 601"
+   ]
+  },
+  {
+   "answer": "Wartburg",
+   "tier": 4
+  },
+  {
+   "answer": "Lada",
+   "tier": 4,
+   "aliases": [
+    "Lada Niva",
+    "Niva"
+   ]
+  },
+  {
+   "answer": "Riva",
+   "tier": 4
+  },
+  {
+   "answer": "Zhiguli",
+   "tier": 4
+  },
+  {
+   "answer": "Samara",
+   "tier": 4
+  },
+  {
+   "answer": "Volga",
+   "tier": 4
+  },
+  {
+   "answer": "Moskvitch",
+   "tier": 4
+  },
+  {
+   "answer": "GAZ",
+   "tier": 4
+  },
+  {
+   "answer": "ZiL",
+   "tier": 4
+  },
+  {
+   "answer": "Zaporozhets",
+   "tier": 4
+  },
+  {
+   "answer": "Yugo",
+   "tier": 4
+  },
+  {
+   "answer": "Dacia",
+   "tier": 4,
+   "aliases": [
+    "Dacia Logan",
+    "Dacia Sandero",
+    "Sandero",
+    "Logan"
+   ]
+  },
+  {
+   "answer": "Polski Fiat",
+   "tier": 4
+  },
+  {
+   "answer": "Syrena",
+   "tier": 4
+  },
+  {
+   "answer": "Tatra",
+   "tier": 4,
+   "aliases": [
+    "Tatra 87"
+   ]
+  },
+  {
+   "answer": "Morris Minor",
+   "tier": 3
+  },
+  {
+   "answer": "Moggie",
+   "tier": 3
+  },
+  {
+   "answer": "Morris Oxford",
+   "tier": 3
+  },
+  {
+   "answer": "Austin Seven",
+   "tier": 3,
+   "aliases": [
+    "Austin Healey"
+   ]
+  },
+  {
+   "answer": "Sprite",
+   "tier": 3
+  },
+  {
+   "answer": "Frogeye",
+   "tier": 3
+  },
+  {
+   "answer": "Austin Allegro",
+   "tier": 3,
+   "aliases": [
+    "Allegro",
+    "Austin Maxi"
+   ]
+  },
+  {
+   "answer": "Maestro",
+   "tier": 3
+  },
+  {
+   "answer": "Montego",
+   "tier": 3
+  },
+  {
+   "answer": "Metro",
+   "tier": 3,
+   "aliases": [
+    "Mini Metro"
+   ]
+  },
+  {
+   "answer": "Austin Princess",
+   "tier": 3,
+   "aliases": [
+    "Princess"
+   ]
+  },
+  {
+   "answer": "Marina",
+   "tier": 3,
+   "aliases": [
+    "Morris Marina"
+   ]
+  },
+  {
+   "answer": "Triumph Spitfire",
+   "tier": 3,
+   "aliases": [
+    "Spitfire",
+    "Triumph Herald",
+    "Herald"
+   ]
+  },
+  {
+   "answer": "TR6",
+   "tier": 3
+  },
+  {
+   "answer": "TR7",
+   "tier": 3
+  },
+  {
+   "answer": "Stag",
+   "tier": 3
+  },
+  {
+   "answer": "Dolomite",
+   "tier": 3
+  },
+  {
+   "answer": "MGB",
+   "tier": 3
+  },
+  {
+   "answer": "MG Midget",
+   "tier": 3
+  },
+  {
+   "answer": "MG TC",
+   "tier": 3
+  },
+  {
+   "answer": "MGA",
+   "tier": 3
+  },
+  {
+   "answer": "MGF",
+   "tier": 3
+  },
+  {
+   "answer": "Sunbeam Tiger",
+   "tier": 3,
+   "aliases": [
+    "Alpine Sunbeam"
+   ]
+  },
+  {
+   "answer": "Hillman Imp",
+   "tier": 3,
+   "aliases": [
+    "Imp",
+    "Hillman Minx",
+    "Minx",
+    "Hillman Hunter",
+    "Hunter"
+   ]
+  },
+  {
+   "answer": "Rover P5",
+   "tier": 3,
+   "aliases": [
+    "Rover P6",
+    "Rover SD1",
+    "SD1"
+   ]
+  },
+  {
+   "answer": "Jensen Interceptor",
+   "tier": 3
+  },
+  {
+   "answer": "Lotus Elise",
+   "tier": 3,
+   "aliases": [
+    "Elise"
+   ]
+  },
+  {
+   "answer": "Esprit",
+   "tier": 3
+  },
+  {
+   "answer": "Lotus Seven",
+   "tier": 3
+  },
+  {
+   "answer": "Caterham 7",
+   "tier": 3
+  },
+  {
+   "answer": "Elan",
+   "tier": 3
+  },
+  {
+   "answer": "Europa",
+   "tier": 3
+  },
+  {
+   "answer": "Exige",
+   "tier": 3
+  },
+  {
+   "answer": "Evora",
+   "tier": 3
+  },
+  {
+   "answer": "Emira",
+   "tier": 3
+  },
+  {
+   "answer": "Reliant Robin",
+   "tier": 3,
+   "aliases": [
+    "Robin"
+   ]
+  },
+  {
+   "answer": "Bond Bug",
+   "tier": 3
+  },
+  {
+   "answer": "Ford Popular",
+   "tier": 3
+  },
+  {
+   "answer": "Leyland P76",
+   "tier": 4,
+   "aliases": [
+    "P76"
+   ]
+  },
+  {
+   "answer": "Valiant",
+   "tier": 4,
+   "aliases": [
+    "Chrysler Valiant",
+    "VH Valiant"
+   ]
+  },
+  {
+   "answer": "Centura",
+   "tier": 4
+  },
+  {
+   "answer": "Regal",
+   "tier": 4
+  },
+  {
+   "answer": "Datsun 1600",
+   "tier": 4,
+   "aliases": [
+    "Datsun 120Y",
+    "120Y",
+    "Datsun 180B",
+    "180B",
+    "Datsun 240Z"
+   ]
+  },
+  {
+   "answer": "Bolwell",
+   "tier": 4,
+   "aliases": [
+    "Bolwell Nagari",
+    "Nagari"
+   ]
+  },
+  {
+   "answer": "Elfin",
+   "tier": 4
+  },
+  {
+   "answer": "Purvis Eureka",
+   "tier": 4
+  },
+  {
+   "answer": "Goggomobil",
+   "tier": 4,
+   "aliases": [
+    "Goggomobil Dart"
+   ]
+  },
+  {
+   "answer": "Lightburn Zeta",
+   "tier": 4,
+   "aliases": [
+    "Zeta"
+   ]
+  },
+  {
+   "answer": "Tarrant",
+   "tier": 4
+  },
+  {
+   "answer": "Australian Six",
+   "tier": 4
+  },
+  {
+   "answer": "Hartnett",
+   "tier": 4
+  },
+  {
+   "answer": "Brabham",
+   "tier": 4
+  },
+  {
+   "answer": "Bugatti Veyron",
+   "tier": 3,
+   "aliases": [
+    "Veyron"
+   ]
+  },
+  {
+   "answer": "Chiron",
+   "tier": 3
+  },
+  {
+   "answer": "Type 35",
+   "tier": 3,
+   "aliases": [
+    "Type 57"
+   ]
+  },
+  {
+   "answer": "Royale",
+   "tier": 3
+  },
+  {
+   "answer": "Divo",
+   "tier": 3
+  },
+  {
+   "answer": "Bolide",
+   "tier": 3
+  },
+  {
+   "answer": "Atlantic",
+   "tier": 3
+  },
+  {
+   "answer": "McLaren F1",
+   "tier": 3
+  },
+  {
+   "answer": "F1",
+   "tier": 3
+  },
+  {
+   "answer": "P1",
+   "tier": 3
+  },
+  {
+   "answer": "720S",
+   "tier": 3
+  },
+  {
+   "answer": "570S",
+   "tier": 3
+  },
+  {
+   "answer": "Senna",
+   "tier": 3
+  },
+  {
+   "answer": "MP4-12C",
+   "tier": 3,
+   "aliases": [
+    "12C"
+   ]
+  },
+  {
+   "answer": "Artura",
+   "tier": 3
+  },
+  {
+   "answer": "750S",
+   "tier": 3
+  },
+  {
+   "answer": "Speedtail",
+   "tier": 3
+  },
+  {
+   "answer": "Elva",
+   "tier": 3
+  },
+  {
+   "answer": "Koenigsegg",
+   "tier": 4
+  },
+  {
+   "answer": "Agera",
+   "tier": 4
+  },
+  {
+   "answer": "Jesko",
+   "tier": 4
+  },
+  {
+   "answer": "Regera",
+   "tier": 4
+  },
+  {
+   "answer": "One:1",
+   "tier": 4
+  },
+  {
+   "answer": "CCX",
+   "tier": 4
+  },
+  {
+   "answer": "Gemera",
+   "tier": 4
+  },
+  {
+   "answer": "Pagani Zonda",
+   "tier": 4,
+   "aliases": [
+    "Zonda"
+   ]
+  },
+  {
+   "answer": "Huayra",
+   "tier": 4
+  },
+  {
+   "answer": "Utopia",
+   "tier": 4
+  },
+  {
+   "answer": "Hummer",
+   "tier": 2
+  },
+  {
+   "answer": "H1",
+   "tier": 2
+  },
+  {
+   "answer": "H2",
+   "tier": 2
+  },
+  {
+   "answer": "H3",
+   "tier": 2
+  },
+  {
+   "answer": "Humvee",
+   "tier": 2
+  },
+  {
+   "answer": "Hummer EV",
+   "tier": 2
+  },
+  {
+   "answer": "Messerschmitt KR200",
+   "tier": 3,
+   "aliases": [
+    "Messerschmitt bubble car",
+    "KR200"
+   ]
+  },
+  {
+   "answer": "Peel P50",
+   "tier": 3,
+   "aliases": [
+    "P50"
+   ]
+  },
+  {
+   "answer": "Heinkel Kabine",
+   "tier": 3
+  },
+  {
+   "answer": "Fuldamobil",
+   "tier": 3
+  },
+  {
+   "answer": "Goggomobil T300",
+   "tier": 3
+  },
+  {
+   "answer": "Amphicar",
+   "tier": 3
+  },
+  {
+   "answer": "Tucker 48",
+   "tier": 3,
+   "aliases": [
+    "Tucker Torpedo"
+   ]
+  },
+  {
+   "answer": "Cord 810",
+   "tier": 3
+  },
+  {
+   "answer": "Duesenberg Model J",
+   "tier": 3,
+   "aliases": [
+    "Duesenberg"
+   ]
+  },
+  {
+   "answer": "Auburn Speedster",
+   "tier": 3
+  },
+  {
+   "answer": "Stutz Bearcat",
+   "tier": 3
+  },
+  {
+   "answer": "Mercer Raceabout",
+   "tier": 3
+  },
+  {
+   "answer": "Hispano-Suiza H6",
+   "tier": 3
+  },
+  {
+   "answer": "Isotta Fraschini",
+   "tier": 3
+  },
+  {
+   "answer": "Pierce-Arrow",
+   "tier": 3
+  },
+  {
+   "answer": "Packard Twelve",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Steamer",
+   "tier": 3
+  },
+  {
+   "answer": "Oldsmobile Curved Dash",
+   "tier": 3
+  },
+  {
+   "answer": "Ford Quadricycle",
+   "tier": 3
+  },
+  {
+   "answer": "Benz Patent-Motorwagen",
+   "tier": 3,
+   "aliases": [
+    "Patent Motorwagen"
+   ]
+  },
+  {
+   "answer": "Daimler Reitwagen",
+   "tier": 3
+  },
+  {
+   "answer": "Cugnot fardier",
+   "tier": 3,
+   "aliases": [
+    "Fardier à vapeur"
+   ]
+  },
+  {
+   "answer": "AMC Pacer",
+   "tier": 3,
+   "aliases": [
+    "Pacer"
+   ]
+  },
+  {
+   "answer": "AMC Gremlin",
+   "tier": 3,
+   "aliases": [
+    "Gremlin"
+   ]
+  },
+  {
+   "answer": "Chevrolet Vega",
+   "tier": 3,
+   "aliases": [
+    "Vega"
+   ]
+  },
+  {
+   "answer": "Pontiac Aztek",
+   "tier": 3,
+   "aliases": [
+    "Aztek"
+   ]
+  },
+  {
+   "answer": "Pontiac Firebird",
+   "tier": 3,
+   "aliases": [
+    "Firebird",
+    "Trans Am"
+   ]
+  },
+  {
+   "answer": "Pontiac GTO",
+   "tier": 3,
+   "aliases": [
+    "GTO"
+   ]
+  },
+  {
+   "answer": "Oldsmobile Cutlass",
+   "tier": 3,
+   "aliases": [
+    "Cutlass"
+   ]
+  },
+  {
+   "answer": "Buick Riviera",
+   "tier": 3,
+   "aliases": [
+    "Riviera"
+   ]
+  },
+  {
+   "answer": "Studebaker Avanti",
+   "tier": 3,
+   "aliases": [
+    "Avanti"
+   ]
+  },
+  {
+   "answer": "Plymouth Barracuda",
+   "tier": 3,
+   "aliases": [
+    "Barracuda",
+    "Cuda"
+   ]
+  },
+  {
+   "answer": "Plymouth Road Runner",
+   "tier": 3,
+   "aliases": [
+    "Road Runner"
+   ]
+  },
+  {
+   "answer": "Plymouth Fury",
+   "tier": 3,
+   "aliases": [
+    "Fury"
+   ]
+  },
+  {
+   "answer": "Plymouth Superbird",
+   "tier": 3,
+   "aliases": [
+    "Superbird"
+   ]
+  },
+  {
+   "answer": "DeSoto",
+   "tier": 3
+  },
+  {
+   "answer": "Nash Metropolitan",
+   "tier": 3,
+   "aliases": [
+    "Metropolitan"
+   ]
+  },
+  {
+   "answer": "Kaiser Darrin",
+   "tier": 3
+  },
+  {
+   "answer": "Chrysler Airflow",
+   "tier": 3,
+   "aliases": [
+    "Airflow"
+   ]
+  },
+  {
+   "answer": "Chrysler PT Cruiser",
+   "tier": 3,
+   "aliases": [
+    "PT Cruiser"
+   ]
+  },
+  {
+   "answer": "Dodge Coronet",
+   "tier": 3
+  },
+  {
+   "answer": "Mercury Cougar",
+   "tier": 3,
+   "aliases": [
+    "Cougar"
+   ]
+  },
+  {
+   "answer": "Ford Torino",
+   "tier": 3,
+   "aliases": [
+    "Torino"
+   ]
+  },
+  {
+   "answer": "Shelby Cobra",
+   "tier": 3,
+   "aliases": [
+    "Cobra",
+    "AC Cobra"
+   ]
+  },
+  {
+   "answer": "Shelby GT500",
+   "tier": 3,
+   "aliases": [
+    "GT500"
+   ]
+  },
+  {
+   "answer": "Cugnot's fardier",
+   "aliases": [
+    "Cugnot"
+   ],
+   "tier": 6,
+   "lore": "Nicolas-Joseph Cugnot's steam wagon of 1769 was built to haul cannon. It is said to have hit a wall: the first motor accident."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Car",
+   "aliases": [
+    "Ute",
+    "Sedan",
+    "Hatchback",
+    "Hatch",
+    "SUV",
+    "4WD",
+    "Four wheel drive",
+    "Wagon",
+    "Station wagon",
+    "Convertible",
+    "Coupe",
+    "Van",
+    "Truck",
+    "Sports car",
+    "Limo",
+    "Limousine",
+    "Taxi"
+   ],
+   "reason": "A kind of car, not a model. Which one?"
+  },
+  {
+   "answer": "Toyota",
+   "aliases": [
+    "Holden",
+    "Ford",
+    "Mazda",
+    "Honda",
+    "Nissan",
+    "Mitsubishi",
+    "Hyundai",
+    "Kia",
+    "Subaru",
+    "Volkswagen",
+    "VW",
+    "BMW",
+    "Mercedes",
+    "Audi",
+    "Tesla",
+    "Ferrari",
+    "Porsche",
+    "Lamborghini",
+    "Jeep",
+    "Chevrolet",
+    "Chevy",
+    "Jaguar",
+    "Volvo",
+    "Peugeot",
+    "Renault",
+    "Fiat",
+    "Suzuki"
+   ],
+   "reason": "That is the maker. Which model?"
+  }
+ ],
+ "section": "Brands"
+}
