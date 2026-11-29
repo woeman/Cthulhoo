@@ -6,26 +6,26 @@ Rules: Any famous gold rush, by the place it happened or its usual name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (220 answers)
+## Accepted now (309 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (25)
 
-- California — California Gold Rush | Californian gold rush
+- California — California Gold Rush | Californian gold rush | Califonia | Calfornia | Californa | California gold rush 1849 | 1848
 - 49ers
 - Forty-Niners
 - Sutter's Mill
 - Gold Rush of 1849 — 1849
-- Victoria — Victorian gold rush
+- Victoria — Victorian gold rush | Ballaarat | Ballerat | 1851 | Sovereign Hill
 - Ballarat — Ballarat gold rush
 - Bendigo — Bendigo gold rush
 - Eureka — Eureka Stockade
-- Klondike — Klondike Gold Rush
+- Klondike — Klondike Gold Rush | Klondyke | Klondike gold rush 1896 | 1896 | 1897 | 1898 | Chilkoot Pass | Skagway
 - Yukon — Yukon Gold Rush
 - Dawson City
 - Bonanza Creek
-- Kalgoorlie — Kalgoorlie gold rush | Western Australian gold rush | WA gold rush
+- Kalgoorlie — Kalgoorlie gold rush | Western Australian gold rush | WA gold rush | Kalgoorli | Kalgorlie | Kalgoolie | Super Pit | 1893
 - Coolgardie
 - Golden Mile
 - Paddy Hannan
@@ -40,13 +40,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (144)
 
-- Witwatersrand — Witwatersrand Gold Rush
+- Witwatersrand — Witwatersrand Gold Rush | Witswatersrand | Witwatersrandt | South Africa | South African gold rush | 1886
 - Johannesburg
 - Joburg
 - Rand
 - Transvaal gold rush
 - Egoli
-- Otago — Otago Gold Rush | Central Otago
+- Otago — Otago Gold Rush | Central Otago | Otago goldfields | 1861
 - Gabriels Gully
 - Arrowtown
 - Dunstan
@@ -63,13 +63,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canoona
 - Croydon Queensland
 - Pikes Peak — Colorado Gold Rush | Pikes Peak Gold Rush | Pikes Peak or Bust | Cherry Creek | Denver
-- Black Hills — Black Hills Gold Rush | Deadwood | Dakota gold rush
+- Black Hills — Black Hills Gold Rush | Deadwood | Dakota gold rush | Homestake
 - Fraser Canyon — Fraser River | Fraser Canyon Gold Rush
 - Cariboo — Cariboo Gold Rush
 - Barkerville
 - British Columbia gold rush
 - Georgia — Georgia Gold Rush | Dahlonega | Carolina gold rush | Reed Gold Mine
-- Alaska
+- Alaska — Alaskan gold rush
 - Nome — Nome Gold Rush
 - Fairbanks
 - Juneau
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goldfield
 - Tonopah
 - Washoe
-- Australian gold rush — Australian gold rushes
+- Australian gold rush — Australian gold rushes | Australia | Aussie gold rush
 - Victorian goldfields — Goldfields
 - The diggings
 - Arltunga
@@ -236,6 +236,98 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Atlantic City Wyoming
 - Rogue River — Jacksonville
 - Bald Mountain
+
+### Tier 4: obscure (89)
+
+- New Zealand gold rush — NZ gold rush
+- Canadian gold rush — Canada
+- Madre de Dios
+- Mount Kare
+- Porgera
+- Wau — Bulolo | Edie Creek
+- Jebel Amer
+- Las Claritas
+- Kalimantan gold rush
+- Nevada City
+- Grass Valley
+- Placerville — Hangtown
+- Coloma
+- Mother Lode
+- Rich Bar
+- Weaverville
+- Jacksonville Oregon
+- Oregon gold rush
+- Arizona gold rush — Wickenburg
+- Lynx Creek
+- Randsburg
+- Holcomb Valley
+- Gold Hill
+- Central City — Gregory Gulch
+- Breckenridge
+- Fairplay
+- Telluride
+- Creede
+- Ouray
+- Silverton
+- Ruby — Iditarod
+- Cariboo Road
+- Rossland
+- Nelson BC
+- Yellowknife
+- Hollinger
+- Abitibi
+- Val-d'Or
+- Nova Scotia gold rush
+- Gwynfynydd
+- Leadhills — Wanlockhead
+- Croydon gold rush
+- Hodgkinson — Hodgkinson River
+- Etheridge
+- Ravenswood
+- Clermont
+- Cape River
+- Gilberton
+- Coen
+- Palmer goldfield
+- Lucknow
+- Braidwood
+- Majors Creek
+- Captains Flat
+- Mount McDonald
+- Tuena
+- Trunkey Creek
+- Rockley
+- Ironbarks — Stuart Town
+- Rheola
+- Wedderburn
+- Tarnagulla
+- Kingower
+- Bealiba
+- Smythesdale
+- Steiglitz
+- Anakie
+- Woods Point
+- Jamieson
+- Harrietville
+- Yackandandah
+- Wahgunyah
+- Eldorado Victoria
+- Crooked River
+- Dargo
+- Mount Wills
+- Bendoc
+- Nerrigundah
+- Mogo
+- Cromwell
+- Bannockburn
+- Kawarau
+- Cardrona
+- Arrow River
+- Shotover River
+- Waipu
+- Greymouth
+- Waiuta
+- Karangahake Gorge
 
 ### Tier 6: rare jackpots (2)
 

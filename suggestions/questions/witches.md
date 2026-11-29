@@ -6,34 +6,34 @@ Rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (181 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Wicked Witch of the West — Wicked Witch | Elphaba
-- Hermione Granger — Hermione
-- Glinda — Glinda the Good Witch | Good Witch of the North
-- Ursula
-- Sabrina — Sabrina Spellman | Sabrina the Teenage Witch
+- Wicked Witch of the West — Wicked Witch | Elphaba | Wicked witch of west | Elphaba Thropp
+- Hermione Granger — Hermione | Hermoine | Hermione Granger-Weasley | Hermoine Granger
+- Glinda — Glinda the Good Witch | Good Witch of the North | Galinda | Galinda Upland
+- Ursula — Ursula the sea witch | The Sea Witch
+- Sabrina — Sabrina Spellman | Sabrina the Teenage Witch | Sabrina Spelman
 
 ### Tier 2: common (38)
 
-- Baba Yaga
+- Baba Yaga — Baba Jaga
 - Morgan le Fay — Morgan le Fey | Morgana
-- Circe
+- Circe — Kirke
 - Medea
-- Hecate — Hekate
-- Maleficent
+- Hecate — Hekate | Hecat
+- Maleficent — Malificent | Maleficient
 - The White Witch — Jadis
 - Witch of Endor
-- The Sanderson Sisters — Winifred Sanderson | Sarah Sanderson | Mary Sanderson | Hocus Pocus
+- The Sanderson Sisters — Winifred Sanderson | Sarah Sanderson | Mary Sanderson | Hocus Pocus | Winnie Sanderson
 - Wanda Maximoff — Scarlet Witch | Wanda
 - Willow Rosenberg — Willow
 - Samantha Stephens — Samantha
 - Endora
-- Tabitha
+- Tabitha — Tabitha Stephens
 - Prue Halliwell
 - Piper Halliwell
 - Phoebe Halliwell
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Halliwells — Charmed
 - Mildred Hubble — The Worst Witch
 - Granny Weatherwax
-- Nanny Ogg
+- Nanny Ogg — Gytha Ogg
 - Magrat Garlick
 - Tiffany Aching
 - Minerva McGonagall — McGonagall | Professor McGonagall
@@ -95,6 +95,112 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grýla
 - Yuki-onna
 - Morrigan
+
+### Tier 4: obscure (103)
+
+- Agnes Nitt
+- Witch Hazel
+- Broom-Hilda
+- Witchiepoo
+- Aunt Clara
+- Hilda Spellman — Aunt Hilda
+- Zelda Spellman — Aunt Zelda
+- Bonnie Bennett
+- Freya Mikaelson
+- Davina Claire
+- Cordelia Goode
+- Fiona Goode
+- Madison Montgomery
+- Myrtle Snow
+- Misty Day
+- Zoe Benson
+- Queenie
+- Tara Maclay
+- Amy Madison
+- Jenny Calendar
+- Gillian Owens — Sally Owens | The Owens sisters
+- Ethel Hallow
+- Miss Cackle
+- Miss Hardbroom — Hardbroom
+- Maud Spellbody
+- Enid Nightshade
+- Professor Sprout — Pomona Sprout
+- Professor Trelawney — Sybill Trelawney
+- Dolores Umbridge — Umbridge
+- Rowena Ravenclaw
+- Helga Hufflepuff
+- Madame Pomfrey
+- Merope Gaunt
+- Queenie Goldstein
+- Tina Goldstein — Porpentina Goldstein
+- Amora — Amora the Enchantress
+- Zatanna
+- Madame Xanadu
+- Nimueh
+- Flemeth
+- Rita Repulsa
+- Wicked Queen — Evil Queen | The Queen | Grimhilde
+- Regina Mills
+- Zelena
+- Queen Narissa
+- Madame Medusa
+- Mombi
+- Hagatha
+- Duessa
+- Acrasia
+- Alcina
+- Armida
+- Kundry
+- Kikimora
+- Black Annis
+- Gentle Annie
+- Mother Holle — Frau Holle
+- Perchta
+- Hag of Beara — Cailleach
+- Jenny Greenteeth
+- Peg Powler
+- Nelly Longarms
+- Yama-uba
+- Witch of Wookey Hole
+- Mother Demdike — Elizabeth Southerns
+- Old Chattox — Anne Whittle
+- Jennet Device
+- Alizon Device
+- Janet Horne
+- Margaret Jones
+- Rebecca Nurse
+- Sarah Good
+- Sarah Osborne
+- Grace Sherwood
+- Lisbet Nypan
+- Anna Göldi
+- Walpurga Hausmannin
+- Merga Bien
+- Ursula Kemp
+- Elizabeth Sawyer
+- Mother Samuel — Alice Samuel
+- Joan Prentice
+- Helen Duncan
+- Dorothy Clutterbuck
+- Doreen Valiente
+- Sybil Leek
+- Starhawk
+- Laurie Cabot
+- Rosaleen Norton — The Witch of Kings Cross
+- Aradia
+- Freyja — Freya
+- Gullveig
+- Heiðr
+- Völva
+- Seiðkona
+- Witch of Wenham
+- Bridget Cleary
+- Biddy Early
+- Alice Kyteler — Dame Alice Kyteler
+- Petronella de Meath
+- Geillis Duncan
+- Euphame MacCalzean
+- Wicked Witch of the East
 
 ### Tier 6: rare jackpots (1)
 

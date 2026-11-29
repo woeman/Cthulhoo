@@ -6,28 +6,28 @@ Rules: Any football (soccer) club from a European country other than England, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (135 answers)
+## Accepted now (454 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Real Madrid — Real
-- Barcelona — Barca | FC Barcelona
-- Bayern Munich — Bayern | Bayern München | FC Bayern
-- Juventus — Juve
-- AC Milan — Milan
-- Paris Saint-Germain — PSG | Paris SG
+- Real Madrid — Real | Real Madrid CF | Los Blancos | Real Madird
+- Barcelona — Barca | FC Barcelona | Barcellona | Blaugrana | Barcalona | Barca FC
+- Bayern Munich — Bayern | Bayern München | FC Bayern | Bayern Muenchen | FC Bayern Munich | FC Bayern München | Bayern Munchin | Bayern Munique
+- Juventus — Juve | Juventus FC | Juventus Turin | La Vecchia Signora | Juventis
+- AC Milan — Milan | Milan AC | Rossoneri
+- Paris Saint-Germain — PSG | Paris SG | Paris St Germain | Paris
 
 ### Tier 2: common (30)
 
-- Inter Milan — Inter | Internazionale
-- Celtic
-- Rangers
-- Ajax
-- Borussia Dortmund — Dortmund | BVB
+- Inter Milan — Inter | Internazionale | Inter Milano | FC Internazionale | Internazionale Milano | Nerazzurri
+- Celtic — Celtic FC | Glasgow Celtic | The Bhoys | Celtic Glasgow
+- Rangers — Glasgow Rangers | Rangers FC | The Gers
+- Ajax — Ajax Amsterdam | AFC Ajax
+- Borussia Dortmund — Dortmund | BVB | Borussia Dortmund FC
 - Atlético Madrid — Atletico | Atleti
-- Benfica
+- Benfica — SL Benfica | Sport Lisboa e Benfica | Benfica Lisbon
 - Porto — FC Porto
 - Sporting — Sporting CP | Sporting Lisbon
 - Napoli
@@ -81,10 +81,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lokomotiv Moscow
 - Steaua Bucharest — FCSB
 - Ferencváros
-- Sparta Prague — Slavia Prague
+- Sparta Prague — Slavia Prague | Slavia Praha
 - Legia Warsaw
 - Red Bull Salzburg — Salzburg
-- Rapid Vienna — Austria Vienna
+- Rapid Vienna — Austria Vienna | Austria Wien
 - Basel
 - Young Boys
 - FC Zürich
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lens
 - Rennes
 
-### Tier 4: obscure (25)
+### Tier 4: obscure (344)
 
 - Union Berlin
 - Hertha Berlin — Hertha
@@ -155,6 +155,325 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - FC Sheriff — Sheriff Tiraspol
 - Ludogorets
 - Qarabağ
+- Rapid Bucharest — Rapid București
+- Dinamo Bucharest — Dinamo București
+- CFR Cluj
+- Universitatea Craiova
+- Viktoria Plzeň — Plzen
+- Baník Ostrava
+- Slovan Bratislava
+- Spartak Trnava
+- Wisła Kraków
+- Lech Poznań
+- Górnik Zabrze
+- Raków Częstochowa — Rakow
+- Ruch Chorzów
+- Widzew Łódź
+- Újpest
+- Honvéd — Budapest Honvéd
+- MTK Budapest
+- Videoton — Fehérvár
+- Debrecen
+- Sturm Graz
+- LASK
+- Wacker Innsbruck
+- Vojvodina
+- Olimpija Ljubljana
+- Maribor
+- Rijeka
+- Osijek
+- Željezničar
+- Sarajevo — FK Sarajevo
+- Zrinjski Mostar
+- Budućnost
+- Vardar — Vardar Skopje
+- Shkëndija
+- Partizani Tirana
+- Levski Sofia
+- CSKA Sofia
+- Botev Plovdiv
+- Lokomotiv Plovdiv
+- APOEL
+- Omonia — Omonia Nicosia
+- Anorthosis
+- AEL Limassol — Apollon Limassol
+- PAOK
+- Aris — Aris Thessaloniki
+- Asteras Tripolis
+- OFI Crete
+- Göztepe
+- Bursaspor
+- Başakşehir — Istanbul Basaksehir
+- Sivasspor
+- Kayserispor
+- Konyaspor
+- Antalyaspor
+- Dinamo Tbilisi
+- Torpedo Kutaisi
+- Pyunik
+- Ararat Yerevan
+- Neftçi — Neftchi Baku
+- Astana — FC Astana
+- Kairat
+- BATE Borisov — BATE
+- Dinamo Minsk
+- Dnipro
+- Metalist Kharkiv
+- Zorya Luhansk
+- Chornomorets Odesa — Chornomorets
+- Karpaty Lviv
+- Vorskla
+- Rubin Kazan
+- Krasnodar
+- Dynamo Moscow
+- Torpedo Moscow
+- Rostov
+- Zimbru Chișinău — Zimbru
+- Žalgiris
+- FK Ventspils
+- Skonto Riga
+- Riga FC
+- Flora Tallinn — Flora
+- Levadia Tallinn
+- KuPS
+- Inter Turku
+- FC Honka
+- Djurgården
+- Hammarby
+- Häcken — BK Häcken
+- Elfsborg
+- Helsingborg
+- Norrköping — IFK Norrköping
+- Brann
+- Viking — Viking Stavanger
+- Vålerenga
+- Lillestrøm
+- Tromsø
+- Strømsgodset
+- FC Midtjylland — Midtjylland
+- Aarhus — AGF
+- AaB — Aalborg
+- OB — Odense
+- Nordsjælland
+- Silkeborg
+- Randers
+- KR Reykjavík — KR
+- Valur
+- FH — Hafnarfjörður
+- Breiðablik
+- Víkingur — Vikingur Reykjavik
+- HB Tórshavn
+- KÍ Klaksvík
+- Cliftonville
+- Crusaders
+- Larne
+- Coleraine
+- Derry City
+- St Patrick's Athletic — St Pats
+- Dundalk
+- Cork City
+- Sligo Rovers
+- The New Saints — TNS
+- Bala Town
+- Connah's Quay Nomads
+- Newport County
+- Barry Town
+- Merthyr Town
+- Kilmarnock
+- Motherwell
+- St Mirren
+- St Johnstone
+- Ross County
+- Livingston
+- Partick Thistle
+- Queen's Park
+- Falkirk
+- Inverness Caledonian Thistle — Inverness CT
+- Raith Rovers
+- Dunfermline
+- Greenock Morton — Morton
+- Ayr United
+- Hamilton Academical
+- Airdrieonians
+- Clyde
+- Queen of the South
+- Stenhousemuir
+- Cowdenbeath
+- Forfar Athletic
+- Arbroath
+- Montrose
+- Elgin City
+- Brechin City
+- Peterhead
+- East Fife
+- Alloa Athletic
+- Stirling Albion
+- Albion Rovers
+- Berwick Rangers
+- Gretna
+- F91 Dudelange
+- Valletta FC
+- Hibernians FC
+- Hamrun Spartans
+- Lincoln Red Imps
+- Sant Julià
+- FC Santa Coloma
+- Tre Penne
+- Vaduz — FC Vaduz
+- Lorient
+- Montpellier
+- Toulouse
+- Strasbourg
+- Metz
+- Nancy
+- Auxerre
+- Sochaux
+- Guingamp
+- Caen
+- Bastia
+- Ajaccio
+- Reims — Stade de Reims
+- Brest — Stade Brestois
+- Angers
+- Troyes
+- Red Star FC — Red Star Paris
+- Paris FC
+- Nîmes
+- Grenoble
+- Valenciennes
+- Sedan
+- 1860 Munich — TSV 1860
+- Nuremberg — Nürnberg | FC Nürnberg
+- Kaiserslautern
+- Hannover 96 — Hannover
+- Fortuna Düsseldorf
+- Bochum — VfL Bochum
+- Hoffenheim
+- Augsburg
+- Darmstadt
+- Heidenheim
+- Paderborn
+- Karlsruhe — Karlsruher SC
+- Dynamo Dresden
+- Hansa Rostock
+- Arminia Bielefeld
+- Eintracht Braunschweig
+- MSV Duisburg
+- Energie Cottbus
+- Carl Zeiss Jena
+- 1. FC Magdeburg — Magdeburg
+- Alemannia Aachen
+- Rot-Weiss Essen
+- Holstein Kiel
+- Greuther Fürth
+- Jahn Regensburg
+- Sandhausen
+- Wehen Wiesbaden
+- Hellas Verona — Verona
+- Chievo
+- Empoli
+- Sassuolo
+- Lecce
+- Salernitana
+- Spezia
+- Palermo
+- Bari
+- Brescia
+- Venezia
+- Como
+- Monza
+- Cremonese
+- Frosinone
+- Pescara
+- Perugia
+- Ternana
+- Reggina
+- Catania
+- Livorno
+- Siena
+- Vicenza
+- Padova
+- Triestina
+- Pro Vercelli
+- Ascoli
+- Real Valladolid
+- Alavés
+- Levante
+- Elche
+- Cádiz
+- Granada
+- Almería
+- Leganés
+- Eibar
+- Huesca
+- Tenerife
+- Sporting Gijón
+- Real Oviedo
+- Racing Santander
+- Real Murcia
+- Hércules
+- Córdoba
+- Recreativo Huelva — Recreativo
+- Numancia
+- Mirandés
+- Burgos
+- Albacete
+- Xerez
+- Tarragona — Nàstic
+- Vitória Guimarães
+- Vitória Setúbal
+- Boavista
+- Belenenses
+- Marítimo
+- Nacional — CD Nacional
+- Rio Ave
+- Gil Vicente
+- Famalicão
+- Moreirense
+- Estoril
+- Arouca
+- Casa Pia
+- Académica
+- Estrela da Amadora
+- Farense
+- Portimonense
+- Chaves
+- Heerenveen
+- Groningen
+- NEC — NEC Nijmegen
+- Sparta Rotterdam
+- Willem II
+- Roda JC
+- NAC Breda
+- Heracles
+- Go Ahead Eagles
+- Fortuna Sittard
+- PEC Zwolle
+- Excelsior
+- ADO Den Haag
+- Cambuur
+- De Graafschap
+- FC Den Bosch
+- Mechelen — KV Mechelen
+- Royal Antwerp — Antwerp
+- Union Saint-Gilloise — Union SG
+- Cercle Brugge
+- Charleroi
+- Westerlo
+- Oostende
+- Beveren
+- Lokeren
+- Lierse
+- Zulte Waregem
+- St. Gallen
+- Lugano
+- Lausanne
+- Servette
+- Sion
+- Luzern — Lucerne
+- Thun
+- Winterthur
+- Neuchâtel Xamax — Xamax
 
 ### Tier 6: rare jackpots (1)
 

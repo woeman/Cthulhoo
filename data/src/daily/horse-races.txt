@@ -4,29 +4,29 @@ category: sport
 flavor: The race that stops a nation, and the punters who never stop. The deep has the form guide for every one.
 rules: Any famous horse race, flat, jumps or harness, from anywhere, by its name.
 ---
-1 Melbourne Cup | The Melbourne Cup | The Cup
-1 Kentucky Derby | The Kentucky Derby
-1 Grand National | The Grand National | Aintree Grand National
+1 Melbourne Cup | The Melbourne Cup | The Cup | Melb Cup | The race that stops a nation | Lexus Melbourne Cup
+1 Kentucky Derby | The Kentucky Derby | Run for the Roses
+1 Grand National | The Grand National | Aintree Grand National | The National | Randox Grand National
 1 Cox Plate | W. S. Cox Plate | WS Cox Plate
 1 Golden Slipper | Golden Slipper Stakes | The Slipper
 1 Caulfield Cup
 1 The Everest | Everest
-2 Epsom Derby | The Derby | Derby
-2+ Royal Ascot / Ascot | Ascot Gold Cup / Gold Cup
+2 Epsom Derby | The Derby | Derby | Derby Stakes | Epsom
+2+ Royal Ascot / Ascot / Gold Cup at Ascot | Ascot Gold Cup / Gold Cup
 2 Cheltenham Gold Cup | Cheltenham | Cheltenham Festival
-2 Prix de l'Arc de Triomphe | Arc | The Arc | Arc de Triomphe
+2 Prix de l'Arc de Triomphe | Arc | The Arc | Arc de Triomphe | Prix de l'Arc
 2 Preakness Stakes | Preakness
 2 Belmont Stakes | Belmont
 2~ Triple Crown :: A series of three races, not one. The deep lets it through the gate.
-2 Breeders' Cup | Breeders Cup
+2 Breeders' Cup | Breeders Cup | Breeders' Cup Classic
 2 Dubai World Cup
 2 Japan Cup
-2+ Hong Kong Cup | Hong Kong Vase | Hong Kong Mile | Hong Kong Sprint | Hong Kong International Races
+2+ Hong Kong Cup / HK Cup | Hong Kong Vase | Hong Kong Mile | Hong Kong Sprint | Hong Kong International Races
 2 Sydney Cup
-2 Doncaster Mile | The Doncaster
+2 Doncaster Mile | The Doncaster | Doncaster Handicap
 2 Stradbroke Handicap | The Stradbroke | Stradbroke
 2+ Australian Derby | Victoria Derby / VRC Derby / Derby Day
-2+ VRC Oaks / Oaks | Epsom Oaks / The Oaks
+2+ VRC Oaks / Oaks | Epsom Oaks / The Oaks / Oaks Stakes
 2 Queen Elizabeth Stakes
 2+ Caulfield Guineas | Golden Rose
 2 Blue Diamond Stakes | Blue Diamond
@@ -43,8 +43,8 @@ rules: Any famous horse race, flat, jumps or harness, from anywhere, by its name
 2 Hambletonian
 3+ Irish Derby | Irish Grand National
 3+ 2000 Guineas / Two Thousand Guineas | 1000 Guineas / One Thousand Guineas
-3 St Leger | St. Leger | St Leger Stakes
-3+ King George VI and Queen Elizabeth Stakes / King George | King George VI Chase
+3 St Leger | St. Leger | St Leger Stakes | Saint Leger | Doncaster St Leger
+3+ King George VI and Queen Elizabeth Stakes / King George / King George VI Stakes | King George VI Chase / King George Chase
 3 Champion Hurdle
 3+ Scottish Grand National | Welsh Grand National
 3 Prix du Jockey Club | French Derby
@@ -68,3 +68,5 @@ rules: Any famous horse race, flat, jumps or harness, from anywhere, by its name
 6 Chester Cup | Roodee :: Chester's Roodee course, by the city's Roman walls, has held races since 1539. It is said to be the oldest racecourse still in use.
 x Horse | Horse racing | Racing | Jockey | Trainer | Punt | Betting | Racecourse | Racetrack | Flemington | Randwick | Rosehill | Caulfield racecourse | Moonee Valley :: A racecourse or the sport, not a race. Which race?
 x Phar Lap | Makybe Diva | Winx | Black Caviar | Red Rum | Secretariat | Seabiscuit | Frankel :: A famous horse, not a race. Which race did it win?
+# Widened 29 Nov 2026
+4+ Coronation Cup | Eclipse Stakes / Coral-Eclipse | Juddmonte International / International Stakes | Sussex Stakes | Queen Anne Stakes | St James's Palace Stakes | Prince of Wales's Stakes | Coronation Stakes | Commonwealth Cup | Diamond Jubilee Stakes | King's Stand Stakes | Nunthorpe Stakes | July Cup | Champion Stakes | Queen Elizabeth II Stakes | Dewhurst Stakes | Middle Park Stakes | Cheveley Park Stakes | Haydock Sprint Cup / Sprint Cup | Ebor / Ebor Handicap | Cesarewitch | Cambridgeshire | Lincoln Handicap / The Lincoln | Stewards' Cup | Goodwood Cup | Glorious Goodwood | Royal Hunt Cup | Wokingham Stakes | Northumberland Plate | Ayr Gold Cup | Irish Oaks | Irish Champion Stakes | Irish 2000 Guineas | Irish St Leger | Galway Plate | Punchestown Gold Cup | Champion Chase / Queen Mother Champion Chase | Stayers' Hurdle | Ryanair Chase | Supreme Novices' Hurdle | Arkle Chase / Arkle | Triumph Hurdle | Foxhunter Chase | Hennessy Gold Cup / Ladbrokes Trophy | Betfred Bowl | Tingle Creek | Becher Chase | Topham Chase | Grand Steeple-Chase de Paris | Poule d'Essai des Poulains | Prix Jacques le Marois | Prix Morny | Prix de l'Abbaye | Grand Prix de Paris | Prix d'Amérique / Prix d'Amerique | Deutsches Derby / German Derby | Grosser Preis von Baden | Derby Italiano / Italian Derby | Gran Premio del Jockey Club | Gran Premio Nacional | Gran Premio Latinoamericano | Gran Premio Carlos Pellegrini | Gran Premio São Paulo | Clasico del Caribe | Hambletonian Stakes | Little Brown Jug | Kentucky Futurity | Meadowlands Pace | Elitloppet | Haskell Stakes / Haskell | Florida Derby | Santa Anita Derby | Arkansas Derby | Blue Grass Stakes | Wood Memorial | Kentucky Oaks | Belmont Derby | Jockey Club Gold Cup | Whitney Stakes | Woodward Stakes | Arlington Million | Hollywood Gold Cup | Pacific Classic | Dubai Sheema Classic | Dubai Turf | Al Quoz Sprint | Golden Shaheen | UAE Derby | Takarazuka Kinen | Tokyo Yushun / Japanese Derby | Satsuki Sho | Kikuka Sho | Yasuda Kinen | Mile Championship | Sprinters Stakes | Takamatsunomiya Kinen | Osaka Hai | February Stakes | Champions Cup | Queen Elizabeth II Cup | Hong Kong Derby | Hong Kong Gold Cup | Champions Mile | Chairman's Sprint Prize | Korea Cup | Kranji Mile | Golden Eagle | All-Star Mile | Kosciuszko | Rosehill Guineas | Randwick Guineas | ATC Derby | Victoria Oaks | Australian Oaks | Australian Guineas | Coolmore Stud Stakes | Manikato Stakes | Moir Stakes | Australian Cup | Futurity Stakes | Oakleigh Plate | C.F. Orr Stakes / CF Orr Stakes | Underwood Stakes | Turnbull Stakes | Caulfield Stakes | Memsie Stakes | Makybe Diva Stakes | Sir Rupert Clarke Stakes | Toorak Handicap | Moonee Valley Gold Cup | Mackinnon Stakes | Kennedy Mile | Kennedy Oaks | Emirates Stakes | Sandown Classic | Ballarat Cup | Bendigo Cup | Geelong Cup | Werribee Cup | Mornington Cup | Pakenham Cup | Warrnambool Cup / Grand Annual / Warrnambool Grand Annual | Great Eastern Steeplechase | Grand National Steeplechase | Grand National Hurdle | Chester Manifold | Spring Champion Stakes | Flight Stakes | Epsom Handicap | Metropolitan / The Metropolitan | Chipping Norton Stakes | George Ryder Stakes | Ranvet Stakes | Tancred Stakes | T J Smith Stakes / TJ Smith Stakes | Queen of the Turf | Coolmore Classic | Sapphire Stakes | Missile Stakes | Golden Gift | Kingsford Smith Cup | Doomben Cup | Doomben 10,000 | Queensland Derby | Queensland Oaks | J.J. Atkins / JJ Atkins | Magic Millions / Magic Millions Classic | Gold Coast Cup | Kalgoorlie Cup | Winterbottom Stakes | Kingston Town Classic | Karrakatta Plate | Goodwood Handicap | SA Derby / South Australian Derby | Oakbank | Townsville Cup | Cairns Amateurs | New Zealand Cup | Railway Handicap | Karaka Million | A G Hunter Cup / Hunter Cup | New Zealand Trotting Cup | Victoria Cup | Golden Nugget | Breeders Crown | Shergar Cup

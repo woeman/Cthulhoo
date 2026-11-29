@@ -6,7 +6,7 @@ Rules: A model, not just the maker: Corolla, Commodore, Model T. The make may be
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (833 answers)
+## Accepted now (928 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -145,7 +145,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Previa
 - Lancer — Mitsubishi Lancer
 - Evo
-- Lancer Evolution
+- Lancer Evolution — Lancer Evo
 - Pajero — Mitsubishi Pajero
 - Triton — Mitsubishi Triton
 - Outlander
@@ -160,7 +160,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eclipse
 - Express
 - L300
-- Delica
+- Delica — Mitsubishi Delica
 - Mirage
 - Navara — Nissan Navara
 - Patrol — Nissan Patrol | GU Patrol | GQ Patrol
@@ -364,12 +364,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mach 5 — Mach Five
 - Bluesmobile
 - Wagon Queen Family Truckster — Truckster
-- DeLorean — DMC-12
+- DeLorean — DMC-12 | DeLorean DMC-12
 - Range Rover
 - Defender — Land Rover Defender
 - Discovery
 - Freelander
-- Evoque
+- Evoque — Range Rover Evoque
 - Velar
 - Series I — Series IIa | Series III
 - Corvette — Chevrolet Corvette
@@ -394,9 +394,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Charger — Dodge Charger
 - Challenger
 - Viper
-- Ram — Dodge Ram
+- Ram — Dodge Ram | Ram 1500
 - Durango
-- Dart
+- Dart — Dodge Dart
 - Caravan — Grand Caravan
 - Avenger
 - Journey
@@ -497,7 +497,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 80
 - Hummer
 - H1
-- H2
+- H2 — Hummer H2
 - H3
 - Humvee
 - Hummer EV
@@ -638,7 +638,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scenic
 - Captur
 - Koleos
-- Duster
+- Duster — Dacia Duster
 - Zoe
 - Alpine
 - A110
@@ -691,8 +691,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 164
 - EX30
 - Skoda Octavia — Octavia
-- Superb
-- Fabia
+- Superb — Škoda Superb
+- Fabia — Škoda Fabia
 - Kodiaq
 - Karoq
 - Yeti
@@ -711,11 +711,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Austin Allegro — Allegro | Austin Maxi
 - Maestro
 - Montego
-- Metro — Mini Metro
+- Metro — Mini Metro | Austin Metro
 - Austin Princess — Princess
 - Marina — Morris Marina
 - Triumph Spitfire — Spitfire | Triumph Herald | Herald
-- TR6
+- TR6 — Triumph TR6
 - TR7
 - Stag
 - Dolomite
@@ -741,7 +741,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bond Bug
 - Ford Popular
 - Bugatti Veyron — Veyron
-- Chiron
+- Chiron — Bugatti Chiron
 - Type 35 — Type 57
 - Royale
 - Divo
@@ -804,7 +804,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shelby Cobra — Cobra | AC Cobra
 - Shelby GT500 — GT500
 
-### Tier 4: obscure (47)
+### Tier 4: obscure (142)
 
 - Saab 900 — 900
 - 9-3
@@ -816,7 +816,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trabant — Trabi | Trabant 601
 - Wartburg
 - Lada — Lada Niva | Niva
-- Riva
+- Riva — Lada Riva
 - Zhiguli
 - Samara
 - Volga
@@ -824,7 +824,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - GAZ
 - ZiL
 - Zaporozhets
-- Yugo
+- Yugo — Zastava Yugo
 - Dacia — Dacia Logan | Dacia Sandero | Sandero | Logan
 - Polski Fiat
 - Syrena
@@ -851,8 +851,103 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - CCX
 - Gemera
 - Pagani Zonda — Zonda
-- Huayra
+- Huayra — Pagani Huayra
 - Utopia
+- bZ4X
+- HZ
+- Sandman
+- Apollo
+- Piazza
+- Trax
+- Equinox
+- Escape
+- 121
+- Cosmo
+- CR-X
+- ZR-V
+- Murano
+- Titan
+- Eclipse Cross
+- Starwagon
+- Pony
+- SVX
+- M1
+- 918 Spyder
+- 812 Superfast
+- Volvo Amazon
+- 244
+- Alpine A110
+- Nuova 500
+- Giulia
+- Giulietta
+- Alfa Spider — Duetto
+- Stelvio
+- 147
+- Brera
+- Alfasud
+- GTV
+- 156
+- Tonale
+- Eletre
+- Range Rover Sport
+- Austin A40
+- Austin 1800 — Landcrab
+- Triumph Stag
+- MG ZS
+- Vauxhall Viva
+- Vauxhall Cavalier
+- Vauxhall Corsa
+- Lotus Cortina
+- Sinclair C5
+- Lexus LS400 — LS400
+- Lexus RX
+- Lexus IS
+- LFA — Lexus LFA
+- Suzuki Sierra
+- Daihatsu Charade — Charade
+- Daihatsu Feroza
+- Daihatsu Copen
+- Isuzu D-Max — D-Max
+- Isuzu MU-X
+- Toyota 2000GT — 2000GT
+- Honda Beat
+- Suzuki Cappuccino
+- Autozam AZ-1
+- BYD Atto 3 — Atto 3
+- BYD Seal
+- BYD Shark
+- BYD Dolphin
+- MG4
+- GWM Ute — Cannon
+- Haval H6 — Haval
+- Polestar 2
+- Rivian R1T — R1T
+- Lucid Air
+- Bugatti Type 35
+- Maserati Ghibli — Ghibli
+- Maserati Quattroporte — Quattroporte
+- Maserati MC20
+- Lancia Stratos — Stratos
+- Lancia Delta — Delta Integrale
+- Seat Ibiza — Ibiza
+- Seat Leon
+- Opel Kadett — Kadett
+- Opel Corsa
+- Opel Manta — Manta
+- Saab 9-3
+- Saab 99
+- Citroën C5
+- Tata Nano — Nano
+- Hindustan Ambassador — Ambassador
+- Mahindra Scorpio — Scorpio
+- Maruti 800
+- Proton Saga — Saga
+- Perodua Myvi — Myvi
+- Valiant Charger
+- Chrysler 300
+- Lincoln Navigator
+- Holden Ute — Commodore Ute
+- Falcon Ute — Ford Falcon Ute
 
 ### Tier 6: rare jackpots (1)
 

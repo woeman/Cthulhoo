@@ -4,13 +4,13 @@ category: geography
 flavor: Neon, temples and bullet trains along a restless coast. The deep feels every tremor under these islands.
 rules: Any city in Japan, by its English or Japanese name.
 ---
-1 Tokyo | Tōkyō | Edo
-1 Kyoto | Kyōto
-1 Osaka | Ōsaka
+1 Tokyo | Tōkyō | Edo | Tokio | Tokoyo
+1 Kyoto | Kyōto | Kioto | Kyouto
+1 Osaka | Ōsaka | Oosaka
 1 Hiroshima
 2 Nagasaki
 2 Yokohama
-2 Sapporo
+2 Sapporo | Saporo
 2 Kobe | Kōbe
 2 Nagoya
 2 Nara
@@ -49,3 +49,5 @@ rules: Any city in Japan, by its English or Japanese name.
 6 Hashima | Gunkanjima | Battleship Island :: An island once packed with coal miners, the most crowded place on Earth in 1959. Abandoned in 1974, its concrete husk still stands off Nagasaki.
 x Japan | Honshu | Hokkaido | Kyushu | Shikoku | Mount Fuji | Fuji :: An island or mountain, not a city.
 x Seoul | Busan | Beijing | Shanghai | Taipei | Bangkok :: A fine city, but not in Japan.
+# Widened 29 Nov 2026
+4+ Tsukuba | Kashiwa | Matsudo | Ichikawa | Urayasu | Machida | Tachikawa | Musashino | Mitaka | Chofu | Fuchu | Kokubunji | Sagamihara | Fujisawa | Chigasaki | Hiratsuka | Odawara | Numazu | Fujinomiya | Gotemba | Takaoka | Ogaki | Toyohashi | Ichinomiya | Kasugai | Matsusaka | Hikone | Shirahama | Maizuru | Akashi | Takarazuka | Ashiya | Toyonaka | Suita | Takatsuki | Hirakata | Higashiosaka | Kishiwada | Izumisano | Izumo | Onomichi | Hatsukaichi | Iwakuni | Hagi | Ube | Naruto | Imabari | Uwajima | Kokura | Moji | Kurume | Karatsu | Arita | Imari | Shimabara | Nobeoka | Kirishima | Ibusuki | Nago | Ishigaki | Miyako / Miyakojima | Kitami | Abashiri | Wakkanai | Muroran | Tomakomai | Chitose | Hirosaki | Hachinohe | Hanamaki | Ichinoseki | Tsuruoka | Sakata | Ishinomaki | Kesennuma | Aizuwakamatsu / Aizu | Nagaoka | Joetsu | Wajima | Nanao | Hida-Takayama | Gujo | Inuyama | Seki | Tajimi | Toba | Nachikatsuura | Tanabe | Koshigaya | Kawagoe | Tokorozawa | Omiya | Urawa | Kumagaya | Chichibu | Kiryu | Ashikaga | Tochigi | Oyama | Hitachi | Kisarazu | Choshi | Zushi | Miura | Ebina | Yamato | Atsugi | Hadano | Oiso | Yugawara | Shimoda | Fujiyoshida | Tsuwano | Kotohira | Kakegawa | Yaizu | Iwata | Kariya | Anjo | Handa | Tokoname | Gamagori | Seto | Komaki | Ena | Nakatsugawa | Suwa | Ueda | Iida | Azumino | Tsubame | Sanjo | Shibata | Murakami | Uozu | Himi | Tonami | Komatsu | Kaga | Sabae | Tsuruga | Obama | Kameoka | Fukuchiyama | Toyooka | Sumoto | Minoh | Yao | Tondabayashi | Kashihara | Ikoma | Tenri | Sakurai
