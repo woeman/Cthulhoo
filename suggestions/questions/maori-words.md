@@ -6,69 +6,119 @@ Rules: Any word from te reo Māori that is used in everyday New Zealand English,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (319 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Kia ora
-- Haka
+- Kia ora — Kia Ora koe
+- Haka — Ka mate | Ka Mate haka | Kapa o Pango
 - Kiwi
 - Aotearoa
 - Hāngī
-- Whānau
+- Whānau — Fanau
 
-### Tier 2: common (30)
+### Tier 2: common (80)
 
-- Kai
+- Kai — Kai time
 - Marae
 - Pākehā
-- Mana
+- Mana — Mana motuhake
 - Tapu
 - Koha
-- Aroha
-- Waka
+- Aroha — Arohanui
+- Waka — Waka ama | Waka taua | Waka hourua
 - Wairua
-- Whare
+- Whare — Whare kai
 - Puku
 - Ka pai
 - Kia kaha
-- Haere mai — Haere rā
-- Mōrena
-- Tēnā koe — Tēnā koutou
+- Haere mai — Haere rā | Haere atu | Haere
+- Mōrena — Ata mārie
+- Tēnā koe — Tēnā koutou | Tēnā kōrua | Tēnā tātou
 - Tangi — Tangihanga
-- Hui
+- Hui — Hui-hui
 - Iwi
 - Hapū
-- Tamariki
+- Tamariki — Tamaiti
 - Mokopuna
-- Kaumātua
-- Tikanga
+- Kaumātua — Kuia | Koro | Koroua
+- Tikanga — Tikanga Māori
 - Kaitiaki — Kaitiakitanga
-- Manaakitanga
+- Manaakitanga — Manaaki
 - Whakapapa
 - Whenua
 - Moana
 - Maunga
+- Te reo — Te reo Māori | Reo
+- Te Ao Māori
+- Tangata Tiriti
+- Te Tiriti — Te Tiriti o Waitangi | Tiriti
+- Waitangi
+- Pēpi
+- Mātua — Whaea
+- Māmā — Pāpā | Papatūānuku
+- Nan — Nana
+- Tuakana — Teina
+- Tāne — Tāne Mahuta
+- Wāhine — Wahine toa
+- Hoa — E hoa | Hoa aroha
+- Kei te pēhea koe
+- Kei te pai — Kei te pai ahau
+- Pōkarekare Ana
+- E noho rā
+- Ka kite — Ka kite anō | Kia pai tō rā
+- Nau mai — Nau mai haere mai
+- Mauri ora — Mauri
+- Tēnā rawa atu koe
+- Ngā mihi nui — Ngā mihi mahana
+- Mihi — Mihimihi
+- Pepeha
+- Kia tūpato
+- Āe — Kāo
+- Tino pai — Tino rangatiratanga
+- Rawe — Ka rawe | Mīharo
+- Kōhanga
+- Kura — Kura kaupapa | Kura Kaupapa Māori
+- Whare kura
+- Whare wānanga
+- Ākonga
+- Kaiako
+- Pukapuka
+- Rorohiko
+- Wharepaku
+- Pōrangi
+- Hōhā
+- Taihoa
+- Kia tere
+- Kōtiro
+- Kai moana
+- Rourou
+- Kete
+- Kākahu
+- Korowai
+- Piupiu
+- Pari
+- Tīpare
 
-### Tier 3: known to fans (44)
+### Tier 3: known to fans (219)
 
-- Awa
-- Roto
+- Awa — Te Awa
+- Roto — Rotorua
 - Puke
-- Kūmara
-- Pāua
+- Kūmara — Kumera | Kumura
+- Pāua — Paua shell
 - Kina
 - Pipi — Pipis
 - Tuatua
-- Tuna
-- Kererū
-- Tūī
-- Kea
+- Tuna — Tuna heke
+- Kererū — Kūkupa
+- Tūī — Tuis
+- Kea — Keas
 - Kākāpō
 - Kākā
-- Pūkeko
+- Pūkeko — Pukekoes
 - Weka
 - Moa
 - Takahē
@@ -80,36 +130,211 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kōwhai
 - Mānuka
 - Harakeke — Flax
-- Ponga
+- Ponga — Punga
 - Pounamu — Greenstone
-- Moko — Tā moko | Moko kauae
+- Moko — Tā moko | Moko kauae | Mataora
 - Poi
-- Taonga
+- Taonga — Taonga tuku iho
 - Tiki — Hei-tiki
-- Mere
+- Mere — Mere pounamu
 - Taiaha
 - Pā
-- Wharenui
+- Wharenui — Whare tupuna
 - Karakia
-- Waiata
+- Waiata — Waiata ā-ringa
 - Pōwhiri
 - Hongi
 - Kapa haka
 - Rangatira
 - Ariki
 - Tohunga
+- Mōkihi
+- Wero
+- Karanga — Kaikaranga
+- Whaikōrero
+- Paepae
+- Tūrangawaewae
+- Ahi kā
+- Utu
+- Muru
+- Rāhui
+- Noa
+- Tohu
+- Mātauranga
+- Kaupapa Māori
+- Whanaungatanga
+- Kotahitanga
+- Rangatiratanga
+- Wairuatanga
+- Aroha ki te tangata
+- Whakamā
+- Whakataukī
+- Whakairo
+- Raranga
+- Tukutuku
+- Kōwhaiwhai
+- Tāniko
+- Pūtōrino
+- Kōauau
+- Taonga pūoro
+- Pūkaea
+- Pūtātara
+- Kōtuku
+- Kārearea
+- Ruru
+- Pīwakawaka
+- Korimako
+- Hihi
+- Kōkako
+- Tīeke
+- Toroa
+- Kororā
+- Hoiho
+- Tawaki
+- Kahu
+- Pūteketeke
+- Tauhou
+- Riroriro
+- Pīpīwharauroa
+- Pūtangitangi
+- Pāteke
+- Whio
+- Kakī
+- Kuaka
+- Tara
+- Tōrea
+- Pīhoihoi
+- Kōparapara
+- Huia
+- Hōkioi
+- Kiwi pukupuku — Rowi | Tokoeka | Roroa
+- Kekeno
+- Rāpoka
+- Tohorā
+- Aihe
+- Pakake
+- Pekapeka
+- Wētā — Wetapunga
+- Ngāokeoke
+- Pūpūrangi
+- Kōura
+- Kōaro
+- Īnanga
+- Kahawai
+- Tāmure
+- Hāpuku — Hapuka
+- Moki
+- Pātiki
+- Mangō
+- Kanae
+- Kōkopu
+- Tuangi
+- Kūtai
+- Pūpū
+- Tio
+- Toheroa
+- Kahikatea
+- Mataī
+- Miro
+- Tānekaha
+- Kawakawa
+- Kānuka
+- Rātā
+- Kōhūhū
+- Pūriri
+- Karaka
+- Tītoki
+- Taraire
+- Tawa
+- Kohekohe
+- Hīnau
+- Māhoe
+- Horoeka
+- Tī kōuka — Tī
+- Nīkau
+- Mamaku
+- Wheki
+- Kiekie
+- Raupō
+- Toetoe
+- Pīngao
+- Kūmarahou
+- Rengarenga
+- Kōwhai ngutu-kākā
+- Pikopiko
+- Kamokamo
+- Taewa
+- Kānga — Kanga pirau | Kānga kōpiro
+- Parāoa parai
+- Tītī
+- Boil-up
+- Umu
+- Kōhatu
+- Te Rā — Rā
+- Marama — Te Marama
+- Whetū
+- Rangi — Ranginui
+- Tāwhirimātea
+- Tūmatauenga — Tū
+- Rongo — Rongomātāne
+- Haumia — Haumia-tiketike
+- Rūaumoko
+- Māui — Māui-tikitiki-a-Taranga
+- Hine-nui-te-pō
+- Hinemoa
+- Kupe
+- Hawaiki — Hawaiiki
+- Te Ika-a-Māui
+- Te Waipounamu
+- Rakiura
+- Tāmaki Makaurau — Tāmaki
+- Te Whanganui-a-Tara
+- Ōtautahi
+- Ōtepoti
+- Kirikiriroa
+- Te Papa — Te Papa Tongarewa
+- Aoraki
+- Tongariro
+- Ruapehu
+- Ngāuruhoe
+- Taupō
+- Waikato
+- Whanganui
+- Wai — Waimakariri | Waitematā
+- Mihi whakatau
+- Whakatau
+- Hura kōhatu
+- Kawe mate
+- Tūpāpaku
+- Kawa
+- Mahi tahi
+- Tangata
+- Takatāpui
+- Rangatahi
+- Pakeke
+- Tipuna — Tupuna
+- Atua
+- Patupaiarehe — Patupairehe
+- Ponaturi
+- Tipua
+- Ngeri
+- Peruperu
+- Haka taparahi
+- Jandals — Togs | Chilly bin | Bach | Crib | Dairy | Tramping | Sweet as | Chur | Yeah nah | Hokey pokey | Pavlova | L&P | Buzzy Bee
+- All Blacks — Black Ferns | Silver Ferns | Kiwis league | Tall Blacks
+- Aloha — Mahalo | Ohana | Talofa | Malo e lelei | Bula | Kia orana
 
 ### Tier 4: obscure (13)
 
 - Taniwha
 - Pūrākau
 - Hīkoi
-- Mahi
-- Ako
-- Kōrero
+- Mahi — Mahi kai
+- Ako — Ako Aotearoa
+- Kōrero — Kōrerorero
 - Ngā mihi
 - Puha
-- Rewena — Rēwena bread
+- Rewena — Rēwena bread | Rewena paraoa | Paraoa
 - Tangata whenua
 - Kaupapa
 - Wānanga
@@ -117,7 +342,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 6: rare jackpots (1)
 
-- Matariki
+- Matariki — Puanga
 
 ## Refused on purpose (1)
 

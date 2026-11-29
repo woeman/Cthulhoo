@@ -6,109 +6,275 @@ Rules: Any buzzword or stock phrase from offices and business-speak, in a few wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (106 answers)
+## Accepted now (306 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Synergy — Synergies
-- Circle back — Circling back
-- Touch base
-- Think outside the box — Outside the box
-- Low-hanging fruit
-- Win-win
+- Synergy — Synergies | Synergise | Synergize | Synergistic
+- Circle back — Circling back | Let's circle back
+- Touch base — Touching base
+- Think outside the box — Outside the box | Thinking outside the box
+- Low-hanging fruit — Low hanging fruits
+- Win-win — Win-win situation
 
 ### Tier 2: common (28)
 
-- Deep dive
-- Take it offline — Offline
-- Move the needle
-- Paradigm shift — Paradigm
-- Leverage
-- Bandwidth
-- Going forward — Moving forward
-- At the end of the day
+- Deep dive — Deep diving
+- Take it offline — Offline | Take this offline | Let's take this offline
+- Move the needle — Moving the needle
+- Paradigm shift — Paradigm | Shift the paradigm
+- Leverage — Leveraging | Leveraged
+- Bandwidth — Don't have the bandwidth | No bandwidth
+- Going forward — Moving forward | Moving forwards | Go-forward
+- At the end of the day — End of the day
 - Blue-sky thinking — Blue sky
-- Drill down
-- Reach out — Reaching out
-- Ping — Ping me
-- Loop in — Keep me in the loop | In the loop
-- On the same page
+- Drill down — Drilling down
+- Reach out — Reaching out | Reached out
+- Ping — Ping me | Pinging
+- Loop in — Keep me in the loop | In the loop | Looping in | Loop me in | Cc | Bcc | Cc'd
+- On the same page — Same page | Get on the same page
 - Run it up the flagpole
-- Boil the ocean
-- Pivot
-- Disrupt — Disruptor | Disruption
-- Value add — Added value
-- Best practice
-- Core competency — Core competencies
-- Key takeaway — Takeaways
-- Action item — Action items | Actionable
+- Boil the ocean — Boiling the ocean
+- Pivot — Pivoting
+- Disrupt — Disruptor | Disruption | Disruptive | Disruptive innovation
+- Value add — Added value | Value-added
+- Best practice — Best practices
+- Core competency — Core competencies | Core competence
+- Key takeaway — Takeaways | Key takeaways | Takeaway
+- Action item — Action items | Actionable | Action points | Action point | Actioned | Action it
 - Deliverables — Deliverable
-- Stakeholders — Stakeholder
-- Buy-in
+- Stakeholders — Stakeholder | Stakeholder management | Key stakeholders
+- Buy-in — Get buy-in
 - Bottom line
-- Ballpark — Ballpark figure
+- Ballpark — Ballpark figure | In the ballpark
 
-### Tier 3: known to fans (48)
+### Tier 3: known to fans (214)
 
 - Quick win — Quick wins
 - Game changer
-- Wheelhouse
-- Hard stop
-- Helicopter view — 30,000-foot view
-- Big picture
-- Granular
-- Holistic
-- Scalable — Scale
-- Streamline
-- Empower — Empowerment
+- Wheelhouse — In my wheelhouse
+- Hard stop — I have a hard stop
+- Helicopter view — 30,000-foot view | 10,000 foot view | 50,000 foot view | High level | At a high level
+- Big picture — Big-picture thinking
+- Granular — Granularity
+- Holistic — Holistically
+- Scalable — Scale | Scalability | At scale | Scale up
+- Streamline — Streamlining
+- Empower — Empowerment | Empowered
 - Ideate — Ideation
-- Learnings
+- Learnings — Lessons learned | Lessons learnt
 - Onboarding — Onboard
 - Offboarding
 - Headcount
-- Right-sizing
+- Right-sizing — Right-size
 - Downsizing
 - Restructure — Restructuring
 - Sunset — Sunsetting
 - Pain point — Pain points
 - Elevator pitch
 - Thought leader — Thought leadership
-- Value proposition
+- Value proposition — Value prop | USP | Unique selling point | Unique selling proposition
 - Mission-critical
-- Ducks in a row
+- Ducks in a row — Get our ducks in a row
 - Herding cats
 - Moving the goalposts
-- Run the numbers
+- Run the numbers — Crunch the numbers
 - Push the envelope
 - Hit the ground running
-- Peel the onion
-- Drink the Kool-Aid
-- Eat your own dog food — Dogfooding
+- Peel the onion — Peel back the onion | Peel back the layers
+- Drink the Kool-Aid — Drank the Kool-Aid | Kool-Aid
+- Eat your own dog food — Dogfooding | Eating our own dog food
 - Secret sauce
 - Skin in the game
 - Table this
-- Put a pin in it
+- Put a pin in it — Pin it | Park that | Car park it
 - Park it — Parking lot
-- Let's unpack that — Unpack
-- Per my last email
-- Hope this email finds you well
-- Quick question
+- Let's unpack that — Unpack | Unpack that
+- Per my last email — As per my last email | As per my previous email
+- Hope this email finds you well — I hope this finds you well | Hope you're well
+- Quick question — Quick one
 - Quick chat
 - Quick sync
 - Sync up — Sync
 - Workshop it — Workshop
 - Bake it in — Baked in
+- Move the goalposts — Shifting the goalposts
+- Open the kimono
+- Punch a puppy
+- Price point
+- Ecosystem play
+- Wins — Small wins
+- Lean in — Leaning in
+- Lean
+- Lean startup
+- Agile methodology — Agile working
+- Hustle culture
+- Grind
+- Rise and grind
+- Hustle and grind
+- Crush it — Crushing it
+- Killing it
+- Rockstar — Ninja | Guru | Wizard | Evangelist
+- 10x — 10x engineer | 10x developer
+- Fail fast — Fail fast fail often | Fail forward
+- Move fast and break things
+- Minimum viable product — MVP
+- Product-market fit
+- Go to market — GTM
+- Time to market
+- Blue ocean — Blue ocean strategy | Red ocean
+- First-mover advantage — First mover
+- Land and expand
+- Upsell — Upselling | Cross-sell | Cross-selling
+- Funnel — Sales funnel | Top of funnel | Bottom of funnel
+- Pipeline — In the pipeline
+- Conversion — Conversion rate
+- Churn — Churn rate
+- KPI — KPIs | Key performance indicators | Key performance indicator
+- OKR — OKRs | Objectives and key results
+- ROI — Return on investment
+- SMART goals — SMART
+- SWOT — SWOT analysis
+- Benchmarking — Benchmark
+- Best-in-class — World-class
+- Industry-leading — Market-leading | Market leader
+- Robust — Robust solution
+- Seamless — Seamlessly
+- End-to-end
+- Turnkey — Turnkey solution
+- Plug and play
+- Out of the box
+- Solution — Solutions | Solutioning | Solutionise
+- Use case — Use cases
+- Learnings and insights — Insights | Actionable insights
+- Alignment — Aligned | Let's align | Alignment meeting
+- Cadence — Regular cadence
+- Bandwidth issue
+- Capacity
+- Resource — Resourcing | Under-resourced
+- Upskill — Upskilling | Reskilling
+- Talent — Talent acquisition | Human capital
+- Culture fit — Cultural fit
+- Work-life balance
+- Quiet quitting — Quiet firing
+- Bare minimum Monday
+- Hybrid working — Hybrid
+- WFH — Working from home | Work from home
+- Return to office — RTO
+- Hot-desking — Hot desk
+- Circle the wagons
+- Close of play — COB | Close of business | EOD | End of day | EOP
+- By end of week — EOW
+- ASAP — As soon as possible
+- FYI — For your information
+- FYA
+- TL;DR
+- Net-net
+- Long story short
+- Double-click on that — Double click
+- Lean into — Lean into it
+- Level set
+- Socialise — Socialize | Socialise it
+- Swim lane — Swimlanes | Stay in your lane
+- Silo — Silos | Siloed | Break down silos
+- Joined-up thinking — Joined up
+- Cross-functional
+- Matrix — Matrix management
+- Ladder up — Ladders up
+- Tee up — Teed up
+- Tee it up
+- Punt — Punt it | Kick the can | Kick the can down the road
+- Low-hanging
+- Moving parts — Lots of moving parts
+- Heavy lifting — Do the heavy lifting
+- Open door policy — My door is always open
+- Run with it — Run with that
+- Get the ball rolling — Ball rolling
+- Keep me posted — Keep you posted
+- Pushback
+- Ask — Big ask | What's the ask
+- Flag — Flagging | Red flag | Raise a flag
+- Escalate — Escalation
+- Hard deadline
+- Due diligence — DD
+- Sanity check
+- Dot the i's and cross the t's — Dot the i's | Cross the t's
+- Tick the box — Tick-box | Box-ticking | Check the box | Checkbox exercise
+- Bells and whistles
+- Nice to have — Must have | Need to have
+- Table stakes
+- Reinvent the wheel — Don't reinvent the wheel
+- Boots on the ground
+- All hands — All hands on deck
+- Town hall
+- Offsite — Away day
+- Team building
+- Trust fall
+- Icebreaker
+- Breakout session — Breakout room | Breakouts
+- Brain dump
+- Mind map — Mind mapping
+- Post-it notes — Sticky notes | Post-its
+- Whiteboard — Whiteboarding | Whiteboard session
+- Retro — Retrospective
+- Post-mortem — Lessons-learned session
+- Value creation — Create value | Shareholder value | Stakeholder value
+- Rightshoring — Offshoring | Nearshoring | Outsourcing | Insourcing
+- Cost savings — Cost optimisation | Cost optimization | Efficiencies | Efficiency gains
+- Transformation — Digital transformation | Transformational
+- Innovation — Innovate | Innovative
+- Unicorn startup — Decacorn
+- Exit strategy — Exit
+- Burn — Cash burn
+- Bootstrapping — Bootstrap
+- Pre-revenue — Post-revenue
+- Series A — Seed round | Funding round
+- Hockey stick — Hockey-stick growth
+- Up and to the right
+- Exponential growth — Hypergrowth | Blitzscaling
+- Network effects — Network effect
+- Platform play
+- Monetise — Monetize | Monetisation | Monetization
+- Eyeballs
+- Engagement — Engagement metrics
+- Stickiness — Sticky
+- Growth mindset — Fixed mindset
+- Data-driven — Datafication
+- Big data
+- AI-powered — AI first
+- Cloud-first — Cloud native | Mobile-first
+- Digital native
+- Paradigm-shifting
+- Next-gen — Next generation
+- Future-proof — Future-proofing
+- Purpose-driven — Purpose | Our why | Find your why | Start with why
+- Authentic — Authenticity | Bring your whole self to work
+- Wellness — Wellbeing | Self-care
+- Resilience — Resilient
+- Pivot to video
+- Content — Thought leadership content
+- Personal brand — Personal branding
+- Networking — Working the room
+- Pick your brain — Can I pick your brain
+- Coffee chat — Grab a coffee | Virtual coffee
+- Rain check — Take a rain check
+- Open to work — Hashtag open to work
+- Humbled and honoured — Humbled | Thrilled to announce | Excited to share
+- Learn more — Let's connect | Let's talk | Let's chat | Let's discuss | Let's sync | Let's touch base | Let's huddle
+- Huddle — Quick huddle
+- Not a problem, an opportunity — It's not a problem, it's an opportunity
+- Pivot table
 
-### Tier 4: obscure (23)
+### Tier 4: obscure (57)
 
 - Cascade
 - Tiger team
 - Agile
 - Scrum
 - Sprint
-- Stand-up
+- Stand-up — Stand-up meeting | Daily stand-up
 - Growth hacking
 - Hustle
 - Side hustle
@@ -126,6 +292,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blamestorming
 - Bleeding edge
 - Cutting edge
+- Blamestorm — Blamestorming session
+- Mushroom treatment
+- Seagull manager — Seagull management
+- Swoop and poop
+- Death by PowerPoint — Death by meeting
+- Meeting that could have been an email — This could have been an email
+- Reply all
+- Out of office — OOO
+- Back-to-back — Back to back meetings
+- Wins and learnings
+- Pre-meeting — Pre-meet | Meeting before the meeting
+- Bio break
+- Comfort break
+- Hard pass — Soft launch | Soft pass
+- Low-touch — High-touch
+- Run rate
+- EBITDA
+- Top line
+- Headwinds — Tailwinds | Headwind | Tailwind
+- Green shoots
+- Dry powder
+- Boil the frog
+- Dead cat bounce
+- Cash cow
+- Dogs and stars — Question marks | BCG matrix
+- Moonshot — Moonshot thinking
+- Skunkworks
+- Lighthouse customer — Lighthouse project
+- Beachhead — Beachhead market
+- Shift left
+- Single source of truth — SSOT
+- Golden thread
+- PowerPoint — Deck | Slide deck | Pitch deck
+- Spreadsheet — Excel | Gantt chart
 
 ### Tier 6: rare jackpots (1)
 

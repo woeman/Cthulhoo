@@ -6,49 +6,49 @@ Rules: Any money that has stopped being legal tender, from ancient coins to curr
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (198 answers)
+## Accepted now (288 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (13)
 
-- Deutsche Mark — Deutschmark
+- Deutsche Mark — Deutschmark | West German mark | Mark of Germany
 - Mark
 - German mark
 - DM
 - D-Mark
 - Marks
-- Franc — French franc | Francs | Belgian franc
-- Lira — Italian lira | Lire | Lira Italiana
-- Drachma — Greek drachma | Drachmae | Drachmas
-- Peseta — Spanish peseta | Pesetas
-- Shilling — Shillings | Bob | Australian shilling | British shilling
-- Australian pound — Aussie pound | Pound Scots
-- Guilder — Dutch guilder | Gulden | Florin | Guilders
+- Franc — French franc | Francs | Belgian franc | Franc français | New franc | Nouveau franc
+- Lira — Italian lira | Lire | Lira Italiana | Italian lire
+- Drachma — Greek drachma | Drachmae | Drachmas | Drachmes | Drahma
+- Peseta — Spanish peseta | Pesetas | Peseta española
+- Shilling — Shillings | Bob | Australian shilling | British shilling | Two-shilling | Florin two shillings
+- Australian pound — Aussie pound | Pound Scots | Pound Australian | Commonwealth pound | Scottish pound | Scots pound
+- Guilder — Dutch guilder | Gulden | Florin | Guilders | Netherlands guilder | Gilder | Guilder Dutch | Two-bob bit | Two bob
 
-### Tier 2: common (153)
+### Tier 2: common (178)
 
 - Escudo — Portuguese escudo | Escudos
 - Schilling — Austrian schilling
-- Punt — Irish pound | Irish punt
-- Markka — Finnish markka | Finnish mark
-- Soviet ruble — Soviet rouble | Rouble | Ruble
-- Penny
+- Punt — Irish pound | Irish punt | Punt Éireannach
+- Markka — Finnish markka | Finnish mark | Markkaa
+- Soviet ruble — Soviet rouble | Rouble | Ruble | USSR ruble
+- Penny — Old pence | Pre-decimal penny
 - Pence
 - Old penny
 - Pennies
-- Ha'penny
+- Ha'penny — Ha'penny coin
 - Halfpenny
-- Farthing — Farthings
-- Groat
-- Threepence
+- Farthing — Farthings | Quarter penny
+- Groat — Fourpence | Fourpenny
+- Threepence — Threepenny bit | Trey | Trey bit
 - Thruppence — Thruppenny bit
-- Sixpence
+- Sixpence — Sixpenny bit | Sixpenny
 - Zack
 - Florin coin
-- Crown — Half crown | Half a crown
+- Crown — Half crown | Half a crown | Double florin
 - Sovereign
-- Guinea — Guineas
+- Guinea — Guineas | Golden guinea | Gold guinea
 - Tanner
 - Quid
 - LSD
@@ -56,9 +56,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - £sd
 - Denarius — Denarii | Roman denarius
 - Sestertius — Sesterces | Sestertii
-- As
-- Aureus
-- Solidus
+- As — Asses
+- Aureus — Aurei
+- Solidus — Byzantine solidus | Nomisma
 - Dupondius
 - Quadrans
 - Antoninianus
@@ -69,93 +69,93 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piece of eight — Pieces of eight
 - Real de a ocho — Reales | Real | Spanish real
 - Talent — Talents
-- Obol — Obols
+- Obol — Obols | Obolos | Obolus
 - Stater
 - Mina
-- Shekel
-- Daric
+- Shekel — Shekel of Tyre | Tyrian shekel
+- Daric — Persian daric
 - Siglos
-- Tetradrachm
+- Tetradrachm — Didrachm | Decadrachm
 - Owl
 - Yugoslav dinar — Yugoslavian dinar
 - Ecu — European Currency Unit
 - French écu
-- Louis d'or — Louis
+- Louis d'or — Louis | Gold louis
 - Livre — Livres
 - Sou
 - Sous
 - Assignat — Assignats
 - Denier
 - Napoleon gold coin
-- Reichsmark
+- Reichsmark — RM
 - Papiermark
 - Rentenmark
 - Goldmark
-- Thaler
+- Thaler — Joachimsthaler
 - Taler
 - Vereinsthaler
 - Kreuzer
 - Groschen
-- Pfennig
-- Heller
-- Ostmark — East German mark | DDR mark | Mark der DDR
+- Pfennig — Pfennige
+- Heller — Haller
+- Ostmark — East German mark | DDR mark | Mark der DDR | GDR mark
 - Holey dollar — Dump | Holey dollar and dump
-- Rum — Rum currency | Rum Rebellion
+- Rum — Rum currency | Rum Rebellion | Rum as currency
 - Kroon — Estonian kroon
-- Lats — Latvian lats
-- Litas — Lithuanian litas
+- Lats — Latvian lats | Latvian rublis
+- Litas — Lithuanian litas | Lithuanian talonas
 - Tolar — Slovenian tolar
-- Koruna Slovak — Slovak koruna
-- Maltese lira
-- Cypriot pound
-- Croatian kuna — Kuna
-- Zimbabwe dollar — Zimbabwean dollar | Zim dollar | Bearer cheque
+- Koruna Slovak — Slovak koruna | Slovak crown
+- Maltese lira — Maltese pound
+- Cypriot pound — Cyprus pound
+- Croatian kuna — Kuna | Croatian dinar
+- Zimbabwe dollar — Zimbabwean dollar | Zim dollar | Bearer cheque | ZWD
 - Bolivar fuerte — Venezuelan bolivar fuerte
-- Pengo — Hungarian pengo
+- Pengo — Hungarian pengo | Adópengő | Tax pengő
 - Cruzeiro — Cruzado | Cruzeiro real | Brazilian cruzeiro | Cruzado novo
-- Austral — Argentine austral | Peso moneda nacional | Peso ley
-- Inti — Peruvian inti | Sol de oro
+- Austral — Argentine austral | Peso moneda nacional | Peso ley | Argentine peso old | Peso argentino
+- Inti — Peruvian inti | Sol de oro | Peruvian sol old
 - Sucre — Ecuadorian sucre | Colón El Salvador | Salvadoran colón
-- Zaire — Zairean zaire | Rhodesian dollar | Rhodesian pound | Biafran pound | South African pound
-- Piastre — Indochinese piastre | French Indochina piastre
+- Zaire — Zairean zaire | Rhodesian dollar | Rhodesian pound | Biafran pound | South African pound | New zaire
+- Piastre — Indochinese piastre | French Indochina piastre | Piaster | Piastra
 - Tael — Taels
-- Cash coin — Cash
+- Cash coin — Cash | Chinese cash
 - Wen
 - Liang — Ban Liang
 - Wu Zhu
-- Knife money
+- Knife money — Ant-nose money
 - Spade money
-- Jiaozi
+- Jiaozi — Chao | Song paper money
 - Guanzi
 - Huizi
 - Ryo
 - Koban
 - Oban
-- Mon
-- Bu
+- Mon — Wadō kaichin
+- Bu — Ichibu
 - Shu
 - Japanese ryo
 - Kan'ei Tsūhō
-- Mohur
-- Pagoda
-- Pice
+- Mohur — Gold mohur
+- Pagoda — Star pagoda | Varaha
+- Pice — Dam | Paisa old
 - Pie
 - Anna — Annas
 - Cowrie shells — Cowrie | Cowries | Cowry
-- Wampum
-- Rai stones — Rai | Stone money | Yap stone money | Fei
-- Manilla — Manillas
-- Kissi penny
-- Katanga cross
+- Wampum — Wampumpeag
+- Rai stones — Rai | Stone money | Yap stone money | Fei | Yap stones
+- Manilla — Manillas | Okpoho
+- Kissi penny — Kissi money
+- Katanga cross — Katanga crosses
 - Tally sticks — Tally stick
-- Sycee
+- Sycee — Silver sycee | Yuanbao
 - Silver ingots
 - Hacksilver — Viking silver
-- Confederate dollar
+- Confederate dollar — Confederate money
 - Greyback — Greybacks
-- Continental — Continental currency | Not worth a Continental
+- Continental — Continental currency | Not worth a Continental | Continental dollar
 - Shinplaster — Shinplasters
-- Imperial rouble
+- Imperial rouble — Tsarist rouble | Tsarist ruble | Romanov rouble
 - Polushka
 - Altyn
 - Kerenka
@@ -169,20 +169,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grosso
 - Florin of Florence
 - Fiorino
-- Riksdaler
+- Riksdaler — Riksdaler specie
 - Rixdollar
-- Rijksdaalder
+- Rijksdaalder — Leeuwendaalder | Lion dollar
 - Daalder
 - Stuiver
 - Duit
 - Escalin
 - Ducaton
 - Patagon
-- Maria Theresa thaler
+- Maria Theresa thaler — MTT
 - Levant dollar
-- Athenian owl
+- Athenian owl — Owl tetradrachm
+- Luxembourg franc — Luxembourgish franc
+- Monegasque franc — Monaco franc
+- Sammarinese lira — Vatican lira
+- Czechoslovak koruna — Czechoslovakian koruna | Czechoslovak crown
+- New Zealand pound — NZ pound
+- Fijian pound
+- Jamaican pound
+- Nigerian pound
+- Ghanaian pound — Gold Coast pound
+- Kenyan pound — East African shilling | East African pound
+- Malayan dollar — Straits dollar | Straits Settlements dollar | Malaya and British Borneo dollar
+- Palestine pound — Palestinian pound
+- Israeli lira — Israeli pound | Old shekel | Israeli old shekel
+- Iranian toman
+- Ottoman lira — Turkish lira old | Old Turkish lira
+- Manchukuo yuan
+- Japanese military yen — Japanese invasion money | Banana money
+- Korean yen — Korean won old | Hwan
+- Chilean escudo
+- Bolivian peso boliviano — Bolivian peso
+- Uruguayan new peso
+- Venezuelan bolívar — Bolivar soberano
+- Zimbabwe bond notes — Bond notes | Zimbabwe 100 trillion dollar
+- Livre tournois — Livre parisis | French livre
+- Napoléon — Napoléon d'or | 20 francs
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (95)
 
 - Cuban convertible peso — CUC
 - Sudanese dinar
@@ -199,21 +224,86 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bezant — Besant
 - Gros tournois
 - Écu d'or
-- Noble — Rose noble | Angel
+- Noble — Rose noble | Angel | Angel coin | Half sovereign
 - Unite
 - Laurel
 - Ryal
 - Fanam
-- Kina shell
-- Tabua — Whale's tooth
+- Kina shell — Shell money | Tabu | Diwara | Mbuli | Bakiau
+- Tabua — Whale's tooth | Whale teeth
 - Edan
-- Mondua
+- Mondua — Mondua iron money
 - Hundi money
 - Tobacco notes
 - Tobacco money
 - Beaver pelt
-- Salt bars — Amole
-- Tea bricks — Brick tea
+- Salt bars — Amole | Salt money | Amole salt bars
+- Tea bricks — Brick tea | Tea brick money
+- Half groat
+- Bawbee — Bodle | Plack | Turner Scots
+- Irish shilling — Irish penny | Irish florin
+- Manx penny
+- Ackey
+- Quinarius
+- Semis
+- Miliaresion
+- Siliqua
+- Tremissis
+- Dirham — Silver dirham
+- Fals — Fulus
+- Penny of Offa
+- Genovino
+- Franc à cheval
+- Grzywna
+- Rublis
+- Denga
+- Hongwu Tongbao
+- Kaiyuan Tongbao
+- Da Ming Baochao — Ming banknote
+- Sen
+- Rin
+- Mun — Sangpyeong Tongbo
+- Phân — Văn
+- Tical — Baht tical | Bullet money
+- Pod duang
+- Fuang — Salung
+- Rupiya — Sher Shah rupiya
+- Larin — Lari
+- Iron bars — Iron currency | Spartan iron bars | Pelanor
+- Brass rods — Copper rods | Ring money | Torc money
+- Ox-hide ingots
+- Bronze axe money
+- Dog teeth money — Dogs' teeth
+- Porpoise teeth
+- Wildcat notes — Wildcat banks | Broken bank notes
+- Fractional currency
+- Gold certificates — Silver certificates | $500 bill | $1,000 bill | $10,000 bill | $100,000 bill
+- Trade dollar
+- Morgan dollar — Peace dollar | Eisenhower dollar | Susan B Anthony dollar
+- Half cent
+- Large cent
+- Two-cent piece
+- Three-cent piece
+- Half dime
+- Twenty-cent piece
+- Australian one-cent coin — One-cent coin | One cent piece | 1c
+- Australian two-cent coin — Two-cent coin | 2c
+- Canadian pound — Halifax currency | Card money | New France card money
+- Newfoundland dollar
+- Hawaiian dollar — Dala
+- Philippine peso fuerte — Mexican dollar | Trade dollar Hong Kong
+- Proclamation money — Sterling Australia | Rum Corps | Colonial currency | Promissory notes | Pollies
+- Adelaide pound — Adelaide ingot
+- Kangaroo Office
+- Australian penny — Australian halfpenny | Australian threepence | Australian sixpence | Australian crown
+- Australian ten shilling note — Ten bob note | Ten shilling note | Ten bob
+- Australian one pound note — Quid note
+- Australian five pound note
+- Royal note — Dollar 1966
+- Australian paper $1 note — $1 note | Dollar note | Paper dollar | $2 note | Two-dollar note
+- NZ one-cent — NZ two-cent | NZ five-cent
+- Libra — Diem | Beanie Babies | Tulip bulbs
+- Gold Pressed Latinum — Latinum | Galactic Credit | Imperial credit | Galleon | Galleons | Sickle | Sickles | Knut | Knuts | Septim | Zenny | Pokédollar | Simoleon | Bottle caps | Gold dragons | Golden dragon | Silver stags | Ducats Venice
 
 ### Tier 6: rare jackpots (2)
 
