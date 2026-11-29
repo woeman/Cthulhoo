@@ -1,0 +1,46 @@
+id: nrl-clubs
+text: Name an NRL club.
+category: sport
+flavor: Thirteen a side, mud to the knees, and grudges older than the suburbs they are named for.
+rules: Any club that plays or has played in the NRL or its forerunners, the NSWRL, ARL and Super League, by name, nickname or home town. Clubs confirmed to join soon count.
+---
+1 Brisbane Broncos | Brisbane | Broncos | The Broncos | Bronx | Broncs | Brisbane Bronco | Brissie Broncos
+1 Melbourne Storm | Melbourne | Storm | The Storm | Purple Pride
+1 South Sydney Rabbitohs | South Sydney | Souths | Rabbitohs | Bunnies | The Bunnies | Rabbits | Rabbitos | Rabbitoh | Pride of the League | Redfern | Cardinal and Myrtle
+1 Penrith Panthers | Penrith | Panthers | The Panthers | Riff | The Riff | Chocolate Soldiers | Mountain Men
+1 Sydney Roosters | Roosters | Eastern Suburbs | Easts | Chooks | The Chooks | Tricolours | Sydney City Roosters | Eastern Suburbs Roosters | Bondi | Sydney City | Easts Roosters
+1 Parramatta Eels | Parramatta | Eels | Parra | The Eels | Fruitpickers | Blue and Golds | Parra Eels | Paramatta
+2 Manly Warringah Sea Eagles | Manly | Sea Eagles | Manly Sea Eagles | Manly-Warringah | Silvertails | Eagles | Manly Warringah | Brookvale | Manly Sea-Eagles
+2 Cronulla-Sutherland Sharks | Cronulla | Sharks | Cronulla Sharks | Sharkies | The Sharks | Cronulla Sutherland | Sutherland Sharks | The Shire | Cronulla-Sutherland | Up Up Cronulla
+2 Canberra Raiders | Canberra | Raiders | Green Machine | The Raiders | Milk | The Milk | Lime Green Machine
+2 St George Illawarra Dragons | St George | Dragons | Saints | St George Dragons | St George Illawarra | Red V | The Dragons | Saint George | Dragon Slayers
+2 North Queensland Cowboys | Cowboys | North Queensland | Townsville | NQ Cowboys | Townsville Cowboys | The Cowboys | North Qld Cowboys
+2 Newcastle Knights | Newcastle | Knights | The Knights | Novocastrians | Newy | Newy Knights
+2 New Zealand Warriors | Warriors | Auckland Warriors | NZ Warriors | The Warriors | Wahs | The Wahs | Up the Wahs | New Zealand | Auckland
+2 Canterbury-Bankstown Bulldogs | Canterbury | Bulldogs | Canterbury Bulldogs | Bankstown | Doggies | The Dogs | Dogs | Berries | Canterbury Bankstown | Belmore | Dogs of War | Entertainers | Canterbury-Bankstown | Bankstown Bulldogs | The Family Club
+2 Wests Tigers | Tigers | West Tigers | Wests | The Tigers | Wests Tiger | Western Suburbs Tigers
+2 Gold Coast Titans | Titans | Gold Coast | The Titans | GC Titans
+2 Dolphins | Redcliffe Dolphins | Redcliffe | The Dolphins | Phins | Dolphins NRL | Brisbane Dolphins
+3 Balmain Tigers | Balmain | Balmain Tiger | Leichhardt | Watersiders
+3 Western Suburbs Magpies | Western Suburbs | Magpies | Wests Magpies | Fibros | The Fibros | Lidcombe | Campbelltown
+3 North Sydney Bears | North Sydney | Norths | Bears | The Bears | Shoremen | Norths Bears | North Sydney Oval
+3 Illawarra Steelers | Illawarra | Steelers | Wollongong | Wollongong Steelers
+4 Newtown Jets | Newtown | Jets | Bluebags | The Bluebags | Henson Park
+4 Perth Bears | Perth | Western Reds | Perth Reds | Reds | Western Australia Reds | WA Reds | Pumas | Western Bears | West Coast Pirates
+4 Gold Coast Chargers | Chargers | Gold Coast Seagulls | Seagulls | Gold Coast-Tweed Giants | Gold Coast Giants | Tweed Giants | Giants | Gold Coast Gladiators | Tweed Heads Seagulls
+4 South Queensland Crushers | Crushers | South Queensland | Brisbane Crushers
+4 Adelaide Rams | Rams | Adelaide
+4 Hunter Mariners | Mariners | Hunter
+4 PNG Chiefs | Papua New Guinea | PNG | Papua New Guinea Chiefs | Chiefs | PNG Hunters | Hunters | Port Moresby | Kumuls
+4 Northern Eagles | Northern Eagles Football Club
+5 Glebe | Glebe Dirty Reds | Dirty Reds | Glebe Rugby League
+5 Annandale | Annandale Dales | The Dales | Dales
+5 Newcastle Rebels | Rebels | Newcastle 1908
+5 University | Sydney University | Sydney Uni | Students | Varsity | The Students
+6 Cumberland | Cumberland Fruitpickers :: A foundation club that lasted one season, 1908. It was admitted late, wore borrowed colours and won a single game.
+x Team | Club | Footy | League | Rugby league | NRL | Rugby | Football | Footy team | My team :: Which club? The deep wants a name.
+x Queensland | Maroons | Cane Toads | New South Wales | NSW | Blues | Cockroaches | State of Origin | Kangaroos | Kiwis | Australia | Jillaroos | Prime Minister's XIII | City | Country | All Stars :: A representative side, not a club.
+x Collingwood | Carlton | Essendon | Richmond | Hawthorn | Geelong | Swans | Sydney Swans | Lions | Brisbane Lions | Crows | Dockers | GWS | Suns | Wallabies | Waratahs | Brumbies | All Blacks | Sydney FC | Wanderers | Socceroos | Roar | Brisbane Roar | Heat | Brisbane Heat | Sixers | Kings | Bullets :: A club from another code or sport.
+x Wigan | St Helens | Leeds | Leeds Rhinos | Warrington | Hull | Wigan Warriors | Bradford Bulls | Catalans Dragons | London Broncos | Toronto Wolfpack :: A rugby league club, but from the other side of the world's competition.
+x Burleigh Bears | Wynnum Manly | Ipswich Jets | Norths Devils | Easts Tigers | Souths Logan | Townsville Blackhawks | Mackay Cutters | Tweed Seagulls :: A proud club of the Queensland Cup, never the top flight.
+- Bronco | Shark | Raider | Dragon | Knight | Titan | Eel | Panther

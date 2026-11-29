@@ -3,6 +3,7 @@ text: Name a pizza topping.
 category: food
 flavor: A flat round altar, an offering laid out in slices. Someone always wants the fruit on it.
 rules: Anything commonly put on a pizza as a topping, sauce or cheese, anywhere in the world. A named pizza, such as a margherita, doesn't count.
+pool: cheeses, herbs-spices, sausages, vegetables
 ---
 1 Cheese | Mozzarella | Mozarella | Mozzarela | Mozerella | Extra cheese | Mozza | Motzarella | Fior di latte | Buffalo mozzarella | Bocconcini | Tasty cheese | Pizza cheese
 1 Pepperoni | Peperoni | Pepperonni | Peperonni | Pepporoni | Peperonie

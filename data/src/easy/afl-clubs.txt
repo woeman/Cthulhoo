@@ -1,0 +1,33 @@
+id: afl-clubs
+text: Name an AFL club.
+category: sport
+flavor: Eighteen tribes, one oval ball, and a winter of chanting. The oldest songs are for clubs long gone.
+rules: Any club that plays or has played in the AFL or its forerunner the VFL, by name, nickname or suburb. The new Tasmanian club counts.
+---
+1 Collingwood | Collingwood Magpies | Magpies | Pies | The Pies | Maggies | Collingwood Football Club | Woods | Collinwood | Carringbush
+1 Carlton | Carlton Blues | Blues | The Blues | Navy Blues | Old Dark Navy Blues | Bluebaggers | Carlton Football Club
+1 Richmond | Richmond Tigers | Tigers | Tiges | The Tigers | Tiggers | Richmond Football Club | Tigerland
+1 Essendon | Essendon Bombers | Bombers | Dons | The Dons | Same Olds | Essendon Football Club | Bombres | Essenden
+1 Geelong | Geelong Cats | Cats | The Cats | Pivotonians | Geelong Football Club | Catters | Gelong
+1 Sydney Swans | Sydney | Swans | Swannies | The Swans | Bloods | The Bloods | South Melbourne | South Melbourne Swans | Sydney Football Club | Bloodstained Angels
+2 Hawthorn | Hawthorn Hawks | Hawks | The Hawks | Hawkers | Mayblooms | Hawthorn Football Club | Hawthorne
+2 West Coast Eagles | West Coast | Eagles | The Eagles | West Coast Football Club | WCE | Weagles
+2 Brisbane Lions | Brisbane | Lions | The Lions | Brisbane Football Club | Brissie Lions
+2 Melbourne | Melbourne Demons | Demons | Dees | The Dees | Redlegs | Fuchsias | Melbourne Football Club | Narrm
+2 Western Bulldogs | Bulldogs | Doggies | Footscray | Dogs | The Dogs | Footscray Bulldogs | Scray | The Scray | Sons of the West | Tricolours | Western Bulldogs Football Club | Doggies of the West
+2 St Kilda | St Kilda Saints | Saints | The Saints | Sainters | Saint Kilda | St Kilda Football Club | Seagulls
+2 Adelaide Crows | Adelaide | Crows | The Crows | Adelaide Football Club | Crom | Kuwarna
+2 Fremantle | Fremantle Dockers | Dockers | Freo | Freo Dockers | The Dockers | Fremantle Football Club | Walyalup | Purple Haze
+2 Port Adelaide | Port Adelaide Power | Port | Power | The Power | Port Power | Pear | Port Adelaide Magpies | Port Adelaide Football Club | Yartapuulti | Alberton
+3 North Melbourne | North Melbourne Kangaroos | Kangaroos | Roos | Kangas | Shinboners | North | Norf | The Roos | North Melbourne Football Club | Kangaroos Football Club
+3 Gold Coast Suns | Gold Coast | Suns | The Suns | Gold Coast Football Club | GC Suns | Sunnies
+3 GWS Giants | Greater Western Sydney | GWS | Giants | Greater Western Sydney Giants | The Giants | Western Sydney Giants | Gee Dubs | Orange Team
+4 Fitzroy | Fitzroy Lions | Fitzroy Football Club | Roys | The Roys | Gorillas | Maroons | Fitzroy Maroons | Royboys
+4 Tasmania Devils | Tasmania | Tasmanian Devils | Tassie Devils | Devils | Tassie | Tasmania Football Club | Tassie Football Club
+6 University | University Football Club | Melbourne University | Students | The Students | Uni | Melbourne Uni | Professors :: In the VFL from 1908 to 1914, an amateur side of students and graduates. It lost its last 51 games in a row.
+4 Brisbane Bears | Bears | Bad News Bears | Carrara Koalas
+x Team | Club | Footy | Football | AFL | VFL | Aussie rules | Australian rules | Footy team | My team | The footy :: Which club? The deep wants a name.
+x Norwood | Sturt | Glenelg | West Adelaide | South Adelaide | Central District | Woodville | Subiaco | East Fremantle | South Fremantle | Claremont | East Perth | West Perth | Swan Districts | Peel Thunder | Port Melbourne | Williamstown | Sandringham | Box Hill | Coburg | Werribee | Frankston | Casey | Southport | Glenorchy | Clarence | North Hobart | Launceston | NT Thunder :: A proud club, but in a state league, never the AFL.
+x Melbourne Storm | Storm | Broncos | Brisbane Broncos | Rabbitohs | Roosters | Sea Eagles | Manly | Parramatta | Eels | Panthers | Penrith | Raiders | Sharks | Cronulla | Knights | Cowboys | Titans | Warriors | Dragons | Wests Tigers | Canterbury | Wallabies | Melbourne Victory | Sydney FC | Melbourne City | Socceroos | Matildas | Melbourne Rebels | Waratahs | Reds | Brumbies :: A club from another football code.
+x Dustin Martin | Buddy Franklin | Gary Ablett | Nat Fyfe | Patrick Dangerfield | MCG | The G | Grand final | Brownlow :: Part of the game, but not a club.
+- Hawk | Eagle | Lion | Blue | Saint | Tiger | Cat | Swan | Crow | Docker

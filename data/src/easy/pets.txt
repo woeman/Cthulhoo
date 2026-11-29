@@ -3,6 +3,7 @@ text: Name an animal people keep as a pet.
 category: nature
 flavor: We bring small animals indoors and give them names. They watch the corner of the room, and we don't ask.
 rules: Any animal that people commonly keep as a pet or companion somewhere in the world, by its everyday name. Breeds count as the animal.
+pool: dog-breeds, cat-breeds
 ---
 1 Dog | Dogs | Puppy | Pup | Doggy | Doggo | Pooch | Hound | Mutt | Canine | Labrador | Poodle | Pug | Bulldog | Terrier | Spaniel | Golden Retriever | German Shepherd | Cavoodle | Greyhound | Dachshund | Chihuahua | Beagle | Staffy | Kelpie | Border Collie | Mongrel | Bitzer | Woofer | Doge | Puppy dog | Labradoodle | Husky
 1 Cat | Cats | Kitten | Kitty | Pussy cat | Pussycat | Puss | Moggy | Moggie | Feline | Tabby | Siamese | Persian | Ragdoll | Kitty cat | Tomcat | Maine Coon | Burmese | Kat | Meow

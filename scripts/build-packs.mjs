@@ -101,7 +101,7 @@ function parseSource(path, packId) {
     if (!m) continue;
     const [, k, v] = m;
     if (k === "exact") prompt.exact = true;
-    else if (["listing", "mode", "tail", "curated"].includes(k)) meta[k] = v.trim();
+    else if (["listing", "mode", "tail", "curated", "pool"].includes(k)) meta[k] = v.trim();
     else prompt[k] = v.trim();
   }
   if (packId && !prompt.id?.startsWith(`${packId}-`)) throw new Error(`${path}: id must start with "${packId}-"`);
@@ -178,6 +178,20 @@ function settle(id, answers, traps, decoys, exact) {
   return { claimAll, owners };
 }
 
+// Every built question on disk by id (data/ except the easy file, and packs/), for "pool:".
+let lookup = null;
+function bankLookup() {
+  if (lookup) return lookup;
+  lookup = new Map();
+  for (const dir of ["data", "packs"]) {
+    for (const f of readdirSync(join(root, dir)).filter((f) => f.endsWith(".json") && f !== "easy.json" && f !== "index.json")) {
+      const bank = JSON.parse(readFileSync(join(root, dir, f), "utf8"));
+      for (const q of Array.isArray(bank.prompts) ? bank.prompts : []) if (!lookup.has(q.id)) lookup.set(q.id, q);
+    }
+  }
+  return lookup;
+}
+
 function buildPrompt(path, packId) {
   const parsed = parseSource(path, packId);
   const { prompt, meta, traps, decoys } = parsed;
@@ -222,6 +236,20 @@ function buildPrompt(path, packId) {
       else tail.push({ answer: row.short, aliases: [row.name], tier: tailTier });
     }
     for (const a of [...all, ...tail]) if (a.aliases && a.aliases.length === 0) delete a.aliases;
+  }
+  if (meta.pool) {
+    // "pool: bones, organs": a broad question also accepts everything these
+    // narrower questions accept, one tier deeper (4 at least, 5 at most) and
+    // without lore, wherever its own lines do not already cover the spelling.
+    for (const id of meta.pool.split(",").map((x) => x.trim()).filter(Boolean)) {
+      const from = bankLookup().get(id);
+      if (!from) throw new Error(`${path}: pool names unknown question "${id}"`);
+      for (const a of from.answers) {
+        const out = { answer: a.answer, tier: Math.min(5, Math.max(4, a.tier + 1)) };
+        if (a.aliases?.length) out.aliases = [...a.aliases];
+        tail.push(out);
+      }
+    }
   }
   const s = settle(prompt.id, all, traps, decoys, exact);
   const outAnswers = s.claimAll(all, "answer");
