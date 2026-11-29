@@ -6,43 +6,43 @@ Rules: Any real protest, march, sit-in, strike, boycott or uprising with a name,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (149 answers)
+## Accepted now (281 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Boston Tea Party — Tea Party
-- March on Washington — I Have a Dream | March on Washington for Jobs and Freedom
-- Salt March — Dandi March | Salt Satyagraha | Dandi
-- Montgomery Bus Boycott — Bus boycott | Montgomery boycott
+- March on Washington — I Have a Dream | March on Washington for Jobs and Freedom | 1963 March on Washington | Great March on Washington
+- Salt March — Dandi March | Salt Satyagraha | Dandi | Gandhi's Salt March | Gandhi salt march | Dandi Salt March
+- Montgomery Bus Boycott — Bus boycott | Montgomery boycott | Rosa Parks | Rosa Parks bus boycott
 - Tiananmen Square — Tiananmen | Tiananmen Square protests
 - Tank Man
 - June Fourth — 4 June 1989
 - Tienanmen
-- Eureka Stockade — Eureka | Eureka Rebellion
-- Freedom Ride — Freedom Rides | 1965 Freedom Ride | Freedom Riders | Moree Baths | Moree baths protest | Walgett RSL
+- Eureka Stockade — Eureka | Eureka Rebellion | Eureka Stockade rebellion | Battle of the Eureka Stockade
+- Freedom Ride — Freedom Rides | 1965 Freedom Ride | Freedom Riders | Moree Baths | Moree baths protest | Walgett RSL | Charles Perkins Freedom Ride | Australian Freedom Ride
 
-### Tier 2: common (46)
+### Tier 2: common (172)
 
 - Wave Hill walk-off — Wave Hill | Gurindji strike | Gurindji walk-off
-- Aboriginal Tent Embassy — Tent Embassy
+- Aboriginal Tent Embassy — Tent Embassy | Tent Embassy Canberra
 - Day of Mourning — 1938 Day of Mourning | Invasion Day | Invasion Day protest | Invasion Day march
-- Moratorium — Vietnam Moratorium | Vietnam Moratorium marches | Moratorium marches
-- Franklin Dam — Franklin River | Franklin blockade | No Dams | Franklin Dam protest
+- Moratorium — Vietnam Moratorium | Vietnam Moratorium marches | Moratorium marches | Vietnam Moratorium Campaign
+- Franklin Dam — Franklin River | Franklin blockade | No Dams | Franklin Dam protest | Save the Franklin | Franklin Dam blockade
 - Mardi Gras — Sydney Mardi Gras | First Mardi Gras | 78ers | Sydney Gay and Lesbian Mardi Gras
 - Women's suffrage — Suffragettes | Suffrage movement | Women's March 1913 | Woman Suffrage Procession
-- Selma — Selma to Montgomery | Selma to Montgomery marches | Bloody Sunday Selma | Edmund Pettus Bridge
+- Selma — Selma to Montgomery | Selma to Montgomery marches | Bloody Sunday Selma | Edmund Pettus Bridge | Selma marches
 - Greensboro sit-ins — Greensboro | Woolworth's sit-in | Lunch counter sit-ins | Sit-ins
-- Stonewall — Stonewall riots | Stonewall Inn | Stonewall uprising
+- Stonewall — Stonewall riots | Stonewall Inn | Stonewall uprising | Stonewall 1969
 - Women's March — Women's March 2017 | Pussy hat
-- Black Lives Matter — BLM | George Floyd protests | Black Lives Matter protests
+- Black Lives Matter — BLM | George Floyd protests | Black Lives Matter protests | Black Lives Matter movement
 - March for Our Lives
-- School Strike for Climate — Fridays for Future | Climate strike | School strike | Global Climate Strike
-- Occupy Wall Street — Occupy | Occupy movement | Occupy Sydney | We are the 99%
-- Arab Spring — Tahrir Square | Jasmine Revolution | Tunisian Revolution | Egyptian revolution 2011
+- School Strike for Climate — Fridays for Future | Climate strike | School strike | Global Climate Strike | School Strike 4 Climate | People's Climate March
+- Occupy Wall Street — Occupy | Occupy movement | Occupy Sydney | We are the 99% | OWS
+- Arab Spring — Tahrir Square | Jasmine Revolution | Tunisian Revolution | Egyptian revolution 2011 | Egyptian revolution
 - Solidarity — Solidarność | Gdansk shipyard strike | Lenin Shipyard strike
-- Prague Spring — Hungarian Revolution | 1956 Hungarian Revolution | Hungarian uprising
+- Prague Spring — Hungarian Revolution | 1956 Hungarian Revolution | Hungarian uprising | Prague Spring 1968
 - May 1968 — Mai 68 | May 68 | Paris 1968 | Paris riots 1968 | Events of May 1968
 - Peterloo — Peterloo Massacre | St Peter's Field
 - Chartists — Chartism | Kennington Common | People's Charter | Newport Rising
@@ -50,29 +50,155 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Luddites — Luddite riots | Luddism | Swing Riots | Captain Swing | Rebecca Riots
 - Match Girls Strike — Bryant and May strike
 - General Strike — General Strike 1926 | 1926 General Strike | Great Strike
-- Miners' strike — 1984 miners' strike | UK miners' strike | Battle of Orgreave | Orgreave
+- Miners' strike — 1984 miners' strike | UK miners' strike | Battle of Orgreave | Orgreave | Miners' strike 1984
 - Poll Tax Riots — Trafalgar Square riot
 - Jarrow March — Jarrow Crusade
 - Kinder Scout — Kinder Scout trespass | Mass trespass
 - Iraq War protests — 15 February 2003 | Stop the War | Anti-war march 2003 | Global day of protest
-- Kent State — Kent State shootings | Kent State massacre
+- Kent State — Kent State shootings | Kent State massacre | Kent State 1970
 - Berkeley Free Speech Movement — Free Speech Movement | Berkeley
 - Bonus Army — Bonus March | Bonus Expeditionary Force
 - Delano grape strike — Grape strike | Grape boycott | United Farm Workers boycott
 - Million Man March — Poor People's Campaign | Sanitation strike | Memphis sanitation strike | I Am a Man
-- Gilets jaunes — Yellow vests | Yellow vest protests | Yellow vest movement
+- Gilets jaunes — Yellow vests | Yellow vest protests | Yellow vest movement | Gilets Jaunes movement
 - People Power Revolution — People Power | EDSA Revolution | EDSA | Yellow Revolution
 - 8888 Uprising — Saffron Revolution | Milk Tea Alliance
 - Gwangju Uprising — Gwangju | Candlelight protests | Candlelight Revolution | June Democratic Struggle
 - Mahsa Amini protests — Woman Life Freedom | Women Life Freedom | Green Movement | Green Revolution Iran
 - Bersih — Reformasi | Aragalaya | Gen Z protests | Kenya Finance Bill protests
-- Bastille — Storming of the Bastille | Women's March on Versailles | March on Versailles | Bread march
+- Bastille — Storming of the Bastille | Women's March on Versailles | March on Versailles | Bread march | Fall of the Bastille
 - Rum Rebellion — Castle Hill Rebellion | Castle Hill convict rebellion | Lambing Flat riots
-- Shearers' strike — 1891 shearers' strike | Great Shearers' Strike | Barcaldine | Tree of Knowledge | Maritime Strike | Great Strike 1917 | 1917 General Strike
+- Shearers' strike — 1891 shearers' strike | Great Shearers' Strike | Barcaldine | Tree of Knowledge | Maritime Strike | Great Strike 1917 | 1917 General Strike | Great Strike of 1917
 - Bra burning — Miss America protest | Miss America 1968
 - Green bans — Builders Labourers Federation | BLF green bans | The Rocks green ban | Kelly's Bush
+- Me Too — #MeToo
+- Reclaim the Night — Take Back the Night
+- SlutWalk
+- Women's Liberation March
+- Ni Una Menos
+- Equal Pay strike — Ford Dagenham strike | Dagenham strike
+- Iceland women's strike — Women's Day Off
+- Suffragette hunger strikes
+- Emily Davison — Derby 1913
+- Silent Sentinels
+- Detroit riot — 12th Street riot
+- Newark riots
+- Ferguson — Ferguson unrest
+- Baltimore protests
+- Brixton riots
+- Notting Hill riots
+- Toxteth riots
+- Broadwater Farm
+- 2011 England riots — London riots
+- Battle of Cable Street — Cable Street
+- Battle of Lewisham
+- Grosvenor Square — Grosvenor Square riot
+- Anti-Vietnam War protests — Vietnam War protests
+- Chicago 1968 — 1968 Democratic Convention protests | Chicago Seven
+- March on the Pentagon — Pentagon march
+- Sanitation workers strike
+- Birmingham campaign — Children's Crusade
+- Albany Movement
+- Nashville sit-ins
+- Freedom Summer
+- Mississippi Freedom Summer
+- Little Rock Nine
+- Bloody Sunday — Bloody Sunday 1972
+- Easter Rising
+- Dublin Lockout — 1913 Lockout
+- Battle of the Bogside
+- Hunger strikes 1981 — Bobby Sands
+- Sunflower Movement
+- April Revolution
+- Seneca Falls — Seneca Falls Convention
+- Tonypandy riots
+- Battle of George Square
+- Winnipeg General Strike
+- On-to-Ottawa Trek
+- Oka Crisis
+- Idle No More
+- Wet'suwet'en — Wet'suwet'en protests
+- Freedom Convoy — Convoy protest
+- Walk for Reconciliation — Sydney Harbour Bridge walk | Bridge Walk | Corroboree 2000
+- 1967 referendum campaign
+- Yirrkala bark petitions — Bark petitions
+- Pilbara strike — 1946 Pilbara strike
+- Noonkanbah
+- Bjelke-Petersen street march protests — Queensland street marches
+- Leard Forest
+- Lock the Gate
+- March in March
+- March4Justice
+- Women's March 4 Justice
+- Marriage equality rallies
+- Wharfies strike — 1998 waterfront dispute | Patrick dispute | MUA dispute
+- Maritime Union strike
+- Broken Hill strike — 1909 Broken Hill lockout
+- Rothbury riot — Rothbury
+- 1949 coal strike
+- Eight-hour day — Eight hour day march
+- Stonemasons march 1856
+- Battle of Vinegar Hill
+- Brexit march — People's Vote march
+- Million Mask March
+- Women's March on London
+- Stop the War Coalition march
+- Hands Off
+- No Kings — No Kings protests
+- Gaza protests — Pro-Palestinian protests | Palestine protests
+- Campus encampments — Columbia encampment | Student encampments
+- Free Palestine marches
+- Ukraine war protests
+- Anti-war protests Russia
+- Bolotnaya — Bolotnaya Square
+- Navalny protests
+- Belarus protests — 2020 Belarusian protests
+- Sudan revolution — Sudanese Revolution
+- Kenya protests
+- Hirak — Algerian Hirak
+- Lebanon protests — October Revolution Lebanon
+- Chilean protests — Estallido social
+- Colombia national strike
+- Brazil protests 2013
+- Cacerolazo
+- Mothers of the Plaza de Mayo — Madres de Plaza de Mayo | Plaza de Mayo
+- Zapatistas — Zapatista uprising
+- Tlatelolco — Tlatelolco massacre
+- Cochabamba water war — Water War
+- Bolivian gas war
+- Caracazo
+- Thai protests — Red Shirts | Yellow Shirts
+- Syrian uprising
+- Gezi Park — Gezi Park protests | Taksim
+- Greek protests — Syntagma
+- Indignados — 15-M | 15M Movement
+- Nuit debout
+- French pension protests
+- Farmers' protests — Indian farmers' protest | Farmers protest
+- Shaheen Bagh
+- Chipko — Chipko movement
+- Narmada Bachao Andolan — Save Narmada
+- Anna Hazare — Jan Lokpal
+- Nirbhaya protests
+- Swadeshi movement
+- Khilafat movement
+- Bardoli Satyagraha
+- Kheda Satyagraha
+- Royal Indian Navy mutiny
+- Language Movement — Bhasha Andolan | 21 February
+- Bangladesh student protests — Quota reform movement
+- Keystone XL protests
+- G20 protests
+- J18
+- Carnival Against Capital
+- Critical Mass
+- Reclaim the Streets
+- Ende Gelände
+- Lützerath
+- Hambach Forest
+- Greta Thunberg strike — Skolstrejk för klimatet
 
-### Tier 3: known to fans (91)
+### Tier 3: known to fans (97)
 
 - Extinction Rebellion
 - XR
@@ -127,7 +253,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jabiluka blockade — Jabiluka | Roxby Downs blockade
 - Pine Gap protests
 - Bentley blockade — Leard blockade
-- Stop Adani
+- Stop Adani — Adani protests
 - Pilgrimage of Grace
 - Peasants' Revolt — Wat Tyler
 - Kett's Rebellion
@@ -148,10 +274,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Astor Place Riot
 - Draft riots — New York draft riots
 - Zoot Suit Riots
-- Watts riots
+- Watts riots — Watts
 - Detroit 1967
-- Rodney King riots — LA riots
-- Seattle WTO — Battle of Seattle
+- Rodney King riots — LA riots | 1992 Los Angeles riots
+- Seattle WTO — Battle of Seattle | Battle in Seattle
 - J20
 - Lantern Festival protest
 - May Fourth Movement — May Fourth
@@ -165,6 +291,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Potemkin mutiny
 - Lena massacre
 - Novocherkassk massacre
+- Iranian Revolution — 1979 Iranian Revolution
+- Carnation Revolution
+- Indian Rebellion of 1857 — Sepoy Mutiny | Indian Mutiny
+- Pride march — Pride parade
+- French Revolution
+- Russian Revolution — February Revolution
 
 ### Tier 6: rare jackpots (2)
 

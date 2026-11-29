@@ -6,48 +6,48 @@ Rules: Any city in mainland China, Hong Kong or Macau, by its current or older E
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (132 answers)
+## Accepted now (359 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Beijing — Peking | Peiking
-- Shanghai
-- Hong Kong — HK
+- Beijing — Peking | Peiking | Bejing | Beijin | Beiping | Khanbaliq | Dadu
+- Shanghai — Shangai
+- Hong Kong — HK | Kowloon
 
 ### Tier 2: common (10)
 
-- Shenzhen
-- Guangzhou — Canton
+- Shenzhen — Shenzen
+- Guangzhou — Canton | Kwangchow
 - Wuhan
-- Chengdu
-- Xi'an — Sian
-- Macau — Macao
+- Chengdu — Chengtu
+- Xi'an — Sian | Chang'an
+- Macau — Macao | Macao SAR
 - Chongqing — Chungking
 - Tianjin — Tientsin
 - Nanjing — Nanking
-- Hangzhou
+- Hangzhou — Hangchow
 
-### Tier 3: known to fans (53)
+### Tier 3: known to fans (280)
 
-- Suzhou
+- Suzhou — Soochow
 - Harbin
-- Qingdao — Tsingtao
-- Dalian
+- Qingdao — Tsingtao | Tsingtau
+- Dalian — Dairen | Port Dalny
 - Xiamen — Amoy
-- Kunming
-- Guilin
-- Lhasa
+- Kunming — Yunnan-fu
+- Guilin — Kweilin
+- Lhasa — Lasa
 - Shenyang — Mukden
 - Changsha
 - Zhengzhou
-- Jinan
+- Jinan — Tsinan
 - Ningbo
-- Fuzhou
+- Fuzhou — Foochow
 - Hefei
 - Nanning
-- Urumqi
+- Urumqi — Wulumuqi | Urumchi
 - Kashgar — Kashi
 - Dunhuang
 - Luoyang
@@ -65,12 +65,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shantou — Swatow
 - Qufu
 - Changchun
-- Taiyuan
+- Taiyuan — Taiyuen
 - Shijiazhuang
-- Lanzhou
+- Lanzhou — Lanchow
 - Xining
 - Yinchuan
-- Hohhot
+- Hohhot — Huhhot | Huhehaote
 - Guiyang
 - Nanchang
 - Wuxi
@@ -84,6 +84,233 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tangshan
 - Yichang
 - Jingdezhen
+- Shaoguan
+- Meizhou
+- Chaozhou
+- Jieyang
+- Shanwei
+- Heyuan
+- Qingyuan
+- Zhaoqing
+- Yunfu
+- Maoming
+- Yangjiang
+- Wuzhou
+- Yulin
+- Guigang
+- Qinzhou
+- Fangchenggang
+- Baise
+- Hechi
+- Hezhou
+- Laibin
+- Chongzuo
+- Qujing
+- Baoshan
+- Zhaotong
+- Pu'er
+- Tengchong
+- Shangri-La — Zhongdian
+- Ruili
+- Liupanshui
+- Anshun
+- Tongren
+- Bijie
+- Dazhou
+- Guang'an
+- Suining
+- Neijiang
+- Ya'an
+- Deyang
+- Guangyuan
+- Bazhong
+- Meishan
+- Ziyang
+- Dujiangyan
+- Kangding
+- Wanzhou
+- Fuling
+- Hanzhong
+- Ankang
+- Shangluo
+- Weinan
+- Tongchuan
+- Pingliang
+- Qingyang
+- Wuwei
+- Zhangye
+- Jiuquan
+- Dingxi
+- Longnan
+- Linxia
+- Haidong
+- Shizuishan
+- Wuzhong
+- Guyuan
+- Zhongwei
+- Ordos
+- Chifeng
+- Tongliao
+- Hulunbuir — Hailar
+- Manzhouli
+- Erenhot
+- Ulanqab
+- Wuhai
+- Bayannur
+- Anyang
+- Xinxiang
+- Jiaozuo
+- Puyang
+- Xuchang
+- Luohe
+- Sanmenxia
+- Nanyang
+- Shangqiu
+- Xinyang
+- Zhoukou
+- Zhumadian
+- Pingdingshan
+- Hebi
+- Dengfeng
+- Jining
+- Tai'an
+- Liaocheng
+- Dezhou
+- Binzhou
+- Dongying
+- Rizhao
+- Zaozhuang
+- Heze
+- Laiwu
+- Penglai
+- Qinhuangdao
+- Beidaihe
+- Zhangjiakou
+- Langfang
+- Cangzhou
+- Hengshui
+- Xingtai
+- Xiong'an
+- Yangquan
+- Changzhi
+- Jincheng
+- Shuozhou
+- Jinzhong
+- Yuncheng
+- Xinzhou
+- Linfen
+- Lüliang
+- Huai'an
+- Yancheng
+- Taizhou
+- Suqian
+- Kunshan
+- Changshu
+- Zhangjiagang
+- Jiangyin
+- Yixing
+- Wujiang
+- Zhoushan
+- Lishui
+- Quzhou
+- Wenling
+- Hengdian
+- Wuzhen
+- Tongxiang
+- Haining
+- Bengbu
+- Huainan
+- Huaibei
+- Ma'anshan
+- Tongling
+- Chuzhou
+- Fuyang
+- Lu'an
+- Bozhou
+- Chizhou
+- Xuancheng
+- Pingxiang
+- Xinyu
+- Yingtan
+- Ji'an
+- Yichun
+- Shangrao
+- Lushan
+- Longyan
+- Sanming
+- Nanping
+- Ningde
+- Wuyishan
+- Shiyan
+- Xiaogan
+- Huanggang
+- Xianning
+- Suizhou
+- Enshi
+- Ezhou
+- Huangshi
+- Jingmen
+- Shennongjia
+- Changde
+- Yiyang
+- Loudi
+- Shaoyang
+- Huaihua
+- Fenghuang
+- Chenzhou
+- Yongzhou
+- Siping
+- Liaoyuan
+- Tonghua
+- Baishan
+- Songyuan
+- Baicheng
+- Yanji
+- Hunchun
+- Dandong
+- Jinzhou
+- Yingkou
+- Fuxin
+- Liaoyang
+- Panjin
+- Tieling
+- Chaoyang
+- Huludao
+- Benxi
+- Lushun
+- Jixi
+- Hegang
+- Shuangyashan
+- Qitaihe
+- Heihe
+- Suihua
+- Mohe
+- Nyingchi
+- Qamdo — Chamdo
+- Nagqu
+- Gyantse
+- Tsetang — Zedang
+- Delingha
+- Yushu
+- Korla
+- Aksu
+- Yining — Ghulja
+- Altay
+- Hami — Kumul
+- Shihezi
+- Kuqa
+- Bole
+- Tacheng
+- Kuytun
+- Changji
+- Yarkand — Shache
+- Artux
+- Danzhou
+- Qionghai
+- Wenchang
+- Wanning
+- Boao
+- Sansha
 
 ### Tier 4: obscure (65)
 

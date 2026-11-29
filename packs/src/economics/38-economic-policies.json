@@ -9,7 +9,10 @@
    "answer": "New Deal",
    "aliases": [
     "Roosevelt's New Deal",
-    "Green New Deal"
+    "Green New Deal",
+    "FDR's New Deal",
+    "The new deal 1930s",
+    "Second New Deal"
    ],
    "tier": 1
   },
@@ -17,7 +20,10 @@
    "answer": "Marshall Plan",
    "aliases": [
     "European Recovery Program",
-    "European Recovery Programme"
+    "European Recovery Programme",
+    "Marshal Plan",
+    "Marshall Aid",
+    "ERP"
    ],
    "tier": 1
   },
@@ -25,12 +31,19 @@
    "answer": "Five-Year Plan",
    "aliases": [
     "Five-Year Plans",
-    "First Five-Year Plan"
+    "First Five-Year Plan",
+    "Stalin's Five-Year Plan",
+    "Soviet Five-Year Plan",
+    "Piatiletka"
    ],
    "tier": 1
   },
   {
    "answer": "Great Leap Forward",
+   "aliases": [
+    "Great Leap",
+    "Mao's Great Leap Forward"
+   ],
    "tier": 1
   },
   {
@@ -40,7 +53,8 @@
     "Trickle-down",
     "Trickle down economics",
     "Supply-side economics",
-    "Supply side"
+    "Supply side",
+    "Reaganonmics"
    ],
    "tier": 1
   },
@@ -49,7 +63,9 @@
    "aliases": [
     "Thatcher's reforms",
     "Privatisation",
-    "Privatization"
+    "Privatization",
+    "Thatcherite reforms",
+    "Thatcher privatisation"
    ],
    "tier": 1
   },
@@ -92,7 +108,9 @@
    "answer": "Austerity",
    "aliases": [
     "Austerity measures",
-    "Age of Austerity"
+    "Age of Austerity",
+    "Osborne austerity",
+    "Greek austerity"
    ],
    "tier": 2
   },
@@ -100,7 +118,8 @@
    "answer": "Quantitative easing",
    "aliases": [
     "QE",
-    "Money printing"
+    "Money printing",
+    "Quantitive easing"
    ],
    "tier": 2
   },
@@ -120,7 +139,9 @@
     "Floating of the dollar",
     "Float the dollar",
     "Dollar float",
-    "Floating the Australian dollar"
+    "Floating the Australian dollar",
+    "Hawke dollar float",
+    "Floating exchange rate"
    ],
    "tier": 2
   },
@@ -230,6 +251,7 @@
     "Kevin 07 stimulus",
     "Rudd stimulus",
     "Stimulus cheques",
+    "Stimulus checks",
     "Pink batts",
     "Home Insulation Program",
     "Building the Education Revolution",
@@ -472,6 +494,9 @@
   },
   {
    "answer": "Doi Moi",
+   "aliases": [
+    "Doi Moi reforms"
+   ],
    "tier": 2
   },
   {
@@ -1049,6 +1074,719 @@
    ],
    "tier": 6,
    "lore": "Around 594 BC the Athenian Solon cancelled debts and freed those enslaved for them: \"the shaking-off of burdens\"."
+  },
+  {
+   "answer": "Trumponomics",
+   "tier": 3,
+   "aliases": [
+    "Trump tariffs",
+    "Liberation Day tariffs",
+    "Reciprocal tariffs"
+   ]
+  },
+  {
+   "answer": "Tax Cuts and Jobs Act",
+   "tier": 3,
+   "aliases": [
+    "Trump tax cuts"
+   ]
+  },
+  {
+   "answer": "Bush tax cuts",
+   "tier": 3
+  },
+  {
+   "answer": "Kemp-Roth",
+   "tier": 3
+  },
+  {
+   "answer": "Whip Inflation Now",
+   "tier": 3,
+   "aliases": [
+    "WIN buttons"
+   ]
+  },
+  {
+   "answer": "Nixon price controls",
+   "tier": 3,
+   "aliases": [
+    "Wage and price controls"
+   ]
+  },
+  {
+   "answer": "Volcker rule",
+   "tier": 3
+  },
+  {
+   "answer": "Cash for Clunkers",
+   "tier": 3
+  },
+  {
+   "answer": "Paycheck Protection Program",
+   "tier": 3,
+   "aliases": [
+    "PPP loans"
+   ]
+  },
+  {
+   "answer": "CARES Act",
+   "tier": 3
+  },
+  {
+   "answer": "NAFTA",
+   "tier": 3,
+   "aliases": [
+    "North American Free Trade Agreement"
+   ]
+  },
+  {
+   "answer": "USMCA",
+   "tier": 3
+  },
+  {
+   "answer": "GI Bill",
+   "tier": 3
+  },
+  {
+   "answer": "Social Security Act",
+   "tier": 3,
+   "aliases": [
+    "Social Security"
+   ]
+  },
+  {
+   "answer": "Federal Reserve Act",
+   "tier": 3
+  },
+  {
+   "answer": "Emergency Banking Act",
+   "tier": 3,
+   "aliases": [
+    "Bank holiday"
+   ]
+  },
+  {
+   "answer": "Works Progress Administration",
+   "tier": 3,
+   "aliases": [
+    "WPA"
+   ]
+  },
+  {
+   "answer": "National Recovery Administration",
+   "tier": 3,
+   "aliases": [
+    "NRA"
+   ]
+  },
+  {
+   "answer": "Civilian Conservation Corps",
+   "tier": 3,
+   "aliases": [
+    "CCC"
+   ]
+  },
+  {
+   "answer": "Tennessee Valley Authority",
+   "tier": 3,
+   "aliases": [
+    "TVA"
+   ]
+  },
+  {
+   "answer": "Agricultural Adjustment Act",
+   "tier": 3
+  },
+  {
+   "answer": "Homestead Act",
+   "tier": 3
+  },
+  {
+   "answer": "Morrill Act",
+   "tier": 3
+  },
+  {
+   "answer": "American System",
+   "tier": 3,
+   "aliases": [
+    "Hamilton's financial plan",
+    "Hamiltonian economics"
+   ]
+  },
+  {
+   "answer": "Embargo Act",
+   "tier": 3
+  },
+  {
+   "answer": "Dollar diplomacy",
+   "tier": 3
+  },
+  {
+   "answer": "Interstate Highway Act",
+   "tier": 3
+  },
+  {
+   "answer": "Medicaid",
+   "tier": 3
+  },
+  {
+   "answer": "Furlough",
+   "tier": 3,
+   "aliases": [
+    "Furlough scheme",
+    "Coronavirus Job Retention Scheme"
+   ]
+  },
+  {
+   "answer": "Eat Out to Help Out",
+   "tier": 3
+  },
+  {
+   "answer": "Help to Buy",
+   "tier": 3
+  },
+  {
+   "answer": "Universal Credit",
+   "tier": 3
+  },
+  {
+   "answer": "Big Society",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Powerhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Levelling up",
+   "tier": 3
+  },
+  {
+   "answer": "Mini-budget",
+   "tier": 3,
+   "aliases": [
+    "Truss mini-budget",
+    "Trussonomics"
+   ]
+  },
+  {
+   "answer": "Bank of England independence",
+   "tier": 3
+  },
+  {
+   "answer": "Exchange Rate Mechanism",
+   "tier": 3,
+   "aliases": [
+    "ERM"
+   ]
+  },
+  {
+   "answer": "Golden rule",
+   "tier": 3
+  },
+  {
+   "answer": "Stop-go",
+   "tier": 3
+  },
+  {
+   "answer": "Social Contract",
+   "tier": 3
+  },
+  {
+   "answer": "Selsdon programme",
+   "tier": 3
+  },
+  {
+   "answer": "Prices and incomes policy",
+   "tier": 3
+  },
+  {
+   "answer": "Nationalisation",
+   "tier": 3,
+   "aliases": [
+    "Nationalization"
+   ]
+  },
+  {
+   "answer": "Clause IV",
+   "tier": 3
+  },
+  {
+   "answer": "Bedroom tax",
+   "tier": 3
+  },
+  {
+   "answer": "Windfall tax",
+   "tier": 3
+  },
+  {
+   "answer": "Bank levy",
+   "tier": 3
+  },
+  {
+   "answer": "Quantitative tightening",
+   "tier": 3,
+   "aliases": [
+    "QT"
+   ]
+  },
+  {
+   "answer": "Hawke-Keating reforms",
+   "tier": 3
+  },
+  {
+   "answer": "Button car plan",
+   "tier": 3,
+   "aliases": [
+    "Button Plan"
+   ]
+  },
+  {
+   "answer": "Working Nation",
+   "tier": 3
+  },
+  {
+   "answer": "One Nation statement",
+   "tier": 3
+  },
+  {
+   "answer": "Fightback!",
+   "tier": 3
+  },
+  {
+   "answer": "HomeBuilder",
+   "tier": 3
+  },
+  {
+   "answer": "First Home Owner Grant",
+   "tier": 3,
+   "aliases": [
+    "First home buyers grant"
+   ]
+  },
+  {
+   "answer": "Baby bonus",
+   "tier": 3
+  },
+  {
+   "answer": "HECS",
+   "tier": 3,
+   "aliases": [
+    "HECS-HELP"
+   ]
+  },
+  {
+   "answer": "Instant asset write-off",
+   "tier": 3
+  },
+  {
+   "answer": "Stage 3 tax cuts",
+   "tier": 3,
+   "aliases": [
+    "Stage three tax cuts"
+   ]
+  },
+  {
+   "answer": "Future Made in Australia",
+   "tier": 3
+  },
+  {
+   "answer": "NDIS",
+   "tier": 3,
+   "aliases": [
+    "National Disability Insurance Scheme"
+   ]
+  },
+  {
+   "answer": "Whitlam tariff cut",
+   "tier": 3,
+   "aliases": [
+    "25 per cent tariff cut"
+   ]
+  },
+  {
+   "answer": "Bank nationalisation",
+   "tier": 3
+  },
+  {
+   "answer": "Post-war reconstruction",
+   "tier": 3
+  },
+  {
+   "answer": "Premiers' Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Lang Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Niemeyer plan",
+   "tier": 3
+  },
+  {
+   "answer": "Think Big",
+   "tier": 3
+  },
+  {
+   "answer": "Muldoon wage and price freeze",
+   "tier": 3
+  },
+  {
+   "answer": "Ruthanasia",
+   "tier": 3,
+   "aliases": [
+    "Mother of all budgets"
+   ]
+  },
+  {
+   "answer": "Schuman Plan",
+   "tier": 3,
+   "aliases": [
+    "ECSC",
+    "European Coal and Steel Community"
+   ]
+  },
+  {
+   "answer": "Delors plan",
+   "tier": 3
+  },
+  {
+   "answer": "Lisbon Strategy",
+   "tier": 3
+  },
+  {
+   "answer": "NextGenerationEU",
+   "tier": 3
+  },
+  {
+   "answer": "Juncker Plan",
+   "tier": 3
+  },
+  {
+   "answer": "European Green Deal",
+   "tier": 3
+  },
+  {
+   "answer": "Greek bailout",
+   "tier": 3,
+   "aliases": [
+    "Troika"
+   ]
+  },
+  {
+   "answer": "Tournant de la rigueur",
+   "tier": 3,
+   "aliases": [
+    "Mitterrand's U-turn"
+   ]
+  },
+  {
+   "answer": "35-hour week",
+   "tier": 3
+  },
+  {
+   "answer": "Four Year Plan",
+   "tier": 3,
+   "aliases": [
+    "Nazi Four Year Plan"
+   ]
+  },
+  {
+   "answer": "MEFO bills",
+   "tier": 3
+  },
+  {
+   "answer": "Autarky",
+   "tier": 3
+  },
+  {
+   "answer": "Etatism",
+   "tier": 3,
+   "aliases": [
+    "Kemalist etatism"
+   ]
+  },
+  {
+   "answer": "Nasserism",
+   "tier": 3
+  },
+  {
+   "answer": "White Revolution Iran",
+   "tier": 3
+  },
+  {
+   "answer": "Land reform",
+   "tier": 3
+  },
+  {
+   "answer": "Agrarian reform",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican oil expropriation",
+   "tier": 3
+  },
+  {
+   "answer": "Bolivarian Revolution",
+   "tier": 3,
+   "aliases": [
+    "Chavismo"
+   ]
+  },
+  {
+   "answer": "Kirchnerism",
+   "tier": 3
+  },
+  {
+   "answer": "Mileinomics",
+   "tier": 3,
+   "aliases": [
+    "Milei's chainsaw"
+   ]
+  },
+  {
+   "answer": "Plan Colombia",
+   "tier": 3
+  },
+  {
+   "answer": "Household responsibility system",
+   "tier": 3
+  },
+  {
+   "answer": "Dual circulation",
+   "tier": 3
+  },
+  {
+   "answer": "Third Front",
+   "tier": 3
+  },
+  {
+   "answer": "Hukou reform",
+   "tier": 3
+  },
+  {
+   "answer": "Saemaul Undong",
+   "tier": 3,
+   "aliases": [
+    "New Village Movement"
+   ]
+  },
+  {
+   "answer": "Heavy and Chemical Industry Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Dodge Line",
+   "tier": 3
+  },
+  {
+   "answer": "Zaibatsu dissolution",
+   "tier": 3
+  },
+  {
+   "answer": "Koizumi reforms",
+   "tier": 3,
+   "aliases": [
+    "Postal privatisation"
+   ]
+  },
+  {
+   "answer": "CPF",
+   "tier": 3,
+   "aliases": [
+    "Central Provident Fund"
+   ]
+  },
+  {
+   "answer": "Modern Monetary Theory",
+   "tier": 3,
+   "aliases": [
+    "MMT"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Universal basic income",
+   "tier": 3,
+   "aliases": [
+    "UBI"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Georgism",
+   "tier": 3,
+   "aliases": [
+    "Land value tax",
+    "Single tax"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Flat tax",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tobin tax",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Inflation targeting",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zero interest rate policy",
+   "tier": 3,
+   "aliases": [
+    "ZIRP"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Negative interest rates",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yield curve control",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Forward guidance",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Currency board",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dollarization",
+   "tier": 3,
+   "aliases": [
+    "Dollarisation"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Capital controls",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Third Way",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sound money",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Degrowth",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Distributism",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Social credit",
+   "tier": 3,
+   "aliases": [
+    "Douglas social credit"
+   ],
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "Austrian economics",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
   }
  ],
  "traps": [

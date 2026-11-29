@@ -6,24 +6,24 @@ Rules: Any famous computer, computer model or AI from history, fiction or film, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (266 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
 - HAL 9000 — HAL
-- Apple Macintosh — Macintosh | Mac | Apple Mac
-- iMac
+- Apple Macintosh — Macintosh | Mac | Apple Mac | Macintosh 128K | Original Macintosh | Mac Classic
+- iMac — iMac G3 | Bondi Blue iMac
 - ENIAC
-- Deep Blue
+- Deep Blue — IBM Deep Blue
 
 ### Tier 2: common (36)
 
 - Commodore 64 — C64 | Commodore
-- ZX Spectrum — Spectrum | Sinclair Spectrum
-- Apple II — Apple I
-- IBM PC — IBM Personal Computer
+- ZX Spectrum — Spectrum | Sinclair Spectrum | Speccy
+- Apple II — Apple I | Apple IIe
+- IBM PC — IBM Personal Computer | IBM 5150 | IBM PC XT | IBM PC AT
 - Colossus
 - Enigma machine
 - Enigma
@@ -42,31 +42,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gemini
 - MacBook — MacBook Air | MacBook Pro | PowerBook | iBook
 - Amiga — Commodore Amiga
-- Atari ST — Atari 800 | Atari
-- BBC Micro
-- Raspberry Pi
-- Cray-1 — Cray
+- Atari ST — Atari 800 | Atari | Atari 400
+- BBC Micro — BBC Microcomputer | Acorn BBC Micro
+- Raspberry Pi — RasPi
+- Cray-1 — Cray | Cray-2 | Cray supercomputer
 - UNIVAC — UNIVAC I
-- Analytical Engine — Difference Engine | Babbage's engine
+- Analytical Engine — Difference Engine | Babbage's engine | Babbage's Analytical Engine | Babbage Difference Engine
 - Antikythera mechanism
 - Antikythera
 - Z3 — Zuse Z3
 - Manchester Baby — Baby | SSEM
 - EDSAC
 - CSIRAC
-- Apollo Guidance Computer — AGC
+- Apollo Guidance Computer — AGC | Apollo computer
 - Lisa — Apple Lisa
 
-### Tier 3: known to fans (38)
+### Tier 3: known to fans (224)
 
 - NeXT — NeXTcube
 - Osborne 1
-- TRS-80 — Tandy
+- TRS-80 — Tandy | Trash-80
 - Microbee
 - Dick Smith VZ200 — VZ200
 - Amstrad CPC — Amstrad
 - MSX
-- ThinkPad
+- ThinkPad — IBM ThinkPad | Lenovo ThinkPad
 - Chromebook
 - Surface — Microsoft Surface
 - Dell
@@ -76,8 +76,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frontier
 - Summit
 - El Capitan
-- Joshua — WOPR
-- KITT
+- Joshua — WOPR | War Operation Plan Response
+- KITT — Knight Industries Two Thousand
 - Holly
 - Zen — Orac
 - Ultron
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wintermute
 - Multivac
 - Marvin
-- Master Control Program — MCP
+- Master Control Program — MCP | Master Control
 - GLaDOS
 - SHODAN
 - Cerebro
@@ -97,6 +97,192 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ziggy
 - Max Headroom
 - Gerty
+- Commodore VIC-20 — VIC-20
+- Commodore PET — PET
+- ZX81 — Sinclair ZX81
+- ZX80
+- Manchester Mark 1
+- Ferranti Mark 1
+- AlphaFold
+- Acorn Archimedes — Archimedes
+- Acorn Electron
+- Dragon 32
+- Oric-1 — Oric
+- Jupiter Ace
+- Sinclair QL
+- Amstrad PCW
+- Sharp MZ-80K
+- Tandy Color Computer — CoCo
+- TI-99/4A
+- Coleco Adam
+- Apple III
+- Apple IIGS
+- Macintosh SE
+- Macintosh II
+- Macintosh Portable
+- Power Mac — Power Macintosh
+- Power Mac G4 Cube — G4 Cube
+- Mac Pro
+- Mac mini
+- Mac Studio
+- eMac
+- iPad
+- Apple Newton — Newton | MessagePad
+- PalmPilot
+- Psion
+- Altair 8800 — Altair
+- IMSAI 8080
+- Kenbak-1
+- Xerox Alto — Alto
+- Xerox Star
+- PDP-1
+- PDP-8
+- PDP-11
+- VAX
+- IBM System/360 — System/360
+- IBM 701
+- IBM 704
+- IBM 1401
+- Harvard Mark I — ASCC
+- Atanasoff-Berry Computer — ABC
+- EDVAC
+- LEO — LEO I | Lyons Electronic Office
+- Pilot ACE
+- Whirlwind
+- SAGE
+- ILLIAC
+- MANIAC
+- JOHNNIAC
+- Ferranti Atlas — Atlas
+- CDC 6600
+- Cray X-MP
+- Connection Machine
+- Blue Gene — IBM Blue Gene
+- Roadrunner
+- Tianhe-2 — Tianhe
+- Sunway TaihuLight
+- Earth Simulator
+- K computer
+- Aurora
+- Osborne Executive
+- Compaq Portable
+- Kaypro
+- Commodore 128
+- Commodore Plus/4
+- Commodore 16
+- Amiga 500
+- Amiga 1200
+- Atari Falcon
+- NeXTstation
+- SGI Indy — Silicon Graphics
+- SPARCstation — Sun SPARCstation
+- IBM PS/2
+- PCjr — IBM PCjr
+- Tandy 1000
+- Gateway 2000
+- Dell XPS
+- Alienware
+- HP Pavilion
+- VAIO — Sony VAIO
+- Toshiba Satellite
+- Eee PC — ASUS Eee PC
+- OLPC — XO laptop | One Laptop per Child
+- Surface Pro
+- EDSAC 2
+- WREDAC
+- SILLIAC
+- UTECOM
+- Dick Smith Wizard
+- System 80
+- Exidy Sorcerer
+- Amstrad 1512
+- Sega SC-3000
+- MSX2
+- NEC PC-8801 — PC-88
+- NEC PC-98 — PC-98
+- Sharp X68000
+- FM Towns
+- Elektronika BK — BK-0010
+- Agat
+- Pravetz
+- Colossus Mark 2
+- Lorenz cipher — Lorenz SZ42 | Tunny
+- Zuse Z1 — Z1
+- Zuse Z4 — Z4
+- Perceptron — Mark I Perceptron
+- ELIZA
+- SHRDLU
+- Dendral
+- MYCIN
+- Shakey — Shakey the Robot
+- Chinook
+- Logic Theorist
+- Stockfish
+- Leela Chess Zero
+- AlphaStar
+- Libratus
+- Pluribus
+- Deep Crack
+- Pascaline
+- Stepped Reckoner
+- Curta
+- Hollerith tabulator — Hollerith machine
+- Tay
+- Sydney — Bing Sydney
+- Bard
+- Copilot
+- Grok
+- Llama
+- DALL-E
+- GPT-4 — GPT-3 | GPT
+- Midjourney
+- The Earth computer
+- Colossus Forbin — Colossus: The Forbin Project
+- Guardian
+- Alpha 60
+- Proteus
+- Edgar
+- LCARS — Star Trek computer
+- The Machine
+- Red Queen
+- AM — Allied Mastercomputer
+- Mike — Mycroft Holmes
+- Neuromancer
+- The Matrix
+- The Architect
+- Agent Smith
+- AIDA
+- EDI
+- 343 Guilty Spark
+- Friend Computer
+- Eddie
+- Hactar
+- Pip-Boy
+- ZORAC
+- Dr Know
+- Gideon
+- Karen
+- Culture Minds
+- SID 6.7
+- TRON
+- CLU
+- Sark
+- SAL 9000
+- Auto
+- Data
+- Ash
+- Bishop
+- David
+- EVE
+- WALL-E
+- Baymax
+- Bender
+- Robby the Robot
+- R2-D2
+- C-3PO
+- K-9
+- Twiki
+- Vision
 
 ### Tier 6: rare jackpots (1)
 

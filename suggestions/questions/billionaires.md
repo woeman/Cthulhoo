@@ -6,69 +6,69 @@ Rules: Anyone whose wealth reached a billion US dollars in today's money, by ful
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (186 answers)
+## Accepted now (347 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Elon Musk — Musk | Elon | Elon Reeve Musk
-- Jeff Bezos — Bezos | Jeffrey Bezos | Jeff Bezoz
-- Bill Gates — Gates | William Gates | William Henry Gates
-- Mark Zuckerberg — Zuckerberg | Zuck | Mark Zuckerburg | Zuckerburg
-- Warren Buffett — Buffett | Warren Buffet | Buffet | Oracle of Omaha
-- Donald Trump — Trump | Donald J Trump | The Donald
-- Gina Rinehart — Rinehart | Georgina Rinehart | Gina Reinhart | Reinhart | Gina Rhinehart
+- Elon Musk — Musk | Elon | Elon Reeve Musk | Elan Musk | Musky
+- Jeff Bezos — Bezos | Jeffrey Bezos | Jeff Bezoz | Jeffery Bezos | Jeff Besos | Besos
+- Bill Gates — Gates | William Gates | William Henry Gates | Billy Gates | William H Gates
+- Mark Zuckerberg — Zuckerberg | Zuck | Mark Zuckerburg | Zuckerburg | Mark Zukerberg | Zukerberg
+- Warren Buffett — Buffett | Warren Buffet | Buffet | Oracle of Omaha | Warren Buffit | Sage of Omaha
+- Donald Trump — Trump | Donald J Trump | The Donald | Donald John Trump | President Trump
+- Gina Rinehart — Rinehart | Georgina Rinehart | Gina Reinhart | Reinhart | Gina Rhinehart | Gina Reinheart | Gina Rheinhart
 
 ### Tier 2: common (76)
 
-- Larry Ellison — Ellison | Lawrence Ellison
+- Larry Ellison — Ellison | Lawrence Ellison | Larry Elison
 - Larry Page — Page | Lawrence Page
-- Sergey Brin — Brin | Sergei Brin
-- Steve Ballmer — Ballmer | Steve Balmer
-- Bernard Arnault — Arnault | Bernard Arnaud
-- Jensen Huang — Huang
+- Sergey Brin — Brin | Sergei Brin | Sergey Bryn
+- Steve Ballmer — Ballmer | Steve Balmer | Steven Ballmer
+- Bernard Arnault — Arnault | Bernard Arnaud | Bernard Arnaut
+- Jensen Huang — Huang | Jen-Hsun Huang
 - Michael Bloomberg — Bloomberg | Mike Bloomberg
 - Richard Branson — Branson | Sir Richard Branson
 - Oprah Winfrey — Oprah | Winfrey
 - Kanye West — Ye | Kanye
-- Jay-Z — Shawn Carter
-- Rihanna — Robyn Fenty | Riri
-- Taylor Swift — Swift | Taylor Swfit | Tay Tay
-- Kim Kardashian — Kardashian | Kim K | Kylie Jenner | Jenner
-- Michael Jordan — Jordan | MJ
+- Jay-Z — Shawn Carter | Jay Zee
+- Rihanna — Robyn Fenty | Riri | Rhianna | Rihana
+- Taylor Swift — Swift | Taylor Swfit | Tay Tay | Taylor Alison Swift
+- Kim Kardashian — Kardashian | Kim K | Kylie Jenner | Jenner | Kim Kardashian West
+- Michael Jordan — Jordan | MJ | Micheal Jordan
 - George Lucas — Lucas
 - Steven Spielberg — Spielberg
 - J K Rowling — Rowling | Joanne Rowling
 - Mark Cuban — Cuban
 - Jack Ma — Ma Yun
-- Mukesh Ambani — Ambani | Gautam Adani | Adani
+- Mukesh Ambani — Ambani | Gautam Adani | Adani | Anil Ambani | Dhirubhai Ambani | Mukesh Ambany
 - Carlos Slim — Slim | Carlos Slim Helu
 - Amancio Ortega — Ortega
-- Andrew Forrest — Twiggy Forrest | Twiggy | Forrest | Andrew Twiggy Forrest
+- Andrew Forrest — Twiggy Forrest | Twiggy | Forrest | Andrew Twiggy Forrest | Andrew Forest
 - Clive Palmer — Palmer
 - Kerry Packer — Packer | James Packer | Frank Packer | Packers
-- Rupert Murdoch — Murdoch | Lachlan Murdoch | Keith Murdoch
+- Rupert Murdoch — Murdoch | Lachlan Murdoch | Keith Murdoch | Rupert Murdock
 - Anthony Pratt — Pratt | Richard Pratt
 - Frank Lowy — Lowy
-- Harry Triguboff — Triguboff | High-Rise Harry
+- Harry Triguboff — Triguboff | High-Rise Harry | Harry Trigaboff
 - Mike Cannon-Brookes — Cannon-Brookes | Scott Farquhar | Farquhar
 - Melanie Perkins — Perkins | Cliff Obrecht | Obrecht
 - Lindsay Fox — Fox | Linfox
 - Gerry Harvey — Harvey
 - Solomon Lew — Lew
 - Kerry Stokes — Stokes
-- John D Rockefeller — Rockefeller | John Rockefeller | JD Rockefeller | Rockerfeller
+- John D Rockefeller — Rockefeller | John Rockefeller | JD Rockefeller | Rockerfeller | Rockafeller
 - Andrew Carnegie — Carnegie
 - Henry Ford — Ford
-- Cornelius Vanderbilt — Vanderbilt
+- Cornelius Vanderbilt — Vanderbilt | Commodore Vanderbilt
 - J P Morgan — John Pierpont Morgan | Morgan
-- Howard Hughes — Hughes
+- Howard Hughes — Hughes | Howard Hughs
 - William Randolph Hearst — Hearst
-- Mansa Musa — Musa | Musa I
+- Mansa Musa — Musa | Musa I | Mansa Moussa
 - Walton — Sam Walton | Alice Walton | Jim Walton | Rob Walton | Waltons
-- Koch — Charles Koch | David Koch | Koch brothers
-- Steve Jobs — Jobs | Laurene Powell Jobs
+- Koch — Charles Koch | David Koch | Koch brothers | Koch Industries | Bill Koch | Fred Koch
+- Steve Jobs — Jobs | Laurene Powell Jobs | Steven Jobs
 - Tim Cook — Cook
 - Peter Thiel — Thiel
 - George Soros — Soros
@@ -79,13 +79,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paul Allen — Allen
 - Jack Dorsey — Dorsey
 - Sam Altman — Altman
-- Masayoshi Son — Son
+- Masayoshi Son — Son | Masa Son
 - Ken Griffin — Griffin
 - Jim Simons — Simons
 - Ray Dalio — Dalio
-- Stephen Schwarzman — Schwarzman
-- Carl Icahn — Icahn
-- Roman Abramovich — Abramovich
+- Stephen Schwarzman — Schwarzman | Steve Schwarzman | Schwartzman
+- Carl Icahn — Icahn | Carl Ichan
+- Roman Abramovich — Abramovich | Abramovic
 - Li Ka-shing — Ka-shing
 - Francoise Bettencourt Meyers — Bettencourt | Liliane Bettencourt
 - Dietrich Mateschitz — Mateschitz
@@ -99,7 +99,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Graeme Hart — Hart | Christopher Chandler | Chandler | Richard Chandler
 - Larry Fink — Fink | Jamie Dimon | Dimon
 
-### Tier 3: known to fans (102)
+### Tier 3: known to fans (263)
 
 - Alisher Usmanov — Usmanov
 - Oleg Deripaska — Deripaska
@@ -203,6 +203,167 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alan Bond — Bond
 - Peter Abeles — Abeles
 - Rose Hancock — Rose Porteous | Porteous
+- Evan Spiegel — Spiegel
+- Brian Chesky — Chesky
+- Daniel Ek
+- Reed Hastings
+- Marc Benioff — Benioff
+- Michael Saylor — Saylor
+- Vitalik Buterin — Buterin
+- Drew Houston
+- Jan Koum — Koum
+- Brian Acton
+- Kevin Systrom — Systrom
+- Lisa Su
+- Eric Schmidt
+- Reid Hoffman
+- Sheryl Sandberg — Sandberg
+- Marc Andreessen — Andreessen
+- Vinod Khosla — Khosla
+- John Doerr
+- Pierre Omidyar — Omidyar
+- Jeff Skoll — Skoll
+- Garrett Camp
+- Tobias Lutke — Tobi Lutke | Lütke
+- Patrick Collison — John Collison | Collison brothers
+- Palmer Luckey
+- Dylan Field
+- Alexandr Wang
+- Stan Kroenke — Kroenke
+- Jerry Jones
+- Robert Kraft
+- Shahid Khan
+- Steve Wynn — Wynn
+- Kirk Kerkorian — Kerkorian
+- Tilman Fertitta — Fertitta
+- Bernie Ecclestone — Ecclestone
+- Mike Ashley
+- Philip Green
+- Alan Sugar — Lord Sugar
+- Denise Coates
+- Anthony Bamford — Bamford
+- Joe Lewis
+- Len Blavatnik — Blavatnik
+- Yuri Milner
+- David Reuben — Simon Reuben | Reuben brothers
+- Barclay brothers
+- Hinduja brothers — Hinduja | Gopichand Hinduja | Srichand Hinduja
+- Duke of Westminster — Hugh Grosvenor
+- Mikhail Fridman — Fridman
+- Viktor Vekselberg — Vekselberg
+- Boris Berezovsky — Berezovsky
+- Mikhail Khodorkovsky — Khodorkovsky
+- Gennady Timchenko — Timchenko
+- Alexey Mordashov — Mordashov
+- Pavel Durov — Durov
+- Rinat Akhmetov — Akhmetov
+- Ihor Kolomoyskyi — Kolomoisky
+- Petro Poroshenko — Poroshenko
+- Silvio Berlusconi — Berlusconi
+- Gianni Agnelli — Agnelli
+- Michele Ferrero — Giovanni Ferrero
+- Dieter Schwarz
+- Karl Albrecht — Theo Albrecht | Aldi brothers
+- Susanne Klatten — Stefan Quandt | Quandt family
+- Hasso Plattner — Plattner
+- Klaus-Michael Kuhne — Kühne
+- François Pinault — Pinault
+- Alain Wertheimer — Gerard Wertheimer | Wertheimer brothers
+- Xavier Niel
+- Vincent Bolloré — Bolloré
+- Serge Dassault — Dassault
+- Patrick Drahi — Drahi
+- Isak Andic
+- Jorge Paulo Lemann — Lemann
+- Joseph Safra — Safra
+- Iris Fontbona
+- Ricardo Salinas Pliego
+- Germán Larrea
+- Marcos Galperin
+- Lee Kun-hee — Lee Jae-yong
+- Tadashi Yanai — Yanai
+- Hiroshi Mikitani — Mikitani
+- Akio Toyoda
+- Lee Shau-kee
+- Robert Kuok — Kuok
+- Budi Hartono — Michael Hartono | Hartono brothers
+- Dhanin Chearavanont — Chearavanont
+- Chalerm Yoovidhya — Yoovidhya
+- Henry Sy
+- Wang Jianlin
+- Lei Jun
+- Robin Li
+- Zeng Yuqun
+- Wang Chuanfu
+- William Ding — Ding Lei
+- Yang Huiyan
+- Xu Jiayin
+- Richard Liu — Liu Qiangdong
+- Joseph Tsai
+- Terry Gou
+- Li Shufu
+- Kumar Mangalam Birla — Birla
+- Savitri Jindal — Jindal
+- Uday Kotak — Kotak
+- Dilip Shanghvi
+- Radhakishan Damani — Damani
+- Sunil Mittal
+- Anand Mahindra — Mahindra
+- Vijay Mallya — Mallya
+- Narayana Murthy — N R Narayana Murthy
+- Nandan Nilekani — Nilekani
+- Mohammed bin Salman — MBS
+- Prince Alwaleed — Alwaleed bin Talal
+- Sheikh Mansour
+- Mohamed Al-Fayed — Al-Fayed
+- Nassef Sawiris
+- Mike Adenuga — Adenuga
+- Abdulsamad Rabiu
+- Folorunsho Alakija — Alakija
+- Patrice Motsepe — Motsepe
+- Strive Masiyiwa — Masiyiwa
+- Koos Bekker
+- Galen Weston — Garfield Weston
+- Ken Thomson — David Thomson | Thomson family
+- Edgar Bronfman — Bronfman
+- Jim Pattison
+- Chip Wilson
+- Eli Broad
+- Les Wexner — Wexner
+- Estée Lauder — Leonard Lauder | Ronald Lauder
+- Ronald Perelman — Perelman
+- Michael Milken — Milken
+- Sumner Redstone — Redstone
+- Charles Schwab
+- Henry Kravis — Kravis
+- Leon Black
+- David Rubenstein — Rubenstein
+- Paul Tudor Jones
+- Stanley Druckenmiller — Druckenmiller
+- Phil Anschutz — Anschutz
+- Harold Hamm
+- Jeff Yass
+- Robert Mercer
+- Miriam Adelson
+- Tom Steyer — Steyer
+- J B Pritzker — Pritzker | Pritzker family
+- Conrad Hilton
+- Walt Disney
+- J Paul Getty Jr — Gordon Getty
+- Howard Schultz — Schultz
+- Mark Pincus
+- Marc Lore
+- Sean Combs — Diddy | P Diddy
+- Cristiano Ronaldo
+- Roger Federer
+- Shah Rukh Khan
+- Beyoncé
+- Nick Molnar
+- Chau Chak Wing
+- Paul Ramsay
+- John Kinghorn
+- Bruce Gordon
+- Robin Khuda
 
 ### Tier 6: rare jackpots (1)
 

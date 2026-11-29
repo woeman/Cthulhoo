@@ -11,7 +11,10 @@
     "Bond",
     "007",
     "Double O Seven",
-    "Agent 007"
+    "Agent 007",
+    "Bond James Bond",
+    "Jame Bond",
+    "Commander Bond"
    ],
    "tier": 1
   },
@@ -19,7 +22,8 @@
    "answer": "Mata Hari",
    "aliases": [
     "Margaretha Zelle",
-    "Margaretha MacLeod"
+    "Margaretha MacLeod",
+    "Mata Harry"
    ],
    "tier": 1
   },
@@ -27,7 +31,8 @@
    "answer": "Jason Bourne",
    "aliases": [
     "Bourne",
-    "David Webb"
+    "David Webb",
+    "The Bourne Identity"
    ],
    "tier": 1
   },
@@ -35,7 +40,9 @@
    "answer": "Kim Philby",
    "aliases": [
     "Philby",
-    "Harold Philby"
+    "Harold Philby",
+    "Harold Kim Philby",
+    "Kim Philbey"
    ],
    "tier": 1
   },
@@ -49,7 +56,8 @@
   {
    "answer": "Austin Powers",
    "aliases": [
-    "International Man of Mystery"
+    "International Man of Mystery",
+    "Austin Danger Powers"
    ],
    "tier": 1
   },
@@ -58,7 +66,8 @@
    "aliases": [
     "Cambridge Spies",
     "Cambridge spy ring",
-    "Cambridge Four"
+    "Cambridge Four",
+    "Cambridge Ring"
    ],
    "tier": 2
   },
@@ -101,21 +110,24 @@
    "answer": "Julius Rosenberg",
    "aliases": [
     "Ethel Rosenberg",
-    "Rosenbergs"
+    "Rosenbergs",
+    "Julius and Ethel Rosenberg"
    ],
    "tier": 2
   },
   {
    "answer": "Aldrich Ames",
    "aliases": [
-    "Ames"
+    "Ames",
+    "Rick Ames"
    ],
    "tier": 2
   },
   {
    "answer": "Robert Hanssen",
    "aliases": [
-    "Hanssen"
+    "Hanssen",
+    "Robert Hansen"
    ],
    "tier": 2
   },
@@ -144,7 +156,8 @@
    "answer": "Nancy Wake",
    "aliases": [
     "Wake",
-    "White Mouse"
+    "White Mouse",
+    "Nancy Grace Augusta Wake"
    ],
    "tier": 2
   },
@@ -201,7 +214,8 @@
    "answer": "Sidney Reilly",
    "aliases": [
     "Reilly",
-    "Ace of Spies"
+    "Ace of Spies",
+    "Sigmund Rosenblum"
    ],
    "tier": 2
   },
@@ -209,14 +223,16 @@
    "answer": "Christine Granville",
    "aliases": [
     "Krystyna Skarbek",
-    "Skarbek"
+    "Skarbek",
+    "Krystyna Skarbek-Granville"
    ],
    "tier": 2
   },
   {
    "answer": "Josephine Baker",
    "aliases": [
-    "Baker"
+    "Baker",
+    "La Baker"
    ],
    "tier": 2
   },
@@ -464,7 +480,8 @@
   {
    "answer": "Jack Ryan",
    "aliases": [
-    "Ryan"
+    "Ryan",
+    "John Patrick Ryan"
    ],
    "tier": 2
   },
@@ -486,7 +503,8 @@
    "answer": "Natasha Romanoff",
    "aliases": [
     "Black Widow",
-    "Natasha Romanova"
+    "Natasha Romanova",
+    "Natasha Romanov"
    ],
    "tier": 2
   },
@@ -536,7 +554,8 @@
     "Agent 86",
     "Get Smart",
     "Agent 99",
-    "99"
+    "99",
+    "Max Smart"
    ],
    "tier": 2
   },
@@ -583,7 +602,8 @@
    "answer": "Sterling Archer",
    "aliases": [
     "Archer",
-    "Lana Kane"
+    "Lana Kane",
+    "Sterling Mallory Archer"
    ],
    "tier": 2
   },
@@ -844,7 +864,8 @@
    "answer": "Markus Wolf",
    "tier": 3,
    "aliases": [
-    "Wolf"
+    "Wolf",
+    "Man Without a Face"
    ]
   },
   {
@@ -931,6 +952,1023 @@
    ],
    "tier": 6,
    "lore": "Japan's medieval shinobi were spies and saboteurs before legend made them assassins. Mochizuki Chiyome is said to have trained women as agents."
+  },
+  {
+   "answer": "Felix Leiter",
+   "tier": 3,
+   "aliases": [
+    "Leiter"
+   ]
+  },
+  {
+   "answer": "M",
+   "tier": 3,
+   "aliases": [
+    "Miles Messervy"
+   ]
+  },
+  {
+   "answer": "Q",
+   "tier": 3,
+   "aliases": [
+    "Major Boothroyd"
+   ]
+  },
+  {
+   "answer": "Miss Moneypenny",
+   "tier": 3,
+   "aliases": [
+    "Moneypenny"
+   ]
+  },
+  {
+   "answer": "Vesper Lynd",
+   "tier": 3
+  },
+  {
+   "answer": "Alec Trevelyan",
+   "tier": 3,
+   "aliases": [
+    "006"
+   ]
+  },
+  {
+   "answer": "Jinx",
+   "tier": 3
+  },
+  {
+   "answer": "Anya Amasova",
+   "tier": 3,
+   "aliases": [
+    "Triple X"
+   ]
+  },
+  {
+   "answer": "Wai Lin",
+   "tier": 3
+  },
+  {
+   "answer": "Rosa Klebb",
+   "tier": 3
+  },
+  {
+   "answer": "Red Grant",
+   "tier": 3
+  },
+  {
+   "answer": "Pamela Landy",
+   "tier": 3
+  },
+  {
+   "answer": "Aaron Cross",
+   "tier": 3
+  },
+  {
+   "answer": "Nicky Parsons",
+   "tier": 3
+  },
+  {
+   "answer": "Luther Stickell",
+   "tier": 3
+  },
+  {
+   "answer": "Benji Dunn",
+   "tier": 3
+  },
+  {
+   "answer": "Ilsa Faust",
+   "tier": 3
+  },
+  {
+   "answer": "Jackson Lamb",
+   "tier": 3
+  },
+  {
+   "answer": "River Cartwright",
+   "tier": 3
+  },
+  {
+   "answer": "Bernard Samson",
+   "tier": 3
+  },
+  {
+   "answer": "Quiller",
+   "tier": 3
+  },
+  {
+   "answer": "Charlie Muffin",
+   "tier": 3
+  },
+  {
+   "answer": "Ashenden",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Hannay",
+   "tier": 3
+  },
+  {
+   "answer": "Bulldog Drummond",
+   "tier": 3
+  },
+  {
+   "answer": "Matt Helm",
+   "tier": 3
+  },
+  {
+   "answer": "Derek Flint",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Pearce",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Quinn",
+   "tier": 3
+  },
+  {
+   "answer": "Adam Carter",
+   "tier": 3
+  },
+  {
+   "answer": "Ros Myers",
+   "tier": 3
+  },
+  {
+   "answer": "Callan",
+   "tier": 3
+  },
+  {
+   "answer": "John Drake",
+   "tier": 3,
+   "aliases": [
+    "Danger Man"
+   ]
+  },
+  {
+   "answer": "Number Six",
+   "tier": 3,
+   "aliases": [
+    "The Prisoner"
+   ]
+  },
+  {
+   "answer": "April Dancer",
+   "tier": 3
+  },
+  {
+   "answer": "Kelly Robinson",
+   "tier": 3,
+   "aliases": [
+    "Alexander Scott"
+   ]
+  },
+  {
+   "answer": "Jim West",
+   "tier": 3,
+   "aliases": [
+    "Artemus Gordon"
+   ]
+  },
+  {
+   "answer": "Michael Westen",
+   "tier": 3
+  },
+  {
+   "answer": "Chuck Bartowski",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Walker",
+   "tier": 3
+  },
+  {
+   "answer": "John Casey",
+   "tier": 3
+  },
+  {
+   "answer": "Nikita",
+   "tier": 3
+  },
+  {
+   "answer": "Annie Walker",
+   "tier": 3
+  },
+  {
+   "answer": "Gabriel Allon",
+   "tier": 3
+  },
+  {
+   "answer": "Mitch Rapp",
+   "tier": 3
+  },
+  {
+   "answer": "Scot Harvath",
+   "tier": 3
+  },
+  {
+   "answer": "Court Gentry",
+   "tier": 3,
+   "aliases": [
+    "The Gray Man"
+   ]
+  },
+  {
+   "answer": "Saul Berenson",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Quinn",
+   "tier": 3
+  },
+  {
+   "answer": "Doron Kavillio",
+   "tier": 3
+  },
+  {
+   "answer": "Tamar Rabinyan",
+   "tier": 3
+  },
+  {
+   "answer": "Agent J",
+   "tier": 3,
+   "aliases": [
+    "Agent K"
+   ]
+  },
+  {
+   "answer": "Cody Banks",
+   "tier": 3,
+   "aliases": [
+    "Agent Cody Banks"
+   ]
+  },
+  {
+   "answer": "Perry the Platypus",
+   "tier": 3,
+   "aliases": [
+    "Agent P"
+   ]
+  },
+  {
+   "answer": "Kim Possible",
+   "tier": 3
+  },
+  {
+   "answer": "Danger Mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Penfold",
+   "tier": 3
+  },
+  {
+   "answer": "Secret Squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Mr and Mrs Smith",
+   "tier": 3,
+   "aliases": [
+    "John and Jane Smith"
+   ]
+  },
+  {
+   "answer": "Harry Tasker",
+   "tier": 3
+  },
+  {
+   "answer": "Lance Sterling",
+   "tier": 3
+  },
+  {
+   "answer": "Finn McMissile",
+   "tier": 3
+  },
+  {
+   "answer": "Holley Shiftwell",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Hart",
+   "tier": 3,
+   "aliases": [
+    "Galahad"
+   ]
+  },
+  {
+   "answer": "Eggsy",
+   "tier": 3
+  },
+  {
+   "answer": "Yelena Belova",
+   "tier": 3
+  },
+  {
+   "answer": "Peggy Carter",
+   "tier": 3,
+   "aliases": [
+    "Agent Carter"
+   ]
+  },
+  {
+   "answer": "Phil Coulson",
+   "tier": 3,
+   "aliases": [
+    "Coulson"
+   ]
+  },
+  {
+   "answer": "Maria Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Clint Barton",
+   "tier": 3,
+   "aliases": [
+    "Hawkeye"
+   ]
+  },
+  {
+   "answer": "Bucky Barnes",
+   "tier": 3,
+   "aliases": [
+    "Winter Soldier"
+   ]
+  },
+  {
+   "answer": "Melinda May",
+   "tier": 3
+  },
+  {
+   "answer": "Sharon Carter",
+   "tier": 3,
+   "aliases": [
+    "Agent 13"
+   ]
+  },
+  {
+   "answer": "Mockingbird",
+   "tier": 3,
+   "aliases": [
+    "Bobbi Morse"
+   ]
+  },
+  {
+   "answer": "Loid Forger",
+   "tier": 3,
+   "aliases": [
+    "Twilight"
+   ]
+  },
+  {
+   "answer": "Revolver Ocelot",
+   "tier": 3,
+   "aliases": [
+    "Ocelot"
+   ]
+  },
+  {
+   "answer": "Liquid Snake",
+   "tier": 3
+  },
+  {
+   "answer": "Joanna Dark",
+   "tier": 3
+  },
+  {
+   "answer": "Cate Archer",
+   "tier": 3
+  },
+  {
+   "answer": "Alex Mason",
+   "tier": 3
+  },
+  {
+   "answer": "Russell Adler",
+   "tier": 3
+  },
+  {
+   "answer": "Viktor Reznov",
+   "tier": 3,
+   "aliases": [
+    "Reznov"
+   ]
+  },
+  {
+   "answer": "Moe Berg",
+   "tier": 3
+  },
+  {
+   "answer": "Julia Child",
+   "tier": 3
+  },
+  {
+   "answer": "Allen Dulles",
+   "tier": 3,
+   "aliases": [
+    "Dulles"
+   ]
+  },
+  {
+   "answer": "Wild Bill Donovan",
+   "tier": 3,
+   "aliases": [
+    "William Donovan"
+   ]
+  },
+  {
+   "answer": "Heinz Felfe",
+   "tier": 3
+  },
+  {
+   "answer": "Reinhard Gehlen",
+   "tier": 3,
+   "aliases": [
+    "Gehlen"
+   ]
+  },
+  {
+   "answer": "Wilhelm Canaris",
+   "tier": 3,
+   "aliases": [
+    "Canaris",
+    "Admiral Canaris"
+   ]
+  },
+  {
+   "answer": "Felix Dzerzhinsky",
+   "tier": 3,
+   "aliases": [
+    "Dzerzhinsky"
+   ]
+  },
+  {
+   "answer": "Pavel Sudoplatov",
+   "tier": 3
+  },
+  {
+   "answer": "Oleg Kalugin",
+   "tier": 3
+  },
+  {
+   "answer": "Viktor Suvorov",
+   "tier": 3
+  },
+  {
+   "answer": "Dmitri Polyakov",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Barsky",
+   "tier": 3
+  },
+  {
+   "answer": "Andrei Bezrukov",
+   "tier": 3
+  },
+  {
+   "answer": "Elena Vavilova",
+   "tier": 3
+  },
+  {
+   "answer": "Maria Butina",
+   "tier": 3
+  },
+  {
+   "answer": "Ana Montes",
+   "tier": 3,
+   "aliases": [
+    "Ana Belén Montes"
+   ]
+  },
+  {
+   "answer": "John Anthony Walker",
+   "tier": 3,
+   "aliases": [
+    "Walker spy ring"
+   ]
+  },
+  {
+   "answer": "Christopher Boyce",
+   "tier": 3,
+   "aliases": [
+    "The Falcon and the Snowman"
+   ]
+  },
+  {
+   "answer": "Andrew Daulton Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Lee Howard",
+   "tier": 3
+  },
+  {
+   "answer": "Harold Nicholson",
+   "tier": 3
+  },
+  {
+   "answer": "Earl Pitts",
+   "tier": 3
+  },
+  {
+   "answer": "Larry Wu-tai Chin",
+   "tier": 3
+  },
+  {
+   "answer": "Katrina Leung",
+   "tier": 3
+  },
+  {
+   "answer": "Ronald Pelton",
+   "tier": 3
+  },
+  {
+   "answer": "John Vassall",
+   "tier": 3
+  },
+  {
+   "answer": "Christine Keeler",
+   "tier": 3
+  },
+  {
+   "answer": "Eugene Ivanov",
+   "tier": 3,
+   "aliases": [
+    "Yevgeny Ivanov"
+   ]
+  },
+  {
+   "answer": "Gordon Lonsdale",
+   "tier": 3,
+   "aliases": [
+    "Konon Molody"
+   ]
+  },
+  {
+   "answer": "Harry Houghton",
+   "tier": 3
+  },
+  {
+   "answer": "Ethel Gee",
+   "tier": 3
+  },
+  {
+   "answer": "Maxwell Knight",
+   "tier": 3
+  },
+  {
+   "answer": "Stewart Menzies",
+   "tier": 3
+  },
+  {
+   "answer": "Mansfield Smith-Cumming",
+   "tier": 3,
+   "aliases": [
+    "Mansfield Cumming"
+   ]
+  },
+  {
+   "answer": "Vernon Kell",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Wright",
+   "tier": 3
+  },
+  {
+   "answer": "Roger Hollis",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Straight",
+   "tier": 3
+  },
+  {
+   "answer": "Leo Long",
+   "tier": 3
+  },
+  {
+   "answer": "Oleg Lyalin",
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir Kuzichkin",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Poteyev",
+   "tier": 3
+  },
+  {
+   "answer": "Sergei Tretyakov",
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir Vetrov",
+   "tier": 3,
+   "aliases": [
+    "Farewell"
+   ]
+  },
+  {
+   "answer": "Ashraf Marwan",
+   "tier": 3
+  },
+  {
+   "answer": "Isser Harel",
+   "tier": 3
+  },
+  {
+   "answer": "Rafi Eitan",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Malkin",
+   "tier": 3
+  },
+  {
+   "answer": "Shula Cohen",
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Aaronsohn",
+   "tier": 3
+  },
+  {
+   "answer": "T E Lawrence",
+   "tier": 3,
+   "aliases": [
+    "Lawrence of Arabia"
+   ]
+  },
+  {
+   "answer": "Gertrude Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Bruce Lockhart",
+   "tier": 3,
+   "aliases": [
+    "Bruce Lockhart"
+   ]
+  },
+  {
+   "answer": "Arthur Ransome",
+   "tier": 3
+  },
+  {
+   "answer": "Somerset Maugham",
+   "tier": 3,
+   "aliases": [
+    "W Somerset Maugham"
+   ]
+  },
+  {
+   "answer": "Compton Mackenzie",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Dukes",
+   "tier": 3
+  },
+  {
+   "answer": "Carl Lody",
+   "tier": 3
+  },
+  {
+   "answer": "Franz von Rintelen",
+   "tier": 3
+  },
+  {
+   "answer": "Edith Cavell",
+   "tier": 3
+  },
+  {
+   "answer": "Louise de Bettignies",
+   "tier": 3
+  },
+  {
+   "answer": "Gabrielle Petit",
+   "tier": 3
+  },
+  {
+   "answer": "Marthe Richard",
+   "tier": 3
+  },
+  {
+   "answer": "Mathilde Carré",
+   "tier": 3
+  },
+  {
+   "answer": "Odette Sansom",
+   "tier": 3,
+   "aliases": [
+    "Odette Hallowes"
+   ]
+  },
+  {
+   "answer": "Yvonne Rudellat",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl Witherington",
+   "tier": 3
+  },
+  {
+   "answer": "Andrée Borrel",
+   "tier": 3
+  },
+  {
+   "answer": "Vera Atkins",
+   "tier": 3
+  },
+  {
+   "answer": "Lise de Baissac",
+   "tier": 3
+  },
+  {
+   "answer": "Eileen Nearne",
+   "tier": 3
+  },
+  {
+   "answer": "Jacqueline Nearne",
+   "tier": 3
+  },
+  {
+   "answer": "Forest Yeo-Thomas",
+   "tier": 3,
+   "aliases": [
+    "White Rabbit"
+   ]
+  },
+  {
+   "answer": "Francis Cammaerts",
+   "tier": 3
+  },
+  {
+   "answer": "George Starr",
+   "tier": 3
+  },
+  {
+   "answer": "Ben Cowburn",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Rée",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Churchill",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny Jebsen",
+   "tier": 3
+  },
+  {
+   "answer": "Roman Czerniawski",
+   "tier": 3,
+   "aliases": [
+    "Brutus"
+   ]
+  },
+  {
+   "answer": "Nathalie Sergueiew",
+   "tier": 3,
+   "aliases": [
+    "Lily Sergueiew"
+   ]
+  },
+  {
+   "answer": "Elvira Chaudoir",
+   "tier": 3
+  },
+  {
+   "answer": "Ewen Montagu",
+   "tier": 3
+  },
+  {
+   "answer": "William Stephenson",
+   "tier": 3,
+   "aliases": [
+    "Intrepid"
+   ]
+  },
+  {
+   "answer": "Betty Pack",
+   "tier": 3,
+   "aliases": [
+    "Amy Elizabeth Thorpe"
+   ]
+  },
+  {
+   "answer": "Hede Massing",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Bentley",
+   "tier": 3
+  },
+  {
+   "answer": "Whittaker Chambers",
+   "tier": 3
+  },
+  {
+   "answer": "Alger Hiss",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Dexter White",
+   "tier": 3
+  },
+  {
+   "answer": "Noel Field",
+   "tier": 3
+  },
+  {
+   "answer": "Leopold Trepper",
+   "tier": 3
+  },
+  {
+   "answer": "Red Orchestra",
+   "tier": 3,
+   "aliases": [
+    "Rote Kapelle"
+   ]
+  },
+  {
+   "answer": "Harro Schulze-Boysen",
+   "tier": 3
+  },
+  {
+   "answer": "Arvid Harnack",
+   "tier": 3
+  },
+  {
+   "answer": "Sándor Radó",
+   "tier": 3
+  },
+  {
+   "answer": "Rudolf Roessler",
+   "tier": 3,
+   "aliases": [
+    "Lucy"
+   ]
+  },
+  {
+   "answer": "Hotsumi Ozaki",
+   "tier": 3
+  },
+  {
+   "answer": "Yoshiko Kawashima",
+   "tier": 3,
+   "aliases": [
+    "Kawashima Yoshiko",
+    "Eastern Jewel"
+   ]
+  },
+  {
+   "answer": "Zheng Pingru",
+   "tier": 3
+  },
+  {
+   "answer": "Shi Pei Pu",
+   "tier": 3
+  },
+  {
+   "answer": "Pauline Cushman",
+   "tier": 3
+  },
+  {
+   "answer": "Antonia Ford",
+   "tier": 3
+  },
+  {
+   "answer": "Allan Pinkerton",
+   "tier": 3,
+   "aliases": [
+    "Pinkerton"
+   ]
+  },
+  {
+   "answer": "Lafayette Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Timothy Webster",
+   "tier": 3
+  },
+  {
+   "answer": "John Honeyman",
+   "tier": 3
+  },
+  {
+   "answer": "Lydia Darragh",
+   "tier": 3
+  },
+  {
+   "answer": "James Rivington",
+   "tier": 3
+  },
+  {
+   "answer": "Kautilya",
+   "tier": 3,
+   "aliases": [
+    "Chanakya"
+   ]
+  },
+  {
+   "answer": "Joseph Fouché",
+   "tier": 3,
+   "aliases": [
+    "Fouche"
+   ]
+  },
+  {
+   "answer": "Karl Schulmeister",
+   "tier": 3
+  },
+  {
+   "answer": "Chevalier d'Éon",
+   "tier": 3
+  },
+  {
+   "answer": "Beaumarchais",
+   "tier": 3
+  },
+  {
+   "answer": "Giacomo Casanova",
+   "tier": 3,
+   "aliases": [
+    "Casanova"
+   ]
+  },
+  {
+   "answer": "Aphra Behn",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Poley",
+   "tier": 3
+  },
+  {
+   "answer": "Anthony Standen",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Phelippes",
+   "tier": 3
+  },
+  {
+   "answer": "Alfred Redl",
+   "tier": 3,
+   "aliases": [
+    "Colonel Redl"
+   ]
+  },
+  {
+   "answer": "Wilhelm Stieber",
+   "tier": 3
+  },
+  {
+   "answer": "Ignatius Trebitsch-Lincoln",
+   "tier": 3,
+   "aliases": [
+    "Trebitsch Lincoln"
+   ]
+  },
+  {
+   "answer": "Chelsea Manning",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Leaker or publisher more than spy, though the courts used the spying laws. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Reality Winner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Leaker or publisher more than spy, though the courts used the spying laws. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Julian Assange",
+   "tier": 3,
+   "aliases": [
+    "Assange"
+   ],
+   "lenient": [
+    {
+     "line": "Leaker or publisher more than spy, though the courts used the spying laws. The deep lets it pass."
+    }
+   ]
   }
  ],
  "traps": [

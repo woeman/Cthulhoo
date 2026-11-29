@@ -6,43 +6,43 @@ Rules: Any breed of domestic cattle, beef or dairy, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (253 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Angus — Aberdeen Angus | Black Angus | Red Angus
-- Hereford — Herefords
-- Holstein — Friesian | Holstein Friesian
-- Jersey — Jerseys
-- Wagyu — Kobe | Kobe beef
+- Angus — Aberdeen Angus | Black Angus | Red Angus | Angus beef | Certified Angus
+- Hereford — Herefords | Polled Hereford | Black Hereford | Herford
+- Holstein — Friesian | Holstein Friesian | Holstein cow | Friesian cow | British Friesian
+- Jersey — Jerseys | Jersey cow
+- Wagyu — Kobe | Kobe beef | Wagyu beef | Japanese Black | Kuroge Washu | Waygu | Wagu | Matsusaka | Japanese Brown | Akaushi
 
 ### Tier 2: common (21)
 
-- Brahman — Brahmin
-- Highland — Highland cattle | Scottish Highland | Hairy coo
-- Charolais
-- Limousin
-- Shorthorn — Durham
-- Simmental — Fleckvieh
-- Guernsey
+- Brahman — Brahmin | American Brahman | Brahma
+- Highland — Highland cattle | Scottish Highland | Hairy coo | Highland cow | Highland coo | Hieland coo | Kyloe | Heelan coo
+- Charolais — Charolaise | Charlois
+- Limousin — Limousine
+- Shorthorn — Durham | Beef Shorthorn | Dairy Shorthorn | Milking Shorthorn
+- Simmental — Fleckvieh | Simmenthal
+- Guernsey — Guernsey cow
 - Texas Longhorn — Longhorn | Longhorns
 - Murray Grey — Murray Gray
 - Droughtmaster
 - Santa Gertrudis
-- Brangus
+- Brangus — Black Brangus
 - Belted Galloway — Galloway | Beltie
-- Dexter
+- Dexter — Irish Dexter
 - Ayrshire
-- Brown Swiss — Braunvieh
+- Brown Swiss — Braunvieh | Swiss Brown
 - Illawarra — Illawarra Shorthorn
-- Belgian Blue
-- Zebu
+- Belgian Blue — Belgian Blue Bull | Blanc Bleu Belge
+- Zebu — Humped cattle | Bos indicus
 - Devon — Red Devon | Ruby Red
-- Speckle Park
+- Speckle Park — Speckled Park
 
-### Tier 3: known to fans (49)
+### Tier 3: known to fans (226)
 
 - Red Poll
 - Sussex
@@ -93,14 +93,192 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yak
 - Water buffalo — Buffalo
 - Beefalo
+- English Longhorn — Old Longhorn
+- Australian Braford — Braford
+- Charbray
+- Brahmousin
+- Simbrah
+- Barzona
+- Bonsmara
+- Drakensberger
+- Afrigus
+- Hallikar
+- Amrit Mahal
+- Kangayam
+- Tharparkar
+- Rathi
+- Hariana
+- Deoni
+- Vechur
+- Punganur
+- Kasaragod
+- Bali cattle
+- Madura
+- Hanwoo
+- Mishima
+- Yanbian
+- Qinchuan
+- Luxi
+- Mongolian cattle
+- Yakutian
+- Kalmyk
+- Kostroma
+- Yaroslavl
+- Kholmogory
+- Bestuzhev
+- Ukrainian Grey
+- Grauvieh — Tyrolean Grey
+- Pustertaler
+- Murnau-Werdenfels
+- Hinterwald
+- Vorderwald
+- Angler
+- German Black Pied
+- Rotes Höhenvieh
+- Glan
+- Evolène
+- Hérens
+- Eringer
+- Abondance
+- Vosgienne
+- Bretonne Pie Noir
+- Parthenaise
+- Bazadaise
+- Gasconne
+- Mirandaise
+- Villard-de-Lans
+- Ferrandaise
+- Flamande
+- Rouge des Prés
+- Casta
+- Corsican
+- Lourdaise
+- Betizu
+- Pirenaica
+- Rubia Gallega
+- Asturiana de los Valles
+- Asturiana de la Montaña
+- Avileña-Negra Ibérica — Avilena
+- Morucha
+- Retinta
+- Lidia — Spanish fighting bull | Toro bravo
+- Berrenda
+- Tudanca
+- Alentejana
+- Mertolenga
+- Barrosã
+- Mirandesa
+- Maronesa
+- Arouquesa
+- Cachena
+- Mostrenca
+- Maremmana
+- Valdostana
+- Rendena
+- Cabannina
+- Modicana
+- Cinisara
+- Reggiana
+- Bianca Modenese
+- Agerolese
+- Sardo-Modicana
+- Pezzata Rossa
+- Busha
+- Boškarin — Istrian cattle
+- Slavonian Syrmian Podolian
+- Rhodopean Shorthorn
+- Greek Shorthorn
+- Anatolian Black
+- East Anatolian Red
+- South Anatolian Red
+- Damascus cattle — Shami
+- Baladi
+- Kenana
+- Butana
+- Fulani — White Fulani
+- Sokoto Gudali
+- N'Dama
+- Muturu
+- Baoulé
+- Lagune
+- Somba
+- Sheko
+- Fogera
+- Horro
+- Arsi
+- Karamojong
+- Sanga
+- Tswana
+- Mpwapwa
+- Criollo
+- Romosinuano
+- Blanco Orejinegro
+- Costeño con Cuernos
+- Caracu
+- Crioulo Lageano
+- Pantaneiro
+- Curraleiro
+- Indo-Brazil — Indubrasil
+- Guzerat — Guzera
+- Tabapuã
+- Pineywoods
+- Corriente
+- Ankina
+- American Milking Devon
+- Milking Devon
+- Dutch Belted — Lakenvelder
+- Groningen White-headed — Groninger Blaarkop
+- Meuse-Rhine-Issel — MRI
+- Kempen
+- Blanc-Bleu Mixte
+- Dutch Friesian
+- Fries Roodbont
+- Jutland cattle
+- Red Danish
+- Finncattle — Finnish cattle
+- Swedish Mountain — Fjällko
+- Telemark
+- Vestland Fjord
+- Icelandic cattle
+- Faroe cattle
+- Shetland cattle
+- Irish Moiled
+- Gloucester
+- British White
+- Northern Dairy Shorthorn
+- Whitebred Shorthorn
+- Blue Grey
+- Luing
+- Glamorgan
+- Pembroke
+- Hereford Black Baldy — Black Baldy
+- Norfolk Red
+- Suffolk Dun
+- Dairy Devon
+- British Blue
+- Stabiliser
+- Australian Friesian Sahiwal
+- Australian Red
+- Mandalong Special
+- Greyman
+- Square Meater
+- Red Brangus
+- Tasmanian Grey
+- Wokalup
+- Belmont Adaptaur — Adaptaur
+- Miniature Hereford
+- Miniature Zebu
+- Mini cow — Miniature cow
+- Gayal — Mithun
 
 ### Tier 6: rare jackpots (1)
 
 - Chillingham — Chillingham cattle
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Cow | Cows | Cattle | Bull | Steer | Heifer | Calf | Ox | Dairy | Beef — "Which breed? The deep wants a name."
 - Bison | American bison | Wisent — "A wild cousin, not a breed of domestic cattle."
+- Gaur | Banteng | Aurochs | Musk ox | Kouprey — "A wild cousin, not a breed of domestic cattle."

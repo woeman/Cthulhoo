@@ -8,71 +8,110 @@
   {
    "answer": "Russia",
    "aliases": [
-    "Russian Federation"
+    "Russian Federation",
+    "Rossiya"
    ],
    "tier": 1
   },
   {
    "answer": "Mongolia",
+   "aliases": [
+    "Outer Mongolia",
+    "Mongol Uls"
+   ],
    "tier": 1
   },
   {
    "answer": "India",
+   "aliases": [
+    "Bharat",
+    "Republic of India",
+    "Hindustan"
+   ],
    "tier": 1
   },
   {
    "answer": "North Korea",
    "aliases": [
     "DPRK",
-    "Democratic People's Republic of Korea"
+    "Democratic People's Republic of Korea",
+    "N Korea",
+    "Nth Korea",
+    "DPR Korea"
    ],
    "tier": 1
   },
   {
    "answer": "Vietnam",
+   "aliases": [
+    "Socialist Republic of Vietnam"
+   ],
    "tier": 2
   },
   {
    "answer": "Nepal",
+   "aliases": [
+    "Federal Democratic Republic of Nepal"
+   ],
    "tier": 2
   },
   {
    "answer": "Pakistan",
+   "aliases": [
+    "Islamic Republic of Pakistan"
+   ],
    "tier": 2
   },
   {
    "answer": "Kazakhstan",
+   "aliases": [
+    "Kazakstan",
+    "Qazaqstan"
+   ],
    "tier": 2
   },
   {
    "answer": "Laos",
    "aliases": [
     "Lao PDR",
-    "Lao"
+    "Lao",
+    "Lao People's Democratic Republic"
    ],
    "tier": 2
   },
   {
    "answer": "Myanmar",
    "aliases": [
-    "Burma"
+    "Burma",
+    "Republic of the Union of Myanmar"
    ],
    "tier": 2
   },
   {
    "answer": "Bhutan",
+   "aliases": [
+    "Druk Yul",
+    "Kingdom of Bhutan"
+   ],
    "tier": 3
   },
   {
    "answer": "Kyrgyzstan",
    "aliases": [
     "Kirghizia",
-    "Kyrgyz Republic"
+    "Kyrgyz Republic",
+    "Kyrgystan",
+    "Kirgizstan",
+    "Kirghizstan"
    ],
    "tier": 4
   },
   {
    "answer": "Tajikistan",
+   "aliases": [
+    "Tadjikistan",
+    "Tajikstan"
+   ],
    "tier": 4
   },
   {
@@ -90,6 +129,10 @@
   },
   {
    "answer": "Afghanistan",
+   "aliases": [
+    "Afganistan",
+    "Islamic Emirate of Afghanistan"
+   ],
    "tier": 6,
    "lore": "Its border with China is only about 76 km long, at the far end of the thin Wakhan Corridor, high in the Pamirs, with no open road crossing."
   }

@@ -9,7 +9,10 @@
    "answer": "Black cat",
    "aliases": [
     "Black cats",
-    "Black cat crossing your path"
+    "Black cat crossing your path",
+    "Black cat crossing the road",
+    "Black cat bad luck",
+    "Seeing a black cat"
    ],
    "tier": 1
   },
@@ -18,7 +21,9 @@
    "aliases": [
     "Ladder",
     "Ladders",
-    "Under a ladder"
+    "Under a ladder",
+    "Walking under ladders",
+    "Never walk under a ladder"
    ],
    "tier": 1
   },
@@ -27,7 +32,9 @@
    "aliases": [
     "Broken mirror",
     "Mirror",
-    "Seven years bad luck"
+    "Seven years bad luck",
+    "Break a mirror",
+    "Seven years of bad luck"
    ],
    "tier": 1
   },
@@ -35,7 +42,8 @@
    "answer": "Friday the 13th",
    "aliases": [
     "Friday 13th",
-    "Friday the thirteenth"
+    "Friday the thirteenth",
+    "Friday the 13"
    ],
    "tier": 1
   },
@@ -44,7 +52,9 @@
    "aliases": [
     "Touch wood",
     "Knocking on wood",
-    "Touching wood"
+    "Touching wood",
+    "Knock wood",
+    "Touch wood for luck"
    ],
    "tier": 1
   },
@@ -52,14 +62,18 @@
    "answer": "Crossing your fingers",
    "aliases": [
     "Fingers crossed",
-    "Crossed fingers"
+    "Crossed fingers",
+    "Cross your fingers",
+    "Fingers crossed for luck"
    ],
    "tier": 1
   },
   {
    "answer": "Four-leaf clover",
    "aliases": [
-    "Clover"
+    "Clover",
+    "Lucky clover",
+    "Four-leafed clover"
    ],
    "tier": 1
   },
@@ -67,7 +81,9 @@
    "answer": "Horseshoe",
    "aliases": [
     "Lucky horseshoe",
-    "Horseshoes"
+    "Horseshoes",
+    "Horseshoe over the door",
+    "Upside-down horseshoe"
    ],
    "tier": 1
   },
@@ -76,7 +92,10 @@
    "aliases": [
     "Spilling salt",
     "Salt",
-    "Spilt salt"
+    "Spilt salt",
+    "Throw salt over your shoulder",
+    "Salt over the shoulder",
+    "Spilling the salt"
    ],
    "tier": 2
   },
@@ -84,7 +103,9 @@
    "answer": "Opening an umbrella indoors",
    "aliases": [
     "Umbrella indoors",
-    "Umbrella"
+    "Umbrella",
+    "Umbrella inside",
+    "Open umbrella inside"
    ],
    "tier": 2
   },
@@ -93,7 +114,10 @@
    "aliases": [
     "Thirteen",
     "Unlucky 13",
-    "Triskaidekaphobia"
+    "Triskaidekaphobia",
+    "Unlucky thirteen",
+    "No 13th floor",
+    "Thirteenth floor"
    ],
    "tier": 2
   },
@@ -107,7 +131,8 @@
   {
    "answer": "Wishbone",
    "aliases": [
-    "Pulling the wishbone"
+    "Pulling the wishbone",
+    "Breaking the wishbone"
    ],
    "tier": 2
   },
@@ -115,7 +140,9 @@
    "answer": "Make a wish on a star",
    "aliases": [
     "Shooting star",
-    "Wishing on a star"
+    "Wishing on a star",
+    "Wish upon a star",
+    "Star light star bright"
    ],
    "tier": 2
   },
@@ -123,7 +150,8 @@
    "answer": "Blowing out birthday candles",
    "aliases": [
     "Birthday candles",
-    "Birthday wish"
+    "Birthday wish",
+    "Blowing out the candles"
    ],
    "tier": 2
   },
@@ -131,7 +159,9 @@
    "answer": "Wishing well",
    "aliases": [
     "Throwing a coin in a fountain",
-    "Coin in a fountain"
+    "Coin in a fountain",
+    "Coin in a well",
+    "Trevi Fountain"
    ],
    "tier": 2
   },
@@ -139,7 +169,9 @@
    "answer": "Bless you",
    "aliases": [
     "Sneezing",
-    "Saying bless you"
+    "Saying bless you",
+    "God bless you",
+    "Gesundheit"
    ],
    "tier": 2
   },
@@ -151,7 +183,8 @@
    "answer": "Lucky number seven",
    "aliases": [
     "Lucky seven",
-    "Seven"
+    "Seven",
+    "Number seven"
    ],
    "tier": 2
   },
@@ -159,21 +192,25 @@
    "answer": "Number four",
    "aliases": [
     "Unlucky four",
-    "Tetraphobia"
+    "Tetraphobia",
+    "Four is unlucky"
    ],
    "tier": 2
   },
   {
    "answer": "Lucky eight",
    "aliases": [
-    "Number eight"
+    "Number eight",
+    "Lucky number eight"
    ],
    "tier": 2
   },
   {
    "answer": "Itchy palm",
    "aliases": [
-    "Itchy hand"
+    "Itchy hand",
+    "Itchy right hand",
+    "Itchy left hand"
    ],
    "tier": 2
   },
@@ -184,7 +221,8 @@
   {
    "answer": "Ears burning",
    "aliases": [
-    "Burning ears"
+    "Burning ears",
+    "My ears are burning"
    ],
    "tier": 2
   },
@@ -192,7 +230,9 @@
    "answer": "Penny",
    "aliases": [
     "Find a penny, pick it up",
-    "Lucky penny"
+    "Lucky penny",
+    "Find a penny",
+    "Heads-up penny"
    ],
    "tier": 2
   },
@@ -201,7 +241,10 @@
    "aliases": [
     "Saluting a magpie",
     "One for sorrow",
-    "Good morning Mr Magpie"
+    "Good morning Mr Magpie",
+    "One for sorrow, two for joy",
+    "Saluting magpies",
+    "Hello Mr Magpie"
    ],
    "tier": 2
   },
@@ -217,14 +260,19 @@
    "answer": "Step on a crack",
    "aliases": [
     "Don't step on the cracks",
-    "Cracks in the pavement"
+    "Cracks in the pavement",
+    "Step on a crack, break your mother's back",
+    "Stepping on cracks"
    ],
    "tier": 2
   },
   {
    "answer": "Evil eye",
    "aliases": [
-    "Nazar"
+    "Nazar",
+    "Evil eye charm",
+    "Nazar boncuk",
+    "Mati"
    ],
    "tier": 2
   },
@@ -233,14 +281,17 @@
    "aliases": [
     "Bridal bouquet",
     "Something borrowed, something blue",
-    "Something old, something new"
+    "Something old, something new",
+    "Catching the bouquet",
+    "Bouquet toss"
    ],
    "tier": 2
   },
   {
    "answer": "Seeing the bride before the wedding",
    "aliases": [
-    "Groom seeing the bride"
+    "Groom seeing the bride",
+    "Groom can't see the bride"
    ],
    "tier": 2
   },
@@ -274,7 +325,9 @@
    "answer": "Saying Macbeth in a theatre",
    "aliases": [
     "Macbeth",
-    "The Scottish Play"
+    "The Scottish Play",
+    "Saying Macbeth",
+    "The Scottish play curse"
    ],
    "tier": 3
   },
@@ -289,7 +342,8 @@
   {
    "answer": "Bananas on a boat",
    "aliases": [
-    "Bananas on board"
+    "Bananas on board",
+    "Bananas on boats"
    ],
    "tier": 3
   },
@@ -318,12 +372,18 @@
    "answer": "Red sky at night",
    "aliases": [
     "Red sky at morning",
-    "Red sky at night, shepherd's delight"
+    "Red sky at night, shepherd's delight",
+    "Red sky at night sailors' delight",
+    "Red sky in the morning"
    ],
    "tier": 3
   },
   {
    "answer": "Groundhog Day",
+   "aliases": [
+    "Groundhog",
+    "Punxsutawney Phil"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -345,7 +405,8 @@
   {
    "answer": "Chopsticks upright in rice",
    "aliases": [
-    "Chopsticks in rice"
+    "Chopsticks in rice",
+    "Sticking chopsticks in rice"
    ],
    "tier": 3
   },
@@ -366,7 +427,8 @@
   {
    "answer": "Ladybird",
    "aliases": [
-    "Ladybug landing on you"
+    "Ladybug landing on you",
+    "Ladybug luck"
    ],
    "tier": 3
   },
@@ -406,7 +468,8 @@
   {
    "answer": "Covering mirrors after a death",
    "aliases": [
-    "Covering mirrors"
+    "Covering mirrors",
+    "Covering the mirrors"
    ],
    "tier": 3
   },
@@ -429,7 +492,9 @@
    "aliases": [
     "Lucky underwear",
     "Lucky charm",
-    "Lucky jersey"
+    "Lucky jersey",
+    "Lucky socks",
+    "Playoff beard"
    ],
    "tier": 3
   },
@@ -443,7 +508,8 @@
   {
    "answer": "Wish on an eyelash",
    "aliases": [
-    "Eyelash wish"
+    "Eyelash wish",
+    "Eyelash"
    ],
    "tier": 3
   },
@@ -471,7 +537,9 @@
   {
    "answer": "Gifting a knife",
    "aliases": [
-    "Giving knives as a gift"
+    "Giving knives as a gift",
+    "Knife as a gift",
+    "Giving a knife"
    ],
    "tier": 3
   },
@@ -484,6 +552,9 @@
   },
   {
    "answer": "Fan death",
+   "aliases": [
+    "Electric fan death"
+   ],
    "tier": 3
   },
   {
@@ -532,6 +603,573 @@
    ],
    "tier": 6,
    "lore": "An old European belief that cats would sit on a sleeping baby and suck its breath away. The deep blames the cats for many things too."
+  },
+  {
+   "answer": "Never put new shoes on the table",
+   "tier": 3,
+   "aliases": [
+    "New shoes"
+   ]
+  },
+  {
+   "answer": "Spilling wine",
+   "tier": 3
+  },
+  {
+   "answer": "Toasting with water",
+   "tier": 3
+  },
+  {
+   "answer": "Clinking glasses",
+   "tier": 3,
+   "aliases": [
+    "Eye contact when clinking"
+   ]
+  },
+  {
+   "answer": "Never say pig at sea",
+   "tier": 3
+  },
+  {
+   "answer": "Whistling on a ship",
+   "tier": 3,
+   "aliases": [
+    "Whistling at sea"
+   ]
+  },
+  {
+   "answer": "Never sail on a Friday",
+   "tier": 3
+  },
+  {
+   "answer": "Coin under the mast",
+   "tier": 3
+  },
+  {
+   "answer": "Tattoo of a swallow",
+   "tier": 3
+  },
+  {
+   "answer": "Earring for a sailor",
+   "tier": 3,
+   "aliases": [
+    "Gold earring"
+   ]
+  },
+  {
+   "answer": "Seagulls are sailors' souls",
+   "tier": 3
+  },
+  {
+   "answer": "Cutting hair at sea",
+   "tier": 3
+  },
+  {
+   "answer": "Pouring a drink for Neptune",
+   "tier": 3
+  },
+  {
+   "answer": "Bird in the house",
+   "tier": 3,
+   "aliases": [
+    "Bird flying into the house"
+   ]
+  },
+  {
+   "answer": "Raven at the window",
+   "tier": 3,
+   "aliases": [
+    "Ravens at the Tower"
+   ]
+  },
+  {
+   "answer": "Hearing an owl hoot",
+   "tier": 3
+  },
+  {
+   "answer": "Dog howling at night",
+   "tier": 3
+  },
+  {
+   "answer": "Crickets in the house",
+   "tier": 3,
+   "aliases": [
+    "Cricket chirping"
+   ]
+  },
+  {
+   "answer": "Spider means money",
+   "tier": 3,
+   "aliases": [
+    "Money spider"
+   ]
+  },
+  {
+   "answer": "Killing a spider",
+   "tier": 3
+  },
+  {
+   "answer": "White butterfly",
+   "tier": 3
+  },
+  {
+   "answer": "White rabbits",
+   "tier": 3,
+   "aliases": [
+    "Rabbit rabbit"
+   ]
+  },
+  {
+   "answer": "Pinch and a punch",
+   "tier": 3,
+   "aliases": [
+    "Pinch punch first of the month"
+   ]
+  },
+  {
+   "answer": "Hearing a cuckoo",
+   "tier": 3
+  },
+  {
+   "answer": "Cutting your hair on a Friday",
+   "tier": 3
+  },
+  {
+   "answer": "Sweeping after dark",
+   "tier": 3,
+   "aliases": [
+    "Sweeping at night"
+   ]
+  },
+  {
+   "answer": "Never give a purse empty",
+   "tier": 3,
+   "aliases": [
+    "Empty purse gift",
+    "Coin in a wallet gift"
+   ]
+  },
+  {
+   "answer": "Putting a purse on the floor",
+   "tier": 3,
+   "aliases": [
+    "Handbag on the floor"
+   ]
+  },
+  {
+   "answer": "Clothes inside out",
+   "tier": 3,
+   "aliases": [
+    "Wearing clothes inside out"
+   ]
+  },
+  {
+   "answer": "Getting out of bed on the wrong side",
+   "tier": 3,
+   "aliases": [
+    "Wrong side of the bed"
+   ]
+  },
+  {
+   "answer": "Right foot first",
+   "tier": 3
+  },
+  {
+   "answer": "Dropping a glove",
+   "tier": 3,
+   "aliases": [
+    "Picking up your own glove"
+   ]
+  },
+  {
+   "answer": "Dropping a dishcloth",
+   "tier": 3
+  },
+  {
+   "answer": "Two people pouring from one pot",
+   "tier": 3
+  },
+  {
+   "answer": "Crossed knives",
+   "tier": 3
+  },
+  {
+   "answer": "Leaving a hat on the table",
+   "tier": 3
+  },
+  {
+   "answer": "Rocking an empty cradle",
+   "tier": 3
+  },
+  {
+   "answer": "Pram before birth",
+   "tier": 3,
+   "aliases": [
+    "Buying a pram before birth",
+    "Baby shower before birth"
+   ]
+  },
+  {
+   "answer": "Not cutting a baby's nails",
+   "tier": 3,
+   "aliases": [
+    "Baby's first haircut"
+   ]
+  },
+  {
+   "answer": "Pointing at graves",
+   "tier": 3
+  },
+  {
+   "answer": "Counting cars in a funeral",
+   "tier": 3,
+   "aliases": [
+    "Counting funeral cars"
+   ]
+  },
+  {
+   "answer": "Hold your breath in a tunnel",
+   "tier": 3
+  },
+  {
+   "answer": "Lift your feet over a railway",
+   "tier": 3,
+   "aliases": [
+    "Lifting feet over train tracks"
+   ]
+  },
+  {
+   "answer": "Touch your collar",
+   "tier": 3,
+   "aliases": [
+    "Touch your collar for an ambulance"
+   ]
+  },
+  {
+   "answer": "Lucky number 3",
+   "tier": 3,
+   "aliases": [
+    "Third time's the charm"
+   ]
+  },
+  {
+   "answer": "Unlucky 17",
+   "tier": 3,
+   "aliases": [
+    "Seventeen"
+   ]
+  },
+  {
+   "answer": "666",
+   "tier": 3,
+   "aliases": [
+    "Number of the beast"
+   ]
+  },
+  {
+   "answer": "Unlucky 9 in Japan",
+   "tier": 3
+  },
+  {
+   "answer": "Lucky red",
+   "tier": 3,
+   "aliases": [
+    "Red underwear",
+    "Red envelopes",
+    "Red pocket"
+   ]
+  },
+  {
+   "answer": "Year of your zodiac",
+   "tier": 3,
+   "aliases": [
+    "Benmingnian"
+   ]
+  },
+  {
+   "answer": "Lucky bamboo",
+   "tier": 3
+  },
+  {
+   "answer": "Feng shui",
+   "tier": 3
+  },
+  {
+   "answer": "Dream catcher",
+   "tier": 3
+  },
+  {
+   "answer": "Lucky elephant",
+   "tier": 3,
+   "aliases": [
+    "Elephant facing the door"
+   ]
+  },
+  {
+   "answer": "Acorn on the windowsill",
+   "tier": 3
+  },
+  {
+   "answer": "Witch bottle",
+   "tier": 3
+  },
+  {
+   "answer": "Horse brasses",
+   "tier": 3
+  },
+  {
+   "answer": "Lucky heather",
+   "tier": 3,
+   "aliases": [
+    "White heather"
+   ]
+  },
+  {
+   "answer": "Wearing pearls at a wedding",
+   "tier": 3
+  },
+  {
+   "answer": "Sixpence in your shoe",
+   "tier": 3,
+   "aliases": [
+    "Silver sixpence"
+   ]
+  },
+  {
+   "answer": "June brides",
+   "tier": 3
+  },
+  {
+   "answer": "Married in May",
+   "tier": 3,
+   "aliases": [
+    "Marry in May and rue the day"
+   ]
+  },
+  {
+   "answer": "Cake under the pillow",
+   "tier": 3,
+   "aliases": [
+    "Wedding cake under the pillow"
+   ]
+  },
+  {
+   "answer": "Bride's garter",
+   "tier": 3,
+   "aliases": [
+    "Garter toss"
+   ]
+  },
+  {
+   "answer": "Throwing rice",
+   "tier": 3,
+   "aliases": [
+    "Rice at weddings"
+   ]
+  },
+  {
+   "answer": "Tin cans on the car",
+   "tier": 3
+  },
+  {
+   "answer": "Smashing plates",
+   "tier": 3,
+   "aliases": [
+    "Plate smashing"
+   ]
+  },
+  {
+   "answer": "Jinx",
+   "tier": 3,
+   "aliases": [
+    "Jinxing it"
+   ]
+  },
+  {
+   "answer": "Don't say it out loud",
+   "tier": 3,
+   "aliases": [
+    "Tempting fate"
+   ]
+  },
+  {
+   "answer": "Speak of the devil",
+   "tier": 3
+  },
+  {
+   "answer": "Saying the Q word",
+   "tier": 3,
+   "aliases": [
+    "Quiet in a hospital",
+    "Saying it's quiet"
+   ]
+  },
+  {
+   "answer": "Saying the no-hitter",
+   "tier": 3,
+   "aliases": [
+    "Talking about a no-hitter"
+   ]
+  },
+  {
+   "answer": "Sports curse",
+   "tier": 3,
+   "aliases": [
+    "Madden curse",
+    "Sports Illustrated cover jinx"
+   ]
+  },
+  {
+   "answer": "Curse of the Bambino",
+   "tier": 3
+  },
+  {
+   "answer": "Billy Goat curse",
+   "tier": 3
+  },
+  {
+   "answer": "Rally cap",
+   "tier": 3
+  },
+  {
+   "answer": "Stepping on the foul line",
+   "tier": 3
+  },
+  {
+   "answer": "Batting on 87",
+   "tier": 3,
+   "aliases": [
+    "87 is unlucky",
+    "Devil's number 87"
+   ]
+  },
+  {
+   "answer": "Wearing the same undies",
+   "tier": 3
+  },
+  {
+   "answer": "Kissing the dice",
+   "tier": 3,
+   "aliases": [
+    "Blowing on dice"
+   ]
+  },
+  {
+   "answer": "Crossing chopsticks",
+   "tier": 3
+  },
+  {
+   "answer": "Bubbles in your tea",
+   "tier": 3
+  },
+  {
+   "answer": "Tea leaves",
+   "tier": 3,
+   "aliases": [
+    "Reading tea leaves"
+   ]
+  },
+  {
+   "answer": "Spoon falls means visitor",
+   "tier": 3,
+   "aliases": [
+    "Dropped spoon visitor"
+   ]
+  },
+  {
+   "answer": "Hiccups mean someone's thinking of you",
+   "tier": 3
+  },
+  {
+   "answer": "Itchy nose means a visitor",
+   "tier": 3
+  },
+  {
+   "answer": "Itchy foot",
+   "tier": 3
+  },
+  {
+   "answer": "Right eye twitching",
+   "tier": 3,
+   "aliases": [
+    "Eye twitching"
+   ]
+  },
+  {
+   "answer": "Ringing in your ears",
+   "tier": 3
+  },
+  {
+   "answer": "Shiver down your spine",
+   "tier": 3,
+   "aliases": [
+    "Someone walking over your grave"
+   ]
+  },
+  {
+   "answer": "Third on a match",
+   "tier": 3,
+   "aliases": [
+    "Three on a match"
+   ]
+  },
+  {
+   "answer": "Opening scissors",
+   "tier": 3
+  },
+  {
+   "answer": "Shoes on the bed",
+   "tier": 3
+  },
+  {
+   "answer": "Mirror facing the bed",
+   "tier": 3
+  },
+  {
+   "answer": "Whistling at night summons spirits",
+   "tier": 3
+  },
+  {
+   "answer": "Hiding your thumbs past a cemetery",
+   "tier": 3,
+   "aliases": [
+    "Tuck your thumbs past a graveyard"
+   ]
+  },
+  {
+   "answer": "Don't take photos of three people",
+   "tier": 3,
+   "aliases": [
+    "Three people in a photo"
+   ]
+  },
+  {
+   "answer": "Never cut your hair when pregnant",
+   "tier": 3
+  },
+  {
+   "answer": "Knocking three times",
+   "tier": 3
+  },
+  {
+   "answer": "Tuesday the 13th",
+   "tier": 3
+  },
+  {
+   "answer": "Never sweep on New Year's Day",
+   "tier": 3
+  },
+  {
+   "answer": "New Year's Day sets the year",
+   "tier": 3
+  },
+  {
+   "answer": "Leap year proposal",
+   "tier": 3
+  },
+  {
+   "answer": "St Swithin's Day",
+   "tier": 3
   }
  ],
  "traps": [

@@ -12,33 +12,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (4)
 
-- Russia — Russian Federation
-- Mongolia
-- India
-- North Korea — DPRK | Democratic People's Republic of Korea
+- Russia — Russian Federation | Rossiya
+- Mongolia — Outer Mongolia | Mongol Uls
+- India — Bharat | Republic of India | Hindustan
+- North Korea — DPRK | Democratic People's Republic of Korea | N Korea | Nth Korea | DPR Korea
 
 ### Tier 2: common (6)
 
-- Vietnam
-- Nepal
-- Pakistan
-- Kazakhstan
-- Laos — Lao PDR | Lao
-- Myanmar — Burma
+- Vietnam — Socialist Republic of Vietnam
+- Nepal — Federal Democratic Republic of Nepal
+- Pakistan — Islamic Republic of Pakistan
+- Kazakhstan — Kazakstan | Qazaqstan
+- Laos — Lao PDR | Lao | Lao People's Democratic Republic
+- Myanmar — Burma | Republic of the Union of Myanmar
 
 ### Tier 3: known to fans (2)
 
-- Bhutan
+- Bhutan — Druk Yul | Kingdom of Bhutan
 - Hong Kong — Macau | Macao
 
 ### Tier 4: obscure (2)
 
-- Kyrgyzstan — Kirghizia | Kyrgyz Republic
-- Tajikistan
+- Kyrgyzstan — Kirghizia | Kyrgyz Republic | Kyrgystan | Kirgizstan | Kirghizstan
+- Tajikistan — Tadjikistan | Tajikstan
 
 ### Tier 6: rare jackpots (1)
 
-- Afghanistan
+- Afghanistan — Afganistan | Islamic Emirate of Afghanistan
 
 ## Refused on purpose (2)
 

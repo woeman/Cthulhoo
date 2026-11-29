@@ -6,63 +6,285 @@ Rules: Any city, town or village in New Zealand, by its English or Māori name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (106 answers)
+## Accepted now (328 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Auckland — Tāmaki Makaurau
-- Wellington — Te Whanganui-a-Tara
-- Christchurch — Ōtautahi
-- Queenstown
+- Auckland — Tāmaki Makaurau | Akarana | Aukland | Tamaki
+- Wellington — Te Whanganui-a-Tara | Welly | Pōneke | Wellie
+- Christchurch — Ōtautahi | Chch
+- Queenstown — Tāhuna | Queenstown NZ
 
-### Tier 2: common (18)
+### Tier 2: common (240)
 
-- Rotorua
-- Dunedin — Ōtepoti
-- Hamilton — Kirikiriroa
-- Napier
-- Nelson
+- Rotorua — Rotovegas | Te Rotorua-nui-a-Kahumatamomoe
+- Dunedin — Ōtepoti | Dunners | Mōtū
+- Hamilton — Kirikiriroa | The Tron
+- Napier — Ahuriri
+- Nelson — Whakatū
 - Tauranga
 - Wanaka
-- Invercargill
-- Palmerston North — Palmy
-- Hastings
-- New Plymouth
-- Taupō
-- Gisborne
-- Whangārei
+- Invercargill — Waihōpai | Invers | Murihiku
+- Palmerston North — Palmy | Palmerston Nth | Te Papaioea | Papaioea
+- Hastings — Heretaunga
+- New Plymouth — Ngāmotu
+- Taupō — Taupo-nui-a-Tia
+- Gisborne — Tūranga | Tūranganui-a-Kiwa | Gizzy
+- Whangārei — Whangarei Heads
 - Kaikōura
-- Blenheim
-- Timaru
+- Blenheim — Waiharakeke
+- Timaru — Te Tihi-o-Maru
 - Whanganui — Wanganui
+- Te Aroha
+- Morrinsville
+- Putāruru
+- Tīrau
+- Taumarunui
+- Tūrangi
+- National Park — National Park Village
+- Raetihi
+- Waiouru
+- Hunterville
+- Mangaweka
+- Waipukurau
+- Waipawa
+- Havelock North
+- Clive
+- Taradale
+- Tolaga Bay
+- Tokomaru Bay
+- Te Araroa
+- Hicks Bay
+- Te Kaha
+- Kawerau
+- Edgecumbe
+- Matatā
+- Te Teko
+- Ngongotahā
+- Reporoa
+- Ōmokoroa
+- Waihī Beach
+- Whangamatā
+- Tairua
+- Pauanui
+- Hahei
+- Kūaotunu
+- Ngatea
+- Kaiaua
+- Pōkeno
+- Tuakau
+- Waiuku
+- Papakura
+- Manurewa
+- Ōtāhuhu
+- Onehunga
+- Ōrewa
+- Whangaparāoa
+- Silverdale
+- Helensville
+- Kumeū
+- Huapai
+- Wellsford
+- Mangawhai
+- Waipu
+- Ruakākā
+- Kaiwaka
+- Maungaturoto
+- Paparoa
+- Ruawai
+- Kaikohe
+- Moerewa
+- Ōkaihau
+- Kaeo
+- Whangaroa
+- Mangonui
+- Coopers Beach
+- Taipa
+- Ahipara
+- Awanui
+- Houhora
+- Pukenui
+- Te Kao
+- Ōpononi
+- Ōmāpere
+- Rawene
+- Kohukohu
+- Waimate North
+- Ngāruawāhia
+- Te Kauwhata
+- Taupiri
+- Whatawhata
+- Ngāhinapouri
+- Pirongia
+- Kāwhia
+- Aotea
+- Piopio
+- Mōkau
+- Waitara
+- Inglewood
+- Ōpunake
+- Ōkato
+- Eltham
+- Pātea
+- Waverley
+- Manaia
+- Kaponga
+- Castlecliff
+- Sanson
+- Ōhau
+- Shannon
+- Tokomaru
+- Ashhurst
+- Pahiatua
+- Woodville
+- Eketāhuna
+- Carterton
+- Greytown
+- Castlepoint
+- Riversdale
+- Ngawi
+- Petone
+- Eastbourne
+- Wainuiomata
+- Stokes Valley
+- Tawa
+- Johnsonville
+- Karori
+- Island Bay
+- Miramar
+- Plimmerton
+- Pukerua Bay
+- Paekākāriki
+- Te Horo
+- Foxton Beach
+- Himatangi
+- Havelock
+- Renwick
+- Seddon
+- Ward
+- Murchison
+- Mapua
+- Richmond
+- Brightwater
+- Wakefield
+- Tapawera
+- St Arnaud
+- Collingwood
+- Pōhara
+- Kaiteriteri
+- Marahau
+- Karamea
+- Charleston
+- Punakaiki
+- Runanga
+- Blackball
+- Moana
+- Harihari
+- Whataroa
+- Okarito
+- Kaniere
+- Arthur's Pass
+- Springfield
+- Darfield
+- Sheffield
+- Oxford
+- Amberley
+- Cheviot
+- Culverden
+- Waikari
+- Woodend
+- Pegasus
+- Rolleston
+- Lincoln
+- Leeston
+- Southbridge
+- Prebbleton
+- Halswell
+- Sumner
+- New Brighton
+- Diamond Harbour
+- Little River
+- Geraldine
+- Temuka
+- Pleasant Point
+- Fairlie
+- Waimate
+- Kurow
+- Ōmarama
+- Ōtematata
+- Naseby
+- Ranfurly
+- Middlemarch
+- Palmerston
+- Waikouaiti
+- Karitane
+- Port Chalmers
+- Portobello
+- Brighton
+- Milton
+- Lawrence
+- Roxburgh
+- Clyde
+- Ophir
+- Bannockburn
+- Glenorchy
+- Kingston
+- Frankton
+- Lake Hāwea — Hawea
+- Luggate
+- Makarora
+- Owaka
+- Kaka Point
+- Papatowai
+- Tuatapere
+- Riverton — Aparima
+- Ōtautau
+- Winton
+- Lumsden
+- Mossburn
+- Manapouri
+- Mataura
+- Wyndham
+- Edendale
+- Tokanui
+- Waikaia
+- Halfmoon Bay
+- Ōwhango
+- Whakapapa Village
+- Ōtāne
+- Takapau
+- Norsewood
+- Ormondville
+- Pōrangahau
+- Herbertville
 
 ### Tier 3: known to fans (83)
 
-- Picton
-- Greymouth
+- Picton — Waitohi
+- Greymouth — Māwhera
 - Hokitika
 - Westport
-- Oamaru
+- Oamaru — Te Oha-a-Maru
 - Ashburton
 - Masterton
 - Levin
-- Lower Hutt — Hutt | Upper Hutt
+- Lower Hutt — Hutt | Upper Hutt | Te Awakairangi
 - Porirua
-- Paraparaumu — Kapiti
+- Paraparaumu — Kapiti | Paraparaumu Beach | Raumati
 - Te Anau
 - Arrowtown
 - Cromwell
 - Alexandra
 - Akaroa
 - Hanmer Springs
-- Franz Josef — Waiau
+- Franz Josef — Waiau | Franz Josef Glacier
 - Fox Glacier
-- Milford Sound — Piopiotahi
+- Milford Sound — Piopiotahi | Milford
 - Paihia
-- Russell — Kororāreka
-- Kerikeri
+- Russell — Kororāreka | Okiato
+- Kerikeri — Kerikeri Mission
 - Waitangi
 - Kaitaia
 - Coromandel
@@ -81,8 +303,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gore
 - Bluff
 - Twizel
-- Tekapo — Lake Tekapo
-- Mount Cook Village — Aoraki
+- Tekapo — Lake Tekapo | Takapō
+- Mount Cook Village — Aoraki | Mount Cook | Aoraki Mount Cook village
 - Methven
 - Rangiora
 - Kaiapoi
@@ -94,7 +316,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wairoa
 - Ōpōtiki
 - Whakatāne
-- Mount Maunganui — The Mount
+- Mount Maunganui — The Mount | Mt Maunganui | Mauao
 - Katikati
 - Te Puke
 - Huntly
@@ -111,7 +333,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kumara
 - Ross
 - Haast
-- Oban — Stewart Island
+- Oban — Stewart Island | Rakiura
 - Kawakawa
 - Ōhope
 - Paeroa

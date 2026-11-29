@@ -4,29 +4,29 @@ category: food
 flavor: Dunked in tea until they fall apart. The deep catches every crumb that sinks.
 rules: Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its name.
 ---
-1 Tim Tam | Tim Tams | TimTam
-1 Anzac biscuit | Anzac | Anzac biscuits | Anzac cookie
-1 Oreo | Oreos
+1 Tim Tam | Tim Tams | TimTam | Double Coat Tim Tam | Caramel Tim Tam
+1 Anzac biscuit | Anzac | Anzac biscuits | Anzac cookie | Anzac bikkie
+1 Oreo | Oreos | Oreo Thins
 1 Chocolate chip cookie | Choc chip cookie | Chocolate chip | Choc chip
-1 Shortbread
-1 Gingerbread | Gingerbread man | Ginger nut | Ginger nuts | Gingernut | Ginger snap
+1 Shortbread | Shortbread fingers | Scottish shortbread | Walkers shortbread | Petticoat tails
+1 Gingerbread | Gingerbread man | Ginger nut | Ginger nuts | Gingernut | Ginger snap | Gingerbread men | Ginger biscuit
 2 Arnott's Scotch Finger | Scotch Finger | Scotch Fingers
 2 Monte Carlo | Monte Carlos
-2 Iced VoVo | Iced Vovo | Vovo
+2 Iced VoVo | Iced Vovo | Vovo | Ice VoVo
 2 Mint Slice
 2 Kingston | Kingstons
 2 Venetian | Venetians
 2 Teddy Bear | Teddy Bear biscuits | Teddies
 2 Milk Arrowroot | Arrowroot | Milk Arrowroots
 2 Nice | Nice biscuits
-2 Marie | Marie biscuit | Milk Coffee
+2 Marie | Marie biscuit | Milk Coffee | Maria biscuit | Rich Marie | Marie Gold
 2 Granita
 2 Butternut Snap | Butternut Snaps
 2 Choc Ripple | Chocolate Ripple | Choc Ripples
 2 Wagon Wheel | Wagon Wheels
 2 Gaiety
 2+ Shapes | Barbecue Shapes / BBQ Shapes | Pizza Shapes | Chicken Crimpy | Cheddar Shapes
-2 Jatz
+2 Jatz | Jatz crackers
 2 Saladas | Salada
 2 Vita-Weat | Vitaweat
 2 Sao | Saos
@@ -34,21 +34,21 @@ rules: Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its 
 2 Ritz | Ritz crackers
 2 Savoy | Savoys
 2 Digestive | Digestives | Chocolate digestive | McVitie's Digestive
-2 Hobnob | Hobnobs
-2 Jammie Dodger | Jammie Dodgers
+2 Hobnob | Hobnobs | Chocolate Hobnob
+2 Jammie Dodger | Jammie Dodgers | Jammy Dodger
 2 Custard cream | Custard creams
-2 Bourbon | Bourbon biscuit | Bourbons
+2 Bourbon | Bourbon biscuit | Bourbons | Chocolate bourbon | Bourbon cream
 3 Rich Tea
 3~ Jaffa Cake | Jaffa Cakes :: A cake by law in Britain, but the deep calls it a biscuit.
 3 Garibaldi
 3 Penguin
 3 Club
 3 Party Ring | Party Rings
-3 Fig roll | Fig rolls | Fig Newton | Fig Newtons
+3 Fig roll | Fig rolls | Fig Newton | Fig Newtons | Fig biscuit
 3 Chips Ahoy | Chips Ahoy!
 3 Snickerdoodle
-3 Macaron | Macarons | Macaroon | Macaroons
-3 Biscotti | Cantucci
+3 Macaron | Macarons | Macaroon | Macaroons | Coconut macaroon
+3 Biscotti | Cantucci | Biscotto | Cantuccini
 3 Amaretti | Amaretto biscuit
 3 Florentine | Florentines
 3 Brandy snap | Brandy snaps
@@ -58,8 +58,8 @@ rules: Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its 
 3 Belgian biscuit | Belgian slice
 3 Oatmeal raisin | Oatmeal cookie | Oat cookie
 3 Peanut butter cookie
-3 Stroopwafel | Stroopwafels
-3 Speculoos | Biscoff | Lotus biscuit
+3 Stroopwafel | Stroopwafels | Stroop waffle | Syrup waffle
+3 Speculoos | Biscoff | Lotus biscuit | Lotus Biscoff
 3 Pocky
 3 Fortune cookie | Fortune cookies
 3 Wafer | Wafers | Pink wafer | Pink wafers
@@ -72,16 +72,23 @@ rules: Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its 
 3 Madeleine | Madeleines
 3 Langue de chat
 3 Alfajor | Alfajores
-3 Polvorón | Polvoron
+3 Polvorón | Polvoron | Polvorones | Mexican wedding cookie | Russian tea cake | Snowball cookie
 3 Rugelach
 3 Hamantaschen
-3 Kourabiedes
+3 Kourabiedes | Kourabiethes | Kourabie
 3 Krumkake
-3 Graham cracker | Graham crackers
-3 Animal crackers
-3 Water cracker | Water crackers
-4 Cream cracker | Cream crackers
+3 Graham cracker | Graham crackers | Grahams
+3 Animal crackers | Animal biscuits | Iced Animals | Arnott's Iced Animals
+3 Water cracker | Water crackers | Water biscuits | Carr's water biscuits
+4 Cream cracker | Cream crackers | Jacob's cream crackers
 4~ Hardtack | Ship's biscuit :: A sailor's biscuit, hard as a plank. The deep has eaten many.
 6 Anzac tile | Anzac wafer :: A rock-hard ration biscuit sent to Australian soldiers in the First World War. Some were so tough they were used as postcards.
 x Biscuit | Biscuits | Cookie | Cookies | Cracker | Crackers | Cake | Slice | Arnott's | Arnotts :: Which biscuit? The deep wants a name.
 x Scone | Scones | Muffin | Doughnut | Donut | Lamington | Pavlova | Croissant :: A sweet treat, but not a biscuit.
+# Widened 29 Nov 2026
+3+ Raspberry Shortcake | Spicy Fruit Roll | Lattice | Orange Slice | Shortbread Cream | Chocolate Royal / Chocolate Royals / Royals | Caramel Crowns | Delta Cream | Coconut Rough | Lemon Crisp | Honey jumbles / Jumbles | Hundreds and thousands biscuits / Hundreds and Thousands | Chocolate Monte | Cheds | Clix | Captain's Table | Breton | Sesame Wheats | Chocolate Teddy | Jam Fancy | Strawberry Creams / Strawberry Cream | Coconut ring / Coconut rings | Malt biscuit / Malt biscuits | Super Wine | Toffee Pop / Toffee Pops | Krispie / Krispies | Mallowpuff / Mallowpuffs | Squiggles | Cookie Bear | Chocolate Thins | Shrewsbury biscuit / Shrewsbury
+3+ Tuc | Mini Cheddars / Cheddars | Oatcake / Oatcakes | Ryvita / Crispbread | Rice cracker / Rice crackers | Senbei | Matzo / Matzah / Matzoh | Saltine / Saltines / Premium crackers | Triscuit | Wheat Thins | Cheez-It / Cheez-Its | Goldfish / Goldfish crackers | Club crackers | Bath Oliver | Hovis crackers | Cheese biscuit / Cheese biscuits | Cheese straws
+3+ Sugar cookie / Sugar cookies | Butter cookie / Butter cookies / Danish butter cookies / Royal Dansk | Black and white cookie | Linzer cookie / Linzer cookies | Pinwheel cookies | Mallomars | Nutter Butter | Fudge Stripes | Pecan Sandies | Nilla Wafers / Nilla | Lorna Doone | Thin Mints / Thin Mint | Girl Scout cookies | Samoas | Tagalongs | Do-si-dos | Trefoils | Famous Amos | Milano / Milano cookies | Hydrox | Oatmeal chocolate chip | White chocolate macadamia / White choc macadamia / Macadamia cookie | Double chocolate cookie / Triple choc cookie | M&M cookie / Smartie cookie | Peanut butter blossom | Crinkle cookie / Chocolate crinkles | Ranger cookie | Monster cookie | Cowboy cookie | Hermit cookie / Hermits | Molasses cookie | Lace cookie | Icebox cookie | Cornflake cookie / Cornflake biscuits
+3+ Leibniz / Butterkeks / Choco Leibniz | Prinzenrolle | Pick Up! / Pick Up | Hit biscuits | Petit Beurre / Petit-Beurre / LU Petit Beurre | Prince biscuits / Prince / BN | Pim's | Palmier / Palmiers / Elephant ears | Sablé / Sables / Sablés | Tuile / Tuiles | Spritz cookies / Spritzgebäck / Spritzgeback | Vanillekipferl | Zimtsterne / Zimtstern | Springerle | Pizzelle | Savoiardi / Ladyfingers / Lady fingers / Sponge fingers | Ricciarelli | Baci di dama | Brutti ma buoni | Krumiri | Canestrelli | Pan di Stelle | Ringo | Gocciole | Ma'amoul / Maamoul | Ghraybeh | Kaak | Nankhatai | Parle-G / Parle G | Good Day | Monaco | Hide & Seek / Hide and Seek | Krackjack | Tiger biscuits | Jim Jam | Chinese almond cookie / Almond cookie / Almond cookies | Egg roll biscuits / Love letters | Shiroi Koibito | Hello Panda | Koala's March | Yan Yan | Pirouline | Kammerjunker | Pepparkakor / Pepparkaka | Brunsviger | Kringle | Krakelingen | Jodenkoeken | Kletskoppen | Piparkakut | Kurabiye | Mantecado / Mantecados | Rosquillas | Galletas Maria | Pastafrola
+3+ Fruit shortcake / Shortcake biscuit | Malted Milk / Malted milks | Viscount | Breakaway | Blue Riband | Abbey Crunch | Morning coffee | Iced gem / Iced gems | Ginger thins | Cornish fairing / Cornish fairings | Abernethy | Empire biscuit | Caramel Wafer / Tunnock's Caramel Wafer | Maryland cookies / Maryland | Fox's Crunch Creams / Crunch Creams | Lincoln | Pink panther wafers | Dutch shortcake | Golden Crunch | Ginger crunch
+3+~ Kit Kat / KitKat | Twix | Choco Pie / ChocoPie | Tunnock's Teacake / Teacake | Chocolate wheaten :: Half biscuit, half something else. The deep lets the crumbs count.

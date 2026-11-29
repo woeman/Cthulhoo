@@ -6,18 +6,18 @@ Rules: Any named national economic programme, reform or doctrine from history, s
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (180 answers)
+## Accepted now (302 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- New Deal — Roosevelt's New Deal | Green New Deal
-- Marshall Plan — European Recovery Program | European Recovery Programme
-- Five-Year Plan — Five-Year Plans | First Five-Year Plan
-- Great Leap Forward
-- Reaganomics — Reagan economics | Trickle-down | Trickle down economics | Supply-side economics | Supply side
-- Thatcherism — Thatcher's reforms | Privatisation | Privatization
+- New Deal — Roosevelt's New Deal | Green New Deal | FDR's New Deal | The new deal 1930s | Second New Deal
+- Marshall Plan — European Recovery Program | European Recovery Programme | Marshal Plan | Marshall Aid | ERP
+- Five-Year Plan — Five-Year Plans | First Five-Year Plan | Stalin's Five-Year Plan | Soviet Five-Year Plan | Piatiletka
+- Great Leap Forward — Great Leap | Mao's Great Leap Forward
+- Reaganomics — Reagan economics | Trickle-down | Trickle down economics | Supply-side economics | Supply side | Reaganonmics
+- Thatcherism — Thatcher's reforms | Privatisation | Privatization | Thatcherite reforms | Thatcher privatisation
 
 ### Tier 2: common (117)
 
@@ -26,10 +26,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - War Communism
 - Abenomics — Three arrows
 - Brexit — Leaving the EU
-- Austerity — Austerity measures | Age of Austerity
-- Quantitative easing — QE | Money printing
+- Austerity — Austerity measures | Age of Austerity | Osborne austerity | Greek austerity
+- Quantitative easing — QE | Money printing | Quantitive easing
 - GST — Goods and Services Tax | Introduction of the GST | VAT | Value added tax
-- Floating the dollar — Floating of the dollar | Float the dollar | Dollar float | Floating the Australian dollar
+- Floating the dollar — Floating of the dollar | Float the dollar | Dollar float | Floating the Australian dollar | Hawke dollar float | Floating exchange rate
 - Accord — Prices and Incomes Accord
 - WorkChoices
 - National Competition Policy — Hilmer reforms | Competition policy
@@ -45,7 +45,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Federation tariff
 - Harvester Judgement — Harvester judgment
 - Basic wage
-- Stimulus package — Stimulus | Kevin 07 stimulus | Rudd stimulus | Stimulus cheques | Pink batts | Home Insulation Program | Building the Education Revolution | BER
+- Stimulus package — Stimulus | Kevin 07 stimulus | Rudd stimulus | Stimulus cheques | Stimulus checks | Pink batts | Home Insulation Program | Building the Education Revolution | BER
 - Gold standard
 - Bretton Woods — Bretton Woods system
 - Nixon shock
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Belt and Road — Belt and Road Initiative | One Belt One Road | BRI
 - Made in China 2025
 - Common prosperity
-- Doi Moi
+- Doi Moi — Doi Moi reforms
 - Juche — Songun
 - Collectivisation — Collectivization | Dekulakisation | Dekulakization | Holodomor
 - Square Deal — Fair Deal
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reconstruction and Development Programme — RDP
 - GEAR
 
-### Tier 3: known to fans (55)
+### Tier 3: known to fans (177)
 
 - Josephine reforms
 - Physiocracy
@@ -196,6 +196,128 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dodd-Frank
 - Sarbanes-Oxley
 - Humphrey-Hawkins
+- Trumponomics — Trump tariffs | Liberation Day tariffs | Reciprocal tariffs
+- Tax Cuts and Jobs Act — Trump tax cuts
+- Bush tax cuts
+- Kemp-Roth
+- Whip Inflation Now — WIN buttons
+- Nixon price controls — Wage and price controls
+- Volcker rule
+- Cash for Clunkers
+- Paycheck Protection Program — PPP loans
+- CARES Act
+- NAFTA — North American Free Trade Agreement
+- USMCA
+- GI Bill
+- Social Security Act — Social Security
+- Federal Reserve Act
+- Emergency Banking Act — Bank holiday
+- Works Progress Administration — WPA
+- National Recovery Administration — NRA
+- Civilian Conservation Corps — CCC
+- Tennessee Valley Authority — TVA
+- Agricultural Adjustment Act
+- Homestead Act
+- Morrill Act
+- American System — Hamilton's financial plan | Hamiltonian economics
+- Embargo Act
+- Dollar diplomacy
+- Interstate Highway Act
+- Medicaid
+- Furlough — Furlough scheme | Coronavirus Job Retention Scheme
+- Eat Out to Help Out
+- Help to Buy
+- Universal Credit
+- Big Society
+- Northern Powerhouse
+- Levelling up
+- Mini-budget — Truss mini-budget | Trussonomics
+- Bank of England independence
+- Exchange Rate Mechanism — ERM
+- Golden rule
+- Stop-go
+- Social Contract
+- Selsdon programme
+- Prices and incomes policy
+- Nationalisation — Nationalization
+- Clause IV
+- Bedroom tax
+- Windfall tax
+- Bank levy
+- Quantitative tightening — QT
+- Hawke-Keating reforms
+- Button car plan — Button Plan
+- Working Nation
+- One Nation statement
+- Fightback!
+- HomeBuilder
+- First Home Owner Grant — First home buyers grant
+- Baby bonus
+- HECS — HECS-HELP
+- Instant asset write-off
+- Stage 3 tax cuts — Stage three tax cuts
+- Future Made in Australia
+- NDIS — National Disability Insurance Scheme
+- Whitlam tariff cut — 25 per cent tariff cut
+- Bank nationalisation
+- Post-war reconstruction
+- Premiers' Plan
+- Lang Plan
+- Niemeyer plan
+- Think Big
+- Muldoon wage and price freeze
+- Ruthanasia — Mother of all budgets
+- Schuman Plan — ECSC | European Coal and Steel Community
+- Delors plan
+- Lisbon Strategy
+- NextGenerationEU
+- Juncker Plan
+- European Green Deal
+- Greek bailout — Troika
+- Tournant de la rigueur — Mitterrand's U-turn
+- 35-hour week
+- Four Year Plan — Nazi Four Year Plan
+- MEFO bills
+- Autarky
+- Etatism — Kemalist etatism
+- Nasserism
+- White Revolution Iran
+- Land reform
+- Agrarian reform
+- Mexican oil expropriation
+- Bolivarian Revolution — Chavismo
+- Kirchnerism
+- Mileinomics — Milei's chainsaw
+- Plan Colombia
+- Household responsibility system
+- Dual circulation
+- Third Front
+- Hukou reform
+- Saemaul Undong — New Village Movement
+- Heavy and Chemical Industry Drive
+- Dodge Line
+- Zaibatsu dissolution
+- Koizumi reforms — Postal privatisation
+- CPF — Central Provident Fund
+- Modern Monetary Theory — MMT
+- Universal basic income — UBI
+- Georgism — Land value tax | Single tax
+- Flat tax
+- Tobin tax
+- Inflation targeting
+- Zero interest rate policy — ZIRP
+- Negative interest rates
+- Yield curve control
+- Forward guidance
+- Currency board
+- Dollarization — Dollarisation
+- Capital controls
+- Third Way
+- Sound money
+- Degrowth
+- Distributism
+- Social credit — Douglas social credit
+- Austrian economics
 
 ### Tier 6: rare jackpots (2)
 

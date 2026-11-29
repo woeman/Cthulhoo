@@ -4,79 +4,79 @@ category: geography
 flavor: Cathedrals, beer halls and castles on the Rhine. The deep hears bells from villages drowned by dams.
 rules: Any city or town in Germany, by its English or German name.
 ---
-1 Berlin
-1 Munich | München | Muenchen
-1 Hamburg
-1 Frankfurt | Frankfurt am Main
-1 Cologne | Köln | Koln | Koeln
-2 Düsseldorf | Dusseldorf | Duesseldorf
+1 Berlin | East Berlin | West Berlin
+1 Munich | München | Muenchen | Minga
+1 Hamburg | Hamburgh | Free and Hanseatic City of Hamburg
+1 Frankfurt | Frankfurt am Main | Frankfort | Mainhattan
+1 Cologne | Köln | Koln | Koeln | Koln am Rhein | Colonia
+2 Düsseldorf | Dusseldorf | Duesseldorf | Dusseldorph
 2 Stuttgart
 2 Dresden
 2 Leipzig
 2 Bonn
 2 Heidelberg
-2 Nuremberg | Nürnberg | Nurnberg
-2 Hanover | Hannover
+2 Nuremberg | Nürnberg | Nurnberg | Nuremburg | Nuernberg
+2 Hanover | Hannover | Hanovre
 2 Dortmund
 2 Bremen
 2 Essen
 3 Aachen | Aix-la-Chapelle
 3 Bamberg
 3 Bayreuth
-3 Würzburg | Wurzburg
+3 Würzburg | Wurzburg | Wuerzburg | Wurtzburg
 3 Rothenburg ob der Tauber | Rothenburg
-3 Regensburg
+3 Regensburg | Ratisbon
 3 Augsburg
 3 Freiburg | Freiburg im Breisgau
-3 Baden-Baden
+3 Baden-Baden | Baden
 3 Karlsruhe
 3 Mannheim
-3 Mainz
+3 Mainz | Mayence
 3 Wiesbaden
-3 Trier
-3 Koblenz
+3 Trier | Treves
+3 Koblenz | Coblenz
 3 Kiel
-3 Lübeck | Lubeck
+3 Lübeck | Lubeck | Luebeck
 3 Rostock
 3 Potsdam
 3 Weimar
 3 Erfurt
 3 Jena
 3 Magdeburg
-3 Halle
+3 Halle | Halle an der Saale | Halle (Saale)
 3 Wolfsburg
 3 Ingolstadt
 3 Gelsenkirchen
 3 Bochum
 3 Duisburg
 3 Wuppertal
-3 Münster | Munster
-3 Osnabrück | Osnabruck
-3 Göttingen | Gottingen
+3 Münster | Munster | Muenster
+3 Osnabrück | Osnabruck | Osnabrueck
+3 Göttingen | Gottingen | Goettingen
 3 Kassel
 3 Braunschweig | Brunswick
 3 Hamelin | Hameln
 3 Oberammergau
 3 Garmisch-Partenkirchen | Garmisch
 3 Berchtesgaden
-3 Füssen | Fussen
+3 Füssen | Fussen | Fuessen
 3 Passau
 3 Ulm
 3 Konstanz | Constance
-3 Tübingen | Tubingen
+3 Tübingen | Tubingen | Tuebingen
 3 Chemnitz | Karl-Marx-Stadt
 3 Zwickau
-3 Görlitz | Gorlitz
+3 Görlitz | Gorlitz | Goerlitz
 3 Meissen | Meißen
 3 Wittenberg | Lutherstadt Wittenberg
 3 Eisenach
 3 Worms
 3 Speyer
-3 Mönchengladbach | Monchengladbach
+3 Mönchengladbach | Monchengladbach | Moenchengladbach | Gladbach
 3 Leverkusen
 3 Hoffenheim | Sinsheim
 3 Kaiserslautern
-3 Saarbrücken | Saarbrucken
+3 Saarbrücken | Saarbrucken | Saarbruecken
 3 Oldenburg
 3 Schwerin
 3 Stralsund
@@ -89,19 +89,19 @@ rules: Any city or town in Germany, by its English or German name.
 3 Quedlinburg
 3 Dessau
 3 Marburg
-3 Gießen | Giessen
+3 Gießen | Giessen | Gieszen
 3 Darmstadt
 3 Heilbronn
 3 Pforzheim
 3 Offenbach
 3 Herzogenaurach
 3 Dachau
-3 Nördlingen | Nordlingen
+3 Nördlingen | Nordlingen | Noerdlingen
 3 Dinkelsbühl | Dinkelsbuhl
 3 Lindau
 3 Cochem
 3 Bacharach
-3 Rüdesheim | Rudesheim
+3 Rüdesheim | Rudesheim | Ruedesheim | Rüdesheim am Rhein
 3 Bernkastel-Kues
 3 Solingen
 3 Krefeld
@@ -110,10 +110,17 @@ rules: Any city or town in Germany, by its English or German name.
 3 Fulda
 3 Coburg
 3 Erlangen
-3 Fürth | Furth
+3 Fürth | Furth | Fuerth
 3 Bautzen
 3 Cottbus
 3 Frankfurt an der Oder | Frankfurt Oder
 6 Bielefeld :: A long-running German joke says Bielefeld does not exist. In 2019 the city offered a million euros to anyone who could prove that. Nobody could.
 x Germany | Deutschland | Bavaria | Bayern | Saxony | Black Forest | Rhine | Ruhr | Prussia :: A state or region, not a city.
 x Vienna | Salzburg | Zurich | Prague | Strasbourg | Amsterdam :: A fine city near Germany, but not in it.
+# Widened 29 Nov 2026
+3+ Hamm | Hagen | Herne | Neuss | Oberhausen | Mülheim an der Ruhr / Mülheim / Mulheim / Muelheim | Recklinghausen | Bottrop | Remscheid | Bergisch Gladbach | Moers | Witten | Iserlohn | Gütersloh / Gutersloh / Guetersloh | Düren / Duren | Ratingen | Lünen / Lunen | Marl | Velbert | Minden | Detmold | Lippstadt | Arnsberg | Soest | Bocholt | Dorsten | Unna | Castrop-Rauxel | Gladbeck | Viersen | Troisdorf | Kerpen | Bergheim | Grevenbroich | Euskirchen | Siegburg | Sankt Augustin / St Augustin | Brühl / Bruhl | Wesel | Kleve / Cleves | Emmerich | Xanten | Monschau | Königswinter / Konigswinter | Brilon | Winterberg | Meschede | Olpe | Lüdenscheid / Ludenscheid | Menden | Ahlen | Beckum | Rheine | Ibbenbüren / Ibbenburen | Coesfeld | Borken | Herford | Bad Salzuflen | Höxter / Hoxter | Warburg | Bad Münstereifel
+3+ Salzgitter | Celle | Lüneburg / Luneburg / Lueneburg | Wilhelmshaven | Delmenhorst | Emden | Lingen | Nordhorn | Wolfenbüttel / Wolfenbuttel | Peine | Gifhorn | Stade | Verden | Uelzen | Leer | Aurich | Norden | Papenburg | Vechta | Cloppenburg | Neumünster / Neumunster | Norderstedt | Elmshorn | Pinneberg | Itzehoe | Husum | Schleswig | Heide | Rendsburg | Eckernförde / Eckernforde | Bad Segeberg | Ahrensburg | Westerland | Neubrandenburg | Greifswald | Güstrow / Gustrow | Neustrelitz | Waren | Ludwigslust | Bergen auf Rügen | Binz
+3+ Brandenburg an der Havel / Brandenburg | Eberswalde | Oranienburg | Eisenhüttenstadt / Eisenhuttenstadt | Schwedt | Senftenberg | Fürstenwalde | Neuruppin | Luckenwalde | Halberstadt | Wernigerode | Stendal | Naumburg | Merseburg | Weißenfels / Weissenfels | Bitterfeld | Köthen / Kothen | Bernburg | Sangerhausen | Eisleben / Lutherstadt Eisleben | Zeitz | Salzwedel | Tangermünde | Gera | Gotha | Nordhausen | Suhl | Mühlhausen / Muhlhausen | Ilmenau | Altenburg | Arnstadt | Saalfeld | Sonneberg | Meiningen | Rudolstadt | Schmalkalden | Plauen | Freiberg | Pirna | Hoyerswerda | Riesa | Radebeul | Freital | Zittau | Annaberg-Buchholz | Torgau | Grimma | Döbeln | Glauchau | Delitzsch | Markkleeberg | Kamenz | Weißwasser | Oschatz
+3+ Hanau | Rüsselsheim / Russelsheim | Bad Homburg | Wetzlar | Limburg | Oberursel | Rodgau | Dreieich | Bensheim | Bad Nauheim | Friedberg | Hofheim | Bad Hersfeld | Eschwege | Alsfeld | Herborn | Dillenburg | Korbach | Fritzlar | Kronberg | Ludwigshafen | Neuwied | Bad Kreuznach | Pirmasens | Zweibrücken / Zweibrucken | Landau | Neustadt an der Weinstraße / Neustadt | Frankenthal | Idar-Oberstein | Bingen | Andernach | Mayen | Bad Ems | Boppard | Oberwesel | Sankt Goar / St Goar | Bad Dürkheim | Bitburg | Wittlich | Montabaur | Neunkirchen | Homburg | Völklingen / Volklingen | St. Ingbert / Sankt Ingbert | Merzig | Saarlouis
+3+ Reutlingen | Esslingen | Ludwigsburg | Sindelfingen | Böblingen / Boblingen | Göppingen / Goppingen | Schwäbisch Gmünd | Schwäbisch Hall / Schwabisch Hall | Aalen | Heidenheim | Ravensburg | Friedrichshafen | Offenburg | Villingen-Schwenningen | Rastatt | Lörrach / Lorrach | Weil am Rhein | Singen | Rottweil | Tuttlingen | Kehl | Bruchsal | Weinheim | Schwetzingen | Waiblingen | Nürtingen | Leonberg | Biberach | Bad Mergentheim | Wertheim | Meersburg | Überlingen / Uberlingen | Triberg | Titisee-Neustadt | Gengenbach | Bietigheim-Bissingen | Metzingen | Calw | Freudenstadt | Maulbronn | Ladenburg
+3+ Rosenheim | Landshut | Kempten | Kaufbeuren | Memmingen | Neu-Ulm | Schweinfurt | Aschaffenburg | Hof | Ansbach | Straubing | Deggendorf | Amberg | Weiden | Freising | Erding | Starnberg | Bad Reichenhall | Bad Tölz / Bad Tolz | Mittenwald | Oberstdorf | Schwangau | Kitzingen | Kulmbach | Lichtenfels | Forchheim | Neumarkt | Schwabach | Eichstätt / Eichstatt | Neuburg an der Donau | Donauwörth / Donauworth | Dillingen | Günzburg / Gunzburg | Landsberg am Lech / Landsberg | Fürstenfeldbruck | Germering | Bad Kissingen | Bad Windsheim | Iphofen | Volkach | Miltenberg | Altötting / Altotting | Burghausen | Traunstein | Prien am Chiemsee | Bad Aibling | Wasserburg am Inn | Murnau | Weilheim | Kelheim | Cham | Selb | Wunsiedel | Herrsching | Garching | Unterhaching | Wolfratshausen

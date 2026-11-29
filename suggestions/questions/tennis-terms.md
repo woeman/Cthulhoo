@@ -6,67 +6,228 @@ Rules: Any word or phrase used in tennis for scoring, shots, play, rules or the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (118 answers)
+## Accepted now (279 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Ace
-- Love
-- Deuce
-- Serve — Service
-- Volley
-- Forehand
-- Backhand
-- Advantage — Ad | Ad in | Ad out
+- Ace — Aces | Service ace
+- Love — Love-fifteen
+- Deuce — Duece | Deuse
+- Serve — Service | Serving | Service game
+- Volley — Volleying | Forehand volley | Backhand volley | Drive volley | Swinging volley | Stop volley
+- Forehand — Forehand drive
+- Backhand — Backhand slice | Backhand drive
+- Advantage — Ad | Ad in | Ad out | Advantage in | Advantage out | Advantage server | Advantage receiver
 
-### Tier 2: common (36)
+### Tier 2: common (197)
 
-- Lob
-- Smash — Overhead | Overhead smash
+- Lob — Topspin lob | Defensive lob | Offensive lob
+- Smash — Overhead | Overhead smash | Slam dunk | Skyhook
 - Drop shot
-- Fault
+- Fault — Net fault
 - Double fault
-- Let
-- Tiebreak — Tiebreaker
+- Let — Let serve | Let ball | Net cord | Net cord let
+- Tiebreak — Tiebreaker | Seven-point tiebreak
 - Set
-- Match point
+- Match point — Championship point
 - Break point
-- Break — Break of serve
-- Game
+- Break — Break of serve | Service break | Break back | Double break
+- Game — Game point
 - Set point
 - Baseline
-- Net
-- Rally
-- Slice
-- Topspin
+- Net — Net post | Net cord shot | Singles sticks
+- Rally — Rallies | Baseline rally
+- Slice — Sliced | Slice serve | Slice backhand
+- Topspin — Heavy topspin
 - Backspin — Underspin
 - Return — Return of serve
 - Grand Slam — Slam | Major
 - Seed — Seeding | Top seed
 - Wildcard
 - Umpire — Chair umpire
-- Line judge — Linesman
+- Line judge — Linesman | Linesmen
 - Ball boy — Ball girl | Ball kid
-- Hawk-Eye — Challenge
+- Hawk-Eye — Challenge | Electronic line calling | Player challenge
 - Baseliner
 - Serve and volley
 - Passing shot
 - Half volley
-- Approach shot
+- Approach shot — Approach
 - Groundstroke
 - Two-handed backhand
 - One-handed backhand
-- Unforced error
+- Unforced error — Forced error
+- Returnr — Receive
+- Breaker
+- Mini-break
+- Breadstick set
+- Golden match
+- Dead net
+- Net rusher — Net player
+- All-court player — All-courter
+- Out — Out ball
+- Overrule — Overruled
+- Line call
+- Ball mark
+- Clay mark
+- Let cord
+- Service winner
+- Unreturnable
+- Return winner
+- Return of service
+- Second serve ace
+- Serve toss — Ball toss | Toss
+- Racket face
+- Windshield wiper
+- Buggy whip — Reverse forehand
+- Lasso forehand
+- Squash shot
+- Defensive slice
+- Short ball
+- Deep ball
+- Bounce smash
+- Jump smash
+- Flat forehand
+- Heavy ball
+- Sidespin
+- Underspin slice
+- Dropper
+- Drop volley
+- Lob volley
+- Angle — Sharp angle
+- Body shot
+- Body serve return
+- T serve — Down the T | Down the T serve
+- Wide serve
+- Serve out wide
+- Underarm serve — Underhand serve
+- First serve percentage
+- Service hold
+- Service line judge
+- Centre service line — Center service line
+- Centre line
+- Sideline — Sidelines | Singles sideline | Doubles sideline
+- Net band
+- Net strap
+- No man's land
+- Service court
+- Deuce court — Deuce side
+- Ad court — Ad side | Advantage court
+- Backcourt
+- Forecourt — Frontcourt
+- Mid-court
+- Baseline T
+- Red clay
+- Green clay — Har-Tru
+- Blue clay
+- Carpet — Carpet court
+- Indoor court
+- Rebound Ace
+- Plexicushion
+- GreenSet
+- DecoTurf
+- Synthetic grass — Astro grass
+- New balls — New balls please
+- Racquet head — Head
+- Handle — Butt cap
+- Grip size
+- Overgrip
+- Replacement grip
+- Dampener — Vibration dampener
+- String tension
+- Strings broken — Broken string
+- Gut — Natural gut | Polyester strings | Poly | Synthetic gut
+- Wristband — Sweatband | Headband
+- Net judge
+- Shot clock — Serve clock
+- Time violation warning
+- Code of conduct
+- Racquet abuse — Racket abuse
+- Ball abuse
+- Audible obscenity
+- Unsportsmanlike conduct
+- Default — Defaulted
+- Medical timeout — MTO
+- Changeover — Change of ends
+- Set break
+- Retire — Retired | Retired hurt
+- W/O
+- Qualifying — Qualies
+- Main draw — Draw
+- Protected ranking
+- Alternate
+- Round robin
+- Round of 16 — Fourth round
+- Quarterfinal — Quarterfinals
+- Semifinal — Semis
+- Exhibition — Exho
+- Challenger — Challenger tour
+- ITF — ITF Futures | Futures
+- ATP Tour
+- WTA Tour
+- Masters 1000 — Masters
+- ATP 500 — ATP 250
+- Davis Cup
+- Billie Jean King Cup — Fed Cup
+- Laver Cup
+- United Cup — Hopman Cup
+- ATP Finals — Year-end championships
+- Ranking points
+- World number one — Number one | No. 1
+- Year-end number one
+- Head-to-head
+- Career Golden Slam
+- Channel Slam
+- Sunshine Double
+- Serve-volleyer
+- Tennis elbow
+- Moonballer
+- Junkballer
+- Retriever
+- Choke — Choking
+- Tanking — Tank
+- Cyclops machine
+- Advantage set — Advantage sets
+- Five-setter — Five sets
+- Best of five — Best of three
+- Third set — Fifth set | Decider | Deciding set
+- 40-love — Forty-love
+- 15-love — Fifteen-love
+- Love-40 — Love-forty
+- Game, set and match — Game set match
+- Game set
+- Let first service
+- Not up — Double bounce
+- Touch — Touching the net
+- Through the net
+- Hindrance call
+- Carry — Double hit
+- Reach over
+- Point penalty warning
+- Point — Points
+- Ball — Tennis ball
+- In
+- Long
+- Wide
+- Drive
+- Flat — Flat shot
+- Spin
+- Final — Finals
+- Grunt — Grunting
+- Server
+- Receiver
+- Big server
+- Lefty — Left-hander
 
 ### Tier 3: known to fans (72)
 
-- Winner
-- Bagel
-- Breadstick
+- Winner — Clean winner
+- Bagel — 6-0
+- Breadstick — 6-1
 - Golden set
-- Doubles
+- Doubles — Men's doubles | Women's doubles
 - Singles
 - Mixed doubles
 - Tramlines — Alley | Doubles alley
@@ -86,25 +247,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - All — Love all
 - Fifteen all
 - Thirty all
-- Hold — Hold serve
-- Love game
+- Hold — Hold serve | Held serve | Holding serve
+- Love game — Love hold | Love service game
 - Retirement
 - Walkover
 - Bye
 - Rankings
 - ATP
 - WTA
-- Tweener — Between the legs
+- Tweener — Between the legs | Hot dog
 - Moonball
-- Kick serve — Kicker
+- Kick serve — Kicker serve | Kicker | Kick | American twist | Twist serve | Topspin serve
 - Flat serve
 - Body serve
-- Bagel set — Double bagel
+- Bagel set — Double bagel | Bagel job
 - Bounce
-- Second serve
-- First serve
+- Second serve — Second service
+- First serve — First service
 - Dead rubber
-- Golden Slam — Calendar Slam
+- Golden Slam — Calendar Slam | Golden Grand Slam
 - Career Slam — Career Grand Slam
 - Cyclops
 - Chip and charge — Chip
@@ -122,15 +283,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Western grip
 - Semi-western
 - Sweet spot
-- Frame — Shank | Mishit
+- Frame — Shank | Mishit | Framed it | Frame shot
 - Code violation
 - Time violation
 - Warning
 - Point penalty
 - Coaching
 - Hindrance
-- Super tiebreak — Match tiebreak | Champions tiebreak
-- No-ad — No ad scoring
+- Super tiebreak — Match tiebreak | Champions tiebreak | 10-point tiebreak
+- No-ad — No ad scoring | Sudden death deuce
 - Lucky loser
 - Qualifier
 - Dirtballer

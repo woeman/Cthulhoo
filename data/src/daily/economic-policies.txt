@@ -4,21 +4,21 @@ category: history
 flavor: Grand schemes to tame the tides of money. The tides, as always, had other plans.
 rules: Any named national economic programme, reform or doctrine from history, such as the New Deal.
 ---
-1 New Deal | The New Deal | Roosevelt's New Deal | Green New Deal
-1 Marshall Plan | The Marshall Plan | European Recovery Program | European Recovery Programme
-1 Five-Year Plan | Five Year Plan | Five-Year Plans | 5 Year Plan | Five year plans | First Five-Year Plan
-1 Great Leap Forward | The Great Leap Forward
-1 Reaganomics | Reagan economics | Trickle-down | Trickle down economics | Trickle-down economics | Supply-side economics | Supply side
-1 Thatcherism | Thatcher's reforms | Privatisation | Privatization
+1 New Deal | The New Deal | Roosevelt's New Deal | Green New Deal | FDR's New Deal | The new deal 1930s | Second New Deal
+1 Marshall Plan | The Marshall Plan | European Recovery Program | European Recovery Programme | Marshal Plan | Marshall Aid | ERP
+1 Five-Year Plan | Five Year Plan | Five-Year Plans | 5 Year Plan | Five year plans | First Five-Year Plan | Stalin's Five-Year Plan | Soviet Five-Year Plan | Piatiletka
+1 Great Leap Forward | The Great Leap Forward | Great Leap | Mao's Great Leap Forward
+1 Reaganomics | Reagan economics | Trickle-down | Trickle down economics | Trickle-down economics | Supply-side economics | Supply side | Reaganonmics
+1 Thatcherism | Thatcher's reforms | Privatisation | Privatization | Thatcherite reforms | Thatcher privatisation
 2 Perestroika | Glasnost :: Glasnost was openness more than economics, but the two came as a pair.
 2 New Economic Policy | NEP | Lenin's New Economic Policy
 2 War Communism
 2 Abenomics | Three arrows
 2 Brexit | Leaving the EU :: More politics than plan, but its price has been counted to the penny.
-2 Austerity | Austerity measures | Age of Austerity
-2 Quantitative easing | QE | Money printing
+2 Austerity | Austerity measures | Age of Austerity | Osborne austerity | Greek austerity
+2 Quantitative easing | QE | Money printing | Quantitive easing
 2 GST | Goods and Services Tax | Introduction of the GST | VAT | Value added tax
-2 Floating the dollar | Floating of the dollar | Float the dollar | Dollar float | Floating the Australian dollar
+2 Floating the dollar | Floating of the dollar | Float the dollar | Dollar float | Floating the Australian dollar | Hawke dollar float | Floating exchange rate
 2 Accord | Prices and Incomes Accord | The Accord
 2 WorkChoices | Work Choices
 2 National Competition Policy | Hilmer reforms | Competition policy
@@ -28,13 +28,13 @@ rules: Any named national economic programme, reform or doctrine from history, s
 2 Carbon tax | Carbon pricing | Emissions trading scheme | ETS | Carbon Pollution Reduction Scheme | CPRS
 2 Mining tax | Resource Super Profits Tax | RSPT | Minerals Resource Rent Tax | MRRT
 2+ White Australia Policy | Protectionism | Tariff wall | Australian Settlement / Deakinite settlement | Federation tariff | Harvester Judgement / Harvester judgment | Basic wage
-2 Stimulus package | Stimulus | Kevin 07 stimulus | Rudd stimulus | Stimulus cheques | Pink batts | Home Insulation Program | Building the Education Revolution | BER :: The 2009 cash splash. The deep got its $900 too.
+2 Stimulus package | Stimulus | Kevin 07 stimulus | Rudd stimulus | Stimulus cheques | Stimulus checks | Pink batts | Home Insulation Program | Building the Education Revolution | BER :: The 2009 cash splash. The deep got its $900 too.
 2+ Gold standard | Bretton Woods / Bretton Woods system | Nixon shock | End of the gold standard | Bimetallism | Silver standard
 2+~ Keynesianism / Keynesian economics / Keynesian | Monetarism / Monetarist | Laissez-faire / Laissez faire | Free trade | Mercantilism | Neoliberalism | Rogernomics | Washington Consensus | Shock therapy | Import substitution | ISI :: More doctrine than plan, but nations lived by it. The deep accepts it.
 2+ Corn Laws / Repeal of the Corn Laws | Navigation Acts / Townshend Acts | Stamp Act / Sugar Act / Tea Act | Smoot-Hawley Tariff / Smoot-Hawley / Hawley-Smoot
 2+ Dawes Plan / Young Plan | Treaty of Versailles reparations / Reparations | Morgenthau Plan | Lend-Lease / Lend Lease
 2+ Four Modernizations / Four Modernisations | Reform and opening up / Reform and Opening | Gaige Kaifang | Deng's reforms | Open Door Policy | Special Economic Zones | Belt and Road / Belt and Road Initiative / One Belt One Road / BRI | Made in China 2025 | Common prosperity
-2 Doi Moi | Đổi Mới | Doi moi
+2 Doi Moi | Đổi Mới | Doi moi | Doi Moi reforms
 2 Juche | Songun
 2 Collectivisation | Collectivization | Dekulakisation | Dekulakization | Holodomor :: A policy that starved millions. The deep remembers its toll.
 2+ Square Deal / Fair Deal | Great Society | War on Poverty | New Frontier / New Freedom | Inflation Reduction Act / CHIPS Act | Bidenomics | Obamacare | Affordable Care Act / American Recovery and Reinvestment Act | TARP / Troubled Asset Relief Program
@@ -55,3 +55,10 @@ rules: Any named national economic programme, reform or doctrine from history, s
 6 Edict on Maximum Prices | Diocletian's Edict on Prices | Edict of Diocletian :: In 301 AD Diocletian fixed the price of over 1,000 goods, from lion to lettuce, on pain of death. Goods vanished from the markets.
 6 Seisachtheia | Solon's reforms | Shaking-off of burdens :: Around 594 BC the Athenian Solon cancelled debts and freed those enslaved for them: "the shaking-off of burdens".
 x Policy | Plan | Economics | Budget | Tax | Taxes | Tariff | Tariffs | Inflation | Recession | Depression | Interest rates | Capitalism | Communism | Socialism :: An idea, but not one named plan. Which policy?
+# Widened 29 Nov 2026
+3+ Trumponomics / Trump tariffs / Liberation Day tariffs / Reciprocal tariffs | Tax Cuts and Jobs Act / Trump tax cuts | Bush tax cuts | Kemp-Roth | Whip Inflation Now / WIN buttons | Nixon price controls / Wage and price controls | Volcker rule | Cash for Clunkers | Paycheck Protection Program / PPP loans | CARES Act | NAFTA / North American Free Trade Agreement | USMCA | GI Bill | Social Security Act / Social Security | Federal Reserve Act | Emergency Banking Act / Bank holiday | Works Progress Administration / WPA | National Recovery Administration / NRA | Civilian Conservation Corps / CCC | Tennessee Valley Authority / TVA | Agricultural Adjustment Act | Homestead Act | Morrill Act | American System / Hamilton's financial plan / Hamiltonian economics | Embargo Act | Dollar diplomacy | Interstate Highway Act | Medicaid
+3+ Furlough / Furlough scheme / Coronavirus Job Retention Scheme | Eat Out to Help Out | Help to Buy | Universal Credit | Big Society | Northern Powerhouse | Levelling up / Levelling Up | Mini-budget / Truss mini-budget / Trussonomics | Bank of England independence | Exchange Rate Mechanism / ERM | Golden rule | Stop-go | Social Contract | Selsdon programme | Prices and incomes policy | Nationalisation / Nationalization | Clause IV | Bedroom tax | Windfall tax | Bank levy | Quantitative tightening / QT
+3+ Hawke-Keating reforms | Button car plan / Button Plan | Working Nation | One Nation statement | Fightback! / Fightback | HomeBuilder | First Home Owner Grant / First home buyers grant | Baby bonus | HECS / HECS-HELP | Instant asset write-off | Stage 3 tax cuts / Stage three tax cuts | Future Made in Australia | NDIS / National Disability Insurance Scheme | Whitlam tariff cut / 25 per cent tariff cut | Bank nationalisation | Post-war reconstruction | Premiers' Plan | Lang Plan | Niemeyer plan | Think Big | Muldoon wage and price freeze | Ruthanasia / Mother of all budgets
+3+ Schuman Plan / ECSC / European Coal and Steel Community | Delors plan | Lisbon Strategy | NextGenerationEU / Next Generation EU | Juncker Plan | European Green Deal | Greek bailout / Troika | Tournant de la rigueur / Mitterrand's U-turn | 35-hour week | Four Year Plan / Nazi Four Year Plan | MEFO bills | Autarky | Etatism / Kemalist etatism | Nasserism | White Revolution Iran | Land reform | Agrarian reform | Mexican oil expropriation | Bolivarian Revolution / Chavismo | Kirchnerism | Mileinomics / Milei's chainsaw | Plan Colombia
+3+ Household responsibility system | Dual circulation | Third Front | Hukou reform | Saemaul Undong / New Village Movement | Heavy and Chemical Industry Drive | Dodge Line | Zaibatsu dissolution | Koizumi reforms / Postal privatisation | CPF / Central Provident Fund
+3+~ Modern Monetary Theory / MMT | Universal basic income / UBI | Georgism / Land value tax / Single tax | Flat tax | Tobin tax | Inflation targeting | Zero interest rate policy / ZIRP | Negative interest rates | Yield curve control | Forward guidance | Currency board | Dollarization / Dollarisation | Capital controls | Third Way | Sound money | Degrowth | Distributism | Social credit / Douglas social credit | Austrian economics :: More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it.

@@ -7,24 +7,35 @@
  "answers": [
   {
    "answer": "Berlin",
+   "aliases": [
+    "East Berlin",
+    "West Berlin"
+   ],
    "tier": 1
   },
   {
    "answer": "Munich",
    "aliases": [
     "München",
-    "Muenchen"
+    "Muenchen",
+    "Minga"
    ],
    "tier": 1
   },
   {
    "answer": "Hamburg",
+   "aliases": [
+    "Hamburgh",
+    "Free and Hanseatic City of Hamburg"
+   ],
    "tier": 1
   },
   {
    "answer": "Frankfurt",
    "aliases": [
-    "Frankfurt am Main"
+    "Frankfurt am Main",
+    "Frankfort",
+    "Mainhattan"
    ],
    "tier": 1
   },
@@ -32,14 +43,17 @@
    "answer": "Cologne",
    "aliases": [
     "Köln",
-    "Koeln"
+    "Koeln",
+    "Koln am Rhein",
+    "Colonia"
    ],
    "tier": 1
   },
   {
    "answer": "Düsseldorf",
    "aliases": [
-    "Duesseldorf"
+    "Duesseldorf",
+    "Dusseldorph"
    ],
    "tier": 2
   },
@@ -66,14 +80,17 @@
   {
    "answer": "Nuremberg",
    "aliases": [
-    "Nürnberg"
+    "Nürnberg",
+    "Nuremburg",
+    "Nuernberg"
    ],
    "tier": 2
   },
   {
    "answer": "Hanover",
    "aliases": [
-    "Hannover"
+    "Hannover",
+    "Hanovre"
    ],
    "tier": 2
   },
@@ -106,6 +123,10 @@
   },
   {
    "answer": "Würzburg",
+   "aliases": [
+    "Wuerzburg",
+    "Wurtzburg"
+   ],
    "tier": 3
   },
   {
@@ -117,6 +138,9 @@
   },
   {
    "answer": "Regensburg",
+   "aliases": [
+    "Ratisbon"
+   ],
    "tier": 3
   },
   {
@@ -132,6 +156,9 @@
   },
   {
    "answer": "Baden-Baden",
+   "aliases": [
+    "Baden"
+   ],
    "tier": 3
   },
   {
@@ -144,6 +171,9 @@
   },
   {
    "answer": "Mainz",
+   "aliases": [
+    "Mayence"
+   ],
    "tier": 3
   },
   {
@@ -152,10 +182,16 @@
   },
   {
    "answer": "Trier",
+   "aliases": [
+    "Treves"
+   ],
    "tier": 3
   },
   {
    "answer": "Koblenz",
+   "aliases": [
+    "Coblenz"
+   ],
    "tier": 3
   },
   {
@@ -164,6 +200,9 @@
   },
   {
    "answer": "Lübeck",
+   "aliases": [
+    "Luebeck"
+   ],
    "tier": 3
   },
   {
@@ -192,6 +231,10 @@
   },
   {
    "answer": "Halle",
+   "aliases": [
+    "Halle an der Saale",
+    "Halle (Saale)"
+   ],
    "tier": 3
   },
   {
@@ -220,14 +263,23 @@
   },
   {
    "answer": "Münster",
+   "aliases": [
+    "Muenster"
+   ],
    "tier": 3
   },
   {
    "answer": "Osnabrück",
+   "aliases": [
+    "Osnabrueck"
+   ],
    "tier": 3
   },
   {
    "answer": "Göttingen",
+   "aliases": [
+    "Goettingen"
+   ],
    "tier": 3
   },
   {
@@ -265,6 +317,9 @@
   },
   {
    "answer": "Füssen",
+   "aliases": [
+    "Fuessen"
+   ],
    "tier": 3
   },
   {
@@ -284,6 +339,9 @@
   },
   {
    "answer": "Tübingen",
+   "aliases": [
+    "Tuebingen"
+   ],
    "tier": 3
   },
   {
@@ -299,6 +357,9 @@
   },
   {
    "answer": "Görlitz",
+   "aliases": [
+    "Goerlitz"
+   ],
    "tier": 3
   },
   {
@@ -326,6 +387,10 @@
   },
   {
    "answer": "Mönchengladbach",
+   "aliases": [
+    "Moenchengladbach",
+    "Gladbach"
+   ],
    "tier": 3
   },
   {
@@ -345,6 +410,9 @@
   },
   {
    "answer": "Saarbrücken",
+   "aliases": [
+    "Saarbruecken"
+   ],
    "tier": 3
   },
   {
@@ -397,6 +465,9 @@
   },
   {
    "answer": "Gießen",
+   "aliases": [
+    "Gieszen"
+   ],
    "tier": 3
   },
   {
@@ -425,6 +496,9 @@
   },
   {
    "answer": "Nördlingen",
+   "aliases": [
+    "Noerdlingen"
+   ],
    "tier": 3
   },
   {
@@ -445,6 +519,10 @@
   },
   {
    "answer": "Rüdesheim",
+   "aliases": [
+    "Ruedesheim",
+    "Rüdesheim am Rhein"
+   ],
    "tier": 3
   },
   {
@@ -481,6 +559,9 @@
   },
   {
    "answer": "Fürth",
+   "aliases": [
+    "Fuerth"
+   ],
    "tier": 3
   },
   {
@@ -502,6 +583,1240 @@
    "answer": "Bielefeld",
    "tier": 6,
    "lore": "A long-running German joke says Bielefeld does not exist. In 2019 the city offered a million euros to anyone who could prove that. Nobody could."
+  },
+  {
+   "answer": "Hamm",
+   "tier": 3
+  },
+  {
+   "answer": "Hagen",
+   "tier": 3
+  },
+  {
+   "answer": "Herne",
+   "tier": 3
+  },
+  {
+   "answer": "Neuss",
+   "tier": 3
+  },
+  {
+   "answer": "Oberhausen",
+   "tier": 3
+  },
+  {
+   "answer": "Mülheim an der Ruhr",
+   "tier": 3,
+   "aliases": [
+    "Mülheim",
+    "Muelheim"
+   ]
+  },
+  {
+   "answer": "Recklinghausen",
+   "tier": 3
+  },
+  {
+   "answer": "Bottrop",
+   "tier": 3
+  },
+  {
+   "answer": "Remscheid",
+   "tier": 3
+  },
+  {
+   "answer": "Bergisch Gladbach",
+   "tier": 3
+  },
+  {
+   "answer": "Moers",
+   "tier": 3
+  },
+  {
+   "answer": "Witten",
+   "tier": 3
+  },
+  {
+   "answer": "Iserlohn",
+   "tier": 3
+  },
+  {
+   "answer": "Gütersloh",
+   "tier": 3,
+   "aliases": [
+    "Guetersloh"
+   ]
+  },
+  {
+   "answer": "Düren",
+   "tier": 3
+  },
+  {
+   "answer": "Ratingen",
+   "tier": 3
+  },
+  {
+   "answer": "Lünen",
+   "tier": 3
+  },
+  {
+   "answer": "Marl",
+   "tier": 3
+  },
+  {
+   "answer": "Velbert",
+   "tier": 3
+  },
+  {
+   "answer": "Minden",
+   "tier": 3
+  },
+  {
+   "answer": "Detmold",
+   "tier": 3
+  },
+  {
+   "answer": "Lippstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Arnsberg",
+   "tier": 3
+  },
+  {
+   "answer": "Soest",
+   "tier": 3
+  },
+  {
+   "answer": "Bocholt",
+   "tier": 3
+  },
+  {
+   "answer": "Dorsten",
+   "tier": 3
+  },
+  {
+   "answer": "Unna",
+   "tier": 3
+  },
+  {
+   "answer": "Castrop-Rauxel",
+   "tier": 3
+  },
+  {
+   "answer": "Gladbeck",
+   "tier": 3
+  },
+  {
+   "answer": "Viersen",
+   "tier": 3
+  },
+  {
+   "answer": "Troisdorf",
+   "tier": 3
+  },
+  {
+   "answer": "Kerpen",
+   "tier": 3
+  },
+  {
+   "answer": "Bergheim",
+   "tier": 3
+  },
+  {
+   "answer": "Grevenbroich",
+   "tier": 3
+  },
+  {
+   "answer": "Euskirchen",
+   "tier": 3
+  },
+  {
+   "answer": "Siegburg",
+   "tier": 3
+  },
+  {
+   "answer": "Sankt Augustin",
+   "tier": 3,
+   "aliases": [
+    "St Augustin"
+   ]
+  },
+  {
+   "answer": "Brühl",
+   "tier": 3
+  },
+  {
+   "answer": "Wesel",
+   "tier": 3
+  },
+  {
+   "answer": "Kleve",
+   "tier": 3,
+   "aliases": [
+    "Cleves"
+   ]
+  },
+  {
+   "answer": "Emmerich",
+   "tier": 3
+  },
+  {
+   "answer": "Xanten",
+   "tier": 3
+  },
+  {
+   "answer": "Monschau",
+   "tier": 3
+  },
+  {
+   "answer": "Königswinter",
+   "tier": 3
+  },
+  {
+   "answer": "Brilon",
+   "tier": 3
+  },
+  {
+   "answer": "Winterberg",
+   "tier": 3
+  },
+  {
+   "answer": "Meschede",
+   "tier": 3
+  },
+  {
+   "answer": "Olpe",
+   "tier": 3
+  },
+  {
+   "answer": "Lüdenscheid",
+   "tier": 3
+  },
+  {
+   "answer": "Menden",
+   "tier": 3
+  },
+  {
+   "answer": "Ahlen",
+   "tier": 3
+  },
+  {
+   "answer": "Beckum",
+   "tier": 3
+  },
+  {
+   "answer": "Rheine",
+   "tier": 3
+  },
+  {
+   "answer": "Ibbenbüren",
+   "tier": 3
+  },
+  {
+   "answer": "Coesfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Borken",
+   "tier": 3
+  },
+  {
+   "answer": "Herford",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Salzuflen",
+   "tier": 3
+  },
+  {
+   "answer": "Höxter",
+   "tier": 3
+  },
+  {
+   "answer": "Warburg",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Münstereifel",
+   "tier": 3
+  },
+  {
+   "answer": "Salzgitter",
+   "tier": 3
+  },
+  {
+   "answer": "Celle",
+   "tier": 3
+  },
+  {
+   "answer": "Lüneburg",
+   "tier": 3,
+   "aliases": [
+    "Lueneburg"
+   ]
+  },
+  {
+   "answer": "Wilhelmshaven",
+   "tier": 3
+  },
+  {
+   "answer": "Delmenhorst",
+   "tier": 3
+  },
+  {
+   "answer": "Emden",
+   "tier": 3
+  },
+  {
+   "answer": "Lingen",
+   "tier": 3
+  },
+  {
+   "answer": "Nordhorn",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfenbüttel",
+   "tier": 3
+  },
+  {
+   "answer": "Peine",
+   "tier": 3
+  },
+  {
+   "answer": "Gifhorn",
+   "tier": 3
+  },
+  {
+   "answer": "Stade",
+   "tier": 3
+  },
+  {
+   "answer": "Verden",
+   "tier": 3
+  },
+  {
+   "answer": "Uelzen",
+   "tier": 3
+  },
+  {
+   "answer": "Leer",
+   "tier": 3
+  },
+  {
+   "answer": "Aurich",
+   "tier": 3
+  },
+  {
+   "answer": "Norden",
+   "tier": 3
+  },
+  {
+   "answer": "Papenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Vechta",
+   "tier": 3
+  },
+  {
+   "answer": "Cloppenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Neumünster",
+   "tier": 3
+  },
+  {
+   "answer": "Norderstedt",
+   "tier": 3
+  },
+  {
+   "answer": "Elmshorn",
+   "tier": 3
+  },
+  {
+   "answer": "Pinneberg",
+   "tier": 3
+  },
+  {
+   "answer": "Itzehoe",
+   "tier": 3
+  },
+  {
+   "answer": "Husum",
+   "tier": 3
+  },
+  {
+   "answer": "Schleswig",
+   "tier": 3
+  },
+  {
+   "answer": "Heide",
+   "tier": 3
+  },
+  {
+   "answer": "Rendsburg",
+   "tier": 3
+  },
+  {
+   "answer": "Eckernförde",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Segeberg",
+   "tier": 3
+  },
+  {
+   "answer": "Ahrensburg",
+   "tier": 3
+  },
+  {
+   "answer": "Westerland",
+   "tier": 3
+  },
+  {
+   "answer": "Neubrandenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Greifswald",
+   "tier": 3
+  },
+  {
+   "answer": "Güstrow",
+   "tier": 3
+  },
+  {
+   "answer": "Neustrelitz",
+   "tier": 3
+  },
+  {
+   "answer": "Waren",
+   "tier": 3
+  },
+  {
+   "answer": "Ludwigslust",
+   "tier": 3
+  },
+  {
+   "answer": "Bergen auf Rügen",
+   "tier": 3
+  },
+  {
+   "answer": "Binz",
+   "tier": 3
+  },
+  {
+   "answer": "Brandenburg an der Havel",
+   "tier": 3,
+   "aliases": [
+    "Brandenburg"
+   ]
+  },
+  {
+   "answer": "Eberswalde",
+   "tier": 3
+  },
+  {
+   "answer": "Oranienburg",
+   "tier": 3
+  },
+  {
+   "answer": "Eisenhüttenstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Schwedt",
+   "tier": 3
+  },
+  {
+   "answer": "Senftenberg",
+   "tier": 3
+  },
+  {
+   "answer": "Fürstenwalde",
+   "tier": 3
+  },
+  {
+   "answer": "Neuruppin",
+   "tier": 3
+  },
+  {
+   "answer": "Luckenwalde",
+   "tier": 3
+  },
+  {
+   "answer": "Halberstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Wernigerode",
+   "tier": 3
+  },
+  {
+   "answer": "Stendal",
+   "tier": 3
+  },
+  {
+   "answer": "Naumburg",
+   "tier": 3
+  },
+  {
+   "answer": "Merseburg",
+   "tier": 3
+  },
+  {
+   "answer": "Weißenfels",
+   "tier": 3
+  },
+  {
+   "answer": "Bitterfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Köthen",
+   "tier": 3
+  },
+  {
+   "answer": "Bernburg",
+   "tier": 3
+  },
+  {
+   "answer": "Sangerhausen",
+   "tier": 3
+  },
+  {
+   "answer": "Eisleben",
+   "tier": 3,
+   "aliases": [
+    "Lutherstadt Eisleben"
+   ]
+  },
+  {
+   "answer": "Zeitz",
+   "tier": 3
+  },
+  {
+   "answer": "Salzwedel",
+   "tier": 3
+  },
+  {
+   "answer": "Tangermünde",
+   "tier": 3
+  },
+  {
+   "answer": "Gera",
+   "tier": 3
+  },
+  {
+   "answer": "Gotha",
+   "tier": 3
+  },
+  {
+   "answer": "Nordhausen",
+   "tier": 3
+  },
+  {
+   "answer": "Suhl",
+   "tier": 3
+  },
+  {
+   "answer": "Mühlhausen",
+   "tier": 3
+  },
+  {
+   "answer": "Ilmenau",
+   "tier": 3
+  },
+  {
+   "answer": "Altenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Arnstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Saalfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Sonneberg",
+   "tier": 3
+  },
+  {
+   "answer": "Meiningen",
+   "tier": 3
+  },
+  {
+   "answer": "Rudolstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Schmalkalden",
+   "tier": 3
+  },
+  {
+   "answer": "Plauen",
+   "tier": 3
+  },
+  {
+   "answer": "Freiberg",
+   "tier": 3
+  },
+  {
+   "answer": "Pirna",
+   "tier": 3
+  },
+  {
+   "answer": "Hoyerswerda",
+   "tier": 3
+  },
+  {
+   "answer": "Riesa",
+   "tier": 3
+  },
+  {
+   "answer": "Radebeul",
+   "tier": 3
+  },
+  {
+   "answer": "Freital",
+   "tier": 3
+  },
+  {
+   "answer": "Zittau",
+   "tier": 3
+  },
+  {
+   "answer": "Annaberg-Buchholz",
+   "tier": 3
+  },
+  {
+   "answer": "Torgau",
+   "tier": 3
+  },
+  {
+   "answer": "Grimma",
+   "tier": 3
+  },
+  {
+   "answer": "Döbeln",
+   "tier": 3
+  },
+  {
+   "answer": "Glauchau",
+   "tier": 3
+  },
+  {
+   "answer": "Delitzsch",
+   "tier": 3
+  },
+  {
+   "answer": "Markkleeberg",
+   "tier": 3
+  },
+  {
+   "answer": "Kamenz",
+   "tier": 3
+  },
+  {
+   "answer": "Weißwasser",
+   "tier": 3
+  },
+  {
+   "answer": "Oschatz",
+   "tier": 3
+  },
+  {
+   "answer": "Hanau",
+   "tier": 3
+  },
+  {
+   "answer": "Rüsselsheim",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Homburg",
+   "tier": 3
+  },
+  {
+   "answer": "Wetzlar",
+   "tier": 3
+  },
+  {
+   "answer": "Limburg",
+   "tier": 3
+  },
+  {
+   "answer": "Oberursel",
+   "tier": 3
+  },
+  {
+   "answer": "Rodgau",
+   "tier": 3
+  },
+  {
+   "answer": "Dreieich",
+   "tier": 3
+  },
+  {
+   "answer": "Bensheim",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Nauheim",
+   "tier": 3
+  },
+  {
+   "answer": "Friedberg",
+   "tier": 3
+  },
+  {
+   "answer": "Hofheim",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Hersfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Eschwege",
+   "tier": 3
+  },
+  {
+   "answer": "Alsfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Herborn",
+   "tier": 3
+  },
+  {
+   "answer": "Dillenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Korbach",
+   "tier": 3
+  },
+  {
+   "answer": "Fritzlar",
+   "tier": 3
+  },
+  {
+   "answer": "Kronberg",
+   "tier": 3
+  },
+  {
+   "answer": "Ludwigshafen",
+   "tier": 3
+  },
+  {
+   "answer": "Neuwied",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Kreuznach",
+   "tier": 3
+  },
+  {
+   "answer": "Pirmasens",
+   "tier": 3
+  },
+  {
+   "answer": "Zweibrücken",
+   "tier": 3
+  },
+  {
+   "answer": "Landau",
+   "tier": 3
+  },
+  {
+   "answer": "Neustadt an der Weinstraße",
+   "tier": 3,
+   "aliases": [
+    "Neustadt"
+   ]
+  },
+  {
+   "answer": "Frankenthal",
+   "tier": 3
+  },
+  {
+   "answer": "Idar-Oberstein",
+   "tier": 3
+  },
+  {
+   "answer": "Bingen",
+   "tier": 3
+  },
+  {
+   "answer": "Andernach",
+   "tier": 3
+  },
+  {
+   "answer": "Mayen",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Ems",
+   "tier": 3
+  },
+  {
+   "answer": "Boppard",
+   "tier": 3
+  },
+  {
+   "answer": "Oberwesel",
+   "tier": 3
+  },
+  {
+   "answer": "Sankt Goar",
+   "tier": 3,
+   "aliases": [
+    "St Goar"
+   ]
+  },
+  {
+   "answer": "Bad Dürkheim",
+   "tier": 3
+  },
+  {
+   "answer": "Bitburg",
+   "tier": 3
+  },
+  {
+   "answer": "Wittlich",
+   "tier": 3
+  },
+  {
+   "answer": "Montabaur",
+   "tier": 3
+  },
+  {
+   "answer": "Neunkirchen",
+   "tier": 3
+  },
+  {
+   "answer": "Homburg",
+   "tier": 3
+  },
+  {
+   "answer": "Völklingen",
+   "tier": 3
+  },
+  {
+   "answer": "St. Ingbert",
+   "tier": 3,
+   "aliases": [
+    "Sankt Ingbert"
+   ]
+  },
+  {
+   "answer": "Merzig",
+   "tier": 3
+  },
+  {
+   "answer": "Saarlouis",
+   "tier": 3
+  },
+  {
+   "answer": "Reutlingen",
+   "tier": 3
+  },
+  {
+   "answer": "Esslingen",
+   "tier": 3
+  },
+  {
+   "answer": "Ludwigsburg",
+   "tier": 3
+  },
+  {
+   "answer": "Sindelfingen",
+   "tier": 3
+  },
+  {
+   "answer": "Böblingen",
+   "tier": 3
+  },
+  {
+   "answer": "Göppingen",
+   "tier": 3
+  },
+  {
+   "answer": "Schwäbisch Gmünd",
+   "tier": 3
+  },
+  {
+   "answer": "Schwäbisch Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Aalen",
+   "tier": 3
+  },
+  {
+   "answer": "Heidenheim",
+   "tier": 3
+  },
+  {
+   "answer": "Ravensburg",
+   "tier": 3
+  },
+  {
+   "answer": "Friedrichshafen",
+   "tier": 3
+  },
+  {
+   "answer": "Offenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Villingen-Schwenningen",
+   "tier": 3
+  },
+  {
+   "answer": "Rastatt",
+   "tier": 3
+  },
+  {
+   "answer": "Lörrach",
+   "tier": 3
+  },
+  {
+   "answer": "Weil am Rhein",
+   "tier": 3
+  },
+  {
+   "answer": "Singen",
+   "tier": 3
+  },
+  {
+   "answer": "Rottweil",
+   "tier": 3
+  },
+  {
+   "answer": "Tuttlingen",
+   "tier": 3
+  },
+  {
+   "answer": "Kehl",
+   "tier": 3
+  },
+  {
+   "answer": "Bruchsal",
+   "tier": 3
+  },
+  {
+   "answer": "Weinheim",
+   "tier": 3
+  },
+  {
+   "answer": "Schwetzingen",
+   "tier": 3
+  },
+  {
+   "answer": "Waiblingen",
+   "tier": 3
+  },
+  {
+   "answer": "Nürtingen",
+   "tier": 3
+  },
+  {
+   "answer": "Leonberg",
+   "tier": 3
+  },
+  {
+   "answer": "Biberach",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Mergentheim",
+   "tier": 3
+  },
+  {
+   "answer": "Wertheim",
+   "tier": 3
+  },
+  {
+   "answer": "Meersburg",
+   "tier": 3
+  },
+  {
+   "answer": "Überlingen",
+   "tier": 3
+  },
+  {
+   "answer": "Triberg",
+   "tier": 3
+  },
+  {
+   "answer": "Titisee-Neustadt",
+   "tier": 3
+  },
+  {
+   "answer": "Gengenbach",
+   "tier": 3
+  },
+  {
+   "answer": "Bietigheim-Bissingen",
+   "tier": 3
+  },
+  {
+   "answer": "Metzingen",
+   "tier": 3
+  },
+  {
+   "answer": "Calw",
+   "tier": 3
+  },
+  {
+   "answer": "Freudenstadt",
+   "tier": 3
+  },
+  {
+   "answer": "Maulbronn",
+   "tier": 3
+  },
+  {
+   "answer": "Ladenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Rosenheim",
+   "tier": 3
+  },
+  {
+   "answer": "Landshut",
+   "tier": 3
+  },
+  {
+   "answer": "Kempten",
+   "tier": 3
+  },
+  {
+   "answer": "Kaufbeuren",
+   "tier": 3
+  },
+  {
+   "answer": "Memmingen",
+   "tier": 3
+  },
+  {
+   "answer": "Neu-Ulm",
+   "tier": 3
+  },
+  {
+   "answer": "Schweinfurt",
+   "tier": 3
+  },
+  {
+   "answer": "Aschaffenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Hof",
+   "tier": 3
+  },
+  {
+   "answer": "Ansbach",
+   "tier": 3
+  },
+  {
+   "answer": "Straubing",
+   "tier": 3
+  },
+  {
+   "answer": "Deggendorf",
+   "tier": 3
+  },
+  {
+   "answer": "Amberg",
+   "tier": 3
+  },
+  {
+   "answer": "Weiden",
+   "tier": 3
+  },
+  {
+   "answer": "Freising",
+   "tier": 3
+  },
+  {
+   "answer": "Erding",
+   "tier": 3
+  },
+  {
+   "answer": "Starnberg",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Reichenhall",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Tölz",
+   "tier": 3
+  },
+  {
+   "answer": "Mittenwald",
+   "tier": 3
+  },
+  {
+   "answer": "Oberstdorf",
+   "tier": 3
+  },
+  {
+   "answer": "Schwangau",
+   "tier": 3
+  },
+  {
+   "answer": "Kitzingen",
+   "tier": 3
+  },
+  {
+   "answer": "Kulmbach",
+   "tier": 3
+  },
+  {
+   "answer": "Lichtenfels",
+   "tier": 3
+  },
+  {
+   "answer": "Forchheim",
+   "tier": 3
+  },
+  {
+   "answer": "Neumarkt",
+   "tier": 3
+  },
+  {
+   "answer": "Schwabach",
+   "tier": 3
+  },
+  {
+   "answer": "Eichstätt",
+   "tier": 3
+  },
+  {
+   "answer": "Neuburg an der Donau",
+   "tier": 3
+  },
+  {
+   "answer": "Donauwörth",
+   "tier": 3
+  },
+  {
+   "answer": "Dillingen",
+   "tier": 3
+  },
+  {
+   "answer": "Günzburg",
+   "tier": 3
+  },
+  {
+   "answer": "Landsberg am Lech",
+   "tier": 3,
+   "aliases": [
+    "Landsberg"
+   ]
+  },
+  {
+   "answer": "Fürstenfeldbruck",
+   "tier": 3
+  },
+  {
+   "answer": "Germering",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Kissingen",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Windsheim",
+   "tier": 3
+  },
+  {
+   "answer": "Iphofen",
+   "tier": 3
+  },
+  {
+   "answer": "Volkach",
+   "tier": 3
+  },
+  {
+   "answer": "Miltenberg",
+   "tier": 3
+  },
+  {
+   "answer": "Altötting",
+   "tier": 3
+  },
+  {
+   "answer": "Burghausen",
+   "tier": 3
+  },
+  {
+   "answer": "Traunstein",
+   "tier": 3
+  },
+  {
+   "answer": "Prien am Chiemsee",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Aibling",
+   "tier": 3
+  },
+  {
+   "answer": "Wasserburg am Inn",
+   "tier": 3
+  },
+  {
+   "answer": "Murnau",
+   "tier": 3
+  },
+  {
+   "answer": "Weilheim",
+   "tier": 3
+  },
+  {
+   "answer": "Kelheim",
+   "tier": 3
+  },
+  {
+   "answer": "Cham",
+   "tier": 3
+  },
+  {
+   "answer": "Selb",
+   "tier": 3
+  },
+  {
+   "answer": "Wunsiedel",
+   "tier": 3
+  },
+  {
+   "answer": "Herrsching",
+   "tier": 3
+  },
+  {
+   "answer": "Garching",
+   "tier": 3
+  },
+  {
+   "answer": "Unterhaching",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfratshausen",
+   "tier": 3
   }
  ],
  "traps": [

@@ -4,36 +4,36 @@ category: geography
 flavor: Megacities glowing along the great rivers. The deep counts their lights from below.
 rules: Any city in mainland China, Hong Kong or Macau, by its current or older English name.
 ---
-1 Beijing | Peking | Peiking
-1 Shanghai
-1 Hong Kong | HK
-2 Shenzhen
-2 Guangzhou | Canton
+1 Beijing | Peking | Peiking | Bejing | Beijin | Beiping | Khanbaliq | Dadu
+1 Shanghai | Shangai
+1 Hong Kong | HK | Kowloon
+2 Shenzhen | Shenzen
+2 Guangzhou | Canton | Kwangchow
 2 Wuhan
-2 Chengdu
-2 Xi'an | Xian | Sian
-2 Macau | Macao
+2 Chengdu | Chengtu
+2 Xi'an | Xian | Sian | Chang'an
+2 Macau | Macao | Macao SAR
 2 Chongqing | Chungking
 2 Tianjin | Tientsin
 2 Nanjing | Nanking
-2 Hangzhou
-3 Suzhou
+2 Hangzhou | Hangchow
+3 Suzhou | Soochow
 3 Harbin
-3 Qingdao | Tsingtao
-3 Dalian
+3 Qingdao | Tsingtao | Tsingtau
+3 Dalian | Dairen | Port Dalny
 3 Xiamen | Amoy
-3 Kunming
-3 Guilin
-3 Lhasa
+3 Kunming | Yunnan-fu
+3 Guilin | Kweilin
+3 Lhasa | Lasa
 3 Shenyang | Mukden
 3 Changsha
 3 Zhengzhou
-3 Jinan
+3 Jinan | Tsinan
 3 Ningbo
-3 Fuzhou
+3 Fuzhou | Foochow
 3 Hefei
 3 Nanning
-3 Urumqi | Ürümqi
+3 Urumqi | Ürümqi | Wulumuqi | Urumchi
 3 Kashgar | Kashi
 3 Dunhuang
 3 Luoyang
@@ -51,12 +51,12 @@ rules: Any city in mainland China, Hong Kong or Macau, by its current or older E
 3 Shantou | Swatow
 3 Qufu
 3 Changchun
-3 Taiyuan
+3 Taiyuan | Taiyuen
 3 Shijiazhuang
-3 Lanzhou
+3 Lanzhou | Lanchow
 3 Xining
 3 Yinchuan
-3 Hohhot
+3 Hohhot | Huhhot | Huhehaote
 3 Guiyang
 3 Nanchang
 3 Wuxi
@@ -74,3 +74,9 @@ rules: Any city in mainland China, Hong Kong or Macau, by its current or older E
 6 Kangbashi | Ordos Kangbashi :: A gleaming new district of Ordos built for a million people in the 2000s. For years it stood almost empty, the most famous of China's ghost cities.
 x China | Tibet | Xinjiang | Guangdong | Sichuan | Yunnan | Inner Mongolia | Manchuria | Yangtze | Great Wall :: A province, region or landmark, not a city.
 x Taipei | Tokyo | Seoul | Singapore | Ulaanbaatar | Pyongyang | Hanoi :: A great city, but not in China.
+# Widened 29 Nov 2026
+3+ Shaoguan | Meizhou | Chaozhou | Jieyang | Shanwei | Heyuan | Qingyuan | Zhaoqing | Yunfu | Maoming | Yangjiang | Wuzhou | Yulin | Guigang | Qinzhou | Fangchenggang | Baise | Hechi | Hezhou | Laibin | Chongzuo | Qujing | Baoshan | Zhaotong | Pu'er | Tengchong | Shangri-La / Zhongdian | Ruili | Liupanshui | Anshun | Tongren | Bijie | Dazhou | Guang'an | Suining | Neijiang | Ya'an | Deyang | Guangyuan | Bazhong | Meishan | Ziyang | Dujiangyan | Kangding | Wanzhou | Fuling | Hanzhong | Ankang | Shangluo | Weinan | Tongchuan | Pingliang | Qingyang | Wuwei | Zhangye | Jiuquan | Dingxi | Longnan | Linxia | Haidong | Shizuishan | Wuzhong | Guyuan | Zhongwei | Ordos | Chifeng | Tongliao | Hulunbuir / Hailar | Manzhouli | Erenhot | Ulanqab | Wuhai | Bayannur
+3+ Anyang | Xinxiang | Jiaozuo | Puyang | Xuchang | Luohe | Sanmenxia | Nanyang | Shangqiu | Xinyang | Zhoukou | Zhumadian | Pingdingshan | Hebi | Dengfeng | Jining | Tai'an / Taian | Liaocheng | Dezhou | Binzhou | Dongying | Rizhao | Zaozhuang | Heze | Laiwu | Penglai | Qinhuangdao | Beidaihe | Zhangjiakou | Langfang | Cangzhou | Hengshui | Xingtai | Xiong'an | Yangquan | Changzhi | Jincheng | Shuozhou | Jinzhong | Yuncheng | Xinzhou | Linfen | Lüliang / Luliang
+3+ Huai'an / Huaian | Yancheng | Taizhou | Suqian | Kunshan | Changshu | Zhangjiagang | Jiangyin | Yixing | Wujiang | Zhoushan | Lishui | Quzhou | Wenling | Hengdian | Wuzhen | Tongxiang | Haining | Bengbu | Huainan | Huaibei | Ma'anshan / Maanshan | Tongling | Chuzhou | Fuyang | Lu'an | Bozhou | Chizhou | Xuancheng | Pingxiang | Xinyu | Yingtan | Ji'an | Yichun | Shangrao | Lushan | Longyan | Sanming | Nanping | Ningde | Wuyishan
+3+ Shiyan | Xiaogan | Huanggang | Xianning | Suizhou | Enshi | Ezhou | Huangshi | Jingmen | Shennongjia | Changde | Yiyang | Loudi | Shaoyang | Huaihua | Fenghuang | Chenzhou | Yongzhou | Siping | Liaoyuan | Tonghua | Baishan | Songyuan | Baicheng | Yanji | Hunchun | Dandong | Jinzhou | Yingkou | Fuxin | Liaoyang | Panjin | Tieling | Chaoyang | Huludao | Benxi | Lushun | Jixi | Hegang | Shuangyashan | Qitaihe | Heihe | Suihua | Mohe
+3+ Nyingchi | Qamdo / Chamdo | Nagqu | Gyantse | Tsetang / Zedang | Delingha | Yushu | Korla | Aksu | Yining / Ghulja | Altay | Hami / Kumul | Shihezi | Kuqa | Bole | Tacheng | Kuytun | Changji | Yarkand / Shache | Artux | Danzhou | Qionghai | Wenchang | Wanning | Boao | Sansha

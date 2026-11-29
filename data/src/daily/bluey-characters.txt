@@ -6,13 +6,13 @@ rules: Any character from the Australian cartoon Bluey, by name or as the family
 ---
 1 Bluey | Bluey Heeler | Bluey Christine Heeler
 1 Bingo | Bingo Heeler
-1 Bandit | Bandit Heeler | Dad | Bluey's dad
-1 Chilli | Chilli Heeler | Chili | Mum | Bluey's mum
+1 Bandit | Bandit Heeler | Dad | Bluey's dad | Bluey's dad Bandit | Dad Heeler
+1 Chilli | Chilli Heeler | Chili | Mum | Bluey's mum | Chilly | Bluey's mum Chilli | Mum Heeler
 1 Muffin | Muffin Heeler
 1 Socks | Socks Heeler
 1 Stripe | Stripe Heeler | Uncle Stripe
 1 Trixie | Trixie Heeler | Aunt Trixie | Auntie Trixie
-2 Nana | Chris | Chris Heeler | Nana Heeler | Bluey's nana
+2 Nana | Chris | Chris Heeler | Nana Heeler | Bluey's nana | Nana Chris
 2 Bob | Grandad Bob | Bob Heeler
 2 Mort | Grandad Mort | Grandad | Grandpa
 2 Rad | Uncle Rad | Rad Heeler
@@ -26,9 +26,9 @@ rules: Any character from the Australian cartoon Bluey, by name or as the family
 2 Honey
 2 Indy
 2 Judo
-2 Calypso | Miss Calypso
+2 Calypso | Miss Calypso | Mrs Calypso
 2 Lucky
-2 Pat | Lucky's dad
+2 Pat | Lucky's dad | Lucky's Dad Pat
 2 Jack
 2 Winton
 2 Pretzel
@@ -48,3 +48,4 @@ rules: Any character from the Australian cartoon Bluey, by name or as the family
 6 Bob Bilby :: Bingo's toy bilby, who goes home with each child for a sleepover. Plush Bobs vanished from Australian shelves after his episode.
 x Dog | Dogs | Heeler | Heelers | Blue heeler | Cattle dog | Puppy | Pup | Kid | Kids | Cartoon | Bluey's friend :: Which character? The deep wants a name.
 x Keepy Uppy | Sleepytime | The Sign | Cricket | Hammerbarn | Magic Xylophone | Shadowlands | Duck Cake | Baby Race | Grannies episode :: An episode or a place, not a character. Who's in it?
+# Widened 29 Nov 2026

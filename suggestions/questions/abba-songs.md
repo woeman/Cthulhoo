@@ -6,57 +6,57 @@ Rules: Any song recorded by ABBA, by its title.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (99 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Dancing Queen
-- Mamma Mia — Mama Mia
-- Waterloo
+- Dancing Queen — Dancin Queen | Dansing Queen | You Are the Dancing Queen
+- Mamma Mia — Mama Mia | Mamma Mia Here I Go Again
+- Waterloo — Waterlooo
 - Fernando
-- Take a Chance on Me
-- Super Trouper
-- The Winner Takes It All
-- Gimme! Gimme! Gimme! — Gimme Gimme Gimme (A Man After Midnight) | A Man After Midnight
-- Money, Money, Money
+- Take a Chance on Me — Take a Chance | Take a Chance on Me Baby
+- Super Trouper — Super Trooper
+- The Winner Takes It All — Winner Takes All | Winner Takes It
+- Gimme! Gimme! Gimme! — Gimme Gimme Gimme (A Man After Midnight) | A Man After Midnight | Gimme Gimme | Gimmie Gimmie Gimmie | Gimmie Gimmie | Gimme | A Man After Midnight Gimme
+- Money, Money, Money — Money Money | Money Money Money Must Be Funny
 
 ### Tier 2: common (21)
 
-- Knowing Me, Knowing You
+- Knowing Me, Knowing You — Knowing Me | Knowing Me Knowing You Aha
 - SOS
-- Chiquitita — Chiquitta | Chicquitita
-- Thank You for the Music
-- Voulez-Vous
+- Chiquitita — Chiquitta | Chicquitita | Chiquitia | Chiqitita | Chiquititta | Chiquitata
+- Thank You for the Music — Thank You for Music | Thanks for the Music
+- Voulez-Vous — Voulez Vouz | Voulez-vous Aha
 - Does Your Mother Know
-- Lay All Your Love on Me
-- I Have a Dream
-- Honey, Honey
+- Lay All Your Love on Me — Lay Your Love on Me | Lay All Your Love
+- I Have a Dream — I Have a Dream a Song to Sing
+- Honey, Honey — Honey Honey How He Thrills Me
 - Ring Ring
 - One of Us
 - The Name of the Game
 - Summer Night City
 - I Do, I Do, I Do, I Do, I Do — I Do I Do
 - Angeleyes
-- Slipping Through My Fingers
+- Slipping Through My Fingers — Slippin Through My Fingers
 - Our Last Summer
-- Hasta Mañana
+- Hasta Mañana — Hasta Manyana
 - Head over Heels
-- The Day Before You Came
+- The Day Before You Came — Day Before You Come
 - Happy New Year
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (31)
 
 - When All Is Said and Done
 - Eagle
 - Under Attack
 - So Long
 - Rock Me
-- Nina, Pretty Ballerina
+- Nina, Pretty Ballerina — Nina Pretty Ballarina
 - Why Did It Have to Be Me
 - Hey, Hey Helen
-- Bang-A-Boomerang
+- Bang-A-Boomerang — Bang Boomerang | Boomerang
 - Arrival
 - Dum Dum Diddle
 - The Visitors
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Piper
 - Move On
 - People Need Love
-- Lovers (Live a Little Longer)
+- Lovers (Live a Little Longer) — Lovers
 - I Still Have Faith in You
 - Don't Shut Me Down
 - Just a Notion
@@ -75,8 +75,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Keep an Eye on Dan
 - Bumblebee
 - Ode to Freedom
+- When You Danced with Me
+- Dance (While the Music Still Goes On)
+- The Way Old Friends Do
+- Hole in Your Soul
 
-### Tier 4: obscure (25)
+### Tier 4: obscure (31)
 
 - Tropical Loveland
 - Intermezzo No. 1 — Intermezzo
@@ -103,6 +107,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Suzy-Hang-Around
 - I've Been Waiting for You
 - Crazy World
+- Medley: Pick a Bale of Cotton — Pick a Bale of Cotton
+- Ring Ring (Bara du slog en signal) — Bara du slog en signal
+- Santa Rosa
+- Get on the Carousel
+- You Owe Me One
+- Happy Hawaii
 
 ### Tier 5: expert (16)
 

@@ -6,16 +6,16 @@ Rules: Any vampire from fiction, film, TV or folklore, or a blood-drinking creat
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (200 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Dracula — Count Dracula | Vlad Dracula
-- Edward Cullen — Edward
-- Nosferatu — Count Orlok | Orlok
-- Count von Count — The Count
+- Dracula — Count Dracula | Vlad Dracula | Drac | Count Dracul | Drakula | Bram Stoker's Dracula | Dracula Untold
+- Edward Cullen — Edward | Edward Anthony Masen Cullen
+- Nosferatu — Count Orlok | Orlok | Count Orloc | Graf Orlok
+- Count von Count — The Count | Count Count | Sesame Street Count | The Count from Sesame Street
 
 ### Tier 2: common (37)
 
@@ -37,27 +37,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Damon Salvatore
 - Stefan Salvatore
 - Katherine Pierce
-- Klaus Mikaelson
+- Klaus Mikaelson — Niklaus | Niklaus Mikaelson
 - Eric Northman
 - Bill Compton
-- Blade — Eric Brooks
+- Blade — Eric Brooks | Blade the Vampire Hunter
 - Selene
-- Carmilla
-- Lord Ruthven — Ruthven
-- Varney the Vampire — Varney
-- Barnabas Collins
+- Carmilla — Carmilla Karnstein | Mircalla
+- Lord Ruthven — Ruthven | The Vampyre
+- Varney the Vampire — Varney | Sir Francis Varney
+- Barnabas Collins — Barnabas
 - Count Duckula — Duckula
 - Count Chocula
 - Vlad the Impaler — Vlad Tepes | Vlad III
 - Elizabeth Báthory — Blood Countess
 - Mavis — Mavis Dracula
-- Morbius
+- Morbius — Michael Morbius | Morbius the Living Vampire
 - Vampirella
 - Akasha
 - Armand
 - Marius
 
-### Tier 3: known to fans (40)
+### Tier 3: known to fans (158)
 
 - Kurt Barlow — Barlow
 - Eli — Let the Right One In
@@ -71,24 +71,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deacon
 - Petyr
 - David — The Lost Boys
-- Jerry Dandrige — Fright Night
+- Jerry Dandrige — Fright Night | Jerry Dandridge
 - Santanico Pandemonium
-- Alucard
-- Seras Victoria
+- Alucard — Adrian Tepes | Arucard
+- Seras Victoria — Seras
 - Bunnicula
-- Strigoi
+- Strigoi — Strigoi mort | Strigoi viu
 - Upir — Upyr | Upiór
 - Moroi
 - Nachzehrer
-- Chupacabra
-- Jiangshi — Hopping vampire
-- Aswang
-- Manananggal
-- Penanggalan
-- Pontianak — Kuntilanak
+- Chupacabra — Goat sucker
+- Jiangshi — Hopping vampire | Chinese hopping vampire | Kyonshi | Goeng si
+- Aswang — Asuang
+- Manananggal — Mananangal
+- Penanggalan — Penanggal | Krasue
+- Pontianak — Kuntilanak | Langsuir | Langsuyar
 - Rakshasa
-- Vetala — Betaal
-- Lamia
+- Vetala — Betaal | Vetal | Baital
+- Lamia — Lamiae
 - Empusa
 - Lilith
 - Asanbosam
@@ -99,6 +99,124 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vampire bat — Vampire bats
 - Leech — Leeches
 - Vampire squid
+- Count Magnus
+- Kol Mikaelson
+- Elijah Mikaelson
+- Rebekah Mikaelson
+- Caroline Forbes
+- Enzo
+- Pearl
+- Lexi
+- Silas
+- Marcel Gerard
+- Tyler Lockwood
+- Jessica Hamby
+- Pam Swynford De Beaufort — Pam
+- Godric
+- Russell Edgington
+- Viktor
+- Marcus Corvinus
+- Amelia
+- Kraven
+- Michael Corvin
+- Aro
+- Caius
+- Marcus
+- Jane
+- Alec
+- Victoria
+- James
+- Laurent
+- Riley
+- Renesmee — Renesmee Cullen
+- Bree Tanner
+- Volturi
+- Deacon Frost
+- Dragonetti
+- Nyssa
+- Reinhardt
+- Jared Nomak — Nomak
+- Danica Talos
+- Drake
+- Harmony Kendall — Harmony
+- The Master
+- The Anointed One
+- Mr Trick
+- Mitchell
+- Hal Yorke
+- Herrick
+- Aidan Waite
+- Saya
+- Kain
+- Raziel
+- Vampire Hunter D
+- Shinobu Oshino — Shinobu
+- Kiss-Shot Acerola-Orion Heart-Under-Blade
+- Kaname Kuran
+- Zero Kiryu
+- Krul Tepes
+- Mikaela Hyakuya
+- Dio Brando — Dio
+- Remilia Scarlet
+- Flandre Scarlet
+- Moka Akashiya
+- Karin Maaka
+- Grandpa Munster
+- Lily Munster
+- Vampira
+- Lady Dimitrescu — Alcina Dimitrescu
+- Marceline — Marceline the Vampire Queen
+- Draculaura
+- Vampirina
+- Evil Ed
+- Max
+- Star
+- Marko
+- Paul
+- Dwayne
+- Mae
+- Severen
+- Jesse Hooker
+- Diamondback
+- Lothos
+- Miriam Blaylock
+- John Blaylock
+- Sarah Roberts
+- Abby
+- Baobhan sith
+- Dearg-due
+- Lilitu
+- Estries
+- Strix — Striga
+- Vrykolakas
+- Kudlak
+- Mullo
+- Dhampir — Dhampyr
+- Ekimmu
+- Tlahuelpuchi
+- Soucouyant — Soucriant
+- Loogaroo
+- Obayifo
+- Camazotz
+- Pishacha
+- Brahmarakshasa
+- Mandurugo
+- Draugr
+- Abhartach
+- Leanan sidhe
+- Nukekubi
+- Ramanga
+- Peuchen
+- Bruxa
+- Civateteo
+- Vlad Dracul
+- Peter Plogojowitz — Petar Blagojević
+- Mercy Brown
+- Highgate Vampire
+- Fritz Haarmann
+- Peter Kürten — Vampire of Düsseldorf
+- Richard Chase — Vampire of Sacramento
+- Sacramento Vampire
 
 ### Tier 6: rare jackpots (1)
 

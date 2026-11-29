@@ -10,7 +10,9 @@
    "aliases": [
     "Stanford experiment",
     "Zimbardo experiment",
-    "Zimbardo"
+    "Zimbardo",
+    "Zimbardo prison experiment",
+    "Philip Zimbardo"
    ],
    "tier": 1
   },
@@ -20,7 +22,10 @@
     "Milgram",
     "Milgram obedience experiment",
     "Obedience experiment",
-    "Shock experiment"
+    "Shock experiment",
+    "Stanley Milgram",
+    "Milgram shock experiment",
+    "Electric shock experiment"
    ],
    "tier": 1
   },
@@ -29,7 +34,10 @@
    "aliases": [
     "Tuskegee",
     "Tuskegee experiment",
-    "Tuskegee study"
+    "Tuskegee study",
+    "Tuskegee Study of Untreated Syphilis",
+    "Tuskeegee",
+    "Tuskagee"
    ],
    "tier": 1
   },
@@ -38,7 +46,10 @@
    "aliases": [
     "Little Albert",
     "Little Albert study",
-    "Watson"
+    "Watson",
+    "John B Watson",
+    "John Watson",
+    "Baby Albert"
    ],
    "tier": 2
   },
@@ -49,18 +60,29 @@
     "Mengele",
     "Josef Mengele",
     "Auschwitz experiments",
-    "Dachau experiments"
+    "Dachau experiments",
+    "Nazi medical experiments",
+    "Mengele twins",
+    "Twin experiments Auschwitz",
+    "Ravensbrück experiments",
+    "Buchenwald experiments"
    ],
    "tier": 2
   },
   {
    "answer": "Unit 731",
+   "aliases": [
+    "Shiro Ishii",
+    "Japanese biological warfare experiments"
+   ],
    "tier": 2
   },
   {
    "answer": "MKUltra",
    "aliases": [
-    "Project MKUltra"
+    "Project MKUltra",
+    "CIA mind control",
+    "CIA LSD experiments"
    ],
    "tier": 2
   },
@@ -71,19 +93,28 @@
     "Harry Harlow",
     "Pit of despair",
     "Rhesus monkey experiments",
-    "Wire mother"
+    "Wire mother",
+    "Harlow monkeys",
+    "Monkey love experiments",
+    "Surrogate mother experiment"
    ],
    "tier": 2
   },
   {
    "answer": "Monster Study",
+   "aliases": [
+    "Wendell Johnson",
+    "Stuttering experiment",
+    "Monster stuttering study"
+   ],
    "tier": 2
   },
   {
    "answer": "Henrietta Lacks",
    "aliases": [
     "HeLa",
-    "HeLa cells"
+    "HeLa cells",
+    "Immortal Life of Henrietta Lacks"
    ],
    "tier": 2
   },
@@ -91,7 +122,8 @@
    "answer": "David Reimer",
    "aliases": [
     "John Money",
-    "John/Joan case"
+    "John/Joan case",
+    "Bruce Reimer"
    ],
    "tier": 2
   },
@@ -99,7 +131,8 @@
    "answer": "Guatemala syphilis experiments",
    "aliases": [
     "Guatemala syphilis study",
-    "Guatemala experiments"
+    "Guatemala experiments",
+    "Guatemalan syphilis experiments"
    ],
    "tier": 2
   },
@@ -107,21 +140,24 @@
    "answer": "Facebook emotional contagion study",
    "aliases": [
     "Facebook experiment",
-    "Facebook mood experiment"
+    "Facebook mood experiment",
+    "Facebook emotion experiment"
    ],
    "tier": 2
   },
   {
    "answer": "The Third Wave",
    "aliases": [
-    "Third Wave experiment"
+    "Third Wave experiment",
+    "Ron Jones"
    ],
    "tier": 2
   },
   {
    "answer": "Robbers Cave experiment",
    "aliases": [
-    "Robbers Cave"
+    "Robbers Cave",
+    "Muzafer Sherif"
    ],
    "tier": 2
   },
@@ -138,7 +174,8 @@
    "aliases": [
     "Chelmsford",
     "Deep sleep therapy",
-    "Harry Bailey"
+    "Harry Bailey",
+    "Chelmsford deep sleep therapy"
    ],
    "tier": 3
   },
@@ -147,7 +184,9 @@
    "aliases": [
     "Maralinga tests",
     "British nuclear tests",
-    "Emu Field"
+    "Emu Field",
+    "Maralinga nuclear tests",
+    "Monte Bello Islands"
    ],
    "tier": 3
   },
@@ -178,12 +217,16 @@
    "answer": "Holmesburg prison experiments",
    "aliases": [
     "Holmesburg",
-    "Albert Kligman"
+    "Albert Kligman",
+    "Kligman"
    ],
    "tier": 3
   },
   {
    "answer": "Aversion Project",
+   "aliases": [
+    "Aubrey Levin"
+   ],
    "tier": 3
   },
   {
@@ -197,7 +240,8 @@
    "answer": "Northwick Park drug trial",
    "aliases": [
     "TGN1412",
-    "Elephant Man trial"
+    "Elephant Man trial",
+    "Northwick Park"
    ],
    "tier": 3
   },
@@ -253,7 +297,8 @@
   {
    "answer": "Project SHAD",
    "aliases": [
-    "Project 112"
+    "Project 112",
+    "Shipboard Hazard and Defense"
    ],
    "tier": 3
   },
@@ -261,7 +306,9 @@
    "answer": "Montreal experiments",
    "aliases": [
     "Ewen Cameron",
-    "Allan Memorial Institute"
+    "Allan Memorial Institute",
+    "Psychic driving",
+    "Donald Ewen Cameron"
    ],
    "tier": 3
   },
@@ -284,6 +331,319 @@
    ],
    "tier": 6,
    "lore": "At Vipeholm hospital in Sweden in the late 1940s, patients with disabilities were fed piles of sweets, without consent, to see what sugar did to teeth."
+  },
+  {
+   "answer": "Puerto Rico pill trials",
+   "tier": 3,
+   "aliases": [
+    "Puerto Rico birth control trials"
+   ]
+  },
+  {
+   "answer": "Lobotomy",
+   "tier": 3,
+   "aliases": [
+    "Lobotomies",
+    "Walter Freeman"
+   ]
+  },
+  {
+   "answer": "Learned helplessness",
+   "tier": 3,
+   "aliases": [
+    "Seligman dogs"
+   ]
+  },
+  {
+   "answer": "Monkey drug trials",
+   "tier": 3
+  },
+  {
+   "answer": "Kamera",
+   "tier": 3,
+   "aliases": [
+    "Poison laboratory of the Soviet secret services"
+   ]
+  },
+  {
+   "answer": "Unit 100",
+   "tier": 3
+  },
+  {
+   "answer": "Unit 1644",
+   "tier": 3
+  },
+  {
+   "answer": "Unit 516",
+   "tier": 3
+  },
+  {
+   "answer": "Unit 8604",
+   "tier": 3
+  },
+  {
+   "answer": "Vivisection of POWs",
+   "tier": 3,
+   "aliases": [
+    "Kyushu University vivisection"
+   ]
+  },
+  {
+   "answer": "Operation LAC",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Big Itch",
+   "tier": 3,
+   "aliases": [
+    "Operation Big Buzz"
+   ]
+  },
+  {
+   "answer": "Operation Top Hat",
+   "tier": 3
+  },
+  {
+   "answer": "Project Coast",
+   "tier": 3,
+   "aliases": [
+    "Wouter Basson"
+   ]
+  },
+  {
+   "answer": "Gruinard Island",
+   "tier": 3,
+   "aliases": [
+    "Anthrax Island"
+   ]
+  },
+  {
+   "answer": "Kennedy Krieger lead paint study",
+   "tier": 3,
+   "aliases": [
+    "Lead paint study"
+   ]
+  },
+  {
+   "answer": "Havasupai Tribe case",
+   "tier": 3,
+   "aliases": [
+    "Havasupai"
+   ]
+  },
+  {
+   "answer": "Trovan trial",
+   "tier": 3,
+   "aliases": [
+    "Pfizer Kano trial",
+    "Kano trial"
+   ]
+  },
+  {
+   "answer": "AZT trials Africa",
+   "tier": 3
+  },
+  {
+   "answer": "Fernald School",
+   "tier": 3,
+   "aliases": [
+    "Quaker Oats radiation",
+    "Science club radiation"
+   ]
+  },
+  {
+   "answer": "Vanderbilt nutrition study",
+   "tier": 3,
+   "aliases": [
+    "Vanderbilt radioactive iron"
+   ]
+  },
+  {
+   "answer": "Green Run",
+   "tier": 3
+  },
+  {
+   "answer": "Operation Plumbbob",
+   "tier": 3
+  },
+  {
+   "answer": "Totskoye exercise",
+   "tier": 3
+  },
+  {
+   "answer": "Project Sunshine",
+   "tier": 3,
+   "aliases": [
+    "Body snatching strontium"
+   ]
+  },
+  {
+   "answer": "San Antonio contraception study",
+   "tier": 3
+  },
+  {
+   "answer": "Stateville Penitentiary malaria study",
+   "tier": 3,
+   "aliases": [
+    "Stateville malaria"
+   ]
+  },
+  {
+   "answer": "Terre Haute prison experiments",
+   "tier": 3
+  },
+  {
+   "answer": "Sonoma State hospital experiments",
+   "tier": 3
+  },
+  {
+   "answer": "Hiroshima survivor studies",
+   "tier": 3,
+   "aliases": [
+    "ABCC"
+   ]
+  },
+  {
+   "answer": "Rosenhan experiment",
+   "tier": 3,
+   "aliases": [
+    "On Being Sane in Insane Places",
+    "Rosenhan"
+   ]
+  },
+  {
+   "answer": "Brown eyes blue eyes",
+   "tier": 3,
+   "aliases": [
+    "Blue eyes brown eyes",
+    "Jane Elliott"
+   ]
+  },
+  {
+   "answer": "Landis facial expressions",
+   "tier": 3,
+   "aliases": [
+    "Landis experiment"
+   ]
+  },
+  {
+   "answer": "Genie",
+   "tier": 3,
+   "aliases": [
+    "Genie Wiley"
+   ]
+  },
+  {
+   "answer": "Dog head transplant",
+   "tier": 3,
+   "aliases": [
+    "Demikhov dogs",
+    "Vladimir Demikhov"
+   ]
+  },
+  {
+   "answer": "Robert White monkey head transplant",
+   "tier": 3,
+   "aliases": [
+    "Monkey head transplant"
+   ]
+  },
+  {
+   "answer": "Elephant LSD",
+   "tier": 3,
+   "aliases": [
+    "Tusko the elephant"
+   ]
+  },
+  {
+   "answer": "He Jiankui",
+   "tier": 3,
+   "aliases": [
+    "CRISPR babies",
+    "Gene-edited babies"
+   ]
+  },
+  {
+   "answer": "Neuralink monkeys",
+   "tier": 3
+  },
+  {
+   "answer": "Ashley X",
+   "tier": 3,
+   "aliases": [
+    "Ashley treatment"
+   ]
+  },
+  {
+   "answer": "Yanomami",
+   "tier": 3,
+   "aliases": [
+    "Darkness in El Dorado"
+   ]
+  },
+  {
+   "answer": "Chimpanzee Nim",
+   "tier": 3,
+   "aliases": [
+    "Project Nim"
+   ]
+  },
+  {
+   "answer": "Kellogg chimp experiment",
+   "tier": 3,
+   "aliases": [
+    "Gua and Donald"
+   ]
+  },
+  {
+   "answer": "Ilya Ivanov",
+   "tier": 3,
+   "aliases": [
+    "Humanzee",
+    "Ape hybrid experiments"
+   ]
+  },
+  {
+   "answer": "Harvard Psilocybin Project",
+   "tier": 3,
+   "aliases": [
+    "Timothy Leary"
+   ]
+  },
+  {
+   "answer": "Concord Prison Experiment",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Kaczynski Harvard study",
+   "tier": 3,
+   "aliases": [
+    "Murray experiment",
+    "Henry Murray"
+   ]
+  },
+  {
+   "answer": "Canadian nutrition experiments",
+   "tier": 3,
+   "aliases": [
+    "Indigenous nutrition experiments",
+    "Residential school nutrition experiments"
+   ]
+  },
+  {
+   "answer": "Unfortunate experiment",
+   "tier": 3,
+   "aliases": [
+    "Cartwright Inquiry",
+    "National Women's Hospital"
+   ]
+  },
+  {
+   "answer": "Lake Alice",
+   "tier": 3,
+   "aliases": [
+    "Lake Alice Hospital"
+   ]
   }
  ],
  "traps": [

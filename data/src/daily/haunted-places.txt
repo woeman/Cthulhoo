@@ -4,59 +4,59 @@ category: myth
 flavor: Castles, prisons and old hotels where the lights flicker. The deep counts every shipwreck as one.
 rules: Any real building, ship, town or site with a famous reputation for ghosts, by its name.
 ---
-1 Tower of London
-1 Port Arthur | Port Arthur Historic Site
-1 Monte Cristo Homestead | Monte Cristo
-1 The Stanley Hotel | Stanley Hotel
-1 Amityville | Amityville Horror house | 112 Ocean Avenue
-2 Edinburgh Castle
-2 Edinburgh Vaults | Mary King's Close
+1 Tower of London | London Tower
+1 Port Arthur | Port Arthur Historic Site | Port Arthur prison | Port Arthur penal colony
+1 Monte Cristo Homestead | Monte Cristo | Monte Cristo Junee | Junee | Monte Cristo homestead Junee
+1 The Stanley Hotel | Stanley Hotel | Stanley Hotel Colorado | Estes Park
+1 Amityville | Amityville Horror house | 112 Ocean Avenue | Amityville house | Amityville Horror
+2 Edinburgh Castle | Edinburgh
+2 Edinburgh Vaults | Mary King's Close | Blair Street Vaults | South Bridge Vaults | Edinburgh underground vaults
 2 Hampton Court | Hampton Court Palace
 2 Borley Rectory
 2 Pendle Hill
 2 Glamis Castle
 2 Paris Catacombs | Catacombs of Paris | Catacombs
 2 Poveglia | Poveglia Island
-2 Bran Castle | Dracula's Castle
-2 Eastern State Penitentiary
-2 Alcatraz
-2 Winchester Mystery House | Winchester House
-2 Lizzie Borden House
-2 Myrtles Plantation
-2 Waverly Hills Sanatorium | Waverly Hills
+2 Bran Castle | Dracula's Castle | Castle Dracula
+2 Eastern State Penitentiary | Eastern State
+2 Alcatraz | Alcatraz Island | Alcatraz prison | The Rock
+2 Winchester Mystery House | Winchester House | Winchester Mansion
+2 Lizzie Borden House | Lizzie Borden Bed and Breakfast | Fall River
+2 Myrtles Plantation | The Myrtles
+2 Waverly Hills Sanatorium | Waverly Hills | Waverly Hills Sanitorium
 2 Queen Mary | RMS Queen Mary
-2 Gettysburg
+2 Gettysburg | Gettysburg battlefield
 2 The White House
-2 Hotel del Coronado
-2 LaLaurie Mansion
+2 Hotel del Coronado | Del Coronado
+2 LaLaurie Mansion | LaLaurie House | Lalaurie
 2 New Orleans | French Quarter
 2 Salem
 2 Sleepy Hollow
-2 Quarantine Station | North Head Quarantine Station | Q Station
-2 Old Melbourne Gaol | Melbourne Gaol
-2 Fremantle Prison
-2 Old Geelong Gaol
-3 Boggo Road Gaol
+2 Quarantine Station | North Head Quarantine Station | Q Station | Manly Quarantine Station
+2 Old Melbourne Gaol | Melbourne Gaol | Melbourne Jail | Old Melbourne Jail
+2 Fremantle Prison | Fremantle Gaol | Fremantle
+2 Old Geelong Gaol | Geelong Gaol
+3 Boggo Road Gaol | Boggo Road
 3 Beechworth Lunatic Asylum | Beechworth Asylum
 3 Aradale | Aradale Lunatic Asylum | Ararat asylum
-3 Picton | Picton tunnel | Mushroom Tunnel
+3 Picton | Picton tunnel | Mushroom Tunnel | Mushroom Tunnel Picton | Redbank Range tunnel
 3 Old Adelaide Gaol | Adelaide Gaol
 3 Parramatta Female Factory
 3 Hobart Penitentiary
 3 Richmond Gaol
-3 Cockatoo Island
+3 Cockatoo Island | Cockatoo
 3 Maitland Gaol
 3 J Ward
 3 Hellfire Club
 3 Leap Castle
 3 Charleville Castle
 3 Loftus Hall
-3 Chillingham Castle
+3 Chillingham Castle | Chillingham
 3 Berry Pomeroy Castle
 3 Jamaica Inn
 3 Ancient Ram Inn
 3 Pluckley
-3 Highgate Cemetery
+3 Highgate Cemetery | Highgate
 3 Bodmin Jail | Bodmin Gaol
 3 Raynham Hall | The Brown Lady
 3 Culloden
@@ -66,8 +66,8 @@ rules: Any real building, ship, town or site with a famous reputation for ghosts
 3 Island of the Dolls | Isla de las Muñecas
 3 Hoia Baciu Forest | Hoia-Baciu
 3 Akershus Fortress
-3 Pripyat | Chernobyl
-3 Hashima | Gunkanjima | Battleship Island
+3 Pripyat | Chernobyl | Chernobyl exclusion zone
+3 Hashima | Gunkanjima | Battleship Island | Hashima Island
 3 Changi | Changi Prison
 3~ Mary Celeste :: A ghost ship rather than a haunted place, but the deep knows it well. Allowed.
 3~ Flying Dutchman :: A legend of the sea, a ship forever haunted. The deep has seen it.
@@ -75,7 +75,16 @@ rules: Any real building, ship, town or site with a famous reputation for ghosts
 3~ Haunted house | Haunted mansion | Haunted Mansion :: Disney's version, or any house you like. The deep allows it.
 3~ Overlook Hotel :: Fictional, from The Shining, but based on the real Stanley. The deep allows it.
 3+~ Hill House | Bly Manor :: Fictional, but the deep likes a good ghost story.
-3 Sedlec Ossuary | Bone church
+3 Sedlec Ossuary | Bone church | Kutna Hora
 3 Fisher's Ghost Creek | Campbelltown
 6 Ballygally Castle :: A castle hotel in Northern Ireland that keeps a room set aside for its ghost, Lady Isobel Shaw, who is said to knock on guests' doors.
 x Graveyard | Cemetery | Castle | Prison | Asylum | Hospital | Church | Forest | House :: Which place? The deep wants a name.
+# Widened 29 Nov 2026
+3+ Old Dubbo Gaol | Princess Theatre / Princess Theatre Melbourne | Hyde Park Barracks | Old Parliament House | Woodford Academy | Larundel | Kew Asylum / Kew Cottages | Willow Court / Royal Derwent Hospital | Fremantle Arts Centre | Old Gaol Albany | Cascades Female Factory | Brisbane City Hall | Toowong Cemetery | Rookwood Cemetery / Rookwood | Old Castlemaine Gaol / Castlemaine Gaol | Ballarat Gaol | Kryal Castle | Tarrengower Prison | Mount Victoria Manor | St John's Orphanage Goulburn | Goulburn Gaol | Trial Bay Gaol | Berrima Gaol | Old Darlinghurst Gaol / Darlinghurst Gaol | North Head Sanctuary | Fort Scratchley | Wolston House | Newstead House | Brisbane Arcade | Ipswich General Cemetery | Gladesville Hospital / Gladesville Asylum | Callan Park
+3+ 50 Berkeley Square / Berkeley Square | Langham Hotel | Theatre Royal Drury Lane / Drury Lane | Ten Bells | Clerkenwell House of Detention | Westminster Abbey | Bank station | Aldwych station | Greyfriars Kirkyard / Mackenzie Poltergeist | Mary Queen of Scots House | Culzean Castle | Tintagel / Tintagel Castle | Dunnottar Castle | Ruthven Barracks | Fyvie Castle | Inveraray Castle | Stirling Castle | Tantallon Castle | Craigievar | Blair Atholl | Hermitage Castle | Lindisfarne | Whitby Abbey / Whitby | York / York Minster / Treasurer's House | The Shambles | Bolling Hall | Samlesbury Hall | Woodchester Mansion | Littlecote House | Athelhampton | Avebury Manor | Lyme Park | Croft Castle | Dudley Castle | Warwick Castle | Tutbury Castle | Bolsover Castle | Muncaster Castle | Lumley Castle | Bamburgh Castle | Alnwick Castle | Ripley Castle | Skipsea Castle | Leeds Castle | Hever Castle | Sandringham | Windsor Castle | Kensington Palace | Buckingham Palace | Bedlam / Bethlem Royal Hospital | Newgate Prison | Tyburn | The Clink | Cannock Chase | Wistman's Wood | Dartmoor | Bodmin Moor | Avebury | Lancaster Castle | Chingle Hall | Shrewsbury Prison | Ruthin Gaol | Gwrych Castle | Llancaiach Fawr | Skirrid Inn | Margam Castle | St Donat's Castle | Plas Teg | Beaumaris Gaol
+3+ Kilkenny Castle | Ross Castle | Malahide Castle | Kinnitty Castle | Huntington Castle | Wicklow Gaol | Kilmainham Gaol | Spike Island | Crumlin Road Gaol | Grace Neill's | Belfast Castle | Dunluce Castle
+3+ Lemp Mansion | Whaley House | Moundsville Penitentiary / West Virginia Penitentiary | Ohio State Reformatory / Mansfield Reformatory | Trans-Allegheny Lunatic Asylum | Pennhurst | Danvers State Hospital | Letchworth Village | Rolling Hills Asylum | Villisca Axe Murder House | Bobby Mackey's | St. Augustine Lighthouse | Bell Witch Cave | USS Hornet | USS Lexington | Hotel Chelsea | Dakota / The Dakota | Ellis Island | Old Charleston Jail | Savannah | Sorrel-Weed House | Marrero's Guest Mansion | Mizpah Hotel | Clown Motel | Goldfield Hotel | Tombstone | Bodie | Jerome | Vulture City | Virginia City | Crescent Hotel | Driskill Hotel | Menger Hotel | Alamo / The Alamo | Battery Carriage House | Fort Mifflin | Morris-Jumel Mansion | Merchant's House Museum | Edinburgh Manor | Sallie House | Hotel Monteleone | St. Louis Cemetery | Ashmore Estates | Old Idaho Penitentiary | Missouri State Penitentiary | Joliet Prison | Shanghai Tunnels | Hollywood Roosevelt / Roosevelt Hotel | Chateau Marmont | Cecil Hotel / Hotel Cecil | Comedy Store | Linda Vista Hospital | Griffith Park | Bachelor's Grove Cemetery | Lake Lanier | Clinton Road | Gore Orphanage | Mount Washington Hotel | Omni Grove Park Inn | Biltmore Estate | Lake Ronkonkoma | Boldt Castle | Lily Dale | Old Fort Niagara
+3+ Château de Châteaubriant | Château de Versailles / Versailles | Château de Fougeret | Père Lachaise / Pere Lachaise | Castle Frankenstein / Burg Frankenstein | Moosham Castle | Houska Castle | Corvin Castle / Hunyad Castle | Čachtice Castle / Cachtice | Poenari Castle | Castle of Good Hope | Dragsholm Castle | Kronborg / Elsinore | Hammershus | Castello di Montebello / Montebello Castle | Villa de Vecchi
+3+ Aokigahara / Suicide Forest | Himuro Mansion | Okiku's well / Himeji Castle | Inunaki Tunnel / Inunaki Village | Hachioji Castle | Oiran Buchi | Dumas Beach | Shaniwarwada / Shaniwar Wada | Kuldhara | Dow Hill | Delhi Cantonment | Agrasen ki Baoli | Ramoji Film City | Taj Hotel Mumbai | Malcha Mahal | Lambi Dehar Mines | Gonjiam Psychiatric Hospital / Gonjiam | Taiwan Minxiong Haunted House / Minxiong | Chaoyangmen 81 / Chaoyangmen Inner Street 81 | Tat Tak School | Kowloon Walled City | Fort Siloso | Old Changi Hospital | Bukit Brown | Pulau Ubin | Clark Air Base | Diplomat Hotel Baguio | Balete Drive | Lawang Sewu | Highland Towers
+3+ Larnach Castle | Fyffe House | Old St Paul's | Waitomo Caves Hotel | Lyttelton Gaol | Spencer on Byron | Seacliff Asylum | Dunedin Prison
+3+~ Titanic / RMS Titanic | USS Arizona | SS Ourang Medan / Ourang Medan | Carroll A Deering | Lady Lovibond | Octavius | Baychimo / SS Baychimo :: A ghost ship more than a haunted place, but sailors still whisper about it. The deep allows it.
