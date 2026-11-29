@@ -27,13 +27,16 @@
     "Carcharhinus leucas",
     "White death",
     "Great white pointer",
+    "Pointer",
     "Sphyrnidae",
     "Tiger",
     "Bull",
     "Lake Nicaragua shark",
     "Nicaragua shark",
     "Bullie",
-    "River whaler"
+    "River whaler",
+    "Freshwater whaler",
+    "Swan River whaler"
    ],
    "tier": 1
   },
@@ -91,6 +94,9 @@
     "Monkey Mia dolphin",
     "Port River dolphin",
     "Bunbury dolphin",
+    "Opo",
+    "Opo the dolphin",
+    "Winter the dolphin",
     "Porpoises",
     "Porpus",
     "Porpose"
@@ -320,7 +326,9 @@
     "Transient orca",
     "Bigg's killer whale",
     "Type D orca",
-    "Ross Sea killer whale"
+    "Ross Sea killer whale",
+    "Killa whale",
+    "Old Tom the killer whale"
    ],
    "tier": 2
   },
@@ -371,7 +379,9 @@
     "Moray eel",
     "Elver",
     "Glass eel",
-    "Eel fish"
+    "Eel fish",
+    "Short-finned eel",
+    "Long-finned eel"
    ],
    "tier": 2
   },
@@ -506,7 +516,9 @@
     "Fugu",
     "Globefish",
     "Balloonfish",
-    "Oyster toadfish"
+    "Oyster toadfish",
+    "Toado",
+    "Toadie"
    ],
    "tier": 2
   },
@@ -794,7 +806,8 @@
     "Delphinapterus leucas",
     "Hvaldimir",
     "Belooga",
-    "Baby beluga"
+    "Baby beluga",
+    "Delphinapterus"
    ],
    "tier": 3
   },
@@ -831,6 +844,7 @@
     "Polar whale",
     "Arctic right whale",
     "Balaena mysticetus",
+    "Balaena",
     "Eubalaena australis",
     "Southern right"
    ],
@@ -1088,7 +1102,8 @@
     "Carps",
     "Carp fish",
     "Ghost carp",
-    "Cyprinus carpio"
+    "Cyprinus carpio",
+    "European carp"
    ]
   },
   {
@@ -1226,7 +1241,8 @@
    "aliases": [
     "Rainbow",
     "Steelhead",
-    "Steelhead trout"
+    "Steelhead trout",
+    "Ocean trout"
    ]
   },
   {
@@ -1399,7 +1415,11 @@
   },
   {
    "answer": "Atlantic Salmon",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Tasmanian salmon",
+    "Tassie salmon"
+   ]
   },
   {
    "answer": "Sockeye Salmon",
@@ -1562,7 +1582,10 @@
    "answer": "Flathead",
    "tier": 4,
    "aliases": [
-    "Dusky flathead"
+    "Dusky flathead",
+    "Flatty",
+    "Bluespot flathead",
+    "Blue-spotted flathead"
    ]
   },
   {
@@ -1587,7 +1610,8 @@
     "Thick-lipped grey mullet",
     "Thin-lipped grey mullet",
     "Golden grey mullet",
-    "Flathead grey mullet"
+    "Flathead grey mullet",
+    "Sea mullet"
    ]
   },
   {
@@ -1866,7 +1890,9 @@
     "Yellowtail kingfish",
     "Hamachi",
     "Buri",
-    "Japanese amberjack"
+    "Japanese amberjack",
+    "Kingie",
+    "Kingy"
    ]
   },
   {
@@ -2176,7 +2202,10 @@
   },
   {
    "answer": "Gudgeon",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Purple-spotted gudgeon"
+   ]
   },
   {
    "answer": "Bleak",
@@ -2340,7 +2369,8 @@
     "Narrow-barred Spanish mackerel",
     "Seer",
     "Vanjaram",
-    "Neymeen"
+    "Neymeen",
+    "Spaniard"
    ]
   },
   {
@@ -2674,7 +2704,8 @@
    "tier": 5,
    "aliases": [
     "Lemonfish",
-    "Rachycentron"
+    "Rachycentron",
+    "Black kingfish"
    ]
   },
   {
@@ -2743,7 +2774,11 @@
   },
   {
    "answer": "Blue Groper",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Eastern blue groper",
+    "Western blue groper"
+   ]
   },
   {
    "answer": "Gummy Shark",
@@ -2784,7 +2819,8 @@
    "answer": "Snoek",
    "tier": 5,
    "aliases": [
-    "Barracouta"
+    "Barracouta",
+    "Couta"
    ]
   },
   {
@@ -2824,7 +2860,10 @@
   },
   {
    "answer": "Needlefish",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Long tom"
+   ]
   },
   {
    "answer": "Flashlight Fish",
@@ -2844,7 +2883,10 @@
   },
   {
    "answer": "Rabbitfish",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Spinefoot"
+   ]
   },
   {
    "answer": "Unicornfish",
@@ -2934,7 +2976,9 @@
    "answer": "Giant Grouper",
    "tier": 5,
    "aliases": [
-    "Queensland grouper"
+    "Queensland grouper",
+    "Queensland groper",
+    "Giant groper"
    ]
   },
   {
@@ -3220,7 +3264,10 @@
   },
   {
    "answer": "Rainbowfish",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Murray River rainbowfish"
+   ]
   },
   {
    "answer": "Silver Dollar",
@@ -3783,6 +3830,53 @@
   {
    "answer": "Knightia",
    "tier": 5
+  },
+  {
+   "answer": "Pink ling",
+   "tier": 5,
+   "aliases": [
+    "Pink cusk-eel"
+   ]
+  },
+  {
+   "answer": "Sand flathead",
+   "tier": 5,
+   "aliases": [
+    "Southern sand flathead"
+   ]
+  },
+  {
+   "answer": "Tiger flathead",
+   "tier": 5
+  },
+  {
+   "answer": "Sand whiting",
+   "tier": 5,
+   "aliases": [
+    "Summer whiting"
+   ]
+  },
+  {
+   "answer": "Samsonfish",
+   "tier": 5
+  },
+  {
+   "answer": "Trumpeter",
+   "tier": 5,
+   "aliases": [
+    "Striped trumpeter",
+    "Tasmanian trumpeter",
+    "Tassie trumpeter"
+   ]
+  },
+  {
+   "answer": "Estuary cod",
+   "tier": 5,
+   "aliases": [
+    "Gold-spot cod",
+    "Estuary rockcod",
+    "Orange-spotted grouper"
+   ]
   },
   {
    "answer": "Pouting",
@@ -4479,7 +4573,8 @@
    "answer": "Dhufish",
    "tier": 5,
    "aliases": [
-    "West Australian dhufish"
+    "West Australian dhufish",
+    "Westralian dhufish"
    ]
   },
   {
@@ -6331,7 +6426,8 @@
    "tier": 5,
    "aliases": [
     "Australian herring",
-    "Arripis georgianus"
+    "Arripis georgianus",
+    "Ruff"
    ]
   },
   {
@@ -6414,7 +6510,8 @@
    "answer": "Galaxias",
    "tier": 5,
    "aliases": [
-    "Galaxiid"
+    "Galaxiid",
+    "Mountain galaxias"
    ]
   },
   {
@@ -7467,6 +7564,33 @@
    ]
   },
   {
+   "answer": "Sergeant Baker",
+   "tier": 5
+  },
+  {
+   "answer": "Fingermark",
+   "tier": 5,
+   "aliases": [
+    "Golden snapper",
+    "Fingermark bream"
+   ]
+  },
+  {
+   "answer": "Venus tuskfish",
+   "tier": 5,
+   "aliases": [
+    "Bluebone",
+    "Blue tuskfish"
+   ]
+  },
+  {
+   "answer": "Bony bream",
+   "tier": 5,
+   "aliases": [
+    "Bony herring"
+   ]
+  },
+  {
    "answer": "Humuhumunukunukuapuaa",
    "tier": 5
   },
@@ -7596,7 +7720,9 @@
     "Odontaspididae",
     "Grey nurses",
     "Gray nurse",
-    "Ragged tooth"
+    "Ragged tooth",
+    "Spotted ragged-tooth",
+    "Spotted raggie"
    ]
   },
   {
@@ -7647,7 +7773,8 @@
    "answer": "Hexanchus griseus",
    "tier": 4,
    "aliases": [
-    "Hexanchidae"
+    "Hexanchidae",
+    "Bluntnose shark"
    ]
   },
   {
@@ -7655,7 +7782,8 @@
    "tier": 4,
    "aliases": [
     "Notorynchus",
-    "Broadnose sevengill"
+    "Broadnose sevengill",
+    "Broadnose shark"
    ]
   },
   {
@@ -7870,7 +7998,9 @@
    "answer": "Lamnidae",
    "tier": 4,
    "aliases": [
-    "Lamniformes"
+    "Lamniformes",
+    "Lamnid",
+    "Lamnids"
    ]
   },
   {
@@ -8000,7 +8130,8 @@
    "tier": 5,
    "aliases": [
     "Nebrius",
-    "Tawny nurse"
+    "Tawny nurse",
+    "Tawny shark"
    ]
   },
   {
@@ -8024,7 +8155,10 @@
   },
   {
    "answer": "Orectolobus ornatus",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Ornate wobby"
+   ]
   },
   {
    "answer": "Squatina japonica",
@@ -8661,7 +8795,9 @@
    "tier": 5,
    "aliases": [
     "Chiloscyllium griseum",
-    "Gray Bamboo Shark"
+    "Gray Bamboo Shark",
+    "Grey carpet shark",
+    "Gray carpet shark"
    ]
   },
   {
@@ -9003,7 +9139,8 @@
     "Phocoena phocoena",
     "Puffing pig",
     "Herring hog",
-    "Mereswine"
+    "Mereswine",
+    "Phocoena"
    ]
   },
   {
@@ -9104,7 +9241,8 @@
    "tier": 4,
    "aliases": [
     "Long-snouted spinner dolphin",
-    "Stenella longirostris"
+    "Stenella longirostris",
+    "Stenella"
    ]
   },
   {
@@ -9142,7 +9280,8 @@
    "aliases": [
     "Hector's",
     "Upokohue",
-    "Cephalorhynchus hectori"
+    "Cephalorhynchus hectori",
+    "Cephalorhynchus"
    ]
   },
   {
@@ -9159,7 +9298,8 @@
     "Irrawaddy",
     "Orcaella brevirostris",
     "Pesut",
-    "Mahakam river dolphin"
+    "Mahakam river dolphin",
+    "Orcaella"
    ]
   },
   {
@@ -9220,7 +9360,8 @@
    "answer": "White-beaked Dolphin",
    "tier": 4,
    "aliases": [
-    "Squidhound"
+    "Squidhound",
+    "Lagenorhynchus"
    ]
   },
   {
@@ -9378,7 +9519,8 @@
     "Baird's whale",
     "Baird's",
     "Giant beaked whale",
-    "North Pacific bottlenose whale"
+    "North Pacific bottlenose whale",
+    "Berardius"
    ]
   },
   {
@@ -9432,7 +9574,8 @@
    "tier": 5,
    "aliases": [
     "Sotalia fluviatilis",
-    "Grey river dolphin"
+    "Grey river dolphin",
+    "Sotalia"
    ]
   },
   {
@@ -9744,7 +9887,8 @@
    "answer": "Burrunan Dolphin",
    "tier": 5,
    "aliases": [
-    "Tursiops australis"
+    "Tursiops australis",
+    "Burrunan"
    ]
   },
   {
@@ -13557,13 +13701,6 @@
    "aliases": [
     "Sea pickle",
     "Pyrosoma"
-   ]
-  },
-  {
-   "answer": "Pink ling",
-   "tier": 5,
-   "aliases": [
-    "Pink cusk-eel"
    ]
   },
   {

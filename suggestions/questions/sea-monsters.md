@@ -6,13 +6,13 @@ Rules: Any monster, spirit or creature of the sea, rivers or lakes from the worl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (242 answers)
+## Accepted now (249 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Kraken — Krake | Kraaken | Cracken | Craken
+- Kraken — Krake | Kraaken | Cracken | Craken | Release the Kraken
 - Mermaid — Merman | Merfolk | Mermen | Sea maid | Merpeople | Sea maiden | Havfrue | Havmand | Meerjungfrau | Sirena | Jalpari | Mermade
 - Loch Ness Monster — Nessie | Loch Ness | Ness monster | Nessiteras rhombopteryx | Nessy
 - Siren — Seirenes | Sea siren
@@ -22,8 +22,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Kelpie — Water horse | Kelpy | Water kelpie
 - Selkie — Silkie | Selchie | Seal folk | Roane | Seal woman | Seal wife | Seal people | Selky
-- Scylla — Skylla
-- Charybdis — Kharybdis
+- Scylla — Skylla | Scylla and Charybdis
+- Charybdis — Kharybdis | Charybdis and Scylla
 - Sea serpent — Sea dragon | Sea orm | Sea wyrm | Sea worm | Sea snake monster | Serpent | Giant sea snake | Giant sea serpent | Sea snake
 - Jormungandr — Midgard Serpent | World Serpent | Jormungand | Midgardsormr | Midgard Worm | Midgard Snake | Iormungandr
 - Hydra — Lernaean Hydra | Hydra of Lerna
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Naga — Naag | Phaya Naga
 - La Llorona — Llorona | The Weeping Woman | Weeping Lady
 - Lady of the Lake — Nimue | Viviane | Vivien | Vivienne | Nyneve | Niniane
-- Rainbow Serpent — Rainbow Snake | Yurlungur | Wagyl | Waugal | Ngalyod
+- Rainbow Serpent — Rainbow Snake | Yurlungur | Wagyl | Waugal | Ngalyod | Wanampi | Wanambi
 
 ### Tier 4: obscure (58)
 
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grendel's mother — Grendel's mum | Grendel's dam
 - Jonah's whale — Jonah's fish | Great fish | Dag gadol | Whale of Jonah
 
-### Tier 5: expert (134)
+### Tier 5: expert (137)
 
 - Isonade
 - Tannin — Tanin | Tanninim
@@ -264,25 +264,32 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea witch
 - Old Man of the Sea
 - Loveland Frog — Loveland Frogman
+- Mulyawonk — Mulgewanke | Mulgewanki | Moolgewanke | Mulyewongk
+- Te Wheke-a-Muturangi — Te Wheke | Wheke-a-Muturangi
+- Brosno dragon — Brosnya
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (6)
 
 - Bake-kujira — Ghost whale
 - Hafgufa
+- Kurrea — Kurreah | Kurria
+- Amikuk
+- Unktehi — Unktehila
+- Tupilaq — Tupilak
 
-## Refused on purpose (25)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Cthulhu — "Invented by H. P. Lovecraft in 1928, not a monster of myth or folklore."
+- Cthulhu | Great Cthulhu — "Invented by H. P. Lovecraft in 1928, not a monster of myth or folklore."
 - Dagon — "A grain god of the Philistines. Medieval scholars made him a fish, and Lovecraft made him worse."
 - Deep Ones | Deep One — "Fish-folk invented by H. P. Lovecraft, not creatures of myth or folklore."
 - Moby Dick | White whale — "A fictional whale, inspired by a real albino whale called Mocha Dick."
 - Jaws — "A film shark. The real ones are bad enough."
 - Godzilla | Rodan | Gamera — "A film monster, born in 1954 from a nuclear test."
 - Ariel | The Little Mermaid | Ursula — "A Disney mermaid. Andersen's little mermaid had no name."
-- Flying Dutchman — "A ghost ship, not a creature. Its captain may disagree."
-- Poseidon | Neptune | Njord | Aegir | Ran | Tiamat | Ryujin | Sedna | Yemoja | Oceanus | Dragon King | Longwang | Watatsumi | Suijin | He Bo | Gonggong | Nereus | Proteus | Phorcys | Pontus | Amphitrite | Glaucus | Manannán mac Lir | Manannan | Llŷr | Agwé | Olokun | Iemanjá | Ahti | Vellamo | Varuna | Apsu | Sobek | Tangaroa | Kanaloa | Yemaya — "A god, not a monster."
+- Flying Dutchman | Dutchman — "A ghost ship, not a creature. Its captain may disagree."
+- Poseidon | Neptune | Njord | Aegir | Ran | Tiamat | Ryujin | Sedna | Yemoja | Oceanus | Dragon King | Longwang | Watatsumi | Suijin | He Bo | Gonggong | Nereus | Proteus | Phorcys | Pontus | Amphitrite | Glaucus | Manannán mac Lir | Manannan | Llŷr | Agwé | Olokun | Iemanjá | Ahti | Vellamo | Varuna | Apsu | Sobek | Tangaroa | Kanaloa | Yemaya | Thalassa | Circe — "A god, not a monster."
 - Megalodon | The Meg — "Real, and extinct. Probably."
 - Giant squid | Colossal squid | Giant octopus | Octopus — "Real, and probably where one famous monster came from."
 - Oarfish — "Real, and probably behind many a sea-serpent sighting."
@@ -294,8 +301,15 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sea monkey | Sea monkeys — "Brine shrimp, sold as pets by mail order."
 - Cecaelia — "A modern name for octopus-folk. Old folklore never used it."
 - Dragon — "Too broad. Name one from the deep."
-- Tengu | Pixie | Leprechaun | Banshee | Unicorn | Griffin | Phoenix | Yeti | Bigfoot | Wendigo | Chupacabra | Werewolf | Minotaur | Basilisk | Medusa | Cyclops | Cerberus | Pegasus | Chimera | Sphinx | Vampire | Yowie | Behemoth | Drop bear — "Folklore, but not from the water."
-- Sea monster | Lake monster | Water spirit | River monster | Water monster | Sea creature | Water demon | Swamp monster | Monster | Water fairy — "That's the whole category. Name one, like the kraken."
+- Tengu | Pixie | Leprechaun | Banshee | Unicorn | Griffin | Phoenix | Yeti | Bigfoot | Wendigo | Chupacabra | Werewolf | Minotaur | Basilisk | Medusa | Cyclops | Cerberus | Pegasus | Chimera | Sphinx | Vampire | Yowie | Behemoth | Drop bear | Ziz | Echidna | Grootslang | Jaculus | Ladon | Python | Typhon | Mothman | Hippogriff | Wyvern | Nidhogg | Fafnir — "Folklore, but not from the water."
+- Sea monster | Lake monster | Water spirit | River monster | Water monster | Sea creature | Water demon | Swamp monster | Monster | Water fairy | Marine monster — "That's the whole category. Name one, like the kraken."
 - Whale | Blue whale | Sperm whale | Killer whale | Orca | Shark | Great white shark | Crocodile | Anaconda | Jellyfish | Sea lion | Squid | Turtle | Sea turtle | Stingray | Eel — "Real, and monstrous enough. Myth has its own."
 - Bloop — "A real underwater sound from 1997, most likely an icequake."
-- Aquaman | Sharknado | Sharktopus | Tamatoa | Dory | Mermaid Man | Swamp Thing | King Shark | Gyarados | Lapras | Kyogre | Pokemon | Siren Head — "Fiction of the last hundred years. The deep wants older stories."
+- Aquaman | Sharknado | Sharktopus | Tamatoa | Dory | Mermaid Man | Swamp Thing | King Shark | Gyarados | Lapras | Kyogre | Pokemon | Siren Head | Free Willy — "Fiction of the last hundred years. The deep wants older stories."
+- Cthulhoo — "That's the name of this game. The deep is flattered, and unmoved."
+- Shoggoth | Shoggoths | Yog-Sothoth | Azathoth | Nyarlathotep | Elder Things | Elder Thing | Great Old Ones | Great Old One — "One of Lovecraft's inventions, not folklore's. Right game, wrong question."
+- Maelstrom | Moskstraumen | Whirlpool | Saltstraumen | Corryvreckan | Gulf of Corryvreckan | Old Sow — "A real whirlpool, not a creature. Charybdis is the one that eats ships."
+- Bermuda Triangle | Devil's Triangle — "A stretch of sea, not a creature."
+- Atlantis | Lost city of Atlantis | R'lyeh — "A lost city, not a creature."
+- Kelpie dog | Australian kelpie | Working kelpie — "A working dog, named after the water horse. The water horse would have counted."
+- Leafy sea dragon | Weedy sea dragon — "A real fish, and far too pretty to be a monster."

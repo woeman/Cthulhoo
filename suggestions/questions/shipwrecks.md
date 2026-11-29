@@ -6,21 +6,21 @@ Rules: Any real ship that was wrecked, sank or was lost at sea, in any century. 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (537 answers)
+## Accepted now (543 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (1)
 
-- Titanic — RMS Titanic | Titanc | Titani | SS Titanic | HMS Titanic | Titanic wreck | Wreck of the Titanic
+- Titanic — RMS Titanic | Titanc | Titani | SS Titanic | HMS Titanic | Titanic wreck | Wreck of the Titanic | Titanic ship | Titanic sinking | Sinking of the Titanic
 
 ### Tier 2: common (12)
 
-- Lusitania — RMS Lusitania | SS Lusitania | Lusitania wreck | Wreck of the Lusitania
-- Mary Rose — Henry VIII's flagship | Henry VIII's ship | HMS Mary Rose | Mary Rose wreck | Wreck of the Mary Rose
+- Lusitania — RMS Lusitania | SS Lusitania | Lusitania wreck | Wreck of the Lusitania | Lusitania sinking | Sinking of the Lusitania
+- Mary Rose — Henry VIII's flagship | Henry VIII's ship | HMS Mary Rose | Mary Rose wreck | Wreck of the Mary Rose | Mary Rose ship
 - Bismarck — KMS Bismarck | DKM Bismarck | Battleship Bismarck | Bismarck wreck | Wreck of the Bismarck
 - Edmund Fitzgerald — SS Edmund Fitzgerald | The Fitz | Fitzgerald | Big Fitz | Mighty Fitz | Edmund Fitz | Edmund Fitzgerald wreck | Wreck of the Edmund Fitzgerald
-- Endurance — SY Endurance | Shackleton's ship | Shackleton's Endurance | HMS Endurance | Endurance wreck | Wreck of the Endurance
+- Endurance — SY Endurance | Shackleton's ship | Shackleton's Endurance | HMS Endurance | Endurance wreck | Wreck of the Endurance | Endurance ship | Endurance22
 - Costa Concordia — Concordia | Costa Concordia wreck | Wreck of the Costa Concordia
 - Mary Celeste — Marie Celeste | HMS Mary Celeste | Mary Celeste wreck | Wreck of the Mary Celeste
 - USS Arizona — Arizona | Arizona Memorial | Arizona wreck | Wreck of the Arizona
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Empress of Ireland — RMS Empress of Ireland
 - Kursk — K-141 Kursk
 - USS Indianapolis — Indianapolis | Indy
-- HMS Erebus — Erebus | Franklin's ship | Franklin expedition
+- HMS Erebus — Erebus | Franklin's ship | Franklin expedition | Erebus ship | Erebus and Terror
 - HMS Terror — Terror
 - Whydah Gally — Whydah | Whydah Galley
 - Queen Anne's Revenge — Blackbeard's ship
@@ -61,14 +61,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - HMS Birkenhead — Birkenhead
 - USS Maine — Maine
 - General Belgrano — Belgrano | ARA General Belgrano
-- Moskva — Moskva cruiser
+- Moskva — Moskva cruiser | Cruiser Moskva
 - Sewol — MV Sewol
 - Musashi — IJN Musashi
 - Titan — OceanGate Titan | Titan submersible | Titan sub | OceanGate | OceanGate sub | Titan submarine
 - HMS Wager — Wager
 - USS Cyclops — Cyclops
 
-### Tier 4: obscure (104)
+### Tier 4: obscure (105)
 
 - Nuestra Señora de Atocha — Atocha
 - San José — San José galleon
@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - General Slocum — PS General Slocum
 - HMS Royal Oak — Royal Oak
 - USS Thresher — Thresher
-- Goya
+- Goya — MV Goya
 - Cap Arcona
 - Princess Alice — SS Princess Alice
 - SS Thistlegorm — Thistlegorm
@@ -148,7 +148,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - TEV Wahine — Wahine
 - Loch Ard — SS Loch Ard
 - HMAS Sydney — Sydney
-- AHS Centaur — Centaur | HMAS Centaur
+- AHS Centaur — Centaur | HMAS Centaur | Hospital ship Centaur
 - HMS Orpheus — Orpheus
 - Mignonette
 - Forfarshire — SS Forfarshire
@@ -174,8 +174,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clotilda
 - RMS Rhone — Rhone
 - SMS Emden — Emden
+- SS Portland — Portland
 
-### Tier 5: expert (382)
+### Tier 5: expert (387)
 
 - Flor de la Mar
 - Belitung wreck — Belitung
@@ -304,7 +305,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cataraqui
 - HSK Kormoran — Kormoran
 - HMAS Perth — Perth
-- HMAS Voyager — Voyager
+- HMAS Voyager — Voyager | Melbourne-Voyager
 - SS Gothenburg — Gothenburg
 - SS Koombana — Koombana
 - Zuytdorp
@@ -559,18 +560,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - HMNZS Waikato — Waikato
 - HMNZS Tui — Tui
 - RMS Rangitane — Rangitane
+- SS Dandenong — Dandenong
+- Queen of Nations
+- SS Coogee — Coogee
+- RMS Tahiti — Tahiti
+- Seawise Giant — Knock Nevis | Happy Giant | Jahre Viking
 
 ### Tier 6: rare jackpots (2)
 
 - Baychimo — SS Baychimo
 - Jeannette — USS Jeannette
 
-## Refused on purpose (38)
+## Refused on purpose (45)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Flying Dutchman — "A ghost ship of legend, doomed never to make port."
-- Ourang Medan — "A legendary 'death ship' found with all its crew dead. There is no proof it ever existed."
+- Ourang Medan | Octavius | Jenny — "A legendary 'death ship' found with all its crew dead. There is no proof it ever existed."
 - Black Pearl — "Fictional, and cursed."
 - Pequod — "Captain Ahab's ship in Moby-Dick. Fictional."
 - Poseidon | SS Poseidon | Poseidon Adventure — "The upside-down liner of The Poseidon Adventure. Fictional."
@@ -607,3 +613,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - SS Minnow | Minnow | Orca | Hispaniola | Jolly Roger | African Queen | Red October | Going Merry | Thousand Sunny | Dawn Treader | Love Boat — "A ship of fiction. The deep keeps the real ones."
 - HMAS Melbourne | Melbourne — "The carrier that cut two destroyers in half and survived both collisions. She was scrapped in 1985."
 - MV Tampa | Tampa — "The Tampa rescued 433 people from a sinking boat in 2001, and sailed on."
+- Kaz II — "Found adrift off Queensland in 2007, its crew of three missing. The boat itself was towed home."
+- Discovery | RRS Discovery — "Scott's ship is preserved in Dundee."
+- Moby Dick — "A fictional whale. The real whaleship that inspired the book would have counted."
+- Titanic II | Titanic 2 — "Planned, announced more than once, and not yet afloat. The first one would have counted."
+- HMS Resolute | Resolute — "Abandoned in the ice in 1854 and found adrift a year later. Its timbers became the Resolute desk."
+- HMS Supply | Supply — "A First Fleet ship that came through safely, and was sold in 1792."
+- First Fleet — "Eleven ships, and all of them arrived. One was wrecked at Norfolk Island two years later."

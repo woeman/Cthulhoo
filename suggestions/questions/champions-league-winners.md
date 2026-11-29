@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hamburg — Hamburger SV | Hamburg SV | HSV | Hamburg FC | Hamburger SV FC | Hamburg SV FC | FC Hamburg | FC Hamburger SV | FC Hamburg SV | Hamburger | Hamburger Sport-Verein | Der Dino | HSV Hamburg
 - Feyenoord — Feyenoord Rotterdam | Feyenoord FC | Feyenoord Rotterdam FC | FC Feyenoord | FC Feyenoord Rotterdam | Rotterdam | Feijenoord
 
-## Refused on purpose (47)
+## Refused on purpose (56)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -102,4 +102,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Leicester City | Leicester — "Champions of England in 2016 against all odds. Never of Europe."
 - England | Spain | Germany | Italy | France | Brazil | Argentina | Australia | Socceroos | Matildas | Netherlands | Portugal — "A national team. This cup is for clubs."
 - Messi | Ronaldo | Cristiano Ronaldo | Lionel Messi — "A player, not a club. He has lifted it with one, though."
-- Boca Juniors | River Plate | Flamengo | Santos | Palmeiras | LA Galaxy | Inter Miami | Al Nassr | Al Hilal — "Champions of another continent, perhaps. This cup is Europe's."
+- Boca Juniors | River Plate | Flamengo | Santos | Palmeiras | LA Galaxy | Inter Miami | Al Nassr | Al Hilal | Al Ahly | Urawa Reds | Auckland City | Corinthians | Independiente | Peñarol — "Champions of another continent, perhaps. This cup is Europe's."
+- RB Leipzig | Leipzig | RasenBallsport Leipzig — "Reached the semi-finals in 2020, and no further."
+- Fenerbahçe | Beşiktaş | Athletic Bilbao | Athletic Club | Bilbao | Real Sociedad | Spartak Moscow | Basel | FC Basel | Rosenborg | Copenhagen | FC Copenhagen | Sparta Prague | Slavia Prague | Legia Warsaw | Standard Liège | Bologna — "A great club, but never a winner of this cup."
+- Dinamo Zagreb | Dynamo Zagreb — "Won the Fairs Cup in 1967, never this one."
+- Aberdeen — "Won the Cup Winners' Cup in 1983, beating Real Madrid. Never this one."
+- Sporting Braga | SC Braga — "Lost the 2011 Europa League final to Porto. Never this one."
+- AZ Alkmaar | Alkmaar — "Lost the 1981 UEFA Cup final to Ipswich. Never this one."
+- Twente | FC Twente — "Lost the 1975 UEFA Cup final. Never this one."
+- Stuttgart | VfB Stuttgart — "Lost the 1989 UEFA Cup final to Maradona's Napoli. Never this one."
+- Bordeaux | Girondins de Bordeaux — "Lost the 1996 UEFA Cup final to Bayern. Never this one."

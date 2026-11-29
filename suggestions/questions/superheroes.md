@@ -6,7 +6,7 @@ Rules: Any superhero, sidekick or antihero, from comics, film, TV, games or anim
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (741 answers)
+## Accepted now (748 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -276,7 +276,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Abe Sapien
 - The Mask — Stanley Ipkiss
 - Bloodshot
-- The Phantom
+- The Phantom — The Ghost Who Walks | Kit Walker | The Man Who Cannot Die
 - The Shadow — Lamont Cranston
 - Green Hornet — Britt Reid
 - Darkwing Duck
@@ -284,7 +284,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Space Ghost
 - Hong Kong Phooey
 - Danny Phantom
-- Ladybug — Marinette Dupain-Cheng
+- Ladybug — Marinette Dupain-Cheng | Miraculous Ladybug
 - Cat Noir — Chat Noir | Adrien Agreste
 - She-Ra — Princess Adora | Adora
 - Inspector Gadget
@@ -314,7 +314,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Krrish
 - Shaktimaan
 
-### Tier 5: expert (446)
+### Tier 5: expert (453)
 
 - Mirage — Dani Moonstar
 - Wolfsbane — Rahne Sinclair
@@ -762,6 +762,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - G.I. Robot
 - Eagly
 - Emma Meyer
+- Manifold — Eden Fesi
+- Gateway
+- Captain Goodvibes — Pig of Steel
+- Captain Australia
+- Billy Butcher — Butcher | William Butcher
+- Tonto
+- Super Why
 
 ### Tier 6: rare jackpots (3)
 
@@ -769,7 +776,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Detective Chimp
 - Captain Carrot — Rodney Rabbit
 
-## Refused on purpose (42)
+## Refused on purpose (46)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -808,10 +815,14 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cloak and Dagger — "Pick one of the pair."
 - Hawk and Dove — "Pick one of the pair."
 - Marvel | DC | DC Comics | Marvel Comics — "A publisher, not a hero. Name one of its heroes."
-- Avengers | X-Men | Justice League | Fantastic Four | Guardians of the Galaxy | Teen Titans | Titans | Thunderbolts | New Avengers | Defenders | Watchmen | The Incredibles | The Boys | Justice Society | Suicide Squad | Doom Patrol | Birds of Prey | Young Justice | Inhumans | Eternals | New Mutants | X-Force | Young Avengers | Great Lakes Avengers | Runaways | Alpha Flight | Power Rangers | Teenage Mutant Ninja Turtles | Ninja Turtles | TMNT | Turtles | Powerpuff Girls | Big Hero 6 | Umbrella Academy | PJ Masks | Sailor Scouts | Sailor Guardians | Legion of Super-Heroes | Super Friends | Planeteers | Shadowpact | Mighty Morphin Power Rangers | Justice League of America | JLA | Justice Society of America | JSA | The Seven | Mystery Men | Excalibur | X-Factor | Champions | Justice League Dark | Outsiders | Morlocks | The Authority | WildC.A.T.s | Minutemen | Guardians of the Globe | Legion of Super-Pets | Guardians | West Coast Avengers | Secret Avengers — "A whole team. Name one of its members."
+- Avengers | X-Men | Justice League | Fantastic Four | Guardians of the Galaxy | Teen Titans | Titans | Thunderbolts | New Avengers | Defenders | Watchmen | The Incredibles | The Boys | Justice Society | Suicide Squad | Doom Patrol | Birds of Prey | Young Justice | Inhumans | Eternals | New Mutants | X-Force | Young Avengers | Great Lakes Avengers | Runaways | Alpha Flight | Power Rangers | Teenage Mutant Ninja Turtles | Ninja Turtles | TMNT | Turtles | Powerpuff Girls | Big Hero 6 | Umbrella Academy | PJ Masks | Sailor Scouts | Sailor Guardians | Legion of Super-Heroes | Super Friends | Planeteers | Shadowpact | Mighty Morphin Power Rangers | Justice League of America | JLA | Justice Society of America | JSA | The Seven | Mystery Men | Excalibur | X-Factor | Champions | Justice League Dark | Outsiders | Morlocks | The Authority | WildC.A.T.s | Minutemen | Guardians of the Globe | Legion of Super-Pets | Guardians | West Coast Avengers | Secret Avengers | Paw Patrol | Mighty Pups — "A whole team. Name one of its members."
 - Stan Lee — "He made the heroes, and made cameos, but he wasn't one."
 - Jack Kirby | Steve Ditko | Bob Kane | Bill Finger | Jerry Siegel | Joe Shuster | Kevin Feige | James Gunn — "A real creator of superheroes, not one himself."
 - Robert Downey Jr. | Chris Evans | Chris Hemsworth | Henry Cavill | Christopher Reeve | Hugh Jackman | Ryan Reynolds | Tom Holland | Gal Gadot | Lynda Carter | Christian Bale | Michael Keaton | Adam West | Robert Pattinson | Ben Affleck | Scarlett Johansson | Mark Ruffalo | Chadwick Boseman | Benedict Cumberbatch | Brie Larson | Tobey Maguire | Andrew Garfield | Tom Hiddleston | Jason Momoa | David Corenswet | Florence Pugh | Pedro Pascal — "A real actor, not a superhero. Try the part instead."
 - Luffy | Monkey D. Luffy — "A pirate, not a superhero, however far he can stretch."
 - Ronan the Accuser | Ronan — "A Kree villain, not a hero."
 - Ichigo | Ichigo Kurosaki — "A Soul Reaper, not a superhero."
+- Bluey | Super Bluey | Bluey Heeler — "A Blue Heeler from Brisbane, and a hero to many, but not a super one."
+- Crocodile Dundee | Mick Dundee | Skippy | Skippy the Bush Kangaroo | Mr Squiggle | Blinky Bill | Paddle Pop Lion — "An Aussie legend of the screen, but no superhero."
+- Steve Irwin | Crocodile Hunter — "A real-life hero to wildlife, but no cape."
+- Super Mario | Super Mario Bros | Mario Bros | Luigi | Sonic the Hedgehog | Master Chief | Samus | Samus Aran | Pikachu | Ash Ketchum | Crash Bandicoot | Donkey Kong | Princess Zelda | Zelda — "A video game hero, but no superhero, whatever the mushrooms do."

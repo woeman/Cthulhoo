@@ -6,15 +6,15 @@ Rules: Any animal that lives in the sea or the ocean, by its everyday name or it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2079 answers)
+## Accepted now (2089 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Shark — Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark | Shark fish | White pointer | Carcharodon | Carcharodon carcharias | Hammerhead Shark | Sphyrna | Galeocerdo | Galeocerdo cuvier | Zambezi shark | Carcharhinus leucas | White death | Great white pointer | Sphyrnidae | Tiger | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler
+- Shark — Sharks | Great white | Great white shark | White shark | Hammerhead | Tiger shark | Bull shark | Shark fish | White pointer | Carcharodon | Carcharodon carcharias | Hammerhead Shark | Sphyrna | Galeocerdo | Galeocerdo cuvier | Zambezi shark | Carcharhinus leucas | White death | Great white pointer | Pointer | Sphyrnidae | Tiger | Bull | Lake Nicaragua shark | Nicaragua shark | Bullie | River whaler | Freshwater whaler | Swan River whaler
 - Whale — Whales | Blue whale | Humpback | Humpback whale | Sperm whale | Blue | Sibbald's rorqual | Sulphur-bottom | Sulphur-bottom whale | Balaenoptera musculus | Blue wail | Migaloo | Megaptera novaeangliae | Megaptera | Humphrey | Humpy | Humpie | Cachalot | Moby Dick | Sperm | Physeter macrocephalus | Spermaceti whale | Mocha Dick | Moby | Monstro | Physeter
-- Dolphin — Dolphins | Bottlenose dolphin | Porpoise | Delfin | Delphin | Dolfin | Dholphin | Olphin | Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin | Porpoises | Porpus | Porpose
+- Dolphin — Dolphins | Bottlenose dolphin | Porpoise | Delfin | Delphin | Dolfin | Dholphin | Olphin | Bottle-nosed Dolphin | Common Bottlenose Dolphin | Flipper | Bottlenose | Tursiops truncatus | Tursiops | Fungie | Moko | Monkey Mia dolphin | Port River dolphin | Bunbury dolphin | Opo | Opo the dolphin | Winter the dolphin | Porpoises | Porpus | Porpose
 - Octopus — Octopuses | Octopi | Octopusses | Octopodes | Octopod | Devil fish | Pulpo | Polpo | Tako | Octopoda | Occy | Occie | Baby octopus | Moscardini | Pieuvre | Poulpe | Wheke
 - Fish — Fishes
 - Jellyfish — Jellies | Box jellyfish | Bluebottle | Portuguese man o' war | Man o' war | Stinger
@@ -29,11 +29,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Squid — Squids | Giant squid | Calamari | Calamar | Ika | Teuthid | Teuthida | Calamaris | Kalamari | Calamary | Calamari squid | Sotong | Pusit | Chipirones | Puntillitas | Ojingeo | Ngū | Architeuthis | Architeuthis dux
 - Lobster — Lobsters | Crayfish | Rock lobster | Crays | Clawed lobster | True lobster | Homarus | Nephropidae | Nephropid | Crawfish | Crawdad | Crawdaddy | Mudbug | Freshwater crayfish | Freshwater lobster | Écrevisse | Cambarus | Procambarus | Cherax | Orconectes | Faxonius | Spiny Lobster | Sea crayfish | Palinurid | Palinurus | Panulirus | Langosta | Langouste
 - Prawn — Prawns | Shrimp | Shrimps | Ebi | Camarones | Camaron | Caridean | Jumbo shrimp | Jhinga | Jheenga | Chingri | Udang | Gamba | Gambas | Penaeid | Penaeus | Penaeidae
-- Orca — Killer whale | Orcas | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale
+- Orca — Killer whale | Orcas | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale | Killa whale | Old Tom the killer whale
 - Clownfish — Nemo | Anemonefish | Clowfish | Clown anemonefish | Ocellaris | Ocellaris clownfish | False percula | Percula | Percula clownfish | Orange clownfish
 - Stingray — Stingrays | Ray | Manta ray | Manta | Eagle ray | Rays | Giant manta | Oceanic manta | Reef manta | Mobula birostris
 - Seahorse — Seahorses
-- Eel — Eels | Moray | Moray eel | Elver | Glass eel | Eel fish
+- Eel — Eels | Moray | Moray eel | Elver | Glass eel | Eel fish | Short-finned eel | Long-finned eel
 - Tuna — Bluefin tuna | Tunny | Maguro | Tuna fish | Toro | Otoro | Atlantic bluefin | Southern bluefin tuna | Bluefin | Thunnus thynnus
 - Salmon — Grilse | Salmon fish | Smoked salmon | Lox | Gravlax | Gravadlax | Sake | Pacific salmon | Parr | Kelt | Alevin
 - Coral — Corals
@@ -45,7 +45,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea anemone — Anemone | Anemones
 - Barracuda — Barracuda fish | Cuda | Great barracuda
 - Swordfish — Marlin | Sailfish | Broadbill | Marlin fish | Xiphias | Xiphias gladius
-- Pufferfish — Blowfish | Toadfish | Puffer | Fugu | Globefish | Balloonfish | Oyster toadfish
+- Pufferfish — Blowfish | Toadfish | Puffer | Fugu | Globefish | Balloonfish | Oyster toadfish | Toado | Toadie
 - Sardine — Sardines | Anchovy | Anchovies | Pilchard | Sardine fish | Pacific sardine | Iwashi | Mathi | Chaala | Oil sardine | Indian oil sardine | Anchovie | Anchovy fish | Northern anchovy | Boquerones | Nethili | Kozhuva
 - Cod — Codfish | Atlantic cod | Saltfish | Bacalao | Bacalhau | Baccalà | Stockfish | Klippfisk | Clipfish | Lutefisk | Cabillaud | Morue | Tara
 - Snapper — Squire | Snapper fish | Pink snapper | Tamure | Pagrus auratus
@@ -73,8 +73,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stonefish
 - Blue-ringed octopus — Hapalochlaena | Hapalochlaena lunulata | Blue ring | Blue ringed | Blue ring octopus | Blue ringer
 - Whale shark — Rhincodon | Rhincodon typus | Rhincodontidae
-- Beluga — Beluga whale | Beluga Sturgeon | Huso | Great sturgeon | White Whale | Sea Canary | Belukha | Delphinapterus leucas | Hvaldimir | Belooga | Baby beluga
-- Minke whale — Fin whale | Right whale | Southern right whale | Grey whale | Bowhead | Gray Whale | Grey | Gray | Eschrichtius robustus | Minke | Common Minke Whale | Lesser rorqual | Little piked whale | Piked whale | Balaenoptera acutorostrata | Finback | Finback Whale | Fin | Razorback | Common rorqual | Herring whale | Balaenoptera physalus | Eubalaena | Bowhead Whale | Greenland Right Whale | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus | Eubalaena australis | Southern right
+- Beluga — Beluga whale | Beluga Sturgeon | Huso | Great sturgeon | White Whale | Sea Canary | Belukha | Delphinapterus leucas | Hvaldimir | Belooga | Baby beluga | Delphinapterus
+- Minke whale — Fin whale | Right whale | Southern right whale | Grey whale | Bowhead | Gray Whale | Grey | Gray | Eschrichtius robustus | Minke | Common Minke Whale | Lesser rorqual | Little piked whale | Piked whale | Balaenoptera acutorostrata | Finback | Finback Whale | Fin | Razorback | Common rorqual | Herring whale | Balaenoptera physalus | Eubalaena | Bowhead Whale | Greenland Right Whale | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus | Balaena | Eubalaena australis | Southern right
 - Abalone — Paua
 - Limpet — Limpets | Periwinkle | Whelk | Sea snail | Cowrie | Conch | Snailfish | Striped seasnail | Liparis | Liparid | Mariana snailfish | Hadal snailfish | Pseudoliparis | Bumpy snailfish | Dark snailfish | Sleek snailfish
 - Sea dragon — Leafy sea dragon | Weedy sea dragon
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Basking shark — Megamouth shark | Goblin shark | Greenland shark | Basking | Cetorhinus | Cetorhinus maximus | Gurry shark | Grey shark | Greenland sleeper | Somniosus microcephalus | Goblin | Mitsukurina | Megamouth | Megachasma | Cetorhinidae | Mitsukurina owstoni | Mitsukurinidae | Greenland | Megachasma pelagios
 - Trout fish
 - Haddock — Finnan haddie | Haddock fish | Arbroath smokie | Smokie
-- Common carp — Carps | Carp fish | Ghost carp | Cyprinus carpio
+- Common carp — Carps | Carp fish | Ghost carp | Cyprinus carpio | European carp
 - Northern pike — Jack pike | Pike fish
 - Bass — Bass fish
 - Hake — European hake | Cape hake | Hake fish | Merluza | Merlu | Merluzzo
@@ -113,7 +113,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tilapia — St Peter's fish | Tilapia fish | Nile tilapia | Mozambique tilapia | Red tilapia | Oreochromis
 - Sturgeon — Sturgeon fish
 - Monkfish — Goosefish | Lophius | Lotte | Anko
-- Rainbow Trout — Rainbow | Steelhead | Steelhead trout
+- Rainbow Trout — Rainbow | Steelhead | Steelhead trout | Ocean trout
 - Electric Eel — Electric knifefish
 - Neon Tetra — Neon | Neon Tetra fish
 - Megalodon — Otodus megalodon | Otodus | Carcharocles | Carcharocles megalodon | Meg
@@ -138,7 +138,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brook Trout — Brookie | Brook char | Brook charr | Salvelinus fontinalis
 - Lake Trout — Laker | Mackinaw | Togue
 - Cutthroat Trout — Cutthroat
-- Atlantic Salmon
+- Atlantic Salmon — Tasmanian salmon | Tassie salmon
 - Sockeye Salmon — Sockeye | Red salmon | Blueback
 - Chinook Salmon — Chinook | King salmon | Spring salmon | Tyee
 - Coho Salmon — Coho | Silver salmon
@@ -158,10 +158,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pangasius — Basa | Basa fish | Swai | Swai fish | Tra | Iridescent shark | Pangasius fish | Pangas
 - Snakehead — Murrel | Snakehead fish
 - Murray Cod
-- Flathead — Dusky flathead
+- Flathead — Dusky flathead | Flatty | Bluespot flathead | Blue-spotted flathead
 - Goliath Grouper
 - Red Snapper — Huachinango
-- Mullet — Grey mullet | Striped mullet | Flathead mullet | Mullet fish | Thick-lipped grey mullet | Thin-lipped grey mullet | Golden grey mullet | Flathead grey mullet
+- Mullet — Grey mullet | Striped mullet | Flathead mullet | Mullet fish | Thick-lipped grey mullet | Thin-lipped grey mullet | Golden grey mullet | Flathead grey mullet | Sea mullet
 - Red Mullet — Surmullet | Rouget
 - Gurnard — Red gurnard | Grey gurnard | Tub gurnard | Sea robin
 - Wrasse
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tarpon — Tarpon fish
 - Bonefish
 - Amberjack — Greater amberjack | Kampachi | Kanpachi
-- Yellowtail — Yellowtail kingfish | Hamachi | Buri | Japanese amberjack
+- Yellowtail — Yellowtail kingfish | Hamachi | Buri | Japanese amberjack | Kingie | Kingy
 - Trevally
 - Kingfish
 - Wahoo — Ono
@@ -254,7 +254,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zebra — Stegostoma | Stegostoma tigrinum | Stegostoma fasciatum
 - Cigar Shark — Isistius brasiliensis
 - Frilled — Chlamydoselachus anguineus
-- Carcharias — Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurses | Gray nurse | Ragged tooth
+- Carcharias — Sand shark | Spotted ragged-tooth shark | Odontaspididae | Grey nurses | Gray nurse | Ragged tooth | Spotted ragged-tooth | Spotted raggie
 - Squalidae — Dog shark
 - Whitetip shark
 - Carcharhinus falciformis
@@ -262,8 +262,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sandbar — Carcharhinus plumbeus | Brown shark | Thickskin shark
 - Lamna nasus — Lamna
 - Lamna ditropis
-- Hexanchus griseus — Hexanchidae
-- Notorynchus cepedianus — Notorynchus | Broadnose sevengill
+- Hexanchus griseus — Hexanchidae | Bluntnose shark
+- Notorynchus cepedianus — Notorynchus | Broadnose sevengill | Broadnose shark
 - Heterodontus francisci
 - Heterodontus portusjacksoni — PJ | PJ shark
 - Hemiscyllium ocellatum — Epaulet shark
@@ -298,9 +298,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hybodont
 - Carcharhinus albimarginatus
 - Heterodontiformes — Heterodontidae
-- Lamnidae — Lamniformes
+- Lamnidae — Lamniformes | Lamnid | Lamnids
 - Pilot Whale — Pothead Whale | Pilot | Globicephala | Caaing whale | Ca'ing whale
-- Harbour Porpoise — Harbor Porpoise | Common Porpoise | Phocoena phocoena | Puffing pig | Herring hog | Mereswine
+- Harbour Porpoise — Harbor Porpoise | Common Porpoise | Phocoena phocoena | Puffing pig | Herring hog | Mereswine | Phocoena
 - Pink River Dolphin — Amazon River Dolphin | Boto | Amazon Dolphin | Pink Dolphin | Inia geoffrensis | Inia | Bouto | Bufeo
 - River Dolphin
 - Sei Whale — Sei | Coalfish whale | Pollack whale | Rudolphi's rorqual | Balaenoptera borealis | Say whale
@@ -311,13 +311,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bryde's Whale — Tropical Whale | Bryde's | Balaenoptera brydei
 - Pygmy Sperm Whale — Kogia breviceps | Kogia | Pygmy sperm
 - Dwarf Sperm Whale — Kogia sima
-- Spinner Dolphin — Long-snouted spinner dolphin | Stenella longirostris
+- Spinner Dolphin — Long-snouted spinner dolphin | Stenella longirostris | Stenella
 - Common Dolphin — Short-beaked Common Dolphin | Long-beaked Common Dolphin | Saddleback dolphin | Delphinus delphis | Delphinus
 - Risso's Dolphin — Grampus | Risso's | Grey grampus | Grampus griseus | Pelorus Jack
 - Dusky Dolphin — Lagenorhynchus obscurus
-- Hector's Dolphin — Hector's | Upokohue | Cephalorhynchus hectori
+- Hector's Dolphin — Hector's | Upokohue | Cephalorhynchus hectori | Cephalorhynchus
 - Maui Dolphin — Popoto
-- Irrawaddy Dolphin — Irrawaddy | Orcaella brevirostris | Pesut | Mahakam river dolphin
+- Irrawaddy Dolphin — Irrawaddy | Orcaella brevirostris | Pesut | Mahakam river dolphin | Orcaella
 - Vaquita — Gulf of California Porpoise | Phocoena sinus | Cochito | Panda of the sea
 - False Killer Whale — Pseudorca | Pseudorca crassidens | False killer
 - Pygmy Killer Whale — Slender blackfish | Feresa
@@ -325,7 +325,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spotted Dolphin
 - Striped Dolphin — Striped | Euphrosyne dolphin | Blue-white dolphin
 - White-sided Dolphin
-- White-beaked Dolphin — Squidhound
+- White-beaked Dolphin — Squidhound | Lagenorhynchus
 - Commerson's Dolphin — Commerson's | Skunk dolphin | Panda dolphin | Piebald dolphin
 - Dall's Porpoise — Dall's | Phocoenoides dalli
 - Finless Porpoise — Neophocaena | East Asian finless porpoise
@@ -456,13 +456,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Headless Chicken Monster — Headless chicken fish | Swimming sea cucumber | Enypniastes | Headless chicken | Pink see-through fantasia
 - Giant Phantom Jelly — Stygiomedusa | Phantom jellyfish
 
-### Tier 5: expert (1644)
+### Tier 5: expert (1654)
 
 - Immortal jellyfish — Turritopsis
 - Brill
 - Dab — Common dab | Limanda limanda
 - Rudd
-- Gudgeon
+- Gudgeon — Purple-spotted gudgeon
 - Bleak
 - Ide — Orfe | Golden orfe
 - Ruffe — Pope
@@ -487,7 +487,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Capelin — Shishamo
 - Sand Eel — Sand lance | Launce | Lesser sand eel | Greater sand eel
 - Catla — Katla | Catla fish
-- Spanish Mackerel — Seer fish | Surmai | Narrow-barred Spanish mackerel | Seer | Vanjaram | Neymeen
+- Spanish Mackerel — Seer fish | Surmai | Narrow-barred Spanish mackerel | Seer | Vanjaram | Neymeen | Spaniard
 - Indian Mackerel — Bangda | Ayala | Ayila
 - King Mackerel
 - Horse Mackerel — Scad | Jack mackerel | Aji | Maasbanker
@@ -537,7 +537,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mulloway — Kob | Kabeljou | Dusky kob | Argyrosomus japonicus
 - Permit
 - Pompano — Florida pompano
-- Cobia — Lemonfish | Rachycentron
+- Cobia — Lemonfish | Rachycentron | Black kingfish
 - Giant Trevally — GT | Ulua
 - Jack — Crevalle jack | Jack crevalle | Crevalle | Caranx hippos
 - Pilot Fish
@@ -549,25 +549,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sheepshead
 - Red Emperor — Emperor red snapper
 - Coral Trout — Coral grouper | Plectropomus
-- Blue Groper
+- Blue Groper — Eastern blue groper | Western blue groper
 - Gummy Shark — Flake | Gummy
 - Australian Salmon — Kahawai
 - Leatherjacket
 - King George Whiting
 - Blue Cod
 - Hoki — Blue grenadier | Blue hake
-- Snoek — Barracouta
+- Snoek — Barracouta | Couta
 - Opah — Moonfish
 - Patagonian Toothfish — Chilean sea bass | Toothfish | Mero
 - Escolar — Walu
 - Halfbeak
 - Saury — Pacific saury | Sanma
-- Needlefish
+- Needlefish — Long tom
 - Flashlight Fish
 - Squirrelfish
 - Hawkfish
 - Goatfish
-- Rabbitfish
+- Rabbitfish — Spinefoot
 - Unicornfish
 - Moorish Idol
 - Damselfish — Damsel
@@ -582,7 +582,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Humphead Wrasse — Napoleon wrasse | Maori wrasse
 - Ballan Wrasse
 - Cuckoo Wrasse
-- Giant Grouper — Queensland grouper
+- Giant Grouper — Queensland grouper | Queensland groper | Giant groper
 - Nassau Grouper
 - Yellowtail Snapper
 - Grunt
@@ -627,7 +627,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiger Barb
 - Killifish
 - Mosquitofish — Gambusia | Western mosquitofish | Eastern mosquitofish
-- Rainbowfish
+- Rainbowfish — Murray River rainbowfish
 - Silver Dollar
 - Cardinal Tetra
 - Rasbora
@@ -712,6 +712,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spiny Eel — Fire eel | Tyre track eel | Mastacembelid
 - Swamp Eel — Asian swamp eel | Rice eel | Monopterus albus
 - Knightia
+- Pink ling — Pink cusk-eel
+- Sand flathead — Southern sand flathead
+- Tiger flathead
+- Sand whiting — Summer whiting
+- Samsonfish
+- Trumpeter — Striped trumpeter | Tasmanian trumpeter | Tassie trumpeter
+- Estuary cod — Gold-spot cod | Estuary rockcod | Orange-spotted grouper
 - Pouting — Bib
 - Poor Cod
 - Tusk — Cusk | Torsk | Brosme
@@ -845,7 +852,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Silver Perch
 - Australian Bass
 - Saratoga — Jardini
-- Dhufish — West Australian dhufish
+- Dhufish — West Australian dhufish | Westralian dhufish
 - Luderick
 - Morwong
 - Tarakihi
@@ -1164,7 +1171,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pearl Perch — Glaucosoma scapulare
 - Teraglin
 - Dart — Swallowtail dart | Trachinotus botla
-- Tommy Ruff — Australian herring | Arripis georgianus
+- Tommy Ruff — Australian herring | Arripis georgianus | Ruff
 - Blue Mackerel — Slimy mackerel | Scomber australasicus
 - Old Wife — Enoplosus armatus
 - Rig — Spotted estuary smooth-hound | Mustelus lenticulatus
@@ -1175,7 +1182,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blue Moki — Moki | Latridopsis ciliaris
 - Inanga — Galaxias maculatus
 - Kokopu — Giant kokopu | Banded kokopu
-- Galaxias — Galaxiid
+- Galaxias — Galaxiid | Mountain galaxias
 - New Zealand Grayling — Upokororo | Prototroctes oxyrhynchus
 - Galjoen — Dichistius capensis
 - Geelbek — Cape salmon
@@ -1335,6 +1342,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Diplomystus
 - Megapiranha
 - Blackspotted Croaker — Protonibea diacanthus
+- Sergeant Baker
+- Fingermark — Golden snapper | Fingermark bream
+- Venus tuskfish — Bluebone | Blue tuskfish
+- Bony bream — Bony herring
 - Humuhumunukunukuapuaa
 - Sarcastic Fringehead — Neoclinus blanchardi
 - Devils Hole Pupfish
@@ -1364,12 +1375,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hemigaleidae
 - Chaenogaleus macrostoma
 - Hemipristis elongata — Hemipristis
-- Nebrius ferrugineus — Nebrius | Tawny nurse
+- Nebrius ferrugineus — Nebrius | Tawny nurse | Tawny shark
 - Brachaelurus waddi
 - Parascyllium variolatum
 - Parascyllium collare
 - Eucrossorhinus dasypogon — Tasseled Wobbegong
-- Orectolobus ornatus
+- Orectolobus ornatus — Ornate wobby
 - Squatina japonica
 - Somniosus pacificus
 - Centroscymnus coelolepis — Portuguese shark
@@ -1484,7 +1495,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Short-tail Nurse Shark — Pseudoginglymostoma brevicaudatum
 - Rusty Carpetshark — Parascyllium ferrugineum
 - Bluegrey Carpetshark — Brachaelurus colcloughi | Colclough's shark
-- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark
+- Grey Bamboo Shark — Chiloscyllium griseum | Gray Bamboo Shark | Grey carpet shark | Gray carpet shark
 - Slender Bamboo Shark — Chiloscyllium indicum
 - Papuan Epaulette Shark — Hemiscyllium hallstromi
 - Speckled Carpetshark — Hemiscyllium trispeculare
@@ -1533,13 +1544,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Asteracanthus
 - Gollum Shark — Slender smooth-hound | Gollum attenuatus | Gollum
 - African Lanternshark — Etmopterus polli
-- Baird's Beaked Whale — Baird's whale | Baird's | Giant beaked whale | North Pacific bottlenose whale
+- Baird's Beaked Whale — Baird's whale | Baird's | Giant beaked whale | North Pacific bottlenose whale | Berardius
 - Northern Bottlenose Whale — Bottlenose whale | Hyperoodon ampullatus | Hyperoodon
 - Blainville's Beaked Whale — Dense-beaked Whale | Blainville's whale | Blainville's
 - Gervais' Beaked Whale — Gervais' whale | Gervais' | Antillean beaked whale | Gulf Stream beaked whale
 - Sowerby's Beaked Whale — Sowerby's whale | Sowerby's | North Sea beaked whale
 - Strap-toothed Whale — Layard's beaked whale | Layard's whale | Strap-toothed beaked whale
-- Tucuxi — Sotalia fluviatilis | Grey river dolphin
+- Tucuxi — Sotalia fluviatilis | Grey river dolphin | Sotalia
 - Guiana Dolphin — Costero | Sotalia guianensis
 - Australian Snubfin Dolphin — Snubfin | Snubfin dolphin | Orcaella heinsohni | Snubby
 - Atlantic Humpback Dolphin — Cameroon dolphin | Sousa teuszii
@@ -1583,7 +1594,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deraniyagala's Beaked Whale — Deraniyagala's whale
 - Perrin's Beaked Whale — Perrin's whale
 - Ramari's Beaked Whale — Ramari's whale
-- Burrunan Dolphin — Tursiops australis
+- Burrunan Dolphin — Tursiops australis | Burrunan
 - Araguaian River Dolphin
 - Bolivian River Dolphin
 - Burmeister's Porpoise — Burmeister's | Black porpoise
@@ -2006,7 +2017,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deep-sea Skate — Bathyraja | Deepwater skate
 - Apristurus — Pentanchid
 - Pyrosome — Sea pickle | Pyrosoma
-- Pink ling — Pink cusk-eel
 - Blue-eye trevalla — Blue-eye | Blue-eye cod | Deep sea trevalla | Blue-eye trevally
 - Langoustines — Deep-sea scampi
 - Arrowtooth eel

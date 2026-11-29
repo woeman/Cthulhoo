@@ -58,7 +58,9 @@
     "S Korea",
     "Hanguk",
     "Daehan Minguk",
-    "Korea"
+    "Korea",
+    "Korea South",
+    "Sth Korea"
    ],
    "tier": 1
   },
@@ -66,9 +68,18 @@
    "answer": "Indonesia",
    "aliases": [
     "Republic of Indonesia",
-    "Dutch East Indies"
+    "Dutch East Indies",
+    "Indo"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Indo"
+     ],
+     "line": "Australian for Indonesia, usually just before 'surf trip'. The deep is being lenient."
+    }
+   ]
   },
   {
    "answer": "Philippines",
@@ -98,7 +109,9 @@
    "aliases": [
     "DPRK",
     "Democratic People's Republic of Korea",
-    "N Korea"
+    "N Korea",
+    "Korea North",
+    "Nth Korea"
    ],
    "tier": 2
   },
@@ -236,7 +249,8 @@
    "aliases": [
     "UAE",
     "Emirates",
-    "Trucial States"
+    "Trucial States",
+    "Arab Emirates"
    ],
    "tier": 2
   },
@@ -481,6 +495,10 @@
   },
   {
    "answer": "Kurdistan",
+   "aliases": [
+    "Kurdistan Region",
+    "Iraqi Kurdistan"
+   ],
    "reason": "The homeland of the Kurds, spread across four countries, but not a sovereign state."
   },
   {
@@ -555,7 +573,20 @@
     "Phuket",
     "Langkawi",
     "Penang",
-    "Socotra"
+    "Socotra",
+    "Flores",
+    "Sumba",
+    "Jeju",
+    "Jeju Island",
+    "Palawan",
+    "Cebu",
+    "Boracay",
+    "Koh Samui",
+    "Ko Samui",
+    "Andaman Islands",
+    "Nicobar Islands",
+    "Andaman and Nicobar Islands",
+    "Lakshadweep"
    ],
    "reason": "An island, not a country."
   },
@@ -662,6 +693,120 @@
   {
    "answer": "Asia",
    "reason": "That's the whole continent. Name one country in it."
+  },
+  {
+   "answer": "Aceh",
+   "aliases": [
+    "West Papua",
+    "Papua",
+    "Irian Jaya",
+    "West Irian",
+    "Papua Barat"
+   ],
+   "reason": "A region of Indonesia, not a sovereign state."
+  },
+  {
+   "answer": "Sabah",
+   "aliases": [
+    "Sarawak"
+   ],
+   "reason": "A state of Malaysia, on Borneo, not a country of its own."
+  },
+  {
+   "answer": "Tokyo",
+   "aliases": [
+    "Beijing",
+    "Shanghai",
+    "Delhi",
+    "New Delhi",
+    "Mumbai",
+    "Bombay",
+    "Kolkata",
+    "Calcutta",
+    "Bangalore",
+    "Bengaluru",
+    "Chennai",
+    "Madras",
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Dhaka",
+    "Kathmandu",
+    "Colombo",
+    "Seoul",
+    "Pyongyang",
+    "Osaka",
+    "Kyoto",
+    "Taipei",
+    "Manila",
+    "Jakarta",
+    "Kuala Lumpur",
+    "Bangkok",
+    "Chiang Mai",
+    "Hanoi",
+    "Saigon",
+    "Ho Chi Minh City",
+    "Phnom Penh",
+    "Vientiane",
+    "Yangon",
+    "Rangoon",
+    "Ulaanbaatar",
+    "Ulan Bator",
+    "Tashkent",
+    "Almaty",
+    "Astana",
+    "Bishkek",
+    "Dushanbe",
+    "Ashgabat",
+    "Kabul",
+    "Tehran",
+    "Baghdad",
+    "Riyadh",
+    "Mecca",
+    "Jeddah",
+    "Doha",
+    "Muscat",
+    "Aden",
+    "Sanaa",
+    "Beirut",
+    "Damascus",
+    "Istanbul",
+    "Ankara",
+    "Baku",
+    "Tbilisi",
+    "Yerevan",
+    "Tel Aviv",
+    "Shenzhen",
+    "Guangzhou",
+    "Canton",
+    "Hiroshima"
+   ],
+   "reason": "A city, not a country. Name the country it's in."
+  },
+  {
+   "answer": "Fiji",
+   "aliases": [
+    "New Zealand",
+    "Aotearoa",
+    "Samoa",
+    "Tonga",
+    "Vanuatu",
+    "Solomon Islands",
+    "Nauru",
+    "Palau",
+    "Kiribati",
+    "Tuvalu",
+    "Micronesia",
+    "Federated States of Micronesia",
+    "Marshall Islands",
+    "New Caledonia",
+    "Bougainville",
+    "Cook Islands",
+    "French Polynesia",
+    "Tahiti",
+    "Hawaii"
+   ],
+   "reason": "In the Pacific, which counts as Oceania rather than Asia."
   }
  ],
  "decoys": [

@@ -20,16 +20,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (14)
 
-- Patella — Kneecap | Patella bone | Knee bone | Kneepan | Patellae
+- Patella — Kneecap | Patella bone | Knee bone | Kneepan | Patellae | Pattela | Patela
 - Fibula — Fibula bone | Calf bone | Fibulae | Calf bones | Fibuler
 - Radius — Radius bone | Radii | Forearm bone | Lower arm bone | Radial bone
 - Ulna — Ulna bone | Ulnae | Elbow bone | Ulnar bone | Ulner
 - Clavicle — Collarbone | Clavicle bone | Clavicula | Clavical | Clavicles
-- Pelvis — Hip bone | Os coxae | Innominate bone | Coxal bone | Pelvic bone | Pelvis bone | Pelvic girdle | Os innominatum | Ossa coxae | Pelvic bones | Hip bones | Innominate
+- Pelvis — Hip bone | Os coxae | Innominate bone | Coxal bone | Pelvic bone | Pelvis bone | Pelvic girdle | Os innominatum | Ossa coxae | Pelvic bones | Hip bones | Innominate | Hip girdle
 - Vertebra — Vertebrae | Spine | Backbone | Spinal column | Vertebral column | Vertebrae bones | Vertebra bone | Cervical vertebra | Cervical vertebrae | Thoracic vertebra | Thoracic vertebrae | Lumbar vertebra | Lumbar vertebrae | Neck bone | Neck bones | Neck vertebrae | Spinal bone | Spinal bones | Spinal vertebrae | Cervical spine | Thoracic spine | Lumbar spine | Vertebrae bone | Vertebral bone | Vertebral bones | Dorsal vertebrae | Back bones | Spine bone | Lumbar | Spin | L5 | L4 | L1 | T1 | T12 | C7
 - Sternum — Breastbone | Sternum bone | Chest bone | Sterna
 - Mandible — Jaw | Jawbone | Lower jaw | Mandible bone | Chin bone | Mandibula | Chin | Lower jawbone | Mandable
-- Coccyx — Tailbone | Coccyx bone | Os coccygis | Coccygeal vertebrae | Coxyx | Coxix | Coccyks | Cocksix | Koksix
+- Coccyx — Tailbone | Coccyx bone | Os coccygis | Coccygeal vertebrae | Coxyx | Coxix | Coccyks | Cocksix | Koksix | Butt bone | Bum bone
 - Scapula — Shoulder blade | Scapula bone | Shoulder bone | Blade bone | Scapulae | Omoplate
 - Stapes — Stirrup | Stapes bone | Stirrup bone | Stirrups | Stapeez
 - Cranium — Braincase | Cranium bone | Skullcap | Calvaria | Calvarium | Neurocranium | Cranial bones | Cranial bone | Crania
@@ -102,13 +102,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sutural bone — Wormian bone | Wormian bones | Sutural bones | Sutural
 - Inca bone — Interparietal bone | Interparietal | Os incae
 
-## Refused on purpose (27)
+## Refused on purpose (31)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Funny bone — "Not a bone at all. It is the ulnar nerve, which is why it hurts."
 - Tooth | Teeth | Molar | Wisdom tooth | Canine | Incisor | Enamel — "Teeth are not bones, though they are harder."
-- Cartilage | Meniscus | Menisci | Disc | Spinal disc | Intervertebral disc | Slipped disc | Adam's apple — "Cartilage, not bone."
+- Cartilage | Meniscus | Menisci | Disc | Spinal disc | Intervertebral disc | Slipped disc | Adam's apple | Costal cartilage | Rib cartilage — "Cartilage, not bone."
 - Wishbone | Furcula — "A bird's bone, the furcula. Humans don't have one."
 - Elbow — "A joint where three bones meet. Name one of them."
 - Knee — "A joint. The bone you want might be the kneecap."
@@ -129,7 +129,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Malleolus | Medial malleolus | Lateral malleolus | Malleoli — "The bony bump of the ankle, the end of the tibia or the fibula."
 - Acromion | Acromion process — "The tip of the shoulder blade, not a bone of its own."
 - Mastoid | Mastoid process — "A bump of the skull behind the ear, not a separate bone."
-- Femoral head | Head of the femur | Greater trochanter | Trochanter — "Part of the femur, not a separate bone."
+- Femoral head | Head of the femur | Greater trochanter | Trochanter | Neck of femur | Femoral neck | Neck of the femur — "Part of the femur, not a separate bone."
 - Leg | Arm | Hand | Foot | Back | Chest | Neck | Head | Forearm — "A part of the body with several bones in it. Name one of them."
 - Heart | Brain | Spleen | Appendix | Liver | Kidney | Lungs | Muscle | Biceps | Trachea | Larynx — "An organ, not a bone."
-- Baculum — "Most mammals have one. Humans do not."
+- Baculum | Penile bone — "Most mammals have one. Humans do not."
+- Coracoid process | Coracoid — "A hook of the shoulder blade, not a bone of its own."
+- Acetabulum | Hip socket — "The hip socket, a cup formed where three bones of the hip fuse. Name one of them."
+- Humeral head | Head of humerus | Head of the humerus | Radial head | Tibial plateau | Glenoid fossa | Glenoid cavity | Styloid process | Dens | Odontoid process — "Part of a bone, not a separate bone. The whole bone would have counted."
+- Eardrum | Tympanic membrane — "A thin membrane, not a bone. The three tiny bones just behind it would have counted."

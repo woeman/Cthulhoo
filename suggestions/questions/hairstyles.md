@@ -6,21 +6,21 @@ Rules: Any named haircut or hairstyle, from any era or culture, braids, buns and
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (187 answers)
+## Accepted now (190 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (14)
 
-- Bob — Bob cut | Bobbed hair | Blunt bob | Bob haircut | Bob hairstyle | Blunt bob haircut | Blunt bob hairstyle
-- Ponytail — Pony | High ponytail | Low ponytail | Sleek ponytail | Croydon facelift | Ponytail haircut | Ponytail hairstyle | Pony haircut | Pony hairstyle | High ponytail haircut | High ponytail hairstyle | Low ponytail haircut | Low ponytail hairstyle | Sleek ponytail haircut | Sleek ponytail hairstyle | Croydon facelift haircut | Croydon facelift hairstyle
+- Bob — Bob cut | Bobbed hair | Blunt bob | Bob haircut | Bob hairstyle | Blunt bob haircut | Blunt bob hairstyle | Flapper bob
+- Ponytail — Pony | High ponytail | Low ponytail | Sleek ponytail | Croydon facelift | Ponytail haircut | Ponytail hairstyle | Pony haircut | Pony hairstyle | High ponytail haircut | High ponytail hairstyle | Low ponytail haircut | Low ponytail hairstyle | Sleek ponytail haircut | Sleek ponytail hairstyle | Croydon facelift haircut | Croydon facelift hairstyle | High pony | Low pony
 - Mohican — Mohawk | Mohican haircut | Mohican hairstyle | Mohawk haircut | Mohawk hairstyle
 - Plait — Braid | Plaits | Braids | Single plait | Plat | Plait haircut | Plait hairstyle | Braid haircut | Braid hairstyle | Plaits haircut | Plaits hairstyle | Braids haircut | Braids hairstyle | Single plait haircut | Single plait hairstyle | Plat haircut | Plat hairstyle
 - Bun — Hair bun | Juda | Joora | Sleek bun | High bun | Bun haircut | Bun hairstyle | Juda haircut | Juda hairstyle | Joora haircut | Joora hairstyle | Sleek bun haircut | Sleek bun hairstyle | High bun haircut | High bun hairstyle
-- Afro — Fro | Afro haircut | Afro hairstyle | Fro haircut | Fro hairstyle
-- Mullet — Modern mullet | Mullet haircut | Mullet hairstyle | Modern mullet haircut | Modern mullet hairstyle
+- Afro — Fro | Afro haircut | Afro hairstyle | Fro haircut | Fro hairstyle | Teeny weeny afro | TWA | Short afro
+- Mullet — Modern mullet | Mullet haircut | Mullet hairstyle | Modern mullet haircut | Modern mullet hairstyle | Kentucky waterfall | Camaro cut | Mud flap | Tennessee top hat | Bi-level | Femullet | Bogan mullet | Mullet fade | Billy Ray Cyrus | Joe Dirt | Business at the front, party at the back | Business in the front, party in the back | Business up front, party in the back
 - Fringe — Bangs | Full fringe | Straight fringe | Fringe haircut | Fringe hairstyle | Bangs haircut | Bangs hairstyle | Full fringe haircut | Full fringe hairstyle | Straight fringe haircut | Straight fringe hairstyle
-- Buzz cut — Buzz | Number one | Number two | Number three | Number four | Grade one | Clipper cut | Induction cut | Burr cut | Grade two | Grade three | Grade four | Buzz haircut | Buzz hairstyle | Number one haircut | Number one hairstyle | Number two haircut | Number two hairstyle | Number three haircut | Number three hairstyle | Number four haircut | Number four hairstyle | Grade one haircut | Grade one hairstyle | Clipper haircut | Induction haircut | Burr haircut | Grade two haircut | Grade two hairstyle | Grade three haircut | Grade three hairstyle | Grade four haircut | Grade four hairstyle
+- Buzz cut — Buzz | Number one | Number two | Number three | Number four | Grade one | Clipper cut | Induction cut | Burr cut | Grade two | Grade three | Grade four | Buzz haircut | Buzz hairstyle | Number one haircut | Number one hairstyle | Number two haircut | Number two hairstyle | Number three haircut | Number three hairstyle | Number four haircut | Number four hairstyle | Grade one haircut | Grade one hairstyle | Clipper haircut | Induction haircut | Burr haircut | Grade two haircut | Grade two hairstyle | Grade three haircut | Grade three hairstyle | Grade four haircut | Grade four hairstyle | Buzzed | Number 0 | Number zero | No. 1 | No. 2 | No. 3 | No. 4 | Number one all over
 - Crew cut — Crew | Army cut | Army haircut | Military cut | Military haircut | Crew haircut | Crew hairstyle
 - Pigtails — Twintails | Two plaits | Double plaits | Two braids | Pigtails haircut | Pigtails hairstyle | Twintails haircut | Twintails hairstyle | Two plaits haircut | Two plaits hairstyle | Double plaits haircut | Double plaits hairstyle | Two braids haircut | Two braids hairstyle
 - Dreadlocks — Dreads | Locs | Locks | Dreadlocs | Freeform locs | Jata | Dreadlocks haircut | Dreadlocks hairstyle | Dreads haircut | Dreads hairstyle | Locs haircut | Locs hairstyle | Locks haircut | Locks hairstyle | Dreadlocs haircut | Dreadlocs hairstyle | Freeform locs haircut | Freeform locs hairstyle | Jata haircut | Jata hairstyle
@@ -29,15 +29,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (22)
 
-- Pixie cut — Pixie | Pixie crop | Pixie haircut | Pixie hairstyle | Pixie crop haircut | Pixie crop hairstyle
+- Pixie cut — Pixie | Pixie crop | Pixie haircut | Pixie hairstyle | Pixie crop haircut | Pixie crop hairstyle | Twiggy
 - Perm — Permanent wave | Permed hair | Spiral perm | Poodle perm | Body wave | Curly perm | Perm haircut | Perm hairstyle | Permanent wave haircut | Permanent wave hairstyle | Spiral perm haircut | Spiral perm hairstyle | Poodle perm haircut | Poodle perm hairstyle | Body wave haircut | Body wave hairstyle | Curly perm haircut | Curly perm hairstyle
 - Bowl cut — Bowl | Pudding bowl | Pudding-basin cut | Pudding basin | Mushroom cut | Mushroom | Bowl haircut | Bowl hairstyle | Pudding bowl haircut | Pudding bowl hairstyle | Pudding-basin haircut | Pudding basin hairstyle | Mushroom haircut | Mushroom hairstyle
 - Flat top — Flat top haircut | Flat top hairstyle
 - Undercut — Disconnected undercut | Peaky Blinders | Peaky Blinders haircut | Shaved sides | Side shave | Sidecut | Undercut haircut | Undercut hairstyle | Disconnected undercut haircut | Disconnected undercut hairstyle | Peaky Blinders hairstyle | Shaved sides haircut | Shaved sides hairstyle | Side shave haircut | Side shave hairstyle | Sidecut haircut | Sidecut hairstyle
 - Short back and sides — Short back and sides haircut | Short back and sides hairstyle
-- Shaved head — Shaven head | Bald | Bald head | Skinhead | Cue ball | Shaved | Shaved head haircut | Shaved head hairstyle | Shaven head haircut | Shaven head hairstyle | Bald haircut | Bald hairstyle | Bald head haircut | Bald head hairstyle | Skinhead haircut | Skinhead hairstyle | Cue ball haircut | Cue ball hairstyle | Shaved haircut | Shaved hairstyle
+- Shaved head — Shaven head | Bald | Bald head | Skinhead | Cue ball | Shaved | Shaved head haircut | Shaved head hairstyle | Shaven head haircut | Shaven head hairstyle | Bald haircut | Bald hairstyle | Bald head haircut | Bald head hairstyle | Skinhead haircut | Skinhead hairstyle | Cue ball haircut | Cue ball hairstyle | Shaved haircut | Shaved hairstyle | Chrome dome
 - Comb-over — Comb-over haircut | Comb-over hairstyle
-- Mop-top — Beatle cut | Beatles cut | Beatle haircut | Beatles haircut | Mop-top haircut | Mop-top hairstyle
+- Mop-top — Beatle cut | Beatles cut | Beatle haircut | Beatles haircut | Mop-top haircut | Mop-top hairstyle | Beatle | Beatles
 - Bouffant — Bouffant hair | Bouffant haircut | Bouffant hairstyle
 - Pompadour — Pomp | Pompadour haircut | Pompadour hairstyle | Pomp haircut | Pomp hairstyle
 - Cornrows — Cane rows | Cornrow braids | Cornrows haircut | Cornrows hairstyle | Cane rows haircut | Cane rows hairstyle | Cornrow braids haircut | Cornrow braids hairstyle
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spiky hair — Spiky | Spikes | Spiked hair | Spiky haircut | Spiky hairstyle | Spikes haircut | Spikes hairstyle
 - Slicked back — Slicked-back hair | Slick back | Slicked hair | Wet look | Brushed back | Slicked back haircut | Slicked back hairstyle | Slick back haircut | Slick back hairstyle | Wet look haircut | Wet look hairstyle | Brushed back haircut | Brushed back hairstyle
 - Updo — Hair up | Updo haircut | Updo hairstyle
-- Ducktail — Duck's arse | Duck's ass | DA | Ducktail haircut | Ducktail hairstyle | Duck's arse haircut | Duck's arse hairstyle | Duck's ass haircut | Duck's ass hairstyle
+- Ducktail — Duck's arse | Duck's ass | DA | Ducktail haircut | Ducktail hairstyle | Duck's arse haircut | Duck's arse hairstyle | Duck's ass haircut | Duck's ass hairstyle | Bodgie haircut | Bodgie cut
 
 ### Tier 3: known to fans (37)
 
@@ -73,11 +73,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bantu knots — Zulu knots | Bantu knots haircut | Bantu knots hairstyle | Zulu knots haircut | Zulu knots hairstyle
 - Twists — Two-strand twists | Twist | Twists haircut | Twists hairstyle | Two-strand twists haircut | Two-strand twists hairstyle | Twist haircut | Twist hairstyle
 - Rat tail — Rat's tail | Rat tail haircut | Rat tail hairstyle | Rat's tail haircut | Rat's tail hairstyle
-- Tonsure — Monk's tonsure | Monk's haircut | Monk cut | Tonsure haircut | Tonsure hairstyle | Monk's tonsure haircut | Monk's tonsure hairstyle | Monk haircut
+- Tonsure — Monk's tonsure | Monk's haircut | Monk cut | Tonsure haircut | Tonsure hairstyle | Monk's tonsure haircut | Monk's tonsure hairstyle | Monk haircut | Monk
 - Caesar cut — Caesar | Caesar haircut | Caesar hairstyle
 - French crop — Crop | Textured crop | Cropped hair | French crop haircut | French crop hairstyle | Crop haircut | Crop hairstyle | Textured crop haircut | Textured crop hairstyle
 - Skin fade — Bald fade | Zero fade | Skin fade haircut | Skin fade hairstyle | Bald fade haircut | Bald fade hairstyle | Zero fade haircut | Zero fade hairstyle
-- Taper fade — Taper | Tapered cut | Tapered haircut | Taper fade haircut | Taper fade hairstyle | Taper haircut | Taper hairstyle
+- Taper fade — Taper | Tapered cut | Tapered haircut | Taper fade haircut | Taper fade hairstyle | Taper haircut | Taper hairstyle | Low taper | Low taper fade | Mid taper | High taper
 - Hi-top fade — High-top fade | Hi-top | High top | Hi-top fade haircut | Hi-top fade hairstyle | High-top fade haircut | High-top fade hairstyle | Hi-top haircut | Hi-top hairstyle | High top haircut | High top hairstyle
 - Fauxhawk — Fohawk | Fauxhawk haircut | Fauxhawk hairstyle | Fohawk haircut | Fohawk hairstyle
 - Frosted tips — Bleached tips | Frosted tips haircut | Frosted tips hairstyle | Bleached tips haircut | Bleached tips hairstyle
@@ -88,11 +88,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Centre parting — Center parting | Middle parting | Middle part | Center part | Centre part | Centre parting haircut | Centre parting hairstyle | Center parting haircut | Center parting hairstyle | Middle parting haircut | Middle parting hairstyle | Middle part haircut | Middle part hairstyle | Center part haircut | Center part hairstyle | Centre part haircut | Centre part hairstyle
 - Crimped hair — Crimped | Crimping | Crimps | Crimped haircut | Crimped hairstyle | Crimping haircut | Crimping hairstyle | Crimps haircut | Crimps hairstyle
 - Beach waves — Beachy waves | Loose waves | Beach waves haircut | Beach waves hairstyle | Beachy waves haircut | Beachy waves hairstyle | Loose waves haircut | Loose waves hairstyle
-- Blow-dry — Blowout | Bouncy blow-dry | Blow-dry haircut | Blow-dry hairstyle | Blowout haircut | Blowout hairstyle | Bouncy blow-dry haircut | Bouncy blow-dry hairstyle
+- Blow-dry — Blowout | Bouncy blow-dry | Blow-dry haircut | Blow-dry hairstyle | Blowout haircut | Blowout hairstyle | Bouncy blow-dry haircut | Bouncy blow-dry hairstyle | Brazilian blow-dry | Brazilian blowout
 - Bedhead — Bed hair | Tousled hair | Bedhead haircut | Bedhead hairstyle
 - Victory rolls — Victory roll | Victory rolls haircut | Victory rolls hairstyle | Victory roll haircut | Victory roll hairstyle
 
-### Tier 4: obscure (42)
+### Tier 4: obscure (43)
 
 - Liberty spikes — Liberty spike | Liberty spikes haircut | Liberty spikes hairstyle | Liberty spike haircut | Liberty spike hairstyle
 - Afro puffs — Afro puff | Puffs | Afro puffs haircut | Afro puffs hairstyle | Afro puff haircut | Afro puff hairstyle | Puffs haircut | Puffs hairstyle
@@ -127,7 +127,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Inverted bob — Stacked bob | Graduated bob | A-line bob | Pob | Concave bob | Inverted bob haircut | Inverted bob hairstyle | Stacked bob haircut | Stacked bob hairstyle | Graduated bob haircut | Graduated bob hairstyle | A-line bob haircut | A-line bob hairstyle | Pob haircut | Pob hairstyle | Concave bob haircut | Concave bob hairstyle
 - French bob — Parisian bob | French bob haircut | French bob hairstyle | Parisian bob haircut | Parisian bob hairstyle
 - Blunt fringe — Blunt bangs | Blunt fringe haircut | Blunt fringe hairstyle | Blunt bangs haircut | Blunt bangs hairstyle
-- Hime cut — Hime haircut | Princess cut | Princess haircut
+- Hime cut — Hime haircut | Princess cut | Princess haircut | Hime
 - Butterfly cut — Butterfly haircut | Butterfly layers | Butterfly layers haircut | Butterfly layers hairstyle
 - Hollywood waves — Old Hollywood waves | Retro waves | Glamour waves | Hollywood waves haircut | Hollywood waves hairstyle | Old Hollywood waves haircut | Old Hollywood waves hairstyle | Retro waves haircut | Retro waves hairstyle | Glamour waves haircut | Glamour waves hairstyle
 - Edgar cut — Edgar | Edgar haircut | Edgar hairstyle
@@ -136,8 +136,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weave — Sew-in | Sew-in weave | Quick weave | Weave haircut | Weave hairstyle | Sew-in haircut | Sew-in hairstyle | Sew-in weave haircut | Sew-in weave hairstyle | Quick weave haircut | Quick weave hairstyle
 - Side plait — Side braid | Side plait haircut | Side plait hairstyle | Side braid haircut | Side braid hairstyle
 - Razor cut — Razor haircut
+- Surfer hair — Surfer cut | Surfer haircut | Surfie hair | Surfer's hair
 
-### Tier 5: expert (69)
+### Tier 5: expert (71)
 
 - Chonmage — Samurai topknot | Samurai bun | Sumo topknot | Sumo knot | Chonmage haircut | Chonmage hairstyle | Samurai topknot haircut | Samurai topknot hairstyle | Samurai bun haircut | Samurai bun hairstyle | Sumo topknot haircut | Sumo topknot hairstyle | Sumo knot haircut | Sumo knot hairstyle
 - Nihongami — Nihongami haircut | Nihongami hairstyle
@@ -208,6 +209,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sakayaki — Sakayaki haircut | Sakayaki hairstyle
 - Momoware — Momoware haircut | Momoware hairstyle
 - Sanggotu — Sanggotu haircut | Sanggotu hairstyle
+- Sharpie cut — Sharpie haircut | Sharpie hair
+- Devilock
 
 ### Tier 6: rare jackpots (3)
 
@@ -215,13 +218,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fontange — Fontanges | À la Fontange | Fontange haircut | Fontange hairstyle | Fontanges haircut | Fontanges hairstyle | À la Fontange haircut | À la Fontange hairstyle
 - Sidelock of youth — Lock of youth | Horus lock | Youth lock | Egyptian sidelock | Sidelock of youth haircut | Sidelock of youth hairstyle | Lock of youth haircut | Lock of youth hairstyle | Horus lock haircut | Horus lock hairstyle | Youth lock haircut | Youth lock hairstyle | Egyptian sidelock haircut | Egyptian sidelock hairstyle
 
-## Refused on purpose (15)
+## Refused on purpose (16)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Hair | Haircut | Hairstyle | Hairdo — "Which style? The deep wants a name."
 - Barnet — "Rhyming slang for hair of any kind. Name a style."
-- Beard | Moustache | Mustache | Goatee | Sideburns | Mutton chops | Handlebar moustache | Handlebar mustache | Soul patch | Stubble | Van Dyke | Chin strap | Five o'clock shadow | Designer stubble | Pencil moustache | Walrus moustache — "Facial hair, which doesn't count here."
+- Beard | Moustache | Mustache | Goatee | Sideburns | Mutton chops | Handlebar moustache | Handlebar mustache | Soul patch | Stubble | Van Dyke | Chin strap | Five o'clock shadow | Designer stubble | Pencil moustache | Walrus moustache | Mo — "Facial hair, which doesn't count here."
 - Wig | Toupée | Hairpiece | Hair extensions | Extensions | Syrup | Rug | Periwig | Powdered wig — "Added hair rather than a style of its own."
 - Highlights | Lowlights | Balayage | Ombré | Hair dye | Dyed hair | Bleach | Bleached hair | Peroxide | Dip dye | Blue rinse | Henna | Blonde | Ginger — "A way to colour hair rather than a style."
 - Curly hair | Curly | Curls | Wavy hair | Straight hair | Frizzy hair | Frizz — "A hair type rather than a style."
@@ -231,6 +234,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hairdresser | Barber | Salon | Stylist | Vidal Sassoon — "Who does the style, not the style itself."
 - Brush | Comb | Hairbrush | Straighteners | Hair straighteners | Curling tongs | Hairdryer | Clippers | Scissors — "A tool for a style, not the style itself."
 - Cowlick | Widow's peak | Split ends | Bad hair day | Receding hairline — "Something hair does on its own, not a style."
-- Punk | Goth | Mod | Teddy boy | Rockabilly | Hippie | Grunge | Greaser | Skater — "A whole look. Name the hairstyle."
+- Punk | Goth | Mod | Teddy boy | Rockabilly | Hippie | Grunge | Greaser | Skater | Bodgie | Sharpie | Surfie — "A whole look. Name the hairstyle."
 - Rapunzel | Medusa | Samson | Lady Godiva — "A famous head of hair, but not a style."
 - Turban | Headscarf | Hijab | Hat | Bandana | Beanie — "A head covering, not a hairstyle."
+- Keratin treatment | Keratin — "A salon treatment that smooths the hair, not a style."

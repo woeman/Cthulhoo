@@ -6,31 +6,31 @@ Rules: Any kind of vessel, from canoe to aircraft carrier. Named ships, like the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (316 answers)
+## Accepted now (328 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Yacht — Superyacht | Sailing yacht | Megayacht | Motor yacht | Racing yacht | Royal yacht | Steam yacht | Luxury yacht | Gigayacht | Yacht boat | Yot | Yatch | Yaught | Maxi yacht | Maxi | Supermaxi
-- Canoe — Canadian canoe | Open canoe | Racing canoe | Canoe boat | Kanu | Canu | Canew | Kanoo
-- Kayak — Sea kayak | Folding kayak | Sit-on-top kayak | Whitewater kayak | Qajaq | Kayak boat | Kiak | Kyack
-- Submarine — Sub | Nuclear submarine | Nuclear sub | Attack submarine | Ballistic missile submarine | Hunter-killer submarine | Diesel submarine | Diesel-electric submarine | Submarine boat
-- Ferry — Ferryboat | Car ferry | Passenger ferry | Fast ferry | Foot ferry | Ferry ship | Ferrie | Manly ferry | Sydney ferry | Vehicular ferry
+- Canoe — Canadian canoe | Open canoe | Racing canoe | Canoe boat | Kanu | Canu | Canew | Kanoo | Sprint canoe | Slalom canoe
+- Kayak — Sea kayak | Folding kayak | Sit-on-top kayak | Whitewater kayak | Qajaq | Kayak boat | Kiak | Kyack | Inflatable kayak | Pedal kayak | Fishing kayak
+- Submarine — Sub | Nuclear submarine | Nuclear sub | Attack submarine | Ballistic missile submarine | Hunter-killer submarine | Diesel submarine | Diesel-electric submarine | Submarine boat | Yellow submarine
+- Ferry — Ferryboat | Car ferry | Passenger ferry | Fast ferry | Foot ferry | Ferry ship | Ferrie | Manly ferry | Sydney ferry | Vehicular ferry | First Fleet ferry | Harbour ferry | River ferry | JetCat | RiverCat | CityCat
 - Rowing boat — Rowboat
 - Sailing boat — Sailboat | Sailing ship | Sailing vessel | Sailing dinghy | Sailing craft
-- Speedboat — Powerboat
+- Speedboat — Powerboat | F1 powerboat | Racing powerboat
 - Cruise ship — Cruise liner | Cruise boat | River cruise ship | Cruise vessel
-- Raft — Life raft | Log raft | Bamboo raft | River raft | Whitewater raft | Raft boat
+- Raft — Life raft | Log raft | Bamboo raft | River raft | Whitewater raft | Raft boat | Packraft
 
 ### Tier 2: common (30)
 
 - Dinghy — Rowing dinghy | Dinghy boat | Dingee | Dingie | Dingi
 - Catamaran — Hobie Cat | Power catamaran | Catamaran boat | Cat | Hobie
 - Gondola — Gondola boat | Venetian gondola | Gondoler
-- Barge — Canal barge | River barge | Dumb barge | Hopper barge | Dutch barge | Coal barge | Barge boat
+- Barge — Canal barge | River barge | Dumb barge | Hopper barge | Dutch barge | Coal barge | Barge boat | Crane barge
 - Tugboat — Tug | Harbour tug | Harbor tug | Tractor tug | Ocean tug | Salvage tug | Tug ship
-- Trawler — Fishing trawler | Beam trawler | Stern trawler | Side trawler | Prawn trawler | Prawn boat
+- Trawler — Fishing trawler | Beam trawler | Stern trawler | Side trawler | Prawn trawler | Prawn boat | Prawner
 - Tanker — Oil tanker | Chemical tanker | Product tanker | Tanker ship | Crude carrier
 - Lifeboat — Rescue boat | Inshore lifeboat | Lifeboat ship
 - Pedalo — Pedal boat | Paddle boat
@@ -96,7 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dragon boat
 - Pontoon boat — Pontoon
 - Cruiser — Heavy cruiser | Light cruiser | Guided-missile cruiser | Missile cruiser | Armoured cruiser | Armored cruiser | Protected cruiser
-- Riverboat
+- Riverboat — Riverboat casino
 - Supertanker — Oil supertanker | VLCC | ULCC | Very large crude carrier
 - Bulk carrier — Bulker | Bulk freighter
 - Inflatable boat — Inflatable | Rubber dinghy | Zodiac | Rubber boat | Inflatable dinghy | IRB | Inflatable rescue boat | Rubber ducky | Rubber duckie | Rubber duck | Blow up boat
@@ -105,8 +105,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lightship — Light vessel
 - Ark
 - U-boat — Unterseeboot
-- Patrol boat
-- Torpedo boat — PT boat | Motor torpedo boat
+- Patrol boat — Customs boat | Customs launch | Border Force cutter
+- Torpedo boat — PT boat | Motor torpedo boat | MTB
 - Landing craft — Higgins boat | LCVP
 - Sternwheeler
 - Showboat
@@ -127,7 +127,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flagship
 - Midget submarine — Midget sub | Mini-sub | Mini submarine | X-craft
 
-### Tier 4: obscure (103)
+### Tier 4: obscure (104)
 
 - Cog — Kogge | Hanseatic cog
 - Pinnace — Steam pinnace
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tender
 - Bumboat
 - Wherry — Norfolk wherry | Thames wherry
-- Smack — Fishing smack
+- Smack — Fishing smack | Lobster smack
 - Pirogue — Piragua | Pirogue boat
 - Umiak — Umiaq | Oomiak
 - Proa — Prao | Prau | Prahu | Perahu | Flying proa
@@ -158,9 +158,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seiner — Purse seiner
 - Factory ship — Factory trawler | Fish factory ship
 - Research vessel — Research ship | Oceanographic vessel
-- Amphibious vehicle — DUKW | Duck boat | Amphibious car
+- Amphibious vehicle — DUKW | Duck boat | Amphibious car | Duck tour | Duck tour boat
 - Lake freighter
-- Racing shell — Rowing shell | Scull | Shell | Single scull | Sculling boat
+- Racing shell — Rowing shell | Scull | Shell | Single scull | Sculling boat | Rowing eight | Coxed eight | Coxless four | Coxed four | Quad scull | Double scull | Coxless pair
 - Swan boat
 - Bark canoe — Birchbark canoe | Nawi
 - Reed boat — Balsa raft | Totora boat | Caballito de totora | Papyrus boat
@@ -174,7 +174,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - East Indiaman — Indiaman
 - Privateer
 - Vaporetto
-- Water taxi
+- Water taxi — River taxi
 - Tramp steamer — Tramp ship
 - Sloop-of-war
 - Escort carrier — Jeep carrier | Baby flattop | Escort aircraft carrier
@@ -221,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Train ferry — Rail ferry
 - Longliner
 - Crab boat — Crabber
-- Lobster boat
+- Lobster boat — Cray boat | Crayfish boat
 - Shrimp boat — Shrimper | Shrimp trawler
 - Long-tail boat — Longtail
 - Panga
@@ -232,8 +232,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treasure ship
 - Mother ship
 - Galway hooker — Hooker
+- Wave-piercer — Wave-piercing catamaran | SeaCat
 
-### Tier 5: expert (102)
+### Tier 5: expert (113)
 
 - Galleass — Galeass | Galeazza
 - Xebec — Chebec | Zebec | Xebeck
@@ -327,7 +328,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Motorsailer
 - Pattamar — Patamar | Patimar
 - Corbita — Corbitae
-- Tinnie — Tinny | Tinnies | Tinny boat | Tinnie boat | Aluminium dinghy | Aluminium boat
+- Tinnie — Tinny | Tinnies | Tinny boat | Tinnie boat | Aluminium dinghy | Aluminium boat | Tin boat
 - Surf boat — Surf lifesaving boat | Surf rescue boat
 - Surf ski — Ocean ski | Spec ski
 - Ski boat — Wakeboard boat | Wake boat | Water ski boat
@@ -337,6 +338,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Optimist — Opti | Optimist dinghy | Oppy | Oppie
 - Couta boat — Barracouta boat
 - Putt-putt — Putt-putt boat
+- International Moth — Foiling Moth | Moth dinghy
+- Mirror dinghy
+- 49er — 49er skiff | Forty-niner
+- Etchells — Etchells 22
+- Finn dinghy
+- Tasar
+- Manly Junior
+- Jukung
+- Drua — Fijian drua
+- Paper boat — Newspaper boat | Origami boat
+- Model ship — Model boat | Toy boat | RC boat | Remote control boat | Radio-controlled boat | Pond yacht
 
 ### Tier 6: rare jackpots (3)
 
@@ -344,11 +356,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bucentaur — Bucintoro
 - Penteconter — Pentekonter | Penteconteros
 
-## Refused on purpose (8)
+## Refused on purpose (9)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Titanic | Mary Rose | HMS Victory | Victory | Cutty Sark | Mayflower | Santa Maria | Lusitania | Bismarck | Endeavour | Golden Hind | Queen Mary | Noah's Ark | Black Pearl | Nautilus | Mary Celeste | Argo | Kon-Tiki | Enterprise | Bounty | HMS Bounty | HMS Endeavour | HMB Endeavour | Spirit of Tasmania | HMAS Sydney | Wild Oats | Wild Oats XI | Australia II | QE2 | Batavia — "A named ship, not a type of ship."
+- Titanic | Mary Rose | HMS Victory | Victory | Cutty Sark | Mayflower | Santa Maria | Lusitania | Bismarck | Endeavour | Golden Hind | Queen Mary | Noah's Ark | Black Pearl | Nautilus | Mary Celeste | Argo | Kon-Tiki | Enterprise | Bounty | HMS Bounty | HMS Endeavour | HMB Endeavour | Spirit of Tasmania | HMAS Sydney | Wild Oats | Wild Oats XI | Australia II | QE2 | Batavia | Boaty McBoatface | Queen Mary 2 | QM2 — "A named ship, not a type of ship."
 - Boat | Ship | Vessel | Watercraft | Craft — "Which kind of boat? The deep wants a name."
 - Seaplane | Flying boat | Floatplane — "An aircraft that lands on water. Close, but it flies."
 - Spaceship | Rocket | Spacecraft | Space shuttle | Starship — "It sails the void, not the sea."
@@ -356,3 +368,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Gravy boat | Sauce boat — "Floats on gravy, and only just."
 - Dreamboat — "A handsome person, not a vessel."
 - Zeppelin | Blimp | Dirigible — "An airship. It sails the sky, not the sea."
+- Land yacht | Sand yacht | Land sailer | Blokart — "It sails on sand, on wheels. Close to a boat, but it never gets wet."

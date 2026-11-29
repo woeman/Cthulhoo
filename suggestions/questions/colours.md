@@ -6,7 +6,7 @@ Rules: Any named colour or shade, including paints, pigments, dyes and heraldic 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (442 answers)
+## Accepted now (486 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Purple
 - Pink
 - Black
-- White — Wite | Snow white
+- White — Wite | Snow white | Paper white
 - Brown
 - Grey — Gray
 
@@ -144,16 +144,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mahogany
 - Auburn
 - Hazel — Hazelnut
-- Sepia
+- Sepia — Cuttlefish ink | Squid ink
 - Ginger
 - Champagne
 - Off-white
 - Eggshell — Eggshell white
 - Pearl — Pearl white | Mother of pearl
 - Slate — Slate grey | Slate blue
-- Jet — Jet black | Pitch black | Coal black
+- Jet — Jet black | Pitch black | Coal black | Coal | Ink black | Inky black
 - Ebony
-- Sand — Sandy | Sand colour
+- Sand — Sandy | Sand colour | Desert sand
 - Light grey — Light gray
 - Dark grey — Dark gray
 - Dark red — Deep red
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blue-grey — Blue-gray | Grey-blue | Gray-blue | Bluish grey
 - Red-orange — Orange-red | Reddish orange
 
-### Tier 4: obscure (135)
+### Tier 4: obscure (144)
 
 - Petrol blue
 - Air Force blue — RAF blue
@@ -220,7 +220,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cardinal
 - Carmine
 - Cinnabar
-- Oxblood
+- Oxblood — Oxblood red
 - Pillar box red — Post box red
 - Fire engine red
 - Candy apple red — Candy red
@@ -231,7 +231,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Garnet
 - Bordeaux
 - Strawberry — Strawberry red
-- Bubblegum pink — Bubblegum
+- Bubblegum pink — Bubblegum | Candy pink
 - Dusky pink — Dusty pink | Dusty rose | Dusky rose
 - Millennial pink — Millenial pink
 - Heliotrope
@@ -253,7 +253,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alabaster
 - Platinum
 - Pewter
-- Gunmetal
+- Gunmetal — Gunmetal grey | Gunmetal gray
 - Ash — Ash grey | Ash blonde
 - Dove grey — Dove | Dove gray
 - Battleship grey — Battleship gray
@@ -309,8 +309,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wedgwood blue
 - Delft blue
 - Cadbury purple
+- Latte — Caffe latte | Café latte | Latte brown
+- Cappuccino — Cappucino | Cappuccino brown
+- Smoke — Smoke grey | Smoke gray | Smoky grey | Smoky gray | Smokey grey
+- Obsidian — Obsidian black
+- Wattle — Wattle yellow | Wattle gold | Golden wattle
+- Eucalyptus — Eucalyptus green | Eucalypt | Eucalypt green | Gum leaf | Gum leaf green | Gum green
+- Sandstone
+- Jacaranda — Jacaranda purple | Jacaranda blue
+- Opal — Opal white
 
-### Tier 5: expert (151)
+### Tier 5: expert (186)
 
 - Eton blue
 - Kingfisher blue
@@ -433,7 +442,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Firebrick
 - Gainsboro
 - Navajo white
-- Antique white
+- Antique white — Antique White USA
 - Café au lait
 - Palomino
 - Sorrel
@@ -463,6 +472,41 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hague Blue
 - Mouse's Back
 - Sulking Room Pink
+- Monument
+- Surfmist
+- Woodland Grey — Woodland Gray
+- Basalt
+- Shale Grey — Shale Gray
+- Dune
+- Paperbark
+- Manor Red
+- Classic Cream
+- Jasper
+- Evening Haze
+- Cottage Green
+- Deep Ocean
+- Wallaby
+- Windspray
+- Ironstone
+- Gully
+- Bluegum
+- Night Sky
+- Mangrove
+- Pale Eucalypt
+- Dover White
+- Southerly
+- Natural White
+- Vivid White
+- Lexicon Quarter — Lexicon | Lexicon Half
+- Hog Bristle — Hog Bristle Quarter | Hog Bristle Half
+- Pantone 448 C — Opaque couché | Drab dark brown | Ugliest colour | Ugliest color | World's ugliest colour | Ugliest colour in the world | Ugliest color in the world
+- Cosmic latte — Cosmic beige | Colour of the universe | Color of the universe | Average colour of the universe | Average color of the universe
+- Black 3.0 — Black 2.0
+- Musou black
+- Blurple
+- Snot green — Booger green
+- Puke green — Vomit green | Baby puke green
+- Baby poo brown — Baby poop brown | Poo brown | Poop brown | Baby poo | Baby poop | Baby poo green | Baby poop green
 
 ### Tier 6: rare jackpots (3)
 
@@ -470,12 +514,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mummy brown — Mummy | Egyptian brown
 - YInMn blue — YInMn | Oregon blue
 
-## Refused on purpose (10)
+## Refused on purpose (13)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Colour | Color | Colours | Colors | Hue | Shade | Tint | Primary colour | Primary color — "Which colour? The deep wants a name."
-- Rainbow | Multicoloured | Multicolored | Rainbow colours | Tie-dye — "Every colour at once. The deep wants just one."
+- Rainbow | Multicoloured | Multicolored | Rainbow colours | Tie-dye | Roy G Biv — "Every colour at once. The deep wants just one."
 - Tartan | Paisley | Polka dot | Stripes | Striped | Camouflage | Leopard print | Plaid | Check | Tortoiseshell | Tabby | Dappled | Pinstripe — "A pattern, not a colour."
 - Gloss | Matt | Matte | Glossy | Satin finish | Metallic | Glitter | Sparkly | Iridescent | Opalescent | Pearlescent | Shiny | Holographic — "A finish, not a colour."
 - Neon | Fluorescent | Fluoro | Day-Glo — "Bright, but which colour? Neon what?"
@@ -483,4 +527,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Transparent | Clear | Colourless | Colorless | Invisible | See-through — "No colour at all."
 - Infrared | X-ray — "Rays beyond either end of the rainbow, invisible to our eyes."
 - Octarine — "The colour of magic, but only on the Discworld."
-- Flesh | Flesh colour | Flesh color | Flesh-coloured | Skin colour | Skin color | Skin tone — "Skin comes in every shade. Crayola renamed its flesh crayon peach in 1962."
+- Flesh | Flesh colour | Flesh color | Flesh-coloured | Skin colour | Skin color | Skin tone | Skin — "Skin comes in every shade. Crayola renamed its flesh crayon peach in 1962."
+- Dulux | Taubmans | Haymes | Wattyl | Resene | British Paints | Colorbond | Colourbond | Pantone | Crayola | Benjamin Moore | Sherwin-Williams | Farrow & Ball | Valspar — "A maker of colours, not a colour. Name one off its chart."
+- Green and gold | Green and yellow | Black and white | Red and white | Blue and white | Red, white and blue | Black and gold | Red and black | Blue and gold | Maroon and gold — "A pair. Even Australia's own colours count as two. The deep wants just one."
+- Hooloovoo — "A superintelligent shade of blue from The Hitchhiker's Guide, so a someone, not a colour."

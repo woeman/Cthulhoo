@@ -9,20 +9,49 @@
    "answer": "Socrates",
    "aliases": [
     "Sokrates",
-    "Socrates of Athens"
+    "Socrates of Athens",
+    "Socratic method",
+    "Socratic dialogue"
    ],
    "tier": 1,
-   "lore": "He wrote nothing down. We know him through his pupils, above all Plato."
+   "lore": "He wrote nothing down. We know him through his pupils, above all Plato.",
+   "lenient": [
+    {
+     "said": [
+      "Socratic method",
+      "Socratic dialogue"
+     ],
+     "line": "His method, not the man, but the deep knows who you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Plato",
    "aliases": [
     "Platon",
     "Aristocles",
-    "Plto"
+    "Plto",
+    "Play-Doh",
+    "Plato's cave",
+    "Platonic love"
    ],
    "tier": 1,
-   "lore": "Plato, ancient writers say, was a nickname meaning broad. His real name, they claim, was Aristocles."
+   "lore": "Plato, ancient writers say, was a nickname meaning broad. His real name, they claim, was Aristocles.",
+   "lenient": [
+    {
+     "said": [
+      "Play-Doh"
+     ],
+     "line": "Modelling clay, not a philosopher, but the deep knows who you meant. Counted."
+    },
+    {
+     "said": [
+      "Plato's cave",
+      "Platonic love"
+     ],
+     "line": "Something of his, not the man himself, but the deep can see who you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Aristotle",
@@ -38,10 +67,21 @@
    "answer": "Pythagoras",
    "aliases": [
     "Pythagoras of Samos",
-    "Pythagoras of Croton"
+    "Pythagoras of Croton",
+    "Pythagoras' theorem",
+    "Pythagorean theorem"
    ],
    "tier": 1,
-   "lore": "His followers, it is said, were forbidden to eat beans."
+   "lore": "His followers, it is said, were forbidden to eat beans.",
+   "lenient": [
+    {
+     "said": [
+      "Pythagoras' theorem",
+      "Pythagorean theorem"
+     ],
+     "line": "His theorem, though he may never have proved it himself. Counted."
+    }
+   ]
   },
   {
    "answer": "Diogenes of Sinope",
@@ -1375,6 +1415,20 @@
    "tier": 5
   },
   {
+   "answer": "Thrasyllus",
+   "aliases": [
+    "Thrasyllus of Mendes",
+    "Thrasyllus of Alexandria"
+   ],
+   "tier": 5,
+   "lore": "Astrologer to the emperor Tiberius, who sorted Plato's dialogues into the sets of four still used."
+  },
+  {
+   "answer": "Perictione",
+   "tier": 5,
+   "lore": "Plato's mother, and the name on two Pythagorean writings about women."
+  },
+  {
    "answer": "Cratylus",
    "tier": 6,
    "lore": "He outdid Heraclitus: you can't step into the same river even once. In the end, Aristotle says, he only wagged his finger."
@@ -1466,7 +1520,16 @@
     "Copernicus",
     "Isaac Newton",
     "Newton",
-    "Leonardo da Vinci"
+    "Leonardo da Vinci",
+    "Peter Singer",
+    "Singer",
+    "John Anderson",
+    "David Chalmers",
+    "Chalmers",
+    "Michael Psellos",
+    "Psellos",
+    "Psellus",
+    "Gemistus Pletho"
    ],
    "reason": "A philosopher, but not of ancient Greece."
   },
@@ -1585,6 +1648,18 @@
     "Milo"
    ],
    "reason": "A champion wrestler and a follower of Pythagoras, but not a philosopher."
+  },
+  {
+   "answer": "The Republic",
+   "aliases": [
+    "Nicomachean Ethics",
+    "Symposium",
+    "Allegory of the cave",
+    "Meditations",
+    "Poetics",
+    "Metaphysics"
+   ],
+   "reason": "A book, not a philosopher. The deep wants whoever wrote it."
   }
  ],
  "section": "World"

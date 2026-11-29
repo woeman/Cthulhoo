@@ -6,7 +6,7 @@ Rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2357 answers)
+## Accepted now (2380 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiger — Tigers | Bengal tiger | Sumatran tiger | Siberian tiger | White Tiger | Tigress | Panthera tigris | Golden tiger | Tyger | Toger | Tiiger | Royal Bengal Tiger | Indian Tiger | Bengal | Panthera tigris tigris | Amur Tiger | Korean Tiger | Manchurian Tiger | Ussuri Tiger | Siberian | Panthera tigris altaica | Panthera tigris sumatrae
 - Zebra — Zebras
 - Kangaroo — Kangaroos | Roo | Wallaby | Wallabies | Kanga | Kangas | Joey | Joeys | Kangaru | Kangoroo | Kangarroo | Kanguroo | Gangaroo | Kangooroo | Känguru | Kangourou | Canguro | Canguru | Boomer | Flyer | Old man kangaroo | Old man roo | Big roo | Skippy | Skippy the bush kangaroo | Kangro | Wallabee | Wallabie | Wallabees | Wallabi | Wallabys | Wolaby | Wallerby
-- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen
+- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen | Penguin chick | Baby penguin | Manchot
 
 ### Tier 2: common (29)
 
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Otter — Otters | Sea otter
 - Lemur — Lemurs | Ring-tailed lemur | Lemurid | Ringtail lemur | Ringtail | Lemur catta
 - Wombat — Wombats | Vombatus | Vombatidae | Vombatid
-- Emu — Emus | Ostrich | Cassowary | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Casuarius | Cassowary bird
+- Emu — Emus | Ostrich | Cassowary | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Emu chick | Baby emu | Casuarius | Cassowary bird
 - Tortoise — Giant tortoise | Galapagos tortoise | Turtle
 - Parrot — Parrots | Macaw | Cockatoo
 - Deer — Reindeer | Moose | Elk
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Takin
 - Gharial
 - Tuatara
-- Kakapo — Kiwi | Kiwi bird | Apteryx | Keewee | Kiwee | Owl parrot | Strigops | Strigops habroptilus | Kakapo parrot | Cacapo | Cackapo | Flightless parrot
+- Kakapo — Kiwi | Kiwi bird | Apteryx | Keewee | Kiwee | Kiwi chick | Baby kiwi | Owl parrot | Strigops | Strigops habroptilus | Kakapo parrot | Cacapo | Cackapo | Flightless parrot
 - Shoebill
 - Opossum — Opposum | Opposums | American opossum | Didelphid | Didelphidae
 - Possum — Australian possum | Posom
@@ -308,7 +308,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Death Adder — Common death adder | Death Adder snake | Northern death adder | Desert death adder | Acanthophis | Acanthophis antarcticus
 - Taipan — Taipan snake | Oxyuranus
 - Inland Taipan — Fierce snake | Small-scaled snake | Western taipan | Inland Taipan snake | Oxyuranus microlepidotus
-- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus
+- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus | Tasmanian tiger snake | Chappell Island tiger snake | Western tiger snake
 - Brown Snake — DeKay's brown snake | Pseudonaja
 - Krait — Krait snake | Bungarus
 - Boomslang — Boomslang snake | Dispholidus typus
@@ -366,11 +366,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Egg-eating Snake — Egg eater | Dasypeltis
 - Mangrove Snake — Gold-ringed cat snake
 - Keelback — Keelback snake | Freshwater snake | Tropidonophis mairii
-- Red-bellied Black Snake — Red-bellied black | Pseudechis porphyriacus
+- Red-bellied Black Snake — Red-bellied black | Pseudechis porphyriacus | Redbelly | Redbelly black
 - King Brown — Mulga snake | King brown snake | Pseudechis australis
 - Coastal Taipan — Common taipan | Eastern taipan | Coastal Taipan snake | Oxyuranus scutellatus
 - Eastern Brown Snake — Common brown snake | Eastern brown | Pseudonaja textilis
-- Carpet Python — Jungle carpet python | Carpet Python snake | Coastal carpet python | Murray-Darling carpet python | Morelia spilota
+- Carpet Python — Jungle carpet python | Carpet Python snake | Coastal carpet python | Murray-Darling carpet python | Morelia spilota | Carpet snake | Jungle python
 - Rock Python — Rock Python snake
 - Sand Boa — Sand Boa snake | Javelin sand boa | Eryx
 - Emerald Tree Boa — Emerald Tree Boa snake | Corallus caninus
@@ -391,7 +391,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tadpole — Polliwog | Pollywog | Poliwog
 - Caecilian — Gymnophiona | Gymnophionan | Apoda | Apodan
 - Red-eyed Tree Frog — Red-eyed leaf frog | Agalychnis callidryas | Agalychnis
-- White's Tree Frog — Australian green tree frog | Green tree frog | Dumpy tree frog | Litoria caerulea | Ranoidea caerulea
+- White's Tree Frog — Australian green tree frog | Green tree frog | Dumpy tree frog | Litoria caerulea | Ranoidea caerulea | Dumpy frog
 - Common Toad — European toad | Bufo bufo
 - Natterjack Toad — Natterjack | Epidalea calamita | Bufo calamita
 - American Toad — Anaxyrus americanus | Bufo americanus | Anaxyrus
@@ -485,7 +485,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Magellanic Penguin — Magellanic
 - Yellow-eyed Penguin — Yellow-eyed | Hoiho | Megadyptes
 - Elephant Bird — Aepyornis | Aepyornis maximus | Vorompatra | Apyornis
-- Steamer Duck — Tachyeres | Flightless duck
+- Steamer Duck — Tachyeres | Flightless duck | Flightless steamer duck
 - Flightless Cormorant — Galápagos Cormorant | Phalacrocorax harrisi | Nannopterum harrisi
 - Kagu — Cagou | Rhynochetos jubatus
 - Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
@@ -606,7 +606,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
 - Owlet — Owlets
 
-### Tier 5: expert (1772)
+### Tier 5: expert (1795)
 
 - Antilopine Kangaroo — Antilopine wallaroo | Antelope kangaroo | Osphranter antilopinus
 - Spotted-tailed Quoll — Tiger Quoll | Spot-tailed Quoll | Tiger cat | Dasyurus maculatus
@@ -1416,7 +1416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Western Brown Snake — Gwardar | Western brown
 - Dugite — Dugite snake
 - Bandy-bandy — Bandy-bandy snake
-- Diamond Python — Diamond Python snake
+- Diamond Python — Diamond Python snake | Diamond snake
 - Children's Python — Children's Python snake
 - Woma — Woma python | Woma snake
 - Black-headed Python — Black-headed Python snake
@@ -1592,7 +1592,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slug-eating Snake — Slug eater | Slug snake
 - Snail-eating Snake — Snail eater
 - Shovel-snout — Shovel-snout snake
-- Dog-faced Water Snake
+- Dog-faced Water Snake — Bockadam
 - Shieldtail — Shield-tailed snake | Shieldtail snake
 - Texas Blind Snake
 - Wood Snake — Dwarf boa
@@ -1686,6 +1686,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - DiCaprio's Himalayan Snake — Anguiculus dicaprioi | DiCaprio's snake
 - Tachymenoides goodallae
 - Tachymenoides harrisonfordi
+- Golden-crowned Snake — Cacophis squamulosus
+- Dwyer's Snake — Dwyer's black-headed snake | Parasuta dwyeri
+- Centralian Python — Bredl's python | Centralian carpet python | Morelia bredli
+- Arafura File Snake — Acrochordus arafurae
+- Little File Snake — Acrochordus granulatus
+- White-bellied Mangrove Snake — Fordonia leucobalia
 - Spider-tailed Horned Viper — Spider-tailed viper | Pseudocerastes urarachnoides | Spider-tailed Horned Viper snake
 - Barbados Threadsnake — Leptotyphlops carlae | Tetracheilostoma carlae
 - Salazar's Pit Viper — Salazar pit viper | Trimeresurus salazar | Salazar's Pit Viper snake
@@ -1751,7 +1757,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yellow-banded Poison Frog — Bumblebee poison frog | Yellow-headed poison frog | Dendrobates leucomelas | Bumblebee dart frog | Bumblebee poison dart frog
 - Mountain Chicken — Mountain chicken frog | Giant ditch frog | Leptodactylus fallax
 - Marsupial Frog — Gastrotheca
-- Green and Golden Bell Frog — Green and gold bell frog | Litoria aurea | Golden bell frog
+- Green and Golden Bell Frog — Green and gold bell frog | Litoria aurea | Golden bell frog | Bell frog
 - New Zealand Frog — Leiopelma | Leiopelmatid | Pepeketua
 - Water Frog — Pelophylax | European water frog
 - Brook Salamander — Eurycea
@@ -1887,8 +1893,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Túngara Frog — Engystomops pustulosus
 - Polka-dot Tree Frog — Boana punctata | Hypsiboas punctatus
 - Dainty Green Tree Frog — Litoria gracilenta
-- Striped Marsh Frog — Limnodynastes peronii
-- Brown Tree Frog — Southern brown tree frog | Ewing's tree frog | Litoria ewingii
+- Striped Marsh Frog — Limnodynastes peronii | Brown striped frog | Brown-striped marsh frog
+- Brown Tree Frog — Southern brown tree frog | Ewing's tree frog | Litoria ewingii | Whistling tree frog
 - Peron's Tree Frog — Emerald-spotted tree frog | Litoria peronii
 - White-lipped Tree Frog — Giant tree frog | Litoria infrafrenata | Nyctimystes infrafrenatus
 - Seymouria
@@ -1963,6 +1969,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Proterogyrinus
 - Brachycephalus dacnis
 - Brazilian Gold Frog — Flea frog | Izecksohn's toad | Brachycephalus didactylus
+- Litoria
+- Pseudophryne
+- Limnodynastes
+- Barking Marsh Frog — Barking frog | Limnodynastes fletcheri
+- Sandpaper Frog — Lechriodus fletcheri
+- Blue Mountains Tree Frog — Litoria citropa
+- Leaf Green Tree Frog — Litoria phyllochroa
+- Heath Frog — Litoria littlejohni
+- Eastern Dwarf Tree Frog — Dwarf tree frog | Litoria fallax
+- Smooth Toadlet — Uperoleia laevigata
+- Tasmanian Froglet — Crinia tasmaniensis
+- Tasmanian Tree Frog — Burrows's tree frog | Litoria burrowsae
+- Alpine Tree Frog — Litoria verreauxii alpina
+- Trilling Frog — Neobatrachus centralis
+- Southern Day Frog — Mount Glorious day frog | Taudactylus diurnus
+- Kroombit Tinkerfrog — Taudactylus pleione
 - Mini — Mini mum | Mini scule | Mini ature
 - Paedophryne amauensis — Paedophryne
 - Beelzebufo — Beelzebufo ampinga | Devil frog | Devil toad
@@ -2027,7 +2049,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo Island Emu
 - Tasmanian Emu
 - Atitlán Grebe — Giant Pied-billed Grebe
-- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis
+- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis | Flightless ibis
 - White-flippered Penguin — White-flippered little penguin
 - Brush-tailed Penguin — Brush-tailed penguins | Pygoscelis
 - Banded Penguin — Banded penguins | Spheniscus
@@ -2077,6 +2099,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Domestic Turkey — Broad Breasted White | Farm turkey
 - Stephens Island Wren — Lyall's Wren
 - Inaccessible Island Rail — Inaccessible rail | Flightless rail
+- New Caledonian Rail — New Caledonian wood rail
 - Accipiter — Accipiters
 - Buteo — Buteos
 - Falconet — Falconets

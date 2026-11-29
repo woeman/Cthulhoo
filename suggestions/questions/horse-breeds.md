@@ -6,7 +6,7 @@ Rules: Any horse or pony breed, past or present, and recognised types such as th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (357 answers)
+## Accepted now (359 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clydesdale — Clydie | Clyde | Clydesdale horse | Clydie horse | Clyde horse
 - Shire — Shire horse | English cart horse
 - Mustang — American Mustang | Bronco | Bucking bronco | Mustang horse | Wild Mustang | Wild horse | Feral horse | American Mustang horse | Bronco horse | Bucking bronco horse | Wild Mustang horse
-- Quarter Horse — American Quarter Horse | AQHA | Quarter | QH | Appendix Quarter Horse | Australian Quarter Horse
+- Quarter Horse — American Quarter Horse | AQHA | Quarter | QH | Appendix Quarter Horse | Australian Quarter Horse | Aussie Quarter Horse
 - Appaloosa — Appy | Palouse horse | Appaloosa horse | Appy horse
 - Welsh Pony — Welsh Pony and Cob | Welsh Section B | Section B | Welsh | Welsh B | Welsh Part-Bred | Part-bred Welsh | Welsh Pony and Cob horse | Welsh horse | Welsh B horse | Welsh Part-Bred horse | Part-bred Welsh horse
 
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lipizzaner — Lipizzan | Lippizaner | Lipica horse | Lipizzaner horse | Lipicanec | Lipizzan horse | Lippizaner horse | Lipicanec horse
 - Percheron — Percheron horse
 - Morgan — Morgan horse
-- American Paint Horse — Paint | Paint horse | American Paint | APHA
+- American Paint Horse — Paint | Paint horse | American Paint | APHA | Australian Paint Horse | Australian Paint
 - Akhal-Teke — Teke | Akhal-Teke horse | Teke horse
 - Haflinger — Avelignese | Haflinger pony | Haflinger horse | Edelbluthaflinger | Avelignese horse | Edelbluthaflinger horse
 - Icelandic Horse — Icelandic pony | Icelander | Icelandic | Icelander horse
@@ -39,18 +39,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - New Forest Pony — New Forester | New Forest | New Forester horse | New Forest horse
 - Welsh Cob — Welsh Section D | Section D | Welsh Cob horse | Welsh D | Welsh D horse
 - Suffolk Punch — Suffolk | Suffolk horse | Punch | Suffolk Sorrel | Suffolk Punch horse | Punch horse | Suffolk Sorrel horse
-- Miniature Horse — Mini horse | American Miniature Horse | Miniature pony | Mini pony
+- Miniature Horse — Mini horse | American Miniature Horse | Miniature pony | Mini pony | Australian Miniature Pony | Australian Miniature Horse
 - Hanoverian — Hannoveraner | Hanover horse | Hanoverian horse | Hannoveraner horse
 - Warmblood — Warmblooded horse | Warmblood horse | German Warmblood | German Warmblood horse
 - Cob — Show cob | Maxi cob | Cob horse | Show cob horse | Maxi cob horse
 - Irish Cob — Gypsy Cob | Gypsy Vanner | Vanner | Traditional Gypsy Cob | Gypsy horse | Gypsy Vanner horse | Coloured cob | Colored cob | Irish Cob horse | Gypsy pony | Traditional cob | Gypsy Cob horse | Vanner horse | Traditional Gypsy Cob horse | Coloured cob horse | Colored cob horse | Traditional cob horse
-- Brumby — Brumby horse | Kosciuszko brumby | Kosciuszko brumby horse
+- Brumby — Brumby horse | Kosciuszko brumby | Kosciuszko brumby horse | Brumbie | Snowy Mountains brumby | Snowy brumby | Australian brumby
 - Standardbred — American Standardbred | Standardbred horse | American Standardbred horse
 - Tennessee Walking Horse — Tennessee Walker | Walking horse | Plantation Walking Horse | Tennessee Walking | TWH | Tennessee Walker horse
 - Belgian Draught — Belgian | Belgian horse | Brabant | Brabançon | Belgian heavy horse | Belgian Draft | Belgian Draught horse | Brabant horse | Belgian Brabant | American Belgian | American Belgian Draft | Brabançon horse | Belgian Draft horse | Belgian Brabant horse | American Belgian horse | American Belgian Draft horse
 - Draught Horse — Heavy horse | Carthorse | Dray horse | Workhorse | Plough horse | Plow horse | Draft Horse | Dray
 - Przewalski's Horse — Przewalski horse | Przewalski | Takhi | Mongolian wild horse | Asian wild horse | Dzungarian horse | Przhevalsky's horse | Prezwalski's horse | Przewalsky's horse | Przewalski's | Przewalski's wild horse | Takhi horse
-- Palomino — Palomino horse | Palomino pony
+- Palomino — Palomino horse | Palomino pony | Australian Palomino
 
 ### Tier 3: known to fans (49)
 
@@ -93,8 +93,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Missouri Fox Trotter — Fox Trotter | Missouri Fox Trotter horse | Fox Trotter horse
 - Chincoteague Pony — Assateague horse | Assateague pony | Chincoteague | Chincoteague horse
 - Pony of the Americas — POA | Pony of the Americas horse
-- Australian Stock Horse — Stock horse | Australian Stock
-- Waler — Australian Waler | Waler horse | Australian Waler horse
+- Australian Stock Horse — Stock horse | Australian Stock | Aussie stock horse
+- Waler — Australian Waler | Waler horse | Australian Waler horse | New South Wales Waler | NSW Waler
 - Orlov Trotter — Orloff | Orlov | Orloff Trotter | Orlov Trotter horse | Orloff horse | Orlov horse | Orloff Trotter horse
 - Don — Russian Don | Don horse | Russian Don horse
 - Caspian — Caspian pony | Caspian horse
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pinto — Pinto horse | Pinto pony
 - Trotter — Trotting horse | Trotter horse
 
-### Tier 4: obscure (94)
+### Tier 4: obscure (95)
 
 - Mountain and Moorland Pony — Mountain and Moorland | Native pony | M&M pony | Moorland pony | Mountain pony | Mountain and Moorland horse
 - Welsh Pony of Cob Type — Welsh Section C | Section C | Welsh Pony of Cob Type horse | Welsh C | Welsh C horse
@@ -200,8 +200,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heck Horse
 - Iberian Horse — Iberian
 - American Shetland Pony — American Shetland | American Shetland horse
+- Pacer — Pacing horse | Harness pacer
 
-### Tier 5: expert (175)
+### Tier 5: expert (176)
 
 - Dutch Draught — Dutch Draft | Dutch Draught horse | Dutch Draft horse
 - Rhinelander — Rhinelander horse
@@ -378,6 +379,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arab-Barb — Arabe-Barbe | Arab-Barb horse | Arabe-Barbe horse
 - Marajoara — Marajoara horse
 - Mangalarga Paulista — Mangalarga Paulista horse
+- Australian Saddle Pony
 
 ### Tier 6: rare jackpots (3)
 
@@ -385,7 +387,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nisaean Horse — Nisean horse | Nesaean horse | Nisaean
 - Narragansett Pacer — Narragansett Pacer horse | Narragansett | Narragansett horse
 
-## Refused on purpose (24)
+## Refused on purpose (25)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -402,9 +404,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Purebred | Pedigree | Crossbreed | Crossbred | Mixed breed | Grade horse — "That describes a horse's breeding, not its breed. Name one."
 - Steed | Charger | Mount | Nag | Gee-gee | Dobbin | Equine | Equus — "Just another word for a horse. Which breed?"
 - Feral pony | Wild pony — "Many breeds of pony run wild or half-wild. Name the breed."
-- Black Beauty | Joey | Boxer | Spirit | Maximus | Bullseye | Black Stallion | Flicka | Epona | Roach | Binky | Silver | Hidalgo | Artax | Bill the Pony | Mr Ed | Champion the Wonder Horse — "A horse from a story, not a breed."
+- Black Beauty | Joey | Boxer | Spirit | Maximus | Bullseye | Black Stallion | Flicka | Epona | Roach | Binky | Silver | Hidalgo | Artax | Bill the Pony | Mr Ed | Champion the Wonder Horse | The Silver Brumby | Thowra — "A horse from a story, not a breed."
 - Mearas | Shadowfax | Felarof — "Horses of Middle-earth, not of this world."
-- Red Rum | Secretariat | Seabiscuit | Frankel | Arkle | Desert Orchid | Phar Lap | Shergar | Bucephalus | Marengo | Copenhagen | Kauto Star | Sea the Stars | Winx | Black Caviar | Man o' War | Trigger | Comanche | Sergeant Reckless | Incitatus | Byerley Turk | Darley Arabian | Godolphin Arabian | Eclipse | Sampson | Sandy — "A famous horse, not a breed."
+- Red Rum | Secretariat | Seabiscuit | Frankel | Arkle | Desert Orchid | Phar Lap | Shergar | Bucephalus | Marengo | Copenhagen | Kauto Star | Sea the Stars | Winx | Black Caviar | Man o' War | Trigger | Comanche | Sergeant Reckless | Incitatus | Byerley Turk | Darley Arabian | Godolphin Arabian | Eclipse | Sampson | Sandy | Makybe Diva | Carbine | Kingston Town | Might and Power | Sunline | Northerly | Bernborough | Tulloch | Gunsynd | Takeover Target | Nature Strip | Verry Elleegant | Octagonal | Lonhro | Saintly | Subzero | Vintage Crop | Think Big | Rain Lover | Prince of Penzance | Paleface Adios | Cardigan Bay | Hondo Grattan — "A famous horse, not a breed."
 - Pegasus | Unicorn | Sleipnir | Centaur | Kelpie | Hippogriff | Alicorn | Hippocampus | Nightmare | Kirin | Qilin — "A creature of myth, not a breed."
 - My Little Pony | Twilight Sparkle | Rainbow Dash | Pinkie Pie | Applejack | Fluttershy — "A toy and a cartoon, not a breed."
 - Trojan Horse | Wooden horse — "A wooden horse full of Greek soldiers, not a breed."
@@ -413,3 +415,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hippopotamus | Hippo | River horse — "Its name means 'river horse' in Greek, but it's no horse."
 - Eohippus | Dawn horse | Hyracotherium | Mesohippus | Merychippus | Pliohippus | Hipparion — "An early relative of the horse, extinct for millions of years, not a breed."
 - Ponyta | Galarian Ponyta | Rapidash | Mudbray | Mudsdale | Blitzle | Zebstrika | Keldeo | Glastrier | Spectrier — "A Pokémon, not a breed of this world."
+- The Man from Snowy River — "A rider from Banjo Paterson's poem, not a breed."

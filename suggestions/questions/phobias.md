@@ -6,15 +6,15 @@ Rules: Any named phobia, by its -phobia name. Phobias coined as jokes don't coun
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (393 answers)
+## Accepted now (394 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Arachnophobia — Araknophobia | Spider phobia
+- Arachnophobia — Araknophobia | Spider phobia | Huntsman phobia
 - Claustrophobia — Closterphobia | Clostrofobia
-- Agoraphobia — Agrophobia | Agorophobia
+- Agoraphobia — Agrophobia | Agorophobia | Agarophobia
 - Acrophobia — Altophobia | Hypsiphobia | Hypsophobia | Aeroacrophobia
 
 ### Tier 2: common (21)
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Atychiphobia
 - Ergophobia — Workplace phobia
 - Anthropophobia
-- Autophobia — Monophobia | Isolophobia
+- Autophobia — Monophobia | Isolophobia | Eremophobia
 - Catoptrophobia — Eisoptrophobia
 - Spectrophobia
 - Samhainophobia
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Haphephobia — Aphenphosmphobia | Haptephobia | Chiraptophobia | Aphephobia
 - Cherophobia
 - Gerontophobia
-- Nosophobia — Nosemaphobia
+- Nosophobia — Nosemaphobia | Pathophobia
 - Chemophobia
 - Sinophobia
 - Francophobia — Gallophobia
@@ -178,7 +178,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Radiophobia
 - Ochlophobia — Enochlophobia | Demophobia
 - Arithmophobia — Numerophobia
-- Algophobia — Agliophobia
+- Algophobia — Agliophobia | Odynophobia
 - Osmophobia — Olfactophobia
 - Oikophobia — Domatophobia | Ecophobia | Oecophobia
 - Dysmorphophobia
@@ -223,7 +223,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Autodysomophobia
 - Automysophobia
 - Ankylophobia
-- Bacteriophobia — Bacillophobia
+- Bacteriophobia — Bacillophobia | Microbiophobia
 - Verminophobia
 - Microphobia
 - Ophthalmophobia
@@ -416,12 +416,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Photoaugliaphobia
 - Syngenesophobia
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Siderodromophobia
 - Hellenologophobia
+- Dishabiliophobia
 
-## Refused on purpose (12)
+## Refused on purpose (13)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -436,4 +437,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Luposlipaphobia — "A Far Side joke about wolves, socks and a freshly waxed floor."
 - Counterphobia — "Seeking out the thing that frightens you: the opposite of a phobia."
 - Vertigo — "A spinning sensation, not a fear. The fear of heights has another name."
-- Hypochondria | Social anxiety | Paruresis | Shy bladder | Anxiety | Stage fright | Panic attack | PTSD | OCD — "A real anxiety, but not one with a -phobia name."
+- Hypochondria | Social anxiety | Paruresis | Shy bladder | Anxiety | Stage fright | Panic attack | PTSD | OCD | Panic | Panic disorder — "A real anxiety, but not one with a -phobia name."
+- Dropbearaphobia | Drop bear phobia — "Drop bears are a story Australians tell tourists. The fear is a joke too, so the deep won't have it."

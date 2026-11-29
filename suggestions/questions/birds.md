@@ -6,7 +6,7 @@ Rules: Any kind of bird, wild or tame, by its everyday name or its species. Bird
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (630 answers)
+## Accepted now (631 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parrot — Parrots | Polly
 - Pigeon — Pigeons | Dove | Doves | Rock dove | Rock pigeon | Turtle dove | Wood pigeon
 - Owl — Owls | Barn owl | Snowy owl | Tawny owl | Hoot owl | Ullu | Strigiformes | Strigidae | Strigid | Western Barn Owl | American Barn Owl | Common Barn Owl | Tyto | White owl | Australian barn owl | Tyto alba | Tytonidae | Tytonid | Brown Owl | Strix aluco | Arctic Owl | Bubo scandiacus | Nyctea scandiaca | Snowy | Snow owl | Great Horned Owl | Tiger Owl | Horned owl | Bubo virginianus
-- Penguin — Penguins | Emperor penguin | Little penguin | Fairy penguin | King penguin | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen | Emperor | Aptenodytes forsteri | King | Aptenodytes patagonicus | Little Blue Penguin | Blue Penguin | Korora | Little blue | Eudyptula | Phillip Island penguin
+- Penguin — Penguins | Emperor penguin | Little penguin | Fairy penguin | King penguin | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen | Penguin chick | Baby penguin | Manchot | Emperor | Aptenodytes forsteri | King | Aptenodytes patagonicus | Little Blue Penguin | Blue Penguin | Korora | Little blue | Eudyptula | Phillip Island penguin
 
 ### Tier 2: common (23)
 
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kookaburra — Laughing kookaburra | Kookaburras
 - Cockatoo — Sulphur-crested cockatoo | Galah | Corella | Cocky
 - Budgie — Budgerigar | Budgies
-- Emu — Emus | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo
+- Emu — Emus | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Emu chick | Baby emu
 - Ostrich — Ostriches | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich
 - Flamingo — Flamingos | Flamingoes
 - Hummingbird — Hummingbirds
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Woodpecker — Woodpeckers
 - Turkey — Turkeys
 - Goose — Geese | Gander | Gosling
-- Kiwi — Kiwis | Kiwi bird | Apteryx | Keewee | Kiwee
+- Kiwi — Kiwis | Kiwi bird | Apteryx | Keewee | Kiwee | Kiwi chick | Baby kiwi
 - Pelican — Pelicans
 - Lorikeet — Rainbow lorikeet | Lorikeets
 - Starling — Starlings
@@ -230,13 +230,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Magellanic Penguin — Magellanic
 - Yellow-eyed Penguin — Yellow-eyed | Hoiho | Megadyptes
 - Elephant Bird — Aepyornis | Aepyornis maximus | Vorompatra | Apyornis
-- Steamer Duck — Tachyeres | Flightless duck
+- Steamer Duck — Tachyeres | Flightless duck | Flightless steamer duck
 - Flightless Cormorant — Galápagos Cormorant | Phalacrocorax harrisi | Nannopterum harrisi
 - Kagu — Cagou | Rhynochetos jubatus
 - Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
 - Ratite — Ratites
 
-### Tier 5: expert (415)
+### Tier 5: expert (416)
 
 - Bee hummingbird
 - Passenger pigeon
@@ -604,7 +604,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo Island Emu
 - Tasmanian Emu
 - Atitlán Grebe — Giant Pied-billed Grebe
-- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis
+- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis | Flightless ibis
 - White-flippered Penguin — White-flippered little penguin
 - Brush-tailed Penguin — Brush-tailed penguins | Pygoscelis
 - Banded Penguin — Banded penguins | Spheniscus
@@ -653,6 +653,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Domestic Turkey — Broad Breasted White | Farm turkey
 - Stephens Island Wren — Lyall's Wren
 - Inaccessible Island Rail — Inaccessible rail | Flightless rail
+- New Caledonian Rail — New Caledonian wood rail
 
 ### Tier 6: rare jackpots (1)
 

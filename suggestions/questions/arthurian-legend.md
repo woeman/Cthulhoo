@@ -6,7 +6,7 @@ Rules: Anyone from the legends of King Arthur, from the Welsh tales and Geoffrey
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (259 answers)
+## Accepted now (261 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lancelot — Launcelot | Lancelot du Lac | Lancelot of the Lake | Lancelot du Lake | Sir Lancelot the Brave | Sir Lancelot | Launcelot du Lake | Sir Launcelot | Sir Lancelot du Lac | Sir Lancelot of the Lake | Sir Lancelot du Lake | Sir Launcelot du Lake
 - Guinevere — Gwenhwyfar | Guenevere | Guinever | Guanhumara | Ginevra | Gwen | Guenievre | Wenneuereia | Queen Guinevere
 - Morgan le Fay — Morgana | Morgan | Morgaine | Morgain | Morgen | Morgan la Fée | Morgana le Fay | Queen Morgan le Fay | Fata Morgana | Morgana Pendragon | Lady Morgana
-- Galahad — Galaad | Sir Galahad the Pure | Sir Galahad | Sir Galaad
+- Galahad — Galaad | Sir Galahad the Pure | Sir Galahad | Sir Galaad | Lancelot's son | Son of Lancelot
 - Gawain — Gawaine | Gwalchmai | Gauvain | Walwen | Gawan | Walwanus | Sir Gawain | Gwaine | Sir Gawaine | Sir Gwalchmai | Sir Gauvain | Sir Walwen | Sir Gawan | Sir Walwanus | Sir Gwaine
 - Mordred — Modred | Medrawd | Medraut | Modredus | Sir Mordred | Mordred Pendragon | Sir Modred | Sir Medrawd | Sir Medraut | Sir Modredus | Sir Mordred Pendragon
 - Percival — Perceval | Parsifal | Parzival | Peredur | Percivale | Perlesvaus | Sir Percival | Percivale de Galis | Perceval le Gallois | Perceval of Wales | Percival of Wales | Sir Perceval | Sir Parsifal | Sir Parzival | Sir Peredur | Sir Percivale | Sir Perlesvaus | Sir Percivale de Galis | Sir Perceval le Gallois | Sir Perceval of Wales | Sir Percival of Wales
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bors — Bors de Ganis | Bohort | Sir Bors | Bos | Sir Bors de Ganis | Sir Bohort | Sir Bos
 - Pellinore — Pellinor | Sir Pellinore | King Pellinore | Sir Pellinor
 - Igraine — Ygraine | Igerna | Ygerna | Eigr | Igrayne | Queen Igraine
-- Morgause — Morgawse | Margawse | Queen Morgause | Bellicent
+- Morgause — Morgawse | Margawse | Queen Morgause | Bellicent | Anna
 - Black Knight
 - Elaine of Corbenic — Elaine of Carbonek | Lady Elaine of Corbenic | Dame Elaine of Corbenic
 - Lot — Lot of Orkney | Loth | King Lot
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lynette — Linet | Lynet | Lynnette | Lady Lynette | Dame Lynette
 - Vortigern — Gwrtheyrn | King Vortigern
 - Questing Beast — Beast Glatisant | Glatisant
-- Gorlois
+- Gorlois — Duke of Cornwall | Duke Gorlois | Gorlois of Cornwall
 - Sir Robin — Brave Sir Robin | Robin | Sir Robin the Not-Quite-So-Brave-as-Sir-Lancelot
 - Knights Who Say Ni — Knights of Ni | Knight Who Says Ni | Head Knight of Ni
 - Dagonet — Sir Dagonet
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brother Maynard — Maynard
 - Lanval — Launfal | Sir Lanval | Sir Launfal
 
-### Tier 5: expert (150)
+### Tier 5: expert (152)
 
 - Cador — King Cador
 - Hoel — King Hoel
@@ -280,6 +280,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Historian — Famous Historian
 - King of Swamp Castle — Swamp Castle King
 - Not Dead Fred
+- Clarissant
+- Elaine of Benwick — Elaine of Benoic | Queen Elaine
 
 ### Tier 6: rare jackpots (3)
 
@@ -287,7 +289,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amr — Anir | Amhar
 - Feirefiz — Feirefis | Sir Feirefiz | Sir Feirefis
 
-## Refused on purpose (13)
+## Refused on purpose (14)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -304,3 +306,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Dumbledore — "Harry Potter's headmaster, though he owes Merlin a debt."
 - King Lear | Lear | Leir | Brutus of Troy | Cymbeline | Cordelia | Bladud | Locrinus | Sabrina | Gorboduc — "From Geoffrey of Monmouth's history, but long before Arthur."
 - Knights of the Round Table | Round Table Knights — "Which knight? Name one."
+- Le Morte d'Arthur | Morte d'Arthur | The Mists of Avalon | Idylls of the King | Spamalot — "A telling of the legends, not a character in them."

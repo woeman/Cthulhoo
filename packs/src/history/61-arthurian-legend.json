@@ -38,6 +38,12 @@
       "Artoria Pendragon"
      ],
      "line": "Arthur as a girl, from an anime game. The legend has survived worse. Counted."
+    },
+    {
+     "said": [
+      "The Once and Future King"
+     ],
+     "line": "His epitaph, and T. H. White's title, but it can only be him. Counted."
     }
    ]
   },
@@ -127,10 +133,21 @@
     "Galaad",
     "Sir Galahad the Pure",
     "Sir Galahad",
-    "Sir Galaad"
+    "Sir Galaad",
+    "Lancelot's son",
+    "Son of Lancelot"
    ],
    "tier": 1,
-   "lore": "So pure he could sit safely in the Siege Perilous, the seat at the Round Table that destroyed anyone else."
+   "lore": "So pure he could sit safely in the Siege Perilous, the seat at the Round Table that destroyed anyone else.",
+   "lenient": [
+    {
+     "said": [
+      "Lancelot's son",
+      "Son of Lancelot"
+     ],
+     "line": "A description, not a name, but only one knight fits it. Counted."
+    }
+   ]
   },
   {
    "answer": "Gawain",
@@ -409,7 +426,8 @@
     "Morgawse",
     "Margawse",
     "Queen Morgause",
-    "Bellicent"
+    "Bellicent",
+    "Anna"
    ],
    "tier": 3
   },
@@ -589,6 +607,11 @@
   },
   {
    "answer": "Gorlois",
+   "aliases": [
+    "Duke of Cornwall",
+    "Duke Gorlois",
+    "Gorlois of Cornwall"
+   ],
    "tier": 3,
    "lore": "Duke of Cornwall. Merlin disguised Uther as him for one night, and Arthur was the result."
   },
@@ -2049,6 +2072,20 @@
    "tier": 5
   },
   {
+   "answer": "Clarissant",
+   "tier": 5,
+   "lore": "Gawain's sister, in Chrétien's Perceval."
+  },
+  {
+   "answer": "Elaine of Benwick",
+   "aliases": [
+    "Elaine of Benoic",
+    "Queen Elaine"
+   ],
+   "tier": 5,
+   "lore": "Lancelot's mother, the queen of Benwick."
+  },
+  {
    "answer": "Cabal",
    "aliases": [
     "Cafall",
@@ -2212,6 +2249,16 @@
     "Round Table Knights"
    ],
    "reason": "Which knight? Name one."
+  },
+  {
+   "answer": "Le Morte d'Arthur",
+   "aliases": [
+    "Morte d'Arthur",
+    "The Mists of Avalon",
+    "Idylls of the King",
+    "Spamalot"
+   ],
+   "reason": "A telling of the legends, not a character in them."
   }
  ],
  "section": "World"

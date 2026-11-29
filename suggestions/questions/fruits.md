@@ -6,7 +6,7 @@ Rules: Any fruit you can eat, including vegetables that are botanically fruit, l
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (308 answers)
+## Accepted now (309 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Banana — Bananas | Cavendish | Cavendish banana | Lady finger banana | Red banana | Gros Michel | Nana | Lady finger | Sugar banana
 - Orange — Navel orange | Valencia orange | Jaffa orange | Jaffa | Sweet orange | Cara Cara orange | Navel | Valencia | Cara Cara | Orinj
 - Strawberry — Strawb | Strawbs | Strawbies
-- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape
+- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape | Native grape
 - Pear — Pears | Conference pear | Conference | Williams pear | Bartlett | Bartlett pear | Comice | Comice pear | Bosc | Bosc pear | Anjou | Anjou pear | Concorde pear | Packham pear | Packham | Beurre Bosc | Corella pear | Corella
 - Mango — Bowen mango | Kensington Pride | Kensington Pride mango | R2E2 | R2E2 mango | Honey Gold | Honey Gold mango | Calypso mango | Calypso
 - Pineapple
@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kakadu plum — Gubinge | Billygoat plum
 - American pawpaw — Asimina | Indiana banana | Hoosier banana | Prairie banana
 
-### Tier 5: expert (159)
+### Tier 5: expert (160)
 
 - Salak — Snake fruit
 - Acerola — Barbados cherry | West Indian cherry
@@ -291,7 +291,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Illawarra plum — Plum pine
 - Burdekin plum
 - Midyim — Midyim berry | Midgen berry | Midjim berry
-- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat
+- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat | Wild lime
 - Blood lime — Australian blood lime | Red centre lime
 - Sunrise lime — Australian sunrise lime
 - Dooja — Round lime | Gympie lime | Australian round lime
@@ -330,23 +330,29 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruby saltbush
 - Doum palm fruit — Doum | Doum palm | Doum fruit | Gingerbread palm
 - Jelly palm fruit — Jelly palm | Pindo | Pindo palm | Pindo palm fruit | Butia
+- Breadnut
 
 ### Tier 6: rare jackpots (2)
 
 - Pequi
 - Ice cream bean — Inga
 
-## Refused on purpose (10)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Fruit | Berry | Berries | Citrus | Stone fruit | Tropical fruit | Citrus fruit | Dried fruit | Soft fruit | Exotic fruit — "Which one?"
 - Carrot | Potato | Onion | Turnip | Parsnip | Beetroot | Radish | Sweet potato | Yam | Swede | Ginger | Cassava | Celeriac | Garlic — "A root. Delicious, but a root."
 - Mushroom — "A fungus. Its fruiting body does not count, however much it sounds like it should."
-- Sweetcorn | Corn | Maize | Rice | Wheat — "A grain. The deep has to draw the line somewhere."
+- Sweetcorn | Corn | Maize | Rice | Wheat | Cereal — "A grain. The deep has to draw the line somewhere."
 - Peanut | Pea | Peas | Bean | Lentil | Chickpea | Green beans | Green bean | String beans — "A legume. The deep has to draw the line somewhere."
 - Almond | Walnut | Hazelnut | Cashew | Pistachio | Chestnut | Pecan | Brazil nut | Macadamia | Nut | Pine nut | Acorn | Bunya nut | Bunya | Bunya nuts | Sunflower seeds | Sunflower seed | Seeds | Macadamia nut | Candlenut | Wattleseed | Betel nut — "A nut, as far as the kitchen is concerned."
-- Jam | Marmalade | Fruit salad | Smoothie | Juice | Fruit cake | Tinned fruit | Two fruits | Fruit cup | Fruit leather — "Made of fruit, but not a fruit."
+- Jam | Marmalade | Fruit salad | Smoothie | Juice | Fruit cake | Tinned fruit | Two fruits | Fruit cup | Fruit leather | Apple pie | Apple crumble | Banana bread | Banana split | Orange juice | Apple juice | Fruit juice | Fruit punch — "Made of fruit, but not a fruit."
 - Forbidden fruit — "A figure of speech. Which fruit?"
 - Lettuce | Broccoli | Cabbage | Spinach | Celery | Cauliflower | Kale | Asparagus | Leek | Brussels sprout | Artichoke — "A vegetable that isn't a fruit, even to a botanist."
 - Elderflower — "The flower. Wait a few months for its berries."
+- Big Apple — "New York, not a fruit."
+- Passion pop — "A sweet fizzy wine. The passionfruit it's named after would have counted."
+- Bush tucker | Bush food — "Bush food in general. Name one of its fruits."
+- Lemon myrtle | Warrigal greens | Bay leaf | Mint | Parsley | Coriander | Rosemary | Thyme — "A leaf, eaten as a herb or a green. Not a fruit."
+- Froot Loops | Fruit Loops | Froot Loop — "A breakfast cereal. The fruit is mostly in the name."

@@ -135,7 +135,9 @@
     "Patella bone",
     "Knee bone",
     "Kneepan",
-    "Patellae"
+    "Patellae",
+    "Pattela",
+    "Patela"
    ],
    "tier": 2
   },
@@ -197,7 +199,8 @@
     "Ossa coxae",
     "Pelvic bones",
     "Hip bones",
-    "Innominate"
+    "Innominate",
+    "Hip girdle"
    ],
    "tier": 2
   },
@@ -298,10 +301,21 @@
     "Coxix",
     "Coccyks",
     "Cocksix",
-    "Koksix"
+    "Koksix",
+    "Butt bone",
+    "Bum bone"
    ],
    "tier": 2,
-   "lore": "Named from the Greek for 'cuckoo', because it looks like a cuckoo's beak."
+   "lore": "Named from the Greek for 'cuckoo', because it looks like a cuckoo's beak.",
+   "lenient": [
+    {
+     "said": [
+      "Butt bone",
+      "Bum bone"
+     ],
+     "line": "The tailbone, by its least dignified name. Counted."
+    }
+   ]
   },
   {
    "answer": "Scapula",
@@ -958,7 +972,9 @@
     "Spinal disc",
     "Intervertebral disc",
     "Slipped disc",
-    "Adam's apple"
+    "Adam's apple",
+    "Costal cartilage",
+    "Rib cartilage"
    ],
    "reason": "Cartilage, not bone."
   },
@@ -1106,7 +1122,10 @@
    "aliases": [
     "Head of the femur",
     "Greater trochanter",
-    "Trochanter"
+    "Trochanter",
+    "Neck of femur",
+    "Femoral neck",
+    "Neck of the femur"
    ],
    "reason": "Part of the femur, not a separate bone."
   },
@@ -1142,7 +1161,46 @@
   },
   {
    "answer": "Baculum",
+   "aliases": [
+    "Penile bone"
+   ],
    "reason": "Most mammals have one. Humans do not."
+  },
+  {
+   "answer": "Coracoid process",
+   "aliases": [
+    "Coracoid"
+   ],
+   "reason": "A hook of the shoulder blade, not a bone of its own."
+  },
+  {
+   "answer": "Acetabulum",
+   "aliases": [
+    "Hip socket"
+   ],
+   "reason": "The hip socket, a cup formed where three bones of the hip fuse. Name one of them."
+  },
+  {
+   "answer": "Humeral head",
+   "aliases": [
+    "Head of humerus",
+    "Head of the humerus",
+    "Radial head",
+    "Tibial plateau",
+    "Glenoid fossa",
+    "Glenoid cavity",
+    "Styloid process",
+    "Dens",
+    "Odontoid process"
+   ],
+   "reason": "Part of a bone, not a separate bone. The whole bone would have counted."
+  },
+  {
+   "answer": "Eardrum",
+   "aliases": [
+    "Tympanic membrane"
+   ],
+   "reason": "A thin membrane, not a bone. The three tiny bones just behind it would have counted."
   }
  ],
  "section": "Skeleton",

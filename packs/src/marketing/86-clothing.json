@@ -158,6 +158,7 @@
     "Mocassins",
     "Mocs",
     "Moccasin shoes",
+    "Moccasin slippers",
     "Ballet flats",
     "Ballet pumps",
     "Ballerinas",
@@ -325,6 +326,7 @@
     "Military beret",
     "Beray",
     "Baray",
+    "Maroon beret",
     "Mariachi hat",
     "Sombrero hat",
     "Mexican hat",
@@ -337,6 +339,9 @@
     "Terry towelling hat",
     "Towelling hat",
     "Bob hat",
+    "Surf hat",
+    "Surf bucket hat",
+    "School hat",
     "Ivy cap",
     "Cloth cap",
     "Driving cap",
@@ -393,6 +398,8 @@
     "Hair bonnet",
     "Sleep bonnet",
     "Easter hat",
+    "Silk bonnet",
+    "Christening bonnet",
     "Chef's hat",
     "Toque blanche",
     "Chef hat",
@@ -403,6 +410,12 @@
     "Chef's toque",
     "Fascinator hat",
     "Hatinator",
+    "Melbourne Cup hat",
+    "Racing hat",
+    "Race day hat",
+    "Races hat",
+    "Spring racing hat",
+    "Kentucky Derby hat",
     "Beach hat",
     "Garden hat",
     "Crown hat",
@@ -410,6 +423,7 @@
     "Queen's crown",
     "Royal crown",
     "Imperial crown",
+    "Bridal crown",
     "Kipa",
     "Kippa",
     "Yamaka",
@@ -451,6 +465,7 @@
     "Wide brim hat",
     "Broad brim",
     "Broad brim hat",
+    "Floppy",
     "Akubra hat",
     "Akoobra",
     "Crocodile Dundee hat",
@@ -459,6 +474,8 @@
     "Stockman hat",
     "Drover's hat",
     "Digger hat",
+    "Slouch",
+    "Army slouch hat",
     "Legionnaire cap",
     "Legionnaires hat",
     "Legionnaires cap",
@@ -532,7 +549,8 @@
     "Steel-capped boots",
     "Ugg",
     "Ugh boots",
-    "Sheepskin boots"
+    "Sheepskin boots",
+    "Ugg slippers"
    ],
    "tier": 2
   },
@@ -626,7 +644,9 @@
     "Bini",
     "Beeny",
     "Touque",
-    "Fisherman beanie"
+    "Fisherman beanie",
+    "Docker hat",
+    "Docker beanie"
    ],
    "tier": 2
   },
@@ -682,7 +702,11 @@
     "Helm",
     "Stackhat",
     "Cricket helmet",
-    "Welding helmet"
+    "Welding helmet",
+    "Motorbike helmet",
+    "Gladiator helmet",
+    "Riding hat",
+    "Scooter helmet"
    ],
    "tier": 3
   },
@@ -1434,7 +1458,9 @@
     "Mortarboard hat",
     "Trencher hat",
     "Academic cap",
-    "Cap and gown"
+    "Cap and gown",
+    "Grad cap",
+    "Graduation hat"
    ]
   },
   {
@@ -1752,7 +1778,10 @@
    "answer": "Pillbox hat",
    "tier": 4,
    "aliases": [
-    "Pillbox"
+    "Pillbox",
+    "Bellhop hat",
+    "Bellboy hat",
+    "Bellhop cap"
    ]
   },
   {
@@ -1765,7 +1794,9 @@
     "Outback hat",
     "Bushman's hat",
     "Giggle hat",
-    "Booney hat"
+    "Booney hat",
+    "Jungle hat",
+    "Explorer hat"
    ]
   },
   {
@@ -2036,7 +2067,10 @@
     "Paper crown hat",
     "Newspaper hat",
     "Christmas cracker hat",
-    "Bon bon hat"
+    "Bon bon hat",
+    "Burger King crown",
+    "Paper boat hat",
+    "Origami hat"
    ]
   },
   {
@@ -2105,7 +2139,8 @@
     "Laurel crown hat",
     "Wreath",
     "Olive wreath",
-    "Laurels"
+    "Laurels",
+    "Chaplet"
    ]
   },
   {
@@ -2319,7 +2354,8 @@
    "tier": 5,
    "aliases": [
     "Baggy green",
-    "Baggy green cap"
+    "Baggy green cap",
+    "Test cap"
    ]
   },
   {
@@ -2581,7 +2617,8 @@
    "aliases": [
     "Bobby helmet",
     "Police helmet",
-    "British police helmet"
+    "British police helmet",
+    "Bobby's helmet"
    ]
   },
   {
@@ -2949,6 +2986,27 @@
    "tier": 5
   },
   {
+   "answer": "Smoking cap",
+   "tier": 5,
+   "aliases": [
+    "Smoking hat"
+   ]
+  },
+  {
+   "answer": "Terai hat",
+   "tier": 5,
+   "aliases": [
+    "Terai"
+   ]
+  },
+  {
+   "answer": "Porcupine roach",
+   "tier": 5,
+   "aliases": [
+    "Roach headdress"
+   ]
+  },
+  {
    "answer": "Merry Widow hat",
    "tier": 5
   },
@@ -2968,6 +3026,13 @@
     "Collapsible top hat",
     "Gibus hat",
     "Chapeau claque hat"
+   ]
+  },
+  {
+   "answer": "Cappello romano",
+   "tier": 5,
+   "aliases": [
+    "Saturno"
    ]
   },
   {
@@ -3146,7 +3211,9 @@
    "tier": 4,
    "aliases": [
     "Top-Siders",
-    "Boaters"
+    "Boaters",
+    "Docksiders",
+    "Docksides"
    ]
   },
   {
@@ -3801,6 +3868,16 @@
   {
    "answer": "Slouch boots",
    "tier": 5
+  },
+  {
+   "answer": "Dad shoes",
+   "tier": 5,
+   "aliases": [
+    "Dad trainers",
+    "Dad sneakers",
+    "Chunky trainers",
+    "Chunky sneakers"
+   ]
   },
   {
    "answer": "Horsebit loafers",

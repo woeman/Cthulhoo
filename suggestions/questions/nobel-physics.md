@@ -14,12 +14,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Marie Curie — Marie Skłodowska-Curie | Maria Skłodowska-Curie | Maria Skłodowska | Madame Curie | Mme Curie | Curie
 - Max Planck — Planck
-- Albert Einstein — Einstein
+- Albert Einstein — Einstein | E=mc2 | Theory of relativity | Relativity
 - Niels Bohr — Bohr
 - Werner Heisenberg — Heisenberg
 - Erwin Schrödinger — Schrödinger | Schroedinger
 - Richard Feynman — Feynman | Dick Feynman
-- Peter Higgs — Higgs
+- Peter Higgs — Higgs | Higgs boson | Higgs particle
 
 ### Tier 2: common (21)
 
@@ -258,7 +258,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gustaf Dalén — Dalén | Nils Gustaf Dalén | Gustav Dalén
 - Charles Édouard Guillaume — Guillaume | Charles Guillaume
 
-## Refused on purpose (49)
+## Refused on purpose (55)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -309,5 +309,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Edward Witten | Witten — "Won the Fields Medal, the mathematicians' prize, but never a Nobel."
 - Leo Szilard | Szilard — "Conceived the nuclear chain reaction, but never won a Nobel."
 - Edward Morley | Morley — "His partner in the famous 1887 light experiment won alone, in 1907."
-- Hermann von Helmholtz | Helmholtz | Gustav Kirchhoff | Kirchhoff | James Joule | Joule | Georg Ohm | Ohm | André-Marie Ampère | Ampère | Alessandro Volta | Volta | Carl Friedrich Gauss | Gauss | Pierre-Simon Laplace | Laplace | Leonhard Euler — "Died before the first prize was given, in 1901."
+- Hermann von Helmholtz | Helmholtz | Gustav Kirchhoff | Kirchhoff | James Joule | Joule | Georg Ohm | Ohm | André-Marie Ampère | Ampère | Alessandro Volta | Volta | Carl Friedrich Gauss | Gauss | Pierre-Simon Laplace | Laplace | Leonhard Euler | Charles Darwin | Darwin — "Died before the first prize was given, in 1901."
 - Ettore Majorana | Majorana — "Vanished without trace in 1938, never a laureate."
+- Howard Florey | Florey | Macfarlane Burnet | Frank Macfarlane Burnet | Burnet | John Eccles | Eccles | Peter Doherty | Doherty | Barry Marshall | Robin Warren | Elizabeth Blackburn | Blackburn — "An Australian Nobel winner, but for medicine, not physics."
+- John Cornforth | Cornforth — "An Australian Nobel winner, but for chemistry, in 1975."
+- Mark Oliphant | Oliphant — "An Australian physicist who first fused atoms in the lab and helped build radar, but never a Nobel laureate."
+- Rosalind Franklin — "Her X-ray photo showed DNA's shape, but she died four years before the 1962 medicine prize."
+- Dmitri Mendeleev | Mendeleev | Mendeleyev | Dmitri Mendeleyev — "A chemist, nominated more than once, never a laureate."
+- Bruce Banner | Doc Brown | Emmett Brown | Leonard Hofstadter | Doctor Manhattan | Dr Manhattan | Rick Sanchez | Jimmy Neutron | Professor Frink — "Fictional, however brilliant on screen."

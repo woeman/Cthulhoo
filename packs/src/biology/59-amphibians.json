@@ -176,7 +176,8 @@
     "Green tree frog",
     "Dumpy tree frog",
     "Litoria caerulea",
-    "Ranoidea caerulea"
+    "Ranoidea caerulea",
+    "Dumpy frog"
    ],
    "tier": 2
   },
@@ -1454,7 +1455,8 @@
    "aliases": [
     "Green and gold bell frog",
     "Litoria aurea",
-    "Golden bell frog"
+    "Golden bell frog",
+    "Bell frog"
    ],
    "tier": 4
   },
@@ -2435,7 +2437,9 @@
   {
    "answer": "Striped Marsh Frog",
    "aliases": [
-    "Limnodynastes peronii"
+    "Limnodynastes peronii",
+    "Brown striped frog",
+    "Brown-striped marsh frog"
    ],
    "tier": 5
   },
@@ -2444,7 +2448,8 @@
    "aliases": [
     "Southern brown tree frog",
     "Ewing's tree frog",
-    "Litoria ewingii"
+    "Litoria ewingii",
+    "Whistling tree frog"
    ],
    "tier": 5
   },
@@ -2948,6 +2953,116 @@
    "tier": 5
   },
   {
+   "answer": "Litoria",
+   "tier": 5,
+   "lore": "The big genus of Australian and New Guinean tree frogs, the green tree frog among them."
+  },
+  {
+   "answer": "Pseudophryne",
+   "tier": 5,
+   "lore": "The Australian toadlets, the corroboree frogs among them."
+  },
+  {
+   "answer": "Limnodynastes",
+   "tier": 5,
+   "lore": "The Australian marsh frogs and banjo frogs."
+  },
+  {
+   "answer": "Barking Marsh Frog",
+   "aliases": [
+    "Barking frog",
+    "Limnodynastes fletcheri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sandpaper Frog",
+   "aliases": [
+    "Lechriodus fletcheri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Blue Mountains Tree Frog",
+   "aliases": [
+    "Litoria citropa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leaf Green Tree Frog",
+   "aliases": [
+    "Litoria phyllochroa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heath Frog",
+   "aliases": [
+    "Litoria littlejohni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eastern Dwarf Tree Frog",
+   "aliases": [
+    "Dwarf tree frog",
+    "Litoria fallax"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Smooth Toadlet",
+   "aliases": [
+    "Uperoleia laevigata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Froglet",
+   "aliases": [
+    "Crinia tasmaniensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tasmanian Tree Frog",
+   "aliases": [
+    "Burrows's tree frog",
+    "Litoria burrowsae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alpine Tree Frog",
+   "aliases": [
+    "Litoria verreauxii alpina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Trilling Frog",
+   "aliases": [
+    "Neobatrachus centralis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Southern Day Frog",
+   "aliases": [
+    "Mount Glorious day frog",
+    "Taudactylus diurnus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kroombit Tinkerfrog",
+   "aliases": [
+    "Taudactylus pleione"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Mini",
    "aliases": [
     "Mini mum",
@@ -3006,7 +3121,24 @@
     "Alligator",
     "Caiman",
     "Gharial",
-    "Dinosaur"
+    "Dinosaur",
+    "Saltie",
+    "Saltwater crocodile",
+    "Saltwater croc",
+    "Freshie",
+    "Freshwater crocodile",
+    "Goanna",
+    "Blue-tongue lizard",
+    "Bluetongue",
+    "Shingleback",
+    "Eastern water dragon",
+    "Frill-necked lizard",
+    "Frilled lizard",
+    "Thorny devil",
+    "Perentie",
+    "Sea snake",
+    "Long-necked turtle",
+    "Snake-necked turtle"
    ],
    "reason": "A reptile, not an amphibian."
   },
@@ -3040,7 +3172,10 @@
     "Lungfish",
     "Walking catfish",
     "Bichir",
-    "Snakehead"
+    "Snakehead",
+    "Queensland lungfish",
+    "Australian lungfish",
+    "Neoceratodus"
    ],
    "reason": "A fish, not an amphibian, however long it spends out of water."
   },
@@ -3063,7 +3198,9 @@
    "aliases": [
     "Tawny frogmouth",
     "Penguin",
-    "Ducks"
+    "Ducks",
+    "Mopoke",
+    "Morepork"
    ],
    "reason": "A bird, not an amphibian."
   },
@@ -3071,7 +3208,18 @@
    "answer": "Crab",
    "aliases": [
     "Crayfish",
-    "Lobster"
+    "Lobster",
+    "Yabby",
+    "Yabbie",
+    "Yabbies",
+    "Redclaw",
+    "Marron",
+    "Gilgie",
+    "Koonac",
+    "Murray crayfish",
+    "Moreton Bay bug",
+    "Prawn",
+    "Shrimp"
    ],
    "reason": "A crustacean, not an amphibian, though some live both in water and on land."
   },
@@ -3149,7 +3297,8 @@
     "Keroppi",
     "Slippy Toad",
     "Gill-man",
-    "Creature from the Black Lagoon"
+    "Creature from the Black Lagoon",
+    "Princess Tiana"
    ],
    "reason": "A character, not a species. Name a real one."
   },
@@ -3187,7 +3336,10 @@
   {
    "answer": "Deep One",
    "aliases": [
-    "Deep Ones"
+    "Deep Ones",
+    "Dagon",
+    "Father Dagon",
+    "Mother Hydra"
    ],
    "reason": "A creature from H. P. Lovecraft's stories, not a real amphibian."
   },
@@ -3226,6 +3378,18 @@
     "Frog legs"
    ],
    "reason": "A dish, not an animal."
+  },
+  {
+   "answer": "Innsmouth",
+   "aliases": [
+    "The Shadow over Innsmouth",
+    "Innsmouth look"
+   ],
+   "reason": "Lovecraft's fishing town, where people take on a frog-like look as they age. Not a species."
+  },
+  {
+   "answer": "Bunyip",
+   "reason": "A creature of Aboriginal legend that haunts billabongs, not a species in any field guide."
   }
  ],
  "section": "Animals"

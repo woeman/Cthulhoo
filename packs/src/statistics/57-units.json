@@ -13,7 +13,8 @@
     "Meetre",
     "Lineal metre",
     "Linear metre",
-    "Running metre"
+    "Running metre",
+    "M"
    ],
    "tier": 1
   },
@@ -48,7 +49,8 @@
    "aliases": [
     "Miles",
     "Statute mile",
-    "Land mile"
+    "Land mile",
+    "Mi"
    ],
    "tier": 1
   },
@@ -57,7 +59,8 @@
    "aliases": [
     "Liter",
     "Leeter",
-    "Leetre"
+    "Leetre",
+    "L"
    ],
    "tier": 1
   },
@@ -65,7 +68,8 @@
    "answer": "Second",
    "aliases": [
     "sec",
-    "secs"
+    "secs",
+    "S"
    ],
    "tier": 1
   },
@@ -153,7 +157,8 @@
    "answer": "Hour",
    "aliases": [
     "hr",
-    "hrs"
+    "hrs",
+    "H"
    ],
    "tier": 2
   },
@@ -173,7 +178,11 @@
     "Degrees Celsius",
     "Degree centigrade",
     "Degrees centigrade",
-    "Centigrad"
+    "Centigrad",
+    "C",
+    "Degree C",
+    "Degrees C",
+    "Deg C"
    ],
    "tier": 2
   },
@@ -184,7 +193,11 @@
     "Degrees Fahrenheit",
     "Farenheight",
     "Farenhite",
-    "Farenhight"
+    "Farenhight",
+    "F",
+    "Degree F",
+    "Degrees F",
+    "Deg F"
    ],
    "tier": 2
   },
@@ -208,7 +221,8 @@
    "answer": "Millilitre",
    "aliases": [
     "Milliliter",
-    "ml"
+    "ml",
+    "Mls"
    ],
    "tier": 2
   },
@@ -218,33 +232,40 @@
   },
   {
    "answer": "Volt",
+   "aliases": [
+    "V"
+   ],
    "tier": 2
   },
   {
    "answer": "Watt",
    "aliases": [
-    "Wat"
+    "Wat",
+    "W"
    ],
    "tier": 2
   },
   {
    "answer": "Joule",
    "aliases": [
-    "Jool"
+    "Jool",
+    "J"
    ],
    "tier": 2
   },
   {
    "answer": "Newton",
    "aliases": [
-    "Nuton"
+    "Nuton",
+    "N"
    ],
    "tier": 2
   },
   {
    "answer": "Ampere",
    "aliases": [
-    "Amp"
+    "Amp",
+    "A"
    ],
    "tier": 2
   },
@@ -436,6 +457,9 @@
   },
   {
    "answer": "Parsec",
+   "aliases": [
+    "Pc"
+   ],
    "tier": 3
   },
   {
@@ -478,7 +502,8 @@
    "answer": "Tonne",
    "aliases": [
     "Metric ton",
-    "Metric tonne"
+    "Metric tonne",
+    "T"
    ],
    "tier": 3
   },
@@ -519,7 +544,11 @@
    "aliases": [
     "Square meter",
     "m2",
-    "sq m"
+    "sq m",
+    "Metre squared",
+    "Meter squared",
+    "Metres squared",
+    "Meters squared"
    ],
    "tier": 3
   },
@@ -666,10 +695,16 @@
   },
   {
    "answer": "Lumen",
+   "aliases": [
+    "Lm"
+   ],
    "tier": 4
   },
   {
    "answer": "Lux",
+   "aliases": [
+    "Lx"
+   ],
    "tier": 4
   },
   {
@@ -690,6 +725,9 @@
   },
   {
    "answer": "Weber",
+   "aliases": [
+    "Wb"
+   ],
    "tier": 4
   },
   {
@@ -701,18 +739,30 @@
   },
   {
    "answer": "Candela",
+   "aliases": [
+    "Cd"
+   ],
    "tier": 4
   },
   {
    "answer": "Becquerel",
+   "aliases": [
+    "Bq"
+   ],
    "tier": 4
   },
   {
    "answer": "Gray",
+   "aliases": [
+    "Gy"
+   ],
    "tier": 4
   },
   {
    "answer": "Sievert",
+   "aliases": [
+    "Sv"
+   ],
    "tier": 4
   },
   {
@@ -782,7 +832,10 @@
   {
    "answer": "League",
    "aliases": [
-    "Lieue"
+    "Lieue",
+    "Nautical league",
+    "Sea league",
+    "Marine league"
    ],
    "tier": 4,
    "lore": "Jules Verne's Nautilus went 20,000 leagues under the sea. That is a distance travelled, not a depth."
@@ -1582,6 +1635,10 @@
   },
   {
    "answer": "Cable",
+   "aliases": [
+    "Cable length",
+    "Cable's length"
+   ],
    "tier": 5
   },
   {
@@ -2404,7 +2461,8 @@
   {
    "answer": "Candlepower",
    "aliases": [
-    "International candle"
+    "International candle",
+    "Candle"
    ],
    "tier": 5
   },
@@ -6567,6 +6625,33 @@
    "lore": "How paper and cloth are weighed. Office paper is 80; a good T-shirt is about 180."
   },
   {
+   "answer": "Stere",
+   "tier": 5,
+   "lore": "A cubic metre, used for stacked firewood."
+  },
+  {
+   "answer": "Kilowatt peak",
+   "aliases": [
+    "kWp"
+   ],
+   "tier": 5,
+   "lore": "A solar panel's rated output in full sun."
+  },
+  {
+   "answer": "Tinnie",
+   "aliases": [
+    "Tinny",
+    "Tinnies"
+   ],
+   "tier": 5,
+   "lore": "A 375-millilitre can of beer: the stubby, tinned.",
+   "lenient": [
+    {
+     "line": "A can, not a unit. But every Australian knows it holds 375 millilitres, which is more than most units manage. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Smoot",
    "tier": 6,
    "lore": "The height of Oliver Smoot, used by MIT students in 1958 to measure a bridge: 364.4 smoots, plus or minus an ear."
@@ -6680,7 +6765,14 @@
     "Height",
     "Density",
     "Frequency",
-    "Velocity"
+    "Velocity",
+    "Torque",
+    "Depth",
+    "Acceleration",
+    "Current",
+    "Resistance",
+    "Brightness",
+    "Loudness"
    ],
    "reason": "That's what gets measured. Name a unit that measures it."
   },
@@ -6691,7 +6783,9 @@
     "Measurement",
     "SI unit",
     "SI units",
-    "Unit of measure"
+    "Unit of measure",
+    "Unit f measurement",
+    "Units f measurement"
    ],
    "reason": "That's the category itself. Name a particular one."
   },

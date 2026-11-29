@@ -141,7 +141,10 @@
     "Spheniscidae",
     "Sphenisciformes",
     "Penguin bird",
-    "Pengwen"
+    "Pengwen",
+    "Penguin chick",
+    "Baby penguin",
+    "Manchot"
    ],
    "tier": 1
   },
@@ -395,6 +398,8 @@
     "Eemu",
     "Emue",
     "Eemoo",
+    "Emu chick",
+    "Baby emu",
     "Casuarius",
     "Cassowary bird"
    ],
@@ -798,6 +803,8 @@
     "Apteryx",
     "Keewee",
     "Kiwee",
+    "Kiwi chick",
+    "Baby kiwi",
     "Owl parrot",
     "Strigops",
     "Strigops habroptilus",
@@ -7077,7 +7084,10 @@
     "Eastern tiger snake",
     "Black tiger snake",
     "Notechis",
-    "Notechis scutatus"
+    "Notechis scutatus",
+    "Tasmanian tiger snake",
+    "Chappell Island tiger snake",
+    "Western tiger snake"
    ]
   },
   {
@@ -7552,7 +7562,9 @@
    "tier": 4,
    "aliases": [
     "Red-bellied black",
-    "Pseudechis porphyriacus"
+    "Pseudechis porphyriacus",
+    "Redbelly",
+    "Redbelly black"
    ]
   },
   {
@@ -7591,7 +7603,9 @@
     "Carpet Python snake",
     "Coastal carpet python",
     "Murray-Darling carpet python",
-    "Morelia spilota"
+    "Morelia spilota",
+    "Carpet snake",
+    "Jungle python"
    ]
   },
   {
@@ -7973,7 +7987,8 @@
    "answer": "Diamond Python",
    "tier": 5,
    "aliases": [
-    "Diamond Python snake"
+    "Diamond Python snake",
+    "Diamond snake"
    ]
   },
   {
@@ -9131,7 +9146,10 @@
   },
   {
    "answer": "Dog-faced Water Snake",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Bockadam"
+   ]
   },
   {
    "answer": "Shieldtail",
@@ -9807,6 +9825,51 @@
    "tier": 5
   },
   {
+   "answer": "Golden-crowned Snake",
+   "tier": 5,
+   "aliases": [
+    "Cacophis squamulosus"
+   ]
+  },
+  {
+   "answer": "Dwyer's Snake",
+   "tier": 5,
+   "aliases": [
+    "Dwyer's black-headed snake",
+    "Parasuta dwyeri"
+   ]
+  },
+  {
+   "answer": "Centralian Python",
+   "tier": 5,
+   "aliases": [
+    "Bredl's python",
+    "Centralian carpet python",
+    "Morelia bredli"
+   ]
+  },
+  {
+   "answer": "Arafura File Snake",
+   "tier": 5,
+   "aliases": [
+    "Acrochordus arafurae"
+   ]
+  },
+  {
+   "answer": "Little File Snake",
+   "tier": 5,
+   "aliases": [
+    "Acrochordus granulatus"
+   ]
+  },
+  {
+   "answer": "White-bellied Mangrove Snake",
+   "tier": 5,
+   "aliases": [
+    "Fordonia leucobalia"
+   ]
+  },
+  {
    "answer": "Spider-tailed Horned Viper",
    "tier": 5,
    "aliases": [
@@ -9930,7 +9993,8 @@
     "Green tree frog",
     "Dumpy tree frog",
     "Litoria caerulea",
-    "Ranoidea caerulea"
+    "Ranoidea caerulea",
+    "Dumpy frog"
    ]
   },
   {
@@ -11141,7 +11205,8 @@
    "aliases": [
     "Green and gold bell frog",
     "Litoria aurea",
-    "Golden bell frog"
+    "Golden bell frog",
+    "Bell frog"
    ]
   },
   {
@@ -12106,7 +12171,9 @@
    "answer": "Striped Marsh Frog",
    "tier": 5,
    "aliases": [
-    "Limnodynastes peronii"
+    "Limnodynastes peronii",
+    "Brown striped frog",
+    "Brown-striped marsh frog"
    ]
   },
   {
@@ -12115,7 +12182,8 @@
    "aliases": [
     "Southern brown tree frog",
     "Ewing's tree frog",
-    "Litoria ewingii"
+    "Litoria ewingii",
+    "Whistling tree frog"
    ]
   },
   {
@@ -12616,6 +12684,113 @@
    ]
   },
   {
+   "answer": "Litoria",
+   "tier": 5
+  },
+  {
+   "answer": "Pseudophryne",
+   "tier": 5
+  },
+  {
+   "answer": "Limnodynastes",
+   "tier": 5
+  },
+  {
+   "answer": "Barking Marsh Frog",
+   "tier": 5,
+   "aliases": [
+    "Barking frog",
+    "Limnodynastes fletcheri"
+   ]
+  },
+  {
+   "answer": "Sandpaper Frog",
+   "tier": 5,
+   "aliases": [
+    "Lechriodus fletcheri"
+   ]
+  },
+  {
+   "answer": "Blue Mountains Tree Frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria citropa"
+   ]
+  },
+  {
+   "answer": "Leaf Green Tree Frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria phyllochroa"
+   ]
+  },
+  {
+   "answer": "Heath Frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria littlejohni"
+   ]
+  },
+  {
+   "answer": "Eastern Dwarf Tree Frog",
+   "tier": 5,
+   "aliases": [
+    "Dwarf tree frog",
+    "Litoria fallax"
+   ]
+  },
+  {
+   "answer": "Smooth Toadlet",
+   "tier": 5,
+   "aliases": [
+    "Uperoleia laevigata"
+   ]
+  },
+  {
+   "answer": "Tasmanian Froglet",
+   "tier": 5,
+   "aliases": [
+    "Crinia tasmaniensis"
+   ]
+  },
+  {
+   "answer": "Tasmanian Tree Frog",
+   "tier": 5,
+   "aliases": [
+    "Burrows's tree frog",
+    "Litoria burrowsae"
+   ]
+  },
+  {
+   "answer": "Alpine Tree Frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria verreauxii alpina"
+   ]
+  },
+  {
+   "answer": "Trilling Frog",
+   "tier": 5,
+   "aliases": [
+    "Neobatrachus centralis"
+   ]
+  },
+  {
+   "answer": "Southern Day Frog",
+   "tier": 5,
+   "aliases": [
+    "Mount Glorious day frog",
+    "Taudactylus diurnus"
+   ]
+  },
+  {
+   "answer": "Kroombit Tinkerfrog",
+   "tier": 5,
+   "aliases": [
+    "Taudactylus pleione"
+   ]
+  },
+  {
    "answer": "Mini",
    "tier": 5,
    "aliases": [
@@ -12829,7 +13004,8 @@
    "tier": 4,
    "aliases": [
     "Tachyeres",
-    "Flightless duck"
+    "Flightless duck",
+    "Flightless steamer duck"
    ]
   },
   {
@@ -13304,7 +13480,8 @@
    "tier": 5,
    "aliases": [
     "Hawaiian Ibis",
-    "Hawaiian Flightless Ibis"
+    "Hawaiian Flightless Ibis",
+    "Flightless ibis"
    ]
   },
   {
@@ -13626,6 +13803,13 @@
    "aliases": [
     "Inaccessible rail",
     "Flightless rail"
+   ]
+  },
+  {
+   "answer": "New Caledonian Rail",
+   "tier": 5,
+   "aliases": [
+    "New Caledonian wood rail"
    ]
   },
   {

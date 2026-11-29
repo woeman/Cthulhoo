@@ -17,15 +17,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - India — Bharat | Republic of India | Hindustan
 - Thailand — Siam | Kingdom of Thailand | Prathet Thai
 - Vietnam — South Vietnam | North Vietnam
-- South Korea — Republic of Korea | ROK | S Korea | Hanguk | Daehan Minguk | Korea
-- Indonesia — Republic of Indonesia | Dutch East Indies
+- South Korea — Republic of Korea | ROK | S Korea | Hanguk | Daehan Minguk | Korea | Korea South | Sth Korea
+- Indonesia — Republic of Indonesia | Dutch East Indies | Indo
 - Philippines — Pilipinas | Filipinas
 - Pakistan — Islamic Republic of Pakistan
 - Malaysia — Malaya | Federation of Malaya
 
 ### Tier 2: common (21)
 
-- North Korea — DPRK | Democratic People's Republic of Korea | N Korea
+- North Korea — DPRK | Democratic People's Republic of Korea | N Korea | Korea North | Nth Korea
 - Singapore — Republic of Singapore | Singapura
 - Russia — Russian Federation | Rossiya
 - Iran — Persia | Islamic Republic of Iran
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turkey — Türkiye | Republic of Türkiye
 - Myanmar — Burma | Republic of the Union of Myanmar
 - Laos — Lao PDR | Lao | Lao People's Democratic Republic
-- United Arab Emirates — UAE | Emirates | Trucial States
+- United Arab Emirates — UAE | Emirates | Trucial States | Arab Emirates
 - Qatar — State of Qatar | Katar
 - Syria — Syrian Arab Republic
 - Palestine — State of Palestine | Palestinian Territories | West Bank | Gaza | Gaza Strip
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Cyprus — Kypros | Republic of Cyprus
 
-## Refused on purpose (63)
+## Refused on purpose (67)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -93,7 +93,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Punjab — "A region split between India and Pakistan."
 - Bengal — "A region split between India and Bangladesh."
 - Sikkim — "A kingdom until 1975, and a state of India ever since."
-- Kurdistan — "The homeland of the Kurds, spread across four countries, but not a sovereign state."
+- Kurdistan | Kurdistan Region | Iraqi Kurdistan — "The homeland of the Kurds, spread across four countries, but not a sovereign state."
 - Siberia — "The Asian part of Russia, not a country of its own."
 - Anatolia | Asia Minor — "The Asian heartland of Turkey, not a country of its own."
 - Turkestan | Turkistan — "A historical region of Central Asia, not a country."
@@ -104,7 +104,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Borneo — "An island shared by three countries, not a country itself."
 - Timor — "An island shared by two countries, not a country itself."
 - New Guinea — "An island shared by two countries, not a country itself."
-- Bali | Sumatra | Sulawesi | Celebes | Lombok | Luzon | Mindanao | Honshu | Hokkaido | Kyushu | Okinawa | Hainan | Phuket | Langkawi | Penang | Socotra — "An island, not a country."
+- Bali | Sumatra | Sulawesi | Celebes | Lombok | Luzon | Mindanao | Honshu | Hokkaido | Kyushu | Okinawa | Hainan | Phuket | Langkawi | Penang | Socotra | Flores | Sumba | Jeju | Jeju Island | Palawan | Cebu | Boracay | Koh Samui | Ko Samui | Andaman Islands | Nicobar Islands | Andaman and Nicobar Islands | Lakshadweep — "An island, not a country."
 - Northern Cyprus | TRNC | North Cyprus | Turkish Republic of Northern Cyprus — "Recognised as a country only by Turkey."
 - Abkhazia — "A breakaway region, recognised by only a handful of countries."
 - South Ossetia — "A breakaway region, recognised by only a handful of countries."
@@ -120,4 +120,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Christmas Island | Cocos Islands | Cocos (Keeling) Islands | Keeling Islands — "An Australian territory in the Indian Ocean."
 - Middle East | Far East | Southeast Asia | Central Asia | South Asia | East Asia | Levant | Caucasus | Gulf States | Near East — "A region, not a country."
 - Asia — "That's the whole continent. Name one country in it."
+- Aceh | West Papua | Papua | Irian Jaya | West Irian | Papua Barat — "A region of Indonesia, not a sovereign state."
+- Sabah | Sarawak — "A state of Malaysia, on Borneo, not a country of its own."
+- Tokyo | Beijing | Shanghai | Delhi | New Delhi | Mumbai | Bombay | Kolkata | Calcutta | Bangalore | Bengaluru | Chennai | Madras | Karachi | Lahore | Islamabad | Dhaka | Kathmandu | Colombo | Seoul | Pyongyang | Osaka | Kyoto | Taipei | Manila | Jakarta | Kuala Lumpur | Bangkok | Chiang Mai | Hanoi | Saigon | Ho Chi Minh City | Phnom Penh | Vientiane | Yangon | Rangoon | Ulaanbaatar | Ulan Bator | Tashkent | Almaty | Astana | Bishkek | Dushanbe | Ashgabat | Kabul | Tehran | Baghdad | Riyadh | Mecca | Jeddah | Doha | Muscat | Aden | Sanaa | Beirut | Damascus | Istanbul | Ankara | Baku | Tbilisi | Yerevan | Tel Aviv | Shenzhen | Guangzhou | Canton | Hiroshima — "A city, not a country. Name the country it's in."
+- Fiji | New Zealand | Aotearoa | Samoa | Tonga | Vanuatu | Solomon Islands | Nauru | Palau | Kiribati | Tuvalu | Micronesia | Federated States of Micronesia | Marshall Islands | New Caledonia | Bougainville | Cook Islands | French Polynesia | Tahiti | Hawaii — "In the Pacific, which counts as Oceania rather than Asia."
 - Refused without a reason (near misses of real answers): Prussia | Monrovia | Lagos | Málaga | Malawi | Mali | Monaco | Romania | Albania | Ukraine | Iceland | Ireland | Chile | Indiana | Burundi | Gabon | Mauritius | Madagascar | Seychelles | Ethiopia | Somalia | Sudan | Libya | Bulgaria | Serbia | Austria | Spain

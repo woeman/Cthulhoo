@@ -37,7 +37,9 @@
     "Kanu",
     "Canu",
     "Canew",
-    "Kanoo"
+    "Kanoo",
+    "Sprint canoe",
+    "Slalom canoe"
    ],
    "tier": 1
   },
@@ -51,7 +53,10 @@
     "Qajaq",
     "Kayak boat",
     "Kiak",
-    "Kyack"
+    "Kyack",
+    "Inflatable kayak",
+    "Pedal kayak",
+    "Fishing kayak"
    ],
    "tier": 1
   },
@@ -66,9 +71,18 @@
     "Hunter-killer submarine",
     "Diesel submarine",
     "Diesel-electric submarine",
-    "Submarine boat"
+    "Submarine boat",
+    "Yellow submarine"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Yellow submarine"
+     ],
+     "line": "We all live in one, apparently. Counted."
+    }
+   ]
   },
   {
    "answer": "Ferry",
@@ -82,7 +96,13 @@
     "Ferrie",
     "Manly ferry",
     "Sydney ferry",
-    "Vehicular ferry"
+    "Vehicular ferry",
+    "First Fleet ferry",
+    "Harbour ferry",
+    "River ferry",
+    "JetCat",
+    "RiverCat",
+    "CityCat"
    ],
    "tier": 1,
    "lenient": [
@@ -116,7 +136,9 @@
   {
    "answer": "Speedboat",
    "aliases": [
-    "Powerboat"
+    "Powerboat",
+    "F1 powerboat",
+    "Racing powerboat"
    ],
    "tier": 1
   },
@@ -138,7 +160,8 @@
     "Bamboo raft",
     "River raft",
     "Whitewater raft",
-    "Raft boat"
+    "Raft boat",
+    "Packraft"
    ],
    "tier": 1
   },
@@ -190,7 +213,8 @@
     "Hopper barge",
     "Dutch barge",
     "Coal barge",
-    "Barge boat"
+    "Barge boat",
+    "Crane barge"
    ],
    "tier": 2
   },
@@ -215,7 +239,8 @@
     "Stern trawler",
     "Side trawler",
     "Prawn trawler",
-    "Prawn boat"
+    "Prawn boat",
+    "Prawner"
    ],
    "tier": 2
   },
@@ -747,6 +772,9 @@
   },
   {
    "answer": "Riverboat",
+   "aliases": [
+    "Riverboat casino"
+   ],
    "tier": 3
   },
   {
@@ -828,13 +856,19 @@
   },
   {
    "answer": "Patrol boat",
+   "aliases": [
+    "Customs boat",
+    "Customs launch",
+    "Border Force cutter"
+   ],
    "tier": 3
   },
   {
    "answer": "Torpedo boat",
    "aliases": [
     "PT boat",
-    "Motor torpedo boat"
+    "Motor torpedo boat",
+    "MTB"
    ],
    "tier": 3
   },
@@ -1007,7 +1041,8 @@
   {
    "answer": "Smack",
    "aliases": [
-    "Fishing smack"
+    "Fishing smack",
+    "Lobster smack"
    ],
    "tier": 4
   },
@@ -1172,7 +1207,9 @@
    "aliases": [
     "DUKW",
     "Duck boat",
-    "Amphibious car"
+    "Amphibious car",
+    "Duck tour",
+    "Duck tour boat"
    ],
    "tier": 4,
    "lenient": [
@@ -1192,7 +1229,14 @@
     "Scull",
     "Shell",
     "Single scull",
-    "Sculling boat"
+    "Sculling boat",
+    "Rowing eight",
+    "Coxed eight",
+    "Coxless four",
+    "Coxed four",
+    "Quad scull",
+    "Double scull",
+    "Coxless pair"
    ],
    "tier": 4
   },
@@ -1278,6 +1322,9 @@
   },
   {
    "answer": "Water taxi",
+   "aliases": [
+    "River taxi"
+   ],
    "tier": 4
   },
   {
@@ -1609,6 +1656,10 @@
   },
   {
    "answer": "Lobster boat",
+   "aliases": [
+    "Cray boat",
+    "Crayfish boat"
+   ],
    "tier": 4
   },
   {
@@ -1660,6 +1711,15 @@
     "Hooker"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Wave-piercer",
+   "aliases": [
+    "Wave-piercing catamaran",
+    "SeaCat"
+   ],
+   "tier": 4,
+   "lore": "A catamaran whose slim hulls slice through waves instead of riding over them. Hobart's Incat made them famous."
   },
   {
    "answer": "Galleass",
@@ -2197,7 +2257,8 @@
     "Tinny boat",
     "Tinnie boat",
     "Aluminium dinghy",
-    "Aluminium boat"
+    "Aluminium boat",
+    "Tin boat"
    ],
    "tier": 5,
    "lore": "Australian for a small aluminium boat: an outboard, two thwarts and somewhere to keep the bait."
@@ -2281,6 +2342,95 @@
    "lore": "A small wooden launch with a one-cylinder inboard, named for the sound it makes crossing an Australian bay."
   },
   {
+   "answer": "International Moth",
+   "aliases": [
+    "Foiling Moth",
+    "Moth dinghy"
+   ],
+   "tier": 5,
+   "lore": "A one-person dinghy that rises on hydrofoils and flies above the water."
+  },
+  {
+   "answer": "Mirror dinghy",
+   "tier": 5,
+   "lore": "A small plywood sailing dinghy, named after the British newspaper that promoted it."
+  },
+  {
+   "answer": "49er",
+   "aliases": [
+    "49er skiff",
+    "Forty-niner"
+   ],
+   "tier": 5,
+   "lore": "A fast two-person Olympic skiff, designed in Australia."
+  },
+  {
+   "answer": "Etchells",
+   "aliases": [
+    "Etchells 22"
+   ],
+   "tier": 5,
+   "lore": "A three-person racing keelboat with a big following in Australia."
+  },
+  {
+   "answer": "Finn dinghy",
+   "tier": 5,
+   "lore": "A heavy one-person dinghy, sailed at every Olympics from 1952 to Tokyo."
+  },
+  {
+   "answer": "Tasar",
+   "tier": 5,
+   "lore": "A two-person Australian dinghy, designed by Frank Bethwaite and much sailed by couples."
+  },
+  {
+   "answer": "Manly Junior",
+   "tier": 5,
+   "lore": "Sydney's little training dinghy for young sailors, first built at Manly in the 1960s."
+  },
+  {
+   "answer": "Jukung",
+   "tier": 5,
+   "lore": "A Balinese outrigger fishing canoe, painted bright, often with eyes on the bow."
+  },
+  {
+   "answer": "Drua",
+   "aliases": [
+    "Fijian drua"
+   ],
+   "tier": 5,
+   "lore": "Fiji's great double-hulled sailing canoe, up to thirty metres long."
+  },
+  {
+   "answer": "Paper boat",
+   "aliases": [
+    "Newspaper boat",
+    "Origami boat"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "It floats until it doesn't, but it is a boat. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Model ship",
+   "aliases": [
+    "Model boat",
+    "Toy boat",
+    "RC boat",
+    "Remote control boat",
+    "Radio-controlled boat",
+    "Pond yacht"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Small, but every bit a boat. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Snow",
    "tier": 6,
    "lore": "A two-masted square-rigger of the 1700s, with a thin extra mast just behind the mainmast."
@@ -2335,7 +2485,10 @@
     "Wild Oats XI",
     "Australia II",
     "QE2",
-    "Batavia"
+    "Batavia",
+    "Boaty McBoatface",
+    "Queen Mary 2",
+    "QM2"
    ],
    "reason": "A named ship, not a type of ship."
   },
@@ -2399,6 +2552,15 @@
     "Dirigible"
    ],
    "reason": "An airship. It sails the sky, not the sea."
+  },
+  {
+   "answer": "Land yacht",
+   "aliases": [
+    "Sand yacht",
+    "Land sailer",
+    "Blokart"
+   ],
+   "reason": "It sails on sand, on wheels. Close to a boat, but it never gets wet."
   }
  ],
  "section": "World"

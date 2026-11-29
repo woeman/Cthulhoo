@@ -859,7 +859,8 @@
     "Sigma Octantis",
     "South Star",
     "South Pole Star",
-    "Southern Pole Star"
+    "Southern Pole Star",
+    "Southern star"
    ],
    "tier": 3,
    "lore": "The southern pole star, so faint that it is barely visible to the naked eye."
@@ -4836,7 +4837,9 @@
     "Pillars of Creation",
     "Helix Nebula",
     "Cat's Eye Nebula",
-    "Planetary nebula"
+    "Planetary nebula",
+    "Coalsack",
+    "Coalsack Nebula"
    ],
    "reason": "A nebula: a cloud of gas and dust, not a star."
   },
@@ -4978,6 +4981,34 @@
   {
    "answer": "Cassiopeia A",
    "reason": "The wreck of a star that exploded: a cloud of debris, not the star itself."
+  },
+  {
+   "answer": "Emu in the Sky",
+   "aliases": [
+    "Emu",
+    "Celestial emu"
+   ],
+   "reason": "Not a star but a dark shape: dust lanes of the Milky Way that Aboriginal astronomers see as an emu."
+  },
+  {
+   "answer": "The Saucepan",
+   "reason": "Australia's name for Orion's belt and sword, a handful of stars. Name one of them."
+  },
+  {
+   "answer": "Rock star",
+   "aliases": [
+    "Superstar",
+    "Movie star",
+    "Film star",
+    "Ninja star",
+    "Throwing star",
+    "Starfish",
+    "Star anise",
+    "Starfruit",
+    "Star sign",
+    "Wishing star"
+   ],
+   "reason": "A star of a different kind. The deep wants one that burns in the sky."
   }
  ],
  "section": "Starters"

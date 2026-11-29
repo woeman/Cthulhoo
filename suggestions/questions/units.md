@@ -6,19 +6,19 @@ Rules: Any unit for measuring something: length, mass, time, temperature, energy
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1287 answers)
+## Accepted now (1290 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Metre — Meter | Meeter | Meetre | Lineal metre | Linear metre | Running metre
+- Metre — Meter | Meeter | Meetre | Lineal metre | Linear metre | Running metre | M
 - Kilogram — Kilo | kg | Kilogramme | Kgs
 - Inch — Inches | In
 - Foot — Feet | ft
-- Mile — Miles | Statute mile | Land mile
-- Litre — Liter | Leeter | Leetre
-- Second — sec | secs
+- Mile — Miles | Statute mile | Land mile | Mi
+- Litre — Liter | Leeter | Leetre | L
+- Second — sec | secs | S
 - Gram — Gramme | G
 - Pound — lb | lbs
 - Kilometre — Kilometer | km | Klick | Click | Klicks | Kays | Kay | K's | kms
@@ -31,19 +31,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gallon — gal | Imperial gallon | US gallon
 - Pint — Imperial pint | US pint
 - Minute — min | mins
-- Hour — hr | hrs
+- Hour — hr | hrs | H
 - Ton — Short ton | Long ton
-- Celsius — Centigrade | Degree Celsius | Degrees Celsius | Degree centigrade | Degrees centigrade | Centigrad
-- Fahrenheit — Degree Fahrenheit | Degrees Fahrenheit | Farenheight | Farenhite | Farenhight
+- Celsius — Centigrade | Degree Celsius | Degrees Celsius | Degree centigrade | Degrees centigrade | Centigrad | C | Degree C | Degrees C | Deg C
+- Fahrenheit — Degree Fahrenheit | Degrees Fahrenheit | Farenheight | Farenhite | Farenhight | F | Degree F | Degrees F | Deg F
 - Kelvin — Degree Kelvin | Degrees Kelvin
 - Millimetre — Millimeter | mm
-- Millilitre — Milliliter | ml
+- Millilitre — Milliliter | ml | Mls
 - Stone
-- Volt
-- Watt — Wat
-- Joule — Jool
-- Newton — Nuton
-- Ampere — Amp
+- Volt — V
+- Watt — Wat | W
+- Joule — Jool | J
+- Newton — Nuton | N
+- Ampere — Amp | A
 - Calorie — Kilocalorie | kcal | Small calorie | Gram calorie | Calory | Cal | Cals
 - Degree — Degrees | Deg
 - Light-year — ly
@@ -73,19 +73,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Week
 - Year — yr | yrs
 - Carat — Karat | ct
-- Parsec
+- Parsec — Pc
 - Astronomical unit — AU
 - Cup — Metric cup
 - Teaspoon — tsp | Teaspoonful
 - Tablespoon — tbsp
 - Mach — Mach number
-- Tonne — Metric ton | Metric tonne
+- Tonne — Metric ton | Metric tonne | T
 - Kilowatt — kW
 - Kilowatt-hour — kWh
 - Milligram — mg
 - Millisecond
 - Month — Months
-- Square metre — Square meter | m2 | sq m
+- Square metre — Square meter | m2 | sq m | Metre squared | Meter squared | Metres squared | Meters squared
 - Square foot — Square feet | sq ft
 - Square mile — Square miles
 - Square kilometre — Square kilometer | km2 | sq km
@@ -106,18 +106,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (132)
 
-- Lumen
-- Lux
+- Lumen — Lm
+- Lux — Lx
 - Tesla
 - Coulomb
 - Farad
 - Henry
-- Weber
+- Weber — Wb
 - Siemens — Mho
-- Candela
-- Becquerel
-- Gray
-- Sievert
+- Candela — Cd
+- Becquerel — Bq
+- Gray — Gy
+- Sievert — Sv
 - Radian
 - Bar
 - Atmosphere — atm | Standard atmosphere
@@ -129,7 +129,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barrel
 - Bushel
 - Hundredweight — cwt | Long hundredweight | Short hundredweight
-- League — Lieue
+- League — Lieue | Nautical league | Sea league | Marine league
 - Chain
 - Electronvolt — eV
 - Torr
@@ -239,7 +239,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pixels per inch — ppi | Pixel per inch
 - FLOPS — Flop | Floating point operations per second
 
-### Tier 5: expert (1067)
+### Tier 5: expert (1070)
 
 - Katal
 - Steradian
@@ -265,7 +265,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rod — Pole | Perch
 - Link
 - Ell
-- Cable
+- Cable — Cable length | Cable's length
 - Span
 - Barleycorn
 - Mil — Thou
@@ -430,7 +430,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stilb
 - Lambert
 - Foot-lambert
-- Candlepower — International candle
+- Candlepower — International candle | Candle
 - Talbot
 - Mired
 - Banana equivalent dose
@@ -1308,6 +1308,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kilometres per litre — km/L | Kilometers per liter | Kilometres per liter | kpl
 - International Bitterness Unit — IBU | IBUs | Bitterness unit | International bitterness units
 - Grams per square metre — GSM | g/m2 | Grammage | Grams per square meter
+- Stere
+- Kilowatt peak — kWp
+- Tinnie — Tinny | Tinnies
 
 ### Tier 6: rare jackpots (3)
 
@@ -1323,6 +1326,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Banana | Bananas | Banana for scale | Football pitch | Football field | Olympic swimming pool | Double-decker bus | Blue whale | Size of Wales | Olympic pool | Footy field | Elephant | Jumbo jet | Wales | Tasmania | Library of Congress | Hiroshima — "Only for scale."
 - Dozen | Gross | Score | Baker's dozen | Half-dozen | Half a dozen | Pair | Brace | Crore | Slab | Carton | Six pack — "A number, not a measurement."
 - Ruler | Tape measure | Thermometer | Scales | Barometer | Clock | Stopwatch | Speedometer | Odometer | Protractor | Measuring tape | Measuring jug | Yardstick | Metre stick | Metre rule — "That measures things. It is not what they're measured in."
-- Length | Weight | Distance | Temperature | Volume | Energy | Pressure | Height | Density | Frequency | Velocity — "That's what gets measured. Name a unit that measures it."
-- Unit of measurement | Units of measurement | Measurement | SI unit | SI units | Unit of measure — "That's the category itself. Name a particular one."
+- Length | Weight | Distance | Temperature | Volume | Energy | Pressure | Height | Density | Frequency | Velocity | Torque | Depth | Acceleration | Current | Resistance | Brightness | Loudness — "That's what gets measured. Name a unit that measures it."
+- Unit of measurement | Units of measurement | Measurement | SI unit | SI units | Unit of measure | Unit f measurement | Units f measurement — "That's the category itself. Name a particular one."
 - Metric system | Metric | Imperial | Imperial system | Imperial units | SI | International System of Units | US customary units | CGS | MKS — "A whole system of units. Name one of them."

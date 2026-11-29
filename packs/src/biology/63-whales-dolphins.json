@@ -44,7 +44,9 @@
     "Transient orca",
     "Bigg's killer whale",
     "Type D orca",
-    "Ross Sea killer whale"
+    "Ross Sea killer whale",
+    "Killa whale",
+    "Old Tom the killer whale"
    ],
    "tier": 1,
    "lore": "Not a whale at all, but the largest dolphin.",
@@ -72,7 +74,8 @@
       "Luna",
       "Springer",
       "Corky",
-      "Old Tom"
+      "Old Tom",
+      "Old Tom the killer whale"
      ],
      "line": "{said} is one orca with a name, not a species. The deep counts all of them through it."
     },
@@ -128,7 +131,8 @@
     "Spermaceti whale",
     "Mocha Dick",
     "Moby",
-    "Monstro"
+    "Monstro",
+    "Physeter"
    ],
    "tier": 1,
    "lore": "Dives more than 2 km into the dark to hunt giant squid.",
@@ -171,7 +175,8 @@
     "Delphinapterus leucas",
     "Hvaldimir",
     "Belooga",
-    "Baby beluga"
+    "Baby beluga",
+    "Delphinapterus"
    ],
    "tier": 2,
    "lenient": [
@@ -190,7 +195,8 @@
     "Unicorn of the sea",
     "Narwal",
     "Monodon monoceros",
-    "Unicorn whale"
+    "Unicorn whale",
+    "Monodon"
    ],
    "tier": 2,
    "lore": "Its 'horn' is a tooth that grows through its upper lip, sometimes three metres long."
@@ -208,7 +214,10 @@
     "Moko",
     "Monkey Mia dolphin",
     "Port River dolphin",
-    "Bunbury dolphin"
+    "Bunbury dolphin",
+    "Opo",
+    "Opo the dolphin",
+    "Winter the dolphin"
    ],
    "tier": 2,
    "lenient": [
@@ -221,9 +230,17 @@
     {
      "said": [
       "Fungie",
-      "Moko"
+      "Moko",
+      "Opo",
+      "Opo the dolphin"
      ],
      "line": "{said} is one friendly dolphin who liked people. The deep counts the species."
+    },
+    {
+     "said": [
+      "Winter the dolphin"
+     ],
+     "line": "One dolphin with a prosthetic tail and two films to her name. The deep counts the species."
     }
    ]
   },
@@ -279,7 +296,8 @@
     "Arctic whale",
     "Polar whale",
     "Arctic right whale",
-    "Balaena mysticetus"
+    "Balaena mysticetus",
+    "Balaena"
    ],
    "tier": 2,
    "lore": "Can live for more than 200 years. Some alive today may have been born before Lovecraft was."
@@ -313,7 +331,8 @@
     "Phocoena phocoena",
     "Puffing pig",
     "Herring hog",
-    "Mereswine"
+    "Mereswine",
+    "Phocoena"
    ],
    "tier": 2
   },
@@ -422,7 +441,8 @@
    "aliases": [
     "Spinner",
     "Long-snouted spinner dolphin",
-    "Stenella longirostris"
+    "Stenella longirostris",
+    "Stenella"
    ],
    "tier": 3
   },
@@ -469,7 +489,8 @@
    "aliases": [
     "Hector's",
     "Upokohue",
-    "Cephalorhynchus hectori"
+    "Cephalorhynchus hectori",
+    "Cephalorhynchus"
    ],
    "tier": 3
   },
@@ -486,7 +507,8 @@
     "Irrawaddy",
     "Orcaella brevirostris",
     "Pesut",
-    "Mahakam river dolphin"
+    "Mahakam river dolphin",
+    "Orcaella"
    ],
    "tier": 3
   },
@@ -548,7 +570,8 @@
   {
    "answer": "White-beaked Dolphin",
    "aliases": [
-    "Squidhound"
+    "Squidhound",
+    "Lagenorhynchus"
    ],
    "tier": 3
   },
@@ -717,7 +740,8 @@
     "Baird's whale",
     "Baird's",
     "Giant beaked whale",
-    "North Pacific bottlenose whale"
+    "North Pacific bottlenose whale",
+    "Berardius"
    ],
    "tier": 4
   },
@@ -771,7 +795,8 @@
    "answer": "Tucuxi",
    "aliases": [
     "Sotalia fluviatilis",
-    "Grey river dolphin"
+    "Grey river dolphin",
+    "Sotalia"
    ],
    "tier": 4
   },
@@ -1083,7 +1108,8 @@
   {
    "answer": "Burrunan Dolphin",
    "aliases": [
-    "Tursiops australis"
+    "Tursiops australis",
+    "Burrunan"
    ],
    "tier": 5
   },
@@ -1452,6 +1478,10 @@
     "Jonah and the whale"
    ],
    "reason": "The Book of Jonah says only 'a great fish'. Name a kind the deep can check."
+  },
+  {
+   "answer": "Whale of a time",
+   "reason": "Clearly. Now name a whale."
   }
  ],
  "section": "Animals"

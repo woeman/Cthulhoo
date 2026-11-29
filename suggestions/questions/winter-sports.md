@@ -2,11 +2,11 @@
 
 Question id: `winter-sports` · category: sport · source: `data/sport.json`
 
-Rules: Any sport done on snow or ice, or in icy winter water, plus anything ever on the Winter Olympic programme, demonstrations included. Summer sports played through the winter, like football, don't count.
+Rules: Any sport done on snow or ice, or in icy winter water, plus anything ever on the Winter Olympic programme, demonstrations included. The sports of a school's winter season scrape in with a warning, but darts and snooker don't.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (121 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,9 +19,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Figure skating — Singles skating | Free skating | Free skate
 - Speed skating — Long track speed skating | Long track | Ice speed skating
 - Curling — Mixed doubles curling
-- Bobsleigh — Bobsled | Bobsledding | Bobsleighing | Bob | Two-man bobsleigh | Four-man bobsleigh | Monobob
+- Bobsleigh — Bobsled | Bobsledding | Bobsleighing | Bob | Two-man bobsleigh | Four-man bobsleigh | Monobob | Jamaican bobsled | Jamaican bobsleigh | Jamaican bobsled team
 - Luge — Luging
-- Skeleton — Skeleton racing | Skeleton sled
+- Skeleton — Skeleton racing | Skeleton sled | Skeleton bob
 - Ski jumping — Ski jump
 - Cross-country skiing — XC skiing | Langlauf | Skate skiing | Classic skiing | Ski skating | Cross-country | Skiathlon
 - Biathlon — Winter biathlon
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice yachting — Iceboating | Ice sailing | Ice yacht racing
 - Ice swimming — Winter swimming | Polar plunge | Polar bear plunge | Ice mile | Cold water swimming
 
-### Tier 4: obscure (21)
+### Tier 4: obscure (30)
 
 - Parallel slalom — Parallel giant slalom | PGS
 - Ringette
@@ -93,8 +93,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snow polo
 - Snow volleyball
 - Yukigassen — Snowball fighting | Snowball fight | Competitive snowball fighting
+- Football — Soccer | Association football
+- Rugby league — Rugby league football | NRL | League football
+- Rugby union — Rugby | Rugby football | Rugby sevens
+- Australian rules football — Aussie rules | Aussie Rules football | Australian rules | Australian football | AFL | AFLW
+- Footy — Footie
+- Netball
+- Field hockey
+- Basketball
+- Cross-country running — Cross-country run
 
-### Tier 5: expert (37)
+### Tier 5: expert (38)
 
 - Rink bandy
 - Tour skating — Nordic skating | Wild ice skating
@@ -133,22 +142,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Banked slalom
 - Crokicurl
 - Mountaineering — Alpinism | Winter mountaineering
+- Snowscooting — Snowscoot | Snow scooter
 
 ### Tier 6: rare jackpots (2)
 
 - Military patrol
 - Skijoring — Skikjöring
 
-## Refused on purpose (13)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Water skiing | Wakeboarding | Jet skiing — "Skis, but on water. Try it on snow."
 - Grass skiing | Sand skiing | Sandboarding | Roller skiing — "Skis, but made for places with no snow."
 - Roller skating | Inline skating | Rollerblading | Roller hockey | Inline hockey | Skateboarding | Roller derby | Inline speed skating — "On wheels, not ice or snow."
-- Field hockey — "Played on grass, not ice."
-- Football | Soccer | Rugby | Rugby union | Rugby league | Netball | Basketball | Darts | Snooker | Cross-country running | Horse racing | National Hunt racing | Steeplechase — "Played through the winter, but it isn't a winter sport."
-- Après-ski — "The drinking afterwards doesn't count."
+- Après-ski | Hot chocolate | Mulled wine | Glühwein | Schnapps | Hot toddy — "The drinking afterwards doesn't count."
 - Snowman building | Snowman | Snowmen | Snow angels | Igloo building | Ice sculpting | Snow sculpture | Ice sculpture — "Lovely work, but not a sport."
 - NHL | National Hockey League — "That's a league. The sport is ice hockey."
 - Winter Olympics | Winter Olympic Games | Winter Paralympics | Winter Games — "That's the whole festival. Name one sport."
@@ -156,3 +164,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Street luge — "Raced on tarmac, not ice."
 - Iditarod | Iditarod Trail Sled Dog Race — "That's a race, not a sport. Name what its teams do."
 - Underwater hockey | Octopush — "That's played in a swimming pool, which isn't icy enough."
+- Darts | Snooker | Horse racing | National Hunt racing | Steeplechase — "Played through the winter, but it isn't a winter sport."
+- Cool Runnings — "A film about a sport, not the sport itself."
+- Thredbo | Perisher | Perisher Blue | Charlotte Pass | Selwyn Snowfields | Mount Selwyn | Falls Creek | Mt Buller | Mount Buller | Mt Hotham | Mount Hotham | Mount Baw Baw | Mt Baw Baw | Ben Lomond | Mount Mawson | Whistler | Aspen | Vail | Niseko | Hakuba | Coronet Peak | The Remarkables | Cardrona | Mt Hutt | Mount Hutt | Treble Cone | Chamonix | St Moritz | Zermatt | Courchevel | Val d'Isère | Verbier | Snowmass | Jackson Hole | Lake Louise — "A ski resort, not a sport. Name what you'd do there."
+- Snow | Going to the snow | Snow trip | Ice | Winter | Powder | Fresh powder — "The stuff, not the sport. Name what you do on it."
+- Steven Bradbury | Bradbury | Steve Bradbury | Doing a Bradbury | Do a Bradbury — "The Australian who won gold when everyone ahead of him fell. Name the sport, not the man."
+- Torah Bright | Lydia Lassila | Jakara Anthony | Scotty James | Alisa Camplin | Dale Begg-Smith | Matt Graham | Britt Cox | Laura Peel | Danielle Scott | Zali Steggall | Wayne Gretzky | Sidney Crosby | Alex Ovechkin | Shaun White | Eddie the Eagle | Eddie Edwards | Lindsey Vonn | Mikaela Shiffrin | Marcel Hirscher | Torvill and Dean | Tonya Harding | Nancy Kerrigan | Katarina Witt | Michelle Kwan | Yuzuru Hanyu — "An athlete, not a sport. Name what they did."

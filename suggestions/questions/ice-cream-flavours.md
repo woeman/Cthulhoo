@@ -255,7 +255,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apple — Apples | Red apple | Green apple | Cooking apple | Eating apple | Granny Smith | Pink Lady | Cripps Pink | Gala | Royal Gala | Golden Delicious | Red Delicious | Braeburn | Fuji | Bramley | Bramley apple | Jazz apple | Honeycrisp | Cox's Orange Pippin | Cox | Cox's | McIntosh | Macintosh | Jonagold | Empire apple | Cortland | Egremont Russet | Russet apple | Envy apple | Cosmic Crisp | Ambrosia apple | Kanzi | Discovery apple | Spartan apple | Jonathan apple | Northern Spy | Winesap | Crispin apple | Mutsu | Newtown Pippin | Pippin | Elstar | Boskoop | Rome Beauty | Granny Smith apple | Gala apple | Fuji apple | Pink Lady apple | Golden apple | Jazz | Bravo apple | Sundowner | Jonathan
 - Pear — Pears | Conference pear | Conference | Williams pear | Bartlett | Bartlett pear | Comice | Comice pear | Bosc | Bosc pear | Anjou | Anjou pear | Concorde pear | Packham pear | Packham | Beurre Bosc | Corella pear | Corella
 - Plum — Prune | Victoria plum | Santa Rosa plum | Red plum | Blood plum
-- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape
+- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape | Native grape
 - Kiwi — Kiwifruit | Chinese gooseberry | Gold kiwi | Golden kiwi
 - Fig — Sandpaper fig | Port Jackson fig | Moreton Bay fig | Desert fig | Rock fig
 - Fig and honey
@@ -682,7 +682,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Illawarra plum — Plum pine
 - Burdekin plum
 - Midyim — Midyim berry | Midgen berry | Midjim berry
-- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat
+- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat | Wild lime
 - Blood lime — Australian blood lime | Red centre lime
 - Sunrise lime — Australian sunrise lime
 - Dooja — Round lime | Gympie lime | Australian round lime
@@ -719,6 +719,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruby saltbush
 - Doum palm fruit — Doum | Doum palm | Doum fruit | Gingerbread palm
 - Jelly palm fruit — Jelly palm | Pindo | Pindo palm | Pindo palm fruit | Butia
+- Breadnut
 - Pequi
 - Ice cream bean — Inga
 - Chinquapin — Chinkapin
@@ -738,7 +739,6 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lotus nut — Lotus seed
 - Apricot kernel — Apricot seed | Chinese almond | Apricot nut
 - Paradise nut — Sapucaia | Sapucaia nut | Monkey pot nut
-- Breadnut
 - Monkey puzzle nut — Monkey puzzle seed | Pehuén | Monkey puzzle
 - Yeheb nut — Yeheb
 - Chilean hazelnut — Gevuina | Avellano

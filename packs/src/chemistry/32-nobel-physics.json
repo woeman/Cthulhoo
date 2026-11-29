@@ -29,10 +29,23 @@
   {
    "answer": "Albert Einstein",
    "aliases": [
-    "Einstein"
+    "Einstein",
+    "E=mc2",
+    "Theory of relativity",
+    "Relativity"
    ],
    "tier": 1,
-   "lore": "Won not for relativity but for explaining the photoelectric effect."
+   "lore": "Won not for relativity but for explaining the photoelectric effect.",
+   "lenient": [
+    {
+     "said": [
+      "E=mc2",
+      "Theory of relativity",
+      "Relativity"
+     ],
+     "line": "His prize was for the photoelectric effect, not this, but the deep knows who you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Niels Bohr",
@@ -68,10 +81,21 @@
   {
    "answer": "Peter Higgs",
    "aliases": [
-    "Higgs"
+    "Higgs",
+    "Higgs boson",
+    "Higgs particle"
    ],
    "tier": 1,
-   "lore": "Predicted his boson in 1964, and waited almost half a century for the prize."
+   "lore": "Predicted his boson in 1964, and waited almost half a century for the prize.",
+   "lenient": [
+    {
+     "said": [
+      "Higgs boson",
+      "Higgs particle"
+     ],
+     "line": "You named his particle, not the man, but the deep knows who you meant. Counted."
+    }
+   ]
   },
   {
    "answer": "Wilhelm Röntgen",
@@ -2255,7 +2279,9 @@
     "Gauss",
     "Pierre-Simon Laplace",
     "Laplace",
-    "Leonhard Euler"
+    "Leonhard Euler",
+    "Charles Darwin",
+    "Darwin"
    ],
    "reason": "Died before the first prize was given, in 1901."
   },
@@ -2265,6 +2291,65 @@
     "Majorana"
    ],
    "reason": "Vanished without trace in 1938, never a laureate."
+  },
+  {
+   "answer": "Howard Florey",
+   "aliases": [
+    "Florey",
+    "Macfarlane Burnet",
+    "Frank Macfarlane Burnet",
+    "Burnet",
+    "John Eccles",
+    "Eccles",
+    "Peter Doherty",
+    "Doherty",
+    "Barry Marshall",
+    "Robin Warren",
+    "Elizabeth Blackburn",
+    "Blackburn"
+   ],
+   "reason": "An Australian Nobel winner, but for medicine, not physics."
+  },
+  {
+   "answer": "John Cornforth",
+   "aliases": [
+    "Cornforth"
+   ],
+   "reason": "An Australian Nobel winner, but for chemistry, in 1975."
+  },
+  {
+   "answer": "Mark Oliphant",
+   "aliases": [
+    "Oliphant"
+   ],
+   "reason": "An Australian physicist who first fused atoms in the lab and helped build radar, but never a Nobel laureate."
+  },
+  {
+   "answer": "Rosalind Franklin",
+   "reason": "Her X-ray photo showed DNA's shape, but she died four years before the 1962 medicine prize."
+  },
+  {
+   "answer": "Dmitri Mendeleev",
+   "aliases": [
+    "Mendeleev",
+    "Mendeleyev",
+    "Dmitri Mendeleyev"
+   ],
+   "reason": "A chemist, nominated more than once, never a laureate."
+  },
+  {
+   "answer": "Bruce Banner",
+   "aliases": [
+    "Doc Brown",
+    "Emmett Brown",
+    "Leonard Hofstadter",
+    "Doctor Manhattan",
+    "Dr Manhattan",
+    "Rick Sanchez",
+    "Jimmy Neutron",
+    "Professor Frink"
+   ],
+   "reason": "Fictional, however brilliant on screen."
   }
  ],
  "section": "History of chemistry"

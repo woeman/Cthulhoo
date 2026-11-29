@@ -311,7 +311,10 @@
     "Eastern tiger snake",
     "Black tiger snake",
     "Notechis",
-    "Notechis scutatus"
+    "Notechis scutatus",
+    "Tasmanian tiger snake",
+    "Chappell Island tiger snake",
+    "Western tiger snake"
    ],
    "tier": 2
   },
@@ -799,7 +802,9 @@
    "answer": "Red-bellied Black Snake",
    "aliases": [
     "Red-bellied black",
-    "Pseudechis porphyriacus"
+    "Pseudechis porphyriacus",
+    "Redbelly",
+    "Redbelly black"
    ],
    "tier": 3
   },
@@ -838,7 +843,9 @@
     "Carpet Python snake",
     "Coastal carpet python",
     "Murray-Darling carpet python",
-    "Morelia spilota"
+    "Morelia spilota",
+    "Carpet snake",
+    "Jungle python"
    ],
    "tier": 3
   },
@@ -1223,7 +1230,8 @@
   {
    "answer": "Diamond Python",
    "aliases": [
-    "Diamond Python snake"
+    "Diamond Python snake",
+    "Diamond snake"
    ],
    "tier": 4
   },
@@ -2387,6 +2395,9 @@
   },
   {
    "answer": "Dog-faced Water Snake",
+   "aliases": [
+    "Bockadam"
+   ],
    "tier": 5
   },
   {
@@ -3070,6 +3081,51 @@
    "lore": "A small snake from the Peruvian Andes, named in 2023 after the actor Harrison Ford."
   },
   {
+   "answer": "Golden-crowned Snake",
+   "aliases": [
+    "Cacophis squamulosus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dwyer's Snake",
+   "aliases": [
+    "Dwyer's black-headed snake",
+    "Parasuta dwyeri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Centralian Python",
+   "aliases": [
+    "Bredl's python",
+    "Centralian carpet python",
+    "Morelia bredli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arafura File Snake",
+   "aliases": [
+    "Acrochordus arafurae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Little File Snake",
+   "aliases": [
+    "Acrochordus granulatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White-bellied Mangrove Snake",
+   "aliases": [
+    "Fordonia leucobalia"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Spider-tailed Horned Viper",
    "aliases": [
     "Spider-tailed viper",
@@ -3184,7 +3240,16 @@
     "Komodo dragon",
     "Gila monster",
     "Iguana",
-    "Monitor lizard"
+    "Monitor lizard",
+    "Blue-tongue lizard",
+    "Blue tongue",
+    "Blue-tongued skink",
+    "Shingleback",
+    "Goanna",
+    "Frill-necked lizard",
+    "Frilled lizard",
+    "Thorny devil",
+    "Bearded dragon"
    ],
    "reason": "It has legs. Snakes gave theirs up long ago."
   },
@@ -3314,6 +3379,39 @@
   {
    "answer": "Big Four",
    "reason": "India's four most dangerous snakes, together. Name one of them."
+  },
+  {
+   "answer": "Snake-necked turtle",
+   "aliases": [
+    "Long-necked turtle",
+    "Eastern long-necked turtle"
+   ],
+   "reason": "A turtle, neck and all."
+  },
+  {
+   "answer": "Rainbow Serpent",
+   "aliases": [
+    "Wagyl",
+    "Waugal",
+    "Ngalyod"
+   ],
+   "reason": "An ancestral creator being in Aboriginal belief, not a species in any field guide."
+  },
+  {
+   "answer": "Snake bean",
+   "aliases": [
+    "Snake beans",
+    "Yardlong bean",
+    "Snake gourd"
+   ],
+   "reason": "A long green bean, not a snake."
+  },
+  {
+   "answer": "Snakes and ladders",
+   "aliases": [
+    "Chutes and Ladders"
+   ],
+   "reason": "A board game. The snakes are only drawn on."
   }
  ],
  "section": "Animals"

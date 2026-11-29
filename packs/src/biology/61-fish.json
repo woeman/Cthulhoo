@@ -135,7 +135,8 @@
     "Carps",
     "Carp fish",
     "Ghost carp",
-    "Cyprinus carpio"
+    "Cyprinus carpio",
+    "European carp"
    ],
    "tier": 1
   },
@@ -358,7 +359,9 @@
     "Eels",
     "Elver",
     "Glass eel",
-    "Eel fish"
+    "Eel fish",
+    "Short-finned eel",
+    "Long-finned eel"
    ],
    "tier": 2,
    "lenient": [
@@ -499,7 +502,8 @@
    "aliases": [
     "Rainbow",
     "Steelhead",
-    "Steelhead trout"
+    "Steelhead trout",
+    "Ocean trout"
    ],
    "tier": 2
   },
@@ -710,6 +714,10 @@
   },
   {
    "answer": "Atlantic Salmon",
+   "aliases": [
+    "Tasmanian salmon",
+    "Tassie salmon"
+   ],
    "tier": 3
   },
   {
@@ -899,7 +907,10 @@
   {
    "answer": "Flathead",
    "aliases": [
-    "Dusky flathead"
+    "Dusky flathead",
+    "Flatty",
+    "Bluespot flathead",
+    "Blue-spotted flathead"
    ],
    "tier": 3
   },
@@ -931,7 +942,8 @@
     "Thick-lipped grey mullet",
     "Thin-lipped grey mullet",
     "Golden grey mullet",
-    "Flathead grey mullet"
+    "Flathead grey mullet",
+    "Sea mullet"
    ],
    "tier": 3
   },
@@ -1291,7 +1303,9 @@
     "Yellowtail kingfish",
     "Hamachi",
     "Buri",
-    "Japanese amberjack"
+    "Japanese amberjack",
+    "Kingie",
+    "Kingy"
    ],
    "tier": 3
   },
@@ -1699,6 +1713,9 @@
   },
   {
    "answer": "Gudgeon",
+   "aliases": [
+    "Purple-spotted gudgeon"
+   ],
    "tier": 4
   },
   {
@@ -1863,7 +1880,8 @@
     "Narrow-barred Spanish mackerel",
     "Seer",
     "Vanjaram",
-    "Neymeen"
+    "Neymeen",
+    "Spaniard"
    ],
    "tier": 4
   },
@@ -2197,7 +2215,8 @@
    "answer": "Cobia",
    "aliases": [
     "Lemonfish",
-    "Rachycentron"
+    "Rachycentron",
+    "Black kingfish"
    ],
    "tier": 4
   },
@@ -2267,6 +2286,10 @@
   },
   {
    "answer": "Blue Groper",
+   "aliases": [
+    "Eastern blue groper",
+    "Western blue groper"
+   ],
    "tier": 4
   },
   {
@@ -2307,7 +2330,8 @@
   {
    "answer": "Snoek",
    "aliases": [
-    "Barracouta"
+    "Barracouta",
+    "Couta"
    ],
    "tier": 4
   },
@@ -2349,6 +2373,9 @@
   },
   {
    "answer": "Needlefish",
+   "aliases": [
+    "Long tom"
+   ],
    "tier": 4
   },
   {
@@ -2369,6 +2396,9 @@
   },
   {
    "answer": "Rabbitfish",
+   "aliases": [
+    "Spinefoot"
+   ],
    "tier": 4
   },
   {
@@ -2458,7 +2488,9 @@
   {
    "answer": "Giant Grouper",
    "aliases": [
-    "Queensland grouper"
+    "Queensland grouper",
+    "Queensland groper",
+    "Giant groper"
    ],
    "tier": 4
   },
@@ -2493,7 +2525,9 @@
   {
    "answer": "Toadfish",
    "aliases": [
-    "Oyster toadfish"
+    "Oyster toadfish",
+    "Toado",
+    "Toadie"
    ],
    "tier": 4
   },
@@ -2800,6 +2834,9 @@
   },
   {
    "answer": "Rainbowfish",
+   "aliases": [
+    "Murray River rainbowfish"
+   ],
    "tier": 4
   },
   {
@@ -3364,6 +3401,54 @@
   },
   {
    "answer": "Knightia",
+   "tier": 4
+  },
+  {
+   "answer": "Pink ling",
+   "aliases": [
+    "Pink cusk-eel"
+   ],
+   "tier": 4,
+   "lore": "A cusk-eel of the cold seas off southern Australia and New Zealand, sold in fish shops as ling."
+  },
+  {
+   "answer": "Sand flathead",
+   "aliases": [
+    "Southern sand flathead"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tiger flathead",
+   "tier": 4
+  },
+  {
+   "answer": "Sand whiting",
+   "aliases": [
+    "Summer whiting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Samsonfish",
+   "tier": 4
+  },
+  {
+   "answer": "Trumpeter",
+   "aliases": [
+    "Striped trumpeter",
+    "Tasmanian trumpeter",
+    "Tassie trumpeter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Estuary cod",
+   "aliases": [
+    "Gold-spot cod",
+    "Estuary rockcod",
+    "Orange-spotted grouper"
+   ],
    "tier": 4
   },
   {
@@ -4060,7 +4145,8 @@
   {
    "answer": "Dhufish",
    "aliases": [
-    "West Australian dhufish"
+    "West Australian dhufish",
+    "Westralian dhufish"
    ],
    "tier": 5
   },
@@ -5915,7 +6001,8 @@
    "answer": "Tommy Ruff",
    "aliases": [
     "Australian herring",
-    "Arripis georgianus"
+    "Arripis georgianus",
+    "Ruff"
    ],
    "tier": 5
   },
@@ -5998,7 +6085,8 @@
   {
    "answer": "Galaxias",
    "aliases": [
-    "Galaxiid"
+    "Galaxiid",
+    "Mountain galaxias"
    ],
    "tier": 5
   },
@@ -7053,6 +7141,34 @@
    "tier": 5
   },
   {
+   "answer": "Sergeant Baker",
+   "tier": 5
+  },
+  {
+   "answer": "Fingermark",
+   "aliases": [
+    "Golden snapper",
+    "Fingermark bream"
+   ],
+   "tier": 5,
+   "lore": "A northern Australian snapper with a dark thumbprint below each eye."
+  },
+  {
+   "answer": "Venus tuskfish",
+   "aliases": [
+    "Bluebone",
+    "Blue tuskfish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bony bream",
+   "aliases": [
+    "Bony herring"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Humuhumunukunukuapuaa",
    "tier": 6,
    "lore": "Hawaii's state fish, a triggerfish whose name is said to mean 'triggerfish with a snout like a pig'."
@@ -7157,7 +7273,8 @@
    "aliases": [
     "Crawfish",
     "Crawdad",
-    "Yabby"
+    "Yabby",
+    "Murray crayfish"
    ],
    "reason": "A freshwater crustacean, a small cousin of the lobster."
   },
@@ -7490,6 +7607,10 @@
     "Fingerling"
    ],
    "reason": "A young fish, not a kind of fish. Name the fish."
+  },
+  {
+   "answer": "Bruce",
+   "reason": "A character from Finding Nemo, who swore off eating fish. Name his species."
   }
  ],
  "section": "Animals"

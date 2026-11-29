@@ -9,7 +9,8 @@
    "answer": "Arachnophobia",
    "aliases": [
     "Araknophobia",
-    "Spider phobia"
+    "Spider phobia",
+    "Huntsman phobia"
    ],
    "tier": 1
   },
@@ -25,7 +26,8 @@
    "answer": "Agoraphobia",
    "aliases": [
     "Agrophobia",
-    "Agorophobia"
+    "Agorophobia",
+    "Agarophobia"
    ],
    "tier": 1
   },
@@ -414,7 +416,8 @@
    "answer": "Autophobia",
    "aliases": [
     "Monophobia",
-    "Isolophobia"
+    "Isolophobia",
+    "Eremophobia"
    ],
    "tier": 4
   },
@@ -548,7 +551,8 @@
   {
    "answer": "Nosophobia",
    "aliases": [
-    "Nosemaphobia"
+    "Nosemaphobia",
+    "Pathophobia"
    ],
    "tier": 4
   },
@@ -926,7 +930,8 @@
   {
    "answer": "Algophobia",
    "aliases": [
-    "Agliophobia"
+    "Agliophobia",
+    "Odynophobia"
    ],
    "tier": 5
   },
@@ -1141,7 +1146,8 @@
   {
    "answer": "Bacteriophobia",
    "aliases": [
-    "Bacillophobia"
+    "Bacillophobia",
+    "Microbiophobia"
    ],
    "tier": 5
   },
@@ -2152,6 +2158,11 @@
    "answer": "Hellenologophobia",
    "tier": 6,
    "lore": "Fear of Greek terms or jargon. Most of this list would set it off."
+  },
+  {
+   "answer": "Dishabiliophobia",
+   "tier": 6,
+   "lore": "The fear of undressing in front of someone."
   }
  ],
  "traps": [
@@ -2254,9 +2265,18 @@
     "Stage fright",
     "Panic attack",
     "PTSD",
-    "OCD"
+    "OCD",
+    "Panic",
+    "Panic disorder"
    ],
    "reason": "A real anxiety, but not one with a -phobia name."
+  },
+  {
+   "answer": "Dropbearaphobia",
+   "aliases": [
+    "Drop bear phobia"
+   ],
+   "reason": "Drop bears are a story Australians tell tourists. The fear is a joke too, so the deep won't have it."
   }
  ],
  "section": "Anxiety",

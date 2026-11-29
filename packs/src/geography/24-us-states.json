@@ -13,7 +13,11 @@
     "Calif",
     "Cal",
     "Golden State",
-    "State of California"
+    "State of California",
+    "Southern California",
+    "SoCal",
+    "Northern California",
+    "NorCal"
    ],
    "tier": 1,
    "lenient": [
@@ -22,6 +26,15 @@
       "Golden State"
      ],
      "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "Southern California",
+      "SoCal",
+      "Northern California",
+      "NorCal"
+     ],
+     "line": "Half of California, and the deep hands you the whole state."
     }
    ]
   },
@@ -33,7 +46,12 @@
     "Lone Star State",
     "Tejas",
     "State of Texas",
-    "Teksas"
+    "Teksas",
+    "West Texas",
+    "East Texas",
+    "South Texas",
+    "North Texas",
+    "Central Texas"
    ],
    "tier": 1,
    "lenient": [
@@ -42,6 +60,16 @@
       "Lone Star State"
      ],
      "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "West Texas",
+      "East Texas",
+      "South Texas",
+      "North Texas",
+      "Central Texas"
+     ],
+     "line": "Part of Texas, and the deep hands you the whole state."
     }
    ]
   },
@@ -72,7 +100,10 @@
     "NYS",
     "Empire State",
     "Nueva York",
-    "State of New York"
+    "State of New York",
+    "Upstate New York",
+    "Upstate NY",
+    "Western New York"
    ],
    "tier": 1,
    "lenient": [
@@ -81,6 +112,14 @@
       "Empire State"
      ],
      "line": "{said} is a nickname off a number plate. The question wanted a state. The deep has done the rest. Counted."
+    },
+    {
+     "said": [
+      "Upstate New York",
+      "Upstate NY",
+      "Western New York"
+     ],
+     "line": "Part of New York, and the deep hands you the whole state."
     }
    ]
   },
@@ -1048,7 +1087,10 @@
   {
    "answer": "Northern Mariana Islands",
    "aliases": [
-    "Northern Marianas"
+    "Northern Marianas",
+    "Marianas",
+    "Mariana Islands",
+    "Saipan"
    ],
    "reason": "A US territory, not a state."
   },
@@ -1060,10 +1102,7 @@
    "answer": "New York City",
    "aliases": [
     "NYC",
-    "The Big Apple",
-    "Manhattan",
-    "Brooklyn",
-    "Long Island"
+    "The Big Apple"
    ],
    "reason": "A city, not a state. The state around it would have counted."
   },
@@ -1089,7 +1128,35 @@
     "San Diego",
     "Phoenix",
     "Orlando",
-    "Memphis"
+    "Memphis",
+    "Austin",
+    "Portland",
+    "Philly",
+    "Pittsburgh",
+    "Salt Lake City",
+    "Baltimore",
+    "Cleveland",
+    "Cincinnati",
+    "St Louis",
+    "Minneapolis",
+    "Anchorage",
+    "Juneau",
+    "Sacramento",
+    "Albany",
+    "Key West",
+    "San Antonio",
+    "Charlotte",
+    "Columbus",
+    "Milwaukee",
+    "Tampa",
+    "Buffalo",
+    "Savannah",
+    "Boise",
+    "Tucson",
+    "Albuquerque",
+    "Santa Fe",
+    "Malibu",
+    "Beverly Hills"
    ],
    "reason": "A city, not a state."
   },
@@ -1133,26 +1200,92 @@
     "Bible Belt",
     "East Coast",
     "West Coast",
-    "Pacific Northwest"
+    "Pacific Northwest",
+    "Appalachia",
+    "Southwest",
+    "Northeast",
+    "Southeast",
+    "Northwest",
+    "Great Plains",
+    "Rust Belt",
+    "Sun Belt",
+    "Silicon Valley",
+    "Bay Area",
+    "Cape Cod",
+    "Mid-Atlantic",
+    "Gulf Coast",
+    "Four Corners"
    ],
    "reason": "A region, not a state."
+  },
+  {
+   "answer": "Kansas City",
+   "reason": "A city, and most of it sits in a different state from its name. Either state would have counted."
+  },
+  {
+   "answer": "Oklahoma City",
+   "reason": "A city: the capital of the state you nearly named, which would have counted."
+  },
+  {
+   "answer": "Iowa City",
+   "reason": "A city. The state you nearly named would have counted."
+  },
+  {
+   "answer": "Virginia Beach",
+   "reason": "A city. The state it sits in would have counted."
+  },
+  {
+   "answer": "Manhattan",
+   "aliases": [
+    "Brooklyn",
+    "Queens",
+    "Bronx",
+    "Staten Island"
+   ],
+   "reason": "A borough of New York City, not a state. The state around it would have counted."
+  },
+  {
+   "answer": "Long Island",
+   "reason": "An island, not a state. It belongs to New York, which would have counted."
+  },
+  {
+   "answer": "Samoa",
+   "aliases": [
+    "Western Samoa"
+   ],
+   "reason": "An independent country. Its neighbour American Samoa is a US territory, but neither is a state."
+  },
+  {
+   "answer": "Ontario",
+   "aliases": [
+    "Quebec",
+    "British Columbia",
+    "Alberta",
+    "Manitoba",
+    "Saskatchewan",
+    "Nova Scotia",
+    "New Brunswick",
+    "Newfoundland",
+    "Prince Edward Island",
+    "Yukon",
+    "Nunavut"
+   ],
+   "reason": "A Canadian province, not a US state."
+  },
+  {
+   "answer": "Baja California",
+   "aliases": [
+    "Baja",
+    "Baja California Sur"
+   ],
+   "reason": "A state, but Mexico's. California is the one just over the border."
   }
  ],
  "decoys": [
-  "Ontario",
-  "Quebec",
-  "British Columbia",
-  "Alberta",
-  "Manitoba",
-  "Saskatchewan",
-  "Nova Scotia",
   "Columbia",
-  "Kansas City",
   "Jefferson",
   "Sonora",
-  "Chihuahua",
-  "Baja California",
-  "Yukon"
+  "Chihuahua"
  ],
  "section": "World"
 }

@@ -262,6 +262,9 @@
     "Pork banger",
     "Snag",
     "Pork",
+    "Pork snag",
+    "Snorker",
+    "Mystery bag",
     "Frank",
     "Hot dog sausage",
     "Wiener",
@@ -285,6 +288,7 @@
     "Nakki",
     "White hot",
     "Saitenwürstchen",
+    "Red frankfurt",
     "Chouriço",
     "Mexican chorizo",
     "Spanish chorizo",
@@ -310,6 +314,9 @@
     "Cabanossi sausage",
     "Kabanossi sausage",
     "Cabanos sausage",
+    "Cabana",
+    "Kabana sausage",
+    "Cabana sausage",
     "Ndugghia",
     "'Nduja sausage",
     "Ndugghia sausage"
@@ -331,7 +338,8 @@
     "Butter chicken",
     "Chicken sausage",
     "Chicken banger",
-    "Chicken apple sausage"
+    "Chicken apple sausage",
+    "Chicken snag"
    ],
    "tier": 2
   },
@@ -418,7 +426,11 @@
     "Beef strips",
     "Polpette",
     "Beef sausage",
-    "Beef banger"
+    "Beef banger",
+    "Beef snag",
+    "BBQ sausage",
+    "Barbecue sausage",
+    "BBQ snag"
    ],
    "tier": 2
   },
@@ -758,7 +770,8 @@
     "Lamb sausage",
     "Lamb banger",
     "Mutton sausage",
-    "Mutton"
+    "Mutton",
+    "Lamb snag"
    ],
    "tier": 3
   },
@@ -2716,7 +2729,9 @@
    "answer": "Kangaroo sausage",
    "tier": 5,
    "aliases": [
-    "Roo sausage"
+    "Roo sausage",
+    "Roo snag",
+    "Kangaroo snag"
    ]
   },
   {
@@ -9145,7 +9160,9 @@
    "tier": 4,
    "aliases": [
     "Smokie",
-    "Smoked links"
+    "Smoked links",
+    "Smoky",
+    "Smokey"
    ]
   },
   {
@@ -9383,7 +9400,8 @@
     "Carniolan sausage",
     "Kransky sausage",
     "Kranjska klobasa sausage",
-    "Krainer sausage"
+    "Krainer sausage",
+    "Kransky dog"
    ]
   },
   {
@@ -9453,7 +9471,12 @@
     "Belgium sausage",
     "Belgium",
     "Luncheon sausage",
-    "Fritz sausage"
+    "Fritz sausage",
+    "Windsor sausage",
+    "Empire sausage",
+    "Byron sausage",
+    "Bung fritz",
+    "German sausage"
    ]
   },
   {
@@ -9616,7 +9639,11 @@
    "aliases": [
     "Cheese sausage",
     "Cheese-filled sausage",
-    "Käsekrainer sausage"
+    "Käsekrainer sausage",
+    "Cheese kransky",
+    "Cheesy kransky",
+    "Cheese kranski",
+    "Cheese snag"
    ]
   },
   {
@@ -9633,7 +9660,9 @@
    "answer": "Beef stick",
    "tier": 5,
    "aliases": [
-    "Meat stick"
+    "Meat stick",
+    "Twiggy stick",
+    "Twiggies"
    ]
   },
   {
@@ -9720,6 +9749,51 @@
    ]
   },
   {
+   "answer": "Thin sausage",
+   "tier": 5,
+   "aliases": [
+    "Thin snag",
+    "Thin beef sausage"
+   ]
+  },
+  {
+   "answer": "Thick sausage",
+   "tier": 5,
+   "aliases": [
+    "Thick snag",
+    "Thick beef sausage"
+   ]
+  },
+  {
+   "answer": "Beef and onion sausage",
+   "tier": 5,
+   "aliases": [
+    "Beef and onion"
+   ]
+  },
+  {
+   "answer": "Lamb and rosemary sausage",
+   "tier": 5,
+   "aliases": [
+    "Lamb and rosemary"
+   ]
+  },
+  {
+   "answer": "Chicken and herb sausage",
+   "tier": 5,
+   "aliases": [
+    "Chicken and herb"
+   ]
+  },
+  {
+   "answer": "Strasburg",
+   "tier": 5,
+   "aliases": [
+    "Stras",
+    "Strassburg"
+   ]
+  },
+  {
    "answer": "Farinheira",
    "tier": 5,
    "aliases": [
@@ -9760,7 +9834,8 @@
    "aliases": [
     "Ring baloney",
     "Ring bologna sausage",
-    "Ring baloney sausage"
+    "Ring baloney sausage",
+    "Ring sausage"
    ]
   },
   {
@@ -10253,6 +10328,30 @@
   {
    "answer": "Ossenworst",
    "tier": 5
+  },
+  {
+   "answer": "Sremska",
+   "tier": 5,
+   "aliases": [
+    "Sremska kobasica"
+   ]
+  },
+  {
+   "answer": "Democracy sausage",
+   "tier": 5,
+   "aliases": [
+    "Democracy snag",
+    "Election sausage",
+    "Election day sausage",
+    "Polling booth sausage"
+   ]
+  },
+  {
+   "answer": "Bunnings snag",
+   "tier": 5,
+   "aliases": [
+    "Bunnings sausage"
+   ]
   },
   {
    "answer": "Lucanica",

@@ -6,7 +6,7 @@ Rules: Any Greek god, goddess, Titan or primordial deity, by a Greek name. Heroe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (247 answers)
+## Accepted now (253 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (45)
 
-- Rhea — Rheia | Rea | Ria
+- Rhea — Rheia | Rea | Ria | Reya
 - Selene — Mene | Selini
 - Eos
 - Hypnos
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Furies — Erinyes | Eumenides | Fury | Erinys | Erinnyes | Three Furies
 - Adonis — Adonis of Byblos
 
-### Tier 4: obscure (76)
+### Tier 4: obscure (77)
 
 - Coeus — Koios
 - Crius — Kreios
@@ -168,8 +168,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cybele — Kybele | Mother of the Gods | Meter Theon
 - Typhon — Typhoeus | Typhaon | Typhos
 - Echidna
+- Chiron — Cheiron
 
-### Tier 5: expert (98)
+### Tier 5: expert (102)
 
 - Aglaea — Aglaia
 - Euphrosyne
@@ -269,13 +270,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cymopoleia — Kymopoleia
 - Pandia
 - Amphiaraus — Amphiaraos
+- Electra — Elektra
+- Ladon
+- Tithonus — Tithonos
+- Medea
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Ophion
 - Phanes — Protogonos
+- Dolos
 
-## Refused on purpose (31)
+## Refused on purpose (34)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -298,15 +304,18 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Faunus — "Roman, though he has a Greek look-alike."
 - Sol | Luna | Terra | Tellus | Somnus | Fortuna | Liber | Bellona | Nox | Latona | Discordia | Lucina | Juventas | Salacia | Victoria | Libera | Dis Pater | Lucifer | Vesper | Parcae | Gratiae | Aquilo | Favonius | Auster — "A Roman name. The Greeks had their own."
 - Achilles — "Half-divine, wholly mortal. Ask his heel."
-- Odysseus | Ulysses | Perseus | Theseus | Jason | Orpheus | Hector | Ajax | Bellerophon | Agamemnon | Oedipus | Icarus | Daedalus | Narcissus | Midas | Paris | Helen of Troy | Sisyphus | Tantalus | Atalanta — "A mortal hero, however cunning."
+- Odysseus | Ulysses | Perseus | Theseus | Jason | Orpheus | Hector | Ajax | Bellerophon | Agamemnon | Oedipus | Icarus | Daedalus | Narcissus | Midas | Paris | Helen of Troy | Sisyphus | Tantalus | Atalanta | Philoctetes — "A mortal hero, however cunning."
 - Pandora — "The first mortal woman. The jar was her undoing."
 - Medusa | Gorgon | Gorgons — "A Gorgon. A monster, not a goddess."
-- Minotaur | Cerberus | Hydra | Cyclops | Chimera | Pegasus | Sphinx | Centaur | Harpy | Siren | Scylla | Charybdis | Python | Satyr | Brontes | Steropes | Cyclopes — "A monster, not a god."
+- Minotaur | Cerberus | Hydra | Cyclops | Chimera | Pegasus | Sphinx | Centaur | Harpy | Siren | Scylla | Charybdis | Python | Satyr | Brontes | Steropes | Cyclopes | Polyphemus — "A monster, not a god."
 - Titan | Titans — "Which Titan? There were twelve in the first generation alone."
 - Olympus | Mount Olympus — "The mountain, not a god."
-- Odin | Thor | Loki | Freya — "Norse, not Greek."
+- Odin | Thor | Loki | Freya | Mimir | Baldur | Heimdall | Frigg — "Norse, not Greek."
 - Ra | Osiris | Isis | Anubis | Horus — "Egyptian, not Greek."
 - Cthulhu — "Not Greek. A monster from H. P. Lovecraft's stories."
 - Xena — "A warrior princess from 1990s television."
 - Olympians | Olympian | Twelve Olympians | Olympian gods — "Which Olympian? There were twelve on the mountain."
 - God of war | Goddess of war | God of the sea | God of thunder | God of the underworld | God of wine | God of love | Goddess of love | Goddess of wisdom | Goddess of the hunt | King of the gods | Queen of the gods | Sun god | Messenger god | Messenger of the gods — "That is a title, not a name. Who held it?"
+- Endymion — "A mortal shepherd. The Moon loved him and he sleeps forever, but he never became a god."
+- Percy Jackson | Annabeth | Annabeth Chase — "A demigod of modern books. Half a god doesn't count."
+- Death | Victory | Night | Rainbow | Sleep | Strife | Discord | Fortune | Justice | Peace | Chance | Revenge | Wisdom | Sun | Dawn | Sea | Sky — "A translation, not a name. Name the god in Greek and it counts."

@@ -242,7 +242,8 @@
     "Austrian Revolution of 1848",
     "Austrian Revolution",
     "Italian revolutions of 1848",
-    "Sicilian revolution of 1848"
+    "Sicilian revolution of 1848",
+    "Springtime of Nations"
    ],
    "tier": 2
   },
@@ -511,7 +512,8 @@
     "1798 Rising",
     "Irish Revolt of 1798",
     "Irish Uprising of 1798",
-    "Irish Rising of 1798"
+    "Irish Rising of 1798",
+    "Battle of Vinegar Hill"
    ],
    "tier": 3
   },
@@ -578,7 +580,8 @@
     "Revolution of 1952",
     "23 July Revolution",
     "Free Officers' Revolution",
-    "Egyptian"
+    "Egyptian",
+    "Lotus Revolution"
    ],
    "tier": 3
   },
@@ -833,9 +836,41 @@
     "Battle of the Eureka Stockade",
     "Eureka",
     "Eureka Revolt",
-    "Eureka Rising"
+    "Eureka Rising",
+    "Eureka flag"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Eureka flag"
+     ],
+     "line": "The flag, not the fight, but the deep knows which stockade flew it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Rum Rebellion",
+   "aliases": [
+    "Rum Rebellion of 1808",
+    "1808 Rum Rebellion",
+    "Overthrow of Bligh",
+    "Deposition of Bligh",
+    "Bligh's overthrow",
+    "Rum Corps rebellion",
+    "Rum Revolt",
+    "Rum Corps"
+   ],
+   "tier": 3,
+   "lore": "In 1808 the New South Wales Corps marched on Government House in Sydney and deposed Governor Bligh, of the Bounty: Australia's only armed takeover.",
+   "lenient": [
+    {
+     "said": [
+      "Rum Corps"
+     ],
+     "line": "The Rum Corps were the rebels, and the rising was theirs. Counted."
+    }
+   ]
   },
   {
    "answer": "Indonesian National Revolution",
@@ -912,7 +947,9 @@
    "answer": "Umbrella Revolution",
    "aliases": [
     "Umbrella Movement",
-    "Umbrella"
+    "Umbrella",
+    "Occupy Central",
+    "Occupy Central with Love and Peace"
    ],
    "tier": 4
   },
@@ -1624,6 +1661,19 @@
    "tier": 4
   },
   {
+   "answer": "Castle Hill convict rebellion",
+   "aliases": [
+    "Castle Hill rebellion",
+    "Castle Hill Rebellion of 1804",
+    "Castle Hill rising",
+    "Castle Hill uprising",
+    "Second Battle of Vinegar Hill",
+    "Vinegar Hill"
+   ],
+   "tier": 4,
+   "lore": "Irish convicts rose at Castle Hill, west of Sydney, in 1804. The troops broke them at a spot later called Vinegar Hill, after the Irish battle of 1798."
+  },
+  {
    "answer": "Revolt of Masaniello",
    "aliases": [
     "Masaniello's revolt",
@@ -2229,7 +2279,9 @@
   {
    "answer": "June Democratic Struggle",
    "aliases": [
-    "June Democracy Movement"
+    "June Democracy Movement",
+    "June Struggle",
+    "June Democratic Uprising"
    ],
    "tier": 5
   },
@@ -2901,6 +2953,48 @@
    "tier": 5
   },
   {
+   "answer": "June Revolution",
+   "aliases": [
+    "June Revolution of 1924",
+    "Albanian June Revolution"
+   ],
+   "tier": 5,
+   "lore": "Albania, 1924: Fan Noli's rising drove out Ahmet Zogu, who was back in power by Christmas."
+  },
+  {
+   "answer": "Geneva Revolution",
+   "aliases": [
+    "Geneva Revolution of 1782",
+    "Genevan Revolution"
+   ],
+   "tier": 5,
+   "lore": "Geneva's citizens took their city in 1782, until French, Sardinian and Bernese troops put them down."
+  },
+  {
+   "answer": "Corsican Revolution",
+   "aliases": [
+    "Corsican revolt"
+   ],
+   "tier": 5,
+   "lore": "Corsica's long rising against Genoa from 1729, which made Pasquale Paoli's island a republic until France took it in 1769."
+  },
+  {
+   "answer": "Neapolitan Revolution",
+   "aliases": [
+    "Neapolitan Revolution of 1820"
+   ],
+   "tier": 5,
+   "lore": "In 1820 a rising in Naples forced King Ferdinand to grant a constitution, until Austrian troops took it back."
+  },
+  {
+   "answer": "Jeans Revolution",
+   "aliases": [
+    "Denim Revolution"
+   ],
+   "tier": 5,
+   "lore": "Belarus, 2006: protesters waved denim after police seized a flag at a rally."
+  },
+  {
    "answer": "Revolt of the Ciompi",
    "aliases": [
     "Ciompi revolt",
@@ -3027,7 +3121,11 @@
     "May Fourth Movement",
     "Green Movement",
     "Yellow vests",
-    "Gilets jaunes"
+    "Gilets jaunes",
+    "Wave Hill walk-off",
+    "Gurindji strike",
+    "Sunflower Movement",
+    "Sunflower Student Movement"
    ],
    "reason": "A movement for reform, not a revolution."
   },
@@ -3081,7 +3179,8 @@
    "aliases": [
     "US Civil War",
     "War Between the States",
-    "Civil War"
+    "Civil War",
+    "Boshin War"
    ],
    "reason": "A civil war, not a revolution."
   },
@@ -3207,12 +3306,19 @@
     "Ho Chi Minh",
     "Karl Marx",
     "Marx",
-    "Bonnie Prince Charlie"
+    "Bonnie Prince Charlie",
+    "Ned Kelly",
+    "Kelly Gang",
+    "Peter Lalor"
    ],
    "reason": "A revolutionary, not a revolution. Name the rising itself."
   },
   {
    "answer": "Animal Farm",
+   "aliases": [
+    "Rebellion of the animals",
+    "Manor Farm"
+   ],
    "reason": "A novel. Its revolution only mirrors a real one."
   },
   {
@@ -3234,7 +3340,13 @@
     "Revolutionary Road",
     "Hamilton",
     "Braveheart",
-    "Revolution 9"
+    "Revolution 9",
+    "Beatles Revolution",
+    "Revolution by the Beatles",
+    "The Beatles",
+    "Fight Club",
+    "Project Mayhem",
+    "The Matrix"
    ],
    "reason": "From a story or a song, not from history."
   },
@@ -3242,9 +3354,82 @@
    "answer": "Indian independence movement",
    "aliases": [
     "Indian freedom struggle",
-    "Indian freedom movement"
+    "Indian freedom movement",
+    "Korean independence movement"
    ],
    "reason": "A long struggle with many risings in it. Name one of them."
+  },
+  {
+   "answer": "William Bligh",
+   "aliases": [
+    "Bligh",
+    "Governor Bligh",
+    "Captain Bligh"
+   ],
+   "reason": "Overthrown twice, once at sea and once on land, but a man, not a revolution."
+  },
+  {
+   "answer": "The Dismissal",
+   "aliases": [
+    "Whitlam Dismissal",
+    "Dismissal of Whitlam",
+    "Dismissal of Gough Whitlam",
+    "1975 constitutional crisis"
+   ],
+   "reason": "A prime minister sacked by the governor-general in 1975: a constitutional crisis, not a revolution."
+  },
+  {
+   "answer": "Federation",
+   "aliases": [
+    "Federation of Australia",
+    "Australian Federation"
+   ],
+   "reason": "Six colonies joining by vote in 1901: a federation, not a revolution."
+  },
+  {
+   "answer": "1967 referendum",
+   "reason": "A vote that changed the Constitution, carried by more than 90 per cent, not a revolution."
+  },
+  {
+   "answer": "Great Shearers' Strike",
+   "aliases": [
+    "Shearers' strike",
+    "1891 shearers' strike",
+    "Great Strike of 1917",
+    "General strike",
+    "Maritime strike"
+   ],
+   "reason": "A strike, however hard fought, not a revolution."
+  },
+  {
+   "answer": "Cronulla riots",
+   "aliases": [
+    "Cronulla riot",
+    "Lambing Flat riots",
+    "Lambing Flat riot",
+    "Gordon Riots",
+    "London riots"
+   ],
+   "reason": "Riots, not a rising against those in power."
+  },
+  {
+   "answer": "Revolution of the Earth",
+   "aliases": [
+    "Earth's revolution",
+    "Earth's orbit",
+    "Earth around the Sun",
+    "Earth going around the Sun",
+    "Orbit",
+    "One orbit",
+    "One full turn",
+    "Full turn",
+    "360 degrees",
+    "Revolutions per minute",
+    "RPM",
+    "33 rpm",
+    "45 rpm"
+   ],
+   "reason": "The other kind: one lap of the Sun. The deep wants the kind that topples kings."
   }
  ],
  "decoys": [

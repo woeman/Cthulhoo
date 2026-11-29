@@ -14,7 +14,8 @@
     "Carcharodon",
     "Carcharodon carcharias",
     "White death",
-    "Great white pointer"
+    "Great white pointer",
+    "Pointer"
    ],
    "tier": 1
   },
@@ -56,7 +57,9 @@
     "Lake Nicaragua shark",
     "Nicaragua shark",
     "Bullie",
-    "River whaler"
+    "River whaler",
+    "Freshwater whaler",
+    "Swan River whaler"
    ],
    "tier": 1
   },
@@ -224,9 +227,18 @@
     "Squatina",
     "Angel",
     "Squatinidae",
-    "Squatina squatina"
+    "Squatina squatina",
+    "Monkfish"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Monkfish"
+     ],
+     "line": "Usually an anglerfish these days, but an old name for the angel shark. Counted."
+    }
+   ]
   },
   {
    "answer": "Leopard Shark",
@@ -284,7 +296,9 @@
     "Grey nurse",
     "Grey nurses",
     "Gray nurse",
-    "Ragged tooth"
+    "Ragged tooth",
+    "Spotted ragged-tooth",
+    "Spotted raggie"
    ],
    "tier": 2
   },
@@ -358,7 +372,9 @@
     "Hexanchus",
     "Bluntnose Sixgill Shark",
     "Hexanchus griseus",
-    "Hexanchidae"
+    "Hexanchidae",
+    "Bluntnose sixgill",
+    "Bluntnose shark"
    ],
    "tier": 3
   },
@@ -369,7 +385,8 @@
     "Broadnose Sevengill Shark",
     "Notorynchus cepedianus",
     "Notorynchus",
-    "Broadnose sevengill"
+    "Broadnose sevengill",
+    "Broadnose shark"
    ],
    "tier": 3
   },
@@ -688,7 +705,9 @@
    "answer": "Mackerel Shark",
    "aliases": [
     "Lamnidae",
-    "Lamniformes"
+    "Lamniformes",
+    "Lamnid",
+    "Lamnids"
    ],
    "tier": 3
   },
@@ -890,7 +909,8 @@
    "aliases": [
     "Nebrius ferrugineus",
     "Nebrius",
-    "Tawny nurse"
+    "Tawny nurse",
+    "Tawny shark"
    ],
    "tier": 4
   },
@@ -926,7 +946,8 @@
   {
    "answer": "Ornate Wobbegong",
    "aliases": [
-    "Orectolobus ornatus"
+    "Orectolobus ornatus",
+    "Ornate wobby"
    ],
    "tier": 4
   },
@@ -1830,7 +1851,9 @@
    "answer": "Grey Bamboo Shark",
    "aliases": [
     "Chiloscyllium griseum",
-    "Gray Bamboo Shark"
+    "Gray Bamboo Shark",
+    "Grey carpet shark",
+    "Gray carpet shark"
    ],
    "tier": 5
   },
@@ -2209,7 +2232,12 @@
   {
    "answer": "Jaws",
    "aliases": [
-    "Bruce"
+    "Bruce",
+    "Lenny",
+    "Lenny the shark",
+    "Don Lino",
+    "Frankie",
+    "Jabberjaw"
    ],
    "reason": "Fictional. A great white, if you want the species."
   },

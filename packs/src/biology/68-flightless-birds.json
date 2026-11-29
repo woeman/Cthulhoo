@@ -12,9 +12,21 @@
     "Spheniscidae",
     "Sphenisciformes",
     "Penguin bird",
-    "Pengwen"
+    "Pengwen",
+    "Penguin chick",
+    "Baby penguin",
+    "Manchot"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Penguin chick",
+      "Baby penguin"
+     ],
+     "line": "Young, and it won't fly when it grows up either. Counted."
+    }
+   ]
   },
   {
    "answer": "Ostrich",
@@ -40,9 +52,20 @@
     "Emew",
     "Eemu",
     "Emue",
-    "Eemoo"
+    "Eemoo",
+    "Emu chick",
+    "Baby emu"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Emu chick",
+      "Baby emu"
+     ],
+     "line": "Young, and it won't fly when it grows up either. Counted."
+    }
+   ]
   },
   {
    "answer": "Kiwi",
@@ -50,9 +73,20 @@
     "Kiwi bird",
     "Apteryx",
     "Keewee",
-    "Kiwee"
+    "Kiwee",
+    "Kiwi chick",
+    "Baby kiwi"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Kiwi chick",
+      "Baby kiwi"
+     ],
+     "line": "Young, and it won't fly when it grows up either. Counted."
+    }
+   ]
   },
   {
    "answer": "Dodo",
@@ -270,7 +304,8 @@
    "answer": "Steamer Duck",
    "aliases": [
     "Tachyeres",
-    "Flightless duck"
+    "Flightless duck",
+    "Flightless steamer duck"
    ],
    "tier": 3
   },
@@ -753,7 +788,8 @@
    "answer": "Apteribis",
    "aliases": [
     "Hawaiian Ibis",
-    "Hawaiian Flightless Ibis"
+    "Hawaiian Flightless Ibis",
+    "Flightless ibis"
    ],
    "tier": 5
   },
@@ -1093,6 +1129,14 @@
    ],
    "tier": 6,
    "lore": "The smallest flightless bird alive, found on a single island in the South Atlantic."
+  },
+  {
+   "answer": "New Caledonian Rail",
+   "aliases": [
+    "New Caledonian wood rail"
+   ],
+   "tier": 6,
+   "lore": "A flightless rail of New Caledonia's forests, last seen for certain in 1904."
   }
  ],
  "traps": [
@@ -1304,7 +1348,14 @@
     "Brolga",
     "Bustard",
     "Rainbow lorikeet",
-    "Lorikeet"
+    "Lorikeet",
+    "Seagull",
+    "Sparrow",
+    "Albatross",
+    "Wedge-tailed eagle",
+    "Eagle",
+    "Night parrot",
+    "Ground parrot"
    ],
    "reason": "It flies perfectly well. Australia's flightless ones are bigger."
   },
@@ -1319,7 +1370,8 @@
     "Big Bird",
     "Tweety",
     "Chicken Little",
-    "Foghorn Leghorn"
+    "Foghorn Leghorn",
+    "Tux"
    ],
    "reason": "A character, not a kind of bird."
   },

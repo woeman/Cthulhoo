@@ -6,16 +6,16 @@ Rules: Any philosopher of the ancient Greek-speaking world, from the Presocratic
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (243 answers)
+## Accepted now (245 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Socrates — Sokrates | Socrates of Athens
-- Plato — Platon | Aristocles | Plto
+- Socrates — Sokrates | Socrates of Athens | Socratic method | Socratic dialogue
+- Plato — Platon | Aristocles | Plto | Play-Doh | Plato's cave | Platonic love
 - Aristotle — Aristoteles | Aristotle of Stagira | The Stagirite
-- Pythagoras — Pythagoras of Samos | Pythagoras of Croton
+- Pythagoras — Pythagoras of Samos | Pythagoras of Croton | Pythagoras' theorem | Pythagorean theorem
 - Diogenes of Sinope — Diogenes | Diogenes the Cynic
 - Epicurus — Epikouros | Epicurus of Samos
 
@@ -129,7 +129,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cleobulus
 - Chilon — Chilo | Chilon of Sparta | Chilo of Sparta
 
-### Tier 5: expert (134)
+### Tier 5: expert (136)
 
 - Periander
 - Anacharsis
@@ -265,19 +265,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Basil of Caesarea — Basil the Great | Saint Basil
 - Gregory of Nazianzus — Gregory Nazianzen | Gregory the Theologian
 - Nemesius — Nemesius of Emesa
+- Thrasyllus — Thrasyllus of Mendes | Thrasyllus of Alexandria
+- Perictione
 
 ### Tier 6: rare jackpots (2)
 
 - Cratylus
 - Diogenes of Oenoanda — Diogenes of Oinoanda
 
-## Refused on purpose (14)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Cicero | Marcus Tullius Cicero | Seneca | Seneca the Younger | Lucretius | Boethius | Augustine | Saint Augustine | Augustine of Hippo | Apuleius | Cato the Younger | Cato the Elder | Varro | Pliny the Elder | Pliny — "A Roman who wrote in Latin, not Greek."
 - Confucius | Buddha | Gautama Buddha | Siddhartha Gautama | Laozi | Lao Tzu | Lao-Tse | Mencius | Zhuangzi | Chuang Tzu | Sun Tzu | Chanakya | Mozi — "A sage of ancient Asia, not of Greece."
-- Immanuel Kant | Kant | Descartes | René Descartes | Nietzsche | Friedrich Nietzsche | Hegel | Karl Marx | Marx | Spinoza | David Hume | Hume | John Locke | Locke | Thomas Hobbes | Hobbes | Rousseau | Voltaire | Sartre | Wittgenstein | Bertrand Russell | Kierkegaard | Machiavelli | Thomas Aquinas | Aquinas | Avicenna | Averroes | Maimonides | Erasmus | Schopenhauer | Heidegger | Camus | Simone de Beauvoir | Galileo | Copernicus | Isaac Newton | Newton | Leonardo da Vinci — "A philosopher, but not of ancient Greece."
+- Immanuel Kant | Kant | Descartes | René Descartes | Nietzsche | Friedrich Nietzsche | Hegel | Karl Marx | Marx | Spinoza | David Hume | Hume | John Locke | Locke | Thomas Hobbes | Hobbes | Rousseau | Voltaire | Sartre | Wittgenstein | Bertrand Russell | Kierkegaard | Machiavelli | Thomas Aquinas | Aquinas | Avicenna | Averroes | Maimonides | Erasmus | Schopenhauer | Heidegger | Camus | Simone de Beauvoir | Galileo | Copernicus | Isaac Newton | Newton | Leonardo da Vinci | Peter Singer | Singer | John Anderson | David Chalmers | Chalmers | Michael Psellos | Psellos | Psellus | Gemistus Pletho — "A philosopher, but not of ancient Greece."
 - Herodotus | Thucydides | Polybius | Strabo | Pausanias | Diodorus Siculus — "A historian or geographer rather than a philosopher."
 - Homer | Hesiod | Sophocles | Euripides | Aeschylus | Aristophanes | Sappho | Aesop | Pindar | Menander — "A poet, playwright or storyteller rather than a philosopher."
 - Pericles | Alexander the Great | Leonidas | Lycurgus | Themistocles | Alcibiades | Demosthenes | Draco | Philip of Macedon — "A statesman, soldier or orator rather than a philosopher."
@@ -289,3 +291,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Stoics | Stoicism | Cynics | Sophists | Epicureans | Presocratics | Neoplatonists | Sceptics | Skeptics | Peripatetics | Pythagoreans | Seven Sages | Atomists | Eleatics — "A whole school or group. Name one of its thinkers."
 - Nero | Caligula | Augustus | Hadrian | Constantine | Herod — "A ruler of the Roman world, not a philosopher."
 - Milo of Croton | Milo — "A champion wrestler and a follower of Pythagoras, but not a philosopher."
+- The Republic | Nicomachean Ethics | Symposium | Allegory of the cave | Meditations | Poetics | Metaphysics — "A book, not a philosopher. The deep wants whoever wrote it."
