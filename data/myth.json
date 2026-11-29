@@ -3008,12 +3008,12 @@
       "flavor": "He is only sleeping, they say, under a hill, with his knights around him. Try not to wake them.",
       "rules": "Anyone from the legends of King Arthur, from the Welsh tales and Geoffrey of Monmouth to Malory, Tennyson and later retellings on page and screen. The writers who told the tales don't count.",
       "answers": [
-        {"answer": "King Arthur", "aliases": ["Arthur", "Arthur Pendragon", "Artorius", "Arturus", "The Once and Future King", "Wart", "Arthur of Britain", "Arthur Rex", "Artus", "Artie", "Artoria", "Artoria Pendragon", "Arthur, King of the Britons", "Prince Arthur"], "tier": 1, "lore": "In 1191 the monks of Glastonbury said they had dug up his grave, under a lead cross that named him.", "lenient": [{"said": ["Wart"], "line": "What Merlin called him as a boy, in one book. The deep counts the king he grew into."}, {"said": ["Artoria", "Artoria Pendragon"], "line": "Arthur as a girl, from an anime game. The legend has survived worse. Counted."}]},
+        {"answer": "King Arthur", "aliases": ["Arthur", "Arthur Pendragon", "Artorius", "Arturus", "The Once and Future King", "Wart", "Arthur of Britain", "Arthur Rex", "Artus", "Artie", "Artoria", "Artoria Pendragon", "Arthur, King of the Britons", "Prince Arthur"], "tier": 1, "lore": "In 1191 the monks of Glastonbury said they had dug up his grave, under a lead cross that named him.", "lenient": [{"said": ["Wart"], "line": "What Merlin called him as a boy, in one book. The deep counts the king he grew into."}, {"said": ["Artoria", "Artoria Pendragon"], "line": "Arthur as a girl, from an anime game. The legend has survived worse. Counted."}, {"said": ["The Once and Future King"], "line": "His epitaph, and T. H. White's title, but it can only be him. Counted."}]},
         {"answer": "Merlin", "aliases": ["Myrddin", "Merlyn", "Merlinus", "Myrddin Wyllt", "Merlin Ambrosius", "Myrddin Emrys", "Emrys", "Merlinus Ambrosius", "Merlin the Wizard", "Merlin the Magician", "Merlin Emrys", "Ambrosius Merlinus", "Dragoon the Great", "Dragoon"], "tier": 1, "lore": "Fathered by a spirit, says Geoffrey of Monmouth. T. H. White had him live backwards through time, remembering the future.", "lenient": [{"said": ["Dragoon", "Dragoon the Great"], "line": "Merlin in an old-man disguise, on television. The beard fooled nobody. Counted."}]},
         {"answer": "Lancelot", "aliases": ["Launcelot", "Lancelot du Lac", "Lancelot of the Lake", "Lancelot du Lake", "Sir Lancelot the Brave", "Sir Lancelot", "Launcelot du Lake", "Sir Launcelot", "Sir Lancelot du Lac", "Sir Lancelot of the Lake", "Sir Lancelot du Lake", "Sir Launcelot du Lake"], "tier": 1},
         {"answer": "Guinevere", "aliases": ["Gwenhwyfar", "Guenevere", "Guinever", "Guanhumara", "Ginevra", "Gwen", "Guenievre", "Wenneuereia", "Queen Guinevere"], "tier": 1},
         {"answer": "Morgan le Fay", "aliases": ["Morgana", "Morgan", "Morgaine", "Morgain", "Morgen", "Morgan la Fée", "Morgana le Fay", "Queen Morgan le Fay", "Fata Morgana", "Morgana Pendragon", "Lady Morgana"], "tier": 1},
-        {"answer": "Galahad", "aliases": ["Galaad", "Sir Galahad the Pure", "Sir Galahad", "Sir Galaad"], "tier": 1, "lore": "So pure he could sit safely in the Siege Perilous, the seat at the Round Table that destroyed anyone else."},
+        {"answer": "Galahad", "aliases": ["Galaad", "Sir Galahad the Pure", "Sir Galahad", "Sir Galaad", "Lancelot's son", "Son of Lancelot"], "tier": 1, "lore": "So pure he could sit safely in the Siege Perilous, the seat at the Round Table that destroyed anyone else.", "lenient": [{"said": ["Lancelot's son", "Son of Lancelot"], "line": "A description, not a name, but only one knight fits it. Counted."}]},
         {"answer": "Gawain", "aliases": ["Gawaine", "Gwalchmai", "Gauvain", "Walwen", "Gawan", "Walwanus", "Sir Gawain", "Gwaine", "Sir Gawaine", "Sir Gwalchmai", "Sir Gauvain", "Sir Walwen", "Sir Gawan", "Sir Walwanus", "Sir Gwaine"], "tier": 1, "lore": "His strength grew all morning until noon and waned after it, like the sun's."},
         {"answer": "Mordred", "aliases": ["Modred", "Medrawd", "Medraut", "Modredus", "Sir Mordred", "Mordred Pendragon", "Sir Modred", "Sir Medrawd", "Sir Medraut", "Sir Modredus", "Sir Mordred Pendragon"], "tier": 1, "lore": "Arthur's nephew, or in later tellings his son. They killed each other at the Battle of Camlann."},
         {"answer": "Percival", "aliases": ["Perceval", "Parsifal", "Parzival", "Peredur", "Percivale", "Perlesvaus", "Sir Percival", "Percivale de Galis", "Perceval le Gallois", "Perceval of Wales", "Percival of Wales", "Sir Perceval", "Sir Parsifal", "Sir Parzival", "Sir Peredur", "Sir Percivale", "Sir Perlesvaus", "Sir Percivale de Galis", "Sir Perceval le Gallois", "Sir Perceval of Wales", "Sir Percival of Wales"], "tier": 1},
@@ -3031,7 +3031,7 @@
         {"answer": "Bors", "aliases": ["Bors de Ganis", "Bohort", "Sir Bors", "Bos", "Sir Bors de Ganis", "Sir Bohort", "Sir Bos"], "tier": 3},
         {"answer": "Pellinore", "aliases": ["Pellinor", "Sir Pellinore", "King Pellinore", "Sir Pellinor"], "tier": 3},
         {"answer": "Igraine", "aliases": ["Ygraine", "Igerna", "Ygerna", "Eigr", "Igrayne", "Queen Igraine"], "tier": 3},
-        {"answer": "Morgause", "aliases": ["Morgawse", "Margawse", "Queen Morgause", "Bellicent"], "tier": 3},
+        {"answer": "Morgause", "aliases": ["Morgawse", "Margawse", "Queen Morgause", "Bellicent", "Anna"], "tier": 3},
         {"answer": "Black Knight", "tier": 3},
         {"answer": "Elaine of Corbenic", "aliases": ["Elaine of Carbonek", "Lady Elaine of Corbenic", "Dame Elaine of Corbenic"], "tier": 3},
         {"answer": "Lot", "aliases": ["Lot of Orkney", "Loth", "King Lot"], "tier": 3},
@@ -3050,7 +3050,7 @@
         {"answer": "Lynette", "aliases": ["Linet", "Lynet", "Lynnette", "Lady Lynette", "Dame Lynette"], "tier": 3},
         {"answer": "Vortigern", "aliases": ["Gwrtheyrn", "King Vortigern"], "tier": 3, "lore": "A king whose tower kept falling down. The boy Merlin revealed two dragons fighting in a pool beneath it."},
         {"answer": "Questing Beast", "aliases": ["Beast Glatisant", "Glatisant"], "tier": 3, "lore": "A serpent's head, a leopard's body and the noise of hounds in its belly. Pellinore chased it all his life."},
-        {"answer": "Gorlois", "tier": 3, "lore": "Duke of Cornwall. Merlin disguised Uther as him for one night, and Arthur was the result."},
+        {"answer": "Gorlois", "aliases": ["Duke of Cornwall", "Duke Gorlois", "Gorlois of Cornwall"], "tier": 3, "lore": "Duke of Cornwall. Merlin disguised Uther as him for one night, and Arthur was the result."},
         {"answer": "Sir Robin", "aliases": ["Brave Sir Robin", "Robin", "Sir Robin the Not-Quite-So-Brave-as-Sir-Lancelot"], "tier": 3, "lore": "From Monty Python and the Holy Grail. When danger reared its ugly head, he bravely turned his tail and fled."},
         {"answer": "Knights Who Say Ni", "aliases": ["Knights of Ni", "Knight Who Says Ni", "Head Knight of Ni"], "tier": 3, "lore": "Monty Python's keepers of the sacred words. They demanded a shrubbery."},
         {"answer": "Dagonet", "aliases": ["Sir Dagonet"], "tier": 3},
@@ -3264,6 +3264,8 @@
         {"answer": "Historian", "aliases": ["Famous Historian"], "tier": 5},
         {"answer": "King of Swamp Castle", "aliases": ["Swamp Castle King"], "tier": 5},
         {"answer": "Not Dead Fred", "tier": 5},
+        {"answer": "Clarissant", "tier": 5, "lore": "Gawain's sister, in Chrétien's Perceval."},
+        {"answer": "Elaine of Benwick", "aliases": ["Elaine of Benoic", "Queen Elaine"], "tier": 5, "lore": "Lancelot's mother, the queen of Benwick."},
         {"answer": "Cabal", "aliases": ["Cafall", "Cavall"], "tier": 6, "lore": "Arthur's hound. Legend says he left a paw print in a stone while hunting a giant boar, and the stone came back whenever it was taken."},
         {"answer": "Amr", "aliases": ["Anir", "Amhar"], "tier": 6, "lore": "Arthur's son, killed by Arthur himself, say the old tales. His grave by a spring in Herefordshire never measured the same twice."},
         {"answer": "Feirefiz", "aliases": ["Feirefis", "Sir Feirefiz", "Sir Feirefis"], "tier": 6, "lore": "Parzival's half-brother, whose skin was patched black and white like a magpie's. The two fought before they knew each other."}
@@ -3281,7 +3283,8 @@
         {"answer": "Geoffrey of Monmouth", "aliases": ["Geoffrey", "Chrétien de Troyes", "Chretien", "Tennyson", "Alfred Tennyson", "Lord Tennyson", "T. H. White", "Wace", "Layamon", "Wolfram von Eschenbach", "Wolfram", "Mark Twain", "Nennius", "Richard Wagner", "Wagner", "Marie de France", "Robert de Boron", "Gottfried von Strassburg", "Hartmann von Aue", "Edmund Spenser", "Spenser", "John Steinbeck", "Steinbeck", "Mary Stewart", "Bernard Cornwell", "Monty Python"], "reason": "A writer who told the tales, not a character in them."},
         {"answer": "Dumbledore", "reason": "Harry Potter's headmaster, though he owes Merlin a debt."},
         {"answer": "King Lear", "aliases": ["Lear", "Leir", "Brutus of Troy", "Cymbeline", "Cordelia", "Bladud", "Locrinus", "Sabrina", "Gorboduc"], "reason": "From Geoffrey of Monmouth's history, but long before Arthur."},
-        {"answer": "Knights of the Round Table", "aliases": ["Round Table Knights"], "reason": "Which knight? Name one."}
+        {"answer": "Knights of the Round Table", "aliases": ["Round Table Knights"], "reason": "Which knight? Name one."},
+        {"answer": "Le Morte d'Arthur", "aliases": ["Morte d'Arthur", "The Mists of Avalon", "Idylls of the King", "Spamalot"], "reason": "A telling of the legends, not a character in them."}
       ]
     },
     {
@@ -4893,10 +4896,10 @@
       "flavor": "A hundred candles, a hundred stories. Blow out the last one and see who is still sitting with you.",
       "rules": "Any yokai, ghost, demon, beast or spirit of Japanese folklore and legend, Okinawan and Ainu ones included, by any romanisation, and the kami of Shinto myth too. Creatures made up for modern manga, anime, films and games don't count.",
       "answers": [
-        {"answer": "Kitsune", "aliases": ["Fox spirit", "Fox", "Japanese fox", "Kitsune spirit", "White fox", "Yōko", "Kitsune-sama"], "tier": 1, "lore": "A fox grows another tail every hundred years, some say, until it has nine."},
+        {"answer": "Kitsune", "aliases": ["Fox spirit", "Fox", "Japanese fox", "Kitsune spirit", "White fox", "Yōko", "Kitsune-sama", "Kitsune fox"], "tier": 1, "lore": "A fox grows another tail every hundred years, some say, until it has nine."},
         {"answer": "Kappa", "aliases": ["Kawatarō", "Kawako", "Kawappa", "Gatarō", "Water imp", "River imp", "River child", "Enkō", "Enkou"], "tier": 1, "lore": "A kappa must keep the water in the dish on its head. Bow to one and it will politely bow back, and spill it."},
         {"answer": "Tengu", "aliases": ["Long-nosed goblin", "Mountain goblin", "Daitengu", "Hanadaka-tengu"], "tier": 1},
-        {"answer": "Oni", "aliases": ["Ogre", "Demon", "Japanese demon", "Japanese ogre"], "tier": 1, "lenient": [{"said": ["Demon", "Ogre"], "line": "Every country has a {said}. The deep has assumed the Japanese one with horns. Counted."}]},
+        {"answer": "Oni", "aliases": ["Ogre", "Demon", "Japanese demon", "Japanese ogre", "Oni demon"], "tier": 1, "lenient": [{"said": ["Demon", "Ogre"], "line": "Every country has a {said}. The deep has assumed the Japanese one with horns. Counted."}]},
         {"answer": "Yūrei", "aliases": ["Yuurei", "Yuhrei", "Ghost", "Japanese ghost"], "tier": 1, "lenient": [{"said": ["Ghost"], "line": "Every country has ghosts. The deep has assumed a Japanese one with long black hair. Counted."}]},
         {"answer": "Tanuki", "aliases": ["Bake-danuki", "Raccoon dog", "Racoon dog", "Tanooki"], "tier": 1, "lore": "Pottery tanuki in straw hats, holding flasks of sake, stand outside shops and bars all over Japan to bring in trade."},
         {"answer": "Ryū", "aliases": ["Ryuu", "Ryuh", "Tatsu", "Dragon", "Japanese dragon"], "tier": 1, "lenient": [{"said": ["Dragon"], "line": "Every country has dragons. The deep has assumed the Japanese one, with three toes. Counted."}]},
@@ -5180,6 +5183,10 @@
         {"answer": "Jinmengyo", "aliases": ["Human-faced fish"], "tier": 5},
         {"answer": "Danzaburō-danuki", "aliases": ["Danzaburou", "Danzaburō"], "tier": 5},
         {"answer": "Kashima Reiko", "aliases": ["Kashima-san"], "tier": 5},
+        {"answer": "Ōkubi", "aliases": ["Ookubi"], "tier": 5, "lore": "A giant floating head, as big as a house, that peers down from the sky."},
+        {"answer": "Suiko", "aliases": ["Water tiger"], "tier": 5, "lore": "A water tiger of the rivers, said to be a fiercer cousin of the kappa."},
+        {"answer": "Ashiarai-yashiki", "tier": 5, "lore": "A giant dirty foot that crashes through the ceiling and demands to be washed."},
+        {"answer": "Osaki", "aliases": ["Osaki-gitsune"], "tier": 5, "lore": "A tiny fox spirit that possesses people in the mountains of eastern Japan."},
         {"answer": "Kijimuna", "aliases": ["Kijimunaa", "Bunagaya"], "tier": 6, "lore": "A red-haired sprite of Okinawa's banyan trees. It loves to eat fish eyes, and can't stand octopus."},
         {"answer": "Hōsōgami", "aliases": ["Housougami", "Hōsōshin", "Smallpox god"], "tier": 6, "lore": "Red was thought to keep Japan's smallpox god at bay, so sick children were given red clothes, red toys and red pictures."},
         {"answer": "Hakutaku", "aliases": ["Bai Ze"], "tier": 6, "lore": "A beast of all knowledge, said to have told China's Yellow Emperor about 11,520 kinds of supernatural being."}
@@ -5194,7 +5201,7 @@
         {"answer": "Totoro", "aliases": ["My Neighbour Totoro", "My Neighbor Totoro", "Catbus", "No-Face", "Kaonashi", "Susuwatari", "Soot sprites", "Yubaba", "Calcifer", "Shishigami", "Forest Spirit", "Moro"], "reason": "From a Studio Ghibli film, not from old folklore."},
         {"answer": "Pikachu", "aliases": ["Pokémon", "Vulpix", "Gengar", "Jigglypuff", "Lucario"], "reason": "A Pokémon, made up for the games, though some borrow from yokai."},
         {"answer": "Inuyasha", "aliases": ["Sesshomaru", "Ryuk", "Jibanyan", "Yo-kai Watch", "Kitarō", "GeGeGe no Kitarō", "Nezuko", "Muzan", "Medama-oyaji", "Nezumi-otoko", "Shippo", "Kirara"], "reason": "A character made up for manga and anime, not old folklore."},
-        {"answer": "Sadako", "aliases": ["Sadako Yamamura", "Samara", "Kayako", "Toshio"], "reason": "A ghost of modern horror films, modelled on the ghosts of old tales."},
+        {"answer": "Sadako", "aliases": ["Sadako Yamamura", "Samara", "Kayako", "Toshio", "The Ring", "Ju-On", "The Grudge"], "reason": "A ghost of modern horror films, modelled on the ghosts of old tales."},
         {"answer": "Momotarō", "aliases": ["Peach Boy", "Kintarō", "Urashima Tarō", "Issun-bōshi", "Minamoto no Raikō", "Raikō", "Watanabe no Tsuna", "Benkei", "Ushiwakamaru"], "reason": "A human hero of folk tales, not a creature or spirit."},
         {"answer": "Ninja", "aliases": ["Samurai", "Geisha", "Ronin", "Shogun", "Onmyōji", "Yamabushi", "Miko"], "reason": "Real people, however magical the stories make them."},
         {"answer": "Maneki-neko", "aliases": ["Beckoning cat", "Lucky cat", "Daruma", "Daruma doll", "Kokeshi"], "reason": "A lucky charm, not a spirit."},
@@ -5204,7 +5211,8 @@
         {"answer": "Shijin", "aliases": ["Four Symbols", "Four Gods", "Four guardian beasts"], "reason": "All four at once. Name one of the four guardians."},
         {"answer": "Kamuy", "aliases": ["Kamui", "Kamuy spirit"], "reason": "The Ainu word for any god or spirit. Name one of them."},
         {"answer": "Ryūgū-jō", "aliases": ["Ryugu", "Ryuuguu", "Dragon Palace"], "reason": "A place, the Dragon King's palace under the sea. Name someone who lives there."},
-        {"answer": "Spirit", "aliases": ["Spirits", "Monster", "Creature", "God", "Goddess", "Deity", "Japanese spirit", "Japanese monster"], "reason": "Which one? Name a particular yokai, ghost or god."}
+        {"answer": "Spirit", "aliases": ["Spirits", "Monster", "Creature", "God", "Goddess", "Deity", "Japanese spirit", "Japanese monster"], "reason": "Which one? Name a particular yokai, ghost or god."},
+        {"answer": "Vampire", "aliases": ["Werewolf", "Zombie", "Banshee", "Leprechaun", "Wendigo", "Chupacabra", "Bigfoot", "Yeti", "Bunyip", "Yowie", "Drop bear"], "reason": "A creature of another country's folklore, not Japan's."}
       ]
     },
     {

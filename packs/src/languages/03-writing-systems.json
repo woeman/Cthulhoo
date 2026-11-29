@@ -523,7 +523,8 @@
   {
    "answer": "Baybayin",
    "aliases": [
-    "Alibata"
+    "Alibata",
+    "Tagalog script"
    ],
    "tier": 3
   },
@@ -576,6 +577,10 @@
   },
   {
    "answer": "Rongorongo",
+   "aliases": [
+    "Easter Island script",
+    "Rapa Nui script"
+   ],
    "tier": 3,
    "lore": "Carved on wooden tablets on Easter Island, and still undeciphered. Only about two dozen survive."
   },
@@ -796,7 +801,9 @@
    "answer": "South Arabian",
    "aliases": [
     "Musnad",
-    "Ancient South Arabian"
+    "Ancient South Arabian",
+    "Sabaean",
+    "Sabaean script"
    ],
    "tier": 4
   },
@@ -893,7 +900,10 @@
   {
    "answer": "Romaji",
    "aliases": [
-    "Romanji"
+    "Romanji",
+    "Hepburn",
+    "Hepburn romanisation",
+    "Hepburn romanization"
    ],
    "tier": 4
   },
@@ -954,7 +964,9 @@
    "answer": "Lontara",
    "aliases": [
     "Buginese script",
-    "Lontaraq"
+    "Lontaraq",
+    "Buginese",
+    "Bugis script"
    ],
    "tier": 4
   },
@@ -1014,7 +1026,8 @@
   {
    "answer": "Vai",
    "aliases": [
-    "Vai syllabary"
+    "Vai syllabary",
+    "Vai script"
    ],
    "tier": 4,
    "lore": "Created in Liberia in the 1830s, one of the first scripts invented in modern Africa."
@@ -1052,7 +1065,9 @@
    "answer": "Dongba",
    "aliases": [
     "Dongba script",
-    "Naxi script"
+    "Naxi script",
+    "Naxi",
+    "Naxi Dongba"
    ],
    "tier": 4,
    "lore": "The pictures-for-words script of the Naxi priests of Yunnan, often called the last living pictographic script."
@@ -1104,7 +1119,12 @@
   },
   {
    "answer": "Zapotec script",
-   "tier": 4
+   "aliases": [
+    "Zapotec",
+    "Zapotec writing"
+   ],
+   "tier": 4,
+   "lore": "Carved in Oaxaca from about 500 BC, among the oldest writing in the Americas, and still undeciphered."
   },
   {
    "answer": "Aztec script",
@@ -1119,7 +1139,9 @@
   {
    "answer": "Quipu",
    "aliases": [
-    "Khipu"
+    "Khipu",
+    "Inca quipu",
+    "Inca khipu"
    ],
    "tier": 4,
    "lore": "Inca records kept in knotted cords. Whether they held words as well as numbers is still argued over.",
@@ -1259,7 +1281,8 @@
     "Italic",
     "Italic hand",
     "Chancery hand",
-    "Chancery cursive"
+    "Chancery cursive",
+    "Italic handwriting"
    ],
    "tier": 4
   },
@@ -1273,7 +1296,9 @@
   {
    "answer": "Copperplate",
    "aliases": [
-    "Roundhand"
+    "Roundhand",
+    "Copperplate script",
+    "Copperplate handwriting"
    ],
    "tier": 4
   },
@@ -1298,6 +1323,35 @@
     "Ottoman Turkish script",
     "Ottoman Turkish",
     "Ottoman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "NSW Foundation Style",
+   "aliases": [
+    "Foundation style",
+    "Foundation handwriting",
+    "NSW Foundation Handwriting",
+    "New South Wales Foundation Style"
+   ],
+   "tier": 4,
+   "lore": "The handwriting taught in New South Wales primary schools: printed first, then joined."
+  },
+  {
+   "answer": "Victorian Modern Cursive",
+   "aliases": [
+    "Vic Modern Cursive",
+    "Victorian Cursive"
+   ],
+   "tier": 4,
+   "lore": "The sloped, joined hand taught in Victorian primary schools."
+  },
+  {
+   "answer": "Queensland Modern Cursive",
+   "aliases": [
+    "Queensland Cursive",
+    "QLD Modern Cursive",
+    "Qld Cursive"
    ],
    "tier": 4
   },
@@ -1550,7 +1604,8 @@
   {
    "answer": "Pahawh Hmong",
    "aliases": [
-    "Pahawh"
+    "Pahawh",
+    "Hmong script"
    ],
    "tier": 5,
    "lore": "Created in 1959 by Shong Lue Yang, a farmer who could not read. His followers call him the Mother of Writing."
@@ -1559,9 +1614,12 @@
    "answer": "Fraser alphabet",
    "aliases": [
     "Lisu script",
-    "Old Lisu"
+    "Old Lisu",
+    "Lisu",
+    "Old Lisu script"
    ],
-   "tier": 5
+   "tier": 5,
+   "lore": "Devised about 1915 for the Lisu language, from Latin capitals, some of them turned upside down."
   },
   {
    "answer": "New Tai Lue",
@@ -1794,6 +1852,11 @@
   },
   {
    "answer": "Dovahzul",
+   "aliases": [
+    "Dragon script",
+    "Dragon alphabet",
+    "Dragon language"
+   ],
    "tier": 5
   },
   {
@@ -2144,6 +2207,23 @@
    "tier": 5
   },
   {
+   "answer": "Marion Richardson",
+   "aliases": [
+    "Marion Richardson script",
+    "Marion Richardson handwriting"
+   ],
+   "tier": 5,
+   "lore": "A rounded school hand from 1930s Britain, named for the teacher who devised it."
+  },
+  {
+   "answer": "Revised Romanization",
+   "aliases": [
+    "Revised Romanisation",
+    "Revised Romanization of Korean"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Nüshu",
    "aliases": [
     "Women's script"
@@ -2188,7 +2268,10 @@
     "Ideograms",
     "Characters",
     "Glyphs",
-    "Writing system"
+    "Writing system",
+    "Alphasyllabary",
+    "Featural alphabet",
+    "Logography"
    ],
    "reason": "Which one? Name a particular system."
   },
@@ -2255,7 +2338,10 @@
     "Manual alphabet",
     "Sign alphabet",
     "Finger alphabet",
-    "Deaf alphabet"
+    "Deaf alphabet",
+    "Auslan",
+    "Australian Sign Language",
+    "NZSL"
    ],
    "reason": "Signed, not written."
   },
@@ -2273,7 +2359,9 @@
     "Swedish",
     "Welsh",
     "Esperanto",
-    "Toki Pona"
+    "Toki Pona",
+    "Tagalog",
+    "Filipino"
    ],
    "reason": "A language, written in the Latin alphabet."
   },
@@ -2333,7 +2421,10 @@
    "aliases": [
     "Arabic numerals",
     "Hindu-Arabic numerals",
-    "Numerals"
+    "Numerals",
+    "Tally marks",
+    "Tally sticks",
+    "Tallies"
    ],
    "reason": "Numbers, not a way of writing words."
   },
@@ -2361,7 +2452,9 @@
     "Capitals",
     "Upper case",
     "Lower case",
-    "Small letters"
+    "Small letters",
+    "Minuscule",
+    "Majuscule"
    ],
    "reason": "Letters of one case, not a writing system."
   },

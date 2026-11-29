@@ -6,7 +6,7 @@ Rules: Any style of shoe, boot, sandal or slipper, from any age or land, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (181 answers)
+## Accepted now (182 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Trainers — Trainer | Sneakers | Runners | Kicks | Sports shoes | Athletic shoes | Training shoes | Joggers | Sneaks | Cross trainers
 - Sandals — Sandal | Chappals | Chappal | Sandles
-- Flip-flops — Thongs | Jandals | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Pluggers | Slops
+- Flip-flops — Thongs | Jandals | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Pluggers | Slops | Double pluggers
 - Slippers — House shoes | Carpet slippers | Slipper | Slipers
 - High heels — Heels | High-heeled shoes
 - Stilettos — Stiletto heels | Stilletos | Stiletto shoes
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Plimsolls — Plimsoles | Pumps | Gym shoes | Gym pumps | Sandshoes | Daps | Sannies | Gutties | Tackies | Takkies | Canvas shoes | PT shoes
 - Clogs — Sabots | Klompen | Clog shoes | Klompen clogs | Dutch clogs | Wooden shoes | Wooden clogs | Crocs | Croc
-- Moccasins — Mocassins | Mocs | Moccasin shoes
+- Moccasins — Mocassins | Mocs | Moccasin shoes | Moccasin slippers
 - Mules — Mule shoes | Mule slippers
 - Oxfords — Oxford shoes | Balmorals
 - Court shoes — Courts | Court
@@ -45,12 +45,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hiking boots — Walking boots | Hikers | Trekking boots | Hill boots | Hiking shoes | Hike shoes
 - Riding boots — Equestrian boots | Top boots | Field boots
 - Snow boots — Winter boots
-- Ugg boots — Uggs | Ugg | Ugh boots | Sheepskin boots
+- Ugg boots — Uggs | Ugg | Ugh boots | Sheepskin boots | Ugg slippers
 - Football boots — Soccer cleats | Cleats | Soccer boots | Footy boots | Studs | Football cleats | Baseball cleats
 - Running shoes — Running trainers | Running spikes
 - Ballet shoes — Ballet slippers
 - Tap shoes — Tap dancing shoes
-- Boat shoes — Top-Siders | Boaters
+- Boat shoes — Top-Siders | Boaters | Docksiders | Docksides
 - Slides — Sliders | Pool slides | Slide sandals | Sliders sandals
 - Gladiator sandals — Gladiators | Roman sandals
 - Deck shoes — Deck shoe
@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steel toe caps — Steel-toe shoes | Safety shoes
 - School shoes
 
-### Tier 4: obscure (55)
+### Tier 4: obscure (56)
 
 - Tassel loafers
 - Driving shoes — Driving moccasins | Drivers
@@ -150,6 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - White bucks — Bucks | Buckskin shoes
 - Velcro shoes — Velcro trainers
 - Slouch boots
+- Dad shoes — Dad trainers | Dad sneakers | Chunky trainers | Chunky sneakers
 
 ### Tier 5: expert (49)
 
@@ -215,13 +216,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Shoe | Shoes | Footwear | Pair of shoes — "Which kind of shoe? The deep wants a name."
 - Boot | Boots | Pair of boots — "Which kind of boot? The deep wants a name."
-- Converse | Vans | Nike | Adidas | Reebok | Reeboks | Asics | New Balance | Skechers | Air Jordans | Jordans | Air Force 1s | Air Max | Yeezys | Clarks | Kickers | Hush Puppies | Sperrys | Hunter wellies | Havaianas | Teva | Tevas | Heelys | Salomon | Merrell | Hoka | Fila | K-Swiss | Superga | Toms | Vibram | Vibrams | FiveFingers | Allbirds | Ecco | Geox | Keds | Green Flash | Chuck Taylors | Chucks | All Stars | Onitsuka Tiger — "A brand, not a type of shoe. Name the style."
+- Converse | Vans | Nike | Adidas | Reebok | Reeboks | Asics | New Balance | Skechers | Air Jordans | Jordans | Air Force 1s | Air Max | Yeezys | Clarks | Kickers | Hush Puppies | Sperrys | Hunter wellies | Havaianas | Teva | Tevas | Heelys | Salomon | Merrell | Hoka | Fila | K-Swiss | Superga | Toms | Vibram | Vibrams | FiveFingers | Allbirds | Ecco | Geox | Keds | Green Flash | Chuck Taylors | Chucks | All Stars | Onitsuka Tiger | Volleys | Volley | Dunlop Volleys | Dunlop Volley | Dunlops | Rossis | Rossi boots | Steel Blue | Mongrel boots | KT26 | KT26s | Bobux | Bata Scouts | Nike Air Max — "A brand, not a type of shoe. Name the style."
 - Doc Martens | Dr. Martens | Doc Marten | Dr Marten | DMs | Docs | Doc Martins | Timberlands | Timberland | Timbs — "A brand. Its boots are a style of work boot."
 - Birkenstocks | Birkenstock | Birkies — "A brand, not a style. Its sandals have moulded cork soles."
 - Louboutins | Jimmy Choos | Jimmy Choo | Manolo Blahniks | Manolos | Gucci | Prada | Christian Louboutin — "A designer, not a type of shoe."
 - Spats | Gaiters | Puttees | Leggings | Shoe covers — "Spats cover a shoe. They aren't one."
-- Socks | Sock | Bed socks | Stockings | Insoles | Shoelaces | Laces — "They go inside the shoe."
+- Socks | Sock | Bed socks | Stockings | Insoles | Shoelaces | Laces | Orthotics — "They go inside the shoe."
 - Horseshoe | Horseshoes — "Nailed to a horse, not worn by you."
 - Glass slipper | Ruby slippers | Seven-league boots | Puss in Boots — "A very particular slipper, and only one foot fits it."
 - Crampons | Ice cleats | Skis | Ski — "Strapped to a boot for walking on ice, not a boot themselves."
-- Blundstones | Blundstone | Blunnies | R. M. Williams — "A brand. Its boots are a style of Chelsea boot."
+- Blundstones | Blundstone | Blunnies | R. M. Williams | RMs | RM Williams boots — "A brand. Its boots are a style of Chelsea boot."

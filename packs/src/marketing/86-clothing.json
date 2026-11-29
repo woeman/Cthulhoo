@@ -158,6 +158,7 @@
     "Mocassins",
     "Mocs",
     "Moccasin shoes",
+    "Moccasin slippers",
     "Ballet flats",
     "Ballet pumps",
     "Ballerinas",
@@ -532,7 +533,8 @@
     "Steel-capped boots",
     "Ugg",
     "Ugh boots",
-    "Sheepskin boots"
+    "Sheepskin boots",
+    "Ugg slippers"
    ],
    "tier": 2
   },
@@ -3146,7 +3148,9 @@
    "tier": 4,
    "aliases": [
     "Top-Siders",
-    "Boaters"
+    "Boaters",
+    "Docksiders",
+    "Docksides"
    ]
   },
   {
@@ -3801,6 +3805,16 @@
   {
    "answer": "Slouch boots",
    "tier": 5
+  },
+  {
+   "answer": "Dad shoes",
+   "tier": 5,
+   "aliases": [
+    "Dad trainers",
+    "Dad sneakers",
+    "Chunky trainers",
+    "Chunky sneakers"
+   ]
   },
   {
    "answer": "Horsebit loafers",

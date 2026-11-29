@@ -6,7 +6,7 @@ Rules: Any garment worn on the body, including underwear, outerwear, footwear an
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (501 answers)
+## Accepted now (502 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shirt — T-shirt | Tee | Tee shirt | Top | Polo shirt | Polo | Button-up | Dress shirt | Business shirt | Long sleeve | Crop top | Tops | Shirts | Flannelette shirt | Flanno | Flannie | Henley | Rugby top | Footy jumper | Jersey | Guernsey | Tunic | Camisole | Cami | Halter top | Tube top | Boob tube | Rashie | Rash vest | Rash shirt
 - Pants — Trousers | Pant | Trouser | Slacks | Chinos | Trackies | Tracksuit pants | Trackpants | Trackie dacks | Daks | Dacks | Strides | Cargo pants | Cargos | Sweatpants | Cords | Corduroys | Khakis | Bell bottoms | Flares | Dungarees | Britches | Breeches | Jodhpurs | Capris | Culottes | Harem pants | Palazzo pants | Long pants
 - Socks — Sock | Ankle socks | Long socks | Sox | Footy socks | Stockings | Pantyhose | Hosiery | Knee socks | Bed socks | Explorer socks
-- Shoes — Shoe | Sneakers | Runners | Joggers | Trainers | Heels | High heels | Slippers | Footwear | Loafers | Flats | School shoes | Sandshoes | Crocs | Stilettos | Pumps | Brogues | Clogs | Moccasins | Kicks | Trainer | Sports shoes | Athletic shoes | Training shoes | Sneaks | Cross trainers | House shoes | Carpet slippers | Slipper | Slipers | High-heeled shoes | Stiletto heels | Stilletos | Stiletto shoes | Loafer shoes | Slip-on loafers | Brogue shoes | Full brogues | Semi-brogues | Longwings | Plimsolls | Plimsoles | Gym shoes | Gym pumps | Daps | Sannies | Gutties | Tackies | Takkies | Canvas shoes | PT shoes | Sabots | Klompen | Clog shoes | Klompen clogs | Dutch clogs | Wooden shoes | Wooden clogs | Croc | Mocassins | Mocs | Moccasin shoes | Ballet flats | Ballet pumps | Ballerinas | Ballerina flats | Dolly shoes | Bellies
+- Shoes — Shoe | Sneakers | Runners | Joggers | Trainers | Heels | High heels | Slippers | Footwear | Loafers | Flats | School shoes | Sandshoes | Crocs | Stilettos | Pumps | Brogues | Clogs | Moccasins | Kicks | Trainer | Sports shoes | Athletic shoes | Training shoes | Sneaks | Cross trainers | House shoes | Carpet slippers | Slipper | Slipers | High-heeled shoes | Stiletto heels | Stilletos | Stiletto shoes | Loafer shoes | Slip-on loafers | Brogue shoes | Full brogues | Semi-brogues | Longwings | Plimsolls | Plimsoles | Gym shoes | Gym pumps | Daps | Sannies | Gutties | Tackies | Takkies | Canvas shoes | PT shoes | Sabots | Klompen | Clog shoes | Klompen clogs | Dutch clogs | Wooden shoes | Wooden clogs | Croc | Mocassins | Mocs | Moccasin shoes | Moccasin slippers | Ballet flats | Ballet pumps | Ballerinas | Ballerina flats | Dolly shoes | Bellies
 - Jumper — Sweater | Pullover | Sweatshirt | Windcheater | Sloppy joe | Jumpers | Fleece | Polar fleece | Knit | Woolly jumper | Skivvy | Turtleneck | Polo neck | Roll neck | Sweater vest | Crew neck | Bunnyhug
 - Jacket — Jackets | Blazer | Parka | Puffer jacket | Puffer | Anorak | Windbreaker | Bomber jacket | Denim jacket | Leather jacket | Mac | Mackintosh | Duffle coat | Duffel coat | Peacoat | Driza-Bone | Oilskin | Poncho | Cape | Cloak | Suit jacket | Sport coat | Spray jacket | Rain jacket | Greatcoat | Down jacket | Gilet | Body warmer | Bolero | Shrug | Shawl | Wrap | Pashmina | Stole
 - Dress — Frock | Dresses | Sundress | Gown | Ball gown | Evening gown | Wedding dress | Maxi dress | Mini dress | Cocktail dress | Pinafore | School dress | Shift dress | Little black dress | LBD | Muumuu | Kaftan | Caftan | Smock | Formal dress | Party dress
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blouse
 - Singlet — Tank top | Muscle top | Wifebeater
 - Leggings — Tights | Jeggings | Yoga pants
-- Boots — Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams | Wellington boots | Welly | Wellingtons | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel-capped boots | Ugg | Ugh boots | Sheepskin boots
+- Boots — Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams | Wellington boots | Welly | Wellingtons | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel-capped boots | Ugg | Ugh boots | Sheepskin boots | Ugg slippers
 - Thongs — Flip flops | Sandals | Sandal | Slides | Pluggers | Jandals | Double pluggers | Chappals | Chappal | Sandles | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Slops | Sliders | Pool slides | Slide sandals | Sliders sandals
 - Cardigan — Cardy | Cardie
 - Beanie — Beany | Woolly hat | Wooly hat | Knit cap | Watch cap | Toboggan | Stocking cap | Ski hat | Knit hat | Winter hat | Beanie hat | Tuque hat | Toboggan hat | Wool hat | Woollen hat | Ski cap | Sock hat | Slouchy beanie | Knitted hat | Bobble beanie | Bini | Beeny | Touque | Fisherman beanie
@@ -237,7 +237,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Running shoes — Running trainers | Running spikes
 - Ballet shoes — Ballet slippers
 - Tap shoes — Tap dancing shoes
-- Boat shoes — Top-Siders | Boaters
+- Boat shoes — Top-Siders | Boaters | Docksiders | Docksides
 - Gladiator sandals — Gladiators | Roman sandals
 - Deck shoes — Deck shoe
 - Espadrilles — Espadrille | Alpargatas | Espadrille shoes
@@ -275,7 +275,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wingtips — Wingtip shoes
 - Steel toe caps — Steel-toe shoes | Safety shoes
 
-### Tier 5: expert (245)
+### Tier 5: expert (246)
 
 - Kepi — Kepi hat
 - Shako — Shako hat
@@ -472,6 +472,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - White bucks — Bucks | Buckskin shoes
 - Velcro shoes — Velcro trainers
 - Slouch boots
+- Dad shoes — Dad trainers | Dad sneakers | Chunky trainers | Chunky sneakers
 - Horsebit loafers — Bit loafers
 - Wholecut shoes — Wholecut | Wholecuts
 - Opera pumps — Opera slippers

@@ -6,25 +6,25 @@ Rules: Any named sauce, gravy, dressing or condiment you'd pour or spoon over fo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (361 answers)
+## Accepted now (364 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (13)
 
-- Ketchup — Tomato ketchup | Catsup | Catchup | Red sauce | Heinz ketchup | Catsup sauce | Catchup sauce | Hunt's ketchup | Rosella | Dead horse | Kissan
+- Ketchup — Tomato ketchup | Catsup | Catchup | Red sauce | Heinz ketchup | Catsup sauce | Catchup sauce | Hunt's ketchup | Rosella | Dead horse | Kissan | Tommy sauce | Tommy K | Fountain
 - Mayonnaise — Mayo | Mayonaise | Hellmann's | Best Foods | Duke's | Hellmann's sauce | Best Foods sauce
 - Brown sauce — Brown | Fruity sauce
-- BBQ sauce — Barbecue sauce | Barbeque sauce | BBQ | Barbecue | Barbeque | Bar-B-Q sauce | Kansas City barbecue sauce | Sweet Baby Ray's | Stubb's | KC Masterpiece | Bull's-Eye | Honey BBQ | Honey barbecue | Honey BBQ sauce
+- BBQ sauce — Barbecue sauce | Barbeque sauce | BBQ | Barbecue | Barbeque | Bar-B-Q sauce | Kansas City barbecue sauce | Sweet Baby Ray's | Stubb's | KC Masterpiece | Bull's-Eye | Honey BBQ | Honey barbecue | Honey BBQ sauce | Barbie sauce | Smoky BBQ | Smoky barbecue | Hickory BBQ | Hickory barbecue
 - Soy sauce — Soy | Soya sauce | Soya | Shoyu | Light soy sauce | Dark soy sauce | Kikkoman | Shoyu sauce | Kikkoman sauce | Korean soy sauce | Ganjang
-- Gravy — Onion gravy | Bisto | Brown gravy | Turkey gravy | Roast gravy | Giblet gravy | Bisto sauce | Gravy sauce
+- Gravy — Onion gravy | Bisto | Brown gravy | Turkey gravy | Roast gravy | Giblet gravy | Bisto sauce | Gravy sauce | Gravox
 - Hot sauce — Chilli sauce | Chili sauce | Chilli | Chili | Hot pepper sauce | Louisiana hot sauce | Scotch bonnet sauce | Habanero sauce | Chilli pepper sauce | Louisiana | Chilli garlic sauce | Chili garlic sauce | Garlic chilli sauce
 - Sweet chilli sauce — Sweet chilli | Sweet chili | Sweet chili sauce | Thai sweet chilli | Sweet chilli dip | Nam chim kai | Thai sweet chilli sauce | Nam chim kai sauce
 - Pesto — Pesto alla genovese | Pesto genovese | Genovese | Basil pesto | Green pesto | Pesto sauce | Pesto alla genovese sauce | Pesto genovese sauce | Genovese sauce | Basil pesto sauce | Green pesto sauce
-- Bolognese — Ragù alla bolognese | Bolognaise | Spag bol sauce | Bolognese ragù | Bolognese sauce | Ragù alla bolognese sauce | Bolognaise sauce | Bolognese ragù sauce
-- Tomato sauce — Tomato | Sugo | Sugo di pomodoro | Salsa di pomodoro | Pomodoro | Napoletana | Napolitana | Neapolitan sauce | Sauce tomate | Tomato and basil sauce | Sugo sauce | Sugo di pomodoro sauce | Salsa di pomodoro sauce | Pomodoro sauce | Napoletana sauce | Napolitana sauce
+- Bolognese — Ragù alla bolognese | Bolognaise | Spag bol sauce | Bolognese ragù | Bolognese sauce | Ragù alla bolognese sauce | Bolognaise sauce | Bolognese ragù sauce | Spag bol | Spag bog | Spaghetti bolognese | Spaghetti bolognaise
+- Tomato sauce — Tomato | Sugo | Sugo di pomodoro | Salsa di pomodoro | Pomodoro | Napoletana | Napolitana | Neapolitan sauce | Sauce tomate | Tomato and basil sauce | Sugo sauce | Sugo di pomodoro sauce | Salsa di pomodoro sauce | Pomodoro sauce | Napoletana sauce | Napolitana sauce | Napoli | Napoli sauce
 - Salsa — Tomato salsa | Mexican salsa | Hot salsa | Mild salsa | Salsa dip | Salsa sauce | Mexican salsa sauce | Hot salsa sauce | Mild salsa sauce | Picante sauce | Picante | Pace picante
-- Worcestershire sauce — Worcestershire | Worcester sauce | Lea & Perrins | Wooster sauce | Worchestershire sauce | Lea & Perrins sauce
+- Worcestershire sauce — Worcestershire | Worcester sauce | Lea & Perrins | Wooster sauce | Worchestershire sauce | Lea & Perrins sauce | Worcester | Wostershire | Woostershire | Worstershire | Woostersheer
 
 ### Tier 2: common (32)
 
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sriracha — Siracha | Sriraja | Rooster sauce | Huy Fong | Sriracha sauce | Siracha sauce | Sriraja sauce | Huy Fong sauce
 - Tabasco — Tabasco sauce
 - HP Sauce — HP | HP brown sauce | HP Fruity | HP Fruity sauce
-- Peri-peri — Piri piri | Pili pili | Nando's | Peri-peri sauce | Piri-piri sauce | Pili pili sauce | Nando's sauce
+- Peri-peri — Piri piri | Pili pili | Nando's | Peri-peri sauce | Piri-piri sauce | Pili pili sauce | Nando's sauce | Perinaise
 - Aioli — Allioli | Alioli | Garlic mayonnaise | Garlic mayo | Aioli sauce | Allioli sauce | Alioli sauce
 - Tartare sauce — Tartar sauce | Tartare | Tartar | Sauce tartare
 - Mint sauce — Mint
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Satay sauce — Satay | Peanut sauce | Peanut | Sate sauce | Satésaus | Bumbu kacang | Satésaus sauce | Bumbu kacang sauce
 - Paprika sauce — Hungarian paprika sauce | Paprika cream sauce
 
-### Tier 3: known to fans (76)
+### Tier 3: known to fans (77)
 
 - Bread sauce — Bread
 - Puttanesca — Alla puttanesca | Puttanesca sauce | Alla puttanesca sauce
@@ -88,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Black bean sauce — Black bean | Black beans sauce
 - Chilli oil — Chili oil | Hot chilli oil | Rayu | La-yu | Red oil
 - Tamari — Tamari soy sauce | Tamari sauce
-- Szechuan sauce — Sichuan sauce | Szechwan sauce | Schezwan sauce | McDonald's Szechuan sauce
+- Szechuan sauce — Sichuan sauce | Szechwan sauce | Schezwan sauce | McDonald's Szechuan sauce | Szechuan | Sichuan | Szechwan | Schezwan
 - Katsu curry sauce — Katsu curry | Katsu | Japanese curry sauce | Japanese curry
 - Buffalo sauce — Buffalo | Wing sauce | Buffalo wing sauce | Hot wing sauce
 - Steak sauce — A1 | A1 sauce | A1 steak sauce | Heinz 57 | Steak | Heinz 57 sauce
@@ -106,8 +106,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Remoulade — Remoulade sauce
 - Parsley sauce — Parsley
 - Red wine sauce — Red wine reduction | Sauce au vin rouge | Red wine gravy | Red wine reduction sauce | Wine sauce
-- Mushroom sauce — Mushroom | Creamy mushroom sauce | Sauce champignon
-- Diane sauce — Diane | Sauce Diane | Steak Diane sauce
+- Mushroom sauce — Mushroom | Creamy mushroom sauce | Sauce champignon | Creamy mushroom
+- Diane sauce — Diane | Sauce Diane | Steak Diane sauce | Steak Diane
 - Bordelaise — Sauce bordelaise | Bordelaise sauce
 - Demi-glace — Demi glaze | Sauce demi-glace
 - Jus — Au jus | Red wine jus | Jus lié | Lamb jus
@@ -139,8 +139,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cherry sauce — Black cherry sauce | Sour cherry sauce
 - Strawberry sauce — Strawberry topping | Raspberry sauce | Raspberry topping | Monkey's blood | Strawberry topping sauce | Raspberry topping sauce | Monkey's blood sauce
 - Lingonberry sauce
+- Boscaiola — Boscaiola sauce | Alla boscaiola
 
-### Tier 4: obscure (113)
+### Tier 4: obscure (115)
 
 - Wholegrain mustard — Grainy mustard | Moutarde à l'ancienne | Seeded mustard | Coarse mustard | Wholegrain mustard sauce | Grainy mustard sauce | Moutarde à l'ancienne sauce | Seeded mustard sauce | Coarse mustard sauce
 - Mousseline — Sauce mousseline | Chantilly sauce | Mousseline sauce
@@ -203,7 +204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Banana ketchup — Banana sauce
 - Maggi seasoning — Maggi | Maggi sauce | Maggi Würze | Jugo Maggi | Maggi Würze sauce | Jugo Maggi sauce
 - Mint chutney — Green chutney | Coriander chutney | Hari chutney | Pudina chutney
-- Tamarind sauce — Tamarind chutney | Imli chutney | Imli | Saunth | Imli sauce | Saunth sauce | Sweet chutney | Meethi chutney
+- Tamarind sauce — Tamarind chutney | Imli chutney | Imli | Saunth | Imli sauce | Saunth sauce | Sweet chutney | Meethi chutney | Tamarind
 - Jalfrezi sauce — Jalfrezi
 - Balti sauce — Balti
 - Rogan josh sauce — Rogan josh | Rogan gosht | Rogan gosht sauce
@@ -255,6 +256,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sweet mustard — Bavarian sweet mustard | Süßer Senf | Weisswurst mustard | Sweet mustard sauce | Bavarian sweet mustard sauce | Süßer Senf sauce | Weisswurst mustard sauce
 - Blackberry sauce
 - Coffee sauce
+- Honey soy — Honey soy sauce | Honey and soy | Honey soy marinade
+- Lemon butter sauce — Lemon butter | Beurre citron
 
 ### Tier 5: expert (124)
 
@@ -397,12 +400,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hummus | Houmous | Humus | Hommus | Baba ganoush | Baba ghanoush | Taramasalata | Muhammara | French onion dip | Onion dip | Tapenade — "A dip and a spread, but not a sauce."
 - Vinegar | Malt vinegar | Balsamic vinegar | Balsamic | Cider vinegar | Rice vinegar | Wine vinegar — "Sharp enough, but a vinegar, not a sauce."
 - Olive oil | Oil | Sesame oil | Truffle oil | Vegetable oil | Rapeseed oil — "An oil. It dresses things, but on its own it isn't a sauce."
-- Seasoning | Pepper | Salt and pepper | Black pepper | Garlic salt | Celery salt — "A seasoning, not a sauce."
+- Seasoning | Pepper | Salt and pepper | Black pepper | Garlic salt | Celery salt | Chicken salt — "A seasoning, not a sauce."
 - Honey | Maple syrup | Golden syrup | Syrup | Treacle | Agave syrup | Molasses — "Sweet and runny, but not a sauce."
 - Jam | Marmalade | Jelly | Redcurrant jelly | Lemon curd | Mint jelly — "A preserve, not a sauce."
 - Marmite | Vegemite | Bovril | Peanut butter | Nutella | Butter | Margarine | Cream cheese — "A spread, not a sauce."
 - Pickle | Pickles | Relish | Branston | Branston Pickle | Piccalilli | Sweet pickle | Gherkin | Sauerkraut | Kimchi | Pickled onions | Achar | Lime pickle — "A pickle, too chunky to be a sauce."
-- Miso | Miso paste | Tomato purée | Tomato paste | Curry paste | Doenjang | Shrimp paste | Belacan — "A paste for cooking, not a sauce."
+- Miso | Miso paste | Tomato purée | Tomato paste | Curry paste | Doenjang | Shrimp paste | Belacan | Laksa paste — "A paste for cooking, not a sauce."
 - Stock | Broth | Bouillon | Stock cube | Oxo | Consommé | Bone broth — "Sauces start with it, but it isn't one yet."
 - Sofrito | Soffritto | Mirepoix | Roux — "A cooking base, fried before any sauce begins."
 - Cream | Double cream | Single cream | Sour cream | Crème fraîche | Clotted cream | Whipped cream | Yoghurt | Yogurt — "Cream on its own isn't a sauce yet."

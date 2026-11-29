@@ -4405,12 +4405,12 @@
       "answers": [
         {"answer": "Marie Curie", "aliases": ["Marie Skłodowska-Curie", "Maria Skłodowska-Curie", "Maria Skłodowska", "Madame Curie", "Mme Curie", "Curie"], "tier": 1, "lore": "The first woman to win a Nobel Prize, and the only person to win in two different sciences."},
         {"answer": "Max Planck", "aliases": ["Planck"], "tier": 1, "lore": "The father of quantum theory. As a student he is said to have been told physics was nearly finished."},
-        {"answer": "Albert Einstein", "aliases": ["Einstein"], "tier": 1, "lore": "Won not for relativity but for explaining the photoelectric effect."},
+        {"answer": "Albert Einstein", "aliases": ["Einstein", "E=mc2", "Theory of relativity", "Relativity"], "tier": 1, "lore": "Won not for relativity but for explaining the photoelectric effect.", "lenient": [{"said": ["E=mc2", "Theory of relativity", "Relativity"], "line": "His prize was for the photoelectric effect, not this, but the deep knows who you meant. Counted."}]},
         {"answer": "Niels Bohr", "aliases": ["Bohr"], "tier": 1},
         {"answer": "Werner Heisenberg", "aliases": ["Heisenberg"], "tier": 1},
         {"answer": "Erwin Schrödinger", "aliases": ["Schrödinger", "Schroedinger"], "tier": 1},
         {"answer": "Richard Feynman", "aliases": ["Feynman", "Dick Feynman"], "tier": 1, "lore": "Also played the bongos, and cracked safes for fun at Los Alamos."},
-        {"answer": "Peter Higgs", "aliases": ["Higgs"], "tier": 1, "lore": "Predicted his boson in 1964, and waited almost half a century for the prize."},
+        {"answer": "Peter Higgs", "aliases": ["Higgs", "Higgs boson", "Higgs particle"], "tier": 1, "lore": "Predicted his boson in 1964, and waited almost half a century for the prize.", "lenient": [{"said": ["Higgs boson", "Higgs particle"], "line": "You named his particle, not the man, but the deep knows who you meant. Counted."}]},
         {"answer": "Wilhelm Röntgen", "aliases": ["Röntgen", "Roentgen", "Wilhelm Roentgen", "Wilhelm Conrad Röntgen"], "tier": 2, "lore": "The very first physics laureate, in 1901, for X-rays. He gave the prize money to his university."},
         {"answer": "Henri Becquerel", "aliases": ["Becquerel", "Antoine Henri Becquerel"], "tier": 2},
         {"answer": "Pierre Curie", "tier": 2},
@@ -4682,8 +4682,14 @@
         {"answer": "Edward Witten", "aliases": ["Witten"], "reason": "Won the Fields Medal, the mathematicians' prize, but never a Nobel."},
         {"answer": "Leo Szilard", "aliases": ["Szilard"], "reason": "Conceived the nuclear chain reaction, but never won a Nobel."},
         {"answer": "Edward Morley", "aliases": ["Morley"], "reason": "His partner in the famous 1887 light experiment won alone, in 1907."},
-        {"answer": "Hermann von Helmholtz", "aliases": ["Helmholtz", "Gustav Kirchhoff", "Kirchhoff", "James Joule", "Joule", "Georg Ohm", "Ohm", "André-Marie Ampère", "Ampère", "Alessandro Volta", "Volta", "Carl Friedrich Gauss", "Gauss", "Pierre-Simon Laplace", "Laplace", "Leonhard Euler"], "reason": "Died before the first prize was given, in 1901."},
-        {"answer": "Ettore Majorana", "aliases": ["Majorana"], "reason": "Vanished without trace in 1938, never a laureate."}
+        {"answer": "Hermann von Helmholtz", "aliases": ["Helmholtz", "Gustav Kirchhoff", "Kirchhoff", "James Joule", "Joule", "Georg Ohm", "Ohm", "André-Marie Ampère", "Ampère", "Alessandro Volta", "Volta", "Carl Friedrich Gauss", "Gauss", "Pierre-Simon Laplace", "Laplace", "Leonhard Euler", "Charles Darwin", "Darwin"], "reason": "Died before the first prize was given, in 1901."},
+        {"answer": "Ettore Majorana", "aliases": ["Majorana"], "reason": "Vanished without trace in 1938, never a laureate."},
+        {"answer": "Howard Florey", "aliases": ["Florey", "Macfarlane Burnet", "Frank Macfarlane Burnet", "Burnet", "John Eccles", "Eccles", "Peter Doherty", "Doherty", "Barry Marshall", "Robin Warren", "Elizabeth Blackburn", "Blackburn"], "reason": "An Australian Nobel winner, but for medicine, not physics."},
+        {"answer": "John Cornforth", "aliases": ["Cornforth"], "reason": "An Australian Nobel winner, but for chemistry, in 1975."},
+        {"answer": "Mark Oliphant", "aliases": ["Oliphant"], "reason": "An Australian physicist who first fused atoms in the lab and helped build radar, but never a Nobel laureate."},
+        {"answer": "Rosalind Franklin", "reason": "Her X-ray photo showed DNA's shape, but she died four years before the 1962 medicine prize."},
+        {"answer": "Dmitri Mendeleev", "aliases": ["Mendeleev", "Mendeleyev", "Dmitri Mendeleyev"], "reason": "A chemist, nominated more than once, never a laureate."},
+        {"answer": "Bruce Banner", "aliases": ["Doc Brown", "Emmett Brown", "Leonard Hofstadter", "Doctor Manhattan", "Dr Manhattan", "Rick Sanchez", "Jimmy Neutron", "Professor Frink"], "reason": "Fictional, however brilliant on screen."}
       ]
     },
     {
@@ -4794,7 +4800,7 @@
         {"answer": "Peacock", "aliases": ["Alpha Pavonis"], "tier": 3},
         {"answer": "Phecda", "aliases": ["Gamma Ursae Majoris", "Phad"], "tier": 3},
         {"answer": "Pleione", "aliases": ["28 Tauri"], "tier": 3},
-        {"answer": "Polaris Australis", "aliases": ["Sigma Octantis", "South Star", "South Pole Star", "Southern Pole Star"], "tier": 3, "lore": "The southern pole star, so faint that it is barely visible to the naked eye."},
+        {"answer": "Polaris Australis", "aliases": ["Sigma Octantis", "South Star", "South Pole Star", "Southern Pole Star", "Southern star"], "tier": 3, "lore": "The southern pole star, so faint that it is barely visible to the naked eye."},
         {"answer": "Epsilon Eridani", "aliases": ["Ran", "Epsilon Eri", "18 Eridani", "Gliese 144"], "tier": 3},
         {"answer": "Rasalgethi", "aliases": ["Alpha Herculis"], "tier": 3},
         {"answer": "Rasalhague", "aliases": ["Alpha Ophiuchi"], "tier": 3},
@@ -5420,7 +5426,7 @@
         {"answer": "Milky Way", "aliases": ["Galaxy", "Magellanic Clouds", "Large Magellanic Cloud", "Small Magellanic Cloud", "Triangulum Galaxy", "Whirlpool Galaxy", "Sombrero Galaxy"], "reason": "Our galaxy, not a star. It holds a few hundred billion of them."},
         {"answer": "Black hole", "aliases": ["Sagittarius A*", "Sgr A*", "Cygnus X-1", "M87*", "Powehi", "Gargantua", "Gaia BH1", "Gaia BH2", "Gaia BH3"], "reason": "Not a star, though many began as one."},
         {"answer": "Quasar", "aliases": ["Blazar", "3C 273"], "reason": "The blazing heart of a distant galaxy, not a star."},
-        {"answer": "Crab Nebula", "aliases": ["Nebula", "Orion Nebula", "Horsehead Nebula", "Ring Nebula", "Eagle Nebula", "Pillars of Creation", "Helix Nebula", "Cat's Eye Nebula", "Planetary nebula"], "reason": "A nebula: a cloud of gas and dust, not a star."},
+        {"answer": "Crab Nebula", "aliases": ["Nebula", "Orion Nebula", "Horsehead Nebula", "Ring Nebula", "Eagle Nebula", "Pillars of Creation", "Helix Nebula", "Cat's Eye Nebula", "Planetary nebula", "Coalsack", "Coalsack Nebula"], "reason": "A nebula: a cloud of gas and dust, not a star."},
         {"answer": "Red giant", "aliases": ["Red dwarf", "Red supergiant", "Blue giant", "Blue supergiant", "Yellow dwarf", "White dwarf", "Black dwarf", "Neutron star", "Pulsar", "Magnetar", "Supergiant", "Hypergiant", "Variable star", "Binary star", "Double star", "Protostar", "Nova", "Supernova", "Hypernova", "Kilonova", "Cepheid", "Cepheid variable", "Wolf-Rayet star", "Main sequence star", "Dwarf star", "Giant star"], "reason": "A kind of star, not a star's name. Name one."},
         {"answer": "Brown dwarf", "aliases": ["Luhman 16", "WISE 0855-0714", "Gliese 229 B", "Teide 1", "Epsilon Indi B", "Epsilon Indi Ba", "Epsilon Indi Bb", "WISE 0855", "WISE J0855-0714"], "reason": "A failed star, too small to shine by fusion."},
         {"answer": "Star of Bethlehem", "aliases": ["Christmas Star", "Bethlehem Star"], "reason": "Nobody knows what it was: a comet, a conjunction or a miracle. It's no named star."},
@@ -5432,7 +5438,10 @@
         {"answer": "Ross", "reason": "Frank Ross's catalogue holds over a thousand stars. Give the number."},
         {"answer": "Sirius Black", "reason": "A wizard named after the star. The star alone will do."},
         {"answer": "Proxima b", "aliases": ["Proxima Centauri b", "51 Pegasi b", "Kepler-22b", "Kepler-452b", "TRAPPIST-1e", "Gliese 581g", "Tau Ceti e", "K2-18b", "Exoplanet", "Kepler-186f", "Kepler-442b", "Kepler-62e", "Kepler-62f", "Kepler-16b", "Kepler-90i", "Kepler-10b", "Gliese 667 Cc", "Gliese 12 b", "Teegarden's Star b", "Teegarden b", "Ross 128 b", "LHS 1140 b", "TOI-700 d", "Wolf 1061c", "HD 209458 b", "55 Cancri e", "HR 8799 b", "Epsilon Eridani b", "Barnard's Star b", "Barnard b", "Gliese 1214 b", "WASP-12b", "HD 189733 b", "Fomalhaut b", "Beta Pictoris b", "Gliese 876 d", "LTT 9779 b", "Alpha Centauri Bb"], "reason": "A planet circling a star, not the star itself."},
-        {"answer": "Cassiopeia A", "reason": "The wreck of a star that exploded: a cloud of debris, not the star itself."}
+        {"answer": "Cassiopeia A", "reason": "The wreck of a star that exploded: a cloud of debris, not the star itself."},
+        {"answer": "Emu in the Sky", "aliases": ["Emu", "Celestial emu"], "reason": "Not a star but a dark shape: dust lanes of the Milky Way that Aboriginal astronomers see as an emu."},
+        {"answer": "The Saucepan", "reason": "Australia's name for Orion's belt and sword, a handful of stars. Name one of them."},
+        {"answer": "Rock star", "aliases": ["Superstar", "Movie star", "Film star", "Ninja star", "Throwing star", "Starfish", "Star anise", "Starfruit", "Star sign", "Wishing star"], "reason": "A star of a different kind. The deep wants one that burns in the sky."}
       ]
     },
     {

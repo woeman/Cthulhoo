@@ -371,7 +371,9 @@
     "Moray eel",
     "Elver",
     "Glass eel",
-    "Eel fish"
+    "Eel fish",
+    "Short-finned eel",
+    "Long-finned eel"
    ],
    "tier": 2
   },
@@ -506,7 +508,9 @@
     "Fugu",
     "Globefish",
     "Balloonfish",
-    "Oyster toadfish"
+    "Oyster toadfish",
+    "Toado",
+    "Toadie"
    ],
    "tier": 2
   },
@@ -1088,7 +1092,8 @@
     "Carps",
     "Carp fish",
     "Ghost carp",
-    "Cyprinus carpio"
+    "Cyprinus carpio",
+    "European carp"
    ]
   },
   {
@@ -1226,7 +1231,8 @@
    "aliases": [
     "Rainbow",
     "Steelhead",
-    "Steelhead trout"
+    "Steelhead trout",
+    "Ocean trout"
    ]
   },
   {
@@ -1399,7 +1405,11 @@
   },
   {
    "answer": "Atlantic Salmon",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Tasmanian salmon",
+    "Tassie salmon"
+   ]
   },
   {
    "answer": "Sockeye Salmon",
@@ -1562,7 +1572,10 @@
    "answer": "Flathead",
    "tier": 4,
    "aliases": [
-    "Dusky flathead"
+    "Dusky flathead",
+    "Flatty",
+    "Bluespot flathead",
+    "Blue-spotted flathead"
    ]
   },
   {
@@ -1587,7 +1600,8 @@
     "Thick-lipped grey mullet",
     "Thin-lipped grey mullet",
     "Golden grey mullet",
-    "Flathead grey mullet"
+    "Flathead grey mullet",
+    "Sea mullet"
    ]
   },
   {
@@ -1866,7 +1880,9 @@
     "Yellowtail kingfish",
     "Hamachi",
     "Buri",
-    "Japanese amberjack"
+    "Japanese amberjack",
+    "Kingie",
+    "Kingy"
    ]
   },
   {
@@ -2176,7 +2192,10 @@
   },
   {
    "answer": "Gudgeon",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Purple-spotted gudgeon"
+   ]
   },
   {
    "answer": "Bleak",
@@ -2340,7 +2359,8 @@
     "Narrow-barred Spanish mackerel",
     "Seer",
     "Vanjaram",
-    "Neymeen"
+    "Neymeen",
+    "Spaniard"
    ]
   },
   {
@@ -2674,7 +2694,8 @@
    "tier": 5,
    "aliases": [
     "Lemonfish",
-    "Rachycentron"
+    "Rachycentron",
+    "Black kingfish"
    ]
   },
   {
@@ -2743,7 +2764,11 @@
   },
   {
    "answer": "Blue Groper",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Eastern blue groper",
+    "Western blue groper"
+   ]
   },
   {
    "answer": "Gummy Shark",
@@ -2784,7 +2809,8 @@
    "answer": "Snoek",
    "tier": 5,
    "aliases": [
-    "Barracouta"
+    "Barracouta",
+    "Couta"
    ]
   },
   {
@@ -2824,7 +2850,10 @@
   },
   {
    "answer": "Needlefish",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Long tom"
+   ]
   },
   {
    "answer": "Flashlight Fish",
@@ -2844,7 +2873,10 @@
   },
   {
    "answer": "Rabbitfish",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Spinefoot"
+   ]
   },
   {
    "answer": "Unicornfish",
@@ -2934,7 +2966,9 @@
    "answer": "Giant Grouper",
    "tier": 5,
    "aliases": [
-    "Queensland grouper"
+    "Queensland grouper",
+    "Queensland groper",
+    "Giant groper"
    ]
   },
   {
@@ -3220,7 +3254,10 @@
   },
   {
    "answer": "Rainbowfish",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Murray River rainbowfish"
+   ]
   },
   {
    "answer": "Silver Dollar",
@@ -3783,6 +3820,53 @@
   {
    "answer": "Knightia",
    "tier": 5
+  },
+  {
+   "answer": "Pink ling",
+   "tier": 5,
+   "aliases": [
+    "Pink cusk-eel"
+   ]
+  },
+  {
+   "answer": "Sand flathead",
+   "tier": 5,
+   "aliases": [
+    "Southern sand flathead"
+   ]
+  },
+  {
+   "answer": "Tiger flathead",
+   "tier": 5
+  },
+  {
+   "answer": "Sand whiting",
+   "tier": 5,
+   "aliases": [
+    "Summer whiting"
+   ]
+  },
+  {
+   "answer": "Samsonfish",
+   "tier": 5
+  },
+  {
+   "answer": "Trumpeter",
+   "tier": 5,
+   "aliases": [
+    "Striped trumpeter",
+    "Tasmanian trumpeter",
+    "Tassie trumpeter"
+   ]
+  },
+  {
+   "answer": "Estuary cod",
+   "tier": 5,
+   "aliases": [
+    "Gold-spot cod",
+    "Estuary rockcod",
+    "Orange-spotted grouper"
+   ]
   },
   {
    "answer": "Pouting",
@@ -4479,7 +4563,8 @@
    "answer": "Dhufish",
    "tier": 5,
    "aliases": [
-    "West Australian dhufish"
+    "West Australian dhufish",
+    "Westralian dhufish"
    ]
   },
   {
@@ -6331,7 +6416,8 @@
    "tier": 5,
    "aliases": [
     "Australian herring",
-    "Arripis georgianus"
+    "Arripis georgianus",
+    "Ruff"
    ]
   },
   {
@@ -6414,7 +6500,8 @@
    "answer": "Galaxias",
    "tier": 5,
    "aliases": [
-    "Galaxiid"
+    "Galaxiid",
+    "Mountain galaxias"
    ]
   },
   {
@@ -7464,6 +7551,33 @@
    "tier": 5,
    "aliases": [
     "Protonibea diacanthus"
+   ]
+  },
+  {
+   "answer": "Sergeant Baker",
+   "tier": 5
+  },
+  {
+   "answer": "Fingermark",
+   "tier": 5,
+   "aliases": [
+    "Golden snapper",
+    "Fingermark bream"
+   ]
+  },
+  {
+   "answer": "Venus tuskfish",
+   "tier": 5,
+   "aliases": [
+    "Bluebone",
+    "Blue tuskfish"
+   ]
+  },
+  {
+   "answer": "Bony bream",
+   "tier": 5,
+   "aliases": [
+    "Bony herring"
    ]
   },
   {
@@ -13557,13 +13671,6 @@
    "aliases": [
     "Sea pickle",
     "Pyrosoma"
-   ]
-  },
-  {
-   "answer": "Pink ling",
-   "tier": 5,
-   "aliases": [
-    "Pink cusk-eel"
    ]
   },
   {

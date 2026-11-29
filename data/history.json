@@ -5388,10 +5388,10 @@
       "flavor": "They asked what the world is made of. Water, said one; fire, said another. The deep keeps its own counsel.",
       "rules": "Any philosopher of the ancient Greek-speaking world, from the Presocratics to the last Neoplatonists, Greek thinkers under Rome and the great scientist-philosophers included. Romans who wrote in Latin don't count.",
       "answers": [
-        {"answer": "Socrates", "aliases": ["Sokrates", "Socrates of Athens"], "tier": 1, "lore": "He wrote nothing down. We know him through his pupils, above all Plato."},
-        {"answer": "Plato", "aliases": ["Platon", "Aristocles", "Plto"], "tier": 1, "lore": "Plato, ancient writers say, was a nickname meaning broad. His real name, they claim, was Aristocles."},
+        {"answer": "Socrates", "aliases": ["Sokrates", "Socrates of Athens", "Socratic method", "Socratic dialogue"], "tier": 1, "lore": "He wrote nothing down. We know him through his pupils, above all Plato.", "lenient": [{"said": ["Socratic method", "Socratic dialogue"], "line": "His method, not the man, but the deep knows who you meant. Counted."}]},
+        {"answer": "Plato", "aliases": ["Platon", "Aristocles", "Plto", "Play-Doh", "Plato's cave", "Platonic love"], "tier": 1, "lore": "Plato, ancient writers say, was a nickname meaning broad. His real name, they claim, was Aristocles.", "lenient": [{"said": ["Play-Doh"], "line": "Modelling clay, not a philosopher, but the deep knows who you meant. Counted."}, {"said": ["Plato's cave", "Platonic love"], "line": "Something of his, not the man himself, but the deep can see who you meant. Counted."}]},
         {"answer": "Aristotle", "aliases": ["Aristoteles", "Aristotle of Stagira", "The Stagirite"], "tier": 1, "lore": "He tutored the young Alexander the Great."},
-        {"answer": "Pythagoras", "aliases": ["Pythagoras of Samos", "Pythagoras of Croton"], "tier": 1, "lore": "His followers, it is said, were forbidden to eat beans."},
+        {"answer": "Pythagoras", "aliases": ["Pythagoras of Samos", "Pythagoras of Croton", "Pythagoras' theorem", "Pythagorean theorem"], "tier": 1, "lore": "His followers, it is said, were forbidden to eat beans.", "lenient": [{"said": ["Pythagoras' theorem", "Pythagorean theorem"], "line": "His theorem, though he may never have proved it himself. Counted."}]},
         {"answer": "Diogenes of Sinope", "aliases": ["Diogenes", "Diogenes the Cynic"], "tier": 1, "lore": "He is said to have lived in a large jar in Athens, and to have told Alexander the Great to stand out of his sunlight."},
         {"answer": "Epicurus", "aliases": ["Epikouros", "Epicurus of Samos"], "tier": 1, "lore": "His school, the Garden, admitted women and slaves. His advice: live unnoticed."},
         {"answer": "Thales", "aliases": ["Thales of Miletus"], "tier": 2, "lore": "He is said to have predicted an eclipse of the Sun, in 585 BC."},
@@ -5629,13 +5629,15 @@
         {"answer": "Basil of Caesarea", "aliases": ["Basil the Great", "Saint Basil"], "tier": 5},
         {"answer": "Gregory of Nazianzus", "aliases": ["Gregory Nazianzen", "Gregory the Theologian"], "tier": 5},
         {"answer": "Nemesius", "aliases": ["Nemesius of Emesa"], "tier": 5},
+        {"answer": "Thrasyllus", "aliases": ["Thrasyllus of Mendes", "Thrasyllus of Alexandria"], "tier": 5, "lore": "Astrologer to the emperor Tiberius, who sorted Plato's dialogues into the sets of four still used."},
+        {"answer": "Perictione", "tier": 5, "lore": "Plato's mother, and the name on two Pythagorean writings about women."},
         {"answer": "Cratylus", "tier": 6, "lore": "He outdid Heraclitus: you can't step into the same river even once. In the end, Aristotle says, he only wagged his finger."},
         {"answer": "Diogenes of Oenoanda", "aliases": ["Diogenes of Oinoanda"], "tier": 6, "lore": "An Epicurean who had his master's teachings carved on a vast stone wall in his Anatolian town, for passers-by to read."}
       ],
       "traps": [
         {"answer": "Cicero", "aliases": ["Marcus Tullius Cicero", "Seneca", "Seneca the Younger", "Lucretius", "Boethius", "Augustine", "Saint Augustine", "Augustine of Hippo", "Apuleius", "Cato the Younger", "Cato the Elder", "Varro", "Pliny the Elder", "Pliny"], "reason": "A Roman who wrote in Latin, not Greek."},
         {"answer": "Confucius", "aliases": ["Buddha", "Gautama Buddha", "Siddhartha Gautama", "Laozi", "Lao Tzu", "Lao-Tse", "Mencius", "Zhuangzi", "Chuang Tzu", "Sun Tzu", "Chanakya", "Mozi"], "reason": "A sage of ancient Asia, not of Greece."},
-        {"answer": "Immanuel Kant", "aliases": ["Kant", "Descartes", "René Descartes", "Nietzsche", "Friedrich Nietzsche", "Hegel", "Karl Marx", "Marx", "Spinoza", "David Hume", "Hume", "John Locke", "Locke", "Thomas Hobbes", "Hobbes", "Rousseau", "Voltaire", "Sartre", "Wittgenstein", "Bertrand Russell", "Kierkegaard", "Machiavelli", "Thomas Aquinas", "Aquinas", "Avicenna", "Averroes", "Maimonides", "Erasmus", "Schopenhauer", "Heidegger", "Camus", "Simone de Beauvoir", "Galileo", "Copernicus", "Isaac Newton", "Newton", "Leonardo da Vinci"], "reason": "A philosopher, but not of ancient Greece."},
+        {"answer": "Immanuel Kant", "aliases": ["Kant", "Descartes", "René Descartes", "Nietzsche", "Friedrich Nietzsche", "Hegel", "Karl Marx", "Marx", "Spinoza", "David Hume", "Hume", "John Locke", "Locke", "Thomas Hobbes", "Hobbes", "Rousseau", "Voltaire", "Sartre", "Wittgenstein", "Bertrand Russell", "Kierkegaard", "Machiavelli", "Thomas Aquinas", "Aquinas", "Avicenna", "Averroes", "Maimonides", "Erasmus", "Schopenhauer", "Heidegger", "Camus", "Simone de Beauvoir", "Galileo", "Copernicus", "Isaac Newton", "Newton", "Leonardo da Vinci", "Peter Singer", "Singer", "John Anderson", "David Chalmers", "Chalmers", "Michael Psellos", "Psellos", "Psellus", "Gemistus Pletho"], "reason": "A philosopher, but not of ancient Greece."},
         {"answer": "Herodotus", "aliases": ["Thucydides", "Polybius", "Strabo", "Pausanias", "Diodorus Siculus"], "reason": "A historian or geographer rather than a philosopher."},
         {"answer": "Homer", "aliases": ["Hesiod", "Sophocles", "Euripides", "Aeschylus", "Aristophanes", "Sappho", "Aesop", "Pindar", "Menander"], "reason": "A poet, playwright or storyteller rather than a philosopher."},
         {"answer": "Pericles", "aliases": ["Alexander the Great", "Leonidas", "Lycurgus", "Themistocles", "Alcibiades", "Demosthenes", "Draco", "Philip of Macedon"], "reason": "A statesman, soldier or orator rather than a philosopher."},
@@ -5646,7 +5648,8 @@
         {"answer": "Lucian", "aliases": ["Lucian of Samosata"], "reason": "A satirist who mocked philosophers rather than one himself."},
         {"answer": "Stoics", "aliases": ["Stoicism", "Cynics", "Sophists", "Epicureans", "Presocratics", "Neoplatonists", "Sceptics", "Skeptics", "Peripatetics", "Pythagoreans", "Seven Sages", "Atomists", "Eleatics"], "reason": "A whole school or group. Name one of its thinkers."},
         {"answer": "Nero", "aliases": ["Caligula", "Augustus", "Hadrian", "Constantine", "Herod"], "reason": "A ruler of the Roman world, not a philosopher."},
-        {"answer": "Milo of Croton", "aliases": ["Milo"], "reason": "A champion wrestler and a follower of Pythagoras, but not a philosopher."}
+        {"answer": "Milo of Croton", "aliases": ["Milo"], "reason": "A champion wrestler and a follower of Pythagoras, but not a philosopher."},
+        {"answer": "The Republic", "aliases": ["Nicomachean Ethics", "Symposium", "Allegory of the cave", "Meditations", "Poetics", "Metaphysics"], "reason": "A book, not a philosopher. The deep wants whoever wrote it."}
       ]
     },
     {

@@ -6,16 +6,16 @@ Rules: Any yokai, ghost, demon, beast or spirit of Japanese folklore and legend,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (290 answers)
+## Accepted now (294 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Kitsune — Fox spirit | Fox | Japanese fox | Kitsune spirit | White fox | Yōko | Kitsune-sama
+- Kitsune — Fox spirit | Fox | Japanese fox | Kitsune spirit | White fox | Yōko | Kitsune-sama | Kitsune fox
 - Kappa — Kawatarō | Kawako | Kawappa | Gatarō | Water imp | River imp | River child | Enkō | Enkou
 - Tengu — Long-nosed goblin | Mountain goblin | Daitengu | Hanadaka-tengu
-- Oni — Ogre | Demon | Japanese demon | Japanese ogre
+- Oni — Ogre | Demon | Japanese demon | Japanese ogre | Oni demon
 - Yūrei — Yuurei | Yuhrei | Ghost | Japanese ghost
 - Tanuki — Bake-danuki | Raccoon dog | Racoon dog | Tanooki
 - Ryū — Ryuu | Ryuh | Tatsu | Dragon | Japanese dragon
@@ -176,7 +176,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yamato Takeru
 - Kokkuri-san — Kokkuri | Kokkuri-sama
 
-### Tier 5: expert (133)
+### Tier 5: expert (137)
 
 - Ōtakemaru
 - Goryō
@@ -311,6 +311,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jinmengyo — Human-faced fish
 - Danzaburō-danuki — Danzaburou | Danzaburō
 - Kashima Reiko — Kashima-san
+- Ōkubi — Ookubi
+- Suiko — Water tiger
+- Ashiarai-yashiki
+- Osaki — Osaki-gitsune
 
 ### Tier 6: rare jackpots (3)
 
@@ -318,7 +322,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hōsōgami — Housougami | Hōsōshin | Smallpox god
 - Hakutaku — Bai Ze
 
-## Refused on purpose (20)
+## Refused on purpose (21)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -331,7 +335,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Totoro | My Neighbour Totoro | My Neighbor Totoro | Catbus | No-Face | Kaonashi | Susuwatari | Soot sprites | Yubaba | Calcifer | Shishigami | Forest Spirit | Moro — "From a Studio Ghibli film, not from old folklore."
 - Pikachu | Pokémon | Vulpix | Gengar | Jigglypuff | Lucario — "A Pokémon, made up for the games, though some borrow from yokai."
 - Inuyasha | Sesshomaru | Ryuk | Jibanyan | Yo-kai Watch | Kitarō | GeGeGe no Kitarō | Nezuko | Muzan | Medama-oyaji | Nezumi-otoko | Shippo | Kirara — "A character made up for manga and anime, not old folklore."
-- Sadako | Sadako Yamamura | Samara | Kayako | Toshio — "A ghost of modern horror films, modelled on the ghosts of old tales."
+- Sadako | Sadako Yamamura | Samara | Kayako | Toshio | The Ring | Ju-On | The Grudge — "A ghost of modern horror films, modelled on the ghosts of old tales."
 - Momotarō | Peach Boy | Kintarō | Urashima Tarō | Issun-bōshi | Minamoto no Raikō | Raikō | Watanabe no Tsuna | Benkei | Ushiwakamaru — "A human hero of folk tales, not a creature or spirit."
 - Ninja | Samurai | Geisha | Ronin | Shogun | Onmyōji | Yamabushi | Miko — "Real people, however magical the stories make them."
 - Maneki-neko | Beckoning cat | Lucky cat | Daruma | Daruma doll | Kokeshi — "A lucky charm, not a spirit."
@@ -342,3 +346,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Kamuy | Kamui | Kamuy spirit — "The Ainu word for any god or spirit. Name one of them."
 - Ryūgū-jō | Ryugu | Ryuuguu | Dragon Palace — "A place, the Dragon King's palace under the sea. Name someone who lives there."
 - Spirit | Spirits | Monster | Creature | God | Goddess | Deity | Japanese spirit | Japanese monster — "Which one? Name a particular yokai, ghost or god."
+- Vampire | Werewolf | Zombie | Banshee | Leprechaun | Wendigo | Chupacabra | Bigfoot | Yeti | Bunyip | Yowie | Drop bear — "A creature of another country's folklore, not Japan's."

@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peacock — Alpha Pavonis
 - Phecda — Gamma Ursae Majoris | Phad
 - Pleione — 28 Tauri
-- Polaris Australis — Sigma Octantis | South Star | South Pole Star | Southern Pole Star
+- Polaris Australis — Sigma Octantis | South Star | South Pole Star | Southern Pole Star | Southern star
 - Epsilon Eridani — Ran | Epsilon Eri | 18 Eridani | Gliese 144
 - Rasalgethi — Alpha Herculis
 - Rasalhague — Alpha Ophiuchi
@@ -726,7 +726,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Methuselah Star — Methuselah | HD 140283
 - Siwarha — Betelgeuse's Companion | Companion of Betelgeuse
 
-## Refused on purpose (40)
+## Refused on purpose (43)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -757,7 +757,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Milky Way | Galaxy | Magellanic Clouds | Large Magellanic Cloud | Small Magellanic Cloud | Triangulum Galaxy | Whirlpool Galaxy | Sombrero Galaxy — "Our galaxy, not a star. It holds a few hundred billion of them."
 - Black hole | Sagittarius A* | Sgr A* | Cygnus X-1 | M87* | Powehi | Gargantua | Gaia BH1 | Gaia BH2 | Gaia BH3 — "Not a star, though many began as one."
 - Quasar | Blazar | 3C 273 — "The blazing heart of a distant galaxy, not a star."
-- Crab Nebula | Nebula | Orion Nebula | Horsehead Nebula | Ring Nebula | Eagle Nebula | Pillars of Creation | Helix Nebula | Cat's Eye Nebula | Planetary nebula — "A nebula: a cloud of gas and dust, not a star."
+- Crab Nebula | Nebula | Orion Nebula | Horsehead Nebula | Ring Nebula | Eagle Nebula | Pillars of Creation | Helix Nebula | Cat's Eye Nebula | Planetary nebula | Coalsack | Coalsack Nebula — "A nebula: a cloud of gas and dust, not a star."
 - Red giant | Red dwarf | Red supergiant | Blue giant | Blue supergiant | Yellow dwarf | White dwarf | Black dwarf | Neutron star | Pulsar | Magnetar | Supergiant | Hypergiant | Variable star | Binary star | Double star | Protostar | Nova | Supernova | Hypernova | Kilonova | Cepheid | Cepheid variable | Wolf-Rayet star | Main sequence star | Dwarf star | Giant star — "A kind of star, not a star's name. Name one."
 - Brown dwarf | Luhman 16 | WISE 0855-0714 | Gliese 229 B | Teide 1 | Epsilon Indi B | Epsilon Indi Ba | Epsilon Indi Bb | WISE 0855 | WISE J0855-0714 — "A failed star, too small to shine by fusion."
 - Star of Bethlehem | Christmas Star | Bethlehem Star — "Nobody knows what it was: a comet, a conjunction or a miracle. It's no named star."
@@ -770,3 +770,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sirius Black — "A wizard named after the star. The star alone will do."
 - Proxima b | Proxima Centauri b | 51 Pegasi b | Kepler-22b | Kepler-452b | TRAPPIST-1e | Gliese 581g | Tau Ceti e | K2-18b | Exoplanet | Kepler-186f | Kepler-442b | Kepler-62e | Kepler-62f | Kepler-16b | Kepler-90i | Kepler-10b | Gliese 667 Cc | Gliese 12 b | Teegarden's Star b | Teegarden b | Ross 128 b | LHS 1140 b | TOI-700 d | Wolf 1061c | HD 209458 b | 55 Cancri e | HR 8799 b | Epsilon Eridani b | Barnard's Star b | Barnard b | Gliese 1214 b | WASP-12b | HD 189733 b | Fomalhaut b | Beta Pictoris b | Gliese 876 d | LTT 9779 b | Alpha Centauri Bb — "A planet circling a star, not the star itself."
 - Cassiopeia A — "The wreck of a star that exploded: a cloud of debris, not the star itself."
+- Emu in the Sky | Emu | Celestial emu — "Not a star but a dark shape: dust lanes of the Milky Way that Aboriginal astronomers see as an emu."
+- The Saucepan — "Australia's name for Orion's belt and sword, a handful of stars. Name one of them."
+- Rock star | Superstar | Movie star | Film star | Ninja star | Throwing star | Starfish | Star anise | Starfruit | Star sign | Wishing star — "A star of a different kind. The deep wants one that burns in the sky."

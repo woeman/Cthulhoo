@@ -6,7 +6,7 @@ Rules: Any sport with 'ball' in its usual name, on its own or inside a longer wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (139 answers)
+## Accepted now (145 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (9)
 
-- Paintball — Painball | Pintball
+- Paintball — Painball | Pintball | Paintballing
 - Racquetball — Racketball
 - Gaelic football — GAA football | Ladies' Gaelic football | Gaelic | Ladies' football
 - Australian rules football — Aussie rules football | Australian football | AFL football
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - T-ball — Tee-ball
 - Swingball
 
-### Tier 4: obscure (27)
+### Tier 4: obscure (30)
 
 - Arena football
 - International rules football
@@ -94,8 +94,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horseball
 - Tennis-ball cricket
 - Tape-ball cricket
+- Downball
+- Tunnel ball
+- Indoor netball
 
-### Tier 5: expert (63)
+### Tier 5: expert (66)
 
 - Sprint football
 - Six-man football — 6-man football
@@ -117,7 +120,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Field handball
 - Wheelchair handball
 - Water volleyball — Pool volleyball
-- Newcomb ball
+- Newcomb ball — Newcombe ball
 - Water basketball
 - Unicycle basketball
 - Fast5 netball
@@ -160,6 +163,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beach korfball
 - Deaf football
 - Ballon au poing
+- Captain ball
+- Corner ball
+- Leader ball
 
 ### Tier 6: rare jackpots (3)
 
@@ -174,17 +180,17 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Soccer | Beach soccer | Indoor soccer | Bubble soccer | Blind soccer | Walking soccer | Arena soccer | Table soccer | Power soccer | Street soccer | Swamp soccer | Soccer tennis — "Call it football and it counts."
 - Gridiron — "Call it American football and it counts."
 - Aussie rules | Australian rules | International rules | Five-a-side | Six-a-side | Seven-a-side — "Add 'football' and it counts."
-- Footy | Footie — "Give its full name, football and all."
+- Footy | Footie | Touch footy | Touch footie — "Give its full name, football and all."
 - Rugby | Rugby union | Rugby league | Rugby sevens | Touch rugby | Tag rugby | Beach rugby | Rugger — "Plain rugby has no 'ball' in its name."
 - Wheelchair rugby | Quad rugby — "No 'ball' in its name, at least not these days."
 - Quidditch | Muggle quidditch — "The real-life game took a new name in 2022, and that one counts."
 - Bocce | Bocci | Boccia — "Plain bocce has no 'ball' in its name."
 - Pelota | Basque pelota | Jai alai | Pelota vasca — "Pelota means ball, but only in Spanish."
 - Roundnet — "Its official name has no 'ball', though its everyday one does."
-- Tennis | Cricket | Golf | Hockey | Field hockey | Squash | Polo | Water polo | Lacrosse | Rounders | Hurling | Camogie | Shinty | Croquet | Snooker | Pool | Billiards | Bowls | Lawn bowls | Bowling | Ten-pin bowling | Pétanque | Boules | Table tennis | Ping pong | Padel | Sepak takraw | Futsal | Bandy | Fives | Real tennis | Footvolley | Street hockey | Subbuteo | Elephant polo | Footgolf | Futnet | Hacky sack — "A ball game, but there's no 'ball' in its name."
+- Tennis | Cricket | Golf | Hockey | Field hockey | Squash | Polo | Water polo | Lacrosse | Rounders | Hurling | Camogie | Shinty | Croquet | Snooker | Pool | Billiards | Bowls | Lawn bowls | Bowling | Ten-pin bowling | Pétanque | Boules | Table tennis | Ping pong | Padel | Sepak takraw | Futsal | Bandy | Fives | Real tennis | Footvolley | Street hockey | Subbuteo | Elephant polo | Footgolf | Futnet | Hacky sack | Underwater rugby | Oztag | Vigoro | Polocrosse | Four square | Mini golf | Putt-putt | Crazy golf — "A ball game, but there's no 'ball' in its name."
 - Badminton — "Played with a shuttlecock, and there's no 'ball' in its name."
 - Ice hockey | Sledge hockey — "Played with a puck, and there's no 'ball' in its name."
-- Cricket ball | Tennis ball | Golf ball | Beach ball | Medicine ball | Bowling ball | Rugby ball | Snooker ball | Cue ball | Exercise ball | Swiss ball | Stress ball | Wrecking ball — "That's the ball, not the sport."
+- Cricket ball | Tennis ball | Golf ball | Beach ball | Medicine ball | Bowling ball | Rugby ball | Snooker ball | Cue ball | Exercise ball | Swiss ball | Stress ball | Wrecking ball | Bludger | Snitch | Golden Snitch | Quaffle — "That's the ball, not the sport."
 - Crystal ball — "The deep has one. It is not a sport."
 - Ball | Ball games | Ball game — "Just the ball? Name the whole sport."
 - Snowball — "That's the ammunition. Name the sport."

@@ -15221,7 +15221,10 @@
     "Hunt's ketchup",
     "Rosella",
     "Dead horse",
-    "Kissan"
+    "Kissan",
+    "Tommy sauce",
+    "Tommy K",
+    "Fountain"
    ]
   },
   {
@@ -15261,7 +15264,12 @@
     "Bull's-Eye",
     "Honey BBQ",
     "Honey barbecue",
-    "Honey BBQ sauce"
+    "Honey BBQ sauce",
+    "Barbie sauce",
+    "Smoky BBQ",
+    "Smoky barbecue",
+    "Hickory BBQ",
+    "Hickory barbecue"
    ]
   },
   {
@@ -15292,7 +15300,8 @@
     "Roast gravy",
     "Giblet gravy",
     "Bisto sauce",
-    "Gravy sauce"
+    "Gravy sauce",
+    "Gravox"
    ]
   },
   {
@@ -15354,7 +15363,11 @@
     "Bolognese sauce",
     "Ragù alla bolognese sauce",
     "Bolognaise sauce",
-    "Bolognese ragù sauce"
+    "Bolognese ragù sauce",
+    "Spag bol",
+    "Spag bog",
+    "Spaghetti bolognese",
+    "Spaghetti bolognaise"
    ]
   },
   {
@@ -15375,7 +15388,9 @@
     "Salsa di pomodoro sauce",
     "Pomodoro sauce",
     "Napoletana sauce",
-    "Napolitana sauce"
+    "Napolitana sauce",
+    "Napoli",
+    "Napoli sauce"
    ]
   },
   {
@@ -15405,7 +15420,12 @@
     "Lea & Perrins",
     "Wooster sauce",
     "Worchestershire sauce",
-    "Lea & Perrins sauce"
+    "Lea & Perrins sauce",
+    "Worcester",
+    "Wostershire",
+    "Woostershire",
+    "Worstershire",
+    "Woostersheer"
    ]
   },
   {
@@ -15584,7 +15604,8 @@
     "Peri-peri sauce",
     "Piri-piri sauce",
     "Pili pili sauce",
-    "Nando's sauce"
+    "Nando's sauce",
+    "Perinaise"
    ]
   },
   {
@@ -16022,7 +16043,11 @@
     "Sichuan sauce",
     "Szechwan sauce",
     "Schezwan sauce",
-    "McDonald's Szechuan sauce"
+    "McDonald's Szechuan sauce",
+    "Szechuan",
+    "Sichuan",
+    "Szechwan",
+    "Schezwan"
    ]
   },
   {
@@ -16203,7 +16228,8 @@
    "tier": 4,
    "aliases": [
     "Creamy mushroom sauce",
-    "Sauce champignon"
+    "Sauce champignon",
+    "Creamy mushroom"
    ]
   },
   {
@@ -16212,7 +16238,8 @@
    "aliases": [
     "Diane",
     "Sauce Diane",
-    "Steak Diane sauce"
+    "Steak Diane sauce",
+    "Steak Diane"
    ]
   },
   {
@@ -16511,6 +16538,14 @@
   {
    "answer": "Lingonberry sauce",
    "tier": 4
+  },
+  {
+   "answer": "Boscaiola",
+   "tier": 4,
+   "aliases": [
+    "Boscaiola sauce",
+    "Alla boscaiola"
+   ]
   },
   {
    "answer": "Wholegrain mustard",
@@ -17509,6 +17544,23 @@
   {
    "answer": "Coffee sauce",
    "tier": 5
+  },
+  {
+   "answer": "Honey soy",
+   "tier": 5,
+   "aliases": [
+    "Honey soy sauce",
+    "Honey and soy",
+    "Honey soy marinade"
+   ]
+  },
+  {
+   "answer": "Lemon butter sauce",
+   "tier": 5,
+   "aliases": [
+    "Lemon butter",
+    "Beurre citron"
+   ]
   },
   {
    "answer": "Américaine",
