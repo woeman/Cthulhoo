@@ -7,47 +7,46 @@ rules: Any slang or informal word for money, cash or a particular note or sum, f
 1 Dough
 1 Cash
 1 Bucks | Buck
-1 Moolah | Moola
-1 Bread
+1 Moolah | Moola | Mula
+1 Bread | Breadsticks
 1 Quid
-1 Dosh
+1 Dosh | Doshes
 2 Loot
 2~ Bling :: More jewellery than cash. The deep accepts the sparkle.
-2 Coin | Coins | Coinage
-2 Wonga
+2 Coin | Coins | Coinage | Bitcoin
+2 Wonga | Wong
 2 Readies | The readies
 2 Lolly
 2 Brass
 2 Folding | Folding stuff | Folding money
 2 Greenbacks | Greenback
 2 Benjamins | Benjamin | Bens
-2 Grand | Grands | G
+2 Grand | Grands | G | Bag of sand
 2 K | Ks
 2 Pineapple | Pineapples
-2 Lobster | Lobsters
+2 Lobster | Lobsters | Red lobster
 2 Prawn | Prawns
 2 Blue swimmer | Blue swimmers | Blue
 2 Green | Greens | The green stuff
 2~ Bacon :: Bring home the bacon. The deep allows it.
-2 Cheddar | Cheese
-2 Paper
+2 Cheddar | Cheese | Cheez
+2 Paper | Paper stacks
 2 Scratch
 2 Simoleons | Simoleon
-2 Clams | Clam
+2 Clams | Clam | Clammies
 2 Smackers | Smackeroos
-2 Bones | Bone
-2 Clams
+2 Bones | Bone | Bonez
 3 Wad | A wad
 3 Stash
 3 Ackers
 3 Lucre | Filthy lucre
 3 Gelt
-3 Shekels | Shekel
-3 Rhino
-3 Tin
+3 Shekels | Shekel | Shekelz
+3 Rhino | Rino
+3 Tin | Tinnies
 3 Lettuce
-3 Cabbage
-3 Bob | Bob's worth
+3 Cabbage | Cabbages
+3 Bob | Bob's worth | Shilling
 3+ Fiver | Tenner | Twenty | Fifty | Hundred
 3 Pony
 3 Monkey
@@ -60,7 +59,7 @@ rules: Any slang or informal word for money, cash or a particular note or sum, f
 3 C-note | C note | Century
 3 Large | Large ones
 3 Racks | Rack
-3 Bands | Band
+3 Bands | Band | Bandz
 3 Guap | Gwop
 3 Mazuma
 3 Boodle
@@ -68,6 +67,24 @@ rules: Any slang or informal word for money, cash or a particular note or sum, f
 3+~ Peanuts | Chicken feed | Small change :: For a little money. The deep counts it.
 4 Megabucks | Big bucks | Mega bucks
 4~ Cha-ching | Ka-ching :: The sound rather than the money. The deep allows it.
-4 Brass razoo
-6 Spondulicks | Spondulix | Spondoolies :: An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming.
+4 Brass razoo | Razoo | A brass razoo
+6 Spondulicks | Spondulix | Spondoolies | Spondoolicks :: An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming.
 x Money | Currency | Dollar | Dollars | Pound | Pounds | Euro | Note | Notes :: The proper word, not slang. Give the deep some slang.
+# Widened 29 Nov 2026
+2+ Dinero | Dollars and cents / Dollaz / Dollas
+2+ Notes and coins
+3+ Bankroll | Wedge | Wodge | Dibs | Lolly money | Brass farthing | Bean / Beans / A hill of beans | Plata | Yen | Bucks fizz
+3+ Squid / Squids | Bar / Bars | Nicker / Nickers | Sovs / Sov | Tanner | Florin | Thruppence | Ha'penny
+3+ Two bob | Zack / A zack | Deener / Deaner | Quid's worth | Pinkie / Pinky | Purple people eater | Grey nurse / Gray nurse | Banana / Bananas | Bluey / Blueys | Yellow / Yellow one
+3+ Pavarotti / Pavarottis | Ayrton Senna / Ayrton / Tenner Senna | Archer / An Archer | Cockle / Cock and hen / Hen | Lady Godiva / Godiva | Bullseye | Long un / Long'un | Carpet | Bottle | Commodore | Jacks / Jack
+3+ Bread and butter | Bank | Paper chase | Funds | Wampum | Cowries / Cowrie shells | Doubloons / Doubloon | Pieces of eight | Ducats / Ducat / Ducketts / Duckets | Sovereigns | Gold
+3+ Moneybags | Mint / A mint | Packet / A packet | Pretty penny / A pretty penny | Arm and a leg / An arm and a leg | Bomb / A bomb | Fortune / A small fortune | King's ransom / A king's ransom | Pile / A pile | Bundle / A bundle | Killing / A killing | Motza / Motser / Motzer | Squillions / Squillion / Zillions / Gazillions | Packet of money
+3+ Cheddar cheese | Chedda / Cheddah | Stacks / Stack | Racks on racks | Blue faces / Blue strips | Hunnids / Hundos / Hunnies | Big ones / Big one | Fetty / Fetti | Guala / Gwala | Kale | Cake | Dead presidents | Franklins / Franklin | Grant / Grants | Jacksons / Jackson | Lincolns | Washingtons | Hamiltons
+3+ Sats | Mullah | Ching / Chang | Brass monkey | Lollies | Smackaroos / Smackeroonies | Simoleans / Simolean | Lettuce leaves / Leaves | Long green | Greenery
+3+ Ready money / Ready cash | Spending money | Petty cash | Walking-around money / Walking around money | Slush fund | Dough-re-mi / Do re mi / Doremi | Iron / Iron horse | Dosh dosh
+4+ Pelf | Mammon | Oof / Ooftish | Spondulics | Gilt | Brads | Blunt | Rivets | Dust / Gold dust | Rocks | Shiners / Shiner | Bucks and bucks | Mazoola / Mazooma | Kopecks | Lucre filthy
+4+ Spondulicks money / Wonga money | Moolah money
+4+ Rand | Shrapnel coins / Loose change / Change / Coppers / Copper / Silver / Small coins | Pennies / Penny / Cents | Nickel / Nickels / Dime / Dimes / Quarter / Quarters | Two cents
+4~ Bling bling :: More jewellery than cash. The deep accepts the sparkle.
+4~ Cash money | Cold hard cash | Cold cash | Hard cash :: Cash, said with feeling. The deep allows it.
+4~ Spare change :: Change, really. The deep lets it jingle.
