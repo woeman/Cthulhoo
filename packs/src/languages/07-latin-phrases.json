@@ -179,6 +179,9 @@
   },
   {
    "answer": "Per annum",
+   "aliases": [
+    "p.a."
+   ],
    "tier": 2
   },
   {
@@ -221,7 +224,8 @@
   {
    "answer": "Deus ex machina",
    "aliases": [
-    "Ex machina"
+    "Ex machina",
+    "Deus ex"
    ],
    "tier": 2,
    "lore": "A god lowered on to the stage by a crane to sort out the plot of a Greek play."
@@ -702,6 +706,17 @@
    "tier": 3
   },
   {
+   "answer": "Ceteris paribus",
+   "aliases": [
+    "Caeteris paribus",
+    "Cœteris paribus",
+    "Ceterus paribus",
+    "Cetirus paribus"
+   ],
+   "tier": 3,
+   "lore": "Other things being equal: the economist's way of changing one thing at a time."
+  },
+  {
    "answer": "Videlicet",
    "aliases": [
     "viz"
@@ -771,7 +786,9 @@
   {
    "answer": "Dei gratia",
    "aliases": [
-    "DG"
+    "DG",
+    "Dei gratia regina",
+    "Dei gratia rex"
    ],
    "tier": 4
   },
@@ -826,6 +843,9 @@
   },
   {
    "answer": "Obiter dictum",
+   "aliases": [
+    "Obiter"
+   ],
    "tier": 4
   },
   {
@@ -863,6 +883,9 @@
   },
   {
    "answer": "De minimis",
+   "aliases": [
+    "De minimis non curat lex"
+   ],
    "tier": 4
   },
   {
@@ -947,7 +970,8 @@
   {
    "answer": "De mortuis nil nisi bonum",
    "aliases": [
-    "De mortuis nihil nisi bonum"
+    "De mortuis nihil nisi bonum",
+    "Nil nisi bonum"
    ],
    "tier": 4
   },
@@ -1044,7 +1068,8 @@
   {
    "answer": "Si vis pacem, para bellum",
    "aliases": [
-    "Si vis pacem"
+    "Si vis pacem",
+    "Para bellum"
    ],
    "tier": 4
   },
@@ -1367,6 +1392,129 @@
    "tier": 4
   },
   {
+   "answer": "Ex ante",
+   "tier": 4,
+   "lore": "Before the event: what was expected, as against what turned out."
+  },
+  {
+   "answer": "Ex post",
+   "tier": 4
+  },
+  {
+   "answer": "Homo economicus",
+   "aliases": [
+    "Homo oeconomicus"
+   ],
+   "tier": 4,
+   "lore": "Economic man: the perfectly rational, self-interested creature that textbooks assume and real people are not."
+  },
+  {
+   "answer": "Consensus ad idem",
+   "aliases": [
+    "Ad idem"
+   ],
+   "tier": 4,
+   "lore": "A meeting of minds: both sides agreeing to the same thing, the heart of a contract."
+  },
+  {
+   "answer": "Non est factum",
+   "tier": 4,
+   "lore": "'It is not my deed': the plea of someone who signed a document that was not what they believed."
+  },
+  {
+   "answer": "Contra proferentem",
+   "aliases": [
+    "Contra proferentum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Novus actus interveniens",
+   "aliases": [
+    "Novus actus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nemo dat quod non habet",
+   "aliases": [
+    "Nemo dat"
+   ],
+   "tier": 4,
+   "lore": "No one gives what they do not have: you cannot sell what you do not own."
+  },
+  {
+   "answer": "Forum non conveniens",
+   "tier": 4
+  },
+  {
+   "answer": "Cum hoc ergo propter hoc",
+   "aliases": [
+    "Cum hoc"
+   ],
+   "tier": 4,
+   "lore": "With this, therefore because of this: mistaking correlation for cause."
+  },
+  {
+   "answer": "Terra Australis",
+   "aliases": [
+    "Terra Australis Incognita"
+   ],
+   "tier": 4,
+   "lore": "The 'southern land' that mapmakers drew for centuries before anyone had seen it. Matthew Flinders borrowed the name for Australia."
+  },
+  {
+   "answer": "Carthago delenda est",
+   "aliases": [
+    "Delenda est Carthago",
+    "Ceterum censeo Carthaginem esse delendam"
+   ],
+   "tier": 4,
+   "lore": "Carthage must be destroyed: the words Cato the Elder is said to have ended every speech with."
+  },
+  {
+   "answer": "Numero",
+   "tier": 4,
+   "lore": "The Latin behind 'No.' for a number."
+  },
+  {
+   "answer": "Nova Scotia",
+   "tier": 4,
+   "lore": "New Scotland, named in a royal charter of 1621."
+  },
+  {
+   "answer": "Lapis lazuli",
+   "tier": 4
+  },
+  {
+   "answer": "Aloe vera",
+   "tier": 4
+  },
+  {
+   "answer": "Boa constrictor",
+   "tier": 4,
+   "lore": "One of the few animals known to everyone by its scientific name."
+  },
+  {
+   "answer": "Ursa Major",
+   "tier": 4
+  },
+  {
+   "answer": "Ursa Minor",
+   "tier": 4
+  },
+  {
+   "answer": "Proxima Centauri",
+   "tier": 4
+  },
+  {
+   "answer": "Divide et impera",
+   "aliases": [
+    "Divide ut regnes"
+   ],
+   "tier": 4
+  },
+  {
    "answer": "Loco citato",
    "aliases": [
     "loc cit"
@@ -1415,7 +1563,8 @@
   {
    "answer": "Bis in die",
    "aliases": [
-    "BID"
+    "BID",
+    "BD"
    ],
    "tier": 5
   },
@@ -1478,6 +1627,9 @@
   },
   {
    "answer": "Volenti non fit injuria",
+   "aliases": [
+    "Volenti"
+   ],
    "tier": 5
   },
   {
@@ -1574,6 +1726,9 @@
   },
   {
    "answer": "In nomine Patris",
+   "aliases": [
+    "In nomine Patris et Filii et Spiritus Sancti"
+   ],
    "tier": 5
   },
   {
@@ -1754,6 +1909,9 @@
   },
   {
    "answer": "Sua sponte",
+   "aliases": [
+    "Sponte sua"
+   ],
    "tier": 5
   },
   {
@@ -1854,6 +2012,10 @@
   },
   {
    "answer": "Motu proprio",
+   "aliases": [
+    "Ex proprio motu",
+    "Proprio motu"
+   ],
    "tier": 5
   },
   {
@@ -2084,6 +2246,838 @@
    "tier": 5
   },
   {
+   "answer": "Quantum valebat",
+   "tier": 5
+  },
+  {
+   "answer": "Lex loci",
+   "aliases": [
+    "Lex loci contractus",
+    "Lex loci delicti"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lex fori",
+   "tier": 5
+  },
+  {
+   "answer": "Locus in quo",
+   "tier": 5
+  },
+  {
+   "answer": "Quo warranto",
+   "tier": 5
+  },
+  {
+   "answer": "Scire facias",
+   "tier": 5
+  },
+  {
+   "answer": "Fieri facias",
+   "tier": 5
+  },
+  {
+   "answer": "Subpoena duces tecum",
+   "aliases": [
+    "Duces tecum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Subpoena ad testificandum",
+   "aliases": [
+    "Ad testificandum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ad litem",
+   "aliases": [
+    "Guardian ad litem"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Functus officio",
+   "tier": 5
+  },
+  {
+   "answer": "Ex turpi causa non oritur actio",
+   "aliases": [
+    "Ex turpi causa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Parens patriae",
+   "tier": 5
+  },
+  {
+   "answer": "Pro se",
+   "tier": 5
+  },
+  {
+   "answer": "In forma pauperis",
+   "tier": 5
+  },
+  {
+   "answer": "Per stirpes",
+   "tier": 5
+  },
+  {
+   "answer": "Per incuriam",
+   "tier": 5
+  },
+  {
+   "answer": "Per curiam",
+   "tier": 5
+  },
+  {
+   "answer": "Per quod",
+   "tier": 5
+  },
+  {
+   "answer": "Jus cogens",
+   "aliases": [
+    "Ius cogens"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Uti possidetis",
+   "aliases": [
+    "Uti possidetis juris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rebus sic stantibus",
+   "tier": 5
+  },
+  {
+   "answer": "Opinio juris",
+   "aliases": [
+    "Opinio iuris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Erga omnes",
+   "tier": 5
+  },
+  {
+   "answer": "Vis major",
+   "aliases": [
+    "Vis maior"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Animus possidendi",
+   "tier": 5
+  },
+  {
+   "answer": "Bona vacantia",
+   "tier": 5
+  },
+  {
+   "answer": "Caveat venditor",
+   "tier": 5
+  },
+  {
+   "answer": "Mare liberum",
+   "tier": 5
+  },
+  {
+   "answer": "Mare clausum",
+   "tier": 5
+  },
+  {
+   "answer": "Res communis",
+   "tier": 5
+  },
+  {
+   "answer": "Nunc pro tunc",
+   "tier": 5
+  },
+  {
+   "answer": "In pari delicto",
+   "tier": 5
+  },
+  {
+   "answer": "In pari materia",
+   "tier": 5
+  },
+  {
+   "answer": "In limine",
+   "tier": 5
+  },
+  {
+   "answer": "In terrorem",
+   "tier": 5
+  },
+  {
+   "answer": "In transitu",
+   "tier": 5
+  },
+  {
+   "answer": "In specie",
+   "tier": 5
+  },
+  {
+   "answer": "Inter se",
+   "tier": 5
+  },
+  {
+   "answer": "Inter partes",
+   "tier": 5
+  },
+  {
+   "answer": "Ex aequo et bono",
+   "aliases": [
+    "Ex aequo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ex abundanti cautela",
+   "tier": 5
+  },
+  {
+   "answer": "De die in diem",
+   "tier": 5
+  },
+  {
+   "answer": "Argumentum ad baculum",
+   "aliases": [
+    "Ad baculum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Argumentum ad verecundiam",
+   "aliases": [
+    "Ad verecundiam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Argumentum ad ignorantiam",
+   "aliases": [
+    "Ad ignorantiam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Argumentum ad misericordiam",
+   "aliases": [
+    "Ad misericordiam"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Non causa pro causa",
+   "tier": 5
+  },
+  {
+   "answer": "Circulus in probando",
+   "tier": 5
+  },
+  {
+   "answer": "Salva veritate",
+   "tier": 5
+  },
+  {
+   "answer": "Ex silentio",
+   "aliases": [
+    "Argumentum ex silentio"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ex vi termini",
+   "tier": 5
+  },
+  {
+   "answer": "Ab origine",
+   "tier": 5,
+   "lore": "From the beginning: the phrase that gave English the word aborigine."
+  },
+  {
+   "answer": "Orta recens quam pura nites",
+   "tier": 5,
+   "lore": "The motto of New South Wales: newly risen, how brightly you shine."
+  },
+  {
+   "answer": "Sidere mens eadem mutato",
+   "tier": 5,
+   "lore": "The University of Sydney's motto: the stars change, the mind stays the same."
+  },
+  {
+   "answer": "Scientia manu et mente",
+   "tier": 5,
+   "lore": "The motto of the University of New South Wales: knowledge by hand and mind."
+  },
+  {
+   "answer": "Postera crescam laude",
+   "tier": 5,
+   "lore": "The University of Melbourne's motto: I shall grow in the esteem of future generations."
+  },
+  {
+   "answer": "Sub cruce lumen",
+   "tier": 5,
+   "lore": "The University of Adelaide's motto: light under the Southern Cross."
+  },
+  {
+   "answer": "Naturam primum cognoscere rerum",
+   "tier": 5,
+   "lore": "The Australian National University's motto: first, to learn the nature of things."
+  },
+  {
+   "answer": "Scientia ac labore",
+   "tier": 5,
+   "lore": "The University of Queensland's motto: by knowledge and hard work."
+  },
+  {
+   "answer": "Cygnis insignis",
+   "tier": 5,
+   "lore": "Once the motto of Western Australia: distinguished for its swans."
+  },
+  {
+   "answer": "Veritate et virtute",
+   "tier": 5
+  },
+  {
+   "answer": "Laus Deo",
+   "tier": 5
+  },
+  {
+   "answer": "Luceat lux vestra",
+   "tier": 5
+  },
+  {
+   "answer": "Nil sine labore",
+   "tier": 5
+  },
+  {
+   "answer": "Quantum potes tantum aude",
+   "tier": 5
+  },
+  {
+   "answer": "Crux Australis",
+   "tier": 5
+  },
+  {
+   "answer": "Floreat Etona",
+   "tier": 5
+  },
+  {
+   "answer": "Pro Deo et patria",
+   "tier": 5
+  },
+  {
+   "answer": "Deo duce",
+   "tier": 5
+  },
+  {
+   "answer": "Nil sine numine",
+   "tier": 5
+  },
+  {
+   "answer": "Labore et honore",
+   "tier": 5
+  },
+  {
+   "answer": "Virtute et labore",
+   "tier": 5
+  },
+  {
+   "answer": "Vincit veritas",
+   "aliases": [
+    "Vincit omnia veritas",
+    "Veritas vincit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vincit qui se vincit",
+   "tier": 5
+  },
+  {
+   "answer": "Ad altiora",
+   "aliases": [
+    "Altiora peto"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sic itur ad astra",
+   "tier": 5
+  },
+  {
+   "answer": "Mens agitat molem",
+   "tier": 5
+  },
+  {
+   "answer": "Non sibi sed omnibus",
+   "aliases": [
+    "Non sibi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Non nobis solum",
+   "tier": 5
+  },
+  {
+   "answer": "Non ducor, duco",
+   "tier": 5
+  },
+  {
+   "answer": "Vivat, crescat, floreat",
+   "tier": 5
+  },
+  {
+   "answer": "Nil satis nisi optimum",
+   "tier": 5,
+   "lore": "Everton's motto: nothing but the best is good enough."
+  },
+  {
+   "answer": "Superbia in proelio",
+   "tier": 5,
+   "lore": "Manchester City's motto: pride in battle."
+  },
+  {
+   "answer": "Arte et labore",
+   "tier": 5,
+   "lore": "Blackburn Rovers' motto: by skill and hard work."
+  },
+  {
+   "answer": "Victoria concordia crescit",
+   "tier": 5,
+   "lore": "Arsenal's motto: victory grows out of harmony."
+  },
+  {
+   "answer": "Acta non verba",
+   "aliases": [
+    "Facta non verba",
+    "Res non verba"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aut Caesar aut nihil",
+   "aliases": [
+    "Aut Caesar aut nullus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aut vincere aut mori",
+   "tier": 5
+  },
+  {
+   "answer": "Sic parvis magna",
+   "tier": 5,
+   "lore": "Sir Francis Drake's motto: greatness from small beginnings."
+  },
+  {
+   "answer": "Decus et tutamen",
+   "tier": 5,
+   "lore": "An ornament and a safeguard: the words milled into the edge of the old pound coin."
+  },
+  {
+   "answer": "Vivat Rex",
+   "aliases": [
+    "Vivat Regina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Elizabeth Regina",
+   "aliases": [
+    "Charles Rex",
+    "Elizabeth II Regina",
+    "Victoria Regina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Draco dormiens nunquam titillandus",
+   "tier": 5,
+   "lore": "The motto of Hogwarts: never tickle a sleeping dragon."
+  },
+  {
+   "answer": "Caecilius est in horto",
+   "tier": 5,
+   "lore": "Caecilius is in the garden: a line from the first pages of the Cambridge Latin Course, which generations of schoolchildren can still recite."
+  },
+  {
+   "answer": "Romani ite domum",
+   "tier": 5,
+   "lore": "Romans, go home: the graffiti a centurion corrects, and has written out a hundred times, in Life of Brian."
+  },
+  {
+   "answer": "Horribile dictu",
+   "tier": 5
+  },
+  {
+   "answer": "Sola fide",
+   "tier": 5
+  },
+  {
+   "answer": "Sola scriptura",
+   "tier": 5
+  },
+  {
+   "answer": "Veni Creator Spiritus",
+   "tier": 5
+  },
+  {
+   "answer": "Et cum spiritu tuo",
+   "tier": 5
+  },
+  {
+   "answer": "Fiat voluntas tua",
+   "tier": 5
+  },
+  {
+   "answer": "Non nobis Domine",
+   "aliases": [
+    "Non nobis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lux lucet in tenebris",
+   "tier": 5
+  },
+  {
+   "answer": "Non serviam",
+   "tier": 5
+  },
+  {
+   "answer": "Veritas vos liberabit",
+   "tier": 5
+  },
+  {
+   "answer": "In saecula saeculorum",
+   "aliases": [
+    "In secula seculorum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "In partibus infidelium",
+   "aliases": [
+    "In partibus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "In pectore",
+   "tier": 5
+  },
+  {
+   "answer": "Ex voto",
+   "tier": 5
+  },
+  {
+   "answer": "Anno mundi",
+   "tier": 5
+  },
+  {
+   "answer": "Anno regni",
+   "tier": 5
+  },
+  {
+   "answer": "Anno urbis conditae",
+   "tier": 5
+  },
+  {
+   "answer": "Ante Christum",
+   "aliases": [
+    "Ante Christum natum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aetatis suae",
+   "aliases": [
+    "Aetatis",
+    "Aetat",
+    "Aet"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Obiit",
+   "aliases": [
+    "ob."
+   ],
+   "tier": 5,
+   "lore": "The ob. before a date on an old monument: he, or she, died."
+  },
+  {
+   "answer": "Vide infra",
+   "tier": 5
+  },
+  {
+   "answer": "Vide supra",
+   "tier": 5
+  },
+  {
+   "answer": "Ut supra",
+   "tier": 5
+  },
+  {
+   "answer": "Ut infra",
+   "tier": 5
+  },
+  {
+   "answer": "Idem quod",
+   "aliases": [
+    "i.q."
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Editio princeps",
+   "tier": 5
+  },
+  {
+   "answer": "Et uxor",
+   "tier": 5
+  },
+  {
+   "answer": "Per mille",
+   "aliases": [
+    "Per mil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Recipe",
+   "aliases": [
+    "Rx"
+   ],
+   "tier": 5,
+   "lore": "The Latin behind the pharmacist's Rx: take."
+  },
+  {
+   "answer": "Per os",
+   "tier": 5
+  },
+  {
+   "answer": "Legum Magister",
+   "aliases": [
+    "LLM"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corpus callosum",
+   "tier": 5
+  },
+  {
+   "answer": "Corpus luteum",
+   "tier": 5
+  },
+  {
+   "answer": "Pia mater",
+   "tier": 5
+  },
+  {
+   "answer": "Linea alba",
+   "tier": 5
+  },
+  {
+   "answer": "Foramen magnum",
+   "tier": 5
+  },
+  {
+   "answer": "Rectus abdominis",
+   "tier": 5
+  },
+  {
+   "answer": "Latissimus dorsi",
+   "tier": 5
+  },
+  {
+   "answer": "Placenta praevia",
+   "aliases": [
+    "Placenta previa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dementia praecox",
+   "tier": 5
+  },
+  {
+   "answer": "Anorexia nervosa",
+   "tier": 5
+  },
+  {
+   "answer": "Diabetes mellitus",
+   "tier": 5
+  },
+  {
+   "answer": "Tinea pedis",
+   "tier": 5
+  },
+  {
+   "answer": "Livor mortis",
+   "tier": 5
+  },
+  {
+   "answer": "Algor mortis",
+   "tier": 5
+  },
+  {
+   "answer": "Ante partum",
+   "tier": 5
+  },
+  {
+   "answer": "Canis Major",
+   "tier": 5
+  },
+  {
+   "answer": "Canis Minor",
+   "tier": 5
+  },
+  {
+   "answer": "Corona Borealis",
+   "tier": 5
+  },
+  {
+   "answer": "Mare Tranquillitatis",
+   "tier": 5
+  },
+  {
+   "answer": "Ultima Thule",
+   "tier": 5
+  },
+  {
+   "answer": "Canis lupus",
+   "aliases": [
+    "Canis lupus familiaris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Felis catus",
+   "tier": 5
+  },
+  {
+   "answer": "Panthera leo",
+   "tier": 5
+  },
+  {
+   "answer": "Escherichia coli",
+   "aliases": [
+    "E coli"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arbor vitae",
+   "tier": 5
+  },
+  {
+   "answer": "Lignum vitae",
+   "tier": 5
+  },
+  {
+   "answer": "Sal volatile",
+   "tier": 5
+  },
+  {
+   "answer": "Nux vomica",
+   "tier": 5
+  },
+  {
+   "answer": "Vox humana",
+   "tier": 5
+  },
+  {
+   "answer": "Camera lucida",
+   "tier": 5
+  },
+  {
+   "answer": "Cursus honorum",
+   "tier": 5
+  },
+  {
+   "answer": "Mos maiorum",
+   "tier": 5
+  },
+  {
+   "answer": "Pax deorum",
+   "tier": 5
+  },
+  {
+   "answer": "Primus pilus",
+   "tier": 5
+  },
+  {
+   "answer": "Gratias tibi ago",
+   "tier": 5
+  },
+  {
+   "answer": "Bellum omnium contra omnes",
+   "tier": 5
+  },
+  {
+   "answer": "Imperium in imperio",
+   "tier": 5
+  },
+  {
+   "answer": "Ab extra",
+   "tier": 5
+  },
+  {
+   "answer": "Ab intra",
+   "tier": 5
+  },
+  {
+   "answer": "Ab irato",
+   "tier": 5
+  },
+  {
+   "answer": "Ex animo",
+   "tier": 5
+  },
+  {
+   "answer": "Inter nos",
+   "tier": 5
+  },
+  {
+   "answer": "In esse",
+   "tier": 5
+  },
+  {
+   "answer": "In posse",
+   "tier": 5
+  },
+  {
+   "answer": "In nuce",
+   "tier": 5
+  },
+  {
+   "answer": "In ovo",
+   "tier": 5
+  },
+  {
+   "answer": "In statu nascendi",
+   "tier": 5
+  },
+  {
+   "answer": "In statu pupillari",
+   "tier": 5
+  },
+  {
    "answer": "Ad usum Delphini",
    "aliases": [
     "In usum Delphini"
@@ -2143,7 +3137,47 @@
     "Addendum",
     "Exit",
     "Tandem",
-    "Ditto"
+    "Ditto",
+    "Affidavit",
+    "Emeritus",
+    "Ratio",
+    "Imprimatur",
+    "Magnificat",
+    "Curriculum",
+    "Alumnus",
+    "Campus",
+    "Media",
+    "Exeunt",
+    "Ultimatum",
+    "Audio",
+    "Superego",
+    "Regina",
+    "Rex",
+    "Erratum",
+    "Certiorari",
+    "Mandamus",
+    "Quota",
+    "Moratorium",
+    "Prospectus",
+    "Dictum",
+    "Animus",
+    "Imperium",
+    "Princeps",
+    "Aquila",
+    "Ave",
+    "Salve",
+    "Vale",
+    "Valete",
+    "Gloria",
+    "Sanctus",
+    "Credo",
+    "Confiteor",
+    "Benedictus",
+    "Benedicite",
+    "Requiescat",
+    "Australia",
+    "Victoria",
+    "Amicus"
    ],
    "reason": "A single word, not a phrase."
   },
@@ -2191,7 +3225,10 @@
     "Danse macabre",
     "Je pense, donc je suis",
     "Bon vivant",
-    "Touché"
+    "Touché",
+    "Force majeure",
+    "In lieu of",
+    "Née"
    ],
    "reason": "French, not Latin."
   },
@@ -2207,7 +3244,8 @@
     "Dolce far niente",
     "Bravo",
     "Ciao",
-    "Terracotta"
+    "Terracotta",
+    "Ancora imparo"
    ],
    "reason": "Italian, not Latin."
   },
@@ -2270,7 +3308,24 @@
     "Out of many, one",
     "Remember you must die",
     "God wills it",
-    "Dare to know"
+    "Dare to know",
+    "Faster higher stronger",
+    "All else equal",
+    "All else being equal",
+    "All other things being equal",
+    "Other things being equal",
+    "Divide and conquer",
+    "Divide and rule",
+    "Grain of salt",
+    "With a grain of salt",
+    "Southern lights",
+    "Northern lights",
+    "Doctor of Philosophy",
+    "And so on",
+    "And so forth",
+    "Southern land",
+    "Unknown southern land",
+    "In perpetuity"
    ],
    "reason": "That's the English. Try the Latin."
   },
@@ -2329,6 +3384,30 @@
     "Amen"
    ],
    "reason": "Hebrew, though the Latin Mass sings it too."
+  },
+  {
+   "answer": "ASAP",
+   "aliases": [
+    "FYI",
+    "DIY",
+    "AKA"
+   ],
+   "reason": "An abbreviation of English words, not of Latin ones."
+  },
+  {
+   "answer": "Semper ubi sub ubi",
+   "reason": "A schoolroom joke: 'always where under where'. Not a real phrase."
+  },
+  {
+   "answer": "Romanes eunt domus",
+   "aliases": [
+    "Romanes eunt domus est"
+   ],
+   "reason": "The centurion in Life of Brian would have you write out the correct version a hundred times."
+  },
+  {
+   "answer": "Nolite te bastardes carborundorum",
+   "reason": "Mock Latin from The Handmaid's Tale. It only looks the part."
   }
  ],
  "section": "Languages",

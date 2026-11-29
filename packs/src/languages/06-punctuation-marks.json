@@ -30,7 +30,10 @@
     "Interrogation mark",
     "Interrogation point",
     "Query",
-    "Eroteme"
+    "Eroteme",
+    "Question",
+    "Interrogation",
+    "Question sign"
    ],
    "tier": 1,
    "lore": "No one knows where it came from. One tale says scribes shortened Latin quaestio to a Q perched over an o."
@@ -43,7 +46,9 @@
     "Bang",
     "Shriek",
     "Screamer",
-    "Pling"
+    "Pling",
+    "Excitement mark",
+    "Exclamation sign"
    ],
    "tier": 1,
    "lore": "Many typewriters had no key for it. Typists struck a full stop, backspaced and typed an apostrophe over it."
@@ -53,17 +58,33 @@
    "aliases": [
     "Possessive apostrophe",
     "Grocer's apostrophe",
-    "Greengrocer's apostrophe"
+    "Greengrocer's apostrophe",
+    "Raised comma",
+    "High comma",
+    "Flying comma",
+    "Top comma"
    ],
    "tier": 1,
    "lore": "The Apostrophe Protection Society closed in 2019. Its founder, then 95, said ignorance and laziness had won."
   },
   {
    "answer": "Colon",
+   "aliases": [
+    "Full colon",
+    "Double dot",
+    "Two dots"
+   ],
    "tier": 1
   },
   {
    "answer": "Semicolon",
+   "aliases": [
+    "Half colon",
+    "Semi",
+    "Dot comma",
+    "Point-virgule",
+    "Punto y coma"
+   ],
    "tier": 1,
    "lore": "Its first known appearance in print was in Venice in 1496, in Pietro Bembo's De Aetna, from the press of Aldus Manutius."
   },
@@ -87,12 +108,30 @@
     "German quotation marks",
     "Talking marks",
     "Double inverted commas",
-    "Single inverted commas"
+    "Single inverted commas",
+    "66 and 99",
+    "66 99",
+    "66s and 99s",
+    "Speaking marks",
+    "Open quote",
+    "Close quote",
+    "Open quotes",
+    "Close quotes",
+    "Opening quote",
+    "Closing quote",
+    "Low quote",
+    "Upside-down comma",
+    "Low-9 quotation mark",
+    "German quotes"
    ],
    "tier": 1
   },
   {
    "answer": "Hyphen",
+   "aliases": [
+    "Hyphen-minus",
+    "Non-breaking hyphen"
+   ],
    "tier": 1
   },
   {
@@ -104,7 +143,13 @@
    "aliases": [
     "Bracket",
     "Bracets",
-    "Brackes"
+    "Brackes",
+    "Open bracket",
+    "Close bracket",
+    "Left bracket",
+    "Right bracket",
+    "Opening bracket",
+    "Closing bracket"
    ],
    "tier": 1
   },
@@ -115,7 +160,15 @@
     "Round brackets",
     "Parens",
     "Curved brackets",
-    "Curved bracket"
+    "Curved bracket",
+    "Open parenthesis",
+    "Close parenthesis",
+    "Left parenthesis",
+    "Right parenthesis",
+    "Opening parenthesis",
+    "Closing parenthesis",
+    "Soft brackets",
+    "Lunulae"
    ],
    "tier": 1
   },
@@ -125,7 +178,13 @@
     "Ellipses",
     "Dot dot dot",
     "Three dots",
-    "Suspension points"
+    "Suspension points",
+    "Points of ellipsis",
+    "Ellipsis points",
+    "Trailing dots",
+    "Suspension dots",
+    "Three periods",
+    "Three full stops"
    ],
    "tier": 2
   },
@@ -138,7 +197,13 @@
     "Oblique stroke",
     "Slant",
     "Solidus",
-    "Virgule"
+    "Virgule",
+    "Diagonal",
+    "Whack",
+    "Stroke symbol",
+    "Forward stroke",
+    "Separatrix",
+    "Shilling mark"
    ],
    "tier": 2
   },
@@ -146,7 +211,12 @@
    "answer": "Asterisk",
    "aliases": [
     "Star",
-    "Asterix"
+    "Asterix",
+    "Star symbol",
+    "Little star",
+    "Star key",
+    "Asteriscus",
+    "Low asterisk"
    ],
    "tier": 2
   },
@@ -156,7 +226,9 @@
     "And sign",
     "And symbol",
     "Amp",
-    "And"
+    "And",
+    "Epershand",
+    "And per se and"
    ],
    "tier": 2,
    "lore": "Children once recited it as the last letter of the alphabet: 'and per se and', which blurred into its name."
@@ -165,7 +237,9 @@
    "answer": "Square brackets",
    "aliases": [
     "Box brackets",
-    "Crotchets"
+    "Crotchets",
+    "Hard brackets",
+    "Closed brackets"
    ],
    "tier": 2
   },
@@ -192,7 +266,11 @@
     "Hash key",
     "Hash symbol",
     "Number symbol",
-    "Sharp"
+    "Sharp",
+    "Pound key",
+    "Crosshatch",
+    "Tic-tac-toe",
+    "Noughts and crosses"
    ],
    "tier": 2,
    "lore": "Engineers at Bell Labs called it the octothorpe in the 1960s, perhaps as a joke."
@@ -206,7 +284,14 @@
     "At mark",
     "Arobase",
     "Strudel",
-    "Arroba"
+    "Arroba",
+    "At the rate",
+    "At the rate of",
+    "Monkey tail",
+    "Snail",
+    "At key",
+    "Email sign",
+    "Email symbol"
    ],
    "tier": 2,
    "lore": "Italians call it the snail, Danes the elephant's trunk, and the Dutch the little monkey's tail."
@@ -216,7 +301,11 @@
    "aliases": [
     "Bullet point",
     "Dot point",
-    "Dot points"
+    "Dot points",
+    "Bullet symbol",
+    "Hyphen bullet",
+    "Triangular bullet",
+    "White bullet"
    ],
    "tier": 2
   },
@@ -234,7 +323,9 @@
    "aliases": [
     "Underline",
     "Low line",
-    "Understrike"
+    "Understrike",
+    "Underbar",
+    "Underdash"
    ],
    "tier": 2
   },
@@ -242,7 +333,8 @@
    "answer": "En dash",
    "aliases": [
     "En rule",
-    "N dash"
+    "N dash",
+    "Short dash"
    ],
    "tier": 3
   },
@@ -262,7 +354,8 @@
    "aliases": [
     "Chevrons",
     "Pointy brackets",
-    "Chevron"
+    "Chevron",
+    "Diamond brackets"
    ],
    "tier": 3
   },
@@ -281,7 +374,11 @@
     "Paragraph mark",
     "Paragraph sign",
     "Blind P",
-    "Paragraph symbol"
+    "Paragraph symbol",
+    "Paraph",
+    "Alinea",
+    "Backwards P",
+    "Reversed P"
    ],
    "tier": 3,
    "lore": "Scribes left a gap for one at each new paragraph, to be painted in red later. When nobody did, the gap became the indent. So the story goes."
@@ -311,7 +408,10 @@
     "Hat",
     "Insertion mark",
     "Carrot",
-    "Carot"
+    "Carot",
+    "Wedge",
+    "Up arrow",
+    "Insert mark"
    ],
    "tier": 3
   },
@@ -319,7 +419,9 @@
    "answer": "Tilde",
    "aliases": [
     "Squiggle",
-    "Twiddle"
+    "Twiddle",
+    "Squiggly line",
+    "Wavy line"
    ],
    "tier": 3
   },
@@ -330,7 +432,10 @@
     "Bar",
     "Vertical line",
     "Pipe symbol",
-    "Vertical slash"
+    "Vertical slash",
+    "Sheffer stroke",
+    "Verti-bar",
+    "Vbar"
    ],
    "tier": 3
   },
@@ -363,7 +468,10 @@
     "French quotes",
     "Chevron quotes",
     "Angle quotation marks",
-    "Angled quotation marks"
+    "Angled quotation marks",
+    "Duck feet",
+    "Double angle brackets",
+    "Double chevrons"
    ],
    "tier": 3,
    "lore": "Said to be named after Guillaume Le Bé, a 16th-century French punchcutter, though he didn't invent them."
@@ -392,7 +500,13 @@
     "Centred dot",
     "Centered dot",
     "Mid dot",
-    "Raised dot"
+    "Raised dot",
+    "Midpoint",
+    "Georgian comma",
+    "Space dot",
+    "Centre dot",
+    "Hyphenation point",
+    "Nakaguro"
    ],
    "tier": 4,
    "lore": "The Romans carved it between words, before spaces caught on."
@@ -403,7 +517,8 @@
     "Irony point",
     "Point d'ironie",
     "Reversed question mark",
-    "Backwards question mark"
+    "Backwards question mark",
+    "Irony"
    ],
    "tier": 4,
    "lore": "A back-to-front question mark proposed by the French poet Alcanter de Brahm in 1899."
@@ -414,7 +529,8 @@
     "Prime mark",
     "Double prime",
     "Inch mark",
-    "Foot mark"
+    "Foot mark",
+    "Triple prime"
    ],
    "tier": 4
   },
@@ -440,6 +556,10 @@
   },
   {
    "answer": "Obelus",
+   "aliases": [
+    "Dotted obelos",
+    "Lemniscus"
+   ],
    "tier": 4,
    "lore": "Ancient scholars marked lines of Homer they suspected were fakes with it. Today's ÷ shares its name."
   },
@@ -462,7 +582,8 @@
    "answer": "Sarcasm mark",
    "aliases": [
     "SarcMark",
-    "Sarcasm point"
+    "Sarcasm point",
+    "Sarcasm"
    ],
    "tier": 4
   },
@@ -476,6 +597,10 @@
   },
   {
    "answer": "Dinkus",
+   "aliases": [
+    "Three asterisks",
+    "Three stars"
+   ],
    "tier": 4,
    "lore": "Three spaced asterisks, * * *, set between paragraphs to mark a jump in time or place."
   },
@@ -485,12 +610,20 @@
     "Hedera",
     "Printer's flower",
     "Floral heart",
-    "Aldus leaf"
+    "Aldus leaf",
+    "Hedera leaf",
+    "Ivy leaf"
    ],
    "tier": 4
   },
   {
    "answer": "Corner brackets",
+   "aliases": [
+    "Japanese quotes",
+    "Japanese quotation marks",
+    "Kagi kakko",
+    "Corner quotes"
+   ],
    "tier": 4
   },
   {
@@ -518,7 +651,8 @@
   {
    "answer": "Reference mark",
    "aliases": [
-    "Komejirushi"
+    "Komejirushi",
+    "Rice star"
    ],
    "tier": 5
   },
@@ -558,7 +692,10 @@
    "answer": "Ideographic full stop",
    "aliases": [
     "Chinese full stop",
-    "Japanese full stop"
+    "Japanese full stop",
+    "Maru",
+    "Kuten",
+    "Juhao"
    ],
    "tier": 5
   },
@@ -641,6 +778,226 @@
    "answer": "Arabic question mark",
    "tier": 5,
    "lore": "؟, turned to face the other way, as Arabic is written from right to left."
+  },
+  {
+   "answer": "Ideographic comma",
+   "aliases": [
+    "Enumeration comma",
+    "Dunhao",
+    "Touten",
+    "Japanese comma",
+    "Chinese comma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Double danda",
+   "tier": 5
+  },
+  {
+   "answer": "Ano teleia",
+   "aliases": [
+    "Greek semicolon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Armenian full stop",
+   "aliases": [
+    "Verjaket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tsheg",
+   "aliases": [
+    "Tibetan tsheg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tibetan shad",
+   "tier": 5
+  },
+  {
+   "answer": "Colon dash",
+   "tier": 5
+  },
+  {
+   "answer": "Sof pasuq",
+   "aliases": [
+    "Sof pasuk"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Geresh",
+   "tier": 5
+  },
+  {
+   "answer": "Gershayim",
+   "tier": 5
+  },
+  {
+   "answer": "Maqaf",
+   "aliases": [
+    "Makaf",
+    "Hebrew hyphen"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paseq",
+   "tier": 5
+  },
+  {
+   "answer": "Virgula suspensiva",
+   "tier": 5
+  },
+  {
+   "answer": "Antisigma",
+   "tier": 5
+  },
+  {
+   "answer": "Capitulum",
+   "tier": 5
+  },
+  {
+   "answer": "Wave dash",
+   "aliases": [
+    "Wavy dash"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leader dots",
+   "aliases": [
+    "Leaders",
+    "Leader",
+    "Dot leader",
+    "Dot leaders"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Undertie",
+   "aliases": [
+    "Enotikon",
+    "Ligature tie",
+    "Tie"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Numero sign",
+   "aliases": [
+    "Numero"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arabic semicolon",
+   "tier": 5
+  },
+  {
+   "answer": "Ethiopic full stop",
+   "aliases": [
+    "Arat nettib",
+    "Ethiopian full stop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khmer khan",
+   "aliases": [
+    "Khmer full stop"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paiyannoi",
+   "tier": 5
+  },
+  {
+   "answer": "Fongman",
+   "tier": 5
+  },
+  {
+   "answer": "Khomut",
+   "tier": 5
+  },
+  {
+   "answer": "Mai yamok",
+   "tier": 5
+  },
+  {
+   "answer": "Kunddaliya",
+   "tier": 5
+  },
+  {
+   "answer": "Title marks",
+   "aliases": [
+    "Book title marks",
+    "Shumeihao"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Iteration mark",
+   "aliases": [
+    "Odoriji"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Part alternation mark",
+   "aliases": [
+    "Ioriten"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inverted interrobang",
+   "aliases": [
+    "Gnaborretni"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reversed semicolon",
+   "tier": 5
+  },
+  {
+   "answer": "Double exclamation mark",
+   "aliases": [
+    "Double exclamation",
+    "Double bang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Double question mark",
+   "tier": 5
+  },
+  {
+   "answer": "Punctus flexus",
+   "tier": 5
+  },
+  {
+   "answer": "Double vertical bar",
+   "aliases": [
+    "Double pipe",
+    "Double bar"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Overline",
+   "aliases": [
+    "Overscore",
+    "Overbar"
+   ],
+   "tier": 5
   },
   {
    "answer": "Manicule",
@@ -728,7 +1085,17 @@
     "Percent",
     "Degree sign",
     "Infinity",
-    "Square root"
+    "Square root",
+    "Degree",
+    "Degree symbol",
+    "Therefore sign",
+    "Because sign",
+    "Per mille",
+    "Percentage",
+    "Percentage sign",
+    "Greater than",
+    "Less than",
+    "Plus-minus"
    ],
    "reason": "A maths symbol, not punctuation."
   },
@@ -763,7 +1130,12 @@
     "Emoticon",
     "Emoticons",
     "Smiley",
-    "Smiley face"
+    "Smiley face",
+    "Winky face",
+    "Wink",
+    "Sad face",
+    "Heart",
+    "Love heart"
    ],
    "reason": "Pictures, not punctuation, though they do much the same job now."
   },
@@ -794,7 +1166,21 @@
     "Spaces",
     "Gap",
     "Indent",
-    "Line break"
+    "Line break",
+    "Tab",
+    "Tab key",
+    "Space bar",
+    "Whitespace",
+    "Thin space",
+    "Em space",
+    "En space",
+    "Non-breaking space",
+    "Hard space",
+    "Zero-width space",
+    "Enter",
+    "Return",
+    "Carriage return",
+    "Paragraph break"
    ],
    "reason": "A gap, not a mark. The deep wants something with ink in it."
   },
