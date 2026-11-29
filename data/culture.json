@@ -1038,14 +1038,14 @@
       "rules": "Any James Bond film, official or not. For a title used more than once, add the year.",
       "answers": [
         {"answer": "Goldfinger", "aliases": ["Goldfinger (1964)"], "tier": 1},
-        {"answer": "Skyfall", "aliases": ["Skyfall (2012)", "Bond 23"], "tier": 1},
+        {"answer": "Skyfall", "aliases": ["Skyfall (2012)", "Bond 23"], "tier": 1, "lenient": [{"said": ["Bond 23"], "line": "That is a production number, not a title. The deep has looked it up. Counted."}]},
         {"answer": "Casino Royale", "aliases": ["Casino Royale 2006"], "tier": 1},
         {"answer": "GoldenEye", "aliases": ["GoldenEye (1995)", "GoldenEye 007"], "tier": 1, "lore": "Named after Ian Fleming's house in Jamaica, where he wrote every Bond novel."},
         {"answer": "Dr. No", "aliases": ["Doctor No", "Dr. No (1962)"], "tier": 1, "lore": "The first Bond film, in 1962, made for about a million dollars."},
         {"answer": "From Russia with Love", "aliases": ["From Russia with Love (1963)", "FRWL", "Russia with Love"], "tier": 1},
-        {"answer": "No Time to Die", "aliases": ["No Time to Die (2021)", "NTTD", "Bond 25"], "tier": 1},
+        {"answer": "No Time to Die", "aliases": ["No Time to Die (2021)", "NTTD", "Bond 25"], "tier": 1, "lenient": [{"said": ["Bond 25"], "line": "That is a production number, not a title. The deep has looked it up. Counted."}]},
         {"answer": "Thunderball", "aliases": ["Thunderball (1965)"], "tier": 2},
-        {"answer": "Spectre", "aliases": ["Specter", "Spectre (2015)", "Bond 24"], "tier": 2},
+        {"answer": "Spectre", "aliases": ["Specter", "Spectre (2015)", "Bond 24"], "tier": 2, "lenient": [{"said": ["Bond 24"], "line": "That is a production number, not a title. The deep has looked it up. Counted."}]},
         {"answer": "Live and Let Die", "aliases": ["Live and Let Die (1973)", "LALD"], "tier": 2},
         {"answer": "Moonraker", "aliases": ["Moonraker (1979)"], "tier": 2},
         {"answer": "Octopussy", "aliases": ["Octopussy (1983)"], "tier": 2, "lore": "Taken from a Fleming short story about a retired major and his pet octopus."},
@@ -1064,7 +1064,7 @@
         {"answer": "The Living Daylights", "aliases": ["The Living Daylights (1987)", "TLD"], "tier": 4, "lore": "Timothy Dalton's first Bond, in 1987, and the last to use a Fleming title until Casino Royale."},
         {"answer": "Never Say Never Again", "aliases": ["Never Say Never", "Never Say Never Again (1983)", "NSNA"], "tier": 4, "lore": "Sean Connery's unofficial return in 1983, made outside the main series. His wife suggested the title."},
         {"answer": "Casino Royale (1967)", "aliases": ["The 1967 Casino Royale"], "tier": 6, "lore": "A chaotic spoof with five credited directors, in which a whole team of agents are all called James Bond."},
-        {"answer": "Casino Royale (1954)", "aliases": ["Climax! Casino Royale", "Climax!"], "tier": 6, "lore": "The first screen Bond: a live American TV play in which he was 'Jimmy Bond', an American agent."}
+        {"answer": "Casino Royale (1954)", "aliases": ["Climax! Casino Royale", "Climax!"], "tier": 6, "lore": "The first screen Bond: a live American TV play in which he was 'Jimmy Bond', an American agent.", "lenient": [{"said": ["Climax!"], "line": "Climax! was the television series that aired it. The deep counts the episode as a film, generously."}]}
       ],
       "traps": [
         {"answer": "Kingsman", "aliases": ["Kingsman: The Secret Service"], "reason": "A different gentleman spy."},

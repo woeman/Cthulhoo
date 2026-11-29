@@ -310,7 +310,7 @@
       "flavor": "Bells ring in every capital. In the drowned ones, they ring from below.",
       "rules": "The capital of any European country, including Russia, Turkey, Cyprus, Kazakhstan and the Caucasus. Scotland, Wales and Northern Ireland count too, as do self-governing islands and territories like the Faroes and Jersey.",
       "answers": [
-        {"answer": "London", "aliases": ["Westminster", "City of London", "Greater London", "Londres", "Londinium", "London City"], "tier": 1},
+        {"answer": "London", "aliases": ["Westminster", "City of London", "Greater London", "Londres", "Londinium", "London City"], "tier": 1, "lenient": [{"said": ["Westminster"], "line": "Westminster is the bit with the parliament. London is the rest of the sprawl. Counted."}]},
         {"answer": "Paris", "aliases": ["Lutetia", "Paree", "Paris City"], "tier": 1},
         {"answer": "Berlin", "aliases": ["Berlin City"], "tier": 1},
         {"answer": "Madrid", "aliases": ["Madrid City"], "tier": 1},
@@ -823,7 +823,7 @@
         {"answer": "Cortina d'Ampezzo", "aliases": ["Cortina", "Cortina d'Ampezzo Italy", "Cortina Italy", "Cortina d'Ampezzo 56", "Cortina 56"], "tier": 4, "lore": "Hosted in 1956, then again with Milan seventy years later."},
         {"answer": "Antwerp", "aliases": ["Antwerpen", "Anvers", "Antwerp Belgium", "Antwerp 20"], "tier": 5, "lore": "Its 1920 Games were the first to fly the Olympic flag and the first where athletes swore the Olympic oath."},
         {"answer": "Garmisch-Partenkirchen", "aliases": ["Garmisch", "Partenkirchen", "Garmisch-Partenkirchen Germany", "Garmisch-Partenkirchen Bavaria", "Garmisch Germany", "Garmisch Bavaria", "Garmisch-Partenkirchen 36", "Garmisch 36"], "tier": 5, "lore": "Two towns merged in 1935 so they could host the 1936 Winter Games together."},
-        {"answer": "Squaw Valley", "aliases": ["Palisades Tahoe", "Olympic Valley", "Tahoe", "Lake Tahoe", "Squaw Valley USA", "Squaw Valley California", "Squaw Valley 60", "Squaw"], "tier": 5, "lore": "Hosted the 1960 Winter Games. The resort was renamed Palisades Tahoe in 2021."},
+        {"answer": "Squaw Valley", "aliases": ["Palisades Tahoe", "Olympic Valley", "Tahoe", "Lake Tahoe", "Squaw Valley USA", "Squaw Valley California", "Squaw Valley 60", "Squaw"], "tier": 5, "lore": "Hosted the 1960 Winter Games. The resort was renamed Palisades Tahoe in 2021.", "lenient": [{"said": ["Tahoe", "Lake Tahoe"], "line": "Lake Tahoe is a lake. The Games were held at Squaw Valley, just up the road. Counted."}]},
         {"answer": "St. Louis", "aliases": ["Saint Louis", "St Louis Missouri", "Saint Louis Missouri", "St. Louis USA", "St. Louis United States", "St. Louis 04"], "tier": 6, "lore": "In its 1904 marathon, the first man home had ridden part of the way in a car, and the winner ran on strychnine and brandy."}
       ],
       "traps": [
