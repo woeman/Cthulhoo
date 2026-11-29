@@ -1,0 +1,51 @@
+id: finance-vault
+text: Name something people keep in a bank vault, safe or safety deposit box.
+flavor: Behind the steel door at the bottom of the sea, something is kept safe. Nobody remembers who put it there.
+rules: Anything valuable or important that people or banks commonly lock away in a vault, safe or safety deposit box.
+section: Personal finance
+---
+1 Cash | Money | Banknotes | Notes | Coins | Dollars
+1 Gold | Gold bars | Gold bullion | Bullion | Gold coins | Gold ingots | Ingots | Gold bricks
+1 Jewellery | Jewelry | Jewels | Rings | Necklaces | Diamonds | Diamond | Engagement ring | Wedding ring | Earrings | Pearls | Gems | Gemstones
+1 Documents | Important documents | Papers | Important papers
+1 Will | Wills | Last will and testament | Testament
+1 Passport | Passports
+2 Birth certificate | Birth certificates | Marriage certificate | Death certificate | Certificates | Citizenship certificate
+2 Silver | Silver bars | Silver coins | Platinum | Precious metals
+2 Deeds | Property deeds | House deeds | Title deeds | Land title | Certificate of title | Titles
+2 Share certificates | Bonds | Bearer bonds | Stock certificates | Securities | Certificates of deposit | Shares | Stocks
+2 Watches | Watch | Rolex | Pocket watch | Heirloom watch
+2 Heirlooms | Family heirlooms | Heirloom | Antiques | Valuables
+2 Art | Paintings | Artwork | Art collection
+2 Coins collection | Coin collection | Rare coins | Stamp collection | Stamps | Rare stamps | Collectables | Baseball cards | Trading cards | Pokemon cards | Comics
+2 Guns | Gun | Firearms | Rifle | Pistol | Ammunition | Gun safe
+2 Hard drive | Backup | Backups | USB | USB drive | Hard drives | Bitcoin | Crypto wallet | Cold wallet | Hardware wallet | Seed phrase | Passwords | Password list
+2 Contracts | Insurance policies | Insurance papers | Car title | Car papers | Rego papers | Tax records | Tax returns | Financial records | Bank statements | Superannuation papers
+2 Photos | Photographs | Family photos | Negatives | Letters | Love letters | Diaries | Diary | Journal
+2 Keys | Spare keys | Car keys | House keys
+2 Medals | War medals | Military medals | Trophies | Olympic medal
+2 Secrets | Secret recipe | Recipe | Formula | Secret formula | Coca-Cola recipe | KFC recipe | Trade secrets :: Coca-Cola's formula sat in an Atlanta bank vault from 1925 until 2011, when it moved to a vault on show at the World of Coca-Cola museum.
+2 Cheques | Chequebook | Cheque book | Blank cheques
+2 Medical records | Medicines | Prescription drugs
+2 Seeds | Seed bank | Svalbard seeds :: The Svalbard Global Seed Vault, dug into an Arctic mountain in Norway, holds over a million seed samples as a backup for the world's crops.
+2 Wine | Rare wine | Whisky | Grange | Penfolds Grange | Fine wine
+2 Handbags | Hermès bag | Birkin | Designer handbag
+2 Manuscripts | Rare books | First editions | Original manuscripts | Scrolls | Magna Carta | Declaration of Independence | Constitution
+2 Weapons | Knives | Swords
+2 Evidence | Police evidence | Court evidence | Secrets of state | Classified documents | Top secret documents | Nuclear codes
+2 Ashes | Urn | Cremated remains | Ashes of a loved one
+2 Baby teeth | Locks of hair | Baby's first shoes | Hospital bracelet | Keepsakes | Mementos | Sentimental items
+2 Crown jewels | Crown Jewels | Tiaras | Crown | Royal jewels :: The British Crown Jewels sit in the Jewel House at the Tower of London, guarded since 1303 after an earlier break-in.
+3 Gold reserves | Fort Knox | Federal Reserve gold | Bank of England gold :: The New York Fed's vault, 24 metres below Manhattan, holds more gold than Fort Knox, much of it owned by other countries.
+3 Drugs | Contraband | Stolen goods | Loot
+3 Uranium | Plutonium | Nuclear material
+3 Moon rocks | Moon rock | Meteorites | Fossils
+3 Celebrity hair | Elvis's hair | Relics | Holy relics | Bones
+3 Blueprints | Plans | Patents | Inventions | Source code
+3 Film reels | Original film negatives | Master tapes | Master recordings | Recordings
+3 Embryos | Frozen embryos | Sperm | Eggs | Cord blood
+4 Ashes Urn | The Ashes urn :: The tiny Ashes urn, of English cricket, lives in the MCC Museum at Lord's in London and almost never travels.
+4 The Hope Diamond | Hope Diamond | Koh-i-Noor | Cullinan diamond | Cullinan
+5 Rai stones | Rai stone | Yap stones :: On Yap in Micronesia, giant stone discs served as money. One famous stone sank in the sea and kept its value, since everyone agreed it was still down there.
+6 Time capsule | Time capsules :: Some banks hold sealed time capsules for towns and schools, to be opened decades later by people not yet born.
+x Safe | Vault | Box | Bank :: That's the container. What goes in?

@@ -1,0 +1,29 @@
+id: economics-apec
+text: Name a member of APEC, the Asia-Pacific Economic Cooperation forum.
+flavor: Twenty-one flags ring the summit table. Beneath it, something older than all of them keeps the minutes.
+rules: Any of APEC's 21 member economies. APEC calls them economies, not countries, because a few members are not independent states.
+section: World economy
+source: APEC member economies, 2025.
+---
+1 Australia | AU | Aus | Straya
+1 United States | USA | US | America | United States of America | U.S.
+1 China | People's Republic of China | PRC | Mainland China
+1 Japan
+1 New Zealand | NZ | Aotearoa
+2 Canada
+2 South Korea | Korea | Republic of Korea | ROK
+2 Indonesia
+2 Singapore
+2 Malaysia
+2 Thailand | Siam
+2 Philippines | The Philippines
+2 Vietnam | Viet Nam
+2 Mexico
+2 Russia | Russian Federation
+3 Chile
+3 Peru
+3 Papua New Guinea | PNG
+3 Hong Kong | Hong Kong, China | HK
+3 Chinese Taipei | Taiwan | Republic of China | Taipei :: Taiwan joined APEC in 1991 under the name Chinese Taipei, alongside China and Hong Kong.
+6 Brunei | Brunei Darussalam :: The smallest member by population, with fewer than half a million people, but one of the richest per person thanks to oil and gas.
+x India | Fiji | Cambodia | Laos | Myanmar | Mongolia | Colombia | Ecuador | Pakistan | Bangladesh | Sri Lanka | North Korea | Timor-Leste | East Timor | Samoa | Tonga | Solomon Islands | Vanuatu | Macau | UK | United Kingdom | Britain | France | Germany :: Close to the Pacific, but not a member of APEC.

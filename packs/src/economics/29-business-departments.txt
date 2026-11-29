@@ -1,0 +1,45 @@
+id: economics-business-departments
+text: Name a department or team you would find in a large business.
+flavor: Every office has a door marked with no department at all. Everyone knows not to knock.
+rules: Any department, division, team or function in a company or organisation.
+section: Business
+---
+1 Human resources | HR | People and culture | Human Resources | People team | Personnel | Recruitment | Hiring | Talent | Talent acquisition | Payroll
+1 Marketing | Marketing department | Advertising | Brand | Branding | Digital marketing | Social media team
+1 Finance | Finance department | Accounts | Accounting | Accounts payable | Accounts receivable | Treasury | Bookkeeping | Tax | Budgeting
+1 Sales | Sales team | Sales department | Business development | BD | Account management
+1 IT | Information technology | Tech support | Help desk | Helpdesk | IT support | Technology | Tech | Digital | Cybersecurity | Cyber security
+1 Customer service | Customer support | Call centre | Customer care | Customer experience | Complaints | Contact centre | Client services
+2 Legal | Legal department | Legal team | Lawyers | In-house counsel | General counsel | Compliance | Risk | Risk management | Governance
+2 Operations | Ops | Production | Manufacturing | Logistics | Supply chain | Warehouse | Shipping | Distribution | Dispatch | Procurement | Purchasing | Inventory
+2 Research and development | R&D | Research | Innovation | Product development | Product | Product team | Engineering | Design | Labs
+2 Management | Executive | Board | Board of directors | The board | Senior management | Leadership team | C-suite | CEO's office | Head office | Strategy | Corporate strategy
+2 Public relations | PR | Communications | Comms | Media relations | Corporate affairs | Investor relations | Government relations | Public affairs
+2 Administration | Admin | Reception | Front desk | Office management | Facilities | Office services | Mailroom | Records
+2 Quality assurance | QA | Quality control | QC | Testing
+2 Health and safety | WHS | OHS | Safety | Work health and safety | Security
+2 Training | Learning and development | L&D | Training and development | Professional development
+2 Audit | Internal audit | Auditing
+2 Data | Analytics | Data science | Business intelligence | BI | Insights | Data analytics
+2 Sustainability | ESG | Corporate social responsibility | CSR | Environment | Community relations | Diversity and inclusion | DEI | D&I
+2 Software development | Development | Dev | Developers | DevOps | Infrastructure | Platform
+2 Merchandising | Buying | Category management | Retail operations | Store operations
+2 Catering | Canteen | Kitchen | Cafeteria | Cleaning | Maintenance | Grounds
+2 Project management | PMO | Project office | Programme office
+2 Credit | Collections | Credit control | Fraud | Fraud team | Claims | Underwriting | Actuarial
+2 Events | Partnerships | Sponsorship | Fundraising | Philanthropy | Membership | Alumni
+2 Mergers and acquisitions | M&A | Corporate development | Investments
+2 Company secretary | Secretariat | Corporate secretariat
+3 Wellbeing | Employee wellbeing | Employee experience | Culture
+3 Industrial relations | Employee relations | Workplace relations
+3 Transformation | Change management | Continuous improvement | Business improvement
+3 Regulatory affairs | Regulatory | Government affairs | Policy
+3 Pricing | Revenue management | Yield management
+3 Market research | Consumer insights | User research | UX | User experience | Customer insights
+3 Content | Creative | Editorial | Copywriting | Video team | Studio
+3 Archives | Library | Knowledge management | Information management
+3 Treasury operations | Cash management | Foreign exchange desk | Trading desk | Front office | Middle office | Back office :: Banks split their staff into the front office, which deals with clients, and the middle and back offices behind it.
+6 Skunkworks | Skunk Works :: Lockheed's secret design shop, set up in 1943, built the U-2 and SR-71 spy planes. Its name came from a moonshine still in the comic strip Li'l Abner.
+4 Ombudsman | Internal ombudsman | Ethics office | Whistleblower hotline | Integrity unit
+5 Office of the chief of staff | Chief of staff
+x Office | Company | Business | Team | Department :: Which one?

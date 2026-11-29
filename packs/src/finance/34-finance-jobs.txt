@@ -1,0 +1,58 @@
+id: finance-finance-jobs
+text: Name a job in banking, finance or accounting.
+flavor: The ledgers below are kept by clerks who never sleep and never leave.
+rules: Any job title or role people commonly hold in banks, financial firms, accounting or money work.
+section: Careers
+---
+1 Accountant | Accountants | Chartered accountant | CA | CPA | Certified practising accountant | Public accountant
+1 Bank teller | Teller | Bank clerk | Cashier | Customer service officer
+1 Financial adviser | Financial advisor | Financial planner | Planner | Wealth adviser | Wealth manager
+1 Stockbroker | Broker | Stock broker | Share broker | Sharebroker
+1 Banker | Bank manager | Branch manager | Bank officer
+2 Investment banker | Investment banking | IB
+2 Auditor | Internal auditor | External auditor | Audit
+2 Bookkeeper | Book keeper | Bookkeeping | Accounts clerk | Accounts payable | Accounts receivable | Payroll officer | Payroll | Payroll clerk
+2 Trader | Day trader | Floor trader | Equity trader | FX trader | Forex trader | Bond trader
+2 Analyst | Financial analyst | Investment analyst | Equity analyst | Research analyst | Credit analyst | Quant | Quantitative analyst
+2 Actuary | Actuaries
+2 Mortgage broker | Home loan broker | Lending specialist | Loan officer | Lender | Home loan specialist
+2 Fund manager | Portfolio manager | Asset manager | Investment manager | Hedge fund manager
+2 CFO | Chief financial officer | Finance director | Finance manager | Financial controller | Controller | Treasurer
+2 Tax agent | Tax accountant | Tax adviser | Tax advisor
+2 Insurance broker | Insurance agent | Underwriter | Claims assessor | Loss adjuster
+2 Economist | Bank economist | Chief economist
+2 Venture capitalist | VC | Private equity | Private equity investor | Angel investor
+2 Compliance officer | Compliance | Risk manager | Risk analyst
+2 Debt collector | Collections officer | Repo man | Repossession agent
+2 Credit manager | Credit officer | Credit controller
+2 Treasury analyst | Treasury
+2 Governor of the Reserve Bank | RBA Governor | Central banker | Reserve Bank governor
+2 Fraud investigator | Forensic accountant | Fraud analyst
+2 Relationship manager | Private banker | Personal banker | Business banker
+2 Pawnbroker | Moneylender | Money lender | Loan shark
+2 Insolvency practitioner | Liquidator | Administrator | Receiver | Bankruptcy trustee | Insolvency
+2 Superannuation administrator | Super fund manager | Trustee
+2 Finance clerk | Clerk
+2 Cash in transit guard | Security guard | Armoured car guard | Armored truck driver
+2 Market maker
+2 Mergers and acquisitions | M&A | Corporate finance
+2 Equity research | Research associate
+2 Investor relations | IR
+2 Teller supervisor | Branch supervisor
+2 ATM technician
+2 Data analyst | Business analyst
+3 Bookmaker | Bookie :: Bookmakers set odds and take bets, which makes them a kind of private market in risk.
+3 Money changer | Bureau de change | Foreign exchange teller
+3 Chartered financial analyst | CFA
+3 Superannuation adviser | Super adviser
+3 Grain trader | Commodities trader | Energy trader
+3 Notary | Notary public | Conveyancer | Settlement agent
+3 Valuer | Property valuer | Appraiser
+3 Cryptocurrency trader | Crypto trader
+3 Fintech developer | Fintech | Payments developer
+3 Mint worker | Coin designer | Banknote designer | Engraver
+4 Purser
+4 Bursar :: A bursar runs the money side of a school or college. The word comes from the Latin bursa, a purse.
+5 Comptroller | Comptroller General | Auditor-General | Auditor General
+6 Goldsmith | Goldsmith banker :: In 1600s London, goldsmiths stored people's gold and gave out receipts. Those receipts became some of the first banknotes.
+x Monopoly banker :: That's the person handing out the money in a board game, and nobody pays them.

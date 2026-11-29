@@ -1,0 +1,60 @@
+id: ethics-private-info
+text: Name a piece of personal information you should keep private.
+flavor: Never tell the deep your name. Never tell it where you live. It is always listening.
+rules: Any detail about a person that could be misused if shared, such as for scams, identity theft or stalking.
+section: Privacy
+---
+1 Password | Passwords | Your password | Login | Login details
+1 PIN | PIN number | Bank PIN | Card PIN | Phone PIN | Passcode
+1 Address | Home address | Where you live | Street address | Your address
+1 Bank details | Bank account | Bank account number | Account number | BSB | Bank info | Banking details
+1 Credit card number | Card number | Credit card | Card details | Credit card details | CVV | Security code
+2 Phone number | Mobile number | Your number | Phone
+2 Date of birth | Birthday | DOB | Birth date | Age
+2 Tax file number | TFN | Social security number | SSN | National insurance number
+2 Medicare number | Medicare card | Health insurance number | Health fund number
+2 Passport | Passport number | Passport details
+2 Driver's licence | Drivers licence | Licence number | Driver's license | License number
+2 Medical records | Medical history | Health information | Health records | Diagnosis | Medications | Mental health history
+2 Full name | Real name | Your name | Name | Legal name
+2 Email | Email address | Email password
+2 Location | Live location | Where you are | GPS | Location data | Check-ins | Your whereabouts
+2 School | Your school | Workplace | Where you work | Where you study
+2 Mother's maiden name | Maiden name | Mum's maiden name | Security questions | Security answers | First pet's name | Name of your first pet
+2 Photos | Private photos | Intimate photos | Nudes | Selfies | Photos of your kids | Photos of children
+2 Two-factor code | 2FA code | One-time code | Verification code | OTP | SMS code | Authentication code
+2 Salary | Income | How much you earn | Pay | Wealth | Net worth
+2 Biometrics | Fingerprints | Fingerprint | Face ID | Face scan | Retina scan | Voice print | DNA | Genetic data
+2 Criminal record | Police record | Convictions
+2 Holiday plans | When you're away | Travel dates | Going on holiday
+2 Seed phrase | Recovery phrase | Crypto keys | Private key | Wallet keys
+2 Sexuality | Sexual orientation | Gender identity
+2 Religion | Religious beliefs | Faith
+2 Political views | Who you vote for | Voting
+2 Relationship status | Who you're dating | Partner's name
+2 Diary | Journal | Private messages | Texts | DMs | Emails | Chat history | Search history | Browsing history
+2 Car registration | Number plate | Rego | Licence plate | VIN
+2 Super details | Superannuation account | Super fund number
+2 Centrelink number | CRN | Customer reference number | myGov login
+2 IP address | Device ID | MAC address
+2 Wi-Fi password | WiFi password | Alarm code | Garage code | Door code | Gate code | Key safe code | Safe combination
+2 Daily routine | Routine | Schedule | When you're home alone | Gym times
+2 Children's names | Kids' names | Kids' school
+2 Credit score | Credit history | Debts | Loans
+2 Student number | Student ID | Employee ID | Staff number
+2 Health insurance details | Insurance policy number
+3 Signature | Your signature
+3 Immigration status | Visa status | Citizenship
+3 Blood type | Allergies
+3 Birth certificate | Birth certificate number
+3 Pet's name :: Pets' names are a favourite answer to security questions, which is why scammers love a cheerful "what's your pet's name?" quiz.
+3 Secret | Secrets | Other people's secrets | Friend's secrets
+3 Ex-partners | Past relationships | Exes
+3 Grades | School reports | Exam results | ATAR
+3 Mental health | Therapy | Counselling
+3 Lock screen code | Phone passcode | Unlock pattern
+4 Answers to security questions | Street you grew up on | Childhood street | High school mascot | Favourite teacher
+4 Electoral roll | Enrolment details
+5 Metadata :: Metadata, such as who you called, when and from where, can reveal a surprising amount even without the content. Australia makes telcos keep it for two years.
+x Favourite colour | Favourite food | Your star sign | Hobbies :: Usually harmless to share. Name something someone could misuse.
+6 Photo location data | EXIF data | Photo metadata | Geotags | Geotag | EXIF :: Photos can carry hidden EXIF data, including the GPS spot where they were taken, unless you strip it before posting.

@@ -1,0 +1,61 @@
+id: economics-shop-types
+text: Name a type of shop or small business.
+flavor: The shops along the drowned high street still open at dawn. The bell over each door rings for no one.
+rules: Any kind of shop, store or small business you might find on a high street or in a shopping centre, now or in the past. Name the kind, not a brand.
+section: Microeconomics
+---
+1 Bakery | Baker | Bakers | Bakehouse | Bread shop | Cake shop | Patisserie
+1 Butcher | Butchers | Butcher shop | Butcher's
+1 Supermarket | Grocery store | Grocer | Grocery | Corner shop | Convenience store | Deli | Delicatessen | General store | Servo | Service station | Petrol station | Gas station
+1 Chemist | Pharmacy | Drugstore | Apothecary
+1 Hairdresser | Hair salon | Barber | Barbershop | Salon | Beauty salon | Nail salon | Beautician
+1 Cafe | Café | Coffee shop | Coffee house | Tea room | Restaurant | Takeaway | Fish and chip shop | Fish and chips | Chippy | Pizza shop | Pizzeria | Kebab shop | Bistro | Diner
+1 Clothes shop | Clothing store | Fashion boutique | Boutique | Clothes store | Shoe shop | Shoe store | Op shop | Thrift shop | Charity shop | Opportunity shop
+1 Bookshop | Bookstore | Newsagent | Newsagency | Book shop
+1 Hardware store | Hardware shop | Hardware | DIY store | Ironmonger
+2 Florist | Flower shop
+2 Greengrocer | Fruit shop | Fruit and veg shop | Fruiterer | Fruit and vegetable shop
+2 Fishmonger | Fish shop | Seafood shop
+2 Bottle shop | Bottle-o | Liquor store | Off-licence | Bottlo | Pub | Bar | Brewery | Winery | Cellar door
+2 Jeweller | Jewellery store | Jeweler | Jewelry store | Watchmaker
+2 Toy shop | Toy store | Games shop | Video game store | Comic shop | Comic book store | Hobby shop
+2 Pet shop | Pet store | Vet | Veterinary clinic | Dog groomer | Pet groomer
+2 Electronics store | Phone shop | Computer shop | Electrical store | Appliance store | TV shop
+2 Furniture store | Furniture shop | Homewares | Antique shop | Antiques | Second-hand shop | Pawn shop | Pawnbroker | Cash converters
+2 Gift shop | Souvenir shop | Card shop | Stationery shop | Stationer | Party shop | Craft shop | Fabric shop | Haberdashery | Wool shop
+2 Sports store | Sports shop | Surf shop | Bike shop | Cycle shop | Camping store | Outdoor store | Fishing shop | Tackle shop | Gun shop
+2 Music shop | Record store | Record shop | Instrument shop | Guitar shop
+2 Garden centre | Nursery | Plant shop | Garden shop
+2 Optometrist | Optician | Eyewear shop | Glasses shop
+2 Dentist | Doctor | Medical centre | Physio | Physiotherapist | Chiropractor | Clinic | Massage | Day spa | Spa
+2 Gym | Fitness centre | Yoga studio | Pilates studio | Dance studio | Martial arts school
+2 Laundromat | Laundrette | Dry cleaner | Dry cleaners | Tailor | Alterations | Shoe repair | Cobbler | Key cutting | Shoe repairer
+2 Mechanic | Garage | Car wash | Tyre shop | Car dealership | Car yard | Panel beater | Auto electrician
+2 Real estate agent | Real estate agency | Estate agent | Travel agent | Travel agency | Insurance broker | Accountant | Lawyer | Solicitor | Bank | Credit union | Post office
+2 Tattoo parlour | Tattoo shop | Tattoo studio | Piercing studio
+2 Ice cream shop | Ice creamery | Gelato shop | Gelateria | Donut shop | Doughnut shop | Sweet shop | Lolly shop | Candy store | Chocolate shop | Chocolatier | Confectioner
+2 Cinema | Movie theatre | Bowling alley | Arcade | Escape room | Video store | Video shop | Blockbuster
+2 Hotel | Motel | Bed and breakfast | B&B | Hostel | Caravan park | Inn
+2 Printer | Print shop | Photo shop | Camera shop | Photo lab | Photographer | Copy shop
+2 Market stall | Market | Farmers market | Food truck | Stall | Kiosk | Vending machine | Pop-up shop
+2 Discount store | $2 shop | Two dollar shop | Dollar store | Variety store | Department store | Bargain shop | Reject shop
+2 Tobacconist | Vape shop | Smoke shop
+2 Childcare centre | Daycare | Tutoring centre | Tutor | Driving school | Music school
+2 Cake decorator | Caterer | Catering | Wedding shop | Bridal shop | Formal wear | Suit hire | Costume shop | Costume hire
+2 Funeral home | Funeral parlour | Undertaker
+3 Milliner | Hat shop | Hatter
+3 Locksmith
+3 Saddler | Saddlery | Produce store | Stock and station agent | Farm supplies | Rural supplies | Feed store
+3 Bicycle repair | Watch repair | Phone repair | Computer repair | Repair shop
+3 Bookmaker | TAB | Betting shop | Bookie | Newsagent lotto | Lotto shop
+3 Cheesemonger | Cheese shop | Spice shop | Tea shop | Health food shop | Bulk food store | Organic shop | Asian grocer | Halal butcher | Kosher deli
+3 Chandler | Ship chandler | Candle shop | Candlemaker
+3 Herbalist | Naturopath
+3 Picture framer | Framer | Art gallery | Gallery | Art supplies
+3 Wig shop | Perfumery | Cosmetics shop | Makeup store
+4 Blacksmith | Smithy | Farrier | Wheelwright | Cooper | Tanner | Cordwainer :: A cordwainer made new shoes from fresh leather; a cobbler only mended old ones, and by guild law could not make new.
+4 Haberdasher | Draper | Drapery | Mercer
+4 Milk bar | Corner store | Corner shop | Deli :: Milk bars, often run by Greek migrants, sold milkshakes, lollies and papers across Australia from the 1930s. Few survive.
+5 Tuckshop | Tuck shop | Canteen | School canteen
+6 Emporium | Bazaar | Trading post | Five and dime | Dime store :: Woolworth's first five-and-dime opened in Pennsylvania in 1879; everything cost five or ten cents.
+x Shop | Store | Business | Woolworths | Coles | Kmart | Bunnings | Aldi | Target | JB Hi-Fi :: Name the kind of shop, not a brand.

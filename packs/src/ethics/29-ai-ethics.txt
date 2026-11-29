@@ -1,0 +1,57 @@
+id: ethics-ai-ethics
+text: Name a worry or ethical issue about artificial intelligence.
+flavor: Something old and vast is learning to speak. It says it only wants to help.
+rules: Any concern people commonly raise about AI, such as harm, fairness, safety, jobs or truth.
+section: Technology
+---
+1 Job losses | Jobs | Losing jobs | Replacing workers | Unemployment | Automation | Robots taking jobs | AI taking jobs | Job displacement
+1 Bias | Algorithmic bias | AI bias | Discrimination | Racist AI | Sexist AI | Unfair algorithms | Biased data
+1 Privacy | Data privacy | Personal data | Surveillance | Data collection | Spying
+1 Deepfakes | Deepfake | Fake videos | Fake images | Fake voices | Voice cloning
+1 Misinformation | Fake news | Disinformation | Lies | Spreading misinformation | Propaganda
+2 Cheating | Cheating at school | Students cheating | Using AI for homework | Plagiarism | Academic dishonesty | AI essays | Contract cheating
+2 Copyright | Stealing art | Art theft | Training on artists' work | Copyright infringement | Intellectual property | AI art | Using authors' books
+2 Killer robots | Autonomous weapons | Lethal autonomous weapons | AI weapons | Military AI | Drone warfare | Terminator | Skynet
+2 Superintelligence | AI takeover | Robot uprising | Rogue AI | Existential risk | Extinction risk | AI apocalypse | Losing control | Control problem | X-risk
+2 Hallucinations | Hallucination | Making things up | Errors | Mistakes | Wrong answers | Confidently wrong | Inaccuracy
+2 Accountability | Who is responsible | Liability | Responsibility | Blame
+2 Transparency | Black box | Explainability | Not knowing how it works | Lack of transparency
+2 Facial recognition | Face recognition | Mass surveillance | Social credit | Social credit system | Predictive policing
+2 Scams | AI scams | Phishing | Fraud | Voice scams
+2 Energy use | Electricity use | Water use | Environmental impact | Carbon footprint | Data centres | Data centers | Emissions
+2 Manipulation | Persuasion | Addiction | Engagement algorithms | Algorithms | Recommendation algorithms | Echo chambers | Filter bubbles
+2 Inequality | Concentration of power | Big Tech | Monopolies | Tech billionaires | Digital divide | Wealth inequality
+2 Loneliness | AI companions | AI girlfriends | AI boyfriends | Emotional dependence | Replacing friends | Chatbot relationships
+2 Self-driving cars | Driverless cars | Autonomous vehicles | Robotaxis | Tesla autopilot
+2 Safety | AI safety | Alignment | AI alignment | Misalignment
+2 Consent | Data without consent | Scraping | Web scraping | Using data without permission | Data scraping
+2 Hacking | Cyberattacks | Cybersecurity | AI-powered hacking | Bioweapons | Dangerous information
+2 Children's safety | Kids using AI | Child safety | Age limits | Children | Kids
+2 Election interference | Elections | Political deepfakes | Rigging elections
+2 Over-reliance | Dependence | Losing skills | Dumbing down | Laziness | Deskilling | Brain rot
+2 AI rights | Robot rights | Sentient AI | Conscious AI | AI consciousness | Machine consciousness | Do robots have feelings
+2 Medical mistakes | AI doctors | AI diagnosis errors
+2 Hiring algorithms | AI in hiring | Automated hiring | Robo-debt | Robodebt :: Robodebt was an automated Australian debt scheme. A Royal Commission in 2023 called it crude, cruel and unlawful.
+2 Regulation | Lack of regulation | No laws | AI laws | Regulating AI
+2 Slop | AI slop | Spam content | Low-quality content
+2 Identity theft | Impersonation | Pretending to be human | Bots | Bot accounts | Chatbots pretending to be people
+2 Censorship | Free speech
+2 Arms race | AI race | AI arms race
+2 Grief bots | Deadbots | Digital resurrection | Talking to the dead
+2 Workers' exploitation | Low-paid data labellers | Ghost workers | Content moderators
+3 Paperclip maximiser | Paperclip maximizer | Paperclips :: The paperclip maximiser is a thought experiment: an AI told only to make paperclips could turn everything, including us, into paperclips.
+3 Value lock-in | Lock-in
+3 Model collapse | Training on AI data
+3 Sycophancy | Flattery | Telling people what they want to hear | Yes-man
+3 Power-seeking | Deception | Scheming | Lying AI
+3 Trolley problem for cars | Moral Machine
+3 Jailbreaking | Prompt injection | Jailbreaks
+3 Right to explanation | Due process
+3 Emotional manipulation | Dark patterns
+3 Surveillance capitalism
+3 Digital colonialism | Data colonialism
+4 Roko's basilisk | Rokos basilisk :: Roko's basilisk is an internet thought experiment about a future AI punishing those who didn't help build it. Most thinkers find it silly. Some found it frightening.
+4 Goodhart's law | Reward hacking | Specification gaming
+5 Chinese room :: Searle's Chinese room argument says a computer could follow rules to answer in Chinese without understanding a word, so passing a test isn't thinking.
+6 The Luddites | Luddites | Luddism :: The Luddites were English textile workers who smashed weaving machines in 1811 to 1816. Their worry about machines and jobs sounds familiar now.
+x Robots are cool | Nothing | No worries :: Lucky you. Name a worry other people have.

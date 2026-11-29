@@ -1,0 +1,47 @@
+id: finance-wallet
+text: Name something you might find in a wallet or purse.
+flavor: The wallet washed up with everything still inside. Everything except its owner.
+rules: Anything people commonly keep in a wallet, purse or phone wallet.
+section: Personal finance
+---
+1 Cash | Money | Notes | Banknotes | Coins | Change | Bills | Dollars
+1 Credit card | Credit cards | Card | Cards | Visa | Mastercard | Amex | American Express
+1 Debit card | Bank card | Debit cards | EFTPOS card | ATM card | Bank cards
+1 Driver's licence | Drivers licence | Driver's license | Drivers license | Licence | License | Learner's permit | Learners permit | L plates | P plates | ID | Identification | ID card | Photo ID
+1 Receipts | Receipt | Docket | Dockets | Tax invoice
+1 Photos | Photo | Photographs | Picture | Pictures | Family photo | Photo of the kids
+2 Medicare card | Health care card | Healthcare card | Health insurance card | Private health card | Medibank card | Bupa card | Health fund card | Pension card | Concession card | Seniors card | Student card | Student ID | School ID | Health card
+2 Loyalty cards | Loyalty card | Rewards card | Flybuys | Everyday Rewards | Woolworths Rewards | Frequent flyer card | Qantas card | Velocity card | Coffee card | Stamp card | Membership card | Points card
+2 Gift card | Gift cards | Gift voucher | Vouchers | Voucher | Coupons | Coupon | Gift certificate
+2 Business cards | Business card | Calling card
+2 Travel card | Opal | Opal card | Myki | Go card | Transport card | Metrocard | Bus pass | Ticket | Tickets | Train ticket | Movie tickets | Concert tickets | Lotto ticket | Scratchie | Scratchies
+2 Gym card | Gym membership | Library card | Club membership | RSL card | Pub membership | Video store card | Blockbuster card | Costco card
+2 Keys | Key | Spare key | Key card | Hotel key | Door swipe | Swipe card | Building pass | Work ID | Security pass | Access card
+2 Condom | Condoms
+2 Shopping list | List | Phone numbers | Post-it | Sticky note | IOU
+2 Lucky charm | Four-leaf clover | Good luck charm | Lucky coin | Lucky penny | Lucky two dollar coin | St Christopher medal | Prayer card | Holy card
+2 Passport | Passport photo | Boarding pass
+2 Phone | Mobile | Phone wallet | Apple Wallet | Google Wallet | Digital wallet
+2 Stamps | Postage stamps
+2 Foreign currency | Foreign coins | Euros | US dollars | Old coins | Old notes | Pounds | Yen
+2 Organ donor card | Donor card | Blood donor card | Medical alert card | Emergency contact | Allergy card | Medicare number
+2 Fishing licence | Firearms licence | Gun licence | Boat licence | Working with Children Check | Blue card | RSA certificate | White card | First aid certificate | Union card | Press pass
+2 Lip balm | Lipstick | Tissues | Band-Aid | Bandaid | Plaster | Bobby pin | Hair tie | Mints | Gum | Chewing gum | Paracetamol | Panadol | Pills | Toothpick
+2 Fluff | Lint | Crumbs | Sand | Dust
+2 Bitcoin wallet | Crypto | Seed phrase | Bitcoin
+2 Appointment card | Doctor's appointment card | Dentist card | Reminder card
+2 Bank statement | Cheque | Cheques | Chequebook | Deposit slip | Bank book | Passbook
+3 Love letter | Letter | Note from a loved one | Child's drawing | Fortune cookie fortune | Fortune | Love note
+3 Ticket stubs | Tickets stubs | Stub | Festival wristband
+3 SIM card | SIM | SIM card tool | Memory card | SD card | USB | USB stick | Flash drive
+3 Guitar pick | Plectrum | Pick
+3 Dollar coin for a trolley | Trolley token | Trolley coin
+3 Hair | Lock of hair
+3 Dry cleaning ticket | Parking ticket | Fine | Speeding fine | Parking fine | Pawn ticket
+3 Tooth | Baby tooth
+3 Business receipt | Tax receipts | Expense receipts
+4 Two dollar bill | $2 note | Two dollar note | Old paper notes
+4 Seed | Seeds | Four-leaf clover pressed | Pressed flower | Pressed flowers
+5 Tracking tag | AirTag | Air tag | Tile tracker
+6 Miniature knife | Wallet knife | Credit card knife | Multi-tool card | Card tool :: Credit-card-sized multi-tools are a thing. Customs officers at airports are not fond of them.
+x Wallet | Purse | Handbag :: That's the wallet itself. What's inside?

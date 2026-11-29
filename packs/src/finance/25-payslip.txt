@@ -1,0 +1,43 @@
+id: finance-payslip
+text: Name something that appears on a payslip.
+flavor: The pay arrives each fortnight, itemised, in a hand no clerk recognises.
+rules: Any line, figure or detail commonly printed on an Australian payslip or pay stub.
+section: Personal finance
+---
+1 Gross pay | Gross | Gross wage | Gross salary | Gross income | Gross earnings | Total earnings
+1 Net pay | Net | Take-home pay | Take home pay | Net wage | Net income | Net salary | Take home
+1 Tax | Income tax | PAYG | PAYG withholding | Tax withheld | Withholding tax | Pay as you go | Tax deducted
+1 Super | Superannuation | Super contribution | Super guarantee | Superannuation guarantee | SG | Employer super | Super fund
+1 Hours worked | Hours | Hours of work | Ordinary hours
+1 Name | Employee name | Your name
+2 Employer name | Employer | Company name | Business name
+2 ABN | Employer ABN | Australian Business Number
+2 Pay period | Pay date | Pay period start | Pay period end | Payment date | Date | Period
+2 Hourly rate | Rate of pay | Pay rate | Rate | Salary | Annual salary | Base pay | Base rate | Wage
+2 Overtime | Overtime hours | Overtime pay | Time and a half | Double time
+2 Penalty rates | Penalties | Weekend rate | Sunday rate | Saturday rate | Public holiday rate | Night rate | Shift penalty
+2 Allowances | Allowance | Meal allowance | Travel allowance | Tool allowance | Uniform allowance | Car allowance | Laundry allowance | Vehicle allowance | Phone allowance | First aid allowance
+2 Bonus | Bonuses | Commission | Commissions | Incentive | Incentive payment
+2 Leave | Annual leave | Holiday pay | Leave balance | Leave taken | Sick leave | Personal leave | Carer's leave | Long service leave | Leave accrued | Annual leave balance | Sick leave balance
+2 Deductions | Deduction | Salary sacrifice | Salary packaging | Union fees | Union dues | Health insurance | Charity donation | Workplace giving | Parking
+2 HECS | HELP | HECS-HELP | HECS debt | Student loan | HELP repayment | Study loan repayment
+2 Year to date | YTD | Year-to-date totals | YTD earnings | YTD tax
+2 Bank account | Account number | BSB | Bank details | Paid into
+2 Employee number | Employee ID | Staff number | Payroll number
+2 Award | Award name | Enterprise agreement | EBA | Classification | Pay level | Level | Grade
+2 Medicare levy | Medicare
+2 Job title | Position | Role | Department
+2 Tax file number | TFN
+3 Loading | Leave loading | Annual leave loading | Casual loading | 17.5% loading
+3 Super fund name | Fund name | USI | Super member number
+3 Reimbursements | Reimbursement | Expenses | Expense claim
+3 Back pay | Backpay | Arrears | Adjustment | Pay adjustment
+3 Pay frequency | Weekly | Fortnightly | Monthly
+3 Child support | Garnishee | Garnishment | Court-ordered deduction
+3 Shift allowance | On-call allowance | Higher duties | Acting allowance | Higher duties allowance
+3 Termination pay | Redundancy | Payout | Leave payout | Final pay
+4 Fringe benefits | Reportable fringe benefits | RFBA | Novated lease
+4 Ordinary time earnings | OTE
+5 Payday Super | Payday super :: From 1 July 2026, Australian employers must pay super at the same time as wages, not quarterly.
+6 Study and training support loan | STSL :: Since 2019 the tax office groups HELP and other study debts as STSL, so their repayments can show up as one line.
+x Payslip | Pay stub | Pay slip :: That's the document. What's written on it?
