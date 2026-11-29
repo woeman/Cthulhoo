@@ -10,7 +10,9 @@
    "aliases": [
     "Musk",
     "Elon",
-    "Elon Reeve Musk"
+    "Elon Reeve Musk",
+    "Elan Musk",
+    "Musky"
    ],
    "tier": 1
   },
@@ -19,7 +21,10 @@
    "aliases": [
     "Bezos",
     "Jeffrey Bezos",
-    "Jeff Bezoz"
+    "Jeff Bezoz",
+    "Jeffery Bezos",
+    "Jeff Besos",
+    "Besos"
    ],
    "tier": 1
   },
@@ -28,7 +33,9 @@
    "aliases": [
     "Gates",
     "William Gates",
-    "William Henry Gates"
+    "William Henry Gates",
+    "Billy Gates",
+    "William H Gates"
    ],
    "tier": 1
   },
@@ -38,7 +45,9 @@
     "Zuckerberg",
     "Zuck",
     "Mark Zuckerburg",
-    "Zuckerburg"
+    "Zuckerburg",
+    "Mark Zukerberg",
+    "Zukerberg"
    ],
    "tier": 1
   },
@@ -48,7 +57,9 @@
     "Buffett",
     "Warren Buffet",
     "Buffet",
-    "Oracle of Omaha"
+    "Oracle of Omaha",
+    "Warren Buffit",
+    "Sage of Omaha"
    ],
    "tier": 1
   },
@@ -57,7 +68,9 @@
    "aliases": [
     "Trump",
     "Donald J Trump",
-    "The Donald"
+    "The Donald",
+    "Donald John Trump",
+    "President Trump"
    ],
    "tier": 1
   },
@@ -68,7 +81,9 @@
     "Georgina Rinehart",
     "Gina Reinhart",
     "Reinhart",
-    "Gina Rhinehart"
+    "Gina Rhinehart",
+    "Gina Reinheart",
+    "Gina Rheinhart"
    ],
    "tier": 1
   },
@@ -76,7 +91,8 @@
    "answer": "Larry Ellison",
    "aliases": [
     "Ellison",
-    "Lawrence Ellison"
+    "Lawrence Ellison",
+    "Larry Elison"
    ],
    "tier": 2
   },
@@ -92,7 +108,8 @@
    "answer": "Sergey Brin",
    "aliases": [
     "Brin",
-    "Sergei Brin"
+    "Sergei Brin",
+    "Sergey Bryn"
    ],
    "tier": 2
   },
@@ -100,7 +117,8 @@
    "answer": "Steve Ballmer",
    "aliases": [
     "Ballmer",
-    "Steve Balmer"
+    "Steve Balmer",
+    "Steven Ballmer"
    ],
    "tier": 2
   },
@@ -108,14 +126,16 @@
    "answer": "Bernard Arnault",
    "aliases": [
     "Arnault",
-    "Bernard Arnaud"
+    "Bernard Arnaud",
+    "Bernard Arnaut"
    ],
    "tier": 2
   },
   {
    "answer": "Jensen Huang",
    "aliases": [
-    "Huang"
+    "Huang",
+    "Jen-Hsun Huang"
    ],
    "tier": 2
   },
@@ -154,7 +174,8 @@
   {
    "answer": "Jay-Z",
    "aliases": [
-    "Shawn Carter"
+    "Shawn Carter",
+    "Jay Zee"
    ],
    "tier": 2
   },
@@ -162,7 +183,9 @@
    "answer": "Rihanna",
    "aliases": [
     "Robyn Fenty",
-    "Riri"
+    "Riri",
+    "Rhianna",
+    "Rihana"
    ],
    "tier": 2
   },
@@ -171,7 +194,8 @@
    "aliases": [
     "Swift",
     "Taylor Swfit",
-    "Tay Tay"
+    "Tay Tay",
+    "Taylor Alison Swift"
    ],
    "tier": 2
   },
@@ -181,7 +205,8 @@
     "Kardashian",
     "Kim K",
     "Kylie Jenner",
-    "Jenner"
+    "Jenner",
+    "Kim Kardashian West"
    ],
    "tier": 2
   },
@@ -189,7 +214,8 @@
    "answer": "Michael Jordan",
    "aliases": [
     "Jordan",
-    "MJ"
+    "MJ",
+    "Micheal Jordan"
    ],
    "tier": 2
   },
@@ -234,7 +260,10 @@
    "aliases": [
     "Ambani",
     "Gautam Adani",
-    "Adani"
+    "Adani",
+    "Anil Ambani",
+    "Dhirubhai Ambani",
+    "Mukesh Ambany"
    ],
    "tier": 2
   },
@@ -259,7 +288,8 @@
     "Twiggy Forrest",
     "Twiggy",
     "Forrest",
-    "Andrew Twiggy Forrest"
+    "Andrew Twiggy Forrest",
+    "Andrew Forest"
    ],
    "tier": 2
   },
@@ -285,7 +315,8 @@
    "aliases": [
     "Murdoch",
     "Lachlan Murdoch",
-    "Keith Murdoch"
+    "Keith Murdoch",
+    "Rupert Murdock"
    ],
    "tier": 2
   },
@@ -308,7 +339,8 @@
    "answer": "Harry Triguboff",
    "aliases": [
     "Triguboff",
-    "High-Rise Harry"
+    "High-Rise Harry",
+    "Harry Trigaboff"
    ],
    "tier": 2
   },
@@ -365,7 +397,8 @@
     "Rockefeller",
     "John Rockefeller",
     "JD Rockefeller",
-    "Rockerfeller"
+    "Rockerfeller",
+    "Rockafeller"
    ],
    "tier": 2
   },
@@ -386,7 +419,8 @@
   {
    "answer": "Cornelius Vanderbilt",
    "aliases": [
-    "Vanderbilt"
+    "Vanderbilt",
+    "Commodore Vanderbilt"
    ],
    "tier": 2
   },
@@ -401,7 +435,8 @@
   {
    "answer": "Howard Hughes",
    "aliases": [
-    "Hughes"
+    "Hughes",
+    "Howard Hughs"
    ],
    "tier": 2
   },
@@ -416,7 +451,8 @@
    "answer": "Mansa Musa",
    "aliases": [
     "Musa",
-    "Musa I"
+    "Musa I",
+    "Mansa Moussa"
    ],
    "tier": 2
   },
@@ -436,7 +472,10 @@
    "aliases": [
     "Charles Koch",
     "David Koch",
-    "Koch brothers"
+    "Koch brothers",
+    "Koch Industries",
+    "Bill Koch",
+    "Fred Koch"
    ],
    "tier": 2
   },
@@ -444,7 +483,8 @@
    "answer": "Steve Jobs",
    "aliases": [
     "Jobs",
-    "Laurene Powell Jobs"
+    "Laurene Powell Jobs",
+    "Steven Jobs"
    ],
    "tier": 2
   },
@@ -521,7 +561,8 @@
   {
    "answer": "Masayoshi Son",
    "aliases": [
-    "Son"
+    "Son",
+    "Masa Son"
    ],
    "tier": 2
   },
@@ -549,21 +590,25 @@
   {
    "answer": "Stephen Schwarzman",
    "aliases": [
-    "Schwarzman"
+    "Schwarzman",
+    "Steve Schwarzman",
+    "Schwartzman"
    ],
    "tier": 2
   },
   {
    "answer": "Carl Icahn",
    "aliases": [
-    "Icahn"
+    "Icahn",
+    "Carl Ichan"
    ],
    "tier": 2
   },
   {
    "answer": "Roman Abramovich",
    "aliases": [
-    "Abramovich"
+    "Abramovich",
+    "Abramovic"
    ],
    "tier": 2
   },
@@ -1389,6 +1434,933 @@
    ],
    "tier": 6,
    "lore": "The last Nizam of Hyderabad, once the world's richest man, used the 184-carat Jacob Diamond as a paperweight and wore tattered clothes."
+  },
+  {
+   "answer": "Evan Spiegel",
+   "tier": 3,
+   "aliases": [
+    "Spiegel"
+   ]
+  },
+  {
+   "answer": "Brian Chesky",
+   "tier": 3,
+   "aliases": [
+    "Chesky"
+   ]
+  },
+  {
+   "answer": "Daniel Ek",
+   "tier": 3
+  },
+  {
+   "answer": "Reed Hastings",
+   "tier": 3
+  },
+  {
+   "answer": "Marc Benioff",
+   "tier": 3,
+   "aliases": [
+    "Benioff"
+   ]
+  },
+  {
+   "answer": "Michael Saylor",
+   "tier": 3,
+   "aliases": [
+    "Saylor"
+   ]
+  },
+  {
+   "answer": "Vitalik Buterin",
+   "tier": 3,
+   "aliases": [
+    "Buterin"
+   ]
+  },
+  {
+   "answer": "Drew Houston",
+   "tier": 3
+  },
+  {
+   "answer": "Jan Koum",
+   "tier": 3,
+   "aliases": [
+    "Koum"
+   ]
+  },
+  {
+   "answer": "Brian Acton",
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Systrom",
+   "tier": 3,
+   "aliases": [
+    "Systrom"
+   ]
+  },
+  {
+   "answer": "Lisa Su",
+   "tier": 3
+  },
+  {
+   "answer": "Eric Schmidt",
+   "tier": 3
+  },
+  {
+   "answer": "Reid Hoffman",
+   "tier": 3
+  },
+  {
+   "answer": "Sheryl Sandberg",
+   "tier": 3,
+   "aliases": [
+    "Sandberg"
+   ]
+  },
+  {
+   "answer": "Marc Andreessen",
+   "tier": 3,
+   "aliases": [
+    "Andreessen"
+   ]
+  },
+  {
+   "answer": "Vinod Khosla",
+   "tier": 3,
+   "aliases": [
+    "Khosla"
+   ]
+  },
+  {
+   "answer": "John Doerr",
+   "tier": 3
+  },
+  {
+   "answer": "Pierre Omidyar",
+   "tier": 3,
+   "aliases": [
+    "Omidyar"
+   ]
+  },
+  {
+   "answer": "Jeff Skoll",
+   "tier": 3,
+   "aliases": [
+    "Skoll"
+   ]
+  },
+  {
+   "answer": "Garrett Camp",
+   "tier": 3
+  },
+  {
+   "answer": "Tobias Lutke",
+   "tier": 3,
+   "aliases": [
+    "Tobi Lutke",
+    "Lütke"
+   ]
+  },
+  {
+   "answer": "Patrick Collison",
+   "tier": 3,
+   "aliases": [
+    "John Collison",
+    "Collison brothers"
+   ]
+  },
+  {
+   "answer": "Palmer Luckey",
+   "tier": 3
+  },
+  {
+   "answer": "Dylan Field",
+   "tier": 3
+  },
+  {
+   "answer": "Alexandr Wang",
+   "tier": 3
+  },
+  {
+   "answer": "Stan Kroenke",
+   "tier": 3,
+   "aliases": [
+    "Kroenke"
+   ]
+  },
+  {
+   "answer": "Jerry Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Kraft",
+   "tier": 3
+  },
+  {
+   "answer": "Shahid Khan",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Wynn",
+   "tier": 3,
+   "aliases": [
+    "Wynn"
+   ]
+  },
+  {
+   "answer": "Kirk Kerkorian",
+   "tier": 3,
+   "aliases": [
+    "Kerkorian"
+   ]
+  },
+  {
+   "answer": "Tilman Fertitta",
+   "tier": 3,
+   "aliases": [
+    "Fertitta"
+   ]
+  },
+  {
+   "answer": "Bernie Ecclestone",
+   "tier": 3,
+   "aliases": [
+    "Ecclestone"
+   ]
+  },
+  {
+   "answer": "Mike Ashley",
+   "tier": 3
+  },
+  {
+   "answer": "Philip Green",
+   "tier": 3
+  },
+  {
+   "answer": "Alan Sugar",
+   "tier": 3,
+   "aliases": [
+    "Lord Sugar"
+   ]
+  },
+  {
+   "answer": "Denise Coates",
+   "tier": 3
+  },
+  {
+   "answer": "Anthony Bamford",
+   "tier": 3,
+   "aliases": [
+    "Bamford"
+   ]
+  },
+  {
+   "answer": "Joe Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Len Blavatnik",
+   "tier": 3,
+   "aliases": [
+    "Blavatnik"
+   ]
+  },
+  {
+   "answer": "Yuri Milner",
+   "tier": 3
+  },
+  {
+   "answer": "David Reuben",
+   "tier": 3,
+   "aliases": [
+    "Simon Reuben",
+    "Reuben brothers"
+   ]
+  },
+  {
+   "answer": "Barclay brothers",
+   "tier": 3
+  },
+  {
+   "answer": "Hinduja brothers",
+   "tier": 3,
+   "aliases": [
+    "Hinduja",
+    "Gopichand Hinduja",
+    "Srichand Hinduja"
+   ]
+  },
+  {
+   "answer": "Duke of Westminster",
+   "tier": 3,
+   "aliases": [
+    "Hugh Grosvenor"
+   ]
+  },
+  {
+   "answer": "Mikhail Fridman",
+   "tier": 3,
+   "aliases": [
+    "Fridman"
+   ]
+  },
+  {
+   "answer": "Viktor Vekselberg",
+   "tier": 3,
+   "aliases": [
+    "Vekselberg"
+   ]
+  },
+  {
+   "answer": "Boris Berezovsky",
+   "tier": 3,
+   "aliases": [
+    "Berezovsky"
+   ]
+  },
+  {
+   "answer": "Mikhail Khodorkovsky",
+   "tier": 3,
+   "aliases": [
+    "Khodorkovsky"
+   ]
+  },
+  {
+   "answer": "Gennady Timchenko",
+   "tier": 3,
+   "aliases": [
+    "Timchenko"
+   ]
+  },
+  {
+   "answer": "Alexey Mordashov",
+   "tier": 3,
+   "aliases": [
+    "Mordashov"
+   ]
+  },
+  {
+   "answer": "Pavel Durov",
+   "tier": 3,
+   "aliases": [
+    "Durov"
+   ]
+  },
+  {
+   "answer": "Rinat Akhmetov",
+   "tier": 3,
+   "aliases": [
+    "Akhmetov"
+   ]
+  },
+  {
+   "answer": "Ihor Kolomoyskyi",
+   "tier": 3,
+   "aliases": [
+    "Kolomoisky"
+   ]
+  },
+  {
+   "answer": "Petro Poroshenko",
+   "tier": 3,
+   "aliases": [
+    "Poroshenko"
+   ]
+  },
+  {
+   "answer": "Silvio Berlusconi",
+   "tier": 3,
+   "aliases": [
+    "Berlusconi"
+   ]
+  },
+  {
+   "answer": "Gianni Agnelli",
+   "tier": 3,
+   "aliases": [
+    "Agnelli"
+   ]
+  },
+  {
+   "answer": "Michele Ferrero",
+   "tier": 3,
+   "aliases": [
+    "Giovanni Ferrero"
+   ]
+  },
+  {
+   "answer": "Dieter Schwarz",
+   "tier": 3
+  },
+  {
+   "answer": "Karl Albrecht",
+   "tier": 3,
+   "aliases": [
+    "Theo Albrecht",
+    "Aldi brothers"
+   ]
+  },
+  {
+   "answer": "Susanne Klatten",
+   "tier": 3,
+   "aliases": [
+    "Stefan Quandt",
+    "Quandt family"
+   ]
+  },
+  {
+   "answer": "Hasso Plattner",
+   "tier": 3,
+   "aliases": [
+    "Plattner"
+   ]
+  },
+  {
+   "answer": "Klaus-Michael Kuhne",
+   "tier": 3,
+   "aliases": [
+    "Kühne"
+   ]
+  },
+  {
+   "answer": "François Pinault",
+   "tier": 3,
+   "aliases": [
+    "Pinault"
+   ]
+  },
+  {
+   "answer": "Alain Wertheimer",
+   "tier": 3,
+   "aliases": [
+    "Gerard Wertheimer",
+    "Wertheimer brothers"
+   ]
+  },
+  {
+   "answer": "Xavier Niel",
+   "tier": 3
+  },
+  {
+   "answer": "Vincent Bolloré",
+   "tier": 3,
+   "aliases": [
+    "Bolloré"
+   ]
+  },
+  {
+   "answer": "Serge Dassault",
+   "tier": 3,
+   "aliases": [
+    "Dassault"
+   ]
+  },
+  {
+   "answer": "Patrick Drahi",
+   "tier": 3,
+   "aliases": [
+    "Drahi"
+   ]
+  },
+  {
+   "answer": "Isak Andic",
+   "tier": 3
+  },
+  {
+   "answer": "Jorge Paulo Lemann",
+   "tier": 3,
+   "aliases": [
+    "Lemann"
+   ]
+  },
+  {
+   "answer": "Joseph Safra",
+   "tier": 3,
+   "aliases": [
+    "Safra"
+   ]
+  },
+  {
+   "answer": "Iris Fontbona",
+   "tier": 3
+  },
+  {
+   "answer": "Ricardo Salinas Pliego",
+   "tier": 3
+  },
+  {
+   "answer": "Germán Larrea",
+   "tier": 3
+  },
+  {
+   "answer": "Marcos Galperin",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Kun-hee",
+   "tier": 3,
+   "aliases": [
+    "Lee Jae-yong"
+   ]
+  },
+  {
+   "answer": "Tadashi Yanai",
+   "tier": 3,
+   "aliases": [
+    "Yanai"
+   ]
+  },
+  {
+   "answer": "Hiroshi Mikitani",
+   "tier": 3,
+   "aliases": [
+    "Mikitani"
+   ]
+  },
+  {
+   "answer": "Akio Toyoda",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Shau-kee",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Kuok",
+   "tier": 3,
+   "aliases": [
+    "Kuok"
+   ]
+  },
+  {
+   "answer": "Budi Hartono",
+   "tier": 3,
+   "aliases": [
+    "Michael Hartono",
+    "Hartono brothers"
+   ]
+  },
+  {
+   "answer": "Dhanin Chearavanont",
+   "tier": 3,
+   "aliases": [
+    "Chearavanont"
+   ]
+  },
+  {
+   "answer": "Chalerm Yoovidhya",
+   "tier": 3,
+   "aliases": [
+    "Yoovidhya"
+   ]
+  },
+  {
+   "answer": "Henry Sy",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Jianlin",
+   "tier": 3
+  },
+  {
+   "answer": "Lei Jun",
+   "tier": 3
+  },
+  {
+   "answer": "Robin Li",
+   "tier": 3
+  },
+  {
+   "answer": "Zeng Yuqun",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Chuanfu",
+   "tier": 3
+  },
+  {
+   "answer": "William Ding",
+   "tier": 3,
+   "aliases": [
+    "Ding Lei"
+   ]
+  },
+  {
+   "answer": "Yang Huiyan",
+   "tier": 3
+  },
+  {
+   "answer": "Xu Jiayin",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Liu",
+   "tier": 3,
+   "aliases": [
+    "Liu Qiangdong"
+   ]
+  },
+  {
+   "answer": "Joseph Tsai",
+   "tier": 3
+  },
+  {
+   "answer": "Terry Gou",
+   "tier": 3
+  },
+  {
+   "answer": "Li Shufu",
+   "tier": 3
+  },
+  {
+   "answer": "Kumar Mangalam Birla",
+   "tier": 3,
+   "aliases": [
+    "Birla"
+   ]
+  },
+  {
+   "answer": "Savitri Jindal",
+   "tier": 3,
+   "aliases": [
+    "Jindal"
+   ]
+  },
+  {
+   "answer": "Uday Kotak",
+   "tier": 3,
+   "aliases": [
+    "Kotak"
+   ]
+  },
+  {
+   "answer": "Dilip Shanghvi",
+   "tier": 3
+  },
+  {
+   "answer": "Radhakishan Damani",
+   "tier": 3,
+   "aliases": [
+    "Damani"
+   ]
+  },
+  {
+   "answer": "Sunil Mittal",
+   "tier": 3
+  },
+  {
+   "answer": "Anand Mahindra",
+   "tier": 3,
+   "aliases": [
+    "Mahindra"
+   ]
+  },
+  {
+   "answer": "Vijay Mallya",
+   "tier": 3,
+   "aliases": [
+    "Mallya"
+   ]
+  },
+  {
+   "answer": "Narayana Murthy",
+   "tier": 3,
+   "aliases": [
+    "N R Narayana Murthy"
+   ]
+  },
+  {
+   "answer": "Nandan Nilekani",
+   "tier": 3,
+   "aliases": [
+    "Nilekani"
+   ]
+  },
+  {
+   "answer": "Mohammed bin Salman",
+   "tier": 3,
+   "aliases": [
+    "MBS"
+   ]
+  },
+  {
+   "answer": "Prince Alwaleed",
+   "tier": 3,
+   "aliases": [
+    "Alwaleed bin Talal"
+   ]
+  },
+  {
+   "answer": "Sheikh Mansour",
+   "tier": 3
+  },
+  {
+   "answer": "Mohamed Al-Fayed",
+   "tier": 3,
+   "aliases": [
+    "Al-Fayed"
+   ]
+  },
+  {
+   "answer": "Nassef Sawiris",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Adenuga",
+   "tier": 3,
+   "aliases": [
+    "Adenuga"
+   ]
+  },
+  {
+   "answer": "Abdulsamad Rabiu",
+   "tier": 3
+  },
+  {
+   "answer": "Folorunsho Alakija",
+   "tier": 3,
+   "aliases": [
+    "Alakija"
+   ]
+  },
+  {
+   "answer": "Patrice Motsepe",
+   "tier": 3,
+   "aliases": [
+    "Motsepe"
+   ]
+  },
+  {
+   "answer": "Strive Masiyiwa",
+   "tier": 3,
+   "aliases": [
+    "Masiyiwa"
+   ]
+  },
+  {
+   "answer": "Koos Bekker",
+   "tier": 3
+  },
+  {
+   "answer": "Galen Weston",
+   "tier": 3,
+   "aliases": [
+    "Garfield Weston"
+   ]
+  },
+  {
+   "answer": "Ken Thomson",
+   "tier": 3,
+   "aliases": [
+    "David Thomson",
+    "Thomson family"
+   ]
+  },
+  {
+   "answer": "Edgar Bronfman",
+   "tier": 3,
+   "aliases": [
+    "Bronfman"
+   ]
+  },
+  {
+   "answer": "Jim Pattison",
+   "tier": 3
+  },
+  {
+   "answer": "Chip Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "Eli Broad",
+   "tier": 3
+  },
+  {
+   "answer": "Les Wexner",
+   "tier": 3,
+   "aliases": [
+    "Wexner"
+   ]
+  },
+  {
+   "answer": "Estée Lauder",
+   "tier": 3,
+   "aliases": [
+    "Leonard Lauder",
+    "Ronald Lauder"
+   ]
+  },
+  {
+   "answer": "Ronald Perelman",
+   "tier": 3,
+   "aliases": [
+    "Perelman"
+   ]
+  },
+  {
+   "answer": "Michael Milken",
+   "tier": 3,
+   "aliases": [
+    "Milken"
+   ]
+  },
+  {
+   "answer": "Sumner Redstone",
+   "tier": 3,
+   "aliases": [
+    "Redstone"
+   ]
+  },
+  {
+   "answer": "Charles Schwab",
+   "tier": 3
+  },
+  {
+   "answer": "Henry Kravis",
+   "tier": 3,
+   "aliases": [
+    "Kravis"
+   ]
+  },
+  {
+   "answer": "Leon Black",
+   "tier": 3
+  },
+  {
+   "answer": "David Rubenstein",
+   "tier": 3,
+   "aliases": [
+    "Rubenstein"
+   ]
+  },
+  {
+   "answer": "Paul Tudor Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Druckenmiller",
+   "tier": 3,
+   "aliases": [
+    "Druckenmiller"
+   ]
+  },
+  {
+   "answer": "Phil Anschutz",
+   "tier": 3,
+   "aliases": [
+    "Anschutz"
+   ]
+  },
+  {
+   "answer": "Harold Hamm",
+   "tier": 3
+  },
+  {
+   "answer": "Jeff Yass",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Mercer",
+   "tier": 3
+  },
+  {
+   "answer": "Miriam Adelson",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Steyer",
+   "tier": 3,
+   "aliases": [
+    "Steyer"
+   ]
+  },
+  {
+   "answer": "J B Pritzker",
+   "tier": 3,
+   "aliases": [
+    "Pritzker",
+    "Pritzker family"
+   ]
+  },
+  {
+   "answer": "Conrad Hilton",
+   "tier": 3
+  },
+  {
+   "answer": "Walt Disney",
+   "tier": 3
+  },
+  {
+   "answer": "J Paul Getty Jr",
+   "tier": 3,
+   "aliases": [
+    "Gordon Getty"
+   ]
+  },
+  {
+   "answer": "Howard Schultz",
+   "tier": 3,
+   "aliases": [
+    "Schultz"
+   ]
+  },
+  {
+   "answer": "Mark Pincus",
+   "tier": 3
+  },
+  {
+   "answer": "Marc Lore",
+   "tier": 3
+  },
+  {
+   "answer": "Sean Combs",
+   "tier": 3,
+   "aliases": [
+    "Diddy",
+    "P Diddy"
+   ]
+  },
+  {
+   "answer": "Cristiano Ronaldo",
+   "tier": 3
+  },
+  {
+   "answer": "Roger Federer",
+   "tier": 3
+  },
+  {
+   "answer": "Shah Rukh Khan",
+   "tier": 3
+  },
+  {
+   "answer": "Beyoncé",
+   "tier": 3
+  },
+  {
+   "answer": "Nick Molnar",
+   "tier": 3
+  },
+  {
+   "answer": "Chau Chak Wing",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Ramsay",
+   "tier": 3
+  },
+  {
+   "answer": "John Kinghorn",
+   "tier": 3
+  },
+  {
+   "answer": "Bruce Gordon",
+   "tier": 3
+  },
+  {
+   "answer": "Robin Khuda",
+   "tier": 3
   }
  ],
  "traps": [

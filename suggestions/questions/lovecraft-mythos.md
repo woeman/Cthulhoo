@@ -6,46 +6,46 @@ Rules: Any god, creature, character, place or forbidden book from the Cthulhu My
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (89 answers)
+## Accepted now (285 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Cthulhu — Great Cthulhu | Kthulhu | Cthulu
-- Necronomicon
-- R'lyeh
+- Cthulhu — Great Cthulhu | Kthulhu | Cthulu | Cthulhoo | Cthullu | Chthulhu | Kathulu | Ktulu | Cuthulu | Call of Cthulhu
+- Necronomicon — Necromonicon | Necronomicom | Al Azif | Kitab al-Azif
+- R'lyeh — Ryleh
 
 ### Tier 2: common (24)
 
-- Azathoth
-- Nyarlathotep — The Crawling Chaos
-- Yog-Sothoth
-- Shub-Niggurath — Black Goat of the Woods
-- Dagon — Father Dagon
+- Azathoth — Azatoth | Azathot | The Blind Idiot God | Daemon Sultan | Nuclear Chaos
+- Nyarlathotep — The Crawling Chaos | Nyarlethotep | Black Pharaoh | Haunter of the Dark
+- Yog-Sothoth — Yog-Sototh | The Key and the Gate | Lurker at the Threshold | The All-in-One
+- Shub-Niggurath — Black Goat of the Woods | Shub-Nigurath | Black Goat with a Thousand Young
+- Dagon — Father Dagon | Esoteric Order of Dagon
 - Hydra — Mother Hydra
-- Deep Ones — Deep One
+- Deep Ones — Deep One | Innsmouth look | Fish people | Fishmen
 - Innsmouth — The Shadow over Innsmouth
 - Arkham
-- Miskatonic University — Miskatonic | Miskatonic River
-- Dunwich — The Dunwich Horror | Wilbur Whateley | Whateley
-- Elder Things — Elder Thing | Old Ones
-- Shoggoth — Shoggoths
-- Mi-go — Fungi from Yuggoth | Yuggoth
-- Great Race of Yith — Yithians | Great Race
-- Hastur — The King in Yellow | Hastur the Unspeakable
-- Tsathoggua
-- Nodens
-- Abdul Alhazred — Alhazred | The Mad Arab
-- Herbert West — Re-Animator
+- Miskatonic University — Miskatonic | Miskatonic River | Miskatonic U
+- Dunwich — The Dunwich Horror | Wilbur Whateley | Whateley | Wilbur Whately
+- Elder Things — Elder Thing | Old Ones | Elder Ones
+- Shoggoth — Shoggoths | Shogoth | Tekeli-li
+- Mi-go — Fungi from Yuggoth | Yuggoth | Outer Ones
+- Great Race of Yith — Yithians | Great Race | Yith | Shadow Out of Time
+- Hastur — The King in Yellow | Hastur the Unspeakable | Hastur the Unnamable | He Who Is Not to Be Named
+- Tsathoggua — Zhothaqquah | Tsathogua
+- Nodens — Lord of the Great Abyss
+- Abdul Alhazred — Alhazred | The Mad Arab | Abd al-Azrad
+- Herbert West — Re-Animator | Herbert West Reanimator
 - Randolph Carter — Carter
-- The Colour Out of Space — The Color Out of Space
+- The Colour Out of Space — The Color Out of Space | The Colour
 - Mountains of Madness — At the Mountains of Madness
-- Kadath — Unknown Kadath | The Dream-Quest of Unknown Kadath
+- Kadath — Unknown Kadath | The Dream-Quest of Unknown Kadath | Kadath in the Cold Waste
 
-### Tier 3: known to fans (39)
+### Tier 3: known to fans (233)
 
-- Dreamlands
+- Dreamlands — The Dream-Quest
 - Ulthar — Cats of Ulthar
 - Leng — Plateau of Leng
 - Night-gaunts — Nightgaunt
@@ -53,14 +53,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ghasts — Gugs
 - Zoogs
 - Cthugha
-- Ithaqua — Wendigo
+- Ithaqua — Wendigo | The Wind-Walker
 - Yig
 - Ghatanothoa
 - Rhan-Tegoth
 - Dhole — Dholes
-- Hounds of Tindalos — Hound of Tindalos
+- Hounds of Tindalos — Hound of Tindalos | Tindalos
 - Byakhee
-- Star-spawn — Star spawn of Cthulhu
+- Star-spawn — Star spawn of Cthulhu | Spawn of Cthulhu
 - Cthylla
 - Glaaki
 - Daoloth
@@ -75,33 +75,229 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pnakotic Manuscripts — Pnakotic
 - Unaussprechlichen Kulten — Nameless Cults
 - De Vermis Mysteriis
-- Book of Eibon — Eibon
+- Book of Eibon — Eibon | Liber Ivonis
 - Cultes des Goules
 - Necronomicon Ex-Mortis
 - Kingsport
 - Celephaïs
 - Sarnath
-- Robert Olmstead — Zadok Allen | Obed Marsh
-- Charles Dexter Ward — Joseph Curwen
+- Robert Olmstead — Marsh family | Captain Obed Marsh
+- Zadok Allen
+- Obed Marsh
+- Charles Dexter Ward — Joseph Curwen | The Case of Charles Dexter Ward | Dexter Ward
 - Gustaf Johansen — Johansen
+- Clark Ashton Smith — Ashton Smith
+- August Derleth — Derleth
+- Robert E Howard
+- Robert Bloch — Bloch
+- Frank Belknap Long
+- Ramsey Campbell
+- Brian Lumley
+- Robert W Chambers
+- Lord Dunsany — Dunsany
+- Arthur Machen — Machen
+- Algernon Blackwood
+- Henry Kuttner
+- The Whisperer in Darkness
+- The Rats in the Walls
+- The Shunned House
+- The Lurking Fear
+- The Hound
+- The Nameless City
+- The Outsider
+- The Temple
+- The Tomb
+- Beyond the Wall of Sleep
+- From Beyond
+- Cool Air
+- The Picture in the House
+- The Horror at Red Hook — Red Hook | Robert Suydam
+- Under the Pyramids — Imprisoned with the Pharaohs
+- The Moon-Bog
+- Polaris
+- Hypnos
+- The Doom That Came to Sarnath
+- The White Ship
+- The Quest of Iranon
+- The Other Gods
+- The Strange High House in the Mist
+- Through the Gates of the Silver Key
+- The Mound
+- The Curse of Yig
+- Out of the Aeons
+- Medusa's Coil
+- The Electric Executioner
+- The Diary of Alonzo Typer
+- Winged Death
+- The Horror in the Museum
+- The Thing in the Moonlight
+- The Evil Clergyman
+- The Trail of Cthulhu
+- The Return of the Sorcerer
+- The Space-Eaters
+- The Shambler from the Stars
+- The Black Stone
+- The Tree on the Hill
+- Lovecraft Country
+- Arkham Horror
+- Call of Cthulhu RPG — Call of Cthulhu role-playing game
+- Sanity — Sanity points | SAN
+- Eldritch — Eldritch horror
+- Cosmic horror — Cosmicism
+- Non-Euclidean geometry — Non-Euclidean
+- Cyclopean
+- Squamous
+- Rugose
+- Unnamable
+- Ia! Ia!
+- Ygnaiih
+- Yog-Sothoth neblod zin
+- Kuranes
+- Vaults of Zin
+- Bast — Bastet
+- Gol-goroth
+- Shudde M'ell
+- Chthonians
+- Y'golonac
+- Eihort
+- Zoth-Ommog
+- Ythogtha
+- Bugg-Shash
+- Nyogtha
+- Zhar
+- Lloigor
+- Yegg-Ha
+- Aphoom-Zhah
+- Rlim Shaikorth
+- Quachil Uttaus
+- Ghroth
+- Mnomquah
+- Lobon
+- Zo-Kalar
+- Tamash
+- Karakal
+- Yidhra
+- Vulthoom
+- Shaggai
+- Insects from Shaggai
+- Fire Vampires
+- Flying polyps — Flying Polyp
+- Serpent people — Serpent Men
+- Voormis
+- Tcho-Tchos — Tcho Tcho
+- Men of Leng
+- Moon-beasts
+- Shantaks — Shantak
+- Dark Young
+- Formless spawn
+- Hunting horror
+- Great Ones
+- Y'ha-nthlei
+- Devil Reef
+- Sentinel Hill
+- Aylesbury Pike
+- Irem — Irem of the Pillars | City of Pillars
+- Yoth
+- N'kai
+- Dylath-Leen
+- Inquanok
+- Ilarnek
+- Oriab
+- Ngranek
+- Hatheg-Kla
+- Cerenarian Sea
+- Serannian
+- Zar
+- Thalarion
+- Sona-Nyl
+- Pnath
+- Kythanil
+- Xoth
+- Celaeno — Celaeno Fragments
+- Hyades
+- Sarkomand
+- Ib
+- Mnar
+- Olathoë
+- Commoriom
+- Uzuldaroum
+- Averoigne
+- Zothique
+- Ponape
+- Starry Wisdom — Church of Starry Wisdom | Starry Wisdom Cult
+- Federal Hill
+- Shining Trapezohedron — Trapezohedron
+- Silver Key
+- Lamp of Alhazred
+- Yellow Sign
+- Elder Seal
+- Voorish Sign
+- Powder of Ibn-Ghazi
+- Dho-Hna formula
+- Liber Damnatus
+- Book of Dzyan
+- Seven Cryptical Books of Hsan
+- Ponape Scripture
+- R'lyeh Text
+- Revelations of Glaaki
+- Cthaat Aquadingen
+- Testament of Carnamagos
+- G'harne Fragments
+- Zanthu Tablets
+- Olaus Wormius
+- Professor Angell — George Gammell Angell
+- Old Castro
+- Wilbur's twin
+- Old Whateley — Wizard Whateley
+- Henry Wentworth Akeley — Akeley
+- Albert Wilmarth — Wilmarth
+- Robert Blake
+- Delapore — de la Poer | Exham Priory
+- Marinus Bicknell Willett — Dr Willett
+- Professor Lake
+- Pabodie
+- Ammi Pierce
+- Thomas Malone
+- Kuranes king
+- Iranon
+- Barzai
+- Atal
+- Menes
+- Basil Elton
+- Jervas Dudley
+- Arthur Jermyn
+- Sir Wade Jermyn
+- Martense family
+- Edward Pickman Derby — Edward Derby
+- Zadok
+- Barnabas Marsh
+- Joe Sargent
+- Thaddeus Gardner
+- Etienne Laurent
+- Dr Muñoz
+- Ward Phillips
+- Titus Crow
+- Laban Shrewsbury
 
-### Tier 4: obscure (22)
+### Tier 4: obscure (24)
 
 - Lomar
 - Hyperborea
 - Mu
 - Valusia
 - K'n-yan
-- Carcosa — Lake of Hali
+- Carcosa — Lake of Hali | Hali | Lake Hali
 - Henry Armitage — Armitage
 - Francis Wayland Thurston — Thurston
 - Inspector Legrasse — Legrasse | Cthulhu cult
 - Erich Zann — The Music of Erich Zann
-- Keziah Mason — Brown Jenkin
+- Keziah Mason — The Dreams in the Witch House | Witch House
+- Brown Jenkin
 - Nahum Gardner
 - Lavinia Whateley
-- Asenath Waite — Ephraim Waite
-- Danforth — William Dyer | Dyer
+- Asenath Waite — Ephraim Waite | The Thing on the Doorstep
+- Danforth
+- William Dyer — Dyer
 - Nathaniel Peaslee — Peaslee
 - Walter Gilman
 - Outer Gods

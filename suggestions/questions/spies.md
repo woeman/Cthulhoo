@@ -6,43 +6,43 @@ Rules: Any famous spy, secret agent, double agent or spymaster from history or f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (137 answers)
+## Accepted now (345 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- James Bond — Bond | 007 | Double O Seven | Agent 007
-- Mata Hari — Margaretha Zelle | Margaretha MacLeod
-- Jason Bourne — Bourne | David Webb
-- Kim Philby — Philby | Harold Philby
+- James Bond — Bond | 007 | Double O Seven | Agent 007 | Bond James Bond | Jame Bond | Commander Bond
+- Mata Hari — Margaretha Zelle | Margaretha MacLeod | Mata Harry
+- Jason Bourne — Bourne | David Webb | The Bourne Identity
+- Kim Philby — Philby | Harold Philby | Harold Kim Philby | Kim Philbey
 - Ethan Hunt — Mission Impossible
-- Austin Powers — International Man of Mystery
+- Austin Powers — International Man of Mystery | Austin Danger Powers
 
 ### Tier 2: common (94)
 
-- Cambridge Five — Cambridge Spies | Cambridge spy ring | Cambridge Four
+- Cambridge Five — Cambridge Spies | Cambridge spy ring | Cambridge Four | Cambridge Ring
 - Guy Burgess — Burgess
 - Donald Maclean — Maclean
 - Anthony Blunt — Blunt
 - John Cairncross — Cairncross
 - Klaus Fuchs — Fuchs
-- Julius Rosenberg — Ethel Rosenberg | Rosenbergs
-- Aldrich Ames — Ames
-- Robert Hanssen — Hanssen
+- Julius Rosenberg — Ethel Rosenberg | Rosenbergs | Julius and Ethel Rosenberg
+- Aldrich Ames — Ames | Rick Ames
+- Robert Hanssen — Hanssen | Robert Hansen
 - Oleg Gordievsky — Gordievsky
 - Oleg Penkovsky — Penkovsky
 - Richard Sorge — Sorge
-- Nancy Wake — Wake | White Mouse
+- Nancy Wake — Wake | White Mouse | Nancy Grace Augusta Wake
 - Violette Szabo — Szabo
 - Noor Inayat Khan — Inayat Khan | Noor Khan
 - Virginia Hall — Hall | Limping Lady
 - Juan Pujol — Garbo | Juan Pujol Garcia | Agent Garbo
 - Eddie Chapman — Chapman | Agent Zigzag | Zigzag
 - Dusko Popov — Popov | Tricycle
-- Sidney Reilly — Reilly | Ace of Spies
-- Christine Granville — Krystyna Skarbek | Skarbek
-- Josephine Baker — Baker
+- Sidney Reilly — Reilly | Ace of Spies | Sigmund Rosenblum
+- Christine Granville — Krystyna Skarbek | Skarbek | Krystyna Skarbek-Granville
+- Josephine Baker — Baker | La Baker
 - Harry Houdini — Houdini
 - Edward Snowden — Snowden
 - Anna Chapman
@@ -76,23 +76,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peter Guillam
 - Connie Sachs
 - Harry Palmer — Palmer
-- Jack Ryan — Ryan
+- Jack Ryan — Ryan | John Patrick Ryan
 - Jack Bauer — Bauer
 - Sydney Bristow — Bristow
-- Natasha Romanoff — Black Widow | Natasha Romanova
+- Natasha Romanoff — Black Widow | Natasha Romanova | Natasha Romanov
 - Nick Fury — Fury
 - Evelyn Salt — Salt
 - Eve Polastri — Villanelle | Killing Eve
 - Philip Jennings — Elizabeth Jennings | The Americans
 - Carrie Mathison — Carrie | Homeland | Nicholas Brody | Brody
-- Maxwell Smart — Agent 86 | Get Smart | Agent 99 | 99
+- Maxwell Smart — Agent 86 | Get Smart | Agent 99 | 99 | Max Smart
 - Napoleon Solo — Illya Kuryakin | Man from UNCLE
 - Johnny English — English
 - Kim — Kimball O'Hara
 - Spy vs Spy
 - Boris
 - Natasha — Boris and Natasha | Boris Badenov | Natasha Fatale
-- Sterling Archer — Archer | Lana Kane
+- Sterling Archer — Archer | Lana Kane | Sterling Mallory Archer
 - Carmen Sandiego
 - Inspector Gadget
 - Solid Snake — Snake
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tokyo Rose
 - Axis Sally
 
-### Tier 3: known to fans (36)
+### Tier 3: known to fans (244)
 
 - Bridge of Spies — Glienicke Bridge
 - Fritz Duquesne — Duquesne
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adolf Tolkachev — Tolkachev
 - Vasili Mitrokhin — Mitrokhin
 - Vitaly Yurchenko
-- Markus Wolf — Wolf
+- Markus Wolf — Wolf | Man Without a Face
 - Günter Guillaume — Guillaume
 - Vladimir Petrov — Petrov | Petrov Affair
 - Evdokia Petrov
@@ -154,6 +154,214 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anna Strong
 - Robert Townsend
 - Abraham Woodhull
+- Felix Leiter — Leiter
+- M — Miles Messervy
+- Q — Major Boothroyd
+- Miss Moneypenny — Moneypenny
+- Vesper Lynd
+- Alec Trevelyan — 006
+- Jinx
+- Anya Amasova — Triple X
+- Wai Lin
+- Rosa Klebb
+- Red Grant
+- Pamela Landy
+- Aaron Cross
+- Nicky Parsons
+- Luther Stickell
+- Benji Dunn
+- Ilsa Faust
+- Jackson Lamb
+- River Cartwright
+- Bernard Samson
+- Quiller
+- Charlie Muffin
+- Ashenden
+- Richard Hannay
+- Bulldog Drummond
+- Matt Helm
+- Derek Flint
+- Harry Pearce
+- Tom Quinn
+- Adam Carter
+- Ros Myers
+- Callan
+- John Drake — Danger Man
+- Number Six — The Prisoner
+- April Dancer
+- Kelly Robinson — Alexander Scott
+- Jim West — Artemus Gordon
+- Michael Westen
+- Chuck Bartowski
+- Sarah Walker
+- John Casey
+- Nikita
+- Annie Walker
+- Gabriel Allon
+- Mitch Rapp
+- Scot Harvath
+- Court Gentry — The Gray Man
+- Saul Berenson
+- Peter Quinn
+- Doron Kavillio
+- Tamar Rabinyan
+- Agent J — Agent K
+- Cody Banks — Agent Cody Banks
+- Perry the Platypus — Agent P
+- Kim Possible
+- Danger Mouse
+- Penfold
+- Secret Squirrel
+- Mr and Mrs Smith — John and Jane Smith
+- Harry Tasker
+- Lance Sterling
+- Finn McMissile
+- Holley Shiftwell
+- Harry Hart — Galahad
+- Eggsy
+- Yelena Belova
+- Peggy Carter — Agent Carter
+- Phil Coulson — Coulson
+- Maria Hill
+- Clint Barton — Hawkeye
+- Bucky Barnes — Winter Soldier
+- Melinda May
+- Sharon Carter — Agent 13
+- Mockingbird — Bobbi Morse
+- Loid Forger — Twilight
+- Revolver Ocelot — Ocelot
+- Liquid Snake
+- Joanna Dark
+- Cate Archer
+- Alex Mason
+- Russell Adler
+- Viktor Reznov — Reznov
+- Moe Berg
+- Julia Child
+- Allen Dulles — Dulles
+- Wild Bill Donovan — William Donovan
+- Heinz Felfe
+- Reinhard Gehlen — Gehlen
+- Wilhelm Canaris — Canaris | Admiral Canaris
+- Felix Dzerzhinsky — Dzerzhinsky
+- Pavel Sudoplatov
+- Oleg Kalugin
+- Viktor Suvorov
+- Dmitri Polyakov
+- Jack Barsky
+- Andrei Bezrukov
+- Elena Vavilova
+- Maria Butina
+- Ana Montes — Ana Belén Montes
+- John Anthony Walker — Walker spy ring
+- Christopher Boyce — The Falcon and the Snowman
+- Andrew Daulton Lee
+- Edward Lee Howard
+- Harold Nicholson
+- Earl Pitts
+- Larry Wu-tai Chin
+- Katrina Leung
+- Ronald Pelton
+- John Vassall
+- Christine Keeler
+- Eugene Ivanov — Yevgeny Ivanov
+- Gordon Lonsdale — Konon Molody
+- Harry Houghton
+- Ethel Gee
+- Maxwell Knight
+- Stewart Menzies
+- Mansfield Smith-Cumming — Mansfield Cumming
+- Vernon Kell
+- Peter Wright
+- Roger Hollis
+- Michael Straight
+- Leo Long
+- Oleg Lyalin
+- Vladimir Kuzichkin
+- Alexander Poteyev
+- Sergei Tretyakov
+- Vladimir Vetrov — Farewell
+- Ashraf Marwan
+- Isser Harel
+- Rafi Eitan
+- Peter Malkin
+- Shula Cohen
+- Sarah Aaronsohn
+- T E Lawrence — Lawrence of Arabia
+- Gertrude Bell
+- Robert Bruce Lockhart — Bruce Lockhart
+- Arthur Ransome
+- Somerset Maugham — W Somerset Maugham
+- Compton Mackenzie
+- Paul Dukes
+- Carl Lody
+- Franz von Rintelen
+- Edith Cavell
+- Louise de Bettignies
+- Gabrielle Petit
+- Marthe Richard
+- Mathilde Carré
+- Odette Sansom — Odette Hallowes
+- Yvonne Rudellat
+- Pearl Witherington
+- Andrée Borrel
+- Vera Atkins
+- Lise de Baissac
+- Eileen Nearne
+- Jacqueline Nearne
+- Forest Yeo-Thomas — White Rabbit
+- Francis Cammaerts
+- George Starr
+- Ben Cowburn
+- Harry Rée
+- Peter Churchill
+- Johnny Jebsen
+- Roman Czerniawski — Brutus
+- Nathalie Sergueiew — Lily Sergueiew
+- Elvira Chaudoir
+- Ewen Montagu
+- William Stephenson — Intrepid
+- Betty Pack — Amy Elizabeth Thorpe
+- Hede Massing
+- Elizabeth Bentley
+- Whittaker Chambers
+- Alger Hiss
+- Harry Dexter White
+- Noel Field
+- Leopold Trepper
+- Red Orchestra — Rote Kapelle
+- Harro Schulze-Boysen
+- Arvid Harnack
+- Sándor Radó
+- Rudolf Roessler — Lucy
+- Hotsumi Ozaki
+- Yoshiko Kawashima — Kawashima Yoshiko | Eastern Jewel
+- Zheng Pingru
+- Shi Pei Pu
+- Pauline Cushman
+- Antonia Ford
+- Allan Pinkerton — Pinkerton
+- Lafayette Baker
+- Timothy Webster
+- John Honeyman
+- Lydia Darragh
+- James Rivington
+- Kautilya — Chanakya
+- Joseph Fouché — Fouche
+- Karl Schulmeister
+- Chevalier d'Éon
+- Beaumarchais
+- Giacomo Casanova — Casanova
+- Aphra Behn
+- Robert Poley
+- Anthony Standen
+- Thomas Phelippes
+- Alfred Redl — Colonel Redl
+- Wilhelm Stieber
+- Ignatius Trebitsch-Lincoln — Trebitsch Lincoln
+- Chelsea Manning
+- Reality Winner
+- Julian Assange — Assange
 
 ### Tier 6: rare jackpots (1)
 

@@ -4,70 +4,70 @@ category: sport
 flavor: Love means nothing, and deuce means it goes on. The deep has served faults since time began.
 rules: Any word or phrase used in tennis for scoring, shots, play, rules or the court.
 ---
-1 Ace
-1 Love
-1 Deuce
-1 Serve | Service
-1 Volley
-1 Forehand
-1 Backhand
-1 Advantage | Ad | Ad in | Ad out
-2 Lob
-2 Smash | Overhead | Overhead smash
+1 Ace | Aces | Service ace
+1 Love | Love-fifteen
+1 Deuce | Duece | Deuse
+1 Serve | Service | Serving | Service game
+1 Volley | Volleying | Forehand volley | Backhand volley | Drive volley | Swinging volley | Stop volley
+1 Forehand | Forehand drive
+1 Backhand | Backhand slice | Backhand drive
+1 Advantage | Ad | Ad in | Ad out | Advantage in | Advantage out | Advantage server | Advantage receiver
+2 Lob | Topspin lob | Defensive lob | Offensive lob
+2 Smash | Overhead | Overhead smash | Slam dunk | Skyhook
 2 Drop shot | Dropshot
-2 Fault
+2 Fault | Net fault
 2 Double fault
-2 Let
-2 Tiebreak | Tie-break | Tiebreaker
+2 Let | Let serve | Let ball | Net cord | Net cord let
+2 Tiebreak | Tie-break | Tiebreaker | Seven-point tiebreak
 2 Set
-2 Match point
+2 Match point | Championship point
 2 Break point
-2 Break | Break of serve
-2 Game
+2 Break | Break of serve | Service break | Break back | Double break
+2 Game | Game point
 2 Set point
 2 Baseline
-2 Net
-2 Rally
-2 Slice
-2 Topspin
+2 Net | Net post | Net cord shot | Singles sticks
+2 Rally | Rallies | Baseline rally
+2 Slice | Sliced | Slice serve | Slice backhand
+2 Topspin | Heavy topspin
 2 Backspin | Underspin
 2 Return | Return of serve
 2 Grand Slam | Slam | Major
 2 Seed | Seeding | Top seed
 2 Wildcard | Wild card
-2+ Umpire / Chair umpire | Line judge / Linesman | Ball boy / Ball girl / Ball kid
-2 Hawk-Eye | Hawkeye | Challenge
+2+ Umpire / Chair umpire | Line judge / Linesman / Linesmen | Ball boy / Ball girl / Ball kid
+2 Hawk-Eye | Hawkeye | Challenge | Electronic line calling | Player challenge
 2+ Baseliner | Serve and volley | Serve-and-volley
 2 Passing shot
 2 Half volley
-2 Approach shot
+2 Approach shot | Approach
 2 Groundstroke | Ground stroke
 2+ Two-handed backhand | One-handed backhand
-2 Unforced error
-3 Winner
-3+ Bagel | Breadstick
+2 Unforced error | Forced error
+3 Winner | Clean winner
+3+ Bagel / 6-0 | Breadstick / 6-1
 3 Golden set
-3+ Doubles | Singles | Mixed doubles
+3+ Doubles / Men's doubles / Women's doubles | Singles | Mixed doubles
 3 Tramlines | Alley | Doubles alley
 3+ Service line | Service box | Centre mark / Center mark
 3 Foot fault
 3+ Clay court / Clay | Grass court / Grass | Hard court / Hardcourt
 3+ Racquet / Racket | Strings | Grip
 3+ Fifteen | Thirty | Forty
-3+ All / Love all | Fifteen all | Thirty all
-3 Hold | Hold serve
-3 Love game
+3+ All / Love all | Fifteen all | Thirty all / 30-all
+3 Hold | Hold serve | Held serve | Holding serve
+3 Love game | Love hold | Love service game
 3+ Retirement | Walkover | Bye
 3+ Rankings | ATP | WTA
-3 Tweener | Between the legs
+3 Tweener | Between the legs | Hot dog | Hotdog
 3 Moonball
-3 Kick serve | Kicker
+3 Kick serve | Kicker serve | Kicker | Kick | American twist | Twist serve | Topspin serve
 3 Flat serve
 3 Body serve
-3 Bagel set | Double bagel
-3+ Bounce | Second serve | First serve
+3 Bagel set | Double bagel | Bagel job
+3+ Bounce | Second serve / Second service | First serve / First service
 3 Dead rubber
-3 Golden Slam | Calendar Slam
+3 Golden Slam | Calendar Slam | Golden Grand Slam
 3 Career Slam | Career Grand Slam
 3 Cyclops
 3 Chip and charge | Chip
@@ -80,15 +80,20 @@ rules: Any word or phrase used in tennis for scoring, shots, play, rules or the 
 3 Split step
 3+ Continental grip | Eastern grip | Western grip | Semi-western
 3 Sweet spot
-3 Frame | Shank | Mishit
+3 Frame | Shank | Mishit | Framed it | Frame shot
 3+ Code violation | Time violation | Warning | Point penalty
 3 Coaching
 3 Hindrance
-3 Super tiebreak | Match tiebreak | Champions tiebreak
-3 No-ad | No ad scoring
+3 Super tiebreak | Match tiebreak | Champions tiebreak | 10-point tiebreak
+3 No-ad | No ad scoring | Sudden death deuce
 3 Lucky loser
 3 Qualifier
 3 Dirtballer
 6 Real tennis | Royal tennis | Jeu de paume :: The indoor ancestor of tennis, still played in a few courts like Hampton Court. Its odd scoring by fifteens may come from a clock face.
 6 Chase :: In real tennis, a chase is where a ball's second bounce lands, a mark that can later be played off for the point.
 x Tennis | Wimbledon | US Open | French Open | Roland Garros | Australian Open | Federer | Nadal | Djokovic | Serena Williams :: A tournament or player, not a term. What do they call it?
+# Widened 29 Nov 2026
+2 Returnr | Receive
+2+ Breaker | Mini-break / Minibreak | Breadstick set | Golden match | Dead net | Net rusher / Net player | All-court player / All-courter | Out / Out ball | Overrule / Overruled | Line call | Ball mark | Clay mark | Let cord | Service winner | Unreturnable | Return winner | Return of service | Second serve ace | Serve toss / Ball toss / Toss | Racket face | Windshield wiper | Buggy whip / Reverse forehand | Lasso forehand | Squash shot | Defensive slice | Short ball | Deep ball | Bounce smash | Jump smash | Flat forehand | Heavy ball | Sidespin | Underspin slice | Dropper | Drop volley | Lob volley | Angle / Sharp angle | Body shot | Body serve return | T serve / Down the T / Down the T serve | Wide serve | Serve out wide | Underarm serve / Underhand serve | First serve percentage | Service hold | Service line judge | Centre service line / Center service line | Centre line | Sideline / Sidelines / Singles sideline / Doubles sideline | Net band | Net strap | No man's land | Service court | Deuce court / Deuce side | Ad court / Ad side / Advantage court | Backcourt | Forecourt / Frontcourt | Mid-court | Baseline T | Red clay | Green clay / Har-Tru | Blue clay | Carpet / Carpet court | Indoor court | Rebound Ace | Plexicushion | GreenSet | DecoTurf | Synthetic grass / Astro grass | New balls / New balls please | Racquet head / Head | Handle / Butt cap | Grip size | Overgrip / Over grip | Replacement grip | Dampener / Vibration dampener | String tension | Strings broken / Broken string | Gut / Natural gut / Polyester strings / Poly / Synthetic gut | Wristband / Sweatband / Headband | Net judge | Shot clock / Serve clock | Time violation warning | Code of conduct | Racquet abuse / Racket abuse | Ball abuse | Audible obscenity | Unsportsmanlike conduct | Default / Defaulted | Medical timeout / Medical time-out / MTO | Changeover / Change of ends | Set break | Retire / Retired / Retired hurt | W/O | Qualifying / Qualies | Main draw / Draw | Protected ranking | Alternate | Round robin | Round of 16 / Fourth round | Quarterfinal / Quarter-final / Quarterfinals | Semifinal / Semi-final / Semis | Exhibition / Exho | Challenger / Challenger tour | ITF / ITF Futures / Futures | ATP Tour | WTA Tour | Masters 1000 / Masters | ATP 500 / ATP 250 | Davis Cup | Billie Jean King Cup / Fed Cup | Laver Cup | United Cup / Hopman Cup | ATP Finals / Year-end championships | Ranking points | World number one / Number one / No. 1 | Year-end number one | Head-to-head | Career Golden Slam | Channel Slam | Sunshine Double | Serve-volleyer | Tennis elbow | Moonballer | Junkballer | Retriever | Choke / Choking | Tanking / Tank | Cyclops machine | Advantage set / Advantage sets | Five-setter / Five sets | Best of five / Best of three | Third set / Fifth set / Decider / Deciding set | 40-love / Forty-love | 15-love / Fifteen-love | Love-40 / Love-forty | Game, set and match / Game set match | Game set | Let first service | Not up / Double bounce | Touch / Touching the net | Through the net | Hindrance call | Carry / Double hit | Reach over | Point penalty warning
+# Widened 29 Nov 2026
+2+ Point / Points | Ball / Tennis ball | In | Long | Wide | Drive | Flat / Flat shot | Spin | Final / Finals | Grunt / Grunting | Server | Receiver | Big server | Lefty / Left-hander

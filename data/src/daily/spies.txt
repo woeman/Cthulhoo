@@ -4,34 +4,34 @@ category: history
 flavor: Whispers in a locked room, a photograph slipped under a door. Some secrets were carried to the bottom.
 rules: Any famous spy, secret agent, double agent or spymaster from history or fiction, by name or code name.
 ---
-1 James Bond | Bond | 007 | Double O Seven | Agent 007
-1 Mata Hari | Margaretha Zelle | Margaretha MacLeod
-1 Jason Bourne | Bourne | David Webb
-1 Kim Philby | Philby | Harold Philby
+1 James Bond | Bond | 007 | Double O Seven | Agent 007 | Bond James Bond | Jame Bond | Commander Bond
+1 Mata Hari | Margaretha Zelle | Margaretha MacLeod | Mata Harry
+1 Jason Bourne | Bourne | David Webb | The Bourne Identity
+1 Kim Philby | Philby | Harold Philby | Harold Kim Philby | Kim Philbey
 1 Ethan Hunt | Mission Impossible | Mission: Impossible
-1 Austin Powers | International Man of Mystery
-2 Cambridge Five | Cambridge Spies | Cambridge spy ring | Cambridge Four
+1 Austin Powers | International Man of Mystery | Austin Danger Powers
+2 Cambridge Five | Cambridge Spies | Cambridge spy ring | Cambridge Four | Cambridge 5 | Cambridge Ring
 2 Guy Burgess | Burgess
 2 Donald Maclean | Maclean
 2 Anthony Blunt | Blunt
 2 John Cairncross | Cairncross
 2 Klaus Fuchs | Fuchs
-2 Julius Rosenberg | Ethel Rosenberg | Rosenbergs | The Rosenbergs
-2 Aldrich Ames | Ames
-2 Robert Hanssen | Hanssen
+2 Julius Rosenberg | Ethel Rosenberg | Rosenbergs | The Rosenbergs | Julius and Ethel Rosenberg
+2 Aldrich Ames | Ames | Rick Ames
+2 Robert Hanssen | Hanssen | Robert Hansen
 2 Oleg Gordievsky | Gordievsky
 2 Oleg Penkovsky | Penkovsky
 2 Richard Sorge | Sorge
-2 Nancy Wake | Wake | White Mouse | The White Mouse
+2 Nancy Wake | Wake | White Mouse | The White Mouse | Nancy Grace Augusta Wake
 2 Violette Szabo | Szabo
 2 Noor Inayat Khan | Inayat Khan | Noor Khan
 2 Virginia Hall | Hall | Limping Lady
 2 Juan Pujol | Garbo | Juan Pujol Garcia | Agent Garbo
 2 Eddie Chapman | Chapman | Agent Zigzag | Zigzag
 2 Dusko Popov | Popov | Tricycle
-2 Sidney Reilly | Reilly | Ace of Spies
-2 Christine Granville | Krystyna Skarbek | Skarbek
-2 Josephine Baker | Baker
+2 Sidney Reilly | Reilly | Ace of Spies | Sigmund Rosenblum
+2 Christine Granville | Krystyna Skarbek | Skarbek | Krystyna Skarbek-Granville
+2 Josephine Baker | Baker | La Baker
 2~ Harry Houdini | Houdini :: Rumoured to have spied for the Secret Service. The deep cannot prove it, and lets him slip his chains.
 2~ Edward Snowden | Snowden :: A whistleblower more than a spy, though some call him both. The deep lets him in.
 2 Anna Chapman
@@ -50,21 +50,21 @@ rules: Any famous spy, secret agent, double agent or spymaster from history or f
 3~ Bridge of Spies | Glienicke Bridge :: A bridge, and a film. Powers and Abel were swapped on it in 1962, so the deep lets it count.
 2+ George Smiley / Smiley | Karla | Bill Haydon / Haydon | Alec Leamas / Leamas | Peter Guillam | Connie Sachs
 2 Harry Palmer | Palmer
-2 Jack Ryan | Ryan
+2 Jack Ryan | Ryan | John Patrick Ryan
 2 Jack Bauer | Bauer
 2 Sydney Bristow | Bristow
-2 Natasha Romanoff | Black Widow | Natasha Romanova
+2 Natasha Romanoff | Black Widow | Natasha Romanova | Natasha Romanov
 2 Nick Fury | Fury
 2 Evelyn Salt | Salt
 2 Eve Polastri | Villanelle | Killing Eve
 2 Philip Jennings | Elizabeth Jennings | The Americans
 2 Carrie Mathison | Carrie | Homeland | Nicholas Brody | Brody
-2 Maxwell Smart | Agent 86 | Get Smart | Agent 99 | 99
+2 Maxwell Smart | Agent 86 | Get Smart | Agent 99 | 99 | Max Smart
 2 Napoleon Solo | Illya Kuryakin | Man from UNCLE | The Man from U.N.C.L.E.
 2 Johnny English | English
 2 Kim | Kimball O'Hara
 2+ Spy vs Spy | Boris | Natasha / Boris and Natasha / Boris Badenov / Natasha Fatale
-2 Sterling Archer | Archer | Lana Kane
+2 Sterling Archer | Archer | Lana Kane | Sterling Mallory Archer
 2+~ Carmen Sandiego | Inspector Gadget :: A thief and a bungling agent. The deep allows them a cameo.
 2+ Solid Snake / Snake | Big Boss | Sam Fisher | Agent 47 | Hitman
 2 Alex Rider | Rider | Cherub | James Adams
@@ -74,9 +74,17 @@ rules: Any famous spy, secret agent, double agent or spymaster from history or f
 2 Jim Phelps | Phelps
 2 Xander Cage | XXX
 2+~ Lord Haw-Haw | Tokyo Rose | Axis Sally :: Propagandists more than spies. The deep holds its nose and lets them in.
-3+ Fritz Duquesne / Duquesne | Duquesne Spy Ring | Arthur Owens / Snow | Wulf Schmidt / Tate | Elyesa Bazna / Cicero | Hans-Thilo Schmidt / Asché | Ruth Werner / Sonya | Theodore Hall / Ted Hall | David Greenglass / Greenglass | Harry Gold | Morris Cohen | Lona Cohen | George Blake / Blake | Melita Norwood / Norwood | Geoffrey Prime | Michael Bettaney | Ryszard Kukliński / Kuklinski | Adolf Tolkachev / Tolkachev | Vasili Mitrokhin / Mitrokhin | Vitaly Yurchenko | Markus Wolf / Wolf | Günter Guillaume / Guillaume
+3+ Fritz Duquesne / Duquesne | Duquesne Spy Ring | Arthur Owens / Snow | Wulf Schmidt / Tate | Elyesa Bazna / Cicero | Hans-Thilo Schmidt / Asché | Ruth Werner / Sonya | Theodore Hall / Ted Hall | David Greenglass / Greenglass | Harry Gold | Morris Cohen | Lona Cohen | George Blake / Blake | Melita Norwood / Norwood | Geoffrey Prime | Michael Bettaney | Ryszard Kukliński / Kuklinski | Adolf Tolkachev / Tolkachev | Vasili Mitrokhin / Mitrokhin | Vitaly Yurchenko | Markus Wolf / Wolf / Man Without a Face | Günter Guillaume / Guillaume
 3+ Vladimir Petrov / Petrov / Petrov Affair | Evdokia Petrov | Wally Clayton / Walter Seddon Clayton | Ian Milner | Jim Hill
 3+ Elizabeth Van Lew / Van Lew | Mary Bowser | James Armistead / James Armistead Lafayette | Hercules Mulligan / Mulligan | Agent 355 | Anna Strong | Robert Townsend | Abraham Woodhull
 6 Agent 355 :: A woman of George Washington's Culper Ring, known only by her number. Her name is lost; some believe she died on a prison ship.
 6 Ninja | Shinobi | Mochizuki Chiyome | Hattori Hanzō | Hattori Hanzo :: Japan's medieval shinobi were spies and saboteurs before legend made them assassins. Mochizuki Chiyome is said to have trained women as agents.
 x Spy | Secret agent | Agent | Double agent | Mole | Sleeper | Sleeper agent | Operative | Undercover cop | Assassin | MI5 | MI6 | CIA | KGB | ASIO | ASIS | FBI :: An agency or a kind of spy. Which one?
+# Widened 29 Nov 2026
+3+ Felix Leiter / Leiter | M / Miles Messervy | Q / Major Boothroyd | Miss Moneypenny / Moneypenny | Vesper Lynd | Alec Trevelyan / 006 | Jinx | Anya Amasova / Triple X | Wai Lin | Rosa Klebb | Red Grant
+3+ Pamela Landy | Aaron Cross | Nicky Parsons | Luther Stickell | Benji Dunn | Ilsa Faust | Jackson Lamb | River Cartwright | Bernard Samson | Quiller | Charlie Muffin | Ashenden | Richard Hannay | Bulldog Drummond | Matt Helm | Derek Flint | Harry Pearce | Tom Quinn | Adam Carter | Ros Myers | Callan | John Drake / Danger Man | Number Six / The Prisoner | April Dancer | Kelly Robinson / Alexander Scott | Jim West / Artemus Gordon | Michael Westen | Chuck Bartowski | Sarah Walker | John Casey | Nikita | Annie Walker | Gabriel Allon | Mitch Rapp | Scot Harvath | Court Gentry / The Gray Man | Saul Berenson | Peter Quinn | Doron Kavillio | Tamar Rabinyan
+3+ Agent J / Agent K | Cody Banks / Agent Cody Banks | Perry the Platypus / Agent P | Kim Possible | Danger Mouse | Penfold | Secret Squirrel | Mr and Mrs Smith / John and Jane Smith | Harry Tasker | Lance Sterling | Finn McMissile | Holley Shiftwell | Harry Hart / Galahad | Eggsy | Yelena Belova | Peggy Carter / Agent Carter | Phil Coulson / Coulson | Maria Hill | Clint Barton / Hawkeye | Bucky Barnes / Winter Soldier | Melinda May | Sharon Carter / Agent 13 | Mockingbird / Bobbi Morse | Loid Forger / Twilight | Revolver Ocelot / Ocelot | Liquid Snake | Joanna Dark | Cate Archer | Alex Mason | Russell Adler | Viktor Reznov / Reznov
+3+ Moe Berg | Julia Child | Allen Dulles / Dulles | Wild Bill Donovan / William Donovan | Heinz Felfe | Reinhard Gehlen / Gehlen | Wilhelm Canaris / Canaris / Admiral Canaris | Felix Dzerzhinsky / Dzerzhinsky | Pavel Sudoplatov | Oleg Kalugin | Viktor Suvorov | Dmitri Polyakov | Jack Barsky | Andrei Bezrukov | Elena Vavilova | Maria Butina | Ana Montes / Ana Belén Montes | John Anthony Walker / Walker spy ring | Christopher Boyce / The Falcon and the Snowman | Andrew Daulton Lee | Edward Lee Howard | Harold Nicholson | Earl Pitts | Larry Wu-tai Chin | Katrina Leung | Ronald Pelton | John Vassall | Christine Keeler | Eugene Ivanov / Yevgeny Ivanov | Gordon Lonsdale / Konon Molody | Harry Houghton | Ethel Gee | Maxwell Knight | Stewart Menzies | Mansfield Smith-Cumming / Mansfield Cumming | Vernon Kell | Peter Wright | Roger Hollis | Michael Straight | Leo Long | Oleg Lyalin | Vladimir Kuzichkin | Alexander Poteyev | Sergei Tretyakov | Vladimir Vetrov / Farewell
+3+ Ashraf Marwan | Isser Harel | Rafi Eitan | Peter Malkin | Shula Cohen | Sarah Aaronsohn | T E Lawrence / Lawrence of Arabia | Gertrude Bell | Robert Bruce Lockhart / Bruce Lockhart | Arthur Ransome | Somerset Maugham / W Somerset Maugham | Compton Mackenzie | Paul Dukes | Carl Lody | Franz von Rintelen | Edith Cavell | Louise de Bettignies | Gabrielle Petit | Marthe Richard | Mathilde Carré / Mathilde Carre | Odette Sansom / Odette Hallowes | Yvonne Rudellat | Pearl Witherington | Andrée Borrel / Andree Borrel | Vera Atkins | Lise de Baissac | Eileen Nearne | Jacqueline Nearne | Forest Yeo-Thomas / White Rabbit | Francis Cammaerts | George Starr | Ben Cowburn | Harry Rée / Harry Ree | Peter Churchill | Johnny Jebsen | Roman Czerniawski / Brutus | Nathalie Sergueiew / Lily Sergueiew | Elvira Chaudoir | Ewen Montagu | William Stephenson / Intrepid | Betty Pack / Amy Elizabeth Thorpe | Hede Massing | Elizabeth Bentley | Whittaker Chambers | Alger Hiss | Harry Dexter White | Noel Field | Leopold Trepper | Red Orchestra / Rote Kapelle | Harro Schulze-Boysen | Arvid Harnack | Sándor Radó / Sandor Rado | Rudolf Roessler / Lucy | Hotsumi Ozaki | Yoshiko Kawashima / Kawashima Yoshiko / Eastern Jewel | Zheng Pingru | Shi Pei Pu | Pauline Cushman | Antonia Ford | Allan Pinkerton / Pinkerton | Lafayette Baker | Timothy Webster | John Honeyman | Lydia Darragh | James Rivington
+3+ Kautilya / Chanakya | Joseph Fouché / Fouche | Karl Schulmeister | Chevalier d'Éon / Chevalier d'Eon | Beaumarchais | Giacomo Casanova / Casanova | Aphra Behn | Robert Poley | Anthony Standen | Thomas Phelippes | Alfred Redl / Colonel Redl | Wilhelm Stieber | Ignatius Trebitsch-Lincoln / Trebitsch Lincoln
+3+~ Chelsea Manning | Reality Winner | Julian Assange / Assange :: Leaker or publisher more than spy, though the courts used the spying laws. The deep lets it pass.

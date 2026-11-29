@@ -8,52 +8,76 @@
   {
    "answer": "Auckland",
    "aliases": [
-    "Tāmaki Makaurau"
+    "Tāmaki Makaurau",
+    "Akarana",
+    "Aukland",
+    "Tamaki"
    ],
    "tier": 1
   },
   {
    "answer": "Wellington",
    "aliases": [
-    "Te Whanganui-a-Tara"
+    "Te Whanganui-a-Tara",
+    "Welly",
+    "Pōneke",
+    "Wellie"
    ],
    "tier": 1
   },
   {
    "answer": "Christchurch",
    "aliases": [
-    "Ōtautahi"
+    "Ōtautahi",
+    "Chch"
    ],
    "tier": 1
   },
   {
    "answer": "Queenstown",
+   "aliases": [
+    "Tāhuna",
+    "Queenstown NZ"
+   ],
    "tier": 1
   },
   {
    "answer": "Rotorua",
+   "aliases": [
+    "Rotovegas",
+    "Te Rotorua-nui-a-Kahumatamomoe"
+   ],
    "tier": 2
   },
   {
    "answer": "Dunedin",
    "aliases": [
-    "Ōtepoti"
+    "Ōtepoti",
+    "Dunners",
+    "Mōtū"
    ],
    "tier": 2
   },
   {
    "answer": "Hamilton",
    "aliases": [
-    "Kirikiriroa"
+    "Kirikiriroa",
+    "The Tron"
    ],
    "tier": 2
   },
   {
    "answer": "Napier",
+   "aliases": [
+    "Ahuriri"
+   ],
    "tier": 2
   },
   {
    "answer": "Nelson",
+   "aliases": [
+    "Whakatū"
+   ],
    "tier": 2
   },
   {
@@ -66,33 +90,58 @@
   },
   {
    "answer": "Invercargill",
+   "aliases": [
+    "Waihōpai",
+    "Invers",
+    "Murihiku"
+   ],
    "tier": 2
   },
   {
    "answer": "Palmerston North",
    "aliases": [
-    "Palmy"
+    "Palmy",
+    "Palmerston Nth",
+    "Te Papaioea",
+    "Papaioea"
    ],
    "tier": 2
   },
   {
    "answer": "Hastings",
+   "aliases": [
+    "Heretaunga"
+   ],
    "tier": 2
   },
   {
    "answer": "New Plymouth",
+   "aliases": [
+    "Ngāmotu"
+   ],
    "tier": 2
   },
   {
    "answer": "Taupō",
+   "aliases": [
+    "Taupo-nui-a-Tia"
+   ],
    "tier": 2
   },
   {
    "answer": "Gisborne",
+   "aliases": [
+    "Tūranga",
+    "Tūranganui-a-Kiwa",
+    "Gizzy"
+   ],
    "tier": 2
   },
   {
    "answer": "Whangārei",
+   "aliases": [
+    "Whangarei Heads"
+   ],
    "tier": 2
   },
   {
@@ -101,10 +150,16 @@
   },
   {
    "answer": "Blenheim",
+   "aliases": [
+    "Waiharakeke"
+   ],
    "tier": 2
   },
   {
    "answer": "Timaru",
+   "aliases": [
+    "Te Tihi-o-Maru"
+   ],
    "tier": 2
   },
   {
@@ -116,10 +171,16 @@
   },
   {
    "answer": "Picton",
+   "aliases": [
+    "Waitohi"
+   ],
    "tier": 3
   },
   {
    "answer": "Greymouth",
+   "aliases": [
+    "Māwhera"
+   ],
    "tier": 3
   },
   {
@@ -132,6 +193,9 @@
   },
   {
    "answer": "Oamaru",
+   "aliases": [
+    "Te Oha-a-Maru"
+   ],
    "tier": 3
   },
   {
@@ -150,7 +214,8 @@
    "answer": "Lower Hutt",
    "aliases": [
     "Hutt",
-    "Upper Hutt"
+    "Upper Hutt",
+    "Te Awakairangi"
    ],
    "tier": 3
   },
@@ -161,7 +226,9 @@
   {
    "answer": "Paraparaumu",
    "aliases": [
-    "Kapiti"
+    "Kapiti",
+    "Paraparaumu Beach",
+    "Raumati"
    ],
    "tier": 3
   },
@@ -192,7 +259,8 @@
   {
    "answer": "Franz Josef",
    "aliases": [
-    "Waiau"
+    "Waiau",
+    "Franz Josef Glacier"
    ],
    "tier": 3
   },
@@ -203,7 +271,8 @@
   {
    "answer": "Milford Sound",
    "aliases": [
-    "Piopiotahi"
+    "Piopiotahi",
+    "Milford"
    ],
    "tier": 3
   },
@@ -214,12 +283,16 @@
   {
    "answer": "Russell",
    "aliases": [
-    "Kororāreka"
+    "Kororāreka",
+    "Okiato"
    ],
    "tier": 3
   },
   {
    "answer": "Kerikeri",
+   "aliases": [
+    "Kerikeri Mission"
+   ],
    "tier": 3
   },
   {
@@ -300,14 +373,17 @@
   {
    "answer": "Tekapo",
    "aliases": [
-    "Lake Tekapo"
+    "Lake Tekapo",
+    "Takapō"
    ],
    "tier": 3
   },
   {
    "answer": "Mount Cook Village",
    "aliases": [
-    "Aoraki"
+    "Aoraki",
+    "Mount Cook",
+    "Aoraki Mount Cook village"
    ],
    "tier": 3
   },
@@ -358,7 +434,9 @@
   {
    "answer": "Mount Maunganui",
    "aliases": [
-    "The Mount"
+    "The Mount",
+    "Mt Maunganui",
+    "Mauao"
    ],
    "tier": 3
   },
@@ -429,7 +507,8 @@
   {
    "answer": "Oban",
    "aliases": [
-    "Stewart Island"
+    "Stewart Island",
+    "Rakiura"
    ],
    "tier": 3
   },
@@ -484,6 +563,903 @@
    ],
    "tier": 6,
    "lore": "A hill in Hawke's Bay with the world's longest place name, 85 letters, telling of Tamatea playing his flute to his loved one."
+  },
+  {
+   "answer": "Te Aroha",
+   "tier": 2
+  },
+  {
+   "answer": "Morrinsville",
+   "tier": 2
+  },
+  {
+   "answer": "Putāruru",
+   "tier": 2
+  },
+  {
+   "answer": "Tīrau",
+   "tier": 2
+  },
+  {
+   "answer": "Taumarunui",
+   "tier": 2
+  },
+  {
+   "answer": "Tūrangi",
+   "tier": 2
+  },
+  {
+   "answer": "National Park",
+   "tier": 2,
+   "aliases": [
+    "National Park Village"
+   ]
+  },
+  {
+   "answer": "Raetihi",
+   "tier": 2
+  },
+  {
+   "answer": "Waiouru",
+   "tier": 2
+  },
+  {
+   "answer": "Hunterville",
+   "tier": 2
+  },
+  {
+   "answer": "Mangaweka",
+   "tier": 2
+  },
+  {
+   "answer": "Waipukurau",
+   "tier": 2
+  },
+  {
+   "answer": "Waipawa",
+   "tier": 2
+  },
+  {
+   "answer": "Havelock North",
+   "tier": 2
+  },
+  {
+   "answer": "Clive",
+   "tier": 2
+  },
+  {
+   "answer": "Taradale",
+   "tier": 2
+  },
+  {
+   "answer": "Tolaga Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Tokomaru Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Te Araroa",
+   "tier": 2
+  },
+  {
+   "answer": "Hicks Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Te Kaha",
+   "tier": 2
+  },
+  {
+   "answer": "Kawerau",
+   "tier": 2
+  },
+  {
+   "answer": "Edgecumbe",
+   "tier": 2
+  },
+  {
+   "answer": "Matatā",
+   "tier": 2
+  },
+  {
+   "answer": "Te Teko",
+   "tier": 2
+  },
+  {
+   "answer": "Ngongotahā",
+   "tier": 2
+  },
+  {
+   "answer": "Reporoa",
+   "tier": 2
+  },
+  {
+   "answer": "Ōmokoroa",
+   "tier": 2
+  },
+  {
+   "answer": "Waihī Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Whangamatā",
+   "tier": 2
+  },
+  {
+   "answer": "Tairua",
+   "tier": 2
+  },
+  {
+   "answer": "Pauanui",
+   "tier": 2
+  },
+  {
+   "answer": "Hahei",
+   "tier": 2
+  },
+  {
+   "answer": "Kūaotunu",
+   "tier": 2
+  },
+  {
+   "answer": "Ngatea",
+   "tier": 2
+  },
+  {
+   "answer": "Kaiaua",
+   "tier": 2
+  },
+  {
+   "answer": "Pōkeno",
+   "tier": 2
+  },
+  {
+   "answer": "Tuakau",
+   "tier": 2
+  },
+  {
+   "answer": "Waiuku",
+   "tier": 2
+  },
+  {
+   "answer": "Papakura",
+   "tier": 2
+  },
+  {
+   "answer": "Manurewa",
+   "tier": 2
+  },
+  {
+   "answer": "Ōtāhuhu",
+   "tier": 2
+  },
+  {
+   "answer": "Onehunga",
+   "tier": 2
+  },
+  {
+   "answer": "Ōrewa",
+   "tier": 2
+  },
+  {
+   "answer": "Whangaparāoa",
+   "tier": 2
+  },
+  {
+   "answer": "Silverdale",
+   "tier": 2
+  },
+  {
+   "answer": "Helensville",
+   "tier": 2
+  },
+  {
+   "answer": "Kumeū",
+   "tier": 2
+  },
+  {
+   "answer": "Huapai",
+   "tier": 2
+  },
+  {
+   "answer": "Wellsford",
+   "tier": 2
+  },
+  {
+   "answer": "Mangawhai",
+   "tier": 2
+  },
+  {
+   "answer": "Waipu",
+   "tier": 2
+  },
+  {
+   "answer": "Ruakākā",
+   "tier": 2
+  },
+  {
+   "answer": "Kaiwaka",
+   "tier": 2
+  },
+  {
+   "answer": "Maungaturoto",
+   "tier": 2
+  },
+  {
+   "answer": "Paparoa",
+   "tier": 2
+  },
+  {
+   "answer": "Ruawai",
+   "tier": 2
+  },
+  {
+   "answer": "Kaikohe",
+   "tier": 2
+  },
+  {
+   "answer": "Moerewa",
+   "tier": 2
+  },
+  {
+   "answer": "Ōkaihau",
+   "tier": 2
+  },
+  {
+   "answer": "Kaeo",
+   "tier": 2
+  },
+  {
+   "answer": "Whangaroa",
+   "tier": 2
+  },
+  {
+   "answer": "Mangonui",
+   "tier": 2
+  },
+  {
+   "answer": "Coopers Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Taipa",
+   "tier": 2
+  },
+  {
+   "answer": "Ahipara",
+   "tier": 2
+  },
+  {
+   "answer": "Awanui",
+   "tier": 2
+  },
+  {
+   "answer": "Houhora",
+   "tier": 2
+  },
+  {
+   "answer": "Pukenui",
+   "tier": 2
+  },
+  {
+   "answer": "Te Kao",
+   "tier": 2
+  },
+  {
+   "answer": "Ōpononi",
+   "tier": 2
+  },
+  {
+   "answer": "Ōmāpere",
+   "tier": 2
+  },
+  {
+   "answer": "Rawene",
+   "tier": 2
+  },
+  {
+   "answer": "Kohukohu",
+   "tier": 2
+  },
+  {
+   "answer": "Waimate North",
+   "tier": 2
+  },
+  {
+   "answer": "Ngāruawāhia",
+   "tier": 2
+  },
+  {
+   "answer": "Te Kauwhata",
+   "tier": 2
+  },
+  {
+   "answer": "Taupiri",
+   "tier": 2
+  },
+  {
+   "answer": "Whatawhata",
+   "tier": 2
+  },
+  {
+   "answer": "Ngāhinapouri",
+   "tier": 2
+  },
+  {
+   "answer": "Pirongia",
+   "tier": 2
+  },
+  {
+   "answer": "Kāwhia",
+   "tier": 2
+  },
+  {
+   "answer": "Aotea",
+   "tier": 2
+  },
+  {
+   "answer": "Piopio",
+   "tier": 2
+  },
+  {
+   "answer": "Mōkau",
+   "tier": 2
+  },
+  {
+   "answer": "Waitara",
+   "tier": 2
+  },
+  {
+   "answer": "Inglewood",
+   "tier": 2
+  },
+  {
+   "answer": "Ōpunake",
+   "tier": 2
+  },
+  {
+   "answer": "Ōkato",
+   "tier": 2
+  },
+  {
+   "answer": "Eltham",
+   "tier": 2
+  },
+  {
+   "answer": "Pātea",
+   "tier": 2
+  },
+  {
+   "answer": "Waverley",
+   "tier": 2
+  },
+  {
+   "answer": "Manaia",
+   "tier": 2
+  },
+  {
+   "answer": "Kaponga",
+   "tier": 2
+  },
+  {
+   "answer": "Castlecliff",
+   "tier": 2
+  },
+  {
+   "answer": "Sanson",
+   "tier": 2
+  },
+  {
+   "answer": "Ōhau",
+   "tier": 2
+  },
+  {
+   "answer": "Shannon",
+   "tier": 2
+  },
+  {
+   "answer": "Tokomaru",
+   "tier": 2
+  },
+  {
+   "answer": "Ashhurst",
+   "tier": 2
+  },
+  {
+   "answer": "Pahiatua",
+   "tier": 2
+  },
+  {
+   "answer": "Woodville",
+   "tier": 2
+  },
+  {
+   "answer": "Eketāhuna",
+   "tier": 2
+  },
+  {
+   "answer": "Carterton",
+   "tier": 2
+  },
+  {
+   "answer": "Greytown",
+   "tier": 2
+  },
+  {
+   "answer": "Castlepoint",
+   "tier": 2
+  },
+  {
+   "answer": "Riversdale",
+   "tier": 2
+  },
+  {
+   "answer": "Ngawi",
+   "tier": 2
+  },
+  {
+   "answer": "Petone",
+   "tier": 2
+  },
+  {
+   "answer": "Eastbourne",
+   "tier": 2
+  },
+  {
+   "answer": "Wainuiomata",
+   "tier": 2
+  },
+  {
+   "answer": "Stokes Valley",
+   "tier": 2
+  },
+  {
+   "answer": "Tawa",
+   "tier": 2
+  },
+  {
+   "answer": "Johnsonville",
+   "tier": 2
+  },
+  {
+   "answer": "Karori",
+   "tier": 2
+  },
+  {
+   "answer": "Island Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Miramar",
+   "tier": 2
+  },
+  {
+   "answer": "Plimmerton",
+   "tier": 2
+  },
+  {
+   "answer": "Pukerua Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Paekākāriki",
+   "tier": 2
+  },
+  {
+   "answer": "Te Horo",
+   "tier": 2
+  },
+  {
+   "answer": "Foxton Beach",
+   "tier": 2
+  },
+  {
+   "answer": "Himatangi",
+   "tier": 2
+  },
+  {
+   "answer": "Havelock",
+   "tier": 2
+  },
+  {
+   "answer": "Renwick",
+   "tier": 2
+  },
+  {
+   "answer": "Seddon",
+   "tier": 2
+  },
+  {
+   "answer": "Ward",
+   "tier": 2
+  },
+  {
+   "answer": "Murchison",
+   "tier": 2
+  },
+  {
+   "answer": "Mapua",
+   "tier": 2
+  },
+  {
+   "answer": "Richmond",
+   "tier": 2
+  },
+  {
+   "answer": "Brightwater",
+   "tier": 2
+  },
+  {
+   "answer": "Wakefield",
+   "tier": 2
+  },
+  {
+   "answer": "Tapawera",
+   "tier": 2
+  },
+  {
+   "answer": "St Arnaud",
+   "tier": 2
+  },
+  {
+   "answer": "Collingwood",
+   "tier": 2
+  },
+  {
+   "answer": "Pōhara",
+   "tier": 2
+  },
+  {
+   "answer": "Kaiteriteri",
+   "tier": 2
+  },
+  {
+   "answer": "Marahau",
+   "tier": 2
+  },
+  {
+   "answer": "Karamea",
+   "tier": 2
+  },
+  {
+   "answer": "Charleston",
+   "tier": 2
+  },
+  {
+   "answer": "Punakaiki",
+   "tier": 2
+  },
+  {
+   "answer": "Runanga",
+   "tier": 2
+  },
+  {
+   "answer": "Blackball",
+   "tier": 2
+  },
+  {
+   "answer": "Moana",
+   "tier": 2
+  },
+  {
+   "answer": "Harihari",
+   "tier": 2
+  },
+  {
+   "answer": "Whataroa",
+   "tier": 2
+  },
+  {
+   "answer": "Okarito",
+   "tier": 2
+  },
+  {
+   "answer": "Kaniere",
+   "tier": 2
+  },
+  {
+   "answer": "Arthur's Pass",
+   "tier": 2
+  },
+  {
+   "answer": "Springfield",
+   "tier": 2
+  },
+  {
+   "answer": "Darfield",
+   "tier": 2
+  },
+  {
+   "answer": "Sheffield",
+   "tier": 2
+  },
+  {
+   "answer": "Oxford",
+   "tier": 2
+  },
+  {
+   "answer": "Amberley",
+   "tier": 2
+  },
+  {
+   "answer": "Cheviot",
+   "tier": 2
+  },
+  {
+   "answer": "Culverden",
+   "tier": 2
+  },
+  {
+   "answer": "Waikari",
+   "tier": 2
+  },
+  {
+   "answer": "Woodend",
+   "tier": 2
+  },
+  {
+   "answer": "Pegasus",
+   "tier": 2
+  },
+  {
+   "answer": "Rolleston",
+   "tier": 2
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 2
+  },
+  {
+   "answer": "Leeston",
+   "tier": 2
+  },
+  {
+   "answer": "Southbridge",
+   "tier": 2
+  },
+  {
+   "answer": "Prebbleton",
+   "tier": 2
+  },
+  {
+   "answer": "Halswell",
+   "tier": 2
+  },
+  {
+   "answer": "Sumner",
+   "tier": 2
+  },
+  {
+   "answer": "New Brighton",
+   "tier": 2
+  },
+  {
+   "answer": "Diamond Harbour",
+   "tier": 2
+  },
+  {
+   "answer": "Little River",
+   "tier": 2
+  },
+  {
+   "answer": "Geraldine",
+   "tier": 2
+  },
+  {
+   "answer": "Temuka",
+   "tier": 2
+  },
+  {
+   "answer": "Pleasant Point",
+   "tier": 2
+  },
+  {
+   "answer": "Fairlie",
+   "tier": 2
+  },
+  {
+   "answer": "Waimate",
+   "tier": 2
+  },
+  {
+   "answer": "Kurow",
+   "tier": 2
+  },
+  {
+   "answer": "Ōmarama",
+   "tier": 2
+  },
+  {
+   "answer": "Ōtematata",
+   "tier": 2
+  },
+  {
+   "answer": "Naseby",
+   "tier": 2
+  },
+  {
+   "answer": "Ranfurly",
+   "tier": 2
+  },
+  {
+   "answer": "Middlemarch",
+   "tier": 2
+  },
+  {
+   "answer": "Palmerston",
+   "tier": 2
+  },
+  {
+   "answer": "Waikouaiti",
+   "tier": 2
+  },
+  {
+   "answer": "Karitane",
+   "tier": 2
+  },
+  {
+   "answer": "Port Chalmers",
+   "tier": 2
+  },
+  {
+   "answer": "Portobello",
+   "tier": 2
+  },
+  {
+   "answer": "Brighton",
+   "tier": 2
+  },
+  {
+   "answer": "Milton",
+   "tier": 2
+  },
+  {
+   "answer": "Lawrence",
+   "tier": 2
+  },
+  {
+   "answer": "Roxburgh",
+   "tier": 2
+  },
+  {
+   "answer": "Clyde",
+   "tier": 2
+  },
+  {
+   "answer": "Ophir",
+   "tier": 2
+  },
+  {
+   "answer": "Bannockburn",
+   "tier": 2
+  },
+  {
+   "answer": "Glenorchy",
+   "tier": 2
+  },
+  {
+   "answer": "Kingston",
+   "tier": 2
+  },
+  {
+   "answer": "Frankton",
+   "tier": 2
+  },
+  {
+   "answer": "Lake Hāwea",
+   "tier": 2,
+   "aliases": [
+    "Hawea"
+   ]
+  },
+  {
+   "answer": "Luggate",
+   "tier": 2
+  },
+  {
+   "answer": "Makarora",
+   "tier": 2
+  },
+  {
+   "answer": "Owaka",
+   "tier": 2
+  },
+  {
+   "answer": "Kaka Point",
+   "tier": 2
+  },
+  {
+   "answer": "Papatowai",
+   "tier": 2
+  },
+  {
+   "answer": "Tuatapere",
+   "tier": 2
+  },
+  {
+   "answer": "Riverton",
+   "tier": 2,
+   "aliases": [
+    "Aparima"
+   ]
+  },
+  {
+   "answer": "Ōtautau",
+   "tier": 2
+  },
+  {
+   "answer": "Winton",
+   "tier": 2
+  },
+  {
+   "answer": "Lumsden",
+   "tier": 2
+  },
+  {
+   "answer": "Mossburn",
+   "tier": 2
+  },
+  {
+   "answer": "Manapouri",
+   "tier": 2
+  },
+  {
+   "answer": "Mataura",
+   "tier": 2
+  },
+  {
+   "answer": "Wyndham",
+   "tier": 2
+  },
+  {
+   "answer": "Edendale",
+   "tier": 2
+  },
+  {
+   "answer": "Tokanui",
+   "tier": 2
+  },
+  {
+   "answer": "Waikaia",
+   "tier": 2
+  },
+  {
+   "answer": "Halfmoon Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Ōwhango",
+   "tier": 2
+  },
+  {
+   "answer": "Whakapapa Village",
+   "tier": 2
+  },
+  {
+   "answer": "Ōtāne",
+   "tier": 2
+  },
+  {
+   "answer": "Takapau",
+   "tier": 2
+  },
+  {
+   "answer": "Norsewood",
+   "tier": 2
+  },
+  {
+   "answer": "Ormondville",
+   "tier": 2
+  },
+  {
+   "answer": "Pōrangahau",
+   "tier": 2
+  },
+  {
+   "answer": "Herbertville",
+   "tier": 2
   }
  ],
  "traps": [

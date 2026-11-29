@@ -8,19 +8,29 @@
   {
    "answer": "Cheat",
    "aliases": [
-    "Cheater"
+    "Cheater",
+    "Dirty cheat"
    ],
    "tier": 1
   },
   {
    "answer": "Liar",
+   "aliases": [
+    "Pathological liar",
+    "Compulsive liar",
+    "Habitual liar",
+    "Lier",
+    "Lyer"
+   ],
    "tier": 1
   },
   {
    "answer": "Con artist",
    "aliases": [
     "Con man",
-    "Con woman"
+    "Con woman",
+    "Con men",
+    "Con merchant"
    ],
    "tier": 1
   },
@@ -34,7 +44,8 @@
   {
    "answer": "Scammer",
    "aliases": [
-    "Scam artist"
+    "Scam artist",
+    "Scam merchant"
    ],
    "tier": 1
   },
@@ -56,10 +67,16 @@
   },
   {
    "answer": "Charlatan",
+   "aliases": [
+    "Charleton"
+   ],
    "tier": 2
   },
   {
    "answer": "Shyster",
+   "aliases": [
+    "Shister"
+   ],
    "tier": 2
   },
   {
@@ -87,12 +104,17 @@
   },
   {
    "answer": "Quack",
+   "aliases": [
+    "Quack doctor",
+    "Quacksalver"
+   ],
    "tier": 2
   },
   {
    "answer": "Impostor",
    "aliases": [
-    "Imposter"
+    "Imposter",
+    "Impersonator"
    ],
    "tier": 2
   },
@@ -119,14 +141,18 @@
   {
    "answer": "Cad",
    "aliases": [
-    "Bounder"
+    "Bounder",
+    "Cads"
    ],
    "tier": 2
   },
   {
    "answer": "Rat",
    "aliases": [
-    "Dirty rat"
+    "Dirty rat",
+    "Rats",
+    "Rat fink",
+    "Fink"
    ],
    "tier": 2
   },
@@ -237,7 +263,9 @@
   {
    "answer": "Confidence trickster",
    "aliases": [
-    "Confidence man"
+    "Confidence man",
+    "Confidence artist",
+    "Confidence woman"
    ],
    "tier": 3
   },
@@ -337,7 +365,8 @@
    "answer": "Bullshitter",
    "aliases": [
     "BS artist",
-    "Bull artist"
+    "Bull artist",
+    "Bullshit artist"
    ],
    "tier": 3
   },
@@ -455,6 +484,345 @@
    "answer": "Mountebank",
    "tier": 6,
    "lore": "From the Italian for one who climbs on a bench: a quack who sold fake cures from a platform in the market square, often with jugglers to draw a crowd."
+  },
+  {
+   "answer": "Bilker",
+   "tier": 3
+  },
+  {
+   "answer": "Welsher",
+   "tier": 3,
+   "aliases": [
+    "Welcher"
+   ]
+  },
+  {
+   "answer": "Deadbeat",
+   "tier": 3
+  },
+  {
+   "answer": "Chiseller",
+   "tier": 3,
+   "aliases": [
+    "Chiseler"
+   ]
+  },
+  {
+   "answer": "Diddler",
+   "tier": 3
+  },
+  {
+   "answer": "Fiddler",
+   "tier": 3
+  },
+  {
+   "answer": "Twister",
+   "tier": 3
+  },
+  {
+   "answer": "Double-dealer",
+   "tier": 3
+  },
+  {
+   "answer": "Two-face",
+   "tier": 3,
+   "aliases": [
+    "Two-faced"
+   ]
+  },
+  {
+   "answer": "Snake oil merchant",
+   "tier": 3
+  },
+  {
+   "answer": "Pettifogger",
+   "tier": 3
+  },
+  {
+   "answer": "Ambulance chaser",
+   "tier": 3
+  },
+  {
+   "answer": "Grafter",
+   "tier": 3
+  },
+  {
+   "answer": "Shill",
+   "tier": 3
+  },
+  {
+   "answer": "Sharpie",
+   "tier": 3
+  },
+  {
+   "answer": "Card cheat",
+   "tier": 3
+  },
+  {
+   "answer": "Card mechanic",
+   "tier": 3
+  },
+  {
+   "answer": "Ringer",
+   "tier": 3
+  },
+  {
+   "answer": "Ring-in",
+   "tier": 3
+  },
+  {
+   "answer": "Sandbagger",
+   "tier": 3
+  },
+  {
+   "answer": "Short-changer",
+   "tier": 3
+  },
+  {
+   "answer": "Bunco steerer",
+   "tier": 3
+  },
+  {
+   "answer": "Roper",
+   "tier": 3
+  },
+  {
+   "answer": "Three-card monte dealer",
+   "tier": 3,
+   "aliases": [
+    "Three card trick man"
+   ]
+  },
+  {
+   "answer": "Thimblerigger",
+   "tier": 3
+  },
+  {
+   "answer": "Shell game operator",
+   "tier": 3
+  },
+  {
+   "answer": "Fabulist",
+   "tier": 3
+  },
+  {
+   "answer": "Fabricator",
+   "tier": 3
+  },
+  {
+   "answer": "Falsifier",
+   "tier": 3
+  },
+  {
+   "answer": "Equivocator",
+   "tier": 3
+  },
+  {
+   "answer": "Mythomaniac",
+   "tier": 3
+  },
+  {
+   "answer": "Deceiver",
+   "tier": 3
+  },
+  {
+   "answer": "Dissimulator",
+   "tier": 3
+  },
+  {
+   "answer": "Sophist",
+   "tier": 3
+  },
+  {
+   "answer": "Spin doctor",
+   "tier": 3
+  },
+  {
+   "answer": "Smooth talker",
+   "tier": 3,
+   "aliases": [
+    "Smooth operator"
+   ]
+  },
+  {
+   "answer": "Silver tongue",
+   "tier": 3,
+   "aliases": [
+    "Silver-tongued devil"
+   ]
+  },
+  {
+   "answer": "Sweet talker",
+   "tier": 3
+  },
+  {
+   "answer": "Gaslighter",
+   "tier": 3
+  },
+  {
+   "answer": "Manipulator",
+   "tier": 3
+  },
+  {
+   "answer": "Schemer",
+   "tier": 3
+  },
+  {
+   "answer": "Conniver",
+   "tier": 3
+  },
+  {
+   "answer": "Carpetbagger",
+   "tier": 3
+  },
+  {
+   "answer": "Profiteer",
+   "tier": 3
+  },
+  {
+   "answer": "Shakedown artist",
+   "tier": 3
+  },
+  {
+   "answer": "Freeloader",
+   "tier": 3
+  },
+  {
+   "answer": "Sponger",
+   "tier": 3
+  },
+  {
+   "answer": "Ratbag",
+   "tier": 3
+  },
+  {
+   "answer": "Urger",
+   "tier": 3
+  },
+  {
+   "answer": "Spruiker",
+   "tier": 3
+  },
+  {
+   "answer": "Two-bob crook",
+   "tier": 3
+  },
+  {
+   "answer": "Tea leaf",
+   "tier": 3
+  },
+  {
+   "answer": "Grub",
+   "tier": 3
+  },
+  {
+   "answer": "Rotter",
+   "tier": 3
+  },
+  {
+   "answer": "Blighter",
+   "tier": 3
+  },
+  {
+   "answer": "Heel",
+   "tier": 3
+  },
+  {
+   "answer": "Louse",
+   "tier": 3
+  },
+  {
+   "answer": "Skunk",
+   "tier": 3
+  },
+  {
+   "answer": "Toad",
+   "tier": 3
+  },
+  {
+   "answer": "Slimeball",
+   "tier": 3
+  },
+  {
+   "answer": "Sleazebag",
+   "tier": 3
+  },
+  {
+   "answer": "Scumbag",
+   "tier": 3
+  },
+  {
+   "answer": "Lowlife",
+   "tier": 3
+  },
+  {
+   "answer": "Dirtbag",
+   "tier": 3
+  },
+  {
+   "answer": "Varlet",
+   "tier": 3
+  },
+  {
+   "answer": "Blackguard",
+   "tier": 3
+  },
+  {
+   "answer": "Rapscallion",
+   "tier": 3
+  },
+  {
+   "answer": "Scallywag",
+   "tier": 3,
+   "aliases": [
+    "Scalawag"
+   ]
+  },
+  {
+   "answer": "Ne'er-do-well",
+   "tier": 3
+  },
+  {
+   "answer": "Miscreant",
+   "tier": 3
+  },
+  {
+   "answer": "Reprobate",
+   "tier": 3
+  },
+  {
+   "answer": "Cur",
+   "tier": 3
+  },
+  {
+   "answer": "Caitiff",
+   "tier": 3
+  },
+  {
+   "answer": "Rogue trader",
+   "tier": 3
+  },
+  {
+   "answer": "Pyramid schemer",
+   "tier": 3
+  },
+  {
+   "answer": "Bluffer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not always a cheat, but the deep has been stung by more than one. It lets the word pass."
+    }
+   ]
+  },
+  {
+   "answer": "Used car salesman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not always a cheat, but the deep has been stung by more than one. It lets the word pass."
+    }
+   ]
   }
  ],
  "traps": [

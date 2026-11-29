@@ -5,42 +5,42 @@ flavor: Mud to the knee, wire to the horizon, and the sea full of iron. The deep
 rules: Any battle, campaign or siege of 1914 to 1918, on land, at sea or in the air, by its usual name.
 ---
 1+ Gallipoli / Gallipoli campaign | Dardanelles / Dardanelles campaign | Anzac Cove / ANZAC Cove | Gallipolli | Galipoli | Çanakkale | Canakkale
-1 Somme | Battle of the Somme | The Somme | First Day on the Somme
-1 Verdun | Battle of Verdun
+1 Somme | Battle of the Somme | The Somme | First Day on the Somme | Somme offensive | Battle of Somme
+1 Verdun | Battle of Verdun | Siege of Verdun | Battle for Verdun
 1+ Passchendaele | Third Ypres / Third Battle of Ypres | Passchendale | Paschendale | Passchendaele Ridge
-1 Ypres | Battle of Ypres | Wipers | First Ypres | Second Ypres | Ieper
-1 Marne | Battle of the Marne | First Marne | Second Marne | Miracle of the Marne
-1 Jutland | Battle of Jutland | Skagerrak
+1 Ypres | Battle of Ypres | Wipers | First Ypres | Second Ypres | Ieper | Ypres Salient | The Salient
+1 Marne | Battle of the Marne | First Marne | Second Marne | Miracle of the Marne | Second Battle of the Marne | Marne taxis
+1 Jutland | Battle of Jutland | Skagerrak | Skagerrakschlacht
 2 Fromelles | Battle of Fromelles
-2 Pozières | Pozieres | Battle of Pozières | Mouquet Farm
-2 Villers-Bretonneux | Villers Bretonneux | Villers-Bret
-2 Beersheba | Battle of Beersheba | Charge at Beersheba | Light Horse charge
+2 Pozières | Pozieres | Battle of Pozières | Mouquet Farm | Pozières Ridge | Pozieres Heights
+2 Villers-Bretonneux | Villers Bretonneux | Villers-Bret | Battle of Villers-Bretonneux | Villers
+2 Beersheba | Battle of Beersheba | Charge at Beersheba | Light Horse charge | Beersheeba | Battle of Beersheeba | Charge of the Light Horse
 2 The Nek | Nek | Battle of the Nek
 2 Lone Pine | Battle of Lone Pine
 2 Hamel | Battle of Hamel
 2 Amiens | Battle of Amiens | Black Day of the German Army
 2 Mont St Quentin | Mont Saint-Quentin | Peronne | Péronne
 2 Hindenburg Line | Battle of the Hindenburg Line | St Quentin Canal | Hundred Days | Hundred Days Offensive
-2 Messines | Battle of Messines | Messines Ridge
+2 Messines | Battle of Messines | Messines Ridge | Mesen
 2 Bullecourt | Battle of Bullecourt
 2 Polygon Wood | Menin Road | Broodseinde
 2 Vimy Ridge | Vimy | Battle of Vimy Ridge
 2 Arras | Battle of Arras
 2 Cambrai | Battle of Cambrai
 2 Loos | Battle of Loos
-2 Mons | Battle of Mons | Angels of Mons
+2 Mons | Battle of Mons | Angels of Mons | Retreat from Mons
 2 Tannenberg | Battle of Tannenberg
 2 Masurian Lakes | Battles of the Masurian Lakes
-2 Brusilov Offensive | Brusilov | Kerensky Offensive
+2 Brusilov Offensive | Brusilov | Kerensky Offensive | June Advance
 3+ Caporetto / Battle of Caporetto | Kobarid | Isonzo / Battles of the Isonzo | Vittorio Veneto | Piave
 3+ Kut / Siege of Kut / Kut al-Amara | Mesopotamia / Mesopotamian campaign | Baghdad
 3+ Sinai and Palestine / Sinai / Palestine campaign | Romani / Battle of Romani | Gaza / Battles of Gaza | Megiddo / Battle of Megiddo | Damascus | Jerusalem
 2 Arab Revolt | Aqaba | Battle of Aqaba
 2~ Lawrence of Arabia | T E Lawrence | TE Lawrence :: A man, not a battle, but the deep knows what you mean.
 2 Coronel | Battle of Coronel | Falklands | Battle of the Falkland Islands
-2 Emden | SMS Emden | Sydney-Emden | Battle of Cocos | Cocos Islands
-2 Heligoland Bight | Battle of Heligoland Bight | Dogger Bank | Battle of Dogger Bank
-2 Lusitania | Sinking of the Lusitania | U-boat campaign | Unrestricted submarine warfare | Battle of the Atlantic WWI
+2 Emden | SMS Emden | Sydney-Emden | Battle of Cocos | Cocos Islands | HMAS Sydney and Emden | Sydney versus Emden
+2 Heligoland Bight | Battle of Heligoland Bight | Dogger Bank | Battle of Dogger Bank | Heligoland
+2 Lusitania | Sinking of the Lusitania | U-boat campaign | Unrestricted submarine warfare | Battle of the Atlantic WWI | RMS Lusitania
 2 Zeebrugge Raid | Zeebrugge | Scapa Flow | Scuttling at Scapa Flow
 2 Bloody April
 2~ Red Baron | Manfred von Richthofen | Richthofen :: A pilot, not a battle, though he fought in a great many. The deep lets him in.
@@ -50,7 +50,7 @@ rules: Any battle, campaign or siege of 1914 to 1918, on land, at sea or in the 
 3+ Spring Offensive | Kaiserschlacht | Ludendorff Offensive | Operation Michael | Lys | Georgette | Dernancourt | Hébuterne | Hebuterne | Second Somme
 3+ Belleau Wood | Château-Thierry / Chateau-Thierry | Saint-Mihiel / St Mihiel | Meuse-Argonne / Argonne | Lost Battalion | Sergeant York
 3+ Liège | Liege | Antwerp / Siege of Antwerp | Namur | Battle of the Frontiers / Frontiers | Lorraine | Ardennes | Charleroi | Le Cateau | Race to the Sea | Yser
-3+ Gorlice-Tarnów / Gorlice | Przemyśl / Przemysl | Lemberg | Galicia | Lodz | Łódź | Limanowa | Lake Naroch
+3+ Gorlice-Tarnów / Gorlice | Przemyśl / Przemysl | Lemberg / Lwów / Lviv / Lvov | Galicia | Lodz | Łódź | Limanowa | Lake Naroch
 3+ Salonika / Salonika front / Macedonian front | Doiran | Dobro Pole | Monastir
 3+ Serbia | Cer | Kolubara | Serbian campaign | Great Retreat | Albanian Golgotha
 2 Romania | Romanian campaign | Mărășești | Marasesti | Turtucaia
@@ -60,10 +60,22 @@ rules: Any battle, campaign or siege of 1914 to 1918, on land, at sea or in the 
 3+ German New Guinea | Bita Paka | Rabaul | AN&MEF | Toma | Samoa / Occupation of German Samoa
 2+ Suvla / Suvla Bay | Krithia | Helles / Cape Helles | Sari Bair / Chunuk Bair | Hill 60 Gallipoli | Quinn's Post | Landing at Anzac | Hill 971
 2+~ Western Front | Eastern Front | Italian Front | Home front | Trench warfare / Trenches | No man's land :: A front rather than one battle, but the deep accepts it.
-3+ Lagarde | Mulhouse / Mülhausen | Morhange | Sarrebourg | Rossignol | Virton | Neufchâteau | Halen / Battle of the Silver Helmets | Gumbinnen | Stallupönen | Kraśnik | Komarów | Rawa Ruska | Gnila Lipa | Vistula River | Bolimów | Humin | Carpathian winter war | Zborov / Zborów | Tarnopol | Riga | Operation Albion
+3+ Lagarde | Mulhouse / Mülhausen | Morhange | Sarrebourg | Rossignol | Virton | Neufchâteau | Halen / Battle of the Silver Helmets | Gumbinnen | Stallupönen | Kraśnik | Komarów | Rawa Ruska | Gnila Lipa | Vistula River | Bolimów | Humin | Carpathian winter war | Zborov / Zborów | Tarnopol | Riga / Battle of Riga | Operation Albion / Moon Sound
 3+ Cuxhaven Raid | Tondern raid | Raid on Scarborough / Scarborough raid | Hartlepool | Yarmouth | Lowestoft | Otranto Straits | Durazzo | Imbros | Rufiji Delta / Königsberg | Mahiwa | Salaita Hill | Longido | Jasin
 3+ Shaiba | Ctesiphon | Hanna | Dujaila | Sannaiyat | Khan Baghdadi | Sharqat | Ramadi | Tikrit | Magdhaba | Rafa | Huj | Mughar Ridge | Tell Asur | Es Salt | Amman | Abu Tellul | Nazareth | Tafilah / Tafileh | Ma'an | Wejh | Medina / Siege of Medina | Hejaz Railway
 6 Battle of Broken Hill | Broken Hill picnic train | Picnic train :: On New Year's Day 1915 two men flying an Ottoman flag fired on a picnic train near Broken Hill, killing four: the only First World War attack on Australian soil.
 6 Lake Tanganyika | Mimi and Toutou :: Two British motorboats, named Mimi and Toutou, were hauled 3,000 km overland through Africa in 1915 to win control of Lake Tanganyika from German gunboats.
 x Battle | War | World War I | World War One | WWI | WW1 | Great War | The Great War | First World War | Trench | Armistice | Tank | Anzac | Digger | Diggers :: Which battle? The deep wants it by name or place.
 x Normandy | D-Day | Stalingrad | Dunkirk | Kokoda | Tobruk | El Alamein | Midway | Pearl Harbor | Waterloo | Hastings | Iwo Jima | Long Tan | Battle of Britain :: A battle of another war.
+# Widened 29 Nov 2026
+3+ Aisne-Marne | Soissons | Oise-Aisne | Noyon-Montdidier | Matz | Montdidier | Second Battle of Arras | Drocourt-Quéant / Drocourt-Queant Line | Canal du Nord | Selle | Sambre | Valenciennes | Epehy / Épehy | Bellicourt | Montbrehain | Beaurevoir | Second Cambrai / Cambrai 1918 | Hazebrouck | Kemmel / Mount Kemmel | Avre | Moreuil Wood | Morlancourt
+3+ Hill 70 | Lens | Fresnoy | Arleux | Lagnicourt | Noreuil | Pilckem Ridge | Langemarck | Gheluvelt Plateau | Poelcappelle | Zonnebeke | Tyne Cot | Bellewaarde | Frezenberg | Gravenstafel | St Julien / Saint-Julien
+3+ Chuignes | Lihons | Proyart | Bray | Hargicourt | Le Catelet
+3+ Kovel | Lutsk | Baranovichi | Jugla | Mărăşti / Marasti | Oituz | Argeș / Arges | Bucharest | Dobruja / Dobrudja | Flămânda / Flamanda Offensive
+3+ Asiago / Battle of Asiago / Strafexpedition | Monte Grappa / Grappa | Ortigara | Gorizia | Bainsizza | Monte San Michele | Doberdò | Carso / Karst | Monte Nero / Krn | Second Piave / Battle of the Solstice | Monte Pasubio | Tolmino | Plezzo | White War / Guerra Bianca
+3+ Second Gaza | Third Gaza | Jaffa | Jericho | Nablus | Sharon | Samakh | Haifa | Aleppo | Krithia Vineyard | Gully Ravine | Achi Baba | Scimitar Hill | Evacuation of Gallipoli | Russell's Top | Baby 700 | Battleship Hill
+3+ Grodno | Stochod | Mitau / Christmas Battles | Erzincan | Trebizond / Trabzon | Bitlis | Van / Siege of Van | Dilman | Kara Killisse | Ardahan | Kirkuk
+3+ Kilimanjaro | Kondoa | Lukuledi | Lake Malawi / Lake Nyasa | Cameroon / Kamerun campaign | Togoland campaign / Togoland | South West Africa campaign / German South West Africa | Sandfontein | Maritz Rebellion | Senussi campaign / Senussi | Darfur 1916 | Aden | Sheikh Sa'id
+3+ Gotland / Battle of Åland Islands | Gulf of Riga | Strait of Otranto | Dover Strait / Dover Patrol | Ostend Raid | North Sea Mine Barrage | Sinking of HMHS Llandovery Castle | Sinking of AE2 / AE2 | AE1 | U-9 / HMS Aboukir / Live Bait Squadron | Sinking of the Britannic / HMHS Britannic
+3+ Zeppelin raids / Zeppelin raid / Zeppelins | Gotha raids / First Blitz | Fokker Scourge | Bloody April 1917
+3+~ Easter Rising | Schlieffen Plan :: Not quite a battle of the Great War, but it was fought or planned in its shadow. The deep allows it.

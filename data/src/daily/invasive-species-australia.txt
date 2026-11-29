@@ -4,75 +4,75 @@ category: nature
 flavor: Brought over on purpose or by accident, and now they will not leave. The deep knows uninvited guests.
 rules: Any introduced animal, plant, insect or disease that has become a pest in Australia.
 ---
-1 Cane toad | Cane toads | Toad | Toads
-1 Rabbit | Rabbits | European rabbit | Bunnies
-1 Fox | Foxes | Red fox
-1 Feral cat | Cats | Cat | Feral cats
-2 Camel | Camels | Feral camels | Dromedary
-2 Carp | European carp | Common carp
-2 Feral pig | Pigs | Wild boar | Feral pigs | Pig | Boar
-2 Goat | Goats | Feral goats
-2 Deer | Feral deer | Fallow deer | Red deer | Sambar | Chital
+1 Cane toad | Cane toads | Toad | Toads | Bufo marinus | Rhinella marina | Giant toad | Marine toad
+1 Rabbit | Rabbits | European rabbit | Bunnies | Bunny | Wild rabbit | Feral rabbit
+1 Fox | Foxes | Red fox | European red fox | Feral fox
+1 Feral cat | Cats | Cat | Feral cats | Moggy | Domestic cat | Wild cat | Stray cat
+2 Camel | Camels | Feral camels | Dromedary | Dromedaries | One-humped camel
+2 Carp | European carp | Common carp | Koi carp | Koi
+2 Feral pig | Pigs | Wild boar | Feral pigs | Pig | Boar | Wild pig | Feral hog | Wild hog | Razorback
+2 Goat | Goats | Feral goats | Wild goat
+2 Deer | Feral deer | Fallow deer | Red deer | Sambar | Chital | Wild deer | Rusa deer | Hog deer | Sambar deer
 2 Horse | Brumbies | Brumby | Wild horses | Feral horses
 2 Donkey | Donkeys | Feral donkeys
 2 Water buffalo | Buffalo | Feral buffalo
-2 Indian myna | Common myna | Myna | Mynah | Indian mynah
+2 Indian myna | Common myna | Myna | Mynah | Indian mynah | Indian minor | Myna bird | Mynah bird | Common mynah | Indian myna bird
 2 Starling | Starlings | Common starling
-2 House mouse | Mice | Mouse | Mouse plague
-2 Rats | Rat | Black rat | Brown rat
-2 Prickly pear
+2 House mouse | Mice | Mouse | Mouse plague | Feral mouse
+2 Rats | Rat | Black rat | Brown rat | Ship rat | Norway rat | Roof rat
+2 Prickly pear | Opuntia
 2 Lantana
-2 Blackberry | Blackberries
-2 Fire ants | Red imported fire ant | Fire ant
-2 European wasp | Wasps | Wasp
+2 Blackberry | Blackberries | Wild blackberry | Bramble
+2 Fire ants | Red imported fire ant | Fire ant | Red fire ant | RIFA
+2 European wasp | Wasps | Wasp | Yellowjacket
 2 Varroa mite | Varroa | Varroa destructor
 2~ Dingo :: Arrived thousands of years ago and is now a native of sorts. The deep allows it, carefully.
-2 Willow | Willows
+2 Willow | Willows | Crack willow | Weeping willow
 2 Gorse
 2 Paterson's curse | Salvation Jane
-2 Serrated tussock
+2 Serrated tussock | Tussock
 2 Rubber vine
 2 Mimosa pigra | Giant sensitive plant
 2 Gamba grass
 3 Bitou bush
 3 Boneseed
-3 Salvinia
+3 Salvinia | Salvinia molesta | Giant salvinia
 3 Water hyacinth
 3 Alligator weed
-3 Parthenium | Parthenium weed
-3 Mesquite
+3 Parthenium | Parthenium weed | Famine weed
+3 Mesquite | Prosopis
 3 Prickly acacia
 3 Chilean needle grass
 3 Buffel grass
 3 Asparagus fern
-3 Broom | Scotch broom
+3 Broom | Scotch broom | English broom | French broom | Montpellier broom
 3~ Crown of thorns starfish :: A native, but it explodes in plague numbers on the Reef. The deep counts it.
 3 Northern Pacific seastar | Pacific seastar
 3 Asian green mussel
 3 European green crab | European shore crab
-3 Mosquitofish | Gambusia | Plague minnow
-3 Tilapia
+3 Mosquitofish | Gambusia | Plague minnow | Gambusia holbrooki
+3 Tilapia | Mozambique tilapia
 3 Redfin | Redfin perch | European perch
 3~ Brown trout | Rainbow trout | Trout :: Stocked for anglers, but they eat native fish. The deep counts them.
-3 Asian house gecko | House gecko
-3 Red-eared slider | Slider turtle
-3 Spotted dove | Rock dove | Pigeons | Feral pigeon
+3 Asian house gecko | House gecko | Asian geckos
+3 Red-eared slider | Slider turtle | Red-eared slider turtle
+3 Spotted dove | Rock dove | Pigeons | Feral pigeon | Spotted turtle dove | Laughing dove
 3 House sparrow | Sparrows | Sparrow
 3 Blackbird | Common blackbird
 6 Song thrush :: Released in Melbourne in the 1850s by acclimatisation societies keen to hear English birdsong. It still sings in a few gardens there.
 3 Red-whiskered bulbul | Bulbul
 3 Mallard
-3 Banded snails | Snails | Garden snail
+3 Banded snails | Snails | Garden snail | European garden snail | Common garden snail
 3 Yellow crazy ant | Crazy ants
 3 Argentine ant
 3 Electric ant | Little fire ant
 3 Asian honey bee
-3 Bumblebee | Bumble bee
-3 Fruit fly | Queensland fruit fly | Mediterranean fruit fly | Medfly
+3 Bumblebee | Bumble bee | Large earth bumblebee | Tasmanian bumblebee
+3 Fruit fly | Queensland fruit fly | Mediterranean fruit fly | Medfly | Fruit flies | Qfly
 4 Fall armyworm
-4 Myrtle rust
-4 Phytophthora | Dieback | Root rot
-4 Chytrid fungus | Chytrid
+4 Myrtle rust | Austropuccinia
+4 Phytophthora | Dieback | Root rot | Phytophthora cinnamomi | Jarrah dieback | Cinnamon fungus
+4 Chytrid fungus | Chytrid | Amphibian chytrid | Chytridiomycosis
 4 Foot-and-mouth disease | Foot and mouth
 4~ Blue-green algae :: A native bloom, but a menace. The deep allows it.
 4 Cats claw creeper
@@ -80,9 +80,15 @@ rules: Any introduced animal, plant, insect or disease that has become a pest in
 4 Bridal creeper
 4 Blackberry nightshade
 4 Camphor laurel
-4 Privet
+4 Privet | Chinese privet | Broad-leaf privet
 4 Pampas grass
-4 Olive | Wild olive
-4 Pine | Wilding pines | Radiata pine
+4 Olive | Wild olive | African olive
+4 Pine | Wilding pines | Radiata pine | Pine trees
 x Pest | Pests | Weed | Weeds | Feral | Invasive species | Vermin | Bugs :: Which one? The deep wants a name.
 x Kangaroo | Koala | Possum | Wombat | Emu | Platypus | Magpie | Ibis | Bin chicken :: A native, however much it annoys you. Not an invader.
+# Widened 29 Nov 2026
+3+ Rabbit calicivirus / Calicivirus / RHDV | Myxomatosis / Myxoma virus
+3+ Wild dog / Wild dogs / Feral dog | Ferret | European hare / Hare / Brown hare | Blackbuck | Banteng | Feral cattle | Feral chicken | Indian peafowl / Peafowl / Peacock | Common pheasant / Pheasant | California quail | Feral ostrich / Ostrich | Mute swan | Eurasian tree sparrow / Tree sparrow | European goldfinch / Goldfinch | European greenfinch / Greenfinch | Eurasian skylark / Skylark | Nutmeg mannikin / Scaly-breasted munia | Laughing turtle dove
+3+ Smooth newt | Asian black-spined toad / Black-spined toad | Corn snake | Brahminy blind snake / Flowerpot snake | Mourning gecko | Flat-tailed house gecko | Goldfish | Oriental weatherloach / Weatherloach | Roach | Tench | Atlantic salmon | Brook trout | Spotted tilapia | Climbing perch | Pearl cichlid | Jewel cichlid | Convict cichlid | Guppy / Guppies | Platy | Swordtail | Sailfin molly | Redclaw crayfish / Redclaw | Asian paddle crab | Pacific oyster | Mediterranean fanworm / European fan worm | Japanese kelp / Wakame / Undaria | Caulerpa taxifolia / Caulerpa | Black striped mussel | New Zealand screwshell
+3+ Browsing ant | Big-headed ant / Coastal brown ant | Asian tiger mosquito / Tiger mosquito | Aedes aegypti / Dengue mosquito | Khapra beetle | Brown marmorated stink bug | Polyphagous shot-hole borer / Shot-hole borer | West Indian drywood termite / Drywood termite | White Italian snail / Mediterranean snail | Portuguese millipede / Black Portuguese millipede | European earwig / Earwig | Codling moth | Silverleaf whitefly | Tomato potato psyllid | Small hive beetle | German wasp | Honey bee / European honey bee / Feral honey bees
+3+ Water lettuce | Cabomba | Elodea | Hydrilla | Sagittaria | Hymenachne / Olive hymenachne | Para grass | Tropical soda apple | Siam weed | Miconia | Mother of millions | Balloon vine | Climbing asparagus | Sea spurge | Marram grass | Spartina / Rice grass | Tree of heaven | Desert ash | Coral tree | African tulip tree | Leucaena | Neem | Parkinsonia / Jerusalem thorn | Chinee apple | Bellyache bush | Calotrope / Rubber bush | Athel pine / Tamarisk | Hudson pear | Harrisia cactus | Tiger pear | Wheel cactus | African boxthorn / Boxthorn | Sweet briar | Hawthorn | English ivy / Ivy | Wandering trad / Tradescantia / Wandering Jew | Agapanthus | Arum lily | Watsonia | St John's wort | Horehound | Scotch thistle / Spear thistle / Thistle | Nodding thistle | Saffron thistle | Bathurst burr | Noogoora burr | Capeweed | Soursob / Oxalis | Wild radish | Ragwort | Hemlock | Fennel | Artichoke thistle | Silverleaf nightshade | Skeleton weed | Mexican feather grass | African lovegrass | Coolatai grass | Giant rat's tail grass / Giant Parramatta grass | Mission grass | Annual ryegrass | Kudzu | Lippia | Fireweed

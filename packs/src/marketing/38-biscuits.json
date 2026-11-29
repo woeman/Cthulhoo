@@ -8,7 +8,9 @@
   {
    "answer": "Tim Tam",
    "aliases": [
-    "Tim Tams"
+    "Tim Tams",
+    "Double Coat Tim Tam",
+    "Caramel Tim Tam"
    ],
    "tier": 1
   },
@@ -17,14 +19,16 @@
    "aliases": [
     "Anzac",
     "Anzac biscuits",
-    "Anzac cookie"
+    "Anzac cookie",
+    "Anzac bikkie"
    ],
    "tier": 1
   },
   {
    "answer": "Oreo",
    "aliases": [
-    "Oreos"
+    "Oreos",
+    "Oreo Thins"
    ],
    "tier": 1
   },
@@ -39,6 +43,12 @@
   },
   {
    "answer": "Shortbread",
+   "aliases": [
+    "Shortbread fingers",
+    "Scottish shortbread",
+    "Walkers shortbread",
+    "Petticoat tails"
+   ],
    "tier": 1
   },
   {
@@ -47,7 +57,9 @@
     "Gingerbread man",
     "Ginger nut",
     "Ginger nuts",
-    "Ginger snap"
+    "Ginger snap",
+    "Gingerbread men",
+    "Ginger biscuit"
    ],
    "tier": 1
   },
@@ -69,7 +81,8 @@
   {
    "answer": "Iced VoVo",
    "aliases": [
-    "Vovo"
+    "Vovo",
+    "Ice VoVo"
    ],
    "tier": 2
   },
@@ -118,7 +131,10 @@
    "answer": "Marie",
    "aliases": [
     "Marie biscuit",
-    "Milk Coffee"
+    "Milk Coffee",
+    "Maria biscuit",
+    "Rich Marie",
+    "Marie Gold"
    ],
    "tier": 2
   },
@@ -177,6 +193,9 @@
   },
   {
    "answer": "Jatz",
+   "aliases": [
+    "Jatz crackers"
+   ],
    "tier": 2
   },
   {
@@ -227,14 +246,16 @@
   {
    "answer": "Hobnob",
    "aliases": [
-    "Hobnobs"
+    "Hobnobs",
+    "Chocolate Hobnob"
    ],
    "tier": 2
   },
   {
    "answer": "Jammie Dodger",
    "aliases": [
-    "Jammie Dodgers"
+    "Jammie Dodgers",
+    "Jammy Dodger"
    ],
    "tier": 2
   },
@@ -249,7 +270,9 @@
    "answer": "Bourbon",
    "aliases": [
     "Bourbon biscuit",
-    "Bourbons"
+    "Bourbons",
+    "Chocolate bourbon",
+    "Bourbon cream"
    ],
    "tier": 2
   },
@@ -293,7 +316,8 @@
    "aliases": [
     "Fig rolls",
     "Fig Newton",
-    "Fig Newtons"
+    "Fig Newtons",
+    "Fig biscuit"
    ],
    "tier": 3
   },
@@ -310,14 +334,17 @@
    "aliases": [
     "Macarons",
     "Macaroon",
-    "Macaroons"
+    "Macaroons",
+    "Coconut macaroon"
    ],
    "tier": 3
   },
   {
    "answer": "Biscotti",
    "aliases": [
-    "Cantucci"
+    "Cantucci",
+    "Biscotto",
+    "Cantuccini"
    ],
    "tier": 3
   },
@@ -387,7 +414,9 @@
   {
    "answer": "Stroopwafel",
    "aliases": [
-    "Stroopwafels"
+    "Stroopwafels",
+    "Stroop waffle",
+    "Syrup waffle"
    ],
    "tier": 3
   },
@@ -395,7 +424,8 @@
    "answer": "Speculoos",
    "aliases": [
     "Biscoff",
-    "Lotus biscuit"
+    "Lotus biscuit",
+    "Lotus Biscoff"
    ],
    "tier": 3
   },
@@ -469,6 +499,12 @@
   },
   {
    "answer": "Polvorón",
+   "aliases": [
+    "Polvorones",
+    "Mexican wedding cookie",
+    "Russian tea cake",
+    "Snowball cookie"
+   ],
    "tier": 3
   },
   {
@@ -481,6 +517,10 @@
   },
   {
    "answer": "Kourabiedes",
+   "aliases": [
+    "Kourabiethes",
+    "Kourabie"
+   ],
    "tier": 3
   },
   {
@@ -490,25 +530,34 @@
   {
    "answer": "Graham cracker",
    "aliases": [
-    "Graham crackers"
+    "Graham crackers",
+    "Grahams"
    ],
    "tier": 3
   },
   {
    "answer": "Animal crackers",
+   "aliases": [
+    "Animal biscuits",
+    "Iced Animals",
+    "Arnott's Iced Animals"
+   ],
    "tier": 3
   },
   {
    "answer": "Water cracker",
    "aliases": [
-    "Water crackers"
+    "Water crackers",
+    "Water biscuits",
+    "Carr's water biscuits"
    ],
    "tier": 3
   },
   {
    "answer": "Cream cracker",
    "aliases": [
-    "Cream crackers"
+    "Cream crackers",
+    "Jacob's cream crackers"
    ],
    "tier": 4
   },
@@ -531,6 +580,846 @@
    ],
    "tier": 6,
    "lore": "A rock-hard ration biscuit sent to Australian soldiers in the First World War. Some were so tough they were used as postcards."
+  },
+  {
+   "answer": "Raspberry Shortcake",
+   "tier": 3
+  },
+  {
+   "answer": "Spicy Fruit Roll",
+   "tier": 3
+  },
+  {
+   "answer": "Lattice",
+   "tier": 3
+  },
+  {
+   "answer": "Orange Slice",
+   "tier": 3
+  },
+  {
+   "answer": "Shortbread Cream",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate Royal",
+   "tier": 3,
+   "aliases": [
+    "Chocolate Royals",
+    "Royals"
+   ]
+  },
+  {
+   "answer": "Caramel Crowns",
+   "tier": 3
+  },
+  {
+   "answer": "Delta Cream",
+   "tier": 3
+  },
+  {
+   "answer": "Coconut Rough",
+   "tier": 3
+  },
+  {
+   "answer": "Lemon Crisp",
+   "tier": 3
+  },
+  {
+   "answer": "Honey jumbles",
+   "tier": 3,
+   "aliases": [
+    "Jumbles"
+   ]
+  },
+  {
+   "answer": "Hundreds and thousands biscuits",
+   "tier": 3,
+   "aliases": [
+    "Hundreds and Thousands"
+   ]
+  },
+  {
+   "answer": "Chocolate Monte",
+   "tier": 3
+  },
+  {
+   "answer": "Cheds",
+   "tier": 3
+  },
+  {
+   "answer": "Clix",
+   "tier": 3
+  },
+  {
+   "answer": "Captain's Table",
+   "tier": 3
+  },
+  {
+   "answer": "Breton",
+   "tier": 3
+  },
+  {
+   "answer": "Sesame Wheats",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate Teddy",
+   "tier": 3
+  },
+  {
+   "answer": "Jam Fancy",
+   "tier": 3
+  },
+  {
+   "answer": "Strawberry Creams",
+   "tier": 3,
+   "aliases": [
+    "Strawberry Cream"
+   ]
+  },
+  {
+   "answer": "Coconut ring",
+   "tier": 3,
+   "aliases": [
+    "Coconut rings"
+   ]
+  },
+  {
+   "answer": "Malt biscuit",
+   "tier": 3,
+   "aliases": [
+    "Malt biscuits"
+   ]
+  },
+  {
+   "answer": "Super Wine",
+   "tier": 3
+  },
+  {
+   "answer": "Toffee Pop",
+   "tier": 3,
+   "aliases": [
+    "Toffee Pops"
+   ]
+  },
+  {
+   "answer": "Krispie",
+   "tier": 3,
+   "aliases": [
+    "Krispies"
+   ]
+  },
+  {
+   "answer": "Mallowpuff",
+   "tier": 3,
+   "aliases": [
+    "Mallowpuffs"
+   ]
+  },
+  {
+   "answer": "Squiggles",
+   "tier": 3
+  },
+  {
+   "answer": "Cookie Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate Thins",
+   "tier": 3
+  },
+  {
+   "answer": "Shrewsbury biscuit",
+   "tier": 3,
+   "aliases": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "answer": "Tuc",
+   "tier": 3
+  },
+  {
+   "answer": "Mini Cheddars",
+   "tier": 3,
+   "aliases": [
+    "Cheddars"
+   ]
+  },
+  {
+   "answer": "Oatcake",
+   "tier": 3,
+   "aliases": [
+    "Oatcakes"
+   ]
+  },
+  {
+   "answer": "Ryvita",
+   "tier": 3,
+   "aliases": [
+    "Crispbread"
+   ]
+  },
+  {
+   "answer": "Rice cracker",
+   "tier": 3,
+   "aliases": [
+    "Rice crackers"
+   ]
+  },
+  {
+   "answer": "Senbei",
+   "tier": 3
+  },
+  {
+   "answer": "Matzo",
+   "tier": 3,
+   "aliases": [
+    "Matzah",
+    "Matzoh"
+   ]
+  },
+  {
+   "answer": "Saltine",
+   "tier": 3,
+   "aliases": [
+    "Saltines",
+    "Premium crackers"
+   ]
+  },
+  {
+   "answer": "Triscuit",
+   "tier": 3
+  },
+  {
+   "answer": "Wheat Thins",
+   "tier": 3
+  },
+  {
+   "answer": "Cheez-It",
+   "tier": 3,
+   "aliases": [
+    "Cheez-Its"
+   ]
+  },
+  {
+   "answer": "Goldfish",
+   "tier": 3,
+   "aliases": [
+    "Goldfish crackers"
+   ]
+  },
+  {
+   "answer": "Club crackers",
+   "tier": 3
+  },
+  {
+   "answer": "Bath Oliver",
+   "tier": 3
+  },
+  {
+   "answer": "Hovis crackers",
+   "tier": 3
+  },
+  {
+   "answer": "Cheese biscuit",
+   "tier": 3,
+   "aliases": [
+    "Cheese biscuits"
+   ]
+  },
+  {
+   "answer": "Cheese straws",
+   "tier": 3
+  },
+  {
+   "answer": "Sugar cookie",
+   "tier": 3,
+   "aliases": [
+    "Sugar cookies"
+   ]
+  },
+  {
+   "answer": "Butter cookie",
+   "tier": 3,
+   "aliases": [
+    "Butter cookies",
+    "Danish butter cookies",
+    "Royal Dansk"
+   ]
+  },
+  {
+   "answer": "Black and white cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Linzer cookie",
+   "tier": 3,
+   "aliases": [
+    "Linzer cookies"
+   ]
+  },
+  {
+   "answer": "Pinwheel cookies",
+   "tier": 3
+  },
+  {
+   "answer": "Mallomars",
+   "tier": 3
+  },
+  {
+   "answer": "Nutter Butter",
+   "tier": 3
+  },
+  {
+   "answer": "Fudge Stripes",
+   "tier": 3
+  },
+  {
+   "answer": "Pecan Sandies",
+   "tier": 3
+  },
+  {
+   "answer": "Nilla Wafers",
+   "tier": 3,
+   "aliases": [
+    "Nilla"
+   ]
+  },
+  {
+   "answer": "Lorna Doone",
+   "tier": 3
+  },
+  {
+   "answer": "Thin Mints",
+   "tier": 3,
+   "aliases": [
+    "Thin Mint"
+   ]
+  },
+  {
+   "answer": "Girl Scout cookies",
+   "tier": 3
+  },
+  {
+   "answer": "Samoas",
+   "tier": 3
+  },
+  {
+   "answer": "Tagalongs",
+   "tier": 3
+  },
+  {
+   "answer": "Do-si-dos",
+   "tier": 3
+  },
+  {
+   "answer": "Trefoils",
+   "tier": 3
+  },
+  {
+   "answer": "Famous Amos",
+   "tier": 3
+  },
+  {
+   "answer": "Milano",
+   "tier": 3,
+   "aliases": [
+    "Milano cookies"
+   ]
+  },
+  {
+   "answer": "Hydrox",
+   "tier": 3
+  },
+  {
+   "answer": "Oatmeal chocolate chip",
+   "tier": 3
+  },
+  {
+   "answer": "White chocolate macadamia",
+   "tier": 3,
+   "aliases": [
+    "White choc macadamia",
+    "Macadamia cookie"
+   ]
+  },
+  {
+   "answer": "Double chocolate cookie",
+   "tier": 3,
+   "aliases": [
+    "Triple choc cookie"
+   ]
+  },
+  {
+   "answer": "M&M cookie",
+   "tier": 3,
+   "aliases": [
+    "Smartie cookie"
+   ]
+  },
+  {
+   "answer": "Peanut butter blossom",
+   "tier": 3
+  },
+  {
+   "answer": "Crinkle cookie",
+   "tier": 3,
+   "aliases": [
+    "Chocolate crinkles"
+   ]
+  },
+  {
+   "answer": "Ranger cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Monster cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Cowboy cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Hermit cookie",
+   "tier": 3,
+   "aliases": [
+    "Hermits"
+   ]
+  },
+  {
+   "answer": "Molasses cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Lace cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Icebox cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Cornflake cookie",
+   "tier": 3,
+   "aliases": [
+    "Cornflake biscuits"
+   ]
+  },
+  {
+   "answer": "Leibniz",
+   "tier": 3,
+   "aliases": [
+    "Butterkeks",
+    "Choco Leibniz"
+   ]
+  },
+  {
+   "answer": "Prinzenrolle",
+   "tier": 3
+  },
+  {
+   "answer": "Pick Up!",
+   "tier": 3
+  },
+  {
+   "answer": "Hit biscuits",
+   "tier": 3
+  },
+  {
+   "answer": "Petit Beurre",
+   "tier": 3,
+   "aliases": [
+    "LU Petit Beurre"
+   ]
+  },
+  {
+   "answer": "Prince biscuits",
+   "tier": 3,
+   "aliases": [
+    "Prince",
+    "BN"
+   ]
+  },
+  {
+   "answer": "Pim's",
+   "tier": 3
+  },
+  {
+   "answer": "Palmier",
+   "tier": 3,
+   "aliases": [
+    "Palmiers",
+    "Elephant ears"
+   ]
+  },
+  {
+   "answer": "Sablé",
+   "tier": 3,
+   "aliases": [
+    "Sables"
+   ]
+  },
+  {
+   "answer": "Tuile",
+   "tier": 3,
+   "aliases": [
+    "Tuiles"
+   ]
+  },
+  {
+   "answer": "Spritz cookies",
+   "tier": 3,
+   "aliases": [
+    "Spritzgebäck"
+   ]
+  },
+  {
+   "answer": "Vanillekipferl",
+   "tier": 3
+  },
+  {
+   "answer": "Zimtsterne",
+   "tier": 3,
+   "aliases": [
+    "Zimtstern"
+   ]
+  },
+  {
+   "answer": "Springerle",
+   "tier": 3
+  },
+  {
+   "answer": "Pizzelle",
+   "tier": 3
+  },
+  {
+   "answer": "Savoiardi",
+   "tier": 3,
+   "aliases": [
+    "Ladyfingers",
+    "Sponge fingers"
+   ]
+  },
+  {
+   "answer": "Ricciarelli",
+   "tier": 3
+  },
+  {
+   "answer": "Baci di dama",
+   "tier": 3
+  },
+  {
+   "answer": "Brutti ma buoni",
+   "tier": 3
+  },
+  {
+   "answer": "Krumiri",
+   "tier": 3
+  },
+  {
+   "answer": "Canestrelli",
+   "tier": 3
+  },
+  {
+   "answer": "Pan di Stelle",
+   "tier": 3
+  },
+  {
+   "answer": "Ringo",
+   "tier": 3
+  },
+  {
+   "answer": "Gocciole",
+   "tier": 3
+  },
+  {
+   "answer": "Ma'amoul",
+   "tier": 3
+  },
+  {
+   "answer": "Ghraybeh",
+   "tier": 3
+  },
+  {
+   "answer": "Kaak",
+   "tier": 3
+  },
+  {
+   "answer": "Nankhatai",
+   "tier": 3
+  },
+  {
+   "answer": "Parle-G",
+   "tier": 3
+  },
+  {
+   "answer": "Good Day",
+   "tier": 3
+  },
+  {
+   "answer": "Monaco",
+   "tier": 3
+  },
+  {
+   "answer": "Hide & Seek",
+   "tier": 3
+  },
+  {
+   "answer": "Krackjack",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger biscuits",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Jam",
+   "tier": 3
+  },
+  {
+   "answer": "Chinese almond cookie",
+   "tier": 3,
+   "aliases": [
+    "Almond cookie",
+    "Almond cookies"
+   ]
+  },
+  {
+   "answer": "Egg roll biscuits",
+   "tier": 3,
+   "aliases": [
+    "Love letters"
+   ]
+  },
+  {
+   "answer": "Shiroi Koibito",
+   "tier": 3
+  },
+  {
+   "answer": "Hello Panda",
+   "tier": 3
+  },
+  {
+   "answer": "Koala's March",
+   "tier": 3
+  },
+  {
+   "answer": "Yan Yan",
+   "tier": 3
+  },
+  {
+   "answer": "Pirouline",
+   "tier": 3
+  },
+  {
+   "answer": "Kammerjunker",
+   "tier": 3
+  },
+  {
+   "answer": "Pepparkakor",
+   "tier": 3,
+   "aliases": [
+    "Pepparkaka"
+   ]
+  },
+  {
+   "answer": "Brunsviger",
+   "tier": 3
+  },
+  {
+   "answer": "Kringle",
+   "tier": 3
+  },
+  {
+   "answer": "Krakelingen",
+   "tier": 3
+  },
+  {
+   "answer": "Jodenkoeken",
+   "tier": 3
+  },
+  {
+   "answer": "Kletskoppen",
+   "tier": 3
+  },
+  {
+   "answer": "Piparkakut",
+   "tier": 3
+  },
+  {
+   "answer": "Kurabiye",
+   "tier": 3
+  },
+  {
+   "answer": "Mantecado",
+   "tier": 3,
+   "aliases": [
+    "Mantecados"
+   ]
+  },
+  {
+   "answer": "Rosquillas",
+   "tier": 3
+  },
+  {
+   "answer": "Galletas Maria",
+   "tier": 3
+  },
+  {
+   "answer": "Pastafrola",
+   "tier": 3
+  },
+  {
+   "answer": "Fruit shortcake",
+   "tier": 3,
+   "aliases": [
+    "Shortcake biscuit"
+   ]
+  },
+  {
+   "answer": "Malted Milk",
+   "tier": 3,
+   "aliases": [
+    "Malted milks"
+   ]
+  },
+  {
+   "answer": "Viscount",
+   "tier": 3
+  },
+  {
+   "answer": "Breakaway",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Riband",
+   "tier": 3
+  },
+  {
+   "answer": "Abbey Crunch",
+   "tier": 3
+  },
+  {
+   "answer": "Morning coffee",
+   "tier": 3
+  },
+  {
+   "answer": "Iced gem",
+   "tier": 3,
+   "aliases": [
+    "Iced gems"
+   ]
+  },
+  {
+   "answer": "Ginger thins",
+   "tier": 3
+  },
+  {
+   "answer": "Cornish fairing",
+   "tier": 3,
+   "aliases": [
+    "Cornish fairings"
+   ]
+  },
+  {
+   "answer": "Abernethy",
+   "tier": 3
+  },
+  {
+   "answer": "Empire biscuit",
+   "tier": 3
+  },
+  {
+   "answer": "Caramel Wafer",
+   "tier": 3,
+   "aliases": [
+    "Tunnock's Caramel Wafer"
+   ]
+  },
+  {
+   "answer": "Maryland cookies",
+   "tier": 3,
+   "aliases": [
+    "Maryland"
+   ]
+  },
+  {
+   "answer": "Fox's Crunch Creams",
+   "tier": 3,
+   "aliases": [
+    "Crunch Creams"
+   ]
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 3
+  },
+  {
+   "answer": "Pink panther wafers",
+   "tier": 3
+  },
+  {
+   "answer": "Dutch shortcake",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Crunch",
+   "tier": 3
+  },
+  {
+   "answer": "Ginger crunch",
+   "tier": 3
+  },
+  {
+   "answer": "Kit Kat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half biscuit, half something else. The deep lets the crumbs count."
+    }
+   ]
+  },
+  {
+   "answer": "Twix",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half biscuit, half something else. The deep lets the crumbs count."
+    }
+   ]
+  },
+  {
+   "answer": "Choco Pie",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half biscuit, half something else. The deep lets the crumbs count."
+    }
+   ]
+  },
+  {
+   "answer": "Tunnock's Teacake",
+   "tier": 3,
+   "aliases": [
+    "Teacake"
+   ],
+   "lenient": [
+    {
+     "line": "Half biscuit, half something else. The deep lets the crumbs count."
+    }
+   ]
+  },
+  {
+   "answer": "Chocolate wheaten",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half biscuit, half something else. The deep lets the crumbs count."
+    }
+   ]
   }
  ],
  "traps": [

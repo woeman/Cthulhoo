@@ -6,7 +6,7 @@ Rules: Any battle, campaign or siege of 1914 to 1918, on land, at sea or in the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (213 answers)
+## Accepted now (339 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,46 +18,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gallipolli
 - Galipoli
 - Çanakkale
-- Somme — Battle of the Somme | First Day on the Somme
-- Verdun — Battle of Verdun
+- Somme — Battle of the Somme | First Day on the Somme | Somme offensive | Battle of Somme
+- Verdun — Battle of Verdun | Siege of Verdun | Battle for Verdun
 - Passchendaele
 - Third Ypres — Third Battle of Ypres
 - Passchendale
 - Paschendale
 - Passchendaele Ridge
-- Ypres — Battle of Ypres | Wipers | First Ypres | Second Ypres | Ieper
-- Marne — Battle of the Marne | First Marne | Second Marne | Miracle of the Marne
-- Jutland — Battle of Jutland | Skagerrak
+- Ypres — Battle of Ypres | Wipers | First Ypres | Second Ypres | Ieper | Ypres Salient | The Salient
+- Marne — Battle of the Marne | First Marne | Second Marne | Miracle of the Marne | Second Battle of the Marne | Marne taxis
+- Jutland — Battle of Jutland | Skagerrak | Skagerrakschlacht
 
 ### Tier 2: common (48)
 
 - Fromelles — Battle of Fromelles
-- Pozières — Battle of Pozières | Mouquet Farm
-- Villers-Bretonneux — Villers-Bret
-- Beersheba — Battle of Beersheba | Charge at Beersheba | Light Horse charge
+- Pozières — Battle of Pozières | Mouquet Farm | Pozières Ridge | Pozieres Heights
+- Villers-Bretonneux — Villers-Bret | Battle of Villers-Bretonneux | Villers
+- Beersheba — Battle of Beersheba | Charge at Beersheba | Light Horse charge | Beersheeba | Battle of Beersheeba | Charge of the Light Horse
 - The Nek — Battle of the Nek
 - Lone Pine — Battle of Lone Pine
 - Hamel — Battle of Hamel
 - Amiens — Battle of Amiens | Black Day of the German Army
 - Mont St Quentin — Peronne
 - Hindenburg Line — Battle of the Hindenburg Line | St Quentin Canal | Hundred Days | Hundred Days Offensive
-- Messines — Battle of Messines | Messines Ridge
+- Messines — Battle of Messines | Messines Ridge | Mesen
 - Bullecourt — Battle of Bullecourt
 - Polygon Wood — Menin Road | Broodseinde
 - Vimy Ridge — Vimy | Battle of Vimy Ridge
 - Arras — Battle of Arras
 - Cambrai — Battle of Cambrai
 - Loos — Battle of Loos
-- Mons — Battle of Mons | Angels of Mons
+- Mons — Battle of Mons | Angels of Mons | Retreat from Mons
 - Tannenberg — Battle of Tannenberg
 - Masurian Lakes — Battles of the Masurian Lakes
-- Brusilov Offensive — Brusilov | Kerensky Offensive
+- Brusilov Offensive — Brusilov | Kerensky Offensive | June Advance
 - Arab Revolt — Aqaba | Battle of Aqaba
 - Lawrence of Arabia — T E Lawrence
 - Coronel — Battle of Coronel | Falklands | Battle of the Falkland Islands
-- Emden — SMS Emden | Sydney-Emden | Battle of Cocos | Cocos Islands
-- Heligoland Bight — Battle of Heligoland Bight | Dogger Bank | Battle of Dogger Bank
-- Lusitania — Sinking of the Lusitania | U-boat campaign | Unrestricted submarine warfare | Battle of the Atlantic WWI
+- Emden — SMS Emden | Sydney-Emden | Battle of Cocos | Cocos Islands | HMAS Sydney and Emden | Sydney versus Emden
+- Heligoland Bight — Battle of Heligoland Bight | Dogger Bank | Battle of Dogger Bank | Heligoland
+- Lusitania — Sinking of the Lusitania | U-boat campaign | Unrestricted submarine warfare | Battle of the Atlantic WWI | RMS Lusitania
 - Zeebrugge Raid — Zeebrugge | Scapa Flow | Scuttling at Scapa Flow
 - Bloody April
 - Red Baron — Manfred von Richthofen | Richthofen
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trench warfare — Trenches
 - No man's land
 
-### Tier 3: known to fans (147)
+### Tier 3: known to fans (273)
 
 - Caporetto — Battle of Caporetto
 - Kobarid
@@ -145,7 +145,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yser
 - Gorlice-Tarnów — Gorlice
 - Przemyśl
-- Lemberg
+- Lemberg — Lwów | Lviv | Lvov
 - Galicia
 - Lodz
 - Limanowa
@@ -190,8 +190,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carpathian winter war
 - Zborov — Zborów
 - Tarnopol
-- Riga
-- Operation Albion
+- Riga — Battle of Riga
+- Operation Albion — Moon Sound
 - Cuxhaven Raid
 - Tondern raid
 - Raid on Scarborough — Scarborough raid
@@ -229,6 +229,132 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wejh
 - Medina — Siege of Medina
 - Hejaz Railway
+- Aisne-Marne
+- Soissons
+- Oise-Aisne
+- Noyon-Montdidier
+- Matz
+- Montdidier
+- Second Battle of Arras
+- Drocourt-Quéant — Drocourt-Queant Line
+- Canal du Nord
+- Selle
+- Sambre
+- Valenciennes
+- Epehy
+- Bellicourt
+- Montbrehain
+- Beaurevoir
+- Second Cambrai — Cambrai 1918
+- Hazebrouck
+- Kemmel — Mount Kemmel
+- Avre
+- Moreuil Wood
+- Morlancourt
+- Hill 70
+- Lens
+- Fresnoy
+- Arleux
+- Lagnicourt
+- Noreuil
+- Pilckem Ridge
+- Langemarck
+- Gheluvelt Plateau
+- Poelcappelle
+- Zonnebeke
+- Tyne Cot
+- Bellewaarde
+- Frezenberg
+- Gravenstafel
+- St Julien
+- Chuignes
+- Lihons
+- Proyart
+- Bray
+- Hargicourt
+- Le Catelet
+- Kovel
+- Lutsk
+- Baranovichi
+- Jugla
+- Mărăşti
+- Oituz
+- Argeș
+- Bucharest
+- Dobruja — Dobrudja
+- Flămânda — Flamanda Offensive
+- Asiago — Battle of Asiago | Strafexpedition
+- Monte Grappa — Grappa
+- Ortigara
+- Gorizia
+- Bainsizza
+- Monte San Michele
+- Doberdò
+- Carso — Karst
+- Monte Nero — Krn
+- Second Piave — Battle of the Solstice
+- Monte Pasubio
+- Tolmino
+- Plezzo
+- White War — Guerra Bianca
+- Second Gaza
+- Third Gaza
+- Jaffa
+- Jericho
+- Nablus
+- Sharon
+- Samakh
+- Haifa
+- Aleppo
+- Krithia Vineyard
+- Gully Ravine
+- Achi Baba
+- Scimitar Hill
+- Evacuation of Gallipoli
+- Russell's Top
+- Baby 700
+- Battleship Hill
+- Grodno
+- Stochod
+- Mitau — Christmas Battles
+- Erzincan
+- Trebizond — Trabzon
+- Bitlis
+- Van — Siege of Van
+- Dilman
+- Kara Killisse
+- Ardahan
+- Kirkuk
+- Kilimanjaro
+- Kondoa
+- Lukuledi
+- Lake Malawi — Lake Nyasa
+- Cameroon — Kamerun campaign
+- Togoland campaign — Togoland
+- South West Africa campaign — German South West Africa
+- Sandfontein
+- Maritz Rebellion
+- Senussi campaign — Senussi
+- Darfur 1916
+- Aden
+- Sheikh Sa'id
+- Gotland — Battle of Åland Islands
+- Gulf of Riga
+- Strait of Otranto
+- Dover Strait — Dover Patrol
+- Ostend Raid
+- North Sea Mine Barrage
+- Sinking of HMHS Llandovery Castle
+- Sinking of AE2 — AE2
+- AE1
+- U-9 — HMS Aboukir | Live Bait Squadron
+- Sinking of the Britannic — HMHS Britannic
+- Zeppelin raids — Zeppelin raid | Zeppelins
+- Gotha raids — First Blitz
+- Fokker Scourge
+- Bloody April 1917
+- Easter Rising
+- Schlieffen Plan
 
 ### Tier 6: rare jackpots (2)
 

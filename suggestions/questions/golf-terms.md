@@ -6,20 +6,20 @@ Rules: Any word or phrase from golf: scores, shots, gear, the ground it is playe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (115 answers)
+## Accepted now (281 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Birdie
+- Birdie — Birdy
 - Eagle
-- Bogey
-- Par
-- Hole in one — Ace
+- Bogey — Bogie
+- Par — Pars | Level par
+- Hole in one — Ace | Holed in one
 - Fore
-- Putt — Putting | Putter
-- Tee — Tee off | Tee shot
+- Putt — Putting | Putter | Putted
+- Tee — Tee off | Tee shot | Tees | Tee peg | Teeing off
 
 ### Tier 2: common (43)
 
@@ -30,17 +30,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Green — Putting green
 - Fairway
 - Rough
-- Bunker — Sand trap | Trap
-- Water hazard — Hazard | Penalty area
+- Bunker — Sand trap | Trap | Pot bunker | Greenside bunker | Fairway bunker | Sand bunker
+- Water hazard — Hazard | Penalty area | Lateral hazard | Red stakes | Yellow stakes
 - Out of bounds — OB
-- Fringe — Apron
-- Driving range — Range
+- Fringe — Apron | Frog hair | Collar
+- Driving range — Range | Practice range
 - Clubhouse — 19th hole | Nineteenth hole
-- Caddie — Caddy
-- Handicap
+- Caddie — Caddy | Looper
+- Handicap — Handicapper | Handicap index
 - Mulligan
-- Gimme
-- Divot
+- Gimme — Gimmie
+- Divot — Divot tool | Pitch repairer
 - Chip — Chip shot | Chipping
 - Pitch — Pitch shot
 - Drive — Driver
@@ -51,11 +51,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lob wedge
 - Wood — Woods | Fairway wood
 - Hybrid — Rescue
-- Slice
-- Hook
+- Slice — Banana ball | Slicer
+- Hook — Duck hook | Snap hook
 - Draw
 - Fade
-- Shank — Shanks
+- Shank — Shanks | Shanked | Hosel rocket
 - Duff
 - Fat
 - Thin
@@ -67,11 +67,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Follow-through
 - Swing
 
-### Tier 3: known to fans (58)
+### Tier 3: known to fans (224)
 
 - Grip — Interlocking grip | Overlapping grip
 - Stance
-- Dogleg
+- Dogleg — Dogleg left | Dogleg right
 - Links
 - Flag — Flagstick | Pin
 - Cup — Hole
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - LIV
 - Scorecard
 - Up and down
-- Sand save
+- Sand save — Sandy | Sandie
 - Lip out — Lipped out
 - Tap-in
 - Three-putt
@@ -125,12 +125,178 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hacker
 - Duffer
 - Worm burner
-- Snowman
+- Snowman — Snowman 8
 - Breakfast ball
+- Quadruple bogey
+- Par 3 — Par three
+- Par 4 — Par four
+- Par 5 — Par five
+- Gross score — Net score
+- Course rating — Slope rating
+- Scratch — Scratch golfer
+- Honour
+- Provisional — Provisional ball
+- Drop — Free drop
+- Relief — Free relief
+- Unplayable lie — Unplayable
+- Casual water — Temporary water
+- Ground under repair — GUR
+- Stroke and distance
+- Penalty stroke
+- Lost ball
+- Air shot — Whiff
+- Chunk — Chunked
+- Skull — Skulled | Bladed
+- Pull
+- Push
+- Punch shot — Stinger
+- Flop shot
+- Bump and run — Chip and run
+- Lag putt
+- Knee-knocker
+- Belly putter — Broomstick putter | Long putter
+- Claw grip
+- Cavity back
+- Blade putter
+- Long iron
+- Short iron
+- Three wood
+- Five iron
+- Seven iron
+- Nine iron
+- Gap wedge
+- Utility club
+- Spoon
+- Mashie
+- Niblick
+- Brassie
+- Cleek
+- Mashie niblick
+- Jigger
+- Shaft
+- Clubhead
+- Loft
+- Bounce
+- Hosel
+- Golf bag
+- Golf glove
+- Golf shoes — Golf spikes | Spikes
+- Pull buggy — Trolley | Push cart
+- Ball retriever
+- Yardage book — Yardage marker
+- Rangefinder
+- Pin position — Pin sheet
+- Back tees — Championship tees | Blue tees
+- Red tees — Ladies' tees | Forward tees
+- Starter
+- Marshal
+- Greenkeeper — Greenskeeper
+- Pro shop
+- Club pro — Golf pro
+- Pitch and putt
+- Executive course
+- Parkland
+- Heathland
+- Island green
+- Postage stamp
+- Amen Corner
+- Road Hole
+- Swilcan Bridge
+- Redan
+- Punchbowl
+- Signature hole
+- First cut — Second cut
+- Semi-rough
+- Fescue
+- Waste area
+- Cart path — Cart path only
+- Stimpmeter — Stimp
+- Green speed
+- Grain
+- Plumb bob — Plumb-bobbing
+- AimPoint
+- Through the green
+- Rub of the green
+- Away
+- Ready golf
+- Waggle
+- Pre-shot routine
+- Takeaway
+- Impact
+- Release
+- Swing plane
+- Over the top
+- Chicken wing
+- Reverse pivot
+- Swing speed — Clubhead speed
+- Roll — Run-out
+- Ball flight
+- Launch angle
+- Spin rate
+- Dimples
+- Compression
+- Medal — Medal play
+- Par competition — Bogey competition
+- Greensomes
+- Chapman — Pinehurst
+- Texas scramble
+- Shamble
+- Nassau
+- Wolf
+- Bingo bango bongo
+- Closest to the pin — Nearest the pin | NTP
+- Longest drive
+- Playoff — Sudden death
+- Dormie
+- All square
+- Halved — Half
+- Concede — Concession
+- Shotgun start
+- Pro-am
+- Amateur
+- Q School — Qualifying school
+- Monday qualifier
+- Low amateur — Silver medal
+- Grand Slam — Career Grand Slam
+- Tiger Slam
+- Wanamaker Trophy
+- Presidents Cup
+- Solheim Cup
+- Walker Cup
+- Curtis Cup
+- FedEx Cup
+- Race to Dubai — Order of Merit
+- DP World Tour — European Tour
+- LPGA
+- Champions Tour — Seniors tour
+- Tour card
+- Greenie
+- Barkie
+- Arnie
+- Chippie
+- Hogan
+- Bandit
+- Chili dip
+- Cabbage
+- Dance floor
+- Short side — Short-sided
+- Grip it and rip it
+- Lumber
+- Beach
+- Leather — Inside the leather
+- Kick-in
+- Stiff — Stuffed it
+- Jail
+- Flag hunter — Pin seeker
+- Big Bertha
+- Sticks
+- Hole out — Holed out
+- In the hole
+- Bite
 
 ### Tier 4: obscure (5)
 
-- Texas wedge
+- Texas wedge — Foot wedge
 - Big dog — Big stick
 - Sweet spot
 - Golf ball — Ball

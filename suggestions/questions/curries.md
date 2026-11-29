@@ -6,82 +6,282 @@ Rules: Any curry dish from anywhere in the world, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (265 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Butter chicken — Murgh makhani | Chicken makhani
-- Tikka masala — Chicken tikka masala | Tikka
-- Korma — Chicken korma | Lamb korma
-- Vindaloo — Pork vindaloo
-- Green curry — Thai green curry | Gaeng keow wan
-- Red curry — Thai red curry
-- Massaman — Massaman curry | Mussaman
+- Butter chicken — Murgh makhani | Chicken makhani | Murg makhani | Chicken makhanwala
+- Tikka masala — Chicken tikka masala | Tikka | Chicken tikka
+- Korma — Chicken korma | Lamb korma | Vegetable korma | Navratan korma | Shahi korma | Kurma | Kuruma
+- Vindaloo — Pork vindaloo | Chicken vindaloo | Lamb vindaloo | Vindalho | Carne de vinha d'alhos | Pork vindalho
+- Green curry — Thai green curry | Gaeng keow wan | Green chicken curry | Gaeng keaw wan | Kaeng khiao wan | Gang keow wan | Gaeng keow wan gai
+- Red curry — Thai red curry | Red chicken curry | Gaeng phet | Kaeng phet | Red duck curry | Gaeng phed | Gaeng phet pet yang
+- Massaman — Massaman curry | Mussaman | Massaman beef | Beef massaman | Matsaman | Massaman curry beef
 
-### Tier 2: common (30)
+### Tier 2: common (201)
 
-- Rogan josh — Lamb rogan josh
-- Madras — Madras curry
-- Jalfrezi — Chicken jalfrezi
-- Saag — Palak paneer | Saag paneer | Saag aloo
-- Dal — Dhal | Daal | Lentil curry | Dal makhani | Tarka dal
+- Rogan josh — Lamb rogan josh | Roghan josh | Rogan gosht | Rogan josht
+- Madras — Madras curry | Beef madras | Chicken madras | Lamb madras
+- Jalfrezi — Chicken jalfrezi | Jalfrazi | Jhal frezi
+- Saag — Sag | Palak | Palak paneer | Saag paneer | Saag aloo | Saag gosht | Sag paneer | Palak chicken | Sarson ka saag
+- Dal — Dhal | Daal | Lentil curry | Dal makhani | Tarka dal | Dahl | Daal tadka | Dal tadka | Tadka dal | Chana dal | Moong dal | Masoor dal | Toor dal | Dal fry | Dal bukhara
 - Biryani
-- Balti
-- Dopiaza — Do pyaza
-- Bhuna — Bhuna gosht
+- Balti — Chicken balti
+- Dopiaza — Do pyaza | Dupiaza | Dopiyaza
+- Bhuna — Bhuna gosht | Bhoona | Bhuna chicken
 - Phall — Phaal | Phal
-- Dhansak
+- Dhansak — Dhansaak | Lamb dhansak
 - Pasanda
-- Chana masala — Chole | Chickpea curry
+- Chana masala — Chole | Chickpea curry | Chole masala | Chhole | Chole bhature | Chickpea masala
 - Aloo gobi
-- Paneer tikka masala — Paneer butter masala | Matar paneer | Kadai paneer
-- Goan fish curry — Fish curry | Fish molee | Meen curry
-- Panang — Panang curry | Phanaeng
-- Yellow curry — Thai yellow curry
+- Paneer tikka masala — Paneer butter masala | Matar paneer | Kadai paneer | Paneer makhani | Shahi paneer | Mattar paneer | Mutter paneer
+- Goan fish curry — Fish curry | Fish molee | Meen curry | Prawn curry | Shrimp curry | Prawn malai curry | Chingri malai curry | Fish masala
+- Panang — Panang curry | Phanaeng | Penang curry | Panaeng
+- Yellow curry — Thai yellow curry | Gaeng kari | Kaeng kari
 - Jungle curry — Gaeng pa
-- Khao soi
-- Japanese curry — Katsu curry | Kare raisu | Curry rice
-- Laksa — Curry laksa
-- Rendang — Beef rendang
-- Gulai
+- Khao soi — Khao soi gai | Khao soy
+- Japanese curry — Katsu curry | Kare raisu | Curry rice | Karē | Kare rice | Curry udon | Katsu kare
+- Laksa — Curry laksa | Curry mee | Laksa lemak | Curry noodles
+- Rendang — Beef rendang | Chicken rendang | Rendang daging
+- Gulai — Gulai kambing
 - Fish head curry
-- Chicken curry
+- Chicken curry — Kari ayam | Jamaican curry | Jamaican curry chicken
 - Beef curry
 - Lamb curry
-- Goat curry
+- Goat curry — Curried goat
 - Mutton curry
+- Pork curry
+- Duck curry — Trinidad curry | Trini curry
+- Egg curry — Anda curry
+- Vegetable curry — Veg curry
+- Potato curry — Aloo curry
+- Cauliflower curry
+- Pumpkin curry
+- Mushroom curry
+- Tofu curry
+- Crab curry
+- Lobster curry
+- Squid curry
+- Octopus curry
+- Mussel curry
+- Jackfruit curry
+- Coconut curry
+- Butter paneer
+- Methi chicken — Methi malai
+- Murgh musallam
+- Kashmiri curry
+- Yakhni
+- Gushtaba
+- Rista
+- Dum aloo
+- Aloo matar
+- Aloo baingan
+- Bhindi masala — Bhindi
+- Navratan
+- Mixed vegetable curry
+- Kadhi — Kadhi pakora
+- Rajma — Rajma masala
+- Kaali dal — Dal makhni
+- Kolhapuri — Chicken Kolhapuri | Kolhapuri curry
+- Malvani — Malvani curry
+- Saoji
+- Chicken xacuti
+- Cafreal — Chicken cafreal
+- Goan prawn curry
+- Ambot tik
+- Caldine
+- Kerala fish curry — Meen moilee | Fish moilee
+- Kerala beef curry — Beef fry
+- Thalassery
+- Mappas
+- Stew — Ishtu | Kerala stew
+- Korma Kerala
+- Chicken stew
+- Mutton sukka
+- Kori gassi
+- Gongura mutton — Gongura
+- Hyderabadi haleem
+- Mirchi ka salan
+- Bagara baingan
+- Kozhi curry — Kozhi kuzhambu
+- Kuzhambu — Kulambu
+- Vatha kuzhambu
+- Mor kuzhambu
+- Puli kuzhambu
+- Ennai kathirikai
+- Chettinad pepper chicken
+- Pepper chicken
+- Pepper beef
+- Kosha
+- Shorshe ilish — Shorshe maach
+- Chingri malaikari
+- Dum pukht
+- Rezala
+- Chicken rezala
+- Kalia
+- Daab chingri
+- Dalna
+- Champaran mutton — Ahuna mutton
+- Laal maas
+- Safed maas
+- Junglee maas
+- Nalli nihari
+- Paya
+- Gosht
+- Mutton korma
+- Mutton rogan josh
+- Kosha mutton
+- Kashmiri dum aloo
+- Pork sorpotel
+- Parsi dhansak
+- Pakistani curry
+- Peshawari karahi
+- Shinwari karahi
+- Aloo gosht
+- Handi — Chicken handi
+- Achari — Achari chicken | Achar gosht
+- Bhuna keema
+- Nepali curry — Nepalese curry
+- Jhol momo
+- Kukhura ko masu
+- Bangladeshi curry
+- Kala bhuna
+- Mezbani beef — Mezban
+- Shatkora
+- Lamb shatkora
+- Sri Lankan black pork curry
+- Polos — Jackfruit polos
+- Burmese chicken curry
+- Burmese pork curry — Wet thar hin
+- Gaeng tai pla
+- Kaeng pa
+- Choo chee — Chu chee curry
+- Gaeng om
+- Gaeng massaman
+- Kaeng kati
+- Kaeng liang
+- Kaeng tai pla
+- Kaeng khae
+- Cambodian curry — Samlor kari
+- Kari sach moan
+- Lao curry — Kaeng
+- Vietnamese curry — Cà ri gà
+- Malaysian curry
+- Kari kambing
+- Kari kepala ikan
+- Kari ikan
+- Kapitan curry — Chicken kapitan
+- Devil's curry — Curry debal | Curry Devil
+- Gulai ikan
+- Gulai nangka
+- Kare ayam
+- Indonesian curry
+- Rendang ayam
+- Singapore curry — Singapore chicken curry
+- Fish head curry Singapore
+- Chinese curry — Chip shop curry sauce
+- Hong Kong curry — Curry fish balls
+- Curry beef brisket
+- Macanese curry
+- Chinese chicken curry
+- Japanese beef curry
+- Soup curry
+- Keema curry Japanese — Dry curry
+- Korean curry — Kare rice Korean | Ottogi curry
+- Filipino curry — Chicken curry Filipino | Ginataang manok
+- Fijian chicken curry
+- Fiji goat curry
+- Mauritian curry — Kari
+- Seychelles curry
+- Cape Malay curry — Cape Malay
+- Durban curry
+- Mutton curry Durban
+- Curry chicken Trini
+- Curry crab and dumplings
+- Roti and curry — Buss up shut
+- Guyanese curry
+- Curried mutton
+- Ethiopian curry — Key wat | Siga wat
+- Zigni
+- Kenyan curry — Kuku paka
+- Swahili curry
+- Somali curry — Suqaar
+- Malawian curry
+- Mozambican curry — Galinha à zambeziana
+- Mulligatawny — Mulligatawny soup
+- Country Captain chicken
+- Curry and chips — Chips and curry sauce
+- Curry sausages — Curried sausages
+- Curried egg — Curried eggs
+- Curried prawns
+- Curried scallops — Curried scallop pie
+- Curried chicken
+- Curried beef
+- Curried lamb
+- Curried vegetables
+- Curried mince
+- Curried tripe
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (56)
 
 - Curry goat — Jamaican curry goat
 - Bunny chow
-- Doro wat — Wat
-- Kofta curry — Malai kofta
+- Doro wat — Wat | Doro wot | Misir wat | Misir wot
+- Kofta curry — Malai kofta | Meatball curry | Kofte
 - Nihari
-- Karahi — Kadai chicken | Kadai
+- Karahi — Kadai chicken | Kadai | Chicken karahi | Kadhai | Kadai gosht | Karahi gosht | Karahi chicken | Chicken korai
 - Haleem
-- Keema — Keema matar | Kheema
-- Sambar — Sambhar
+- Keema — Keema matar | Kheema | Kheema matar | Qeema | Mince curry
+- Sambar — Sambhar | Sambaar
 - Rasam
-- Avial
-- Kerala curry — Kerala chicken curry | Chicken chettinad | Chettinad
+- Avial — Aviyal
+- Kerala curry — Kerala chicken curry | Chicken chettinad | Chettinad | Chettinad chicken | Chicken chettinadu
 - Xacuti
 - Sorpotel
-- Kosha mangsho
-- Machher jhol
+- Kosha mangsho — Kosha mangso
+- Machher jhol — Maacher jhol | Macher jhol
 - Pindi chana
-- Kaeng som — Sour curry
-- Gaeng hung lay — Hung lay
-- Amok — Fish amok
+- Kaeng som — Sour curry | Gaeng som | Gaeng som pla
+- Gaeng hung lay — Hung lay | Kaeng hang le | Hang lay curry | Gaeng hang lay
+- Amok — Fish amok | Amok trey
 - Burmese curry — Ohn no khao swe
-- Sri Lankan curry — Kottu | Black pork curry
+- Sri Lankan curry — Kottu | Black pork curry | Black curry | Sri Lankan chicken curry
 - Thai curry
 - Indian curry
 - Curry puff
 - Curry sauce — Chip shop curry
 - Fiji curry — Fijian curry
+- Asam pedas
+- Opor ayam
+- Kurma ayam
+- Gulai otak
+- Kalio
+- Shiro wat — Shiro
+- Mchuzi
+- Curry conch
+- Sev tamatar
+- Undhiyu
+- Gatte ki sabzi
+- Kootu
+- Shukto
+- Chorchori
+- Ghugni
+- Parippu
+- Ambul thiyal
+- Kiri hodi — Sothi
+- Saagu
+- Pulusu
+- Baingan bharta
+- Chicken chaap — Chaap
+- Sali boti
+- Curry ramen
+- Currywurst
+- Bobotie
+- Curry pie — Curry pies
+- Curry bread — Kare pan
+- Dal bhat
 
 ### Tier 6: rare jackpots (1)
 

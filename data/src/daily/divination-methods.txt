@@ -4,57 +4,61 @@ category: language
 flavor: Tea leaves, tarot and the entrails of a goat. The deep knows your future. It is wet.
 rules: Any method of fortune-telling or divination, by its name, including the -mancy words.
 ---
-1 Tarot | Tarot cards | Tarot reading
-1 Palm reading | Palmistry | Reading palms | Chiromancy
-1 Astrology | Horoscope | Horoscopes | Star signs
-1 Crystal ball | Crystal gazing | Scrying
-1 Tea leaves | Tea leaf reading | Tasseography | Reading tea leaves
-1 Ouija board | Ouija
+1 Tarot | Tarot cards | Tarot reading | Taro cards | Tarrot | Tarot card reading | Tarot spread | Reading tarot
+1 Palm reading | Palmistry | Reading palms | Chiromancy | Palmestry | Reading your palm | Hand reading | Chirology
+1 Astrology | Horoscope | Horoscopes | Star signs | Astrologer | Zodiac signs | Birth chart | Natal chart | Western astrology | Reading the stars | Zodiac
+1 Crystal ball | Crystal gazing | Scrying | Crystallomancy | Scrying mirror | Black mirror | Mirror gazing | Catoptromancy
+1 Tea leaves | Tea leaf reading | Tasseography | Reading tea leaves | Tea leaf | Tasseomancy | Coffee grounds | Reading coffee grounds | Turkish coffee reading
+1 Ouija board | Ouija | Spirit board | Talking board | Weegee board
 2~ Magic 8 Ball | Magic eight ball | 8 Ball :: A toy, but people still shake it for answers. The deep allows it.
-2 Fortune cookie | Fortune cookies
-2 I Ching
-2 Runes | Rune casting | Rune stones
-2 Numerology
-2 Necromancy
-2 Pendulum | Pendulum dowsing
-2 Dowsing | Water divining | Divining rod
-2~ Coin toss | Flipping a coin | Heads or tails :: Less telling than deciding, but the deep allows it.
-2 Dice | Throwing dice | Cleromancy | Casting lots
-2 Bones | Throwing the bones | Osteomancy
-2 Oracle | Oracle of Delphi | Pythia | Delphi
-2 Augury | Bird signs | Reading birds
-2 Entrails | Haruspicy | Extispicy | Reading entrails
-2 Oracle bones | Pyromancy
-2 Dream interpretation | Oneiromancy | Dreams
-2 Cartomancy | Playing cards | Card reading
+2 Fortune cookie | Fortune cookies | Fortune cookie message
+2 I Ching | Yi Jing | Book of Changes
+2 Runes | Rune casting | Rune stones | Rune reading | Norse runes
+2 Numerology | Numerologist | Life path number
+2 Necromancy | Speaking to the dead
+2 Pendulum | Pendulum dowsing | Pendulum reading
+2 Dowsing | Water divining | Divining rod | Water witching | Dowsing rods | Water dowsing
+2~ Coin toss | Flipping a coin | Heads or tails | Coin flip | Toss a coin :: Less telling than deciding, but the deep allows it.
+2 Dice | Throwing dice | Cleromancy | Casting lots | Dice throwing | Astragalomancy | Knucklebones
+2 Bones | Throwing the bones | Osteomancy | Bone throwing | Bone reading | Scapulimancy
+2 Oracle | Oracle of Delphi | Pythia | Delphi | Delphic oracle | Consulting an oracle | Sibyl | Sibylline Books
+2 Augury | Bird signs | Reading birds | Auspices | Auspicy | Flight of birds | Augurs
+2 Entrails | Haruspicy | Extispicy | Reading entrails | Liver reading | Hepatoscopy | Hepatomancy | Animal entrails
+2 Oracle bones | Pyromancy | Plastromancy
+2 Dream interpretation | Oneiromancy | Dreams | Dream reading | Reading dreams | Dream analysis
+2 Cartomancy | Playing cards | Card reading | Lenormand | Lenormand cards | Oracle cards | Angel cards
 2 Lithomancy
-2 Geomancy
+2 Geomancy | Sand divination
 2 Hydromancy
 2 Aeromancy
-2 Capnomancy | Smoke reading
-2 Ceromancy | Wax reading | Molybdomancy | Molten lead
-2 Bibliomancy
+2 Capnomancy | Smoke reading | Libanomancy
+2 Ceromancy | Wax reading | Molybdomancy | Molten lead | Candle wax | Wax dripping | Lead pouring | Bleigiessen
+2 Bibliomancy | Sortes Biblicae
 2 Rhabdomancy
 2 Ornithomancy
 3 Alectryomancy | Alectromancy
 3~ Phrenology :: Reading character, not the future, from bumps on the head. The deep allows it.
-3 Face reading | Physiognomy
+3 Face reading | Physiognomy | Mien shiang | Metoposcopy
 3 Graphology | Handwriting analysis
 3+ Psychic | Clairvoyance / Clairvoyant / Second sight | Medium | Séance / Seance
-3 Prophecy | Prophet | Visions
+3 Prophecy | Prophet | Visions | Prophesy | Seers | Psychic reading | Channelling | Channeling | ESP | Precognition | Premonition
 3~ Nostradamus :: A prophet, not a method, but the deep allows it.
-3 Daisy petals | He loves me, he loves me not | Pulling petals
-3 Wishbone
-3~ Groundhog Day :: A rodent forecasting spring. The deep allows it.
+3 Daisy petals | He loves me, he loves me not | Pulling petals | Loves me, loves me not | She loves me, she loves me not
+3 Wishbone | Breaking the wishbone
+3~ Groundhog Day | Groundhog | Punxsutawney Phil :: A rodent forecasting spring. The deep allows it.
 3~ Paul the Octopus :: An octopus who picked World Cup winners. Kin of the deep, so it is allowed.
 3~ Feng shui :: More arranging than foretelling. The deep allows it.
-3 Chinese zodiac | Bazi | Four Pillars
-3 Vedic astrology | Jyotisha
-3 Kau cim | Chien tung | Fortune sticks | Kau chim
+3 Chinese zodiac | Bazi | Four Pillars | Chinese astrology | Zi wei dou shu / Purple Star astrology
+3 Vedic astrology | Jyotisha | Jyotish | Hindu astrology | Indian astrology
+3 Kau cim | Chien tung | Fortune sticks | Kau chim | Chi chi sticks | Lottery poetry | Chinese fortune sticks | Kau cim sticks
 3 Omikuji
-3 Ifá | Ifa
-3 Sortes | Sortes Virgilianae
+3 Ifá | Ifa | Ifa divination | Opele | Merindinlogun | Dilogun
+3 Sortes | Sortes Virgilianae | Sortes Homericae
 3 Ailuromancy | Cat behaviour
 3 Myomancy
 6 Tyromancy | Tiromancy :: Telling the future from cheese, by the holes, the mould or how it curdles. It was mentioned by ancient writers, though few seem to have tried it.
 x Fortune | Future | Fate | Destiny | Luck | Magic | Witch :: Which method? The deep wants a name.
+# Widened 29 Nov 2026
+2+ Tarot of Marseille / Tarot de Marseille | Rider-Waite / Rider-Waite tarot / Rider Waite | Thoth tarot | Major Arcana | Arithmancy | Gematria | Onomancy / Onomatomancy | Aleuromancy | Alphitomancy | Amniomancy | Anthropomancy | Apantomancy | Armomancy | Astromancy | Austromancy | Belomancy | Botanomancy | Brontomancy | Causimancy | Cephalomancy | Chalcomancy | Chronomancy | Cledonomancy | Cleidomancy | Coscinomancy | Critomancy | Crithomancy | Cromniomancy | Cubomancy | Dactylomancy | Daphnomancy | Demonomancy | Gastromancy | Gyromancy | Halomancy | Hippomancy | Ichthyomancy | Lampadomancy | Lecanomancy | Margaritomancy | Metopomancy | Moleosophy | Nephomancy | Oenomancy | Oinomancy | Omphalomancy | Oneirocritica | Onychomancy | Ophiomancy | Oomancy / Ovomancy / Egg reading | Pegomancy | Phyllomancy / Phyllorhodomancy | Psychomancy | Pyroscopy | Rhapsodomancy | Sciomancy | Selenomancy | Sideromancy | Spodomancy | Stichomancy | Sycomancy | Tephramancy | Theomancy | Uromancy | Xylomancy | Zoomancy | Felidomancy | Cynomancy | Arachnomancy | Entomomancy | Myrmomancy | Spatulamancy | Logarithmancy | Meteoromancy | Ceraunoscopy | Podomancy / Foot reading | Iridology / Eye reading | Moles / Mole reading | Birthmarks | Shoulder blade reading | Apple peel / Apple peeling / Throwing apple peel | Nut burning | Mistletoe | Yarrow stalks | Bamboo sticks | Poe / Jiaobei / Moon blocks / Bwa bwei | Kola nut divination / Kola nuts | Opon Ifá / Divination tray | Sikidy | Horary astrology | Electional astrology | Mundane astrology | Natal astrology | Sidereal astrology | Mayan calendar / Mayan astrology / Tzolk'in | Aztec calendar | Celtic tree astrology / Ogham / Ogham divination | Haruspex | Lots / Urim and Thummim / Urim | Teraphim | Lekanomancy | Sieve and shears | Ring and thread / Wedding ring pendulum / Pregnancy pendulum | Ring on a string | Needle test | Chinese gender chart / Chinese birth chart | Weather lore / Red sky at night / Woolly bear caterpillar / Persimmon seeds | Obsidian mirror / John Dee's mirror | Shew stone | Automatic writing | Planchette | Table tipping / Table turning | Biorhythms | MASH / M.A.S.H. | Cootie catcher / Fortune teller paper / Chatterbox / Paper fortune teller | Zoltar / Zoltar machine / Fortune teller machine | Dandelion clock / Dandelion | Apple seeds | Cherry stones / Tinker tailor | Buttons / Tinker tailor soldier sailor | Magpie rhyme / One for sorrow | Oracle at Dodona / Dodona | Oracle of Siwa / Siwa / Ammon | Oracle of Trophonius | Cumaean Sibyl | Babylonian astrology | Omen texts / Enuma Anu Enlil | Pyroscapulimancy | Kumalak | Bhrigu Samhita / Nadi astrology / Nadi leaf reading | Parrot astrology / Parrot fortune telling | Kili josiyam | Palm leaf reading | Tibetan mo / Mo divination | Sangomas / Sangoma | Vision quest | Oracle trance / Nechung Oracle
+# Widened 29 Nov 2026
+3+ Cowrie shells / Cowrie shell divination / Cowries

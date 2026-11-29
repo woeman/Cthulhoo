@@ -6,91 +6,91 @@ Rules: Any city or town in Germany, by its English or German name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (411 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Berlin
-- Munich — München | Muenchen
-- Hamburg
-- Frankfurt — Frankfurt am Main
-- Cologne — Köln | Koeln
+- Berlin — East Berlin | West Berlin
+- Munich — München | Muenchen | Minga
+- Hamburg — Hamburgh | Free and Hanseatic City of Hamburg
+- Frankfurt — Frankfurt am Main | Frankfort | Mainhattan
+- Cologne — Köln | Koeln | Koln am Rhein | Colonia
 
 ### Tier 2: common (11)
 
-- Düsseldorf — Duesseldorf
+- Düsseldorf — Duesseldorf | Dusseldorph
 - Stuttgart
 - Dresden
 - Leipzig
 - Bonn
 - Heidelberg
-- Nuremberg — Nürnberg
-- Hanover — Hannover
+- Nuremberg — Nürnberg | Nuremburg | Nuernberg
+- Hanover — Hannover | Hanovre
 - Dortmund
 - Bremen
 - Essen
 
-### Tier 3: known to fans (94)
+### Tier 3: known to fans (394)
 
 - Aachen — Aix-la-Chapelle
 - Bamberg
 - Bayreuth
-- Würzburg
+- Würzburg — Wuerzburg | Wurtzburg
 - Rothenburg ob der Tauber — Rothenburg
-- Regensburg
+- Regensburg — Ratisbon
 - Augsburg
 - Freiburg — Freiburg im Breisgau
-- Baden-Baden
+- Baden-Baden — Baden
 - Karlsruhe
 - Mannheim
-- Mainz
+- Mainz — Mayence
 - Wiesbaden
-- Trier
-- Koblenz
+- Trier — Treves
+- Koblenz — Coblenz
 - Kiel
-- Lübeck
+- Lübeck — Luebeck
 - Rostock
 - Potsdam
 - Weimar
 - Erfurt
 - Jena
 - Magdeburg
-- Halle
+- Halle — Halle an der Saale | Halle (Saale)
 - Wolfsburg
 - Ingolstadt
 - Gelsenkirchen
 - Bochum
 - Duisburg
 - Wuppertal
-- Münster
-- Osnabrück
-- Göttingen
+- Münster — Muenster
+- Osnabrück — Osnabrueck
+- Göttingen — Goettingen
 - Kassel
 - Braunschweig — Brunswick
 - Hamelin — Hameln
 - Oberammergau
 - Garmisch-Partenkirchen — Garmisch
 - Berchtesgaden
-- Füssen
+- Füssen — Fuessen
 - Passau
 - Ulm
 - Konstanz — Constance
-- Tübingen
+- Tübingen — Tuebingen
 - Chemnitz — Karl-Marx-Stadt
 - Zwickau
-- Görlitz
+- Görlitz — Goerlitz
 - Meissen
 - Wittenberg — Lutherstadt Wittenberg
 - Eisenach
 - Worms
 - Speyer
-- Mönchengladbach
+- Mönchengladbach — Moenchengladbach | Gladbach
 - Leverkusen
 - Hoffenheim — Sinsheim
 - Kaiserslautern
-- Saarbrücken
+- Saarbrücken — Saarbruecken
 - Oldenburg
 - Schwerin
 - Stralsund
@@ -103,19 +103,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quedlinburg
 - Dessau
 - Marburg
-- Gießen
+- Gießen — Gieszen
 - Darmstadt
 - Heilbronn
 - Pforzheim
 - Offenbach
 - Herzogenaurach
 - Dachau
-- Nördlingen
+- Nördlingen — Noerdlingen
 - Dinkelsbühl
 - Lindau
 - Cochem
 - Bacharach
-- Rüdesheim
+- Rüdesheim — Ruedesheim | Rüdesheim am Rhein
 - Bernkastel-Kues
 - Solingen
 - Krefeld
@@ -124,10 +124,310 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fulda
 - Coburg
 - Erlangen
-- Fürth
+- Fürth — Fuerth
 - Bautzen
 - Cottbus
 - Frankfurt an der Oder — Frankfurt Oder
+- Hamm
+- Hagen
+- Herne
+- Neuss
+- Oberhausen
+- Mülheim an der Ruhr — Mülheim | Muelheim
+- Recklinghausen
+- Bottrop
+- Remscheid
+- Bergisch Gladbach
+- Moers
+- Witten
+- Iserlohn
+- Gütersloh — Guetersloh
+- Düren
+- Ratingen
+- Lünen
+- Marl
+- Velbert
+- Minden
+- Detmold
+- Lippstadt
+- Arnsberg
+- Soest
+- Bocholt
+- Dorsten
+- Unna
+- Castrop-Rauxel
+- Gladbeck
+- Viersen
+- Troisdorf
+- Kerpen
+- Bergheim
+- Grevenbroich
+- Euskirchen
+- Siegburg
+- Sankt Augustin — St Augustin
+- Brühl
+- Wesel
+- Kleve — Cleves
+- Emmerich
+- Xanten
+- Monschau
+- Königswinter
+- Brilon
+- Winterberg
+- Meschede
+- Olpe
+- Lüdenscheid
+- Menden
+- Ahlen
+- Beckum
+- Rheine
+- Ibbenbüren
+- Coesfeld
+- Borken
+- Herford
+- Bad Salzuflen
+- Höxter
+- Warburg
+- Bad Münstereifel
+- Salzgitter
+- Celle
+- Lüneburg — Lueneburg
+- Wilhelmshaven
+- Delmenhorst
+- Emden
+- Lingen
+- Nordhorn
+- Wolfenbüttel
+- Peine
+- Gifhorn
+- Stade
+- Verden
+- Uelzen
+- Leer
+- Aurich
+- Norden
+- Papenburg
+- Vechta
+- Cloppenburg
+- Neumünster
+- Norderstedt
+- Elmshorn
+- Pinneberg
+- Itzehoe
+- Husum
+- Schleswig
+- Heide
+- Rendsburg
+- Eckernförde
+- Bad Segeberg
+- Ahrensburg
+- Westerland
+- Neubrandenburg
+- Greifswald
+- Güstrow
+- Neustrelitz
+- Waren
+- Ludwigslust
+- Bergen auf Rügen
+- Binz
+- Brandenburg an der Havel — Brandenburg
+- Eberswalde
+- Oranienburg
+- Eisenhüttenstadt
+- Schwedt
+- Senftenberg
+- Fürstenwalde
+- Neuruppin
+- Luckenwalde
+- Halberstadt
+- Wernigerode
+- Stendal
+- Naumburg
+- Merseburg
+- Weißenfels
+- Bitterfeld
+- Köthen
+- Bernburg
+- Sangerhausen
+- Eisleben — Lutherstadt Eisleben
+- Zeitz
+- Salzwedel
+- Tangermünde
+- Gera
+- Gotha
+- Nordhausen
+- Suhl
+- Mühlhausen
+- Ilmenau
+- Altenburg
+- Arnstadt
+- Saalfeld
+- Sonneberg
+- Meiningen
+- Rudolstadt
+- Schmalkalden
+- Plauen
+- Freiberg
+- Pirna
+- Hoyerswerda
+- Riesa
+- Radebeul
+- Freital
+- Zittau
+- Annaberg-Buchholz
+- Torgau
+- Grimma
+- Döbeln
+- Glauchau
+- Delitzsch
+- Markkleeberg
+- Kamenz
+- Weißwasser
+- Oschatz
+- Hanau
+- Rüsselsheim
+- Bad Homburg
+- Wetzlar
+- Limburg
+- Oberursel
+- Rodgau
+- Dreieich
+- Bensheim
+- Bad Nauheim
+- Friedberg
+- Hofheim
+- Bad Hersfeld
+- Eschwege
+- Alsfeld
+- Herborn
+- Dillenburg
+- Korbach
+- Fritzlar
+- Kronberg
+- Ludwigshafen
+- Neuwied
+- Bad Kreuznach
+- Pirmasens
+- Zweibrücken
+- Landau
+- Neustadt an der Weinstraße — Neustadt
+- Frankenthal
+- Idar-Oberstein
+- Bingen
+- Andernach
+- Mayen
+- Bad Ems
+- Boppard
+- Oberwesel
+- Sankt Goar — St Goar
+- Bad Dürkheim
+- Bitburg
+- Wittlich
+- Montabaur
+- Neunkirchen
+- Homburg
+- Völklingen
+- St. Ingbert — Sankt Ingbert
+- Merzig
+- Saarlouis
+- Reutlingen
+- Esslingen
+- Ludwigsburg
+- Sindelfingen
+- Böblingen
+- Göppingen
+- Schwäbisch Gmünd
+- Schwäbisch Hall
+- Aalen
+- Heidenheim
+- Ravensburg
+- Friedrichshafen
+- Offenburg
+- Villingen-Schwenningen
+- Rastatt
+- Lörrach
+- Weil am Rhein
+- Singen
+- Rottweil
+- Tuttlingen
+- Kehl
+- Bruchsal
+- Weinheim
+- Schwetzingen
+- Waiblingen
+- Nürtingen
+- Leonberg
+- Biberach
+- Bad Mergentheim
+- Wertheim
+- Meersburg
+- Überlingen
+- Triberg
+- Titisee-Neustadt
+- Gengenbach
+- Bietigheim-Bissingen
+- Metzingen
+- Calw
+- Freudenstadt
+- Maulbronn
+- Ladenburg
+- Rosenheim
+- Landshut
+- Kempten
+- Kaufbeuren
+- Memmingen
+- Neu-Ulm
+- Schweinfurt
+- Aschaffenburg
+- Hof
+- Ansbach
+- Straubing
+- Deggendorf
+- Amberg
+- Weiden
+- Freising
+- Erding
+- Starnberg
+- Bad Reichenhall
+- Bad Tölz
+- Mittenwald
+- Oberstdorf
+- Schwangau
+- Kitzingen
+- Kulmbach
+- Lichtenfels
+- Forchheim
+- Neumarkt
+- Schwabach
+- Eichstätt
+- Neuburg an der Donau
+- Donauwörth
+- Dillingen
+- Günzburg
+- Landsberg am Lech — Landsberg
+- Fürstenfeldbruck
+- Germering
+- Bad Kissingen
+- Bad Windsheim
+- Iphofen
+- Volkach
+- Miltenberg
+- Altötting
+- Burghausen
+- Traunstein
+- Prien am Chiemsee
+- Bad Aibling
+- Wasserburg am Inn
+- Murnau
+- Weilheim
+- Kelheim
+- Cham
+- Selb
+- Wunsiedel
+- Herrsching
+- Garching
+- Unterhaching
+- Wolfratshausen
 
 ### Tier 6: rare jackpots (1)
 

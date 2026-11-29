@@ -4,51 +4,51 @@ category: geography
 flavor: Fiords, geysers and a lot of sheep. The deep keeps watch along both islands' long coasts.
 rules: Any city, town or village in New Zealand, by its English or Māori name.
 ---
-1 Auckland | Tāmaki Makaurau
-1 Wellington | Te Whanganui-a-Tara
-1 Christchurch | Ōtautahi
-1 Queenstown
-2 Rotorua
-2 Dunedin | Ōtepoti
-2 Hamilton | Kirikiriroa
-2 Napier
-2 Nelson
+1 Auckland | Tāmaki Makaurau | Akarana | Aukland | Tamaki
+1 Wellington | Te Whanganui-a-Tara | Welly | Pōneke | Wellie
+1 Christchurch | Ōtautahi | Chch
+1 Queenstown | Tāhuna | Queenstown NZ
+2 Rotorua | Rotovegas | Te Rotorua-nui-a-Kahumatamomoe
+2 Dunedin | Ōtepoti | Dunners | Mōtū
+2 Hamilton | Kirikiriroa | The Tron
+2 Napier | Ahuriri
+2 Nelson | Whakatū
 2 Tauranga
 2 Wanaka | Wānaka
-2 Invercargill
-2 Palmerston North | Palmy
-2 Hastings
-2 New Plymouth
-2 Taupō | Taupo
-2 Gisborne
-2 Whangārei | Whangarei
+2 Invercargill | Waihōpai | Invers | Murihiku
+2 Palmerston North | Palmy | Palmerston Nth | Te Papaioea | Papaioea
+2 Hastings | Heretaunga
+2 New Plymouth | Ngāmotu
+2 Taupō | Taupo | Taupo-nui-a-Tia
+2 Gisborne | Tūranga | Tūranganui-a-Kiwa | Gizzy
+2 Whangārei | Whangarei | Whangarei Heads
 2 Kaikōura | Kaikoura
-2 Blenheim
-2 Timaru
+2 Blenheim | Waiharakeke
+2 Timaru | Te Tihi-o-Maru
 2 Whanganui | Wanganui
-3 Picton
-3 Greymouth
+3 Picton | Waitohi
+3 Greymouth | Māwhera
 3 Hokitika
 3 Westport
-3 Oamaru
+3 Oamaru | Te Oha-a-Maru
 3 Ashburton
 3 Masterton
 3 Levin
-3 Lower Hutt | Hutt | Upper Hutt
+3 Lower Hutt | Hutt | Upper Hutt | Te Awakairangi
 3 Porirua
-3 Paraparaumu | Kapiti
+3 Paraparaumu | Kapiti | Paraparaumu Beach | Raumati
 3 Te Anau
 3 Arrowtown
 3 Cromwell
 3 Alexandra
 3 Akaroa
 3 Hanmer Springs
-3 Franz Josef | Waiau
+3 Franz Josef | Waiau | Franz Josef Glacier
 3 Fox Glacier
-3 Milford Sound | Piopiotahi
+3 Milford Sound | Piopiotahi | Milford
 3 Paihia
-3 Russell | Kororāreka
-3 Kerikeri
+3 Russell | Kororāreka | Okiato
+3 Kerikeri | Kerikeri Mission
 3 Waitangi
 3 Kaitaia
 3 Coromandel
@@ -67,8 +67,8 @@ rules: Any city, town or village in New Zealand, by its English or Māori name.
 3 Gore
 3 Bluff
 3 Twizel
-3 Tekapo | Lake Tekapo
-3 Mount Cook Village | Aoraki
+3 Tekapo | Lake Tekapo | Takapō
+3 Mount Cook Village | Aoraki | Mount Cook | Aoraki Mount Cook village
 3 Methven
 3 Rangiora
 3 Kaiapoi
@@ -80,7 +80,7 @@ rules: Any city, town or village in New Zealand, by its English or Māori name.
 3 Wairoa
 3 Ōpōtiki | Opotiki
 3 Whakatāne | Whakatane
-3 Mount Maunganui | The Mount
+3 Mount Maunganui | The Mount | Mt Maunganui | Mauao
 3 Katikati
 3 Te Puke
 3 Huntly
@@ -97,7 +97,7 @@ rules: Any city, town or village in New Zealand, by its English or Māori name.
 3 Kumara
 3 Ross
 3 Haast
-3 Oban | Stewart Island
+3 Oban | Stewart Island | Rakiura
 3 Kawakawa
 3 Ōhope | Ohope
 3 Paeroa
@@ -112,3 +112,5 @@ rules: Any city, town or village in New Zealand, by its English or Māori name.
 6 Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu | Taumata :: A hill in Hawke's Bay with the world's longest place name, 85 letters, telling of Tamatea playing his flute to his loved one.
 x New Zealand | Aotearoa | North Island | South Island | Te Ika-a-Māui | Te Waipounamu | Fiordland | Canterbury | Otago | Waikato | Northland :: An island or region, not a town.
 x Sydney | Melbourne | Brisbane | Hobart | Perth | Suva | Nouméa :: A good town, but across the ditch.
+# Widened 29 Nov 2026
+2+ Te Aroha | Morrinsville | Putāruru / Putaruru | Tīrau / Tirau | Taumarunui | Tūrangi / Turangi | National Park / National Park Village | Raetihi | Waiouru | Hunterville | Mangaweka | Waipukurau | Waipawa | Havelock North | Clive | Taradale | Tolaga Bay | Tokomaru Bay | Te Araroa | Hicks Bay | Te Kaha | Kawerau | Edgecumbe | Matatā / Matata | Te Teko | Ngongotahā / Ngongotaha | Reporoa | Ōmokoroa / Omokoroa | Waihī Beach / Waihi Beach | Whangamatā / Whangamata | Tairua | Pauanui | Hahei | Kūaotunu | Ngatea | Kaiaua | Pōkeno / Pokeno | Tuakau | Waiuku | Papakura | Manurewa | Ōtāhuhu / Otahuhu | Onehunga | Ōrewa / Orewa | Whangaparāoa / Whangaparaoa | Silverdale | Helensville | Kumeū / Kumeu | Huapai | Wellsford | Mangawhai | Waipu | Ruakākā / Ruakaka | Kaiwaka | Maungaturoto | Paparoa | Ruawai | Kaikohe | Moerewa | Ōkaihau | Kaeo | Whangaroa | Mangonui | Coopers Beach | Taipa | Ahipara | Awanui | Houhora | Pukenui | Te Kao | Ōpononi / Opononi | Ōmāpere / Omapere | Rawene | Kohukohu | Waimate North | Ngāruawāhia / Ngaruawahia | Te Kauwhata | Taupiri | Whatawhata | Ngāhinapouri | Pirongia | Kāwhia / Kawhia | Aotea | Piopio | Mōkau / Mokau | Waitara | Inglewood | Ōpunake / Opunake | Ōkato / Okato | Eltham | Pātea / Patea | Waverley | Manaia | Kaponga | Castlecliff | Sanson | Ōhau / Ohau | Shannon | Tokomaru | Ashhurst | Pahiatua | Woodville | Eketāhuna / Eketahuna | Carterton | Greytown | Castlepoint | Riversdale | Ngawi | Petone | Eastbourne | Wainuiomata | Stokes Valley | Tawa | Johnsonville | Karori | Island Bay | Miramar | Plimmerton | Pukerua Bay | Paekākāriki / Paekakariki | Te Horo | Foxton Beach | Himatangi | Havelock | Renwick | Seddon | Ward | Murchison | Mapua | Richmond | Brightwater | Wakefield | Tapawera | St Arnaud | Collingwood | Pōhara / Pohara | Kaiteriteri | Marahau | Karamea | Charleston | Punakaiki | Runanga | Blackball | Moana | Harihari | Whataroa | Okarito | Kaniere | Arthur's Pass / Arthurs Pass | Springfield | Darfield | Sheffield | Oxford | Amberley | Cheviot | Culverden | Waikari | Woodend | Pegasus | Rolleston | Lincoln | Leeston | Southbridge | Prebbleton | Halswell | Sumner | New Brighton | Diamond Harbour | Little River | Geraldine | Temuka | Pleasant Point | Fairlie | Waimate | Kurow | Ōmarama / Omarama | Ōtematata | Naseby | Ranfurly | Middlemarch | Palmerston | Waikouaiti | Karitane | Port Chalmers | Portobello | Brighton | Milton | Lawrence | Roxburgh | Clyde | Ophir | Bannockburn | Glenorchy | Kingston | Frankton | Lake Hāwea / Hawea | Luggate | Makarora | Owaka | Kaka Point | Papatowai | Tuatapere | Riverton / Aparima | Ōtautau / Otautau | Winton | Lumsden | Mossburn | Manapouri | Mataura | Wyndham | Edendale | Tokanui | Waikaia | Halfmoon Bay | Ōwhango | Whakapapa Village | Ōtāne | Takapau | Norsewood | Ormondville | Pōrangahau | Herbertville

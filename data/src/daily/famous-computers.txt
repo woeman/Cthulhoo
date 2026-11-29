@@ -5,14 +5,14 @@ flavor: Room-sized brains, beige boxes and voices that won't open the pod bay do
 rules: Any famous computer, computer model or AI from history, fiction or film, by its name.
 ---
 1 HAL 9000 | HAL | Hal
-1 Apple Macintosh | Macintosh | Mac | Apple Mac
-1 iMac
+1 Apple Macintosh | Macintosh | Mac | Apple Mac | Macintosh 128K | Original Macintosh | Mac Classic
+1 iMac | iMac G3 | Bondi Blue iMac
 1 ENIAC
-1 Deep Blue
+1 Deep Blue | IBM Deep Blue
 2 Commodore 64 | C64 | Commodore
-2 ZX Spectrum | Spectrum | Sinclair Spectrum
-2 Apple II | Apple 2 | Apple I | Apple 1
-2 IBM PC | IBM Personal Computer
+2 ZX Spectrum | Spectrum | Sinclair Spectrum | Speccy
+2 Apple II | Apple 2 | Apple I | Apple 1 | Apple IIe
+2 IBM PC | IBM Personal Computer | IBM 5150 | IBM PC XT | IBM PC AT
 2 Colossus
 2+~ Enigma machine | Enigma :: A cipher machine rather than a computer, but the deep allows it.
 2 Bombe | Turing's Bombe | Christopher
@@ -26,33 +26,33 @@ rules: Any famous computer, computer model or AI from history, fiction or film, 
 2+~ ChatGPT | Claude | Gemini :: An AI program rather than a machine. The deep lets it in.
 2 MacBook | MacBook Air | MacBook Pro | PowerBook | iBook
 2 Amiga | Commodore Amiga
-2 Atari ST | Atari 800 | Atari
-2 BBC Micro
-2 Raspberry Pi
-2 Cray-1 | Cray
+2 Atari ST | Atari 800 | Atari | Atari 400
+2 BBC Micro | BBC Microcomputer | Acorn BBC Micro
+2 Raspberry Pi | RasPi
+2 Cray-1 | Cray | Cray-2 | Cray supercomputer
 2 UNIVAC | UNIVAC I
-2 Analytical Engine | Difference Engine | Babbage's engine
+2 Analytical Engine | Difference Engine | Babbage's engine | Babbage's Analytical Engine | Babbage Difference Engine
 2+~ Antikythera mechanism | Antikythera :: An ancient Greek gear machine for the heavens, perhaps the first computer. The deep found it in a shipwreck.
 2 Z3 | Zuse Z3
 2 Manchester Baby | Baby | SSEM
 2 EDSAC
 2 CSIRAC
-2 Apollo Guidance Computer | AGC
+2 Apollo Guidance Computer | AGC | Apollo computer
 2 Lisa | Apple Lisa
 3 NeXT | NeXTcube
 3 Osborne 1
-3 TRS-80 | Tandy
+3 TRS-80 | Tandy | Trash-80
 3 Microbee
 3 Dick Smith VZ200 | VZ200
 3 Amstrad CPC | Amstrad
 3 MSX
-3 ThinkPad
+3 ThinkPad | IBM ThinkPad | Lenovo ThinkPad
 3 Chromebook
 3 Surface | Microsoft Surface
 3+~ Dell | Compaq | HP :: A maker rather than one computer. The deep lets it in.
 3+ Fugaku | Frontier | Summit | El Capitan
-3 Joshua | WOPR
-3 KITT | K.I.T.T.
+3 Joshua | WOPR | War Operation Plan Response
+3 KITT | K.I.T.T. | Knight Industries Two Thousand
 3 Holly
 3 Zen | Orac
 3 Ultron
@@ -60,7 +60,7 @@ rules: Any famous computer, computer model or AI from history, fiction or film, 
 3 Wintermute
 3 Multivac
 3~ Marvin :: The Paranoid Android, more robot than computer. The deep, too, is depressed.
-3 Master Control Program | MCP
+3 Master Control Program | MCP | Master Control
 3 GLaDOS
 3 SHODAN
 3 Cerebro
@@ -75,3 +75,10 @@ rules: Any famous computer, computer model or AI from history, fiction or film, 
 6 Mechanical Turk | The Turk :: A chess-playing machine that toured Europe from 1770, beating Napoleon. A human chess master was hiding inside it.
 x Computer | PC | Laptop | Desktop | Tablet | Phone | Smartphone | Robot | Calculator | AI :: Which computer? The deep wants a name.
 x Windows | Linux | macOS | Google | Microsoft | Apple | Intel | Nvidia :: A software or company name, not a computer.
+# Widened 29 Nov 2026
+3+ Commodore VIC-20 / VIC-20 | Commodore PET / PET | ZX81 / Sinclair ZX81 | ZX80 | Manchester Mark 1 | Ferranti Mark 1 | AlphaFold | Acorn Archimedes / Archimedes | Acorn Electron | Dragon 32 | Oric-1 / Oric | Jupiter Ace | Sinclair QL | Amstrad PCW | Sharp MZ-80K | Tandy Color Computer / CoCo | TI-99/4A | Coleco Adam | Apple III | Apple IIGS | Macintosh SE | Macintosh II | Macintosh Portable | Power Mac / Power Macintosh | Power Mac G4 Cube / G4 Cube | Mac Pro | Mac mini | Mac Studio | eMac | iPad | Apple Newton / Newton / MessagePad | PalmPilot / Palm Pilot | Psion | Altair 8800 / Altair | IMSAI 8080 | Kenbak-1 | Xerox Alto / Alto | Xerox Star | PDP-1 | PDP-8 | PDP-11 | VAX | IBM System/360 / System/360 | IBM 701 | IBM 704 | IBM 1401 | Harvard Mark I / ASCC | Atanasoff-Berry Computer / ABC | EDVAC | LEO / LEO I / Lyons Electronic Office | Pilot ACE | Whirlwind | SAGE | ILLIAC | MANIAC | JOHNNIAC | Ferranti Atlas / Atlas | CDC 6600 | Cray X-MP | Connection Machine | Blue Gene / IBM Blue Gene | Roadrunner | Tianhe-2 / Tianhe | Sunway TaihuLight | Earth Simulator | K computer | Aurora
+3+ Osborne Executive | Compaq Portable | Kaypro | Commodore 128 | Commodore Plus/4 | Commodore 16 | Amiga 500 | Amiga 1200 | Atari Falcon | NeXTstation | SGI Indy / Silicon Graphics | SPARCstation / Sun SPARCstation | IBM PS/2 | PCjr / IBM PCjr | Tandy 1000 | Gateway 2000 | Dell XPS | Alienware | HP Pavilion | VAIO / Sony VAIO | Toshiba Satellite | Eee PC / ASUS Eee PC | OLPC / XO laptop / One Laptop per Child | Surface Pro | EDSAC 2 | WREDAC | SILLIAC | UTECOM | Dick Smith Wizard | System 80 | Exidy Sorcerer | Amstrad 1512 | Sega SC-3000 | MSX2 | NEC PC-8801 / PC-88 | NEC PC-98 / PC-98 | Sharp X68000 | FM Towns | Elektronika BK / BK-0010 | Agat | Pravetz
+3+ Colossus Mark 2 | Lorenz cipher / Lorenz SZ42 / Tunny | Zuse Z1 / Z1 | Zuse Z4 / Z4 | Perceptron / Mark I Perceptron | ELIZA / Eliza | SHRDLU | Dendral | MYCIN | Shakey / Shakey the Robot | Chinook | Logic Theorist | Stockfish | Leela Chess Zero | AlphaStar | Libratus | Pluribus | Deep Crack | Pascaline | Stepped Reckoner | Curta | Hollerith tabulator / Hollerith machine
+3+~ Tay | Sydney / Bing Sydney | Bard | Copilot | Grok | Llama | DALL-E / Dall-E | GPT-4 / GPT-3 / GPT | Midjourney :: An AI program rather than a machine. The deep lets it in.
+3+ The Earth computer | Colossus Forbin / Colossus: The Forbin Project | Guardian | Alpha 60 | Proteus | Edgar | LCARS / Star Trek computer | The Machine | Red Queen | AM / Allied Mastercomputer | Mike / Mycroft Holmes | Neuromancer | The Matrix | The Architect | Agent Smith | AIDA | EDI | 343 Guilty Spark | Friend Computer | Eddie | Hactar | Pip-Boy / Pipboy | ZORAC | Dr Know | Gideon | Karen | Culture Minds | SID 6.7 | TRON | CLU | Sark | SAL 9000 | Auto / AUTO
+3+~ Data | Ash | Bishop | David | EVE | WALL-E | Baymax | Bender | Robby the Robot | R2-D2 | C-3PO | K-9 / K9 | Twiki | Vision :: A robot or android more than a computer, but there's a mind in the machine. The deep lets it in.

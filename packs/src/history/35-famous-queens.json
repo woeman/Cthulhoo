@@ -13,7 +13,12 @@
     "Elizabeth the Second",
     "The Queen",
     "Elizabeth Windsor",
-    "Lilibet"
+    "Lilibet",
+    "QE2",
+    "QEII",
+    "Elizabeth Alexandra Mary",
+    "Queen Elizabeth Two",
+    "Liz II"
    ],
    "tier": 1
   },
@@ -25,28 +30,41 @@
     "Virgin Queen",
     "Gloriana",
     "Good Queen Bess",
-    "Elizabeth Tudor"
+    "Elizabeth Tudor",
+    "QE1",
+    "QEI",
+    "Queen Bess",
+    "Gloriana Elizabeth",
+    "Elizabeth One"
    ],
    "tier": 1
   },
   {
    "answer": "Victoria",
    "aliases": [
-    "Queen Victoria"
+    "Queen Victoria",
+    "Victoria I",
+    "Queen Victoria of England",
+    "Empress of India",
+    "Alexandrina Victoria",
+    "Widow of Windsor"
    ],
    "tier": 1
   },
   {
    "answer": "Cleopatra",
    "aliases": [
-    "Cleopatra VII"
+    "Cleopatra VII",
+    "Queen Cleopatrapatra of Egypt",
+    "Cleo"
    ],
    "tier": 1
   },
   {
    "answer": "Marie Antoinette",
    "aliases": [
-    "Antoinette"
+    "Antoinette",
+    "Maria Antonia"
    ],
    "tier": 1
   },
@@ -54,7 +72,10 @@
    "answer": "Mary Queen of Scots",
    "aliases": [
     "Mary Stuart",
-    "Mary Stewart"
+    "Mary Stewart",
+    "Queen Mary of Scots",
+    "Mary I of Scotland",
+    "Mary of Scotland"
    ],
    "tier": 1
   },
@@ -62,7 +83,13 @@
    "answer": "Catherine the Great",
    "aliases": [
     "Catherine II",
-    "Ekaterina"
+    "Ekaterina",
+    "Catherine II of Russia",
+    "Empress Catherine",
+    "Catherine the Great of Russia",
+    "Ekaterina II",
+    "Yekaterina",
+    "Sophie of Anhalt-Zerbst"
    ],
    "tier": 2
   },
@@ -71,16 +98,26 @@
    "aliases": [
     "Boadicea",
     "Boudica",
-    "Buddug"
+    "Buddug",
+    "Boudicea",
+    "Boadicca",
+    "Queen of the Iceni"
    ],
    "tier": 2
   },
   {
    "answer": "Nefertiti",
+   "aliases": [
+    "Neferneferuaten"
+   ],
    "tier": 2
   },
   {
    "answer": "Hatshepsut",
+   "aliases": [
+    "Pharaoh Hatshepsut",
+    "Hatchepsut"
+   ],
    "tier": 2
   },
   {
@@ -88,21 +125,26 @@
    "aliases": [
     "Bloody Mary",
     "Mary Tudor",
-    "Queen Mary I"
+    "Queen Mary I",
+    "Mary I of England"
    ],
    "tier": 2
   },
   {
    "answer": "Anne Boleyn",
    "aliases": [
-    "Boleyn"
+    "Boleyn",
+    "Ann Boleyn",
+    "Anne Bullen"
    ],
    "tier": 2
   },
   {
    "answer": "Catherine of Aragon",
    "aliases": [
-    "Katherine of Aragon"
+    "Katherine of Aragon",
+    "Catalina of Aragon",
+    "Katharine of Aragon"
    ],
    "tier": 2
   },
@@ -132,7 +174,9 @@
    "answer": "Lady Jane Grey",
    "aliases": [
     "Jane Grey",
-    "Nine Days' Queen"
+    "Nine Days' Queen",
+    "Queen Jane",
+    "Jane the Nine Days' Queen"
    ],
    "tier": 2
   },
@@ -156,14 +200,19 @@
    "aliases": [
     "Isabella I",
     "Isabella",
-    "Isabella the Catholic"
+    "Isabella the Catholic",
+    "Isabel of Castile",
+    "Isabel I",
+    "Isabella of Spain"
    ],
    "tier": 2
   },
   {
    "answer": "Eleanor of Aquitaine",
    "aliases": [
-    "Eleanor"
+    "Eleanor",
+    "Aliénor",
+    "Alienor of Aquitaine"
    ],
    "tier": 2
   },
@@ -180,7 +229,8 @@
    "aliases": [
     "Queen Elizabeth the Queen Mother",
     "Elizabeth Bowes-Lyon",
-    "Queen Mum"
+    "Queen Mum",
+    "Lady Elizabeth Bowes-Lyon"
    ],
    "tier": 2
   },
@@ -202,7 +252,8 @@
    "answer": "Wu Zetian",
    "aliases": [
     "Empress Wu",
-    "Wu Zhao"
+    "Wu Zhao",
+    "Wu Zhetian"
    ],
    "tier": 2
   },
@@ -211,7 +262,8 @@
    "aliases": [
     "Cixi",
     "Tzu Hsi",
-    "Empress Cixi"
+    "Empress Cixi",
+    "Dowager Empress Cixi"
    ],
    "tier": 2
   },
@@ -225,7 +277,8 @@
   {
    "answer": "Maria Theresa",
    "aliases": [
-    "Maria Theresia"
+    "Maria Theresia",
+    "Maria Theresa of Austria"
    ],
    "tier": 2
   },
@@ -234,7 +287,8 @@
    "aliases": [
     "Empress Josephine",
     "Joséphine de Beauharnais",
-    "Josephine Bonaparte"
+    "Josephine Bonaparte",
+    "Rose de Beauharnais"
    ],
    "tier": 2
   },
@@ -255,7 +309,8 @@
   {
    "answer": "Zenobia",
    "aliases": [
-    "Septimia Zenobia"
+    "Septimia Zenobia",
+    "Zenobia of Palmyra"
    ],
    "tier": 2
   },
@@ -318,7 +373,9 @@
   {
    "answer": "Liliuokalani",
    "aliases": [
-    "Queen Liliuokalani"
+    "Queen Liliuokalani",
+    "Lydia Liliuokalani",
+    "Queen Lili"
    ],
    "tier": 2
   },
@@ -336,7 +393,9 @@
     "Njinga",
     "Queen Nzinga",
     "Njinga Mbande",
-    "Ana Nzinga"
+    "Ana Nzinga",
+    "Nzinga Mbande",
+    "Nzinga of Ndongo"
    ],
    "tier": 2
   },
@@ -360,7 +419,9 @@
    "answer": "Christina",
    "aliases": [
     "Christina of Sweden",
-    "Queen Christina"
+    "Queen Christina",
+    "Kristina",
+    "Christina Queen of Sweden"
    ],
    "tier": 2
   },
@@ -424,7 +485,10 @@
   },
   {
    "answer": "Charlotte",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Charlotte of Mecklenburg-Strelitz"
+   ]
   },
   {
    "answer": "Queen Charlotte",
@@ -436,7 +500,10 @@
   },
   {
    "answer": "Adelaide",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Adelaide of Saxe-Meiningen"
+   ]
   },
   {
    "answer": "Queen Adelaide",
@@ -487,7 +554,8 @@
    "aliases": [
     "Sisi",
     "Sissi",
-    "Elisabeth of Austria"
+    "Elisabeth of Austria",
+    "Elisabeth of Bavaria"
    ],
    "tier": 2
   },
@@ -885,7 +953,10 @@
   },
   {
    "answer": "Urraca",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Urraca of León"
+   ]
   },
   {
    "answer": "Juana la Loca",
@@ -897,7 +968,11 @@
   },
   {
    "answer": "Maria I of Portugal",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Maria the Pious",
+    "Maria the Mad"
+   ]
   },
   {
    "answer": "Maria II of Portugal",
@@ -905,7 +980,10 @@
   },
   {
    "answer": "Isabella II",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Isabella II of Spain"
+   ]
   },
   {
    "answer": "Ulrika Eleonora",
@@ -915,7 +993,8 @@
    "answer": "Hedwig of Poland",
    "tier": 3,
    "aliases": [
-    "Jadwiga"
+    "Jadwiga",
+    "Jadwiga of Poland"
    ]
   },
   {
@@ -932,24 +1011,32 @@
   },
   {
    "answer": "Hortense",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Hortense de Beauharnais"
+   ]
   },
   {
    "answer": "Marie Louise",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Marie-Louise of Austria"
+   ]
   },
   {
    "answer": "Eugénie",
    "tier": 3,
    "aliases": [
-    "Empress Eugénie"
+    "Empress Eugénie",
+    "Eugenie de Montijo"
    ]
   },
   {
    "answer": "Carlota",
    "tier": 3,
    "aliases": [
-    "Empress Carlota"
+    "Empress Carlota",
+    "Charlotte of Mexico"
    ]
   },
   {
@@ -967,7 +1054,8 @@
    "answer": "Amina",
    "tier": 3,
    "aliases": [
-    "Queen Amina of Zazzau"
+    "Queen Amina of Zazzau",
+    "Amina of Zaria"
    ]
   },
   {
@@ -1062,7 +1150,10 @@
   },
   {
    "answer": "Rudrama Devi",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Rani Rudrama Devi"
+   ]
   },
   {
    "answer": "Durgavati",
@@ -1081,7 +1172,10 @@
   },
   {
    "answer": "Kittur Chennamma",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Rani Chennamma"
+   ]
   },
   {
    "answer": "Didda",
@@ -1104,6 +1198,692 @@
    ],
    "tier": 6,
    "lore": "Alfred the Great's daughter, she ruled Mercia from 911, built fortified towns and drove the Vikings out of Derby and Leicester."
+  },
+  {
+   "answer": "Cartimandua",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Medb",
+   "tier": 2,
+   "aliases": [
+    "Medb",
+    "Maeve",
+    "Queen Maeve"
+   ]
+  },
+  {
+   "answer": "Tomyris",
+   "tier": 2
+  },
+  {
+   "answer": "Amanitore",
+   "tier": 2
+  },
+  {
+   "answer": "Arsinoe II",
+   "tier": 2
+  },
+  {
+   "answer": "Cleopatra Selene",
+   "tier": 2,
+   "aliases": [
+    "Cleopatra Selene II"
+   ]
+  },
+  {
+   "answer": "Cleopatra Thea",
+   "tier": 2
+  },
+  {
+   "answer": "Berenice II",
+   "tier": 2
+  },
+  {
+   "answer": "Olympias of Epirus",
+   "tier": 2
+  },
+  {
+   "answer": "Roxana",
+   "tier": 2,
+   "aliases": [
+    "Roxane"
+   ]
+  },
+  {
+   "answer": "Livia",
+   "tier": 2,
+   "aliases": [
+    "Livia Drusilla"
+   ]
+  },
+  {
+   "answer": "Agrippina",
+   "tier": 2,
+   "aliases": [
+    "Agrippina the Younger"
+   ]
+  },
+  {
+   "answer": "Messalina",
+   "tier": 2
+  },
+  {
+   "answer": "Julia Domna",
+   "tier": 2
+  },
+  {
+   "answer": "Galla Placidia",
+   "tier": 2
+  },
+  {
+   "answer": "Pulcheria",
+   "tier": 2
+  },
+  {
+   "answer": "Irene of Athens",
+   "tier": 2,
+   "aliases": [
+    "Empress Irene"
+   ]
+  },
+  {
+   "answer": "Zoe Porphyrogenita",
+   "tier": 2,
+   "aliases": [
+    "Empress Zoe"
+   ]
+  },
+  {
+   "answer": "Theophano",
+   "tier": 2
+  },
+  {
+   "answer": "Olga of Kiev",
+   "tier": 2,
+   "aliases": [
+    "Saint Olga",
+    "Olga of Kyiv"
+   ]
+  },
+  {
+   "answer": "Bona Sforza",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Tudor",
+   "tier": 2
+  },
+  {
+   "answer": "Mary of Guise",
+   "tier": 2
+  },
+  {
+   "answer": "Anne of Denmark",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth of Bohemia",
+   "tier": 2,
+   "aliases": [
+    "Winter Queen"
+   ]
+  },
+  {
+   "answer": "Margaret of Valois",
+   "tier": 2,
+   "aliases": [
+    "Queen Margot",
+    "Marguerite de Valois"
+   ]
+  },
+  {
+   "answer": "Mary of Burgundy",
+   "tier": 2
+  },
+  {
+   "answer": "Isabella of Portugal",
+   "tier": 2
+  },
+  {
+   "answer": "Letizia",
+   "tier": 2,
+   "aliases": [
+    "Queen Letizia"
+   ]
+  },
+  {
+   "answer": "Sofía",
+   "tier": 2,
+   "aliases": [
+    "Queen Sofía"
+   ]
+  },
+  {
+   "answer": "Silvia",
+   "tier": 2,
+   "aliases": [
+    "Queen Silvia"
+   ]
+  },
+  {
+   "answer": "Sonja",
+   "tier": 2,
+   "aliases": [
+    "Queen Sonja"
+   ]
+  },
+  {
+   "answer": "Mathilde",
+   "tier": 2,
+   "aliases": [
+    "Queen Mathilde"
+   ]
+  },
+  {
+   "answer": "Paola",
+   "tier": 2,
+   "aliases": [
+    "Queen Paola"
+   ]
+  },
+  {
+   "answer": "Fabiola",
+   "tier": 2,
+   "aliases": [
+    "Queen Fabiola"
+   ]
+  },
+  {
+   "answer": "Astrid",
+   "tier": 2,
+   "aliases": [
+    "Queen Astrid"
+   ]
+  },
+  {
+   "answer": "Louise of Sweden",
+   "tier": 2
+  },
+  {
+   "answer": "Ingrid of Denmark",
+   "tier": 2
+  },
+  {
+   "answer": "Alexandrine",
+   "tier": 2
+  },
+  {
+   "answer": "Olga of Greece",
+   "tier": 2,
+   "aliases": [
+    "Queen Olga"
+   ]
+  },
+  {
+   "answer": "Marie of Romania",
+   "tier": 2,
+   "aliases": [
+    "Queen Marie"
+   ]
+  },
+  {
+   "answer": "Elena of Romania",
+   "tier": 2
+  },
+  {
+   "answer": "Geraldine of Albania",
+   "tier": 2
+  },
+  {
+   "answer": "Elena of Montenegro",
+   "tier": 2
+  },
+  {
+   "answer": "Margherita of Savoy",
+   "tier": 2,
+   "aliases": [
+    "Queen Margherita"
+   ]
+  },
+  {
+   "answer": "Draga Mašin",
+   "tier": 2
+  },
+  {
+   "answer": "Natalie of Serbia",
+   "tier": 2
+  },
+  {
+   "answer": "Victoria of Baden",
+   "tier": 2
+  },
+  {
+   "answer": "Augusta",
+   "tier": 2,
+   "aliases": [
+    "Empress Augusta"
+   ]
+  },
+  {
+   "answer": "Auguste Viktoria",
+   "tier": 2
+  },
+  {
+   "answer": "Zita",
+   "tier": 2,
+   "aliases": [
+    "Empress Zita"
+   ]
+  },
+  {
+   "answer": "Teresa Cristina",
+   "tier": 2
+  },
+  {
+   "answer": "Farah Pahlavi",
+   "tier": 2,
+   "aliases": [
+    "Farah Diba",
+    "Empress Farah",
+    "Shahbanu"
+   ]
+  },
+  {
+   "answer": "Soraya",
+   "tier": 2,
+   "aliases": [
+    "Queen Soraya"
+   ]
+  },
+  {
+   "answer": "Fawzia",
+   "tier": 2,
+   "aliases": [
+    "Queen Fawzia"
+   ]
+  },
+  {
+   "answer": "Nazli",
+   "tier": 2
+  },
+  {
+   "answer": "Farida",
+   "tier": 2,
+   "aliases": [
+    "Queen Farida"
+   ]
+  },
+  {
+   "answer": "Alia",
+   "tier": 2,
+   "aliases": [
+    "Queen Alia"
+   ]
+  },
+  {
+   "answer": "Sirikit",
+   "tier": 2,
+   "aliases": [
+    "Queen Sirikit"
+   ]
+  },
+  {
+   "answer": "Suthida",
+   "tier": 2,
+   "aliases": [
+    "Queen Suthida"
+   ]
+  },
+  {
+   "answer": "Rambai Barni",
+   "tier": 2
+  },
+  {
+   "answer": "Monique",
+   "tier": 2,
+   "aliases": [
+    "Norodom Monineath"
+   ]
+  },
+  {
+   "answer": "Nagako",
+   "tier": 2,
+   "aliases": [
+    "Empress Kōjun"
+   ]
+  },
+  {
+   "answer": "Teimei",
+   "tier": 2
+  },
+  {
+   "answer": "Shōken",
+   "tier": 2,
+   "aliases": [
+    "Empress Shōken"
+   ]
+  },
+  {
+   "answer": "Kōmyō",
+   "tier": 2,
+   "aliases": [
+    "Empress Kōmyō"
+   ]
+  },
+  {
+   "answer": "Genmei",
+   "tier": 2,
+   "aliases": [
+    "Empress Genmei"
+   ]
+  },
+  {
+   "answer": "Genshō",
+   "tier": 2
+  },
+  {
+   "answer": "Kōgyoku",
+   "tier": 2,
+   "aliases": [
+    "Saimei"
+   ]
+  },
+  {
+   "answer": "Jitō",
+   "tier": 2,
+   "aliases": [
+    "Empress Jitō"
+   ]
+  },
+  {
+   "answer": "Meishō",
+   "tier": 2
+  },
+  {
+   "answer": "Go-Sakuramachi",
+   "tier": 2
+  },
+  {
+   "answer": "Empress Nam Phương",
+   "tier": 2,
+   "aliases": [
+    "Nam Phương"
+   ]
+  },
+  {
+   "answer": "Queen Sunjeong",
+   "tier": 2
+  },
+  {
+   "answer": "Jangheon",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Inhyeon",
+   "tier": 2
+  },
+  {
+   "answer": "Jang Hui-bin",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Munjeong",
+   "tier": 2
+  },
+  {
+   "answer": "Queen Jeongsun",
+   "tier": 2
+  },
+  {
+   "answer": "Tamar the Great",
+   "tier": 2
+  },
+  {
+   "answer": "Rusudan",
+   "tier": 2
+  },
+  {
+   "answer": "Ketevan",
+   "tier": 2
+  },
+  {
+   "answer": "Shajar al-Durr",
+   "tier": 2,
+   "aliases": [
+    "Shajarat al-Durr"
+   ]
+  },
+  {
+   "answer": "Arwa al-Sulayhi",
+   "tier": 2,
+   "aliases": [
+    "Queen Arwa"
+   ]
+  },
+  {
+   "answer": "Asma bint Shihab",
+   "tier": 2
+  },
+  {
+   "answer": "Radiyya",
+   "tier": 2
+  },
+  {
+   "answer": "Abbakka",
+   "tier": 2,
+   "aliases": [
+    "Rani Abbakka"
+   ]
+  },
+  {
+   "answer": "Tarabai",
+   "tier": 2
+  },
+  {
+   "answer": "Begum Hazrat Mahal",
+   "tier": 2
+  },
+  {
+   "answer": "Begum Samru",
+   "tier": 2
+  },
+  {
+   "answer": "Rani Gaidinliu",
+   "tier": 2
+  },
+  {
+   "answer": "Mangammal",
+   "tier": 2
+  },
+  {
+   "answer": "Kumaradevi",
+   "tier": 2
+  },
+  {
+   "answer": "Ranavalona II",
+   "tier": 2
+  },
+  {
+   "answer": "Rasoherina",
+   "tier": 2
+  },
+  {
+   "answer": "Idia",
+   "tier": 2,
+   "aliases": [
+    "Queen Idia",
+    "Queen Mother Idia"
+   ]
+  },
+  {
+   "answer": "Nandi of Zulu",
+   "tier": 2
+  },
+  {
+   "answer": "Labotsibeni",
+   "tier": 2
+  },
+  {
+   "answer": "Ntombi",
+   "tier": 2,
+   "aliases": [
+    "Queen Ntombi"
+   ]
+  },
+  {
+   "answer": "Modjadji",
+   "tier": 2,
+   "aliases": [
+    "Rain Queen"
+   ]
+  },
+  {
+   "answer": "Kaahumanu",
+   "tier": 2
+  },
+  {
+   "answer": "Emma",
+   "tier": 2,
+   "aliases": [
+    "Queen Emma of Hawaii"
+   ]
+  },
+  {
+   "answer": "Kapiolani",
+   "tier": 2,
+   "aliases": [
+    "Queen Kapiolani"
+   ]
+  },
+  {
+   "answer": "Pomare IV",
+   "tier": 2,
+   "aliases": [
+    "Queen Pomare"
+   ]
+  },
+  {
+   "answer": "Te Atairangikaahu",
+   "tier": 2,
+   "aliases": [
+    "Te Arikinui Dame Te Atairangikaahu"
+   ]
+  },
+  {
+   "answer": "Nga wai hono i te po",
+   "tier": 2,
+   "aliases": [
+    "Kuini Nga wai hono i te po"
+   ]
+  },
+  {
+   "answer": "Salote Tupou",
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte Tupou",
+   "tier": 2
+  },
+  {
+   "answer": "Isabella II of Jerusalem",
+   "tier": 2,
+   "aliases": [
+    "Yolande"
+   ]
+  },
+  {
+   "answer": "Melisende",
+   "tier": 2,
+   "aliases": [
+    "Melisende of Jerusalem"
+   ]
+  },
+  {
+   "answer": "Sibylla of Jerusalem",
+   "tier": 2
+  },
+  {
+   "answer": "Berengaria of Navarre",
+   "tier": 2
+  },
+  {
+   "answer": "Petronilla of Aragon",
+   "tier": 2
+  },
+  {
+   "answer": "Joan I of Naples",
+   "tier": 2,
+   "aliases": [
+    "Joanna I of Naples"
+   ]
+  },
+  {
+   "answer": "Joanna II of Naples",
+   "tier": 2
+  },
+  {
+   "answer": "Theodolinda",
+   "tier": 2
+  },
+  {
+   "answer": "Amalasuntha",
+   "tier": 2
+  },
+  {
+   "answer": "Brunhilda",
+   "tier": 2,
+   "aliases": [
+    "Brunhild"
+   ]
+  },
+  {
+   "answer": "Fredegund",
+   "tier": 2
+  },
+  {
+   "answer": "Clotilde",
+   "tier": 2
+  },
+  {
+   "answer": "Radegund",
+   "tier": 2
+  },
+  {
+   "answer": "Hildegard",
+   "tier": 2
+  },
+  {
+   "answer": "Judith of Bavaria",
+   "tier": 2
+  },
+  {
+   "answer": "Matilda of Flanders",
+   "tier": 2
+  },
+  {
+   "answer": "Matilda of Scotland",
+   "tier": 2
+  },
+  {
+   "answer": "Adeliza of Louvain",
+   "tier": 2
+  },
+  {
+   "answer": "Matilda of Boulogne",
+   "tier": 2
+  },
+  {
+   "answer": "Margaret of France",
+   "tier": 2
+  },
+  {
+   "answer": "Isabella of Valois",
+   "tier": 2
+  },
+  {
+   "answer": "Philippa of Lancaster",
+   "tier": 2
   }
  ],
  "traps": [

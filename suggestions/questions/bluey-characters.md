@@ -14,8 +14,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Bluey — Bluey Heeler | Bluey Christine Heeler
 - Bingo — Bingo Heeler
-- Bandit — Bandit Heeler | Dad | Bluey's dad
-- Chilli — Chilli Heeler | Chili | Mum | Bluey's mum
+- Bandit — Bandit Heeler | Dad | Bluey's dad | Bluey's dad Bandit | Dad Heeler
+- Chilli — Chilli Heeler | Chili | Mum | Bluey's mum | Chilly | Bluey's mum Chilli | Mum Heeler
 - Muffin — Muffin Heeler
 - Socks — Socks Heeler
 - Stripe — Stripe Heeler | Uncle Stripe
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (34)
 
-- Nana — Chris | Chris Heeler | Nana Heeler | Bluey's nana
+- Nana — Chris | Chris Heeler | Nana Heeler | Bluey's nana | Nana Chris
 - Bob — Grandad Bob | Bob Heeler
 - Mort — Grandad Mort | Grandad | Grandpa
 - Rad — Uncle Rad | Rad Heeler
@@ -37,9 +37,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Honey
 - Indy
 - Judo
-- Calypso — Miss Calypso
+- Calypso — Miss Calypso | Mrs Calypso
 - Lucky
-- Pat — Lucky's dad
+- Pat — Lucky's dad | Lucky's Dad Pat
 - Jack
 - Winton
 - Pretzel

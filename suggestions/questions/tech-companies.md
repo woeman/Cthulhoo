@@ -6,50 +6,224 @@ Rules: Any company best known for computers, software, phones, chips, the intern
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (298 answers)
+## Accepted now (493 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Apple — Apple Inc | Apple Computer | Apple Computers
-- Google — Alphabet | Google LLC
-- Microsoft — MS | MSFT
-- Amazon — Amazon Web Services | AWS
-- Meta — Facebook | Meta Platforms | FB
-- Samsung — Samsung Electronics
-- Tesla
+- Apple — Apple Inc | Apple Computer | Apple Computers | Apple Computer Inc | Apple Corp | Aple
+- Google — Alphabet | Google LLC | Googel | Gogle | Alphabet Inc | Google Inc
+- Microsoft — MS | MSFT | Microsoft Corporation | Micosoft | Mircosoft | Microsft
+- Amazon — Amazon Web Services | AWS | Amazon.com | Amazon Inc
+- Meta — Facebook | Meta Platforms | FB | Facebook Inc | Meta Inc | Facebook Meta
+- Samsung — Samsung Electronics | Samsung Group
+- Tesla — Tesla Inc | Tesla Motors
 
-### Tier 2: common (26)
+### Tier 2: common (200)
 
 - IBM — International Business Machines | Big Blue
-- Intel
-- Nvidia — Invidia | Nvidea
-- Sony
+- Intel — Intel Corporation | Intel Corp
+- Nvidia — Invidia | Nvidea | Nvidia Corporation
+- Sony — Sony Corporation | Sony Group
 - Netflix
 - Atlassian
 - Canva
-- Dell — Dell Technologies | Dell Computers
-- HP — Hewlett-Packard | HPE
-- Oracle
-- Twitter — X | X Corp
+- Dell — Dell Technologies | Dell Computers | Dell Inc
+- HP — Hewlett-Packard | HPE | HP Inc | Hewlett Packard Enterprise
+- Oracle — Oracle Corporation
+- Twitter — X | X Corp | Twitter Inc
 - OpenAI — ChatGPT
 - Anthropic — Claude
-- Huawei — Hauwei
-- Xiaomi
-- Lenovo
-- Uber
-- Airbnb
-- Spotify
-- Adobe
-- Cisco — Cisco Systems
+- Huawei — Hauwei | Huawai | Hwawei
+- Xiaomi — Xiomi | Xaomi
+- Lenovo — Lenova
+- Uber — Uber Technologies
+- Airbnb — Air B&B
+- Spotify — Spotify Technology
+- Adobe — Adobe Systems | Adobe Inc
+- Cisco — Cisco Systems | Cisco Inc
 - AMD — Advanced Micro Devices
 - Nintendo
 - Tencent
-- Alibaba
+- Alibaba — Alibaba Group
 - ByteDance — TikTok
+- Olympus
+- Epson
+- Brother
+- Ricoh
+- Kyocera
+- Casio
+- Sega
+- Bandai Namco
+- Square Enix
+- Capcom
+- Konami
+- Mercari
+- Krafton
+- NCSoft
+- HCL — HCLTech
+- Tech Mahindra
+- Zomato
+- Swiggy
+- Ola
+- Reliance Jio — Jio
+- Tokopedia
+- Lazada
+- Razer
+- Garena
+- Bosch
+- Imagination Technologies
+- Wolfson
+- Autonomy
+- Sage
+- Deliveroo
+- Monzo
+- Shazam
+- Opera
+- Brave
+- DuckDuckGo
+- Tumblr
+- Flickr
+- Symantec — Norton | NortonLifeLock | Gen Digital
+- McAfee
+- Avast
+- AVG
+- Bitdefender
+- ESET
+- Trend Micro
+- Check Point
+- Zscaler
+- Fastly
+- Rackspace
+- Equinix
+- Digital Realty
+- Vodafone
+- Verizon
+- AT&T
+- T-Mobile
+- Sprint
+- Comcast
+- Charter
+- BT
+- Orange
+- Deutsche Telekom
+- Telefonica
+- China Mobile
+- NTT — NTT Docomo
+- KDDI
+- Singtel
+- Nothing — Nothing Technology
+- Fairphone
+- Essential
+- Jolla
+- Polaroid
+- Lucent
+- Nortel
+- Alcatel — Alcatel-Lucent
+- 3Com
+- Juniper — Juniper Networks
+- Arista
+- Dell EMC — EMC
+- NetApp
+- Seagate
+- Western Digital
+- SanDisk
+- Kingston
+- Corsair
+- Alienware
+- MSI
+- Gigabyte
+- Zotac
+- EVGA
+- Asrock
+- Supermicro
+- GlobalFoundries
+- Applied Materials
+- Lam Research
+- KLA
+- Tokyo Electron
+- Infineon
+- STMicroelectronics — ST
+- NXP
+- Renesas
+- Analog Devices
+- Marvell
+- Microchip
+- ON Semiconductor — onsemi
+- Skyworks
+- Xilinx
+- Altera
+- Lattice
+- Synopsys
+- Cadence
+- Ansys
+- Dassault Systèmes
+- PTC
+- Bentley
+- Esri
+- Trimble
+- Bigtincan
+- Nuix
+- Altium
+- Pro Medicus
+- Technology One
+- Iress
+- Openpay
+- Prospa
+- Immutable
+- Harrison.ai
+- Catapult
+- Zilog
+- MOS Technology
+- Stack Overflow
+- Notion
+- Figma
+- Miro
+- Asana
+- Monday.com
+- ClickUp
+- Airtable
+- Zapier
+- HubSpot
+- Mailchimp
+- Squarespace
+- Wix
+- WordPress — Automattic
+- GoDaddy
+- Namecheap
+- Grammarly
+- Duolingo
+- Coursera
+- Udemy
+- Chegg
+- Quizlet
+- Kahoot!
+- Riot Games
+- Bungie
+- Bethesda
+- CD Projekt
+- Unity Technologies
+- Niantic
+- Zynga
+- Rovio Entertainment
+- Quora
+- Viber
+- Alipay — Ant Group | Ant Financial
+- Venmo
+- Cash App
+- Zelle
+- Nubank
+- Chime
+- SoFi
+- Affirm
+- Adyen
+- Worldpay
+- Fiserv
+- FIS
+- Global Payments
 
-### Tier 3: known to fans (238)
+### Tier 3: known to fans (259)
 
 - Salesforce
 - SAP
@@ -113,7 +287,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Activision — Activision Blizzard
 - Blizzard
 - Ubisoft
-- Rockstar
+- Rockstar — Take-Two
 - Mojang
 - Afterpay
 - Xero
@@ -173,9 +347,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - GitLab
 - Atari
 - Commodore
-- Sinclair
+- Sinclair — Sinclair Research
 - Amstrad
-- Acorn
+- Acorn — Acorn Computers
 - Compaq
 - Gateway
 - Packard Bell
@@ -184,7 +358,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Digital Equipment — DEC
 - Wang — Wang Laboratories
 - Novell
-- Lotus
+- Lotus — Lotus Development
 - WordPerfect
 - Borland
 - Fairchild — Fairchild Semiconductor
@@ -212,35 +386,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kakao
 - Naver
 - Coupang
-- SK Hynix
+- SK Hynix — Hynix
 - Infosys
 - Wipro
-- TCS — Tata Consultancy
+- TCS — Tata Consultancy | Tata Consultancy Services
 - Flipkart
 - Paytm
 - Grab
-- Sea — Shopee
-- Gojek
+- Sea — Shopee | Sea Limited
+- Gojek — GoTo
 - Yandex
 - Kaspersky
 - Spotify Sweden
 - Skype
 - Klarna
 - Revolut
-- Wise
+- Wise — TransferWise
 - N26
 - Booking.com
 - Zalando
 - Delivery Hero
 - Rovio
 - Supercell
-- King
+- King — King Digital
 - Arm Cambridge
 - Raspberry Pi
 - Dyson
 - Ocado
 - Darktrace
-- DeepMind
+- DeepMind — Google DeepMind
 - Uber Eats
 - DoorDash
 - Lyft
@@ -289,6 +463,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Graphcore
 - SambaNova
 - CoreWeave
+- Etsy
+- Expedia
+- Zillow
+- Yelp
+- Groupon
+- Tripadvisor
+- Match Group — Tinder
+- Bumble
+- Hinge
+- Grindr
+- Medium
+- Substack
+- Patreon
+- OnlyFans
+- FTX
+- Bluesky
+- Rumble
+- Craigslist
+- Redbubble
+- Catch — Catch.com.au
+- Temple & Webster
 
 ### Tier 4: obscure (25)
 

@@ -9,7 +9,11 @@
    "answer": "Vitamin C",
    "aliases": [
     "C",
-    "Ascorbic acid"
+    "Ascorbic acid",
+    "Vit C",
+    "Vitamine C",
+    "Ascorbate",
+    "L-ascorbic acid"
    ],
    "tier": 1
   },
@@ -20,7 +24,12 @@
     "Sunshine vitamin",
     "D3",
     "Vitamin D3",
-    "Cholecalciferol"
+    "Cholecalciferol",
+    "Vit D",
+    "Vitamin D2",
+    "Ergocalciferol",
+    "Calciferol",
+    "Calcitriol"
    ],
    "tier": 1
   },
@@ -28,16 +37,32 @@
    "answer": "Vitamin A",
    "aliases": [
     "A",
-    "Retinol"
+    "Retinol",
+    "Vit A",
+    "Retinal",
+    "Retinoic acid",
+    "Retinoids",
+    "Vitamin A1"
    ],
    "tier": 1
   },
   {
    "answer": "Iron",
+   "aliases": [
+    "Fe",
+    "Ferrous",
+    "Ferritin",
+    "Haem iron",
+    "Heme iron"
+   ],
    "tier": 1
   },
   {
    "answer": "Calcium",
+   "aliases": [
+    "Ca",
+    "Calcuim"
+   ],
    "tier": 1
   },
   {
@@ -45,7 +70,10 @@
    "aliases": [
     "B12",
     "Cobalamin",
-    "Cyanocobalamin"
+    "Cyanocobalamin",
+    "Vit B12",
+    "Methylcobalamin",
+    "Cobalamine"
    ],
    "tier": 2
   },
@@ -53,7 +81,10 @@
    "answer": "Vitamin E",
    "aliases": [
     "E",
-    "Tocopherol"
+    "Tocopherol",
+    "Vit E",
+    "Tocotrienol",
+    "Alpha-tocopherol"
    ],
    "tier": 2
   },
@@ -62,7 +93,11 @@
    "aliases": [
     "K",
     "Phylloquinone",
-    "K2"
+    "K2",
+    "Vit K",
+    "Vitamin K1",
+    "Menaquinone",
+    "Phytonadione"
    ],
    "tier": 2
   },
@@ -72,31 +107,48 @@
     "B",
     "B vitamins",
     "B complex",
-    "Vitamin B complex"
+    "Vitamin B complex",
+    "Vit B",
+    "B group vitamins"
    ],
    "tier": 2
   },
   {
    "answer": "Zinc",
+   "aliases": [
+    "Zn"
+   ],
    "tier": 2
   },
   {
    "answer": "Magnesium",
+   "aliases": [
+    "Mg",
+    "Magnesuim"
+   ],
    "tier": 2
   },
   {
    "answer": "Potassium",
+   "aliases": [
+    "Potasium"
+   ],
    "tier": 2
   },
   {
    "answer": "Sodium",
    "aliases": [
-    "Salt"
+    "Salt",
+    "Na",
+    "Sodium chloride"
    ],
    "tier": 2
   },
   {
    "answer": "Iodine",
+   "aliases": [
+    "Iodide"
+   ],
    "tier": 2
   },
   {
@@ -104,7 +156,9 @@
    "aliases": [
     "Folic acid",
     "Vitamin B9",
-    "B9"
+    "B9",
+    "Folacin",
+    "Vitamin M"
    ],
    "tier": 2
   },
@@ -112,7 +166,9 @@
    "answer": "Vitamin B6",
    "aliases": [
     "B6",
-    "Pyridoxine"
+    "Pyridoxine",
+    "Pyridoxal",
+    "Pyridoxamine"
    ],
    "tier": 2
   },
@@ -121,7 +177,9 @@
    "aliases": [
     "Thiamin",
     "Vitamin B1",
-    "B1"
+    "B1",
+    "Vit B1",
+    "Aneurin"
    ],
    "tier": 2
   },
@@ -129,7 +187,9 @@
    "answer": "Riboflavin",
    "aliases": [
     "Vitamin B2",
-    "B2"
+    "B2",
+    "Riboflavine",
+    "Vit B2"
    ],
    "tier": 2
   },
@@ -138,7 +198,10 @@
    "aliases": [
     "Vitamin B3",
     "B3",
-    "Nicotinic acid"
+    "Nicotinic acid",
+    "Niacinamide",
+    "Nicotinamide",
+    "Vitamin PP"
    ],
    "tier": 2
   },
@@ -147,7 +210,8 @@
    "aliases": [
     "Vitamin B7",
     "B7",
-    "Vitamin H"
+    "Vitamin H",
+    "Vit B7"
    ],
    "tier": 2
   },
@@ -155,31 +219,45 @@
    "answer": "Pantothenic acid",
    "aliases": [
     "Vitamin B5",
-    "B5"
+    "B5",
+    "Pantothenate"
    ],
    "tier": 2
   },
   {
    "answer": "Phosphorus",
    "aliases": [
-    "Phosphate"
+    "Phosphate",
+    "Phosphorous"
    ],
    "tier": 2
   },
   {
    "answer": "Selenium",
+   "aliases": [
+    "Se"
+   ],
    "tier": 2
   },
   {
    "answer": "Copper",
+   "aliases": [
+    "Cu"
+   ],
    "tier": 2
   },
   {
    "answer": "Manganese",
+   "aliases": [
+    "Mn"
+   ],
    "tier": 3
   },
   {
    "answer": "Chromium",
+   "aliases": [
+    "Cr"
+   ],
    "tier": 3
   },
   {
@@ -198,6 +276,9 @@
   },
   {
    "answer": "Molybdenum",
+   "aliases": [
+    "Mo"
+   ],
    "tier": 3
   },
   {
@@ -207,18 +288,25 @@
   {
    "answer": "Sulfur",
    "aliases": [
-    "Sulphur"
+    "Sulphur",
+    "Sulfate",
+    "Sulphate"
    ],
    "tier": 3
   },
   {
    "answer": "Choline",
+   "aliases": [
+    "Vitamin B4"
+   ],
    "tier": 3
   },
   {
    "answer": "Beta-carotene",
    "aliases": [
-    "Carotene"
+    "Carotene",
+    "Carotenoids",
+    "Provitamin A"
    ],
    "tier": 3
   },
@@ -258,6 +346,14 @@
    "answer": "Vitamin F",
    "tier": 6,
    "lore": "Once a name for essential fatty acids, dropped once they were found not to be vitamins. Most letters past K were renamed or abandoned the same way."
+  },
+  {
+   "answer": "Lithium",
+   "tier": 3
+  },
+  {
+   "answer": "Strontium",
+   "tier": 3
   }
  ],
  "traps": [

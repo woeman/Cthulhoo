@@ -6,71 +6,71 @@ Rules: Any real building, ship, town or site with a famous reputation for ghosts
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (313 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Tower of London
-- Port Arthur — Port Arthur Historic Site
-- Monte Cristo Homestead — Monte Cristo
-- The Stanley Hotel
-- Amityville — Amityville Horror house | 112 Ocean Avenue
+- Tower of London — London Tower
+- Port Arthur — Port Arthur Historic Site | Port Arthur prison | Port Arthur penal colony
+- Monte Cristo Homestead — Monte Cristo | Monte Cristo Junee | Junee | Monte Cristo homestead Junee
+- The Stanley Hotel — Stanley Hotel Colorado | Estes Park
+- Amityville — Amityville Horror house | 112 Ocean Avenue | Amityville house | Amityville Horror
 
 ### Tier 2: common (27)
 
-- Edinburgh Castle
-- Edinburgh Vaults — Mary King's Close
+- Edinburgh Castle — Edinburgh
+- Edinburgh Vaults — Mary King's Close | Blair Street Vaults | South Bridge Vaults | Edinburgh underground vaults
 - Hampton Court — Hampton Court Palace
 - Borley Rectory
 - Pendle Hill
 - Glamis Castle
 - Paris Catacombs — Catacombs of Paris | Catacombs
 - Poveglia — Poveglia Island
-- Bran Castle — Dracula's Castle
-- Eastern State Penitentiary
-- Alcatraz
-- Winchester Mystery House — Winchester House
-- Lizzie Borden House
-- Myrtles Plantation
-- Waverly Hills Sanatorium — Waverly Hills
+- Bran Castle — Dracula's Castle | Castle Dracula
+- Eastern State Penitentiary — Eastern State
+- Alcatraz — Alcatraz Island | Alcatraz prison | The Rock
+- Winchester Mystery House — Winchester House | Winchester Mansion
+- Lizzie Borden House — Lizzie Borden Bed and Breakfast | Fall River
+- Myrtles Plantation — The Myrtles
+- Waverly Hills Sanatorium — Waverly Hills | Waverly Hills Sanitorium
 - Queen Mary — RMS Queen Mary
-- Gettysburg
+- Gettysburg — Gettysburg battlefield
 - The White House
-- Hotel del Coronado
-- LaLaurie Mansion
+- Hotel del Coronado — Del Coronado
+- LaLaurie Mansion — LaLaurie House | Lalaurie
 - New Orleans — French Quarter
 - Salem
 - Sleepy Hollow
-- Quarantine Station — North Head Quarantine Station | Q Station
-- Old Melbourne Gaol — Melbourne Gaol
-- Fremantle Prison
-- Old Geelong Gaol
+- Quarantine Station — North Head Quarantine Station | Q Station | Manly Quarantine Station
+- Old Melbourne Gaol — Melbourne Gaol | Melbourne Jail | Old Melbourne Jail
+- Fremantle Prison — Fremantle Gaol | Fremantle
+- Old Geelong Gaol — Geelong Gaol
 
-### Tier 3: known to fans (42)
+### Tier 3: known to fans (280)
 
-- Boggo Road Gaol
+- Boggo Road Gaol — Boggo Road
 - Beechworth Lunatic Asylum — Beechworth Asylum
 - Aradale — Aradale Lunatic Asylum | Ararat asylum
-- Picton — Picton tunnel | Mushroom Tunnel
+- Picton — Picton tunnel | Mushroom Tunnel | Mushroom Tunnel Picton | Redbank Range tunnel
 - Old Adelaide Gaol — Adelaide Gaol
 - Parramatta Female Factory
 - Hobart Penitentiary
 - Richmond Gaol
-- Cockatoo Island
+- Cockatoo Island — Cockatoo
 - Maitland Gaol
 - J Ward
 - Hellfire Club
 - Leap Castle
 - Charleville Castle
 - Loftus Hall
-- Chillingham Castle
+- Chillingham Castle — Chillingham
 - Berry Pomeroy Castle
 - Jamaica Inn
 - Ancient Ram Inn
 - Pluckley
-- Highgate Cemetery
+- Highgate Cemetery — Highgate
 - Bodmin Jail — Bodmin Gaol
 - Raynham Hall — The Brown Lady
 - Culloden
@@ -80,8 +80,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Island of the Dolls — Isla de las Muñecas
 - Hoia Baciu Forest — Hoia-Baciu
 - Akershus Fortress
-- Pripyat — Chernobyl
-- Hashima — Gunkanjima | Battleship Island
+- Pripyat — Chernobyl | Chernobyl exclusion zone
+- Hashima — Gunkanjima | Battleship Island | Hashima Island
 - Changi — Changi Prison
 - Mary Celeste
 - Flying Dutchman
@@ -90,8 +90,246 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Overlook Hotel
 - Hill House
 - Bly Manor
-- Sedlec Ossuary — Bone church
+- Sedlec Ossuary — Bone church | Kutna Hora
 - Fisher's Ghost Creek — Campbelltown
+- Old Dubbo Gaol
+- Princess Theatre — Princess Theatre Melbourne
+- Hyde Park Barracks
+- Old Parliament House
+- Woodford Academy
+- Larundel
+- Kew Asylum — Kew Cottages
+- Willow Court — Royal Derwent Hospital
+- Fremantle Arts Centre
+- Old Gaol Albany
+- Cascades Female Factory
+- Brisbane City Hall
+- Toowong Cemetery
+- Rookwood Cemetery — Rookwood
+- Old Castlemaine Gaol — Castlemaine Gaol
+- Ballarat Gaol
+- Kryal Castle
+- Tarrengower Prison
+- Mount Victoria Manor
+- St John's Orphanage Goulburn
+- Goulburn Gaol
+- Trial Bay Gaol
+- Berrima Gaol
+- Old Darlinghurst Gaol — Darlinghurst Gaol
+- North Head Sanctuary
+- Fort Scratchley
+- Wolston House
+- Newstead House
+- Brisbane Arcade
+- Ipswich General Cemetery
+- Gladesville Hospital — Gladesville Asylum
+- Callan Park
+- 50 Berkeley Square — Berkeley Square
+- Langham Hotel
+- Theatre Royal Drury Lane — Drury Lane
+- Ten Bells
+- Clerkenwell House of Detention
+- Westminster Abbey
+- Bank station
+- Aldwych station
+- Greyfriars Kirkyard — Mackenzie Poltergeist
+- Mary Queen of Scots House
+- Culzean Castle
+- Tintagel — Tintagel Castle
+- Dunnottar Castle
+- Ruthven Barracks
+- Fyvie Castle
+- Inveraray Castle
+- Stirling Castle
+- Tantallon Castle
+- Craigievar
+- Blair Atholl
+- Hermitage Castle
+- Lindisfarne
+- Whitby Abbey — Whitby
+- York — York Minster | Treasurer's House
+- The Shambles
+- Bolling Hall
+- Samlesbury Hall
+- Woodchester Mansion
+- Littlecote House
+- Athelhampton
+- Avebury Manor
+- Lyme Park
+- Croft Castle
+- Dudley Castle
+- Warwick Castle
+- Tutbury Castle
+- Bolsover Castle
+- Muncaster Castle
+- Lumley Castle
+- Bamburgh Castle
+- Alnwick Castle
+- Ripley Castle
+- Skipsea Castle
+- Leeds Castle
+- Hever Castle
+- Sandringham
+- Windsor Castle
+- Kensington Palace
+- Buckingham Palace
+- Bedlam — Bethlem Royal Hospital
+- Newgate Prison
+- Tyburn
+- The Clink
+- Cannock Chase
+- Wistman's Wood
+- Dartmoor
+- Bodmin Moor
+- Avebury
+- Lancaster Castle
+- Chingle Hall
+- Shrewsbury Prison
+- Ruthin Gaol
+- Gwrych Castle
+- Llancaiach Fawr
+- Skirrid Inn
+- Margam Castle
+- St Donat's Castle
+- Plas Teg
+- Beaumaris Gaol
+- Kilkenny Castle
+- Ross Castle
+- Malahide Castle
+- Kinnitty Castle
+- Huntington Castle
+- Wicklow Gaol
+- Kilmainham Gaol
+- Spike Island
+- Crumlin Road Gaol
+- Grace Neill's
+- Belfast Castle
+- Dunluce Castle
+- Lemp Mansion
+- Whaley House
+- Moundsville Penitentiary — West Virginia Penitentiary
+- Ohio State Reformatory — Mansfield Reformatory
+- Trans-Allegheny Lunatic Asylum
+- Pennhurst
+- Danvers State Hospital
+- Letchworth Village
+- Rolling Hills Asylum
+- Villisca Axe Murder House
+- Bobby Mackey's
+- St. Augustine Lighthouse
+- Bell Witch Cave
+- USS Hornet
+- USS Lexington
+- Hotel Chelsea
+- Dakota
+- Ellis Island
+- Old Charleston Jail
+- Savannah
+- Sorrel-Weed House
+- Marrero's Guest Mansion
+- Mizpah Hotel
+- Clown Motel
+- Goldfield Hotel
+- Tombstone
+- Bodie
+- Jerome
+- Vulture City
+- Virginia City
+- Crescent Hotel
+- Driskill Hotel
+- Menger Hotel
+- Alamo
+- Battery Carriage House
+- Fort Mifflin
+- Morris-Jumel Mansion
+- Merchant's House Museum
+- Edinburgh Manor
+- Sallie House
+- Hotel Monteleone
+- St. Louis Cemetery
+- Ashmore Estates
+- Old Idaho Penitentiary
+- Missouri State Penitentiary
+- Joliet Prison
+- Shanghai Tunnels
+- Hollywood Roosevelt — Roosevelt Hotel
+- Chateau Marmont
+- Cecil Hotel — Hotel Cecil
+- Comedy Store
+- Linda Vista Hospital
+- Griffith Park
+- Bachelor's Grove Cemetery
+- Lake Lanier
+- Clinton Road
+- Gore Orphanage
+- Mount Washington Hotel
+- Omni Grove Park Inn
+- Biltmore Estate
+- Lake Ronkonkoma
+- Boldt Castle
+- Lily Dale
+- Old Fort Niagara
+- Château de Châteaubriant
+- Château de Versailles — Versailles
+- Château de Fougeret
+- Père Lachaise
+- Castle Frankenstein — Burg Frankenstein
+- Moosham Castle
+- Houska Castle
+- Corvin Castle — Hunyad Castle
+- Čachtice Castle — Cachtice
+- Poenari Castle
+- Castle of Good Hope
+- Dragsholm Castle
+- Kronborg — Elsinore
+- Hammershus
+- Castello di Montebello — Montebello Castle
+- Villa de Vecchi
+- Aokigahara — Suicide Forest
+- Himuro Mansion
+- Okiku's well — Himeji Castle
+- Inunaki Tunnel — Inunaki Village
+- Hachioji Castle
+- Oiran Buchi
+- Dumas Beach
+- Shaniwarwada
+- Kuldhara
+- Dow Hill
+- Delhi Cantonment
+- Agrasen ki Baoli
+- Ramoji Film City
+- Taj Hotel Mumbai
+- Malcha Mahal
+- Lambi Dehar Mines
+- Gonjiam Psychiatric Hospital — Gonjiam
+- Taiwan Minxiong Haunted House — Minxiong
+- Chaoyangmen 81 — Chaoyangmen Inner Street 81
+- Tat Tak School
+- Kowloon Walled City
+- Fort Siloso
+- Old Changi Hospital
+- Bukit Brown
+- Pulau Ubin
+- Clark Air Base
+- Diplomat Hotel Baguio
+- Balete Drive
+- Lawang Sewu
+- Highland Towers
+- Larnach Castle
+- Fyffe House
+- Old St Paul's
+- Waitomo Caves Hotel
+- Lyttelton Gaol
+- Spencer on Byron
+- Seacliff Asylum
+- Dunedin Prison
+- Titanic — RMS Titanic
+- USS Arizona
+- SS Ourang Medan — Ourang Medan
+- Carroll A Deering
+- Lady Lovibond
+- Octavius
+- Baychimo — SS Baychimo
 
 ### Tier 6: rare jackpots (1)
 

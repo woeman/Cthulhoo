@@ -16,7 +16,9 @@
    "answer": "March on Washington",
    "aliases": [
     "I Have a Dream",
-    "March on Washington for Jobs and Freedom"
+    "March on Washington for Jobs and Freedom",
+    "1963 March on Washington",
+    "Great March on Washington"
    ],
    "tier": 1
   },
@@ -25,7 +27,10 @@
    "aliases": [
     "Dandi March",
     "Salt Satyagraha",
-    "Dandi"
+    "Dandi",
+    "Gandhi's Salt March",
+    "Gandhi salt march",
+    "Dandi Salt March"
    ],
    "tier": 1
   },
@@ -33,7 +38,9 @@
    "answer": "Montgomery Bus Boycott",
    "aliases": [
     "Bus boycott",
-    "Montgomery boycott"
+    "Montgomery boycott",
+    "Rosa Parks",
+    "Rosa Parks bus boycott"
    ],
    "tier": 1
   },
@@ -64,7 +71,9 @@
    "answer": "Eureka Stockade",
    "aliases": [
     "Eureka",
-    "Eureka Rebellion"
+    "Eureka Rebellion",
+    "Eureka Stockade rebellion",
+    "Battle of the Eureka Stockade"
    ],
    "tier": 1
   },
@@ -76,7 +85,9 @@
     "Freedom Riders",
     "Moree Baths",
     "Moree baths protest",
-    "Walgett RSL"
+    "Walgett RSL",
+    "Charles Perkins Freedom Ride",
+    "Australian Freedom Ride"
    ],
    "tier": 1
   },
@@ -92,7 +103,8 @@
   {
    "answer": "Aboriginal Tent Embassy",
    "aliases": [
-    "Tent Embassy"
+    "Tent Embassy",
+    "Tent Embassy Canberra"
    ],
    "tier": 2
   },
@@ -111,7 +123,8 @@
    "aliases": [
     "Vietnam Moratorium",
     "Vietnam Moratorium marches",
-    "Moratorium marches"
+    "Moratorium marches",
+    "Vietnam Moratorium Campaign"
    ],
    "tier": 2
   },
@@ -121,7 +134,9 @@
     "Franklin River",
     "Franklin blockade",
     "No Dams",
-    "Franklin Dam protest"
+    "Franklin Dam protest",
+    "Save the Franklin",
+    "Franklin Dam blockade"
    ],
    "tier": 2
   },
@@ -156,7 +171,8 @@
     "Selma to Montgomery",
     "Selma to Montgomery marches",
     "Bloody Sunday Selma",
-    "Edmund Pettus Bridge"
+    "Edmund Pettus Bridge",
+    "Selma marches"
    ],
    "tier": 2
   },
@@ -175,7 +191,8 @@
    "aliases": [
     "Stonewall riots",
     "Stonewall Inn",
-    "Stonewall uprising"
+    "Stonewall uprising",
+    "Stonewall 1969"
    ],
    "tier": 2
   },
@@ -192,7 +209,8 @@
    "aliases": [
     "BLM",
     "George Floyd protests",
-    "Black Lives Matter protests"
+    "Black Lives Matter protests",
+    "Black Lives Matter movement"
    ],
    "tier": 2
   },
@@ -206,7 +224,9 @@
     "Fridays for Future",
     "Climate strike",
     "School strike",
-    "Global Climate Strike"
+    "Global Climate Strike",
+    "School Strike 4 Climate",
+    "People's Climate March"
    ],
    "tier": 2
   },
@@ -244,7 +264,8 @@
     "Occupy",
     "Occupy movement",
     "Occupy Sydney",
-    "We are the 99%"
+    "We are the 99%",
+    "OWS"
    ],
    "tier": 2
   },
@@ -254,7 +275,8 @@
     "Tahrir Square",
     "Jasmine Revolution",
     "Tunisian Revolution",
-    "Egyptian revolution 2011"
+    "Egyptian revolution 2011",
+    "Egyptian revolution"
    ],
    "tier": 2
   },
@@ -323,7 +345,8 @@
    "aliases": [
     "Hungarian Revolution",
     "1956 Hungarian Revolution",
-    "Hungarian uprising"
+    "Hungarian uprising",
+    "Prague Spring 1968"
    ],
    "tier": 2
   },
@@ -396,7 +419,8 @@
     "1984 miners' strike",
     "UK miners' strike",
     "Battle of Orgreave",
-    "Orgreave"
+    "Orgreave",
+    "Miners' strike 1984"
    ],
    "tier": 2
   },
@@ -436,7 +460,8 @@
    "answer": "Kent State",
    "aliases": [
     "Kent State shootings",
-    "Kent State massacre"
+    "Kent State massacre",
+    "Kent State 1970"
    ],
    "tier": 2
   },
@@ -648,7 +673,8 @@
    "aliases": [
     "Yellow vests",
     "Yellow vest protests",
-    "Yellow vest movement"
+    "Yellow vest movement",
+    "Gilets Jaunes movement"
    ],
    "tier": 2
   },
@@ -706,7 +732,8 @@
     "Storming of the Bastille",
     "Women's March on Versailles",
     "March on Versailles",
-    "Bread march"
+    "Bread march",
+    "Fall of the Bastille"
    ],
    "tier": 2
   },
@@ -728,7 +755,8 @@
     "Tree of Knowledge",
     "Maritime Strike",
     "Great Strike 1917",
-    "1917 General Strike"
+    "1917 General Strike",
+    "Great Strike of 1917"
    ],
    "tier": 2
   },
@@ -792,7 +820,10 @@
   },
   {
    "answer": "Stop Adani",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Adani protests"
+   ]
   },
   {
    "answer": "Pilgrimage of Grace",
@@ -885,7 +916,10 @@
   },
   {
    "answer": "Watts riots",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Watts"
+   ]
   },
   {
    "answer": "Detroit 1967",
@@ -895,14 +929,16 @@
    "answer": "Rodney King riots",
    "tier": 3,
    "aliases": [
-    "LA riots"
+    "LA riots",
+    "1992 Los Angeles riots"
    ]
   },
   {
    "answer": "Seattle WTO",
    "tier": 3,
    "aliases": [
-    "Battle of Seattle"
+    "Battle of Seattle",
+    "Battle in Seattle"
    ]
   },
   {
@@ -980,6 +1016,720 @@
    ],
    "tier": 6,
    "lore": "In 494 BC Rome's common people simply walked out of the city to the Sacred Mount and refused to return until they were granted tribunes. Rome's first general strike."
+  },
+  {
+   "answer": "Me Too",
+   "tier": 2,
+   "aliases": [
+    "#MeToo"
+   ]
+  },
+  {
+   "answer": "Reclaim the Night",
+   "tier": 2,
+   "aliases": [
+    "Take Back the Night"
+   ]
+  },
+  {
+   "answer": "SlutWalk",
+   "tier": 2
+  },
+  {
+   "answer": "Women's Liberation March",
+   "tier": 2
+  },
+  {
+   "answer": "Ni Una Menos",
+   "tier": 2
+  },
+  {
+   "answer": "Equal Pay strike",
+   "tier": 2,
+   "aliases": [
+    "Ford Dagenham strike",
+    "Dagenham strike"
+   ]
+  },
+  {
+   "answer": "Iceland women's strike",
+   "tier": 2,
+   "aliases": [
+    "Women's Day Off"
+   ]
+  },
+  {
+   "answer": "Suffragette hunger strikes",
+   "tier": 2
+  },
+  {
+   "answer": "Emily Davison",
+   "tier": 2,
+   "aliases": [
+    "Derby 1913"
+   ]
+  },
+  {
+   "answer": "Silent Sentinels",
+   "tier": 2
+  },
+  {
+   "answer": "Detroit riot",
+   "tier": 2,
+   "aliases": [
+    "12th Street riot"
+   ]
+  },
+  {
+   "answer": "Newark riots",
+   "tier": 2
+  },
+  {
+   "answer": "Ferguson",
+   "tier": 2,
+   "aliases": [
+    "Ferguson unrest"
+   ]
+  },
+  {
+   "answer": "Baltimore protests",
+   "tier": 2
+  },
+  {
+   "answer": "Brixton riots",
+   "tier": 2
+  },
+  {
+   "answer": "Notting Hill riots",
+   "tier": 2
+  },
+  {
+   "answer": "Toxteth riots",
+   "tier": 2
+  },
+  {
+   "answer": "Broadwater Farm",
+   "tier": 2
+  },
+  {
+   "answer": "2011 England riots",
+   "tier": 2,
+   "aliases": [
+    "London riots"
+   ]
+  },
+  {
+   "answer": "Battle of Cable Street",
+   "tier": 2,
+   "aliases": [
+    "Cable Street"
+   ]
+  },
+  {
+   "answer": "Battle of Lewisham",
+   "tier": 2
+  },
+  {
+   "answer": "Grosvenor Square",
+   "tier": 2,
+   "aliases": [
+    "Grosvenor Square riot"
+   ]
+  },
+  {
+   "answer": "Anti-Vietnam War protests",
+   "tier": 2,
+   "aliases": [
+    "Vietnam War protests"
+   ]
+  },
+  {
+   "answer": "Chicago 1968",
+   "tier": 2,
+   "aliases": [
+    "1968 Democratic Convention protests",
+    "Chicago Seven"
+   ]
+  },
+  {
+   "answer": "March on the Pentagon",
+   "tier": 2,
+   "aliases": [
+    "Pentagon march"
+   ]
+  },
+  {
+   "answer": "Sanitation workers strike",
+   "tier": 2
+  },
+  {
+   "answer": "Birmingham campaign",
+   "tier": 2,
+   "aliases": [
+    "Children's Crusade"
+   ]
+  },
+  {
+   "answer": "Albany Movement",
+   "tier": 2
+  },
+  {
+   "answer": "Nashville sit-ins",
+   "tier": 2
+  },
+  {
+   "answer": "Freedom Summer",
+   "tier": 2
+  },
+  {
+   "answer": "Mississippi Freedom Summer",
+   "tier": 2
+  },
+  {
+   "answer": "Little Rock Nine",
+   "tier": 2
+  },
+  {
+   "answer": "Bloody Sunday",
+   "tier": 2,
+   "aliases": [
+    "Bloody Sunday 1972"
+   ]
+  },
+  {
+   "answer": "Easter Rising",
+   "tier": 2
+  },
+  {
+   "answer": "Dublin Lockout",
+   "tier": 2,
+   "aliases": [
+    "1913 Lockout"
+   ]
+  },
+  {
+   "answer": "Battle of the Bogside",
+   "tier": 2
+  },
+  {
+   "answer": "Hunger strikes 1981",
+   "tier": 2,
+   "aliases": [
+    "Bobby Sands"
+   ]
+  },
+  {
+   "answer": "Sunflower Movement",
+   "tier": 2
+  },
+  {
+   "answer": "April Revolution",
+   "tier": 2
+  },
+  {
+   "answer": "Seneca Falls",
+   "tier": 2,
+   "aliases": [
+    "Seneca Falls Convention"
+   ]
+  },
+  {
+   "answer": "Tonypandy riots",
+   "tier": 2
+  },
+  {
+   "answer": "Battle of George Square",
+   "tier": 2
+  },
+  {
+   "answer": "Winnipeg General Strike",
+   "tier": 2
+  },
+  {
+   "answer": "On-to-Ottawa Trek",
+   "tier": 2
+  },
+  {
+   "answer": "Oka Crisis",
+   "tier": 2
+  },
+  {
+   "answer": "Idle No More",
+   "tier": 2
+  },
+  {
+   "answer": "Wet'suwet'en",
+   "tier": 2,
+   "aliases": [
+    "Wet'suwet'en protests"
+   ]
+  },
+  {
+   "answer": "Freedom Convoy",
+   "tier": 2,
+   "aliases": [
+    "Convoy protest"
+   ]
+  },
+  {
+   "answer": "Walk for Reconciliation",
+   "tier": 2,
+   "aliases": [
+    "Sydney Harbour Bridge walk",
+    "Bridge Walk",
+    "Corroboree 2000"
+   ]
+  },
+  {
+   "answer": "1967 referendum campaign",
+   "tier": 2
+  },
+  {
+   "answer": "Yirrkala bark petitions",
+   "tier": 2,
+   "aliases": [
+    "Bark petitions"
+   ]
+  },
+  {
+   "answer": "Pilbara strike",
+   "tier": 2,
+   "aliases": [
+    "1946 Pilbara strike"
+   ]
+  },
+  {
+   "answer": "Noonkanbah",
+   "tier": 2
+  },
+  {
+   "answer": "Bjelke-Petersen street march protests",
+   "tier": 2,
+   "aliases": [
+    "Queensland street marches"
+   ]
+  },
+  {
+   "answer": "Leard Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Lock the Gate",
+   "tier": 2
+  },
+  {
+   "answer": "March in March",
+   "tier": 2
+  },
+  {
+   "answer": "March4Justice",
+   "tier": 2
+  },
+  {
+   "answer": "Women's March 4 Justice",
+   "tier": 2
+  },
+  {
+   "answer": "Marriage equality rallies",
+   "tier": 2
+  },
+  {
+   "answer": "Wharfies strike",
+   "tier": 2,
+   "aliases": [
+    "1998 waterfront dispute",
+    "Patrick dispute",
+    "MUA dispute"
+   ]
+  },
+  {
+   "answer": "Maritime Union strike",
+   "tier": 2
+  },
+  {
+   "answer": "Broken Hill strike",
+   "tier": 2,
+   "aliases": [
+    "1909 Broken Hill lockout"
+   ]
+  },
+  {
+   "answer": "Rothbury riot",
+   "tier": 2,
+   "aliases": [
+    "Rothbury"
+   ]
+  },
+  {
+   "answer": "1949 coal strike",
+   "tier": 2
+  },
+  {
+   "answer": "Eight-hour day",
+   "tier": 2,
+   "aliases": [
+    "Eight hour day march"
+   ]
+  },
+  {
+   "answer": "Stonemasons march 1856",
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Vinegar Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Brexit march",
+   "tier": 2,
+   "aliases": [
+    "People's Vote march"
+   ]
+  },
+  {
+   "answer": "Million Mask March",
+   "tier": 2
+  },
+  {
+   "answer": "Women's March on London",
+   "tier": 2
+  },
+  {
+   "answer": "Stop the War Coalition march",
+   "tier": 2
+  },
+  {
+   "answer": "Hands Off",
+   "tier": 2
+  },
+  {
+   "answer": "No Kings",
+   "tier": 2,
+   "aliases": [
+    "No Kings protests"
+   ]
+  },
+  {
+   "answer": "Gaza protests",
+   "tier": 2,
+   "aliases": [
+    "Pro-Palestinian protests",
+    "Palestine protests"
+   ]
+  },
+  {
+   "answer": "Campus encampments",
+   "tier": 2,
+   "aliases": [
+    "Columbia encampment",
+    "Student encampments"
+   ]
+  },
+  {
+   "answer": "Free Palestine marches",
+   "tier": 2
+  },
+  {
+   "answer": "Ukraine war protests",
+   "tier": 2
+  },
+  {
+   "answer": "Anti-war protests Russia",
+   "tier": 2
+  },
+  {
+   "answer": "Bolotnaya",
+   "tier": 2,
+   "aliases": [
+    "Bolotnaya Square"
+   ]
+  },
+  {
+   "answer": "Navalny protests",
+   "tier": 2
+  },
+  {
+   "answer": "Belarus protests",
+   "tier": 2,
+   "aliases": [
+    "2020 Belarusian protests"
+   ]
+  },
+  {
+   "answer": "Sudan revolution",
+   "tier": 2,
+   "aliases": [
+    "Sudanese Revolution"
+   ]
+  },
+  {
+   "answer": "Kenya protests",
+   "tier": 2
+  },
+  {
+   "answer": "Hirak",
+   "tier": 2,
+   "aliases": [
+    "Algerian Hirak"
+   ]
+  },
+  {
+   "answer": "Lebanon protests",
+   "tier": 2,
+   "aliases": [
+    "October Revolution Lebanon"
+   ]
+  },
+  {
+   "answer": "Chilean protests",
+   "tier": 2,
+   "aliases": [
+    "Estallido social"
+   ]
+  },
+  {
+   "answer": "Colombia national strike",
+   "tier": 2
+  },
+  {
+   "answer": "Brazil protests 2013",
+   "tier": 2
+  },
+  {
+   "answer": "Cacerolazo",
+   "tier": 2
+  },
+  {
+   "answer": "Mothers of the Plaza de Mayo",
+   "tier": 2,
+   "aliases": [
+    "Madres de Plaza de Mayo",
+    "Plaza de Mayo"
+   ]
+  },
+  {
+   "answer": "Zapatistas",
+   "tier": 2,
+   "aliases": [
+    "Zapatista uprising"
+   ]
+  },
+  {
+   "answer": "Tlatelolco",
+   "tier": 2,
+   "aliases": [
+    "Tlatelolco massacre"
+   ]
+  },
+  {
+   "answer": "Cochabamba water war",
+   "tier": 2,
+   "aliases": [
+    "Water War"
+   ]
+  },
+  {
+   "answer": "Bolivian gas war",
+   "tier": 2
+  },
+  {
+   "answer": "Caracazo",
+   "tier": 2
+  },
+  {
+   "answer": "Thai protests",
+   "tier": 2,
+   "aliases": [
+    "Red Shirts",
+    "Yellow Shirts"
+   ]
+  },
+  {
+   "answer": "Syrian uprising",
+   "tier": 2
+  },
+  {
+   "answer": "Gezi Park",
+   "tier": 2,
+   "aliases": [
+    "Gezi Park protests",
+    "Taksim"
+   ]
+  },
+  {
+   "answer": "Greek protests",
+   "tier": 2,
+   "aliases": [
+    "Syntagma"
+   ]
+  },
+  {
+   "answer": "Indignados",
+   "tier": 2,
+   "aliases": [
+    "15-M",
+    "15M Movement"
+   ]
+  },
+  {
+   "answer": "Nuit debout",
+   "tier": 2
+  },
+  {
+   "answer": "French pension protests",
+   "tier": 2
+  },
+  {
+   "answer": "Farmers' protests",
+   "tier": 2,
+   "aliases": [
+    "Indian farmers' protest",
+    "Farmers protest"
+   ]
+  },
+  {
+   "answer": "Shaheen Bagh",
+   "tier": 2
+  },
+  {
+   "answer": "Chipko",
+   "tier": 2,
+   "aliases": [
+    "Chipko movement"
+   ]
+  },
+  {
+   "answer": "Narmada Bachao Andolan",
+   "tier": 2,
+   "aliases": [
+    "Save Narmada"
+   ]
+  },
+  {
+   "answer": "Anna Hazare",
+   "tier": 2,
+   "aliases": [
+    "Jan Lokpal"
+   ]
+  },
+  {
+   "answer": "Nirbhaya protests",
+   "tier": 2
+  },
+  {
+   "answer": "Swadeshi movement",
+   "tier": 2
+  },
+  {
+   "answer": "Khilafat movement",
+   "tier": 2
+  },
+  {
+   "answer": "Bardoli Satyagraha",
+   "tier": 2
+  },
+  {
+   "answer": "Kheda Satyagraha",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Indian Navy mutiny",
+   "tier": 2
+  },
+  {
+   "answer": "Language Movement",
+   "tier": 2,
+   "aliases": [
+    "Bhasha Andolan",
+    "21 February"
+   ]
+  },
+  {
+   "answer": "Bangladesh student protests",
+   "tier": 2,
+   "aliases": [
+    "Quota reform movement"
+   ]
+  },
+  {
+   "answer": "Keystone XL protests",
+   "tier": 2
+  },
+  {
+   "answer": "G20 protests",
+   "tier": 2
+  },
+  {
+   "answer": "J18",
+   "tier": 2
+  },
+  {
+   "answer": "Carnival Against Capital",
+   "tier": 2
+  },
+  {
+   "answer": "Critical Mass",
+   "tier": 2
+  },
+  {
+   "answer": "Reclaim the Streets",
+   "tier": 2
+  },
+  {
+   "answer": "Ende Gelände",
+   "tier": 2
+  },
+  {
+   "answer": "Lützerath",
+   "tier": 2
+  },
+  {
+   "answer": "Hambach Forest",
+   "tier": 2
+  },
+  {
+   "answer": "Greta Thunberg strike",
+   "tier": 2,
+   "aliases": [
+    "Skolstrejk för klimatet"
+   ]
+  },
+  {
+   "answer": "Iranian Revolution",
+   "tier": 3,
+   "aliases": [
+    "1979 Iranian Revolution"
+   ]
+  },
+  {
+   "answer": "Carnation Revolution",
+   "tier": 3
+  },
+  {
+   "answer": "Indian Rebellion of 1857",
+   "tier": 3,
+   "aliases": [
+    "Sepoy Mutiny",
+    "Indian Mutiny"
+   ]
+  },
+  {
+   "answer": "Pride march",
+   "tier": 3,
+   "aliases": [
+    "Pride parade"
+   ]
+  },
+  {
+   "answer": "French Revolution",
+   "tier": 3
+  },
+  {
+   "answer": "Russian Revolution",
+   "tier": 3,
+   "aliases": [
+    "February Revolution"
+   ]
   }
  ],
  "traps": [

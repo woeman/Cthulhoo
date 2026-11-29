@@ -4,47 +4,47 @@ category: sport
 flavor: Birdies, bogeys and a shot into the water hazard. The deep has kept every one that landed in a lake.
 rules: Any word or phrase from golf: scores, shots, gear, the ground it is played on, or golfers' slang.
 ---
-1 Birdie
+1 Birdie | Birdy
 1 Eagle
-1 Bogey
-1 Par
-1 Hole in one | Ace | Hole-in-one
+1 Bogey | Bogie
+1 Par | Pars | Level par
+1 Hole in one | Ace | Hole-in-one | Hole in 1 | Holed in one
 1 Fore
-1 Putt | Putting | Putter
-1 Tee | Tee off | Tee shot
+1 Putt | Putting | Putter | Putted
+1 Tee | Tee off | Tee shot | Tees | Tee peg | Teeing off
 2 Albatross | Double eagle
 2 Condor
 2+ Double bogey | Triple bogey
 2 Green | Putting green
 2 Fairway
 2 Rough
-2 Bunker | Sand trap | Trap
-2 Water hazard | Hazard | Penalty area
+2 Bunker | Sand trap | Trap | Pot bunker | Greenside bunker | Fairway bunker | Sand bunker
+2 Water hazard | Hazard | Penalty area | Lateral hazard | Red stakes | Yellow stakes
 2 Out of bounds | OB
-2 Fringe | Apron
-2 Driving range | Range
+2 Fringe | Apron | Frog hair | Collar
+2 Driving range | Range | Practice range
 2 Clubhouse | 19th hole | Nineteenth hole
-2 Caddie | Caddy
-2 Handicap
+2 Caddie | Caddy | Looper
+2 Handicap | Handicapper | Handicap index
 2 Mulligan
-2 Gimme
-2 Divot
+2 Gimme | Gimmie
+2 Divot | Divot tool | Pitch repairer
 2 Chip | Chip shot | Chipping
 2 Pitch | Pitch shot
 2 Drive | Driver
 2+ Iron / Irons | Wedge | Sand wedge | Pitching wedge | Lob wedge
 2+ Wood / Woods / Fairway wood | Hybrid / Rescue
-2 Slice
-2 Hook
+2 Slice | Banana ball | Slicer
+2 Hook | Duck hook | Snap hook
 2+ Draw | Fade
-2 Shank | Shanks
+2 Shank | Shanks | Shanked | Hosel rocket
 2+ Duff | Fat | Thin | Topped
 2 Lie
 2 Address
 2+ Backswing | Downswing | Follow-through | Swing
 3 Grip | Interlocking grip | Overlapping grip
 3 Stance
-3 Dogleg
+3 Dogleg | Dogleg left | Dogleg right
 3 Links
 3 Flag | Flagstick | Pin
 3 Cup | Hole
@@ -66,7 +66,7 @@ rules: Any word or phrase from golf: scores, shots, gear, the ground it is playe
 3+ Tour / PGA Tour | LIV
 3 Scorecard
 3 Up and down
-3 Sand save
+3 Sand save | Sandy | Sandie
 3 Lip out | Lipped out
 3 Tap-in | Tap in
 3 Three-putt | Three putt
@@ -85,12 +85,17 @@ rules: Any word or phrase from golf: scores, shots, gear, the ground it is playe
 3+ Even | Under par | Over par
 3+ Hacker | Duffer
 3 Worm burner
-3 Snowman
+3 Snowman | Snowman 8
 3 Breakfast ball
-4 Texas wedge
+4 Texas wedge | Foot wedge
 4+ Big dog / Big stick
 4 Sweet spot
 4 Golf ball | Ball
 4 Golf club | Club | Clubs
 6 Ostrich :: Five under par on a single hole, so rare it may never have been scored. It would mean a hole in one on a par six.
 x Golf | Golfer | Sport | Score :: Which term? The deep wants a word from golf.
+# Widened 29 Nov 2026
+3+ Quadruple bogey | Par 3 / Par three | Par 4 / Par four | Par 5 / Par five | Gross score / Net score | Course rating / Slope rating | Scratch / Scratch golfer | Honour / The honour | Provisional / Provisional ball | Drop / Free drop | Relief / Free relief | Unplayable lie / Unplayable | Casual water / Temporary water | Ground under repair / GUR | Stroke and distance | Penalty stroke | Lost ball | Air shot / Whiff | Chunk / Chunked | Skull / Skulled / Bladed | Pull | Push | Punch shot / Stinger | Flop shot | Bump and run / Chip and run | Lag putt | Knee-knocker | Belly putter / Broomstick putter / Long putter | Claw grip | Cavity back | Blade putter | Long iron | Short iron | Three wood / 3 wood | Five iron / 5 iron | Seven iron / 7 iron | Nine iron / 9 iron | Gap wedge | Utility club | Spoon | Mashie | Niblick | Brassie | Cleek | Mashie niblick | Jigger | Shaft | Clubhead | Loft | Bounce | Hosel
+3+ Golf bag | Golf glove | Golf shoes / Golf spikes / Spikes | Pull buggy / Trolley / Push cart | Ball retriever | Yardage book / Yardage marker | Rangefinder | Pin position / Pin sheet | Back tees / Championship tees / Blue tees | Red tees / Ladies' tees / Forward tees | Starter | Marshal | Greenkeeper / Greenskeeper | Pro shop | Club pro / Golf pro | Pitch and putt | Executive course | Parkland | Heathland | Island green | Postage stamp | Amen Corner | Road Hole | Swilcan Bridge | Redan | Punchbowl | Signature hole | First cut / Second cut | Semi-rough | Fescue | Waste area | Cart path / Cart path only | Stimpmeter / Stimp | Green speed | Grain | Plumb bob / Plumb-bobbing | AimPoint | Through the green | Rub of the green | Away | Ready golf | Waggle | Pre-shot routine | Takeaway | Impact | Release | Swing plane | Over the top | Chicken wing | Reverse pivot | Swing speed / Clubhead speed | Roll / Run-out | Ball flight | Launch angle | Spin rate | Dimples | Compression
+3+ Medal / Medal play | Par competition / Bogey competition | Greensomes | Chapman / Pinehurst | Texas scramble | Shamble | Nassau | Wolf | Bingo bango bongo | Closest to the pin / Nearest the pin / NTP | Longest drive | Playoff / Sudden death | Dormie | All square | Halved / Half | Concede / Concession | Shotgun start | Pro-am | Amateur | Q School / Qualifying school | Monday qualifier | Low amateur / Silver medal | Grand Slam / Career Grand Slam | Tiger Slam | Wanamaker Trophy | Presidents Cup | Solheim Cup | Walker Cup | Curtis Cup | FedEx Cup | Race to Dubai / Order of Merit | DP World Tour / European Tour | LPGA | Champions Tour / Seniors tour | Tour card
+3+ Greenie | Barkie | Arnie | Chippie | Hogan | Bandit | Chili dip | Cabbage | Dance floor | Short side / Short-sided | Grip it and rip it | Lumber | Beach | Leather / Inside the leather | Kick-in | Stiff / Stuffed it | Jail | Flag hunter / Pin seeker | Big Bertha | Sticks | Hole out / Holed out | In the hole | Bite

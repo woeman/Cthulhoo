@@ -6,35 +6,35 @@ Rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fragg
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (85 answers)
+## Accepted now (160 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Kermit — Kermit the Frog
-- Miss Piggy — Piggy
-- Fozzie Bear — Fozzie
-- Gonzo — The Great Gonzo
+- Kermit — Kermit the Frog | Kermie | Kermit Frog
+- Miss Piggy — Piggy | Ms Piggy | Miss Piggie
+- Fozzie Bear — Fozzie | Fozzy | Fozzy Bear
+- Gonzo — The Great Gonzo | Gonzo the Great
 - Animal
 - Big Bird
-- Elmo
-- Cookie Monster
-- Oscar the Grouch — Oscar
-- Bert
-- Ernie
+- Elmo — Baby Elmo
+- Cookie Monster — Cookie
+- Oscar the Grouch — Oscar | The Grouch | Oscar Grouch
+- Bert — Burt
+- Ernie — Erni
 
 ### Tier 2: common (45)
 
 - The Swedish Chef
 - Beaker
-- Dr. Bunsen Honeydew — Bunsen Honeydew | Bunsen
+- Dr. Bunsen Honeydew — Bunsen Honeydew | Bunsen | Honeydew
 - Statler — Waldorf | Statler and Waldorf
-- Rowlf — Rowlf the Dog
+- Rowlf — Rowlf the Dog | Rolf | Rolf the Dog
 - Scooter
 - Rizzo — Rizzo the Rat
 - Sam Eagle — Sam the Eagle
-- Pepe the King Prawn — Pepe
+- Pepe the King Prawn — Pepe | Pepe the Prawn | King Prawn
 - Camilla the Chicken — Camilla
 - Dr. Teeth — Dr. Teeth and the Electric Mayhem | Electric Mayhem
 - Floyd Pepper — Floyd
@@ -43,8 +43,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lew Zealand
 - Count von Count — The Count
 - Grover — Super Grover
-- Snuffleupagus — Mr. Snuffleupagus | Snuffy
-- Abby Cadabby — Abby
+- Snuffleupagus — Mr. Snuffleupagus | Snuffy | Aloysius Snuffleupagus | Snuffleupugus
+- Abby Cadabby — Abby | Abby Kadabby
 - Telly — Telly Monster
 - Zoe
 - Rosita
@@ -53,10 +53,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baby Bear
 - Two-Headed Monster
 - Guy Smiley
-- Kermit's nephew Robin — Robin the Frog | Robin
+- Kermit's nephew Robin — Robin the Frog | Robin | Robin Frog
 - Sweetums
 - Crazy Harry
-- Marvin Suggs
+- Marvin Suggs — Muppaphones
 - Uncle Deadly
 - Bobo the Bear — Bobo
 - Constantine
@@ -66,13 +66,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wembley — Wembley Fraggle
 - Mokey — Mokey Fraggle
 - Boober — Boober Fraggle
-- Uncle Traveling Matt — Traveling Matt
+- Uncle Traveling Matt — Traveling Matt | Uncle Travelling Matt | Travelling Matt
 - Sprocket
 - Doozers
 - Gorgs — Junior Gorg
-- Marjory the Trash Heap — The Trash Heap
+- Marjory the Trash Heap — The Trash Heap | Marjorie the Trash Heap | Marjorie
 
-### Tier 3: known to fans (28)
+### Tier 3: known to fans (103)
 
 - Hoots the Owl — Hoots
 - Forgetful Jones
@@ -86,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bernice
 - Barkley
 - Gladys the Cow
-- Mahna Mahna — Manah Manah
+- Mahna Mahna — Manah Manah | Manamana
 - The Snowths
 - Beauregard
 - Clifford
@@ -98,10 +98,85 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thog
 - Wayne and Wanda — Wayne | Wanda
 - The Newsman
-- Link Hogthrob — Dr. Strangepork | Pigs in Space
+- Link Hogthrob — Dr. Strangepork | Pigs in Space | Captain Link Hogthrob
 - Big Mean Carl
 - Behemoth
 - Andy and Randy Pig
+- Bean Bunny
+- Lips
+- Clueless Morgan
+- Mean Mama
+- Beautiful Day Monster
+- Gorgon Heap
+- Timmy Monster
+- Dr. Phil van Neuter — Phil van Neuter
+- Bobby Benson
+- Foo-Foo
+- Yolanda Rat — Yolanda
+- Annie Sue
+- Lubbock Lou
+- Droop
+- Polly Lobster
+- Shakey Sanchez
+- Frackles
+- George the Janitor
+- Hilda
+- Skeeter
+- Baby Piggy
+- Baby Kermit
+- Baby Fozzie
+- Baby Gonzo
+- Nanny
+- Mr. Poodlepants
+- Masterson Rat
+- Seymour
+- Gaffer
+- Rubber Duckie — Rubber Ducky
+- Mr. Noodle
+- Grundgetta
+- Bruno the Trashman
+- Honkers
+- Biff
+- Sully
+- Roosevelt Franklin
+- Little Bird
+- Placido Flamingo
+- Frazzle
+- Louie
+- Alice Snuffleupagus
+- Granny Bird
+- Papa Bear — Mama Bear | Curly Bear
+- Goldilocks
+- Sonny Friendly
+- Professor Hastings
+- The Amazing Mumford — Mumford
+- Rocco
+- Ji-Young
+- Tamir
+- Natasha
+- Gonger
+- Benny Rabbit
+- Ingrid
+- Humphrey
+- Countess von Backwards
+- Captain Vegetable
+- Mae
+- Cantus — Cantus Minstrel
+- Convincing John
+- Ma Gorg — Pa Gorg
+- Philo and Gunge — Philo | Gunge
+- Large Marvin Fraggle
+- Wingnut Doozer
+- Cotterpin Doozer
+- Flange Doozer
+- Wrench Doozer
+- Architect Doozer
+- Doc
+- Sidebottom
+- Mudwell the Mudbunny
+- The Inkspots
+- Storyteller Fraggle
+- Lou the Poo
 
 ### Tier 6: rare jackpots (1)
 

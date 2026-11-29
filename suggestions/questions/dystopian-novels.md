@@ -6,16 +6,16 @@ Rules: Any novel or novella set in a grim, oppressive or collapsed society, by i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (121 answers)
+## Accepted now (203 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Nineteen Eighty-Four — Big Brother
-- Brave New World
-- The Handmaid's Tale
-- Fahrenheit 451 — Farenheit 451
+- Nineteen Eighty-Four — Big Brother | Orwell's 1984 | Ninteen Eighty Four
+- Brave New World — Brave New Word
+- The Handmaid's Tale — The Handmaiden's Tale
+- Fahrenheit 451 — Farenheit 451 | Fahrenheit | Farenheit
 - The Hunger Games
 - Catching Fire
 - Mockingjay
@@ -27,51 +27,51 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (28)
 
 - The Road
-- Divergent — Insurgent | Allegiant
+- Divergent — Insurgent | Allegiant | Divergent series | Four
 - The Giver
-- The Maze Runner
+- The Maze Runner — The Scorch Trials | The Death Cure | The Kill Order | The Fever Code
 - A Clockwork Orange
 - Never Let Me Go
 - The Testaments
-- Do Androids Dream of Electric Sheep? — Blade Runner
+- Do Androids Dream of Electric Sheep? — Blade Runner | Electric Sheep
 - The Time Machine
-- The Children of Men
+- The Children of Men — Children of Man
 - Station Eleven
 - Oryx and Crake — The Year of the Flood | MaddAddam
-- Uglies — Pretties | Specials
-- Ready Player One
+- Uglies — Pretties | Specials | Extras
+- Ready Player One — Ready Player Two
 - Battle Royale
 - The Running Man — The Long Walk
 - The Stand
 - I Am Legend
 - Snow Crash
 - Neuromancer
-- The Man in the High Castle
+- The Man in the High Castle — High Castle
 - It Can't Happen Here
 - The Iron Heel
 - Atlas Shrugged
 - Logan's Run
-- Make Room! Make Room! — Soylent Green
+- Make Room! Make Room! — Soylent Green | Make Room
 - The Drowned World
-- The Day of the Triffids — The Chrysalids
+- The Day of the Triffids — The Chrysalids | Triffids
 
-### Tier 3: known to fans (80)
+### Tier 3: known to fans (162)
 
 - On the Beach
-- Tomorrow, When the War Began — Tomorrow series
+- Tomorrow, When the War Began — Tomorrow series | The Dead of the Night | The Third Day, the Frost | Darkness, Be My Friend | Burning for Revenge | The Night Is for Hunting | The Other Side of Dawn
 - The Power
 - Parable of the Sower — Parable of the Talents
 - The Water Knife — The Windup Girl | Ship Breaker
-- Red Rising
-- Matched
-- Delirium
-- The Selection
-- Legend
-- Scythe
+- Red Rising — Golden Son | Morning Star | Iron Gold | Dark Age | Light Bringer
+- Matched — Crossed | Reached
+- Delirium — Pandemonium | Requiem
+- The Selection — The Elite | The One | The Heir | The Crown
+- Legend — Prodigy | Champion
+- Scythe — Thunderhead | The Toll
 - Shatter Me
-- Red Queen
-- The 100
-- Wool — Silo | Shift | Dust
+- Red Queen — Glass Sword | King's Cage | War Storm
+- The 100 — The Hundred
+- Wool — Silo | Shift | Dust | Silo series
 - Earth Abides
 - A Canticle for Leibowitz
 - Riddley Walker
@@ -88,9 +88,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harrison Bergeron
 - The Machine Stops
 - Klara and the Sun
-- The Circle
+- The Circle — The Every
 - Feed
-- Little Brother
+- Little Brother — Homeland
 - Super Sad True Love Story
 - The Ministry for the Future
 - Severance
@@ -137,6 +137,88 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wither
 - Ashfall
 - Life As We Knew It
+- Cloud Atlas
+- The Water Cure
+- Gather the Daughters
+- Blindness — Seeing
+- The Wall — Die Wand
+- The Drowned Cities
+- Zone One
+- The Passage — The Twelve | The City of Mirrors
+- World War Z
+- Swan Song
+- The Postman
+- Alas, Babylon
+- Lucifer's Hammer
+- A Boy and His Dog
+- Z for Zachariah
+- The Death of Grass — No Blade of Grass
+- Wanderers
+- The Girl with All the Gifts
+- Bird Box
+- Metro 2033 — Metro 2034
+- Roadside Picnic
+- The Slynx
+- Day of the Oprichnik
+- Moscow 2042
+- Blue Lard
+- The Yawning Heights
+- The Foundation Pit
+- Chevengur
+- Invitation to a Beheading
+- Bend Sinister
+- The Wanting Seed
+- 1985
+- Xenogenesis — Dawn | Lilith's Brood
+- Dhalgren
+- The Stars My Destination — Tiger! Tiger!
+- The Demolished Man
+- The Futurological Congress
+- Ape and Essence
+- Lord of the World
+- Meccania
+- Limbo
+- Facial Justice
+- The Child Garden
+- Brother in the Land
+- Children of the Dust
+- Taronga
+- Obernewtyn
+- The Rain Never Came
+- Gone
+- The Darkest Minds
+- Partials
+- Cinder — The Lunar Chronicles
+- The Fifth Wave — The 5th Wave
+- Ashes
+- Monument 14
+- The Testing
+- Proxy
+- Birthmarked
+- Crewel
+- Starters
+- The Program
+- The Diabolic
+- The Rule of One
+- The Farm
+- Sea of Rust
+- Infomocracy
+- Count Zero
+- Mona Lisa Overdrive
+- Altered Carbon
+- The Diamond Age
+- Walkaway
+- Jennifer Government
+- Hullmetal Girls
+- Dread Nation
+- The Marrow Thieves
+- Moon of the Crusted Snow
+- American War
+- The Age of Miracles
+- Leila
+- Tender Is the Flesh
+- The Employees
+- Prophet Song
 
 ### Tier 6: rare jackpots (2)
 

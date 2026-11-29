@@ -4,41 +4,41 @@ category: food
 flavor: Raw fish, slurped noodles and something fermented. The deep supplies most of the menu.
 rules: Any dish, food or drink from Japanese cuisine, by its Japanese or English name.
 ---
-1 Sushi | Nigiri | Maki | Sushi roll | Hand roll | Temaki
-1 Sashimi
-1 Ramen
-1 Tempura
-1 Teriyaki | Chicken teriyaki
-1 Miso soup | Miso
+1 Sushi | Nigiri | Maki | Sushi roll | Hand roll | Temaki | Nigiri sushi | Nigirizushi | Maki roll | Makizushi | Hosomaki | Temakizushi | Sushi train | Kaitenzushi | Conveyor belt sushi
+1 Sashimi | Sashami | Sashimmi
+1 Ramen | Ramen noodles | Tonkotsu ramen | Shoyu ramen | Miso ramen | Shio ramen | Instant ramen | Cup noodles
+1 Tempura | Prawn tempura | Shrimp tempura | Ebi tempura | Vegetable tempura | Tenpura
+1 Teriyaki | Chicken teriyaki | Teriyaki chicken | Beef teriyaki | Salmon teriyaki | Teriyaki sauce
+1 Miso soup | Miso | Misoshiru | Miso paste
 1 Edamame
-2 Udon
-2 Soba
-2 Gyoza | Gyōza | Dumplings
-2 Katsu | Tonkatsu | Chicken katsu | Katsu curry | Katsudon
-2 Bento | Bento box
-2 Wasabi
-2 Sake | Saké
-2 Matcha | Green tea
-2 Mochi | Daifuku
-2 Takoyaki
-2 Okonomiyaki
-2 Yakitori
-2 Onigiri | Rice ball
-2 Donburi | Gyudon | Oyakodon | Don
+2 Udon | Udon noodles | Kake udon | Tempura udon | Yaki udon
+2 Soba | Soba noodles | Buckwheat noodles
+2 Gyoza | Gyōza | Dumplings | Potstickers
+2 Katsu | Tonkatsu | Chicken katsu | Katsu curry | Katsudon | Pork katsu | Katsu sando | Katsu sandwich | Tonkatsu sauce
+2 Bento | Bento box | Ekiben
+2 Wasabi | Japanese horseradish
+2 Sake | Saké | Nihonshu | Rice wine
+2 Matcha | Green tea | Matcha latte | Matcha tea | Macha
+2 Mochi | Daifuku | Mochi ice cream | Ichigo daifuku | Kagami mochi
+2 Takoyaki | Octopus balls
+2 Okonomiyaki | Japanese pancake | Hiroshima okonomiyaki
+2 Yakitori | Chicken skewers | Tsukune
+2 Onigiri | Rice ball | Omusubi
+2 Donburi | Gyudon | Oyakodon | Don | Rice bowl | Tendon | Kaisendon | Tekkadon | Butadon
 2 Sukiyaki
 2 Shabu-shabu | Shabu shabu
 2 Teppanyaki
 2 Yakisoba
-2 Karaage | Chicken karaage
-2 Tofu | Agedashi tofu
+2 Karaage | Chicken karaage | Japanese fried chicken
+2 Tofu | Agedashi tofu | Agedashi | Silken tofu | Hiyayakko | Yudofu
 2 Natto | Nattō
 2 Nori | Seaweed
 2 Pickled ginger | Gari
-2 Unagi | Eel | Unadon
-2 Wagyu | Kobe beef
+2 Unagi | Eel | Unadon | Unagi don | Freshwater eel | Kabayaki | Unaju
+2 Wagyu | Kobe beef | Wagyu beef | Matsusaka beef
 2 Dorayaki
 2 Taiyaki
-2 Dango
+2 Dango | Mitarashi dango | Hanami dango
 2~ Kit Kat | Japanese Kit Kat :: A chocolate bar, but Japan made it its own with hundreds of flavours. The deep allows it.
 2 Pocky
 3 Japanese curry | Kare raisu | Curry rice
@@ -49,7 +49,7 @@ rules: Any dish, food or drink from Japanese cuisine, by its Japanese or English
 3 Nikujaga
 3 Oden
 3 Kaiseki
-3 Fugu | Pufferfish
+3 Fugu | Pufferfish | Blowfish
 3 Uni | Sea urchin
 3 Ikura | Salmon roe
 3+ Tobiko | Masago
@@ -59,8 +59,8 @@ rules: Any dish, food or drink from Japanese cuisine, by its Japanese or English
 3 Ponzu
 3 Dashi
 3 Mirin
-3 Soy sauce | Shoyu
-3 Kewpie mayonnaise | Kewpie | Japanese mayonnaise
+3 Soy sauce | Shoyu | Soya sauce | Tamari
+3 Kewpie mayonnaise | Kewpie | Japanese mayonnaise | Kewpie mayo
 3 Furikake
 3 Umeboshi | Pickled plum
 3 Tsukemono | Japanese pickles
@@ -74,15 +74,15 @@ rules: Any dish, food or drink from Japanese cuisine, by its Japanese or English
 3 Tonjiru
 3 Sekihan
 3 Ochazuke
-3 Kakigori | Shaved ice
+3 Kakigori | Shaved ice | Shave ice
 3 Anpan
-3 Melonpan | Melon pan
+3 Melonpan | Melon pan | Melon bread
 3 Castella
 3 Wagashi
 3 Yokan
 3 Shochu
-3 Umeshu
-3 Ramune
+3 Umeshu | Plum wine
+3 Ramune | Ramune soda
 4+ Hojicha | Genmaicha | Sencha | Gyokuro
 4 Yuzu
 4 Shiso
@@ -91,3 +91,11 @@ rules: Any dish, food or drink from Japanese cuisine, by its Japanese or English
 6 Funazushi :: The ancestor of sushi, carp packed in rice and left to ferment for a year or more near Lake Biwa. Its smell is said to be unforgettable.
 x Japan | Japanese food | Rice | Noodles | Fish | Chopsticks :: Which dish? The deep wants a name.
 x Pho | Kimchi | Dim sum | Pad Thai | Bibimbap | Spring roll :: A great dish, but from elsewhere in Asia.
+# Widened 29 Nov 2026
+3+ Tamago / Tamago nigiri | Toro / Otoro / Chutoro | Maguro / Tuna sashimi | Sake sashimi / Salmon sashimi / Salmon nigiri | Hamachi / Yellowtail / Buri | Saba / Mackerel / Shime saba | Ebi | Tako / Octopus sashimi | Ika / Squid | Hotate / Scallop | Aji | Tai / Sea bream | Katsuo / Bonito / Katsuobushi / Bonito flakes | Kanpachi | Anago | Gunkan / Gunkan maki | Battera | Oshizushi | Narezushi | Temari sushi | Kappa maki / Cucumber roll | Tekka maki / Tuna roll | Dragon roll | Rainbow roll | Spider roll | Philadelphia roll | Spicy tuna roll | Salmon avocado roll
+3+ Hiyashi soba / Cold soba | Kake soba | Tanuki udon / Tanuki soba | Tempura soba | Nabeyaki udon | Curry udon | Sanuki udon | Inaniwa udon | Hoto | Kishimen | Somen / Sōmen / Nagashi somen | Hiyamugi | Abura soba | Mazesoba | Tantanmen / Tantan ramen | Hakata ramen | Sapporo ramen | Jiro ramen | Iekei ramen | Chashu / Char siu pork | Ajitama / Ajitsuke tamago / Ramen egg | Menma | Naruto / Narutomaki / Kamaboko / Fish cake | Chikuwa | Hanpen | Satsuma-age | Surimi / Crab sticks / Kani
+3+ Yakiniku | Gyutan / Beef tongue | Horumon | Hambagu / Hamburg steak / Hanbāgu | Menchi katsu | Korokke / Croquette / Japanese croquette | Ebi fry / Ebi furai / Fried prawns | Aji fry | Kaki fry | Chicken nanban | Tebasaki | Ginger pork / Shogayaki | Saba shioyaki / Grilled mackerel | Salmon shioyaki | Yakizakana / Grilled fish | Robatayaki | Kushiyaki | Kamameshi | Takikomi gohan | Gohan | Tamago kake gohan / TKG | Zosui / Okayu / Rice porridge | Mochi soup / Ozoni / Zoni | Osechi / Osechi ryori | Toshikoshi soba | Nabe / Hot pot | Chanko nabe / Chankonabe | Motsunabe | Yosenabe | Kiritanpo
+3+ Kenchinjiru | Suimono / Clear soup | Kasujiru | Gomae / Goma-ae / Spinach gomae | Ohitashi | Kinpira / Kinpira gobo | Hijiki | Wakame / Wakame salad / Seaweed salad | Kombu / Konbu | Aonori | Sunomono / Cucumber salad | Takuan / Pickled radish | Shibazuke | Nukazuke | Beni shoga / Red pickled ginger | Rakkyo | Daikon / Daikon radish / Oroshi | Gobo / Burdock | Renkon / Lotus root | Kabocha / Japanese pumpkin | Satsumaimo / Japanese sweet potato / Yaki imo / Roasted sweet potato | Nasu dengaku / Miso eggplant / Dengaku | Atsuage | Aburaage | Kinako | Yuba | Koya tofu | Okara
+3+ Bulldog sauce / Okonomiyaki sauce / Otafuku | Yuzu kosho | Shichimi / Shichimi togarashi / Togarashi | Sansho | Sesame dressing / Goma dressing | Mentsuyu / Tsuyu | Tare | Shio koji / Koji | Sake kasu | Miso glaze / Saikyo miso / Black cod miso / Miso cod | Wafu dressing | Karashi / Japanese mustard
+3+ Japanese cheesecake / Jiggly cheesecake / Cotton cheesecake | Souffle pancakes / Fluffy pancakes | Shokupan / Japanese milk bread / Milk bread | Tamago sando / Egg sando / Egg sandwich | Fruit sando | Karepan / Curry bread | Yakisoba pan | Cream pan | Imagawayaki / Obanyaki | Ningyoyaki | Monaka | Manju / Manjū | Ohagi / Botamochi | Warabi mochi | Kusa mochi | Sakura mochi | Kashiwa mochi | Uiro | Kuzumochi | Mizu shingen mochi / Raindrop cake | Anmitsu | Mitsumame | Zenzai / Oshiruko | Purin / Custard pudding / Japanese pudding | Matcha ice cream / Green tea ice cream | Harajuku crepes | Senbei / Rice crackers | Arare | Kaki no tane | Hi-Chew | Tokyo Banana | Shiroi Koibito | Yatsuhashi | Momiji manju | Konpeito | Calpis / Calpico | Pocari Sweat | Yakult | Barley tea / Mugicha | Japanese whisky / Suntory / Yamazaki / Nikka | Highball | Chuhai | Japanese beer / Asahi / Sapporo / Kirin | Amazake
+3+~ Teriyaki burger | Sushi burrito | Sushi pizza | Poke / Poke bowl | Ramen burger :: Born outside Japan, or barely Japanese at all, but the deep takes it anyway.

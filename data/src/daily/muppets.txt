@@ -4,36 +4,36 @@ category: culture
 flavor: Felt, ping-pong eyes and a frog with dreams. The deep once tried to book itself on the show.
 rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fraggle Rock, by name.
 ---
-1 Kermit | Kermit the Frog
-1 Miss Piggy | Piggy
-1 Fozzie Bear | Fozzie
-1 Gonzo | The Great Gonzo
+1 Kermit | Kermit the Frog | Kermie | Kermit Frog
+1 Miss Piggy | Piggy | Ms Piggy | Miss Piggie
+1 Fozzie Bear | Fozzie | Fozzy | Fozzy Bear
+1 Gonzo | The Great Gonzo | Gonzo the Great
 1 Animal
 1 Big Bird
-1 Elmo
-1 Cookie Monster
-1 Oscar the Grouch | Oscar
-1 Bert
-1 Ernie
+1 Elmo | Baby Elmo
+1 Cookie Monster | Cookie
+1 Oscar the Grouch | Oscar | The Grouch | Oscar Grouch
+1 Bert | Burt
+1 Ernie | Erni
 2 The Swedish Chef | Swedish Chef
 2 Beaker
-2 Dr. Bunsen Honeydew | Bunsen Honeydew | Bunsen | Dr Bunsen Honeydew
+2 Dr. Bunsen Honeydew | Bunsen Honeydew | Bunsen | Dr Bunsen Honeydew | Honeydew
 2 Statler | Waldorf | Statler and Waldorf
-2 Rowlf | Rowlf the Dog
+2 Rowlf | Rowlf the Dog | Rolf | Rolf the Dog
 2 Scooter
 2 Rizzo | Rizzo the Rat
 2 Sam Eagle | Sam the Eagle
-2 Pepe the King Prawn | Pepe
+2 Pepe the King Prawn | Pepe | Pepe the Prawn | King Prawn
 2 Camilla the Chicken | Camilla
-2 Dr. Teeth | Dr Teeth | Dr. Teeth and the Electric Mayhem | Electric Mayhem
+2 Dr. Teeth | Dr Teeth | Dr. Teeth and the Electric Mayhem | Electric Mayhem | Doctor Teeth
 2 Floyd Pepper | Floyd
 2 Janice
 2 Zoot
 2 Lew Zealand
 2 Count von Count | The Count | Count
 2 Grover | Super Grover
-2 Snuffleupagus | Mr. Snuffleupagus | Snuffy
-2 Abby Cadabby | Abby
+2 Snuffleupagus | Mr. Snuffleupagus | Snuffy | Aloysius Snuffleupagus | Snuffleupugus
+2 Abby Cadabby | Abby | Abby Kadabby
 2 Telly | Telly Monster
 2 Zoe
 2 Rosita
@@ -42,10 +42,10 @@ rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fragg
 2 Baby Bear
 2 Two-Headed Monster
 2 Guy Smiley
-2 Kermit's nephew Robin | Robin the Frog | Robin
+2 Kermit's nephew Robin | Robin the Frog | Robin | Robin Frog
 2 Sweetums
 2 Crazy Harry
-2 Marvin Suggs
+2 Marvin Suggs | Muppaphones
 2 Uncle Deadly
 2 Bobo the Bear | Bobo
 2 Constantine
@@ -55,11 +55,11 @@ rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fragg
 2 Wembley | Wembley Fraggle
 2 Mokey | Mokey Fraggle
 2 Boober | Boober Fraggle
-2 Uncle Traveling Matt | Traveling Matt
+2 Uncle Traveling Matt | Traveling Matt | Uncle Travelling Matt | Travelling Matt
 2 Sprocket
 2 Doozers | The Doozers
 2 Gorgs | The Gorgs | Junior Gorg
-2 Marjory the Trash Heap | The Trash Heap
+2 Marjory the Trash Heap | The Trash Heap | Marjorie the Trash Heap | Marjorie
 3 Hoots the Owl | Hoots
 3 Forgetful Jones
 3 Sherlock Hemlock
@@ -72,7 +72,7 @@ rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fragg
 3 Bernice
 3 Barkley
 3 Gladys the Cow
-3 Mahna Mahna | Manah Manah
+3 Mahna Mahna | Manah Manah | Manamana
 3 The Snowths | Snowths
 3 Beauregard
 3 Clifford
@@ -84,10 +84,14 @@ rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fragg
 3 Thog
 3 Wayne and Wanda | Wayne | Wanda
 3 The Newsman | Newsman
-3 Link Hogthrob | Dr. Strangepork | Pigs in Space
+3 Link Hogthrob | Dr. Strangepork | Pigs in Space | Captain Link Hogthrob
 3 Big Mean Carl
 3 Behemoth
 3 Andy and Randy Pig
 6 Wontkins | Wilkins | Wilkins and Wontkins :: Jim Henson's puppets from 1950s coffee adverts. Wontkins refused Wilkins Coffee and got shot, flattened or blown up for it every time.
 x Muppet | Muppets | Puppet | Jim Henson | Henson | Frank Oz | Sesame Street | Fraggle Rock | The Muppet Show :: Which character? The deep wants a name.
 x Mickey Mouse | Bugs Bunny | Barney | Teletubbies | Tinky Winky | Big Ted | Humphrey B. Bear :: A beloved character, but not a Muppet.
+# Widened 29 Nov 2026
+3+ Bean Bunny | Lips | Clueless Morgan | Mean Mama | Beautiful Day Monster | Gorgon Heap | Timmy Monster | Dr. Phil van Neuter / Phil van Neuter | Bobby Benson | Foo-Foo / Foo Foo | Yolanda Rat / Yolanda | Annie Sue | Lubbock Lou | Droop | Polly Lobster | Shakey Sanchez | Frackles | George the Janitor | Hilda | Skeeter | Baby Piggy | Baby Kermit | Baby Fozzie | Baby Gonzo | Nanny | Mr. Poodlepants | Masterson Rat | Seymour | Gaffer
+3+ Rubber Duckie / Rubber Ducky | Mr. Noodle / Mr Noodle | Grundgetta | Bruno the Trashman | Honkers | Biff | Sully | Roosevelt Franklin | Little Bird | Placido Flamingo | Frazzle | Louie | Alice Snuffleupagus | Granny Bird | Papa Bear / Mama Bear / Curly Bear | Goldilocks | Sonny Friendly | Professor Hastings | The Amazing Mumford / Mumford | Rocco | Ji-Young | Tamir | Natasha | Gonger | Benny Rabbit | Ingrid | Humphrey | Countess von Backwards | Captain Vegetable | Mae
+3+ Cantus / Cantus Minstrel | Convincing John | Ma Gorg / Pa Gorg | Philo and Gunge / Philo / Gunge | Large Marvin Fraggle | Wingnut Doozer | Cotterpin Doozer | Flange Doozer | Wrench Doozer | Architect Doozer | Doc | Sidebottom | Mudwell the Mudbunny | The Inkspots | Storyteller Fraggle | Lou the Poo

@@ -4,42 +4,44 @@ category: science
 flavor: A to K, plus iron, zinc and the rest. The deep gets its iodine from the source.
 rules: Any vitamin, by letter or chemical name, or any dietary mineral or trace element the body needs.
 ---
-1 Vitamin C | C | Ascorbic acid
-1 Vitamin D | D | Sunshine vitamin | D3 | Vitamin D3 | Cholecalciferol
-1 Vitamin A | A | Retinol
-1 Iron
-1 Calcium
-2 Vitamin B12 | B12 | Cobalamin | Cyanocobalamin
-2 Vitamin E | E | Tocopherol
-2 Vitamin K | K | Phylloquinone | K2
-2 Vitamin B | B | B vitamins | B complex | Vitamin B complex
-2 Zinc
-2 Magnesium
-2 Potassium
-2 Sodium | Salt
-2 Iodine
-2 Folate | Folic acid | Vitamin B9 | B9
-2 Vitamin B6 | B6 | Pyridoxine
-2 Thiamine | Thiamin | Vitamin B1 | B1
-2 Riboflavin | Vitamin B2 | B2
-2 Niacin | Vitamin B3 | B3 | Nicotinic acid
-2 Biotin | Vitamin B7 | B7 | Vitamin H
-2 Pantothenic acid | Vitamin B5 | B5
-2 Phosphorus | Phosphate
-2 Selenium
-2 Copper
-3 Manganese
-3 Chromium
+1 Vitamin C | C | Ascorbic acid | Vit C | Vitamine C | Ascorbate | L-ascorbic acid
+1 Vitamin D | D | Sunshine vitamin | D3 | Vitamin D3 | Cholecalciferol | Vit D | Vitamin D2 | Ergocalciferol | Calciferol | Calcitriol
+1 Vitamin A | A | Retinol | Vit A | Retinal | Retinoic acid | Retinoids | Vitamin A1
+1 Iron | Fe | Ferrous | Ferritin | Haem iron | Heme iron
+1 Calcium | Ca | Calcuim
+2 Vitamin B12 | B12 | Cobalamin | Cyanocobalamin | Vit B12 | Methylcobalamin | Cobalamine
+2 Vitamin E | E | Tocopherol | Vit E | Tocotrienol | Alpha-tocopherol
+2 Vitamin K | K | Phylloquinone | K2 | Vit K | Vitamin K1 | Menaquinone | Phytonadione
+2 Vitamin B | B | B vitamins | B complex | Vitamin B complex | Vit B | B group vitamins
+2 Zinc | Zn
+2 Magnesium | Mg | Magnesuim
+2 Potassium | Potasium
+2 Sodium | Salt | Na | Sodium chloride
+2 Iodine | Iodide
+2 Folate | Folic acid | Vitamin B9 | B9 | Folacin | Vitamin M
+2 Vitamin B6 | B6 | Pyridoxine | Pyridoxal | Pyridoxamine
+2 Thiamine | Thiamin | Vitamin B1 | B1 | Vit B1 | Aneurin
+2 Riboflavin | Vitamin B2 | B2 | Riboflavine | Vit B2
+2 Niacin | Vitamin B3 | B3 | Nicotinic acid | Niacinamide | Nicotinamide | Vitamin PP
+2 Biotin | Vitamin B7 | B7 | Vitamin H | Vit B7
+2 Pantothenic acid | Vitamin B5 | B5 | Pantothenate
+2 Phosphorus | Phosphate | Phosphorous
+2 Selenium | Se
+2 Copper | Cu
+3 Manganese | Mn
+3 Chromium | Cr
 3 Fluoride | Fluorine
 3 Chloride | Chlorine
-3 Molybdenum
+3 Molybdenum | Mo
 3 Cobalt
-3 Sulfur | Sulphur
-3 Choline
-3 Beta-carotene | Beta carotene | Carotene
+3 Sulfur | Sulphur | Sulfate | Sulphate
+3 Choline | Vitamin B4
+3 Beta-carotene | Beta carotene | Carotene | Carotenoids | Provitamin A
 3~ Omega-3 | Omega 3 | Fish oil :: A fat, not a vitamin, but the body needs it all the same. The deep, full of fish, approves.
 3 Electrolytes
 3+ Boron | Silicon | Nickel | Vanadium
 6 Vitamin F :: Once a name for essential fatty acids, dropped once they were found not to be vitamins. Most letters past K were renamed or abandoned the same way.
 x Vitamin | Vitamins | Mineral | Minerals | Supplement | Multivitamin | Protein | Carbohydrate | Fibre | Fat | Water :: Which vitamin or mineral? The deep wants a name.
 x Gold | Silver | Lead | Mercury | Arsenic | Uranium | Plutonium :: An element, but not one the body needs. Some of these the deep keeps for poisoning.
+# Widened 29 Nov 2026
+3+ Lithium | Strontium

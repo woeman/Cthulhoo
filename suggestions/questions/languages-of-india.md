@@ -6,46 +6,46 @@ Rules: Any language with many speakers in India, official or not, by its usual E
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (161 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Hindi
-- English
-- Bengali — Bangla
-- Tamil
-- Urdu
-- Punjabi — Panjabi
+- Hindi — Hindhi | Khari Boli
+- English — Indian English
+- Bengali — Bangla | Bengoli
+- Tamil — Thamizh | Tamizh
+- Urdu — Oordoo | Dakhini | Deccani | Hyderabadi Urdu
+- Punjabi — Panjabi | Punjaabi
 
 ### Tier 2: common (14)
 
-- Telugu
-- Marathi
-- Gujarati
-- Kannada
-- Malayalam
-- Sanskrit
-- Odia — Oriya
+- Telugu — Telegu | Telgu
+- Marathi — Marati
+- Gujarati — Gujrati | Gujerati
+- Kannada — Kanada | Kannad | Canarese | Kanarese
+- Malayalam — Malyalam | Malayalum
+- Sanskrit — Samskrit | Samskritam
+- Odia — Oriya | Odiya
 - Assamese
-- Kashmiri
-- Konkani
-- Nepali
+- Kashmiri — Koshur
+- Konkani — Konkanni
+- Nepali — Gorkhali | Khaskura
 - Sindhi
-- Manipuri — Meitei
+- Manipuri — Meitei | Meiteilon | Meetei
 - Maithili
 
-### Tier 3: known to fans (26)
+### Tier 3: known to fans (124)
 
-- Bodo
+- Bodo — Boro
 - Dogri
-- Santali
-- Bhojpuri
-- Rajasthani — Marwari
+- Santali — Santhali | Santal
+- Bhojpuri — Bhojapuri
+- Rajasthani — Marwari | Marwadi | Mewari | Dhundhari | Shekhawati | Harauti | Wagdi
 - Tulu
-- Kodava
-- Garhwali — Kumaoni
+- Kodava — Coorgi | Kodava takk
+- Garhwali — Kumaoni | Garwali
 - Awadhi
 - Magahi
 - Chhattisgarhi
@@ -54,21 +54,119 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gondi
 - Khasi
 - Garo
-- Mizo
+- Mizo — Lushai
 - Nagamese
-- Ladakhi
+- Ladakhi — Bhoti
 - Tibetan
 - Lepcha
 - Sikkimese — Bhutia
-- Kokborok
+- Kokborok — Tripuri
 - Bhili — Bhil
 - Ho
 - Mundari
+- Kutchi — Kachchhi
+- Saurashtra — Sourashtra
+- Lambadi — Banjari | Lambani | Gor Boli
+- Kangri
+- Pahari — Himachali
+- Kinnauri
+- Lahauli
+- Balti
+- Purgi
+- Shina
+- Malvi
+- Nimadi
+- Braj — Braj Bhasha
+- Kannauji
+- Bagheli
+- Angika
+- Bajjika
+- Surjapuri
+- Sylheti
+- Chakma
+- Rabha
+- Mising — Miri
+- Karbi
+- Dimasa
+- Tiwa
+- Deori
+- Adi
+- Nyishi
+- Apatani
+- Monpa
+- Tangsa
+- Nocte
+- Wancho
+- Ao
+- Angami
+- Sumi — Sema
+- Lotha
+- Konyak
+- Tangkhul
+- Kuki — Thadou
+- Paite
+- Hmar
+- Zou
+- Lai — Pawi
+- Mara
+- Reang — Bru | Kau Bru
+- Pnar — Jaintia
+- Halbi
+- Korku
+- Malto
+- Bhumij
+- Kharia
+- Juang
+- Gadaba
+- Kui
+- Kuvi
+- Koya
+- Kolami
+- Parji
+- Bhatri
+- Desia
+- Sambalpuri — Kosli
+- Irula
+- Kurumba
+- Kota
+- Paniya
+- Jeseri — Lakshadweep Malayalam
+- Mahl — Mahal
+- Nicobarese
+- Shompen
+- Onge
+- Jarawa
+- Sentinelese
+- Sherpa
+- Tamang
+- Gurung
+- Limbu
+- Newari — Nepal Bhasa
+- Bishnupriya Manipuri
+- Hajong
+- Koch
+- Sadri — Nagpuri
+- Khortha
+- Kudmali — Kurmali
+- Varhadi
+- Ahirani — Khandeshi
+- Malvani
+- Byari — Beary
+- Arwi
+- Judeo-Malayalam
+- Sanketi
+- Havyaka
+- Ardhamagadhi
+- Apabhramsha
+- Old Tamil
+- Vedic Sanskrit
+- Magadhi Prakrit
+- Shauraseni
 
-### Tier 4: obscure (14)
+### Tier 4: obscure (16)
 
-- Kurukh
-- Sora
+- Kurukh — Kurux | Oraon
+- Sora — Savara
 - Toda
 - Badaga
 - Pali
@@ -81,6 +179,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arabic
 - Sinhala — Sinhalese
 - Indian Sign Language
+- Pashto — Pushto
+- Syriac
 
 ### Tier 6: rare jackpots (1)
 

@@ -7,62 +7,107 @@
  "answers": [
   {
    "answer": "Hindi",
+   "aliases": [
+    "Hindhi",
+    "Khari Boli"
+   ],
    "tier": 1
   },
   {
    "answer": "English",
+   "aliases": [
+    "Indian English"
+   ],
    "tier": 1
   },
   {
    "answer": "Bengali",
    "aliases": [
-    "Bangla"
+    "Bangla",
+    "Bengoli"
    ],
    "tier": 1
   },
   {
    "answer": "Tamil",
+   "aliases": [
+    "Thamizh",
+    "Tamizh"
+   ],
    "tier": 1
   },
   {
    "answer": "Urdu",
+   "aliases": [
+    "Oordoo",
+    "Dakhini",
+    "Deccani",
+    "Hyderabadi Urdu"
+   ],
    "tier": 1
   },
   {
    "answer": "Punjabi",
    "aliases": [
-    "Panjabi"
+    "Panjabi",
+    "Punjaabi"
    ],
    "tier": 1
   },
   {
    "answer": "Telugu",
+   "aliases": [
+    "Telegu",
+    "Telgu"
+   ],
    "tier": 2
   },
   {
    "answer": "Marathi",
+   "aliases": [
+    "Marati"
+   ],
    "tier": 2
   },
   {
    "answer": "Gujarati",
+   "aliases": [
+    "Gujrati",
+    "Gujerati"
+   ],
    "tier": 2
   },
   {
    "answer": "Kannada",
+   "aliases": [
+    "Kanada",
+    "Kannad",
+    "Canarese",
+    "Kanarese"
+   ],
    "tier": 2
   },
   {
    "answer": "Malayalam",
+   "aliases": [
+    "Malyalam",
+    "Malayalum"
+   ],
    "tier": 2
   },
   {
    "answer": "Sanskrit",
+   "aliases": [
+    "Samskrit",
+    "Samskritam"
+   ],
    "tier": 2
   },
   {
    "answer": "Odia",
    "aliases": [
-    "Oriya"
+    "Oriya",
+    "Odiya"
    ],
    "tier": 2
   },
@@ -72,14 +117,24 @@
   },
   {
    "answer": "Kashmiri",
+   "aliases": [
+    "Koshur"
+   ],
    "tier": 2
   },
   {
    "answer": "Konkani",
+   "aliases": [
+    "Konkanni"
+   ],
    "tier": 2
   },
   {
    "answer": "Nepali",
+   "aliases": [
+    "Gorkhali",
+    "Khaskura"
+   ],
    "tier": 2
   },
   {
@@ -89,7 +144,9 @@
   {
    "answer": "Manipuri",
    "aliases": [
-    "Meitei"
+    "Meitei",
+    "Meiteilon",
+    "Meetei"
    ],
    "tier": 2
   },
@@ -99,6 +156,9 @@
   },
   {
    "answer": "Bodo",
+   "aliases": [
+    "Boro"
+   ],
    "tier": 3
   },
   {
@@ -107,16 +167,29 @@
   },
   {
    "answer": "Santali",
+   "aliases": [
+    "Santhali",
+    "Santal"
+   ],
    "tier": 3
   },
   {
    "answer": "Bhojpuri",
+   "aliases": [
+    "Bhojapuri"
+   ],
    "tier": 3
   },
   {
    "answer": "Rajasthani",
    "aliases": [
-    "Marwari"
+    "Marwari",
+    "Marwadi",
+    "Mewari",
+    "Dhundhari",
+    "Shekhawati",
+    "Harauti",
+    "Wagdi"
    ],
    "tier": 3
   },
@@ -126,12 +199,17 @@
   },
   {
    "answer": "Kodava",
+   "aliases": [
+    "Coorgi",
+    "Kodava takk"
+   ],
    "tier": 3
   },
   {
    "answer": "Garhwali",
    "aliases": [
-    "Kumaoni"
+    "Kumaoni",
+    "Garwali"
    ],
    "tier": 3
   },
@@ -169,6 +247,9 @@
   },
   {
    "answer": "Mizo",
+   "aliases": [
+    "Lushai"
+   ],
    "tier": 3
   },
   {
@@ -177,6 +258,9 @@
   },
   {
    "answer": "Ladakhi",
+   "aliases": [
+    "Bhoti"
+   ],
    "tier": 3
   },
   {
@@ -196,6 +280,9 @@
   },
   {
    "answer": "Kokborok",
+   "aliases": [
+    "Tripuri"
+   ],
    "tier": 3
   },
   {
@@ -215,10 +302,17 @@
   },
   {
    "answer": "Kurukh",
+   "aliases": [
+    "Kurux",
+    "Oraon"
+   ],
    "tier": 4
   },
   {
    "answer": "Sora",
+   "aliases": [
+    "Savara"
+   ],
    "tier": 4
   },
   {
@@ -312,6 +406,479 @@
    ],
    "tier": 6,
    "lore": "Once the tongues of the Great Andamanese people, they now have only a handful of speakers. One language, Bo, died with its last speaker in 2010."
+  },
+  {
+   "answer": "Kutchi",
+   "tier": 3,
+   "aliases": [
+    "Kachchhi"
+   ]
+  },
+  {
+   "answer": "Saurashtra",
+   "tier": 3,
+   "aliases": [
+    "Sourashtra"
+   ]
+  },
+  {
+   "answer": "Lambadi",
+   "tier": 3,
+   "aliases": [
+    "Banjari",
+    "Lambani",
+    "Gor Boli"
+   ]
+  },
+  {
+   "answer": "Kangri",
+   "tier": 3
+  },
+  {
+   "answer": "Pahari",
+   "tier": 3,
+   "aliases": [
+    "Himachali"
+   ]
+  },
+  {
+   "answer": "Kinnauri",
+   "tier": 3
+  },
+  {
+   "answer": "Lahauli",
+   "tier": 3
+  },
+  {
+   "answer": "Balti",
+   "tier": 3
+  },
+  {
+   "answer": "Purgi",
+   "tier": 3
+  },
+  {
+   "answer": "Shina",
+   "tier": 3
+  },
+  {
+   "answer": "Malvi",
+   "tier": 3
+  },
+  {
+   "answer": "Nimadi",
+   "tier": 3
+  },
+  {
+   "answer": "Braj",
+   "tier": 3,
+   "aliases": [
+    "Braj Bhasha"
+   ]
+  },
+  {
+   "answer": "Kannauji",
+   "tier": 3
+  },
+  {
+   "answer": "Bagheli",
+   "tier": 3
+  },
+  {
+   "answer": "Angika",
+   "tier": 3
+  },
+  {
+   "answer": "Bajjika",
+   "tier": 3
+  },
+  {
+   "answer": "Surjapuri",
+   "tier": 3
+  },
+  {
+   "answer": "Sylheti",
+   "tier": 3
+  },
+  {
+   "answer": "Chakma",
+   "tier": 3
+  },
+  {
+   "answer": "Rabha",
+   "tier": 3
+  },
+  {
+   "answer": "Mising",
+   "tier": 3,
+   "aliases": [
+    "Miri"
+   ]
+  },
+  {
+   "answer": "Karbi",
+   "tier": 3
+  },
+  {
+   "answer": "Dimasa",
+   "tier": 3
+  },
+  {
+   "answer": "Tiwa",
+   "tier": 3
+  },
+  {
+   "answer": "Deori",
+   "tier": 3
+  },
+  {
+   "answer": "Adi",
+   "tier": 3
+  },
+  {
+   "answer": "Nyishi",
+   "tier": 3
+  },
+  {
+   "answer": "Apatani",
+   "tier": 3
+  },
+  {
+   "answer": "Monpa",
+   "tier": 3
+  },
+  {
+   "answer": "Tangsa",
+   "tier": 3
+  },
+  {
+   "answer": "Nocte",
+   "tier": 3
+  },
+  {
+   "answer": "Wancho",
+   "tier": 3
+  },
+  {
+   "answer": "Ao",
+   "tier": 3
+  },
+  {
+   "answer": "Angami",
+   "tier": 3
+  },
+  {
+   "answer": "Sumi",
+   "tier": 3,
+   "aliases": [
+    "Sema"
+   ]
+  },
+  {
+   "answer": "Lotha",
+   "tier": 3
+  },
+  {
+   "answer": "Konyak",
+   "tier": 3
+  },
+  {
+   "answer": "Tangkhul",
+   "tier": 3
+  },
+  {
+   "answer": "Kuki",
+   "tier": 3,
+   "aliases": [
+    "Thadou"
+   ]
+  },
+  {
+   "answer": "Paite",
+   "tier": 3
+  },
+  {
+   "answer": "Hmar",
+   "tier": 3
+  },
+  {
+   "answer": "Zou",
+   "tier": 3
+  },
+  {
+   "answer": "Lai",
+   "tier": 3,
+   "aliases": [
+    "Pawi"
+   ]
+  },
+  {
+   "answer": "Mara",
+   "tier": 3
+  },
+  {
+   "answer": "Reang",
+   "tier": 3,
+   "aliases": [
+    "Bru",
+    "Kau Bru"
+   ]
+  },
+  {
+   "answer": "Pnar",
+   "tier": 3,
+   "aliases": [
+    "Jaintia"
+   ]
+  },
+  {
+   "answer": "Halbi",
+   "tier": 3
+  },
+  {
+   "answer": "Korku",
+   "tier": 3
+  },
+  {
+   "answer": "Malto",
+   "tier": 3
+  },
+  {
+   "answer": "Bhumij",
+   "tier": 3
+  },
+  {
+   "answer": "Kharia",
+   "tier": 3
+  },
+  {
+   "answer": "Juang",
+   "tier": 3
+  },
+  {
+   "answer": "Gadaba",
+   "tier": 3
+  },
+  {
+   "answer": "Kui",
+   "tier": 3
+  },
+  {
+   "answer": "Kuvi",
+   "tier": 3
+  },
+  {
+   "answer": "Koya",
+   "tier": 3
+  },
+  {
+   "answer": "Kolami",
+   "tier": 3
+  },
+  {
+   "answer": "Parji",
+   "tier": 3
+  },
+  {
+   "answer": "Bhatri",
+   "tier": 3
+  },
+  {
+   "answer": "Desia",
+   "tier": 3
+  },
+  {
+   "answer": "Sambalpuri",
+   "tier": 3,
+   "aliases": [
+    "Kosli"
+   ]
+  },
+  {
+   "answer": "Irula",
+   "tier": 3
+  },
+  {
+   "answer": "Kurumba",
+   "tier": 3
+  },
+  {
+   "answer": "Kota",
+   "tier": 3
+  },
+  {
+   "answer": "Paniya",
+   "tier": 3
+  },
+  {
+   "answer": "Jeseri",
+   "tier": 3,
+   "aliases": [
+    "Lakshadweep Malayalam"
+   ]
+  },
+  {
+   "answer": "Mahl",
+   "tier": 3,
+   "aliases": [
+    "Mahal"
+   ]
+  },
+  {
+   "answer": "Nicobarese",
+   "tier": 3
+  },
+  {
+   "answer": "Shompen",
+   "tier": 3
+  },
+  {
+   "answer": "Onge",
+   "tier": 3
+  },
+  {
+   "answer": "Jarawa",
+   "tier": 3
+  },
+  {
+   "answer": "Sentinelese",
+   "tier": 3
+  },
+  {
+   "answer": "Sherpa",
+   "tier": 3
+  },
+  {
+   "answer": "Tamang",
+   "tier": 3
+  },
+  {
+   "answer": "Gurung",
+   "tier": 3
+  },
+  {
+   "answer": "Limbu",
+   "tier": 3
+  },
+  {
+   "answer": "Newari",
+   "tier": 3,
+   "aliases": [
+    "Nepal Bhasa"
+   ]
+  },
+  {
+   "answer": "Bishnupriya Manipuri",
+   "tier": 3
+  },
+  {
+   "answer": "Hajong",
+   "tier": 3
+  },
+  {
+   "answer": "Koch",
+   "tier": 3
+  },
+  {
+   "answer": "Sadri",
+   "tier": 3,
+   "aliases": [
+    "Nagpuri"
+   ]
+  },
+  {
+   "answer": "Khortha",
+   "tier": 3
+  },
+  {
+   "answer": "Kudmali",
+   "tier": 3,
+   "aliases": [
+    "Kurmali"
+   ]
+  },
+  {
+   "answer": "Varhadi",
+   "tier": 3
+  },
+  {
+   "answer": "Ahirani",
+   "tier": 3,
+   "aliases": [
+    "Khandeshi"
+   ]
+  },
+  {
+   "answer": "Malvani",
+   "tier": 3
+  },
+  {
+   "answer": "Byari",
+   "tier": 3,
+   "aliases": [
+    "Beary"
+   ]
+  },
+  {
+   "answer": "Arwi",
+   "tier": 3
+  },
+  {
+   "answer": "Judeo-Malayalam",
+   "tier": 3
+  },
+  {
+   "answer": "Sanketi",
+   "tier": 3
+  },
+  {
+   "answer": "Havyaka",
+   "tier": 3
+  },
+  {
+   "answer": "Ardhamagadhi",
+   "tier": 3
+  },
+  {
+   "answer": "Apabhramsha",
+   "tier": 3
+  },
+  {
+   "answer": "Old Tamil",
+   "tier": 3
+  },
+  {
+   "answer": "Vedic Sanskrit",
+   "tier": 3
+  },
+  {
+   "answer": "Magadhi Prakrit",
+   "tier": 3
+  },
+  {
+   "answer": "Shauraseni",
+   "tier": 3
+  },
+  {
+   "answer": "Pashto",
+   "aliases": [
+    "Pushto"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Kabuliwala's tongue, still kept by a few families in India. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Syriac",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Prayed in by the Saint Thomas Christians of Kerala. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
