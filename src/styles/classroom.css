@@ -1370,7 +1370,8 @@
 }
 
 .cv-sides.is-compact .cv-side-lanterns {
-  font-size: var(--step-1);
+  font-size: var(--step-2);
+  line-height: 1;
 }
 
 /* a diver's notice that the host's screen has gone quiet sits where the lost line's does */
