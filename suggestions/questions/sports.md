@@ -1,0 +1,994 @@
+# Name a sport.
+
+Question id: `sports` · category: sport · source: `data/easy.json`
+
+Rules: Any sport, game or physical contest that people compete in, from the Olympic ones to pub, playground and village sports. Single events and styles within a sport count as that sport.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (956 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Football — Soccer | Association football | Fooball | Women's football
+- Rugby — Rugby league | Rugby union | League | Union | NRL | Rugger | Footy | Rugby football | Sevens | Rugby 7s | Rugby union football | Rugby league football
+- AFL — Aussie rules | Australian rules football | Australian rules | Aussie rules football | Australian football | Auskick | AFLW | VFL | Aerial ping-pong | AFL football
+- Golf — Golfing | Gofl
+- Hockey — Field hockey | Hocky
+- Cricket — T20 cricket | Twenty20 | Test cricket | T20 | Beach cricket | Backyard cricket | Street cricket | Indoor cricket | Kwik cricket | The Hundred | Gully cricket | Tape-ball cricket | Tennis-ball cricket | Garden cricket | Village cricket | Club cricket | One-day cricket | ODI | Limited-overs cricket | First-class cricket | T10 | Six-a-side cricket | Cricket sixes | Blind cricket | Wheelchair cricket | Women's cricket | Kanga cricket | Last Man Stands | Single-wicket cricket | Crikit | Twenty twenty | Test match | One dayer | Milo cricket | Continuous cricket | County cricket | Tapeball
+- Tennis — Lawn tennis | Short tennis | Wheelchair tennis | Mini tennis | Cardio tennis | Tennice | Sphairistike
+- Basketball
+- Swimming — Aquatics | Swim | Olympic swimming | Competitive swimming | Freestyle swimming | Masters swimming | Pool swimming
+- Netball — Ntball | Etball
+- Baseball — Hardball | Tee-ball | T-ball | Little League | Little League baseball | Beisbol | Yakyu
+
+### Tier 2: common (39)
+
+- Horse racing — Racing | The races | Thoroughbred racing
+- Motor racing — Car racing | Motorsport | Auto racing | Racing cars
+- Formula One — F1
+- Darts — Dart
+- Snooker
+- Pool — Billiards | Eight-ball | Nine-ball | Billiard | Cue sports | Eight-ball pool | Nine-ball pool | Poal
+- Tenpin bowling — Bowling | Tenpin
+- Lawn bowls — Bowls | Lawn bowling | Barefoot bowls
+- Athletics — Running | Jogging | Track and field | Track | Little Athletics | Sprinting
+- Skateboarding — Skateboard
+- Wrestling — Greco-Roman wrestling | Freestyle wrestling
+- Gymnastics — Artistic gymnastics
+- Cycling — Bike riding | Bike racing | Road cycling | Track cycling
+- Boxing — Pugilism | Olympic boxing | Bare-knuckle boxing | Bare-knuckle | Fisticuffs | Prizefighting | Western boxing | English boxing | Fist fighting
+- Diving — Springboard diving | Platform diving | Synchronised diving | Synchronized diving | High diving | Plain high diving | Fancy diving | Springboard | Highboard diving | Competitive diving
+- Rowing — Sculling | Crew | Olympic rowing | Sweep rowing | Competitive rowing | Single sculls | Double sculls
+- Sailing — Yachting | Yacht racing | Dinghy sailing | Sailboat racing | Sail racing | Yacht sailing | Saiing | Fleet racing | Dinghy racing | Skiff sailing
+- Judo — Kodokan judo | Kodokan | Kosen judo | Olympic judo
+- Table tennis — Ping pong | Whiff-whaff | Hardbat | Para table tennis
+- Badminton — Air badminton | Para badminton
+- Volleyball — Indoor volleyball
+- Water polo
+- Surfing — Surf | Surfboarding | Longboard surfing | Wave surfing | Boardriding
+- Canoeing — Canoe | Canoe sprint | Canoe slalom | Canoe kayak | Kayak cross | Extreme slalom | Whitewater slalom | Paddling | Canadian canoeing | Whitewater canoeing | Slalom canoeing | Kayak slalom | Slalom kayaking | Sprint canoeing | Flatwater racing | Sprint kayaking | Kayak sprint | Flatwater canoeing | Extreme canoe slalom
+- Taekwondo — TKD | ITF Taekwondo | WT Taekwondo | Olympic taekwondo | Tae kwan do | Taikwondo | Teakwondo | Reakwondo | Tai quan do | Rhee Taekwondo
+- Handball — Team handball | Field handball | Olympic handball | European handball
+- Softball — Fastpitch softball | Slow-pitch softball | 16-inch softball | Wheelchair softball | Modified-pitch softball
+- Karate — Karate-do | Okinawan karate | Okinawa-te | Japanese karate | Sport karate | Karatay
+- Figure skating — Singles skating | Free skating | Free skate
+- Ice hockey — Hockey on ice
+- Dodgeball — Völkerball | Prisonball
+- American football — Gridiron football | US football | College football | Pro football | NFL football | High school football
+- Kayaking — Kayak | Whitewater kayaking | River kayaking
+- Skiing — Ski | Snow skiing | Dry slope skiing | Indoor skiing | Skier
+- Snowboarding — Snowboard | Boarding | Freestyle snowboarding | Alpine snowboarding
+- Ice skating — Skating
+- Curling — Mixed doubles curling
+- Squash — Squash rackets | Squash racquets | Hardball squash | Doubles squash | Skwosh
+- Kung fu — Gung fu | Shaolin kung fu | Shaolin | Chinese boxing | Gongfu | Chinese martial arts | Kuoshu | Guoshu | Quanfa | Chuan fa | Kempo kung fu | Kung fu wushu | Shaolin Temple boxing | Kung foo | Kong foo
+
+### Tier 3: known to fans (385)
+
+- Touch football
+- Rugby sevens
+- Oztag
+- Mini golf
+- Disc golf
+- Harness racing
+- Steeplechase
+- V8 Supercars
+- NASCAR
+- IndyCar
+- Rallying
+- Drag racing
+- Go-karting
+- Speedway
+- Drifting
+- Motocross
+- MotoGP
+- Motorcycle racing
+- Superbikes
+- BMX
+- Monster trucks
+- Demolition derby
+- Bocce
+- Boules
+- Pétanque
+- Skittles
+- Candlepin
+- Duckpin
+- Marathon
+- Cross country
+- Fun run
+- Parkrun
+- Ultramarathon
+- Trail running
+- Racewalking
+- Hurdles
+- Relay
+- Long jump
+- High jump
+- Javelin
+- Shot put
+- Discus
+- Pole vault
+- Triple jump
+- Hammer throw
+- Decathlon
+- Heptathlon
+- Orienteering
+- Rogaining
+- Roller skating
+- Rollerblading
+- Inline skating
+- Roller derby
+- Scootering
+- Chess
+- Checkers
+- Draughts
+- Poker
+- Bridge
+- Esports
+- Gaming
+- Video games
+- Competitive gaming
+- Backgammon
+- Go
+- Mahjong
+- Scrabble
+- Monopoly
+- Rubik's cube
+- Speedcubing
+- Cheerleading
+- Dance
+- Dancing
+- Ballet
+- Dancesport
+- Ballroom dancing
+- Breakdancing
+- Breaking
+- Calisthenics
+- Aerobics
+- Pole dancing
+- Pole
+- Zumba
+- Baton twirling
+- Marching
+- Pro wrestling
+- Sumo
+- Arm wrestling
+- Ultimate frisbee — Ultimate | Frisbee | Ultimate disc
+- Lacrosse — Lax | Lacrosse sixes
+- Polo
+- Polocrosse
+- Horse riding
+- Equestrian
+- Dressage
+- Showjumping
+- Eventing
+- Rodeo
+- Bull riding
+- Campdrafting
+- Gymkhana
+- Pony club
+- Barrel racing
+- Vaulting
+- Endurance riding
+- Riding
+- Rock climbing
+- Climbing
+- Bouldering
+- Mountaineering
+- Abseiling
+- Sport climbing
+- Mountain climbing
+- Ice climbing
+- Canyoning
+- Caving
+- Hiking
+- Bushwalking
+- Parkour
+- Free running
+- Ninja Warrior
+- Obstacle racing
+- Tough Mudder
+- Trampolining
+- Rhythmic gymnastics
+- Tumbling
+- Acrobatics
+- Weightlifting
+- Powerlifting
+- Bodybuilding
+- CrossFit
+- Strongman
+- Tug of war
+- Caber toss
+- Highland games
+- Woodchopping
+- Axe throwing
+- Lumberjack
+- Archery
+- Shooting
+- Clay pigeon shooting
+- Target shooting
+- Skeet
+- Trap shooting
+- Hunting
+- Fishing
+- Angling
+- Fly fishing
+- Paintball
+- Laser tag
+- Airsoft
+- Fencing
+- Jousting
+- Falconry
+- Knife throwing
+- Greyhound racing
+- Dog racing
+- Pigeon racing
+- Camel racing
+- Sheepdog trials
+- Dog agility
+- Dog show
+- Sled dog racing
+- Cockfighting
+- Bullfighting
+- Cane toad racing
+- Crab racing
+- Snail racing
+- Ferret legging
+- Triathlon
+- Ironman
+- Duathlon
+- Aquathlon
+- Modern pentathlon
+- Pentathlon
+- Adventure racing
+- Surf lifesaving
+- Nippers
+- Ironman surf
+- Mountain biking
+- BMX racing
+- Cyclocross
+- Unicycling
+- Hang gliding
+- Skydiving
+- Parachuting
+- Paragliding
+- Gliding
+- Bungee jumping
+- Base jumping
+- Wingsuit flying
+- Air racing
+- Ballooning
+- Hot air ballooning
+- Drone racing
+- Kite flying
+- Aerobatics
+- Gaelic football
+- Hurling
+- Camogie
+- Shinty
+- Kabaddi
+- Sepak takraw
+- Pelota
+- Jai alai
+- Kho kho
+- Buzkashi
+- Pesäpallo
+- Bandy
+- Korfball
+- Rounders
+- British bulldog
+- Capture the flag
+- Tag
+- Tip
+- Hide and seek
+- Hopscotch
+- Marbles
+- Conkers
+- Elastics
+- Skipping
+- Jump rope
+- Double Dutch
+- Hula hooping
+- Sack race
+- Egg and spoon race
+- Three-legged race
+- Wheelbarrow race
+- Quidditch
+- Quadball
+- Chess boxing
+- Cheese rolling
+- Wife carrying
+- Bog snorkelling
+- Toe wrestling
+- Extreme ironing
+- Competitive eating
+- Thong throwing
+- Tuna tossing
+- Dwarf tossing
+- Gumboot throwing
+- Welly wanging
+- Cow pat throwing
+- Sheep shearing
+- Shearing
+- Egg throwing
+- Shin kicking
+- Pillow fighting
+- Tiddlywinks
+- Rock paper scissors
+- Thumb war
+- Yoga
+- Pilates
+- Tai chi
+- Swimming carnival
+- Sports day
+- Beach volleyball — Beach volley
+- Trampoline
+- Artistic swimming — Synchronised swimming | Synchronized swimming | Synchro | Water ballet
+- 3x3 basketball — 3x3 | Three-on-three basketball | Three-by-three basketball
+- Pickleball
+- Racquetball — Racketball | Squash 57
+- GAA football
+- Ladies' Gaelic football
+- Gaelic
+- Ladies' football
+- Kickball — Soccer baseball | Kikball | Kicball
+- Flag football
+- Wheelchair basketball
+- Table football — Foosball | Table-top football | Fussball
+- Canadian football
+- Five-a-side football — Small-sided football | 6-a-side football | 7-a-side football
+- Walking football
+- Indoor football
+- Beach football
+- Wiffle ball — Whiffle ball
+- Stickball
+- Tetherball
+- Paddleball
+- Goalball — Golball | Golaball
+- Floorball
+- Broomball
+- Spikeball
+- Sitting volleyball — Seated volleyball
+- Beach handball
+- Streetball — Street basketball
+- Bocce ball — Bocci ball
+- Swingball — Totem tennis | Totem pole tennis | Tether tennis | Zim zam | Zimm zamm
+- Windsurfing — Boardsailing | Sailboarding | Windfoiling | Wave sailing | Windsurf
+- Kitesurfing — Kiteboarding | Kite foiling | Kiting | Kitesurf | Kiteboard
+- Water skiing — Slalom waterskiing | Trick skiing | Water ski | Water ski jumping | Slalom | Special slalom | Slalom skiing
+- Rafting — White-water rafting | River rafting
+- Scuba diving — Scuba | Sub-aqua | Sub aqua diving | Drift diving | Deep-sea diving | Sport diving | Recreational diving
+- Paddleboarding — Stand-up paddleboarding | SUP | Stand-up paddle | Stand-up paddling | Paddleboard racing | Board paddling | SUP yoga
+- Bodyboarding — Boogie boarding | Bodyboard
+- Wakeboarding — Cable wakeboarding | Skurfing | Wakeboard
+- Jet skiing — Jet ski | Jet ski racing | Personal watercraft racing | Aquabike | Aquabike racing | Waverunning
+- Parasailing — Parascending | Parakiting | Parasail
+- Snorkelling — Snorkeling | Snorkel | Skin diving
+- Freediving — Apnoea | Apnea | Breath-hold diving | Freedive
+- Cliff diving
+- Open water swimming — Marathon swimming | Long-distance swimming | Ocean swimming | Endurance swimming | Open water
+- Wild swimming — Outdoor swimming | Sea swimming | River swimming | Lake swimming
+- Dragon boat racing — Dragon boating | Dragon boat
+- Powerboat racing — Powerboating | Motorboat racing | Speedboat racing | F1 powerboat | Formula 1 powerboat | Offshore powerboat racing | Electric boat racing | Motorboating | Powerboat | Motorboat | Water motorsports
+- Coasteering
+- Spearfishing — Underwater fishing
+- Lifesaving — Lifesaving sport | Pool lifesaving | Lifeguarding | Surf swimming | Surf ironman
+- Underwater hockey — Octopush | UWH
+- Sea kayaking — Sea kayak
+- Canoe polo — Kayak polo
+- Outrigger canoeing — Outrigger canoe racing | Outrigger | Va'a | Waka ama
+- Punting — Punt racing
+- Kneeboarding — Kneeboard
+- Skimboarding
+- Bodysurfing
+- Big wave surfing
+- Wingfoiling — Winging | Wing foil | Wing surfing
+- Wakesurfing
+- Tubing — Water tubing | River tubing | Towable tubing | Inner tubing
+- Sea fishing — Sea angling | Deep-sea fishing | Big-game fishing | Surfcasting | Surf fishing | Rock fishing | Beach fishing | Shore fishing | Boat fishing | Marlin fishing | Tuna fishing | Saltwater fishing
+- Cliff jumping — Tombstoning | Bridge jumping | Pier jumping
+- Gorge walking — Ghyll scrambling | Gorge scrambling | River trekking
+- Cave diving — Cavern diving | Cenote diving
+- Ice swimming — Winter swimming | Cold water swimming | Cold water dipping | Sea dipping | Ice mile | Polar plunge | Polar bear swim | Polar bear plunge
+- Channel swimming — Swimming the Channel | English Channel swimming
+- Offshore sailing — Ocean racing | Ocean sailing | Round-the-world sailing | Offshore yacht racing
+- Catamaran sailing — Catamaran racing
+- Boating — Boat racing | Narrowboating | Canal boating
+- Speed skating — Long track speed skating | Long track | Ice speed skating
+- Bobsleigh — Bobsled | Bobsledding | Bobsleighing | Bob | Two-man bobsleigh | Four-man bobsleigh | Monobob
+- Luge — Luging
+- Skeleton — Skeleton racing | Skeleton sled
+- Ski jumping — Ski jump
+- Cross-country skiing — XC skiing | Langlauf | Skate skiing | Classic skiing | Ski skating | Skiathlon
+- Biathlon — Winter biathlon
+- Alpine skiing — Downhill skiing | Ski racing | Alpine ski racing
+- Sledging — Sledding | Sledge | Sled | Sledge racing | Sled racing | Sleighing | Sleigh riding | Sleigh
+- Downhill — Downhill racing | Downhill ski racing
+- Giant slalom — GS
+- Super-G — Super giant slalom
+- Freestyle skiing — Freeskiing | Freestyle ski
+- Moguls — Mogul skiing | Dual moguls
+- Ski cross — Skier cross
+- Snowboard cross — Boardercross | SBX
+- Halfpipe — Ski halfpipe | Snowboard halfpipe | Superpipe
+- Nordic combined
+- Short track speed skating — Short track | Short track skating
+- Ice dancing — Ice dance
+- Tobogganing — Toboggan | Toboggan racing | Cresta Run | Cresta
+- Dog sledding — Dog sled racing | Mushing | Husky sledding | Dog sled
+- Para ice hockey — Sledge hockey | Sled hockey | Ice sledge hockey
+- Slopestyle — Ski slopestyle | Snowboard slopestyle
+- Big air — Ski big air | Snowboard big air
+- Aerials — Aerial skiing
+- Alpine combined — Combined | Super combined | Team combined | Alpine super combined
+- Pairs skating — Pair skating | Pairs figure skating | Pairs
+- Wheelchair curling
+- Para alpine skiing — Sit-skiing | Paralympic skiing | Adaptive skiing | Blind skiing | Para skiing | Sit-ski
+- Telemark skiing — Telemark | Telemarking
+- Freeride skiing — Freeriding | Off-piste skiing | Freeride | Off-piste
+- Ski touring — Backcountry skiing | Randonnée | Alpine touring | Skinning
+- Ski mountaineering — Skimo
+- Heli-skiing — Helicopter skiing
+- Nordic skiing
+- Snowshoeing — Snowshoe running | Snowshoe racing | Snowshoe
+- Snowmobiling — Snowmobile racing | Snocross | Snowcross | Skidooing | Snowmobile | Skidoo
+- Ice fishing
+- Ice yachting — Iceboating | Ice sailing | Ice yacht racing
+- Padel — Padel tennis | Paddle
+- Beach tennis
+- Jujutsu — Jiu-jitsu | Ju-jitsu | Japanese jujutsu | Yawara | Japanese jiu-jitsu | Traditional jujutsu | Jitsu
+- Brazilian jiu-jitsu — BJJ | Brazilian jujitsu | Gracie jiu-jitsu | Brazilian jujutsu | Gracie jujitsu | Gracie | No-gi jiu-jitsu | No-gi | Sport jiu-jitsu | Jits | Jitz
+- Kickboxing — Dutch kickboxing | American kickboxing | Japanese kickboxing | Full contact karate | Full contact | K-1 | K1 kickboxing
+- Muay Thai — Thai boxing | Muay | Thai kickboxing | Muay Thai boxing | Thai box | Muay ty | Moy tai | Moy thai | Mai tai | Mui tai | Mui thai | Muay tie | Mu thai | Moi thai | Muy tai
+- Aikido — Aikikai | Yoshinkan | Yoshinkan aikido | Tomiki aikido | Shodokan aikido | Ki aikido | Ikido
+- Krav Maga — Krav
+- Mixed martial arts — MMA | Cage fighting | Vale tudo | UFC | Ultimate fighting | Mixed martial art | Mixed fighting | Pancrase | MMA fighting | Cage fight
+- Capoeira — Capoeira Angola | Capoeira Regional | Capoeira Contemporânea | Capwera | Kapoera | Capuera | Cappuera | Kapuera
+- Kendo — Japanese fencing
+- Wing Chun — Wing Tsun | Ving Tsun | Wing Chun kung fu | Wing Chun Kuen | Weng Chun | Yongchun | Wing Chung
+- Ninjutsu — Ninjitsu | Taijutsu | Bujinkan | Ninpo | Ninjutsu Bujinkan | Genbukan | Jinenkan | To-Shin Do
+- Jeet Kune Do — JKD | Jun Fan | Jun Fan Gung Fu | Jeet Kun Do | Jeet Kwon Do | Bruce Lee's Jeet Kune Do
+- Wushu — Modern wushu | Wushu taolu | Taolu | Sport wushu
+- Tang Soo Do — Tangsudo | Moo Duk Kwan
+
+### Tier 4: obscure (132)
+
+- Croquet
+- Basque pelota — Cesta punta | Pelota vasca | Pala | Paleta | Xare | Fronton | Pala corta | Paleta fronton
+- Arena football
+- International rules football
+- Street football
+- Freestyle football
+- Blind football
+- Bubble football — Bubble ball | Zorb football
+- Pinball — Competitive pinball
+- Gaga ball — Gaga ball pit
+- Punchball — Puchball | Punhball
+- Stoolball
+- Baseball5 — Baseball five
+- Finnish baseball
+- American handball — Wall handball | One-wall handball | Wallball
+- Gaelic handball — Irish handball
+- Snow volleyball
+- Wallyball
+- Slamball
+- Walking netball
+- Ball hockey
+- Fistball — Faustball
+- Tchoukball
+- Teqball
+- Kin-Ball — Omnikin ball
+- Murderball
+- Horseball
+- Finswimming — Monofin swimming
+- Underwater rugby — UWR
+- Swimrun
+- Barefoot skiing — Barefoot waterskiing | Barefooting
+- Tow-in surfing — Tow surfing
+- Foiling — Hydrofoiling | Foil surfing | Foilboarding | Surf foiling | Hydrofoil surfing | Pumpfoiling | Hydrofoil
+- Flyboarding — Flyboard | Water jetpacking | Jetpacking | Jetpack
+- Wakeskating
+- Banana boating — Banana boat | Banana boat riding
+- River surfing — Standing wave surfing
+- Surf skiing — Surfski | Surfski paddling | Canoe ocean racing | Ocean ski racing
+- Freestyle kayaking — Playboating | Rodeo kayaking | Canoe freestyle | Freestyle canoeing
+- Canoe marathon — Marathon canoeing | Marathon kayaking
+- Coastal rowing — Beach sprint rowing
+- Ocean rowing
+- Gig racing — Pilot gig racing | Gig rowing | Cornish pilot gig racing
+- Raft racing
+- Packrafting
+- Hydrospeed — Riverboarding | White-water sledging | Body rafting
+- Match racing
+- Hydroplane racing — Hydroplane | Unlimited hydroplane racing | Hydroplaning
+- Kayak fishing
+- Wreck diving
+- Water jousting — Nautical jousting | Joute nautique | Boat jousting
+- Log rolling — Birling
+- Water aerobics — Aqua aerobics | Aquafit | Aqua fitness | Aqua Zumba | Aquarobics
+- Para swimming — Paralympic swimming
+- Wildwater canoeing — Wildwater racing | Downriver racing | Wildwater kayaking
+- Stone skimming — Stone skipping | Skimming stones | Rock skipping | Ducks and drakes | Skimming
+- Indoor surfing — Flowriding | Flowboarding
+- Snake boat racing — Snake boat race | Vallam kali
+- Parallel slalom — Parallel giant slalom | PGS
+- Ringette
+- Pond hockey — Shinny
+- Ice stock sport — Ice stock | Eisstockschießen | Eisstock | Bavarian curling | Stock sport
+- Synchronised skating — Synchronized skating | Precision skating
+- Marathon skating — Elfstedentocht | Natural ice skating | Long-distance skating
+- Ice cross downhill — Crashed Ice | Red Bull Crashed Ice | Ice cross
+- Speed skiing — Flying kilometre
+- Ski flying
+- Ski ballet — Acroski | Ski acro | Acro skiing
+- Snowkiting — Kite skiing | Ski kiting | Snowkite
+- Snow tubing — Snow rafting
+- Splitboarding
+- Mono-skiing — Monoski
+- Para Nordic skiing — Para cross-country skiing | Paralympic cross-country skiing
+- Para snowboard — Para snowboarding | Adaptive snowboarding
+- Ice speedway — Ice speedway racing | Ice motorcycle racing | Speedway on ice
+- Ice racing — Ice driving | Ice car racing | Ice karting
+- Snow polo
+- Yukigassen — Snowball fighting | Snowball fight | Competitive snowball fighting | Snowball fights
+- Real tennis — Jeu de paume | Court tennis | Royal tennis | Courte paume
+- Paddle tennis — Pop tennis
+- French cricket
+- Hapkido — Combat hapkido
+- Sambo — Combat sambo | Sombo | Sport sambo | Freestyle sambo | Self-defence without weapons
+- Savate — French boxing | Boxe française | French kickboxing | Savate boxe française
+- Eskrima — Escrima | Arnis | Kali | Filipino martial arts | Arnis de mano | Modern Arnis | FMA
+- Silat — Pencak silat | Bersilat | Silat Melayu | Seni silat | Penchak silat | Pencak | Indonesian silat | Malay silat
+- Systema — Russian Systema | Russian martial art | Systema Ryabko
+- Kenpo — Kempo | American Kenpo | Kenpo karate | Kempo karate | Ed Parker's Kenpo | Ed Parker Kenpo | Chinese Kenpo | Shaolin Kempo
+- Shotokan — Shotokan karate | Shotokan-ryu
+- Kyokushin — Kyokushinkai | Kyokushin karate | Shinkyokushin | Kyokushin kaikan
+- Kenjutsu — Kenjitsu | Japanese swordsmanship | Samurai swordsmanship | Samurai sword fighting
+- Iaido — Iaijutsu | Battojutsu | Iai | Battodo | Iaijitsu | Japanese sword drawing
+- Kyudo — Kyujutsu | Japanese archery
+- Drunken boxing — Drunken fist | Zui quan | Drunken kung fu | Drunken style | Drunken fist kung fu | Drunken master style
+- Goju-ryu — Goju karate | Goju | Goju-ryu karate
+- Wado-ryu — Wado karate | Wado | Wado-ryu karate | Wadokai
+- Hwa Rang Do
+- Kuk Sool Won — Kuk Sool
+- Kumdo — Geomdo | Korean kendo | Gumdo
+- Vovinam — Viet Vo Dao | Vovinam Viet Vo Dao | Vietnamese martial arts
+- Shuai jiao — Chinese wrestling | Shuai chiao | Shuai jiao wrestling
+- Stick fighting — Baton fighting
+- Muay Boran — Ancient Muay Thai | Muay Thai Boran
+- Shorin-ryu — Shorin ryu karate
+- White Crane — White Crane kung fu | Fujian White Crane | Bai He Quan | Pak Hok | White Crane style | Crane style
+- Eagle Claw — Eagle Claw kung fu | Ying Zhao Quan | Eagle claw style | Eagle fist
+- Monkey kung fu — Monkey style | Monkey fist | Hou Quan | Tai Sheng Pek Kwar | Monkey boxing
+- Long Fist — Changquan | Long Fist kung fu | Cheung kuen
+- Northern Shaolin — Bei Shaolin | Bak Siu Lum | Northern Shaolin kung fu
+- Panantukan — Suntukan | Filipino boxing | Dirty boxing
+- Canne de combat — Canne | French cane fighting | La canne | Canne de défense
+- Kyusho-jitsu — Kyusho jutsu | Kyusho | Pressure point fighting | Pressure points
+- Shootfighting — Shoot wrestling | Shooto | Shootboxing
+- Kudo — Daido Juku | Kudo Daido Juku
+- Kapap — Krav Panim el Panim | Face-to-face combat
+- Mongolian wrestling — Bökh | Mongol bökh
+- Cornish wrestling — Wrasslin | Cornish wrasslin
+- Singlestick — Singlestick fencing | Cudgel play | Cudgels
+- Quarterstaff — Quarterstaff fighting | Staff fighting
+- Knife fighting — Knife combat | Knife fighting system
+- MCMAP — Marine Corps Martial Arts Program | Marine Corps martial arts
+- Uechi-ryu — Uechi
+- Isshin-ryu
+- Jukendo — Bayonet fighting | Bayonet fencing | Jukenjutsu
+- Shurikenjutsu — Shuriken throwing | Shuriken
+- Kusarigamajutsu — Kusarigama
+- Wudang — Wudangquan | Wudang kung fu | Wudang boxing | Internal martial arts | Neijia
+- Lung Ying — Dragon style | Dragon kung fu | Long Xing Quan | Southern Dragon
+- Tiger claw — Tiger style | Tiger kung fu | Fu Jow Pai | Hu Quan | Black Tiger
+- Snake kung fu — Snake style | She Quan | Snake fist
+- Five Animals — Five Animals kung fu | Shaolin Five Animals | Ng Ying Kungfu | Wu Xing Quan
+- 10th Planet Jiu-Jitsu — 10th Planet | Tenth Planet Jiu-Jitsu | 10th Planet jujitsu
+
+### Tier 5: expert (388)
+
+- Rackets — Racquets | Hard rackets
+- Roque
+- Sprint football
+- Six-man football
+- Eight-man football
+- Amputee football
+- Powerchair football — Wheelchair football
+- CP football — Cerebral palsy football
+- Mob football — Medieval football | Folk football | Shrovetide football | Royal Shrovetide Football
+- Florentine football — Calcio storico | Calcio fiorentino | Historic football | Calcio Storico Fiorentino
+- Harrow football
+- Winchester College football — Winchester football
+- Football tennis
+- Mesoamerican ball game — Ulama | Aztec ball game | Maya ball game | Mayan ball game | Pok-ta-pok
+- Skee-Ball
+- Blackball — Blackball pool
+- Ten-ball — Ten-ball pool
+- Wheelchair handball
+- Water volleyball — Pool volleyball
+- Newcomb ball
+- Water basketball
+- Unicycle basketball
+- Fast5 netball
+- Ringball
+- Cestoball
+- Benchball
+- Vintage base ball
+- Beep baseball — Beep ball
+- Torball
+- Rinkball
+- Rollball
+- Throwball
+- Bossaball
+- Cycle ball — Radball
+- Gateball
+- Woodball
+- Pushball
+- Speedball — Egyptian speedball
+- Halfball
+- Snookball
+- Stoopball
+- Corkball
+- Prellball
+- Cage ball
+- Underwater football
+- Swamp football
+- Seven-ball
+- Six-ball
+- Heyball — Chinese eight-ball
+- Powderpuff football
+- Trap-ball
+- Camp-ball
+- Mini-basketball
+- Donkey basketball
+- Walking basketball
+- Nine-man volleyball
+- Nine-man football
+- Danish longball — Longball | Langbold
+- Beach korfball
+- Deaf football
+- Ballon au poing
+- Hooverball
+- Ball badminton
+- Underwater orienteering
+- Underwater target shooting
+- Underwater photography
+- Mermaiding — Mermaid swimming
+- Inner tube water polo — Tube water polo
+- eFoiling — Efoil
+- Prone paddleboarding — Prone paddling
+- Waveski surfing — Waveski
+- Bellyboarding
+- Tidal bore surfing — Bore surfing | Bore riding
+- Surf kayaking — Kayak surfing
+- Squirt boating
+- Creeking
+- Coracle racing — Coracle | Coracling
+- Bathtub racing — Tub racing
+- Gondola racing
+- Pumpkin regatta — Pumpkin boat racing | Giant pumpkin regatta
+- Cardboard boat racing — Cardboard boat race
+- Keelboat racing — Keelboat sailing
+- Model yachting — Radio sailing | Model yacht racing | Model boat racing
+- Canoe sailing
+- Drag boat racing
+- Jet boat racing — Jet sprint | Jetsprinting | Jet sprint boat racing
+- Cable skiing — Cable waterskiing
+- Show skiing — Water ski show
+- Surf boat racing — Surfboat rowing | Surf boats
+- IRB racing — Inflatable rescue boat racing
+- Noodling — Hand fishing | Catfish noodling | Trout tickling | Fish tickling
+- Bowfishing
+- Crabbing — Crab fishing | Gillying
+- Ice diving — Under-ice diving
+- Technical diving — Tech diving
+- Snuba
+- Aqua jogging — Deep water running | Water running | Aqua running
+- Poohsticks
+- Hovercraft racing
+- Water zorbing — Aqua zorbing | Water walking ball
+- River bugging
+- Swamp soccer
+- Ice canoeing — Ice canoe racing
+- Paracanoe — Paracanoeing
+- Raft building
+- Dock diving — Dock jumping | DockDogs
+- Dog surfing
+- Submarine racing — Human-powered submarine racing
+- Aquaplaning — Aquaplane riding
+- Underwater ice hockey
+- Fixed-seat rowing
+- Skiffing — Skiff racing
+- Speed sailing
+- Water ski racing
+- Para rowing — Adaptive rowing
+- Pond skimming — Pond skim | Slush cup
+- Watercross — Snowmobile watercross | Snowmobile skipping
+- Jet surfing — JetSurf | Motorised surfing | Motorized surfing
+- Plunging — Plunge for distance | Plunge
+- Dødsing — Death diving | Døds
+- Manu jumping — Manu | Manu diving
+- Splashdiving — Arschbombe
+- Currach racing — Curragh racing | Naomhóg racing
+- Zapcat racing — Zapcat
+- Biathle
+- Team racing
+- Aqua cycling — Aqua spinning
+- Fierljeppen — Canal vaulting | Canal jumping | Ditch vaulting | Polsstokverspringen
+- Rink bandy
+- Tour skating — Nordic skating | Wild ice skating
+- Barrel jumping
+- Para biathlon
+- Ski orienteering
+- Skibobbing — Skibob | Snowbike racing | Ski bike | Snowbike | Ski biking
+- Snowskating — Snowskate
+- Snowblading — Snowblades | Skiboarding | Skiblading
+- Cat skiing — Snowcat skiing
+- Winter triathlon
+- Winter pentathlon
+- Snow golf — Ice golf
+- Cricket on ice — Ice cricket | Snow cricket
+- Snow rugby
+- Snow football — Snow soccer
+- Fat biking — Fat bike racing | Snow biking | Snow cycling
+- Speed riding — Speed flying
+- Kicksledding — Kicksled racing | Kick sled
+- Horse racing on snow — White Turf | Snow horse racing | Ice horse racing
+- Reindeer racing — Reindeer sled racing
+- Natural track luge — Natural luge
+- Snow kayaking
+- Shovel racing — Snow shovel racing
+- Airboarding — Airboard
+- Ski archery
+- Skate sailing — Ice skate sailing
+- Theatre on ice — Theater on ice | Ballet on ice
+- Special figures
+- Compulsory figures — School figures
+- Snow snake
+- Horn sledge racing — Hornschlitten | Hornschlitten racing | Horn sledding
+- Banked slalom
+- Crokicurl
+- Military patrol
+- Skijoring — Skikjöring
+- Platform tennis — Platform paddle | Platform paddle tennis
+- Soft tennis
+- Crossminton — Speed badminton | Speedminton | Blackminton
+- Frontenis
+- Matkot — Matka | Beach paddleball | Beach bats | Smashball | Kadima | Beach paddle | Beach bat and ball
+- Brännboll — Burnball | Brennball
+- Palant
+- Tamburello
+- Battledore and shuttlecock — Battledore
+- Hanetsuki — Hagoita
+- Frescobol
+- Racketlon
+- Welsh baseball — British baseball
+- Vigoro
+- Plaquita
+- Bets — Taco | Bete | Bete-ombro | Brazilian cricket
+- Vitilla
+- Over-the-line — OTL
+- Bat and trap
+- Town ball — Massachusetts game
+- Old cat — One old cat | One o' cat
+- Schlagball
+- Trobriand cricket
+- Squash tennis
+- Touchtennis
+- Sphairee
+- Stické — Stické tennis
+- Longue paume
+- Teqpong
+- Road tennis
+- Qianball
+- Lapta — Russian lapta | Russian baseball
+- Kilikiti — Kirikiti | Samoan cricket
+- Oină — Romanian baseball
+- Kalaripayattu — Kalari | Kalarippayattu | Kalaripayat | Kalaripayit
+- Hung Gar — Hung Ga | Hung Kuen | Hung Gar kung fu | Hung Gar Kuen | Hong Jia Quan | Hung Kuen kung fu | Tiger crane
+- Baguazhang — Bagua | Pa kua chang | Pakua | Baguazhang kung fu
+- Xingyiquan — Xingyi | Hsing-i | Hsing-i chuan | Hsing yi
+- Lethwei — Burmese boxing | Burmese bareknuckle boxing | Lethwei yay | Myanmar boxing
+- Glima — Icelandic wrestling
+- Pankration — Pancration | Pankratium | Pancratium
+- Taekkyon — Taekkyeon | Taekyon | Taekyun
+- Ssireum — Korean wrestling | Ssirum | Shirum
+- Kushti — Pehlwani | Kusti | Pehlwani wrestling | Indian wrestling | Pahalwani
+- Gatka — Sikh martial art
+- Silambam — Silambattam
+- Sanda — Sanshou | Chinese kickboxing | Sanda boxing | Chinese boxing sanda
+- Shorinji Kempo — Shorinji
+- Luta Livre — Luta Livre Esportiva | Brazilian luta livre
+- Choy Li Fut — Choy Lay Fut | Cai Li Fo | Choi Lei Fat | Choy Lee Fut
+- Praying mantis — Praying mantis kung fu | Mantis kung fu | Tanglangquan | Northern Praying Mantis | Southern Praying Mantis | Mantis style | Mantis
+- Krabi krabong — Krabi
+- Bojutsu — Bo staff | Bojitsu
+- Kobudo — Ryukyu kobudo | Okinawan kobudo | Kobujutsu | Okinawan weapons
+- Naginatajutsu — Naginata | Naginatado | Atarashii naginata
+- Yabusame — Japanese horseback archery
+- Jogo do pau — Portuguese stick fighting
+- Bataireacht — Irish stick fighting | Shillelagh | Shillelagh fighting | Shillelagh law
+- Oil wrestling — Yagli gures | Kirkpinar | Turkish oil wrestling | Turkish wrestling
+- Bajiquan — Bajiquan kung fu
+- Jodo — Jojutsu | Shindo Muso-ryu | Shintō Musō-ryū
+- Sojutsu — Japanese spear fighting | Spear fighting
+- Daito-ryu — Daito-ryu Aiki-jujutsu | Aikijujutsu | Aikijutsu
+- Shito-ryu — Shito karate | Shito-ryu karate
+- Schwingen — Swiss wrestling | Hosenlupf
+- Kun Khmer — Pradal serey | Khmer boxing | Cambodian boxing | Kbach kun khmer
+- Kurash — Uzbek wrestling | Kurash wrestling
+- Bando — Burmese bando | Thaing | Burmese martial arts
+- Kuntao — Kuntau
+- Defendu — Fairbairn system | Gutter fighting | WWII combatives
+- Varzesh-e Pahlavani — Pahlavani | Zurkhaneh | Zoorkhaneh | Koshti Pahlevani | Persian wrestling | Varzesh-e Bastani
+- Laamb — Senegalese wrestling | Lutte sénégalaise | Laamb wrestling
+- Dambe — Hausa boxing | Dambe boxing
+- Nguni stick fighting — Zulu stick fighting | Xhosa stick fighting | Ukuqakula | Izinduku
+- Tahtib — Egyptian stick fighting | Tahteeb
+- Lua — Kapu Kuialua | Hawaiian lua | Kuialua
+- Chun Kuk Do — Chuck Norris System | Chun Kuk Do karate
+- Small circle jujitsu — Small circle jujutsu
+- Soo Bahk Do — Subakdo | Soo Bahk Do Moo Duk Kwan
+- Haidong Gumdo — Haedong Kumdo | Haidong Kumdo | Haedong Geomdo
+- Tegumi — Okinawan wrestling
+- Togakure-ryu — Togakure ryu ninjutsu
+- Kalis Ilustrisimo — Ilustrisimo
+- Doce Pares — Doce Pares eskrima
+- Pekiti-Tirsia Kali — Pekiti Tirsia
+- Balintawak — Balintawak eskrima | Balintawak arnis
+- Sikaran — Filipino kicking
+- Dumog — Filipino wrestling
+- Yaw-Yan — Sayaw ng Kamatayan
+- Kombatan — Arnis Kombatan
+- Muay Chaiya — Chaiya
+- Muay Lao — Lao boxing | Laotian boxing | Lao kickboxing
+- Banshay — Burmese weapons fighting
+- Naban — Burmese wrestling
+- Tomoi — Malaysian boxing | Muay Kelantan | Tomoi Kelantan
+- Merpati Putih — White Dove
+- Perisai Diri
+- Tarung Derajat
+- Silek — Silek Minangkabau | Silek Minang | Silat Minangkabau
+- Cimande — Pencak silat Cimande
+- Thang-Ta — Huyen Langlon | Huyen Lallong
+- Mardani khel — Mardani | Maratha martial art
+- Varma kalai — Varma ati | Varmam
+- Adimurai — Adithada
+- Kuttu varisai
+- Malla-yuddha — Malla-yudham
+- Musti-yuddha — Mushti yuddha | Indian boxing
+- Lathi khela — Lathi khel | Lathi | Lathi fighting | Bengali stick fighting
+- Pari-khanda
+- Mukna — Manipuri wrestling | Mukna kangjei
+- Inbuan wrestling — Inbuan | Mizo wrestling
+- Sqay — Kashmiri sword fighting
+- Vajra-mushti — Vajra-musti
+- Angampora — Angam | Sri Lankan martial art
+- Cheena di — Cheena adi
+- Chidaoba — Georgian wrestling
+- Khridoli — Georgian martial art
+- Kokh — Armenian wrestling
+- Buza — Russian buza | Buza fighting
+- Russian fist fighting — Kulachny boy | Kulachniy boy | Stenka na stenku | Wall-on-wall fighting | Russian boxing
+- Combat Hopak — Boyovyi hopak
+- Gouren — Breton wrestling | Lutte bretonne
+- Cumberland and Westmorland wrestling — Cumberland wrestling | Westmorland wrestling | Cumbrian wrestling
+- Backhold wrestling — Scottish backhold | Backhold
+- Ranggeln — Alpine wrestling
+- Ringen — Kampfringen | German wrestling | Medieval wrestling
+- Lucha canaria — Canarian wrestling | Lucha canaria wrestling
+- Juego del palo — Juego del palo canario | Canarian stick fighting | Palo canario
+- Lucha leonesa — Leonese wrestling | Aluche
+- Destreza — La Verdadera Destreza | Spanish fencing | Verdadera Destreza
+- Chausson — Chausson marseillais
+- Collar-and-elbow wrestling — Collar and elbow | Irish wrestling | Coraíocht
+- Okichitaw — Plains Cree martial art
+- Huka-huka — Xingu wrestling
+- Luta Marajoara — Marajoara wrestling
+- Maculelê
+- Engolo — N'golo | Zebra dance | Angolan engolo
+- Musangwe — Venda bare-knuckle fighting | Musangwe fighting
+- Donga — Saginay | Ethiopian stick fighting | Surma stick fighting
+- Moraingy — Malagasy boxing | Morengy | Moraingy boxing
+- Evala — Togolese wrestling | Evala wrestling
+- Nuba wrestling — Sudanese wrestling
+- Mau rākau — Māori weapon art | Taiaha fighting | Taiaha
+- 52 Blocks — Fifty-two Blocks | Jailhouse rock | Jailhouse boxing
+- Keysi Fighting Method — Keysi | KFM | Keysi method
+- Danzan-ryu — Danzan ryu jujitsu | Kodenkan
+- Seidokaikan
+- Ashihara karate — Ashihara
+- Enshin karate — Enshin
+- Shidokan — Shidokan karate
+- Shukokai — Shukokai karate
+- Shotokai — Shotokai karate
+- Chito-ryu
+- Ryuei-ryu
+- Matsubayashi-ryu — Matsubayashi Shorin-ryu
+- Motobu-ryu — Motobu Udundi
+- Shuri-te
+- Naha-te
+- Tomari-te
+- Nippon Kempo — Nippon Kenpo
+- Shintaido
+- Taido
+- Tankendo
+- Hojojutsu — Hobaku-jutsu
+- Tessenjutsu — Tessen | War fan fighting
+- Jittejutsu — Juttejutsu | Jitte | Jutte
+- Taiho-jutsu
+- Bajutsu — Japanese horsemanship
+- Suijutsu — Samurai swimming | Nihon eiho
+- Katori Shinto-ryu — Tenshin Shōden Katori Shintō-ryū
+- Kashima Shinto-ryu — Kashima Shinryu
+- Yagyu Shinkage-ryu — Yagyu ryu | Shinkage-ryu
+- Niten Ichi-ryu — Nito-ryu | Nitō Ichi-ryū | Musashi's school | Two Heavens school
+- Itto-ryu — Ono-ha Itto-ryu
+- Muso Jikiden Eishin-ryu — Eishin-ryu | MJER
+- Muso Shinden-ryu
+- Toyama-ryu
+- Shinkendo
+- Takenouchi-ryu
+- Tenjin Shinyo-ryu
+- Kito-ryu
+- Hakko-ryu
+- Hontai Yoshin-ryu
+- Koga-ryu — Koga ninjutsu | Koka-ryu
+- Iga-ryu — Iga ninjutsu
+- Bak Mei — Pak Mei | Bai Mei | White Eyebrow
+- Leopard style — Leopard kung fu | Bao Quan
+- Nanquan — Southern Fist | Southern kung fu | Southern Shaolin
+- Liuhebafa — Water Boxing | Six Harmonies Eight Methods
+- Yiquan — Dachengquan | I Chuan
+- Tongbeiquan — Tongbei | Tung pei
+- Chuojiao — Poking feet
+- Mizongquan — Mizong | Lost Track Fist | Mizongyi
+- Piguazhang — Pigua | Pi Kua Chang
+- Ditangquan — Ground tumbling boxing
+- Fanziquan — Fanzi
+- Jow Ga — Jow Gar | Zhou Jia | Jow family kung fu
+- Ngo Cho Kun — Five Ancestors | Wuzuquan | Ngo Cho Kun kung fu
+- Mok Gar — Mok Ga | Mo Jia Quan
+- Lau Gar — Lau Ga | Liu Jia Quan
+- Hakka kuen — Hakka kung fu | Hakka boxing
+- Chinese swordsmanship — Jian fencing | Jianshu | Chinese sword fighting | Dao fencing
+- Hanmudo
+- Gungdo — Korean archery | Gukgung
+- Kyuk Too Ki — Korean kickboxing | Gyeoktugi
+- Subak — Subakhui
+- Choi Kwang Do — Choi Kwang Do martial art
+- Gongkwon Yusul — Gongkwon
+- Yongmudo
+- Teukgong Moosul — Teukgong Musul | Tukong Moosul
+- Hankido
+- Chung Do Kwan
+- Gyokushin-ryu
+- Kokondo
+- Kosho-ryu Kenpo — Kosho-ryu | Kosho ryu kempo
+- Yoseikan Budo — Yoseikan
+- Ryukyu Kempo — Ryukyu kenpo
+- Pygmachia — Pygme | Ancient Greek boxing
+- Gladiatorial combat — Gladiator fighting | Gladiatorial fighting
+- Coreeda — Coreeda wrestling
+- Zen Do Kai — ZDK
+- Go-Kan-Ryu — GKR | GKR Karate | Go Kan Ryu karate
+- Bartitsu — Baritsu
+- Bokator — Kun Lbokator | Labokator | Lbokator | Kun Bokator
+- Kajukenbo
+
+### Tier 6: rare jackpots (1)
+
+- Eton wall game — Wall game
+
+## Refused on purpose (4)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Sport | Sports | Game | Games | Ball | Team sport | PE | Phys ed | Exercise | Fitness | Olympics | Commonwealth Games | Athlete — "Which sport? The deep wants a name."
+- Ronaldo | Messi | Michael Jordan | LeBron | Federer | Serena | Bradman | Tiger Woods | Usain Bolt | Collingwood | Manchester United | Lakers | All Blacks | Wallabies | Matildas | Socceroos | Broncos — "A player or a team, not a sport."
+- Bat | Racquet | Racket | Goal | Net | Referee | Umpire | Stadium | Oval | Pitch | Court | Trophy | Medal | World Cup | Grand final | Super Bowl | Wimbledon | Ashes | Melbourne Cup | Tour de France — "Part of a sport, or a contest in one, not the sport itself."
+- Sleeping | Eating | Napping | Netflix | Shopping | Drinking | Sitting — "A fine pastime. The deep is not convinced it is a sport."

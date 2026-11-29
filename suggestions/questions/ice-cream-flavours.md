@@ -1,0 +1,773 @@
+# Name a flavour of ice cream.
+
+Question id: `ice-cream-flavours` · category: food · source: `data/easy.json`
+
+Rules: Any flavour of ice cream, gelato or sorbet you could buy in a shop or scoop from a tub. Named products on a stick, such as a Magnum, don't count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (735 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (3)
+
+- Vanilla — Vanila | Vanilla bean | French vanilla | Vannila | Vanella | Plain | Vaniglia | Madagascar vanilla | Old fashioned vanilla | Vanilla pod
+- Chocolate — Choc | Choccy | Chocolat | Milk chocolate | Cioccolato | Choclate | Chocolate fudge | Double chocolate | Triple chocolate | Death by chocolate | Belgian chocolate | Chocolate fudge brownie | Double choc | Choc fudge
+- Strawberry — Strawbery | Strawberries | Strawberries and cream | Fragola | Stawberry | Strawbs | Strawb | Strawbies
+
+### Tier 2: common (14)
+
+- Mint choc chip — Mint chocolate chip | Mint choc | Choc mint | Mint | Peppermint | Mint chip | Choc chip mint | Chocolate mint | Peppermint choc chip | Menta | After dinner mint
+- Cookies and cream — Cookies n cream | Cookie and cream | Oreo | Cookies and creme
+- Caramel — Salted caramel | Caramel swirl | Carmel | Salted carmel | Caramello | Sea salt caramel | Burnt caramel | Caramel fudge | Toffee | Butter toffee | English toffee
+- Neapolitan — Napolitan | Neopolitan | Napoleon | Neapolitian | Harlequin
+- Choc chip — Chocolate chip | Chocolate chips | Chip | Stracciatella | Straciatella | Choc chunk | Chocolate chunk
+- Rainbow — Rainbow swirl | Paddle Pop rainbow | Superman | Unicorn | Fairy floss | Cotton candy | Candy floss | Tutti frutti
+- Bubblegum — Bubble o Bill | Blue heaven | Blue moon | Smurf | Blue
+- Banana — Bananna | Banana split | Banana caramel | Chunky Monkey | Bananas | Cavendish | Cavendish banana | Lady finger banana | Red banana | Gros Michel | Nana | Lady finger | Sugar banana
+- Cookie dough — Choc chip cookie dough | Chocolate chip cookie dough | Cookie doh
+- Lemon — Lemon sorbet | Lemon gelato | Limone | Lemon lime | Lemon meringue | Lemon curd | Lemon cheesecake | Sicilian lemon | Bush lemon
+- Hokey pokey — Honeycomb | Crunchie | Violet Crumble | Golden Gaytime | Gaytime | Cinder toffee
+- Coffee — Espresso | Mocha | Cappuccino | Caffe | Coffee bean | Latte | Affogato | Kahlua | Vietnamese coffee | Coffee choc | Irish coffee | Coffee cherry | Coffee berry | Coffee fruit | Cascara
+- Mango — Mango sorbet | Mango gelato | Weis bar | Mango and cream | Alphonso mango | Bowen mango | Kensington Pride | Kensington Pride mango | R2E2 | R2E2 mango | Honey Gold | Honey Gold mango | Calypso mango | Calypso
+- Rum and raisin — Rum raisin | Rum n raisin | Malaga
+
+### Tier 3: known to fans (23)
+
+- Pistachio — Pistacchio | Pistachio nut | Pistacio | Pistaccio | Pistachio almond | Pista | Pista nut
+- Raspberry — Raspberry ripple | Raspberry sorbet | Raspberry swirl | Rasberry | Lampone | White chocolate raspberry | White choc raspberry | Red raspberry | Golden raspberry | Yellow raspberry | Native raspberry | Atherton raspberry | Rasberries
+- Coconut — Coconut rough | Cocco | Toasted coconut | Coconut milk | Bounty | Pina colada | Coco | Nariyal
+- Hazelnut — Nocciola | Nutella | Gianduja | Bacio | Baci | Ferrero Rocher | Hazlenut | Chocolate hazelnut | Choc hazelnut | Filbert | Hazel | Cob | Barcelona nut | Filbert nut | Noisette
+- Boysenberry — Boysenberry swirl | Boysenberry ripple
+- Macadamia — Macadamia nut | Honey macadamia | Maple macadamia | White chocolate macadamia | Queensland nut | Bush nut | Bauple nut | Mac nut
+- Peanut butter — Peanut butter cup | Peanut | Peanut butter chocolate | Snickers | Reese's | Chocolate peanut butter | Peanut brittle | Peanut butter swirl | Groundnut | Monkey nut | Goober | Goober pea | Salted peanut | Roasted peanut | Dry roasted peanut | Honey roasted peanut | Spanish peanut | Virginia peanut | Moongphali | Mungfali | Maní | Cacahuete | Pinder | Boiled peanut
+- Butterscotch — Scotch | Buttered scotch
+- Rocky road — Rocky rd | Heavenly hash
+- Passionfruit — Passionfruit sorbet | Maracuja | Granadilla | Maypop | Lilikoi | Purple granadilla | Wild passionfruit
+- Cherry — Black cherry | Cherry ripe | Cherry Garcia | Black forest | Amarena | Cherries | Sour cherry | Cherry vanilla | Maraschino | Sweet cherry | Bing cherry | Rainier cherry | Maraschino cherry | Glacé cherry | Wild cherry | Morello | Morello cherry | Tart cherry | Montmorency cherry | Amarena cherry | Morella
+- Orange — Orange sorbet | Blood orange | Jaffa | Choc orange | Chocolate orange | Orange choc chip | Mandarin | Orange creamsicle | Arancia | Tangerine | Clementine | Navel orange | Valencia orange | Jaffa orange | Sweet orange | Cara Cara orange | Navel | Valencia | Cara Cara | Orinj | Mandarin orange | Mandarine | Mandy | Mandie | Imperial mandarin | Afourer | Afourer mandarin | Murcott | Honey Murcott | Ellendale | Hickson | Moro orange | Tarocco
+- Lime — Lime sorbet | Key lime | Key lime pie | Lime and coconut | Lemon and lime | Persian lime | Tahiti lime | Mexican lime
+- Dark chocolate — Dark choc | Cioccolato fondente | Fondente | Bitter chocolate | 70% chocolate | Chocolate sorbet
+- White chocolate — White choc | Cioccolato bianco | Milkybar
+- Blueberry — Blueberries | Blueberry cheesecake | Mixed berry | Berry | Mixed berries | Forest berries | Frutti di bosco | Wild berry | Triple berry | Berries | Summer berries | Blackberry | Blackcurrant | Cassis | Mulberry | Cranberry | Loganberry | Bramble | Wild blueberry | Highbush blueberry | Lowbush blueberry | Brambles | Currant | Currants | Black mulberry | White mulberry
+- Watermelon — Melon | Rockmelon | Cantaloupe | Honeydew | Muskmelon | Cantaloup | Spanspek | Honeydew melon
+- Pineapple — Pineapple sorbet | Ananas | Pine lime | Splice
+- Cheesecake — Strawberry cheesecake | New York cheesecake | Baked cheesecake
+- Green tea — Matcha | Macha | Matcha green tea | Hojicha
+- Fudge — Fudge swirl | Hot fudge | Fudge brownie | Brownie | Chocolate brownie | Fudge ripple | Choc ripple | Chocolate ripple
+- Peach — Peaches and cream | Peach melba | Nectarine | Apricot | Pesca | White peach | Yellow peach | Dried apricot | Dried apricots
+- Maple — Maple walnut | Maple syrup | Maple pecan | Maple bacon | Walnut | Pecan | Butter pecan | Pecan pie | Pralines and cream | Praline | Almond | Toasted almond | Burnt almond | Mandorla | Amaretto | Amaretti | Marzipan | Cashew | Nut | Nuts | Brazil nut | Chestnut | Marron glacé | Pine nut | Pinoli | Burnt fig honeycomb and caramelised walnut | Sweet almond | Bitter almond | Marcona almond | Jordan almond | Sugared almond | Roasted almond | Smoked almond | Flaked almond | Badam | Almond nut | Kaju | Salted cashew | Roasted cashew | Cashew nut | Salted cashew nut | Roasted cashew nut | English walnut | Persian walnut | Common walnut | Carpathian walnut | Pickled walnut | Akhrot | Cream nut | Castanha-do-pará | Para nut | Brazil | Castanha-do-pará nut | Candied pecan | Pecan nut | Candied pecan nut | Sweet chestnut | Spanish chestnut | Chinese chestnut | Marron | Roast chestnut | Roasted chestnut | Castaña | Châtaigne | Pine kernel | Pignoli | Pignolia | Piñon | Pinyon | Cedar nut | Chilgoza | Chilgoza pine nut | Neoza
+
+### Tier 4: obscure (354)
+
+- Fior di latte
+- Milk
+- Sweet cream
+- Clotted cream
+- Panna
+- Crema
+- Custard
+- Egg custard
+- Zabaglione
+- Zabaione
+- Malt
+- Malted milk
+- Malteser
+- Maltesers
+- Milo
+- Ovaltine
+- Horlicks
+- Condensed milk
+- Dulce de leche
+- Cajeta
+- Caramelised milk
+- Buttermilk
+- Yoghurt
+- Yogurt
+- Frozen yoghurt
+- Greek yoghurt
+- Honey
+- Honey and yoghurt
+- Milk and honey
+- Leatherwood honey
+- Manuka honey
+- Tiramisu
+- Trifle
+- Christmas pudding
+- Plum pudding
+- Sticky date
+- Sticky toffee pudding
+- Pavlova
+- Lamington
+- Apple pie
+- Apple crumble
+- Banoffee
+- Banoffee pie
+- Pumpkin pie
+- Birthday cake
+- Cake batter
+- Red velvet
+- Carrot cake
+- Black Forest cake
+- Crème brûlée
+- Creme caramel
+- Eton mess
+- Bread and butter pudding
+- Cinnamon bun
+- Cinnamon roll
+- Doughnut
+- Donut
+- Jam doughnut
+- Waffle
+- Waffle cone
+- Pancake
+- French toast
+- S'mores
+- Vanilla slice
+- Anzac biscuit
+- Tim Tam
+- Gingerbread
+- Shortbread
+- Speculoos
+- Biscoff
+- Cookie butter
+- Baklava
+- Cannoli
+- Churro
+- Churros
+- Caramel slice
+- Iced VoVo
+- Fairy bread
+- Mince pie
+- Hot cross bun
+- Lemon tart
+- Jelly
+- Peanut butter and jelly
+- Popcorn
+- Caramel popcorn
+- Cereal milk
+- Froot Loops
+- Coco Pops
+- Weet-Bix
+- Liquorice
+- Licorice
+- Black liquorice
+- Aniseed
+- Sambuca
+- Salmiak
+- Salmiakki
+- Ginger — Stem ginger | Ginger nut | Ginger and honey
+- Cinnamon
+- Cardamom
+- Chai
+- Masala chai
+- Saffron
+- Kesar
+- Kesar pista
+- Nutmeg
+- Clove
+- Star anise
+- Turmeric
+- Golden milk
+- Vanilla chai
+- Pumpkin spice
+- Spiced pumpkin
+- Pumpkin — Kabocha | Japanese pumpkin
+- Lavender
+- Rose
+- Rosewater
+- Rose petal
+- Violet
+- Elderflower
+- Jasmine
+- Orange blossom
+- Hibiscus
+- Honey lavender
+- Chamomile
+- Earl Grey
+- Tea
+- Black tea
+- Thai tea
+- Milk tea
+- Bubble tea
+- Boba
+- Brown sugar boba
+- Brown sugar
+- Kulfi
+- Malai
+- Mawa
+- Falooda
+- Paan
+- Gulkand
+- Rabri
+- Tender coconut
+- Sitaphal
+- Custard apple — Sugar apple | Sweetsop | Bullock's heart | Atis
+- Chikoo — Sapodilla | Chiku | Chico | Naseberry | Sapodilla plum
+- Sapota
+- Jackfruit — Jakfruit | Kathal
+- Guava
+- Lychee — Litchi | Lichee | Lichi
+- Rambutan
+- Longan — Dragon's eye | Dragon eye
+- Dragonfruit — Pitaya | Pitahaya
+- Durian
+- Papaya — Pawpaw | Papaw
+- Soursop — Guanabana | Graviola
+- Tamarind
+- Calamansi — Calamondin | Kalamansi | Philippine lime
+- Yuzu
+- Ube
+- Purple yam
+- Taro
+- Pandan
+- Black sesame
+- Sesame
+- Red bean
+- Azuki
+- Adzuki
+- Sweet potato
+- Sakura
+- Cherry blossom
+- Kinako
+- Mochi
+- Halo-halo
+- Coconut pandan
+- Mango sticky rice
+- Thai tea ice cream
+- Queso
+- Mais con queso
+- Corn
+- Sweetcorn
+- Avocado — Avo | Avocado pear | Alligator pear | Hass avocado | Hass
+- Lucuma
+- Açaí — Açaí berry
+- Mamey — Mamey sapote | Sapote | Zapote
+- Tres leches
+- Horchata
+- Tequila
+- Mexican chocolate
+- Chilli chocolate
+- Chili chocolate
+- Chocolate chilli
+- Mole
+- Apple — Apples | Red apple | Green apple | Cooking apple | Eating apple | Granny Smith | Pink Lady | Cripps Pink | Gala | Royal Gala | Golden Delicious | Red Delicious | Braeburn | Fuji | Bramley | Bramley apple | Jazz apple | Honeycrisp | Cox's Orange Pippin | Cox | Cox's | McIntosh | Macintosh | Jonagold | Empire apple | Cortland | Egremont Russet | Russet apple | Envy apple | Cosmic Crisp | Ambrosia apple | Kanzi | Discovery apple | Spartan apple | Jonathan apple | Northern Spy | Winesap | Crispin apple | Mutsu | Newtown Pippin | Pippin | Elstar | Boskoop | Rome Beauty | Granny Smith apple | Gala apple | Fuji apple | Pink Lady apple | Golden apple | Jazz | Bravo apple | Sundowner | Jonathan
+- Pear — Pears | Conference pear | Conference | Williams pear | Bartlett | Bartlett pear | Comice | Comice pear | Bosc | Bosc pear | Anjou | Anjou pear | Concorde pear | Packham pear | Packham | Beurre Bosc | Corella pear | Corella
+- Plum — Prune | Victoria plum | Santa Rosa plum | Red plum | Blood plum
+- Grape — Grapes | Raisin | Sultana | Red grape | Green grape | White grape | Black grape | Seedless grape | Concord grape | Muscat | Muscat grape | Zante currant | Thompson seedless | Cotton candy grape
+- Kiwi — Kiwifruit | Chinese gooseberry | Gold kiwi | Golden kiwi
+- Fig — Sandpaper fig | Port Jackson fig | Moreton Bay fig | Desert fig | Rock fig
+- Fig and honey
+- Date — Medjool | Medjool date
+- Pomegranate
+- Rhubarb
+- Rhubarb and custard
+- Feijoa — Pineapple guava | Guavasteen
+- Quince
+- Persimmon — Sharon fruit | Kaki | Hachiya | Fuyu
+- Grapefruit — Pink grapefruit | Ruby grapefruit | Ruby Red grapefruit | White grapefruit
+- Bergamot — Bergamot orange
+- Finger lime
+- Davidson plum
+- Lemon myrtle
+- Wattleseed
+- Quandong — Native peach | Desert quandong | Desert peach | Sweet quandong
+- Riberry
+- Strawberry gum
+- Bush honey
+- Fruit salad
+- Tropical
+- Fruit
+- Tropical fruit
+- Fruits of the forest
+- Strawberry banana
+- Banana choc chip
+- Strawberry sorbet
+- Coconut sorbet
+- Berry sorbet
+- Whisky
+- Whiskey
+- Bourbon
+- Rum
+- Brandy
+- Baileys
+- Irish cream
+- Champagne
+- Prosecco
+- Gin and tonic
+- Gin
+- Guinness
+- Stout
+- Beer
+- Wine
+- Red wine
+- Marsala
+- Limoncello
+- Grand Marnier
+- Cointreau
+- Frangelico
+- Tia Maria
+- Eggnog
+- Mojito
+- Margarita
+- Aperol spritz
+- Cola
+- Coke
+- Root beer
+- Creaming soda
+- Cream soda
+- Lemonade — Lemonade fruit | Lemonade lemon
+- Ginger beer
+- Sarsaparilla
+- Spider
+- Bubbly
+- Turkish delight
+- Marshmallow
+- Musk
+- Musk stick
+- Jelly bean
+- Gummy bear
+- Lolly
+- Sherbet
+- Sherbert
+- Wizz Fizz
+- Popping candy
+- Redskin
+- Fantales
+- Minties
+- Jaffas
+- Freckles
+- Smarties
+- M&Ms
+- Kit Kat
+- Mars bar
+- Twix
+- Toblerone
+- Maltesers flavour
+- Caramilk
+- Cadbury
+- Flake
+- Picnic
+- Milky Way
+- After Eight
+- Kinder
+- Kinder Bueno
+- Bueno
+- Raffaello
+- Lindt
+- Nougat
+- Torrone
+- Halva
+- Halvah
+- Fig and pistachio
+- Honey nougat
+- Candy cane
+- Christmas
+- Easter egg
+- Hundreds and thousands
+- Sprinkles
+- Satsuma — Mikan | Unshu mikan
+- Gooseberry — Goosegog | Goosegogs
+- Makrut lime — Makrut | Thai lime | Magrood | Kaffir lime | Kaffir
+- Redcurrant
+- Kumquat — Cumquat
+- Star fruit — Carambola | Balimbing | Five corner | Five corners
+- Elderberry
+- Damson — Damson plum
+- Greengage — Gage | Reine Claude | Greengage plum
+- Sloe — Blackthorn | Sloe berry
+- Mangosteen
+- Physalis — Cape gooseberry | Golden berry | Ground cherry | Husk cherry | Inca berry | Poha | Poha berry
+- Prickly pear — Cactus fruit | Cactus pear | Sabra | Barbary fig | Indian fig | Opuntia | Nopal fruit | Tuna | Tuna fruit
+- Pomelo — Pummelo | Shaddock
+- Ugli fruit — Ugli | Uniq fruit | Uniq
+- Plantain — Cooking banana
+- Goji berry — Goji | Wolfberry
+- Crab apple
+- Olive
+- Aubergine — Eggplant | Brinjal
+- Courgette — Zucchini
+- Butternut squash — Butternut
+- Whitecurrant
+- Nashi — Asian pear | Nashi pear | Korean pear | Sand pear | Apple pear
+- Bitter orange — Seville orange | Sour orange
+- Squash — Acorn squash | Spaghetti squash | Patty pan | Pattypan squash | Delicata | Hubbard squash | Gem squash | Winter squash | Summer squash
+- Meyer lemon
+- Galia — Galia melon | Halia
+- Flat peach — Doughnut peach | Donut peach | Saturn peach | Paraguayo | Peento
+- Gherkin — Cornichon
+- Wild strawberry — Alpine strawberry | Fraise des bois | Woodland strawberry
+- Kiwi berry — Hardy kiwi | Baby kiwi
+- Tomatillo — Husk tomato
+- Acorn — Oak nut | Acorn nut
+- Black walnut — American black walnut | Eastern black walnut
+- Hickory nut — Shagbark hickory | Shellbark hickory | Shagbark | Shellbark | Mockernut | Hickory | Shagbark hickory nut | Shellbark hickory nut | Shagbark nut | Shellbark nut
+- Cobnut — Kentish cobnut | Kentish cob
+- Beechnut — Beech mast
+- Conker — Horse chestnut | Buckeye
+- Kola nut — Cola nut | Bissy nut | Obi | Kola
+- White walnut
+- Betel nut — Areca nut | Areca | Supari | Betel
+- Tiger nut — Chufa | Earth almond
+- Candlenut — Kukui nut | Kukui | Kemiri | Indian walnut | Kemiri nut | Buah keras
+- Shea nut — Karité | Shea
+- Ginkgo nut — Gingko nut | Ginkgo seed | Ginnan | Ginkgo | Ginnan nut
+- Pili nut — Pili
+- Soy nut — Soya nut | Roasted soybean | Roasted soybean nut
+
+### Tier 5: expert (338)
+
+- Olive oil
+- Balsamic
+- Balsamic vinegar
+- Strawberry balsamic
+- Basil
+- Rosemary
+- Thyme
+- Sage
+- Tomato — Tomatoes | Cherry tomato | Plum tomato | Beefsteak tomato | Heirloom tomato | Roma tomato | Love apple
+- Beetroot
+- Carrot
+- Cucumber — Cuke | English cucumber
+- Celery
+- Sweet pea
+- Pea
+- Garlic
+- Onion
+- Mushroom
+- Truffle
+- Black truffle
+- Parmesan
+- Blue cheese
+- Gorgonzola
+- Goat's cheese
+- Goat cheese
+- Cheese
+- Cheddar
+- Cream cheese
+- Mascarpone
+- Ricotta
+- Brown bread
+- Brown butter
+- Butter
+- Toast
+- Burnt toast
+- Vegemite
+- Marmite
+- Bacon
+- Bacon and egg
+- Candied bacon
+- Prosciutto
+- Foie gras
+- Lobster
+- Crab
+- Oyster
+- Squid ink
+- Fish
+- Smoked salmon
+- Octopus
+- Eel
+- Shark fin
+- Seaweed
+- Wasabi
+- Soy sauce
+- Miso
+- Curry
+- Mustard
+- Horseradish
+- Chilli — Chili | Chilli pepper | Jalapeño | Habanero | Scotch bonnet | Cayenne pepper | Bird's eye chilli | Ghost pepper | Carolina Reaper | Hot pepper | Chile | Chili pepper
+- Sriracha
+- Pepper — Bell pepper | Capsicum | Sweet pepper | Pimento | Pimiento | Red pepper | Green pepper | Yellow pepper
+- Black pepper
+- Pink peppercorn
+- Sea salt
+- Salt
+- Salt and vinegar
+- Tomato sauce
+- Ketchup
+- Pizza
+- Fried chicken
+- Chicken wing
+- Hot dog
+- Haggis
+- Pork pie
+- Sausage
+- Mashed potato
+- Baked beans
+- Potato
+- Chips
+- Pickle
+- Dill pickle
+- Sauerkraut
+- Charcoal
+- Activated charcoal
+- Black
+- Gold
+- Hay
+- Grass
+- Pine
+- Pine needle
+- Tobacco
+- Cedar
+- Smoke
+- Smoked
+- Incense
+- Breast milk
+- Horse meat
+- Raw horse
+- Cicada
+- Cricket
+- Insect
+- Tayberry
+- Cloudberry — Bakeapple | Knotberry
+- Lingonberry — Cowberry | Lingon | Partridgeberry
+- Huckleberry
+- Bilberry — Whortleberry | Blaeberry | Whinberry | Hurtleberry | European blueberry
+- Tamarillo — Tree tomato
+- Kiwano — Horned melon | African horned cucumber | Jelly melon
+- Citron — Etrog | Cedrat
+- Medlar
+- Loquat — Japanese medlar | Nispero
+- Cherimoya — Chirimoya
+- Breadfruit — Ulu
+- Ackee — Akee | Achee
+- Jujube — Red date | Chinese date | Ber | Indian jujube
+- Sea buckthorn — Seaberry | Sandthorn
+- Rose hip — Hip | Rose haw
+- Noni
+- Amla — Indian gooseberry
+- Chokeberry — Aronia
+- Muscadine
+- Pluot
+- Tangelo — Minneola | Minneola tangelo | Honeybell
+- Buddha's hand — Fingered citron
+- Okra — Ladies' fingers | Bhindi
+- Mirabelle — Mirabelle plum
+- Jamun — Java plum | Duhat | Jambolan
+- Marrow — Vegetable marrow
+- Bitter melon — Bitter gourd | Karela | Ampalaya
+- Gourd — Bottle gourd | Calabash | Lauki | Opo squash
+- Dewberry
+- Barberry — Zereshk
+- Chayote — Choko | Chocho | Mirliton | Christophine | Christophene
+- Luffa — Loofah | Sponge gourd | Loofa | Ridge gourd
+- Cucamelon — Mouse melon | Mexican sour gherkin | Mexican sour cucumber
+- Charentais — Charentais melon
+- Canary melon
+- Casaba — Casaba melon
+- Piel de sapo — Santa Claus melon | Christmas melon
+- Ume — Japanese plum | Japanese apricot | Mume | Umeboshi
+- Cherry plum — Myrobalan | Myrobalan plum
+- Dekopon — Sumo citrus | Sumo mandarin | Hallabong
+- Marionberry
+- Black raspberry — Blackcap
+- Yangmei — Chinese bayberry | Red bayberry | Waxberry | Yamamomo
+- Juniper berry — Juniper
+- Wax apple — Water apple | Java apple | Jambu | Chomphu | Bell fruit | Jambu air
+- Kakadu plum — Gubinge | Billygoat plum
+- American pawpaw — Asimina | Indiana banana | Hoosier banana | Prairie banana
+- Salak — Snake fruit
+- Acerola — Barbados cherry | West Indian cherry
+- Miracle fruit — Miracle berry
+- Jabuticaba
+- Marula
+- Baobab
+- Cupuaçu
+- Black sapote — Chocolate pudding fruit
+- Juneberry — Serviceberry | Saskatoon berry | Saskatoon
+- Langsat — Lanzones | Duku
+- Santol
+- Cempedak
+- Marang
+- Bael
+- Wood apple
+- Kokum
+- Phalsa — Halsa | Phala
+- Cornelian cherry
+- Monstera — Monstera deliciosa | Fruit salad plant | Mexican breadfruit | Swiss cheese plant | Ceriman
+- Hawthorn — Haw | Hawthorn berry | Mayhaw
+- Rowan berry — Rowan | Mountain ash berry
+- Mangaba
+- Pitanga — Surinam cherry | Brazilian cherry
+- Wineberry
+- Star apple — Caimito
+- Crenshaw — Crenshaw melon
+- Hami melon
+- Ogen melon — Ogen
+- Korean melon — Chamoe
+- Winter melon — Wax gourd | Ash gourd | Petha
+- Snake gourd
+- Bullace
+- Aprium
+- Plumcot
+- Limequat
+- Sudachi
+- Kabosu
+- Ortanique
+- Rangpur — Rangpur lime
+- Citrange
+- Kinnow
+- Sweet lime — Mosambi | Sweet lemon | Limetta
+- Chinotto
+- Oroblanco — Sweetie | Pomelit
+- Salmonberry
+- Thimbleberry
+- Olallieberry
+- Youngberry
+- Jostaberry
+- Haskap — Honeyberry | Haskap berry | Blue honeysuckle
+- Pineberry
+- Bearberry — Kinnikinnick
+- Crowberry
+- Hackberry
+- Buffaloberry
+- Schisandra — Magnolia berry | Five-flavour berry
+- Sea grape
+- Cashew apple — Caju | Cashew fruit
+- Carob — Carob pod
+- Cacao — Cacao pod | Cocoa pod | Cocoa fruit | Cacao fruit | Cocoa
+- Atemoya
+- Ilama
+- Biriba — Rollinia
+- Rose apple
+- Malay apple — Otaheite apple
+- Pulasan
+- Mamoncillo — Spanish lime | Genip | Quenepa | Guinep | Limoncillo
+- Rambai
+- Abiu
+- Canistel — Egg fruit | Yellow sapote
+- Green sapote
+- White sapote — Casimiroa
+- Mammee apple — Mamey apple
+- Bilimbi — Kamias | Cucumber tree
+- Pepino — Pepino melon | Pepino dulce | Melon pear
+- Naranjilla — Lulo
+- Babaco
+- Mountain papaya
+- Cocoplum — Icaco
+- Ambarella — June plum | Kedondong
+- Jocote — Red mombin | Purple mombin | Spanish plum
+- Yellow mombin — Cajá | Hog plum
+- Nance — Nanche | Nane | Nanc
+- Grumichama
+- Camu camu
+- Buriti
+- Umbu
+- Bacuri
+- Kei apple
+- Natal plum — Carissa | Num-num
+- Karonda
+- Monkey orange
+- African star apple — Agbalumo | Udara | White star apple
+- Safou — African pear | Bush butter
+- Davidson's plum
+- Lilly pilly — Lilli pilli | Brush cherry | Magenta lilly pilly | Magenta cherry | Tucker bush cherry
+- Muntries — Emu apple | Munthari | Muntari | Native cranberry | Muntrie
+- Bush tomato — Kutjera | Desert raisin | Akudjura
+- Strawberry tree — Arbutus | Madroño | Arbutus berry
+- Chokecherry
+- Beach plum
+- Sorb — Service tree | Sorb apple
+- Azarole — Mediterranean medlar
+- Japanese quince — Flowering quince | Chaenomeles
+- Date plum
+- Hala fruit — Hala | Pandanus fruit | Pandanus | Screwpine fruit
+- Akebia — Akebi | Chocolate vine fruit | Chocolate vine
+- Gac — Baby jackfruit | Spiny bitter gourd
+- Pitangatuba
+- Mabolo — Velvet apple | Kamagong
+- Bacupari
+- Bignay — Bugnay | Queensland cherry
+- Illawarra plum — Plum pine
+- Burdekin plum
+- Midyim — Midyim berry | Midgen berry | Midjim berry
+- Desert lime — Outback lime | Bush lime | Native cumquat | Native kumquat
+- Blood lime — Australian blood lime | Red centre lime
+- Sunrise lime — Australian sunrise lime
+- Dooja — Round lime | Gympie lime | Australian round lime
+- Bush banana
+- Wild orange — Bush orange | Native orange
+- Appleberry — Apple dumpling
+- Lemon aspen
+- Blue quandong — Blue fig | Silver quandong
+- Cedar Bay cherry — Beach cherry
+- Native tamarind
+- Pigface — Karkalla | Pigface fruit
+- Native cherry — Cherry ballart
+- Geebung — Snotty gobble
+- Conkerberry — Conkleberry | Bush plum
+- Peacharine
+- Ponkan
+- Iyokan
+- Hassaku
+- Natsumikan — Amanatsu
+- Shikuwasa — Shequasar | Hirami lemon
+- Monk fruit — Luo han guo
+- Wampee — Wampi
+- Saguaro fruit — Saguaro
+- Guarana
+- Peach palm — Pejibaye | Pupunha | Chontaduro
+- Pepperberry — Mountain pepper | Tasmanian pepperberry | Mountain pepperberry | Native pepper
+- Native currant — Wild currant
+- Zig zag vine
+- Small-leaved tamarind
+- Boonjie tamarind
+- Bolwarra — Native guava | Copper laurel
+- Green plum
+- Wombat berry
+- Ruby saltbush
+- Doum palm fruit — Doum | Doum palm | Doum fruit | Gingerbread palm
+- Jelly palm fruit — Jelly palm | Pindo | Pindo palm | Pindo palm fruit | Butia
+- Pequi
+- Ice cream bean — Inga
+- Chinquapin — Chinkapin
+- Heartnut — Japanese walnut
+- Bunya nut — Bunya pine nut | Bunya
+- Sacha inchi — Inca peanut | Inca inchi | Sacha peanut | Mountain peanut
+- Fox nut — Makhana | Phool makhana | Gorgon nut
+- Baru nut — Baru almond | Barukas | Baru
+- Marula nut
+- Indian almond — Tropical almond | Sea almond | Country almond
+- Charoli — Chironji | Cuddapah almond | Almondette
+- Pignut — Earthnut | Earth chestnut
+- Water caltrop — Singhara | Devil pod | Water caltrop nut | Devil pod nut | Ling nut | Buffalo nut | Jesuit nut
+- Malabar chestnut — Saba nut | Guiana chestnut | Pachira nut
+- Nangai nut — Galip nut | Canarium nut | Ngali nut | Nangai | Kenari | Kenari nut | Java almond
+- Mongongo — Manketti nut | Manketti
+- Lotus nut — Lotus seed
+- Apricot kernel — Apricot seed | Chinese almond | Apricot nut
+- Paradise nut — Sapucaia | Sapucaia nut | Monkey pot nut
+- Breadnut
+- Monkey puzzle nut — Monkey puzzle seed | Pehuén | Monkey puzzle
+- Yeheb nut — Yeheb
+- Chilean hazelnut — Gevuina | Avellano
+- Bambara groundnut — Bambara nut | Bambara bean | Jugo bean | Bambara bean nut | Jugo bean nut
+- Bitter kola — Garcinia kola | Bitter kola nut
+- Tahitian chestnut — Polynesian chestnut | Mape
+- Dika nut — Ogbono | Dika | Ogbono nut
+- African walnut — Asala | Ukpa | Awusa | Conophor nut | Nigerian walnut | Asala nut | Ukpa nut | Awusa nut
+- Coula nut — Coula | Gabon nut
+- Tagua nut — Tagua | Ivory nut | Vegetable ivory | Corozo nut | Vegetable ivory nut
+- Hican — Hican nut
+- Okari nut — Okari
+- Manchurian walnut
+- Physic nut — Jatropha | Physic | Jatropha nut
+- Tung nut — Tung
+- Coco de mer — Double coconut | Sea coconut | Seychelles nut
+- Buah keluak — Keluak | Kluwak | Pangium
+
+### Tier 6: rare jackpots (3)
+
+- Brown bread ice cream
+- Oyster ice cream
+- Akutaq — Eskimo ice cream | Agutak
+
+## Refused on purpose (5)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Ice cream | Flavour | Flavor | Gelato | Sorbet | Cone | Cup | Scoop | Soft serve | Sundae — "Which flavour? The deep wants a name."
+- Magnum | Cornetto | Drumstick | Paddle Pop | Calippo | Zooper Dooper | Icy Pole | Maxibon | Golden North | Peters | Streets | Ben and Jerry's | Haagen-Dazs | Connoisseur | Messina | Bulla | Mr Whippy | Choc top | Choc wedge | Frosty Fruit | Twister | Fab | Solero | 99 | Feast | Viennetta | Billabong — "A brand or a product, not a flavour."
+- Cold | Frozen | Sweet | Yum | Yummy | Delicious — "True, but not a flavour."
+- Refused without a reason (near misses of real answers): Chocolate cake | Strawberry jam

@@ -1,0 +1,282 @@
+# Name a game children play in the playground or the backyard.
+
+Question id: `playground-games` · category: sport · source: `data/easy.json`
+
+Rules: Any game children play outdoors or at a party without a screen, including chasing, ball, clapping and skipping games. Organised sports with a league don't count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (250 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (6)
+
+- Tag — Tip | Tiggy | Chasey | Chasies | Chasings | Tig | It | Chase | Tips | Tiggy tiggy touchwood | Catch and kiss | Kiss chasey | Kiss chase | Playing chasey | Tick | Tag you're it | Touch and run | Chasing
+- Hide and seek — Hide and go seek | Hidey | Hide n seek | Hidings | Hide and seak | Sardines
+- Hopscotch — Hoppy | Hopskotch
+- Handball — Four square | Two square | King ball | Downball | Schoolyard handball | Ace king queen | Kings | Wall ball
+- Skipping — Skipping rope | Jump rope | Skip rope | Double Dutch | Skippy | Skip | Jumping rope | French skipping
+- Duck duck goose — Duck duck gray duck | Duck goose
+
+### Tier 2: common (10)
+
+- Stuck in the mud — Freeze tag | Scarecrow tiggy | Scarecrow tag | Stick in the mud | Frozen tag | Ice and water | Statues tag
+- Red rover — Red Rover cross over | Red rover red rover | British bulldog | Bullrush | British bulldogs | Cockylora | Bulldog | Octopus | Red rover come over | Brandy | Brandings
+- Marbles — Marble | Alleys | Taws | Ringer | Marbels
+- Simon says — Simon sez | O'Grady says
+- What's the time, Mr Wolf? — Mr Wolf | Whats the time Mister Wolf | Grandma's footsteps | Grandmother's footsteps | What time is it Mr Fox
+- Red light, green light — Statues | Musical statues | Freeze | Sly fox | Squid Game
+- Elastics — Elastic | Chinese jump rope | Chinese skipping | French elastic | Jumpsies | England Ireland Scotland Wales
+- Leapfrog
+- Tug of war — Tug o war | Tug a war
+- Dodgeball — Brandy ball | Bombardment | Gaga ball | Ga-ga | Prisoner ball
+
+### Tier 3: known to fans (231)
+
+- Musical chairs
+- Musical bumps
+- Pass the parcel
+- Pin the tail on the donkey
+- Piñata
+- Blind man's bluff
+- Blind man's buff
+- Marco Polo
+- Bobbing for apples
+- Apple bobbing
+- Egg and spoon race
+- Sack race
+- Three-legged race
+- Wheelbarrow race
+- Limbo
+- Chinese whispers
+- Telephone
+- Wink murder
+- Murder in the dark
+- Spin the bottle
+- Truth or dare
+- Charades
+- Dead fish
+- Sleeping lions
+- Heads down thumbs up
+- Seven up
+- Four corners
+- Corners
+- Hot potato
+- Poison ball
+- Fruit salad
+- Captain's coming
+- Doggy doggy where's your bone
+- Heads and tails
+- Silent ball
+- Buzz
+- Bang
+- Celebrity heads
+- I spy
+- Twenty questions
+- Hangman
+- Noughts and crosses
+- Tic-tac-toe
+- Monkey bars
+- Swings
+- Slide
+- Slippery dip
+- Seesaw
+- Sandpit
+- Climbing
+- Climbing trees
+- Flying fox
+- Cubby house
+- Cubbies
+- Trampoline
+- Totem tennis
+- Swingball
+- Tetherball
+- Slip 'n slide
+- Slip and slide
+- Sprinkler
+- Running through the sprinkler
+- Water fight
+- Water bombs
+- Water balloons
+- Mud pies
+- Making daisy chains
+- Roly poly
+- Cartwheels
+- Handstands
+- Somersaults
+- Wrestling
+- Play fighting
+- Piggyback
+- Bike riding
+- Scooter
+- Billy carts
+- Capture the flag
+- Kick the can
+- Spotlight
+- Forty forty
+- 44 home
+- Manhunt
+- Cops and robbers
+- Cowboys and Indians
+- Goodies and baddies
+- Armies
+- Wars
+- Spies
+- Mums and dads
+- House
+- Playing house
+- Shops
+- Schools
+- Doctors and nurses
+- Dress-ups
+- Superheroes
+- Make-believe
+- Pirates
+- The floor is lava
+- Lava
+- Crocodile crocodile
+- Please Mr Crocodile
+- Follow the leader
+- Mother may I
+- Captain's orders
+- Ring a ring o' roses
+- Ring a Rosie
+- Ring around the rosie
+- Oranges and lemons
+- The farmer in the dell
+- London Bridge
+- London Bridge is falling down
+- Here we go round the mulberry bush
+- Hokey pokey
+- Hokey cokey
+- Punch and Judy
+- Pat-a-cake
+- Patty cake
+- Miss Mary Mack
+- A sailor went to sea
+- Clapping games
+- Hand clapping games
+- Cat's cradle
+- Knucklebones
+- Jacks
+- Fivestones
+- Jackstones
+- Conkers
+- Pick-up sticks
+- Tiddlywinks
+- Yo-yo
+- Hula hoop
+- Hula hooping
+- Spinning tops
+- Tops
+- Tazos
+- Pogs
+- Footy cards
+- Swap cards
+- Beyblades
+- Bottle flip
+- Paper planes
+- Paper aeroplanes
+- Chatterbox
+- Fortune teller
+- Thumb war
+- Thumb wrestling
+- Rock paper scissors
+- Paper scissors rock
+- Scissors paper rock
+- Slaps
+- Red hands
+- Bloody knuckles
+- Arm wrestle
+- Mercy
+- Peanuts
+- Jinx
+- Punch buggy
+- Slug bug
+- Spotto
+- Odds and evens
+- Eeny meeny miny moe
+- Thumbs
+- Staring contest
+- Stacks on
+- Stacks on the mill
+- Pile on
+- King of the castle
+- King of the hill
+- Cricket
+- Backyard cricket
+- Beach cricket
+- French cricket
+- Kick-to-kick
+- Footy
+- Kick a footy
+- Soccer
+- World Cup soccer
+- Basketball
+- Horse
+- Knockout
+- Around the world
+- Netball
+- Rounders
+- Softball
+- T-ball
+- Tennis
+- Totem
+- Frisbee
+- Catch
+- Piggy in the middle
+- Pig in the middle
+- Monkey in the middle
+- Keepings off
+- Keepy uppy
+- Keepie uppie
+- Hacky sack
+- Wall tennis
+- Bat tennis
+- Newcombe ball
+- Tunnel ball
+- Captain ball
+- Leader ball
+- Over under
+- Relay
+- Running races
+- Races
+- Long jump
+- High jump
+- Skimming stones
+- Stone skipping
+- Hoops
+- Quoits
+- Horseshoes
+- Bocce
+- Finska
+- Mölkky
+- Croquet
+- Badminton
+- Shuttlecock
+- Kite flying
+- Flying a kite
+- Kites
+- Bubbles
+- Blowing bubbles
+- Chalk drawing
+- Skating
+- Skateboarding
+- Rollerblading
+- Go-karts
+
+### Tier 6: rare jackpots (3)
+
+- Buck buck — Johnny on the pony | High cockalorum | Hunch cuddy hunch
+- Fly — Sticks
+- Nuts in May — Here we go gathering nuts in May
+
+## Refused on purpose (8)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Game | Games | Play | Playing | Playground | Recess | Lunchtime | Fun | Toys | Sport — "Which game? The deep wants a name."
+- Fortnite | Minecraft | Roblox | Pokemon | Mario | Mario Kart | Among Us | PlayStation | Xbox | Nintendo | Switch | iPad | Phone | TikTok | YouTube | TV | Video games | Computer games | FIFA | Call of Duty | Zelda — "A game on a screen. The deep wants one played outside or at a party."
+- Monopoly | Chess | Checkers | Scrabble | Cluedo | Uno | Snap | Go Fish | Snakes and ladders | Connect Four | Jenga | Operation | Battleship | Lego | Barbie | Dolls | Jigsaw | Cards — "A board game, a card game or a toy, for the kitchen table and not the playground."
+- Refused without a reason (near misses of real answers): Tap | Top | Tug | Hid | Ship

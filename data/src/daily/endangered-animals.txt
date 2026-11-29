@@ -5,14 +5,14 @@ flavor: Creatures on the edge, counted one by one. The deep has taken many alrea
 rules: Any animal listed as threatened, endangered or critically endangered, worldwide or in Australia, by its common name.
 ---
 1 Tiger | Tigers | Bengal tiger | Sumatran tiger | Amur tiger | Siberian tiger
-1~ Giant panda | Panda :: Now listed as vulnerable rather than endangered, thanks to conservation. The deep counts it.
+1 Giant panda | Panda
 1 Orangutan | Orangutans | Bornean orangutan | Sumatran orangutan
 1 Rhino | Rhinoceros | Black rhino | White rhino | Javan rhino | Sumatran rhino | Northern white rhino
 1 Elephant | African elephant | Asian elephant | Elephants
 1 Koala | Koalas
 2 Gorilla | Mountain gorilla | Western gorilla | Eastern gorilla
 2 Snow leopard
-2~ Polar bear :: Listed as vulnerable, and losing its ice. The deep counts it.
+2 Polar bear
 2 Blue whale
 2 Sea turtle | Hawksbill turtle | Green turtle | Leatherback | Loggerhead | Turtle
 2 Chimpanzee | Chimp | Bonobo
@@ -20,10 +20,10 @@ rules: Any animal listed as threatened, endangered or critically endangered, wor
 2 Pangolin | Pangolins
 2 Vaquita
 2 Amur leopard | Leopard
-2~ Cheetah :: Listed as vulnerable. The deep counts it.
+2 Cheetah
 2 Tasmanian devil
 2 Bilby | Greater bilby
-2~ Cassowary :: Endangered in Queensland. The deep counts it.
+2 Cassowary
 2 Numbat
 2 Northern hairy-nosed wombat | Hairy-nosed wombat
 2 Leadbeater's possum | Fairy possum
@@ -32,7 +32,7 @@ rules: Any animal listed as threatened, endangered or critically endangered, wor
 2 Sumatran elephant
 2 Red wolf | Ethiopian wolf
 2 African wild dog | Painted dog | Hunting dog
-2~ Lion :: Listed as vulnerable. The deep counts it.
+2 Lion
 2 Grevy's zebra
 2 Okapi
 2 Bactrian camel | Wild camel
@@ -45,8 +45,8 @@ rules: Any animal listed as threatened, endangered or critically endangered, wor
 3 Hector's dolphin | Maui dolphin
 3 North Atlantic right whale | Right whale
 3 Sei whale | Fin whale
-3~ Dugong :: Vulnerable worldwide. The deep counts it.
-3~ Manatee :: Vulnerable. The deep counts it.
+3 Dugong
+3 Manatee
 3 Hawaiian monk seal | Mediterranean monk seal | Monk seal
 3 Great white shark | Whale shark | Hammerhead | Scalloped hammerhead
 3 Coral | Staghorn coral | Elkhorn coral

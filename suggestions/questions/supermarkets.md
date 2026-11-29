@@ -1,0 +1,330 @@
+# Name a supermarket chain.
+
+Question id: `supermarkets` · category: misc · source: `data/daily-more.json`
+
+Rules: Any chain of supermarkets or grocery stores, past or present, anywhere in the world.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (297 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Woolworths — Woolies | Woolworths Supermarkets | Woollies | Woolworth | Woolworths Metro | Countdown
+- Coles — Coles Supermarkets | Coles Express | Coles Local | Coles Myer | G J Coles
+- Aldi — Aldi Sud | Aldi Nord
+- IGA
+- Independent Grocers — Independent Grocers of Australia
+- Supa IGA — IGA Xpress
+- Friendly Grocer
+- Foodland
+- IGA Plus Liquor
+- Tesco — Tesco Extra | Tesco Express | Tesco Metro
+- Walmart — Walmart Supercenter | Asda
+- Costco — Costco Wholesale | Price Club
+
+### Tier 2: common (21)
+
+- Sainsbury's — Sainsbury | J Sainsbury
+- Lidl
+- Harris Farm — Harris Farm Markets | Harris Farms
+- Foodworks
+- Drakes — Drakes Supermarkets | Drakes Supermarket
+- Spar — Eurospar | Interspar
+- Franklins — Franklins No Frills | No Frills
+- Bi-Lo
+- Jewel — Jewel Food Stores | Jewel Osco
+- Whole Foods — Whole Foods Market
+- Trader Joe's — Trader Joe
+- Publix — Publix Super Markets
+- Morrisons — Wm Morrisons | Morrisons Daily
+- Waitrose — Waitrose & Partners | John Lewis
+- Marks & Spencer — M&S | Marks & Sparks | Marks
+- Iceland — Iceland Foods
+- Co-op — Co-operative | Co-op Food | Migros | Coop Switzerland
+- Pak'nSave
+- New World
+- Four Square
+- Carrefour — Carrefour Market | Carrefour Express
+
+### Tier 3: known to fans (108)
+
+- Kmart
+- Target
+- Big W
+- Loblaws — Loblaw
+- No Frills Canada
+- Sobeys
+- Metro
+- Real Canadian Superstore — Superstore
+- FreshCo
+- Save-On-Foods
+- Safeway Canada — IGA Canada
+- Woolworths South Africa
+- Pick n Pay
+- Checkers
+- Shoprite
+- Spar South Africa
+- Boxer
+- OK Foods
+- Game
+- Seven Eleven — 7-Eleven
+- Lawson
+- FamilyMart
+- Circle K
+- Ministop
+- Am Pm
+- On the Run
+- OTR
+- Night Owl
+- Romeo's — Romeo's Foodland
+- Ritchies — Ritchies IGA
+- Supabarn
+- Spudshed
+- Farmer Jack's
+- Leo's — Leos Fine Food
+- Foodary
+- Fresh Provisions
+- Thomas Dux
+- About Life
+- Macro — Macro Wholefoods
+- Romeos Retail
+- Croydon
+- Campbells — Campbells Wholesale
+- Metcash
+- Supa Valu
+- Amazon Fresh — Amazon Go
+- Ocado Retail
+- Instacart
+- Milkrun
+- Voly
+- Woolworths Online
+- Coles Online
+- Jack the Slasher
+- Purity
+- Safeway Australia
+- Foodtown
+- Dick Smith
+- Payless
+- Flemings
+- Shoeys
+- Cut Price
+- 4 Square Australia
+- Tuckerbag
+- Clancy's
+- Bilo Australia
+- Jack's
+- Jewel Australia
+- Half Case Warehouse
+- Pick 'n' Pay Australia
+- Action — Action Supermarkets
+- Food For Less
+- Festival
+- Halfway
+- Ritters
+- Moore's
+- Pacific Supermarket
+- Coles New World
+- New World Australia
+- Sabre
+- Sainsbury's Savacentre — Savacentre
+- Safeway UK
+- Somerfield
+- Kwik Save
+- Gateway
+- Fine Fare
+- Presto
+- Hillards
+- Bejam
+- Liptons
+- International Stores
+- Victor Value
+- Wm Low
+- Mace
+- VG
+- Spar 1960s
+- Netto UK
+- A&P
+- Great Atlantic & Pacific Tea Company — Great Atlantic and Pacific
+- Grand Union
+- Pathmark
+- Winn-Dixie US
+- Kmart Supercenter — Super Kmart
+- Jitney Jungle
+- Bohack
+- Red Owl
+- Bi-Rite
+- Dominick's
+- Eagle Food Centers
+- Kash n' Karry
+
+### Tier 4: obscure (154)
+
+- Kroger
+- Ralphs
+- Fred Meyer
+- Harris Teeter
+- Fry's
+- Smith's
+- King Soopers
+- Dillons
+- Safeway
+- Albertsons
+- Vons
+- Shaw's
+- Acme
+- Jewel Osco Albertsons
+- Randalls
+- Tom Thumb
+- Pavilions
+- Auchan
+- Leclerc — E.Leclerc
+- Intermarche
+- Casino
+- Monoprix
+- Franprix
+- Super U
+- Hyper U
+- Systeme U
+- Edeka
+- Rewe
+- Kaufland
+- Netto
+- Penny
+- Real
+- Norma
+- Tegut
+- Globus
+- Mercadona
+- Dia
+- Eroski
+- Alcampo
+- Consum
+- Hipercor
+- El Corte Ingles
+- Albert Heijn — AH
+- Jumbo
+- Plus
+- Dirk
+- Hoogvliet
+- Delhaize
+- Colruyt
+- Esselunga
+- Conad
+- Coop Italia
+- Pam
+- Despar
+- Eurospin
+- Penny Market
+- Aeon
+- Ito-Yokado
+- Seiyu
+- Life
+- Maruetsu
+- Summit
+- Gyomu Super
+- OK Store
+- Don Quijote
+- Donki — Don Don Donki
+- Fairprice — NTUC FairPrice
+- Cold Storage
+- Giant
+- Sheng Siong
+- Wellcome
+- ParknShop
+- Lotte Mart — E-Mart
+- Homeplus
+- Big C
+- Tops
+- Lotus's
+- Tesco Lotus
+- Hypermart
+- Hero
+- Alfamart
+- Indomaret
+- Robinsons
+- SM Supermarket
+- Puregold
+- Reliance Fresh
+- DMart
+- Big Bazaar
+- More
+- Spencer's
+- Nature's Basket
+- Lulu — LuLu Hypermarket
+- Carrefour UAE
+- Spinneys
+- Choithrams
+- Panda
+- Danube
+- Tamimi
+- Food Lion
+- Giant Eagle
+- Hannaford
+- Stop & Shop
+- Wegmans
+- H-E-B
+- Meijer
+- Hy-Vee
+- Winn-Dixie
+- Price Chopper
+- Market Basket
+- Food 4 Less
+- WinCo
+- Sprouts
+- Aldi US
+- Lidl US
+- Save A Lot
+- Grocery Outlet
+- Stater Bros
+- Raley's
+- Bashas
+- Smart & Final
+- Sam's Club
+- BJ's
+- Target supermarket
+- Dollar General — Family Dollar
+- Food City
+- Ingles
+- Weis
+- Schnucks
+- Dierbergs
+- Lowes Foods
+- Harris Teeter US
+- Fresh Market
+- Erewhon
+- Gelson's
+- Bristol Farms
+- Asda Living
+- Budgens
+- Londis
+- Nisa
+- Costcutter
+- Premier
+- One Stop
+- Booths
+- Farmfoods
+- Heron Foods
+- B&M
+- Home Bargains
+- Ocado
+- Spar UK
+- Dunnes — Dunnes Stores
+- SuperValu
+- Centra
+- Musgrave
+- Tesco Ireland
+
+### Tier 6: rare jackpots (2)
+
+- Piggly Wiggly
+- King Kullen — Michael Cullen
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Supermarket | Grocery | Grocer | Shop | Store | Corner shop | Milk bar | Deli | Market | Greengrocer | Butcher | Bakery | Servo | Petrol station — "Which chain? The deep wants a name over the door."
+- Bunnings | Officeworks | JB Hi-Fi | Harvey Norman | Myer | David Jones | Ikea | Chemist Warehouse | Priceline | Dan Murphy's | BWS | Liquorland | Amazon — "A chain, but not one that sells your weekly groceries."

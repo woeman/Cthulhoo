@@ -1,0 +1,319 @@
+# Name a company founded before 1900.
+
+Question id: `old-companies` · category: history · source: `data/daily-more.json`
+
+Rules: Any company or bank founded before 1900, still trading or long gone, by its name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (289 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- East India Company — British East India Company
+- EIC
+- Honourable East India Company
+- John Company
+- HEIC
+- Dutch East India Company — VOC | Vereenigde Oostindische Compagnie | Dutch East India Co
+- Hudson's Bay Company — HBC | Hudson's Bay | The Bay
+- Coca-Cola — Coke | The Coca-Cola Company
+- Ford — Ford Motor Company
+- Nintendo — Nintendo Koppai
+- Bank of England — The Old Lady of Threadneedle Street
+
+### Tier 2: common (231)
+
+- Levi's — Levi Strauss | Levi Strauss & Co
+- Cadbury — Cadburys | Cadbury Brothers
+- Guinness — Arthur Guinness | Guinness brewery
+- Twinings — Twinings tea
+- Lloyd's of London — Lloyd's | Lloyd's Coffee House | Lloyds Bank | Lloyds TSB
+- Barclays — Barclays Bank
+- Westpac — Bank of New South Wales | Bank of NSW
+- Commonwealth Bank — CBA | Commbank
+- ANZ — Bank of Australasia | Union Bank of Australia | Australia and New Zealand Bank
+- NAB — National Bank of Australasia | National Australia Bank
+- BHP — Broken Hill Proprietary | Broken Hill Proprietary Company | BHP Billiton
+- CSR — Colonial Sugar Refining | Colonial Sugar Refining Company
+- David Jones — DJs
+- Myer
+- Arnott's — Arnott's Biscuits
+- Cascade — Cascade Brewery
+- Boag's
+- J Boag
+- Coopers — Coopers Brewery
+- Tooth's
+- Castlemaine
+- XXXX
+- Carlton & United
+- Foster's
+- Toohey's
+- Penfolds
+- Yalumba
+- Lindeman's
+- Seppelt — Seppeltsfield
+- Tyrrell's
+- Henschke
+- Wolf Blass
+- AMP — Australian Mutual Provident | Australian Mutual Provident Society
+- Cobb & Co
+- Bushells — Bushells tea
+- IXL — Henry Jones IXL
+- Rosella
+- MacRobertson's
+- Peters
+- Swallow & Ariell
+- Rosella tomato sauce
+- Royal Mail — Post Office | General Post Office | GPO
+- Harrods
+- Selfridges
+- Fortnum & Mason
+- Liberty
+- Hamleys
+- John Lewis
+- Marks & Spencer — M&S
+- Sainsbury's
+- Boots
+- WHSmith
+- Debenhams
+- Rothschild — N M Rothschild | Rothschild & Co | Rothschilds
+- Coutts
+- Hoare's
+- C. Hoare & Co
+- Child & Co
+- Barings — Baring Brothers | Barings Bank
+- HSBC — Hongkong and Shanghai Banking Corporation | Hong Kong and Shanghai Bank
+- Standard Chartered
+- Jardine Matheson — Jardines
+- Swire — Butterfield & Swire
+- Dent & Co
+- J P Morgan
+- Goldman Sachs — Goldman
+- Lehman Brothers — Lehman
+- Citibank
+- City Bank of New York
+- Wells Fargo
+- American Express
+- Amex
+- BNY
+- Bank of New York
+- Morgan Stanley
+- Procter & Gamble — P&G
+- Colgate — Colgate-Palmolive
+- Johnson & Johnson — J&J
+- Kellogg's
+- Heinz — H J Heinz
+- Campbell's
+- Hershey — Hershey's
+- Pepsi — Pepsi-Cola
+- Dr Pepper
+- Quaker Oats
+- Wrigley — Wrigley's
+- Gillette
+- Kodak — Eastman Kodak
+- General Electric — GE
+- Westinghouse
+- AT&T
+- Bell — Bell Telephone
+- Western Union
+- Singer
+- Remington
+- Smith & Wesson
+- Colt
+- Winchester
+- Steinway
+- DuPont
+- Dow — Dow Chemical
+- Pfizer
+- Merck
+- Eli Lilly — Lilly
+- Bristol-Myers
+- Abbott
+- Sears — Sears Roebuck
+- Macy's
+- Tiffany — Tiffany & Co
+- Anheuser-Busch
+- Budweiser
+- Jack Daniel's
+- Jim Beam
+- Brown-Forman
+- Harley-Davidson
+- Siemens
+- Bosch
+- Bayer
+- BASF
+- Krupp
+- Thyssen
+- Daimler
+- Benz
+- Mercedes
+- Opel
+- Deutsche Bank
+- Commerzbank
+- Allianz
+- Munich Re
+- Lufthansa
+- Beck's
+- Haribo
+- Michelin
+- Peugeot
+- Renault
+- L'Oréal
+- Hermès
+- Louis Vuitton
+- Cartier
+- Moët & Chandon
+- Moet
+- Veuve Clicquot
+- Saint-Gobain
+- Société Générale
+- BNP
+- Crédit Lyonnais
+- Chanel
+- Lacoste
+- Nestlé
+- Lindt — Lindt & Sprüngli
+- Toblerone
+- Rolex
+- Omega
+- Patek Philippe
+- Credit Suisse
+- UBS
+- Swiss Re
+- Novartis
+- Roche — Hoffmann-La Roche
+- Heineken
+- Philips
+- Shell — Royal Dutch Shell
+- Unilever
+- ABN AMRO
+- ING
+- Douwe Egberts
+- Van Houten
+- KLM
+- Carlsberg
+- Tuborg
+- Maersk
+- Ericsson
+- Nokia
+- Saab
+- SKF
+- Electrolux
+- Lego
+- Volvo
+- Absolut
+- Mitsubishi — Mitsui
+- Sumitomo
+- Yasuda
+- Kikkoman
+- Yamaha
+- Shimadzu
+- Toshiba
+- Takashimaya
+- Mitsukoshi
+- Nomura
+- Suntory
+- Kirin
+- Asahi
+- Sapporo
+- Shiseido
+- Seiko
+- Hattori
+- Fiat
+- Pirelli
+- Beretta — Fabbrica d'Armi Pietro Beretta
+- Barilla
+- Peroni
+- Martini
+- Campari
+- Banca Monte dei Paschi — Monte dei Paschi | Monte dei Paschi di Siena
+- Bianchi
+- Bulgari
+- Ginori
+- Fugger — Fuggers
+- Medici Bank — Medici
+- Bardi
+- Peruzzi
+- Muscovy Company
+- Levant Company
+- Royal African Company
+- South Sea Company
+- Virginia Company
+- Plymouth Company
+- Massachusetts Bay Company
+- Mississippi Company
+- Company of the Indies
+- French East India Company — Danish East India Company | Swedish East India Company
+- Ostend Company
+- Dutch West India Company
+- WIC
+- Royal Niger Company
+- British South Africa Company
+- North Borneo Chartered Company
+- Imperial British East Africa Company
+- Van Diemen's Land Company
+- Australian Agricultural Company
+- South Australian Company
+
+### Tier 3: known to fans (45)
+
+- Hōshi Ryokan
+- Nishiyama Onsen Keiunkan
+- Château de Goulaine
+- Fonderia Pontificia Marinelli — Marinelli bell foundry
+- Barone Ricasoli
+- Barovier & Toso
+- Hotel Pilgrim Haus
+- Richard de Bas
+- Torrini
+- Antinori — Marchesi Antinori
+- Camuffo
+- Berenberg Bank — Berenberg
+- Whitechapel Bell Foundry
+- Shepherd Neame
+- Sean's Bar
+- John Brooke and Sons
+- R Durtnell & Sons — Durtnell
+- Royal Mint
+- Folio Society
+- Beretta 1526
+- Zildjian
+- Avedis Zildjian
+- Faber-Castell
+- Villeroy & Boch
+- Meissen
+- Wedgwood
+- Royal Doulton
+- Waterford
+- Spode
+- Fabergé
+- Asprey
+- Garrard
+- Purdey
+- Holland & Holland
+- Lock & Co — James Lock
+- Floris
+- Berry Bros. & Rudd — Berry Bros
+- Justerini & Brooks
+- Schweppes
+- Bass
+- Whitbread
+- Truman's — Truman
+- Courage
+- Greene King
+- Fuller's
+
+### Tier 6: rare jackpots (2)
+
+- Kongō Gumi
+- Stora Kopparberg — Stora | Stora Enso
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Company | Firm | Business | Corporation | Bank | Shop | Brewery | Factory | Guild | Trading company — "Which one? The deep wants the old firm's name."
+- Apple | Google | Microsoft | Amazon | Facebook | Tesla | McDonald's | Toyota | Sony | Samsung | Qantas | Coles | Disney — "Far too young: the deep wants a firm from before 1900."

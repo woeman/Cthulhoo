@@ -12,7 +12,7 @@ rules: Any fish, shellfish or other sea creature eaten as food, or a seafood dis
 1 Crab | Crabs | Mud crab | Blue swimmer crab | Spanner crab | King crab
 1 Lobster | Rock lobster | Crayfish | Cray
 1 Calamari | Squid | Salt and pepper squid
-1~ Fish and chips :: A dish more than a seafood, but the deep would never refuse it.
+1 Fish and chips
 2 Mussels | Mussel | Blue mussels
 2 Scallops | Scallop
 2 Octopus | Baby octopus
@@ -23,7 +23,7 @@ rules: Any fish, shellfish or other sea creature eaten as food, or a seafood dis
 2 Cod | Atlantic cod
 2 Haddock
 2 Hake | Hoki
-2~ Flake | Gummy shark :: In Australian fish shops flake means shark, usually gummy shark. The deep knew all along.
+2 Flake | Gummy shark
 2 Moreton Bay bugs | Balmain bugs | Bugs | Slipper lobster
 2~ Yabbies | Yabby | Marron | Redclaw :: A freshwater crustacean, but the deep allows it.
 2+ Clams / Clam / Vongole | Pipis | Cockles
@@ -59,8 +59,8 @@ rules: Any fish, shellfish or other sea creature eaten as food, or a seafood dis
 3 Langoustine | Scampi | Dublin Bay prawn
 3 Crawfish | Crawdad
 3+ Periwinkles / Winkles / Sea snails | Whelks
-3~ Jellyfish :: Eaten in parts of Asia. The deep is impressed.
-3+~ Sushi | Sashimi | Ceviche | Paella | Bouillabaisse | Chowder | Clam chowder | Fish pie | Fish fingers | Fish cakes | Prawn cocktail | Seafood marinara | Lobster thermidor :: A seafood dish. The deep allows it.
+3 Jellyfish
+3+ Sushi | Sashimi | Ceviche | Paella | Bouillabaisse | Chowder | Clam chowder | Fish pie | Fish fingers | Fish cakes | Prawn cocktail | Seafood marinara | Lobster thermidor
 3 Shark | Shark fin
 3 Stingray | Skate
 3+ Barracuda | Wahoo | Cobia
@@ -68,4 +68,6 @@ rules: Any fish, shellfish or other sea creature eaten as food, or a seafood dis
 3~ Krill :: Mostly eaten by whales, and as oil by people. The deep allows it.
 6 Surströmming :: Swedish fermented herring, sold in tins that bulge as the fish keeps fermenting. Many say to open it outdoors, or underwater.
 x Fish | Seafood | Shellfish | Sea | Ocean | Chips | Lemon | Tartare sauce :: Which one? The deep wants a name.
-x Dolphin | Whale | Seal | Mermaid | Turtle :: A sea creature, but not one most people eat.
+4+~ Whale / Whale meat | Seal / Seal meat | Turtle / Turtle soup :: Eaten in a few places, and not without argument. The deep counts it.
+4~ Dolphin :: If you mean the dolphinfish, the mahi-mahi, the deep agrees.
+x Mermaid :: A sea creature of legend, and not on any menu the deep knows.

@@ -1,0 +1,2394 @@
+# Name an animal you might see at a zoo.
+
+Question id: `zoo-animals` · category: nature · source: `data/easy.json`
+
+Rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its everyday name or its species.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (2357 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (8)
+
+- Lion — Lions | Lioness | Lion cub | African Lion | White Lion | Panthera leo
+- Elephant — Elephants | African elephant | Asian elephant | Elefant
+- Giraffe — Giraffes | Girafe
+- Monkey — Monkeys | Spider monkey | Capuchin | Baboon | Mandrill | Macaque | Papio | Macaque monkey | Macaca | Mandrill monkey | Mandrill baboon | Mandrillus | Mandrillus sphinx | Capuchin monkey | Sapajou | Organ grinder monkey | Cebid | Ateles | Atelid
+- Tiger — Tigers | Bengal tiger | Sumatran tiger | Siberian tiger | White Tiger | Tigress | Panthera tigris | Golden tiger | Tyger | Toger | Tiiger | Royal Bengal Tiger | Indian Tiger | Bengal | Panthera tigris tigris | Amur Tiger | Korean Tiger | Manchurian Tiger | Ussuri Tiger | Siberian | Panthera tigris altaica | Panthera tigris sumatrae
+- Zebra — Zebras
+- Kangaroo — Kangaroos | Roo | Wallaby | Wallabies | Kanga | Kangas | Joey | Joeys | Kangaru | Kangoroo | Kangarroo | Kanguroo | Gangaroo | Kangooroo | Känguru | Kangourou | Canguro | Canguru | Boomer | Flyer | Old man kangaroo | Old man roo | Big roo | Skippy | Skippy the bush kangaroo | Kangro | Wallabee | Wallabie | Wallabees | Wallabi | Wallabys | Wolaby | Wallerby
+- Penguin — Penguins | Spheniscidae | Sphenisciformes | Penguin bird | Pengwen
+
+### Tier 2: common (29)
+
+- Gorilla — Gorillas | Silverback | Silverback gorilla
+- Chimpanzee — Chimp | Chimps | Chimpanzees | Bonobo | Common chimpanzee | Robust chimpanzee | Pan troglodytes | Pan | Pygmy chimpanzee | Pygmy chimp | Gracile chimpanzee | Pan paniscus
+- Orangutan — Orangutans | Orangutang | Orang-outang | Orang | Pongo
+- Bear — Bears | Brown bear | Grizzly | Grizzly bear | Black bear | Sun bear
+- Polar bear — Polar bears
+- Panda — Giant panda | Pandas | Red panda
+- Koala — Koalas | Koala bear | Native bear | Kaola | Phascolarctos | Phascolarctos cinereus | Koaler | Kowalla
+- Hippo — Hippopotamus | Hippos | Pygmy hippo
+- Rhino — Rhinoceros | Rhinos | White rhino | Black rhino
+- Crocodile — Crocodiles | Croc | Alligator | Alligators | Gator | Saltwater crocodile | Saltie
+- Snake — Snakes | Python | Cobra | Boa | Cobras | Cobra snake | Naja | Python snake | Pythonidae | Pythonid | Boa snake
+- Meerkat — Meerkats
+- Leopard — Leopards | Snow leopard | Jaguar | Cheetah | Cheetahs | Panther | Black Panther | Black Leopard | Panthera pardus | Melanistic leopard | Leapord | Lepord | Pantha | Acinonyx jubatus | Hunting leopard | Chita | Black Jaguar | Panthera onca | Melanistic jaguar | Ounce | Irbis | Panthera uncia | Uncia uncia
+- Camel — Camels | Dromedary | Bactrian camel
+- Flamingo — Flamingos
+- Wolf — Wolves | Grey wolf
+- Seal — Seals | Sea lion | Sea lions
+- Otter — Otters | Sea otter
+- Lemur — Lemurs | Ring-tailed lemur | Lemurid | Ringtail lemur | Ringtail | Lemur catta
+- Wombat — Wombats | Vombatus | Vombatidae | Vombatid
+- Emu — Emus | Ostrich | Cassowary | Common Ostrich | Struthio camelus | Struthio | African ostrich | Ostrich bird | Ostridge | Ostrige | Austrich | Dromaius | Dromaius novaehollandiae | Emu bird | Emoo | Emew | Eemu | Emue | Eemoo | Casuarius | Cassowary bird
+- Tortoise — Giant tortoise | Galapagos tortoise | Turtle
+- Parrot — Parrots | Macaw | Cockatoo
+- Deer — Reindeer | Moose | Elk
+- Hyena — Hyenas | Laughing hyena
+- Tasmanian devil — Tassie devil | Devil | Taz | Tas devil | Sarcophilus | Sarcophilus harrisii | Tazzy devil | Tazzie devil
+- Platypus — Platypuses
+- Echidna — Echidnas
+- Gibbon — Gibbons
+
+### Tier 3: known to fans (40)
+
+- Dingo — Dingoes | Dingos
+- Lizard — Komodo dragon | Iguana | Goanna | Monitor lizard | Frilled lizard | Bearded dragon
+- Bison — Buffalo | Water buffalo
+- Antelope — Gazelle | Impala | Springbok | Oryx | Kudu | Eland | Wildebeest | Gnu
+- Okapi
+- Tapir — Tapirs
+- Sloth — Sloths
+- Anteater — Giant anteater | Armadillo | Aardvark
+- Llama — Llamas
+- Warthog — Warthogs
+- Fennec fox — Fox | Arctic fox
+- Porcupine — Hedgehog
+- Bat — Bats | Flying fox | Fruit bat
+- Peacock — Peafowl
+- Owl — Owls | Eagle | Vulture | Condor | Eagles | Aquila | Ullu | Strigiformes | Strigidae | Strigid | Gidh | Giddh | Vulcher | Vultcher | Condors
+- Frog — Poison dart frog | Tree frog | Axolotl | Anuran | Anura | Salientia | Batrachian | Mendhak | Mendak | Froggy | Puddock | Froggie | Mexican walking fish | Mexican axolotl | Ajolote | Ambystoma mexicanum | Axolotl salamander | Tree toad | Hylid | Hyla | Poison arrow frog | Dart frog | Poison frog | Dendrobatid | Dendrobates | Ranitomeya
+- Tarantula — Spider
+- Capybara — Capybaras
+- Quokka — Quokkas | Kwokka | Setonix | Setonix brachyurus | Quoker | Quokker | Quaka
+- Numbat — Bilby | Quoll | Banded Anteater | Walpurti | Myrmecobius | Myrmecobius fasciatus | Rabbit-eared Bandicoot | Greater Bilby | Bilbie | Dalgyte | Easter bilby | Macrotis | Macrotis lagotis | Native Cat | Dasyure | Dasyurus | Kwoll
+- Mongoose — Mongooses
+- Ocelot — Serval | Lynx | Caracal | Puma | Cougar | Mountain Lion | Catamount | Puma concolor | Pooma | Links | Leopardus pardalis | Caracal caracal | Desert lynx | Persian lynx | African lynx | Leptailurus serval
+- Hyrax — Rock hyrax
+- Yak
+- Shark — Sharks | Stingray | Ray
+- Dolphin — Dolphins
+- Jellyfish — Octopus | Seahorse
+- Goat
+- Sheep
+- Pig
+- Cow
+- Horse
+- Donkey
+- Chicken
+- Rabbit
+- Guinea pig
+- Duck
+- Pony
+- Alpaca
+- Wild dog — African wild dog | Painted dog | Dhole
+
+### Tier 4: obscure (507)
+
+- Binturong
+- Pangolin — Pangolins
+- Aye-aye — Daubentonia
+- Fossa
+- Saola
+- Takin
+- Gharial
+- Tuatara
+- Kakapo — Kiwi | Kiwi bird | Apteryx | Keewee | Kiwee | Owl parrot | Strigops | Strigops habroptilus | Kakapo parrot | Cacapo | Cackapo | Flightless parrot
+- Shoebill
+- Opossum — Opposum | Opposums | American opossum | Didelphid | Didelphidae
+- Possum — Australian possum | Posom
+- Sugar Glider — Glider | Gliders | Gliding possum | Petaurus | Petaurus breviceps
+- Thylacine — Tasmanian Tiger | Tasmanian Wolf | Marsupial Wolf | Tassie Tiger | Thylacinus | Thylacinus cynocephalus | Marsupial tiger | Tassie wolf
+- Bandicoot — Crash Bandicoot | Peramelid | Peramelidae | Bandicute | Bandycute
+- Wallaroo — Euro | Common wallaroo | Eastern wallaroo | Hill kangaroo | Osphranter | Osphranter robustus | Wallaru
+- Tree Kangaroo — Tree roo | Dendrolagus | Tree kanga
+- Grey Kangaroo — Gray Kangaroo | Grey roo | Gray roo | Grey kanga
+- Red Kangaroo — Big red | Red roo | Osphranter rufus | Macropus rufus | Blue flyer
+- Eastern Grey Kangaroo — Eastern Gray Kangaroo | Eastern grey | Great grey kangaroo | Forester | Forester kangaroo | Macropus giganteus
+- Western Grey Kangaroo — Western Gray Kangaroo | Western grey | Mallee kangaroo | Black-faced kangaroo | Sooty kangaroo | Kangaroo Island kangaroo | Macropus fuliginosus
+- Pademelon — Thylogale
+- Potoroo — Potorous
+- Bettong — Bettongia
+- Rat-kangaroo — Potoroid | Potoroidae
+- Dunnart — Sminthopsis
+- Antechinus
+- Phascogale
+- Cuscus — Couscous | Cuscuses
+- Ringtail Possum — Ring-tailed possum | Pseudocheirid
+- Brushtail Possum — Common Brushtail Possum | Brushtail | Brush-tailed possum | Trichosurus | Trichosurus vulpecula
+- Pygmy Possum — Cercartetus | Burramyid
+- Honey Possum — Noolbenger | Tarsipes | Tarsipes rostratus
+- Feathertail Glider — Feather-tailed glider | Pygmy glider | Flying mouse | Acrobates | Acrobates pygmaeus
+- Greater Glider — Southern greater glider | Central greater glider | Northern greater glider | Petauroides
+- Squirrel Glider — Petaurus norfolcensis
+- Marsupial Mole — Notoryctes
+- Virginia Opossum — North American opossum | Virginian opossum | Didelphis | Didelphis virginiana
+- Diprotodon — Giant wombat | Diprotodon optatum
+- Thylacoleo — Marsupial Lion | Thylacoleo carnifex
+- Procoptodon — Giant short-faced kangaroo | Short-faced kangaroo | Procoptodon goliah
+- Rock-wallaby — Petrogale
+- Swamp Wallaby — Black wallaby | Black-tailed wallaby | Wallabia | Wallabia bicolor
+- Hairy-nosed Wombat — Lasiorhinus
+- Red-necked Wallaby — Bennett's Wallaby | Notamacropus rufogriseus | Macropus rufogriseus
+- Macropod — Macropods | Macropus | Macropodid | Macropodidae
+- Marsupial Mouse — Marsupial Mice
+- Bobcat — Lynx rufus | Bay lynx | Red lynx
+- Clouded Leopard — Neofelis nebulosa
+- Pallas's Cat — Manul | Pallas cat | Otocolobus manul
+- Wildcat — Felis silvestris
+- Sand Cat — Felis margarita | Sand dune cat | Desert cat
+- Fishing Cat — Prionailurus viverrinus
+- Iberian Lynx — Spanish Lynx | Pardel Lynx | Lynx pardinus
+- Canada Lynx — Lynx canadensis | Canadian lynx
+- Eurasian Lynx — Lynx lynx | European lynx | Northern lynx | Siberian lynx | Balkan lynx | Carpathian lynx
+- Margay — Leopardus wiedii | Tree ocelot
+- Jaguarundi — Eyra | Herpailurus yagouaroundi | Puma yagouaroundi | Otter cat | Weasel cat
+- Black-footed Cat — Small-spotted Cat | Felis nigripes | Anthill tiger
+- Jungle Cat — Swamp Cat | Reed Cat | Felis chaus | Swamp lynx
+- Leopard Cat — Asian Leopard Cat | Prionailurus bengalensis
+- Smilodon — Saber-toothed tiger | Sabre-toothed cat | Sabretooth | Smilodon fatalis | Smilodon populator | Sabertooth cat
+- Cave Lion — Panthera spelaea | Eurasian cave lion | European cave lion
+- American Lion — Panthera atrox | North American lion | American cave lion
+- Asiatic Lion — Indian Lion | Persian Lion | Gir lion | Panthera leo persica
+- Amur Leopard — Far Eastern leopard | Manchurian leopard | Korean leopard | Panthera pardus orientalis
+- Scottish Wildcat — Highland tiger
+- African Leopard
+- Indian Leopard
+- King Cheetah — King cheetahs
+- Ape — Apes
+- Human — Humans | Homo sapiens | Human being | Man | Men | Woman | Women | People | Person | Mankind | Humankind | Humanity | Modern human | Anatomically modern human | Homo | Homo sapiens sapiens | Caveman | Me | Myself | You | Us
+- Marmoset — Marmoset monkey | Callithrix | Callitrichid | Marmost
+- Tamarin — Tamarin monkey | Saguinus
+- Howler Monkey — Howler | Alouatta
+- Squirrel Monkey — Saimiri
+- Proboscis Monkey — Proboscis | Long-nosed monkey | Bekantan | Nasalis
+- Rhesus Macaque — Rhesus monkey | Rhesus | Macaca mulatta
+- Japanese Macaque — Snow monkey | Japanese snow monkey | Macaca fuscata
+- Barbary Macaque — Barbary ape | Rock ape | Gibraltar ape | Barbary monkey | Gibraltar monkey
+- Galago — Bushbaby | Nagapie | Night ape | Galagid
+- Loris — Lorisid
+- Slow Loris — Nycticebus
+- Tarsier — Tarsius | Tarsiid
+- Mountain Gorilla — Gorilla beringei beringei
+- Golden Lion Tamarin — Golden marmoset | Leontopithecus rosalia
+- Pygmy Marmoset — Finger monkey | Pocket monkey | Cebuella
+- Great Ape — Pongid
+- Neanderthal — Neandertal | Neanderthal man | Homo neanderthalensis
+- Colobus — Colobus monkey
+- Lesser Ape — Hylobatid | Hylobatidae
+- Old World Monkey — Cercopithecid | Cercopithecidae
+- New World Monkey — Platyrrhine | Platyrrhini
+- Simian — Simiiformes
+- Prosimian — Prosimii
+- Hominid — Hominidae
+- Guenon — Cercopithecus
+- Mangabey — Lophocebus | Cercocebus
+- Langur — Langur monkey
+- Snub-nosed Monkey — Rhinopithecus
+- Douc — Douc langur | Douc monkey | Pygathrix
+- Lion Tamarin — Leontopithecus
+- Night Monkey — Owl monkey | Douroucouli | Aotus | Aotid
+- Titi Monkey — Titi
+- Saki — Saki monkey | Pithecia | Pitheciid
+- Uakari — Uakari monkey | Cacajao
+- Woolly Monkey — Lagothrix
+- Muriqui — Woolly spider monkey | Brachyteles
+- Sifaka — Propithecus
+- Mouse Lemur — Microcebus
+- Ruffed Lemur — Varecia
+- Bamboo Lemur — Gentle lemur | Hapalemur
+- Brown Lemur — True lemur | Eulemur
+- Slender Loris
+- Potto — Perodicticus
+- Hoolock Gibbon — Hoolock | White-browed gibbon | Bunopithecus
+- Lowland Gorilla
+- Indri — Babakoto | Indri indri | Indriid
+- Siamang — Symphalangus
+- Drill — Drill monkey | Mandrillus leucophaeus
+- Gelada — Gelada baboon | Gelada monkey | Bleeding-heart monkey | Theropithecus
+- Hamadryas Baboon — Hamadryas | Sacred baboon
+- Olive Baboon — Anubis baboon | Papio anubis
+- Yellow Baboon
+- Chacma Baboon — Chacma | Cape baboon
+- Guinea Baboon
+- Vervet Monkey — Vervet | African green monkey | Chlorocebus
+- Green Monkey — Sabaeus monkey
+- Patas Monkey — Patas | Hussar monkey | Red patas
+- De Brazza's Monkey — De Brazza monkey | Brazza's monkey | De Brazza's guenon
+- Diana Monkey — Diana guenon
+- Mona Monkey — Mona guenon
+- Blue Monkey — Diademed monkey
+- Golden Monkey — Golden guenon
+- Black-and-white Colobus — Black and white colobus monkey
+- Red Colobus — Piliocolobus
+- Grey Langur — Hanuman langur | Hanuman | Hanuman monkey | Common langur | Sacred langur | Indian langur | Semnopithecus | Gray Langur
+- Golden Langur — Gee's golden langur | Gee's langur
+- Red-shanked Douc — Red-shanked douc langur | Costumed ape
+- Golden Snub-nosed Monkey — Sichuan golden monkey | Rhinopithecus roxellana
+- Crab-eating Macaque — Long-tailed macaque | Crab-eating monkey | Cynomolgus monkey | Cynomolgus macaque | Java macaque | Macaca fascicularis
+- Pig-tailed Macaque — Southern pig-tailed macaque | Pigtail macaque | Pig-tailed monkey | Beruk
+- Lion-tailed Macaque — Wanderoo
+- Bonnet Macaque — Bonnet monkey
+- Celebes Crested Macaque — Crested black macaque | Black crested macaque | Sulawesi crested macaque | Celebes macaque
+- Stump-tailed Macaque — Bear macaque | Stumptail macaque
+- Lar Gibbon — White-handed gibbon | Common gibbon | Lar | Hylobates lar
+- Bornean Orangutan — Pongo pygmaeus
+- Sumatran Orangutan — Pongo abelii
+- Western Lowland Gorilla — Gorilla gorilla gorilla
+- Eastern Lowland Gorilla — Grauer's gorilla
+- Western Gorilla — Gorilla gorilla
+- Eastern Gorilla — Gorilla beringei
+- Cross River Gorilla
+- Common Marmoset — White-tufted marmoset | White-tufted-ear marmoset | Callithrix jacchus
+- Cotton-top Tamarin — Cotton-headed tamarin
+- Emperor Tamarin
+- White-faced Capuchin — White-headed capuchin | White-throated capuchin
+- Tufted Capuchin — Brown capuchin | Black-capped capuchin
+- White-faced Saki — Guianan saki | Golden-faced saki
+- Bald Uakari — Red uakari | Red-faced uakari | White uakari
+- Black Howler — Black-and-gold howler
+- Mantled Howler — Golden-mantled howler
+- Red Howler — Venezuelan red howler
+- Geoffroy's Spider Monkey — Black-handed spider monkey | Central American spider monkey
+- Verreaux's Sifaka — Dancing lemur | Dancing sifaka | White sifaka
+- Coquerel's Sifaka — Coquerel sifaka
+- Black-and-white Ruffed Lemur
+- Red Ruffed Lemur
+- Golden Bamboo Lemur
+- Mongoose Lemur
+- Black Lemur
+- Crowned Lemur
+- Philippine Tarsier
+- Spectral Tarsier
+- Gigantopithecus — Giganto | Gigantopithecus blacki | Giant ape
+- Australopithecus — Australopithecine | Australopith | Southern ape
+- Homo erectus — Upright man | Java Man | Peking Man | Pithecanthropus | Sinanthropus | Erectus
+- Homo habilis — Handy man | Habilis
+- Homo floresiensis — Hobbit | Flores man | Floresiensis
+- Denisovan — Denisova hominin | Denisova man | Homo denisova
+- Cro-Magnon — Cro-Magnon man | Early modern human | European early modern human
+- King Cobra — Hamadryad | Ophiophagus hannah | King Cobra snake | Ophiophagus
+- Rattlesnake — Rattler | Crotalus
+- Anaconda — Anaconda snake | Eunectes
+- Boa Constrictor — Red-tailed boa | Red tail boa | Common boa | Boa Constrictor snake
+- Black Mamba — Black Mamba snake | Dendroaspis polylepis
+- Viper — True viper | Viper snake
+- Adder — European adder | Common adder | Common European adder | Northern viper | Black adder | Vipera berus | Adder snake
+- Grass Snake — Ringed snake | Barred grass snake | Natrix | Natrix natrix | Natrix helvetica
+- Garter Snake — Garden snake | Gardener snake | Gartner snake | Garter | Common garter snake | Eastern garter snake | Red-sided garter snake | Thamnophis | Thamnophis sirtalis
+- Mamba — Mamba snake | Dendroaspis
+- Green Mamba — Green Mamba snake
+- Corn Snake — Red rat snake | Pantherophis guttatus
+- Milk Snake — Eastern milk snake | Red milk snake | Lampropeltis triangulum
+- Kingsnake — Lampropeltis
+- Rat Snake — Chicken snake | Pantherophis | Elaphe
+- Water Snake — Nerodia
+- Sea Snake — Hydrophis | Hydrophiinae
+- Coral Snake — Micrurus
+- Copperhead — Highland moccasin | Copperhead snake | Northern copperhead | Southern copperhead | Agkistrodon contortrix
+- Cottonmouth — Water moccasin | Moccasin | Cottonmouth snake | Florida cottonmouth | Northern cottonmouth | Agkistrodon piscivorus
+- Sidewinder — Horned rattlesnake | Sidewinder snake | Sidewinder rattlesnake | Crotalus cerastes
+- Diamondback Rattlesnake — Diamondback | Diamondback Rattler
+- Pit Viper — Pit Viper snake | Crotalinae | Crotaline
+- Puff Adder — Puff Adder snake | Bitis arietans
+- Gaboon Viper — Gaboon adder | Gabon viper | Gaboon Viper snake | Bitis gabonica
+- Death Adder — Common death adder | Death Adder snake | Northern death adder | Desert death adder | Acanthophis | Acanthophis antarcticus
+- Taipan — Taipan snake | Oxyuranus
+- Inland Taipan — Fierce snake | Small-scaled snake | Western taipan | Inland Taipan snake | Oxyuranus microlepidotus
+- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus
+- Brown Snake — DeKay's brown snake | Pseudonaja
+- Krait — Krait snake | Bungarus
+- Boomslang — Boomslang snake | Dispholidus typus
+- Burmese Python — Burmese Python snake | Python bivittatus
+- Ball Python — Royal python | Ball Python snake | Python regius
+- Reticulated Python — Retic | Reticulated Python snake | Malayopython reticulatus | Python reticulatus
+- Green Anaconda — Common anaconda | Southern green anaconda | Green Anaconda snake | Eunectes murinus
+- Green Tree Python — Chondro | Green Tree Python snake | Morelia viridis
+- Asp — Asp snake
+- Tree Snake
+- Spitting Cobra — Spitting Cobra snake
+- Hognose Snake — Hognose | Hog-nosed snake | Spreading adder | Heterodon
+- Titanoboa — Titanoboa snake
+- Indian Cobra — Spectacled cobra | Naag | Naja naja | Indian Cobra snake | Nag | Nagin | Naagin
+- Egyptian Cobra — Egyptian Cobra snake | Naja haje
+- Cape Cobra — Yellow cobra | Cape Cobra snake | Naja nivea
+- Common Krait — Indian krait | Common Krait snake | Bungarus caeruleus
+- Banded Krait — Banded Krait snake
+- Sea Krait — Banded sea krait | Yellow-lipped sea krait | Sea Krait snake | Laticauda
+- Russell's Viper — Chain viper | Daboia | Russell's Viper snake | Daboia russelii
+- Saw-scaled Viper — Carpet viper | Echis | Saw-scaled Viper snake | Phoorsa | Echis carinatus
+- Horned Viper — Horned Viper snake | Cerastes
+- Rhinoceros Viper — Rhino viper | River jack | Rhinoceros Viper snake | Bitis nasicornis
+- Bush Viper — Bush Viper snake | Atheris
+- Eyelash Viper — Eyelash pit viper | Eyelash Viper snake
+- Fer-de-lance — Terciopelo | Barba amarilla | Fer-de-lance snake | Bothrops asper | Bothrops atrox
+- Bushmaster — Surucucu | Bushmaster snake | Lachesis | Lachesis muta
+- Sand Viper — Sahara sand viper | Avicenna viper | Sand Viper snake
+- Eastern Diamondback — Eastern diamondback rattlesnake | Eastern Diamondback snake | Crotalus adamanteus
+- Western Diamondback — Western diamondback rattlesnake | Western Diamondback snake | Crotalus atrox
+- Timber Rattlesnake — Canebrake rattlesnake | Canebrake | Banded rattlesnake | Timber Rattler | Crotalus horridus
+- Prairie Rattlesnake — Prairie Rattler | Hopi rattlesnake | Crotalus viridis
+- Mojave Rattlesnake — Mojave green | Mojave | Mohave rattlesnake | Mojave Rattler
+- Smooth Snake — Coronella | Coronella austriaca
+- Aesculapian Snake — Aesculapian | Zamenis | Zamenis longissimus
+- Dice Snake
+- Viperine Snake — Viperine water snake
+- Whip Snake
+- Racer — Eastern racer | North American racer | Blue racer | Racer snake
+- Black Racer — Southern black racer | Black Racer snake
+- Coachwhip — Coachwhip snake | Masticophis
+- Indigo Snake — Eastern indigo snake | Indigo | Drymarchon
+- Gopher Snake — Pituophis
+- Bullsnake
+- Pine Snake
+- Ringneck Snake — Ring-necked snake | Ringneck | Diadophis
+- Ribbon Snake
+- Green Snake — Opheodrys
+- Brown Tree Snake — Night tiger | Boiga irregularis
+- Flying Snake — Flying tree snake | Gliding snake | Chrysopelea
+- Vine Snake — Asian vine snake | Green vine snake | Oriental whip snake | Ahaetulla
+- Tentacled Snake — Erpeton | Erpeton tentaculatum
+- Blind Snake — Typhlops | Scolecophidia
+- Worm Snake
+- Egg-eating Snake — Egg eater | Dasypeltis
+- Mangrove Snake — Gold-ringed cat snake
+- Keelback — Keelback snake | Freshwater snake | Tropidonophis mairii
+- Red-bellied Black Snake — Red-bellied black | Pseudechis porphyriacus
+- King Brown — Mulga snake | King brown snake | Pseudechis australis
+- Coastal Taipan — Common taipan | Eastern taipan | Coastal Taipan snake | Oxyuranus scutellatus
+- Eastern Brown Snake — Common brown snake | Eastern brown | Pseudonaja textilis
+- Carpet Python — Jungle carpet python | Carpet Python snake | Coastal carpet python | Murray-Darling carpet python | Morelia spilota
+- Rock Python — Rock Python snake
+- Sand Boa — Sand Boa snake | Javelin sand boa | Eryx
+- Emerald Tree Boa — Emerald Tree Boa snake | Corallus caninus
+- Rainbow Boa — Brazilian rainbow boa | Rainbow Boa snake | Epicrates cenchria
+- Yellow Anaconda — Paraguayan anaconda | Yellow Anaconda snake | Eunectes notaeus
+- California Kingsnake
+- Black Rat Snake — Pilot snake
+- Eastern Coral Snake — Harlequin coral snake | Micrurus fulvius
+- Blacksnake
+- Yellow-bellied Sea Snake — Pelagic sea snake | Hydrophis platurus | Pelamis platura
+- Habu — Habu snake | Okinawa habu | Protobothrops flavoviridis
+- Toad — True toad | Bufonid | Bufo | Hoptoad
+- Newt — Eft
+- Salamander — Salamandra | Caudate | Caudata | Urodele | Urodela | Salamandrid | Spring lizard | Spring lizards
+- Bullfrog — American bullfrog | North American bullfrog | Lithobates catesbeianus | Rana catesbeiana
+- Cane Toad — Marine toad | Giant toad | Rhinella marina | Bufo marinus | Rhinella
+- Common Frog — European common frog | Grass frog | Brown frog | Rana temporaria
+- Tadpole — Polliwog | Pollywog | Poliwog
+- Caecilian — Gymnophiona | Gymnophionan | Apoda | Apodan
+- Red-eyed Tree Frog — Red-eyed leaf frog | Agalychnis callidryas | Agalychnis
+- White's Tree Frog — Australian green tree frog | Green tree frog | Dumpy tree frog | Litoria caerulea | Ranoidea caerulea
+- Common Toad — European toad | Bufo bufo
+- Natterjack Toad — Natterjack | Epidalea calamita | Bufo calamita
+- American Toad — Anaxyrus americanus | Bufo americanus | Anaxyrus
+- Great Crested Newt — Crested newt | Warty newt | Northern crested newt | GCN | Triturus cristatus | Triturus
+- Smooth Newt — Common newt | Lissotriton vulgaris | Triturus vulgaris | Lissotriton
+- Fire Salamander — Common fire salamander | European fire salamander | Salamandra salamandra
+- Tiger Salamander — Eastern tiger salamander | Barred tiger salamander | Western tiger salamander | Ambystoma tigrinum | Ambystoma mavortium
+- Hellbender — Ozark hellbender | Eastern hellbender | Snot otter | Lasagna lizard | Allegheny alligator | Mud devil | Cryptobranchus | Cryptobranchus alleganiensis | Devil dog | Mud dog | Grampus | Hellbender salamander
+- Mudpuppy — Waterdog | Necturus | Necturus maculosus | Mudpuppy salamander
+- Olm — Proteus | Proteus anguinus | Human fish | Blind cave salamander | Olm salamander
+- Giant Salamander — Cryptobranchid | Andrias
+- Chinese Giant Salamander — Wawa yu | Baby fish | Andrias davidianus
+- Goliath Frog — Giant slippery frog | Conraua goliath | Conraua
+- Glass Frog — Centrolenid | Centrolenidae | Hyalinobatrachium
+- Golden Poison Frog — Golden dart frog | Golden poison dart frog | Phyllobates | Phyllobates terribilis
+- Leopard Frog — Northern leopard frog | Meadow frog | Lithobates pipiens | Rana pipiens | Lithobates
+- Wood Frog — Lithobates sylvaticus | Rana sylvatica
+- Spring Peeper — Peeper | Pseudacris crucifer
+- Pacman Frog — Horned frog | Ornate horned frog | Argentine horned frog | Cranwell's horned frog | Chacoan horned frog | Brazilian horned frog | Amazon horned frog | Ceratophrys | Ceratophrys ornata
+- African Clawed Frog — Clawed frog | African clawed toad | Clawed toad | Platanna | Xenopus | Xenopus laevis
+- Golden Toad — Monteverde golden toad | Monteverde toad | Incilius periglenes | Bufo periglenes
+- Fire-bellied Toad — Fire-bellied frog | Oriental fire-bellied toad | European fire-bellied toad | Bombina | Bombina orientalis | Bombina bombina
+- Surinam Toad — Suriname toad | Pipa | Pipa pipa
+- Flying Frog — Gliding frog | Rhacophorus | Rhacophorid
+- Palmate Newt — Lissotriton helveticus
+- Alpine Newt — Ichthyosaura alpestris | Triturus alpestris
+- Iberian Ribbed Newt — Sharp-ribbed newt | Spanish ribbed newt | Ribbed newt | Pleurodeles | Pleurodeles waltl
+- Eastern Newt — Red-spotted newt | Red eft | Notophthalmus | Notophthalmus viridescens
+- California Newt — Taricha | Taricha torosa
+- Rough-skinned Newt — Roughskin newt | Taricha granulosa
+- Fire-bellied Newt — Cynops
+- Japanese Giant Salamander — Hanzaki | Andrias japonicus | Osanshouo | Oosanshouuo
+- Spotted Salamander — Yellow-spotted salamander | Ambystoma maculatum
+- Mole Salamander — Ambystoma | Ambystomatid
+- Lungless Salamander — Plethodontid | Plethodon
+- Siren — Sirenid | Greater siren | Lesser siren | Mud eel | Siren lacertina | Siren intermedia | Siren salamander
+- Amphiuma — Amphiumid | Congo eel | Ditch eel | Two-toed amphiuma | Three-toed amphiuma | Congo snake | Amphiuma means
+- Edible Frog — Pelophylax esculentus | Rana esculenta
+- Pool Frog — Pelophylax lessonae | Rana lessonae
+- Marsh Frog — Laughing frog | Pelophylax ridibundus | Rana ridibunda
+- Midwife Toad — Common midwife toad | Alytes | Alytes obstetricans
+- Yellow-bellied Toad — Bombina variegata
+- European Green Toad — Green toad | Bufotes viridis | Bufo viridis
+- Western Toad — Boreal toad | Anaxyrus boreas
+- Colorado River Toad — Sonoran Desert toad | Incilius alvarius | Bufo alvarius
+- Spadefoot Toad — Spadefoot | Common spadefoot | Garlic toad | Western spadefoot | Eastern spadefoot | Iberian spadefoot | Couch's spadefoot | Scaphiopus | Spea | Pelobates | Plains spadefoot
+- African Bullfrog — Pixie frog | Giant bullfrog | African giant bullfrog | Pyxicephalus | Pyxicephalus adspersus
+- Indian Bullfrog — Tiger frog | Indus Valley bullfrog | Hoplobatrachus tigerinus
+- Green Frog — Bronze frog | Lithobates clamitans | Rana clamitans
+- European Tree Frog — Common tree frog | Hyla arborea
+- Grey Tree Frog — Cope's grey tree frog | Hyla versicolor | Hyla chrysoscelis | Gray Tree Frog | Cope's gray tree frog | Dryophytes | Dryophytes versicolor
+- American Green Tree Frog — Hyla cinerea
+- Pacific Tree Frog — Pacific chorus frog | Pseudacris regilla
+- Cuban Tree Frog — Osteopilus septentrionalis
+- Chorus Frog — Boreal chorus frog | Western chorus frog | Pseudacris
+- Strawberry Poison Frog — Strawberry dart frog | Blue jeans frog | Oophaga pumilio | Strawberry poison dart frog | Oophaga
+- Blue Poison Dart Frog — Blue dart frog | Blue poison frog | Okopipi | Dendrobates azureus
+- Mantella — Golden mantella | Mantella aurantiaca | Mantella frog | Painted mantella
+- Tomato Frog — Madagascar tomato frog | Dyscophus | Dyscophus antongilii
+- Desert Rain Frog — Breviceps macrops
+- Coqui — Common coqui | Eleutherodactylus coqui | Coqui frog
+- Wallace's Flying Frog — Rhacophorus nigropalmatus
+- Purple Frog — Mahabali frog | Pignose frog | Pig-nosed frog | Indian purple frog | Nasikabatrachus | Nasikabatrachus sahyadrensis
+- Hairy Frog — Horror frog | Wolverine frog | Trichobatrachus | Trichobatrachus robustus
+- Gastric-brooding Frog — Platypus frog | Southern gastric-brooding frog | Northern gastric-brooding frog | Rheobatrachus | Rheobatrachus silus
+- Darwin's Frog — Rhinoderma | Rhinoderma darwinii
+- Corroboree Frog — Southern corroboree frog | Northern corroboree frog | Pseudophryne corroboree | Corroboree
+- Panamanian Golden Frog — Golden frog | Atelopus zeteki
+- Harlequin Toad — Harlequin frog | Stubfoot toad | Atelopus
+- Lake Titicaca Water Frog — Titicaca water frog | Scrotum frog | Telmatobius culeus | Telmatobius
+- African Dwarf Frog — Dwarf clawed frog | Hymenochirus | Dwarf frog
+- True Frog — Ranid | Ranidae | Rana
+- Froglet — Toadlet | Crinia
+- Raphus — Dodo bird | Raphus cucullatus | Doe doe | Doh doh
+- Rhea — Nandu | Rhea bird | Rea | Ria | Reah
+- Emperor Penguin — Emperor | Aptenodytes forsteri
+- King Penguin — King | Aptenodytes patagonicus
+- Moa — Dinornithiformes | Moa bird | Moah
+- Great Auk — Garefowl | Pinguinus | Pinguinus impennis | Penguin of the north
+- Takahe — South Island Takahe | Notornis | Porphyrio hochstetteri
+- Weka — Maori hen | Woodhen | Gallirallus australis | Weka rail
+- Adélie Penguin — Adelie | Pygoscelis adeliae
+- Gentoo Penguin — Gentoo | Pygoscelis papua
+- Chinstrap Penguin — Chinstrap | Ringed penguin | Bearded penguin | Stonecracker penguin
+- Macaroni Penguin — Macaroni
+- Rockhopper Penguin — Rockhopper | Southern Rockhopper | Northern Rockhopper | Eastern Rockhopper | Moseley's penguin | Southern rockhopper penguin
+- Little Penguin — Fairy Penguin | Little Blue Penguin | Blue Penguin | Korora | Little blue | Eudyptula | Phillip Island penguin
+- African Penguin — Jackass Penguin | Cape Penguin | Black-footed penguin | Spheniscus demersus
+- Humboldt Penguin — Humboldt | Peruvian penguin
+- Galápagos Penguin — Galapagos
+- Magellanic Penguin — Magellanic
+- Yellow-eyed Penguin — Yellow-eyed | Hoiho | Megadyptes
+- Elephant Bird — Aepyornis | Aepyornis maximus | Vorompatra | Apyornis
+- Steamer Duck — Tachyeres | Flightless duck
+- Flightless Cormorant — Galápagos Cormorant | Phalacrocorax harrisi | Nannopterum harrisi
+- Kagu — Cagou | Rhynochetos jubatus
+- Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
+- Ratite — Ratites
+- Hawk — Hawks | Chicken Hawk | Hen Hawk | Baaz | Baz | Accipitridae | Accipitrid | Accipitriformes
+- Falcon — Tiercel | Tercel | Falco | Falconid | Falconidae | Falconiformes
+- Kestrel — Common Kestrel | Eurasian Kestrel | Windhover | Kestrel falcon | Kestrel hawk | Falco tinnunculus
+- Buzzard
+- Osprey — Fish Hawk | Sea Hawk | Western Osprey | Eastern Osprey | Pandion | Pandion haliaetus | Pandionidae
+- Bald Eagle — American Eagle | American Bald Eagle | Haliaeetus leucocephalus
+- Golden Eagle — Berkut | Aquila chrysaetos
+- Peregrine Falcon — Peregrine | Duck Hawk | Shaheen | Shaheen Falcon | Shahin | Black shaheen | Falco peregrinus | Paragon falcon | Peregrin | Perigrine
+- Kite — Milvus
+- Red Kite — Glede | Milvus milvus
+- Sparrowhawk — Eurasian Sparrowhawk | Accipiter nisus
+- Harrier — Circus
+- Hen Harrier — Circus cyaneus
+- Marsh Harrier — Western Marsh Harrier
+- Merlin — Pigeon Hawk | Merlin falcon | Falco columbarius
+- Hobby — Eurasian Hobby | Hobby falcon | Falco subbuteo
+- Goshawk — Northern Goshawk | Eurasian Goshawk | Accipiter gentilis | Astur gentilis | Astur
+- Barn Owl — Western Barn Owl | American Barn Owl | Common Barn Owl | Tyto | White owl | Australian barn owl | Tyto alba | Tytonidae | Tytonid
+- Tawny Owl — Brown Owl | Strix aluco
+- Snowy Owl — Arctic Owl | Bubo scandiacus | Nyctea scandiaca | Snowy | Snow owl
+- Great Horned Owl — Hoot Owl | Tiger Owl | Horned owl | Bubo virginianus
+- Eagle Owl — Eurasian Eagle-Owl | Bubo | Bubo bubo
+- Little Owl — Athene | Athene noctua
+- Harpy Eagle — Harpy | American Harpy Eagle | Harpia harpyja
+- Secretary Bird — Sagittarius serpentarius | Sagittariidae
+- Andean Condor — Vultur gryphus
+- California Condor — Gymnogyps | Gymnogyps californianus
+- Red-tailed Hawk — Redtail | Red-tailed buzzard | Buteo jamaicensis
+- White-tailed Eagle — White-tailed Sea Eagle | Erne | Grey Sea Eagle | Eurasian Sea Eagle
+- Sea Eagle — Haliaeetus
+- Griffon Vulture — Griffon | Eurasian Griffon | Gyps | Gyps fulvus
+- Turkey Vulture — Turkey Buzzard | Cathartes | Cathartes aura
+- Caracara
+- Gyrfalcon — Gyr | Gryfalcon | Falco rusticolus
+- Bearded Vulture — Lammergeier | Lammergeyer | Ossifrage | Lammergeier vulture | Gypaetus | Gypaetus barbatus
+- Common Buzzard — Eurasian Buzzard | Steppe Buzzard | Buteo buteo
+- Honey Buzzard — European Honey Buzzard | Pernis | Pernis apivorus
+- Rough-legged Buzzard — Rough-legged Hawk | Roughleg
+- Black Kite — Pariah Kite | Cheel | Chil | Fork-tailed kite | Black-eared kite | Milvus migrans | Firehawk | Firehawks
+- Montagu's Harrier — Montague's Harrier
+- Northern Harrier — Marsh Hawk
+- Pallid Harrier
+- Cooper's Hawk
+- Sharp-shinned Hawk — Sharpie
+- Red-shouldered Hawk
+- Broad-winged Hawk
+- Swainson's Hawk
+- Ferruginous Hawk
+- Harris's Hawk — Harris Hawk | Bay-winged Hawk
+- American Kestrel — American sparrowhawk | Falco sparverius
+- Lesser Kestrel
+- Saker Falcon — Saker
+- Lanner Falcon — Lanner | Lanneret | Falco biarmicus
+- Prairie Falcon
+- Red-footed Falcon
+- Eleonora's Falcon
+- Steppe Eagle
+- Imperial Eagle — Eastern Imperial Eagle
+- Spanish Imperial Eagle — Iberian Imperial Eagle | Adalbert's Eagle
+- Booted Eagle
+- Bonelli's Eagle
+- Short-toed Eagle — Short-toed Snake Eagle
+- Martial Eagle — Polemaetus | Polemaetus bellicosus
+- Crowned Eagle — African Crowned Eagle | Crowned Hawk-Eagle | Stephanoaetus | Stephanoaetus coronatus
+- Tawny Eagle
+- Verreaux's Eagle
+- Black Eagle — Indian black eagle | Ictinaetus malaiensis
+- Wedge-tailed Eagle — Wedgie | Eaglehawk | Wedge-tail | Aquila audax
+- Philippine Eagle — Monkey-eating Eagle | Great Philippine Eagle | Haribon | Pithecophaga | Pithecophaga jefferyi
+- Steller's Sea Eagle — Steller's Eagle | Pacific Sea Eagle | Kamchatka sea eagle | Kamchatkan sea eagle | Haliaeetus pelagicus
+- African Fish Eagle — African Sea Eagle | African eagle
+- Fish Eagle — Fishing Eagle
+- Bateleur — Bateleur Eagle | Terathopius | Terathopius ecaudatus
+- Snake Eagle — Circaetus
+- Serpent Eagle — Spilornis
+- Hawk-Eagle — Spizaetus | Nisaetus
+- Crested Caracara — Northern Crested Caracara | Southern Crested Caracara | Mexican eagle | Mexican buzzard | Audubon's caracara | Northern caracara | Southern caracara
+- Egyptian Vulture — Pharaoh's Chicken | White Scavenger Vulture | Scavenger Vulture | Neophron | Neophron percnopterus
+- Black Vulture — American Black Vulture | Coragyps | Coragyps atratus
+- Cinereous Vulture — Monk Vulture | Eurasian Black Vulture | Aegypius | Aegypius monachus
+- King Vulture — Sarcoramphus | Sarcoramphus papa
+- Hooded Vulture
+- Lappet-faced Vulture — Nubian Vulture
+- White-backed Vulture — African White-backed Vulture
+- Rüppell's Vulture — Rüppell's Griffon
+- Cape Vulture — Cape Griffon
+- Snail Kite — Everglade Kite
+- Swallow-tailed Kite
+- Mississippi Kite
+- Black-winged Kite — Elanus | Elanus caeruleus
+- Brahminy Kite — Red-backed Sea Eagle
+- Whistling Kite
+- White-tailed Kite
+- Haast's Eagle — Harpagornis | Pouakai | Hokioi | Hieraaetus moorei
+- Shikra
+- Old World Vulture — Old World Vultures
+- New World Vulture — New World Vultures | Cathartidae | Cathartid | Cathartiformes
+- Long-eared Owl — Asio otus
+- Short-eared Owl — Pueo | Asio flammeus
+- Burrowing Owl — Burrowing Owls
+- Screech Owl — Megascops
+- Elf Owl — Micrathene | Micrathene whitneyi
+- Great Grey Owl — Lapland Owl | Great Gray Owl
+- Barred Owl
+- Spotted Owl — Northern Spotted Owl | Mexican Spotted Owl | California spotted owl | Strix occidentalis
+- Pygmy Owl — Glaucidium
+- Scops Owl — Eurasian Scops Owl | Common Scops Owl | Otus | Otus scops
+- Hawk Owl — Northern Hawk-Owl | Surnia | Surnia ulula
+- Fish Owl — Fishing Owl | Ketupa
+- Saw-whet Owl — Northern Saw-whet Owl | Aegolius | Aegolius acadicus
+- Tengmalm's Owl — Boreal Owl
+- Ural Owl
+- Morepork — Ruru | Morepork owl
+- Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
+- Owlet — Owlets
+
+### Tier 5: expert (1772)
+
+- Antilopine Kangaroo — Antilopine wallaroo | Antelope kangaroo | Osphranter antilopinus
+- Spotted-tailed Quoll — Tiger Quoll | Spot-tailed Quoll | Tiger cat | Dasyurus maculatus
+- Eastern Quoll — Dasyurus viverrinus
+- Northern Quoll — Dasyurus hallucatus
+- Chuditch — Western Quoll | Dasyurus geoffroii
+- Bridled Nail-tail Wallaby — Flashjack | Onychogalea fraenata
+- Parma Wallaby — White-throated wallaby | Notamacropus parma
+- Tammar Wallaby — Tammar | Dama wallaby | Notamacropus eugenii
+- Agile Wallaby — Sandy wallaby | Notamacropus agilis
+- Hare-wallaby — Lagorchestes
+- Water Opossum — Yapok | Yapock | Chironectes | Chironectes minimus
+- Shrew Opossum — Caenolestid | Caenolestes
+- Mouse Opossum — Murine opossum | Marmosa
+- Woolly Opossum — Caluromys
+- Four-eyed Opossum — Philander
+- Short-tailed Opossum — Monodelphis
+- Lumholtz's Tree-kangaroo — Dendrolagus lumholtzi
+- Goodfellow's Tree-kangaroo — Ornate tree-kangaroo | Dendrolagus goodfellowi
+- Dingiso — Bondegezou | Dendrolagus mbaiso
+- Northern Hairy-nosed Wombat — Yaminon | Lasiorhinus krefftii
+- Southern Hairy-nosed Wombat — Lasiorhinus latifrons
+- Common Wombat — Bare-nosed wombat | Coarse-haired wombat | Vombatus ursinus
+- Leadbeater's Possum — Fairy possum | Gymnobelideus
+- Mountain Pygmy Possum — Burramys
+- Scaly-tailed Possum — Wyulda
+- Striped Possum — Dactylopsila
+- Spotted Cuscus — Common spotted cuscus | Spilocuscus | Spilocuscus maculatus
+- Bear Cuscus — Sulawesi bear cuscus | Ailurops
+- Long-nosed Bandicoot — Perameles | Perameles nasuta
+- Kowari — Dasyuroides | Dasyuroides byrnei
+- Mulgara — Dasycercus
+- Kultarr — Antechinomys
+- Planigale
+- Ningaui
+- Zygomaturus
+- Palorchestes — Marsupial tapir
+- Toolache Wallaby — Grey's wallaby | Notamacropus greyi
+- Eastern Barred Bandicoot — Perameles gunnii
+- Common Opossum — Black-eared opossum | Southern opossum | Didelphis marsupialis
+- Phalanger — Phalangers | Phalangerid | Phalangeridae
+- Dasyurid — Dasyurids | Dasyuridae | Carnivorous marsupial
+- Nail-tail Wallaby — Onychogalea
+- Black Wallaroo — Bernard's wallaroo | Osphranter bernardus
+- Yellow-footed Rock-wallaby — Ring-tailed rock-wallaby | Petrogale xanthopus
+- Brush-tailed Rock-wallaby — Petrogale penicillata
+- Whiptail Wallaby — Whip-tailed wallaby | Pretty-face wallaby | Pretty-faced wallaby | Notamacropus parryi
+- Tasmanian Pademelon — Red-bellied pademelon | Rufous-bellied pademelon | Thylogale billardierii
+- Red-legged Pademelon — Thylogale stigmatica
+- Red-necked Pademelon — Thylogale thetis
+- Long-nosed Potoroo — Potorous tridactylus
+- Rufous Bettong — Rufous rat-kangaroo | Aepyprymnus | Aepyprymnus rufescens
+- Common Ringtail Possum — Common ringtail | Pseudocheirus peregrinus
+- Western Ringtail Possum — Ngwayir | Pseudocheirus occidentalis
+- Mountain Brushtail Possum — Bobuck | Short-eared possum | Short-eared brushtail possum | Trichosurus cunninghami
+- Eastern Pygmy Possum — Cercartetus nanus
+- Brown Antechinus — Antechinus stuartii
+- Gray Short-tailed Opossum — Grey short-tailed opossum | Laboratory opossum | Monodelphis domestica
+- White-eared Opossum — Didelphis albiventris
+- Southern Brown Bandicoot — Quenda | Brown bandicoot | Isoodon obesulus
+- Northern Brown Bandicoot — Isoodon macrourus
+- Southern Marsupial Mole — Itjaritjari | Notoryctes typhlops
+- Dibbler — Parantechinus
+- Woylie — Brush-tailed Bettong
+- Boodie — Burrowing Bettong
+- Musky Rat-kangaroo — Hypsiprymnodon
+- Long-footed Potoroo
+- Gilbert's Potoroo
+- Rufous Hare-wallaby — Mala | Lagorchestes hirsutus
+- Banded Hare-wallaby
+- Crescent Nail-tail Wallaby
+- Desert Rat-kangaroo
+- Mahogany Glider — Petaurus gracilis
+- Yellow-bellied Glider — Fluffy glider | Petaurus australis
+- Lemuroid Ringtail Possum
+- Green Ringtail Possum
+- Rock Ringtail Possum — Rock-haunting possum | Rock possum | Wogoit
+- Lesser Bilby — Yallara
+- Western Barred Bandicoot — Marl
+- Golden Bandicoot — Isoodon auratus
+- Wambenger — Brush-tailed Phascogale | Tuan
+- Mardo — Yellow-footed Antechinus
+- Dusky Antechinus
+- Fat-tailed Dunnart
+- Kangaroo Island Dunnart
+- Julia Creek Dunnart
+- Red-tailed Phascogale
+- Wongai Ningaui
+- Nimbadon
+- Wynyardia
+- Ekaltadeta — Killer kangaroo | Killer rat-kangaroo
+- Propleopus
+- Sthenurus
+- Simosthenurus
+- Protemnodon
+- Phascolonus
+- Warrendja
+- Ngapakaldia
+- Yalkaparidon
+- Northern Nail-tail Wallaby — Sandy nail-tail wallaby | Onychogalea unguifera
+- Black-footed Rock-wallaby — Black-flanked rock-wallaby | Warru | Petrogale lateralis
+- Allied Rock-wallaby
+- Mareeba Rock-wallaby
+- Proserpine Rock-wallaby
+- Purple-necked Rock-wallaby
+- Short-eared Rock-wallaby
+- Godman's Rock-wallaby
+- Cape York Rock-wallaby
+- Herbert's Rock-wallaby
+- Unadorned Rock-wallaby
+- Rothschild's Rock-wallaby
+- Monjon — Petrogale burbidgei
+- Nabarlek — Little rock-wallaby | Petrogale concinna
+- Spectacled Hare-wallaby
+- Eastern Hare-wallaby
+- Central Hare-wallaby
+- Dusky Pademelon — Thylogale brunii
+- Brown's Pademelon
+- Calaby's Pademelon
+- Mountain Pademelon
+- Forest Wallaby — Dorcopsis | New Guinean forest wallaby
+- Lesser Forest Wallaby — Dorcopsulus | Macleay's dorcopsis
+- Western Brush Wallaby — Black-gloved wallaby | Notamacropus irma
+- Black-striped Wallaby — Notamacropus dorsalis
+- Matschie's Tree-kangaroo — Huon tree-kangaroo | Dendrolagus matschiei
+- Bennett's Tree-kangaroo — Dendrolagus bennettianus
+- Doria's Tree-kangaroo
+- Grizzled Tree-kangaroo
+- Lowlands Tree-kangaroo
+- Tenkile — Scott's tree-kangaroo | Dendrolagus scottae
+- Golden-mantled Tree-kangaroo
+- Seri's Tree-kangaroo
+- Wondiwoi Tree-kangaroo
+- Ursine Tree-kangaroo
+- Northern Bettong — Bettongia tropica
+- Tasmanian Bettong — Eastern bettong | Bettongia gaimardi
+- Nullarbor Dwarf Bettong
+- Broad-faced Potoroo
+- Northern Brushtail Possum — Trichosurus arnhemensis
+- Northern Common Cuscus — Phalanger orientalis
+- Southern Common Cuscus — Phalanger mimicus
+- Ground Cuscus — Phalanger gymnotis
+- Silky Cuscus
+- Mountain Cuscus
+- Black-spotted Cuscus
+- Sulawesi Dwarf Cuscus
+- Herbert River Ringtail Possum
+- Daintree River Ringtail Possum
+- Coppery Ringtail Possum
+- Plush-coated Ringtail Possum
+- Moss-forest Ringtail Possum
+- Krefft's Glider — Petaurus notatus
+- Savanna Glider — Petaurus ariel
+- Northern Glider — Petaurus abidi
+- Feather-tailed Possum — Distoechurus
+- Western Pygmy Possum
+- Little Pygmy Possum
+- Long-tailed Pygmy Possum
+- New Guinea Quoll — New Guinean quoll | Dasyurus albopunctatus
+- Bronze Quoll — Dasyurus spartacus
+- Crest-tailed Mulgara — Ampurta | Dasycercus cristicauda
+- Brush-tailed Mulgara — Dasycercus blythi
+- Kaluta — Little red kaluta | Dasykaluta
+- Agile Antechinus
+- Swamp Antechinus
+- Silver-headed Antechinus
+- Black-tailed Antechinus
+- Fawn Antechinus
+- Buff-footed Antechinus
+- Subtropical Antechinus
+- Atherton Antechinus
+- Cinnamon Antechinus
+- False Antechinus — Pseudantechinus
+- Fat-tailed False Antechinus
+- Northern Brush-tailed Phascogale
+- Long-tailed Planigale
+- Common Planigale
+- Narrow-nosed Planigale
+- Paucident Planigale
+- Pilbara Ningaui
+- Southern Ningaui
+- Common Dunnart
+- Stripe-faced Dunnart
+- White-footed Dunnart
+- Sandhill Dunnart
+- Little Long-tailed Dunnart
+- Hairy-footed Dunnart
+- Grey-bellied Dunnart
+- Red-cheeked Dunnart
+- Long-tailed Dunnart
+- Ooldea Dunnart
+- Chestnut Dunnart
+- Gilbert's Dunnart
+- Carpentarian Dunnart
+- Slender-tailed Dunnart
+- Speckled Dasyure — Neophascogale
+- Three-striped Dasyure — Myoictis
+- Short-furred Dasyure — Murexia
+- Broad-striped Dasyure
+- Desert Bandicoot
+- Spiny Bandicoot — Echymipera
+- Mouse Bandicoot — Microperoryctes
+- Striped Bandicoot
+- Giant Bandicoot
+- Raffray's Bandicoot
+- Rufous Spiny Bandicoot
+- Seram Bandicoot
+- Northern Marsupial Mole — Kakarratul | Notoryctes caurinus
+- Big-eared Opossum — Didelphis aurita
+- Andean White-eared Opossum
+- Guianan White-eared Opossum
+- Gray Four-eyed Opossum — Grey four-eyed opossum | Philander opossum
+- Brown Four-eyed Opossum — Metachirus
+- Lutrine Opossum — Little water opossum | Thick-tailed opossum | Lutreolina
+- Bare-tailed Woolly Opossum
+- Black-shouldered Opossum — Caluromysiops
+- Bushy-tailed Opossum — Glironia
+- Mexican Mouse Opossum
+- Robinson's Mouse Opossum
+- Woolly Mouse Opossum
+- Slender Opossum — Marmosops
+- Fat-tailed Opossum — Fat-tailed mouse opossum | Thylamys
+- Elegant Fat-tailed Opossum
+- Gracile Opossum — Gracilinanus
+- Patagonian Opossum — Lestodelphys
+- Long-nosed Shrew Opossum — Chilean shrew opossum | Rhyncholestes
+- Incan Shrew Opossum — Peruvian shrew opossum | Lestoros
+- Wakaleo
+- Priscileo
+- Microleo
+- Nimbacinus
+- Litokoala
+- Ramsayia
+- Euowenia
+- Euryzygoma
+- Hulitherium
+- Maokopia
+- Neohelos
+- Silvabestius
+- Borungaboodie
+- Bohra
+- Balbaroo
+- Nambaroo
+- Ganguroo
+- Djarthia
+- Argyrolagus
+- Pig-footed Bandicoot — Chaeropus
+- Monito del Monte — Dromiciops | Colocolo opossum
+- Rusty-spotted Cat — Prionailurus rubiginosus
+- Flat-headed Cat — Prionailurus planiceps
+- Asian Golden Cat — Temminck's Cat | Golden cat | Catopuma temminckii | Fire cat
+- African Golden Cat — Caracal aurata | Profelis aurata
+- Marbled Cat — Pardofelis marmorata
+- Geoffroy's Cat — Leopardus geoffroyi
+- Oncilla — Northern Tiger Cat | Tigrina | Little Spotted Cat | Leopardus tigrinus
+- Pampas Cat — Colocolo | Leopardus colocola
+- Bay Cat — Bornean Bay Cat | Borneo Bay Cat | Catopuma badia | Bornean red cat | Bornean cat
+- Sunda Clouded Leopard — Bornean Clouded Leopard | Neofelis diardi | Diard's cat
+- Homotherium — Scimitar cat | Scimitar-toothed cat | Homotherium serum | Homotherium latidens
+- Caspian Tiger — Hyrcanian tiger | Turanian tiger | Persian tiger | Panthera tigris virgata
+- Barbary Lion — Atlas Lion | North African lion | Nubian lion | Egyptian lion
+- Javan Tiger
+- Bali Tiger — Balinese tiger
+- Malayan Tiger
+- Arabian Leopard
+- Persian Leopard — Caucasian leopard | Anatolian leopard | Iranian leopard
+- African Wildcat — Felis lybica | Near Eastern wildcat
+- European Wildcat
+- South China Tiger — Amoy tiger | Chinese tiger | Panthera tigris amoyensis
+- Indochinese Tiger — Corbett's tiger | Panthera tigris corbetti
+- Florida Panther — Puma concolor coryi
+- Asiatic Cheetah — Iranian Cheetah | Indian cheetah | Persian cheetah
+- Dinofelis
+- Javan Leopard
+- Sri Lankan Leopard — Ceylon leopard
+- Saharan Cheetah — Northwest African cheetah | Acinonyx jubatus hecki
+- Masai Lion — Maasai lion | East African lion
+- Tsavo Lion
+- Eastern Cougar — Eastern puma | Eastern mountain lion | Eastern panther
+- Chinese Mountain Cat — Felis bieti | Chinese desert cat
+- Sunda Leopard Cat — Prionailurus javanensis
+- Southern Tiger Cat — Leopardus guttulus | Southern oncilla
+- Miracinonyx — American Cheetah
+- Cape Lion
+- Iriomote Cat — Iriomote wildcat
+- Tsushima Leopard Cat — Tsushima cat
+- Asiatic Wildcat — Asian wildcat | Indian desert cat | Steppe wildcat | Steppe cat
+- Xenosmilus
+- Megantereon
+- Machairodus
+- European Jaguar — Panthera gombaszoegensis
+- Proailurus
+- Pseudaelurus
+- Amphimachairodus
+- Ngandong Tiger — Panthera tigris soloensis
+- Panthera blytheae
+- Issoire Lynx — Lynx issiodorensis
+- Northeast African Cheetah — Sudan cheetah | Acinonyx jubatus soemmeringii
+- Southeast African Cheetah — South African cheetah
+- Giant Cheetah — Acinonyx pardinensis
+- Transvaal Lion — Southeast African lion | Kruger lion
+- Katanga Lion — Southwest African lion | Angolan lion | Kalahari lion
+- West African Lion — Senegal lion
+- Ethiopian Lion — Addis Ababa lion | Abyssinian lion
+- Congo Lion — Northeast Congo lion | Central African lion
+- Mosbach Lion — Panthera fossilis
+- Indochinese Leopard — Panthera pardus delacouri
+- North Chinese Leopard — North China leopard | Panthera pardus japonensis
+- Zanzibar Leopard
+- Pantanal Cat — Leopardus braccatus
+- Caucasian Wildcat
+- Southern African Wildcat — Felis lybica cafra
+- Corsican Cat-fox — Ghjattu-volpe | Cat-fox | Corsican wildcat
+- Amur Leopard Cat
+- Martelli's Cat — Felis lunensis
+- Owen's Panther — Puma pardoides
+- Longdan Tiger — Panthera zdanskyi
+- Trinil Tiger — Panthera tigris trinilensis
+- Metailurus
+- Paramachairodus
+- Promegantereon
+- Nimravides
+- Lokotunjailurus
+- Adelphailurus
+- Rhizosmilodon
+- Yoshi
+- Styriofelis
+- Miopanthera
+- Andean Mountain Cat — Andean Cat | Leopardus jacobita
+- Kodkod — Guiña | Guigna | Leopardus guigna
+- Hominin — Hominini
+- Hominoid — Hominoidea
+- Anthropoid — Anthropoidea
+- Leaf Monkey
+- Lutung — Trachypithecus
+- Surili — Presbytis
+- Crested Gibbon — Nomascus
+- Dwarf Lemur — Cheirogaleus
+- Sportive Lemur — Weasel lemur | Lepilemur
+- Woolly Lemur — Avahi
+- Bearded Saki — Chiropotes
+- Giant Lemur — Subfossil lemur
+- Strepsirrhine — Strepsirhine | Strepsirrhini | Wet-nosed primate
+- Haplorhine — Haplorrhine | Haplorhini | Dry-nosed primate
+- Catarrhine — Catarrhini
+- Kipunji — Highland mangabey | Rungwecebus | Rungwecebus kipunji
+- Sooty Mangabey
+- Grey-cheeked Mangabey — Gray-cheeked Mangabey
+- Collared Mangabey — Red-capped mangabey | White-collared mangabey
+- Kinda Baboon — Kinda
+- Grivet — Grivet monkey
+- Samango Monkey — Samango
+- Sykes' Monkey — Sykes's monkey | White-throated guenon
+- Red-tailed Monkey — Red-tailed guenon | Black-cheeked white-nosed monkey | Schmidt's guenon
+- L'Hoest's Monkey — L'Hoest monkey | Mountain monkey
+- Owl-faced Monkey — Hamlyn's monkey
+- Moustached Guenon — Moustached monkey | Mustached Guenon | Mustached monkey
+- Allen's Swamp Monkey — Allen's monkey | Swamp monkey
+- Talapoin — Talapoin monkey | Angolan talapoin | Gabon talapoin
+- Roloway Monkey — Roloway | Roloway guenon
+- Campbell's Mona Monkey — Campbell's monkey | Campbell's guenon
+- Putty-nosed Monkey — Greater spot-nosed monkey | Putty-nosed guenon
+- Lesser Spot-nosed Monkey — Lesser spot-nosed guenon
+- Lesula — Lesula monkey | Cercopithecus lomamiensis
+- Toque Macaque — Toque monkey
+- Tibetan Macaque
+- Formosan Rock Macaque — Taiwanese macaque | Formosan macaque | Taiwan macaque
+- King Colobus — Western black-and-white colobus | Colobus polykomos
+- Mantled Guereza — Guereza | Mantled colobus | Abyssinian black-and-white colobus | Eastern black-and-white colobus | Colobus guereza
+- Angolan Colobus — Angola colobus | Angolan black-and-white colobus | Colobus angolensis
+- Zanzibar Red Colobus — Kirk's red colobus | Kirk's colobus
+- Olive Colobus — Van Beneden's colobus | Procolobus | Procolobus verus
+- Black Colobus — Colobus satanas
+- Nilgiri Langur — Nilgiri black langur
+- Purple-faced Langur — Purple-faced leaf monkey
+- Capped Langur — Capped leaf monkey
+- Dusky Langur — Spectacled langur | Dusky leaf monkey | Spectacled leaf monkey
+- François' Langur — François's langur | François' leaf monkey
+- Silvery Lutung — Silvered leaf monkey | Silvery langur | Silvery leaf monkey
+- Javan Lutung — Javan langur | Ebony lutung | Ebony langur
+- Cat Ba Langur — Golden-headed langur
+- Black Snub-nosed Monkey — Yunnan snub-nosed monkey | Black-and-white snub-nosed monkey
+- Tonkin Snub-nosed Monkey
+- Myanmar Snub-nosed Monkey — Burmese snub-nosed monkey | Sneezing monkey
+- Agile Gibbon — Black-handed gibbon | Dark-handed gibbon
+- Müller's Gibbon — Mueller's gibbon | Bornean gibbon | Grey gibbon | Müller's Bornean gibbon | Gray gibbon
+- Silvery Gibbon — Javan gibbon | Moloch gibbon
+- Pileated Gibbon — Capped gibbon | Crowned gibbon
+- Western Hoolock Gibbon — Western hoolock
+- Eastern Hoolock Gibbon — Eastern hoolock
+- Black Crested Gibbon — Western black crested gibbon | Concolor gibbon
+- Hainan Gibbon — Hainan black crested gibbon | Hainan crested gibbon
+- Northern White-cheeked Gibbon — White-cheeked gibbon
+- Yellow-cheeked Gibbon — Golden-cheeked gibbon | Red-cheeked gibbon | Southern yellow-cheeked gibbon
+- Tapanuli Orangutan — Pongo tapanuliensis
+- Black-tufted Marmoset — Black-pencilled marmoset | Black-tufted-ear marmoset
+- Goeldi's Marmoset — Goeldi's monkey | Callimico
+- Black Lion Tamarin — Golden-rumped lion tamarin
+- Golden-headed Lion Tamarin
+- Saddle-back Tamarin — Brown-mantled tamarin
+- Pied Tamarin — Bare-faced tamarin | Brazilian bare-faced tamarin
+- White-fronted Capuchin
+- Common Squirrel Monkey
+- Central American Squirrel Monkey — Red-backed squirrel monkey
+- Dusky Titi — Red-bellied titi
+- Coppery Titi — Red titi
+- Monk Saki
+- Black-headed Uakari
+- Brown Howler
+- Guatemalan Black Howler — Yucatán black howler | Mexican black howler
+- Black-headed Spider Monkey
+- Brown Spider Monkey — Variegated spider monkey
+- Red-faced Spider Monkey — Guiana spider monkey | Red-faced black spider monkey
+- Common Woolly Monkey — Brown woolly monkey | Humboldt's woolly monkey
+- Yellow-tailed Woolly Monkey — Peruvian yellow-tailed woolly monkey
+- Diademed Sifaka — Diademed simpona
+- Silky Sifaka — Simpona
+- Grey Mouse Lemur — Lesser mouse lemur | Gray Mouse Lemur
+- Madame Berthe's Mouse Lemur — Berthe's mouse lemur | Madame Berthe mouse lemur | Microcebus berthae
+- Giant Mouse Lemur — Coquerel's giant mouse lemur | Coquerel's dwarf lemur
+- Fat-tailed Dwarf Lemur — Fat-tailed lemur
+- Greater Bamboo Lemur — Broad-nosed bamboo lemur | Broad-nosed gentle lemur
+- Common Brown Lemur
+- Red-fronted Lemur — Red-fronted brown lemur | Rufous brown lemur
+- Red-bellied Lemur
+- Blue-eyed Black Lemur — Sclater's lemur | Blue-eyed lemur
+- Megaladapis — Koala lemur
+- Sunda Slow Loris — Greater slow loris
+- Bengal Slow Loris
+- Pygmy Slow Loris — Pygmy loris | Lesser slow loris | Xanthonycticebus | Xanthonycticebus pygmaeus
+- Red Slender Loris
+- Northern Lesser Galago — Senegal bushbaby | Senegal galago | Lesser galago | Lesser bushbaby
+- Southern Lesser Galago — Moholi bushbaby | Moholi galago | South African galago
+- Greater Galago — Thick-tailed bushbaby | Thick-tailed galago | Greater bushbaby | Brown greater galago
+- Western Tarsier — Horsfield's tarsier | Bornean tarsier
+- Homo naledi — Naledi
+- Homo heidelbergensis — Heidelberg man | Heidelbergensis
+- Homo ergaster — Ergaster | Working man
+- Homo antecessor — Antecessor
+- Australopithecus afarensis — Afarensis
+- Australopithecus africanus — Africanus
+- Paranthropus — Robust australopithecine
+- Paranthropus boisei — Nutcracker man | Zinjanthropus | Zinj | Australopithecus boisei | Boisei
+- Ardipithecus
+- Sahelanthropus — Sahelanthropus tchadensis
+- Proconsul
+- Dryopithecus
+- Darwinius — Darwinius masillae
+- Colobine — Colobinae
+- Agile Mangabey
+- Golden-bellied Mangabey
+- Black Crested Mangabey — Black mangabey
+- Tana River Mangabey
+- Sanje Mangabey
+- White-naped Mangabey
+- Malbrouck — Malbrouck monkey
+- Tantalus Monkey — Tantalus
+- Bale Mountains Vervet — Bale vervet
+- Lowe's Mona Monkey — Lowe's monkey
+- Wolf's Mona Monkey — Wolf's monkey | Wolf's guenon
+- Dent's Mona Monkey — Dent's monkey
+- Crested Mona Monkey — Crowned guenon | Crowned monkey
+- Preuss's Monkey — Preuss's guenon
+- Sun-tailed Monkey
+- Silver Monkey
+- Red-eared Guenon — Red-eared monkey
+- Sclater's Guenon — Sclater's monkey
+- Dryas Monkey — Salonga monkey
+- Assam Macaque
+- Arunachal Macaque
+- White-cheeked Macaque
+- Moor Macaque
+- Booted Macaque
+- Tonkean Macaque
+- Heck's Macaque
+- Gorontalo Macaque
+- Siberut Macaque
+- Pagai Island Macaque — Pagai macaque | Mentawai macaque
+- Northern Pig-tailed Macaque — Northern pigtail macaque
+- Ursine Colobus — White-thighed colobus | Colobus vellerosus
+- Western Red Colobus
+- Tana River Red Colobus
+- Udzungwa Red Colobus — Iringa red colobus
+- Miss Waldron's Red Colobus
+- Phayre's Langur — Phayre's leaf monkey
+- White-headed Langur
+- Delacour's Langur
+- Hatinh Langur
+- Popa Langur
+- Shortridge's Langur
+- Banded Langur — Banded surili | Banded leaf monkey
+- Black-shanked Douc — Black-shanked douc langur
+- Grey-shanked Douc — Grey-shanked douc langur | Gray-shanked Douc | Gray-shanked douc langur
+- Grey Snub-nosed Monkey — Guizhou snub-nosed monkey | Gray Snub-nosed Monkey
+- Pig-tailed Langur — Simakobu | Pig-tailed snub-nosed monkey
+- Bornean White-bearded Gibbon — White-bearded gibbon
+- Abbott's Grey Gibbon — Abbott's Gray Gibbon
+- Northern Grey Gibbon — Northern Gray Gibbon
+- Kloss's Gibbon — Kloss gibbon | Mentawai gibbon | Bilou
+- Cao-vit Gibbon — Eastern black crested gibbon | Eastern black gibbon
+- Southern White-cheeked Gibbon
+- Northern Buffed-cheeked Gibbon — Northern yellow-cheeked gibbon
+- Junzi — Junzi imperialis
+- Western Chimpanzee
+- Central Chimpanzee — Tschego
+- Eastern Chimpanzee
+- Nigeria-Cameroon Chimpanzee — Nigerian chimpanzee
+- Buffy-tufted Marmoset
+- Geoffroy's Marmoset — White-headed marmoset | White-faced marmoset
+- Buffy-headed Marmoset
+- Silvery Marmoset
+- Black-tailed Marmoset
+- Santarem Marmoset
+- Maués Marmoset
+- Rondon's Marmoset
+- Superagui Lion Tamarin — Black-faced lion tamarin
+- Red-handed Tamarin — Golden-handed tamarin | Midas tamarin
+- Black-mantled Tamarin
+- Moustached Tamarin — Mustached Tamarin
+- Geoffroy's Tamarin — Rufous-naped tamarin
+- White-footed Tamarin
+- Mottle-faced Tamarin
+- White-lipped Tamarin
+- Panamanian White-faced Capuchin — Panamanian capuchin
+- Colombian White-faced Capuchin — Colombian capuchin
+- Black-striped Capuchin — Bearded capuchin
+- Black Capuchin
+- Golden-bellied Capuchin — Yellow-breasted capuchin
+- Blond Capuchin — Blonde capuchin
+- Weeper Capuchin — Wedge-capped capuchin
+- Ka'apor Capuchin
+- Large-headed Capuchin
+- Robust Capuchin — Sapajus
+- Gracile Capuchin — Cebus
+- Black-capped Squirrel Monkey — Bolivian squirrel monkey
+- Black Squirrel Monkey
+- Three-striped Night Monkey — Three-striped owl monkey
+- Azara's Night Monkey — Azara's owl monkey
+- Grey-bellied Night Monkey — Grey-bellied owl monkey | Gray-bellied Night Monkey | Gray-bellied owl monkey
+- Panamanian Night Monkey — Panamanian owl monkey
+- Black-fronted Titi
+- Collared Titi — Widow monkey
+- Masked Titi
+- Madidi Titi — GoldenPalace.com monkey | Golden Palace monkey | Golden Palace titi
+- Prince Bernhard's Titi
+- Coimbra-Filho's Titi
+- White-eared Titi
+- Black-handed Titi
+- Equatorial Saki
+- Buffy Saki — White-footed saki
+- Black Bearded Saki
+- Red-backed Bearded Saki
+- Brown-backed Bearded Saki
+- White-nosed Saki — White-nosed bearded saki
+- Uta Hick's Bearded Saki
+- Neblina Uakari
+- Aracá Uakari
+- Red-handed Howler
+- Bolivian Red Howler
+- Guyanan Red Howler
+- Purus Red Howler
+- Amazon Black Howler
+- Spix's Red-handed Howler
+- Coiba Island Howler
+- Maranhão Red-handed Howler
+- Juruá Red Howler
+- Alouatta iroi
+- Alouatta matogrossensis
+- White-bellied Spider Monkey — White-fronted spider monkey
+- Peruvian Spider Monkey — Black-faced black spider monkey
+- White-cheeked Spider Monkey
+- Grey Woolly Monkey — Gray Woolly Monkey
+- Silvery Woolly Monkey
+- Colombian Woolly Monkey
+- Northern Muriqui
+- Southern Muriqui
+- Golden-crowned Sifaka — Tattersall's sifaka
+- Decken's Sifaka
+- Crowned Sifaka
+- Perrier's Sifaka
+- Milne-Edwards's Sifaka — Milne-Edwards' sifaka
+- Brown Mouse Lemur — Rufous mouse lemur | Red mouse lemur
+- Goodman's Mouse Lemur
+- Pygmy Mouse Lemur — Peters' mouse lemur
+- Golden-brown Mouse Lemur
+- Greater Dwarf Lemur
+- Hairy-eared Dwarf Lemur
+- Grey Bamboo Lemur — Eastern lesser bamboo lemur | Lesser bamboo lemur | Grey gentle lemur | Gray Bamboo Lemur | Gray gentle lemur
+- Alaotran Gentle Lemur — Lac Alaotra bamboo lemur | Alaotra gentle lemur | Bandro
+- White-headed Lemur — White-headed brown lemur
+- Collared Brown Lemur — Collared lemur | Red-collared brown lemur | Red-collared lemur
+- Sanford's Brown Lemur — Sanford's lemur
+- Eastern Woolly Lemur
+- Western Woolly Lemur
+- Fork-marked Lemur — Fork-crowned lemur | Phaner
+- Archaeoindris
+- Palaeopropithecus
+- Sloth Lemur
+- Archaeolemur — Monkey lemur
+- Hadropithecus
+- Giant Aye-aye — Daubentonia robusta
+- Mesopropithecus
+- Babakotia
+- Pachylemur
+- Javan Slow Loris
+- Bornean Slow Loris
+- Philippine Slow Loris
+- Kayan River Slow Loris — Kayan slow loris
+- Bangka Slow Loris
+- Grey Slender Loris — Gray Slender Loris
+- Angwantibo — Golden potto | Calabar angwantibo
+- Northern Greater Galago — Garnett's greater galago | Small-eared greater galago
+- Silvery Greater Galago
+- Demidoff's Galago — Prince Demidoff's bushbaby | Demidoff's dwarf galago | Dwarf galago
+- Thomas's Dwarf Galago — Thomas's galago
+- Rondo Dwarf Galago — Rondo galago | Rondo bushbaby
+- Zanzibar Galago — Zanzibar bushbaby
+- Allen's Galago — Allen's squirrel galago | Allen's bushbaby
+- Needle-clawed Galago — Needle-clawed bushbaby
+- Somali Galago — Somali bushbaby
+- Kenya Coast Galago
+- Mountain Dwarf Galago
+- Dian's Tarsier
+- Pygmy Tarsier — Mountain tarsier
+- Lariang Tarsier
+- Siau Island Tarsier — Siau tarsier
+- Sangihe Tarsier
+- Wallace's Tarsier
+- Jatna's Tarsier — Supriatna's tarsier
+- Peleng Tarsier
+- Niemitz's Tarsier
+- Gursky's Spectral Tarsier — Gursky's tarsier
+- Homo rudolfensis — Rudolfensis
+- Homo rhodesiensis — Rhodesian man | Kabwe man | Broken Hill man | Rhodesiensis
+- Homo luzonensis — Luzonensis | Callao man
+- Homo longi — Dragon man | Harbin man | Longi
+- Homo juluensis — Juluensis | Juluren
+- Homo georgicus — Dmanisi man | Georgicus
+- Homo bodoensis — Bodoensis
+- Australopithecus sediba — Sediba
+- Australopithecus anamensis — Anamensis
+- Australopithecus garhi — Garhi
+- Australopithecus bahrelghazali
+- Australopithecus deyiremeda
+- Paranthropus robustus — Australopithecus robustus | Robustus
+- Paranthropus aethiopicus — Aethiopicus
+- Ardipithecus ramidus — Ramidus
+- Ardipithecus kadabba — Kadabba
+- Orrorin — Orrorin tugenensis | Millennium man
+- Kenyanthropus — Kenyanthropus platyops
+- Sivapithecus — Ramapithecus
+- Ekembo
+- Oreopithecus
+- Ouranopithecus
+- Pierolapithecus
+- Danuvius — Danuvius guggenmosi
+- Graecopithecus
+- Lufengpithecus
+- Khoratpithecus
+- Morotopithecus
+- Kenyapithecus
+- Nakalipithecus
+- Chororapithecus
+- Samburupithecus
+- Aegyptopithecus
+- Apidium
+- Parapithecus
+- Catopithecus
+- Notharctus
+- Adapis
+- Eosimias
+- Archicebus
+- Teilhardina
+- Smilodectes
+- Necrolemur
+- Plesiadapis
+- Purgatorius
+- Mesopithecus
+- Victoriapithecus
+- Dinopithecus
+- Paradolichopithecus
+- Libypithecus
+- Theropithecus oswaldi — Giant gelada
+- Xenothrix — Jamaican monkey
+- Protopithecus
+- Caipora
+- Antillothrix
+- Paralouatta — Cuban monkey
+- Homunculus
+- Branisella
+- Perupithecus
+- Ucayalipithecus
+- Homo soloensis — Solo man | Ngandong man | Homo erectus soloensis
+- Anoiapithecus
+- Amphipithecus
+- Rudapithecus
+- Afropithecus
+- Griphopithecus
+- Proteopithecus
+- Propliopithecus
+- Gorgopithecus
+- Turkanapithecus
+- Cercopithecoides
+- Rhinocolobus
+- Microcolobus
+- Meganthropus — Meganthropus palaeojavanicus
+- Pliopithecus
+- Ankarapithecus
+- Dendropithecus
+- Micropithecus
+- Limnopithecus
+- Laccopithecus
+- Oligopithecus
+- Buronius — Buronius manfredschmidi
+- Paranthropus capensis
+- Northern Pygmy Slow Loris — Northern pygmy loris | Xanthonycticebus intermedius
+- Homo sapiens idaltu — Idaltu | Herto man
+- Homo cepranensis — Ceprano man
+- Homo gautengensis
+- Homo mauritanicus — Atlanthropus
+- Australopithecus prometheus
+- False Potto — Pseudopotto
+- Northern Sportive Lemur — Lepilemur septentrionalis
+- Grey-headed Lemur — Gray-headed lemur | White-collared lemur | White-collared brown lemur | Eulemur cinereiceps
+- Saadanius
+- Nyanzapithecus
+- Pliobates
+- Hispanopithecus
+- Kapi
+- Yuanmoupithecus
+- Nacholapithecus
+- Equatorius
+- Epipliopithecus
+- Omomys
+- Tetonius
+- Shoshonius
+- Cantius
+- Carpolestes
+- Ignacius
+- Altiatlasius
+- Ganlea
+- Pondaungia
+- Biretia
+- Afrotarsius
+- Saharagalago
+- Wadilemur
+- Karanisia
+- Godinotia
+- Europolemur
+- Dolichopithecus
+- Procynocephalus
+- Theropithecus brumpti
+- Parapapio
+- Paracolobus
+- Prohylobates
+- Cartelles
+- Insulacebus
+- Stirtonia
+- Neosaimiri
+- Cebupithecia
+- Lagonimico
+- Killikaike
+- Tremacebus
+- Dolichocebus
+- Chilecebus
+- Soriacebus
+- Carlocebus
+- Mohanamico
+- Szalatavus
+- Skywalker Hoolock Gibbon — Skywalker gibbon | Skywalker hoolock | Gaoligong hoolock gibbon | Hoolock tianxing | Tianxing hoolock | Gaoligong gibbon
+- Cleese's Woolly Lemur — Cleese's avahi | Cleese's lemur | John Cleese's lemur | Bemaraha woolly lemur | Avahi cleesei
+- Likweli — Likweli monkey | Likweli colobus | Colobus congoensis
+- Vasuki — Vasuki indicus | Vasuki snake
+- Monocled Cobra — Monocled Cobra snake | Naja kaouthia
+- Forest Cobra — Black and white cobra | Forest Cobra snake
+- Chinese Cobra — Chinese Cobra snake | Naja atra
+- Philippine Cobra — Philippine Cobra snake
+- Mozambique Spitting Cobra — Mozambique Spitting Cobra snake
+- Black-necked Spitting Cobra — Black-necked Spitting Cobra snake | Naja nigricollis
+- Red Spitting Cobra — Red Spitting Cobra snake
+- Rinkhals — Ringhals | Rinkhals snake
+- Eastern Green Mamba — Eastern Green Mamba snake | Dendroaspis angusticeps
+- Western Green Mamba — Western Green Mamba snake
+- Jameson's Mamba — Jameson's Mamba snake
+- Malayan Krait — Blue krait | Malayan Krait snake
+- Many-banded Krait — Chinese krait | Many-banded Krait snake
+- Desert Horned Viper — Saharan horned viper | Desert Horned Viper snake
+- Nose-horned Viper — Long-nosed viper | Nose-horned Viper snake | Vipera ammodytes
+- Asp Viper — Aspic viper | Asp Viper snake | Vipera aspis
+- Hairy Bush Viper — Hairy Bush Viper snake
+- Berg Adder — Berg Adder snake
+- Horned Adder — Horned Adder snake
+- Night Adder — Night Adder snake | Causus
+- Mole Viper — Burrowing asp | Stiletto snake | Mole Viper snake | Atractaspis
+- Pygmy Rattlesnake — Pigmy rattlesnake | Pygmy Rattler | Ground rattler | Sistrurus miliarius
+- Massasauga — Massasauga snake | Swamp rattler | Sistrurus catenatus
+- Cantil — Cantil snake
+- Lancehead — Lancehead snake | Bothrops
+- Golden Lancehead — Golden Lancehead snake | Bothrops insularis
+- Jararaca — Jararaca snake
+- Palm Viper — Palm pit viper | Palm Viper snake
+- Mamushi — Mamushi snake
+- Malayan Pit Viper — Malayan Pit Viper snake | Calloselasma | Calloselasma rhodostoma
+- Temple Viper — Wagler's pit viper | Temple Viper snake
+- Bamboo Viper — Bamboo pit viper | White-lipped pit viper | Bamboo Viper snake
+- Green Pit Viper — Green Pit Viper snake | Trimeresurus
+- Western Brown Snake — Gwardar | Western brown
+- Dugite — Dugite snake
+- Bandy-bandy — Bandy-bandy snake
+- Diamond Python — Diamond Python snake
+- Children's Python — Children's Python snake
+- Woma — Woma python | Woma snake
+- Black-headed Python — Black-headed Python snake
+- Olive Python — Olive Python snake
+- Scrub Python — Amethystine python | Scrub Python snake
+- Water Python — Water Python snake
+- African Rock Python — African Rock Python snake | Python sebae
+- Indian Python — Indian rock python | Indian Python snake | Ajgar | Python molurus
+- Blood Python — Short-tailed python | Blood Python snake
+- Rosy Boa — Rosy Boa snake | Lichanura
+- Rubber Boa — Rubber Boa snake | Charina
+- Kenyan Sand Boa — Kenyan Sand Boa snake
+- Indian Sand Boa — Red sand boa | Indian Sand Boa snake | Two-headed snake | Double-headed snake | Eryx johnii
+- Dumeril's Boa — Dumeril's Boa snake
+- Amazon Tree Boa — Amazon Tree Boa snake
+- Tree Boa — Tree Boa snake
+- Eastern Kingsnake — Common kingsnake | Chain kingsnake | Chain snake | Lampropeltis getula
+- Scarlet Kingsnake
+- Texas Rat Snake
+- Yellow Rat Snake
+- Indian Rat Snake — Dhaman | Oriental rat snake
+- Northern Water Snake
+- Banded Water Snake — Southern water snake
+- Checkered Keelback — Chequered keelback | Asiatic water snake | Checkered Keelback snake
+- Montpellier Snake
+- Western Hognose — Western Hognose snake
+- Eastern Hognose — Eastern Hognose snake
+- Rough Green Snake
+- Smooth Green Snake
+- Mud Snake — Hoop snake | Stinging snake | Eastern mud snake | Western mud snake | Farancia | Farancia abacura
+- Queen Snake
+- Cat Snake — European cat snake | Telescopus fallax | Boiga
+- Green Tree Snake — Common tree snake
+- Paradise Tree Snake — Paradise flying snake
+- Twig Snake — Bird snake
+- Leaf-nosed Snake
+- House Snake — Brown house snake
+- Mole Snake
+- Wolf Snake
+- Kukri Snake
+- Mussurana — Mussurana snake | Clelia
+- File Snake — Wart snake | Elephant trunk snake | Acrochordus
+- Sunbeam Snake — Xenopeltis
+- Pipe Snake — Cylindrophis
+- Thread Snake — Slender blind snake | Leptotyphlops
+- Flowerpot Snake — Brahminy blind snake | Indotyphlops braminus | Ramphotyphlops braminus
+- Beaked Sea Snake — Hook-nosed sea snake
+- Olive Sea Snake
+- Belcher's Sea Snake — Faint-banded sea snake
+- Texas Coral Snake
+- Arizona Coral Snake — Sonoran coral snake | Western coral snake | Micruroides euryxanthus
+- Blue Coral Snake — Blue Malaysian coral snake
+- Elapid — Elapidae | Elapid snake
+- Colubrid — Colubridae | Colubrid snake
+- Western Rattlesnake — Northern Pacific rattlesnake | Western Rattler
+- Eastern Rat Snake — Pantherophis alleghaniensis | Everglades rat snake
+- Western Rat Snake — Pantherophis obsoletus
+- Earth Snake — Smooth earth snake | Rough earth snake
+- Golden Tree Snake — Ornate flying snake | Golden flying snake | Chrysopelea ornata
+- Fox Snake — Eastern fox snake | Western fox snake | Pantherophis vulpinus | Pantherophis gloydi
+- Australian Copperhead — Lowland copperhead | Highland copperhead | Pygmy copperhead | Austrelaps | Australian Copperhead snake
+- Central American Boa — Boa imperator | Central American Boa snake
+- Honduran Milk Snake — Lampropeltis hondurensis
+- Caspian Cobra — Oxus cobra | Caspian Cobra snake
+- Snouted Cobra — Snouted Cobra snake
+- Equatorial Spitting Cobra — Equatorial Spitting Cobra snake
+- Water Cobra — Water Cobra snake
+- Shield-nosed Cobra — Shield-nosed Cobra snake
+- Samar Cobra — Samar Cobra snake
+- Andaman Cobra — Andaman Cobra snake
+- Northern King Cobra — Northern King Cobra snake
+- Sunda King Cobra — Sunda King Cobra snake | Ophiophagus bungarus
+- Western Ghats King Cobra — Kaalinga | Western Ghats King Cobra snake | Ophiophagus kaalinga
+- Luzon King Cobra — Luzon King Cobra snake | Ophiophagus salvatoris
+- Central Ranges Taipan — Central Ranges Taipan snake
+- Meadow Viper — Orsini's viper | Meadow Viper snake
+- Lataste's Viper — Lataste's Viper snake
+- Seoane's Viper — Seoane's Viper snake
+- Ottoman Viper — Ottoman Viper snake
+- Levant Viper — Blunt-nosed viper | Levant Viper snake
+- Milos Viper — Milos Viper snake
+- Caucasian Viper — Caucasian Viper snake
+- Many-horned Adder — Many-horned Adder snake
+- Peringuey's Adder — Sidewinding adder | Peringuey's Adder snake
+- Persian Horned Viper — Persian Horned Viper snake
+- Fea's Viper — Fea's Viper snake
+- Hump-nosed Viper — Hump-nosed pit viper | Hump-nosed Viper snake
+- Tiger Rattlesnake — Tiger Rattler
+- Speckled Rattlesnake — Speckled Rattler
+- Black-tailed Rattlesnake — Black-tailed Rattler
+- Rock Rattlesnake — Rock Rattler | Banded rock rattlesnake | Crotalus lepidus
+- Red Diamond Rattlesnake — Red Diamond Rattler
+- Tropical Rattlesnake — South American rattlesnake | Cascabel | Tropical Rattler
+- Ridge-nosed Rattlesnake — Ridge-nosed Rattler
+- Aruba Island Rattlesnake — Aruba Island Rattler | Aruba rattlesnake | Crotalus unicolor
+- Santa Catalina Rattlesnake — Rattleless rattlesnake | Santa Catalina Rattler
+- Great Basin Rattlesnake — Great Basin Rattler
+- Jararacussu — Jararacussu snake
+- Urutu — Urutu snake
+- Hognosed Pit Viper — Hognosed Pit Viper snake
+- Jumping Viper — Jumping pit viper | Jumping Viper snake
+- Mangrove Pit Viper — Mangrove Pit Viper snake
+- Malabar Pit Viper — Malabar Pit Viper snake
+- Hundred-pace Viper — Hundred pacer | Sharp-nosed viper | Hundred-pace Viper snake | Chinese moccasin | Deinagkistrodon acutus
+- Himalayan Pit Viper — Himalayan Pit Viper snake
+- Rough-scaled Snake — Clarence River snake | Tropidechis carinatus
+- Small-eyed Snake — Eastern small-eyed snake | Cryptophis nigrescens
+- Yellow-faced Whip Snake
+- Broad-headed Snake
+- Stephens's Banded Snake
+- Collett's Snake
+- Curl Snake
+- Blue-bellied Black Snake — Spotted black snake
+- Spotted Python — Spotted Python snake
+- Stimson's Python — Stimson's Python snake
+- Pygmy Python — Anthill python | Pygmy Python snake
+- Angolan Python — Angolan Python snake
+- Bismarck Ringed Python — Bismarck Ringed Python snake
+- White-lipped Python — D'Albertis python | White-lipped Python snake
+- Boelen's Python — Boelen's Python snake
+- Timor Python — Timor Python snake
+- Papuan Python — Papuan Python snake
+- Calabar Python — Calabar burrowing python | Calabar Python snake
+- Madagascar Tree Boa — Madagascar Tree Boa snake
+- Cook's Tree Boa — Cook's Tree Boa snake
+- Pacific Boa — Pacific Boa snake
+- Round Island Boa — Keel-scaled boa | Round Island Boa snake
+- Dark-spotted Anaconda — Dark-spotted Anaconda snake
+- Bolivian Anaconda — Beni anaconda | Bolivian Anaconda snake
+- Northern Green Anaconda — Eunectes akayima | Northern Green Anaconda snake
+- Mexican Black Kingsnake
+- Grey-banded Kingsnake — Gray-banded Kingsnake
+- Speckled Kingsnake
+- Prairie Kingsnake
+- Grey Rat Snake — Gray Rat Snake
+- Japanese Rat Snake — Aodaisho
+- Beauty Rat Snake — Beauty snake
+- Mandarin Rat Snake
+- Leopard Snake
+- Ladder Snake
+- Four-lined Snake
+- Trans-Pecos Rat Snake
+- Diamondback Water Snake
+- Brown Water Snake
+- Red-necked Keelback — Red-necked Keelback snake
+- Tiger Keelback — Yamakagashi | Tiger Keelback snake
+- Western Whip Snake — Green whip snake
+- Balkan Whip Snake
+- Caspian Whip Snake — Large whip snake | Dolichophis caspius
+- Horseshoe Whip Snake
+- Southern Smooth Snake
+- Rainbow Snake
+- Scarlet Snake
+- Lyre Snake
+- Night Snake
+- Red-bellied Snake
+- Ground Snake
+- Black-headed Snake
+- Glossy Snake
+- Long-nosed Snake
+- Patch-nosed Snake
+- Shovel-nosed Snake
+- Hook-nosed Snake
+- Sharp-tailed Snake
+- Crayfish Snake
+- Swamp Snake
+- Bronzeback — Bronzeback snake
+- Parrot Snake
+- Blunt-headed Tree Snake
+- Sand Snake
+- Herald Snake — Red-lipped snake
+- Trinket Snake
+- Slug-eating Snake — Slug eater | Slug snake
+- Snail-eating Snake — Snail eater
+- Shovel-snout — Shovel-snout snake
+- Dog-faced Water Snake
+- Shieldtail — Shield-tailed snake | Shieldtail snake
+- Texas Blind Snake
+- Wood Snake — Dwarf boa
+- Malagasy Giant Hognose — Giant Malagasy hognose | Malagasy Giant Hognose snake
+- Turtle-headed Sea Snake
+- Dubois's Sea Snake
+- Stokes's Sea Snake
+- Elegant Sea Snake
+- Annulated Sea Snake
+- False Coral Snake
+- Viperid — Viperidae | Viperid snake
+- Boid — Boidae | Boid snake
+- Gigantophis — Gigantophis snake
+- Madtsoia — Madtsoia snake
+- Wonambi — Wonambi snake
+- Sanajeh — Sanajeh snake
+- Najash — Najash snake
+- Pachyrhachis — Pachyrhachis snake
+- Eupodophis — Eupodophis snake
+- Haasiophis — Haasiophis snake
+- Tetrapodophis — Tetrapodophis snake
+- Palaeophis — Palaeophis snake
+- Dinilysia — Dinilysia snake
+- Yurlunggur — Yurlunggur snake
+- Slash's Groundsnake — Lielaphis slashi
+- Green Water Snake — Florida green water snake | Mississippi green water snake | Nerodia floridana | Nerodia cyclopion
+- Red-naped Snake — Furina diadema
+- Tiger Rat Snake — Caninana | Spilotes pullatus
+- Lined Snake — Tropidoclonion lineatum
+- Marsh Snake — Black-bellied swamp snake | Hemiaspis signata
+- Pale-headed Snake — Hoplocephalus bitorquatus
+- Black Whip Snake — Demansia vestigiata
+- Slaty-grey Snake — Stegonotus cucullatus | Slaty-gray Snake
+- Oenpelli Python — Nawaran | Simalia oenpelliensis | Morelia oenpelliensis | Oenpelli Python snake
+- Rough-scaled Python — Morelia carinata | Rough-scaled Python snake
+- Macklot's Python — Freckled python | Liasis mackloti | Macklot's Python snake
+- Red-headed Krait — Bungarus flaviceps | Red-headed Krait snake
+- Black Krait — Bungarus niger | Black Krait snake
+- Sind Krait — Bungarus sindanus | Sind Krait snake
+- Striped Keelback — Buff striped keelback | Amphiesma stolatum | Striped Keelback snake
+- Green Keelback — Rhabdophis plumbicolor | Green Keelback snake
+- Red-tailed Racer — Red-tailed green rat snake | Gonyosoma oxycephalum | Red-tailed Racer snake
+- Radiated Rat Snake — Copper-headed trinket snake | Coelognathus radiatus
+- Mangshan Pit Viper — Protobothrops mangshanensis | Mangshan Pit Viper snake
+- Pope's Pit Viper — Trimeresurus popeiorum | Pope's Pit Viper snake
+- Sri Lankan Pit Viper — Trimeresurus trigonocephalus | Craspedocephalus trigonocephalus | Sri Lankan Pit Viper snake
+- Brown-spotted Pit Viper — Protobothrops mucrosquamatus | Brown-spotted Pit Viper snake
+- Zebra Spitting Cobra — Western barred spitting cobra | Naja nigricincta | Zebra Spitting Cobra snake
+- Indochinese Spitting Cobra — Naja siamensis | Indochinese Spitting Cobra snake
+- Javan Spitting Cobra — Naja sputatrix | Javan Spitting Cobra snake
+- Spotted Bush Snake — Philothamnus semivariegatus
+- Skaapsteker — Spotted skaapsteker | Psammophylax rhombeatus | Skaapsteker snake
+- Aurora House Snake — Lamprophis aurora
+- Southern African Python — Natal rock python | Python natalensis | Southern African Python snake
+- Cuban Boa — Chilabothrus angulifer | Cuban Boa snake
+- Puerto Rican Boa — Chilabothrus inornatus | Puerto Rican Boa snake
+- Jamaican Boa — Chilabothrus subflavus | Jamaican Boa snake
+- Madagascar Ground Boa — Acrantophis madagascariensis | Madagascar Ground Boa snake
+- Viper Boa — Candoia aspera | Viper Boa snake
+- Round Island Burrowing Boa — Bolyeria multocarinata | Round Island Burrowing Boa snake
+- Steppe Viper — Vipera renardi | Steppe Viper snake
+- False Smooth Snake — Macroprotodon
+- Dahl's Whip Snake — Platyceps najadum
+- Plains Garter Snake — Thamnophis radix
+- Checkered Garter Snake — Thamnophis marcianus
+- Western Terrestrial Garter Snake — Wandering garter snake | Thamnophis elegans
+- San Francisco Garter Snake — Thamnophis sirtalis tetrataenia
+- Two-striped Garter Snake — Thamnophis hammondii
+- Butler's Garter Snake — Thamnophis butleri
+- Northwestern Garter Snake — Thamnophis ordinoides
+- Plain-bellied Water Snake — Nerodia erythrogaster
+- Salt Marsh Snake — Nerodia clarkii
+- Kirtland's Snake — Clonophis kirtlandii
+- Southern Hognose Snake — Heterodon simus
+- Mexican Hognose Snake — Heterodon kennerlyi
+- Crowned Snake — Tantilla
+- Great Plains Rat Snake — Pantherophis emoryi
+- Baird's Rat Snake — Pantherophis bairdi
+- Mountain Kingsnake — California mountain kingsnake | Arizona mountain kingsnake | Lampropeltis zonata | Lampropeltis pyromelana
+- Desert Kingsnake — Lampropeltis splendida
+- Black Kingsnake — Lampropeltis nigra
+- Pueblan Milk Snake — Lampropeltis campbelli
+- Sinaloan Milk Snake — Lampropeltis sinaloae
+- Nelson's Milk Snake
+- Arizona Black Rattlesnake — Crotalus cerberus | Arizona Black Rattler
+- Panamint Rattlesnake — Crotalus stephensi | Panamint Rattler
+- Twin-spotted Rattlesnake — Crotalus pricei | Twin-spotted Rattler
+- Midget Faded Rattlesnake — Crotalus oreganus concolor | Midget Faded Rattler
+- Mexican West Coast Rattlesnake — Crotalus basiliscus | Mexican West Coast Rattler
+- Lycodon irwini
+- DiCaprio's Himalayan Snake — Anguiculus dicaprioi | DiCaprio's snake
+- Tachymenoides goodallae
+- Tachymenoides harrisonfordi
+- Spider-tailed Horned Viper — Spider-tailed viper | Pseudocerastes urarachnoides | Spider-tailed Horned Viper snake
+- Barbados Threadsnake — Leptotyphlops carlae | Tetracheilostoma carlae
+- Salazar's Pit Viper — Salazar pit viper | Trimeresurus salazar | Salazar's Pit Viper snake
+- Marbled Newt — Triturus marmoratus
+- Japanese Fire-bellied Newt — Japanese newt | Cynops pyrrhogaster
+- Chinese Fire-bellied Newt — Oriental fire-bellied newt | Cynops orientalis
+- Crocodile Newt — Himalayan newt | Tylototriton | Indian newt
+- Emperor Newt — Mandarin newt | Mandarin salamander | Tylototriton shanjing
+- Paddle-tail Newt — Paddle-tailed newt | Paramesotriton
+- Kaiser's Spotted Newt — Emperor spotted newt | Neurergus kaiseri
+- South China Giant Salamander — Andrias sligoi
+- Alpine Salamander — Salamandra atra
+- Siberian Salamander — Salamandrella | Salamandrella keyserlingii
+- Marbled Salamander — Ambystoma opacum
+- Blue-spotted Salamander — Ambystoma laterale
+- Long-toed Salamander — Ambystoma macrodactylum
+- Red Salamander — Pseudotriton ruber
+- Red-backed Salamander — Eastern red-backed salamander | Redback salamander | Plethodon cinereus
+- Slimy Salamander — Plethodon glutinosus
+- Dusky Salamander — Desmognathus
+- Cave Salamander — Eurycea lucifuga
+- Texas Blind Salamander — Eurycea rathbuni | Typhlomolge
+- Ensatina — Ensatina eschscholtzii | Ensatina salamander
+- Pacific Giant Salamander — Coastal giant salamander | California giant salamander | Dicamptodon
+- Ringed Caecilian — Siphonops annulatus | Siphonops
+- Mexican Burrowing Caecilian — Dermophis mexicanus | Dermophis
+- Rubber Eel — Typhlonectes | Typhlonectes natans
+- Moor Frog — Rana arvalis
+- Agile Frog — Rana dalmatina
+- Painted Frog — Discoglossus
+- Parsley Frog — Pelodytes | Pelodytes punctatus
+- Southern Leopard Frog — Lithobates sphenocephalus
+- Pickerel Frog — Lithobates palustris
+- Red-legged Frog — California red-legged frog | Northern red-legged frog | Rana draytonii | Rana aurora
+- Cricket Frog — Northern cricket frog | Acris
+- Fowler's Toad — Anaxyrus fowleri
+- Asian Common Toad — Asian toad | Black-spined toad | Common Indian toad | Duttaphrynus melanostictus | Indian toad
+- Kihansi Spray Toad — Nectophrynoides asperginis
+- Budgett's Frog — Hippo frog | Lepidobatrachus | Lepidobatrachus laevis
+- Asian Horned Frog — Malayan horned frog | Asian horned toad | Long-nosed horned frog | Malayan leaf frog | Megophrys | Megophrys nasuta
+- Rain Frog — Black rain frog | Cape rain frog | Breviceps
+- Malabar Gliding Frog — Malabar flying frog | Rhacophorus malabaricus
+- Turtle Frog — Myobatrachus gouldii
+- Water-holding Frog — Cyclorana | Cyclorana platycephala
+- Banjo Frog — Pobblebonk | Eastern banjo frog | Limnodynastes dumerilii | Northern banjo frog
+- Mossy Frog — Vietnamese mossy frog | Theloderma corticale
+- Bornean Flat-headed Frog — Lungless frog | Barbourula kalimantanensis
+- Reed Frog — Painted reed frog | Hyperolius
+- Narrow-mouthed Frog — Narrowmouth toad | Microhylid | Microhylidae
+- Asian Painted Frog — Banded bullfrog | Chubby frog | Kaloula | Kaloula pulchra
+- Leaf Frog — Monkey frog | Phyllomedusa
+- Waxy Monkey Frog — Phyllomedusa sauvagii
+- Giant Monkey Frog — Giant leaf frog | Kambo | Phyllomedusa bicolor | Kambo frog
+- Amazon Milk Frog — Milk frog | Mission golden-eyed tree frog | Trachycephalus resinifictrix
+- Foam-nest Frog — Grey foam-nest tree frog | Foam-nest tree frog | Chiromantis | Chiromantis xerampelina | Gray foam-nest tree frog
+- Tailed Frog — Coastal tailed frog | Ascaphus
+- Crab-eating Frog — Mangrove frog | Fejervarya cancrivora
+- Paradoxical Frog — Shrinking frog | Pseudis paradoxa
+- Mexican Burrowing Toad — Rhinophrynus dorsalis
+- Dyeing Poison Frog — Dyeing dart frog | Dendrobates tinctorius
+- Green and Black Poison Frog — Green and black dart frog | Dendrobates auratus
+- Phantasmal Poison Frog — Phantasmal dart frog | Epipedobates tricolor
+- Yellow-banded Poison Frog — Bumblebee poison frog | Yellow-headed poison frog | Dendrobates leucomelas | Bumblebee dart frog | Bumblebee poison dart frog
+- Mountain Chicken — Mountain chicken frog | Giant ditch frog | Leptodactylus fallax
+- Marsupial Frog — Gastrotheca
+- Green and Golden Bell Frog — Green and gold bell frog | Litoria aurea | Golden bell frog
+- New Zealand Frog — Leiopelma | Leiopelmatid | Pepeketua
+- Water Frog — Pelophylax | European water frog
+- Brook Salamander — Eurycea
+- Temnospondyl — Temnospondyli
+- Eryops
+- Diplocaulus
+- Ichthyostega
+- Italian Crested Newt — Triturus carnifex
+- Danube Crested Newt — Triturus dobrogicus
+- Banded Newt — Ommatotriton
+- Carpathian Newt — Lissotriton montandoni
+- Pyrenean Brook Newt — Calotriton asper | Pyrenean newt
+- Black-spotted Newt — Notophthalmus meridionalis
+- Striped Newt — Notophthalmus perstriatus
+- Red-bellied Newt — Taricha rivularis
+- Japanese Sword-tailed Newt — Sword-tailed newt | Cynops ensicauda
+- Hong Kong Newt — Paramesotriton hongkongensis
+- Golden-striped Salamander — Chioglossa lusitanica
+- Spectacled Salamander — Salamandrina
+- Lycian Salamander — Luschan's salamander | Lyciasalamandra
+- Hynobius — Asian salamander | Hynobiid | Korean salamander
+- Clouded Salamander — Aneides ferreus
+- Arboreal Salamander — Aneides lugubris
+- Wandering Salamander — Aneides vagrans
+- Jefferson Salamander — Ambystoma jeffersonianum
+- California Tiger Salamander — Ambystoma californiense
+- Flatwoods Salamander — Ambystoma cingulatum
+- Lake Patzcuaro Salamander — Achoque | Ambystoma dumerilii
+- Two-lined Salamander — Eurycea bislineata
+- Tennessee Cave Salamander — Gyrinophilus palleucus
+- Grotto Salamander — Eurycea spelaea
+- Spring Salamander — Gyrinophilus porphyriticus
+- Four-toed Salamander — Hemidactylium scutatum
+- Green Salamander — Aneides aeneus
+- Seal Salamander — Desmognathus monticola
+- Pygmy Salamander — Desmognathus wrighti
+- Slender Salamander — Batrachoseps
+- Mushroom-tongue Salamander — Mushroom-tongued salamander | Bolitoglossa
+- Thorius — Minute salamander
+- Torrent Salamander — Rhyacotriton
+- European Cave Salamander — Speleomantes | Hydromantes
+- Dwarf Siren — Pseudobranchus
+- Taita African Caecilian — Boulengerula taitana
+- Chikila — Chikilidae
+- Ichthyophis
+- Mink Frog — Lithobates septentrionalis
+- Mountain Yellow-legged Frog — Rana muscosa
+- Foothill Yellow-legged Frog — Rana boylii
+- Cascades Frog — Rana cascadae
+- Columbia Spotted Frog — Rana luteiventris
+- Oregon Spotted Frog — Rana pretiosa
+- Pig Frog — Lithobates grylio
+- Carpenter Frog — Lithobates virgatipes
+- Crawfish Frog — Lithobates areolatus
+- Gopher Frog — Dusky gopher frog | Mississippi gopher frog | Lithobates capito
+- Barking Tree Frog — Hyla gratiosa
+- Squirrel Tree Frog — Hyla squirella
+- Pine Barrens Tree Frog — Hyla andersonii
+- Canyon Tree Frog — Hyla arenicolor
+- Japanese Tree Frog — Dryophytes japonicus | Hyla japonica
+- Iberian Frog — Rana iberica
+- Spiny Toad — Bufo spinosus
+- Woodhouse's Toad — Anaxyrus woodhousii
+- Great Plains Toad — Anaxyrus cognatus
+- Oak Toad — Anaxyrus quercicus
+- Wyoming Toad — Anaxyrus baxteri
+- Houston Toad — Anaxyrus houstonensis
+- Yosemite Toad — Anaxyrus canorus
+- Puerto Rican Crested Toad — Peltophryne lemur
+- Helmeted Water Toad — Calyptocephalella | Calyptocephalella gayi
+- Black-legged Poison Frog — Phyllobates bicolor
+- Mimic Poison Frog — Ranitomeya imitator
+- Lemur Leaf Frog — Agalychnis lemur
+- Crucifix Frog — Holy Cross toad | Notaden bennettii | Holy cross frog | Catholic frog | Crucifix toad
+- Sunset Frog — Spicospina flammocaerulea
+- Magnificent Tree Frog — Litoria splendida
+- Rocket Frog — Litoria nasuta
+- Motorbike Frog — Litoria moorei
+- Growling Grass Frog — Southern bell frog | Litoria raniformis
+- Baw Baw Frog — Philoria frosti
+- Giant Barred Frog — Mixophyes iteratus
+- Bubbling Kassina — Kassina senegalensis
+- Banana Frog — Afrixalus
+- Arum Lily Frog — Hyperolius horstockii
+- Madagascar Rainbow Frog — Scaphiophryne gottlebei | Rainbow frog
+- Chinese Edible Frog — Hoplobatrachus rugulosus
+- Indian Skipper Frog — Skipper frog | Euphlyctis cyanophlyctis
+- Common Indian Tree Frog — Polypedates maculatus | Indian tree frog
+- Bornean Tree-hole Frog — Metaphrynella sundana
+- Sambas Stream Toad — Bornean rainbow toad | Rainbow toad | Ansonia latidisca
+- Archey's Frog — Leiopelma archeyi
+- Hochstetter's Frog — Leiopelma hochstetteri
+- Hamilton's Frog — Maud Island frog | Leiopelma hamiltoni
+- Seychelles Frog — Gardiner's Seychelles frog | Sechellophryne gardineri | Sooglossus
+- Ghost Frog — Table Mountain ghost frog | Heleophryne
+- Shovel-nosed Frog — Hemisus
+- Concave-eared Torrent Frog — Odorrana tormota | Amolops tormotus
+- Torrent Frog — Amolops
+- Indian Dancing Frog — Dancing frog | Micrixalus
+- Hula Painted Frog — Latonia nigriventer | Discoglossus nigriventer
+- Rabbs' Fringe-limbed Treefrog — Rabbs' tree frog | Ecnomiohyla rabborum
+- Flea Toad — Brazilian flea toad | Brachycephalus pulex | Serra Bonita flea toad
+- Pumpkin Toadlet — Brachycephalus | Saddleback toad | Spix's saddleback toad
+- Lissamphibian — Lissamphibia
+- Labyrinthodont — Labyrinthodontia
+- Lepospondyl — Lepospondyli
+- Prionosuchus
+- Mastodonsaurus
+- Metoposaurus
+- Koolasuchus
+- Gerobatrachus — Frogamander | Gerobatrachus hottoni
+- Triadobatrachus
+- Acanthostega
+- Cacops
+- Climbing Salamander — Aneides
+- Red Hills Salamander — Phaeognathus hubrichti
+- Northwestern Salamander — Ambystoma gracile
+- Small-mouthed Salamander — Smallmouth salamander | Ambystoma texanum
+- Majorcan Midwife Toad — Mallorcan midwife toad | Ferreret | Alytes muletensis | Balearic midwife toad
+- Atretochoana — Atretochoana eiselti
+- Bhupathy's Purple Frog — Nasikabatrachus bhupathi
+- Greenhouse Frog — Eleutherodactylus planirostris
+- Bird-voiced Tree Frog — Hyla avivoca
+- River Frog — Lithobates heckscheri
+- Southern Toad — Anaxyrus terrestris
+- Gulf Coast Toad — Incilius nebulifer | Incilius valliceps
+- Red-spotted Toad — Anaxyrus punctatus
+- Arroyo Toad — Anaxyrus californicus
+- Guttural Toad — Sclerophrys gutturalis
+- Smoky Jungle Frog — Leptodactylus pentadactylus
+- Rococo Toad — Rhinella diptycha | Rhinella schneideri
+- Gladiator Frog — Rosenberg's tree frog | Boana rosenbergi
+- Túngara Frog — Engystomops pustulosus
+- Polka-dot Tree Frog — Boana punctata | Hypsiboas punctatus
+- Dainty Green Tree Frog — Litoria gracilenta
+- Striped Marsh Frog — Limnodynastes peronii
+- Brown Tree Frog — Southern brown tree frog | Ewing's tree frog | Litoria ewingii
+- Peron's Tree Frog — Emerald-spotted tree frog | Litoria peronii
+- White-lipped Tree Frog — Giant tree frog | Litoria infrafrenata | Nyctimystes infrafrenatus
+- Seymouria
+- Andrias scheuchzeri — Homo diluvii testis
+- Puddle Frog — Phrynobatrachus
+- Clown Tree Frog — Dendropsophus leucophyllatus
+- Golden Tree Frog — Phytotriades auratus
+- Asian Grass Frog — Rice frog | Rice field frog | Indian cricket frog | Fejervarya limnocharis
+- Black Salamander — Aneides flavipunctatus
+- Greek Stream Frog — Rana graeca
+- Balkan Crested Newt — Triturus ivanbureschi
+- Jiangxi Giant Salamander — Andrias jiangxiensis
+- Common Eastern Froglet — Crinia signifera
+- Spotted Marsh Frog — Spotted grass frog | Limnodynastes tasmaniensis
+- Sandhill Frog — Arenophryne rotunda
+- Ornate Burrowing Frog — Platyplectrum ornatum
+- Giant Burrowing Frog — Heleioporus australiacus
+- Bleating Tree Frog — Litoria dentata
+- Tusked Frog — Adelotus brevis
+- Red-crowned Toadlet — Pseudophryne australis
+- Stony Creek Frog — Litoria wilcoxii
+- Desert Tree Frog — Naked tree frog | Litoria rubella
+- Wallum Froglet — Crinia tinnula
+- Moaning Frog — Heleioporus eyrei
+- Spotted Tree Frog — Litoria spenceri
+- Booroolong Frog — Litoria booroolongensis
+- Armoured Mist Frog — Litoria lorica | Armored Mist Frog
+- Indian Burrowing Frog — Sphaerotheca breviceps
+- Ornate Narrow-mouthed Frog — Ornate microhylid | Microhyla ornata
+- Indian Balloon Frog — Uperodon globulosus
+- Malabar Tree Toad — Pedostibes tuberculosus
+- Night Frog — Nyctibatrachus
+- Fungoid Frog — Hydrophylax malabaricus
+- Bicoloured Frog — Clinotarsus curtipes | Bicolored Frog
+- Western Leopard Toad — Sclerophrys pantherina
+- Raucous Toad — Sclerophrys capensis
+- Red Toad — Schismaderma carens
+- Banded Rubber Frog — Rubber frog | Phrynomantis bifasciatus
+- Micro Frog — Microbatrachella capensis
+- Cape Platanna — Xenopus gilli
+- Squeaker Frog — Arthroleptis
+- Kajika Frog — Kajika | Buergeria buergeri
+- Japanese Brown Frog — Rana japonica
+- Black-spotted Pond Frog — Pelophylax nigromaculatus
+- Daruma Pond Frog — Pelophylax porosus
+- Japanese Toad — Bufo japonicus
+- Malayan Giant Frog — Limnonectes blythii
+- Fanged Frog — Limnonectes
+- Four-lined Tree Frog — Polypedates leucomystax
+- River Toad — Phrynoidis asper
+- Corsican Fire Salamander — Salamandra corsica
+- Near Eastern Fire Salamander — Salamandra infraimmaculata
+- Sardinian Brook Salamander — Euproctus platycephalus
+- Corsican Brook Newt — Euproctus montanus
+- Montseny Brook Newt — Calotriton arnoldi
+- Italian Agile Frog — Rana latastei
+- Balkan Frog — Pelophylax kurtmuelleri
+- Macedonian Crested Newt — Triturus macedonicus
+- Anatolian Crested Newt — Triturus anatolicus
+- Bosca's Newt — Lissotriton boscai
+- Pygmy Marbled Newt — Triturus pygmaeus
+- Albanerpeton — Albanerpetontid
+- Eocaecilia
+- Vieraella
+- Gerrothorax
+- Cyclotosaurus
+- Paracyclotosaurus
+- Archegosaurus
+- Sclerocephalus
+- Trematosaurus
+- Crassigyrinus
+- Proterogyrinus
+- Brachycephalus dacnis
+- Brazilian Gold Frog — Flea frog | Izecksohn's toad | Brachycephalus didactylus
+- Mini — Mini mum | Mini scule | Mini ature
+- Paedophryne amauensis — Paedophryne
+- Beelzebufo — Beelzebufo ampinga | Devil frog | Devil toad
+- Royal Penguin — Eudyptes schlegeli
+- Fiordland Penguin — Fiordland | Tawaki | Fiordland crested penguin
+- Snares Penguin — Snares | Snares crested penguin
+- Erect-crested Penguin — Erect-crested
+- Greater Rhea — American Rhea | Common rhea | Rhea americana
+- Lesser Rhea — Darwin's Rhea | Puna rhea | Rhea pennata
+- Southern Cassowary — Double-wattled cassowary | Casuarius casuarius | Australian cassowary
+- Northern Cassowary — Single-wattled cassowary | Casuarius unappendiculatus
+- Dwarf Cassowary — Bennett's cassowary | Casuarius bennetti
+- North Island Brown Kiwi — Brown Kiwi | North Island kiwi
+- Great Spotted Kiwi — Roroa | Great grey kiwi | Spotted kiwi | Roa
+- Little Spotted Kiwi — Kiwi pukupuku | Little grey kiwi
+- Tokoeka — Southern Brown Kiwi | Haast tokoeka | Stewart Island tokoeka | Fiordland tokoeka
+- Rowi — Okarito Kiwi | Okarito brown kiwi
+- Rodrigues Solitaire — Solitaire | Pezophaps | Pezophaps solitaria
+- Giant Moa — Dinornis | South Island giant moa | North Island giant moa
+- Lord Howe Woodhen — Lord Howe Island woodhen | Lord Howe rail
+- Guam Rail — Ko'ko' | Koko bird
+- Titicaca Grebe — Short-winged grebe | Titicaca flightless grebe | Flightless grebe
+- Gastornis — Diatryma
+- Dromornis — Thunder bird | Mihirung | Stirton's thunderbird
+- Hesperornis — Hesperornithes
+- Tasmanian Native-hen — Narkie | Native hen | Tassie native hen | Turbo chook
+- Silkie — Silkie chicken | Silky chicken | Silkies
+- Crested Penguin — Crested penguins | Eudyptes
+- Okinawa Rail — Yanbaru kuina
+- Anthropornis — Giant penguin | Nordenskjold's giant penguin
+- Kumimanu
+- Titanis — Titanis walleri
+- Bullockornis — Demon duck of doom | Demon duck
+- Mullerornis
+- Somali Ostrich — Blue-necked ostrich | Struthio molybdophanes
+- Aldabra Rail — Aldabra white-throated rail
+- Auckland Teal — Auckland Islands teal | Flightless teal
+- Campbell Teal — Campbell Island teal
+- Gough Moorhen — Gough Island moorhen
+- Tristan Moorhen — Tristan da Cunha moorhen
+- Moa-nalo
+- Adzebill — Aptornis
+- Upland Moa — Megalapteryx
+- Little Bush Moa — Anomalopteryx | Bush moa
+- Laysan Rail — Laysan crake
+- Wake Island Rail — Wake rail
+- Chatham Rail
+- Red Rail — Mauritius red rail | Aphanapteryx
+- Falkland Steamer Duck
+- Magellanic Steamer Duck — Fuegian Steamer Duck
+- Chubut Steamer Duck — White-headed steamer duck
+- Genyornis
+- Kelenken
+- Brontornis
+- Snipe-rail — Capellirallus
+- Hawaiian Rail — Hawaiian crake
+- Saint Helena Crake — Saint Helena rail
+- Makira Moorhen — San Cristobal moorhen
+- Sylviornis
+- Vorombe
+- King Island Emu — Dwarf emu
+- Kangaroo Island Emu
+- Tasmanian Emu
+- Atitlán Grebe — Giant Pied-billed Grebe
+- Apteribis — Hawaiian Ibis | Hawaiian Flightless Ibis
+- White-flippered Penguin — White-flippered little penguin
+- Brush-tailed Penguin — Brush-tailed penguins | Pygoscelis
+- Banded Penguin — Banded penguins | Spheniscus
+- Palaeeudyptes — Colossus penguin
+- Kairuku
+- Waimanu
+- Pachydyptes
+- Icadyptes
+- Inkayacu
+- Chatham Penguin — Chatham Islands penguin
+- Masai Ostrich — Maasai ostrich | Pink-necked ostrich
+- Arabian Ostrich — Syrian ostrich
+- North African Ostrich — Red-necked ostrich | Barbary ostrich
+- South African Ostrich — Southern ostrich
+- Heavy-footed Moa — Pachyornis elephantopus | Pachyornis
+- Eastern Moa — Emeus | Emeus crassus
+- Crested Moa — Pachyornis australis
+- Broad-billed Moa — Coastal moa | Stout-legged moa | Euryapteryx
+- Mantell's Moa — Pachyornis geranoides
+- North Island Takahe — Porphyrio mantelli
+- Calayan Rail
+- Bar-winged Rail — Barred-wing rail
+- Dieffenbach's Rail — Dieffenbach rail
+- Hawkins's Rail — Hawkins' rail | Diaphorapteryx
+- Ascension Crake — Ascension rail
+- Rodrigues Rail — Erythromachus
+- Henderson Crake — Henderson rail
+- Kosrae Crake — Kusaie crake
+- New Guinea Flightless Rail — Megacrex
+- Invisible Rail — Habroptila
+- Roviana Rail
+- Viti Levu Giant Pigeon — Natunaornis
+- Xenicibis — Jamaican ibis | Jamaican flightless ibis
+- Long-legged Bunting — Emberiza alcoveri
+- Cuban Giant Owl — Ornimegalonyx
+- Patagopteryx
+- Baptornis
+- Mancalla — Mancalline auk | Mancallines
+- Chendytes
+- Cnemiornis — New Zealand goose
+- Finsch's Duck — Finsch duck
+- Amsterdam Duck — Amsterdam Island duck
+- Kauai Mole Duck — Talpanas
+- Junin Grebe
+- Giant Coot
+- Indian Runner Duck — Runner duck | Indian runner
+- Domestic Turkey — Broad Breasted White | Farm turkey
+- Stephens Island Wren — Lyall's Wren
+- Inaccessible Island Rail — Inaccessible rail | Flightless rail
+- Accipiter — Accipiters
+- Buteo — Buteos
+- Falconet — Falconets
+- Forest Falcon
+- Bat Hawk
+- Bat Falcon
+- Aplomado Falcon
+- Barbary Falcon
+- Sooty Falcon
+- Amur Falcon — Eastern red-footed falcon | Falco amurensis
+- New Zealand Falcon — Kārearea | Bush Falcon
+- Brown Falcon
+- Black Falcon
+- Grey Falcon — Gray Falcon
+- Australian Hobby — Little Falcon
+- Pygmy Falcon — African Pygmy Falcon
+- Nankeen Kestrel — Australian Kestrel
+- Mauritius Kestrel
+- Striated Caracara — Johnny Rook | Forster's Caracara
+- Chimango Caracara — Chimango
+- Yellow-headed Caracara
+- White-headed Vulture
+- Himalayan Vulture — Himalayan Griffon
+- Indian Vulture — Long-billed Vulture
+- White-rumped Vulture — Oriental White-backed Vulture
+- Teratorn — Teratornis | Aiolornis | Teratornithidae
+- Argentavis — Argentavis magnificens | Giant Teratorn
+- White-bellied Sea Eagle — White-breasted Sea Eagle
+- Pallas's Fish Eagle — Pallas's Sea Eagle
+- Little Eagle
+- Lesser Spotted Eagle
+- Greater Spotted Eagle
+- Indian Spotted Eagle
+- Wahlberg's Eagle
+- Long-crested Eagle
+- African Hawk-Eagle
+- Ornate Hawk-Eagle
+- Black Hawk-Eagle
+- Changeable Hawk-Eagle — Crested Hawk-Eagle | Nisaetus cirrhatus
+- Mountain Hawk-Eagle — Hodgson's Hawk-Eagle
+- Crested Serpent Eagle
+- Brown Snake Eagle
+- Black-chested Snake Eagle
+- Crested Eagle
+- Black-chested Buzzard-Eagle — Grey Eagle-Buzzard
+- Buzzard-Eagle
+- Augur Buzzard
+- Jackal Buzzard
+- Long-legged Buzzard
+- Upland Buzzard
+- Lizard Buzzard
+- Grasshopper Buzzard — Grasshopper Buzzard-Eagle
+- White-eyed Buzzard — White-eyed Buzzard-Eagle
+- Grey-faced Buzzard — Grey-faced Buzzard-Eagle | Gray-faced Buzzard
+- Black-breasted Buzzard — Black-breasted kite | Hamirostra melanosternon
+- Crested Honey Buzzard — Oriental Honey Buzzard
+- Zone-tailed Hawk
+- Short-tailed Hawk
+- Grey Hawk — Gray Hawk
+- Roadside Hawk
+- Common Black Hawk — Black hawk | Buteogallus anthracinus
+- Great Black Hawk
+- Savanna Hawk
+- Crane Hawk
+- White Hawk
+- Galápagos Hawk
+- Hawaiian Hawk — ʻIo
+- Ridgway's Hawk
+- White-tailed Hawk
+- Variable Hawk — Red-backed Hawk | Puna Hawk
+- American Goshawk
+- Brown Goshawk
+- Grey Goshawk — White Goshawk | Gray Goshawk
+- Chanting Goshawk
+- Dark Chanting Goshawk
+- Pale Chanting Goshawk
+- Gabar Goshawk
+- Crested Goshawk
+- Black Sparrowhawk — Black Goshawk
+- Levant Sparrowhawk
+- Japanese Sparrowhawk
+- Besra
+- Collared Sparrowhawk
+- Baza — Cuckoo-Hawk
+- Pacific Baza — Crested Hawk | Crested Baza
+- Black-shouldered Kite
+- Hook-billed Kite
+- Letter-winged Kite
+- Square-tailed Kite
+- Plumbeous Kite
+- Swamp Harrier — Australasian Harrier | Kāhu
+- Pied Harrier
+- Spotted Harrier
+- African Marsh Harrier
+- Eastern Marsh Harrier
+- African Harrier-Hawk — Gymnogene | Harrier-Hawk
+- Collared Forest Falcon
+- Oriental Hobby
+- Taita Falcon
+- Orange-breasted Falcon
+- Laggar Falcon — Laggar | Jugger | Falco jugger
+- Red-necked Falcon — Turumti | Red-headed merlin | Falco chicquera
+- Greater Kestrel — White-eyed Kestrel
+- Rock Kestrel
+- Collared Falconet
+- Mountain Caracara
+- Lesser Yellow-headed Vulture
+- Greater Yellow-headed Vulture
+- Slender-billed Vulture
+- Red-headed Vulture — Asian King Vulture | Pondicherry Vulture
+- Eastern Screech Owl
+- Western Screech Owl
+- Whiskered Screech Owl
+- Flammulated Owl
+- Northern Pygmy Owl
+- Eurasian Pygmy Owl
+- Ferruginous Pygmy Owl — Cactus ferruginous pygmy owl | Glaucidium brasilianum
+- Barking Owl — Winking owl | Ninox connivens
+- Powerful Owl
+- Masked Owl — Australian masked owl | Tasmanian masked owl | Tyto novaehollandiae
+- Grass Owl — Australasian Grass Owl | African Grass Owl | Eastern grass owl | Tyto longimembris | Tyto capensis
+- Sooty Owl — Greater sooty owl | Tyto tenebricosa
+- Spectacled Owl — Pulsatrix | Pulsatrix perspicillata
+- Mottled Owl
+- Crested Owl
+- Striped Owl
+- Stygian Owl
+- Rufous Owl
+- Spotted Eagle-Owl
+- Verreaux's Eagle-Owl — Milky Eagle-Owl | Giant Eagle-Owl
+- Pharaoh Eagle-Owl
+- Cape Eagle-Owl
+- Indian Eagle-Owl — Rock Eagle-Owl | Bengal Eagle-Owl
+- Blakiston's Fish Owl — Blakiston's Eagle-Owl
+- Pel's Fishing Owl — Scotopelia | Scotopelia peli
+- Brown Fish Owl
+- Buffy Fish Owl
+- Spotted Owlet — Indian Spotted Owlet
+- Jungle Owlet
+- Forest Owlet
+- Wood Owl — Strix
+- Brown Wood Owl
+- Collared Scops Owl
+- Oriental Scops Owl
+- Brown Hawk-Owl
+- Desert Owl — Hume's Owl
+- Laughing Owl — Whēkau
+- Marsh Owl
+- White-faced Owl — Southern White-faced Owl | Northern White-faced Owl
+- African Wood Owl
+- Pearl-spotted Owlet
+- Red Goshawk — Erythrotriorchis radiatus
+- African Goshawk — Accipiter tachiro
+- Spotted Eagle — Spotted eagles | Clanga
+- Yellow-headed Vulture — Yellow-headed vultures
+- Yellow-billed Kite — Milvus aegyptius
+- Javan Hawk-Eagle
+- Cassin's Hawk-Eagle
+- Ayres's Hawk-Eagle
+- Black-and-white Hawk-Eagle
+- Solitary Eagle — Black Solitary Eagle
+- Chaco Eagle — Crowned Solitary Eagle
+- Gurney's Eagle
+- Sanford's Sea Eagle
+- Madagascar Fish Eagle
+- Grey-headed Fish Eagle — Gray-headed Fish Eagle
+- Lesser Fish Eagle
+- Beaudouin's Snake Eagle
+- Congo Serpent Eagle
+- Philippine Serpent Eagle
+- Madagascar Serpent Eagle
+- Malagasy Crowned Eagle — Stephanoaetus mahery
+- Forest Buzzard
+- Mountain Buzzard
+- Madagascar Buzzard
+- Red-necked Buzzard
+- Rufous-winged Buzzard — Rufous-winged Buzzard-Eagle
+- Himalayan Buzzard
+- Japanese Buzzard
+- Grey-lined Hawk — Gray-lined Hawk
+- Bicoloured Hawk — Bicolored Hawk
+- Tiny Hawk
+- Semicollared Hawk
+- Plumbeous Hawk
+- Slate-coloured Hawk — Slate-colored Hawk
+- Black-collared Hawk
+- Mantled Hawk
+- Barred Hawk
+- Rufous Crab Hawk
+- Chinese Sparrowhawk
+- Ovambo Sparrowhawk
+- Little Sparrowhawk
+- Frances's Sparrowhawk
+- Rufous-breasted Sparrowhawk
+- Black Baza
+- Jerdon's Baza
+- African Cuckoo-Hawk — African Baza
+- Double-toothed Kite
+- Grey-headed Kite — Gray-headed Kite
+- Pearl Kite
+- Slender-billed Kite
+- Scissor-tailed Kite — African Swallow-tailed Kite
+- Cuban Kite
+- Cinereous Harrier
+- Long-winged Harrier
+- Black Harrier
+- Réunion Harrier
+- Malagasy Harrier
+- Madagascar Harrier-Hawk
+- Barred Forest Falcon
+- African Hobby
+- Seychelles Kestrel
+- Madagascar Kestrel
+- Fox Kestrel
+- Grey Kestrel — Gray Kestrel
+- Dickinson's Kestrel
+- Banded Kestrel
+- Spotted Kestrel — Moluccan kestrel | Falco moluccensis
+- Philippine Falconet
+- Pied Falconet
+- White-rumped Falcon — White-rumped pygmy falcon | Polihierax insignis
+- Carunculated Caracara
+- White-throated Caracara
+- Black Caracara
+- Red-throated Caracara
+- Guadalupe Caracara
+- Titanohierax
+- Least Pygmy Owl
+- Mottled Wood Owl
+- Seychelles Scops Owl
+- Philippine Eagle-Owl
+- Dusky Eagle-Owl
+- Tawny Fish Owl
+- Oriental Bay Owl — Phodilus | Phodilus badius
+- Long-whiskered Owlet
+- Asian Barred Owlet — Barred Owlet
+- Collared Owlet
+- Giant Cuban Owl
+- Omani Owl
+- Indian Scops Owl
+- African Scops Owl
+- Tropical Screech Owl
+- Sokoke Scops Owl
+- Lesser Sooty Owl
+- Ashy-faced Owl
+- Madagascar Red Owl
+- Fearful Owl
+- Maned Owl
+- Black-and-white Owl
+- Chaco Owl
+- Rusty-barred Owl
+- Variable Goshawk — Accipiter hiogaster
+- Barred Eagle-Owl — Malay eagle-owl | Ketupa sumatrana | Bubo sumatranus
+- Spotted Wood Owl — Strix seloputo
+- Papuan Eagle — New Guinea harpy eagle | New Guinea eagle | Harpyopsis novaeguineae
+- Black-and-chestnut Eagle — Isidor's eagle | Spizaetus isidori
+- Rufous-bellied Eagle — Rufous-bellied hawk-eagle | Lophotriorchis kienerii
+- Pygmy Eagle — Hieraaetus weiskei
+- Western Banded Snake Eagle — Banded snake eagle | Circaetus cinerascens
+- Southern Banded Snake Eagle — Circaetus fasciolatus
+- Andaman Serpent Eagle — Spilornis elgini
+- Great Nicobar Serpent Eagle — Spilornis klossi
+- Mountain Serpent Eagle — Kinabalu serpent eagle | Spilornis kinabaluensis
+- Wallace's Hawk-Eagle — Nisaetus nanus
+- Blyth's Hawk-Eagle — Nisaetus alboniger
+- Sulawesi Hawk-Eagle — Nisaetus lanceolatus
+- Philippine Hawk-Eagle — Nisaetus philippensis
+- Legge's Hawk-Eagle — Nisaetus kelaarti
+- Flores Hawk-Eagle — Nisaetus floris
+- Pinsker's Hawk-Eagle — Nisaetus pinskeri
+- Barred Honey Buzzard — Pernis celebensis
+- Socotra Buzzard — Buteo socotraensis
+- Archer's Buzzard — Buteo archeri
+- Papuan Harrier — Circus spilothorax
+- Lined Forest Falcon — Micrastur gilvicollis
+- Slaty-backed Forest Falcon — Micrastur mirandollei
+- Spot-winged Falconet — Spiziapteryx circumcincta
+- Rufous-thighed Kite — Harpagus diodon
+- Gundlach's Hawk — Astur gundlachi | Accipiter gundlachi
+- Rufous-tailed Hawk — Buteo ventralis
+- Andean Pygmy Owl — Glaucidium jardinii
+- Pallid Scops Owl — Striated scops owl | Otus brucei
+- Mountain Scops Owl — Otus spilocephalus
+- Rajah Scops Owl — Otus brookii
+- Moluccan Scops Owl — Otus magicus
+- Príncipe Scops Owl — Otus bikegila
+- Rufous Fishing Owl — Scotopelia ussheri
+- Vermiculated Fishing Owl — Scotopelia bouvieri
+- Fraser's Eagle-Owl — Bubo poensis | Ketupa poensis
+- Akun Eagle-Owl — Bubo leucostictus | Ketupa leucosticta
+- Shelley's Eagle-Owl — Bubo shelleyi | Ketupa shelleyi
+- Spot-bellied Eagle-Owl — Forest eagle-owl | Bubo nipalensis | Ketupa nipalensis
+- Usambara Eagle-Owl — Bubo vosseleri
+- Chestnut-backed Owlet — Glaucidium castanotum
+- Himalayan Wood Owl — Himalayan owl | Strix nivicolum
+- Hume's Hawk-Owl — Ninox obscura
+- Christmas Island Hawk-Owl — Christmas boobook | Ninox natalis
+- Papuan Hawk-Owl — Uroglaux dimorpha
+- Tawny-bellied Screech Owl — Megascops watsonii
+- Jalca Horned Owl — Bubo jalca
+- Palm-nut Vulture — Vulturine Fish Eagle
+- Black-thighed Falconet
+- Laughing Falcon — Herpetotheres
+
+### Tier 6: rare jackpots (1)
+
+- Quagga
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Dragon | Unicorn | Griffin | Yeti | Bigfoot — "A creature of story. No zoo keeps one, though some have tried."
+- Dinosaur | T. rex | Tyrannosaurus | Mammoth | Woolly mammoth | Dodo | Sabre-toothed tiger — "Long gone. No zoo keeps one."
+- Animal | Animals — "Which one? The deep wants a name."

@@ -42,7 +42,7 @@ rules: Any rodent, wild or kept as a pet, by its common name.
 3 Springhare
 3 Cane rat | Grasscutter
 3 Bandicoot rat
-3~ Giant pouched rat | Gambian pouched rat | Hero rat :: These rats are trained to sniff out landmines. The deep salutes them.
+3 Giant pouched rat | Gambian pouched rat | Hero rat
 3~ Pika :: A cousin of rabbits, not a rodent, though it looks like one. The deep allows it.
 3+~ Rabbit | Hare :: A lagomorph, not a rodent, but often mistaken. The deep is generous.
 3~ Shrew :: An insect-eater, not a rodent, but the deep will not argue with something so small.
