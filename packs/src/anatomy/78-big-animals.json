@@ -1,0 +1,814 @@
+{
+ "id": "anatomy-big-animals",
+ "text": "Name a really big animal.",
+ "category": "nature",
+ "flavor": "Something vast turns below you in the dark, slow as a ship. The biggest animals never leave the sea.",
+ "rules": "Any animal, alive or extinct, that is huge or among the biggest of its kind.",
+ "answers": [
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Elephants",
+    "Elefant",
+    "Elephent",
+    "African elephant",
+    "Asian elephant",
+    "Indian elephant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Whales",
+    "Blue whale",
+    "Blue whales",
+    "Wale"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes",
+    "Girafe",
+    "Giraff",
+    "Jiraffe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosaurs",
+    "Dino",
+    "Dinos",
+    "Dinasaur"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hippo",
+   "aliases": [
+    "Hippos",
+    "Hippopotamus",
+    "Hippopotamuses",
+    "Hippopotami",
+    "Hipo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rhinos",
+    "Rhinoceros",
+    "Rhinoceroses",
+    "Rino",
+    "White rhino",
+    "Black rhino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Bears",
+    "Grizzly bear",
+    "Grizzly",
+    "Brown bear",
+    "Kodiak bear",
+    "Black bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Polar bears"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks",
+    "Great white shark",
+    "Great white",
+    "Whale shark",
+    "Whale sharks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "T-rex",
+   "aliases": [
+    "Tyrannosaurus",
+    "Tyrannosaurus rex",
+    "Tyrannosaur"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Gorillas",
+    "Silverback",
+    "Silverback gorilla",
+    "King Kong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moose",
+   "aliases": [
+    "Elk",
+    "Wapiti",
+    "Reindeer",
+    "Caribou",
+    "Red deer",
+    "Stag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Horses",
+    "Clydesdale",
+    "Shire horse",
+    "Draught horse",
+    "Draft horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camel",
+   "aliases": [
+    "Camels",
+    "Dromedary",
+    "Bactrian camel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Bull",
+    "Bulls",
+    "Ox",
+    "Oxen",
+    "Bison",
+    "Buffalo",
+    "Water buffalo",
+    "Yak",
+    "Highland cow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Saltwater crocodile",
+    "Saltie",
+    "Salty",
+    "Alligator",
+    "Alligators",
+    "Nile crocodile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions",
+    "Tiger",
+    "Tigers",
+    "Siberian tiger",
+    "Bengal tiger",
+    "Liger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walrus",
+   "aliases": [
+    "Walruses",
+    "Elephant seal",
+    "Elephant seals",
+    "Sea lion",
+    "Sea lions",
+    "Seal",
+    "Leopard seal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orca",
+   "aliases": [
+    "Orcas",
+    "Killer whale",
+    "Killer whales",
+    "Humpback whale",
+    "Humpback",
+    "Sperm whale",
+    "Fin whale",
+    "Right whale",
+    "Grey whale",
+    "Gray whale",
+    "Bowhead whale",
+    "Minke whale",
+    "Beluga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant squid",
+   "aliases": [
+    "Colossal squid",
+    "Squid",
+    "Kraken",
+    "Giant Pacific octopus",
+    "Octopus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manta ray",
+   "aliases": [
+    "Manta",
+    "Stingray",
+    "Ray",
+    "Giant manta ray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunfish",
+   "aliases": [
+    "Ocean sunfish",
+    "Mola",
+    "Mola mola",
+    "Oarfish",
+    "Basking shark",
+    "Tiger shark",
+    "Greenland shark",
+    "Megamouth shark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Sea turtle",
+    "Leatherback turtle",
+    "Leatherback",
+    "Giant tortoise",
+    "Galapagos tortoise",
+    "Aldabra tortoise",
+    "Tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anaconda",
+   "aliases": [
+    "Green anaconda",
+    "Python",
+    "Reticulated python",
+    "Burmese python",
+    "Snake",
+    "King cobra",
+    "Boa constrictor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Komodo dragon",
+   "aliases": [
+    "Komodo dragons",
+    "Komodo",
+    "Perentie",
+    "Goanna",
+    "Lace monitor",
+    "Monitor lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ostrich",
+   "aliases": [
+    "Ostriches",
+    "Emu",
+    "Emus",
+    "Cassowary",
+    "Cassowaries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroos",
+    "Red kangaroo",
+    "Big Red",
+    "Grey kangaroo",
+    "Eastern grey kangaroo",
+    "Roo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mammoth",
+   "aliases": [
+    "Mammoths",
+    "Woolly mammoth",
+    "Mastodon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brachiosaurus",
+   "aliases": [
+    "Brontosaurus",
+    "Diplodocus",
+    "Argentinosaurus",
+    "Apatosaurus",
+    "Titanosaur",
+    "Patagotitan",
+    "Sauropod",
+    "Long neck dinosaur",
+    "Longneck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triceratops",
+   "aliases": [
+    "Stegosaurus",
+    "Spinosaurus",
+    "Ankylosaurus",
+    "Allosaurus",
+    "Giganotosaurus",
+    "Iguanodon",
+    "Parasaurolophus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "Megalodons",
+    "Meg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pterodactyl",
+   "aliases": [
+    "Pteranodon",
+    "Quetzalcoatlus",
+    "Pterosaur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plesiosaur",
+   "aliases": [
+    "Mosasaurus",
+    "Mosasaur",
+    "Ichthyosaur",
+    "Liopleurodon",
+    "Elasmosaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Wandering albatross",
+    "Condor",
+    "Andean condor",
+    "Eagle",
+    "Harpy eagle",
+    "Wedge-tailed eagle",
+    "Pelican",
+    "Swan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wombat",
+   "aliases": [
+    "Diprotodon",
+    "Giant wombat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gaur",
+   "aliases": [
+    "Banteng",
+    "Musk ox",
+    "Wildebeest",
+    "Eland",
+    "Giant eland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Panda",
+   "aliases": [
+    "Giant panda",
+    "Pandas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Llama",
+   "aliases": [
+    "Llamas",
+    "Alpaca",
+    "Alpacas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tapir",
+   "aliases": [
+    "Tapirs",
+    "Okapi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Pigs",
+    "Hog",
+    "Boar",
+    "Wild boar",
+    "Giant forest hog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Dane",
+   "aliases": [
+    "Mastiff",
+    "English Mastiff",
+    "Saint Bernard",
+    "St Bernard",
+    "Newfoundland",
+    "Irish Wolfhound",
+    "Big dog",
+    "Big dogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Dragons",
+    "Godzilla",
+    "Loch Ness Monster",
+    "Nessie",
+    "Yeti",
+    "Bigfoot"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not a real animal, but it would be enormous if it were, so we will let it count."
+    }
+   ]
+  },
+  {
+   "answer": "Manatee",
+   "aliases": [
+    "Manatees",
+    "Dugong",
+    "Dugongs",
+    "Sea cow",
+    "Sea cows",
+    "Steller's sea cow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coconut crab",
+   "aliases": [
+    "Japanese spider crab",
+    "Spider crab",
+    "King crab",
+    "Lobster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goliath beetle",
+   "aliases": [
+    "Atlas moth",
+    "Hercules beetle",
+    "Goliath birdeater",
+    "Huntsman spider",
+    "Stick insect",
+    "Giant stick insect",
+    "Giant weta",
+    "Weta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant clam",
+   "aliases": [
+    "Giant clams",
+    "Clam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Lion's mane jellyfish",
+    "Box jellyfish",
+    "Portuguese man o' war"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big cat",
+   "aliases": [
+    "Big cats",
+    "Jaguar",
+    "Leopard",
+    "Cougar",
+    "Mountain lion",
+    "Puma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capybara",
+   "aliases": [
+    "Capybaras",
+    "Giant rodent",
+    "Beaver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant anteater",
+   "aliases": [
+    "Anteater",
+    "Giant armadillo",
+    "Armadillo",
+    "Giant sloth",
+    "Megatherium",
+    "Glyptodon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narwhal",
+   "aliases": [
+    "Narwhals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paraceratherium",
+   "tier": 3,
+   "aliases": [
+    "Indricotherium"
+   ]
+  },
+  {
+   "answer": "Deinotherium",
+   "tier": 3
+  },
+  {
+   "answer": "Woolly rhino",
+   "tier": 3,
+   "aliases": [
+    "Woolly rhinoceros"
+   ]
+  },
+  {
+   "answer": "Megaloceros",
+   "tier": 3,
+   "aliases": [
+    "Irish elk"
+   ]
+  },
+  {
+   "answer": "Smilodon",
+   "tier": 3,
+   "aliases": [
+    "Sabre-toothed tiger",
+    "Sabertooth"
+   ]
+  },
+  {
+   "answer": "Short-faced bear",
+   "tier": 3
+  },
+  {
+   "answer": "Cave bear",
+   "tier": 3
+  },
+  {
+   "answer": "Dire wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Megalania",
+   "tier": 3
+  },
+  {
+   "answer": "Thylacoleo",
+   "tier": 3,
+   "aliases": [
+    "Marsupial lion"
+   ]
+  },
+  {
+   "answer": "Titanoboa",
+   "tier": 3
+  },
+  {
+   "answer": "Sarcosuchus",
+   "tier": 3
+  },
+  {
+   "answer": "Deinosuchus",
+   "tier": 3
+  },
+  {
+   "answer": "Purussaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Gigantopithecus",
+   "tier": 3
+  },
+  {
+   "answer": "Arthropleura",
+   "tier": 3
+  },
+  {
+   "answer": "Meganeura",
+   "tier": 3
+  },
+  {
+   "answer": "Jaekelopterus",
+   "tier": 3,
+   "aliases": [
+    "Sea scorpion"
+   ]
+  },
+  {
+   "answer": "Dunkleosteus",
+   "tier": 3
+  },
+  {
+   "answer": "Helicoprion",
+   "tier": 3
+  },
+  {
+   "answer": "Leedsichthys",
+   "tier": 3
+  },
+  {
+   "answer": "Livyatan",
+   "tier": 3
+  },
+  {
+   "answer": "Elephant bird",
+   "tier": 3
+  },
+  {
+   "answer": "Moa",
+   "tier": 3,
+   "aliases": [
+    "Giant moa"
+   ]
+  },
+  {
+   "answer": "Haast's eagle",
+   "tier": 3
+  },
+  {
+   "answer": "Argentavis",
+   "tier": 3
+  },
+  {
+   "answer": "Pelagornis",
+   "tier": 3
+  },
+  {
+   "answer": "Dromornis",
+   "tier": 3,
+   "aliases": [
+    "Mihirung",
+    "Thunder bird"
+   ]
+  },
+  {
+   "answer": "Genyornis",
+   "tier": 3
+  },
+  {
+   "answer": "Siphonophore",
+   "tier": 3
+  },
+  {
+   "answer": "Bootlace worm",
+   "tier": 3,
+   "aliases": [
+    "Ribbon worm"
+   ]
+  },
+  {
+   "answer": "Giant tube worm",
+   "tier": 3,
+   "aliases": [
+    "Tube worm"
+   ]
+  },
+  {
+   "answer": "Japanese giant salamander",
+   "tier": 3,
+   "aliases": [
+    "Chinese giant salamander",
+    "Giant salamander"
+   ]
+  },
+  {
+   "answer": "Goliath frog",
+   "tier": 3
+  },
+  {
+   "answer": "Arapaima",
+   "tier": 3
+  },
+  {
+   "answer": "Beluga sturgeon",
+   "tier": 3
+  },
+  {
+   "answer": "Mekong giant catfish",
+   "tier": 3
+  },
+  {
+   "answer": "Cassius",
+   "tier": 3
+  },
+  {
+   "answer": "Lolong",
+   "tier": 3
+  },
+  {
+   "answer": "Jumbo",
+   "tier": 3
+  },
+  {
+   "answer": "Goliath grouper",
+   "tier": 3
+  },
+  {
+   "answer": "Atlantic bluefin tuna",
+   "tier": 3
+  },
+  {
+   "answer": "Black marlin",
+   "tier": 3
+  },
+  {
+   "answer": "Giant oceanic manta ray",
+   "tier": 3
+  },
+  {
+   "answer": "Shastasaurus",
+   "tier": 6,
+   "lore": "A huge ichthyosaur, a sea reptile, that lived about 215 million years ago. Some were over 20 metres long, as big as many whales."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Ant",
+    "Hamster",
+    "Bug",
+    "Snail",
+    "Ladybird"
+   ],
+   "reason": "That is a small animal. Name a big one."
+  }
+ ],
+ "section": "Starters"
+}

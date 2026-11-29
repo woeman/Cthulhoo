@@ -1,0 +1,861 @@
+{
+ "id": "economics-things-in-a-car",
+ "text": "Name something you would find in or on a car.",
+ "category": "misc",
+ "flavor": "A long drive along the coast road at night, the radio hissing. Something tapped on the window.",
+ "rules": "Any part of a car, or anything people usually keep or use in a car, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Steering wheel",
+   "aliases": [
+    "Wheel",
+    "Steering",
+    "Steerin wheel",
+    "Stearing wheel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seat",
+   "aliases": [
+    "Seats",
+    "Car seat",
+    "Front seat",
+    "Back seat",
+    "Driver's seat",
+    "Passenger seat",
+    "Booster seat",
+    "Baby seat",
+    "Baby capsule"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seatbelt",
+   "aliases": [
+    "Seatbelts",
+    "Safety belt",
+    "Belt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tyre",
+   "aliases": [
+    "Tyres",
+    "Tire",
+    "Tires",
+    "Wheels",
+    "Spare tyre",
+    "Spare tire",
+    "Spare wheel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Radio",
+   "aliases": [
+    "Car radio",
+    "Stereo",
+    "Music",
+    "Car stereo",
+    "Speakers",
+    "Speaker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "Windscreen",
+    "Windshield",
+    "Back window"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Rear-view mirror",
+    "Side mirror",
+    "Side mirrors",
+    "Wing mirror"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Engine",
+   "aliases": [
+    "Motor",
+    "Engin",
+    "Car engine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Door",
+   "aliases": [
+    "Doors",
+    "Car door",
+    "Car doors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horn",
+   "aliases": [
+    "Car horn",
+    "Beep",
+    "Beeper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Windscreen wipers",
+   "aliases": [
+    "Wipers",
+    "Wiper",
+    "Windshield wipers",
+    "Window wipers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headlights",
+   "aliases": [
+    "Headlight",
+    "Lights",
+    "Tail lights",
+    "Brake lights",
+    "Indicators",
+    "Indicator",
+    "Blinker",
+    "Blinkers",
+    "Fog lights",
+    "High beam",
+    "Hazard lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pedals",
+   "aliases": [
+    "Pedal",
+    "Accelerator",
+    "Brake",
+    "Brakes",
+    "Clutch",
+    "Gas pedal",
+    "Brake pedal",
+    "Handbrake",
+    "Park brake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gear stick",
+   "aliases": [
+    "Gear lever",
+    "Gears",
+    "Gear shift",
+    "Gearbox",
+    "Stick shift"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dashboard",
+   "aliases": [
+    "Dash",
+    "Speedometer",
+    "Speedo",
+    "Fuel gauge",
+    "Petrol gauge",
+    "Odometer",
+    "Rev counter",
+    "Tachometer",
+    "Warning lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glove box",
+   "aliases": [
+    "Glove compartment",
+    "Centre console",
+    "Console",
+    "Cup holder",
+    "Cup holders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boot",
+   "aliases": [
+    "Trunk",
+    "Car boot",
+    "Hatch",
+    "Hatchback",
+    "Tailgate",
+    "Roof racks",
+    "Roof rack",
+    "Tow bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonnet",
+   "aliases": [
+    "Hood",
+    "Car bonnet",
+    "Grille",
+    "Bumper",
+    "Bumper bar",
+    "Number plate",
+    "Licence plate",
+    "License plate",
+    "Rego plate",
+    "Rego sticker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Key",
+   "aliases": [
+    "Keys",
+    "Car keys",
+    "Car key",
+    "Key fob",
+    "Ignition",
+    "Start button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Fuel",
+    "Gas",
+    "Diesel",
+    "Petrol tank",
+    "Fuel tank",
+    "Battery",
+    "Car battery",
+    "Electric charger",
+    "Charging cable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air conditioning",
+   "aliases": [
+    "Air con",
+    "AC",
+    "Heater",
+    "Fan",
+    "Vents",
+    "Air vents",
+    "Demister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sun visor",
+   "aliases": [
+    "Sun visors",
+    "Visor",
+    "Sunshade",
+    "Window shade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GPS",
+   "aliases": [
+    "Sat nav",
+    "Navigation",
+    "Map",
+    "Maps",
+    "Street directory",
+    "Phone holder",
+    "Phone mount"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phone charger",
+    "Charger",
+    "USB cable",
+    "Bluetooth",
+    "Car charger",
+    "Phone cable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air freshener",
+   "aliases": [
+    "Car air freshener",
+    "Little tree air freshener",
+    "Little trees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Tissue box",
+    "Wet wipes",
+    "Wipes",
+    "Napkins",
+    "Serviettes",
+    "Paper towel",
+    "Hand sanitiser",
+    "Hand sanitizer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubbish",
+   "aliases": [
+    "Wrappers",
+    "Chip packets",
+    "Lolly wrappers",
+    "Crumbs",
+    "Receipts",
+    "Parking tickets",
+    "Coins",
+    "Loose change",
+    "Toll pass",
+    "E-tag",
+    "E-toll tag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Drink bottle",
+    "Drinks",
+    "Snacks",
+    "Lollies",
+    "Chips",
+    "Takeaway",
+    "Fast food",
+    "Coffee cup",
+    "Coffee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunglasses",
+   "aliases": [
+    "Sunnies",
+    "Hat",
+    "Umbrella",
+    "Brolly",
+    "Jacket",
+    "Blanket",
+    "Pillow",
+    "Travel pillow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "Toy",
+    "Books",
+    "Colouring books",
+    "iPad",
+    "Tablet",
+    "Headphones",
+    "Games",
+    "Car games",
+    "I spy",
+    "Movies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kids",
+   "aliases": [
+    "Children",
+    "Baby",
+    "Babies",
+    "Family",
+    "Mum",
+    "Dad",
+    "Driver",
+    "Passenger",
+    "Passengers",
+    "Dog",
+    "Dog in the back"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shopping bags",
+   "aliases": [
+    "Shopping",
+    "Groceries",
+    "Reusable bags",
+    "Green bags",
+    "Esky",
+    "Cooler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "aliases": [
+    "Car jack",
+    "Wheel brace",
+    "Tyre iron",
+    "Tool kit",
+    "Toolbox",
+    "Jumper leads",
+    "Jumper cables",
+    "Tow rope",
+    "Spanner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First aid kit",
+   "aliases": [
+    "Fire extinguisher",
+    "Torch",
+    "Flashlight",
+    "Warning triangle",
+    "Hi-vis vest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Logbook",
+   "aliases": [
+    "Owner's manual",
+    "Car manual",
+    "Service book",
+    "Registration papers",
+    "Licence",
+    "Driver's licence",
+    "Driving licence",
+    "L plates",
+    "P plates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aerial",
+   "aliases": [
+    "Antenna",
+    "Car aerial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exhaust",
+   "aliases": [
+    "Exhaust pipe",
+    "Muffler",
+    "Tail pipe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheel arch",
+   "aliases": [
+    "Mudflaps",
+    "Hubcaps",
+    "Hubcap",
+    "Rims",
+    "Alloy wheels",
+    "Mag wheels",
+    "Mags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Airbag",
+   "aliases": [
+    "Airbags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armrest",
+   "aliases": [
+    "Headrest",
+    "Floor mats",
+    "Car mats",
+    "Mats",
+    "Carpet",
+    "Sunroof",
+    "Moonroof",
+    "Roof",
+    "Child lock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brake fluid",
+   "aliases": [
+    "Oil",
+    "Engine oil",
+    "Coolant",
+    "Water",
+    "Windscreen washer",
+    "Washer fluid",
+    "Radiator",
+    "Fan belt",
+    "Spark plugs",
+    "Spark plug",
+    "Pistons",
+    "Alternator",
+    "Gearbox oil",
+    "Dipstick",
+    "Air filter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "aliases": [
+    "Reversing camera",
+    "Reverse camera",
+    "Parking sensors",
+    "Dash cam",
+    "Screen",
+    "Touchscreen",
+    "Cruise control"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bumper sticker",
+   "aliases": [
+    "Stickers",
+    "Baby on board sign",
+    "Fluffy dice",
+    "Dice",
+    "Bobblehead",
+    "Nodding dog",
+    "Hula girl",
+    "Car flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bike rack",
+   "aliases": [
+    "Bike",
+    "Bikes",
+    "Surfboard",
+    "Surfboards",
+    "Roof box",
+    "Trailer",
+    "Caravan",
+    "Kayak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sick bag",
+   "aliases": [
+    "Bucket",
+    "Vomit bag",
+    "Car sickness",
+    "Plastic bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fuel cap",
+   "aliases": [
+    "Petrol cap",
+    "Fuel flap",
+    "Petrol flap",
+    "Charging port"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lock",
+   "aliases": [
+    "Locks",
+    "Central locking",
+    "Window button",
+    "Window winder",
+    "Electric windows",
+    "Power windows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Differential",
+   "tier": 3,
+   "aliases": [
+    "Diff"
+   ]
+  },
+  {
+   "answer": "Axle",
+   "tier": 3,
+   "aliases": [
+    "Axles"
+   ]
+  },
+  {
+   "answer": "Drive shaft",
+   "tier": 3
+  },
+  {
+   "answer": "Crankshaft",
+   "tier": 3
+  },
+  {
+   "answer": "Camshaft",
+   "tier": 3
+  },
+  {
+   "answer": "Catalytic converter",
+   "tier": 3
+  },
+  {
+   "answer": "Turbo",
+   "tier": 3,
+   "aliases": [
+    "Turbocharger"
+   ]
+  },
+  {
+   "answer": "Fuel injector",
+   "tier": 3
+  },
+  {
+   "answer": "Carburettor",
+   "tier": 3,
+   "aliases": [
+    "Carburetor"
+   ]
+  },
+  {
+   "answer": "Distributor",
+   "tier": 3
+  },
+  {
+   "answer": "Timing belt",
+   "tier": 3
+  },
+  {
+   "answer": "Shock absorbers",
+   "tier": 3,
+   "aliases": [
+    "Shocks"
+   ]
+  },
+  {
+   "answer": "Suspension",
+   "tier": 3
+  },
+  {
+   "answer": "Struts",
+   "tier": 3
+  },
+  {
+   "answer": "Brake pads",
+   "tier": 3
+  },
+  {
+   "answer": "Brake discs",
+   "tier": 3,
+   "aliases": [
+    "Rotors"
+   ]
+  },
+  {
+   "answer": "Drum brakes",
+   "tier": 3
+  },
+  {
+   "answer": "Fuse box",
+   "tier": 3
+  },
+  {
+   "answer": "Starter motor",
+   "tier": 3
+  },
+  {
+   "answer": "Bull bar",
+   "tier": 3,
+   "aliases": [
+    "Roo bar"
+   ]
+  },
+  {
+   "answer": "Snorkel",
+   "tier": 3
+  },
+  {
+   "answer": "Winch",
+   "tier": 3
+  },
+  {
+   "answer": "Spotlights",
+   "tier": 3
+  },
+  {
+   "answer": "Light bar",
+   "tier": 3
+  },
+  {
+   "answer": "Long-range fuel tank",
+   "tier": 3
+  },
+  {
+   "answer": "Swag",
+   "tier": 3
+  },
+  {
+   "answer": "Jerry can",
+   "tier": 3
+  },
+  {
+   "answer": "UHF radio",
+   "tier": 3,
+   "aliases": [
+    "CB radio"
+   ]
+  },
+  {
+   "answer": "Snatch strap",
+   "tier": 3
+  },
+  {
+   "answer": "Recovery tracks",
+   "tier": 3,
+   "aliases": [
+    "Maxtrax"
+   ]
+  },
+  {
+   "answer": "Cigarette lighter",
+   "tier": 3,
+   "aliases": [
+    "Lighter socket",
+    "12V socket"
+   ]
+  },
+  {
+   "answer": "Ashtray",
+   "tier": 3
+  },
+  {
+   "answer": "Cassette player",
+   "tier": 3,
+   "aliases": [
+    "Tape deck"
+   ]
+  },
+  {
+   "answer": "CD player",
+   "tier": 3
+  },
+  {
+   "answer": "8-track",
+   "tier": 3
+  },
+  {
+   "answer": "Steering lock",
+   "tier": 3,
+   "aliases": [
+    "Club lock"
+   ]
+  },
+  {
+   "answer": "Immobiliser",
+   "tier": 3,
+   "aliases": [
+    "Immobilizer"
+   ]
+  },
+  {
+   "answer": "Car alarm",
+   "tier": 3
+  },
+  {
+   "answer": "Tracker",
+   "tier": 3
+  },
+  {
+   "answer": "Trip meter",
+   "tier": 3
+  },
+  {
+   "answer": "Head-up display",
+   "tier": 3,
+   "aliases": [
+    "HUD"
+   ]
+  },
+  {
+   "answer": "Lane assist",
+   "tier": 3
+  },
+  {
+   "answer": "Blind spot monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Rain sensor",
+   "tier": 3
+  },
+  {
+   "answer": "Tyre pressure gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Ice scraper",
+   "tier": 3
+  },
+  {
+   "answer": "Chamois",
+   "tier": 3,
+   "aliases": [
+    "Shammy"
+   ]
+  },
+  {
+   "answer": "Car wash sponge",
+   "tier": 3
+  },
+  {
+   "answer": "Car cover",
+   "tier": 3
+  },
+  {
+   "answer": "Trafficator",
+   "tier": 6,
+   "lore": "A little arm that flipped out of the side of old cars to signal a turn, lit from inside. Flashing indicator lights replaced them by the 1950s and 60s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Road",
+   "aliases": [
+    "Petrol station",
+    "Garage",
+    "Car park",
+    "Car wash"
+   ],
+   "reason": "That is around the car, not in or on it."
+  }
+ ],
+ "section": "Business"
+}

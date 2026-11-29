@@ -1,0 +1,283 @@
+{
+ "id": "languages-santas-reindeer",
+ "text": "Name one of Santa's reindeer.",
+ "category": "culture",
+ "flavor": "Nine beasts that haul a stranger through the winter dark. Ask why one of them needs to glow.",
+ "rules": "Any reindeer from the 1823 poem, the famous song, or a later Christmas book, film or song.",
+ "answers": [
+  {
+   "answer": "Rudolph",
+   "aliases": [
+    "Rudolf",
+    "Rudolph the Red-Nosed Reindeer",
+    "Rudy",
+    "Rudolf the Red Nosed Reindeer",
+    "Rodolph",
+    "Rudoph"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dasher",
+   "aliases": [
+    "Dash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dancer",
+   "aliases": [
+    "Danser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prancer",
+   "aliases": [
+    "Prance",
+    "Pranser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vixen",
+   "aliases": [
+    "Vixon",
+    "Vixin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Commet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cupid",
+   "aliases": [
+    "Cupit",
+    "Qpid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blitzen",
+   "aliases": [
+    "Blitzin",
+    "Blitzer",
+    "Blixen",
+    "Blixem",
+    "Bliksem",
+    "Blitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Donner",
+   "aliases": [
+    "Donder",
+    "Dunder",
+    "Donna",
+    "Doner",
+    "Dondor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olive",
+   "aliases": [
+    "Olive the Other Reindeer"
+   ],
+   "tier": 4,
+   "lore": "Born of a misheard lyric: \"all of the other reindeer\" became a 1997 picture book about a dog named Olive."
+  },
+  {
+   "answer": "Clarice",
+   "tier": 5
+  },
+  {
+   "answer": "Fireball",
+   "tier": 5
+  },
+  {
+   "answer": "Robbie",
+   "aliases": [
+    "Robbie the Reindeer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Thrasher",
+   "tier": 5
+  },
+  {
+   "answer": "Chet",
+   "tier": 5
+  },
+  {
+   "answer": "Leroy",
+   "aliases": [
+    "Leroy the Redneck Reindeer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rusty",
+   "aliases": [
+    "Rusty the reindeer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Arrow",
+   "tier": 5
+  },
+  {
+   "answer": "Mitzi",
+   "tier": 5
+  },
+  {
+   "answer": "Zoey",
+   "tier": 5
+  },
+  {
+   "answer": "Sven",
+   "tier": 5
+  },
+  {
+   "answer": "Bruce",
+   "tier": 5
+  },
+  {
+   "answer": "Scratcher",
+   "tier": 5
+  },
+  {
+   "answer": "Flossie",
+   "aliases": [
+    "Flossie and Glossie",
+    "Glossie",
+    "Racer",
+    "Pacer",
+    "Reckless",
+    "Speckless",
+    "Fearless",
+    "Peerless",
+    "Ready",
+    "Steady"
+   ],
+   "tier": 5,
+   "lore": "L. Frank Baum, author of The Wizard of Oz, gave Santa ten reindeer with rhyming names in a 1902 book."
+  },
+  {
+   "answer": "Niko",
+   "tier": 5
+  },
+  {
+   "answer": "Blizzard",
+   "tier": 5
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Raymond"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ralph",
+   "aliases": [
+    "Ralph the Infrared Nosed Reindeer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jingle",
+   "aliases": [
+    "Jangle"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Twinkle",
+   "aliases": [
+    "Sparkle",
+    "Starlight"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dunder and Blixem",
+   "tier": 5
+  },
+  {
+   "answer": "Chestnut",
+   "aliases": [
+    "Master Chestnut",
+    "Tinsel",
+    "Fleck"
+   ],
+   "tier": 6,
+   "lore": "Trainee reindeer on NORAD's and other Santa trackers, which have followed the sleigh by radar each Christmas Eve since 1955."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Deer",
+    "Caribou",
+    "Santa",
+    "Santa Claus",
+    "Father Christmas",
+    "Mrs Claus",
+    "Elf",
+    "Elves",
+    "Sleigh"
+   ],
+   "reason": "Which reindeer? The deep wants a name."
+  },
+  {
+   "answer": "Bambi",
+   "aliases": [
+    "Thumper",
+    "Faline"
+   ],
+   "reason": "A deer, but he never pulled a sleigh."
+  },
+  {
+   "answer": "Frosty",
+   "aliases": [
+    "Frosty the Snowman",
+    "Grinch",
+    "Max",
+    "Scrooge",
+    "Buddy",
+    "Jack Frost"
+   ],
+   "reason": "A Christmas character, but not a reindeer."
+  },
+  {
+   "answer": "Nixon",
+   "aliases": [
+    "Dixon",
+    "Dopey",
+    "Sneezy",
+    "Grumpy"
+   ],
+   "reason": "Close, but wrong stable."
+  }
+ ],
+ "decoys": [
+  "Dancers",
+  "Vicky",
+  "Cubit",
+  "Planet",
+  "Meteor",
+  "Thunder",
+  "Lightning"
+ ],
+ "section": "Word play"
+}

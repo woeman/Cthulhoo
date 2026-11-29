@@ -1,0 +1,650 @@
+{
+ "id": "marketing-sports-films",
+ "text": "Name a sports film.",
+ "category": "culture",
+ "flavor": "Last quarter, two points down, and the underdog's music starts. Down here the crowd never stops roaring.",
+ "rules": "Any feature film where a sport or a sports career is at the heart of the story, real or fictional, by its title.",
+ "answers": [
+  {
+   "answer": "Rocky",
+   "aliases": [
+    "Rocky II",
+    "Rocky III",
+    "Rocky IV",
+    "Rocky Balboa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Space Jam",
+   "aliases": [
+    "Space Jam: A New Legacy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Remember the Titans",
+   "tier": 1
+  },
+  {
+   "answer": "The Karate Kid",
+   "tier": 1
+  },
+  {
+   "answer": "Cool Runnings",
+   "tier": 1
+  },
+  {
+   "answer": "Bend It Like Beckham",
+   "tier": 1
+  },
+  {
+   "answer": "The Blind Side",
+   "tier": 1
+  },
+  {
+   "answer": "Moneyball",
+   "tier": 1
+  },
+  {
+   "answer": "Creed",
+   "aliases": [
+    "Creed II",
+    "Creed III"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Happy Gilmore",
+   "tier": 1
+  },
+  {
+   "answer": "Million Dollar Baby",
+   "tier": 2
+  },
+  {
+   "answer": "Raging Bull",
+   "tier": 2
+  },
+  {
+   "answer": "Invictus",
+   "tier": 2
+  },
+  {
+   "answer": "Rush",
+   "tier": 2
+  },
+  {
+   "answer": "Ford v Ferrari",
+   "aliases": [
+    "Le Mans '66",
+    "Ford vs Ferrari"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chariots of Fire",
+   "tier": 2
+  },
+  {
+   "answer": "Field of Dreams",
+   "tier": 2
+  },
+  {
+   "answer": "A League of Their Own",
+   "tier": 2
+  },
+  {
+   "answer": "Jerry Maguire",
+   "tier": 2
+  },
+  {
+   "answer": "Coach Carter",
+   "tier": 2
+  },
+  {
+   "answer": "Hoosiers",
+   "tier": 2
+  },
+  {
+   "answer": "Rudy",
+   "tier": 2
+  },
+  {
+   "answer": "Friday Night Lights",
+   "tier": 2
+  },
+  {
+   "answer": "Any Given Sunday",
+   "tier": 2
+  },
+  {
+   "answer": "The Mighty Ducks",
+   "tier": 2
+  },
+  {
+   "answer": "Dodgeball",
+   "aliases": [
+    "Dodgeball: A True Underdog Story"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talladega Nights",
+   "aliases": [
+    "Talladega Nights: The Ballad of Ricky Bobby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blades of Glory",
+   "tier": 2
+  },
+  {
+   "answer": "Kingpin",
+   "tier": 2
+  },
+  {
+   "answer": "Caddyshack",
+   "tier": 2
+  },
+  {
+   "answer": "Tin Cup",
+   "tier": 2
+  },
+  {
+   "answer": "The Waterboy",
+   "tier": 2
+  },
+  {
+   "answer": "The Longest Yard",
+   "tier": 2
+  },
+  {
+   "answer": "White Men Can't Jump",
+   "tier": 2
+  },
+  {
+   "answer": "He Got Game",
+   "tier": 2
+  },
+  {
+   "answer": "I, Tonya",
+   "tier": 2
+  },
+  {
+   "answer": "King Richard",
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Sexes",
+   "tier": 2
+  },
+  {
+   "answer": "Borg vs McEnroe",
+   "aliases": [
+    "Borg McEnroe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Challengers",
+   "tier": 2
+  },
+  {
+   "answer": "The Fighter",
+   "tier": 2
+  },
+  {
+   "answer": "Southpaw",
+   "tier": 2
+  },
+  {
+   "answer": "Cinderella Man",
+   "tier": 2
+  },
+  {
+   "answer": "Ali",
+   "tier": 2
+  },
+  {
+   "answer": "Seabiscuit",
+   "tier": 2
+  },
+  {
+   "answer": "Secretariat",
+   "tier": 2
+  },
+  {
+   "answer": "Eddie the Eagle",
+   "tier": 2
+  },
+  {
+   "answer": "The Damned United",
+   "tier": 2
+  },
+  {
+   "answer": "Goal!",
+   "tier": 3
+  },
+  {
+   "answer": "Escape to Victory",
+   "aliases": [
+    "Victory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Senna",
+   "tier": 3
+  },
+  {
+   "answer": "Air",
+   "tier": 3
+  },
+  {
+   "answer": "Miracle",
+   "tier": 3
+  },
+  {
+   "answer": "42",
+   "tier": 3
+  },
+  {
+   "answer": "The Natural",
+   "tier": 3
+  },
+  {
+   "answer": "Major League",
+   "tier": 3
+  },
+  {
+   "answer": "Bull Durham",
+   "tier": 3
+  },
+  {
+   "answer": "The Sandlot",
+   "tier": 3
+  },
+  {
+   "answer": "Ride Like a Girl",
+   "tier": 3
+  },
+  {
+   "answer": "The Final Winter",
+   "tier": 4
+  },
+  {
+   "answer": "Footy Legends",
+   "tier": 4
+  },
+  {
+   "answer": "The Club",
+   "tier": 4
+  },
+  {
+   "answer": "Phar Lap",
+   "tier": 3
+  },
+  {
+   "answer": "The Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Swimming Upstream",
+   "tier": 4
+  },
+  {
+   "answer": "Crackerjack",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Rules",
+   "tier": 3
+  },
+  {
+   "answer": "Slap Shot",
+   "tier": 3
+  },
+  {
+   "answer": "Hoop Dreams",
+   "tier": 3
+  },
+  {
+   "answer": "Next Goal Wins",
+   "tier": 3
+  },
+  {
+   "answer": "The Iron Claw",
+   "tier": 3
+  },
+  {
+   "answer": "The Wrestler",
+   "tier": 3
+  },
+  {
+   "answer": "Warrior",
+   "tier": 3
+  },
+  {
+   "answer": "Foxcatcher",
+   "tier": 3
+  },
+  {
+   "answer": "Real Steel",
+   "tier": 3
+  },
+  {
+   "answer": "Hustle",
+   "tier": 3
+  },
+  {
+   "answer": "Draft Day",
+   "tier": 3
+  },
+  {
+   "answer": "The Replacements",
+   "tier": 3
+  },
+  {
+   "answer": "Varsity Blues",
+   "tier": 3
+  },
+  {
+   "answer": "We Are Marshall",
+   "tier": 3
+  },
+  {
+   "answer": "Invincible",
+   "tier": 3
+  },
+  {
+   "answer": "Glory Road",
+   "tier": 4
+  },
+  {
+   "answer": "The Express",
+   "tier": 4
+  },
+  {
+   "answer": "Radio",
+   "tier": 3
+  },
+  {
+   "answer": "Gridiron Gang",
+   "tier": 3
+  },
+  {
+   "answer": "McFarland, USA",
+   "tier": 3
+  },
+  {
+   "answer": "The Greatest Game Ever Played",
+   "tier": 3
+  },
+  {
+   "answer": "Bagger Vance",
+   "aliases": [
+    "The Legend of Bagger Vance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stick It",
+   "tier": 3
+  },
+  {
+   "answer": "Bring It On",
+   "tier": 3
+  },
+  {
+   "answer": "Million Dollar Arm",
+   "tier": 3
+  },
+  {
+   "answer": "Trouble with the Curve",
+   "tier": 3
+  },
+  {
+   "answer": "Eight Men Out",
+   "tier": 4
+  },
+  {
+   "answer": "The Rookie",
+   "tier": 3
+  },
+  {
+   "answer": "For Love of the Game",
+   "tier": 3
+  },
+  {
+   "answer": "Bad News Bears",
+   "tier": 3
+  },
+  {
+   "answer": "Angels in the Outfield",
+   "tier": 3
+  },
+  {
+   "answer": "Air Bud",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Crush",
+   "tier": 3
+  },
+  {
+   "answer": "Soul Surfer",
+   "tier": 3
+  },
+  {
+   "answer": "Chasing Mavericks",
+   "tier": 3
+  },
+  {
+   "answer": "Riding Giants",
+   "tier": 3
+  },
+  {
+   "answer": "Breath",
+   "tier": 3
+  },
+  {
+   "answer": "Days of Thunder",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Prix",
+   "tier": 4
+  },
+  {
+   "answer": "Le Mans",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Turismo",
+   "tier": 3
+  },
+  {
+   "answer": "F1",
+   "aliases": [
+    "F1: The Movie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Driven",
+   "tier": 3
+  },
+  {
+   "answer": "Fighting with My Family",
+   "tier": 3
+  },
+  {
+   "answer": "The Hurricane",
+   "tier": 3
+  },
+  {
+   "answer": "When We Were Kings",
+   "tier": 3
+  },
+  {
+   "answer": "Hands of Stone",
+   "tier": 4
+  },
+  {
+   "answer": "Bleed for This",
+   "tier": 4
+  },
+  {
+   "answer": "Lagaan",
+   "tier": 3
+  },
+  {
+   "answer": "Dangal",
+   "tier": 3
+  },
+  {
+   "answer": "Bhaag Milkha Bhaag",
+   "tier": 3
+  },
+  {
+   "answer": "Chak De! India",
+   "tier": 3
+  },
+  {
+   "answer": "83",
+   "tier": 3
+  },
+  {
+   "answer": "Shaolin Soccer",
+   "tier": 3
+  },
+  {
+   "answer": "The First Slam Dunk",
+   "tier": 3
+  },
+  {
+   "answer": "Murderball",
+   "tier": 4
+  },
+  {
+   "answer": "Fever Pitch",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Bassett: England Manager",
+   "tier": 4
+  },
+  {
+   "answer": "She's the Man",
+   "tier": 3
+  },
+  {
+   "answer": "Whip It",
+   "tier": 3
+  },
+  {
+   "answer": "The Cutting Edge",
+   "tier": 4
+  },
+  {
+   "answer": "Goon",
+   "tier": 3
+  },
+  {
+   "answer": "Love & Basketball",
+   "tier": 3
+  },
+  {
+   "answer": "Above the Rim",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Chips",
+   "tier": 4
+  },
+  {
+   "answer": "Teen Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Race",
+   "tier": 3
+  },
+  {
+   "answer": "The Boys in the Boat",
+   "tier": 3
+  },
+  {
+   "answer": "Nyad",
+   "tier": 3
+  },
+  {
+   "answer": "Free Solo",
+   "tier": 3
+  },
+  {
+   "answer": "The Program",
+   "tier": 4
+  },
+  {
+   "answer": "Icarus",
+   "tier": 3
+  },
+  {
+   "answer": "Breaking Away",
+   "tier": 4
+  },
+  {
+   "answer": "The Flying Scotsman",
+   "tier": 4
+  },
+  {
+   "answer": "The Final Quarter",
+   "tier": 3
+  },
+  {
+   "answer": "The Australian Dream",
+   "tier": 3
+  },
+  {
+   "answer": "Spirit of the Game",
+   "tier": 4
+  },
+  {
+   "answer": "The Merger",
+   "tier": 4
+  },
+  {
+   "answer": "Dawn!",
+   "tier": 4
+  },
+  {
+   "answer": "The Champ",
+   "tier": 6,
+   "lore": "A 1931 boxing drama about a washed-up fighter and his son. Wallace Beery won Best Actor for it, sharing the award in a rare tie with Fredric March."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sports film",
+   "aliases": [
+    "Sports movie",
+    "Sport",
+    "Footy",
+    "Olympics"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "The Hunger Games",
+   "aliases": [
+    "Top Gun",
+    "Squid Game"
+   ],
+   "reason": "A contest of sorts, but not a sport."
+  }
+ ],
+ "section": "Brands"
+}

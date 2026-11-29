@@ -1,0 +1,508 @@
+{
+ "id": "marketing-nrl-clubs",
+ "text": "Name an NRL club.",
+ "category": "sport",
+ "flavor": "Thirteen a side, mud to the knees, and grudges older than the suburbs they are named for.",
+ "rules": "Any club that plays or has played in the NRL or its forerunners, the NSWRL, ARL and Super League, by name, nickname or home town. Clubs confirmed to join soon count.",
+ "answers": [
+  {
+   "answer": "Brisbane Broncos",
+   "aliases": [
+    "Brisbane",
+    "Broncos",
+    "Bronx",
+    "Broncs",
+    "Brisbane Bronco",
+    "Brissie Broncos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Melbourne Storm",
+   "aliases": [
+    "Melbourne",
+    "Storm",
+    "Purple Pride"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "South Sydney Rabbitohs",
+   "aliases": [
+    "South Sydney",
+    "Souths",
+    "Rabbitohs",
+    "Bunnies",
+    "Rabbits",
+    "Rabbitos",
+    "Rabbitoh",
+    "Pride of the League",
+    "Redfern",
+    "Cardinal and Myrtle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penrith Panthers",
+   "aliases": [
+    "Penrith",
+    "Panthers",
+    "Riff",
+    "Chocolate Soldiers",
+    "Mountain Men"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sydney Roosters",
+   "aliases": [
+    "Roosters",
+    "Eastern Suburbs",
+    "Easts",
+    "Chooks",
+    "Tricolours",
+    "Sydney City Roosters",
+    "Eastern Suburbs Roosters",
+    "Bondi",
+    "Sydney City",
+    "Easts Roosters"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parramatta Eels",
+   "aliases": [
+    "Parramatta",
+    "Eels",
+    "Parra",
+    "Fruitpickers",
+    "Blue and Golds",
+    "Parra Eels",
+    "Paramatta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Manly Warringah Sea Eagles",
+   "aliases": [
+    "Manly",
+    "Sea Eagles",
+    "Manly Sea Eagles",
+    "Manly-Warringah",
+    "Silvertails",
+    "Eagles",
+    "Brookvale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cronulla-Sutherland Sharks",
+   "aliases": [
+    "Cronulla",
+    "Sharks",
+    "Cronulla Sharks",
+    "Sharkies",
+    "Cronulla Sutherland",
+    "Sutherland Sharks",
+    "The Shire",
+    "Up Up Cronulla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canberra Raiders",
+   "aliases": [
+    "Canberra",
+    "Raiders",
+    "Green Machine",
+    "Milk",
+    "Lime Green Machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St George Illawarra Dragons",
+   "aliases": [
+    "St George",
+    "Dragons",
+    "Saints",
+    "St George Dragons",
+    "St George Illawarra",
+    "Red V",
+    "Dragon Slayers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Queensland Cowboys",
+   "aliases": [
+    "Cowboys",
+    "North Queensland",
+    "Townsville",
+    "NQ Cowboys",
+    "Townsville Cowboys",
+    "North Qld Cowboys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newcastle Knights",
+   "aliases": [
+    "Newcastle",
+    "Knights",
+    "Novocastrians",
+    "Newy",
+    "Newy Knights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Zealand Warriors",
+   "aliases": [
+    "Warriors",
+    "Auckland Warriors",
+    "NZ Warriors",
+    "Wahs",
+    "Up the Wahs",
+    "New Zealand",
+    "Auckland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canterbury-Bankstown Bulldogs",
+   "aliases": [
+    "Canterbury",
+    "Bulldogs",
+    "Canterbury Bulldogs",
+    "Bankstown",
+    "Doggies",
+    "The Dogs",
+    "Berries",
+    "Canterbury Bankstown",
+    "Belmore",
+    "Dogs of War",
+    "Entertainers",
+    "Bankstown Bulldogs",
+    "The Family Club"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wests Tigers",
+   "aliases": [
+    "Tigers",
+    "West Tigers",
+    "Wests",
+    "Wests Tiger",
+    "Western Suburbs Tigers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold Coast Titans",
+   "aliases": [
+    "Titans",
+    "Gold Coast",
+    "GC Titans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolphins",
+   "aliases": [
+    "Redcliffe Dolphins",
+    "Redcliffe",
+    "Phins",
+    "Dolphins NRL",
+    "Brisbane Dolphins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balmain Tigers",
+   "aliases": [
+    "Balmain",
+    "Balmain Tiger",
+    "Leichhardt",
+    "Watersiders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Suburbs Magpies",
+   "aliases": [
+    "Western Suburbs",
+    "Magpies",
+    "Wests Magpies",
+    "Fibros",
+    "Lidcombe",
+    "Campbelltown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Sydney Bears",
+   "aliases": [
+    "North Sydney",
+    "Norths",
+    "Bears",
+    "Shoremen",
+    "Norths Bears",
+    "North Sydney Oval"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Illawarra Steelers",
+   "aliases": [
+    "Illawarra",
+    "Steelers",
+    "Wollongong",
+    "Wollongong Steelers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newtown Jets",
+   "aliases": [
+    "Newtown",
+    "Jets",
+    "Bluebags",
+    "Henson Park"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Perth Bears",
+   "aliases": [
+    "Perth",
+    "Western Reds",
+    "Perth Reds",
+    "Reds",
+    "Western Australia Reds",
+    "WA Reds",
+    "Pumas",
+    "Western Bears",
+    "West Coast Pirates"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gold Coast Chargers",
+   "aliases": [
+    "Chargers",
+    "Gold Coast Seagulls",
+    "Seagulls",
+    "Gold Coast-Tweed Giants",
+    "Gold Coast Giants",
+    "Tweed Giants",
+    "Giants",
+    "Gold Coast Gladiators",
+    "Tweed Heads Seagulls"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "South Queensland Crushers",
+   "aliases": [
+    "Crushers",
+    "South Queensland",
+    "Brisbane Crushers"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Adelaide Rams",
+   "aliases": [
+    "Rams",
+    "Adelaide"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hunter Mariners",
+   "aliases": [
+    "Mariners",
+    "Hunter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "PNG Chiefs",
+   "aliases": [
+    "Papua New Guinea",
+    "PNG",
+    "Papua New Guinea Chiefs",
+    "Chiefs",
+    "PNG Hunters",
+    "Hunters",
+    "Port Moresby",
+    "Kumuls"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Northern Eagles",
+   "aliases": [
+    "Northern Eagles Football Club"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Glebe",
+   "aliases": [
+    "Glebe Dirty Reds",
+    "Dirty Reds",
+    "Glebe Rugby League"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Annandale",
+   "aliases": [
+    "Annandale Dales",
+    "The Dales"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Newcastle Rebels",
+   "aliases": [
+    "Rebels",
+    "Newcastle 1908"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "University",
+   "aliases": [
+    "Sydney University",
+    "Sydney Uni",
+    "Students",
+    "Varsity"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cumberland",
+   "aliases": [
+    "Cumberland Fruitpickers"
+   ],
+   "tier": 6,
+   "lore": "A foundation club that lasted one season, 1908. It was admitted late, wore borrowed colours and won a single game."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Team",
+   "aliases": [
+    "Club",
+    "Footy",
+    "League",
+    "Rugby league",
+    "NRL",
+    "Rugby",
+    "Football",
+    "Footy team",
+    "My team"
+   ],
+   "reason": "Which club? The deep wants a name."
+  },
+  {
+   "answer": "Queensland",
+   "aliases": [
+    "Maroons",
+    "Cane Toads",
+    "New South Wales",
+    "NSW",
+    "Blues",
+    "Cockroaches",
+    "State of Origin",
+    "Kangaroos",
+    "Kiwis",
+    "Australia",
+    "Jillaroos",
+    "Prime Minister's XIII",
+    "City",
+    "Country",
+    "All Stars"
+   ],
+   "reason": "A representative side, not a club."
+  },
+  {
+   "answer": "Collingwood",
+   "aliases": [
+    "Carlton",
+    "Essendon",
+    "Richmond",
+    "Hawthorn",
+    "Geelong",
+    "Swans",
+    "Sydney Swans",
+    "Lions",
+    "Brisbane Lions",
+    "Crows",
+    "Dockers",
+    "GWS",
+    "Suns",
+    "Wallabies",
+    "Waratahs",
+    "Brumbies",
+    "All Blacks",
+    "Sydney FC",
+    "Wanderers",
+    "Socceroos",
+    "Roar",
+    "Brisbane Roar",
+    "Heat",
+    "Brisbane Heat",
+    "Sixers",
+    "Kings",
+    "Bullets"
+   ],
+   "reason": "A club from another code or sport."
+  },
+  {
+   "answer": "Wigan",
+   "aliases": [
+    "St Helens",
+    "Leeds",
+    "Leeds Rhinos",
+    "Warrington",
+    "Hull",
+    "Wigan Warriors",
+    "Bradford Bulls",
+    "Catalans Dragons",
+    "London Broncos",
+    "Toronto Wolfpack"
+   ],
+   "reason": "A rugby league club, but from the other side of the world's competition."
+  },
+  {
+   "answer": "Burleigh Bears",
+   "aliases": [
+    "Wynnum Manly",
+    "Ipswich Jets",
+    "Norths Devils",
+    "Easts Tigers",
+    "Souths Logan",
+    "Townsville Blackhawks",
+    "Mackay Cutters",
+    "Tweed Seagulls"
+   ],
+   "reason": "A proud club of the Queensland Cup, never the top flight."
+  }
+ ],
+ "decoys": [
+  "Bronco",
+  "Shark",
+  "Raider",
+  "Dragon",
+  "Knight",
+  "Titan",
+  "Eel",
+  "Panther"
+ ],
+ "section": "Brands"
+}

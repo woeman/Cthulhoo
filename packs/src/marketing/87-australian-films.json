@@ -1,0 +1,769 @@
+{
+ "id": "marketing-australian-films",
+ "text": "Name an Australian film.",
+ "category": "culture",
+ "flavor": "Red dirt, blue water and a long drive with no petrol station. The outback has its own deep.",
+ "rules": "Any feature film made in Australia or by an Australian production, by its title.",
+ "answers": [
+  {
+   "answer": "Crocodile Dundee",
+   "aliases": [
+    "Crocodile Dundee II",
+    "Croc Dundee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mad Max",
+   "aliases": [
+    "Mad Max 2",
+    "Mad Max: Fury Road",
+    "Fury Road",
+    "The Road Warrior",
+    "Furiosa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Castle",
+   "tier": 1
+  },
+  {
+   "answer": "Muriel's Wedding",
+   "tier": 1
+  },
+  {
+   "answer": "Strictly Ballroom",
+   "tier": 1
+  },
+  {
+   "answer": "Babe",
+   "aliases": [
+    "Babe: Pig in the City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Happy Feet",
+   "tier": 1
+  },
+  {
+   "answer": "Priscilla, Queen of the Desert",
+   "aliases": [
+    "The Adventures of Priscilla, Queen of the Desert",
+    "Priscilla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gallipoli",
+   "tier": 1
+  },
+  {
+   "answer": "Red Dog",
+   "tier": 1
+  },
+  {
+   "answer": "Picnic at Hanging Rock",
+   "tier": 1
+  },
+  {
+   "answer": "Moulin Rouge!",
+   "tier": 2
+  },
+  {
+   "answer": "Australia",
+   "tier": 2
+  },
+  {
+   "answer": "The Dish",
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "tier": 2
+  },
+  {
+   "answer": "Elvis",
+   "tier": 2
+  },
+  {
+   "answer": "Animal Kingdom",
+   "tier": 2
+  },
+  {
+   "answer": "Wolf Creek",
+   "tier": 2
+  },
+  {
+   "answer": "The Babadook",
+   "tier": 2
+  },
+  {
+   "answer": "Talk to Me",
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit-Proof Fence",
+   "tier": 2
+  },
+  {
+   "answer": "Shine",
+   "tier": 2
+  },
+  {
+   "answer": "The Sapphires",
+   "tier": 2
+  },
+  {
+   "answer": "Ten Canoes",
+   "tier": 2
+  },
+  {
+   "answer": "Samson and Delilah",
+   "tier": 2
+  },
+  {
+   "answer": "Storm Boy",
+   "tier": 2
+  },
+  {
+   "answer": "Dirty Deeds",
+   "tier": 2
+  },
+  {
+   "answer": "Kenny",
+   "tier": 2
+  },
+  {
+   "answer": "Looking for Alibrandi",
+   "tier": 2
+  },
+  {
+   "answer": "The Man from Snowy River",
+   "tier": 2
+  },
+  {
+   "answer": "Breaker Morant",
+   "tier": 2
+  },
+  {
+   "answer": "Phar Lap",
+   "tier": 2
+  },
+  {
+   "answer": "Puberty Blues",
+   "tier": 2
+  },
+  {
+   "answer": "Romper Stomper",
+   "tier": 2
+  },
+  {
+   "answer": "Two Hands",
+   "tier": 2
+  },
+  {
+   "answer": "Lantana",
+   "tier": 2
+  },
+  {
+   "answer": "Jindabyne",
+   "tier": 2
+  },
+  {
+   "answer": "Somersault",
+   "tier": 2
+  },
+  {
+   "answer": "Ned Kelly",
+   "tier": 2
+  },
+  {
+   "answer": "The Proposition",
+   "tier": 2
+  },
+  {
+   "answer": "The Dressmaker",
+   "tier": 2
+  },
+  {
+   "answer": "Hacksaw Ridge",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Rabbit",
+   "tier": 2
+  },
+  {
+   "answer": "The Great Gatsby",
+   "tier": 2
+  },
+  {
+   "answer": "Romeo + Juliet",
+   "aliases": [
+    "Romeo and Juliet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary and Max",
+   "tier": 2
+  },
+  {
+   "answer": "Mao's Last Dancer",
+   "tier": 2
+  },
+  {
+   "answer": "Oddball",
+   "tier": 2
+  },
+  {
+   "answer": "Paper Planes",
+   "tier": 2
+  },
+  {
+   "answer": "Blinky Bill",
+   "aliases": [
+    "Blinky Bill the Movie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dot and the Kangaroo",
+   "tier": 2
+  },
+  {
+   "answer": "FernGully",
+   "aliases": [
+    "FernGully: The Last Rainforest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legend of the Guardians: The Owls of Ga'Hoole",
+   "aliases": [
+    "Legend of the Guardians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danger Close",
+   "tier": 2
+  },
+  {
+   "answer": "The Water Diviner",
+   "tier": 2
+  },
+  {
+   "answer": "Wake in Fright",
+   "tier": 2
+  },
+  {
+   "answer": "Walkabout",
+   "tier": 3
+  },
+  {
+   "answer": "My Brilliant Career",
+   "tier": 3
+  },
+  {
+   "answer": "Sunday Too Far Away",
+   "tier": 4
+  },
+  {
+   "answer": "The Year of Living Dangerously",
+   "tier": 3
+  },
+  {
+   "answer": "Careful, He Might Hear You",
+   "tier": 4
+  },
+  {
+   "answer": "The Club",
+   "tier": 4
+  },
+  {
+   "answer": "The Getting of Wisdom",
+   "tier": 4
+  },
+  {
+   "answer": "Caddie",
+   "tier": 4
+  },
+  {
+   "answer": "Newsfront",
+   "tier": 4
+  },
+  {
+   "answer": "The Chant of Jimmie Blacksmith",
+   "tier": 3
+  },
+  {
+   "answer": "Lonely Hearts",
+   "tier": 4
+  },
+  {
+   "answer": "Malcolm",
+   "tier": 3
+  },
+  {
+   "answer": "Proof",
+   "tier": 3
+  },
+  {
+   "answer": "Death in Brunswick",
+   "tier": 4
+  },
+  {
+   "answer": "Young Einstein",
+   "tier": 3
+  },
+  {
+   "answer": "The Wog Boy",
+   "tier": 3
+  },
+  {
+   "answer": "Fat Pizza",
+   "tier": 3
+  },
+  {
+   "answer": "Crackerjack",
+   "tier": 3
+  },
+  {
+   "answer": "The Hard Word",
+   "tier": 4
+  },
+  {
+   "answer": "Bad Boy Bubby",
+   "tier": 3
+  },
+  {
+   "answer": "Head On",
+   "tier": 3
+  },
+  {
+   "answer": "Love Serenade",
+   "tier": 4
+  },
+  {
+   "answer": "The Boys",
+   "tier": 3
+  },
+  {
+   "answer": "Praise",
+   "tier": 4
+  },
+  {
+   "answer": "Candy",
+   "tier": 3
+  },
+  {
+   "answer": "Little Fish",
+   "tier": 3
+  },
+  {
+   "answer": "Balibo",
+   "tier": 3
+  },
+  {
+   "answer": "Beautiful Kate",
+   "tier": 4
+  },
+  {
+   "answer": "Bran Nue Dae",
+   "tier": 3
+  },
+  {
+   "answer": "Snowtown",
+   "tier": 3
+  },
+  {
+   "answer": "Tomorrow, When the War Began",
+   "tier": 3
+  },
+  {
+   "answer": "Mental",
+   "tier": 3
+  },
+  {
+   "answer": "The Hunter",
+   "tier": 3
+  },
+  {
+   "answer": "Red Hill",
+   "tier": 3
+  },
+  {
+   "answer": "Wish You Were Here",
+   "tier": 3
+  },
+  {
+   "answer": "The Rover",
+   "tier": 3
+  },
+  {
+   "answer": "Predestination",
+   "tier": 3
+  },
+  {
+   "answer": "Tracks",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Country",
+   "tier": 3
+  },
+  {
+   "answer": "The Nightingale",
+   "tier": 3
+  },
+  {
+   "answer": "Top End Wedding",
+   "tier": 3
+  },
+  {
+   "answer": "Ladies in Black",
+   "tier": 3
+  },
+  {
+   "answer": "Breath",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Mumbai",
+   "tier": 3
+  },
+  {
+   "answer": "Upgrade",
+   "tier": 3
+  },
+  {
+   "answer": "Babyteeth",
+   "tier": 3
+  },
+  {
+   "answer": "I Am Woman",
+   "tier": 3
+  },
+  {
+   "answer": "Penguin Bloom",
+   "tier": 3
+  },
+  {
+   "answer": "High Ground",
+   "tier": 3
+  },
+  {
+   "answer": "The Drover's Wife: The Legend of Molly Johnson",
+   "aliases": [
+    "The Drover's Wife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blueback",
+   "tier": 3
+  },
+  {
+   "answer": "The Royal Hotel",
+   "tier": 3
+  },
+  {
+   "answer": "Run Rabbit Run",
+   "tier": 3
+  },
+  {
+   "answer": "Better Man",
+   "tier": 3
+  },
+  {
+   "answer": "Bring Her Back",
+   "tier": 3
+  },
+  {
+   "answer": "Late Night with the Devil",
+   "tier": 3
+  },
+  {
+   "answer": "Memoir of a Snail",
+   "tier": 3
+  },
+  {
+   "answer": "The Dry",
+   "tier": 3
+  },
+  {
+   "answer": "Force of Nature",
+   "tier": 3
+  },
+  {
+   "answer": "The Matrix",
+   "tier": 3
+  },
+  {
+   "answer": "Happy Feet Two",
+   "tier": 3
+  },
+  {
+   "answer": "Rams",
+   "tier": 3
+  },
+  {
+   "answer": "Ride Like a Girl",
+   "tier": 3
+  },
+  {
+   "answer": "The Combination",
+   "tier": 3
+  },
+  {
+   "answer": "Japanese Story",
+   "tier": 3
+  },
+  {
+   "answer": "The Black Balloon",
+   "tier": 3
+  },
+  {
+   "answer": "BMX Bandits",
+   "tier": 3
+  },
+  {
+   "answer": "Razorback",
+   "tier": 3
+  },
+  {
+   "answer": "Long Weekend",
+   "tier": 4
+  },
+  {
+   "answer": "Patrick",
+   "tier": 4
+  },
+  {
+   "answer": "Dead Calm",
+   "tier": 3
+  },
+  {
+   "answer": "Thunderstruck",
+   "tier": 3
+  },
+  {
+   "answer": "Spotswood",
+   "tier": 4
+  },
+  {
+   "answer": "Strange Bedfellows",
+   "tier": 4
+  },
+  {
+   "answer": "The Odd Angry Shot",
+   "tier": 4
+  },
+  {
+   "answer": "The Lighthorsemen",
+   "tier": 3
+  },
+  {
+   "answer": "Rogue",
+   "tier": 3
+  },
+  {
+   "answer": "Undead",
+   "tier": 4
+  },
+  {
+   "answer": "Daybreakers",
+   "tier": 3
+  },
+  {
+   "answer": "The Loved Ones",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Mungo",
+   "tier": 4
+  },
+  {
+   "answer": "Wyrmwood",
+   "tier": 4
+  },
+  {
+   "answer": "The Tunnel",
+   "tier": 4
+  },
+  {
+   "answer": "Cargo",
+   "tier": 3
+  },
+  {
+   "answer": "Relic",
+   "tier": 4
+  },
+  {
+   "answer": "Love and Other Catastrophes",
+   "tier": 4
+  },
+  {
+   "answer": "Idiot Box",
+   "tier": 4
+  },
+  {
+   "answer": "Thank God He Met Lizzie",
+   "tier": 4
+  },
+  {
+   "answer": "Kiss or Kill",
+   "tier": 4
+  },
+  {
+   "answer": "The Sum of Us",
+   "tier": 4
+  },
+  {
+   "answer": "Cosi",
+   "tier": 3
+  },
+  {
+   "answer": "Children of the Revolution",
+   "tier": 4
+  },
+  {
+   "answer": "Hey Hey It's Esther Blueburger",
+   "tier": 4
+  },
+  {
+   "answer": "Bootmen",
+   "tier": 4
+  },
+  {
+   "answer": "Garage Days",
+   "tier": 4
+  },
+  {
+   "answer": "Gettin' Square",
+   "aliases": [
+    "Getting Square"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "He Died with a Felafel in His Hand",
+   "tier": 3
+  },
+  {
+   "answer": "Erskineville Kings",
+   "tier": 4
+  },
+  {
+   "answer": "Sirens",
+   "tier": 4
+  },
+  {
+   "answer": "Holy Smoke",
+   "tier": 4
+  },
+  {
+   "answer": "Bait",
+   "tier": 4
+  },
+  {
+   "answer": "The Reef",
+   "tier": 4
+  },
+  {
+   "answer": "Black Water",
+   "tier": 3
+  },
+  {
+   "answer": "Mad Dog Morgan",
+   "tier": 4
+  },
+  {
+   "answer": "Stork",
+   "tier": 4
+  },
+  {
+   "answer": "The Adventures of Barry McKenzie",
+   "aliases": [
+    "Barry McKenzie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don's Party",
+   "tier": 3
+  },
+  {
+   "answer": "They're a Weird Mob",
+   "tier": 4
+  },
+  {
+   "answer": "Smiley",
+   "tier": 4
+  },
+  {
+   "answer": "Jedda",
+   "tier": 4
+  },
+  {
+   "answer": "Forty Thousand Horsemen",
+   "tier": 4
+  },
+  {
+   "answer": "The Overlanders",
+   "tier": 4
+  },
+  {
+   "answer": "On Our Selection",
+   "tier": 4
+  },
+  {
+   "answer": "The Squatter's Daughter",
+   "tier": 4
+  },
+  {
+   "answer": "The Sentimental Bloke",
+   "tier": 3
+  },
+  {
+   "answer": "Finding Nemo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Made by Pixar in America, but it is set in Sydney Harbour. The deep lets it swim through."
+    }
+   ]
+  },
+  {
+   "answer": "The Story of the Kelly Gang",
+   "tier": 6,
+   "lore": "Made in Melbourne in 1906, it ran for about an hour and is called the world's first feature-length narrative film. Only fragments survive."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Australian film",
+   "aliases": [
+    "Film",
+    "Movie",
+    "Aussie movie"
+   ],
+   "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Neighbours",
+   "aliases": [
+    "Home and Away",
+    "Bluey",
+    "Kath and Kim",
+    "Heartbreak High",
+    "Wentworth"
+   ],
+   "reason": "A TV series, not a film."
+  }
+ ],
+ "section": "Brands"
+}

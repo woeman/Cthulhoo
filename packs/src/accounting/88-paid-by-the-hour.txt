@@ -1,0 +1,39 @@
+id: accounting-paid-by-the-hour
+text: Name a job or service people often pay for by the hour.
+flavor: The ferryman doesn't charge by the hour. He charges by the soul. His rates have not changed in millennia.
+rules: Any job or service commonly charged at an hourly rate.
+section: Starters
+---
+1 Babysitter | Babysitting | Nanny | Childcare
+1 Tutor | Tutoring | Music lessons | Piano lessons | Swimming lessons | Driving lessons | Music teacher | Swimming teacher | Piano teacher | Swimming lessons
+1 Lawyer | Lawyers | Solicitor | Barrister | Legal advice
+1 Plumber | Electrician | Tradie | Tradies | Handyman | Builder | Carpenter
+1 Cleaner | Cleaning | House cleaning | Cleaners
+1 Parking | Car park | Parking meter
+2 Mechanic | Car repairs | Labour
+2 Accountant | Bookkeeper | Tax agent
+2 Counsellor | Psychologist | Therapist | Therapy
+2 Personal trainer | Coach | Fitness instructor
+2 Gardener | Lawn mowing | Landscaper
+2 Dog walker | Pet sitter
+2 Consultant | Freelancer | Contractor | Designer | Web developer | Programmer
+2 Casual work | Shop assistant | Waiter | Barista | Retail | Fast food | Supermarket job
+2 Hire car | Car share | GoGet | Bike hire | Boat hire | Kayak hire
+2 Removalist | Removalists | Moving truck
+2 Photographer | DJ | Band | Entertainer | Clown | Magician
+2 Massage | Masseuse | Massage therapist | Hairdresser | Beautician
+2 Tennis court | Court hire | Squash court | Room hire | Hall hire | Studio hire
+2 Taxi | Waiting time | Chauffeur | Limo
+2 Translator | Interpreter
+2 Escape room | Karaoke room | Bowling lane | Laser tag | Arcade | Bowling
+2 Pool table | Internet cafe | Computer hire
+2 Tour guide | Fishing charter | Skipper
+2 Engineer | Architect | Surveyor
+2 Security guard | Bouncer | Traffic controller
+2 Carer | Disability support worker | Aged care worker | Support worker
+2 Locksmith | IT support | Computer repair
+2 Musician | Session musician | Pianist | Organist
+3 Billable hours | Six-minute units :: Many lawyers bill in six-minute units, a tenth of an hour, so a quick phone call can still show up on the bill.
+3 Award wage | Minimum wage :: Most Australian workers are covered by an award, which sets the lowest hourly rate they can be paid.
+6 Hansom cab | Horse and cart | Carriage hire :: In Victorian London, hansom cabs, two-wheeled horse carriages, could be hired by the hour or by the mile.
+x Salary | Pocket money :: That's usually paid by the week, month or year.

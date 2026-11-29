@@ -1,0 +1,1721 @@
+{
+ "id": "languages-cricket-terms",
+ "text": "Name a way to get out in cricket, or a cricket term.",
+ "category": "sport",
+ "flavor": "Ducks, googlies and silly mid-off. The deep has been out for a golden duck more than once.",
+ "rules": "Any way of being dismissed in cricket, or any word or phrase from the game, apart from fielding positions.",
+ "answers": [
+  {
+   "answer": "Bowled",
+   "aliases": [
+    "Bowled out",
+    "Clean bowled",
+    "Knocked over"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caught",
+   "aliases": [
+    "Caught out",
+    "Caught behind",
+    "Catch",
+    "Caught and bowled",
+    "C&B",
+    "Caught at slip",
+    "Caught in the deep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "LBW",
+   "aliases": [
+    "Leg before wicket",
+    "Leg before",
+    "Leg before the wicket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Run out",
+   "tier": 1
+  },
+  {
+   "answer": "Stumped",
+   "aliases": [
+    "Stumping"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Golden duck",
+    "Diamond duck",
+    "Ducks",
+    "Out for a duck",
+    "Royal duck",
+    "Platinum duck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Century",
+   "aliases": [
+    "Ton",
+    "Hundred"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Cricket bat",
+    "Willow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Cricket ball",
+    "Red ball",
+    "Pink ball",
+    "Kookaburra",
+    "Kookaburra ball",
+    "Dukes ball",
+    "Dukes",
+    "White ball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Batter",
+   "aliases": [
+    "Batsman",
+    "Batswoman",
+    "Batsmen",
+    "Batters",
+    "Batting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bowler",
+   "aliases": [
+    "Fast bowler",
+    "Spinner",
+    "Bowlers",
+    "Quick",
+    "Paceman",
+    "Pace bowler",
+    "Quick bowler",
+    "Spin bowler",
+    "Seam bowler",
+    "Swing bowler",
+    "Medium pacer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fielder",
+   "aliases": [
+    "Fieldsman",
+    "Fielders",
+    "Fielding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hit wicket",
+   "tier": 2
+  },
+  {
+   "answer": "Handled the ball",
+   "aliases": [
+    "Handling the ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obstructing the field",
+   "aliases": [
+    "Obstruction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hit the ball twice",
+   "aliases": [
+    "Hitting the ball twice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Retired out",
+   "tier": 2
+  },
+  {
+   "answer": "Retired hurt",
+   "tier": 2
+  },
+  {
+   "answer": "Mankad",
+   "aliases": [
+    "Mankading",
+    "Mankaded",
+    "Non-striker run out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat-trick",
+   "tier": 2
+  },
+  {
+   "answer": "Six",
+   "aliases": [
+    "Sixer",
+    "Maximum",
+    "Sixes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Four",
+   "aliases": [
+    "Boundary",
+    "Fours",
+    "Boundaries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Over",
+   "tier": 2,
+   "aliases": [
+    "Overs"
+   ]
+  },
+  {
+   "answer": "Maiden",
+   "tier": 2,
+   "aliases": [
+    "Maiden over",
+    "Maidens"
+   ]
+  },
+  {
+   "answer": "Wicket",
+   "tier": 2,
+   "aliases": [
+    "Wickets",
+    "Wkt"
+   ]
+  },
+  {
+   "answer": "Stumps",
+   "tier": 2,
+   "aliases": [
+    "Stump",
+    "Middle stump",
+    "Off stump",
+    "Leg stump"
+   ]
+  },
+  {
+   "answer": "Bails",
+   "tier": 2,
+   "aliases": [
+    "Bail"
+   ]
+  },
+  {
+   "answer": "Yorker",
+   "aliases": [
+    "Yorkers",
+    "Toe-crusher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bouncer",
+   "aliases": [
+    "Bouncers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Googly",
+   "aliases": [
+    "Wrong'un",
+    "Bosie",
+    "Googlies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doosra",
+   "tier": 2
+  },
+  {
+   "answer": "Leg spin",
+   "tier": 2,
+   "aliases": [
+    "Leggie",
+    "Leg break",
+    "Leg spinner"
+   ]
+  },
+  {
+   "answer": "Off spin",
+   "tier": 2,
+   "aliases": [
+    "Off break",
+    "Off spinner",
+    "Finger spin"
+   ]
+  },
+  {
+   "answer": "Flipper",
+   "tier": 2
+  },
+  {
+   "answer": "Topspinner",
+   "aliases": [
+    "Top spin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slider",
+   "tier": 2
+  },
+  {
+   "answer": "Reverse swing",
+   "tier": 2
+  },
+  {
+   "answer": "Swing",
+   "tier": 2,
+   "aliases": [
+    "Swing bowling"
+   ]
+  },
+  {
+   "answer": "Inswinger",
+   "tier": 2,
+   "aliases": [
+    "Inswing"
+   ]
+  },
+  {
+   "answer": "Outswinger",
+   "tier": 2,
+   "aliases": [
+    "Outswing"
+   ]
+  },
+  {
+   "answer": "Seam",
+   "aliases": [
+    "Seamer",
+    "Seam bowling",
+    "Seam up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bumper",
+   "tier": 2
+  },
+  {
+   "answer": "Beamer",
+   "tier": 2
+  },
+  {
+   "answer": "Full toss",
+   "tier": 2
+  },
+  {
+   "answer": "No ball",
+   "tier": 2
+  },
+  {
+   "answer": "Wide",
+   "aliases": [
+    "Wides",
+    "Wide ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bye",
+   "tier": 2,
+   "aliases": [
+    "Byes"
+   ]
+  },
+  {
+   "answer": "Leg bye",
+   "tier": 2,
+   "aliases": [
+    "Leg byes"
+   ]
+  },
+  {
+   "answer": "Extras",
+   "tier": 2,
+   "aliases": [
+    "Sundries"
+   ]
+  },
+  {
+   "answer": "Free hit",
+   "tier": 2
+  },
+  {
+   "answer": "Powerplay",
+   "tier": 2
+  },
+  {
+   "answer": "Duckworth–Lewis",
+   "aliases": [
+    "DLS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Follow-on",
+   "tier": 3
+  },
+  {
+   "answer": "Declaration",
+   "aliases": [
+    "Declare",
+    "Declared",
+    "Dec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nightwatchman",
+   "tier": 3
+  },
+  {
+   "answer": "Tail-ender",
+   "aliases": [
+    "Rabbit",
+    "Tail",
+    "Bunny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opener",
+   "aliases": [
+    "Openers",
+    "Opening batter",
+    "Opening batsman",
+    "Opening bowler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "All-rounder",
+   "tier": 3
+  },
+  {
+   "answer": "Wicketkeeper",
+   "aliases": [
+    "Keeper",
+    "Keepy",
+    "Keepers gloves",
+    "Keeping gloves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinch hitter",
+   "tier": 3
+  },
+  {
+   "answer": "Cover drive",
+   "tier": 3,
+   "aliases": [
+    "Off drive",
+    "On drive",
+    "Square drive"
+   ]
+  },
+  {
+   "answer": "Drive",
+   "tier": 3
+  },
+  {
+   "answer": "Straight drive",
+   "tier": 3
+  },
+  {
+   "answer": "Pull",
+   "tier": 3,
+   "aliases": [
+    "Pull shot"
+   ]
+  },
+  {
+   "answer": "Hook",
+   "tier": 3,
+   "aliases": [
+    "Hook shot"
+   ]
+  },
+  {
+   "answer": "Cut",
+   "tier": 3,
+   "aliases": [
+    "Square cut",
+    "Upper cut"
+   ]
+  },
+  {
+   "answer": "Late cut",
+   "tier": 3
+  },
+  {
+   "answer": "Sweep",
+   "tier": 3,
+   "aliases": [
+    "Sweep shot",
+    "Slog sweep",
+    "Paddle"
+   ]
+  },
+  {
+   "answer": "Reverse sweep",
+   "tier": 3
+  },
+  {
+   "answer": "Paddle sweep",
+   "tier": 3
+  },
+  {
+   "answer": "Switch hit",
+   "tier": 3
+  },
+  {
+   "answer": "Helicopter shot",
+   "aliases": [
+    "Helicopter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dilscoop",
+   "aliases": [
+    "Scoop",
+    "Ramp",
+    "Ramp shot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edge",
+   "aliases": [
+    "Nick",
+    "Outside edge",
+    "Thick edge",
+    "Thin edge",
+    "Inside edge",
+    "Nicked it",
+    "Snick",
+    "Feather"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sledging",
+   "aliases": [
+    "Sledge",
+    "Sledged",
+    "Mental disintegration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Appeal",
+   "aliases": [
+    "Howzat",
+    "How's that",
+    "Owzat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umpire",
+   "tier": 3,
+   "aliases": [
+    "Umpires",
+    "Ump",
+    "TV umpire",
+    "Match referee",
+    "Square leg umpire"
+   ]
+  },
+  {
+   "answer": "Third umpire",
+   "tier": 3
+  },
+  {
+   "answer": "DRS",
+   "tier": 3,
+   "aliases": [
+    "Review",
+    "Decision Review System",
+    "Umpire's call"
+   ]
+  },
+  {
+   "answer": "Hawk-Eye",
+   "aliases": [
+    "Ball tracking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snicko",
+   "tier": 3,
+   "aliases": [
+    "Snickometer",
+    "UltraEdge",
+    "Real-Time Snicko",
+    "RTS"
+   ]
+  },
+  {
+   "answer": "Hot Spot",
+   "tier": 3
+  },
+  {
+   "answer": "Crease",
+   "tier": 3,
+   "aliases": [
+    "Popping crease",
+    "Bowling crease"
+   ]
+  },
+  {
+   "answer": "Return crease",
+   "tier": 3
+  },
+  {
+   "answer": "Stance",
+   "aliases": [
+    "Guard",
+    "Taking guard",
+    "Middle and leg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nelson",
+   "aliases": [
+    "Double Nelson",
+    "111",
+    "222",
+    "Triple Nelson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pair",
+   "tier": 3,
+   "aliases": [
+    "Spectacles"
+   ]
+  },
+  {
+   "answer": "King pair",
+   "tier": 3
+  },
+  {
+   "answer": "Five-for",
+   "aliases": [
+    "Five-wicket haul",
+    "Fifer",
+    "Five-fer",
+    "Michelle",
+    "Michelle Pfeiffer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Double century",
+   "tier": 3,
+   "aliases": [
+    "Double hundred",
+    "Double ton",
+    "200"
+   ]
+  },
+  {
+   "answer": "Triple century",
+   "tier": 3,
+   "aliases": [
+    "Triple hundred",
+    "300"
+   ]
+  },
+  {
+   "answer": "Fifty",
+   "aliases": [
+    "Half century"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strike rate",
+   "tier": 3
+  },
+  {
+   "answer": "Run rate",
+   "tier": 3,
+   "aliases": [
+    "Required run rate"
+   ]
+  },
+  {
+   "answer": "Economy rate",
+   "tier": 3,
+   "aliases": [
+    "Economy"
+   ]
+  },
+  {
+   "answer": "Average",
+   "aliases": [
+    "Batting average",
+    "Bowling average"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Test",
+   "tier": 3,
+   "aliases": [
+    "Test match",
+    "Test cricket",
+    "Tests",
+    "Five-day cricket"
+   ]
+  },
+  {
+   "answer": "ODI",
+   "tier": 3,
+   "aliases": [
+    "One Day International",
+    "One-dayer",
+    "One-day cricket"
+   ]
+  },
+  {
+   "answer": "T20",
+   "tier": 3,
+   "aliases": [
+    "Twenty20",
+    "T20I"
+   ]
+  },
+  {
+   "answer": "Ashes",
+   "aliases": [
+    "Ashes series",
+    "Ashes urn",
+    "Little urn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baggy green",
+   "aliases": [
+    "Baggy greens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rain delay",
+   "tier": 3,
+   "aliases": [
+    "Rain stopped play",
+    "Bad light stopped play"
+   ]
+  },
+  {
+   "answer": "Bad light",
+   "tier": 3
+  },
+  {
+   "answer": "Dot ball",
+   "aliases": [
+    "Dot balls",
+    "Dot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Super over",
+   "tier": 3
+  },
+  {
+   "answer": "Jaffa",
+   "aliases": [
+    "Peach",
+    "Ripper",
+    "Snorter",
+    "Unplayable delivery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carrom ball",
+   "tier": 3
+  },
+  {
+   "answer": "Knuckle ball",
+   "tier": 3
+  },
+  {
+   "answer": "Slower ball",
+   "aliases": [
+    "Slower one",
+    "Off-cutter",
+    "Leg-cutter",
+    "Cutter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ball tampering",
+   "aliases": [
+    "Sandpapergate",
+    "Sandpaper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walking",
+   "aliases": [
+    "Walk",
+    "Walker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cherry",
+   "tier": 3
+  },
+  {
+   "answer": "Pyjama cricket",
+   "aliases": [
+    "Whites",
+    "Coloured clothing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grubber",
+   "aliases": [
+    "Underarm",
+    "Underarm delivery",
+    "Underarm bowling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Backyard cricket",
+   "tier": 4,
+   "aliases": [
+    "Street cricket",
+    "Beach cricket",
+    "Tippity run"
+   ]
+  },
+  {
+   "answer": "Tip and run",
+   "tier": 4,
+   "aliases": [
+    "Tippy-go"
+   ]
+  },
+  {
+   "answer": "Leg theory",
+   "aliases": [
+    "Leg trap",
+    "Bodyline",
+    "Fast leg theory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Lunch",
+    "Drinks break",
+    "Drinks",
+    "Stumps drawn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timed out",
+   "tier": 6,
+   "lore": "A batter must be ready within minutes of a wicket falling. In 2023 Angelo Mathews became the first man in men's international cricket given out this way."
+  },
+  {
+   "answer": "Slips",
+   "tier": 2,
+   "aliases": [
+    "Slip",
+    "Slip cordon",
+    "First slip",
+    "Second slip",
+    "Third slip",
+    "Fourth slip"
+   ]
+  },
+  {
+   "answer": "Gully",
+   "tier": 2
+  },
+  {
+   "answer": "Point",
+   "tier": 2,
+   "aliases": [
+    "Backward point",
+    "Cover point"
+   ]
+  },
+  {
+   "answer": "Mid-off",
+   "tier": 2
+  },
+  {
+   "answer": "Mid-on",
+   "tier": 2
+  },
+  {
+   "answer": "Square leg",
+   "tier": 2,
+   "aliases": [
+    "Backward square leg"
+   ]
+  },
+  {
+   "answer": "Fine leg",
+   "tier": 2,
+   "aliases": [
+    "Deep fine leg"
+   ]
+  },
+  {
+   "answer": "Third man",
+   "tier": 2,
+   "aliases": [
+    "Short third man"
+   ]
+  },
+  {
+   "answer": "Cover",
+   "tier": 2,
+   "aliases": [
+    "Covers",
+    "Extra cover",
+    "Short cover",
+    "Covers on",
+    "Covers off"
+   ]
+  },
+  {
+   "answer": "Silly point",
+   "tier": 2
+  },
+  {
+   "answer": "Silly mid-off",
+   "tier": 2
+  },
+  {
+   "answer": "Short leg",
+   "tier": 2,
+   "aliases": [
+    "Bat pad",
+    "Forward short leg"
+   ]
+  },
+  {
+   "answer": "Mid-wicket",
+   "tier": 2,
+   "aliases": [
+    "Deep midwicket"
+   ]
+  },
+  {
+   "answer": "Long on",
+   "tier": 2
+  },
+  {
+   "answer": "Long off",
+   "tier": 2
+  },
+  {
+   "answer": "Deep square leg",
+   "tier": 2
+  },
+  {
+   "answer": "Long leg",
+   "tier": 2
+  },
+  {
+   "answer": "Leg slip",
+   "tier": 2
+  },
+  {
+   "answer": "Fly slip",
+   "tier": 2
+  },
+  {
+   "answer": "Cow corner",
+   "tier": 2
+  },
+  {
+   "answer": "Retired",
+   "tier": 2,
+   "aliases": [
+    "Retired not out"
+   ]
+  },
+  {
+   "answer": "Duckworth-Lewis-Stern",
+   "tier": 3,
+   "aliases": [
+    "DL method"
+   ]
+  },
+  {
+   "answer": "Ten-for",
+   "tier": 3,
+   "aliases": [
+    "Ten wicket match"
+   ]
+  },
+  {
+   "answer": "Silly mid-on",
+   "tier": 3
+  },
+  {
+   "answer": "Deep cover",
+   "tier": 3
+  },
+  {
+   "answer": "Sweeper",
+   "tier": 3,
+   "aliases": [
+    "Sweeper cover"
+   ]
+  },
+  {
+   "answer": "Leg gully",
+   "tier": 3
+  },
+  {
+   "answer": "Short fine leg",
+   "tier": 3
+  },
+  {
+   "answer": "Long stop",
+   "tier": 3
+  },
+  {
+   "answer": "Bowler's end",
+   "tier": 3,
+   "aliases": [
+    "Striker's end",
+    "Non-striker",
+    "Striker",
+    "Runner"
+   ]
+  },
+  {
+   "answer": "Innings",
+   "tier": 3,
+   "aliases": [
+    "Inning",
+    "First innings",
+    "Second innings"
+   ]
+  },
+  {
+   "answer": "Run",
+   "tier": 3,
+   "aliases": [
+    "Runs",
+    "Single",
+    "Quick single",
+    "Two",
+    "Three",
+    "Overthrow",
+    "Overthrows",
+    "All run four",
+    "Five penalty runs",
+    "Penalty runs"
+   ]
+  },
+  {
+   "answer": "Partnership",
+   "tier": 3,
+   "aliases": [
+    "Stand"
+   ]
+  },
+  {
+   "answer": "Not out",
+   "tier": 3,
+   "aliases": [
+    "Unbeaten",
+    "Red-inker"
+   ]
+  },
+  {
+   "answer": "Draw",
+   "tier": 3,
+   "aliases": [
+    "Drawn match",
+    "Tie",
+    "Tied match",
+    "Tied Test"
+   ]
+  },
+  {
+   "answer": "Win by an innings",
+   "tier": 3
+  },
+  {
+   "answer": "Follow-on enforced",
+   "tier": 3
+  },
+  {
+   "answer": "Declaration bowling",
+   "tier": 3
+  },
+  {
+   "answer": "Pitch",
+   "tier": 3,
+   "aliases": [
+    "Wicket square",
+    "Square",
+    "Deck",
+    "Track",
+    "Strip"
+   ]
+  },
+  {
+   "answer": "Green top",
+   "tier": 3,
+   "aliases": [
+    "Dustbowl",
+    "Road",
+    "Flat track",
+    "Featherbed",
+    "Sticky wicket",
+    "Sticky dog",
+    "Turner",
+    "Raging turner"
+   ]
+  },
+  {
+   "answer": "Roller",
+   "tier": 3,
+   "aliases": [
+    "Heavy roller",
+    "Light roller"
+   ]
+  },
+  {
+   "answer": "Sight screen",
+   "tier": 3
+  },
+  {
+   "answer": "Scoreboard",
+   "tier": 3,
+   "aliases": [
+    "Scorer",
+    "Scorers",
+    "Scorecard",
+    "Scorebook"
+   ]
+  },
+  {
+   "answer": "Boundary rope",
+   "tier": 3,
+   "aliases": [
+    "Rope",
+    "Fence"
+   ]
+  },
+  {
+   "answer": "Pavilion",
+   "tier": 3,
+   "aliases": [
+    "Pavvy",
+    "Members",
+    "Long Room"
+   ]
+  },
+  {
+   "answer": "Nets",
+   "tier": 3,
+   "aliases": [
+    "Net session",
+    "Throwdowns"
+   ]
+  },
+  {
+   "answer": "Twelfth man",
+   "tier": 3,
+   "aliases": [
+    "12th man",
+    "Substitute fielder",
+    "Concussion substitute",
+    "Concussion sub"
+   ]
+  },
+  {
+   "answer": "Captain",
+   "tier": 3,
+   "aliases": [
+    "Skipper",
+    "Vice-captain"
+   ]
+  },
+  {
+   "answer": "Toss",
+   "tier": 3,
+   "aliases": [
+    "Coin toss",
+    "Bat first",
+    "Bowl first",
+    "Put in to bat"
+   ]
+  },
+  {
+   "answer": "New ball",
+   "tier": 3,
+   "aliases": [
+    "Second new ball",
+    "Old ball"
+   ]
+  },
+  {
+   "answer": "Shine",
+   "tier": 3,
+   "aliases": [
+    "Shining the ball",
+    "Spit and polish"
+   ]
+  },
+  {
+   "answer": "Lacquer",
+   "tier": 3
+  },
+  {
+   "answer": "Seam position",
+   "tier": 3,
+   "aliases": [
+    "Upright seam",
+    "Wobble seam",
+    "Scrambled seam"
+   ]
+  },
+  {
+   "answer": "Line and length",
+   "tier": 3,
+   "aliases": [
+    "Good length",
+    "Back of a length",
+    "Short of a length",
+    "Full",
+    "Short ball",
+    "Short-pitched"
+   ]
+  },
+  {
+   "answer": "Corridor of uncertainty",
+   "tier": 3
+  },
+  {
+   "answer": "Fourth stump line",
+   "tier": 3
+  },
+  {
+   "answer": "Round the wicket",
+   "tier": 3,
+   "aliases": [
+    "Over the wicket"
+   ]
+  },
+  {
+   "answer": "Arm ball",
+   "tier": 3
+  },
+  {
+   "answer": "Chinaman",
+   "tier": 3,
+   "aliases": [
+    "Left-arm wrist spin",
+    "Left-arm unorthodox",
+    "Left-arm orthodox"
+   ]
+  },
+  {
+   "answer": "Forward defence",
+   "tier": 3,
+   "aliases": [
+    "Forward defensive",
+    "Block",
+    "Blocker",
+    "Stonewall",
+    "Stonewaller"
+   ]
+  },
+  {
+   "answer": "Front foot",
+   "tier": 3,
+   "aliases": [
+    "Back foot",
+    "Footwork",
+    "Use your feet",
+    "Dancing down the wicket",
+    "Charge"
+   ]
+  },
+  {
+   "answer": "Leave",
+   "tier": 3,
+   "aliases": [
+    "Shoulder arms",
+    "Padding up"
+   ]
+  },
+  {
+   "answer": "Slog",
+   "tier": 3,
+   "aliases": [
+    "Slogger",
+    "Heave",
+    "Agricultural shot",
+    "Cow shot",
+    "Hoick"
+   ]
+  },
+  {
+   "answer": "Glance",
+   "tier": 3,
+   "aliases": [
+    "Leg glance",
+    "Flick",
+    "Wristy flick"
+   ]
+  },
+  {
+   "answer": "Dab",
+   "tier": 3,
+   "aliases": [
+    "Late dab",
+    "Steer",
+    "Nudge",
+    "Nurdle",
+    "Nurdling"
+   ]
+  },
+  {
+   "answer": "Lofted drive",
+   "tier": 3,
+   "aliases": [
+    "Loft",
+    "Over the top"
+   ]
+  },
+  {
+   "answer": "French cut",
+   "tier": 3,
+   "aliases": [
+    "Chinese cut",
+    "Harrow drive",
+    "Edge through the slips"
+   ]
+  },
+  {
+   "answer": "Duck the bouncer",
+   "tier": 3,
+   "aliases": [
+    "Duck and weave"
+   ]
+  },
+  {
+   "answer": "Wear one",
+   "tier": 3,
+   "aliases": [
+    "Hit on the helmet"
+   ]
+  },
+  {
+   "answer": "Pads",
+   "tier": 3,
+   "aliases": [
+    "Leg pads",
+    "Thigh pad",
+    "Box",
+    "Abdominal guard",
+    "Helmet",
+    "Gloves",
+    "Batting gloves",
+    "Arm guard",
+    "Chest guard"
+   ]
+  },
+  {
+   "answer": "Spikes",
+   "tier": 3
+  },
+  {
+   "answer": "Cap",
+   "tier": 3,
+   "aliases": [
+    "Sun hat",
+    "Floppy hat"
+   ]
+  },
+  {
+   "answer": "Sunscreen",
+   "tier": 3,
+   "aliases": [
+    "Zinc",
+    "Zinc cream"
+   ]
+  },
+  {
+   "answer": "Border-Gavaskar Trophy",
+   "tier": 3,
+   "aliases": [
+    "Border Gavaskar"
+   ]
+  },
+  {
+   "answer": "Frank Worrell Trophy",
+   "tier": 3,
+   "aliases": [
+    "Worrell Trophy"
+   ]
+  },
+  {
+   "answer": "Chappell-Hadlee",
+   "tier": 3,
+   "aliases": [
+    "Chappell–Hadlee Trophy"
+   ]
+  },
+  {
+   "answer": "Sheffield Shield",
+   "tier": 3,
+   "aliases": [
+    "Shield"
+   ]
+  },
+  {
+   "answer": "Marsh Cup",
+   "tier": 3,
+   "aliases": [
+    "One-Day Cup"
+   ]
+  },
+  {
+   "answer": "Big Bash",
+   "tier": 3,
+   "aliases": [
+    "BBL",
+    "Big Bash League",
+    "WBBL"
+   ]
+  },
+  {
+   "answer": "IPL",
+   "tier": 3,
+   "aliases": [
+    "Indian Premier League"
+   ]
+  },
+  {
+   "answer": "County Championship",
+   "tier": 3,
+   "aliases": [
+    "County cricket"
+   ]
+  },
+  {
+   "answer": "World Cup",
+   "tier": 3,
+   "aliases": [
+    "Cricket World Cup",
+    "World Test Championship",
+    "WTC",
+    "Champions Trophy",
+    "T20 World Cup"
+   ]
+  },
+  {
+   "answer": "Boxing Day Test",
+   "tier": 3,
+   "aliases": [
+    "Sydney Test",
+    "New Year's Test",
+    "Pink Test",
+    "Gabba Test",
+    "Day-night Test"
+   ]
+  },
+  {
+   "answer": "Lord's",
+   "tier": 3,
+   "aliases": [
+    "Home of cricket",
+    "MCG",
+    "G",
+    "SCG",
+    "Gabba",
+    "WACA",
+    "Adelaide Oval",
+    "Eden Gardens",
+    "Wankhede"
+   ]
+  },
+  {
+   "answer": "MCC",
+   "tier": 3,
+   "aliases": [
+    "Marylebone Cricket Club",
+    "Laws of Cricket",
+    "Spirit of cricket"
+   ]
+  },
+  {
+   "answer": "ICC",
+   "tier": 3,
+   "aliases": [
+    "International Cricket Council"
+   ]
+  },
+  {
+   "answer": "Wisden",
+   "tier": 3,
+   "aliases": [
+    "Wisden Cricketers' Almanack",
+    "Bible of cricket"
+   ]
+  },
+  {
+   "answer": "Ferret",
+   "tier": 3,
+   "lore": "A batter so bad he comes in after the rabbits. Worse than a tail-ender."
+  },
+  {
+   "answer": "Ball of the Century",
+   "tier": 3,
+   "aliases": [
+    "Gatting ball"
+   ],
+   "lenient": [
+    {
+     "line": "Warne's first ball in Ashes cricket, 1993. A delivery, near enough a term. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Underarm incident",
+   "tier": 3,
+   "aliases": [
+    "Underarm 1981"
+   ],
+   "lenient": [
+    {
+     "line": "Trevor Chappell's grubber, 1981. The deep still talks about it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bodyline series",
+   "tier": 3
+  },
+  {
+   "answer": "Tied Test 1960",
+   "tier": 3
+  },
+  {
+   "answer": "Miracle of Headingley",
+   "tier": 3,
+   "aliases": [
+    "Headingley 1981",
+    "Headingley 2019"
+   ]
+  },
+  {
+   "answer": "Centurion",
+   "tier": 3
+  },
+  {
+   "answer": "Golden arm",
+   "tier": 3
+  },
+  {
+   "answer": "Death bowler",
+   "tier": 3,
+   "aliases": [
+    "Death overs",
+    "At the death"
+   ]
+  },
+  {
+   "answer": "Middle overs",
+   "tier": 3
+  },
+  {
+   "answer": "Finisher",
+   "tier": 3
+  },
+  {
+   "answer": "Anchor",
+   "tier": 3
+  },
+  {
+   "answer": "Floater",
+   "tier": 3
+  },
+  {
+   "answer": "Impact player",
+   "tier": 3
+  },
+  {
+   "answer": "Strategic timeout",
+   "tier": 3
+  },
+  {
+   "answer": "Dibbly dobbly",
+   "tier": 3,
+   "aliases": [
+    "Dibbly-dobblers"
+   ]
+  },
+  {
+   "answer": "Buffet bowling",
+   "tier": 3,
+   "aliases": [
+    "Pies",
+    "Pie chucker",
+    "Filth"
+   ]
+  },
+  {
+   "answer": "Long hop",
+   "tier": 3,
+   "aliases": [
+    "Rank long hop"
+   ]
+  },
+  {
+   "answer": "Half-volley",
+   "tier": 3
+  },
+  {
+   "answer": "Beehive",
+   "tier": 3,
+   "aliases": [
+    "Wagon wheel",
+    "Pitch map",
+    "Worm",
+    "Manhattan"
+   ]
+  },
+  {
+   "answer": "Net run rate",
+   "tier": 3,
+   "aliases": [
+    "NRR"
+   ]
+  },
+  {
+   "answer": "Bonus points",
+   "tier": 3
+  },
+  {
+   "answer": "Run chase",
+   "tier": 3,
+   "aliases": [
+    "Chase",
+    "Chasing"
+   ]
+  },
+  {
+   "answer": "Collapse",
+   "tier": 3,
+   "aliases": [
+    "Batting collapse"
+   ]
+  },
+  {
+   "answer": "Rearguard",
+   "tier": 3,
+   "aliases": [
+    "Rearguard action",
+    "Last-wicket stand",
+    "Tenth-wicket stand"
+   ]
+  },
+  {
+   "answer": "Slog overs",
+   "tier": 3
+  },
+  {
+   "answer": "Nervous nineties",
+   "tier": 3,
+   "aliases": [
+    "Nervous 90s",
+    "Nineties"
+   ]
+  },
+  {
+   "answer": "Maiden century",
+   "tier": 3
+  },
+  {
+   "answer": "Golden pair",
+   "tier": 3
+  },
+  {
+   "answer": "Number eleven",
+   "tier": 3
+  },
+  {
+   "answer": "First drop",
+   "tier": 3,
+   "aliases": [
+    "Number three",
+    "Second drop"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cricket",
+   "reason": "That is the game itself. Which term?"
+  }
+ ],
+ "section": "Word play"
+}

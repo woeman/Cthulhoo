@@ -1,0 +1,907 @@
+{
+ "id": "accounting-fridge-things",
+ "text": "Name something you would find in a fridge.",
+ "category": "food",
+ "flavor": "Open the door, the light comes on, the hum goes quiet. Something at the back has been there a while.",
+ "rules": "Any food, drink or thing you would usually keep in the fridge or freezer, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Mylk",
+    "Milk bottle",
+    "Carton of milk",
+    "Almond milk",
+    "Oat milk",
+    "Soy milk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Chese",
+    "Cheddar",
+    "Cheese slices",
+    "Grated cheese",
+    "Tasty cheese"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Butter",
+   "aliases": [
+    "Margarine",
+    "Marg",
+    "Spread",
+    "Buttter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eggs",
+   "aliases": [
+    "Egg",
+    "Eggz",
+    "Carton of eggs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yoghurt",
+   "aliases": [
+    "Yogurt",
+    "Yoghert",
+    "Yogourt",
+    "Yogurts",
+    "Yoghurts",
+    "Frozen yoghurt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Juice",
+   "aliases": [
+    "Orange juice",
+    "OJ",
+    "Apple juice",
+    "Juise",
+    "Fruit juice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ham",
+   "aliases": [
+    "Bacon",
+    "Salami",
+    "Sliced meat",
+    "Deli meat",
+    "Cold meat",
+    "Devon",
+    "Fritz",
+    "Polony",
+    "Luncheon meat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vegetables",
+   "aliases": [
+    "Veggies",
+    "Vegies",
+    "Veg",
+    "Vegetable",
+    "Vegtables",
+    "Vegetables drawer",
+    "Crisper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Fruits",
+    "Froot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Gelato",
+    "Ice creem"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Cold water",
+    "Water bottle",
+    "Water jug",
+    "Sparkling water",
+    "Soda water",
+    "Mineral water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soft drink",
+   "aliases": [
+    "Coke",
+    "Lemonade",
+    "Fanta",
+    "Sprite",
+    "Pepsi",
+    "Fizzy drink",
+    "Soda",
+    "Pop",
+    "Cans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lettuce",
+   "aliases": [
+    "Salad",
+    "Salad leaves",
+    "Spinach",
+    "Rocket",
+    "Iceberg lettuce",
+    "Cos lettuce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carrot",
+   "tier": 2,
+   "aliases": [
+    "Carrots"
+   ]
+  },
+  {
+   "answer": "Celery",
+   "tier": 2
+  },
+  {
+   "answer": "Cucumber",
+   "tier": 2
+  },
+  {
+   "answer": "Tomato",
+   "tier": 2,
+   "aliases": [
+    "Tomatoes"
+   ]
+  },
+  {
+   "answer": "Capsicum",
+   "tier": 2
+  },
+  {
+   "answer": "Broccoli",
+   "tier": 2,
+   "aliases": [
+    "Brocolli"
+   ]
+  },
+  {
+   "answer": "Zucchini",
+   "tier": 2
+  },
+  {
+   "answer": "Mushrooms",
+   "tier": 2,
+   "aliases": [
+    "Mushroom"
+   ]
+  },
+  {
+   "answer": "Corn",
+   "tier": 2
+  },
+  {
+   "answer": "Cauliflower",
+   "tier": 2
+  },
+  {
+   "answer": "Cabbage",
+   "tier": 2
+  },
+  {
+   "answer": "Beans",
+   "tier": 2
+  },
+  {
+   "answer": "Spring onion",
+   "tier": 2
+  },
+  {
+   "answer": "Herbs",
+   "tier": 2
+  },
+  {
+   "answer": "Apple",
+   "tier": 2,
+   "aliases": [
+    "Apples"
+   ]
+  },
+  {
+   "answer": "Grapes",
+   "tier": 2
+  },
+  {
+   "answer": "Strawberries",
+   "tier": 2,
+   "aliases": [
+    "Strawberry"
+   ]
+  },
+  {
+   "answer": "Blueberries",
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "tier": 2
+  },
+  {
+   "answer": "Rockmelon",
+   "tier": 2
+  },
+  {
+   "answer": "Oranges",
+   "tier": 2,
+   "aliases": [
+    "Orange"
+   ]
+  },
+  {
+   "answer": "Lemon",
+   "tier": 2,
+   "aliases": [
+    "Lemons"
+   ]
+  },
+  {
+   "answer": "Lime",
+   "tier": 2,
+   "aliases": [
+    "Limes"
+   ]
+  },
+  {
+   "answer": "Kiwi fruit",
+   "tier": 2
+  },
+  {
+   "answer": "Pear",
+   "tier": 2,
+   "aliases": [
+    "Pears"
+   ]
+  },
+  {
+   "answer": "Cherries",
+   "tier": 2
+  },
+  {
+   "answer": "Peaches",
+   "tier": 2
+  },
+  {
+   "answer": "Plums",
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
+   "tier": 2,
+   "aliases": [
+    "Mangoes"
+   ]
+  },
+  {
+   "answer": "Pineapple",
+   "tier": 2
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Roast chicken",
+    "Chicken breast",
+    "Chicken nuggets",
+    "Nuggets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meat",
+   "aliases": [
+    "Steak",
+    "Mince",
+    "Sausages",
+    "Snags",
+    "Lamb chops",
+    "Chops",
+    "Beef",
+    "Pork",
+    "Raw meat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Salmon",
+    "Fish fingers",
+    "Prawns",
+    "Smoked salmon",
+    "Tuna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leftovers",
+   "aliases": [
+    "Leftover pizza",
+    "Leftover pasta",
+    "Last night's dinner",
+    "Takeaway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sauce",
+   "aliases": [
+    "Tomato sauce",
+    "Ketchup",
+    "BBQ sauce",
+    "Barbecue sauce",
+    "Mayo",
+    "Mayonnaise",
+    "Aioli",
+    "Sweet chilli sauce",
+    "Soy sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mustard",
+   "aliases": [
+    "Relish",
+    "Chutney",
+    "Pickles",
+    "Gherkins",
+    "Pickled onions",
+    "Olives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jam",
+   "aliases": [
+    "Jams",
+    "Marmalade",
+    "Vegemite",
+    "Peanut butter",
+    "Honey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "aliases": [
+    "Custard",
+    "Pudding",
+    "Dessert",
+    "Trifle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cream",
+   "aliases": [
+    "Thickened cream",
+    "Whipped cream",
+    "Sour cream",
+    "Cream cheese",
+    "Philadelphia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dip",
+   "aliases": [
+    "Dips",
+    "Hummus",
+    "Houmous",
+    "Tzatziki",
+    "French onion dip",
+    "Guacamole",
+    "Salsa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frozen peas",
+   "tier": 2,
+   "aliases": [
+    "Peas"
+   ]
+  },
+  {
+   "answer": "Frozen chips",
+   "tier": 2,
+   "aliases": [
+    "Oven chips"
+   ]
+  },
+  {
+   "answer": "Frozen pizza",
+   "tier": 2
+  },
+  {
+   "answer": "Frozen veggies",
+   "tier": 2
+  },
+  {
+   "answer": "Ice cubes",
+   "tier": 2,
+   "aliases": [
+    "Ice"
+   ]
+  },
+  {
+   "answer": "Ice blocks",
+   "tier": 2,
+   "aliases": [
+    "Icy poles",
+    "Iceblock"
+   ]
+  },
+  {
+   "answer": "Frozen berries",
+   "tier": 2
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Birthday cake",
+    "Cheesecake",
+    "Pavlova",
+    "Pav",
+    "Slice",
+    "Tart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate",
+   "aliases": [
+    "Chocolates",
+    "Chocolate bar",
+    "Choc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Wraps",
+    "Tortillas",
+    "Pita",
+    "Bagels",
+    "Crumpets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pasta",
+   "aliases": [
+    "Fresh pasta",
+    "Gnocchi",
+    "Noodles",
+    "Rice",
+    "Cooked rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tofu",
+   "aliases": [
+    "Tempeh",
+    "Falafel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandwich",
+   "aliases": [
+    "Sandwiches",
+    "School lunch",
+    "Lunchbox",
+    "Packed lunch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wine",
+   "aliases": [
+    "Beer",
+    "Champagne",
+    "Bubbles",
+    "Cider",
+    "Drinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iced coffee",
+   "aliases": [
+    "Iced tea",
+    "Cold brew",
+    "Kombucha",
+    "Flavoured milk",
+    "Chocolate milk",
+    "Strawberry milk",
+    "Big M",
+    "Oak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Medication",
+    "Insulin",
+    "Antibiotics",
+    "Eye drops",
+    "Vaccine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnets",
+   "aliases": [
+    "Fridge magnets",
+    "Magnet",
+    "Drawings",
+    "Kids' drawings",
+    "Shopping list",
+    "Calendar",
+    "Photos",
+    "Notes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light",
+   "aliases": [
+    "Fridge light",
+    "Shelves",
+    "Shelf",
+    "Crisper drawer",
+    "Door shelf",
+    "Egg tray",
+    "Ice tray",
+    "Ice cube tray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mould",
+   "aliases": [
+    "Mold",
+    "Mouldy cheese",
+    "Old food",
+    "Something smelly",
+    "Science experiment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baking soda",
+   "aliases": [
+    "Bicarb",
+    "Bicarbonate of soda",
+    "Box of bicarb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice pack",
+   "aliases": [
+    "Ice packs",
+    "Ice brick",
+    "Freezer pack",
+    "Cooler brick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Ginger",
+    "Chillies",
+    "Chilli",
+    "Lemongrass",
+    "Curry paste",
+    "Pesto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sushi",
+   "aliases": [
+    "Dumplings",
+    "Spring rolls",
+    "Samosas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pie",
+   "aliases": [
+    "Pies",
+    "Meat pie",
+    "Sausage rolls",
+    "Quiche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soup",
+   "aliases": [
+    "Stock",
+    "Broth",
+    "Gravy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cordial",
+   "aliases": [
+    "Jug of cordial",
+    "Iced water jug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tub",
+   "aliases": [
+    "Tubs",
+    "Containers",
+    "Tupperware",
+    "Takeaway containers",
+    "Lunch boxes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kimchi",
+   "tier": 3
+  },
+  {
+   "answer": "Sauerkraut",
+   "tier": 3
+  },
+  {
+   "answer": "Miso",
+   "tier": 3,
+   "aliases": [
+    "Miso paste"
+   ]
+  },
+  {
+   "answer": "Fish sauce",
+   "tier": 3
+  },
+  {
+   "answer": "Oyster sauce",
+   "tier": 3
+  },
+  {
+   "answer": "Hoisin",
+   "tier": 3
+  },
+  {
+   "answer": "Tahini",
+   "tier": 3
+  },
+  {
+   "answer": "Harissa",
+   "tier": 3
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 3
+  },
+  {
+   "answer": "Feta",
+   "tier": 3
+  },
+  {
+   "answer": "Haloumi",
+   "tier": 3,
+   "aliases": [
+    "Halloumi"
+   ]
+  },
+  {
+   "answer": "Brie",
+   "tier": 3
+  },
+  {
+   "answer": "Camembert",
+   "tier": 3
+  },
+  {
+   "answer": "Parmesan",
+   "tier": 3
+  },
+  {
+   "answer": "Mozzarella",
+   "tier": 3,
+   "aliases": [
+    "Mozarella"
+   ]
+  },
+  {
+   "answer": "Ricotta",
+   "tier": 3
+  },
+  {
+   "answer": "Blue cheese",
+   "tier": 3
+  },
+  {
+   "answer": "Bocconcini",
+   "tier": 3
+  },
+  {
+   "answer": "Cottage cheese",
+   "tier": 3
+  },
+  {
+   "answer": "Pate",
+   "tier": 3
+  },
+  {
+   "answer": "Caviar",
+   "tier": 3
+  },
+  {
+   "answer": "Anchovies",
+   "tier": 3
+  },
+  {
+   "answer": "Capers",
+   "tier": 3
+  },
+  {
+   "answer": "Smoked oysters",
+   "tier": 3
+  },
+  {
+   "answer": "Mussels",
+   "tier": 3
+  },
+  {
+   "answer": "Crab sticks",
+   "tier": 3,
+   "aliases": [
+    "Seafood sticks"
+   ]
+  },
+  {
+   "answer": "Yeast",
+   "tier": 3,
+   "aliases": [
+    "Fresh yeast"
+   ]
+  },
+  {
+   "answer": "Puff pastry",
+   "tier": 3,
+   "aliases": [
+    "Pastry"
+   ]
+  },
+  {
+   "answer": "Filo pastry",
+   "tier": 3
+  },
+  {
+   "answer": "Pizza dough",
+   "tier": 3
+  },
+  {
+   "answer": "Cookie dough",
+   "tier": 3
+  },
+  {
+   "answer": "Film",
+   "tier": 3,
+   "aliases": [
+    "Camera film"
+   ]
+  },
+  {
+   "answer": "Nail polish",
+   "tier": 3
+  },
+  {
+   "answer": "Batteries",
+   "tier": 3
+  },
+  {
+   "answer": "Seeds",
+   "tier": 3
+  },
+  {
+   "answer": "Flour",
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate chips",
+   "tier": 3
+  },
+  {
+   "answer": "Nuts",
+   "tier": 3
+  },
+  {
+   "answer": "Breast milk",
+   "tier": 3,
+   "aliases": [
+    "Expressed milk"
+   ]
+  },
+  {
+   "answer": "Baby food",
+   "tier": 3
+  },
+  {
+   "answer": "Baby formula",
+   "tier": 3
+  },
+  {
+   "answer": "Probiotics",
+   "tier": 3
+  },
+  {
+   "answer": "Vitamin drinks",
+   "tier": 3
+  },
+  {
+   "answer": "Butter dish",
+   "tier": 3
+  },
+  {
+   "answer": "Egg holder",
+   "tier": 3
+  },
+  {
+   "answer": "Lumpfish roe",
+   "tier": 6,
+   "lore": "Small dyed fish eggs sold in jars as cheap caviar. The lumpfish itself is a round sea fish that clings to rocks with a sucker on its belly."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Freezer",
+    "Oven",
+    "Microwave",
+    "Kettle",
+    "Toaster",
+    "Kitchen"
+   ],
+   "reason": "The fridge itself, or something that lives outside it."
+  }
+ ],
+ "section": "Starters"
+}

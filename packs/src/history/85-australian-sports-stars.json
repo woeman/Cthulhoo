@@ -1,0 +1,2024 @@
+{
+ "id": "history-australian-sports-stars",
+ "text": "Name a famous Australian sportsperson.",
+ "category": "sport",
+ "flavor": "Swimmers, cricketers and footy legends. The deep has watched Australians in the water longer than anyone.",
+ "rules": "Any Australian sportsman or sportswoman, past or present, from any sport, by name.",
+ "answers": [
+  {
+   "answer": "Don Bradman",
+   "aliases": [
+    "Bradman",
+    "Sir Donald Bradman",
+    "The Don",
+    "Donald Bradman",
+    "Don Bradmen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cathy Freeman",
+   "aliases": [
+    "Freeman",
+    "Catherine Freeman",
+    "Kathy Freeman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ian Thorpe",
+   "aliases": [
+    "Thorpe",
+    "Thorpedo",
+    "Thorpey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shane Warne",
+   "aliases": [
+    "Warne",
+    "Warnie",
+    "Warney",
+    "Shane Warn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ash Barty",
+   "aliases": [
+    "Ashleigh Barty",
+    "Barty",
+    "Ashley Barty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sam Kerr",
+   "aliases": [
+    "Kerr",
+    "Samantha Kerr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dawn Fraser",
+   "tier": 2
+  },
+  {
+   "answer": "Ricky Ponting",
+   "aliases": [
+    "Ponting",
+    "Punter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Waugh",
+   "aliases": [
+    "Mark Waugh",
+    "Waugh",
+    "Tugga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adam Gilchrist",
+   "aliases": [
+    "Gilchrist",
+    "Gilly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glenn McGrath",
+   "aliases": [
+    "McGrath",
+    "Glen McGrath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dennis Lillee",
+   "aliases": [
+    "Lillee",
+    "Dennis Lilly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Smith",
+   "aliases": [
+    "Smudge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pat Cummins",
+   "aliases": [
+    "Cummins",
+    "Patrick Cummins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ellyse Perry",
+   "aliases": [
+    "Perry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Allan Border",
+   "aliases": [
+    "Border"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richie Benaud",
+   "aliases": [
+    "Benaud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shane Watson",
+   "tier": 2
+  },
+  {
+   "answer": "David Warner",
+   "tier": 2,
+   "aliases": [
+    "Warner"
+   ]
+  },
+  {
+   "answer": "Mitchell Starc",
+   "tier": 2
+  },
+  {
+   "answer": "Josh Hazlewood",
+   "tier": 2
+  },
+  {
+   "answer": "Nathan Lyon",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Clarke",
+   "tier": 2,
+   "aliases": [
+    "Pup"
+   ]
+  },
+  {
+   "answer": "Mitchell Johnson",
+   "tier": 2
+  },
+  {
+   "answer": "Justin Langer",
+   "tier": 2
+  },
+  {
+   "answer": "Matthew Hayden",
+   "tier": 2,
+   "aliases": [
+    "Haydos"
+   ]
+  },
+  {
+   "answer": "Brett Lee",
+   "tier": 2,
+   "aliases": [
+    "Binga"
+   ]
+  },
+  {
+   "answer": "Usman Khawaja",
+   "tier": 2
+  },
+  {
+   "answer": "Travis Head",
+   "tier": 2
+  },
+  {
+   "answer": "Marnus Labuschagne",
+   "tier": 2
+  },
+  {
+   "answer": "Rod Laver",
+   "aliases": [
+    "Laver",
+    "The Rocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Evonne Goolagong",
+   "aliases": [
+    "Evonne Goolagong Cawley",
+    "Goolagong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margaret Court",
+   "aliases": [
+    "Court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pat Rafter",
+   "aliases": [
+    "Rafter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lleyton Hewitt",
+   "aliases": [
+    "Hewitt",
+    "Lleyton Hewit",
+    "Leyton Hewitt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nick Kyrgios",
+   "aliases": [
+    "Kyrgios",
+    "Nick Kyrgois",
+    "Kyrgious"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ken Rosewall",
+   "tier": 3
+  },
+  {
+   "answer": "Roy Emerson",
+   "tier": 3
+  },
+  {
+   "answer": "John Newcombe",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Roche",
+   "tier": 3
+  },
+  {
+   "answer": "Alex de Minaur",
+   "tier": 3
+  },
+  {
+   "answer": "Sam Stosur",
+   "tier": 3
+  },
+  {
+   "answer": "Greg Norman",
+   "aliases": [
+    "Norman",
+    "The Shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adam Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Jason Day",
+   "tier": 3
+  },
+  {
+   "answer": "Karrie Webb",
+   "tier": 3
+  },
+  {
+   "answer": "Cameron Smith",
+   "tier": 3
+  },
+  {
+   "answer": "Minjee Lee",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Thomson",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Webber",
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Ricciardo",
+   "tier": 3
+  },
+  {
+   "answer": "Oscar Piastri",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Brabham",
+   "tier": 3
+  },
+  {
+   "answer": "Alan Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Brock",
+   "tier": 3,
+   "aliases": [
+    "Brocky"
+   ]
+  },
+  {
+   "answer": "Craig Lowndes",
+   "tier": 3
+  },
+  {
+   "answer": "Jamie Whincup",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Skaife",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "Casey Stoner",
+   "aliases": [
+    "Mick Doohan",
+    "Wayne Gardner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cadel Evans",
+   "tier": 3
+  },
+  {
+   "answer": "Anna Meares",
+   "tier": 3
+  },
+  {
+   "answer": "Robbie McEwen",
+   "tier": 3
+  },
+  {
+   "answer": "Caleb Ewan",
+   "tier": 3
+  },
+  {
+   "answer": "Kieren Perkins",
+   "tier": 3
+  },
+  {
+   "answer": "Grant Hackett",
+   "tier": 3
+  },
+  {
+   "answer": "Shane Gould",
+   "tier": 3
+  },
+  {
+   "answer": "Libby Trickett",
+   "tier": 3
+  },
+  {
+   "answer": "Leisel Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Emma McKeon",
+   "tier": 3
+  },
+  {
+   "answer": "Ariarne Titmus",
+   "tier": 3
+  },
+  {
+   "answer": "Kaylee McKeown",
+   "tier": 3
+  },
+  {
+   "answer": "Mollie O'Callaghan",
+   "tier": 3
+  },
+  {
+   "answer": "Cate Campbell",
+   "tier": 3
+  },
+  {
+   "answer": "Bronte Campbell",
+   "tier": 3
+  },
+  {
+   "answer": "Murray Rose",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Klim",
+   "tier": 3
+  },
+  {
+   "answer": "Susie O'Neill",
+   "tier": 3
+  },
+  {
+   "answer": "Kyle Chalmers",
+   "tier": 3
+  },
+  {
+   "answer": "Sally Pearson",
+   "tier": 3
+  },
+  {
+   "answer": "Betty Cuthbert",
+   "tier": 3
+  },
+  {
+   "answer": "Marjorie Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Herb Elliott",
+   "tier": 3
+  },
+  {
+   "answer": "Ron Clarke",
+   "tier": 3
+  },
+  {
+   "answer": "Raelene Boyle",
+   "tier": 3
+  },
+  {
+   "answer": "Steve Hooker",
+   "tier": 3
+  },
+  {
+   "answer": "Jana Pittman",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Norman",
+   "tier": 3
+  },
+  {
+   "answer": "Nina Kennedy",
+   "tier": 3
+  },
+  {
+   "answer": "Nicola Olyslagers",
+   "tier": 3
+  },
+  {
+   "answer": "Steven Bradbury",
+   "aliases": [
+    "Bradbury",
+    "Steve Bradbury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torah Bright",
+   "tier": 3
+  },
+  {
+   "answer": "Lydia Lassila",
+   "tier": 3
+  },
+  {
+   "answer": "Alisa Camplin",
+   "tier": 3
+  },
+  {
+   "answer": "Jakara Anthony",
+   "tier": 3
+  },
+  {
+   "answer": "Scotty James",
+   "tier": 3
+  },
+  {
+   "answer": "Layne Beachley",
+   "tier": 3
+  },
+  {
+   "answer": "Mick Fanning",
+   "tier": 3
+  },
+  {
+   "answer": "Stephanie Gilmore",
+   "tier": 3
+  },
+  {
+   "answer": "Tyler Wright",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Occhilupo",
+   "tier": 3
+  },
+  {
+   "answer": "Joel Parkinson",
+   "tier": 3
+  },
+  {
+   "answer": "Kelly Slater",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Kelly Slater is American, but the deep lets it pass this once."
+    }
+   ]
+  },
+  {
+   "answer": "Gary Ablett",
+   "aliases": [
+    "Gary Ablett Jr",
+    "Ablett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leigh Matthews",
+   "aliases": [
+    "Lethal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wayne Carey",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Lockett",
+   "tier": 3,
+   "aliases": [
+    "Lockett"
+   ]
+  },
+  {
+   "answer": "Dustin Martin",
+   "tier": 3,
+   "aliases": [
+    "Dusty"
+   ]
+  },
+  {
+   "answer": "Chris Judd",
+   "tier": 3
+  },
+  {
+   "answer": "James Hird",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Voss",
+   "tier": 3
+  },
+  {
+   "answer": "Nathan Buckley",
+   "tier": 3
+  },
+  {
+   "answer": "Adam Goodes",
+   "tier": 3
+  },
+  {
+   "answer": "Lance Franklin",
+   "tier": 3,
+   "aliases": [
+    "Buddy"
+   ]
+  },
+  {
+   "answer": "Patrick Dangerfield",
+   "tier": 3
+  },
+  {
+   "answer": "Barry Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Matthew Lloyd",
+   "tier": 3
+  },
+  {
+   "answer": "Jason Dunstall",
+   "tier": 3
+  },
+  {
+   "answer": "Ron Barassi",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Whitten",
+   "tier": 3
+  },
+  {
+   "answer": "Haydn Bunton",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Reynolds",
+   "tier": 3
+  },
+  {
+   "answer": "Kevin Bartlett",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Long",
+   "tier": 3
+  },
+  {
+   "answer": "Nicky Winmar",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Harvey",
+   "tier": 3
+  },
+  {
+   "answer": "Jonathan Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Luke Hodge",
+   "tier": 3
+  },
+  {
+   "answer": "Scott Pendlebury",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Bontempelli",
+   "tier": 3,
+   "aliases": [
+    "Bont"
+   ]
+  },
+  {
+   "answer": "Nick Riewoldt",
+   "tier": 3
+  },
+  {
+   "answer": "Daisy Pearce",
+   "tier": 3
+  },
+  {
+   "answer": "Erin Phillips",
+   "tier": 3
+  },
+  {
+   "answer": "Wally Lewis",
+   "tier": 4,
+   "aliases": [
+    "The King"
+   ]
+  },
+  {
+   "answer": "Andrew Johns",
+   "tier": 4,
+   "aliases": [
+    "Joey"
+   ]
+  },
+  {
+   "answer": "Darren Lockyer",
+   "tier": 4
+  },
+  {
+   "answer": "Johnathan Thurston",
+   "tier": 4,
+   "aliases": [
+    "JT"
+   ]
+  },
+  {
+   "answer": "Billy Slater",
+   "tier": 4
+  },
+  {
+   "answer": "Cooper Cronk",
+   "tier": 4
+  },
+  {
+   "answer": "Mal Meninga",
+   "tier": 4
+  },
+  {
+   "answer": "Arthur Beetson",
+   "tier": 4
+  },
+  {
+   "answer": "Clive Churchill",
+   "tier": 4
+  },
+  {
+   "answer": "Reg Gasnier",
+   "tier": 4
+  },
+  {
+   "answer": "Brad Fittler",
+   "tier": 4,
+   "aliases": [
+    "Freddy"
+   ]
+  },
+  {
+   "answer": "Laurie Daley",
+   "tier": 4
+  },
+  {
+   "answer": "Greg Inglis",
+   "tier": 4
+  },
+  {
+   "answer": "Nathan Cleary",
+   "tier": 4
+  },
+  {
+   "answer": "James Tedesco",
+   "tier": 4
+  },
+  {
+   "answer": "Latrell Mitchell",
+   "tier": 4
+  },
+  {
+   "answer": "Jarryd Hayne",
+   "tier": 4
+  },
+  {
+   "answer": "Sonny Bill Williams",
+   "tier": 4
+  },
+  {
+   "answer": "Benji Marshall",
+   "tier": 4
+  },
+  {
+   "answer": "David Campese",
+   "tier": 4,
+   "aliases": [
+    "Campo"
+   ]
+  },
+  {
+   "answer": "John Eales",
+   "tier": 4
+  },
+  {
+   "answer": "George Gregan",
+   "tier": 4
+  },
+  {
+   "answer": "Stephen Larkham",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Ella",
+   "tier": 4
+  },
+  {
+   "answer": "Nick Farr-Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Lynagh",
+   "tier": 4
+  },
+  {
+   "answer": "Matt Giteau",
+   "tier": 4
+  },
+  {
+   "answer": "Israel Folau",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Hooper",
+   "tier": 4
+  },
+  {
+   "answer": "David Pocock",
+   "tier": 4
+  },
+  {
+   "answer": "Tim Cahill",
+   "tier": 4
+  },
+  {
+   "answer": "Harry Kewell",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Viduka",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Schwarzer",
+   "tier": 4
+  },
+  {
+   "answer": "Mat Ryan",
+   "tier": 4
+  },
+  {
+   "answer": "Lucas Neill",
+   "tier": 4
+  },
+  {
+   "answer": "Johnny Warren",
+   "tier": 4
+  },
+  {
+   "answer": "Mile Jedinak",
+   "tier": 4
+  },
+  {
+   "answer": "Aaron Mooy",
+   "tier": 4
+  },
+  {
+   "answer": "Mary Fowler",
+   "tier": 4
+  },
+  {
+   "answer": "Caitlin Foord",
+   "tier": 4
+  },
+  {
+   "answer": "Ellie Carpenter",
+   "tier": 4
+  },
+  {
+   "answer": "Mackenzie Arnold",
+   "tier": 4
+  },
+  {
+   "answer": "Lydia Williams",
+   "tier": 4
+  },
+  {
+   "answer": "Lauren Jackson",
+   "tier": 4
+  },
+  {
+   "answer": "Patty Mills",
+   "tier": 4
+  },
+  {
+   "answer": "Andrew Bogut",
+   "tier": 4
+  },
+  {
+   "answer": "Ben Simmons",
+   "tier": 4
+  },
+  {
+   "answer": "Luc Longley",
+   "tier": 4
+  },
+  {
+   "answer": "Joe Ingles",
+   "tier": 4
+  },
+  {
+   "answer": "Josh Giddey",
+   "tier": 4
+  },
+  {
+   "answer": "Andrew Gaze",
+   "tier": 4
+  },
+  {
+   "answer": "Liz Ellis",
+   "tier": 4
+  },
+  {
+   "answer": "Vicki Wilson",
+   "tier": 4
+  },
+  {
+   "answer": "Sharelle McMahon",
+   "tier": 4
+  },
+  {
+   "answer": "Anne Sargeant",
+   "tier": 4
+  },
+  {
+   "answer": "Jeff Fenech",
+   "tier": 4
+  },
+  {
+   "answer": "Kostya Tszyu",
+   "tier": 4
+  },
+  {
+   "answer": "Tim Tszyu",
+   "tier": 4
+  },
+  {
+   "answer": "Lionel Rose",
+   "tier": 4
+  },
+  {
+   "answer": "Johnny Famechon",
+   "tier": 4
+  },
+  {
+   "answer": "Danny Green",
+   "tier": 4
+  },
+  {
+   "answer": "Anthony Mundine",
+   "tier": 4
+  },
+  {
+   "answer": "Jeff Horn",
+   "tier": 4
+  },
+  {
+   "answer": "George Kambosos",
+   "tier": 4
+  },
+  {
+   "answer": "Phar Lap",
+   "aliases": [
+    "Black Caviar",
+    "Winx"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Michelle Payne",
+   "tier": 4
+  },
+  {
+   "answer": "Damien Oliver",
+   "tier": 4
+  },
+  {
+   "answer": "Jim Cassidy",
+   "tier": 4
+  },
+  {
+   "answer": "Hugh Bowman",
+   "tier": 4
+  },
+  {
+   "answer": "Jamie Kah",
+   "tier": 4
+  },
+  {
+   "answer": "Robert de Castella",
+   "tier": 4,
+   "aliases": [
+    "Deek"
+   ]
+  },
+  {
+   "answer": "Steve Moneghetti",
+   "tier": 4
+  },
+  {
+   "answer": "Cliff Young",
+   "tier": 4
+  },
+  {
+   "answer": "Jessica Fox",
+   "tier": 4
+  },
+  {
+   "answer": "Kurt Fearnley",
+   "tier": 4
+  },
+  {
+   "answer": "Dylan Alcott",
+   "tier": 4
+  },
+  {
+   "answer": "Louise Sauvage",
+   "tier": 4
+  },
+  {
+   "answer": "Ellie Cole",
+   "tier": 4
+  },
+  {
+   "answer": "Madison de Rozario",
+   "tier": 4
+  },
+  {
+   "answer": "Matthew Mitcham",
+   "aliases": [
+    "Melissa Wu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ian Healy",
+   "tier": 4
+  },
+  {
+   "answer": "Rod Marsh",
+   "tier": 4
+  },
+  {
+   "answer": "Merv Hughes",
+   "tier": 4
+  },
+  {
+   "answer": "Jeff Thomson",
+   "tier": 4
+  },
+  {
+   "answer": "Doug Walters",
+   "tier": 4
+  },
+  {
+   "answer": "Greg Chappell",
+   "tier": 4
+  },
+  {
+   "answer": "Ian Chappell",
+   "tier": 4
+  },
+  {
+   "answer": "Keith Miller",
+   "tier": 4
+  },
+  {
+   "answer": "Victor Trumper",
+   "tier": 4
+  },
+  {
+   "answer": "Fred Spofforth",
+   "tier": 4
+  },
+  {
+   "answer": "Belinda Clark",
+   "tier": 4
+  },
+  {
+   "answer": "Meg Lanning",
+   "tier": 4
+  },
+  {
+   "answer": "Alyssa Healy",
+   "tier": 4
+  },
+  {
+   "answer": "Beth Mooney",
+   "tier": 4
+  },
+  {
+   "answer": "Karen Rolton",
+   "tier": 4
+  },
+  {
+   "answer": "Walter Lindrum",
+   "aliases": [
+    "Eddie Charlton",
+    "Neil Robertson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shirley Strickland",
+   "tier": 6,
+   "lore": "Won seven Olympic medals from 1948 to 1956. Decades later, photo-finish film showed she had come third, not fourth, in the 1948 200 m."
+  },
+  {
+   "answer": "Troy Bayliss",
+   "tier": 4
+  },
+  {
+   "answer": "Jack Miller",
+   "tier": 4
+  },
+  {
+   "answer": "Garry McCoy",
+   "tier": 4
+  },
+  {
+   "answer": "Chris Vermeulen",
+   "tier": 4
+  },
+  {
+   "answer": "Glenn Maxwell",
+   "tier": 4,
+   "aliases": [
+    "Maxi"
+   ]
+  },
+  {
+   "answer": "Jason Gillespie",
+   "tier": 4,
+   "aliases": [
+    "Dizzy"
+   ]
+  },
+  {
+   "answer": "Mark Taylor",
+   "tier": 4,
+   "aliases": [
+    "Tubby"
+   ]
+  },
+  {
+   "answer": "Damien Martyn",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Bevan",
+   "tier": 4
+  },
+  {
+   "answer": "Andrew Symonds",
+   "tier": 4
+  },
+  {
+   "answer": "Mike Hussey",
+   "tier": 4,
+   "aliases": [
+    "Mr Cricket"
+   ]
+  },
+  {
+   "answer": "Simon Katich",
+   "tier": 4
+  },
+  {
+   "answer": "Stuart MacGill",
+   "tier": 4
+  },
+  {
+   "answer": "Dean Jones",
+   "tier": 4
+  },
+  {
+   "answer": "David Boon",
+   "tier": 4
+  },
+  {
+   "answer": "Kim Hughes",
+   "tier": 4
+  },
+  {
+   "answer": "Bob Simpson",
+   "tier": 4
+  },
+  {
+   "answer": "Neil Harvey",
+   "tier": 4
+  },
+  {
+   "answer": "Bill Lawry",
+   "tier": 4
+  },
+  {
+   "answer": "Alan Davidson",
+   "tier": 4
+  },
+  {
+   "answer": "Ray Lindwall",
+   "tier": 4
+  },
+  {
+   "answer": "Bill O'Reilly",
+   "tier": 4
+  },
+  {
+   "answer": "Clarrie Grimmett",
+   "tier": 4
+  },
+  {
+   "answer": "Lisa Sthalekar",
+   "tier": 4
+  },
+  {
+   "answer": "Cathryn Fitzpatrick",
+   "tier": 4
+  },
+  {
+   "answer": "Annabel Sutherland",
+   "tier": 4
+  },
+  {
+   "answer": "Phoebe Litchfield",
+   "tier": 4
+  },
+  {
+   "answer": "Tahlia McGrath",
+   "tier": 4
+  },
+  {
+   "answer": "Ash Gardner",
+   "tier": 4,
+   "aliases": [
+    "Ashleigh Gardner"
+   ]
+  },
+  {
+   "answer": "Megan Schutt",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Philippoussis",
+   "tier": 4,
+   "aliases": [
+    "Scud"
+   ]
+  },
+  {
+   "answer": "Pat Cash",
+   "tier": 4
+  },
+  {
+   "answer": "Todd Woodbridge",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Woodforde",
+   "tier": 4
+  },
+  {
+   "answer": "John Fitzgerald",
+   "tier": 4
+  },
+  {
+   "answer": "Jelena Dokic",
+   "tier": 4
+  },
+  {
+   "answer": "Daria Saville",
+   "tier": 4,
+   "aliases": [
+    "Daria Gavrilova"
+   ]
+  },
+  {
+   "answer": "Ajla Tomljanović",
+   "tier": 4
+  },
+  {
+   "answer": "Jordan Thompson",
+   "tier": 4
+  },
+  {
+   "answer": "Thanasi Kokkinakis",
+   "tier": 4
+  },
+  {
+   "answer": "Alexei Popyrin",
+   "tier": 4
+  },
+  {
+   "answer": "Frank Sedgman",
+   "tier": 4
+  },
+  {
+   "answer": "Lew Hoad",
+   "tier": 4
+  },
+  {
+   "answer": "Neale Fraser",
+   "tier": 4
+  },
+  {
+   "answer": "Fred Stolle",
+   "tier": 4
+  },
+  {
+   "answer": "Wendy Turnbull",
+   "tier": 4
+  },
+  {
+   "answer": "Stephanie Rice",
+   "tier": 4
+  },
+  {
+   "answer": "Jodie Henry",
+   "tier": 4
+  },
+  {
+   "answer": "Petria Thomas",
+   "tier": 4
+  },
+  {
+   "answer": "Duncan Armstrong",
+   "tier": 4
+  },
+  {
+   "answer": "Jon Sieben",
+   "tier": 4
+  },
+  {
+   "answer": "Mack Horton",
+   "tier": 4
+  },
+  {
+   "answer": "Elijah Winnington",
+   "tier": 4
+  },
+  {
+   "answer": "Cam McEvoy",
+   "tier": 4
+  },
+  {
+   "answer": "Lani Pallister",
+   "tier": 4
+  },
+  {
+   "answer": "Matt Welsh",
+   "tier": 4
+  },
+  {
+   "answer": "Geoff Huegill",
+   "tier": 4
+  },
+  {
+   "answer": "Brooke Hanson",
+   "tier": 4
+  },
+  {
+   "answer": "Shelley Taylor-Smith",
+   "tier": 4
+  },
+  {
+   "answer": "Chloe McCardel",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Diamond",
+   "tier": 4
+  },
+  {
+   "answer": "Russell Mark",
+   "tier": 4
+  },
+  {
+   "answer": "Suzy Balogh",
+   "tier": 4
+  },
+  {
+   "answer": "Matthew Cowdrey",
+   "tier": 4
+  },
+  {
+   "answer": "Jacqueline Freney",
+   "tier": 4
+  },
+  {
+   "answer": "Ryan Bayley",
+   "tier": 4
+  },
+  {
+   "answer": "Shane Kelly",
+   "tier": 4
+  },
+  {
+   "answer": "Brad McGee",
+   "tier": 4
+  },
+  {
+   "answer": "Stuart O'Grady",
+   "tier": 4
+  },
+  {
+   "answer": "Phil Anderson",
+   "tier": 4
+  },
+  {
+   "answer": "Simon Gerrans",
+   "tier": 4
+  },
+  {
+   "answer": "Richie Porte",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Matthews",
+   "tier": 4
+  },
+  {
+   "answer": "Jai Hindley",
+   "tier": 4
+  },
+  {
+   "answer": "Ben O'Connor",
+   "tier": 4
+  },
+  {
+   "answer": "Rohan Dennis",
+   "tier": 4
+  },
+  {
+   "answer": "Grace Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Amanda Spratt",
+   "tier": 4
+  },
+  {
+   "answer": "Kaarle McCulloch",
+   "tier": 4
+  },
+  {
+   "answer": "Matthew Glaetzer",
+   "tier": 4
+  },
+  {
+   "answer": "Caroline Buchanan",
+   "tier": 4
+  },
+  {
+   "answer": "Logan Martin",
+   "tier": 4
+  },
+  {
+   "answer": "Saya Sakakibara",
+   "tier": 4
+  },
+  {
+   "answer": "Kai Sakakibara",
+   "tier": 4
+  },
+  {
+   "answer": "Keegan Palmer",
+   "tier": 4
+  },
+  {
+   "answer": "Arisa Trew",
+   "tier": 4
+  },
+  {
+   "answer": "Lisa Curry",
+   "tier": 4
+  },
+  {
+   "answer": "Grant Kenny",
+   "tier": 4
+  },
+  {
+   "answer": "Trevor Hendy",
+   "tier": 4
+  },
+  {
+   "answer": "Ky Hurst",
+   "tier": 4
+  },
+  {
+   "answer": "Shannon Eckstein",
+   "tier": 4
+  },
+  {
+   "answer": "Noemie Fox",
+   "tier": 4
+  },
+  {
+   "answer": "Ken Wallace",
+   "tier": 4
+  },
+  {
+   "answer": "Kerri Pottharst",
+   "tier": 4
+  },
+  {
+   "answer": "Natalie Cook",
+   "tier": 4
+  },
+  {
+   "answer": "Taliqua Clancy",
+   "tier": 4
+  },
+  {
+   "answer": "Lauren Mitchell",
+   "tier": 4
+  },
+  {
+   "answer": "Cassie Sharpe",
+   "tier": 4
+  },
+  {
+   "answer": "Maddison Keeney",
+   "tier": 4
+  },
+  {
+   "answer": "Charlotte Caslick",
+   "tier": 4
+  },
+  {
+   "answer": "Ellia Green",
+   "tier": 4
+  },
+  {
+   "answer": "Emma Tonegato",
+   "tier": 4
+  },
+  {
+   "answer": "Sharni Williams",
+   "tier": 4
+  },
+  {
+   "answer": "Maddison Levi",
+   "tier": 4
+  },
+  {
+   "answer": "Lachie Neale",
+   "tier": 4
+  },
+  {
+   "answer": "Max Gawn",
+   "tier": 4
+  },
+  {
+   "answer": "Nick Daicos",
+   "tier": 4
+  },
+  {
+   "answer": "Patrick Cripps",
+   "tier": 4
+  },
+  {
+   "answer": "Jeremy Cameron",
+   "tier": 4
+  },
+  {
+   "answer": "Charlie Curnow",
+   "tier": 4
+  },
+  {
+   "answer": "Toby Greene",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Hawkins",
+   "tier": 4
+  },
+  {
+   "answer": "Joel Selwood",
+   "tier": 4
+  },
+  {
+   "answer": "Cyril Rioli",
+   "tier": 4
+  },
+  {
+   "answer": "Nic Naitanui",
+   "tier": 4
+  },
+  {
+   "answer": "Jack Riewoldt",
+   "tier": 4
+  },
+  {
+   "answer": "Matthew Pavlich",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Tuck",
+   "tier": 4
+  },
+  {
+   "answer": "Royce Hart",
+   "tier": 4
+  },
+  {
+   "answer": "John Coleman",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Hudson",
+   "tier": 4
+  },
+  {
+   "answer": "Gordon Coventry",
+   "tier": 4
+  },
+  {
+   "answer": "Malcolm Blight",
+   "tier": 4
+  },
+  {
+   "answer": "Shane Crawford",
+   "tier": 4
+  },
+  {
+   "answer": "Simon Black",
+   "tier": 4
+  },
+  {
+   "answer": "Tayla Harris",
+   "tier": 4
+  },
+  {
+   "answer": "Ebony Marinoff",
+   "tier": 4
+  },
+  {
+   "answer": "Jasmine Garner",
+   "tier": 4
+  },
+  {
+   "answer": "Payne Haas",
+   "tier": 4
+  },
+  {
+   "answer": "Kalyn Ponga",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Trbojevic",
+   "tier": 4,
+   "aliases": [
+    "Turbo"
+   ]
+  },
+  {
+   "answer": "Andrew Ettingshausen",
+   "tier": 4
+  },
+  {
+   "answer": "Ricky Stuart",
+   "tier": 4
+  },
+  {
+   "answer": "Allan Langer",
+   "tier": 4,
+   "aliases": [
+    "Alfie"
+   ]
+  },
+  {
+   "answer": "Gorden Tallis",
+   "tier": 4
+  },
+  {
+   "answer": "Shane Webcke",
+   "tier": 4
+  },
+  {
+   "answer": "Petero Civoniceva",
+   "tier": 4
+  },
+  {
+   "answer": "Paul Gallen",
+   "tier": 4
+  },
+  {
+   "answer": "Steve Menzies",
+   "tier": 4
+  },
+  {
+   "answer": "Tommy Raudonikis",
+   "tier": 4
+  },
+  {
+   "answer": "Johnny Raper",
+   "tier": 4
+  },
+  {
+   "answer": "Bob Fulton",
+   "tier": 4
+  },
+  {
+   "answer": "Graeme Langlands",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Sterling",
+   "tier": 4
+  },
+  {
+   "answer": "Wendell Sailor",
+   "tier": 4
+  },
+  {
+   "answer": "Lote Tuqiri",
+   "tier": 4
+  },
+  {
+   "answer": "Ali Brigginshaw",
+   "tier": 4
+  },
+  {
+   "answer": "Isabelle Kelly",
+   "tier": 4
+  },
+  {
+   "answer": "Millie Boyle",
+   "tier": 4
+  },
+  {
+   "answer": "Tim Horan",
+   "tier": 4
+  },
+  {
+   "answer": "Jason Little",
+   "tier": 4
+  },
+  {
+   "answer": "Phil Kearns",
+   "tier": 4
+  },
+  {
+   "answer": "George Smith",
+   "tier": 4
+  },
+  {
+   "answer": "Will Genia",
+   "tier": 4
+  },
+  {
+   "answer": "Quade Cooper",
+   "tier": 4
+  },
+  {
+   "answer": "Kurtley Beale",
+   "tier": 4
+  },
+  {
+   "answer": "Adam Ashley-Cooper",
+   "tier": 4
+  },
+  {
+   "answer": "Nathan Sharpe",
+   "tier": 4
+  },
+  {
+   "answer": "Joe Roff",
+   "tier": 4
+  },
+  {
+   "answer": "Matt Burke",
+   "tier": 4
+  },
+  {
+   "answer": "Kyah Simon",
+   "tier": 4
+  },
+  {
+   "answer": "Lisa De Vanna",
+   "tier": 4
+  },
+  {
+   "answer": "Cheryl Salisbury",
+   "tier": 4
+  },
+  {
+   "answer": "Clare Polkinghorne",
+   "tier": 4
+  },
+  {
+   "answer": "Hayley Raso",
+   "tier": 4
+  },
+  {
+   "answer": "Steph Catley",
+   "tier": 4
+  },
+  {
+   "answer": "Kyra Cooney-Cross",
+   "tier": 4
+  },
+  {
+   "answer": "Cortnee Vine",
+   "tier": 4
+  },
+  {
+   "answer": "Alanna Kennedy",
+   "tier": 4
+  },
+  {
+   "answer": "Mark Bresciano",
+   "tier": 4
+  },
+  {
+   "answer": "Brett Emerton",
+   "tier": 4
+  },
+  {
+   "answer": "John Aloisi",
+   "tier": 4
+  },
+  {
+   "answer": "Archie Thompson",
+   "tier": 4
+  },
+  {
+   "answer": "Mathew Leckie",
+   "tier": 4
+  },
+  {
+   "answer": "Craig Johnston",
+   "tier": 4
+  },
+  {
+   "answer": "Liam Hendriks",
+   "tier": 4
+  },
+  {
+   "answer": "Grant Balfour",
+   "tier": 4
+  },
+  {
+   "answer": "Penny Taylor",
+   "tier": 4
+  },
+  {
+   "answer": "Michele Timms",
+   "tier": 4
+  },
+  {
+   "answer": "Liz Cambage",
+   "tier": 4
+  },
+  {
+   "answer": "Ezi Magbegor",
+   "tier": 4
+  },
+  {
+   "answer": "Matthew Dellavedova",
+   "tier": 4,
+   "aliases": [
+    "Delly"
+   ]
+  },
+  {
+   "answer": "Dante Exum",
+   "tier": 4
+  },
+  {
+   "answer": "Jock Landale",
+   "tier": 4
+  },
+  {
+   "answer": "Dyson Daniels",
+   "tier": 4
+  },
+  {
+   "answer": "Laura Geitz",
+   "tier": 4
+  },
+  {
+   "answer": "Caitlin Bassett",
+   "tier": 4
+  },
+  {
+   "answer": "Gretel Bueta",
+   "tier": 4
+  },
+  {
+   "answer": "Liz Watson",
+   "tier": 4
+  },
+  {
+   "answer": "Ric Charlesworth",
+   "tier": 4
+  },
+  {
+   "answer": "Jamie Dwyer",
+   "tier": 4
+  },
+  {
+   "answer": "Rechelle Hawkes",
+   "tier": 4
+  },
+  {
+   "answer": "Alyson Annan",
+   "tier": 4
+  },
+  {
+   "answer": "Jane Saville",
+   "tier": 4
+  },
+  {
+   "answer": "Jared Tallent",
+   "tier": 4
+  },
+  {
+   "answer": "Kerry Saxby-Junna",
+   "tier": 4
+  },
+  {
+   "answer": "Lisa Ondieki",
+   "tier": 4,
+   "aliases": [
+    "Lisa Martin"
+   ]
+  },
+  {
+   "answer": "Craig Mottram",
+   "tier": 4
+  },
+  {
+   "answer": "Stewart McSweyn",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Bol",
+   "tier": 4
+  },
+  {
+   "answer": "Jessica Hull",
+   "tier": 4
+  },
+  {
+   "answer": "Nova Peris",
+   "tier": 4
+  },
+  {
+   "answer": "Patrick Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Rohan Browning",
+   "tier": 4
+  },
+  {
+   "answer": "Torrie Lewis",
+   "tier": 4
+  },
+  {
+   "answer": "Matt Shirvington",
+   "tier": 4
+  },
+  {
+   "answer": "Tamsyn Lewis",
+   "tier": 4
+  },
+  {
+   "answer": "Debbie Flintoff-King",
+   "tier": 4
+  },
+  {
+   "answer": "Glynis Nunn",
+   "tier": 4
+  },
+  {
+   "answer": "Mitchell Watt",
+   "tier": 4
+  },
+  {
+   "answer": "Jai Taurima",
+   "tier": 4
+  },
+  {
+   "answer": "Tatiana Grigorieva",
+   "tier": 4
+  },
+  {
+   "answer": "Dani Stevens",
+   "tier": 4,
+   "aliases": [
+    "Dani Samuels"
+   ]
+  },
+  {
+   "answer": "Kelsey-Lee Barber",
+   "tier": 4
+  },
+  {
+   "answer": "Mackenzie Little",
+   "tier": 4
+  },
+  {
+   "answer": "Warren Potent",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Australian",
+   "aliases": [
+    "Aussie",
+    "Athlete",
+    "Sportsperson",
+    "Wallabies",
+    "Kangaroos",
+    "Socceroos",
+    "Matildas",
+    "Boomers"
+   ],
+   "reason": "A team, not a person. Who is the star?"
+  }
+ ],
+ "section": "World"
+}

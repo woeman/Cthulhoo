@@ -1,0 +1,816 @@
+{
+ "id": "geography-summer-things",
+ "text": "Name something to do with summer.",
+ "category": "misc",
+ "flavor": "Long hot days, cicadas and a sea warm enough to swim in. Only the top of it, mind.",
+ "rules": "Anything you wear, eat, use, see or do in summer, by its everyday name. Aussie summers count, Christmas and all.",
+ "answers": [
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Beaches",
+    "Going to the beach",
+    "Beech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swimming",
+   "aliases": [
+    "Swim",
+    "Swimming pool",
+    "Pool",
+    "Pools",
+    "Going for a swim",
+    "Swiming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Ice creams",
+    "Gelato",
+    "Soft serve",
+    "Ice cream cone",
+    "Ice creem"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sunshine",
+    "Sunny",
+    "Sunny days",
+    "Sunlight"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream",
+    "Sunscream",
+    "Zinc",
+    "SPF",
+    "Sun lotion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hot",
+   "aliases": [
+    "Heat",
+    "Hot weather",
+    "Heatwave",
+    "Hot days",
+    "Warm weather",
+    "Scorcher",
+    "Stinker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Holidays",
+   "aliases": [
+    "Holiday",
+    "Summer holidays",
+    "School holidays",
+    "Summer break",
+    "Vacation",
+    "Hols"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice block",
+   "aliases": [
+    "Icy pole",
+    "Ice lolly",
+    "Popsicle",
+    "Paddle Pop",
+    "Zooper Dooper",
+    "Splice",
+    "Calippo",
+    "Golden Gaytime"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunglasses",
+   "aliases": [
+    "Sunnies",
+    "Shades"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "Sunhat",
+    "Bucket hat",
+    "Cap",
+    "Wide-brimmed hat",
+    "Legionnaire hat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swimmers",
+   "aliases": [
+    "Swimsuit",
+    "Bathers",
+    "Togs",
+    "Cozzie",
+    "Cossie",
+    "Bikini",
+    "Boardies",
+    "Board shorts",
+    "Budgie smugglers",
+    "Speedos",
+    "Rashie",
+    "Rash vest",
+    "Swimming costume"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thongs",
+   "aliases": [
+    "Flip-flops",
+    "Jandals",
+    "Sandals",
+    "Slides",
+    "Bare feet",
+    "Barefoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shorts",
+   "aliases": [
+    "T-shirt",
+    "Singlet",
+    "Sundress",
+    "Summer dress",
+    "Tank top",
+    "Light clothes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "Barbie",
+    "Barbeque",
+    "Sausage sizzle",
+    "Snags",
+    "Sausages",
+    "Burgers",
+    "Prawns",
+    "Prawns on the barbie",
+    "Lamb chops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas",
+   "aliases": [
+    "Xmas",
+    "Christmas Day",
+    "Boxing Day",
+    "New Year's Eve",
+    "New Year",
+    "Fireworks",
+    "Australia Day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Backyard cricket",
+    "Beach cricket",
+    "Test cricket",
+    "Boxing Day Test",
+    "Big Bash",
+    "BBL",
+    "Tennis",
+    "Australian Open"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "aliases": [
+    "Mango",
+    "Mangoes",
+    "Cherries",
+    "Peaches",
+    "Nectarines",
+    "Apricots",
+    "Plums",
+    "Lychees",
+    "Pineapple",
+    "Strawberries",
+    "Summer fruit",
+    "Stone fruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salad",
+   "aliases": [
+    "Salads",
+    "Pavlova",
+    "Pav",
+    "Trifle",
+    "Fruit salad",
+    "Cold drinks",
+    "Lemonade",
+    "Iced tea",
+    "Iced coffee",
+    "Slushie",
+    "Slurpee",
+    "Frozen Coke",
+    "Smoothie",
+    "Milkshake",
+    "Cordial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish and chips",
+   "aliases": [
+    "Hot chips",
+    "Seafood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surfing",
+   "aliases": [
+    "Surf",
+    "Surfboard",
+    "Boogie board",
+    "Bodyboard",
+    "Body boarding",
+    "Waves",
+    "Bodysurfing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Sandcastle",
+    "Sandcastles",
+    "Bucket and spade",
+    "Shells",
+    "Rock pools",
+    "Rockpool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Beach towel",
+    "Umbrella",
+    "Beach umbrella",
+    "Beach tent",
+    "Shade tent",
+    "Gazebo",
+    "Esky",
+    "Cooler",
+    "Picnic",
+    "Picnics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool party",
+   "aliases": [
+    "Pool noodle",
+    "Pool noodles",
+    "Floaties",
+    "Inflatable",
+    "Lilo",
+    "Pool toys",
+    "Inflatable flamingo",
+    "Water slide",
+    "Slip and slide",
+    "Slip 'n slide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sprinkler",
+   "aliases": [
+    "Sprinklers",
+    "Hose",
+    "Garden hose",
+    "Water fight",
+    "Water fights",
+    "Water balloons",
+    "Water balloon",
+    "Water pistol",
+    "Water gun",
+    "Super Soaker",
+    "Splash pad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water park",
+   "aliases": [
+    "Wet 'n' Wild",
+    "Theme park",
+    "Theme parks",
+    "Dreamworld",
+    "Luna Park"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camping",
+   "aliases": [
+    "Camp",
+    "Tent",
+    "Caravan",
+    "Caravan park",
+    "Road trip",
+    "Holiday house",
+    "Beach house",
+    "Shack",
+    "Cabin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lake",
+   "aliases": [
+    "River",
+    "Swimming hole",
+    "Waterhole",
+    "Waterfall",
+    "Creek",
+    "Dam",
+    "Jetty jumping",
+    "Jumping off the jetty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boat",
+   "aliases": [
+    "Boating",
+    "Kayak",
+    "Kayaking",
+    "Canoe",
+    "Jet ski",
+    "Sailing",
+    "Fishing",
+    "Snorkelling",
+    "Snorkeling",
+    "Snorkel",
+    "Diving",
+    "Paddleboarding",
+    "Paddle board",
+    "SUP",
+    "Waterskiing",
+    "Tubing",
+    "Wakeboarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunburn",
+   "aliases": [
+    "Sunburnt",
+    "Sunburned",
+    "Tan",
+    "Suntan",
+    "Tan lines",
+    "Freckles",
+    "Peeling skin",
+    "Heat stroke",
+    "Sweat",
+    "Sweating",
+    "Sweaty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Fans",
+    "Ceiling fan",
+    "Air conditioner",
+    "Air con",
+    "Evaporative cooler",
+    "Cold shower",
+    "Ice",
+    "Ice cubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquitoes",
+   "aliases": [
+    "Mozzies",
+    "Mozzie",
+    "Mosquito bites",
+    "Flies",
+    "Fly",
+    "Blowflies",
+    "March flies",
+    "Bug spray",
+    "Aerogard",
+    "Insect repellent",
+    "Citronella",
+    "Mozzie coil",
+    "Fly screen",
+    "Fly swat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cicadas",
+   "aliases": [
+    "Cicada",
+    "Crickets",
+    "Christmas beetles",
+    "Bees",
+    "Wasps",
+    "Snakes",
+    "Snake",
+    "Blue tongue lizards",
+    "Lizards",
+    "Dragonflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thunderstorm",
+   "aliases": [
+    "Storm",
+    "Storms",
+    "Summer storm",
+    "Afternoon storm",
+    "Hail",
+    "Rain",
+    "Humidity",
+    "Humid",
+    "Muggy",
+    "Sticky weather"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bushfire",
+   "aliases": [
+    "Bushfires",
+    "Fire danger",
+    "Total fire ban",
+    "Smoke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long days",
+   "aliases": [
+    "Daylight saving",
+    "Late sunsets",
+    "Sunset",
+    "Sunsets",
+    "Twilight",
+    "Warm nights",
+    "Balmy nights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeguard",
+   "aliases": [
+    "Lifesaver",
+    "Lifesavers",
+    "Surf lifesaver",
+    "Flags",
+    "Red and yellow flags",
+    "Between the flags",
+    "Nippers",
+    "Surf club",
+    "Lifeguard tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seagulls",
+   "aliases": [
+    "Seagull",
+    "Gulls",
+    "Pelicans",
+    "Dolphins",
+    "Jellyfish",
+    "Bluebottles",
+    "Bluebottle",
+    "Stingers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Outdoor cinema",
+   "aliases": [
+    "Movies under the stars",
+    "Moonlight cinema",
+    "Drive-in",
+    "Drive in movie",
+    "Festival",
+    "Music festival",
+    "Concerts",
+    "Carols by Candlelight",
+    "Carols"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frisbee",
+   "aliases": [
+    "Beach ball",
+    "Kite",
+    "Kites",
+    "Volleyball",
+    "Beach volleyball",
+    "Totem tennis",
+    "Swingball",
+    "Bocce",
+    "Quoits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Picnic rug",
+   "aliases": [
+    "Picnic blanket",
+    "Picnic basket",
+    "Sandwiches",
+    "Lunch outside",
+    "Eating outside",
+    "Al fresco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Sunflowers",
+    "Sunflower",
+    "Frangipani",
+    "Jacaranda",
+    "Jacarandas",
+    "Christmas bush",
+    "Poinciana",
+    "Hibiscus",
+    "Bougainvillea",
+    "Agapanthus",
+    "Hydrangeas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Summer camp",
+   "aliases": [
+    "Holiday program",
+    "Vacation care",
+    "Swimming lessons",
+    "Swim lessons",
+    "Learn to swim",
+    "Vacswim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corn on the cob",
+   "aliases": [
+    "Tomatoes",
+    "Summer berries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Summer solstice",
+   "aliases": [
+    "Longest day",
+    "December",
+    "January",
+    "February"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midsummer",
+   "tier": 3
+  },
+  {
+   "answer": "Midnight sun",
+   "tier": 3
+  },
+  {
+   "answer": "Hottest day",
+   "tier": 3,
+   "aliases": [
+    "Hottest day of the year"
+   ]
+  },
+  {
+   "answer": "Cool change",
+   "tier": 3,
+   "aliases": [
+    "Southerly buster"
+   ]
+  },
+  {
+   "answer": "Dust storm",
+   "tier": 3
+  },
+  {
+   "answer": "Willy-willy",
+   "tier": 3,
+   "aliases": [
+    "Dust devil"
+   ]
+  },
+  {
+   "answer": "Heat haze",
+   "tier": 3,
+   "aliases": [
+    "Mirage"
+   ]
+  },
+  {
+   "answer": "Hot north wind",
+   "tier": 3,
+   "aliases": [
+    "Northerly"
+   ]
+  },
+  {
+   "answer": "Bottle of cold water",
+   "tier": 3,
+   "aliases": [
+    "Frozen water bottle"
+   ]
+  },
+  {
+   "answer": "Wet towel",
+   "tier": 3
+  },
+  {
+   "answer": "Ice pack",
+   "tier": 3
+  },
+  {
+   "answer": "Frozen grapes",
+   "tier": 3
+  },
+  {
+   "answer": "Gazpacho",
+   "tier": 3
+  },
+  {
+   "answer": "Sorbet",
+   "tier": 3
+  },
+  {
+   "answer": "Granita",
+   "tier": 3
+  },
+  {
+   "answer": "Bingsu",
+   "tier": 3
+  },
+  {
+   "answer": "Kakigori",
+   "tier": 3,
+   "aliases": [
+    "Shaved ice"
+   ]
+  },
+  {
+   "answer": "Halo-halo",
+   "tier": 3
+  },
+  {
+   "answer": "Sea breeze",
+   "tier": 3
+  },
+  {
+   "answer": "Sea spray",
+   "tier": 3
+  },
+  {
+   "answer": "Sea lice",
+   "tier": 3
+  },
+  {
+   "answer": "Rips",
+   "tier": 3,
+   "aliases": [
+    "Rip current",
+    "Rip"
+   ]
+  },
+  {
+   "answer": "King tide",
+   "tier": 3
+  },
+  {
+   "answer": "Ashes",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney to Hobart",
+   "tier": 3,
+   "aliases": [
+    "Sydney to Hobart yacht race"
+   ]
+  },
+  {
+   "answer": "Hottest 100",
+   "tier": 3,
+   "aliases": [
+    "Triple J Hottest 100"
+   ]
+  },
+  {
+   "answer": "Tour Down Under",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Festival",
+   "tier": 3
+  },
+  {
+   "answer": "Woodford Folk Festival",
+   "tier": 3
+  },
+  {
+   "answer": "June",
+   "tier": 3
+  },
+  {
+   "answer": "July",
+   "tier": 3
+  },
+  {
+   "answer": "August",
+   "tier": 3
+  },
+  {
+   "answer": "Wimbledon",
+   "tier": 3
+  },
+  {
+   "answer": "Glastonbury",
+   "tier": 3
+  },
+  {
+   "answer": "Fourth of July",
+   "tier": 3,
+   "aliases": [
+    "Independence Day"
+   ]
+  },
+  {
+   "answer": "Summer Olympics",
+   "tier": 3,
+   "aliases": [
+    "Olympics"
+   ]
+  },
+  {
+   "answer": "Dog days",
+   "tier": 6,
+   "lore": "The hottest stretch of summer. The ancient Greeks and Romans named it after the Dog Star, Sirius, which rose with the sun in that season."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Snow",
+   "aliases": [
+    "Snowman",
+    "Winter",
+    "Scarf",
+    "Beanie",
+    "Ugg boots",
+    "Snowballs"
+   ],
+   "reason": "That belongs to winter. Name something to do with summer."
+  }
+ ],
+ "section": "World"
+}

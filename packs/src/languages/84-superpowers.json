@@ -1,0 +1,527 @@
+{
+ "id": "languages-superpowers",
+ "text": "Name a superpower.",
+ "category": "culture",
+ "flavor": "Flight, strength, and the power to breathe underwater. The deep handed that last one out freely.",
+ "rules": "Any power a superhero or comic character might have, in a few words.",
+ "answers": [
+  {
+   "answer": "Flying",
+   "aliases": [
+    "Flight",
+    "Fly",
+    "Can fly",
+    "Ability to fly",
+    "Flyng"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Invisibility",
+   "aliases": [
+    "Invisible",
+    "Turning invisible",
+    "Being invisible",
+    "Invisability"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Super strength",
+   "aliases": [
+    "Strength",
+    "Superhuman strength",
+    "Being strong",
+    "Super strong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Super speed",
+   "aliases": [
+    "Speed",
+    "Running fast",
+    "Super fast",
+    "Fast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teleportation",
+   "aliases": [
+    "Teleport",
+    "Teleporting",
+    "Teleportaion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mind reading",
+   "aliases": [
+    "Read minds",
+    "Reading minds",
+    "Telepathy",
+    "Telepathic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Time travel",
+   "aliases": [
+    "Time travelling",
+    "Travel through time"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "X-ray vision",
+   "aliases": [
+    "See through walls"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Telekinesis",
+   "aliases": [
+    "Move things with your mind",
+    "Psychokinesis",
+    "Mind control of objects"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mind control",
+   "aliases": [
+    "Controlling minds",
+    "Hypnosis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shapeshifting",
+   "aliases": [
+    "Shapeshifter",
+    "Changing shape",
+    "Turn into animals",
+    "Morphing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Healing",
+   "aliases": [
+    "Super healing",
+    "Regeneration",
+    "Healing factor",
+    "Fast healing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Immortality",
+   "aliases": [
+    "Living forever",
+    "Immortal",
+    "Can't die"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Invulnerability",
+   "aliases": [
+    "Bulletproof",
+    "Indestructible",
+    "Unbreakable",
+    "Can't be hurt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laser eyes",
+   "aliases": [
+    "Heat vision",
+    "Laser vision",
+    "Eye beams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breathing underwater",
+   "aliases": [
+    "Breathe underwater",
+    "Water breathing",
+    "Talk to fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super hearing",
+   "aliases": [
+    "Hearing",
+    "Sonar",
+    "Echolocation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night vision",
+   "aliases": [
+    "Super vision",
+    "Telescopic vision"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrinking",
+   "aliases": [
+    "Shrink",
+    "Growing",
+    "Grow giant",
+    "Size changing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stretching",
+   "aliases": [
+    "Stretchy",
+    "Elasticity",
+    "Rubber body"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wall crawling",
+   "aliases": [
+    "Climbing walls",
+    "Spider sense",
+    "Web slinging",
+    "Webs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire powers",
+   "aliases": [
+    "Fire",
+    "Pyrokinesis",
+    "Control fire",
+    "Flame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice powers",
+   "aliases": [
+    "Ice",
+    "Freezing",
+    "Cryokinesis",
+    "Freeze things"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weather control",
+   "aliases": [
+    "Control the weather",
+    "Lightning",
+    "Storms",
+    "Summon storms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electricity",
+   "aliases": [
+    "Electric powers",
+    "Shooting lightning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water powers",
+   "aliases": [
+    "Control water",
+    "Hydrokinesis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earth powers",
+   "aliases": [
+    "Control earth",
+    "Earthquakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind powers",
+   "aliases": [
+    "Control air",
+    "Air powers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Force field",
+   "aliases": [
+    "Shield",
+    "Energy shield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talking to animals",
+   "aliases": [
+    "Animal communication",
+    "Speak to animals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super intelligence",
+   "aliases": [
+    "Genius",
+    "Super smart",
+    "Intelligence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Precognition",
+   "aliases": [
+    "Seeing the future",
+    "See the future",
+    "Future sight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cloning",
+   "aliases": [
+    "Duplication",
+    "Copying yourself"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freezing time",
+   "aliases": [
+    "Stop time",
+    "Time stopping",
+    "Time control"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic",
+   "aliases": [
+    "Sorcery",
+    "Spells",
+    "Wizardry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mimicry",
+   "aliases": [
+    "Copying powers",
+    "Power absorption"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phasing",
+   "aliases": [
+    "Walking through walls",
+    "Intangibility"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super jump",
+   "aliases": [
+    "Jumping",
+    "High jump",
+    "Leaping tall buildings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Healing others",
+   "aliases": [
+    "Healing touch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danger sense",
+   "aliases": [
+    "Sixth sense"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luck",
+   "aliases": [
+    "Super luck",
+    "Probability manipulation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gadgets",
+   "aliases": [
+    "Money"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Batman's only real power. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hair growing",
+   "aliases": [
+    "Claws",
+    "Adamantium claws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charm",
+   "aliases": [
+    "Persuasion",
+    "Charisma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camouflage",
+   "aliases": [
+    "Blending in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glowing",
+   "aliases": [
+    "Light powers",
+    "Light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gravity control",
+   "aliases": [
+    "Control gravity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portals",
+   "aliases": [
+    "Making portals",
+    "Dimension travel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Resurrection",
+   "aliases": [
+    "Raising the dead",
+    "Necromancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super smell",
+   "aliases": [
+    "Smell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Technopathy",
+   "aliases": [
+    "Talking to machines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Photographic memory",
+   "aliases": [
+    "Perfect memory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Astral projection",
+   "tier": 3
+  },
+  {
+   "answer": "Dream walking",
+   "aliases": [
+    "Entering dreams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Power negation",
+   "aliases": [
+    "Cancelling powers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omniscience",
+   "aliases": [
+    "Omnipotence",
+    "All-powerful"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sonic scream",
+   "aliases": [
+    "Super scream",
+    "Canary cry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnetism",
+   "aliases": [
+    "Magnetic powers",
+    "Control metal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matter eating",
+   "aliases": [
+    "Matter-Eating Lad"
+   ],
+   "tier": 6,
+   "lore": "A real Legion of Super-Heroes member from 1962 who could eat anything at all. The deep admires his appetite."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Superpower",
+   "aliases": [
+    "Superpowers",
+    "Power",
+    "Powers",
+    "Superhero",
+    "Superheroes",
+    "Hero",
+    "Villain",
+    "Cape"
+   ],
+   "reason": "Which power? The deep wants an ability."
+  }
+ ],
+ "section": "Word play"
+}

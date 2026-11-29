@@ -1,0 +1,1838 @@
+{
+ "id": "economics-breakfast-foods",
+ "text": "Name something people eat or drink for breakfast.",
+ "category": "food",
+ "flavor": "The first meal after the dark. Eat while you can still remember what you dreamed.",
+ "rules": "Any food or drink commonly had at breakfast or brunch somewhere in the world. Brand names of cereals and spreads are fine.",
+ "answers": [
+  {
+   "answer": "Toast",
+   "aliases": [
+    "Toasts",
+    "Buttered toast",
+    "Tost",
+    "Toasted bread",
+    "Bread",
+    "Raisin toast",
+    "Fruit toast",
+    "Sourdough",
+    "Sourdough toast",
+    "Toastie",
+    "Bread and butter",
+    "Slice of toast",
+    "Toaste",
+    "Toastee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cereal",
+   "aliases": [
+    "Cereals",
+    "Breakfast cereal",
+    "Cornflakes",
+    "Weet-Bix",
+    "Weetabix",
+    "Coco Pops",
+    "Rice Bubbles",
+    "Rice Krispies",
+    "Nutri-Grain",
+    "Cheerios",
+    "Special K",
+    "Froot Loops",
+    "Fruit Loops",
+    "Milo cereal",
+    "Sultana Bran",
+    "Bran flakes",
+    "All-Bran",
+    "Just Right",
+    "Shreddies",
+    "Frosties",
+    "Frosted Flakes",
+    "Lucky Charms",
+    "Up&Go",
+    "Crunchy Nut",
+    "Wheaties",
+    "Vita Brits",
+    "Weeties",
+    "Bowl of cereal",
+    "Sereal",
+    "Ceral"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eggs",
+   "aliases": [
+    "Egg",
+    "Fried egg",
+    "Fried eggs",
+    "Scrambled eggs",
+    "Scrambled egg",
+    "Poached eggs",
+    "Poached egg",
+    "Boiled egg",
+    "Boiled eggs",
+    "Soft-boiled egg",
+    "Googy egg",
+    "Eggs on toast",
+    "Dippy eggs",
+    "Egg and soldiers",
+    "Sunny side up",
+    "Googie egg",
+    "Eggs and bacon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bacon",
+   "aliases": [
+    "Bacon and eggs",
+    "Rasher",
+    "Rashers",
+    "Bacon rashers",
+    "Streaky bacon",
+    "Back bacon",
+    "Bacon and egg",
+    "Crispy bacon",
+    "Bakon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pancakes",
+   "aliases": [
+    "Pancake",
+    "Hotcakes",
+    "Flapjacks",
+    "Pikelets",
+    "Pikelet",
+    "Crepes",
+    "Crepe",
+    "Griddle cakes",
+    "Pancaks",
+    "Blini"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Porridge",
+   "aliases": [
+    "Oats",
+    "Oatmeal",
+    "Porrige",
+    "Rolled oats",
+    "Overnight oats",
+    "Quick oats",
+    "Poridge",
+    "Uncle Tobys",
+    "Gruel",
+    "Congee",
+    "Jook",
+    "Rice porridge",
+    "Grits",
+    "Semolina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Cup of coffee",
+    "Flat white",
+    "Latte",
+    "Cappuccino",
+    "Espresso",
+    "Long black",
+    "Cuppa",
+    "Instant coffee",
+    "Morning coffee",
+    "Black coffee",
+    "Kopi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange juice",
+   "aliases": [
+    "Juice",
+    "OJ",
+    "Fruit juice",
+    "Apple juice",
+    "Fresh juice",
+    "Orange joose",
+    "Tomato juice",
+    "Grapefruit juice",
+    "Smoothie",
+    "Green smoothie",
+    "Breakfast smoothie",
+    "Banana smoothie",
+    "Protein shake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sausages",
+   "aliases": [
+    "Sausage",
+    "Snags",
+    "Bangers",
+    "Chipolatas",
+    "Breakfast sausage",
+    "Sausage patty",
+    "Sausage links",
+    "Snag",
+    "Black pudding",
+    "White pudding",
+    "Blood sausage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muesli",
+   "aliases": [
+    "Granola",
+    "Bircher muesli",
+    "Bircher",
+    "Toasted muesli",
+    "Museli",
+    "Meusli",
+    "Muesli bar",
+    "Granola bar",
+    "Breakfast bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yoghurt",
+   "aliases": [
+    "Yogurt",
+    "Yoghourt",
+    "Greek yoghurt",
+    "Fruit yoghurt",
+    "Yogurt and fruit",
+    "Yoghurt and muesli",
+    "Parfait"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Banana",
+    "Fruit salad",
+    "Berries",
+    "Strawberries",
+    "Apple",
+    "Grapefruit",
+    "Orange",
+    "Melon",
+    "Blueberries",
+    "Mango",
+    "Kiwifruit",
+    "Grapes",
+    "Pawpaw",
+    "Stewed fruit",
+    "Prunes",
+    "Rockmelon",
+    "Watermelon",
+    "Fresh fruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Cup of tea",
+    "English breakfast",
+    "English breakfast tea",
+    "Earl Grey",
+    "Green tea",
+    "Chai",
+    "Morning tea",
+    "Black tea",
+    "Herbal tea",
+    "Builder's tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vegemite on toast",
+   "aliases": [
+    "Vegemite",
+    "Vegemite toast",
+    "Marmite",
+    "Marmite on toast",
+    "Promite",
+    "Vegimite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waffles",
+   "aliases": [
+    "Waffle",
+    "Belgian waffles",
+    "Eggo",
+    "Waffels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Croissant",
+   "aliases": [
+    "Croissants",
+    "Crossant",
+    "Croisant",
+    "Pain au chocolat",
+    "Chocolate croissant",
+    "Almond croissant",
+    "Pastry",
+    "Pastries",
+    "Danish",
+    "Danish pastry",
+    "Brioche",
+    "Cinnamon scroll",
+    "Cinnamon roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Glass of milk",
+    "Chocolate milk",
+    "Milo",
+    "Hot chocolate",
+    "Hot Milo",
+    "Oat milk",
+    "Soy milk",
+    "Almond milk",
+    "Milkshake",
+    "Ovaltine",
+    "Cocoa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avocado toast",
+   "aliases": [
+    "Smashed avo",
+    "Avocado on toast",
+    "Smashed avocado",
+    "Avo on toast",
+    "Avo toast",
+    "Avocado",
+    "Smashed avo on toast",
+    "Avo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baked beans",
+   "aliases": [
+    "Beans",
+    "Beans on toast",
+    "Baked beans on toast",
+    "Heinz beans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hash browns",
+   "aliases": [
+    "Hash brown",
+    "Potato gems",
+    "Home fries",
+    "Potato cakes",
+    "Potato scallop",
+    "Rosti",
+    "Bubble and squeak",
+    "Fried potatoes",
+    "Tater tots",
+    "Hash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bagel",
+   "aliases": [
+    "Bagels",
+    "Bagel and cream cheese",
+    "Lox and bagel",
+    "Bagle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omelette",
+   "aliases": [
+    "Omelet",
+    "Omlette",
+    "Omlet",
+    "Frittata",
+    "Spanish omelette",
+    "Egg white omelette",
+    "Tortilla española"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "French toast",
+   "aliases": [
+    "Eggy bread",
+    "French tost",
+    "Pain perdu",
+    "Gypsy toast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jam on toast",
+   "aliases": [
+    "Jam",
+    "Jam toast",
+    "Marmalade",
+    "Marmalade on toast",
+    "Honey",
+    "Honey on toast",
+    "Peanut butter",
+    "Peanut butter on toast",
+    "Nutella",
+    "Nutella on toast",
+    "Butter",
+    "Margarine",
+    "Spread",
+    "Lemon curd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crumpets",
+   "aliases": [
+    "Crumpet",
+    "English muffin",
+    "English muffins",
+    "Muffin",
+    "Muffins",
+    "Blueberry muffin",
+    "Scone",
+    "Scones",
+    "Bran muffin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacon and egg roll",
+   "aliases": [
+    "Bacon and egg sandwich",
+    "Egg and bacon roll",
+    "Bacon sandwich",
+    "Bacon butty",
+    "Bacon sarnie",
+    "Egg McMuffin",
+    "McMuffin",
+    "Sausage McMuffin",
+    "Bacon and egg McMuffin",
+    "Breakfast burrito",
+    "Breakfast wrap",
+    "Breakfast sandwich",
+    "Breakfast roll",
+    "Bacon roll",
+    "Egg sandwich",
+    "B&E roll",
+    "Brekkie roll",
+    "Brekky roll",
+    "Breakfast burger",
+    "Sausage and egg roll",
+    "Ham and cheese croissant",
+    "Ham and cheese toastie",
+    "Cheese toastie",
+    "Jaffle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mushrooms",
+   "aliases": [
+    "Mushroom",
+    "Fried mushrooms",
+    "Grilled mushrooms",
+    "Mushrooms on toast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomato",
+   "aliases": [
+    "Grilled tomato",
+    "Tomatoes",
+    "Fried tomato",
+    "Fried tomatoes",
+    "Roast tomato"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Full English",
+   "aliases": [
+    "Full English breakfast",
+    "Fry-up",
+    "Big breakfast",
+    "Full breakfast",
+    "Big brekkie",
+    "Cooked breakfast",
+    "Full Irish",
+    "Full Scottish",
+    "Ulster fry",
+    "Big brekky",
+    "Full Monty",
+    "Mixed grill",
+    "Continental breakfast",
+    "The works"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eggs Benedict",
+   "aliases": [
+    "Eggs Benny",
+    "Eggs Florentine",
+    "Eggs Royale",
+    "Egg Benedict",
+    "Eggs Benedic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spaghetti on toast",
+   "aliases": [
+    "Tinned spaghetti",
+    "Spaghetti",
+    "Creamed corn",
+    "Corn fritters",
+    "Zucchini fritters",
+    "Fritters",
+    "Mince on toast",
+    "Savoury mince",
+    "Leftovers",
+    "Cold pizza",
+    "Pizza",
+    "Leftover pizza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shakshuka",
+   "tier": 4
+  },
+  {
+   "answer": "Huevos rancheros",
+   "tier": 4
+  },
+  {
+   "answer": "Chilaquiles",
+   "tier": 4
+  },
+  {
+   "answer": "Breakfast taco",
+   "tier": 4
+  },
+  {
+   "answer": "Arepa",
+   "tier": 4
+  },
+  {
+   "answer": "Pupusa",
+   "tier": 4
+  },
+  {
+   "answer": "Tamale",
+   "tier": 4
+  },
+  {
+   "answer": "Gallo pinto",
+   "tier": 4
+  },
+  {
+   "answer": "Feijoada",
+   "tier": 4
+  },
+  {
+   "answer": "Pão de queijo",
+   "tier": 4
+  },
+  {
+   "answer": "Medialunas",
+   "tier": 4
+  },
+  {
+   "answer": "Churros",
+   "tier": 4
+  },
+  {
+   "answer": "Chocolate con churros",
+   "tier": 4
+  },
+  {
+   "answer": "Tostada",
+   "tier": 4
+  },
+  {
+   "answer": "Pan con tomate",
+   "tier": 4
+  },
+  {
+   "answer": "Tortilla",
+   "tier": 4
+  },
+  {
+   "answer": "Empanada",
+   "tier": 4
+  },
+  {
+   "answer": "Mate",
+   "tier": 4
+  },
+  {
+   "answer": "Yerba mate",
+   "tier": 4
+  },
+  {
+   "answer": "Kedgeree",
+   "tier": 4
+  },
+  {
+   "answer": "Kippers",
+   "tier": 4
+  },
+  {
+   "answer": "Kipper",
+   "tier": 4
+  },
+  {
+   "answer": "Smoked salmon",
+   "tier": 4
+  },
+  {
+   "answer": "Lox",
+   "tier": 4
+  },
+  {
+   "answer": "Smoked haddock",
+   "tier": 4
+  },
+  {
+   "answer": "Finnan haddie",
+   "tier": 4
+  },
+  {
+   "answer": "Devilled kidneys",
+   "tier": 4
+  },
+  {
+   "answer": "Kidneys",
+   "tier": 4
+  },
+  {
+   "answer": "Liver",
+   "tier": 4
+  },
+  {
+   "answer": "Lamb's fry",
+   "tier": 4
+  },
+  {
+   "answer": "Lamb's fry and bacon",
+   "tier": 4
+  },
+  {
+   "answer": "Steak and eggs",
+   "tier": 4
+  },
+  {
+   "answer": "Steak",
+   "tier": 4
+  },
+  {
+   "answer": "Chops",
+   "tier": 4
+  },
+  {
+   "answer": "Lamb chops",
+   "tier": 4
+  },
+  {
+   "answer": "Corned beef hash",
+   "tier": 4
+  },
+  {
+   "answer": "Spam",
+   "tier": 4
+  },
+  {
+   "answer": "Ham",
+   "tier": 4
+  },
+  {
+   "answer": "Ham and eggs",
+   "tier": 4
+  },
+  {
+   "answer": "Gammon",
+   "tier": 4
+  },
+  {
+   "answer": "Tattie scone",
+   "tier": 4
+  },
+  {
+   "answer": "Soda bread",
+   "tier": 4
+  },
+  {
+   "answer": "Boxty",
+   "tier": 4
+  },
+  {
+   "answer": "Laverbread",
+   "tier": 4
+  },
+  {
+   "answer": "Oatcakes",
+   "tier": 4
+  },
+  {
+   "answer": "Haggis",
+   "tier": 4
+  },
+  {
+   "answer": "Lorne sausage",
+   "tier": 4
+  },
+  {
+   "answer": "Square sausage",
+   "tier": 4
+  },
+  {
+   "answer": "Fried bread",
+   "tier": 4
+  },
+  {
+   "answer": "Fried slice",
+   "tier": 4
+  },
+  {
+   "answer": "Dripping on toast",
+   "tier": 4
+  },
+  {
+   "answer": "Bread and dripping",
+   "tier": 4
+  },
+  {
+   "answer": "Congee with pickles",
+   "tier": 4
+  },
+  {
+   "answer": "Miso soup",
+   "tier": 4
+  },
+  {
+   "answer": "Natto",
+   "tier": 4
+  },
+  {
+   "answer": "Tamago kake gohan",
+   "tier": 4
+  },
+  {
+   "answer": "Rice",
+   "tier": 4
+  },
+  {
+   "answer": "Steamed rice",
+   "tier": 4
+  },
+  {
+   "answer": "Fried rice",
+   "tier": 4
+  },
+  {
+   "answer": "Nasi lemak",
+   "tier": 4
+  },
+  {
+   "answer": "Nasi goreng",
+   "tier": 4
+  },
+  {
+   "answer": "Roti canai",
+   "tier": 4
+  },
+  {
+   "answer": "Kaya toast",
+   "tier": 4
+  },
+  {
+   "answer": "Dim sum",
+   "tier": 4
+  },
+  {
+   "answer": "Yum cha",
+   "tier": 4
+  },
+  {
+   "answer": "Youtiao",
+   "tier": 4
+  },
+  {
+   "answer": "Soy milk and youtiao",
+   "tier": 4
+  },
+  {
+   "answer": "Jianbing",
+   "tier": 4
+  },
+  {
+   "answer": "Baozi",
+   "tier": 4
+  },
+  {
+   "answer": "Bao",
+   "tier": 4
+  },
+  {
+   "answer": "Steamed buns",
+   "tier": 4
+  },
+  {
+   "answer": "Pho",
+   "tier": 4
+  },
+  {
+   "answer": "Banh mi",
+   "tier": 4
+  },
+  {
+   "answer": "Noodles",
+   "tier": 4
+  },
+  {
+   "answer": "Mi goreng",
+   "tier": 4
+  },
+  {
+   "answer": "Instant noodles",
+   "tier": 4
+  },
+  {
+   "answer": "Laksa",
+   "tier": 4
+  },
+  {
+   "answer": "Idli",
+   "tier": 4
+  },
+  {
+   "answer": "Dosa",
+   "tier": 4
+  },
+  {
+   "answer": "Masala dosa",
+   "tier": 4
+  },
+  {
+   "answer": "Paratha",
+   "tier": 4
+  },
+  {
+   "answer": "Aloo paratha",
+   "tier": 4
+  },
+  {
+   "answer": "Poha",
+   "tier": 4
+  },
+  {
+   "answer": "Upma",
+   "tier": 4
+  },
+  {
+   "answer": "Puri",
+   "tier": 4
+  },
+  {
+   "answer": "Chole bhature",
+   "tier": 4
+  },
+  {
+   "answer": "Roti",
+   "tier": 4
+  },
+  {
+   "answer": "Chapati",
+   "tier": 4
+  },
+  {
+   "answer": "Naan",
+   "tier": 4
+  },
+  {
+   "answer": "Appam",
+   "tier": 4
+  },
+  {
+   "answer": "Vada",
+   "tier": 4
+  },
+  {
+   "answer": "Sambar",
+   "tier": 4
+  },
+  {
+   "answer": "Halwa puri",
+   "tier": 4
+  },
+  {
+   "answer": "Nihari",
+   "tier": 4
+  },
+  {
+   "answer": "Kimchi",
+   "tier": 4
+  },
+  {
+   "answer": "Kimbap",
+   "tier": 4
+  },
+  {
+   "answer": "Tapsilog",
+   "tier": 4
+  },
+  {
+   "answer": "Champorado",
+   "tier": 4
+  },
+  {
+   "answer": "Pandesal",
+   "tier": 4
+  },
+  {
+   "answer": "Mohinga",
+   "tier": 4
+  },
+  {
+   "answer": "Kaya",
+   "tier": 4
+  },
+  {
+   "answer": "Teh tarik",
+   "tier": 4
+  },
+  {
+   "answer": "Lassi",
+   "tier": 4
+  },
+  {
+   "answer": "Masala chai",
+   "tier": 4
+  },
+  {
+   "answer": "Labneh",
+   "tier": 4
+  },
+  {
+   "answer": "Hummus",
+   "tier": 4
+  },
+  {
+   "answer": "Ful medames",
+   "tier": 4
+  },
+  {
+   "answer": "Ful",
+   "tier": 4
+  },
+  {
+   "answer": "Falafel",
+   "tier": 4
+  },
+  {
+   "answer": "Manakish",
+   "tier": 4
+  },
+  {
+   "answer": "Manoushe",
+   "tier": 4
+  },
+  {
+   "answer": "Za'atar bread",
+   "tier": 4
+  },
+  {
+   "answer": "Menemen",
+   "tier": 4
+  },
+  {
+   "answer": "Simit",
+   "tier": 4
+  },
+  {
+   "answer": "Börek",
+   "tier": 4
+  },
+  {
+   "answer": "Olives",
+   "tier": 4
+  },
+  {
+   "answer": "Feta",
+   "tier": 4
+  },
+  {
+   "answer": "Cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Cucumber",
+   "tier": 4
+  },
+  {
+   "answer": "Halloumi",
+   "tier": 4
+  },
+  {
+   "answer": "Haloumi",
+   "tier": 4
+  },
+  {
+   "answer": "Pita",
+   "tier": 4
+  },
+  {
+   "answer": "Flatbread",
+   "tier": 4
+  },
+  {
+   "answer": "Dates",
+   "tier": 4
+  },
+  {
+   "answer": "Injera",
+   "tier": 4
+  },
+  {
+   "answer": "Mandazi",
+   "tier": 4
+  },
+  {
+   "answer": "Ugali",
+   "tier": 4
+  },
+  {
+   "answer": "Uji",
+   "tier": 4
+  },
+  {
+   "answer": "Akara",
+   "tier": 4
+  },
+  {
+   "answer": "Moi moi",
+   "tier": 4
+  },
+  {
+   "answer": "Vetkoek",
+   "tier": 4
+  },
+  {
+   "answer": "Mielie pap",
+   "tier": 4
+  },
+  {
+   "answer": "Pap",
+   "tier": 4
+  },
+  {
+   "answer": "Rusks",
+   "tier": 4
+  },
+  {
+   "answer": "Koeksister",
+   "tier": 4
+  },
+  {
+   "answer": "Baghrir",
+   "tier": 4
+  },
+  {
+   "answer": "Msemen",
+   "tier": 4
+  },
+  {
+   "answer": "Harira",
+   "tier": 4
+  },
+  {
+   "answer": "Turkish coffee",
+   "tier": 4
+  },
+  {
+   "answer": "Mint tea",
+   "tier": 4
+  },
+  {
+   "answer": "Biscuits and gravy",
+   "tier": 4
+  },
+  {
+   "answer": "Grits and eggs",
+   "tier": 4
+  },
+  {
+   "answer": "Pop-Tarts",
+   "tier": 4
+  },
+  {
+   "answer": "Pop Tart",
+   "tier": 4
+  },
+  {
+   "answer": "Toaster strudel",
+   "tier": 4
+  },
+  {
+   "answer": "Doughnut",
+   "tier": 4
+  },
+  {
+   "answer": "Donut",
+   "tier": 4
+  },
+  {
+   "answer": "Doughnuts",
+   "tier": 4
+  },
+  {
+   "answer": "Donuts",
+   "tier": 4
+  },
+  {
+   "answer": "Cinnamon toast",
+   "tier": 4
+  },
+  {
+   "answer": "Scrapple",
+   "tier": 4
+  },
+  {
+   "answer": "Country ham",
+   "tier": 4
+  },
+  {
+   "answer": "Chicken and waffles",
+   "tier": 4
+  },
+  {
+   "answer": "Breakfast casserole",
+   "tier": 4
+  },
+  {
+   "answer": "Home fries and eggs",
+   "tier": 4
+  },
+  {
+   "answer": "Johnnycakes",
+   "tier": 4
+  },
+  {
+   "answer": "Cornbread",
+   "tier": 4
+  },
+  {
+   "answer": "Biscuit",
+   "tier": 4
+  },
+  {
+   "answer": "Bear claw",
+   "tier": 4
+  },
+  {
+   "answer": "Cruller",
+   "tier": 4
+  },
+  {
+   "answer": "Coffee cake",
+   "tier": 4
+  },
+  {
+   "answer": "Banana bread",
+   "tier": 4
+  },
+  {
+   "answer": "Zucchini bread",
+   "tier": 4
+  },
+  {
+   "answer": "Toast and jam",
+   "tier": 4
+  },
+  {
+   "answer": "Maple syrup",
+   "tier": 4
+  },
+  {
+   "answer": "Syrup",
+   "tier": 4
+  },
+  {
+   "answer": "Peanut butter and jelly",
+   "tier": 4
+  },
+  {
+   "answer": "PB&J",
+   "tier": 4
+  },
+  {
+   "answer": "Cold cuts",
+   "tier": 4
+  },
+  {
+   "answer": "Salami",
+   "tier": 4
+  },
+  {
+   "answer": "Rye bread",
+   "tier": 4
+  },
+  {
+   "answer": "Pumpernickel",
+   "tier": 4
+  },
+  {
+   "answer": "Knäckebröd",
+   "tier": 4
+  },
+  {
+   "answer": "Crispbread",
+   "tier": 4
+  },
+  {
+   "answer": "Ryvita",
+   "tier": 4
+  },
+  {
+   "answer": "Vita-Weat",
+   "tier": 4
+  },
+  {
+   "answer": "Cruskits",
+   "tier": 4
+  },
+  {
+   "answer": "Rice cakes",
+   "tier": 4
+  },
+  {
+   "answer": "Corn Thins",
+   "tier": 4
+  },
+  {
+   "answer": "Pickled herring",
+   "tier": 4
+  },
+  {
+   "answer": "Herring",
+   "tier": 4
+  },
+  {
+   "answer": "Quark",
+   "tier": 4
+  },
+  {
+   "answer": "Cottage cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Cream cheese",
+   "tier": 4
+  },
+  {
+   "answer": "Brunost",
+   "tier": 4
+  },
+  {
+   "answer": "Skyr",
+   "tier": 4
+  },
+  {
+   "answer": "Kefir",
+   "tier": 4
+  },
+  {
+   "answer": "Buttermilk",
+   "tier": 4
+  },
+  {
+   "answer": "Müsli",
+   "tier": 4
+  },
+  {
+   "answer": "Hagelslag",
+   "tier": 4
+  },
+  {
+   "answer": "Sprinkles on bread",
+   "tier": 4
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 4
+  },
+  {
+   "answer": "Stroopwafel",
+   "tier": 4
+  },
+  {
+   "answer": "Baguette",
+   "tier": 4
+  },
+  {
+   "answer": "Tartine",
+   "tier": 4
+  },
+  {
+   "answer": "Café au lait",
+   "tier": 4
+  },
+  {
+   "answer": "Bread roll",
+   "tier": 4
+  },
+  {
+   "answer": "Roll",
+   "tier": 4
+  },
+  {
+   "answer": "Brötchen",
+   "tier": 4
+  },
+  {
+   "answer": "Semmel",
+   "tier": 4
+  },
+  {
+   "answer": "Kaiser roll",
+   "tier": 4
+  },
+  {
+   "answer": "Pretzel",
+   "tier": 4
+  },
+  {
+   "answer": "Weisswurst",
+   "tier": 4
+  },
+  {
+   "answer": "Cornetto",
+   "tier": 4
+  },
+  {
+   "answer": "Biscotti",
+   "tier": 4
+  },
+  {
+   "answer": "Biscuits",
+   "tier": 4
+  },
+  {
+   "answer": "Rusk",
+   "tier": 4
+  },
+  {
+   "answer": "Zwieback",
+   "tier": 4
+  },
+  {
+   "answer": "Fette biscottate",
+   "tier": 4
+  },
+  {
+   "answer": "Acai bowl",
+   "tier": 4
+  },
+  {
+   "answer": "Smoothie bowl",
+   "tier": 4
+  },
+  {
+   "answer": "Chia pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Chia seeds",
+   "tier": 4
+  },
+  {
+   "answer": "Protein bar",
+   "tier": 4
+  },
+  {
+   "answer": "Protein pancakes",
+   "tier": 4
+  },
+  {
+   "answer": "Energy drink",
+   "tier": 4
+  },
+  {
+   "answer": "Red Bull",
+   "tier": 4
+  },
+  {
+   "answer": "Coke",
+   "tier": 4
+  },
+  {
+   "answer": "Diet Coke",
+   "tier": 4
+  },
+  {
+   "answer": "Water",
+   "tier": 4
+  },
+  {
+   "answer": "Glass of water",
+   "tier": 4
+  },
+  {
+   "answer": "Lemon water",
+   "tier": 4
+  },
+  {
+   "answer": "Kombucha",
+   "tier": 4
+  },
+  {
+   "answer": "Vitamins",
+   "tier": 4
+  },
+  {
+   "answer": "Berocca",
+   "tier": 4
+  },
+  {
+   "answer": "Green juice",
+   "tier": 4
+  },
+  {
+   "answer": "Celery juice",
+   "tier": 4
+  },
+  {
+   "answer": "Bulletproof coffee",
+   "tier": 4
+  },
+  {
+   "answer": "Iced coffee",
+   "tier": 4
+  },
+  {
+   "answer": "Iced latte",
+   "tier": 4
+  },
+  {
+   "answer": "Cold brew",
+   "tier": 4
+  },
+  {
+   "answer": "Matcha",
+   "tier": 4
+  },
+  {
+   "answer": "Matcha latte",
+   "tier": 4
+  },
+  {
+   "answer": "Turmeric latte",
+   "tier": 4
+  },
+  {
+   "answer": "Chai latte",
+   "tier": 4
+  },
+  {
+   "answer": "Babyccino",
+   "tier": 4
+  },
+  {
+   "answer": "Tofu scramble",
+   "tier": 4
+  },
+  {
+   "answer": "Scrambled tofu",
+   "tier": 4
+  },
+  {
+   "answer": "Sweet potato toast",
+   "tier": 4
+  },
+  {
+   "answer": "Granola bowl",
+   "tier": 4
+  },
+  {
+   "answer": "Breakfast bowl",
+   "tier": 4
+  },
+  {
+   "answer": "Nuts",
+   "tier": 4
+  },
+  {
+   "answer": "Seeds",
+   "tier": 4
+  },
+  {
+   "answer": "Almonds",
+   "tier": 4
+  },
+  {
+   "answer": "LSA",
+   "tier": 4
+  },
+  {
+   "answer": "Quinoa",
+   "tier": 4
+  },
+  {
+   "answer": "Buckwheat",
+   "tier": 4
+  },
+  {
+   "answer": "Gluten-free toast",
+   "tier": 4
+  },
+  {
+   "answer": "Kale",
+   "tier": 4
+  },
+  {
+   "answer": "Spinach",
+   "tier": 4
+  },
+  {
+   "answer": "Sautéed spinach",
+   "tier": 4
+  },
+  {
+   "answer": "Salad",
+   "tier": 4
+  },
+  {
+   "answer": "Breakfast salad",
+   "tier": 4
+  },
+  {
+   "answer": "Champagne",
+   "tier": 5
+  },
+  {
+   "answer": "Mimosa",
+   "tier": 5
+  },
+  {
+   "answer": "Bucks fizz",
+   "tier": 5
+  },
+  {
+   "answer": "Bloody Mary",
+   "tier": 5
+  },
+  {
+   "answer": "Beer",
+   "tier": 5
+  },
+  {
+   "answer": "Guinness",
+   "tier": 5
+  },
+  {
+   "answer": "Wine",
+   "tier": 5
+  },
+  {
+   "answer": "Whisky",
+   "tier": 5
+  },
+  {
+   "answer": "Cigarette",
+   "tier": 5
+  },
+  {
+   "answer": "Coffee and a cigarette",
+   "tier": 5
+  },
+  {
+   "answer": "Nothing",
+   "tier": 5
+  },
+  {
+   "answer": "Air",
+   "tier": 5
+  },
+  {
+   "answer": "Cake",
+   "tier": 5
+  },
+  {
+   "answer": "Birthday cake",
+   "tier": 5
+  },
+  {
+   "answer": "Chocolate",
+   "tier": 5
+  },
+  {
+   "answer": "Ice cream",
+   "tier": 5
+  },
+  {
+   "answer": "Lollies",
+   "tier": 5
+  },
+  {
+   "answer": "Chips",
+   "tier": 5
+  },
+  {
+   "answer": "Crisps",
+   "tier": 5
+  },
+  {
+   "answer": "Pie",
+   "tier": 5
+  },
+  {
+   "answer": "Meat pie",
+   "tier": 5
+  },
+  {
+   "answer": "Sausage roll",
+   "tier": 5
+  },
+  {
+   "answer": "Burger",
+   "tier": 5
+  },
+  {
+   "answer": "Hamburger",
+   "tier": 5
+  },
+  {
+   "answer": "Cheeseburger",
+   "tier": 5
+  },
+  {
+   "answer": "Chicken nuggets",
+   "tier": 5
+  },
+  {
+   "answer": "McDonald's",
+   "tier": 5
+  },
+  {
+   "answer": "Maccas",
+   "tier": 5
+  },
+  {
+   "answer": "Kebab",
+   "tier": 5
+  },
+  {
+   "answer": "Curry",
+   "tier": 5
+  },
+  {
+   "answer": "Soup",
+   "tier": 5
+  },
+  {
+   "answer": "Pasta",
+   "tier": 5
+  },
+  {
+   "answer": "Sandwich",
+   "tier": 5
+  },
+  {
+   "answer": "Vegemite sandwich",
+   "tier": 5
+  },
+  {
+   "answer": "Cheese sandwich",
+   "tier": 5
+  },
+  {
+   "answer": "Cheese on toast",
+   "tier": 5
+  },
+  {
+   "answer": "Cheese and tomato",
+   "tier": 5
+  },
+  {
+   "answer": "Sardines",
+   "tier": 5
+  },
+  {
+   "answer": "Sardines on toast",
+   "tier": 5
+  },
+  {
+   "answer": "Tuna",
+   "tier": 5
+  },
+  {
+   "answer": "Chicken",
+   "tier": 5
+  },
+  {
+   "answer": "Fried chicken",
+   "tier": 5
+  },
+  {
+   "answer": "Roast lamb",
+   "tier": 5
+  },
+  {
+   "answer": "Kangaroo",
+   "tier": 5
+  },
+  {
+   "answer": "Witchetty grub",
+   "tier": 5
+  },
+  {
+   "answer": "Damper",
+   "tier": 5
+  },
+  {
+   "answer": "Billy tea",
+   "tier": 5
+  },
+  {
+   "answer": "Bush tucker",
+   "tier": 5
+  },
+  {
+   "answer": "Anzac biscuit",
+   "tier": 5
+  },
+  {
+   "answer": "Tim Tam",
+   "tier": 5
+  },
+  {
+   "answer": "Lamington",
+   "tier": 5
+  },
+  {
+   "answer": "Hot cross bun",
+   "tier": 5
+  },
+  {
+   "answer": "Hot cross buns",
+   "tier": 5
+  },
+  {
+   "answer": "Custard",
+   "tier": 5
+  },
+  {
+   "answer": "Rice pudding",
+   "tier": 5
+  },
+  {
+   "answer": "Sago",
+   "tier": 5
+  },
+  {
+   "answer": "Tapioca",
+   "tier": 5
+  },
+  {
+   "answer": "Jelly",
+   "tier": 5
+  },
+  {
+   "answer": "Raw eggs",
+   "tier": 5
+  },
+  {
+   "answer": "Humble pie",
+   "tier": 5
+  },
+  {
+   "answer": "Century egg",
+   "aliases": [
+    "Century egg congee",
+    "Pidan",
+    "Thousand-year egg"
+   ],
+   "tier": 6,
+   "lore": "A duck egg cured for weeks in clay, ash and quicklime until the white turns to dark jelly. Sliced into morning congee in China."
+  },
+  {
+   "answer": "Surströmming",
+   "tier": 6,
+   "lore": "Fermented Baltic herring so pungent that tins bulge. In northern Sweden some eat it on flatbread to start the day."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Breakfast",
+   "aliases": [
+    "Brekkie",
+    "Brekky",
+    "Food",
+    "Drink",
+    "Meal",
+    "Brunch",
+    "Something",
+    "Anything"
+   ],
+   "reason": "Which food? The deep wants a name."
+  },
+  {
+   "answer": "Lunch",
+   "aliases": [
+    "Dinner",
+    "Supper",
+    "Tea time",
+    "Dessert"
+   ],
+   "reason": "A different meal."
+  },
+  {
+   "answer": "Bowl",
+   "aliases": [
+    "Spoon",
+    "Plate",
+    "Cup",
+    "Mug",
+    "Toaster",
+    "Kettle",
+    "Frying pan"
+   ],
+   "reason": "Used at breakfast, but not eaten. Usually."
+  }
+ ],
+ "decoys": [
+  "Toes",
+  "Cheese toast",
+  "Bagels and"
+ ],
+ "section": "Business"
+}

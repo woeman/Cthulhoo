@@ -1,0 +1,1071 @@
+{
+ "id": "chemistry-white-things",
+ "text": "Name something that is usually white.",
+ "category": "misc",
+ "flavor": "Bleached bones of old ships, and the pale things that drift where the light never reaches.",
+ "rules": "Anything that is white, or mostly white, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Snow",
+   "aliases": [
+    "Snowflake",
+    "Snowflakes",
+    "Snowman",
+    "Snowball",
+    "Snowballs",
+    "Sno"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Glass of milk",
+    "Mylk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cloud",
+   "aliases": [
+    "Clouds",
+    "Fluffy clouds",
+    "Cloudz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paper",
+   "aliases": [
+    "Sheet of paper",
+    "Printer paper",
+    "Blank paper",
+    "A4 paper",
+    "Papper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teeth",
+   "aliases": [
+    "Tooth",
+    "Tooths",
+    "Baby teeth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ghosts",
+    "Ghosty",
+    "Casper",
+    "Gost"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sugar",
+   "aliases": [
+    "White sugar",
+    "Sugar cube",
+    "Sugar cubes",
+    "Icing sugar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salt",
+   "aliases": [
+    "Table salt",
+    "Sea salt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Polar bears"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Eggs",
+    "Egg white",
+    "Egg whites",
+    "Eggshell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rice",
+   "aliases": [
+    "White rice",
+    "Steamed rice",
+    "Boiled rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "White bread",
+    "Bread roll",
+    "Slice of bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flour",
+   "aliases": [
+    "Plain flour",
+    "Self-raising flour",
+    "Cornflour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cream",
+   "aliases": [
+    "Whipped cream",
+    "Ice cream",
+    "Vanilla ice cream",
+    "Yoghurt",
+    "Yogurt",
+    "Sour cream",
+    "Cream cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marshmallow",
+   "aliases": [
+    "Marshmallows",
+    "Marshmellow",
+    "Meringue",
+    "Meringues",
+    "Pavlova",
+    "Pav",
+    "Coconut",
+    "Desiccated coconut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cauliflower",
+   "aliases": [
+    "Potato",
+    "Mashed potato",
+    "Mash",
+    "Onion",
+    "Garlic",
+    "Parsnip",
+    "Turnip",
+    "Daikon",
+    "Mushroom",
+    "Mushrooms",
+    "Tofu",
+    "Noodles",
+    "Pasta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swan",
+   "aliases": [
+    "Swans",
+    "White swan",
+    "Dove",
+    "Doves",
+    "Seagull",
+    "Seagulls",
+    "Gull",
+    "Egret",
+    "Ibis",
+    "Cockatoo",
+    "Cockatoos",
+    "White cockatoo",
+    "Sulphur-crested cockatoo",
+    "Snowy owl",
+    "Pelican",
+    "Albatross",
+    "Goose",
+    "Geese",
+    "Duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Lamb",
+    "Lambs",
+    "Sheep's wool",
+    "Wool",
+    "Fleece"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "White rabbit",
+    "Bunny",
+    "Arctic hare",
+    "Arctic fox",
+    "Snowshoe hare",
+    "Ermine",
+    "Stoat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "White cat",
+    "Persian cat",
+    "Kitten",
+    "Dog",
+    "White dog",
+    "Samoyed",
+    "West Highland terrier",
+    "Westie",
+    "Maltese",
+    "Poodle",
+    "Bichon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "White horse",
+    "Unicorn",
+    "Pegasus",
+    "Grey horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beluga",
+   "aliases": [
+    "Beluga whale",
+    "Orca belly",
+    "Moby Dick",
+    "White whale",
+    "Great white shark",
+    "Great white"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "White tiger",
+    "White lion",
+    "White peacock",
+    "Albino",
+    "Albino animal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lily",
+   "aliases": [
+    "Lilies",
+    "Daisy",
+    "Daisies",
+    "Jasmine",
+    "Gardenia",
+    "Frangipani",
+    "Snowdrop",
+    "White rose",
+    "Magnolia",
+    "Cherry blossom",
+    "Apple blossom",
+    "Lily of the valley",
+    "Calla lily",
+    "Orchid",
+    "Dandelion clock",
+    "Edelweiss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wedding dress",
+   "aliases": [
+    "Wedding gown",
+    "Bride",
+    "Bridal veil",
+    "Veil",
+    "Wedding cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "Toilet roll",
+    "Loo roll",
+    "Tissue",
+    "Tissues",
+    "Kleenex",
+    "Paper towel",
+    "Napkin",
+    "Serviettes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Bath",
+    "Bathtub",
+    "Sink",
+    "Basin",
+    "Bathroom tiles",
+    "Tiles",
+    "Shower",
+    "Porcelain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Washing machine",
+    "Dishwasher",
+    "Oven",
+    "Freezer",
+    "Microwave",
+    "White goods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plate",
+   "aliases": [
+    "Plates",
+    "Bowl",
+    "Bowls",
+    "Cup",
+    "Cups",
+    "China",
+    "Mug",
+    "Teacup",
+    "Teapot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheets",
+   "aliases": [
+    "Sheet",
+    "Bed sheets",
+    "Pillow",
+    "Pillows",
+    "Pillowcase",
+    "Towel",
+    "Towels",
+    "Bathrobe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shirt",
+   "aliases": [
+    "White shirt",
+    "T-shirt",
+    "School shirt",
+    "Socks",
+    "White socks",
+    "Sneakers",
+    "White sneakers",
+    "Undies",
+    "Singlet",
+    "Cricket whites",
+    "Tennis whites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef's hat",
+   "aliases": [
+    "Chef hat",
+    "Chef's jacket",
+    "Lab coat",
+    "Doctor's coat",
+    "Nurse's uniform",
+    "Karate uniform",
+    "Gi",
+    "Martial arts uniform"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chalk",
+   "aliases": [
+    "Chalk dust",
+    "White chalk",
+    "Whiteboard",
+    "Whiteout",
+    "Liquid paper",
+    "Correction tape",
+    "Glue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cotton",
+   "aliases": [
+    "Cotton wool",
+    "Cotton balls",
+    "Cotton buds",
+    "Q-tips",
+    "Bandage",
+    "Bandages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toothpaste",
+   "aliases": [
+    "Soap",
+    "Shaving cream",
+    "Foam",
+    "Bubbles",
+    "Sunscreen",
+    "Zinc",
+    "Moisturiser",
+    "Hand cream",
+    "Lotion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bones",
+   "aliases": [
+    "Bone",
+    "Skeleton",
+    "Skull",
+    "Fossil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pearl",
+   "aliases": [
+    "Pearls",
+    "Ivory",
+    "Diamond",
+    "Diamonds",
+    "Quartz",
+    "Marble",
+    "Opal",
+    "Moonstone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Full moon",
+    "Stars",
+    "Milky Way"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Glacier",
+    "Iceberg",
+    "Icicles",
+    "Frost",
+    "Antarctica",
+    "North Pole",
+    "Ice cubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "White sand",
+    "Beach sand",
+    "Salt flats",
+    "Salt lake",
+    "Whitehaven Beach",
+    "Hyams Beach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wave",
+   "aliases": [
+    "Waves",
+    "Sea foam",
+    "Surf",
+    "Whitecaps",
+    "Whitewater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "White hair",
+    "Grey hair",
+    "Grandma's hair",
+    "Grandpa's hair",
+    "Beard",
+    "Santa's beard",
+    "Santa Claus beard",
+    "Moustache"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyes",
+   "aliases": [
+    "Whites of your eyes",
+    "Eyeball",
+    "Nails",
+    "Fingernails",
+    "Toenails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tablet",
+   "aliases": [
+    "Pills",
+    "Pill",
+    "Panadol",
+    "Aspirin",
+    "Vitamin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feather",
+   "aliases": [
+    "Feathers",
+    "Down",
+    "Wings",
+    "Angel",
+    "Angels",
+    "Halo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frosty",
+   "tier": 2
+  },
+  {
+   "answer": "Olaf",
+   "tier": 2
+  },
+  {
+   "answer": "Elsa's dress",
+   "tier": 2
+  },
+  {
+   "answer": "Snow White",
+   "tier": 2
+  },
+  {
+   "answer": "Baymax",
+   "tier": 2
+  },
+  {
+   "answer": "Stormtrooper",
+   "tier": 2,
+   "aliases": [
+    "Stormtroopers"
+   ]
+  },
+  {
+   "answer": "Casper the Friendly Ghost",
+   "tier": 2
+  },
+  {
+   "answer": "Gandalf the White",
+   "tier": 2
+  },
+  {
+   "answer": "Hello Kitty",
+   "tier": 2
+  },
+  {
+   "answer": "Snowy",
+   "tier": 2
+  },
+  {
+   "answer": "Snoopy",
+   "tier": 2
+  },
+  {
+   "answer": "White House",
+   "aliases": [
+    "Taj Mahal",
+    "Sydney Opera House",
+    "Opera House",
+    "Lighthouse",
+    "Church",
+    "Chapel",
+    "Parthenon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag",
+   "aliases": [
+    "White flag",
+    "Japanese flag",
+    "Peace flag",
+    "Surrender flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envelope",
+   "aliases": [
+    "Envelopes",
+    "Card",
+    "Cards",
+    "Paper plane",
+    "Origami"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sail",
+   "aliases": [
+    "Sails",
+    "Sailboat",
+    "Yacht",
+    "Boat sails",
+    "Cruise ship",
+    "Ferry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "White car",
+    "Ute",
+    "Van",
+    "Ambulance",
+    "Police car",
+    "Ice cream van",
+    "Ice cream truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fence",
+   "aliases": [
+    "White picket fence",
+    "Picket fence",
+    "Paint",
+    "White paint",
+    "Wall",
+    "Walls",
+    "Ceiling",
+    "Door",
+    "Doors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skirting board",
+   "aliases": [
+    "Window frame",
+    "Light switch",
+    "Power point",
+    "Light",
+    "Light bulb",
+    "Fluorescent light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoke",
+   "aliases": [
+    "Steam",
+    "Fog",
+    "Mist",
+    "Smoke signal",
+    "Clouds of steam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golf ball",
+   "aliases": [
+    "Golf balls",
+    "Ping pong ball",
+    "Table tennis ball",
+    "Volleyball",
+    "Shuttlecock",
+    "Cricket ball",
+    "White cricket ball",
+    "Soccer ball",
+    "Baseball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dice",
+   "aliases": [
+    "Die",
+    "Dominoes",
+    "Domino",
+    "Piano keys",
+    "Piano key",
+    "Keys",
+    "Chess pieces",
+    "White pieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "aliases": [
+    "Coconut milk",
+    "Rice cakes",
+    "Rice paper",
+    "Mozzarella",
+    "Feta",
+    "Brie",
+    "Ricotta",
+    "Cottage cheese",
+    "Haloumi",
+    "Halloumi",
+    "White chocolate",
+    "Milkybar",
+    "Mentos",
+    "Tic Tacs",
+    "Mint",
+    "Mints"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider web",
+   "aliases": [
+    "Cobweb",
+    "Silk",
+    "Silkworm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "White mouse",
+    "Rat",
+    "White rat",
+    "Lab rat",
+    "Guinea pig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grub",
+   "aliases": [
+    "Grubs",
+    "Maggot",
+    "Maggots",
+    "Witchetty grub",
+    "Witchetty grubs",
+    "Larvae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dandruff",
+   "aliases": [
+    "Whitehead",
+    "Blister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beluga sturgeon",
+   "tier": 3
+  },
+  {
+   "answer": "Kermode bear",
+   "tier": 3,
+   "aliases": [
+    "Spirit bear"
+   ]
+  },
+  {
+   "answer": "White rhino",
+   "tier": 3,
+   "aliases": [
+    "White rhinoceros"
+   ]
+  },
+  {
+   "answer": "Dall sheep",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain goat",
+   "tier": 3
+  },
+  {
+   "answer": "Barn owl",
+   "tier": 3
+  },
+  {
+   "answer": "Snow goose",
+   "tier": 3
+  },
+  {
+   "answer": "Ptarmigan",
+   "tier": 3
+  },
+  {
+   "answer": "Little corella",
+   "tier": 3,
+   "aliases": [
+    "Corella"
+   ]
+  },
+  {
+   "answer": "White ibis",
+   "tier": 3
+  },
+  {
+   "answer": "Gannet",
+   "tier": 3
+  },
+  {
+   "answer": "Tropicbird",
+   "tier": 3,
+   "aliases": [
+    "White-tailed tropicbird"
+   ]
+  },
+  {
+   "answer": "Fairy tern",
+   "tier": 3,
+   "aliases": [
+    "White tern"
+   ]
+  },
+  {
+   "answer": "Cliffs of Dover",
+   "tier": 3,
+   "aliases": [
+    "White Cliffs of Dover"
+   ]
+  },
+  {
+   "answer": "Pamukkale",
+   "tier": 3
+  },
+  {
+   "answer": "Salar de Uyuni",
+   "tier": 3
+  },
+  {
+   "answer": "White Sands",
+   "tier": 3
+  },
+  {
+   "answer": "Chalk cliffs",
+   "tier": 3
+  },
+  {
+   "answer": "Limestone",
+   "tier": 3
+  },
+  {
+   "answer": "Gypsum",
+   "tier": 3
+  },
+  {
+   "answer": "Alabaster",
+   "tier": 3
+  },
+  {
+   "answer": "Calcite",
+   "tier": 3
+  },
+  {
+   "answer": "Kaolin",
+   "tier": 3
+  },
+  {
+   "answer": "Talc",
+   "tier": 3
+  },
+  {
+   "answer": "Quartz sand",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost crab",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost bat",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost gum",
+   "tier": 3,
+   "aliases": [
+    "Ghost gums"
+   ]
+  },
+  {
+   "answer": "Snow gum",
+   "tier": 3,
+   "aliases": [
+    "Snow gums"
+   ]
+  },
+  {
+   "answer": "Paper bark",
+   "tier": 3
+  },
+  {
+   "answer": "Silver birch",
+   "tier": 3
+  },
+  {
+   "answer": "Birch tree",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost fungus",
+   "tier": 3
+  },
+  {
+   "answer": "White button mushroom",
+   "tier": 3,
+   "aliases": [
+    "Button mushroom"
+   ]
+  },
+  {
+   "answer": "Enoki",
+   "tier": 3
+  },
+  {
+   "answer": "Puffball",
+   "tier": 3
+  },
+  {
+   "answer": "White dwarf",
+   "tier": 3
+  },
+  {
+   "answer": "White hole",
+   "tier": 3
+  },
+  {
+   "answer": "Snow pea flower",
+   "tier": 3
+  },
+  {
+   "answer": "Apple blossoms",
+   "tier": 3
+  },
+  {
+   "answer": "Orange blossom",
+   "tier": 3
+  },
+  {
+   "answer": "Elderflower",
+   "tier": 3
+  },
+  {
+   "answer": "Baby's breath",
+   "tier": 3
+  },
+  {
+   "answer": "Queen Anne's lace",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas bush flower",
+   "tier": 3
+  },
+  {
+   "answer": "Blancmange",
+   "tier": 3
+  },
+  {
+   "answer": "Panna cotta",
+   "tier": 3
+  },
+  {
+   "answer": "Coconut ice",
+   "tier": 3
+  },
+  {
+   "answer": "White Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Rice pudding",
+   "tier": 3
+  },
+  {
+   "answer": "Vanilla slice",
+   "tier": 3,
+   "aliases": [
+    "Snot block"
+   ]
+  },
+  {
+   "answer": "Custard tart",
+   "tier": 3
+  },
+  {
+   "answer": "Sago",
+   "tier": 3,
+   "aliases": [
+    "Sago pudding"
+   ]
+  },
+  {
+   "answer": "Tapioca",
+   "tier": 3
+  },
+  {
+   "answer": "Cyphochilus beetle",
+   "aliases": [
+    "Cyphochilus"
+   ],
+   "tier": 6,
+   "lore": "A Southeast Asian beetle whose thin scales scatter light so well that it looks whiter than paper. Scientists study it to make better white paint."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Black",
+   "aliases": [
+    "Grey",
+    "Clear",
+    "Colour",
+    "White",
+    "Transparent"
+   ],
+   "reason": "Name a thing that is white, not a colour or see-through."
+  }
+ ],
+ "section": "Starters"
+}

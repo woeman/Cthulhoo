@@ -1,0 +1,896 @@
+{
+ "id": "languages-disney-princesses",
+ "text": "Name a Disney princess.",
+ "category": "culture",
+ "flavor": "Every one of them was warned about the woods, the spindle or the sea. Every one went anyway.",
+ "rules": "Any of Disney's official princesses, or any other princess, queen or royal heroine from a Disney or Pixar film or series.",
+ "answers": [
+  {
+   "answer": "Cinderella",
+   "aliases": [
+    "Cinders",
+    "Cinderela",
+    "Ella",
+    "Cinderalla",
+    "Cindarella"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snow White",
+   "aliases": [
+    "Snow Wite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ariel",
+   "aliases": [
+    "The Little Mermaid",
+    "Arial",
+    "Ariel the mermaid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elsa",
+   "aliases": [
+    "Queen Elsa",
+    "Elsa of Arendelle",
+    "Snow Queen",
+    "Elza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Belle",
+   "aliases": [
+    "Bell",
+    "Beauty",
+    "Belle French"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jasmine",
+   "aliases": [
+    "Princess Jasmine",
+    "Jasmin",
+    "Yasmin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "Sleeping Beauty",
+    "Briar Rose",
+    "Princess Aurora",
+    "Rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rapunzel",
+   "aliases": [
+    "Rapunsel",
+    "Repunzel",
+    "Rapunzle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moana",
+   "aliases": [
+    "Moanna",
+    "Vaiana",
+    "Moana of Motunui"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anna",
+   "aliases": [
+    "Princess Anna",
+    "Anna of Arendelle",
+    "Queen Anna",
+    "Ana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mulan",
+   "aliases": [
+    "Fa Mulan",
+    "Hua Mulan",
+    "Mulan Fa",
+    "Ping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pocahontas",
+   "aliases": [
+    "Pocohontas",
+    "Pocahantas",
+    "Matoaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiana",
+   "aliases": [
+    "Princess Tiana",
+    "Tianna",
+    "The Frog Princess"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merida",
+   "aliases": [
+    "Princess Merida",
+    "Brave",
+    "Merida of DunBroch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raya",
+   "aliases": [
+    "Raya of Kumandra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mirabel",
+   "aliases": [
+    "Mirabel Madrigal",
+    "Maribel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nala",
+   "aliases": [
+    "Queen Nala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leia",
+   "aliases": [
+    "Princess Leia",
+    "Leia Organa",
+    "General Leia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tinker Bell",
+   "aliases": [
+    "Tink"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alice",
+   "aliases": [
+    "Alice in Wonderland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megara",
+   "aliases": [
+    "Meg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Esmeralda",
+   "tier": 3
+  },
+  {
+   "answer": "Giselle",
+   "aliases": [
+    "Queen Giselle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asha",
+   "tier": 3
+  },
+  {
+   "answer": "Vanellope",
+   "aliases": [
+    "Vanellope von Schweetz",
+    "Princess Vanellope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sofia",
+   "aliases": [
+    "Sofia the First",
+    "Princess Sofia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elena",
+   "aliases": [
+    "Elena of Avalor",
+    "Princess Elena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kida",
+   "aliases": [
+    "Kidagakash",
+    "Princess Kida",
+    "Kidagakash Nedakh",
+    "Queen Kida"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eilonwy",
+   "aliases": [
+    "Princess Eilonwy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atta",
+   "aliases": [
+    "Princess Atta",
+    "Dot",
+    "Princess Dot",
+    "Queen Atta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tiger Lily",
+   "aliases": [
+    "Princess Tiger Lily"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jane",
+   "aliases": [
+    "Jane Porter",
+    "Wendy",
+    "Wendy Darling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maid Marian",
+   "aliases": [
+    "Marian",
+    "Lady Marian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kiara",
+   "aliases": [
+    "Princess Kiara"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Melody",
+   "aliases": [
+    "Princess Melody"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Minnie Mouse",
+   "aliases": [
+    "Minnie",
+    "Princess Minnie",
+    "Daisy Duck",
+    "Princess Daisy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Isabela",
+   "aliases": [
+    "Isabela Madrigal",
+    "Luisa",
+    "Dolores"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Namaari",
+   "aliases": [
+    "Sisu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lilo",
+   "aliases": [
+    "Nani",
+    "Stitch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jessie",
+   "aliases": [
+    "Bo Peep"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mia Thermopolis",
+   "aliases": [
+    "Princess Mia",
+    "Mia",
+    "Amelia Mignonette Thermopolis Renaldi",
+    "Queen Clarisse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shuri",
+   "aliases": [
+    "Princess Shuri",
+    "Gamora",
+    "Wanda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Padmé",
+   "aliases": [
+    "Padmé Amidala",
+    "Queen Amidala",
+    "Amidala",
+    "Rey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Faline",
+   "aliases": [
+    "Bambi's mother",
+    "Duchess",
+    "Lady",
+    "Perdita",
+    "Marie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Odette",
+   "aliases": [
+    "Anastasia",
+    "Thumbelina",
+    "Fiona",
+    "Princess Fiona",
+    "Princess Peach",
+    "Peach",
+    "Zelda",
+    "Princess Zelda"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calla",
+   "tier": 5
+  },
+  {
+   "answer": "Sunni Gummi",
+   "tier": 5
+  },
+  {
+   "answer": "Ting-Ting",
+   "tier": 5
+  },
+  {
+   "answer": "Su",
+   "tier": 5
+  },
+  {
+   "answer": "Mei",
+   "tier": 5
+  },
+  {
+   "answer": "Andrina",
+   "tier": 5
+  },
+  {
+   "answer": "Arista",
+   "tier": 5
+  },
+  {
+   "answer": "Attina",
+   "tier": 5
+  },
+  {
+   "answer": "Adella",
+   "tier": 5
+  },
+  {
+   "answer": "Alana",
+   "tier": 5
+  },
+  {
+   "answer": "Aquata",
+   "tier": 5
+  },
+  {
+   "answer": "Athena",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Athena",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Elinor",
+   "tier": 5
+  },
+  {
+   "answer": "Elinor",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Iduna",
+   "tier": 5
+  },
+  {
+   "answer": "Iduna",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Arianna",
+   "tier": 5
+  },
+  {
+   "answer": "Arianna",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Leah",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Miliani",
+   "tier": 5
+  },
+  {
+   "answer": "Sina",
+   "tier": 5
+  },
+  {
+   "answer": "Gramma Tala",
+   "tier": 5
+  },
+  {
+   "answer": "Tala",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Elena",
+   "tier": 5
+  },
+  {
+   "answer": "Charlotte La Bouff",
+   "tier": 5
+  },
+  {
+   "answer": "Lottie",
+   "tier": 5
+  },
+  {
+   "answer": "Charlotte",
+   "tier": 5
+  },
+  {
+   "answer": "Eudora",
+   "tier": 5
+  },
+  {
+   "answer": "Nakoma",
+   "tier": 5
+  },
+  {
+   "answer": "Dawn Bellwether",
+   "tier": 5
+  },
+  {
+   "answer": "Judy Hopps",
+   "tier": 5
+  },
+  {
+   "answer": "Honey Lemon",
+   "tier": 5
+  },
+  {
+   "answer": "Go Go",
+   "tier": 5
+  },
+  {
+   "answer": "Sadness",
+   "tier": 5
+  },
+  {
+   "answer": "Joy",
+   "tier": 5
+  },
+  {
+   "answer": "Riley",
+   "tier": 5
+  },
+  {
+   "answer": "Mei Lee",
+   "tier": 5
+  },
+  {
+   "answer": "Meilin",
+   "tier": 5
+  },
+  {
+   "answer": "Luca",
+   "tier": 5
+  },
+  {
+   "answer": "Giulia",
+   "tier": 5
+  },
+  {
+   "answer": "Ember",
+   "tier": 5
+  },
+  {
+   "answer": "Ember Lumen",
+   "tier": 5
+  },
+  {
+   "answer": "Wade",
+   "tier": 5
+  },
+  {
+   "answer": "Colette",
+   "tier": 5
+  },
+  {
+   "answer": "Dory",
+   "tier": 5
+  },
+  {
+   "answer": "EVE",
+   "tier": 5
+  },
+  {
+   "answer": "Boo",
+   "tier": 5
+  },
+  {
+   "answer": "Violet",
+   "tier": 5
+  },
+  {
+   "answer": "Violet Parr",
+   "tier": 5
+  },
+  {
+   "answer": "Helen Parr",
+   "tier": 5
+  },
+  {
+   "answer": "Elastigirl",
+   "tier": 5
+  },
+  {
+   "answer": "Merida's mum",
+   "tier": 5
+  },
+  {
+   "answer": "Queen of Hearts",
+   "tier": 5
+  },
+  {
+   "answer": "Maleficent",
+   "tier": 5
+  },
+  {
+   "answer": "Ursula",
+   "tier": 5
+  },
+  {
+   "answer": "Evil Queen",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Grimhilde",
+   "tier": 5
+  },
+  {
+   "answer": "Lady Tremaine",
+   "tier": 5
+  },
+  {
+   "answer": "Cruella",
+   "tier": 5
+  },
+  {
+   "answer": "Cruella de Vil",
+   "tier": 5
+  },
+  {
+   "answer": "Mother Gothel",
+   "tier": 5
+  },
+  {
+   "answer": "Yzma",
+   "tier": 5
+  },
+  {
+   "answer": "Vanessa",
+   "tier": 5
+  },
+  {
+   "answer": "Anastasia Tremaine",
+   "tier": 5
+  },
+  {
+   "answer": "Drizella",
+   "tier": 5
+  },
+  {
+   "answer": "Amelia",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Amelia",
+   "tier": 5
+  },
+  {
+   "answer": "Roxanne",
+   "tier": 5
+  },
+  {
+   "answer": "Penny",
+   "tier": 5
+  },
+  {
+   "answer": "Jenny",
+   "tier": 5
+  },
+  {
+   "answer": "Olivia",
+   "tier": 5
+  },
+  {
+   "answer": "Alice Liddell",
+   "tier": 5
+  },
+  {
+   "answer": "Mary Poppins",
+   "tier": 5
+  },
+  {
+   "answer": "Dorothy",
+   "tier": 5
+  },
+  {
+   "answer": "Ozma",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Ozma",
+   "tier": 5
+  },
+  {
+   "answer": "Maleficent's daughter",
+   "tier": 5
+  },
+  {
+   "answer": "Mal",
+   "tier": 5
+  },
+  {
+   "answer": "Evie",
+   "tier": 5
+  },
+  {
+   "answer": "Audrey",
+   "tier": 5
+  },
+  {
+   "answer": "Uma",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Ivy",
+   "tier": 5
+  },
+  {
+   "answer": "Amber",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Amber",
+   "tier": 5
+  },
+  {
+   "answer": "Isabel",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Isabel",
+   "tier": 5
+  },
+  {
+   "answer": "Rosetta",
+   "tier": 5
+  },
+  {
+   "answer": "Silvermist",
+   "tier": 5
+  },
+  {
+   "answer": "Iridessa",
+   "tier": 5
+  },
+  {
+   "answer": "Fawn",
+   "tier": 5
+  },
+  {
+   "answer": "Vidia",
+   "tier": 5
+  },
+  {
+   "answer": "Periwinkle",
+   "tier": 5
+  },
+  {
+   "answer": "Queen Clarion",
+   "tier": 5
+  },
+  {
+   "answer": "Zarina",
+   "tier": 5
+  },
+  {
+   "answer": "Kilala",
+   "tier": 5
+  },
+  {
+   "answer": "Ahsoka",
+   "tier": 5
+  },
+  {
+   "answer": "Jyn",
+   "tier": 5
+  },
+  {
+   "answer": "Kairi",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Kairi",
+   "tier": 5
+  },
+  {
+   "answer": "Aqua",
+   "tier": 5
+  },
+  {
+   "answer": "Princess Calla",
+   "aliases": [
+    "Calla of Dunwyn"
+   ],
+   "tier": 6,
+   "lore": "The first princess to lead a Disney animated television series, in Adventures of the Gummi Bears, 1985."
+  },
+  {
+   "answer": "Persephone",
+   "aliases": [
+    "The Goddess of Spring"
+   ],
+   "tier": 6,
+   "lore": "Star of a 1934 Silly Symphony. Disney's animators used her to practise drawing a realistic woman before they attempted Snow White."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Princess",
+   "aliases": [
+    "Princesses",
+    "Disney",
+    "Disney princess",
+    "Queen",
+    "Girl",
+    "Fairy"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Shrek",
+   "aliases": [
+    "Barbie",
+    "Dora",
+    "Peppa Pig",
+    "Hermione",
+    "Katniss",
+    "Wonder Woman",
+    "Bluey",
+    "Elphaba",
+    "Glinda",
+    "She-Ra",
+    "Sailor Moon",
+    "Daenerys",
+    "Buttercup",
+    "Xena",
+    "Diana",
+    "Kate",
+    "Meghan",
+    "Elizabeth",
+    "Princess Diana",
+    "Kate Middleton"
+   ],
+   "reason": "Royal, perhaps, but not one of Disney's."
+  },
+  {
+   "answer": "Simba",
+   "aliases": [
+    "Aladdin",
+    "Flynn Rider",
+    "Eugene",
+    "Kristoff",
+    "Olaf",
+    "Prince Charming",
+    "Prince Eric",
+    "Beast",
+    "Gaston",
+    "Hercules",
+    "Maui",
+    "Mushu",
+    "Genie",
+    "Sebastian",
+    "Flounder",
+    "Sven",
+    "Mickey",
+    "Mickey Mouse",
+    "Goofy",
+    "Donald Duck",
+    "Pluto",
+    "Woody",
+    "Buzz Lightyear",
+    "Nemo",
+    "Peter Pan",
+    "Pinocchio",
+    "Dumbo",
+    "Bambi",
+    "Tarzan"
+   ],
+   "reason": "A Disney favourite, but no princess."
+  }
+ ],
+ "decoys": [
+  "Bella",
+  "Arielle",
+  "Elsie",
+  "Annie",
+  "Jazz",
+  "Tina",
+  "Mona",
+  "Aura"
+ ],
+ "section": "Word play"
+}

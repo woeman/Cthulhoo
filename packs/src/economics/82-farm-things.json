@@ -1,0 +1,939 @@
+{
+ "id": "economics-farm-things",
+ "text": "Name something you would find on a farm.",
+ "category": "nature",
+ "flavor": "Paddocks run down to the cliffs, and the farmer counts the sheep twice. One is always missing.",
+ "rules": "Any animal, machine, building, crop, tool or person you would find on a farm, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Dairy cow",
+    "Bull",
+    "Bulls",
+    "Calf",
+    "Calves",
+    "Cattle",
+    "Heifer",
+    "Steer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Lamb",
+    "Lambs",
+    "Ewe",
+    "Ram",
+    "Shep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Pigs",
+    "Piglet",
+    "Piglets",
+    "Hog",
+    "Sow",
+    "Boar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chickens",
+    "Chook",
+    "Chooks",
+    "Hen",
+    "Hens",
+    "Rooster",
+    "Roosters",
+    "Chick",
+    "Chicks",
+    "Chiken"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Horses",
+    "Pony",
+    "Ponies",
+    "Foal",
+    "Mare",
+    "Stallion",
+    "Hoarse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tractor",
+   "aliases": [
+    "Tractors",
+    "Tracter",
+    "Tracktor",
+    "John Deere"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barn",
+   "aliases": [
+    "Barns",
+    "Shed",
+    "Sheds",
+    "Hay shed",
+    "Machinery shed",
+    "Stable",
+    "Stables"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Farmer",
+   "aliases": [
+    "Farmers",
+    "Grazier",
+    "Cocky",
+    "Cockie",
+    "Farm hand",
+    "Jackaroo",
+    "Jillaroo",
+    "Stockman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hay",
+   "aliases": [
+    "Hay bale",
+    "Hay bales",
+    "Straw",
+    "Bale",
+    "Bales",
+    "Round bale"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fence",
+   "aliases": [
+    "Fences",
+    "Gate",
+    "Gates",
+    "Barbed wire",
+    "Wire fence",
+    "Electric fence",
+    "Post and rail fence",
+    "Cattle grid",
+    "Cattle grate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Goats",
+    "Kid",
+    "Billy goat",
+    "Nanny goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks",
+    "Duckling",
+    "Ducklings",
+    "Goose",
+    "Geese",
+    "Turkey",
+    "Turkeys",
+    "Gosling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Sheepdog",
+    "Farm dog",
+    "Kelpie",
+    "Border collie",
+    "Blue heeler",
+    "Cattle dog",
+    "Working dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Cats",
+    "Barn cat",
+    "Farm cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donkey",
+   "aliases": [
+    "Donkeys",
+    "Mule",
+    "Mules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alpaca",
+   "aliases": [
+    "Alpacas",
+    "Llama",
+    "Llamas",
+    "Emu",
+    "Emus",
+    "Ostrich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "Bunnies",
+    "Mouse",
+    "Mice",
+    "Rat",
+    "Rats",
+    "Fox",
+    "Foxes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddock",
+   "aliases": [
+    "Paddocks",
+    "Field",
+    "Fields",
+    "Pasture",
+    "Meadow",
+    "Grass",
+    "Grassland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crops",
+   "aliases": [
+    "Crop",
+    "Wheat",
+    "Barley",
+    "Oats",
+    "Corn",
+    "Maize",
+    "Canola",
+    "Rice",
+    "Cotton",
+    "Sugarcane",
+    "Hay crop",
+    "Lucerne",
+    "Sorghum",
+    "Soybeans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vegetables",
+   "aliases": [
+    "Veggies",
+    "Vegies",
+    "Potatoes",
+    "Carrots",
+    "Pumpkins",
+    "Cabbages",
+    "Lettuce",
+    "Tomatoes",
+    "Onions",
+    "Veggie patch",
+    "Vegetable garden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit trees",
+   "aliases": [
+    "Orchard",
+    "Orchards",
+    "Apple tree",
+    "Apples",
+    "Oranges",
+    "Grapes",
+    "Vineyard",
+    "Strawberries",
+    "Bananas",
+    "Mangoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silo",
+   "aliases": [
+    "Silos",
+    "Grain silo",
+    "Grain bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Windmill",
+   "aliases": [
+    "Windmills",
+    "Water tank",
+    "Tank",
+    "Tanks",
+    "Rainwater tank",
+    "Water trough",
+    "Trough",
+    "Troughs",
+    "Bore",
+    "Pump"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dam",
+   "aliases": [
+    "Dams",
+    "Pond",
+    "Creek",
+    "Billabong",
+    "Waterhole",
+    "Irrigation",
+    "Sprinklers",
+    "Channel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farmhouse",
+   "aliases": [
+    "House",
+    "Homestead",
+    "Verandah",
+    "Veranda",
+    "Porch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ute",
+   "aliases": [
+    "Utes",
+    "Pick-up truck",
+    "Pickup",
+    "Truck",
+    "Trucks",
+    "Four-wheel drive",
+    "4WD",
+    "Land Cruiser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quad bike",
+   "aliases": [
+    "Quad",
+    "Quad bikes",
+    "Motorbike",
+    "Farm bike",
+    "Ag bike",
+    "Side-by-side",
+    "Buggy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harvester",
+   "aliases": [
+    "Combine harvester",
+    "Header",
+    "Plough",
+    "Plow",
+    "Seeder",
+    "Baler",
+    "Hay baler",
+    "Slasher",
+    "Mower",
+    "Rotary hoe",
+    "Trailer",
+    "Spray rig",
+    "Irrigator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken coop",
+   "aliases": [
+    "Coop",
+    "Hen house",
+    "Chook pen",
+    "Chook shed",
+    "Nest box",
+    "Nesting box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig pen",
+   "aliases": [
+    "Pigsty",
+    "Sty",
+    "Mud",
+    "Mud wallow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eggs",
+   "aliases": [
+    "Egg",
+    "Fresh eggs",
+    "Egg basket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Fresh milk",
+    "Milking",
+    "Milking shed",
+    "Dairy",
+    "Milking machine",
+    "Milk vat",
+    "Bucket",
+    "Milk bucket",
+    "Milking stool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shearing shed",
+   "aliases": [
+    "Wool shed",
+    "Shearer",
+    "Shearers",
+    "Shearing",
+    "Wool",
+    "Fleece",
+    "Wool bale",
+    "Wool press"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saddle",
+   "aliases": [
+    "Saddles",
+    "Bridle",
+    "Reins",
+    "Horseshoe",
+    "Horseshoes",
+    "Stirrups",
+    "Halter",
+    "Horse float",
+    "Riding boots",
+    "Akubra",
+    "Cowboy hat",
+    "Hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gumboots",
+   "aliases": [
+    "Boots",
+    "Overalls",
+    "Work boots",
+    "Flannel shirt",
+    "Flanno",
+    "Drizabone",
+    "Raincoat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarecrow",
+   "aliases": [
+    "Scarecrows",
+    "Crow",
+    "Crows",
+    "Cockatoos",
+    "Galahs",
+    "Magpies",
+    "Birds",
+    "Kangaroos",
+    "Wombats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pitchfork",
+   "aliases": [
+    "Hay fork",
+    "Shovel",
+    "Spade",
+    "Rake",
+    "Hoe",
+    "Wheelbarrow",
+    "Barrow",
+    "Axe",
+    "Chainsaw",
+    "Fencing pliers",
+    "Post hole digger",
+    "Crowbar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dirt",
+   "aliases": [
+    "Dust",
+    "Manure",
+    "Cow poo",
+    "Cow pats",
+    "Horse poo",
+    "Compost",
+    "Fertiliser",
+    "Fertilizer",
+    "Smell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feed",
+   "aliases": [
+    "Animal feed",
+    "Chook food",
+    "Grain",
+    "Chaff",
+    "Pellets",
+    "Hay net",
+    "Feed bin",
+    "Lick block",
+    "Salt lick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bees",
+   "aliases": [
+    "Beehive",
+    "Beehives",
+    "Hive",
+    "Honey",
+    "Beekeeper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flies",
+   "aliases": [
+    "Fly",
+    "Blowflies",
+    "Mosquitoes",
+    "Ticks",
+    "Grasshoppers",
+    "Locusts",
+    "Caterpillars",
+    "Snakes",
+    "Snake",
+    "Brown snake",
+    "Spiders",
+    "Mice plague"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cattle yard",
+   "aliases": [
+    "Yards",
+    "Stockyard",
+    "Cattle crush",
+    "Crush",
+    "Pen",
+    "Pens",
+    "Holding pen",
+    "Loading ramp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheep dip",
+   "aliases": [
+    "Drench",
+    "Drenching",
+    "Ear tag",
+    "Ear tags",
+    "Branding iron",
+    "Brand",
+    "Mustering",
+    "Muster",
+    "Whip",
+    "Stock whip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vet",
+   "aliases": [
+    "Vets",
+    "Veterinarian",
+    "Shearing contractor",
+    "Neighbours",
+    "Farm kids",
+    "Family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farmers market",
+   "aliases": [
+    "Farm shop",
+    "Farm stall",
+    "Honesty box",
+    "Roadside stall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gum trees",
+   "aliases": [
+    "Trees",
+    "Windbreak",
+    "Shelterbelt",
+    "Hill",
+    "Hills",
+    "Bush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunrise",
+   "aliases": [
+    "Early morning",
+    "Rooster crowing",
+    "Cock-a-doodle-doo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old MacDonald",
+   "aliases": [
+    "Old MacDonald's farm",
+    "E-I-E-I-O",
+    "Babe",
+    "Charlotte's Web",
+    "Wilbur",
+    "Charlotte",
+    "Shaun the Sheep",
+    "Peppa Pig",
+    "Farmer Pickles",
+    "Animal Farm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diesel tank",
+   "tier": 3,
+   "aliases": [
+    "Fuel tank"
+   ]
+  },
+  {
+   "answer": "Generator",
+   "tier": 3
+  },
+  {
+   "answer": "Solar panels",
+   "tier": 3
+  },
+  {
+   "answer": "Weather station",
+   "tier": 3,
+   "aliases": [
+    "Rain gauge"
+   ]
+  },
+  {
+   "answer": "Two-way radio",
+   "tier": 3,
+   "aliases": [
+    "UHF radio"
+   ]
+  },
+  {
+   "answer": "Satellite dish",
+   "tier": 3
+  },
+  {
+   "answer": "Shearing handpiece",
+   "tier": 3,
+   "aliases": [
+    "Handpiece"
+   ]
+  },
+  {
+   "answer": "Blade shears",
+   "tier": 3
+  },
+  {
+   "answer": "Crutching",
+   "tier": 3
+  },
+  {
+   "answer": "Ringer",
+   "tier": 3,
+   "aliases": [
+    "Gun shearer"
+   ]
+  },
+  {
+   "answer": "Rouseabout",
+   "tier": 3,
+   "aliases": [
+    "Roustabout"
+   ]
+  },
+  {
+   "answer": "Wool classer",
+   "tier": 3
+  },
+  {
+   "answer": "Dairy rotary",
+   "tier": 3,
+   "aliases": [
+    "Rotary dairy"
+   ]
+  },
+  {
+   "answer": "Herringbone dairy",
+   "tier": 3
+  },
+  {
+   "answer": "Calf hutch",
+   "tier": 3
+  },
+  {
+   "answer": "Calf feeder",
+   "tier": 3
+  },
+  {
+   "answer": "Robotic milker",
+   "tier": 3
+  },
+  {
+   "answer": "Vat",
+   "tier": 3
+  },
+  {
+   "answer": "Hay loft",
+   "tier": 3
+  },
+  {
+   "answer": "Granary",
+   "tier": 3
+  },
+  {
+   "answer": "Smokehouse",
+   "tier": 3
+  },
+  {
+   "answer": "Root cellar",
+   "tier": 3
+  },
+  {
+   "answer": "Dairy shed",
+   "tier": 3
+  },
+  {
+   "answer": "Cool room",
+   "tier": 3
+  },
+  {
+   "answer": "Drone",
+   "tier": 3,
+   "aliases": [
+    "Farm drone"
+   ]
+  },
+  {
+   "answer": "GPS tractor",
+   "tier": 3,
+   "aliases": [
+    "Self-driving tractor"
+   ]
+  },
+  {
+   "answer": "Grain auger",
+   "tier": 3,
+   "aliases": [
+    "Auger"
+   ]
+  },
+  {
+   "answer": "Grain cart",
+   "tier": 3,
+   "aliases": [
+    "Chaser bin"
+   ]
+  },
+  {
+   "answer": "Sprayer",
+   "tier": 3
+  },
+  {
+   "answer": "Boom spray",
+   "tier": 3
+  },
+  {
+   "answer": "Disc plough",
+   "tier": 3
+  },
+  {
+   "answer": "Harrow",
+   "tier": 3,
+   "aliases": [
+    "Harrows"
+   ]
+  },
+  {
+   "answer": "Cultivator",
+   "tier": 3
+  },
+  {
+   "answer": "Roller",
+   "tier": 3
+  },
+  {
+   "answer": "Weathervane",
+   "tier": 3
+  },
+  {
+   "answer": "Rooster weathervane",
+   "tier": 3
+  },
+  {
+   "answer": "Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Dinner bell",
+   "tier": 3
+  },
+  {
+   "answer": "Guinea fowl",
+   "tier": 3
+  },
+  {
+   "answer": "Peacock",
+   "tier": 3,
+   "aliases": [
+    "Peafowl"
+   ]
+  },
+  {
+   "answer": "Quail",
+   "tier": 3
+  },
+  {
+   "answer": "Pigeons",
+   "tier": 3
+  },
+  {
+   "answer": "Doves",
+   "tier": 3
+  },
+  {
+   "answer": "Pheasants",
+   "tier": 3
+  },
+  {
+   "answer": "Water buffalo",
+   "tier": 3
+  },
+  {
+   "answer": "Deer",
+   "tier": 3
+  },
+  {
+   "answer": "Camels",
+   "tier": 3
+  },
+  {
+   "answer": "Yak",
+   "tier": 3
+  },
+  {
+   "answer": "Fodder",
+   "tier": 3,
+   "aliases": [
+    "Silage"
+   ]
+  },
+  {
+   "answer": "Silage bale",
+   "tier": 3,
+   "aliases": [
+    "Silage wrap"
+   ]
+  },
+  {
+   "answer": "Molasses",
+   "tier": 3
+  },
+  {
+   "answer": "Lupins",
+   "tier": 3
+  },
+  {
+   "answer": "Clover",
+   "tier": 3
+  },
+  {
+   "answer": "Ryegrass",
+   "tier": 3
+  },
+  {
+   "answer": "Saltbush",
+   "tier": 3
+  },
+  {
+   "answer": "Stump-jump plough",
+   "tier": 6,
+   "lore": "An Australian invention from 1876. Its blades rode up and over hidden tree stumps instead of breaking, which let farmers plough rough new land."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Zoo",
+   "aliases": [
+    "Lion",
+    "Elephant",
+    "Skyscraper",
+    "Penguin"
+   ],
+   "reason": "That belongs somewhere else. Name something on a farm."
+  }
+ ],
+ "section": "Business"
+}

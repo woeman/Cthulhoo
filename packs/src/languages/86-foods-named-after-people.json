@@ -1,0 +1,656 @@
+{
+ "id": "languages-foods-named-after-people",
+ "text": "Name a food or dish named after a person.",
+ "category": "food",
+ "flavor": "Duchesses, generals and earls, all remembered for something you can eat. The deep wants a soup of its own.",
+ "rules": "Any food or dish named after a real or legendary person, by its name.",
+ "answers": [
+  {
+   "answer": "Pavlova",
+   "aliases": [
+    "Pav",
+    "Pavalova",
+    "Pavola"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sandwich",
+   "aliases": [
+    "Sandwiches",
+    "Sandwhich",
+    "Earl of Sandwich"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peach Melba",
+   "aliases": [
+    "Melba toast",
+    "Melba",
+    "Pêche Melba",
+    "Melba sauce"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caesar salad",
+   "aliases": [
+    "Caesar",
+    "Ceasar salad",
+    "Cesar salad",
+    "Caesar dressing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beef Wellington",
+   "aliases": [
+    "Wellington",
+    "Wellington beef",
+    "Beef Welly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Margherita pizza",
+   "aliases": [
+    "Pizza Margherita",
+    "Margherita",
+    "Pizza margarita",
+    "Margarita pizza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eggs Benedict",
+   "aliases": [
+    "Eggs Benny",
+    "Egg Benedict",
+    "Eggs Bene"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nachos",
+   "aliases": [
+    "Nachos Anaya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "Lamingtons",
+    "Lammington",
+    "Lamingtons cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Granny Smith",
+   "aliases": [
+    "Granny Smith apple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earl Grey",
+   "aliases": [
+    "Earl Grey tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beef Stroganoff",
+   "aliases": [
+    "Stroganoff",
+    "Beef Stroganov",
+    "Stroganov",
+    "Stroganof"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpaccio",
+   "aliases": [
+    "Beef carpaccio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bellini",
+   "tier": 2
+  },
+  {
+   "answer": "Bloody Mary",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A drink, said to be named after Queen Mary I. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Crêpe Suzette",
+   "aliases": [
+    "Crêpes Suzette",
+    "Suzette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fettuccine Alfredo",
+   "aliases": [
+    "Alfredo",
+    "Fettucine Alfredo",
+    "Fettuccini Alfredo",
+    "Alfredo sauce",
+    "Pasta Alfredo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oysters Rockefeller",
+   "tier": 2
+  },
+  {
+   "answer": "Lobster Newberg",
+   "aliases": [
+    "Lobster Newburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graham cracker",
+   "aliases": [
+    "Graham crackers",
+    "Sylvester Graham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salisbury steak",
+   "tier": 2
+  },
+  {
+   "answer": "Reuben",
+   "aliases": [
+    "Reuben sandwich",
+    "Reuben sandwhich",
+    "Rueben"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cobb salad",
+   "tier": 2
+  },
+  {
+   "answer": "Waldorf salad",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Named after a hotel, which was named after a family. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Garibaldi",
+   "aliases": [
+    "Garibaldi biscuit",
+    "Squashed fly biscuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Madeleine",
+   "aliases": [
+    "Madeleines",
+    "Madelines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praline",
+   "aliases": [
+    "Pralines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Béchamel",
+   "aliases": [
+    "Bechamel sauce",
+    "White sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chateaubriand",
+   "tier": 2
+  },
+  {
+   "answer": "Tournedos Rossini",
+   "aliases": [
+    "Rossini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sachertorte",
+   "aliases": [
+    "Sacher cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battenberg",
+   "aliases": [
+    "Battenberg cake",
+    "Battenburg",
+    "Battenburg cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Victoria sponge",
+   "aliases": [
+    "Victoria sandwich",
+    "Victoria sponge cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte",
+   "aliases": [
+    "Apple charlotte",
+    "Charlotte russe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Savarin",
+   "tier": 3
+  },
+  {
+   "answer": "Marie biscuit",
+   "aliases": [
+    "Marie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clementine",
+   "tier": 3
+  },
+  {
+   "answer": "Loganberry",
+   "tier": 3
+  },
+  {
+   "answer": "Boysenberry",
+   "tier": 3
+  },
+  {
+   "answer": "Macadamia",
+   "tier": 3
+  },
+  {
+   "answer": "Kaiser roll",
+   "aliases": [
+    "Kaiserschmarrn",
+    "Kaiser bun",
+    "Kaiser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mozart balls",
+   "aliases": [
+    "Mozartkugel",
+    "Mozartkugeln"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bananas Foster",
+   "tier": 3
+  },
+  {
+   "answer": "Cherries Jubilee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Made for Queen Victoria's jubilee. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lady Baltimore cake",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Pepper",
+   "tier": 3
+  },
+  {
+   "answer": "Tootsie Roll",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Collins",
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Temple",
+   "tier": 3
+  },
+  {
+   "answer": "Arnold Palmer",
+   "tier": 3
+  },
+  {
+   "answer": "Rob Roy",
+   "tier": 3
+  },
+  {
+   "answer": "Margarita",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Some say it was named after a woman called Margarita. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kung Pao chicken",
+   "aliases": [
+    "Gong bao chicken",
+    "Kung Po chicken",
+    "Kung Pow chicken",
+    "Gong Bao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "General Tso's chicken",
+   "aliases": [
+    "General Tso",
+    "General Tsao's chicken",
+    "General Tao chicken",
+    "General Tso chicken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dongpo pork",
+   "tier": 3
+  },
+  {
+   "answer": "Mornay",
+   "aliases": [
+    "Mornay sauce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anzac biscuit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named after the soldiers of the Anzac corps. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bramley apple",
+   "aliases": [
+    "Bramley",
+    "Bramley's Seedling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cox's Orange Pippin",
+   "aliases": [
+    "Cox apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "McIntosh apple",
+   "aliases": [
+    "McIntosh",
+    "Mac apple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bartlett pear",
+   "aliases": [
+    "Williams pear",
+    "Bartlett",
+    "Williams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nesselrode pudding",
+   "tier": 6,
+   "lore": "A frozen chestnut pudding named after Count Karl Nesselrode, a Russian foreign minister of the 1800s, by his chef. It was once the dessert of New York."
+  },
+  {
+   "answer": "Chicken à la King",
+   "tier": 2
+  },
+  {
+   "answer": "Veal Orloff",
+   "tier": 2,
+   "aliases": [
+    "Orloff"
+   ]
+  },
+  {
+   "answer": "Veal Prince Orloff",
+   "tier": 2
+  },
+  {
+   "answer": "Chicken Tetrazzini",
+   "tier": 2,
+   "aliases": [
+    "Tetrazzini",
+    "Turkey Tetrazzini"
+   ]
+  },
+  {
+   "answer": "Lobster Thermidor",
+   "tier": 2,
+   "aliases": [
+    "Thermidor"
+   ]
+  },
+  {
+   "answer": "Sole Véronique",
+   "tier": 2
+  },
+  {
+   "answer": "Pear Belle Hélène",
+   "tier": 2,
+   "aliases": [
+    "Poires Belle Hélène",
+    "Belle Helene"
+   ]
+  },
+  {
+   "answer": "Pommes Anna",
+   "tier": 2,
+   "aliases": [
+    "Potatoes Anna"
+   ]
+  },
+  {
+   "answer": "Pommes Duchesse",
+   "tier": 2,
+   "aliases": [
+    "Duchess potatoes",
+    "Duchesse potatoes"
+   ]
+  },
+  {
+   "answer": "Soubise",
+   "tier": 2,
+   "aliases": [
+    "Soubise sauce"
+   ]
+  },
+  {
+   "answer": "Sauce Choron",
+   "tier": 2,
+   "aliases": [
+    "Choron"
+   ]
+  },
+  {
+   "answer": "Sauce Robert",
+   "tier": 2
+  },
+  {
+   "answer": "Colbert sauce",
+   "tier": 2,
+   "aliases": [
+    "Sole Colbert"
+   ]
+  },
+  {
+   "answer": "Sauce Duxelles",
+   "tier": 2,
+   "aliases": [
+    "Duxelles"
+   ]
+  },
+  {
+   "answer": "Parmentier",
+   "tier": 2,
+   "aliases": [
+    "Hachis Parmentier",
+    "Potage Parmentier"
+   ]
+  },
+  {
+   "answer": "Brillat-Savarin",
+   "tier": 2,
+   "aliases": [
+    "Brillat-Savarin cheese"
+   ]
+  },
+  {
+   "answer": "Steak Diane",
+   "tier": 2
+  },
+  {
+   "answer": "Eggs Sardou",
+   "tier": 2
+  },
+  {
+   "answer": "Oysters Kirkpatrick",
+   "tier": 2
+  },
+  {
+   "answer": "Oysters Bienville",
+   "tier": 2
+  },
+  {
+   "answer": "Shrimp de Jonghe",
+   "tier": 2
+  },
+  {
+   "answer": "Crab Louie",
+   "tier": 2,
+   "aliases": [
+    "Crab Louis"
+   ]
+  },
+  {
+   "answer": "Delmonico steak",
+   "tier": 2,
+   "aliases": [
+    "Delmonico"
+   ]
+  },
+  {
+   "answer": "Pasta alla Norma",
+   "tier": 2,
+   "aliases": [
+    "Norma"
+   ]
+  },
+  {
+   "answer": "Frangipane",
+   "tier": 2,
+   "aliases": [
+    "Frangipani"
+   ]
+  },
+  {
+   "answer": "Sally Lunn",
+   "tier": 2,
+   "aliases": [
+    "Sally Lunn bun",
+    "Sally Lunns"
+   ]
+  },
+  {
+   "answer": "Bath Oliver",
+   "tier": 2,
+   "aliases": [
+    "Bath Oliver biscuit"
+   ]
+  },
+  {
+   "answer": "Victoria plum",
+   "tier": 2
+  },
+  {
+   "answer": "Jonathan apple",
+   "tier": 2
+  },
+  {
+   "answer": "Packham pear",
+   "tier": 2,
+   "aliases": [
+    "Packham",
+    "Packham's Triumph"
+   ]
+  },
+  {
+   "answer": "Beurré Bosc",
+   "tier": 2,
+   "aliases": [
+    "Bosc pear",
+    "Bosc"
+   ]
+  },
+  {
+   "answer": "Youngberry",
+   "tier": 2,
+   "aliases": [
+    "Youngberries"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Food",
+   "aliases": [
+    "Dish",
+    "Recipe",
+    "Cake",
+    "Salad",
+    "Sauce"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,908 @@
+{
+ "id": "psychology-fast-things",
+ "text": "Name something that is fast.",
+ "category": "misc",
+ "flavor": "A marlin cuts the water like a blade. Down here, the fast things are usually the ones hunting.",
+ "rules": "Anything known for being fast, from animals and vehicles to people and characters.",
+ "answers": [
+  {
+   "answer": "Cheetah",
+   "aliases": [
+    "Cheetahs",
+    "Cheeta",
+    "Cheetha",
+    "Chetah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Cars",
+    "Racing car",
+    "Race car",
+    "Sports car",
+    "Fast car",
+    "Formula 1",
+    "Formula One",
+    "F1 car",
+    "F1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Rockets",
+    "Rocket ship",
+    "Spaceship",
+    "Space shuttle",
+    "Rokket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plane",
+   "aliases": [
+    "Aeroplane",
+    "Airplane",
+    "Jet",
+    "Jets",
+    "Fighter jet",
+    "Jet plane",
+    "Aeroplain",
+    "Concorde"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Train",
+   "aliases": [
+    "Trains",
+    "Bullet train",
+    "Fast train",
+    "High-speed train",
+    "Shinkansen",
+    "Maglev"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lightning",
+   "aliases": [
+    "Lightning bolt",
+    "Lighting",
+    "Litening",
+    "Lightening"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Usain Bolt",
+   "aliases": [
+    "Bolt",
+    "Usain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sonic",
+   "aliases": [
+    "Sonic the Hedgehog",
+    "Sonnic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Flash",
+   "aliases": [
+    "Barry Allen",
+    "Quicksilver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light",
+   "aliases": [
+    "Speed of light",
+    "Sunlight",
+    "Laser"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Motorbike",
+   "aliases": [
+    "Motorbikes",
+    "Motorcycle",
+    "Motorcycles",
+    "Superbike",
+    "Dirt bike",
+    "MotoGP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning McQueen",
+   "aliases": [
+    "McQueen",
+    "Cars movie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Road Runner",
+   "aliases": [
+    "Meep meep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Horses",
+    "Racehorse",
+    "Racehorses",
+    "Thoroughbred",
+    "Stallion",
+    "Phar Lap",
+    "Winx",
+    "Black Caviar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greyhound",
+   "aliases": [
+    "Greyhounds",
+    "Whippet",
+    "Dog",
+    "Dogs",
+    "Border collie",
+    "Kelpie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Falcon",
+   "aliases": [
+    "Falcons",
+    "Peregrine falcon",
+    "Peregrine",
+    "Hawk",
+    "Eagle",
+    "Golden eagle",
+    "Swift",
+    "Swifts",
+    "Swallow",
+    "Hummingbird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sailfish",
+   "aliases": [
+    "Marlin",
+    "Swordfish",
+    "Tuna",
+    "Bluefin tuna",
+    "Mako shark",
+    "Shark",
+    "Dolphin",
+    "Dolphins",
+    "Orca",
+    "Killer whale",
+    "Barracuda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroos",
+    "Roo",
+    "Red kangaroo",
+    "Emu",
+    "Emus",
+    "Ostrich",
+    "Ostriches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "Hare",
+    "Hares",
+    "Bunny",
+    "Jackrabbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gazelle",
+   "aliases": [
+    "Gazelles",
+    "Antelope",
+    "Springbok",
+    "Pronghorn",
+    "Impala",
+    "Deer",
+    "Wildebeest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions",
+    "Leopard",
+    "Jaguar",
+    "Tiger",
+    "Cat",
+    "Cats",
+    "Lioness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Rat",
+    "Squirrel",
+    "Squirrels",
+    "Lizard",
+    "Gecko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flies",
+    "Dragonfly",
+    "Dragonflies",
+    "Housefly",
+    "Mosquito",
+    "Bee",
+    "Bees",
+    "Cockroach",
+    "Cockroaches",
+    "Horsefly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speedboat",
+   "aliases": [
+    "Jet ski",
+    "Racing boat",
+    "Hydroplane",
+    "Powerboat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bike",
+   "aliases": [
+    "Bicycle",
+    "Racing bike",
+    "Road bike",
+    "BMX",
+    "E-bike",
+    "Electric scooter",
+    "Scooter",
+    "Skateboard",
+    "Rollerblades",
+    "Roller skates",
+    "Ice skates",
+    "Skis",
+    "Snowboard",
+    "Sled",
+    "Toboggan",
+    "Bobsled",
+    "Bobsleigh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roller coaster",
+   "aliases": [
+    "Waterslide",
+    "Flying fox",
+    "Zip line",
+    "Slide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sprinter",
+   "tier": 2,
+   "aliases": [
+    "Sprinters",
+    "Runner",
+    "Runners",
+    "Athlete"
+   ]
+  },
+  {
+   "answer": "Cathy Freeman",
+   "tier": 2
+  },
+  {
+   "answer": "Florence Griffith Joyner",
+   "tier": 2,
+   "aliases": [
+    "Flo-Jo"
+   ]
+  },
+  {
+   "answer": "Carl Lewis",
+   "tier": 2
+  },
+  {
+   "answer": "Jesse Owens",
+   "tier": 2
+  },
+  {
+   "answer": "Gout Gout",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Johnson",
+   "tier": 2
+  },
+  {
+   "answer": "Swimmer",
+   "tier": 2
+  },
+  {
+   "answer": "Ian Thorpe",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Phelps",
+   "tier": 2
+  },
+  {
+   "answer": "Mollie O'Callaghan",
+   "tier": 2
+  },
+  {
+   "answer": "Kyle Chalmers",
+   "tier": 2
+  },
+  {
+   "answer": "Cate Campbell",
+   "tier": 2
+  },
+  {
+   "answer": "Ariarne Titmus",
+   "tier": 2
+  },
+  {
+   "answer": "Dawn Fraser",
+   "tier": 2
+  },
+  {
+   "answer": "Michael Schumacher",
+   "tier": 2
+  },
+  {
+   "answer": "Lewis Hamilton",
+   "tier": 2
+  },
+  {
+   "answer": "Max Verstappen",
+   "tier": 2
+  },
+  {
+   "answer": "Ayrton Senna",
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Ricciardo",
+   "tier": 2
+  },
+  {
+   "answer": "Oscar Piastri",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Brock",
+   "tier": 2
+  },
+  {
+   "answer": "Mark Webber",
+   "tier": 2
+  },
+  {
+   "answer": "Wind",
+   "aliases": [
+    "Tornado",
+    "Hurricane",
+    "Cyclone",
+    "Storm",
+    "Gust",
+    "Willy-willy",
+    "Dust devil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bullet",
+   "aliases": [
+    "Bullets",
+    "Arrow",
+    "Arrows",
+    "Cannonball",
+    "Dart",
+    "Darts",
+    "Boomerang",
+    "Spear",
+    "Javelin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thought",
+   "aliases": [
+    "Thinking",
+    "Internet",
+    "Fast internet",
+    "Wi-Fi",
+    "Computer",
+    "Supercomputer",
+    "Email",
+    "Text message",
+    "Phone call"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electricity",
+   "aliases": [
+    "Sound",
+    "Speed of sound",
+    "Echo",
+    "Radio waves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Comets",
+    "Meteor",
+    "Meteors",
+    "Shooting star",
+    "Asteroid",
+    "Earth",
+    "Planet",
+    "Planets",
+    "Mercury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "River",
+    "Rapids",
+    "Waterfall",
+    "Flood",
+    "Flash flood",
+    "Avalanche",
+    "Tsunami",
+    "Wave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Bushfire",
+    "Wildfire",
+    "Grassfire",
+    "Spark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fast food",
+   "aliases": [
+    "McDonald's",
+    "Drive-thru",
+    "Drive through",
+    "Fast food restaurant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot Wheels",
+   "aliases": [
+    "Hot Wheels car",
+    "Toy car",
+    "Remote control car",
+    "RC car",
+    "Drone",
+    "Drones",
+    "Go-kart",
+    "Billy cart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batmobile",
+   "tier": 2
+  },
+  {
+   "answer": "Millennium Falcon",
+   "tier": 2
+  },
+  {
+   "answer": "Speed Racer",
+   "tier": 2,
+   "aliases": [
+    "Mach 5"
+   ]
+  },
+  {
+   "answer": "Buzz Lightyear",
+   "tier": 2
+  },
+  {
+   "answer": "Dash",
+   "tier": 2,
+   "aliases": [
+    "Dash Parr"
+   ]
+  },
+  {
+   "answer": "Speedy Gonzales",
+   "tier": 2
+  },
+  {
+   "answer": "Pikachu",
+   "tier": 2
+  },
+  {
+   "answer": "Superman",
+   "tier": 2
+  },
+  {
+   "answer": "Wonder Woman",
+   "tier": 2
+  },
+  {
+   "answer": "Shadow the Hedgehog",
+   "tier": 2
+  },
+  {
+   "answer": "Tails",
+   "tier": 2
+  },
+  {
+   "answer": "Blink",
+   "aliases": [
+    "Blinking",
+    "Heartbeat",
+    "Sneeze",
+    "Hiccup",
+    "Reflex",
+    "Reflexes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ambulance",
+   "aliases": [
+    "Police car",
+    "Fire engine",
+    "Fire truck",
+    "Helicopter",
+    "Rescue helicopter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bugatti",
+   "tier": 2
+  },
+  {
+   "answer": "Ferrari",
+   "tier": 2
+  },
+  {
+   "answer": "Lamborghini",
+   "tier": 2
+  },
+  {
+   "answer": "McLaren",
+   "tier": 2
+  },
+  {
+   "answer": "Porsche",
+   "tier": 2
+  },
+  {
+   "answer": "Tesla",
+   "tier": 2
+  },
+  {
+   "answer": "Koenigsegg",
+   "tier": 2
+  },
+  {
+   "answer": "Mustang",
+   "tier": 2,
+   "aliases": [
+    "Ford Mustang"
+   ]
+  },
+  {
+   "answer": "Corvette",
+   "tier": 2
+  },
+  {
+   "answer": "Holden Commodore",
+   "tier": 2
+  },
+  {
+   "answer": "Ford Falcon GT",
+   "tier": 2
+  },
+  {
+   "answer": "Bathurst",
+   "tier": 2
+  },
+  {
+   "answer": "Wombat",
+   "tier": 2,
+   "aliases": [
+    "Wombats"
+   ]
+  },
+  {
+   "answer": "Tasmanian devil",
+   "tier": 2
+  },
+  {
+   "answer": "Dingo",
+   "tier": 2,
+   "aliases": [
+    "Dingoes"
+   ]
+  },
+  {
+   "answer": "Spine-tailed swift",
+   "tier": 3,
+   "aliases": [
+    "White-throated needletail"
+   ]
+  },
+  {
+   "answer": "Frigatebird",
+   "tier": 3
+  },
+  {
+   "answer": "Brazilian free-tailed bat",
+   "tier": 3,
+   "aliases": [
+    "Free-tailed bat"
+   ]
+  },
+  {
+   "answer": "Gyrfalcon",
+   "tier": 3
+  },
+  {
+   "answer": "Common swift",
+   "tier": 3
+  },
+  {
+   "answer": "Black mamba",
+   "tier": 3
+  },
+  {
+   "answer": "Coachwhip snake",
+   "tier": 3
+  },
+  {
+   "answer": "Six-lined racerunner",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Mantis shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Trap-jaw ant",
+   "tier": 3
+  },
+  {
+   "answer": "Click beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Flea",
+   "tier": 3,
+   "aliases": [
+    "Fleas"
+   ]
+  },
+  {
+   "answer": "Froghopper",
+   "tier": 3
+  },
+  {
+   "answer": "Thrust SSC",
+   "tier": 3
+  },
+  {
+   "answer": "Bloodhound LSR",
+   "tier": 3
+  },
+  {
+   "answer": "Parker Solar Probe",
+   "tier": 3
+  },
+  {
+   "answer": "Voyager 1",
+   "tier": 3
+  },
+  {
+   "answer": "New Horizons",
+   "tier": 3
+  },
+  {
+   "answer": "Apollo 10",
+   "tier": 3
+  },
+  {
+   "answer": "SR-71 Blackbird",
+   "tier": 3,
+   "aliases": [
+    "Blackbird"
+   ]
+  },
+  {
+   "answer": "X-15",
+   "tier": 3
+  },
+  {
+   "answer": "Shanghai Maglev",
+   "tier": 3,
+   "aliases": [
+    "Maglev train"
+   ]
+  },
+  {
+   "answer": "TGV",
+   "tier": 3
+  },
+  {
+   "answer": "Eurostar",
+   "tier": 3
+  },
+  {
+   "answer": "Fuxing",
+   "tier": 3,
+   "aliases": [
+    "Fuxing Hao"
+   ]
+  },
+  {
+   "answer": "Ken Warby",
+   "tier": 3
+  },
+  {
+   "answer": "Eliud Kipchoge",
+   "tier": 3
+  },
+  {
+   "answer": "Mo Farah",
+   "tier": 3
+  },
+  {
+   "answer": "Shelly-Ann Fraser-Pryce",
+   "tier": 3
+  },
+  {
+   "answer": "Noah Lyles",
+   "tier": 3
+  },
+  {
+   "answer": "Yohan Blake",
+   "tier": 3
+  },
+  {
+   "answer": "Wayde van Niekerk",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Norman",
+   "tier": 3
+  },
+  {
+   "answer": "Marjorie Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Betty Cuthbert",
+   "tier": 3
+  },
+  {
+   "answer": "Raelene Boyle",
+   "tier": 3
+  },
+  {
+   "answer": "Neutrinos",
+   "tier": 3
+  },
+  {
+   "answer": "Photon",
+   "tier": 3,
+   "aliases": [
+    "Photons"
+   ]
+  },
+  {
+   "answer": "Gamma rays",
+   "tier": 3
+  },
+  {
+   "answer": "X-rays",
+   "tier": 3
+  },
+  {
+   "answer": "Gingerbread Man",
+   "tier": 3
+  },
+  {
+   "answer": "Wile E. Coyote",
+   "tier": 3
+  },
+  {
+   "answer": "Pegasus",
+   "tier": 3
+  },
+  {
+   "answer": "Hermes",
+   "tier": 3
+  },
+  {
+   "answer": "Sleipnir",
+   "tier": 3
+  },
+  {
+   "answer": "Shadowfax",
+   "tier": 3
+  },
+  {
+   "answer": "Spirit of Australia",
+   "tier": 6,
+   "lore": "A jet boat built in a Sydney backyard by Ken Warby, who set the world water speed record in it in 1978. That record still stands."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Sloth",
+    "Tortoise",
+    "Turtle",
+    "Slug",
+    "Koala"
+   ],
+   "reason": "Very slow. Name something fast."
+  }
+ ],
+ "section": "Starters"
+}

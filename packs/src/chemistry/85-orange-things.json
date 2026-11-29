@@ -1,0 +1,809 @@
+{
+ "id": "chemistry-orange-things",
+ "text": "Name something that is usually orange.",
+ "category": "misc",
+ "flavor": "A life jacket bobbing on the swell, a lamp in the wheelhouse. Orange is the first colour the sea swallows.",
+ "rules": "Anything that is orange, or mostly orange, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Oranges",
+    "Orange fruit",
+    "Orrange",
+    "Mandarin",
+    "Mandarins",
+    "Mandarine",
+    "Tangerine",
+    "Clementine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carrot",
+   "aliases": [
+    "Carrots",
+    "Carot",
+    "Carrott",
+    "Carrot sticks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Pumpkins",
+    "Jack-o'-lantern",
+    "Pumkin",
+    "Punkin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Basketball",
+   "aliases": [
+    "Basketballs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goldfish",
+   "aliases": [
+    "Goldfishes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clownfish",
+   "aliases": [
+    "Nemo",
+    "Anemonefish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Bengal tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Foxes",
+    "Red fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Juice",
+   "aliases": [
+    "Orange juice",
+    "OJ",
+    "Fanta",
+    "Orange Fanta",
+    "Orange cordial",
+    "Tango"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Traffic cone",
+   "aliases": [
+    "Traffic cones",
+    "Witches hat",
+    "Witch's hat",
+    "Road cone",
+    "Cone",
+    "Safety cone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweet potato",
+   "aliases": [
+    "Sweet potatoes",
+    "Kumara",
+    "Yam",
+    "Butternut",
+    "Butternut squash",
+    "Squash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apricot",
+   "aliases": [
+    "Apricots",
+    "Peach",
+    "Peaches",
+    "Mango",
+    "Mangoes",
+    "Mangos",
+    "Papaya",
+    "Pawpaw",
+    "Persimmon",
+    "Rockmelon",
+    "Cantaloupe",
+    "Nectarine",
+    "Kumquat",
+    "Cumquat",
+    "Passionfruit pulp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheddar",
+    "Cheese slice",
+    "Orange cheese",
+    "Red Leicester",
+    "Mac and cheese",
+    "Cheezels",
+    "Twisties",
+    "Doritos",
+    "Cheetos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish fingers",
+   "aliases": [
+    "Crumbed fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaffa",
+   "aliases": [
+    "Jaffas",
+    "Orange lolly",
+    "Orange Smarties",
+    "Orange M&M",
+    "Fruit tingles",
+    "Candy corn",
+    "Orange jelly",
+    "Orange ice block",
+    "Splice",
+    "Orange Splice",
+    "Calippo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange cake",
+   "aliases": [
+    "Carrot cake",
+    "Orange muffin",
+    "Jaffa cake",
+    "Jaffa cakes",
+    "Pumpkin pie",
+    "Pumpkin soup",
+    "Apricot jam",
+    "Marmalade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg yolk",
+   "aliases": [
+    "Free range yolk",
+    "Yolk",
+    "Yolks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Salmon roe",
+    "Smoked salmon",
+    "Trout",
+    "Roe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Sunrise",
+    "Sunsets",
+    "Orange sky",
+    "Dusk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Flames",
+    "Flame",
+    "Campfire",
+    "Embers",
+    "Lava",
+    "Bushfire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Autumn leaves",
+   "aliases": [
+    "Autumn",
+    "Fall leaves",
+    "Leaves in autumn",
+    "Orange leaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Life jacket",
+   "aliases": [
+    "Life vest",
+    "Life raft",
+    "Life buoy",
+    "Life ring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hi-vis",
+   "aliases": [
+    "High vis",
+    "Hi-vis vest",
+    "Safety vest",
+    "Fluoro vest",
+    "Fluro vest",
+    "Fluoro shirt",
+    "Hi-vis shirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Road works sign",
+   "aliases": [
+    "Detour sign",
+    "Road work sign",
+    "Barrier",
+    "Road barrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin lid",
+   "aliases": [
+    "Orange bin",
+    "Bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SES",
+   "aliases": [
+    "SES uniform",
+    "State Emergency Service",
+    "Rescue boat",
+    "Rescue helicopter",
+    "Lifeboat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garfield",
+   "tier": 2
+  },
+  {
+   "answer": "Nemo the fish",
+   "tier": 2
+  },
+  {
+   "answer": "Tigger",
+   "tier": 2
+  },
+  {
+   "answer": "Velma",
+   "tier": 2,
+   "aliases": [
+    "Velma's jumper"
+   ]
+  },
+  {
+   "answer": "Fred's scarf",
+   "tier": 2
+  },
+  {
+   "answer": "Charmander",
+   "tier": 2
+  },
+  {
+   "answer": "Charizard",
+   "tier": 2
+  },
+  {
+   "answer": "Marlin",
+   "tier": 2
+  },
+  {
+   "answer": "Crush",
+   "tier": 2
+  },
+  {
+   "answer": "The Lorax",
+   "tier": 2
+  },
+  {
+   "answer": "Simba",
+   "tier": 2
+  },
+  {
+   "answer": "Hobbes",
+   "tier": 2
+  },
+  {
+   "answer": "Puss in Boots",
+   "tier": 2
+  },
+  {
+   "answer": "Daphne's hair",
+   "tier": 2
+  },
+  {
+   "answer": "Fantastic Mr Fox",
+   "tier": 2
+  },
+  {
+   "answer": "Bowser",
+   "tier": 2
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutans",
+    "Orangutang",
+    "Red panda",
+    "Lion",
+    "Lion cub",
+    "Highland cow",
+    "Ginger cat",
+    "Orange cat",
+    "Ginger",
+    "Tabby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monarch butterfly",
+   "aliases": [
+    "Monarch",
+    "Butterfly",
+    "Butterflies",
+    "Ladybird",
+    "Caterpillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crabs",
+    "Prawn",
+    "Prawns",
+    "Lobster",
+    "Crayfish",
+    "Coral",
+    "Starfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange frog",
+   "aliases": [
+    "Poison dart frog",
+    "Golden frog",
+    "Salamander",
+    "Newt",
+    "Corn snake",
+    "Orange snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robin",
+   "aliases": [
+    "Robin's chest",
+    "Oriole",
+    "Kingfisher",
+    "Flame robin",
+    "Toucan beak",
+    "Toucan",
+    "Puffin beak",
+    "Puffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marigold",
+   "aliases": [
+    "Marigolds",
+    "Orange flowers",
+    "Tiger lily",
+    "Tiger lilies",
+    "Bird of paradise",
+    "Poppy",
+    "California poppy",
+    "Zinnia",
+    "Gerbera",
+    "Nasturtium",
+    "Banksia",
+    "Kangaroo paw",
+    "Orange blossom",
+    "Calendula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Red hair",
+    "Ginger hair",
+    "Ginger beard",
+    "Orange hair",
+    "Redhead"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fake tan",
+   "aliases": [
+    "Spray tan",
+    "Tan",
+    "Sunburn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rust",
+   "aliases": [
+    "Rusty",
+    "Rusty nail",
+    "Copper",
+    "Brick",
+    "Bricks",
+    "Terracotta",
+    "Terracotta pot",
+    "Clay pot",
+    "Flower pot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desert",
+   "aliases": [
+    "Desert sand",
+    "Outback",
+    "Red Centre",
+    "Red dirt",
+    "Uluru",
+    "Ayers Rock",
+    "Mars dust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "Jupiter",
+    "Sun",
+    "Harvest moon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basketball court",
+   "aliases": [
+    "Basketball hoop",
+    "Netball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hazard sign",
+   "aliases": [
+    "Warning sign",
+    "Caution light",
+    "Flashing light",
+    "Indicator",
+    "Indicators",
+    "Traffic light amber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hard hat",
+   "aliases": [
+    "Construction worker",
+    "Builder",
+    "Tradie",
+    "Tradie shirt",
+    "Road worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Overalls",
+   "aliases": [
+    "Orange overalls",
+    "Jumpsuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koi",
+   "aliases": [
+    "Koi carp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange balloon",
+   "aliases": [
+    "Balloon",
+    "Orange crayon",
+    "Orange texta",
+    "Orange paint",
+    "Highlighter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netherlands",
+   "aliases": [
+    "Dutch team",
+    "Dutch",
+    "Holland",
+    "Orange army",
+    "Irish flag",
+    "Indian flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halloween",
+   "aliases": [
+    "Halloween pumpkin",
+    "Candy bucket",
+    "Trick-or-treat bucket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nerf gun",
+   "aliases": [
+    "Nerf",
+    "Nerf darts",
+    "Hot Wheels track",
+    "Hot wheels",
+    "Lego Technic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Life saver",
+   "aliases": [
+    "Lifesavers",
+    "Lifeguard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black box",
+   "aliases": [
+    "Flight recorder",
+    "Plane black box"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spaghetti",
+   "aliases": [
+    "Bolognese",
+    "Tomato soup",
+    "Butter chicken",
+    "Tikka masala",
+    "Curry",
+    "Satay",
+    "Satay sauce",
+    "Sweet chilli",
+    "Pumpkin scones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mango ice cream",
+   "aliases": [
+    "Mango sorbet",
+    "Orange sorbet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turmeric",
+   "tier": 3
+  },
+  {
+   "answer": "Paprika",
+   "tier": 3
+  },
+  {
+   "answer": "Saffron",
+   "tier": 3
+  },
+  {
+   "answer": "Cayenne",
+   "tier": 3
+  },
+  {
+   "answer": "Chilli powder",
+   "tier": 3
+  },
+  {
+   "answer": "Annatto",
+   "tier": 3
+  },
+  {
+   "answer": "Sea buckthorn",
+   "tier": 3
+  },
+  {
+   "answer": "Physalis",
+   "tier": 3,
+   "aliases": [
+    "Cape gooseberry"
+   ]
+  },
+  {
+   "answer": "Loquat",
+   "tier": 3
+  },
+  {
+   "answer": "Medlar",
+   "tier": 3
+  },
+  {
+   "answer": "Goji",
+   "tier": 3,
+   "aliases": [
+    "Goji berry"
+   ]
+  },
+  {
+   "answer": "Rowan berries",
+   "tier": 3
+  },
+  {
+   "answer": "Pomelo",
+   "tier": 3
+  },
+  {
+   "answer": "Blood orange",
+   "tier": 3
+  },
+  {
+   "answer": "Carnelian",
+   "tier": 3
+  },
+  {
+   "answer": "Amber",
+   "tier": 3
+  },
+  {
+   "answer": "Sunstone",
+   "tier": 3
+  },
+  {
+   "answer": "Fire opal",
+   "tier": 3
+  },
+  {
+   "answer": "Topaz",
+   "tier": 3
+  },
+  {
+   "answer": "Orange sapphire",
+   "tier": 3
+  },
+  {
+   "answer": "Padparadscha",
+   "tier": 3
+  },
+  {
+   "answer": "Golden toad",
+   "tier": 3
+  },
+  {
+   "answer": "Mandarin newt",
+   "tier": 3
+  },
+  {
+   "answer": "Orange-bellied parrot",
+   "tier": 3
+  },
+  {
+   "answer": "Flame bowerbird",
+   "tier": 3
+  },
+  {
+   "answer": "Cock-of-the-rock",
+   "tier": 3,
+   "aliases": [
+    "Andean cock-of-the-rock"
+   ]
+  },
+  {
+   "answer": "Baltimore oriole",
+   "tier": 3
+  },
+  {
+   "answer": "Scarlet ibis",
+   "tier": 3
+  },
+  {
+   "answer": "Garibaldi",
+   "tier": 3,
+   "aliases": [
+    "Garibaldi fish"
+   ]
+  },
+  {
+   "answer": "Orange cup coral",
+   "tier": 3
+  },
+  {
+   "answer": "Fire coral",
+   "tier": 3
+  },
+  {
+   "answer": "Titan",
+   "tier": 3
+  },
+  {
+   "answer": "Betelgeuse",
+   "tier": 3
+  },
+  {
+   "answer": "Antares",
+   "tier": 3
+  },
+  {
+   "answer": "Arcturus",
+   "tier": 3
+  },
+  {
+   "answer": "Aldebaran",
+   "tier": 3
+  },
+  {
+   "answer": "Orange roughy",
+   "aliases": [
+    "Slimehead"
+   ],
+   "tier": 6,
+   "lore": "A deep-sea fish that can live for over 200 years. Its old name was slimehead, and it was renamed so people would buy it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Red",
+   "aliases": [
+    "Yellow",
+    "Colour",
+    "Orange colour",
+    "Peach colour"
+   ],
+   "reason": "Name a thing, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

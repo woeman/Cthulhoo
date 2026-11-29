@@ -1,0 +1,794 @@
+{
+ "id": "languages-detectives",
+ "text": "Name a famous fictional detective.",
+ "category": "culture",
+ "flavor": "A pipe, a magnifying glass and the truth at the bottom of the harbour. The deep keeps all the unsolved ones.",
+ "rules": "Any detective, sleuth or crime-solver from books, film or TV, by name.",
+ "answers": [
+  {
+   "answer": "Sherlock Holmes",
+   "aliases": [
+    "Sherlock",
+    "Holmes",
+    "Sherlock Homes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hercule Poirot",
+   "aliases": [
+    "Poirot",
+    "Hercules Poirot",
+    "Perot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Miss Marple",
+   "aliases": [
+    "Jane Marple",
+    "Marple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scooby-Doo",
+   "aliases": [
+    "Mystery Inc",
+    "Mystery Incorporated"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Inspector Gadget",
+   "aliases": [
+    "Gadget"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nancy Drew",
+   "tier": 1
+  },
+  {
+   "answer": "Columbo",
+   "aliases": [
+    "Lieutenant Columbo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dr Watson",
+   "aliases": [
+    "Watson",
+    "John Watson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inspector Clouseau",
+   "aliases": [
+    "Clouseau",
+    "Jacques Clouseau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inspector Morse",
+   "aliases": [
+    "Morse",
+    "Endeavour Morse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jessica Fletcher",
+   "aliases": [
+    "Murder, She Wrote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phryne Fisher",
+   "aliases": [
+    "Miss Fisher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Irish",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Reacher",
+   "aliases": [
+    "Reacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Bosch",
+   "aliases": [
+    "Bosch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philip Marlowe",
+   "aliases": [
+    "Marlowe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sam Spade",
+   "tier": 2
+  },
+  {
+   "answer": "Dick Tracy",
+   "tier": 2
+  },
+  {
+   "answer": "Kojak",
+   "tier": 2
+  },
+  {
+   "answer": "Magnum",
+   "aliases": [
+    "Magnum PI",
+    "Thomas Magnum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Veronica Mars",
+   "tier": 2
+  },
+  {
+   "answer": "Adrian Monk",
+   "aliases": [
+    "Monk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shawn Spencer",
+   "aliases": [
+    "Psych"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rebus",
+   "aliases": [
+    "John Rebus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vera",
+   "aliases": [
+    "Vera Stanhope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Tennison",
+   "aliases": [
+    "Tennison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inspector Lynley",
+   "aliases": [
+    "Lynley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inspector Barnaby",
+   "aliases": [
+    "Barnaby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Father Brown",
+   "tier": 2
+  },
+  {
+   "answer": "Lord Peter Wimsey",
+   "aliases": [
+    "Peter Wimsey",
+    "Wimsey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inspector Wexford",
+   "aliases": [
+    "Wexford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cormoran Strike",
+   "aliases": [
+    "Strike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Precious Ramotswe",
+   "aliases": [
+    "Mma Ramotswe",
+    "The No. 1 Ladies' Detective Agency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kurt Wallander",
+   "aliases": [
+    "Wallander"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sarah Lund",
+   "tier": 2,
+   "aliases": [
+    "Lund"
+   ]
+  },
+  {
+   "answer": "Saga Norén",
+   "tier": 2,
+   "aliases": [
+    "Saga"
+   ]
+  },
+  {
+   "answer": "Lisbeth Salander",
+   "aliases": [
+    "Salander"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Hardy Boys",
+   "tier": 2
+  },
+  {
+   "answer": "Frank Hardy",
+   "tier": 2
+  },
+  {
+   "answer": "Joe Hardy",
+   "tier": 2
+  },
+  {
+   "answer": "Famous Five",
+   "tier": 3
+  },
+  {
+   "answer": "Secret Seven",
+   "tier": 3
+  },
+  {
+   "answer": "Encyclopedia Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Cam Jansen",
+   "tier": 3
+  },
+  {
+   "answer": "Nate the Great",
+   "tier": 3
+  },
+  {
+   "answer": "Detective Pikachu",
+   "tier": 3
+  },
+  {
+   "answer": "Conan Edogawa",
+   "aliases": [
+    "Detective Conan",
+    "Case Closed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Batman",
+   "tier": 3
+  },
+  {
+   "answer": "Dirk Gently",
+   "tier": 3
+  },
+  {
+   "answer": "Benoit Blanc",
+   "aliases": [
+    "Knives Out"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inspector Rex",
+   "aliases": [
+    "Rex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosemary and Thyme",
+   "tier": 3
+  },
+  {
+   "answer": "Rosemary Boxer",
+   "tier": 3
+  },
+  {
+   "answer": "Laura Thyme",
+   "tier": 3
+  },
+  {
+   "answer": "DCI Banks",
+   "aliases": [
+    "Alan Banks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Perez",
+   "aliases": [
+    "Shetland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamish Macbeth",
+   "tier": 3
+  },
+  {
+   "answer": "Inspector Montalbano",
+   "aliases": [
+    "Montalbano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maigret",
+   "aliases": [
+    "Jules Maigret",
+    "Inspector Maigret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brother Cadfael",
+   "aliases": [
+    "Cadfael"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Judge Dee",
+   "tier": 3
+  },
+  {
+   "answer": "Charlie Chan",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Hammer",
+   "tier": 3
+  },
+  {
+   "answer": "Nero Wolfe",
+   "tier": 3
+  },
+  {
+   "answer": "Archie Goodwin",
+   "tier": 3
+  },
+  {
+   "answer": "Ellery Queen",
+   "tier": 3
+  },
+  {
+   "answer": "Perry Mason",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More lawyer than detective, but he always found the killer. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Rizzoli",
+   "tier": 3
+  },
+  {
+   "answer": "Isles",
+   "tier": 3
+  },
+  {
+   "answer": "Rizzoli and Isles",
+   "tier": 3
+  },
+  {
+   "answer": "Olivia Benson",
+   "tier": 3,
+   "aliases": [
+    "Benson"
+   ]
+  },
+  {
+   "answer": "Elliot Stabler",
+   "tier": 3,
+   "aliases": [
+    "Stabler"
+   ]
+  },
+  {
+   "answer": "Lennie Briscoe",
+   "aliases": [
+    "Briscoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starsky",
+   "tier": 4
+  },
+  {
+   "answer": "Hutch",
+   "tier": 4
+  },
+  {
+   "answer": "Starsky and Hutch",
+   "tier": 4
+  },
+  {
+   "answer": "Cagney",
+   "tier": 4
+  },
+  {
+   "answer": "Lacey",
+   "tier": 4
+  },
+  {
+   "answer": "Cagney and Lacey",
+   "tier": 4
+  },
+  {
+   "answer": "Rust Cohle",
+   "tier": 4
+  },
+  {
+   "answer": "Marty Hart",
+   "tier": 4
+  },
+  {
+   "answer": "Luther",
+   "aliases": [
+    "John Luther"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jackson Brodie",
+   "aliases": [
+    "Brodie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "DI Jack Frost",
+   "aliases": [
+    "Frost",
+    "A Touch of Frost"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Inspector Gently",
+   "aliases": [
+    "George Gently"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hetty Wainthropp",
+   "tier": 4
+  },
+  {
+   "answer": "Agatha Raisin",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Bradley",
+   "tier": 4
+  },
+  {
+   "answer": "Tommy and Tuppence",
+   "tier": 4
+  },
+  {
+   "answer": "Tuppence",
+   "tier": 4
+  },
+  {
+   "answer": "Tommy Beresford",
+   "tier": 4
+  },
+  {
+   "answer": "Ace Ventura",
+   "aliases": [
+    "Pet detective"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eddie Valiant",
+   "aliases": [
+    "Who Framed Roger Rabbit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Basil of Baker Street",
+   "aliases": [
+    "The Great Mouse Detective",
+    "Basil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jake Peralta",
+   "tier": 4
+  },
+  {
+   "answer": "Rosa Diaz",
+   "tier": 4
+  },
+  {
+   "answer": "Amy Santiago",
+   "tier": 4
+  },
+  {
+   "answer": "Fox Mulder",
+   "tier": 4,
+   "aliases": [
+    "Mulder"
+   ]
+  },
+  {
+   "answer": "Dana Scully",
+   "tier": 4,
+   "aliases": [
+    "Scully"
+   ]
+  },
+  {
+   "answer": "Gil Grissom",
+   "tier": 4,
+   "aliases": [
+    "Grissom"
+   ]
+  },
+  {
+   "answer": "Horatio Caine",
+   "tier": 4
+  },
+  {
+   "answer": "Temperance Brennan",
+   "tier": 4,
+   "aliases": [
+    "Bones"
+   ]
+  },
+  {
+   "answer": "Seeley Booth",
+   "tier": 4,
+   "aliases": [
+    "Booth"
+   ]
+  },
+  {
+   "answer": "Patrick Jane",
+   "aliases": [
+    "The Mentalist"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Richard Castle",
+   "tier": 4,
+   "aliases": [
+    "Castle"
+   ]
+  },
+  {
+   "answer": "Kate Beckett",
+   "tier": 4,
+   "aliases": [
+    "Beckett"
+   ]
+  },
+  {
+   "answer": "Ellie Miller",
+   "tier": 4
+  },
+  {
+   "answer": "Alec Hardy",
+   "tier": 4
+  },
+  {
+   "answer": "Jack Taylor",
+   "tier": 4
+  },
+  {
+   "answer": "Auguste Dupin",
+   "aliases": [
+    "C. Auguste Dupin",
+    "Dupin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sergeant Cuff",
+   "tier": 3
+  },
+  {
+   "answer": "Inspector Bucket",
+   "tier": 3
+  },
+  {
+   "answer": "Father Dowling",
+   "tier": 3
+  },
+  {
+   "answer": "Albert Campion",
+   "aliases": [
+    "Campion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roderick Alleyn",
+   "aliases": [
+    "Alleyn",
+    "Inspector Alleyn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Napoleon Bonaparte detective",
+   "aliases": [
+    "Bony",
+    "Inspector Bonaparte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat Kinsella",
+   "aliases": [
+    "Kinsella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aaron Falk",
+   "aliases": [
+    "Falk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inspector Lestrade",
+   "aliases": [
+    "Lestrade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Professor Moriarty",
+   "aliases": [
+    "Moriarty"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A villain, not a detective, but he never lost to anyone but Holmes. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Harriet Vane",
+   "aliases": [
+    "Vane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinsey Millhone",
+   "tier": 3
+  },
+  {
+   "answer": "V. I. Warshawski",
+   "tier": 3
+  },
+  {
+   "answer": "Stephanie Plum",
+   "tier": 3
+  },
+  {
+   "answer": "Easy Rawlins",
+   "tier": 3
+  },
+  {
+   "answer": "Lew Archer",
+   "tier": 3
+  },
+  {
+   "answer": "Travis McGee",
+   "tier": 3
+  },
+  {
+   "answer": "Cordelia Gray",
+   "tier": 3
+  },
+  {
+   "answer": "Adam Dalgliesh",
+   "tier": 3,
+   "aliases": [
+    "Dalgliesh"
+   ]
+  },
+  {
+   "answer": "Inspector Ghote",
+   "tier": 3
+  },
+  {
+   "answer": "Sister Fidelma",
+   "tier": 3
+  },
+  {
+   "answer": "Brunetti",
+   "aliases": [
+    "Commissario Brunetti",
+    "Guido Brunetti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monsieur Lecoq",
+   "aliases": [
+    "Lecoq"
+   ],
+   "tier": 6,
+   "lore": "Émile Gaboriau's 1860s French policeman, a master of disguise and evidence, said to have inspired Sherlock Holmes."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Detective",
+   "aliases": [
+    "Detectives",
+    "Sleuth",
+    "Private eye",
+    "Investigator",
+    "Police",
+    "Cop",
+    "Inspector",
+    "Magnifying glass",
+    "Mystery"
+   ],
+   "reason": "Which detective? The deep wants a name."
+  }
+ ],
+ "section": "Word play"
+}

@@ -1,0 +1,40 @@
+id: finance-tipped-jobs
+text: Name a job where people often get tips.
+flavor: The boatman crossing the black water works for tips. He prefers coins. He prefers them placed on the eyes.
+rules: Any job whose workers are commonly given tips somewhere in the world, even if tipping is less common in Australia.
+section: Money in culture
+---
+1 Waiter | Waitress | Waitstaff | Wait staff | Server | Waiting tables | Restaurant worker | Waiter or waitress
+1 Bartender | Barman | Barmaid | Bar staff | Barista | Bar worker
+1 Taxi driver | Cab driver | Uber driver | Rideshare driver | Driver | Chauffeur | Limo driver
+1 Hairdresser | Barber | Hair stylist | Hairstylist | Stylist
+1 Delivery driver | Food delivery | Pizza delivery | Pizza delivery driver | Uber Eats driver | Deliveroo rider | DoorDash driver | Courier | Delivery person
+2 Hotel porter | Porter | Bellhop | Bellboy | Doorman | Concierge | Bell staff
+2 Tour guide | Guide | Tour leader
+2 Busker | Street performer | Musician | Street musician
+2 Housekeeper | Hotel cleaner | Room attendant | Maid | Cleaner | Housekeeping | Hotel staff | Hotel worker
+2 Valet | Valet parker | Car valet
+2 Nail technician | Manicurist | Beautician | Beauty therapist | Massage therapist | Masseuse | Masseur | Nail tech
+2 Tattoo artist
+2 Cook | Chef | Kitchen staff
+2 Fisherman's guide | Fishing guide | Ski instructor | Diving instructor | Surf instructor
+2 Removalist | Mover | Furniture mover
+3 Croupier | Casino dealer | Dealer
+3 Cruise ship crew | Cruise staff | Cabin steward | Steward | Stewardess | Flight attendant | Bus driver | Tour bus driver
+3 Sommelier | Wine waiter
+3 Pet groomer | Dog groomer | Dog walker
+3 Usher | Cloakroom attendant | Coat check | Washroom attendant | Bathroom attendant
+3 Caddie | Golf caddie | Caddy
+3 Shoe shiner | Shoeshine | Bootblack
+3 Gondolier | Rickshaw driver | Tuk-tuk driver | Pedicab driver
+3 DJ | Wedding DJ | Entertainer | Magician | Clown | Pianist | Piano player
+3 Petrol station attendant | Gas station attendant | Pump attendant
+3 Food truck worker | Coffee shop worker | Cafe worker | Café worker
+3 Grocery bagger | Bagger
+4 Mariachi | Mariachi band
+4 Sherpa | Mountain guide | Trekking guide | Safari guide | Game ranger
+4 Room service | Room service waiter
+4 Garbage collector | Rubbish collector | Garbo
+5 Ferryman | Water taxi driver
+6 Skycap :: Skycaps are kerbside porters at US airports who check in and carry your bags, and they are traditionally tipped per bag.
+x Doctor | Teacher | Police officer :: People in these jobs usually aren't allowed to accept tips.

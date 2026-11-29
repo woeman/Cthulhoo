@@ -1,0 +1,675 @@
+{
+ "id": "chemistry-red-things",
+ "text": "Name something that is usually red.",
+ "category": "misc",
+ "flavor": "Cherries, fire engines and the lamp on a distant buoy. Red is the last colour to vanish as you sink.",
+ "rules": "Anything that is red, or mostly red, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Apples",
+    "Red apple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Strawberry",
+   "aliases": [
+    "Strawberries",
+    "Strawbery"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tomato",
+   "aliases": [
+    "Tomatoes",
+    "Tomatos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fire engine",
+   "aliases": [
+    "Fire truck",
+    "Fire engines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blood",
+   "tier": 1
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Roses",
+    "Red rose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cherry",
+   "aliases": [
+    "Cherries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stop sign",
+   "aliases": [
+    "Stop signs",
+    "Red light",
+    "Traffic light",
+    "Stop light"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heart",
+   "aliases": [
+    "Hearts",
+    "Love heart"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug",
+    "Ladybirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santa",
+   "aliases": [
+    "Santa's suit",
+    "Santa Claus",
+    "Father Christmas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lips",
+   "aliases": [
+    "Lipstick",
+    "Red lipstick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Flames",
+    "Lava",
+    "Embers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ketchup",
+   "aliases": [
+    "Tomato sauce",
+    "Tommy sauce",
+    "Sauce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chilli",
+   "aliases": [
+    "Chili",
+    "Chillies",
+    "Red chilli",
+    "Capsicum",
+    "Red capsicum",
+    "Pepper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry",
+   "tier": 2,
+   "aliases": [
+    "Raspberries"
+   ]
+  },
+  {
+   "answer": "Redcurrant",
+   "tier": 2
+  },
+  {
+   "answer": "Cranberry",
+   "tier": 2,
+   "aliases": [
+    "Cranberries"
+   ]
+  },
+  {
+   "answer": "Pomegranate",
+   "tier": 2
+  },
+  {
+   "answer": "Brick",
+   "aliases": [
+    "Bricks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postbox",
+   "aliases": [
+    "Pillar box",
+    "Letterbox",
+    "Mailbox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "London bus",
+   "tier": 2,
+   "aliases": [
+    "Double-decker",
+    "Red bus"
+   ]
+  },
+  {
+   "answer": "Phone box",
+   "tier": 2,
+   "aliases": [
+    "Telephone box"
+   ]
+  },
+  {
+   "answer": "Coca-Cola",
+   "aliases": [
+    "Coke can",
+    "Coke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crab",
+   "tier": 2
+  },
+  {
+   "answer": "Lobster",
+   "tier": 2
+  },
+  {
+   "answer": "Cooked prawns",
+   "tier": 2,
+   "aliases": [
+    "Prawns"
+   ]
+  },
+  {
+   "answer": "Poppy",
+   "tier": 2,
+   "aliases": [
+    "Poppies"
+   ]
+  },
+  {
+   "answer": "Waratah",
+   "tier": 2
+  },
+  {
+   "answer": "Tulip",
+   "tier": 2
+  },
+  {
+   "answer": "Red tulip",
+   "tier": 2
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "The Red Planet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uluru",
+   "aliases": [
+    "Ayers Rock",
+    "Red Centre",
+    "Outback dirt",
+    "Red dirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rudolph's nose",
+   "aliases": [
+    "Clown nose",
+    "Rudolph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robin",
+   "tier": 2,
+   "aliases": [
+    "Robin redbreast"
+   ]
+  },
+  {
+   "answer": "Cardinal",
+   "tier": 2
+  },
+  {
+   "answer": "Red-capped robin",
+   "tier": 2
+  },
+  {
+   "answer": "Crimson rosella",
+   "tier": 2
+  },
+  {
+   "answer": "Fire extinguisher",
+   "tier": 2
+  },
+  {
+   "answer": "Fire alarm",
+   "tier": 2,
+   "aliases": [
+    "Alarm button"
+   ]
+  },
+  {
+   "answer": "Fire hydrant",
+   "tier": 2
+  },
+  {
+   "answer": "Red carpet",
+   "tier": 2
+  },
+  {
+   "answer": "Cape",
+   "aliases": [
+    "Superman's cape",
+    "Red Riding Hood",
+    "Little Red Riding Hood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruby",
+   "tier": 2,
+   "aliases": [
+    "Rubies"
+   ]
+  },
+  {
+   "answer": "Garnet",
+   "tier": 2
+  },
+  {
+   "answer": "Beetroot",
+   "tier": 2
+  },
+  {
+   "answer": "Radish",
+   "tier": 2
+  },
+  {
+   "answer": "Red onion",
+   "tier": 2
+  },
+  {
+   "answer": "Red cabbage",
+   "tier": 2
+  },
+  {
+   "answer": "Wine",
+   "aliases": [
+    "Red wine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag",
+   "tier": 2
+  },
+  {
+   "answer": "Chinese flag",
+   "tier": 2
+  },
+  {
+   "answer": "Canadian maple leaf",
+   "tier": 2
+  },
+  {
+   "answer": "Japanese flag",
+   "tier": 2
+  },
+  {
+   "answer": "Swiss flag",
+   "tier": 2
+  },
+  {
+   "answer": "Sunburn",
+   "tier": 2
+  },
+  {
+   "answer": "Blush",
+   "tier": 2
+  },
+  {
+   "answer": "Rash",
+   "tier": 2
+  },
+  {
+   "answer": "Pimple",
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "tier": 2
+  },
+  {
+   "answer": "Snakes",
+   "tier": 2
+  },
+  {
+   "answer": "Red frogs",
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "tier": 2
+  },
+  {
+   "answer": "Toffee apple",
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry lollies",
+   "tier": 2
+  },
+  {
+   "answer": "Ferrari",
+   "aliases": [
+    "Racing car",
+    "Red car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Devil",
+   "aliases": [
+    "Devil's horns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mario",
+   "tier": 2
+  },
+  {
+   "answer": "Elmo",
+   "tier": 2
+  },
+  {
+   "answer": "Clifford",
+   "tier": 2
+  },
+  {
+   "answer": "Ariel's hair",
+   "tier": 2
+  },
+  {
+   "answer": "Spider-Man",
+   "tier": 2
+  },
+  {
+   "answer": "Rust",
+   "tier": 2
+  },
+  {
+   "answer": "Brake lights",
+   "aliases": [
+    "Tail lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Red sky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tongue",
+   "aliases": [
+    "Gums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket ball",
+   "aliases": [
+    "Cricket balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danger sign",
+   "tier": 2
+  },
+  {
+   "answer": "Warning sign",
+   "tier": 2
+  },
+  {
+   "answer": "Exit sign",
+   "tier": 2
+  },
+  {
+   "answer": "No entry sign",
+   "tier": 2
+  },
+  {
+   "answer": "Red pen",
+   "aliases": [
+    "Teacher's pen",
+    "Correction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stop button",
+   "aliases": [
+    "Emergency button",
+    "Big red button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valentine",
+   "aliases": [
+    "Valentine's Day",
+    "Valentine card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Cross",
+   "aliases": [
+    "Red Crescent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liverpool",
+   "tier": 2
+  },
+  {
+   "answer": "Manchester United",
+   "tier": 2
+  },
+  {
+   "answer": "Arsenal",
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Swans",
+   "tier": 2
+  },
+  {
+   "answer": "Red Sox",
+   "tier": 2
+  },
+  {
+   "answer": "Chinese lantern",
+   "aliases": [
+    "Red envelope",
+    "Lucky envelope",
+    "Ang pow",
+    "Hongbao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firefighter's helmet",
+   "aliases": [
+    "Fire helmet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red giant",
+   "tier": 3
+  },
+  {
+   "answer": "Betelgeuse",
+   "tier": 3
+  },
+  {
+   "answer": "Antares",
+   "tier": 3
+  },
+  {
+   "answer": "Cardinal's robes",
+   "aliases": [
+    "Guards' tunics",
+    "Redcoat",
+    "Redcoats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bull's cape",
+   "aliases": [
+    "Matador's cape",
+    "Muleta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo paw",
+   "tier": 3
+  },
+  {
+   "answer": "Bottlebrush",
+   "tier": 3
+  },
+  {
+   "answer": "Flame tree",
+   "tier": 3
+  },
+  {
+   "answer": "Red panda",
+   "tier": 3
+  },
+  {
+   "answer": "Red kangaroo",
+   "tier": 3
+  },
+  {
+   "answer": "Red fox",
+   "tier": 3
+  },
+  {
+   "answer": "Pillar box red",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shade of red, not a thing. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Scarlet",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shade of red, not a thing. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Crimson",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shade of red, not a thing. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Vermilion",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shade of red, not a thing. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Cherry red",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shade of red, not a thing. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Maroon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A shade of red, not a thing. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Cochineal",
+   "tier": 6,
+   "lore": "A red dye made from crushed scale insects. It still colours sweets, lipstick and red velvet cake."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Red",
+   "aliases": [
+    "Colour",
+    "Color",
+    "Bright",
+    "Paint",
+    "Crayon"
+   ],
+   "reason": "The colour itself. What is red?"
+  }
+ ],
+ "section": "Starters"
+}

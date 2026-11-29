@@ -1,0 +1,4239 @@
+{
+ "id": "marketing-clothing",
+ "text": "Name an item of clothing.",
+ "category": "misc",
+ "flavor": "We cover ourselves in cloth and call it decency. The things below wear nothing, and are not cold.",
+ "rules": "Any garment worn on the body, including underwear, outerwear, footwear and things worn on the head or hands. Jewellery, bags and fabrics don't count.",
+ "answers": [
+  {
+   "answer": "Shirt",
+   "aliases": [
+    "T-shirt",
+    "Tee",
+    "Tee shirt",
+    "Top",
+    "Polo shirt",
+    "Polo",
+    "Button-up",
+    "Dress shirt",
+    "Business shirt",
+    "Long sleeve",
+    "Crop top",
+    "Tops",
+    "Shirts",
+    "Flannelette shirt",
+    "Flanno",
+    "Flannie",
+    "Henley",
+    "Rugby top",
+    "Footy jumper",
+    "Jersey",
+    "Guernsey",
+    "Tunic",
+    "Camisole",
+    "Cami",
+    "Halter top",
+    "Tube top",
+    "Boob tube",
+    "Rashie",
+    "Rash vest",
+    "Rash shirt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pants",
+   "aliases": [
+    "Trousers",
+    "Pant",
+    "Trouser",
+    "Slacks",
+    "Chinos",
+    "Trackies",
+    "Tracksuit pants",
+    "Trackpants",
+    "Trackie dacks",
+    "Daks",
+    "Dacks",
+    "Strides",
+    "Cargo pants",
+    "Cargos",
+    "Sweatpants",
+    "Cords",
+    "Corduroys",
+    "Khakis",
+    "Bell bottoms",
+    "Flares",
+    "Dungarees",
+    "Britches",
+    "Breeches",
+    "Jodhpurs",
+    "Capris",
+    "Culottes",
+    "Harem pants",
+    "Palazzo pants",
+    "Long pants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Sock",
+    "Ankle socks",
+    "Long socks",
+    "Sox",
+    "Footy socks",
+    "Stockings",
+    "Pantyhose",
+    "Hosiery",
+    "Knee socks",
+    "Bed socks",
+    "Explorer socks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "Shoe",
+    "Sneakers",
+    "Runners",
+    "Joggers",
+    "Trainers",
+    "Heels",
+    "High heels",
+    "Slippers",
+    "Footwear",
+    "Loafers",
+    "Flats",
+    "School shoes",
+    "Sandshoes",
+    "Crocs",
+    "Stilettos",
+    "Pumps",
+    "Brogues",
+    "Clogs",
+    "Moccasins",
+    "Kicks",
+    "Trainer",
+    "Sports shoes",
+    "Athletic shoes",
+    "Training shoes",
+    "Sneaks",
+    "Cross trainers",
+    "House shoes",
+    "Carpet slippers",
+    "Slipper",
+    "Slipers",
+    "High-heeled shoes",
+    "Stiletto heels",
+    "Stilletos",
+    "Stiletto shoes",
+    "Loafer shoes",
+    "Slip-on loafers",
+    "Brogue shoes",
+    "Full brogues",
+    "Semi-brogues",
+    "Longwings",
+    "Plimsolls",
+    "Plimsoles",
+    "Gym shoes",
+    "Gym pumps",
+    "Daps",
+    "Sannies",
+    "Gutties",
+    "Tackies",
+    "Takkies",
+    "Canvas shoes",
+    "PT shoes",
+    "Sabots",
+    "Klompen",
+    "Clog shoes",
+    "Klompen clogs",
+    "Dutch clogs",
+    "Wooden shoes",
+    "Wooden clogs",
+    "Croc",
+    "Mocassins",
+    "Mocs",
+    "Moccasin shoes",
+    "Ballet flats",
+    "Ballet pumps",
+    "Ballerinas",
+    "Ballerina flats",
+    "Dolly shoes",
+    "Bellies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jumper",
+   "aliases": [
+    "Sweater",
+    "Pullover",
+    "Sweatshirt",
+    "Windcheater",
+    "Sloppy joe",
+    "Jumpers",
+    "Fleece",
+    "Polar fleece",
+    "Knit",
+    "Woolly jumper",
+    "Skivvy",
+    "Turtleneck",
+    "Polo neck",
+    "Roll neck",
+    "Sweater vest",
+    "Crew neck",
+    "Bunnyhug"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jacket",
+   "aliases": [
+    "Jackets",
+    "Blazer",
+    "Parka",
+    "Puffer jacket",
+    "Puffer",
+    "Anorak",
+    "Windbreaker",
+    "Bomber jacket",
+    "Denim jacket",
+    "Leather jacket",
+    "Mac",
+    "Mackintosh",
+    "Duffle coat",
+    "Duffel coat",
+    "Peacoat",
+    "Driza-Bone",
+    "Oilskin",
+    "Poncho",
+    "Cape",
+    "Cloak",
+    "Suit jacket",
+    "Sport coat",
+    "Spray jacket",
+    "Rain jacket",
+    "Greatcoat",
+    "Down jacket",
+    "Gilet",
+    "Body warmer",
+    "Bolero",
+    "Shrug",
+    "Shawl",
+    "Wrap",
+    "Pashmina",
+    "Stole"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dress",
+   "aliases": [
+    "Frock",
+    "Dresses",
+    "Sundress",
+    "Gown",
+    "Ball gown",
+    "Evening gown",
+    "Wedding dress",
+    "Maxi dress",
+    "Mini dress",
+    "Cocktail dress",
+    "Pinafore",
+    "School dress",
+    "Shift dress",
+    "Little black dress",
+    "LBD",
+    "Muumuu",
+    "Kaftan",
+    "Caftan",
+    "Smock",
+    "Formal dress",
+    "Party dress"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "Hats",
+    "Bucket hat",
+    "Sun hat",
+    "Akubra",
+    "Beret",
+    "Bonnet",
+    "Fedora",
+    "Top hat",
+    "Bowler",
+    "Visor",
+    "Sombrero",
+    "Cowboy hat",
+    "Slouch hat",
+    "Trilby",
+    "Flat cap",
+    "Toque",
+    "Tuque",
+    "Balaclava",
+    "Headband",
+    "Bandana",
+    "Bandanna",
+    "Turban",
+    "Hijab",
+    "Headscarf",
+    "Veil",
+    "Hood",
+    "Legionnaire hat",
+    "Broad-brimmed hat",
+    "Panama hat",
+    "Boater",
+    "Fascinator",
+    "Tiara",
+    "Crown",
+    "Kippah",
+    "Yarmulke",
+    "Fez",
+    "Topper",
+    "Silk hat",
+    "Topper hat",
+    "Magician's hat",
+    "Chimney pot hat",
+    "Stetson",
+    "Ten-gallon hat",
+    "Stetson hat",
+    "Cowboy",
+    "Western hat",
+    "Cattleman hat",
+    "Rodeo hat",
+    "Bowler hat",
+    "Derby",
+    "Derby hat",
+    "Billycock",
+    "Billycock hat",
+    "Bombin",
+    "Fedora hat",
+    "Indiana Jones hat",
+    "Beret hat",
+    "Basque beret",
+    "Txapela",
+    "Boina",
+    "Green beret",
+    "Red beret",
+    "Military beret",
+    "Beray",
+    "Baray",
+    "Mariachi hat",
+    "Sombrero hat",
+    "Mexican hat",
+    "Charro hat",
+    "Trilby hat",
+    "Fisherman's hat",
+    "Bucket",
+    "Gilligan hat",
+    "Fishing hat",
+    "Terry towelling hat",
+    "Towelling hat",
+    "Bob hat",
+    "Ivy cap",
+    "Cloth cap",
+    "Driving cap",
+    "Scally cap",
+    "Flat",
+    "Golf cap",
+    "Duckbill cap",
+    "Paddy cap",
+    "Ascot cap",
+    "Cheese cutter",
+    "Tweed cap",
+    "Panama",
+    "Montecristi hat",
+    "Jipijapa",
+    "Toquilla hat",
+    "Toquilla straw hat",
+    "Straw boater",
+    "Skimmer",
+    "Boater hat",
+    "Straw boater hat",
+    "Skimmer hat",
+    "Canotier",
+    "Tarboosh",
+    "Tarboosh hat",
+    "Tarbush",
+    "Fezzes",
+    "Fezes",
+    "Fezz",
+    "Dastar",
+    "Pagri",
+    "Pagdi",
+    "Turban hat",
+    "Dastar hat",
+    "Pagri hat",
+    "Pagdi hat",
+    "Puggaree",
+    "Pugree",
+    "Dastaar",
+    "Sun visor",
+    "Visor hat",
+    "Sun visor hat",
+    "Eyeshade",
+    "Green eyeshade",
+    "Dealer's visor",
+    "Golf visor",
+    "Tennis visor",
+    "Ski mask",
+    "Balaclava hat",
+    "Ski mask hat",
+    "Bonnet hat",
+    "Easter bonnet",
+    "Baby bonnet",
+    "Satin bonnet",
+    "Hair bonnet",
+    "Sleep bonnet",
+    "Easter hat",
+    "Chef's hat",
+    "Toque blanche",
+    "Chef hat",
+    "Toque hat",
+    "Toque blanche hat",
+    "Chef's",
+    "Cook's hat",
+    "Chef's toque",
+    "Fascinator hat",
+    "Hatinator",
+    "Beach hat",
+    "Garden hat",
+    "Crown hat",
+    "King's crown",
+    "Queen's crown",
+    "Royal crown",
+    "Imperial crown",
+    "Kipa",
+    "Kippa",
+    "Yamaka",
+    "Kippot",
+    "Kippah hat",
+    "Yarmulke hat",
+    "Kipa hat",
+    "Kippa hat",
+    "Yamaka hat",
+    "Kippot hat",
+    "Yarmulka",
+    "Yarmulkah",
+    "Tiara hat",
+    "Babushka",
+    "Headscarf hat",
+    "Babushka hat",
+    "Kerchief",
+    "Headkerchief",
+    "Hijab hat",
+    "Hejab",
+    "Tudung",
+    "Bandana hat",
+    "Bandanna hat",
+    "Veil hat",
+    "Bridal veil",
+    "Wedding veil",
+    "Cowl",
+    "Hood hat",
+    "Cowl hat",
+    "Hairband",
+    "Sweatband",
+    "Headband hat",
+    "Hairband hat",
+    "Sweatband hat",
+    "Alice band",
+    "Floppy hat",
+    "Floppy sun hat",
+    "Wide-brimmed hat",
+    "Wide brim hat",
+    "Broad brim",
+    "Broad brim hat",
+    "Akubra hat",
+    "Akoobra",
+    "Crocodile Dundee hat",
+    "Croc Dundee hat",
+    "Stockman's hat",
+    "Stockman hat",
+    "Drover's hat",
+    "Digger hat",
+    "Legionnaire cap",
+    "Legionnaires hat",
+    "Legionnaires cap",
+    "Flap hat",
+    "Hat with flap",
+    "Neck flap hat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blouse",
+   "tier": 2
+  },
+  {
+   "answer": "Singlet",
+   "aliases": [
+    "Tank top",
+    "Muscle top",
+    "Wifebeater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeans",
+   "aliases": [
+    "Denim",
+    "Denims",
+    "Skinny jeans",
+    "Jean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leggings",
+   "aliases": [
+    "Tights",
+    "Jeggings",
+    "Yoga pants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "aliases": [
+    "Boot",
+    "Ugg boots",
+    "Uggs",
+    "Gumboots",
+    "Wellies",
+    "Blundstones",
+    "Blunnies",
+    "Work boots",
+    "Steel caps",
+    "RM Williams",
+    "Wellington boots",
+    "Welly",
+    "Wellingtons",
+    "Rain boots",
+    "Rubber boots",
+    "Welly boots",
+    "Wellie boots",
+    "Galosh boots",
+    "Muck boots",
+    "Safety boots",
+    "Steel-toe boots",
+    "Rigger boots",
+    "Steel-toecap boots",
+    "Toetectors",
+    "Steelies",
+    "Work shoes",
+    "Steel-capped boots",
+    "Ugg",
+    "Ugh boots",
+    "Sheepskin boots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thongs",
+   "aliases": [
+    "Flip flops",
+    "Sandals",
+    "Sandal",
+    "Slides",
+    "Pluggers",
+    "Jandals",
+    "Double pluggers",
+    "Chappals",
+    "Chappal",
+    "Sandles",
+    "Hawaii chappals",
+    "Chanclas",
+    "Thong sandals",
+    "Rubber slippers",
+    "Hawaii slippers",
+    "Bathroom slippers",
+    "Rubber chappals",
+    "Slippahs",
+    "Tsinelas",
+    "Japanese slippers",
+    "Slops",
+    "Sliders",
+    "Pool slides",
+    "Slide sandals",
+    "Sliders sandals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoodie",
+   "aliases": [
+    "Hoody",
+    "Hooded jumper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cardigan",
+   "aliases": [
+    "Cardy",
+    "Cardie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coat",
+   "aliases": [
+    "Raincoat",
+    "Overcoat",
+    "Trench coat",
+    "Winter coat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vest",
+   "aliases": [
+    "Waistcoat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beanie",
+   "aliases": [
+    "Beany",
+    "Woolly hat",
+    "Wooly hat",
+    "Knit cap",
+    "Watch cap",
+    "Toboggan",
+    "Stocking cap",
+    "Ski hat",
+    "Knit hat",
+    "Winter hat",
+    "Beanie hat",
+    "Tuque hat",
+    "Toboggan hat",
+    "Wool hat",
+    "Woollen hat",
+    "Ski cap",
+    "Sock hat",
+    "Slouchy beanie",
+    "Knitted hat",
+    "Bobble beanie",
+    "Bini",
+    "Beeny",
+    "Touque",
+    "Fisherman beanie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cap",
+   "aliases": [
+    "Baseball cap",
+    "Snapback",
+    "Trucker cap",
+    "Ball cap",
+    "Fitted cap",
+    "Baseball",
+    "Dad hat",
+    "Dad cap",
+    "Strapback",
+    "Five-panel cap",
+    "Six-panel cap",
+    "Fitted hat",
+    "Baseball hat",
+    "Trucker hat",
+    "Trucker",
+    "Snapback cap",
+    "Snapback hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helmet",
+   "aliases": [
+    "Bike helmet",
+    "Hard hat",
+    "Safety helmet",
+    "Hard",
+    "Miner's helmet",
+    "Miner's hat",
+    "Construction hat",
+    "Builder's hat",
+    "Safety hat",
+    "Crash helmet",
+    "Motorcycle helmet",
+    "Bicycle helmet",
+    "Football helmet",
+    "Combat helmet",
+    "Army helmet",
+    "Military helmet",
+    "Ski helmet",
+    "Riding helmet",
+    "Batting helmet",
+    "Hockey helmet",
+    "Cycling helmet",
+    "Climbing helmet",
+    "Racing helmet",
+    "Helm",
+    "Stackhat",
+    "Cricket helmet",
+    "Welding helmet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shorts",
+   "aliases": [
+    "Short",
+    "Boardshorts",
+    "Boardies",
+    "Footy shorts",
+    "Stubbies",
+    "Bike shorts",
+    "Bermuda shorts",
+    "Hot pants",
+    "Cargo shorts",
+    "Short shorts",
+    "Jorts",
+    "Skort",
+    "Bike pants",
+    "Ruggers",
+    "Cut-offs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skirt",
+   "aliases": [
+    "Skirts",
+    "Mini skirt",
+    "Maxi skirt",
+    "Pencil skirt",
+    "Kilt",
+    "Tutu",
+    "Sarong",
+    "Pleated skirt",
+    "A-line skirt",
+    "Petticoat",
+    "Lavalava",
+    "Sulu",
+    "Pareo",
+    "Wrap skirt",
+    "Grass skirt",
+    "Hula skirt",
+    "Poodle skirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Underpants",
+   "aliases": [
+    "Undies",
+    "Underwear",
+    "Jocks",
+    "Knickers",
+    "Boxers",
+    "Briefs",
+    "Panties",
+    "Boxer shorts",
+    "Reg Grundies",
+    "Grundies",
+    "Y-fronts",
+    "Trunks",
+    "G-string",
+    "Thong",
+    "Bloomers",
+    "Long johns",
+    "Thermals",
+    "Thermal underwear",
+    "Smalls",
+    "Unmentionables",
+    "Drawers",
+    "Jockstrap",
+    "Nappy",
+    "Diaper",
+    "Boxer briefs",
+    "Underdaks",
+    "Scungies",
+    "Bum shorts",
+    "Tighty whities"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bra",
+   "aliases": [
+    "Brassiere",
+    "Bras",
+    "Sports bra",
+    "Bralette",
+    "Corset",
+    "Bustier",
+    "Bodice",
+    "Girdle",
+    "Lingerie",
+    "Slip",
+    "Negligee",
+    "Teddy",
+    "Bodysuit",
+    "Leotard",
+    "Unitard",
+    "Shapewear",
+    "Spanx",
+    "Basque",
+    "Chemise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarf",
+   "aliases": [
+    "Scarves",
+    "Scarfs",
+    "Neck warmer",
+    "Muffler",
+    "Neckerchief",
+    "Cravat",
+    "Snood",
+    "Buff",
+    "Snood hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gloves",
+   "aliases": [
+    "Glove",
+    "Mittens",
+    "Mitts",
+    "Mitten",
+    "Gauntlets",
+    "Fingerless gloves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tie",
+   "aliases": [
+    "Necktie",
+    "Bow tie",
+    "Bolo tie",
+    "School tie",
+    "Dicky bow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belt",
+   "aliases": [
+    "Belts",
+    "Braces",
+    "Suspenders",
+    "Sash",
+    "Cummerbund",
+    "Garter",
+    "Garters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimmers",
+   "aliases": [
+    "Bathers",
+    "Togs",
+    "Cossie",
+    "Cozzie",
+    "Swimsuit",
+    "Swimming costume",
+    "Bikini",
+    "Budgie smugglers",
+    "Speedos",
+    "Speedo",
+    "Swimwear",
+    "One-piece",
+    "Swim trunks",
+    "Swimming trunks",
+    "Wetsuit",
+    "Tankini",
+    "Burkini",
+    "Bathing suit",
+    "Cossies",
+    "Swimming togs",
+    "Sluggos",
+    "Dick togs",
+    "DTs",
+    "Stinger suit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pyjamas",
+   "aliases": [
+    "Pajamas",
+    "PJs",
+    "Jammies",
+    "Nightie",
+    "Nightgown",
+    "Nightdress",
+    "Dressing gown",
+    "Bathrobe",
+    "Robe",
+    "Onesie",
+    "Nightshirt",
+    "Housecoat",
+    "Oodie",
+    "Sleepwear",
+    "Jim-jams",
+    "Jarmies",
+    "Nightwear",
+    "Snuggie",
+    "Peignoir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suit",
+   "aliases": [
+    "Tuxedo",
+    "Tux",
+    "Dinner suit",
+    "Three-piece suit",
+    "Business suit",
+    "Tracksuit",
+    "Pantsuit",
+    "Trouser suit",
+    "Jumpsuit",
+    "Overalls",
+    "Boiler suit",
+    "Coveralls",
+    "Romper",
+    "Playsuit",
+    "Uniform",
+    "School uniform",
+    "Hi-vis",
+    "High-vis",
+    "Hi-vis vest",
+    "Apron",
+    "Lab coat",
+    "Scrubs",
+    "Morning suit",
+    "Tails",
+    "Tailcoat",
+    "Dinner jacket",
+    "Zoot suit",
+    "Shell suit",
+    "Catsuit",
+    "Growsuit",
+    "Bib",
+    "Costume",
+    "Wondersuit",
+    "Bonds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kimono",
+   "tier": 4
+  },
+  {
+   "answer": "Sari",
+   "tier": 4
+  },
+  {
+   "answer": "Saree",
+   "tier": 4
+  },
+  {
+   "answer": "Kilt and sporran",
+   "tier": 4
+  },
+  {
+   "answer": "Sporran",
+   "tier": 4
+  },
+  {
+   "answer": "Lederhosen",
+   "tier": 4
+  },
+  {
+   "answer": "Dirndl",
+   "tier": 4
+  },
+  {
+   "answer": "Cheongsam",
+   "tier": 4
+  },
+  {
+   "answer": "Qipao",
+   "tier": 4
+  },
+  {
+   "answer": "Hanbok",
+   "tier": 4
+  },
+  {
+   "answer": "Ao dai",
+   "tier": 4
+  },
+  {
+   "answer": "Salwar kameez",
+   "tier": 4
+  },
+  {
+   "answer": "Shalwar kameez",
+   "tier": 4
+  },
+  {
+   "answer": "Kurta",
+   "tier": 4
+  },
+  {
+   "answer": "Lehenga",
+   "tier": 4
+  },
+  {
+   "answer": "Dhoti",
+   "tier": 4
+  },
+  {
+   "answer": "Lungi",
+   "tier": 4
+  },
+  {
+   "answer": "Sherwani",
+   "tier": 4
+  },
+  {
+   "answer": "Dashiki",
+   "tier": 4
+  },
+  {
+   "answer": "Kente",
+   "tier": 4
+  },
+  {
+   "answer": "Boubou",
+   "tier": 4
+  },
+  {
+   "answer": "Djellaba",
+   "tier": 4
+  },
+  {
+   "answer": "Thobe",
+   "tier": 4
+  },
+  {
+   "answer": "Thawb",
+   "tier": 4
+  },
+  {
+   "answer": "Abaya",
+   "tier": 4
+  },
+  {
+   "answer": "Burqa",
+   "tier": 4,
+   "aliases": [
+    "Burka",
+    "Burqa hat",
+    "Burka hat",
+    "Burkha"
+   ]
+  },
+  {
+   "answer": "Niqab",
+   "tier": 4,
+   "aliases": [
+    "Niqab hat"
+   ]
+  },
+  {
+   "answer": "Chador",
+   "tier": 4
+  },
+  {
+   "answer": "Keffiyeh",
+   "tier": 4,
+   "aliases": [
+    "Kufiya",
+    "Shemagh",
+    "Ghutra",
+    "Keffiyeh hat",
+    "Kufiya hat",
+    "Shemagh hat",
+    "Ghutra hat",
+    "Kaffiyeh",
+    "Kafiya",
+    "Keffiya",
+    "Shemag",
+    "Hattah"
+   ]
+  },
+  {
+   "answer": "Agal",
+   "tier": 4,
+   "aliases": [
+    "Igal",
+    "Egal"
+   ]
+  },
+  {
+   "answer": "Toga",
+   "tier": 4
+  },
+  {
+   "answer": "Tabard",
+   "tier": 4
+  },
+  {
+   "answer": "Doublet",
+   "tier": 4
+  },
+  {
+   "answer": "Hose",
+   "tier": 4
+  },
+  {
+   "answer": "Codpiece",
+   "tier": 4
+  },
+  {
+   "answer": "Ruff",
+   "tier": 4
+  },
+  {
+   "answer": "Jerkin",
+   "tier": 4
+  },
+  {
+   "answer": "Farthingale",
+   "tier": 4
+  },
+  {
+   "answer": "Crinoline",
+   "tier": 4
+  },
+  {
+   "answer": "Bustle",
+   "tier": 4
+  },
+  {
+   "answer": "Pantaloons",
+   "tier": 4
+  },
+  {
+   "answer": "Knickerbockers",
+   "tier": 4
+  },
+  {
+   "answer": "Plus fours",
+   "tier": 4
+  },
+  {
+   "answer": "Spats",
+   "tier": 4
+  },
+  {
+   "answer": "Gaiters",
+   "tier": 4
+  },
+  {
+   "answer": "Puttees",
+   "tier": 4
+  },
+  {
+   "answer": "Chaps",
+   "tier": 4
+  },
+  {
+   "answer": "Leg warmers",
+   "tier": 4
+  },
+  {
+   "answer": "Arm warmers",
+   "tier": 4
+  },
+  {
+   "answer": "Sleeves",
+   "tier": 4
+  },
+  {
+   "answer": "Cuffs",
+   "tier": 4
+  },
+  {
+   "answer": "Collar",
+   "tier": 4
+  },
+  {
+   "answer": "Dickey",
+   "tier": 4
+  },
+  {
+   "answer": "Epaulettes",
+   "tier": 4
+  },
+  {
+   "answer": "Serape",
+   "tier": 4
+  },
+  {
+   "answer": "Huipil",
+   "tier": 4
+  },
+  {
+   "answer": "Guayabera",
+   "tier": 4
+  },
+  {
+   "answer": "Barong",
+   "tier": 4
+  },
+  {
+   "answer": "Barong Tagalog",
+   "tier": 4
+  },
+  {
+   "answer": "Terno",
+   "tier": 4
+  },
+  {
+   "answer": "Yukata",
+   "tier": 4
+  },
+  {
+   "answer": "Hakama",
+   "tier": 4
+  },
+  {
+   "answer": "Obi",
+   "tier": 4
+  },
+  {
+   "answer": "Happi",
+   "tier": 4
+  },
+  {
+   "answer": "Jinbei",
+   "tier": 4
+  },
+  {
+   "answer": "Tabi",
+   "tier": 4,
+   "aliases": [
+    "Jika-tabi",
+    "Tabi boots",
+    "Split-toe boots",
+    "Tabi shoes"
+   ]
+  },
+  {
+   "answer": "Geta",
+   "tier": 4
+  },
+  {
+   "answer": "Zori",
+   "tier": 4,
+   "aliases": [
+    "Zoris"
+   ]
+  },
+  {
+   "answer": "Hanfu",
+   "tier": 4
+  },
+  {
+   "answer": "Mao suit",
+   "tier": 4
+  },
+  {
+   "answer": "Tangzhuang",
+   "tier": 4
+  },
+  {
+   "answer": "Deel",
+   "tier": 4
+  },
+  {
+   "answer": "Chuba",
+   "tier": 4
+  },
+  {
+   "answer": "Gho",
+   "tier": 4
+  },
+  {
+   "answer": "Kira",
+   "tier": 4
+  },
+  {
+   "answer": "Longyi",
+   "tier": 4
+  },
+  {
+   "answer": "Sampot",
+   "tier": 4
+  },
+  {
+   "answer": "Sinh",
+   "tier": 4
+  },
+  {
+   "answer": "Baju kurung",
+   "tier": 4
+  },
+  {
+   "answer": "Kebaya",
+   "tier": 4
+  },
+  {
+   "answer": "Batik shirt",
+   "tier": 4
+  },
+  {
+   "answer": "Songkok",
+   "tier": 4,
+   "aliases": [
+    "Peci",
+    "Kopiah"
+   ]
+  },
+  {
+   "answer": "Tais",
+   "tier": 4
+  },
+  {
+   "answer": "Ta'ovala",
+   "tier": 4
+  },
+  {
+   "answer": "Puletasi",
+   "tier": 4
+  },
+  {
+   "answer": "Possum skin cloak",
+   "tier": 4
+  },
+  {
+   "answer": "Korowai",
+   "tier": 4
+  },
+  {
+   "answer": "Piupiu",
+   "tier": 4
+  },
+  {
+   "answer": "Amauti",
+   "tier": 4
+  },
+  {
+   "answer": "Mukluks",
+   "tier": 4,
+   "aliases": [
+    "Mukluk",
+    "Mukluk boots"
+   ]
+  },
+  {
+   "answer": "Kamik",
+   "tier": 4,
+   "aliases": [
+    "Kamiks"
+   ]
+  },
+  {
+   "answer": "Gákti",
+   "tier": 4
+  },
+  {
+   "answer": "Bunad",
+   "tier": 4
+  },
+  {
+   "answer": "Folk costume",
+   "tier": 4
+  },
+  {
+   "answer": "Cassock",
+   "tier": 4
+  },
+  {
+   "answer": "Surplice",
+   "tier": 4
+  },
+  {
+   "answer": "Chasuble",
+   "tier": 4
+  },
+  {
+   "answer": "Mitre",
+   "tier": 4,
+   "aliases": [
+    "Miter",
+    "Pope hat",
+    "Bishop's hat",
+    "Mitre hat",
+    "Miter hat",
+    "Bishop's mitre"
+   ]
+  },
+  {
+   "answer": "Habit",
+   "tier": 4
+  },
+  {
+   "answer": "Wimple",
+   "tier": 4,
+   "aliases": [
+    "Wimple hat",
+    "Nun's headdress",
+    "Nun's wimple"
+   ]
+  },
+  {
+   "answer": "Vestments",
+   "tier": 4
+  },
+  {
+   "answer": "Alb",
+   "tier": 4
+  },
+  {
+   "answer": "Tallit",
+   "tier": 4
+  },
+  {
+   "answer": "Kittel",
+   "tier": 4
+  },
+  {
+   "answer": "Ihram",
+   "tier": 4
+  },
+  {
+   "answer": "Robes",
+   "tier": 4
+  },
+  {
+   "answer": "Academic gown",
+   "tier": 4
+  },
+  {
+   "answer": "Mortarboard",
+   "tier": 4,
+   "aliases": [
+    "Graduation cap",
+    "Square cap",
+    "Trencher",
+    "Mortarboard hat",
+    "Trencher hat",
+    "Academic cap",
+    "Cap and gown"
+   ]
+  },
+  {
+   "answer": "Wig",
+   "tier": 4
+  },
+  {
+   "answer": "Judge's wig",
+   "tier": 4
+  },
+  {
+   "answer": "Armour",
+   "tier": 4
+  },
+  {
+   "answer": "Chainmail",
+   "tier": 4
+  },
+  {
+   "answer": "Breastplate",
+   "tier": 4
+  },
+  {
+   "answer": "Gauntlet",
+   "tier": 4
+  },
+  {
+   "answer": "Greaves",
+   "tier": 4
+  },
+  {
+   "answer": "Loincloth",
+   "tier": 4
+  },
+  {
+   "answer": "Fig leaf",
+   "tier": 4
+  },
+  {
+   "answer": "Straitjacket",
+   "tier": 4
+  },
+  {
+   "answer": "Hospital gown",
+   "tier": 4
+  },
+  {
+   "answer": "Garter belt",
+   "tier": 4
+  },
+  {
+   "answer": "Fishnets",
+   "tier": 4
+  },
+  {
+   "answer": "Nipple tassels",
+   "tier": 4
+  },
+  {
+   "answer": "Pasties",
+   "tier": 4
+  },
+  {
+   "answer": "Merkin",
+   "tier": 4
+  },
+  {
+   "answer": "Chopines",
+   "aliases": [
+    "Chopine",
+    "Zoccoli"
+   ],
+   "tier": 6,
+   "lore": "Platform shoes of Renaissance Venice, some half a metre tall. Wearers needed a servant on each side to walk at all."
+  },
+  {
+   "answer": "Liberty bodice",
+   "tier": 6,
+   "lore": "A soft, buttoned vest sold to British mothers from 1908 as freedom from the corset. Children wore them into the 1960s and hated the rubber buttons."
+  },
+  {
+   "answer": "Emperor's new clothes",
+   "aliases": [
+    "Birthday suit"
+   ],
+   "tier": 6,
+   "lore": "The one outfit that always fits. The tailors swore only a fool could not see it."
+  },
+  {
+   "answer": "Bobble hat",
+   "tier": 4,
+   "aliases": [
+    "Pom-pom hat",
+    "Bobble",
+    "Pom pom beanie"
+   ]
+  },
+  {
+   "answer": "Deerstalker",
+   "tier": 4,
+   "aliases": [
+    "Sherlock Holmes hat",
+    "Deerstalker hat",
+    "Sherlock hat"
+   ]
+  },
+  {
+   "answer": "Stovepipe hat",
+   "tier": 4,
+   "aliases": [
+    "Stovepipe",
+    "Lincoln hat",
+    "Abe Lincoln hat"
+   ]
+  },
+  {
+   "answer": "Pork pie hat",
+   "tier": 4,
+   "aliases": [
+    "Porkpie"
+   ]
+  },
+  {
+   "answer": "Tam o' shanter",
+   "tier": 4,
+   "aliases": [
+    "Tam",
+    "Tammy",
+    "Tam o' shanter hat",
+    "Tammy hat"
+   ]
+  },
+  {
+   "answer": "Pith helmet",
+   "tier": 4,
+   "aliases": [
+    "Sola topee",
+    "Topee",
+    "Sun helmet",
+    "Safari helmet",
+    "Topi",
+    "Sola topee hat",
+    "Topee hat",
+    "Topi hat",
+    "Pith"
+   ]
+  },
+  {
+   "answer": "Busby",
+   "tier": 4,
+   "aliases": [
+    "Busby hat"
+   ]
+  },
+  {
+   "answer": "Bearskin",
+   "tier": 4,
+   "aliases": [
+    "Bearskin hat"
+   ]
+  },
+  {
+   "answer": "Witch's hat",
+   "tier": 4,
+   "aliases": [
+    "Witch hat",
+    "Witch's",
+    "Witches' hat"
+   ]
+  },
+  {
+   "answer": "Wizard hat",
+   "tier": 4,
+   "aliases": [
+    "Wizard's hat",
+    "Wizard"
+   ]
+  },
+  {
+   "answer": "Party hat",
+   "tier": 4,
+   "aliases": [
+    "Party",
+    "Birthday hat",
+    "Cone hat",
+    "Party cone"
+   ]
+  },
+  {
+   "answer": "Dunce cap",
+   "tier": 4,
+   "aliases": [
+    "Dunce's cap",
+    "Dunce hat",
+    "Dunce"
+   ]
+  },
+  {
+   "answer": "Sailor hat",
+   "tier": 4,
+   "aliases": [
+    "Sailor's hat",
+    "Dixie cup hat",
+    "Sailor",
+    "Sailor cap",
+    "Navy hat",
+    "Gob hat",
+    "Dixie cup"
+   ]
+  },
+  {
+   "answer": "Tricorne",
+   "tier": 4,
+   "aliases": [
+    "Tricorn",
+    "Three-cornered hat",
+    "Pirate hat",
+    "Tricorne hat",
+    "Tricorn hat"
+   ]
+  },
+  {
+   "answer": "Santa hat",
+   "tier": 4,
+   "aliases": [
+    "Father Christmas hat",
+    "Christmas hat",
+    "Santa",
+    "Santa Claus hat",
+    "Santa cap"
+   ]
+  },
+  {
+   "answer": "Straw hat",
+   "tier": 4,
+   "aliases": [
+    "Straw",
+    "Raffia hat",
+    "Straw sun hat"
+   ]
+  },
+  {
+   "answer": "Fur hat",
+   "tier": 4,
+   "aliases": [
+    "Mink hat",
+    "Fur cap",
+    "Fox fur hat"
+   ]
+  },
+  {
+   "answer": "Conical hat",
+   "tier": 4,
+   "aliases": [
+    "Rice hat",
+    "Non la",
+    "Asian conical hat",
+    "Non la hat",
+    "Conical",
+    "Vietnamese hat",
+    "Paddy hat",
+    "Rice paddy hat",
+    "Bamboo hat",
+    "Douli"
+   ]
+  },
+  {
+   "answer": "Bicorne",
+   "tier": 4,
+   "aliases": [
+    "Bicorn",
+    "Napoleon hat",
+    "Cocked hat",
+    "Bicorne hat",
+    "Bicorn hat",
+    "Admiral's hat",
+    "Chapeau bras",
+    "Admiral hat"
+   ]
+  },
+  {
+   "answer": "Cloche",
+   "tier": 4,
+   "aliases": [
+    "Cloche hat",
+    "Flapper hat",
+    "Bell hat"
+   ]
+  },
+  {
+   "answer": "Ushanka",
+   "tier": 4,
+   "aliases": [
+    "Trapper hat",
+    "Russian hat",
+    "Bomber hat",
+    "Aviator hat",
+    "Ushanka hat",
+    "Shapka"
+   ]
+  },
+  {
+   "answer": "Homburg",
+   "tier": 4,
+   "aliases": [
+    "Homburg hat",
+    "Eden hat"
+   ]
+  },
+  {
+   "answer": "Skullcap",
+   "tier": 4
+  },
+  {
+   "answer": "Pillbox hat",
+   "tier": 4,
+   "aliases": [
+    "Pillbox"
+   ]
+  },
+  {
+   "answer": "Bush hat",
+   "tier": 4,
+   "aliases": [
+    "Boonie hat",
+    "Boonie",
+    "Safari hat",
+    "Outback hat",
+    "Bushman's hat",
+    "Giggle hat",
+    "Booney hat"
+   ]
+  },
+  {
+   "answer": "Sou'wester",
+   "tier": 4,
+   "aliases": [
+    "Southwester",
+    "Sou'wester hat",
+    "Southwester hat",
+    "Rain hat",
+    "Oilskin hat"
+   ]
+  },
+  {
+   "answer": "Newsboy cap",
+   "tier": 4,
+   "aliases": [
+    "Baker boy cap",
+    "Gatsby cap",
+    "Newsboy",
+    "Cabbie hat",
+    "Cabbie cap",
+    "Paperboy hat",
+    "Applejack cap",
+    "Eight-panel cap",
+    "Newsie cap",
+    "Baker boy hat",
+    "Bakerboy",
+    "Peaky Blinders cap",
+    "Peaky Blinders hat",
+    "Peaky blinder"
+   ]
+  },
+  {
+   "answer": "Peaked cap",
+   "tier": 4,
+   "aliases": [
+    "Captain's hat",
+    "Officer's cap",
+    "Skipper cap",
+    "Peaked",
+    "Police hat",
+    "Police cap",
+    "Policeman's hat",
+    "Pilot's hat",
+    "Chauffeur's cap",
+    "Conductor's cap",
+    "Service cap",
+    "Combination cap",
+    "Officer's hat",
+    "Yachting cap",
+    "Peak cap",
+    "Captain hat"
+   ]
+  },
+  {
+   "answer": "Jester hat",
+   "tier": 4,
+   "aliases": [
+    "Jester's cap",
+    "Fool's cap",
+    "Cap and bells",
+    "Jester",
+    "Harlequin hat",
+    "Joker hat",
+    "Fool's hat"
+   ]
+  },
+  {
+   "answer": "Nightcap",
+   "tier": 4,
+   "aliases": [
+    "Sleep cap",
+    "Sleeping cap"
+   ]
+  },
+  {
+   "answer": "Tyrolean hat",
+   "tier": 4,
+   "aliases": [
+    "Alpine hat",
+    "Bavarian hat",
+    "Tyrolean",
+    "Trachtenhut"
+   ]
+  },
+  {
+   "answer": "Swim cap",
+   "tier": 4,
+   "aliases": [
+    "Swimming cap",
+    "Bathing cap",
+    "Swim",
+    "Swimming hat"
+   ]
+  },
+  {
+   "answer": "Shower cap",
+   "tier": 4,
+   "aliases": [
+    "Shower"
+   ]
+  },
+  {
+   "answer": "Tin foil hat",
+   "tier": 4,
+   "aliases": [
+    "Tin foil",
+    "Foil hat",
+    "Aluminium foil hat",
+    "Aluminum foil hat",
+    "Alfoil hat"
+   ]
+  },
+  {
+   "answer": "War bonnet",
+   "tier": 4,
+   "aliases": [
+    "Feathered headdress",
+    "War bonnet hat",
+    "Feathered headdress hat",
+    "Native American headdress",
+    "Plains headdress"
+   ]
+  },
+  {
+   "answer": "Viking helmet",
+   "tier": 4,
+   "aliases": [
+    "Horned helmet",
+    "Viking hat"
+   ]
+  },
+  {
+   "answer": "Fireman's helmet",
+   "tier": 4,
+   "aliases": [
+    "Firefighter helmet",
+    "Firefighter's helmet",
+    "Fire helmet",
+    "Fireman's hat"
+   ]
+  },
+  {
+   "answer": "Elf hat",
+   "tier": 4,
+   "aliases": [
+    "Elf's hat",
+    "Elf cap",
+    "Pixie hat",
+    "Gnome hat"
+   ]
+  },
+  {
+   "answer": "Headwrap",
+   "tier": 4,
+   "aliases": [
+    "Head tie",
+    "Doek"
+   ]
+  },
+  {
+   "answer": "Flower crown",
+   "tier": 4,
+   "aliases": [
+    "Floral crown",
+    "Flower wreath",
+    "Floral wreath",
+    "Flower garland",
+    "Daisy crown"
+   ]
+  },
+  {
+   "answer": "Kepi",
+   "tier": 5,
+   "aliases": [
+    "Kepi hat"
+   ]
+  },
+  {
+   "answer": "Shako",
+   "tier": 5,
+   "aliases": [
+    "Shako hat"
+   ]
+  },
+  {
+   "answer": "Glengarry",
+   "tier": 5,
+   "aliases": [
+    "Glengarry hat",
+    "Glengarry bonnet"
+   ]
+  },
+  {
+   "answer": "Balmoral",
+   "tier": 5,
+   "aliases": [
+    "Balmoral hat",
+    "Balmoral bonnet",
+    "Scottish bonnet"
+   ]
+  },
+  {
+   "answer": "Garrison cap",
+   "tier": 5,
+   "aliases": [
+    "Side cap",
+    "Forage cap",
+    "Overseas cap",
+    "Envelope cap",
+    "Flight cap",
+    "Wedge cap"
+   ]
+  },
+  {
+   "answer": "Cavalier hat",
+   "tier": 5,
+   "aliases": [
+    "Musketeer hat",
+    "Plumed hat"
+   ]
+  },
+  {
+   "answer": "Phrygian cap",
+   "tier": 5,
+   "aliases": [
+    "Liberty cap",
+    "Smurf hat",
+    "Bonnet rouge"
+   ]
+  },
+  {
+   "answer": "Pickelhaube",
+   "tier": 5,
+   "aliases": [
+    "Pickelhaube hat",
+    "Spiked helmet"
+   ]
+  },
+  {
+   "answer": "Papal tiara",
+   "tier": 5,
+   "aliases": [
+    "Triregnum",
+    "Papal tiara hat",
+    "Triregnum hat",
+    "Triple crown",
+    "Triple tiara"
+   ]
+  },
+  {
+   "answer": "Davy Crockett hat",
+   "tier": 5,
+   "aliases": [
+    "Coonskin cap",
+    "Raccoon-skin cap",
+    "Raccoon hat",
+    "Coonskin hat"
+   ]
+  },
+  {
+   "answer": "Paper crown",
+   "tier": 5,
+   "aliases": [
+    "Paper hat",
+    "Cracker hat",
+    "Paper crown hat",
+    "Newspaper hat",
+    "Christmas cracker hat",
+    "Bon bon hat"
+   ]
+  },
+  {
+   "answer": "Mob cap",
+   "tier": 5,
+   "aliases": [
+    "Dust cap"
+   ]
+  },
+  {
+   "answer": "Durag",
+   "tier": 5,
+   "aliases": [
+    "Do-rag",
+    "Durag hat",
+    "Do-rag hat",
+    "Doo-rag",
+    "Wave cap"
+   ]
+  },
+  {
+   "answer": "Kufi",
+   "tier": 5,
+   "aliases": [
+    "Kufi hat",
+    "Kofia"
+   ]
+  },
+  {
+   "answer": "Chullo",
+   "tier": 5,
+   "aliases": [
+    "Earflap hat",
+    "Chullo hat",
+    "Peruvian hat",
+    "Sherpa hat"
+   ]
+  },
+  {
+   "answer": "Mantilla",
+   "tier": 5,
+   "aliases": [
+    "Mantilla hat"
+   ]
+  },
+  {
+   "answer": "Diadem",
+   "tier": 5,
+   "aliases": [
+    "Diadem hat"
+   ]
+  },
+  {
+   "answer": "Coronet",
+   "tier": 5,
+   "aliases": [
+    "Coronet hat"
+   ]
+  },
+  {
+   "answer": "Laurel wreath",
+   "tier": 5,
+   "aliases": [
+    "Laurel crown",
+    "Laurel wreath hat",
+    "Laurel crown hat",
+    "Wreath",
+    "Olive wreath",
+    "Laurels"
+   ]
+  },
+  {
+   "answer": "Cocktail hat",
+   "tier": 5
+  },
+  {
+   "answer": "Nurse's cap",
+   "tier": 5,
+   "aliases": [
+    "Nurse cap",
+    "Nursing cap"
+   ]
+  },
+  {
+   "answer": "Propeller beanie",
+   "tier": 5,
+   "aliases": [
+    "Propeller hat",
+    "Beanie copter",
+    "Propeller beanie hat",
+    "Beanie copter hat",
+    "Whirlybird hat",
+    "Propeller cap"
+   ]
+  },
+  {
+   "answer": "Sunbonnet",
+   "tier": 5,
+   "aliases": [
+    "Sunbonnet hat",
+    "Prairie bonnet"
+   ]
+  },
+  {
+   "answer": "Greek fisherman's cap",
+   "tier": 5,
+   "aliases": [
+    "Fisherman's cap",
+    "Breton cap",
+    "Greek fisherman's hat",
+    "Lenin cap",
+    "Mariner's cap",
+    "Fiddler cap"
+   ]
+  },
+  {
+   "answer": "Beaver hat",
+   "tier": 5
+  },
+  {
+   "answer": "Campaign hat",
+   "tier": 5,
+   "aliases": [
+    "Smokey Bear hat",
+    "Drill sergeant hat",
+    "Mountie hat",
+    "Ranger hat",
+    "Scout hat",
+    "Lemon squeezer"
+   ]
+  },
+  {
+   "answer": "Jockey cap",
+   "tier": 5,
+   "aliases": [
+    "Jockey's cap"
+   ]
+  },
+  {
+   "answer": "Scrum cap",
+   "tier": 5,
+   "aliases": [
+    "Rugby headguard",
+    "Headguard"
+   ]
+  },
+  {
+   "answer": "Mao cap",
+   "tier": 5,
+   "aliases": [
+    "Mao hat"
+   ]
+  },
+  {
+   "answer": "Brodie helmet",
+   "tier": 5,
+   "aliases": [
+    "Tin hat",
+    "Brodie",
+    "Doughboy helmet",
+    "Tommy helmet"
+   ]
+  },
+  {
+   "answer": "Gandhi cap",
+   "tier": 5,
+   "aliases": [
+    "Gandhi topi",
+    "Nehru cap"
+   ]
+  },
+  {
+   "answer": "Corinthian helmet",
+   "tier": 5,
+   "aliases": [
+    "Spartan helmet",
+    "Greek helmet",
+    "Hoplite helmet"
+   ]
+  },
+  {
+   "answer": "Galea",
+   "tier": 5,
+   "aliases": [
+    "Roman helmet",
+    "Legionary helmet"
+   ]
+  },
+  {
+   "answer": "Nemes",
+   "tier": 5,
+   "aliases": [
+    "Nemes headdress",
+    "Pharaoh headdress",
+    "Pharaoh's headdress",
+    "Pharaoh hat"
+   ]
+  },
+  {
+   "answer": "Space helmet",
+   "tier": 5,
+   "aliases": [
+    "Astronaut helmet",
+    "Spacesuit helmet"
+   ]
+  },
+  {
+   "answer": "Diving helmet",
+   "tier": 5,
+   "aliases": [
+    "Diver's helmet",
+    "Deep-sea diving helmet"
+   ]
+  },
+  {
+   "answer": "Cork hat",
+   "tier": 5,
+   "aliases": [
+    "Corks hat",
+    "Swagman's hat",
+    "Hat with corks",
+    "Swaggie hat"
+   ]
+  },
+  {
+   "answer": "Cheesehead",
+   "tier": 5,
+   "aliases": [
+    "Cheesehead hat"
+   ]
+  },
+  {
+   "answer": "Beer hat",
+   "tier": 5,
+   "aliases": [
+    "Drinking hat",
+    "Beer helmet",
+    "Guzzler helmet",
+    "Drinking helmet"
+   ]
+  },
+  {
+   "answer": "Mickey Mouse ears",
+   "tier": 5,
+   "aliases": [
+    "Mouse ears",
+    "Mickey ears",
+    "Mouseketeer hat"
+   ]
+  },
+  {
+   "answer": "Tudor bonnet",
+   "tier": 5,
+   "aliases": [
+    "Beefeater hat",
+    "Yeoman's bonnet"
+   ]
+  },
+  {
+   "answer": "Patrol cap",
+   "tier": 5,
+   "aliases": [
+    "Field cap",
+    "Army cap",
+    "Fatigue cap",
+    "Castro cap",
+    "Military cap"
+   ]
+  },
+  {
+   "answer": "Cycling cap",
+   "tier": 5,
+   "aliases": [
+    "Casquette",
+    "Cycling hat"
+   ]
+  },
+  {
+   "answer": "Cricket cap",
+   "tier": 5,
+   "aliases": [
+    "Baggy green",
+    "Baggy green cap"
+   ]
+  },
+  {
+   "answer": "Flying helmet",
+   "tier": 5,
+   "aliases": [
+    "Aviator cap",
+    "Leather flying helmet",
+    "Flying cap"
+   ]
+  },
+  {
+   "answer": "Hairnet",
+   "tier": 5
+  },
+  {
+   "answer": "Scrub cap",
+   "tier": 5,
+   "aliases": [
+    "Surgical cap",
+    "Surgeon's cap",
+    "Theatre cap",
+    "Bouffant cap"
+   ]
+  },
+  {
+   "answer": "Engineer cap",
+   "tier": 5,
+   "aliases": [
+    "Railroad cap",
+    "Engineer's cap",
+    "Train driver's cap",
+    "Railroad hat"
+   ]
+  },
+  {
+   "answer": "Gele",
+   "tier": 5,
+   "aliases": [
+    "Gele head tie"
+   ]
+  },
+  {
+   "answer": "Hachimaki",
+   "tier": 5
+  },
+  {
+   "answer": "Capeline",
+   "tier": 5,
+   "aliases": [
+    "Pamela hat"
+   ]
+  },
+  {
+   "answer": "Bycocket",
+   "tier": 5,
+   "aliases": [
+    "Robin Hood hat",
+    "Peter Pan hat"
+   ]
+  },
+  {
+   "answer": "Welsh hat",
+   "tier": 5,
+   "aliases": [
+    "Welsh tall hat",
+    "Welsh chimney hat"
+   ]
+  },
+  {
+   "answer": "Pschent",
+   "tier": 5,
+   "aliases": [
+    "Double Crown",
+    "Double crown of Egypt"
+   ]
+  },
+  {
+   "answer": "Zucchetto",
+   "tier": 5,
+   "aliases": [
+    "Zucchetto hat",
+    "Pileolus",
+    "Solideo"
+   ]
+  },
+  {
+   "answer": "Biretta",
+   "tier": 5,
+   "aliases": [
+    "Biretta hat",
+    "Berretta"
+   ]
+  },
+  {
+   "answer": "Galero",
+   "tier": 5,
+   "aliases": [
+    "Galero hat",
+    "Cardinal's hat"
+   ]
+  },
+  {
+   "answer": "Capirote",
+   "tier": 5,
+   "aliases": [
+    "Coroza"
+   ]
+  },
+  {
+   "answer": "Montera",
+   "tier": 5,
+   "aliases": [
+    "Montera hat",
+    "Bullfighter's hat",
+    "Matador hat",
+    "Matador's hat"
+   ]
+  },
+  {
+   "answer": "Capotain",
+   "tier": 5,
+   "aliases": [
+    "Pilgrim hat",
+    "Copotain",
+    "Copotain hat",
+    "Puritan hat",
+    "Sugarloaf hat"
+   ]
+  },
+  {
+   "answer": "Hennin",
+   "tier": 5,
+   "aliases": [
+    "Princess hat",
+    "Steeple headdress",
+    "Hennin hat",
+    "Steeple headdress hat"
+   ]
+  },
+  {
+   "answer": "Pileus",
+   "tier": 5,
+   "aliases": [
+    "Pileus hat",
+    "Pilleus"
+   ]
+  },
+  {
+   "answer": "Petasos",
+   "tier": 5,
+   "aliases": [
+    "Petasos hat",
+    "Petasus"
+   ]
+  },
+  {
+   "answer": "Poke bonnet",
+   "tier": 5,
+   "aliases": [
+    "Poke bonnet hat"
+   ]
+  },
+  {
+   "answer": "Coif",
+   "tier": 5,
+   "aliases": [
+    "Coif hat"
+   ]
+  },
+  {
+   "answer": "Kokoshnik",
+   "tier": 5,
+   "aliases": [
+    "Kokoshnik hat"
+   ]
+  },
+  {
+   "answer": "Papakha",
+   "tier": 5,
+   "aliases": [
+    "Papakha hat",
+    "Cossack hat"
+   ]
+  },
+  {
+   "answer": "Karakul",
+   "tier": 5,
+   "aliases": [
+    "Jinnah cap",
+    "Qaraqul",
+    "Karakul hat",
+    "Qaraqul hat",
+    "Astrakhan hat"
+   ]
+  },
+  {
+   "answer": "Pakol",
+   "tier": 5,
+   "aliases": [
+    "Pakol hat",
+    "Chitrali cap",
+    "Chitrali topi"
+   ]
+  },
+  {
+   "answer": "Taqiyah",
+   "tier": 5,
+   "aliases": [
+    "Taqiya",
+    "Taqiyah hat",
+    "Taqiya hat",
+    "Prayer cap"
+   ]
+  },
+  {
+   "answer": "Shtreimel",
+   "tier": 5,
+   "aliases": [
+    "Shtreimel hat",
+    "Streimel"
+   ]
+  },
+  {
+   "answer": "Salakot",
+   "tier": 5,
+   "aliases": [
+    "Salakot hat"
+   ]
+  },
+  {
+   "answer": "Juliet cap",
+   "tier": 5
+  },
+  {
+   "answer": "Picture hat",
+   "tier": 5,
+   "aliases": [
+    "Gainsborough hat"
+   ]
+  },
+  {
+   "answer": "Cartwheel hat",
+   "tier": 5
+  },
+  {
+   "answer": "Cordobés",
+   "tier": 5,
+   "aliases": [
+    "Sombrero cordobés",
+    "Cordobés hat",
+    "Sombrero cordobés hat",
+    "Flamenco hat"
+   ]
+  },
+  {
+   "answer": "Custodian helmet",
+   "tier": 5,
+   "aliases": [
+    "Bobby helmet",
+    "Police helmet",
+    "British police helmet"
+   ]
+  },
+  {
+   "answer": "Morion",
+   "tier": 5,
+   "aliases": [
+    "Morion hat",
+    "Conquistador helmet"
+   ]
+  },
+  {
+   "answer": "Kabuto",
+   "tier": 5,
+   "aliases": [
+    "Kabuto hat",
+    "Samurai helmet"
+   ]
+  },
+  {
+   "answer": "Stahlhelm",
+   "tier": 5,
+   "aliases": [
+    "Stahlhelm hat",
+    "Coal scuttle helmet",
+    "German helmet"
+   ]
+  },
+  {
+   "answer": "Circlet",
+   "tier": 5,
+   "aliases": [
+    "Circlet hat"
+   ]
+  },
+  {
+   "answer": "Gat",
+   "tier": 5,
+   "aliases": [
+    "Korean hat",
+    "Gat hat"
+   ]
+  },
+  {
+   "answer": "Great helm",
+   "tier": 5,
+   "aliases": [
+    "Pot helm",
+    "Barrel helm",
+    "Crusader helmet",
+    "Heaume"
+   ]
+  },
+  {
+   "answer": "Bascinet",
+   "tier": 5,
+   "aliases": [
+    "Basinet"
+   ]
+  },
+  {
+   "answer": "Sallet",
+   "tier": 5
+  },
+  {
+   "answer": "Armet",
+   "tier": 5
+  },
+  {
+   "answer": "Close helmet",
+   "tier": 5
+  },
+  {
+   "answer": "Kettle hat",
+   "tier": 5,
+   "aliases": [
+    "Chapel de fer"
+   ]
+  },
+  {
+   "answer": "Burgonet",
+   "tier": 5
+  },
+  {
+   "answer": "Barbute",
+   "tier": 5
+  },
+  {
+   "answer": "Spangenhelm",
+   "tier": 5
+  },
+  {
+   "answer": "Nasal helmet",
+   "tier": 5,
+   "aliases": [
+    "Norman helmet"
+   ]
+  },
+  {
+   "answer": "Adrian helmet",
+   "tier": 5
+  },
+  {
+   "answer": "Tarleton helmet",
+   "tier": 5
+  },
+  {
+   "answer": "Czapka",
+   "tier": 5,
+   "aliases": [
+    "Lancer cap",
+    "Chapka"
+   ]
+  },
+  {
+   "answer": "Colback",
+   "tier": 5,
+   "aliases": [
+    "Kolpak",
+    "Calpac"
+   ]
+  },
+  {
+   "answer": "Kilmarnock bonnet",
+   "tier": 5
+  },
+  {
+   "answer": "Feather bonnet",
+   "tier": 5
+  },
+  {
+   "answer": "Cap comforter",
+   "tier": 5
+  },
+  {
+   "answer": "Spodik",
+   "tier": 5
+  },
+  {
+   "answer": "Kolpik",
+   "tier": 5
+  },
+  {
+   "answer": "Kamilavka",
+   "tier": 5,
+   "aliases": [
+    "Kamilavkion",
+    "Kalimavkion"
+   ]
+  },
+  {
+   "answer": "Klobuk",
+   "tier": 5
+  },
+  {
+   "answer": "Skufia",
+   "tier": 5,
+   "aliases": [
+    "Skoufos"
+   ]
+  },
+  {
+   "answer": "Cornette",
+   "tier": 5
+  },
+  {
+   "answer": "Patka",
+   "tier": 5
+  },
+  {
+   "answer": "Dhaka topi",
+   "tier": 5,
+   "aliases": [
+    "Nepali topi",
+    "Dhaka cap"
+   ]
+  },
+  {
+   "answer": "Khimar",
+   "tier": 5
+  },
+  {
+   "answer": "Tichel",
+   "tier": 5
+  },
+  {
+   "answer": "Tignon",
+   "tier": 5
+  },
+  {
+   "answer": "Tagelmust",
+   "tier": 5,
+   "aliases": [
+    "Tuareg turban"
+   ]
+  },
+  {
+   "answer": "Chechia",
+   "tier": 5,
+   "aliases": [
+    "Shashia"
+   ]
+  },
+  {
+   "answer": "Kalpak",
+   "tier": 5,
+   "aliases": [
+    "Ak kalpak"
+   ]
+  },
+  {
+   "answer": "Tubeteika",
+   "tier": 5,
+   "aliases": [
+    "Tyubeteika",
+    "Doppa",
+    "Duppi"
+   ]
+  },
+  {
+   "answer": "Bollenhut",
+   "tier": 5
+  },
+  {
+   "answer": "Barretina",
+   "tier": 5
+  },
+  {
+   "answer": "Sombrero vueltiao",
+   "tier": 5,
+   "aliases": [
+    "Vueltiao"
+   ]
+  },
+  {
+   "answer": "Chupalla",
+   "tier": 5
+  },
+  {
+   "answer": "Eboshi",
+   "tier": 5
+  },
+  {
+   "answer": "Kanmuri",
+   "tier": 5
+  },
+  {
+   "answer": "Jingasa",
+   "tier": 5
+  },
+  {
+   "answer": "Sugegasa",
+   "tier": 5,
+   "aliases": [
+    "Kasa"
+   ]
+  },
+  {
+   "answer": "Pilos",
+   "tier": 5
+  },
+  {
+   "answer": "Kausia",
+   "tier": 5
+  },
+  {
+   "answer": "Hedjet",
+   "tier": 5,
+   "aliases": [
+    "White Crown"
+   ]
+  },
+  {
+   "answer": "Deshret",
+   "tier": 5,
+   "aliases": [
+    "Red Crown"
+   ]
+  },
+  {
+   "answer": "Khepresh",
+   "tier": 5,
+   "aliases": [
+    "Blue Crown",
+    "War crown"
+   ]
+  },
+  {
+   "answer": "Atef",
+   "tier": 5,
+   "aliases": [
+    "Atef crown"
+   ]
+  },
+  {
+   "answer": "Chaperon",
+   "tier": 5
+  },
+  {
+   "answer": "Liripipe",
+   "tier": 5
+  },
+  {
+   "answer": "Escoffion",
+   "tier": 5
+  },
+  {
+   "answer": "Gable hood",
+   "tier": 5,
+   "aliases": [
+    "English hood"
+   ]
+  },
+  {
+   "answer": "French hood",
+   "tier": 5
+  },
+  {
+   "answer": "Caul",
+   "tier": 5
+  },
+  {
+   "answer": "Barbette",
+   "tier": 5
+  },
+  {
+   "answer": "Calash",
+   "tier": 5,
+   "aliases": [
+    "Calèche"
+   ]
+  },
+  {
+   "answer": "Bergère hat",
+   "tier": 5,
+   "aliases": [
+    "Bergere",
+    "Shepherdess hat",
+    "Milkmaid hat"
+   ]
+  },
+  {
+   "answer": "Monmouth cap",
+   "tier": 5
+  },
+  {
+   "answer": "Rastacap",
+   "tier": 5,
+   "aliases": [
+    "Rasta hat",
+    "Rastafarian hat"
+   ]
+  },
+  {
+   "answer": "Surf lifesaving cap",
+   "tier": 5,
+   "aliases": [
+    "Lifesaver cap",
+    "Lifesaver's cap",
+    "Surf cap",
+    "Red and yellow cap"
+   ]
+  },
+  {
+   "answer": "Cabbage tree hat",
+   "tier": 5
+  },
+  {
+   "answer": "Merry Widow hat",
+   "tier": 5
+  },
+  {
+   "answer": "Camauro",
+   "tier": 5,
+   "aliases": [
+    "Camauro hat"
+   ]
+  },
+  {
+   "answer": "Gibus",
+   "tier": 5,
+   "aliases": [
+    "Opera hat",
+    "Chapeau claque",
+    "Collapsible top hat",
+    "Gibus hat",
+    "Chapeau claque hat"
+   ]
+  },
+  {
+   "answer": "Cowboy boots",
+   "tier": 4,
+   "aliases": [
+    "Western boots",
+    "Cowgirl boots"
+   ]
+  },
+  {
+   "answer": "Mules",
+   "tier": 4,
+   "aliases": [
+    "Mule shoes",
+    "Mule slippers"
+   ]
+  },
+  {
+   "answer": "Oxfords",
+   "tier": 4,
+   "aliases": [
+    "Oxford shoes",
+    "Balmorals"
+   ]
+  },
+  {
+   "answer": "Court shoes",
+   "tier": 4,
+   "aliases": [
+    "Courts",
+    "Court"
+   ]
+  },
+  {
+   "answer": "Wedges",
+   "tier": 4,
+   "aliases": [
+    "Wedge heels",
+    "Wedge shoes"
+   ]
+  },
+  {
+   "answer": "Platform shoes",
+   "tier": 4,
+   "aliases": [
+    "Platforms",
+    "Platform heels",
+    "Platform soles"
+   ]
+  },
+  {
+   "answer": "Slingbacks",
+   "tier": 4,
+   "aliases": [
+    "Slingback shoes"
+   ]
+  },
+  {
+   "answer": "Mary Janes",
+   "tier": 4,
+   "aliases": [
+    "Mary Jane shoes",
+    "Bar shoes"
+   ]
+  },
+  {
+   "answer": "Kitten heels",
+   "tier": 4
+  },
+  {
+   "answer": "Ankle boots",
+   "tier": 4,
+   "aliases": [
+    "Booties",
+    "Ankle booties"
+   ]
+  },
+  {
+   "answer": "Chelsea boots",
+   "tier": 4,
+   "aliases": [
+    "Chelseas",
+    "Chelsea",
+    "Elastic-sided boots",
+    "Elastic sides",
+    "Dealer boots"
+   ]
+  },
+  {
+   "answer": "Knee-high boots",
+   "tier": 4,
+   "aliases": [
+    "Knee boots",
+    "Knee highs",
+    "Long boots",
+    "Tall boots"
+   ]
+  },
+  {
+   "answer": "Combat boots",
+   "tier": 4,
+   "aliases": [
+    "Army boots",
+    "Military boots",
+    "Jump boots",
+    "Assault boots",
+    "Tactical boots"
+   ]
+  },
+  {
+   "answer": "Hiking boots",
+   "tier": 4,
+   "aliases": [
+    "Walking boots",
+    "Hikers",
+    "Trekking boots",
+    "Hill boots",
+    "Hiking shoes",
+    "Hike shoes"
+   ]
+  },
+  {
+   "answer": "Riding boots",
+   "tier": 4,
+   "aliases": [
+    "Equestrian boots",
+    "Top boots",
+    "Field boots"
+   ]
+  },
+  {
+   "answer": "Snow boots",
+   "tier": 4,
+   "aliases": [
+    "Winter boots"
+   ]
+  },
+  {
+   "answer": "Football boots",
+   "tier": 4,
+   "aliases": [
+    "Soccer cleats",
+    "Cleats",
+    "Soccer boots",
+    "Footy boots",
+    "Studs",
+    "Football cleats",
+    "Baseball cleats"
+   ]
+  },
+  {
+   "answer": "Running shoes",
+   "tier": 4,
+   "aliases": [
+    "Running trainers",
+    "Running spikes"
+   ]
+  },
+  {
+   "answer": "Ballet shoes",
+   "tier": 4,
+   "aliases": [
+    "Ballet slippers"
+   ]
+  },
+  {
+   "answer": "Tap shoes",
+   "tier": 4,
+   "aliases": [
+    "Tap dancing shoes"
+   ]
+  },
+  {
+   "answer": "Boat shoes",
+   "tier": 4,
+   "aliases": [
+    "Top-Siders",
+    "Boaters"
+   ]
+  },
+  {
+   "answer": "Gladiator sandals",
+   "tier": 4,
+   "aliases": [
+    "Gladiators",
+    "Roman sandals"
+   ]
+  },
+  {
+   "answer": "Deck shoes",
+   "tier": 4,
+   "aliases": [
+    "Deck shoe"
+   ]
+  },
+  {
+   "answer": "Espadrilles",
+   "tier": 4,
+   "aliases": [
+    "Espadrille",
+    "Alpargatas",
+    "Espadrille shoes"
+   ]
+  },
+  {
+   "answer": "Galoshes",
+   "tier": 4,
+   "aliases": [
+    "Overshoes",
+    "Rubbers",
+    "Golashes",
+    "Galosh"
+   ]
+  },
+  {
+   "answer": "Waders",
+   "tier": 4,
+   "aliases": [
+    "Chest waders",
+    "Thigh waders",
+    "Hip waders",
+    "Wading boots",
+    "Fishing boots"
+   ]
+  },
+  {
+   "answer": "Derby shoes",
+   "tier": 4,
+   "aliases": [
+    "Derbies",
+    "Gibsons",
+    "Bluchers",
+    "Blucher"
+   ]
+  },
+  {
+   "answer": "Monk shoes",
+   "tier": 4,
+   "aliases": [
+    "Monk straps",
+    "Monk-strap shoes",
+    "Double monks",
+    "Monk strap"
+   ]
+  },
+  {
+   "answer": "Saddle shoes",
+   "tier": 4,
+   "aliases": [
+    "Saddle oxfords"
+   ]
+  },
+  {
+   "answer": "Penny loafers",
+   "tier": 4,
+   "aliases": [
+    "Penny loafer"
+   ]
+  },
+  {
+   "answer": "Dress shoes",
+   "tier": 4,
+   "aliases": [
+    "Formal shoes",
+    "Smart shoes",
+    "Office shoes"
+   ]
+  },
+  {
+   "answer": "Block heels",
+   "tier": 4,
+   "aliases": [
+    "Chunky heels",
+    "Stacked heels"
+   ]
+  },
+  {
+   "answer": "Peep-toes",
+   "tier": 4,
+   "aliases": [
+    "Peep-toe shoes",
+    "Open-toe shoes",
+    "Open-toed shoes"
+   ]
+  },
+  {
+   "answer": "Brothel creepers",
+   "tier": 4,
+   "aliases": [
+    "Creepers",
+    "Beetle crushers"
+   ]
+  },
+  {
+   "answer": "Winklepickers",
+   "tier": 4,
+   "aliases": [
+    "Winklepicker boots",
+    "Winklepicker shoes"
+   ]
+  },
+  {
+   "answer": "Jelly shoes",
+   "tier": 4,
+   "aliases": [
+    "Jellies",
+    "Jelly sandals"
+   ]
+  },
+  {
+   "answer": "Slip-ons",
+   "tier": 4,
+   "aliases": [
+    "Slip-on shoes"
+   ]
+  },
+  {
+   "answer": "High-tops",
+   "tier": 4,
+   "aliases": [
+    "Hi-tops",
+    "High top trainers",
+    "High-top sneakers",
+    "High-top shoes"
+   ]
+  },
+  {
+   "answer": "Tennis shoes",
+   "tier": 4,
+   "aliases": [
+    "Tennis trainers",
+    "Tennies"
+   ]
+  },
+  {
+   "answer": "Basketball shoes",
+   "tier": 4,
+   "aliases": [
+    "Basketball trainers",
+    "Basketball sneakers"
+   ]
+  },
+  {
+   "answer": "Spikes",
+   "tier": 4,
+   "aliases": [
+    "Track spikes",
+    "Sprint spikes",
+    "Spike shoes",
+    "Spiked shoes"
+   ]
+  },
+  {
+   "answer": "Golf shoes",
+   "tier": 4
+  },
+  {
+   "answer": "Bowling shoes",
+   "tier": 4
+  },
+  {
+   "answer": "Climbing shoes",
+   "tier": 4,
+   "aliases": [
+    "Rock shoes",
+    "Rock-climbing shoes"
+   ]
+  },
+  {
+   "answer": "Pointe shoes",
+   "tier": 4,
+   "aliases": [
+    "Pointes",
+    "Toe shoes",
+    "Pointe slippers"
+   ]
+  },
+  {
+   "answer": "Ski boots",
+   "tier": 4
+  },
+  {
+   "answer": "Water shoes",
+   "tier": 4,
+   "aliases": [
+    "Aqua shoes",
+    "Beach shoes",
+    "Reef shoes",
+    "Swim shoes",
+    "Surf shoes",
+    "Reef walkers"
+   ]
+  },
+  {
+   "answer": "Desert boots",
+   "tier": 4
+  },
+  {
+   "answer": "Chukka boots",
+   "tier": 4,
+   "aliases": [
+    "Chukkas",
+    "Chukka"
+   ]
+  },
+  {
+   "answer": "Jackboots",
+   "tier": 4,
+   "aliases": [
+    "Jackboot"
+   ]
+  },
+  {
+   "answer": "Motorcycle boots",
+   "tier": 4,
+   "aliases": [
+    "Biker boots",
+    "Bike boots",
+    "Motorbike boots"
+   ]
+  },
+  {
+   "answer": "Thigh-high boots",
+   "tier": 4,
+   "aliases": [
+    "Over-the-knee boots",
+    "Thigh boots",
+    "Thigh highs",
+    "Kinky boots"
+   ]
+  },
+  {
+   "answer": "Go-go boots",
+   "tier": 4
+  },
+  {
+   "answer": "Moon boots",
+   "tier": 4,
+   "aliases": [
+    "Moon boot",
+    "Apres-ski boots"
+   ]
+  },
+  {
+   "answer": "Walking shoes",
+   "tier": 4
+  },
+  {
+   "answer": "Wingtips",
+   "tier": 4,
+   "aliases": [
+    "Wingtip shoes"
+   ]
+  },
+  {
+   "answer": "Steel toe caps",
+   "tier": 4,
+   "aliases": [
+    "Steel-toe shoes",
+    "Safety shoes"
+   ]
+  },
+  {
+   "answer": "Tassel loafers",
+   "tier": 5
+  },
+  {
+   "answer": "Driving shoes",
+   "tier": 5,
+   "aliases": [
+    "Driving moccasins",
+    "Drivers"
+   ]
+  },
+  {
+   "answer": "Spectator shoes",
+   "tier": 5,
+   "aliases": [
+    "Co-respondent shoes",
+    "Co-respondents",
+    "Correspondent shoes",
+    "Two-tone shoes",
+    "Spectators",
+    "Two-tones"
+   ]
+  },
+  {
+   "answer": "Patent shoes",
+   "tier": 5,
+   "aliases": [
+    "Patent leather shoes",
+    "Patents"
+   ]
+  },
+  {
+   "answer": "Cuban heels",
+   "tier": 5,
+   "aliases": [
+    "Cuban-heeled boots"
+   ]
+  },
+  {
+   "answer": "T-bar shoes",
+   "tier": 5,
+   "aliases": [
+    "T-bars",
+    "T-straps"
+   ]
+  },
+  {
+   "answer": "Jazz shoes",
+   "tier": 5
+  },
+  {
+   "answer": "Rugby boots",
+   "tier": 5
+  },
+  {
+   "answer": "Cycling shoes",
+   "tier": 5,
+   "aliases": [
+    "Clipless shoes",
+    "Cycle shoes",
+    "Spin shoes",
+    "Bike shoes"
+   ]
+  },
+  {
+   "answer": "Skate shoes",
+   "tier": 5,
+   "aliases": [
+    "Skateboarding shoes"
+   ]
+  },
+  {
+   "answer": "Trail shoes",
+   "tier": 5,
+   "aliases": [
+    "Trail runners",
+    "Trail running shoes",
+    "Fell shoes"
+   ]
+  },
+  {
+   "answer": "Mountaineering boots",
+   "tier": 5,
+   "aliases": [
+    "Climbing boots",
+    "Alpine boots",
+    "Plastic boots"
+   ]
+  },
+  {
+   "answer": "Snowboard boots",
+   "tier": 5
+  },
+  {
+   "answer": "Ice skates",
+   "tier": 5,
+   "aliases": [
+    "Skates",
+    "Figure skates",
+    "Hockey skates",
+    "Skating boots"
+   ]
+  },
+  {
+   "answer": "Roller skates",
+   "tier": 5,
+   "aliases": [
+    "Quad skates"
+   ]
+  },
+  {
+   "answer": "Inline skates",
+   "tier": 5,
+   "aliases": [
+    "Rollerblades"
+   ]
+  },
+  {
+   "answer": "Snowshoes",
+   "tier": 5
+  },
+  {
+   "answer": "Beatle boots",
+   "tier": 5
+  },
+  {
+   "answer": "Jodhpur boots",
+   "tier": 5,
+   "aliases": [
+    "Jodhpurs boots"
+   ]
+  },
+  {
+   "answer": "Hobnail boots",
+   "tier": 5,
+   "aliases": [
+    "Hobnailed boots",
+    "Hobnails"
+   ]
+  },
+  {
+   "answer": "Engineer boots",
+   "tier": 5
+  },
+  {
+   "answer": "Platform boots",
+   "tier": 5
+  },
+  {
+   "answer": "Duck boots",
+   "tier": 5,
+   "aliases": [
+    "Bean boots"
+   ]
+  },
+  {
+   "answer": "Bootees",
+   "tier": 5,
+   "aliases": [
+    "Baby booties",
+    "Bootie",
+    "Bootee"
+   ]
+  },
+  {
+   "answer": "Clown shoes",
+   "tier": 5
+  },
+  {
+   "answer": "Babouches",
+   "tier": 5,
+   "aliases": [
+    "Moroccan slippers",
+    "Balgha",
+    "Babouche"
+   ]
+  },
+  {
+   "answer": "Bunny slippers",
+   "tier": 5,
+   "aliases": [
+    "Animal slippers"
+   ]
+  },
+  {
+   "answer": "Mojari",
+   "tier": 5,
+   "aliases": [
+    "Mojaris",
+    "Khussa",
+    "Nagra shoes",
+    "Nagra"
+   ]
+  },
+  {
+   "answer": "Kolhapuri chappals",
+   "tier": 5,
+   "aliases": [
+    "Kolhapuris",
+    "Kolhapuri",
+    "Kolhapuri sandals"
+   ]
+  },
+  {
+   "answer": "Huaraches",
+   "tier": 5,
+   "aliases": [
+    "Huarache sandals",
+    "Huaraches sandals",
+    "Huarache shoes"
+   ]
+  },
+  {
+   "answer": "Jesus sandals",
+   "tier": 5,
+   "aliases": [
+    "Jesus boots",
+    "Jesus creepers"
+   ]
+  },
+  {
+   "answer": "Strappy sandals",
+   "tier": 5
+  },
+  {
+   "answer": "Fisherman sandals",
+   "tier": 5,
+   "aliases": [
+    "Fishermans",
+    "Fisherman's sandals"
+   ]
+  },
+  {
+   "answer": "Toe-post sandals",
+   "tier": 5,
+   "aliases": [
+    "Toe-posts",
+    "Toe-loop sandals"
+   ]
+  },
+  {
+   "answer": "Sport sandals",
+   "tier": 5,
+   "aliases": [
+    "Hiking sandals",
+    "Walking sandals",
+    "Trekking sandals",
+    "Floaters"
+   ]
+  },
+  {
+   "answer": "Light-up shoes",
+   "tier": 5,
+   "aliases": [
+    "Light-up trainers",
+    "Light-up sneakers",
+    "Flashing trainers"
+   ]
+  },
+  {
+   "answer": "Orthopaedic shoes",
+   "tier": 5,
+   "aliases": [
+    "Orthopedic shoes",
+    "Surgical shoes",
+    "Surgical boots"
+   ]
+  },
+  {
+   "answer": "Barefoot shoes",
+   "tier": 5,
+   "aliases": [
+    "Minimalist shoes",
+    "Five-finger shoes"
+   ]
+  },
+  {
+   "answer": "Ghillies",
+   "tier": 5,
+   "aliases": [
+    "Ghillie brogues",
+    "Gillies",
+    "Ghillie shoes"
+   ]
+  },
+  {
+   "answer": "Clodhoppers",
+   "tier": 5,
+   "aliases": [
+    "Clodhopper"
+   ]
+  },
+  {
+   "answer": "Wedge sandals",
+   "tier": 5
+  },
+  {
+   "answer": "Lace-ups",
+   "tier": 5,
+   "aliases": [
+    "Lace-up shoes",
+    "Lace-up boots"
+   ]
+  },
+  {
+   "answer": "Veldskoen",
+   "tier": 5,
+   "aliases": [
+    "Vellies",
+    "Velskoen",
+    "Veldskoene"
+   ]
+  },
+  {
+   "answer": "Turf shoes",
+   "tier": 5,
+   "aliases": [
+    "Astro trainers",
+    "Astros",
+    "Astroturf trainers"
+   ]
+  },
+  {
+   "answer": "Ballroom shoes",
+   "tier": 5,
+   "aliases": [
+    "Dance shoes",
+    "Dancing shoes",
+    "Latin shoes"
+   ]
+  },
+  {
+   "answer": "Cricket shoes",
+   "tier": 5,
+   "aliases": [
+    "Cricket boots",
+    "Cricket spikes"
+   ]
+  },
+  {
+   "answer": "Slipper socks",
+   "tier": 5
+  },
+  {
+   "answer": "Peshawari chappals",
+   "tier": 5,
+   "aliases": [
+    "Peshawari sandals",
+    "Charsadda chappals"
+   ]
+  },
+  {
+   "answer": "White bucks",
+   "tier": 5,
+   "aliases": [
+    "Bucks",
+    "Buckskin shoes"
+   ]
+  },
+  {
+   "answer": "Velcro shoes",
+   "tier": 5,
+   "aliases": [
+    "Velcro trainers"
+   ]
+  },
+  {
+   "answer": "Slouch boots",
+   "tier": 5
+  },
+  {
+   "answer": "Horsebit loafers",
+   "tier": 5,
+   "aliases": [
+    "Bit loafers"
+   ]
+  },
+  {
+   "answer": "Wholecut shoes",
+   "tier": 5,
+   "aliases": [
+    "Wholecut",
+    "Wholecuts"
+   ]
+  },
+  {
+   "answer": "Opera pumps",
+   "tier": 5,
+   "aliases": [
+    "Opera slippers"
+   ]
+  },
+  {
+   "answer": "D'Orsay pumps",
+   "tier": 5,
+   "aliases": [
+    "D'Orsay shoes"
+   ]
+  },
+  {
+   "answer": "Louis heels",
+   "tier": 5,
+   "aliases": [
+    "Louis heel shoes",
+    "French heels"
+   ]
+  },
+  {
+   "answer": "Character shoes",
+   "tier": 5
+  },
+  {
+   "answer": "Boxing boots",
+   "tier": 5,
+   "aliases": [
+    "Boxing shoes"
+   ]
+  },
+  {
+   "answer": "Wrestling shoes",
+   "tier": 5,
+   "aliases": [
+    "Wrestling boots"
+   ]
+  },
+  {
+   "answer": "Approach shoes",
+   "tier": 5
+  },
+  {
+   "answer": "Ammunition boots",
+   "tier": 5,
+   "aliases": [
+    "Ammo boots",
+    "Ammunition shoes"
+   ]
+  },
+  {
+   "answer": "Harness boots",
+   "tier": 5
+  },
+  {
+   "answer": "Ropers",
+   "tier": 5,
+   "aliases": [
+    "Roper boots"
+   ]
+  },
+  {
+   "answer": "Hessian boots",
+   "tier": 5,
+   "aliases": [
+    "Hessians"
+   ]
+  },
+  {
+   "answer": "Buskins",
+   "tier": 5,
+   "aliases": [
+    "Cothurnus",
+    "Cothurni",
+    "Buskin"
+   ]
+  },
+  {
+   "answer": "Pattens",
+   "tier": 5,
+   "aliases": [
+    "Patten"
+   ]
+  },
+  {
+   "answer": "Lotus shoes",
+   "tier": 5,
+   "aliases": [
+    "Bound-foot shoes"
+   ]
+  },
+  {
+   "answer": "Waraji",
+   "tier": 5,
+   "aliases": [
+    "Straw sandals"
+   ]
+  },
+  {
+   "answer": "Okobo",
+   "tier": 5,
+   "aliases": [
+    "Pokkuri"
+   ]
+  },
+  {
+   "answer": "Valenki",
+   "tier": 5,
+   "aliases": [
+    "Felt boots",
+    "Valenky"
+   ]
+  },
+  {
+   "answer": "Opanci",
+   "tier": 5,
+   "aliases": [
+    "Opanak",
+    "Opanke"
+   ]
+  },
+  {
+   "answer": "Brogans",
+   "tier": 5,
+   "aliases": [
+    "Brogan"
+   ]
+  },
+  {
+   "answer": "Pampooties",
+   "tier": 5,
+   "aliases": [
+    "Pampootie"
+   ]
+  },
+  {
+   "answer": "Sea boots",
+   "tier": 5,
+   "aliases": [
+    "Fisherman's boots",
+    "Deck boots"
+   ]
+  },
+  {
+   "answer": "Wetsuit boots",
+   "tier": 5,
+   "aliases": [
+    "Dive boots",
+    "Neoprene boots",
+    "Surf boots",
+    "Wetsuit booties"
+   ]
+  },
+  {
+   "answer": "Diving boots",
+   "tier": 5,
+   "aliases": [
+    "Diver's boots",
+    "Lead boots"
+   ]
+  },
+  {
+   "answer": "Pantofles",
+   "tier": 5,
+   "aliases": [
+    "Pantoufles",
+    "Pantofle"
+   ]
+  },
+  {
+   "answer": "Albert slippers",
+   "tier": 5,
+   "aliases": [
+    "Velvet slippers",
+    "Smoking slippers"
+   ]
+  },
+  {
+   "answer": "Scuffs",
+   "tier": 5
+  },
+  {
+   "answer": "Roller shoes",
+   "tier": 5,
+   "aliases": [
+    "Wheelie shoes",
+    "Wheeled shoes",
+    "Skate trainers"
+   ]
+  },
+  {
+   "answer": "Footbed sandals",
+   "tier": 5
+  },
+  {
+   "answer": "Bast shoes",
+   "tier": 5,
+   "aliases": [
+    "Lapti",
+    "Bark shoes",
+    "Birch bark shoes"
+   ]
+  },
+  {
+   "answer": "Button boots",
+   "tier": 5,
+   "aliases": [
+    "Button-up boots"
+   ]
+  },
+  {
+   "answer": "Riding pumps",
+   "tier": 5
+  },
+  {
+   "answer": "Sabaton",
+   "tier": 5,
+   "aliases": [
+    "Sabatons",
+    "Solleret",
+    "Sollerets"
+   ]
+  },
+  {
+   "answer": "Jutti",
+   "tier": 5,
+   "aliases": [
+    "Juttis",
+    "Punjabi jutti"
+   ]
+  },
+  {
+   "answer": "Hunting boots",
+   "tier": 5
+  },
+  {
+   "answer": "Paddock boots",
+   "tier": 5
+  },
+  {
+   "answer": "Turnshoes",
+   "tier": 5
+  },
+  {
+   "answer": "Weightlifting shoes",
+   "tier": 5,
+   "aliases": [
+    "Lifting shoes"
+   ]
+  },
+  {
+   "answer": "Monkey boots",
+   "tier": 5
+  },
+  {
+   "answer": "Pixie boots",
+   "tier": 5
+  },
+  {
+   "answer": "Cavalier boots",
+   "tier": 5,
+   "aliases": [
+    "Bucket-top boots",
+    "Bucket boots"
+   ]
+  },
+  {
+   "answer": "Kung fu shoes",
+   "tier": 5,
+   "aliases": [
+    "Kung fu slippers"
+   ]
+  },
+  {
+   "answer": "Uwabaki",
+   "tier": 5
+  },
+  {
+   "answer": "Tsarouhi",
+   "tier": 5,
+   "aliases": [
+    "Tsarouchi"
+   ]
+  },
+  {
+   "answer": "Soccus",
+   "tier": 5
+  },
+  {
+   "answer": "Calcei",
+   "tier": 5,
+   "aliases": [
+    "Calceus"
+   ]
+  },
+  {
+   "answer": "Caligae",
+   "tier": 5,
+   "aliases": [
+    "Caliga",
+    "Caligula boots"
+   ]
+  },
+  {
+   "answer": "Paduka",
+   "tier": 5,
+   "aliases": [
+    "Padukas",
+    "Paadukas",
+    "Toe-knob sandals",
+    "Khadau",
+    "Khadaun"
+   ]
+  },
+  {
+   "answer": "Poulaines",
+   "tier": 5,
+   "aliases": [
+    "Poulaine",
+    "Crakows",
+    "Crakow",
+    "Cracowes",
+    "Krakows",
+    "Pike shoes"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Clothes",
+   "aliases": [
+    "Clothing",
+    "Clothe",
+    "Garment",
+    "Outfit",
+    "Fashion",
+    "Wardrobe",
+    "Apparel",
+    "Attire",
+    "Gear",
+    "Threads"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Necklace",
+   "aliases": [
+    "Ring",
+    "Earrings",
+    "Bracelet",
+    "Watch",
+    "Jewellery",
+    "Handbag",
+    "Bag",
+    "Backpack",
+    "Purse",
+    "Wallet",
+    "Umbrella",
+    "Sunglasses",
+    "Glasses",
+    "Sunnies",
+    "Brooch",
+    "Cufflinks",
+    "Lanyard",
+    "Piercing"
+   ],
+   "reason": "Worn or carried, but an accessory, not clothing."
+  },
+  {
+   "answer": "Cotton",
+   "aliases": [
+    "Wool",
+    "Silk",
+    "Leather",
+    "Polyester",
+    "Linen",
+    "Nylon",
+    "Lycra",
+    "Velvet",
+    "Zip",
+    "Zipper",
+    "Button",
+    "Buttons",
+    "Pocket",
+    "Sleeve",
+    "Hem",
+    "Hanger",
+    "Washing machine"
+   ],
+   "reason": "What clothes are made of, or part of one. The deep wants the whole garment."
+  },
+  {
+   "answer": "Nike",
+   "aliases": [
+    "Adidas",
+    "Gucci",
+    "Zara",
+    "Kmart",
+    "Uniqlo",
+    "Cotton On",
+    "Country Road",
+    "Levi's",
+    "Lululemon",
+    "Prada"
+   ],
+   "reason": "A brand or a shop, not an item of clothing."
+  }
+ ],
+ "decoys": [
+  "Shift",
+  "Dross",
+  "Cot",
+  "Boat",
+  "Has",
+  "Pans"
+ ],
+ "section": "Brands"
+}

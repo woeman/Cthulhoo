@@ -1,0 +1,848 @@
+{
+ "id": "chemistry-blue-things",
+ "text": "Name something that is usually blue.",
+ "category": "nature",
+ "flavor": "Every shade of it, until it is not blue any more. Then comes the dark.",
+ "rules": "Anything that is blue, or mostly blue, as people usually picture it.",
+ "answers": [
+  {
+   "answer": "Sky",
+   "aliases": [
+    "Blue sky",
+    "Skies",
+    "Skye"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sea",
+   "aliases": [
+    "Ocean",
+    "Oceans",
+    "Seas",
+    "Oshun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Pool",
+    "Swimming pool",
+    "Pool water"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blueberry",
+   "aliases": [
+    "Blueberries",
+    "Blueberrys",
+    "Bluberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jeans",
+   "aliases": [
+    "Denim",
+    "Blue jeans",
+    "Jean",
+    "Jeens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Blue whale",
+    "Whales"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Smurf",
+   "aliases": [
+    "Smurfs",
+    "Smurfette",
+    "Papa Smurf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cookie Monster",
+   "aliases": [
+    "Cooky Monster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bluey",
+   "aliases": [
+    "Bluey Heeler",
+    "Bandit",
+    "Bluey dog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Police",
+   "aliases": [
+    "Police car",
+    "Police uniform",
+    "Cop car",
+    "Police lights"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dory",
+   "aliases": [
+    "Doree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sonic",
+   "aliases": [
+    "Sonic the Hedgehog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stitch",
+   "tier": 2
+  },
+  {
+   "answer": "Genie",
+   "tier": 2
+  },
+  {
+   "answer": "Elsa",
+   "tier": 2,
+   "aliases": [
+    "Elsa's dress",
+    "Frozen"
+   ]
+  },
+  {
+   "answer": "Cinderella's dress",
+   "tier": 2
+  },
+  {
+   "answer": "Eeyore",
+   "tier": 2
+  },
+  {
+   "answer": "Grover",
+   "tier": 2
+  },
+  {
+   "answer": "Thomas the Tank Engine",
+   "tier": 2,
+   "aliases": [
+    "Thomas"
+   ]
+  },
+  {
+   "answer": "Megamind",
+   "tier": 2
+  },
+  {
+   "answer": "Na'vi",
+   "tier": 2,
+   "aliases": [
+    "Avatar"
+   ]
+  },
+  {
+   "answer": "Blue tongue lizard",
+   "aliases": [
+    "Bluetongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluebird",
+   "tier": 2
+  },
+  {
+   "answer": "Blue jay",
+   "tier": 2
+  },
+  {
+   "answer": "Blue wren",
+   "tier": 2,
+   "aliases": [
+    "Superb fairy-wren",
+    "Fairy wren"
+   ]
+  },
+  {
+   "answer": "Kingfisher",
+   "tier": 2
+  },
+  {
+   "answer": "Peacock",
+   "tier": 2,
+   "aliases": [
+    "Peacocks",
+    "Peafowl"
+   ]
+  },
+  {
+   "answer": "Blue-ringed octopus",
+   "tier": 2
+  },
+  {
+   "answer": "Bluebottle",
+   "tier": 2,
+   "aliases": [
+    "Blue bottle jellyfish"
+   ]
+  },
+  {
+   "answer": "Blue tang",
+   "tier": 2
+  },
+  {
+   "answer": "Blue groper",
+   "tier": 2
+  },
+  {
+   "answer": "Blue crab",
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "tier": 2,
+   "aliases": [
+    "Blue butterfly"
+   ]
+  },
+  {
+   "answer": "Ulysses butterfly",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Morpho",
+   "tier": 2,
+   "aliases": [
+    "Morpho butterfly"
+   ]
+  },
+  {
+   "answer": "Dragonfly",
+   "tier": 2
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Iceberg",
+    "Glacier",
+    "Icicles",
+    "Ice cubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Planet Earth",
+    "Globe",
+    "The world"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neptune",
+   "tier": 2
+  },
+  {
+   "answer": "Uranus",
+   "tier": 2
+  },
+  {
+   "answer": "Rain",
+   "aliases": [
+    "Raindrops",
+    "Puddles",
+    "Puddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lake",
+   "aliases": [
+    "River",
+    "Lakes",
+    "Rivers",
+    "Waterfall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Bluebells",
+    "Bluebell",
+    "Cornflower",
+    "Forget-me-not",
+    "Forget me nots",
+    "Hydrangea",
+    "Hydrangeas",
+    "Iris",
+    "Lavender",
+    "Violet",
+    "Violets",
+    "Jacaranda",
+    "Agapanthus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sapphire",
+   "aliases": [
+    "Sapphires",
+    "Aquamarine",
+    "Turquoise",
+    "Lapis lazuli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue cheese",
+   "aliases": [
+    "Blue vein cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue ice cream",
+   "aliases": [
+    "Bubblegum ice cream",
+    "Blue heaven",
+    "Blue Heaven ice cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slushie",
+   "aliases": [
+    "Slushy",
+    "Slurpee",
+    "Blue slushie",
+    "Blue raspberry",
+    "Blue lolly",
+    "Blue Powerade",
+    "Powerade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy",
+    "Blue fairy floss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ink",
+   "tier": 2,
+   "aliases": [
+    "Blue pen",
+    "Biro"
+   ]
+  },
+  {
+   "answer": "Blue crayon",
+   "tier": 2
+  },
+  {
+   "answer": "Blue texta",
+   "tier": 2
+  },
+  {
+   "answer": "Blue paint",
+   "tier": 2
+  },
+  {
+   "answer": "Mailbox",
+   "tier": 2,
+   "aliases": [
+    "US mailbox"
+   ]
+  },
+  {
+   "answer": "Recycling bin",
+   "tier": 2,
+   "aliases": [
+    "Yellow-lid bin"
+   ]
+  },
+  {
+   "answer": "Blue bin",
+   "tier": 2
+  },
+  {
+   "answer": "School uniform",
+   "aliases": [
+    "Uniform",
+    "Blue uniform",
+    "School shirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nurse's uniform",
+   "aliases": [
+    "Scrubs",
+    "Doctor's scrubs",
+    "Surgical mask",
+    "Face mask",
+    "Gloves",
+    "Blue gloves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Veins",
+   "aliases": [
+    "Vein",
+    "Blue veins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyes",
+   "aliases": [
+    "Blue eyes",
+    "Eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bruise",
+   "aliases": [
+    "Bruises",
+    "Black and blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lips when cold",
+   "aliases": [
+    "Cold lips",
+    "Blue lips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sad",
+   "aliases": [
+    "Feeling blue",
+    "Blues",
+    "Blue mood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Mountains",
+   "aliases": [
+    "Mountains in the distance",
+    "Blue hills"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Facebook",
+   "aliases": [
+    "Twitter",
+    "Twitter bird",
+    "Facebook logo",
+    "Samsung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue flag",
+   "tier": 2,
+   "aliases": [
+    "Australian flag",
+    "Aussie flag"
+   ]
+  },
+  {
+   "answer": "Greek flag",
+   "tier": 2
+  },
+  {
+   "answer": "Scottish flag",
+   "tier": 2,
+   "aliases": [
+    "Saltire"
+   ]
+  },
+  {
+   "answer": "European flag",
+   "tier": 2,
+   "aliases": [
+    "EU flag"
+   ]
+  },
+  {
+   "answer": "Argentinian flag",
+   "tier": 2
+  },
+  {
+   "answer": "NSW Blues",
+   "tier": 2,
+   "aliases": [
+    "State of Origin blue"
+   ]
+  },
+  {
+   "answer": "Chelsea",
+   "tier": 2
+  },
+  {
+   "answer": "Man City",
+   "tier": 2,
+   "aliases": [
+    "Manchester City"
+   ]
+  },
+  {
+   "answer": "Carlton",
+   "tier": 2,
+   "aliases": [
+    "Carlton Blues"
+   ]
+  },
+  {
+   "answer": "Canterbury Bulldogs",
+   "tier": 2
+  },
+  {
+   "answer": "Ribbon",
+   "aliases": [
+    "Blue ribbon",
+    "First prize",
+    "First prize ribbon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Blue car",
+    "Bike",
+    "Bicycle",
+    "Scooter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon",
+   "aliases": [
+    "Balloons",
+    "Blue balloon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lego",
+   "aliases": [
+    "Blue Lego",
+    "Blue blocks",
+    "Blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Gas flame",
+    "Blue flame",
+    "Bunsen burner flame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sky blue",
+   "aliases": [
+    "Royal blue",
+    "Navy",
+    "Navy blue",
+    "Baby blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue heeler",
+   "aliases": [
+    "Cattle dog",
+    "Australian cattle dog",
+    "Blue cattle dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bluebottle fly",
+   "aliases": [
+    "Blowfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue gum",
+   "aliases": [
+    "Gum leaves",
+    "Eucalyptus",
+    "Blue gum tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Planet",
+   "tier": 2
+  },
+  {
+   "answer": "TARDIS",
+   "aliases": [
+    "Police box",
+    "Doctor Who's TARDIS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Dolphins",
+    "Shark",
+    "Sharks",
+    "Blue shark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming goggles",
+   "aliases": [
+    "Goggles",
+    "Swim cap",
+    "Kickboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue moon",
+   "tier": 3
+  },
+  {
+   "answer": "Blue giant",
+   "tier": 3,
+   "aliases": [
+    "Rigel"
+   ]
+  },
+  {
+   "answer": "Blue star",
+   "tier": 3
+  },
+  {
+   "answer": "Sirius",
+   "tier": 3
+  },
+  {
+   "answer": "Blue poison dart frog",
+   "tier": 3,
+   "aliases": [
+    "Poison dart frog"
+   ]
+  },
+  {
+   "answer": "Blue-footed booby",
+   "tier": 3
+  },
+  {
+   "answer": "Blue crayfish",
+   "tier": 3,
+   "aliases": [
+    "Yabby",
+    "Marron"
+   ]
+  },
+  {
+   "answer": "Blue swimmer crab",
+   "tier": 3
+  },
+  {
+   "answer": "Bluefin tuna",
+   "tier": 3
+  },
+  {
+   "answer": "Blue marlin",
+   "tier": 3
+  },
+  {
+   "answer": "Blue cod",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-throated macaw",
+   "tier": 3,
+   "aliases": [
+    "Blue and gold macaw",
+    "Hyacinth macaw"
+   ]
+  },
+  {
+   "answer": "Blue whiting",
+   "tier": 3
+  },
+  {
+   "answer": "Blue mackerel",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-eye trevalla",
+   "tier": 3
+  },
+  {
+   "answer": "Indigo",
+   "tier": 3
+  },
+  {
+   "answer": "Woad",
+   "tier": 3
+  },
+  {
+   "answer": "Prussian blue",
+   "tier": 3
+  },
+  {
+   "answer": "Ultramarine",
+   "tier": 3
+  },
+  {
+   "answer": "Cobalt",
+   "tier": 3
+  },
+  {
+   "answer": "Copper sulfate",
+   "tier": 3,
+   "aliases": [
+    "Copper sulphate"
+   ]
+  },
+  {
+   "answer": "Azurite",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Danube",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Suede Shoes",
+   "tier": 3
+  },
+  {
+   "answer": "Rhapsody in Blue",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Lagoon",
+   "tier": 3
+  },
+  {
+   "answer": "Facebook Messenger",
+   "tier": 3
+  },
+  {
+   "answer": "IKEA bag",
+   "tier": 3
+  },
+  {
+   "answer": "Smurf village",
+   "tier": 3
+  },
+  {
+   "answer": "Blueprint",
+   "aliases": [
+    "Blueprints"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue screen",
+   "aliases": [
+    "Blue screen of death",
+    "Error screen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue cheese dressing",
+   "tier": 3
+  },
+  {
+   "answer": "Blue corn chips",
+   "tier": 3
+  },
+  {
+   "answer": "Butterfly pea",
+   "tier": 3,
+   "aliases": [
+    "Blue pea flower",
+    "Butterfly pea tea"
+   ]
+  },
+  {
+   "answer": "Blue Wiggle",
+   "tier": 3,
+   "aliases": [
+    "Anthony Wiggle",
+    "Anthony"
+   ]
+  },
+  {
+   "answer": "Huckleberry Hound",
+   "tier": 3
+  },
+  {
+   "answer": "Captain America",
+   "tier": 3
+  },
+  {
+   "answer": "Superman's suit",
+   "tier": 3
+  },
+  {
+   "answer": "Superman",
+   "tier": 3
+  },
+  {
+   "answer": "YInMn Blue",
+   "aliases": [
+    "YInMn"
+   ],
+   "tier": 6,
+   "lore": "A bright blue pigment found by accident at Oregon State University in 2009, the first new blue pigment in about 200 years."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Purple",
+   "aliases": [
+    "Green",
+    "Colour",
+    "Blue",
+    "Cyan"
+   ],
+   "reason": "Name a thing that is blue, not a colour."
+  }
+ ],
+ "section": "Starters"
+}

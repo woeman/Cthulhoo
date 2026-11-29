@@ -1,0 +1,932 @@
+{
+ "id": "history-pirate-things",
+ "text": "Name something to do with pirates.",
+ "category": "history",
+ "flavor": "Plenty of pirate ships lie down here, and their treasure too. The crews are not telling where.",
+ "rules": "Anything pirates had, wore, said or did, or a famous pirate from history or stories.",
+ "answers": [
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Ships",
+    "Pirate ship",
+    "Boat",
+    "Galleon",
+    "Sailing ship",
+    "Shipp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Treasure",
+   "aliases": [
+    "Treasure chest",
+    "Treasure chests",
+    "Chest",
+    "Gold",
+    "Gold coins",
+    "Booty",
+    "Loot",
+    "Plunder",
+    "Tresure",
+    "Treshure"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Treasure map",
+   "aliases": [
+    "Map",
+    "Maps",
+    "X marks the spot",
+    "X",
+    "Tresure map"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eye patch",
+   "aliases": [
+    "Patch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Parrots",
+    "Polly",
+    "Pirate parrot",
+    "Parot"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sword",
+   "aliases": [
+    "Swords",
+    "Cutlass",
+    "Cutlasses",
+    "Sabre",
+    "Saber",
+    "Rapier",
+    "Dagger",
+    "Knife"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pirate flag",
+   "aliases": [
+    "Jolly Roger",
+    "Skull and crossbones",
+    "Black flag",
+    "Flag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hook",
+   "aliases": [
+    "Hook hand",
+    "Captain Hook",
+    "Hooks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peg leg",
+   "aliases": [
+    "Wooden leg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Captain Jack Sparrow",
+   "aliases": [
+    "Jack Sparrow",
+    "Captain Sparrow",
+    "Pirates of the Caribbean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pirate hat",
+   "aliases": [
+    "Hat",
+    "Tricorn hat",
+    "Tricorn",
+    "Tricorne",
+    "Captain's hat",
+    "Bandana",
+    "Bandanna",
+    "Headscarf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ahoy",
+   "aliases": [
+    "Ahoy matey",
+    "Arr",
+    "Arrr",
+    "Arrgh",
+    "Argh",
+    "Aye",
+    "Aye aye",
+    "Aye aye captain",
+    "Shiver me timbers",
+    "Yo ho ho",
+    "Avast",
+    "Matey",
+    "Me hearties",
+    "Landlubber",
+    "Savvy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walk the plank",
+   "aliases": [
+    "Plank",
+    "Walking the plank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cannon",
+   "aliases": [
+    "Cannons",
+    "Cannonball",
+    "Cannonballs",
+    "Gunpowder",
+    "Musket",
+    "Muskets",
+    "Pistol",
+    "Flintlock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain",
+   "aliases": [
+    "Pirate captain",
+    "First mate",
+    "Crew",
+    "Pirate crew",
+    "Cabin boy",
+    "Deckhand",
+    "Cook",
+    "Ship's cook",
+    "Quartermaster",
+    "Bosun",
+    "Boatswain",
+    "Gunner",
+    "Lookout"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sails",
+   "aliases": [
+    "Sail",
+    "Mast",
+    "Masts",
+    "Crow's nest",
+    "Deck",
+    "Anchor",
+    "Wheel",
+    "Ship's wheel",
+    "Helm",
+    "Rudder",
+    "Hull",
+    "Cabin",
+    "Rigging",
+    "Rope",
+    "Ropes",
+    "Rope ladder",
+    "Porthole",
+    "Cannon deck",
+    "Hold",
+    "Brig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telescope",
+   "aliases": [
+    "Spyglass",
+    "Compass",
+    "Sextant",
+    "Hourglass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barrel",
+   "aliases": [
+    "Barrels",
+    "Rum",
+    "Bottle of rum",
+    "Grog",
+    "Ship's biscuit",
+    "Hardtack",
+    "Salted meat",
+    "Water barrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Island",
+   "aliases": [
+    "Desert island",
+    "Deserted island",
+    "Buried treasure",
+    "Shovel",
+    "Spade",
+    "Dig",
+    "Digging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doubloons",
+   "aliases": [
+    "Doubloon",
+    "Pieces of eight",
+    "Piece of eight",
+    "Jewels",
+    "Gems",
+    "Pearls",
+    "Necklaces",
+    "Rubies",
+    "Emeralds",
+    "Diamonds",
+    "Crown",
+    "Silver",
+    "Coins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skull",
+   "aliases": [
+    "Skulls",
+    "Skeleton",
+    "Skeletons",
+    "Crossbones",
+    "Bones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocean",
+   "aliases": [
+    "Sea",
+    "Seas",
+    "High seas",
+    "The seven seas",
+    "Waves",
+    "Caribbean",
+    "Caribbean Sea",
+    "Storm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earring",
+   "aliases": [
+    "Earrings",
+    "Gold earring",
+    "Gold tooth",
+    "Beard",
+    "Long beard",
+    "Boots",
+    "Long boots",
+    "Coat",
+    "Long coat",
+    "Belt",
+    "Sash",
+    "Striped shirt",
+    "Puffy shirt",
+    "Waistcoat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackbeard",
+   "aliases": [
+    "Edward Teach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long John Silver",
+   "aliases": [
+    "Long John"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr Smee",
+   "tier": 2,
+   "aliases": [
+    "Smee"
+   ]
+  },
+  {
+   "answer": "Peter Pan",
+   "tier": 2
+  },
+  {
+   "answer": "Neverland",
+   "tier": 2
+  },
+  {
+   "answer": "Tinker Bell",
+   "tier": 2
+  },
+  {
+   "answer": "Lost Boys",
+   "tier": 2
+  },
+  {
+   "answer": "Barbossa",
+   "tier": 2,
+   "aliases": [
+    "Captain Barbossa"
+   ]
+  },
+  {
+   "answer": "Davy Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Will Turner",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth Swann",
+   "tier": 2
+  },
+  {
+   "answer": "Black Pearl",
+   "tier": 2
+  },
+  {
+   "answer": "Flying Dutchman",
+   "tier": 2
+  },
+  {
+   "answer": "Kraken",
+   "tier": 2
+  },
+  {
+   "answer": "Captain Pugwash",
+   "tier": 2,
+   "aliases": [
+    "Pugwash"
+   ]
+  },
+  {
+   "answer": "Jake and the Never Land Pirates",
+   "tier": 2
+  },
+  {
+   "answer": "Captain Feathersword",
+   "tier": 2
+  },
+  {
+   "answer": "Pirate Pete",
+   "tier": 2
+  },
+  {
+   "answer": "Captain Haddock",
+   "tier": 2
+  },
+  {
+   "answer": "Luffy",
+   "tier": 2,
+   "aliases": [
+    "Monkey D. Luffy"
+   ]
+  },
+  {
+   "answer": "One Piece",
+   "tier": 2,
+   "aliases": [
+    "Straw Hat Pirates"
+   ]
+  },
+  {
+   "answer": "Zoro",
+   "tier": 2
+  },
+  {
+   "answer": "Treasure Island",
+   "tier": 2
+  },
+  {
+   "answer": "Jim Hawkins",
+   "tier": 2
+  },
+  {
+   "answer": "Billy Bones",
+   "tier": 2
+  },
+  {
+   "answer": "Ben Gunn",
+   "tier": 2
+  },
+  {
+   "answer": "Blind Pew",
+   "tier": 2
+  },
+  {
+   "answer": "Captain Flint",
+   "tier": 2
+  },
+  {
+   "answer": "Hispaniola",
+   "tier": 2
+  },
+  {
+   "answer": "Shipwreck",
+   "aliases": [
+    "Shipwrecks",
+    "Sunken ship",
+    "Sunken treasure",
+    "Wreck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Mermaids",
+    "Sea monster",
+    "Sea monsters",
+    "Sea serpent",
+    "Octopus",
+    "Giant squid",
+    "Shark",
+    "Sharks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Message in a bottle",
+   "aliases": [
+    "Bottle",
+    "Note in a bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knots",
+   "aliases": [
+    "Knot",
+    "Grappling hook",
+    "Grapple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword fight",
+   "aliases": [
+    "Sword fighting",
+    "Duel",
+    "Fight",
+    "Battle",
+    "Sea battle",
+    "Boarding",
+    "Raid",
+    "Attack",
+    "Mutiny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gangplank",
+   "aliases": [
+    "Cannon fire",
+    "Smoke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prisoner",
+   "aliases": [
+    "Prisoners",
+    "Hostage",
+    "Ransom",
+    "Jail",
+    "Chains",
+    "Shackles",
+    "Handcuffs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Navy",
+   "aliases": [
+    "Royal Navy",
+    "Navy ship",
+    "Pirate hunter",
+    "Redcoats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rat",
+   "aliases": [
+    "Rats",
+    "Ship's cat",
+    "Monkey",
+    "Pet monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pirate costume",
+   "aliases": [
+    "Dress-up",
+    "Pirate party",
+    "Pirate birthday",
+    "Talk Like a Pirate Day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lantern",
+   "aliases": [
+    "Lanterns",
+    "Candle",
+    "Candles",
+    "Lamp",
+    "Oil lamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammock",
+   "aliases": [
+    "Hammocks",
+    "Bunk",
+    "Bunks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scurvy",
+   "aliases": [
+    "Scurvy dog",
+    "Scallywag",
+    "Scalawag",
+    "Bilge rat",
+    "Swab",
+    "Swab the deck",
+    "Mopping the deck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pirate song",
+   "aliases": [
+    "Sea shanty",
+    "Sea shanties",
+    "Shanty",
+    "Shanties",
+    "Wellerman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anne Bonny",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Read",
+   "tier": 3
+  },
+  {
+   "answer": "Calico Jack",
+   "tier": 3,
+   "aliases": [
+    "Jack Rackham"
+   ]
+  },
+  {
+   "answer": "Captain Kidd",
+   "tier": 3,
+   "aliases": [
+    "William Kidd"
+   ]
+  },
+  {
+   "answer": "Henry Morgan",
+   "tier": 3,
+   "aliases": [
+    "Captain Morgan"
+   ]
+  },
+  {
+   "answer": "Bartholomew Roberts",
+   "tier": 3,
+   "aliases": [
+    "Black Bart"
+   ]
+  },
+  {
+   "answer": "Henry Every",
+   "tier": 3,
+   "aliases": [
+    "Long Ben"
+   ]
+  },
+  {
+   "answer": "Ching Shih",
+   "tier": 3,
+   "aliases": [
+    "Zheng Yi Sao"
+   ]
+  },
+  {
+   "answer": "Grace O'Malley",
+   "tier": 3,
+   "aliases": [
+    "Granuaile"
+   ]
+  },
+  {
+   "answer": "Francis Drake",
+   "tier": 3,
+   "aliases": [
+    "Sir Francis Drake"
+   ]
+  },
+  {
+   "answer": "Barbarossa",
+   "tier": 3
+  },
+  {
+   "answer": "Stede Bonnet",
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Bellamy",
+   "tier": 3,
+   "aliases": [
+    "Black Sam"
+   ]
+  },
+  {
+   "answer": "Jean Lafitte",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Low",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Vane",
+   "tier": 3
+  },
+  {
+   "answer": "Olivier Levasseur",
+   "tier": 3,
+   "aliases": [
+    "La Buse"
+   ]
+  },
+  {
+   "answer": "William Dampier",
+   "tier": 3
+  },
+  {
+   "answer": "Benjamin Hornigold",
+   "tier": 3
+  },
+  {
+   "answer": "Queen Anne's Revenge",
+   "tier": 3
+  },
+  {
+   "answer": "Whydah",
+   "tier": 3,
+   "aliases": [
+    "Whydah Gally"
+   ]
+  },
+  {
+   "answer": "Adventure Galley",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Hind",
+   "tier": 3
+  },
+  {
+   "answer": "Fancy",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Fortune",
+   "tier": 3
+  },
+  {
+   "answer": "Tortuga",
+   "tier": 3
+  },
+  {
+   "answer": "Port Royal",
+   "tier": 3
+  },
+  {
+   "answer": "Nassau",
+   "tier": 3
+  },
+  {
+   "answer": "Madagascar",
+   "tier": 3
+  },
+  {
+   "answer": "Barbary Coast",
+   "tier": 3
+  },
+  {
+   "answer": "Spanish Main",
+   "tier": 3
+  },
+  {
+   "answer": "Republic of Pirates",
+   "tier": 3
+  },
+  {
+   "answer": "Privateer",
+   "tier": 3,
+   "aliases": [
+    "Privateers"
+   ]
+  },
+  {
+   "answer": "Buccaneer",
+   "tier": 3,
+   "aliases": [
+    "Buccaneers"
+   ]
+  },
+  {
+   "answer": "Corsair",
+   "tier": 3,
+   "aliases": [
+    "Corsairs"
+   ]
+  },
+  {
+   "answer": "Letter of marque",
+   "tier": 3
+  },
+  {
+   "answer": "Freebooter",
+   "tier": 3
+  },
+  {
+   "answer": "Sea dog",
+   "tier": 3,
+   "aliases": [
+    "Sea dogs"
+   ]
+  },
+  {
+   "answer": "Swashbuckler",
+   "tier": 3
+  },
+  {
+   "answer": "Pirate Code",
+   "tier": 3,
+   "aliases": [
+    "Articles",
+    "Ship's articles"
+   ]
+  },
+  {
+   "answer": "Black spot",
+   "tier": 3
+  },
+  {
+   "answer": "Marooning",
+   "tier": 3,
+   "aliases": [
+    "Marooned"
+   ]
+  },
+  {
+   "answer": "Keelhauling",
+   "tier": 3
+  },
+  {
+   "answer": "Cat o' nine tails",
+   "tier": 3
+  },
+  {
+   "answer": "Davy Jones' Locker",
+   "tier": 3,
+   "aliases": [
+    "Davy Jones's Locker"
+   ]
+  },
+  {
+   "answer": "Blunderbuss",
+   "tier": 3
+  },
+  {
+   "answer": "Boarding axe",
+   "tier": 3
+  },
+  {
+   "answer": "Belaying pin",
+   "tier": 3
+  },
+  {
+   "answer": "Marlinspike",
+   "tier": 3
+  },
+  {
+   "answer": "Grappling iron",
+   "tier": 3
+  },
+  {
+   "answer": "Brigantine",
+   "tier": 3
+  },
+  {
+   "answer": "Sloop",
+   "tier": 3
+  },
+  {
+   "answer": "Schooner",
+   "tier": 3
+  },
+  {
+   "answer": "Frigate",
+   "tier": 3
+  },
+  {
+   "answer": "Man-of-war",
+   "tier": 3,
+   "aliases": [
+    "Man o' war"
+   ]
+  },
+  {
+   "answer": "Junk",
+   "tier": 3
+  },
+  {
+   "answer": "Longship",
+   "tier": 3
+  },
+  {
+   "answer": "Vikings",
+   "tier": 3,
+   "aliases": [
+    "Viking"
+   ]
+  },
+  {
+   "answer": "Barbary pirates",
+   "tier": 3
+  },
+  {
+   "answer": "Somali pirates",
+   "tier": 3
+  },
+  {
+   "answer": "Cilician pirates",
+   "tier": 3
+  },
+  {
+   "answer": "Wokou",
+   "tier": 3
+  },
+  {
+   "answer": "Pirate Round",
+   "tier": 6,
+   "lore": "A sailing route used by pirates in the late 1600s from the Caribbean around Africa to the Indian Ocean, to rob rich treasure ships near Arabia and India."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cowboy",
+   "aliases": [
+    "Ninja",
+    "Knight",
+    "Astronaut",
+    "Dragon"
+   ],
+   "reason": "Different adventure. Name something to do with pirates."
+  }
+ ],
+ "section": "World"
+}

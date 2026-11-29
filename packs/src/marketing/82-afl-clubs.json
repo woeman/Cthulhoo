@@ -1,0 +1,400 @@
+{
+ "id": "marketing-afl-clubs",
+ "text": "Name an AFL club.",
+ "category": "sport",
+ "flavor": "Eighteen tribes, one oval ball, and a winter of chanting. The oldest songs are for clubs long gone.",
+ "rules": "Any club that plays or has played in the AFL or its forerunner the VFL, by name, nickname or suburb. The new Tasmanian club counts.",
+ "answers": [
+  {
+   "answer": "Collingwood",
+   "aliases": [
+    "Collingwood Magpies",
+    "Magpies",
+    "Pies",
+    "Maggies",
+    "Collingwood Football Club",
+    "Woods",
+    "Collinwood",
+    "Carringbush"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carlton",
+   "aliases": [
+    "Carlton Blues",
+    "Blues",
+    "Navy Blues",
+    "Old Dark Navy Blues",
+    "Bluebaggers",
+    "Carlton Football Club"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Richmond",
+   "aliases": [
+    "Richmond Tigers",
+    "Tigers",
+    "Tiges",
+    "Tiggers",
+    "Richmond Football Club",
+    "Tigerland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Essendon",
+   "aliases": [
+    "Essendon Bombers",
+    "Bombers",
+    "Dons",
+    "Same Olds",
+    "Essendon Football Club",
+    "Bombres",
+    "Essenden"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Geelong",
+   "aliases": [
+    "Geelong Cats",
+    "Cats",
+    "Pivotonians",
+    "Geelong Football Club",
+    "Catters",
+    "Gelong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sydney Swans",
+   "aliases": [
+    "Sydney",
+    "Swans",
+    "Swannies",
+    "Bloods",
+    "South Melbourne",
+    "South Melbourne Swans",
+    "Sydney Football Club",
+    "Bloodstained Angels"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hawthorn",
+   "aliases": [
+    "Hawthorn Hawks",
+    "Hawks",
+    "Hawkers",
+    "Mayblooms",
+    "Hawthorn Football Club",
+    "Hawthorne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "West Coast Eagles",
+   "aliases": [
+    "West Coast",
+    "Eagles",
+    "West Coast Football Club",
+    "WCE",
+    "Weagles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brisbane Lions",
+   "aliases": [
+    "Brisbane",
+    "Lions",
+    "Brisbane Football Club",
+    "Brissie Lions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melbourne",
+   "aliases": [
+    "Melbourne Demons",
+    "Demons",
+    "Dees",
+    "Redlegs",
+    "Fuchsias",
+    "Melbourne Football Club",
+    "Narrm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Western Bulldogs",
+   "aliases": [
+    "Bulldogs",
+    "Doggies",
+    "Footscray",
+    "Dogs",
+    "Footscray Bulldogs",
+    "Scray",
+    "Sons of the West",
+    "Tricolours",
+    "Western Bulldogs Football Club",
+    "Doggies of the West"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Kilda",
+   "aliases": [
+    "St Kilda Saints",
+    "Saints",
+    "Sainters",
+    "St Kilda Football Club",
+    "Seagulls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adelaide Crows",
+   "aliases": [
+    "Adelaide",
+    "Crows",
+    "Adelaide Football Club",
+    "Crom",
+    "Kuwarna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fremantle",
+   "aliases": [
+    "Fremantle Dockers",
+    "Dockers",
+    "Freo",
+    "Freo Dockers",
+    "Fremantle Football Club",
+    "Walyalup",
+    "Purple Haze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Port Adelaide",
+   "aliases": [
+    "Port Adelaide Power",
+    "Port",
+    "Power",
+    "Port Power",
+    "Pear",
+    "Port Adelaide Magpies",
+    "Port Adelaide Football Club",
+    "Yartapuulti",
+    "Alberton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Melbourne",
+   "aliases": [
+    "North Melbourne Kangaroos",
+    "Kangaroos",
+    "Roos",
+    "Kangas",
+    "Shinboners",
+    "North",
+    "Norf",
+    "North Melbourne Football Club",
+    "Kangaroos Football Club"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gold Coast Suns",
+   "aliases": [
+    "Gold Coast",
+    "Suns",
+    "Gold Coast Football Club",
+    "GC Suns",
+    "Sunnies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GWS Giants",
+   "aliases": [
+    "Greater Western Sydney",
+    "GWS",
+    "Giants",
+    "Greater Western Sydney Giants",
+    "Western Sydney Giants",
+    "Gee Dubs",
+    "Orange Team"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fitzroy",
+   "aliases": [
+    "Fitzroy Lions",
+    "Fitzroy Football Club",
+    "Roys",
+    "Gorillas",
+    "Maroons",
+    "Fitzroy Maroons",
+    "Royboys"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tasmania Devils",
+   "aliases": [
+    "Tasmania",
+    "Tasmanian Devils",
+    "Tassie Devils",
+    "Devils",
+    "Tassie",
+    "Tasmania Football Club",
+    "Tassie Football Club"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "University",
+   "aliases": [
+    "University Football Club",
+    "Melbourne University",
+    "Students",
+    "Uni",
+    "Melbourne Uni",
+    "Professors"
+   ],
+   "tier": 6,
+   "lore": "In the VFL from 1908 to 1914, an amateur side of students and graduates. It lost its last 51 games in a row."
+  },
+  {
+   "answer": "Brisbane Bears",
+   "aliases": [
+    "Bears",
+    "Bad News Bears",
+    "Carrara Koalas"
+   ],
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Team",
+   "aliases": [
+    "Club",
+    "Footy",
+    "Football",
+    "AFL",
+    "VFL",
+    "Aussie rules",
+    "Australian rules",
+    "Footy team",
+    "My team"
+   ],
+   "reason": "Which club? The deep wants a name."
+  },
+  {
+   "answer": "Norwood",
+   "aliases": [
+    "Sturt",
+    "Glenelg",
+    "West Adelaide",
+    "South Adelaide",
+    "Central District",
+    "Woodville",
+    "Subiaco",
+    "East Fremantle",
+    "South Fremantle",
+    "Claremont",
+    "East Perth",
+    "West Perth",
+    "Swan Districts",
+    "Peel Thunder",
+    "Port Melbourne",
+    "Williamstown",
+    "Sandringham",
+    "Box Hill",
+    "Coburg",
+    "Werribee",
+    "Frankston",
+    "Casey",
+    "Southport",
+    "Glenorchy",
+    "Clarence",
+    "North Hobart",
+    "Launceston",
+    "NT Thunder"
+   ],
+   "reason": "A proud club, but in a state league, never the AFL."
+  },
+  {
+   "answer": "Melbourne Storm",
+   "aliases": [
+    "Storm",
+    "Broncos",
+    "Brisbane Broncos",
+    "Rabbitohs",
+    "Roosters",
+    "Sea Eagles",
+    "Manly",
+    "Parramatta",
+    "Eels",
+    "Panthers",
+    "Penrith",
+    "Raiders",
+    "Sharks",
+    "Cronulla",
+    "Knights",
+    "Cowboys",
+    "Titans",
+    "Warriors",
+    "Dragons",
+    "Wests Tigers",
+    "Canterbury",
+    "Wallabies",
+    "Melbourne Victory",
+    "Sydney FC",
+    "Melbourne City",
+    "Socceroos",
+    "Matildas",
+    "Melbourne Rebels",
+    "Waratahs",
+    "Reds",
+    "Brumbies"
+   ],
+   "reason": "A club from another football code."
+  },
+  {
+   "answer": "Dustin Martin",
+   "aliases": [
+    "Buddy Franklin",
+    "Gary Ablett",
+    "Nat Fyfe",
+    "Patrick Dangerfield",
+    "MCG",
+    "The G",
+    "Grand final",
+    "Brownlow"
+   ],
+   "reason": "Part of the game, but not a club."
+  }
+ ],
+ "decoys": [
+  "Hawk",
+  "Eagle",
+  "Lion",
+  "Blue",
+  "Saint",
+  "Tiger",
+  "Cat",
+  "Swan",
+  "Crow",
+  "Docker"
+ ],
+ "section": "Brands"
+}
