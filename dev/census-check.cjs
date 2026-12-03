@@ -406,7 +406,7 @@ async function reliquary(page, who) {
     const music = [];
     d.on('response', (r) => r.url().includes('/music/') && music.push(`${r.url().split('/').pop()} ${r.status()}`));
     try {
-      await d.locator('.mode-btn', { hasText: 'Charted Waters' }).click();
+      await d.locator('.practice-way, .mode-btn', { hasText: 'Charted Waters' }).click();
       await d.waitForSelector('.sheet .tp-chip', { timeout: 20000 });
       // The class packs arrive a moment after the daily topics.
       await d.waitForFunction(() => document.querySelectorAll('.sheet .tp-group').length > 1, null, { timeout: 15000 }).catch(() => {});
@@ -636,7 +636,7 @@ async function reliquary(page, who) {
         const slow = { waitUntil: 'commit', timeout: 120000 };
         await d.goto(`${BASE}?scale=1`, slow);
         await d.waitForSelector('.title-screen', { timeout: 120000 });
-        await d.locator('.mode-btn', { hasText: 'Charted Waters' }).click();
+        await d.locator('.practice-way, .mode-btn', { hasText: 'Charted Waters' }).click();
         await d.locator('.sheet button', { hasText: 'Revise a class pack' }).click();
         await d.waitForSelector('.rv-shelf .rv-pack', { timeout: 45000 });
         const shelf = (await d.locator('.rv-pack-name').allInnerTexts()).map(flat);
