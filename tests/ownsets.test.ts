@@ -116,20 +116,23 @@ describe('a teacher’s own set, read from its text', () => {
   });
 
   it('warns of an answer nobody could type, and of two the deep cannot tell apart', () => {
-    const { questions, problems } = read('Name a capital.\n東京\nKyoto | 京都\nParis\nPari\nNot: Rome\nRome | Roma\nNot: Milan -- Not a capital.\nMilans');
-    expect(questions[0].prompt.answers.map((a) => a.answer)).toEqual(['東京', 'Kyoto', 'Paris', 'Pari', 'Milans']);
+    const { questions, problems } = read('Name a capital.\nМосква\nKyoto | 京都\nParis\nPari\nNot: Rome\nRome | Roma\nNot: Milan -- Not a capital.\nMilans');
+    expect(questions[0].prompt.answers.map((a) => a.answer)).toEqual(['Москва', 'Kyoto', 'Paris', 'Pari', 'Milans']);
     expect(questions[0].prompt.decoys).toEqual(['Rome']);
     expect(problems.map((p) => [p.line, p.text.split(':')[0]])).toEqual([
       [7, '“Rome” is written under Not'],
-      [2, '“東京” cannot be typed as an answer'],
+      [2, '“Москва” cannot be typed as an answer'],
     ]);
-    expect(questions[0].mute).toEqual(['東京']);
+    expect(questions[0].mute).toEqual(['Москва']);
     // A name in other letters may stand for show, so long as one of its spellings can be typed.
-    const shown = read('Name a capital.\n東京 | Tokyo\nKyoto | 京都');
+    const shown = read('Name a capital.\nМосква | Moscow\nKyoto | 京都\n東京');
     expect(shown.problems).toEqual([]);
     expect(shown.questions[0].mute).toBeUndefined();
-    expect(hear(shown.questions[0].prompt, 'tokyo')).toMatchObject({ kind: 'sealed', answer: '東京' });
-    expect(hear(shown.questions[0].prompt, '京都')).toMatchObject({ kind: 'refused' });
+    expect(hear(shown.questions[0].prompt, 'moscow')).toMatchObject({ kind: 'sealed', answer: 'Москва' });
+    // Chinese and Japanese letters can be typed: they are matched exactly.
+    expect(hear(shown.questions[0].prompt, '京都')).toMatchObject({ kind: 'sealed', answer: 'Kyoto' });
+    expect(hear(shown.questions[0].prompt, 'とうきょう')).toMatchObject({ kind: 'refused' });
+    expect(hear(shown.questions[0].prompt, '東京')).toMatchObject({ kind: 'sealed', answer: '東京' });
     // Written out as an answer of its own, a plural stands beside the refusal of the singular.
     expect(hear(questions[0].prompt, 'milans')).toMatchObject({ kind: 'sealed', answer: 'Milans' });
     expect(hear(questions[0].prompt, 'Milan')).toEqual({ kind: 'refused', verdict: 'trap', reason: 'Not a capital.' });
@@ -182,7 +185,7 @@ describe('an answer a class gave that the set did not hold', () => {
     expect(addOwnAnswer(set, exchanges.id, 's&p 500')).toBeNull();
     // What the set takes already is left as it is.
     expect(addOwnAnswer(set, exchanges.id, 'nyse')).toBe(set.text);
-    expect(addOwnAnswer(set, exchanges.id, '東京')).toBeNull();
+    expect(addOwnAnswer(set, exchanges.id, 'Москва')).toBeNull();
     expect(addOwnAnswer(set, exchanges.id, '   ')).toBeNull();
     expect(addOwnAnswer(set, exchanges.id, 'Not: this')).toBeNull();
     expect(addOwnAnswer(set, exchanges.id, 'Deutsche Börse [4]')).toBeNull();

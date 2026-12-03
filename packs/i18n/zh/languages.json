@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "languages",
+ "prompts": {
+  "languages-living-languages": {
+   "text": "说出一种今天仍有人说的语言。",
+   "rules": "任何今天仍有母语使用者的语言，包括手语，或者像希伯来语那样消亡后又复兴的语言。死语言和为小说创造的语言不算。"
+  },
+  "languages-dead-languages": {
+   "text": "说出一种已经消亡或灭绝的语言。",
+   "rules": "任何已经没有母语使用者的语言，古代或近代都算。像康沃尔语那样先消亡后复兴的语言也算。"
+  },
+  "languages-writing-systems": {
+   "text": "说出一种文字系统或字母表。",
+   "rules": "任何书写文字的字体、字母表或其他方式，古代、现代或人造的都算，包括盲文和速记。北约那样的拼读字母表、代码和密码不算。"
+  },
+  "languages-constructed-languages": {
+   "text": "说出一种人造语言。",
+   "rules": "任何刻意创造的语言：为世界、为小说或作为实验。像 Pig Latin 那样的语言游戏、编程语言和代码不算。"
+  },
+  "languages-figures-of-speech": {
+   "text": "说出一种修辞手法。",
+   "rules": "任何有名称的修辞手法或修辞格，比如隐喻或明喻。说出手法本身，不要举例：'raining cats and dogs' 不行。"
+  },
+  "languages-punctuation-marks": {
+   "text": "说出一种标点符号。",
+   "rules": "任何用于书面标点的符号，从日常的到星号、井号这样的排印符号，还有罕见的或被提议的符号。重音符号、货币符号和数学符号不算。"
+  },
+  "languages-latin-phrases": {
+   "text": "说出一个英语中使用的拉丁语短语。",
+   "rules": "由两个或更多拉丁词组成的短语，或 etc. 、e.g. 这类缩写背后的拉丁语。ergo 或 alibi 这样的单个词不算。"
+  },
+  "languages-german-loanwords": {
+   "text": "说出一个英语从德语借来的词。",
+   "rules": "任何英语从德语借来并仍在使用的词，从 kindergarten 到 wanderlust。人名、地名和品牌名不算，经由荷兰语或意第绪语传入的词也不算。"
+  },
+  "languages-greek-letters": {
+   "text": "说出一个希腊字母。",
+   "rules": "希腊字母表中的任何字母，从 Alpha 到 Omega。已经废弃的古字母也算。"
+  },
+  "languages-french-loanwords": {
+   "text": "说出一个英语从法语借来的词或短语。",
+   "rules": "任何英语从法语借来并仍在使用的词或短语，带不带重音符号都可以。"
+  },
+  "languages-japanese-loanwords": {
+   "text": "说出一个英语从日语借来的词。",
+   "rules": "任何如今英语使用者在用的日语词，从食物到武术。"
+  },
+  "languages-aboriginal-words": {
+   "text": "说出一个来自澳大利亚原住民语言的英语词。",
+   "rules": "任何英语从澳大利亚原住民语言借来的日常词汇。地名属于另一道题。"
+  },
+  "languages-first-languages": {
+   "text": "说出一种澳大利亚原住民或托雷斯海峡岛民的语言。",
+   "rules": "任何澳大利亚原住民族的语言或语言群，任何公认的拼写都可以。"
+  },
+  "languages-families": {
+   "text": "说出一个语系或语族。",
+   "rules": "任何公认的亲属语言家族，或其中一个分支，比如英语所属的那一支。"
+  },
+  "languages-grammar-terms": {
+   "text": "说出一种词性或其他语法术语。",
+   "rules": "任何表示词的种类、句子成分或词的某种形式的术语。"
+  },
+  "languages-spanish-speaking": {
+   "text": "说出一个以西班牙语为官方语言的国家。",
+   "rules": "任何以西班牙语为官方语言或国语的国家或地区。"
+  },
+  "languages-hello": {
+   "text": "用英语以外的一种语言说\"你好\"。",
+   "rules": "任何其他语言中用来打招呼的问候语，用罗马字母拼写。"
+  },
+  "languages-days-of-the-week": {
+   "text": "说出一周中的一天。",
+   "rules": "一周七天中任何一天的英语名称，或它在另一种语言中的常用名称。缩写也可以。法国大革命历法十日周中的日子也算。"
+  },
+  "languages-months": {
+   "text": "说出一年中的一个月份。",
+   "rules": "十二个月中任何一个月的英语名称，或其他历法中的月份，比如伊斯兰历、希伯来历或法国大革命历。缩写也可以。"
+  },
+  "languages-nato-alphabet": {
+   "text": "说出北约音标字母中的一个代码词。",
+   "rules": "北约拼读字母表中的任何代码词，从 Alfa 到 Zulu。被它取代的战时字母表中的词也算。"
+  },
+  "languages-ologies": {
+   "text": "说出一个以 -ology 结尾、表示\"某某学\"的词。",
+   "rules": "任何名称以 -ology 或 -logy 结尾的真实学科。只是碰巧这样结尾的词，比如 apology，不算。"
+  },
+  "languages-palindromes": {
+   "text": "说出一个回文：正读反读都一样的词或短语。",
+   "rules": "任何语言中正反读都一样的真实单词、名字或知名短语，忽略空格和标点。拼写必须准确。"
+  },
+  "languages-collective-nouns": {
+   "text": "说出一个表示一群动物的集合名词。",
+   "rules": "表示\"群\"的那个词，比如 pride，而不是动物本身。写全成 'a pride of lions' 也算。"
+  },
+  "languages-portmanteaus": {
+   "text": "说出一个混成词。",
+   "rules": "由两个或更多词的部分拼合而成的词，比如 brunch 或 Brexit，名字也算。像 toothbrush 那样两个词都完整保留的复合词，以及 scuba 这样的首字母缩略词，不算。"
+  },
+  "languages-two-letter-words": {
+   "text": "说出一个拼字游戏（Scrabble）中允许的两字母单词。",
+   "rules": "Collins Scrabble Words 或 NASPA Word List 中允许的任何两字母单词。缩写和名字不算，除非这些词表收录了它们（比如 OK），拼写必须准确。"
+  },
+  "languages-q-without-u": {
+   "text": "说出一个含有 Q 但 Q 后面不跟 U 的词。",
+   "rules": "任何单词或名字，从 qwerty 到 Qatar，只要其中的 Q 后面紧接着的不是 U。IQ 这样的首字母缩写和单独的字母不算，拼写必须准确。"
+  },
+  "languages-no-vowel-words": {
+   "text": "说出一个没有元音字母（A、E、I、O、U）的词。",
+   "rules": "任何不含 A、E、I、O、U 的真实英语单词。Y 和 W 可以有。缩写不算，拼写必须准确。"
+  },
+  "languages-rhymes-with-deep": {
+   "text": "说出一个和 deep 押韵的词。",
+   "rules": "任何和 deep 押韵的真实英语单词。短语不算，拼写必须准确。"
+  },
+  "languages-rhymes-with-drown": {
+   "text": "说出一个和 drown 押韵的词。",
+   "rules": "任何和 drown 押韵的真实英语单词，包括 downtown 这样的复合词，连字符照写。名字和 'calm down' 这样的短语不算，拼写必须准确。"
+  },
+  "languages-ghost-words": {
+   "text": "说出一个表示鬼魂或幽灵的词。",
+   "rules": "任何表示鬼魂或亡灵的词，英语的或从任何语言借来的。恶魔、神灵、仙子和行尸不算。"
+  },
+  "languages-onomatopoeia": {
+   "text": "说出一个听起来就像它所表示意思的词。",
+   "rules": "任何拟声词：模仿它所指声音的词，比如 bang 或 sizzle。"
+  },
+  "languages-scary-words": {
+   "text": "说出一个意思是\"吓人\"或\"可怕\"的词。",
+   "rules": "任何意思是吓人、可怕、毛骨悚然或恐怖的形容词。"
+  },
+  "languages-sea-words": {
+   "text": "说出一个表示海洋或咸水水域的词。",
+   "rules": "任何表示大海或海洋的词或短语，或表示海湾、潟湖这类咸水水域的词。"
+  },
+  "languages-words-for-cheats": {
+   "text": "说出一个表示骗子、诈骗犯或说谎者的词。",
+   "rules": "任何表示作弊、行骗、诈骗、说谎或用诡计偷窃的人的名词，包括俚语。"
+  },
+  "languages-money-slang": {
+   "text": "说出一个表示钱的俚语。",
+   "rules": "任何讲英语的地方用来表示钱、现金或某种钞票或金额的俚语或口语词。"
+  },
+  "languages-spanish-loanwords": {
+   "text": "说出一个英语从西班牙语借来的词。",
+   "rules": "任何英语从西班牙语借来的词，或经由西班牙语从美洲语言借来的词。"
+  },
+  "languages-yiddish-loanwords": {
+   "text": "说出一个英语从意第绪语借来的词。",
+   "rules": "任何来自意第绪语的英语词，任何常见拼写都可以。"
+  },
+  "languages-shakespeare-coined-words": {
+   "text": "说出一个莎士比亚创造或使之流行的词或短语。",
+   "rules": "任何最早见于莎士比亚戏剧和诗歌、或因其而出名的词或短语。"
+  },
+  "languages-nautical-terms": {
+   "text": "说出一个航海用语：船的某个部分，或水手的行话。",
+   "rules": "任何表示船只某个部分的词，或水手使用的任何术语。"
+  },
+  "languages-aussie-slang": {
+   "text": "说出一个澳大利亚俚语。",
+   "rules": "任何澳大利亚俚语或\"澳式英语\"（Strine）的词或短语，用常见拼写或相近的拼写。"
+  },
+  "languages-maori-words": {
+   "text": "说出一个新西兰英语中使用的毛利语词。",
+   "rules": "任何来自毛利语（te reo Māori）、在新西兰英语日常中使用的词，带不带长音符号都可以。"
+  },
+  "languages-languages-of-india": {
+   "text": "说出一种在印度使用的语言。",
+   "rules": "任何在印度有大量使用者的语言，官方或非官方都算，用通常的英语名称。"
+  },
+  "languages-animal-noises": {
+   "text": "说出一种动物的叫声。",
+   "rules": "任何表示动物叫声的词，用小孩的说法或大人的说法，用英语或别的语言听到的样子都可以。"
+  },
+  "languages-baby-animals": {
+   "text": "说出一个表示幼小动物的词。",
+   "rules": "任何专门表示动物出生头几天或几个月时的词，比如表示很小的狗或青蛙的词。动物本身的名称不算。"
+  },
+  "languages-thank-you": {
+   "text": "用英语以外的一种语言说\"谢谢\"。",
+   "rules": "英语以外的语言中任何常见的道谢说法，用通常的拉丁字母拼写。相近的拼写也算。"
+  },
+  "languages-italian-loanwords": {
+   "text": "说出一个英语从意大利语借来的词。",
+   "rules": "任何在英语中使用、来自意大利语的词或短语，从食物到音乐到日常用语。"
+  },
+  "languages-text-speak": {
+   "text": "说出一个人们发短信或上网时用的缩写。",
+   "rules": "任何常见的短信或网络缩写或首字母缩略词。输入字母即可，不必写出全称。"
+  },
+  "languages-arabic-loanwords": {
+   "text": "说出一个英语从阿拉伯语借来的词。",
+   "rules": "任何来自阿拉伯语的英语词，直接借入或经由西班牙语、意大利语或拉丁语等其他语言借入都算。"
+  },
+  "languages-french-speaking": {
+   "text": "说出一个以法语为官方语言的国家。",
+   "rules": "任何在国家层面以法语为官方或共同官方语言的国家。"
+  },
+  "languages-languages-at-home": {
+   "text": "说出一种许多澳大利亚人在家里说的、英语以外的语言。",
+   "rules": "人口普查记录的、澳大利亚人在家中使用的任何英语以外的语言。"
+  },
+  "languages-cockney-rhyming-slang": {
+   "text": "举一个伦敦土话押韵俚语（Cockney rhyming slang）的例子。",
+   "rules": "任何押韵俚语短语，伦敦的或澳大利亚的，完整形式或简短形式都可以。只说意思不算。"
+  },
+  "languages-hindi-loanwords": {
+   "text": "说出一个英语从印地语、乌尔都语或其他印度语言借来的词。",
+   "rules": "任何来自印地语、乌尔都语、梵语、泰米尔语、孟加拉语、泰卢固语或其他印度语言的英语词，即使经由波斯语或葡萄牙语传入也算。"
+  },
+  "languages-internet-terms": {
+   "text": "说出一个互联网术语。",
+   "rules": "任何关于互联网、网页、电子邮件、网络或网上生活的词、缩写或俚语。品牌名不算。"
+  },
+  "languages-oxymorons": {
+   "text": "说出一个矛盾修饰语（oxymoron）。",
+   "rules": "任何把两个相反或矛盾的概念放在一起的短语或词，用通常的说法。"
+  },
+  "languages-animal-idioms": {
+   "text": "说出一个提到动物的习语或俗语。",
+   "rules": "任何提到某种动物的英语习语、俗语或固定短语，用通常的说法或相近的变体。"
+  },
+  "languages-action-words": {
+   "text": "说出一个动作词，也就是 run 或 jump 这样的动词。",
+   "rules": "任何表示动作、你能做的事的词，用原形（run，而不是 running）或任何常见形式。"
+  },
+  "languages-dog-names": {
+   "text": "说出一个常见的宠物狗名字。",
+   "rules": "澳大利亚或其他地方人们常给宠物狗起的任何名字，包括经典的狗名和常用于狗的流行人名。"
+  },
+  "languages-cat-names": {
+   "text": "说出一个常见的宠物猫名字。",
+   "rules": "人们常给宠物猫起的任何名字，或书籍、电影、电视或现实中著名的猫的名字。"
+  },
+  "languages-family-members": {
+   "text": "说出一种家庭成员。",
+   "rules": "任何家庭亲属关系，用通常的词，包括 Nan 或 Pop 这样的非正式称呼。"
+  },
+  "languages-school-subjects": {
+   "text": "说出一门学校里教的科目。",
+   "rules": "澳大利亚或其他地方小学或中学教授的任何科目或课程，包括高年级选修课和语言课。简称也可以。"
+  },
+  "languages-famous-poems": {
+   "text": "说出一首著名的诗。",
+   "rules": "任何知名的诗，用标题或著名的首句，任何时代、任何国家都可以。歌词不算。"
+  },
+  "languages-poets": {
+   "text": "说出一位著名的诗人。",
+   "rules": "任何国家、任何时代的诗人，说全名或姓氏。须以诗人身份闻名，不只是作词人。"
+  },
+  "languages-nursery-rhymes": {
+   "text": "说出一首童谣。",
+   "rules": "任何传统童谣、睡前歌或儿童歌谣，用标题或第一句。"
+  },
+  "languages-shakespeare-plays": {
+   "text": "说出一部莎士比亚的戏剧。",
+   "rules": "任何莎士比亚创作或合著的戏剧，包括已失传的。分成几部的历史剧算一部。他的诗不算。"
+  },
+  "languages-shakespeare-characters": {
+   "text": "说出莎士比亚戏剧中的一个人物。",
+   "rules": "他戏剧中的任何人物，包括合著的戏剧：国王、小丑、仙子、鬼魂，以及故事围绕的幕后人物。他诗中的人物不算。"
+  },
+  "languages-childrens-authors": {
+   "text": "说出一位著名的儿童文学作家。",
+   "rules": "任何以儿童或青少年读物闻名的真实作家（或作家兼插画家），说姓氏或全名。笔名也算。"
+  },
+  "languages-roald-dahl-books": {
+   "text": "说出一本罗尔德·达尔的书。",
+   "rules": "他写的任何书，儿童的或成人的：小说、短篇集、回忆录和诗集。单篇短篇小说和他编剧的电影不算。"
+  },
+  "languages-dickens": {
+   "text": "说出一部查尔斯·狄更斯的小说或其中的人物。",
+   "rules": "查尔斯·狄更斯的任何长篇、中篇或故事，或他笔下的任何人物，说书名或人名。"
+  },
+  "languages-fairy-tales": {
+   "text": "说出一个童话故事。",
+   "rules": "任何童话或民间故事，传统的或文人创作的，从格林兄弟、佩罗和安徒生到世界各地的讲故事人，用任何常见标题。寓言、神话、史诗、罗宾汉和亚瑟王、童谣、小说和电影不算。"
+  },
+  "languages-mr-men-little-miss": {
+   "text": "说出一个\"奇先生妙小姐\"（Mr. Men / Little Miss）中的角色。",
+   "rules": "罗杰·哈格里夫斯的书或电视节目中任何奇先生或妙小姐角色。名字唯一时，\"Mr\"或\"Little Miss\"可加可不加。"
+  },
+  "languages-jane-austen": {
+   "text": "说出一部简·奥斯汀的小说或其中的人物。",
+   "rules": "简·奥斯汀的任何小说或未完成作品，或她笔下的任何人物，说书名或人名。"
+  },
+  "languages-dystopian-novels": {
+   "text": "说出一部反乌托邦小说。",
+   "rules": "任何以阴暗、压迫或崩溃的社会为背景的长篇或中篇小说，说书名。"
+  },
+  "languages-musical-theatre-songs": {
+   "text": "说出一首舞台音乐剧中的歌曲。",
+   "rules": "任何为舞台音乐剧创作或在其中被唱红的歌曲，说歌名。舞台剧电影版中的歌曲也算。"
+  },
+  "languages-eurovision-acts": {
+   "text": "说出一个欧洲歌唱大赛（Eurovision）的参赛者或歌曲。",
+   "rules": "任何在欧洲歌唱大赛决赛或半决赛中演唱过的参赛者，或他们在那里唱的歌。"
+  },
+  "languages-comic-strips": {
+   "text": "说出一部报纸连环漫画。",
+   "rules": "任何在报纸或杂志上连载、或以连环漫画形式在网上连载的漫画，说标题。"
+  },
+  "languages-lotr-characters": {
+   "text": "说出《指环王》或《霍比特人》中的一个角色。",
+   "rules": "托尔金的《霍比特人》、《指环王》或其电影中的任何人物、生物或有名字的存在，说名字。"
+  },
+  "languages-fictional-bears": {
+   "text": "说出一只著名的虚构的熊。",
+   "rules": "书籍、电影、电视、玩具、游戏、漫画、吉祥物或广告中任何有名字的熊。泰迪熊和熊猫也算。"
+  },
+  "languages-fictional-cats": {
+   "text": "说出一只著名的虚构的猫。",
+   "rules": "书籍、电影、电视、漫画、游戏、音乐剧或广告中任何有名字的猫。狮子、老虎这样的大型猫科动物也算。"
+  },
+  "languages-fictional-mice": {
+   "text": "说出一只著名的虚构的老鼠。",
+   "rules": "书籍、电影、电视、漫画、游戏、玩具或童谣中任何有名字的老鼠。一群老鼠算作一个。"
+  },
+  "languages-fictional-pigs": {
+   "text": "说出一只著名的虚构的猪。",
+   "rules": "书籍、电影、电视、游戏、漫画或广告中任何有名字的猪、公猪、野猪或疣猪。一群猪算作一个。"
+  },
+  "languages-seven-dwarfs": {
+   "text": "说出白雪公主七个小矮人中的一个。",
+   "rules": "迪士尼 1937 年电影中七个小矮人里的任何一个，或其他舞台或银幕版白雪公主故事中小矮人的名字。"
+  },
+  "languages-santas-reindeer": {
+   "text": "说出圣诞老人的一头驯鹿。",
+   "rules": "1823 年那首诗、那首著名的歌，或后来的圣诞书籍、电影或歌曲中的任何驯鹿。"
+  },
+  "languages-disney-princesses": {
+   "text": "说出一位迪士尼公主。",
+   "rules": "迪士尼任何一位官方公主，或迪士尼或皮克斯电影或剧集中的任何其他公主、女王或王室女主角。"
+  },
+  "languages-superpowers": {
+   "text": "说出一种超能力。",
+   "rules": "超级英雄或漫画角色可能拥有的任何能力，用几个词说出。"
+  },
+  "languages-detectives": {
+   "text": "说出一位著名的虚构侦探。",
+   "rules": "书籍、电影或电视中的任何侦探、神探或破案者，说名字。"
+  },
+  "languages-foods-named-after-people": {
+   "text": "说出一种以人名命名的食物或菜肴。",
+   "rules": "任何以真实或传说人物命名的食物或菜肴，说它的名称。"
+  },
+  "languages-cricket-terms": {
+   "text": "说出一种板球中的出局方式，或一个板球术语。",
+   "rules": "板球中任何一种出局方式，或这项运动中的任何词或短语，守备位置除外。"
+  },
+  "languages-tennis-terms": {
+   "text": "说出一个网球术语。",
+   "rules": "网球中用于计分、击球、比赛、规则或球场的任何词或短语。"
+  },
+  "languages-words-from-dutch": {
+   "text": "说出一个英语从荷兰语或南非荷兰语借来的词。",
+   "rules": "任何来自荷兰语、佛兰芒语或南非荷兰语的英语词。"
+  },
+  "languages-words-from-norse": {
+   "text": "说出一个英语从维京人或其他斯堪的纳维亚语言得来的词。",
+   "rules": "任何来自古诺尔斯语，或来自挪威语、瑞典语、丹麦语或冰岛语的英语词。"
+  }
+ }
+}

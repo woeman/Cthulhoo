@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "geography",
+ "prompts": {
+  "geography-countries-africa": {
+   "text": "说出一个非洲国家。",
+   "rules": "非洲 54 个主权国家中的任何一个，包括岛国。"
+  },
+  "geography-countries-asia": {
+   "text": "说出一个亚洲国家。",
+   "rules": "全部或部分位于亚洲的任何主权国家，包括台湾和巴勒斯坦，以及俄罗斯、土耳其这样横跨两大洲的国家。香港之类的地区不算。"
+  },
+  "geography-countries-americas": {
+   "text": "说出一个北美洲或南美洲国家。",
+   "rules": "美洲 35 个主权国家中的任何一个，包括中美洲和加勒比地区。属于其他国家的领地不算。"
+  },
+  "geography-landlocked-countries": {
+   "text": "说出一个内陆国。",
+   "rules": "任何没有大洋或海洋海岸线的主权国家。里海是湖，所以里海沿岸不算海岸线。"
+  },
+  "geography-island-countries": {
+   "text": "说出一个岛国。",
+   "rules": "完全由岛屿组成的任何主权国家（即使与邻国共享一个岛），再加上与新西兰自由联系的两个自治国。澳大利亚也算；属地不算。"
+  },
+  "geography-european-capitals": {
+   "text": "说出一个欧洲国家的首都。",
+   "rules": "任何欧洲国家的首都，包括俄罗斯、土耳其、塞浦路斯、哈萨克斯坦和高加索地区。苏格兰、威尔士和北爱尔兰也算，法罗群岛、泽西岛这样的自治岛屿和地区也算。"
+  },
+  "geography-capitals-asia": {
+   "text": "说出一个亚洲国家的首都。",
+   "rules": "全部或部分位于亚洲的任何国家的首都，所以俄罗斯、土耳其和埃及也算，台湾和巴勒斯坦也算。一个国家有两个首都时，哪个都算。"
+  },
+  "geography-deserts": {
+   "text": "说出一个沙漠。",
+   "rules": "地球上任何有名字的沙漠，热沙漠或寒漠都算。名字后面加不加\"沙漠\"（desert）都可以。"
+  },
+  "geography-seas": {
+   "text": "说出一个海。",
+   "rules": "任何名字叫\"海\"的都算，即使其实是湖。大洋、海湾不算。"
+  },
+  "geography-mountain-ranges": {
+   "text": "说出一条山脉。",
+   "rules": "任何有名字的山脉或山丘链，大小都算，包括海底山脊和其他星球上的山脉。名字后面加不加\"山脉\"（Mountains/Range）都可以。单座山峰不算。"
+  },
+  "geography-volcanoes": {
+   "text": "说出一座火山。",
+   "rules": "任何有名字的火山，活火山、休眠火山或早已熄灭的都算，在陆地上、海底或其他星球上都算。加不加\"山\"（Mount）或\"火山\"（Volcano）都可以。从来不是火山的山不算。"
+  },
+  "geography-straits": {
+   "text": "说出一个海峡。",
+   "rules": "任何有名字的海峡，以及起海峡作用、连接两片水域的水道、海湾通道和航道。海湾、河口和运河不算。"
+  },
+  "geography-australian-towns": {
+   "text": "说出一个澳大利亚的城市或城镇。",
+   "rules": "任何澳大利亚城市或城镇。首府城市的郊区不算。"
+  },
+  "geography-australian-rivers": {
+   "text": "说出一条澳大利亚的河流。",
+   "rules": "任何有名字的澳大利亚河流或主要溪流。"
+  },
+  "geography-countries-europe": {
+   "text": "说出一个欧洲国家。",
+   "rules": "全部或部分位于欧洲的任何主权国家。英国的四个构成国也算。"
+  },
+  "geography-oceania": {
+   "text": "说出大洋洲的一个国家或地区。",
+   "rules": "太平洋地区的任何国家、领地或群岛，包括澳大利亚和新西兰。"
+  },
+  "geography-rivers": {
+   "text": "说出一条河。",
+   "rules": "世界上任何地方任何有名字的河流。"
+  },
+  "geography-lakes": {
+   "text": "说出一个湖。",
+   "rules": "世界上任何地方任何有名字的湖、湖泊（loch）或内陆海。"
+  },
+  "geography-continents": {
+   "text": "说出一个大洲。",
+   "rules": "七大洲中的任何一个，或其他常见划分方法中的一个大洲。已经消失的超大陆也算。"
+  },
+  "geography-oceans": {
+   "text": "说出一个大洋。",
+   "rules": "世界上任何一个大洋，包括大西洋和太平洋的南北两半，以及很久以前消失的大洋。海、海湾不算。"
+  },
+  "geography-australian-states": {
+   "text": "说出澳大利亚的一个州或领地。",
+   "rules": "六个州、本土领地或澳大利亚海外领地中的任何一个，说名称或常用缩写都可以。"
+  },
+  "geography-countries": {
+   "text": "说出一个国家。",
+   "rules": "当今世界上的任何国家：联合国 193 个会员国、其他被普遍视为国家的、英国的四个构成国，以及王国内部的自治国。"
+  },
+  "geography-capital-cities": {
+   "text": "说出一个首都。",
+   "rules": "世界上任何国家的首都，包括英国各构成国和自治领地的首府。一个国家有不止一个首都时，哪个都算。"
+  },
+  "geography-us-states": {
+   "text": "说出美国的一个州。",
+   "rules": "50 个州中的任何一个。属地和华盛顿哥伦比亚特区不算。"
+  },
+  "geography-mediterranean-countries": {
+   "text": "说出一个有地中海海岸线的国家。",
+   "rules": "本土或岛屿濒临地中海或其分支（如亚得里亚海、爱琴海）的任何国家。"
+  },
+  "geography-olympic-host-cities": {
+   "text": "说出一个举办过奥运会的城市。",
+   "rules": "截至 2026 年冬奥会，举办过夏季或冬季奥运会的任何城市。未来的主办城市暂时不算。"
+  },
+  "geography-drive-on-left": {
+   "text": "说出一个车辆靠左行驶的国家。",
+   "rules": "任何车辆靠左行驶的主权国家，包括与新西兰自由联系的两个自治国。属地即使靠左行驶也不算。"
+  },
+  "geography-greek-islands": {
+   "text": "说出一个希腊岛屿。",
+   "rules": "今天属于希腊的任何岛屿，有人居住或无人居住都算，用英文名、希腊文名或旧时意大利语名都可以。群岛、半岛和只存在于神话中的岛不算。"
+  },
+  "geography-us-state-capitals": {
+   "text": "说出美国一个州的首府。",
+   "rules": "50 个州中任何一个州的首府。华盛顿特区是国家首都，不是州首府；一个州最大的城市除非同时也是首府，否则不算。"
+  },
+  "geography-english-counties": {
+   "text": "说出英格兰的一个郡。",
+   "rules": "英格兰过去或现在的任何郡：礼仪郡、历史郡、都市郡或早已废除的郡都算。威尔士、苏格兰和爱尔兰的郡不算，单一管理区和曾经自成一郡的城镇也不算，除非现在仍是。"
+  },
+  "geography-chinese-cities": {
+   "text": "说出一个中国城市。",
+   "rules": "中国大陆、香港或澳门的任何城市，用现在或以前的英文名都可以。"
+  },
+  "geography-countries-bordering-china": {
+   "text": "说出一个与中国陆地接壤的国家。",
+   "rules": "与中华人民共和国有陆地边界的十四个国家中的任何一个。"
+  },
+  "geography-eu-countries": {
+   "text": "说出一个欧盟国家。",
+   "rules": "欧盟现有 27 个成员国中的任何一个，说国名。"
+  },
+  "geography-famous-bridges": {
+   "text": "说出一座著名的桥。",
+   "rules": "世界上任何著名的桥，说名称。"
+  },
+  "geography-famous-canals": {
+   "text": "说出一条著名的运河。",
+   "rules": "任何著名的人工运河或通航运河，说名称。"
+  },
+  "geography-german-cities": {
+   "text": "说出一个德国城市。",
+   "rules": "德国的任何城市或城镇，用英文名或德文名都可以。"
+  },
+  "geography-indian-cities": {
+   "text": "说出一个印度城市。",
+   "rules": "印度的任何城市，用现在或以前的名称都可以。"
+  },
+  "geography-japanese-cities": {
+   "text": "说出一个日本城市。",
+   "rules": "日本的任何城市，用英文名或日文名都可以。"
+  },
+  "geography-us-national-parks": {
+   "text": "说出一个美国国家公园。",
+   "rules": "美国 64 个国家公园中的任何一个，包括 2026 年新设立的那个。国家纪念地、国家海岸、休闲区和国家公园管理局的其他场所不算。"
+  },
+  "geography-waterfalls": {
+   "text": "说出一个著名的瀑布。",
+   "rules": "世界上任何有名字的瀑布。"
+  },
+  "geography-shipping-ports": {
+   "text": "说出一个主要的货运港口。",
+   "rules": "任何以集装箱、散货或其他货运闻名的港口，说港口名或所在城市都可以。"
+  },
+  "geography-london-underground": {
+   "text": "说出一个伦敦地铁站。",
+   "rules": "今天伦敦地铁的任何车站，用现名或旧名都可以。只有地上铁、轻轨（DLR）、伊丽莎白线、电车或干线火车停靠的车站不算，已关闭的车站也不算。"
+  },
+  "geography-opec-members": {
+   "text": "说出一个现在或曾经是石油输出国组织（OPEC）成员的国家。",
+   "rules": "石油输出国组织的任何现任或前任成员，说国名。"
+  },
+  "geography-nz-towns": {
+   "text": "说出一个新西兰的城镇或城市。",
+   "rules": "新西兰的任何城市、城镇或村庄，用英文名或毛利语名都可以。"
+  },
+  "geography-world-cup-hosts": {
+   "text": "说出一个举办过男子足球世界杯的国家。",
+   "rules": "截至 2026 年（含）男子国际足联世界杯的主办国和联合主办国。未来的主办国暂时不算。"
+  },
+  "geography-australian-landmarks": {
+   "text": "说出一个著名的澳大利亚地标。",
+   "rules": "澳大利亚任何著名的自然或人造地标或旅游景点。"
+  },
+  "geography-map-features": {
+   "text": "说出一样地图上会有的东西。",
+   "rules": "地图或地图集页面上画的、印的或写的任何东西，从符号到它们所表示的地物。"
+  },
+  "geography-natural-disasters": {
+   "text": "说出一种自然灾害。",
+   "rules": "任何一种自然灾害或极端自然事件。"
+  },
+  "geography-world-landmarks": {
+   "text": "说出澳大利亚以外世界某地的一个著名地标。",
+   "rules": "澳大利亚以外任何著名的自然或人造地标或旅游景点。"
+  },
+  "geography-australian-beaches": {
+   "text": "说出一个澳大利亚的海滩。",
+   "rules": "澳大利亚任何有名字的海滩，用通常的名称。如果海滩与所在城镇或郊区同名，说城镇或郊区名也算。"
+  },
+  "geography-african-cities": {
+   "text": "说出一个非洲城市。",
+   "rules": "非洲国家（包括其岛屿）的任何城市或大城镇，用当地名或英文名都可以。"
+  },
+  "geography-uk-cities": {
+   "text": "说出一个英国的城市或城镇。",
+   "rules": "英格兰、苏格兰、威尔士或北爱尔兰的任何城市或城镇，用通常的名称。"
+  },
+  "geography-us-cities": {
+   "text": "说出一个美国城市。",
+   "rules": "美国五十个州或华盛顿特区的任何城市，用通常的名称或知名的外号都可以。"
+  },
+  "geography-italian-cities": {
+   "text": "说出一个意大利的城市或城镇。",
+   "rules": "意大利（包括西西里岛和撒丁岛）的任何城市或城镇，用意大利文名或英文名都可以。"
+  },
+  "geography-canadian-provinces": {
+   "text": "说出加拿大的一个省或地区。",
+   "rules": "加拿大十个省、三个地区中的任何一个，或历史上的省份，说名称或常见简称都可以。"
+  },
+  "geography-peninsulas": {
+   "text": "说出一个半岛。",
+   "rules": "世界上任何有名字的半岛、岬角地区，或大到足以称为半岛的海角。"
+  },
+  "geography-caves": {
+   "text": "说出一个著名的洞穴。",
+   "rules": "世界上任何真实存在的、有名字的洞穴、岩洞、石窟或洞穴系统，用通常的名称。"
+  },
+  "geography-famous-mountains": {
+   "text": "说出一座著名的山。",
+   "rules": "任何有名字的山或山峰，包括火山，但不包括整条山脉。"
+  },
+  "geography-australian-national-parks": {
+   "text": "说出一个澳大利亚的国家公园。",
+   "rules": "澳大利亚任何国家公园，用正式名、旧名或日常叫法都可以。\"National Park\"这几个词可加可不加。"
+  },
+  "geography-famous-islands": {
+   "text": "说出一个著名的岛屿。",
+   "rules": "世界上任何真实存在的岛屿，用当地名或英文名都可以。岛国按其主岛算。"
+  },
+  "geography-french-cities": {
+   "text": "说出一个法国的城市或城镇。",
+   "rules": "法国本土或科西嘉岛的任何城市或城镇，用法文名或英文名都可以。"
+  },
+  "geography-spanish-cities": {
+   "text": "说出一个西班牙的城市或城镇。",
+   "rules": "西班牙（包括其岛屿和北非飞地）的任何城市或城镇，用西班牙文名、地方语言名或英文名都可以。"
+  },
+  "geography-south-american-cities": {
+   "text": "说出一个南美洲城市。",
+   "rules": "南美洲国家的任何城市或城镇，用当地名或英文名都可以。"
+  },
+  "geography-southeast-asian-cities": {
+   "text": "说出一个东南亚城市。",
+   "rules": "从缅甸到东帝汶和菲律宾，东南亚的任何城市或大城镇，用当地名或英文名都可以。"
+  },
+  "geography-middle-eastern-cities": {
+   "text": "说出一个中东城市。",
+   "rules": "中东的任何城市，现存的或古代的都算，范围从埃及和土耳其往东到伊朗、往南到也门，用当地名或英文名都可以。"
+  },
+  "geography-irish-towns": {
+   "text": "说出一个爱尔兰的城市或城镇。",
+   "rules": "爱尔兰岛南北任何城市、城镇或村庄，用英文名或爱尔兰语名都可以。"
+  },
+  "geography-bays-and-harbours": {
+   "text": "说出一个著名的海湾或港湾。",
+   "rules": "世界上任何有名字的海湾、湾、小海湾、海峡湾或天然港湾。\"Bay\"或\"Harbour\"这个词可加可不加。"
+  },
+  "geography-famous-forests": {
+   "text": "说出一片著名的森林。",
+   "rules": "世界上任何真实存在的、有名字的森林、雨林、林地或丛林地区，用通常的名称。"
+  },
+  "geography-famous-towers": {
+   "text": "说出一座著名的塔。",
+   "rules": "任何真实存在、有名字的塔，古代或现代都算：钟楼、观景塔、广播塔、防御塔楼、宣礼塔和著名的摩天大楼。"
+  },
+  "geography-weather": {
+   "text": "说出一种天气。",
+   "rules": "从晴天到灾害，任何一种天气或天气现象，用日常名称或科学名称都可以。"
+  },
+  "geography-european-football-clubs": {
+   "text": "说出一家英格兰以外的欧洲足球俱乐部。",
+   "rules": "英格兰以外任何欧洲国家的足球俱乐部，说名称或常见简称。"
+  },
+  "geography-wonders-of-the-world": {
+   "text": "说出一个世界奇迹。",
+   "rules": "任何知名\"七大奇迹\"名单上的东西：古代、新、自然、中世纪、现代、工业或水下七大奇迹，或\"世界新七大奇迹\"的入围者。"
+  },
+  "geography-famous-castles": {
+   "text": "说出一座著名的城堡。",
+   "rules": "世界上任何真实的城堡、宫殿要塞或被称为城堡的城寨，用通常的名称。"
+  },
+  "geography-rugby-nations": {
+   "text": "说出一个参加国际英式橄榄球联盟比赛的国家。",
+   "rules": "任何有男子或女子英式橄榄球（rugby union）国家队的国家或国家协会，说国名或球队外号都可以。"
+  },
+  "geography-south-american-animals": {
+   "text": "说出一种生活在南美洲的动物。",
+   "rules": "任何原产于南美洲、在野外生活的动物，用日常名称回答。"
+  },
+  "geography-polar-animals": {
+   "text": "说出一种生活在北极或南极的动物。",
+   "rules": "任何生活在北极或南极陆地、冰上或海里的动物，用常用名回答。"
+  },
+  "geography-jungle-animals": {
+   "text": "说出一种生活在丛林里的动物。",
+   "rules": "任何生活在世界各地热带雨林或丛林中的动物，用日常名称回答。"
+  },
+  "geography-stadiums": {
+   "text": "说出一个著名的体育场或运动场。",
+   "rules": "任何体育场、运动场、竞技馆或体育场馆，过去或现在的都算，说名称或常见外号。"
+  },
+  "geography-seabirds": {
+   "text": "说出一种海鸟。",
+   "rules": "任何生活在海上或主要以海洋为食的鸟，包括海鸥、燕鸥、企鹅和海岸的滨鸟。"
+  },
+  "geography-asian-animals": {
+   "text": "说出一种生活在亚洲的动物。",
+   "rules": "任何原产于亚洲、在野外生活的动物，用日常名称回答。"
+  },
+  "geography-beach-things": {
+   "text": "说出一样你会带去海滩或在海滩上看到的东西。",
+   "rules": "你会为去海滩打包的任何东西，或在沙滩上、浅水里看到的任何东西，用日常叫法回答。"
+  },
+  "geography-summer-things": {
+   "text": "说出一样和夏天有关的东西。",
+   "rules": "夏天你会穿、吃、用、看到或做的任何东西，用日常叫法回答。澳大利亚的夏天也算，包括圣诞节在内。"
+  },
+  "geography-rainy-day-things": {
+   "text": "说出一样和下雨天有关的东西。",
+   "rules": "下雨天你会穿、用、看到或做的任何东西，用日常叫法回答。"
+  },
+  "geography-sea-creatures": {
+   "text": "说出一种生活在海里的生物。",
+   "rules": "任何生活在海洋中的动物，用日常名称或物种名都可以。只在海里觅食的海鸟和传说中的生物不算。"
+  },
+  "geography-zoo-animals": {
+   "text": "说出一种你可能在动物园看到的动物。",
+   "rules": "在某地的动物园、野生动物园或水族馆饲养的任何动物，用日常名称或物种名都可以。"
+  },
+  "geography-birds": {
+   "text": "说出一种鸟。",
+   "rules": "任何一种鸟，野生或驯养的都算，用日常名称或物种名都可以。小说里的鸟不算。"
+  },
+  "geography-owls": {
+   "text": "说出一种猫头鹰。",
+   "rules": "任何猫头鹰物种或常见的猫头鹰种类，用常用名回答。"
+  },
+  "geography-parrots": {
+   "text": "说出一种鹦鹉。",
+   "rules": "任何鹦鹉、凤头鹦鹉、吸蜜鹦鹉、金刚鹦鹉或其他鹦形目成员，用常用名或知名种类回答。"
+  },
+  "geography-deer-antelope": {
+   "text": "说出一种鹿或羚羊。",
+   "rules": "任何鹿、羚羊、瞪羚或其近亲物种，用常用名回答。"
+  },
+  "geography-freshwater-fish": {
+   "text": "说出一种淡水鱼。",
+   "rules": "一生全部或部分时间生活在淡水中的任何鱼，包括河鱼、湖鱼、观赏鱼和养殖鱼。"
+  }
+ }
+}

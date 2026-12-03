@@ -30,6 +30,7 @@ import { PastClassesScene, ResultsScene } from './classroom/results';
 import { SetEditScene, SetsScene } from './classroom/sets';
 import { installSeanceArt } from './seance/art';
 import { NO_QUESTIONS, choosePrompts, relayId, tierDepths } from './seance/model';
+import { withLocalNames } from '../game/local-names';
 import { loadName, readJson, writeStore } from './seance/parts';
 import type { Ctx, Scene } from './seance/scene';
 import type { SeanceEnv } from './seance/types';
@@ -711,7 +712,8 @@ class ClassScreen {
       const now = this.view;
       if (!now || now.phase === 'asking' || now.phase === 'ended') return;
       const prompt = this.queue[0];
-      if (!(this.link?.send({ t: 'ask', prompt, depths: tierDepths(this.env.theme) }) ?? false)) return fail('The line to the surface is lost. Try again in a moment.');
+      // Chinese and Japanese names go with it, for divers who answer in their own language.
+      if (!(this.link?.send({ t: 'ask', prompt: withLocalNames(prompt), depths: tierDepths(this.env.theme) }) ?? false)) return fail('The line to the surface is lost. Try again in a moment.');
       this.queue.shift();
       const a = loadAsked(v.sign);
       saveAsked({ ...a, asked: [...a.asked, prompt.id] });

@@ -261,7 +261,7 @@ export function parseOwnSet(text: string, set: Pick<OwnSet, 'id' | 'name'>): Own
       }
       // A name in other letters may stand for show (東京 | Tokyo): only an answer with no spelling a diver can type is a fault.
       if (mute === spelt.length) {
-        say(a.line, `“${a.answer}” cannot be typed as an answer: the deep reads Latin letters and numbers. Give it a spelling in those after a |.`);
+        say(a.line, `“${a.answer}” cannot be typed as an answer: the deep reads Latin letters, numbers, Chinese and Japanese. Give it a spelling in those after a |.`);
         silent.push(a.answer);
       }
     }

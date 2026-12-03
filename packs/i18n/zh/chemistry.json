@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "chemistry",
+ "prompts": {
+  "chemistry-chemical-elements": {
+   "text": "说出一种化学元素。",
+   "rules": "元素周期表 118 种元素中的任何一种，说名称。英式和美式拼法都算。"
+  },
+  "chemistry-acids": {
+   "text": "说出一种酸。",
+   "rules": "任何酸，用化学名、日常名、旧称或化学式都可以：无机酸或有机酸、强酸或弱酸，包括氨基酸、脂肪酸和核酸。盐、碱和酸味食物不算。"
+  },
+  "chemistry-subatomic-particles": {
+   "text": "说出一种亚原子粒子。",
+   "rules": "任何比原子小的粒子，基本粒子或复合粒子、物质或反物质都算，包括原子核和引力子之类的假想粒子。原子、奇异原子和准粒子不算。"
+  },
+  "chemistry-element-symbols": {
+   "text": "给出一种化学元素的符号。",
+   "rules": "元素周期表上一个或两个字母的符号。大小写无所谓，但其他错误一概不接受。"
+  },
+  "chemistry-alloys": {
+   "text": "说出一种合金。",
+   "rules": "金属与其他元素的任何混合物，用通用名或商品名都可以。"
+  },
+  "chemistry-lab-equipment": {
+   "text": "说出一样实验室器材。",
+   "rules": "科学实验室里的任何仪器、玻璃器皿、设备或安全装备。"
+  },
+  "chemistry-chemists": {
+   "text": "说出一位著名的化学家。",
+   "rules": "从炼金术士开始，任何因化学研究而出名的人。只说姓氏也可以。"
+  },
+  "chemistry-gases": {
+   "text": "说出一种气体。",
+   "rules": "任何在室温下是气体的物质，用名称或化学式都可以，还有常见的混合气体以及任何通常被称为\"气\"的东西。"
+  },
+  "chemistry-plastics": {
+   "text": "说出一种塑料或其他聚合物。",
+   "rules": "任何塑料、合成纤维、橡胶或天然聚合物，用化学名、通用名或品牌名都可以。"
+  },
+  "chemistry-organic-families": {
+   "text": "说出一类有机化合物或一个官能团。",
+   "rules": "任何一类碳化合物，或决定这一类的原子团，比如最简单成员是甲烷的那一族。"
+  },
+  "chemistry-metals": {
+   "text": "说出一种金属。",
+   "rules": "任何金属元素，或钢、青铜这样的日常金属混合物。只说化学符号不算。"
+  },
+  "chemistry-gemstones": {
+   "text": "说出一种宝石。",
+   "rules": "任何宝石：贵重或半贵重宝石、珍珠和琥珀这样的有机宝石、立方氧化锆这样的合成宝石，以及著名的单颗宝石。红宝石这样有名字的变种与其矿物分开计算。金属和人造玻璃不算。"
+  },
+  "chemistry-rocks": {
+   "text": "说出一种岩石。",
+   "rules": "任何一种岩石，火成岩、沉积岩或变质岩，包括几大类、有名字的建筑石材、火山玻璃和来自太空的岩石。矿物、松散沉积物和人造的东西不算。"
+  },
+  "chemistry-poisons": {
+   "text": "说出一种毒物。",
+   "rules": "任何毒物、毒素、毒液或毒气，天然的或人造的都算。有毒植物和真菌按名称算，比如毒芹；有毒动物按其毒液算。日常药物不算。"
+  },
+  "chemistry-units": {
+   "text": "说出一个计量单位。",
+   "rules": "任何用来测量东西的单位：长度、质量、时间、温度、能量、数据等等。千米这样带前缀的单位也算。"
+  },
+  "chemistry-household-chemicals": {
+   "text": "说出一种家里可能有的化学品或产品。",
+   "rules": "任何家用化学品、清洁用品或厨房用品，用化学名、日常名或品牌名都可以。"
+  },
+  "chemistry-things-that-burn": {
+   "text": "说出一样容易燃烧、或人们故意烧的东西。",
+   "rules": "任何易燃材料、燃料或人们烧的东西，从木头到火箭燃料。"
+  },
+  "chemistry-reaction-types": {
+   "text": "说出一种化学反应或化学变化。",
+   "rules": "任何一种化学反应或化学变化，用课本上的名称或日常叫法都可以。"
+  },
+  "chemistry-lab-safety": {
+   "text": "说出一条实验室安全规则或一件安全装备。",
+   "rules": "学校或真正实验室里的任何安全规则、防护装备或安全设施。"
+  },
+  "chemistry-common-compounds": {
+   "text": "说出一种化合物，用日常名称或化学名称都可以。",
+   "rules": "任何化合物（两种或更多元素结合而成），用日常名称、化学名称或化学式都可以。"
+  },
+  "chemistry-famous-scientists": {
+   "text": "说出一位任何领域的著名科学家。",
+   "rules": "任何以发现而闻名的真实科学家、数学家、发明家或博物学家，在世或已故。"
+  },
+  "chemistry-fuels": {
+   "text": "说出一种燃料或能源。",
+   "rules": "任何燃料，或任何用来产生热、光、动力或运动的能源。"
+  },
+  "chemistry-acidic-things": {
+   "text": "说出一样酸性的东西，或一样碱性的东西。",
+   "rules": "任何呈酸性或碱性的日常物质、食物或化学品。"
+  },
+  "chemistry-words": {
+   "text": "说出一个化学课上会学到的词。",
+   "rules": "学校化学课中的任何术语或概念，用通常的名称。"
+  },
+  "chemistry-things-that-dissolve": {
+   "text": "说出一样能溶于水的东西。",
+   "rules": "从糖到气体，任何能溶于水（或大部分能溶）的东西。"
+  },
+  "chemistry-made-from-oil": {
+   "text": "说出一样用原油制成的东西。",
+   "rules": "任何用原油（石油）或其化学成分制成的燃料、材料或产品。"
+  },
+  "chemistry-science-demos": {
+   "text": "说出一个有趣的科学实验或演示。",
+   "rules": "任何有名的课堂、厨房或令人惊叹的科学实验或演示，用任何常见名称都可以。"
+  },
+  "chemistry-element-names": {
+   "text": "说出一种以地名、人名或神名命名的化学元素。",
+   "rules": "任何名称来自某个地方、某位科学家或人物、或某位神或神话人物的元素。"
+  },
+  "chemistry-body-elements": {
+   "text": "说出一种人体中含有的化学元素。",
+   "rules": "人体中以天然、可测量的量存在的任何元素，说名称或符号都可以。"
+  },
+  "chemistry-discoveries": {
+   "text": "说出一项化学上的伟大发现或发明。",
+   "rules": "从火到塑料，任何由化学家发现或发明的物质、材料、工艺或思想。"
+  },
+  "chemistry-women-in-science": {
+   "text": "说出一位科学或数学领域的著名女性。",
+   "rules": "任何以科学、医学、数学或工程方面的成就而知名的女性，过去或现在的都算，说名字。"
+  },
+  "chemistry-nobel-physics": {
+   "text": "说出一位诺贝尔物理学奖得主。",
+   "rules": "从 1901 年第一届到 2026 年的任何诺贝尔物理学奖得主。除非两位得主同姓，否则只说姓氏就够了。"
+  },
+  "chemistry-famous-equations": {
+   "text": "说出一个著名的方程或公式。",
+   "rules": "数学、科学或金融中任何有名的方程、公式或恒等式，说名称或写出来都可以。"
+  },
+  "chemistry-scientific-laws": {
+   "text": "说出一个科学定律、原理或理论。",
+   "rules": "物理、化学、生物或天文学中任何有名字的定律、原理、理论或效应。"
+  },
+  "chemistry-glowing-things": {
+   "text": "说出一样在黑暗中会发光的东西。",
+   "rules": "任何在黑暗中自己发光、充能后发光或以发光闻名的生物、物质或物体。"
+  },
+  "chemistry-fabrics": {
+   "text": "说出一种布料。",
+   "rules": "任何布料，天然或合成，梭织、针织或毡制，包括有名字的织法和蕾丝。皮革、毛皮和佩斯利之类的图案不算。"
+  },
+  "chemistry-vitamins": {
+   "text": "说出一种身体需要的维生素或矿物质。",
+   "rules": "任何维生素（用字母或化学名都可以），或身体需要的任何膳食矿物质或微量元素。"
+  },
+  "chemistry-famous-diamonds": {
+   "text": "说出一颗著名的钻石。",
+   "rules": "历史或传说中任何有名字的钻石，说它的名字。"
+  },
+  "chemistry-clouds": {
+   "text": "说出一种云。",
+   "rules": "任何一种云：十种基本云型及其种、变种和附属特征，航迹云之类的特殊云，以及雾（即贴地的云）。太空中的云和从云中降落的天气现象不算。"
+  },
+  "chemistry-things-that-melt": {
+   "text": "说出一样受热会熔化的东西。",
+   "rules": "在厨房、热车里、锻炉或火山中，任何受热时从固体变成液体的东西。"
+  },
+  "chemistry-kitchen-chemistry": {
+   "text": "说出一种在厨房里能看到的化学变化。",
+   "rules": "在家烹饪、清洁或储存食物时发生的任何化学反应或变化。"
+  },
+  "chemistry-fireworks": {
+   "text": "说出一种用来给烟花上色的化学元素，或它产生的颜色。",
+   "rules": "任何用来让烟花呈现颜色或火花的元素，或它带来的颜色。"
+  },
+  "chemistry-liquids": {
+   "text": "说出一样在室温下是液体的东西。",
+   "rules": "任何在常温下为液体的物质或日常物品。"
+  },
+  "chemistry-things-that-float": {
+   "text": "说出一样能浮在水上的东西。",
+   "rules": "任何因为密度较小或含有空气而能浮在淡水或盐水上的东西。"
+  },
+  "chemistry-natural-materials": {
+   "text": "说出一种人们用来制作东西的天然材料。",
+   "rules": "任何来自自然（植物、动物或大地）并被用来制作东西的材料。"
+  },
+  "chemistry-conductors": {
+   "text": "说出一样能导电的东西。",
+   "rules": "任何能让电流通过的材料或物体，导电良好或至少能导一点电都算。"
+  },
+  "chemistry-mixtures": {
+   "text": "说出一种混合物。",
+   "rules": "任何由两种或更多物质混合而成、但没有发生化学结合的物质或东西。"
+  },
+  "chemistry-magnetic": {
+   "text": "说出一样能被磁铁吸住的东西。",
+   "rules": "任何能被磁铁吸引的材料或日常物品。"
+  },
+  "chemistry-radioactive": {
+   "text": "说出一样有放射性的东西。",
+   "rules": "任何会放出辐射（哪怕极微量）的元素、材料、物体或地方。"
+  },
+  "chemistry-made-of-metal": {
+   "text": "说出一样用金属做的东西。",
+   "rules": "任何主要由金属制成的日常物品。"
+  },
+  "chemistry-minerals": {
+   "text": "说出一种矿物。",
+   "rules": "任何天然矿物，用矿物名或常见的宝石名、矿石名都可以。自然元素也算。"
+  },
+  "chemistry-measuring-instruments": {
+   "text": "说出一种用于测量的仪器或工具。",
+   "rules": "任何用来测量东西的设备、仪表、计量器或工具：长度、时间、重量、热、压力、速度、声音等等。"
+  },
+  "chemistry-simple-machines": {
+   "text": "说出一种简单机械，或一样起简单机械作用的日常物品。",
+   "rules": "六种经典简单机械之一，或主要起杠杆、轮轴、滑轮、斜面、楔子或螺旋作用的常见物品。"
+  },
+  "chemistry-planets": {
+   "text": "说出一颗行星。",
+   "rules": "太阳系的任何行星或矮行星，或其他恒星有名字的行星。小说里的行星、卫星和恒星不算。"
+  },
+  "chemistry-space-things": {
+   "text": "说出一样太空中可能有的东西。",
+   "rules": "外太空中的任何东西，或人们送上太空的任何东西，用日常叫法回答。"
+  },
+  "chemistry-shiny-things": {
+   "text": "说出一样闪亮的东西。",
+   "rules": "人们通常想象中任何闪亮、光滑、闪闪发光或锃亮的东西。"
+  },
+  "chemistry-hot-things": {
+   "text": "说出一样热的东西。",
+   "rules": "人们通常想象中任何热的东西、产生热的东西或炎热的地方。"
+  },
+  "chemistry-cold-things": {
+   "text": "说出一样冷的东西。",
+   "rules": "人们通常想象中任何冷的东西、能保冷的东西或寒冷的地方。"
+  },
+  "chemistry-sticky-things": {
+   "text": "说出一样黏糊糊的东西。",
+   "rules": "任何会粘在手指或别的东西上的、黏的、胶状的或黏稠的东西。"
+  },
+  "chemistry-smelly-things": {
+   "text": "说出一样有气味的东西。",
+   "rules": "任何气味浓烈、人们会说\"有味儿\"的东西，好闻难闻都算，用日常叫法回答。"
+  },
+  "chemistry-constellations": {
+   "text": "说出一个星座。",
+   "rules": "88 个正式星座中的任何一个。英文俗名也算，比如 Great Bear（大熊座）或 Southern Cross（南十字座）。"
+  },
+  "chemistry-moons": {
+   "text": "说出太阳系中的一颗卫星。",
+   "rules": "行星、矮行星或小行星的任何有名字的卫星。地球自己的月亮也算。"
+  },
+  "chemistry-stars": {
+   "text": "说出一颗太阳以外的恒星。",
+   "rules": "除太阳以外的任何恒星，活着的或已死亡的：传统名、国际天文学联合会正式名，或半人马座 α 这样知名的星表名。行星、褐矮星、黑洞、星团和星系不算。"
+  },
+  "chemistry-comets": {
+   "text": "说出一颗彗星。",
+   "rules": "任何有名字或编号的彗星，从哈雷彗星到最新发现的，包括以年份命名的大彗星和来自其他恒星的访客，比如\"奥陌陌\"（'Oumuamua）。小行星和流星雨不算。"
+  },
+  "chemistry-space-missions": {
+   "text": "说出一项太空任务或一艘航天器。",
+   "rules": "任何机构或公司的载人或无人航天器或任务，已经飞过或尚待发射的都算，每个编号的任务单独计算。火箭和发射前就取消的任务不算。"
+  },
+  "chemistry-telescopes": {
+   "text": "说出一台著名的望远镜或一座天文台。",
+   "rules": "任何著名的望远镜、太空望远镜或天文台，说名称。"
+  },
+  "chemistry-galaxies-and-nebulae": {
+   "text": "说出一个星系、星云或星团。",
+   "rules": "任何有名字的星系、星云、超新星遗迹或星团，用名称或 M31、NGC 7293 这样的星表编号都可以。"
+  },
+  "chemistry-dinosaurs": {
+   "text": "说出一种恐龙。",
+   "rules": "任何恐龙属。会飞的翼龙和会游泳的蛇颈龙不是恐龙。严格来说鸟类是。"
+  },
+  "chemistry-astronomers": {
+   "text": "说出一位著名的天文学家或天体物理学家。",
+   "rules": "任何时代以研究天空而闻名的真实人物：天文学家、天体物理学家、宇宙学家和著名的业余爱好者。"
+  },
+  "chemistry-colours": {
+   "text": "说出一种颜色。",
+   "rules": "任何有名字的颜色或色调，包括颜料、色素、染料和纹章色。图案和质感，比如格子呢或亮光，不算。"
+  },
+  "chemistry-butterflies-moths": {
+   "text": "说出一种蝴蝶或蛾子。",
+   "rules": "任何蝴蝶或蛾，用常用名或学名都可以。"
+  },
+  "chemistry-plant-parts": {
+   "text": "说出植物的一个部分。",
+   "rules": "从根到种子，植物或花的任何部分或结构。"
+  },
+  "chemistry-natural-disaster-types": {
+   "text": "说出一种自然灾害，或一场著名的自然灾害。",
+   "rules": "任何可能造成灾害的自然灾害类型，或一场具体的、有名的自然灾害，用名称、地点或年份都可以。"
+  },
+  "chemistry-houseplants": {
+   "text": "说出一种室内盆栽植物。",
+   "rules": "任何常在室内盆栽的植物，用常用名或店里卖的属名都可以。"
+  },
+  "chemistry-eucalypts": {
+   "text": "说出一种桉树（gum tree）。",
+   "rules": "任何桉属、伞房桉属或杯果木属的物种，用常用名或学名都可以。"
+  },
+  "chemistry-australian-wildflowers": {
+   "text": "说出一种澳大利亚野花。",
+   "rules": "任何以花闻名的澳大利亚原生开花植物，用常用名或园艺上用的属名都可以。"
+  },
+  "chemistry-berries": {
+   "text": "说出一种浆果。",
+   "rules": "任何通常被叫作浆果（berry）的果实，野生或种植的都算，包括澳大利亚本土浆果。葡萄、番茄这样植物学上的浆果也算。"
+  },
+  "chemistry-citrus-fruits": {
+   "text": "说出一种柑橘类水果。",
+   "rules": "任何柑橘类水果或品种，包括杂交种、澳大利亚本土柑橘以及有名字的橙、柠檬和柑橘品种。"
+  },
+  "chemistry-tropical-fruits": {
+   "text": "说出一种热带水果。",
+   "rules": "任何主要在热带或亚热带种植的水果，用常用名回答。"
+  },
+  "chemistry-coral-reef-animals": {
+   "text": "说出一种生活在珊瑚礁的动物。",
+   "rules": "任何生活在珊瑚礁上或周围的动物，用日常名称回答。"
+  },
+  "chemistry-black-things": {
+   "text": "说出一样通常是黑色的东西。",
+   "rules": "人们通常想象中任何黑色或大部分是黑色的东西。"
+  },
+  "chemistry-blue-things": {
+   "text": "说出一样通常是蓝色的东西。",
+   "rules": "人们通常想象中任何蓝色或大部分是蓝色的东西。"
+  },
+  "chemistry-brown-things": {
+   "text": "说出一样通常是棕色的东西。",
+   "rules": "人们通常想象中任何棕色或大部分是棕色的东西。"
+  },
+  "chemistry-green-things": {
+   "text": "说出一样通常是绿色的东西。",
+   "rules": "人们通常想象中任何绿色或大部分是绿色的东西。"
+  },
+  "chemistry-orange-things": {
+   "text": "说出一样通常是橙色的东西。",
+   "rules": "人们通常想象中任何橙色或大部分是橙色的东西。"
+  },
+  "chemistry-pink-things": {
+   "text": "说出一样通常是粉色的东西。",
+   "rules": "人们通常想象中任何粉色或大部分是粉色的东西。"
+  },
+  "chemistry-purple-things": {
+   "text": "说出一样通常是紫色的东西。",
+   "rules": "人们通常想象中任何紫色、紫罗兰色或淡紫色、或大部分是这些颜色的东西。"
+  },
+  "chemistry-red-things": {
+   "text": "说出一样通常是红色的东西。",
+   "rules": "人们通常想象中任何红色或大部分是红色的东西。"
+  },
+  "chemistry-white-things": {
+   "text": "说出一样通常是白色的东西。",
+   "rules": "人们通常想象中任何白色或大部分是白色的东西。"
+  },
+  "chemistry-yellow-things": {
+   "text": "说出一样通常是黄色的东西。",
+   "rules": "人们通常想象中任何黄色或大部分是黄色的东西。"
+  }
+ }
+}

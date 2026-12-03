@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "psychology",
+ "prompts": {
+  "psychology-phobias": {
+   "text": "说出一种恐惧症。",
+   "rules": "任何有名称的恐惧症，用它以 -phobia 结尾的名称。开玩笑编出来的恐惧症不算。"
+  },
+  "psychology-brain-parts": {
+   "text": "说出人脑的一个部位。",
+   "rules": "人脑任何有名称的部位：脑叶、脑回、神经核、脑室以及包裹大脑的膜。单个细胞和离开大脑的神经不算。"
+  },
+  "psychology-psychologists": {
+   "text": "说出一位著名的心理学家或精神病学家。",
+   "rules": "任何以研究心灵或行为而闻名的人。说姓氏就可以。"
+  },
+  "psychology-disorders": {
+   "text": "说出一种心理健康问题或心理障碍。",
+   "rules": "任何公认的精神、神经发育或行为障碍，用临床名称或通俗名称。"
+  },
+  "psychology-emotions": {
+   "text": "说出一种情绪。",
+   "rules": "一个人可能有的任何感受或心境，包括从其他语言借来的词。"
+  },
+  "psychology-experiments": {
+   "text": "说出一个著名的心理学实验或研究。",
+   "rules": "心理学中任何知名的实验、研究或案例，用通常的名称或研究者的名字。"
+  },
+  "psychology-therapies": {
+   "text": "说出一种疗法或心理治疗。",
+   "rules": "任何谈话疗法、行为技术、药物类别或其他心理治疗方法。"
+  },
+  "psychology-biases-defences": {
+   "text": "说出一种防御机制或认知偏差。",
+   "rules": "心灵保护自己免受不适的任何方式，或人们思考和判断中的任何系统性错误。"
+  },
+  "psychology-approaches": {
+   "text": "说出心理学的一个分支或学派。",
+   "rules": "心理学中的任何领域、专业、取向或视角。"
+  },
+  "psychology-senses": {
+   "text": "说出人的一种感觉。",
+   "rules": "传统五感中的任何一种，或身体拥有的任何其他感觉，比如让你保持直立、或告诉你饿了的感觉。科学名称也可以。"
+  },
+  "psychology-personality-traits": {
+   "text": "说出一种性格特质。",
+   "rules": "一个人性格或气质中任何持久的品质，好的或坏的，用日常说法或心理学术语。"
+  },
+  "psychology-dreams": {
+   "text": "说出一种常见的梦，或人们常梦到的东西。",
+   "rules": "很多人都说做过的任何梦，或梦中常出现的东西或情景。"
+  },
+  "psychology-sleep": {
+   "text": "说出一样与睡眠有关的东西。",
+   "rules": "任何与睡眠有关的词、阶段、障碍、习惯、物品或事物。"
+  },
+  "psychology-study-tips": {
+   "text": "说出一种更好地学习或记忆的方法。",
+   "rules": "任何帮助人们学习和记忆的学习技巧、记忆窍门或习惯。"
+  },
+  "psychology-stress-relief": {
+   "text": "说出一种人们应对压力的方法。",
+   "rules": "人们应对压力、担忧或糟糕的一天的任何健康方法。"
+  },
+  "psychology-body-language": {
+   "text": "说出一种肢体语言及其可能的含义。",
+   "rules": "人们用身体发出的任何手势、表情、姿势或信号，说名称或它所表达的意思。"
+  },
+  "psychology-everyday-words": {
+   "text": "说出一个人们在日常生活中使用的心理学词汇。",
+   "rules": "任何已进入日常用语的心理学词或短语，用得准确与否都算。"
+  },
+  "psychology-baby-milestones": {
+   "text": "说出婴儿或幼儿发育中的一个里程碑。",
+   "rules": "大多数婴幼儿在成长中会达到的任何技能或阶段，从微笑到阅读。"
+  },
+  "psychology-mental-health-help": {
+   "text": "说出一个在澳大利亚帮助心理健康的人、服务或机构。",
+   "rules": "在澳大利亚支持人们心理健康的任何专业人员、服务、慈善机构、热线或项目。"
+  },
+  "psychology-illusions": {
+   "text": "说出一种视错觉或感官把戏。",
+   "rules": "任何有名称的视错觉、著名的双关图，或知觉上的把戏。"
+  },
+  "psychology-social": {
+   "text": "说出一个社会心理学中的观念或效应。",
+   "rules": "任何关于人们在他人身边如何思考、感受和行动的概念、效应或发现。"
+  },
+  "psychology-intelligences": {
+   "text": "说出一种智能或聪明的方式。",
+   "rules": "任何类型的智能、心智能力或天赋，包括霍华德·加德纳的多元智能，用任何名称。"
+  },
+  "psychology-happiness": {
+   "text": "说出一样让人快乐的东西。",
+   "rules": "任何通常能提升人们心情或让人更快乐的东西，大的或小的。"
+  },
+  "psychology-common-fears": {
+   "text": "说出一样很多人害怕的东西。",
+   "rules": "任何常见的恐惧，用平常话说。恐惧症名称也算。"
+  },
+  "psychology-brain-chemicals": {
+   "text": "说出大脑或身体中的一种化学信使：影响情绪的神经递质或激素。",
+   "rules": "任何影响情绪、思维或行为的神经递质、激素或其他化学信使。"
+  },
+  "psychology-fictional-therapists": {
+   "text": "说出一位虚构的心理学家、精神病学家或治疗师。",
+   "rules": "书籍、电影、电视剧、游戏或漫画中的任何治疗师、辅导员、心理学家或精神病学家。"
+  },
+  "psychology-learning": {
+   "text": "说出一个学习与条件反射心理学中的词或观念。",
+   "rules": "行为主义、条件反射或学习研究中的任何术语、效应或著名观念。"
+  },
+  "psychology-motivators": {
+   "text": "说出一样激励人们努力工作的东西。",
+   "rules": "任何驱使人们付出努力的奖励、目标、感受或需要。"
+  },
+  "psychology-memory": {
+   "text": "说出一种记忆，或一个与记住和遗忘有关的词。",
+   "rules": "任何类型的记忆、记忆过程、记忆问题或效应，用日常或科学名称。"
+  },
+  "psychology-personality-tests": {
+   "text": "说出一种性格测试、性格类型或心理测验。",
+   "rules": "任何性格测试或模型，它把人分成的任何类型，或任何知名的心理测验。"
+  },
+  "psychology-statistics-terms": {
+   "text": "说出一个统计学术语。",
+   "rules": "统计或概率中使用的任何词或短语，用通常的名称。"
+  },
+  "psychology-superstitions": {
+   "text": "说出一种迷信。",
+   "rules": "任何常见的迷信、吉利或不吉利的信念或仪式，用几个词描述。"
+  },
+  "psychology-bad-habits": {
+   "text": "说出一个人们想改掉的坏习惯。",
+   "rules": "人们常想戒掉的任何常见坏习惯。"
+  },
+  "psychology-pet-peeves": {
+   "text": "说出一件常见的让人恼火的小事。",
+   "rules": "任何常让人心烦的日常小事。"
+  },
+  "psychology-first-impressions": {
+   "text": "说出一种给人留下好的第一印象的方法。",
+   "rules": "任何能让别人在初次见面时对你有好感的行为、习惯或选择。"
+  },
+  "psychology-procrastination": {
+   "text": "说出一件人们不做该做的事时去做的事。",
+   "rules": "人们拖延或让自己从任务中分心的任何方式。"
+  },
+  "psychology-nervous-habits": {
+   "text": "说出一件人们紧张时会做的事。",
+   "rules": "人们紧张或焦虑时常有的任何行为或身体反应。"
+  },
+  "psychology-experiment-animals": {
+   "text": "说出一种在著名心理学研究中使用过的动物。",
+   "rules": "任何在知名心理学或行为实验中使用过的动物，说物种或研究。"
+  },
+  "psychology-signs-of-lying": {
+   "text": "说出一样人们认为是说谎迹象的东西。",
+   "rules": "人们普遍认为会暴露说谎者的任何行为，不论科学是否支持。"
+  },
+  "psychology-collecting": {
+   "text": "说出一样人们收集的东西。",
+   "rules": "人们常作为爱好收集的任何物品。"
+  },
+  "psychology-addictions": {
+   "text": "说出一样人们可能上瘾的东西。",
+   "rules": "人们可能上瘾或依赖的任何物质或活动。"
+  },
+  "psychology-resolutions": {
+   "text": "说出一个常见的新年愿望。",
+   "rules": "人们常作为新年愿望设定的任何目标。"
+  },
+  "psychology-good-friend": {
+   "text": "说出好朋友的一种品质。",
+   "rules": "任何让人成为好朋友的品质、习惯或行为。"
+  },
+  "psychology-when-bored": {
+   "text": "说出一件人们无聊时会做的事。",
+   "rules": "人们无聊时常做的任何活动。"
+  },
+  "psychology-mood": {
+   "text": "说出一样能改变你心情的东西。",
+   "rules": "任何能让人感到更开心、更难过、更平静、更烦躁或更焦虑的东西。"
+  },
+  "psychology-show-love": {
+   "text": "说出一种人们表达关心的方式。",
+   "rules": "人们向家人、朋友或伴侣表达爱、关心或感情的任何方式。"
+  },
+  "psychology-good-leader": {
+   "text": "说出好领导的一种品质。",
+   "rules": "任何让人成为好领导的品质、技能或习惯。"
+  },
+  "psychology-makes-people-laugh": {
+   "text": "说出一样经常让人发笑的东西。",
+   "rules": "任何通常让人发笑的东西。"
+  },
+  "psychology-join-groups": {
+   "text": "说出一个人们加入团体、俱乐部或队伍的理由。",
+   "rules": "人们加入团体、俱乐部、队伍或社群的任何理由。"
+  },
+  "psychology-fitting-in": {
+   "text": "说出一件人们为了合群而做的事。",
+   "rules": "人们为融入群体或随大流常做的任何事。"
+  },
+  "psychology-makes-people-angry": {
+   "text": "说出一样让人生气的东西。",
+   "rules": "任何常见的引起愤怒、恼火或挫败感的原因。"
+  },
+  "psychology-jump-with-fright": {
+   "text": "说出一样会把人吓一跳的东西。",
+   "rules": "任何通常让人受惊或吓一跳的东西。"
+  },
+  "psychology-get-to-know-you": {
+   "text": "说出一个人们用来认识某人的问题。",
+   "rules": "人们结识新朋友或想更了解某人时常问的任何问题。"
+  },
+  "psychology-compliments": {
+   "text": "说出一句称赞别人的好话。",
+   "rules": "人们常说的任何好听的话或称赞，用原话或意思都可以。"
+  },
+  "psychology-daydreams": {
+   "text": "说出一样人们常白日做梦想到的东西。",
+   "rules": "任何常见的白日梦、幻想或人们走神时想到的东西。"
+  },
+  "psychology-reasons-to-cry": {
+   "text": "说出一个人们哭的理由。",
+   "rules": "任何通常让人哭的原因、感受或事件，快乐的或悲伤的都算。"
+  },
+  "psychology-cheer-someone-up": {
+   "text": "说出一种让人振作起来的方法。",
+   "rules": "人们常用来让别人心情好起来的任何善意举动、礼物或活动。"
+  },
+  "psychology-jealous": {
+   "text": "说出一样人们常嫉妒的东西。",
+   "rules": "人们常对别人感到嫉妒或羡慕的任何东西。"
+  },
+  "psychology-big-decisions": {
+   "text": "说出一个人生中的重大决定。",
+   "rules": "人们常面临的任何重大人生选择。"
+  },
+  "psychology-guilty-pleasures": {
+   "text": "说出一种\"罪恶的快乐\"。",
+   "rules": "任何人们喜欢、但又觉得有点不好意思或内疚的、无害的小事。"
+  },
+  "psychology-horror-films": {
+   "text": "说出一部恐怖电影。",
+   "rules": "任何国家、任何年代的恐怖电影，说片名。续集和翻拍也算。"
+  },
+  "psychology-divination-methods": {
+   "text": "说出一种人们试图预知未来的方法。",
+   "rules": "任何占卜或预言方法，说名称，包括以 -mancy 结尾的词。"
+  },
+  "psychology-magicians": {
+   "text": "说出一位著名的魔术师或幻术师。",
+   "rules": "任何舞台魔术师、幻术师、脱逃术表演者或读心术者，过去或现在的都算，说名字。"
+  },
+  "psychology-good-teacher": {
+   "text": "说出好老师的一种品质。",
+   "rules": "任何让人成为好老师的品质、技能或习惯。"
+  },
+  "psychology-first-day-worries": {
+   "text": "说出一件人们在新学校或新工作第一天会担心的事。",
+   "rules": "人们刚到一个新地方时常有的任何担忧。"
+  },
+  "psychology-late-excuses": {
+   "text": "说出一个人们迟到时的借口。",
+   "rules": "人们迟到时常给出的任何借口或理由。"
+  },
+  "psychology-good-habits": {
+   "text": "说出一个人们想养成的好习惯。",
+   "rules": "人们想纳入日常生活的任何健康、有用或善良的习惯。"
+  },
+  "psychology-good-team": {
+   "text": "说出一样让团队合作顺利的东西。",
+   "rules": "任何帮助团队、小组或班级合作顺利的品质、习惯或技能。"
+  },
+  "psychology-embarrassing": {
+   "text": "说出一件让人尴尬的事。",
+   "rules": "任何让人感到尴尬的常见情况、错误或时刻。"
+  },
+  "psychology-often-forget": {
+   "text": "说出一样人们常忘记的东西。",
+   "rules": "人们常忘记的任何东西、任务或细节。"
+  },
+  "psychology-comedians": {
+   "text": "说出一位著名的喜剧演员。",
+   "rules": "任何以喜剧最为人知的单口、小品或喜剧表演者，过去或现在的都算，用名字或著名艺名。"
+  },
+  "psychology-haunted-places": {
+   "text": "说出一个据说闹鬼的地方。",
+   "rules": "任何以闹鬼而闻名的真实建筑、船只、城镇或地点，说名称。"
+  },
+  "psychology-film-directors": {
+   "text": "说出一位著名的电影导演。",
+   "rules": "任何国家、过去或现在的任何长片导演，说名字。"
+  },
+  "psychology-make-friends": {
+   "text": "说出一种交新朋友的方法。",
+   "rules": "人们结识他人并成为朋友的任何常见方式。"
+  },
+  "psychology-when-happy": {
+   "text": "说出一件人们开心时会做的事。",
+   "rules": "人们开心时常做、常说或常表现出的任何事。"
+  },
+  "psychology-read-a-face": {
+   "text": "说出一样常常能从别人脸上看出来的东西。",
+   "rules": "人们常能从一张脸或面部表情上读出的任何感受、状态或事实。"
+  },
+  "psychology-remember-names": {
+   "text": "说出一种记住别人名字的方法。",
+   "rules": "人们用来记住新认识的人名字的任何窍门、习惯或工具。"
+  },
+  "psychology-cosy": {
+   "text": "说出一样让地方感觉温馨的东西。",
+   "rules": "任何通常让房间或地方感觉温暖、安全和舒适的东西。"
+  },
+  "psychology-scary-music": {
+   "text": "说出一样让音乐或配乐听起来吓人的东西。",
+   "rules": "任何让音乐、电影或游戏感觉诡异或恐怖的声音、乐器、技巧或效果。"
+  },
+  "psychology-good-listener": {
+   "text": "说出一件善于倾听的人会做的事。",
+   "rules": "任何表明你真的在听对方说话的习惯或技能。"
+  },
+  "psychology-soft-things": {
+   "text": "说出一样柔软的东西。",
+   "rules": "任何摸起来、捏起来或抱起来柔软的东西，按人们通常的想象。"
+  },
+  "psychology-loud-things": {
+   "text": "说出一样很吵的东西。",
+   "rules": "任何发出很大声音的东西，按人们通常的想象。"
+  },
+  "psychology-fast-things": {
+   "text": "说出一样很快的东西。",
+   "rules": "任何以速度快而闻名的东西，从动物和交通工具到人和角色。"
+  },
+  "psychology-rooms": {
+   "text": "说出房子里的一个房间。",
+   "rules": "房子或住宅中任何房间或封闭空间，豪华或简朴都算，用英式、澳式或美式名称。家具和整栋建筑不算。"
+  },
+  "psychology-catching-things": {
+   "text": "说出一样不需要病菌就能在人与人之间传播的东西。",
+   "rules": "任何不靠感染就容易从一个人传给其他人的感受、行为、习惯或观念。"
+  },
+  "psychology-mirror-test": {
+   "text": "说出一种显示出能在镜子中认出自己迹象的动物。",
+   "rules": "任何在科学研究中通过或部分通过镜子自我识别测试的动物。人类从大约 18 个月大开始算。"
+  },
+  "psychology-thinking-hard": {
+   "text": "说出一件人们苦思时会做的事。",
+   "rules": "人们专心或琢磨问题时常有的任何习惯、手势或面部表情。"
+  },
+  "psychology-makes-you-sleepy": {
+   "text": "说出一样让人犯困的东西。",
+   "rules": "任何通常让人昏昏欲睡或疲倦的活动、食物、状况、声音或身体过程。"
+  },
+  "psychology-grabs-attention": {
+   "text": "说出一样能立刻抓住人们注意力的东西。",
+   "rules": "任何往往让人立刻看过去、听过去或注意到的声音、景象、词语或事件。"
+  },
+  "psychology-feeling-words": {
+   "text": "说出一个其他语言中表示某种感受、而英语没有对应单词的词。",
+   "rules": "任何常被说成难以翻译的、表示情绪、心境或心理状态的非英语词，即使英语后来已经借用。"
+  }
+ }
+}
