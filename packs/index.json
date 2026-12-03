@@ -153,8 +153,8 @@
    "order": 13,
    "asOf": "2026-11-30",
    "file": "statistics.json",
-   "prompts": 38,
-   "answers": 5292
+   "prompts": 90,
+   "answers": 8527
   },
   {
    "id": "biology",
@@ -165,8 +165,8 @@
    "order": 14,
    "asOf": "2026-11-30",
    "file": "biology.json",
-   "prompts": 43,
-   "answers": 11570
+   "prompts": 90,
+   "answers": 17440
   },
   {
    "id": "esl",

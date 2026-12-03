@@ -1,0 +1,867 @@
+{
+ "id": "statistics-long-things",
+ "text": "Name something that is long.",
+ "category": "misc",
+ "flavor": "It goes on and on and on. The longest things in the deep have no end that anyone has found.",
+ "rules": "Anything known for being long, as people usually picture it: animals, objects, places or bits of things.",
+ "answers": [
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Python",
+    "Pythons",
+    "Anaconda",
+    "Boa",
+    "Boa constrictor",
+    "Snak"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes",
+    "Giraffe neck",
+    "Giraffe's neck",
+    "Giraf",
+    "Girafe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Train",
+   "aliases": [
+    "Trains",
+    "Freight train",
+    "Goods train",
+    "Long train",
+    "Coal train"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rope",
+   "aliases": [
+    "Ropes",
+    "String",
+    "Piece of string",
+    "Cord",
+    "Twine",
+    "Ball of string"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Road",
+   "aliases": [
+    "Roads",
+    "Highway",
+    "Freeway",
+    "Motorway",
+    "Street",
+    "Long road",
+    "Bruce Highway",
+    "Highway 1"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "River",
+   "aliases": [
+    "Rivers",
+    "Nile",
+    "Amazon",
+    "Amazon River",
+    "Murray",
+    "Murray River",
+    "Mississippi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Long hair",
+    "Rapunzel",
+    "Rapunzel's hair",
+    "Plait",
+    "Ponytail",
+    "Braid",
+    "Dreadlocks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hose",
+   "aliases": [
+    "Garden hose",
+    "Hoses",
+    "Fire hose",
+    "Hosepipe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ruler",
+   "aliases": [
+    "Rulers",
+    "Metre ruler",
+    "Metre stick",
+    "Tape measure",
+    "Measuring tape",
+    "Ruller"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pencil",
+   "aliases": [
+    "Pencils",
+    "Pen",
+    "Pens",
+    "Crayon",
+    "Pencel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spaghetti",
+   "aliases": [
+    "Noodles",
+    "Pasta",
+    "Linguine",
+    "Fettuccine",
+    "Spagetti",
+    "Spahgetti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Worms",
+    "Earthworm",
+    "Earthworms",
+    "Giant earthworm",
+    "Tapeworm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Eels",
+    "Moray eel",
+    "Electric eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Alligator",
+    "Gator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Whales",
+    "Blue whale",
+    "Blue whales"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridge",
+   "aliases": [
+    "Bridges",
+    "Sydney Harbour Bridge",
+    "Golden Gate Bridge",
+    "Long bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tunnel",
+   "aliases": [
+    "Tunnels",
+    "Harbour Tunnel",
+    "Train tunnel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Wall of China",
+   "aliases": [
+    "Great Wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wall",
+   "aliases": [
+    "Walls",
+    "Fence",
+    "Fences",
+    "Dingo fence",
+    "Dog fence",
+    "Rabbit-proof fence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Limousine",
+   "aliases": [
+    "Limo",
+    "Stretch limo",
+    "Bus",
+    "Bendy bus",
+    "Road train",
+    "Semi-trailer",
+    "Truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ladder",
+   "aliases": [
+    "Ladders",
+    "Extension ladder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stick",
+   "aliases": [
+    "Sticks",
+    "Pole",
+    "Poles",
+    "Broomstick",
+    "Broom",
+    "Mop",
+    "Walking stick",
+    "Flagpole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword",
+   "aliases": [
+    "Swords",
+    "Spear",
+    "Spears",
+    "Lance",
+    "Javelin",
+    "Pole vault pole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baguette",
+   "aliases": [
+    "French stick",
+    "Bread stick",
+    "Breadsticks",
+    "Subway sandwich",
+    "Footlong",
+    "Foot-long sub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sausage",
+   "aliases": [
+    "Sausages",
+    "Snag",
+    "Snags",
+    "Hot dog",
+    "Frankfurt",
+    "Kabana",
+    "Cabanossi",
+    "Salami"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "aliases": [
+    "Bananas",
+    "Carrot",
+    "Carrots",
+    "Cucumber",
+    "Zucchini",
+    "Leek",
+    "Celery",
+    "Corn on the cob",
+    "Bean",
+    "Beans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarf",
+   "aliases": [
+    "Scarves",
+    "Long scarf",
+    "Doctor Who scarf",
+    "Tie",
+    "Necktie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dress",
+   "aliases": [
+    "Gown",
+    "Ball gown",
+    "Wedding dress",
+    "Wedding train",
+    "Veil",
+    "Cape",
+    "Cloak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Long socks",
+    "Knee-high socks",
+    "Stockings",
+    "Tights",
+    "Leggings",
+    "Long pants",
+    "Trousers",
+    "Jeans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Day",
+   "aliases": [
+    "Long day",
+    "Week",
+    "Year",
+    "Summer holidays",
+    "Holidays",
+    "Long weekend",
+    "Winter night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Time",
+   "aliases": [
+    "Forever",
+    "Ages",
+    "Eternity",
+    "A long time",
+    "Century",
+    "Lifetime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Movie",
+   "aliases": [
+    "Long movie",
+    "Film",
+    "Book",
+    "Long book",
+    "Novel",
+    "Story",
+    "Speech",
+    "Lecture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queue",
+   "aliases": [
+    "Line",
+    "Lines",
+    "Queues",
+    "Waiting in line",
+    "Traffic jam",
+    "Traffic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elephant trunk",
+   "aliases": [
+    "Trunk",
+    "Elephant",
+    "Elephants",
+    "Tusks",
+    "Tusk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tail",
+   "aliases": [
+    "Tails",
+    "Long tail",
+    "Kangaroo tail",
+    "Monkey tail",
+    "Peacock tail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legs",
+   "aliases": [
+    "Long legs",
+    "Flamingo legs",
+    "Stilts",
+    "Daddy long legs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neck",
+   "aliases": [
+    "Necks",
+    "Ostrich",
+    "Emu",
+    "Swan",
+    "Flamingo",
+    "Heron",
+    "Llama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosaurs",
+    "Diplodocus",
+    "Brontosaurus",
+    "Argentinosaurus",
+    "Long-neck dinosaur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes",
+    "Millipede",
+    "Millipedes",
+    "Caterpillar",
+    "Caterpillars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Runway",
+   "aliases": [
+    "Runways",
+    "Airstrip",
+    "Racetrack",
+    "Running track",
+    "Track"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jump rope",
+   "aliases": [
+    "Skipping rope",
+    "Long rope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chain",
+   "aliases": [
+    "Chains",
+    "Paper chain",
+    "Daisy chain",
+    "Necklace",
+    "Necklaces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ribbon",
+   "aliases": [
+    "Ribbons",
+    "Streamer",
+    "Streamers",
+    "Tape",
+    "Sticky tape",
+    "Toilet paper",
+    "Toilet roll",
+    "Paper towel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cable",
+   "aliases": [
+    "Cables",
+    "Wire",
+    "Wires",
+    "Extension cord",
+    "Power cord",
+    "Phone cord",
+    "Charger cable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table",
+   "aliases": [
+    "Long table",
+    "Banquet table",
+    "Dining table",
+    "Bench",
+    "Pew",
+    "Church pew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corridor",
+   "aliases": [
+    "Hallway",
+    "Hall",
+    "Hallways",
+    "Corridors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couch",
+   "aliases": [
+    "Sofa",
+    "Long couch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pipe",
+   "aliases": [
+    "Pipes",
+    "Pipeline",
+    "Drainpipe",
+    "Gutter",
+    "Water pipe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coastline",
+   "aliases": [
+    "Coast",
+    "Beach",
+    "Long beach",
+    "Ninety Mile Beach",
+    "Shoreline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain range",
+   "aliases": [
+    "Mountains",
+    "Great Dividing Range",
+    "Andes",
+    "Rocky Mountains",
+    "Himalayas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shadow",
+   "aliases": [
+    "Shadows",
+    "Long shadow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fingernails",
+   "aliases": [
+    "Long nails",
+    "Nails",
+    "Claws",
+    "Fingers",
+    "Long fingers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Ships",
+    "Cruise ship",
+    "Oil tanker",
+    "Tanker",
+    "Container ship",
+    "Canoe",
+    "Kayak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyelashes",
+   "aliases": [
+    "Long eyelashes",
+    "Lashes",
+    "Beard",
+    "Long beard",
+    "Moustache",
+    "Wizard's beard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Escalator",
+   "aliases": [
+    "Escalators",
+    "Travelator",
+    "Conveyor belt",
+    "Lift shaft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roller coaster",
+   "aliases": [
+    "Waterslide",
+    "Slide",
+    "Big slide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish tentacles",
+   "aliases": [
+    "Tentacles",
+    "Tentacle",
+    "Squid",
+    "Giant squid",
+    "Octopus arm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oar",
+   "aliases": [
+    "Oars",
+    "Paddle",
+    "Fishing rod",
+    "Fishing line"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telescope",
+   "aliases": [
+    "Telescopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kite string",
+   "aliases": [
+    "Kite tail",
+    "Kite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightsaber",
+   "aliases": [
+    "Wand",
+    "Magic wand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oarfish",
+   "aliases": [
+    "Giant oarfish",
+    "Ribbon worm",
+    "Bootlace worm",
+    "Lion's mane jellyfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trans-Siberian Railway",
+   "aliases": [
+    "Trans-Siberian",
+    "Indian Pacific",
+    "The Ghan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nullarbor",
+   "aliases": [
+    "Eyre Highway",
+    "Nullarbor Plain",
+    "Stuart Highway",
+    "Route 66"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silk Road",
+   "aliases": [
+    "Pan-American Highway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intestines",
+   "aliases": [
+    "Gut",
+    "Small intestine",
+    "Large intestine",
+    "Bowel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spine",
+   "aliases": [
+    "Backbone",
+    "Femur",
+    "Thigh bone",
+    "Leg bone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinese dragon",
+   "aliases": [
+    "Dragon dance",
+    "Dragon boat",
+    "Dragon boats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conga line",
+   "aliases": [
+    "Conga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pi",
+   "aliases": [
+    "Number pi",
+    "Very long number",
+    "Googol",
+    "Infinity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alphabet",
+   "aliases": [
+    "Long word",
+    "Supercalifragilisticexpialidocious",
+    "Antidisestablishmentarianism",
+    "Pneumonoultramicroscopicsilicosis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bayeux Tapestry",
+   "aliases": [
+    "Scroll",
+    "Scrolls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Didgeridoo",
+   "aliases": [
+    "Alphorn",
+    "Alpenhorn",
+    "Trombone",
+    "Bassoon",
+    "Flute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saltwater crocodile",
+   "aliases": [
+    "Reticulated python",
+    "Titanoboa",
+    "King cobra",
+    "Green anaconda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ball of wool",
+   "aliases": [
+    "Yarn",
+    "Wool",
+    "Thread",
+    "Cotton thread",
+    "Spool of thread"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long jump",
+   "aliases": [
+    "Long jumper",
+    "Marathon",
+    "Marathons",
+    "Ultramarathon",
+    "Long-distance race"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siphonophore",
+   "tier": 6,
+   "lore": "A deep-sea string of tiny linked animals; one filmed off Western Australia in 2020 was estimated at about 47 metres long."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Long",
+   "aliases": [
+    "Longest",
+    "Length",
+    "Tall",
+    "Big",
+    "Huge"
+   ],
+   "reason": "That is how long it is. Name something that is long."
+  },
+  {
+   "answer": "Short",
+   "aliases": [
+    "Tiny",
+    "Small",
+    "Little",
+    "Mouse",
+    "Ant",
+    "Pea",
+    "Dot",
+    "Button",
+    "Marble"
+   ],
+   "reason": "That is small or short, the opposite of long."
+  }
+ ],
+ "section": "Data"
+}

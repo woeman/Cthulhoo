@@ -1,0 +1,42 @@
+id: statistics-report-card
+text: Name something you might find on a school report card.
+flavor: The school report of the drowned child is still sent home every term. "Shows promise. Keeps to himself."
+rules: Anything a school report might show: grades, comments, subjects and the like.
+section: Stats in life
+---
+1 Grades | Grade | A to E | A B C D E | A grade | Marks | Results | Scores
+1 Comments | Teacher comments | Teacher's comments | Feedback
+1 Subjects | Maths | English | Science | History | Geography | PE | Art | Music | Sport | HPE | Health and PE | Technology | Languages
+1 Attendance | Days absent | Absences | Lates | Days late
+1 Name | Student name | Your name | Class | Year level
+1 Behaviour | Effort | Conduct | Attitude
+2 Teacher's name | Teacher's signature | Principal | Principal's comment | Signature
+2 Percentages | Percentage | Score out of 100 | Rank
+2 School logo | School name | Crest
+2 Term | Semester | Semester 1 | Semester 2 | Date
+2 Achievement | Achievement standard | Above standard | At standard | Below standard
+2 Class average | Average | Cohort average | Year average | Median
+2 Work habits | Homework | Organisation | Punctuality
+2 Learning goals | Goals | Next steps | Areas for improvement
+2 Social skills | Gets along with others | Teamwork | Participation
+2 Awards | Certificates | Merits | Gold star
+2 Parent signature | Parent comments | Parent-teacher interview
+2 Pass or fail | Pass | Fail | Satisfactory | Unsatisfactory
+2 Graph | Bar graph | Chart | Distribution
+2 Excellent | Very good | Good | Needs improvement | Developing
+3 NAPLAN results | NAPLAN
+3 Capabilities | General capabilities | Personal and social capability
+3 ATAR | Study score | GPA | Grade point average
+3 Exam mark | Assessment task | Assignment
+3 Languages | LOTE | Japanese | Indonesian | French | Chinese
+3 Extracurricular | Sport house | House | Clubs
+3 Uniform | Wearing the uniform
+3 Five-point scale | Effort scale | Consistently | Usually | Sometimes | Rarely
+3 Specialist teachers | Library | Health
+3 Student number | Student ID
+3 Homeroom | Roll class | Home group
+4 Quartile | Quartiles | Percentile | Band
+4 Learning support | Individual learning plan | ILP | IEP
+6 Victorian Curriculum level :: Some Australian schools report students against curriculum levels rather than grades, from Foundation to Level 10.
+x Lunch order | Canteen menu :: Found at school, but not on a report.
+- Uniform shop | Timetable

@@ -1,0 +1,1141 @@
+{
+ "id": "biology-seashells",
+ "text": "Name a kind of seashell.",
+ "category": "nature",
+ "flavor": "Hold it to your ear and you hear the sea. Hold it longer and something down there hears you.",
+ "rules": "Any shell of a sea or seashore mollusc, or the animal that makes it, by its common or scientific name.",
+ "answers": [
+  {
+   "answer": "Scallop",
+   "aliases": [
+    "Scallops",
+    "Scallop shell",
+    "Pecten",
+    "Fan shell",
+    "Saucer scallop",
+    "Doughboy scallop",
+    "Queen scallop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Conch",
+   "aliases": [
+    "Conchs",
+    "Conches",
+    "Conch shell",
+    "Queen conch",
+    "Pink conch",
+    "Strombus",
+    "Spider conch",
+    "Spider conch shell",
+    "Strombid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cowrie",
+   "aliases": [
+    "Cowry",
+    "Cowries",
+    "Cowrie shell",
+    "Cowry shell",
+    "Tiger cowrie",
+    "Money cowrie",
+    "Ring cowrie",
+    "Cypraea",
+    "Cowries shell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oyster",
+   "aliases": [
+    "Oysters",
+    "Oyster shell",
+    "Pearl oyster",
+    "Rock oyster",
+    "Sydney rock oyster",
+    "Pacific oyster",
+    "Mother-of-pearl shell",
+    "Mother of pearl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mussel",
+   "aliases": [
+    "Mussels",
+    "Blue mussel",
+    "Mussel shell",
+    "Green-lipped mussel",
+    "Black mussel",
+    "Date mussel",
+    "Horse mussel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clam",
+   "aliases": [
+    "Clams",
+    "Clam shell",
+    "Hard clam",
+    "Soft-shell clam",
+    "Quahog",
+    "Littleneck",
+    "Cherrystone",
+    "Geoduck",
+    "Surf clam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Abalone",
+   "aliases": [
+    "Abalones",
+    "Paua",
+    "Ormer",
+    "Ear shell",
+    "Abalone shell",
+    "Blacklip abalone",
+    "Greenlip abalone",
+    "Mutton fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cockle",
+   "aliases": [
+    "Cockles",
+    "Cockle shell",
+    "Common cockle",
+    "Heart cockle",
+    "Heart cockle shell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nautilus",
+   "aliases": [
+    "Chambered nautilus",
+    "Pearly nautilus",
+    "Nautilus shell",
+    "Nautiluses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giant clam",
+   "aliases": [
+    "Tridacna",
+    "Giant clams",
+    "Killer clam",
+    "Fluted giant clam",
+    "Boring clam",
+    "Crocus clam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cone shell",
+   "aliases": [
+    "Cone snail",
+    "Cone",
+    "Conus",
+    "Marble cone",
+    "Cone shells",
+    "Cone snails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whelk",
+   "aliases": [
+    "Whelks",
+    "Common whelk",
+    "Waved whelk",
+    "Buccinum",
+    "Knobbed whelk",
+    "Lightning whelk",
+    "Channelled whelk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Periwinkle",
+   "aliases": [
+    "Periwinkles",
+    "Winkle",
+    "Winkles",
+    "Littorina",
+    "Common periwinkle",
+    "Blue periwinkle",
+    "Nerite periwinkle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Limpet",
+   "aliases": [
+    "Limpets",
+    "Patella",
+    "Common limpet",
+    "Keyhole limpet",
+    "Owl limpet",
+    "Slipper limpet",
+    "Slipper shell",
+    "Crepidula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Razor clam",
+   "aliases": [
+    "Razor shell",
+    "Razor clams",
+    "Razorfish",
+    "Jackknife clam",
+    "Razor",
+    "Ensis",
+    "Pod razor",
+    "Solen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pipi",
+   "aliases": [
+    "Pipis",
+    "Pippy",
+    "Pippies",
+    "Goolwa cockle",
+    "Donax",
+    "Coquina",
+    "Coquina clam",
+    "Wedge shell",
+    "Tuatua",
+    "Bean clam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tusk shell",
+   "aliases": [
+    "Tooth shell",
+    "Elephant tusk shell",
+    "Dentalium",
+    "Scaphopod",
+    "Tusk shells",
+    "Tooth shells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Auger shell",
+   "tier": 2,
+   "aliases": [
+    "Auger",
+    "Terebra",
+    "Augers"
+   ]
+  },
+  {
+   "answer": "Turritella",
+   "tier": 2,
+   "aliases": [
+    "Tower shell",
+    "Screw shell"
+   ]
+  },
+  {
+   "answer": "Murex",
+   "aliases": [
+    "Murex shell",
+    "Venus comb",
+    "Venus comb murex",
+    "Rock shell",
+    "Dye murex",
+    "Purple dye murex",
+    "Murexes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triton",
+   "aliases": [
+    "Triton's trumpet",
+    "Giant triton",
+    "Trumpet shell",
+    "Charonia",
+    "Hairy triton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helmet shell",
+   "aliases": [
+    "Helmet",
+    "Cassis",
+    "King helmet",
+    "Queen helmet",
+    "Emperor helmet",
+    "Cameo shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volute",
+   "aliases": [
+    "Volutes",
+    "Melon shell",
+    "Melo",
+    "Bailer shell",
+    "Baler shell",
+    "Baler",
+    "Bailer",
+    "Music volute",
+    "Bat volute",
+    "Imperial volute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive shell",
+   "aliases": [
+    "Olive",
+    "Oliva",
+    "Olives",
+    "Olive snail",
+    "Tent olive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turban shell",
+   "aliases": [
+    "Turban",
+    "Turbo",
+    "Green turban",
+    "Turban snail",
+    "Cat's eye shell",
+    "Operculum",
+    "Cat's eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Top shell",
+   "aliases": [
+    "Top snail",
+    "Trochus",
+    "Trochus shell",
+    "Commercial trochus",
+    "Button top shell",
+    "Painted top shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon snail",
+   "aliases": [
+    "Moon shell",
+    "Shark's eye",
+    "Necklace shell",
+    "Naticid",
+    "Natica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wentletrap",
+   "aliases": [
+    "Wentletraps",
+    "Epitonium",
+    "Staircase shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sundial shell",
+   "aliases": [
+    "Sundial",
+    "Architectonica",
+    "Sundials"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harp shell",
+   "aliases": [
+    "Harp",
+    "Harpa",
+    "Harp snail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tun shell",
+   "aliases": [
+    "Tun",
+    "Tonna",
+    "Partridge tun",
+    "Giant tun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog shell",
+   "aliases": [
+    "Frog shells",
+    "Bursa",
+    "Frogsnail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mitre shell",
+   "aliases": [
+    "Mitre",
+    "Miter",
+    "Miter shell",
+    "Mitra",
+    "Episcopal mitre",
+    "Papal mitre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spindle shell",
+   "tier": 2,
+   "aliases": [
+    "Spindle",
+    "Fusinus"
+   ]
+  },
+  {
+   "answer": "Tulip shell",
+   "tier": 2,
+   "aliases": [
+    "Fasciolaria"
+   ]
+  },
+  {
+   "answer": "Horse conch",
+   "tier": 2,
+   "aliases": [
+    "Triplofusus"
+   ]
+  },
+  {
+   "answer": "Venus clam",
+   "aliases": [
+    "Venus shell",
+    "Venerid",
+    "Hard-shell clam",
+    "Carpet shell",
+    "Vongole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tellin",
+   "aliases": [
+    "Tellins",
+    "Tellina",
+    "Sunset shell",
+    "Rose petal tellin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ark clam",
+   "aliases": [
+    "Ark shell",
+    "Ark",
+    "Noah's ark shell",
+    "Blood clam",
+    "Blood cockle",
+    "Anadara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pen shell",
+   "aliases": [
+    "Fan mussel",
+    "Pinna",
+    "Pinna nobilis",
+    "Noble pen shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jingle shell",
+   "aliases": [
+    "Jingles",
+    "Anomia",
+    "Saddle oyster",
+    "Mermaid's toenail",
+    "Toenail shell",
+    "Gold jingle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angel wing",
+   "aliases": [
+    "Angel wing clam",
+    "Angel wings",
+    "Cyrtopleura",
+    "Piddock",
+    "Piddocks",
+    "Pholas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorny oyster",
+   "aliases": [
+    "Spondylus",
+    "Spiny oyster",
+    "Chrysanthemum shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wing oyster",
+   "tier": 2,
+   "aliases": [
+    "Pteria",
+    "Winged oyster"
+   ]
+  },
+  {
+   "answer": "Hammer oyster",
+   "tier": 2,
+   "aliases": [
+    "Hammer shell",
+    "Malleus"
+   ]
+  },
+  {
+   "answer": "Chiton",
+   "aliases": [
+    "Chitons",
+    "Coat-of-mail shell",
+    "Sea cradle",
+    "Gumboot chiton",
+    "Polyplacophoran"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Argonaut",
+   "aliases": [
+    "Paper nautilus",
+    "Argonauta",
+    "Paper nautilus shell",
+    "Argonaut shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ram's horn shell",
+   "aliases": [
+    "Spirula",
+    "Spirula shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea snail",
+   "aliases": [
+    "Snail",
+    "Sea snails",
+    "Marine snail",
+    "Gastropod"
+   ],
+   "tier": 2,
+   "lore": "Most seashells are made by one. The deep counts it."
+  },
+  {
+   "answer": "Nerite",
+   "aliases": [
+    "Nerites",
+    "Nerita",
+    "Bleeding tooth",
+    "Bleeding tooth nerite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog whelk",
+   "tier": 2,
+   "aliases": [
+    "Dog whelks",
+    "Nucella"
+   ]
+  },
+  {
+   "answer": "Nassarius",
+   "tier": 2,
+   "aliases": [
+    "Mud whelk",
+    "Basket whelk",
+    "Nassa"
+   ]
+  },
+  {
+   "answer": "Mud creeper",
+   "aliases": [
+    "Creeper",
+    "Cerithium",
+    "Horn shell",
+    "Batillaria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubble shell",
+   "aliases": [
+    "Bubble snail",
+    "Bulla",
+    "Bubble shells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea butterfly",
+   "aliases": [
+    "Pteropod",
+    "Pteropods"
+   ],
+   "tier": 2,
+   "lore": "Tiny swimming snails, some with paper-thin shells. The deep counts them."
+  },
+  {
+   "answer": "Strawberry cockle",
+   "tier": 2,
+   "aliases": [
+    "Fragum"
+   ]
+  },
+  {
+   "answer": "Heart clam",
+   "tier": 2,
+   "aliases": [
+    "Corculum"
+   ]
+  },
+  {
+   "answer": "Prickly cockle",
+   "tier": 2,
+   "aliases": [
+    "Acanthocardia"
+   ]
+  },
+  {
+   "answer": "Lion's paw",
+   "aliases": [
+    "Lion's paw scallop",
+    "Nodipecten",
+    "Lion's paw shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coquille Saint-Jacques",
+   "aliases": [
+    "King scallop",
+    "St James scallop",
+    "Pilgrim scallop",
+    "Great scallop",
+    "Pecten maximus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitten's paw",
+   "aliases": [
+    "Plicatula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bittersweet clam",
+   "aliases": [
+    "Glycymeris",
+    "Dog cockle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lettered cone",
+   "aliases": [
+    "Conus litteratus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Textile cone",
+   "aliases": [
+    "Textile cone shell",
+    "Conus textile",
+    "Cloth of gold cone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geographer cone",
+   "aliases": [
+    "Geography cone",
+    "Conus geographus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden cowrie",
+   "aliases": [
+    "Cypraea aurantium",
+    "Lyncina aurantium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Map cowrie",
+   "aliases": [
+    "Leporicypraea mappa",
+    "Mappa cowrie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Egg cowrie",
+   "aliases": [
+    "Ovula ovum",
+    "Common egg cowrie",
+    "Ovulid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flamingo tongue",
+   "aliases": [
+    "Cyphoma gibbosum",
+    "Flamingo tongue snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Junonia",
+   "aliases": [
+    "Scaphella junonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telescope shell",
+   "aliases": [
+    "Telescopium telescopium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carrier shell",
+   "aliases": [
+    "Xenophora",
+    "Collector shell",
+    "Carrier snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slit shell",
+   "aliases": [
+    "Pleurotomaria",
+    "Pleurotomariid",
+    "Slit snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Violet snail",
+   "aliases": [
+    "Janthina",
+    "Purple sea snail",
+    "Bubble raft snail",
+    "Violet sea snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murex ramosus",
+   "aliases": [
+    "Ramose murex",
+    "Branched murex",
+    "Chicoreus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pecten fumatus",
+   "aliases": [
+    "Commercial scallop",
+    "Southern scallop",
+    "Tasmanian scallop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sydney cockle",
+   "aliases": [
+    "Anadara trapezia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angasi oyster",
+   "tier": 3,
+   "aliases": [
+    "Ostrea angasi",
+    "Mud oyster",
+    "Native oyster"
+   ]
+  },
+  {
+   "answer": "European flat oyster",
+   "tier": 3,
+   "aliases": [
+    "Ostrea edulis",
+    "Flat oyster",
+    "Belon oyster"
+   ]
+  },
+  {
+   "answer": "Hairy mussel",
+   "aliases": [
+    "Trichomya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoof shell",
+   "tier": 3,
+   "aliases": [
+    "Hipponix"
+   ]
+  },
+  {
+   "answer": "Cap shell",
+   "tier": 3,
+   "aliases": [
+    "Capulus"
+   ]
+  },
+  {
+   "answer": "Worm shell",
+   "aliases": [
+    "Vermetid",
+    "Worm snail",
+    "Serpulorbis",
+    "Vermicularia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ear moon shell",
+   "aliases": [
+    "Sinum",
+    "Baby's ear",
+    "Baby's ear shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trough shell",
+   "aliases": [
+    "Mactra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucine",
+   "aliases": [
+    "Lucina",
+    "Lucinid",
+    "Codakia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cardita",
+   "aliases": [
+    "Carditid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shipworm",
+   "aliases": [
+    "Teredo",
+    "Shipworms",
+    "Teredo worm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watering pot shell",
+   "aliases": [
+    "Watering can shell",
+    "Brechites",
+    "Penicillus",
+    "Watering-pot clam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lantern shell",
+   "aliases": [
+    "Laternula",
+    "Lantern clam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paper bubble",
+   "aliases": [
+    "Hydatina physis",
+    "Rose petal bubble shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wavy turban",
+   "aliases": [
+    "Megastraea",
+    "Megastraea undosa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star shell",
+   "aliases": [
+    "Astraea",
+    "Astralium",
+    "Long-spined star shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Distaff spindle",
+   "aliases": [
+    "Fusinus colus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fig shell",
+   "aliases": [
+    "Ficus",
+    "Fig snail",
+    "Ficus ficus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivory shell",
+   "aliases": [
+    "Babylonia",
+    "Babylon shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tibia",
+   "aliases": [
+    "Tibia shell",
+    "Spindle tibia",
+    "Shinbone tibia",
+    "Tibia fusus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scorpion conch",
+   "aliases": [
+    "Lambis",
+    "Lambis scorpius",
+    "Chiragra spider conch",
+    "Spider shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dog conch",
+   "tier": 3,
+   "aliases": [
+    "Laevistrombus canarium"
+   ]
+  },
+  {
+   "answer": "Fighting conch",
+   "tier": 3,
+   "aliases": [
+    "Strombus pugilis"
+   ]
+  },
+  {
+   "answer": "Pelican's foot",
+   "aliases": [
+    "Pelican's foot shell",
+    "Aporrhais"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockscomb oyster",
+   "aliases": [
+    "Lopha cristagalli",
+    "Coxcomb oyster",
+    "Dendostrea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Window pane oyster",
+   "aliases": [
+    "Placuna",
+    "Capiz",
+    "Capiz shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saddle shell",
+   "aliases": [
+    "Placuna sella"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bear paw clam",
+   "aliases": [
+    "Hippopus",
+    "Horse's hoof clam",
+    "Strawberry clam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand dollar",
+   "aliases": [
+    "Sand dollars",
+    "Sea biscuit",
+    "Sand dollar shell"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A sea urchin skeleton, not a mollusc shell, but every beachcomber calls it a shell. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sea urchin shell",
+   "aliases": [
+    "Urchin test",
+    "Sea urchin test"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An urchin skeleton rather than a true shell, but it washes up like one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cuttlebone",
+   "aliases": [
+    "Cuttlefish bone",
+    "Cuttlefish shell"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The cuttlefish's hidden inner shell. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Conus gloriamaris",
+   "tier": 6,
+   "lore": "The glory-of-the-sea cone was once so rare that a collector is said to have bought one and crushed a second to keep his shell the only one."
+  },
+  {
+   "answer": "Precious wentletrap",
+   "aliases": [
+    "Epitonium scalare"
+   ],
+   "tier": 6,
+   "lore": "So prized in the 1700s that fakers in China moulded copies from rice paste. Today those fakes are collector's prizes themselves."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shell",
+   "aliases": [
+    "Shells",
+    "Seashell",
+    "Seashells",
+    "Mollusc",
+    "Mollusk",
+    "Bivalve"
+   ],
+   "reason": "Which kind? The deep wants a name."
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Hermit crab",
+    "Lobster",
+    "Prawn",
+    "Barnacle",
+    "Turtle",
+    "Tortoise",
+    "Coral",
+    "Starfish",
+    "Sea star"
+   ],
+   "reason": "A shell of sorts, but not a mollusc's. Which seashell?"
+  },
+  {
+   "answer": "Garden snail",
+   "aliases": [
+    "Land snail",
+    "Slug",
+    "Apple snail",
+    "Pond snail"
+   ],
+   "reason": "A land or freshwater one. The deep wants a seashell."
+  },
+  {
+   "answer": "Pearl",
+   "aliases": [
+    "Pearls"
+   ],
+   "reason": "Made inside a shell, but not a shell. Which shell?"
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Octopus",
+    "Cuttlefish",
+    "Sea slug",
+    "Nudibranch"
+   ],
+   "reason": "A mollusc with little or no outer shell. Which seashell?"
+  }
+ ],
+ "section": "Animals"
+}

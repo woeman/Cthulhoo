@@ -1,0 +1,42 @@
+id: statistics-judged-sports
+text: Name a sport or event where judges give scores.
+flavor: The judges of the deep score every dive. None of them hold up a ten. None of them hold up anything.
+rules: Any sport, competition or event where judges or a panel score the performance.
+section: Stats in life
+---
+1 Gymnastics | Artistic gymnastics | Rhythmic gymnastics
+1 Diving | Platform diving | Springboard diving
+1 Figure skating | Ice skating | Ice dancing | Skating
+1 Dance | Dancing | Dance competition | Ballroom dancing | Dancesport
+1 Surfing
+2 Synchronised swimming | Artistic swimming | Synchronized swimming
+2 Snowboarding | Halfpipe | Slopestyle | Big air
+2 Skateboarding | Skateboard
+2 Freestyle skiing | Moguls | Aerials | Ski jumping
+2 Boxing | Judges' decision | Points decision
+2 Trampolining | Trampoline
+2 Breaking | Breakdancing | Breakdance
+2 BMX freestyle | BMX
+2 Equestrian | Dressage | Showjumping
+2 Bodybuilding
+2 Cheerleading
+2 Eurovision | Talent show | Talent quest | Got Talent | The Voice | Idol
+2 MasterChef | Cooking competition | Bake off
+2 Beauty pageant | Pageant | Miss Universe
+2 Karate | Kata | Taekwondo | Poomsae
+2 Martial arts | MMA | UFC | Judo
+2 Dog show | Crufts | Best in show | Show jumping
+2 Wakeboarding | Kitesurfing | Water skiing
+2 Debating | Public speaking | Eisteddfod | Spelling bee | Art competition | Art prize | Archibald Prize | Writing competition
+3 Acrobatic gymnastics | Aerobic gymnastics | Tumbling
+3 Bull riding | Rodeo | Bronc riding
+3 Wushu | Taolu
+3 Freestyle football | Freestyle motocross | FMX
+3 Synchronised diving
+3 Agricultural show | Royal Easter Show | Show judging | Royal show
+4 Hip hop dance | Lindy hop | Irish dancing
+4 Air guitar | Air guitar championships
+4 Sheepdog trials | Working dog trials
+6 Synchronised skating | Synchronized skating | Synchro skating :: A team figure-skating sport of up to 16 skaters moving as one, judged on formations, timing and lines.
+x Tennis | Cricket :: Umpires rule on calls, but the score comes from play, not judges.
+- Chess | Golf

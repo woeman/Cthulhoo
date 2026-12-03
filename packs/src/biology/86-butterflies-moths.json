@@ -1,0 +1,1500 @@
+{
+ "id": "biology-butterflies-moths",
+ "text": "Name a butterfly or moth.",
+ "category": "nature",
+ "flavor": "Dust-winged things drawn to the light. The deep keeps a lamp burning for the moths.",
+ "rules": "Any butterfly or moth, by its common or scientific name.",
+ "answers": [
+  {
+   "answer": "Monarch",
+   "aliases": [
+    "Monarch butterfly",
+    "Wanderer",
+    "Monarchs",
+    "Monarch butterflies",
+    "Wanderer butterfly",
+    "Milkweed butterfly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cabbage white",
+   "aliases": [
+    "Cabbage white butterfly",
+    "Small white",
+    "Large white",
+    "White butterfly",
+    "Cabbage butterfly",
+    "Cabbage moth",
+    "White cabbage butterfly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swallowtail",
+   "aliases": [
+    "Swallowtail butterfly",
+    "Orchard swallowtail",
+    "Swallowtails",
+    "Tiger swallowtail",
+    "Eastern tiger swallowtail",
+    "Black swallowtail",
+    "Citrus swallowtail",
+    "Dainty swallowtail",
+    "Fuscous swallowtail",
+    "Common swallowtail",
+    "Old World swallowtail",
+    "Scarce swallowtail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bogong moth",
+   "aliases": [
+    "Bogong",
+    "Bogong moths",
+    "Bugong moth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silkworm moth",
+   "aliases": [
+    "Silk moth",
+    "Silkworm",
+    "Silkworms",
+    "Bombyx mori",
+    "Domestic silk moth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Red admiral",
+   "aliases": [
+    "Admiral",
+    "Australian admiral",
+    "Red Admiral butterfly",
+    "White admiral",
+    "Yellow admiral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Painted lady",
+   "aliases": [
+    "Australian painted lady",
+    "Painted ladies",
+    "Painted Lady butterfly",
+    "Thistle butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock butterfly",
+   "aliases": [
+    "Peacock",
+    "European peacock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ulysses butterfly",
+   "aliases": [
+    "Ulysses",
+    "Blue mountain swallowtail",
+    "Ulysses swallowtail",
+    "Mountain swallowtail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cairns birdwing",
+   "aliases": [
+    "Birdwing",
+    "Richmond birdwing",
+    "Cairns Birdwing butterfly",
+    "Birdwing butterfly",
+    "Birdwings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlas moth",
+   "aliases": [
+    "Atlas moths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luna moth",
+   "aliases": [
+    "Luna moths",
+    "Moon moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawk moth",
+   "aliases": [
+    "Sphinx moth",
+    "Hummingbird hawk-moth",
+    "Sphinx",
+    "Hummingbird moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Death's-head hawkmoth",
+   "aliases": [
+    "Death's head moth",
+    "Death head moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emperor moth",
+   "aliases": [
+    "Emperor gum moth",
+    "Emperor moths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger moth",
+   "aliases": [
+    "Garden tiger moth",
+    "Garden tiger",
+    "Danaids",
+    "Milkweed butterflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothes moth",
+   "aliases": [
+    "Clothes moths",
+    "Common clothes moth",
+    "Webbing clothes moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Codling moth",
+   "aliases": [
+    "Codlin moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gypsy moth",
+   "aliases": [
+    "Spongy moth",
+    "Gipsy moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peppered moth",
+   "aliases": [
+    "Peppered moths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brimstone",
+   "tier": 2
+  },
+  {
+   "answer": "Comma",
+   "tier": 2
+  },
+  {
+   "answer": "Fritillary",
+   "aliases": [
+    "Fritillaries",
+    "Silver-washed fritillary",
+    "Dark green fritillary",
+    "Marsh fritillary",
+    "Pearl-bordered fritillary",
+    "Gulf fritillary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Common blue",
+   "aliases": [
+    "Blue",
+    "Common blue butterfly",
+    "Blue butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange-tip",
+   "tier": 2
+  },
+  {
+   "answer": "Tortoiseshell",
+   "aliases": [
+    "Small tortoiseshell",
+    "Large tortoiseshell",
+    "Tortoiseshell butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holly blue",
+   "tier": 2
+  },
+  {
+   "answer": "Glasswing",
+   "aliases": [
+    "Glasswing butterfly",
+    "Glasswinged butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue morpho",
+   "aliases": [
+    "Morpho",
+    "Blue morpho butterfly",
+    "Morpho butterfly",
+    "Morphos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl butterfly",
+   "aliases": [
+    "Owl butterflies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Alexandra's birdwing",
+   "aliases": [
+    "Queen Alexandra birdwing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebra longwing",
+   "aliases": [
+    "Zebra butterfly",
+    "Zebra heliconian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heliconius",
+   "aliases": [
+    "Postman butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Julia butterfly",
+   "tier": 3
+  },
+  {
+   "answer": "Mourning cloak",
+   "aliases": [
+    "Camberwell beauty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purple emperor",
+   "aliases": [
+    "Purple Emperor butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viceroy",
+   "tier": 3
+  },
+  {
+   "answer": "Skipper",
+   "aliases": [
+    "Skipper butterfly",
+    "Large skipper",
+    "Small skipper",
+    "Silver-spotted skipper",
+    "Regent skipper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hairstreak",
+   "aliases": [
+    "Purple hairstreak",
+    "Green hairstreak",
+    "White-letter hairstreak",
+    "Brown hairstreak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Common crow",
+   "aliases": [
+    "Crow butterfly",
+    "Oleander butterfly",
+    "Common crow butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue tiger",
+   "aliases": [
+    "Lesser wanderer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Common eggfly",
+   "aliases": [
+    "Eggfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemon migrant",
+   "tier": 3
+  },
+  {
+   "answer": "Meadow argus",
+   "tier": 3
+  },
+  {
+   "answer": "Common brown",
+   "aliases": [
+    "Brown butterfly",
+    "Satyrid",
+    "Satyrs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caper white",
+   "tier": 3
+  },
+  {
+   "answer": "Witchetty grub moth",
+   "aliases": [
+    "Ghost moth",
+    "Rain moth",
+    "Swift moth",
+    "Witchetty moth",
+    "Witchety grub"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The witchetty grub becomes this big moth. The deep has eaten a few."
+    }
+   ]
+  },
+  {
+   "answer": "Processionary caterpillar",
+   "aliases": [
+    "Bag-shelter moth",
+    "Processionary caterpillars",
+    "Processionary moth",
+    "Pine processionary",
+    "Oak processionary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bag moth",
+   "aliases": [
+    "Case moth",
+    "Bagworm",
+    "Saunders' case moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cotton bollworm",
+   "aliases": [
+    "Corn earworm",
+    "Heliothis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fall armyworm",
+   "aliases": [
+    "Armyworm",
+    "Armyworms",
+    "Armyworm moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diamondback moth",
+   "tier": 3
+  },
+  {
+   "answer": "Light brown apple moth",
+   "aliases": [
+    "LBAM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wax moth",
+   "aliases": [
+    "Bee moth",
+    "Greater wax moth",
+    "Lesser wax moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pantry moth",
+   "aliases": [
+    "Indian meal moth",
+    "Meal moth",
+    "Flour moth",
+    "Mediterranean flour moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hercules moth",
+   "aliases": [
+    "Coscinocera hercules"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cecropia moth",
+   "aliases": [
+    "Cecropia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polyphemus moth",
+   "aliases": [
+    "Polyphemus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Io moth",
+   "tier": 3
+  },
+  {
+   "answer": "Rosy maple moth",
+   "aliases": [
+    "Rosy maple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puss moth",
+   "aliases": [
+    "Southern flannel moth",
+    "Asp caterpillar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lappet moth",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard moth",
+   "tier": 3
+  },
+  {
+   "answer": "Cinnabar moth",
+   "tier": 3
+  },
+  {
+   "answer": "Burnet moth",
+   "aliases": [
+    "Six-spot burnet",
+    "Burnet",
+    "Six-spot burnet moth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oleander hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Hairy caterpillar"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The young stage of a butterfly or moth. The deep lets it crawl in."
+    }
+   ]
+  },
+  {
+   "answer": "Vampire moth",
+   "aliases": [
+    "Calyptra"
+   ],
+   "tier": 6,
+   "lore": "Some Calyptra moths of Asia and Siberia have a barbed tongue that can pierce skin and drink blood, human blood included. The deep approves."
+  },
+  {
+   "answer": "Wood white",
+   "tier": 3
+  },
+  {
+   "answer": "Green-veined white",
+   "tier": 3
+  },
+  {
+   "answer": "Marbled white",
+   "tier": 3
+  },
+  {
+   "answer": "Meadow brown",
+   "tier": 3
+  },
+  {
+   "answer": "Ringlet",
+   "tier": 3
+  },
+  {
+   "answer": "Gatekeeper",
+   "tier": 3
+  },
+  {
+   "answer": "Speckled wood",
+   "tier": 3
+  },
+  {
+   "answer": "Grayling",
+   "tier": 3
+  },
+  {
+   "answer": "Small heath",
+   "tier": 3
+  },
+  {
+   "answer": "Large heath",
+   "tier": 3
+  },
+  {
+   "answer": "Chalkhill blue",
+   "tier": 3
+  },
+  {
+   "answer": "Adonis blue",
+   "tier": 3
+  },
+  {
+   "answer": "Large blue",
+   "tier": 3
+  },
+  {
+   "answer": "Small blue",
+   "tier": 3
+  },
+  {
+   "answer": "Silver-studded blue",
+   "tier": 3
+  },
+  {
+   "answer": "Brown argus",
+   "tier": 3
+  },
+  {
+   "answer": "Small copper",
+   "tier": 3
+  },
+  {
+   "answer": "Large copper",
+   "tier": 3
+  },
+  {
+   "answer": "Duke of Burgundy",
+   "tier": 3
+  },
+  {
+   "answer": "Clouded yellow",
+   "tier": 3
+  },
+  {
+   "answer": "Black-veined white",
+   "tier": 3
+  },
+  {
+   "answer": "Apollo",
+   "tier": 3,
+   "aliases": [
+    "Apollo butterfly",
+    "Mountain Apollo"
+   ]
+  },
+  {
+   "answer": "Map butterfly",
+   "tier": 3,
+   "aliases": [
+    "Map"
+   ]
+  },
+  {
+   "answer": "Lesser purple emperor",
+   "tier": 3
+  },
+  {
+   "answer": "Poplar admiral",
+   "tier": 3
+  },
+  {
+   "answer": "Southern festoon",
+   "tier": 3
+  },
+  {
+   "answer": "Cleopatra",
+   "tier": 3
+  },
+  {
+   "answer": "Two-tailed pasha",
+   "tier": 3
+  },
+  {
+   "answer": "Scarce copper",
+   "tier": 3
+  },
+  {
+   "answer": "Queen of Spain fritillary",
+   "tier": 3
+  },
+  {
+   "answer": "Orchard butterfly",
+   "tier": 3,
+   "aliases": [
+    "Large citrus butterfly"
+   ]
+  },
+  {
+   "answer": "Chequered swallowtail",
+   "tier": 3,
+   "aliases": [
+    "Lime swallowtail",
+    "Lime butterfly"
+   ]
+  },
+  {
+   "answer": "Clearwing swallowtail",
+   "tier": 3
+  },
+  {
+   "answer": "Macleay's swallowtail",
+   "tier": 3
+  },
+  {
+   "answer": "Green-spotted triangle",
+   "tier": 3,
+   "aliases": [
+    "Blue triangle",
+    "Triangle butterfly"
+   ]
+  },
+  {
+   "answer": "Australian leafwing",
+   "tier": 3,
+   "aliases": [
+    "Leafwing"
+   ]
+  },
+  {
+   "answer": "Common jezebel",
+   "tier": 3,
+   "aliases": [
+    "Jezebel",
+    "Jezebel butterfly"
+   ]
+  },
+  {
+   "answer": "Black jezebel",
+   "tier": 3
+  },
+  {
+   "answer": "Imperial jezebel",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-spotted jezebel",
+   "tier": 3
+  },
+  {
+   "answer": "Grass yellow",
+   "tier": 3,
+   "aliases": [
+    "Common grass yellow"
+   ]
+  },
+  {
+   "answer": "Orange migrant",
+   "tier": 3
+  },
+  {
+   "answer": "Varied eggfly",
+   "tier": 3
+  },
+  {
+   "answer": "Danaid eggfly",
+   "tier": 3
+  },
+  {
+   "answer": "Australian rustic",
+   "tier": 3
+  },
+  {
+   "answer": "Cruiser",
+   "tier": 3,
+   "aliases": [
+    "Common cruiser"
+   ]
+  },
+  {
+   "answer": "Lurcher",
+   "tier": 3
+  },
+  {
+   "answer": "Tailed emperor",
+   "tier": 3,
+   "aliases": [
+    "Tailed emperor butterfly",
+    "Charaxes"
+   ]
+  },
+  {
+   "answer": "Capaneus",
+   "tier": 3
+  },
+  {
+   "answer": "Evening brown",
+   "tier": 3
+  },
+  {
+   "answer": "Wonder brown",
+   "tier": 3
+  },
+  {
+   "answer": "Xenica",
+   "tier": 3
+  },
+  {
+   "answer": "Sword-grass brown",
+   "tier": 3
+  },
+  {
+   "answer": "Bright copper",
+   "tier": 3
+  },
+  {
+   "answer": "Fiery jewel",
+   "tier": 3,
+   "aliases": [
+    "Jewels"
+   ]
+  },
+  {
+   "answer": "Common dusky blue",
+   "tier": 3
+  },
+  {
+   "answer": "Long-tailed pea-blue",
+   "tier": 3,
+   "aliases": [
+    "Pea blue",
+    "Long-tailed blue",
+    "Bean butterfly"
+   ]
+  },
+  {
+   "answer": "Saltbush blue",
+   "tier": 3
+  },
+  {
+   "answer": "Tailed cupid",
+   "tier": 3
+  },
+  {
+   "answer": "Moonbeam",
+   "tier": 3,
+   "aliases": [
+    "Australian moonbeam"
+   ]
+  },
+  {
+   "answer": "Copper jewel",
+   "tier": 3
+  },
+  {
+   "answer": "Bronze flat",
+   "tier": 3
+  },
+  {
+   "answer": "Orange palm-dart",
+   "tier": 3,
+   "aliases": [
+    "Palm dart"
+   ]
+  },
+  {
+   "answer": "Banded demon",
+   "tier": 3
+  },
+  {
+   "answer": "Bardi grub moth",
+   "tier": 3
+  },
+  {
+   "answer": "Hepialid",
+   "tier": 3
+  },
+  {
+   "answer": "Giant wood moth",
+   "tier": 3,
+   "aliases": [
+    "Giant wood moths",
+    "Endoxyla cinereus"
+   ]
+  },
+  {
+   "answer": "Emperor gum caterpillar",
+   "tier": 3
+  },
+  {
+   "answer": "Mistletoe moth",
+   "tier": 3
+  },
+  {
+   "answer": "Hawkmoth caterpillar",
+   "tier": 3,
+   "aliases": [
+    "Hornworm",
+    "Tomato hornworm",
+    "Tobacco hornworm"
+   ]
+  },
+  {
+   "answer": "Privet hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Elephant hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Poplar hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Lime hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Eyed hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Convolvulus hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Pine hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Bee hawk-moth",
+   "tier": 3,
+   "aliases": [
+    "Broad-bordered bee hawk-moth"
+   ]
+  },
+  {
+   "answer": "Vine hawk moth",
+   "tier": 3
+  },
+  {
+   "answer": "Impatiens hawk moth",
+   "tier": 3
+  },
+  {
+   "answer": "Coprosma hawk moth",
+   "tier": 3
+  },
+  {
+   "answer": "Grapevine moth",
+   "tier": 3
+  },
+  {
+   "answer": "Magpie moth",
+   "tier": 3
+  },
+  {
+   "answer": "Brown-tail moth",
+   "tier": 3,
+   "aliases": [
+    "Browntail"
+   ]
+  },
+  {
+   "answer": "Yellow-tail moth",
+   "tier": 3
+  },
+  {
+   "answer": "Vapourer",
+   "tier": 3,
+   "aliases": [
+    "Vapourer moth"
+   ]
+  },
+  {
+   "answer": "Oak eggar",
+   "tier": 3
+  },
+  {
+   "answer": "Fox moth",
+   "tier": 3
+  },
+  {
+   "answer": "Drinker moth",
+   "tier": 3,
+   "aliases": [
+    "Drinker"
+   ]
+  },
+  {
+   "answer": "Kentish glory",
+   "tier": 3
+  },
+  {
+   "answer": "Buff-tip",
+   "tier": 3,
+   "aliases": [
+    "Buff tip moth"
+   ]
+  },
+  {
+   "answer": "Angle shades",
+   "tier": 3
+  },
+  {
+   "answer": "Herald moth",
+   "tier": 3
+  },
+  {
+   "answer": "Old lady moth",
+   "tier": 3,
+   "aliases": [
+    "Old lady"
+   ]
+  },
+  {
+   "answer": "Red underwing",
+   "tier": 3,
+   "aliases": [
+    "Underwing",
+    "Yellow underwing",
+    "Large yellow underwing"
+   ]
+  },
+  {
+   "answer": "Silver Y",
+   "tier": 3,
+   "aliases": [
+    "Silver Y moth"
+   ]
+  },
+  {
+   "answer": "Cutworm",
+   "tier": 3,
+   "aliases": [
+    "Cutworm moth",
+    "Bogong cutworm"
+   ]
+  },
+  {
+   "answer": "Owlet moth",
+   "tier": 3,
+   "aliases": [
+    "Owlet moths",
+    "Noctuid"
+   ]
+  },
+  {
+   "answer": "Black witch moth",
+   "tier": 3,
+   "aliases": [
+    "Black witch"
+   ]
+  },
+  {
+   "answer": "White witch moth",
+   "tier": 3,
+   "aliases": [
+    "White witch",
+    "Thysania agrippina"
+   ]
+  },
+  {
+   "answer": "Comet moth",
+   "tier": 3,
+   "aliases": [
+    "Madagascan moon moth"
+   ]
+  },
+  {
+   "answer": "Sunset moth",
+   "tier": 3,
+   "aliases": [
+    "Madagascan sunset moth"
+   ]
+  },
+  {
+   "answer": "Isabella tiger moth",
+   "tier": 3,
+   "aliases": [
+    "Woolly bear",
+    "Woolly bear caterpillar"
+   ]
+  },
+  {
+   "answer": "Ruby tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Jersey tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Scarlet tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Cream-spot tiger",
+   "tier": 3
+  },
+  {
+   "answer": "Wasp moth",
+   "tier": 3,
+   "aliases": [
+    "Wasp mimic moth"
+   ]
+  },
+  {
+   "answer": "Clearwing moth",
+   "tier": 3,
+   "aliases": [
+    "Hornet moth",
+    "Currant clearwing"
+   ]
+  },
+  {
+   "answer": "Plume moth",
+   "tier": 3,
+   "aliases": [
+    "Plume moths"
+   ]
+  },
+  {
+   "answer": "Many-plumed moth",
+   "tier": 3,
+   "aliases": [
+    "Twenty-plume moth"
+   ]
+  },
+  {
+   "answer": "Micro moth",
+   "tier": 3,
+   "aliases": [
+    "Micro moths"
+   ]
+  },
+  {
+   "answer": "Longhorn moth",
+   "tier": 3
+  },
+  {
+   "answer": "Leaf miner",
+   "tier": 3,
+   "aliases": [
+    "Leafminer moth",
+    "Citrus leafminer",
+    "Horse-chestnut leaf miner"
+   ]
+  },
+  {
+   "answer": "Grass moth",
+   "tier": 3,
+   "aliases": [
+    "Crambid",
+    "Snout moth"
+   ]
+  },
+  {
+   "answer": "Oriental fruit moth",
+   "tier": 3
+  },
+  {
+   "answer": "Potato tuber moth",
+   "tier": 3,
+   "aliases": [
+    "Potato moth"
+   ]
+  },
+  {
+   "answer": "Cabbage looper",
+   "tier": 3,
+   "aliases": [
+    "Looper",
+    "Inchworm",
+    "Geometer moth",
+    "Geometrid"
+   ]
+  },
+  {
+   "answer": "Winter moth",
+   "tier": 3
+  },
+  {
+   "answer": "Mottled umber",
+   "tier": 3
+  },
+  {
+   "answer": "Swallow-tailed moth",
+   "tier": 3
+  },
+  {
+   "answer": "Emerald moth",
+   "tier": 3,
+   "aliases": [
+    "Large emerald"
+   ]
+  },
+  {
+   "answer": "Ghost swift",
+   "tier": 3
+  },
+  {
+   "answer": "Yucca moth",
+   "tier": 3
+  },
+  {
+   "answer": "Tussock moth",
+   "tier": 3,
+   "aliases": [
+    "Tussock"
+   ]
+  },
+  {
+   "answer": "Silver-striped hawk-moth",
+   "tier": 3
+  },
+  {
+   "answer": "Ulysses blue",
+   "tier": 3
+  },
+  {
+   "answer": "Lycaenid",
+   "tier": 3,
+   "aliases": [
+    "Lycaenids",
+    "Gossamer-winged butterflies"
+   ]
+  },
+  {
+   "answer": "Nymphalid",
+   "tier": 3,
+   "aliases": [
+    "Nymphalids",
+    "Brush-footed butterflies"
+   ]
+  },
+  {
+   "answer": "Pierid",
+   "tier": 3,
+   "aliases": [
+    "Pierids",
+    "Whites and yellows"
+   ]
+  },
+  {
+   "answer": "Papilionid",
+   "tier": 3,
+   "aliases": [
+    "Papilionids"
+   ]
+  },
+  {
+   "answer": "Hesperiid",
+   "tier": 3,
+   "aliases": [
+    "Hesperiids"
+   ]
+  },
+  {
+   "answer": "Riodinid",
+   "tier": 3,
+   "aliases": [
+    "Metalmarks",
+    "Metalmark"
+   ]
+  },
+  {
+   "answer": "Heliconians",
+   "tier": 3,
+   "aliases": [
+    "Heliconian",
+    "Passion-vine butterfly"
+   ]
+  },
+  {
+   "answer": "Leaf butterfly",
+   "tier": 3,
+   "aliases": [
+    "Dead leaf butterfly",
+    "Kallima",
+    "Oakleaf butterfly",
+    "Indian leafwing"
+   ]
+  },
+  {
+   "answer": "Malachite butterfly",
+   "tier": 3,
+   "aliases": [
+    "Malachite"
+   ]
+  },
+  {
+   "answer": "Cattleheart",
+   "tier": 3
+  },
+  {
+   "answer": "Rajah Brooke's birdwing",
+   "tier": 3,
+   "aliases": [
+    "Rajah Brooke birdwing"
+   ]
+  },
+  {
+   "answer": "Goliath birdwing",
+   "tier": 3
+  },
+  {
+   "answer": "Common rose",
+   "tier": 3,
+   "aliases": [
+    "Crimson rose"
+   ]
+  },
+  {
+   "answer": "Paris peacock",
+   "tier": 3
+  },
+  {
+   "answer": "Golden birdwing",
+   "tier": 3
+  },
+  {
+   "answer": "Great eggfly",
+   "tier": 3
+  },
+  {
+   "answer": "Common Mormon",
+   "tier": 3,
+   "aliases": [
+    "Mormon"
+   ]
+  },
+  {
+   "answer": "Red Lacewing",
+   "tier": 3,
+   "aliases": [
+    "Lacewing butterfly"
+   ]
+  },
+  {
+   "answer": "Cracker butterfly",
+   "tier": 3,
+   "aliases": [
+    "Cracker"
+   ]
+  },
+  {
+   "answer": "Eighty-eight butterfly",
+   "tier": 3
+  },
+  {
+   "answer": "Sulphur",
+   "tier": 3,
+   "aliases": [
+    "Sulphurs",
+    "Cloudless sulphur",
+    "Orange sulphur"
+   ]
+  },
+  {
+   "answer": "Question mark butterfly",
+   "tier": 3,
+   "aliases": [
+    "Question Mark"
+   ]
+  },
+  {
+   "answer": "Buckeye",
+   "tier": 3,
+   "aliases": [
+    "Common buckeye"
+   ]
+  },
+  {
+   "answer": "Pipevine swallowtail",
+   "tier": 3
+  },
+  {
+   "answer": "Spicebush swallowtail",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra swallowtail",
+   "tier": 3
+  },
+  {
+   "answer": "Giant swallowtail",
+   "tier": 3
+  },
+  {
+   "answer": "Karner blue",
+   "tier": 3
+  },
+  {
+   "answer": "Mission blue",
+   "tier": 3
+  },
+  {
+   "answer": "Xerces blue",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern comma",
+   "tier": 3
+  },
+  {
+   "answer": "Red-spotted purple",
+   "tier": 3
+  },
+  {
+   "answer": "Great spangled fritillary",
+   "tier": 3
+  },
+  {
+   "answer": "American lady",
+   "tier": 3
+  },
+  {
+   "answer": "Hackberry emperor",
+   "tier": 3
+  },
+  {
+   "answer": "Tawny emperor",
+   "tier": 3
+  },
+  {
+   "answer": "Silkworm caterpillar",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A caterpillar, not yet winged. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mopane worm",
+   "tier": 4,
+   "aliases": [
+    "Mopane worms"
+   ],
+   "lenient": [
+    {
+     "line": "A caterpillar, not yet winged. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bogong grub",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A caterpillar, not yet winged. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Butterfly fish",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A fish, not an insect. The deep counts it, a little wetly."
+    }
+   ]
+  },
+  {
+   "answer": "Mothra",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A giant movie moth who fought Godzilla. The deep has seen her wings. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mothman",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More cryptid than moth. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Moth",
+    "Moths",
+    "Insect",
+    "Bug",
+    "Larva",
+    "Cocoon",
+    "Chrysalis"
+   ],
+   "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Dragonfly",
+   "aliases": [
+    "Damselfly",
+    "Bee",
+    "Wasp",
+    "Beetle",
+    "Ladybird",
+    "Firefly"
+   ],
+   "reason": "A winged insect, but not a butterfly or moth."
+  }
+ ],
+ "section": "Animals"
+}

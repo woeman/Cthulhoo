@@ -1,0 +1,1278 @@
+{
+ "id": "biology-lizards",
+ "text": "Name a lizard.",
+ "category": "nature",
+ "flavor": "Scales, frills and tongues that taste the air. Some of the deep's oldest cousins sun themselves on rocks.",
+ "rules": "Any lizard, wild or kept as a pet, by its common name.",
+ "answers": [
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Leopard gecko",
+    "House gecko",
+    "Geko",
+    "Gekko",
+    "Asian house gecko",
+    "Common house gecko",
+    "Fat-tailed gecko",
+    "African fat-tailed gecko",
+    "Gargoyle gecko",
+    "Giant day gecko"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Komodo dragon",
+   "aliases": [
+    "Komodo",
+    "Komodo monitor",
+    "Comodo dragon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iguana",
+   "aliases": [
+    "Green iguana",
+    "Iguanas",
+    "Iguna",
+    "Common iguana",
+    "Rhinoceros iguana",
+    "Desert iguana",
+    "Spiny-tailed iguana",
+    "Fiji iguana",
+    "Rock iguana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Chameleons",
+    "Chamelion",
+    "Chamaeleon",
+    "Cameleon",
+    "Chamelon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goanna",
+   "aliases": [
+    "Monitor lizard",
+    "Monitor",
+    "Lace monitor",
+    "Perentie",
+    "Gohanna",
+    "Lace goanna",
+    "Tree goanna",
+    "Perentie goanna",
+    "Black-headed monitor",
+    "Ackie",
+    "Ackie monitor",
+    "Spiny-tailed monitor",
+    "Mertens' water monitor",
+    "Emerald tree monitor",
+    "Crocodile monitor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bearded dragon",
+   "aliases": [
+    "Beardie",
+    "Bearded dragons",
+    "Beardy",
+    "Central bearded dragon",
+    "Eastern bearded dragon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue-tongue lizard",
+   "aliases": [
+    "Blue tongue",
+    "Bluey",
+    "Blue-tongued skink",
+    "Blue tongue skink",
+    "Blue-tongued lizard",
+    "Eastern blue-tongue",
+    "Northern blue-tongue",
+    "Blotched blue-tongue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frill-necked lizard",
+   "aliases": [
+    "Frilled lizard",
+    "Frilled-neck lizard",
+    "Frill neck",
+    "Frilled dragon",
+    "Frilled-necked lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorny devil",
+   "aliases": [
+    "Thorny dragon",
+    "Moloch",
+    "Mountain devil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skink",
+   "aliases": [
+    "Skinks",
+    "Common skink",
+    "Garden skink",
+    "Five-lined skink",
+    "Fire skink",
+    "Sandfish",
+    "Sandfish skink",
+    "Monkey-tailed skink",
+    "Prehensile-tailed skink",
+    "Solomon Islands skink",
+    "Major skink",
+    "Water skink",
+    "Eastern water skink",
+    "Weasel skink",
+    "Copper-tailed skink",
+    "Rainbow skink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gila monster",
+   "aliases": [
+    "Gila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basilisk",
+   "aliases": [
+    "Jesus Christ lizard",
+    "Basilisk lizard",
+    "Jesus lizard",
+    "Green basilisk",
+    "Plumed basilisk",
+    "Common basilisk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anole",
+   "aliases": [
+    "Green anole",
+    "Carolina anole",
+    "Brown anole",
+    "Knight anole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horned lizard",
+   "aliases": [
+    "Horned toad",
+    "Horny toad",
+    "Texas horned lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shingleback",
+   "aliases": [
+    "Stumpy-tail",
+    "Sleepy lizard",
+    "Bobtail",
+    "Bob-tailed lizard",
+    "Stumpy-tailed lizard",
+    "Stump-tailed skink",
+    "Pinecone lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water dragon",
+   "aliases": [
+    "Eastern water dragon",
+    "Chinese water dragon",
+    "Australian water dragon",
+    "Gippsland water dragon",
+    "Asian water dragon",
+    "Green water dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tokay gecko",
+   "aliases": [
+    "Tokay",
+    "Tuko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crested gecko",
+   "aliases": [
+    "Crestie",
+    "Eyelash gecko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marine iguana",
+   "aliases": [
+    "Sea iguana",
+    "Galapagos iguana",
+    "Galápagos marine iguana",
+    "Land iguana",
+    "Galapagos land iguana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slow worm",
+   "aliases": [
+    "Blindworm"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A legless lizard, not a worm. The deep allows the confusion."
+    }
+   ]
+  },
+  {
+   "answer": "Glass lizard",
+   "aliases": [
+    "Legless lizard",
+    "Sheltopusik",
+    "European legless lizard",
+    "Scaly-foot",
+    "Flap-footed lizard",
+    "Pygopod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuatara",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not a lizard but a reptile of its own ancient line. The deep, being old, makes an allowance."
+    }
+   ]
+  },
+  {
+   "answer": "Mexican beaded lizard",
+   "aliases": [
+    "Beaded lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flying dragon",
+   "aliases": [
+    "Draco",
+    "Flying lizard",
+    "Gliding lizard",
+    "Gliding dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand monitor",
+   "aliases": [
+    "Sand goanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nile monitor",
+   "aliases": [
+    "Water monitor",
+    "Savannah monitor",
+    "Asian water monitor",
+    "Savanna monitor",
+    "Bosc monitor",
+    "Rock monitor",
+    "White-throated monitor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tegu",
+   "aliases": [
+    "Argentine tegu",
+    "Black and white tegu",
+    "Argentine black and white tegu",
+    "Gold tegu",
+    "Red tegu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uromastyx",
+   "aliases": [
+    "Spiny-tailed lizard",
+    "Uromastix",
+    "Spiny tailed agama",
+    "Dabb lizard",
+    "Mastigure"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mourning gecko",
+   "tier": 2
+  },
+  {
+   "answer": "Day gecko",
+   "aliases": [
+    "Phelsuma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaf-tailed gecko",
+   "aliases": [
+    "Satanic leaf-tailed gecko",
+    "Uroplatus",
+    "Satanic leaf gecko",
+    "Mossy leaf-tailed gecko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knob-tailed gecko",
+   "aliases": [
+    "Knob-tail gecko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Velvet gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Collared lizard",
+   "aliases": [
+    "Eastern collared lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fence lizard",
+   "aliases": [
+    "Western fence lizard",
+    "Eastern fence lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whiptail",
+   "aliases": [
+    "Racerunner",
+    "Ameiva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alligator lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Wall lizard",
+   "aliases": [
+    "Common wall lizard",
+    "Italian wall lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Viviparous lizard",
+   "aliases": [
+    "Common lizard",
+    "Common European lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agama",
+   "aliases": [
+    "Rainbow agama",
+    "Red-headed agama",
+    "Common agama",
+    "Mwanza flat-headed agama",
+    "Spider-Man agama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Panther chameleon",
+   "aliases": [
+    "Veiled chameleon",
+    "Jackson's chameleon",
+    "Jackson chameleon",
+    "Three-horned chameleon",
+    "Pygmy chameleon",
+    "Brookesia",
+    "Leaf chameleon",
+    "Parson's chameleon",
+    "Meller's chameleon",
+    "Carpet chameleon",
+    "Flap-necked chameleon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain dragon",
+   "aliases": [
+    "Jacky dragon",
+    "Jacky lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Racehorse goanna",
+   "aliases": [
+    "Bicycle lizard",
+    "Racehorse monitor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Land mullet",
+   "aliases": [
+    "Land mullet skink"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burton's legless lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Earless dragon",
+   "aliases": [
+    "Grassland earless dragon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile skink",
+   "aliases": [
+    "Red-eyed crocodile skink"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue-tailed skink",
+   "tier": 3
+  },
+  {
+   "answer": "Armadillo girdled lizard",
+   "aliases": [
+    "Armadillo lizard",
+    "Armadillo girdle-tailed lizard",
+    "Girdled lizard",
+    "Sungazer",
+    "Giant girdled lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cunningham's skink",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Cayman blue iguana",
+   "aliases": [
+    "Blue iguana"
+   ],
+   "tier": 6,
+   "lore": "A sky-blue iguana found only on Grand Cayman. Fewer than 30 were left in the wild in 2002, but breeding has brought it back from the brink."
+  },
+  {
+   "answer": "Chuckwalla",
+   "tier": 3
+  },
+  {
+   "answer": "Galliwasp",
+   "tier": 3
+  },
+  {
+   "answer": "Caiman lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile lizard",
+   "tier": 3,
+   "aliases": [
+    "Chinese crocodile lizard"
+   ]
+  },
+  {
+   "answer": "Earless monitor",
+   "tier": 3,
+   "aliases": [
+    "Bornean earless monitor"
+   ]
+  },
+  {
+   "answer": "Night lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Xantusia",
+   "tier": 3
+  },
+  {
+   "answer": "Desert night lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Plated lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Ocellated lizard",
+   "tier": 3,
+   "aliases": [
+    "Jewelled lizard",
+    "Eyed lizard"
+   ]
+  },
+  {
+   "answer": "Green lizard",
+   "tier": 3,
+   "aliases": [
+    "European green lizard"
+   ]
+  },
+  {
+   "answer": "Balkan green lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Western green lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Lacerta",
+   "tier": 3
+  },
+  {
+   "answer": "Gallotia",
+   "tier": 3,
+   "aliases": [
+    "Giant lizard of El Hierro",
+    "El Hierro giant lizard"
+   ]
+  },
+  {
+   "answer": "Tenerife lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Ibiza wall lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Lilford's wall lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Milos wall lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Psammodromus",
+   "tier": 3
+  },
+  {
+   "answer": "Fringe-toed lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Toad-headed agama",
+   "tier": 3,
+   "aliases": [
+    "Toadhead agama"
+   ]
+  },
+  {
+   "answer": "Butterfly lizard",
+   "tier": 3,
+   "aliases": [
+    "Butterfly agama"
+   ]
+  },
+  {
+   "answer": "Sailfin lizard",
+   "tier": 3,
+   "aliases": [
+    "Sailfin dragon",
+    "Sail-finned lizard"
+   ]
+  },
+  {
+   "answer": "Hydrosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Forest dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Boyd's forest dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Southern angle-headed dragon",
+   "tier": 3,
+   "aliases": [
+    "Angle-headed dragon"
+   ]
+  },
+  {
+   "answer": "Lyre-head lizard",
+   "tier": 3,
+   "aliases": [
+    "Lyre-headed lizard"
+   ]
+  },
+  {
+   "answer": "Bloodsucker lizard",
+   "tier": 3,
+   "aliases": [
+    "Oriental garden lizard",
+    "Changeable lizard"
+   ]
+  },
+  {
+   "answer": "Calotes",
+   "tier": 3
+  },
+  {
+   "answer": "Painted dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Ring-tailed dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Military dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Bicycle dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Eyre dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Central netted dragon",
+   "tier": 3,
+   "aliases": [
+    "Netted dragon"
+   ]
+  },
+  {
+   "answer": "Tawny dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Nobbi dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Rankin's dragon",
+   "tier": 3,
+   "aliases": [
+    "Lawson's dragon"
+   ]
+  },
+  {
+   "answer": "Dwarf bearded dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy goanna",
+   "tier": 3,
+   "aliases": [
+    "Short-tailed monitor"
+   ]
+  },
+  {
+   "answer": "Storr's monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Kimberley rock monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Mitchell's water monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Mangrove monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Peach-throated monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Black tree monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Blue tree monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Quince monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Gray's monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Dumeril's monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Heath monitor",
+   "tier": 3,
+   "aliases": [
+    "Heath goanna",
+    "Rosenberg's goanna"
+   ]
+  },
+  {
+   "answer": "Argus monitor",
+   "tier": 3,
+   "aliases": [
+    "Yellow-spotted monitor"
+   ]
+  },
+  {
+   "answer": "Gould's monitor",
+   "tier": 3,
+   "aliases": [
+    "Gould's goanna"
+   ]
+  },
+  {
+   "answer": "Bengal monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Clouded monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Desert monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Lesser Sunda monitor",
+   "tier": 3
+  },
+  {
+   "answer": "Blind lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Snake lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Burton's snake-lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Common scaly-foot",
+   "tier": 3
+  },
+  {
+   "answer": "Hooded scaly-foot",
+   "tier": 3
+  },
+  {
+   "answer": "Delma",
+   "tier": 3
+  },
+  {
+   "answer": "Lialis",
+   "tier": 3
+  },
+  {
+   "answer": "Pink-tongued skink",
+   "tier": 3
+  },
+  {
+   "answer": "Red-throated skink",
+   "tier": 3
+  },
+  {
+   "answer": "Gidgee skink",
+   "tier": 3
+  },
+  {
+   "answer": "Black rock skink",
+   "tier": 3
+  },
+  {
+   "answer": "Egernia",
+   "tier": 3
+  },
+  {
+   "answer": "King's skink",
+   "tier": 3
+  },
+  {
+   "answer": "Tree skink",
+   "tier": 3,
+   "aliases": [
+    "Tree skinks"
+   ]
+  },
+  {
+   "answer": "Emo skink",
+   "tier": 3
+  },
+  {
+   "answer": "Bronze skink",
+   "tier": 3
+  },
+  {
+   "answer": "Snake-eyed skink",
+   "tier": 3
+  },
+  {
+   "answer": "Fence skink",
+   "tier": 3
+  },
+  {
+   "answer": "Ocellated skink",
+   "tier": 3
+  },
+  {
+   "answer": "Great Plains skink",
+   "tier": 3
+  },
+  {
+   "answer": "Broad-headed skink",
+   "tier": 3
+  },
+  {
+   "answer": "Mole skink",
+   "tier": 3
+  },
+  {
+   "answer": "Stokes' skink",
+   "tier": 3
+  },
+  {
+   "answer": "Centralian blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Western blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide pygmy blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Irian Jaya blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Indonesian blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Tanimbar blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Merauke blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Halmahera blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Kei Island blue-tongue",
+   "tier": 3
+  },
+  {
+   "answer": "Spiny-tailed gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Thick-tailed gecko",
+   "tier": 3,
+   "aliases": [
+    "Barking gecko"
+   ]
+  },
+  {
+   "answer": "Marbled gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Southern leaf-tailed gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Northern leaf-tailed gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Bynoe's gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Dtella",
+   "tier": 3
+  },
+  {
+   "answer": "Wood gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Ring-tailed gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Flying gecko",
+   "tier": 3,
+   "aliases": [
+    "Kuhl's flying gecko",
+    "Parachute gecko"
+   ]
+  },
+  {
+   "answer": "Frog-eyed gecko",
+   "tier": 3,
+   "aliases": [
+    "Wonder gecko",
+    "Teratoscincus"
+   ]
+  },
+  {
+   "answer": "Helmeted gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Web-footed gecko",
+   "tier": 3,
+   "aliases": [
+    "Namib sand gecko"
+   ]
+  },
+  {
+   "answer": "Banded gecko",
+   "tier": 3,
+   "aliases": [
+    "Western banded gecko"
+   ]
+  },
+  {
+   "answer": "Cat gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Bent-toed gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Mediterranean house gecko",
+   "tier": 3,
+   "aliases": [
+    "Turkish gecko"
+   ]
+  },
+  {
+   "answer": "Moorish gecko",
+   "tier": 3,
+   "aliases": [
+    "Wall gecko",
+    "Crocodile gecko"
+   ]
+  },
+  {
+   "answer": "Tropical house gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Golden gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Giant leaf-tailed gecko",
+   "tier": 3
+  },
+  {
+   "answer": "New Caledonian giant gecko",
+   "tier": 3,
+   "aliases": [
+    "Leachianus gecko",
+    "Leachie"
+   ]
+  },
+  {
+   "answer": "Chahoua gecko",
+   "tier": 3,
+   "aliases": [
+    "Mossy prehensile-tailed gecko"
+   ]
+  },
+  {
+   "answer": "Delcourt's giant gecko",
+   "tier": 3,
+   "aliases": [
+    "Kawekaweau"
+   ]
+  },
+  {
+   "answer": "Jewelled gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Green gecko",
+   "tier": 3,
+   "aliases": [
+    "New Zealand green gecko",
+    "Naultinus"
+   ]
+  },
+  {
+   "answer": "Harlequin gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Pacific gecko",
+   "tier": 3
+  },
+  {
+   "answer": "Cuban knight anole",
+   "tier": 3
+  },
+  {
+   "answer": "Brown basilisk",
+   "tier": 3
+  },
+  {
+   "answer": "Striped basilisk",
+   "tier": 3
+  },
+  {
+   "answer": "Helmeted iguana",
+   "tier": 3,
+   "aliases": [
+    "Casquehead lizard"
+   ]
+  },
+  {
+   "answer": "Cayman Islands rock iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Cyclura",
+   "tier": 3
+  },
+  {
+   "answer": "Ricord's iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Lesser Antillean iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Anegada ground iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Fiji banded iguana",
+   "tier": 3,
+   "aliases": [
+    "Fijian banded iguana"
+   ]
+  },
+  {
+   "answer": "Fiji crested iguana",
+   "tier": 3
+  },
+  {
+   "answer": "Black spiny-tailed iguana",
+   "tier": 3,
+   "aliases": [
+    "Ctenosaur",
+    "Ctenosaura"
+   ]
+  },
+  {
+   "answer": "Spiny lizard",
+   "tier": 3,
+   "aliases": [
+    "Spiny lizards"
+   ]
+  },
+  {
+   "answer": "Desert spiny lizard",
+   "tier": 3,
+   "aliases": [
+    "Sceloporus"
+   ]
+  },
+  {
+   "answer": "Side-blotched lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Earless lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra-tailed lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Flat lizard",
+   "tier": 3,
+   "aliases": [
+    "Augrabies flat lizard"
+   ]
+  },
+  {
+   "answer": "Lava lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Tree runner",
+   "tier": 3
+  },
+  {
+   "answer": "Tree iguana",
+   "tier": 3,
+   "aliases": [
+    "Liolaemus"
+   ]
+  },
+  {
+   "answer": "Red-sided curly-tailed lizard",
+   "tier": 3,
+   "aliases": [
+    "Curly-tailed lizard"
+   ]
+  },
+  {
+   "answer": "Dwarf tegu",
+   "tier": 3
+  },
+  {
+   "answer": "Jungle runner",
+   "tier": 3
+  },
+  {
+   "answer": "Water tegu",
+   "tier": 3
+  },
+  {
+   "answer": "Legless skink",
+   "tier": 3
+  },
+  {
+   "answer": "Texas alligator lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Southern alligator lizard",
+   "tier": 3,
+   "aliases": [
+    "Northern alligator lizard"
+   ]
+  },
+  {
+   "answer": "Arboreal alligator lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican alligator lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Guatemalan beaded lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Knob-scaled lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Xenosaur",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards",
+    "Reptile",
+    "Reptiles",
+    "Dragon",
+    "Dinosaur"
+   ],
+   "reason": "Which lizard? The deep wants a name."
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Alligator",
+    "Snake",
+    "Turtle",
+    "Tortoise",
+    "Newt",
+    "Salamander",
+    "Axolotl"
+   ],
+   "reason": "A reptile or amphibian, but not a lizard."
+  }
+ ],
+ "section": "Animals"
+}

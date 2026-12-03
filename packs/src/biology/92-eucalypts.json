@@ -1,0 +1,800 @@
+{
+ "id": "biology-eucalypts",
+ "text": "Name a eucalyptus or gum tree.",
+ "category": "nature",
+ "flavor": "Peeling bark, blue haze and koalas asleep in the forks. The deep smells the oil on the wind.",
+ "rules": "Any species of Eucalyptus, Corymbia or Angophora, by its common or scientific name.",
+ "answers": [
+  {
+   "answer": "River red gum",
+   "aliases": [
+    "Red gum",
+    "River gum",
+    "Eucalyptus camaldulensis",
+    "Murray red gum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blue gum",
+   "aliases": [
+    "Tasmanian blue gum",
+    "Southern blue gum",
+    "Eucalyptus globulus",
+    "Sydney blue gum",
+    "Eucalyptus saligna"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mountain ash",
+   "aliases": [
+    "Eucalyptus regnans",
+    "Swamp gum",
+    "Giant ash",
+    "Victorian ash"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ghost gum",
+   "aliases": [
+    "Corymbia aparrerinja",
+    "Eucalyptus papuana",
+    "Corymbia papuana"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snow gum",
+   "aliases": [
+    "Eucalyptus pauciflora",
+    "White sallee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jarrah",
+   "aliases": [
+    "Eucalyptus marginata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karri",
+   "aliases": [
+    "Eucalyptus diversicolor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scribbly gum",
+   "aliases": [
+    "Scribbly gums",
+    "Eucalyptus haemastoma",
+    "Eucalyptus racemosa",
+    "Eucalyptus rossii",
+    "Scribbly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spotted gum",
+   "aliases": [
+    "Corymbia maculata",
+    "Corymbia citriodora variegata",
+    "Eucalyptus maculata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemon-scented gum",
+   "aliases": [
+    "Corymbia citriodora",
+    "Eucalyptus citriodora",
+    "Lemon gum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coolabah",
+   "aliases": [
+    "Coolibah",
+    "Eucalyptus coolabah",
+    "Eucalyptus microtheca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ironbark",
+   "aliases": [
+    "Red ironbark",
+    "Grey ironbark",
+    "Mugga ironbark",
+    "Narrow-leaved ironbark",
+    "Silver-leaved ironbark",
+    "Eucalyptus sideroxylon",
+    "Eucalyptus paniculata",
+    "Mugga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stringybark",
+   "aliases": [
+    "Messmate",
+    "Red stringybark",
+    "Messmate stringybark",
+    "Brown stringybark",
+    "Yellow stringybark",
+    "Eucalyptus obliqua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box",
+   "aliases": [
+    "Grey box",
+    "Yellow box",
+    "White box",
+    "Red box",
+    "Black box",
+    "Coast grey box",
+    "Eucalyptus melliodora",
+    "Eucalyptus albens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mallee",
+   "aliases": [
+    "Blue mallee",
+    "Red mallee",
+    "Bull mallee",
+    "Eucalyptus polybractea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manna gum",
+   "aliases": [
+    "Ribbon gum",
+    "Eucalyptus viminalis",
+    "White gum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow gum",
+   "tier": 2
+  },
+  {
+   "answer": "Flooded gum",
+   "aliases": [
+    "Rose gum",
+    "Eucalyptus grandis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sydney red gum",
+   "aliases": [
+    "Smooth-barked apple",
+    "Angophora costata",
+    "Angophora",
+    "Rusty gum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbow eucalyptus",
+   "aliases": [
+    "Rainbow gum",
+    "Mindanao gum",
+    "Eucalyptus deglupta",
+    "Rainbow eucalypt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marri",
+   "aliases": [
+    "Corymbia calophylla",
+    "Eucalyptus calophylla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wandoo",
+   "tier": 2
+  },
+  {
+   "answer": "Tuart",
+   "aliases": [
+    "Eucalyptus gomphocephala"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tallowwood",
+   "aliases": [
+    "Eucalyptus microcorys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackbutt",
+   "aliases": [
+    "Eucalyptus pilularis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red flowering gum",
+   "aliases": [
+    "Corymbia ficifolia",
+    "Albany red flowering gum",
+    "Eucalyptus ficifolia",
+    "Flowering gum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar gum",
+   "tier": 3
+  },
+  {
+   "answer": "Swamp mahogany",
+   "aliases": [
+    "Eucalyptus robusta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forest red gum",
+   "aliases": [
+    "Queensland blue gum",
+    "Eucalyptus tereticornis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpine ash",
+   "aliases": [
+    "Eucalyptus delegatensis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cider gum",
+   "aliases": [
+    "Eucalyptus gunnii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silver dollar gum",
+   "aliases": [
+    "Silver dollar",
+    "Eucalyptus cinerea",
+    "Argyle apple",
+    "Eucalyptus polyanthemos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spinning gum",
+   "aliases": [
+    "Eucalyptus perriniana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brittle gum",
+   "tier": 3
+  },
+  {
+   "answer": "Peppermint",
+   "aliases": [
+    "Narrow-leaved peppermint",
+    "Willow peppermint",
+    "Broad-leaved peppermint",
+    "Black peppermint",
+    "Eucalyptus radiata",
+    "Eucalyptus dives",
+    "Eucalyptus nicholii",
+    "Peppermint gum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bloodwood",
+   "aliases": [
+    "Red bloodwood",
+    "Corymbia gummifera",
+    "Corymbia opaca",
+    "Desert bloodwood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salmon gum",
+   "aliases": [
+    "Eucalyptus salmonophloia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gimlet",
+   "aliases": [
+    "Eucalyptus salubris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tingle",
+   "aliases": [
+    "Red tingle",
+    "Yellow tingle",
+    "Eucalyptus jacksonii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moort",
+   "tier": 3
+  },
+  {
+   "answer": "Mottlecah",
+   "aliases": [
+    "Rose of the west",
+    "Eucalyptus macrocarpa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral gum",
+   "tier": 3
+  },
+  {
+   "answer": "Darwin woollybutt",
+   "aliases": [
+    "Woollybutt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabbage gum",
+   "tier": 3
+  },
+  {
+   "answer": "Red mahogany",
+   "tier": 3
+  },
+  {
+   "answer": "Grey gum",
+   "tier": 3
+  },
+  {
+   "answer": "Snappy gum",
+   "tier": 3
+  },
+  {
+   "answer": "Gungurru",
+   "tier": 3
+  },
+  {
+   "answer": "Mallet",
+   "tier": 3
+  },
+  {
+   "answer": "Bangalay",
+   "tier": 3
+  },
+  {
+   "answer": "Apple box",
+   "tier": 3
+  },
+  {
+   "answer": "Centurion",
+   "tier": 6,
+   "lore": "A mountain ash in Tasmania's Arve Valley, about 100 m tall, the tallest flowering plant known on Earth. It survived bushfires in 2019."
+  },
+  {
+   "answer": "Yate",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus cornuta"
+   ]
+  },
+  {
+   "answer": "Flat-topped yate",
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian snow gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus coccifera"
+   ]
+  },
+  {
+   "answer": "Mountain grey gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus cypellocarpa"
+   ]
+  },
+  {
+   "answer": "Mountain gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus dalrympleana"
+   ]
+  },
+  {
+   "answer": "Shining gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus nitens"
+   ]
+  },
+  {
+   "answer": "Smithton peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Black gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus aggregata"
+   ]
+  },
+  {
+   "answer": "Brown barrel",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus fastigata"
+   ]
+  },
+  {
+   "answer": "Sydney peppermint",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus piperita"
+   ]
+  },
+  {
+   "answer": "Whitetopped box",
+   "tier": 4
+  },
+  {
+   "answer": "Fuzzy box",
+   "tier": 4
+  },
+  {
+   "answer": "Gum-topped box",
+   "tier": 4
+  },
+  {
+   "answer": "Bimble box",
+   "tier": 4,
+   "aliases": [
+    "Poplar box",
+    "Eucalyptus populnea"
+   ]
+  },
+  {
+   "answer": "Pilliga box",
+   "tier": 4
+  },
+  {
+   "answer": "Inland grey box",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus microcarpa"
+   ]
+  },
+  {
+   "answer": "River peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Blakely's red gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus blakelyi"
+   ]
+  },
+  {
+   "answer": "Dwyer's red gum",
+   "tier": 4
+  },
+  {
+   "answer": "Tumbledown gum",
+   "tier": 4
+  },
+  {
+   "answer": "Candlebark",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus rubida"
+   ]
+  },
+  {
+   "answer": "Broad-leaved sally",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow bloodwood",
+   "tier": 4
+  },
+  {
+   "answer": "Leichhardt's rusty jacket",
+   "tier": 4,
+   "aliases": [
+    "Rusty jacket"
+   ]
+  },
+  {
+   "answer": "Carbeen",
+   "tier": 4,
+   "aliases": [
+    "Corymbia tessellaris"
+   ]
+  },
+  {
+   "answer": "Moreton Bay ash",
+   "tier": 4
+  },
+  {
+   "answer": "Cadaghi",
+   "tier": 4,
+   "aliases": [
+    "Corymbia torelliana"
+   ]
+  },
+  {
+   "answer": "Silver princess",
+   "tier": 4
+  },
+  {
+   "answer": "Tallerack",
+   "tier": 4
+  },
+  {
+   "answer": "Rose mallee",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus rhodantha"
+   ]
+  },
+  {
+   "answer": "Bell-fruited mallee",
+   "tier": 4
+  },
+  {
+   "answer": "Square-fruited mallee",
+   "tier": 4
+  },
+  {
+   "answer": "Pear-fruited mallee",
+   "tier": 4
+  },
+  {
+   "answer": "Fuchsia gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus forrestiana"
+   ]
+  },
+  {
+   "answer": "Illyarrie",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus erythrocorys"
+   ]
+  },
+  {
+   "answer": "Blue mallet",
+   "tier": 4
+  },
+  {
+   "answer": "Brown mallet",
+   "tier": 4
+  },
+  {
+   "answer": "Swamp yate",
+   "tier": 4
+  },
+  {
+   "answer": "Bushy yate",
+   "tier": 4
+  },
+  {
+   "answer": "Coastal moort",
+   "tier": 4
+  },
+  {
+   "answer": "York gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus loxophleba"
+   ]
+  },
+  {
+   "answer": "Red morrel",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus longicornis"
+   ]
+  },
+  {
+   "answer": "Black morrel",
+   "tier": 4
+  },
+  {
+   "answer": "Merrit",
+   "tier": 4
+  },
+  {
+   "answer": "Goldfields blackbutt",
+   "tier": 4
+  },
+  {
+   "answer": "Kalgoorlie white gum",
+   "tier": 4
+  },
+  {
+   "answer": "Snap and rattle",
+   "tier": 4
+  },
+  {
+   "answer": "Mallee box",
+   "tier": 4
+  },
+  {
+   "answer": "Ridge-fruited mallee",
+   "tier": 4
+  },
+  {
+   "answer": "Yorrell",
+   "tier": 4
+  },
+  {
+   "answer": "Wheatbelt wandoo",
+   "tier": 4
+  },
+  {
+   "answer": "Powderbark wandoo",
+   "tier": 4
+  },
+  {
+   "answer": "Darwin stringybark",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus tetrodonta"
+   ]
+  },
+  {
+   "answer": "Darwin box",
+   "tier": 4
+  },
+  {
+   "answer": "Cullen's ironbark",
+   "tier": 4
+  },
+  {
+   "answer": "Narrow-leaved red ironbark",
+   "tier": 4
+  },
+  {
+   "answer": "Gympie messmate",
+   "tier": 4
+  },
+  {
+   "answer": "Queensland peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Gully gum",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo Island narrow-leaved mallee",
+   "tier": 4
+  },
+  {
+   "answer": "Eucalyptus kitsoniana",
+   "tier": 4,
+   "aliases": [
+    "Gippsland mallee gum"
+   ]
+  },
+  {
+   "answer": "Mount Wellington peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Risdon peppermint",
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian alpine yellow gum",
+   "tier": 4
+  },
+  {
+   "answer": "Varnished gum",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf apple",
+   "tier": 4
+  },
+  {
+   "answer": "Narrow-leaved apple",
+   "tier": 4
+  },
+  {
+   "answer": "Rough-barked apple",
+   "tier": 4,
+   "aliases": [
+    "Angophora floribunda"
+   ]
+  },
+  {
+   "answer": "Cabbage apple",
+   "tier": 4
+  },
+  {
+   "answer": "Blue box",
+   "tier": 4
+  },
+  {
+   "answer": "Western grey box",
+   "tier": 4
+  },
+  {
+   "answer": "Silver-top ash",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus sieberi"
+   ]
+  },
+  {
+   "answer": "White mahogany",
+   "tier": 4
+  },
+  {
+   "answer": "Grey mahogany",
+   "tier": 4
+  },
+  {
+   "answer": "Pink bloodwood",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gum tree",
+   "aliases": [
+    "Gum",
+    "Eucalyptus",
+    "Eucalypt",
+    "Tree",
+    "Wattle",
+    "Banksia",
+    "Bottlebrush",
+    "Paperbark",
+    "Tea tree",
+    "Waratah"
+   ],
+   "reason": "A plant of the bush, but which gum? The deep wants a species."
+  }
+ ],
+ "section": "Plants"
+}

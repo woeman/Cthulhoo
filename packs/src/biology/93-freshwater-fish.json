@@ -1,0 +1,1079 @@
+{
+ "id": "biology-freshwater-fish",
+ "text": "Name a freshwater fish.",
+ "category": "nature",
+ "flavor": "Rivers, lakes and billabongs, all running down to the sea in the end. Not all of them come back up.",
+ "rules": "Any fish that lives in fresh water for all or part of its life, including river, lake, aquarium and farmed fish.",
+ "answers": [
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Rainbow trout",
+    "Brown trout",
+    "Brook trout",
+    "Trouts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Murray cod",
+   "aliases": [
+    "Cod"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barramundi",
+   "aliases": [
+    "Barra",
+    "Barramundis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goldfish",
+   "aliases": [
+    "Goldfishes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carp",
+   "aliases": [
+    "European carp",
+    "Common carp",
+    "Carps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Catfishes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Atlantic salmon",
+    "Salmons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Perch",
+   "aliases": [
+    "Golden perch",
+    "Yellowbelly",
+    "Redfin",
+    "Redfin perch",
+    "English perch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Piranha",
+   "aliases": [
+    "Piranhas",
+    "Red-bellied piranha"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bass",
+   "aliases": [
+    "Australian bass",
+    "Largemouth bass",
+    "Smallmouth bass",
+    "Black bass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Koi",
+   "aliases": [
+    "Koi carp",
+    "Nishikigoi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pike",
+   "aliases": [
+    "Northern pike",
+    "Jack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Eels",
+    "Freshwater eel",
+    "Longfin eel",
+    "Shortfin eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guppy",
+   "aliases": [
+    "Guppies",
+    "Millionfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tetra",
+   "aliases": [
+    "Neon tetra",
+    "Tetras",
+    "Cardinal tetra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angelfish",
+   "aliases": [
+    "Freshwater angelfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Betta",
+   "aliases": [
+    "Siamese fighting fish",
+    "Fighting fish",
+    "Betta fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Molly",
+   "aliases": [
+    "Mollies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platy",
+   "aliases": [
+    "Platies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swordtail",
+   "tier": 2
+  },
+  {
+   "answer": "Zebrafish",
+   "aliases": [
+    "Zebra danio",
+    "Danio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gourami",
+   "aliases": [
+    "Gouramis",
+    "Dwarf gourami"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Discus",
+   "tier": 2
+  },
+  {
+   "answer": "Oscar",
+   "aliases": [
+    "Oscars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cichlid",
+   "aliases": [
+    "Cichlids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tilapia",
+   "tier": 2
+  },
+  {
+   "answer": "Silver perch",
+   "aliases": [
+    "Bidyan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macquarie perch",
+   "aliases": [
+    "Macca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trout cod",
+   "tier": 2
+  },
+  {
+   "answer": "Saratoga",
+   "aliases": [
+    "Southern saratoga",
+    "Gulf saratoga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sooty grunter",
+   "aliases": [
+    "Black bream",
+    "Sooty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jungle perch",
+   "tier": 2
+  },
+  {
+   "answer": "Mullet",
+   "aliases": [
+    "Freshwater mullet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gudgeon",
+   "aliases": [
+    "Gudgeons",
+    "Purple-spotted gudgeon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbowfish",
+   "aliases": [
+    "Murray River rainbowfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galaxias",
+   "aliases": [
+    "Galaxiid",
+    "Whitebait",
+    "Mountain galaxias",
+    "Climbing galaxias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lungfish",
+   "aliases": [
+    "Queensland lungfish",
+    "Australian lungfish",
+    "Ceratodus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquitofish",
+   "aliases": [
+    "Gambusia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sturgeon",
+   "aliases": [
+    "Beluga sturgeon",
+    "Beluga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddlefish",
+   "tier": 2
+  },
+  {
+   "answer": "Gar",
+   "aliases": [
+    "Alligator gar",
+    "Longnose gar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowfin",
+   "tier": 2
+  },
+  {
+   "answer": "Arapaima",
+   "aliases": [
+    "Pirarucu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arowana",
+   "aliases": [
+    "Silver arowana",
+    "Asian arowana",
+    "Dragon fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric eel",
+   "tier": 2
+  },
+  {
+   "answer": "Walleye",
+   "tier": 3
+  },
+  {
+   "answer": "Crappie",
+   "aliases": [
+    "Black crappie",
+    "White crappie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluegill",
+   "aliases": [
+    "Sunfish",
+    "Pumpkinseed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muskellunge",
+   "aliases": [
+    "Muskie",
+    "Musky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grayling",
+   "tier": 3
+  },
+  {
+   "answer": "Char",
+   "aliases": [
+    "Arctic char",
+    "Arctic charr",
+    "Charr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whitefish",
+   "aliases": [
+    "Lake whitefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake trout",
+   "aliases": [
+    "Mackinaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brook char",
+   "tier": 3
+  },
+  {
+   "answer": "Chinook salmon",
+   "aliases": [
+    "King salmon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sockeye salmon",
+   "aliases": [
+    "Red salmon",
+    "Sockeye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coho salmon",
+   "aliases": [
+    "Silver salmon",
+    "Coho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pink salmon",
+   "aliases": [
+    "Humpback salmon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chum salmon",
+   "aliases": [
+    "Dog salmon",
+    "Keta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steelhead",
+   "tier": 3
+  },
+  {
+   "answer": "Tench",
+   "tier": 3
+  },
+  {
+   "answer": "Roach",
+   "tier": 3
+  },
+  {
+   "answer": "Rudd",
+   "tier": 3
+  },
+  {
+   "answer": "Bream",
+   "aliases": [
+    "Common bream",
+    "Freshwater bream"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chub",
+   "tier": 3
+  },
+  {
+   "answer": "Dace",
+   "tier": 3
+  },
+  {
+   "answer": "Barbel",
+   "tier": 3
+  },
+  {
+   "answer": "Minnow",
+   "aliases": [
+    "Minnows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bitterling",
+   "tier": 3
+  },
+  {
+   "answer": "Loach",
+   "aliases": [
+    "Clown loach",
+    "Weather loach",
+    "Kuhli loach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pleco",
+   "aliases": [
+    "Plecostomus",
+    "Plec",
+    "Suckermouth catfish",
+    "Bristlenose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corydoras",
+   "aliases": [
+    "Cory",
+    "Cory catfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shark catfish",
+   "aliases": [
+    "Iridescent shark",
+    "Pangasius",
+    "Basa",
+    "Swai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snakehead",
+   "aliases": [
+    "Snakeheads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mekong giant catfish",
+   "tier": 3
+  },
+  {
+   "answer": "Wels catfish",
+   "aliases": [
+    "Wels",
+    "Sheatfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Channel catfish",
+   "aliases": [
+    "Bullhead",
+    "Blue catfish",
+    "Flathead catfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eel-tailed catfish",
+   "aliases": [
+    "Tandan",
+    "Freshwater catfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spangled perch",
+   "aliases": [
+    "Spangled grunter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sleepy cod",
+   "tier": 4
+  },
+  {
+   "answer": "Mary River cod",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern freshwater cod",
+   "tier": 4
+  },
+  {
+   "answer": "Estuary perch",
+   "tier": 4
+  },
+  {
+   "answer": "Murray hardyhead",
+   "aliases": [
+    "Hardyhead"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bony bream",
+   "aliases": [
+    "Bony herring",
+    "Pyberry"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Archerfish",
+   "tier": 4
+  },
+  {
+   "answer": "Mouth almighty",
+   "tier": 4
+  },
+  {
+   "answer": "Barred grunter",
+   "tier": 4
+  },
+  {
+   "answer": "Fork-tailed catfish",
+   "aliases": [
+    "Salmon catfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freshwater sawfish",
+   "aliases": [
+    "Largetooth sawfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freshwater whipray",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy perch",
+   "aliases": [
+    "Southern pygmy perch",
+    "Yarra pygmy perch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Smelt",
+   "aliases": [
+    "Australian smelt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue-eye",
+   "aliases": [
+    "Pacific blue-eye"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red-finned blue-eye",
+   "tier": 4
+  },
+  {
+   "answer": "Lamprey",
+   "aliases": [
+    "Pouched lamprey",
+    "Short-headed lamprey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tupong",
+   "aliases": [
+    "Congolli"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Australian grayling",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted galaxias",
+   "aliases": [
+    "Spotted mountain trout"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden galaxias",
+   "tier": 4
+  },
+  {
+   "answer": "Swan galaxias",
+   "tier": 4
+  },
+  {
+   "answer": "Black-striped minnow",
+   "tier": 4
+  },
+  {
+   "answer": "Oriental weatherloach",
+   "tier": 4
+  },
+  {
+   "answer": "Redfin pickerel",
+   "aliases": [
+    "Pickerel",
+    "Chain pickerel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zander",
+   "aliases": [
+    "Pikeperch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruffe",
+   "tier": 4
+  },
+  {
+   "answer": "Burbot",
+   "aliases": [
+    "Eelpout",
+    "Lota"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Huchen",
+   "aliases": [
+    "Danube salmon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Taimen",
+   "tier": 4
+  },
+  {
+   "answer": "Ide",
+   "aliases": [
+    "Orfe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asp",
+   "tier": 4
+  },
+  {
+   "answer": "Nase",
+   "tier": 4
+  },
+  {
+   "answer": "Vimba",
+   "tier": 4
+  },
+  {
+   "answer": "Common gudgeon",
+   "tier": 4
+  },
+  {
+   "answer": "Stone loach",
+   "tier": 4
+  },
+  {
+   "answer": "Miller's thumb",
+   "aliases": [
+    "Sculpin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stickleback",
+   "aliases": [
+    "Three-spined stickleback"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Killifish",
+   "tier": 4
+  },
+  {
+   "answer": "Pupfish",
+   "tier": 4
+  },
+  {
+   "answer": "Mudminnow",
+   "tier": 4
+  },
+  {
+   "answer": "Darter",
+   "aliases": [
+    "Snail darter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shiner",
+   "aliases": [
+    "Golden shiner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fathead minnow",
+   "tier": 4
+  },
+  {
+   "answer": "Sucker",
+   "aliases": [
+    "White sucker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Buffalo fish",
+   "aliases": [
+    "Bigmouth buffalo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freshwater drum",
+   "aliases": [
+    "Sheepshead"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mooneye",
+   "aliases": [
+    "Goldeye"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Peacock bass",
+   "aliases": [
+    "Tucunaré"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Payara",
+   "aliases": [
+    "Vampire fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigerfish",
+   "aliases": [
+    "Goliath tigerfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pacu",
+   "tier": 4
+  },
+  {
+   "answer": "Tambaqui",
+   "tier": 4
+  },
+  {
+   "answer": "Dorado",
+   "aliases": [
+    "Golden dorado"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Elephantnose fish",
+   "tier": 4
+  },
+  {
+   "answer": "Bichir",
+   "tier": 4
+  },
+  {
+   "answer": "African lungfish",
+   "aliases": [
+    "South American lungfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nile perch",
+   "tier": 4
+  },
+  {
+   "answer": "Mahseer",
+   "tier": 4
+  },
+  {
+   "answer": "Giant gourami",
+   "tier": 4
+  },
+  {
+   "answer": "Giant barb",
+   "aliases": [
+    "Siamese giant carp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rohu",
+   "tier": 4
+  },
+  {
+   "answer": "Catla",
+   "tier": 4
+  },
+  {
+   "answer": "Mrigal",
+   "tier": 4
+  },
+  {
+   "answer": "Hilsa",
+   "aliases": [
+    "Ilish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grass carp",
+   "aliases": [
+    "White amur"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Silver carp",
+   "aliases": [
+    "Bighead carp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crucian carp",
+   "tier": 4
+  },
+  {
+   "answer": "Ayu",
+   "aliases": [
+    "Sweetfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Medaka",
+   "aliases": [
+    "Japanese rice fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rasbora",
+   "aliases": [
+    "Harlequin rasbora"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Barb",
+   "aliases": [
+    "Tiger barb",
+    "Cherry barb",
+    "Rosy barb"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White Cloud Mountain minnow",
+   "tier": 4
+  },
+  {
+   "answer": "Kribensis",
+   "aliases": [
+    "Krib"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jack Dempsey",
+   "tier": 4
+  },
+  {
+   "answer": "Convict cichlid",
+   "tier": 4
+  },
+  {
+   "answer": "Flowerhorn",
+   "tier": 4
+  },
+  {
+   "answer": "Ram cichlid",
+   "aliases": [
+    "German blue ram"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hatchetfish",
+   "tier": 4
+  },
+  {
+   "answer": "Pencilfish",
+   "tier": 4
+  },
+  {
+   "answer": "Glass catfish",
+   "aliases": [
+    "Ghost catfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black ghost knifefish",
+   "aliases": [
+    "Knifefish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pedder galaxias",
+   "tier": 6,
+   "lore": "A small Tasmanian fish rescued from dying out after its home, Lake Pedder, was flooded for a dam. A few were moved to new lakes."
+  },
+  {
+   "answer": "Salamanderfish",
+   "tier": 6,
+   "lore": "A tiny fish of south-west Western Australia that lives through summer by burrowing into damp sand when its pools dry up."
+  },
+  {
+   "answer": "Bull shark",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Mostly a sea fish, but it swims a long way up rivers. The deep lets it in."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Freshwater fish",
+    "Fishes"
+   ],
+   "reason": "Which fish? The deep wants a kind."
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Snapper",
+    "Flathead",
+    "Whiting",
+    "Shark",
+    "Tailor",
+    "Kingfish"
+   ],
+   "reason": "A saltwater fish. Which freshwater fish?"
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Marron",
+    "Redclaw",
+    "Crayfish"
+   ],
+   "reason": "A freshwater crustacean, not a fish. Which fish?"
+  },
+  {
+   "answer": "Axolotl",
+   "aliases": [
+    "Platypus",
+    "Turtle",
+    "Frog"
+   ],
+   "reason": "Lives in fresh water but is not a fish. Which fish?"
+  }
+ ],
+ "section": "Animals"
+}

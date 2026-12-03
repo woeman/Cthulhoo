@@ -1,0 +1,39 @@
+id: statistics-sold-by-the-dozen
+text: Name something often sold or counted by the dozen.
+flavor: Twelve lanterns, sold by the dozen. The thirteenth came free, and it is lit from the inside.
+rules: Anything commonly sold, packed or counted in dozens or half dozens.
+section: Data
+---
+1 Eggs | Egg | Dozen eggs
+1 Doughnuts | Donuts | Doughnut | Donut
+1 Roses | Rose | Flowers | A dozen roses
+1 Bread rolls | Rolls | Buns | Hot cross buns | Bagels
+1 Cupcakes | Muffins | Cookies | Biscuits
+2 Oysters | Oyster | Natural oysters
+2 Beer | Cans | Slab | Six pack | Six-pack | Stubbies | Bottles
+2 Pencils | Pens | Coloured pencils | Crayons
+2 Golf balls | Golf ball | Tennis balls | Balls
+2 Croissants | Pastries | Scones | Danishes
+2 Chicken wings | Wings | Nuggets | Spring rolls | Dumplings | Dim sims | Sushi
+2 Wine | Bottles of wine | Case of wine
+2 Prawns | Mussels | Scallops
+2 Glasses | Plates | Cups | Mugs | Spoons | Forks | Cutlery
+2 Socks | Pairs of socks | Handkerchiefs
+2 Macarons | Lamingtons | Truffles | Chocolates
+2 Apples | Oranges | Mandarins | Bananas
+2 Party pies | Sausage rolls | Pies
+2 Cans of soft drink | Soft drinks | Juice boxes
+2 Candles | Batteries | Light bulbs
+2 Clams | Snails
+3 Quail eggs | Duck eggs
+3 Buttons | Pins | Nails | Screws | Bolts
+3 Baby's breath | Carnations | Tulips | Lilies
+3 Stockings | Gloves
+3 Pegs | Clothes pegs | Coat hangers
+3 Envelopes | Notebooks | Exercise books
+3 Corn cobs | Ears of corn | Corn
+4 Crumpets | Pikelets | English muffins
+4 Fishing hooks | Flies | Lures
+6 Egg cartons | Egg carton :: Joseph Coyle invented the egg carton in British Columbia, Canada, in 1911, after a farmer and a hotel argued over eggs broken on the way.
+x Milk | Water | Petrol :: Usually sold by the litre, not the dozen.
+- Rice | Flour

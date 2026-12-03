@@ -1,0 +1,39 @@
+id: statistics-words-for-a-guess
+text: Name a word or phrase that means a guess or rough estimate.
+flavor: How deep is the trench? The captain's guess was wrong. Nobody has gone down to check how wrong.
+rules: Any word or saying for a guess, estimate or rough figure.
+section: Probability
+---
+1 Guess | Guessing | Guesstimate | A guess
+1 Estimate | Estimation | Estimated | Rough estimate
+1 About | Around | Roughly | Approximately | Approx | Approximation | Rough
+1 Ballpark | Ballpark figure | In the ballpark
+1 Hunch | Gut feeling | Feeling | Instinct | Gut instinct
+2 Rough guess | Wild guess | Stab in the dark | Shot in the dark | Educated guess
+2 Rule of thumb
+2 Prediction | Predict | Forecast | Projection
+2 Back of the envelope | Back-of-the-envelope | Back of a napkin | Napkin maths
+2 Give or take | More or less | Or so | Ish | Thereabouts | Something like
+2 Ballpark estimate | Order of magnitude | Rough figure | Round figure | Round number | Rounded
+2 Hypothesis | Theory | Assumption | Conjecture
+2 Speculation | Speculate | Supposition
+2 Hazard a guess | Take a punt | Punt | Have a crack
+2 Eyeball | Eyeballing | By eye | At a glance
+2 Pluck out of the air | Out of thin air | Pulled out of a hat
+3 Guesstimation | Guestimate
+3 Surmise | Conjecture | Inference | Inkling
+3 Approximately equal | Close enough | Near enough
+3 Fermi problem | Fermi estimate :: Enrico Fermi estimated the strength of the first atomic bomb test by dropping scraps of paper and watching how far the blast blew them.
+3 Margin of error | Plus or minus | Error bars
+3 Heuristic | Heuristics
+3 Extrapolation | Extrapolate | Interpolation | Interpolate
+3 SWAG | WAG :: SWAG: scientific wild-arse guess.
+3 Finger in the air | Wet finger | Finger in the wind
+4 Divination | Reading tea leaves | Crystal ball
+4 Dead reckoning :: Sailors guessed their position from speed, heading and time travelled, without landmarks or stars.
+4 Point estimate | Interval estimate | Confidence interval
+4 Prior | Bayesian guess | Prior belief
+4 Conjecture | Guesswork
+6 Wisdom of the crowd | Wisdom of crowds :: In 1907 Francis Galton found the median of 787 guesses at an ox's weight came within 1% of the real 1,198 pounds.
+x Fact | Certainty | Proof :: The opposite of a guess.
+- Answer | Question

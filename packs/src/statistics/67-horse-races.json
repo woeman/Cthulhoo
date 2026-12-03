@@ -1,0 +1,1313 @@
+{
+ "id": "statistics-horse-races",
+ "text": "Name a famous horse race.",
+ "category": "sport",
+ "flavor": "The race that stops a nation, and the punters who never stop. The deep has the form guide for every one.",
+ "rules": "Any famous horse race, flat, jumps or harness, from anywhere, by its name.",
+ "answers": [
+  {
+   "answer": "Melbourne Cup",
+   "aliases": [
+    "The Cup",
+    "Melb Cup",
+    "The race that stops a nation",
+    "Lexus Melbourne Cup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kentucky Derby",
+   "aliases": [
+    "Run for the Roses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grand National",
+   "aliases": [
+    "Aintree Grand National",
+    "The National",
+    "Randox Grand National"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cox Plate",
+   "aliases": [
+    "W. S. Cox Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Golden Slipper",
+   "aliases": [
+    "Golden Slipper Stakes",
+    "The Slipper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caulfield Cup",
+   "tier": 1
+  },
+  {
+   "answer": "The Everest",
+   "tier": 1
+  },
+  {
+   "answer": "Epsom Derby",
+   "aliases": [
+    "The Derby",
+    "Derby Stakes",
+    "Epsom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal Ascot",
+   "tier": 2,
+   "aliases": [
+    "Ascot",
+    "Gold Cup at Ascot"
+   ]
+  },
+  {
+   "answer": "Ascot Gold Cup",
+   "tier": 2,
+   "aliases": [
+    "Gold Cup"
+   ]
+  },
+  {
+   "answer": "Cheltenham Gold Cup",
+   "aliases": [
+    "Cheltenham",
+    "Cheltenham Festival"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prix de l'Arc de Triomphe",
+   "aliases": [
+    "Arc",
+    "Arc de Triomphe",
+    "Prix de l'Arc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Preakness Stakes",
+   "aliases": [
+    "Preakness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belmont Stakes",
+   "aliases": [
+    "Belmont"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triple Crown",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A series of three races, not one. The deep lets it through the gate."
+    }
+   ]
+  },
+  {
+   "answer": "Breeders' Cup",
+   "aliases": [
+    "Breeders' Cup Classic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dubai World Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Japan Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong Cup",
+   "tier": 2,
+   "aliases": [
+    "HK Cup"
+   ]
+  },
+  {
+   "answer": "Hong Kong Vase",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong Mile",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong Sprint",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong International Races",
+   "tier": 2
+  },
+  {
+   "answer": "Sydney Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Doncaster Mile",
+   "aliases": [
+    "The Doncaster",
+    "Doncaster Handicap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stradbroke Handicap",
+   "aliases": [
+    "The Stradbroke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Derby",
+   "tier": 2
+  },
+  {
+   "answer": "Victoria Derby",
+   "tier": 2,
+   "aliases": [
+    "VRC Derby",
+    "Derby Day"
+   ]
+  },
+  {
+   "answer": "VRC Oaks",
+   "tier": 2,
+   "aliases": [
+    "Oaks"
+   ]
+  },
+  {
+   "answer": "Epsom Oaks",
+   "tier": 2,
+   "aliases": [
+    "Oaks Stakes"
+   ]
+  },
+  {
+   "answer": "Queen Elizabeth Stakes",
+   "tier": 2
+  },
+  {
+   "answer": "Caulfield Guineas",
+   "tier": 2
+  },
+  {
+   "answer": "Golden Rose",
+   "tier": 2
+  },
+  {
+   "answer": "Blue Diamond Stakes",
+   "aliases": [
+    "Blue Diamond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning Stakes",
+   "tier": 2
+  },
+  {
+   "answer": "Newmarket Handicap",
+   "tier": 2
+  },
+  {
+   "answer": "Moonee Valley Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Adelaide Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Perth Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Railway Stakes",
+   "tier": 2
+  },
+  {
+   "answer": "Brisbane Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Hobart Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Launceston Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Darwin Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Alice Springs Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Birdsville Races",
+   "tier": 2,
+   "aliases": [
+    "Birdsville Cup"
+   ]
+  },
+  {
+   "answer": "Wellington Cup",
+   "tier": 2
+  },
+  {
+   "answer": "Auckland Cup",
+   "tier": 2
+  },
+  {
+   "answer": "New Zealand Derby",
+   "tier": 2,
+   "aliases": [
+    "NZ Derby"
+   ]
+  },
+  {
+   "answer": "Inter Dominion",
+   "tier": 2
+  },
+  {
+   "answer": "Miracle Mile",
+   "tier": 2
+  },
+  {
+   "answer": "Hambletonian",
+   "tier": 2
+  },
+  {
+   "answer": "Irish Derby",
+   "tier": 3
+  },
+  {
+   "answer": "Irish Grand National",
+   "tier": 3
+  },
+  {
+   "answer": "2000 Guineas",
+   "tier": 3,
+   "aliases": [
+    "Two Thousand Guineas"
+   ]
+  },
+  {
+   "answer": "1000 Guineas",
+   "tier": 3,
+   "aliases": [
+    "One Thousand Guineas"
+   ]
+  },
+  {
+   "answer": "St Leger",
+   "aliases": [
+    "St Leger Stakes",
+    "Doncaster St Leger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King George VI and Queen Elizabeth Stakes",
+   "tier": 3,
+   "aliases": [
+    "King George",
+    "King George VI Stakes"
+   ]
+  },
+  {
+   "answer": "King George VI Chase",
+   "tier": 3,
+   "aliases": [
+    "King George Chase"
+   ]
+  },
+  {
+   "answer": "Champion Hurdle",
+   "tier": 3
+  },
+  {
+   "answer": "Scottish Grand National",
+   "tier": 3
+  },
+  {
+   "answer": "Welsh Grand National",
+   "tier": 3
+  },
+  {
+   "answer": "Prix du Jockey Club",
+   "aliases": [
+    "French Derby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prix de Diane",
+   "aliases": [
+    "French Oaks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pegasus World Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Anita Handicap",
+   "tier": 3
+  },
+  {
+   "answer": "Travers Stakes",
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Cup Carnival",
+   "aliases": [
+    "Spring Carnival",
+    "Spring Racing Carnival"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A festival of races, not a race. The deep has its fascinator ready."
+    }
+   ]
+  },
+  {
+   "answer": "Palio di Siena",
+   "aliases": [
+    "Palio",
+    "Il Palio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Naadam",
+   "aliases": [
+    "Naadam horse race"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A festival with horse races in it. The deep counts the race across the steppe."
+    }
+   ]
+  },
+  {
+   "answer": "Pardubice",
+   "aliases": [
+    "Velká Pardubická"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maryland Hunt Cup",
+   "tier": 3
+  },
+  {
+   "answer": "King's Plate",
+   "aliases": [
+    "Queen's Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Durban July",
+   "tier": 3
+  },
+  {
+   "answer": "Tenno Sho",
+   "tier": 3
+  },
+  {
+   "answer": "Arima Kinen",
+   "tier": 3
+  },
+  {
+   "answer": "Singapore Gold Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Saudi Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Mongolia Derby",
+   "tier": 4
+  },
+  {
+   "answer": "The Championships",
+   "aliases": [
+    "Sydney Autumn Carnival"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A carnival of races, not one. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kiplingcotes Derby",
+   "tier": 6,
+   "lore": "Run in Yorkshire since 1519, said to be England's oldest horse race. The runner-up can win more money than the winner."
+  },
+  {
+   "answer": "Chester Cup",
+   "aliases": [
+    "Roodee"
+   ],
+   "tier": 6,
+   "lore": "Chester's Roodee course, by the city's Roman walls, has held races since 1539. It is said to be the oldest racecourse still in use."
+  },
+  {
+   "answer": "Coronation Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Eclipse Stakes",
+   "tier": 4,
+   "aliases": [
+    "Coral-Eclipse"
+   ]
+  },
+  {
+   "answer": "Juddmonte International",
+   "tier": 4,
+   "aliases": [
+    "International Stakes"
+   ]
+  },
+  {
+   "answer": "Sussex Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Anne Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "St James's Palace Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Prince of Wales's Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Coronation Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Commonwealth Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Diamond Jubilee Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "King's Stand Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Nunthorpe Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "July Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Champion Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Elizabeth II Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Dewhurst Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Middle Park Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Cheveley Park Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Haydock Sprint Cup",
+   "tier": 4,
+   "aliases": [
+    "Sprint Cup"
+   ]
+  },
+  {
+   "answer": "Ebor",
+   "tier": 4,
+   "aliases": [
+    "Ebor Handicap"
+   ]
+  },
+  {
+   "answer": "Cesarewitch",
+   "tier": 4
+  },
+  {
+   "answer": "Cambridgeshire",
+   "tier": 4
+  },
+  {
+   "answer": "Lincoln Handicap",
+   "tier": 4,
+   "aliases": [
+    "The Lincoln"
+   ]
+  },
+  {
+   "answer": "Stewards' Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Goodwood Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Glorious Goodwood",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Hunt Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Wokingham Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Northumberland Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Ayr Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Irish Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Irish Champion Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Irish 2000 Guineas",
+   "tier": 4
+  },
+  {
+   "answer": "Irish St Leger",
+   "tier": 4
+  },
+  {
+   "answer": "Galway Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Punchestown Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Champion Chase",
+   "tier": 4,
+   "aliases": [
+    "Queen Mother Champion Chase"
+   ]
+  },
+  {
+   "answer": "Stayers' Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Ryanair Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Supreme Novices' Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Arkle Chase",
+   "tier": 4,
+   "aliases": [
+    "Arkle"
+   ]
+  },
+  {
+   "answer": "Triumph Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Foxhunter Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Hennessy Gold Cup",
+   "tier": 4,
+   "aliases": [
+    "Ladbrokes Trophy"
+   ]
+  },
+  {
+   "answer": "Betfred Bowl",
+   "tier": 4
+  },
+  {
+   "answer": "Tingle Creek",
+   "tier": 4
+  },
+  {
+   "answer": "Becher Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Topham Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Steeple-Chase de Paris",
+   "tier": 4
+  },
+  {
+   "answer": "Poule d'Essai des Poulains",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Jacques le Marois",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Morny",
+   "tier": 4
+  },
+  {
+   "answer": "Prix de l'Abbaye",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Prix de Paris",
+   "tier": 4
+  },
+  {
+   "answer": "Prix d'Amérique",
+   "tier": 4
+  },
+  {
+   "answer": "Deutsches Derby",
+   "tier": 4,
+   "aliases": [
+    "German Derby"
+   ]
+  },
+  {
+   "answer": "Grosser Preis von Baden",
+   "tier": 4
+  },
+  {
+   "answer": "Derby Italiano",
+   "tier": 4,
+   "aliases": [
+    "Italian Derby"
+   ]
+  },
+  {
+   "answer": "Gran Premio del Jockey Club",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Premio Nacional",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Premio Latinoamericano",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Premio Carlos Pellegrini",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Premio São Paulo",
+   "tier": 4
+  },
+  {
+   "answer": "Clasico del Caribe",
+   "tier": 4
+  },
+  {
+   "answer": "Hambletonian Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Little Brown Jug",
+   "tier": 4
+  },
+  {
+   "answer": "Kentucky Futurity",
+   "tier": 4
+  },
+  {
+   "answer": "Meadowlands Pace",
+   "tier": 4
+  },
+  {
+   "answer": "Elitloppet",
+   "tier": 4
+  },
+  {
+   "answer": "Haskell Stakes",
+   "tier": 4,
+   "aliases": [
+    "Haskell"
+   ]
+  },
+  {
+   "answer": "Florida Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Santa Anita Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Arkansas Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Grass Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Wood Memorial",
+   "tier": 4
+  },
+  {
+   "answer": "Kentucky Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Belmont Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Jockey Club Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Whitney Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Woodward Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Arlington Million",
+   "tier": 4
+  },
+  {
+   "answer": "Hollywood Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Pacific Classic",
+   "tier": 4
+  },
+  {
+   "answer": "Dubai Sheema Classic",
+   "tier": 4
+  },
+  {
+   "answer": "Dubai Turf",
+   "tier": 4
+  },
+  {
+   "answer": "Al Quoz Sprint",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Shaheen",
+   "tier": 4
+  },
+  {
+   "answer": "UAE Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Takarazuka Kinen",
+   "tier": 4
+  },
+  {
+   "answer": "Tokyo Yushun",
+   "tier": 4,
+   "aliases": [
+    "Japanese Derby"
+   ]
+  },
+  {
+   "answer": "Satsuki Sho",
+   "tier": 4
+  },
+  {
+   "answer": "Kikuka Sho",
+   "tier": 4
+  },
+  {
+   "answer": "Yasuda Kinen",
+   "tier": 4
+  },
+  {
+   "answer": "Mile Championship",
+   "tier": 4
+  },
+  {
+   "answer": "Sprinters Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Takamatsunomiya Kinen",
+   "tier": 4
+  },
+  {
+   "answer": "Osaka Hai",
+   "tier": 4
+  },
+  {
+   "answer": "February Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Champions Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Elizabeth II Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Hong Kong Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Hong Kong Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Champions Mile",
+   "tier": 4
+  },
+  {
+   "answer": "Chairman's Sprint Prize",
+   "tier": 4
+  },
+  {
+   "answer": "Korea Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Kranji Mile",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Eagle",
+   "tier": 4
+  },
+  {
+   "answer": "All-Star Mile",
+   "tier": 4
+  },
+  {
+   "answer": "Kosciuszko",
+   "tier": 4
+  },
+  {
+   "answer": "Rosehill Guineas",
+   "tier": 4
+  },
+  {
+   "answer": "Randwick Guineas",
+   "tier": 4
+  },
+  {
+   "answer": "ATC Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Victoria Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Australian Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Australian Guineas",
+   "tier": 4
+  },
+  {
+   "answer": "Coolmore Stud Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Manikato Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Moir Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Australian Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Futurity Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Oakleigh Plate",
+   "tier": 4
+  },
+  {
+   "answer": "C.F. Orr Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Underwood Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Turnbull Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Caulfield Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Memsie Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Makybe Diva Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Sir Rupert Clarke Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Toorak Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "Moonee Valley Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Mackinnon Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Kennedy Mile",
+   "tier": 4
+  },
+  {
+   "answer": "Kennedy Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Emirates Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Sandown Classic",
+   "tier": 4
+  },
+  {
+   "answer": "Ballarat Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Bendigo Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Geelong Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Werribee Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Mornington Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Pakenham Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Warrnambool Cup",
+   "tier": 4,
+   "aliases": [
+    "Grand Annual",
+    "Warrnambool Grand Annual"
+   ]
+  },
+  {
+   "answer": "Great Eastern Steeplechase",
+   "tier": 4
+  },
+  {
+   "answer": "Grand National Steeplechase",
+   "tier": 4
+  },
+  {
+   "answer": "Grand National Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Chester Manifold",
+   "tier": 4
+  },
+  {
+   "answer": "Spring Champion Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Flight Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Epsom Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "Metropolitan",
+   "tier": 4
+  },
+  {
+   "answer": "Chipping Norton Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "George Ryder Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Ranvet Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Tancred Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "T J Smith Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Queen of the Turf",
+   "tier": 4
+  },
+  {
+   "answer": "Coolmore Classic",
+   "tier": 4
+  },
+  {
+   "answer": "Sapphire Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Missile Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Gift",
+   "tier": 4
+  },
+  {
+   "answer": "Kingsford Smith Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Doomben Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Doomben 10,000",
+   "tier": 4
+  },
+  {
+   "answer": "Queensland Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Queensland Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "J.J. Atkins",
+   "tier": 4
+  },
+  {
+   "answer": "Magic Millions",
+   "tier": 4,
+   "aliases": [
+    "Magic Millions Classic"
+   ]
+  },
+  {
+   "answer": "Gold Coast Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Kalgoorlie Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Winterbottom Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Kingston Town Classic",
+   "tier": 4
+  },
+  {
+   "answer": "Karrakatta Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Goodwood Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "SA Derby",
+   "tier": 4,
+   "aliases": [
+    "South Australian Derby"
+   ]
+  },
+  {
+   "answer": "Oakbank",
+   "tier": 4
+  },
+  {
+   "answer": "Townsville Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Cairns Amateurs",
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Railway Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "Karaka Million",
+   "tier": 4
+  },
+  {
+   "answer": "A G Hunter Cup",
+   "tier": 4,
+   "aliases": [
+    "Hunter Cup"
+   ]
+  },
+  {
+   "answer": "New Zealand Trotting Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Victoria Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Nugget",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders Crown",
+   "tier": 4
+  },
+  {
+   "answer": "Shergar Cup",
+   "tier": 4
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Horse racing",
+    "Racing",
+    "Jockey",
+    "Trainer",
+    "Punt",
+    "Betting",
+    "Racecourse",
+    "Racetrack",
+    "Flemington",
+    "Randwick",
+    "Rosehill",
+    "Caulfield racecourse",
+    "Moonee Valley"
+   ],
+   "reason": "A racecourse or the sport, not a race. Which race?"
+  },
+  {
+   "answer": "Phar Lap",
+   "aliases": [
+    "Makybe Diva",
+    "Winx",
+    "Black Caviar",
+    "Red Rum",
+    "Secretariat",
+    "Seabiscuit",
+    "Frankel"
+   ],
+   "reason": "A famous horse, not a race. Which race did it win?"
+  }
+ ],
+ "section": "Stats in life"
+}

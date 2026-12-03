@@ -1,0 +1,46 @@
+id: statistics-measured-in-centimetres
+text: Name something usually measured in centimetres or millimetres.
+flavor: The crack in the hull grows one millimetre a night. The engineer measures it every morning, and stops smiling.
+rules: Anything commonly measured in centimetres or millimetres.
+section: Data
+---
+1 Height | How tall you are | Your height
+1 Rainfall | Rain | Millimetres of rain
+1 Ruler | Pencil | Pencils | Paper | Book
+1 Hair | Hair length | Fingernails | Nails
+1 Feet | Foot | Shoe size | Hand | Hands
+1 Babies | Baby length | Newborn | Baby
+2 Waist | Clothes | Clothes sizes | Jeans | Inseam
+2 TV screen | Screen size | Phone screen | Monitor | TV | Television
+2 Snow | Snowfall | Snow depth
+2 Fish | Catch size | Legal size | Crabs
+2 Paper size | A4 | A3 | Envelope
+2 Furniture | Table | Desk | Bed | Mattress | Couch
+2 Picture frame | Photo | Photo size | Poster
+2 Plants | Seedling | Plant height | Leaves
+2 Insects | Bugs | Spiders | Beetles
+2 Wood | Timber | Planks | Screws | Nails for wood
+2 Wingspan | Arm span | Arm length
+2 Head circumference | Hat size | Ring size | Head | Head size
+2 Rope | String | Ribbon | Fabric | Material
+2 Wheel size | Tyre | Bike frame
+2 Waves | Swell | Tide
+2 Lens | Glasses | Camera lens | Focal length
+2 Hail | Hailstones
+2 Ice | Ice thickness
+2 Bolts | Drill bits | Washers | Pipes
+2 Blood pressure | Millimetres of mercury | mmHg
+2 Pizza | Pizza size | Cake tin
+2 Box | Parcel | Suitcase | Carry-on bag
+3 Film | 35 mm | Film format | Super 8
+3 Tooth | Teeth | Gum depth | Mole | Wound | Cut
+3 Tree trunk | Trunk diameter | Tree girth
+3 Snout-vent length | Lizard length | Frog length | Lizard | Lizards | Frogs
+3 Sea level rise | Coastal erosion | Sea level
+3 Railway gauge | Track gauge :: Australia's standard rail gauge is 1,435 mm; Victoria's broad gauge is 1,600 mm.
+3 Earthquake fault movement | Plate movement | Continental drift :: Australia moves north by about 7 cm a year, one of the fastest-moving continents.
+4 Rainfall in points :: Before 1974 Australians measured rain in "points", hundredths of an inch; 100 points made one inch.
+4 Callipers | Vernier scale
+6 Iris diameter | Iris :: The coloured part of almost every adult human eye is about 12 millimetres across, so eye doctors use it as a built-in ruler.
+x Distance to school | Trip | Road :: Usually measured in kilometres.
+- Litres | Kilograms

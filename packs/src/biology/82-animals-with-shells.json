@@ -1,0 +1,930 @@
+{
+ "id": "biology-animals-with-shells",
+ "text": "Name an animal that has a shell.",
+ "category": "nature",
+ "flavor": "The deep is full of armour. Some creatures carry their houses on their backs, and some never come out.",
+ "rules": "Any animal with a hard shell, carapace or bony shell as part of its body, by its common name. Plurals and kinds count.",
+ "answers": [
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Turtles",
+    "Sea turtle",
+    "Turtel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Tortoises",
+    "Tortise",
+    "Tortoyse",
+    "Tortous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Garden snail",
+    "Snale"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Crabs",
+    "Mud crab",
+    "Blue swimmer crab",
+    "Spanner crab",
+    "King crab",
+    "Crabb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lobster",
+   "aliases": [
+    "Lobsters",
+    "Crayfish",
+    "Rock lobster",
+    "Lobstar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oyster",
+   "aliases": [
+    "Oysters",
+    "Oister"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clam",
+   "aliases": [
+    "Clams",
+    "Giant clam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mussel",
+   "aliases": [
+    "Mussels",
+    "Mussles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hermit crab",
+   "aliases": [
+    "Hermit crabs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Armadillo",
+   "aliases": [
+    "Armadillos",
+    "Armadilo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prawn",
+   "aliases": [
+    "Prawns",
+    "Shrimp",
+    "Shrimps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scallop",
+   "aliases": [
+    "Scallops",
+    "Scollop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockle",
+   "aliases": [
+    "Cockles",
+    "Pipi",
+    "Pipis",
+    "Vongole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abalone",
+   "aliases": [
+    "Paua",
+    "Ormer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Periwinkle",
+   "aliases": [
+    "Periwinkles",
+    "Winkle",
+    "Winkles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Limpet",
+   "aliases": [
+    "Limpets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whelk",
+   "aliases": [
+    "Whelks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conch",
+   "aliases": [
+    "Conchs",
+    "Conches",
+    "Queen conch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nautilus",
+   "aliases": [
+    "Chambered nautilus",
+    "Nautiluses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cowrie",
+   "aliases": [
+    "Cowries",
+    "Cowry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cone snail",
+   "aliases": [
+    "Cone shell",
+    "Cone snails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea snail",
+   "aliases": [
+    "Sea snails",
+    "Top shell",
+    "Turban shell",
+    "Murex",
+    "Triton",
+    "Trumpet shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barnacle",
+   "aliases": [
+    "Barnacles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea urchin",
+   "aliases": [
+    "Sea urchins",
+    "Urchin",
+    "Kina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand dollar",
+   "aliases": [
+    "Sand dollars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Marron",
+    "Redclaw",
+    "Freshwater crayfish",
+    "Crawfish",
+    "Crawdad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moreton Bay bug",
+   "aliases": [
+    "Balmain bug",
+    "Slipper lobster",
+    "Bugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horseshoe crab",
+   "aliases": [
+    "Horseshoe crabs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terrapin",
+   "aliases": [
+    "Terrapins",
+    "Slider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box turtle",
+   "tier": 2
+  },
+  {
+   "answer": "Snapping turtle",
+   "aliases": [
+    "Snapper turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leatherback turtle",
+   "aliases": [
+    "Leatherback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green turtle",
+   "aliases": [
+    "Green sea turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loggerhead turtle",
+   "aliases": [
+    "Loggerhead"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawksbill turtle",
+   "aliases": [
+    "Hawksbill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flatback turtle",
+   "aliases": [
+    "Olive ridley",
+    "Kemp's ridley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long-necked turtle",
+   "aliases": [
+    "Snake-necked turtle",
+    "Eastern long-necked turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galápagos tortoise",
+   "aliases": [
+    "Giant tortoise",
+    "Aldabra giant tortoise",
+    "Aldabra tortoise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pig-nosed turtle",
+   "aliases": [
+    "Fly River turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary River turtle",
+   "tier": 2
+  },
+  {
+   "answer": "Coconut crab",
+   "aliases": [
+    "Robber crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider crab",
+   "aliases": [
+    "Japanese spider crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiddler crab",
+   "aliases": [
+    "Ghost crab",
+    "Soldier crab",
+    "Shore crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krill",
+   "tier": 2
+  },
+  {
+   "answer": "Ammonite",
+   "aliases": [
+    "Ammonites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trilobite",
+   "aliases": [
+    "Trilobites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Razor clam",
+   "aliases": [
+    "Razor shell",
+    "Razor clams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geoduck",
+   "aliases": [
+    "Gooey duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quahog",
+   "aliases": [
+    "Littleneck",
+    "Cherrystone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pearl oyster",
+   "aliases": [
+    "Rock oyster",
+    "Sydney rock oyster",
+    "Pacific oyster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant African land snail",
+   "tier": 2
+  },
+  {
+   "answer": "Apple snail",
+   "aliases": [
+    "Mystery snail",
+    "Ramshorn snail",
+    "Pond snail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea butterfly",
+   "aliases": [
+    "Pteropod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Argonaut",
+   "aliases": [
+    "Paper nautilus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chiton",
+   "aliases": [
+    "Chitons",
+    "Coat-of-mail shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tusk shell",
+   "aliases": [
+    "Tooth shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ark clam",
+   "aliases": [
+    "Blood cockle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus clam",
+   "tier": 2
+  },
+  {
+   "answer": "Mantis shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Pistol shrimp",
+   "aliases": [
+    "Snapping shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langoustine",
+   "aliases": [
+    "Scampi",
+    "Norway lobster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny lobster",
+   "aliases": [
+    "Painted crayfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squat lobster",
+   "tier": 3
+  },
+  {
+   "answer": "Decorator crab",
+   "tier": 3
+  },
+  {
+   "answer": "Porcelain crab",
+   "tier": 3
+  },
+  {
+   "answer": "Yeti crab",
+   "tier": 3
+  },
+  {
+   "answer": "Christmas Island red crab",
+   "aliases": [
+    "Red crab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue crab",
+   "tier": 3
+  },
+  {
+   "answer": "Dungeness crab",
+   "tier": 3
+  },
+  {
+   "answer": "Triops",
+   "aliases": [
+    "Shield shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brine shrimp",
+   "aliases": [
+    "Sea monkeys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goose barnacle",
+   "aliases": [
+    "Gooseneck barnacle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lampshell",
+   "aliases": [
+    "Brachiopod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea biscuit",
+   "tier": 3
+  },
+  {
+   "answer": "Heart urchin",
+   "tier": 3
+  },
+  {
+   "answer": "Pencil urchin",
+   "aliases": [
+    "Slate pencil urchin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shipworm",
+   "tier": 3
+  },
+  {
+   "answer": "Piddock",
+   "tier": 3
+  },
+  {
+   "answer": "Ark shell",
+   "tier": 3
+  },
+  {
+   "answer": "Spondylus",
+   "aliases": [
+    "Thorny oyster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pen shell",
+   "tier": 3
+  },
+  {
+   "answer": "Window pane oyster",
+   "aliases": [
+    "Capiz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saddle oyster",
+   "aliases": [
+    "Jingle shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "File clam",
+   "aliases": [
+    "Flame scallop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebra mussel",
+   "tier": 3
+  },
+  {
+   "answer": "Freshwater pearl mussel",
+   "tier": 3
+  },
+  {
+   "answer": "Volute",
+   "aliases": [
+    "Bailer shell",
+    "Baler shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olive shell",
+   "tier": 3
+  },
+  {
+   "answer": "Auger shell",
+   "tier": 3
+  },
+  {
+   "answer": "Helmet shell",
+   "tier": 3
+  },
+  {
+   "answer": "Harp shell",
+   "tier": 3
+  },
+  {
+   "answer": "Mitre shell",
+   "tier": 3
+  },
+  {
+   "answer": "Moon snail",
+   "aliases": [
+    "Necklace shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slipper limpet",
+   "tier": 3
+  },
+  {
+   "answer": "Keyhole limpet",
+   "tier": 3
+  },
+  {
+   "answer": "Violet snail",
+   "aliases": [
+    "Bubble raft snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nerite",
+   "tier": 3
+  },
+  {
+   "answer": "Turritella",
+   "aliases": [
+    "Tower shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Softshell turtle",
+   "aliases": [
+    "Soft-shelled turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musk turtle",
+   "aliases": [
+    "Stinkpot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mud turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Painted turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Map turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Wood turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Spotted turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Mata mata",
+   "tier": 3
+  },
+  {
+   "answer": "Alligator snapping turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Pancake tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Hermann's tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Russian tortoise",
+   "aliases": [
+    "Horsfield's tortoise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star tortoise",
+   "aliases": [
+    "Indian star tortoise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radiated tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Gopher tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Desert tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Sulcata tortoise",
+   "aliases": [
+    "African spurred tortoise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-footed tortoise",
+   "tier": 3
+  },
+  {
+   "answer": "Ploughshare tortoise",
+   "aliases": [
+    "Angonoka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Ladybird",
+    "Ladybug",
+    "Christmas beetle",
+    "Dung beetle"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A beetle's hard wing cases work like a shell, so we will let it crawl through."
+    }
+   ]
+  },
+  {
+   "answer": "Slater",
+   "aliases": [
+    "Slaters",
+    "Woodlouse",
+    "Woodlice",
+    "Pill bug",
+    "Roly-poly"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Slaters wear armour plates, not quite a shell, but close enough down here."
+    }
+   ]
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Pangolins are covered in hard scales rather than a shell, but they curl up like one."
+    }
+   ]
+  },
+  {
+   "answer": "Copepod",
+   "aliases": [
+    "Copepods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water flea",
+   "aliases": [
+    "Daphnia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ostracod",
+   "aliases": [
+    "Seed shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant isopod",
+   "aliases": [
+    "Isopod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glyptodon",
+   "aliases": [
+    "Glyptodont"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pink fairy armadillo",
+   "aliases": [
+    "Giant armadillo",
+    "Three-banded armadillo",
+    "Nine-banded armadillo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ankylosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Archelon",
+   "tier": 4
+  },
+  {
+   "answer": "Meiolania",
+   "tier": 4
+  },
+  {
+   "answer": "Stupendemys",
+   "tier": 4
+  },
+  {
+   "answer": "Belemnite",
+   "aliases": [
+    "Belemnites"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sea scorpion",
+   "aliases": [
+    "Eurypterid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monoplacophoran",
+   "aliases": [
+    "Neopilina"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Scaly-foot gastropod",
+   "aliases": [
+    "Scaly-foot snail",
+    "Sea pangolin",
+    "Volcano snail"
+   ],
+   "tier": 6,
+   "lore": "A deep-sea vent snail whose shell and foot scales contain iron sulfide, making it the only known animal with an iron skeleton."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Shark",
+    "Jellyfish",
+    "Octopus",
+    "Squid",
+    "Slug"
+   ],
+   "reason": "That animal has no hard outer shell."
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Seashell",
+    "Shell",
+    "Pearl"
+   ],
+   "reason": "That is a shell or something from one, not an animal."
+  }
+ ],
+ "section": "Animals"
+}

@@ -1,0 +1,701 @@
+{
+ "id": "biology-garden-minibeasts",
+ "text": "Name a minibeast you might find in a garden.",
+ "category": "nature",
+ "flavor": "Turn over any stone and the little ones scatter. Down here, the minibeasts are not so mini.",
+ "rules": "Any small creature, such as an insect, spider, worm, snail or slater, that you might find in a backyard or garden.",
+ "answers": [
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Bull ant",
+    "Sugar ant",
+    "Green ant",
+    "Black ant",
+    "Jumper ant",
+    "Meat ant",
+    "Bulldog ant",
+    "Ent"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Huntsman",
+    "Redback",
+    "Daddy long legs spider",
+    "Garden spider",
+    "Orb weaver",
+    "Jumping spider",
+    "Wolf spider",
+    "White-tail",
+    "Spyder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Worms",
+    "Earthworm",
+    "Earthworms",
+    "Wurm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Garden snail",
+    "Snale"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Slug",
+   "aliases": [
+    "Slugs",
+    "Slugg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Cabbage white",
+    "Monarch",
+    "Wanderer",
+    "Butterfy",
+    "Buterfly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Honeybee",
+    "Bumblebee",
+    "Native bee",
+    "Blue-banded bee",
+    "Carpenter bee",
+    "Bea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybirds",
+    "Ladybug",
+    "Ladybugs",
+    "Ladybeetle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars",
+    "Catapillar",
+    "Caterpiller",
+    "Catterpillar",
+    "Grub",
+    "Grubs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Christmas beetle",
+    "Dung beetle",
+    "Stag beetle",
+    "Rhinoceros beetle",
+    "Weevil",
+    "Beatle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Slater",
+   "aliases": [
+    "Slaters",
+    "Woodlouse",
+    "Woodlice",
+    "Pill bug",
+    "Roly poly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flies",
+    "Blowfly",
+    "Housefly",
+    "Fruit fly",
+    "March fly",
+    "Hoverfly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grasshopper",
+   "aliases": [
+    "Grasshoppers",
+    "Locust",
+    "Locusts",
+    "Grashopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Crickets",
+    "Field cricket",
+    "Mole cricket",
+    "King cricket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moth",
+   "aliases": [
+    "Moths",
+    "Bogong moth",
+    "Emperor gum moth",
+    "Hawk moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragonfly",
+   "aliases": [
+    "Dragonflies",
+    "Damselfly",
+    "Damselflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Mozzie",
+    "Mozzies",
+    "Mosquitos",
+    "Mosquitto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Wasps",
+    "Paper wasp",
+    "European wasp",
+    "Mud dauber",
+    "Hornet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes",
+    "Centapede"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millipede",
+   "aliases": [
+    "Millipedes",
+    "Millapede",
+    "Milipede"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earwig",
+   "aliases": [
+    "Earwigs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Cockroaches",
+    "Roach",
+    "Cockaroach",
+    "Cocroach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praying mantis",
+   "aliases": [
+    "Mantis",
+    "Mantids",
+    "Preying mantis",
+    "Praying mantid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stick insect",
+   "aliases": [
+    "Stick insects",
+    "Phasmid",
+    "Walking stick",
+    "Leaf insect"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cicada",
+   "aliases": [
+    "Cicadas",
+    "Green grocer",
+    "Black prince",
+    "Yellow Monday",
+    "Cicadda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aphid",
+   "aliases": [
+    "Aphids",
+    "Greenfly",
+    "Blackfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "Termites",
+    "White ant",
+    "White ants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flea",
+   "aliases": [
+    "Fleas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Ticks",
+    "Paralysis tick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mite",
+   "aliases": [
+    "Mites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leech",
+   "aliases": [
+    "Leeches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Fireflies",
+    "Glow-worm",
+    "Lightning bug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lacewing",
+   "aliases": [
+    "Lacewings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shield bug",
+   "aliases": [
+    "Stink bug",
+    "Bronze orange bug",
+    "Harlequin bug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assassin bug",
+   "aliases": [
+    "Bug",
+    "Bugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scale insect",
+   "aliases": [
+    "Mealybug",
+    "Whitefly",
+    "Thrips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weevils",
+   "tier": 2
+  },
+  {
+   "answer": "Maggot",
+   "aliases": [
+    "Maggots",
+    "Larva",
+    "Larvae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cocoon",
+   "aliases": [
+    "Chrysalis",
+    "Pupa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silverfish",
+   "tier": 2
+  },
+  {
+   "answer": "Gnat",
+   "aliases": [
+    "Gnats",
+    "Midge",
+    "Midges",
+    "Fungus gnat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Andrew's Cross spider",
+   "tier": 2
+  },
+  {
+   "answer": "Funnel-web",
+   "tier": 2
+  },
+  {
+   "answer": "Trapdoor spider",
+   "tier": 2
+  },
+  {
+   "answer": "Mouse spider",
+   "tier": 2
+  },
+  {
+   "answer": "Sawfly",
+   "aliases": [
+    "Sawfly larvae",
+    "Spitfire grubs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Witchetty grub",
+   "tier": 2
+  },
+  {
+   "answer": "Curl grub",
+   "aliases": [
+    "Curl grubs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cutworm",
+   "aliases": [
+    "Armyworm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairy caterpillar",
+   "aliases": [
+    "Processionary caterpillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Springtail",
+   "aliases": [
+    "Springtails"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harvestman",
+   "aliases": [
+    "Harvestmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pseudoscorpion",
+   "tier": 3
+  },
+  {
+   "answer": "Flatworm",
+   "aliases": [
+    "Planarian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nematode",
+   "aliases": [
+    "Roundworm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pot worm",
+   "tier": 3
+  },
+  {
+   "answer": "Tardigrade",
+   "aliases": [
+    "Water bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cranefly",
+   "aliases": [
+    "Daddy long legs fly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robber fly",
+   "tier": 3
+  },
+  {
+   "answer": "Bee fly",
+   "tier": 3
+  },
+  {
+   "answer": "Soldier fly",
+   "aliases": [
+    "Black soldier fly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweat bee",
+   "aliases": [
+    "Leafcutter bee",
+    "Resin bee",
+    "Teddy bear bee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ichneumon wasp",
+   "aliases": [
+    "Ichneumon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spider wasp",
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo wasp",
+   "tier": 3
+  },
+  {
+   "answer": "Lerp",
+   "aliases": [
+    "Psyllid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leafhopper",
+   "aliases": [
+    "Planthopper",
+    "Froghopper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spittlebug",
+   "tier": 3
+  },
+  {
+   "answer": "Katydid",
+   "tier": 3
+  },
+  {
+   "answer": "Jewel beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Click beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Longhorn beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Ground beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Rove beetle",
+   "aliases": [
+    "Devil's coach horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fungus beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Pie dish beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Antlion",
+   "aliases": [
+    "Doodlebug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bristletail",
+   "tier": 3
+  },
+  {
+   "answer": "Booklouse",
+   "aliases": [
+    "Booklice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pill millipede",
+   "tier": 3
+  },
+  {
+   "answer": "Garden centipede",
+   "aliases": [
+    "Symphylan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peacock spider",
+   "tier": 4
+  },
+  {
+   "answer": "Jewel spider",
+   "aliases": [
+    "Christmas spider"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bird-dropping spider",
+   "tier": 4
+  },
+  {
+   "answer": "Net-casting spider",
+   "tier": 4
+  },
+  {
+   "answer": "Wheel bug",
+   "tier": 4
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Toad",
+    "Lizard",
+    "Skink",
+    "Gecko",
+    "Blue-tongue"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A bit big for a minibeast, but they do hide in the garden, so it counts."
+    }
+   ]
+  },
+  {
+   "answer": "Velvet worm",
+   "aliases": [
+    "Peripatus",
+    "Velvet worms"
+   ],
+   "tier": 6,
+   "lore": "Soft, many-legged, caterpillar-like hunters of damp leaf litter that catch prey by squirting sticky slime; their family is over 500 million years old."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Magpie",
+    "Cat",
+    "Dog",
+    "Possum",
+    "Rat",
+    "Mouse"
+   ],
+   "reason": "That is too big to be a minibeast."
+  },
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Leaf",
+    "Rose",
+    "Weed"
+   ],
+   "reason": "That is a plant, not a creature."
+  }
+ ],
+ "section": "Animals"
+}

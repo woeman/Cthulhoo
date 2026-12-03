@@ -1,0 +1,41 @@
+id: biology-body-systems
+text: Name a system of the human body.
+flavor: The diver's body systems shut down one by one in the cold. The last to go is the one nobody has named.
+rules: Any organ system or major system of the human body.
+section: Human body
+---
+1 Digestive system | Digestive | Digestion | Gut
+1 Circulatory system | Circulatory | Circulation | Cardiovascular system | Cardiovascular | Blood system | Heart and blood | Heart | Blood | Blood vessels
+1 Respiratory system | Respiratory | Breathing system | Lungs
+1 Nervous system | Nervous | Nerves | Brain and nerves
+1 Skeletal system | Skeletal | Skeleton | Bones
+1 Muscular system | Muscular | Muscles
+2 Immune system | Immune | Immunity
+2 Reproductive system | Reproductive
+2 Excretory system | Excretory | Urinary system | Urinary | Renal system | Kidneys
+2 Endocrine system | Endocrine | Hormones | Glands | Hormone system
+2 Integumentary system | Integumentary | Skin | Skin system
+2 Lymphatic system | Lymphatic | Lymph system | Lymph
+2 Central nervous system | CNS | Spinal cord
+2 Musculoskeletal system | Musculoskeletal
+2 Sensory system | Senses | Sensory
+2 Cardiopulmonary system | Cardiopulmonary | Heart and lungs
+3 Peripheral nervous system | PNS
+3 Autonomic nervous system | Autonomic | Sympathetic nervous system | Parasympathetic nervous system | Fight or flight
+3 Enteric nervous system :: The gut has its own network of about 500 million nerve cells, sometimes called the "second brain".
+3 Vestibular system | Balance system | Inner ear
+3 Gastrointestinal tract | GI tract | Alimentary canal
+3 Hepatic system | Liver
+3 Somatic nervous system | Voluntary nervous system
+3 Haematopoietic system | Blood-forming system | Bone marrow | Hematopoietic system
+3 Limbic system
+3 Visual system | Auditory system
+3 Microbiome | Gut microbiome | Gut bacteria
+4 Glymphatic system :: Discovered in 2012, it flushes waste from the brain, mostly while you sleep.
+4 Reticular activating system | RAS
+4 Renin-angiotensin system
+4 Neuroendocrine system | HPA axis
+4 Complement system
+4 Mononuclear phagocyte system | Reticuloendothelial system
+6 Interstitium :: Fluid-filled spaces between tissues all through the body, proposed as a "new organ" in 2018 after a new microscope method revealed them.
+x Solar system | Operating system :: A system, but not one inside your body.

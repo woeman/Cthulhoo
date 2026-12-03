@@ -1,0 +1,785 @@
+{
+ "id": "biology-beetles",
+ "text": "Name a beetle.",
+ "category": "nature",
+ "flavor": "Hard wings folded over soft ones. Something clicks and scuttles in the dark of the hull.",
+ "rules": "Any kind of beetle, by its common name, group name or scientific name.",
+ "answers": [
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug",
+    "Lady beetle",
+    "Ladybirds",
+    "Ladybugs",
+    "Ladybird beetle",
+    "Seven-spot ladybird",
+    "Ladie bird"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dung beetle",
+   "aliases": [
+    "Dung beetles",
+    "Scarab",
+    "Scarab beetle",
+    "Scarabs",
+    "Sacred scarab",
+    "Dung roller",
+    "Scarabaeus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stag beetle",
+   "aliases": [
+    "Stag beetles",
+    "Stag horn beetle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rhinoceros beetle",
+   "aliases": [
+    "Rhino beetle",
+    "Rhinoceros beetles",
+    "Rhino beetles",
+    "Hercules beetle",
+    "Dynastes hercules",
+    "Atlas beetle",
+    "Unicorn beetle",
+    "Dynastid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christmas beetle",
+   "aliases": [
+    "Christmas beetles",
+    "Xmas beetle",
+    "Chrissie beetle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Fireflies",
+    "Lightning bug",
+    "Lightning bugs",
+    "Glow-worm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Weevil",
+   "aliases": [
+    "Weevils",
+    "Snout beetle",
+    "Rice weevil",
+    "Grain weevil",
+    "Flour weevil",
+    "Boll weevil",
+    "Acorn weevil",
+    "Weavil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cockchafer",
+   "aliases": [
+    "Maybug",
+    "June bug",
+    "June beetle",
+    "May beetle",
+    "Chafer",
+    "Cockchafers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colorado potato beetle",
+   "aliases": [
+    "Potato beetle",
+    "Colorado beetle",
+    "Potato bug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Click beetle",
+   "aliases": [
+    "Click beetles",
+    "Skipjack",
+    "Snapping beetle",
+    "Wireworm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bombardier beetle",
+   "aliases": [
+    "Bombardier beetles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goliath beetle",
+   "aliases": [
+    "Goliath beetles",
+    "Goliathus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Titan beetle",
+   "aliases": [
+    "Titanus giganteus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jewel beetle",
+   "aliases": [
+    "Jewel beetles",
+    "Metallic wood-boring beetle",
+    "Buprestid",
+    "Splendour beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longhorn beetle",
+   "aliases": [
+    "Longhorn beetles",
+    "Longicorn",
+    "Long-horned beetle",
+    "Asian longhorn beetle",
+    "Cerambycid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diving beetle",
+   "aliases": [
+    "Water beetle",
+    "Great diving beetle",
+    "Predaceous diving beetle",
+    "Diving beetles",
+    "Water beetles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whirligig beetle",
+   "aliases": [
+    "Whirligig",
+    "Whirligigs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ground beetle",
+   "aliases": [
+    "Ground beetles",
+    "Carabid",
+    "Violet ground beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger beetle",
+   "aliases": [
+    "Tiger beetles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rove beetle",
+   "aliases": [
+    "Rove beetles",
+    "Devil's coach horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpet beetle",
+   "aliases": [
+    "Carpet beetles",
+    "Varied carpet beetle",
+    "Museum beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Furniture beetle",
+   "aliases": [
+    "Woodworm",
+    "Common furniture beetle",
+    "Woodworm beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deathwatch beetle",
+   "tier": 2
+  },
+  {
+   "answer": "Bark beetle",
+   "aliases": [
+    "Bark beetles",
+    "Elm bark beetle",
+    "Pine beetle",
+    "Mountain pine beetle",
+    "Engraver beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaf beetle",
+   "aliases": [
+    "Leaf beetles",
+    "Flea beetle",
+    "Asparagus beetle",
+    "Lily beetle",
+    "Scarlet lily beetle",
+    "Red lily beetle",
+    "Lily leaf beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japanese beetle",
+   "aliases": [
+    "Japanese beetles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mealworm beetle",
+   "aliases": [
+    "Mealworm",
+    "Mealworms",
+    "Darkling beetle",
+    "Darkling beetles",
+    "Superworm",
+    "Tenebrio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flour beetle",
+   "aliases": [
+    "Red flour beetle",
+    "Confused flour beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blister beetle",
+   "aliases": [
+    "Blister beetles",
+    "Spanish fly",
+    "Oil beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burying beetle",
+   "aliases": [
+    "Sexton beetle",
+    "Carrion beetle",
+    "Burying beetles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soldier beetle",
+   "aliases": [
+    "Soldier beetles",
+    "Sailor beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cucumber beetle",
+   "aliases": [
+    "Spotted cucumber beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dor beetle",
+   "aliases": [
+    "Dumbledor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hide beetle",
+   "aliases": [
+    "Dermestid",
+    "Flesh-eating beetle",
+    "Dermestid beetle",
+    "Larder beetle",
+    "Bacon beetle",
+    "Skin beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cigarette beetle",
+   "aliases": [
+    "Tobacco beetle",
+    "Drugstore beetle",
+    "Biscuit beetle",
+    "Bread beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tortoise beetle",
+   "aliases": [
+    "Tortoise beetles",
+    "Golden tortoise beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fiddler beetle",
+   "tier": 2,
+   "aliases": [
+    "Eupoecila"
+   ]
+  },
+  {
+   "answer": "Rose chafer",
+   "tier": 2,
+   "aliases": [
+    "Flower chafer",
+    "Cetoniid"
+   ]
+  },
+  {
+   "answer": "Fig beetle",
+   "tier": 2,
+   "aliases": [
+    "Green June beetle"
+   ]
+  },
+  {
+   "answer": "African black beetle",
+   "aliases": [
+    "Black beetle",
+    "Black lawn beetle",
+    "Curl grub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Namib desert beetle",
+   "aliases": [
+    "Fog-basking beetle",
+    "Namib beetle",
+    "Fogstand beetle",
+    "Stenocara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emerald ash borer",
+   "aliases": [
+    "Ash borer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asian lady beetle",
+   "aliases": [
+    "Harlequin ladybird",
+    "Harlequin ladybug",
+    "Multicoloured Asian lady beetle",
+    "Harmonia axyridis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twenty-eight spotted ladybird",
+   "aliases": [
+    "Leaf-eating ladybird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mealybug ladybird",
+   "aliases": [
+    "Mealybug destroyer",
+    "Cryptolaemus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diabolical ironclad beetle",
+   "aliases": [
+    "Ironclad beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Violin beetle",
+   "aliases": [
+    "Fiddle beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giraffe weevil",
+   "aliases": [
+    "Giraffe-necked weevil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian rhinoceros beetle",
+   "tier": 3,
+   "aliases": [
+    "Xylotrupes"
+   ]
+  },
+  {
+   "answer": "Elephant beetle",
+   "tier": 3,
+   "aliases": [
+    "Megasoma"
+   ]
+  },
+  {
+   "answer": "Botany Bay diamond weevil",
+   "aliases": [
+    "Diamond weevil",
+    "Chrysolopus spectabilis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden stag beetle",
+   "aliases": [
+    "Lamprima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucanus",
+   "aliases": [
+    "Lucanid",
+    "Lucanus cervus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glowworm beetle",
+   "aliases": [
+    "Railroad worm",
+    "Phengodid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Net-winged beetle",
+   "aliases": [
+    "Lycid",
+    "Net-winged beetles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Checkered beetle",
+   "aliases": [
+    "Chequered beetle",
+    "Clerid",
+    "Ant beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pie-dish beetle",
+   "aliases": [
+    "Helea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sap beetle",
+   "aliases": [
+    "Small hive beetle",
+    "Nitidulid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hister beetle",
+   "aliases": [
+    "Clown beetle",
+    "Histerid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pill beetle",
+   "aliases": [
+    "Byrrhid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bess beetle",
+   "aliases": [
+    "Bessbug",
+    "Patent leather beetle",
+    "Passalid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eyed click beetle",
+   "aliases": [
+    "Eyed elater"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cardinal beetle",
+   "aliases": [
+    "Cardinal beetles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wasp beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Bee beetle",
+   "aliases": [
+    "Trichius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banana weevil",
+   "aliases": [
+    "Palm weevil",
+    "Red palm weevil",
+    "Coconut rhinoceros beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pea weevil",
+   "aliases": [
+    "Bean weevil",
+    "Bean beetle",
+    "Seed beetle",
+    "Bruchid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Granary weevil",
+   "aliases": [
+    "Maize weevil",
+    "Sitophilus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beech leaf beetle",
+   "aliases": [
+    "Elm leaf beetle",
+    "Willow leaf beetle",
+    "Eucalyptus leaf beetle",
+    "Paropsis",
+    "Paropsine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spider beetle",
+   "aliases": [
+    "Spider beetles",
+    "Ptinid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Powderpost beetle",
+   "aliases": [
+    "Lyctid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crawling water beetle",
+   "aliases": [
+    "Haliplid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riffle beetle",
+   "aliases": [
+    "Elmid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snail-eating beetle",
+   "aliases": [
+    "Snail beetle",
+    "Cychrus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caterpillar hunter",
+   "aliases": [
+    "Fiery searcher",
+    "Calosoma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lesser stag beetle",
+   "aliases": [
+    "Dorcus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ambrosia beetle",
+   "aliases": [
+    "Shot-hole borer",
+    "Polyphagous shot-hole borer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clown weevil",
+   "aliases": [
+    "Easter egg weevil",
+    "Pachyrhynchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trilobite beetle",
+   "aliases": [
+    "Platerodrilus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water scavenger beetle",
+   "aliases": [
+    "Hydrophilid",
+    "Water scavenger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Featherwing beetle",
+   "aliases": [
+    "Ptiliid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leaf-rolling weevil",
+   "aliases": [
+    "Leaf roller weevil",
+    "Attelabid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Actaeon beetle",
+   "tier": 3
+  },
+  {
+   "answer": "Blue weevil",
+   "aliases": [
+    "Leaf weevil",
+    "Gonipterus",
+    "Eucalyptus snout beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earth-boring beetle",
+   "aliases": [
+    "Earth-boring scarab",
+    "Bolboceras",
+    "Geotrupid"
+   ],
+   "tier": 6,
+   "lore": "Earth-boring scarabs dig deep burrows, and many feed on underground fungi such as truffles rather than on dung."
+  },
+  {
+   "answer": "Glorious beetle",
+   "aliases": [
+    "Chrysina gloriosa",
+    "Glorious scarab"
+   ],
+   "tier": 6,
+   "lore": "A jade-green scarab of Arizona and Mexico with silver stripes. Its shell reflects circularly polarised light, a trick very few animals can do."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Bug",
+    "Insect",
+    "Bugs",
+    "Insects",
+    "Grub",
+    "Larva",
+    "Shell",
+    "Wing case",
+    "Elytra"
+   ],
+   "reason": "Which beetle? The deep wants a kind."
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Roach",
+    "Cockroaches",
+    "Earwig",
+    "Cricket",
+    "Grasshopper",
+    "Ant",
+    "Termite",
+    "White ant",
+    "Cicada",
+    "Shield bug",
+    "Stink bug",
+    "Bed bug",
+    "Water boatman",
+    "Silverfish"
+   ],
+   "reason": "Not a beetle, though it can look like one. Which beetle?"
+  },
+  {
+   "answer": "Volkswagen",
+   "aliases": [
+    "VW Beetle",
+    "The Beatles"
+   ],
+   "reason": "Not that kind. The deep wants a beetle with legs."
+  }
+ ],
+ "section": "Animals"
+}

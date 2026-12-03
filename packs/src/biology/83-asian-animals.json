@@ -1,0 +1,874 @@
+{
+ "id": "biology-asian-animals",
+ "text": "Name an animal that lives in Asia.",
+ "category": "nature",
+ "flavor": "From Himalayan snows to mangrove coasts, the biggest continent hides a lot. So does the sea below it.",
+ "rules": "Any animal native to Asia and living there in the wild, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Panda",
+   "aliases": [
+    "Giant panda",
+    "Pandas",
+    "Panda bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Bengal tiger",
+    "Siberian tiger",
+    "Sumatran tiger",
+    "Amur tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Asian elephant",
+    "Indian elephant",
+    "Elephants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutans",
+    "Orangutang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Komodo dragon",
+   "aliases": [
+    "Komodo",
+    "Komodo dragons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Red panda",
+   "aliases": [
+    "Red pandas",
+    "Lesser panda",
+    "Firefox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snow leopard",
+   "aliases": [
+    "Snow leopards"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys",
+    "Macaque",
+    "Rhesus monkey",
+    "Japanese macaque",
+    "Snow monkey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yak",
+   "aliases": [
+    "Yaks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Camel",
+   "aliases": [
+    "Bactrian camel",
+    "Camels"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "King cobra",
+   "aliases": [
+    "Cobra",
+    "Indian cobra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Python",
+   "aliases": [
+    "Reticulated python",
+    "Burmese python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peafowl",
+    "Indian peafowl",
+    "Peahen",
+    "Green peafowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhinoceros",
+   "aliases": [
+    "Rhino",
+    "Indian rhino",
+    "Javan rhino",
+    "Sumatran rhino",
+    "One-horned rhino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gibbon",
+   "aliases": [
+    "Gibbons",
+    "Siamang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sun bear",
+   "tier": 2
+  },
+  {
+   "answer": "Sloth bear",
+   "tier": 2
+  },
+  {
+   "answer": "Asiatic black bear",
+   "aliases": [
+    "Moon bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water buffalo",
+   "aliases": [
+    "Buffalo",
+    "Carabao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mongoose",
+   "tier": 2
+  },
+  {
+   "answer": "Slow loris",
+   "aliases": [
+    "Loris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarsier",
+   "tier": 2
+  },
+  {
+   "answer": "Proboscis monkey",
+   "tier": 2
+  },
+  {
+   "answer": "Golden snub-nosed monkey",
+   "aliases": [
+    "Snub-nosed monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crane",
+   "aliases": [
+    "Red-crowned crane",
+    "Japanese crane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pheasant",
+   "aliases": [
+    "Golden pheasant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hornbill",
+   "aliases": [
+    "Hornbills",
+    "Great hornbill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gharial",
+   "aliases": [
+    "Gavial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saltwater crocodile",
+   "aliases": [
+    "Saltie",
+    "Mugger crocodile",
+    "Mugger",
+    "Crocodile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Clouded leopard",
+    "Amur leopard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Indian wolf",
+    "Grey wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dhole",
+   "aliases": [
+    "Asian wild dog",
+    "Red dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Binturong",
+   "aliases": [
+    "Bearcat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flying fox",
+   "aliases": [
+    "Fruit bat",
+    "Bat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tapir",
+   "aliases": [
+    "Malayan tapir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Takin",
+   "tier": 2
+  },
+  {
+   "answer": "Muntjac",
+   "aliases": [
+    "Barking deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sika deer",
+   "aliases": [
+    "Sika"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandarin duck",
+   "tier": 2
+  },
+  {
+   "answer": "Asiatic lion",
+   "aliases": [
+    "Asian lion",
+    "Gir lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asian golden cat",
+   "tier": 3
+  },
+  {
+   "answer": "Fishing cat",
+   "tier": 3
+  },
+  {
+   "answer": "Marbled cat",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard cat",
+   "tier": 3
+  },
+  {
+   "answer": "Pallas's cat",
+   "aliases": [
+    "Manul",
+    "Pallas cat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caracal",
+   "tier": 3
+  },
+  {
+   "answer": "Lynx",
+   "aliases": [
+    "Eurasian lynx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Striped hyena",
+   "tier": 3
+  },
+  {
+   "answer": "Golden jackal",
+   "tier": 3
+  },
+  {
+   "answer": "Raccoon dog",
+   "aliases": [
+    "Tanuki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corsac fox",
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan fox",
+   "tier": 3
+  },
+  {
+   "answer": "Red fox",
+   "tier": 3
+  },
+  {
+   "answer": "Bengal fox",
+   "tier": 3
+  },
+  {
+   "answer": "Malayan civet",
+   "aliases": [
+    "Palm civet",
+    "Civet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linsang",
+   "tier": 3
+  },
+  {
+   "answer": "Otter",
+   "aliases": [
+    "Smooth-coated otter",
+    "Small-clawed otter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sable",
+   "tier": 3
+  },
+  {
+   "answer": "Wolverine",
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-throated marten",
+   "tier": 3
+  },
+  {
+   "answer": "Honey badger",
+   "aliases": [
+    "Ratel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hog badger",
+   "tier": 3
+  },
+  {
+   "answer": "Gaur",
+   "aliases": [
+    "Indian bison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banteng",
+   "tier": 3
+  },
+  {
+   "answer": "Anoa",
+   "tier": 3
+  },
+  {
+   "answer": "Tamaraw",
+   "tier": 3
+  },
+  {
+   "answer": "Nilgai",
+   "aliases": [
+    "Blue bull"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blackbuck",
+   "tier": 3
+  },
+  {
+   "answer": "Chinkara",
+   "aliases": [
+    "Indian gazelle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chital",
+   "aliases": [
+    "Spotted deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sambar",
+   "aliases": [
+    "Sambar deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barasingha",
+   "aliases": [
+    "Swamp deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musk deer",
+   "tier": 3
+  },
+  {
+   "answer": "Chinese water deer",
+   "aliases": [
+    "Water deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Père David's deer",
+   "aliases": [
+    "Milu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse deer",
+   "aliases": [
+    "Chevrotain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saola",
+   "tier": 3
+  },
+  {
+   "answer": "Saiga",
+   "tier": 3
+  },
+  {
+   "answer": "Mongolian gazelle",
+   "tier": 3
+  },
+  {
+   "answer": "Tibetan antelope",
+   "aliases": [
+    "Chiru"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Markhor",
+   "tier": 3
+  },
+  {
+   "answer": "Ibex",
+   "aliases": [
+    "Siberian ibex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argali",
+   "tier": 3
+  },
+  {
+   "answer": "Bharal",
+   "aliases": [
+    "Blue sheep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Serow",
+   "tier": 3
+  },
+  {
+   "answer": "Goral",
+   "tier": 3
+  },
+  {
+   "answer": "Wild boar",
+   "aliases": [
+    "Bearded pig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Babirusa",
+   "tier": 3
+  },
+  {
+   "answer": "Przewalski's horse",
+   "aliases": [
+    "Takhi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiang",
+   "tier": 3
+  },
+  {
+   "answer": "Onager",
+   "aliases": [
+    "Kulan",
+    "Asiatic wild ass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pika",
+   "tier": 3
+  },
+  {
+   "answer": "Marmot",
+   "aliases": [
+    "Himalayan marmot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant squirrel",
+   "aliases": [
+    "Indian giant squirrel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Colugo",
+   "aliases": [
+    "Flying lemur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Treeshrew",
+   "tier": 3
+  },
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Long-eared hedgehog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moonrat",
+   "tier": 3
+  },
+  {
+   "answer": "Langur",
+   "aliases": [
+    "Hanuman langur",
+    "Grey langur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Douc",
+   "aliases": [
+    "Red-shanked douc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion-tailed macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Hoolock gibbon",
+   "tier": 4
+  },
+  {
+   "answer": "Bornean orangutan",
+   "aliases": [
+    "Sumatran orangutan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dugong",
+   "tier": 3
+  },
+  {
+   "answer": "Irrawaddy dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Ganges river dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Baiji",
+   "tier": 4
+  },
+  {
+   "answer": "Finless porpoise",
+   "tier": 4
+  },
+  {
+   "answer": "Chinese giant salamander",
+   "aliases": [
+    "Giant salamander"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Japanese giant salamander",
+   "tier": 4
+  },
+  {
+   "answer": "Chinese alligator",
+   "tier": 4
+  },
+  {
+   "answer": "Monitor lizard",
+   "aliases": [
+    "Water monitor"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tokay gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Flying dragon",
+   "aliases": [
+    "Draco"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flying snake",
+   "tier": 4
+  },
+  {
+   "answer": "Russell's viper",
+   "tier": 4
+  },
+  {
+   "answer": "Krait",
+   "aliases": [
+    "Banded krait"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pit viper",
+   "tier": 4
+  },
+  {
+   "answer": "Starred tortoise",
+   "aliases": [
+    "Indian star tortoise"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Softshell turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Arowana",
+   "aliases": [
+    "Asian arowana"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mudskipper",
+   "tier": 4
+  },
+  {
+   "answer": "Koi",
+   "aliases": [
+    "Carp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas moth",
+   "tier": 4
+  },
+  {
+   "answer": "Giant hornet",
+   "aliases": [
+    "Asian giant hornet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Orchid mantis",
+   "tier": 4
+  },
+  {
+   "answer": "Birdwing butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Great Indian bustard",
+   "tier": 4
+  },
+  {
+   "answer": "Indian roller",
+   "tier": 4
+  },
+  {
+   "answer": "Sarus crane",
+   "tier": 4
+  },
+  {
+   "answer": "Black-necked crane",
+   "tier": 4
+  },
+  {
+   "answer": "Crested ibis",
+   "tier": 4
+  },
+  {
+   "answer": "Philippine eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Himalayan monal",
+   "aliases": [
+    "Monal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Satyr tragopan",
+   "aliases": [
+    "Tragopan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Junglefowl",
+   "aliases": [
+    "Red junglefowl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Asian koel",
+   "aliases": [
+    "Koel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Myna",
+   "aliases": [
+    "Common myna",
+    "Mynah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bulbul",
+   "tier": 4
+  },
+  {
+   "answer": "Kingfisher",
+   "tier": 3
+  },
+  {
+   "answer": "Kouprey",
+   "tier": 6,
+   "lore": "A wild forest ox of Cambodia, first described only in 1937. None has been reliably seen for decades."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Wildlife",
+    "Jungle animal"
+   ],
+   "reason": "Which Asian animal? The deep wants a name."
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Koala",
+    "Giraffe",
+    "Zebra",
+    "Hippo",
+    "Llama",
+    "Penguin"
+   ],
+   "reason": "That one does not live wild in Asia. Which Asian animal?"
+  }
+ ],
+ "section": "Animals"
+}

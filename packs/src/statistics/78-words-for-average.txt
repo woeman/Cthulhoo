@@ -1,0 +1,46 @@
+id: statistics-words-for-average
+text: Name a word or phrase that means "average" or "normal".
+flavor: The average diver comes back. The divers who matter are not average.
+rules: Any everyday word or saying for something average, typical, ordinary or middle-of-the-road.
+section: Averages and spread
+---
+1 Normal | Normally
+1 Ordinary | Ordinarily
+1 Typical | Typically
+1 Usual | Usually
+1 Mean | Median | Mode | Middle
+1 Regular
+2 Standard
+2 Common | Commonplace
+2 Medium | Mid | Middling | Mid-range
+2 Moderate | Moderately
+2 So-so | So so | Meh | Okay | OK | Alright | Fine | Not bad
+2 Run of the mill | Run-of-the-mill
+2 Par | On par | Par for the course | Up to par
+2 Fair | Fair to middling
+2 Everyday | Daily
+2 Middle of the road | Middle-of-the-road | Middle ground
+2 Mediocre | Unremarkable
+2 Garden variety | Garden-variety
+2 Bog standard | Bog-standard
+2 Vanilla | Plain vanilla | Plain
+2 Basic
+2 Generic
+2 Conventional
+2 Nothing special | Nothing to write home about
+3 Pedestrian
+3 Humdrum | Ho-hum
+3 Workaday
+3 Bread and butter
+3 Joe Bloggs | Average Joe | John Citizen | Joe Public | Mr Average | Man in the street
+3 Median voter | Middle Australia | Mainstream
+3 Norm | The norm
+3 Midpoint | Halfway | Centre
+3 Representative | Representative sample
+3 Banal | Bland | Prosaic
+4 Quotidian
+4 Mediocrity
+4 Middlebrow
+6 Mesotes :: Aristotle's word for the virtuous middle path between two extremes, the "golden mean": courage sits between cowardice and recklessness.
+x Extreme | Outlier | Unusual :: The opposite of average.
+- Excellent | Terrible

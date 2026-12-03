@@ -1,0 +1,777 @@
+{
+ "id": "biology-things-that-grow",
+ "text": "Name something that grows.",
+ "category": "nature",
+ "flavor": "Even in the cold dark, things grow: coral, kelp and the long grey fingers of things best left unnamed.",
+ "rules": "Anything that gets bigger or longer by itself over time, like a plant, a baby, hair or a crystal.",
+ "answers": [
+  {
+   "answer": "Tree",
+   "aliases": [
+    "Trees",
+    "Gum tree",
+    "Oak tree",
+    "Palm tree",
+    "Tre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plant",
+   "aliases": [
+    "Plants",
+    "Plantz",
+    "Pot plant",
+    "Houseplant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Flowers",
+    "Rose",
+    "Roses",
+    "Daisy",
+    "Sunflower",
+    "Tulip",
+    "Flowr",
+    "Flouwer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grass",
+   "aliases": [
+    "Lawn",
+    "Grasses",
+    "Gras"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Child",
+    "Children",
+    "Kids",
+    "Kid",
+    "Toddler",
+    "Babys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hair",
+   "aliases": [
+    "Hairs",
+    "Beard",
+    "Moustache",
+    "Mustache",
+    "Eyebrows",
+    "Eyelashes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nails",
+   "aliases": [
+    "Fingernails",
+    "Toenails",
+    "Nail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "People",
+   "aliases": [
+    "Person",
+    "Humans",
+    "Human",
+    "Me",
+    "You",
+    "Teenager",
+    "Teenagers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Animals",
+   "aliases": [
+    "Animal",
+    "Puppy",
+    "Kitten",
+    "Puppies",
+    "Kittens",
+    "Animal babies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vegetables",
+   "aliases": [
+    "Vegetable",
+    "Veggies",
+    "Veg",
+    "Carrots",
+    "Pumpkin",
+    "Tomatoes",
+    "Potatoes",
+    "Lettuce"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Fruits",
+    "Apples",
+    "Oranges",
+    "Bananas",
+    "Strawberries",
+    "Mangoes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Weeds",
+   "aliases": [
+    "Weed",
+    "Dandelion",
+    "Dandelions"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seeds",
+   "aliases": [
+    "Seed",
+    "Seedling",
+    "Seedlings",
+    "Sprouts",
+    "Sprout",
+    "Bean sprouts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mushrooms",
+   "aliases": [
+    "Mushroom",
+    "Toadstool",
+    "Fungus",
+    "Fungi",
+    "Mould",
+    "Mold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moss",
+   "aliases": [
+    "Lichen",
+    "Algae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bamboo",
+   "tier": 2
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Succulents",
+    "Succulent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vines",
+   "aliases": [
+    "Vine",
+    "Ivy",
+    "Creeper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crops",
+   "aliases": [
+    "Wheat",
+    "Corn",
+    "Rice",
+    "Barley",
+    "Sugar cane",
+    "Cotton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herbs",
+   "aliases": [
+    "Basil",
+    "Mint",
+    "Parsley",
+    "Rosemary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bush",
+   "aliases": [
+    "Bushes",
+    "Shrub",
+    "Shrubs",
+    "Hedge",
+    "Hedges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaves",
+   "aliases": [
+    "Leaf",
+    "Buds",
+    "Bud",
+    "Branches",
+    "Roots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Kelp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Coral reef",
+    "Great Barrier Reef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bacteria",
+   "aliases": [
+    "Germs",
+    "Yeast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crystal",
+   "aliases": [
+    "Crystals",
+    "Salt crystals",
+    "Sugar crystals",
+    "Ice crystals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stalactites",
+   "aliases": [
+    "Stalagmites",
+    "Stalactite",
+    "Stalagmite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icicles",
+   "aliases": [
+    "Icicle",
+    "Glacier",
+    "Glaciers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muscles",
+   "aliases": [
+    "Muscle",
+    "Bones",
+    "Bone",
+    "Teeth",
+    "Tooth",
+    "Adult teeth",
+    "Feet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horns",
+   "aliases": [
+    "Antlers",
+    "Tusks",
+    "Claws",
+    "Beak",
+    "Shell",
+    "Feathers",
+    "Fur",
+    "Wool",
+    "Scales"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars",
+    "Tadpole",
+    "Tadpoles",
+    "Chick",
+    "Chicks",
+    "Duckling",
+    "Calf",
+    "Lamb",
+    "Foal",
+    "Cub",
+    "Joey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg",
+   "aliases": [
+    "Eggs",
+    "Baby in the womb",
+    "Pregnant belly",
+    "Bump"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Dough",
+    "Bread dough",
+    "Pizza dough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "City",
+   "aliases": [
+    "Cities",
+    "Town",
+    "Towns",
+    "Population"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forest",
+   "aliases": [
+    "Forests",
+    "Jungle",
+    "Rainforest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pine cone",
+   "aliases": [
+    "Acorn",
+    "Acorns",
+    "Gumnut",
+    "Gumnuts",
+    "Nut",
+    "Nuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pimple",
+   "aliases": [
+    "Pimples",
+    "Wart",
+    "Warts",
+    "Bruise",
+    "Scab",
+    "Mole",
+    "Freckles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grapes",
+   "aliases": [
+    "Grapevine",
+    "Berries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea monkeys",
+   "aliases": [
+    "Brine shrimp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grow toys",
+   "aliases": [
+    "Water beads",
+    "Orbeez",
+    "Chia pet",
+    "Grow-a-frog",
+    "Magic grow toys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mangrove",
+   "aliases": [
+    "Mangroves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant sequoia",
+   "aliases": [
+    "Sequoia",
+    "Redwood",
+    "Mountain ash",
+    "Baobab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonsai",
+   "tier": 3
+  },
+  {
+   "answer": "Orchid",
+   "aliases": [
+    "Orchids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venus flytrap",
+   "aliases": [
+    "Pitcher plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watermelon",
+   "aliases": [
+    "Melon",
+    "Giant pumpkin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar beet",
+   "aliases": [
+    "Beetroot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cucumber",
+   "aliases": [
+    "Zucchini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pineapple",
+   "aliases": [
+    "Banana tree",
+    "Coconut palm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slime mould",
+   "aliases": [
+    "Slime mold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sourdough starter",
+   "aliases": [
+    "Kombucha",
+    "Scoby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rock candy",
+   "aliases": [
+    "Sugar crystal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Truffle",
+   "aliases": [
+    "Truffles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spirulina",
+   "tier": 3
+  },
+  {
+   "answer": "Phytoplankton",
+   "aliases": [
+    "Plankton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant kelp",
+   "tier": 3
+  },
+  {
+   "answer": "Seagrass",
+   "tier": 3
+  },
+  {
+   "answer": "Honey fungus",
+   "aliases": [
+    "Armillaria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bristlecone pine",
+   "tier": 4
+  },
+  {
+   "answer": "Welwitschia",
+   "tier": 4
+  },
+  {
+   "answer": "Rafflesia",
+   "aliases": [
+    "Corpse flower",
+    "Titan arum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wollemi pine",
+   "tier": 4
+  },
+  {
+   "answer": "Huon pine",
+   "tier": 4
+  },
+  {
+   "answer": "Fairy ring",
+   "aliases": [
+    "Fairy rings"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Elephant",
+    "Giraffe",
+    "Shark",
+    "Crocodile",
+    "Dinosaur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Goldfish",
+    "Snail",
+    "Snails",
+    "Crab",
+    "Lobster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insects",
+   "aliases": [
+    "Ants",
+    "Bugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Body",
+   "aliases": [
+    "Brain",
+    "Height"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Savings",
+    "Interest",
+    "Business",
+    "Economy"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not alive, but people do say it grows, so the deep will allow it."
+    }
+   ]
+  },
+  {
+   "answer": "Snowball",
+   "aliases": [
+    "Balloon",
+    "Puddle",
+    "Fire",
+    "Bushfire"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "That gets bigger, though only with a push or a feed; close enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Barnacles",
+   "aliases": [
+    "Barnacle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oyster",
+   "aliases": [
+    "Pearl",
+    "Pearls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Sea sponge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cells",
+   "aliases": [
+    "Cell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Callus",
+   "aliases": [
+    "Calluses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wisdom teeth",
+   "aliases": [
+    "Baby teeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hailstone",
+   "aliases": [
+    "Hailstones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowflake",
+   "aliases": [
+    "Snowflakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iceberg",
+   "aliases": [
+    "Icebergs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geode",
+   "tier": 3
+  },
+  {
+   "answer": "Termite mound",
+   "aliases": [
+    "Anthill",
+    "Ant nest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yoghurt culture",
+   "tier": 3
+  },
+  {
+   "answer": "Galls",
+   "aliases": [
+    "Oak gall"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stromatolites",
+   "aliases": [
+    "Stromatolite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marimo",
+   "aliases": [
+    "Moss ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pando",
+   "tier": 6,
+   "lore": "A single aspen tree in Utah that has spread its roots and grown into a forest of about 47,000 trunks, one of the heaviest living things on Earth."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Stone",
+    "Brick",
+    "Chair",
+    "Table",
+    "Car"
+   ],
+   "reason": "That does not grow by itself."
+  },
+  {
+   "answer": "Grow",
+   "aliases": [
+    "Growing",
+    "Growth"
+   ],
+   "reason": "That is the word itself; name a thing that grows."
+  }
+ ],
+ "section": "Life cycles"
+}

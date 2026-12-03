@@ -114,6 +114,90 @@
    "text": "说出图表的一个组成部分。",
    "rules": "图或表上画出的任何部分、标签或特征。"
   },
+  "statistics-survey-question-types": {
+   "text": "说出一种问卷中可能出现的问题或回答形式。",
+   "rules": "任何类型的问卷问题，或问卷让你作答的任何方式。"
+  },
+  "statistics-units-of-time": {
+   "text": "说出一个时间单位或时段。",
+   "rules": "从极短到宇宙级的任何时间单位或时长。"
+  },
+  "statistics-distribution-shapes": {
+   "text": "说出一种数据分布的形状、类型或特征。",
+   "rules": "一组数据在图上呈现的任何形状，或任何有名称的概率分布。"
+  },
+  "statistics-election-words": {
+   "text": "说出一个与选举、投票或民意调查有关的词或概念。",
+   "rules": "任何关于投票、计票、选举或民意调查的词或概念。"
+  },
+  "statistics-rankings-and-charts": {
+   "text": "说出一个著名的排名、排行榜或榜单。",
+   "rules": "任何知名的人物、地点、球队或事物的排名、积分榜、排行榜或“前几名”榜单。"
+  },
+  "statistics-world-records": {
+   "text": "说出一种世界纪录。",
+   "rules": "任何类别的世界纪录、著名纪录或记录纪录的书。"
+  },
+  "statistics-fraction-words": {
+   "text": "说出一个表示分数或整体一部分的词。",
+   "rules": "任何表示分数、份额或整体一部分的词或短语。"
+  },
+  "statistics-maths-symbol-names": {
+   "text": "说出一个数学或统计中使用的符号，请输入它的名称。",
+   "rules": "数学或统计中使用的任何符号的名称，用文字输入。"
+  },
+  "statistics-ways-to-count": {
+   "text": "说出一种人们计数或记数的方法。",
+   "rules": "人们用来计数、记数或记分的任何方法、工具或系统。"
+  },
+  "statistics-number-words": {
+   "text": "说出一个表示固定数量的词，比如“一打”或“一对”。",
+   "rules": "任何代表固定数量事物的词（不包括“七”这样的普通数字）。"
+  },
+  "statistics-ratings-and-reviews": {
+   "text": "说出一种给事物评分或评价的方式。",
+   "rules": "任何评分系统、评价分数或人们给事物打分的方式。"
+  },
+  "statistics-data-software": {
+   "text": "说出一个用来处理数据的电脑程序或应用。",
+   "rules": "任何用来存储、分析或展示数据的软件、编程语言、应用或网站。"
+  },
+  "statistics-words-for-a-guess": {
+   "text": "说出一个表示猜测或粗略估计的词或短语。",
+   "rules": "任何表示猜测、估计或大概数字的词或说法。"
+  },
+  "statistics-data-errors": {
+   "text": "说出一种数据可能出现的问题。",
+   "rules": "任何会破坏一组数据的错误、缺陷或问题。"
+  },
+  "statistics-things-timed": {
+   "text": "说出一件人们用时钟或秒表计时的事情。",
+   "rules": "任何人们通常会计时或设定时间限制的事情。"
+  },
+  "statistics-judged-sports": {
+   "text": "说出一项由裁判打分的运动或比赛项目。",
+   "rules": "任何由裁判或评委为表现打分的运动、比赛或活动。"
+  },
+  "statistics-words-for-going-up": {
+   "text": "说出一个描述数字上升的词。",
+   "rules": "任何描述数量、价格或趋势增加的词或短语。"
+  },
+  "statistics-words-for-going-down": {
+   "text": "说出一个描述数字下降的词。",
+   "rules": "任何描述数量、价格或趋势减少的词或短语。"
+  },
+  "statistics-populous-countries": {
+   "text": "说出一个人口超过一亿的国家。",
+   "rules": "根据联合国最新估计，人口超过一亿的任何国家。"
+  },
+  "statistics-probability-puzzles": {
+   "text": "说出一个关于概率的著名谜题、悖论或常见错误。",
+   "rules": "任何知名的概率谜题、悖论、陷阱或关于机会的思维错误。"
+  },
+  "statistics-number-patterns": {
+   "text": "说出一种数字规律或数列。",
+   "rules": "任何有名称的数列或数字规律。"
+  },
   "statistics-statistics-terms": {
    "text": "说出一个统计学术语。",
    "rules": "统计或概率中使用的任何词或短语，用通常的名称。"
@@ -153,6 +237,130 @@
   "statistics-sports-trophies": {
    "text": "说出一座体育奖杯。",
    "rules": "体育中任何有名字的奖杯、奖盘、盾、碟或腰带，加上绿夹克这样的著名奖品。说奖杯，不要说联赛或赛事：超级碗的奖杯算，比赛本身不算。"
+  },
+  "statistics-measuring-instruments": {
+   "text": "说出一种用于测量的仪器或工具。",
+   "rules": "任何用来测量东西的设备、仪表、计量器或工具：长度、时间、重量、热、压力、速度、声音等等。"
+  },
+  "statistics-metric-prefixes": {
+   "text": "说出一个公制词头，比如“千米”中的“千”。",
+   "rules": "任何正式的国际单位制（SI）词头，从最大到最小。只写词头或写使用它的单位都可以。"
+  },
+  "statistics-famous-equations": {
+   "text": "说出一个著名的方程或公式。",
+   "rules": "数学、科学或金融中任何有名的方程、公式或恒等式，说名称或写出来都可以。"
+  },
+  "statistics-things-with-numbers": {
+   "text": "说出一样上面有数字的东西。",
+   "rules": "任何印有、显示或写有数字的东西，用它的日常名称。"
+  },
+  "statistics-monopoly-squares": {
+   "text": "说出大富翁（Monopoly）棋盘上的一个格子。",
+   "rules": "伦敦版、美国版或澳大利亚版棋盘上的任何格子，包括四个角、车站、公共事业、税和卡片格。"
+  },
+  "statistics-superstitions": {
+   "text": "说出一种迷信。",
+   "rules": "任何常见的迷信、吉利或不吉利的信念或仪式，用几个词描述。"
+  },
+  "statistics-game-shows": {
+   "text": "说出一档电视游戏节目或问答节目。",
+   "rules": "任何电视游戏节目、问答节目或嘉宾竞猜节目，说节目名。"
+  },
+  "statistics-horse-races": {
+   "text": "说出一场著名的赛马比赛。",
+   "rules": "任何地方的任何著名赛马，平地赛、障碍赛或轻驾车赛都算，说比赛名称。"
+  },
+  "statistics-athletics-events": {
+   "text": "说出一个田径比赛项目。",
+   "rules": "田径中任何跑、跳、投掷、竞走或全能项目，无论是否是奥运项目，用它的通常名称。"
+  },
+  "statistics-insurance-types": {
+   "text": "说出一种保险。",
+   "rules": "任何一种保险，按它保障的东西或业内的叫法回答。"
+  },
+  "statistics-olympic-sports": {
+   "text": "说出一项曾在夏季奥运会上进行过的运动。",
+   "rules": "夏季奥运会正式项目中过去或现在的任何运动或分项。像标枪这样的单个小项不算。"
+  },
+  "statistics-months": {
+   "text": "说出一年中的一个月份。",
+   "rules": "十二个月中任何一个月的英语名称，或其他历法中的月份，比如伊斯兰历、希伯来历或法国大革命历。缩写也可以。"
+  },
+  "statistics-heavy-things": {
+   "text": "说出一样很重的东西。",
+   "rules": "任何以重而闻名的东西，按人们通常的印象：动物、交通工具、物品或材料。"
+  },
+  "statistics-long-things": {
+   "text": "说出一样很长的东西。",
+   "rules": "任何以长而闻名的东西，按人们通常的印象：动物、物品、地方或东西的某个部分。"
+  },
+  "statistics-types-of-numbers": {
+   "text": "说出一种数的类型。",
+   "rules": "数学中使用的任何数的种类或类别。"
+  },
+  "statistics-units-of-data": {
+   "text": "说出一个衡量电脑数据或存储容量的单位。",
+   "rules": "任何表示电脑数据、存储或内存大小的单位。"
+  },
+  "statistics-sold-by-the-dozen": {
+   "text": "说出一样常按打出售或计数的东西。",
+   "rules": "任何通常按一打或半打出售、包装或计数的东西。"
+  },
+  "statistics-things-with-a-meter": {
+   "text": "说出一种测量某种东西的仪表、量规或刻度盘。",
+   "rules": "任何显示读数的仪表、量规、刻度盘或“…计”仪器。"
+  },
+  "statistics-words-for-average": {
+   "text": "说出一个表示“平均”或“普通”的词或短语。",
+   "rules": "任何形容平均、典型、普通或中等事物的日常词语或说法。"
+  },
+  "statistics-personal-information": {
+   "text": "说出一项应该保密或妥善保护的个人信息。",
+   "rules": "任何属于个人或隐私信息的关于某人的细节。"
+  },
+  "statistics-report-card": {
+   "text": "说出一样学校成绩单上可能出现的东西。",
+   "rules": "学校成绩报告上可能显示的任何内容：成绩、评语、科目等。"
+  },
+  "statistics-smartwatch-data": {
+   "text": "说出一样智能手表、健身追踪器或手机可以记录的关于你的数据。",
+   "rules": "手机、智能手表或健身追踪器记录的关于使用者的任何信息。"
+  },
+  "statistics-things-with-a-countdown": {
+   "text": "说出一样有倒计时的东西。",
+   "rules": "任何以倒数到开始、结束或截止时间而闻名的事物。"
+  },
+  "statistics-body-measurements": {
+   "text": "说出一项医生或护士可能测量的身体数据。",
+   "rules": "对人体进行的任何测量、读数或计数。"
+  },
+  "statistics-measured-in-litres": {
+   "text": "说出一样通常以升或毫升计量的东西。",
+   "rules": "任何通常以升或毫升计量、出售或标示的东西。"
+  },
+  "statistics-measured-in-degrees": {
+   "text": "说出一样以“度”来测量的东西。",
+   "rules": "任何以度来测量的东西：温度、角度、地球上的位置等。"
+  },
+  "statistics-decided-by-a-coin-toss": {
+   "text": "说出一件常用抛硬币决定的事情。",
+   "rules": "在体育、游戏或日常生活中常用抛硬币来决定的任何事情。"
+  },
+  "statistics-quantity-words": {
+   "text": "说出一个表示多少的词，比如“一些”或“大多数”。",
+   "rules": "任何不给出确切数字、描述数量的词或短语。"
+  },
+  "statistics-things-on-a-scoreboard": {
+   "text": "说出一样体育记分牌上可能显示的东西。",
+   "rules": "体育记分牌或比分屏幕上显示的任何内容。"
+  },
+  "statistics-maths-classroom-tools": {
+   "text": "说出一样数学课上使用的工具或器材。",
+   "rules": "学校里用于数学或统计的任何工具、设备或器材。"
+  },
+  "statistics-measured-in-centimetres": {
+   "text": "说出一样通常以厘米或毫米测量的东西。",
+   "rules": "任何通常以厘米或毫米测量的东西。"
   }
  }
 }

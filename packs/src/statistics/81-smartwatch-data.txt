@@ -1,0 +1,49 @@
+id: statistics-smartwatch-data
+text: Name something a smartwatch, fitness tracker or phone can track about you.
+flavor: The dead diver's watch still counts his steps. Tonight it counted three thousand.
+rules: Anything a phone, smartwatch or fitness tracker records about the person using it.
+section: Data
+---
+1 Steps | Step count | Step counter | Daily steps
+1 Heart rate | Pulse | Heartbeat | BPM
+1 Sleep | Sleep tracking | Hours of sleep | Sleep quality
+1 Location | GPS | Where you are | Where you go
+1 Calories | Calories burned | Kilojoules | Energy burned
+1 Screen time | Time on your phone | Phone use | App usage
+2 Distance | Kilometres | Distance walked | Distance run
+2 Exercise | Workouts | Activity | Minutes of exercise | Active minutes
+2 Speed | Pace | Running pace
+2 Blood oxygen | Oxygen levels | Oxygen saturation | SpO2
+2 Stairs | Floors climbed | Flights of stairs | Elevation
+2 Stress | Stress level
+2 Breathing | Breathing rate | Respiratory rate
+2 Weight | BMI | Body fat
+2 Menstrual cycle | Period tracking | Cycle tracking | Period | Periods
+2 Water intake | Water | Hydration | Drinks
+2 Standing | Stand hours | Sitting time
+2 Swimming laps | Laps | Swim strokes
+2 Noise levels | Noise | Sound exposure | Headphone volume
+2 Blood pressure
+2 Temperature | Body temperature | Skin temperature
+2 Falls | Fall detection | Car crash detection | Crash detection
+2 Battery | Battery level
+2 Notifications | Messages | Calls
+2 Searches | Search history | Browsing history | Websites visited
+2 Photos | Contacts | Apps used
+3 ECG | Electrocardiogram | Heart rhythm | AFib | Irregular heartbeat
+3 VO2 max | Cardio fitness | Fitness level
+3 Heart rate variability | HRV
+3 Blood glucose | Glucose
+3 Mood | Mindfulness | Meditation minutes
+3 Daylight | Time in daylight | UV exposure
+3 Hand washing | Handwashing timer
+3 Cadence | Stride length | Ground contact time | Running power
+3 Recovery | Readiness score | Body battery | Training load
+3 Typing speed | Keyboard data | Typing
+3 Wrist temperature | Ovulation estimate
+4 Galvanic skin response | Electrodermal activity | EDA
+4 Walking steadiness | Gait | Walking asymmetry
+4 Accelerometer | Gyroscope
+6 Six-minute walk estimate | Six minute walk | 6 minute walk :: Some phones estimate how far you could walk in six minutes, a test doctors use to check heart and lung fitness.
+x Your thoughts | Dreams | Feelings | Thoughts | Mind :: No device can read those, whatever the ads say.
+- Weather | Time

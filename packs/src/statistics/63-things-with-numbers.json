@@ -1,0 +1,760 @@
+{
+ "id": "statistics-things-with-numbers",
+ "text": "Name something that has numbers on it.",
+ "category": "misc",
+ "flavor": "One, two, three, count them down. Down here the numbers on the depth gauge only ever go up.",
+ "rules": "Anything that has numbers printed, shown or written on it, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Clocks",
+    "Wall clock",
+    "Alarm clock",
+    "Watch",
+    "Watches",
+    "Wristwatch",
+    "Digital clock",
+    "Clok"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phones",
+    "Mobile",
+    "Mobile phone",
+    "Smartphone",
+    "Keypad",
+    "Phone keypad",
+    "Telephone",
+    "Fone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calculator",
+   "aliases": [
+    "Calculators",
+    "Calculater",
+    "Calulator",
+    "Calcuator"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ruler",
+   "aliases": [
+    "Rulers",
+    "Tape measure",
+    "Measuring tape",
+    "Metre ruler",
+    "Ruller"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Coins",
+    "Coin",
+    "Notes",
+    "Banknotes",
+    "Cash",
+    "Dollar",
+    "Dollars",
+    "Dollar note",
+    "Five dollar note"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calendar",
+   "aliases": [
+    "Calendars",
+    "Calender",
+    "Diary",
+    "Planner",
+    "Callendar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dice",
+   "aliases": [
+    "Die",
+    "Dices",
+    "Dise"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "House",
+   "aliases": [
+    "Houses",
+    "Letterbox",
+    "Mailbox",
+    "House number",
+    "Street number",
+    "Front door",
+    "Apartment door"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jersey",
+   "aliases": [
+    "Jerseys",
+    "Footy jersey",
+    "Football jersey",
+    "Sports jersey",
+    "Guernsey",
+    "Footy jumper",
+    "Shirt number",
+    "Uniform"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Keyboard",
+   "aliases": [
+    "Computer keyboard",
+    "Remote",
+    "Remote control",
+    "TV remote"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Book",
+   "aliases": [
+    "Books",
+    "Page numbers",
+    "Pages",
+    "Page",
+    "Textbook",
+    "Chapter book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Buses",
+    "Bus route",
+    "Train",
+    "Trains",
+    "Tram",
+    "Platform",
+    "Train platform"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Number plate",
+   "aliases": [
+    "Number plates",
+    "Licence plate",
+    "License plate",
+    "Rego plate",
+    "Car",
+    "Cars",
+    "Rego"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Playing cards",
+   "aliases": [
+    "Cards",
+    "Card",
+    "Deck of cards",
+    "Uno cards",
+    "Uno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scoreboard",
+   "aliases": [
+    "Scoreboards",
+    "Scoreboard at the footy",
+    "Score sheet",
+    "Scorecard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Thermometers",
+    "Thermostat",
+    "Temperature gauge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Bathroom scales",
+    "Kitchen scales",
+    "Weighing scales",
+    "Scale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speedometer",
+   "aliases": [
+    "Speedo",
+    "Odometer",
+    "Dashboard",
+    "Fuel gauge",
+    "Petrol gauge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speed sign",
+   "aliases": [
+    "Speed limit sign",
+    "Road sign",
+    "Road signs",
+    "Street sign",
+    "Signs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Price tag",
+   "aliases": [
+    "Price tags",
+    "Price",
+    "Prices",
+    "Label",
+    "Labels",
+    "Barcode",
+    "Barcodes",
+    "Receipt",
+    "Docket",
+    "Receipts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Credit card",
+   "aliases": [
+    "Bank card",
+    "Debit card",
+    "Card number",
+    "Gift card",
+    "Membership card",
+    "Library card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ticket",
+   "aliases": [
+    "Tickets",
+    "Raffle ticket",
+    "Movie ticket",
+    "Seat number",
+    "Boarding pass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Elevator",
+    "Lift buttons",
+    "Lift button",
+    "Floor numbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microwave",
+   "aliases": [
+    "Oven",
+    "Oven dial",
+    "Washing machine",
+    "Dishwasher",
+    "Air conditioner",
+    "Aircon remote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birthday card",
+   "aliases": [
+    "Birthday cake",
+    "Birthday candles",
+    "Number candles",
+    "Badge",
+    "Birthday badge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bingo card",
+   "aliases": [
+    "Bingo",
+    "Bingo balls",
+    "Raffle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maths book",
+   "aliases": [
+    "Maths",
+    "Math",
+    "Maths worksheet",
+    "Worksheet",
+    "Times tables",
+    "Times table chart",
+    "Number line",
+    "Hundreds chart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Map",
+   "aliases": [
+    "Maps",
+    "Grid map",
+    "Street directory",
+    "Gregory's",
+    "Melway",
+    "Atlas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Measuring cup",
+   "aliases": [
+    "Measuring cups",
+    "Measuring jug",
+    "Measuring spoons",
+    "Jug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sudoku",
+   "aliases": [
+    "Crossword",
+    "Puzzle book",
+    "Dot-to-dot",
+    "Colour by numbers",
+    "Paint by numbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Room door",
+   "aliases": [
+    "Hotel room",
+    "Hotel room door",
+    "Classroom door",
+    "Locker",
+    "Lockers",
+    "Seat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exit sign",
+   "aliases": [
+    "Gate",
+    "Airport gate",
+    "Gate number",
+    "Departures board",
+    "Flight board",
+    "Flight number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hopscotch",
+   "aliases": [
+    "Hopscotch grid",
+    "Number mat",
+    "Number puzzle",
+    "Abacus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Computer",
+   "aliases": [
+    "Laptop",
+    "Tablet",
+    "iPad",
+    "Screen",
+    "Spreadsheet",
+    "Excel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stopwatch",
+   "aliases": [
+    "Timer",
+    "Egg timer",
+    "Kitchen timer",
+    "Countdown clock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine bottle",
+   "aliases": [
+    "Medicine",
+    "Medicine cup",
+    "Syringe",
+    "Panadol packet",
+    "Pill packet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk carton",
+   "aliases": [
+    "Food packet",
+    "Packet",
+    "Cereal box",
+    "Tin",
+    "Can",
+    "Nutrition label",
+    "Use-by date",
+    "Best before date"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank statement",
+   "aliases": [
+    "Bill",
+    "Bills",
+    "Invoice",
+    "Payslip",
+    "Cheque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Combination lock",
+   "aliases": [
+    "Padlock",
+    "Safe",
+    "Lock",
+    "Bike lock",
+    "PIN pad",
+    "ATM",
+    "Eftpos machine",
+    "Card machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrol pump",
+   "aliases": [
+    "Bowser",
+    "Fuel pump",
+    "Parking meter",
+    "Taxi meter",
+    "Ticket machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Race bib",
+   "aliases": [
+    "Running bib",
+    "Bib",
+    "Racehorse",
+    "Race car",
+    "Racing car",
+    "Formula One car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graph",
+   "aliases": [
+    "Graphs",
+    "Chart",
+    "Charts",
+    "Data table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Height chart",
+   "aliases": [
+    "Growth chart",
+    "Measuring chart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports field",
+   "aliases": [
+    "Football field",
+    "Rugby field",
+    "Yard lines",
+    "Golf hole",
+    "Golf course",
+    "Flag numbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mailing label",
+   "aliases": [
+    "Envelope",
+    "Postcode",
+    "Parcel",
+    "Stamp",
+    "Stamps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newspaper",
+   "aliases": [
+    "Newspapers",
+    "Magazine",
+    "Magazines",
+    "Comic",
+    "Comics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dartboard",
+   "aliases": [
+    "Darts",
+    "Pinball machine",
+    "Arcade game"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone book",
+   "aliases": [
+    "Address book",
+    "Contacts",
+    "Business card",
+    "Business cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volume knob",
+   "aliases": [
+    "Dial",
+    "Dials",
+    "Radio",
+    "Radio dial",
+    "Stereo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoe",
+   "aliases": [
+    "Shoes",
+    "Shoe size",
+    "Clothes tag",
+    "Clothing label",
+    "Size tag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool balls",
+   "aliases": [
+    "Snooker balls",
+    "Billiard balls",
+    "Eight ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby bottle",
+   "aliases": [
+    "Measuring bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Train timetable",
+   "aliases": [
+    "Timetable",
+    "Bus timetable",
+    "School timetable",
+    "Timetables"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Domino",
+   "aliases": [
+    "Dominoes",
+    "Dominos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Protractor",
+   "aliases": [
+    "Set square",
+    "Compass",
+    "Trundle wheel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fridge dial",
+   "aliases": [
+    "Freezer dial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sundial",
+   "aliases": [
+    "Sundials",
+    "Pocket watch",
+    "Grandfather clock",
+    "Cuckoo clock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Measuring wheel",
+   "aliases": [
+    "Tyre pressure gauge",
+    "Pressure gauge",
+    "Barometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spirit level",
+   "aliases": [
+    "Level",
+    "Callipers",
+    "Calipers",
+    "Micrometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tax file number",
+   "aliases": [
+    "Medicare card",
+    "Passport",
+    "Driver's licence",
+    "Licence",
+    "Birth certificate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cricket scorebook",
+   "aliases": [
+    "Scorebook",
+    "Rugby jersey",
+    "Basketball jersey",
+    "NBA jersey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rainfall gauge",
+   "aliases": [
+    "Rain gauge",
+    "Tide chart",
+    "Tide times"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monopoly money",
+   "aliases": [
+    "Board game money",
+    "Board game",
+    "Snakes and ladders",
+    "Snakes and ladders board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire hydrant",
+   "aliases": [
+    "Hydrant sign",
+    "Power pole",
+    "Telegraph pole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mile marker",
+   "aliases": [
+    "Kilometre peg",
+    "Distance sign",
+    "Milestone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cinema seat",
+   "aliases": [
+    "Stadium seat",
+    "Row number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Library book spine",
+   "aliases": [
+    "Call number",
+    "Dewey number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antikythera mechanism",
+   "tier": 6,
+   "lore": "An ancient Greek gear machine, about 2,000 years old, with numbered dials for tracking the Sun, Moon and the calendar."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Number",
+   "aliases": [
+    "Numbers",
+    "Digits",
+    "Digit"
+   ],
+   "reason": "That is the number itself. What has numbers on it?"
+  },
+  {
+   "answer": "Blank page",
+   "aliases": [
+    "Leaf",
+    "Rock",
+    "Cloud",
+    "Pillow"
+   ],
+   "reason": "No numbers on that one, unless someone has written them there."
+  }
+ ],
+ "section": "Starters"
+}

@@ -1,0 +1,47 @@
+id: statistics-quantity-words
+text: Name a word for how many or how much there is, like "some" or "most".
+flavor: How many divers are in the trench? A few. How many are coming back? Fewer.
+rules: Any word or phrase describing an amount without giving an exact number.
+section: Starters
+---
+1 All | Everyone | Everything | Every
+1 None | Nothing | Nobody | No one | Zero
+1 Some | Somewhat
+1 Most | Mostly | Majority | The majority
+1 Many | Lots | A lot | Lots of | Heaps | Loads
+1 Few | A few | Fewer
+2 Several
+2 Half | About half | Half of
+2 Plenty | Plenty of
+2 Much | More | Less | Least
+2 Hardly any | Barely any | Hardly anyone | Not many | Not much
+2 Little | A little | A bit | Bit
+2 Handful | A handful
+2 Couple | A couple | Pair
+2 Dozens | Hundreds | Thousands | Millions | Billions | Zillions
+2 Tons | Tonnes | Stacks | Piles | Masses | Oodles
+2 Minority | The minority
+2 Majority of | Vast majority | Overwhelming majority
+2 Any | Each | Either | Neither | Both
+2 Enough | Too many | Too much
+2 Countless | Innumerable | Uncountable | Infinite
+2 Numerous | Abundant | Ample
+2 Scarce | Rare | Sparse
+3 Bunch | A bunch | Swarm | Crowd | Flock | Herd
+3 Myriad | Multitude | Host | Slew | Raft
+3 Smattering | Sprinkling | Dash | Pinch | Touch | Hint | Smidgen
+3 Gazillion | Squillion | Bajillion | Umpteen
+3 Scant | Meagre | Paltry
+3 Fraction | Portion | Proportion | Share
+3 Bulk | The bulk | Lion's share
+3 Sum total | Whole | Entirety | Total
+3 Copious | Profuse | Bountiful
+3 Shedload | Truckload | Boatload | Bucketload
+3 Modicum | Iota | Jot | Tad
+6 Skerrick :: Australian and British slang for the tiniest amount, as in "not a skerrick left"; it may come from an old Yorkshire word.
+4 Plethora | Surfeit | Glut | Superfluity
+4 Paucity | Dearth
+4 Quantum | Quantity
+4 Preponderance
+x Big | Small | Tall :: Those describe size, not how many.
+- Red | Blue

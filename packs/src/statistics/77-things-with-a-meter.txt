@@ -1,0 +1,53 @@
+id: statistics-things-with-a-meter
+text: Name a meter, gauge or dial that measures something.
+flavor: The pressure gauge on the wreck still reads. It reads the diver, not the sea.
+rules: Any meter, gauge, dial or "-meter" instrument that shows a reading.
+section: Data
+---
+1 Speedometer | Speedo
+1 Thermometer
+1 Electricity meter | Power meter | Smart meter | Meter box
+1 Parking meter
+1 Petrol gauge | Fuel gauge | Fuel meter
+2 Water meter | Gas meter
+2 Odometer | Kilometre counter
+2 Taxi meter | Taximeter
+2 Barometer | Pressure gauge | Air pressure gauge | Tyre pressure gauge | Tyre gauge
+2 Pedometer | Step counter
+2 Tachometer | Rev counter | Rev meter
+2 Altimeter
+2 Voltmeter | Ammeter | Multimeter | Ohmmeter
+2 Stopwatch | Timer | Clock
+2 Scales | Bathroom scales | Weighing scales
+2 Thermostat | Temperature gauge
+2 Rain gauge | Pluviometer
+2 Light meter | Lux meter
+2 Battery meter | Battery level | Battery indicator | Battery
+2 Decibel meter | Sound level meter | Noise meter
+2 Heart rate monitor | Pulse oximeter | Blood pressure monitor
+2 Breathalyser | Breathalyzer | Breath test
+2 Geiger counter
+2 Seismometer | Seismograph
+3 Anemometer | Wind gauge
+3 Hygrometer | Humidity meter
+3 Spirometer | Peak flow meter
+3 Hydrometer
+3 Manometer
+3 pH meter
+3 Calorimeter
+3 Gas detector | Carbon monoxide detector
+3 Densitometer | Refractometer
+3 Glucometer | Blood glucose meter | Glucose meter
+3 Dosimeter | Radiation badge
+3 Speed camera | Radar gun | Lidar
+3 Clapometer | Applause meter
+4 Sphygmomanometer :: The cuff used to measure blood pressure; the long name means "pulse pressure meter".
+4 Hypsometer | Clinometer | Inclinometer
+4 Gaussmeter | Magnetometer
+4 Pyrheliometer | Pyranometer | Radiometer
+4 Psychrometer
+4 Ombrometer | Udometer
+4 Lactometer | Saccharometer
+6 Cyanometer :: An 18th-century ring of 53 shades of blue, invented by Horace-Bénédict de Saussure to measure how blue the sky was.
+x Metre | Centimetre | Kilometre :: That's a unit of length, not an instrument.
+- Ruler | Calendar

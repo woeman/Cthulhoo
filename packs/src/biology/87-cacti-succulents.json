@@ -1,0 +1,1300 @@
+{
+ "id": "biology-cacti-succulents",
+ "text": "Name a cactus or succulent.",
+ "category": "nature",
+ "flavor": "Plants that hoard water like misers. The deep has plenty, and still they will not share.",
+ "rules": "Any cactus or succulent plant, by its common name, genus or species.",
+ "answers": [
+  {
+   "answer": "Aloe vera",
+   "aliases": [
+    "Aloe",
+    "Aloes",
+    "Aloe barbadensis",
+    "Medicinal aloe",
+    "True aloe",
+    "Burn plant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prickly pear",
+   "aliases": [
+    "Opuntia",
+    "Prickly pears",
+    "Prickly pear cactus",
+    "Paddle cactus",
+    "Indian fig",
+    "Nopal",
+    "Nopales",
+    "Tuna cactus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saguaro",
+   "aliases": [
+    "Saguaro cactus",
+    "Carnegiea",
+    "Sahuaro",
+    "Saguaros"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jade plant",
+   "aliases": [
+    "Jade",
+    "Crassula ovata",
+    "Money plant",
+    "Money tree",
+    "Friendship tree",
+    "Lucky plant",
+    "Dollar plant",
+    "Jade tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Agave",
+   "aliases": [
+    "Century plant",
+    "Agaves",
+    "American aloe",
+    "Blue agave",
+    "Agave americana",
+    "Maguey",
+    "Tequila agave"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barrel cactus",
+   "aliases": [
+    "Golden barrel cactus",
+    "Golden barrel",
+    "Mother-in-law's cushion",
+    "Echinocactus",
+    "Ferocactus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christmas cactus",
+   "aliases": [
+    "Thanksgiving cactus",
+    "Zygocactus",
+    "Schlumbergera",
+    "Crab cactus",
+    "Holiday cactus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echeveria",
+   "aliases": [
+    "Echeverias",
+    "Mexican snowball",
+    "Painted lady echeveria",
+    "Perle von Nürnberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hen and chicks",
+   "aliases": [
+    "Hens and chicks",
+    "Houseleek",
+    "Sempervivum",
+    "Houseleeks",
+    "Liveforever",
+    "Hen and chickens",
+    "Hens and chickens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String of pearls",
+   "aliases": [
+    "Senecio rowleyanus",
+    "Curio rowleyanus",
+    "String of beads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burro's tail",
+   "aliases": [
+    "Donkey's tail",
+    "Donkey tail",
+    "Sedum morganianum",
+    "Lamb's tail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sedum",
+   "aliases": [
+    "Stonecrop",
+    "Stonecrops",
+    "Sedums",
+    "Autumn Joy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haworthia",
+   "aliases": [
+    "Zebra plant",
+    "Zebra haworthia",
+    "Zebra cactus",
+    "Haworthias",
+    "Haworthiopsis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Living stones",
+   "aliases": [
+    "Lithops",
+    "Pebble plant",
+    "Stone plant",
+    "Living stone",
+    "Flowering stones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pincushion cactus",
+   "aliases": [
+    "Mammillaria",
+    "Powder puff cactus",
+    "Snowball cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bunny succulent",
+   "aliases": [
+    "Monilaria",
+    "Bunny ears succulent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon cactus",
+   "aliases": [
+    "Ruby ball",
+    "Gymnocalycium",
+    "Chin cactus",
+    "Hibotan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old man cactus",
+   "aliases": [
+    "Cephalocereus",
+    "Old man of Mexico"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Easter cactus",
+   "aliases": [
+    "Rhipsalidopsis",
+    "Spring cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dancing bones cactus",
+   "aliases": [
+    "Dancing bones",
+    "Hatiora",
+    "Hatiora salicornioides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishbone cactus",
+   "aliases": [
+    "Zig-zag cactus",
+    "Ric rac cactus",
+    "Selenicereus anthonyanus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rat tail cactus",
+   "aliases": [
+    "Rat's tail cactus",
+    "Aporocactus",
+    "Disocactus flagelliformis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mistletoe cactus",
+   "aliases": [
+    "Rhipsalis",
+    "Coral cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star cactus",
+   "aliases": [
+    "Sea urchin cactus",
+    "Astrophytum",
+    "Sand dollar cactus",
+    "Astrophytum asterias",
+    "Star peyote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peyote",
+   "aliases": [
+    "Lophophora",
+    "Peyote cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "San Pedro cactus",
+   "aliases": [
+    "San Pedro",
+    "Echinopsis pachanoi",
+    "Trichocereus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Organ pipe cactus",
+   "aliases": [
+    "Organ pipe",
+    "Stenocereus thurberi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cholla",
+   "aliases": [
+    "Teddy bear cholla",
+    "Jumping cholla",
+    "Chain fruit cholla",
+    "Cylindropuntia",
+    "Chollas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedgehog cactus",
+   "aliases": [
+    "Echinocereus",
+    "Strawberry cactus",
+    "Claret cup cactus",
+    "Rainbow hedgehog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon fruit cactus",
+   "aliases": [
+    "Dragon fruit",
+    "Pitaya",
+    "Pitahaya",
+    "Hylocereus",
+    "Night-blooming cereus",
+    "Queen of the night",
+    "Moonflower cactus",
+    "Selenicereus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orchid cactus",
+   "aliases": [
+    "Epiphyllum",
+    "Epiphyllums",
+    "Epi",
+    "Night blooming orchid cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake plant",
+   "aliases": [
+    "Mother-in-law's tongue",
+    "Sansevieria",
+    "Dracaena trifasciata",
+    "Viper's bowstring hemp",
+    "Snake's tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ponytail palm",
+   "aliases": [
+    "Elephant's foot",
+    "Beaucarnea",
+    "Bottle palm plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zanzibar gem",
+   "aliases": [
+    "ZZ plant",
+    "Zamioculcas",
+    "Zee zee plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kalanchoe",
+   "aliases": [
+    "Flaming Katy",
+    "Flaming Katie",
+    "Kalanchoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother of thousands",
+   "aliases": [
+    "Mother of millions",
+    "Devil's backbone",
+    "Alligator plant",
+    "Bryophyllum",
+    "Mexican hat plant",
+    "Chandelier plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Panda plant",
+   "aliases": [
+    "Kalanchoe tomentosa",
+    "Chocolate soldier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddle plant",
+   "aliases": [
+    "Flapjacks",
+    "Flapjack plant",
+    "Desert cabbage",
+    "Kalanchoe thyrsiflora",
+    "Kalanchoe luciae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aeonium",
+   "aliases": [
+    "Tree houseleek",
+    "Black rose",
+    "Aeonium arboreum",
+    "Pinwheel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pigface",
+   "aliases": [
+    "Ice plant",
+    "Carpobrotus",
+    "Sour fig",
+    "Highway ice plant",
+    "Karkalla",
+    "Noon flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Portulaca",
+   "aliases": [
+    "Purslane",
+    "Moss rose",
+    "Pigweed",
+    "Pursley",
+    "Portulaca grandiflora",
+    "Portulaca oleracea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elephant bush",
+   "aliases": [
+    "Portulacaria",
+    "Spekboom",
+    "Dwarf jade",
+    "Elephant food",
+    "Porkbush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crown of thorns",
+   "aliases": [
+    "Euphorbia milii",
+    "Christ plant",
+    "Christ thorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pencil cactus",
+   "aliases": [
+    "Firestick",
+    "Sticks on fire",
+    "Euphorbia tirucalli",
+    "Milk bush",
+    "Pencil tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euphorbia",
+   "aliases": [
+    "Spurge",
+    "Spurges",
+    "African milk tree",
+    "Euphorbia trigona",
+    "Cathedral cactus",
+    "Candelabra spurge",
+    "Euphorbia obesa",
+    "Baseball plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desert rose",
+   "aliases": [
+    "Adenium",
+    "Adenium obesum",
+    "Impala lily",
+    "Sabi star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baobab",
+   "aliases": [
+    "Boab",
+    "Adansonia",
+    "Bottle tree",
+    "Baobab tree",
+    "Boab tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joshua tree",
+   "aliases": [
+    "Yucca brevifolia",
+    "Yucca",
+    "Yuccas",
+    "Spanish dagger",
+    "Adam's needle",
+    "Soapweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost plant",
+   "aliases": [
+    "Graptopetalum",
+    "Mother-of-pearl plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graptoveria",
+   "aliases": [
+    "Fred Ives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dudleya",
+   "aliases": [
+    "Liveforever dudleya",
+    "Chalk dudleya",
+    "Giant chalk dudleya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String of hearts",
+   "aliases": [
+    "Rosary vine",
+    "Chain of hearts",
+    "Ceropegia woodii",
+    "Hearts on a string",
+    "Sweetheart vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String of bananas",
+   "aliases": [
+    "Banana vine",
+    "Senecio radicans",
+    "Fishhooks senecio",
+    "String of dolphins",
+    "Dolphin necklace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue chalksticks",
+   "aliases": [
+    "Chalk sticks",
+    "Senecio serpens",
+    "Curio repens",
+    "Senecio mandraliscae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoya",
+   "aliases": [
+    "Wax plant",
+    "Wax flower",
+    "Porcelain flower",
+    "Hoyas",
+    "Hindu rope plant",
+    "Krinkle Kurl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gasteria",
+   "aliases": [
+    "Ox tongue",
+    "Cow tongue",
+    "Lawyer's tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger jaws",
+   "aliases": [
+    "Faucaria",
+    "Shark's jaws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy castle cactus",
+   "aliases": [
+    "Acanthocereus tetragonus",
+    "Fairy castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Totem pole cactus",
+   "aliases": [
+    "Pachycereus schottii monstrose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mexican fence post",
+   "aliases": [
+    "Pachycereus marginatus",
+    "Fence post cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cardón",
+   "aliases": [
+    "Mexican giant cardon",
+    "Elephant cactus",
+    "Pachycereus pringlei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turk's cap cactus",
+   "aliases": [
+    "Melocactus",
+    "Melon cactus",
+    "Pope's head",
+    "Turks head cactus",
+    "Turks cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rebutia",
+   "aliases": [
+    "Crown cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobivia",
+   "aliases": [
+    "Cob cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Notocactus",
+   "aliases": [
+    "Parodia",
+    "Ball cactus",
+    "Lemon ball cactus",
+    "Silver ball cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ferocactus wislizeni",
+   "aliases": [
+    "Fishhook barrel",
+    "Arizona barrel",
+    "Candy barrel cactus",
+    "Compass barrel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pereskia",
+   "aliases": [
+    "Leaf cactus",
+    "Barbados gooseberry",
+    "Rose cactus",
+    "Pereskia aculeata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silver torch",
+   "aliases": [
+    "Cleistocactus strausii",
+    "Woolly torch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peanut cactus",
+   "aliases": [
+    "Echinopsis chamaecereus",
+    "Chamaecereus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argentine giant",
+   "aliases": [
+    "Echinopsis candicans",
+    "Easter lily cactus",
+    "Echinopsis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strawberry hedgehog",
+   "aliases": [
+    "Echinocereus engelmannii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feather cactus",
+   "aliases": [
+    "Mammillaria plumosa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old lady cactus",
+   "aliases": [
+    "Old lady pincushion",
+    "Mammillaria hahniana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thimble cactus",
+   "aliases": [
+    "Mammillaria gracilis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bunny ears",
+   "aliases": [
+    "Bunny ears cactus",
+    "Bunny ear cactus",
+    "Bunny ears opuntia",
+    "Opuntia microdasys",
+    "Angel's wings cactus",
+    "Polka dot cactus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beavertail cactus",
+   "aliases": [
+    "Beaver tail",
+    "Opuntia basilaris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree cholla",
+   "aliases": [
+    "Walking stick cholla",
+    "Cane cholla cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Senita cactus",
+   "aliases": [
+    "Lophocereus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cereus",
+   "aliases": [
+    "Peruvian apple cactus",
+    "Cereus repandus",
+    "Cereus peruvianus",
+    "Hedge cactus",
+    "Column cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen of the Andes",
+   "aliases": [
+    "Puya raimondii"
+   ],
+   "tier": 3,
+   "lore": "A giant bromeliad rather than a true succulent, but it lives the hard life. The deep allows it."
+  },
+  {
+   "answer": "Ariocarpus",
+   "aliases": [
+    "Living rock cactus",
+    "Living rock",
+    "Star rock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aztekium",
+   "aliases": [
+    "Aztec cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turbinicarpus",
+   "tier": 3
+  },
+  {
+   "answer": "Copiapoa",
+   "tier": 3
+  },
+  {
+   "answer": "Eriosyce",
+   "aliases": [
+    "Neoporteria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Discocactus",
+   "tier": 3
+  },
+  {
+   "answer": "Uebelmannia",
+   "tier": 3
+  },
+  {
+   "answer": "Stapelia",
+   "aliases": [
+    "Starfish flower",
+    "Carrion flower",
+    "Starfish cactus",
+    "Zulu giant",
+    "Stapelia gigantea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huernia",
+   "aliases": [
+    "Lifesaver plant",
+    "Life saver cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orbea",
+   "aliases": [
+    "Orbea variegata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoodia",
+   "aliases": [
+    "Hoodia gordonii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caralluma",
+   "tier": 3
+  },
+  {
+   "answer": "Conophytum",
+   "aliases": [
+    "Button plant",
+    "Cone plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fenestraria",
+   "aliases": [
+    "Baby toes",
+    "Baby's toes",
+    "Window plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pleiospilos",
+   "aliases": [
+    "Split rock",
+    "Living granite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titanopsis",
+   "aliases": [
+    "Jewel plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delosperma",
+   "aliases": [
+    "Hardy ice plant",
+    "Trailing ice plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lampranthus",
+   "aliases": [
+    "Pigface Lampranthus",
+    "Rosea ice plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mesembryanthemum",
+   "aliases": [
+    "Livingstone daisy",
+    "Dorotheanthus",
+    "Common ice plant",
+    "Crystalline ice plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aloe polyphylla",
+   "aliases": [
+    "Spiral aloe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aloe ferox",
+   "aliases": [
+    "Bitter aloe",
+    "Cape aloe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aloidendron",
+   "aliases": [
+    "Quiver tree",
+    "Kokerboom",
+    "Aloe dichotoma",
+    "Aloidendron dichotomum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree aloe",
+   "aliases": [
+    "Aloe barberae",
+    "Aloidendron barberae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aloe aristata",
+   "aliases": [
+    "Lace aloe",
+    "Torch plant",
+    "Aristaloe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aloe juvenna",
+   "aliases": [
+    "Tiger tooth aloe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Partridge breast aloe",
+   "aliases": [
+    "Gonialoe",
+    "Tiger aloe",
+    "Aloe variegata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fox tail agave",
+   "aliases": [
+    "Agave attenuata",
+    "Lion's tail",
+    "Swan's neck agave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Victoria agave",
+   "aliases": [
+    "Agave victoriae-reginae",
+    "Royal agave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parry's agave",
+   "aliases": [
+    "Agave parryi",
+    "Artichoke agave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thread agave",
+   "aliases": [
+    "Agave filifera",
+    "Agave schidigera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sisal",
+   "tier": 3,
+   "aliases": [
+    "Agave sisalana"
+   ]
+  },
+  {
+   "answer": "Henequen",
+   "tier": 3,
+   "aliases": [
+    "Agave fourcroydes"
+   ]
+  },
+  {
+   "answer": "Furcraea",
+   "aliases": [
+    "Mauritius hemp",
+    "Giant false agave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manfreda",
+   "tier": 3,
+   "aliases": [
+    "False aloe"
+   ]
+  },
+  {
+   "answer": "Mangave",
+   "tier": 3
+  },
+  {
+   "answer": "Crassula perforata",
+   "aliases": [
+    "String of buttons",
+    "Necklace vine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crassula arborescens",
+   "aliases": [
+    "Silver jade",
+    "Silver dollar jade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crassula capitella",
+   "aliases": [
+    "Campfire crassula",
+    "Red pagoda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crassula muscosa",
+   "aliases": [
+    "Watch chain",
+    "Zipper plant",
+    "Lizard tail",
+    "Princess pine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gollum jade",
+   "aliases": [
+    "Hobbit jade",
+    "Shrek's ears",
+    "ET's fingers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cotyledon",
+   "aliases": [
+    "Pig's ear",
+    "Bear's paw",
+    "Cotyledon orbiculata",
+    "Cotyledon tomentosa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tylecodon",
+   "aliases": [
+    "Butter tree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adromischus",
+   "aliases": [
+    "Plover eggs",
+    "Calico hearts",
+    "Crinkle-leaf plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pachyphytum",
+   "aliases": [
+    "Moonstones",
+    "Sugared almond plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sinocrassula",
+   "aliases": [
+    "Chinese jade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orostachys",
+   "aliases": [
+    "Chinese dunce cap",
+    "Dunce cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhodiola",
+   "aliases": [
+    "Roseroot",
+    "Golden root"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Senecio",
+   "aliases": [
+    "Curio",
+    "Candle plant",
+    "Senecio articulatus",
+    "Hot dog cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Othonna",
+   "aliases": [
+    "Little pickles",
+    "Ruby necklace",
+    "String of rubies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kleinia",
+   "aliases": [
+    "Coral senecio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jatropha",
+   "aliases": [
+    "Buddha belly plant",
+    "Bottleplant shrub",
+    "Jatropha podagrica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pachypodium",
+   "aliases": [
+    "Madagascar palm",
+    "Pachypodium lamerei",
+    "Elephant's trunk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dioscorea elephantipes",
+   "aliases": [
+    "Tortoise plant",
+    "Elephant's foot plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Welwitschia",
+   "aliases": [
+    "Welwitschia mirabilis",
+    "Tree tumbo",
+    "Two-leaved plant"
+   ],
+   "tier": 3,
+   "lore": "Not quite a succulent, but tough as one. The deep allows it."
+  },
+  {
+   "answer": "Boojum tree",
+   "aliases": [
+    "Boojum",
+    "Fouquieria columnaris",
+    "Cirio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocotillo",
+   "aliases": [
+    "Fouquieria splendens",
+    "Coachwhip",
+    "Jacob's staff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephant tree",
+   "aliases": [
+    "Bursera microphylla",
+    "Pachycormus",
+    "Copalquin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bishop's cap",
+   "aliases": [
+    "Bishop's cap cactus",
+    "Astrophytum myriostigma",
+    "Bishop's hat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pilosocereus",
+   "aliases": [
+    "Blue torch",
+    "Brazilian blue cactus",
+    "Blue columnar cactus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peniocereus",
+   "aliases": [
+    "Peniocereus greggii",
+    "Arizona queen of the night"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Echinocereus reichenbachii",
+   "aliases": [
+    "Lace hedgehog cactus",
+    "Lace cactus"
+   ],
+   "tier": 6,
+   "lore": "A small hedgehog cactus of Texas and Mexico whose tight comb-like spines lie flat, so it looks wrapped in lace."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Cactuses",
+    "Succulent",
+    "Succulents",
+    "Desert plant",
+    "Spines",
+    "Spine",
+    "Thorn",
+    "Prickle"
+   ],
+   "reason": "Which one? The deep wants a kind."
+  },
+  {
+   "answer": "Spinifex",
+   "aliases": [
+    "Tumbleweed",
+    "Mulga",
+    "Sagebrush",
+    "Creosote bush",
+    "Cactus wren",
+    "Roadrunner"
+   ],
+   "reason": "It lives in the desert, but it is not a succulent. Which one?"
+  }
+ ],
+ "section": "Plants"
+}

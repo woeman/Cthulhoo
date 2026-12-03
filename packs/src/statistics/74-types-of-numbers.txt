@@ -1,0 +1,52 @@
+id: statistics-types-of-numbers
+text: Name a type or kind of number.
+flavor: Sounding the trench, the line returns a number that is neither odd nor even. The sailors stop counting.
+rules: Any kind or class of number used in maths.
+section: Starters
+---
+1 Even | Even numbers
+1 Odd | Odd numbers
+1 Whole numbers | Whole number | Counting numbers
+1 Negative | Negative numbers | Minus numbers
+1 Prime | Prime numbers | Primes
+1 Fractions | Fraction
+1 Decimals | Decimal
+2 Positive | Positive numbers
+2 Integers | Integer
+2 Natural numbers
+2 Square numbers | Squares | Cube numbers | Cubes
+2 Percentages | Percentage
+2 Composite numbers | Composite
+2 Rational numbers | Rational
+2 Irrational numbers | Irrational
+2 Real numbers
+2 Imaginary numbers | Imaginary
+2 Complex numbers
+2 Roman numerals
+2 Ordinal numbers | Ordinals | Cardinal numbers | Cardinals
+2 Mixed numbers | Improper fractions
+2 Binary
+2 Zero
+2 Big numbers | Large numbers | Small numbers
+2 Infinity | Infinite
+3 Perfect numbers
+3 Triangular numbers
+3 Transcendental numbers | Transcendental
+3 Algebraic numbers
+3 Surds
+3 Fibonacci numbers | Fibonacci
+3 Recurring decimals | Repeating decimals | Terminating decimals
+3 Significant figures | Sig figs
+3 Standard form | Scientific notation | Index form
+3 Hexadecimal | Octal
+3 Coprime | Relatively prime
+3 Friendly numbers | Amicable numbers
+4 Quaternions
+4 Surreal numbers
+4 P-adic numbers
+4 Hyperreal numbers | Infinitesimals
+4 Gaussian integers
+4 Transfinite numbers | Cardinal infinity
+6 Sociable numbers :: Like amicable pairs but in longer loops: each number's factors add up to the next, until the chain returns to where it started.
+x Phone number | PIN :: Numbers you use, not a type of number.
+- Letters | Words

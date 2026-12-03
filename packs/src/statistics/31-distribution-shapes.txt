@@ -1,0 +1,40 @@
+id: statistics-distribution-shapes
+text: Name a shape, type or feature of a distribution of data.
+flavor: Plot the depths of everyone lost. The graph has a long tail, and something lives at the end of it.
+rules: Any shape a set of data can take on a graph, or any named probability distribution.
+section: Probability
+---
+1 Normal distribution | Normal | Bell curve | Bell shaped | Bell-shaped | Gaussian | Bell
+1 Skewed | Skew | Skewness | Lopsided
+1 Symmetrical | Symmetric | Symmetry
+1 Uniform | Flat | Even | Rectangular
+2 Positively skewed | Right skewed | Skewed right | Positive skew | Right skew
+2 Negatively skewed | Left skewed | Skewed left | Negative skew | Left skew
+2 Bimodal | Two peaks | Two humps | Camel shaped
+2 Multimodal | Many peaks
+2 Unimodal | One peak
+2 Long tail | Tails | Fat tail | Heavy tail | Tail
+2 Outlier | Outliers | Gaps | Gap | Clusters | Cluster
+2 J-shaped | J shaped | Exponential | Exponential distribution
+2 Binomial | Binomial distribution
+2 Poisson | Poisson distribution
+2 Peak | Mode | Spike
+3 Standard normal | Z distribution
+3 Student's t | T distribution | T-distribution | Student t
+3 Chi-squared | Chi-square | Chi squared distribution
+3 Log-normal | Lognormal
+3 Geometric distribution | Geometric
+3 Bernoulli distribution | Bernoulli
+3 Power law | Pareto distribution | Pareto | 80/20 rule | Zipf's law | Zipf
+3 Kurtosis | Peaked | Leptokurtic | Platykurtic
+3 U-shaped | U shaped | Bathtub curve | Bathtub
+4 Weibull | Weibull distribution
+4 Gamma distribution | Beta distribution
+4 Cauchy distribution | Cauchy | Lorentzian
+4 Hypergeometric | Negative binomial
+4 Triangular distribution | Triangular
+4 F distribution | F-distribution
+4 Benford's law | Benford
+6 Mesokurtic :: The word for a distribution with exactly the tail weight of a normal curve: neither too peaked nor too flat.
+x Pie | Bar chart :: That's a type of graph, not the shape the data takes.
+- Square | Circle

@@ -1,0 +1,47 @@
+id: statistics-measured-in-litres
+text: Name something usually measured in litres or millilitres.
+flavor: The ship's tank holds 400 litres of fresh water. Each morning it holds 401.
+rules: Anything commonly measured, sold or labelled in litres or millilitres.
+section: Data
+---
+1 Milk | Bottle of milk | Carton of milk
+1 Water | Bottled water | Drinking water
+1 Petrol | Fuel | Diesel | Gas
+1 Soft drink | Coke | Cola | Lemonade | Fizzy drink
+1 Juice | Orange juice | Apple juice
+1 Rain | Rainwater | Water tank | Tank
+2 Paint | Tin of paint
+2 Shampoo | Conditioner | Body wash | Soap | Hand soap
+2 Medicine | Cough syrup | Cough medicine | Dose
+2 Wine | Beer | Alcohol | Spirits
+2 Oil | Cooking oil | Olive oil | Motor oil | Engine oil
+2 Blood | Blood donation
+2 Fish tank | Aquarium | Swimming pool | Pool | Bath | Bathtub
+2 Engine size | Engine capacity | Litre engine
+2 Backpack | School bag | Bag capacity
+2 Fridge | Fridge capacity | Esky | Cooler
+2 Saucepan | Pot | Jug | Kettle | Bucket | Watering can
+2 Cream | Yoghurt | Stock | Soup
+2 Lung capacity | Breath | Air in the lungs
+2 Shower | Water use | Flush | Toilet flush
+2 Ice cream | Tub of ice cream
+2 Washing liquid | Laundry detergent | Dishwashing liquid | Bleach | Detergent
+2 Sauce | Tomato sauce | Soy sauce | Vinegar
+2 Perfume | Sunscreen | Moisturiser
+2 Vase | Bottle | Drink bottle | Water bottle | Cup
+3 Dam | Dams | Reservoir | Gigalitres | Megalitres
+3 Saline | IV drip | Drip
+3 Coolant | Brake fluid | Antifreeze
+3 Sweat | Tears | Saliva | Urine
+3 Cubic metre | Kilolitre
+3 Fertiliser | Pesticide | Herbicide
+3 Ocean | Sea | River flow
+3 Breast milk | Formula | Baby formula
+3 Shot | Standard drink | Nip
+4 Sydney Harbour | Sydharb :: Australians measure big volumes in "Sydharbs": one Sydney Harbour holds about 500 gigalitres.
+4 Wheelie bin | Bin size | Hard rubbish
+4 Hot water system | Water heater
+4 Car boot | Boot space | Cargo space
+6 Firkin :: An old cask size for beer or butter, about 41 litres; it comes from the Dutch for a "little fourth" of a barrel.
+x Flour | Sugar | Rice :: Usually weighed in grams or kilograms.
+- Metres | Kilograms

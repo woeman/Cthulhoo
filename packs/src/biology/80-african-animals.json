@@ -1,0 +1,783 @@
+{
+ "id": "biology-african-animals",
+ "text": "Name an animal that lives in Africa.",
+ "category": "nature",
+ "flavor": "Dust on the savanna, a waterhole at dusk, every eye on the long grass. Something is always watching.",
+ "rules": "Any animal native to Africa and living there in the wild, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions",
+    "Lioness"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "African elephant",
+    "Elephants",
+    "African bush elephant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes",
+    "Girafe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Zebras"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hippo",
+   "aliases": [
+    "Hippopotamus",
+    "Hippos",
+    "Hippopotamuses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rhinoceros",
+    "Rhinos",
+    "White rhino",
+    "Black rhino"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheetah",
+   "aliases": [
+    "Cheetahs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Gorillas",
+    "Mountain gorilla",
+    "Silverback"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Leopards"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Nile crocodile",
+    "Crocodiles",
+    "Croc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hyena",
+   "aliases": [
+    "Hyenas",
+    "Spotted hyena",
+    "Hyaena",
+    "Striped hyena",
+    "Brown hyena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimp",
+    "Chimps",
+    "Chimpanzees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meerkat",
+   "aliases": [
+    "Meerkats",
+    "Suricate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wildebeest",
+   "aliases": [
+    "Gnu",
+    "Wildebeests"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baboon",
+   "aliases": [
+    "Baboons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ostrich",
+   "aliases": [
+    "Ostriches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flamingo",
+   "aliases": [
+    "Flamingos",
+    "Flamingoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warthog",
+   "aliases": [
+    "Warthogs",
+    "Pumbaa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gazelle",
+   "aliases": [
+    "Thomson's gazelle",
+    "Gazelles",
+    "Tommy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antelope",
+   "aliases": [
+    "Antelopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Impala",
+   "tier": 2
+  },
+  {
+   "answer": "Buffalo",
+   "aliases": [
+    "African buffalo",
+    "Cape buffalo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Lemurs",
+    "Ring-tailed lemur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camel",
+   "aliases": [
+    "Dromedary",
+    "Camels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "African wild dog",
+   "aliases": [
+    "Wild dog",
+    "Painted dog",
+    "Hunting dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackal",
+   "aliases": [
+    "Jackals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandrill",
+   "tier": 2
+  },
+  {
+   "answer": "Okapi",
+   "tier": 2
+  },
+  {
+   "answer": "Vulture",
+   "aliases": [
+    "Vultures"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kudu",
+   "aliases": [
+    "Greater kudu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Springbok",
+   "tier": 2
+  },
+  {
+   "answer": "Bonobo",
+   "aliases": [
+    "Bonobos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aardvark",
+   "tier": 2
+  },
+  {
+   "answer": "Mongoose",
+   "aliases": [
+    "Mongooses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey badger",
+   "aliases": [
+    "Ratel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fennec fox",
+   "aliases": [
+    "Fennec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Chameleons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black mamba",
+   "aliases": [
+    "Mamba",
+    "Green mamba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Python",
+   "aliases": [
+    "African rock python",
+    "Rock python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cobra",
+   "aliases": [
+    "Egyptian cobra",
+    "Spitting cobra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pangolin",
+   "tier": 2
+  },
+  {
+   "answer": "Eland",
+   "tier": 3
+  },
+  {
+   "answer": "Oryx",
+   "aliases": [
+    "Gemsbok"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sable antelope",
+   "tier": 3
+  },
+  {
+   "answer": "Bongo",
+   "tier": 3
+  },
+  {
+   "answer": "Nyala",
+   "tier": 3
+  },
+  {
+   "answer": "Waterbuck",
+   "tier": 3
+  },
+  {
+   "answer": "Hartebeest",
+   "tier": 3
+  },
+  {
+   "answer": "Topi",
+   "tier": 3
+  },
+  {
+   "answer": "Dik-dik",
+   "tier": 3
+  },
+  {
+   "answer": "Klipspringer",
+   "tier": 3
+  },
+  {
+   "answer": "Duiker",
+   "tier": 3
+  },
+  {
+   "answer": "Steenbok",
+   "tier": 3
+  },
+  {
+   "answer": "Gerenuk",
+   "tier": 3
+  },
+  {
+   "answer": "Addax",
+   "tier": 3
+  },
+  {
+   "answer": "Serval",
+   "tier": 3
+  },
+  {
+   "answer": "Caracal",
+   "tier": 3
+  },
+  {
+   "answer": "Bat-eared fox",
+   "tier": 3
+  },
+  {
+   "answer": "Aardwolf",
+   "tier": 3
+  },
+  {
+   "answer": "Civet",
+   "aliases": [
+    "African civet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genet",
+   "tier": 3
+  },
+  {
+   "answer": "Bushbaby",
+   "aliases": [
+    "Galago"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colobus",
+   "aliases": [
+    "Colobus monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vervet monkey",
+   "aliases": [
+    "Vervet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gelada",
+   "tier": 3
+  },
+  {
+   "answer": "Rock hyrax",
+   "aliases": [
+    "Hyrax",
+    "Dassie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porcupine",
+   "aliases": [
+    "Crested porcupine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Springhare",
+   "tier": 3
+  },
+  {
+   "answer": "Naked mole-rat",
+   "tier": 3
+  },
+  {
+   "answer": "Fossa",
+   "tier": 3
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 3
+  },
+  {
+   "answer": "Tenrec",
+   "tier": 3
+  },
+  {
+   "answer": "Shoebill",
+   "aliases": [
+    "Shoebill stork"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Secretary bird",
+   "tier": 3
+  },
+  {
+   "answer": "Marabou stork",
+   "aliases": [
+    "Marabou"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornbill",
+   "aliases": [
+    "Ground hornbill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guineafowl",
+   "aliases": [
+    "Helmeted guineafowl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey crowned crane",
+   "aliases": [
+    "Crowned crane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lilac-breasted roller",
+   "tier": 3
+  },
+  {
+   "answer": "Weaver bird",
+   "aliases": [
+    "Weaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxpecker",
+   "tier": 3
+  },
+  {
+   "answer": "Fish eagle",
+   "aliases": [
+    "African fish eagle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kori bustard",
+   "tier": 3
+  },
+  {
+   "answer": "Hamerkop",
+   "tier": 3
+  },
+  {
+   "answer": "African grey parrot",
+   "aliases": [
+    "African grey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lovebird",
+   "aliases": [
+    "Lovebirds"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "African penguin",
+   "aliases": [
+    "Jackass penguin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Puff adder",
+   "tier": 4
+  },
+  {
+   "answer": "Gaboon viper",
+   "tier": 4
+  },
+  {
+   "answer": "Boomslang",
+   "tier": 4
+  },
+  {
+   "answer": "Nile monitor",
+   "aliases": [
+    "Monitor lizard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leopard tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Goliath frog",
+   "tier": 4
+  },
+  {
+   "answer": "African bullfrog",
+   "tier": 4
+  },
+  {
+   "answer": "Goliath beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Dung beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Tsetse fly",
+   "tier": 4
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "Termites"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Locust",
+   "aliases": [
+    "Desert locust"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scorpion",
+   "tier": 4
+  },
+  {
+   "answer": "Lungfish",
+   "aliases": [
+    "African lungfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tigerfish",
+   "tier": 4
+  },
+  {
+   "answer": "Nile perch",
+   "tier": 4
+  },
+  {
+   "answer": "Cichlid",
+   "tier": 4
+  },
+  {
+   "answer": "Ethiopian wolf",
+   "tier": 4
+  },
+  {
+   "answer": "Barbary macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy hippo",
+   "aliases": [
+    "Pygmy hippopotamus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grevy's zebra",
+   "tier": 4
+  },
+  {
+   "answer": "Forest elephant",
+   "tier": 4
+  },
+  {
+   "answer": "Drill",
+   "tier": 4
+  },
+  {
+   "answer": "Patas monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Golden mole",
+   "tier": 4
+  },
+  {
+   "answer": "Elephant shrew",
+   "aliases": [
+    "Sengi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bontebok",
+   "tier": 4
+  },
+  {
+   "answer": "Blesbok",
+   "tier": 4
+  },
+  {
+   "answer": "Lechwe",
+   "tier": 4
+  },
+  {
+   "answer": "Sitatunga",
+   "tier": 4
+  },
+  {
+   "answer": "Roan antelope",
+   "tier": 4
+  },
+  {
+   "answer": "Suni",
+   "tier": 4
+  },
+  {
+   "answer": "Oribi",
+   "tier": 4
+  },
+  {
+   "answer": "Reedbuck",
+   "tier": 4
+  },
+  {
+   "answer": "Black-footed cat",
+   "tier": 4
+  },
+  {
+   "answer": "Rüppell's vulture",
+   "tier": 4
+  },
+  {
+   "answer": "Bearded vulture",
+   "aliases": [
+    "Lammergeier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Picathartes",
+   "aliases": [
+    "Rockfowl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Turaco",
+   "tier": 4
+  },
+  {
+   "answer": "Sunbird",
+   "tier": 4
+  },
+  {
+   "answer": "Mousebird",
+   "tier": 4
+  },
+  {
+   "answer": "Bateleur",
+   "tier": 4
+  },
+  {
+   "answer": "Saddle-billed stork",
+   "tier": 4
+  },
+  {
+   "answer": "Rock agama",
+   "aliases": [
+    "Agama"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Armadillo lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Hirola",
+   "tier": 6,
+   "lore": "A rare antelope of the Kenya-Somalia border with white spectacles round its eyes. Only a few hundred are left in the wild."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Safari animal",
+    "Big five",
+    "Wildlife"
+   ],
+   "reason": "Which African animal? The deep wants a name."
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Panda",
+    "Kangaroo",
+    "Koala",
+    "Polar bear",
+    "Orangutan",
+    "Jaguar"
+   ],
+   "reason": "That one does not live wild in Africa. Which African animal?"
+  }
+ ],
+ "section": "Animals"
+}

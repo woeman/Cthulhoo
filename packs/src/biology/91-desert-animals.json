@@ -1,0 +1,1100 @@
+{
+ "id": "biology-desert-animals",
+ "text": "Name an animal that lives in the desert.",
+ "category": "nature",
+ "flavor": "Sand to the skyline and not a drop to drink. Still, things live out there, as things live down here.",
+ "rules": "Any animal that makes its home in deserts or dry desert country, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Camel",
+   "aliases": [
+    "Camels",
+    "Dromedary",
+    "Bactrian camel",
+    "Arabian camel",
+    "Dromedaries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Rattlesnake",
+    "Rattler",
+    "Sidewinder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Red kangaroo",
+    "Kangaroos",
+    "Roo",
+    "Roos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dingo",
+   "aliases": [
+    "Dingoes",
+    "Dingos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thorny devil",
+   "aliases": [
+    "Thorny dragon",
+    "Mountain devil",
+    "Moloch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fennec fox",
+   "aliases": [
+    "Fennec",
+    "Desert fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coyote",
+   "aliases": [
+    "Coyotes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roadrunner",
+   "aliases": [
+    "Greater roadrunner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meerkat",
+   "aliases": [
+    "Meerkats",
+    "Suricate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gila monster",
+   "aliases": [
+    "Gila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Desert tortoise",
+    "Tortoises"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackrabbit",
+   "aliases": [
+    "Hare",
+    "Desert hare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "Bunny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Bilbies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vulture",
+   "aliases": [
+    "Vultures",
+    "Buzzard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ostrich",
+   "aliases": [
+    "Ostriches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oryx",
+   "aliases": [
+    "Gemsbok",
+    "Arabian oryx",
+    "Scimitar oryx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Addax",
+   "tier": 2
+  },
+  {
+   "answer": "Gazelle",
+   "aliases": [
+    "Gazelles",
+    "Dorcas gazelle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jerboa",
+   "aliases": [
+    "Jerboas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gerbil",
+   "aliases": [
+    "Gerbils"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo rat",
+   "aliases": [
+    "Kangaroo rats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarantula",
+   "aliases": [
+    "Tarantulas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Darkling beetle",
+    "Dung beetle",
+    "Fog-basking beetle",
+    "Namib beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Locust",
+   "aliases": [
+    "Locusts",
+    "Grasshopper",
+    "Grasshoppers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Honeypot ant",
+    "Honey ant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "Termites",
+    "White ant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flies",
+    "Bush fly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frilled lizard",
+   "aliases": [
+    "Frill-necked lizard",
+    "Frilled-neck lizard",
+    "Frill neck lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bearded dragon",
+   "aliases": [
+    "Beardie",
+    "Bearded dragons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goanna",
+   "aliases": [
+    "Perentie",
+    "Sand goanna",
+    "Monitor lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shingleback",
+   "aliases": [
+    "Sleepy lizard",
+    "Stumpy-tail",
+    "Bobtail",
+    "Stumpy tail lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skink",
+   "aliases": [
+    "Skinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Knob-tailed gecko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inland taipan",
+   "aliases": [
+    "Taipan",
+    "Fierce snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Death adder",
+   "aliases": [
+    "Desert death adder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King brown",
+   "aliases": [
+    "Mulga snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horned viper",
+   "aliases": [
+    "Sand viper",
+    "Saharan horned viper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horned lizard",
+   "aliases": [
+    "Horny toad",
+    "Horned toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chuckwalla",
+   "tier": 2
+  },
+  {
+   "answer": "Sand cat",
+   "tier": 3
+  },
+  {
+   "answer": "Caracal",
+   "tier": 3
+  },
+  {
+   "answer": "Hyena",
+   "aliases": [
+    "Hyenas",
+    "Striped hyena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jackal",
+   "aliases": [
+    "Jackals",
+    "Golden jackal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Arabian wolf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain lion",
+   "aliases": [
+    "Puma",
+    "Cougar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobcat",
+   "tier": 3
+  },
+  {
+   "answer": "Kit fox",
+   "aliases": [
+    "Swift fox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Pallid bat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Elf owl",
+    "Burrowing owl",
+    "Owls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hawk",
+   "aliases": [
+    "Harris's hawk",
+    "Harris hawk",
+    "Red-tailed hawk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eagle",
+   "aliases": [
+    "Wedge-tailed eagle",
+    "Wedgie",
+    "Golden eagle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Budgie",
+   "aliases": [
+    "Budgerigar",
+    "Budgies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galah",
+   "aliases": [
+    "Galahs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Major Mitchell's cockatoo",
+    "Pink cockatoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebra finch",
+   "aliases": [
+    "Finch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandgrouse",
+   "tier": 3
+  },
+  {
+   "answer": "Javelina",
+   "aliases": [
+    "Peccary",
+    "Collared peccary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bighorn sheep",
+   "aliases": [
+    "Desert bighorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild horse",
+   "aliases": [
+    "Brumby",
+    "Brumbies",
+    "Feral horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donkey",
+   "aliases": [
+    "Wild donkey",
+    "Wild ass",
+    "Burro",
+    "Somali wild ass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goat",
+   "aliases": [
+    "Feral goat",
+    "Ibex",
+    "Nubian ibex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antelope",
+   "aliases": [
+    "Antelopes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Springbok",
+   "tier": 3
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Desert elephant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Desert lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheetah",
+   "tier": 3
+  },
+  {
+   "answer": "Giraffe",
+   "tier": 3
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Black rhino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gopher",
+   "aliases": [
+    "Pocket gopher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ground squirrel",
+   "aliases": [
+    "Squirrel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pack rat",
+   "aliases": [
+    "Woodrat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Hopping mouse",
+    "Spinifex hopping mouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wombat",
+   "aliases": [
+    "Southern hairy-nosed wombat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wallaby",
+   "aliases": [
+    "Rock-wallaby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euro",
+   "aliases": [
+    "Wallaroo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Water-holding frog",
+    "Desert frog",
+    "Spadefoot toad",
+    "Toad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fairy shrimp",
+   "aliases": [
+    "Shield shrimp",
+    "Triops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mule deer",
+   "tier": 3
+  },
+  {
+   "answer": "Pronghorn",
+   "tier": 3
+  },
+  {
+   "answer": "Dune lark",
+   "tier": 4
+  },
+  {
+   "answer": "Mojave rattlesnake",
+   "tier": 4
+  },
+  {
+   "answer": "Western diamondback",
+   "aliases": [
+    "Western diamondback rattlesnake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Fringe-toed lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Collared lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Spiny-tailed lizard",
+   "aliases": [
+    "Dabb lizard",
+    "Uromastyx"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sandfish",
+   "aliases": [
+    "Sand fish skink"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert monitor",
+   "tier": 4
+  },
+  {
+   "answer": "Namaqua chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Web-footed gecko",
+   "aliases": [
+    "Namib sand gecko"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mulgara",
+   "tier": 4
+  },
+  {
+   "answer": "Kowari",
+   "tier": 4
+  },
+  {
+   "answer": "Dunnart",
+   "aliases": [
+    "Fat-tailed dunnart"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Planigale",
+   "aliases": [
+    "Ningaui"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plains rat",
+   "tier": 4
+  },
+  {
+   "answer": "Greater stick-nest rat",
+   "aliases": [
+    "Stick-nest rat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Burrowing bettong",
+   "aliases": [
+    "Boodie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rufous hare-wallaby",
+   "aliases": [
+    "Mala"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spinifex pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Night parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Princess parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Mulga parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Crimson chat",
+   "aliases": [
+    "Orange chat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gibberbird",
+   "aliases": [
+    "Gibber chat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Inland dotterel",
+   "tier": 4
+  },
+  {
+   "answer": "Bustard",
+   "aliases": [
+    "Australian bustard",
+    "Plains turkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pied butcherbird",
+   "aliases": [
+    "Butcherbird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crested pigeon",
+   "aliases": [
+    "Topknot pigeon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert sparrow",
+   "tier": 4
+  },
+  {
+   "answer": "Cactus wren",
+   "tier": 4
+  },
+  {
+   "answer": "Gambel's quail",
+   "tier": 4
+  },
+  {
+   "answer": "Gila woodpecker",
+   "tier": 4
+  },
+  {
+   "answer": "Lesser nighthawk",
+   "tier": 4
+  },
+  {
+   "answer": "Phainopepla",
+   "tier": 4
+  },
+  {
+   "answer": "Lappet-faced vulture",
+   "tier": 4
+  },
+  {
+   "answer": "Lanner falcon",
+   "tier": 4
+  },
+  {
+   "answer": "Desert hedgehog",
+   "aliases": [
+    "Hedgehog",
+    "Long-eared hedgehog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sand rat",
+   "aliases": [
+    "Fat sand rat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spiny mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Gundi",
+   "tier": 4
+  },
+  {
+   "answer": "Fat-tailed gerbil",
+   "tier": 4
+  },
+  {
+   "answer": "Desert pupfish",
+   "aliases": [
+    "Pupfish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert hairy scorpion",
+   "tier": 4
+  },
+  {
+   "answer": "Deathstalker",
+   "tier": 4
+  },
+  {
+   "answer": "Camel spider",
+   "aliases": [
+    "Sun spider",
+    "Solifugid",
+    "Wind scorpion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tarantula hawk",
+   "tier": 4
+  },
+  {
+   "answer": "Velvet ant",
+   "tier": 4
+  },
+  {
+   "answer": "Harvester ant",
+   "tier": 4
+  },
+  {
+   "answer": "Jewel beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Mountain zebra",
+   "aliases": [
+    "Hartmann's zebra",
+    "Grevy's zebra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dama gazelle",
+   "tier": 4
+  },
+  {
+   "answer": "Sand gazelle",
+   "aliases": [
+    "Rhim gazelle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arabian leopard",
+   "tier": 4
+  },
+  {
+   "answer": "Barbary sheep",
+   "aliases": [
+    "Aoudad"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wild Bactrian camel",
+   "tier": 4
+  },
+  {
+   "answer": "Kulan",
+   "aliases": [
+    "Onager",
+    "Asiatic wild ass"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goitered gazelle",
+   "tier": 4
+  },
+  {
+   "answer": "Saiga",
+   "tier": 4
+  },
+  {
+   "answer": "Gobi bear",
+   "aliases": [
+    "Mazaalai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Przewalski's horse",
+   "aliases": [
+    "Takhi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pallas's cat",
+   "aliases": [
+    "Manul"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-eared jerboa",
+   "tier": 4
+  },
+  {
+   "answer": "Marbled polecat",
+   "tier": 4
+  },
+  {
+   "answer": "Corsac fox",
+   "tier": 4
+  },
+  {
+   "answer": "Rüppell's fox",
+   "aliases": [
+    "Sand fox"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blanford's fox",
+   "tier": 4
+  },
+  {
+   "answer": "Pale fox",
+   "tier": 4
+  },
+  {
+   "answer": "Bat-eared fox",
+   "tier": 4
+  },
+  {
+   "answer": "Aardwolf",
+   "tier": 4
+  },
+  {
+   "answer": "Brown hyena",
+   "tier": 4
+  },
+  {
+   "answer": "Cape fox",
+   "tier": 4
+  },
+  {
+   "answer": "Black-backed jackal",
+   "tier": 4
+  },
+  {
+   "answer": "Honey badger",
+   "aliases": [
+    "Ratel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Desert rain frog",
+   "tier": 4
+  },
+  {
+   "answer": "Couch's spadefoot",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Antelope squirrel",
+   "tier": 4
+  },
+  {
+   "answer": "Cactus mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Grasshopper mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Banner-tailed kangaroo rat",
+   "tier": 4
+  },
+  {
+   "answer": "Ord's kangaroo rat",
+   "tier": 4
+  },
+  {
+   "answer": "Devils Hole pupfish",
+   "tier": 6,
+   "lore": "A tiny fish that lives in one water-filled cave pool in the Nevada desert, one of the smallest home ranges of any animal."
+  },
+  {
+   "answer": "Marsupial mole",
+   "aliases": [
+    "Itjaritjari"
+   ],
+   "tier": 6,
+   "lore": "A blind Australian marsupial that swims through desert sand and seldom comes up. Its pouch faces backwards to keep sand out."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Desert animal",
+    "Creature"
+   ],
+   "reason": "Which desert animal? The deep wants a name."
+  },
+  {
+   "answer": "Sandworm",
+   "aliases": [
+    "Shai-Hulud",
+    "Graboid"
+   ],
+   "reason": "A monster from the films and books. Which real desert animal?"
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Penguin",
+    "Walrus",
+    "Seal"
+   ],
+   "reason": "That one lives in the cold, not the desert. Which desert animal?"
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Camel thorn",
+    "Spinifex",
+    "Saltbush"
+   ],
+   "reason": "A desert plant, not an animal. Which animal?"
+  }
+ ],
+ "section": "Ecology"
+}
