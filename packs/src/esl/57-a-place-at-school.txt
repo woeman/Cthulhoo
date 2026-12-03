@@ -1,0 +1,55 @@
+id: esl-a-place-at-school
+text: Name a place or room you might find at a school.
+category: misc
+flavor: The old school by the harbour has a basement nobody mentions. The cleaner won't go below the second stair.
+rules: Any room, building or area that a school might have.
+section: Places
+---
+1 Classroom | Class room | Clasroom | Classrooms
+1 Library | Libary | Liberry
+1 Toilets | Toilet | Bathroom | Bathrooms | Loos
+1 Playground | Play ground | Oval | Field
+1 Office | Front office | School office | Reception
+1 Canteen | Cafeteria | Tuckshop | Tuck shop
+2 Gym | Gymnasium | Sports hall
+2 Hall | School hall | Assembly hall | Auditorium
+2 Science lab | Lab | Laboratory | Science room
+2 Computer lab | Computer room | IT room
+2 Art room | Music room | Drama room
+2 Staffroom | Staff room | Teachers' room | Teachers room
+2 Principal's office | Principal office | Head's office
+2 Sick bay | Nurse's office | First aid room
+2 Car park | Parking
+2 Bus stop
+2 Front gate | Gate
+2 Swimming pool | Pool
+2 Basketball court | Courts | Tennis court | Netball court
+2 Corridor | Hallway | Hall | Stairs
+2 Locker room | Lockers | Change room | Changing rooms
+3 Kitchen | Food tech room | Home ec room
+3 Woodwork room | Workshop | Tech room
+3 Garden | Veggie garden | Kitchen garden
+3 Bubbler | Water fountain | Drinking fountain
+3 Uniform shop
+3 Bookshop
+3 Quadrangle | Quad | Courtyard
+3 Covered area | COLA | Undercover area
+3 Detention room
+3 Study room | Study hall
+3 Sandpit
+3 Play equipment | Monkey bars | Slide
+3 Bike racks | Bike shed
+3 Shed
+3 Counsellor's office | Counselor office | Wellbeing room
+3 Chapel
+3 Prayer room
+3 Boarding house | Dormitory | Dorm
+3 Archives
+3 Storeroom | Store room
+3 Cleaner's cupboard
+4 Exam hall
+4 Theatre | Performing arts centre
+4 Agriculture plot | Farm | Ag plot
+5 Learning commons :: A newer name for a school library that mixes books, computers and group study spaces.
+6 Demountable | Portable | Portable classroom :: A temporary classroom building trucked in on a lorry; many Australian schools have used them for decades.
+x Beach | Airport | Zoo :: Schools don't usually have one.

@@ -1,0 +1,19 @@
+id: eslplus-able-words
+text: Name a word that ends in "-able" or "-ible".
+category: language
+flavor: The pressure down here is unbearable, the cold unthinkable. Name a word that ends in "-able" or "-ible".
+rules: Any English adjective ending in -able or -ible, like comfortable or possible.
+section: Word building
+---
+1 Comfortable | Comftable | Comfterble | Confortable
+1 Possible | Possable | Posible
+1 Impossible | Imposible | Impossable
+1 Lovable | Loveable
+1 Washable | Washible
+1 Available | Availible | Avaliable
+2+ Readable | Breakable | Unbreakable | Drinkable | Eatable | Edible | Wearable | Usable / Useable | Reusable | Recyclable | Portable | Movable / Moveable | Valuable | Affordable | Enjoyable | Likeable / Likable | Believable | Unbelievable | Reasonable | Unreasonable | Acceptable | Unacceptable | Suitable | Reliable | Responsible | Irresponsible | Visible | Invisible | Terrible | Horrible | Incredible | Sensible | Flexible | Audible | Legible | Illegible | Accessible | Reversible | Convertible | Divisible | Capable | Unable | Unstable | Notable | Remarkable | Respectable | Honourable / Honorable | Miserable | Adorable | Desirable | Admirable | Agreeable | Fashionable | Changeable | Predictable | Unpredictable | Forgettable | Unforgettable | Considerable | Noticeable | Knowledgeable | Profitable | Sustainable | Renewable | Rechargeable | Disposable | Adjustable | Foldable | Stackable | Printable | Downloadable | Searchable | Lockable | Bearable | Unbearable | Understandable | Inevitable | Probable | Variable | Liable | Viable | Durable | Curable | Incurable | Payable | Taxable | Countable | Uncountable | Comparable | Memorable | Vulnerable | Inflatable | Sociable | Favourable / Favorable | Uncomfortable | Unthinkable | Unstoppable | Unbeatable | Unmissable | Unavoidable | Irresistible | Compatible | Plausible | Feasible | Tangible | Intelligible | Permissible | Gullible | Eligible | Negligible | Combustible | Digestible | Collapsible
+3+ Amiable | Malleable | Pliable | Culpable | Palpable | Formidable | Venerable | Equitable | Charitable | Hospitable | Despicable | Deplorable | Lamentable | Laudable | Impeccable | Implacable | Inimitable | Indomitable | Insatiable | Irreparable | Navigable | Potable | Arable | Inscrutable | Indelible | Infallible | Fallible | Irascible | Incorrigible | Indefensible | Ostensible | Reprehensible | Contemptible | Discernible | Inexhaustible | Imperceptible | Susceptible | Corruptible | Incorruptible | Admissible | Inadmissible | Credible | Forcible | Risible | Fusible
+4+ Ineluctable | Indefatigable | Inexorable | Inextricable | Ineradicable | Immutable | Impregnable | Unconscionable | Unimpeachable
+5 Unfathomable :: Too deep to understand; a fathom is six feet of water depth, so it first meant too deep to measure.
+6 Ineffable :: Too great or strange to be put into words; the Latin root means "not able to be spoken". Lovecraft used it often.
+x Table | Cable | Fable | Vegetable :: That ends in -able, but it isn't an adjective made with the ending.

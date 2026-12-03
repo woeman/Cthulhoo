@@ -1,0 +1,103 @@
+id: esl-a-dessert
+text: Name a dessert.
+category: food
+flavor: Even down here there is dessert. It is very cold, and it moves a little.
+rules: Any sweet food eaten after a meal, or a sweet treat or cake.
+section: Food
+---
+1 Ice cream | Icecream | Ice-cream | Ice creem | Icecreme
+1 Cake | Cakes | Chocolate cake | Birthday cake
+1 Cupcake | Cupcakes | Cup cake
+1 Chocolate | Choclate | Chocolat | Choc
+1 Pudding | Puding
+1 Sticky date pudding
+1 Pie | Apple pie | Fruit pie | Lemon pie
+1 Cookie | Cookies | Biscuit | Biscuits | Cooky
+2 Pavlova | Pav
+2 Jelly | Jello
+2 Brownie | Brownies | Brownee
+2 Cheesecake | Cheese cake
+2 Tiramisu | Tiramisù
+2 Pancakes | Pancake
+2 Crepes | Crepe
+2 Waffles | Waffle
+2 Donut | Donuts | Doughnut | Doughnuts
+2 Custard
+2 Creme brulee | Crème brûlée
+2 Creme caramel | Flan
+2 Fruit salad | Fruit | Fruits
+2 Lamington | Lamingtons
+2 Apple crumble | Crumble
+2 Mousse | Chocolate mousse
+2 Trifle
+2 Sundae
+2 Banana split
+2 Milkshake | Milk shake
+2 Muffin | Muffins
+2 Scone | Scones
+2 Tart | Lemon tart | Custard tart
+2 Egg tart | Portuguese tart
+2 Mochi
+2 Daifuku
+2 Dango
+2 Gelato
+2 Sorbet
+2 Frozen yoghurt | Froyo
+2 Paddle pop | Ice block | Icy pole
+2 Macaron | Macarons | Macaroon
+2 Churros | Churro
+3 Mango pudding
+3 Mango sticky rice
+3 Sago
+3 Bubble tea
+3 Baklava
+3 Gulab jamun
+3 Kulfi
+3 Halwa
+3 Jalebi
+3 Eclair | Éclair
+3 Profiteroles
+3 Cream puff
+3 Croquembouche
+3 Panna cotta
+3 Cannoli
+3 Affogato
+3 Banoffee pie
+3 Key lime pie
+3 Pecan pie
+3 Pumpkin pie
+3 Bread and butter pudding
+3 Rice pudding
+3 Christmas pudding | Plum pudding
+3 Matcha cake
+3 Dorayaki
+3 Taiyaki
+3 Castella
+3 Melon pan | Melon bread
+3 Red bean soup
+3 Tang yuan
+3 Mooncake | Moon cake
+3 Bingsu
+3 Shaved ice | Kakigori
+3 Halo-halo
+3 Cendol
+3 Arctic roll
+3 Viennetta
+3 Baked Alaska
+4 Golden Gaytime
+4 Weis bar
+4 Splice
+4 Peach Melba
+4 Eton mess
+4 Sticky toffee pudding
+4 Tres leches
+4 Dulce de leche
+4 Clafoutis
+4 Tarte Tatin
+4 Mille-feuille
+4 Pain perdu | French toast
+5 Kladdkaka
+5 Kanelbulle | Cinnamon bun
+6 Cassata :: A Sicilian sponge cake layered with ricotta and candied fruit, covered in green marzipan.
+x Salad | Soup :: Those come before dessert, not after.
+x Sugar | Sweet :: Name a dessert, not just how it tastes.

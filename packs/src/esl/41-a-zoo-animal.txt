@@ -1,0 +1,112 @@
+id: esl-a-zoo-animal
+text: Name an animal you might see at a zoo.
+category: nature
+flavor: The aquarium has a tank with no sign. Visitors stand in front of it for a long time, and nobody knows why.
+rules: Any wild animal that zoos, aquariums or wildlife parks often keep.
+section: Animals
+---
+1 Lion | Lions | Lyon
+1 Tiger | Tigers | Tigar
+1 Elephant | Elephants | Elefant
+1 Giraffe | Giraffes | Girafe | Jiraffe
+1 Monkey | Monkeys | Monky
+1 Panda | Pandas | Giant panda
+1 Zebra | Zebras
+2 Gorilla | Gorillas
+2 Chimpanzee | Chimp | Chimpanzees
+2 Orangutan | Orang-utan
+2 Kangaroo | Kangaroos | Roo
+2 Koala | Koalas
+2 Wombat | Wombats
+2 Bear | Bears | Brown bear
+2 Polar bear | Polar bears
+2 Penguin | Penguins
+2 Seal | Seals
+2 Sea lion | Sea lions
+2 Hippo | Hippopotamus | Hippos
+2 Rhino | Rhinoceros | Rhinos
+2 Crocodile | Crocodiles | Croc
+2 Alligator
+2 Snake | Snakes
+2 Meerkat | Meerkats
+2 Otter | Otters
+2 Red panda
+2 Leopard
+2 Cheetah
+2 Jaguar
+2 Snow leopard
+2 Camel
+2 Llama
+2 Alpaca
+2 Flamingo | Flamingos
+2 Parrot
+2 Peacock
+2 Wolf | Wolves
+2 Fox
+2 Deer
+2 Turtle | Tortoise | Giant tortoise
+2 Lemur | Lemurs
+2 Sloth
+2 Anteater
+2 Platypus
+2 Echidna
+2 Tasmanian devil
+2 Shark | Sharks
+2 Dolphin | Dolphins
+2 Stingray
+2 Baboon
+2 Gibbon
+2 Hyena
+2 Warthog
+3 Komodo dragon
+3 Iguana
+3 Gecko
+3 Python
+3 Tapir
+3 Okapi
+3 Capybara
+3 Armadillo
+3 Bison
+3 Buffalo
+3 Yak
+3 Moose
+3 Elk
+3 Emu
+3 Ostrich
+3 Cassowary
+3 Quokka
+3 Wallaby
+3 Bilby
+3 Dingo
+3 Antelope
+3 Gazelle
+3 Wildebeest
+3 Oryx
+3 Porcupine
+3 Skunk
+3 Raccoon
+3 Beaver
+3 Octopus
+3 Jellyfish
+3 Seahorse
+3 Clownfish
+3 Bat | Flying fox | Fruit bat
+3 Chameleon
+3 Tortoise
+3 Frog | Poison dart frog
+4 Pangolin
+4 Aye-aye
+4 Binturong | Bearcat
+4 Fennec fox
+4 Gharial
+4 Pygmy hippo | Pygmy hippopotamus
+4 Bongo
+4 Snow monkey | Japanese macaque
+4 Golden snub-nosed monkey
+4 Tree kangaroo
+4 Numbat
+4 Cuscus
+5 Przewalski's horse | Przewalski horse :: Przewalski's horse is the last truly wild horse; it once died out in the wild and was brought back from zoo herds.
+6 Axolotl :: A Mexican salamander that keeps its frilly gills all its life; almost all of them now live in labs and zoos, not the wild.
+x Dog | Cat | Cow :: A pet or farm animal, not a zoo animal.
+x Dragon | Unicorn :: Not real.

@@ -1,0 +1,78 @@
+id: esl-supermarket-thing
+text: Name something you might find at a supermarket.
+category: misc
+flavor: Aisle 13 of the seaside supermarket is always cold. The shelves there are stocked with things nobody ordered.
+rules: Anything sold at a supermarket, or anything you might see in one.
+section: Shopping
+---
+1 Milk | Milc | Mylk
+1 Bread | Bred | Loaf
+1 Eggs | Egg
+1 Fruit | Fruits | Apples | Bananas
+1 Vegetables | Veggies | Vegetable | Vegies
+1 Trolley | Shopping trolley | Cart | Shopping cart | Trolly
+2 Basket | Shopping basket
+2 Bag | Bags | Shopping bag
+2 Checkout | Cashier | Register | Till | Self-checkout | Self checkout
+2 Rice
+2 Pasta | Noodles
+2 Flour | Sugar | Salt
+2 Meat | Chicken | Beef | Mince | Sausages
+2 Fish | Seafood | Prawns
+2 Cheese
+2 Butter
+2 Yoghurt | Yogurt
+2 Juice
+2 Water | Bottled water
+2 Soft drink | Coke
+2 Chips | Lollies | Chocolate | Biscuits
+2 Cereal | Corn flakes | Weet-Bix
+2 Oats | Porridge
+2 Frozen food | Freezer | Frozen peas | Ice cream
+2 Toilet paper | Toilet roll | Tissues | Paper towel
+2 Soap | Shampoo | Toothpaste | Toothbrush
+2 Washing powder | Laundry detergent | Dishwashing liquid
+2 Tinned food | Cans | Canned food | Baked beans | Tuna
+2 Coffee | Tea | Hot chocolate | Milo
+2 Bakery | Deli | Butcher
+2 Price tag | Prices | Sale | Specials | Discount | Barcode
+2 Receipt | Docket
+2 Coupons | Rewards card | Points card
+2 Shelves | Aisle | Aisles | Shelf
+2 Sauce | Tomato sauce | Soy sauce | Ketchup | Mayonnaise
+2 Jam | Peanut butter | Vegemite | Honey | Nutella
+2 Nappies | Diapers | Baby food | Pet food | Dog food | Cat food
+2 Flowers | Plants
+2 Magazines
+2 Batteries
+3 Scales | Weighing scales
+3 Plastic bags | Produce bags
+3 Security guard | Staff | Shelf stacker | Manager
+3 Spices | Herbs | Pepper
+3 Oil | Olive oil | Vinegar
+3 Tofu
+3 Kimchi
+3 Instant noodles | 2-minute noodles | Ramen
+3 Nuts
+3 Dried fruit
+3 Muesli bar
+3 Sushi | Sushi rolls
+3 Roast chicken | Hot chicken
+3 Gift cards
+3 Phone credit
+3 Light bulbs
+3 Foil | Cling wrap | Glad wrap
+3 Hand sanitiser
+3 Masks
+3 Medicine | Panadol | Painkillers
+3 Car park | Parking
+3 Trolley bay
+4 Organic aisle
+4 Health food
+4 Gluten-free
+4 Loyalty points | Flybuys | Everyday Rewards
+4 Conveyor belt
+4 Divider | Next customer sign
+5 Shelf talker :: The small sign on the edge of a supermarket shelf showing the price, unit price or a special.
+6 Unit price | Unit pricing :: The price per 100 grams or per litre, shown so you can compare sizes; Australian supermarkets have had to show it since 2009.
+x Car | Couch | Bed :: Not usually sold at a supermarket.
