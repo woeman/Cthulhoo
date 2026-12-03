@@ -1,0 +1,38 @@
+id: eslplus-shops
+text: Name a kind of shop.
+category: misc
+flavor: The shops in the drowned high street still have signs above their doors. Name the kind of shop.
+rules: Any kind of shop or store, by what it sells or does, like a bakery or a bookshop.
+section: Places
+---
+1 Supermarket | Super market | Grocery store | Grocer | Grocery
+1 Bakery | Bakeries | Bakary | Baker
+1 Bookshop | Bookstore | Book shop | Book store
+1 Clothes shop | Clothing store | Clothes store | Boutique | Fashion shop
+1 Butcher | Butchers | Butcher shop | Butcher's
+1 Pharmacy | Chemist | Drugstore | Farmacy | Chemists
+1 Shoe shop | Shoe store | Shoeshop
+2 Florist | Flower shop | Florists
+2 Hairdresser | Barber | Hair salon | Salon | Barbershop | Barber shop
+2 Cafe | Café | Coffee shop
+2 Toy shop | Toy store | Toyshop
+2 Convenience store | Corner shop | Milk bar | 7-Eleven | Konbini
+2 Department store | Department stores
+2 Electronics store | Electronics shop | Phone shop | Computer shop
+2 Newsagent | Newsagency | Newsstand
+2 Jewellery shop | Jewelry store | Jeweller | Jeweler
+2 Pet shop | Pet store
+2 Hardware store | Hardware shop | Bunnings
+2 Fish market | Fishmonger | Fish shop
+2 Greengrocer | Fruit shop | Fruit and vegetable shop | Fruit and veg shop
+2 Sports shop | Sports store
+2 Gift shop | Souvenir shop
+2 Bottle shop | Liquor store | Bottle-o | Off licence
+2 Charity shop | Op shop | Thrift store | Second-hand shop | Opportunity shop
+2 Petrol station | Gas station | Servo
+2 Market | Night market | Markets
+3+ Stationery shop / Stationer | Optician / Optometrist | Music shop | Record shop | Furniture store | Garden centre / Nursery | Deli / Delicatessen | Cake shop / Patisserie | Ice cream shop / Gelato shop | Sweet shop / Candy store / Lolly shop | Tea shop | Wine shop | Cheese shop | Tobacconist | Bike shop | Car dealer / Car yard | Laundromat / Dry cleaner | Post office | Bank | Travel agent | Real estate agent | Tattoo parlour / Tattoo shop | Nail salon | Beauty salon | Spa | Pawn shop | Antique shop | Art shop | Craft shop | Fabric shop | Tailor | Locksmith | Key cutter | Photo shop | Video game shop / Game shop | Comic shop / Manga shop | Discount store / Dollar shop / Two dollar shop | Daiso | 100 yen shop | Outlet / Factory outlet | Mall | Kiosk | Stall | Vending machine | Takeaway / Takeaway shop | Fish and chip shop | Pizza shop | Noodle shop | Sushi shop | Ramen shop | Dumpling shop | Bubble tea shop | Tea house | Herbalist / Chinese medicine shop | Asian grocery | Duty free
+4+ Haberdashery | Ironmonger | Chandlery / Ship chandler | Cobbler | Milliner / Hat shop | Apothecary | Bookbinder | Saddler | Gunsmith | Watchmaker | Picture framer | Cheesemonger | Boulangerie | Fromagerie | Vintage shop | Pop-up shop | Concept store | Hypermarket | Warehouse store
+5+ Draper | Mercer | Costermonger | Tallow chandler | Cooper
+6 Fletcher :: An old word for a person who made and sold arrows. Many families named Fletcher had an arrow maker far back in the family tree.
+x Shop | Store | Shops | Shopping :: Which kind of shop?

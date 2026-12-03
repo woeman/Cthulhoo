@@ -1,0 +1,21 @@
+id: eslplus-ly-adverbs
+text: Name an adverb ending in -ly.
+category: language
+flavor: Down here everything moves slowly and quietly. Name another word that ends in -ly.
+rules: Any adverb ending in -ly that tells how something is done, like slowly or quickly.
+section: Grammar
+---
+1 Slowly | Slowley | Slowlly
+1 Quickly | Quikly | Quickley
+1 Happily | Happyly | Hapily
+1 Carefully | Carefuly | Carefullly
+1 Loudly | Loudley
+1 Quietly | Quitely | Quietley
+1 Sadly | Sadley
+2+ Badly | Easily | Really | Nicely | Kindly | Angrily | Beautifully | Suddenly | Finally | Usually | Gently | Softly | Safely | Politely | Rudely | Proudly | Bravely | Clearly | Correctly | Exactly | Simply | Honestly | Seriously | Probably | Certainly | Actually | Totally | Completely | Nearly | Mostly | Recently | Lately | Daily | Weekly | Early | Calmly | Strongly
+3+ Patiently | Silently | Noisily | Lazily | Busily | Cheerfully | Hungrily | Greedily | Nervously | Anxiously | Eagerly | Excitedly | Curiously | Secretly | Openly | Freely | Firmly | Tightly | Loosely | Neatly | Smoothly | Roughly | Warmly | Coldly | Brightly | Darkly | Sweetly | Fiercely | Wildly | Madly | Crazily | Wisely | Foolishly | Cleverly | Stupidly | Brilliantly | Perfectly | Terribly | Horribly | Awfully | Wonderfully | Gracefully | Clumsily | Awkwardly | Swiftly | Rapidly | Briefly | Barely | Hardly | Merely | Rarely | Frequently | Regularly | Normally | Generally | Especially | Particularly | Immediately | Instantly | Eventually | Gradually | Fortunately | Unfortunately | Luckily | Hopefully | Obviously | Naturally | Personally | Literally | Basically | Truly | Deeply | Highly | Fully | Equally | Fairly | Partly | Directly | Properly | Lovingly | Playfully | Thankfully | Painfully | Peacefully | Joyfully | Shyly | Slyly | Dryly
+4+ Reluctantly | Grudgingly | Begrudgingly | Hesitantly | Tentatively | Cautiously | Recklessly | Ferociously | Furiously | Frantically | Desperately | Sheepishly | Smugly | Wearily | Sleepily | Drowsily | Dreamily | Mysteriously | Ominously | Eerily | Sarcastically | Ironically | Enthusiastically | Thoroughly | Meticulously | Haphazardly | Deliberately | Accidentally | Spontaneously | Simultaneously | Abruptly | Ruthlessly | Relentlessly | Tirelessly | Effortlessly | Flawlessly | Gleefully | Mischievously | Triumphantly | Majestically
+5+ Surreptitiously | Lugubriously | Ostentatiously | Nonchalantly | Inexorably | Capriciously | Imperturbably | Obsequiously | Insouciantly | Pusillanimously
+6 Willy-nilly | Willy nilly :: An adverb that means without a plan or choice. It comes from the old words "will I, nill I", meaning whether I want to or not.
+x Friendly | Lovely | Lonely | Ugly | Silly | Holy | Lively | Costly | Chilly :: That ends in -ly, but it is an adjective, not an adverb. Try slowly or quickly.
+x Fly | Reply | Supply | Belly | Jelly | July | Italy :: That ends in -ly, but it is not an adverb.

@@ -179,6 +179,18 @@
    "file": "esl.json",
    "prompts": 30,
    "answers": 1895
+  },
+  {
+   "id": "eslplus",
+   "name": "ESL Stretch",
+   "title": "The Deeper Vocabulary",
+   "blurb": "Harder English for learners: phrasal verbs, word endings, synonyms, idioms and work words.",
+   "group": "Languages",
+   "order": 16,
+   "asOf": "2026-12-04",
+   "file": "eslplus.json",
+   "prompts": 23,
+   "answers": 3307
   }
  ]
 }

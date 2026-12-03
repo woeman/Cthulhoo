@@ -1,0 +1,54 @@
+id: eslplus-ful-words
+text: Name a word ending in -ful.
+category: language
+flavor: The deep is full of many things. Name a word that ends in -ful, with only one l.
+rules: Any English word ending in -ful, like careful or beautiful. Spelling it with -full is forgiven.
+section: Spelling
+---
+1 Beautiful | Beautifull | Beutiful | Beatiful
+1 Careful | Carefull
+1 Wonderful | Wonderfull | Wondaful
+1 Helpful | Helpfull
+1 Colourful | Colorful | Colourfull | Colorfull
+1 Useful | Usefull
+2 Powerful | Powerfull
+2 Peaceful | Peacefull
+2 Painful | Painfull
+2 Thankful | Thankfull
+2 Grateful | Gratefull
+2 Successful | Successfull | Sucessful
+2 Cheerful | Cheerfull
+2 Harmful | Harmfull
+2 Playful | Playfull
+2 Hopeful | Hopefull
+2 Stressful | Stressfull
+2 Forgetful | Forgetfull
+2 Respectful | Respectfull
+2 Joyful | Joyfull
+2 Truthful | Truthfull
+2 Thoughtful | Thoughtfull
+2 Graceful | Gracefull
+2 Faithful | Faithfull
+2 Delightful | Delightfull
+2 Handful | Handfull
+2 Mouthful | Mouthfull
+2 Spoonful | Spoonfull | Spoonfuls
+2 Cupful | Cupfull
+2 Skilful | Skillful | Skilfull
+2 Awful | Awfull
+2 Dreadful | Dreadfull
+2 Fearful | Fearfull
+2 Tearful | Tearfull
+2 Restful | Restfull
+2 Shameful | Shamefull
+2 Meaningful | Meaningfull
+2 Plentiful | Plentifull
+2 Pitiful | Pitifull
+2 Hateful | Hatefull
+2 Watchful | Watchfull
+3+ Boastful | Doubtful | Fanciful | Fateful | Fitful | Fretful | Frightful | Gleeful | Hurtful | Lawful | Merciful | Mindful | Mournful | Needful | Neglectful | Resentful | Resourceful | Rightful | Scornful | Sinful | Soulful | Spiteful | Tactful | Tasteful | Trustful | Tuneful | Wasteful | Willful / Wilful | Wishful | Wistful | Woeful | Wrathful | Youthful | Zestful | Armful | Basketful | Bucketful | Pocketful | Roomful | Houseful | Eventful | Insightful | Purposeful | Disgraceful | Distasteful | Disrespectful | Unhelpful | Ungrateful | Unsuccessful | Unlawful
+4+ Bashful | Masterful | Prideful | Remorseful | Reproachful | Sorrowful | Vengeful | Bountiful | Dutiful | Blissful | Deceitful | Fruitful | Manful | Pailful | Shovelful | Bellyful | Earful | Eyeful
+5+ Baleful | Rueful | Slothful | Bodeful | Direful | Heedful | Lustful | Scuttleful
+6 Thimbleful :: A thimble is the tiny metal cap that keeps your finger safe when you sew, so a thimbleful is a very small amount, like one sip.
+x Full | Ful :: Name a whole word that ends in -ful.
+x Carefully | Beautifully | Usefully | Helpfully :: That ends in -fully. Take off the -ly.

@@ -1,0 +1,40 @@
+id: eslplus-cooking-verbs
+text: Name a cooking verb.
+category: food
+flavor: Our kitchens have been cold for a long time. Name something a cook does to food, like fry.
+rules: Any verb for something you do when you cook or get food ready, in any form (fry, fried or frying).
+section: Kitchen
+---
+1 Fry | Fried | Frying | Furai | Fly
+1 Boil | Boiled | Boiling | Boyl
+1 Bake | Baked | Baking | Beik
+1 Cut | Cutting | Chop | Chopped | Chopping
+1 Mix | Mixed | Mixing | Stir | Stirred | Stirring
+1 Grill | Grilled | Grilling | Barbecue | Barbecued | BBQ
+1 Roast | Roasted | Roasting | Rost
+2 Steam | Steamed | Steaming
+2 Peel | Peeled | Peeling | Pill
+2 Slice | Sliced | Slicing
+2 Wash | Washed | Washing
+2 Heat | Heated | Heating | Warm | Warm up
+2 Pour | Poured | Pouring
+2 Stir-fry | Stir fry | Stir fried | Stir-fried | Stir frying
+2 Toast | Toasted | Toasting
+2 Melt | Melted | Melting
+2 Freeze | Froze | Frozen | Freezing
+2 Microwave | Microwaved | Microwaving
+2 Whisk | Whisked | Whisking | Beat | Beaten | Beating
+2 Season | Seasoned | Add salt | Salt
+2 Taste | Tasted | Tasting
+2 Serve | Served | Serving
+2 Grate | Grated | Grating
+2 Squeeze | Squeezed
+2 Spread | Spreading
+2 Simmer | Simmered | Simmering
+2 Deep-fry | Deep fry | Deep fried | Deep-fried
+3+ Dice / Diced | Mince / Minced | Blend / Blended | Mash / Mashed | Knead / Kneaded | Roll / Rolled | Fold / Folded | Sift / Sifted | Sprinkle / Sprinkled | Drain / Drained | Strain / Strained | Marinate / Marinated | Stuff / Stuffed | Crack / Cracked | Scramble / Scrambled | Poach / Poached | Stew / Stewed | Braise / Braised | Saute / Sauteed / Sauté | Sear / Seared | Smoke / Smoked | Pickle / Pickled | Ferment / Fermented | Thaw / Defrost | Chill / Chilled | Cool / Cooled | Measure / Measured | Weigh / Weighed | Wrap / Wrapped | Garnish / Garnished | Glaze / Glazed | Coat / Coated | Dip / Dipped | Shred / Shredded | Crush / Crushed | Grind / Ground | Cream / Creamed | Whip / Whipped | Scoop / Scooped | Flip / Flipped | Toss / Tossed | Baste / Basted | Carve / Carved | Fillet / Filleted | Prepare / Prepared | Reheat / Reheated | Pan-fry / Pan fry
+4+ Blanch / Blanched | Caramelise / Caramelize / Caramelised | Flambe / Flambé | Julienne | Zest / Zested | Deglaze | Reduce / Reduced | Emulsify | Infuse / Infused | Proof / Prove / Proved | Temper / Tempered | Truss | Brine / Brined | Cure / Cured | Score / Scored | Butterfly | Dredge | Render / Rendered | Debone / Deboned | Skewer / Skewered | Pipe / Piped | Laminate | Parboil / Parboiled | Confit
+5+ Sous-vide / Sous vide | Chiffonade | Spatchcock | Coddle / Coddled | Brunoise | Flash-fry
+6 Nixtamalise | Nixtamalize | Nixtamalization :: Soaking and cooking corn in limewater, as in Mexico for thousands of years. It makes the corn healthier and lets it become dough for tortillas.
+x Cook | Cooking | Kitchen | Recipe | Food :: Name a special cooking verb, like fry or boil.
+x Eat | Ate | Eating | Drink :: That is what you do after cooking!

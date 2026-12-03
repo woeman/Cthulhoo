@@ -1,0 +1,33 @@
+id: eslplus-at-the-airport
+text: Name something at an airport.
+category: misc
+flavor: Up there, people fly across the sky above us. Name something you would find at the airport first.
+rules: Any person, place or thing you would see or use at an airport.
+section: Travel
+---
+1 Plane | Planes | Aeroplane | Airplane | Plain | Aircraft
+1 Passport | Passports | Pasport | Paspoto
+1 Ticket | Tickets | Tiket | Boarding pass
+1 Suitcase | Suitcases | Luggage | Baggage | Bags | Bag | Suit case | Sutecase
+1 Pilot | Pilots
+1 Gate | Gates | Boarding gate
+2 Check-in | Check in | Checkin | Check-in desk
+2 Security | Security check | Scanner | Metal detector
+2 Flight attendant | Flight attendants | Air hostess | Cabin crew | Steward | Stewardess
+2 Runway | Runways | Run way
+2 Departures | Departure | Arrivals | Arrival | Departure board | Departures board
+2 Terminal | Terminals
+2 Customs | Immigration | Passport control | Border control
+2 Duty free | Duty-free | Duty free shop
+2 Trolley | Luggage trolley | Cart | Baggage cart
+2 Baggage claim | Baggage carousel | Carousel | Luggage belt
+2 Toilets | Bathroom | Restroom
+2 Cafe | Restaurant | Food court
+2 Waiting area | Lounge | Departure lounge
+2 Taxi | Taxis | Bus | Train
+2 Visa | Visas
+3+ Control tower / Tower | Air traffic control | Hangar | Jet bridge / Aerobridge | Shuttle bus | Car park / Parking | Escalator | Lift / Elevator | Travelator / Moving walkway | Information desk | Announcement | Delay / Delayed | Cancelled / Canceled | On time | Timetable | Screen | Clock | Flight number | Seat / Seat number | Window seat | Aisle seat | Carry-on / Hand luggage | Backpack | Passenger / Passengers | Traveller / Traveler | Tourist | Family | Police | Sniffer dog / Dog | Cleaner | Uniform | Wheelchair | Currency exchange | ATM | Wi-fi | Charging station / Charger | Water fountain | Shops / Shop | Pharmacy | Bookshop / Newsagent | Souvenirs | Perfume | Chocolates | Neck pillow | Headphones | Sim card | Fuel truck | Baggage handler | Wings | Engine | Jet | Helicopter | Private jet | First class | Business class | Economy | Lost property | Prayer room | Smoking room
+4+ Tarmac | Apron | Windsock | Jet lag | Layover / Stopover | Transit | Connecting flight | Red-eye / Red-eye flight | Overbooked | Upgrade | Frequent flyer | Boarding call | Final call | Landing | Take-off / Takeoff | Turbulence | Body scanner | X-ray machine | Liquids bag | Excess baggage | Weighing scale | Tag / Luggage tag | Priority lane | Pushback tug | De-icing | Marshaller | Ground crew
+5+ Holding pattern | ILS | Hold baggage | Bonded store | Tax refund
+6 Therapy pig | LiLou :: San Francisco airport has a therapy pig named LiLou, who walks the terminals in costume to calm nervous flyers.
+x Airport | Airports :: Something at the airport, not the airport itself.

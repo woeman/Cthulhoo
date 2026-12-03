@@ -1,0 +1,42 @@
+id: eslplus-in-nature
+text: Name something in nature.
+category: nature
+flavor: We remember the world above: green and wide and full of light. Name something from nature, not made by people.
+rules: Any natural thing or place, such as a river, a mountain, a tree or the moon. Not things made by people.
+section: Nature
+---
+1 Tree | Trees | Tri | Tlee
+1 Flower | Flowers | Flour | Furawa
+1 River | Rivers | Liver | Rivar
+1 Mountain | Mountains | Mountin | Montain | Maunten
+1 Sea | Ocean | Oceans | Seas
+1 Sun | Sunshine
+1 Moon | Moons
+1 Sky | Skies
+2 Forest | Forests | Woods | Jungle | Rainforest | Rain forest
+2 Lake | Lakes | Leik
+2 Rock | Rocks | Stone | Stones
+2 Grass | Glass
+2 Beach | Beaches | Sand
+2 Cloud | Clouds
+2 Rain
+2 Snow
+2 Star | Stars
+2 Leaf | Leaves | Leafs
+2 Animal | Animals | Bird | Birds
+2 Waterfall | Waterfalls | Water fall
+2 Island | Islands | Iland
+2 Hill | Hills
+2 Desert | Deserts | Dessert
+2 Volcano | Volcanoes | Volcanos | Borcano
+2 Wind
+2 Earth | Soil | Dirt | Mud | Ground
+2 Plant | Plants
+2 Rainbow
+2 Water
+3+ Cave / Caves | Cliff / Cliffs | Valley / Valleys | Canyon / Gorge | Glacier | Iceberg | Ice | Stream / Creek | Pond | Swamp / Marsh / Wetland | Coral reef / Reef | Wave / Waves | Coast / Shore | Bay | Field / Meadow | Bush / Bushes / Shrub | Fern | Moss | Mushroom / Fungus | Seed / Seeds | Branch / Branches | Root / Roots | Bark | Petal | Thorn | Fruit | Nut | Cactus | Bamboo | Seaweed | Shell | Feather | Egg | Insect | Fish | Butterfly | Bee | Ant | Fire | Lightning | Thunder | Storm | Fog | Dew | Frost | Air | Sunlight | Sunset | Sunrise | Planet | Galaxy | Milky Way | Comet | Earthquake | Tide | Hot spring | Geyser | Sand dune / Dunes | Peak / Summit | Oasis | Plain / Plains | Prairie / Grassland / Savanna | Tundra | Crater | Lava | Pebble | Crystal | Gold | Salt | Bone | Wildlife
+4+ Fjord | Lagoon | Estuary | Delta | Archipelago | Peninsula | Plateau | Mesa | Ravine | Gully | Ridge | Boulder | Stalactite | Stalagmite | Mangrove | Kelp forest | Moorland | Heath | Steppe | Taiga | Rapids | Spring | Aurora / Northern lights / Aurora australis | Eclipse | Meteor | Asteroid | Nebula | Fossil | Amber | Quartz | Granite | Lichen | Pollen | Sap | Nectar | Cocoon | Web / Spider web | Antler | Tusk | Hoof | Claw | Fang | Whirlpool | Avalanche | Cyclone
+5+ Atoll | Cenote | Sinkhole | Moraine | Tor | Butte | Escarpment | Billabong | Bioluminescence | Mycelium | Zephyr
+6 Petrichor :: The lovely smell of rain on dry ground. The word was made by two Australian scientists in 1964, from Greek for stone and the blood of the gods.
+x Nature | Natural | World | Environment :: Name one thing in nature.
+x Car | House | Phone | Road | Building | Plastic | City :: That is made by people, not nature.

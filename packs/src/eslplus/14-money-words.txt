@@ -1,0 +1,38 @@
+id: eslplus-money-words
+text: Name a word about money.
+category: misc
+flavor: Coins sink faster than anything. We have heaps of them down here. Name a word about money.
+rules: Any English word or short phrase about money, paying, saving, banks or shopping.
+section: Work
+---
+1 Bank | Banks
+1 Cash | Kash | Notes | Banknotes | Bills
+1 Coin | Coins | Koin
+1 Dollar | Dollars | Doller | Dollers | Dola
+1 Price | Prices | Prise
+1 Pay | Paid | Paying | Payment | Payments
+1 Save | Saving | Savings | Saved
+1 Spend | Spent | Spending
+2 Buy | Bought | Buying
+2 Sell | Sold | Selling
+2 Credit card | Card | Debit card | Cards | Bank card
+2 Wallet | Purse | Walet
+2 Rich | Wealthy | Wealth
+2 Poor | Poverty
+2 Cheap | Inexpensive
+2 Expensive | Expencive | Ekspensive | Dear
+2 Salary | Wage | Wages | Income | Pay check | Paycheck | Pay cheque
+2 Tax | Taxes | GST | Income tax
+2 Change | Small change
+2 Loan | Loans | Borrow | Lend | Debt | Debts
+2 Discount | Sale | On sale | Bargain
+2 Receipt | Receipts | Reciept
+2 Budget | Budgets
+2 Bill | Invoice
+2 ATM | Cash machine | Automatic teller machine
+2 Euro | Euros | Pound | Pounds | Yen | Yuan | Renminbi | RMB | Cent | Cents
+3+ Interest / Interest rate | Account / Bank account | Deposit | Withdraw / Withdrawal | Transfer | Balance | Cheque / Check | Currency | Exchange rate | Profit | Loss | Cost | Costs | Fee | Fees | Fine | Tip | Refund | Rent | Mortgage | Insurance | Pension / Superannuation / Super | Invest / Investment | Shares / Stocks | Stock market | Bonus | Allowance / Pocket money | Donation / Charity | Fortune | Jackpot | Lottery | Million / Millionaire | Billion / Billionaire | Bankrupt | Broke | Afford | Owe | Earn / Earnings | Cashier | Checkout | Customer | Market | Shop | Online banking / Banking | PIN | Tap and go / Contactless | PayPal | Bitcoin / Crypto / Cryptocurrency | Afterpay | Economy | Inflation | Safe | Vault | Gold | Treasure | Fare | Ticket | Coupon / Voucher | Gift card | Cashback | Hongbao / Red envelope / Red packet | Otoshidama
+4+ Revenue | Expenses | Overdraft | Credit | Credit score | Dividend | Asset | Liability | Capital | Equity | Bond / Bonds | Recession | Deflation | Wholesale | Retail | Haggle / Bargaining | Splurge | Frugal | Thrifty | Stingy / Tight-fisted | Loaded | Minted | Skint | Hard up | Quid | Buck / Bucks | Grand | Moolah | Dough | Bread | Loot | Dosh | Cha-ching | Ka-ching | Cost of living | Payday | Pay rise / Raise | Commission | Tuition fees | Scholarship
+5+ Remittance | Amortisation / Amortization | Collateral | Arrears | Annuity | Ledger | Garnish | Escrow | Tithe | Usury | Lucre | Pecuniary
+6 Piggy bank :: Some say the name came from pygg, an orange clay once used for pots where people kept coins. The pot was a pygg jar; later people made it a pig.
+x Money | Moneys | Monies :: That is the word itself! Name another word about money.
