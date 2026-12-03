@@ -1,0 +1,187 @@
+id: famous-streets
+text: Name a famous street or road.
+category: geography
+flavor: Every road runs downhill in the end, and every gutter drains to the dark water where we wait.
+rules: Any real, well-known street, road, avenue, boulevard, lane, trail or highway anywhere in the world.
+---
+1 Route 66 | Route Sixty-Six | Highway 66 | US Route 66 | The Mother Road | Main Street of America
+1 Abbey Road
+1 Hollywood Boulevard | Hollywood Blvd | Walk of Fame | Hollywood Walk of Fame
+1 Wall Street | Wall St
+1 Broadway
+1 Champs-Élysées | Champs Elysees | Champs Élysées | Avenue des Champs-Élysées | Champ Elysee | Champs Elysee | Champs Elysées
+1 Downing Street | Downing St | 10 Downing Street | Number 10
+1 Fifth Avenue | 5th Avenue | Fifth Ave | 5th Ave
+1 Great Ocean Road
+1 Oxford Street | Oxford St | Oxford Street Sydney
+2 Sunset Boulevard | Sunset Strip | Sunset Blvd
+2 Rodeo Drive
+2 Pennsylvania Avenue | Pennsylvania Ave
+2 Lombard Street | Lombard St
+2 Bourbon Street
+2 Las Vegas Strip | The Strip | Las Vegas Boulevard
+2 Pacific Coast Highway | Highway 1 | PCH | California State Route 1
+2 Baker Street | 221B Baker Street
+2 Carnaby Street
+2 Regent Street
+2 Bond Street | New Bond Street | Old Bond Street
+2 Piccadilly
+2 The Mall | The Mall London
+2 Fleet Street
+2 Park Lane
+2 Portobello Road
+2 Penny Lane
+2 Bourke Street | Bourke Street Mall
+2 George Street | George Street Sydney
+2 Pitt Street | Pitt Street Mall
+2 Collins Street
+2 Parramatta Road
+2 Hume Highway | Hume Motorway
+2 Pacific Highway | Pacific Motorway
+2 Kokoda Track | Kokoda Trail
+2 Silk Road | Silk Route
+2 Appian Way | Via Appia | Via Appia Antica
+2 Autobahn
+2 La Rambla | Las Ramblas | The Ramblas | Rambla
+2 Royal Mile
+2 Madison Avenue | Madison Ave
+2 Park Avenue | Park Ave
+2~ Times Square :: A square on Broadway, not quite a street. The deep counts it anyway.
+2~ Red Square :: A square, not a street. The deep lets the Kremlin's doorstep through.
+2~ Piccadilly Circus :: A road junction more than a street. Counted.
+2~ Shibuya Crossing | Shibuya Scramble :: A crossing, not a street. Close enough for the deep.
+2~ Sesame Street :: Only on television, but the deep grew up watching it. Counted.
+2~ Coronation Street :: A street from television, not a real one. The deep counts it.
+2~ Ramsay Street :: Neighbours films it in a real Melbourne court with a different name. The deep counts it.
+2~ Privet Drive :: A street from a book, but a famous one. The deep counts it.
+2~ Yellow Brick Road :: A road from a story. The deep follows it all the same.
+2~ Wisteria Lane :: A street from television. Counted.
+2~ Diagon Alley :: A wizarding street from a book. The deep counts it.
+3 Beale Street
+3 Whitehall
+3 Savile Row | Saville Row
+3 King's Road | Kings Road
+3 Shaftesbury Avenue
+3 Chapel Street
+3 Lygon Street
+3 Swanston Street
+3 St Kilda Road
+3 King Street | King Street Newtown
+3 Hay Street | Hay Street Mall
+3 Rundle Mall | Rundle Street
+3 Queen Street Mall | Queen Street
+3 Stuart Highway | The Track
+3 Eyre Highway
+3 Bruce Highway
+3 Princes Highway
+3 Anzac Parade
+3 Macquarie Street
+3 Martin Place
+3 Elizabeth Street
+3 Trans-Canada Highway
+3 Pan-American Highway | Pan American Highway
+3 Grafton Street
+3 O'Connell Street | Oconnell Street
+3 Princes Street | Princes St
+3 Unter den Linden
+3 Kurfürstendamm | Kurfurstendamm | Ku'damm | Kudamm
+3 Nevsky Prospect | Nevsky Prospekt
+3 Via del Corso
+3 Rue de Rivoli
+3 Avenue Montaigne
+3 Promenade des Anglais
+3 La Croisette | Boulevard de la Croisette
+3 Avenida Paulista
+3 Avenida 9 de Julio | 9 de Julio Avenue | Nueve de Julio
+3 Orchard Road
+3 Khao San Road | Khaosan Road | Khao San
+3 Nathan Road
+3 The Bund
+3 Chandni Chowk
+3 Marine Drive
+3 Istiklal Avenue | Istiklal Street | İstiklal Caddesi | Istiklal
+3 Haight-Ashbury | Haight Street | Haight Ashbury
+3 Michigan Avenue | Magnificent Mile
+3 Lake Shore Drive
+3 Mulholland Drive | Mulholland Dr
+3 Lexington Avenue
+3 Bowery | The Bowery
+3 Canal Street
+3 Ocean Drive
+3 Fosse Way
+3 Watling Street
+3 Inca Trail | Inca Road | Qhapaq Ñan | Qhapaq Nan
+3 Camino de Santiago | Way of St James | Camino
+3 Oregon Trail
+3 Stelvio Pass | Passo dello Stelvio
+3 Atlantic Road | Atlanterhavsveien
+3 Trollstigen | Troll's Path | Trolls Path
+3 North Yungas Road | Yungas Road | Death Road
+3 The Shambles | Shambles
+3 Gibb River Road
+3 Birdsville Track
+3 Oodnadatta Track
+3 Canning Stock Route
+3 Lambton Quay
+3 Cuba Street
+3 Karangahape Road | K Road
+4 Arbat | Arbat Street
+4 Paseo de la Reforma | Reforma
+4 Wangfujing | Wangfujing Street
+4 Rajpath | Kartavya Path
+4 Hollywood Road
+4 Chuo Dori | Chuo-dori
+4 Avenida Atlântica | Avenida Atlantica
+4 Bleecker Street
+4 Mulberry Street
+4 Duval Street
+4 Electric Avenue
+4 Boulevard Saint-Germain | Boulevard St Germain | Saint-Germain
+4 Rue Saint-Honoré | Rue Saint Honore
+4 Karl Johans gate | Karl Johan
+4 Strøget | Stroget
+4 Damrak
+4 Kalverstraat
+4 Andrássy Avenue | Andrassy Avenue | Andrássy út | Andrassy ut
+4 Via Dolorosa
+4 Transfăgărășan | Transfagarasan
+4 Karakoram Highway
+4 Road of Bones | Kolyma Highway
+4 Going-to-the-Sun Road | Going to the Sun Road
+4 Blue Ridge Parkway
+4 Overseas Highway
+4 Natchez Trace Parkway | Natchez Trace
+4 Alaska Highway | Alcan Highway | Alcan
+4 Dalton Highway
+4 Lincoln Highway
+4 Ring Road | Route 1 Iceland | Hringvegur
+4 Grand Trunk Road | GT Road
+4 Ho Chi Minh Trail
+4 Burma Road
+4 Via Egnatia
+4 Ermine Street
+4 Santa Fe Trail
+4 Gunbarrel Highway
+4 Savannah Way
+4 Bells Line of Road
+4 Great Alpine Road
+4 Waterfall Way
+4 Brunswick Street
+4 Acland Street
+4 Hindley Street
+4 Jetty Road
+4 Northbourne Avenue
+4 Queen Street Auckland
+5 Royal Road | Persian Royal Road
+5 Via Flaminia
+5 Via Aurelia
+5 Icknield Way
+5 Ridgeway | The Ridgeway
+5 Sweet Track
+5 Rue Crémieux | Rue Cremieux
+5 Elfreth's Alley | Elfreths Alley
+5 Acorn Street
+6 Baldwin Street :: This Dunedin street is listed by Guinness as the world's steepest. A Welsh lane took the title in 2019, but Baldwin won it back in 2020.
+6 Spreuerhofstraße | Spreuerhofstrasse | Spreuerhof Street :: A lane in Reutlingen, Germany, listed by Guinness as the narrowest street on Earth, just 31 centimetres wide at its tightest.
+x Street | Road | Avenue | Highway | Lane | Boulevard | Freeway | Motorway :: Which one? The deep wants a name.
+x Big Ben | Eiffel Tower | Statue of Liberty | Brooklyn Bridge | Golden Gate Bridge | Harbour Bridge :: A landmark, not a street.

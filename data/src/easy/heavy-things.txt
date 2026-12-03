@@ -1,0 +1,74 @@
+id: heavy-things
+text: Name something that is heavy.
+category: misc
+flavor: Too heavy to lift, too heavy to float. Heavy things only go one way in the sea, and that is down.
+rules: Anything known for being heavy, as people usually picture it: animals, vehicles, objects or materials.
+---
+1 Elephant | Elephants | Elefant | Elephent | African elephant | Asian elephant
+1 Whale | Whales | Blue whale | Blue whales | Humpback whale | Wale
+1 Car | Cars | Truck | Trucks | Lorry | Semi | Semi-trailer | Road train | Big rig
+1 Rock | Rocks | Boulder | Boulders | Stone | Stones | Big rock
+1 Brick | Bricks | Concrete | Cement | Concrete block | Cinder block | Besser block
+1 Weights | Weight | Dumbbell | Dumbbells | Barbell | Barbells | Kettlebell | Kettlebells | Gym weights | Dumbell
+1 Anvil | Anvils | Anvill
+1 Piano | Pianos | Grand piano | Pianno
+1 Hippo | Hippos | Hippopotamus | Rhino | Rhinos | Rhinoceros
+1 Fridge | Fridges | Refrigerator | Freezer | Washing machine | Dryer | Dishwasher | Frige
+2 Iron | Steel | Metal | Metals | Lead | Gold | Gold bar | Gold bars | Tungsten | Uranium | Osmium
+2 School bag | Schoolbag | Backpack | Heavy backpack | Rucksack
+2 Suitcase | Suitcases | Luggage | Heavy suitcase | Bags | Shopping bags | Groceries | Shopping
+2 Bus | Buses | Train | Trains | Tram | Locomotive | Steam train | Tank | Army tank
+2 Plane | Aeroplane | Airplane | Jumbo jet | Airbus A380 | Boeing 747 | Jet
+2 Ship | Ships | Cruise ship | Oil tanker | Tanker | Container ship | Aircraft carrier | Titanic | Anchor | Anchors
+2 Bulldozer | Digger | Excavator | Crane | Dump truck | Tractor | Steamroller | Road roller | Forklift
+2 Mountain | Mountains | Mount Everest | Everest | Uluru | Ayers Rock | Hill
+2 Planet | Planets | Earth | The Earth | Jupiter | Sun | The Sun | Moon | Star | Stars | Black hole
+2 Building | Buildings | House | Houses | Skyscraper | Skyscrapers | Tower | Castle | Pyramid | Pyramids
+2 Book | Books | Dictionary | Encyclopaedia | Encyclopedia | Textbook | Atlas | Big book
+2 Bowling ball | Bowling balls | Shot put | Shotput | Medicine ball | Cannonball | Cannon ball | Wrecking ball
+2 Giraffe | Giraffes | Bear | Bears | Polar bear | Grizzly bear | Gorilla | Gorillas | Moose | Bison | Buffalo
+2 Cow | Cows | Bull | Bulls | Ox | Horse | Horses | Clydesdale | Camel | Camels
+2 Walrus | Walruses | Elephant seal | Elephant seals | Sea lion | Seal | Manatee | Dugong
+2 Shark | Sharks | Whale shark | Great white shark | Great white | Orca | Killer whale
+2 Dinosaur | Dinosaurs | T. rex | T-rex | Brontosaurus | Argentinosaurus | Diplodocus | Triceratops
+2 Crocodile | Crocodiles | Croc | Saltwater crocodile | Saltie | Alligator
+2 Sumo wrestler | Sumo | Weightlifter | Strongman | Bodybuilder
+2 Couch | Sofa | Furniture | Wardrobe | Bed | Bookcase | Chest of drawers | Table | Desk
+2 Water | Bucket of water | Water bottle | Wet clothes | Wet towel | Wet washing
+2 Sand | Bag of sand | Sandbag | Sandbags | Dirt | Soil | Bag of potatoes | Sack of potatoes | Bag of flour | Bag of rice
+2 Log | Logs | Tree trunk | Tree | Trees | Firewood | Wood | Timber
+2 Safe | Safes | Bank vault | Vault | Treasure chest
+2 Statue | Statues | Marble | Marble statue | Bronze statue | Statue of Liberty | Moai
+2 Television | TV | Old TV | Big TV
+2 Bell | Church bell | Big Ben | Bells
+2 Pot | Cast iron pot | Cast-iron pan | Dutch oven | Camp oven | Saucepan
+2 Hammer | Sledgehammer | Sledge hammer | Mallet | Axe | Toolbox | Tool box
+2 Tyre | Tyres | Tire | Tires | Tractor tyre | Car battery | Battery | Engine | Car engine
+2 Barrel | Barrels | Keg | Kegs | Drum | Oil drum | Water tank
+3 Sleeping baby | Sleeping child | Sleeping toddler | Sleepy kid
+2 Pumpkin | Pumpkins | Giant pumpkin | Watermelon | Watermelons | Jackfruit
+2 Gravel | Coal | Rubble
+2 Ice | Block of ice | Iceberg | Icebergs | Glacier | Snow | Wet snow
+2 Thor's hammer | Mjolnir | Mjölnir | Thor
+2 Armour | Armor | Suit of armour | Knight's armour | Chain mail | Chainmail
+2 Chain | Chains | Ball and chain | Padlock
+2 Weight plates | Plates | Squat rack | Gym equipment
+3~ Heavy heart | Heavy rain | Heavy traffic | Heavy metal | Heavy metal music | Heavy eyelids :: A different kind of heavy, but heavy all the same, so in it goes.
+2 Bag of cement | Cement bag | Bag of fertiliser | Bag of dog food
+2 Snorlax | Hulk | The Hulk
+3 Neutron star | White dwarf | Dwarf star | Supermassive black hole
+3 Mercury | Liquid mercury | Quicksilver
+3 Platinum | Iridium | Plutonium
+3 Granite | Basalt | Marble slab | Bluestone | Sandstone block | Paving stones | Pavers
+3 Pipe organ | Organ | Harp | Double bass | Tuba
+3 Megalodon | Mammoth | Woolly mammoth | Blue whale heart
+3 Sunken treasure | Shipwreck | Shipwrecks | Diving helmet | Diving bell | Deep-sea diving suit
+3 Atlas stone | Atlas stones | Strongman stone | Tractor tyre flip
+3 Monster truck | Monster trucks | Mining truck | Haul truck | Space shuttle | Rocket | Saturn V
+3 Gold nugget | Gold nuggets
+3 Water buffalo | Gaur | Yak | Eland | Kodiak bear | Cape buffalo
+3 Lead apron | X-ray apron | Lead blanket
+3 Bowling pin | Curling stone | Curling stones | Hammer throw | Discus
+6 Welcome Stranger :: The biggest gold nugget ever found, dug up near Moliagul in Victoria in 1869. It weighed about 72 kilograms.
+x Heavy | Heaviest | Weighs | Tonne | Ton | Kilogram | Kilo :: That is the heaviness. What is heavy?
+x Feather | Feathers | Balloon | Leaf | Leaves | Bubble | Tissue | Cotton wool :: Light as anything. That one would float away.

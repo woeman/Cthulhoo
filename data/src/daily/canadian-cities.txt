@@ -1,0 +1,187 @@
+id: canadian-cities
+text: Name a city or town in Canada.
+category: geography
+flavor: Maple leaves on cold black water. Something under the ice keeps a map of every harbour lamp.
+rules: Any city, town or village in Canada, past or present, by its English or French name.
+---
+1 Toronto | T.O. | The 6ix | The Six | Hogtown | Toranto | Tronno
+1 Vancouver | Vancover | Vancouvre | Van City | Vancity
+1 Montreal | Montréal | Montreall | Montrial | Mtl
+1 Ottawa | Ottowa | Otawa | Bytown
+1 Calgary | Calgarry | Cowtown
+1 Quebec City | Québec City | Quebec | Québec | Ville de Québec | Quebeck City
+1 Edmonton | Edmington | City of Champions
+1 Winnipeg | Winnepeg | Winipeg | Winterpeg | The Peg
+2 Halifax | Halifax Nova Scotia
+2 Victoria | Victoria BC
+2 Niagara Falls | Niagra Falls | Niagara
+2 Whistler
+2 Banff
+2 Hamilton | Hamilton Ontario | Steeltown
+2 Regina | Pile of Bones
+2 Saskatoon | Saskatoon Saskatchewan | Toon Town
+2 St. John's | St Johns | Saint John's | St John's Newfoundland
+2 Whitehorse
+2 Yellowknife
+2 Iqaluit | Frobisher Bay
+2 Charlottetown | Charlotte Town
+2 Fredericton | Frederickton
+2 Mississauga | Missisauga | Sauga
+2 Kingston | Kingston Ontario
+2 London | London Ontario
+2 Windsor | Windsor Ontario
+2 Kelowna
+2 Thunder Bay
+3 Saint John | Saint John New Brunswick
+3 Moncton
+3 Sudbury | Greater Sudbury
+3 Brampton
+3 Markham
+3 Surrey | Surrey BC
+3 Burnaby
+3 Richmond | Richmond BC
+3 Laval
+3 Gatineau | Hull
+3 Longueuil
+3 Sherbrooke
+3 Trois-Rivières | Trois Rivieres | Three Rivers
+3 Kitchener | Berlin Ontario
+3 Waterloo | Waterloo Ontario
+3 Guelph
+3 Oshawa
+3 Barrie
+3 Kamloops
+3 Nanaimo
+3 Prince George
+3 Red Deer
+3 Lethbridge
+3 Medicine Hat
+3 Jasper
+3 Lake Louise
+3 Canmore
+3 Fort McMurray | Fort Mac | Wood Buffalo
+3 Churchill | Churchill Manitoba
+3 Dawson City | Dawson
+3 Tofino
+3 Lunenburg
+3 Peggy's Cove | Peggys Cove
+3 Sydney | Sydney Nova Scotia
+3 Corner Brook
+3 Gander
+3 Brandon
+3 Moose Jaw
+3 Prince Albert
+3 Sault Ste. Marie | Sault Ste Marie | Sault Sainte Marie | The Soo
+3 North Bay
+3 Peterborough | Peterborough Ontario
+3 St. Catharines | St Catharines | Saint Catharines
+3 Stratford | Stratford Ontario
+3 Kingsville
+3 Tadoussac
+3 Saguenay | Chicoutimi
+3 Rimouski
+3 Gaspé | Gaspe
+4 Inuvik
+4 Tuktoyaktuk | Tuk
+4 Rankin Inlet
+4 Cambridge Bay
+4 Pond Inlet
+4 Resolute | Resolute Bay
+4 Alert
+4 Grise Fiord | Grise Ford
+4 Flin Flon
+4 Thompson | Thompson Manitoba
+4 The Pas
+4 Gimli
+4 Steinbach
+4 Swift Current
+4 Estevan
+4 North Battleford
+4 Yorkton
+4 Grande Prairie
+4 Drumheller
+4 Wetaskiwin
+4 Vegreville
+4 Penticton
+4 Vernon | Vernon BC
+4 Prince Rupert
+4 Port Hardy
+4 Squamish
+4 Revelstoke
+4 Nelson | Nelson BC
+4 Cranbrook
+4 Abbotsford
+4 Chilliwack
+4 Coquitlam
+4 Delta | Delta BC
+4 Langley | Langley BC
+4 Haines Junction
+4 Watson Lake
+4 Hay River
+4 Fort Smith
+4 Labrador City
+4 Happy Valley-Goose Bay | Goose Bay | Happy Valley Goose Bay
+4 Grand Falls-Windsor | Grand Falls Windsor
+4 Twillingate
+4 Truro | Truro Nova Scotia
+4 Wolfville
+4 Antigonish
+4 Yarmouth | Yarmouth Nova Scotia
+4 Summerside
+4 Cavendish
+4 Bathurst | Bathurst New Brunswick
+4 Edmundston
+4 Miramichi
+4 Shediac
+4 Baie-Comeau | Baie Comeau
+4 Sept-Îles | Sept-Iles | Sept Iles
+4 Val-d'Or | Val d'Or | Val dOr
+4 Rouyn-Noranda | Rouyn Noranda
+4 Drummondville
+4 Granby | Granby Quebec
+4 Lévis | Levis
+4 Mont-Tremblant | Mont Tremblant
+4 Timmins
+4 Kenora
+4 Moosonee
+4 Cornwall | Cornwall Ontario
+4 Belleville
+4 Brantford
+4 Sarnia
+4 Niagara-on-the-Lake | Niagara on the Lake
+4 Collingwood
+4 Huntsville | Huntsville Ontario
+4 Orillia
+4 Cambridge | Cambridge Ontario
+4 Perth | Perth Ontario
+4 Paris | Paris Ontario
+4 Woodstock | Woodstock Ontario
+5 Kuujjuaq
+5 Salluit
+5 Arviat
+5 Baker Lake
+5 Kugluktuk
+5 Igloolik
+5 Old Crow
+5 Carcross
+5 Norman Wells
+5 Uranium City
+5 Kitimat
+5 Stewart | Stewart BC
+5 Lytton
+5 Wawa
+5 Elliot Lake
+5 Kapuskasing
+5 Asbestos | Val-des-Sources
+5 Chibougamau
+5 Percé | Perce
+5 Channel-Port aux Basques | Port aux Basques
+5 L'Anse aux Meadows | Lanse aux Meadows
+5 Lloydminster
+5 Vulcan | Vulcan Alberta
+5 Moose Factory
+6 Saint-Louis-du-Ha! Ha! | Saint Louis du Ha Ha | St-Louis-du-Ha! Ha! | Saint-Louis-du-Ha Ha :: A Quebec parish whose name holds two exclamation marks. A haha is an old word for a hidden ditch or dead end in the land.
+x Canada | City | Town | Province :: Which one? The deep wants a town's name.
+x Ontario | British Columbia | Alberta | Manitoba | Saskatchewan | Nova Scotia | New Brunswick | Yukon | Nunavut | Northwest Territories | Newfoundland | Prince Edward Island | PEI :: A province or territory, not a city. Which town in it?
+x Seattle | Detroit | Buffalo | Chicago | Boston | Anchorage | Juneau | Minneapolis :: A North American city, but south of the border, not in Canada.
+x Niagara River | St Lawrence | Hudson Bay | Lake Ontario | Rocky Mountains | Rockies :: A river, bay, lake or range, not a town.

@@ -1,0 +1,73 @@
+id: japanese-prefectures
+text: Name a prefecture of Japan.
+category: geography
+flavor: Forty-seven lanterns float along a long chain of islands. The trench beside them is ours.
+rules: Any of Japan's 47 prefectures today, with or without -ken, -fu, -to or -do. Some old names also count.
+---
+1 Tokyo | Tōkyō | Tokyo-to | Tokyo Metropolis | Tokio | Tokyo Prefecture
+1 Osaka | Ōsaka | Osaka-fu | Oosaka | Osaka Prefecture
+1 Kyoto | Kyōto | Kyoto-fu | Kioto | Kyoto Prefecture
+1 Hokkaido | Hokkaidō | Hokaido | Hokkaido-do | Hokkaidou
+1 Okinawa | Okinawa-ken | Okinowa | Okinawa Prefecture
+1 Hiroshima | Hiroshima-ken | Hiroshima Prefecture
+2 Nagasaki | Nagasaki-ken
+2 Fukuoka | Fukuoka-ken
+2 Kanagawa | Kanagawa-ken | Kanagowa
+2 Nara | Nara-ken
+2 Hyogo | Hyōgo | Hyougo | Hyogo-ken
+2 Aichi | Aichi-ken
+2 Chiba | Chiba-ken
+2 Saitama | Saitama-ken
+2 Fukushima | Fukushima-ken
+2 Nagano | Nagano-ken
+2 Shizuoka | Shizuoka-ken | Shizouka
+2 Miyagi | Miyagi-ken
+2 Niigata | Niigata-ken | Nigata
+2 Kagoshima | Kagoshima-ken
+2 Kumamoto | Kumamoto-ken
+3 Okayama | Okayama-ken
+3 Ishikawa | Ishikawa-ken
+3 Gifu | Gifu-ken
+3 Mie | Mie-ken
+3 Yamanashi | Yamanashi-ken
+3 Aomori | Aomori-ken
+3 Akita | Akita-ken
+3 Iwate | Iwate-ken
+3 Yamagata | Yamagata-ken
+3 Tochigi | Tochigi-ken
+3 Ibaraki | Ibaraki-ken
+3 Gunma | Gumma | Gunma-ken
+3 Shiga | Shiga-ken
+3 Wakayama | Wakayama-ken
+3 Yamaguchi | Yamaguchi-ken
+3 Oita | Ōita | Ooita | Oita-ken
+3 Miyazaki | Miyazaki-ken
+4 Ehime | Ehime-ken
+4 Kagawa | Kagawa-ken
+4 Kochi | Kōchi | Kouchi | Kochi-ken
+4 Tokushima | Tokushima-ken
+4 Saga | Saga-ken
+4 Shimane | Shimane-ken
+4 Tottori | Tottori-ken
+4 Toyama | Toyama-ken
+4 Fukui | Fukui-ken
+5 Tokyo-fu | Tokyo Fu
+4~ Ryukyu | Ryukyu Islands | Ryūkyū | Ryukyu Domain | Ryukyu Kingdom :: The old island kingdom that became Okinawa. The deep counts it.
+4~ Edo :: Tokyo's old name, from before it was a prefecture. The deep remembers and counts it.
+4~ Satsuma :: An old province and domain, now Kagoshima. The deep is generous with samurai.
+4~ Choshu | Chōshū :: An old samurai domain, now Yamaguchi. Counted, with a bow.
+4~ Musashi :: An old province now shared by Tokyo, Saitama and Kanagawa. Close enough.
+4~ Tosa :: An old province, now Kochi. The deep counts it.
+4~ Echigo :: An old province, now Niigata. Counted.
+4~ Shinano :: An old province, now Nagano. Counted.
+4~ Owari :: An old province, now part of Aichi. Counted.
+4~ Mutsu :: A huge old northern province, now split among several prefectures. The deep counts it.
+4~ Yamato :: The old province around Nara, and an old name for Japan itself. Counted.
+4~ Izumo :: An old province, now part of Shimane. Counted.
+6 Karafuto | Karafuto Prefecture :: Japan held southern Sakhalin from 1905 and made it a home prefecture in 1943. Soviet forces took it in 1945, and it is part of Russia today.
+x Japan | Nippon | Nihon | Prefecture :: Which one? The deep wants a name.
+x Honshu | Kyushu | Shikoku | Mount Fuji | Fuji :: A main island or a mountain, not a prefecture.
+x Kanto | Kansai | Tohoku | Chubu | Chugoku | Kinki | Kanto Plain :: A region made of several prefectures. Which one?
+x Yokohama | Kobe | Naha | Kawasaki | Kitakyushu :: A big city whose prefecture has a different name. Which prefecture?
+x Shinjuku | Shibuya | Akihabara | Ginza | Harajuku | Roppongi :: A Tokyo neighbourhood, not a prefecture.
+x Seoul | Busan | Taipei | Jeju | Guam :: Near Japan, but not one of its prefectures.

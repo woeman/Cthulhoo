@@ -1,0 +1,67 @@
+id: indian-states
+text: Name a state or union territory of India.
+category: geography
+flavor: Monsoon rain drums on a thousand rooftops, then runs down every river to the sea, and to us.
+rules: Any of India's states or union territories, today or in the past, by its current or older name.
+---
+1 Kerala | Keral | Kerela | Keralam
+1 Goa
+1 Rajasthan | Rajastan | Rajputana
+1 Punjab | Panjab | Punjab India
+1 Tamil Nadu | Tamilnadu | Tamil Naadu | Madras State
+1 Maharashtra | Maharastra | Maharashtr | Maharashtra State
+1 Gujarat | Gujrat | Gujerat
+1 Uttar Pradesh | UP | U.P. | United Provinces | Utter Pradesh
+1 Jammu and Kashmir | Jammu & Kashmir | J&K | Kashmir | Jammu
+2 West Bengal | Bengal | Paschimbanga | Paschim Banga
+2 Karnataka | Mysore State | Mysore | Karnatak
+2 Bihar | Behar
+2 Assam | Asom
+2 Delhi | New Delhi | National Capital Territory | NCT of Delhi | Dilli
+2 Andhra Pradesh | Andhra | AP
+2 Telangana | Telengana
+2 Madhya Pradesh | MP | M.P. | Madya Pradesh | Central Provinces and Berar | Central Provinces
+2 Himachal Pradesh | Himachal | HP
+2 Uttarakhand | Uttaranchal | Uttrakhand
+2 Odisha | Orissa | Odisa
+2 Sikkim
+2 Haryana | Hariyana
+2 Ladakh | Laddakh
+2 Andaman and Nicobar Islands | Andaman Islands | Andamans | Nicobar Islands | Andaman & Nicobar
+3 Jharkhand | Jarkhand
+3 Chhattisgarh | Chattisgarh | Chhatisgarh | Chattisgar
+3 Manipur
+3 Meghalaya | Meghalya
+3 Nagaland
+3 Mizoram
+3 Tripura
+3 Arunachal Pradesh | Arunachal | North-East Frontier Agency | NEFA
+3 Puducherry | Pondicherry | Pondy | Puduchery
+3 Chandigarh
+3 Lakshadweep | Laccadive Islands | Laccadives | Lakshadweep Islands
+4 Dadra and Nagar Haveli and Daman and Diu | Dadra and Nagar Haveli | Daman and Diu | Daman | Diu | Dadra
+5 Bombay State
+5 Hyderabad State
+5 Travancore-Cochin | Travancore Cochin | Travancore
+5 Saurashtra | Saurashtra State
+5 Coorg State | Coorg | Kodagu
+5 Vindhya Pradesh
+5 Madhya Bharat
+5 Ajmer State | Ajmer-Merwara
+5 Bhopal State
+5 Kutch State | Kutch | Kachchh
+5 Bilaspur State
+5 Goa, Daman and Diu
+5 East Punjab
+4~ Bombay Presidency :: A province of British India, before the states of today. The deep counts the old map.
+4~ Madras Presidency :: A province of British India that became Madras State. Close enough for the deep.
+4~ Bengal Presidency :: British India's biggest province, later split. The deep lets it through.
+4~ Baroda | Vadodara State :: A princely state ruled by a maharaja, not a state of the republic. The deep bows and counts it.
+4~ Gwalior | Gwalior State :: A princely state, now part of Madhya Pradesh. Counted, with a royal wave.
+4~ Jaipur State :: A princely state, now part of Rajasthan. The deep counts it.
+6 Patiala and East Punjab States Union | PEPSU | Patiala :: A state from 1948 to 1956, stitched together from eight princely states ruled by maharajas. It then joined Punjab.
+x India | Bharat | Hindustan :: The whole country, not one state. Which one?
+x Mumbai | Bangalore | Bengaluru | Kolkata | Calcutta | Chennai | Agra | Varanasi | Kochi | Lucknow | Pune | Ahmedabad :: A city, not a state. Which state is it in?
+x Nepal | Bhutan | Bangladesh | Sri Lanka | Tibet | Pakistan | Sindh | Balochistan :: A neighbour of India, not one of its states.
+x Ganges | Ganga | Himalayas | Thar | Deccan | Western Ghats :: A river, desert, plateau or range, not a state.
+x Kanpur | Indore | Nagpur :: A big city, but not a state.

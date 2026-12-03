@@ -1,0 +1,204 @@
+id: scottish-towns
+text: Name a city, town or village in Scotland.
+category: geography
+flavor: Mist on the firth, a piper on the shore, and something old stirring in the cold loch below.
+rules: Any city, town, village or island settlement in Scotland, by its English, Scots or Gaelic name.
+---
+1 Edinburgh | Edinburough | Edinborough | Edinborgh | Edinburg | Auld Reekie | Dùn Èideann
+1 Glasgow | Glasgae | Glesga | Glesca | Glaschu
+1 Aberdeen | Granite City | Aiberdeen
+1 Dundee
+1 Inverness | Inverniss | Inbhir Nis
+1 St Andrews | St. Andrews | Saint Andrews
+1 Stirling | Sterling
+1 Perth | Perth Scotland
+2 Fort William
+2 Oban
+2 Paisley
+2 Ayr
+2 Dumfries
+2 Falkirk
+2 Dunfermline
+2 Kirkcaldy | Lang Toun
+2 Kilmarnock | Killie
+2 Greenock
+2 Elgin
+2 Aviemore
+2 Portree
+2 Stornoway | Steòrnabhagh
+2 Kirkwall
+2 Lerwick
+2 Pitlochry
+2 Gretna Green | Gretna
+2 John o' Groats | John o Groats | John O'Groats
+2 Livingston
+2 East Kilbride
+2 Cumbernauld
+2 Hamilton | Hamilton Scotland
+2 Motherwell
+2 Musselburgh
+2 Peebles
+2 Melrose
+2 Ullapool
+2 Thurso
+2 Wick
+2 Nairn
+3 Coatbridge
+3 Airdrie
+3 Clydebank
+3 Dumbarton
+3 Helensburgh
+3 Largs
+3 Irvine
+3 Troon
+3 Prestwick
+3 Girvan
+3 Stranraer
+3 Kirkcudbright
+3 Castle Douglas
+3 Lockerbie
+3 Moffat
+3 Hawick
+3 Galashiels | Gala
+3 Kelso
+3 Jedburgh
+3 Selkirk
+3 Eyemouth
+3 North Berwick
+3 Dunbar
+3 Haddington
+3 Dalkeith
+3 Penicuik
+3 Linlithgow
+3 Bo'ness | Borrowstounness | Boness
+3 Grangemouth
+3 Alloa
+3 Dunblane
+3 Callander
+3 Crieff
+3 Auchterarder
+3 Arbroath
+3 Montrose
+3 Forfar
+3 Brechin
+3 Carnoustie
+3 Stonehaven
+3 Peterhead
+3 Fraserburgh | The Broch
+3 Banff | Banff Scotland
+3 Huntly
+3 Forres
+3 Lossiemouth
+3 Dingwall
+3 Tain
+3 Dornoch
+3 Kyle of Lochalsh
+3 Mallaig
+3 Tobermory
+3 Glencoe | Glen Coe
+3 Kingussie
+3 Braemar
+3 Ballater
+3 Glenrothes
+3 Leven
+3 Anstruther
+3 St Monans | St Monance
+3 Crail
+3 Cupar
+3 Burntisland
+3 Kinross
+3 Rothesay
+3 Campbeltown
+3 Inveraray
+3 Lochgilphead
+3 Brodick
+3 Millport
+3 Leith
+3 Portobello
+4 Plockton
+4 Applecross
+4 Durness
+4 Tongue
+4 Lochinver
+4 Gairloch
+4 Golspie
+4 Brora
+4 Helmsdale
+4 Dunvegan
+4 Uig
+4 Broadford
+4 Tarbert
+4 Castlebay
+4 Lochboisdale
+4 Lochmaddy
+4 Balivanich
+4 Stromness
+4 Scalloway
+4 Bowmore
+4 Port Ellen
+4 Craighouse
+4 Scourie
+4 Kinlochleven
+4 Tyndrum
+4 Crianlarich
+4 Killin
+4 Aberfeldy
+4 Dunkeld
+4 Blairgowrie
+4 Kirriemuir
+4 Grantown-on-Spey | Grantown on Spey | Grantown
+4 Tomintoul
+4 Dufftown
+4 Portsoy
+4 Ellon
+4 Inverurie
+4 Turriff
+4 Wanlockhead
+4 Leadhills
+4 Biggar
+4 Lanark
+4 New Lanark
+4 Culross
+4 Falkland
+4 Pittenweem
+4 Elie
+4 Comrie
+4 Doune
+4 Strathaven
+4 Cromarty
+4 Fortrose
+4 Beauly
+4 Drumnadrochit
+4 Fort Augustus
+4 Spean Bridge
+4 Glenfinnan
+4 Arisaig
+4 Lochcarron
+5 Baltasound
+5 Fionnphort
+5 Inverie
+5 Kinloch | Kinloch Rùm
+5 Lybster
+5 Bettyhill
+5 Achiltibuie
+5 Kilchoan
+5 Port Charlotte
+5 Portnahaven
+5 Gatehouse of Fleet
+5 Whithorn
+5 Wigtown
+5 Newton Stewart
+5 Ecclefechan
+5 Langholm
+5 Carrbridge
+5 Findhorn
+5 Pennan
+5 Crovie
+5 Catterline
+5 Auchtermuchty
+5 Ecclesmachan
+6 Dull :: A Perthshire village paired since 2012 with Boring in Oregon, and later with Bland Shire in New South Wales. Together they make a cheerful trio.
+x Scotland | Alba | Caledonia | Highlands | Lowlands | Borders | Hebrides | Orkney | Shetland | Skye | Isle of Skye | Fife | Argyll :: A country, region or island, not a town. Which town?
+x Loch Ness | Loch Lomond | Ben Nevis | Firth of Forth | River Clyde | River Tay | Cairngorms :: A loch, mountain, firth or river, not a town.
+x London | Manchester | Newcastle | Carlisle | Belfast | Cardiff | Berwick-upon-Tweed | Berwick :: A fine town, but not in Scotland.
+x Balmoral | Edinburgh Castle | Eilean Donan | Stirling Castle :: A castle, not a town.

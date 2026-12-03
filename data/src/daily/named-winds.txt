@@ -1,0 +1,113 @@
+id: named-winds
+text: Name a wind with its own name.
+category: science
+flavor: Some winds have names, and sailors learned them all. The ones that blow over the trench are never spoken.
+rules: Any named local, regional or global wind, or a well-known wind system, from anywhere in the world.
+---
+1 Trade winds | Trade wind | Trades | Easterlies
+1 Monsoon | Monsoons
+1 Westerlies | Prevailing westerlies | Westerly
+1 Roaring Forties | Roaring 40s
+1 Sirocco | Scirocco | Siroco
+1 Mistral
+1 Jet stream | Jet streams
+1 Southerly buster | Southerly | Southerly Buster
+2 Fremantle Doctor | The Doctor | Freo Doctor
+2 Chinook | Snow eater
+2 Santa Ana winds | Santa Ana | Santa Anas
+2 Föhn | Foehn | Fohn | Föhn wind
+2 Harmattan
+2 Khamsin | Khamseen | Chamsin
+2 Simoom | Simoon | Samiel
+2 Haboob
+2 Bora | Bura
+2 Levanter | Levante
+2 Tramontane | Tramontana
+2 Meltemi | Etesian winds | Etesians
+2 Furious Fifties | Furious 50s
+2 Screaming Sixties | Shrieking Sixties
+2 Doldrums | Intertropical Convergence Zone | ITCZ
+2 Horse latitudes
+2 Polar easterlies
+2 Brickfielder
+2 Nor'wester | Canterbury nor'wester | Norwester | Nor wester
+2 Nor'easter | Noreaster | Northeaster
+2 Katabatic wind | Katabatic | Katabatic winds
+2 Sea breeze | Land breeze
+2 Polar vortex
+2 Norther | Texas norther | Blue norther
+2 Zephyr | Zephyrus
+3 Leveche
+3 Ghibli | Gibli
+3 Shamal
+3 Sharav
+3 Loo | Loo wind
+3 Willy-willy | Willy willy | Willy-willies
+3+ Boreas | Notus / Notos | Eurus / Euros
+3 Kalbaishakhi | Nor'wester of Bengal | Kal Baisakhi
+3 Elephanta | Elephanta wind
+3 Amihan
+3 Habagat
+3 Kona wind | Kona
+3 Pineapple Express
+3 Diablo wind | Diablo
+3 Sundowner | Sundowner wind
+3 Williwaw
+3 Taku wind | Taku
+3 Squamish wind | Squamish
+3 Wreckhouse wind | Wreckhouse
+3 Les Suêtes | Les Suetes | Suete
+3 Alberta clipper
+3 Zonda | Viento Zonda
+3 Pampero
+3 Sudestada
+3 Puelche
+3 Surazo
+3 Papagayo
+3 Tehuantepecer | Tehuano
+3 Bise | Bise noire
+3 Gregale | Grigal | Euroclydon
+3 Libeccio
+3 Ostro
+3 Maestrale | Maestro
+3 Vardar wind | Vardarac
+3 Košava | Kosava
+3 Piteraq
+3 Oroshi | Rokko oroshi
+3 Yamase
+3 Karaburan | Black buran
+3 Buran
+3 Purga
+3 Sarma
+3 Afghanets | Afghan wind
+3 Berg wind
+3 Cape Doctor | Southeaster
+5 Bohorok
+5 Matanuska wind
+5 Knik wind
+4 Mono wind
+5 Washoe Zephyr
+4 Joran
+4 Vent du Midi
+4 Autan | Vent d'autan
+5 Marin
+5 Lombarde
+4 Ponente
+4 Garbí | Garbi
+4 Xaloc
+4 Poniente
+4 Terral
+4 Solano
+4 Vendavales | Vendaval
+5 Bayamo
+5 Virazon
+5 Tivano
+5 Breva
+4 Ora
+5 Pelèr
+6 Helm wind | Helm Wind | The Helm :: A fierce wind roaring down Cross Fell in Cumbria, often called the only British wind with its own name. A bar of cloud, the helm, hangs above it.
+6 Wind of 120 days | Sistan wind | 120-day wind :: A summer wind that blows across the Sistan basin of Iran and Afghanistan for about four months, once used to turn ancient windmills.
+3~ Hurricane | Cyclone | Typhoon | Tornado :: A kind of storm, not a wind with its own name. The deep counts the howl anyway.
+x Wind | Winds | Storm | Draught | Draft | Air | Breeze | Gale | Gust | Squall :: A kind of wind, not one with a name. Which one?
+x Beaufort scale | Anemometer | Windsock | Weather vane :: A way to measure wind, not a named wind.
+x Aeolus | Fujin | Vayu :: A god who keeps the winds, not a wind itself.

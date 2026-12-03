@@ -1,0 +1,84 @@
+id: dr-seuss-books
+text: Name a Dr Seuss book.
+category: culture
+flavor: One fish, two fish, and something far bigger in the dark. The deep rhymes too, when it wants to.
+rules: Any book written by Theodor Geisel, under Dr Seuss or his other pen names, by title or a clear short form.
+---
+1 The Cat in the Hat | Cat in the Hat | The Cat and the Hat | Cat in a Hat
+1 Green Eggs and Ham | Green Eggs & Ham | Green Eggs n Ham | Green Egg and Ham
+1 How the Grinch Stole Christmas! | How the Grinch Stole Christmas | The Grinch | Grinch | The Grinch Who Stole Christmas | The Grinch That Stole Christmas
+1 The Lorax | Lorax
+1 Oh, the Places You'll Go! | Oh the Places You'll Go | Oh the Places You Will Go | Oh the Places Youll Go | The Places You'll Go
+1 One Fish Two Fish Red Fish Blue Fish | One Fish Two Fish | One Fish, Two Fish, Red Fish, Blue Fish | 1 Fish 2 Fish
+1 Horton Hears a Who! | Horton Hears a Who | Horton Hears A Hoo
+1 Fox in Socks | Fox in Sox
+2 Hop on Pop | Hop On Pop
+2 The Cat in the Hat Comes Back | Cat in the Hat Comes Back
+2 Horton Hatches the Egg | Horton Hatches an Egg | Horton Hatches the Egg!
+2 The Sneetches and Other Stories | The Sneetches | Sneetches
+2 Yertle the Turtle and Other Stories | Yertle the Turtle | Yertle | Yurtle the Turtle
+2 Dr. Seuss's ABC | Dr Seuss's ABC | Dr Seuss ABC | ABC | Seuss ABC
+2 The Foot Book | Foot Book
+2 There's a Wocket in My Pocket! | There's a Wocket in My Pocket | Wocket in My Pocket | Theres a Wocket in My Pocket
+2 Oh, the Thinks You Can Think! | Oh the Thinks You Can Think | The Thinks You Can Think
+2 Mr. Brown Can Moo! Can You? | Mr Brown Can Moo | Mr Brown Can Moo Can You
+2 Happy Birthday to You! | Happy Birthday to You
+2 I Can Read with My Eyes Shut! | I Can Read With My Eyes Shut
+2 If I Ran the Zoo
+2 If I Ran the Circus
+2 Dr. Seuss's Sleep Book | Dr Seuss's Sleep Book | Sleep Book | The Sleep Book
+2 And to Think That I Saw It on Mulberry Street | And to Think I Saw It on Mulberry Street | Mulberry Street
+2 Did I Ever Tell You How Lucky You Are? | Did I Ever Tell You How Lucky You Are | How Lucky You Are
+2 Marvin K. Mooney Will You Please Go Now! | Marvin K Mooney Will You Please Go Now | Marvin K Mooney
+2 The Butter Battle Book | Butter Battle Book
+2 Oh Say Can You Say? | Oh Say Can You Say
+2 Ten Apples Up on Top! | Ten Apples Up on Top | 10 Apples Up on Top | Ten Apples Up On Top
+2 My Many Colored Days | My Many Coloured Days
+2 What Pet Should I Get? | What Pet Should I Get
+2~ Horton | Horton the Elephant :: The elephant stars in two books, so the deep gives you this one.
+3 The 500 Hats of Bartholomew Cubbins | 500 Hats of Bartholomew Cubbins | The Five Hundred Hats of Bartholomew Cubbins | Bartholomew Cubbins
+3 Bartholomew and the Oobleck | Oobleck
+3 McElligot's Pool | McElligots Pool | McElligott's Pool
+3 Thidwick the Big-Hearted Moose | Thidwick | Thidwick the Big Hearted Moose
+3 Scrambled Eggs Super! | Scrambled Eggs Super
+3 On Beyond Zebra! | On Beyond Zebra
+3 I Had Trouble in Getting to Solla Sollew | Solla Sollew | I Had Trouble Getting to Solla Sollew
+3 Hunches in Bunches
+3 You're Only Old Once! | You're Only Old Once | Youre Only Old Once
+3 Daisy-Head Mayzie | Daisy Head Mayzie
+3 Hooray for Diffendoofer Day! | Hooray for Diffendoofer Day | Diffendoofer Day
+3 I Can Lick 30 Tigers Today! and Other Stories | I Can Lick 30 Tigers Today | I Can Lick Thirty Tigers Today
+3 The Shape of Me and Other Stuff | The Shape of Me
+3 Great Day for Up! | Great Day for Up
+3 I Am Not Going to Get Up Today! | I Am Not Going to Get Up Today
+3 My Book About Me | My Book About ME
+3 The Eye Book | Eye Book
+3 The Tooth Book | Tooth Book
+3 Wacky Wednesday
+3 I Wish That I Had Duck Feet | I Wish I Had Duck Feet
+3 Would You Rather Be a Bullfrog? | Would You Rather Be a Bullfrog
+3 Come Over to My House
+3 The Bippolo Seed and Other Lost Stories | The Bippolo Seed | Bippolo Seed
+3 Horton and the Kwuggerbug and More Lost Stories | Horton and the Kwuggerbug
+3 The Cat in the Hat Songbook | Cat in the Hat Songbook
+4 The King's Stilts | King's Stilts | The Kings Stilts
+4 The Cat's Quizzer | Cat's Quizzer
+4 I Can Draw It Myself
+4 I Can Write! | I Can Write
+4 In a People House
+4 The Many Mice of Mr. Brice | The Many Mice of Mr Brice
+4 Hooper Humperdink...? Not Him! | Hooper Humperdink Not Him | Hooper Humperdink
+4 Please Try to Remember the First of Octember! | Please Try to Remember the First of Octember | The First of Octember
+4 Maybe You Should Fly a Jet! Maybe You Should Be a Vet! | Maybe You Should Fly a Jet | Maybe You Should Be a Vet
+4 Because a Little Bug Went Ka-Choo! | Because a Little Bug Went Ka-Choo | Because a Little Bug Went Kachoo
+4 Dr. Seuss's Horse Museum | Dr Seuss's Horse Museum | Horse Museum
+5 The Seven Lady Godivas | Seven Lady Godivas
+3+~ Gertrude McFuzz | The Big Brag | The Zax | Too Many Daves | What Was I Scared Of? / What Was I Scared Of / Pale Green Pants :: A story inside a Seuss collection rather than a book of its own. The deep lets it in.
+6 Gerald McBoing Boing | Gerald McBoing-Boing :: A Seuss story about a boy who speaks only in sound effects. Its 1950 cartoon won an Oscar, and a Little Golden Book followed in 1952.
+x Are You My Mother? | Are You My Mother | Go, Dog. Go! | Go Dog Go | Put Me in the Zoo | A Fly Went By | Sam and the Firefly :: A Beginner Book that looks like Seuss, but someone else wrote it.
+x The Berenstain Bears | Berenstain Bears | The Big Honey Hunt :: From Dr Seuss's Beginner Books series, but by the Berenstains.
+x The Very Hungry Caterpillar | Where the Wild Things Are | Goodnight Moon | The Gruffalo | Where's Spot :: A classic picture book, but not one by Dr Seuss.
+x Charlie and the Chocolate Factory | Matilda | The BFG | The Twits :: A Roald Dahl book, not one by Dr Seuss.
+x Thing One | Thing Two | Thing 1 | Thing 2 | Sam-I-Am | Sam I Am | Cindy Lou Who | Max :: A Seuss character, not the title of a book.
+x Whoville | Who | Truffula Trees | Truffula Tree :: A Seuss place or thing, not a book title.
+x Book | Picture book | Rhyme :: Which book? The deep wants a title.

@@ -1,0 +1,281 @@
+# Name an African dish.
+
+Question id: `african-dishes` · category: food · source: `data/daily-more.json`
+
+Rules: Any dish, snack, bread or sweet from anywhere in Africa, north or south, by its local or English name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (250 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Jollof rice — Jollof | Jolof rice | Jollof rice and chicken | Benachin | Party jollof
+- Bobotie — Bobotie pie | Babotie
+- Couscous — Kuskus | Seksu | Cuscus | Moroccan couscous | Couscous royal
+- Tagine — Tajine | Tajin | Chicken tagine | Lamb tagine | Tagine with prunes | Kefta tagine
+- Bunny chow — Bunny | Quarter bunny | Half bunny
+- Injera — Enjera | Ingera | Injera and wat
+- Biltong — Billtong
+- Droëwors — Dry wors
+- Boerewors — Boerewors roll | Wors | Boerie | Boerie roll | Farmer's sausage
+- Peri-peri chicken — Piri piri chicken | Frango piri-piri | Piri-piri | Peri-peri
+
+### Tier 2: common (179)
+
+- Thieboudienne — Ceebu jën | Thieb
+- Fufu — Foofoo | Foufou | Fufuo | Pounded yam | Iyan | Fufu and soup
+- Ugali — Sadza | Nshima | Pap | Mealie pap | Mieliepap | Phutu | Putu | Mealie meal | Isitshwala | Posho | Kawunga | Xima | Krummelpap | Stywepap
+- Egusi soup — Egusi | Agushi | Melon seed soup
+- Groundnut stew — Peanut stew | Maafe | Mafé | Domoda | Nkatenkwan | Groundnut soup | Peanut soup
+- Suya — Tsire | Suya kebab | Suya beef
+- Pepper soup — Nigerian pepper soup | Goat pepper soup | Catfish pepper soup
+- Light soup — Ghana light soup
+- Puff-puff — Bofrot | Mikate | Togbei | Beignets africains | Botokoin | Puff-puffs
+- Chin chin
+- Moi moi — Moin moin | Moyin moyin | Bean pudding
+- Akara — Accra | Kosai | Koose | Bean fritters | Akara balls | Akla
+- Kelewele — Spicy fried plantain | Aloco | Alloco | Dodo | Fried plantain
+- Waakye — Waakye rice
+- Kenkey — Dokon | Fante kenkey | Ga kenkey
+- Banku — Banku and tilapia | Akple
+- Red red
+- Kontomire — Palaver sauce | Kontomire stew | Plasas | Plassas | Palava sauce
+- Ofada stew — Ofada rice | Ayamase
+- Efo riro — Efo | Efo riro soup
+- Ogbono soup — Ogbono | Draw soup
+- Okra soup — Okro soup
+- Banga soup — Banga | Palm nut soup | Abenkwan | Palm soup
+- Edikang ikong — Edikaikong | Edikang ikong soup
+- Afang soup — Afang | Okazi soup
+- Ofe nsala — Nsala | White soup
+- Bitterleaf soup — Ofe onugbu | Onugbu
+- Ewedu — Ewedu soup
+- Gbegiri
+- Abula
+- Amala — Amala and ewedu | Lafun
+- Eba — Garri | Gari | Eba and soup | Garri soaking
+- Asaro — Yam porridge | Yam pottage
+- Abacha — African salad | Abacha ncha
+- Nkwobi
+- Isi ewu
+- Asun — Peppered goat
+- Ofe owerri
+- Nigerian fried rice
+- Doro wat — Doro wot | Doro wett | Chicken wat
+- Wat — Wot | Wett | Misir wat | Misir wot | Shiro wat | Kik alicha | Shiro | Shiro wot | Lentil wat
+- Tibs — Tibbs | Tebs | Key tibs | Awaze tibs | Derek tibs
+- Kitfo — Kitfo leb leb
+- Gored gored
+- Firfir — Fit-fit | Injera firfir
+- Chechebsa — Kita firfir
+- Beyaynetu — Yetsom beyaynetu | Fasting platter
+- Genfo — Ga'at | Genfo porridge
+- Zigni — Tsebhi | Zighni
+- Sambusa — Sambusas | Sambusa za nyama | Samoosa | Samoosas
+- Pilau — Pilau rice | Swahili pilau
+- Swahili biryani — Mombasa biryani
+- Nyama choma — Nyama choma ya mbuzi | Choma
+- Sukuma wiki — Sukuma
+- Githeri — Githeri stew
+- Mukimo — Irio | Mokimo
+- Chapati — Chapo | Chapatti | Kenyan chapati
+- Mandazi — Maandazi | Mahamri | Mandaazi | Swahili doughnut
+- Matoke — Matooke | Matoke stew
+- Rolex — Ugandan rolex | Rolled eggs | Chapati rolex
+- Luwombo — Oluwombo
+- Mshikaki — Mishkaki | Mishikaki
+- Urojo — Zanzibar mix
+- Zanzibar pizza
+- Mchuzi wa samaki
+- Wali wa nazi — Coconut rice
+- Kachumbari — Kachumbari salad
+- Chips mayai — Chipsi mayai | Zege | Chips omelette
+- Isombe — Isombe cassava leaves
+- Ndolé — Ndolé stew
+- Poulet DG — Poulet Directeur Général | Chicken DG
+- Eru — Eru soup
+- Okok
+- Achu — Achu soup | Yellow soup
+- Koki — Koki beans
+- Moambe chicken — Poulet moambé | Muamba | Muamba de galinha | Moambe | Palm butter chicken
+- Nyembwe — Poulet nyembwe
+- Pondu — Saka saka | Cassava leaves | Mpondu | Kisamvu
+- Chikwanga — Kwanga | Bâton de manioc | Chickwangue | Cassava stick | Miondo | Bobolo
+- Yassa — Poulet yassa | Chicken yassa | Yassa poulet | Yassa fish
+- Thiéré — Millet couscous
+- Thiakry — Degue | Chakery
+- Attiéké — Attiéké poisson | Garba
+- Kedjenou — Kedjenou chicken
+- Foutou — Foutou banane
+- Fonio — Fonio porridge | Fonio salad
+- Tô — Toh | Tuo zaafi | TZ | Tuo
+- Riz gras
+- Brochettes — Brochettes de chèvre | Goat skewers
+- Geelrys — Yellow rice | Yellow raisin rice
+- Potjiekos — Potjie | Potjiekos stew
+- Bredie — Tomato bredie | Waterblommetjie bredie | Lamb bredie | Green bean bredie
+- Chakalaka — Chakalaka and pap
+- Sosaties — Sosatie | Kebab sosatie
+- Braai — Braaivleis | Shisa nyama
+- Vetkoek — Fat cake | Fat cakes | Magwinya | Amagwinya | Vetkoek and mince
+- Koeksister — Koeksisters | Koesister | Koesisters | Koeksusters
+- Melktert — Milk tart
+- Malva pudding — Malvapoeding | Malva
+- Rusks — Beskuit | Buttermilk rusks | Ouma rusks
+- Mosbolletjies — Mosbolletjie
+- Hertzoggies — Hertzoggie
+- Pap en vleis — Pap and vleis | Pap and wors
+- Umngqusho — Samp and beans | Isitambu
+- Morogo — Imifino | African spinach | Wild spinach
+- Mopane worms — Mopani worms | Amacimbi | Madora | Mashonja
+- Smiley — Smileys | Sheep's head | Skopo
+- Walkie talkies
+- Runaways
+- Gatsby — Gatsby sandwich
+- Kota — Kota sandwich | Spatlo | Skhambane
+- Durban curry — Durban mutton curry
+- Cape Malay curry — Cape curry
+- Denningvleis
+- Snoek — Smoked snoek | Snoek braai | Snoek pâté | Smoorsnoek
+- Pickled fish — Cape pickled fish | Ingelegde vis
+- Roosterkoek — Roosterbrood | Grill bread
+- Pannekoek — Pannekoeke
+- Mealie bread — Mieliebrood | Mielie bread
+- Shakshuka — Shakshouka | Chakchouka | Chakchuka
+- Harira — Harira soup
+- Bastilla — Pastilla | B'stilla | Bisteeya | Pastilla au pigeon | Chicken pastilla
+- Brik — Brick | Brik à l'oeuf | Tunisian brik
+- Lablabi — Leblebi
+- Mechouia — Slata mechouia | Salade mechouia
+- Merguez — Merguez sausage | Mergez
+- Harissa
+- Kefta — Kofta | Kefta brochettes | Kefta meatballs
+- Mechoui
+- Rfissa — Trid | Rfisa
+- Tanjia — Tangia | Tanjia marrakchia
+- Zaalouk — Zaalouk salad
+- Bissara — Bessara
+- Msemen — Msmen | Rghaif | Meloui
+- Baghrir — Thousand-hole pancake | Beghrir | Thousand holes pancakes
+- Chebakia — Shebakia | Mkharka
+- Sellou — Sfouf | Zameta
+- Makroud — Makrout | Maqrout
+- Chorba — Chorba frik | Shorba
+- Chakhchoukha — Chakhchoukha biskria
+- Rechta
+- Mhadjeb — Mahjouba | Mhajeb
+- Garantita — Karantika | Calentica
+- Kosksi — Couscous tunisien
+- Ojja — Ojja merguez
+- Koshari — Kushari | Koshary | Kosheri
+- Ful medames — Ful | Foul | Fool medames | Foul medames
+- Ta'ameya — Egyptian falafel | Falafel
+- Molokhia — Molokheya | Mulukhiyah | Jute leaf soup | Mloukhia
+- Fattah — Fatteh | Fatta
+- Mahshi — Mahshi cabbage
+- Feteer — Feteer meshaltet | Fatir
+- Hawawshi
+- Umm Ali — Om Ali
+- Basbousa — Basboosa | Harissa cake | Namoura
+- Kunafa — Kunefe | Kanafeh | Knafeh | Konafa
+- Asida — Aseeda | Asseeda | Aseed
+- Kisra — Kissra
+- Bazeen — Bazin
+- Mulah — Mullah
+- Canjeero — Laxoox | Lahoh | Anjero
+- Muufo — Muufo bread
+- Bariis iskukaris — Bariis
+- Suqaar — Suqaar beef
+- Xalwo — Halwo | Somali halwa
+- Romazava — Romazava stew
+- Ravitoto — Ravitoto sy henakisoa
+- Mofo gasy — Mofo | Mofo akondro
+- Akoho sy voanio
+- Rougaille — Rougail | Rougaille saucisse
+- Dholl puri — Dhal puri Mauritius
+- Gateau piment — Chilli cakes
+- Bol renversé — Magic bowl
+- Matapa — Matapa de mandioca
+- Prego — Prego roll | Prego steak roll
+- Funge — Funje | Funji | Funje de bombó
+- Mufete
+- Calulu — Kalulu | Calulu de peixe
+- Cachupa — Katxupa | Cachupa rica | Cachupa pobre
+
+### Tier 3: known to fans (60)
+
+- Pastel com o diabo dentro — Pastel com diabo dentro
+- Galinha à cafreal — Frango à cafreal | Chicken cafreal
+- Cambuulo
+- Kpekple — Kpokpoi
+- Fante fante
+- Aprapransa
+- Omo tuo
+- Gizdodo
+- Ukwa
+- Okpa
+- Ekpang nkukwo
+- Ofe akwu
+- Kilishi
+- Masa — Waina
+- Dambu nama
+- Tuwo shinkafa
+- Tuwo masara
+- Miyan kuka — Kuka soup
+- Fura da nono — Fura
+- Kuli kuli
+- Mbongo tchobi
+- Nnam owondo
+- Mbanga soup
+- Fumbwa — Mfumbwa
+- Liboke — Liboke ya mbisi
+- Makayabu
+- Ntaba
+- Chikanda — African polony
+- Kapenta — Matemba | Dagaa | Omena | Kapenta with nshima
+- Ifisashi
+- Muriwo unedovi — Muriwo
+- Mapopo candy
+- Seswaa — Chotlho
+- Bogobe — Bogobe jwa lerotse
+- Mageu — Amahewu | Mahewu
+- Ting porridge — Sorghum porridge
+- Amadumbe
+- Kapana
+- Oshifima
+- Kitumbua — Vitumbua
+- Ndizi nyama
+- Pweza wa nazi
+- Mutura
+- Dabo kolo
+- Kocho — Bulla
+- Ambasha — Himbasha
+- Tihlo
+- Shahan ful
+- Bamia — Bamya
+- Sayadeya — Sayadiya
+- Feseekh — Fesikh
+- Mesfouf — Masfouf
+- Kaak warka
+- Bambalouni
+- Assida zgougou
+- Dobara
+- Berkoukes — Berkoukech
+- Tlitli
+- Bourek annabi
+- Shorba libiya — Sharba
+
+### Tier 6: rare jackpots (1)
+
+- Ewa agoyin — Ewa aganyin
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Food | Dish | African food | Stew | Curry | Rice | Bread | Porridge | Soup — "Which dish? The deep wants a name."
+- Paella | Tacos | Gumbo | Rice and peas | Jerk chicken | Butter chicken | Pad thai | Sushi — "A dish from another continent. Which African one?"
+- Rooibos | Amarula | Castle Lager — "A drink, not a dish. Which dish?"

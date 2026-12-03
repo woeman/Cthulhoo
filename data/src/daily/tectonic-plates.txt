@@ -1,0 +1,83 @@
+id: tectonic-plates
+text: Name a tectonic plate.
+category: science
+flavor: The seafloor creeps a few centimetres a year. Where it slides under, the deep swallows it whole.
+rules: Any major, minor or micro tectonic plate, today or in the geological past. "Plate" is optional.
+---
+1 Pacific Plate | Pacific
+1 North American Plate | North American | North America Plate
+1 Eurasian Plate | Eurasian | Eurasia Plate
+1 African Plate | African | Africa Plate
+1 Indo-Australian Plate | Indo-Australian | Indo Australian Plate | Australian-Indian Plate
+1 Australian Plate | Australian | Australia Plate
+1 Antarctic Plate | Antarctic | Antarctica Plate
+1 South American Plate | South American | South America Plate
+2 Indian Plate | Indian | India Plate
+2 Nazca Plate | Nazca
+2 Philippine Sea Plate | Philippine Plate | Philippine Sea
+2 Arabian Plate | Arabian | Arabia Plate
+2 Caribbean Plate | Caribbean
+2 Cocos Plate | Cocos
+2 Juan de Fuca Plate | Juan de Fuca
+2 Scotia Plate | Scotia
+3 Somali Plate | Somalian Plate | Somali
+3 Nubian Plate | Nubia Plate | Nubian
+3 Anatolian Plate | Anatolian | Turkish Plate
+3 Aegean Sea Plate | Aegean Plate | Hellenic Plate
+3 Adriatic Plate | Apulian Plate | Adria
+3 Iranian Plate | Iran Plate
+3 Okhotsk Plate | Sea of Okhotsk Plate
+3 Amurian Plate | Amur Plate
+3 Yangtze Plate | South China Plate
+3 Sunda Plate | Sundaland Plate
+4 Burma Plate | Burma Microplate
+4 Caroline Plate
+4 Mariana Plate
+4 Bismarck Plate | North Bismarck Plate | South Bismarck Plate
+4 Solomon Sea Plate | Solomon Plate
+4 Woodlark Plate
+4 Kermadec Plate
+4 Tonga Plate
+4 New Hebrides Plate | Vanuatu Plate
+4 Rivera Plate
+4 Gorda Plate
+4 Explorer Plate
+4 Panama Plate
+4 North Andes Plate | North Andean Plate
+4 Altiplano Plate
+4 Easter Plate | Easter Microplate
+4 Juan Fernández Plate | Juan Fernandez Plate
+4 Galápagos Microplate | Galapagos Plate
+4 South Sandwich Plate | Sandwich Plate
+4 Shetland Plate | South Shetland Plate
+4 Okinawa Plate
+4 Molucca Sea Plate
+4 Banda Sea Plate
+4 Timor Plate
+4 Bird's Head Plate | Birds Head Plate
+4 Maoke Plate
+4 Manus Plate | Manus Microplate
+4 Futuna Plate
+4 Niuafo'ou Plate | Niuafoou Plate
+4 Balmoral Reef Plate
+4 Conway Reef Plate
+4 Capricorn Plate
+3 Sinai Plate | Sinai Microplate
+4 Victoria Plate | Victoria Microplate
+4 Rovuma Plate
+4 Lwandle Plate
+4 Danakil Plate | Danakil Microplate
+5 Kula Plate
+5 Izanagi Plate
+5 Phoenix Plate | Aluk Plate
+5 Cimmerian Plate | Cimmeria
+5 Avalonia
+5 Baltica
+5 Laurentia
+5 Siberia Plate | Siberian Plate | Angaraland
+6 Farallon Plate | Farallon :: A huge ancient plate that slid beneath North America for over 100 million years. Its leftovers include the Juan de Fuca, Cocos and Nazca plates.
+x Ring of Fire | Pacific Ring of Fire :: A ring of volcanoes around the Pacific, not a plate.
+x Pangaea | Pangea | Gondwana | Gondwanaland | Laurasia | Rodinia :: A supercontinent, made of many plates. Which plate?
+x San Andreas Fault | Alpine Fault | Great Rift Valley | East African Rift | Mid-Atlantic Ridge :: A fault, rift or ridge where plates meet, not a plate itself.
+x Crust | Mantle | Core | Lithosphere | Continental plate | Oceanic plate :: A layer or a kind of plate. Which plate?
+x Atlantic Plate | Atlantic :: The Atlantic floor is split between the American, Eurasian and African plates. There is no Atlantic plate.

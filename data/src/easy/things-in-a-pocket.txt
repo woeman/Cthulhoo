@@ -1,0 +1,79 @@
+id: things-in-a-pocket
+text: Name something you might find in a pocket.
+category: misc
+flavor: Reach in and see what you find. Sailors' pockets came up full of sand and secrets.
+rules: Anything people keep in, or find in, their pockets, by its everyday name.
+---
+1 Keys | Key | House keys | Car keys | Keyring | Key ring | Key chain | Keychain | Car key | Keyz
+1 Phone | Phones | Mobile | Mobile phone | Smartphone | iPhone | Cell phone | Fone
+1 Money | Cash | Coins | Coin | Change | Loose change | Dollars | Banknotes | Gold coin | Five cents | Monies
+1 Wallet | Wallets | Purse | Coin purse | Card holder | Walet
+1 Tissue | Tissues | Hanky | Hankie | Handkerchief | Hankerchief | Used tissue | Snotty tissue | Kleenex
+1 Lollies | Lolly | Sweets | Candy | Mint | Mints | Chewing gum | Gum | Bubblegum | Lolly wrapper | Wrappers | Wrapper
+1 Lint | Pocket fluff | Fluff | Fuzz | Pocket lint | Dust
+1 Rubbish | Trash | Litter | Scrunched paper | Bits of paper | Paper | Junk
+1 Receipt | Receipts | Docket | Dockets | Reciept | Reciepts
+1 Hands | Hand | Your hands | Cold hands
+2 Pen | Pens | Pencil | Pencils | Biro | Crayon | Crayons | Texta | Marker
+2 Card | Cards | Bank card | Credit card | Debit card | Opal card | Myki | Go card | Student card | ID card | Library card | Gift card
+2 Ticket | Tickets | Bus ticket | Train ticket | Movie ticket | Ticket stub
+2 Note | Notes to self | Note from school | Shopping list | List | Letter | Love note | Sticky note
+2 Earphones | Headphones | AirPods | Earbuds | Ear buds | Ear phones | Air pods
+2 Lip balm | Lip gloss | Chapstick | Lipstick | Paw paw ointment | Lucas Papaw | Pawpaw ointment
+2 Sunglasses | Sunnies | Glasses | Reading glasses | Glasses case
+2 Rocks | Rock | Pebble | Pebbles | Stones | Stone | Gravel | Sand
+2 Shells | Shell | Seashell | Seashells
+2 Sticks | Stick | Leaves | Leaf | Gumnuts | Gumnut | Acorns | Pine cones | Flowers | Seeds
+2 Marbles | Marble | Toy | Toys | Toy car | Matchbox car | Lego | Lego piece | Figurine
+2 Bugs | Bug | Snail | Snails | Worm | Worms | Beetle | Caterpillar | Lizard | Frog
+2 Hair tie | Hair ties | Hair elastic | Scrunchie | Bobby pin | Bobby pins | Hair clip | Hairpin | Hair band
+2 Rubber band | Rubber bands | Elastic band | Paperclip | Paper clip | Paper clips | Safety pin | Pins
+2 Charger | Phone charger | Charging cable | Power bank | Battery | Batteries | USB | USB stick
+2 Snack | Snacks | Muesli bar | Biscuit | Chips | Packet of chips | Apple | Banana | Sultanas | Crumbs
+2 Hand sanitiser | Hand sanitizer | Sanitiser | Hand cream | Sunscreen
+2 Mask | Face mask | Masks
+2 Pocket knife | Pocketknife | Penknife | Swiss Army knife | Multi-tool | Multitool
+2 Watch | Pocket watch | Fob watch | Stopwatch
+2 Torch | Flashlight | Small torch | Keyring torch
+2 Comb | Hairbrush | Brush | Mirror | Compact mirror
+2 Remote | Remote control | TV remote | Car remote | Garage remote | Key fob | Fob
+2 Lighter | Matches | Box of matches
+2 Dog treats | Dog bags | Poo bags | Doggy bags | Treats
+2 Band-aid | Bandaid | Band aid | Plaster | Bandage | Panadol | Tablets | Medicine | Puffer | Asthma puffer | Inhaler
+2 Photo | Photos | Photograph | Picture
+2 Sticker | Stickers | Temporary tattoo | Tattoo
+2 Bottle cap | Bottle top | Lid | Cork
+2 Nothing | Empty | Hole | A hole | Holes | Hole in the pocket
+2 Ring | Rings | Earring | Earrings | Necklace | Bracelet | Jewellery | Jewelry
+2 Bus pass | Travel card | Season ticket
+2 Pokemon cards | Pokémon cards | Trading cards | Footy cards | Footy card | Card game
+2 Balloon | Balloons | Party favour | Party popper
+2 Whistle | Whistles | Kazoo | Harmonica | Mouth organ
+2 Yo-yo | Yoyo | Fidget spinner | Fidget toy | Squishy | Pop it | Stress ball
+2 Spare buttons | Button | Buttons | Thread | Needle
+2 Ball | Tennis ball | Bouncy ball | Super ball | Golf ball | Golf tee | Tees
+2 Glove | Gloves | Mittens | Beanie
+2 Bookmark | Library book | Small notebook | Notebook | Notepad | Diary
+2~ Kangaroo joey | Joey | Baby kangaroo | Possum | Wombat joey | Koala joey :: A pouch, not a pocket, but it is nature's best pocket, so in it hops.
+3 Pocket calculator | Calculator
+3 Fishing hooks | Fishing line | Sinkers | Fishing lure | Lure
+3 Compass | Map | Pocket map
+3 Lucky charm | Four-leaf clover | Rabbit's foot | Lucky coin | Good luck charm
+3 Guitar pick | Plectrum | Plectrums | Guitar picks
+3 Dice | Die | Domino | Dominoes | Chess piece | Jacks
+3 Secret note | Secret message | Treasure map | Spy gadget
+3 Hamster | Mouse | Pet mouse | Pet rat | Sugar glider
+3 Pocket dictionary | Pocket guide | Phrase book | Phrasebook
+3 Golden ticket | Willy Wonka golden ticket | Precious | The One Ring
+3 Mashed tissue | Shredded tissue | Paper mush | Soggy tissue
+3 Cufflinks | Cuff links | Tie clip | Tie pin | Badge | Badges | Pin badge
+3 Corkscrew | Bottle opener | Can opener | Tin opener
+3 Pocket mirror | Pocket comb | Nail file | Nail clippers | Tweezers
+3 Seed packet | Seed packets | Bulbs
+3 Pocket protector | Name badge | Lanyard
+3 Paddle pop stick | Icy pole stick | Lolly pop stick | Lollipop stick
+3 Wishbone | Wish bone
+3 Packet of tissues | Wet wipes | Wipes | Baby wipes
+6 Pocket sundial | Diptych sundial | Diptych dial :: Before cheap watches, travellers carried folding pocket sundials with a tiny built-in compass to tell the time.
+x Pocket | Pockets | Pants | Jeans | Shorts | Jacket | Coat | Hoodie :: That is what has the pocket. What is in it?
+x Fridge | Couch | Bike | Car | Table | Bed | Television | TV :: Far too big to fit. Try something pocket-sized.

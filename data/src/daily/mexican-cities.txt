@@ -1,0 +1,209 @@
+id: mexican-cities
+text: Name a city or town in Mexico.
+category: geography
+flavor: Marigolds on still water, and old stone steps down into a sunken well. Something answers from below.
+rules: Any city, town or village in Mexico, past or present, including ancient cities with a town on the site today.
+---
+1 Mexico City | Ciudad de México | Ciudad de Mexico | CDMX | Mexico DF | DF | Distrito Federal | Tenochtitlan | Tenochtitlán
+1 Cancún | Cancun | Cancoon
+1 Acapulco
+1 Guadalajara | Guadalahara | Guadelajara
+1 Tijuana | TJ | Tia Juana
+1 Monterrey | Monterey Mexico | Monteray
+1 Puerto Vallarta | Vallarta
+1 Cabo San Lucas | Cabo | Los Cabos
+2 Tulum
+2 Playa del Carmen | Playa
+2 Oaxaca | Oaxaca de Juárez | Oaxaca City | Oaxaca de Juarez
+2 Puebla | Heroica Puebla de Zaragoza
+2 Mérida | Merida
+2 Veracruz | Vera Cruz
+2 Juárez | Ciudad Juárez | Ciudad Juarez | Juarez
+2 Mazatlán | Mazatlan
+2 Ensenada
+2 Mexicali
+2 León | Leon | León Guanajuato
+2 Guanajuato
+2 San Miguel de Allende
+2 Querétaro | Queretaro | Santiago de Querétaro
+2 Chihuahua
+2 Hermosillo
+2 Culiacán | Culiacan
+2 Toluca
+2 Cuernavaca
+2 Taxco
+2 Morelia
+2 Zacatecas
+2 Aguascalientes
+2 San Luis Potosí | San Luis Potosi
+2 Durango
+2 Saltillo
+2 Torreón | Torreon
+2 Tampico
+2 Nuevo Laredo
+2 Matamoros
+2 Reynosa
+2 La Paz | La Paz Mexico
+2 San José del Cabo | San Jose del Cabo
+2 Campeche | San Francisco de Campeche
+2 Villahermosa
+2 Tuxtla Gutiérrez | Tuxtla Gutierrez | Tuxtla
+2 San Cristóbal de las Casas | San Cristobal de las Casas | San Cristobal
+2 Chetumal
+2 Valladolid | Valladolid Yucatán
+2 Cozumel | San Miguel de Cozumel
+2 Isla Mujeres
+2 Holbox
+2 Ixtapa | Zihuatanejo | Ixtapa-Zihuatanejo
+2 Huatulco
+2 Puerto Escondido
+2 Manzanillo
+2 Xalapa | Jalapa
+2 Teotihuacán | Teotihuacan | San Juan Teotihuacán
+2 Chichén Itzá | Chichen Itza | Pisté
+2 Palenque
+3 Tlaxcala
+3 Pachuca
+3 Tepic
+3 Colima
+3 Chilpancingo
+3 Ciudad Victoria
+3 Ciudad Obregón | Ciudad Obregon
+3 Nogales | Nogales Sonora
+3 Guaymas
+3 San Carlos | San Carlos Sonora
+3 Puerto Peñasco | Puerto Penasco | Rocky Point
+3 Los Mochis
+3 El Fuerte
+3 Creel
+3 Batopilas
+3 Parral | Hidalgo del Parral
+3 Ciudad Acuña | Ciudad Acuna
+3 Piedras Negras
+3 Monclova
+3 Gómez Palacio | Gomez Palacio
+3 Fresnillo
+3 Tequila | Tequila Jalisco
+3 Tlaquepaque | San Pedro Tlaquepaque
+3 Zapopan
+3 Chapala | Ajijic
+3 Pátzcuaro | Patzcuaro
+3 Uruapan
+3 Dolores Hidalgo
+3 Celaya
+3 Irapuato
+3 Salamanca | Salamanca Mexico
+3 San Juan del Río | San Juan del Rio
+3 Tepoztlán | Tepoztlan
+3 Valle de Bravo
+3 Xochimilco
+3 Coyoacán | Coyoacan
+3 Cholula | San Pedro Cholula | San Andrés Cholula
+3 Atlixco
+3 Tehuacán | Tehuacan
+3 Orizaba
+3 Córdoba | Cordoba | Córdoba Veracruz
+3 Coatzacoalcos
+3 Papantla
+3 Tlacotalpan
+3 Juchitán | Juchitan
+3 Salina Cruz
+3 Tapachula
+3 Comitán | Comitan
+3 Izamal
+3 Progreso | Puerto Progreso
+3 Bacalar
+3 Puerto Morelos
+3 Akumal
+3 Ciudad del Carmen
+3 Todos Santos
+3 Loreto
+3 Mulegé | Mulege
+3 Santa Rosalía | Santa Rosalia
+3 Guerrero Negro
+3 Tecate
+3 Rosarito | Playas de Rosarito
+3 San Felipe
+3 Sayulita
+3 Bucerías | Bucerias
+3 San Blas | San Blas Nayarit
+3 Álamos | Alamos
+3 Bernal | Peña de Bernal
+3 Xilitla
+3 Cuetzalan
+3 Mineral del Monte | Real del Monte
+4 Santa María del Tule | Santa Maria del Tule | El Tule
+4 Mitla
+4 Teotitlán del Valle | Teotitlan del Valle
+4 Ocotlán | Ocotlan
+4 Zaachila
+4 Tlacolula
+4 Uxmal | Santa Elena Yucatán
+4 Coba | Cobá
+4 Ek Balam
+4 Tzintzuntzan
+4 Janitzio
+4 Santa Clara del Cobre
+4 Angahuan
+4 Paracho
+4 Tonalá | Tonala
+4 Mazamitla
+4 Tapalpa
+4 Mascota
+4 San Sebastián del Oeste | San Sebastian del Oeste
+4 El Rosario | El Rosario Sinaloa
+4 Cosalá | Cosala
+4 Mapimí | Mapimi
+4 Cuatro Ciénegas | Cuatro Cienegas
+4 Parras | Parras de la Fuente
+4 Santiago | Santiago Nuevo León
+4 Linares
+4 Tula | Tula de Allende
+4 Huasca de Ocampo | Huasca
+4 Ixmiquilpan
+4 Malinalco
+4 Metepec
+4 Ixtapan de la Sal
+4 Huamantla
+4 Zacatlán | Zacatlan
+4 Chignahuapan
+4 Coatepec
+4 Xico
+4 Catemaco
+4 Santiago Tuxtla
+4 Zinacantán | Zinacantan
+4 San Juan Chamula | Chamula
+4 Chiapa de Corzo
+4 Ocosingo
+4 Tenosique
+4 Comalcalco
+4 Calakmul | Xpujil
+4 Champotón | Champoton
+4 Tizimín | Tizimin
+4 Felipe Carrillo Puerto
+4 Mahahual | Majahual
+5 Bahía de Kino | Bahia de Kino
+5 Magdalena de Kino
+5 Cananea
+5 Nacozari
+5 Casas Grandes | Paquimé | Paquime
+5 Guachochi
+5 Ojinaga
+5 Sombrerete
+5 Jerez | Jerez de García Salinas
+5 Calvillo
+5 Comala
+5 Tlalpujahua
+5 Cuitzeo
+5 Yuriria
+5 Tlayacapan
+5 Tepotzotlán | Tepotzotlan
+5 Pahuatlán | Pahuatlan
+5 Tlatlauquitepec
+5 Real de Asientos
+6 Real de Catorce :: An old silver-mining town high in San Luis Potosí, reached by a single-lane tunnel more than two kilometres long, cut through the mountain.
+6 Mexcaltitán | Mexcaltitan :: A tiny round island town in a Nayarit lagoon, where streets flood in the rainy season. Some say it was Aztlán, the old Aztec homeland.
+x Mexico | United Mexican States | Estados Unidos Mexicanos :: The whole country. Which town in it?
+x Yucatán | Yucatan | Baja California | Baja | Sonora | Jalisco | Chiapas | Quintana Roo | Sinaloa | Michoacán | Riviera Maya :: A state or region, not a town. Which town in it?
+x San Diego | El Paso | Laredo | San Antonio | Los Angeles | Havana | Guatemala City | Belize City :: A fine city, but not in Mexico.
+x Rio Grande | Popocatépetl | Popocatepetl | Sierra Madre | Copper Canyon | Gulf of Mexico | Sea of Cortez :: A river, volcano, range, canyon or sea, not a town.

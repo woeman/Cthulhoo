@@ -1,0 +1,106 @@
+id: waterfowl
+text: Name a kind of duck, goose or swan.
+category: nature
+flavor: Something paddles calmly on the surface. Below, its feet work hard over a very deep pond.
+rules: Any species or farm breed of duck, goose or swan, wild or domestic, by its common or scientific name.
+---
+1 Mallard | Mallard duck | Mallards | Wild duck | Greenhead
+1 Black swan | Black swans | Cygnus atratus
+1 Mute swan | Mute swans | White swan | Cygnus olor
+1 Canada goose | Canadian goose | Canada geese | Canadian geese | Honker
+1+ Wood duck / Australian wood duck / Maned duck / Maned goose | North American wood duck / Carolina duck / American wood duck
+1 Pacific black duck | Australian black duck | Grey duck | Black duck | Parera
+1 Muscovy duck | Muscovy | Muscovies | Barbary duck
+1 Pekin duck | Pekin | White Pekin | American Pekin | Peking duck | Long Island duck
+2 Mandarin duck | Mandarin | Mandarin ducks
+2 Eider | Common eider | Eider duck | Eiders | King eider | Spectacled eider | Steller's eider
+2 Teal | Green-winged teal | Eurasian teal | Grey teal | Chestnut teal | Blue-winged teal | Cinnamon teal | Common teal | Baikal teal | Marbled teal
+2 Wigeon | Widgeon | Eurasian wigeon | American wigeon | Baldpate
+2 Pintail | Northern pintail | Pintail duck
+2 Shoveler | Northern shoveler | Australasian shoveler | Shoveller | Spoonbill duck
+2 Gadwall
+2 Merganser | Common merganser | Goosander | Red-breasted merganser | Hooded merganser | Mergansers
+2 Smew
+2 Goldeneye | Common goldeneye | Barrow's goldeneye
+2 Bufflehead
+2 Canvasback
+2 Redhead | Redhead duck
+2 Pochard | Common pochard | Red-crested pochard | Baer's pochard
+2 Tufted duck | Tufted
+2 Scaup | Greater scaup | Lesser scaup | Bluebill
+2 Scoter | Common scoter | Black scoter | Surf scoter | Velvet scoter | White-winged scoter
+2 Long-tailed duck | Oldsquaw | Long tailed duck
+2 Harlequin duck | Harlequin
+2 Ruddy duck | Ruddy ducks
+2 Musk duck | Musk ducks | Biziura lobata
+2 Pink-eared duck | Pink eared duck | Zebra duck
+2 Hardhead | White-eyed duck | Australian white-eyed duck
+3 Ferruginous duck | Ferruginous pochard
+2+ Whistling duck / Whistling ducks / Whistling tree duck / Tree duck | Plumed whistling duck / Grass whistling duck | Wandering whistling duck | Fulvous whistling duck | Black-bellied whistling duck
+2 Magpie goose | Pied goose | Magpie geese
+2 Cape Barren goose | Cape Barren geese | Cereopsis goose
+2 Greylag goose | Greylag | Grey lag goose | Greylag geese
+2 Snow goose | Snow geese | Blue goose
+2 Barnacle goose | Barnacle geese
+2 Brent goose | Brant | Brant goose | Brent geese | Black brant
+2 Egyptian goose | Egyptian geese
+2 Nene | Hawaiian goose | Nēnē
+2 Bean goose | Taiga bean goose | Tundra bean goose
+2 White-fronted goose | Greater white-fronted goose | Lesser white-fronted goose | Specklebelly
+2 Pink-footed goose | Pinkfoot
+2 Bar-headed goose | Bar headed goose
+2 Emperor goose
+2 Ross's goose | Ross goose
+2 Red-breasted goose
+2 Swan goose | Chinese goose | Chinese geese
+2 Trumpeter swan | Trumpeter swans
+2 Whooper swan | Whooper | Whooper swans
+2 Tundra swan | Bewick's swan | Whistling swan | Bewicks swan
+2 Black-necked swan | Black necked swan
+2 Coscoroba swan | Coscoroba
+2+ Shelduck / Common shelduck | Australian shelduck / Mountain duck | Paradise shelduck / Paradise duck / Pūtangitangi | Ruddy shelduck / Brahminy duck | Radjah shelduck / Burdekin duck / Raja shelduck
+2 Blue duck | Whio
+2 Torrent duck
+2 Steamer duck | Flightless steamer duck | Falkland steamer duck | Flying steamer duck
+2 Freckled duck | Monkey duck | Oatmeal duck
+3+ Pygmy goose / Pygmy geese | Cotton pygmy goose / Cotton teal / White pygmy goose | Green pygmy goose | African pygmy goose
+3 Spur-winged goose | Spur winged goose
+3 Comb duck | Knob-billed duck | Knob billed duck
+3 Marbled duck
+3 White-headed duck
+3 Hottentot teal | Blue-billed teal
+3 Blue-billed duck | Australian blue-billed duck | Stiff-tailed duck | Stifftail
+3 Masked duck
+3 Laysan duck | Laysan teal
+3 Hawaiian duck | Koloa
+3 Mottled duck | Florida duck
+3 American black duck
+3 Mexican duck
+3 Philippine duck
+3 Spot-billed duck | Indian spot-billed duck | Eastern spot-billed duck | Chinese spot-billed duck
+3+ Yellow-billed duck | African black duck | Meller's duck
+3+ Crested duck | Spectacled duck / Bronze-winged duck
+3+ Brazilian teal / Brazilian duck | Ringed teal | Silver teal | Puna teal | Speckled teal / Yellow-billed teal | Andean teal
+3 Garganey
+3 Falcated duck | Falcated teal
+3+ Scaly-sided merganser / Chinese merganser | Brazilian merganser
+3 Labrador duck
+3 Pink-headed duck
+3+ Auckland Islands teal | Campbell Island teal | Brown teal / Pāteke / Pateke
+3 New Zealand scaup | Pāpango | Black teal
+3 Salvadori's teal | Salvadori's duck
+3+ Kelp goose | Upland goose / Magellan goose | Ashy-headed goose | Ruddy-headed goose | Andean goose | Orinoco goose
+3 Blue-winged goose | Abyssinian blue-winged goose
+3+ Red-billed teal | Cape teal | Cape shoveler
+3 Maccoa duck
+3 Hartlaub's duck
+3 Ring-necked duck
+3+ Domestic goose | Embden goose / Emden goose | Toulouse goose | Pilgrim goose | Sebastopol goose | African goose | Roman goose | Brecon Buff | Pomeranian goose | Steinbacher goose | American Buff goose
+3 Indian Runner | Runner duck | Indian Runner duck | Runner ducks
+3 Khaki Campbell | Campbell duck
+3+ Rouen duck / Rouen | Aylesbury duck / Aylesbury | Cayuga duck / Cayuga | Swedish blue duck / Blue Swedish | Welsh Harlequin | Magpie duck | Buff Orpington duck / Orpington duck | Call duck / Call ducks | Crested duck breed / Crested white | Saxony duck | Silver Appleyard / Appleyard | Silver Bantam duck | Rouen Clair | Duclair duck | Hook Bill duck / Dutch Hookbill | Black East Indian / East Indian duck | Mulard / Moulard duck | Shetland duck | Abacot Ranger | Ancona duck
+6 Auckland Islands merganser | Auckland merganser :: A small dark merganser from islands far south of New Zealand. It was last seen in 1902 and is now extinct.
+6 Moa-nalo :: Large flightless ducks of Hawaii, now extinct, known only from bones. They did the grazing on islands that had no big mammals.
+x Duck | Ducks | Duckling | Goose | Geese | Gosling | Swan | Cygnet | Drake | Gander | Pen | Cob | Hen | Waterfowl | Wildfowl :: Which kind? The deep wants a species or a breed.
+x Platypus | Duck-billed platypus | Coot | Moorhen | Dusky moorhen | Swamphen | Purple swamphen | Pukeko | Grebe | Loon | Diver | Cormorant | Shag | Pelican | Darter | Heron | Spoonbill :: A water bird, but not a duck, goose or swan.
+x Donald Duck | Daffy Duck | Mother Goose | Ugly Duckling | Scrooge McDuck | Duckworth | Jemima Puddle-Duck | Jemima Puddleduck :: A story bird. The deep wants a real kind.

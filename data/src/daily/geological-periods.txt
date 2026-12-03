@@ -1,0 +1,144 @@
+id: geological-periods
+text: Name a geological period, era, epoch or eon.
+category: science
+flavor: The rock remembers every age it slept through. Lay your ear to the seabed and count them.
+rules: Any named division of Earth's geological time scale: an eon, era, period, epoch or age, by its usual name.
+---
+1 Jurassic | Jurassic Period | Jurrasic | Jurasic | Jurassic period
+1 Cretaceous | Cretaceous Period | Cretacious | Cretacous | Cretaceus
+1 Triassic | Triassic Period | Triasic | Tryassic
+2 Cambrian | Cambrian Period | Cambrean
+2 Permian | Permian Period
+2 Carboniferous | Carboniferous Period | Carbonifirous
+2 Devonian | Devonian Period
+2 Silurian | Silurian Period
+2 Ordovician | Ordovician Period | Ordivician | Ordovicean
+2 Precambrian | Pre-Cambrian | Precambrian Time
+2 Mesozoic | Mesozoic Era | Age of Reptiles | Age of Dinosaurs
+2 Paleozoic | Palaeozoic | Paleozoic Era | Palaeozoic Era
+2 Cenozoic | Cainozoic | Cenozoic Era | Age of Mammals
+2 Pleistocene | Pleistocene Epoch | Pleistocine
+2 Holocene | Holocene Epoch | Holocine
+2~ Anthropocene :: A proposed epoch for the age of humans, voted down by geologists in 2024. The deep counts it anyway.
+2 Quaternary | Quaternary Period
+2 Tertiary | Tertiary Period
+3 Paleogene | Palaeogene | Paleogene Period
+3 Neogene | Neogene Period
+3 Paleocene | Palaeocene
+3 Eocene
+3 Oligocene
+3 Miocene
+3 Pliocene
+3 Hadean | Hadean Eon
+3 Archean | Archaean | Archean Eon | Archaean Eon
+3 Proterozoic | Proterozoic Eon
+3 Phanerozoic | Phanerozoic Eon
+3 Mississippian
+3 Pennsylvanian
+3 Ediacaran | Ediacaran Period | Vendian
+3 Cryogenian
+4 Tonian
+4 Stenian
+4 Ectasian
+4 Calymmian
+4 Statherian
+4 Orosirian
+4 Rhyacian
+4 Siderian
+4 Neoproterozoic
+4 Mesoproterozoic
+4 Paleoproterozoic | Palaeoproterozoic
+4 Eoarchean | Eoarchaean
+4 Paleoarchean | Palaeoarchean
+4 Mesoarchean | Mesoarchaean
+4 Neoarchean | Neoarchaean
+4 Fortunian
+4 Terreneuvian
+4 Furongian
+4 Lower Cretaceous | Early Cretaceous
+4 Upper Cretaceous | Late Cretaceous
+4 Early Jurassic | Lower Jurassic | Lias
+4 Middle Jurassic | Dogger
+4 Late Jurassic | Upper Jurassic | Malm
+4 Lopingian
+4 Guadalupian
+4 Cisuralian
+4 Llandovery
+4 Wenlock
+4 Ludlow
+4 Pridoli | Přídolí
+5 Maastrichtian
+5 Campanian
+5 Santonian
+5 Coniacian
+5 Turonian
+5 Cenomanian
+5 Albian
+5 Aptian
+5 Barremian
+5 Hauterivian
+5 Valanginian
+5 Berriasian
+5 Tithonian
+5 Kimmeridgian
+5 Oxfordian
+5 Callovian
+5 Bathonian
+5 Bajocian
+5 Aalenian
+5 Toarcian
+5 Pliensbachian
+5 Sinemurian
+5 Hettangian
+5 Rhaetian
+5 Norian
+5 Carnian
+5 Ladinian
+5 Anisian
+5 Olenekian
+5 Induan
+5 Changhsingian
+5 Wuchiapingian
+5 Capitanian
+5 Wordian
+5 Roadian
+5 Kungurian
+5 Artinskian
+5 Sakmarian
+5 Asselian
+5 Famennian
+5 Frasnian
+5 Givetian
+5 Eifelian
+5 Emsian
+5 Pragian
+5 Lochkovian
+5 Tremadocian
+5 Hirnantian
+5 Ypresian
+5 Lutetian
+5 Bartonian
+5 Priabonian
+5 Rupelian
+5 Chattian
+5 Aquitanian
+5 Burdigalian
+5 Langhian
+5 Serravallian
+5 Tortonian
+5 Messinian
+5 Zanclean
+5 Piacenzian
+5 Gelasian
+5 Calabrian
+5 Greenlandian
+5 Northgrippian
+6 Meghalayan :: The age we live in now, begun about 4,200 years ago with a great drought. Its marker is a stalagmite from a cave in Meghalaya, India.
+6 Chibanian :: An age of the Pleistocene named in 2020 after Chiba, Japan, where clay cliffs record the last flip of Earth's magnetic field.
+1~ Ice Age | Ice Ages | The Ice Age | Last Ice Age | Last Glacial Period :: Not a formal name on the rock chart, but everyone knows what you mean. Counted.
+2~ Stone Age :: An age of human tools, not of the rocks. The deep counts it anyway.
+3~ Bronze Age :: An age of human history, not of the rocks. The deep lets it through.
+3~ Iron Age :: An age of human history, not of the rocks. Counted all the same.
+x Dinosaur | Dinosaurs | T. rex | Fossil | Fossils | Trilobite | Mammoth :: A creature or fossil from the past, not a span of time.
+x Victorian | Medieval | Middle Ages | Renaissance | Roman | Viking Age :: An age of human history, not of the rocks.
+x Era | Period | Epoch | Eon | Age | Prehistoric :: Which one? The deep wants a name.

@@ -1,0 +1,65 @@
+id: animals-with-tails
+text: Name an animal that has a tail.
+category: nature
+flavor: Wagging, swishing, curling, flicking. Some tails in the deep end in a light that lures you closer.
+rules: Any animal that has a tail, by its everyday name. Groups like birds or fish count too.
+---
+1 Dog | Dogs | Puppy | Puppies | Doggy | Doggo | Pup
+1 Cat | Cats | Kitten | Kittens | Kitty | Pussycat | Moggy
+1 Monkey | Monkeys | Monkee | Spider monkey | Capuchin | Howler monkey | Baboon | Baboons | Macaque
+1 Horse | Horses | Pony | Ponies | Foal | Donkey | Donkeys | Zebra | Zebras
+1 Mouse | Mice | Rat | Rats | Mouses
+1 Kangaroo | Kangaroos | Roo | Roos | Kangeroo | Wallaby | Wallabies | Joey
+1 Lion | Lions | Tiger | Tigers | Leopard | Leopards | Cheetah | Cheetahs | Jaguar | Jaguars
+1 Pig | Pigs | Piglet | Piglets | Piggy | Hog | Boar | Warthog
+1 Cow | Cows | Bull | Bulls | Calf | Ox | Oxen | Cattle | Buffalo | Bison
+1 Squirrel | Squirrels | Squirel | Squirrell | Chipmunk | Chipmunks
+2 Fox | Foxes | Wolf | Wolves | Dingo | Dingoes | Dingos | Coyote | Jackal
+2 Lizard | Lizards | Gecko | Geckos | Skink | Skinks | Goanna | Goannas | Blue-tongue | Bluey | Iguana | Chameleon | Bearded dragon | Frilled lizard | Monitor lizard | Komodo dragon
+2 Crocodile | Crocodiles | Croc | Crocs | Alligator | Alligators | Gator
+2 Snake | Snakes | Python | Rattlesnake | Cobra | Boa
+2 Fish | Fishes | Goldfish | Shark | Sharks | Clownfish | Salmon | Tuna
+2 Whale | Whales | Dolphin | Dolphins | Orca | Killer whale | Porpoise
+2 Bird | Birds | Peacock | Peacocks | Peafowl | Parrot | Rooster | Chicken | Lyrebird | Magpie | Willie wagtail | Swallow | Pheasant
+2 Elephant | Elephants | Elefant | Giraffe | Giraffes | Rhino | Rhinoceros | Hippo | Hippopotamus
+2 Beaver | Beavers | Platypus | Platypuses | Otter | Otters
+2 Possum | Possums | Opossum | Ringtail possum | Brushtail possum | Sugar glider
+2 Rabbit | Rabbits | Bunny | Bunnies | Hare | Hares
+2 Skunk | Skunks | Raccoon | Raccoons | Racoon | Red panda | Red pandas | Panda | Pandas | Bear | Bears
+2 Dinosaur | Dinosaurs | T. rex | T-rex | Tyrannosaurus | Stegosaurus | Diplodocus | Brontosaurus | Velociraptor | Triceratops
+2 Scorpion | Scorpions
+2 Tadpole | Tadpoles | Newt | Newts | Salamander | Axolotl | Axolotls
+2 Seahorse | Seahorses | Sea horse
+2 Stingray | Stingrays | Ray | Manta ray
+2 Lemur | Lemurs | Ring-tailed lemur | Ringtail lemur
+2 Anteater | Anteaters | Aardvark | Armadillo | Pangolin
+2 Sheep | Lamb | Lambs | Goat | Goats | Deer | Reindeer | Moose | Elk | Antelope | Gazelle | Camel | Camels | Llama | Alpaca
+2 Hamster | Hamsters | Gerbil | Gerbils | Ferret | Ferrets | Chinchilla | Degu
+2 Meerkat | Meerkats | Mongoose | Weasel | Stoat | Mink | Badger | Wolverine
+2 Tasmanian devil | Tassie devil | Quoll | Quolls | Numbat | Bandicoot | Bilby | Thylacine | Tasmanian tiger
+2 Turtle | Turtles | Tortoise | Tortoises
+2~ Guinea pig | Guinea pigs :: Its tail is only a few tiny bones hidden under the fur, but the deep counts it.
+2~ Mermaid | Mermaids | Merman | Dragon | Dragons | Unicorn | Unicorns | Phoenix | Griffin :: Not a real animal, but that tail is famous, so in it swims.
+2 Hyena | Hyenas | Lynx | Bobcat | Puma | Cougar | Panther | Snow leopard | Ocelot | Serval
+2 Seal | Seals | Sea lion | Walrus
+2 Shrimp | Prawn | Prawns | Lobster | Crayfish | Yabby | Yabbies
+2 Bat | Bats | Flying fox
+2 Wombat | Wombats | Koala | Koalas
+3 Binturong | Kinkajou | Coati | Genet | Civet
+3 Woolly monkey | Marmoset | Tamarin | Squirrel monkey | Mandrill
+3 Echidna | Echidnas
+3 Jerboa | Kangaroo rat | Kangaroo mouse | Springhare
+3 Mudskipper | Eel | Eels | Moray eel | Lamprey | Hagfish
+3 Thorny devil | Shingleback | Stumpy-tail lizard | Sleepy lizard
+3 Tuatara | Basilisk lizard | Jesus lizard | Gila monster
+3 Tree kangaroo | Quokka | Pademelon | Potoroo | Bettong
+3 Manatee | Dugong | Sea cow
+3 Tamandua | Sloth | Sloths
+3 Minke whale | Narwhal | Beluga | Humpback whale | Blue whale
+3 Shrew | Mole | Hedgehog | Vole | Dormouse
+3 Mongrel | Pug | Corgi | Dachshund | Sausage dog | Labrador | Golden retriever
+3 Leafy seadragon | Weedy seadragon | Sea dragon | Seadragon
+3 Bird of paradise | Quetzal | Resplendent quetzal | Long-tailed tit
+6 Long-tailed widowbird :: The male African widowbird grows a tail up to half a metre long to impress females, much longer than its body.
+x Tail | Tails | Fur | Paws | Whiskers :: That is part of the animal. Which animal has a tail?
+x Frog | Frogs | Toad | Toads | Spider | Spiders | Jellyfish | Octopus | Gorilla | Chimpanzee | Chimp | Orangutan | Human | Ape :: No tail on that one, at least not once it is grown up.
