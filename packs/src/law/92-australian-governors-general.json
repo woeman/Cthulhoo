@@ -1,0 +1,276 @@
+{
+ "id": "law-australian-governors-general",
+ "text": "Name a Governor-General of Australia.",
+ "category": "history",
+ "flavor": "Plumes on the hat, a car with a flag, and a drowned house at Yarralumla that waits for its guest.",
+ "rules": "Anyone who has served as Governor-General of Australia, by surname, full name or title.",
+ "answers": [
+  {
+   "answer": "Sam Mostyn",
+   "aliases": [
+    "Mostyn",
+    "Samantha Mostyn",
+    "Sam Mostin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "David Hurley",
+   "aliases": [
+    "Hurley",
+    "David Hurly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peter Cosgrove",
+   "aliases": [
+    "Cosgrove",
+    "Sir Peter Cosgrove",
+    "Cosi",
+    "Peter Cosgrave"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quentin Bryce",
+   "aliases": [
+    "Bryce",
+    "Dame Quentin Bryce",
+    "Quentin Brice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "John Kerr",
+   "aliases": [
+    "Kerr",
+    "Sir John Kerr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bill Hayden",
+   "aliases": [
+    "Hayden",
+    "William Hayden",
+    "Bill Haydon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Michael Jeffery",
+   "aliases": [
+    "Jeffery",
+    "Michael Jeffrey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Hollingworth",
+   "aliases": [
+    "Hollingworth",
+    "Peter Hollingsworth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Deane",
+   "aliases": [
+    "Deane",
+    "Sir William Deane",
+    "Bill Deane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ninian Stephen",
+   "aliases": [
+    "Sir Ninian Stephen",
+    "Ninian Stevens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zelman Cowen",
+   "aliases": [
+    "Cowen",
+    "Sir Zelman Cowen",
+    "Zelman Cohen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Hasluck",
+   "aliases": [
+    "Hasluck",
+    "Sir Paul Hasluck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Casey",
+   "aliases": [
+    "Lord Casey",
+    "Casey",
+    "Dick Casey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isaac Isaacs",
+   "aliases": [
+    "Isaacs",
+    "Sir Isaac Isaacs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William McKell",
+   "aliases": [
+    "McKell",
+    "Sir William McKell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Slim",
+   "aliases": [
+    "Slim",
+    "Sir William Slim",
+    "Viscount Slim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prince Henry, Duke of Gloucester",
+   "aliases": [
+    "Duke of Gloucester",
+    "Prince Henry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Hopetoun",
+   "aliases": [
+    "Hopetoun",
+    "Earl of Hopetoun",
+    "John Hope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Tennyson",
+   "aliases": [
+    "Hallam Tennyson",
+    "Baron Tennyson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Northcote",
+   "aliases": [
+    "Northcote",
+    "Henry Northcote"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Dudley",
+   "aliases": [
+    "Earl of Dudley",
+    "Dudley",
+    "William Ward"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Denman",
+   "aliases": [
+    "Denman",
+    "Thomas Denman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ronald Munro Ferguson",
+   "aliases": [
+    "Munro Ferguson",
+    "Lord Novar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Forster",
+   "aliases": [
+    "Henry Forster",
+    "Forster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Stonehaven",
+   "aliases": [
+    "Stonehaven",
+    "John Baird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Gowrie",
+   "aliases": [
+    "Gowrie",
+    "Alexander Hore-Ruthven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord De L'Isle",
+   "aliases": [
+    "De L'Isle",
+    "Viscount De L'Isle",
+    "William Sidney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Dunrossil",
+   "aliases": [
+    "Dunrossil",
+    "William Morrison"
+   ],
+   "tier": 6,
+   "lore": "A former Speaker of the British House of Commons who died in office at Yarralumla in 1961, about a year into the job."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Governor",
+   "aliases": [
+    "Premier",
+    "Prime Minister",
+    "King Charles",
+    "Queen Elizabeth",
+    "The Crown"
+   ],
+   "reason": "Not the Governor-General. Who held the post?"
+  },
+  {
+   "answer": "Lachlan Macquarie",
+   "aliases": [
+    "Arthur Phillip",
+    "William Bligh"
+   ],
+   "reason": "A colonial governor of New South Wales, before Federation."
+  },
+  {
+   "answer": "Gough Whitlam",
+   "aliases": [
+    "Malcolm Fraser",
+    "Robert Menzies"
+   ],
+   "reason": "A Prime Minister, not a Governor-General."
+  }
+ ],
+ "section": "Government"
+}

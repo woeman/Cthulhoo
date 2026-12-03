@@ -1,0 +1,554 @@
+{
+ "id": "chemistry-forms-of-energy",
+ "text": "Name a form or type of energy.",
+ "category": "science",
+ "flavor": "Heat in the vents, light in the lures, motion in the currents. The deep runs on all of it.",
+ "rules": "Any recognised form or store of energy from physics, like kinetic or chemical, by its usual name.",
+ "answers": [
+  {
+   "answer": "Kinetic energy",
+   "aliases": [
+    "Kinetic",
+    "Kenetic",
+    "Kinectic",
+    "Movement energy",
+    "Motion energy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Potential energy",
+   "aliases": [
+    "Potential",
+    "Potentional energy",
+    "Stored energy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heat energy",
+   "aliases": [
+    "Heat",
+    "Thermal energy",
+    "Thermal",
+    "Internal energy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light energy",
+   "aliases": [
+    "Light",
+    "Radiant energy",
+    "Radiant",
+    "Electromagnetic energy",
+    "Electromagnetic radiation",
+    "Radiation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sound energy",
+   "aliases": [
+    "Sound",
+    "Acoustic energy",
+    "Acoustic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Electrical energy",
+   "aliases": [
+    "Electrical",
+    "Electricity",
+    "Electric energy",
+    "Electrical current"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chemical energy",
+   "aliases": [
+    "Chemical",
+    "Chemical potential energy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nuclear energy",
+   "aliases": [
+    "Nuclear",
+    "Atomic energy",
+    "Nuclear power"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gravitational potential energy",
+   "aliases": [
+    "Gravitational energy",
+    "Gravitational",
+    "GPE",
+    "Gravitational potential"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elastic potential energy",
+   "aliases": [
+    "Elastic energy",
+    "Elastic",
+    "Strain energy",
+    "Spring energy",
+    "EPE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mechanical energy",
+   "aliases": [
+    "Mechanical"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnetic energy",
+   "aliases": [
+    "Magnetic",
+    "Magnetic field energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electrostatic energy",
+   "aliases": [
+    "Electrostatic",
+    "Static electricity",
+    "Static"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solar energy",
+   "aliases": [
+    "Solar",
+    "Sunlight",
+    "Solar power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind energy",
+   "aliases": [
+    "Wind",
+    "Wind power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydroelectric energy",
+   "aliases": [
+    "Hydro",
+    "Hydroelectric",
+    "Hydropower",
+    "Hydroelectricity",
+    "Water power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geothermal energy",
+   "aliases": [
+    "Geothermal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tidal energy",
+   "aliases": [
+    "Tidal",
+    "Tidal power",
+    "Wave energy",
+    "Wave power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rest energy",
+   "aliases": [
+    "Rest mass energy",
+    "Mass energy",
+    "E=mc2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear fission",
+   "aliases": [
+    "Fission"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear fusion",
+   "aliases": [
+    "Fusion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Binding energy",
+   "aliases": [
+    "Nuclear binding energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ionisation energy",
+   "aliases": [
+    "Ionization energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Activation energy",
+   "aliases": [
+    "Activation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rotational energy",
+   "aliases": [
+    "Rotational kinetic energy",
+    "Rotational"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vibrational energy",
+   "aliases": [
+    "Vibrational"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Translational energy",
+   "aliases": [
+    "Translational kinetic energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dark energy",
+   "tier": 2
+  },
+  {
+   "answer": "Zero-point energy",
+   "aliases": [
+    "Vacuum energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Free energy",
+   "aliases": [
+    "Gibbs free energy",
+    "Helmholtz free energy",
+    "Gibbs energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lattice energy",
+   "aliases": [
+    "Lattice enthalpy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bond energy",
+   "aliases": [
+    "Bond enthalpy",
+    "Bond dissociation energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enthalpy",
+   "aliases": [
+    "Heat of reaction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Latent heat",
+   "aliases": [
+    "Latent heat energy",
+    "Heat of fusion",
+    "Heat of vaporisation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surface energy",
+   "aliases": [
+    "Surface tension energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seismic energy",
+   "aliases": [
+    "Seismic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food energy",
+   "aliases": [
+    "Calories",
+    "Kilojoules",
+    "Dietary energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biomass energy",
+   "aliases": [
+    "Biomass",
+    "Bioenergy",
+    "Biofuel energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fossil fuel energy",
+   "aliases": [
+    "Fossil fuels",
+    "Fossil fuel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muscle energy",
+   "aliases": [
+    "Human power",
+    "Muscle power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photon energy",
+   "aliases": [
+    "Photon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ionising radiation",
+   "aliases": [
+    "Ionizing radiation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microwave energy",
+   "aliases": [
+    "Microwaves",
+    "Microwave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Infrared energy",
+   "aliases": [
+    "Infrared",
+    "IR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ultraviolet energy",
+   "aliases": [
+    "Ultraviolet",
+    "UV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pressure energy",
+   "aliases": [
+    "Pressure potential energy",
+    "Flow energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydraulic energy",
+   "aliases": [
+    "Hydraulic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pneumatic energy",
+   "aliases": [
+    "Compressed air energy",
+    "Pneumatic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Osmotic energy",
+   "aliases": [
+    "Osmotic power",
+    "Salinity gradient power",
+    "Blue energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gravitational wave energy",
+   "aliases": [
+    "Gravitational waves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrochemical energy",
+   "aliases": [
+    "Electrochemical",
+    "Battery energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermoelectric energy",
+   "aliases": [
+    "Thermoelectric"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piezoelectric energy",
+   "aliases": [
+    "Piezoelectric",
+    "Piezoelectricity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Triboelectric energy",
+   "aliases": [
+    "Triboelectric"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Photovoltaic energy",
+   "aliases": [
+    "Photovoltaic",
+    "PV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocean thermal energy",
+   "aliases": [
+    "OTEC",
+    "Ocean thermal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fermi energy",
+   "aliases": [
+    "Fermi level"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exchange energy",
+   "aliases": [
+    "Exchange interaction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ground state energy",
+   "aliases": [
+    "Ground state"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Excitation energy",
+   "aliases": [
+    "Excitation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Self energy",
+   "tier": 3
+  },
+  {
+   "answer": "Casimir energy",
+   "aliases": [
+    "Casimir effect"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawking radiation",
+   "aliases": [
+    "Black hole radiation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exergy",
+   "aliases": [
+    "Available energy",
+    "Availability"
+   ],
+   "tier": 6,
+   "lore": "The share of a system's energy that can actually be turned into useful work before it settles to match its surroundings. Engineers use it to grade power plants."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Energy",
+   "aliases": [
+    "Power",
+    "Force",
+    "Work",
+    "Joule",
+    "Watt"
+   ],
+   "reason": "A word or unit about energy, not a form of it. Which kind?"
+  },
+  {
+   "answer": "Chi",
+   "aliases": [
+    "Qi",
+    "Mana",
+    "Aura",
+    "Chakra"
+   ],
+   "reason": "An idea from belief or a story, not a form of energy in physics."
+  },
+  {
+   "answer": "Energy drink",
+   "aliases": [
+    "Red Bull",
+    "Coffee",
+    "Sugar",
+    "Caffeine"
+   ],
+   "reason": "That gives you a boost, but which form of energy is it?"
+  }
+ ],
+ "section": "Physical science"
+}

@@ -1,0 +1,607 @@
+{
+ "id": "biology-spiky-animals",
+ "text": "Name an animal with spikes, spines or quills.",
+ "category": "nature",
+ "flavor": "Touch nothing on the sea floor. Half of it bristles, and the other half bites.",
+ "rules": "Any animal whose body is covered or armed with spikes, spines, quills or sharp prickles.",
+ "answers": [
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Hedgehogs",
+    "Hedgehogg",
+    "Hegdehog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Porcupine",
+   "aliases": [
+    "Porcupines",
+    "Porcupin",
+    "Porkupine",
+    "Porcypine",
+    "Porcapine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidnas",
+    "Ekidna",
+    "Echidner",
+    "Echidnna",
+    "Spiny anteater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pufferfish",
+   "aliases": [
+    "Puffer",
+    "Blowfish",
+    "Toadfish",
+    "Fugu",
+    "Puffa fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sea urchin",
+   "aliases": [
+    "Sea urchins",
+    "Urchin",
+    "Urchins",
+    "Sea urchen",
+    "Kina"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thorny devil",
+   "aliases": [
+    "Thorny devils",
+    "Thorny dragon",
+    "Moloch",
+    "Mountain devil",
+    "Thorny devel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stegosaurus",
+   "aliases": [
+    "Stegosaur",
+    "Stegasaurus",
+    "Stegosaurous",
+    "Stegasaurous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ankylosaurus",
+   "aliases": [
+    "Ankylosaur",
+    "Ankylosaurs",
+    "Ankilosaurus",
+    "Ankylosauros"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Porcupinefish",
+   "aliases": [
+    "Balloonfish",
+    "Spiny puffer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lionfish",
+   "aliases": [
+    "Lionfishes",
+    "Red lionfish",
+    "Firefish",
+    "Turkeyfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stonefish",
+   "aliases": [
+    "Reef stonefish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpionfish",
+   "aliases": [
+    "Scorpionfishes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crown-of-thorns starfish",
+   "aliases": [
+    "Crown of thorns",
+    "COTS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starfish",
+   "aliases": [
+    "Sea star",
+    "Spiny starfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horned lizard",
+   "aliases": [
+    "Horny toad",
+    "Horned toad",
+    "Horned lizards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tenrec",
+   "aliases": [
+    "Tenrecs",
+    "Lowland streaked tenrec",
+    "Hedgehog tenrec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Spiny caterpillar",
+    "Hairy caterpillar",
+    "Saddleback caterpillar",
+    "Itchy grub",
+    "Catapillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Stingrays",
+    "Ray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spiny lobster",
+   "aliases": [
+    "Crayfish",
+    "Rock lobster",
+    "Painted crayfish",
+    "Spiny lobsters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King crab",
+   "aliases": [
+    "Red king crab",
+    "Spider crab",
+    "Spiny crab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo lizard",
+   "aliases": [
+    "Armadillo girdled lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frill-necked lizard",
+   "aliases": [
+    "Frilled lizard",
+    "Frilly",
+    "Frillneck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bearded dragon",
+   "aliases": [
+    "Beardie",
+    "Bearded dragons",
+    "Beardy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iguana",
+   "aliases": [
+    "Iguanas",
+    "Marine iguana",
+    "Spiny-tailed iguana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackson's chameleon",
+   "aliases": [
+    "Horned chameleon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Alligator"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Bumpy armour more than spikes, but a prickly customer all the same. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Triceratops",
+   "aliases": [
+    "Tricerotops",
+    "Triceratop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spinosaurus",
+   "aliases": [
+    "Spinosaur",
+    "Spinosaurous"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kentrosaurus",
+   "aliases": [
+    "Kentrosaur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Styracosaurus",
+   "aliases": [
+    "Styracosaur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dimetrodon",
+   "aliases": [
+    "Dimetradon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spiny dogfish",
+   "aliases": [
+    "Dogfish",
+    "Spurdog",
+    "Piked dogfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weever",
+   "aliases": [
+    "Weever fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Catfishes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stickleback",
+   "aliases": [
+    "Sticklebacks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea cucumber",
+   "aliases": [
+    "Spiny sea cucumber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rabbitfish",
+   "aliases": [
+    "Spinefoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spiny orb-weaver",
+   "aliases": [
+    "Jewel spider",
+    "Kite spider",
+    "Christmas spider",
+    "Crab-like spiny orb weaver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stick insect",
+   "aliases": [
+    "Spiny leaf insect",
+    "Giant prickly stick insect",
+    "Macleay's spectre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thorn bug",
+   "aliases": [
+    "Treehopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo",
+   "aliases": [
+    "Armadillos",
+    "Armadilo",
+    "Pangolin",
+    "Pangolins"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Armour plates, not spikes, but nobody wants to pat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Spiny mouse",
+   "aliases": [
+    "Spiny mice",
+    "African spiny mouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny rat",
+   "aliases": [
+    "Spiny rats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Short-beaked echidna",
+   "aliases": [
+    "Long-beaked echidna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crested porcupine",
+   "aliases": [
+    "North American porcupine",
+    "Brush-tailed porcupine",
+    "Prehensile-tailed porcupine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gymnure",
+   "aliases": [
+    "Moonrat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pricklenape",
+   "aliases": [
+    "Mountain horned dragon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny-tailed monitor",
+   "aliases": [
+    "Ridge-tailed monitor",
+    "Ackie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uromastyx",
+   "aliases": [
+    "Spiny-tailed lizard",
+    "Dabb lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny softshell turtle",
+   "aliases": [
+    "Spiny turtle",
+    "Spiny hill turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alligator snapping turtle",
+   "aliases": [
+    "Snapping turtle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sharp-ribbed salamander",
+   "aliases": [
+    "Spanish ribbed newt",
+    "Iberian ribbed newt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny eel",
+   "aliases": [
+    "Spiny eels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ghost pipefish",
+   "aliases": [
+    "Pipefish",
+    "Seahorse",
+    "Thorny seahorse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surgeonfish",
+   "aliases": [
+    "Tang",
+    "Unicornfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Triggerfish",
+   "aliases": [
+    "Filefish",
+    "Leatherjacket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brittle star",
+   "aliases": [
+    "Brittle stars",
+    "Basket star"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slate pencil urchin",
+   "aliases": [
+    "Pencil urchin",
+    "Fire urchin",
+    "Flower urchin",
+    "Diadema"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea mouse",
+   "aliases": [
+    "Fire worm",
+    "Bristle worm",
+    "Bearded fireworm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny water flea",
+   "tier": 3
+  },
+  {
+   "answer": "Spiny katydid",
+   "aliases": [
+    "Spiny devil katydid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puss caterpillar",
+   "aliases": [
+    "Puss moth caterpillar",
+    "Io moth caterpillar",
+    "Buck moth caterpillar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny ant",
+   "aliases": [
+    "Spiny ants",
+    "Polyrhachis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spiny-backed orb-weaver",
+   "aliases": [
+    "Gasteracantha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euoplocephalus",
+   "aliases": [
+    "Sauropelta",
+    "Edmontonia",
+    "Gastonia",
+    "Polacanthus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amargasaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Horned frog",
+   "aliases": [
+    "Pacman frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hairy frog",
+   "tier": 6,
+   "lore": "A Central African frog that, when grabbed, breaks its own toe bones so they poke out through the skin as claws."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Rose",
+    "Thistle",
+    "Bramble"
+   ],
+   "reason": "A plant. Prickly, but not an animal."
+  },
+  {
+   "answer": "Rhino",
+   "aliases": [
+    "Rhinoceros",
+    "Unicorn"
+   ],
+   "reason": "One horn on the nose is not a coat of spikes."
+  },
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Fish",
+    "Lizard",
+    "Dinosaur"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

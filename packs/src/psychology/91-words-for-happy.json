@@ -1,0 +1,622 @@
+{
+ "id": "psychology-words-for-happy",
+ "text": "Name a word that means happy.",
+ "category": "language",
+ "flavor": "Even down here, a diver can grin behind the mask. Something below finds that very interesting.",
+ "rules": "Any English adjective or set phrase, including slang, that means happy, glad or full of joy.",
+ "answers": [
+  {
+   "answer": "Glad",
+   "aliases": [
+    "Gladd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Joyful",
+   "aliases": [
+    "Joyfull",
+    "Joyous",
+    "Joy-filled"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheerful",
+   "aliases": [
+    "Cheerfull",
+    "Cheery",
+    "Chearful"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Excited",
+   "aliases": [
+    "Exited",
+    "Exsited",
+    "Excitted"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Delighted",
+   "aliases": [
+    "Delited",
+    "Dilighted",
+    "Delightted"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jolly",
+   "aliases": [
+    "Jolley"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Content",
+   "aliases": [
+    "Contented",
+    "Contentted"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pleased",
+   "aliases": [
+    "Pleesed",
+    "Pleazed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ecstatic",
+   "aliases": [
+    "Estatic",
+    "Ecstattic",
+    "Exstatic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thrilled",
+   "aliases": [
+    "Thrild",
+    "Thrilld"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elated",
+   "aliases": [
+    "Ellated",
+    "Elatted"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Overjoyed",
+   "tier": 1
+  },
+  {
+   "answer": "Merry",
+   "aliases": [
+    "Merrie",
+    "Mery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jovial",
+   "aliases": [
+    "Jovail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chirpy",
+   "aliases": [
+    "Chirpie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubbly",
+   "aliases": [
+    "Bubbley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunny",
+   "aliases": [
+    "Sunny-natured"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Upbeat",
+   "tier": 2
+  },
+  {
+   "answer": "Bright",
+   "aliases": [
+    "Bright-eyed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buoyant",
+   "aliases": [
+    "Bouyant",
+    "Boyant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blissful",
+   "aliases": [
+    "Blisfull",
+    "Blissfull",
+    "In bliss",
+    "Blissed out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euphoric",
+   "aliases": [
+    "Euforic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jubilant",
+   "aliases": [
+    "Jubilent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gleeful",
+   "aliases": [
+    "Gleefull",
+    "Full of glee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chuffed",
+   "aliases": [
+    "Chufed",
+    "Chuffed to bits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stoked",
+   "aliases": [
+    "Stokd",
+    "Stoaked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rapt",
+   "aliases": [
+    "Wrapped",
+    "Wrapt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Over the moon",
+   "tier": 2
+  },
+  {
+   "answer": "On cloud nine",
+   "aliases": [
+    "Cloud nine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "In seventh heaven",
+   "aliases": [
+    "Seventh heaven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tickled pink",
+   "aliases": [
+    "Tickled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "On top of the world",
+   "aliases": [
+    "Top of the world"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walking on air",
+   "aliases": [
+    "Walking on sunshine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Happy as Larry",
+   "aliases": [
+    "As happy as Larry",
+    "Happy as a clam",
+    "Happy as a lark",
+    "Happy as a pig in mud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grinning",
+   "aliases": [
+    "Smiling",
+    "Beaming",
+    "Grinning from ear to ear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light-hearted",
+   "tier": 2
+  },
+  {
+   "answer": "Carefree",
+   "aliases": [
+    "Happy-go-lucky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Positive",
+   "tier": 2
+  },
+  {
+   "answer": "Optimistic",
+   "tier": 2
+  },
+  {
+   "answer": "Hopeful",
+   "tier": 2
+  },
+  {
+   "answer": "Satisfied",
+   "aliases": [
+    "Satisified"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gratified",
+   "tier": 2
+  },
+  {
+   "answer": "Peppy",
+   "aliases": [
+    "Perky",
+    "Spirited",
+    "High-spirited",
+    "In high spirits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exuberant",
+   "aliases": [
+    "Exhuberant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radiant",
+   "aliases": [
+    "Glowing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sparkling",
+   "aliases": [
+    "Sparkly",
+    "Effervescent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smiley",
+   "aliases": [
+    "Smiley-faced"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giddy",
+   "aliases": [
+    "Giddy with joy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rapturous",
+   "aliases": [
+    "Enraptured",
+    "Rhapsodic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exultant",
+   "aliases": [
+    "Exulting",
+    "Triumphant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pumped",
+   "aliases": [
+    "Psyched",
+    "Hyped",
+    "Amped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Made up",
+   "aliases": [
+    "Well made up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "In good spirits",
+   "aliases": [
+    "Good-humoured",
+    "Good-humored",
+    "Good-natured",
+    "Good-tempered"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirthful",
+   "aliases": [
+    "Full of mirth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blithe",
+   "aliases": [
+    "Blithesome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gladsome",
+   "tier": 3
+  },
+  {
+   "answer": "Beatific",
+   "tier": 3
+  },
+  {
+   "answer": "Jocund",
+   "tier": 3
+  },
+  {
+   "answer": "Jocular",
+   "tier": 3
+  },
+  {
+   "answer": "Gleesome",
+   "tier": 3
+  },
+  {
+   "answer": "Sanguine",
+   "tier": 3
+  },
+  {
+   "answer": "Rhapsodical",
+   "tier": 3
+  },
+  {
+   "answer": "Cock-a-hoop",
+   "tier": 3
+  },
+  {
+   "answer": "Like a dog with two tails",
+   "tier": 3
+  },
+  {
+   "answer": "Like a kid in a candy store",
+   "aliases": [
+    "Like a kid in a lolly shop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grinning like a Cheshire cat",
+   "aliases": [
+    "Cheshire cat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Like the cat that got the cream",
+   "aliases": [
+    "The cat that got the cream"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pleased as Punch",
+   "aliases": [
+    "As pleased as Punch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Happy camper",
+   "tier": 3
+  },
+  {
+   "answer": "Full of beans",
+   "tier": 3
+  },
+  {
+   "answer": "Riding high",
+   "tier": 3
+  },
+  {
+   "answer": "Flying high",
+   "tier": 3
+  },
+  {
+   "answer": "Fizzing",
+   "aliases": [
+    "Buzzing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "On a high",
+   "aliases": [
+    "Natural high"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starry-eyed",
+   "tier": 3
+  },
+  {
+   "answer": "Heart-warmed",
+   "aliases": [
+    "Warm and fuzzy",
+    "Warm fuzzies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sprightly",
+   "aliases": [
+    "Spry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frolicsome",
+   "aliases": [
+    "Playful",
+    "Larky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exhilarated",
+   "aliases": [
+    "Exhilerated"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uplifted",
+   "tier": 3
+  },
+  {
+   "answer": "Delirious",
+   "aliases": [
+    "Deliriously happy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wowed",
+   "aliases": [
+    "Bowled over"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peachy",
+   "aliases": [
+    "Peachy keen",
+    "Just peachy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hunky-dory",
+   "tier": 3
+  },
+  {
+   "answer": "Rosy",
+   "aliases": [
+    "Feeling rosy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweet as",
+   "tier": 3
+  },
+  {
+   "answer": "Jazzed",
+   "tier": 3
+  },
+  {
+   "answer": "Chipper",
+   "tier": 3
+  },
+  {
+   "answer": "Sunshiny",
+   "tier": 3
+  },
+  {
+   "answer": "Jaunty",
+   "tier": 3
+  },
+  {
+   "answer": "Eudaimonic",
+   "tier": 6,
+   "lore": "From the Greek eudaimonia, the flourishing kind of happiness Aristotle wrote about, a good life lived well rather than a passing mood."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sad",
+   "aliases": [
+    "Unhappy",
+    "Miserable",
+    "Grumpy",
+    "Angry"
+   ],
+   "reason": "The opposite, unfortunately."
+  },
+  {
+   "answer": "Happy",
+   "aliases": [
+    "Happiness",
+    "Joy",
+    "Smile",
+    "Laugh"
+   ],
+   "reason": "That is the word itself, or a noun or action. Describe the feeling."
+  }
+ ],
+ "section": "Everyday mind"
+}

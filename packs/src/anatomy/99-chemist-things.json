@@ -1,0 +1,702 @@
+{
+ "id": "anatomy-chemist-things",
+ "text": "Name something you can buy at a chemist (pharmacy).",
+ "category": "misc",
+ "flavor": "A bottle with no label waits on the top shelf of the drowned pharmacy. Take two, says the dark.",
+ "rules": "Anything sold at a chemist or pharmacy, by its everyday or brand name.",
+ "answers": [
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Medication",
+    "Medicines",
+    "Tablets",
+    "Pills",
+    "Capsules",
+    "Prescription",
+    "Script",
+    "Prescriptions",
+    "Meds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panadol",
+   "aliases": [
+    "Paracetamol",
+    "Pain relief",
+    "Painkillers",
+    "Tylenol",
+    "Panadeine",
+    "Headache tablets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Band-Aids",
+   "aliases": [
+    "Plasters",
+    "Bandaid",
+    "Elastoplast",
+    "Bandage",
+    "Bandages"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nurofen",
+   "aliases": [
+    "Ibuprofen",
+    "Advil",
+    "Aspirin",
+    "Disprin",
+    "Anti-inflammatories"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cough syrup",
+   "aliases": [
+    "Cough medicine",
+    "Cough mixture",
+    "Cough drops",
+    "Lozenges",
+    "Strepsils",
+    "Throat lozenges",
+    "Cough lollies",
+    "Bisolvon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream",
+    "Sunscream",
+    "SPF",
+    "Zinc",
+    "Cancer Council sunscreen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vitamins",
+   "aliases": [
+    "Vitamin C",
+    "Multivitamins",
+    "Supplements",
+    "Fish oil",
+    "Vitamin D",
+    "Berocca",
+    "Gummy vitamins",
+    "Iron tablets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toothpaste",
+   "aliases": [
+    "Toothbrush",
+    "Floss",
+    "Dental floss",
+    "Mouthwash",
+    "Colgate",
+    "Oral-B",
+    "Electric toothbrush"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shampoo",
+   "aliases": [
+    "Conditioner",
+    "Hair dye",
+    "Hair colour",
+    "Dry shampoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Makeup",
+   "aliases": [
+    "Lipstick",
+    "Mascara",
+    "Foundation",
+    "Eyeliner",
+    "Nail polish",
+    "Nail varnish",
+    "Blush",
+    "Concealer",
+    "Maybelline"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Kleenex",
+    "Tissue",
+    "Hankies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Body wash",
+    "Hand wash",
+    "Shower gel",
+    "Dove",
+    "Hand sanitiser",
+    "Hand sanitizer",
+    "Sanitiser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moisturiser",
+   "aliases": [
+    "Moisturizer",
+    "Lotion",
+    "Body lotion",
+    "Hand cream",
+    "Sorbolene",
+    "Cetaphil",
+    "QV",
+    "Nivea",
+    "Vaseline",
+    "Lip balm",
+    "Chapstick",
+    "Paw Paw cream",
+    "Lucas Papaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deodorant",
+   "aliases": [
+    "Deoderant",
+    "Roll-on",
+    "Antiperspirant",
+    "Rexona",
+    "Lynx",
+    "Body spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perfume",
+   "aliases": [
+    "Cologne",
+    "Aftershave",
+    "Fragrance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Razors",
+   "aliases": [
+    "Razor",
+    "Shaving cream",
+    "Shaving foam",
+    "Gillette",
+    "Wax strips",
+    "Hair removal",
+    "Veet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nappies",
+   "aliases": [
+    "Diapers",
+    "Huggies",
+    "Baby wipes",
+    "Wipes",
+    "Nappy rash cream",
+    "Sudocrem",
+    "Baby formula",
+    "Formula",
+    "Dummy",
+    "Baby bottles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antiseptic",
+   "aliases": [
+    "Dettol",
+    "Savlon",
+    "Betadine",
+    "Antiseptic cream",
+    "Bepanthen",
+    "Burn cream",
+    "Tea tree oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Thermometers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hay fever tablets",
+   "aliases": [
+    "Antihistamine",
+    "Antihistamines",
+    "Claratyne",
+    "Telfast",
+    "Zyrtec",
+    "Allergy tablets",
+    "Nasal spray",
+    "Eye drops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold and flu tablets",
+   "aliases": [
+    "Cold and flu",
+    "Codral",
+    "Sudafed",
+    "Lemsip",
+    "Vicks",
+    "Vicks VapoRub",
+    "Lemon drink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ventolin",
+   "aliases": [
+    "Puffer",
+    "Asthma puffer",
+    "Inhaler",
+    "Spacer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot water bottle",
+   "aliases": [
+    "Heat pack",
+    "Wheat bag",
+    "Ice pack",
+    "Cold pack",
+    "Deep Heat",
+    "Voltaren",
+    "Tiger Balm",
+    "Dencorub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Reading glasses",
+    "Readers",
+    "Sunglasses",
+    "Contact lens solution",
+    "Contact lenses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First aid kit",
+   "aliases": [
+    "Gauze",
+    "Crepe bandage",
+    "Sling",
+    "Tweezers",
+    "Tape",
+    "Medical tape",
+    "Cotton wool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair ties",
+   "aliases": [
+    "Hair elastics",
+    "Bobby pins",
+    "Hairbrush",
+    "Brush",
+    "Comb",
+    "Hair clips",
+    "Scrunchies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nail clippers",
+   "aliases": [
+    "Nail file",
+    "Emery board",
+    "Nail scissors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cotton buds",
+   "aliases": [
+    "Cotton tips",
+    "Q-tips",
+    "Cotton balls",
+    "Ear buds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Mints",
+    "Chewing gum",
+    "Gum",
+    "Chocolate",
+    "Snacks",
+    "Drinks",
+    "Protein bars",
+    "Muesli bars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gift sets",
+   "aliases": [
+    "Gifts",
+    "Gift",
+    "Gift boxes",
+    "Gift cards",
+    "Candles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insect repellent",
+   "aliases": [
+    "Aerogard",
+    "Rid",
+    "Bug spray",
+    "Mozzie spray",
+    "Stingose",
+    "Antihistamine cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flu shot",
+   "aliases": [
+    "Vaccine",
+    "Vaccination",
+    "Flu jab",
+    "Injection"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blood pressure check",
+   "aliases": [
+    "Blood pressure monitor",
+    "Scales",
+    "Weighing scales"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heartburn tablets",
+   "aliases": [
+    "Antacid",
+    "Mylanta",
+    "Gaviscon",
+    "Quick-Eze",
+    "Rennie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laxatives",
+   "aliases": [
+    "Fibre supplement",
+    "Metamucil",
+    "Probiotics",
+    "Hydralyte",
+    "Electrolytes",
+    "Gastrolyte",
+    "Rehydration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping tablets",
+   "aliases": [
+    "Melatonin",
+    "Sleep aid",
+    "Restavit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ear plugs",
+   "aliases": [
+    "Ear drops",
+    "Eye mask"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wart treatment",
+   "aliases": [
+    "Corn pads",
+    "Blister pads",
+    "Foot cream",
+    "Foot powder",
+    "Athlete's foot cream",
+    "Scholl",
+    "Orthotics",
+    "Insoles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head lice treatment",
+   "aliases": [
+    "Nit comb",
+    "Lice shampoo",
+    "KP24",
+    "Nit treatment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair gel",
+   "aliases": [
+    "Hairspray",
+    "Wax",
+    "Mousse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Face wash",
+   "aliases": [
+    "Cleanser",
+    "Face mask",
+    "Face masks",
+    "Serum",
+    "Toner",
+    "Skin care",
+    "Acne cream",
+    "Clearasil",
+    "Pimple patches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair straightener",
+   "aliases": [
+    "Hair dryer",
+    "Curling iron",
+    "Electric shaver",
+    "Shaver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walking stick",
+   "aliases": [
+    "Crutches",
+    "Wheelchair",
+    "Walker",
+    "Walking frame",
+    "Mobility aids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pill box",
+   "aliases": [
+    "Pill organiser",
+    "Webster pack",
+    "Dose box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bath salts",
+   "aliases": [
+    "Epsom salts",
+    "Bath bombs",
+    "Bubble bath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoking patches",
+   "aliases": [
+    "Nicotine patches",
+    "Nicotine gum",
+    "Quit smoking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glucose tablets",
+   "aliases": [
+    "Jelly beans",
+    "Blood glucose meter",
+    "Glucose monitor",
+    "Test strips",
+    "Insulin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rubbing alcohol",
+   "aliases": [
+    "Isopropyl alcohol",
+    "Hydrogen peroxide",
+    "Saline",
+    "Salt water spray",
+    "Nasal rinse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calamine lotion",
+   "aliases": [
+    "Calamine",
+    "After-sun",
+    "Aloe vera",
+    "Aloe vera gel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teething gel",
+   "aliases": [
+    "Teething ring",
+    "Bonjela",
+    "Infant Panadol",
+    "Children's Panadol",
+    "Baby medicine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Syringe",
+   "aliases": [
+    "Medicine cup",
+    "Measuring spoon",
+    "Dropper",
+    "Oral syringe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fake tan",
+   "aliases": [
+    "Tanning lotion",
+    "Self tanner",
+    "Bronzer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "False eyelashes",
+   "aliases": [
+    "Fake eyelashes",
+    "Lash glue",
+    "Fake nails",
+    "Press-on nails"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hair removal cream",
+   "aliases": [
+    "Epilator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hearing aid batteries",
+   "aliases": [
+    "Batteries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnifying glass",
+   "tier": 3
+  },
+  {
+   "answer": "Photo printing",
+   "aliases": [
+    "Passport photos",
+    "Photos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compression socks",
+   "aliases": [
+    "Flight socks",
+    "Support stockings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surgical masks",
+   "aliases": [
+    "Surgical mask",
+    "N95",
+    "P2 mask"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot and cold gel pack",
+   "aliases": [
+    "Kinesiology tape",
+    "Strapping tape",
+    "Knee brace",
+    "Wrist brace",
+    "Ankle brace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leeches",
+   "tier": 6,
+   "lore": "Pharmacies once sold live medicinal leeches in jars. Some hospitals still use them today to help reattached fingers heal."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hospital",
+   "aliases": [
+    "Doctor",
+    "Nurse",
+    "Surgery",
+    "X-ray"
+   ],
+   "reason": "You get that from a doctor or hospital, not off the chemist's shelf."
+  },
+  {
+   "answer": "Pharmacist",
+   "aliases": [
+    "Chemist",
+    "Chemist Warehouse",
+    "Priceline",
+    "Terry White",
+    "Pharmacy"
+   ],
+   "reason": "That is the shop or the person. What did you buy?"
+  }
+ ],
+ "section": "Health"
+}

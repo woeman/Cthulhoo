@@ -1,0 +1,565 @@
+{
+ "id": "ethics-words-for-friend",
+ "text": "Name a word or slang term for a friend.",
+ "category": "language",
+ "flavor": "Down in the dark you need someone at your side. The drowned call each other many things.",
+ "rules": "Any English word, slang or nickname that means a friend or close companion, from any English-speaking place.",
+ "answers": [
+  {
+   "answer": "Mate",
+   "aliases": [
+    "Mates",
+    "Maite"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buddy",
+   "aliases": [
+    "Bud",
+    "Buddies",
+    "Budy",
+    "Buddie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pal",
+   "aliases": [
+    "Pals",
+    "Pall"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bestie",
+   "aliases": [
+    "Besties",
+    "Bestey",
+    "Besty"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Best friend",
+   "aliases": [
+    "BFF",
+    "Best friend forever",
+    "Best freind",
+    "Best mate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bro",
+   "aliases": [
+    "Brother",
+    "Bruh",
+    "Brah",
+    "Bra",
+    "Broski",
+    "Brotha"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Friend",
+   "aliases": [
+    "Friends",
+    "Freind",
+    "Frend",
+    "Fren",
+    "Frien"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chum",
+   "aliases": [
+    "Chums"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Homie",
+   "aliases": [
+    "Homey",
+    "Homeboy",
+    "Homegirl",
+    "Homes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sis",
+   "aliases": [
+    "Sister",
+    "Sista",
+    "Sistah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dude",
+   "aliases": [
+    "Dudes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cobber",
+   "aliases": [
+    "Cobbers",
+    "Cobba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Companion",
+   "aliases": [
+    "Companions",
+    "Companian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comrade",
+   "aliases": [
+    "Comrades",
+    "Comrad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ally",
+   "aliases": [
+    "Allies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Partner",
+   "aliases": [
+    "Pardner",
+    "Partner in crime",
+    "Pard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sidekick",
+   "aliases": [
+    "Sidekicks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Confidant",
+   "aliases": [
+    "Confidante",
+    "Confident"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fam",
+   "aliases": [
+    "Family"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crew",
+   "aliases": [
+    "Squad",
+    "My crew",
+    "My squad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gang",
+   "aliases": [
+    "My gang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Playmate",
+   "aliases": [
+    "Playmates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Classmate",
+   "aliases": [
+    "Classmates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schoolmate",
+   "aliases": [
+    "School friend"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roommate",
+   "aliases": [
+    "Flatmate",
+    "Housemate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teammate",
+   "aliases": [
+    "Teammates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Workmate",
+   "aliases": [
+    "Coworker",
+    "Colleague",
+    "Work friend"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penfriend",
+   "aliases": [
+    "Pen pal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soulmate",
+   "tier": 2
+  },
+  {
+   "answer": "Brother from another mother",
+   "aliases": [
+    "Sister from another mister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acquaintance",
+   "aliases": [
+    "Acquaintances",
+    "Aquaintance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amigo",
+   "aliases": [
+    "Amiga",
+    "Amigos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mucker",
+   "aliases": [
+    "Muckers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wingman",
+   "aliases": [
+    "Wingwoman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Right-hand man",
+   "tier": 2
+  },
+  {
+   "answer": "Ride or die",
+   "tier": 2
+  },
+  {
+   "answer": "Bosom buddy",
+   "aliases": [
+    "Bosom friend",
+    "Bosom buddies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old friend",
+   "aliases": [
+    "Old pal",
+    "Old mate",
+    "Old chum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Childhood friend",
+   "tier": 2
+  },
+  {
+   "answer": "Bezzie",
+   "aliases": [
+    "Bezzy",
+    "Bezza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dawg",
+   "tier": 3
+  },
+  {
+   "answer": "G",
+   "aliases": [
+    "Gee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuz",
+   "aliases": [
+    "Cuzzie",
+    "Cousin",
+    "Cuzzy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sport",
+   "aliases": [
+    "Old sport"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Digger",
+   "aliases": [
+    "Diggers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cock",
+   "aliases": [
+    "Me old cock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China",
+   "aliases": [
+    "China plate",
+    "Me old china"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Butty",
+   "aliases": [
+    "Butties"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marra",
+   "aliases": [
+    "Marrer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bru",
+   "aliases": [
+    "Boet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bredren",
+   "aliases": [
+    "Bredrin",
+    "Bruv",
+    "Blud",
+    "Bredda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hombre",
+   "tier": 3
+  },
+  {
+   "answer": "Compadre",
+   "aliases": [
+    "Compadres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paisano",
+   "aliases": [
+    "Paisan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mon ami",
+   "aliases": [
+    "Mon amie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crony",
+   "aliases": [
+    "Cronies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Confrere",
+   "tier": 3
+  },
+  {
+   "answer": "Kindred spirit",
+   "aliases": [
+    "Kindred spirits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brother-in-arms",
+   "aliases": [
+    "Brothers in arms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shipmate",
+   "aliases": [
+    "Shipmates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Messmate",
+   "tier": 3
+  },
+  {
+   "answer": "Bunkmate",
+   "aliases": [
+    "Cabinmate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tentmate",
+   "tier": 3
+  },
+  {
+   "answer": "Gym buddy",
+   "aliases": [
+    "Study buddy",
+    "Running buddy",
+    "Walking buddy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Associate",
+   "tier": 3
+  },
+  {
+   "answer": "Fellow traveller",
+   "tier": 3
+  },
+  {
+   "answer": "Hinny",
+   "aliases": [
+    "Hinnie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mush",
+   "tier": 3
+  },
+  {
+   "answer": "Chuck",
+   "tier": 3
+  },
+  {
+   "answer": "Boon companion",
+   "tier": 4
+  },
+  {
+   "answer": "Fidus Achates",
+   "aliases": [
+    "Achates"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chuckaboo",
+   "tier": 4
+  },
+  {
+   "answer": "Frenemy",
+   "aliases": [
+    "Frenemies"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gossip",
+   "tier": 5
+  },
+  {
+   "answer": "Wack",
+   "aliases": [
+    "Whack",
+    "La"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Marrow",
+   "tier": 5
+  },
+  {
+   "answer": "Cater-cousin",
+   "tier": 6,
+   "lore": "A Shakespearean word for a close friend, used by Launcelot Gobbo in The Merchant of Venice."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Enemy",
+   "aliases": [
+    "Foe",
+    "Rival",
+    "Stranger"
+   ],
+   "reason": "That is the opposite of a friend."
+  },
+  {
+   "answer": "Friendship",
+   "aliases": [
+    "Friendly",
+    "Kind"
+   ],
+   "reason": "That describes friendship, but it is not a word for a friend."
+  }
+ ],
+ "section": "Society"
+}

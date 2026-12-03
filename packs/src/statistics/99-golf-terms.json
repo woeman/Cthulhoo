@@ -1,0 +1,1492 @@
+{
+ "id": "statistics-golf-terms",
+ "text": "Name a golf term.",
+ "category": "sport",
+ "flavor": "Birdies, bogeys and a shot into the water hazard. The deep has kept every one that landed in a lake.",
+ "rules": "Any word or phrase from golf: scores, shots, gear, the ground it is played on, or golfers' slang.",
+ "answers": [
+  {
+   "answer": "Birdie",
+   "aliases": [
+    "Birdy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eagle",
+   "tier": 1
+  },
+  {
+   "answer": "Bogey",
+   "aliases": [
+    "Bogie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Par",
+   "aliases": [
+    "Pars",
+    "Level par"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hole in one",
+   "aliases": [
+    "Ace",
+    "Holed in one"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fore",
+   "tier": 1
+  },
+  {
+   "answer": "Putt",
+   "aliases": [
+    "Putting",
+    "Putter",
+    "Putted"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tee",
+   "aliases": [
+    "Tee off",
+    "Tee shot",
+    "Tees",
+    "Tee peg",
+    "Teeing off"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Double eagle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Condor",
+   "tier": 2
+  },
+  {
+   "answer": "Double bogey",
+   "tier": 2
+  },
+  {
+   "answer": "Triple bogey",
+   "tier": 2
+  },
+  {
+   "answer": "Green",
+   "aliases": [
+    "Putting green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairway",
+   "tier": 2
+  },
+  {
+   "answer": "Rough",
+   "tier": 2
+  },
+  {
+   "answer": "Bunker",
+   "aliases": [
+    "Sand trap",
+    "Trap",
+    "Pot bunker",
+    "Greenside bunker",
+    "Fairway bunker",
+    "Sand bunker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water hazard",
+   "aliases": [
+    "Hazard",
+    "Penalty area",
+    "Lateral hazard",
+    "Red stakes",
+    "Yellow stakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Out of bounds",
+   "aliases": [
+    "OB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fringe",
+   "aliases": [
+    "Apron",
+    "Frog hair",
+    "Collar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Driving range",
+   "aliases": [
+    "Range",
+    "Practice range"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clubhouse",
+   "aliases": [
+    "19th hole",
+    "Nineteenth hole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caddie",
+   "aliases": [
+    "Caddy",
+    "Looper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Handicap",
+   "aliases": [
+    "Handicapper",
+    "Handicap index"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mulligan",
+   "tier": 2
+  },
+  {
+   "answer": "Gimme",
+   "aliases": [
+    "Gimmie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Divot",
+   "aliases": [
+    "Divot tool",
+    "Pitch repairer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chip",
+   "aliases": [
+    "Chip shot",
+    "Chipping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pitch",
+   "aliases": [
+    "Pitch shot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drive",
+   "aliases": [
+    "Driver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron",
+   "tier": 2,
+   "aliases": [
+    "Irons"
+   ]
+  },
+  {
+   "answer": "Wedge",
+   "tier": 2
+  },
+  {
+   "answer": "Sand wedge",
+   "tier": 2
+  },
+  {
+   "answer": "Pitching wedge",
+   "tier": 2
+  },
+  {
+   "answer": "Lob wedge",
+   "tier": 2
+  },
+  {
+   "answer": "Wood",
+   "tier": 2,
+   "aliases": [
+    "Woods",
+    "Fairway wood"
+   ]
+  },
+  {
+   "answer": "Hybrid",
+   "tier": 2,
+   "aliases": [
+    "Rescue"
+   ]
+  },
+  {
+   "answer": "Slice",
+   "aliases": [
+    "Banana ball",
+    "Slicer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hook",
+   "aliases": [
+    "Duck hook",
+    "Snap hook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Draw",
+   "tier": 2
+  },
+  {
+   "answer": "Fade",
+   "tier": 2
+  },
+  {
+   "answer": "Shank",
+   "aliases": [
+    "Shanks",
+    "Shanked",
+    "Hosel rocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duff",
+   "tier": 2
+  },
+  {
+   "answer": "Fat",
+   "tier": 2
+  },
+  {
+   "answer": "Thin",
+   "tier": 2
+  },
+  {
+   "answer": "Topped",
+   "tier": 2
+  },
+  {
+   "answer": "Lie",
+   "tier": 2
+  },
+  {
+   "answer": "Address",
+   "tier": 2
+  },
+  {
+   "answer": "Backswing",
+   "tier": 2
+  },
+  {
+   "answer": "Downswing",
+   "tier": 2
+  },
+  {
+   "answer": "Follow-through",
+   "tier": 2
+  },
+  {
+   "answer": "Swing",
+   "tier": 2
+  },
+  {
+   "answer": "Grip",
+   "aliases": [
+    "Interlocking grip",
+    "Overlapping grip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stance",
+   "tier": 3
+  },
+  {
+   "answer": "Dogleg",
+   "aliases": [
+    "Dogleg left",
+    "Dogleg right"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Links",
+   "tier": 3
+  },
+  {
+   "answer": "Flag",
+   "aliases": [
+    "Flagstick",
+    "Pin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cup",
+   "aliases": [
+    "Hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Break",
+   "aliases": [
+    "Borrow",
+    "Read"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yips",
+   "tier": 3
+  },
+  {
+   "answer": "Sandbagger",
+   "tier": 3
+  },
+  {
+   "answer": "Stroke play",
+   "tier": 3
+  },
+  {
+   "answer": "Match play",
+   "tier": 3
+  },
+  {
+   "answer": "Stableford",
+   "tier": 3
+  },
+  {
+   "answer": "Scramble",
+   "tier": 3
+  },
+  {
+   "answer": "Ambrose",
+   "tier": 3
+  },
+  {
+   "answer": "Best ball",
+   "tier": 3
+  },
+  {
+   "answer": "Four-ball",
+   "tier": 3
+  },
+  {
+   "answer": "Foursomes",
+   "tier": 3
+  },
+  {
+   "answer": "Skins",
+   "tier": 3
+  },
+  {
+   "answer": "Cut",
+   "aliases": [
+    "Making the cut",
+    "Missed cut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leaderboard",
+   "tier": 3
+  },
+  {
+   "answer": "Green jacket",
+   "tier": 3
+  },
+  {
+   "answer": "Claret Jug",
+   "tier": 3
+  },
+  {
+   "answer": "Ryder Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Majors",
+   "aliases": [
+    "Major"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Masters",
+   "tier": 3
+  },
+  {
+   "answer": "Open Championship",
+   "aliases": [
+    "The Open",
+    "British Open"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Open",
+   "tier": 3
+  },
+  {
+   "answer": "PGA Championship",
+   "tier": 3
+  },
+  {
+   "answer": "Tour",
+   "tier": 3,
+   "aliases": [
+    "PGA Tour"
+   ]
+  },
+  {
+   "answer": "LIV",
+   "tier": 3
+  },
+  {
+   "answer": "Scorecard",
+   "tier": 3
+  },
+  {
+   "answer": "Up and down",
+   "tier": 3
+  },
+  {
+   "answer": "Sand save",
+   "aliases": [
+    "Sandy",
+    "Sandie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lip out",
+   "aliases": [
+    "Lipped out"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tap-in",
+   "tier": 3
+  },
+  {
+   "answer": "Three-putt",
+   "tier": 3
+  },
+  {
+   "answer": "Approach",
+   "aliases": [
+    "Approach shot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lay up",
+   "tier": 3
+  },
+  {
+   "answer": "Carry",
+   "tier": 3
+  },
+  {
+   "answer": "Backspin",
+   "aliases": [
+    "Spin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pin high",
+   "tier": 3
+  },
+  {
+   "answer": "Plugged ball",
+   "aliases": [
+    "Fried egg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ball marker",
+   "aliases": [
+    "Pitch mark",
+    "Ball mark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golf cart",
+   "aliases": [
+    "Buggy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tee time",
+   "tier": 3
+  },
+  {
+   "answer": "Tee box",
+   "aliases": [
+    "Teeing ground"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Front nine",
+   "tier": 3
+  },
+  {
+   "answer": "Back nine",
+   "tier": 3
+  },
+  {
+   "answer": "Turn",
+   "tier": 3
+  },
+  {
+   "answer": "Course",
+   "aliases": [
+    "Golf course"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Even",
+   "tier": 3
+  },
+  {
+   "answer": "Under par",
+   "tier": 3
+  },
+  {
+   "answer": "Over par",
+   "tier": 3
+  },
+  {
+   "answer": "Hacker",
+   "tier": 3
+  },
+  {
+   "answer": "Duffer",
+   "tier": 3
+  },
+  {
+   "answer": "Worm burner",
+   "tier": 3
+  },
+  {
+   "answer": "Snowman",
+   "aliases": [
+    "Snowman 8"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Breakfast ball",
+   "tier": 3
+  },
+  {
+   "answer": "Texas wedge",
+   "aliases": [
+    "Foot wedge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Big dog",
+   "tier": 4,
+   "aliases": [
+    "Big stick"
+   ]
+  },
+  {
+   "answer": "Sweet spot",
+   "tier": 4
+  },
+  {
+   "answer": "Golf ball",
+   "aliases": [
+    "Ball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golf club",
+   "aliases": [
+    "Club",
+    "Clubs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ostrich",
+   "tier": 6,
+   "lore": "Five under par on a single hole, so rare it may never have been scored. It would mean a hole in one on a par six."
+  },
+  {
+   "answer": "Quadruple bogey",
+   "tier": 3
+  },
+  {
+   "answer": "Par 3",
+   "tier": 3,
+   "aliases": [
+    "Par three"
+   ]
+  },
+  {
+   "answer": "Par 4",
+   "tier": 3,
+   "aliases": [
+    "Par four"
+   ]
+  },
+  {
+   "answer": "Par 5",
+   "tier": 3,
+   "aliases": [
+    "Par five"
+   ]
+  },
+  {
+   "answer": "Gross score",
+   "tier": 3,
+   "aliases": [
+    "Net score"
+   ]
+  },
+  {
+   "answer": "Course rating",
+   "tier": 3,
+   "aliases": [
+    "Slope rating"
+   ]
+  },
+  {
+   "answer": "Scratch",
+   "tier": 3,
+   "aliases": [
+    "Scratch golfer"
+   ]
+  },
+  {
+   "answer": "Honour",
+   "tier": 3
+  },
+  {
+   "answer": "Provisional",
+   "tier": 3,
+   "aliases": [
+    "Provisional ball"
+   ]
+  },
+  {
+   "answer": "Drop",
+   "tier": 3,
+   "aliases": [
+    "Free drop"
+   ]
+  },
+  {
+   "answer": "Relief",
+   "tier": 3,
+   "aliases": [
+    "Free relief"
+   ]
+  },
+  {
+   "answer": "Unplayable lie",
+   "tier": 3,
+   "aliases": [
+    "Unplayable"
+   ]
+  },
+  {
+   "answer": "Casual water",
+   "tier": 3,
+   "aliases": [
+    "Temporary water"
+   ]
+  },
+  {
+   "answer": "Ground under repair",
+   "tier": 3,
+   "aliases": [
+    "GUR"
+   ]
+  },
+  {
+   "answer": "Stroke and distance",
+   "tier": 3
+  },
+  {
+   "answer": "Penalty stroke",
+   "tier": 3
+  },
+  {
+   "answer": "Lost ball",
+   "tier": 3
+  },
+  {
+   "answer": "Air shot",
+   "tier": 3,
+   "aliases": [
+    "Whiff"
+   ]
+  },
+  {
+   "answer": "Chunk",
+   "tier": 3,
+   "aliases": [
+    "Chunked"
+   ]
+  },
+  {
+   "answer": "Skull",
+   "tier": 3,
+   "aliases": [
+    "Skulled",
+    "Bladed"
+   ]
+  },
+  {
+   "answer": "Pull",
+   "tier": 3
+  },
+  {
+   "answer": "Push",
+   "tier": 3
+  },
+  {
+   "answer": "Punch shot",
+   "tier": 3,
+   "aliases": [
+    "Stinger"
+   ]
+  },
+  {
+   "answer": "Flop shot",
+   "tier": 3
+  },
+  {
+   "answer": "Bump and run",
+   "tier": 3,
+   "aliases": [
+    "Chip and run"
+   ]
+  },
+  {
+   "answer": "Lag putt",
+   "tier": 3
+  },
+  {
+   "answer": "Knee-knocker",
+   "tier": 3
+  },
+  {
+   "answer": "Belly putter",
+   "tier": 3,
+   "aliases": [
+    "Broomstick putter",
+    "Long putter"
+   ]
+  },
+  {
+   "answer": "Claw grip",
+   "tier": 3
+  },
+  {
+   "answer": "Cavity back",
+   "tier": 3
+  },
+  {
+   "answer": "Blade putter",
+   "tier": 3
+  },
+  {
+   "answer": "Long iron",
+   "tier": 3
+  },
+  {
+   "answer": "Short iron",
+   "tier": 3
+  },
+  {
+   "answer": "Three wood",
+   "tier": 3
+  },
+  {
+   "answer": "Five iron",
+   "tier": 3
+  },
+  {
+   "answer": "Seven iron",
+   "tier": 3
+  },
+  {
+   "answer": "Nine iron",
+   "tier": 3
+  },
+  {
+   "answer": "Gap wedge",
+   "tier": 3
+  },
+  {
+   "answer": "Utility club",
+   "tier": 3
+  },
+  {
+   "answer": "Spoon",
+   "tier": 3
+  },
+  {
+   "answer": "Mashie",
+   "tier": 3
+  },
+  {
+   "answer": "Niblick",
+   "tier": 3
+  },
+  {
+   "answer": "Brassie",
+   "tier": 3
+  },
+  {
+   "answer": "Cleek",
+   "tier": 3
+  },
+  {
+   "answer": "Mashie niblick",
+   "tier": 3
+  },
+  {
+   "answer": "Jigger",
+   "tier": 3
+  },
+  {
+   "answer": "Shaft",
+   "tier": 3
+  },
+  {
+   "answer": "Clubhead",
+   "tier": 3
+  },
+  {
+   "answer": "Loft",
+   "tier": 3
+  },
+  {
+   "answer": "Bounce",
+   "tier": 3
+  },
+  {
+   "answer": "Hosel",
+   "tier": 3
+  },
+  {
+   "answer": "Golf bag",
+   "tier": 3
+  },
+  {
+   "answer": "Golf glove",
+   "tier": 3
+  },
+  {
+   "answer": "Golf shoes",
+   "tier": 3,
+   "aliases": [
+    "Golf spikes",
+    "Spikes"
+   ]
+  },
+  {
+   "answer": "Pull buggy",
+   "tier": 3,
+   "aliases": [
+    "Trolley",
+    "Push cart"
+   ]
+  },
+  {
+   "answer": "Ball retriever",
+   "tier": 3
+  },
+  {
+   "answer": "Yardage book",
+   "tier": 3,
+   "aliases": [
+    "Yardage marker"
+   ]
+  },
+  {
+   "answer": "Rangefinder",
+   "tier": 3
+  },
+  {
+   "answer": "Pin position",
+   "tier": 3,
+   "aliases": [
+    "Pin sheet"
+   ]
+  },
+  {
+   "answer": "Back tees",
+   "tier": 3,
+   "aliases": [
+    "Championship tees",
+    "Blue tees"
+   ]
+  },
+  {
+   "answer": "Red tees",
+   "tier": 3,
+   "aliases": [
+    "Ladies' tees",
+    "Forward tees"
+   ]
+  },
+  {
+   "answer": "Starter",
+   "tier": 3
+  },
+  {
+   "answer": "Marshal",
+   "tier": 3
+  },
+  {
+   "answer": "Greenkeeper",
+   "tier": 3,
+   "aliases": [
+    "Greenskeeper"
+   ]
+  },
+  {
+   "answer": "Pro shop",
+   "tier": 3
+  },
+  {
+   "answer": "Club pro",
+   "tier": 3,
+   "aliases": [
+    "Golf pro"
+   ]
+  },
+  {
+   "answer": "Pitch and putt",
+   "tier": 3
+  },
+  {
+   "answer": "Executive course",
+   "tier": 3
+  },
+  {
+   "answer": "Parkland",
+   "tier": 3
+  },
+  {
+   "answer": "Heathland",
+   "tier": 3
+  },
+  {
+   "answer": "Island green",
+   "tier": 3
+  },
+  {
+   "answer": "Postage stamp",
+   "tier": 3
+  },
+  {
+   "answer": "Amen Corner",
+   "tier": 3
+  },
+  {
+   "answer": "Road Hole",
+   "tier": 3
+  },
+  {
+   "answer": "Swilcan Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Redan",
+   "tier": 3
+  },
+  {
+   "answer": "Punchbowl",
+   "tier": 3
+  },
+  {
+   "answer": "Signature hole",
+   "tier": 3
+  },
+  {
+   "answer": "First cut",
+   "tier": 3,
+   "aliases": [
+    "Second cut"
+   ]
+  },
+  {
+   "answer": "Semi-rough",
+   "tier": 3
+  },
+  {
+   "answer": "Fescue",
+   "tier": 3
+  },
+  {
+   "answer": "Waste area",
+   "tier": 3
+  },
+  {
+   "answer": "Cart path",
+   "tier": 3,
+   "aliases": [
+    "Cart path only"
+   ]
+  },
+  {
+   "answer": "Stimpmeter",
+   "tier": 3,
+   "aliases": [
+    "Stimp"
+   ]
+  },
+  {
+   "answer": "Green speed",
+   "tier": 3
+  },
+  {
+   "answer": "Grain",
+   "tier": 3
+  },
+  {
+   "answer": "Plumb bob",
+   "tier": 3,
+   "aliases": [
+    "Plumb-bobbing"
+   ]
+  },
+  {
+   "answer": "AimPoint",
+   "tier": 3
+  },
+  {
+   "answer": "Through the green",
+   "tier": 3
+  },
+  {
+   "answer": "Rub of the green",
+   "tier": 3
+  },
+  {
+   "answer": "Away",
+   "tier": 3
+  },
+  {
+   "answer": "Ready golf",
+   "tier": 3
+  },
+  {
+   "answer": "Waggle",
+   "tier": 3
+  },
+  {
+   "answer": "Pre-shot routine",
+   "tier": 3
+  },
+  {
+   "answer": "Takeaway",
+   "tier": 3
+  },
+  {
+   "answer": "Impact",
+   "tier": 3
+  },
+  {
+   "answer": "Release",
+   "tier": 3
+  },
+  {
+   "answer": "Swing plane",
+   "tier": 3
+  },
+  {
+   "answer": "Over the top",
+   "tier": 3
+  },
+  {
+   "answer": "Chicken wing",
+   "tier": 3
+  },
+  {
+   "answer": "Reverse pivot",
+   "tier": 3
+  },
+  {
+   "answer": "Swing speed",
+   "tier": 3,
+   "aliases": [
+    "Clubhead speed"
+   ]
+  },
+  {
+   "answer": "Roll",
+   "tier": 3,
+   "aliases": [
+    "Run-out"
+   ]
+  },
+  {
+   "answer": "Ball flight",
+   "tier": 3
+  },
+  {
+   "answer": "Launch angle",
+   "tier": 3
+  },
+  {
+   "answer": "Spin rate",
+   "tier": 3
+  },
+  {
+   "answer": "Dimples",
+   "tier": 3
+  },
+  {
+   "answer": "Compression",
+   "tier": 3
+  },
+  {
+   "answer": "Medal",
+   "tier": 3,
+   "aliases": [
+    "Medal play"
+   ]
+  },
+  {
+   "answer": "Par competition",
+   "tier": 3,
+   "aliases": [
+    "Bogey competition"
+   ]
+  },
+  {
+   "answer": "Greensomes",
+   "tier": 3
+  },
+  {
+   "answer": "Chapman",
+   "tier": 3,
+   "aliases": [
+    "Pinehurst"
+   ]
+  },
+  {
+   "answer": "Texas scramble",
+   "tier": 3
+  },
+  {
+   "answer": "Shamble",
+   "tier": 3
+  },
+  {
+   "answer": "Nassau",
+   "tier": 3
+  },
+  {
+   "answer": "Wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Bingo bango bongo",
+   "tier": 3
+  },
+  {
+   "answer": "Closest to the pin",
+   "tier": 3,
+   "aliases": [
+    "Nearest the pin",
+    "NTP"
+   ]
+  },
+  {
+   "answer": "Longest drive",
+   "tier": 3
+  },
+  {
+   "answer": "Playoff",
+   "tier": 3,
+   "aliases": [
+    "Sudden death"
+   ]
+  },
+  {
+   "answer": "Dormie",
+   "tier": 3
+  },
+  {
+   "answer": "All square",
+   "tier": 3
+  },
+  {
+   "answer": "Halved",
+   "tier": 3,
+   "aliases": [
+    "Half"
+   ]
+  },
+  {
+   "answer": "Concede",
+   "tier": 3,
+   "aliases": [
+    "Concession"
+   ]
+  },
+  {
+   "answer": "Shotgun start",
+   "tier": 3
+  },
+  {
+   "answer": "Pro-am",
+   "tier": 3
+  },
+  {
+   "answer": "Amateur",
+   "tier": 3
+  },
+  {
+   "answer": "Q School",
+   "tier": 3,
+   "aliases": [
+    "Qualifying school"
+   ]
+  },
+  {
+   "answer": "Monday qualifier",
+   "tier": 3
+  },
+  {
+   "answer": "Low amateur",
+   "tier": 3,
+   "aliases": [
+    "Silver medal"
+   ]
+  },
+  {
+   "answer": "Grand Slam",
+   "tier": 3,
+   "aliases": [
+    "Career Grand Slam"
+   ]
+  },
+  {
+   "answer": "Tiger Slam",
+   "tier": 3
+  },
+  {
+   "answer": "Wanamaker Trophy",
+   "tier": 3
+  },
+  {
+   "answer": "Presidents Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Solheim Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Walker Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Curtis Cup",
+   "tier": 3
+  },
+  {
+   "answer": "FedEx Cup",
+   "tier": 3
+  },
+  {
+   "answer": "Race to Dubai",
+   "tier": 3,
+   "aliases": [
+    "Order of Merit"
+   ]
+  },
+  {
+   "answer": "DP World Tour",
+   "tier": 3,
+   "aliases": [
+    "European Tour"
+   ]
+  },
+  {
+   "answer": "LPGA",
+   "tier": 3
+  },
+  {
+   "answer": "Champions Tour",
+   "tier": 3,
+   "aliases": [
+    "Seniors tour"
+   ]
+  },
+  {
+   "answer": "Tour card",
+   "tier": 3
+  },
+  {
+   "answer": "Greenie",
+   "tier": 3
+  },
+  {
+   "answer": "Barkie",
+   "tier": 3
+  },
+  {
+   "answer": "Arnie",
+   "tier": 3
+  },
+  {
+   "answer": "Chippie",
+   "tier": 3
+  },
+  {
+   "answer": "Hogan",
+   "tier": 3
+  },
+  {
+   "answer": "Bandit",
+   "tier": 3
+  },
+  {
+   "answer": "Chili dip",
+   "tier": 3
+  },
+  {
+   "answer": "Cabbage",
+   "tier": 3
+  },
+  {
+   "answer": "Dance floor",
+   "tier": 3
+  },
+  {
+   "answer": "Short side",
+   "tier": 3,
+   "aliases": [
+    "Short-sided"
+   ]
+  },
+  {
+   "answer": "Grip it and rip it",
+   "tier": 3
+  },
+  {
+   "answer": "Lumber",
+   "tier": 3
+  },
+  {
+   "answer": "Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Leather",
+   "tier": 3,
+   "aliases": [
+    "Inside the leather"
+   ]
+  },
+  {
+   "answer": "Kick-in",
+   "tier": 3
+  },
+  {
+   "answer": "Stiff",
+   "tier": 3,
+   "aliases": [
+    "Stuffed it"
+   ]
+  },
+  {
+   "answer": "Jail",
+   "tier": 3
+  },
+  {
+   "answer": "Flag hunter",
+   "tier": 3,
+   "aliases": [
+    "Pin seeker"
+   ]
+  },
+  {
+   "answer": "Big Bertha",
+   "tier": 3
+  },
+  {
+   "answer": "Sticks",
+   "tier": 3
+  },
+  {
+   "answer": "Hole out",
+   "tier": 3,
+   "aliases": [
+    "Holed out"
+   ]
+  },
+  {
+   "answer": "In the hole",
+   "tier": 3
+  },
+  {
+   "answer": "Bite",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Golf",
+   "aliases": [
+    "Golfer",
+    "Sport",
+    "Score"
+   ],
+   "reason": "Which term? The deep wants a word from golf."
+  }
+ ],
+ "section": "Stats in life"
+}

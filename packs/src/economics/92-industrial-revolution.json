@@ -1,0 +1,2059 @@
+{
+ "id": "economics-industrial-revolution",
+ "text": "Name something or someone from the Industrial Revolution.",
+ "category": "history",
+ "flavor": "Smoke, steam and the clank of iron. The deep has its own engines, and they never needed coal.",
+ "rules": "Any real invention, machine, person, place, idea or event linked to the Industrial Revolution, roughly 1750 to 1900.",
+ "answers": [
+  {
+   "answer": "Steam engine",
+   "aliases": [
+    "Steam engines",
+    "Steam power",
+    "Steam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Factory",
+   "aliases": [
+    "Factories",
+    "Factory system",
+    "Mill",
+    "Mills"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coal",
+   "aliases": [
+    "Coal mining",
+    "Coal mine",
+    "Coal mines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Railway",
+   "aliases": [
+    "Railways",
+    "Railroad",
+    "Railroads",
+    "Trains",
+    "Steam train",
+    "Steam trains",
+    "Train"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "James Watt",
+   "aliases": [
+    "Watt",
+    "James Wat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spinning jenny",
+   "aliases": [
+    "Spinning jennie",
+    "Jenny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cotton",
+   "aliases": [
+    "Cotton mill",
+    "Cotton mills",
+    "Textiles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Child labour",
+   "aliases": [
+    "Child labor",
+    "Child workers",
+    "Children working"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Cast iron",
+    "Wrought iron",
+    "Ironworks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Locomotive",
+   "aliases": [
+    "Locomotives",
+    "Steam locomotive"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "George Stephenson",
+   "aliases": [
+    "Stephenson",
+    "Stevenson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Stephenson's Rocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Stephenson",
+   "tier": 2
+  },
+  {
+   "answer": "Richard Trevithick",
+   "aliases": [
+    "Trevithick",
+    "Puffing Devil",
+    "Penydarren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isambard Kingdom Brunel",
+   "aliases": [
+    "Brunel",
+    "IK Brunel",
+    "Isambard Brunel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Western Railway",
+   "aliases": [
+    "GWR",
+    "Great Western"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SS Great Britain",
+   "aliases": [
+    "Great Britain ship"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SS Great Eastern",
+   "aliases": [
+    "Great Eastern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clifton Suspension Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Newcomen",
+   "aliases": [
+    "Newcomen",
+    "Newcomen engine",
+    "Atmospheric engine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Arkwright",
+   "aliases": [
+    "Arkwright",
+    "Water frame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "James Hargreaves",
+   "aliases": [
+    "Hargreaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samuel Crompton",
+   "aliases": [
+    "Crompton",
+    "Spinning mule",
+    "Mule"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edmund Cartwright",
+   "aliases": [
+    "Cartwright",
+    "Power loom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Kay",
+   "aliases": [
+    "Flying shuttle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eli Whitney",
+   "aliases": [
+    "Whitney",
+    "Cotton gin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacquard loom",
+   "aliases": [
+    "Joseph Marie Jacquard",
+    "Jacquard",
+    "Punched cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loom",
+   "aliases": [
+    "Looms",
+    "Weaving"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spinning wheel",
+   "aliases": [
+    "Spinning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abraham Darby",
+   "aliases": [
+    "Darby",
+    "Coalbrookdale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Henry Bessemer",
+   "aliases": [
+    "Bessemer",
+    "Bessemer process",
+    "Bessemer converter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steel",
+   "aliases": [
+    "Steelworks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blast furnace",
+   "aliases": [
+    "Furnace",
+    "Furnaces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coke",
+   "aliases": [
+    "Coking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canal",
+   "aliases": [
+    "Canals",
+    "Bridgewater Canal",
+    "Canal boats",
+    "Narrowboat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duke of Bridgewater",
+   "aliases": [
+    "James Brindley",
+    "Brindley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Telford",
+   "aliases": [
+    "Telford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John McAdam",
+   "aliases": [
+    "McAdam",
+    "Macadam",
+    "Tarmac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stockton and Darlington Railway",
+   "aliases": [
+    "Stockton and Darlington"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liverpool and Manchester Railway",
+   "tier": 2
+  },
+  {
+   "answer": "Rainhill Trials",
+   "aliases": [
+    "Rainhill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telegraph",
+   "aliases": [
+    "Electric telegraph",
+    "Morse code",
+    "Samuel Morse",
+    "Morse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telephone",
+   "aliases": [
+    "Alexander Graham Bell",
+    "Graham Bell",
+    "Bell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Thomas Edison",
+    "Edison",
+    "Electric light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electricity",
+   "aliases": [
+    "Michael Faraday",
+    "Faraday",
+    "Dynamo",
+    "Electric motor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nikola Tesla",
+   "aliases": [
+    "Tesla",
+    "Alternating current",
+    "AC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steamship",
+   "aliases": [
+    "Steamships",
+    "Steamboat",
+    "Paddle steamer",
+    "Robert Fulton",
+    "Fulton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sewing machine",
+   "aliases": [
+    "Isaac Singer",
+    "Singer",
+    "Elias Howe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gas lighting",
+   "aliases": [
+    "Gas lamps",
+    "Gaslight",
+    "Street lamps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Machine",
+   "aliases": [
+    "Machines",
+    "Machinery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Engine",
+   "aliases": [
+    "Engines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smokestack",
+   "aliases": [
+    "Chimneys",
+    "Chimney stacks",
+    "Smoke",
+    "Smog",
+    "Pollution",
+    "Soot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimney sweep",
+   "aliases": [
+    "Chimney sweeps",
+    "Climbing boys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Workhouse",
+   "aliases": [
+    "Workhouses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slums",
+   "aliases": [
+    "Slum",
+    "Back-to-back houses",
+    "Back to backs",
+    "Terraced houses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Urbanisation",
+   "aliases": [
+    "Urbanization",
+    "Cities",
+    "Towns",
+    "Moving to the city"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cholera",
+   "aliases": [
+    "Typhoid",
+    "Disease"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Factory Acts",
+   "aliases": [
+    "Factory Act",
+    "Mines Act",
+    "Ten Hours Act"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luddites",
+   "aliases": [
+    "Luddite",
+    "Ned Ludd",
+    "Machine breaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trade unions",
+   "aliases": [
+    "Unions",
+    "Trade union",
+    "Tolpuddle Martyrs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chartists",
+   "aliases": [
+    "Chartism",
+    "People's Charter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peterloo",
+   "aliases": [
+    "Peterloo Massacre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karl Marx",
+   "aliases": [
+    "Marx",
+    "Friedrich Engels",
+    "Engels",
+    "Communist Manifesto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adam Smith",
+   "aliases": [
+    "Wealth of Nations",
+    "Capitalism",
+    "Free market"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Owen",
+   "aliases": [
+    "Owen",
+    "New Lanark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Titus Salt",
+   "aliases": [
+    "Saltaire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cadbury",
+   "aliases": [
+    "Bournville",
+    "Lever Brothers",
+    "Port Sunlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manchester",
+   "aliases": [
+    "Cottonopolis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birmingham",
+   "aliases": [
+    "Black Country"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheffield",
+   "aliases": [
+    "Leeds",
+    "Bradford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liverpool",
+   "aliases": [
+    "Glasgow",
+    "Newcastle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lancashire",
+   "aliases": [
+    "Yorkshire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Exhibition",
+   "aliases": [
+    "Crystal Palace",
+    "Exhibition of 1851"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen Victoria",
+   "aliases": [
+    "Victoria",
+    "Victorian era",
+    "Prince Albert",
+    "Albert"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Dickens",
+   "aliases": [
+    "Dickens",
+    "Oliver Twist",
+    "Hard Times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Factory owner",
+   "aliases": [
+    "Mill owner",
+    "Capitalist",
+    "Industrialist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Workers",
+   "aliases": [
+    "Factory workers",
+    "Mill workers",
+    "Working class"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shifts",
+   "aliases": [
+    "Long hours",
+    "Factory bell",
+    "Clocking in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mass production",
+   "aliases": [
+    "Assembly line",
+    "Production line",
+    "Henry Ford",
+    "Ford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interchangeable parts",
+   "tier": 2
+  },
+  {
+   "answer": "Oil",
+   "aliases": [
+    "Petroleum",
+    "Kerosene",
+    "Paraffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gas",
+   "aliases": [
+    "Coal gas",
+    "Town gas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bicycle",
+   "aliases": [
+    "Penny-farthing",
+    "Velocipede",
+    "Safety bicycle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Motor car",
+    "Automobile",
+    "Karl Benz",
+    "Benz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "aliases": [
+    "Photography",
+    "Daguerreotype",
+    "Louis Daguerre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Typewriter",
+   "tier": 2
+  },
+  {
+   "answer": "Refrigeration",
+   "aliases": [
+    "Refrigerator",
+    "Fridge",
+    "Ice box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canned food",
+   "aliases": [
+    "Tinned food",
+    "Tin can",
+    "Canning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matches",
+   "aliases": [
+    "Match girls",
+    "Matchgirls' strike",
+    "Bryant and May"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postage stamp",
+   "aliases": [
+    "Penny Black",
+    "Penny Post",
+    "Rowland Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrew Carnegie",
+   "aliases": [
+    "Carnegie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John D. Rockefeller",
+   "aliases": [
+    "Rockefeller",
+    "Standard Oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cornelius Vanderbilt",
+   "aliases": [
+    "Vanderbilt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "J.P. Morgan",
+   "tier": 2
+  },
+  {
+   "answer": "Lowell mills",
+   "aliases": [
+    "Lowell",
+    "Lowell mill girls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transcontinental railroad",
+   "aliases": [
+    "Golden spike",
+    "Union Pacific",
+    "Central Pacific"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suez Canal",
+   "tier": 2
+  },
+  {
+   "answer": "Steam hammer",
+   "aliases": [
+    "James Nasmyth",
+    "Nasmyth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lathe",
+   "aliases": [
+    "Machine tools",
+    "Henry Maudslay",
+    "Maudslay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boulton and Watt",
+   "aliases": [
+    "Matthew Boulton",
+    "Boulton",
+    "Soho Manufactory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Josiah Wedgwood",
+   "aliases": [
+    "Wedgwood",
+    "Pottery",
+    "Potteries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lunar Society",
+   "tier": 2
+  },
+  {
+   "answer": "Patent",
+   "aliases": [
+    "Patents",
+    "Patent Office"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Separate condenser",
+   "aliases": [
+    "Condenser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watt governor",
+   "aliases": [
+    "Centrifugal governor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horsepower",
+   "tier": 3
+  },
+  {
+   "answer": "Beam engine",
+   "aliases": [
+    "Beam engines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stationary engine",
+   "tier": 3
+  },
+  {
+   "answer": "Rotative engine",
+   "aliases": [
+    "Sun and planet gear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "High-pressure steam",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Savery",
+   "aliases": [
+    "Savery",
+    "Miner's Friend"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puddling",
+   "aliases": [
+    "Henry Cort",
+    "Cort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crucible steel",
+   "aliases": [
+    "Benjamin Huntsman",
+    "Huntsman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot blast",
+   "aliases": [
+    "James Beaumont Neilson",
+    "Neilson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Open-hearth furnace",
+   "aliases": [
+    "Siemens-Martin process",
+    "Siemens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sidney Gilchrist Thomas",
+   "aliases": [
+    "Gilchrist Thomas",
+    "Basic process"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Davy lamp",
+   "aliases": [
+    "Safety lamp",
+    "Humphry Davy",
+    "Davy",
+    "Geordie lamp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pit ponies",
+   "aliases": [
+    "Pit pony"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pit head",
+   "aliases": [
+    "Winding gear",
+    "Headframe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire damp",
+   "aliases": [
+    "Methane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trapper boys",
+   "aliases": [
+    "Trappers",
+    "Hurriers",
+    "Putters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tram",
+   "aliases": [
+    "Trams",
+    "Horse tram",
+    "Tramway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viaduct",
+   "aliases": [
+    "Viaducts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tunnel",
+   "aliases": [
+    "Box Tunnel",
+    "Thames Tunnel",
+    "Marc Brunel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Navvies",
+   "aliases": [
+    "Navvy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Signal box",
+   "aliases": [
+    "Signals",
+    "Semaphore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Railway time",
+   "aliases": [
+    "Standard time",
+    "Greenwich Mean Time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bradshaw's",
+   "aliases": [
+    "Bradshaw",
+    "Railway timetable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cook",
+   "aliases": [
+    "Cook's tours",
+    "Package holiday"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seaside holidays",
+   "aliases": [
+    "Blackpool",
+    "Day trippers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pullman",
+   "aliases": [
+    "Pullman car",
+    "George Pullman",
+    "Sleeping car"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Locomotion No. 1",
+   "aliases": [
+    "Locomotion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puffing Billy",
+   "aliases": [
+    "William Hedley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salamanca",
+   "aliases": [
+    "Middleton Railway",
+    "Matthew Murray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying Scotsman",
+   "tier": 3
+  },
+  {
+   "answer": "Mallard",
+   "tier": 3
+  },
+  {
+   "answer": "Stourbridge Lion",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Thumb",
+   "aliases": [
+    "Peter Cooper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baltimore and Ohio Railroad",
+   "aliases": [
+    "B&O"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charlotte Dundas",
+   "aliases": [
+    "William Symington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clermont",
+   "aliases": [
+    "North River Steamboat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Savannah",
+   "tier": 3
+  },
+  {
+   "answer": "Cutty Sark",
+   "aliases": [
+    "Clipper",
+    "Clippers",
+    "Tea clippers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Screw propeller",
+   "aliases": [
+    "Propeller",
+    "Francis Pettit Smith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ironclad",
+   "aliases": [
+    "Ironclads",
+    "HMS Warrior",
+    "USS Monitor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transatlantic cable",
+   "aliases": [
+    "Atlantic telegraph cable",
+    "Cyrus Field"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Fothergill Cooke",
+   "aliases": [
+    "Charles Wheatstone",
+    "Cooke and Wheatstone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Analytical Engine",
+   "aliases": [
+    "Difference Engine",
+    "Charles Babbage",
+    "Babbage",
+    "Ada Lovelace",
+    "Lovelace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mechanical calculator",
+   "aliases": [
+    "Arithmometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water wheel",
+   "aliases": [
+    "Water mill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cromford Mill",
+   "aliases": [
+    "Cromford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Masson Mill",
+   "tier": 3
+  },
+  {
+   "answer": "Quarry Bank Mill",
+   "aliases": [
+    "Styal",
+    "Samuel Greg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ancoats",
+   "tier": 3
+  },
+  {
+   "answer": "Murrays' Mills",
+   "tier": 3
+  },
+  {
+   "answer": "Ditherington Flax Mill",
+   "tier": 3
+  },
+  {
+   "answer": "Derwent Valley Mills",
+   "aliases": [
+    "Strutt",
+    "Jedediah Strutt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lombe's Mill",
+   "aliases": [
+    "Silk mill",
+    "Thomas Lombe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slater Mill",
+   "aliases": [
+    "Samuel Slater",
+    "Slater the Traitor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francis Cabot Lowell",
+   "tier": 3
+  },
+  {
+   "answer": "Waltham-Lowell system",
+   "aliases": [
+    "Boarding houses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carding machine",
+   "aliases": [
+    "Carding"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roller spinning",
+   "aliases": [
+    "Lewis Paul",
+    "John Wyatt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Self-acting mule",
+   "aliases": [
+    "Richard Roberts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ring spinning",
+   "aliases": [
+    "Throstle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dye",
+   "aliases": [
+    "Dyes",
+    "Mauve",
+    "William Perkin",
+    "Perkin",
+    "Aniline dye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bleach",
+   "aliases": [
+    "Bleaching powder",
+    "Charles Tennant",
+    "Chlorine bleach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soda ash",
+   "aliases": [
+    "Leblanc process",
+    "Solvay process"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sulphuric acid",
+   "aliases": [
+    "Sulfuric acid",
+    "Lead chamber process"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Portland cement",
+   "aliases": [
+    "Cement",
+    "Concrete",
+    "Joseph Aspdin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vulcanised rubber",
+   "aliases": [
+    "Vulcanized rubber",
+    "Charles Goodyear",
+    "Goodyear",
+    "Rubber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pneumatic tyre",
+   "aliases": [
+    "John Boyd Dunlop",
+    "Dunlop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dynamite",
+   "aliases": [
+    "Alfred Nobel",
+    "Nobel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gatling gun",
+   "aliases": [
+    "Maxim gun",
+    "Machine gun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Revolver",
+   "aliases": [
+    "Samuel Colt",
+    "Colt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mechanical reaper",
+   "aliases": [
+    "Cyrus McCormick",
+    "McCormick",
+    "Reaper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seed drill",
+   "aliases": [
+    "Jethro Tull"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Threshing machine",
+   "aliases": [
+    "Swing Riots",
+    "Captain Swing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agricultural Revolution",
+   "aliases": [
+    "Crop rotation",
+    "Turnip Townshend",
+    "Enclosure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corn Laws",
+   "aliases": [
+    "Anti-Corn Law League"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poor Law Amendment Act",
+   "aliases": [
+    "New Poor Law"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Public Health Act",
+   "aliases": [
+    "Edwin Chadwick",
+    "Chadwick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Snow",
+   "aliases": [
+    "Broad Street pump"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Stink",
+   "aliases": [
+    "Joseph Bazalgette",
+    "Bazalgette",
+    "Sewers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "London Underground",
+   "aliases": [
+    "Metropolitan Railway",
+    "The Tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elevator",
+   "aliases": [
+    "Lift",
+    "Elisha Otis",
+    "Otis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skyscraper",
+   "aliases": [
+    "Home Insurance Building"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eiffel Tower",
+   "aliases": [
+    "Gustave Eiffel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brooklyn Bridge",
+   "aliases": [
+    "John Roebling",
+    "Roebling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forth Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Tay Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Menai Suspension Bridge",
+   "aliases": [
+    "Menai Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pontcysyllte Aqueduct",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Albert Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Britannia Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Hackney carriage",
+   "aliases": [
+    "Hansom cab",
+    "Omnibus",
+    "Horse bus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Penny dreadful",
+   "aliases": [
+    "Penny dreadfuls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newspapers",
+   "aliases": [
+    "Steam press",
+    "Rotary press",
+    "The Times"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elizabeth Gaskell",
+   "aliases": [
+    "Gaskell",
+    "North and South",
+    "Mary Barton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Blake",
+   "aliases": [
+    "Dark Satanic Mills",
+    "Jerusalem"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "J.M.W. Turner",
+   "aliases": [
+    "Turner",
+    "Rain, Steam and Speed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "L.S. Lowry",
+   "aliases": [
+    "Lowry",
+    "Matchstick men"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Wright of Derby",
+   "aliases": [
+    "Wright of Derby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord Shaftesbury",
+   "aliases": [
+    "Shaftesbury",
+    "Earl of Shaftesbury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Sadler",
+   "aliases": [
+    "Sadler Report"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richard Oastler",
+   "aliases": [
+    "Oastler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Annie Besant",
+   "aliases": [
+    "Besant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keir Hardie",
+   "aliases": [
+    "Labour Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Smiles",
+   "aliases": [
+    "Self-Help"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Malthus",
+   "aliases": [
+    "Malthus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Ricardo",
+   "aliases": [
+    "Ricardo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeremy Bentham",
+   "aliases": [
+    "Bentham",
+    "Utilitarianism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Stuart Mill",
+   "aliases": [
+    "J.S. Mill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Co-operative movement",
+   "aliases": [
+    "Rochdale Pioneers",
+    "The Co-op"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Friendly societies",
+   "tier": 3
+  },
+  {
+   "answer": "Combination Acts",
+   "tier": 3
+  },
+  {
+   "answer": "Grand National Consolidated Trades Union",
+   "tier": 3
+  },
+  {
+   "answer": "Pinkerton",
+   "aliases": [
+    "Pinkerton Agency"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Homestead Strike",
+   "aliases": [
+    "Pullman Strike",
+    "Haymarket affair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gilded Age",
+   "aliases": [
+    "Robber barons",
+    "Robber baron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruhr",
+   "tier": 3
+  },
+  {
+   "answer": "Krupp",
+   "tier": 3,
+   "aliases": [
+    "Alfred Krupp"
+   ]
+  },
+  {
+   "answer": "Essen",
+   "tier": 3
+  },
+  {
+   "answer": "Liège",
+   "tier": 3
+  },
+  {
+   "answer": "Ghent",
+   "tier": 3
+  },
+  {
+   "answer": "John Cockerill",
+   "tier": 3,
+   "aliases": [
+    "Cockerill"
+   ]
+  },
+  {
+   "answer": "Meiji industrialisation",
+   "aliases": [
+    "Tomioka Silk Mill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zollverein",
+   "tier": 3
+  },
+  {
+   "answer": "Second Industrial Revolution",
+   "aliases": [
+    "Technological Revolution"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electric tram",
+   "aliases": [
+    "Electric railway",
+    "Werner von Siemens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phonograph",
+   "aliases": [
+    "Gramophone",
+    "Emile Berliner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Internal combustion engine",
+   "aliases": [
+    "Nikolaus Otto",
+    "Otto engine",
+    "Rudolf Diesel",
+    "Diesel engine",
+    "Gottlieb Daimler",
+    "Daimler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Gasoline"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oil well",
+   "aliases": [
+    "Drake Well",
+    "Edwin Drake",
+    "Titusville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kerosene lamp",
+   "aliases": [
+    "Oil lamp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Standardised screw threads",
+   "aliases": [
+    "Joseph Whitworth",
+    "Whitworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steam tractor",
+   "aliases": [
+    "Traction engine",
+    "Steamroller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steam crane",
+   "aliases": [
+    "Steam shovel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydraulic press",
+   "aliases": [
+    "Joseph Bramah",
+    "Bramah",
+    "Bramah lock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydraulic accumulator",
+   "aliases": [
+    "William Armstrong",
+    "Armstrong",
+    "Cragside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turbine",
+   "aliases": [
+    "Steam turbine",
+    "Charles Parsons",
+    "Parsons",
+    "Turbinia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galvanising",
+   "aliases": [
+    "Galvanized iron",
+    "Corrugated iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plate glass",
+   "aliases": [
+    "Chance Brothers",
+    "Pilkington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gutta-percha",
+   "tier": 3
+  },
+  {
+   "answer": "Ice trade",
+   "aliases": [
+    "Frederic Tudor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gas works",
+   "aliases": [
+    "Gasometer",
+    "Gas holder",
+    "William Murdoch",
+    "Murdoch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Junction Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Leeds and Liverpool Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Sankey Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Manchester Ship Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Erie Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Anderton Boat Lift",
+   "tier": 4
+  },
+  {
+   "answer": "Saltaire Mill",
+   "aliases": [
+    "Salts Mill"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Calico Acts",
+   "tier": 4
+  },
+  {
+   "answer": "Fustian",
+   "tier": 4
+  },
+  {
+   "answer": "Calico printing",
+   "aliases": [
+    "Calico"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flax",
+   "aliases": [
+    "Linen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jute",
+   "aliases": [
+    "Dundee",
+    "Juteopolis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shoddy",
+   "aliases": [
+    "Mungo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Truck system",
+   "aliases": [
+    "Tommy shop",
+    "Company store"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paternalism",
+   "tier": 4
+  },
+  {
+   "answer": "Murdoch's model steam carriage",
+   "aliases": [
+    "Murdoch's steam carriage"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Catch Me Who Can",
+   "tier": 4
+  },
+  {
+   "answer": "Blücher",
+   "aliases": [
+    "Killingworth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hetton Colliery Railway",
+   "tier": 4
+  },
+  {
+   "answer": "Coalbrookdale by Night",
+   "aliases": [
+    "Philip James de Loutherbourg"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bridgewater Foundry",
+   "tier": 4
+  },
+  {
+   "answer": "Carron Company",
+   "aliases": [
+    "Carronade"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cyfarthfa",
+   "aliases": [
+    "Merthyr Tydfil",
+    "Dowlais"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blaenavon",
+   "aliases": [
+    "Big Pit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cornish engine",
+   "aliases": [
+    "Cornish engines",
+    "Cornish mines",
+    "Tin mining"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arthur Woolf",
+   "aliases": [
+    "Compound engine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oliver Evans",
+   "aliases": [
+    "Grist mill"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marc Seguin",
+   "aliases": [
+    "Tubular boiler"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cugnot's fardier",
+   "aliases": [
+    "Fardier à vapeur",
+    "Nicolas-Joseph Cugnot",
+    "Cugnot"
+   ],
+   "tier": 6,
+   "lore": "In 1769 a French army engineer built a steam cart to haul cannon, often called the first self-propelled road vehicle."
+  }
+ ],
+ "section": "Everyday economics"
+}

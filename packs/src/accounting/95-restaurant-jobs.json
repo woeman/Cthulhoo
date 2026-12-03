@@ -1,0 +1,691 @@
+{
+ "id": "accounting-restaurant-jobs",
+ "text": "Name a job in a restaurant, cafe or commercial kitchen.",
+ "category": "food",
+ "flavor": "Orders up, plates out, and the kitchen roars. Something hungry waits for a table far below.",
+ "rules": "Any job done by staff in a restaurant, cafe, bar or professional kitchen, front of house or back.",
+ "answers": [
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Cheff",
+    "Shef",
+    "Cook"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
+    "Waitress",
+    "Waiting staff",
+    "Waitstaff",
+    "Server",
+    "Waitor",
+    "Wayter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Head chef",
+   "aliases": [
+    "Executive chef",
+    "Chef de cuisine",
+    "Exec chef",
+    "Head cook"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dishwasher",
+   "aliases": [
+    "Dishie",
+    "Dishpig",
+    "Pot washer",
+    "Plongeur",
+    "Kitchen porter",
+    "KP"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barista",
+   "aliases": [
+    "Baristas",
+    "Barrista",
+    "Coffee maker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Manager",
+   "aliases": [
+    "Restaurant manager",
+    "Cafe manager",
+    "General manager",
+    "GM"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bartender",
+   "aliases": [
+    "Barman",
+    "Barmaid",
+    "Bar staff",
+    "Barkeep",
+    "Bartendor",
+    "Mixologist",
+    "Cocktail maker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sous chef",
+   "aliases": [
+    "Sue chef",
+    "Soo chef",
+    "Second chef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen hand",
+   "aliases": [
+    "Kitchen assistant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Host",
+   "aliases": [
+    "Hostess",
+    "Greeter",
+    "Front desk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maître d'",
+   "aliases": [
+    "Maitre de",
+    "Maître d'hôtel",
+    "Head waiter",
+    "Mater d"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sommelier",
+   "aliases": [
+    "Wine waiter",
+    "Somm",
+    "Somelier",
+    "Sommalier",
+    "Sommelier's assistant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pastry chef",
+   "aliases": [
+    "Pâtissier",
+    "Pastry cook",
+    "Dessert chef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Line cook",
+   "aliases": [
+    "Short-order cook",
+    "Fry cook",
+    "Grill cook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Busser",
+   "aliases": [
+    "Busboy",
+    "Bus person",
+    "Table clearer",
+    "Glassie",
+    "Glassy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cashier",
+   "aliases": [
+    "Checkout",
+    "Till operator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Delivery driver",
+   "aliases": [
+    "Delivery rider",
+    "Delivery person",
+    "Food delivery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owner",
+   "aliases": [
+    "Restaurateur",
+    "Restauranteur",
+    "Proprietor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food runner",
+   "aliases": [
+    "Runner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baker",
+   "aliases": [
+    "Bread baker",
+    "Boulanger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef de partie",
+   "aliases": [
+    "Station chef",
+    "Section chef",
+    "CDP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Commis chef",
+   "aliases": [
+    "Commis",
+    "Commis cook",
+    "Junior chef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apprentice chef",
+   "aliases": [
+    "Apprentice",
+    "Trainee chef",
+    "Apprentice cook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza maker",
+   "aliases": [
+    "Pizzaiolo",
+    "Pizza chef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sushi chef",
+   "aliases": [
+    "Itamae",
+    "Sushi maker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butcher",
+   "aliases": [
+    "Meat cutter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Janitor",
+    "Cleaning staff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food and beverage manager",
+   "aliases": [
+    "F&B manager",
+    "Food and beverage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duty manager",
+   "aliases": [
+    "Shift manager",
+    "Supervisor",
+    "Shift supervisor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Front of house manager",
+   "aliases": [
+    "FOH manager",
+    "Front of house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen manager",
+   "aliases": [
+    "Back of house manager",
+    "Head of kitchen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bouncer",
+   "aliases": [
+    "Doorman",
+    "Security"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saucier",
+   "aliases": [
+    "Sauce chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grillardin",
+   "aliases": [
+    "Grill chef",
+    "Rôtisseur",
+    "Roast chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poissonnier",
+   "aliases": [
+    "Fish chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garde manger",
+   "aliases": [
+    "Pantry chef",
+    "Cold kitchen chef",
+    "Larder chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Entremetier",
+   "aliases": [
+    "Vegetable chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tournant",
+   "aliases": [
+    "Roundsman",
+    "Relief chef",
+    "Swing cook"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chef de rang",
+   "aliases": [
+    "Commis de rang",
+    "Captain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Expeditor",
+   "aliases": [
+    "Expo",
+    "Expediter",
+    "Kitchen expeditor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chocolatier",
+   "aliases": [
+    "Chocolate maker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Confectioner",
+   "aliases": [
+    "Sugar artist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prep cook",
+   "aliases": [
+    "Prep chef",
+    "Kitchen prep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Breakfast cook",
+   "aliases": [
+    "Breakfast chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banquet chef",
+   "aliases": [
+    "Banqueting chef",
+    "Function chef",
+    "Events chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Private chef",
+   "aliases": [
+    "Personal chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caterer",
+   "aliases": [
+    "Catering assistant",
+    "Catering staff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dietitian",
+   "aliases": [
+    "Nutritionist",
+    "Menu dietitian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Food stylist",
+   "aliases": [
+    "Food photographer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purchasing manager",
+   "aliases": [
+    "Buyer",
+    "Purchaser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bar manager",
+   "aliases": [
+    "Bar back",
+    "Bar porter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cellar hand",
+   "aliases": [
+    "Cellar master",
+    "Cellarman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coffee roaster",
+   "aliases": [
+    "Roaster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teppanyaki chef",
+   "aliases": [
+    "Hibachi chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tandoor chef",
+   "aliases": [
+    "Tandoori chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dim sum chef",
+   "aliases": [
+    "Wok chef",
+    "Wok cook"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chef-patron",
+   "aliases": [
+    "Chef owner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Culinary director",
+   "aliases": [
+    "Executive sous chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Room service attendant",
+   "aliases": [
+    "Room service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reservations manager",
+   "aliases": [
+    "Reservationist",
+    "Booking manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Event coordinator",
+   "aliases": [
+    "Events manager",
+    "Functions manager",
+    "Functions coordinator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social media manager",
+   "aliases": [
+    "Marketing manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accountant",
+   "aliases": [
+    "Bookkeeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Order taker",
+   "aliases": [
+    "Drive-thru attendant",
+    "Counter staff",
+    "Counter hand",
+    "Crew member"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tea maker",
+   "aliases": [
+    "Tea master",
+    "Tea sommelier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheesemonger",
+   "aliases": [
+    "Fromager",
+    "Cheese sommelier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water sommelier",
+   "tier": 3
+  },
+  {
+   "answer": "Ice cream maker",
+   "aliases": [
+    "Gelato maker",
+    "Gelataio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishmonger",
+   "tier": 3
+  },
+  {
+   "answer": "Charcutier",
+   "aliases": [
+    "Charcuterie chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hygiene officer",
+   "aliases": [
+    "Food safety supervisor",
+    "Health inspector"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dessert waiter",
+   "aliases": [
+    "Trolley waiter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coat check",
+   "aliases": [
+    "Cloakroom attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valet",
+   "aliases": [
+    "Car valet",
+    "Parking valet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass washer",
+   "tier": 3
+  },
+  {
+   "answer": "Potager",
+   "aliases": [
+    "Soup chef"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Légumier",
+   "tier": 4
+  },
+  {
+   "answer": "Friturier",
+   "aliases": [
+    "Fry chef"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Boucher",
+   "tier": 4
+  },
+  {
+   "answer": "Communard",
+   "aliases": [
+    "Staff meal cook"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Débarrasseur",
+   "tier": 4
+  },
+  {
+   "answer": "Chef de salle",
+   "aliases": [
+    "Head of the dining room"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Écailler",
+   "aliases": [
+    "Oyster shucker",
+    "Shucker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aboyeur",
+   "tier": 6,
+   "lore": "In the old French kitchen brigade, the aboyeur (barker) shouted orders from the pass to the cooks. The job is now usually called the expeditor."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Customer",
+   "aliases": [
+    "Diner",
+    "Guest"
+   ],
+   "reason": "they eat the meal, they don't work for it"
+  },
+  {
+   "answer": "Critic",
+   "aliases": [
+    "Food critic"
+   ],
+   "reason": "critics review restaurants but are not on staff"
+  }
+ ],
+ "section": "Business life"
+}

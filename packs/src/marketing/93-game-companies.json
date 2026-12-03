@@ -1,0 +1,1328 @@
+{
+ "id": "marketing-game-companies",
+ "text": "Name a video game company, studio or publisher.",
+ "category": "culture",
+ "flavor": "Press start to dive. Somewhere in the dark, a studio is still crunching on the final boss.",
+ "rules": "Any real company that makes or publishes video games, or makes game consoles, past or present.",
+ "answers": [
+  {
+   "answer": "Nintendo",
+   "aliases": [
+    "Nintedo",
+    "Nintendoh",
+    "Nintento",
+    "Nitendo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sony",
+   "aliases": [
+    "PlayStation",
+    "Sony Interactive Entertainment",
+    "Sony Computer Entertainment",
+    "Playstation Studios"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Microsoft",
+   "aliases": [
+    "Xbox",
+    "Xbox Game Studios",
+    "Microsoft Gaming",
+    "Micrsoft"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "EA",
+   "aliases": [
+    "Electronic Arts",
+    "EA Sports",
+    "EA Games"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ubisoft",
+   "aliases": [
+    "Ubisoft Montreal",
+    "Ubisof"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Activision",
+   "aliases": [
+    "Activision Blizzard",
+    "Activison"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rockstar Games",
+   "aliases": [
+    "Rockstar",
+    "Rockstar North"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Epic Games",
+   "aliases": [
+    "Epic",
+    "Epic Games Store"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mojang",
+   "aliases": [
+    "Mojang Studios",
+    "Mojang AB",
+    "Mojong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blizzard",
+   "aliases": [
+    "Blizzard Entertainment",
+    "Blizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valve",
+   "aliases": [
+    "Valve Corporation",
+    "Valve Software",
+    "Steam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bethesda",
+   "aliases": [
+    "Bethesda Softworks",
+    "Bethesda Game Studios",
+    "Bethesada"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capcom",
+   "aliases": [
+    "Capcon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square Enix",
+   "aliases": [
+    "Squaresoft",
+    "Square",
+    "Enix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandai Namco",
+   "aliases": [
+    "Namco",
+    "Bandai",
+    "Namco Bandai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sega",
+   "aliases": [
+    "Sega Games"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Konami",
+   "tier": 2
+  },
+  {
+   "answer": "Atari",
+   "tier": 2
+  },
+  {
+   "answer": "Take-Two",
+   "aliases": [
+    "Take-Two Interactive",
+    "2K",
+    "2K Games"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Riot Games",
+   "aliases": [
+    "Riot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roblox",
+   "aliases": [
+    "Roblox Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Supercell",
+   "tier": 2
+  },
+  {
+   "answer": "Tencent",
+   "aliases": [
+    "Tencent Games"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NetEase",
+   "tier": 2
+  },
+  {
+   "answer": "miHoYo",
+   "aliases": [
+    "HoYoverse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Naughty Dog",
+   "tier": 2
+  },
+  {
+   "answer": "Insomniac Games",
+   "aliases": [
+    "Insomniac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santa Monica Studio",
+   "aliases": [
+    "Sony Santa Monica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guerrilla Games",
+   "aliases": [
+    "Guerrilla",
+    "Guerilla Games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sucker Punch",
+   "aliases": [
+    "Sucker Punch Productions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bungie",
+   "tier": 2
+  },
+  {
+   "answer": "343 Industries",
+   "aliases": [
+    "Halo Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Treyarch",
+   "tier": 2
+  },
+  {
+   "answer": "Infinity Ward",
+   "tier": 2
+  },
+  {
+   "answer": "Sledgehammer Games",
+   "tier": 3
+  },
+  {
+   "answer": "Respawn",
+   "aliases": [
+    "Respawn Entertainment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DICE",
+   "aliases": [
+    "EA DICE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BioWare",
+   "tier": 2
+  },
+  {
+   "answer": "Maxis",
+   "tier": 2
+  },
+  {
+   "answer": "Criterion",
+   "aliases": [
+    "Criterion Games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Codemasters",
+   "tier": 3
+  },
+  {
+   "answer": "FromSoftware",
+   "aliases": [
+    "Fromsoft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CD Projekt",
+   "aliases": [
+    "CD Projekt Red",
+    "CD Project Red",
+    "CDPR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Game Freak",
+   "tier": 2
+  },
+  {
+   "answer": "The Pokémon Company",
+   "tier": 2
+  },
+  {
+   "answer": "HAL Laboratory",
+   "aliases": [
+    "HAL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Retro Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Intelligent Systems",
+   "tier": 3
+  },
+  {
+   "answer": "Monolith Soft",
+   "tier": 3
+  },
+  {
+   "answer": "Rare",
+   "aliases": [
+    "Rare Ltd",
+    "Rareware"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Id Software",
+   "aliases": [
+    "id"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arkane",
+   "aliases": [
+    "Arkane Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MachineGames",
+   "tier": 3
+  },
+  {
+   "answer": "Obsidian",
+   "aliases": [
+    "Obsidian Entertainment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Double Fine",
+   "aliases": [
+    "Double Fine Productions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Playground Games",
+   "tier": 3
+  },
+  {
+   "answer": "Turn 10",
+   "aliases": [
+    "Turn 10 Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Larian",
+   "aliases": [
+    "Larian Studios"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paradox",
+   "aliases": [
+    "Paradox Interactive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Creative Assembly",
+   "tier": 3
+  },
+  {
+   "answer": "Firaxis",
+   "aliases": [
+    "Firaxis Games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sid Meier's MicroProse",
+   "aliases": [
+    "MicroProse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kojima Productions",
+   "tier": 2
+  },
+  {
+   "answer": "PlatinumGames",
+   "tier": 3
+  },
+  {
+   "answer": "Atlus",
+   "tier": 3
+  },
+  {
+   "answer": "Koei Tecmo",
+   "aliases": [
+    "Koei",
+    "Tecmo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Level-5",
+   "tier": 3
+  },
+  {
+   "answer": "Spike Chunsoft",
+   "tier": 3
+  },
+  {
+   "answer": "Hudson Soft",
+   "aliases": [
+    "Hudson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SNK",
+   "tier": 3
+  },
+  {
+   "answer": "Taito",
+   "tier": 3
+  },
+  {
+   "answer": "Midway",
+   "aliases": [
+    "Midway Games"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NetherRealm",
+   "aliases": [
+    "NetherRealm Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warner Bros. Games",
+   "aliases": [
+    "WB Games",
+    "Warner Bros Interactive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rocksteady",
+   "aliases": [
+    "Rocksteady Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gearbox",
+   "aliases": [
+    "Gearbox Software"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telltale",
+   "aliases": [
+    "Telltale Games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Remedy",
+   "aliases": [
+    "Remedy Entertainment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IO Interactive",
+   "aliases": [
+    "IOI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rovio",
+   "aliases": [
+    "Rovio Entertainment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King",
+   "aliases": [
+    "King Digital Entertainment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zynga",
+   "tier": 2
+  },
+  {
+   "answer": "Niantic",
+   "tier": 2
+  },
+  {
+   "answer": "Unity",
+   "aliases": [
+    "Unity Technologies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halfbrick",
+   "aliases": [
+    "Halfbrick Studios"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Team Cherry",
+   "tier": 2
+  },
+  {
+   "answer": "House House",
+   "tier": 3
+  },
+  {
+   "answer": "Krafton",
+   "aliases": [
+    "PUBG Corporation",
+    "Bluehole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nexon",
+   "tier": 3
+  },
+  {
+   "answer": "NCSoft",
+   "tier": 3
+  },
+  {
+   "answer": "Pearl Abyss",
+   "tier": 3
+  },
+  {
+   "answer": "Smilegate",
+   "tier": 3
+  },
+  {
+   "answer": "Innersloth",
+   "tier": 2
+  },
+  {
+   "answer": "Mediatonic",
+   "tier": 2
+  },
+  {
+   "answer": "Re-Logic",
+   "tier": 3
+  },
+  {
+   "answer": "ConcernedApe",
+   "tier": 3
+  },
+  {
+   "answer": "Hello Games",
+   "tier": 3
+  },
+  {
+   "answer": "Frontier Developments",
+   "aliases": [
+    "Frontier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Team17",
+   "tier": 3
+  },
+  {
+   "answer": "Sumo Digital",
+   "tier": 3
+  },
+  {
+   "answer": "Ninja Theory",
+   "tier": 3
+  },
+  {
+   "answer": "Media Molecule",
+   "tier": 3
+  },
+  {
+   "answer": "Psyonix",
+   "tier": 3
+  },
+  {
+   "answer": "Bossa Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Devolver Digital",
+   "aliases": [
+    "Devolver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Annapurna Interactive",
+   "tier": 3
+  },
+  {
+   "answer": "Raw Fury",
+   "tier": 3
+  },
+  {
+   "answer": "Chucklefish",
+   "tier": 3
+  },
+  {
+   "answer": "Thatgamecompany",
+   "tier": 3
+  },
+  {
+   "answer": "Supergiant Games",
+   "aliases": [
+    "Supergiant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Klei Entertainment",
+   "aliases": [
+    "Klei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Motion Twin",
+   "tier": 3
+  },
+  {
+   "answer": "Facepunch Studios",
+   "aliases": [
+    "Facepunch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bohemia Interactive",
+   "tier": 3
+  },
+  {
+   "answer": "Wargaming",
+   "aliases": [
+    "Wargaming.net"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "4A Games",
+   "tier": 3
+  },
+  {
+   "answer": "GSC Game World",
+   "tier": 3
+  },
+  {
+   "answer": "CI Games",
+   "tier": 3
+  },
+  {
+   "answer": "Techland",
+   "tier": 3
+  },
+  {
+   "answer": "People Can Fly",
+   "tier": 3
+  },
+  {
+   "answer": "11 bit studios",
+   "tier": 3
+  },
+  {
+   "answer": "Starbreeze",
+   "tier": 3
+  },
+  {
+   "answer": "Avalanche Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Massive Entertainment",
+   "tier": 3
+  },
+  {
+   "answer": "Hazelight Studios",
+   "aliases": [
+    "Hazelight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funcom",
+   "tier": 3
+  },
+  {
+   "answer": "Quantic Dream",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Nod",
+   "tier": 3
+  },
+  {
+   "answer": "Focus Entertainment",
+   "aliases": [
+    "Focus Home Interactive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nacon",
+   "tier": 3
+  },
+  {
+   "answer": "Kylotonn",
+   "aliases": [
+    "KT Racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asobo Studio",
+   "aliases": [
+    "Asobo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amplitude Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Eidos",
+   "aliases": [
+    "Eidos Montréal",
+    "Eidos Interactive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crystal Dynamics",
+   "tier": 3
+  },
+  {
+   "answer": "Core Design",
+   "tier": 3
+  },
+  {
+   "answer": "Lionhead",
+   "aliases": [
+    "Lionhead Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bullfrog",
+   "aliases": [
+    "Bullfrog Productions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rebellion",
+   "aliases": [
+    "Rebellion Developments"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Traveller's Tales",
+   "aliases": [
+    "TT Games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Free Radical Design",
+   "tier": 3
+  },
+  {
+   "answer": "Psygnosis",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Software",
+   "tier": 3
+  },
+  {
+   "answer": "Firesprite",
+   "tier": 3
+  },
+  {
+   "answer": "Reflections",
+   "aliases": [
+    "Ubisoft Reflections"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DMA Design",
+   "tier": 3
+  },
+  {
+   "answer": "Westwood",
+   "aliases": [
+    "Westwood Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interplay",
+   "aliases": [
+    "Interplay Entertainment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Isle Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Looking Glass Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Ion Storm",
+   "tier": 3
+  },
+  {
+   "answer": "Origin Systems",
+   "tier": 3
+  },
+  {
+   "answer": "Sierra",
+   "aliases": [
+    "Sierra On-Line",
+    "Sierra Entertainment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LucasArts",
+   "aliases": [
+    "Lucasfilm Games"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broderbund",
+   "tier": 3
+  },
+  {
+   "answer": "Infocom",
+   "tier": 3
+  },
+  {
+   "answer": "Epyx",
+   "tier": 3
+  },
+  {
+   "answer": "Accolade",
+   "tier": 3
+  },
+  {
+   "answer": "Acclaim",
+   "aliases": [
+    "Acclaim Entertainment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "THQ",
+   "tier": 3,
+   "aliases": [
+    "THQ Nordic"
+   ]
+  },
+  {
+   "answer": "Embracer",
+   "tier": 3,
+   "aliases": [
+    "Embracer Group"
+   ]
+  },
+  {
+   "answer": "Eurocom",
+   "tier": 3
+  },
+  {
+   "answer": "Neversoft",
+   "tier": 3
+  },
+  {
+   "answer": "Toys for Bob",
+   "tier": 3
+  },
+  {
+   "answer": "Raven Software",
+   "tier": 3
+  },
+  {
+   "answer": "High Moon Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Visceral Games",
+   "tier": 3
+  },
+  {
+   "answer": "Pandemic Studios",
+   "tier": 3
+  },
+  {
+   "answer": "Harmonix",
+   "tier": 3
+  },
+  {
+   "answer": "ZeniMax",
+   "aliases": [
+    "ZeniMax Media"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big Huge Games",
+   "tier": 3
+  },
+  {
+   "answer": "Volition",
+   "tier": 3
+  },
+  {
+   "answer": "Saber Interactive",
+   "tier": 3
+  },
+  {
+   "answer": "Deck13",
+   "tier": 3
+  },
+  {
+   "answer": "Piranha Bytes",
+   "tier": 3
+  },
+  {
+   "answer": "Crytek",
+   "tier": 3
+  },
+  {
+   "answer": "Yager",
+   "tier": 3
+  },
+  {
+   "answer": "Deep Silver",
+   "aliases": [
+    "Koch Media"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalypso Media",
+   "tier": 3
+  },
+  {
+   "answer": "Daedalic",
+   "tier": 3
+  },
+  {
+   "answer": "Ubisoft Blue Byte",
+   "aliases": [
+    "Blue Byte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arc System Works",
+   "tier": 3
+  },
+  {
+   "answer": "Nippon Ichi",
+   "aliases": [
+    "NIS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Treasure",
+   "tier": 3
+  },
+  {
+   "answer": "Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Compile",
+   "tier": 3
+  },
+  {
+   "answer": "Irem",
+   "tier": 3
+  },
+  {
+   "answer": "Data East",
+   "tier": 3
+  },
+  {
+   "answer": "Technōs Japan",
+   "aliases": [
+    "Technos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jaleco",
+   "tier": 3
+  },
+  {
+   "answer": "Chunsoft",
+   "tier": 3
+  },
+  {
+   "answer": "Grasshopper Manufacture",
+   "aliases": [
+    "Grasshopper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tango Gameworks",
+   "tier": 3
+  },
+  {
+   "answer": "Team Ninja",
+   "tier": 3
+  },
+  {
+   "answer": "Omega Force",
+   "tier": 3
+  },
+  {
+   "answer": "Gust",
+   "tier": 3
+  },
+  {
+   "answer": "Falcom",
+   "aliases": [
+    "Nihon Falcom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vanillaware",
+   "tier": 3
+  },
+  {
+   "answer": "Cygames",
+   "tier": 3
+  },
+  {
+   "answer": "Pocketpair",
+   "tier": 3
+  },
+  {
+   "answer": "Game Science",
+   "tier": 3
+  },
+  {
+   "answer": "Lilith Games",
+   "tier": 3
+  },
+  {
+   "answer": "Papergames",
+   "tier": 3
+  },
+  {
+   "answer": "Kuro Games",
+   "tier": 3
+  },
+  {
+   "answer": "Garena",
+   "tier": 3
+  },
+  {
+   "answer": "Sea Limited",
+   "tier": 3
+  },
+  {
+   "answer": "Gravity",
+   "aliases": [
+    "Gravity Co"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Com2uS",
+   "tier": 3
+  },
+  {
+   "answer": "Netmarble",
+   "tier": 3
+  },
+  {
+   "answer": "Ratbag Games",
+   "tier": 3
+  },
+  {
+   "answer": "Auran",
+   "tier": 3
+  },
+  {
+   "answer": "Krome Studios",
+   "aliases": [
+    "Krome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Micro Forté",
+   "tier": 3
+  },
+  {
+   "answer": "Beam Software",
+   "aliases": [
+    "Melbourne House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Firemonkeys",
+   "tier": 3
+  },
+  {
+   "answer": "PikPok",
+   "tier": 3
+  },
+  {
+   "answer": "Grinding Gear Games",
+   "tier": 3
+  },
+  {
+   "answer": "Witch Beam",
+   "tier": 3
+  },
+  {
+   "answer": "Mighty Kingdom",
+   "tier": 3
+  },
+  {
+   "answer": "League of Geeks",
+   "tier": 3
+  },
+  {
+   "answer": "Big Ant Studios",
+   "aliases": [
+    "Big Ant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torus Games",
+   "tier": 3
+  },
+  {
+   "answer": "Infinity Interactive",
+   "tier": 3
+  },
+  {
+   "answer": "Atari Games",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore",
+   "tier": 3
+  },
+  {
+   "answer": "Magnavox",
+   "tier": 3
+  },
+  {
+   "answer": "Coleco",
+   "tier": 3
+  },
+  {
+   "answer": "Mattel Electronics",
+   "aliases": [
+    "Intellivision"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NEC",
+   "aliases": [
+    "TurboGrafx"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Panasonic",
+   "tier": 3
+  },
+  {
+   "answer": "3DO Company",
+   "tier": 3,
+   "aliases": [
+    "3DO"
+   ]
+  },
+  {
+   "answer": "Ouya",
+   "tier": 3
+  },
+  {
+   "answer": "Bally Midway",
+   "tier": 3
+  },
+  {
+   "answer": "Williams Electronics",
+   "tier": 3
+  },
+  {
+   "answer": "Gottlieb",
+   "tier": 3
+  },
+  {
+   "answer": "Cinematronics",
+   "tier": 3
+  },
+  {
+   "answer": "Exidy",
+   "tier": 3
+  },
+  {
+   "answer": "Stern Electronics",
+   "tier": 3
+  },
+  {
+   "answer": "Bitmap Brothers",
+   "tier": 4
+  },
+  {
+   "answer": "Sensible Software",
+   "tier": 4
+  },
+  {
+   "answer": "Imagine Software",
+   "tier": 4
+  },
+  {
+   "answer": "Gremlin Graphics",
+   "tier": 4
+  },
+  {
+   "answer": "Durell Software",
+   "tier": 4
+  },
+  {
+   "answer": "Ultimate Play the Game",
+   "aliases": [
+    "Ultimate"
+   ],
+   "tier": 6,
+   "lore": "Brothers Tim and Chris Stamper founded Ultimate Play the Game in 1982, making ZX Spectrum hits like Jetpac. The studio later became Rare."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fortnite",
+   "aliases": [
+    "Minecraft",
+    "Mario",
+    "Halo"
+   ],
+   "reason": "that's a game or a character, not the company that makes it"
+  },
+  {
+   "answer": "GameStop",
+   "aliases": [
+    "EB Games",
+    "JB Hi-Fi"
+   ],
+   "reason": "they sell games but don't make them"
+  }
+ ],
+ "section": "Brands"
+}

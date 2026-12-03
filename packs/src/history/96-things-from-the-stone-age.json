@@ -1,0 +1,1488 @@
+{
+ "id": "history-things-from-the-stone-age",
+ "text": "Name something from the Stone Age.",
+ "category": "history",
+ "flavor": "Flint sparks in a cave mouth. Long before boats, the first people stood on the shore and stared out at us.",
+ "rules": "Any real tool, animal, place, find, skill or idea from the Stone Age (the Palaeolithic, Mesolithic or Neolithic), anywhere in the world.",
+ "answers": [
+  {
+   "answer": "Cave paintings",
+   "aliases": [
+    "Cave painting",
+    "Cave art",
+    "Rock art",
+    "Cave drawings",
+    "Rock paintings"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stone tools",
+   "aliases": [
+    "Stone tool",
+    "Tools",
+    "Stone axe",
+    "Hand axe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Campfire",
+    "Making fire",
+    "Fire making"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flint",
+   "aliases": [
+    "Flints",
+    "Flint tools",
+    "Flintstone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spear",
+   "aliases": [
+    "Spears",
+    "Spear thrower",
+    "Stone spear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Woolly mammoth",
+   "aliases": [
+    "Mammoth",
+    "Mammoths",
+    "Wooly mammoth",
+    "Mamoth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cave",
+   "aliases": [
+    "Caves",
+    "Cave dwelling",
+    "Cavemen",
+    "Caveman",
+    "Cave people"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stonehenge",
+   "aliases": [
+    "Stonehendge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hunter-gatherers",
+   "aliases": [
+    "Hunting and gathering",
+    "Hunters",
+    "Gathering"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Neanderthals",
+   "aliases": [
+    "Neanderthal",
+    "Neandertal",
+    "Neanderthal man",
+    "Neandertals"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sabre-toothed cat",
+   "aliases": [
+    "Sabre-toothed tiger",
+    "Saber-toothed tiger",
+    "Sabretooth",
+    "Smilodon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woolly rhinoceros",
+   "aliases": [
+    "Woolly rhino",
+    "Wooly rhino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave bear",
+   "aliases": [
+    "Cave bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave lion",
+   "aliases": [
+    "Cave lions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant elk",
+   "aliases": [
+    "Irish elk",
+    "Megaloceros"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mastodon",
+   "aliases": [
+    "Mastodons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aurochs",
+   "aliases": [
+    "Auroch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diprotodon",
+   "aliases": [
+    "Giant wombat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Megafauna",
+   "aliases": [
+    "Ice Age animals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice Age",
+   "aliases": [
+    "Glaciers",
+    "Last Glacial Maximum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bow and arrow",
+   "aliases": [
+    "Bow",
+    "Arrows",
+    "Arrowhead",
+    "Arrowheads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harpoon",
+   "aliases": [
+    "Harpoons",
+    "Bone harpoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atlatl",
+   "aliases": [
+    "Woomera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boomerang",
+   "aliases": [
+    "Boomerangs",
+    "Throwing stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishing",
+   "aliases": [
+    "Fish hooks",
+    "Fish traps",
+    "Fish weirs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bone needle",
+   "aliases": [
+    "Needles",
+    "Sewing",
+    "Needle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Animal skins",
+   "aliases": [
+    "Furs",
+    "Fur clothes",
+    "Hides",
+    "Skins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scraper",
+   "aliases": [
+    "Scrapers",
+    "Hide scraper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blade",
+   "aliases": [
+    "Blades",
+    "Flake",
+    "Flakes",
+    "Knapping",
+    "Flint knapping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obsidian",
+   "tier": 2
+  },
+  {
+   "answer": "Chert",
+   "tier": 2
+  },
+  {
+   "answer": "Grinding stone",
+   "aliases": [
+    "Quern",
+    "Saddle quern",
+    "Mortar and pestle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pottery",
+   "aliases": [
+    "Clay pots",
+    "Pots",
+    "Clay pottery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farming",
+   "aliases": [
+    "Agriculture",
+    "First farmers",
+    "Neolithic Revolution",
+    "Agricultural Revolution"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheat",
+   "aliases": [
+    "Emmer",
+    "Einkorn",
+    "Barley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Domestic dogs",
+   "aliases": [
+    "Dogs",
+    "Dog",
+    "Wolves",
+    "Wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Goats",
+    "Cattle",
+    "Pigs",
+    "Domesticated animals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Villages",
+   "aliases": [
+    "Village",
+    "Settlements",
+    "Huts",
+    "Hut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mammoth bone huts",
+   "aliases": [
+    "Mammoth bone houses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longhouse",
+   "aliases": [
+    "Longhouses",
+    "Roundhouse",
+    "Roundhouses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skara Brae",
+   "tier": 2
+  },
+  {
+   "answer": "Çatalhöyük",
+   "aliases": [
+    "Catal Huyuk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jericho",
+   "tier": 2
+  },
+  {
+   "answer": "Göbekli Tepe",
+   "tier": 2
+  },
+  {
+   "answer": "Lascaux",
+   "aliases": [
+    "Lascaux Cave",
+    "Lascaux caves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chauvet Cave",
+   "aliases": [
+    "Chauvet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Altamira",
+   "aliases": [
+    "Altamira Cave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus of Willendorf",
+   "aliases": [
+    "Willendorf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus figurines",
+   "aliases": [
+    "Venus figurine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion Man",
+   "aliases": [
+    "Löwenmensch",
+    "Lion Man of Hohlenstein-Stadel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ötzi",
+   "aliases": [
+    "Ötzi the Iceman",
+    "The Iceman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheddar Man",
+   "tier": 2
+  },
+  {
+   "answer": "Lucy",
+   "aliases": [
+    "Australopithecus",
+    "Australopithecus afarensis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homo erectus",
+   "aliases": [
+    "Erectus",
+    "Java Man",
+    "Peking Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homo habilis",
+   "aliases": [
+    "Handy man",
+    "Habilis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homo sapiens",
+   "aliases": [
+    "Humans",
+    "Modern humans",
+    "Early humans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cro-Magnon",
+   "aliases": [
+    "Cro-Magnons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denisovans",
+   "aliases": [
+    "Denisovan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homo floresiensis",
+   "aliases": [
+    "Hobbit",
+    "Flores Man",
+    "The Hobbits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mungo Man",
+   "aliases": [
+    "Mungo Lady",
+    "Lake Mungo",
+    "Mungo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kakadu rock art",
+   "aliases": [
+    "Ubirr",
+    "Nourlangie",
+    "Burrup Peninsula",
+    "Murujuga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ochre",
+   "aliases": [
+    "Red ochre",
+    "Pigment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand stencils",
+   "aliases": [
+    "Hand stencil",
+    "Handprints"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shell beads",
+   "aliases": [
+    "Beads",
+    "Necklaces",
+    "Jewellery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bone flute",
+   "aliases": [
+    "Flute",
+    "Divje Babe flute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drums",
+   "aliases": [
+    "Music"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burials",
+   "aliases": [
+    "Burial",
+    "Graves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Megaliths",
+   "aliases": [
+    "Megalith",
+    "Standing stones",
+    "Standing stone",
+    "Menhir",
+    "Menhirs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolmen",
+   "aliases": [
+    "Dolmens",
+    "Portal tomb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stone circle",
+   "aliases": [
+    "Stone circles",
+    "Henge",
+    "Avebury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newgrange",
+   "tier": 2
+  },
+  {
+   "answer": "Carnac stones",
+   "aliases": [
+    "Carnac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring of Brodgar",
+   "aliases": [
+    "Stones of Stenness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maeshowe",
+   "tier": 2
+  },
+  {
+   "answer": "Silbury Hill",
+   "tier": 2
+  },
+  {
+   "answer": "Durrington Walls",
+   "aliases": [
+    "Woodhenge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dartmoor stone rows",
+   "tier": 2
+  },
+  {
+   "answer": "Callanish Stones",
+   "aliases": [
+    "Calanais",
+    "Callanish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microliths",
+   "aliases": [
+    "Microlith"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polished stone axe",
+   "aliases": [
+    "Polished axe",
+    "Adze",
+    "Adzes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sickle",
+   "aliases": [
+    "Sickles",
+    "Flint sickle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Digging stick",
+   "tier": 2
+  },
+  {
+   "answer": "Canoe",
+   "aliases": [
+    "Dugout canoe",
+    "Dugout",
+    "Pesse canoe",
+    "Raft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sledge",
+   "aliases": [
+    "Sled",
+    "Travois"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice Age art",
+   "aliases": [
+    "Portable art",
+    "Carvings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palaeolithic",
+   "aliases": [
+    "Paleolithic",
+    "Old Stone Age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mesolithic",
+   "aliases": [
+    "Middle Stone Age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neolithic",
+   "aliases": [
+    "New Stone Age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lower Palaeolithic",
+   "aliases": [
+    "Lower Paleolithic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Upper Palaeolithic",
+   "aliases": [
+    "Upper Paleolithic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oldowan",
+   "aliases": [
+    "Oldowan tools"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acheulean",
+   "aliases": [
+    "Acheulian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mousterian",
+   "tier": 3
+  },
+  {
+   "answer": "Levallois",
+   "aliases": [
+    "Levallois technique"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aurignacian",
+   "tier": 3
+  },
+  {
+   "answer": "Gravettian",
+   "tier": 3
+  },
+  {
+   "answer": "Solutrean",
+   "aliases": [
+    "Solutrean points"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magdalenian",
+   "tier": 3
+  },
+  {
+   "answer": "Clovis",
+   "aliases": [
+    "Clovis points",
+    "Clovis culture"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Folsom",
+   "aliases": [
+    "Folsom points"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Natufians",
+   "aliases": [
+    "Natufian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jōmon",
+   "aliases": [
+    "Jomon pottery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linear Pottery culture",
+   "aliases": [
+    "LBK",
+    "Linearbandkeramik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beaker culture",
+   "aliases": [
+    "Bell Beaker",
+    "Beaker people"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grooved Ware",
+   "tier": 3
+  },
+  {
+   "answer": "Starr Carr",
+   "aliases": [
+    "Star Carr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doggerland",
+   "tier": 3
+  },
+  {
+   "answer": "Mammoth ivory",
+   "aliases": [
+    "Ivory carvings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swimming Reindeer",
+   "tier": 3
+  },
+  {
+   "answer": "Shaman",
+   "aliases": [
+    "Shamans",
+    "Sorcerer of Trois-Frères"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lespugue Venus",
+   "aliases": [
+    "Venus of Lespugue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venus of Brassempouy",
+   "aliases": [
+    "Lady of Brassempouy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venus of Hohle Fels",
+   "tier": 3
+  },
+  {
+   "answer": "Venus of Dolní Věstonice",
+   "aliases": [
+    "Dolni Vestonice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blombos Cave",
+   "aliases": [
+    "Blombos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sungir",
+   "tier": 3
+  },
+  {
+   "answer": "Shanidar Cave",
+   "aliases": [
+    "Shanidar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kebara Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Olduvai Gorge",
+   "aliases": [
+    "Olduvai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laetoli footprints",
+   "aliases": [
+    "Laetoli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Happisburgh footprints",
+   "tier": 3
+  },
+  {
+   "answer": "Boxgrove",
+   "aliases": [
+    "Boxgrove Man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swanscombe",
+   "tier": 3
+  },
+  {
+   "answer": "Kents Cavern",
+   "tier": 3
+  },
+  {
+   "answer": "Creswell Crags",
+   "tier": 3
+  },
+  {
+   "answer": "Goat's Hole",
+   "aliases": [
+    "Paviland Cave",
+    "Red Lady of Paviland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gough's Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Tautavel",
+   "aliases": [
+    "Tautavel Man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atapuerca",
+   "aliases": [
+    "Sima de los Huesos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Font-de-Gaume",
+   "tier": 3
+  },
+  {
+   "answer": "Les Combarelles",
+   "tier": 3
+  },
+  {
+   "answer": "Rouffignac",
+   "aliases": [
+    "Cave of a Hundred Mammoths"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pech Merle",
+   "tier": 3
+  },
+  {
+   "answer": "Cosquer Cave",
+   "aliases": [
+    "Cosquer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Niaux",
+   "tier": 3
+  },
+  {
+   "answer": "Côa Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Tassili n'Ajjer",
+   "aliases": [
+    "Tassili"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bhimbetka",
+   "tier": 3
+  },
+  {
+   "answer": "Sulawesi cave art",
+   "aliases": [
+    "Leang Tedongnge",
+    "Maros-Pangkep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cueva de las Manos",
+   "aliases": [
+    "Cave of the Hands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Serra da Capivara",
+   "tier": 3
+  },
+  {
+   "answer": "Monte Verde",
+   "tier": 3
+  },
+  {
+   "answer": "Meadowcroft",
+   "tier": 3
+  },
+  {
+   "answer": "Bluefish Caves",
+   "tier": 3
+  },
+  {
+   "answer": "Beringia",
+   "aliases": [
+    "Bering land bridge",
+    "Land bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madjedbebe",
+   "tier": 3
+  },
+  {
+   "answer": "Willandra Lakes",
+   "tier": 3
+  },
+  {
+   "answer": "Devil's Lair",
+   "tier": 3
+  },
+  {
+   "answer": "Koonalda Cave",
+   "tier": 3
+  },
+  {
+   "answer": "Budj Bim",
+   "aliases": [
+    "Eel traps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brewarrina fish traps",
+   "aliases": [
+    "Baiame's Ngunnhu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grinding grooves",
+   "tier": 3
+  },
+  {
+   "answer": "Bogong moths",
+   "tier": 3
+  },
+  {
+   "answer": "Mortuary houses",
+   "aliases": [
+    "Charnel house"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barrow",
+   "aliases": [
+    "Long barrow",
+    "Long barrows",
+    "West Kennet Long Barrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Passage tomb",
+   "aliases": [
+    "Passage grave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Causewayed enclosure",
+   "tier": 3
+  },
+  {
+   "answer": "Flint mine",
+   "aliases": [
+    "Grimes Graves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langdale axes",
+   "aliases": [
+    "Great Langdale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweet Track",
+   "tier": 3
+  },
+  {
+   "answer": "Ness of Brodgar",
+   "tier": 3
+  },
+  {
+   "answer": "Barnhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Knap of Howar",
+   "tier": 3
+  },
+  {
+   "answer": "Jarlshof",
+   "tier": 3
+  },
+  {
+   "answer": "Hal Saflieni Hypogeum",
+   "aliases": [
+    "Hypogeum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ġgantija",
+   "tier": 3
+  },
+  {
+   "answer": "Mnajdra",
+   "tier": 3
+  },
+  {
+   "answer": "Hagar Qim",
+   "tier": 3
+  },
+  {
+   "answer": "Ain Ghazal statues",
+   "aliases": [
+    "Ain Ghazal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plastered skulls",
+   "tier": 3
+  },
+  {
+   "answer": "Nevalı Çori",
+   "tier": 3
+  },
+  {
+   "answer": "Karahan Tepe",
+   "tier": 3
+  },
+  {
+   "answer": "Mehrgarh",
+   "tier": 3
+  },
+  {
+   "answer": "Jiahu",
+   "aliases": [
+    "Jiahu flutes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banpo",
+   "tier": 3
+  },
+  {
+   "answer": "Hemudu",
+   "tier": 3
+  },
+  {
+   "answer": "Liangzhu",
+   "aliases": [
+    "Jade cong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hongshan",
+   "aliases": [
+    "Pig dragons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake dwellings",
+   "aliases": [
+    "Pile dwellings",
+    "Stilt houses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wattle and daub",
+   "tier": 3
+  },
+  {
+   "answer": "Thatch",
+   "aliases": [
+    "Thatched roof"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hearth",
+   "aliases": [
+    "Fireplace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bow drill",
+   "aliases": [
+    "Fire drill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tinder",
+   "aliases": [
+    "Pyrite",
+    "Fire steel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamp",
+   "aliases": [
+    "Stone lamp",
+    "Fat lamp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sewing awl",
+   "aliases": [
+    "Awl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burin",
+   "aliases": [
+    "Burins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baton",
+   "aliases": [
+    "Bâton de commandement",
+    "Perforated baton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antler pick",
+   "aliases": [
+    "Antler",
+    "Antlers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cordage",
+   "aliases": [
+    "String",
+    "Rope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basket",
+   "aliases": [
+    "Baskets",
+    "Basketry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nets",
+   "aliases": [
+    "Fishing nets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snares",
+   "aliases": [
+    "Traps",
+    "Pit traps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolas",
+   "tier": 3
+  },
+  {
+   "answer": "Slingshot",
+   "aliases": [
+    "Sling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clubs",
+   "aliases": [
+    "Club"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Reindeer hunting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bison",
+   "aliases": [
+    "Steppe bison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild horses",
+   "aliases": [
+    "Horse",
+    "Horses",
+    "Przewalski's horse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cave hyena",
+   "aliases": [
+    "Cave hyenas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dire wolf",
+   "aliases": [
+    "Dire wolves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moa",
+   "tier": 3
+  },
+  {
+   "answer": "Thylacine",
+   "aliases": [
+    "Tasmanian tiger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant kangaroo",
+   "aliases": [
+    "Procoptodon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thylacoleo",
+   "aliases": [
+    "Marsupial lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genyornis",
+   "tier": 3
+  },
+  {
+   "answer": "Megalania",
+   "tier": 3
+  },
+  {
+   "answer": "Glyptodon",
+   "tier": 3
+  },
+  {
+   "answer": "Giant ground sloth",
+   "aliases": [
+    "Megatherium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dmanisi",
+   "tier": 4
+  },
+  {
+   "answer": "Schöningen spears",
+   "tier": 4
+  },
+  {
+   "answer": "Clacton spear",
+   "tier": 4
+  },
+  {
+   "answer": "Lehringen spear",
+   "tier": 4
+  },
+  {
+   "answer": "Bilzingsleben",
+   "tier": 4
+  },
+  {
+   "answer": "Terra Amata",
+   "tier": 4
+  },
+  {
+   "answer": "Wonderwerk Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Pinnacle Point",
+   "tier": 4
+  },
+  {
+   "answer": "Diepkloof eggshells",
+   "aliases": [
+    "Ostrich eggshell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Border Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Ishango bone",
+   "tier": 4
+  },
+  {
+   "answer": "Lebombo bone",
+   "tier": 4
+  },
+  {
+   "answer": "Bruniquel Cave",
+   "tier": 5
+  },
+  {
+   "answer": "Hohle Fels flute",
+   "tier": 6,
+   "lore": "Carved from a vulture's wing bone about 40,000 years ago, it is one of the oldest known musical instruments in the world."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dinosaurs",
+   "aliases": [
+    "T. rex",
+    "Tyrannosaurus"
+   ],
+   "reason": "They died out about 66 million years before the first stone tools."
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Bronze",
+    "Swords"
+   ],
+   "reason": "That came later, in the Bronze or Iron Age."
+  }
+ ],
+ "section": "Ancient worlds"
+}

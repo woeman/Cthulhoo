@@ -1,0 +1,727 @@
+{
+ "id": "ethics-school-staff",
+ "text": "Name a person who works at a school.",
+ "category": "misc",
+ "flavor": "The bell rings, the halls fill up, and somebody has to run it all. In the sunken school, roll call never ends.",
+ "rules": "Any job done by staff at a school, from teaching and leading to cleaning, coaching, cooking and caring.",
+ "answers": [
+  {
+   "answer": "Teacher",
+   "aliases": [
+    "Teachers",
+    "Techer",
+    "Teecher",
+    "Classroom teacher",
+    "Class teacher",
+    "Miss",
+    "Sir",
+    "Mr",
+    "Mrs",
+    "Ms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Principal",
+   "aliases": [
+    "Head teacher",
+    "Headmaster",
+    "Headmistress",
+    "Head",
+    "Principle",
+    "Principel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Deputy principal",
+   "aliases": [
+    "Deputy",
+    "Vice principal",
+    "Assistant principal",
+    "Deputy head",
+    "Deputy Principle",
+    "AP",
+    "DP"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Librarian",
+   "aliases": [
+    "Teacher librarian",
+    "Library teacher",
+    "Libarian",
+    "Library staff"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Janitor",
+    "Cleaners",
+    "Custodian",
+    "Clener"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Groundskeeper",
+   "aliases": [
+    "Gardener",
+    "Groundsman",
+    "Grounds staff",
+    "Caretaker",
+    "General assistant",
+    "GA",
+    "Handyman",
+    "Maintenance"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Receptionist",
+   "aliases": [
+    "Front office",
+    "Office lady",
+    "Office staff",
+    "School office",
+    "Admin",
+    "Administration",
+    "Secretary",
+    "Office manager",
+    "Receptionest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canteen worker",
+   "aliases": [
+    "Canteen lady",
+    "Tuckshop lady",
+    "Tuck shop worker",
+    "Canteen manager",
+    "Cook",
+    "School cook",
+    "Dinner lady",
+    "Lunch lady",
+    "Canteen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "PE teacher",
+   "aliases": [
+    "Sports teacher",
+    "Sport teacher",
+    "Phys ed teacher",
+    "Gym teacher",
+    "Physical education teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music teacher",
+   "aliases": [
+    "Band teacher",
+    "Choir teacher",
+    "Instrumental teacher",
+    "Music tutor",
+    "Piano teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Art teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Drama teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Dance teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Science teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Maths teacher",
+   "tier": 2,
+   "aliases": [
+    "Math teacher"
+   ]
+  },
+  {
+   "answer": "English teacher",
+   "tier": 2
+  },
+  {
+   "answer": "History teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Geography teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Language teacher",
+   "tier": 2
+  },
+  {
+   "answer": "French teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Japanese teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Chinese teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Indonesian teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Italian teacher",
+   "tier": 2
+  },
+  {
+   "answer": "Teacher's aide",
+   "aliases": [
+    "Teacher aide",
+    "Learning support officer",
+    "LSO",
+    "Education assistant",
+    "Integration aide",
+    "SLSO",
+    "Classroom assistant",
+    "Teaching assistant",
+    "TA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "School nurse",
+   "aliases": [
+    "Nurse",
+    "First aid officer",
+    "Sick bay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Counsellor",
+   "aliases": [
+    "School counsellor",
+    "Counselor",
+    "Psychologist",
+    "School psychologist",
+    "Wellbeing officer",
+    "Wellbeing coordinator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chaplain",
+   "aliases": [
+    "School chaplain",
+    "Pastoral care worker",
+    "Youth worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Year coordinator",
+   "aliases": [
+    "Year adviser",
+    "Year advisor",
+    "Head of year",
+    "Year level coordinator",
+    "House leader",
+    "Head of house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head of department",
+   "aliases": [
+    "HOD",
+    "Faculty head",
+    "Head teacher of maths",
+    "KLA leader",
+    "Curriculum leader"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coach",
+   "aliases": [
+    "Sports coach",
+    "Swimming coach",
+    "Team coach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossing guard",
+   "aliases": [
+    "Lollipop lady",
+    "Lollipop man",
+    "School crossing supervisor",
+    "Crossing supervisor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus driver",
+   "aliases": [
+    "School bus driver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Relief teacher",
+   "aliases": [
+    "Substitute teacher",
+    "Sub",
+    "Casual teacher",
+    "CRT",
+    "Supply teacher",
+    "Emergency teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Student teacher",
+   "aliases": [
+    "Prac teacher",
+    "Pre-service teacher",
+    "Trainee teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IT technician",
+   "aliases": [
+    "IT support",
+    "Computer technician",
+    "Tech support",
+    "IT manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lab technician",
+   "aliases": [
+    "Science technician",
+    "Lab tech",
+    "Lab assistant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Special education teacher",
+   "aliases": [
+    "Learning support teacher",
+    "Special needs teacher",
+    "Inclusion teacher",
+    "Learning support"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speech therapist",
+   "aliases": [
+    "Speech pathologist",
+    "Occupational therapist",
+    "OT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Careers adviser",
+   "aliases": [
+    "Careers counsellor",
+    "Careers teacher",
+    "VET coordinator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Business manager",
+   "aliases": [
+    "Bursar",
+    "Finance officer",
+    "Accounts officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniform shop worker",
+   "aliases": [
+    "Uniform shop volunteer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Security guard",
+   "aliases": [
+    "Security"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Before and after school care worker",
+   "aliases": [
+    "OSHC worker",
+    "After school care worker",
+    "Vacation care staff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kindy teacher",
+   "aliases": [
+    "Kindergarten teacher",
+    "Prep teacher",
+    "Foundation teacher",
+    "Early childhood teacher",
+    "Reception teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boarding house staff",
+   "aliases": [
+    "Boarding master",
+    "Housemaster",
+    "Housemistress",
+    "House parent",
+    "Boarding supervisor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parent helper",
+   "aliases": [
+    "Volunteer",
+    "Reading volunteer",
+    "Canteen volunteer",
+    "P&C member",
+    "P&F member"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports coordinator",
+   "aliases": [
+    "Sports master",
+    "Director of sport",
+    "Sports organiser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Literacy coach",
+   "aliases": [
+    "Instructional coach",
+    "Numeracy coach",
+    "Mentor teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EAL teacher",
+   "aliases": [
+    "ESL teacher",
+    "EAL/D teacher",
+    "English as an additional language teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aboriginal education officer",
+   "aliases": [
+    "AEO",
+    "Aboriginal and Torres Strait Islander education officer",
+    "Indigenous education worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tutor",
+   "aliases": [
+    "Homework tutor",
+    "Homework club"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming instructor",
+   "aliases": [
+    "Swim teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Registrar",
+   "aliases": [
+    "Enrolment officer",
+    "Admissions officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timetabler",
+   "aliases": [
+    "Daily organiser",
+    "Daily org"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exams officer",
+   "aliases": [
+    "Assessment coordinator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marketing manager",
+   "aliases": [
+    "Communications officer",
+    "Community relations manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Development officer",
+   "aliases": [
+    "Fundraising manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archivist",
+   "aliases": [
+    "School historian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Instrumental music tutor",
+   "aliases": [
+    "Guitar tutor",
+    "Drum tutor",
+    "Violin teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Debating coach",
+   "aliases": [
+    "Chess coach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robotics teacher",
+   "aliases": [
+    "Coding teacher",
+    "Digital technologies teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agriculture teacher",
+   "aliases": [
+    "Ag teacher",
+    "Farm assistant",
+    "School farm hand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woodwork teacher",
+   "aliases": [
+    "Technology teacher",
+    "Design and technology teacher",
+    "Shop teacher",
+    "Metalwork teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Food tech teacher",
+   "aliases": [
+    "Home economics teacher",
+    "Hospitality teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Religion teacher",
+   "aliases": [
+    "Scripture teacher",
+    "Religious education teacher",
+    "SRE teacher",
+    "Ethics teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outdoor education teacher",
+   "aliases": [
+    "Outdoor ed teacher",
+    "Camp leader"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Learning designer",
+   "aliases": [
+    "Curriculum designer",
+    "Curriculum coordinator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Therapy dog handler",
+   "aliases": [
+    "School dog handler",
+    "Wellbeing dog handler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nurse aide",
+   "aliases": [
+    "Health aide",
+    "Medical officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social worker",
+   "aliases": [
+    "Family liaison officer",
+    "Community liaison officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Attendance officer",
+   "aliases": [
+    "Truancy officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grounds manager",
+   "aliases": [
+    "Facilities manager",
+    "Property manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bus supervisor",
+   "aliases": [
+    "Bus duty teacher",
+    "Playground duty teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laundry staff",
+   "aliases": [
+    "Matron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Executive principal",
+   "aliases": [
+    "Head of school",
+    "Head of campus",
+    "Director"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dean",
+   "aliases": [
+    "Dean of students",
+    "Director of studies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chief executive",
+   "aliases": [
+    "School board member",
+    "School council member",
+    "Governor",
+    "Board chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inspector",
+   "aliases": [
+    "School inspector",
+    "Education officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Photographer",
+   "aliases": [
+    "School photographer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exam supervisor",
+   "tier": 3
+  },
+  {
+   "answer": "Interpreter",
+   "aliases": [
+    "Auslan interpreter",
+    "Sign language interpreter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Invigilator",
+   "tier": 6,
+   "lore": "An invigilator is the person who supervises students while they sit an exam. The word comes from the Latin invigilare, to keep watch."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Student",
+   "aliases": [
+    "Pupil",
+    "Kid"
+   ],
+   "reason": "they go to school, they don't work there (despite all the homework)"
+  },
+  {
+   "answer": "Parent",
+   "aliases": [
+    "Mum",
+    "Dad"
+   ],
+   "reason": "name someone on the school staff"
+  }
+ ],
+ "section": "Society"
+}

@@ -1,0 +1,774 @@
+{
+ "id": "statistics-racket-bat-sports",
+ "text": "Name a sport played with a racket or a bat.",
+ "category": "sport",
+ "flavor": "Strike the ball and watch it fly. Somewhere in the dark, something is keeping score.",
+ "rules": "Anything swung to hit a ball or shuttle counts, including paddles. Sticks, clubs and mallets don't.",
+ "answers": [
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Lawn tennis",
+    "Short tennis",
+    "Wheelchair tennis",
+    "Mini tennis",
+    "Cardio tennis",
+    "Tennice",
+    "Sphairistike",
+    "Deaf tennis",
+    "Blind tennis",
+    "Sound tennis",
+    "Indoor tennis",
+    "Tennis doubles",
+    "Doubles tennis",
+    "Tennis Hot Shots",
+    "Hot Shots tennis",
+    "Hot Shots",
+    "Tennis ball"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Tennis ball"
+     ],
+     "line": "That's the ball, not the game, but the deep knows which game. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Test cricket",
+    "Twenty20",
+    "T20",
+    "Beach cricket",
+    "Backyard cricket",
+    "Street cricket",
+    "Indoor cricket",
+    "Kwik cricket",
+    "T20 cricket",
+    "The Hundred",
+    "Gully cricket",
+    "Tape-ball cricket",
+    "Tennis-ball cricket",
+    "Garden cricket",
+    "Village cricket",
+    "Club cricket",
+    "One-day cricket",
+    "ODI",
+    "Limited-overs cricket",
+    "First-class cricket",
+    "T10",
+    "Six-a-side cricket",
+    "Cricket sixes",
+    "Blind cricket",
+    "Wheelchair cricket",
+    "Women's cricket",
+    "Kanga cricket",
+    "Last Man Stands",
+    "Single-wicket cricket",
+    "Crikit",
+    "Twenty twenty",
+    "Test match",
+    "One dayer",
+    "Milo cricket",
+    "Continuous cricket",
+    "County cricket",
+    "Tapeball",
+    "Kanga",
+    "Cricket Blast",
+    "Woolworths Cricket Blast",
+    "In2Cricket",
+    "Milo in2cricket",
+    "Milo T20 Blast",
+    "Corridor cricket",
+    "Hallway cricket",
+    "Plastic cricket",
+    "Super 8s",
+    "Box cricket",
+    "Table cricket",
+    "Softball cricket",
+    "Pickup cricket",
+    "Kitchen cricket",
+    "Pool cricket",
+    "Bucket cricket",
+    "Wheelie bin cricket",
+    "Cricket 6s",
+    "Cricket ball"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Backyard cricket",
+      "Street cricket",
+      "Garden cricket"
+     ],
+     "line": "The bin is the wicket and over the fence is six and out. The deep counts it as cricket."
+    },
+    {
+     "said": [
+      "Beach cricket"
+     ],
+     "line": "The esky is the wicket and into the surf is out. The deep counts it as cricket."
+    },
+    {
+     "said": [
+      "Cricket ball"
+     ],
+     "line": "That's the ball, not the game, but the deep knows which game. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Baseball",
+   "aliases": [
+    "Tee-ball",
+    "T-ball",
+    "Little League",
+    "Little League baseball",
+    "Beisbol",
+    "Yakyu",
+    "Hardball",
+    "Coach pitch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Badminton",
+   "aliases": [
+    "Air badminton",
+    "Para badminton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Table tennis",
+   "aliases": [
+    "Ping pong",
+    "Whiff-whaff",
+    "Hardbat",
+    "Para table tennis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Squash",
+   "aliases": [
+    "Squash rackets",
+    "Squash racquets",
+    "Hardball squash",
+    "Doubles squash",
+    "Skwosh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Softball",
+   "aliases": [
+    "Slowpitch softball",
+    "Fastpitch softball",
+    "16-inch softball",
+    "Wheelchair softball",
+    "Modified-pitch softball",
+    "Indoor softball",
+    "Fastpitch",
+    "Slowpitch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rounders",
+   "aliases": [
+    "Irish rounders",
+    "Gaelic rounders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Padel",
+   "aliases": [
+    "Padel tennis",
+    "Paddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pickleball",
+   "aliases": [
+    "Pickleball paddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Racquetball",
+   "aliases": [
+    "Racketball",
+    "Squash 57"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beach tennis",
+   "tier": 3
+  },
+  {
+   "answer": "Swingball",
+   "aliases": [
+    "Totem tennis",
+    "Totem pole tennis",
+    "Tether tennis",
+    "Zim zam",
+    "Zimm zamm"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A ball on a string on a pole in the backyard. A sport, if you are under ten. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Real tennis",
+   "aliases": [
+    "Jeu de paume",
+    "Court tennis",
+    "Royal tennis",
+    "Courte paume"
+   ],
+   "tier": 4,
+   "lore": "The indoor ancestor of tennis, played since the Middle Ages. Henry VIII was a keen player."
+  },
+  {
+   "answer": "Paddle tennis",
+   "aliases": [
+    "Pop tennis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "French cricket",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Your shins are the wicket. A sport only because of school camps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Wiffle ball",
+   "aliases": [
+    "Whiffle ball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stickball",
+   "tier": 4
+  },
+  {
+   "answer": "Basque pelota",
+   "aliases": [
+    "Pelota",
+    "Pala",
+    "Paleta",
+    "Pelota vasca",
+    "Xare",
+    "Fronton",
+    "Pala corta",
+    "Paleta fronton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paddleball",
+   "tier": 4
+  },
+  {
+   "answer": "Tip and run",
+   "aliases": [
+    "Tip and go",
+    "Tippity run",
+    "Non-stop cricket"
+   ],
+   "tier": 4,
+   "lore": "Quick cricket where the batter has to run every time the bat touches the ball."
+  },
+  {
+   "answer": "Rackets",
+   "aliases": [
+    "Racquets",
+    "Hard rackets"
+   ],
+   "tier": 5,
+   "lore": "Said to have begun in London's debtors' prisons. Pupils at Harrow later turned it into squash."
+  },
+  {
+   "answer": "Platform tennis",
+   "aliases": [
+    "Platform paddle",
+    "Platform paddle tennis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Soft tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Stoolball",
+   "tier": 5,
+   "lore": "Played in Sussex for centuries. Legend says milkmaids first used their stools as wickets."
+  },
+  {
+   "answer": "Pesäpallo",
+   "aliases": [
+    "Finnish baseball",
+    "Pesis"
+   ],
+   "tier": 5,
+   "lore": "Finland's national sport, a 1920s reinvention of baseball in which the pitcher throws straight up."
+  },
+  {
+   "answer": "Crossminton",
+   "aliases": [
+    "Speed badminton",
+    "Speedminton",
+    "Blackminton"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frontenis",
+   "tier": 5
+  },
+  {
+   "answer": "Matkot",
+   "aliases": [
+    "Matka",
+    "Beach paddleball",
+    "Beach bats",
+    "Smashball",
+    "Kadima",
+    "Beach paddle",
+    "Beach bat and ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Brännboll",
+   "aliases": [
+    "Burnball",
+    "Brennball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Palant",
+   "tier": 5
+  },
+  {
+   "answer": "Tamburello",
+   "tier": 5,
+   "lore": "An Italian game in which the bat is a round frame of taut skin, like a tambourine."
+  },
+  {
+   "answer": "Battledore and shuttlecock",
+   "aliases": [
+    "Battledore"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hanetsuki",
+   "aliases": [
+    "Hagoita"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Frescobol",
+   "tier": 5
+  },
+  {
+   "answer": "Racketlon",
+   "tier": 5
+  },
+  {
+   "answer": "Welsh baseball",
+   "aliases": [
+    "British baseball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ball badminton",
+   "tier": 5,
+   "lore": "Played with rackets and a yellow woollen ball instead of a shuttlecock. It began in Tanjore, in Tamil Nadu."
+  },
+  {
+   "answer": "Vigoro",
+   "tier": 5
+  },
+  {
+   "answer": "Plaquita",
+   "tier": 5
+  },
+  {
+   "answer": "Bets",
+   "aliases": [
+    "Taco",
+    "Bete",
+    "Bete-ombro",
+    "Brazilian cricket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vitilla",
+   "tier": 5
+  },
+  {
+   "answer": "Over-the-line",
+   "aliases": [
+    "OTL"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corkball",
+   "tier": 5
+  },
+  {
+   "answer": "Halfball",
+   "tier": 5
+  },
+  {
+   "answer": "Trap ball",
+   "tier": 5
+  },
+  {
+   "answer": "Bat and trap",
+   "tier": 5
+  },
+  {
+   "answer": "Beep baseball",
+   "aliases": [
+    "Beep ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Town ball",
+   "aliases": [
+    "Massachusetts game"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vintage base ball",
+   "tier": 5
+  },
+  {
+   "answer": "Old cat",
+   "aliases": [
+    "One old cat",
+    "One o' cat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Danish longball",
+   "aliases": [
+    "Longball",
+    "Langbold"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Schlagball",
+   "tier": 5
+  },
+  {
+   "answer": "Trobriand cricket",
+   "tier": 5
+  },
+  {
+   "answer": "Squash tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Touchtennis",
+   "tier": 5
+  },
+  {
+   "answer": "Sphairee",
+   "tier": 5
+  },
+  {
+   "answer": "Stické",
+   "aliases": [
+    "Stické tennis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Longue paume",
+   "tier": 5
+  },
+  {
+   "answer": "Teqpong",
+   "tier": 5
+  },
+  {
+   "answer": "Speed-ball",
+   "aliases": [
+    "Egyptian speedball"
+   ],
+   "tier": 5,
+   "lore": "Invented in Egypt in 1961. A ball on a line whirls round a pole while players bat it opposite ways."
+  },
+  {
+   "answer": "Road tennis",
+   "tier": 5,
+   "lore": "Barbados's own game: table tennis grown to street size, with wooden paddles and a low plank for a net."
+  },
+  {
+   "answer": "Qianball",
+   "tier": 5
+  },
+  {
+   "answer": "Gilli-danda",
+   "aliases": [
+    "Gulli danda",
+    "Guli danda"
+   ],
+   "tier": 5,
+   "lore": "India's street game: a long stick flicks a short one into the air, then whacks it as far as it will go.",
+   "lenient": [
+    {
+     "line": "Two sticks rather than a bat and ball, but it's cricket's old cousin. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Tip-cat",
+   "tier": 5,
+   "lore": "Gilli-danda's English cousin: a stick taps a short wooden 'cat' into the air, then strikes it away.",
+   "lenient": [
+    {
+     "line": "Two sticks rather than a bat and ball, but it's cricket's old cousin. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Lapta",
+   "aliases": [
+    "Russian lapta",
+    "Russian baseball"
+   ],
+   "tier": 6,
+   "lore": "An old Russian bat-and-ball game. Digs at Novgorod reportedly found its balls and bats in 14th-century layers."
+  },
+  {
+   "answer": "Kilikiti",
+   "aliases": [
+    "Kirikiti",
+    "Samoan cricket"
+   ],
+   "tier": 6,
+   "lore": "Samoan cricket, played with three-sided bats by teams that can include a whole village."
+  },
+  {
+   "answer": "Oină",
+   "aliases": [
+    "Romanian baseball"
+   ],
+   "tier": 6,
+   "lore": "Romania's traditional bat-and-ball game, said to be first recorded in 1364."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Volleyball",
+   "aliases": [
+    "Beach volleyball",
+    "Basketball",
+    "Football",
+    "Rugby",
+    "Handball",
+    "Netball",
+    "Fives",
+    "Eton fives",
+    "Rugby fives",
+    "Spikeball",
+    "Roundnet",
+    "Teqball",
+    "Sepak takraw",
+    "Kickball",
+    "Dodgeball",
+    "Baseball5",
+    "Tetherball",
+    "Punchball",
+    "Football tennis",
+    "Hooverball",
+    "Downball",
+    "Soccer",
+    "AFL",
+    "Footy",
+    "Aussie rules",
+    "Australian rules football",
+    "Rugby league",
+    "Rugby union",
+    "NRL",
+    "Touch football",
+    "Four square",
+    "Water polo",
+    "Footvolley",
+    "Bossaball",
+    "Wallyball",
+    "Chinlone",
+    "Jianzi"
+   ],
+   "reason": "Played with hands or feet, no racket or bat needed."
+  },
+  {
+   "answer": "Hockey",
+   "aliases": [
+    "Field hockey",
+    "Ice hockey",
+    "Lacrosse",
+    "Hurling",
+    "Camogie",
+    "Shinty",
+    "Bandy",
+    "Floorball",
+    "Broomball",
+    "Ringette",
+    "Roller hockey",
+    "Inline hockey",
+    "Street hockey",
+    "Underwater hockey"
+   ],
+   "reason": "Played with a stick, not a racket or bat."
+  },
+  {
+   "answer": "Golf",
+   "aliases": [
+    "Mini golf",
+    "Crazy golf"
+   ],
+   "reason": "Played with a club, not a racket or bat."
+  },
+  {
+   "answer": "Croquet",
+   "aliases": [
+    "Polo",
+    "Bicycle polo",
+    "Elephant polo",
+    "Roque",
+    "Pall mall",
+    "Air hockey"
+   ],
+   "reason": "Played with a mallet, not a racket or bat."
+  },
+  {
+   "answer": "Pool",
+   "aliases": [
+    "Snooker",
+    "Billiards",
+    "Bar billiards"
+   ],
+   "reason": "Played with a cue, not a racket or bat."
+  },
+  {
+   "answer": "Jai alai",
+   "aliases": [
+    "Cesta punta"
+   ],
+   "reason": "The ball is caught and flung with a curved basket, not hit with a racket or bat."
+  },
+  {
+   "answer": "Bowling",
+   "aliases": [
+    "Ten-pin bowling",
+    "Skittles",
+    "Bowls",
+    "Lawn bowls",
+    "Bocce"
+   ],
+   "reason": "Rolled, not hit."
+  },
+  {
+   "answer": "Darts",
+   "aliases": [
+    "Frisbee",
+    "Ultimate frisbee",
+    "Ultimate",
+    "Disc golf",
+    "Cornhole",
+    "Horseshoes",
+    "Quoits",
+    "Kubb",
+    "Mölkky",
+    "Petanque",
+    "Boules"
+   ],
+   "reason": "Thrown, not hit."
+  },
+  {
+   "answer": "Beer pong",
+   "reason": "Thrown, not hit. And not much of a sport."
+  },
+  {
+   "answer": "Kayaking",
+   "aliases": [
+    "Canoeing",
+    "Rowing",
+    "Paddleboarding",
+    "Stand-up paddleboarding",
+    "Paddle board",
+    "Dragon boat",
+    "Dragon boating"
+   ],
+   "reason": "A paddle, yes, but there is no ball to hit."
+  },
+  {
+   "answer": "Shuttlecock",
+   "aliases": [
+    "Shuttle",
+    "Birdie",
+    "Shuttlecocks"
+   ],
+   "reason": "That's the thing you hit, not the sport."
+  },
+  {
+   "answer": "Quidditch",
+   "aliases": [
+    "Quadball"
+   ],
+   "reason": "In the books, the Beaters carry bats. In real-life quadball, nobody does."
+  },
+  {
+   "answer": "Wimbledon",
+   "aliases": [
+    "Australian Open",
+    "US Open",
+    "French Open",
+    "Roland Garros",
+    "The Ashes",
+    "Big Bash",
+    "Big Bash League",
+    "BBL",
+    "IPL",
+    "World Series",
+    "MLB",
+    "Davis Cup",
+    "Boxing Day Test"
+   ],
+   "reason": "A tournament, not a sport. Name the game they play there."
+  }
+ ],
+ "section": "Stats in life"
+}

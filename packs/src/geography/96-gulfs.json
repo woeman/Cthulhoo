@@ -1,0 +1,841 @@
+{
+ "id": "geography-gulfs",
+ "text": "Name a gulf.",
+ "category": "geography",
+ "flavor": "Great arms of the sea reach into the land. Something old waits at the far end of each one.",
+ "rules": "Any real gulf of sea or ocean water anywhere in the world, with or without the word \"Gulf\".",
+ "answers": [
+  {
+   "answer": "Gulf of Mexico",
+   "aliases": [
+    "Mexico",
+    "Gulf of America",
+    "Mexican Gulf",
+    "Gulf of Mexeco",
+    "Gulf of Mexicco"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Persian Gulf",
+   "aliases": [
+    "Persian",
+    "Arabian Gulf",
+    "The Gulf",
+    "Gulf of Persia",
+    "Persion Gulf",
+    "Persain Gulf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gulf of Carpentaria",
+   "aliases": [
+    "Carpentaria",
+    "Gulf of Carpenteria",
+    "Carpenteria",
+    "Gulf of Carpinteria",
+    "Carpinteria"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spencer Gulf",
+   "aliases": [
+    "Spencer",
+    "Spenser Gulf",
+    "Spenser"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gulf of Aden",
+   "aliases": [
+    "Aden",
+    "Gulf of Adan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gulf of Thailand",
+   "aliases": [
+    "Thailand",
+    "Gulf of Siam",
+    "Siam",
+    "Gulf of Tailand",
+    "Gulf of Thialand"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gulf St Vincent",
+   "aliases": [
+    "St Vincent",
+    "Saint Vincent Gulf",
+    "St Vincent Gulf",
+    "Gulf of Saint Vincent",
+    "Gulf of St Vincent",
+    "St Vincents Gulf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gulf of Oman",
+   "aliases": [
+    "Oman",
+    "Gulf of Omaan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gulf of Bothnia",
+   "aliases": [
+    "Bothnia",
+    "Gulf of Bothnea",
+    "Bothnian Gulf",
+    "Bothnea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Finland",
+   "aliases": [
+    "Finland",
+    "Finnish Gulf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of California",
+   "aliases": [
+    "California",
+    "Sea of Cortez",
+    "Sea of Cortés",
+    "Gulf of Califonia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Guinea",
+   "aliases": [
+    "Guinea",
+    "Gulf of Ginea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Aqaba",
+   "aliases": [
+    "Aqaba",
+    "Gulf of Akaba",
+    "Akaba",
+    "Gulf of Eilat",
+    "Eilat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Suez",
+   "aliases": [
+    "Suez",
+    "Gulf of Sues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Tonkin",
+   "aliases": [
+    "Tonkin",
+    "Beibu Gulf",
+    "Gulf of Tonkinn",
+    "Tonkinn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Alaska",
+   "aliases": [
+    "Alaska",
+    "Gulf of Alasca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Maine",
+   "aliases": [
+    "Maine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of St Lawrence",
+   "aliases": [
+    "St Lawrence",
+    "Gulf of St Laurence",
+    "St Laurence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Riga",
+   "aliases": [
+    "Riga",
+    "Gulf of Rega"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Genoa",
+   "aliases": [
+    "Genoa",
+    "Gulf of Genova",
+    "Genova"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Taranto",
+   "aliases": [
+    "Taranto",
+    "Gulf of Tarranto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Naples",
+   "aliases": [
+    "Naples",
+    "Bay of Naples",
+    "Gulf of Napoli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Corinth",
+   "aliases": [
+    "Corinth",
+    "Corinthian Gulf",
+    "Gulf of Korinth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joseph Bonaparte Gulf",
+   "aliases": [
+    "Bonaparte Gulf",
+    "Joseph Bonaparte",
+    "Bonaparte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hauraki Gulf",
+   "aliases": [
+    "Hauraki",
+    "Tikapa Moana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Papua",
+   "aliases": [
+    "Papua",
+    "Gulf of Pappua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Sidra",
+   "aliases": [
+    "Sidra",
+    "Gulf of Sirte",
+    "Sirte",
+    "Gulf of Sirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Biscay",
+   "aliases": [
+    "Bay of Biscay",
+    "Biscay",
+    "Gulf of Gascony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Panama",
+   "aliases": [
+    "Panama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Bohai",
+   "aliases": [
+    "Bohai",
+    "Bohai Sea",
+    "Gulf of Chihli",
+    "Chihli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Mannar",
+   "aliases": [
+    "Mannar",
+    "Gulf of Manar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Khambhat",
+   "aliases": [
+    "Khambhat",
+    "Gulf of Cambay",
+    "Cambay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Kutch",
+   "aliases": [
+    "Kutch",
+    "Gulf of Kachchh",
+    "Gulf of Cutch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Lion",
+   "aliases": [
+    "Gulf of Lions",
+    "Golfe du Lion",
+    "Lion",
+    "Lions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf of Bengal",
+   "aliases": [
+    "Bay of Bengal"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "It is officially a bay, but it is as big as most gulfs, so we let it through."
+    }
+   ]
+  },
+  {
+   "answer": "Gulf of Gabès",
+   "aliases": [
+    "Gabes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Tunis",
+   "aliases": [
+    "Tunis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Hammamet",
+   "aliases": [
+    "Hammamet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Venezuela",
+   "aliases": [
+    "Venezuela",
+    "Gulf of Venezuala",
+    "Gulf of Maracaibo",
+    "Maracaibo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Honduras",
+   "aliases": [
+    "Honduras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Paria",
+   "aliases": [
+    "Paria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Darién",
+   "aliases": [
+    "Darien",
+    "Gulf of Urabá",
+    "Uraba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Guayaquil",
+   "aliases": [
+    "Guayaquil",
+    "Gulf of Guyaquil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Fonseca",
+   "aliases": [
+    "Fonseca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Nicoya",
+   "aliases": [
+    "Nicoya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Tehuantepec",
+   "aliases": [
+    "Tehuantepec",
+    "Gulf of Tehuantapec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Chiriquí",
+   "aliases": [
+    "Chiriqui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Martaban",
+   "aliases": [
+    "Martaban",
+    "Gulf of Mottama",
+    "Mottama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Ob",
+   "aliases": [
+    "Ob",
+    "Ob Bay",
+    "Gulf of Obi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Anadyr",
+   "aliases": [
+    "Anadyr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Trieste",
+   "aliases": [
+    "Trieste",
+    "Gulf of Triest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermaic Gulf",
+   "aliases": [
+    "Thermaic",
+    "Thermaikos",
+    "Gulf of Thessaloniki",
+    "Gulf of Salonika"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saronic Gulf",
+   "aliases": [
+    "Saronic",
+    "Saronikos",
+    "Gulf of Aegina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Patras",
+   "aliases": [
+    "Patras",
+    "Patraikos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Antalya",
+   "aliases": [
+    "Antalya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of İzmit",
+   "aliases": [
+    "Izmit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Bahrain",
+   "aliases": [
+    "Bahrain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Tadjoura",
+   "aliases": [
+    "Tadjoura",
+    "Gulf of Tadjourah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Van Diemen Gulf",
+   "aliases": [
+    "Van Diemen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge Gulf",
+   "aliases": [
+    "Cambridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exmouth Gulf",
+   "aliases": [
+    "Exmouth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Gdańsk",
+   "aliases": [
+    "Gdansk",
+    "Gulf of Danzig",
+    "Danzig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leyte Gulf",
+   "aliases": [
+    "Leyte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lingayen Gulf",
+   "aliases": [
+    "Lingayen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Salerno",
+   "aliases": [
+    "Salerno"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Valencia",
+   "aliases": [
+    "Valencia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Cádiz",
+   "aliases": [
+    "Cadiz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Saint-Malo",
+   "aliases": [
+    "Saint-Malo",
+    "St Malo",
+    "Gulf of St Malo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Iskenderun",
+   "aliases": [
+    "Iskenderun",
+    "Gulf of Alexandretta",
+    "Alexandretta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Boothia",
+   "aliases": [
+    "Boothia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amundsen Gulf",
+   "aliases": [
+    "Amundsen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Maud Gulf",
+   "aliases": [
+    "Queen Maud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of San Matías",
+   "aliases": [
+    "San Matias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of San Jorge",
+   "aliases": [
+    "San Jorge",
+    "Golfo San Jorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Penas",
+   "aliases": [
+    "Penas",
+    "Golfo de Penas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf of Corcovado",
+   "aliases": [
+    "Corcovado"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Batabanó",
+   "aliases": [
+    "Batabano"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Gonâve",
+   "aliases": [
+    "Gonave"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Morrosquillo",
+   "aliases": [
+    "Morrosquillo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Amatique",
+   "aliases": [
+    "Amatique"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golfo Dulce",
+   "aliases": [
+    "Dulce"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Mosquitos",
+   "aliases": [
+    "Mosquitos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Tomini",
+   "aliases": [
+    "Tomini"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Bone",
+   "aliases": [
+    "Bone",
+    "Gulf of Boni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Kvarner",
+   "aliases": [
+    "Kvarner",
+    "Quarnero"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Arta",
+   "aliases": [
+    "Arta",
+    "Ambracian Gulf"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Saros",
+   "aliases": [
+    "Saros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Edremit",
+   "aliases": [
+    "Edremit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Kalloni",
+   "aliases": [
+    "Kalloni"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Cagliari",
+   "aliases": [
+    "Cagliari"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Orosei",
+   "aliases": [
+    "Orosei"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Policastro",
+   "aliases": [
+    "Policastro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Gaeta",
+   "aliases": [
+    "Gaeta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Squillace",
+   "aliases": [
+    "Squillace"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Roses",
+   "aliases": [
+    "Roses",
+    "Golf de Roses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Morbihan",
+   "aliases": [
+    "Morbihan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kandalaksha Gulf",
+   "aliases": [
+    "Kandalaksha"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Onega Bay",
+   "aliases": [
+    "Onega",
+    "Gulf of Onega"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gulf of Masirah",
+   "aliases": [
+    "Masirah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Garabogazköl",
+   "aliases": [
+    "Kara-Bogaz-Gol",
+    "Garabogaz"
+   ],
+   "tier": 6,
+   "lore": "A gulf of the Caspian Sea in Turkmenistan so shallow and hot that it is far saltier than the sea that feeds it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bay of Fundy",
+   "reason": "A famous inlet with huge tides, but it is called a bay."
+  },
+  {
+   "answer": "Sea",
+   "aliases": [
+    "Ocean",
+    "Bay",
+    "Inlet"
+   ],
+   "reason": "A general word, not a named gulf."
+  },
+  {
+   "answer": "Gulf Stream",
+   "reason": "An ocean current, not a stretch of water in the land."
+  }
+ ],
+ "section": "Landforms and places"
+}

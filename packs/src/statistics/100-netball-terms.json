@@ -1,0 +1,1012 @@
+{
+ "id": "statistics-netball-terms",
+ "text": "Name a netball word, position or rule.",
+ "category": "sport",
+ "flavor": "A ball drops through a rusted ring on the seabed. No net, no crowd, and still somebody calls the score.",
+ "rules": "Any netball position, rule, penalty, skill, court marking or piece of netball jargon, including Australian netball terms.",
+ "answers": [
+  {
+   "answer": "Goal Shooter",
+   "aliases": [
+    "GS",
+    "Goal shoot",
+    "Goal Shootter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goal Attack",
+   "aliases": [
+    "GA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wing Attack",
+   "aliases": [
+    "WA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Centre",
+   "aliases": [
+    "C",
+    "Center"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wing Defence",
+   "aliases": [
+    "WD",
+    "Wing Defense"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goal Defence",
+   "aliases": [
+    "GD",
+    "Goal Defense"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goal Keeper",
+   "aliases": [
+    "GK",
+    "Keeper",
+    "Goal keep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Footwork",
+   "aliases": [
+    "Stepping",
+    "Steps",
+    "Travelling",
+    "Traveling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Contact",
+   "aliases": [
+    "Contacting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Obstruction",
+   "aliases": [
+    "Obstructing",
+    "Obstuction"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shooting circle",
+   "aliases": [
+    "Circle",
+    "Goal circle",
+    "The D",
+    "Semicircle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centre pass",
+   "aliases": [
+    "Center pass",
+    "Centre third pass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centre circle",
+   "aliases": [
+    "Center circle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thirds",
+   "aliases": [
+    "Centre third",
+    "Goal third",
+    "Attacking third",
+    "Defending third",
+    "Third"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transverse line",
+   "aliases": [
+    "Transverse lines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sideline",
+   "aliases": [
+    "Sidelines",
+    "Touchline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goal line",
+   "aliases": [
+    "Baseline",
+    "Back line"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goal post",
+   "aliases": [
+    "Post",
+    "Ring",
+    "Hoop",
+    "Net"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Offside",
+   "tier": 2
+  },
+  {
+   "answer": "Held ball",
+   "aliases": [
+    "Three seconds",
+    "Holding the ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Replayed ball",
+   "aliases": [
+    "Replay",
+    "Juggling",
+    "Replayed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Over a third",
+   "aliases": [
+    "Ball over a third",
+    "Over the third"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Short pass",
+   "aliases": [
+    "Too short"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penalty pass",
+   "aliases": [
+    "Penalty",
+    "Free pass",
+    "Free pass awarded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penalty shot",
+   "aliases": [
+    "Penalty shot or pass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throw-in",
+   "tier": 2
+  },
+  {
+   "answer": "Toss up",
+   "tier": 2
+  },
+  {
+   "answer": "Advantage",
+   "aliases": [
+    "Play on",
+    "Advantage play"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stand aside",
+   "aliases": [
+    "Stand beside",
+    "Standing out of play",
+    "Taking no part"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Out of court",
+   "aliases": [
+    "Out",
+    "Ball out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Intercept",
+   "aliases": [
+    "Interception",
+    "Intercepted",
+    "Intercepts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rebound",
+   "aliases": [
+    "Rebounding",
+    "Rebounds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deflection",
+   "aliases": [
+    "Deflections",
+    "Tip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turnover",
+   "aliases": [
+    "Turnovers",
+    "Gain",
+    "Gains"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pick up",
+   "tier": 2
+  },
+  {
+   "answer": "Feed",
+   "aliases": [
+    "Feeds",
+    "Feeding the circle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chest pass",
+   "aliases": [
+    "Chest passes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bounce pass",
+   "aliases": [
+    "Bounce passes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoulder pass",
+   "aliases": [
+    "Shoulder passes",
+    "Overhead pass",
+    "Lob pass",
+    "Lob",
+    "High ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shot",
+   "aliases": [
+    "Shooting",
+    "Shoot",
+    "Shots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goal",
+   "aliases": [
+    "Goals",
+    "Goal scored"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super shot",
+   "aliases": [
+    "Two-point goal",
+    "Two pointer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power Five",
+   "tier": 2
+  },
+  {
+   "answer": "Lead",
+   "aliases": [
+    "Leading",
+    "Drive",
+    "Driving"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dodge",
+   "aliases": [
+    "Dodging",
+    "Double dodge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hold",
+   "aliases": [
+    "Holding space",
+    "Holding",
+    "Front hold",
+    "Back hold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Screen",
+   "aliases": [
+    "Screening",
+    "Block",
+    "Blocking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mark",
+   "aliases": [
+    "Marking",
+    "Marked",
+    "Man on man",
+    "Player-to-player"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zone defence",
+   "aliases": [
+    "Zone",
+    "Zoning",
+    "Zone defense"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arms over",
+   "aliases": [
+    "Arm over",
+    "Over the ball",
+    "Hands over ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three feet",
+   "aliases": [
+    "0.9 metres",
+    "Three foot",
+    "90 centimetres",
+    "Distance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Landing foot",
+   "aliases": [
+    "Pivot",
+    "Pivot foot",
+    "Pivoting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umpire",
+   "aliases": [
+    "Umpires",
+    "Ump",
+    "Umpiring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whistle",
+   "tier": 2
+  },
+  {
+   "answer": "Bib",
+   "aliases": [
+    "Bibs",
+    "Position bib"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quarter",
+   "aliases": [
+    "Quarters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half time",
+   "tier": 2
+  },
+  {
+   "answer": "Quarter time",
+   "aliases": [
+    "Three-quarter time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Extra time",
+   "aliases": [
+    "Overtime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden goal",
+   "tier": 2
+  },
+  {
+   "answer": "Time out",
+   "tier": 2
+  },
+  {
+   "answer": "Rolling substitution",
+   "aliases": [
+    "Rolling subs",
+    "Substitution",
+    "Sub",
+    "Subs",
+    "Interchange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Injury time",
+   "aliases": [
+    "Blood rule",
+    "Blood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warning",
+   "aliases": [
+    "Caution"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suspension",
+   "aliases": [
+    "Suspended",
+    "Sin bin",
+    "Ordered off"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain",
+   "aliases": [
+    "Vice-captain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coach",
+   "tier": 2
+  },
+  {
+   "answer": "Bench",
+   "tier": 2
+  },
+  {
+   "answer": "Netta",
+   "aliases": [
+    "Netta netball",
+    "Fun Net",
+    "Futures",
+    "Netset Go"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diamonds",
+   "aliases": [
+    "Australian Diamonds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silver Ferns",
+   "tier": 2
+  },
+  {
+   "answer": "Roses",
+   "aliases": [
+    "England Roses",
+    "Vitality Roses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super Netball",
+   "aliases": [
+    "Suncorp Super Netball",
+    "SSN"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ANZ Championship",
+   "aliases": [
+    "ANZ Premiership"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netball World Cup",
+   "aliases": [
+    "World Cup",
+    "World Netball Championships"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Commonwealth Games",
+   "tier": 2
+  },
+  {
+   "answer": "Sixes",
+   "aliases": [
+    "Fast5",
+    "Fast Five",
+    "Fastnet",
+    "Indoor netball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walking netball",
+   "tier": 2
+  },
+  {
+   "answer": "Netball shoes",
+   "aliases": [
+    "Netball runners"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nails",
+   "aliases": [
+    "Short nails",
+    "Nail check",
+    "Jewellery check"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wingers",
+   "aliases": [
+    "Mid-courter",
+    "Mid court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shooters",
+   "aliases": [
+    "Shooting pair",
+    "Shooting circle pair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Defenders",
+   "aliases": [
+    "Defence end",
+    "Defensive end",
+    "Defence circle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shooting stats",
+   "aliases": [
+    "Percentage",
+    "Shooting percentage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Possession",
+   "aliases": [
+    "Possesion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rebalance",
+   "tier": 2
+  },
+  {
+   "answer": "Split",
+   "aliases": [
+    "Splitting the circle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Two-handed catch",
+   "aliases": [
+    "Catching",
+    "Catch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space",
+   "aliases": [
+    "Spacing",
+    "Create space"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Double play",
+   "tier": 2
+  },
+  {
+   "answer": "Lean",
+   "aliases": [
+    "Leaning",
+    "Leaning over"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Push",
+   "tier": 2
+  },
+  {
+   "answer": "Charging",
+   "aliases": [
+    "Charge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tripping",
+   "tier": 2
+  },
+  {
+   "answer": "Holding a player",
+   "tier": 2
+  },
+  {
+   "answer": "Intimidation",
+   "aliases": [
+    "Intimidating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penalty sideline",
+   "tier": 2
+  },
+  {
+   "answer": "Team sheet",
+   "aliases": [
+    "Scoresheet",
+    "Scorer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Timekeeper",
+   "tier": 2
+  },
+  {
+   "answer": "Reserve umpire",
+   "aliases": [
+    "Reserve",
+    "Bench official"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Netball Australia",
+   "tier": 2
+  },
+  {
+   "answer": "Clean take",
+   "aliases": [
+    "Clean takes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centre pass receive",
+   "aliases": [
+    "CPR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second phase",
+   "tier": 3
+  },
+  {
+   "answer": "Baseline throw-in",
+   "aliases": [
+    "Backline throw-in"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Back space",
+   "tier": 3
+  },
+  {
+   "answer": "Front cut",
+   "aliases": [
+    "Back cut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roll",
+   "aliases": [
+    "Rolling",
+    "Roll off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Run-through",
+   "aliases": [
+    "Triangle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Up and back",
+   "aliases": [
+    "Box",
+    "Box formation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Double defence",
+   "tier": 3
+  },
+  {
+   "answer": "Hands up",
+   "aliases": [
+    "Arms up"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fake",
+   "aliases": [
+    "Fakes",
+    "Dummy",
+    "Dummy pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shooting rhythm",
+   "aliases": [
+    "Shot rhythm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "One-handed shot",
+   "tier": 3
+  },
+  {
+   "answer": "Step-back shot",
+   "aliases": [
+    "Stepping shot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lean shot",
+   "aliases": [
+    "Fadeaway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "High ball rule",
+   "tier": 3
+  },
+  {
+   "answer": "Re-offer",
+   "aliases": [
+    "Reoffering"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cross-court pass",
+   "aliases": [
+    "Cross court"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skip pass",
+   "tier": 3
+  },
+  {
+   "answer": "Square-up",
+   "tier": 3
+  },
+  {
+   "answer": "Two-pointer zone",
+   "aliases": [
+    "Super shot zone",
+    "Power play zone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outer circle",
+   "aliases": [
+    "Outer ring",
+    "Inner circle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pocket",
+   "tier": 3
+  },
+  {
+   "answer": "Top of the circle",
+   "tier": 3
+  },
+  {
+   "answer": "Circle edge",
+   "aliases": [
+    "Circle edge pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centre third line",
+   "tier": 3
+  },
+  {
+   "answer": "Lead off",
+   "tier": 3
+  },
+  {
+   "answer": "Contesting",
+   "tier": 3
+  },
+  {
+   "answer": "Shadow",
+   "tier": 3
+  },
+  {
+   "answer": "Feint",
+   "tier": 3
+  },
+  {
+   "answer": "Straight lead",
+   "aliases": [
+    "Sprint lead",
+    "Diagonal lead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hard lead",
+   "tier": 3
+  },
+  {
+   "answer": "Holding the line",
+   "tier": 3
+  },
+  {
+   "answer": "Dropping off",
+   "tier": 3
+  },
+  {
+   "answer": "Channel",
+   "tier": 3
+  },
+  {
+   "answer": "Corner",
+   "tier": 3
+  },
+  {
+   "answer": "Contested ball",
+   "tier": 3
+  },
+  {
+   "answer": "Late whistle",
+   "tier": 3
+  },
+  {
+   "answer": "Infringement",
+   "aliases": [
+    "Infringing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Breaking",
+   "aliases": [
+    "Break",
+    "Breaking at the centre pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moving on",
+   "aliases": [
+    "Movement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Women's basketball",
+   "tier": 6,
+   "lore": "Netball's official name in Australia until 1970, when the national association finally switched to the name used in England."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Slam dunk",
+   "aliases": [
+    "Dribble",
+    "Dribbling"
+   ],
+   "reason": "Basketball, not netball; dribbling is not allowed."
+  },
+  {
+   "answer": "Try",
+   "aliases": [
+    "Wicket"
+   ],
+   "reason": "Wrong court, wrong ball."
+  }
+ ],
+ "section": "Stats in life"
+}

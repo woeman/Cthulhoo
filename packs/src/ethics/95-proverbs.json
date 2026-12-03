@@ -1,0 +1,1380 @@
+{
+ "id": "ethics-proverbs",
+ "text": "Name a well-known English proverb.",
+ "category": "language",
+ "flavor": "The old sailors had a saying for everything. The deep has heard them all, muttered into the dark.",
+ "rules": "Any traditional English proverb or wise saying, in its usual wording or close to it. The first half alone counts if it is clear.",
+ "answers": [
+  {
+   "answer": "Actions speak louder than words",
+   "aliases": [
+    "Actions speak louder then words",
+    "Action speaks louder than words"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Don't judge a book by its cover",
+   "aliases": [
+    "Never judge a book by its cover",
+    "Judge a book by its cover"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The early bird catches the worm",
+   "aliases": [
+    "The early bird gets the worm",
+    "Early bird"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Practice makes perfect",
+   "aliases": [
+    "Practise makes perfect",
+    "Practice make perfect"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Better late than never",
+   "aliases": [
+    "Better late then never"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Look before you leap",
+   "tier": 1
+  },
+  {
+   "answer": "Two wrongs don't make a right",
+   "aliases": [
+    "Two wrongs do not make a right"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honesty is the best policy",
+   "aliases": [
+    "Honesty is the best pollicy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Don't count your chickens before they hatch",
+   "aliases": [
+    "Don't count your chickens before they've hatched",
+    "Don't count your chickens",
+    "Never count your chickens before they hatch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Don't put all your eggs in one basket",
+   "aliases": [
+    "Don't put all your eggs in the one basket",
+    "All your eggs in one basket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Where there's a will, there's a way",
+   "aliases": [
+    "Where there is a will there is a way"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "When in Rome, do as the Romans do",
+   "aliases": [
+    "When in Rome"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "An apple a day keeps the doctor away",
+   "aliases": [
+    "An apple a day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A picture is worth a thousand words",
+   "aliases": [
+    "A picture paints a thousand words",
+    "A picture is worth 1000 words"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rome wasn't built in a day",
+   "aliases": [
+    "Rome was not built in a day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Absence makes the heart grow fonder",
+   "aliases": [
+    "Absense makes the heart grow fonder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beauty is in the eye of the beholder",
+   "aliases": [
+    "Beauty is in the eye of the beholdar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birds of a feather flock together",
+   "aliases": [
+    "Birds of a feather"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A bird in the hand is worth two in the bush",
+   "aliases": [
+    "A bird in the hand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curiosity killed the cat",
+   "aliases": [
+    "Curiosity killed the cat, satisfaction brought it back",
+    "Curiousity killed the cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Every cloud has a silver lining",
+   "aliases": [
+    "Every cloud has a silver linning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Good things come to those who wait",
+   "aliases": [
+    "Good things come to those that wait",
+    "Good things come to people who wait"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "It's no use crying over spilt milk",
+   "aliases": [
+    "Don't cry over spilt milk",
+    "No use crying over spilled milk",
+    "No use crying over spilt milk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laughter is the best medicine",
+   "tier": 2
+  },
+  {
+   "answer": "Many hands make light work",
+   "aliases": [
+    "Many hands make lite work"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money doesn't grow on trees",
+   "aliases": [
+    "Money does not grow on trees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The grass is always greener on the other side",
+   "aliases": [
+    "The grass is always greener",
+    "Grass is always greener on the other side of the fence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Too many cooks spoil the broth",
+   "aliases": [
+    "Too many cooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "You can lead a horse to water, but you can't make it drink",
+   "aliases": [
+    "Lead a horse to water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "You can't teach an old dog new tricks",
+   "aliases": [
+    "Can't teach an old dog new tricks",
+    "You cannot teach an old dog new tricks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The pen is mightier than the sword",
+   "tier": 2
+  },
+  {
+   "answer": "Slow and steady wins the race",
+   "aliases": [
+    "Slow and steady"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "If at first you don't succeed, try, try again",
+   "aliases": [
+    "If at first you don't succeed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Necessity is the mother of invention",
+   "tier": 2
+  },
+  {
+   "answer": "Out of sight, out of mind",
+   "tier": 2
+  },
+  {
+   "answer": "Two heads are better than one",
+   "aliases": [
+    "2 heads are better than one"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A penny saved is a penny earned",
+   "tier": 2
+  },
+  {
+   "answer": "Strike while the iron is hot",
+   "aliases": [
+    "Strike while the iron's hot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make hay while the sun shines",
+   "tier": 2
+  },
+  {
+   "answer": "The squeaky wheel gets the grease",
+   "aliases": [
+    "Squeaky wheel gets the oil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A stitch in time saves nine",
+   "tier": 2
+  },
+  {
+   "answer": "Don't bite the hand that feeds you",
+   "aliases": [
+    "Never bite the hand that feeds you",
+    "Bite the hand that feeds you"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "All that glitters is not gold",
+   "aliases": [
+    "All that glistens is not gold",
+    "Not all that glitters is gold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Every dog has its day",
+   "aliases": [
+    "Every dog has his day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fortune favours the brave",
+   "aliases": [
+    "Fortune favors the brave",
+    "Fortune favours the bold",
+    "Fortune favors the bold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knowledge is power",
+   "tier": 2
+  },
+  {
+   "answer": "Time is money",
+   "tier": 2
+  },
+  {
+   "answer": "Time flies when you're having fun",
+   "aliases": [
+    "Time flies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "There's no place like home",
+   "aliases": [
+    "No place like home",
+    "Home is where the heart is"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Patience is a virtue",
+   "tier": 2
+  },
+  {
+   "answer": "Easy come, easy go",
+   "tier": 2
+  },
+  {
+   "answer": "First come, first served",
+   "aliases": [
+    "First in best dressed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great minds think alike",
+   "tier": 2
+  },
+  {
+   "answer": "Haste makes waste",
+   "aliases": [
+    "More haste, less speed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ignorance is bliss",
+   "tier": 2
+  },
+  {
+   "answer": "It takes two to tango",
+   "aliases": [
+    "Takes two to tango"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Let sleeping dogs lie",
+   "aliases": [
+    "Let sleeping dogs lay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "No pain, no gain",
+   "tier": 2
+  },
+  {
+   "answer": "Silence is golden",
+   "aliases": [
+    "Speech is silver, silence is golden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Still waters run deep",
+   "tier": 2
+  },
+  {
+   "answer": "The best things in life are free",
+   "tier": 2
+  },
+  {
+   "answer": "There's no such thing as a free lunch",
+   "aliases": [
+    "No such thing as a free lunch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "What goes around comes around",
+   "tier": 2
+  },
+  {
+   "answer": "You reap what you sow",
+   "aliases": [
+    "As you sow, so shall you reap",
+    "Reap what you sow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blood is thicker than water",
+   "tier": 2
+  },
+  {
+   "answer": "Cleanliness is next to godliness",
+   "tier": 2
+  },
+  {
+   "answer": "Don't cross the bridge till you come to it",
+   "aliases": [
+    "Cross that bridge when you come to it",
+    "We'll cross that bridge when we come to it",
+    "Don't cross your bridges before you come to them"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Every little bit helps",
+   "aliases": [
+    "Every little helps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Familiarity breeds contempt",
+   "tier": 2
+  },
+  {
+   "answer": "Hope for the best, prepare for the worst",
+   "aliases": [
+    "Hope for the best and prepare for the worst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "It's better to be safe than sorry",
+   "aliases": [
+    "Better safe than sorry",
+    "Better to be safe than sorry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Learn to walk before you run",
+   "aliases": [
+    "You have to walk before you can run",
+    "Walk before you can run"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Misery loves company",
+   "tier": 2
+  },
+  {
+   "answer": "Never say never",
+   "tier": 2
+  },
+  {
+   "answer": "Nothing ventured, nothing gained",
+   "tier": 2
+  },
+  {
+   "answer": "One man's trash is another man's treasure",
+   "aliases": [
+    "One person's trash is another person's treasure",
+    "One man's rubbish is another man's treasure"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opposites attract",
+   "tier": 2
+  },
+  {
+   "answer": "Rules are made to be broken",
+   "tier": 2
+  },
+  {
+   "answer": "Seeing is believing",
+   "tier": 2
+  },
+  {
+   "answer": "The more the merrier",
+   "tier": 2
+  },
+  {
+   "answer": "There's no time like the present",
+   "aliases": [
+    "No time like the present"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Variety is the spice of life",
+   "tier": 2
+  },
+  {
+   "answer": "When the cat's away, the mice will play",
+   "aliases": [
+    "While the cat's away the mice will play"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "You can't have your cake and eat it too",
+   "aliases": [
+    "You can't have your cake and eat it",
+    "Have your cake and eat it too"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Don't put off till tomorrow what you can do today",
+   "aliases": [
+    "Never put off till tomorrow what you can do today",
+    "Don't put off until tomorrow what you can do today"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning never strikes twice",
+   "aliases": [
+    "Lightning never strikes the same place twice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "An eye for an eye",
+   "aliases": [
+    "An eye for an eye, a tooth for a tooth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Live and let live",
+   "tier": 2
+  },
+  {
+   "answer": "The bigger they are, the harder they fall",
+   "tier": 2
+  },
+  {
+   "answer": "Two's company, three's a crowd",
+   "tier": 2
+  },
+  {
+   "answer": "Where there's smoke, there's fire",
+   "aliases": [
+    "No smoke without fire",
+    "There's no smoke without fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waste not, want not",
+   "tier": 2
+  },
+  {
+   "answer": "People who live in glass houses shouldn't throw stones",
+   "aliases": [
+    "People in glass houses shouldn't throw stones",
+    "Those who live in glass houses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A watched pot never boils",
+   "tier": 2
+  },
+  {
+   "answer": "All good things must come to an end",
+   "aliases": [
+    "All good things come to an end"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "All's well that ends well",
+   "aliases": [
+    "All is well that ends well"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beggars can't be choosers",
+   "tier": 2
+  },
+  {
+   "answer": "Charity begins at home",
+   "tier": 2
+  },
+  {
+   "answer": "Don't look a gift horse in the mouth",
+   "aliases": [
+    "Never look a gift horse in the mouth",
+    "Gift horse in the mouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Love is blind",
+   "tier": 2
+  },
+  {
+   "answer": "The apple doesn't fall far from the tree",
+   "aliases": [
+    "The apple never falls far from the tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "You can't make an omelette without breaking eggs",
+   "aliases": [
+    "Can't make an omelette without breaking eggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The proof of the pudding is in the eating",
+   "aliases": [
+    "The proof is in the pudding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "A leopard can't change its spots",
+   "aliases": [
+    "A leopard cannot change its spots",
+    "Leopards don't change their spots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old habits die hard",
+   "tier": 2
+  },
+  {
+   "answer": "One good turn deserves another",
+   "tier": 2
+  },
+  {
+   "answer": "Out of the mouths of babes",
+   "tier": 2
+  },
+  {
+   "answer": "A rolling stone gathers no moss",
+   "tier": 3
+  },
+  {
+   "answer": "A friend in need is a friend indeed",
+   "tier": 3
+  },
+  {
+   "answer": "A fool and his money are soon parted",
+   "aliases": [
+    "A fool and his money"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A chain is only as strong as its weakest link",
+   "aliases": [
+    "A chain is as strong as its weakest link",
+    "Only as strong as the weakest link"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A journey of a thousand miles begins with a single step",
+   "aliases": [
+    "Journey of a thousand miles begins with one step"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A miss is as good as a mile",
+   "tier": 3
+  },
+  {
+   "answer": "Ask no questions and hear no lies",
+   "aliases": [
+    "Ask me no questions and I'll tell you no lies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bad news travels fast",
+   "aliases": [
+    "No news is good news"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barking dogs seldom bite",
+   "aliases": [
+    "His bark is worse than his bite",
+    "Bark is worse than his bite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Better the devil you know",
+   "aliases": [
+    "Better the devil you know than the devil you don't"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brevity is the soul of wit",
+   "tier": 3
+  },
+  {
+   "answer": "Children should be seen and not heard",
+   "tier": 3
+  },
+  {
+   "answer": "Clothes make the man",
+   "tier": 3
+  },
+  {
+   "answer": "Don't throw the baby out with the bathwater",
+   "aliases": [
+    "Throw the baby out with the bath water"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don't count your eggs before they're laid",
+   "tier": 3
+  },
+  {
+   "answer": "Empty vessels make the most noise",
+   "aliases": [
+    "Empty vessels make the most sound",
+    "Empty cans rattle the most"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Every man for himself",
+   "tier": 3
+  },
+  {
+   "answer": "Fine words butter no parsnips",
+   "tier": 3
+  },
+  {
+   "answer": "Forewarned is forearmed",
+   "tier": 3
+  },
+  {
+   "answer": "God helps those who help themselves",
+   "aliases": [
+    "Heaven helps those who help themselves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Half a loaf is better than none",
+   "tier": 3
+  },
+  {
+   "answer": "He who hesitates is lost",
+   "tier": 3
+  },
+  {
+   "answer": "He who laughs last laughs longest",
+   "aliases": [
+    "He who laughs last laughs best"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "If it ain't broke, don't fix it",
+   "aliases": [
+    "If it isn't broken, don't fix it"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "If the shoe fits, wear it",
+   "aliases": [
+    "If the cap fits, wear it",
+    "If the shoe fits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "In for a penny, in for a pound",
+   "tier": 3
+  },
+  {
+   "answer": "It's an ill wind that blows nobody any good",
+   "aliases": [
+    "Ill wind that blows no good"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Let bygones be bygones",
+   "tier": 3
+  },
+  {
+   "answer": "Little strokes fell great oaks",
+   "aliases": [
+    "Great oaks from little acorns grow",
+    "Mighty oaks from little acorns grow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Look after the pennies and the pounds will look after themselves",
+   "aliases": [
+    "Take care of the pennies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Might is right",
+   "aliases": [
+    "Might makes right"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Money talks",
+   "tier": 3
+  },
+  {
+   "answer": "Necessity knows no law",
+   "tier": 3
+  },
+  {
+   "answer": "Never too old to learn",
+   "aliases": [
+    "You're never too old to learn",
+    "Never too late to learn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "No man is an island",
+   "tier": 3
+  },
+  {
+   "answer": "One swallow doesn't make a summer",
+   "aliases": [
+    "One swallow does not make a summer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pride comes before a fall",
+   "aliases": [
+    "Pride goes before a fall",
+    "Pride cometh before a fall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Revenge is a dish best served cold",
+   "tier": 3
+  },
+  {
+   "answer": "The customer is always right",
+   "tier": 3
+  },
+  {
+   "answer": "The devil is in the details",
+   "aliases": [
+    "The devil's in the detail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The end justifies the means",
+   "aliases": [
+    "The ends justify the means"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The road to hell is paved with good intentions",
+   "tier": 3
+  },
+  {
+   "answer": "The way to a man's heart is through his stomach",
+   "tier": 3
+  },
+  {
+   "answer": "There are plenty more fish in the sea",
+   "aliases": [
+    "Plenty of fish in the sea",
+    "Plenty more fish in the sea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "There's more than one way to skin a cat",
+   "aliases": [
+    "More than one way to skin a cat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Truth is stranger than fiction",
+   "tier": 3
+  },
+  {
+   "answer": "What's good for the goose is good for the gander",
+   "aliases": [
+    "What's sauce for the goose is sauce for the gander",
+    "Good for the goose is good for the gander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "You are what you eat",
+   "tier": 3
+  },
+  {
+   "answer": "You can't please everyone",
+   "aliases": [
+    "You can't please everybody",
+    "You can't please all the people all the time"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "You win some, you lose some",
+   "tier": 3
+  },
+  {
+   "answer": "Youth is wasted on the young",
+   "tier": 3
+  },
+  {
+   "answer": "It's not what you know, it's who you know",
+   "aliases": [
+    "It's not what you know but who you know"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hindsight is twenty-twenty",
+   "aliases": [
+    "Hindsight is a wonderful thing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Life is what you make it",
+   "tier": 3
+  },
+  {
+   "answer": "Practise what you preach",
+   "aliases": [
+    "Practice what you preach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Talk is cheap",
+   "tier": 3
+  },
+  {
+   "answer": "The truth will out",
+   "tier": 3
+  },
+  {
+   "answer": "There's no fool like an old fool",
+   "tier": 3
+  },
+  {
+   "answer": "Tomorrow is another day",
+   "tier": 3
+  },
+  {
+   "answer": "What you don't know can't hurt you",
+   "aliases": [
+    "What you don't know won't hurt you"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "You can't get blood out of a stone",
+   "aliases": [
+    "Can't get blood from a stone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "You can't have it both ways",
+   "tier": 3
+  },
+  {
+   "answer": "Don't make a mountain out of a molehill",
+   "aliases": [
+    "Mountain out of a molehill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don't wash your dirty linen in public",
+   "aliases": [
+    "Don't air your dirty laundry in public"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The child is father of the man",
+   "tier": 3
+  },
+  {
+   "answer": "Least said, soonest mended",
+   "tier": 3
+  },
+  {
+   "answer": "Handsome is as handsome does",
+   "aliases": [
+    "Pretty is as pretty does"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Every man has his price",
+   "tier": 3
+  },
+  {
+   "answer": "Imitation is the sincerest form of flattery",
+   "aliases": [
+    "Imitation is the highest form of flattery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack of all trades, master of none",
+   "aliases": [
+    "Jack of all trades"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keep your friends close and your enemies closer",
+   "tier": 3
+  },
+  {
+   "answer": "Manners maketh man",
+   "aliases": [
+    "Manners make the man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speak softly and carry a big stick",
+   "tier": 3
+  },
+  {
+   "answer": "The best defence is a good offence",
+   "aliases": [
+    "The best defense is a good offense",
+    "Attack is the best form of defence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Time and tide wait for no man",
+   "aliases": [
+    "Time and tide wait for no one"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "United we stand, divided we fall",
+   "tier": 3
+  },
+  {
+   "answer": "You can't win them all",
+   "aliases": [
+    "You can't win 'em all"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "A cat may look at a king",
+   "tier": 4
+  },
+  {
+   "answer": "A new broom sweeps clean",
+   "aliases": [
+    "New brooms sweep clean"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "All roads lead to Rome",
+   "tier": 4
+  },
+  {
+   "answer": "April showers bring May flowers",
+   "tier": 4
+  },
+  {
+   "answer": "Cut your coat according to your cloth",
+   "tier": 4
+  },
+  {
+   "answer": "Don't teach your grandmother to suck eggs",
+   "tier": 4
+  },
+  {
+   "answer": "Every Jack has his Jill",
+   "aliases": [
+    "Every Jack has a Jill"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Give a man a fish and you feed him for a day",
+   "aliases": [
+    "Teach a man to fish",
+    "Give a man a fish"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hunger is the best sauce",
+   "tier": 4
+  },
+  {
+   "answer": "It's a long road that has no turning",
+   "aliases": [
+    "It's a long lane that has no turning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Man cannot live by bread alone",
+   "aliases": [
+    "Man does not live by bread alone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "One rotten apple spoils the barrel",
+   "aliases": [
+    "One bad apple spoils the bunch",
+    "A rotten apple spoils the barrel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red sky at night, shepherd's delight",
+   "aliases": [
+    "Red sky at night sailor's delight"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sticks and stones may break my bones",
+   "aliases": [
+    "Sticks and stones may break my bones but words will never hurt me",
+    "Sticks and stones"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The cobbler's children have no shoes",
+   "aliases": [
+    "The shoemaker's children go barefoot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "There's many a slip 'twixt cup and lip",
+   "aliases": [
+    "Many a slip twixt cup and lip",
+    "Many a slip between cup and lip"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "What can't be cured must be endured",
+   "tier": 4
+  },
+  {
+   "answer": "When the going gets tough, the tough get going",
+   "tier": 4
+  },
+  {
+   "answer": "You catch more flies with honey than with vinegar",
+   "aliases": [
+    "You catch more flies with honey",
+    "More flies with honey than vinegar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "You scratch my back and I'll scratch yours",
+   "aliases": [
+    "You scratch my back, I'll scratch yours",
+    "Scratch my back"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "A bad workman blames his tools",
+   "aliases": [
+    "A bad workman always blames his tools",
+    "Bad tradesman blames his tools"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "A trouble shared is a trouble halved",
+   "aliases": [
+    "A problem shared is a problem halved"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "After a storm comes a calm",
+   "aliases": [
+    "After the storm comes the calm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "East or west, home is best",
+   "aliases": [
+    "East west home is best"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fools rush in where angels fear to tread",
+   "aliases": [
+    "Fools rush in"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Many a true word is spoken in jest",
+   "tier": 4
+  },
+  {
+   "answer": "Self-praise is no recommendation",
+   "tier": 4
+  },
+  {
+   "answer": "The longest way round is the shortest way home",
+   "tier": 4
+  },
+  {
+   "answer": "There is honour among thieves",
+   "aliases": [
+    "Honour among thieves"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "There's a time and a place for everything",
+   "aliases": [
+    "A time and a place for everything"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fair exchange is no robbery",
+   "tier": 5
+  },
+  {
+   "answer": "Faint heart never won fair lady",
+   "tier": 5
+  },
+  {
+   "answer": "He that lies down with dogs shall rise up with fleas",
+   "aliases": [
+    "Lie down with dogs, get up with fleas",
+    "Lie down with dogs wake up with fleas"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "It's no use locking the stable door after the horse has bolted",
+   "aliases": [
+    "Shut the stable door after the horse has bolted",
+    "Locking the barn door after the horse has bolted"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Little pitchers have big ears",
+   "aliases": [
+    "Little pitchers have long ears"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Set a thief to catch a thief",
+   "aliases": [
+    "It takes a thief to catch a thief"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Softly, softly, catchee monkey",
+   "aliases": [
+    "Softly softly catchy monkey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The darkest hour is just before the dawn",
+   "aliases": [
+    "It's always darkest before the dawn",
+    "Darkest before the dawn"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "You can't make a silk purse out of a sow's ear",
+   "aliases": [
+    "Silk purse out of a sow's ear"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ne'er cast a clout till May be out",
+   "aliases": [
+    "Never cast a clout till May is out",
+    "Ne'er cast a clout"
+   ],
+   "tier": 6,
+   "lore": "An old weather proverb: do not shed your warm winter clothes (clouts) until May is over, or until the may hawthorn has flowered."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Raining cats and dogs",
+   "aliases": [
+    "Piece of cake",
+    "Under the weather",
+    "Break a leg"
+   ],
+   "reason": "That is an idiom, not a proverb giving wise advice."
+  },
+  {
+   "answer": "YOLO",
+   "aliases": [
+    "Carpe diem"
+   ],
+   "reason": "That is a motto or slogan, not a traditional English proverb."
+  }
+ ],
+ "section": "Society"
+}

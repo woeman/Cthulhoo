@@ -1,0 +1,724 @@
+{
+ "id": "law-leader-titles",
+ "text": "Name a title used by a ruler or head of a country, past or present.",
+ "category": "history",
+ "flavor": "Crowns, chains of office and very tall chairs. Even the drowned kingdoms still keep a throne warm.",
+ "rules": "Any official title of a monarch, head of state or head of government, from any country or era.",
+ "answers": [
+  {
+   "answer": "King",
+   "aliases": [
+    "Kings",
+    "Kinng"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queen",
+   "aliases": [
+    "Queeen",
+    "Qween"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "President",
+   "aliases": [
+    "Presidant",
+    "Presedent",
+    "Prez",
+    "Madam President",
+    "Mr President"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prime Minister",
+   "aliases": [
+    "PM",
+    "Prime minster",
+    "Prim minister"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emperor",
+   "aliases": [
+    "Emporer",
+    "Emperer",
+    "Empress",
+    "Emporor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pharaoh",
+   "aliases": [
+    "Pharoah",
+    "Pharao",
+    "Farrow",
+    "Pharoh",
+    "Faro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tsar",
+   "aliases": [
+    "Czar",
+    "Tzar",
+    "Csar",
+    "Tsarina",
+    "Czarina",
+    "Tsaritsa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sultan",
+   "aliases": [
+    "Sultana",
+    "Sulten"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chancellor",
+   "aliases": [
+    "Chancelor",
+    "Federal Chancellor",
+    "Bundeskanzler",
+    "Kanzler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Premier",
+   "tier": 2
+  },
+  {
+   "answer": "First Minister",
+   "tier": 2
+  },
+  {
+   "answer": "Chief Minister",
+   "tier": 2
+  },
+  {
+   "answer": "Prince",
+   "aliases": [
+    "Princess",
+    "Reigning prince",
+    "Fürst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shah",
+   "aliases": [
+    "Shahanshah",
+    "King of kings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emir",
+   "aliases": [
+    "Amir",
+    "Emeer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaiser",
+   "aliases": [
+    "Kaiserin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Khan",
+   "aliases": [
+    "Great Khan",
+    "Khagan",
+    "Kagan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caesar",
+   "aliases": [
+    "Ceasar",
+    "Cesar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mikado",
+   "aliases": [
+    "Tennō",
+    "Emperor of Japan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shogun",
+   "aliases": [
+    "Sei-i Taishōgun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rajah",
+   "aliases": [
+    "Raja",
+    "Maharaja",
+    "Maharajah",
+    "Rani",
+    "Maharani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Duke",
+   "tier": 2,
+   "aliases": [
+    "Grand Duchess"
+   ]
+  },
+  {
+   "answer": "Duke",
+   "tier": 2,
+   "aliases": [
+    "Duchess"
+   ]
+  },
+  {
+   "answer": "Archduke",
+   "tier": 2,
+   "aliases": [
+    "Archduchess"
+   ]
+  },
+  {
+   "answer": "Dictator",
+   "tier": 2
+  },
+  {
+   "answer": "Supreme Leader",
+   "tier": 2
+  },
+  {
+   "answer": "Governor-General",
+   "tier": 2,
+   "aliases": [
+    "GG"
+   ]
+  },
+  {
+   "answer": "Viceroy",
+   "tier": 2,
+   "aliases": [
+    "Vicereine"
+   ]
+  },
+  {
+   "answer": "Taoiseach",
+   "aliases": [
+    "Teeshuck",
+    "Tee-shock",
+    "Teashock",
+    "Taoiseac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doge",
+   "tier": 2
+  },
+  {
+   "answer": "Pope",
+   "aliases": [
+    "Holy Father",
+    "Supreme Pontiff",
+    "Pontiff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chief",
+   "aliases": [
+    "Paramount chief",
+    "High chief",
+    "Chieftain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monarch",
+   "aliases": [
+    "Sovereign",
+    "Ruler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regent",
+   "aliases": [
+    "Prince Regent",
+    "Regent of the realm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Protector",
+   "tier": 2
+  },
+  {
+   "answer": "Führer",
+   "aliases": [
+    "Fuehrer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duce",
+   "aliases": [
+    "Il Duce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caliph",
+   "aliases": [
+    "Khalif",
+    "Khalifa",
+    "Calif"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chairman",
+   "tier": 3
+  },
+  {
+   "answer": "Paramount leader",
+   "tier": 3
+  },
+  {
+   "answer": "General Secretary",
+   "tier": 3
+  },
+  {
+   "answer": "First Secretary",
+   "tier": 3
+  },
+  {
+   "answer": "Rahbar",
+   "tier": 3
+  },
+  {
+   "answer": "Basileus",
+   "tier": 3
+  },
+  {
+   "answer": "Autokrator",
+   "aliases": [
+    "Autocrat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archon",
+   "aliases": [
+    "Eponymous archon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tyrant",
+   "aliases": [
+    "Tyrannos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consul",
+   "aliases": [
+    "Proconsul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Augustus",
+   "aliases": [
+    "Augusta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imperator",
+   "tier": 3
+  },
+  {
+   "answer": "Princeps",
+   "tier": 3
+  },
+  {
+   "answer": "Rex",
+   "aliases": [
+    "Regina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lugal",
+   "tier": 3
+  },
+  {
+   "answer": "Ensi",
+   "tier": 3
+  },
+  {
+   "answer": "Satrap",
+   "tier": 3
+  },
+  {
+   "answer": "Sapa Inca",
+   "aliases": [
+    "Sapa Inka",
+    "Inca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tlatoani",
+   "aliases": [
+    "Huey Tlatoani",
+    "Hueyi Tlatoani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ajaw",
+   "aliases": [
+    "K'uhul Ajaw",
+    "Ahau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Negus",
+   "aliases": [
+    "Negusa Nagast",
+    "Negus Negast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mwami",
+   "tier": 3
+  },
+  {
+   "answer": "Kabaka",
+   "tier": 3
+  },
+  {
+   "answer": "Omukama",
+   "tier": 3
+  },
+  {
+   "answer": "Asantehene",
+   "tier": 3
+  },
+  {
+   "answer": "Oba",
+   "tier": 3
+  },
+  {
+   "answer": "Mansa",
+   "tier": 3
+  },
+  {
+   "answer": "Yang di-Pertuan Agong",
+   "tier": 3,
+   "aliases": [
+    "Agong"
+   ]
+  },
+  {
+   "answer": "Yang di-Pertuan Besar",
+   "tier": 3
+  },
+  {
+   "answer": "Aliʻi nui",
+   "tier": 3
+  },
+  {
+   "answer": "Ariki",
+   "tier": 3,
+   "aliases": [
+    "Ariki nui"
+   ]
+  },
+  {
+   "answer": "Tuʻi Tonga",
+   "tier": 3
+  },
+  {
+   "answer": "Padishah",
+   "tier": 3,
+   "aliases": [
+    "Padshah"
+   ]
+  },
+  {
+   "answer": "Mughal emperor",
+   "tier": 3,
+   "aliases": [
+    "Mogul emperor"
+   ]
+  },
+  {
+   "answer": "Nizam",
+   "tier": 3
+  },
+  {
+   "answer": "Nawab",
+   "tier": 3
+  },
+  {
+   "answer": "Peshwa",
+   "tier": 3
+  },
+  {
+   "answer": "Chhatrapati",
+   "tier": 3
+  },
+  {
+   "answer": "Bey",
+   "tier": 3
+  },
+  {
+   "answer": "Dey",
+   "tier": 3
+  },
+  {
+   "answer": "Pasha",
+   "tier": 3
+  },
+  {
+   "answer": "Khedive",
+   "tier": 3
+  },
+  {
+   "answer": "Hetman",
+   "tier": 3
+  },
+  {
+   "answer": "Ataman",
+   "tier": 3
+  },
+  {
+   "answer": "Voivode",
+   "tier": 3,
+   "aliases": [
+    "Voivod"
+   ]
+  },
+  {
+   "answer": "Hospodar",
+   "tier": 3
+  },
+  {
+   "answer": "Jarl",
+   "tier": 3
+  },
+  {
+   "answer": "High King",
+   "tier": 3,
+   "aliases": [
+    "Ard Rí"
+   ]
+  },
+  {
+   "answer": "Bretwalda",
+   "tier": 3
+  },
+  {
+   "answer": "Elector",
+   "tier": 3,
+   "aliases": [
+    "Prince-elector"
+   ]
+  },
+  {
+   "answer": "Prince-bishop",
+   "tier": 3
+  },
+  {
+   "answer": "Margrave",
+   "tier": 3
+  },
+  {
+   "answer": "Landgrave",
+   "tier": 3
+  },
+  {
+   "answer": "Count Palatine",
+   "tier": 3
+  },
+  {
+   "answer": "Stadtholder",
+   "tier": 3,
+   "aliases": [
+    "Stadhouder"
+   ]
+  },
+  {
+   "answer": "Grand Pensionary",
+   "tier": 3
+  },
+  {
+   "answer": "Co-Prince",
+   "aliases": [
+    "Co-prince of Andorra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gonfaloniere",
+   "tier": 3
+  },
+  {
+   "answer": "Podestà",
+   "tier": 3
+  },
+  {
+   "answer": "Signore",
+   "tier": 3
+  },
+  {
+   "answer": "Huangdi",
+   "tier": 3
+  },
+  {
+   "answer": "Son of Heaven",
+   "tier": 3,
+   "aliases": [
+    "Tianzi"
+   ]
+  },
+  {
+   "answer": "Wang",
+   "tier": 3
+  },
+  {
+   "answer": "Hwangje",
+   "tier": 3
+  },
+  {
+   "answer": "Chakravartin",
+   "tier": 3
+  },
+  {
+   "answer": "Samrat",
+   "tier": 3
+  },
+  {
+   "answer": "Federal President",
+   "aliases": [
+    "Bundespräsident"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "State President",
+   "tier": 3
+  },
+  {
+   "answer": "Captain-General",
+   "tier": 3
+  },
+  {
+   "answer": "Sheikh",
+   "aliases": [
+    "Shaikh",
+    "Sheik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imam",
+   "aliases": [
+    "Supreme Imam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dalai Lama",
+   "tier": 3
+  },
+  {
+   "answer": "Ras",
+   "tier": 3
+  },
+  {
+   "answer": "Tuanku",
+   "tier": 3
+  },
+  {
+   "answer": "Ban",
+   "aliases": [
+    "Banus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zhupan",
+   "aliases": [
+    "Župan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Knyaz",
+   "aliases": [
+    "Veliky Knyaz",
+    "Grand Prince"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sachem",
+   "aliases": [
+    "Sagamore"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Captains Regent",
+   "tier": 6,
+   "lore": "San Marino is led by two Captains Regent at once, elected every six months, a system dating back to 1243."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Knight",
+   "aliases": [
+    "Sir",
+    "Dame"
+   ],
+   "reason": "a knight is honoured by a ruler but is not a ruler"
+  },
+  {
+   "answer": "Minister",
+   "aliases": [
+    "Senator",
+    "MP"
+   ],
+   "reason": "they help run a country, but they are not its head"
+  }
+ ],
+ "section": "Government"
+}

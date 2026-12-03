@@ -1,0 +1,1097 @@
+{
+ "id": "chemistry-asteroids-and-dwarf-planets",
+ "text": "Name an asteroid or dwarf planet.",
+ "category": "science",
+ "flavor": "Cold rocks tumbling in the dark between the worlds. One of them is always heading somewhere new.",
+ "rules": "Any named asteroid, dwarf planet, Kuiper belt object or other minor planet of our Solar System. Moons and comets do not count.",
+ "answers": [
+  {
+   "answer": "Pluto",
+   "aliases": [
+    "Ploto",
+    "Pluto dwarf planet",
+    "134340 Pluto"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ceres",
+   "aliases": [
+    "1 Ceres",
+    "Seres",
+    "Ceres dwarf planet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eris",
+   "aliases": [
+    "136199 Eris",
+    "Erris",
+    "Xena"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vesta",
+   "aliases": [
+    "4 Vesta",
+    "Vesta asteroid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bennu",
+   "aliases": [
+    "101955 Bennu",
+    "Benu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apophis",
+   "aliases": [
+    "99942 Apophis",
+    "Apofis",
+    "Apophys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Haumea",
+   "aliases": [
+    "136108 Haumea",
+    "Hamea",
+    "Haumia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Makemake",
+   "aliases": [
+    "136472 Makemake",
+    "Makemaki"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pallas",
+   "aliases": [
+    "2 Pallas",
+    "Palas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juno",
+   "aliases": [
+    "3 Juno",
+    "Juno asteroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hygiea",
+   "aliases": [
+    "10 Hygiea",
+    "Hygeia",
+    "Hygiea asteroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eros",
+   "aliases": [
+    "433 Eros",
+    "Eros asteroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ida",
+   "aliases": [
+    "243 Ida",
+    "Ida and Dactyl",
+    "Ida asteroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gaspra",
+   "aliases": [
+    "951 Gaspra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mathilde",
+   "aliases": [
+    "253 Mathilde"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Itokawa",
+   "aliases": [
+    "25143 Itokawa",
+    "Itakawa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ryugu",
+   "aliases": [
+    "162173 Ryugu",
+    "Ryuugu",
+    "Riugu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Didymos",
+   "aliases": [
+    "65803 Didymos",
+    "Didimos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dimorphos",
+   "aliases": [
+    "Dimorphus",
+    "Dimorfos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Psyche",
+   "aliases": [
+    "16 Psyche",
+    "Psyche asteroid",
+    "Psychy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lutetia",
+   "aliases": [
+    "21 Lutetia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Šteins",
+   "aliases": [
+    "2867 Šteins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arrokoth",
+   "aliases": [
+    "Ultima Thule",
+    "486958 Arrokoth",
+    "Arokoth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sedna",
+   "aliases": [
+    "90377 Sedna",
+    "Sedna planetoid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quaoar",
+   "aliases": [
+    "50000 Quaoar",
+    "Kwaoar",
+    "Quaor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gonggong",
+   "aliases": [
+    "225088 Gonggong",
+    "2007 OR10",
+    "Snow White"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orcus",
+   "aliases": [
+    "90482 Orcus",
+    "Orkus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varuna",
+   "aliases": [
+    "20000 Varuna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ixion",
+   "aliases": [
+    "28978 Ixion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salacia",
+   "aliases": [
+    "120347 Salacia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Varda",
+   "aliases": [
+    "174567 Varda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chiron",
+   "aliases": [
+    "2060 Chiron",
+    "Kiron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toutatis",
+   "aliases": [
+    "4179 Toutatis",
+    "Tutatis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icarus",
+   "aliases": [
+    "1566 Icarus",
+    "Ikarus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phaethon",
+   "aliases": [
+    "3200 Phaethon",
+    "Phaeton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florence",
+   "aliases": [
+    "3122 Florence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kleopatra",
+   "aliases": [
+    "216 Kleopatra",
+    "Cleopatra asteroid",
+    "Dog-bone asteroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hektor",
+   "aliases": [
+    "624 Hektor",
+    "Hector asteroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Patroclus",
+   "aliases": [
+    "617 Patroclus",
+    "Patroclus and Menoetius",
+    "Menoetius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eurybates",
+   "aliases": [
+    "3548 Eurybates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polymele",
+   "aliases": [
+    "15094 Polymele"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leucus",
+   "aliases": [
+    "11351 Leucus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orus",
+   "aliases": [
+    "21900 Orus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinkinesh",
+   "aliases": [
+    "152830 Dinkinesh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donaldjohanson",
+   "aliases": [
+    "52246 Donaldjohanson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annefrank",
+   "aliases": [
+    "5535 Annefrank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Braille",
+   "aliases": [
+    "9969 Braille"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interamnia",
+   "aliases": [
+    "704 Interamnia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Davida",
+   "aliases": [
+    "511 Davida"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Europa asteroid",
+   "aliases": [
+    "52 Europa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hebe",
+   "aliases": [
+    "6 Hebe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iris",
+   "aliases": [
+    "7 Iris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flora",
+   "aliases": [
+    "8 Flora"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metis",
+   "aliases": [
+    "9 Metis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Astraea",
+   "aliases": [
+    "5 Astraea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parthenope",
+   "aliases": [
+    "11 Parthenope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Victoria",
+   "aliases": [
+    "12 Victoria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egeria",
+   "aliases": [
+    "13 Egeria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eunomia",
+   "aliases": [
+    "15 Eunomia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sylvia",
+   "aliases": [
+    "87 Sylvia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camilla",
+   "aliases": [
+    "107 Camilla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cybele",
+   "aliases": [
+    "65 Cybele"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hermes",
+   "aliases": [
+    "69230 Hermes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geographos",
+   "aliases": [
+    "1620 Geographos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Castalia",
+   "aliases": [
+    "4769 Castalia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cruithne",
+   "aliases": [
+    "3753 Cruithne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kamoʻoalewa",
+   "aliases": [
+    "469219 Kamoʻoalewa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "2024 YR4",
+   "aliases": [
+    "YR4"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oumuamua",
+   "aliases": [
+    "1I/2017 U1"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A visitor from another star, not one of our own, but it was first logged as an asteroid. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hidalgo",
+   "aliases": [
+    "944 Hidalgo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amor",
+   "aliases": [
+    "1221 Amor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apollo asteroid",
+   "aliases": [
+    "1862 Apollo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aten",
+   "aliases": [
+    "2062 Aten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atira",
+   "aliases": [
+    "163693 Atira"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ganymed",
+   "aliases": [
+    "1036 Ganymed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Betulia",
+   "aliases": [
+    "1580 Betulia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nereus",
+   "aliases": [
+    "4660 Nereus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golevka",
+   "aliases": [
+    "6489 Golevka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacchus",
+   "aliases": [
+    "2063 Bacchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kalliope",
+   "aliases": [
+    "22 Kalliope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thalia",
+   "aliases": [
+    "23 Thalia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Themis",
+   "aliases": [
+    "24 Themis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phocaea",
+   "aliases": [
+    "25 Phocaea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proserpina",
+   "aliases": [
+    "26 Proserpina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euterpe",
+   "aliases": [
+    "27 Euterpe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellona",
+   "aliases": [
+    "28 Bellona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amphitrite",
+   "aliases": [
+    "29 Amphitrite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urania",
+   "aliases": [
+    "30 Urania"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euphrosyne",
+   "aliases": [
+    "31 Euphrosyne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Massalia",
+   "aliases": [
+    "20 Massalia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fortuna",
+   "aliases": [
+    "19 Fortuna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melpomene",
+   "aliases": [
+    "18 Melpomene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thetis",
+   "aliases": [
+    "17 Thetis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Irene",
+   "aliases": [
+    "14 Irene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doris",
+   "aliases": [
+    "48 Doris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pales",
+   "aliases": [
+    "49 Pales"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bamberga",
+   "aliases": [
+    "324 Bamberga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herculina",
+   "aliases": [
+    "532 Herculina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antiope",
+   "aliases": [
+    "90 Antiope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elektra",
+   "aliases": [
+    "130 Elektra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hermione",
+   "aliases": [
+    "121 Hermione"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huya",
+   "aliases": [
+    "38628 Huya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chaos",
+   "aliases": [
+    "19521 Chaos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhadamanthus",
+   "aliases": [
+    "38083 Rhadamanthus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Typhon",
+   "aliases": [
+    "42355 Typhon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pholus",
+   "aliases": [
+    "5145 Pholus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chariklo",
+   "aliases": [
+    "10199 Chariklo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nessus",
+   "aliases": [
+    "7066 Nessus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asbolus",
+   "aliases": [
+    "8405 Asbolus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dziewanna",
+   "aliases": [
+    "471143 Dziewanna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sila-Nunam",
+   "aliases": [
+    "79360 Sila-Nunam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albion",
+   "aliases": [
+    "15760 Albion",
+    "1992 QB1"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leleākūhonua",
+   "aliases": [
+    "The Goblin",
+    "2015 TG387"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Farout",
+   "aliases": [
+    "2018 VG18"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Farfarout",
+   "aliases": [
+    "2018 AG37"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lempo",
+   "aliases": [
+    "47171 Lempo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Altjira",
+   "aliases": [
+    "148780 Altjira"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Logos",
+   "aliases": [
+    "58534 Logos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ceto",
+   "aliases": [
+    "65489 Ceto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borasisi",
+   "aliases": [
+    "66652 Borasisi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teharonhiawako",
+   "aliases": [
+    "88611 Teharonhiawako"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achilles",
+   "aliases": [
+    "588 Achilles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agamemnon",
+   "aliases": [
+    "911 Agamemnon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ajax asteroid",
+   "aliases": [
+    "1404 Ajax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Odysseus asteroid",
+   "aliases": [
+    "1143 Odysseus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diomedes",
+   "aliases": [
+    "1437 Diomedes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Priamus",
+   "aliases": [
+    "884 Priamus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aeneas",
+   "aliases": [
+    "1172 Aeneas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Troilus",
+   "aliases": [
+    "1208 Troilus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eureka",
+   "aliases": [
+    "5261 Eureka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ra-Shalom",
+   "aliases": [
+    "2100 Ra-Shalom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midas",
+   "aliases": [
+    "1981 Midas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hathor",
+   "aliases": [
+    "2340 Hathor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tantalus",
+   "aliases": [
+    "2102 Tantalus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oljato",
+   "aliases": [
+    "2201 Oljato"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wilson-Harrington",
+   "aliases": [
+    "4015 Wilson-Harrington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duende",
+   "aliases": [
+    "2012 DA14",
+    "367943 Duende"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "2008 TC3",
+   "aliases": [
+    "Almahata Sitta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "1998 KY26",
+   "aliases": [
+    "KY26"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr. Spock",
+   "aliases": [
+    "2309 Mr. Spock",
+    "Mr Spock asteroid"
+   ],
+   "tier": 6,
+   "lore": "A real main-belt asteroid named after its discoverer's cat, who was in turn named after the Star Trek character."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Comet",
+   "aliases": [
+    "Halley's Comet",
+    "Halley",
+    "Hale-Bopp",
+    "Shoemaker-Levy 9"
+   ],
+   "reason": "A comet has a tail of gas and dust. The deep wants an asteroid or dwarf planet."
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Phobos",
+    "Deimos",
+    "Charon",
+    "Titan",
+    "Europa moon"
+   ],
+   "reason": "A moon that circles a planet, not an asteroid on its own path."
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "Jupiter",
+    "Earth",
+    "Neptune",
+    "Saturn"
+   ],
+   "reason": "A full planet, not an asteroid or dwarf planet."
+  },
+  {
+   "answer": "Meteor",
+   "aliases": [
+    "Meteorite",
+    "Shooting star",
+    "Asteroid belt",
+    "Kuiper belt"
+   ],
+   "reason": "Which one? The deep wants a named rock."
+  },
+  {
+   "answer": "Planet X",
+   "aliases": [
+    "Nibiru",
+    "B-612",
+    "Asteroid B-612",
+    "Krypton"
+   ],
+   "reason": "A world from a theory or a story, not a real minor planet."
+  }
+ ],
+ "section": "Physical science"
+}

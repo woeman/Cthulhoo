@@ -1,0 +1,650 @@
+{
+ "id": "biology-male-and-female-animals",
+ "text": "Name a special word for a male or female animal.",
+ "category": "language",
+ "flavor": "Every creature down here has two names, one for him and one for her. The deep knows both.",
+ "rules": "Any English word that means specifically the male or the female of an animal kind, like the words for a boy or girl horse.",
+ "answers": [
+  {
+   "answer": "Bull",
+   "aliases": [
+    "Bulls",
+    "Bul",
+    "Bull elephant",
+    "Bull whale",
+    "Bull seal",
+    "Bull moose",
+    "Bull giraffe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Cow elephant",
+    "Cow whale",
+    "Cow seal",
+    "Cow moose",
+    "Cow giraffe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mare",
+   "aliases": [
+    "Mares",
+    "Mair",
+    "Broodmare"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stallion",
+   "aliases": [
+    "Stallions",
+    "Stalion",
+    "Stallian",
+    "Stalian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rooster",
+   "aliases": [
+    "Roosters",
+    "Roster",
+    "Rooester"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hen",
+   "aliases": [
+    "Hens",
+    "Hen bird",
+    "Turkey hen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ram",
+   "aliases": [
+    "Rams",
+    "Ram lamb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ewe",
+   "aliases": [
+    "Ewes",
+    "Yew",
+    "Yoe",
+    "Ewe lamb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sow",
+   "aliases": [
+    "Sows",
+    "Sow badger",
+    "Sow hedgehog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boar",
+   "aliases": [
+    "Boars",
+    "Bore",
+    "Boar badger",
+    "Boar hedgehog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doe",
+   "aliases": [
+    "Does",
+    "Dough",
+    "Doe rabbit",
+    "Doe goat",
+    "Doe hare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buck",
+   "aliases": [
+    "Bucks",
+    "Buck rabbit",
+    "Buck goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stag",
+   "aliases": [
+    "Stags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hind",
+   "aliases": [
+    "Hinds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vixen",
+   "aliases": [
+    "Vixens",
+    "Vixon",
+    "Vixxen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drake",
+   "aliases": [
+    "Drakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gander",
+   "aliases": [
+    "Ganders",
+    "Gandar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goose",
+   "aliases": [
+    "Geese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lioness",
+   "aliases": [
+    "Lionesses",
+    "Lionness",
+    "Lionnes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tigress",
+   "aliases": [
+    "Tigresses",
+    "Tigeress",
+    "Tigris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockerel",
+   "aliases": [
+    "Cockerels",
+    "Cockrel",
+    "Cockeral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cock",
+   "aliases": [
+    "Cocks",
+    "Cock bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Billy goat",
+   "aliases": [
+    "Billy",
+    "Billie goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanny goat",
+   "aliases": [
+    "Nanny",
+    "Nannie goat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tomcat",
+   "aliases": [
+    "Tom",
+    "Toms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen",
+   "aliases": [
+    "Queens",
+    "Queen cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "aliases": [
+    "Jackass",
+    "Jacks",
+    "Jack donkey",
+    "Jack hare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jenny",
+   "aliases": [
+    "Jennet",
+    "Jennies",
+    "Jenny donkey",
+    "Jenney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colt",
+   "aliases": [
+    "Colts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Filly",
+   "aliases": [
+    "Fillies",
+    "Filley",
+    "Filli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gelding",
+   "aliases": [
+    "Geldings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Dog fox",
+    "Dog otter",
+    "Dog wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ox",
+   "aliases": [
+    "Oxen",
+    "Bullock",
+    "Steer",
+    "Bullocks",
+    "Steers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heifer",
+   "aliases": [
+    "Heifers",
+    "Hefer",
+    "Heffer",
+    "Heiffer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drone",
+   "aliases": [
+    "Drones",
+    "Drone bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queen bee",
+   "aliases": [
+    "Queen ant",
+    "Queen wasp",
+    "Queen termite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cob",
+   "aliases": [
+    "Cobs",
+    "Cob swan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Pens",
+    "Pen swan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peacocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peahen",
+   "aliases": [
+    "Peahens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boomer",
+   "aliases": [
+    "Boomers",
+    "Old man kangaroo",
+    "Big red boomer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flyer",
+   "aliases": [
+    "Flier",
+    "Flyers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wether",
+   "aliases": [
+    "Wethers",
+    "Weather"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hog",
+   "aliases": [
+    "Hogs",
+    "Barrow",
+    "Barrows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gilt",
+   "aliases": [
+    "Gilts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tup",
+   "aliases": [
+    "Tups"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hob",
+   "aliases": [
+    "Hobs",
+    "Hob ferret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jill",
+   "aliases": [
+    "Jills",
+    "Jill ferret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bitch",
+   "aliases": [
+    "Bitches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sire",
+   "tier": 3,
+   "aliases": [
+    "Sires"
+   ]
+  },
+  {
+   "answer": "Dam",
+   "tier": 3,
+   "aliases": [
+    "Dams"
+   ]
+  },
+  {
+   "answer": "Capon",
+   "aliases": [
+    "Capons",
+    "Caypon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pullet",
+   "aliases": [
+    "Pullets",
+    "Pulet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiercel",
+   "aliases": [
+    "Tercel",
+    "Tiercels",
+    "Tercels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falcon",
+   "aliases": [
+    "Falcons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gobbler",
+   "aliases": [
+    "Gobblers",
+    "Tom turkey",
+    "Stag turkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gib",
+   "aliases": [
+    "Gib cat",
+    "Gibs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Molly",
+   "aliases": [
+    "Mollie",
+    "Molly cat",
+    "Molly mule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "She-wolf",
+   "tier": 3
+  },
+  {
+   "answer": "Stud",
+   "aliases": [
+    "Studs",
+    "Stud horse",
+    "Stud bull"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hart",
+   "aliases": [
+    "Harts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brocket",
+   "aliases": [
+    "Brockets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leopardess",
+   "aliases": [
+    "Leopardesses"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sorrel",
+   "aliases": [
+    "Sorel",
+    "Sorels"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gimmer",
+   "aliases": [
+    "Gimmers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rig",
+   "aliases": [
+    "Ridgling",
+    "Ridgeling",
+    "Rigs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Grimalkin",
+   "tier": 5
+  },
+  {
+   "answer": "John",
+   "aliases": [
+    "John mule"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poularde",
+   "aliases": [
+    "Poulard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pricket",
+   "aliases": [
+    "Prickets"
+   ],
+   "tier": 6,
+   "lore": "A male fallow deer in its second year, named for the single unbranched spikes of its first antlers."
+  },
+  {
+   "answer": "Freemartin",
+   "tier": 6,
+   "lore": "A heifer born as twin to a bull calf, usually unable to breed because she shared her brother's hormones before birth."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Kitten",
+   "aliases": [
+    "Puppy",
+    "Calf",
+    "Cub",
+    "Foal",
+    "Lamb",
+    "Piglet",
+    "Chick",
+    "Joey"
+   ],
+   "reason": "That is a baby, not a word for male or female."
+  },
+  {
+   "answer": "Herd",
+   "aliases": [
+    "Flock",
+    "Pride",
+    "Pack"
+   ],
+   "reason": "That is a group of animals, not a male or a female."
+  },
+  {
+   "answer": "Horse",
+   "aliases": [
+    "Sheep",
+    "Pig",
+    "Chicken",
+    "Peafowl"
+   ],
+   "reason": "That is the whole animal kind, not just the male or the female."
+  }
+ ],
+ "section": "Animals"
+}

@@ -1,0 +1,1008 @@
+{
+ "id": "marketing-watch-brands",
+ "text": "Name a watch brand or watchmaker.",
+ "category": "misc",
+ "flavor": "Tick, tick, tick, even under crushing pressure. Divers' watches are rated to depths no diver should reach.",
+ "rules": "Any real brand or company that makes wristwatches, pocket watches or smartwatches, past or present.",
+ "answers": [
+  {
+   "answer": "Rolex",
+   "aliases": [
+    "Roleks",
+    "Rollex",
+    "Rolax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Casio",
+   "aliases": [
+    "G-Shock",
+    "Cassio",
+    "Casio G-Shock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Omega",
+   "aliases": [
+    "Omega Seamaster",
+    "Omaga"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swatch",
+   "aliases": [
+    "Swatch Group",
+    "Swach"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seiko",
+   "aliases": [
+    "Siko",
+    "Seiko Watch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Apple Watch",
+   "aliases": [
+    "Apple",
+    "iWatch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fossil",
+   "aliases": [
+    "Fossil Group"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tag Heuer",
+   "aliases": [
+    "Tag",
+    "Heuer",
+    "Tag Hoyer",
+    "Tag Hueur"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Citizen",
+   "aliases": [
+    "Citizen Watch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Timex",
+   "tier": 2
+  },
+  {
+   "answer": "Patek Philippe",
+   "aliases": [
+    "Patek",
+    "Patek Phillipe",
+    "Patek Philip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Audemars Piguet",
+   "aliases": [
+    "AP",
+    "Audemar Piguet",
+    "Audemars Pigeut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cartier",
+   "tier": 2
+  },
+  {
+   "answer": "Breitling",
+   "aliases": [
+    "Brietling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tissot",
+   "tier": 2
+  },
+  {
+   "answer": "Longines",
+   "tier": 2
+  },
+  {
+   "answer": "Hublot",
+   "aliases": [
+    "Hublo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IWC",
+   "aliases": [
+    "IWC Schaffhausen",
+    "International Watch Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tudor",
+   "tier": 2
+  },
+  {
+   "answer": "Garmin",
+   "tier": 2
+  },
+  {
+   "answer": "Fitbit",
+   "tier": 2
+  },
+  {
+   "answer": "Samsung Galaxy Watch",
+   "aliases": [
+    "Samsung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Wellington",
+   "aliases": [
+    "DW"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Kors",
+   "tier": 2
+  },
+  {
+   "answer": "Guess",
+   "tier": 2
+  },
+  {
+   "answer": "Armani",
+   "aliases": [
+    "Emporio Armani"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hugo Boss",
+   "aliases": [
+    "Boss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tommy Hilfiger",
+   "tier": 2
+  },
+  {
+   "answer": "Calvin Klein",
+   "aliases": [
+    "CK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orient",
+   "aliases": [
+    "Orient Star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bulova",
+   "tier": 2
+  },
+  {
+   "answer": "Hamilton",
+   "tier": 2
+  },
+  {
+   "answer": "Rado",
+   "tier": 2
+  },
+  {
+   "answer": "Raymond Weil",
+   "tier": 3
+  },
+  {
+   "answer": "Movado",
+   "tier": 2
+  },
+  {
+   "answer": "Oris",
+   "tier": 2
+  },
+  {
+   "answer": "Panerai",
+   "aliases": [
+    "Officine Panerai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaeger-LeCoultre",
+   "aliases": [
+    "JLC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vacheron Constantin",
+   "aliases": [
+    "Vacheron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breguet",
+   "tier": 2
+  },
+  {
+   "answer": "Blancpain",
+   "tier": 3
+  },
+  {
+   "answer": "Zenith",
+   "tier": 3
+  },
+  {
+   "answer": "Richard Mille",
+   "tier": 2
+  },
+  {
+   "answer": "Chopard",
+   "tier": 2
+  },
+  {
+   "answer": "Bell & Ross",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Seiko",
+   "tier": 2
+  },
+  {
+   "answer": "Huawei Watch",
+   "aliases": [
+    "Huawei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xiaomi",
+   "aliases": [
+    "Mi Band",
+    "Amazfit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polar",
+   "tier": 3
+  },
+  {
+   "answer": "Suunto",
+   "tier": 2
+  },
+  {
+   "answer": "Whoop",
+   "tier": 3
+  },
+  {
+   "answer": "Coros",
+   "tier": 3
+  },
+  {
+   "answer": "Pebble",
+   "tier": 2
+  },
+  {
+   "answer": "Nixon",
+   "tier": 3
+  },
+  {
+   "answer": "Skagen",
+   "tier": 3
+  },
+  {
+   "answer": "Diesel",
+   "tier": 3
+  },
+  {
+   "answer": "Invicta",
+   "tier": 2
+  },
+  {
+   "answer": "Sekonda",
+   "tier": 3
+  },
+  {
+   "answer": "Accurist",
+   "tier": 3
+  },
+  {
+   "answer": "Rotary",
+   "tier": 3
+  },
+  {
+   "answer": "Lorus",
+   "tier": 3
+  },
+  {
+   "answer": "Pulsar",
+   "tier": 3
+  },
+  {
+   "answer": "Swiss Military Hanowa",
+   "aliases": [
+    "Swiss Military"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victorinox",
+   "aliases": [
+    "Swiss Army"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mido",
+   "tier": 3
+  },
+  {
+   "answer": "Certina",
+   "tier": 3
+  },
+  {
+   "answer": "Frédérique Constant",
+   "tier": 3
+  },
+  {
+   "answer": "Maurice Lacroix",
+   "tier": 3
+  },
+  {
+   "answer": "Baume & Mercier",
+   "aliases": [
+    "Baume et Mercier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montblanc",
+   "tier": 2
+  },
+  {
+   "answer": "Ulysse Nardin",
+   "tier": 3
+  },
+  {
+   "answer": "Girard-Perregaux",
+   "tier": 3
+  },
+  {
+   "answer": "A. Lange & Söhne",
+   "aliases": [
+    "Lange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glashütte Original",
+   "tier": 3
+  },
+  {
+   "answer": "Nomos",
+   "aliases": [
+    "Nomos Glashütte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sinn",
+   "tier": 3
+  },
+  {
+   "answer": "Junghans",
+   "tier": 3
+  },
+  {
+   "answer": "Stowa",
+   "tier": 3
+  },
+  {
+   "answer": "Laco",
+   "tier": 3
+  },
+  {
+   "answer": "Tutima",
+   "tier": 3
+  },
+  {
+   "answer": "Damasko",
+   "tier": 3
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Ball Watch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shinola",
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Ward",
+   "tier": 3
+  },
+  {
+   "answer": "Bremont",
+   "tier": 3
+  },
+  {
+   "answer": "Smiths",
+   "aliases": [
+    "Smiths Watches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vostok",
+   "tier": 3
+  },
+  {
+   "answer": "Raketa",
+   "tier": 3
+  },
+  {
+   "answer": "Poljot",
+   "tier": 3
+  },
+  {
+   "answer": "Pobeda",
+   "tier": 3
+  },
+  {
+   "answer": "Sturmanskie",
+   "tier": 3
+  },
+  {
+   "answer": "Seagull",
+   "aliases": [
+    "Tianjin Seagull"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fiyta",
+   "tier": 3
+  },
+  {
+   "answer": "HMT",
+   "tier": 3
+  },
+  {
+   "answer": "Titan",
+   "tier": 3
+  },
+  {
+   "answer": "Fastrack",
+   "tier": 3
+  },
+  {
+   "answer": "Sonata",
+   "tier": 3
+  },
+  {
+   "answer": "Tiffany & Co",
+   "aliases": [
+    "Tiffany"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bvlgari",
+   "aliases": [
+    "Bulgari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piaget",
+   "tier": 3
+  },
+  {
+   "answer": "Harry Winston",
+   "tier": 3
+  },
+  {
+   "answer": "Van Cleef & Arpels",
+   "tier": 3
+  },
+  {
+   "answer": "Graff",
+   "tier": 3
+  },
+  {
+   "answer": "Hermès",
+   "tier": 3
+  },
+  {
+   "answer": "Chanel",
+   "tier": 3
+  },
+  {
+   "answer": "Louis Vuitton",
+   "tier": 3
+  },
+  {
+   "answer": "Dior",
+   "tier": 3
+  },
+  {
+   "answer": "Gucci",
+   "tier": 3
+  },
+  {
+   "answer": "Versace",
+   "tier": 3
+  },
+  {
+   "answer": "Fendi",
+   "tier": 3
+  },
+  {
+   "answer": "H. Moser & Cie",
+   "aliases": [
+    "Moser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "F.P. Journe",
+   "tier": 3
+  },
+  {
+   "answer": "MB&F",
+   "tier": 3
+  },
+  {
+   "answer": "Greubel Forsey",
+   "tier": 3
+  },
+  {
+   "answer": "Urwerk",
+   "tier": 3
+  },
+  {
+   "answer": "Romain Jerome",
+   "tier": 3
+  },
+  {
+   "answer": "Jacob & Co",
+   "tier": 3
+  },
+  {
+   "answer": "Franck Muller",
+   "tier": 3
+  },
+  {
+   "answer": "Roger Dubuis",
+   "tier": 3
+  },
+  {
+   "answer": "Parmigiani",
+   "aliases": [
+    "Parmigiani Fleurier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corum",
+   "tier": 3
+  },
+  {
+   "answer": "Ebel",
+   "tier": 3
+  },
+  {
+   "answer": "Eterna",
+   "tier": 3
+  },
+  {
+   "answer": "Doxa",
+   "tier": 3
+  },
+  {
+   "answer": "Fortis",
+   "tier": 3
+  },
+  {
+   "answer": "Alpina",
+   "tier": 3
+  },
+  {
+   "answer": "Edox",
+   "tier": 3
+  },
+  {
+   "answer": "Enicar",
+   "tier": 3
+  },
+  {
+   "answer": "Universal Genève",
+   "tier": 3
+  },
+  {
+   "answer": "Gallet",
+   "tier": 3
+  },
+  {
+   "answer": "Vulcain",
+   "tier": 3
+  },
+  {
+   "answer": "Favre-Leuba",
+   "tier": 3
+  },
+  {
+   "answer": "Wittnauer",
+   "tier": 3
+  },
+  {
+   "answer": "Benrus",
+   "tier": 3
+  },
+  {
+   "answer": "Elgin",
+   "tier": 3
+  },
+  {
+   "answer": "Waltham",
+   "tier": 3
+  },
+  {
+   "answer": "Illinois Watch Company",
+   "aliases": [
+    "Illinois"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gruen",
+   "tier": 3
+  },
+  {
+   "answer": "Westclox",
+   "tier": 3
+  },
+  {
+   "answer": "Ingersoll",
+   "tier": 3
+  },
+  {
+   "answer": "Waterbury Clock Company",
+   "aliases": [
+    "Waterbury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Accutron",
+   "tier": 3
+  },
+  {
+   "answer": "Zodiac",
+   "tier": 3
+  },
+  {
+   "answer": "Glycine",
+   "tier": 3
+  },
+  {
+   "answer": "Squale",
+   "tier": 3
+  },
+  {
+   "answer": "Credor",
+   "tier": 3
+  },
+  {
+   "answer": "King Seiko",
+   "tier": 3
+  },
+  {
+   "answer": "Ricoh",
+   "tier": 3
+  },
+  {
+   "answer": "Tokyo Flash",
+   "tier": 3
+  },
+  {
+   "answer": "Vincero",
+   "tier": 3
+  },
+  {
+   "answer": "MVMT",
+   "tier": 3
+  },
+  {
+   "answer": "Komono",
+   "tier": 3
+  },
+  {
+   "answer": "Cluse",
+   "tier": 3
+  },
+  {
+   "answer": "Olivia Burton",
+   "tier": 3
+  },
+  {
+   "answer": "Kate Spade",
+   "tier": 3
+  },
+  {
+   "answer": "Marc Jacobs",
+   "tier": 3
+  },
+  {
+   "answer": "Ted Baker",
+   "tier": 3
+  },
+  {
+   "answer": "Police",
+   "tier": 3
+  },
+  {
+   "answer": "Superdry",
+   "tier": 3
+  },
+  {
+   "answer": "Swarovski",
+   "tier": 3
+  },
+  {
+   "answer": "Pandora",
+   "tier": 3
+  },
+  {
+   "answer": "Lacoste",
+   "tier": 3
+  },
+  {
+   "answer": "Boccia",
+   "tier": 3
+  },
+  {
+   "answer": "Braun",
+   "tier": 3
+  },
+  {
+   "answer": "Withings",
+   "tier": 3
+  },
+  {
+   "answer": "Mobvoi",
+   "aliases": [
+    "TicWatch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oppo Watch",
+   "aliases": [
+    "Oppo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Google Pixel Watch",
+   "aliases": [
+    "Pixel Watch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flik Flak",
+   "tier": 3
+  },
+  {
+   "answer": "Q&Q",
+   "tier": 3
+  },
+  {
+   "answer": "Spinnaker",
+   "tier": 3
+  },
+  {
+   "answer": "Duxot",
+   "tier": 3
+  },
+  {
+   "answer": "Dan Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Baltic",
+   "tier": 3
+  },
+  {
+   "answer": "Farer",
+   "tier": 3
+  },
+  {
+   "answer": "Unimatic",
+   "tier": 3
+  },
+  {
+   "answer": "Zelos",
+   "tier": 3
+  },
+  {
+   "answer": "Halios",
+   "tier": 3
+  },
+  {
+   "answer": "Nodus",
+   "tier": 3
+  },
+  {
+   "answer": "Lorier",
+   "tier": 3
+  },
+  {
+   "answer": "Steinhart",
+   "tier": 3
+  },
+  {
+   "answer": "Hanhart",
+   "tier": 3
+  },
+  {
+   "answer": "Mühle Glashütte",
+   "tier": 3
+  },
+  {
+   "answer": "Archimede",
+   "tier": 3
+  },
+  {
+   "answer": "Union Glashütte",
+   "tier": 3
+  },
+  {
+   "answer": "Meistersinger",
+   "tier": 3
+  },
+  {
+   "answer": "Czapek",
+   "tier": 3
+  },
+  {
+   "answer": "Louis Erard",
+   "tier": 3
+  },
+  {
+   "answer": "Armin Strom",
+   "tier": 3
+  },
+  {
+   "answer": "Speake-Marin",
+   "tier": 3
+  },
+  {
+   "answer": "Kari Voutilainen",
+   "aliases": [
+    "Voutilainen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philippe Dufour",
+   "aliases": [
+    "Dufour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dent",
+   "aliases": [
+    "E. Dent & Co"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arnold & Son",
+   "tier": 3
+  },
+  {
+   "answer": "Graham",
+   "tier": 3
+  },
+  {
+   "answer": "Frodsham",
+   "aliases": [
+    "Charles Frodsham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mudge",
+   "aliases": [
+    "Thomas Mudge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harrison",
+   "aliases": [
+    "John Harrison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lip",
+   "tier": 3
+  },
+  {
+   "answer": "Yema",
+   "tier": 3
+  },
+  {
+   "answer": "Pequignet",
+   "tier": 3
+  },
+  {
+   "answer": "Bausele",
+   "tier": 3
+  },
+  {
+   "answer": "Nicholas Hacko",
+   "aliases": [
+    "Hacko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tompion",
+   "aliases": [
+    "Thomas Tompion"
+   ],
+   "tier": 6,
+   "lore": "Thomas Tompion (1639-1713), called the father of English clockmaking, built some of the first watches with a balance spring, which made them far more accurate."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Alarm clock",
+    "Stopwatch"
+   ],
+   "reason": "name the brand, not the thing"
+  },
+  {
+   "answer": "Big Ben",
+   "reason": "that's a famous clock bell, not a watch brand"
+  }
+ ],
+ "section": "Brands"
+}

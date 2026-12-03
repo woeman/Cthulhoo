@@ -1,0 +1,772 @@
+{
+ "id": "biology-tree-dwelling-animals",
+ "text": "Name an animal that lives mostly in trees.",
+ "category": "nature",
+ "flavor": "High in the canopy, far from the tide. Even up there, something watches from the leaves.",
+ "rules": "Any animal that spends most of its life up in trees: climbing, nesting, sleeping or feeding there.",
+ "answers": [
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koalas",
+    "Koala bear",
+    "Kaola",
+    "Koalla",
+    "Coala"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys",
+    "Monkies",
+    "Monky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sloth",
+   "aliases": [
+    "Sloths",
+    "Three-toed sloth",
+    "Two-toed sloth",
+    "Sloath"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Squirrel",
+   "aliases": [
+    "Squirrels",
+    "Red squirrel",
+    "Grey squirrel",
+    "Gray squirrel",
+    "Squirel",
+    "Squirrle",
+    "Squirell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutans",
+    "Orangatan",
+    "Orangutang",
+    "Orangoutan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Possums",
+    "Brushtail possum",
+    "Brush-tailed possum",
+    "Ringtail possum",
+    "Ring-tailed possum",
+    "Posum",
+    "Possom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Barn owl",
+    "Tawny owl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tree frog",
+   "aliases": [
+    "Tree frogs",
+    "Green tree frog",
+    "Red-eyed tree frog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gibbon",
+   "aliases": [
+    "Gibbons",
+    "Siamang",
+    "Gibon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Lemurs",
+    "Ring-tailed lemur",
+    "Leemur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimpanzees",
+    "Chimp",
+    "Chimps",
+    "Chimpanzy",
+    "Chimpanze",
+    "Bonobo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tree kangaroo",
+   "aliases": [
+    "Tree kangaroos",
+    "Lumholtz's tree kangaroo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar glider",
+   "aliases": [
+    "Sugar gliders",
+    "Glider",
+    "Squirrel glider",
+    "Greater glider",
+    "Feathertail glider",
+    "Sugar glidder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Leopards",
+    "Leopord",
+    "Lepard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woodpecker",
+   "aliases": [
+    "Woodpeckers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Parrots",
+    "Parot",
+    "Macaw",
+    "Macaws",
+    "Cockatoo",
+    "Cockatoos",
+    "Lorikeet",
+    "Lorikeets",
+    "Rainbow lorikeet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toucan",
+   "aliases": [
+    "Toucans",
+    "Tucan",
+    "Toocan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider monkey",
+   "aliases": [
+    "Spider monkeys",
+    "Howler monkey",
+    "Howler monkeys",
+    "Capuchin",
+    "Capuchins",
+    "Marmoset",
+    "Marmosets",
+    "Tamarin",
+    "Tamarins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Chameleons",
+    "Chamelion",
+    "Chamelon",
+    "Kameleon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tree snake",
+   "aliases": [
+    "Green tree snake",
+    "Green tree python",
+    "Tree python",
+    "Emerald tree boa",
+    "Vine snake",
+    "Boomslang",
+    "Mamba",
+    "Green mamba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Geckoes",
+    "Tokay gecko",
+    "Leaf-tailed gecko",
+    "Gekko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iguana",
+   "aliases": [
+    "Iguanas",
+    "Green iguana",
+    "Iguanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Fruit bat",
+    "Fruit bats",
+    "Flying fox",
+    "Flying foxes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Kookaburras",
+    "Kookabura",
+    "Kookaberra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red panda",
+   "aliases": [
+    "Red pandas",
+    "Lesser panda",
+    "Firefox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarsier",
+   "aliases": [
+    "Tarsiers",
+    "Tarsir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bushbaby",
+   "aliases": [
+    "Bushbabies",
+    "Galago",
+    "Galagos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loris",
+   "aliases": [
+    "Slow loris",
+    "Lorises",
+    "Slow lorises"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opossum",
+   "aliases": [
+    "Opossums",
+    "Virginia opossum",
+    "Oppossum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raccoon",
+   "aliases": [
+    "Raccoons",
+    "Racoon",
+    "Racoons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars",
+    "Jagwar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars",
+    "Catapillar",
+    "Catterpillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Weaver ant",
+    "Weaver ants",
+    "Green ants",
+    "Green tree ants",
+    "Tree ants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cicada",
+   "aliases": [
+    "Cicadas",
+    "Sicada",
+    "Cicader"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stick insect",
+   "aliases": [
+    "Stick insects",
+    "Walking stick",
+    "Phasmid",
+    "Leaf insect"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pine marten",
+   "aliases": [
+    "Marten",
+    "Martens",
+    "Pine martin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flying squirrel",
+   "aliases": [
+    "Flying squirrels",
+    "Sugar squirrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dormouse",
+   "aliases": [
+    "Dormice",
+    "Hazel dormouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clouded leopard",
+   "aliases": [
+    "Clouded leopards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margay",
+   "aliases": [
+    "Margays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Binturong",
+   "aliases": [
+    "Bearcat",
+    "Binterong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kinkajou",
+   "aliases": [
+    "Kinkajous",
+    "Honey bear",
+    "Kinkajoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sun bear",
+   "aliases": [
+    "Sun bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cuscus",
+   "aliases": [
+    "Cuscuses",
+    "Spotted cuscus",
+    "Common spotted cuscus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colugo",
+   "aliases": [
+    "Colugos",
+    "Flying lemur",
+    "Flying lemurs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Tree pangolin",
+    "Pangolins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 3
+  },
+  {
+   "answer": "Treehopper",
+   "aliases": [
+    "Treehoppers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coati",
+   "aliases": [
+    "Coatis",
+    "Coatimundi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree hyrax",
+   "aliases": [
+    "Tree hyraxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olingo",
+   "aliases": [
+    "Olingos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamandua",
+   "aliases": [
+    "Tamanduas",
+    "Silky anteater",
+    "Pygmy anteater",
+    "Tree anteater"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porcupine",
+   "aliases": [
+    "Tree porcupine",
+    "Prehensile-tailed porcupine",
+    "Porcupines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frogmouth",
+   "aliases": [
+    "Tawny frogmouth",
+    "Frogmouths"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornbill",
+   "aliases": [
+    "Hornbills",
+    "Rhinoceros hornbill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quetzal",
+   "aliases": [
+    "Resplendent quetzal",
+    "Quetzals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoatzin",
+   "aliases": [
+    "Stinkbird",
+    "Hoatzins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potoo",
+   "aliases": [
+    "Potoos",
+    "Common potoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drongo",
+   "aliases": [
+    "Drongos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Treecreeper",
+   "aliases": [
+    "Treecreepers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuthatch",
+   "aliases": [
+    "Nuthatches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bird of paradise",
+   "aliases": [
+    "Birds of paradise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying dragon",
+   "aliases": [
+    "Draco",
+    "Draco lizard",
+    "Flying lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying snake",
+   "aliases": [
+    "Flying snakes",
+    "Paradise tree snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basilisk",
+   "aliases": [
+    "Basilisks",
+    "Jesus Christ lizard",
+    "Green basilisk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anole",
+   "aliases": [
+    "Anoles",
+    "Green anole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monitor",
+   "aliases": [
+    "Lace monitor",
+    "Tree goanna",
+    "Goanna",
+    "Tree monitor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocelot",
+   "aliases": [
+    "Ocelots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genet",
+   "aliases": [
+    "Genets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fossa",
+   "aliases": [
+    "Fossas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proboscis monkey",
+   "aliases": [
+    "Proboscis monkeys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langur",
+   "aliases": [
+    "Langurs",
+    "Leaf monkey",
+    "Leaf monkeys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colobus",
+   "aliases": [
+    "Colobus monkey",
+    "Colobus monkeys",
+    "Black and white colobus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saki",
+   "aliases": [
+    "Saki monkey",
+    "Sakis",
+    "Uakari",
+    "Uakaris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spectacled bear",
+   "aliases": [
+    "Andean bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leadbeater's possum",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain pygmy possum",
+   "aliases": [
+    "Pygmy possum",
+    "Pygmy possums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemuroid ringtail possum",
+   "aliases": [
+    "Green ringtail possum",
+    "Herbert River ringtail possum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bornean orangutan",
+   "aliases": [
+    "Sumatran orangutan",
+    "Tapanuli orangutan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree squirrel",
+   "aliases": [
+    "Fox squirrel",
+    "Pine squirrel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leafcutter bee",
+   "aliases": [
+    "Carpenter bee",
+    "Carpenter bees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bagworm",
+   "aliases": [
+    "Bagworm moth",
+    "Bagworms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree weta",
+   "aliases": [
+    "Weta",
+    "Wetas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree crab",
+   "aliases": [
+    "Mangrove tree crab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree lobster",
+   "tier": 6,
+   "lore": "The Lord Howe Island stick insect, thought extinct for 80 years until a few were found on Ball's Pyramid in 2001."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroos",
+    "Wallaby",
+    "Roo"
+   ],
+   "reason": "Hops on the ground, only its rare cousin climbs trees."
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds",
+    "Animal",
+    "Insect",
+    "Bug"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

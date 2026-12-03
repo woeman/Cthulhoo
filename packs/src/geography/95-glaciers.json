@@ -1,0 +1,918 @@
+{
+ "id": "geography-glaciers",
+ "text": "Name a glacier or ice sheet.",
+ "category": "geography",
+ "flavor": "Ice that walks a few metres a year, grinding valleys, and somewhere under it, things that never thawed.",
+ "rules": "Any real named glacier, ice sheet, ice cap or ice shelf anywhere on Earth.",
+ "answers": [
+  {
+   "answer": "Perito Moreno Glacier",
+   "aliases": [
+    "Perito Moreno",
+    "Perrito Moreno",
+    "Perito Morino",
+    "Moreno Glacier"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fox Glacier",
+   "aliases": [
+    "Fox",
+    "Te Moeka o Tuawe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Franz Josef Glacier",
+   "aliases": [
+    "Franz Josef",
+    "Franz Joseph",
+    "Frans Josef",
+    "Franz Josef Glacier Ka Roimata o Hinehukatere",
+    "Ka Roimata o Hinehukatere"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antarctic Ice Sheet",
+   "aliases": [
+    "Antarctic ice",
+    "Antarctica ice sheet",
+    "Antartic Ice Sheet",
+    "East Antarctic Ice Sheet",
+    "West Antarctic Ice Sheet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Greenland Ice Sheet",
+   "aliases": [
+    "Greenland",
+    "Greenland ice",
+    "Greenland ice cap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mer de Glace",
+   "aliases": [
+    "Mer de Glaces",
+    "Mere de Glace",
+    "Sea of Ice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aletsch Glacier",
+   "aliases": [
+    "Aletsch",
+    "Great Aletsch Glacier",
+    "Grosser Aletschgletscher",
+    "Aletch Glacier",
+    "Alestch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thwaites Glacier",
+   "aliases": [
+    "Thwaites",
+    "Doomsday Glacier",
+    "Thwaits",
+    "Thwaite Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tasman Glacier",
+   "aliases": [
+    "Tasman",
+    "Haupapa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hubbard Glacier",
+   "aliases": [
+    "Hubbard",
+    "Hubard Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mendenhall Glacier",
+   "aliases": [
+    "Mendenhall",
+    "Mendenhal",
+    "Mendelhall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jakobshavn Glacier",
+   "aliases": [
+    "Jakobshavn",
+    "Sermeq Kujalleq",
+    "Ilulissat Glacier",
+    "Jacobshavn",
+    "Jakobshaven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vatnajökull",
+   "aliases": [
+    "Vatnajokul",
+    "Vatnajoekull",
+    "Vatna Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lambert Glacier",
+   "aliases": [
+    "Lambert",
+    "Lambert Glacier Antarctica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ross Ice Shelf",
+   "aliases": [
+    "Ross",
+    "Ross Ice Barrier",
+    "Great Ice Barrier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siachen Glacier",
+   "aliases": [
+    "Siachen",
+    "Siachin",
+    "Siachan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Khumbu Glacier",
+   "aliases": [
+    "Khumbu",
+    "Kumbu",
+    "Khumbu Icefall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhône Glacier",
+   "aliases": [
+    "Rhône",
+    "Rhonegletscher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athabasca Glacier",
+   "aliases": [
+    "Athabasca",
+    "Athabaska",
+    "Columbia Icefield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Columbia Glacier",
+   "aliases": [
+    "Columbia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Margerie Glacier",
+   "aliases": [
+    "Margerie",
+    "Marjorie Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grey Glacier",
+   "aliases": [
+    "Grey",
+    "Glaciar Grey",
+    "Gray Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Upsala Glacier",
+   "aliases": [
+    "Upsala",
+    "Uppsala Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Briksdal Glacier",
+   "aliases": [
+    "Briksdalsbreen",
+    "Briksdal",
+    "Brixdal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jostedal Glacier",
+   "aliases": [
+    "Jostedalsbreen",
+    "Jostedal",
+    "Jostedalsbre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mýrdalsjökull",
+   "aliases": [
+    "Myrdalsjokul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Langjökull",
+   "aliases": [
+    "Langjokul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sólheimajökull",
+   "aliases": [
+    "Solheimajokul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyjafjallajökull",
+   "aliases": [
+    "Eyjafjallajokul",
+    "Eyjafjalla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larsen Ice Shelf",
+   "aliases": [
+    "Larsen",
+    "Larsen B",
+    "Larsen C",
+    "Larsen A"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pine Island Glacier",
+   "aliases": [
+    "Pine Island",
+    "PIG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beardmore Glacier",
+   "aliases": [
+    "Beardmore",
+    "Beardmoor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baltoro Glacier",
+   "aliases": [
+    "Baltoro",
+    "Balturo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gangotri Glacier",
+   "aliases": [
+    "Gangotri",
+    "Gangotry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fedchenko Glacier",
+   "aliases": [
+    "Fedchenko",
+    "Fedschenko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kilimanjaro glaciers",
+   "aliases": [
+    "Furtwängler Glacier",
+    "Furtwangler",
+    "Kibo glaciers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pasterze",
+   "aliases": [
+    "Pasterze Glacier",
+    "Pasterzen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matanuska Glacier",
+   "aliases": [
+    "Matanuska"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exit Glacier",
+   "aliases": [
+    "Exit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grinnell Glacier",
+   "aliases": [
+    "Grinnell",
+    "Grinnel Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bering Glacier",
+   "aliases": [
+    "Bering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malaspina Glacier",
+   "aliases": [
+    "Malaspina",
+    "Malespina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangerlussuaq Glacier",
+   "aliases": [
+    "Kangerlussuaq",
+    "Kangerdlugssuaq"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petermann Glacier",
+   "aliases": [
+    "Petermann",
+    "Peterman Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Byrd Glacier",
+   "aliases": [
+    "Byrd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Totten Glacier",
+   "aliases": [
+    "Totten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Filchner–Ronne Ice Shelf",
+   "aliases": [
+    "Ronne Ice Shelf",
+    "Filchner Ice Shelf",
+    "Ronne",
+    "Filchner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amery Ice Shelf",
+   "aliases": [
+    "Amery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shackleton Ice Shelf",
+   "aliases": [
+    "Shackleton Ice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Denman Glacier",
+   "aliases": [
+    "Denman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mertz Glacier",
+   "aliases": [
+    "Mertz",
+    "Mertz Glacier Tongue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ninnis Glacier",
+   "aliases": [
+    "Ninnis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drygalski Ice Tongue",
+   "aliases": [
+    "Drygalski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erebus Glacier Tongue",
+   "aliases": [
+    "Erebus Glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taylor Glacier",
+   "aliases": [
+    "Taylor",
+    "Blood Falls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brüggen Glacier",
+   "aliases": [
+    "Pío XI Glacier",
+    "Pio XI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viedma Glacier",
+   "aliases": [
+    "Viedma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spegazzini Glacier",
+   "aliases": [
+    "Spegazzini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "San Rafael Glacier",
+   "aliases": [
+    "San Rafael"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorner Glacier",
+   "aliases": [
+    "Gorner",
+    "Gornergletscher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fiescher Glacier",
+   "aliases": [
+    "Fiescher",
+    "Fieschergletscher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unteraar Glacier",
+   "aliases": [
+    "Unteraar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morteratsch Glacier",
+   "aliases": [
+    "Morteratsch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hintereisferner",
+   "tier": 3
+  },
+  {
+   "answer": "Bossons Glacier",
+   "aliases": [
+    "Glacier des Bossons",
+    "Bossons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Argentière Glacier",
+   "aliases": [
+    "Argentière"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nigardsbreen",
+   "aliases": [
+    "Nigard Glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Svartisen",
+   "aliases": [
+    "Svartisen glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Folgefonna",
+   "aliases": [
+    "Folgefonna glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Austfonna",
+   "tier": 3
+  },
+  {
+   "answer": "Breiðamerkurjökull",
+   "aliases": [
+    "Jökulsárlón"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hofsjökull",
+   "tier": 3
+  },
+  {
+   "answer": "Snæfellsjökull",
+   "aliases": [
+    "Snaefellsjokul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biafo Glacier",
+   "aliases": [
+    "Biafo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hispar Glacier",
+   "aliases": [
+    "Hispar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Batura Glacier",
+   "aliases": [
+    "Batura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rongbuk Glacier",
+   "aliases": [
+    "Rongbuk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zemu Glacier",
+   "aliases": [
+    "Zemu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yamunotri Glacier",
+   "aliases": [
+    "Yamunotri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inylchek Glacier",
+   "aliases": [
+    "Inylchek",
+    "Engilchek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muir Glacier",
+   "aliases": [
+    "Muir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sawyer Glacier",
+   "aliases": [
+    "Sawyer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aialik Glacier",
+   "aliases": [
+    "Aialik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Portage Glacier",
+   "aliases": [
+    "Portage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worthington Glacier",
+   "aliases": [
+    "Worthington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knik Glacier",
+   "aliases": [
+    "Knik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taku Glacier",
+   "aliases": [
+    "Taku"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johns Hopkins Glacier",
+   "aliases": [
+    "Johns Hopkins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nisqually Glacier",
+   "aliases": [
+    "Nisqually"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emmons Glacier",
+   "aliases": [
+    "Emmons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palmer Glacier",
+   "aliases": [
+    "Palmer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saskatchewan Glacier",
+   "aliases": [
+    "Saskatchewan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angel Glacier",
+   "aliases": [
+    "Angel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helheim Glacier",
+   "aliases": [
+    "Helheim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zachariae Isstrøm",
+   "aliases": [
+    "Zachariae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt Glacier",
+   "aliases": [
+    "Humboldt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nioghalvfjerdsbræ",
+   "aliases": [
+    "79 North Glacier",
+    "79N Glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devon Ice Cap",
+   "aliases": [
+    "Devon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Penny Ice Cap",
+   "aliases": [
+    "Penny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quelccaya Ice Cap",
+   "aliases": [
+    "Quelccaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pastoruri Glacier",
+   "aliases": [
+    "Pastoruri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chacaltaya Glacier",
+   "aliases": [
+    "Chacaltaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southern Patagonian Ice Field",
+   "aliases": [
+    "Patagonian Ice Field",
+    "Campo de Hielo Sur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northern Patagonian Ice Field",
+   "tier": 3
+  },
+  {
+   "answer": "Hooker Glacier",
+   "aliases": [
+    "Hooker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mueller Glacier",
+   "aliases": [
+    "Mueller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murchison Glacier",
+   "aliases": [
+    "Murchison"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Godley Glacier",
+   "aliases": [
+    "Godley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lewis Glacier",
+   "aliases": [
+    "Lewis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rwenzori glaciers",
+   "aliases": [
+    "Speke Glacier",
+    "Stanley Plateau Glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carstensz Glacier",
+   "aliases": [
+    "Carstensz",
+    "Puncak Jaya glaciers",
+    "Jayawijaya glaciers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vavilov Ice Cap",
+   "aliases": [
+    "Vavilov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Academy of Sciences Ice Cap",
+   "tier": 3
+  },
+  {
+   "answer": "Ruth Glacier",
+   "aliases": [
+    "Ruth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kahiltna Glacier",
+   "aliases": [
+    "Kahiltna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kutiah Glacier",
+   "aliases": [
+    "Kutiah"
+   ],
+   "tier": 6,
+   "lore": "A Karakoram glacier in Pakistan that in 1953 made the fastest surge on record, sliding about 12 km in three months."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Glacier",
+   "aliases": [
+    "Ice",
+    "Iceberg",
+    "Ice cap",
+    "Snow"
+   ],
+   "reason": "The deep wants a named sheet of ice, not the word."
+  },
+  {
+   "answer": "Titanic iceberg",
+   "aliases": [
+    "Iceberg B-15",
+    "A68"
+   ],
+   "reason": "An iceberg breaks off and drifts away. Which sheet of ice does it come from?"
+  },
+  {
+   "answer": "Everest",
+   "aliases": [
+    "Mont Blanc",
+    "Kilimanjaro"
+   ],
+   "reason": "A mountain, not one of its frozen rivers. Name the glacier itself."
+  }
+ ],
+ "section": "Landforms and places"
+}

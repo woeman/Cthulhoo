@@ -1,0 +1,712 @@
+{
+ "id": "accounting-petrol-station-things",
+ "text": "Name something you might buy or see at a petrol station.",
+ "category": "misc",
+ "flavor": "The servo at the edge of the trench never closes. The pumps tick over, and something always needs filling up.",
+ "rules": "Anything sold at, found at or seen at a petrol station (servo, gas station), by its everyday name.",
+ "answers": [
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Fuel",
+    "Gas",
+    "Gasoline",
+    "Unleaded",
+    "Premium",
+    "Petrel",
+    "Petroll",
+    "ULP",
+    "E10",
+    "91",
+    "95",
+    "98"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Diesel",
+   "aliases": [
+    "Deisel",
+    "Disel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Petrol pump",
+   "aliases": [
+    "Bowser",
+    "Pump",
+    "Fuel pump",
+    "Petrol bowser",
+    "Nozzle",
+    "Fuel nozzle",
+    "Hose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snacks",
+   "aliases": [
+    "Chips",
+    "Crisps",
+    "Lollies",
+    "Sweets",
+    "Candy",
+    "Chocolate",
+    "Chocolate bar",
+    "Chocolates"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drinks",
+   "aliases": [
+    "Soft drink",
+    "Cold drink",
+    "Coke",
+    "Water",
+    "Bottled water",
+    "Energy drink",
+    "Red Bull",
+    "Slushie",
+    "Slurpee",
+    "Iced coffee",
+    "Milk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pie",
+   "aliases": [
+    "Pies",
+    "Meat pie",
+    "Sausage roll",
+    "Sausage rolls",
+    "Pasty",
+    "Hot food",
+    "Hot dog"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Coffees",
+    "Cappuccino",
+    "Flat white",
+    "Latte"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Bag of ice",
+    "Ice bag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Car wash",
+   "aliases": [
+    "Car washing",
+    "Wash bay"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Air pump",
+   "aliases": [
+    "Air",
+    "Tyre pump",
+    "Tyre air",
+    "Air hose",
+    "Air machine",
+    "Tire pump",
+    "Tyre pressure"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oil",
+   "aliases": [
+    "Engine oil",
+    "Motor oil",
+    "Oil can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water for the radiator",
+   "aliases": [
+    "Radiator water",
+    "Coolant",
+    "Water hose",
+    "Windscreen wash",
+    "Washer fluid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Toilets",
+    "Bathroom",
+    "Restroom",
+    "Loo",
+    "Dunny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newspaper",
+   "aliases": [
+    "Newspapers",
+    "Paper",
+    "Magazine",
+    "Magazines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gas bottle",
+   "aliases": [
+    "Gas bottles",
+    "LPG",
+    "Swap n Go",
+    "Gas cylinder",
+    "Barbecue gas",
+    "BBQ gas",
+    "Autogas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firewood",
+   "aliases": [
+    "Wood",
+    "Kindling",
+    "Heat beads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk and bread",
+   "aliases": [
+    "Bread",
+    "Loaf of bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Icy pole",
+    "Ice block",
+    "Paddle pop",
+    "Magnum",
+    "Gelato"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gum",
+   "aliases": [
+    "Chewing gum",
+    "Mints",
+    "Chuppa chups",
+    "Chupa Chups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandwich",
+   "aliases": [
+    "Sandwiches",
+    "Sanga",
+    "Wrap",
+    "Roll",
+    "Toastie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cash register",
+   "aliases": [
+    "Register",
+    "Checkout",
+    "Counter",
+    "Till",
+    "Cashier",
+    "Console operator",
+    "Attendant",
+    "Servo worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EFTPOS",
+   "aliases": [
+    "Card machine",
+    "Tap and go",
+    "EFTPOS machine",
+    "Paywave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ATM",
+   "aliases": [
+    "Cash machine",
+    "Cash out",
+    "Hole in the wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Price sign",
+   "aliases": [
+    "Fuel prices",
+    "Price board",
+    "Petrol prices",
+    "Big sign",
+    "Sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squeegee",
+   "aliases": [
+    "Windscreen squeegee",
+    "Windscreen cleaner",
+    "Window washer",
+    "Sponge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin",
+   "aliases": [
+    "Bins",
+    "Rubbish bin",
+    "Trash can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper towel",
+   "aliases": [
+    "Paper towels",
+    "Towels",
+    "Gloves",
+    "Plastic gloves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jerry can",
+   "aliases": [
+    "Jerry cans",
+    "Fuel can",
+    "Petrol can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Cars",
+    "Ute",
+    "Truck",
+    "Trucks",
+    "Motorbike",
+    "Van",
+    "Caravan",
+    "Bus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trolley",
+   "aliases": [
+    "Shopping basket",
+    "Basket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone charger",
+   "aliases": [
+    "Charger",
+    "Car charger",
+    "USB cable",
+    "Cables",
+    "Phone cable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batteries",
+   "aliases": [
+    "Battery",
+    "AA batteries",
+    "Car battery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maps",
+   "aliases": [
+    "Map",
+    "Road map",
+    "Street directory",
+    "UBD",
+    "Gregory's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunglasses",
+   "aliases": [
+    "Sunnies",
+    "Shades"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air freshener",
+   "aliases": [
+    "Car freshener",
+    "Little tree",
+    "Car air freshener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light bulbs",
+   "aliases": [
+    "Globes",
+    "Headlight globe",
+    "Fuse",
+    "Fuses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car wash tokens",
+   "aliases": [
+    "Tokens",
+    "Vacuum",
+    "Car vacuum",
+    "Vacuum machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EV charger",
+   "aliases": [
+    "Electric car charger",
+    "Charging station",
+    "Car charger station",
+    "Fast charger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canopy",
+   "aliases": [
+    "Roof",
+    "Shelter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tank",
+   "aliases": [
+    "Underground tank",
+    "Fuel tanker",
+    "Tanker",
+    "Petrol tanker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire extinguisher",
+   "aliases": [
+    "Extinguisher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emergency stop button",
+   "aliases": [
+    "Stop button",
+    "Emergency stop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "No smoking sign",
+   "aliases": [
+    "No mobile phones sign",
+    "Warning sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rewards card",
+   "aliases": [
+    "Loyalty card",
+    "Fuel docket",
+    "Shopper docket",
+    "Discount docket",
+    "4c off",
+    "Everyday Rewards",
+    "Flybuys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Receipt",
+   "aliases": [
+    "Docket",
+    "Tax invoice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gift cards",
+   "aliases": [
+    "Gift card",
+    "Phone credit",
+    "Recharge card",
+    "Prepaid card"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Car accessories",
+   "aliases": [
+    "Car mats",
+    "Floor mats",
+    "Steering wheel cover",
+    "Sun shade",
+    "Seat covers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funnel",
+   "aliases": [
+    "Funnels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tyre gauge",
+   "aliases": [
+    "Pressure gauge",
+    "Gauge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wiper blades",
+   "aliases": [
+    "Windscreen wipers",
+    "Wipers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jumper leads",
+   "aliases": [
+    "Jump leads",
+    "Jumper cables"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AdBlue",
+   "tier": 3
+  },
+  {
+   "answer": "Two-stroke fuel",
+   "aliases": [
+    "2 stroke oil",
+    "Mower fuel",
+    "Lawnmower fuel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kerosene",
+   "aliases": [
+    "Shellite",
+    "Methylated spirits",
+    "Metho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice box",
+   "aliases": [
+    "Esky",
+    "Cooler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doughnut",
+   "aliases": [
+    "Donut",
+    "Donuts",
+    "Doughnuts",
+    "Muffin",
+    "Muffins",
+    "Cookie",
+    "Cookies",
+    "Pastry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot chips",
+   "aliases": [
+    "Chips and gravy",
+    "Wedges",
+    "Potato wedges",
+    "Dim sims",
+    "Dim sim",
+    "Spring rolls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microwave",
+   "aliases": [
+    "Pie warmer",
+    "Hot food cabinet",
+    "Pie oven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Drinks fridge",
+    "Cold room",
+    "Freezer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Security camera",
+   "aliases": [
+    "CCTV",
+    "Camera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toll tag",
+   "aliases": [
+    "E-tag",
+    "E-toll",
+    "Linkt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Bunch of flowers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "Toy cars",
+    "Matchbox cars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pet food",
+   "aliases": [
+    "Dog food",
+    "Cat food"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pain relief",
+   "aliases": [
+    "Panadol",
+    "Nurofen",
+    "Paracetamol",
+    "Headache tablets",
+    "Tissues"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "Loo paper",
+    "Toilet roll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Night light",
+   "aliases": [
+    "Lights",
+    "Bright lights",
+    "Floodlights"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tow truck",
+   "aliases": [
+    "Breakdown",
+    "Roadside assistance",
+    "NRMA",
+    "RACV",
+    "RACQ",
+    "RAA",
+    "RAC",
+    "Mechanic",
+    "Workshop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Car keys",
+   "aliases": [
+    "Keys",
+    "Key ring",
+    "Keyrings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dipstick",
+   "tier": 6,
+   "lore": "The long metal stick under the bonnet that shows how much engine oil is left. Servos once had attendants check it for you."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shopping centre",
+   "aliases": [
+    "Supermarket",
+    "Mall"
+   ],
+   "reason": "A bigger shop than a servo. What would you grab while filling up?"
+  }
+ ],
+ "section": "Business life"
+}

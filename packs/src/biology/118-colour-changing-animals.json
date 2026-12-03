@@ -1,0 +1,617 @@
+{
+ "id": "biology-colour-changing-animals",
+ "text": "Name an animal that can change its colour.",
+ "category": "nature",
+ "flavor": "Now you see it, now it is the rock. The deep is full of things wearing the sea floor as a coat.",
+ "rules": "Any animal that changes its skin, fur or feather colour, quickly to blend in or signal, or with the seasons.",
+ "answers": [
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Chameleons",
+    "Chamelion",
+    "Chamelon",
+    "Kameleon",
+    "Cameleon",
+    "Chamaeleon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopuses",
+    "Octopi",
+    "Octopusses",
+    "Octapus",
+    "Octopus's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cuttlefish",
+   "aliases": [
+    "Cuttlefishes",
+    "Cuttel fish",
+    "Giant cuttlefish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Squids",
+    "Sqid",
+    "Reef squid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arctic fox",
+   "aliases": [
+    "Arctic foxes",
+    "Polar fox",
+    "Snow fox",
+    "Artic fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flounder",
+   "aliases": [
+    "Flounders",
+    "Flatfish",
+    "Plaice",
+    "Sole",
+    "Founder fish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anole",
+   "aliases": [
+    "Anoles",
+    "Green anole",
+    "Carolina anole",
+    "American chameleon",
+    "Anoll"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Tree frog",
+    "Green tree frog",
+    "Grey tree frog",
+    "Gray treefrog",
+    "Frogg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seahorse",
+   "aliases": [
+    "Seahorses",
+    "Seahorce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowshoe hare",
+   "aliases": [
+    "Snowshoe hares",
+    "Varying hare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain hare",
+   "aliases": [
+    "Arctic hare",
+    "Blue hare",
+    "Mountain hares"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stoat",
+   "aliases": [
+    "Stoats",
+    "Ermine",
+    "Short-tailed weasel",
+    "Least weasel",
+    "Weasel",
+    "Long-tailed weasel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ptarmigan",
+   "aliases": [
+    "Ptarmigans",
+    "Rock ptarmigan",
+    "Willow ptarmigan",
+    "Tarmigan",
+    "Ptarmigen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Collared lemming",
+   "aliases": [
+    "Lemming",
+    "Lemmings",
+    "Arctic lemming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bearded dragon",
+   "aliases": [
+    "Beardie",
+    "Bearded dragons",
+    "Beardy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Geckoes",
+    "Leaf-tailed gecko",
+    "Gekko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards",
+    "Dragon lizard",
+    "Agama",
+    "Agamas",
+    "Rainbow agama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crab spider",
+   "aliases": [
+    "Crab spiders",
+    "Flower spider",
+    "Goldenrod crab spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden tortoise beetle",
+   "aliases": [
+    "Tortoise beetle",
+    "Gold bug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mimic octopus",
+   "aliases": [
+    "Blue-ringed octopus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock flounder",
+   "aliases": [
+    "Flowery flounder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grouper",
+   "aliases": [
+    "Groupers",
+    "Nassau grouper",
+    "Coral trout",
+    "Coral grouper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrasse",
+   "aliases": [
+    "Wrasses",
+    "Cleaner wrasse",
+    "Hogfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parrotfish",
+   "aliases": [
+    "Parrotfishes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Rainbow trout",
+    "Brown trout",
+    "Salmon",
+    "Sockeye salmon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stickleback",
+   "aliases": [
+    "Sticklebacks",
+    "Three-spined stickleback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Betta",
+   "aliases": [
+    "Betta fish",
+    "Siamese fighting fish",
+    "Fighting fish",
+    "Beta fish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cichlid",
+   "aliases": [
+    "Cichlids",
+    "African cichlid",
+    "Tilapia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrimp",
+   "aliases": [
+    "Shrimps",
+    "Prawn",
+    "Prawns",
+    "Chameleon prawn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Fiddler crab",
+    "Ghost crab",
+    "Crabs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pacific tree frog",
+   "aliases": [
+    "Pacific chorus frog",
+    "Chorus frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toad",
+   "aliases": [
+    "Toads",
+    "Cane toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green tree python",
+   "aliases": [
+    "Tree python",
+    "Chondro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stick insect",
+   "aliases": [
+    "Stick insects",
+    "Walking stick",
+    "Phasmid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
+    "Caterpillars",
+    "Peppered moth caterpillar",
+    "Catapillar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grasshopper",
+   "aliases": [
+    "Grasshoppers",
+    "Locust",
+    "Locusts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mantis",
+   "aliases": [
+    "Praying mantis",
+    "Mantises",
+    "Preying mantis",
+    "Orchid mantis",
+    "Flower mantis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Turkeys",
+    "Wild turkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deer",
+   "aliases": [
+    "Deers",
+    "White-tailed deer",
+    "Roe deer",
+    "Reindeer",
+    "Caribou"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flamingo",
+   "aliases": [
+    "Flamingos",
+    "Flamingoes"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Pink from its food rather than a trick of its own, but it does change. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Panther chameleon",
+   "aliases": [
+    "Veiled chameleon",
+    "Jackson's chameleon",
+    "Parson's chameleon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pygmy chameleon",
+   "aliases": [
+    "Leaf chameleon",
+    "Brookesia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuban anole",
+   "aliases": [
+    "Knight anole",
+    "Brown anole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Day gecko",
+   "aliases": [
+    "Day geckos",
+    "Phelsuma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Satanic leaf-tailed gecko",
+   "aliases": [
+    "Mossy leaf-tailed gecko",
+    "Uroplatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuban tree frog",
+   "aliases": [
+    "White's tree frog",
+    "Dumpy frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reed frog",
+   "aliases": [
+    "Reed frogs",
+    "Painted reed frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squirrel tree frog",
+   "aliases": [
+    "Barking tree frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobtail squid",
+   "aliases": [
+    "Hawaiian bobtail squid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt squid",
+   "aliases": [
+    "Red devil",
+    "Jumbo squid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flamboyant cuttlefish",
+   "aliases": [
+    "Pharaoh cuttlefish",
+    "Common cuttlefish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Day octopus",
+   "aliases": [
+    "Common octopus",
+    "Algae octopus",
+    "Wunderpus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scorpionfish",
+   "aliases": [
+    "Stonefish",
+    "Frogfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halibut",
+   "aliases": [
+    "Halibuts",
+    "Turbot",
+    "Brill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleaner shrimp",
+   "aliases": [
+    "Hippolyte",
+    "Glass shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isopod",
+   "aliases": [
+    "Isopods",
+    "Sea slater",
+    "Idotea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahi-mahi",
+   "aliases": [
+    "Dolphinfish",
+    "Dorado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tetra",
+   "aliases": [
+    "Neon tetra",
+    "Tetras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Discus fish",
+   "aliases": [
+    "Discus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Bluefin tuna",
+    "Skipjack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marlin",
+   "aliases": [
+    "Sailfish",
+    "Blue marlin",
+    "Striped marlin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desert locust",
+   "tier": 3
+  },
+  {
+   "answer": "Bullfrog",
+   "aliases": [
+    "American bullfrog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siberian hamster",
+   "aliases": [
+    "Djungarian hamster",
+    "Winter white hamster",
+    "Winter white dwarf hamster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goby",
+   "aliases": [
+    "Gobies",
+    "Sand goby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chameleon grasshopper",
+   "aliases": [
+    "Kosciuscola tristis",
+    "Kosciuszko grasshopper"
+   ],
+   "tier": 6,
+   "lore": "Lives in the Snowy Mountains; it is near black on cold mornings and turns bright turquoise as it warms up."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Leopard",
+    "Tiger",
+    "Giraffe",
+    "Dalmatian"
+   ],
+   "reason": "Spots and stripes for life. Its coat never changes."
+  },
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Fish",
+    "Reptile",
+    "Insect"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

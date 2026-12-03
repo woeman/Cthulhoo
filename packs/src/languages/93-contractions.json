@@ -1,0 +1,622 @@
+{
+ "id": "languages-contractions",
+ "text": "Give a contraction, a shortened word with an apostrophe like can't.",
+ "category": "language",
+ "flavor": "The old charts are full of shortened words, scratched in a hurry by sailors with no time for the rest.",
+ "rules": "Any English contraction made by squashing words together, usually with an apostrophe. Apostrophes can be left out.",
+ "answers": [
+  {
+   "answer": "Can't",
+   "aliases": [
+    "Carnt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Don't",
+   "tier": 1
+  },
+  {
+   "answer": "Won't",
+   "tier": 1
+  },
+  {
+   "answer": "Isn't",
+   "tier": 1
+  },
+  {
+   "answer": "I'm",
+   "tier": 1
+  },
+  {
+   "answer": "It's",
+   "tier": 1
+  },
+  {
+   "answer": "Didn't",
+   "tier": 1
+  },
+  {
+   "answer": "Doesn't",
+   "aliases": [
+    "Dosen't"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aren't",
+   "tier": 1
+  },
+  {
+   "answer": "Wasn't",
+   "tier": 1
+  },
+  {
+   "answer": "You're",
+   "tier": 1
+  },
+  {
+   "answer": "They're",
+   "aliases": [
+    "They'r"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "We're",
+   "tier": 1
+  },
+  {
+   "answer": "Couldn't",
+   "aliases": [
+    "Coudn't"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wouldn't",
+   "aliases": [
+    "Woudn't"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shouldn't",
+   "aliases": [
+    "Shoudn't"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Haven't",
+   "tier": 1
+  },
+  {
+   "answer": "Let's",
+   "tier": 1
+  },
+  {
+   "answer": "Hasn't",
+   "tier": 2
+  },
+  {
+   "answer": "Hadn't",
+   "tier": 2
+  },
+  {
+   "answer": "Weren't",
+   "tier": 2
+  },
+  {
+   "answer": "Mustn't",
+   "aliases": [
+    "Musn't"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Needn't",
+   "tier": 2
+  },
+  {
+   "answer": "Mightn't",
+   "tier": 2
+  },
+  {
+   "answer": "Shan't",
+   "tier": 2
+  },
+  {
+   "answer": "Ain't",
+   "tier": 2
+  },
+  {
+   "answer": "I've",
+   "tier": 2
+  },
+  {
+   "answer": "I'll",
+   "tier": 2
+  },
+  {
+   "answer": "I'd",
+   "tier": 2
+  },
+  {
+   "answer": "You've",
+   "tier": 2
+  },
+  {
+   "answer": "You'll",
+   "tier": 2
+  },
+  {
+   "answer": "You'd",
+   "tier": 2
+  },
+  {
+   "answer": "He's",
+   "tier": 2
+  },
+  {
+   "answer": "He'll",
+   "tier": 2
+  },
+  {
+   "answer": "He'd",
+   "tier": 2
+  },
+  {
+   "answer": "She's",
+   "tier": 2
+  },
+  {
+   "answer": "She'll",
+   "tier": 2
+  },
+  {
+   "answer": "She'd",
+   "tier": 2
+  },
+  {
+   "answer": "It'll",
+   "tier": 2
+  },
+  {
+   "answer": "It'd",
+   "tier": 2
+  },
+  {
+   "answer": "We've",
+   "tier": 2
+  },
+  {
+   "answer": "We'll",
+   "tier": 2
+  },
+  {
+   "answer": "We'd",
+   "tier": 2
+  },
+  {
+   "answer": "They've",
+   "tier": 2
+  },
+  {
+   "answer": "They'll",
+   "tier": 2
+  },
+  {
+   "answer": "They'd",
+   "tier": 2
+  },
+  {
+   "answer": "That's",
+   "tier": 2
+  },
+  {
+   "answer": "That'll",
+   "tier": 2
+  },
+  {
+   "answer": "That'd",
+   "tier": 2
+  },
+  {
+   "answer": "There's",
+   "tier": 2
+  },
+  {
+   "answer": "There'll",
+   "tier": 2
+  },
+  {
+   "answer": "There'd",
+   "tier": 2
+  },
+  {
+   "answer": "Here's",
+   "tier": 2
+  },
+  {
+   "answer": "What's",
+   "tier": 2
+  },
+  {
+   "answer": "What'll",
+   "tier": 2
+  },
+  {
+   "answer": "What're",
+   "tier": 2
+  },
+  {
+   "answer": "What've",
+   "tier": 2
+  },
+  {
+   "answer": "Where's",
+   "tier": 2
+  },
+  {
+   "answer": "Where'd",
+   "tier": 2
+  },
+  {
+   "answer": "When's",
+   "tier": 2
+  },
+  {
+   "answer": "Who's",
+   "tier": 2
+  },
+  {
+   "answer": "Who'll",
+   "tier": 2
+  },
+  {
+   "answer": "Who'd",
+   "tier": 2
+  },
+  {
+   "answer": "Who've",
+   "tier": 2
+  },
+  {
+   "answer": "Why's",
+   "tier": 2
+  },
+  {
+   "answer": "Why'd",
+   "tier": 2
+  },
+  {
+   "answer": "How's",
+   "tier": 2
+  },
+  {
+   "answer": "How'd",
+   "tier": 2
+  },
+  {
+   "answer": "Could've",
+   "aliases": [
+    "Could of"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Would've",
+   "aliases": [
+    "Would of"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Should've",
+   "aliases": [
+    "Should of"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Might've",
+   "tier": 2
+  },
+  {
+   "answer": "Must've",
+   "tier": 2
+  },
+  {
+   "answer": "Y'all",
+   "tier": 2
+  },
+  {
+   "answer": "Ma'am",
+   "tier": 2
+  },
+  {
+   "answer": "O'clock",
+   "tier": 2
+  },
+  {
+   "answer": "Gonna",
+   "tier": 2
+  },
+  {
+   "answer": "Wanna",
+   "tier": 2
+  },
+  {
+   "answer": "Gotta",
+   "tier": 2
+  },
+  {
+   "answer": "Gimme",
+   "tier": 2
+  },
+  {
+   "answer": "Lemme",
+   "tier": 2
+  },
+  {
+   "answer": "Dunno",
+   "tier": 2
+  },
+  {
+   "answer": "Kinda",
+   "tier": 2
+  },
+  {
+   "answer": "Sorta",
+   "tier": 2
+  },
+  {
+   "answer": "Outta",
+   "tier": 2
+  },
+  {
+   "answer": "Lotta",
+   "tier": 2
+  },
+  {
+   "answer": "'Cause",
+   "aliases": [
+    "Cos",
+    "Coz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock 'n' roll",
+   "tier": 2
+  },
+  {
+   "answer": "Oughtn't",
+   "tier": 3
+  },
+  {
+   "answer": "Daren't",
+   "tier": 3
+  },
+  {
+   "answer": "Mayn't",
+   "tier": 3
+  },
+  {
+   "answer": "Shouldn't've",
+   "tier": 3
+  },
+  {
+   "answer": "Wouldn't've",
+   "tier": 3
+  },
+  {
+   "answer": "Couldn't've",
+   "tier": 3
+  },
+  {
+   "answer": "Y'all'd've",
+   "tier": 3
+  },
+  {
+   "answer": "'Tis",
+   "tier": 3
+  },
+  {
+   "answer": "'Twas",
+   "tier": 3
+  },
+  {
+   "answer": "'Twill",
+   "tier": 3
+  },
+  {
+   "answer": "E'er",
+   "tier": 3
+  },
+  {
+   "answer": "Ne'er",
+   "tier": 3
+  },
+  {
+   "answer": "O'er",
+   "tier": 3
+  },
+  {
+   "answer": "E'en",
+   "tier": 3
+  },
+  {
+   "answer": "'Em",
+   "tier": 3
+  },
+  {
+   "answer": "Gov't",
+   "tier": 3
+  },
+  {
+   "answer": "Int'l",
+   "tier": 3
+  },
+  {
+   "answer": "Nat'l",
+   "tier": 3
+  },
+  {
+   "answer": "C'mon",
+   "tier": 3
+  },
+  {
+   "answer": "G'day",
+   "tier": 3
+  },
+  {
+   "answer": "Howdy",
+   "tier": 3
+  },
+  {
+   "answer": "Y'know",
+   "tier": 3
+  },
+  {
+   "answer": "D'you",
+   "tier": 3
+  },
+  {
+   "answer": "Whatcha",
+   "aliases": [
+    "Watcha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gotcha",
+   "tier": 3
+  },
+  {
+   "answer": "Betcha",
+   "tier": 3
+  },
+  {
+   "answer": "Dontcha",
+   "tier": 3
+  },
+  {
+   "answer": "Wassup",
+   "aliases": [
+    "Wazzup",
+    "Whassup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Innit",
+   "tier": 3
+  },
+  {
+   "answer": "S'pose",
+   "tier": 3
+  },
+  {
+   "answer": "Bo'sun",
+   "aliases": [
+    "Bo's'n",
+    "Boatswain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hallowe'en",
+   "tier": 3
+  },
+  {
+   "answer": "Ol'",
+   "tier": 3
+  },
+  {
+   "answer": "Li'l",
+   "tier": 3
+  },
+  {
+   "answer": "Fish 'n' chips",
+   "tier": 3
+  },
+  {
+   "answer": "Amn't",
+   "tier": 3
+  },
+  {
+   "answer": "There're",
+   "tier": 3
+  },
+  {
+   "answer": "Here'll",
+   "tier": 3
+  },
+  {
+   "answer": "This'll",
+   "tier": 3
+  },
+  {
+   "answer": "How'll",
+   "tier": 3
+  },
+  {
+   "answer": "Where've",
+   "tier": 3
+  },
+  {
+   "answer": "Where're",
+   "tier": 3
+  },
+  {
+   "answer": "Somebody's",
+   "tier": 3
+  },
+  {
+   "answer": "Everyone's",
+   "tier": 3
+  },
+  {
+   "answer": "Nothing's",
+   "tier": 3
+  },
+  {
+   "answer": "Something's",
+   "tier": 3
+  },
+  {
+   "answer": "I'd've",
+   "tier": 3
+  },
+  {
+   "answer": "Ne'er-do-well",
+   "tier": 3
+  },
+  {
+   "answer": "Will-o'-the-wisp",
+   "tier": 3
+  },
+  {
+   "answer": "Jack-o'-lantern",
+   "tier": 3
+  },
+  {
+   "answer": "Man-o'-war",
+   "aliases": [
+    "Man-of-war"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fo'c'sle",
+   "aliases": [
+    "Forecastle"
+   ],
+   "tier": 6,
+   "lore": "Sailors' squashed way of saying forecastle, the crew's quarters up at the bow, often written with two or even three apostrophes."
+  }
+ ],
+ "section": "Word play"
+}

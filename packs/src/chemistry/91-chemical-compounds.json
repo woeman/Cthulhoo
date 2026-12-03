@@ -1,0 +1,952 @@
+{
+ "id": "chemistry-chemical-compounds",
+ "text": "Name a chemical compound.",
+ "category": "science",
+ "flavor": "Two elements meet in the dark, bond, and become something new. Seawater is a soup of them.",
+ "rules": "Any substance made of two or more elements chemically joined, by its chemical name, formula or everyday name.",
+ "answers": [
+  {
+   "answer": "Water",
+   "aliases": [
+    "H2O",
+    "Dihydrogen monoxide",
+    "Hydrogen oxide"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carbon dioxide",
+   "aliases": [
+    "CO2"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salt",
+   "aliases": [
+    "Sodium chloride",
+    "NaCl",
+    "Table salt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sugar",
+   "aliases": [
+    "Sucrose",
+    "Table sugar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glucose",
+   "aliases": [
+    "C6H12O6",
+    "Dextrose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Methane",
+   "aliases": [
+    "CH4"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ammonia",
+   "aliases": [
+    "NH3"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hydrogen peroxide",
+   "aliases": [
+    "H2O2",
+    "Peroxide"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Baking soda",
+   "aliases": [
+    "Sodium bicarbonate",
+    "Bicarb",
+    "Bicarbonate of soda",
+    "NaHCO3",
+    "Sodium hydrogen carbonate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carbon monoxide",
+   "aliases": [
+    "CO"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hydrochloric acid",
+   "aliases": [
+    "HCl",
+    "Hydrogen chloride"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sulfuric acid",
+   "aliases": [
+    "Sulphuric acid",
+    "H2SO4"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nitric acid",
+   "aliases": [
+    "HNO3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acetic acid",
+   "aliases": [
+    "Ethanoic acid",
+    "Vinegar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Citric acid",
+   "tier": 2
+  },
+  {
+   "answer": "Ethanol",
+   "aliases": [
+    "Alcohol",
+    "Ethyl alcohol",
+    "C2H5OH"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Methanol",
+   "aliases": [
+    "Methyl alcohol",
+    "Wood alcohol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sodium hydroxide",
+   "aliases": [
+    "Caustic soda",
+    "Lye",
+    "NaOH"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calcium carbonate",
+   "aliases": [
+    "Chalk",
+    "Limestone",
+    "CaCO3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rust",
+   "aliases": [
+    "Iron oxide",
+    "Iron(III) oxide",
+    "Fe2O3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ozone",
+   "aliases": [
+    "O3"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Propane",
+   "tier": 2
+  },
+  {
+   "answer": "Butane",
+   "tier": 2
+  },
+  {
+   "answer": "Octane",
+   "tier": 2
+  },
+  {
+   "answer": "Benzene",
+   "tier": 2
+  },
+  {
+   "answer": "Caffeine",
+   "tier": 2
+  },
+  {
+   "answer": "Nicotine",
+   "tier": 2
+  },
+  {
+   "answer": "Aspirin",
+   "aliases": [
+    "Acetylsalicylic acid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paracetamol",
+   "aliases": [
+    "Acetaminophen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bleach",
+   "aliases": [
+    "Sodium hypochlorite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chlorophyll",
+   "tier": 2
+  },
+  {
+   "answer": "Haemoglobin",
+   "aliases": [
+    "Hemoglobin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DNA",
+   "aliases": [
+    "Deoxyribonucleic acid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Protein",
+   "aliases": [
+    "Proteins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starch",
+   "tier": 2
+  },
+  {
+   "answer": "Cellulose",
+   "tier": 2
+  },
+  {
+   "answer": "Fructose",
+   "tier": 2
+  },
+  {
+   "answer": "Lactose",
+   "tier": 2
+  },
+  {
+   "answer": "Sulfur dioxide",
+   "aliases": [
+    "Sulphur dioxide",
+    "SO2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nitrous oxide",
+   "aliases": [
+    "Laughing gas",
+    "N2O"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copper sulfate",
+   "aliases": [
+    "Copper sulphate",
+    "CuSO4"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potassium permanganate",
+   "aliases": [
+    "Condy's crystals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nitrogen dioxide",
+   "aliases": [
+    "NO2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nitric oxide",
+   "aliases": [
+    "NO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrogen sulfide",
+   "aliases": [
+    "Hydrogen sulphide",
+    "H2S",
+    "Rotten egg gas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrogen cyanide",
+   "aliases": [
+    "Prussic acid",
+    "HCN"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phosphoric acid",
+   "tier": 3
+  },
+  {
+   "answer": "Carbonic acid",
+   "tier": 3
+  },
+  {
+   "answer": "Hydrofluoric acid",
+   "aliases": [
+    "Hydrogen fluoride",
+    "HF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Formic acid",
+   "aliases": [
+    "Methanoic acid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lactic acid",
+   "tier": 3
+  },
+  {
+   "answer": "Ascorbic acid",
+   "aliases": [
+    "Vitamin C"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxalic acid",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium carbonate",
+   "aliases": [
+    "Washing soda",
+    "Soda ash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potassium hydroxide",
+   "aliases": [
+    "Caustic potash",
+    "KOH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calcium hydroxide",
+   "aliases": [
+    "Slaked lime",
+    "Limewater"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calcium oxide",
+   "aliases": [
+    "Quicklime",
+    "Lime"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnesium hydroxide",
+   "aliases": [
+    "Milk of magnesia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnesium sulfate",
+   "aliases": [
+    "Epsom salts",
+    "Epsom salt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aluminium oxide",
+   "aliases": [
+    "Aluminum oxide",
+    "Alumina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silicon dioxide",
+   "aliases": [
+    "Silica",
+    "Quartz",
+    "SiO2"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titanium dioxide",
+   "tier": 3
+  },
+  {
+   "answer": "Zinc oxide",
+   "tier": 3
+  },
+  {
+   "answer": "Silver nitrate",
+   "tier": 3
+  },
+  {
+   "answer": "Silver chloride",
+   "tier": 3
+  },
+  {
+   "answer": "Potassium nitrate",
+   "aliases": [
+    "Saltpetre",
+    "Saltpeter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ammonium nitrate",
+   "tier": 3
+  },
+  {
+   "answer": "Potassium chloride",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium fluoride",
+   "tier": 3
+  },
+  {
+   "answer": "Calcium sulfate",
+   "aliases": [
+    "Gypsum",
+    "Plaster of Paris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calcium phosphate",
+   "tier": 3
+  },
+  {
+   "answer": "Iron sulfide",
+   "aliases": [
+    "Pyrite",
+    "Fool's gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lead oxide",
+   "tier": 3
+  },
+  {
+   "answer": "Copper oxide",
+   "tier": 3
+  },
+  {
+   "answer": "Magnesium oxide",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium nitrate",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium sulfate",
+   "tier": 3
+  },
+  {
+   "answer": "Potassium iodide",
+   "tier": 3
+  },
+  {
+   "answer": "Lithium carbonate",
+   "tier": 3
+  },
+  {
+   "answer": "Ammonium chloride",
+   "tier": 3
+  },
+  {
+   "answer": "Ethene",
+   "aliases": [
+    "Ethylene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethyne",
+   "aliases": [
+    "Acetylene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethane",
+   "tier": 3
+  },
+  {
+   "answer": "Pentane",
+   "tier": 3
+  },
+  {
+   "answer": "Hexane",
+   "tier": 3
+  },
+  {
+   "answer": "Toluene",
+   "tier": 3
+  },
+  {
+   "answer": "Xylene",
+   "tier": 3
+  },
+  {
+   "answer": "Naphthalene",
+   "aliases": [
+    "Mothballs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acetone",
+   "aliases": [
+    "Propanone",
+    "Nail polish remover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Formaldehyde",
+   "aliases": [
+    "Methanal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glycerol",
+   "aliases": [
+    "Glycerine",
+    "Glycerin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isopropyl alcohol",
+   "aliases": [
+    "Rubbing alcohol",
+    "Isopropanol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethylene glycol",
+   "aliases": [
+    "Antifreeze"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chloroform",
+   "tier": 3
+  },
+  {
+   "answer": "Ether",
+   "aliases": [
+    "Diethyl ether"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urea",
+   "tier": 3
+  },
+  {
+   "answer": "Chlorofluorocarbons",
+   "aliases": [
+    "CFCs",
+    "CFC",
+    "Freon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TNT",
+   "aliases": [
+    "Trinitrotoluene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nitroglycerin",
+   "aliases": [
+    "Nitroglycerine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PVC",
+   "aliases": [
+    "Polyvinyl chloride"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polyethylene",
+   "aliases": [
+    "Polythene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polystyrene",
+   "tier": 3
+  },
+  {
+   "answer": "Nylon",
+   "tier": 3
+  },
+  {
+   "answer": "Teflon",
+   "aliases": [
+    "PTFE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glycine",
+   "tier": 3
+  },
+  {
+   "answer": "Cholesterol",
+   "tier": 3
+  },
+  {
+   "answer": "Adrenaline",
+   "aliases": [
+    "Epinephrine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dopamine",
+   "tier": 3
+  },
+  {
+   "answer": "Serotonin",
+   "tier": 3
+  },
+  {
+   "answer": "Insulin",
+   "tier": 3
+  },
+  {
+   "answer": "Testosterone",
+   "tier": 3
+  },
+  {
+   "answer": "Oestrogen",
+   "aliases": [
+    "Estrogen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melatonin",
+   "tier": 3
+  },
+  {
+   "answer": "Morphine",
+   "tier": 3
+  },
+  {
+   "answer": "Penicillin",
+   "tier": 3
+  },
+  {
+   "answer": "Quinine",
+   "tier": 3
+  },
+  {
+   "answer": "Capsaicin",
+   "tier": 3
+  },
+  {
+   "answer": "Menthol",
+   "tier": 3
+  },
+  {
+   "answer": "Vanillin",
+   "tier": 3
+  },
+  {
+   "answer": "Theobromine",
+   "tier": 3
+  },
+  {
+   "answer": "Carotene",
+   "aliases": [
+    "Beta-carotene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keratin",
+   "tier": 3
+  },
+  {
+   "answer": "Collagen",
+   "tier": 3
+  },
+  {
+   "answer": "ATP",
+   "aliases": [
+    "Adenosine triphosphate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "RNA",
+   "tier": 3
+  },
+  {
+   "answer": "Sodium glutamate",
+   "aliases": [
+    "MSG",
+    "Monosodium glutamate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aspartame",
+   "tier": 3
+  },
+  {
+   "answer": "Saccharin",
+   "tier": 3
+  },
+  {
+   "answer": "Sucralose",
+   "tier": 3
+  },
+  {
+   "answer": "Maltose",
+   "tier": 3
+  },
+  {
+   "answer": "Galactose",
+   "tier": 3
+  },
+  {
+   "answer": "Glycogen",
+   "tier": 3
+  },
+  {
+   "answer": "Chitin",
+   "tier": 3
+  },
+  {
+   "answer": "Lignin",
+   "tier": 3
+  },
+  {
+   "answer": "Latex",
+   "aliases": [
+    "Rubber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boron nitride",
+   "tier": 4
+  },
+  {
+   "answer": "Silicon carbide",
+   "aliases": [
+    "Carborundum"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tungsten carbide",
+   "tier": 4
+  },
+  {
+   "answer": "Gallium arsenide",
+   "tier": 4
+  },
+  {
+   "answer": "Uranium hexafluoride",
+   "tier": 4
+  },
+  {
+   "answer": "Xenon hexafluoride",
+   "aliases": [
+    "Xenon tetrafluoride"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sulfur hexafluoride",
+   "aliases": [
+    "SF6"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dinitrogen tetroxide",
+   "tier": 4
+  },
+  {
+   "answer": "Hydrazine",
+   "tier": 4
+  },
+  {
+   "answer": "Prussian blue",
+   "tier": 4
+  },
+  {
+   "answer": "Verdigris",
+   "aliases": [
+    "Copper acetate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cinnabar",
+   "aliases": [
+    "Mercury sulfide"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Galena",
+   "aliases": [
+    "Lead sulfide"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Borax",
+   "tier": 4
+  },
+  {
+   "answer": "Alum",
+   "tier": 4
+  },
+  {
+   "answer": "Cisplatin",
+   "tier": 4
+  },
+  {
+   "answer": "Cubane",
+   "tier": 4
+  },
+  {
+   "answer": "Ferrocene",
+   "tier": 4
+  },
+  {
+   "answer": "Thioacetone",
+   "tier": 4
+  },
+  {
+   "answer": "Dioxygen difluoride",
+   "aliases": [
+    "FOOF"
+   ],
+   "tier": 6,
+   "lore": "A fiercely reactive orange compound of oxygen and fluorine, stable only far below freezing. Chemists nicknamed it FOOF from its formula."
+  },
+  {
+   "answer": "Penguinone",
+   "tier": 6,
+   "lore": "A real organic molecule, a cyclohexadienone, named because its drawn structure looks like a penguin."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Element",
+   "aliases": [
+    "Molecule",
+    "Atom",
+    "Compound",
+    "Mixture",
+    "Chemical"
+   ],
+   "reason": "Which compound? The deep wants a name."
+  },
+  {
+   "answer": "Oxygen",
+   "aliases": [
+    "Hydrogen",
+    "Nitrogen",
+    "Carbon",
+    "Gold",
+    "Iron",
+    "Helium",
+    "Sodium",
+    "Chlorine",
+    "Diamond"
+   ],
+   "reason": "A pure element, not a compound of two or more."
+  },
+  {
+   "answer": "Air",
+   "aliases": [
+    "Seawater",
+    "Steel",
+    "Brass",
+    "Bronze",
+    "Milk",
+    "Soil",
+    "Petrol"
+   ],
+   "reason": "A mixture or alloy, not a single compound."
+  }
+ ],
+ "section": "Physical science"
+}

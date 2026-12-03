@@ -1,0 +1,1227 @@
+{
+ "id": "chemistry-electricity-words",
+ "text": "Name a word to do with electricity.",
+ "category": "science",
+ "flavor": "Eels in the trench carry their own charge. Touch the wrong wire down here and you will light up too.",
+ "rules": "Any real word, unit, part or idea from the science of electricity and circuits, including everyday words like plug or fuse.",
+ "answers": [
+  {
+   "answer": "Volt",
+   "aliases": [
+    "Volts",
+    "Voltage",
+    "Vots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Current",
+   "aliases": [
+    "Electric current",
+    "Currant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Circuit",
+   "aliases": [
+    "Circuits",
+    "Electric circuit",
+    "Circut",
+    "Curcuit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battery",
+   "aliases": [
+    "Batteries",
+    "Batery",
+    "Battary"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wire",
+   "aliases": [
+    "Wires",
+    "Wiring",
+    "Cable",
+    "Cables"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plug",
+   "aliases": [
+    "Plugs",
+    "Power plug"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Switch",
+   "aliases": [
+    "Switches",
+    "Light switch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Amp",
+   "aliases": [
+    "Amps",
+    "Ampere",
+    "Amperes",
+    "Amperage",
+    "Ampre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Power",
+   "aliases": [
+    "Electric power",
+    "Power point"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Bulb",
+    "Globe",
+    "Lamp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Watt",
+   "aliases": [
+    "Watts",
+    "Wattage",
+    "Kilowatt",
+    "Kilowatts",
+    "kW",
+    "Megawatt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ohm",
+   "aliases": [
+    "Ohms",
+    "Resistance",
+    "Resistence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Resistor",
+   "aliases": [
+    "Resistors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fuse",
+   "aliases": [
+    "Fuses",
+    "Fuse box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Socket",
+   "aliases": [
+    "Power socket",
+    "Outlet",
+    "Power outlet",
+    "GPO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conductor",
+   "aliases": [
+    "Conductors",
+    "Conduction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insulator",
+   "aliases": [
+    "Insulators",
+    "Insulation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charge",
+   "aliases": [
+    "Electric charge",
+    "Charging",
+    "Charger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electron",
+   "aliases": [
+    "Electrons",
+    "Electorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Positive",
+   "aliases": [
+    "Negative",
+    "Positive terminal",
+    "Negative terminal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terminal",
+   "aliases": [
+    "Terminals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Static",
+   "aliases": [
+    "Static electricity",
+    "Static shock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shock",
+   "aliases": [
+    "Electric shock",
+    "Electrocution"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spark",
+   "aliases": [
+    "Sparks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning",
+   "aliases": [
+    "Lightning bolt",
+    "Lightening"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Generator",
+   "aliases": [
+    "Generators"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dynamo",
+   "tier": 2
+  },
+  {
+   "answer": "Motor",
+   "aliases": [
+    "Electric motor",
+    "Motors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnet",
+   "aliases": [
+    "Magnets",
+    "Electromagnet",
+    "Magnetism",
+    "Magnetic field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transformer",
+   "aliases": [
+    "Transformers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capacitor",
+   "aliases": [
+    "Capacitors",
+    "Condenser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diode",
+   "aliases": [
+    "Diodes",
+    "LED",
+    "Light-emitting diode"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transistor",
+   "aliases": [
+    "Transistors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Semiconductor",
+   "aliases": [
+    "Semiconductors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silicon",
+   "aliases": [
+    "Silicon chip",
+    "Microchip",
+    "Chip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Series",
+   "aliases": [
+    "Series circuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parallel",
+   "aliases": [
+    "Parallel circuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Short circuit",
+   "aliases": [
+    "Short"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Earth wire",
+    "Ground",
+    "Grounding",
+    "Earthing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Live wire",
+   "aliases": [
+    "Live",
+    "Active",
+    "Active wire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neutral",
+   "aliases": [
+    "Neutral wire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AC",
+   "aliases": [
+    "Alternating current"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DC",
+   "aliases": [
+    "Direct current"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mains",
+   "aliases": [
+    "Mains power",
+    "Mains electricity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grid",
+   "aliases": [
+    "Power grid",
+    "National grid",
+    "Electricity grid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power station",
+   "aliases": [
+    "Power plant",
+    "Powerhouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power lines",
+   "aliases": [
+    "Pylon",
+    "Pylons",
+    "Transmission lines",
+    "Power pole",
+    "Power poles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Substation",
+   "aliases": [
+    "Substations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solar panel",
+   "aliases": [
+    "Solar panels",
+    "Solar cell",
+    "Photovoltaic",
+    "PV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind turbine",
+   "aliases": [
+    "Wind turbines",
+    "Turbine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electrician",
+   "aliases": [
+    "Sparky",
+    "Sparkie",
+    "Electricians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kilowatt-hour",
+   "aliases": [
+    "kWh",
+    "Unit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meter",
+   "aliases": [
+    "Electricity meter",
+    "Smart meter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackout",
+   "aliases": [
+    "Power cut",
+    "Outage",
+    "Brownout",
+    "Power outage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circuit breaker",
+   "aliases": [
+    "Breaker",
+    "Safety switch",
+    "RCD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Extension cord",
+   "aliases": [
+    "Extension lead",
+    "Power board",
+    "Power strip",
+    "Double adaptor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adaptor",
+   "aliases": [
+    "Adapter",
+    "Travel adaptor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copper",
+   "aliases": [
+    "Copper wire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electrode",
+   "aliases": [
+    "Electrodes",
+    "Anode",
+    "Cathode"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electrolysis",
+   "aliases": [
+    "Electrolyte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cell",
+   "aliases": [
+    "Cells",
+    "Dry cell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ammeter",
+   "tier": 2
+  },
+  {
+   "answer": "Voltmeter",
+   "tier": 2
+  },
+  {
+   "answer": "Multimeter",
+   "tier": 2
+  },
+  {
+   "answer": "Galvanometer",
+   "tier": 2
+  },
+  {
+   "answer": "Ohm's law",
+   "aliases": [
+    "V = IR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coulomb",
+   "aliases": [
+    "Coulombs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farad",
+   "aliases": [
+    "Farads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joule",
+   "aliases": [
+    "Joules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry",
+   "aliases": [
+    "Henries",
+    "Inductance",
+    "Inductor",
+    "Coil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frequency",
+   "aliases": [
+    "Hertz",
+    "Hz",
+    "50 hertz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volta",
+   "aliases": [
+    "Alessandro Volta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Faraday",
+   "aliases": [
+    "Michael Faraday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edison",
+   "aliases": [
+    "Thomas Edison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tesla",
+   "aliases": [
+    "Nikola Tesla",
+    "Tesla coil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Franklin",
+   "aliases": [
+    "Benjamin Franklin",
+    "Kite experiment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "André-Marie Ampère",
+   "tier": 2
+  },
+  {
+   "answer": "Electricity bill",
+   "aliases": [
+    "Power bill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric car",
+   "aliases": [
+    "EV",
+    "Electric vehicle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric eel",
+   "aliases": [
+    "Eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning rod",
+   "aliases": [
+    "Lightning conductor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Van de Graaff generator",
+   "aliases": [
+    "Van de Graaff",
+    "Van der Graaf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potential difference",
+   "aliases": [
+    "PD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electromotive force",
+   "aliases": [
+    "EMF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Resistivity",
+   "aliases": [
+    "Conductivity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Superconductor",
+   "aliases": [
+    "Superconductivity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plasma",
+   "tier": 3
+  },
+  {
+   "answer": "Ion",
+   "aliases": [
+    "Ions",
+    "Ionisation",
+    "Ionization"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proton",
+   "aliases": [
+    "Protons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electric field",
+   "aliases": [
+    "Field lines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Induction",
+   "aliases": [
+    "Electromagnetic induction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faraday's law",
+   "tier": 3
+  },
+  {
+   "answer": "Lenz's law",
+   "tier": 3
+  },
+  {
+   "answer": "Kirchhoff's laws",
+   "aliases": [
+    "Kirchhoff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coulomb's law",
+   "tier": 3
+  },
+  {
+   "answer": "Joule heating",
+   "aliases": [
+    "Heating effect"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rheostat",
+   "aliases": [
+    "Variable resistor",
+    "Potentiometer",
+    "Dimmer",
+    "Dimmer switch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Relay",
+   "aliases": [
+    "Relays"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solenoid",
+   "tier": 3
+  },
+  {
+   "answer": "Rectifier",
+   "aliases": [
+    "Bridge rectifier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inverter",
+   "tier": 3
+  },
+  {
+   "answer": "Oscilloscope",
+   "tier": 3
+  },
+  {
+   "answer": "Circuit board",
+   "aliases": [
+    "PCB",
+    "Printed circuit board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Breadboard",
+   "tier": 3
+  },
+  {
+   "answer": "Solder",
+   "aliases": [
+    "Soldering",
+    "Soldering iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Logic gate",
+   "aliases": [
+    "Logic gates",
+    "AND gate",
+    "OR gate",
+    "NOT gate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Integrated circuit",
+   "aliases": [
+    "IC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microprocessor",
+   "aliases": [
+    "Processor",
+    "CPU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermistor",
+   "aliases": [
+    "LDR",
+    "Light-dependent resistor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermocouple",
+   "tier": 3
+  },
+  {
+   "answer": "Piezoelectric",
+   "aliases": [
+    "Piezo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Photoelectric effect",
+   "tier": 3
+  },
+  {
+   "answer": "Leyden jar",
+   "tier": 3
+  },
+  {
+   "answer": "Voltaic pile",
+   "tier": 3
+  },
+  {
+   "answer": "Daniell cell",
+   "tier": 3
+  },
+  {
+   "answer": "Lead-acid battery",
+   "aliases": [
+    "Car battery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lithium-ion",
+   "aliases": [
+    "Lithium ion battery",
+    "Li-ion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alkaline battery",
+   "aliases": [
+    "AA",
+    "AAA",
+    "Button battery",
+    "9 volt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rechargeable",
+   "aliases": [
+    "Rechargeable battery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Supercapacitor",
+   "tier": 3
+  },
+  {
+   "answer": "Fuel cell",
+   "tier": 3
+  },
+  {
+   "answer": "Hydroelectric",
+   "aliases": [
+    "Hydro",
+    "Hydropower",
+    "Snowy Hydro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear power",
+   "aliases": [
+    "Nuclear reactor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coal-fired",
+   "aliases": [
+    "Coal power"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gas turbine",
+   "tier": 3
+  },
+  {
+   "answer": "Renewable energy",
+   "aliases": [
+    "Renewables"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battery storage",
+   "aliases": [
+    "Big battery",
+    "Home battery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feed-in tariff",
+   "tier": 3
+  },
+  {
+   "answer": "Peak load",
+   "aliases": [
+    "Peak demand",
+    "Off-peak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Three-phase",
+   "aliases": [
+    "Single phase"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "240 volts",
+   "aliases": [
+    "230 volts",
+    "110 volts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Step-up transformer",
+   "aliases": [
+    "Step-down transformer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Busbar",
+   "tier": 3
+  },
+  {
+   "answer": "Conduit",
+   "tier": 3
+  },
+  {
+   "answer": "Junction box",
+   "tier": 3
+  },
+  {
+   "answer": "Switchboard",
+   "aliases": [
+    "Fuse board",
+    "Consumer unit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tagging",
+   "aliases": [
+    "Test and tag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arc",
+   "aliases": [
+    "Electric arc",
+    "Arc welding"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spark plug",
+   "tier": 3
+  },
+  {
+   "answer": "Electroplating",
+   "aliases": [
+    "Galvanising"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrostatic",
+   "aliases": [
+    "Electrostatics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Triboelectric",
+   "aliases": [
+    "Rubbing a balloon",
+    "Balloon static"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electroscope",
+   "aliases": [
+    "Gold-leaf electroscope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faraday cage",
+   "tier": 3
+  },
+  {
+   "answer": "Earth leakage",
+   "tier": 3
+  },
+  {
+   "answer": "Impedance",
+   "tier": 3
+  },
+  {
+   "answer": "Reactance",
+   "tier": 3
+  },
+  {
+   "answer": "Power factor",
+   "tier": 3
+  },
+  {
+   "answer": "Wattmeter",
+   "tier": 3
+  },
+  {
+   "answer": "Kilovolt",
+   "aliases": [
+    "kV",
+    "Millivolt",
+    "mV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milliamp",
+   "aliases": [
+    "mA",
+    "Milliamp-hour",
+    "mAh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siemens",
+   "aliases": [
+    "Mho",
+    "Conductance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrical engineer",
+   "aliases": [
+    "Electrical engineering"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electronics",
+   "tier": 3
+  },
+  {
+   "answer": "Static discharge",
+   "aliases": [
+    "ESD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bioelectricity",
+   "aliases": [
+    "Nerve impulse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pacemaker",
+   "aliases": [
+    "Defibrillator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taser",
+   "tier": 3
+  },
+  {
+   "answer": "Wimshurst machine",
+   "tier": 4
+  },
+  {
+   "answer": "Electrophorus",
+   "tier": 4
+  },
+  {
+   "answer": "Triode",
+   "aliases": [
+    "Vacuum tube",
+    "Valve"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thyristor",
+   "tier": 4
+  },
+  {
+   "answer": "MOSFET",
+   "tier": 4
+  },
+  {
+   "answer": "Op-amp",
+   "aliases": [
+    "Operational amplifier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wheatstone bridge",
+   "tier": 4
+  },
+  {
+   "answer": "Shunt",
+   "tier": 4
+  },
+  {
+   "answer": "Eddy current",
+   "aliases": [
+    "Eddy currents"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hall effect",
+   "tier": 4
+  },
+  {
+   "answer": "Skin effect",
+   "tier": 4
+  },
+  {
+   "answer": "Dielectric",
+   "tier": 4
+  },
+  {
+   "answer": "Permittivity",
+   "tier": 4
+  },
+  {
+   "answer": "Seebeck effect",
+   "tier": 5
+  },
+  {
+   "answer": "Peltier effect",
+   "tier": 5
+  },
+  {
+   "answer": "Kelvin water dropper",
+   "aliases": [
+    "Kelvin's thunderstorm"
+   ],
+   "tier": 6,
+   "lore": "Lord Kelvin's 1867 device makes sparks of thousands of volts from nothing but dripping water and two cans."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gas",
+   "aliases": [
+    "Petrol",
+    "Diesel"
+   ],
+   "reason": "A fuel, but it burns rather than flowing down a wire."
+  }
+ ],
+ "section": "Physical science"
+}

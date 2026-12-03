@@ -1,0 +1,681 @@
+{
+ "id": "marketing-guitar-brands",
+ "text": "Name a brand of guitar.",
+ "category": "culture",
+ "flavor": "Six strings, rusted but in tune. On quiet nights a chord drifts up from the wreck of an old music shop.",
+ "rules": "Any company or brand that makes or made guitars or basses, acoustic or electric, past or present.",
+ "answers": [
+  {
+   "answer": "Fender",
+   "aliases": [
+    "Fender Stratocaster",
+    "Fender Telecaster",
+    "Fendor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gibson",
+   "aliases": [
+    "Gibson Les Paul",
+    "Gibbson",
+    "Gibsen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yamaha",
+   "aliases": [
+    "Yamahah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ibanez",
+   "aliases": [
+    "Ibanes",
+    "Ibanez Guitars",
+    "Ibaniz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Martin",
+   "aliases": [
+    "C.F. Martin",
+    "Martin Guitars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Taylor",
+   "aliases": [
+    "Taylor Guitars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Epiphone",
+   "aliases": [
+    "Epiphone Guitars",
+    "Epifone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Squier",
+   "aliases": [
+    "Squire",
+    "Squier by Fender"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Maton",
+   "aliases": [
+    "Maton Guitars",
+    "Mayton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gretsch",
+   "aliases": [
+    "Gretch",
+    "Gretsh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rickenbacker",
+   "aliases": [
+    "Rickenbacher",
+    "Rickenbaker",
+    "Rickenbacker bass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "PRS",
+   "aliases": [
+    "Paul Reed Smith"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ESP",
+   "aliases": [
+    "ESP Guitars",
+    "LTD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jackson",
+   "aliases": [
+    "Jackson Guitars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schecter",
+   "aliases": [
+    "Schechter",
+    "Shecter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washburn",
+   "tier": 2
+  },
+  {
+   "answer": "Takamine",
+   "aliases": [
+    "Takamini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cort",
+   "aliases": [
+    "Cort Guitars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ovation",
+   "tier": 2
+  },
+  {
+   "answer": "Guild",
+   "aliases": [
+    "Guild Guitars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dean",
+   "aliases": [
+    "Dean Guitars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charvel",
+   "tier": 2
+  },
+  {
+   "answer": "Music Man",
+   "aliases": [
+    "Ernie Ball Music Man",
+    "Sterling by Music Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cole Clark",
+   "tier": 2
+  },
+  {
+   "answer": "Godin",
+   "tier": 2
+  },
+  {
+   "answer": "Seagull",
+   "aliases": [
+    "Seagull Guitars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Höfner",
+   "aliases": [
+    "Hofner Violin Bass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danelectro",
+   "tier": 2
+  },
+  {
+   "answer": "Kramer",
+   "tier": 2
+  },
+  {
+   "answer": "BC Rich",
+   "tier": 2
+  },
+  {
+   "answer": "Steinberger",
+   "tier": 2
+  },
+  {
+   "answer": "Peavey",
+   "tier": 2
+  },
+  {
+   "answer": "Hagstrom",
+   "tier": 2
+  },
+  {
+   "answer": "Burns",
+   "aliases": [
+    "Burns London"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vox",
+   "tier": 2
+  },
+  {
+   "answer": "Silvertone",
+   "tier": 2
+  },
+  {
+   "answer": "Harmony",
+   "tier": 2
+  },
+  {
+   "answer": "Kay",
+   "tier": 2
+  },
+  {
+   "answer": "Teisco",
+   "tier": 2
+  },
+  {
+   "answer": "Supro",
+   "tier": 2
+  },
+  {
+   "answer": "National",
+   "aliases": [
+    "National Reso-Phonic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dobro",
+   "tier": 2
+  },
+  {
+   "answer": "Alvarez",
+   "tier": 2
+  },
+  {
+   "answer": "Eastman",
+   "tier": 2
+  },
+  {
+   "answer": "Lowden",
+   "tier": 2
+  },
+  {
+   "answer": "Furch",
+   "tier": 2
+  },
+  {
+   "answer": "Breedlove",
+   "tier": 2
+  },
+  {
+   "answer": "Collings",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Cruz Guitar Company",
+   "aliases": [
+    "Santa Cruz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larrivée",
+   "tier": 2
+  },
+  {
+   "answer": "Simon & Patrick",
+   "tier": 3
+  },
+  {
+   "answer": "Norman",
+   "tier": 3
+  },
+  {
+   "answer": "Art & Lutherie",
+   "tier": 3
+  },
+  {
+   "answer": "Recording King",
+   "tier": 3
+  },
+  {
+   "answer": "Gold Tone",
+   "tier": 3
+  },
+  {
+   "answer": "Sire",
+   "tier": 3
+  },
+  {
+   "answer": "Harley Benton",
+   "tier": 3
+  },
+  {
+   "answer": "Donner",
+   "tier": 3
+  },
+  {
+   "answer": "Aria",
+   "aliases": [
+    "Aria Pro II"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tokai",
+   "tier": 3
+  },
+  {
+   "answer": "Greco",
+   "tier": 3
+  },
+  {
+   "answer": "Fernandes",
+   "tier": 3
+  },
+  {
+   "answer": "Burny",
+   "tier": 4
+  },
+  {
+   "answer": "Edwards",
+   "tier": 4
+  },
+  {
+   "answer": "Grass Roots",
+   "tier": 4
+  },
+  {
+   "answer": "Navigator",
+   "tier": 4
+  },
+  {
+   "answer": "Bacchus",
+   "tier": 4
+  },
+  {
+   "answer": "Morris",
+   "tier": 4
+  },
+  {
+   "answer": "K. Yairi",
+   "tier": 3
+  },
+  {
+   "answer": "Sigma",
+   "aliases": [
+    "Sigma Guitars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chapman",
+   "aliases": [
+    "Chapman Guitars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strandberg",
+   "tier": 3
+  },
+  {
+   "answer": "Kiesel",
+   "aliases": [
+    "Carvin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suhr",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Anderson",
+   "aliases": [
+    "Anderson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Tyler",
+   "tier": 3
+  },
+  {
+   "answer": "G&L",
+   "tier": 3
+  },
+  {
+   "answer": "Reverend",
+   "tier": 3
+  },
+  {
+   "answer": "Duesenberg",
+   "tier": 3
+  },
+  {
+   "answer": "Framus",
+   "tier": 3
+  },
+  {
+   "answer": "Warwick",
+   "tier": 3
+  },
+  {
+   "answer": "Spector",
+   "tier": 3
+  },
+  {
+   "answer": "Fodera",
+   "tier": 3
+  },
+  {
+   "answer": "Sadowsky",
+   "tier": 3
+  },
+  {
+   "answer": "Lakland",
+   "tier": 3
+  },
+  {
+   "answer": "Alembic",
+   "tier": 3
+  },
+  {
+   "answer": "MTD",
+   "tier": 4
+  },
+  {
+   "answer": "Ken Smith",
+   "tier": 4
+  },
+  {
+   "answer": "Status",
+   "aliases": [
+    "Status Graphite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ampeg",
+   "tier": 3
+  },
+  {
+   "answer": "Hamer",
+   "tier": 3
+  },
+  {
+   "answer": "Heritage",
+   "aliases": [
+    "Heritage Guitars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "D'Angelico",
+   "tier": 3
+  },
+  {
+   "answer": "Benedetto",
+   "tier": 3
+  },
+  {
+   "answer": "Ramírez",
+   "aliases": [
+    "José Ramírez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cordoba",
+   "tier": 3
+  },
+  {
+   "answer": "Alhambra",
+   "tier": 3
+  },
+  {
+   "answer": "Admira",
+   "tier": 4
+  },
+  {
+   "answer": "Valencia",
+   "tier": 3
+  },
+  {
+   "answer": "Katoh",
+   "tier": 4
+  },
+  {
+   "answer": "Hanika",
+   "tier": 4
+  },
+  {
+   "answer": "Kremona",
+   "tier": 4
+  },
+  {
+   "answer": "Esteve",
+   "tier": 4
+  },
+  {
+   "answer": "Prudencio Saez",
+   "tier": 4
+  },
+  {
+   "answer": "Manuel Rodríguez",
+   "tier": 3
+  },
+  {
+   "answer": "Selmer",
+   "aliases": [
+    "Selmer-Maccaferri",
+    "Maccaferri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vintage",
+   "aliases": [
+    "Vintage Guitars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jay Turser",
+   "tier": 3
+  },
+  {
+   "answer": "Brian May Guitars",
+   "aliases": [
+    "BMG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ozark",
+   "tier": 3
+  },
+  {
+   "answer": "Stagg",
+   "tier": 3
+  },
+  {
+   "answer": "Mosrite",
+   "tier": 4
+  },
+  {
+   "answer": "Coral",
+   "tier": 4
+  },
+  {
+   "answer": "Airline",
+   "tier": 4
+  },
+  {
+   "answer": "Valco",
+   "tier": 4
+  },
+  {
+   "answer": "Univox",
+   "tier": 4
+  },
+  {
+   "answer": "Ventura",
+   "tier": 4
+  },
+  {
+   "answer": "Kawai",
+   "tier": 4
+  },
+  {
+   "answer": "Guyatone",
+   "tier": 4
+  },
+  {
+   "answer": "Hondo",
+   "tier": 4
+  },
+  {
+   "answer": "Matsumoku",
+   "tier": 4
+  },
+  {
+   "answer": "Westone",
+   "tier": 4
+  },
+  {
+   "answer": "Electra",
+   "tier": 4
+  },
+  {
+   "answer": "Parker",
+   "tier": 3
+  },
+  {
+   "answer": "Ormsby",
+   "aliases": [
+    "Ormsby Guitars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lyon & Healy",
+   "tier": 6,
+   "lore": "A Chicago firm best known for its concert harps. In the 1880s it launched the Washburn brand of guitars and mandolins."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Stratocaster",
+   "aliases": [
+    "Strat",
+    "Telecaster",
+    "Tele",
+    "Les Paul",
+    "SG",
+    "Flying V",
+    "Jazzmaster",
+    "Explorer"
+   ],
+   "reason": "A guitar model. Which brand makes it?"
+  },
+  {
+   "answer": "Marshall",
+   "aliases": [
+    "Orange",
+    "Boss",
+    "Mesa Boogie"
+   ],
+   "reason": "An amp or effects maker. Which guitar brand?"
+  },
+  {
+   "answer": "Guitar",
+   "aliases": [
+    "Ukulele",
+    "Bass",
+    "Electric guitar",
+    "Acoustic guitar",
+    "Banjo",
+    "Plectrum",
+    "Pick"
+   ],
+   "reason": "An instrument or a part. Which brand?"
+  }
+ ],
+ "section": "Brands"
+}

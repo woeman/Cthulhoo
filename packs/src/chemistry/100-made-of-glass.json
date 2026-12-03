@@ -1,0 +1,800 @@
+{
+ "id": "chemistry-made-of-glass",
+ "text": "Name something that is usually made of glass.",
+ "category": "misc",
+ "flavor": "Glass sinks and keeps. The trench is littered with bottles, lenses and portholes that never broke.",
+ "rules": "Any everyday object that is normally made mostly of glass, or has glass as its main part, like a window or a light bulb.",
+ "answers": [
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "Window pane",
+    "Glass window",
+    "Windo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bottle",
+   "aliases": [
+    "Bottles",
+    "Glass bottle",
+    "Milk bottle",
+    "Bottel",
+    "Botle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jar",
+   "aliases": [
+    "Jars",
+    "Glass jar",
+    "Jam jar",
+    "Mason jar",
+    "Pickle jar",
+    "Vegemite jar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drinking glass",
+   "aliases": [
+    "Glass",
+    "Tumbler",
+    "Tumblers",
+    "Glass cup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Looking glass",
+    "Mirrer",
+    "Miror"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Spectacles",
+    "Eyeglasses",
+    "Specs",
+    "Reading glasses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Bulb",
+    "Globe",
+    "Light globe",
+    "Light bulbs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vase",
+   "aliases": [
+    "Vases",
+    "Flower vase",
+    "Vayse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunglasses",
+   "aliases": [
+    "Sunnies",
+    "Shades"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Windscreen",
+   "aliases": [
+    "Windshield",
+    "Car window",
+    "Car windows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish tank",
+   "aliases": [
+    "Aquarium",
+    "Fishbowl",
+    "Fish tanks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marbles",
+   "aliases": [
+    "Marble",
+    "Glass marbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Screen",
+   "aliases": [
+    "Phone screen",
+    "Screen protector",
+    "Touchscreen",
+    "TV screen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lens",
+   "aliases": [
+    "Camera lens",
+    "Magnifying glass",
+    "Magnifier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shower screen",
+   "aliases": [
+    "Shower door",
+    "Glass door",
+    "Sliding door",
+    "Glass doors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wine glass",
+   "aliases": [
+    "Champagne flute",
+    "Goblet",
+    "Wine glasses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Measuring jug",
+   "aliases": [
+    "Pyrex jug",
+    "Jug",
+    "Pitcher",
+    "Carafe",
+    "Decanter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowl",
+   "aliases": [
+    "Glass bowl",
+    "Pyrex",
+    "Pyrex dish",
+    "Casserole dish",
+    "Baking dish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teapot",
+   "aliases": [
+    "Glass teapot",
+    "Coffee plunger",
+    "Plunger",
+    "French press",
+    "Coffee pot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salt shaker",
+   "aliases": [
+    "Salt and pepper shakers",
+    "Pepper shaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perfume bottle",
+   "aliases": [
+    "Perfume"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow globe",
+   "aliases": [
+    "Snow dome"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hourglass",
+   "aliases": [
+    "Egg timer",
+    "Sand timer",
+    "Sandglass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Glass thermometer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Test tube",
+   "aliases": [
+    "Test tubes",
+    "Beaker",
+    "Beakers",
+    "Flask",
+    "Conical flask",
+    "Lab glassware",
+    "Petri dish",
+    "Measuring cylinder",
+    "Pipette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microscope slide",
+   "aliases": [
+    "Slides",
+    "Microscope",
+    "Telescope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Binoculars",
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "tier": 2
+  },
+  {
+   "answer": "Lantern",
+   "aliases": [
+    "Lamp",
+    "Oil lamp",
+    "Lampshade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chandelier",
+   "aliases": [
+    "Chandeliers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fluorescent tube",
+   "aliases": [
+    "Neon sign",
+    "Neon light",
+    "Neon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skylight",
+   "aliases": [
+    "Roof window"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenhouse",
+   "aliases": [
+    "Glasshouse",
+    "Conservatory",
+    "Hothouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stained glass",
+   "aliases": [
+    "Stained glass window",
+    "Church window"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porthole",
+   "aliases": [
+    "Portholes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clock face",
+   "aliases": [
+    "Watch face",
+    "Watch glass",
+    "Watch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ornament",
+   "aliases": [
+    "Glass ornament",
+    "Christmas bauble",
+    "Bauble",
+    "Baubles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paperweight",
+   "tier": 2
+  },
+  {
+   "answer": "Beads",
+   "aliases": [
+    "Glass beads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crystal ball",
+   "tier": 2
+  },
+  {
+   "answer": "Glass slipper",
+   "aliases": [
+    "Cinderella's slipper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oven door",
+   "aliases": [
+    "Microwave door",
+    "Oven window"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooktop",
+   "aliases": [
+    "Glass cooktop",
+    "Ceramic cooktop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tabletop",
+   "aliases": [
+    "Glass table",
+    "Coffee table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelves",
+   "aliases": [
+    "Glass shelves",
+    "Display cabinet",
+    "Cabinet doors",
+    "Display case"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balustrade",
+   "aliases": [
+    "Glass balustrade",
+    "Pool fence",
+    "Glass fence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pane",
+   "aliases": [
+    "Panes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contact lenses",
+   "aliases": [
+    "Contacts",
+    "Contact lens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass eye",
+   "tier": 2
+  },
+  {
+   "answer": "Baby bottle",
+   "tier": 2
+  },
+  {
+   "answer": "Cake stand",
+   "aliases": [
+    "Cake dome",
+    "Cheese dome",
+    "Cloche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candle holder",
+   "aliases": [
+    "Tealight holder",
+    "Candle jar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lava lamp",
+   "tier": 2
+  },
+  {
+   "answer": "Fibre optic cable",
+   "aliases": [
+    "Fiber optic cable",
+    "Optical fibre",
+    "Fibreglass",
+    "Fiberglass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headlights",
+   "aliases": [
+    "Headlight",
+    "Tail lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wing mirror",
+   "aliases": [
+    "Side mirror",
+    "Rear-view mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goggles",
+   "aliases": [
+    "Swimming goggles",
+    "Safety glasses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass bricks",
+   "aliases": [
+    "Glass block",
+    "Glass blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prism",
+   "tier": 3
+  },
+  {
+   "answer": "Hand mirror",
+   "aliases": [
+    "Compact"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monocle",
+   "tier": 3
+  },
+  {
+   "answer": "Periscope",
+   "tier": 3
+  },
+  {
+   "answer": "Kaleidoscope",
+   "tier": 3
+  },
+  {
+   "answer": "Bell jar",
+   "tier": 3
+  },
+  {
+   "answer": "Terrarium",
+   "tier": 3
+  },
+  {
+   "answer": "Bud vase",
+   "tier": 3
+  },
+  {
+   "answer": "Apothecary jar",
+   "aliases": [
+    "Medicine bottle",
+    "Vial",
+    "Phial",
+    "Ampoule",
+    "Ampule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass harmonica",
+   "aliases": [
+    "Armonica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Straw",
+   "aliases": [
+    "Glass straw",
+    "Glass straws"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea glass",
+   "aliases": [
+    "Beach glass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crystal glassware",
+   "aliases": [
+    "Crystal",
+    "Lead crystal",
+    "Waterford crystal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carboy",
+   "aliases": [
+    "Demijohn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leadlight",
+   "aliases": [
+    "Leadlight window"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rose window",
+   "tier": 4
+  },
+  {
+   "answer": "Shot glass",
+   "aliases": [
+    "Shot glasses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milkshake glass",
+   "aliases": [
+    "Sundae glass",
+    "Parfait glass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ramekin",
+   "aliases": [
+    "Ramekins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pie dish",
+   "aliases": [
+    "Glass pie dish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cookie jar",
+   "aliases": [
+    "Lolly jar",
+    "Biscuit jar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spice jar",
+   "aliases": [
+    "Spice jars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass storage containers",
+   "aliases": [
+    "Glass containers",
+    "Glasslock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass mosaic",
+   "aliases": [
+    "Glass tiles",
+    "Mosaic tiles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiffany lamp",
+   "tier": 3
+  },
+  {
+   "answer": "Glass figurine",
+   "aliases": [
+    "Crystal figurine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blown glass",
+   "aliases": [
+    "Murano glass",
+    "Glass art",
+    "Glass sculpture"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass float",
+   "aliases": [
+    "Fishing float",
+    "Japanese glass float"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ship in a bottle",
+   "tier": 3
+  },
+  {
+   "answer": "Vacuum tube",
+   "aliases": [
+    "Valve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Retort",
+   "tier": 3
+  },
+  {
+   "answer": "Burette",
+   "tier": 3
+  },
+  {
+   "answer": "Pince-nez",
+   "tier": 3
+  },
+  {
+   "answer": "Lorgnette",
+   "tier": 3
+  },
+  {
+   "answer": "Witch ball",
+   "tier": 4
+  },
+  {
+   "answer": "Storm glass",
+   "tier": 4
+  },
+  {
+   "answer": "Galileo thermometer",
+   "tier": 4
+  },
+  {
+   "answer": "Florence flask",
+   "aliases": [
+    "Erlenmeyer flask",
+    "Round-bottom flask"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liebig condenser",
+   "tier": 4
+  },
+  {
+   "answer": "Desiccator",
+   "tier": 4
+  },
+  {
+   "answer": "Cuvette",
+   "tier": 4
+  },
+  {
+   "answer": "Bullseye pane",
+   "aliases": [
+    "Bullseye glass",
+    "Crown glass"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Oriel window",
+   "aliases": [
+    "Lancet window",
+    "Fanlight"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lampwork beads",
+   "aliases": [
+    "Millefiori"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lachrymatory",
+   "aliases": [
+    "Tear bottle",
+    "Tear catcher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prince Rupert's drop",
+   "aliases": [
+    "Prince Rupert's drops",
+    "Dutch tear"
+   ],
+   "tier": 6,
+   "lore": "A tadpole of glass made by dripping molten glass into cold water. The head survives a hammer blow, yet snapping the tail makes it burst into powder."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Plastic bottle",
+   "aliases": [
+    "Water bottle",
+    "Lunchbox",
+    "Bucket"
+   ],
+   "reason": "That is usually made of plastic, not glass."
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Silica"
+   ],
+   "reason": "That is what glass is made from, not a glass object."
+  }
+ ],
+ "section": "Physical science"
+}

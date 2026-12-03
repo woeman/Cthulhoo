@@ -1,0 +1,1223 @@
+{
+ "id": "languages-compound-words",
+ "text": "Name a compound word, two words joined into one like sunflower.",
+ "category": "language",
+ "flavor": "Shipwreck, starfish, lighthouse. The sea is very good at sticking two words together.",
+ "rules": "Any English word made by joining two whole words, written as one word with no space or hyphen.",
+ "answers": [
+  {
+   "answer": "Sunflower",
+   "aliases": [
+    "Sunflour",
+    "Sunflowers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Rainbo",
+    "Rainbows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Buterfly",
+    "Butterflys",
+    "Butterflies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Football",
+   "tier": 1
+  },
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Toothbrushes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cupcake",
+   "aliases": [
+    "Cupcakes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snowman",
+   "aliases": [
+    "Snowmen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bedroom",
+   "tier": 1
+  },
+  {
+   "answer": "Pancake",
+   "aliases": [
+    "Pancakes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunshine",
+   "tier": 1
+  },
+  {
+   "answer": "Popcorn",
+   "tier": 1
+  },
+  {
+   "answer": "Homework",
+   "tier": 1
+  },
+  {
+   "answer": "Birthday",
+   "aliases": [
+    "Birthdays",
+    "Brithday"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Basketball",
+   "tier": 1
+  },
+  {
+   "answer": "Fireworks",
+   "aliases": [
+    "Firework"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Airport",
+   "tier": 2
+  },
+  {
+   "answer": "Backpack",
+   "tier": 2
+  },
+  {
+   "answer": "Bathroom",
+   "tier": 2
+  },
+  {
+   "answer": "Bedtime",
+   "tier": 2
+  },
+  {
+   "answer": "Blackboard",
+   "tier": 2
+  },
+  {
+   "answer": "Bookshelf",
+   "tier": 2
+  },
+  {
+   "answer": "Bookworm",
+   "tier": 2
+  },
+  {
+   "answer": "Breakfast",
+   "tier": 2
+  },
+  {
+   "answer": "Campfire",
+   "tier": 2
+  },
+  {
+   "answer": "Cowboy",
+   "tier": 2
+  },
+  {
+   "answer": "Daydream",
+   "tier": 2
+  },
+  {
+   "answer": "Doorbell",
+   "tier": 2
+  },
+  {
+   "answer": "Dragonfly",
+   "tier": 2
+  },
+  {
+   "answer": "Earthquake",
+   "tier": 2
+  },
+  {
+   "answer": "Eyeball",
+   "tier": 2
+  },
+  {
+   "answer": "Fingernail",
+   "tier": 2
+  },
+  {
+   "answer": "Firefly",
+   "tier": 2
+  },
+  {
+   "answer": "Fireman",
+   "tier": 2
+  },
+  {
+   "answer": "Fireplace",
+   "tier": 2
+  },
+  {
+   "answer": "Fishbowl",
+   "tier": 2
+  },
+  {
+   "answer": "Flashlight",
+   "tier": 2
+  },
+  {
+   "answer": "Footprint",
+   "tier": 2
+  },
+  {
+   "answer": "Goldfish",
+   "tier": 2
+  },
+  {
+   "answer": "Grandmother",
+   "aliases": [
+    "Grandma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grandfather",
+   "aliases": [
+    "Grandpa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairbrush",
+   "tier": 2
+  },
+  {
+   "answer": "Handbag",
+   "tier": 2
+  },
+  {
+   "answer": "Handshake",
+   "tier": 2
+  },
+  {
+   "answer": "Headache",
+   "tier": 2
+  },
+  {
+   "answer": "Heartbeat",
+   "tier": 2
+  },
+  {
+   "answer": "Honeybee",
+   "tier": 2
+  },
+  {
+   "answer": "Horseshoe",
+   "tier": 2
+  },
+  {
+   "answer": "Houseboat",
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "tier": 2
+  },
+  {
+   "answer": "Keyboard",
+   "tier": 2
+  },
+  {
+   "answer": "Ladybird",
+   "tier": 2
+  },
+  {
+   "answer": "Ladybug",
+   "tier": 2
+  },
+  {
+   "answer": "Lighthouse",
+   "tier": 2
+  },
+  {
+   "answer": "Lipstick",
+   "tier": 2
+  },
+  {
+   "answer": "Mailbox",
+   "tier": 2
+  },
+  {
+   "answer": "Milkshake",
+   "tier": 2
+  },
+  {
+   "answer": "Moonlight",
+   "tier": 2
+  },
+  {
+   "answer": "Motorbike",
+   "tier": 2
+  },
+  {
+   "answer": "Newspaper",
+   "tier": 2
+  },
+  {
+   "answer": "Notebook",
+   "tier": 2
+  },
+  {
+   "answer": "Pineapple",
+   "tier": 2
+  },
+  {
+   "answer": "Playground",
+   "tier": 2
+  },
+  {
+   "answer": "Postcard",
+   "tier": 2
+  },
+  {
+   "answer": "Railway",
+   "tier": 2
+  },
+  {
+   "answer": "Raincoat",
+   "tier": 2
+  },
+  {
+   "answer": "Raindrop",
+   "tier": 2
+  },
+  {
+   "answer": "Rattlesnake",
+   "tier": 2
+  },
+  {
+   "answer": "Sandcastle",
+   "tier": 2
+  },
+  {
+   "answer": "Seashell",
+   "tier": 2
+  },
+  {
+   "answer": "Seahorse",
+   "tier": 2
+  },
+  {
+   "answer": "Shipwreck",
+   "tier": 2
+  },
+  {
+   "answer": "Skateboard",
+   "tier": 2
+  },
+  {
+   "answer": "Snowball",
+   "tier": 2
+  },
+  {
+   "answer": "Snowflake",
+   "tier": 2
+  },
+  {
+   "answer": "Spaceship",
+   "tier": 2
+  },
+  {
+   "answer": "Starfish",
+   "tier": 2
+  },
+  {
+   "answer": "Strawberry",
+   "aliases": [
+    "Strawberries",
+    "Strawbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunglasses",
+   "tier": 2
+  },
+  {
+   "answer": "Sunburn",
+   "tier": 2
+  },
+  {
+   "answer": "Superhero",
+   "tier": 2
+  },
+  {
+   "answer": "Sweetheart",
+   "tier": 2
+  },
+  {
+   "answer": "Tablespoon",
+   "tier": 2
+  },
+  {
+   "answer": "Teapot",
+   "tier": 2
+  },
+  {
+   "answer": "Teaspoon",
+   "tier": 2
+  },
+  {
+   "answer": "Thunderstorm",
+   "tier": 2
+  },
+  {
+   "answer": "Toothpaste",
+   "tier": 2
+  },
+  {
+   "answer": "Treehouse",
+   "tier": 2
+  },
+  {
+   "answer": "Underwater",
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "aliases": [
+    "Watermellon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waterfall",
+   "tier": 2
+  },
+  {
+   "answer": "Weekend",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelchair",
+   "tier": 2
+  },
+  {
+   "answer": "Windmill",
+   "tier": 2
+  },
+  {
+   "answer": "Windscreen",
+   "tier": 2
+  },
+  {
+   "answer": "Windshield",
+   "tier": 2
+  },
+  {
+   "answer": "Wristwatch",
+   "tier": 2
+  },
+  {
+   "answer": "Afternoon",
+   "tier": 2
+  },
+  {
+   "answer": "Anybody",
+   "tier": 2
+  },
+  {
+   "answer": "Anything",
+   "tier": 2
+  },
+  {
+   "answer": "Anyway",
+   "tier": 2
+  },
+  {
+   "answer": "Everybody",
+   "tier": 2
+  },
+  {
+   "answer": "Everyone",
+   "tier": 2
+  },
+  {
+   "answer": "Everything",
+   "tier": 2
+  },
+  {
+   "answer": "Everywhere",
+   "tier": 2
+  },
+  {
+   "answer": "Somebody",
+   "tier": 2
+  },
+  {
+   "answer": "Someone",
+   "tier": 2
+  },
+  {
+   "answer": "Something",
+   "tier": 2
+  },
+  {
+   "answer": "Sometimes",
+   "tier": 2
+  },
+  {
+   "answer": "Somewhere",
+   "tier": 2
+  },
+  {
+   "answer": "Nobody",
+   "tier": 2
+  },
+  {
+   "answer": "Nothing",
+   "tier": 2
+  },
+  {
+   "answer": "Nowhere",
+   "tier": 2
+  },
+  {
+   "answer": "Inside",
+   "tier": 2
+  },
+  {
+   "answer": "Upstairs",
+   "tier": 2
+  },
+  {
+   "answer": "Downstairs",
+   "tier": 2
+  },
+  {
+   "answer": "Without",
+   "tier": 2
+  },
+  {
+   "answer": "Himself",
+   "tier": 2
+  },
+  {
+   "answer": "Herself",
+   "tier": 2
+  },
+  {
+   "answer": "Myself",
+   "tier": 2
+  },
+  {
+   "answer": "Yourself",
+   "tier": 2
+  },
+  {
+   "answer": "Itself",
+   "tier": 2
+  },
+  {
+   "answer": "Bulldog",
+   "tier": 2
+  },
+  {
+   "answer": "Bullfrog",
+   "tier": 2
+  },
+  {
+   "answer": "Catfish",
+   "tier": 2
+  },
+  {
+   "answer": "Blueberry",
+   "tier": 2
+  },
+  {
+   "answer": "Blackberry",
+   "tier": 2
+  },
+  {
+   "answer": "Cheesecake",
+   "tier": 2
+  },
+  {
+   "answer": "Chopstick",
+   "tier": 2
+  },
+  {
+   "answer": "Cobweb",
+   "tier": 2
+  },
+  {
+   "answer": "Crossword",
+   "tier": 2
+  },
+  {
+   "answer": "Cupboard",
+   "tier": 2
+  },
+  {
+   "answer": "Dishwasher",
+   "tier": 2
+  },
+  {
+   "answer": "Doghouse",
+   "tier": 2
+  },
+  {
+   "answer": "Doorway",
+   "tier": 2
+  },
+  {
+   "answer": "Driveway",
+   "tier": 2
+  },
+  {
+   "answer": "Drumstick",
+   "tier": 2
+  },
+  {
+   "answer": "Eggshell",
+   "tier": 2
+  },
+  {
+   "answer": "Eyebrow",
+   "tier": 2
+  },
+  {
+   "answer": "Eyelash",
+   "tier": 2
+  },
+  {
+   "answer": "Farmyard",
+   "tier": 2
+  },
+  {
+   "answer": "Firetruck",
+   "tier": 2
+  },
+  {
+   "answer": "Flowerpot",
+   "tier": 2
+  },
+  {
+   "answer": "Footpath",
+   "tier": 2
+  },
+  {
+   "answer": "Gingerbread",
+   "tier": 2
+  },
+  {
+   "answer": "Grasshopper",
+   "tier": 2
+  },
+  {
+   "answer": "Greenhouse",
+   "tier": 2
+  },
+  {
+   "answer": "Hairdresser",
+   "tier": 2
+  },
+  {
+   "answer": "Hamburger",
+   "tier": 2
+  },
+  {
+   "answer": "Handball",
+   "tier": 2
+  },
+  {
+   "answer": "Haystack",
+   "tier": 2
+  },
+  {
+   "answer": "Hedgehog",
+   "tier": 2
+  },
+  {
+   "answer": "Highway",
+   "tier": 2
+  },
+  {
+   "answer": "Horsefly",
+   "tier": 2
+  },
+  {
+   "answer": "Iceberg",
+   "tier": 2
+  },
+  {
+   "answer": "Jigsaw",
+   "tier": 2
+  },
+  {
+   "answer": "Kneecap",
+   "tier": 2
+  },
+  {
+   "answer": "Landslide",
+   "tier": 2
+  },
+  {
+   "answer": "Lifeguard",
+   "tier": 2
+  },
+  {
+   "answer": "Lunchbox",
+   "tier": 2
+  },
+  {
+   "answer": "Meatball",
+   "tier": 2
+  },
+  {
+   "answer": "Moonwalk",
+   "tier": 2
+  },
+  {
+   "answer": "Nightgown",
+   "tier": 2
+  },
+  {
+   "answer": "Nighttime",
+   "tier": 2
+  },
+  {
+   "answer": "Nutshell",
+   "tier": 2
+  },
+  {
+   "answer": "Pigtail",
+   "tier": 2
+  },
+  {
+   "answer": "Ponytail",
+   "tier": 2
+  },
+  {
+   "answer": "Quicksand",
+   "tier": 2
+  },
+  {
+   "answer": "Rainforest",
+   "tier": 2
+  },
+  {
+   "answer": "Roadwork",
+   "tier": 2
+  },
+  {
+   "answer": "Rooftop",
+   "tier": 2
+  },
+  {
+   "answer": "Saucepan",
+   "tier": 2
+  },
+  {
+   "answer": "Scarecrow",
+   "tier": 2
+  },
+  {
+   "answer": "Screwdriver",
+   "tier": 2
+  },
+  {
+   "answer": "Shoelace",
+   "tier": 2
+  },
+  {
+   "answer": "Sidewalk",
+   "tier": 2
+  },
+  {
+   "answer": "Skyscraper",
+   "tier": 2
+  },
+  {
+   "answer": "Snowboard",
+   "tier": 2
+  },
+  {
+   "answer": "Spaceman",
+   "tier": 2
+  },
+  {
+   "answer": "Sunrise",
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "tier": 2
+  },
+  {
+   "answer": "Suitcase",
+   "tier": 2
+  },
+  {
+   "answer": "Surfboard",
+   "tier": 2
+  },
+  {
+   "answer": "Sweatshirt",
+   "tier": 2
+  },
+  {
+   "answer": "Tadpole",
+   "tier": 2
+  },
+  {
+   "answer": "Tailgate",
+   "tier": 2
+  },
+  {
+   "answer": "Tiptoe",
+   "tier": 2
+  },
+  {
+   "answer": "Toenail",
+   "tier": 2
+  },
+  {
+   "answer": "Toolbox",
+   "tier": 2
+  },
+  {
+   "answer": "Trapdoor",
+   "tier": 2
+  },
+  {
+   "answer": "Wallpaper",
+   "tier": 2
+  },
+  {
+   "answer": "Washcloth",
+   "tier": 2
+  },
+  {
+   "answer": "Whiteboard",
+   "tier": 2
+  },
+  {
+   "answer": "Wildlife",
+   "tier": 2
+  },
+  {
+   "answer": "Woodpecker",
+   "tier": 2
+  },
+  {
+   "answer": "Workshop",
+   "tier": 2
+  },
+  {
+   "answer": "Bootlace",
+   "tier": 3
+  },
+  {
+   "answer": "Breadcrumb",
+   "tier": 3
+  },
+  {
+   "answer": "Buttercup",
+   "tier": 3
+  },
+  {
+   "answer": "Candlestick",
+   "tier": 3
+  },
+  {
+   "answer": "Carpool",
+   "tier": 3
+  },
+  {
+   "answer": "Chalkboard",
+   "tier": 3
+  },
+  {
+   "answer": "Checkmate",
+   "tier": 3
+  },
+  {
+   "answer": "Clockwork",
+   "tier": 3
+  },
+  {
+   "answer": "Copycat",
+   "tier": 3
+  },
+  {
+   "answer": "Crowbar",
+   "tier": 3
+  },
+  {
+   "answer": "Dashboard",
+   "tier": 3
+  },
+  {
+   "answer": "Dumbbell",
+   "tier": 3
+  },
+  {
+   "answer": "Earring",
+   "tier": 3
+  },
+  {
+   "answer": "Earwig",
+   "tier": 3
+  },
+  {
+   "answer": "Fingerprint",
+   "tier": 3
+  },
+  {
+   "answer": "Fishhook",
+   "tier": 3
+  },
+  {
+   "answer": "Flagpole",
+   "tier": 3
+  },
+  {
+   "answer": "Frostbite",
+   "tier": 3
+  },
+  {
+   "answer": "Gumboot",
+   "tier": 3
+  },
+  {
+   "answer": "Hairpin",
+   "tier": 3
+  },
+  {
+   "answer": "Handcuff",
+   "tier": 3
+  },
+  {
+   "answer": "Headlight",
+   "tier": 3
+  },
+  {
+   "answer": "Hilltop",
+   "tier": 3
+  },
+  {
+   "answer": "Horseradish",
+   "tier": 3
+  },
+  {
+   "answer": "Housefly",
+   "tier": 3
+  },
+  {
+   "answer": "Jackpot",
+   "tier": 3
+  },
+  {
+   "answer": "Keyhole",
+   "tier": 3
+  },
+  {
+   "answer": "Kingfisher",
+   "tier": 3
+  },
+  {
+   "answer": "Knapsack",
+   "tier": 3
+  },
+  {
+   "answer": "Lampshade",
+   "tier": 3
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 3
+  },
+  {
+   "answer": "Limestone",
+   "tier": 3
+  },
+  {
+   "answer": "Locksmith",
+   "tier": 3
+  },
+  {
+   "answer": "Longboat",
+   "tier": 3
+  },
+  {
+   "answer": "Lowercase",
+   "tier": 3
+  },
+  {
+   "answer": "Marketplace",
+   "tier": 3
+  },
+  {
+   "answer": "Masterpiece",
+   "tier": 3
+  },
+  {
+   "answer": "Matchbox",
+   "tier": 3
+  },
+  {
+   "answer": "Mousetrap",
+   "tier": 3
+  },
+  {
+   "answer": "Nursemaid",
+   "tier": 3
+  },
+  {
+   "answer": "Oatmeal",
+   "tier": 3
+  },
+  {
+   "answer": "Outback",
+   "tier": 3
+  },
+  {
+   "answer": "Overboard",
+   "tier": 3
+  },
+  {
+   "answer": "Paperclip",
+   "tier": 3
+  },
+  {
+   "answer": "Passport",
+   "tier": 3
+  },
+  {
+   "answer": "Peppermint",
+   "tier": 3
+  },
+  {
+   "answer": "Pickpocket",
+   "tier": 3
+  },
+  {
+   "answer": "Pinwheel",
+   "tier": 3
+  },
+  {
+   "answer": "Pitchfork",
+   "tier": 3
+  },
+  {
+   "answer": "Placemat",
+   "tier": 3
+  },
+  {
+   "answer": "Plaything",
+   "tier": 3
+  },
+  {
+   "answer": "Porthole",
+   "tier": 3
+  },
+  {
+   "answer": "Quarterback",
+   "tier": 3
+  },
+  {
+   "answer": "Rattletrap",
+   "tier": 3
+  },
+  {
+   "answer": "Sandpaper",
+   "tier": 3
+  },
+  {
+   "answer": "Sawdust",
+   "tier": 3
+  },
+  {
+   "answer": "Scrapbook",
+   "tier": 3
+  },
+  {
+   "answer": "Seaweed",
+   "tier": 3
+  },
+  {
+   "answer": "Sheepdog",
+   "tier": 3
+  },
+  {
+   "answer": "Shipyard",
+   "tier": 3
+  },
+  {
+   "answer": "Shortbread",
+   "tier": 3
+  },
+  {
+   "answer": "Silverware",
+   "tier": 3
+  },
+  {
+   "answer": "Slingshot",
+   "tier": 3
+  },
+  {
+   "answer": "Snapshot",
+   "tier": 3
+  },
+  {
+   "answer": "Soundproof",
+   "tier": 3
+  },
+  {
+   "answer": "Spearmint",
+   "tier": 3
+  },
+  {
+   "answer": "Spotlight",
+   "tier": 3
+  },
+  {
+   "answer": "Stagecoach",
+   "tier": 3
+  },
+  {
+   "answer": "Starlight",
+   "tier": 3
+  },
+  {
+   "answer": "Steamboat",
+   "tier": 3
+  },
+  {
+   "answer": "Stopwatch",
+   "tier": 3
+  },
+  {
+   "answer": "Sundial",
+   "tier": 3
+  },
+  {
+   "answer": "Sunbeam",
+   "tier": 3
+  },
+  {
+   "answer": "Tablecloth",
+   "tier": 3
+  },
+  {
+   "answer": "Thumbtack",
+   "tier": 3
+  },
+  {
+   "answer": "Timetable",
+   "tier": 3
+  },
+  {
+   "answer": "Toothpick",
+   "tier": 3
+  },
+  {
+   "answer": "Touchdown",
+   "tier": 3
+  },
+  {
+   "answer": "Trademark",
+   "tier": 3
+  },
+  {
+   "answer": "Turtleneck",
+   "tier": 3
+  },
+  {
+   "answer": "Typewriter",
+   "tier": 3
+  },
+  {
+   "answer": "Uppercase",
+   "tier": 3
+  },
+  {
+   "answer": "Wasteland",
+   "tier": 3
+  },
+  {
+   "answer": "Watchdog",
+   "tier": 3
+  },
+  {
+   "answer": "Waterproof",
+   "tier": 3
+  },
+  {
+   "answer": "Wavelength",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelbarrow",
+   "tier": 3
+  },
+  {
+   "answer": "Whirlpool",
+   "tier": 3
+  },
+  {
+   "answer": "Windowsill",
+   "tier": 3
+  },
+  {
+   "answer": "Wishbone",
+   "tier": 3
+  },
+  {
+   "answer": "Woodland",
+   "tier": 3
+  },
+  {
+   "answer": "Worldwide",
+   "tier": 3
+  },
+  {
+   "answer": "Yardstick",
+   "tier": 3
+  },
+  {
+   "answer": "Bellwether",
+   "tier": 6,
+   "lore": "Bell plus wether, the old word for the lead ram of a flock, who wore a bell round his neck; now it means whoever sets the trend."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Butter",
+   "aliases": [
+    "Sun",
+    "Rain",
+    "Fire"
+   ],
+   "reason": "Only half a compound. Stick another word on."
+  }
+ ],
+ "section": "Word play"
+}

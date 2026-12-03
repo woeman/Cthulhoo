@@ -1,0 +1,1740 @@
+{
+ "id": "history-renaissance-figures",
+ "text": "Name a famous person of the European Renaissance.",
+ "category": "history",
+ "flavor": "Candlelit workshops, wet plaster and ink-stained fingers. The masters still sketch in the drowned cathedrals.",
+ "rules": "Any notable artist, writer, thinker, scientist, explorer, patron or ruler active in Europe from about 1300 to 1620.",
+ "answers": [
+  {
+   "answer": "Leonardo da Vinci",
+   "aliases": [
+    "Leonardo",
+    "Da Vinci",
+    "Leanardo da Vinci",
+    "Leonard da Vinci"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Michelangelo",
+   "aliases": [
+    "Michelangelo Buonarroti",
+    "Michaelangelo",
+    "Michelangello",
+    "Micheal Angelo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raphael",
+   "aliases": [
+    "Raffaello",
+    "Raffaello Sanzio",
+    "Raphael Sanzio",
+    "Rafael",
+    "Raphel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Donatello",
+   "aliases": [
+    "Donatelo",
+    "Donato di Niccolò"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "William Shakespeare",
+   "aliases": [
+    "Shakespeare",
+    "Shakespear",
+    "Shakespere",
+    "The Bard",
+    "Shakspeare"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Galileo Galilei",
+   "aliases": [
+    "Galileo",
+    "Gallileo",
+    "Galilleo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nicolaus Copernicus",
+   "aliases": [
+    "Copernicus",
+    "Nicholas Copernicus",
+    "Kopernik",
+    "Copernicous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christopher Columbus",
+   "aliases": [
+    "Columbus",
+    "Cristoforo Colombo",
+    "Cristobal Colon",
+    "Christopher Colombus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lorenzo de' Medici",
+   "aliases": [
+    "Lorenzo the Magnificent",
+    "Lorenzo Medici"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Botticelli",
+   "aliases": [
+    "Sandro Botticelli",
+    "Boticelli",
+    "Botticeli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Titian",
+   "aliases": [
+    "Tiziano",
+    "Tiziano Vecellio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Niccolò Machiavelli",
+   "aliases": [
+    "Machiavelli",
+    "Machiaveli",
+    "Macchiavelli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dante Alighieri",
+   "aliases": [
+    "Dante",
+    "Dante Aligheri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrarch",
+   "aliases": [
+    "Francesco Petrarca",
+    "Petrarca",
+    "Petrach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giovanni Boccaccio",
+   "aliases": [
+    "Boccaccio",
+    "Bocaccio",
+    "Boccacio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Filippo Brunelleschi",
+   "aliases": [
+    "Brunelleschi",
+    "Brunneleschi",
+    "Brunellesci"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giotto",
+   "aliases": [
+    "Giotto di Bondone",
+    "Gioto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lorenzo Ghiberti",
+   "aliases": [
+    "Ghiberti",
+    "Gilberti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Masaccio",
+   "aliases": [
+    "Masacio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fra Angelico",
+   "aliases": [
+    "Fra Angelo",
+    "Beato Angelico",
+    "Guido di Pietro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paolo Uccello",
+   "aliases": [
+    "Uccello",
+    "Ucello"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piero della Francesca",
+   "aliases": [
+    "Della Francesca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrea Mantegna",
+   "aliases": [
+    "Mantegna",
+    "Mantenga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giovanni Bellini",
+   "aliases": [
+    "Bellini",
+    "Gentile Bellini",
+    "Jacopo Bellini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giorgione",
+   "aliases": [
+    "Giorgio da Castelfranco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tintoretto",
+   "aliases": [
+    "Tintoreto",
+    "Jacopo Tintoretto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paolo Veronese",
+   "aliases": [
+    "Veronese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Correggio",
+   "aliases": [
+    "Antonio da Correggio",
+    "Corregio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrea del Verrocchio",
+   "aliases": [
+    "Verrocchio",
+    "Verocchio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Domenico Ghirlandaio",
+   "aliases": [
+    "Ghirlandaio",
+    "Ghirlandajo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benvenuto Cellini",
+   "aliases": [
+    "Cellini",
+    "Celini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giorgio Vasari",
+   "aliases": [
+    "Vasari"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrea Palladio",
+   "aliases": [
+    "Palladio",
+    "Paladio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donato Bramante",
+   "aliases": [
+    "Bramante"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leon Battista Alberti",
+   "aliases": [
+    "Alberti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albrecht Dürer",
+   "aliases": [
+    "Dürer",
+    "Duerer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hans Holbein",
+   "aliases": [
+    "Holbein",
+    "Hans Holbein the Younger",
+    "Holbien"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jan van Eyck",
+   "aliases": [
+    "Van Eyck",
+    "Jan Van Eick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hieronymus Bosch",
+   "aliases": [
+    "Bosch",
+    "Hieronymous Bosch",
+    "Jheronimus Bosch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pieter Bruegel",
+   "aliases": [
+    "Bruegel",
+    "Brueghel",
+    "Pieter Brueghel",
+    "Breugel",
+    "Pieter Bruegel the Elder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rogier van der Weyden",
+   "aliases": [
+    "Van der Weyden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Greco",
+   "aliases": [
+    "Domenikos Theotokopoulos",
+    "El Grecco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Erasmus",
+   "aliases": [
+    "Desiderius Erasmus",
+    "Erasmus of Rotterdam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas More",
+   "aliases": [
+    "Sir Thomas More",
+    "St Thomas More",
+    "Thomas Moore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Martin Luther",
+   "aliases": [
+    "Luther",
+    "Martin Luter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Calvin",
+   "aliases": [
+    "Calvin",
+    "Jean Calvin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johannes Gutenberg",
+   "aliases": [
+    "Gutenberg",
+    "Johann Gutenberg",
+    "Guttenberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christopher Marlowe",
+   "aliases": [
+    "Marlowe",
+    "Kit Marlowe",
+    "Christopher Marlow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edmund Spenser",
+   "aliases": [
+    "Spenser",
+    "Edmund Spencer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ben Jonson",
+   "aliases": [
+    "Jonson",
+    "Ben Johnson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis Bacon",
+   "aliases": [
+    "Bacon",
+    "Sir Francis Bacon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Miguel de Cervantes",
+   "aliases": [
+    "Cervantes",
+    "Miguel Cervantes",
+    "Cervantez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lope de Vega",
+   "aliases": [
+    "Lope",
+    "Lope de Vegas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michel de Montaigne",
+   "aliases": [
+    "Montaigne",
+    "Montaign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "François Rabelais",
+   "aliases": [
+    "Rabelais"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tycho Brahe",
+   "aliases": [
+    "Brahe",
+    "Tycho",
+    "Tyco Brahe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johannes Kepler",
+   "aliases": [
+    "Kepler",
+    "Johann Kepler",
+    "Keppler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andreas Vesalius",
+   "aliases": [
+    "Vesalius",
+    "Vesallius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paracelsus",
+   "aliases": [
+    "Paracelcus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gerardus Mercator",
+   "aliases": [
+    "Mercator",
+    "Gerard Mercator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vasco da Gama",
+   "aliases": [
+    "Da Gama",
+    "Vasco de Gama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferdinand Magellan",
+   "aliases": [
+    "Magellan",
+    "Fernão de Magalhães",
+    "Fernando de Magallanes",
+    "Magellen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amerigo Vespucci",
+   "aliases": [
+    "Vespucci",
+    "Amerigo",
+    "Americo Vespucci"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Cabot",
+   "aliases": [
+    "Giovanni Caboto",
+    "Cabot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hernán Cortés",
+   "aliases": [
+    "Cortés",
+    "Cortez",
+    "Hernando Cortez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francisco Pizarro",
+   "aliases": [
+    "Pizarro",
+    "Pizzaro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bartolomeu Dias",
+   "aliases": [
+    "Bartholomew Dias",
+    "Bartolomeu Diaz",
+    "Dias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry the Navigator",
+   "aliases": [
+    "Prince Henry the Navigator",
+    "Infante Henrique"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis Drake",
+   "aliases": [
+    "Sir Francis Drake",
+    "Drake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walter Raleigh",
+   "aliases": [
+    "Sir Walter Raleigh",
+    "Raleigh",
+    "Ralegh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cosimo de' Medici",
+   "aliases": [
+    "Cosimo Medici",
+    "Cosimo the Elder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catherine de' Medici",
+   "aliases": [
+    "Catherine Medici"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pope Julius II",
+   "aliases": [
+    "Julius II",
+    "Warrior Pope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pope Leo X",
+   "aliases": [
+    "Leo X",
+    "Giovanni de' Medici"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucrezia Borgia",
+   "aliases": [
+    "Borgia",
+    "Lucretia Borgia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cesare Borgia",
+   "aliases": [
+    "Caesar Borgia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pope Alexander VI",
+   "aliases": [
+    "Alexander VI",
+    "Rodrigo Borgia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isabella d'Este",
+   "tier": 2
+  },
+  {
+   "answer": "Isabella I of Castile",
+   "aliases": [
+    "Queen Isabella",
+    "Isabella of Castile",
+    "Isabella I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferdinand II of Aragon",
+   "aliases": [
+    "King Ferdinand",
+    "Ferdinand of Aragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry VIII",
+   "aliases": [
+    "King Henry VIII",
+    "Henry the Eighth",
+    "Henry 8th"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth I",
+   "aliases": [
+    "Queen Elizabeth I",
+    "Elizabeth the First",
+    "Good Queen Bess",
+    "Virgin Queen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anne Boleyn",
+   "aliases": [
+    "Ann Boleyn",
+    "Anne Bolyn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis I of France",
+   "aliases": [
+    "François I",
+    "Francis I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles V",
+   "aliases": [
+    "Holy Roman Emperor Charles V",
+    "Charles V of Spain",
+    "Carlos I"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philip II of Spain",
+   "aliases": [
+    "Philip II",
+    "Felipe II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suleiman the Magnificent",
+   "aliases": [
+    "Suleiman",
+    "Suleyman the Magnificent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Girolamo Savonarola",
+   "aliases": [
+    "Savonarola",
+    "Savanarola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pico della Mirandola",
+   "aliases": [
+    "Giovanni Pico della Mirandola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marsilio Ficino",
+   "aliases": [
+    "Ficino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baldassare Castiglione",
+   "aliases": [
+    "Castiglione"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ludovico Ariosto",
+   "aliases": [
+    "Ariosto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torquato Tasso",
+   "aliases": [
+    "Tasso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giordano Bruno",
+   "tier": 2
+  },
+  {
+   "answer": "Sofonisba Anguissola",
+   "aliases": [
+    "Anguissola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Artemisia Gentileschi",
+   "aliases": [
+    "Gentileschi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lavinia Fontana",
+   "tier": 2
+  },
+  {
+   "answer": "Christine de Pizan",
+   "aliases": [
+    "Christine de Pisan",
+    "de Pizan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Josquin des Prez",
+   "aliases": [
+    "Josquin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giovanni Pierluigi da Palestrina",
+   "aliases": [
+    "Palestrina",
+    "Pierluigi da Palestrina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Tallis",
+   "aliases": [
+    "Tallis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Byrd",
+   "aliases": [
+    "Byrd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Claudio Monteverdi",
+   "aliases": [
+    "Monteverdi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caravaggio",
+   "aliases": [
+    "Michelangelo Merisi",
+    "Carravaggio",
+    "Caravagio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Paul Rubens",
+   "aliases": [
+    "Rubens",
+    "Reubens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Dowland",
+   "aliases": [
+    "Dowland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fra Filippo Lippi",
+   "aliases": [
+    "Filippo Lippi",
+    "Filippino Lippi",
+    "Lippi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benozzo Gozzoli",
+   "aliases": [
+    "Gozzoli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luca della Robbia",
+   "aliases": [
+    "Della Robbia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antonio Pollaiuolo",
+   "aliases": [
+    "Pollaiuolo",
+    "Piero del Pollaiuolo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Perugino",
+   "aliases": [
+    "Pietro Perugino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinturicchio",
+   "aliases": [
+    "Pintoricchio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luca Signorelli",
+   "aliases": [
+    "Signorelli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duccio",
+   "aliases": [
+    "Duccio di Buoninsegna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simone Martini",
+   "tier": 3
+  },
+  {
+   "answer": "Cimabue",
+   "aliases": [
+    "Cenni di Pepo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrea del Sarto",
+   "aliases": [
+    "Del Sarto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pontormo",
+   "aliases": [
+    "Jacopo Pontormo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bronzino",
+   "aliases": [
+    "Agnolo Bronzino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parmigianino",
+   "aliases": [
+    "Parmigianino painter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosso Fiorentino",
+   "tier": 3
+  },
+  {
+   "answer": "Giulio Romano",
+   "tier": 3
+  },
+  {
+   "answer": "Sebastiano del Piombo",
+   "aliases": [
+    "Del Piombo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lorenzo Lotto",
+   "tier": 3
+  },
+  {
+   "answer": "Vittore Carpaccio",
+   "aliases": [
+    "Carpaccio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antonello da Messina",
+   "aliases": [
+    "Antonello"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giambologna",
+   "aliases": [
+    "Giovanni da Bologna",
+    "Jean de Boulogne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacopo Sansovino",
+   "aliases": [
+    "Sansovino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michelozzo",
+   "aliases": [
+    "Michelozzo di Bartolomeo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bernardo Rossellino",
+   "aliases": [
+    "Rossellino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baldassare Peruzzi",
+   "aliases": [
+    "Peruzzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antonio da Sangallo",
+   "aliases": [
+    "Sangallo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giacomo della Porta",
+   "aliases": [
+    "Della Porta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vignola",
+   "aliases": [
+    "Giacomo da Vignola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hans Memling",
+   "aliases": [
+    "Memling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hugo van der Goes",
+   "aliases": [
+    "Van der Goes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Campin",
+   "aliases": [
+    "Campin",
+    "Master of Flémalle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quentin Matsys",
+   "aliases": [
+    "Quentin Massys",
+    "Matsys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucas Cranach",
+   "aliases": [
+    "Cranach",
+    "Lucas Cranach the Elder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matthias Grünewald",
+   "aliases": [
+    "Grunewald"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albrecht Altdorfer",
+   "aliases": [
+    "Altdorfer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hans Baldung",
+   "aliases": [
+    "Hans Baldung Grien"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tilman Riemenschneider",
+   "aliases": [
+    "Riemenschneider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Veit Stoss",
+   "aliases": [
+    "Wit Stwosz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jean Fouquet",
+   "aliases": [
+    "Fouquet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jean Clouet",
+   "aliases": [
+    "François Clouet",
+    "Clouet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicholas Hilliard",
+   "aliases": [
+    "Hilliard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inigo Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Philip Sidney",
+   "aliases": [
+    "Sir Philip Sidney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Wyatt",
+   "aliases": [
+    "Sir Thomas Wyatt",
+    "Wyatt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Kyd",
+   "aliases": [
+    "Kyd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Donne",
+   "aliases": [
+    "Donne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Dee",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cromwell",
+   "tier": 3
+  },
+  {
+   "answer": "Cardinal Wolsey",
+   "aliases": [
+    "Thomas Wolsey",
+    "Wolsey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Tyndale",
+   "aliases": [
+    "Tyndale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cranmer",
+   "aliases": [
+    "Cranmer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary Queen of Scots",
+   "aliases": [
+    "Mary Stuart",
+    "Mary I of Scotland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mary I of England",
+   "aliases": [
+    "Bloody Mary",
+    "Mary Tudor",
+    "Queen Mary I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Jane Grey",
+   "aliases": [
+    "Jane Grey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catherine of Aragon",
+   "aliases": [
+    "Katherine of Aragon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret of Austria",
+   "aliases": [
+    "Margaret of Parma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marguerite de Navarre",
+   "aliases": [
+    "Marguerite of Navarre",
+    "Margaret of Navarre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pierre de Ronsard",
+   "aliases": [
+    "Ronsard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joachim du Bellay",
+   "aliases": [
+    "Du Bellay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luís de Camões",
+   "aliases": [
+    "Camões",
+    "Camoens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garcilaso de la Vega",
+   "aliases": [
+    "Garcilaso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teresa of Ávila",
+   "aliases": [
+    "St Teresa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ignatius of Loyola",
+   "aliases": [
+    "Ignatius Loyola",
+    "Loyola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huldrych Zwingli",
+   "aliases": [
+    "Zwingli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip Melanchthon",
+   "aliases": [
+    "Melanchthon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jan Hus",
+   "aliases": [
+    "John Huss",
+    "Hus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Wycliffe",
+   "aliases": [
+    "Wycliffe",
+    "Wyclif"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicholas of Cusa",
+   "aliases": [
+    "Cusanus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lorenzo Valla",
+   "aliases": [
+    "Valla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poggio Bracciolini",
+   "aliases": [
+    "Poggio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leonardo Bruni",
+   "aliases": [
+    "Bruni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coluccio Salutati",
+   "aliases": [
+    "Salutati"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manuel Chrysoloras",
+   "aliases": [
+    "Chrysoloras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aldus Manutius",
+   "aliases": [
+    "Aldo Manuzio",
+    "Manutius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Caxton",
+   "aliases": [
+    "Caxton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luca Pacioli",
+   "aliases": [
+    "Pacioli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerolamo Cardano",
+   "aliases": [
+    "Cardano",
+    "Girolamo Cardano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Niccolò Tartaglia",
+   "aliases": [
+    "Tartaglia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simon Stevin",
+   "aliases": [
+    "Stevin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "François Viète",
+   "aliases": [
+    "Vieta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Napier",
+   "aliases": [
+    "Napier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Gilbert",
+   "tier": 3
+  },
+  {
+   "answer": "Ambroise Paré",
+   "aliases": [
+    "Paré"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gabriele Falloppio",
+   "aliases": [
+    "Fallopius",
+    "Falloppio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Servetus",
+   "aliases": [
+    "Servetus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conrad Gessner",
+   "aliases": [
+    "Gessner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Georgius Agricola",
+   "tier": 3
+  },
+  {
+   "answer": "Regiomontanus",
+   "aliases": [
+    "Johannes Müller von Königsberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martin Waldseemüller",
+   "aliases": [
+    "Waldseemuller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abraham Ortelius",
+   "aliases": [
+    "Ortelius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giovanni da Verrazzano",
+   "aliases": [
+    "Verrazzano",
+    "Verrazano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacques Cartier",
+   "aliases": [
+    "Cartier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pedro Álvares Cabral",
+   "aliases": [
+    "Cabral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasco Núñez de Balboa",
+   "aliases": [
+    "Balboa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Juan Ponce de León",
+   "aliases": [
+    "Ponce de Leon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hernando de Soto",
+   "aliases": [
+    "De Soto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francisco de Orellana",
+   "aliases": [
+    "Orellana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martin Frobisher",
+   "aliases": [
+    "Frobisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Hudson",
+   "tier": 3
+  },
+  {
+   "answer": "Willem Barentsz",
+   "aliases": [
+    "Barentsz",
+    "Barents"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ludovico Sforza",
+   "aliases": [
+    "Ludovico il Moro",
+    "Sforza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federico da Montefeltro",
+   "aliases": [
+    "Montefeltro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigismondo Malatesta",
+   "aliases": [
+    "Malatesta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matthias Corvinus",
+   "aliases": [
+    "Corvinus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maximilian I",
+   "aliases": [
+    "Emperor Maximilian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope Nicholas V",
+   "aliases": [
+    "Nicholas V"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope Sixtus IV",
+   "aliases": [
+    "Sixtus IV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope Paul III",
+   "aliases": [
+    "Paul III"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vittoria Colonna",
+   "aliases": [
+    "Colonna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Veronica Franco",
+   "aliases": [
+    "Veronica Franco poet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caterina Sforza",
+   "tier": 3
+  },
+  {
+   "answer": "Beatrice d'Este",
+   "tier": 3
+  },
+  {
+   "answer": "Properzia de' Rossi",
+   "tier": 3
+  },
+  {
+   "answer": "Plautilla Nelli",
+   "aliases": [
+    "Nelli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Levina Teerlinc",
+   "aliases": [
+    "Teerlinc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Morley",
+   "aliases": [
+    "Morley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orlando di Lasso",
+   "aliases": [
+    "Orlande de Lassus",
+    "Lassus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guillaume Dufay",
+   "aliases": [
+    "Dufay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Dunstable",
+   "aliases": [
+    "Dunstable",
+    "Dunstaple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carlo Gesualdo",
+   "aliases": [
+    "Gesualdo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andrea Gabrieli",
+   "aliases": [
+    "Giovanni Gabrieli",
+    "Gabrieli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fra Bartolomeo",
+   "aliases": [
+    "Baccio della Porta"
+   ],
+   "tier": 6,
+   "lore": "A Florentine friar-painter who burned some of his own work in Savonarola's bonfire of 1497, then returned to paint calm, grand altarpieces."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Leonardo DiCaprio",
+   "aliases": [
+    "Teenage Mutant Ninja Turtles",
+    "Ninja Turtles",
+    "Splinter"
+   ],
+   "reason": "Named after the masters, but not one of them. Which real person?"
+  },
+  {
+   "answer": "Rembrandt",
+   "aliases": [
+    "Vermeer",
+    "Rembrandt van Rijn",
+    "Johannes Vermeer"
+   ],
+   "reason": "A Dutch master of the Golden Age that came just after. The deep wants someone earlier."
+  },
+  {
+   "answer": "Isaac Newton",
+   "aliases": [
+    "Newton",
+    "Napoleon",
+    "Mozart",
+    "Bach"
+   ],
+   "reason": "That person came later than the Renaissance."
+  }
+ ],
+ "section": "Ancient worlds"
+}

@@ -1,0 +1,1335 @@
+{
+ "id": "statistics-basketball-terms",
+ "text": "Name a basketball term.",
+ "category": "sport",
+ "flavor": "The hoop hangs high in the dark water, and something with very long arms is guarding the paint.",
+ "rules": "Any word or phrase from basketball for shots, plays, positions, rules, fouls, the court or gear. NBA, NBL, WNBA and schoolyard words all count.",
+ "answers": [
+  {
+   "answer": "Slam dunk",
+   "aliases": [
+    "Dunk",
+    "Slam",
+    "Jam"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Three-pointer",
+   "aliases": [
+    "Three",
+    "Trey",
+    "Three point shot",
+    "Triple",
+    "Three-point"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Free throw",
+   "aliases": [
+    "Foul shot",
+    "Charity stripe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rebound",
+   "aliases": [
+    "Rebounding",
+    "Board",
+    "Boards",
+    "Offensive rebound",
+    "Defensive rebound"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dribble",
+   "aliases": [
+    "Dribbling",
+    "Dribbel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Layup",
+   "aliases": [
+    "Lay in"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Travelling",
+   "aliases": [
+    "Traveling",
+    "Travel",
+    "Walking",
+    "Steps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hoop",
+   "aliases": [
+    "Basket",
+    "Ring",
+    "Rim",
+    "Net"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Point guard",
+   "aliases": [
+    "PG",
+    "Point",
+    "Floor general"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Foul",
+   "aliases": [
+    "Personal foul",
+    "Fouls",
+    "Fouled out",
+    "Foul out"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shooting guard",
+   "aliases": [
+    "SG",
+    "Two guard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Small forward",
+   "aliases": [
+    "SF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power forward",
+   "aliases": [
+    "PF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centre",
+   "aliases": [
+    "Center",
+    "Big man",
+    "Five"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assist",
+   "aliases": [
+    "Assists",
+    "Dime",
+    "Dimes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steal",
+   "aliases": [
+    "Steals",
+    "Pick-pocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Block",
+   "aliases": [
+    "Blocked shot",
+    "Rejection",
+    "Stuff",
+    "Swat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jump shot",
+   "aliases": [
+    "Jumper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alley-oop",
+   "aliases": [
+    "Ally oop",
+    "Oop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Double dribble",
+   "tier": 2
+  },
+  {
+   "answer": "Shot clock",
+   "aliases": [
+    "24-second clock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Backboard",
+   "aliases": [
+    "Glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Key",
+   "aliases": [
+    "Paint",
+    "The lane",
+    "Restricted area",
+    "Painted area"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three-point line",
+   "aliases": [
+    "Arc",
+    "Three-point arc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Free-throw line",
+   "aliases": [
+    "Foul line"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tip-off",
+   "aliases": [
+    "Jump ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pick and roll",
+   "aliases": [
+    "Screen and roll",
+    "Pick",
+    "Screen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fast break",
+   "aliases": [
+    "Transition"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Man-to-man",
+   "aliases": [
+    "Man-to-man defence",
+    "Man-to-man defense"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zone defence",
+   "aliases": [
+    "Zone defense",
+    "Zone",
+    "2-3 zone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Full-court press",
+   "aliases": [
+    "Press"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air ball",
+   "tier": 2
+  },
+  {
+   "answer": "Swish",
+   "aliases": [
+    "Nothing but net",
+    "Splash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buzzer beater",
+   "aliases": [
+    "Buzzer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Double-double",
+   "aliases": [
+    "Triple-double"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossover",
+   "aliases": [
+    "Killer crossover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Timeout",
+   "tier": 2
+  },
+  {
+   "answer": "Technical foul",
+   "aliases": [
+    "Technical",
+    "Tech",
+    "T"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flagrant foul",
+   "aliases": [
+    "Flagrant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "And-one",
+   "aliases": [
+    "Three-point play",
+    "Old-fashioned three"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank shot",
+   "aliases": [
+    "Off the glass",
+    "Banker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hook shot",
+   "aliases": [
+    "Hook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fadeaway",
+   "aliases": [
+    "Fadeaway jumper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goaltending",
+   "aliases": [
+    "Basket interference"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charge",
+   "tier": 3,
+   "aliases": [
+    "Charging",
+    "Offensive foul",
+    "Take a charge"
+   ]
+  },
+  {
+   "answer": "Blocking foul",
+   "tier": 3
+  },
+  {
+   "answer": "Reach-in",
+   "tier": 3
+  },
+  {
+   "answer": "Shooting foul",
+   "tier": 3
+  },
+  {
+   "answer": "Loose ball foul",
+   "tier": 3
+  },
+  {
+   "answer": "Intentional foul",
+   "tier": 3,
+   "aliases": [
+    "Hack-a-Shaq"
+   ]
+  },
+  {
+   "answer": "Unsportsmanlike foul",
+   "tier": 3
+  },
+  {
+   "answer": "Bonus",
+   "tier": 3,
+   "aliases": [
+    "In the bonus",
+    "Penalty situation"
+   ]
+  },
+  {
+   "answer": "Foul trouble",
+   "tier": 3
+  },
+  {
+   "answer": "Three-second violation",
+   "tier": 3,
+   "aliases": [
+    "Three seconds",
+    "3 in the key"
+   ]
+  },
+  {
+   "answer": "Five-second violation",
+   "tier": 3
+  },
+  {
+   "answer": "Eight-second violation",
+   "tier": 3,
+   "aliases": [
+    "Backcourt violation",
+    "Over and back",
+    "Half-court violation"
+   ]
+  },
+  {
+   "answer": "Carrying",
+   "tier": 3,
+   "aliases": [
+    "Palming",
+    "Carry"
+   ]
+  },
+  {
+   "answer": "Kicked ball",
+   "tier": 3
+  },
+  {
+   "answer": "Shot clock violation",
+   "tier": 3
+  },
+  {
+   "answer": "Out of bounds",
+   "tier": 3,
+   "aliases": [
+    "OOB"
+   ]
+  },
+  {
+   "answer": "Inbound",
+   "tier": 3,
+   "aliases": [
+    "Inbounds pass",
+    "Inbounding"
+   ]
+  },
+  {
+   "answer": "Backcourt",
+   "tier": 3,
+   "aliases": [
+    "Frontcourt",
+    "Half-court"
+   ]
+  },
+  {
+   "answer": "Baseline",
+   "tier": 3,
+   "aliases": [
+    "Sideline"
+   ]
+  },
+  {
+   "answer": "Low block",
+   "tier": 3
+  },
+  {
+   "answer": "Elbow",
+   "tier": 3
+  },
+  {
+   "answer": "Post up",
+   "tier": 3,
+   "aliases": [
+    "Posting up",
+    "Post",
+    "Low post",
+    "High post"
+   ]
+  },
+  {
+   "answer": "Wing",
+   "tier": 3
+  },
+  {
+   "answer": "Top of the key",
+   "tier": 3
+  },
+  {
+   "answer": "Corner three",
+   "tier": 3
+  },
+  {
+   "answer": "Logo shot",
+   "tier": 3,
+   "aliases": [
+    "Logo three"
+   ]
+  },
+  {
+   "answer": "Deep three",
+   "tier": 3,
+   "aliases": [
+    "Heat check"
+   ]
+  },
+  {
+   "answer": "Pull-up jumper",
+   "tier": 3,
+   "aliases": [
+    "Pull-up"
+   ]
+  },
+  {
+   "answer": "Step-back",
+   "tier": 3
+  },
+  {
+   "answer": "Euro step",
+   "tier": 3
+  },
+  {
+   "answer": "Floater",
+   "tier": 3,
+   "aliases": [
+    "Teardrop"
+   ]
+  },
+  {
+   "answer": "Finger roll",
+   "tier": 3
+  },
+  {
+   "answer": "Reverse layup",
+   "tier": 3,
+   "aliases": [
+    "Reverse"
+   ]
+  },
+  {
+   "answer": "Scoop shot",
+   "tier": 3
+  },
+  {
+   "answer": "Tomahawk",
+   "tier": 3,
+   "aliases": [
+    "Tomahawk dunk"
+   ]
+  },
+  {
+   "answer": "Windmill",
+   "tier": 3,
+   "aliases": [
+    "Windmill dunk"
+   ]
+  },
+  {
+   "answer": "Between the legs",
+   "tier": 3
+  },
+  {
+   "answer": "360 dunk",
+   "tier": 3,
+   "aliases": [
+    "Three-sixty"
+   ]
+  },
+  {
+   "answer": "Putback",
+   "tier": 3,
+   "aliases": [
+    "Tip-in"
+   ]
+  },
+  {
+   "answer": "Posterize",
+   "tier": 3,
+   "aliases": [
+    "Posterized",
+    "Poster dunk"
+   ]
+  },
+  {
+   "answer": "Spin move",
+   "tier": 3,
+   "aliases": [
+    "Spin"
+   ]
+  },
+  {
+   "answer": "Hesitation",
+   "tier": 3,
+   "aliases": [
+    "Hesi"
+   ]
+  },
+  {
+   "answer": "Behind the back",
+   "tier": 3
+  },
+  {
+   "answer": "No-look pass",
+   "tier": 3
+  },
+  {
+   "answer": "Bounce pass",
+   "tier": 3,
+   "aliases": [
+    "Chest pass",
+    "Overhead pass",
+    "Outlet pass",
+    "Entry pass",
+    "Skip pass"
+   ]
+  },
+  {
+   "answer": "Lob",
+   "tier": 3,
+   "aliases": [
+    "Lob pass"
+   ]
+  },
+  {
+   "answer": "Give and go",
+   "tier": 3
+  },
+  {
+   "answer": "Backdoor",
+   "tier": 3,
+   "aliases": [
+    "Backdoor cut"
+   ]
+  },
+  {
+   "answer": "Box out",
+   "tier": 3,
+   "aliases": [
+    "Boxing out"
+   ]
+  },
+  {
+   "answer": "Help defence",
+   "tier": 3,
+   "aliases": [
+    "Help defense",
+    "Help side"
+   ]
+  },
+  {
+   "answer": "Switch",
+   "tier": 3,
+   "aliases": [
+    "Switching"
+   ]
+  },
+  {
+   "answer": "Double team",
+   "tier": 3
+  },
+  {
+   "answer": "Trap",
+   "tier": 3
+  },
+  {
+   "answer": "Closeout",
+   "tier": 3
+  },
+  {
+   "answer": "Iso",
+   "tier": 3,
+   "aliases": [
+    "Isolation"
+   ]
+  },
+  {
+   "answer": "Triangle offence",
+   "tier": 3,
+   "aliases": [
+    "Triangle offense"
+   ]
+  },
+  {
+   "answer": "Motion offence",
+   "tier": 3,
+   "aliases": [
+    "Motion offense"
+   ]
+  },
+  {
+   "answer": "Princeton offence",
+   "tier": 3
+  },
+  {
+   "answer": "Flex offence",
+   "tier": 3
+  },
+  {
+   "answer": "Pick and pop",
+   "tier": 3
+  },
+  {
+   "answer": "Handoff",
+   "tier": 3,
+   "aliases": [
+    "Dribble handoff"
+   ]
+  },
+  {
+   "answer": "Flare screen",
+   "tier": 3,
+   "aliases": [
+    "Down screen",
+    "Back screen",
+    "Off-ball screen"
+   ]
+  },
+  {
+   "answer": "Spacing",
+   "tier": 3,
+   "aliases": [
+    "Floor spacing"
+   ]
+  },
+  {
+   "answer": "Small ball",
+   "tier": 3
+  },
+  {
+   "answer": "Twin towers",
+   "tier": 3
+  },
+  {
+   "answer": "Skyhook",
+   "tier": 3
+  },
+  {
+   "answer": "Run and gun",
+   "tier": 3
+  },
+  {
+   "answer": "Seven seconds or less",
+   "tier": 3
+  },
+  {
+   "answer": "Showtime",
+   "tier": 3
+  },
+  {
+   "answer": "Garbage time",
+   "tier": 3
+  },
+  {
+   "answer": "Clutch",
+   "tier": 3,
+   "aliases": [
+    "Clutch shot"
+   ]
+  },
+  {
+   "answer": "Hot hand",
+   "tier": 3,
+   "aliases": [
+    "On fire"
+   ]
+  },
+  {
+   "answer": "Brick",
+   "tier": 3,
+   "aliases": [
+    "Bricked"
+   ]
+  },
+  {
+   "answer": "Clank",
+   "tier": 3
+  },
+  {
+   "answer": "Rainbow shot",
+   "tier": 3
+  },
+  {
+   "answer": "Downtown",
+   "tier": 3,
+   "aliases": [
+    "From downtown"
+   ]
+  },
+  {
+   "answer": "Sixth man",
+   "tier": 3,
+   "aliases": [
+    "Sixth man of the year"
+   ]
+  },
+  {
+   "answer": "Bench",
+   "tier": 3,
+   "aliases": [
+    "Bench mob"
+   ]
+  },
+  {
+   "answer": "Starter",
+   "tier": 3,
+   "aliases": [
+    "Starting five",
+    "Starting lineup"
+   ]
+  },
+  {
+   "answer": "Rookie",
+   "tier": 3,
+   "aliases": [
+    "Rookie of the year"
+   ]
+  },
+  {
+   "answer": "MVP",
+   "tier": 3,
+   "aliases": [
+    "Most valuable player"
+   ]
+  },
+  {
+   "answer": "All-Star",
+   "tier": 3,
+   "aliases": [
+    "All Star Game"
+   ]
+  },
+  {
+   "answer": "Draft",
+   "tier": 3,
+   "aliases": [
+    "Draft pick",
+    "Lottery",
+    "Draft lottery"
+   ]
+  },
+  {
+   "answer": "Playoffs",
+   "tier": 3,
+   "aliases": [
+    "Finals",
+    "Conference finals"
+   ]
+  },
+  {
+   "answer": "Sweep",
+   "tier": 3,
+   "aliases": [
+    "Game seven"
+   ]
+  },
+  {
+   "answer": "Overtime",
+   "tier": 3,
+   "aliases": [
+    "OT"
+   ]
+  },
+  {
+   "answer": "Quarter",
+   "tier": 3,
+   "aliases": [
+    "Quarters",
+    "Half",
+    "Halftime"
+   ]
+  },
+  {
+   "answer": "Box score",
+   "tier": 3,
+   "aliases": [
+    "Stat line"
+   ]
+  },
+  {
+   "answer": "Plus-minus",
+   "tier": 3
+  },
+  {
+   "answer": "Field goal",
+   "tier": 3,
+   "aliases": [
+    "Field goal percentage",
+    "FG"
+   ]
+  },
+  {
+   "answer": "Points in the paint",
+   "tier": 3
+  },
+  {
+   "answer": "Possession",
+   "tier": 3,
+   "aliases": [
+    "Possession arrow"
+   ]
+  },
+  {
+   "answer": "Shot chart",
+   "tier": 3
+  },
+  {
+   "answer": "Turnover",
+   "tier": 3,
+   "aliases": [
+    "TO"
+   ]
+  },
+  {
+   "answer": "Back-to-back",
+   "tier": 3
+  },
+  {
+   "answer": "Load management",
+   "tier": 3
+  },
+  {
+   "answer": "Mid-range",
+   "tier": 3
+  },
+  {
+   "answer": "Two-pointer",
+   "tier": 3,
+   "aliases": [
+    "Deuce"
+   ]
+  },
+  {
+   "answer": "Shootaround",
+   "tier": 3
+  },
+  {
+   "answer": "Scrimmage",
+   "tier": 3
+  },
+  {
+   "answer": "Pick-up game",
+   "tier": 3,
+   "aliases": [
+    "Pick up"
+   ]
+  },
+  {
+   "answer": "Streetball",
+   "tier": 3
+  },
+  {
+   "answer": "3x3",
+   "tier": 3,
+   "aliases": [
+    "Three on three"
+   ]
+  },
+  {
+   "answer": "Horse",
+   "tier": 3
+  },
+  {
+   "answer": "Around the world",
+   "tier": 3
+  },
+  {
+   "answer": "Knockout",
+   "tier": 3,
+   "aliases": [
+    "Bump"
+   ]
+  },
+  {
+   "answer": "Twenty-one",
+   "tier": 3
+  },
+  {
+   "answer": "Hang time",
+   "tier": 3
+  },
+  {
+   "answer": "Vertical",
+   "tier": 3,
+   "aliases": [
+    "Vertical leap"
+   ]
+  },
+  {
+   "answer": "Wingspan",
+   "tier": 3
+  },
+  {
+   "answer": "Jersey",
+   "tier": 3,
+   "aliases": [
+    "Singlet"
+   ]
+  },
+  {
+   "answer": "High tops",
+   "tier": 3,
+   "aliases": [
+    "Basketball shoes",
+    "Sneakers"
+   ]
+  },
+  {
+   "answer": "Head band",
+   "tier": 3
+  },
+  {
+   "answer": "Arm sleeve",
+   "tier": 3,
+   "aliases": [
+    "Shooting sleeve"
+   ]
+  },
+  {
+   "answer": "Dunk contest",
+   "tier": 4,
+   "aliases": [
+    "Slam dunk contest"
+   ]
+  },
+  {
+   "answer": "Three-point contest",
+   "tier": 4
+  },
+  {
+   "answer": "Skills challenge",
+   "tier": 4
+  },
+  {
+   "answer": "Bounce dunk",
+   "tier": 4
+  },
+  {
+   "answer": "Free-throw line dunk",
+   "tier": 4
+  },
+  {
+   "answer": "Cradle dunk",
+   "tier": 4
+  },
+  {
+   "answer": "Rock the cradle",
+   "tier": 4
+  },
+  {
+   "answer": "Statue of Liberty dunk",
+   "tier": 4
+  },
+  {
+   "answer": "Eastbay dunk",
+   "tier": 4
+  },
+  {
+   "answer": "Honey dip",
+   "tier": 4
+  },
+  {
+   "answer": "Granny shot",
+   "tier": 4,
+   "aliases": [
+    "Underhand free throw"
+   ]
+  },
+  {
+   "answer": "Moses Malone rule",
+   "tier": 4
+  },
+  {
+   "answer": "Cookie jar",
+   "tier": 4
+  },
+  {
+   "answer": "Dream shake",
+   "tier": 4
+  },
+  {
+   "answer": "Shammgod",
+   "tier": 4,
+   "aliases": [
+    "Killer Shammgod"
+   ]
+  },
+  {
+   "answer": "Fake",
+   "tier": 4,
+   "aliases": [
+    "Pump fake",
+    "Shot fake"
+   ]
+  },
+  {
+   "answer": "Up and under",
+   "tier": 4
+  },
+  {
+   "answer": "Jab step",
+   "tier": 4
+  },
+  {
+   "answer": "Drop step",
+   "tier": 4
+  },
+  {
+   "answer": "Triple threat",
+   "tier": 4,
+   "aliases": [
+    "Triple-threat position"
+   ]
+  },
+  {
+   "answer": "Pivot foot",
+   "tier": 4
+  },
+  {
+   "answer": "Gather step",
+   "tier": 4
+  },
+  {
+   "answer": "Zero step",
+   "tier": 4
+  },
+  {
+   "answer": "Hack",
+   "tier": 4
+  },
+  {
+   "answer": "Flop",
+   "tier": 4,
+   "aliases": [
+    "Flopping"
+   ]
+  },
+  {
+   "answer": "Elbow jumper",
+   "tier": 4
+  },
+  {
+   "answer": "Nail",
+   "tier": 4
+  },
+  {
+   "answer": "Short corner",
+   "tier": 4
+  },
+  {
+   "answer": "Dunker spot",
+   "tier": 4
+  },
+  {
+   "answer": "Slot",
+   "tier": 4
+  },
+  {
+   "answer": "Hedge",
+   "tier": 4,
+   "aliases": [
+    "Hard hedge",
+    "Ice"
+   ]
+  },
+  {
+   "answer": "Drop coverage",
+   "tier": 4
+  },
+  {
+   "answer": "Switch everything",
+   "tier": 4
+  },
+  {
+   "answer": "Box-and-one",
+   "tier": 4
+  },
+  {
+   "answer": "Triangle and two",
+   "tier": 4
+  },
+  {
+   "answer": "1-3-1 zone",
+   "tier": 4
+  },
+  {
+   "answer": "Matchup zone",
+   "tier": 4
+  },
+  {
+   "answer": "Diamond press",
+   "tier": 4
+  },
+  {
+   "answer": "Run and jump",
+   "tier": 4
+  },
+  {
+   "answer": "Horns set",
+   "tier": 4
+  },
+  {
+   "answer": "Spain pick and roll",
+   "tier": 4
+  },
+  {
+   "answer": "Floppy",
+   "tier": 4
+  },
+  {
+   "answer": "Hammer action",
+   "tier": 4
+  },
+  {
+   "answer": "Chicago action",
+   "tier": 4
+  },
+  {
+   "answer": "Elevator doors",
+   "tier": 4
+  },
+  {
+   "answer": "Stagger screen",
+   "tier": 4
+  },
+  {
+   "answer": "Ram screen",
+   "tier": 4
+  },
+  {
+   "answer": "Zipper cut",
+   "tier": 4
+  },
+  {
+   "answer": "Shake cut",
+   "tier": 4
+  },
+  {
+   "answer": "Veer",
+   "tier": 4
+  },
+  {
+   "answer": "Point forward",
+   "tier": 4
+  },
+  {
+   "answer": "Stretch four",
+   "tier": 4
+  },
+  {
+   "answer": "Combo guard",
+   "tier": 4
+  },
+  {
+   "answer": "Swingman",
+   "tier": 4
+  },
+  {
+   "answer": "Three and D",
+   "tier": 4
+  },
+  {
+   "answer": "Rim protector",
+   "tier": 4
+  },
+  {
+   "answer": "Unicorn",
+   "tier": 4
+  },
+  {
+   "answer": "Positionless basketball",
+   "tier": 4
+  },
+  {
+   "answer": "Cherry picking",
+   "tier": 4,
+   "aliases": [
+    "Cherry-pick"
+   ]
+  },
+  {
+   "answer": "Sky miss",
+   "tier": 4
+  },
+  {
+   "answer": "Four-point play",
+   "tier": 4
+  },
+  {
+   "answer": "Basketball",
+   "aliases": [
+    "Ball",
+    "Bball"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Fair, it is a term, if you squint. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mikan drill",
+   "tier": 6,
+   "lore": "A classic big-man finishing drill of alternating layups under the rim, named for George Mikan, the first great NBA centre."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Touchdown",
+   "aliases": [
+    "Home run",
+    "Try",
+    "Wicket",
+    "Goalie",
+    "Penalty kick"
+   ],
+   "reason": "That is from another sport, not basketball."
+  },
+  {
+   "answer": "Goal attack",
+   "aliases": [
+    "Goal shooter",
+    "Wing defence"
+   ],
+   "reason": "That is netball, the cousin. Close, but not this court."
+  }
+ ],
+ "section": "Stats in life"
+}

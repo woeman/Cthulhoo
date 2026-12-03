@@ -1,0 +1,1292 @@
+{
+ "id": "finance-german-companies",
+ "text": "Name a company from Germany.",
+ "category": "misc",
+ "flavor": "Precision engineering, even down here. The deep's machines were built to run for a thousand years.",
+ "rules": "Any company founded or headquartered in Germany, past or present, by its name or a famous brand of its own.",
+ "answers": [
+  {
+   "answer": "Volkswagen",
+   "aliases": [
+    "VW",
+    "Volkswagon",
+    "Volkswagan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BMW",
+   "aliases": [
+    "Bayerische Motoren Werke",
+    "Beemer",
+    "Bimmer",
+    "Beamer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mercedes-Benz",
+   "aliases": [
+    "Mercedes",
+    "Benz",
+    "Merc",
+    "Daimler",
+    "Mercedez",
+    "Mercedes-Bens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Adidas",
+   "aliases": [
+    "Addidas",
+    "Adidass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Audi",
+   "aliases": [
+    "Audy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Porsche",
+   "aliases": [
+    "Porshe",
+    "Porche",
+    "Porsch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Siemens",
+   "aliases": [
+    "Siemans",
+    "Seimens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aldi",
+   "aliases": [
+    "Aldi Süd",
+    "Aldi Nord"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lidl",
+   "aliases": [
+    "Liddl",
+    "Lidel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puma",
+   "aliases": [
+    "Pumah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bosch",
+   "aliases": [
+    "Robert Bosch",
+    "Bosh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bayer",
+   "aliases": [
+    "Bayer Aspirin",
+    "Baier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BASF",
+   "aliases": [
+    "Badische Anilin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SAP",
+   "aliases": [
+    "SAP SE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lufthansa",
+   "aliases": [
+    "Lufthanza",
+    "Luftansa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Bank",
+   "aliases": [
+    "Deutche Bank",
+    "Doichy Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Allianz",
+   "aliases": [
+    "Allianz Insurance",
+    "Alianz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Miele",
+   "aliases": [
+    "Meile",
+    "Miehle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haribo",
+   "aliases": [
+    "Harribo",
+    "Haribow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Continental",
+   "aliases": [
+    "Continental AG",
+    "Conti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Telekom",
+   "aliases": [
+    "T-Mobile",
+    "Telekom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DHL",
+   "aliases": [
+    "Deutsche Post"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Bahn",
+   "aliases": [
+    "DB",
+    "German Rail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hugo Boss",
+   "aliases": [
+    "Boss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nivea",
+   "aliases": [
+    "Beiersdorf",
+    "Neivea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ritter Sport",
+   "aliases": [
+    "Ritter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opel",
+   "tier": 2
+  },
+  {
+   "answer": "Faber-Castell",
+   "tier": 2
+  },
+  {
+   "answer": "Staedtler",
+   "aliases": [
+    "Steadtler",
+    "Staedler",
+    "Staedtlar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stabilo",
+   "aliases": [
+    "Stabillo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Playmobil",
+   "aliases": [
+    "Playmobile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Märklin",
+   "tier": 2
+  },
+  {
+   "answer": "Steiff",
+   "tier": 2
+  },
+  {
+   "answer": "Montblanc",
+   "tier": 2
+  },
+  {
+   "answer": "Leica",
+   "aliases": [
+    "Leitz",
+    "Lieca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeiss",
+   "aliases": [
+    "Carl Zeiss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rimowa",
+   "tier": 2
+  },
+  {
+   "answer": "Birkenstock",
+   "aliases": [
+    "Birkenstocks",
+    "Birkenstok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Braun",
+   "tier": 2
+  },
+  {
+   "answer": "Henkel",
+   "aliases": [
+    "Persil",
+    "Schwarzkopf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dr. Oetker",
+   "aliases": [
+    "Oetker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bahlsen",
+   "tier": 2
+  },
+  {
+   "answer": "Beck's",
+   "tier": 2
+  },
+  {
+   "answer": "Paulaner",
+   "tier": 2
+  },
+  {
+   "answer": "Löwenbräu",
+   "tier": 2
+  },
+  {
+   "answer": "Jägermeister",
+   "aliases": [
+    "Jäger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Commerzbank",
+   "tier": 2
+  },
+  {
+   "answer": "Munich Re",
+   "aliases": [
+    "Munich Reinsurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Infineon",
+   "tier": 2
+  },
+  {
+   "answer": "Merck",
+   "aliases": [
+    "Merck KGaA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fresenius",
+   "tier": 2
+  },
+  {
+   "answer": "Uhu",
+   "tier": 2
+  },
+  {
+   "answer": "Pelikan",
+   "aliases": [
+    "Pelikan Pens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamy",
+   "tier": 2
+  },
+  {
+   "answer": "Wüsthof",
+   "tier": 2
+  },
+  {
+   "answer": "Zwilling",
+   "aliases": [
+    "Zwilling J.A. Henckels",
+    "Henckels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "WMF",
+   "tier": 2
+  },
+  {
+   "answer": "Kärcher",
+   "aliases": [
+    "Kaercher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stihl",
+   "tier": 2
+  },
+  {
+   "answer": "Liebherr",
+   "tier": 2
+  },
+  {
+   "answer": "Thyssenkrupp",
+   "aliases": [
+    "Thyssen",
+    "Krupp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MAN",
+   "aliases": [
+    "MAN Truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zalando",
+   "tier": 2
+  },
+  {
+   "answer": "Delivery Hero",
+   "tier": 2
+  },
+  {
+   "answer": "N26",
+   "tier": 2
+  },
+  {
+   "answer": "Rheinmetall",
+   "tier": 2
+  },
+  {
+   "answer": "E.ON",
+   "tier": 2
+  },
+  {
+   "answer": "RWE",
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Börse",
+   "aliases": [
+    "Frankfurt Stock Exchange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vonovia",
+   "tier": 3
+  },
+  {
+   "answer": "Covestro",
+   "tier": 3
+  },
+  {
+   "answer": "Heidelberg Materials",
+   "aliases": [
+    "HeidelbergCement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hapag-Lloyd",
+   "tier": 3
+  },
+  {
+   "answer": "TUI",
+   "tier": 3
+  },
+  {
+   "answer": "Metro",
+   "aliases": [
+    "Metro AG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rewe",
+   "tier": 3
+  },
+  {
+   "answer": "Edeka",
+   "tier": 3
+  },
+  {
+   "answer": "Kaufland",
+   "tier": 3
+  },
+  {
+   "answer": "Media Markt",
+   "aliases": [
+    "Saturn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "dm",
+   "aliases": [
+    "dm-drogerie markt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rossmann",
+   "tier": 3
+  },
+  {
+   "answer": "Tchibo",
+   "tier": 3
+  },
+  {
+   "answer": "Jacobs",
+   "aliases": [
+    "Jacobs Kaffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melitta",
+   "tier": 3
+  },
+  {
+   "answer": "Krups",
+   "tier": 3
+  },
+  {
+   "answer": "Rowenta",
+   "tier": 3
+  },
+  {
+   "answer": "Gaggenau",
+   "tier": 3
+  },
+  {
+   "answer": "Neff",
+   "tier": 3
+  },
+  {
+   "answer": "AEG",
+   "tier": 3
+  },
+  {
+   "answer": "Grundig",
+   "tier": 3
+  },
+  {
+   "answer": "Blaupunkt",
+   "tier": 3
+  },
+  {
+   "answer": "Telefunken",
+   "tier": 3
+  },
+  {
+   "answer": "Sennheiser",
+   "tier": 3
+  },
+  {
+   "answer": "Beyerdynamic",
+   "tier": 3
+  },
+  {
+   "answer": "Teufel",
+   "tier": 3
+  },
+  {
+   "answer": "Loewe",
+   "tier": 3
+  },
+  {
+   "answer": "Wella",
+   "tier": 3
+  },
+  {
+   "answer": "Jil Sander",
+   "tier": 3
+  },
+  {
+   "answer": "Escada",
+   "tier": 3
+  },
+  {
+   "answer": "S.Oliver",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Tailor",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Wolfskin",
+   "tier": 3
+  },
+  {
+   "answer": "Deuter",
+   "tier": 3
+  },
+  {
+   "answer": "Ortlieb",
+   "tier": 3
+  },
+  {
+   "answer": "Schwalbe",
+   "tier": 3
+  },
+  {
+   "answer": "Canyon",
+   "aliases": [
+    "Canyon Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cube",
+   "aliases": [
+    "Cube Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Focus Bikes",
+   "tier": 3
+  },
+  {
+   "answer": "Kettler",
+   "tier": 3
+  },
+  {
+   "answer": "Uvex",
+   "tier": 3
+  },
+  {
+   "answer": "Ravensburger",
+   "tier": 3
+  },
+  {
+   "answer": "Schleich",
+   "tier": 3
+  },
+  {
+   "answer": "Haba",
+   "tier": 3
+  },
+  {
+   "answer": "Kosmos",
+   "tier": 3
+  },
+  {
+   "answer": "Knorr",
+   "tier": 3
+  },
+  {
+   "answer": "Hipp",
+   "tier": 3
+  },
+  {
+   "answer": "Wagner Pizza",
+   "tier": 3
+  },
+  {
+   "answer": "Trolli",
+   "tier": 3
+  },
+  {
+   "answer": "Katjes",
+   "tier": 3
+  },
+  {
+   "answer": "Storck",
+   "aliases": [
+    "Werther's Original",
+    "Werthers",
+    "Toffifee",
+    "Merci"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krombacher",
+   "tier": 3
+  },
+  {
+   "answer": "Warsteiner",
+   "tier": 3
+  },
+  {
+   "answer": "Bitburger",
+   "tier": 3
+  },
+  {
+   "answer": "Erdinger",
+   "tier": 3
+  },
+  {
+   "answer": "Spaten",
+   "tier": 3
+  },
+  {
+   "answer": "Hofbräu",
+   "aliases": [
+    "Hofbräuhaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holsten",
+   "tier": 3
+  },
+  {
+   "answer": "Radeberger",
+   "tier": 3
+  },
+  {
+   "answer": "Kostritzer",
+   "tier": 3
+  },
+  {
+   "answer": "Apollinaris",
+   "tier": 3
+  },
+  {
+   "answer": "Bertelsmann",
+   "aliases": [
+    "Penguin Random House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Axel Springer",
+   "aliases": [
+    "Bild"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Der Spiegel",
+   "aliases": [
+    "Spiegel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ProSiebenSat.1",
+   "aliases": [
+    "ProSieben"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deutsche Welle",
+   "aliases": [
+    "DW"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maybach",
+   "tier": 3
+  },
+  {
+   "answer": "Borgward",
+   "tier": 3
+  },
+  {
+   "answer": "Trabant",
+   "aliases": [
+    "Sachsenring"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wartburg",
+   "tier": 3
+  },
+  {
+   "answer": "NSU",
+   "tier": 3
+  },
+  {
+   "answer": "Horch",
+   "tier": 3
+  },
+  {
+   "answer": "Auto Union",
+   "tier": 3
+  },
+  {
+   "answer": "DKW",
+   "tier": 3
+  },
+  {
+   "answer": "Brabus",
+   "tier": 3
+  },
+  {
+   "answer": "AMG",
+   "aliases": [
+    "Mercedes-AMG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpina",
+   "tier": 3
+  },
+  {
+   "answer": "Ruf",
+   "tier": 3
+  },
+  {
+   "answer": "Neoplan",
+   "tier": 3
+  },
+  {
+   "answer": "Setra",
+   "tier": 3
+  },
+  {
+   "answer": "ZF",
+   "aliases": [
+    "ZF Friedrichshafen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schaeffler",
+   "tier": 3
+  },
+  {
+   "answer": "Mahle",
+   "tier": 3
+  },
+  {
+   "answer": "Hella",
+   "tier": 3
+  },
+  {
+   "answer": "Osram",
+   "tier": 3
+  },
+  {
+   "answer": "Würth",
+   "tier": 3
+  },
+  {
+   "answer": "Festo",
+   "tier": 3
+  },
+  {
+   "answer": "Trumpf",
+   "tier": 3
+  },
+  {
+   "answer": "Kuka",
+   "tier": 3
+  },
+  {
+   "answer": "Heidelberger Druckmaschinen",
+   "tier": 3
+  },
+  {
+   "answer": "Dräger",
+   "tier": 3
+  },
+  {
+   "answer": "Siemens Healthineers",
+   "tier": 3
+  },
+  {
+   "answer": "B. Braun",
+   "tier": 3
+  },
+  {
+   "answer": "Boehringer Ingelheim",
+   "aliases": [
+    "Boehringer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BioNTech",
+   "tier": 3
+  },
+  {
+   "answer": "CureVac",
+   "tier": 3
+  },
+  {
+   "answer": "Qiagen",
+   "tier": 3
+  },
+  {
+   "answer": "Sartorius",
+   "tier": 3
+  },
+  {
+   "answer": "Evonik",
+   "tier": 3
+  },
+  {
+   "answer": "Linde",
+   "tier": 3
+  },
+  {
+   "answer": "Lanxess",
+   "tier": 3
+  },
+  {
+   "answer": "Wacker Chemie",
+   "tier": 3
+  },
+  {
+   "answer": "Hochtief",
+   "tier": 3
+  },
+  {
+   "answer": "Bilfinger",
+   "tier": 3
+  },
+  {
+   "answer": "Fraport",
+   "tier": 3
+  },
+  {
+   "answer": "Condor",
+   "tier": 3
+  },
+  {
+   "answer": "Eurowings",
+   "tier": 3
+  },
+  {
+   "answer": "Germanwings",
+   "tier": 3
+  },
+  {
+   "answer": "Air Berlin",
+   "tier": 3
+  },
+  {
+   "answer": "Flixbus",
+   "aliases": [
+    "Flix"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sixt",
+   "tier": 3
+  },
+  {
+   "answer": "HelloFresh",
+   "tier": 3
+  },
+  {
+   "answer": "Rocket Internet",
+   "tier": 3
+  },
+  {
+   "answer": "Wirecard",
+   "tier": 3
+  },
+  {
+   "answer": "Trivago",
+   "tier": 3
+  },
+  {
+   "answer": "Celonis",
+   "tier": 3
+  },
+  {
+   "answer": "Personio",
+   "tier": 3
+  },
+  {
+   "answer": "DeepL",
+   "tier": 3
+  },
+  {
+   "answer": "Software AG",
+   "tier": 3
+  },
+  {
+   "answer": "Teamviewer",
+   "tier": 3
+  },
+  {
+   "answer": "Gorillas",
+   "tier": 3
+  },
+  {
+   "answer": "Grohe",
+   "tier": 3
+  },
+  {
+   "answer": "Hansgrohe",
+   "tier": 3
+  },
+  {
+   "answer": "Villeroy & Boch",
+   "tier": 3
+  },
+  {
+   "answer": "Rosenthal",
+   "tier": 3
+  },
+  {
+   "answer": "Meissen",
+   "tier": 3
+  },
+  {
+   "answer": "Hummel",
+   "tier": 3
+  },
+  {
+   "answer": "Fissler",
+   "tier": 3
+  },
+  {
+   "answer": "Bechstein",
+   "tier": 3
+  },
+  {
+   "answer": "Blüthner",
+   "tier": 3
+  },
+  {
+   "answer": "Hohner",
+   "tier": 3
+  },
+  {
+   "answer": "Warwick",
+   "tier": 3
+  },
+  {
+   "answer": "Höfner",
+   "tier": 3
+  },
+  {
+   "answer": "Behringer",
+   "tier": 3
+  },
+  {
+   "answer": "Native Instruments",
+   "tier": 3
+  },
+  {
+   "answer": "Gerolsteiner",
+   "tier": 3
+  },
+  {
+   "answer": "Bionade",
+   "tier": 3
+  },
+  {
+   "answer": "Club-Mate",
+   "tier": 3
+  },
+  {
+   "answer": "Tempo",
+   "tier": 3
+  },
+  {
+   "answer": "Labello",
+   "tier": 3
+  },
+  {
+   "answer": "Tesa",
+   "tier": 3
+  },
+  {
+   "answer": "Edding",
+   "tier": 3
+  },
+  {
+   "answer": "Herlitz",
+   "tier": 3
+  },
+  {
+   "answer": "Brennenstuhl",
+   "tier": 3
+  },
+  {
+   "answer": "Fischer",
+   "tier": 3
+  },
+  {
+   "answer": "Fein",
+   "tier": 3
+  },
+  {
+   "answer": "Metabo",
+   "tier": 3
+  },
+  {
+   "answer": "Festool",
+   "tier": 3
+  },
+  {
+   "answer": "Wera",
+   "tier": 3
+  },
+  {
+   "answer": "Knipex",
+   "tier": 3
+  },
+  {
+   "answer": "Gardena",
+   "tier": 3
+  },
+  {
+   "answer": "Claas",
+   "tier": 3
+  },
+  {
+   "answer": "Fendt",
+   "tier": 3
+  },
+  {
+   "answer": "Deutz",
+   "aliases": [
+    "Deutz-Fahr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krone",
+   "tier": 3
+  },
+  {
+   "answer": "Lemken",
+   "tier": 3
+  },
+  {
+   "answer": "Amazone",
+   "tier": 3
+  },
+  {
+   "answer": "Hanomag",
+   "tier": 3
+  },
+  {
+   "answer": "Junghans",
+   "tier": 3
+  },
+  {
+   "answer": "A. Lange & Söhne",
+   "aliases": [
+    "Lange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glashütte Original",
+   "aliases": [
+    "Glashutte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nomos",
+   "tier": 3
+  },
+  {
+   "answer": "Sinn",
+   "tier": 3
+  },
+  {
+   "answer": "Stowa",
+   "tier": 3
+  },
+  {
+   "answer": "Tutima",
+   "tier": 3
+  },
+  {
+   "answer": "Bertelsmann Music Group",
+   "aliases": [
+    "BMG"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deutsche Grammophon",
+   "tier": 4
+  },
+  {
+   "answer": "Rollei",
+   "aliases": [
+    "Rolleiflex"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Voigtländer",
+   "tier": 4
+  },
+  {
+   "answer": "Agfa",
+   "tier": 4
+  },
+  {
+   "answer": "Ihagee",
+   "aliases": [
+    "Exakta"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zeiss Ikon",
+   "tier": 4
+  },
+  {
+   "answer": "Linhof",
+   "tier": 4
+  },
+  {
+   "answer": "Messerschmitt",
+   "tier": 4
+  },
+  {
+   "answer": "Junkers",
+   "tier": 4
+  },
+  {
+   "answer": "Heinkel",
+   "tier": 4
+  },
+  {
+   "answer": "Dornier",
+   "tier": 4
+  },
+  {
+   "answer": "Zeppelin",
+   "aliases": [
+    "Luftschiffbau Zeppelin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Weihenstephan",
+   "aliases": [
+    "Bayerische Staatsbrauerei Weihenstephan"
+   ],
+   "tier": 6,
+   "lore": "A Bavarian state brewery that traces its brewing rights back to 1040, often called the oldest working brewery in the world."
+  },
+  {
+   "answer": "Fugger",
+   "aliases": [
+    "The Fuggers"
+   ],
+   "tier": 6,
+   "lore": "An Augsburg merchant bank of the 1500s that lent to emperors. The Fuggerei housing it founded in 1516 still charges under one euro a year rent."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Nestlé",
+   "aliases": [
+    "Rolex",
+    "Swatch",
+    "Novartis",
+    "Roche"
+   ],
+   "reason": "A Swiss company, not a German one."
+  },
+  {
+   "answer": "Volvo",
+   "aliases": [
+    "IKEA",
+    "H&M",
+    "Lego",
+    "Nokia"
+   ],
+   "reason": "A Nordic company, not a German one."
+  },
+  {
+   "answer": "Germany",
+   "aliases": [
+    "Berlin",
+    "Munich",
+    "Autobahn",
+    "Oktoberfest",
+    "GmbH",
+    "AG"
+   ],
+   "reason": "A place or a word on a company name. Which company?"
+  }
+ ],
+ "section": "Companies"
+}

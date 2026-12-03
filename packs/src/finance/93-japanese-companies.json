@@ -1,0 +1,1084 @@
+{
+ "id": "finance-japanese-companies",
+ "text": "Name a company from Japan.",
+ "category": "misc",
+ "flavor": "Neon over Tokyo, lanterns under the sea. The boardrooms of the deep bow before they bargain.",
+ "rules": "Any company founded or headquartered in Japan, past or present, by its name or a famous brand of its own.",
+ "answers": [
+  {
+   "answer": "Toyota",
+   "aliases": [
+    "Toyota Motor",
+    "Toyota Motor Corporation",
+    "Toyata",
+    "Toyoda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sony",
+   "aliases": [
+    "Sony Corporation",
+    "Sony PlayStation",
+    "PlayStation",
+    "Soni"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nintendo",
+   "aliases": [
+    "Nintento",
+    "Nintedo",
+    "Nitendo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honda",
+   "aliases": [
+    "Honda Motor",
+    "Hondah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panasonic",
+   "aliases": [
+    "Matsushita",
+    "National",
+    "Panasonik",
+    "Panasonnic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mitsubishi",
+   "aliases": [
+    "Mitsubishi Motors",
+    "Mitsubishi Electric",
+    "Mitsubishi Heavy Industries",
+    "Mitsubushi",
+    "Mitsibishi",
+    "Mitsubichi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nissan",
+   "aliases": [
+    "Datsun",
+    "Nisan",
+    "Nissen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canon",
+   "aliases": [
+    "Cannon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toshiba",
+   "aliases": [
+    "Tosheba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hitachi",
+   "aliases": [
+    "Hitachy",
+    "Hitatchi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nikon",
+   "aliases": [
+    "Nikkon",
+    "Nickon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yamaha",
+   "aliases": [
+    "Yamahah",
+    "Yamaha Motor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suzuki",
+   "aliases": [
+    "Suzuky",
+    "Suzucki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mazda",
+   "aliases": [
+    "Madza",
+    "Masda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Subaru",
+   "aliases": [
+    "Subaroo",
+    "Subarru"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kawasaki",
+   "aliases": [
+    "Kawasacki",
+    "Kawazaki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniqlo",
+   "aliases": [
+    "Fast Retailing",
+    "Uniqulo",
+    "Uniklo",
+    "Unicqlo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sharp",
+   "aliases": [
+    "Sharp Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fujifilm",
+   "aliases": [
+    "Fuji",
+    "Fujiflim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olympus",
+   "aliases": [
+    "Olimpus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Casio",
+   "aliases": [
+    "Cassio",
+    "Kasio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seiko",
+   "aliases": [
+    "Seyko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Citizen",
+   "aliases": [
+    "Citizen Watch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SoftBank",
+   "tier": 2
+  },
+  {
+   "answer": "Sega",
+   "aliases": [
+    "Segga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandai Namco",
+   "aliases": [
+    "Bandai",
+    "Namco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capcom",
+   "aliases": [
+    "Capcon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Square Enix",
+   "aliases": [
+    "Square",
+    "Enix",
+    "Squaresoft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Konami",
+   "aliases": [
+    "Konammi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridgestone",
+   "aliases": [
+    "Bridgstone",
+    "Bridgestone Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asics",
+   "aliases": [
+    "Asix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shiseido",
+   "aliases": [
+    "Shisheido"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kirin",
+   "aliases": [
+    "Kirin Brewery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asahi",
+   "aliases": [
+    "Asahi Breweries",
+    "Asahi Beer",
+    "Ashai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suntory",
+   "aliases": [
+    "Suntori"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kikkoman",
+   "aliases": [
+    "Kikoman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nissin",
+   "aliases": [
+    "Nissin Foods",
+    "Cup Noodle",
+    "Cup Noodles",
+    "Nisshin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muji",
+   "aliases": [
+    "Ryohin Keikaku",
+    "Mugi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daiso",
+   "aliases": [
+    "Daisio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japan Airlines",
+   "aliases": [
+    "JAL"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "All Nippon Airways",
+   "aliases": [
+    "ANA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isuzu",
+   "aliases": [
+    "Isuzzu",
+    "Isuzu Motors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denso",
+   "tier": 2
+  },
+  {
+   "answer": "Epson",
+   "aliases": [
+    "Seiko Epson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brother",
+   "aliases": [
+    "Brother Industries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ricoh",
+   "aliases": [
+    "Rico"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kyocera",
+   "aliases": [
+    "Kyosera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shimano",
+   "aliases": [
+    "Shimanno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mizuno",
+   "aliases": [
+    "Mizunno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rakuten",
+   "aliases": [
+    "Rakutan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Studio Ghibli",
+   "aliases": [
+    "Ghibli",
+    "Gibli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Pokémon Company",
+   "aliases": [
+    "Pokémon",
+    "Game Freak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hello Kitty",
+   "aliases": [
+    "Sanrio",
+    "Sanrio Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yakult",
+   "aliases": [
+    "Yacult"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pioneer",
+   "aliases": [
+    "Pioneer Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daikin",
+   "aliases": [
+    "Daiken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "JVC",
+   "aliases": [
+    "Victor Company of Japan",
+    "JVCKenwood",
+    "Kenwood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Denon",
+   "tier": 3
+  },
+  {
+   "answer": "Onkyo",
+   "tier": 3
+  },
+  {
+   "answer": "Pentax",
+   "tier": 3
+  },
+  {
+   "answer": "Minolta",
+   "aliases": [
+    "Konica Minolta",
+    "Konica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kubota",
+   "aliases": [
+    "Kubotta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Komatsu",
+   "aliases": [
+    "Komatzu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yanmar",
+   "tier": 3
+  },
+  {
+   "answer": "Hino",
+   "aliases": [
+    "Hino Motors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fuso",
+   "aliases": [
+    "Mitsubishi Fuso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lexus",
+   "aliases": [
+    "Lexis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acura",
+   "tier": 3
+  },
+  {
+   "answer": "Infiniti",
+   "tier": 3
+  },
+  {
+   "answer": "Daihatsu",
+   "aliases": [
+    "Daihatzu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yokohama",
+   "aliases": [
+    "Yokohama Rubber",
+    "Yokohama Tyres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumitomo",
+   "aliases": [
+    "Sumitomo Mitsui",
+    "SMBC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mitsui",
+   "aliases": [
+    "Mitsui & Co"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marubeni",
+   "tier": 3
+  },
+  {
+   "answer": "Itochu",
+   "tier": 3
+  },
+  {
+   "answer": "Mizuho",
+   "aliases": [
+    "Mizuho Bank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MUFG",
+   "aliases": [
+    "Mitsubishi UFJ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nomura",
+   "aliases": [
+    "Nomura Holdings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NTT",
+   "aliases": [
+    "Nippon Telegraph and Telephone",
+    "NTT Docomo",
+    "Docomo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KDDI",
+   "aliases": [
+    "au"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NEC",
+   "aliases": [
+    "Nippon Electric Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fujitsu",
+   "aliases": [
+    "Fujitsue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Takeda",
+   "aliases": [
+    "Takeda Pharmaceutical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Astellas",
+   "tier": 3
+  },
+  {
+   "answer": "Daiichi Sankyo",
+   "tier": 3
+  },
+  {
+   "answer": "Kao",
+   "aliases": [
+    "Kao Corporation",
+    "Biore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion Corporation",
+   "tier": 3
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Pilot Pen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pentel",
+   "tier": 3
+  },
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Zebra Pen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uni-ball",
+   "aliases": [
+    "Mitsubishi Pencil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sakura Color",
+   "aliases": [
+    "Sakura",
+    "Pigma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamiya",
+   "tier": 3
+  },
+  {
+   "answer": "Takara Tomy",
+   "aliases": [
+    "Tomy",
+    "Takara",
+    "Tomica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kumon",
+   "tier": 3
+  },
+  {
+   "answer": "Calbee",
+   "tier": 3
+  },
+  {
+   "answer": "Glico",
+   "aliases": [
+    "Ezaki Glico",
+    "Pocky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meiji",
+   "aliases": [
+    "Meiji Seika"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morinaga",
+   "aliases": [
+    "Hi-Chew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ajinomoto",
+   "aliases": [
+    "Ajinomotto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sapporo",
+   "aliases": [
+    "Sapporo Breweries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seven & i",
+   "aliases": [
+    "Seven and i Holdings",
+    "Ito-Yokado"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lawson",
+   "tier": 3
+  },
+  {
+   "answer": "FamilyMart",
+   "tier": 3
+  },
+  {
+   "answer": "Aeon",
+   "tier": 3
+  },
+  {
+   "answer": "Dentsu",
+   "tier": 3
+  },
+  {
+   "answer": "Toho",
+   "aliases": [
+    "Toho Studios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kodansha",
+   "tier": 3
+  },
+  {
+   "answer": "Shueisha",
+   "aliases": [
+    "Shonen Jump"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koei Tecmo",
+   "aliases": [
+    "Koei",
+    "Tecmo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FromSoftware",
+   "tier": 3
+  },
+  {
+   "answer": "SNK",
+   "tier": 3
+  },
+  {
+   "answer": "Taito",
+   "tier": 3
+  },
+  {
+   "answer": "Hudson Soft",
+   "tier": 3
+  },
+  {
+   "answer": "Nippon Steel",
+   "tier": 3
+  },
+  {
+   "answer": "Japan Tobacco",
+   "aliases": [
+    "JT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Japan Post",
+   "tier": 3
+  },
+  {
+   "answer": "East Japan Railway",
+   "aliases": [
+    "JR East",
+    "JR",
+    "Japan Railways"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoshizaki",
+   "tier": 3
+  },
+  {
+   "answer": "Makita",
+   "tier": 3
+  },
+  {
+   "answer": "Zojirushi",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger Corporation",
+   "tier": 3
+  },
+  {
+   "answer": "Iiyama",
+   "tier": 3
+  },
+  {
+   "answer": "Wacom",
+   "tier": 3
+  },
+  {
+   "answer": "Murata",
+   "tier": 3
+  },
+  {
+   "answer": "TDK",
+   "tier": 3
+  },
+  {
+   "answer": "Keyence",
+   "tier": 3
+  },
+  {
+   "answer": "Tokyo Electron",
+   "tier": 3
+  },
+  {
+   "answer": "Renesas",
+   "tier": 3
+  },
+  {
+   "answer": "Rohm",
+   "tier": 3
+  },
+  {
+   "answer": "Nidec",
+   "tier": 3
+  },
+  {
+   "answer": "Omron",
+   "tier": 3
+  },
+  {
+   "answer": "Terumo",
+   "tier": 3
+  },
+  {
+   "answer": "Sysmex",
+   "tier": 3
+  },
+  {
+   "answer": "Shimadzu",
+   "tier": 3
+  },
+  {
+   "answer": "Kewpie",
+   "aliases": [
+    "Kewpie Mayonnaise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yoshinoya",
+   "tier": 3
+  },
+  {
+   "answer": "Sukiya",
+   "tier": 3
+  },
+  {
+   "answer": "MOS Burger",
+   "tier": 3
+  },
+  {
+   "answer": "CoCo Ichibanya",
+   "aliases": [
+    "CoCo Ichi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ippudo",
+   "tier": 3
+  },
+  {
+   "answer": "Sumitomo Rubber",
+   "aliases": [
+    "Dunlop Japan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mitsukoshi",
+   "tier": 4
+  },
+  {
+   "answer": "Takashimaya",
+   "tier": 4
+  },
+  {
+   "answer": "Isetan",
+   "tier": 4
+  },
+  {
+   "answer": "Don Quijote",
+   "aliases": [
+    "Don Quixote",
+    "Donki"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tsutaya",
+   "tier": 4
+  },
+  {
+   "answer": "Book Off",
+   "tier": 4
+  },
+  {
+   "answer": "Nitori",
+   "tier": 4
+  },
+  {
+   "answer": "Yodobashi Camera",
+   "tier": 4
+  },
+  {
+   "answer": "Bic Camera",
+   "tier": 4
+  },
+  {
+   "answer": "Kokuyo",
+   "tier": 4
+  },
+  {
+   "answer": "Tombow",
+   "tier": 4
+  },
+  {
+   "answer": "Shachihata",
+   "tier": 4
+  },
+  {
+   "answer": "Snow Peak",
+   "tier": 4
+  },
+  {
+   "answer": "Onitsuka Tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Descente",
+   "tier": 4
+  },
+  {
+   "answer": "Yonex",
+   "tier": 4
+  },
+  {
+   "answer": "Wacoal",
+   "tier": 4
+  },
+  {
+   "answer": "Comme des Garçons",
+   "tier": 4
+  },
+  {
+   "answer": "Issey Miyake",
+   "tier": 4
+  },
+  {
+   "answer": "Bape",
+   "aliases": [
+    "A Bathing Ape"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoya",
+   "tier": 4
+  },
+  {
+   "answer": "Kintetsu",
+   "tier": 4
+  },
+  {
+   "answer": "Hankyu",
+   "tier": 4
+  },
+  {
+   "answer": "Tokyu",
+   "tier": 4
+  },
+  {
+   "answer": "Odakyu",
+   "tier": 4
+  },
+  {
+   "answer": "Tokyo Electric Power",
+   "aliases": [
+    "TEPCO"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kansai Electric",
+   "tier": 4
+  },
+  {
+   "answer": "Inpex",
+   "tier": 4
+  },
+  {
+   "answer": "Eneos",
+   "tier": 4
+  },
+  {
+   "answer": "Idemitsu",
+   "tier": 4
+  },
+  {
+   "answer": "Kongō Gumi",
+   "tier": 6,
+   "lore": "A Japanese temple-building firm founded in 578 AD, for centuries the oldest continuously running company in the world. It joined a larger group in 2006."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Samsung",
+   "aliases": [
+    "LG",
+    "Hyundai",
+    "Kia"
+   ],
+   "reason": "A South Korean company, not a Japanese one."
+  },
+  {
+   "answer": "Lenovo",
+   "aliases": [
+    "Huawei",
+    "Xiaomi",
+    "Alibaba"
+   ],
+   "reason": "A Chinese company, not a Japanese one."
+  },
+  {
+   "answer": "Japan",
+   "aliases": [
+    "Tokyo",
+    "Company",
+    "Corporation",
+    "Zaibatsu",
+    "Keiretsu"
+   ],
+   "reason": "A place or a word for a company. Which company?"
+  }
+ ],
+ "section": "Companies"
+}

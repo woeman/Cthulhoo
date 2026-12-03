@@ -1,0 +1,725 @@
+{
+ "id": "marketing-appliance-brands",
+ "text": "Name a brand of home appliance (fridge, washing machine, kettle and so on).",
+ "category": "misc",
+ "flavor": "A fridge hums on the ocean floor, door shut tight, light still on. Do not open it. It is not empty.",
+ "rules": "Any company or brand that makes or made household appliances, big or small, from fridges to toasters, past or present.",
+ "answers": [
+  {
+   "answer": "Samsung",
+   "aliases": [
+    "Samsong",
+    "Samsumg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "LG",
+   "aliases": [
+    "Lucky Goldstar",
+    "Goldstar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bosch",
+   "aliases": [
+    "Bosh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Miele",
+   "aliases": [
+    "Meile",
+    "Mielle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fisher & Paykel",
+   "aliases": [
+    "Fisher Paykel",
+    "F&P",
+    "Fischer & Paykel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Westinghouse",
+   "aliases": [
+    "Westinghous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Electrolux",
+   "aliases": [
+    "Electrolucks",
+    "Elektrolux"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Breville",
+   "aliases": [
+    "Brevile",
+    "Brevill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunbeam",
+   "tier": 1
+  },
+  {
+   "answer": "Dyson",
+   "aliases": [
+    "Dysen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whirlpool",
+   "tier": 1
+  },
+  {
+   "answer": "Kelvinator",
+   "aliases": [
+    "Kelvinater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Simpson",
+   "aliases": [
+    "Simpson washing machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Chef ovens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoover",
+   "aliases": [
+    "Hoovr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenwood",
+   "aliases": [
+    "Kenwood Chef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smeg",
+   "tier": 2
+  },
+  {
+   "answer": "Panasonic",
+   "aliases": [
+    "Panasonnic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sharp",
+   "tier": 2
+  },
+  {
+   "answer": "Haier",
+   "tier": 2
+  },
+  {
+   "answer": "Hisense",
+   "aliases": [
+    "Hisence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beko",
+   "tier": 2
+  },
+  {
+   "answer": "Siemens",
+   "aliases": [
+    "Siemans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "KitchenAid",
+   "tier": 2
+  },
+  {
+   "answer": "GE",
+   "aliases": [
+    "General Electric",
+    "GE Appliances"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frigidaire",
+   "aliases": [
+    "Frigidair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maytag",
+   "tier": 2
+  },
+  {
+   "answer": "Kenmore",
+   "tier": 2
+  },
+  {
+   "answer": "Indesit",
+   "tier": 2
+  },
+  {
+   "answer": "Hotpoint",
+   "tier": 2
+  },
+  {
+   "answer": "Zanussi",
+   "tier": 2
+  },
+  {
+   "answer": "AEG",
+   "tier": 2
+  },
+  {
+   "answer": "Neff",
+   "tier": 2
+  },
+  {
+   "answer": "Gaggenau",
+   "tier": 2
+  },
+  {
+   "answer": "Sub-Zero",
+   "tier": 2
+  },
+  {
+   "answer": "Wolf",
+   "tier": 2
+  },
+  {
+   "answer": "Asko",
+   "tier": 2
+  },
+  {
+   "answer": "Euromaid",
+   "tier": 2
+  },
+  {
+   "answer": "Omega",
+   "aliases": [
+    "Omega appliances"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kambrook",
+   "tier": 2
+  },
+  {
+   "answer": "Russell Hobbs",
+   "aliases": [
+    "Russel Hobbs",
+    "Russell Hobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "De'Longhi",
+   "tier": 2
+  },
+  {
+   "answer": "Tefal",
+   "aliases": [
+    "T-fal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morphy Richards",
+   "tier": 2
+  },
+  {
+   "answer": "Philips",
+   "aliases": [
+    "Phillips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ninja",
+   "aliases": [
+    "Ninja Foodi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Instant Pot",
+   "aliases": [
+    "Instant Brands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nutribullet",
+   "tier": 2
+  },
+  {
+   "answer": "Vitamix",
+   "tier": 2
+  },
+  {
+   "answer": "Thermomix",
+   "aliases": [
+    "Vorwerk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nespresso",
+   "tier": 2
+  },
+  {
+   "answer": "Rinnai",
+   "tier": 2
+  },
+  {
+   "answer": "Rheem",
+   "tier": 2
+  },
+  {
+   "answer": "Dux",
+   "tier": 2
+  },
+  {
+   "answer": "Daikin",
+   "tier": 2
+  },
+  {
+   "answer": "Mitsubishi Electric",
+   "aliases": [
+    "Mitsubishi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fujitsu",
+   "tier": 2
+  },
+  {
+   "answer": "Carrier",
+   "tier": 3
+  },
+  {
+   "answer": "Toshiba",
+   "tier": 3
+  },
+  {
+   "answer": "Midea",
+   "tier": 3
+  },
+  {
+   "answer": "Gree",
+   "tier": 3
+  },
+  {
+   "answer": "TCL",
+   "tier": 3
+  },
+  {
+   "answer": "Teka",
+   "tier": 3
+  },
+  {
+   "answer": "Ilve",
+   "tier": 3
+  },
+  {
+   "answer": "Falcon",
+   "aliases": [
+    "Falcon range"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aga",
+   "tier": 3
+  },
+  {
+   "answer": "Rangemaster",
+   "tier": 3
+  },
+  {
+   "answer": "Belling",
+   "tier": 4
+  },
+  {
+   "answer": "Stoves",
+   "tier": 4
+  },
+  {
+   "answer": "Baumatic",
+   "tier": 4
+  },
+  {
+   "answer": "Blanco",
+   "tier": 3
+  },
+  {
+   "answer": "Franke",
+   "tier": 3
+  },
+  {
+   "answer": "Emilia",
+   "tier": 4
+  },
+  {
+   "answer": "Lemair",
+   "tier": 4
+  },
+  {
+   "answer": "Vax",
+   "tier": 3
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "SharkNinja"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roomba",
+   "aliases": [
+    "iRobot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eufy",
+   "tier": 3
+  },
+  {
+   "answer": "Roborock",
+   "tier": 3
+  },
+  {
+   "answer": "Ecovacs",
+   "tier": 3
+  },
+  {
+   "answer": "Dreame",
+   "tier": 3
+  },
+  {
+   "answer": "Bissell",
+   "tier": 3
+  },
+  {
+   "answer": "Black & Decker",
+   "aliases": [
+    "Black+Decker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rowenta",
+   "tier": 3
+  },
+  {
+   "answer": "Braun",
+   "tier": 3
+  },
+  {
+   "answer": "Moulinex",
+   "tier": 3
+  },
+  {
+   "answer": "Krups",
+   "tier": 3
+  },
+  {
+   "answer": "Cuisinart",
+   "tier": 3
+  },
+  {
+   "answer": "Hamilton Beach",
+   "tier": 3
+  },
+  {
+   "answer": "Oster",
+   "tier": 3
+  },
+  {
+   "answer": "Magimix",
+   "tier": 3
+  },
+  {
+   "answer": "Kmart Anko",
+   "aliases": [
+    "Anko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lenoxx",
+   "tier": 3
+  },
+  {
+   "answer": "Healthy Choice",
+   "tier": 3
+  },
+  {
+   "answer": "Tiffany",
+   "tier": 4
+  },
+  {
+   "answer": "Heller",
+   "tier": 4
+  },
+  {
+   "answer": "Devanti",
+   "tier": 3
+  },
+  {
+   "answer": "Kogan",
+   "tier": 3
+  },
+  {
+   "answer": "Akai",
+   "tier": 3
+  },
+  {
+   "answer": "Esatto",
+   "tier": 4
+  },
+  {
+   "answer": "Sheffield",
+   "tier": 4
+  },
+  {
+   "answer": "Chiq",
+   "tier": 3
+  },
+  {
+   "answer": "Teco",
+   "tier": 4
+  },
+  {
+   "answer": "Kleenmaid",
+   "tier": 3
+  },
+  {
+   "answer": "Everdure",
+   "tier": 3
+  },
+  {
+   "answer": "Ariston",
+   "tier": 3
+  },
+  {
+   "answer": "Candy",
+   "tier": 3
+  },
+  {
+   "answer": "Grundig",
+   "tier": 3
+  },
+  {
+   "answer": "Arçelik",
+   "tier": 3
+  },
+  {
+   "answer": "Vestel",
+   "tier": 3
+  },
+  {
+   "answer": "Liebherr",
+   "tier": 3
+  },
+  {
+   "answer": "Gorenje",
+   "tier": 3
+  },
+  {
+   "answer": "Amica",
+   "tier": 4
+  },
+  {
+   "answer": "Toyotomi",
+   "tier": 4
+  },
+  {
+   "answer": "Zojirushi",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tiger Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo",
+   "tier": 3
+  },
+  {
+   "answer": "Coway",
+   "tier": 3
+  },
+  {
+   "answer": "Winia",
+   "aliases": [
+    "Daewoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amana",
+   "tier": 3
+  },
+  {
+   "answer": "Speed Queen",
+   "tier": 3
+  },
+  {
+   "answer": "Thermador",
+   "tier": 3
+  },
+  {
+   "answer": "Viking",
+   "aliases": [
+    "Viking Range"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "JennAir",
+   "tier": 3
+  },
+  {
+   "answer": "Dacor",
+   "tier": 4
+  },
+  {
+   "answer": "Bertazzoni",
+   "tier": 3
+  },
+  {
+   "answer": "Fulgor Milano",
+   "tier": 4
+  },
+  {
+   "answer": "La Cornue",
+   "tier": 4
+  },
+  {
+   "answer": "Lacanche",
+   "tier": 4
+  },
+  {
+   "answer": "Godin",
+   "tier": 4
+  },
+  {
+   "answer": "Admiral",
+   "tier": 4
+  },
+  {
+   "answer": "Norge",
+   "tier": 4
+  },
+  {
+   "answer": "Philco",
+   "tier": 4
+  },
+  {
+   "answer": "Crosley",
+   "tier": 4
+  },
+  {
+   "answer": "Servis",
+   "tier": 4
+  },
+  {
+   "answer": "Creda",
+   "tier": 4
+  },
+  {
+   "answer": "Tricity Bendix",
+   "aliases": [
+    "Tricity",
+    "Bendix"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Malleys",
+   "tier": 4
+  },
+  {
+   "answer": "Metters",
+   "aliases": [
+    "Early Kooka",
+    "Kooka",
+    "Metters Kooka"
+   ],
+   "tier": 6,
+   "lore": "An Adelaide firm whose Early Kooka gas stoves, with a kookaburra on the oven door, were in Australian kitchens from the 1930s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Harvey Norman",
+   "aliases": [
+    "The Good Guys",
+    "JB Hi-Fi",
+    "Bing Lee",
+    "Appliances Online",
+    "Myer"
+   ],
+   "reason": "A shop, not an appliance brand. Which brand did you buy?"
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Freezer",
+    "Washing machine",
+    "Dishwasher",
+    "Oven",
+    "Microwave",
+    "Toaster",
+    "Kettle",
+    "Vacuum"
+   ],
+   "reason": "An appliance, not a brand. Who made it?"
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Nintendo",
+    "PlayStation"
+   ],
+   "reason": "A tech gadget brand, not a home appliance one."
+  }
+ ],
+ "section": "Brands"
+}

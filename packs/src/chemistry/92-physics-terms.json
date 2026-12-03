@@ -1,0 +1,1387 @@
+{
+ "id": "chemistry-physics-terms",
+ "text": "Name a word or idea from physics.",
+ "category": "science",
+ "flavor": "Pressure rises a little with every metre down. By the trench floor, it could fold a submarine like paper.",
+ "rules": "Any term, quantity, force, particle, effect or idea used in physics. Not a physicist's name on its own.",
+ "answers": [
+  {
+   "answer": "Gravity",
+   "aliases": [
+    "Gravitation",
+    "Gravitational force"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Force",
+   "aliases": [
+    "Forces"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Energy",
+   "tier": 1
+  },
+  {
+   "answer": "Mass",
+   "tier": 1
+  },
+  {
+   "answer": "Speed",
+   "tier": 1
+  },
+  {
+   "answer": "Velocity",
+   "tier": 1
+  },
+  {
+   "answer": "Friction",
+   "tier": 1
+  },
+  {
+   "answer": "Magnetism",
+   "aliases": [
+    "Magnet",
+    "Magnetic",
+    "Magnetic field"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Electricity",
+   "aliases": [
+    "Electric",
+    "Electrical"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light",
+   "tier": 1
+  },
+  {
+   "answer": "Atom",
+   "aliases": [
+    "Atoms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Weight",
+   "tier": 1
+  },
+  {
+   "answer": "Acceleration",
+   "aliases": [
+    "Accelerate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Momentum",
+   "tier": 2
+  },
+  {
+   "answer": "Inertia",
+   "tier": 2
+  },
+  {
+   "answer": "Pressure",
+   "tier": 2
+  },
+  {
+   "answer": "Density",
+   "tier": 2
+  },
+  {
+   "answer": "Volume",
+   "tier": 2
+  },
+  {
+   "answer": "Temperature",
+   "tier": 2
+  },
+  {
+   "answer": "Heat",
+   "aliases": [
+    "Thermal energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Work",
+   "tier": 2
+  },
+  {
+   "answer": "Power",
+   "tier": 2
+  },
+  {
+   "answer": "Kinetic energy",
+   "aliases": [
+    "Kinetic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potential energy",
+   "aliases": [
+    "Gravitational potential energy",
+    "Potential"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wave",
+   "aliases": [
+    "Waves",
+    "Wavelength",
+    "Frequency",
+    "Amplitude"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sound",
+   "aliases": [
+    "Sound waves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Echo",
+   "tier": 2
+  },
+  {
+   "answer": "Reflection",
+   "aliases": [
+    "Reflect"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Refraction",
+   "aliases": [
+    "Refract"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spectrum",
+   "aliases": [
+    "Electromagnetic spectrum",
+    "Rainbow spectrum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radiation",
+   "tier": 2
+  },
+  {
+   "answer": "Current",
+   "aliases": [
+    "Electric current"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Voltage",
+   "aliases": [
+    "Potential difference"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Resistance",
+   "aliases": [
+    "Resistor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circuit",
+   "aliases": [
+    "Electric circuit",
+    "Series circuit",
+    "Parallel circuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conductor",
+   "aliases": [
+    "Insulator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Static electricity",
+   "aliases": [
+    "Static"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battery",
+   "aliases": [
+    "Cell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electron",
+   "aliases": [
+    "Electrons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Proton",
+   "aliases": [
+    "Protons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neutron",
+   "aliases": [
+    "Neutrons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nucleus",
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear fission",
+   "aliases": [
+    "Fission"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear fusion",
+   "aliases": [
+    "Fusion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black hole",
+   "aliases": [
+    "Black holes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Relativity",
+   "aliases": [
+    "Theory of relativity",
+    "General relativity",
+    "Special relativity",
+    "E=mc2",
+    "E = mc squared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quantum",
+   "aliases": [
+    "Quantum mechanics",
+    "Quantum physics",
+    "Quantum theory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big Bang",
+   "tier": 2
+  },
+  {
+   "answer": "Vacuum",
+   "tier": 2
+  },
+  {
+   "answer": "Orbit",
+   "tier": 2
+  },
+  {
+   "answer": "Buoyancy",
+   "aliases": [
+    "Upthrust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lever",
+   "aliases": [
+    "Fulcrum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pendulum",
+   "tier": 2
+  },
+  {
+   "answer": "Laser",
+   "tier": 2
+  },
+  {
+   "answer": "Magnifying glass",
+   "aliases": [
+    "Lens",
+    "Lenses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror",
+   "tier": 2
+  },
+  {
+   "answer": "Prism",
+   "tier": 2
+  },
+  {
+   "answer": "Lightning",
+   "tier": 2
+  },
+  {
+   "answer": "Air resistance",
+   "aliases": [
+    "Drag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terminal velocity",
+   "tier": 2
+  },
+  {
+   "answer": "Centre of gravity",
+   "aliases": [
+    "Center of gravity",
+    "Centre of mass",
+    "Center of mass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speed of light",
+   "tier": 2
+  },
+  {
+   "answer": "Speed of sound",
+   "aliases": [
+    "Sound barrier",
+    "Sonic boom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light year",
+   "tier": 2
+  },
+  {
+   "answer": "Newton's laws",
+   "aliases": [
+    "Laws of motion",
+    "Newton's first law",
+    "Newton's second law",
+    "Newton's third law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newton",
+   "aliases": [
+    "Newtons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joule",
+   "aliases": [
+    "Joules"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watt",
+   "aliases": [
+    "Watts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volt",
+   "aliases": [
+    "Volts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amp",
+   "aliases": [
+    "Ampere",
+    "Amps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ohm",
+   "aliases": [
+    "Ohms",
+    "Ohm's law"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hertz",
+   "aliases": [
+    "Hz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kelvin",
+   "aliases": [
+    "Absolute zero"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pascal",
+   "aliases": [
+    "Pascals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Decibel",
+   "aliases": [
+    "Decibels",
+    "dB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Photon",
+   "aliases": [
+    "Photons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quark",
+   "aliases": [
+    "Quarks",
+    "Up quark",
+    "Down quark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neutrino",
+   "aliases": [
+    "Neutrinos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Positron",
+   "aliases": [
+    "Antimatter",
+    "Antiparticle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Higgs boson",
+   "aliases": [
+    "Higgs",
+    "God particle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boson",
+   "aliases": [
+    "Fermion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electromagnetism",
+   "aliases": [
+    "Electromagnet",
+    "Electromagnetic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Induction",
+   "aliases": [
+    "Electromagnetic induction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alternating current",
+   "aliases": [
+    "AC",
+    "Direct current",
+    "DC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transformer",
+   "tier": 3
+  },
+  {
+   "answer": "Generator",
+   "aliases": [
+    "Dynamo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Motor",
+   "aliases": [
+    "Electric motor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capacitor",
+   "tier": 3
+  },
+  {
+   "answer": "Semiconductor",
+   "tier": 3
+  },
+  {
+   "answer": "Superconductor",
+   "aliases": [
+    "Superconductivity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plasma",
+   "tier": 3
+  },
+  {
+   "answer": "States of matter",
+   "aliases": [
+    "Solid",
+    "Liquid",
+    "Gas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evaporation",
+   "aliases": [
+    "Condensation",
+    "Melting",
+    "Freezing",
+    "Boiling point",
+    "Melting point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conduction",
+   "aliases": [
+    "Convection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermodynamics",
+   "aliases": [
+    "Laws of thermodynamics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Entropy",
+   "tier": 3
+  },
+  {
+   "answer": "Radioactivity",
+   "aliases": [
+    "Radioactive decay",
+    "Half-life"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpha particle",
+   "aliases": [
+    "Beta particle",
+    "Gamma ray",
+    "Gamma rays",
+    "Alpha radiation",
+    "Beta radiation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "X-rays"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ultraviolet",
+   "aliases": [
+    "UV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Infrared",
+   "aliases": [
+    "IR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microwave",
+   "aliases": [
+    "Microwaves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radio waves",
+   "tier": 3
+  },
+  {
+   "answer": "Visible light",
+   "tier": 3
+  },
+  {
+   "answer": "Doppler effect",
+   "aliases": [
+    "Doppler shift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red shift",
+   "aliases": [
+    "Blue shift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diffraction",
+   "tier": 3
+  },
+  {
+   "answer": "Interference",
+   "tier": 3
+  },
+  {
+   "answer": "Resonance",
+   "tier": 3
+  },
+  {
+   "answer": "Oscillation",
+   "aliases": [
+    "Vibration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Longitudinal wave",
+   "aliases": [
+    "Transverse wave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torque",
+   "tier": 3
+  },
+  {
+   "answer": "Moment",
+   "aliases": [
+    "Moments"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Equilibrium",
+   "tier": 3
+  },
+  {
+   "answer": "Displacement",
+   "tier": 3
+  },
+  {
+   "answer": "Scalar",
+   "aliases": [
+    "Vector"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centripetal force",
+   "aliases": [
+    "Centrifugal force"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angular momentum",
+   "tier": 3
+  },
+  {
+   "answer": "Elasticity",
+   "aliases": [
+    "Hooke's law",
+    "Spring constant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tension",
+   "tier": 3
+  },
+  {
+   "answer": "Compression",
+   "tier": 3
+  },
+  {
+   "answer": "Surface tension",
+   "tier": 3
+  },
+  {
+   "answer": "Viscosity",
+   "tier": 3
+  },
+  {
+   "answer": "Archimedes' principle",
+   "tier": 3
+  },
+  {
+   "answer": "Bernoulli's principle",
+   "aliases": [
+    "Bernoulli principle",
+    "Lift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thrust",
+   "tier": 3
+  },
+  {
+   "answer": "Escape velocity",
+   "tier": 3
+  },
+  {
+   "answer": "Free fall",
+   "tier": 3
+  },
+  {
+   "answer": "Weightlessness",
+   "aliases": [
+    "Zero gravity",
+    "Microgravity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Space-time",
+   "tier": 3
+  },
+  {
+   "answer": "Time dilation",
+   "tier": 3
+  },
+  {
+   "answer": "Wormhole",
+   "tier": 3
+  },
+  {
+   "answer": "Event horizon",
+   "tier": 3
+  },
+  {
+   "answer": "Dark matter",
+   "tier": 3
+  },
+  {
+   "answer": "Dark energy",
+   "tier": 3
+  },
+  {
+   "answer": "Cosmic microwave background",
+   "aliases": [
+    "CMB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uncertainty principle",
+   "aliases": [
+    "Heisenberg uncertainty principle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schrödinger's cat",
+   "tier": 3
+  },
+  {
+   "answer": "Wave-particle duality",
+   "tier": 3
+  },
+  {
+   "answer": "Superposition",
+   "tier": 3
+  },
+  {
+   "answer": "Quantum entanglement",
+   "aliases": [
+    "Entanglement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "String theory",
+   "tier": 3
+  },
+  {
+   "answer": "Particle accelerator",
+   "aliases": [
+    "Large Hadron Collider",
+    "LHC",
+    "Collider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Critical mass",
+   "tier": 3
+  },
+  {
+   "answer": "Chain reaction",
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear reactor",
+   "aliases": [
+    "Reactor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isotope",
+   "aliases": [
+    "Isotopes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ion",
+   "aliases": [
+    "Ions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charge",
+   "aliases": [
+    "Electric charge",
+    "Positive charge",
+    "Negative charge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnetic pole",
+   "aliases": [
+    "North pole",
+    "South pole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compass",
+   "tier": 3
+  },
+  {
+   "answer": "Electron microscope",
+   "tier": 3
+  },
+  {
+   "answer": "Hologram",
+   "tier": 3
+  },
+  {
+   "answer": "Optical fibre",
+   "aliases": [
+    "Optical fiber",
+    "Fibre optics",
+    "Total internal reflection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Focal length",
+   "aliases": [
+    "Focal point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Convex",
+   "aliases": [
+    "Concave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coulomb",
+   "tier": 4
+  },
+  {
+   "answer": "Tesla",
+   "tier": 4
+  },
+  {
+   "answer": "Farad",
+   "tier": 4
+  },
+  {
+   "answer": "Weber",
+   "tier": 4
+  },
+  {
+   "answer": "Henry",
+   "tier": 4
+  },
+  {
+   "answer": "Electronvolt",
+   "aliases": [
+    "eV"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lepton",
+   "tier": 4
+  },
+  {
+   "answer": "Hadron",
+   "tier": 4
+  },
+  {
+   "answer": "Meson",
+   "tier": 4
+  },
+  {
+   "answer": "Muon",
+   "tier": 4
+  },
+  {
+   "answer": "Tau",
+   "tier": 4
+  },
+  {
+   "answer": "Gluon",
+   "tier": 4
+  },
+  {
+   "answer": "W boson",
+   "aliases": [
+    "Z boson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Graviton",
+   "tier": 4
+  },
+  {
+   "answer": "Planck constant",
+   "aliases": [
+    "Planck's constant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Planck length",
+   "tier": 4
+  },
+  {
+   "answer": "Fine-structure constant",
+   "tier": 4
+  },
+  {
+   "answer": "Gravitational wave",
+   "aliases": [
+    "Gravitational waves"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neutron star",
+   "tier": 4
+  },
+  {
+   "answer": "Pulsar",
+   "tier": 4
+  },
+  {
+   "answer": "Hawking radiation",
+   "tier": 4
+  },
+  {
+   "answer": "Singularity",
+   "tier": 4
+  },
+  {
+   "answer": "Cherenkov radiation",
+   "aliases": [
+    "Cerenkov radiation"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Photoelectric effect",
+   "tier": 4
+  },
+  {
+   "answer": "Compton scattering",
+   "tier": 4
+  },
+  {
+   "answer": "Tunnelling",
+   "aliases": [
+    "Quantum tunnelling",
+    "Tunneling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Spin",
+   "tier": 4
+  },
+  {
+   "answer": "Pauli exclusion principle",
+   "aliases": [
+    "Exclusion principle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bose-Einstein condensate",
+   "tier": 4
+  },
+  {
+   "answer": "Superfluid",
+   "aliases": [
+    "Superfluidity"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hysteresis",
+   "tier": 4
+  },
+  {
+   "answer": "Eddy current",
+   "aliases": [
+    "Eddy currents"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lorentz force",
+   "tier": 4
+  },
+  {
+   "answer": "Faraday cage",
+   "tier": 4
+  },
+  {
+   "answer": "Faraday's law",
+   "tier": 4
+  },
+  {
+   "answer": "Lenz's law",
+   "tier": 4
+  },
+  {
+   "answer": "Coulomb's law",
+   "tier": 4
+  },
+  {
+   "answer": "Kepler's laws",
+   "tier": 4
+  },
+  {
+   "answer": "Inverse square law",
+   "tier": 4
+  },
+  {
+   "answer": "Conservation of energy",
+   "tier": 4
+  },
+  {
+   "answer": "Conservation of momentum",
+   "tier": 4
+  },
+  {
+   "answer": "Specific heat capacity",
+   "aliases": [
+    "Specific heat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Latent heat",
+   "tier": 4
+  },
+  {
+   "answer": "Black body",
+   "aliases": [
+    "Blackbody radiation"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Absolute magnitude",
+   "tier": 4
+  },
+  {
+   "answer": "Parallax",
+   "tier": 4
+  },
+  {
+   "answer": "Standard Model",
+   "tier": 4
+  },
+  {
+   "answer": "Supersymmetry",
+   "tier": 4
+  },
+  {
+   "answer": "Multiverse",
+   "tier": 4
+  },
+  {
+   "answer": "Thought experiment",
+   "tier": 4
+  },
+  {
+   "answer": "Perpetual motion",
+   "tier": 4
+  },
+  {
+   "answer": "Coriolis effect",
+   "aliases": [
+    "Coriolis force"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Magnus effect",
+   "tier": 4
+  },
+  {
+   "answer": "Venturi effect",
+   "tier": 4
+  },
+  {
+   "answer": "Leidenfrost effect",
+   "tier": 4
+  },
+  {
+   "answer": "Casimir effect",
+   "tier": 4
+  },
+  {
+   "answer": "Zeeman effect",
+   "tier": 4
+  },
+  {
+   "answer": "Hall effect",
+   "tier": 4
+  },
+  {
+   "answer": "Piezoelectricity",
+   "aliases": [
+    "Piezoelectric"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thermocouple",
+   "tier": 4
+  },
+  {
+   "answer": "Ferromagnetism",
+   "tier": 4
+  },
+  {
+   "answer": "Diamagnetism",
+   "tier": 4
+  },
+  {
+   "answer": "Polarisation",
+   "aliases": [
+    "Polarization"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Birefringence",
+   "tier": 4
+  },
+  {
+   "answer": "Interferometer",
+   "tier": 4
+  },
+  {
+   "answer": "Cloud chamber",
+   "tier": 4
+  },
+  {
+   "answer": "Geiger counter",
+   "tier": 4
+  },
+  {
+   "answer": "Van de Graaff generator",
+   "aliases": [
+    "Van de Graaf generator"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tesla coil",
+   "tier": 4
+  },
+  {
+   "answer": "Newton's cradle",
+   "tier": 4
+  },
+  {
+   "answer": "Foucault pendulum",
+   "tier": 4
+  },
+  {
+   "answer": "Dirac sea",
+   "tier": 5
+  },
+  {
+   "answer": "Higgs field",
+   "tier": 5
+  },
+  {
+   "answer": "Quark-gluon plasma",
+   "tier": 5
+  },
+  {
+   "answer": "Tachyon",
+   "tier": 5
+  },
+  {
+   "answer": "Axion",
+   "tier": 5
+  },
+  {
+   "answer": "Magnetar",
+   "tier": 5
+  },
+  {
+   "answer": "Quasar",
+   "tier": 5
+  },
+  {
+   "answer": "Spaghettification",
+   "tier": 5
+  },
+  {
+   "answer": "Unruh effect",
+   "tier": 5
+  },
+  {
+   "answer": "Aharonov-Bohm effect",
+   "tier": 5
+  },
+  {
+   "answer": "Josephson junction",
+   "tier": 5
+  },
+  {
+   "answer": "Meissner effect",
+   "tier": 5
+  },
+  {
+   "answer": "Barkhausen effect",
+   "tier": 5
+  },
+  {
+   "answer": "Ettingshausen effect",
+   "tier": 5
+  },
+  {
+   "answer": "Sonoluminescence",
+   "tier": 6,
+   "lore": "Sound can squeeze a tiny bubble in water until it flashes with light. Pistol shrimp do it when they snap their claws shut."
+  },
+  {
+   "answer": "Mpemba effect",
+   "tier": 6,
+   "lore": "The odd claim that hot water can freeze faster than cold, named after Erasto Mpemba, a Tanzanian student who noticed it making ice cream in 1963."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Einstein",
+   "aliases": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Stephen Hawking",
+    "Galileo",
+    "Marie Curie"
+   ],
+   "reason": "A physicist, not an idea from physics. What did they study?"
+  },
+  {
+   "answer": "Chemistry",
+   "aliases": [
+    "Biology",
+    "Maths",
+    "Mathematics",
+    "Science"
+   ],
+   "reason": "Another subject, not a word from physics."
+  },
+  {
+   "answer": "Photosynthesis",
+   "aliases": [
+    "DNA",
+    "Evolution",
+    "Digestion"
+   ],
+   "reason": "That belongs to biology, not physics."
+  }
+ ],
+ "section": "Physical science"
+}

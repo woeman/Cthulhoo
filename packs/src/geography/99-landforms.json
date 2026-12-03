@@ -1,0 +1,616 @@
+{
+ "id": "geography-landforms",
+ "text": "Name a landform.",
+ "category": "geography",
+ "flavor": "Hills, valleys, cliffs and caves. The seabed has all of them too, just wetter and darker.",
+ "rules": "Any natural shape of the land or coast, like a mountain, valley, island or beach.",
+ "answers": [
+  {
+   "answer": "Mountain",
+   "aliases": [
+    "Mountains",
+    "Mount",
+    "Mountian",
+    "Montain",
+    "Mountin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hill",
+   "aliases": [
+    "Hills",
+    "Hilltop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Valley",
+   "aliases": [
+    "Valleys",
+    "Vally",
+    "Valey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Volcano",
+   "aliases": [
+    "Volcanoes",
+    "Volcanos",
+    "Volcanoe",
+    "Vulcano"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Island",
+   "aliases": [
+    "Islands",
+    "Iland",
+    "Isle",
+    "Islend"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beach",
+   "aliases": [
+    "Beaches",
+    "Shore",
+    "Seashore",
+    "Beech"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "River",
+   "aliases": [
+    "Rivers",
+    "Creek",
+    "Stream",
+    "Brook"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lake",
+   "aliases": [
+    "Lakes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Desert",
+   "aliases": [
+    "Deserts",
+    "Dessert",
+    "Desart"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cliff",
+   "aliases": [
+    "Cliffs",
+    "Clif",
+    "Sea cliff"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cave",
+   "aliases": [
+    "Caves",
+    "Cavern",
+    "Caverns"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canyon",
+   "aliases": [
+    "Canyons",
+    "Gorge",
+    "Gorges",
+    "Canyan",
+    "Ravine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plateau",
+   "aliases": [
+    "Plateaus",
+    "Plateaux",
+    "Platau",
+    "Tableland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plain",
+   "aliases": [
+    "Plains",
+    "Flat land",
+    "Grassland",
+    "Prairie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peninsula",
+   "aliases": [
+    "Peninsulas",
+    "Penninsula",
+    "Peninsular",
+    "Penisula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bay",
+   "aliases": [
+    "Bays",
+    "Cove",
+    "Harbour",
+    "Harbor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf",
+   "aliases": [
+    "Gulfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape",
+   "aliases": [
+    "Headland",
+    "Point",
+    "Promontory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waterfall",
+   "aliases": [
+    "Waterfalls",
+    "Falls",
+    "Cascade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glacier",
+   "aliases": [
+    "Glaciers",
+    "Glaicer",
+    "Ice sheet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand dune",
+   "aliases": [
+    "Sand dunes",
+    "Dune",
+    "Dunes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocean",
+   "aliases": [
+    "Sea",
+    "Oceans",
+    "Seas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coast",
+   "aliases": [
+    "Coastline",
+    "Coastal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Delta",
+   "aliases": [
+    "River delta",
+    "Deltas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lagoon",
+   "aliases": [
+    "Lagoons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reef",
+   "aliases": [
+    "Coral reef",
+    "Reefs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atoll",
+   "aliases": [
+    "Atolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archipelago",
+   "aliases": [
+    "Archepelago",
+    "Island chain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isthmus",
+   "aliases": [
+    "Isthmas",
+    "Isthmuss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strait",
+   "aliases": [
+    "Straits",
+    "Channel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fjord",
+   "aliases": [
+    "Fjords",
+    "Fiord",
+    "Fiords"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mesa",
+   "aliases": [
+    "Mesas",
+    "Butte",
+    "Buttes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ridge",
+   "aliases": [
+    "Ridges",
+    "Mountain range",
+    "Range",
+    "Ranges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peak",
+   "aliases": [
+    "Peaks",
+    "Summit",
+    "Mountain top"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basin",
+   "aliases": [
+    "Basins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swamp",
+   "aliases": [
+    "Swamps",
+    "Marsh",
+    "Marshes",
+    "Wetland",
+    "Wetlands",
+    "Bog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oasis",
+   "aliases": [
+    "Oases"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crater",
+   "aliases": [
+    "Craters",
+    "Caldera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geyser",
+   "aliases": [
+    "Geysers",
+    "Hot spring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pond",
+   "aliases": [
+    "Ponds",
+    "Billabong",
+    "Waterhole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainforest",
+   "aliases": [
+    "Forest",
+    "Jungle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Escarpment",
+   "aliases": [
+    "Scarp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Monolith",
+    "Uluru",
+    "Boulder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cliff face",
+   "aliases": [
+    "Bluff",
+    "Rock face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mound",
+   "aliases": [
+    "Hillock",
+    "Knoll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinkhole",
+   "tier": 2
+  },
+  {
+   "answer": "Floodplain",
+   "tier": 2
+  },
+  {
+   "answer": "Estuary",
+   "aliases": [
+    "River mouth",
+    "Mouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tundra",
+   "tier": 2
+  },
+  {
+   "answer": "Steppe",
+   "tier": 2
+  },
+  {
+   "answer": "Savanna",
+   "aliases": [
+    "Savannah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arch",
+   "aliases": [
+    "Rock arch",
+    "Natural arch",
+    "Sea arch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea stack",
+   "aliases": [
+    "Stack",
+    "Twelve Apostles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spit",
+   "aliases": [
+    "Sandbar",
+    "Sandbank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gully",
+   "aliases": [
+    "Gullies",
+    "Gulley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hollow",
+   "aliases": [
+    "Dell",
+    "Dip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pass",
+   "aliases": [
+    "Mountain pass",
+    "Saddle",
+    "Gap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cap",
+   "aliases": [
+    "Iceberg",
+    "Ice shelf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Continent",
+   "aliases": [
+    "Continents"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moraine",
+   "aliases": [
+    "Moraines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tor",
+   "aliases": [
+    "Tors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inselberg",
+   "tier": 3
+  },
+  {
+   "answer": "Hoodoo",
+   "aliases": [
+    "Hoodoos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxbow lake",
+   "aliases": [
+    "Oxbow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meander",
+   "aliases": [
+    "Meanders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cirque",
+   "aliases": [
+    "Corrie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drumlin",
+   "tier": 3
+  },
+  {
+   "answer": "Esker",
+   "tier": 3
+  },
+  {
+   "answer": "Tombolo",
+   "tier": 3
+  },
+  {
+   "answer": "Alluvial fan",
+   "tier": 3
+  },
+  {
+   "answer": "Salt flat",
+   "aliases": [
+    "Salt pan",
+    "Salt lake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karst",
+   "tier": 3
+  },
+  {
+   "answer": "Rift valley",
+   "aliases": [
+    "Rift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuesta",
+   "tier": 3
+  },
+  {
+   "answer": "Seamount",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean trench",
+   "tier": 3,
+   "aliases": [
+    "Trench"
+   ]
+  },
+  {
+   "answer": "Tepui",
+   "aliases": [
+    "Tepuis"
+   ],
+   "tier": 6,
+   "lore": "A flat-topped table mountain in Venezuela with sheer cliffs on every side. Angel Falls pours off the edge of one."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Building",
+   "aliases": [
+    "City",
+    "Road",
+    "Bridge"
+   ],
+   "reason": "Made by people, not by nature."
+  }
+ ],
+ "section": "Landforms and places"
+}

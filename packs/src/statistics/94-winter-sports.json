@@ -1,0 +1,1218 @@
+{
+ "id": "statistics-winter-sports",
+ "text": "Name a winter sport.",
+ "category": "sport",
+ "flavor": "Out on the frozen lake, something under the ice is keeping score.",
+ "rules": "Any sport done on snow or ice, or in icy winter water, plus anything ever on the Winter Olympic programme, demonstrations included. The sports of a school's winter season scrape in with a warning, but darts and snooker don't.",
+ "answers": [
+  {
+   "answer": "Skiing",
+   "aliases": [
+    "Ski",
+    "Snow skiing",
+    "Dry slope skiing",
+    "Indoor skiing",
+    "Skier"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Skier"
+     ],
+     "line": "That is the person. The deep counts what they do. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Snowboarding",
+   "aliases": [
+    "Snowboard",
+    "Boarding",
+    "Freestyle snowboarding",
+    "Alpine snowboarding"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice skating",
+   "aliases": [
+    "Skating"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice hockey",
+   "aliases": [
+    "Hockey on ice",
+    "Hockey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Figure skating",
+   "aliases": [
+    "Singles skating",
+    "Free skating",
+    "Free skate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Speed skating",
+   "aliases": [
+    "Long track speed skating",
+    "Long track",
+    "Ice speed skating"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Curling",
+   "aliases": [
+    "Mixed doubles curling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bobsleigh",
+   "aliases": [
+    "Bobsled",
+    "Bobsledding",
+    "Bobsleighing",
+    "Bob",
+    "Two-man bobsleigh",
+    "Four-man bobsleigh",
+    "Monobob",
+    "Jamaican bobsled",
+    "Jamaican bobsleigh",
+    "Jamaican bobsled team"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Luge",
+   "aliases": [
+    "Luging"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skeleton",
+   "aliases": [
+    "Skeleton racing",
+    "Skeleton sled",
+    "Skeleton bob"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ski jumping",
+   "aliases": [
+    "Ski jump"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cross-country skiing",
+   "aliases": [
+    "XC skiing",
+    "Langlauf",
+    "Skate skiing",
+    "Classic skiing",
+    "Ski skating",
+    "Cross-country",
+    "Skiathlon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Biathlon",
+   "aliases": [
+    "Winter biathlon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alpine skiing",
+   "aliases": [
+    "Downhill skiing",
+    "Ski racing",
+    "Alpine ski racing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sledging",
+   "aliases": [
+    "Sledding",
+    "Sledge",
+    "Sled",
+    "Sledge racing",
+    "Sled racing",
+    "Sleighing",
+    "Sleigh riding",
+    "Sleigh"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Sleigh"
+     ],
+     "line": "A sleigh is pulled by horses or reindeer. The deep has assumed you meant sledging. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Downhill",
+   "aliases": [
+    "Downhill racing",
+    "Downhill ski racing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slalom",
+   "aliases": [
+    "Special slalom",
+    "Slalom skiing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant slalom",
+   "aliases": [
+    "GS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super-G",
+   "aliases": [
+    "Super giant slalom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freestyle skiing",
+   "aliases": [
+    "Freeskiing",
+    "Freestyle ski"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moguls",
+   "aliases": [
+    "Mogul skiing",
+    "Dual moguls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ski cross",
+   "aliases": [
+    "Skier cross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowboard cross",
+   "aliases": [
+    "Boardercross",
+    "SBX"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halfpipe",
+   "aliases": [
+    "Ski halfpipe",
+    "Snowboard halfpipe",
+    "Superpipe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nordic combined",
+   "tier": 2
+  },
+  {
+   "answer": "Short track speed skating",
+   "aliases": [
+    "Short track",
+    "Short track skating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice dancing",
+   "aliases": [
+    "Ice dance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tobogganing",
+   "aliases": [
+    "Toboggan",
+    "Toboggan racing",
+    "Cresta Run",
+    "Cresta"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Cresta Run",
+      "Cresta"
+     ],
+     "line": "That is a track in St Moritz. The deep counts the sliding down it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Dog sledding",
+   "aliases": [
+    "Sled dog racing",
+    "Dog sled racing",
+    "Mushing",
+    "Husky sledding",
+    "Dog sled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice climbing",
+   "aliases": [
+    "Icefall climbing",
+    "Frozen waterfall climbing",
+    "Mixed climbing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Para ice hockey",
+   "aliases": [
+    "Sledge hockey",
+    "Sled hockey",
+    "Ice sledge hockey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slopestyle",
+   "aliases": [
+    "Ski slopestyle",
+    "Snowboard slopestyle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big air",
+   "aliases": [
+    "Ski big air",
+    "Snowboard big air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aerials",
+   "aliases": [
+    "Aerial skiing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alpine combined",
+   "aliases": [
+    "Combined",
+    "Super combined",
+    "Team combined",
+    "Alpine super combined"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pairs skating",
+   "aliases": [
+    "Pair skating",
+    "Pairs figure skating",
+    "Pairs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bandy",
+   "aliases": [
+    "Russian hockey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broomball",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelchair curling",
+   "tier": 3
+  },
+  {
+   "answer": "Para alpine skiing",
+   "aliases": [
+    "Sit-skiing",
+    "Paralympic skiing",
+    "Adaptive skiing",
+    "Blind skiing",
+    "Para skiing",
+    "Sit-ski"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telemark skiing",
+   "aliases": [
+    "Telemark",
+    "Telemarking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freeride skiing",
+   "aliases": [
+    "Freeriding",
+    "Off-piste skiing",
+    "Freeride",
+    "Off-piste"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski touring",
+   "aliases": [
+    "Backcountry skiing",
+    "Randonnée",
+    "Alpine touring",
+    "Skinning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski mountaineering",
+   "aliases": [
+    "Skimo"
+   ],
+   "tier": 3,
+   "lore": "Made its Olympic debut at the 2026 Winter Games."
+  },
+  {
+   "answer": "Heli-skiing",
+   "aliases": [
+    "Helicopter skiing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nordic skiing",
+   "tier": 3
+  },
+  {
+   "answer": "Snowshoeing",
+   "aliases": [
+    "Snowshoe running",
+    "Snowshoe racing",
+    "Snowshoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowmobiling",
+   "aliases": [
+    "Snowmobile racing",
+    "Snocross",
+    "Snowcross",
+    "Skidooing",
+    "Snowmobile",
+    "Skidoo"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Skidoo",
+      "Skidooing"
+     ],
+     "line": "That is a brand of snowmobile. The deep counts the riding. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ice fishing",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Sitting by a hole in the ice, waiting. A sport, its fans insist. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ice yachting",
+   "aliases": [
+    "Iceboating",
+    "Ice sailing",
+    "Ice yacht racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice swimming",
+   "aliases": [
+    "Winter swimming",
+    "Polar plunge",
+    "Polar bear plunge",
+    "Ice mile",
+    "Cold water swimming"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parallel slalom",
+   "aliases": [
+    "Parallel giant slalom",
+    "PGS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ringette",
+   "tier": 4
+  },
+  {
+   "answer": "Pond hockey",
+   "aliases": [
+    "Shinny"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice stock sport",
+   "aliases": [
+    "Ice stock",
+    "Eisstockschießen",
+    "Eisstock",
+    "Bavarian curling",
+    "Stock sport"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Synchronised skating",
+   "aliases": [
+    "Synchronized skating",
+    "Precision skating"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marathon skating",
+   "aliases": [
+    "Elfstedentocht",
+    "Natural ice skating",
+    "Long-distance skating"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice cross downhill",
+   "aliases": [
+    "Crashed Ice",
+    "Red Bull Crashed Ice",
+    "Ice cross"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Speed skiing",
+   "aliases": [
+    "Flying kilometre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ski flying",
+   "tier": 4
+  },
+  {
+   "answer": "Ski ballet",
+   "aliases": [
+    "Acroski",
+    "Ski acro",
+    "Acro skiing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snowkiting",
+   "aliases": [
+    "Kite skiing",
+    "Ski kiting",
+    "Snowkite"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow tubing",
+   "aliases": [
+    "Tubing",
+    "Snow rafting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Splitboarding",
+   "tier": 4
+  },
+  {
+   "answer": "Mono-skiing",
+   "aliases": [
+    "Monoski"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Para Nordic skiing",
+   "aliases": [
+    "Para cross-country skiing",
+    "Paralympic cross-country skiing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Para snowboard",
+   "aliases": [
+    "Para snowboarding",
+    "Adaptive snowboarding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice speedway",
+   "aliases": [
+    "Ice speedway racing",
+    "Ice motorcycle racing",
+    "Speedway on ice"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ice racing",
+   "aliases": [
+    "Ice driving",
+    "Ice car racing",
+    "Ice karting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow polo",
+   "tier": 4
+  },
+  {
+   "answer": "Snow volleyball",
+   "tier": 4
+  },
+  {
+   "answer": "Yukigassen",
+   "aliases": [
+    "Snowball fighting",
+    "Snowball fight",
+    "Competitive snowball fighting"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Snowball fighting",
+      "Snowball fight"
+     ],
+     "line": "A snowball fight, which in Japan has rules, teams and championships. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Football",
+   "aliases": [
+    "Soccer",
+    "Association football"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Played all winter on muddy school fields, if never on snow. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Rugby league",
+   "aliases": [
+    "Rugby league football",
+    "NRL",
+    "League football"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In Sydney, winter means footy season, so the deep can't argue. It wanted snow. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Rugby union",
+   "aliases": [
+    "Rugby",
+    "Rugby football",
+    "Rugby sevens"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The winter game of every rugby school, played in mud, not snow. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Australian rules football",
+   "aliases": [
+    "Aussie rules",
+    "Aussie Rules football",
+    "Australian rules",
+    "Australian football",
+    "AFL",
+    "AFLW"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Melbourne lives for it from autumn to spring, but the ground is grass, not ice. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Footy",
+   "aliases": [
+    "Footie"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Whichever code you meant, Australia plays it all winter, if not on snow. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Netball",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Played every winter Saturday across Australia, on a court, not ice. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Field hockey",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A winter sport in Australian and British schools, played on grass, not ice. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Basketball",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "American schools play it in the winter season, indoors and dry. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Cross-country running",
+   "aliases": [
+    "Cross-country run"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Run through winter mud by the schools of Britain and Australia, if not on snow. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Rink bandy",
+   "tier": 5
+  },
+  {
+   "answer": "Tour skating",
+   "aliases": [
+    "Nordic skating",
+    "Wild ice skating"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Barrel jumping",
+   "tier": 5
+  },
+  {
+   "answer": "Para biathlon",
+   "tier": 5
+  },
+  {
+   "answer": "Ski orienteering",
+   "tier": 5
+  },
+  {
+   "answer": "Skibobbing",
+   "aliases": [
+    "Skibob",
+    "Snowbike racing",
+    "Ski bike",
+    "Snowbike",
+    "Ski biking"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowskating",
+   "aliases": [
+    "Snowskate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowblading",
+   "aliases": [
+    "Snowblades",
+    "Skiboarding",
+    "Skiblading"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cat skiing",
+   "aliases": [
+    "Snowcat skiing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Winter triathlon",
+   "tier": 5
+  },
+  {
+   "answer": "Winter pentathlon",
+   "tier": 5
+  },
+  {
+   "answer": "Snow golf",
+   "aliases": [
+    "Ice golf"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cricket on ice",
+   "aliases": [
+    "Ice cricket",
+    "Snow cricket"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow rugby",
+   "tier": 5
+  },
+  {
+   "answer": "Snow football",
+   "aliases": [
+    "Snow soccer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fat biking",
+   "aliases": [
+    "Fat bike racing",
+    "Snow biking",
+    "Snow cycling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speed riding",
+   "aliases": [
+    "Speed flying"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kicksledding",
+   "aliases": [
+    "Kicksled racing",
+    "Kick sled"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Horse racing on snow",
+   "aliases": [
+    "White Turf",
+    "Snow horse racing",
+    "Ice horse racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reindeer racing",
+   "aliases": [
+    "Reindeer sled racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Underwater ice hockey",
+   "tier": 5
+  },
+  {
+   "answer": "Natural track luge",
+   "aliases": [
+    "Natural luge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice canoeing",
+   "aliases": [
+    "Ice canoe racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow kayaking",
+   "tier": 5
+  },
+  {
+   "answer": "Shovel racing",
+   "aliases": [
+    "Snow shovel racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Airboarding",
+   "aliases": [
+    "Airboard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice diving",
+   "aliases": [
+    "Under-ice diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ski archery",
+   "tier": 5
+  },
+  {
+   "answer": "Skate sailing",
+   "aliases": [
+    "Ice skate sailing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Theatre on ice",
+   "aliases": [
+    "Theater on ice",
+    "Ballet on ice"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A play performed on skates. A sport, by a generous judge. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Special figures",
+   "tier": 5
+  },
+  {
+   "answer": "Compulsory figures",
+   "aliases": [
+    "School figures"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snow snake",
+   "tier": 5
+  },
+  {
+   "answer": "Horn sledge racing",
+   "aliases": [
+    "Hornschlitten",
+    "Hornschlitten racing",
+    "Horn sledding"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banked slalom",
+   "tier": 5
+  },
+  {
+   "answer": "Crokicurl",
+   "tier": 5
+  },
+  {
+   "answer": "Mountaineering",
+   "aliases": [
+    "Alpinism",
+    "Winter mountaineering"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowscooting",
+   "aliases": [
+    "Snowscoot",
+    "Snow scooter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Military patrol",
+   "tier": 6,
+   "lore": "A medal sport at the first Winter Olympics, in 1924, and the sport that biathlon grew out of."
+  },
+  {
+   "answer": "Skijoring",
+   "aliases": [
+    "Skikjöring"
+   ],
+   "tier": 6,
+   "lore": "A skier towed by a horse or by dogs, and in its Nordic beginnings by reindeer. It was a demonstration event at the 1928 Winter Olympics in St. Moritz."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Water skiing",
+   "aliases": [
+    "Wakeboarding",
+    "Jet skiing"
+   ],
+   "reason": "Skis, but on water. Try it on snow."
+  },
+  {
+   "answer": "Grass skiing",
+   "aliases": [
+    "Sand skiing",
+    "Sandboarding",
+    "Roller skiing"
+   ],
+   "reason": "Skis, but made for places with no snow."
+  },
+  {
+   "answer": "Roller skating",
+   "aliases": [
+    "Inline skating",
+    "Rollerblading",
+    "Roller hockey",
+    "Inline hockey",
+    "Skateboarding",
+    "Roller derby",
+    "Inline speed skating"
+   ],
+   "reason": "On wheels, not ice or snow."
+  },
+  {
+   "answer": "Après-ski",
+   "aliases": [
+    "Hot chocolate",
+    "Mulled wine",
+    "Glühwein",
+    "Schnapps",
+    "Hot toddy"
+   ],
+   "reason": "The drinking afterwards doesn't count."
+  },
+  {
+   "answer": "Snowman building",
+   "aliases": [
+    "Snowman",
+    "Snowmen",
+    "Snow angels",
+    "Igloo building",
+    "Ice sculpting",
+    "Snow sculpture",
+    "Ice sculpture"
+   ],
+   "reason": "Lovely work, but not a sport."
+  },
+  {
+   "answer": "NHL",
+   "aliases": [
+    "National Hockey League"
+   ],
+   "reason": "That's a league. The sport is ice hockey."
+  },
+  {
+   "answer": "Winter Olympics",
+   "aliases": [
+    "Winter Olympic Games",
+    "Winter Paralympics",
+    "Winter Games"
+   ],
+   "reason": "That's the whole festival. Name one sport."
+  },
+  {
+   "answer": "Rock climbing",
+   "aliases": [
+    "Climbing"
+   ],
+   "reason": "Rock doesn't count. Try it on ice."
+  },
+  {
+   "answer": "Street luge",
+   "reason": "Raced on tarmac, not ice."
+  },
+  {
+   "answer": "Iditarod",
+   "aliases": [
+    "Iditarod Trail Sled Dog Race"
+   ],
+   "reason": "That's a race, not a sport. Name what its teams do."
+  },
+  {
+   "answer": "Underwater hockey",
+   "aliases": [
+    "Octopush"
+   ],
+   "reason": "That's played in a swimming pool, which isn't icy enough."
+  },
+  {
+   "answer": "Darts",
+   "aliases": [
+    "Snooker",
+    "Horse racing",
+    "National Hunt racing",
+    "Steeplechase"
+   ],
+   "reason": "Played through the winter, but it isn't a winter sport."
+  },
+  {
+   "answer": "Cool Runnings",
+   "reason": "A film about a sport, not the sport itself."
+  },
+  {
+   "answer": "Thredbo",
+   "aliases": [
+    "Perisher",
+    "Perisher Blue",
+    "Charlotte Pass",
+    "Selwyn Snowfields",
+    "Mount Selwyn",
+    "Falls Creek",
+    "Mt Buller",
+    "Mount Buller",
+    "Mt Hotham",
+    "Mount Hotham",
+    "Mount Baw Baw",
+    "Mt Baw Baw",
+    "Ben Lomond",
+    "Mount Mawson",
+    "Whistler",
+    "Aspen",
+    "Vail",
+    "Niseko",
+    "Hakuba",
+    "Coronet Peak",
+    "The Remarkables",
+    "Cardrona",
+    "Mt Hutt",
+    "Mount Hutt",
+    "Treble Cone",
+    "Chamonix",
+    "St Moritz",
+    "Zermatt",
+    "Courchevel",
+    "Val d'Isère",
+    "Verbier",
+    "Snowmass",
+    "Jackson Hole",
+    "Lake Louise"
+   ],
+   "reason": "A ski resort, not a sport. Name what you'd do there."
+  },
+  {
+   "answer": "Snow",
+   "aliases": [
+    "Going to the snow",
+    "Snow trip",
+    "Ice",
+    "Winter",
+    "Powder",
+    "Fresh powder"
+   ],
+   "reason": "The stuff, not the sport. Name what you do on it."
+  },
+  {
+   "answer": "Steven Bradbury",
+   "aliases": [
+    "Bradbury",
+    "Steve Bradbury",
+    "Doing a Bradbury",
+    "Do a Bradbury"
+   ],
+   "reason": "The Australian who won gold when everyone ahead of him fell. Name the sport, not the man."
+  },
+  {
+   "answer": "Torah Bright",
+   "aliases": [
+    "Lydia Lassila",
+    "Jakara Anthony",
+    "Scotty James",
+    "Alisa Camplin",
+    "Dale Begg-Smith",
+    "Matt Graham",
+    "Britt Cox",
+    "Laura Peel",
+    "Danielle Scott",
+    "Zali Steggall",
+    "Wayne Gretzky",
+    "Sidney Crosby",
+    "Alex Ovechkin",
+    "Shaun White",
+    "Eddie the Eagle",
+    "Eddie Edwards",
+    "Lindsey Vonn",
+    "Mikaela Shiffrin",
+    "Marcel Hirscher",
+    "Torvill and Dean",
+    "Tonya Harding",
+    "Nancy Kerrigan",
+    "Katarina Witt",
+    "Michelle Kwan",
+    "Yuzuru Hanyu"
+   ],
+   "reason": "An athlete, not a sport. Name what they did."
+  }
+ ],
+ "section": "Stats in life"
+}

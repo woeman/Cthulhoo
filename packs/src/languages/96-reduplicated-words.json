@@ -1,0 +1,681 @@
+{
+ "id": "languages-reduplicated-words",
+ "text": "Name a doubled-up word, like zigzag or helter-skelter.",
+ "category": "language",
+ "flavor": "Tick-tock goes the clock in the sunken liner. Drip-drop goes the water through the hull.",
+ "rules": "Any English word or pair made by repeating a word or sound, exactly, with a rhyme, or with a vowel change. Hyphens and spaces don't matter.",
+ "answers": [
+  {
+   "answer": "Zigzag",
+   "aliases": [
+    "Zigzagging"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Helter-skelter",
+   "tier": 1
+  },
+  {
+   "answer": "Ping-pong",
+   "tier": 1
+  },
+  {
+   "answer": "Flip-flop",
+   "aliases": [
+    "Flip-flops"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tick-tock",
+   "aliases": [
+    "Tik tok",
+    "Tic toc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hip-hop",
+   "tier": 1
+  },
+  {
+   "answer": "Hocus-pocus",
+   "tier": 1
+  },
+  {
+   "answer": "Wishy-washy",
+   "tier": 1
+  },
+  {
+   "answer": "Teeny-weeny",
+   "aliases": [
+    "Teenie-weenie",
+    "Teeny-tiny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bye-bye",
+   "aliases": [
+    "Bye-bye now"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Choo-choo",
+   "tier": 1
+  },
+  {
+   "answer": "Mishmash",
+   "tier": 2
+  },
+  {
+   "answer": "Chit-chat",
+   "tier": 2
+  },
+  {
+   "answer": "Knick-knack",
+   "aliases": [
+    "Nick-nack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Riff-raff",
+   "tier": 2
+  },
+  {
+   "answer": "See-saw",
+   "tier": 2
+  },
+  {
+   "answer": "Dilly-dally",
+   "tier": 2
+  },
+  {
+   "answer": "Shilly-shally",
+   "tier": 2
+  },
+  {
+   "answer": "Willy-nilly",
+   "tier": 2
+  },
+  {
+   "answer": "Hodgepodge",
+   "aliases": [
+    "Hotchpotch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Topsy-turvy",
+   "tier": 2
+  },
+  {
+   "answer": "Hurly-burly",
+   "tier": 2
+  },
+  {
+   "answer": "Hoity-toity",
+   "tier": 2
+  },
+  {
+   "answer": "Itsy-bitsy",
+   "aliases": [
+    "Itty-bitty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Easy-peasy",
+   "aliases": [
+    "Easy-peasy lemon squeezy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super-duper",
+   "tier": 2
+  },
+  {
+   "answer": "Okey-dokey",
+   "aliases": [
+    "Okie dokie",
+    "Okey-doke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walkie-talkie",
+   "aliases": [
+    "Walky-talky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mumbo jumbo",
+   "tier": 2
+  },
+  {
+   "answer": "Higgledy-piggledy",
+   "aliases": [
+    "Higgeldy piggeldy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Namby-pamby",
+   "tier": 2
+  },
+  {
+   "answer": "Nitty-gritty",
+   "tier": 2
+  },
+  {
+   "answer": "Razzle-dazzle",
+   "tier": 2
+  },
+  {
+   "answer": "Roly-poly",
+   "aliases": [
+    "Rolly polly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hustle and bustle",
+   "aliases": [
+    "Hustle-bustle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harum-scarum",
+   "tier": 2
+  },
+  {
+   "answer": "Hokey-pokey",
+   "aliases": [
+    "Hokey cokey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hush-hush",
+   "tier": 2
+  },
+  {
+   "answer": "Night-night",
+   "aliases": [
+    "Nighty-night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tut-tut",
+   "tier": 2
+  },
+  {
+   "answer": "Ha-ha",
+   "aliases": [
+    "Hahaha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boo-boo",
+   "tier": 2
+  },
+  {
+   "answer": "Bonbon",
+   "tier": 2
+  },
+  {
+   "answer": "Tom-tom",
+   "tier": 2
+  },
+  {
+   "answer": "Yo-yo",
+   "tier": 2
+  },
+  {
+   "answer": "Tutu",
+   "aliases": [
+    "Tutus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dum-dum",
+   "tier": 2
+  },
+  {
+   "answer": "Pom-pom",
+   "aliases": [
+    "Pompon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couscous",
+   "aliases": [
+    "Cuscus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mahi-mahi",
+   "tier": 2
+  },
+  {
+   "answer": "Wagga Wagga",
+   "aliases": [
+    "Wagga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tsetse",
+   "aliases": [
+    "Tsetse fly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chop-chop",
+   "tier": 2
+  },
+  {
+   "answer": "Pee-wee",
+   "tier": 2
+  },
+  {
+   "answer": "Bling-bling",
+   "tier": 2
+  },
+  {
+   "answer": "Dingdong",
+   "tier": 2
+  },
+  {
+   "answer": "Criss-cross",
+   "aliases": [
+    "Kris-kross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pitter-patter",
+   "tier": 2
+  },
+  {
+   "answer": "Tip-top",
+   "tier": 2
+  },
+  {
+   "answer": "Ship-shape",
+   "tier": 2
+  },
+  {
+   "answer": "Splish-splash",
+   "tier": 2
+  },
+  {
+   "answer": "Drip-drop",
+   "tier": 2
+  },
+  {
+   "answer": "Clip-clop",
+   "aliases": [
+    "Clippety-clop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jibber-jabber",
+   "aliases": [
+    "Gibber-jabber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chitter-chatter",
+   "tier": 2
+  },
+  {
+   "answer": "Tittle-tattle",
+   "tier": 2
+  },
+  {
+   "answer": "Wiggle-waggle",
+   "aliases": [
+    "Wigwag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lovey-dovey",
+   "tier": 2
+  },
+  {
+   "answer": "Fuddy-duddy",
+   "tier": 2
+  },
+  {
+   "answer": "Heebie-jeebies",
+   "aliases": [
+    "Heeby-jeebies",
+    "Heebeegeebees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boogie-woogie",
+   "tier": 2
+  },
+  {
+   "answer": "Hubble-bubble",
+   "tier": 2
+  },
+  {
+   "answer": "Hurdy-gurdy",
+   "tier": 2
+  },
+  {
+   "answer": "Ragtag",
+   "tier": 2
+  },
+  {
+   "answer": "Pell-mell",
+   "tier": 2
+  },
+  {
+   "answer": "Teeter-totter",
+   "tier": 2
+  },
+  {
+   "answer": "Tic-tac",
+   "aliases": [
+    "Tick-tack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tic-tac-toe",
+   "aliases": [
+    "Tick-tack-toe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pooh-pooh",
+   "tier": 2
+  },
+  {
+   "answer": "Murmur",
+   "aliases": [
+    "Murmurs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muumuu",
+   "aliases": [
+    "Mumu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lala",
+   "aliases": [
+    "La-la land"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "So-so",
+   "tier": 2
+  },
+  {
+   "answer": "Fifty-fifty",
+   "tier": 2
+  },
+  {
+   "answer": "Boohoo",
+   "tier": 2
+  },
+  {
+   "answer": "Yada yada",
+   "aliases": [
+    "Yadda yadda",
+    "Yada yada yada",
+    "Yadda yadda yadda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blah blah",
+   "aliases": [
+    "Blah blah blah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Same-same",
+   "tier": 2
+  },
+  {
+   "answer": "Flimflam",
+   "tier": 3
+  },
+  {
+   "answer": "Mingle-mangle",
+   "tier": 3
+  },
+  {
+   "answer": "Fiddle-faddle",
+   "tier": 3
+  },
+  {
+   "answer": "Dingle-dangle",
+   "tier": 3
+  },
+  {
+   "answer": "Pish-posh",
+   "tier": 3
+  },
+  {
+   "answer": "Argy-bargy",
+   "aliases": [
+    "Argie-bargie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La-di-da",
+   "aliases": [
+    "La-de-da",
+    "Lah-di-dah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hugger-mugger",
+   "tier": 3
+  },
+  {
+   "answer": "Hob-nob",
+   "aliases": [
+    "Hobnobbing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoo-ha",
+   "tier": 3
+  },
+  {
+   "answer": "Willy-willy",
+   "aliases": [
+    "Willy-willies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gee-gee",
+   "tier": 3
+  },
+  {
+   "answer": "Hurry-scurry",
+   "tier": 3
+  },
+  {
+   "answer": "Pitapat",
+   "aliases": [
+    "Pitter-pat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rat-a-tat",
+   "aliases": [
+    "Rat-a-tat-tat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chock-a-block",
+   "tier": 3
+  },
+  {
+   "answer": "Fol-de-rol",
+   "aliases": [
+    "Falderal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jim-jams",
+   "tier": 3
+  },
+  {
+   "answer": "Wham-bam",
+   "tier": 3
+  },
+  {
+   "answer": "Flip-flap",
+   "tier": 3
+  },
+  {
+   "answer": "Ticky-tacky",
+   "tier": 3
+  },
+  {
+   "answer": "Bric-a-brac",
+   "aliases": [
+    "Brick-a-brack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dik-dik",
+   "tier": 3
+  },
+  {
+   "answer": "Bora Bora",
+   "tier": 3
+  },
+  {
+   "answer": "Baden-Baden",
+   "tier": 3
+  },
+  {
+   "answer": "Walla Walla",
+   "tier": 3
+  },
+  {
+   "answer": "Pago Pago",
+   "tier": 3
+  },
+  {
+   "answer": "Chi-chi",
+   "tier": 3
+  },
+  {
+   "answer": "Cancan",
+   "tier": 3
+  },
+  {
+   "answer": "Mama",
+   "tier": 2,
+   "aliases": [
+    "Mamma"
+   ]
+  },
+  {
+   "answer": "Papa",
+   "tier": 2
+  },
+  {
+   "answer": "Dada",
+   "tier": 2
+  },
+  {
+   "answer": "Nana",
+   "tier": 2,
+   "aliases": [
+    "Nanna"
+   ]
+  },
+  {
+   "answer": "Gaga",
+   "tier": 2
+  },
+  {
+   "answer": "Silly billy",
+   "tier": 2
+  },
+  {
+   "answer": "Goody-goody",
+   "tier": 2
+  },
+  {
+   "answer": "King Kong",
+   "tier": 3
+  },
+  {
+   "answer": "Dribs and drabs",
+   "tier": 3
+  },
+  {
+   "answer": "Fancy-schmancy",
+   "aliases": [
+    "Fancy shmancy"
+   ],
+   "tier": 6,
+   "lore": "A case of shm-reduplication from Yiddish, where a word is repeated with shm- at the front to wave it away."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bookkeeper",
+   "aliases": [
+    "Balloon",
+    "Coffee",
+    "Committee"
+   ],
+   "reason": "Double letters are not a doubled-up word."
+  },
+  {
+   "answer": "Twins",
+   "aliases": [
+    "Pair",
+    "Double",
+    "Echo"
+   ],
+   "reason": "Doubles, but not a doubled-up word."
+  }
+ ],
+ "section": "Word play"
+}

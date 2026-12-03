@@ -1,0 +1,1321 @@
+{
+ "id": "ethics-climate-words",
+ "text": "Name a word to do with climate and climate change.",
+ "category": "science",
+ "flavor": "The sea is warming and rising, slowly. Down here we have noticed, and we are not pleased.",
+ "rules": "Any real word, gas, process, agreement or idea from climate science, climate change and efforts to slow it.",
+ "answers": [
+  {
+   "answer": "Global warming",
+   "aliases": [
+    "Globel warming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Greenhouse effect",
+   "aliases": [
+    "Greenhouse gas",
+    "Greenhouse gases",
+    "Greenhouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carbon dioxide",
+   "aliases": [
+    "CO2",
+    "Carbon",
+    "Carbon dioxyde"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Emissions",
+   "aliases": [
+    "Carbon emissions",
+    "Emission",
+    "Emmissions"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fossil fuels",
+   "aliases": [
+    "Fossil fuel",
+    "Coal",
+    "Oil",
+    "Gas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Renewable energy",
+   "aliases": [
+    "Renewables",
+    "Renewable",
+    "Renewible"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Solar power",
+   "aliases": [
+    "Solar",
+    "Solar panels",
+    "Solar energy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wind power",
+   "aliases": [
+    "Wind farm",
+    "Wind turbines",
+    "Wind energy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sea level rise",
+   "aliases": [
+    "Rising sea levels",
+    "Sea levels",
+    "Sea level"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Melting ice",
+   "aliases": [
+    "Melting glaciers",
+    "Ice caps melting",
+    "Melting ice caps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Methane",
+   "aliases": [
+    "CH4"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nitrous oxide",
+   "aliases": [
+    "N2O"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ozone",
+   "aliases": [
+    "Ozone layer",
+    "Ozone hole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CFCs",
+   "aliases": [
+    "Chlorofluorocarbons",
+    "CFC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water vapour",
+   "aliases": [
+    "Water vapor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon footprint",
+   "aliases": [
+    "Footprint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon neutral",
+   "aliases": [
+    "Net zero",
+    "Carbon neutrality"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon offset",
+   "aliases": [
+    "Offsets",
+    "Carbon credits",
+    "Carbon credit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon tax",
+   "aliases": [
+    "Carbon price",
+    "Emissions trading",
+    "Cap and trade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon capture",
+   "aliases": [
+    "Carbon capture and storage",
+    "CCS",
+    "Sequestration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon sink",
+   "aliases": [
+    "Carbon sinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deforestation",
+   "aliases": [
+    "Clearing forests",
+    "Land clearing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reforestation",
+   "aliases": [
+    "Tree planting",
+    "Afforestation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paris Agreement",
+   "aliases": [
+    "Paris Accord",
+    "Paris Climate Agreement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kyoto Protocol",
+   "aliases": [
+    "Kyoto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "COP",
+   "aliases": [
+    "COP26",
+    "COP21",
+    "COP28",
+    "Climate summit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IPCC",
+   "aliases": [
+    "Intergovernmental Panel on Climate Change"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UNFCCC",
+   "tier": 2
+  },
+  {
+   "answer": "Climate change",
+   "aliases": [
+    "Climate crisis",
+    "Climate emergency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Extreme weather",
+   "tier": 2
+  },
+  {
+   "answer": "Heatwave",
+   "aliases": [
+    "Heatwaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drought",
+   "aliases": [
+    "Droughts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bushfire",
+   "aliases": [
+    "Bushfires",
+    "Wildfire",
+    "Wildfires",
+    "Megafire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flood",
+   "aliases": [
+    "Floods",
+    "Flooding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyclone",
+   "aliases": [
+    "Cyclones",
+    "Hurricane",
+    "Hurricanes",
+    "Typhoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coral bleaching",
+   "aliases": [
+    "Bleaching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocean acidification",
+   "aliases": [
+    "Acidification"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glacier retreat",
+   "aliases": [
+    "Glaciers",
+    "Glacier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice sheet",
+   "aliases": [
+    "Ice sheets",
+    "Greenland ice sheet",
+    "Antarctic ice sheet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea ice",
+   "aliases": [
+    "Arctic sea ice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Permafrost",
+   "tier": 2
+  },
+  {
+   "answer": "Polar bears",
+   "aliases": [
+    "Polar bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Temperature rise",
+   "aliases": [
+    "Warming",
+    "1.5 degrees",
+    "Two degrees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climate model",
+   "aliases": [
+    "Climate models"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weather",
+   "aliases": [
+    "Climate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atmosphere",
+   "tier": 2
+  },
+  {
+   "answer": "Fossil fuel subsidies",
+   "tier": 2
+  },
+  {
+   "answer": "Electric cars",
+   "aliases": [
+    "Electric vehicles",
+    "EV",
+    "EVs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Public transport",
+   "aliases": [
+    "Cycling",
+    "Walking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recycling",
+   "aliases": [
+    "Recycle",
+    "Reduce reuse recycle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sustainability",
+   "aliases": [
+    "Sustainable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Energy efficiency",
+   "aliases": [
+    "Energy saving"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insulation",
+   "tier": 2
+  },
+  {
+   "answer": "Hydroelectric",
+   "aliases": [
+    "Hydro",
+    "Hydropower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geothermal",
+   "aliases": [
+    "Geothermal energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tidal power",
+   "aliases": [
+    "Wave power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuclear power",
+   "aliases": [
+    "Nuclear energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biofuel",
+   "aliases": [
+    "Biofuels",
+    "Ethanol",
+    "Biodiesel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydrogen",
+   "aliases": [
+    "Green hydrogen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battery storage",
+   "aliases": [
+    "Big battery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heat pump",
+   "aliases": [
+    "Heat pumps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greta Thunberg",
+   "aliases": [
+    "Greta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climate strike",
+   "aliases": [
+    "School Strike for Climate",
+    "Fridays for Future"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climate activist",
+   "aliases": [
+    "Activism",
+    "Protest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Extinction Rebellion",
+   "aliases": [
+    "XR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climate refugees",
+   "tier": 2
+  },
+  {
+   "answer": "Adaptation",
+   "aliases": [
+    "Mitigation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tipping point",
+   "aliases": [
+    "Tipping points"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feedback loop",
+   "aliases": [
+    "Feedback",
+    "Positive feedback"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albedo",
+   "tier": 2
+  },
+  {
+   "answer": "Ice core",
+   "aliases": [
+    "Ice cores"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keeling Curve",
+   "aliases": [
+    "Mauna Loa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parts per million",
+   "aliases": [
+    "ppm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Industrial Revolution",
+   "aliases": [
+    "Pre-industrial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice age",
+   "aliases": [
+    "Ice ages",
+    "Interglacial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Niño",
+   "aliases": [
+    "La Niña"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desertification",
+   "tier": 2
+  },
+  {
+   "answer": "Biodiversity loss",
+   "aliases": [
+    "Extinction",
+    "Mass extinction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Habitat loss",
+   "tier": 2
+  },
+  {
+   "answer": "Great Barrier Reef",
+   "tier": 2
+  },
+  {
+   "answer": "Tuvalu",
+   "aliases": [
+    "Kiribati",
+    "Pacific islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climate denial",
+   "aliases": [
+    "Climate sceptic",
+    "Denier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenwashing",
+   "tier": 2
+  },
+  {
+   "answer": "Clean energy",
+   "aliases": [
+    "Green energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coal-fired power station",
+   "aliases": [
+    "Coal power",
+    "Coal mine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gas-fired power",
+   "aliases": [
+    "Natural gas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Diesel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cows",
+   "aliases": [
+    "Cattle",
+    "Livestock",
+    "Burping cows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainforest",
+   "aliases": [
+    "Amazon rainforest",
+    "Forests"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trees",
+   "tier": 2
+  },
+  {
+   "answer": "Meat",
+   "aliases": [
+    "Plant-based",
+    "Vegetarian",
+    "Vegan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food miles",
+   "tier": 2
+  },
+  {
+   "answer": "Flight shame",
+   "aliases": [
+    "Flying",
+    "Aviation emissions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radiative forcing",
+   "tier": 3
+  },
+  {
+   "answer": "Climate sensitivity",
+   "tier": 3
+  },
+  {
+   "answer": "Global warming potential",
+   "aliases": [
+    "GWP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CO2 equivalent",
+   "aliases": [
+    "CO2e",
+    "Carbon dioxide equivalent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scope 1",
+   "aliases": [
+    "Scope 2",
+    "Scope 3"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carbon budget",
+   "tier": 3
+  },
+  {
+   "answer": "Nationally Determined Contribution",
+   "aliases": [
+    "NDC",
+    "NDCs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loss and damage",
+   "tier": 3
+  },
+  {
+   "answer": "Green Climate Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Montreal Protocol",
+   "tier": 3
+  },
+  {
+   "answer": "Kigali Amendment",
+   "tier": 3
+  },
+  {
+   "answer": "HFCs",
+   "aliases": [
+    "Hydrofluorocarbons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sulfur hexafluoride",
+   "aliases": [
+    "SF6"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black carbon",
+   "aliases": [
+    "Soot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aerosols",
+   "aliases": [
+    "Aerosol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Global dimming",
+   "tier": 3
+  },
+  {
+   "answer": "Geoengineering",
+   "tier": 3
+  },
+  {
+   "answer": "Solar radiation management",
+   "aliases": [
+    "Stratospheric aerosol injection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Direct air capture",
+   "aliases": [
+    "DAC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocean fertilisation",
+   "aliases": [
+    "Iron fertilisation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue carbon",
+   "aliases": [
+    "Seagrass",
+    "Mangroves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soil carbon",
+   "tier": 3
+  },
+  {
+   "answer": "Peatland",
+   "aliases": [
+    "Peat bogs",
+    "Peat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Methane hydrates",
+   "aliases": [
+    "Clathrates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thermal expansion",
+   "tier": 3
+  },
+  {
+   "answer": "Ice shelf collapse",
+   "aliases": [
+    "Ice shelf",
+    "Larsen B"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thwaites Glacier",
+   "aliases": [
+    "Doomsday Glacier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "West Antarctic Ice Sheet",
+   "aliases": [
+    "WAIS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AMOC",
+   "aliases": [
+    "Atlantic Meridional Overturning Circulation",
+    "Gulf Stream slowdown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jet stream",
+   "aliases": [
+    "Polar vortex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urban heat island",
+   "aliases": [
+    "Heat island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wet-bulb temperature",
+   "aliases": [
+    "Wet bulb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Attribution science",
+   "aliases": [
+    "Event attribution"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hockey stick graph",
+   "aliases": [
+    "Hockey stick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proxy data",
+   "aliases": [
+    "Tree rings",
+    "Coral cores",
+    "Sediment cores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milankovitch cycles",
+   "aliases": [
+    "Milankovitch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holocene",
+   "tier": 3
+  },
+  {
+   "answer": "Anthropocene",
+   "tier": 3
+  },
+  {
+   "answer": "Little Ice Age",
+   "tier": 3
+  },
+  {
+   "answer": "Medieval Warm Period",
+   "tier": 3
+  },
+  {
+   "answer": "Paleoclimate",
+   "aliases": [
+    "Palaeoclimate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowball Earth",
+   "tier": 3
+  },
+  {
+   "answer": "Svante Arrhenius",
+   "aliases": [
+    "Arrhenius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Keeling",
+   "aliases": [
+    "Keeling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Fourier",
+   "aliases": [
+    "Fourier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Tyndall",
+   "aliases": [
+    "Tyndall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eunice Foote",
+   "aliases": [
+    "Foote"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Hansen",
+   "aliases": [
+    "Hansen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Mann",
+   "tier": 3
+  },
+  {
+   "answer": "Al Gore",
+   "aliases": [
+    "An Inconvenient Truth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Attenborough",
+   "aliases": [
+    "Attenborough"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tim Flannery",
+   "aliases": [
+    "Flannery",
+    "The Weather Makers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climate Council",
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Meteorology",
+   "aliases": [
+    "BOM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CSIRO",
+   "tier": 3
+  },
+  {
+   "answer": "NASA",
+   "aliases": [
+    "NOAA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Met Office",
+   "tier": 3
+  },
+  {
+   "answer": "Copernicus",
+   "tier": 3
+  },
+  {
+   "answer": "Rewilding",
+   "tier": 3
+  },
+  {
+   "answer": "Circular economy",
+   "tier": 3
+  },
+  {
+   "answer": "Just transition",
+   "tier": 3
+  },
+  {
+   "answer": "Stranded assets",
+   "tier": 3
+  },
+  {
+   "answer": "Divestment",
+   "aliases": [
+    "Divest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ESG",
+   "tier": 3
+  },
+  {
+   "answer": "Green bonds",
+   "tier": 3
+  },
+  {
+   "answer": "Emissions Reduction Fund",
+   "aliases": [
+    "Safeguard Mechanism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climate finance",
+   "tier": 3
+  },
+  {
+   "answer": "Energy transition",
+   "tier": 3
+  },
+  {
+   "answer": "Grid-scale storage",
+   "aliases": [
+    "Pumped hydro",
+    "Snowy 2.0"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smart grid",
+   "tier": 3
+  },
+  {
+   "answer": "Rooftop solar",
+   "tier": 3
+  },
+  {
+   "answer": "Offshore wind",
+   "tier": 3
+  },
+  {
+   "answer": "Concentrated solar",
+   "aliases": [
+    "Solar thermal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrolyser",
+   "aliases": [
+    "Electrolysis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ammonia fuel",
+   "tier": 3
+  },
+  {
+   "answer": "Sustainable aviation fuel",
+   "aliases": [
+    "SAF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carbon labelling",
+   "aliases": [
+    "Carbon label"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Life-cycle assessment",
+   "aliases": [
+    "Lifecycle analysis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Embodied carbon",
+   "tier": 3
+  },
+  {
+   "answer": "Passive house",
+   "aliases": [
+    "Passivhaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climate anxiety",
+   "aliases": [
+    "Eco-anxiety"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climate justice",
+   "tier": 3
+  },
+  {
+   "answer": "Managed retreat",
+   "tier": 3
+  },
+  {
+   "answer": "Seawall",
+   "aliases": [
+    "Sea walls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King tide",
+   "aliases": [
+    "King tides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saltwater intrusion",
+   "tier": 3
+  },
+  {
+   "answer": "Climate migration",
+   "tier": 3
+  },
+  {
+   "answer": "Phenology",
+   "tier": 3
+  },
+  {
+   "answer": "Range shift",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean heatwave",
+   "aliases": [
+    "Marine heatwave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bleaching event",
+   "aliases": [
+    "Mass bleaching"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kelp loss",
+   "tier": 3
+  },
+  {
+   "answer": "Equilibrium climate sensitivity",
+   "aliases": [
+    "ECS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Transient climate response",
+   "aliases": [
+    "TCR"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Representative Concentration Pathway",
+   "aliases": [
+    "RCP"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shared Socioeconomic Pathway",
+   "aliases": [
+    "SSP"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Radiative equilibrium",
+   "tier": 4
+  },
+  {
+   "answer": "Outgoing longwave radiation",
+   "aliases": [
+    "Longwave radiation"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lapse rate",
+   "tier": 4
+  },
+  {
+   "answer": "Clausius-Clapeyron",
+   "tier": 4
+  },
+  {
+   "answer": "Cloud feedback",
+   "tier": 4
+  },
+  {
+   "answer": "Water vapour feedback",
+   "tier": 4
+  },
+  {
+   "answer": "Ice-albedo feedback",
+   "tier": 4
+  },
+  {
+   "answer": "Carbon cycle feedback",
+   "tier": 4
+  },
+  {
+   "answer": "Polar amplification",
+   "aliases": [
+    "Arctic amplification"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hadley cell",
+   "tier": 4
+  },
+  {
+   "answer": "Dansgaard-Oeschger events",
+   "tier": 4
+  },
+  {
+   "answer": "Heinrich events",
+   "tier": 4
+  },
+  {
+   "answer": "Younger Dryas",
+   "tier": 5
+  },
+  {
+   "answer": "Paleocene-Eocene Thermal Maximum",
+   "aliases": [
+    "PETM"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Callendar effect",
+   "aliases": [
+    "Guy Callendar",
+    "Callendar"
+   ],
+   "tier": 6,
+   "lore": "In 1938 Guy Callendar, a British steam engineer, was the first to link measured warming to carbon dioxide from burning fuel."
+  }
+ ],
+ "section": "Society"
+}

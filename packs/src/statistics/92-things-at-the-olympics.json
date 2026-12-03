@@ -1,0 +1,850 @@
+{
+ "id": "statistics-things-at-the-olympics",
+ "text": "Name something you see at the Olympic Games.",
+ "category": "sport",
+ "flavor": "Five rings sink slowly through the water, still linked. The flame burns on, somehow, far below.",
+ "rules": "Anything you would see or find at an Olympics: sports, people, medals, ceremonies, places or traditions.",
+ "answers": [
+  {
+   "answer": "Gold medal",
+   "aliases": [
+    "Gold",
+    "Gold medals",
+    "Medal",
+    "Medals",
+    "Goald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silver medal",
+   "aliases": [
+    "Silver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bronze medal",
+   "aliases": [
+    "Bronze",
+    "Bronz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Olympic rings",
+   "aliases": [
+    "Rings",
+    "Five rings",
+    "Olympic symbol"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Olympic flame",
+   "aliases": [
+    "Flame",
+    "Torch",
+    "Olympic torch",
+    "Torch relay",
+    "Cauldron",
+    "Olympic cauldron",
+    "Fire"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Athletes",
+   "aliases": [
+    "Athlete",
+    "Olympians",
+    "Olympian",
+    "Sportspeople",
+    "Competitors",
+    "Atheletes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Podium",
+   "aliases": [
+    "Medal podium",
+    "Medal ceremony",
+    "Dais",
+    "Medal stand"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Running",
+   "aliases": [
+    "Sprint",
+    "Sprinting",
+    "100 metres",
+    "100m",
+    "Race",
+    "Races",
+    "Running race",
+    "Marathon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swimming",
+   "aliases": [
+    "Swimmers",
+    "Swim",
+    "Swimming pool",
+    "Pool",
+    "Aquatic centre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flags",
+   "aliases": [
+    "Flag",
+    "National flags",
+    "Flag bearer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Opening ceremony",
+   "aliases": [
+    "Opening ceremonies",
+    "Closing ceremony",
+    "Parade of nations",
+    "Ceremony"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stadium",
+   "aliases": [
+    "Olympic stadium",
+    "Arena",
+    "Venue",
+    "Venues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olympic Village",
+   "aliases": [
+    "Athletes' village",
+    "Village"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crowd",
+   "aliases": [
+    "Fans",
+    "Spectators",
+    "Audience",
+    "Supporters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mascot",
+   "aliases": [
+    "Mascots",
+    "Olympic mascot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "National anthem",
+   "aliases": [
+    "Anthem",
+    "Anthems"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fireworks",
+   "tier": 2
+  },
+  {
+   "answer": "Medal table",
+   "aliases": [
+    "Medal tally",
+    "Medal count",
+    "Tally"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "World record",
+   "aliases": [
+    "World records",
+    "Olympic record",
+    "Record",
+    "Records",
+    "WR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gymnastics",
+   "aliases": [
+    "Gymnast",
+    "Gymnasts",
+    "Balance beam",
+    "Vault",
+    "Uneven bars",
+    "Pommel horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diving",
+   "aliases": [
+    "Diver",
+    "Divers",
+    "Diving board",
+    "Platform diving",
+    "Springboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athletics",
+   "aliases": [
+    "Track and field",
+    "Track",
+    "Field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long jump",
+   "aliases": [
+    "High jump",
+    "Triple jump",
+    "Pole vault",
+    "Hurdles",
+    "Relay",
+    "Baton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Javelin",
+   "aliases": [
+    "Discus",
+    "Shot put",
+    "Hammer throw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cycling",
+   "aliases": [
+    "Cyclists",
+    "Velodrome",
+    "BMX",
+    "Mountain bike",
+    "Bike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rowing",
+   "aliases": [
+    "Rowers",
+    "Canoe",
+    "Kayak",
+    "Canoeing",
+    "Kayaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sailing",
+   "aliases": [
+    "Yacht",
+    "Windsurfing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surfing",
+   "aliases": [
+    "Surfers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skateboarding",
+   "aliases": [
+    "Skateboard",
+    "Skaters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sport climbing",
+   "aliases": [
+    "Climbing",
+    "Climbing wall",
+    "Rock climbing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breakdancing",
+   "aliases": [
+    "Breaking",
+    "B-boys",
+    "B-girls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Table tennis",
+    "Ping pong",
+    "Badminton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basketball",
+   "aliases": [
+    "Volleyball",
+    "Beach volleyball",
+    "Handball",
+    "Water polo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soccer",
+   "aliases": [
+    "Football",
+    "Hockey",
+    "Field hockey",
+    "Rugby sevens",
+    "Rugby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing",
+   "aliases": [
+    "Wrestling",
+    "Judo",
+    "Taekwondo",
+    "Karate",
+    "Fencing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archery",
+   "aliases": [
+    "Shooting",
+    "Target",
+    "Bow and arrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weightlifting",
+   "aliases": [
+    "Weightlifter",
+    "Weights",
+    "Barbell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Equestrian",
+   "aliases": [
+    "Horse riding",
+    "Show jumping",
+    "Dressage",
+    "Horses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triathlon",
+   "aliases": [
+    "Modern pentathlon",
+    "Pentathlon",
+    "Decathlon",
+    "Heptathlon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golf",
+   "aliases": [
+    "Golfers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Synchronised swimming",
+   "aliases": [
+    "Artistic swimming",
+    "Synchronized swimming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trampoline",
+   "aliases": [
+    "Trampolining"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winter Olympics",
+   "aliases": [
+    "Skiing",
+    "Snowboarding",
+    "Ice skating",
+    "Figure skating",
+    "Ice hockey",
+    "Bobsleigh",
+    "Curling",
+    "Luge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paralympics",
+   "aliases": [
+    "Paralympic Games",
+    "Paralympians",
+    "Wheelchair racing",
+    "Wheelchair basketball",
+    "Wheelchair rugby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Referee",
+   "aliases": [
+    "Referees",
+    "Umpire",
+    "Judges",
+    "Judge",
+    "Officials"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scoreboard",
+   "aliases": [
+    "Scores",
+    "Score",
+    "Stopwatch",
+    "Timer",
+    "Clock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starting blocks",
+   "aliases": [
+    "Starting gun",
+    "Starter's gun",
+    "Starting pistol",
+    "Blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Finish line",
+   "aliases": [
+    "Photo finish",
+    "Finish tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lanes",
+   "aliases": [
+    "Lane",
+    "Running track",
+    "Track lanes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heats",
+   "aliases": [
+    "Heat",
+    "Semi-final",
+    "Final",
+    "Finals",
+    "Qualifying"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniforms",
+   "aliases": [
+    "Uniform",
+    "Team uniform",
+    "Kit",
+    "Green and gold",
+    "Tracksuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coach",
+   "aliases": [
+    "Coaches",
+    "Trainer",
+    "Team manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volunteers",
+   "aliases": [
+    "Volunteer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Commentators",
+   "aliases": [
+    "Commentator",
+    "TV cameras",
+    "Cameras",
+    "Broadcast",
+    "Television",
+    "TV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Journalists",
+   "aliases": [
+    "Media",
+    "Press",
+    "Photographers",
+    "Reporters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Security",
+   "aliases": [
+    "Police",
+    "Guards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tickets",
+   "aliases": [
+    "Ticket",
+    "Queue",
+    "Queues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merchandise",
+   "aliases": [
+    "Souvenirs",
+    "Pins",
+    "Olympic pins",
+    "Pin trading"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food",
+   "aliases": [
+    "Hot dogs",
+    "Chips",
+    "Food stalls",
+    "Drinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Countries",
+   "aliases": [
+    "Nations",
+    "Teams",
+    "Team"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Team Australia",
+    "Aussie team",
+    "Aussies",
+    "Australian team"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing kangaroo",
+   "aliases": [
+    "Kangaroo flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Host city",
+   "aliases": [
+    "Host country",
+    "Host"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olympic oath",
+   "aliases": [
+    "Oath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doves",
+   "aliases": [
+    "Peace doves",
+    "Peace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laurel wreath",
+   "aliases": [
+    "Olive wreath",
+    "Olive branch",
+    "Wreath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olympic motto",
+   "aliases": [
+    "Faster, Higher, Stronger",
+    "Citius, Altius, Fortius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand shake",
+   "aliases": [
+    "Hugs",
+    "Tears",
+    "Celebrations",
+    "Celebration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Champion",
+   "aliases": [
+    "Champions",
+    "Winner",
+    "Winners",
+    "Gold medallist",
+    "Medallist",
+    "Medalists"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drug testing",
+   "aliases": [
+    "Drug test",
+    "Doping test",
+    "Anti-doping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IOC",
+   "aliases": [
+    "International Olympic Committee",
+    "Olympic committee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Buses",
+    "Trains",
+    "Shuttle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Big screens",
+   "aliases": [
+    "Big screen",
+    "Live sites",
+    "Fan zone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olympic hymn",
+   "tier": 3
+  },
+  {
+   "answer": "Ancient Olympia",
+   "aliases": [
+    "Olympia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pictograms",
+   "aliases": [
+    "Sport icons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rest day",
+   "tier": 3
+  },
+  {
+   "answer": "Repechage",
+   "tier": 3
+  },
+  {
+   "answer": "Personal best",
+   "aliases": [
+    "PB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Did not finish",
+   "aliases": [
+    "DNF",
+    "Disqualified",
+    "DQ",
+    "False start"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawk-Eye",
+   "aliases": [
+    "Video replay",
+    "Instant replay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wind gauge",
+   "aliases": [
+    "Tailwind"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lap counter",
+   "aliases": [
+    "Bell lap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victory lap",
+   "aliases": [
+    "Lap of honour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiss and cry",
+   "aliases": [
+    "Kiss and cry area"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chalk",
+   "aliases": [
+    "Magnesium chalk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swimming caps",
+   "aliases": [
+    "Goggles",
+    "Swim cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fencing mask",
+   "aliases": [
+    "Épée",
+    "Foil",
+    "Sabre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oar",
+   "aliases": [
+    "Oars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cox",
+   "tier": 3
+  },
+  {
+   "answer": "Shuttlecock",
+   "tier": 3
+  },
+  {
+   "answer": "Puck",
+   "tier": 3
+  },
+  {
+   "answer": "Curling stone",
+   "aliases": [
+    "Broom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olympic Truce",
+   "aliases": [
+    "Ekecheiria"
+   ],
+   "tier": 6,
+   "lore": "An ancient Greek tradition revived by the UN in 1993, asking that wars pause for the Games so athletes and fans can travel safely."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Super Bowl",
+   "aliases": [
+    "World Cup",
+    "Grand Final"
+   ],
+   "reason": "A big event, but not the Olympics."
+  }
+ ],
+ "section": "Stats in life"
+}

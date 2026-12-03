@@ -1,0 +1,1105 @@
+{
+ "id": "law-government-buildings",
+ "text": "Name a famous building where a government, parliament or leader sits.",
+ "category": "geography",
+ "flavor": "Marble halls, long corridors and doors that never quite close. Some chambers lie deeper than others.",
+ "rules": "Any real parliament house, presidential palace, official residence or seat of government, past or present.",
+ "answers": [
+  {
+   "answer": "White House",
+   "aliases": [
+    "Executive Mansion",
+    "Whitehose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parliament House",
+   "aliases": [
+    "Parliament House Canberra",
+    "Australian Parliament House",
+    "Parliment House",
+    "Parlament House"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buckingham Palace",
+   "aliases": [
+    "Buckingham",
+    "Buck House",
+    "Buckingam Palace",
+    "Buckingham Pallace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "10 Downing Street",
+   "aliases": [
+    "Downing Street",
+    "Number 10",
+    "No. 10",
+    "Ten Downing Street",
+    "Number Ten",
+    "Downing St"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kremlin",
+   "aliases": [
+    "Moscow Kremlin",
+    "Kremlen",
+    "Kremlim"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Capitol",
+   "aliases": [
+    "US Capitol",
+    "Capitol Building",
+    "United States Capitol",
+    "Capital Building",
+    "Capitol Hill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Houses of Parliament",
+   "aliases": [
+    "Palace of Westminster",
+    "Westminster",
+    "Westminster Palace",
+    "Big Ben"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Lodge",
+   "aliases": [
+    "PM's Lodge",
+    "Prime Minister's Lodge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Old Parliament House",
+   "aliases": [
+    "Museum of Australian Democracy",
+    "Provisional Parliament House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Government House",
+   "aliases": [
+    "Government House Canberra",
+    "Yarralumla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kirribilli House",
+   "aliases": [
+    "Kirribilli",
+    "Admiralty House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pentagon",
+   "tier": 2
+  },
+  {
+   "answer": "Reichstag",
+   "aliases": [
+    "Reichstag Building",
+    "Bundestag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Élysée Palace",
+   "aliases": [
+    "Élysée",
+    "Palais de l'Élysée"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palais Bourbon",
+   "aliases": [
+    "National Assembly",
+    "Assemblée nationale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hôtel Matignon",
+   "aliases": [
+    "Matignon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beehive",
+   "aliases": [
+    "Executive Wing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Wellington",
+   "aliases": [
+    "NZ Parliament Buildings",
+    "Parliament Buildings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhongnanhai",
+   "tier": 3
+  },
+  {
+   "answer": "Great Hall of the People",
+   "tier": 2
+  },
+  {
+   "answer": "Forbidden City",
+   "aliases": [
+    "Palace Museum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rashtrapati Bhavan",
+   "aliases": [
+    "Viceroy's House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sansad Bhavan",
+   "aliases": [
+    "Parliament House of India",
+    "Sansad",
+    "New Parliament House New Delhi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue House",
+   "aliases": [
+    "Cheong Wa Dae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yongsan Presidential Office",
+   "tier": 3
+  },
+  {
+   "answer": "National Diet Building",
+   "aliases": [
+    "Diet Building",
+    "Kokkai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kantei",
+   "aliases": [
+    "Prime Minister's Official Residence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imperial Palace",
+   "aliases": [
+    "Tokyo Imperial Palace",
+    "Kōkyo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament Hill",
+   "aliases": [
+    "Centre Block",
+    "Canadian Parliament"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rideau Hall",
+   "tier": 3
+  },
+  {
+   "answer": "24 Sussex Drive",
+   "aliases": [
+    "24 Sussex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palacio de la Moneda",
+   "aliases": [
+    "La Moneda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Casa Rosada",
+   "aliases": [
+    "Pink House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palácio do Planalto",
+   "aliases": [
+    "Planalto Palace",
+    "Planalto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Congress of Brazil",
+   "aliases": [
+    "Congresso Nacional"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palácio da Alvorada",
+   "aliases": [
+    "Alvorada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Los Pinos",
+   "tier": 3
+  },
+  {
+   "answer": "National Palace",
+   "aliases": [
+    "Palacio Nacional"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hungarian Parliament Building",
+   "aliases": [
+    "Országház",
+    "Budapest Parliament"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palace of the Parliament",
+   "aliases": [
+    "People's House",
+    "Casa Poporului"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vatican",
+   "aliases": [
+    "Apostolic Palace",
+    "Vatican City",
+    "St Peter's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quirinal Palace",
+   "aliases": [
+    "Quirinale",
+    "Palazzo del Quirinale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Chigi",
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Montecitorio",
+   "aliases": [
+    "Montecitorio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Madama",
+   "tier": 3
+  },
+  {
+   "answer": "Binnenhof",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Amsterdam",
+   "aliases": [
+    "Paleis op de Dam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christiansborg Palace",
+   "aliases": [
+    "Christiansborg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riksdag Building",
+   "aliases": [
+    "Riksdagshuset",
+    "Riksdag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Storting",
+   "aliases": [
+    "Stortinget",
+    "Storting building"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eduskunta",
+   "aliases": [
+    "Parliament House Helsinki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Althing",
+   "aliases": [
+    "Alþingishúsið"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Palace",
+   "aliases": [
+    "Bundeshaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leinster House",
+   "tier": 3
+  },
+  {
+   "answer": "Áras an Uachtaráin",
+   "tier": 3
+  },
+  {
+   "answer": "Stormont",
+   "aliases": [
+    "Parliament Buildings Stormont"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holyrood",
+   "aliases": [
+    "Scottish Parliament Building",
+    "Scottish Parliament"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Senedd",
+   "aliases": [
+    "Senedd building",
+    "Welsh Parliament"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bute House",
+   "tier": 3
+  },
+  {
+   "answer": "Chequers",
+   "tier": 2
+  },
+  {
+   "answer": "Windsor Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Holyroodhouse",
+   "aliases": [
+    "Palace of Holyroodhouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hofburg",
+   "aliases": [
+    "Hofburg Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Austrian Parliament Building",
+   "aliases": [
+    "Parlament Wien"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellevue Palace",
+   "aliases": [
+    "Schloss Bellevue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chancellery",
+   "aliases": [
+    "Federal Chancellery",
+    "Bundeskanzleramt",
+    "Kanzleramt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Madrid",
+   "aliases": [
+    "Palacio Real",
+    "Palacio Real de Madrid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moncloa Palace",
+   "aliases": [
+    "La Moncloa",
+    "Palacio de la Moncloa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palacio de las Cortes",
+   "aliases": [
+    "Congress of Deputies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "São Bento Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Belém Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Maximos Mansion",
+   "aliases": [
+    "Maximos Mansion Athens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hellenic Parliament",
+   "aliases": [
+    "Old Royal Palace Athens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Presidential Palace Warsaw",
+   "aliases": [
+    "Warsaw Presidential Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sejm",
+   "aliases": [
+    "Sejm building"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prague Castle",
+   "aliases": [
+    "Hrad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Brussels",
+   "tier": 3
+  },
+  {
+   "answer": "Palace of the Nation",
+   "aliases": [
+    "Palais de la Nation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knesset",
+   "tier": 2
+  },
+  {
+   "answer": "Beit Aghion",
+   "tier": 3
+  },
+  {
+   "answer": "Dolmabahçe Palace",
+   "aliases": [
+    "Dolmabahçe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Topkapı Palace",
+   "aliases": [
+    "Topkapi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beştepe",
+   "aliases": [
+    "Presidential Complex",
+    "Ak Saray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand National Assembly of Turkey",
+   "aliases": [
+    "TBMM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Majlis",
+   "aliases": [
+    "Islamic Consultative Assembly building"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abdeen Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Al-Ittihadiya Palace",
+   "aliases": [
+    "Ittihadiya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Union Buildings",
+   "tier": 2
+  },
+  {
+   "answer": "Parliament of South Africa",
+   "aliases": [
+    "Houses of Parliament Cape Town"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "State House",
+   "aliases": [
+    "State House Nairobi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aso Rock",
+   "aliases": [
+    "Aso Villa",
+    "Aso Rock Presidential Villa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flagstaff House",
+   "aliases": [
+    "Jubilee House",
+    "Golden Jubilee House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Istana",
+   "aliases": [
+    "Istana Negara",
+    "Istana Singapore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parliament House Singapore",
+   "tier": 3
+  },
+  {
+   "answer": "Seri Perdana",
+   "tier": 3
+  },
+  {
+   "answer": "Perdana Putra",
+   "tier": 3
+  },
+  {
+   "answer": "Malacañang Palace",
+   "aliases": [
+    "Malacanang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merdeka Palace",
+   "aliases": [
+    "Istana Merdeka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Government House Bangkok",
+   "aliases": [
+    "Thai Khu Fah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Palace",
+   "aliases": [
+    "Grand Palace Bangkok"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Presidential Palace Hanoi",
+   "aliases": [
+    "Ba Đình Hall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Independence Palace",
+   "aliases": [
+    "Reunification Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potala Palace",
+   "tier": 2
+  },
+  {
+   "answer": "Ak Orda",
+   "tier": 3
+  },
+  {
+   "answer": "Government House Sydney",
+   "tier": 3
+  },
+  {
+   "answer": "Government House Melbourne",
+   "tier": 3
+  },
+  {
+   "answer": "NSW Parliament House",
+   "aliases": [
+    "Parliament House Sydney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Melbourne",
+   "aliases": [
+    "Victorian Parliament"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Brisbane",
+   "aliases": [
+    "Queensland Parliament House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Adelaide",
+   "aliases": [
+    "SA Parliament House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Perth",
+   "aliases": [
+    "WA Parliament House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Hobart",
+   "aliases": [
+    "Tasmanian Parliament House"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliament House Darwin",
+   "aliases": [
+    "NT Parliament House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ACT Legislative Assembly",
+   "tier": 3
+  },
+  {
+   "answer": "Old Treasury Building",
+   "aliases": [
+    "Old Treasury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Town Hall",
+   "tier": 2
+  },
+  {
+   "answer": "Melbourne Town Hall",
+   "tier": 2
+  },
+  {
+   "answer": "Old Government House Parramatta",
+   "aliases": [
+    "Old Government House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camp David",
+   "tier": 2
+  },
+  {
+   "answer": "Blair House",
+   "tier": 3
+  },
+  {
+   "answer": "Number One Observatory Circle",
+   "aliases": [
+    "Naval Observatory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Supreme Court",
+   "tier": 3,
+   "aliases": [
+    "Supreme Court Building"
+   ]
+  },
+  {
+   "answer": "High Court of Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Eisenhower Executive Office Building",
+   "aliases": [
+    "Old Executive Office Building"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oval Office",
+   "tier": 3
+  },
+  {
+   "answer": "Texas State Capitol",
+   "tier": 3
+  },
+  {
+   "answer": "California State Capitol",
+   "tier": 3
+  },
+  {
+   "answer": "New York State Capitol",
+   "tier": 3
+  },
+  {
+   "answer": "Independence Hall",
+   "tier": 2
+  },
+  {
+   "answer": "Federal Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Palace of Versailles",
+   "aliases": [
+    "Versailles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louvre Palace",
+   "aliases": [
+    "Louvre",
+    "Palais du Louvre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuileries Palace",
+   "aliases": [
+    "Tuileries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luxembourg Palace",
+   "aliases": [
+    "Palais du Luxembourg",
+    "French Senate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schönbrunn Palace",
+   "aliases": [
+    "Schonbrunn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winter Palace",
+   "aliases": [
+    "Hermitage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peterhof",
+   "tier": 3
+  },
+  {
+   "answer": "White House (Moscow)",
+   "aliases": [
+    "Russian White House",
+    "House of the Government"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mariinsky Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Tauride Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Smolny",
+   "aliases": [
+    "Smolny Institute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hampton Court",
+   "aliases": [
+    "Hampton Court Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tower of London",
+   "tier": 2
+  },
+  {
+   "answer": "St James's Palace",
+   "aliases": [
+    "St James Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kensington Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Whitehall",
+   "aliases": [
+    "Palace of Whitehall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mansion House",
+   "tier": 3
+  },
+  {
+   "answer": "Guildhall",
+   "tier": 3
+  },
+  {
+   "answer": "Doge's Palace",
+   "aliases": [
+    "Palazzo Ducale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palazzo Vecchio",
+   "tier": 3
+  },
+  {
+   "answer": "Palazzo Pubblico",
+   "tier": 3
+  },
+  {
+   "answer": "Alhambra",
+   "tier": 3
+  },
+  {
+   "answer": "Escorial",
+   "aliases": [
+    "El Escorial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red Fort",
+   "aliases": [
+    "Lal Qila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agra Fort",
+   "tier": 3
+  },
+  {
+   "answer": "Mysore Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Gyeongbokgung",
+   "aliases": [
+    "Gyeongbok Palace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Changdeokgung",
+   "tier": 3
+  },
+  {
+   "answer": "Shuri Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Edo Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Iolani Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Palace of Tonga",
+   "tier": 3
+  },
+  {
+   "answer": "Persepolis",
+   "tier": 3
+  },
+  {
+   "answer": "Palace of Knossos",
+   "aliases": [
+    "Knossos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roman Senate House",
+   "aliases": [
+    "Curia",
+    "Curia Julia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palatine Hill",
+   "aliases": [
+    "Palace of Domitian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pnyx",
+   "tier": 3
+  },
+  {
+   "answer": "Bouleuterion",
+   "tier": 3
+  },
+  {
+   "answer": "UN Headquarters",
+   "aliases": [
+    "United Nations Headquarters",
+    "UN Building"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The UN is not a government, but plenty of governing goes on there. We'll allow it."
+    }
+   ]
+  },
+  {
+   "answer": "Thingvellir",
+   "tier": 4
+  },
+  {
+   "answer": "Tynwald Hill",
+   "aliases": [
+    "Tynwald"
+   ],
+   "tier": 6,
+   "lore": "The Isle of Man's Tynwald claims to be the oldest continuous parliament in the world, and each July laws are still read out in the open air at Tynwald Hill."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Eiffel Tower",
+   "aliases": [
+    "Sydney Opera House",
+    "Statue of Liberty"
+   ],
+   "reason": "famous buildings, but no government sits there"
+  },
+  {
+   "answer": "Parliament",
+   "aliases": [
+    "Congress",
+    "Senate"
+   ],
+   "reason": "name the building, not the group that meets in it"
+  }
+ ],
+ "section": "Government"
+}

@@ -1,0 +1,852 @@
+{
+ "id": "accounting-work-tools",
+ "text": "Name a tool or piece of equipment someone uses for their job.",
+ "category": "misc",
+ "flavor": "Every trade has its tools, from the hammer to the stethoscope. The deep's own tools are best not seen.",
+ "rules": "Any tool, device or piece of equipment that people use to do their work, in any job.",
+ "answers": [
+  {
+   "answer": "Hammer",
+   "aliases": [
+    "Hammers",
+    "Mallet",
+    "Claw hammer",
+    "Sledgehammer",
+    "Hamer",
+    "Hammmer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Computer",
+   "aliases": [
+    "Laptop",
+    "PC",
+    "Desktop",
+    "Computor",
+    "Compooter",
+    "Mac",
+    "Keyboard",
+    "Mouse",
+    "Monitor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Mobile",
+    "Mobile phone",
+    "Smartphone",
+    "Telephone",
+    "Headset",
+    "Fone"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stethoscope",
+   "aliases": [
+    "Stethescope",
+    "Stethoscop",
+    "Stethiscope",
+    "Steth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Screwdriver",
+   "aliases": [
+    "Phillips head",
+    "Flathead",
+    "Screwdrivers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drill",
+   "aliases": [
+    "Power drill",
+    "Cordless drill",
+    "Electric drill",
+    "Drills"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saw",
+   "aliases": [
+    "Handsaw",
+    "Chainsaw",
+    "Circular saw",
+    "Jigsaw",
+    "Hacksaw",
+    "Power saw"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spanner",
+   "aliases": [
+    "Wrench",
+    "Shifter",
+    "Adjustable spanner",
+    "Socket set",
+    "Ratchet",
+    "Spaner"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Pencil",
+    "Pens",
+    "Marker",
+    "Whiteboard marker",
+    "Chalk",
+    "Biro",
+    "Highlighter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tape measure",
+   "aliases": [
+    "Measuring tape",
+    "Ruler",
+    "Measure",
+    "Spirit level",
+    "Level",
+    "Tape meassure"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ladder",
+   "aliases": [
+    "Ladders",
+    "Step ladder",
+    "Scaffolding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pliers",
+   "aliases": [
+    "Wire cutters",
+    "Pincers",
+    "Multigrip",
+    "Multi-grips",
+    "Side cutters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shovel",
+   "aliases": [
+    "Spade",
+    "Rake",
+    "Hoe",
+    "Wheelbarrow",
+    "Pitchfork",
+    "Trowel",
+    "Garden fork",
+    "Shovle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calculator",
+   "aliases": [
+    "Calculater",
+    "Cash register",
+    "Till",
+    "EFTPOS machine",
+    "Card machine",
+    "Register",
+    "Scanner",
+    "Barcode scanner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Blood pressure cuff",
+    "Syringe",
+    "Needle",
+    "Scalpel",
+    "X-ray machine",
+    "Otoscope",
+    "Tongue depressor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whistle",
+   "aliases": [
+    "Stopwatch",
+    "Clipboard",
+    "Cones",
+    "Scoreboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microphone",
+   "aliases": [
+    "Mic",
+    "Camera",
+    "Video camera",
+    "Tripod",
+    "Lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paintbrush",
+   "aliases": [
+    "Roller",
+    "Paint roller",
+    "Paint",
+    "Easel",
+    "Palette",
+    "Drop sheet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scissors",
+   "aliases": [
+    "Clippers",
+    "Hair clippers",
+    "Hairdryer",
+    "Comb",
+    "Brush",
+    "Straightener",
+    "Curling iron",
+    "Razor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Knives",
+    "Chef's knife",
+    "Cleaver",
+    "Chopping board",
+    "Frying pan",
+    "Pan",
+    "Wok",
+    "Pot",
+    "Oven",
+    "Whisk",
+    "Spatula",
+    "Ladle",
+    "Tongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tractor",
+   "aliases": [
+    "Harvester",
+    "Plough",
+    "Plow",
+    "Header",
+    "Quad bike",
+    "Ute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Truck",
+   "aliases": [
+    "Van",
+    "Forklift",
+    "Crane",
+    "Excavator",
+    "Digger",
+    "Bulldozer",
+    "Bobcat",
+    "Backhoe",
+    "Dump truck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microscope",
+   "aliases": [
+    "Test tube",
+    "Beaker",
+    "Bunsen burner",
+    "Pipette",
+    "Petri dish",
+    "Lab coat",
+    "Goggles",
+    "Safety glasses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Handcuffs",
+   "aliases": [
+    "Radio",
+    "Baton",
+    "Body camera",
+    "Body cam",
+    "Torch",
+    "Flashlight",
+    "Breathalyser",
+    "Speed camera",
+    "Radar gun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire hose",
+   "aliases": [
+    "Hose",
+    "Fire extinguisher",
+    "Fire truck",
+    "Axe",
+    "Breathing apparatus",
+    "Jaws of life"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stretcher",
+   "aliases": [
+    "Defibrillator",
+    "Defib",
+    "First aid kit",
+    "Oxygen tank",
+    "Ambulance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hard hat",
+   "aliases": [
+    "Helmet",
+    "Hi-vis vest",
+    "Hi-vis",
+    "Safety boots",
+    "Steel caps",
+    "Steel-capped boots",
+    "Gloves",
+    "Earmuffs",
+    "Ear plugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Welder",
+   "aliases": [
+    "Welding torch",
+    "Welding mask",
+    "Blowtorch",
+    "Grinder",
+    "Angle grinder",
+    "Soldering iron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sander",
+   "aliases": [
+    "Plane",
+    "Chisel",
+    "Router",
+    "File",
+    "Rasp",
+    "Lathe",
+    "Nail gun",
+    "Staple gun",
+    "Glue gun",
+    "Clamp",
+    "Vice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stapler",
+   "aliases": [
+    "Hole punch",
+    "Printer",
+    "Photocopier",
+    "Paper clips",
+    "Sticky notes",
+    "Post-it notes",
+    "Filing cabinet",
+    "Desk",
+    "Office chair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whiteboard",
+   "aliases": [
+    "Projector",
+    "Smartboard",
+    "Interactive whiteboard",
+    "Textbook",
+    "Chalkboard",
+    "Blackboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mop",
+   "aliases": [
+    "Bucket",
+    "Broom",
+    "Vacuum",
+    "Vacuum cleaner",
+    "Duster",
+    "Squeegee",
+    "Cleaning spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Needle and thread",
+   "aliases": [
+    "Sewing machine",
+    "Pins",
+    "Tape measure for sewing",
+    "Pin cushion",
+    "Thimble",
+    "Overlocker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishing rod",
+   "aliases": [
+    "Net",
+    "Fishing net",
+    "Nets",
+    "Trawl",
+    "Crab pots",
+    "Lobster pots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steering wheel",
+   "aliases": [
+    "Car",
+    "Taxi",
+    "Bus",
+    "Train",
+    "Aeroplane",
+    "Boat",
+    "Ship",
+    "Helicopter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gavel",
+   "aliases": [
+    "Law books",
+    "Wig",
+    "Gown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Software",
+   "aliases": [
+    "Spreadsheet",
+    "Excel",
+    "Email",
+    "Zoom",
+    "Word",
+    "Apps",
+    "Internet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keys",
+   "aliases": [
+    "Key card",
+    "Swipe card",
+    "Lanyard",
+    "ID badge",
+    "Name badge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toolbox",
+   "aliases": [
+    "Tool belt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shears",
+   "aliases": [
+    "Shearing handpiece",
+    "Handpiece",
+    "Hedge trimmer",
+    "Lawn mower",
+    "Mower",
+    "Whipper snipper",
+    "Leaf blower",
+    "Brushcutter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saddle",
+   "aliases": [
+    "Reins",
+    "Bridle",
+    "Horseshoe",
+    "Lasso",
+    "Whip",
+    "Stockwhip",
+    "Branding iron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Map",
+   "aliases": [
+    "Compass",
+    "GPS",
+    "Sat nav",
+    "Binoculars",
+    "Telescope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist's mirror",
+   "aliases": [
+    "Dental drill",
+    "Dental mirror",
+    "Probe",
+    "Dentist chair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guitar",
+   "aliases": [
+    "Piano",
+    "Drums",
+    "Violin",
+    "Instrument",
+    "Musical instrument",
+    "Baton for conducting",
+    "Sheet music"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pottery wheel",
+   "aliases": [
+    "Kiln",
+    "Clay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnifying glass",
+   "aliases": [
+    "Fingerprint kit",
+    "Evidence bag",
+    "Notebook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spray gun",
+   "aliases": [
+    "Spray painter",
+    "Compressor",
+    "Air compressor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plunger",
+   "aliases": [
+    "Pipe wrench",
+    "Plumber's snake",
+    "Drain snake",
+    "Pipe cutter",
+    "Plumber's tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Multimeter",
+   "aliases": [
+    "Voltmeter",
+    "Wire strippers",
+    "Electrical tape",
+    "Fuse",
+    "Circuit tester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rolling pin",
+   "aliases": [
+    "Mixer",
+    "Stand mixer",
+    "Piping bag",
+    "Cake tin",
+    "Baking tray",
+    "Proving drawer",
+    "Bread oven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trolley",
+   "aliases": [
+    "Hand truck",
+    "Pallet jack",
+    "Sack truck",
+    "Dolly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Total station",
+   "aliases": [
+    "Surveyor's level",
+    "Dumpy level"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sextant",
+   "aliases": [
+    "Chronometer",
+    "Ship's wheel",
+    "Anchor",
+    "Sonar",
+    "Radar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metal detector",
+   "aliases": [
+    "Sieve",
+    "Brush for digging",
+    "Archaeologist's trowel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loupe",
+   "aliases": [
+    "Jeweller's loupe",
+    "Jeweller's saw",
+    "Tweezers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diagnostic scanner",
+   "aliases": [
+    "OBD scanner",
+    "Car jack",
+    "Jack",
+    "Torque wrench",
+    "Tyre lever",
+    "Air gun",
+    "Impact wrench"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anvil",
+   "aliases": [
+    "Forge",
+    "Bellows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abacus",
+   "aliases": [
+    "Ledger",
+    "Account book",
+    "Adding machine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoof pick",
+   "aliases": [
+    "Rasp for hooves",
+    "Farrier's knife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shepherd's crook",
+   "aliases": [
+    "Crook",
+    "Sheepdog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Typewriter",
+   "aliases": [
+    "Printing press",
+    "Quill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pruning shears",
+   "aliases": [
+    "Secateurs",
+    "Loppers",
+    "Pruning saw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climbing harness",
+   "aliases": [
+    "Ropes",
+    "Carabiner",
+    "Pulley",
+    "Winch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water blaster",
+   "aliases": [
+    "Pressure washer",
+    "Gurney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tattoo machine",
+   "aliases": [
+    "Tattoo gun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawk and trowel",
+   "aliases": [
+    "Plastering trowel",
+    "Float",
+    "Bricklayer's trowel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chalk line",
+   "aliases": [
+    "Plumb bob",
+    "Plumb line",
+    "Square",
+    "Set square",
+    "Builder's square"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hard drive",
+   "aliases": [
+    "Server",
+    "Modem"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Weighing scales",
+    "Balance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stamp",
+   "aliases": [
+    "Rubber stamp",
+    "Ink pad",
+    "Franking machine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ticket machine",
+   "aliases": [
+    "Ticket punch",
+    "Myki reader",
+    "Opal reader"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pager",
+   "aliases": [
+    "Walkie-talkie",
+    "Two-way radio",
+    "CB radio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drone",
+   "aliases": [
+    "Survey drone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow plough",
+   "aliases": [
+    "Snow shovel",
+    "Snowblower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Theodolite",
+   "tier": 6,
+   "lore": "Surveyors use a theodolite, a telescope on a stand that measures angles very precisely, to map land and lay out roads and buildings."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Job",
+   "aliases": [
+    "Work",
+    "Boss"
+   ],
+   "reason": "name a tool, not the job"
+  },
+  {
+   "answer": "Brain",
+   "aliases": [
+    "Hands"
+   ],
+   "reason": "you bring those for free"
+  }
+ ],
+ "section": "Business life"
+}

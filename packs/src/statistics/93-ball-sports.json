@@ -1,0 +1,1098 @@
+{
+ "id": "statistics-ball-sports",
+ "text": "Name a sport with 'ball' in its name.",
+ "category": "sport",
+ "flavor": "Somewhere below, a ball is still sinking, from a match nobody remembers finishing.",
+ "rules": "Any sport with 'ball' in its usual name, on its own or inside a longer word, so handball and beach volleyball both count. Table and arcade games count too, but a ball on its own doesn't.",
+ "answers": [
+  {
+   "answer": "Football",
+   "aliases": [
+    "Association football",
+    "Fooball",
+    "Women's football"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Basketball",
+   "tier": 1
+  },
+  {
+   "answer": "Baseball",
+   "aliases": [
+    "Hardball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Netball",
+   "aliases": [
+    "Ntball",
+    "Etball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Volleyball",
+   "tier": 1
+  },
+  {
+   "answer": "Handball",
+   "aliases": [
+    "Team handball",
+    "Olympic handball",
+    "European handball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Softball",
+   "aliases": [
+    "Fastpitch softball",
+    "Slow-pitch softball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dodgeball",
+   "aliases": [
+    "Völkerball",
+    "Prisonball"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "American football",
+   "aliases": [
+    "Gridiron football",
+    "US football",
+    "College football",
+    "Pro football",
+    "NFL football",
+    "High school football"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beach volleyball",
+   "tier": 1
+  },
+  {
+   "answer": "Pickleball",
+   "tier": 1
+  },
+  {
+   "answer": "Paintball",
+   "aliases": [
+    "Painball",
+    "Pintball",
+    "Paintballing"
+   ],
+   "tier": 2,
+   "openSecret": true
+  },
+  {
+   "answer": "Racquetball",
+   "aliases": [
+    "Racketball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gaelic football",
+   "aliases": [
+    "GAA football",
+    "Ladies' Gaelic football",
+    "Gaelic",
+    "Ladies' football"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian rules football",
+   "aliases": [
+    "Aussie rules football",
+    "Australian football",
+    "AFL football"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Korfball",
+   "aliases": [
+    "Korfbal",
+    "Korball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kickball",
+   "aliases": [
+    "Soccer baseball",
+    "Kikball",
+    "Kicball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag football",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelchair basketball",
+   "tier": 2
+  },
+  {
+   "answer": "Table football",
+   "aliases": [
+    "Foosball",
+    "Table-top football",
+    "Fussball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canadian football",
+   "tier": 3
+  },
+  {
+   "answer": "Touch football",
+   "tier": 3
+  },
+  {
+   "answer": "Rugby football",
+   "aliases": [
+    "Rugby union football",
+    "Rugby league football"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Five-a-side football",
+   "aliases": [
+    "Small-sided football",
+    "6-a-side football",
+    "7-a-side football"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walking football",
+   "tier": 3
+  },
+  {
+   "answer": "Indoor football",
+   "tier": 3
+  },
+  {
+   "answer": "Beach football",
+   "tier": 3
+  },
+  {
+   "answer": "Ballroom dancing",
+   "aliases": [
+    "Ballroom",
+    "Ballroom dance",
+    "Competitive ballroom dancing"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dance, but ball is in the name and it is technically a sport. The deep is waltzing it through."
+    }
+   ]
+  },
+  {
+   "answer": "Wiffle ball",
+   "aliases": [
+    "Whiffle ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stickball",
+   "tier": 3
+  },
+  {
+   "answer": "Tetherball",
+   "tier": 3
+  },
+  {
+   "answer": "Paddleball",
+   "tier": 3
+  },
+  {
+   "answer": "Goalball",
+   "aliases": [
+    "Golball",
+    "Golaball"
+   ],
+   "tier": 3,
+   "lore": "Devised in 1946 to help visually impaired war veterans. The ball has bells inside, and every player wears blacked-out eyeshades."
+  },
+  {
+   "answer": "Floorball",
+   "tier": 3
+  },
+  {
+   "answer": "Broomball",
+   "tier": 3
+  },
+  {
+   "answer": "Spikeball",
+   "tier": 3
+  },
+  {
+   "answer": "Quadball",
+   "tier": 3,
+   "lore": "Real-life quidditch, renamed in 2022. Players still run with a broomstick between their legs."
+  },
+  {
+   "answer": "Sitting volleyball",
+   "aliases": [
+    "Seated volleyball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beach handball",
+   "tier": 3
+  },
+  {
+   "answer": "3x3 basketball",
+   "aliases": [
+    "Three-on-three basketball",
+    "3-on-3 basketball",
+    "Three-by-three basketball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Streetball",
+   "aliases": [
+    "Street basketball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bocce ball",
+   "aliases": [
+    "Bocci ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eight-ball",
+   "aliases": [
+    "8-ball",
+    "Eight-ball pool",
+    "8-ball pool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nine-ball",
+   "aliases": [
+    "9-ball",
+    "Nine-ball pool",
+    "9-ball pool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "T-ball",
+   "aliases": [
+    "Tee-ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swingball",
+   "tier": 3
+  },
+  {
+   "answer": "Arena football",
+   "tier": 4
+  },
+  {
+   "answer": "International rules football",
+   "tier": 4
+  },
+  {
+   "answer": "Street football",
+   "tier": 4
+  },
+  {
+   "answer": "Freestyle football",
+   "tier": 4
+  },
+  {
+   "answer": "Blind football",
+   "tier": 4
+  },
+  {
+   "answer": "Bubble football",
+   "aliases": [
+    "Bubble ball",
+    "Zorb football"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pinball",
+   "aliases": [
+    "Competitive pinball"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A machine in the corner of a pub, but the rules let arcade games in. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gaga ball",
+   "aliases": [
+    "Gaga ball pit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Punchball",
+   "aliases": [
+    "Puchball",
+    "Punhball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stoolball",
+   "tier": 4,
+   "lore": "A Sussex game at least 500 years old. Milkmaids are said to have used their milking stools as the wicket."
+  },
+  {
+   "answer": "Baseball5",
+   "aliases": [
+    "Baseball five"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Finnish baseball",
+   "aliases": [
+    "Pesäpallo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "American handball",
+   "aliases": [
+    "Wall handball",
+    "One-wall handball",
+    "Wallball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gaelic handball",
+   "aliases": [
+    "Irish handball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snow volleyball",
+   "tier": 4
+  },
+  {
+   "answer": "Wallyball",
+   "tier": 4
+  },
+  {
+   "answer": "Slamball",
+   "tier": 4
+  },
+  {
+   "answer": "Walking netball",
+   "tier": 4
+  },
+  {
+   "answer": "Ball hockey",
+   "tier": 4
+  },
+  {
+   "answer": "Fistball",
+   "aliases": [
+    "Faustball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tchoukball",
+   "tier": 4
+  },
+  {
+   "answer": "Teqball",
+   "tier": 4,
+   "lore": "Football on a curved table, invented in Hungary in 2014."
+  },
+  {
+   "answer": "Kin-Ball",
+   "aliases": [
+    "Omnikin ball"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murderball",
+   "tier": 4,
+   "lore": "The original name of wheelchair rugby, created in Winnipeg in 1976.",
+   "lenient": [
+    {
+     "line": "The old name for wheelchair rugby, which tells you how it is played. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Horseball",
+   "tier": 4
+  },
+  {
+   "answer": "Tennis-ball cricket",
+   "tier": 4
+  },
+  {
+   "answer": "Tape-ball cricket",
+   "tier": 4
+  },
+  {
+   "answer": "Downball",
+   "tier": 4,
+   "lore": "Victoria's schoolyard game of bouncing a ball into the next square, called four square elsewhere."
+  },
+  {
+   "answer": "Tunnel ball",
+   "tier": 4,
+   "lore": "The school sports day relay where the ball goes back through a tunnel of legs."
+  },
+  {
+   "answer": "Indoor netball",
+   "tier": 4
+  },
+  {
+   "answer": "Sprint football",
+   "tier": 5
+  },
+  {
+   "answer": "Six-man football",
+   "aliases": [
+    "6-man football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Eight-man football",
+   "aliases": [
+    "8-man football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Amputee football",
+   "tier": 5
+  },
+  {
+   "answer": "Powerchair football",
+   "aliases": [
+    "Wheelchair football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "CP football",
+   "aliases": [
+    "Cerebral palsy football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mob football",
+   "aliases": [
+    "Medieval football",
+    "Folk football",
+    "Shrovetide football",
+    "Royal Shrovetide Football"
+   ],
+   "tier": 5,
+   "lore": "In Ashbourne, Derbyshire, a two-day Shrovetide game is still played, with the goals three miles apart."
+  },
+  {
+   "answer": "Florentine football",
+   "aliases": [
+    "Calcio storico",
+    "Calcio fiorentino",
+    "Historic football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Harrow football",
+   "tier": 5
+  },
+  {
+   "answer": "Winchester College football",
+   "aliases": [
+    "Winchester football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Football tennis",
+   "tier": 5
+  },
+  {
+   "answer": "Mesoamerican ball game",
+   "aliases": [
+    "Ulama",
+    "Aztec ball game",
+    "Maya ball game",
+    "Mayan ball game",
+    "Pok-ta-pok"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snowball fighting",
+   "aliases": [
+    "Snowball fight",
+    "Snowball fights",
+    "Yukigassen"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Ball is in the name and the Japanese have a league for it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Skee-Ball",
+   "tier": 5
+  },
+  {
+   "answer": "Blackball",
+   "aliases": [
+    "Blackball pool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ten-ball",
+   "aliases": [
+    "10-ball",
+    "Ten-ball pool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hardball squash",
+   "tier": 5
+  },
+  {
+   "answer": "Field handball",
+   "tier": 5
+  },
+  {
+   "answer": "Wheelchair handball",
+   "tier": 5
+  },
+  {
+   "answer": "Water volleyball",
+   "aliases": [
+    "Pool volleyball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Newcomb ball",
+   "aliases": [
+    "Newcombe ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Water basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Unicycle basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Fast5 netball",
+   "tier": 5
+  },
+  {
+   "answer": "Ringball",
+   "tier": 5
+  },
+  {
+   "answer": "Cestoball",
+   "tier": 5
+  },
+  {
+   "answer": "Benchball",
+   "tier": 5
+  },
+  {
+   "answer": "Vintage base ball",
+   "tier": 5
+  },
+  {
+   "answer": "Beep baseball",
+   "aliases": [
+    "Beep ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Torball",
+   "tier": 5
+  },
+  {
+   "answer": "Rinkball",
+   "tier": 5
+  },
+  {
+   "answer": "Rollball",
+   "tier": 5
+  },
+  {
+   "answer": "Throwball",
+   "tier": 5
+  },
+  {
+   "answer": "Bossaball",
+   "tier": 5
+  },
+  {
+   "answer": "Cycle ball",
+   "aliases": [
+    "Radball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gateball",
+   "tier": 5
+  },
+  {
+   "answer": "Woodball",
+   "tier": 5
+  },
+  {
+   "answer": "Pushball",
+   "tier": 5
+  },
+  {
+   "answer": "Speedball",
+   "tier": 5
+  },
+  {
+   "answer": "Halfball",
+   "tier": 5
+  },
+  {
+   "answer": "Snookball",
+   "tier": 5
+  },
+  {
+   "answer": "Stoopball",
+   "tier": 5
+  },
+  {
+   "answer": "Corkball",
+   "tier": 5
+  },
+  {
+   "answer": "Prellball",
+   "tier": 5
+  },
+  {
+   "answer": "Cage ball",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater football",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp football",
+   "tier": 5
+  },
+  {
+   "answer": "Seven-ball",
+   "aliases": [
+    "7-ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Six-ball",
+   "aliases": [
+    "6-ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Heyball",
+   "aliases": [
+    "Chinese eight-ball",
+    "Chinese 8-ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Powderpuff football",
+   "tier": 5
+  },
+  {
+   "answer": "Trap-ball",
+   "tier": 5
+  },
+  {
+   "answer": "Camp-ball",
+   "tier": 5
+  },
+  {
+   "answer": "Wheelchair softball",
+   "tier": 5
+  },
+  {
+   "answer": "Mini-basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Donkey basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Walking basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Nine-man volleyball",
+   "aliases": [
+    "9-man volleyball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nine-man football",
+   "aliases": [
+    "9-man football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Danish longball",
+   "aliases": [
+    "Longball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Beach korfball",
+   "tier": 5
+  },
+  {
+   "answer": "Deaf football",
+   "tier": 5
+  },
+  {
+   "answer": "Ballon au poing",
+   "tier": 5
+  },
+  {
+   "answer": "Captain ball",
+   "tier": 5,
+   "lore": "A team game where each side passes to a captain standing in a circle, an early cousin of basketball."
+  },
+  {
+   "answer": "Corner ball",
+   "tier": 5
+  },
+  {
+   "answer": "Leader ball",
+   "tier": 5
+  },
+  {
+   "answer": "Hooverball",
+   "tier": 6,
+   "lore": "Invented by Herbert Hoover's doctor to keep the President fit. A six-pound medicine ball is thrown over an eight-foot net."
+  },
+  {
+   "answer": "Ballooning",
+   "aliases": [
+    "Hot air ballooning",
+    "Hot-air balloon racing",
+    "Gas ballooning",
+    "Balloon racing",
+    "Hot air balloon"
+   ],
+   "tier": 6,
+   "lore": "Gas balloons have raced for the Gordon Bennett Cup since 1906, when the first race set off from Paris."
+  },
+  {
+   "answer": "Ball badminton",
+   "tier": 6,
+   "lore": "Played with a yellow woollen ball instead of a shuttlecock. It began in Tanjore, in Tamil Nadu."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Soccer",
+   "aliases": [
+    "Beach soccer",
+    "Indoor soccer",
+    "Bubble soccer",
+    "Blind soccer",
+    "Walking soccer",
+    "Arena soccer",
+    "Table soccer",
+    "Power soccer",
+    "Street soccer",
+    "Swamp soccer",
+    "Soccer tennis"
+   ],
+   "reason": "Call it football and it counts."
+  },
+  {
+   "answer": "Gridiron",
+   "reason": "Call it American football and it counts."
+  },
+  {
+   "answer": "Aussie rules",
+   "aliases": [
+    "Australian rules",
+    "International rules",
+    "Five-a-side",
+    "Six-a-side",
+    "Seven-a-side"
+   ],
+   "reason": "Add 'football' and it counts."
+  },
+  {
+   "answer": "Footy",
+   "aliases": [
+    "Footie",
+    "Touch footy",
+    "Touch footie"
+   ],
+   "reason": "Give its full name, football and all."
+  },
+  {
+   "answer": "Rugby",
+   "aliases": [
+    "Rugby union",
+    "Rugby league",
+    "Rugby sevens",
+    "Touch rugby",
+    "Tag rugby",
+    "Beach rugby",
+    "Rugger"
+   ],
+   "reason": "Plain rugby has no 'ball' in its name."
+  },
+  {
+   "answer": "Wheelchair rugby",
+   "aliases": [
+    "Quad rugby"
+   ],
+   "reason": "No 'ball' in its name, at least not these days."
+  },
+  {
+   "answer": "Quidditch",
+   "aliases": [
+    "Muggle quidditch"
+   ],
+   "reason": "The real-life game took a new name in 2022, and that one counts."
+  },
+  {
+   "answer": "Bocce",
+   "aliases": [
+    "Bocci",
+    "Boccia"
+   ],
+   "reason": "Plain bocce has no 'ball' in its name."
+  },
+  {
+   "answer": "Pelota",
+   "aliases": [
+    "Basque pelota",
+    "Jai alai",
+    "Pelota vasca"
+   ],
+   "reason": "Pelota means ball, but only in Spanish."
+  },
+  {
+   "answer": "Roundnet",
+   "reason": "Its official name has no 'ball', though its everyday one does."
+  },
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Cricket",
+    "Golf",
+    "Hockey",
+    "Field hockey",
+    "Squash",
+    "Polo",
+    "Water polo",
+    "Lacrosse",
+    "Rounders",
+    "Hurling",
+    "Camogie",
+    "Shinty",
+    "Croquet",
+    "Snooker",
+    "Pool",
+    "Billiards",
+    "Bowls",
+    "Lawn bowls",
+    "Bowling",
+    "Ten-pin bowling",
+    "Pétanque",
+    "Boules",
+    "Table tennis",
+    "Ping pong",
+    "Padel",
+    "Sepak takraw",
+    "Futsal",
+    "Bandy",
+    "Fives",
+    "Real tennis",
+    "Footvolley",
+    "Street hockey",
+    "Subbuteo",
+    "Elephant polo",
+    "Footgolf",
+    "Futnet",
+    "Hacky sack",
+    "Underwater rugby",
+    "Oztag",
+    "Vigoro",
+    "Polocrosse",
+    "Four square",
+    "Mini golf",
+    "Putt-putt",
+    "Crazy golf"
+   ],
+   "reason": "A ball game, but there's no 'ball' in its name."
+  },
+  {
+   "answer": "Badminton",
+   "reason": "Played with a shuttlecock, and there's no 'ball' in its name."
+  },
+  {
+   "answer": "Ice hockey",
+   "aliases": [
+    "Sledge hockey"
+   ],
+   "reason": "Played with a puck, and there's no 'ball' in its name."
+  },
+  {
+   "answer": "Cricket ball",
+   "aliases": [
+    "Tennis ball",
+    "Golf ball",
+    "Beach ball",
+    "Medicine ball",
+    "Bowling ball",
+    "Rugby ball",
+    "Snooker ball",
+    "Cue ball",
+    "Exercise ball",
+    "Swiss ball",
+    "Stress ball",
+    "Wrecking ball",
+    "Bludger",
+    "Snitch",
+    "Golden Snitch",
+    "Quaffle"
+   ],
+   "reason": "That's the ball, not the sport."
+  },
+  {
+   "answer": "Crystal ball",
+   "reason": "The deep has one. It is not a sport."
+  },
+  {
+   "answer": "Ball",
+   "aliases": [
+    "Ball games",
+    "Ball game"
+   ],
+   "reason": "Just the ball? Name the whole sport."
+  },
+  {
+   "answer": "Snowball",
+   "reason": "That's the ammunition. Name the sport."
+  },
+  {
+   "answer": "Ballet",
+   "reason": "Graceful and gruelling, but an art, not a sport."
+  },
+  {
+   "answer": "Oddball",
+   "aliases": [
+    "Screwball",
+    "Curveball",
+    "Gumball",
+    "Cannonball",
+    "Masked ball",
+    "Ballpark"
+   ],
+   "reason": "A word with 'ball' in it, but not a sport."
+  },
+  {
+   "answer": "Fantasy football",
+   "aliases": [
+    "Fantasy Premier League"
+   ],
+   "reason": "Played on paper, and in hope. Not a sport."
+  },
+  {
+   "answer": "NFL",
+   "aliases": [
+    "AFL",
+    "NBA",
+    "MLB",
+    "CFL",
+    "WNBA",
+    "Premier League"
+   ],
+   "reason": "That's a league, not a sport."
+  },
+  {
+   "answer": "Rollerball",
+   "reason": "A sport from science fiction, not real life."
+  },
+  {
+   "answer": "Dragon Ball",
+   "aliases": [
+    "Dragon Ball Z"
+   ],
+   "reason": "A cartoon, not a sport."
+  },
+  {
+   "answer": "Super Monkey Ball",
+   "aliases": [
+    "Rocket League"
+   ],
+   "reason": "A video game, not a sport."
+  }
+ ],
+ "section": "Stats in life"
+}

@@ -42,6 +42,10 @@
    "text": "说出一样发票或税务发票上会有的东西。",
    "rules": "澳大利亚商业发票上常印的任何细节、项目或数字。"
   },
+  "accounting-junk-drawer": {
+   "text": "说出一样厨房杂物抽屉里可能有的东西。",
+   "rules": "人们塞进那个乱糟糟抽屉里的任何零碎东西：工具、文具、备用零件、钥匙和来历不明的线。"
+  },
   "accounting-business-assets": {
    "text": "说出一样企业可能作为资产拥有的东西。",
    "rules": "企业通常拥有或控制、具有价值的任何东西：有形的、金融的或无形的。"
@@ -361,6 +365,42 @@
   "accounting-reasons-for-a-sale": {
    "text": "说出一个商店打折促销的理由。",
    "rules": "商店或企业通常暂时降价的任何理由。"
+  },
+  "accounting-containers": {
+   "text": "说出一种容器。",
+   "rules": "任何用来装、运或储存物品或液体的东西，从杯子到集装箱。"
+  },
+  "accounting-cleaning-tools": {
+   "text": "说出一种清洁用的工具或产品。",
+   "rules": "任何用来清洁房屋、汽车、身体或物品的工具、机器或产品，用日常名称或品牌名称。"
+  },
+  "accounting-work-tools": {
+   "text": "说出一样工作时使用的工具或设备。",
+   "rules": "任何工作中人们用来完成工作的工具、装置或设备。"
+  },
+  "accounting-hotel-jobs": {
+   "text": "说出一种酒店或度假村里的工作。",
+   "rules": "酒店、汽车旅馆或度假村员工从事的任何工作，从前台到厨房再到屋顶。"
+  },
+  "accounting-restaurant-jobs": {
+   "text": "说出一种餐厅、咖啡馆或商业厨房里的工作。",
+   "rules": "餐厅、咖啡馆、酒吧或专业厨房员工从事的任何前厅或后厨工作。"
+  },
+  "accounting-petrol-station-things": {
+   "text": "说出一样在加油站可能买到或看到的东西。",
+   "rules": "任何在加油站出售、存放或看到的东西，用日常名称。"
+  },
+  "accounting-restaurant-things": {
+   "text": "说出一样在餐厅里可能看到的东西。",
+   "rules": "任何在餐厅、咖啡馆或小酒馆里会找到、使用或看到的东西，用日常名称。"
+  },
+  "accounting-hotel-room-things": {
+   "text": "说出一样酒店房间里可能有的东西。",
+   "rules": "任何你会在酒店或汽车旅馆房间及其浴室里找到的东西，用日常名称。"
+  },
+  "accounting-laundry-things": {
+   "text": "说出一样洗衣房里会有的或用来洗衣服的东西。",
+   "rules": "任何在洗衣房里使用、看到或存放的东西，或用来洗、晾、熨、叠衣服的东西。"
   }
  }
 }

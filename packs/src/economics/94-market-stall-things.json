@@ -1,0 +1,712 @@
+{
+ "id": "economics-market-stall-things",
+ "text": "Name something you might buy at a weekend market or farmers' market.",
+ "category": "misc",
+ "flavor": "Stalls go up at dawn on the seabed. The vendors call their prices in voices like bubbles, and nobody haggles.",
+ "rules": "Anything sold at a farmers' market, craft market, night market or weekend market stall, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Fresh fruit",
+    "Apples",
+    "Apple",
+    "Bananas",
+    "Oranges",
+    "Strawberries",
+    "Berries",
+    "Mangoes",
+    "Peaches",
+    "Grapes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vegetables",
+   "aliases": [
+    "Veggies",
+    "Veg",
+    "Fresh veg",
+    "Vegies",
+    "Vegtables",
+    "Tomatoes",
+    "Potatoes",
+    "Carrots",
+    "Lettuce",
+    "Pumpkin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honey",
+   "aliases": [
+    "Hunny",
+    "Honeycomb",
+    "Raw honey",
+    "Local honey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Sourdough",
+    "Loaf",
+    "Loaves",
+    "Bread rolls",
+    "Baguette",
+    "Fresh bread"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eggs",
+   "aliases": [
+    "Free-range eggs",
+    "Egg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Bunch of flowers",
+    "Cut flowers",
+    "Bouquet",
+    "Roses",
+    "Sunflowers",
+    "Flower bunch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plants",
+   "aliases": [
+    "Seedlings",
+    "Pot plants",
+    "Succulents",
+    "Herbs",
+    "Herb pots",
+    "Potted plants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Coffees",
+    "Coffee van",
+    "Barista",
+    "Latte",
+    "Cappuccino",
+    "Flat white",
+    "Iced coffee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jam",
+   "aliases": [
+    "Jams",
+    "Preserves",
+    "Marmalade",
+    "Chutney",
+    "Relish",
+    "Pickles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheese",
+   "aliases": [
+    "Cheeses",
+    "Fetta",
+    "Feta",
+    "Brie",
+    "Goat's cheese",
+    "Cheddar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sausage sizzle",
+   "aliases": [
+    "Sausage",
+    "Sausages",
+    "Snag",
+    "Snags",
+    "Bacon and egg roll",
+    "Bacon and egg rolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meat",
+   "aliases": [
+    "Steak",
+    "Lamb",
+    "Chicken",
+    "Pork",
+    "Mince",
+    "Butcher",
+    "Beef"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Seafood",
+    "Prawns",
+    "Oysters",
+    "Smoked salmon",
+    "Mussels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cakes",
+   "aliases": [
+    "Cake",
+    "Slices",
+    "Biscuits",
+    "Cookies",
+    "Brownies",
+    "Muffins",
+    "Cupcakes",
+    "Lamingtons",
+    "Scones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pastries",
+   "aliases": [
+    "Croissants",
+    "Croissant",
+    "Danishes",
+    "Pies",
+    "Pie",
+    "Quiche",
+    "Sausage rolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doughnuts",
+   "aliases": [
+    "Donuts",
+    "Hot jam donuts",
+    "Jam doughnuts",
+    "Churros",
+    "Crepes",
+    "Pancakes",
+    "Poffertjes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olive oil",
+   "aliases": [
+    "Olives",
+    "Dips",
+    "Hummus",
+    "Pesto",
+    "Tapenade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuts",
+   "aliases": [
+    "Macadamias",
+    "Almonds",
+    "Pecans",
+    "Peanuts",
+    "Cashews",
+    "Walnuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juice",
+   "aliases": [
+    "Fresh juice",
+    "Orange juice",
+    "Smoothie",
+    "Smoothies",
+    "Lemonade",
+    "Kombucha",
+    "Cold drinks",
+    "Sugarcane juice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candles",
+   "aliases": [
+    "Soy candles",
+    "Candle",
+    "Beeswax candles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Handmade soap",
+    "Soaps",
+    "Bath bombs",
+    "Body scrub",
+    "Lip balm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jewellery",
+   "aliases": [
+    "Jewelry",
+    "Earrings",
+    "Necklaces",
+    "Bracelets",
+    "Rings",
+    "Handmade jewellery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothes",
+   "aliases": [
+    "Clothing",
+    "Vintage clothes",
+    "T-shirts",
+    "Dresses",
+    "Hats",
+    "Scarves",
+    "Second-hand clothes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Books",
+   "aliases": [
+    "Second-hand books",
+    "Old books",
+    "Comics",
+    "Records",
+    "Vinyl",
+    "Vinyl records",
+    "CDs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "Wooden toys",
+    "Handmade toys",
+    "Teddy bears",
+    "Soft toys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Art",
+   "aliases": [
+    "Paintings",
+    "Prints",
+    "Pottery",
+    "Ceramics",
+    "Mugs",
+    "Bowls",
+    "Woodwork",
+    "Crafts",
+    "Handmade crafts",
+    "Cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knitting",
+   "aliases": [
+    "Knitted beanies",
+    "Beanies",
+    "Crochet",
+    "Knitted toys",
+    "Tea cosies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Street food",
+   "aliases": [
+    "Food truck",
+    "Food trucks",
+    "Dumplings",
+    "Gozleme",
+    "Tacos",
+    "Burgers",
+    "Pizza",
+    "Paella",
+    "Bao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spices",
+   "aliases": [
+    "Spice mix",
+    "Chilli",
+    "Chilli sauce",
+    "Hot sauce",
+    "Sauces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Loose leaf tea",
+    "Herbal tea",
+    "Chai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate",
+   "aliases": [
+    "Fudge",
+    "Lollies",
+    "Toffee",
+    "Nougat",
+    "Turkish delight",
+    "Fairy floss",
+    "Cotton candy",
+    "Toffee apples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Gelato",
+    "Sorbet",
+    "Frozen yoghurt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kettle corn",
+   "aliases": [
+    "Popcorn",
+    "Caramel popcorn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bags",
+   "aliases": [
+    "Tote bags",
+    "Baskets",
+    "Woven baskets",
+    "Leather goods",
+    "Wallets",
+    "Belts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mushrooms",
+   "aliases": [
+    "Mushroom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avocados",
+   "aliases": [
+    "Avocado",
+    "Avos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Onions",
+    "Ginger",
+    "Chillies",
+    "Chillis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Citrus",
+   "aliases": [
+    "Lemons",
+    "Limes",
+    "Mandarins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk",
+   "aliases": [
+    "Yoghurt",
+    "Yogurt",
+    "Butter",
+    "Cream",
+    "Raw milk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drinks",
+   "aliases": [
+    "Wine",
+    "Cider",
+    "Beer",
+    "Craft beer",
+    "Gin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antiques",
+   "aliases": [
+    "Bric-a-brac",
+    "Vintage",
+    "Old stuff",
+    "Collectables",
+    "Collectibles",
+    "Junk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Furniture",
+   "aliases": [
+    "Old furniture",
+    "Chairs",
+    "Tables"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone cases",
+   "aliases": [
+    "Phone accessories",
+    "Sunglasses",
+    "Sunnies",
+    "Caps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog treats",
+   "aliases": [
+    "Pet treats",
+    "Dog collars",
+    "Pet toys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Firewood",
+   "aliases": [
+    "Kindling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seeds",
+   "aliases": [
+    "Seed packets",
+    "Bulbs",
+    "Compost",
+    "Mulch",
+    "Worm farm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Face painting",
+   "aliases": [
+    "Henna",
+    "Henna tattoo",
+    "Temporary tattoos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarot reading",
+   "aliases": [
+    "Palm reading",
+    "Fortune teller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Massage",
+   "aliases": [
+    "Neck massage",
+    "Shoulder massage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pony rides",
+   "aliases": [
+    "Jumping castle",
+    "Bouncy castle",
+    "Rides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Busker",
+   "aliases": [
+    "Buskers",
+    "Live music",
+    "Street performer",
+    "Musician"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raffle",
+   "aliases": [
+    "Raffle tickets",
+    "Charity stall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sharpening",
+   "aliases": [
+    "Knife sharpening",
+    "Scissor sharpening"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microgreens",
+   "aliases": [
+    "Sprouts",
+    "Edible flowers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sauerkraut",
+   "aliases": [
+    "Kimchi",
+    "Fermented foods",
+    "Pickled vegetables"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dried fruit",
+   "aliases": [
+    "Dates",
+    "Figs",
+    "Apricots",
+    "Prunes",
+    "Sultanas",
+    "Raisins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Truffles",
+   "aliases": [
+    "Truffle",
+    "Truffle oil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maple syrup",
+   "aliases": [
+    "Golden syrup",
+    "Treacle",
+    "Cordial",
+    "Syrups"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vanilla",
+   "aliases": [
+    "Vanilla beans",
+    "Vanilla pods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pasta",
+   "aliases": [
+    "Fresh pasta",
+    "Ravioli",
+    "Gnocchi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fresh flowers wreath",
+   "aliases": [
+    "Wreath",
+    "Wreaths",
+    "Dried flowers",
+    "Lavender"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush tucker",
+   "aliases": [
+    "Lemon myrtle",
+    "Wattleseed",
+    "Finger limes",
+    "Quandong",
+    "Kakadu plum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bunya nuts",
+   "aliases": [
+    "Bunya nut",
+    "Bunya pine nuts"
+   ],
+   "tier": 6,
+   "lore": "Giant pine cones from Queensland's bunya pine can weigh up to 10 kilos. Their nuts are roasted and sold at some markets in the season."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Supermarket",
+   "aliases": [
+    "Woolworths",
+    "Coles",
+    "Aldi",
+    "IGA"
+   ],
+   "reason": "A supermarket, not a market stall."
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Cash",
+    "Coins",
+    "Bargain",
+    "Stall",
+    "Tent",
+    "Trestle table"
+   ],
+   "reason": "That is part of the market. What did you buy?"
+  }
+ ],
+ "section": "Everyday economics"
+}

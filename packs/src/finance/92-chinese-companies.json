@@ -1,0 +1,1358 @@
+{
+ "id": "finance-chinese-companies",
+ "text": "Name a company from China.",
+ "category": "misc",
+ "flavor": "A thousand factories glow on the shore, and one more glows below it. Nobody has ever seen its loading dock.",
+ "rules": "Any company founded or headquartered in mainland China or Hong Kong, past or present, by its name or a famous brand of its own.",
+ "answers": [
+  {
+   "answer": "Alibaba",
+   "aliases": [
+    "Alibaba Group",
+    "Alibabba",
+    "AliExpress",
+    "Taobao"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Huawei",
+   "aliases": [
+    "Hauwei",
+    "Huwei",
+    "Huawai",
+    "Hawei"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Xiaomi",
+   "aliases": [
+    "Xiomi",
+    "Xiaomy",
+    "Shaomi",
+    "Xaomi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lenovo",
+   "aliases": [
+    "Lenova",
+    "Lenevo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "TikTok",
+   "aliases": [
+    "ByteDance",
+    "Douyin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tencent",
+   "aliases": [
+    "Tensent",
+    "Tencent Holdings"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "WeChat",
+   "aliases": [
+    "Weixin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shein",
+   "aliases": [
+    "Sheen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Temu",
+   "aliases": [
+    "PDD",
+    "Pinduoduo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BYD",
+   "aliases": [
+    "Build Your Dreams"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "DJI",
+   "aliases": [
+    "Da-Jiang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haier",
+   "tier": 2
+  },
+  {
+   "answer": "Hisense",
+   "aliases": [
+    "Hisence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TCL",
+   "tier": 2
+  },
+  {
+   "answer": "Oppo",
+   "tier": 2
+  },
+  {
+   "answer": "Vivo",
+   "tier": 2
+  },
+  {
+   "answer": "OnePlus",
+   "tier": 2
+  },
+  {
+   "answer": "Realme",
+   "tier": 2
+  },
+  {
+   "answer": "Honor",
+   "tier": 2
+  },
+  {
+   "answer": "ZTE",
+   "tier": 2
+  },
+  {
+   "answer": "Baidu",
+   "aliases": [
+    "Baidoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "JD.com",
+   "aliases": [
+    "JD",
+    "Jingdong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meituan",
+   "tier": 2
+  },
+  {
+   "answer": "Didi",
+   "aliases": [
+    "Didi Chuxing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NetEase",
+   "tier": 2
+  },
+  {
+   "answer": "miHoYo",
+   "aliases": [
+    "HoYoverse",
+    "Genshin Impact"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weibo",
+   "aliases": [
+    "Sina Weibo",
+    "Sina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilibili",
+   "tier": 2
+  },
+  {
+   "answer": "Kuaishou",
+   "tier": 2
+  },
+  {
+   "answer": "Ant Group",
+   "aliases": [
+    "Alipay",
+    "Ant Financial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geely",
+   "aliases": [
+    "Geely Auto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Wall Motors",
+   "aliases": [
+    "GWM",
+    "Great Wall",
+    "Haval"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chery",
+   "tier": 2
+  },
+  {
+   "answer": "MG Motor",
+   "aliases": [
+    "MG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SAIC",
+   "aliases": [
+    "SAIC Motor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NIO",
+   "tier": 2
+  },
+  {
+   "answer": "XPeng",
+   "tier": 2
+  },
+  {
+   "answer": "Li Auto",
+   "tier": 2
+  },
+  {
+   "answer": "Zeekr",
+   "tier": 2
+  },
+  {
+   "answer": "CATL",
+   "aliases": [
+    "Contemporary Amperex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tsingtao",
+   "aliases": [
+    "Tsingtao Brewery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air China",
+   "tier": 2
+  },
+  {
+   "answer": "China Eastern",
+   "aliases": [
+    "China Eastern Airlines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "China Southern",
+   "aliases": [
+    "China Southern Airlines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cathay Pacific",
+   "aliases": [
+    "Cathay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hainan Airlines",
+   "tier": 2
+  },
+  {
+   "answer": "HSBC",
+   "aliases": [
+    "Hongkong and Shanghai Banking Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank of China",
+   "tier": 2
+  },
+  {
+   "answer": "ICBC",
+   "aliases": [
+    "Industrial and Commercial Bank of China"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "China Construction Bank",
+   "aliases": [
+    "CCB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agricultural Bank of China",
+   "tier": 2
+  },
+  {
+   "answer": "Sinopec",
+   "tier": 2
+  },
+  {
+   "answer": "PetroChina",
+   "aliases": [
+    "CNPC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CNOOC",
+   "tier": 2
+  },
+  {
+   "answer": "State Grid",
+   "tier": 2
+  },
+  {
+   "answer": "China Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "China Telecom",
+   "tier": 2
+  },
+  {
+   "answer": "China Unicom",
+   "tier": 2
+  },
+  {
+   "answer": "Ping An",
+   "aliases": [
+    "Ping An Insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "China Life",
+   "tier": 2
+  },
+  {
+   "answer": "Anta",
+   "aliases": [
+    "Anta Sports"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Li-Ning",
+   "tier": 2
+  },
+  {
+   "answer": "Xtep",
+   "tier": 2
+  },
+  {
+   "answer": "Peak Sport",
+   "aliases": [
+    "Peak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midea",
+   "tier": 2
+  },
+  {
+   "answer": "Gree",
+   "tier": 2
+  },
+  {
+   "answer": "Lao Gan Ma",
+   "tier": 2
+  },
+  {
+   "answer": "Haidilao",
+   "tier": 2
+  },
+  {
+   "answer": "Luckin Coffee",
+   "aliases": [
+    "Luckin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mixue",
+   "aliases": [
+    "Mixue Bingcheng"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heytea",
+   "tier": 2
+  },
+  {
+   "answer": "Kweichow Moutai",
+   "aliases": [
+    "Moutai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wahaha",
+   "tier": 2
+  },
+  {
+   "answer": "Nongfu Spring",
+   "tier": 2
+  },
+  {
+   "answer": "Pop Mart",
+   "aliases": [
+    "Labubu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bosideng",
+   "tier": 3
+  },
+  {
+   "answer": "Septwolves",
+   "tier": 3
+  },
+  {
+   "answer": "Urban Revivo",
+   "tier": 3
+  },
+  {
+   "answer": "Semir",
+   "tier": 3
+  },
+  {
+   "answer": "Wanda",
+   "aliases": [
+    "Dalian Wanda",
+    "Wanda Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evergrande",
+   "aliases": [
+    "China Evergrande"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Country Garden",
+   "tier": 3
+  },
+  {
+   "answer": "Vanke",
+   "aliases": [
+    "China Vanke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greenland Holdings",
+   "tier": 3
+  },
+  {
+   "answer": "Fosun",
+   "tier": 3
+  },
+  {
+   "answer": "CITIC",
+   "tier": 3
+  },
+  {
+   "answer": "China Merchants",
+   "tier": 3
+  },
+  {
+   "answer": "COSCO",
+   "tier": 3
+  },
+  {
+   "answer": "Hutchison",
+   "aliases": [
+    "CK Hutchison",
+    "Hutchison Whampoa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swire",
+   "tier": 3
+  },
+  {
+   "answer": "Jardine Matheson",
+   "aliases": [
+    "Jardines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MTR",
+   "aliases": [
+    "MTR Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hang Seng Bank",
+   "aliases": [
+    "Hang Seng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bank of East Asia",
+   "tier": 3
+  },
+  {
+   "answer": "AIA",
+   "aliases": [
+    "AIA Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New World Development",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Hung Kai Properties",
+   "aliases": [
+    "SHKP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henderson Land",
+   "tier": 3
+  },
+  {
+   "answer": "Li & Fung",
+   "tier": 3
+  },
+  {
+   "answer": "Chow Tai Fook",
+   "tier": 3
+  },
+  {
+   "answer": "Chow Sang Sang",
+   "tier": 3
+  },
+  {
+   "answer": "Lee Kum Kee",
+   "tier": 3
+  },
+  {
+   "answer": "Vitasoy",
+   "tier": 3
+  },
+  {
+   "answer": "Maxim's",
+   "tier": 3
+  },
+  {
+   "answer": "Café de Coral",
+   "tier": 3
+  },
+  {
+   "answer": "Tsui Wah",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Ho Wan",
+   "tier": 3
+  },
+  {
+   "answer": "Mengniu",
+   "tier": 3
+  },
+  {
+   "answer": "Yili",
+   "tier": 3
+  },
+  {
+   "answer": "Master Kong",
+   "aliases": [
+    "Tingyi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow Beer",
+   "aliases": [
+    "CR Snow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harbin Beer",
+   "tier": 3
+  },
+  {
+   "answer": "Wuliangye",
+   "tier": 3
+  },
+  {
+   "answer": "Fenjiu",
+   "tier": 3
+  },
+  {
+   "answer": "Luzhou Laojiao",
+   "tier": 3
+  },
+  {
+   "answer": "Yunnan Baiyao",
+   "tier": 3
+  },
+  {
+   "answer": "Tong Ren Tang",
+   "tier": 3
+  },
+  {
+   "answer": "Sinovac",
+   "tier": 3
+  },
+  {
+   "answer": "Sinopharm",
+   "tier": 3
+  },
+  {
+   "answer": "BeiGene",
+   "tier": 3
+  },
+  {
+   "answer": "WuXi AppTec",
+   "aliases": [
+    "WuXi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mindray",
+   "tier": 3
+  },
+  {
+   "answer": "BGI",
+   "aliases": [
+    "BGI Genomics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SMIC",
+   "tier": 3
+  },
+  {
+   "answer": "Hikvision",
+   "tier": 3
+  },
+  {
+   "answer": "Dahua",
+   "tier": 3
+  },
+  {
+   "answer": "BOE",
+   "aliases": [
+    "BOE Technology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unisoc",
+   "tier": 3
+  },
+  {
+   "answer": "HiSilicon",
+   "tier": 3
+  },
+  {
+   "answer": "Inspur",
+   "tier": 3
+  },
+  {
+   "answer": "SenseTime",
+   "tier": 3
+  },
+  {
+   "answer": "iFlytek",
+   "tier": 3
+  },
+  {
+   "answer": "Megvii",
+   "aliases": [
+    "Face++"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DeepSeek",
+   "tier": 3
+  },
+  {
+   "answer": "Moonshot AI",
+   "aliases": [
+    "Kimi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhipu AI",
+   "tier": 3
+  },
+  {
+   "answer": "Ctrip",
+   "aliases": [
+    "Trip.com"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qunar",
+   "tier": 3
+  },
+  {
+   "answer": "Ele.me",
+   "tier": 3
+  },
+  {
+   "answer": "Xiaohongshu",
+   "aliases": [
+    "RedNote",
+    "Little Red Book"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhihu",
+   "tier": 3
+  },
+  {
+   "answer": "Douban",
+   "tier": 3
+  },
+  {
+   "answer": "iQiyi",
+   "tier": 3
+  },
+  {
+   "answer": "Youku",
+   "tier": 3
+  },
+  {
+   "answer": "Tencent Video",
+   "tier": 3
+  },
+  {
+   "answer": "Kugou",
+   "tier": 3
+  },
+  {
+   "answer": "NetEase Music",
+   "tier": 3
+  },
+  {
+   "answer": "Perfect World",
+   "tier": 3
+  },
+  {
+   "answer": "Lilith Games",
+   "tier": 3
+  },
+  {
+   "answer": "Papergames",
+   "tier": 3
+  },
+  {
+   "answer": "Hypergryph",
+   "tier": 3
+  },
+  {
+   "answer": "Game Science",
+   "aliases": [
+    "Black Myth Wukong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shanda",
+   "tier": 3
+  },
+  {
+   "answer": "Giant Network",
+   "tier": 3
+  },
+  {
+   "answer": "37 Games",
+   "tier": 3
+  },
+  {
+   "answer": "Sohu",
+   "tier": 3
+  },
+  {
+   "answer": "Qihoo 360",
+   "aliases": [
+    "360"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kingsoft",
+   "tier": 3
+  },
+  {
+   "answer": "WPS",
+   "tier": 3
+  },
+  {
+   "answer": "Meizu",
+   "tier": 3
+  },
+  {
+   "answer": "Coolpad",
+   "tier": 3
+  },
+  {
+   "answer": "Tecno",
+   "aliases": [
+    "Transsion",
+    "Infinix",
+    "Itel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gionee",
+   "tier": 3
+  },
+  {
+   "answer": "Nubia",
+   "tier": 3
+  },
+  {
+   "answer": "Insta360",
+   "aliases": [
+    "Arashi Vision"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anker",
+   "aliases": [
+    "Anker Innovations",
+    "Soundcore",
+    "Eufy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ugreen",
+   "tier": 3
+  },
+  {
+   "answer": "Baseus",
+   "tier": 3
+  },
+  {
+   "answer": "Roborock",
+   "tier": 3
+  },
+  {
+   "answer": "Ecovacs",
+   "tier": 3
+  },
+  {
+   "answer": "Dreame",
+   "tier": 3
+  },
+  {
+   "answer": "Joyoung",
+   "tier": 3
+  },
+  {
+   "answer": "Supor",
+   "tier": 3
+  },
+  {
+   "answer": "Galanz",
+   "tier": 3
+  },
+  {
+   "answer": "Changhong",
+   "tier": 3
+  },
+  {
+   "answer": "Skyworth",
+   "tier": 3
+  },
+  {
+   "answer": "Konka",
+   "tier": 3
+  },
+  {
+   "answer": "Hualing",
+   "tier": 3
+  },
+  {
+   "answer": "Dongfeng",
+   "aliases": [
+    "Dongfeng Motor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FAW",
+   "aliases": [
+    "First Automobile Works",
+    "Hongqi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GAC",
+   "aliases": [
+    "GAC Motor",
+    "Trumpchi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Changan",
+   "tier": 3
+  },
+  {
+   "answer": "JAC",
+   "aliases": [
+    "JAC Motors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BAIC",
+   "tier": 3
+  },
+  {
+   "answer": "Foton",
+   "tier": 3
+  },
+  {
+   "answer": "Sinotruk",
+   "tier": 3
+  },
+  {
+   "answer": "Shacman",
+   "tier": 3
+  },
+  {
+   "answer": "Yutong",
+   "tier": 3
+  },
+  {
+   "answer": "King Long",
+   "tier": 3
+  },
+  {
+   "answer": "Leapmotor",
+   "tier": 3
+  },
+  {
+   "answer": "Aito",
+   "aliases": [
+    "Seres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wuling",
+   "aliases": [
+    "SGMW"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ora",
+   "tier": 3
+  },
+  {
+   "answer": "Yadea",
+   "tier": 3
+  },
+  {
+   "answer": "Niu",
+   "tier": 3
+  },
+  {
+   "answer": "Ninebot",
+   "aliases": [
+    "Segway-Ninebot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CRRC",
+   "tier": 3
+  },
+  {
+   "answer": "COMAC",
+   "tier": 3
+  },
+  {
+   "answer": "AVIC",
+   "tier": 3
+  },
+  {
+   "answer": "Sany",
+   "tier": 3
+  },
+  {
+   "answer": "XCMG",
+   "tier": 3
+  },
+  {
+   "answer": "Zoomlion",
+   "tier": 3
+  },
+  {
+   "answer": "LiuGong",
+   "tier": 3
+  },
+  {
+   "answer": "China State Construction",
+   "aliases": [
+    "CSCEC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Railway Group",
+   "aliases": [
+    "CREC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Railway Construction",
+   "aliases": [
+    "CRCC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Communications Construction",
+   "aliases": [
+    "CCCC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baosteel",
+   "aliases": [
+    "Baowu",
+    "China Baowu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ansteel",
+   "tier": 3
+  },
+  {
+   "answer": "Chalco",
+   "tier": 3
+  },
+  {
+   "answer": "Shenhua",
+   "aliases": [
+    "China Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Three Gorges",
+   "tier": 3
+  },
+  {
+   "answer": "China Southern Power Grid",
+   "tier": 3
+  },
+  {
+   "answer": "China Shipbuilding",
+   "aliases": [
+    "CSSC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lufax",
+   "tier": 3
+  },
+  {
+   "answer": "WeBank",
+   "tier": 3
+  },
+  {
+   "answer": "China Merchants Bank",
+   "tier": 3
+  },
+  {
+   "answer": "Bank of Communications",
+   "tier": 3
+  },
+  {
+   "answer": "Industrial Bank",
+   "tier": 3
+  },
+  {
+   "answer": "Postal Savings Bank of China",
+   "tier": 3
+  },
+  {
+   "answer": "China UnionPay",
+   "aliases": [
+    "UnionPay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong Stock Exchange",
+   "aliases": [
+    "HKEX"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xinhua",
+   "aliases": [
+    "Xinhua News Agency"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CCTV",
+   "aliases": [
+    "China Central Television"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CGTN",
+   "tier": 3
+  },
+  {
+   "answer": "South China Morning Post",
+   "aliases": [
+    "SCMP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TVB",
+   "tier": 3
+  },
+  {
+   "answer": "Shaw Brothers",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Harvest",
+   "tier": 3
+  },
+  {
+   "answer": "Emperor Group",
+   "tier": 3
+  },
+  {
+   "answer": "Cathay Dragon",
+   "aliases": [
+    "Dragonair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HK Express",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong Airlines",
+   "tier": 3
+  },
+  {
+   "answer": "Spring Airlines",
+   "tier": 3
+  },
+  {
+   "answer": "Sichuan Airlines",
+   "tier": 3
+  },
+  {
+   "answer": "Xiamen Airlines",
+   "tier": 3
+  },
+  {
+   "answer": "Shenzhou International",
+   "tier": 3
+  },
+  {
+   "answer": "Luxshare",
+   "tier": 3
+  },
+  {
+   "answer": "Goertek",
+   "tier": 3
+  },
+  {
+   "answer": "Sunny Optical",
+   "tier": 3
+  },
+  {
+   "answer": "Lens Technology",
+   "tier": 3
+  },
+  {
+   "answer": "Mobvoi",
+   "tier": 3
+  },
+  {
+   "answer": "Bianyifang",
+   "tier": 4
+  },
+  {
+   "answer": "Goubuli",
+   "tier": 4
+  },
+  {
+   "answer": "Hengshui Laobaigan",
+   "tier": 4
+  },
+  {
+   "answer": "Wangzhihe",
+   "tier": 4
+  },
+  {
+   "answer": "Zhang Xiaoquan",
+   "tier": 4
+  },
+  {
+   "answer": "Zhongshuge",
+   "tier": 4
+  },
+  {
+   "answer": "Seagull Watch",
+   "aliases": [
+    "Tianjin Seagull"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flying Pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Forever Bicycle",
+   "aliases": [
+    "Shanghai Forever"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phoenix Bicycle",
+   "tier": 4
+  },
+  {
+   "answer": "Hero Pen",
+   "tier": 4
+  },
+  {
+   "answer": "White Rabbit",
+   "aliases": [
+    "White Rabbit candy",
+    "Guanshengyuan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Warrior",
+   "aliases": [
+    "Huili"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Feiyue",
+   "tier": 4
+  },
+  {
+   "answer": "Double Happiness",
+   "tier": 4
+  },
+  {
+   "answer": "Quanjude",
+   "tier": 6,
+   "lore": "A Beijing roast duck company founded in 1864. Diners are handed a card with the serial number of the duck they are eating."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Samsung",
+   "aliases": [
+    "LG",
+    "Hyundai",
+    "Kia"
+   ],
+   "reason": "A South Korean company, not a Chinese one."
+  },
+  {
+   "answer": "Sony",
+   "aliases": [
+    "Toyota",
+    "Nintendo",
+    "Panasonic"
+   ],
+   "reason": "A Japanese company, not a Chinese one."
+  },
+  {
+   "answer": "China",
+   "aliases": [
+    "Beijing",
+    "Shanghai",
+    "Made in China",
+    "Factory"
+   ],
+   "reason": "A place or a label. Which company?"
+  }
+ ],
+ "section": "Companies"
+}

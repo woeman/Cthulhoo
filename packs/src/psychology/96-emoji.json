@@ -1,0 +1,1284 @@
+{
+ "id": "psychology-emoji",
+ "text": "Name an emoji.",
+ "category": "misc",
+ "flavor": "A little yellow face bobs up from the deep, grinning. It has been texting someone down there.",
+ "rules": "Any emoji you could send in a message, by what it shows or its usual name.",
+ "answers": [
+  {
+   "answer": "Smiley face",
+   "aliases": [
+    "Smiley",
+    "Smile",
+    "Smiling face",
+    "Happy face",
+    "Smilie",
+    "Smily",
+    "Slightly smiling face"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Laughing face",
+   "aliases": [
+    "Laughing",
+    "Crying laughing",
+    "Tears of joy",
+    "Face with tears of joy",
+    "Laughing crying",
+    "LOL face",
+    "Cry laughing",
+    "Laugh cry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heart",
+   "aliases": [
+    "Red heart",
+    "Love heart",
+    "Hart",
+    "Love",
+    "Hearts",
+    "Heart emoji"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thumbs up",
+   "aliases": [
+    "Thumb up",
+    "Like",
+    "Thums up"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heart eyes",
+   "aliases": [
+    "Love eyes",
+    "Smiling face with heart eyes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Poo",
+   "aliases": [
+    "Poop",
+    "Pile of poo",
+    "Poo emoji",
+    "Poop emoji",
+    "Smiling poo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crying face",
+   "aliases": [
+    "Crying",
+    "Sad crying",
+    "Sobbing",
+    "Loudly crying",
+    "Tears",
+    "Cry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sad face",
+   "aliases": [
+    "Sad",
+    "Frowning",
+    "Frown",
+    "Unhappy face",
+    "Disappointed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Winking face",
+   "aliases": [
+    "Wink",
+    "Winky face",
+    "Winking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Flame",
+    "Lit",
+    "Fire emoji"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Skull",
+   "aliases": [
+    "Skull emoji",
+    "Dead",
+    "Skeleton face"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Angry face",
+   "aliases": [
+    "Angry",
+    "Mad face",
+    "Mad",
+    "Red angry face",
+    "Pouting face",
+    "Grumpy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kissing face",
+   "aliases": [
+    "Kiss",
+    "Blowing a kiss",
+    "Face blowing a kiss",
+    "Kissy face",
+    "Kisses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tongue out",
+   "aliases": [
+    "Face with tongue",
+    "Cheeky face",
+    "Silly face",
+    "Zany face",
+    "Crazy face",
+    "Tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cool face",
+   "aliases": [
+    "Sunglasses face",
+    "Smiling face with sunglasses",
+    "Sunnies face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thinking face",
+   "aliases": [
+    "Thinking",
+    "Hmm",
+    "Hmmm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shocked face",
+   "aliases": [
+    "Surprised",
+    "Shocked",
+    "Open mouth",
+    "Gasp",
+    "Astonished",
+    "Wow face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scream face",
+   "aliases": [
+    "Screaming",
+    "Face screaming in fear",
+    "Scream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eye roll",
+   "aliases": [
+    "Rolling eyes",
+    "Face with rolling eyes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Upside-down face",
+   "aliases": [
+    "Upside down smiley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping face",
+   "aliases": [
+    "Sleepy",
+    "Sleeping",
+    "Zzz",
+    "Snoring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sick face",
+   "aliases": [
+    "Vomiting face",
+    "Vomit",
+    "Spewing",
+    "Green sick face",
+    "Nauseated",
+    "Thermometer face",
+    "Face mask",
+    "Mask face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nerd face",
+   "aliases": [
+    "Nerd",
+    "Glasses face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clown",
+   "aliases": [
+    "Clown face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost",
+   "tier": 2
+  },
+  {
+   "answer": "Alien",
+   "aliases": [
+    "Alien face",
+    "Space invader",
+    "Alien monster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robot",
+   "aliases": [
+    "Robot face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Devil",
+   "aliases": [
+    "Smiling devil",
+    "Purple devil",
+    "Imp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angel",
+   "aliases": [
+    "Halo face",
+    "Smiling face with halo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "See no evil",
+    "Hear no evil",
+    "Speak no evil",
+    "See-no-evil monkey",
+    "Monkey covering eyes",
+    "Three monkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dog face",
+    "Puppy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Cat face",
+    "Kitty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unicorn",
+   "tier": 2
+  },
+  {
+   "answer": "Pig",
+   "aliases": [
+    "Pig face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Panda",
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "tier": 2
+  },
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Honeybee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "tier": 2
+  },
+  {
+   "answer": "Shark",
+   "tier": 2
+  },
+  {
+   "answer": "Whale",
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Tropical fish",
+    "Blowfish",
+    "Pufferfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "tier": 2
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "T-rex",
+    "Sauropod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penguin",
+   "tier": 2
+  },
+  {
+   "answer": "Koala",
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroo",
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "tier": 2
+  },
+  {
+   "answer": "Turtle",
+   "tier": 2
+  },
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Tulip",
+    "Rose",
+    "Sunflower",
+    "Cherry blossom",
+    "Hibiscus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tree",
+   "aliases": [
+    "Palm tree",
+    "Christmas tree",
+    "Evergreen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cactus",
+   "tier": 2
+  },
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sunny",
+    "Sunshine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Crescent moon",
+    "Full moon",
+    "Moon face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star",
+   "aliases": [
+    "Stars",
+    "Sparkles",
+    "Glowing star",
+    "Shooting star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rainbow",
+   "tier": 2
+  },
+  {
+   "answer": "Cloud",
+   "aliases": [
+    "Rain cloud",
+    "Lightning",
+    "Thunder",
+    "Snowflake",
+    "Snowman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella",
+   "tier": 2
+  },
+  {
+   "answer": "Earth",
+   "aliases": [
+    "Globe",
+    "World"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "tier": 2
+  },
+  {
+   "answer": "Burger",
+   "aliases": [
+    "Hamburger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taco",
+   "tier": 2
+  },
+  {
+   "answer": "Hot dog",
+   "tier": 2
+  },
+  {
+   "answer": "Fries",
+   "aliases": [
+    "Chips",
+    "French fries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Soft serve"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake",
+   "aliases": [
+    "Birthday cake",
+    "Cupcake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Donut",
+   "aliases": [
+    "Doughnut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cookie",
+   "tier": 2
+  },
+  {
+   "answer": "Avocado",
+   "tier": 2
+  },
+  {
+   "answer": "Banana",
+   "tier": 2
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Red apple",
+    "Green apple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strawberry",
+   "tier": 2
+  },
+  {
+   "answer": "Watermelon",
+   "tier": 2
+  },
+  {
+   "answer": "Peach",
+   "tier": 2
+  },
+  {
+   "answer": "Eggplant",
+   "aliases": [
+    "Aubergine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cherries",
+   "aliases": [
+    "Cherry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Hot drink",
+    "Tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheese",
+   "tier": 2
+  },
+  {
+   "answer": "Popcorn",
+   "tier": 2
+  },
+  {
+   "answer": "Party popper",
+   "aliases": [
+    "Party",
+    "Tada",
+    "Celebration",
+    "Confetti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon",
+   "aliases": [
+    "Balloons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gift",
+   "aliases": [
+    "Present",
+    "Wrapped present"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crown",
+   "tier": 2
+  },
+  {
+   "answer": "Trophy",
+   "tier": 2
+  },
+  {
+   "answer": "Medal",
+   "aliases": [
+    "Gold medal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Football",
+   "aliases": [
+    "Soccer ball",
+    "Soccer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basketball",
+   "tier": 2
+  },
+  {
+   "answer": "Rugby ball",
+   "aliases": [
+    "Footy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tennis ball",
+   "aliases": [
+    "Tennis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Cricket bat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocket",
+   "tier": 2
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Racing car",
+    "Red car"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plane",
+   "aliases": [
+    "Aeroplane",
+    "Airplane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Mobile phone",
+    "Telephone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "tier": 2
+  },
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Alarm clock",
+    "Hourglass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Money bag",
+    "Dollar",
+    "Money with wings",
+    "Cash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hundred",
+   "aliases": [
+    "100 points",
+    "Hundred points",
+    "One hundred"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tick",
+   "aliases": [
+    "Check mark",
+    "Green tick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cross",
+   "aliases": [
+    "Red cross",
+    "X",
+    "Cross mark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Question mark",
+   "aliases": [
+    "Exclamation mark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clapping",
+   "aliases": [
+    "Clap",
+    "Clapping hands",
+    "Applause"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waving hand",
+   "aliases": [
+    "Wave",
+    "Waving",
+    "Hand wave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praying hands",
+   "aliases": [
+    "High five",
+    "Please",
+    "Thank you hands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ok hand",
+   "aliases": [
+    "OK",
+    "Okay hand",
+    "OK sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peace sign",
+   "aliases": [
+    "Peace",
+    "Victory hand",
+    "V sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fist bump",
+   "aliases": [
+    "Fist",
+    "Punch",
+    "Oncoming fist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muscle",
+   "aliases": [
+    "Flexed bicep",
+    "Strong arm",
+    "Bicep",
+    "Flex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raised hands",
+   "aliases": [
+    "Hands up",
+    "Raising hands",
+    "Hooray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrug",
+   "aliases": [
+    "Person shrugging",
+    "Shrugging"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Facepalm",
+   "aliases": [
+    "Person facepalming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyes",
+   "aliases": [
+    "Looking eyes",
+    "Side eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brain",
+   "tier": 2
+  },
+  {
+   "answer": "Lips",
+   "aliases": [
+    "Mouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Broken heart",
+   "tier": 2
+  },
+  {
+   "answer": "Blue heart",
+   "aliases": [
+    "Yellow heart",
+    "Green heart",
+    "Purple heart",
+    "Black heart",
+    "Orange heart",
+    "Pink heart",
+    "White heart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sparkling heart",
+   "aliases": [
+    "Two hearts",
+    "Growing heart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hug",
+   "aliases": [
+    "Hugging face",
+    "Hugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shush",
+   "aliases": [
+    "Shushing face",
+    "Zipper mouth",
+    "Zip mouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pleading face",
+   "aliases": [
+    "Puppy eyes",
+    "Pleading",
+    "Begging face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melting face",
+   "aliases": [
+    "Melting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mind blown",
+   "aliases": [
+    "Exploding head"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Partying face",
+   "aliases": [
+    "Party face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cowboy",
+   "aliases": [
+    "Cowboy face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot face",
+   "aliases": [
+    "Cold face",
+    "Freezing face",
+    "Sweating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grimacing",
+   "aliases": [
+    "Grimace",
+    "Awkward face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neutral face",
+   "aliases": [
+    "Expressionless",
+    "Blank face",
+    "Straight face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smirk",
+   "aliases": [
+    "Smirking face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money face",
+   "aliases": [
+    "Money-mouth face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Star struck",
+   "aliases": [
+    "Starry eyes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salute",
+   "aliases": [
+    "Saluting face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yawning face",
+   "aliases": [
+    "Yawn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lying face",
+   "aliases": [
+    "Pinocchio face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flag",
+   "aliases": [
+    "Australian flag",
+    "Flags",
+    "Chequered flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Book",
+   "aliases": [
+    "Books"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pencil",
+   "aliases": [
+    "Pen",
+    "Paintbrush",
+    "Crayon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music note",
+   "aliases": [
+    "Musical note",
+    "Notes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guitar",
+   "aliases": [
+    "Microphone",
+    "Headphones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Idea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bomb",
+   "aliases": [
+    "Explosion",
+    "Boom",
+    "Collision"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lock",
+   "aliases": [
+    "Key"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House",
+   "aliases": [
+    "Home"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Castle",
+   "tier": 2
+  },
+  {
+   "answer": "Tent",
+   "aliases": [
+    "Camping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bed",
+   "tier": 2
+  },
+  {
+   "answer": "Toilet",
+   "tier": 2
+  },
+  {
+   "answer": "Baby",
+   "tier": 2
+  },
+  {
+   "answer": "Santa",
+   "aliases": [
+    "Father Christmas",
+    "Mrs Claus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Jack-o'-lantern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bunny",
+   "aliases": [
+    "Rabbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mermaid",
+   "tier": 2
+  },
+  {
+   "answer": "Fairy",
+   "tier": 2
+  },
+  {
+   "answer": "Superhero",
+   "tier": 2
+  },
+  {
+   "answer": "Zombie",
+   "tier": 2
+  },
+  {
+   "answer": "Vampire",
+   "tier": 2
+  },
+  {
+   "answer": "Genie",
+   "tier": 2
+  },
+  {
+   "answer": "Wizard",
+   "aliases": [
+    "Mage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ninja",
+   "tier": 2
+  },
+  {
+   "answer": "Pinched fingers",
+   "aliases": [
+    "Italian hand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Troll",
+   "tier": 3
+  },
+  {
+   "answer": "Mammoth",
+   "tier": 3
+  },
+  {
+   "answer": "Dodo",
+   "tier": 3
+  },
+  {
+   "answer": "Jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Coral",
+   "tier": 3
+  },
+  {
+   "answer": "Lotus",
+   "tier": 3
+  },
+  {
+   "answer": "Bubble tea",
+   "aliases": [
+    "Boba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dumpling",
+   "tier": 3
+  },
+  {
+   "answer": "Fortune cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Moon cake",
+   "tier": 3
+  },
+  {
+   "answer": "Boomerang",
+   "tier": 3
+  },
+  {
+   "answer": "Piñata",
+   "tier": 3
+  },
+  {
+   "answer": "Nesting dolls",
+   "aliases": [
+    "Matryoshka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kite",
+   "tier": 3
+  },
+  {
+   "answer": "Yo-yo",
+   "tier": 3
+  },
+  {
+   "answer": "Teddy bear",
+   "tier": 3
+  },
+  {
+   "answer": "Crystal ball",
+   "tier": 3
+  },
+  {
+   "answer": "Magic wand",
+   "tier": 3
+  },
+  {
+   "answer": "Joystick",
+   "aliases": [
+    "Video game",
+    "Game controller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abacus",
+   "tier": 3
+  },
+  {
+   "answer": "Microbe",
+   "aliases": [
+    "Germ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DNA",
+   "tier": 3
+  },
+  {
+   "answer": "Moai",
+   "aliases": [
+    "Easter Island head",
+    "Stone face"
+   ],
+   "tier": 6,
+   "lore": "The stone-head emoji shows a moai of Rapa Nui; nearly 1,000 of these giant statues stand on Easter Island."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hashtag",
+   "aliases": [
+    "Hash",
+    "Selfie"
+   ],
+   "reason": "Things you post, not emoji pictures."
+  }
+ ],
+ "section": "Everyday mind"
+}

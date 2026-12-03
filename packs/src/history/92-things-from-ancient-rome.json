@@ -1,0 +1,1040 @@
+{
+ "id": "history-things-from-ancient-rome",
+ "text": "Name something from ancient Rome that is not an emperor or a god.",
+ "category": "history",
+ "flavor": "Marble, bread and circuses, legions marching into the mist. All roads lead somewhere, and one leads down.",
+ "rules": "Any place, building, object, word, custom, office, event or non-emperor person from ancient Rome and its empire.",
+ "answers": [
+  {
+   "answer": "Julius Caesar",
+   "aliases": [
+    "Caesar",
+    "Julius Ceasar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Colosseum",
+   "aliases": [
+    "Coliseum",
+    "Flavian Amphitheatre",
+    "Colloseum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gladiator",
+   "aliases": [
+    "Gladiators",
+    "Gladiatorial games"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Senate",
+   "aliases": [
+    "Roman Senate",
+    "Senator",
+    "Senators"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toga",
+   "aliases": [
+    "Togas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Legion",
+   "aliases": [
+    "Legions",
+    "Legionary",
+    "Legionnaire",
+    "Roman legion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aqueduct",
+   "aliases": [
+    "Aqueducts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pompeii",
+   "tier": 1
+  },
+  {
+   "answer": "Latin",
+   "tier": 1
+  },
+  {
+   "answer": "Roman numerals",
+   "aliases": [
+    "Numerals"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chariot race",
+   "aliases": [
+    "Chariot",
+    "Chariot racing",
+    "Chariots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Forum",
+   "aliases": [
+    "Roman Forum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pantheon",
+   "tier": 2
+  },
+  {
+   "answer": "Circus Maximus",
+   "tier": 2
+  },
+  {
+   "answer": "Appian Way",
+   "aliases": [
+    "Via Appia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roman roads",
+   "aliases": [
+    "Roads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hadrian's Wall",
+   "tier": 2
+  },
+  {
+   "answer": "Baths",
+   "aliases": [
+    "Roman baths",
+    "Bathhouse",
+    "Thermae",
+    "Baths of Caracalla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Villa",
+   "aliases": [
+    "Villas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosaic",
+   "aliases": [
+    "Mosaics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amphitheatre",
+   "aliases": [
+    "Amphitheater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Consul",
+   "aliases": [
+    "Consuls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Republic",
+   "aliases": [
+    "Roman Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centurion",
+   "aliases": [
+    "Centurions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spartacus",
+   "tier": 2
+  },
+  {
+   "answer": "Cicero",
+   "tier": 2
+  },
+  {
+   "answer": "Mark Antony",
+   "aliases": [
+    "Marc Antony",
+    "Antony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pompey",
+   "aliases": [
+    "Pompey the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brutus",
+   "tier": 2
+  },
+  {
+   "answer": "Cleopatra",
+   "tier": 2
+  },
+  {
+   "answer": "Romulus and Remus",
+   "aliases": [
+    "Romulus",
+    "Remus",
+    "She-wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hannibal",
+   "tier": 2
+  },
+  {
+   "answer": "Punic Wars",
+   "aliases": [
+    "Punic War"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carthage",
+   "tier": 2
+  },
+  {
+   "answer": "Vesuvius",
+   "aliases": [
+    "Eruption of Vesuvius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herculaneum",
+   "tier": 2
+  },
+  {
+   "answer": "Ides of March",
+   "tier": 2
+  },
+  {
+   "answer": "SPQR",
+   "tier": 2
+  },
+  {
+   "answer": "Laurel wreath",
+   "aliases": [
+    "Laurel crown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tunic",
+   "aliases": [
+    "Tunics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandals",
+   "tier": 3
+  },
+  {
+   "answer": "Testudo",
+   "aliases": [
+    "Tortoise formation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ballista",
+   "aliases": [
+    "Catapult",
+    "Onager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shield",
+   "aliases": [
+    "Scutum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gladius",
+   "aliases": [
+    "Sword"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pilum",
+   "aliases": [
+    "Javelin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vestal Virgins",
+   "aliases": [
+    "Vestals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slave",
+   "aliases": [
+    "Slaves",
+    "Slavery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bread and circuses",
+   "aliases": [
+    "Panem et circenses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arch of Constantine",
+   "aliases": [
+    "Triumphal arch",
+    "Arch of Titus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trajan's Column",
+   "tier": 2
+  },
+  {
+   "answer": "Palatine Hill",
+   "aliases": [
+    "Palatine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seven hills of Rome",
+   "aliases": [
+    "Seven hills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capitoline Hill",
+   "aliases": [
+    "Capitol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiber",
+   "aliases": [
+    "River Tiber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ostia",
+   "tier": 3
+  },
+  {
+   "answer": "Castel Sant'Angelo",
+   "aliases": [
+    "Hadrian's Mausoleum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Domus Aurea",
+   "aliases": [
+    "Golden House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ara Pacis",
+   "tier": 3
+  },
+  {
+   "answer": "Theatre of Marcellus",
+   "tier": 3
+  },
+  {
+   "answer": "Catacombs",
+   "tier": 3
+  },
+  {
+   "answer": "Cloaca Maxima",
+   "tier": 3
+  },
+  {
+   "answer": "Rubicon",
+   "aliases": [
+    "Crossing the Rubicon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pont du Gard",
+   "tier": 3
+  },
+  {
+   "answer": "Segovia aqueduct",
+   "tier": 3
+  },
+  {
+   "answer": "Bath",
+   "aliases": [
+    "Aquae Sulis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Londinium",
+   "tier": 3
+  },
+  {
+   "answer": "Antonine Wall",
+   "tier": 3
+  },
+  {
+   "answer": "Vindolanda",
+   "aliases": [
+    "Vindolanda tablets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishbourne",
+   "tier": 3
+  },
+  {
+   "answer": "Masada",
+   "tier": 3
+  },
+  {
+   "answer": "Leptis Magna",
+   "tier": 3
+  },
+  {
+   "answer": "Ephesus",
+   "tier": 3
+  },
+  {
+   "answer": "Jerash",
+   "aliases": [
+    "Gerasa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nîmes",
+   "aliases": [
+    "Maison Carrée"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arles",
+   "tier": 3
+  },
+  {
+   "answer": "Hispania",
+   "aliases": [
+    "Gaul",
+    "Britannia",
+    "Germania"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Province",
+   "aliases": [
+    "Provinces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Praetorian Guard",
+   "aliases": [
+    "Praetorians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lictor",
+   "aliases": [
+    "Fasces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tribune",
+   "aliases": [
+    "Tribunes",
+    "Tribune of the plebs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Praetor",
+   "tier": 3
+  },
+  {
+   "answer": "Quaestor",
+   "tier": 3
+  },
+  {
+   "answer": "Aedile",
+   "tier": 3
+  },
+  {
+   "answer": "Censor",
+   "tier": 3
+  },
+  {
+   "answer": "Dictator",
+   "tier": 3
+  },
+  {
+   "answer": "Patrician",
+   "aliases": [
+    "Patricians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plebeian",
+   "aliases": [
+    "Plebeians",
+    "Plebs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paterfamilias",
+   "tier": 3
+  },
+  {
+   "answer": "Freedman",
+   "aliases": [
+    "Freedmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twelve Tables",
+   "tier": 3
+  },
+  {
+   "answer": "Roman law",
+   "tier": 3
+  },
+  {
+   "answer": "Basilica",
+   "tier": 3
+  },
+  {
+   "answer": "Insula",
+   "aliases": [
+    "Insulae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atrium",
+   "tier": 3
+  },
+  {
+   "answer": "Hypocaust",
+   "tier": 3
+  },
+  {
+   "answer": "Concrete",
+   "aliases": [
+    "Roman concrete"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arch",
+   "aliases": [
+    "Arches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dome",
+   "tier": 3
+  },
+  {
+   "answer": "Stola",
+   "tier": 3
+  },
+  {
+   "answer": "Lorica",
+   "aliases": [
+    "Lorica segmentata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eagle",
+   "aliases": [
+    "Aquila",
+    "Legion eagle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cohort",
+   "aliases": [
+    "Century",
+    "Contubernium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Auxiliaries",
+   "aliases": [
+    "Auxilia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Triumph",
+   "aliases": [
+    "Roman triumph"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garum",
+   "aliases": [
+    "Fish sauce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amphora",
+   "aliases": [
+    "Amphorae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Denarius",
+   "aliases": [
+    "Sestertius",
+    "Aureus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mile",
+   "aliases": [
+    "Milestone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calendar",
+   "aliases": [
+    "Julian calendar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saturnalia",
+   "tier": 3
+  },
+  {
+   "answer": "Lupercalia",
+   "tier": 3
+  },
+  {
+   "answer": "Mithraism",
+   "aliases": [
+    "Mithraeum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Retiarius",
+   "aliases": [
+    "Murmillo",
+    "Secutor",
+    "Thraex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thumbs down",
+   "aliases": [
+    "Pollice verso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Circus",
+   "aliases": [
+    "Hippodrome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strigil",
+   "tier": 3
+  },
+  {
+   "answer": "Wax tablet",
+   "aliases": [
+    "Stylus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scroll",
+   "aliases": [
+    "Papyrus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virgil",
+   "aliases": [
+    "Vergil",
+    "Aeneid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ovid",
+   "tier": 3
+  },
+  {
+   "answer": "Horace",
+   "tier": 3
+  },
+  {
+   "answer": "Livy",
+   "tier": 3
+  },
+  {
+   "answer": "Tacitus",
+   "tier": 3
+  },
+  {
+   "answer": "Pliny the Elder",
+   "tier": 3
+  },
+  {
+   "answer": "Pliny the Younger",
+   "tier": 3
+  },
+  {
+   "answer": "Seneca",
+   "tier": 3
+  },
+  {
+   "answer": "Cato",
+   "aliases": [
+    "Cato the Elder",
+    "Cato the Younger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scipio",
+   "aliases": [
+    "Scipio Africanus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sulla",
+   "tier": 3
+  },
+  {
+   "answer": "Marius",
+   "tier": 3
+  },
+  {
+   "answer": "Crassus",
+   "tier": 3
+  },
+  {
+   "answer": "Agrippa",
+   "tier": 3
+  },
+  {
+   "answer": "Boudica",
+   "aliases": [
+    "Boudicca",
+    "Boadicea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vercingetorix",
+   "tier": 3
+  },
+  {
+   "answer": "Arminius",
+   "tier": 3
+  },
+  {
+   "answer": "Gracchi",
+   "aliases": [
+    "Tiberius Gracchus",
+    "Gaius Gracchus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cincinnatus",
+   "tier": 3
+  },
+  {
+   "answer": "Juvenal",
+   "tier": 3
+  },
+  {
+   "answer": "Catullus",
+   "tier": 3
+  },
+  {
+   "answer": "Vitruvius",
+   "tier": 3
+  },
+  {
+   "answer": "Galen",
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemy",
+   "tier": 3
+  },
+  {
+   "answer": "Plutarch",
+   "tier": 3
+  },
+  {
+   "answer": "Suetonius",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Paul",
+   "aliases": [
+    "Paul the Apostle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pontius Pilate",
+   "aliases": [
+    "Pilate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cannae",
+   "aliases": [
+    "Cannae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Actium",
+   "aliases": [
+    "Actium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teutoburg Forest",
+   "aliases": [
+    "Battle of the Teutoburg Forest",
+    "Varian disaster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sack of Rome",
+   "tier": 3
+  },
+  {
+   "answer": "Great Fire of Rome",
+   "tier": 3
+  },
+  {
+   "answer": "Fall of Rome",
+   "aliases": [
+    "Fall of the Roman Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pax Romana",
+   "tier": 3
+  },
+  {
+   "answer": "Byzantine Empire",
+   "aliases": [
+    "Eastern Roman Empire",
+    "Byzantium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Constantinople",
+   "tier": 3
+  },
+  {
+   "answer": "Ludi Romani",
+   "tier": 4
+  },
+  {
+   "answer": "Naumachia",
+   "tier": 4
+  },
+  {
+   "answer": "Venationes",
+   "aliases": [
+    "Venatio"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Damnatio memoriae",
+   "tier": 4
+  },
+  {
+   "answer": "Cursus honorum",
+   "tier": 4
+  },
+  {
+   "answer": "Sibylline Books",
+   "tier": 4
+  },
+  {
+   "answer": "Pontifex Maximus",
+   "tier": 4
+  },
+  {
+   "answer": "Tabula Peutingeriana",
+   "aliases": [
+    "Peutinger Table"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Monte Testaccio",
+   "tier": 4
+  },
+  {
+   "answer": "Lapis Niger",
+   "tier": 4
+  },
+  {
+   "answer": "Mouth of Truth",
+   "aliases": [
+    "Bocca della Verità"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lycurgus Cup",
+   "tier": 6,
+   "lore": "A 4th-century Roman glass cup that looks green in reflected light but glows red when lit from inside, thanks to tiny particles of gold and silver."
+  },
+  {
+   "answer": "Vindolanda birthday invitation",
+   "aliases": [
+    "Claudia Severa"
+   ],
+   "tier": 6,
+   "lore": "A wooden tablet from about AD 100 in which Claudia Severa invites her friend to a birthday party, among the oldest known Latin writing by a woman."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Augustus",
+   "aliases": [
+    "Nero",
+    "Caligula",
+    "Hadrian",
+    "Trajan",
+    "Marcus Aurelius",
+    "Constantine",
+    "Tiberius",
+    "Claudius",
+    "Commodus"
+   ],
+   "reason": "An emperor, or ruler of Rome. The deep wants anything else."
+  },
+  {
+   "answer": "Jupiter",
+   "aliases": [
+    "Mars",
+    "Venus",
+    "Neptune",
+    "Minerva",
+    "Juno",
+    "Mercury",
+    "Apollo",
+    "Diana",
+    "Vulcan"
+   ],
+   "reason": "A Roman god. The deep wants anything but."
+  },
+  {
+   "answer": "Rome",
+   "aliases": [
+    "Italy",
+    "Romans",
+    "Roman"
+   ],
+   "reason": "Something from it, please. The deep wants a thing, a place or a person."
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Pasta",
+    "Spaghetti",
+    "Gelato"
+   ],
+   "reason": "From much later Italy, not ancient Rome."
+  }
+ ],
+ "section": "Ancient worlds"
+}

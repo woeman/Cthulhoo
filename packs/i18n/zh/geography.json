@@ -42,6 +42,18 @@
    "text": "说出一条山脉。",
    "rules": "任何有名字的山脉或山丘链，大小都算，包括海底山脊和其他星球上的山脉。名字后面加不加\"山脉\"（Mountains/Range）都可以。单座山峰不算。"
   },
+  "geography-former-capitals": {
+   "text": "说出一座曾经是首都的城市。",
+   "rules": "任何曾是某个国家、王国或帝国的首都、但现在已不是的真实城市。"
+  },
+  "geography-nordic-cities": {
+   "text": "说出一个北欧国家的城市或城镇。",
+   "rules": "任何位于挪威、瑞典、丹麦、芬兰、冰岛，或法罗群岛、格陵兰、奥兰群岛的真实城市或城镇。"
+  },
+  "geography-brazilian-cities": {
+   "text": "说出一座巴西城市。",
+   "rules": "任何巴西的真实城市或大城镇，带不带重音符号都可以。"
+  },
   "geography-volcanoes": {
    "text": "说出一座火山。",
    "rules": "任何有名字的火山，活火山、休眠火山或早已熄灭的都算，在陆地上、海底或其他星球上都算。加不加\"山\"（Mount）或\"火山\"（Volcano）都可以。从来不是火山的山不算。"
@@ -361,6 +373,34 @@
   "geography-freshwater-fish": {
    "text": "说出一种淡水鱼。",
    "rules": "一生全部或部分时间生活在淡水中的任何鱼，包括河鱼、湖鱼、观赏鱼和养殖鱼。"
+  },
+  "geography-canyons-and-gorges": {
+   "text": "说出一个峡谷。",
+   "rules": "地球上任何真实的有名峡谷、峡谷、沟壑或裂谷，或其他星球上的著名峡谷。"
+  },
+  "geography-capes-and-headlands": {
+   "text": "说出一个海角、岬角或岬。",
+   "rules": "世界任何海岸上真实的有名海角、尖角、岬或半岛突出部。"
+  },
+  "geography-glaciers": {
+   "text": "说出一条冰川或一个冰盖。",
+   "rules": "地球上任何真实的有名冰川、冰盖、冰帽或冰架。"
+  },
+  "geography-gulfs": {
+   "text": "说出一个海湾。",
+   "rules": "世界上任何真实的海湾，带不带“湾”字都可以。"
+  },
+  "geography-australian-islands": {
+   "text": "说出一个澳大利亚的岛屿。",
+   "rules": "任何属于澳大利亚或其领地的真实岛屿，包括港湾和珊瑚礁上的小岛。"
+  },
+  "geography-caribbean-islands": {
+   "text": "说出一个加勒比海的岛屿。",
+   "rules": "任何位于加勒比海或附近巴哈马、特克斯和凯科斯、百慕大一带的真实岛屿或群岛。"
+  },
+  "geography-landforms": {
+   "text": "说出一种地形。",
+   "rules": "任何陆地或海岸的自然形态，比如山、山谷、岛屿或海滩。"
   }
  }
 }

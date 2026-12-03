@@ -1,0 +1,812 @@
+{
+ "id": "anatomy-gym-things",
+ "text": "Name something you would find at a gym.",
+ "category": "sport",
+ "flavor": "Iron clangs in the deep. Something enormous is doing reps down there, and it never skips leg day.",
+ "rules": "Any equipment, exercise, person or everyday thing you would find at a gym or fitness centre, by its usual name.",
+ "answers": [
+  {
+   "answer": "Treadmill",
+   "aliases": [
+    "Treadmills",
+    "Running machine",
+    "Tredmill",
+    "Treadmil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Weights",
+   "aliases": [
+    "Weight",
+    "Free weights",
+    "Weight plates",
+    "Plates",
+    "Wieghts",
+    "Waits"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dumbbells",
+   "aliases": [
+    "Dumbbell",
+    "Dumbells",
+    "Dumbell",
+    "Hand weights"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Barbell",
+   "aliases": [
+    "Barbells",
+    "Bar",
+    "Olympic bar",
+    "Barbel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Exercise bike",
+   "aliases": [
+    "Stationary bike",
+    "Spin bike",
+    "Bike",
+    "Exercise bicycle",
+    "Cycling machine",
+    "Spin bikes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rowing machine",
+   "aliases": [
+    "Rower",
+    "Erg",
+    "Ergo",
+    "Row machine",
+    "Rowing machines"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Mirrow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yoga mat",
+   "aliases": [
+    "Mat",
+    "Mats",
+    "Exercise mat",
+    "Gym mat",
+    "Yoga mats"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Water",
+    "Drink bottle",
+    "Bubbler",
+    "Water fountain"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Personal trainer",
+   "aliases": [
+    "Trainer",
+    "PT",
+    "Coach",
+    "Instructor",
+    "Fitness instructor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Towels",
+    "Sweat towel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bench",
+   "aliases": [
+    "Weight bench",
+    "Bench press",
+    "Benches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squat rack",
+   "aliases": [
+    "Power rack",
+    "Rack",
+    "Squat cage",
+    "Smith machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kettlebell",
+   "aliases": [
+    "Kettlebells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cross trainer",
+   "aliases": [
+    "Elliptical",
+    "Elliptical machine",
+    "Elliptical trainer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stair climber",
+   "aliases": [
+    "Stairmaster",
+    "Stepper",
+    "Step machine",
+    "Stair machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cable machine",
+   "aliases": [
+    "Cables",
+    "Cable crossover",
+    "Lat pulldown",
+    "Pulley machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leg press",
+   "aliases": [
+    "Leg press machine",
+    "Leg extension",
+    "Leg curl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pull-up bar",
+   "aliases": [
+    "Chin-up bar",
+    "Pull-ups",
+    "Chin-ups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skipping rope",
+   "aliases": [
+    "Jump rope",
+    "Skipping",
+    "Rope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine ball",
+   "aliases": [
+    "Med ball",
+    "Slam ball",
+    "Wall ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exercise ball",
+   "aliases": [
+    "Swiss ball",
+    "Fit ball",
+    "Stability ball",
+    "Gym ball",
+    "Yoga ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Resistance bands",
+   "aliases": [
+    "Resistance band",
+    "Bands",
+    "Therabands",
+    "Theraband",
+    "Exercise bands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foam roller",
+   "aliases": [
+    "Foam rollers",
+    "Roller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Punching bag",
+   "aliases": [
+    "Boxing bag",
+    "Heavy bag",
+    "Punch bag",
+    "Speed bag",
+    "Boxing gloves",
+    "Gloves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle ropes",
+   "aliases": [
+    "Battle rope",
+    "Ropes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plyo box",
+   "aliases": [
+    "Box jumps",
+    "Jump box",
+    "Step",
+    "Aerobics step"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lockers",
+   "aliases": [
+    "Locker",
+    "Change rooms",
+    "Changing rooms",
+    "Locker room",
+    "Change room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Showers",
+   "aliases": [
+    "Shower",
+    "Sauna",
+    "Steam room",
+    "Spa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool",
+   "aliases": [
+    "Swimming pool",
+    "Lap pool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reception",
+   "aliases": [
+    "Front desk",
+    "Membership card",
+    "Swipe card",
+    "Key tag",
+    "Check-in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Classes",
+   "aliases": [
+    "Group classes",
+    "Spin class",
+    "Spin",
+    "Zumba",
+    "Pilates",
+    "Yoga",
+    "Body Pump",
+    "Boxing class",
+    "HIIT",
+    "Aerobics",
+    "Step class",
+    "CrossFit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Speakers",
+    "Headphones",
+    "Earbuds",
+    "Playlist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TV",
+   "aliases": [
+    "TVs",
+    "Screens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweat",
+   "aliases": [
+    "Sweating",
+    "Sweaty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gym bag",
+   "aliases": [
+    "Bag",
+    "Backpack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gym clothes",
+   "aliases": [
+    "Activewear",
+    "Leggings",
+    "Shorts",
+    "Singlet",
+    "Tank top",
+    "Sports bra",
+    "Trainers",
+    "Runners",
+    "Sneakers",
+    "Joggers",
+    "Lifting shoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Protein shake",
+   "aliases": [
+    "Protein",
+    "Protein powder",
+    "Shaker",
+    "Shaker bottle",
+    "Smoothie",
+    "Pre-workout",
+    "Energy drink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chalk",
+   "aliases": [
+    "Lifting chalk",
+    "Chalk bucket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifting belt",
+   "aliases": [
+    "Weight belt",
+    "Belt",
+    "Wrist wraps",
+    "Straps",
+    "Lifting straps",
+    "Knee sleeves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clips",
+   "aliases": [
+    "Collars",
+    "Barbell clips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gym equipment",
+   "aliases": [
+    "Machines",
+    "Weight machines",
+    "Equipment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifting",
+   "aliases": [
+    "Weightlifting",
+    "Powerlifting",
+    "Bodybuilding",
+    "Lifters",
+    "Gym bros",
+    "Gym junkies",
+    "Bodybuilders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Push-ups",
+   "aliases": [
+    "Press-ups",
+    "Sit-ups",
+    "Crunches",
+    "Squats",
+    "Lunges",
+    "Burpees",
+    "Planks",
+    "Deadlifts",
+    "Star jumps",
+    "Jumping jacks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Scale",
+    "Weighing scale",
+    "Body fat scale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wipes",
+   "aliases": [
+    "Spray bottle",
+    "Disinfectant",
+    "Cleaning spray",
+    "Paper towel",
+    "Hand sanitiser",
+    "Hand sanitizer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clock",
+   "aliases": [
+    "Timer",
+    "Stopwatch",
+    "Interval timer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whiteboard",
+   "aliases": [
+    "Workout of the day",
+    "WOD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Posters",
+   "aliases": [
+    "Motivational posters",
+    "Signs",
+    "Gym rules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vending machine",
+   "aliases": [
+    "Snacks",
+    "Protein bars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber floor",
+   "aliases": [
+    "Rubber flooring",
+    "Gym floor",
+    "Turf",
+    "Sled track"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sled",
+   "aliases": [
+    "Prowler",
+    "Tyre",
+    "Tire",
+    "Tyre flip",
+    "Sledgehammer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rings",
+   "aliases": [
+    "Gymnastic rings",
+    "TRX",
+    "Suspension trainer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ab roller",
+   "aliases": [
+    "Ab wheel",
+    "Sit-up bench",
+    "Decline bench"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heart rate monitor",
+   "aliases": [
+    "Fitness tracker",
+    "Smartwatch",
+    "Apple Watch",
+    "Fitbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing ring",
+   "aliases": [
+    "Ring",
+    "Octagon",
+    "Wrestling mat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stretching area",
+   "aliases": [
+    "Stretch zone",
+    "Stretching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Members",
+   "aliases": [
+    "People",
+    "Gym goers",
+    "Gym members"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hex bar",
+   "aliases": [
+    "Trap bar",
+    "EZ bar",
+    "EZ curl bar",
+    "Curl bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Preacher curl",
+   "aliases": [
+    "Preacher bench"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hack squat",
+   "aliases": [
+    "Pendulum squat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pec deck",
+   "aliases": [
+    "Chest fly machine",
+    "Butterfly machine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hip thrust machine",
+   "aliases": [
+    "Glute bridge",
+    "Glute machine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Assault bike",
+   "aliases": [
+    "Air bike",
+    "Echo bike",
+    "Fan bike"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski erg",
+   "tier": 3
+  },
+  {
+   "answer": "Bulgarian bag",
+   "aliases": [
+    "Sandbag",
+    "Sandbags"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vibration plate",
+   "aliases": [
+    "Power plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inversion table",
+   "aliases": [
+    "Back extension",
+    "Roman chair",
+    "GHD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calf raise machine",
+   "aliases": [
+    "Calf raise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dip station",
+   "aliases": [
+    "Dip bars",
+    "Parallel bars",
+    "Dips"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Landmine",
+   "aliases": [
+    "Landmine attachment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spotter",
+   "aliases": [
+    "Spotting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chalk dust",
+   "tier": 3
+  },
+  {
+   "answer": "Body pump bars",
+   "aliases": [
+    "Body pump weights",
+    "Les Mills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "InBody",
+   "aliases": [
+    "Body composition scan",
+    "Body scan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice bath",
+   "aliases": [
+    "Cold plunge",
+    "Recovery room"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Massage chair",
+   "aliases": [
+    "Massage gun",
+    "Theragun",
+    "Massage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grunting",
+   "aliases": [
+    "Clanging",
+    "Loud music"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bumper plates",
+   "aliases": [
+    "Rubber plates",
+    "Change plates",
+    "Fractional plates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wobble board",
+   "aliases": [
+    "Balance board",
+    "Bosu ball",
+    "BOSU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agility ladder",
+   "aliases": [
+    "Cones",
+    "Hurdles",
+    "Speed ladder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trampoline",
+   "aliases": [
+    "Mini trampoline",
+    "Rebounder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Climbing wall",
+   "aliases": [
+    "Rope climb",
+    "Climbing rope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Physio",
+   "aliases": [
+    "Physiotherapist",
+    "Nutritionist",
+    "Dietitian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indian clubs",
+   "tier": 6,
+   "lore": "Heavy wooden bottle-shaped clubs swung in circles, popular in Victorian gyms after British soldiers brought the exercise back from India."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gymnastics",
+   "aliases": [
+    "Gym class",
+    "PE",
+    "Sport"
+   ],
+   "reason": "Close, but that is school sport, not the gym down the road."
+  }
+ ],
+ "section": "Health"
+}

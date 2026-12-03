@@ -42,6 +42,10 @@
    "text": "说出一个英语从法语借来的词或短语。",
    "rules": "任何英语从法语借来并仍在使用的词或短语，带不带重音符号都可以。"
   },
+  "languages-words-starting-with-z": {
+   "text": "说出一个以Z开头的英语单词。",
+   "rules": "任何以字母Z开头的真实英语单词（不是名字）。复数和其他词形算同一个词。"
+  },
   "languages-japanese-loanwords": {
    "text": "说出一个英语从日语借来的词。",
    "rules": "任何如今英语使用者在用的日语词，从食物到武术。"
@@ -361,6 +365,42 @@
   "languages-words-from-norse": {
    "text": "说出一个英语从维京人或其他斯堪的纳维亚语言得来的词。",
    "rules": "任何来自古诺尔斯语，或来自挪威语、瑞典语、丹麦语或冰岛语的英语词。"
+  },
+  "languages-irregular-plurals": {
+   "text": "说出一个复数不规则的名词，比如 mouse 和 mice。",
+   "rules": "任何复数不是简单加 -s 或 -es 构成的英语名词。说单数或复数都可以。"
+  },
+  "languages-irregular-verbs": {
+   "text": "说出一个英语不规则动词，比如 go 和 went。",
+   "rules": "任何过去式或过去分词不是简单加 -ed 的英语动词。说出任何一种形式都可以。"
+  },
+  "languages-contractions": {
+   "text": "说出一个缩略词，比如 can't 这种带撇号的缩写。",
+   "rules": "任何把单词合并缩短、通常带撇号的英语缩略形式。撇号可以省略。"
+  },
+  "languages-interjections": {
+   "text": "说出一个感叹词，比如 wow 或 ouch。",
+   "rules": "任何单独使用、表达惊讶、疼痛、喜悦、厌恶或其他情绪的英语单词或短促喊声。拼写可以宽松一些。"
+  },
+  "languages-compound-words": {
+   "text": "说出一个复合词，比如由两个词合成一个词的 sunflower。",
+   "rules": "任何由两个完整单词连成一个词、中间没有空格或连字符的英语单词。"
+  },
+  "languages-reduplicated-words": {
+   "text": "说出一个叠词，比如 zigzag 或 helter-skelter。",
+   "rules": "任何通过完全重复、押韵或改变元音来重复一个词或音而构成的英语词或词组。连字符和空格不影响。"
+  },
+  "languages-silent-letter-words": {
+   "text": "说出一个含有不发音字母的英语单词。",
+   "rules": "任何含有一个写出来却不发音的字母的普通英语单词，比如 knee 里的 k。复数和其他词形都算。"
+  },
+  "languages-ough-words": {
+   "text": "说出一个含有“ough”的英语单词。",
+   "rules": "任何在任意位置拼写中连续含有 o-u-g-h 的英语单词。"
+  },
+  "languages-rhymes-with-sea": {
+   "text": "说出一个与 sea 押韵的英语单词。",
+   "rules": "任何以重读“ee”音结尾的真实英语单词，比如 agree。名字和短语不算，拼写必须准确。"
   }
  }
 }

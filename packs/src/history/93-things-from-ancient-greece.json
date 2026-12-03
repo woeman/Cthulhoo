@@ -1,0 +1,1301 @@
+{
+ "id": "history-things-from-ancient-greece",
+ "text": "Name something from ancient Greece that is not a god, a myth or a philosopher.",
+ "category": "history",
+ "flavor": "White columns on a wine-dark sea. The oracle once spoke of the deep, and then fell very quiet.",
+ "rules": "Any real place, building, object, word, custom, event or person from ancient Greece, except gods, myths and philosophers.",
+ "answers": [
+  {
+   "answer": "Olympic Games",
+   "aliases": [
+    "Olympics",
+    "Ancient Olympics",
+    "Olympic",
+    "Olympiad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parthenon",
+   "tier": 1
+  },
+  {
+   "answer": "Acropolis",
+   "tier": 1
+  },
+  {
+   "answer": "Democracy",
+   "tier": 1
+  },
+  {
+   "answer": "Sparta",
+   "aliases": [
+    "Spartans",
+    "Spartan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Athens",
+   "aliases": [
+    "Athenians",
+    "Athenian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alexander the Great",
+   "aliases": [
+    "Alexander",
+    "Alexander of Macedon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Theatre",
+   "aliases": [
+    "Greek theatre",
+    "Theater",
+    "Amphitheatre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marathon",
+   "aliases": [
+    "Battle of Marathon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Temple",
+   "aliases": [
+    "Temples",
+    "Greek temple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Column",
+   "aliases": [
+    "Columns",
+    "Pillar",
+    "Doric",
+    "Ionic",
+    "Corinthian",
+    "Doric column",
+    "Ionic column",
+    "Corinthian column"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amphora",
+   "aliases": [
+    "Amphorae",
+    "Amphoras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vase",
+   "aliases": [
+    "Vases",
+    "Greek vase",
+    "Pottery",
+    "Urn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoplite",
+   "aliases": [
+    "Hoplites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phalanx",
+   "tier": 2
+  },
+  {
+   "answer": "Trireme",
+   "aliases": [
+    "Triremes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agora",
+   "tier": 2
+  },
+  {
+   "answer": "Oracle of Delphi",
+   "aliases": [
+    "Delphi",
+    "Oracle",
+    "Pythia",
+    "Delphic Oracle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olympia",
+   "tier": 2
+  },
+  {
+   "answer": "Corinth",
+   "tier": 2
+  },
+  {
+   "answer": "Thebes",
+   "tier": 2
+  },
+  {
+   "answer": "Macedonia",
+   "aliases": [
+    "Macedon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crete",
+   "aliases": [
+    "Minoans",
+    "Minoan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mycenae",
+   "aliases": [
+    "Mycenaeans",
+    "Mycenaean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knossos",
+   "aliases": [
+    "Palace of Knossos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "City-state",
+   "aliases": [
+    "Polis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Thermopylae",
+   "aliases": [
+    "Thermopylae",
+    "The 300",
+    "300 Spartans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leonidas",
+   "aliases": [
+    "King Leonidas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Salamis",
+   "aliases": [
+    "Salamis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peloponnesian War",
+   "tier": 2
+  },
+  {
+   "answer": "Persian Wars",
+   "aliases": [
+    "Greco-Persian Wars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pericles",
+   "tier": 2
+  },
+  {
+   "answer": "Homer",
+   "tier": 2
+  },
+  {
+   "answer": "Iliad",
+   "tier": 2
+  },
+  {
+   "answer": "Odyssey",
+   "tier": 2
+  },
+  {
+   "answer": "Hippocrates",
+   "aliases": [
+    "Hippocratic Oath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archimedes",
+   "aliases": [
+    "Eureka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pythagoras",
+   "aliases": [
+    "Pythagoras' theorem",
+    "Pythagorean theorem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Euclid",
+   "tier": 2
+  },
+  {
+   "answer": "Herodotus",
+   "tier": 2
+  },
+  {
+   "answer": "Aesop",
+   "aliases": [
+    "Aesop's Fables"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sappho",
+   "tier": 2
+  },
+  {
+   "answer": "Sophocles",
+   "tier": 2
+  },
+  {
+   "answer": "Euripides",
+   "tier": 2
+  },
+  {
+   "answer": "Aeschylus",
+   "tier": 2
+  },
+  {
+   "answer": "Aristophanes",
+   "tier": 2
+  },
+  {
+   "answer": "Tragedy",
+   "aliases": [
+    "Comedy",
+    "Greek tragedy",
+    "Greek comedy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chorus",
+   "aliases": [
+    "Greek chorus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mask",
+   "aliases": [
+    "Masks",
+    "Theatre masks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tunic",
+   "aliases": [
+    "Chiton",
+    "Peplos",
+    "Himation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandals",
+   "tier": 2
+  },
+  {
+   "answer": "Olive oil",
+   "aliases": [
+    "Olives",
+    "Olive wreath",
+    "Laurel wreath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Discus",
+   "aliases": [
+    "Discus throw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Javelin",
+   "tier": 2
+  },
+  {
+   "answer": "Wrestling",
+   "aliases": [
+    "Pankration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greek alphabet",
+   "aliases": [
+    "Alpha",
+    "Beta",
+    "Omega"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gymnasium",
+   "tier": 2
+  },
+  {
+   "answer": "Stadium",
+   "aliases": [
+    "Stadion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colossus of Rhodes",
+   "tier": 2
+  },
+  {
+   "answer": "Statue of Zeus at Olympia",
+   "tier": 2
+  },
+  {
+   "answer": "Temple of Artemis",
+   "tier": 2
+  },
+  {
+   "answer": "Lighthouse of Alexandria",
+   "aliases": [
+    "Pharos",
+    "Pharos of Alexandria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mausoleum at Halicarnassus",
+   "aliases": [
+    "Mausoleum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Library of Alexandria",
+   "tier": 2
+  },
+  {
+   "answer": "Alexandria",
+   "tier": 2
+  },
+  {
+   "answer": "Rhodes",
+   "tier": 3
+  },
+  {
+   "answer": "Syracuse",
+   "tier": 3
+  },
+  {
+   "answer": "Argos",
+   "tier": 3
+  },
+  {
+   "answer": "Delos",
+   "tier": 3
+  },
+  {
+   "answer": "Ephesus",
+   "tier": 3
+  },
+  {
+   "answer": "Miletus",
+   "tier": 3
+  },
+  {
+   "answer": "Halicarnassus",
+   "tier": 3
+  },
+  {
+   "answer": "Epidaurus",
+   "aliases": [
+    "Theatre of Epidaurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dodona",
+   "tier": 3
+  },
+  {
+   "answer": "Eleusis",
+   "aliases": [
+    "Eleusinian Mysteries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erechtheion",
+   "aliases": [
+    "Erechtheum",
+    "Caryatids",
+    "Caryatid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Temple of Hephaestus",
+   "aliases": [
+    "Hephaisteion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Temple of Poseidon",
+   "aliases": [
+    "Sounion",
+    "Cape Sounion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Propylaea",
+   "aliases": [
+    "Propylaia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pnyx",
+   "tier": 3
+  },
+  {
+   "answer": "Kerameikos",
+   "tier": 3
+  },
+  {
+   "answer": "Long Walls",
+   "tier": 3
+  },
+  {
+   "answer": "Piraeus",
+   "tier": 3
+  },
+  {
+   "answer": "Lion Gate",
+   "tier": 3
+  },
+  {
+   "answer": "Mask of Agamemnon",
+   "tier": 3
+  },
+  {
+   "answer": "Antikythera mechanism",
+   "tier": 3
+  },
+  {
+   "answer": "Venus de Milo",
+   "aliases": [
+    "Aphrodite of Milos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winged Victory of Samothrace",
+   "aliases": [
+    "Nike of Samothrace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Discobolus",
+   "aliases": [
+    "Discus Thrower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elgin Marbles",
+   "aliases": [
+    "Parthenon Marbles",
+    "Parthenon frieze"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kouros",
+   "aliases": [
+    "Kore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Riace bronzes",
+   "aliases": [
+    "Riace Warriors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charioteer of Delphi",
+   "aliases": [
+    "Delphi Charioteer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phidias",
+   "aliases": [
+    "Pheidias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Praxiteles",
+   "tier": 3
+  },
+  {
+   "answer": "Myron",
+   "tier": 3
+  },
+  {
+   "answer": "Ictinus",
+   "aliases": [
+    "Iktinos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Draco",
+   "aliases": [
+    "Draconian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solon",
+   "tier": 3
+  },
+  {
+   "answer": "Cleisthenes",
+   "tier": 3
+  },
+  {
+   "answer": "Themistocles",
+   "tier": 3
+  },
+  {
+   "answer": "Alcibiades",
+   "tier": 3
+  },
+  {
+   "answer": "Miltiades",
+   "tier": 3
+  },
+  {
+   "answer": "Pheidippides",
+   "aliases": [
+    "Philippides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip II of Macedon",
+   "aliases": [
+    "Philip II",
+    "Philip of Macedon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olympias",
+   "tier": 3
+  },
+  {
+   "answer": "Hephaestion",
+   "tier": 3
+  },
+  {
+   "answer": "Bucephalus",
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemy",
+   "aliases": [
+    "Ptolemy I",
+    "Ptolemies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleopatra",
+   "tier": 3
+  },
+  {
+   "answer": "Seleucus",
+   "aliases": [
+    "Seleucid Empire",
+    "Seleucids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyrrhus",
+   "aliases": [
+    "Pyrrhic victory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galen",
+   "tier": 3
+  },
+  {
+   "answer": "Eratosthenes",
+   "tier": 3
+  },
+  {
+   "answer": "Archimedes' screw",
+   "tier": 3
+  },
+  {
+   "answer": "Hero of Alexandria",
+   "aliases": [
+    "Aeolipile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aristarchus",
+   "tier": 3
+  },
+  {
+   "answer": "Hipparchus",
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemy the astronomer",
+   "aliases": [
+    "Claudius Ptolemy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thucydides",
+   "tier": 3
+  },
+  {
+   "answer": "Xenophon",
+   "tier": 3
+  },
+  {
+   "answer": "Plutarch",
+   "tier": 3
+  },
+  {
+   "answer": "Pindar",
+   "tier": 3
+  },
+  {
+   "answer": "Hesiod",
+   "tier": 3
+  },
+  {
+   "answer": "Menander",
+   "tier": 3
+  },
+  {
+   "answer": "Strategos",
+   "aliases": [
+    "Strategoi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archon",
+   "aliases": [
+    "Archons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ostracism",
+   "aliases": [
+    "Ostracon",
+    "Ostraka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ecclesia",
+   "aliases": [
+    "Assembly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boule",
+   "tier": 3
+  },
+  {
+   "answer": "Helots",
+   "aliases": [
+    "Helot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ephors",
+   "aliases": [
+    "Ephor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agoge",
+   "tier": 3
+  },
+  {
+   "answer": "Symposium",
+   "tier": 3
+  },
+  {
+   "answer": "Kylix",
+   "aliases": [
+    "Krater",
+    "Hydria",
+    "Lekythos",
+    "Oinochoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black-figure",
+   "aliases": [
+    "Red-figure",
+    "Black figure pottery",
+    "Red figure pottery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drachma",
+   "aliases": [
+    "Obol",
+    "Owl coin",
+    "Tetradrachm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Talent",
+   "tier": 3
+  },
+  {
+   "answer": "Hoplon",
+   "aliases": [
+    "Aspis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corinthian helmet",
+   "tier": 3
+  },
+  {
+   "answer": "Xiphos",
+   "aliases": [
+    "Kopis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sarissa",
+   "tier": 3
+  },
+  {
+   "answer": "Stoa",
+   "aliases": [
+    "Painted Stoa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lyre",
+   "aliases": [
+    "Kithara",
+    "Aulos",
+    "Pan pipes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pentathlon",
+   "tier": 3
+  },
+  {
+   "answer": "Stadion race",
+   "tier": 3
+  },
+  {
+   "answer": "Chariot racing",
+   "aliases": [
+    "Hippodrome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Panathenaic Games",
+   "aliases": [
+    "Panathenaia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pythian Games",
+   "tier": 3
+  },
+  {
+   "answer": "Isthmian Games",
+   "tier": 3
+  },
+  {
+   "answer": "Nemean Games",
+   "tier": 3
+  },
+  {
+   "answer": "Olympic truce",
+   "aliases": [
+    "Ekecheiria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Plataea",
+   "aliases": [
+    "Plataea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Chaeronea",
+   "aliases": [
+    "Chaeronea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Gaugamela",
+   "aliases": [
+    "Gaugamela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Issus",
+   "aliases": [
+    "Issus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delian League",
+   "tier": 3
+  },
+  {
+   "answer": "Peloponnesian League",
+   "tier": 3
+  },
+  {
+   "answer": "Sacred Band of Thebes",
+   "aliases": [
+    "Sacred Band"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hellenistic",
+   "aliases": [
+    "Hellenistic period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Koine Greek",
+   "aliases": [
+    "Koine",
+    "Ancient Greek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linear B",
+   "aliases": [
+    "Linear A"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thera",
+   "aliases": [
+    "Akrotiri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phaistos Disc",
+   "aliases": [
+    "Phaistos"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mycenaean tholos",
+   "aliases": [
+    "Tholos",
+    "Treasury of Atreus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vergina",
+   "aliases": [
+    "Aigai"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pella",
+   "tier": 4
+  },
+  {
+   "answer": "Megara",
+   "tier": 4
+  },
+  {
+   "answer": "Aegina",
+   "tier": 4
+  },
+  {
+   "answer": "Samos",
+   "tier": 4
+  },
+  {
+   "answer": "Paestum",
+   "aliases": [
+    "Poseidonia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Agrigento",
+   "aliases": [
+    "Akragas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Selinunte",
+   "aliases": [
+    "Selinus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Segesta",
+   "tier": 4
+  },
+  {
+   "answer": "Massalia",
+   "tier": 4
+  },
+  {
+   "answer": "Cyrene",
+   "tier": 4
+  },
+  {
+   "answer": "Naucratis",
+   "tier": 5
+  },
+  {
+   "answer": "Byzantium",
+   "tier": 4
+  },
+  {
+   "answer": "Troy",
+   "aliases": [
+    "Ilion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Klepsydra",
+   "aliases": [
+    "Water clock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Metic",
+   "aliases": [
+    "Metics"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thetes",
+   "aliases": [
+    "Zeugitai",
+    "Hippeis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Perioeci",
+   "aliases": [
+    "Perioikoi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Krypteia",
+   "tier": 5
+  },
+  {
+   "answer": "Hoplitodromos",
+   "tier": 5
+  },
+  {
+   "answer": "Diaulos",
+   "tier": 5
+  },
+  {
+   "answer": "Dolichos",
+   "tier": 5
+  },
+  {
+   "answer": "Hellanodikai",
+   "tier": 5
+  },
+  {
+   "answer": "Peplos Kore",
+   "tier": 5
+  },
+  {
+   "answer": "Kritios Boy",
+   "tier": 5
+  },
+  {
+   "answer": "Euphronios Krater",
+   "tier": 5
+  },
+  {
+   "answer": "Francois Vase",
+   "tier": 5
+  },
+  {
+   "answer": "Exekias",
+   "tier": 5
+  },
+  {
+   "answer": "Polykleitos",
+   "aliases": [
+    "Polyclitus",
+    "Doryphoros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lysippos",
+   "aliases": [
+    "Lysippus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zeuxis",
+   "tier": 5
+  },
+  {
+   "answer": "Apelles",
+   "tier": 4
+  },
+  {
+   "answer": "Callimachus",
+   "tier": 4
+  },
+  {
+   "answer": "Theocritus",
+   "tier": 4
+  },
+  {
+   "answer": "Herophilus",
+   "tier": 5
+  },
+  {
+   "answer": "Aspasia",
+   "tier": 4
+  },
+  {
+   "answer": "Hypatia",
+   "tier": 4
+  },
+  {
+   "answer": "Agnodice",
+   "tier": 5
+  },
+  {
+   "answer": "Gorgo",
+   "aliases": [
+    "Queen Gorgo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Artemisia",
+   "aliases": [
+    "Artemisia of Caria"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Telesilla",
+   "tier": 5
+  },
+  {
+   "answer": "Milo of Croton",
+   "tier": 4
+  },
+  {
+   "answer": "Diagoras of Rhodes",
+   "tier": 5
+  },
+  {
+   "answer": "Leonidas of Rhodes",
+   "tier": 5
+  },
+  {
+   "answer": "Theagenes of Thasos",
+   "tier": 5
+  },
+  {
+   "answer": "Coroebus",
+   "tier": 5
+  },
+  {
+   "answer": "Cynisca",
+   "aliases": [
+    "Kyniska"
+   ],
+   "tier": 6,
+   "lore": "A Spartan princess who became the first woman to win at the Olympics, in chariot racing in 396 BC. She owned and trained the horses."
+  },
+  {
+   "answer": "Kleroterion",
+   "tier": 6,
+   "lore": "A slotted stone machine that Athenians used to pick jurors and officials at random, using coloured balls dropped down a tube."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Zeus",
+   "aliases": [
+    "Athena",
+    "Apollo",
+    "Poseidon",
+    "Hera",
+    "Hades",
+    "Aphrodite",
+    "Ares",
+    "Hermes",
+    "Artemis",
+    "Dionysus"
+   ],
+   "reason": "A god. The deep wants anything but."
+  },
+  {
+   "answer": "Hercules",
+   "aliases": [
+    "Heracles",
+    "Achilles",
+    "Perseus",
+    "Theseus",
+    "Odysseus",
+    "Medusa",
+    "Minotaur",
+    "Pegasus",
+    "Jason",
+    "Helen of Troy",
+    "Trojan Horse"
+   ],
+   "reason": "A figure from myth. The deep wants something real."
+  },
+  {
+   "answer": "Socrates",
+   "aliases": [
+    "Plato",
+    "Aristotle",
+    "Diogenes",
+    "Epicurus"
+   ],
+   "reason": "A philosopher. The deep wants anyone else."
+  },
+  {
+   "answer": "Greece",
+   "aliases": [
+    "Greek",
+    "Greeks",
+    "Ancient Greece"
+   ],
+   "reason": "Something from it, please."
+  },
+  {
+   "answer": "Feta",
+   "aliases": [
+    "Souvlaki",
+    "Gyros",
+    "Moussaka",
+    "Baklava",
+    "Tzatziki",
+    "Ouzo"
+   ],
+   "reason": "Greek, but from much later, not ancient times."
+  },
+  {
+   "answer": "Colosseum",
+   "aliases": [
+    "Gladiator",
+    "Toga",
+    "Julius Caesar"
+   ],
+   "reason": "That is from ancient Rome, not Greece."
+  }
+ ],
+ "section": "Ancient worlds"
+}

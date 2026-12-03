@@ -1,0 +1,724 @@
+{
+ "id": "economics-gold-coin-buys",
+ "text": "Name something you could buy with a gold coin ($1 or $2).",
+ "category": "misc",
+ "flavor": "One gold coin, warm from your pocket. Down here, it buys a lot less than it used to.",
+ "rules": "Anything that you can often buy in Australia for $2 or less, or that is paid for with a gold coin.",
+ "answers": [
+  {
+   "answer": "Lollies",
+   "aliases": [
+    "Lolly",
+    "Candy",
+    "Sweets",
+    "Mixed lollies",
+    "Lolly bag",
+    "Lollie",
+    "Lollys",
+    "Chupa Chups",
+    "Lollipop",
+    "Freddo",
+    "Freddo Frog",
+    "Caramello Koala",
+    "Redskins",
+    "Milko",
+    "Chomp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice block",
+   "aliases": [
+    "Icy pole",
+    "Ice pole",
+    "Paddle Pop",
+    "Zooper Dooper",
+    "Ice lolly",
+    "Sunny boy",
+    "Calippo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chips",
+   "aliases": [
+    "Packet of chips",
+    "Small chips",
+    "Chippies",
+    "Crisps",
+    "Chip"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drink",
+   "aliases": [
+    "Water",
+    "Bottle of water",
+    "Soft drink",
+    "Can of soft drink",
+    "Juice",
+    "Popper",
+    "Juice box",
+    "Poppa",
+    "Milk",
+    "Chocolate milk",
+    "Coke",
+    "Soda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gold coin donation",
+   "aliases": [
+    "Donation",
+    "Mufti day",
+    "Free dress day",
+    "Charity",
+    "Donate",
+    "Gold coin day",
+    "Casual clothes day"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pencil",
+   "aliases": [
+    "Pen",
+    "Eraser",
+    "Rubber",
+    "Sharpener",
+    "Ruler",
+    "Pencils",
+    "Pensil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sausage sizzle",
+   "aliases": [
+    "Sausage in bread",
+    "Snag",
+    "Sausage",
+    "Democracy sausage",
+    "Bunnings snag",
+    "Snag in bread"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stickers",
+   "aliases": [
+    "Sticker",
+    "Sticker sheet",
+    "Sticky label"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bread roll",
+   "aliases": [
+    "Roll",
+    "Bun",
+    "Bread",
+    "Muffin",
+    "Pastry",
+    "Croissant",
+    "Cookie",
+    "Biscuit",
+    "Donut",
+    "Doughnut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Banana",
+    "Apple",
+    "Orange",
+    "Pear",
+    "Mandarin",
+    "Fruit cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate bar",
+   "aliases": [
+    "Chocolate",
+    "Small chocolate",
+    "Kit Kat",
+    "Mars bar",
+    "Cherry Ripe",
+    "Crunchie",
+    "Picnic",
+    "Twirl",
+    "Chocolate frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gum",
+   "aliases": [
+    "Chewing gum",
+    "Bubble gum",
+    "Mints",
+    "Tic Tacs",
+    "Minties",
+    "Gumm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raffle ticket",
+   "aliases": [
+    "Raffle",
+    "Ticket",
+    "Tickets",
+    "Lucky dip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trolley",
+   "aliases": [
+    "Shopping trolley",
+    "Trolley coin",
+    "Unlock a trolley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Locker",
+   "aliases": [
+    "Coin locker",
+    "Swimming pool locker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parking",
+   "aliases": [
+    "Parking meter",
+    "Parking for an hour",
+    "Meter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vending machine snack",
+   "aliases": [
+    "Vending machine",
+    "Machine snack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Claw machine",
+   "aliases": [
+    "Arcade game",
+    "Arcade",
+    "Crane game",
+    "Gumball machine",
+    "Gumball",
+    "Capsule toy",
+    "Toy from a machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bouncy ball",
+   "aliases": [
+    "Rubber ball",
+    "Super ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon",
+   "aliases": [
+    "Balloons",
+    "Party balloon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream cone",
+   "aliases": [
+    "Soft serve",
+    "Cone",
+    "Small ice cream",
+    "Ice cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fries",
+   "aliases": [
+    "Small fries",
+    "Hot chips",
+    "Chips from the canteen",
+    "Potato cake",
+    "Scallop",
+    "Dim sim",
+    "Dimmy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slushie",
+   "aliases": [
+    "Slurpee",
+    "Slushy",
+    "Frozen Coke",
+    "Icee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newspaper",
+   "aliases": [
+    "Paper",
+    "Magazine",
+    "Comic",
+    "Puzzle book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus ticket",
+   "aliases": [
+    "Train ticket",
+    "Concession fare",
+    "Fare",
+    "Bus fare",
+    "Kids fare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bag",
+   "aliases": [
+    "Shopping bag",
+    "Plastic bag",
+    "Reusable bag",
+    "Green bag",
+    "Bag for life"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car wash",
+   "aliases": [
+    "Coin car wash",
+    "Air for tyres",
+    "Vacuum at the car wash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washing machine",
+   "aliases": [
+    "Laundromat",
+    "Dryer",
+    "Load of washing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shower",
+   "aliases": [
+    "Beach shower",
+    "Hot shower at a campsite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postage stamp",
+   "aliases": [
+    "Stamp",
+    "Stamps",
+    "Postcard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Op shop clothes",
+   "aliases": [
+    "Second-hand book",
+    "Book from an op shop",
+    "Op shop",
+    "Charity shop",
+    "Garage sale toy",
+    "Garage sale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plant",
+   "aliases": [
+    "Seedling",
+    "Seedlings",
+    "Seeds",
+    "Packet of seeds",
+    "Punnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cupcake",
+   "aliases": [
+    "Cake",
+    "Slice",
+    "Brownie",
+    "Bake sale",
+    "Cake stall",
+    "Lamington",
+    "Fairy bread",
+    "Honey joy",
+    "Chocolate crackle",
+    "Patty cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fizzer",
+   "aliases": [
+    "Sherbet",
+    "Sherbet cone",
+    "Wizz Fizz",
+    "Warhead",
+    "Sour straps",
+    "Sour worms",
+    "Snakes",
+    "Jelly snakes",
+    "Gummy bears"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair tie",
+   "aliases": [
+    "Hair ties",
+    "Hair clip",
+    "Scrunchie",
+    "Bobby pins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batteries",
+   "aliases": [
+    "Battery",
+    "AA battery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandaid",
+   "aliases": [
+    "Bandaids",
+    "Plaster",
+    "Plasters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lip balm",
+   "aliases": [
+    "Chapstick",
+    "Lip gloss",
+    "Pawpaw ointment",
+    "Lucas Papaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Pocket tissues",
+    "Tissue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Toothpaste",
+    "Floss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card",
+   "aliases": [
+    "Greeting card",
+    "Birthday card",
+    "Trading card",
+    "Pokémon card",
+    "Footy card",
+    "Footy cards",
+    "Trading cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Notebook",
+   "aliases": [
+    "Exercise book",
+    "Notepad",
+    "Sketchbook",
+    "Colouring book",
+    "Coloring book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glue stick",
+   "aliases": [
+    "Sticky tape",
+    "Tape",
+    "Blu Tack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marbles",
+   "aliases": [
+    "Marble",
+    "Jacks",
+    "Yo-yo",
+    "Spinning top",
+    "Playing cards",
+    "Deck of cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water pistol",
+   "aliases": [
+    "Bubbles",
+    "Bubble wand",
+    "Chalk",
+    "Sidewalk chalk",
+    "Glow stick",
+    "Glowsticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Party popper",
+   "aliases": [
+    "Party hat",
+    "Party bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bookmark",
+   "aliases": [
+    "Key ring",
+    "Badge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charity wristband",
+   "aliases": [
+    "Wristband",
+    "Charity pin",
+    "Red Nose",
+    "Daffodil",
+    "Legacy badge",
+    "Remembrance poppy",
+    "Poppy",
+    "Badge for charity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bucket of balls",
+   "aliases": [
+    "Range balls",
+    "Golf balls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ride",
+   "aliases": [
+    "Pony ride",
+    "Kiddie ride",
+    "Coin ride",
+    "Merry-go-round ride",
+    "Carousel ride"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishing bait",
+   "aliases": [
+    "Bait",
+    "Worms",
+    "Pilchards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Public toilet",
+   "aliases": [
+    "Coin toilet",
+    "Pay toilet",
+    "Toilet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telescope at a lookout",
+   "aliases": [
+    "Coin telescope",
+    "Binoculars at a lookout",
+    "Viewer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fortune teller machine",
+   "aliases": [
+    "Wishing well",
+    "Wishing fountain",
+    "Fountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pool entry",
+   "aliases": [
+    "Swimming pool entry",
+    "Kids pool entry",
+    "Pool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Library fine",
+   "aliases": [
+    "Overdue book",
+    "Library printing",
+    "Printing",
+    "Photocopy",
+    "Photocopying"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phone call",
+   "aliases": [
+    "Payphone",
+    "Phone box"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crumpet",
+   "aliases": [
+    "English muffin",
+    "Pikelet",
+    "Pancake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vegemite toast",
+   "aliases": [
+    "Toast",
+    "Cheese toastie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fairy floss",
+   "aliases": [
+    "Cotton candy",
+    "Toffee apple",
+    "Popcorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sachet",
+   "aliases": [
+    "Sauce sachet",
+    "Tomato sauce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pack of pegs",
+   "aliases": [
+    "Pegs",
+    "Clothes pegs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Dishcloth",
+    "Scourer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Light globe",
+   "aliases": [
+    "Candle",
+    "Tea light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rubber band",
+   "aliases": [
+    "Elastic band",
+    "Rubber bands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Envelope",
+   "aliases": [
+    "Envelopes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elongated coin",
+   "aliases": [
+    "Penny press",
+    "Squished coin",
+    "Pressed penny",
+    "Souvenir coin"
+   ],
+   "tier": 6,
+   "lore": "Souvenir penny press machines squash a coin into a long oval stamped with a picture. Elongated coins took off at the 1893 Chicago World's Fair."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Laptop",
+    "Car",
+    "House"
+   ],
+   "reason": "way more than a gold coin"
+  },
+  {
+   "answer": "Pocket money",
+   "reason": "that's the money, not what it buys"
+  }
+ ],
+ "section": "Everyday economics"
+}
