@@ -1,0 +1,822 @@
+/* The Free Dive and the Drowned Archive. The screen is the abyss with an engraved
+   layer over it (canvas.fd-ink) and as few words as possible on top. Words keep
+   a little clear water round them (--reserve) so they read over any drawing. */
+
+/* ------------------------------------------------------------ the screen */
+
+.fd-screen {
+  padding: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: none;
+}
+
+.fd-screen > * {
+  max-width: none;
+}
+
+.fd-screen [hidden] {
+  display: none !important;
+}
+
+.fd-ink {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.fd-vista {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.fd-card__window {
+  display: block;
+  width: min(100%, 26rem);
+  height: min(30vh, 16rem);
+  object-fit: cover;
+  object-position: 70% 88%;
+  margin-bottom: calc(-1 * var(--space-5));
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse at 60% 60%, #000 45%, transparent 72%);
+  mask-image: radial-gradient(ellipse at 60% 60%, #000 45%, transparent 72%);
+}
+
+.archive-well {
+  height: 13rem;
+  margin: 0 0 var(--space-4);
+  overflow: hidden;
+  border-radius: 50% 50% 4px 4px / 22% 22% 4px 4px;
+  background: radial-gradient(ellipse at 50% 60%, #12262b, #030608 78%);
+  box-shadow: inset 0 0 40px #000, 0 0 0 1px var(--color-rule-soft);
+}
+
+.archive-papers {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 70%;
+  opacity: 0.9;
+  animation: archive-drift 21s var(--ease-drift) infinite alternate;
+}
+
+@keyframes archive-drift {
+  from {
+    transform: scale(1.05) translateY(2%);
+  }
+  to {
+    transform: scale(1.12) translateY(-3%) rotate(-1deg);
+  }
+}
+
+.fd-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.fd-bar > * {
+  pointer-events: auto;
+}
+
+.fd-bar__title {
+  flex: 1;
+  text-align: center;
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps-wide);
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+  pointer-events: none;
+  text-shadow: 0 0 8px var(--reserve);
+}
+
+.fd-bar__end {
+  display: flex;
+  align-items: center;
+}
+
+.fd-bar .icon-btn {
+  background: radial-gradient(closest-side, var(--reserve) 55%, transparent);
+}
+
+.btn.fd-surface {
+  min-height: 44px;
+  padding: 0 var(--space-4);
+  background: var(--reserve);
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+}
+
+.fd-surface__arrow {
+  display: inline-block;
+  font-family: var(--font-text);
+}
+
+.fd-surface.beckon {
+  animation: fd-beckon 7s var(--ease-drift) infinite;
+}
+
+@keyframes fd-beckon {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow: 0 0 18px 4px var(--color-glow-soft);
+  }
+}
+
+.fd-depth {
+  position: absolute;
+  left: var(--space-4);
+  bottom: calc(var(--space-4) + env(safe-area-inset-bottom));
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+  text-shadow: 0 0 10px var(--reserve), 0 0 2px var(--reserve);
+}
+
+.fd-depth__line {
+  font-family: var(--font-log);
+  font-size: var(--step-3);
+  letter-spacing: var(--tracking-log);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+  line-height: 1;
+}
+
+.fd-depth__unit {
+  font-size: var(--step-0);
+  color: var(--color-ink-muted);
+}
+
+.fd-depth__zone {
+  margin-top: var(--space-1);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.fd-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 26%;
+  transform: translateX(-50%);
+  width: min(26rem, calc(100% - 2 * var(--space-5)));
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  text-align: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-0);
+  color: var(--color-ink-muted);
+  background: var(--reserve);
+  border-radius: var(--radius-tag);
+  pointer-events: none;
+  transition: opacity 1.4s var(--ease-surface);
+  z-index: 2;
+}
+
+.fd-hint.gone {
+  opacity: 0;
+}
+
+/* the zone's name, rising once as you cross into it */
+.fd-banner {
+  position: absolute;
+  left: 50%;
+  top: 18%;
+  transform: translateX(-50%);
+  width: min(30rem, calc(100% - 2 * var(--space-5)));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  text-shadow: 0 0 12px var(--reserve), 0 0 3px var(--reserve);
+}
+
+.fd-banner.on {
+  animation: fd-banner 6s var(--ease-surface) both;
+}
+
+@keyframes fd-banner {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 14px);
+    filter: blur(3px);
+  }
+  18%,
+  70% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+    filter: blur(2px);
+  }
+}
+
+.fd-banner__depth {
+  font-family: var(--font-log);
+  font-size: var(--step--1);
+  letter-spacing: var(--tracking-log);
+  color: var(--color-ink-muted);
+}
+
+.fd-banner__name {
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step-3);
+  line-height: var(--leading-tight);
+  color: var(--color-glow);
+}
+
+.fd-banner__epi {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-0);
+  color: var(--color-ink);
+  max-width: 26rem;
+}
+
+/* a creature's words */
+.fd-whisper {
+  position: absolute;
+  left: 50%;
+  bottom: calc(18% + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(28rem, calc(100% - 2 * var(--space-5)));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  background: radial-gradient(closest-side, var(--reserve) 40%, transparent 100%);
+}
+
+.fd-whisper.on {
+  animation: fd-whisper 1.6s var(--ease-surface) both;
+}
+
+.fd-whisper:not(.on) {
+  transition: opacity 1.6s var(--ease-surface);
+}
+
+@keyframes fd-whisper {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+    letter-spacing: 0.06em;
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    letter-spacing: 0;
+  }
+}
+
+.fd-whisper__who {
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step--2);
+  color: var(--color-glow);
+}
+
+.fd-whisper__line {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-1);
+  line-height: var(--leading-display);
+  color: var(--color-ink);
+}
+
+.fd-whisper__line.deep {
+  font-family: var(--font-log);
+  font-style: normal;
+  font-size: var(--step-0);
+  letter-spacing: var(--tracking-log);
+  color: var(--color-ink-muted);
+}
+
+/* danger: the edges go dark and the words come in red */
+.fd-veil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  background: radial-gradient(ellipse at 50% 50%, transparent 35%, rgb(0 0 0 / 0.85) 100%);
+  transition: opacity 1.8s var(--ease-sink);
+}
+
+.fd-danger .fd-veil,
+.fd-plunging .fd-veil {
+  opacity: 1;
+}
+
+.fd-warn {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  transform: translateX(-50%);
+  width: min(26rem, calc(100% - 2 * var(--space-5)));
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step-1);
+  line-height: var(--leading-tight);
+  color: var(--color-accent);
+  text-shadow: 0 0 14px rgb(0 0 0 / 0.9), 0 0 3px rgb(0 0 0);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 3;
+  transition: opacity 0.5s;
+}
+
+.fd-warn.on {
+  opacity: 1;
+}
+
+.fd-warn.calm,
+.fd-warn.reach,
+.fd-warn.offer {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: 0;
+}
+
+.fd-warn.rise span::after {
+  content: ' ↑';
+}
+
+.fd-warn.dive span::after {
+  content: ' ↓';
+}
+
+.fd-offer {
+  position: absolute;
+  z-index: 3;
+  border-radius: 50%;
+  border: 1px dashed var(--color-accent);
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--color-accent) 25%, transparent), transparent);
+  cursor: pointer;
+  animation: fd-beckon 2.2s var(--ease-drift) infinite;
+}
+
+.fd-blots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  background:
+    radial-gradient(circle at 12% 20%, rgb(0 0 0 / 0.9) 0 6%, transparent 14%),
+    radial-gradient(circle at 85% 30%, rgb(0 0 0 / 0.85) 0 9%, transparent 18%),
+    radial-gradient(circle at 70% 85%, rgb(0 0 0 / 0.9) 0 7%, transparent 16%),
+    radial-gradient(circle at 25% 75%, rgb(0 0 0 / 0.8) 0 5%, transparent 12%),
+    radial-gradient(ellipse at 50% 50%, transparent 40%, rgb(0 0 0 / 0.9) 100%);
+}
+
+.fd-blots.on {
+  animation: fd-blots 3.2s var(--ease-surface) both;
+}
+
+@keyframes fd-blots {
+  0% {
+    opacity: 0;
+    transform: scale(1.3);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+.fd-shake {
+  animation: fd-shake 0.7s linear both;
+}
+
+@keyframes fd-shake {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-9px, 6px) rotate(-0.6deg); }
+  25% { transform: translate(8px, -7px) rotate(0.5deg); }
+  40% { transform: translate(-6px, 4px); }
+  60% { transform: translate(4px, -3px); }
+  80% { transform: translate(-2px, 1px); }
+}
+
+/* the plunge: the world smears and its colours turn round */
+.fd-plunging .fd-ink {
+  animation: fd-swirl 2.6s var(--ease-sink) both;
+}
+
+@keyframes fd-swirl {
+  0% { filter: none; }
+  35% { filter: blur(2px) hue-rotate(90deg) saturate(1.6); }
+  70% { filter: blur(3px) hue-rotate(240deg) saturate(1.8); }
+  100% { filter: none; }
+}
+
+.fd-rising .fd-ink {
+  filter: blur(1.5px);
+}
+
+/* surfaced */
+.fd-card {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  padding: var(--space-4);
+  background: rgb(4 8 12 / 0.92);
+  animation: screen-in 560ms var(--ease-surface) both;
+}
+
+.fd-card__plate {
+  position: relative;
+  max-width: 26rem;
+  text-align: center;
+}
+
+.fd-card__deep {
+  margin: var(--space-2) 0;
+  font-family: var(--font-log);
+  font-size: var(--step-2);
+  color: var(--color-ink-muted);
+}
+
+.fd-card__deep b {
+  font-size: var(--step-5);
+  font-weight: normal;
+  color: var(--color-ink);
+}
+
+.fd-card__line {
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+.fd-card__stats {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-3) 0;
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.fd-card__stats b {
+  color: var(--color-ink);
+}
+
+.fd-card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* ------------------------------------------------------------ the log */
+
+.fd-log__record {
+  text-align: center;
+}
+
+.fd-log__best {
+  margin: 0;
+  font-family: var(--font-log);
+  font-size: var(--step-3);
+}
+
+.fd-log__best b {
+  font-weight: normal;
+}
+
+.fd-log__on {
+  margin: 0;
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.fd-log__h {
+  margin: var(--space-5) 0 var(--space-2);
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step-0);
+  font-weight: normal;
+}
+
+.fd-beasts {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: var(--space-3);
+}
+
+.fd-beast {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-2);
+  border: var(--rule-hair) solid var(--color-rule-soft);
+}
+
+/* each creature in its own porthole of deep water, whatever the depth of the page */
+.fd-beast__pic {
+  width: 100%;
+  max-width: 8rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 45%, #0d2430, #04090d 75%);
+  box-shadow: inset 0 0 0 1px var(--color-rule-soft), 0 0 0 3px color-mix(in oklab, var(--color-rule) 40%, transparent);
+}
+
+.fd-beast__pic.unmet {
+  opacity: 0.7;
+}
+
+.fd-beast__name {
+  margin: var(--space-1) 0 0;
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step--1);
+}
+
+.fd-beast:not(.met) .fd-beast__name {
+  color: var(--color-ink-faint);
+}
+
+.fd-beast__note,
+.fd-beast__truly {
+  margin: var(--space-1) 0 0;
+  font-size: var(--step--2);
+  color: var(--color-ink-muted);
+}
+
+.fd-beast.hostile.met .fd-beast__name {
+  color: var(--color-accent);
+}
+
+.fd-whispers {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.fd-whispers q {
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  quotes: '“' '”';
+}
+
+.fd-whispers__who {
+  font-size: var(--step--2);
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  color: var(--color-ink-muted);
+}
+
+.fd-log__more {
+  margin-top: var(--space-3);
+  text-align: center;
+}
+
+.fd-log__archive {
+  display: block;
+  margin: var(--space-5) auto 0;
+}
+
+/* ------------------------------------------------------------ the Drowned Archive */
+
+.archive-intro {
+  text-align: center;
+}
+
+.archive-shelf {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0 var(--space-2) 6px;
+  height: 11rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  border-bottom: 3px double var(--color-rule);
+}
+
+.archive-spine {
+  flex: 0 1 2.2rem;
+  height: var(--tall, 90%);
+  transform: rotate(var(--lean, 0deg));
+  transform-origin: bottom center;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: var(--rule-hair) solid var(--color-rule-soft);
+  border-radius: 2px 2px 0 0;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 9px, color-mix(in oklab, var(--color-ink) 8%, transparent) 9px 10px),
+    linear-gradient(90deg, color-mix(in oklab, var(--color-ground) 70%, #2b3b33), color-mix(in oklab, var(--color-ground) 85%, #1b2622));
+  filter: blur(0.6px) saturate(0.6);
+}
+
+.archive-spine__title {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step--2);
+  white-space: nowrap;
+  color: var(--color-ink-faint);
+  filter: blur(1.4px);
+}
+
+.archive-spine.legible {
+  flex-basis: 2.8rem;
+  filter: none;
+  border-color: var(--color-rule);
+  box-shadow: 0 0 14px var(--color-glow-faint);
+}
+
+.archive-spine.legible .archive-spine__title {
+  filter: none;
+  color: var(--color-glow);
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+}
+
+.archive-shelf__note {
+  margin: var(--space-2) 0 0;
+  text-align: center;
+  font-size: var(--step--2);
+  font-style: italic;
+  color: var(--color-ink-muted);
+}
+
+.archive-book {
+  margin-top: var(--space-5);
+  text-align: center;
+}
+
+.archive-book__title {
+  margin: 0;
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step-2);
+  font-weight: normal;
+  color: var(--color-glow);
+}
+
+.archive-book__by {
+  margin: 0;
+  font-style: italic;
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.archive-chapters {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-4) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* a sealed leaf: waterlogged paper, foxed, with one line showing through the stain */
+.archive-leaf {
+  position: relative;
+  padding: var(--space-4);
+  color: #2b2319;
+  background:
+    radial-gradient(ellipse at 30% 40%, rgb(120 96 60 / 0.35), transparent 55%),
+    radial-gradient(ellipse at 75% 70%, rgb(70 80 60 / 0.4), transparent 50%),
+    radial-gradient(circle at 15% 85%, rgb(90 70 40 / 0.3) 0 4%, transparent 9%),
+    #cfc3a6;
+  box-shadow: inset 0 0 30px rgb(40 30 20 / 0.45);
+  border-radius: 2px;
+}
+
+.archive-leaf.sealed {
+  filter: saturate(0.7);
+}
+
+.archive-leaf__num {
+  margin: 0;
+  font-family: var(--font-display-caps);
+  letter-spacing: var(--tracking-caps);
+  font-size: var(--step--2);
+  color: #5a4a35;
+}
+
+.archive-leaf__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  color: #2b2319;
+}
+
+.archive-leaf__stain {
+  margin: var(--space-3) auto 0;
+  max-width: 22rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step--1);
+  color: rgb(43 35 25 / 0.42);
+  filter: blur(0.5px);
+}
+
+.archive-leaf__state {
+  margin: var(--space-2) 0 0;
+  font-family: var(--font-log);
+  font-size: var(--step--2);
+  letter-spacing: var(--tracking-log);
+  color: #5a4a35;
+}
+
+.archive-sealed {
+  margin: var(--space-4) auto 0;
+  max-width: 22rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--color-ink);
+}
+
+.archive-how {
+  margin-top: var(--space-4);
+  text-align: center;
+}
+
+/* the title's way in */
+.mode-btn.fd-entry .mode-btn__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.archive-sigil {
+  opacity: 0.45;
+}
+
+.archive-sigil.lit {
+  opacity: 1;
+  color: var(--color-glow);
+  filter: drop-shadow(0 0 6px var(--color-glow-soft));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fd-banner.on,
+  .fd-whisper.on {
+    animation: none;
+    opacity: 1;
+  }
+  .fd-blots.on {
+    animation: none;
+  }
+  .fd-plunging .fd-ink {
+    animation: none;
+  }
+}

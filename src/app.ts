@@ -46,6 +46,9 @@ import { deskText, type DisputeRow } from './party/disputes';
 import { CENSUS_MIN, airLine, censusLine, censusRows, censusWait, diversSaid, outOfAir, shareTag, type CensusCount } from './party/census';
 import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
+import { freeDiveLogBody, freeDiveScreen } from './screens/freedive';
+import { archiveBody, archiveLit } from './screens/archive';
+import { loadFreeDive } from './game/storage';
 import { ARTIFACT } from './env';
 import { applyDepth } from '../art/js/depth.js';
 
@@ -745,12 +748,18 @@ export class App {
       actions.append(primary);
     }
     actions.append(
-      h('div', { class: 'title-modes' }, this.riddleEntry(), this.seanceEntry(), this.chartEntry(), this.classEntry()),
+      h('div', { class: 'title-modes' }, this.freeDiveEntry(), this.riddleEntry(), this.seanceEntry(), this.chartEntry(), this.classEntry()),
       h(
         'div',
         { class: 'row' },
         h('button', { class: 'btn ghost', type: 'button', onclick: () => this.openHowTo() }, 'How to play'),
         h('button', { class: 'btn ghost', type: 'button', onclick: () => this.openLogbook() }, 'Logbook'),
+        h(
+          'button',
+          { class: 'btn ghost archive-btn', type: 'button', onclick: () => this.openArchive() },
+          h('span', { class: `archive-sigil${archiveLit() ? ' lit' : ''}`, 'aria-hidden': 'true', html: ICONS.archive }),
+          ' Archive',
+        ),
       ),
     );
 
@@ -871,6 +880,70 @@ export class App {
     };
     await this.plunge();
     return true;
+  }
+
+  /** The title's way into the Free Dive: no clock, no score, as deep as you like. */
+  private freeDiveEntry(): HTMLElement {
+    const kept = loadFreeDive();
+    const note = kept.best ? `Endless, for looking · deepest ${fmtMetres(kept.best)} m` : 'Endless, for looking · no clock, no score';
+    return h(
+      'button',
+      { class: 'mode-btn fd-entry', type: 'button', 'data-state': kept.dives ? 'playing' : 'new', onclick: () => this.openFreeDive() },
+      h('span', { class: 'mode-btn__icon', 'aria-hidden': 'true', html: ICONS.freedive }),
+      h(
+        'span',
+        { class: 'mode-btn__text' },
+        h('span', { class: 'mode-btn__name' }, 'The Free Dive'),
+        h('span', { class: 'mode-btn__note' }, ...note.split(' · ').flatMap((part, i) => [i ? ' · ' : null, h('span', {}, part)])),
+      ),
+    );
+  }
+
+  /** The Free Dive: scroll, swipe or wheel down through the art, and come up in a rush. */
+  private openFreeDive() {
+    void this.sound.start().then(() => this.sound.setMuted(this.settings.muted));
+    this.sound.click();
+    const soundBtn = h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Sound', 'data-sound-toggle': '', onclick: () => this.toggleSound() });
+    const fd = freeDiveScreen({
+      reduced: this.reduced,
+      sound: this.sound,
+      backdrop: (d) => {
+        // the camera sits just under the waterline at 0 m, like a dive's first question
+        this.abyss.depth = d + 14;
+      },
+      pulse: (x) => this.abyss.pulse(x),
+      tension: (x) => {
+        this.abyss.tension = x;
+        this.sound.setTension(x);
+      },
+      buzz: (p) => this.settings.haptics && Sound.buzz(p),
+      announce: (text, urgent) => (urgent ? this.shout(text) : this.announce(text)),
+      onExit: () => this.showTitle(),
+      onLog: () => this.openFreeDiveLog(),
+      barEnd: soundBtn,
+    });
+    this.hud.el.hidden = true;
+    this.sounding.el.hidden = true;
+    this.setMadness(100);
+    this.closeEye();
+    this.abyss.jumpTo(14);
+    this.show(fd.el, 'down', { bare: true, back: () => fd.back() });
+    this.loops.push(() => fd.stop());
+    this.renderSoundIcon();
+  }
+
+  private openFreeDiveLog() {
+    this.sound.click();
+    const s = this.sheet('The Free Dive log', freeDiveLogBody(() => {
+      s.close(true, false);
+      this.openArchive();
+    }));
+  }
+
+  /** The Drowned Archive: the one book that can still be opened, its chapters sealed until pages surface. */
+  private openArchive() {
+    this.sound.click();
+    this.sheet('The Drowned Archive', archiveBody());
   }
 
   private chartEntry(): HTMLElement {
