@@ -2476,3 +2476,145 @@ a.btn {
     right: var(--space-4);
   }
 }
+
+/* ------------------------------------------------------------ the title's three ways down
+   Today's dive, a practice dive and the Free Dive stand large and alone; the
+   riddle, the séance and the classroom wait underneath, smaller and quieter. */
+
+.title-main {
+  display: grid;
+  gap: var(--space-3);
+  width: min(100%, 27rem);
+  justify-self: center;
+}
+
+.title-main > .btn {
+  width: 100%;
+}
+
+.title-main > .btn.primary {
+  min-height: 56px;
+  font-size: var(--step-1);
+}
+
+.main-way {
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+  min-height: 56px;
+  padding-block: var(--space-2);
+  background: color-mix(in oklab, var(--color-ground) 94%, transparent);
+  box-shadow: 0 0 12px 6px var(--reserve);
+}
+
+.main-way:hover {
+  background: var(--color-ground);
+  border-color: var(--color-glow);
+}
+
+.main-way__name {
+  font-size: var(--step-1);
+}
+
+.main-way__note {
+  font-family: var(--font-log);
+  font-size: var(--step--2);
+  letter-spacing: 0;
+  color: var(--color-ink-muted);
+}
+
+.main-way__note > span {
+  white-space: nowrap;
+}
+
+/* the Free Dive: a long painted band, one of Will's plates in it */
+.mode-btn.fd-long {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  width: 100%;
+  min-height: 84px;
+  padding-block: var(--space-3);
+  border-color: color-mix(in oklab, var(--color-glow) 55%, var(--color-rule));
+  background: color-mix(in oklab, var(--color-plate) 94%, transparent);
+}
+
+.fd-long__art {
+  position: absolute;
+  z-index: -1;
+  right: -4%;
+  top: 50%;
+  width: 58%;
+  transform: translateY(-36%);
+  opacity: 0.9;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 50%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 50%);
+}
+
+.mode-btn.fd-long .mode-btn__name {
+  font-size: var(--step-2);
+}
+
+.mode-btn.fd-long .mode-btn__text {
+  max-width: 62%;
+}
+
+.title-more__label {
+  margin: var(--space-2) 0 calc(-1 * var(--space-2));
+  font-family: var(--font-log);
+  font-size: var(--step--2);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  padding: 0.1em 0.8em;
+  border-radius: 999px;
+  background: var(--reserve);
+  box-shadow: 0 0 10px 6px var(--reserve);
+}
+
+.title-screen .title-modes.title-more {
+  width: min(100%, 34rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.title-more .mode-btn {
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 0;
+  padding: var(--space-2) var(--space-1);
+  text-align: center;
+  background: color-mix(in oklab, var(--color-plate) 70%, transparent);
+  border-color: var(--color-rule-soft);
+}
+
+.title-more .mode-btn__icon {
+  width: 30px;
+  height: 30px;
+}
+
+.title-more .mode-btn__icon .icon,
+.title-more .mode-btn__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.title-more .mode-btn__text {
+  justify-items: center;
+}
+
+.title-more .mode-btn__name {
+  font-size: var(--step-0);
+}
+
+.title-more .mode-btn__note {
+  font-size: 0.72rem;
+}
+
+@media (max-width: 480px) {
+  .title-more .mode-btn__note {
+    display: none;
+  }
+}

@@ -14,6 +14,7 @@ import {
   LONG_DIVE_LINES,
   RARITY,
   TENTACLE_LINES,
+  PATCH_M,
   ZONES,
   artZoneAt,
   backdropDepth,
@@ -23,6 +24,9 @@ import {
   heardAmbient,
   loadFreeDive,
   meet,
+  mutationAt,
+  patchAt,
+  pressureAt,
   pickWeighted,
   rng,
   saveFreeDive,
@@ -30,12 +34,14 @@ import {
   totalWhispers,
   whisperCount,
   zoneLabel,
+  type Attack,
   type Creature,
   type CreatureKind,
   type FreeDiveKept,
   type Ornament,
   type Sighting,
 } from '../game/freedive';
+import { cantor, drawDeepOrnament, ringMaw } from '../render/freedive-deep';
 import { Ink, type InkFrame, type Thing } from '../render/freedive-ink';
 import { invertAt, paletteAt } from '../render/palette';
 import { fmtMetres, h } from '../ui/dom';
@@ -50,6 +56,10 @@ export interface FreeDiveSound {
   zone(): void;
   timeout(): void;
   descend(ms: number, metres: number): void;
+  /** 0..1 below the named zones: the sub drone under everything. */
+  setAbyssal(x: number): void;
+  rumble(strength?: number): void;
+  knock(n?: number, strength?: number): void;
 }
 
 export interface FreeDiveEnv {
@@ -61,6 +71,10 @@ export interface FreeDiveEnv {
   pulse(strength: number): void;
   /** The world narrows and a heart beats (0..1). */
   tension(x: number): void;
+  /** 0..1: how wrong the deep has gone (the abyss warps and the bed detunes). */
+  deep(x: number): void;
+  /** A CSS filter for the abyss behind the ink (the deep's turned colours). */
+  tint(filter: string): void;
   buzz(pattern: number | number[]): void;
   announce(text: string, urgent?: boolean): void;
   /** Leave for the title. */
@@ -91,7 +105,7 @@ type Mode = 'swim' | 'zoom' | 'plunge' | 'caught' | 'surfaced';
 
 interface Hostile {
   kind: CreatureKind;
-  dir: 'below' | 'above';
+  dir: Attack;
   start: number;
   from: number;
   phase: 'warn' | 'escaped' | 'caught';
@@ -205,8 +219,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   const logBtn = h('button', { class: 'icon-btn fd-logbtn', type: 'button', 'aria-label': 'Free Dive log: bestiary, whispers and the Drowned Archive', html: ICONS.book });
   const bar = h('div', { class: 'fd-bar' }, surfaceBtn, h('span', { class: 'fd-bar__title' }, 'Free Dive'), h('span', { class: 'fd-bar__end' }, logBtn, env.barEnd ?? null));
   const card = h('div', { class: 'fd-card', hidden: true });
+  const flowEl = h('div', { class: 'fd-flow', 'aria-hidden': 'true' });
   const tapZone = h('button', { class: 'fd-offer', type: 'button', hidden: true, 'aria-label': 'Touch the tentacle and be taken deeper' });
-  const el = h('section', { class: 'screen fd-screen', 'aria-label': 'Free Dive' }, vista, canvas, veil, blots, bar, depthEl, banner, whisperEl, warnEl, hint, tapZone, card);
+  const el = h('section', { class: 'screen fd-screen', 'aria-label': 'Free Dive' }, vista, canvas, veil, blots, bar, depthEl, banner, whisperEl, warnEl, flowEl, hint, tapZone, card);
 
   // ------------------------------------------------------------ state
 
@@ -245,6 +260,20 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   const creatures = new Map<number, Thing | null>();
   const ink = new Ink({} as InkFrame);
   const slow = new Set<number>();
+  // the deep's own weather: thick patches and currents, and now and then it shakes
+  let patch = patchAt(0);
+  let patchIdx = -1;
+  let flow = 0;
+  let flowUntil = 0;
+  let nextOmen = 45;
+  let heartUntil = 0;
+  let heartOn = false;
+  // past the named zones the plate goes wrong: turned colours, mirrors, sway, eyes
+  let mu = mutationAt(0);
+  let muKm = -1;
+  const look = { hue: 0, neg: 0, mirror: 0, warp: 0 };
+  let lastFilter = '';
+  let lastDeep = -1;
 
   function resize() {
     const r = el.getBoundingClientRect();
@@ -260,7 +289,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
 
   // ------------------------------------------------------------ input
 
-  let drag: { id: number; y: number; cam: number; samples: Array<[number, number]> } | null = null;
+  let drag: { id: number; y: number; cam: number; p: number; samples: Array<[number, number]> } | null = null;
+  /** Deeper water pushes back: every swipe, wheel and key moves you less, and less again in a thick patch. */
+  const heaviness = () => pressureAt(cam) * (patch.thick ? 0.5 : 1);
   const canSwim = () => mode === 'swim' && !(tentacle && (tentacle.phase === 'wrap' || tentacle.phase === 'plunge'));
 
   el.addEventListener(
@@ -270,7 +301,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       e.preventDefault();
       if (!canSwim()) return;
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? H : 1;
-      pending += (e.deltaY * unit) / pxPerM;
+      pending += ((e.deltaY * unit) / pxPerM) * heaviness();
       vel = 0;
       started();
     },
@@ -279,7 +310,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   canvas.addEventListener('pointerdown', (e) => {
     if (!canSwim()) return;
     canvas.setPointerCapture(e.pointerId);
-    drag = { id: e.pointerId, y: e.clientY, cam, samples: [[performance.now(), cam]] };
+    drag = { id: e.pointerId, y: e.clientY, cam, p: heaviness(), samples: [[performance.now(), cam]] };
     vel = 0;
     pending = 0;
   });
@@ -289,7 +320,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       drag = null;
       return;
     }
-    cam = Math.max(0, drag.cam + (drag.y - e.clientY) / pxPerM);
+    cam = Math.max(0, drag.cam + ((drag.y - e.clientY) / pxPerM) * drag.p);
     const now = performance.now();
     drag.samples.push([now, cam]);
     while (drag.samples.length > 2 && now - drag.samples[0][0] > 90) drag.samples.shift();
@@ -322,7 +353,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     const s = step[e.key];
     if (s === undefined || !canSwim()) return;
     e.preventDefault();
-    pending += e.shiftKey && e.key === ' ' ? -s : s;
+    pending += (e.shiftKey && e.key === ' ' ? -s : s) * heaviness();
     started();
   };
   window.addEventListener('keydown', onKey);
@@ -336,7 +367,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (tentacle?.phase === 'offer') takeOffer();
   });
 
-  if (fast) (window as unknown as { __fd: unknown }).__fd = { hostile: () => startHostile(), tentacle: () => startTentacle(), state: () => ({ cam, mode, hostile, tentacle }) };
+  if (fast) (window as unknown as { __fd: unknown }).__fd = { hostile: () => startHostile(), tentacle: () => startTentacle(), state: () => ({ cam, mode, hostile, tentacle, patch, mu }), jump: (d: number) => { cam = d; pending = 0; vel = 0; }, omen: () => omen() };
 
   let hinted = false;
   function started() {
@@ -387,9 +418,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     const kinds = CREATURES.filter((c) => c.hostile && c.zone === z.n);
     if (!kinds.length) return;
     const c = kinds[Math.floor(Math.random() * kinds.length)];
-    const dir: Hostile['dir'] = c.id === 'gulper' && cam > 220 ? 'below' : 'above';
+    const dir: Attack = c.id === 'gulper' ? (cam > 220 ? 'below' : 'above') : (c.attack ?? 'above');
     hostile = { kind: c.id, dir, start: t, from: cam, phase: 'warn', at: t };
-    warn(HOSTILE_LINES[dir].warn, dir === 'below' ? 'rise' : 'dive');
+    warn(HOSTILE_LINES[dir].warn, dir === 'below' ? 'rise' : dir === 'above' ? 'dive' : 'either');
     el.classList.add('fd-danger');
     env.sound.leviathan();
     env.buzz([30, 80, 30]);
@@ -402,7 +433,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (hostile.phase === 'warn') {
       const prog = (t - hostile.start) / RARITY.fleeSecs;
       env.tension(clamp(prog, 0, 1));
-      const moved = hostile.dir === 'below' ? hostile.from - cam : cam - hostile.from;
+      const moved = hostile.dir === 'below' ? hostile.from - cam : hostile.dir === 'above' ? cam - hostile.from : Math.abs(cam - hostile.from);
       if (moved >= RARITY.fleeMetres) {
         hostile.phase = 'escaped';
         hostile.at = t;
@@ -684,18 +715,30 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
 
     // movement
     if (mode === 'swim') {
+      const pi = Math.floor(cam / PATCH_M);
+      if (pi !== patchIdx) {
+        const was = patch;
+        patch = patchAt(cam);
+        patchIdx = pi;
+        if (patch.thick && !was.thick) flowNote('The water thickens. Every stroke costs more.');
+        else if (patch.current && Math.sign(patch.current) !== Math.sign(was.current)) flowNote(patch.current > 0 ? 'A current has you. It is carrying you down.' : 'A current is pushing you back up.');
+        else if (!patch.thick && !patch.current && (was.thick || was.current)) flowNote('The water lets go of you.');
+      }
+      flow += (patch.current - flow) * (1 - Math.exp(-dt * 0.8));
+      const thick = patch.thick;
       if (!drag) {
         if (Math.abs(pending) > 0.01) {
-          const k = 1 - Math.pow(0.0005, dt);
+          const k = 1 - Math.pow(thick ? 0.02 : 0.0005, dt);
           const step = pending * k;
           cam += step;
           pending -= step;
         }
         if (Math.abs(vel) > 0.5) {
           cam += vel * dt;
-          vel *= Math.exp(-dt * 1.7);
+          vel *= Math.exp(-dt * (thick ? 4.2 : 1.7));
         } else vel = 0;
-      }
+        if (Math.abs(flow) > 0.2) cam += flow * dt;
+      } else drag.cam += flow * dt;
       if (cam < 0) {
         cam = 0;
         vel = 0;
@@ -738,6 +781,21 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     }
     hostileTick(dt);
     tentacleTick();
+    if (mode === 'swim' && diveSecs > nextOmen) {
+      if (cam > 2500 && !hostile && !tentacle) omen();
+      nextOmen = diveSecs + (cam > 2500 ? omenGap() : 10);
+    }
+    if (!hostile && heartUntil > t) {
+      heartOn = true;
+      env.tension(0.3 + 0.2 * Math.sin((heartUntil - t) * 0.6));
+    } else if (heartOn) {
+      heartOn = false;
+      if (!hostile) env.tension(0);
+    }
+    if (flowUntil && t > flowUntil) {
+      flowEl.classList.remove('on');
+      flowUntil = 0;
+    }
 
     // long dives: the deep asks you, kindly, to go up
     const longAt = RARITY.longMinutes;
@@ -762,6 +820,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       whisperUntil = 0;
     }
     depthNum.textContent = fmtMetres(cam);
+    deepen(dt);
     placeVista();
     const bd = backdropDepth(cam);
     env.backdrop(bd);
@@ -793,24 +852,178 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     const vis = all.filter((th) => ink.visible(th));
     vis.sort((a, b) => a.layer - b.layer || (a.kind === 'creature' ? 1 : 0) - (b.kind === 'creature' ? 1 : 0));
     for (const th of vis) ink.draw(th);
+    drawWrongness(frameData);
     drawRecord(frameData);
     drawEvents(frameData);
     considerWhispers(vis);
   }
 
-  const VISTA_AT = 1000;
+  // Will's painted plates, from his comic, met once each on the way down; past the named
+  // zones they come back in other inks, and some of them hang upside down
+  const PLATES: Array<{ at: number; src: string }> = [
+    { at: 1000, src: 'doorway' },
+    { at: 3600, src: 'empty-bed' },
+    { at: 6000, src: 'wall' },
+    { at: 7700, src: 'causeway' },
+    { at: 9500, src: 'towers' },
+  ];
+  const DEEP_PLATES = ['causeway-linocut', 'towers-riso', 'causeway-pencil', 'empty-bed', 'towers-linocut', 'causeway-riso', 'wall', 'towers-oil', 'doorway'];
+  const PLATE_NEAR = 420;
+  function plateNear(d: number): { at: number; src: string; flip: boolean } | null {
+    for (const p of PLATES) if (Math.abs(d - p.at) <= PLATE_NEAR) return { ...p, flip: false };
+    if (d < 11000) return null;
+    const i = Math.round((d - 12000) / 2600);
+    const at = 12000 + i * 2600;
+    if (i < 0 || Math.abs(d - at) > PLATE_NEAR) return null;
+    return { at, src: DEEP_PLATES[hash(i * 911 + 5) % DEEP_PLATES.length], flip: i % 3 === 1 };
+  }
+  let vistaSrc = 'doorway';
   function placeVista() {
-    const near = Math.abs(cam - VISTA_AT);
-    if (near > 420) {
+    const p = plateNear(cam);
+    if (!p) {
       if (vista.style.opacity !== '0') vista.style.opacity = '0';
       return;
     }
-    const iw = Math.min(W * 1.1, H * 0.75);
-    const ih = iw * 1.5;
-    const top = H / 2 + (VISTA_AT - cam) * pxPerM * 0.35 - ih * 0.72;
+    if (p.src !== vistaSrc) {
+      vistaSrc = p.src;
+      vista.src = `freedive/${p.src}.webp`;
+    }
+    const near = Math.abs(cam - p.at);
+    const aspect = vista.naturalWidth ? vista.naturalHeight / vista.naturalWidth : 1.5;
+    const iw = aspect < 1 ? Math.min(W * 1.15, H * 1.1) : Math.min(W * 1.1, H * 0.75);
+    const ih = iw * aspect;
+    const top = H / 2 + (p.at - cam) * pxPerM * 0.35 - ih * (aspect < 1 ? 0.5 : 0.72);
     vista.style.width = `${iw}px`;
-    vista.style.transform = `translate(${(W - iw) / 2}px, ${top}px)`;
-    vista.style.opacity = String(Math.min(1, Math.max(0, 1 - near / 420) * 1.4));
+    vista.style.transform = `translate(${(W - iw) / 2}px, ${top}px)${p.flip ? ' scaleY(-1)' : ''}`;
+    vista.style.opacity = String(Math.min(1, Math.max(0, 1 - near / PLATE_NEAR) * 1.4));
+  }
+
+  // ------------------------------------------------------------ the deep going wrong
+
+  function flowNote(text: string) {
+    flowEl.textContent = text;
+    flowEl.classList.remove('on');
+    void flowEl.offsetWidth;
+    flowEl.classList.add('on');
+    flowUntil = t + 5;
+  }
+
+  /** Seconds until the deep next shakes: about a minute at first, every quarter-minute far down. */
+  function omenGap() {
+    const base = Math.max(14, 60 - cam / 900);
+    return (fast ? 0.2 : 1) * base * (0.6 + Math.random() * 0.8);
+  }
+
+  function quake(cls: 'fd-quake' | 'fd-jolt', secs: number) {
+    if (reduced) return;
+    el.classList.remove('fd-quake', 'fd-jolt');
+    void el.offsetWidth;
+    el.classList.add(cls);
+    window.setTimeout(() => el.classList.remove(cls), secs * 1000);
+  }
+
+  /** Rumbling, knocking on the hull, your heart: one of them, sometimes two, more often the deeper you are. */
+  function omen() {
+    const deep = clamp((cam - 2500) / 30000, 0, 1);
+    const s = 0.55 + deep * 0.45;
+    const roll = Math.random();
+    if (roll < 0.4) {
+      env.sound.rumble(s);
+      quake('fd-quake', 2.6);
+      env.pulse(0.12 + 0.2 * deep);
+      env.buzz([80, 60, 160, 60, 80]);
+    } else if (roll < 0.72) {
+      const n = 3 + Math.floor(Math.random() * (2 + deep * 3));
+      env.sound.knock(n, s);
+      quake('fd-jolt', 0.5 * n + 0.3);
+      env.buzz(Array.from({ length: n }, () => [45, 380]).flat());
+    } else {
+      heartUntil = t + 6 + deep * 6;
+    }
+    if (deep > 0.3 && Math.random() < deep * 0.6) window.setTimeout(() => running && env.sound.rumble(s * 0.7), 1800);
+  }
+
+  /** Per frame: the drone and the warp of the abyss grow with depth; past 7 km the colours turn. */
+  function deepen(dt: number) {
+    env.sound.setAbyssal(cam < 2500 ? 0 : Math.pow(clamp((cam - 2500) / 27500, 0, 1), 0.7));
+    const km = Math.floor(cam / 1000);
+    if (km !== muKm) {
+      mu = mutationAt(cam);
+      muKm = km;
+    }
+    const e = 1 - Math.exp(-dt * 0.6);
+    let dh = mu.hue - look.hue;
+    if (dh > 180) dh -= 360;
+    if (dh < -180) dh += 360;
+    look.hue = (look.hue + dh * e + 360) % 360;
+    look.neg += ((mu.negative ? 1 : 0) - look.neg) * e;
+    look.mirror += ((mu.mirror ? 1 : 0) - look.mirror) * e;
+    look.warp += (mu.warp - look.warp) * e;
+    const wrong = Math.round(clamp(mu.intensity, 0, 1) * 50) / 50;
+    if (wrong !== lastDeep) {
+      lastDeep = wrong;
+      env.deep(wrong);
+    }
+    let filter = '';
+    if (cam > 6800 && (look.hue > 1 && look.hue < 359 || look.neg > 0.02 || mu.intensity > 0.05)) {
+      const hue = Math.round(look.hue + (reduced ? 0 : Math.sin(t * 0.07) * 25 * mu.intensity));
+      filter = `hue-rotate(${hue}deg) saturate(${(1 + mu.intensity * 0.7).toFixed(2)})${look.neg > 0.02 ? ` sepia(${(look.neg * 0.7).toFixed(2)}) saturate(${(1 + look.neg * 1.4).toFixed(2)}) contrast(${(1 + look.neg * 0.2).toFixed(2)})` : ''}`;
+    }
+    if (filter !== lastFilter) {
+      lastFilter = filter;
+      canvas.style.filter = filter;
+      vista.style.filter = filter;
+      env.tint(filter);
+    }
+    canvas.style.transform = look.warp > 0.02 && !reduced ? `skewX(${(Math.sin(t * 0.13) * 2.2 * look.warp).toFixed(2)}deg) scale(${(1 + Math.sin(t * 0.21) * 0.025 * look.warp).toFixed(3)}, ${(1 + Math.cos(t * 0.17) * 0.04 * look.warp).toFixed(3)})` : '';
+  }
+
+  /** The kaleidoscope, the eyes that follow you, and the lines of a current. */
+  function drawWrongness(f: InkFrame) {
+    if (!ctx) return;
+    if (look.mirror > 0.02) {
+      ctx.save();
+      ctx.globalAlpha = 0.55 * look.mirror;
+      ctx.setTransform(-1, 0, 0, 1, f.w, 0);
+      ctx.drawImage(canvas, 0, 0);
+      ctx.restore();
+    }
+    for (let i = 0; i < mu.watchers; i++) {
+      const hsh = hash(muKm * 37 + i * 53);
+      const x = (i % 2 ? 0.1 + (hsh % 10) / 100 : 0.9 - (hsh % 10) / 100) * f.w;
+      const y = (0.18 + ((hsh >> 4) % 60) / 100) * f.h;
+      ctx.save();
+      ctx.translate(x, y);
+      drawDeepOrnament(ink, 'watcher', f.U * (0.35 + ((hsh >> 9) % 30) / 100), hsh % 9999, t, 0.35 + 0.5 * mu.intensity, 0);
+      ctx.restore();
+    }
+    if (Math.abs(flow) > 1 || patch.thick) {
+      ctx.save();
+      const n = patch.thick ? 70 : 34;
+      const col = f.invert > 0.4 ? `rgba(${Math.round(f.pal.line[0] * 255)},${Math.round(f.pal.line[1] * 255)},${Math.round(f.pal.line[2] * 255)},` : 'rgba(29,24,19,';
+      for (let i = 0; i < n; i++) {
+        const hx = hash(i * 7919 + 13);
+        const x = ((hx % 1000) / 1000) * f.w;
+        // the streaks are the water going past you: fixed in the water, so a current moves them
+        const wy = (((hx >> 10) % 1000) / 1000) * SCREEN_M * 1.2;
+        const y = ((((wy - cam * (patch.thick ? 0.4 : 1) - t * flow * 0.6) % (SCREEN_M * 1.2)) + SCREEN_M * 1.2) % (SCREEN_M * 1.2)) * f.pxPerM * (1 / 1.2);
+        if (patch.thick) {
+          ctx.fillStyle = `${col}${(0.12 + (i % 5) * 0.03).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(x + Math.sin(t * 0.3 + i) * 6 * dpr, y, (1 + (i % 3)) * dpr, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          const len = clamp(Math.abs(flow) * 1.6, 12, 60) * dpr;
+          ctx.strokeStyle = `${col}${(0.16 + (i % 4) * 0.05).toFixed(3)})`;
+          ctx.lineWidth = dpr;
+          ctx.beginPath();
+          ctx.moveTo(x, y);
+          ctx.lineTo(x + Math.sin(i) * 3 * dpr, y + (flow > 0 ? -len : len));
+          ctx.stroke();
+        }
+      }
+      ctx.restore();
+    }
   }
 
   function drawRecord(f: InkFrame) {
@@ -839,9 +1052,19 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       const prog = hostile.phase === 'warn' ? clamp((t - hostile.start) / RARITY.fleeSecs, 0, 1) : hostile.phase === 'caught' ? 1 : clamp(1 - (t - hostile.at) / 1.2, 0, 1) * 0.6;
       const show = hostile.phase === 'escaped' ? prog : 0.25 + prog * 0.75;
       ctx.save();
-      if (hostile.kind === 'gulper') {
+      if (hostile.dir === 'ring') {
+        // a lamprey's disc of teeth, wider than the screen, closing on you
+        ctx.translate(f.w / 2, f.h / 2);
+        ctx.rotate(t * 0.04);
+        const big = Math.hypot(f.w, f.h) * 0.62;
+        const hue = hostile.kind === 'ember' ? 30 : hostile.kind === 'tide' ? 200 : 0;
+        ringMaw(ink, big * 2 * (1.15 - show * 0.35), t, hostile.phase === 'caught' ? 1 : show * 0.85, hue);
+      } else if (hostile.dir === 'below') {
         ctx.translate(f.w / 2, f.h * (1.25 - show * 0.42));
         ink.gulperMouth(f.U * (0.8 + show * 0.6), t, show);
+      } else if (hostile.kind === 'cantor') {
+        ctx.translate(f.w / 2, f.h * (0.02 + show * 0.3));
+        cantor(ink, f.U * (0.9 + show * 0.5), t, hostile.phase === 'caught' ? 1 : show);
       } else {
         // it comes down from the top corner, head first, jaws opening
         ctx.translate(f.w * (0.98 - show * 0.22), f.h * (-0.12 + show * 0.34));
@@ -910,6 +1133,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     window.removeEventListener('resize', resize);
     document.removeEventListener('visibilitychange', onVisible);
     env.tension(0);
+    env.sound.setAbyssal(0);
+    env.deep(0);
+    env.tint('');
     if (mode !== 'surfaced' && deepest > 0) {
       kept = surfaced({ ...kept, swum }, deepest, swum);
       saveFreeDive(kept);

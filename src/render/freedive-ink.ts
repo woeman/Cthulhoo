@@ -7,6 +7,7 @@
 // comb jelly's diffracted rainbow, the alarm jelly's spinning blue, the lure.
 
 import type { CreatureKind, Ornament } from '../game/freedive';
+import { drawDeepCreature, drawDeepOrnament } from './freedive-deep';
 import type { Palette, RGB } from './palette';
 
 export interface Thing {
@@ -93,7 +94,7 @@ function stream(seed: number) {
 export class Ink {
   /** Line weight multiplier: creatures are drawn a little heavier than the scenery. */
   private weight = 1;
-  constructor(private f: InkFrame) {}
+  constructor(public f: InkFrame) {}
 
   set frame(f: InkFrame) {
     this.f = f;
@@ -223,13 +224,15 @@ export class Ink {
       case 'creature':
         this.creature(t.creature!, k, t.seed, T);
         break;
+      default:
+        drawDeepOrnament(this, t.kind, k, t.seed, T, fade, t.reach * f.pxPerM * t.layer);
     }
     ctx.restore();
   }
 
   // ------------------------------------------------------------ ornaments
 
-  private blade(p: Path2D, x: number, y: number, ang: number, len: number, wid: number) {
+  blade(p: Path2D, x: number, y: number, ang: number, len: number, wid: number) {
     const ca = Math.cos(ang);
     const sa = Math.sin(ang);
     const tx = x + ca * len;
@@ -359,7 +362,7 @@ export class Ink {
     void k;
   }
 
-  private fanBranch(p: Path2D, polyps: Array<[number, number]>, x: number, y: number, ang: number, len: number, depth: number, r: () => number) {
+  fanBranch(p: Path2D, polyps: Array<[number, number]>, x: number, y: number, ang: number, len: number, depth: number, r: () => number) {
     const x2 = x + Math.cos(ang) * len;
     const y2 = y + Math.sin(ang) * len;
     p.moveTo(x, y);
@@ -387,7 +390,7 @@ export class Ink {
   }
 
   /** A shelf of rock under a growth, hatched below. */
-  private ledge(k: number, r: () => number, fade: number) {
+  ledge(k: number, r: () => number, fade: number) {
     const p = new Path2D();
     const y = k * 0.5;
     p.moveTo(-k * 0.6, y + k * 0.02);
@@ -446,7 +449,7 @@ export class Ink {
     this.ledge(k * 0.6, r, fade);
   }
 
-  private fish(p: Path2D, x: number, y: number, ang: number, len: number) {
+  fish(p: Path2D, x: number, y: number, ang: number, len: number) {
     const ca = Math.cos(ang);
     const sa = Math.sin(ang);
     const nx = -sa * len * 0.22;
@@ -464,7 +467,7 @@ export class Ink {
     p.closePath();
   }
 
-  private school(k: number, seed: number, T: number, fade: number, n: number) {
+  school(k: number, seed: number, T: number, fade: number, n: number) {
     const r = stream(seed);
     const p = new Path2D();
     const Rx = k * 0.55;
@@ -481,7 +484,7 @@ export class Ink {
     this.stroke(p, 0.7, fade);
   }
 
-  private bubbles(k: number, seed: number, T: number, fade: number) {
+  bubbles(k: number, seed: number, T: number, fade: number) {
     const r = stream(seed);
     const p = new Path2D();
     const span = k * 1.6;
@@ -496,7 +499,7 @@ export class Ink {
     this.stroke(p, 0.7, fade * 0.8);
   }
 
-  private jelly(k: number, seed: number, T: number, fade: number) {
+  jelly(k: number, seed: number, T: number, fade: number) {
     const r = stream(seed);
     const R = k * (0.1 + r() * 0.08);
     const beat = Math.sin(T * 1.6 + seed);
@@ -595,7 +598,7 @@ export class Ink {
     this.stroke(arms, 0.55, fade);
   }
 
-  private snow(seed: number, T: number, fade: number) {
+  snow(seed: number, T: number, fade: number) {
     const { w, h, ctx, invert } = this.f;
     const r = stream(seed);
     const col = mix(INK, this.f.pal.fog, invert);
@@ -690,6 +693,8 @@ export class Ink {
       case 'moray':
       case 'gulper':
         return this.silhouette(kind, k, T);
+      default:
+        return drawDeepCreature(this, kind, k, seed, T);
     }
   }
 

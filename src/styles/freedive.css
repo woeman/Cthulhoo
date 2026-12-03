@@ -384,6 +384,70 @@
   content: ' ↓';
 }
 
+.fd-warn.either span::after {
+  content: ' ↕';
+}
+
+/* a thick patch or a current: a quiet line low on the screen */
+.fd-flow {
+  position: absolute;
+  left: 50%;
+  bottom: 17%;
+  transform: translateX(-50%);
+  width: min(24rem, calc(100% - 2 * var(--space-5)));
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  padding: var(--space-1) var(--space-3);
+  background: var(--reserve);
+  border-radius: var(--radius-tag);
+  z-index: 2;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1.2s ease;
+}
+
+.fd-flow.on {
+  opacity: 0.85;
+}
+
+/* the deep moves: a long low roll, and something knocking on the hull */
+.fd-quake {
+  animation: fd-quake 2.6s ease-in-out both;
+}
+
+@keyframes fd-quake {
+  0%, 100% { transform: translate(0, 0); }
+  8% { transform: translate(-2px, 1px); }
+  16% { transform: translate(3px, -2px); }
+  24% { transform: translate(-4px, 2px) rotate(-0.2deg); }
+  32% { transform: translate(5px, -3px) rotate(0.25deg); }
+  40% { transform: translate(-5px, 3px); }
+  50% { transform: translate(4px, -2px) rotate(-0.2deg); }
+  60% { transform: translate(-3px, 2px); }
+  72% { transform: translate(2px, -1px); }
+  85% { transform: translate(-1px, 1px); }
+}
+
+.fd-jolt {
+  animation: fd-jolt 0.55s ease-out infinite;
+}
+
+@keyframes fd-jolt {
+  0%, 100% { transform: translate(0, 0); }
+  6% { transform: translate(0, 7px) scale(1.006); }
+  18% { transform: translate(-2px, -3px); }
+  32% { transform: translate(1px, 1px); }
+  50% { transform: translate(0, 0); }
+}
+
+.fd-ink {
+  transform-origin: 50% 50%;
+}
+
 .fd-offer {
   position: absolute;
   z-index: 3;
