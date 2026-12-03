@@ -29,6 +29,8 @@
 //   reverb sends -> short reverb / long reverb, crossfaded by depth ------------------------------> bus
 //   bus -> high-pass 24 Hz -> compressor (peaks only) -> soft ceiling at -1.3 dBFS -> volume -> out
 
+import { NATIVE, bridge } from '../native';
+
 type Tier = number;
 
 /** Options for start(). The game passes none; offline renders and tests pass a context. */
@@ -880,10 +882,11 @@ export class Sound {
     [69, 72, 75].forEach((m, i) => this.bell(t + i * 0.22, NOTE(m), 0.035, 3, BELL, { pan: (i - 1) * 0.5, wet: 0.8 }));
   }
 
-  /** Haptic tick where supported (Android); silently ignored elsewhere. */
+  /** Haptic tick where supported (Android, and the phone app); silently ignored elsewhere. */
   static buzz(pattern: number | number[]) {
     try {
-      navigator.vibrate?.(pattern);
+      if (NATIVE) void bridge().then((b) => b.buzz(pattern));
+      else navigator.vibrate?.(pattern);
     } catch {
       /* ignore */
     }

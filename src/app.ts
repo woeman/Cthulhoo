@@ -47,6 +47,8 @@ import { CENSUS_MIN, airLine, censusLine, censusRows, censusWait, diversSaid, ou
 import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
 import { ARTIFACT } from './env';
+import { NATIVE, SITE_URL, bridge, freshFirst } from './native';
+import { REMINDER_HOUR, hourLabel } from './native/reminder';
 import { applyDepth } from '../art/js/depth.js';
 
 // The camera always sits a little below the score depth, so the first question
@@ -144,7 +146,7 @@ export class App {
   private riddles: RiddleDeck = loadRiddleDeck();
   private theme: ThemeCopy = this.bank.theme;
   /** The daily categories and the class packs: what a dive or a party can be asked about. */
-  private topics = new TopicBook(this.bank, this.theme, packFetcher(document.baseURI));
+  private topics = new TopicBook(this.bank, this.theme, NATIVE ? freshFirst(packFetcher(SITE_URL, 5000), packFetcher(document.baseURI)) : packFetcher(document.baseURI));
   /** The topics of the practice dive in hand, for another like it. */
   private diveTopics: string[] | null = null;
   /** The day whose morrow's questions have been fetched ahead. */
@@ -702,6 +704,7 @@ export class App {
 
   private showTitle() {
     const rec = this.dailyRecord();
+    this.planReminder(rec.finished);
     this.fetchAhead(rec);
     const omen = omenById(rec.omen);
     const dateText = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -1660,7 +1663,55 @@ export class App {
     saveDay(rec);
     // The cult's board hears of it (if this browser belongs to one); it never holds the log up.
     if (!rec.practice) void postDiveToCult({ playerId: playerId() }, rec.day, totalDepth(rec));
+    if (!rec.practice) this.planReminder(true);
     this.openResults(rec);
+  }
+
+  /** The phone app's daily reminder (Settings): the hour it rings, or null when it is off. */
+  private reminderHour(): number | null {
+    const hour = loadNumber('reminder');
+    return hour !== null && Number.isInteger(hour) && hour >= 0 && hour <= 23 ? hour : null;
+  }
+
+  /** Lays the coming week's reminders afresh, leaving today out once its dive is done. Only in the phone app. */
+  private planReminder(doneToday: boolean) {
+    if (!NATIVE || isEphemeral()) return;
+    const hour = this.reminderHour();
+    void bridge().then((b) => b.planReminder(hour, doneToday));
+  }
+
+  /** Settings rows for the reminder: a switch, and the hour once it is on. */
+  private reminderSettings(): HTMLElement[] {
+    const on = h('input', { type: 'checkbox' }) as HTMLInputElement;
+    const when = h('select', { class: 'setting-select', 'aria-label': 'Reminder time' }) as HTMLSelectElement;
+    for (let hr = 5; hr <= 22; hr++) when.append(h('option', { value: String(hr) }, hourLabel(hr)));
+    const whenRow = h('label', { class: 'setting' }, h('span', {}, 'Remind me at'), when);
+    const show = () => {
+      const hour = this.reminderHour();
+      on.checked = hour !== null;
+      when.value = String(hour ?? REMINDER_HOUR);
+      whenRow.hidden = hour === null;
+    };
+    const plan = () => this.planReminder(loadDays()[this.today]?.finished === true);
+    on.addEventListener('change', async () => {
+      if (!on.checked) {
+        saveNumber('reminder', -1);
+        show();
+        plan();
+        return;
+      }
+      const allowed = await (await bridge()).askReminder();
+      if (allowed) saveNumber('reminder', Number(when.value) || REMINDER_HOUR);
+      else this.toast('Notifications are off for Cthulhoo. Allow them in the phone’s settings first.', 4200);
+      show();
+      plan();
+    });
+    when.addEventListener('change', () => {
+      saveNumber('reminder', Number(when.value));
+      plan();
+    });
+    show();
+    return [h('label', { class: 'setting' }, h('span', {}, 'Daily reminder'), on), whenRow];
   }
 
   private openResults(rec: DayRecord) {
@@ -1853,7 +1904,7 @@ export class App {
       h('img', { class: 'card-preview', src: url, alt: `Sounding chart of the dive: ${fmtMetres(total)} metres, ${place}` }),
       h('p', { class: 'flavor' }, 'Press and hold the card to save or share it. On a computer, ', h('span', { class: 'nowrap' }, 'right-click'), ' it.'),
     ];
-    const actions = ARTIFACT
+    const actions = ARTIFACT || NATIVE
       ? undefined
       : [h('a', { class: 'btn primary', href: url, download: `cthulhoo-${rec.practice ? 'practice' : rec.day}.png`, html: `${ICONS.image}<span>Download the card</span>` })];
     this.sheet('Your sounding chart', body, { actions, onClose: () => window.setTimeout(() => URL.revokeObjectURL(url), 400) });
@@ -2469,14 +2520,16 @@ export class App {
       this.music.setEnabled(music.checked);
     });
     // Only phones that can vibrate are offered vibration.
-    const canBuzz = typeof navigator.vibrate === 'function';
+    const canBuzz = NATIVE || typeof navigator.vibrate === 'function';
     this.sheet('Settings', [
       h('label', { class: 'setting' }, h('span', {}, 'Sound'), sound),
       h('label', { class: 'setting' }, h('span', {}, 'Music'), music),
       h('label', { class: 'setting' }, h('span', {}, 'Volume'), vol),
       h('label', { class: 'setting' }, h('span', {}, 'Reduce motion'), motion),
       canBuzz ? h('label', { class: 'setting' }, h('span', {}, 'Vibration'), haptics) : null,
-      h('p', { class: 'flavor' }, 'No sound on an iPhone? Check the silent switch. Everything you play is kept only in this browser.'),
+      ...(NATIVE ? this.reminderSettings() : []),
+      h('p', { class: 'flavor' }, 'No sound on an iPhone? Check the silent switch. Everything you play is kept only ' + (NATIVE ? 'on this phone.' : 'in this browser.')),
+      h('p', { class: 'flavor' }, h('a', { href: NATIVE ? `${SITE_URL}privacy.html` : './privacy.html', target: '_blank', rel: 'noopener' }, 'Privacy: what the game keeps and sends')),
       ...this.disputesSection(),
     ]);
   }

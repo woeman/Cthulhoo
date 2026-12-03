@@ -1,0 +1,224 @@
+# Builds the phone app (the game wrapped with Capacitor, see docs/phone-app.md) and tries it:
+#   Android  a test build anyone can install on an Android phone (under Artifacts), played once
+#            on an emulator: the title, a whole dive, the share sheet, the back button.
+#   iPhone   built for the simulator and opened there, with a screenshot under Artifacts.
+# Neither needs a store account. The builds that go to the stores are signed with keys only
+# the owner holds; docs/phone-app.md says how those are made.
+name: Build the phone app
+
+on:
+  pull_request:
+    paths:
+      - android/**
+      - ios/**
+      - src/native/**
+      - capacitor.config.json
+      - package.json
+      - package-lock.json
+      - dev/app-check.cjs
+      - .github/workflows/phone-app.yml
+  push:
+    branches: [main]
+    paths:
+      - android/**
+      - ios/**
+      - src/native/**
+      - capacitor.config.json
+      - .github/workflows/phone-app.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phone-app-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Build the game for the app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # A pull request's app talks to that pull request's own preview (its séances, cults and
+      # census are apart from the live ones). Any other build talks to the live game.
+      - name: Find the relay and the website
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          RELAY_URL: ${{ vars.RELAY_URL }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          sub=""
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            sub=$(curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain // empty' || true)
+          fi
+          relay=""
+          if [ -n "$PR" ]; then
+            if [ -n "$sub" ]; then
+              relay="https://cthulhoo-preview-pr$PR.$sub.workers.dev"
+              echo "VITE_SITE_URL=$relay/" >> "$GITHUB_ENV"
+            fi
+          else
+            relay="$RELAY_URL"
+            [ -z "$relay" ] && [ -n "$sub" ] && relay="https://cthulhoo-relay.$sub.workers.dev"
+          fi
+          if [ -n "$relay" ]; then
+            echo "VITE_RELAY_URL=$relay" >> "$GITHUB_ENV"
+            echo "::notice::Building the app with the relay at $relay"
+          else
+            echo "::notice::No relay: the app's Séance is pass-and-play only."
+          fi
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-web-files
+          path: dist
+          retention-days: 3
+
+  android:
+    name: Android
+    needs: web
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: app-web-files
+          path: dist
+      - run: npx cap sync android
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build the test app
+        working-directory: android
+        run: ./gradlew assembleDebug -PappVersionCode=${{ github.run_number }} -PappVersionName=0.1.${{ github.run_number }}
+      - name: Name the test app
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/cthulhoo-test.apk
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cthulhoo-android-test-app
+          path: out/cthulhoo-test.apk
+      # The store build, signed here with a throwaway key: it proves the store build still
+      # builds. The real one is signed with the owner's upload key (docs/phone-app.md).
+      - name: Build the store bundle with a throwaway key
+        working-directory: android
+        env:
+          ANDROID_KEYSTORE_FILE: ${{ runner.temp }}/throwaway.jks
+          ANDROID_KEYSTORE_PASSWORD: throwaway
+          ANDROID_KEY_ALIAS: upload
+        run: |
+          keytool -genkeypair -keystore "$ANDROID_KEYSTORE_FILE" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" \
+            -keyalg RSA -keysize 2048 -validity 1 -dname "CN=throwaway"
+          ./gradlew bundleRelease -PappVersionCode=${{ github.run_number }} -PappVersionName=0.1.${{ github.run_number }}
+          ls -la app/build/outputs/bundle/release
+      - name: Install a browser driver
+        working-directory: ${{ runner.temp }}
+        run: |
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund playwright@1.63.0
+      - name: Let the emulator use the machine's own processor
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Play the app on an emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          NODE_PATH: ${{ runner.temp }}/node_modules
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          # The game's moving deep is drawn without a graphics card here, which is heavy: give the
+          # emulator all four of the runner's processors and more memory. swangle (ANGLE on
+          # SwiftShader) is the software renderer the emulator itself recommends without a GPU;
+          # the older swiftshader_indirect made the emulator quit a few minutes into the dive.
+          cores: 4
+          ram-size: 4096M
+          heap-size: 512M
+          disable-animations: false
+          emulator-options: -no-window -gpu swangle_indirect -noaudio -no-boot-anim -no-snapshot-save
+          script: |
+            mkdir -p app-check
+            adb logcat -c || true
+            nohup adb logcat -v time > app-check/logcat.txt 2>&1 &
+            adb install -r out/cthulhoo-test.apk
+            node dev/app-check.cjs app-check || (echo "---- what the phone logged last ----"; grep -E -i "FATAL|crash|lowmemory|killing|ANR|cthulhoo|chromium|webview" app-check/logcat.txt | grep -v SafeAreaInset | tail -n 30; exit 1)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-app-screenshots
+          path: app-check
+
+  ios:
+    name: iPhone
+    needs: web
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: app-web-files
+          path: dist
+      - run: npx cap sync ios
+      - name: Build for the simulator
+        run: |
+          xcodebuild -version
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/ios-build" \
+            CODE_SIGNING_ALLOWED=NO build | tail -40
+      - name: Open it on a simulated iPhone
+        run: |
+          mkdir -p ios-check
+          app="$RUNNER_TEMP/ios-build/Build/Products/Debug-iphonesimulator/App.app"
+          phone=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | test("^iPhone"))][0].udid')
+          echo "Simulator: $(xcrun simctl list devices available | grep "$phone")"
+          xcrun simctl boot "$phone"
+          xcrun simctl bootstatus "$phone" -b
+          xcrun simctl install "$phone" "$app"
+          # What the game writes to its console comes out of the app's own output: the title says when it is up.
+          xcrun simctl launch --console-pty "$phone" io.github.woeman.cthulhoo > ios-check/app.log 2>&1 &
+          up=""
+          for i in $(seq 1 30); do
+            sleep 4
+            if grep -q "cthulhoo app: title up" ios-check/app.log; then up=yes; break; fi
+          done
+          sleep 4
+          xcrun simctl io "$phone" screenshot ios-check/01-title.png
+          grep -a "cthulhoo app" ios-check/app.log | tail -5 || true
+          {
+            echo "## The iPhone app, opened once on a simulator"
+            echo
+            if [ -n "$up" ]; then echo "- ✅ The app opens on the title."; else echo "- ❌ The app did not report its title within two minutes."; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          [ -n "$up" ]
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-app-screenshots
+          path: ios-check

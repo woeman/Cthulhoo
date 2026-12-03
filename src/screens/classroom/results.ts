@@ -14,6 +14,7 @@ import { listNames } from '../seance/model';
 import { sealEl, tierName } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
 import { boutLine, classLine, MODE_COPY, plural, tableName, tableStyle } from './parts';
+import { NATIVE, bridge } from '../../native';
 
 /** A moment as the host's own device writes dates: "Saturday 28 November 2026, 3:30 pm". */
 export function whenOf(at: number, long = true): string {
@@ -27,6 +28,9 @@ export function whenOf(at: number, long = true): string {
   }
 }
 
+/** Where a saved file went, for the note under the button. */
+export const savedWhere = (): string => (NATIVE ? 'Choose where to keep it.' : 'Look in this device’s downloads.');
+
 /**
  * Hands the browser a file to save. A spreadsheet's file begins with the mark
  * that tells Excel its letters are UTF-8, or an é in a name arrives as two
@@ -35,6 +39,11 @@ export function whenOf(at: number, long = true): string {
 export function saveFile(name: string, text: string, type: 'text/csv' | 'text/plain'): boolean {
   try {
     const blob = new Blob([type === 'text/csv' ? String.fromCharCode(0xfeff) : '', text], { type: `${type};charset=utf-8` });
+    if (NATIVE) {
+      // The phone app has no downloads folder to drop a file in: its share sheet takes it (Files, mail, a drive).
+      void bridge().then((b) => b.share({ title: name, file: { name, blob } }));
+      return true;
+    }
     const url = URL.createObjectURL(blob);
     const a = h('a', { href: url, download: name, hidden: true });
     document.body.append(a);
@@ -89,7 +98,7 @@ export class ResultsScene extends Scene {
     };
     const save = (kind: string, text: string, what: string) => {
       const name = logFileName(log, kind);
-      tell(saveFile(name, text, 'text/csv') ? `${what} saved as ${name}. Look in this device’s downloads.` : 'This browser would not save a file. Print the page instead.');
+      tell(saveFile(name, text, 'text/csv') ? `${what} saved as ${name}. ${savedWhere()}` : 'This browser would not save a file. Print the page instead.');
     };
     const marks = act('Download the marks (.csv)', 'primary', () => save('marks', marksCsv(log, words), 'The marks were'));
     const answers = act('Download every answer (.csv)', 'ghost', () => save('answers', answersCsv(log, words), 'Every answer was'));

@@ -2057,6 +2057,20 @@ a.btn {
   cursor: pointer;
 }
 
+.setting[hidden] {
+  display: none;
+}
+
+.setting-select {
+  min-height: 40px;
+  padding: 0 var(--space-2);
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--color-rule-soft);
+  border-radius: 4px;
+}
+
 .setting input[type='checkbox'] {
   width: 24px;
   height: 24px;

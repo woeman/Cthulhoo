@@ -12,7 +12,7 @@ import { tierDepths } from '../seance/model';
 import { tierName } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
 import { plural } from './parts';
-import { saveFile, whenOf } from './results';
+import { saveFile, savedWhere, whenOf } from './results';
 
 /** The largest file taken as a set: far past the longest set, short of a mistake (a video, a whole textbook). */
 const FILE_MAX = 400_000;
@@ -202,7 +202,7 @@ export class SetEditScene extends Scene {
       this.flush();
       const name = setFileName(this.set);
       const ok = saveFile(name, setFileText(this.set), 'text/plain');
-      this.note(ok ? `Saved as ${name}. Look in this device’s downloads.` : 'This browser would not save a file.');
+      this.note(ok ? `Saved as ${name}. ${savedWhere()}` : 'This browser would not save a file.');
     });
     let armed = 0;
     const drop = h('button', { class: 'btn ghost cs-drop', type: 'button' }, 'Delete this set') as HTMLButtonElement;
