@@ -314,6 +314,46 @@ so that spelling keeps its plain key too. Typos in the name are still forgiven
 Eighty-Four"). A number that never existed, such as Henry IX, is refused
 unless a trap names it.
 
+### 5b. Place words are optional
+
+Many answers carry the kind of place they are as a word of their own: "Tower
+Bridge", "Lake Eyre", "Mount Everest", "Isle of Skye", "Niagara Falls".
+Players often leave that word out, or add it to a name the bank keeps bare.
+On a question about places, the word is optional both ways, with no need to
+list the short form as an alias.
+
+- **Which questions.** Only questions in the geography, history, myth and
+  sport categories. A place word is at home on one when the question names it
+  ("Name a famous bridge", "Name a bay or harbour"), or when at least three
+  answers, and at least one in twenty, begin or end with a word of its kind.
+  "Sea" and "square" count only when the question names them, because they
+  are so often part of a name ("Sea King", "Square leg"). A word that only
+  describes the next one does not count: "sea" in "Name a sea monster".
+- **The words.** Each belongs to a kind: bridge (bridge, viaduct), mount
+  (mount, mt, mountain, mountains, mont, monte), lake (lake, loch, lough),
+  river, creek, island (island, islands, isle, isles), sea, ocean, bay, gulf,
+  strait, desert, falls (falls, waterfall), tower, cathedral (cathedral,
+  basilica, minster), abbey, church, mosque, temple, castle, palace, street
+  (street, road, avenue, boulevard, lane), square, glacier, peninsula, cape,
+  canyon (canyon, gorge), valley, forest, reef, harbour, volcano, range, canal,
+  lighthouse, park ("national park" too), beach, plateau, dam, cave, airport,
+  lagoon, peak and crater. They are dropped from the start of a name (with an
+  "of" or "the" after them: "Isle of Skye" is Skye) or from the end (with any
+  small word left hanging before them)). A name is never cut down to place
+  words alone: "Volcano Island" does not become "Island", though "Tower
+  Bridge" becomes "Tower" when the question is about bridges.
+- **Answers.** Each spelling also gets a key without its place words: "Tower
+  Bridge" is also "Tower". That key is only added when no spelling, trap or
+  decoy of the question already has it, and when it is at least four letters.
+  If two answers shorten to the same key, it goes to the better-known one
+  (the lower tier), as for any shared name. A shortened key takes no typos,
+  so a slip of a whole name is never read as a shortened one.
+- **Inputs.** If nothing has matched after typos are forgiven (step 5), the
+  input is tried again without its place words, exactly, and only a right
+  answer counts: "Mount Kilimanjaro" finds Kilimanjaro, but a shortening that
+  lands on a trap or decoy is ignored. A reading of fewer than four letters,
+  or one that starts with a lone letter ("Isle o Man"), is not tried.
+
 ### 6. Break ties
 
 - If a trap or decoy is at least as close as any right answer, the wrong

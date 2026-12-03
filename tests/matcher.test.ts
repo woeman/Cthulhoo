@@ -258,3 +258,76 @@ describe('second chances', () => {
     expect(fuzzy(film, 'Toy Stroy 1995')).toBe(true);
   });
 });
+
+describe('place words', () => {
+  const bridges: PromptDef = {
+    id: 'test-bridges',
+    category: 'geography',
+    text: 'Name a famous bridge.',
+    answers: [
+      { answer: 'Sydney Harbour Bridge', tier: 1 },
+      { answer: 'Tower Bridge', tier: 1 },
+      { answer: 'Brooklyn Bridge', tier: 1 },
+      { answer: 'Rialto', tier: 2 },
+      { answer: 'Bridge of Sighs', tier: 2 },
+    ],
+    traps: [{ answer: 'Big Ben', reason: 'A clock tower, not a bridge.' }],
+  } as unknown as PromptDef;
+  const mountains: PromptDef = {
+    id: 'test-mountains',
+    category: 'geography',
+    text: 'Name a famous mountain.',
+    answers: [
+      { answer: 'Mount Everest', tier: 1 },
+      { answer: 'Kilimanjaro', tier: 1 },
+      { answer: 'Mount Kosciuszko', tier: 1 },
+    ],
+  } as unknown as PromptDef;
+  const lakes: PromptDef = {
+    id: 'test-lakes',
+    category: 'geography',
+    text: 'Name a lake or waterfall.',
+    answers: [
+      { answer: 'Lake Victoria', tier: 1 },
+      { answer: 'Loch Ness', tier: 1 },
+      { answer: 'Victoria Falls', tier: 2 },
+    ],
+  } as unknown as PromptDef;
+  const accepted = (p: PromptDef, input: string) => {
+    const r = matchAnswer(p, input);
+    return r.kind === 'accept' ? r.answer.answer : r.kind;
+  };
+
+  it('accepts an answer without its place word', () => {
+    expect(accepted(bridges, 'Sydney Harbour')).toBe('Sydney Harbour Bridge');
+    expect(accepted(bridges, 'Tower')).toBe('Tower Bridge');
+    expect(accepted(bridges, 'brooklyn')).toBe('Brooklyn Bridge');
+    expect(accepted(bridges, 'Sighs')).toBe('Bridge of Sighs');
+    expect(accepted(mountains, 'Everest')).toBe('Mount Everest');
+    expect(accepted(mountains, 'Kosciuszko')).toBe('Mount Kosciuszko');
+    expect(accepted(lakes, 'Ness')).toBe('Loch Ness');
+  });
+  it('accepts an answer with a place word the bank leaves out', () => {
+    expect(accepted(bridges, 'Rialto Bridge')).toBe('Rialto');
+    expect(accepted(mountains, 'Mount Kilimanjaro')).toBe('Kilimanjaro');
+    expect(accepted(mountains, 'Mt Kilimanjaro')).toBe('Kilimanjaro');
+    expect(accepted(mountains, 'Mt Everest')).toBe('Mount Everest');
+  });
+  it('never lets a shorter reading steal or blur another answer', () => {
+    // "Victoria" could be Lake Victoria or Victoria Falls: like any shared name, it goes to the better known.
+    expect(accepted(lakes, 'Victoria')).toBe('Lake Victoria');
+    expect(accepted(lakes, 'Victoria Falls')).toBe('Victoria Falls');
+    expect(matchAnswer(bridges, 'Big Ben').kind).toBe('trap');
+    // A typo of a whole name is still read as that name, not as a shortened one.
+    expect(accepted(bridges, 'Sydny Harbour Bridge')).toBe('Sydney Harbour Bridge');
+  });
+  it('leaves questions that are not about places alone', () => {
+    const sea: PromptDef = {
+      id: 'test-sea-creatures',
+      category: 'nature',
+      text: 'Name a creature that lives in the sea.',
+      answers: [{ answer: 'Sea lion', tier: 1 }],
+    } as unknown as PromptDef;
+    expect(accepted(sea, 'Lion')).toBe('reject');
+  });
+});
