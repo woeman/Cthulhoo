@@ -1,0 +1,18 @@
+id: eslplus-ous-words
+text: Name a word that ends in "-ous".
+category: language
+flavor: The deep is dangerous, mysterious and enormous. Name another word that ends in "-ous".
+rules: Any English adjective ending in -ous, like famous or nervous.
+section: Word building
+---
+1 Famous | Famos | Famus
+1 Nervous | Nervus | Nervos
+1 Delicious | Delishus | Delicous
+1 Jealous | Jelous | Jealus
+1 Serious | Serius
+1 Curious | Curius | Curios
+2+ Generous | Gorgeous | Fabulous | Marvellous / Marvelous | Glamorous | Humorous | Various | Previous | Obvious | Anxious | Envious | Furious | Hilarious | Ridiculous | Courageous | Adventurous | Ambitious | Cautious | Conscious | Unconscious | Continuous | Disastrous | Enormous | Dangerous | Mysterious | Numerous | Outrageous | Poisonous | Precious | Religious | Spacious | Suspicious | Tremendous | Vicious | Zealous | Advantageous | Anonymous | Autonomous | Contagious | Infectious | Mountainous | Nutritious | Gracious | Ambiguous | Monotonous | Rebellious | Ferocious | Atrocious | Luxurious | Glorious | Victorious | Notorious | Industrious | Studious | Harmonious | Tedious | Odious | Obnoxious | Pious | Porous | Rigorous | Vigorous | Humongous | Scrumptious | Prestigious | Spontaneous | Simultaneous | Miscellaneous | Instantaneous | Courteous | Hideous | Righteous | Erroneous | Joyous | Callous | Cancerous | Venomous | Mischievous | Grievous | Tremulous | Perilous | Treacherous | Murderous | Thunderous | Hazardous | Ponderous | Cavernous | Monstrous | Wondrous | Fictitious | Ravenous | Fibrous | Gaseous | Igneous | Aqueous | Dubious | Fatuous | Arduous | Strenuous | Tenuous | Sumptuous | Virtuous | Voluptuous
+3+ Ominous | Tumultuous | Cadaverous | Lugubrious | Nefarious | Insidious | Pernicious | Iniquitous | Perfidious | Rapacious | Voracious | Pugnacious | Loquacious | Tenacious | Audacious | Capricious | Fastidious | Fractious | Gregarious | Impervious | Incongruous | Innocuous | Libidinous | Ludicrous | Meticulous | Obsequious | Oblivious | Ostentatious | Precarious | Preposterous | Promiscuous | Sanctimonious | Scandalous | Scrupulous | Unscrupulous | Superfluous | Surreptitious | Vivacious | Vociferous | Raucous | Querulous | Garrulous | Tortuous | Torturous | Felonious | Infamous | Blasphemous | Sacrilegious | Gelatinous | Glutinous | Ichorous | Bulbous | Nebulous
+5 Squamous :: Covered in scales, like a fish or snake; Lovecraft loved it and used it for his sea creatures.
+6 Cacophonous :: Harsh and jarring to hear; from the Greek "kakos" (bad) and "phone" (sound).
+x Us | Bus | Thus :: That ends in "-ous" letters, but it isn't an -ous adjective.

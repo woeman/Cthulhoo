@@ -2,7 +2,7 @@
  "about": "Chinese (Simplified) and Japanese names a class may type for an answer, beside the English. Each set lists the questions it is added to (pack ids and their daily twins) and, for each answer as the bank names it, its local spellings: Simplified Chinese first, then Japanese. Katakana and hiragana are read alike and are never typo-matched. A spelling another answer of the same question already holds is left out when the question is asked. See src/game/local-names.ts.",
  "sets": {
   "countries": {
-   "questions": ["commonwealth-countries", "countries", "countries-africa", "countries-americas", "countries-asia", "countries-bordering-china", "drive-on-left", "economics-apec", "economics-big-economies", "economics-commonwealth-countries", "economics-dollar-countries", "economics-euro-countries", "economics-g20-members", "economics-hyperinflation", "economics-tax-havens", "eu-countries", "geography-countries", "geography-countries-africa", "geography-countries-americas", "geography-countries-asia", "geography-countries-bordering-china", "geography-countries-europe", "geography-drive-on-left", "geography-eu-countries", "geography-island-countries", "geography-landlocked-countries", "geography-mediterranean-countries", "geography-oceania", "geography-opec-members", "geography-rugby-nations", "geography-world-cup-hosts", "history-monarchies-today", "history-soviet-republics", "hyperinflation", "island-countries", "landlocked-countries", "languages-french-speaking", "languages-spanish-speaking", "mediterranean-countries", "monarchies-today", "opec-members", "rugby-nations", "soviet-republics", "statistics-populous-countries", "tax-havens", "world-cup-hosts"],
+   "questions": ["commonwealth-countries", "countries", "countries-africa", "countries-americas", "countries-asia", "countries-bordering-china", "drive-on-left", "economics-apec", "economics-big-economies", "economics-commonwealth-countries", "economics-dollar-countries", "economics-euro-countries", "economics-g20-members", "economics-hyperinflation", "economics-tax-havens", "esl-a-country", "eu-countries", "geography-countries", "geography-countries-africa", "geography-countries-americas", "geography-countries-asia", "geography-countries-bordering-china", "geography-countries-europe", "geography-drive-on-left", "geography-eu-countries", "geography-island-countries", "geography-landlocked-countries", "geography-mediterranean-countries", "geography-oceania", "geography-opec-members", "geography-rugby-nations", "geography-world-cup-hosts", "history-monarchies-today", "history-soviet-republics", "hyperinflation", "island-countries", "landlocked-countries", "languages-french-speaking", "languages-spanish-speaking", "mediterranean-countries", "monarchies-today", "opec-members", "rugby-nations", "soviet-republics", "statistics-populous-countries", "tax-havens", "world-cup-hosts"],
    "names": {
     "Australia": ["澳大利亚", "澳洲", "オーストラリア", "豪州"],
     "United States": ["美国", "美利坚合众国", "美利坚", "アメリカ", "アメリカ合衆国", "米国"],
@@ -237,7 +237,7 @@
    }
   },
   "capitals": {
-   "questions": ["african-cities", "capital-cities", "capitals-asia", "european-capitals", "geography-african-cities", "geography-capital-cities", "geography-capitals-asia", "geography-european-capitals", "geography-olympic-host-cities", "olympic-host-cities"],
+   "questions": ["african-cities", "capital-cities", "capitals-asia", "esl-a-city", "european-capitals", "geography-african-cities", "geography-capital-cities", "geography-capitals-asia", "geography-european-capitals", "geography-olympic-host-cities", "olympic-host-cities"],
    "names": {
     "London": ["伦敦", "ロンドン"],
     "Paris": ["巴黎", "パリ"],
@@ -601,7 +601,7 @@
    }
   },
   "china-cities": {
-   "questions": ["chinese-cities", "geography-chinese-cities", "geography-shipping-ports", "shipping-ports"],
+   "questions": ["chinese-cities", "esl-a-city", "geography-chinese-cities", "geography-shipping-ports", "shipping-ports"],
    "names": {
     "Beijing": ["北京", "ペキン"],
     "Shanghai": ["上海", "シャンハイ"],
@@ -690,7 +690,7 @@
    }
   },
   "japan-cities": {
-   "questions": ["geography-japanese-cities", "japanese-cities", "japanese-prefectures"],
+   "questions": ["esl-a-city", "geography-japanese-cities", "japanese-cities", "japanese-prefectures"],
    "names": {
     "Tokyo": ["东京", "東京", "とうきょう"],
     "Kyoto": ["京都", "きょうと"],
@@ -781,7 +781,7 @@
    }
   },
   "languages": {
-   "questions": ["dead-languages", "languages-dead-languages", "languages-languages-at-home", "languages-languages-of-india", "languages-living-languages", "languages-of-india", "living-languages"],
+   "questions": ["dead-languages", "esl-a-language", "languages-dead-languages", "languages-languages-at-home", "languages-languages-of-india", "languages-living-languages", "languages-of-india", "living-languages"],
    "names": {
     "English": ["英语", "英文", "英語", "えいご"],
     "French": ["法语", "法文", "フランス語"],

@@ -1,0 +1,56 @@
+id: esl-a-chore
+text: Name a job you do to keep a home clean and tidy.
+category: misc
+flavor: In the lighthouse keeper's log, every chore is ticked. Every day. For forty years after he vanished.
+rules: Any housework or chore, like washing the dishes or making the bed.
+section: Home
+---
+1 Washing the dishes | Wash the dishes | Washing up | Dishes | Wash dishes | Doing the dishes
+1 Cleaning | Clean | Cleaning the house | Clean the house
+1 Vacuuming | Vacuum | Vacumming | Hoovering
+1 Making the bed | Make the bed | Make bed | Bed making
+1 Laundry | Washing clothes | Do the washing | Washing | Wash clothes
+1 Cooking | Cook | Cook dinner | Cooking dinner
+2 Sweeping | Sweep | Sweep the floor
+2 Mopping | Mop | Mop the floor
+2 Dusting | Dust
+2 Taking out the rubbish | Take out the rubbish | Take out the trash | Rubbish | Bins | Put the bins out
+2 Ironing | Iron clothes | Iron
+2 Folding clothes | Fold clothes | Folding the washing | Fold the washing
+2 Hanging out the washing | Hang out the washing | Hang the washing
+2 Tidying | Tidy up | Tidy your room | Clean your room | Clean my room | Tidy my room | Tidying my room | Cleaning my room
+2 Feeding the pet | Feed the dog | Feed the cat | Feed the pets
+2 Walking the dog | Walk the dog
+2 Setting the table | Set the table
+2 Clearing the table | Clear the table
+2 Drying the dishes | Dry the dishes | Wiping up
+2 Loading the dishwasher | Unload the dishwasher | Empty the dishwasher
+2 Cleaning the toilet | Clean the toilet
+2 Cleaning the bathroom | Clean the bathroom
+2 Shopping | Grocery shopping | Getting groceries
+2 Mowing the lawn | Mow the lawn | Mowing
+2 Watering the plants | Water the plants | Watering the garden
+2 Washing the car | Wash the car
+2 Wiping the bench | Wipe the table | Wipe the benches
+3 Cleaning the windows | Wash the windows
+3 Changing the sheets | Change the sheets
+3 Recycling | Sorting the recycling
+3 Weeding | Pull out weeds
+3 Raking leaves | Rake the leaves
+3 Cleaning the fridge | Clean the oven
+3 Scrubbing | Scrub the floor
+3 Polishing | Polish
+3 Putting things away | Put away toys | Put away shopping
+3 Cleaning the gutters | Gutters
+3 Emptying the bins | Empty the bins
+3 Bringing the bins in
+3 Babysitting | Looking after siblings
+3 Cleaning the pool | Pool cleaning
+4 Decluttering | Declutter
+4 Spring cleaning | Spring clean
+4 Defrosting the freezer
+4 Descaling the kettle
+4 Darning socks | Darning | Mending | Sewing buttons
+5 Beating the rugs | Rug beating :: Before vacuum cleaners, rugs were hung on a line and hit with a wire or cane beater to knock the dust out.
+6 Blackleading | Black-leading the stove :: Victorian servants rubbed graphite polish onto iron stoves to keep them black and stop rust.
+x Homework | Sleeping | Watching TV :: Not a household chore.

@@ -1,0 +1,19 @@
+id: eslplus-ology-words
+text: Name a subject or science that ends in "-ology".
+category: language
+flavor: Somewhere in the archive there is a book on a subject that ends in "-ology". The subject is us.
+rules: Any field of study whose name ends in -ology, like biology or psychology.
+section: Study
+---
+1 Biology | Biolgy | Bilogy
+1 Psychology | Psycology | Sychology | Phsychology
+1 Technology | Tecnology | Tech
+1 Geology | Geolgy
+1 Zoology | Zology
+1 Ecology | Ekology
+2+ Archaeology / Archeology | Anthropology | Sociology | Criminology | Astrology | Theology | Mythology | Meteorology | Physiology | Pathology | Cardiology | Neurology | Dermatology | Radiology | Oncology | Gynaecology / Gynecology | Immunology | Microbiology | Virology | Toxicology | Pharmacology | Ophthalmology | Audiology | Epidemiology | Seismology | Volcanology / Vulcanology | Oceanology | Hydrology | Climatology | Musicology | Methodology | Terminology | Chronology | Ideology | Etymology | Entomology | Ornithology | Ichthyology | Herpetology | Mammalogy | Primatology | Marine biology | Palaeontology / Paleontology | Egyptology | Genealogy | Cosmology | Astrobiology | Biotechnology | Nanotechnology | Gerontology | Kinesiology | Graphology | Numerology | Phrenology | Scientology | Phraseology | Morphology | Phonology | Endocrinology | Haematology / Hematology | Nephrology | Urology | Rheumatology | Odontology | Embryology | Histology | Cytology | Mycology | Bacteriology | Parasitology | Limnology | Glaciology | Speleology | Mineralogy | Petrology | Topology | Cryptology | Futurology | Penology | Victimology
+3+ Teuthology | Malacology | Conchology | Oology | Myrmecology | Lepidopterology | Arachnology | Dendrology | Bryology | Pteridology | Phycology | Palynology | Pedology | Selenology | Planetology | Exobiology | Xenobiology | Oneirology | Thanatology | Eschatology | Demonology | Angelology | Hagiology | Campanology | Vexillology | Philology | Lexicology | Sinology | Japanology | Assyriology | Papyrology | Horology | Enology / Oenology | Zymology | Trichology | Craniology | Osteology | Serology | Sexology | Proctology | Psephology | Deontology | Axiology | Ontology | Phenomenology | Teleology | Soteriology | Ecclesiology | Christology | Cetology | Batology | Nematology | Acarology | Helminthology | Ethology | Synecology
+4+ Carcinology | Pogonology | Brontology | Nephology | Hippology | Dipterology | Coleopterology
+5 Thalassology :: The study of seas and oceans; from the Greek "thalassa", meaning sea. Another word for oceanography.
+6 Cryptozoology :: The search for animals not proven to exist; the word was made popular by Bernard Heuvelmans in the 1950s.
+x Biologist | Psychologist :: That's the person. Name the subject.

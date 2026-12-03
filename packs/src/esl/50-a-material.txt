@@ -1,0 +1,105 @@
+id: esl-a-material
+text: Name a material that things are made of.
+category: science
+flavor: The diving suit is made of rubber, brass and glass. The thing that tore it open was made of something else.
+rules: Any material or substance that objects are made from, like wood, metal or plastic.
+section: Things
+---
+1 Wood | Wooden | Timber | Wud
+1 Plastic | Plastik
+1 Metal | Metals | Mettle
+1 Glass | Glas
+1 Paper | Papper
+1 Stone | Rock | Rocks
+2 Cotton | Coton
+2 Wool | Woolen | Woollen
+2 Silk
+2 Leather | Lether
+2 Rubber | Ruber
+2 Iron
+2 Steel | Stainless steel
+2 Aluminium | Aluminum | Alfoil | Foil
+2 Gold
+2 Silver
+2 Copper
+2 Bronze
+2 Brass
+2 Concrete
+2 Cement
+2 Brick | Bricks
+2 Cardboard | Card
+2 Cloth | Fabric | Material
+2 Clay
+2 Ceramic | Ceramics | Pottery | Porcelain
+2 Sand
+2 Mud
+2 Dirt | Soil
+2 Nylon
+2 Polyester
+2 Denim
+2 Bamboo
+2 Cork
+2 Straw
+2 Marble
+2 Granite
+2 Diamond
+2 Wax
+2 Candle wax
+2 Oil
+2 Ice
+2 Snow
+2 Water
+2 Feathers
+2 Fur
+2 Bone | Bones
+2 Tin
+2 Lead
+2 Zinc
+2 Titanium
+2 Plywood
+2 MDF
+2 Chipboard
+3 Carbon fibre | Carbon fiber
+3 Fibreglass | Fiberglass
+3 Kevlar
+3 Lycra | Spandex
+3 Velcro
+3 Linen
+3 Hemp
+3 Jute
+3 Felt
+3 Velvet
+3 Satin
+3 Lace
+3 Fleece
+3 Styrofoam | Polystyrene
+3 PVC
+3 Acrylic | Perspex
+3 Silicon | Silicone
+3 Graphite
+3 Carbon
+3 Asphalt | Bitumen | Tar
+3 Gravel
+3 Ivory
+3 Shell | Pearl | Mother of pearl
+3 Resin
+3 Glue
+3 Plaster
+3 Tile | Tiles
+3 Slate
+3 Terracotta
+3 Jade
+3 Amber
+3 Crystal
+4 Graphene
+4 Teflon
+4 Neoprene
+4 Papier-mâché | Papier mache
+4 Washi
+4 Rice paper
+4 Lacquer
+4 Shellac
+4 Varnish
+5 Adobe | Mud brick :: Sun-dried bricks of earth, sand and straw, used for building for thousands of years in hot, dry places.
+6 Bakelite :: The first fully synthetic plastic, invented in 1907; it was used for old phones, radios and jewellery.
+x Hammer | Table | Shirt :: That's a thing, not a material.

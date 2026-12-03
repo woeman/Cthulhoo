@@ -1,0 +1,64 @@
+id: esl-a-farm-animal
+text: Name an animal you might see on a farm.
+category: nature
+flavor: The farm by the sea has a barn that faces the water. The animals never sleep with their backs to it.
+rules: Any animal kept or often seen on a farm.
+section: Animals
+---
+1 Cow | Cows | Bull | Cattle | Calf | Kow
+1 Pig | Pigs | Piglet | Hog | Sow
+1 Sheep | Lamb | Lambs | Ram | Ewe
+1 Horse | Horses | Pony | Foal | Hors
+1 Chicken | Chickens | Hen | Rooster | Chick | Chook
+1 Duck | Ducks | Duckling
+2 Goat | Goats | Kid
+2 Donkey | Donkeys | Mule
+2 Dog | Dogs | Sheepdog | Kelpie | Border collie | Cattle dog
+2 Cat | Cats | Barn cat
+2 Goose | Geese
+2 Turkey | Turkeys
+2 Rabbit | Rabbits | Bunny
+2 Alpaca | Alpacas
+2 Llama | Llamas
+2 Mouse | Mice
+2 Rat | Rats
+2 Bee | Bees | Honey bees
+2 Ox | Oxen
+2 Buffalo | Water buffalo
+2 Camel
+2 Deer
+2 Emu | Emus
+2 Fish
+2 Trout
+2 Prawns
+2 Guinea pig
+2 Ferret
+3 Quail
+3 Pheasant
+3 Peacock
+3 Yak
+3 Reindeer
+3 Bison
+3 Snake
+3 Fox
+3 Kangaroo
+3 Worms | Earthworms
+3 Silkworm | Silkworms
+3 Crow
+3 Magpie
+3 Galah
+3 Ostrich
+3 Guinea fowl
+3 Pigeons
+3 Bullock
+3 Steer
+3 Heifer
+4 Dairy cow | Holstein | Jersey cow | Friesian
+4 Angus | Wagyu
+4 Merino
+4 Clydesdale
+4 Shetland pony
+4 Draught horse
+5 Zebu | Brahman :: A humped cattle breed from India, raised in northern Australia because it copes with heat and ticks.
+6 Mangalitsa :: A Hungarian pig with thick curly wool, like a sheep.
+x Lion | Tiger | Elephant :: Those live in the wild or at a zoo.

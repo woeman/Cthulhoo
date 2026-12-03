@@ -93,6 +93,114 @@
   "eslplus-in-nature": {
    "text": "自然の中にある物を一つ挙げてください。",
    "rules": "自然の物や場所なら何でも。川、山、木、月など。人が作った物は数えません。"
+  },
+  "eslplus-phrasal-down": {
+   "text": "\"down\" を使う句動詞を一つ挙げてください。",
+   "rules": "動詞と \"down\" でできた句動詞なら何でも。どの形でも大丈夫です：sit down、sat down、sitting down。"
+  },
+  "eslplus-phrasal-off": {
+   "text": "\"off\" を使う句動詞を一つ挙げてください。",
+   "rules": "動詞と \"off\" でできた句動詞なら何でも。どの形でも大丈夫です：turn off、turned off、turning off。"
+  },
+  "eslplus-phrasal-in": {
+   "text": "\"in\" か \"into\" を使う句動詞を一つ挙げてください。",
+   "rules": "動詞と \"in\" または \"into\" でできた句動詞なら何でも。どの形でも大丈夫です：log in、logged in、logging in。"
+  },
+  "eslplus-less-words": {
+   "text": "-less で終わる単語を一つ挙げてください。",
+   "rules": "「〜がない」という意味の -less で終わる英単語なら何でも。careless や homeless など。"
+  },
+  "eslplus-ness-words": {
+   "text": "-ness で終わる単語を一つ挙げてください。",
+   "rules": "-ness で終わる英語の名詞なら何でも。happiness や kindness など。"
+  },
+  "eslplus-able-words": {
+   "text": "-able か -ible で終わる単語を一つ挙げてください。",
+   "rules": "-able または -ible で終わる英語の形容詞なら何でも。comfortable や possible など。"
+  },
+  "eslplus-re-words": {
+   "text": "「もう一度」という意味の re- で始まる動詞を一つ挙げてください。",
+   "rules": "re- が「もう一度」や「戻る」という意味の動詞なら何でも。redo、rewrite、return など。"
+  },
+  "eslplus-dis-words": {
+   "text": "「〜ない」「反対」という意味の dis- で始まる単語を一つ挙げてください。",
+   "rules": "dis- が「〜ない」や「反対」という意味の単語なら何でも。dislike、disagree、dishonest など。"
+  },
+  "eslplus-ment-words": {
+   "text": "-ment で終わる単語を一つ挙げてください。",
+   "rules": "-ment で終わる英語の名詞なら何でも。government や excitement など。"
+  },
+  "eslplus-ous-words": {
+   "text": "-ous で終わる単語を一つ挙げてください。",
+   "rules": "-ous で終わる英語の形容詞なら何でも。famous や nervous など。"
+  },
+  "eslplus-ist-jobs": {
+   "text": "-ist で終わる仕事や人を一つ挙げてください。",
+   "rules": "英語の名前が -ist で終わる仕事、役割、人なら何でも。artist や dentist など。"
+  },
+  "eslplus-ology-words": {
+   "text": "-ology で終わる学問や科学を一つ挙げてください。",
+   "rules": "名前が -ology で終わる学問分野なら何でも。biology や psychology など。"
+  },
+  "eslplus-sad-words": {
+   "text": "\"sad\" という意味の言葉を一つ挙げてください。",
+   "rules": "悲しい、うれしくないという意味の言葉や表現なら何でも。upset や miserable など。"
+  },
+  "eslplus-small-words": {
+   "text": "\"small\" という意味の言葉を一つ挙げてください。",
+   "rules": "小さい、少しという意味の言葉や表現なら何でも。tiny や mini など。"
+  },
+  "eslplus-angry-words": {
+   "text": "\"angry\" という意味の言葉を一つ挙げてください。",
+   "rules": "怒っている、いらいらしているという意味の言葉や表現なら何でも。furious や cross など。"
+  },
+  "eslplus-good-words": {
+   "text": "\"very good\" という意味の言葉を一つ挙げてください。",
+   "rules": "とても良いという意味の言葉や表現なら何でも。great や excellent など。"
+  },
+  "eslplus-make-collocations": {
+   "text": "英語で \"make\" と一緒に使うものを一つ挙げてください。例：\"make a mistake\"。",
+   "rules": "英語でよく \"make\" と一緒に使う名詞なら何でも。a cake、a mistake、a decision など。名詞だけでも大丈夫です。"
+  },
+  "eslplus-do-collocations": {
+   "text": "英語で \"do\" と一緒に使うものを一つ挙げてください。例：\"do your homework\"。",
+   "rules": "英語でよく \"do\" と一緒に使う名詞なら何でも。homework、the dishes、a favour など。名詞だけでも大丈夫です。"
+  },
+  "eslplus-take-collocations": {
+   "text": "英語で \"take\" と一緒に使うものを一つ挙げてください。例：\"take a photo\"。",
+   "rules": "英語でよく \"take\" と一緒に使う名詞なら何でも。a photo、a bus、a break など。名詞だけでも大丈夫です。"
+  },
+  "eslplus-body-idioms": {
+   "text": "体の部分を使った英語の慣用句を一つ挙げてください。",
+   "rules": "体の部分が入ったよく使う英語の慣用句やことわざなら何でも。\"break a leg\" や \"keep an eye on\" など。"
+  },
+  "eslplus-idioms-with-animals": {
+   "text": "動物が出てくる英語の慣用句やことわざを一つ挙げてください。",
+   "rules": "動物が入ったよく使う英語の慣用句やことわざなら何でも。\"raining cats and dogs\" など。"
+  },
+  "eslplus-environment-words": {
+   "text": "環境や気候に関する言葉を一つ挙げてください。",
+   "rules": "環境、自然、汚染、気候変動に関する言葉や表現なら何でも。recycling や global warming など。"
+  },
+  "eslplus-tech-words": {
+   "text": "コンピューター、スマホ、インターネットに関する言葉を一つ挙げてください。",
+   "rules": "コンピューター、スマホ、アプリ、インターネットに関する言葉や表現なら何でも。download、password、Wi-Fi など。"
+  },
+  "eslplus-hotel-words": {
+   "text": "ホテルで聞いたり使ったりする言葉を一つ挙げてください。",
+   "rules": "ホテルに泊まることに関する言葉や表現なら何でも。reception、booking、room service など。"
+  },
+  "eslplus-job-interview-words": {
+   "text": "就職の面接や仕事探しで聞いたり使ったりする言葉を一つ挙げてください。",
+   "rules": "仕事の応募や面接に関する言葉や表現なら何でも。resume、experience、salary など。"
+  },
+  "eslplus-news-words": {
+   "text": "ニュースや新聞で聞いたり読んだりする言葉を一つ挙げてください。",
+   "rules": "ニュースでよく使われる言葉や表現なら何でも。election、weather、headline など。"
+  },
+  "eslplus-crime-and-law-words": {
+   "text": "犯罪、警察、法律に関する言葉を一つ挙げてください。",
+   "rules": "犯罪、警察、裁判所、法律に関する言葉や表現なら何でも。thief、judge、arrest など。"
   }
  }
 }

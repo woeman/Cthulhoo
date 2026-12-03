@@ -1,0 +1,19 @@
+id: eslplus-sad-words
+text: Name a word or phrase that means "sad".
+category: language
+flavor: The fishermen's wives stand on the pier, looking out at the grey water. Name a word that means "sad".
+rules: Any word or phrase that means sad or unhappy, like upset or miserable.
+section: Synonyms
+---
+1 Unhappy | Unhapy | Not happy
+1 Upset | Upsett
+1 Miserable | Miserible | Misrable
+1 Depressed | Depresed | Depression
+1 Crying | Cry | Tears | Teary | In tears
+1 Down | Feeling down | Low | Feeling low
+2+ Blue / Feeling blue | Gloomy | Heartbroken | Broken-hearted / Brokenhearted | Lonely | Hurt | Sorrowful | Sorry | Glum | Grumpy | Moody | Sulky | Fed up | Disappointed | Let down | Hopeless | Grief / Grieving | Mournful / Mourning | Tearful | Weepy | Devastated | Gutted | Crushed | Shattered | Distraught | Distressed | Troubled | Discouraged | Dismal | Dreary | Down in the dumps | Low-spirited | Out of sorts | Heavy-hearted | Sad face | Bummed / Bummed out | Melancholy | Homesick | Lonesome | Dejected | Despondent | Downcast | Downhearted | Crestfallen | Forlorn | Sombre / Somber | Woeful | Wretched | Pitiful | Pathetic | Tragic | Regretful | Remorseful | Sorrow | Sadness | Unhappiness | Misery | Heartache | Heartbreak | Despair | Anguish | Agony
+3+ Disconsolate | Inconsolable | Desolate | Bereft | Bereaved | Woebegone | Doleful | Lugubrious | Morose | Sullen | Lachrymose | Plaintive | Rueful | Wistful | Pensive | Elegiac | Funereal | Joyless | Cheerless | Disheartened | Dispirited | Demoralised / Demoralized | Despairing | Angst | Ennui | Malaise | Blah | Down in the mouth | Long face | Heart sank | Under a cloud | Have the blues | Cut up | Choked up | Sooky | Sook | Sad sack | Emo
+4+ Saturnine | Dolorous | Melancholic | Weltschmerz | Hiraeth | Mono no aware
+5 Saudade :: A Portuguese word for a deep, sad longing for something or someone that is gone, often borrowed into English.
+6 Atrabilious :: Gloomy and bad-tempered; from the Latin for "black bile", which people once thought caused sadness.
+x Happy | Glad | Cheerful :: That's the opposite of sad.
