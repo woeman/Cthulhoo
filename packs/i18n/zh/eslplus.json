@@ -1,0 +1,98 @@
+{
+ "lang": "zh",
+ "pack": "eslplus",
+ "prompts": {
+  "eslplus-phrasal-up": {
+   "text": "说出一个带 \"up\" 的短语动词。",
+   "rules": "任何由动词加 \"up\" 组成的短语动词，任何形式都可以：give up、gave up 或 giving up。"
+  },
+  "eslplus-phrasal-out": {
+   "text": "说出一个带 \"out\" 的短语动词。",
+   "rules": "任何由动词加 \"out\" 组成的短语动词，任何形式都可以：find out、found out 或 finding out。"
+  },
+  "eslplus-irregular-past": {
+   "text": "说出一个不规则动词的过去式。",
+   "rules": "任何不规则英文动词的一般过去式，比如 went（来自 go）或 ate（来自 eat）。"
+  },
+  "eslplus-silent-letter": {
+   "text": "说出一个含有不发音字母的单词。",
+   "rules": "任何含有不发音字母的英文单词，比如 knife 里的 k、lamb 里的 b。词尾不发音的 e 不算。"
+  },
+  "eslplus-tion-words": {
+   "text": "说出一个以 -tion 结尾的单词。",
+   "rules": "任何以 -tion 结尾的英文单词。复数（stations）也算。"
+  },
+  "eslplus-ful-words": {
+   "text": "说出一个以 -ful 结尾的单词。",
+   "rules": "任何以 -ful 结尾的英文单词，比如 careful 或 beautiful。拼成 -full 也会被原谅。"
+  },
+  "eslplus-un-words": {
+   "text": "说出一个以 un- 开头、表示“不”的单词。",
+   "rules": "任何由 un- 加另一个词组成的单词，un- 表示“不”或“相反”，比如 unhappy 或 untie。"
+  },
+  "eslplus-happy-words": {
+   "text": "说出一个意思是 \"happy\" 的词。",
+   "rules": "任何表示高兴或非常高兴的词或短语，正式或口语都可以。"
+  },
+  "eslplus-big-words": {
+   "text": "说出一个意思是 \"big\" 的词。",
+   "rules": "任何表示大或非常大的词。"
+  },
+  "eslplus-say-words": {
+   "text": "说出一个表示以特别方式“说”的词。",
+   "rules": "任何表示以某种方式说话的动词，比如 whisper、shout 或 mumble。任何形式都可以（shouted、shouting）。"
+  },
+  "eslplus-cooking-verbs": {
+   "text": "说出一个烹饪动词。",
+   "rules": "任何表示做饭或准备食物时动作的动词，任何形式都可以（fry、fried 或 frying）。"
+  },
+  "eslplus-in-an-office": {
+   "text": "说出办公室里的一样东西。",
+   "rules": "办公室里通常有的任何东西：家具、机器、办公用品或办公室里的地方。"
+  },
+  "eslplus-hospital-words": {
+   "text": "说出医院里的一个人或一样东西。",
+   "rules": "在医院里能找到的任何职业、人、房间、机器或物品。"
+  },
+  "eslplus-money-words": {
+   "text": "说出一个和钱有关的词。",
+   "rules": "任何和钱、付款、存钱、银行或购物有关的英文单词或短语。"
+  },
+  "eslplus-at-the-airport": {
+   "text": "说出机场里的一样东西。",
+   "rules": "在机场能看到或用到的任何人、地方或东西。"
+  },
+  "eslplus-uncountable": {
+   "text": "说出一个不可数名词。",
+   "rules": "任何通常不能用数字来数的名词，所以不说 \"two\" 个，比如 water 或 advice。"
+  },
+  "eslplus-group-words": {
+   "text": "说出一个表示一群人、动物或东西的词。",
+   "rules": "任何表示一群的词，也就是集合名词，比如 team、crowd、herd 或 flock。"
+  },
+  "eslplus-ly-adverbs": {
+   "text": "说出一个以 -ly 结尾的副词。",
+   "rules": "任何以 -ly 结尾、说明事情怎么做的副词，比如 slowly 或 quickly。"
+  },
+  "eslplus-shops": {
+   "text": "说出一种商店。",
+   "rules": "任何种类的商店，按卖的东西或提供的服务来说，比如 bakery 或 bookshop。"
+  },
+  "eslplus-ways-of-moving": {
+   "text": "说出一种身体从一个地方移动到另一个地方的方式。",
+   "rules": "任何表示从一个地方移动到另一个地方的动词，比如 walk、run 或 crawl。任何形式都可以。"
+  },
+  "eslplus-homophones": {
+   "text": "说出一个和另一个词读音相同但拼法不同的词。",
+   "rules": "任何英文同音词：和另一个拼法不同的词读音一样的词。说出其中一个就可以。"
+  },
+  "eslplus-er-jobs": {
+   "text": "说出一个以 -er 结尾的职业。",
+   "rules": "任何英文名称以 -er 结尾的职业，比如 teacher 或 farmer。"
+  },
+  "eslplus-in-nature": {
+   "text": "说出大自然里的一样东西。",
+   "rules": "任何自然的东西或地方，比如河流、山、树或月亮。人造的东西不算。"
+  }
+ }
+}
