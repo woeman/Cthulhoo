@@ -74,6 +74,14 @@ describe('gentle spelling', () => {
     expect(gentleMatch(summer, 'Austrailia')).toBeNull();
   });
 
+  it('turns away words that only look alike, and keeps learners\' spellings', () => {
+    const tools: PromptDef = { id: 't-tools', text: 'Name a tool.', category: 'misc', answers: [{ answer: 'Gliders', tier: 1 }, { answer: 'Chihuahua', tier: 1 }] };
+    expect(gentleMatch(tools, 'Pliers')).toBeNull(); // the same letters, other sounds
+    const pets: PromptDef = { id: 't-pets', text: 'Name a pet.', category: 'misc', answers: [{ answer: 'Spider', tier: 1 }, { answer: 'Hamster', tier: 1 }] };
+    expect(gentleMatch(pets, 'Spaidar')?.answer).toBe('Spider');
+    expect(gentleMatch(pets, 'Hemstur')?.answer).toBe('Hamster');
+  });
+
   it('never picks between two right answers', () => {
     const p: PromptDef = { id: 't', text: 'Name a thing.', category: 'misc', answers: [{ answer: 'Bread', tier: 1 }, { answer: 'Break', tier: 1 }] };
     expect(gentleMatch(p, 'Breat')).toBeNull();
