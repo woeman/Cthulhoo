@@ -48,6 +48,7 @@ import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
 import { freeDiveLogBody, freeDiveScreen } from './screens/freedive';
 import { archiveBody, archiveLit } from './screens/archive';
+import { playPrologue, prologueDue } from './screens/prologue';
 import { loadFreeDive } from './game/storage';
 import { ARTIFACT } from './env';
 import { applyDepth } from '../art/js/depth.js';
@@ -570,6 +571,8 @@ export class App {
       return;
     }
     this.showTitle();
+    // the first time anyone opens the game, the comic's first page flickers up out of the dark
+    if (prologueDue()) void playPrologue({ reduced: this.reduced, sound: this.sound });
     const cult = q.get('cult');
     if (cult) this.openCult(cult);
     // The surveyors' own way in (?surveyors): every answer divers have disputed.

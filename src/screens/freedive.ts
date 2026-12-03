@@ -41,6 +41,7 @@ import {
   type Ornament,
   type Sighting,
 } from '../game/freedive';
+import { pagesSurfacing } from '../game/comic';
 import { cantor, drawDeepOrnament, ringMaw } from '../render/freedive-deep';
 import { Ink, type InkFrame, type Thing } from '../render/freedive-ink';
 import { invertAt, paletteAt } from '../render/palette';
@@ -810,6 +811,14 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (zi !== shownZone && (mode === 'swim' || mode === 'plunge')) {
       if (shownZone >= 0 || cam < 5) showBanner(cam);
       shownZone = zi;
+      // a page of the comic drifts up from the depth it was lost at
+      const up = pagesSurfacing(cam, kept.pages);
+      if (up.length) {
+        kept = { ...kept, pages: [...kept.pages, ...up.map((p) => p.id)] };
+        saveFreeDive(kept);
+        const n = up.map((p) => String(p.n).padStart(2, '0')).join(', ');
+        window.setTimeout(() => running && showWhisper(null, `A page has surfaced: Chapter I, page ${n}. It is waiting in the Drowned Archive.`, 'deep'), 6500);
+      }
     }
     if (bannerTimer && t > bannerTimer) {
       banner.classList.remove('on');
@@ -861,21 +870,29 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   // Will's painted plates, from his comic, met once each on the way down; past the named
   // zones they come back in other inks, and some of them hang upside down
   const PLATES: Array<{ at: number; src: string }> = [
-    { at: 450, src: 'kelp-cathedral' },
+    { at: 400, src: 'kelp-cathedral' },
     { at: 1000, src: 'doorway' },
-    { at: 3600, src: 'empty-bed' },
-    { at: 4800, src: 'abyssal-snow' },
-    { at: 6000, src: 'wall' },
-    { at: 7700, src: 'causeway' },
-    { at: 9500, src: 'towers' },
+    { at: 2400, src: 'zone-sponges' },
+    { at: 3300, src: 'zone-whalefall' },
+    { at: 3900, src: 'empty-bed' },
+    { at: 4500, src: 'zone-brine' },
+    { at: 5100, src: 'abyssal-snow' },
+    { at: 5700, src: 'zone-vents' },
+    { at: 6300, src: 'zone-stairway' },
+    { at: 6900, src: 'wall' },
+    { at: 7500, src: 'zone-crack' },
+    { at: 8100, src: 'causeway' },
+    { at: 8700, src: 'zone-pipes' },
+    { at: 9300, src: 'towers' },
+    { at: 9900, src: 'zone-colossus' },
   ];
-  const DEEP_PLATES = ['causeway-linocut', 'towers-riso', 'abyssal-snow', 'causeway-pencil', 'empty-bed', 'towers-linocut', 'kelp-cathedral', 'causeway-riso', 'wall', 'towers-oil', 'doorway'];
-  const PLATE_NEAR = 420;
+  const DEEP_PLATES = ['causeway-linocut', 'zone-colossus', 'towers-riso', 'abyssal-snow', 'zone-crack', 'causeway-pencil', 'empty-bed', 'zone-pipes', 'towers-linocut', 'kelp-cathedral', 'zone-stairway', 'causeway-riso', 'wall', 'zone-vents', 'towers-oil', 'doorway', 'zone-whalefall'];
+  const PLATE_NEAR = 290;
   function plateNear(d: number): { at: number; src: string; flip: boolean } | null {
     for (const p of PLATES) if (Math.abs(d - p.at) <= PLATE_NEAR) return { ...p, flip: false };
     if (d < 11000) return null;
-    const i = Math.round((d - 12000) / 2600);
-    const at = 12000 + i * 2600;
+    const i = Math.round((d - 12000) / 1500);
+    const at = 12000 + i * 1500;
     if (i < 0 || Math.abs(d - at) > PLATE_NEAR) return null;
     return { at, src: DEEP_PLATES[hash(i * 911 + 5) % DEEP_PLATES.length], flip: i % 3 === 1 };
   }

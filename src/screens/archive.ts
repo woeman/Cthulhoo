@@ -9,6 +9,7 @@
 // the shelf, the chapters and which pages have been found.
 
 import '../styles/freedive.css';
+import { CH1_LETTERS, CH1_PAGES, panelSrc, type ComicPage, type Letter } from '../game/comic';
 import { loadFreeDive } from '../game/storage';
 import { h } from '../ui/dom';
 
@@ -91,21 +92,58 @@ export function archiveBody(): HTMLElement[] {
   );
   const list = h('ol', { class: 'archive-chapters' });
   for (const ch of ARCHIVE_BOOK.chapters) {
-    const has = found.has(ch.id);
+    const pages = ch.id === 'coc-1' ? CH1_PAGES : [];
+    const got = pages.filter((p) => found.has(p.id));
+    const has = found.has(ch.id) || got.length > 0;
     list.append(
       h(
         'li',
         { class: `archive-leaf${has ? ' found' : ' sealed'}` },
         h('p', { class: 'archive-leaf__num' }, `Chapter ${ch.numeral}`),
         h('p', { class: 'archive-leaf__title' }, ch.title),
-        h('p', { class: 'archive-leaf__stain', 'aria-label': `A line shows through the stain: ${ch.line}` }, ch.line),
-        h('p', { class: 'archive-leaf__state' }, has ? 'Surfaced' : 'Sealed'),
+        has ? null : h('p', { class: 'archive-leaf__stain', 'aria-label': `A line shows through the stain: ${ch.line}` }, ch.line),
+        h('p', { class: 'archive-leaf__state' }, has ? `${got.length} of ${pages.length} pages surfaced` : 'Sealed'),
+        has ? chapterReader(pages, found) : null,
       ),
     );
   }
   book.append(list);
-  if (!found.size) book.append(h('p', { class: 'archive-sealed' }, SEALED_LINE));
+  if (![...found].some((id) => id.startsWith('coc-'))) book.append(h('p', { class: 'archive-sealed' }, SEALED_LINE));
   out.push(book);
   out.push(h('p', { class: 'flavor archive-how' }, 'Pages drift up from far below, in the order they were written. Dive deep enough and one may find you. Very rarely, an answer no one else gave will shake one loose.'));
   return out;
+}
+
+/** The surfaced pages of a chapter, a column of lettered panels; the rest wait below. */
+function chapterReader(pages: ComicPage[], found: Set<string>): HTMLElement {
+  const body = h('div', { class: 'comic' });
+  for (const pg of pages) {
+    if (!found.has(pg.id)) {
+      body.append(h('p', { class: 'comic-below' }, `Page ${String(pg.n).padStart(2, '0')} is still below. A Free Dive to ${pg.at.toLocaleString('en-GB')} m may bring it up.`));
+      continue;
+    }
+    body.append(h('p', { class: 'comic-page__num' }, `Page ${String(pg.n).padStart(2, '0')}`));
+    for (const pn of pg.panels) {
+      const fig = h(
+        'figure',
+        { class: `comic-panel${pn.silent ? ' silent' : ''}`, style: `aspect-ratio:${pn.w}/${pn.h}` },
+        h('img', { src: panelSrc(pn.id), width: String(pn.w), height: String(pn.h), alt: '', loading: 'lazy', decoding: 'async' }),
+      );
+      const words = CH1_LETTERS.filter((l) => l.p === pn.id);
+      for (const l of words) fig.append(letter(l));
+      if (words.some((l) => typeof l.y === 'number' && l.y < 0)) fig.classList.add('lifted');
+      if (words.some((l) => l.y === 'gap')) fig.classList.add('gapped');
+      body.append(fig);
+    }
+  }
+  return h('details', { class: 'comic-reader', open: '' }, h('summary', {}, 'Read the surfaced pages'), body);
+}
+
+function letter(l: Letter): HTMLElement {
+  const w = ((l.w ?? 300) / 720) * 100;
+  if (l.k === 'big') return h('p', { class: 'comic-big', style: `top:${l.y}%` }, l.s);
+  if (l.k === 'cap') return h('p', { class: 'comic-cap', style: `left:${Math.min(l.x ?? 0, 100 - w)}%;top:${l.y}%;width:${w}%` }, l.s);
+  const top = l.y === 'gap' ? 'calc(100% + 1.6em)' : `${l.y}%`;
+  const left = Math.max(w / 2 + 2, Math.min(l.x ?? 50, 98 - w / 2));
+  return h('p', { class: `comic-say${l.jag ? ' jag' : ''}`, style: `left:${left}%;top:${top};width:${w * 1.1}%` }, l.s);
 }
