@@ -383,3 +383,42 @@ export function keepStory(storyId: string, add: Partial<StoryKept>): StoryKept {
   write('story', JSON.stringify({ ...all, [storyId]: now }));
   return now;
 }
+
+// The Free Dive: its record, the creatures met and the whispers heard. None of it
+// touches the career. Creature records are checked by src/game/freedive.ts.
+export interface FreeDiveKept {
+  /** Deepest Free Dive, in metres, and the day it was reached (YYYY-MM-DD). */
+  best: number;
+  bestOn: string | null;
+  /** Deepest reached by the diver's own swimming, not counting any tentacle. */
+  swum: number;
+  dives: number;
+  met: Record<string, { id: string; at: number; dragged?: boolean; heard: number[] }>;
+  /** Indexes of the dark's own whispers heard. */
+  ambient: number[];
+  /** Pages of the Drowned Archive found, by id. */
+  pages: string[];
+}
+
+export function loadFreeDive(): FreeDiveKept {
+  const o = asObject(readJson('freedive'));
+  const met: FreeDiveKept['met'] = {};
+  for (const [id, raw] of Object.entries(asObject(o.met))) {
+    const m = asObject(raw);
+    if (!isNum(m.at)) continue;
+    met[id] = { id, at: m.at, heard: Array.isArray(m.heard) ? m.heard.filter(isNum) : [], ...(m.dragged === true ? { dragged: true } : {}) };
+  }
+  return {
+    best: isNum(o.best) ? o.best : 0,
+    bestOn: isStr(o.bestOn) ? o.bestOn : null,
+    swum: isNum(o.swum) ? o.swum : 0,
+    dives: isNum(o.dives) ? o.dives : 0,
+    met,
+    ambient: Array.isArray(o.ambient) ? o.ambient.filter(isNum) : [],
+    pages: strings(o.pages),
+  };
+}
+
+export function saveFreeDive(k: FreeDiveKept): void {
+  write('freedive', JSON.stringify(k));
+}

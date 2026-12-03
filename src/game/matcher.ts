@@ -51,6 +51,16 @@ interface Compiled {
 }
 
 const APOSTROPHES = /['‘’ʻʼ`´]/g;
+/**
+ * Chinese and Japanese letters a key keeps: kana (katakana read as hiragana, so
+ * フランス meets ふらんす), the voicing marks, the long-vowel mark, kanji and hanzi.
+ * The middle dot ・ and the CJK punctuation become spaces like any other.
+ */
+const CJK_LETTER = '\u3041-\u3096\u3099-\u309f\u30fc\u3005\u3400-\u4dbf\u4e00-\u9fff';
+const NOT_LETTER = new RegExp(`[^a-z0-9${CJK_LETTER}]+`, 'g');
+const KATAKANA = /[\u30a1-\u30f6\u30fd\u30fe]/g;
+/** Whether a key holds Chinese or Japanese letters: those are matched exactly, never as typos. */
+export const hasCjk = (key: string): boolean => /[^a-z0-9 ]/.test(key);
 const SPECIAL: Record<string, string> = { ß: 'ss', æ: 'ae', œ: 'oe', ø: 'o', ł: 'l', đ: 'd', ð: 'd', þ: 'th', ı: 'i' };
 
 /** Lowercase, strip accents and apostrophes, other punctuation to spaces, drop a leading article. */
@@ -60,7 +70,8 @@ export function normalize(input: string): string {
   s = s.normalize('NFKD').replace(/[̀-ͯ]/g, '');
   s = s.replace(APOSTROPHES, '');
   s = s.replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/#/g, ' sharp ');
-  s = s.replace(/[^a-z0-9]+/g, ' ').trim();
+  s = s.replace(KATAKANA, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  s = s.replace(NOT_LETTER, ' ').trim();
   s = s.replace(/^(the|a|an) (?=\S)/, '');
   return s;
 }
@@ -702,10 +713,10 @@ function typoMatch(c: Compiled, input: string): MatchResult {
   let best = Infinity;
   let hits: Entry[] = [];
   for (const e of c.entries) {
-    if (!e.typo) continue;
+    if (!e.typo || hasCjk(e.key)) continue;
     let d = Infinity;
     for (const key of typoKeys) {
-      if (digitsOf(key) !== e.digits) continue;
+      if (digitsOf(key) !== e.digits || hasCjk(key)) continue;
       let limit = typoAllowance(Math.min(key.length, e.key.length));
       const tail = tails.find((t) => key.length > t.length && e.key.length > t.length && key.endsWith(t) && e.key.endsWith(t));
       if (tail) limit = Math.min(limit, typoAllowance(Math.max(key.length, e.key.length) - tail.length));

@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "marketing",
+ "prompts": {
+  "marketing-australian-brands": {
+   "text": "说出一个澳大利亚品牌。",
+   "rules": "任何在澳大利亚创立、或以澳大利亚品牌最为人知的品牌，即使现在归外国所有。"
+  },
+  "marketing-generic-brands": {
+   "text": "说出一个被人们当作日常通称使用的品牌名。",
+   "rules": "任何已成为某种产品或动作通用名称的商标，仍有效或已失效都算。"
+  },
+  "marketing-social-platforms": {
+   "text": "说出一个社交媒体平台或即时通讯应用。",
+   "rules": "任何社交网络、视频或照片分享平台、论坛或通讯应用，仍在运营或已关闭都算。"
+  },
+  "marketing-channels": {
+   "text": "说出一种广告媒介或营销渠道。",
+   "rules": "企业可以把信息呈现在顾客面前的任何地方或方式。"
+  },
+  "marketing-pricing": {
+   "text": "说出一种定价策略或手法。",
+   "rules": "任何有名称的设定、包装或调整价格的方法。"
+  },
+  "marketing-concepts": {
+   "text": "说出一个营销概念、模型或术语。",
+   "rules": "营销学研究中的任何观念、框架或行话。"
+  },
+  "marketing-fast-food": {
+   "text": "说出一家快餐或餐饮连锁店。",
+   "rules": "任何快餐店、咖啡馆或休闲餐厅连锁，澳大利亚的或海外的都算。"
+  },
+  "marketing-mascots": {
+   "text": "说出一个品牌吉祥物或广告角色。",
+   "rules": "任何为推销产品、公司或公益事业而创造的角色。如果品牌名就是角色名，品牌名也算。"
+  },
+  "marketing-car-makes": {
+   "text": "说出一个汽车品牌。",
+   "rules": "任何汽车品牌，过去或现在的都算。车型名称，比如 Mustang，不算。"
+  },
+  "marketing-chocolate-bars": {
+   "text": "说出一种巧克力棒。",
+   "rules": "任何地方、过去或现在任何有名字的巧克力棒或巧克力涂层棒，包括威化和饼干棒。盒装巧克力、袋装或管装糖果、巧克力蛋、谷物棒和散装饼干不算。"
+  },
+  "marketing-airlines": {
+   "text": "说出一家航空公司。",
+   "rules": "任何国家、任何时代运送或曾运送乘客或货物的航空公司，包括早已消失的。飞机制造商、机场和航空联盟不算。"
+  },
+  "marketing-typefaces": {
+   "text": "说出一种字体。",
+   "rules": "任何有名字的字体或字体家族，从手工排版的金属活字到屏幕和手机上的字体。衬线体、斜体这样的样式不算。"
+  },
+  "marketing-video-game-consoles": {
+   "text": "说出一款电子游戏机。",
+   "rules": "家用游戏机和掌机，过去或现在的都算。电脑和手机不算。"
+  },
+  "marketing-sports-brands": {
+   "text": "说出一个运动服装或运动器材品牌。",
+   "rules": "任何以运动服装、鞋或装备最为人知的品牌。"
+  },
+  "marketing-clothing-brands": {
+   "text": "说出一个服装或时尚品牌。",
+   "rules": "任何服装、时尚或鞋类品牌，大众的或高端的都算。"
+  },
+  "marketing-soft-drinks": {
+   "text": "说出一个软饮料品牌。",
+   "rules": "任何软饮料、汽水、能量饮料或运动饮料品牌。柠檬汽水这样的普通口味也算。"
+  },
+  "marketing-tech-brands": {
+   "text": "说出一个科技或电子品牌。",
+   "rules": "任何电脑、手机、电子产品、软件或科技服务品牌。"
+  },
+  "marketing-cereal-brands": {
+   "text": "说出一种早餐麦片。",
+   "rules": "任何早餐麦片品牌或产品，超市货架上的或过去的都算。"
+  },
+  "marketing-toy-brands": {
+   "text": "说出一个玩具品牌或著名玩具系列。",
+   "rules": "任何以玩具、游戏或著名玩具系列闻名的公司或品牌。"
+  },
+  "marketing-packaging-info": {
+   "text": "说出一样印在食品包装上的东西。",
+   "rules": "澳大利亚食品或饮料包装上常见的任何标签、标志、标记或信息。"
+  },
+  "marketing-sale-words": {
+   "text": "说出一个商店用来宣传促销或优惠的词或短语。",
+   "rules": "商店用来推广折扣或特价的任何常见词、短语或活动名称。"
+  },
+  "marketing-merch": {
+   "text": "说出一样公司可能印上标志免费赠送的赠品或周边。",
+   "rules": "企业印上自己名字或标志的任何常见促销品或赠品。"
+  },
+  "marketing-slogans": {
+   "text": "说出一句著名的广告标语或口号。",
+   "rules": "广告中任何知名的标语、宣传语或广告歌词。只输入品牌名不算。"
+  },
+  "marketing-red-logos": {
+   "text": "说出一个标志主要是红色的品牌。",
+   "rules": "任何主标志为红色或红白两色的知名品牌。"
+  },
+  "marketing-rebrands": {
+   "text": "说出一个改过名字的公司或品牌。",
+   "rules": "任何如今以不同于以前的名字为人所知的公司、品牌或产品。旧名或新名都算。"
+  },
+  "marketing-australian-ads": {
+   "text": "说出一个著名的澳大利亚广告、广告活动或广告角色。",
+   "rules": "任何知名的澳大利亚电视、广播、印刷或网络广告、广告活动、广告歌或角色，或其口号。"
+  },
+  "marketing-coffee-chains": {
+   "text": "说出一家咖啡连锁店、咖啡馆连锁或咖啡品牌。",
+   "rules": "任何咖啡馆连锁、咖啡店品牌，或在商店或超市出售的咖啡品牌。"
+  },
+  "marketing-streaming": {
+   "text": "说出一个电影、电视、音乐或游戏流媒体服务。",
+   "rules": "任何付费或免费的视频、音乐、音频或游戏流媒体服务，过去或现在的都算。"
+  },
+  "marketing-ice-cream-brands": {
+   "text": "说出一个冰淇淋品牌或一款著名的冰棍。",
+   "rules": "任何冰淇淋品牌，或商店出售的品牌冰淇淋、冰棍或冷冻甜点。"
+  },
+  "marketing-market-research": {
+   "text": "说出一种企业了解顾客想法或需求的方法。",
+   "rules": "任何市场调研方法或顾客反馈来源。"
+  },
+  "marketing-online-shops": {
+   "text": "说出一个网购网站或应用。",
+   "rules": "人们在网上买东西的任何网站或应用，从电商平台到生鲜超市到时尚网站。"
+  },
+  "marketing-supermarkets": {
+   "text": "说出一家连锁超市。",
+   "rules": "世界任何地方任何连锁超市或杂货店，过去或现在的都算。"
+  },
+  "marketing-luxury-brands": {
+   "text": "说出一个奢侈时尚品牌。",
+   "rules": "任何高端时装、皮具、珠宝或腕表品牌，用品牌名或创始人的名字。"
+  },
+  "marketing-fictional-companies": {
+   "text": "说出一家虚构的公司。",
+   "rules": "电影、电视、书籍、漫画或游戏中任何虚构的公司、企业、商店或品牌。"
+  },
+  "marketing-car-models": {
+   "text": "说出一款汽车车型。",
+   "rules": "是车型，不只是厂商：Corolla、Commodore、Model T。也可以连同厂商一起输入。"
+  },
+  "marketing-board-games": {
+   "text": "说出一种桌游。",
+   "rules": "任何桌游，古代或现代的都算，包括麻将这样的牌类游戏。扑克这样单纯的纸牌和骰子游戏不算。"
+  },
+  "marketing-biscuits": {
+   "text": "说出一种饼干或曲奇。",
+   "rules": "任何品牌或种类的甜味或咸味饼干、曲奇或薄脆饼干，说出名称。"
+  },
+  "marketing-product-flops": {
+   "text": "说出一个著名的失败产品。",
+   "rules": "任何以失败、被撤回或卖得很差而出名的真实产品、发布或品牌。"
+  },
+  "marketing-logos": {
+   "text": "说出一个标志上有动物的品牌或球队。",
+   "rules": "任何主标志上有动物（真实的或神话的）的品牌、球队或公司。"
+  },
+  "marketing-chips-snacks": {
+   "text": "说出一个薯片或咸味零食品牌。",
+   "rules": "任何薯片、玉米片、饼干或其他咸味零食的品牌或著名产品。"
+  },
+  "marketing-toiletry-brands": {
+   "text": "说出一个牙膏、洗发水、香皂、除臭剂或护肤品品牌。",
+   "rules": "任何洗护用品、个人护理、护肤或化妆品品牌。"
+  },
+  "marketing-department-stores": {
+   "text": "说出一家百货商店，过去或现在的都可以。",
+   "rules": "澳大利亚或世界任何地方任何百货商店或折扣百货连锁，仍在营业或已关闭都算。"
+  },
+  "marketing-why-choose-brand": {
+   "text": "说出一个人们选择某个品牌而不选另一个的理由。",
+   "rules": "购物者可能选这个品牌或产品而不选另一个的任何理由。"
+  },
+  "marketing-packaging": {
+   "text": "说出一种包装。",
+   "rules": "产品出售或运输时使用的任何容器、包装纸或包装。"
+  },
+  "marketing-supermarket-tricks": {
+   "text": "说出一种超市让你多买东西的手法。",
+   "rules": "商店用来让人多花钱的任何布局、定价或营销手法。"
+  },
+  "marketing-delivery-apps": {
+   "text": "说出一个送东西或提供叫车服务的应用或公司。",
+   "rules": "任何外卖、生鲜配送、包裹、快递或网约车应用或公司。"
+  },
+  "marketing-hotel-chains": {
+   "text": "说出一家酒店或汽车旅馆连锁。",
+   "rules": "世界任何地方任何酒店、汽车旅馆、度假村或度假营地连锁或品牌。"
+  },
+  "marketing-news-media": {
+   "text": "说出一份报纸、杂志或新闻网站。",
+   "rules": "澳大利亚或世界任何地方的任何报纸、杂志或新闻网站，仍在运营或已停刊都算。"
+  },
+  "marketing-tv-radio": {
+   "text": "说出一个澳大利亚电视频道或广播电台。",
+   "rules": "任何澳大利亚电视网、频道、广播网或电台，现在或过去的都算。"
+  },
+  "marketing-video-game-franchises": {
+   "text": "说出一个电子游戏系列或品牌。",
+   "rules": "任何电子游戏系列、品牌或非常有名的单款游戏。"
+  },
+  "marketing-chip-flavours": {
+   "text": "说出一种薯片口味。",
+   "rules": "澳大利亚或其他任何地方袋装薯片曾经出售过的任何口味。"
+  },
+  "marketing-lollies": {
+   "text": "说出一种糖果。",
+   "rules": "任何糖果，用品牌名或通用名称。巧克力棒也算。"
+  },
+  "marketing-game-shows": {
+   "text": "说出一档电视游戏节目或问答节目。",
+   "rules": "任何电视游戏节目、问答节目或嘉宾竞猜节目，说节目名。"
+  },
+  "marketing-reality-tv-shows": {
+   "text": "说出一档真人秀节目。",
+   "rules": "任何国家的任何真人秀、竞赛或纪实电视节目，用通常的节目名。"
+  },
+  "marketing-australian-tv-shows": {
+   "text": "说出一部澳大利亚电视节目。",
+   "rules": "任何时代、任何类型的澳大利亚制作的电视剧集，说名称。"
+  },
+  "marketing-ice-cream-flavours": {
+   "text": "说出一种冰淇淋口味。",
+   "rules": "任何在商店能买到或从桶里舀出来的冰淇淋、意式冰淇淋或雪芭口味。Magnum 这样有名字的棒冰产品不算。"
+  },
+  "marketing-pizza-toppings": {
+   "text": "说出一种披萨配料。",
+   "rules": "世界任何地方常放在披萨上的配料、酱料或奶酪。玛格丽特这样有名字的披萨不算。"
+  },
+  "marketing-toys": {
+   "text": "说出一种玩具。",
+   "rules": "任何玩具或玩物，用日常名称或著名玩具品牌。桌游、纸牌游戏和电子游戏不算。"
+  },
+  "marketing-drinks": {
+   "text": "说出一种饮料。",
+   "rules": "任何饮料，冷的或热的，含酒精或不含酒精，用日常名称、种类或知名品牌。"
+  },
+  "marketing-kids-tv-shows": {
+   "text": "说出一档儿童电视节目。",
+   "rules": "任何时代、任何国家为儿童制作的电视节目，说节目名。"
+  },
+  "marketing-nintendo-characters": {
+   "text": "说出一个任天堂角色。",
+   "rules": "任天堂制作或发行的游戏中的任何角色，包括马里奥、塞尔达、星之卡比、宝可梦和《大乱斗》的客串角色。"
+  },
+  "marketing-sitcoms": {
+   "text": "说出一部电视情景喜剧。",
+   "rules": "任何地方为电视制作的情景喜剧，说剧名。"
+  },
+  "marketing-soap-operas": {
+   "text": "说出一部电视肥皂剧。",
+   "rules": "任何国家为电视制作的长篇连续剧，日间或晚间的都算，用通常的剧名。"
+  },
+  "marketing-pixar-films": {
+   "text": "说出一部皮克斯电影或短片。",
+   "rules": "任何皮克斯长片、短片或电视特别节目。剧集不算。"
+  },
+  "marketing-disney-animated": {
+   "text": "说出一部不是皮克斯出品的迪士尼动画电影。",
+   "rules": "任何迪士尼长篇动画电影，包括续集和合辑电影。不包括皮克斯，也不包括带卡通片段的真人电影。"
+  },
+  "marketing-marvel-films": {
+   "text": "说出一部漫威电影。",
+   "rules": "任何改编自漫威漫画的长片，来自漫威电影宇宙、《X战警》和《蜘蛛侠》系列或更早的，说片名。"
+  },
+  "marketing-cartoon-characters": {
+   "text": "说出一个卡通角色。",
+   "rules": "任何动画电视节目、电影或连环漫画中的角色，说名字。"
+  },
+  "marketing-bluey-characters": {
+   "text": "说出《布鲁伊》（Bluey）中的一个角色。",
+   "rules": "澳大利亚动画片《布鲁伊》中的任何角色，用名字或家人对他们的称呼。"
+  },
+  "marketing-superheroes": {
+   "text": "说出一位超级英雄。",
+   "rules": "漫画、电影、电视、游戏或动漫中的任何超级英雄、搭档或反英雄。彻头彻尾的反派不算，绝地武士或巫师这类其他英雄也不算。"
+  },
+  "marketing-christmas-films": {
+   "text": "说出一部圣诞电影。",
+   "rules": "任何以圣诞节为背景或讲述圣诞节的电影，真人或动画都算，说片名。电视特别节目也算。"
+  },
+  "marketing-boy-bands": {
+   "text": "说出一个男子组合。",
+   "rules": "任何国家、任何年代以男子组合身份推出的年轻男性流行演唱团体。"
+  },
+  "marketing-girl-groups": {
+   "text": "说出一个女子组合。",
+   "rules": "任何国家、任何年代由女性组成的流行、R&B 或演唱团体。"
+  },
+  "marketing-christmas-songs": {
+   "text": "说出一首圣诞歌曲或颂歌。",
+   "rules": "任何圣诞颂歌、赞美诗或关于圣诞的流行歌曲，用歌名或著名的第一句。"
+  },
+  "marketing-one-hit-wonders": {
+   "text": "说出一个\"一曲成名\"的歌手，或其成名曲。",
+   "rules": "任何在澳大利亚、英国或美国以一首大热单曲最为人知的歌手或乐队，或那首歌本身。"
+  },
+  "marketing-rock-bands": {
+   "text": "说出一支摇滚乐队。",
+   "rules": "任何国家、任何风格（经典、朋克、金属、垃圾摇滚、独立、酒吧摇滚）的摇滚乐队，说乐队名。"
+  },
+  "marketing-abba-songs": {
+   "text": "说出一首 ABBA 的歌。",
+   "rules": "ABBA 录制的任何歌曲，说歌名。"
+  },
+  "marketing-muppets": {
+   "text": "说出一个布偶（Muppet）或《芝麻街》中的角色。",
+   "rules": "《大青蛙布偶秀》、布偶电影、《芝麻街》或《布偶歌舞乐园》（Fraggle Rock）中的任何布偶，说名字。"
+  },
+  "marketing-thomas-and-friends": {
+   "text": "说出《托马斯和他的朋友们》中的一个角色。",
+   "rules": "《托马斯和他的朋友们》或《铁路系列》书中任何有名字的火车头、车辆、人物或动物。成对的角色可以一个一个说。"
+  },
+  "marketing-romantic-comedies": {
+   "text": "说出一部浪漫喜剧电影。",
+   "rules": "任何国家、任何年代的浪漫喜剧长片，说片名。"
+  },
+  "marketing-non-disney-animated-films": {
+   "text": "说出一部不是迪士尼或皮克斯制作的动画长片。",
+   "rules": "迪士尼或皮克斯以外任何制片厂、任何国家的动画长片，说片名。"
+  },
+  "marketing-afl-clubs": {
+   "text": "说出一个 AFL（澳式橄榄球联赛）俱乐部。",
+   "rules": "任何参加或曾参加 AFL 或其前身 VFL 的俱乐部，用队名、昵称或所在城区。新的塔斯马尼亚俱乐部也算。"
+  },
+  "marketing-nrl-clubs": {
+   "text": "说出一个 NRL（全国橄榄球联盟）俱乐部。",
+   "rules": "任何参加或曾参加 NRL 或其前身 NSWRL、ARL 和超级联赛的俱乐部，用队名、昵称或主场城市。已确认即将加入的俱乐部也算。"
+  },
+  "marketing-desserts": {
+   "text": "说出一种甜点。",
+   "rules": "任何餐后供应的布丁、甜食或甜点，用日常名称。单独的糖果不算。"
+  },
+  "marketing-toast-toppings": {
+   "text": "说出一样人们抹在吐司上的东西。",
+   "rules": "任何常抹在吐司或面包上的东西，甜的或咸的。品牌名也可以。像煎蛋那样整块放上去的东西不算。"
+  },
+  "marketing-clothing": {
+   "text": "说出一件衣物。",
+   "rules": "任何穿在身上的衣服，包括内衣、外套、鞋类以及戴在头上或手上的东西。珠宝、包和布料不算。"
+  },
+  "marketing-australian-films": {
+   "text": "说出一部澳大利亚电影。",
+   "rules": "任何在澳大利亚制作或由澳大利亚制作的长片，说片名。"
+  },
+  "marketing-australian-musicians": {
+   "text": "说出一位澳大利亚歌手、音乐人或乐队。",
+   "rules": "任何来自澳大利亚、或在澳大利亚成名的歌手、音乐人或乐队，过去或现在的都算。"
+  },
+  "marketing-rappers": {
+   "text": "说出一位说唱歌手。",
+   "rules": "任何说唱歌手或 MC，用艺名或真名。嘻哈组合也算。"
+  },
+  "marketing-sports-films": {
+   "text": "说出一部体育电影。",
+   "rules": "任何以体育运动或运动生涯为故事核心的长片，真实或虚构的都算，说片名。"
+  },
+  "marketing-eighties-pop-songs": {
+   "text": "说出一首 1980 年代发行的流行歌曲。",
+   "rules": "任何在 1980 年至 1989 年首次发行的流行、摇滚或舞曲热门歌曲，说歌名。"
+  }
+ }
+}

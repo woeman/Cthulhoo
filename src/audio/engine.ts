@@ -427,6 +427,9 @@ export class Sound {
   private appliedAt = -1;
   private lastDepthAt = 0;
   private madness = 0;
+  private abyssLevel = 0;
+  private abyssKit: Kit | null = null;
+  private abyssGain: GainNode | null = null;
   private tension = 0;
   private muted = false;
   private hidden = false;
@@ -871,6 +874,76 @@ export class Sound {
   creak() {
     if (!this.audible()) return;
     this.creakAt(this.at(0.02), 0.7);
+  }
+
+  /**
+   * Free Dive, 0..1: how far past the named zones you are. A sub drone swells
+   * under everything (two detuned saws a beat apart, lowpassed to a pressure
+   * you feel more than hear) and grows as you go down.
+   */
+  setAbyssal(x: number) {
+    const v = clamp01(Number.isFinite(x) ? x : 0);
+    if (Math.abs(v - this.abyssLevel) < 0.01 && (v > 0 || this.abyssLevel === 0)) return;
+    this.abyssLevel = v;
+    if (!this.built || !this.ctx) return;
+    const now = this.ctx.currentTime;
+    if (v > 0 && !this.abyssKit) {
+      const k = new Kit(this.ctx, this.rand);
+      const g = k.gain(0);
+      const lp = k.filter('lowpass', 105, 0.9);
+      const swell = k.gain(0.65);
+      k.lfo(0.06, 0.35, swell.gain, now);
+      k.lfo(0.031, 30, lp.frequency, now);
+      for (const [type, f] of [['sawtooth', 32.7], ['sawtooth', 33.3], ['sine', 49.1], ['triangle', 24.5]] as const) k.osc(type, f, now).connect(lp);
+      lp.connect(swell).connect(g).connect(this.bed);
+      this.abyssKit = k;
+      this.abyssGain = g;
+    }
+    if (this.abyssGain) this.abyssGain.gain.setTargetAtTime(v * 0.26, now, 1.6);
+    if (v === 0 && this.abyssKit) {
+      const k = this.abyssKit;
+      k.stop(now + 6);
+      k.release();
+      this.abyssKit = null;
+      this.abyssGain = null;
+    }
+  }
+
+  /** The deep moves: a long low roll of brown noise and a sub swell, from somewhere off to one side. */
+  rumble(strength = 1) {
+    if (!this.audible()) return;
+    const t = this.at(0.03);
+    const k = this.voice();
+    const dur = 2.4 + this.rand() * 2.2;
+    const n = k.noise(this.brown, t, t + dur + 0.1, 0.55);
+    const lp = k.filter('lowpass', 70, 1.4);
+    lp.frequency.setValueAtTime(55, t);
+    lp.frequency.linearRampToValueAtTime(150, t + dur * 0.35);
+    lp.frequency.linearRampToValueAtTime(45, t + dur);
+    const g = k.gain(0);
+    this.pluck(g.gain, t, dur * 0.35, 1.1 * strength, dur * 0.65);
+    const sub = k.osc('sine', 27 + this.rand() * 7, t, t + dur + 0.1);
+    sub.frequency.setValueAtTime(34, t);
+    sub.frequency.exponentialRampToValueAtTime(24, t + dur);
+    const sg = k.gain(0);
+    this.pluck(sg.gain, t, dur * 0.4, 0.4 * strength, dur * 0.6);
+    const p = k.pan(this.rand() * 1.4 - 0.7);
+    n.connect(lp).connect(g).connect(p).connect(this.bed);
+    sub.connect(sg).connect(this.bed);
+    p.connect(k.gain(0.9)).connect(this.bedWet);
+    k.release();
+  }
+
+  /** Something knocks on the hull from outside: n heavy, uneven blows, and the hull rings after each. */
+  knock(n = 3, strength = 1) {
+    if (!this.audible()) return;
+    let t = this.at(0.02);
+    for (let i = 0; i < n; i++) {
+      this.thump(t, 0.55 * strength, this.ui);
+      this.thump(t, 0.4 * strength, this.verb);
+      if (this.rand() < 0.6) this.creakAt(t + 0.05, 0.35 * strength);
+      t += 0.32 + this.rand() * 0.55;
+    }
   }
 
   /** Three small bells rising: something has been foretold. */

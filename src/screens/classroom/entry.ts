@@ -9,6 +9,7 @@ import { allSeats, crestTable } from '../seance/entry';
 import { SEATS, type SeatState } from '../seance/model';
 import { loadName, saveName } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
+import { LANGS, classLang, htmlLang, setClassLang, words, type Lang } from './lingo';
 
 export type ClassPanel = 'ways' | 'join';
 
@@ -110,6 +111,38 @@ export class ClassEntryScene extends Scene {
     this.signInput.addEventListener('input', () => this.clearError());
     const sit = h('button', { class: 'btn primary', type: 'submit' }, 'Sit down') as HTMLButtonElement;
     const back = h('button', { class: 'btn ghost', type: 'button' }, 'Back') as HTMLButtonElement;
+    // The diver's own language: their phone shows the questions in it. The big screen stays in English.
+    const joinK = h('h3', { class: 'sc-panel-k', tabindex: '-1' }, 'Join a class');
+    const nameK = h('label', { class: 'sc-field-k', for: nameId }, 'Your name');
+    const signK = h('label', { class: 'sc-field-k', for: signId }, 'The class’s sign');
+    const signNote = h('p', { class: 'sc-panel-note' }, 'It is on the big screen: a word and three numbers, like DAGON-247.');
+    const langK = h('span', { class: 'sc-field-k cv-lang-k' }, 'Language · 语言 · 言語');
+    const langRow = h('div', { class: 'cv-lang-opts', role: 'group', 'aria-label': 'Language' });
+    const relabel = (lang: Lang) => {
+      const w = words(lang);
+      const say = (el: HTMLElement, en: string, local?: string) => {
+        el.textContent = w && local ? local : en;
+        if (w && local) el.setAttribute('lang', htmlLang(lang));
+        else el.removeAttribute('lang');
+      };
+      say(joinK, 'Join a class', w?.joinTitle);
+      say(nameK, 'Your name', w?.yourName);
+      say(signK, 'The class’s sign', w?.sign);
+      say(signNote, 'It is on the big screen: a word and three numbers, like DAGON-247.', w?.signNote);
+      say(sit, 'Sit down', w?.sit);
+      say(back, 'Back', w?.back);
+      this.nameInput.placeholder = w?.namePlaceholder ?? 'What the class calls you';
+      for (const b of langRow.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+    };
+    for (const l of LANGS) {
+      const b = h('button', { class: 'cv-lang-opt', type: 'button', 'data-lang': l.id, lang: l.html, 'aria-pressed': String(l.id === classLang()) }, l.name);
+      b.addEventListener('click', () => {
+        this.click();
+        setClassLang(l.id);
+        relabel(l.id);
+      });
+      langRow.append(b);
+    }
     back.addEventListener('click', () => {
       this.click();
       this.show('ways');
@@ -118,12 +151,14 @@ export class ClassEntryScene extends Scene {
     this.joinForm = h(
       'form',
       { class: 'sc-panel sc-join', hidden: true, novalidate: true },
-      h('h3', { class: 'sc-panel-k', tabindex: '-1' }, 'Join a class'),
-      h('div', { class: 'sc-field' }, h('label', { class: 'sc-field-k', for: nameId }, 'Your name'), this.nameInput),
-      h('div', { class: 'sc-field' }, h('label', { class: 'sc-field-k', for: signId }, 'The class’s sign'), this.signInput),
-      h('p', { class: 'sc-panel-note' }, 'It is on the big screen: a word and three numbers, like DAGON-247.'),
+      joinK,
+      h('div', { class: 'sc-field cv-lang' }, langK, langRow),
+      h('div', { class: 'sc-field' }, nameK, this.nameInput),
+      h('div', { class: 'sc-field' }, signK, this.signInput),
+      signNote,
       h('div', { class: 'sc-row' }, sit, back),
     ) as HTMLFormElement;
+    relabel(classLang());
     this.joinForm.addEventListener('submit', (e) => {
       e.preventDefault();
       if (this.isBusy) return;

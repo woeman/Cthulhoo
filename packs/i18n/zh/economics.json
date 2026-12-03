@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "economics",
+ "prompts": {
+  "economics-economists": {
+   "text": "说出一位著名的经济学家。",
+   "rules": "任何知名的经济学家，在世或已故，包括央行行长和知名的澳大利亚经济学家。只说姓氏也可以。"
+  },
+  "economics-nobel-laureates": {
+   "text": "说出一位诺贝尔经济学奖得主。",
+   "rules": "瑞典中央银行纪念诺贝尔经济学奖的任何一位得主，从 1969 年的第一届到 2026 年。只说姓氏也可以。"
+  },
+  "economics-central-banks": {
+   "text": "说出一家中央银行。",
+   "rules": "任何国家或货币联盟的中央银行或货币当局，说名称、缩写或者直接说国家都可以。"
+  },
+  "economics-schools-systems": {
+   "text": "说出一个经济学流派或一种经济制度。",
+   "rules": "经济学中任何有名字的学派、传统或主义，或任何一种经济制度，比如澳大利亚实行的那种。"
+  },
+  "economics-taxes": {
+   "text": "说出一种税或政府收费。",
+   "rules": "任何一种税、关税、征费、消费税或附加费，澳大利亚的或外国的，现行的或已废除的都算。"
+  },
+  "economics-indicators": {
+   "text": "说出一个经济指标或统计数据。",
+   "rules": "用来衡量经济状况的任何指标，比如增长、物价、就业、贸易或信心。"
+  },
+  "economics-g20-members": {
+   "text": "说出一个二十国集团（G20）成员。",
+   "rules": "十九个国家和两个联盟这些正式成员中的任何一个。受邀嘉宾，即使是常任的，也不算。"
+  },
+  "economics-organisations": {
+   "text": "说出一个国际经济组织、贸易集团或贸易协定。",
+   "rules": "各国借以共同管理贸易、货币或发展的任何机构、集团、论坛或协定。"
+  },
+  "economics-euro-countries": {
+   "text": "说出一个使用欧元的国家。",
+   "rules": "官方货币是欧元的任何国家：欧元区成员国、几个微型国家，以及两个自行采用欧元的国家。"
+  },
+  "economics-biases": {
+   "text": "说出一个行为经济学中的认知偏差、启发式或效应。",
+   "rules": "任何会扭曲人们判断和决策的、有名字的偏差、思维捷径或行为效应。"
+  },
+  "economics-australian-exports": {
+   "text": "说出一样澳大利亚出口的东西。",
+   "rules": "澳大利亚现在或历史上大量销往世界的任何商品或服务。"
+  },
+  "economics-types-of-goods": {
+   "text": "说出经济学中的一种商品类型。",
+   "rules": "经济学家给商品和服务分的任何类别，比如人们越富有就买得越少的那一类。"
+  },
+  "economics-treasurers": {
+   "text": "说出一位澳大利亚联邦财政部长（Treasurer）。",
+   "rules": "1901 年以来担任过澳大利亚财政部长的任何人，无论任期多短。只说姓氏也可以。"
+  },
+  "economics-dollar-countries": {
+   "text": "说出一个货币叫\"元\"（dollar）的国家。",
+   "rules": "官方货币是某种\"元\"（dollar）的任何国家或地区，用自己的或别国的都算。"
+  },
+  "economics-jobs": {
+   "text": "说出一种职业。",
+   "rules": "任何工作、行当或专业，有没有报酬都算，用日常叫法回答。"
+  },
+  "economics-currencies": {
+   "text": "说出一种货币。",
+   "rules": "任何国家、过去或现在的任何货币。古代货币和加密货币都算；分（cent）这样的辅币不算。"
+  },
+  "economics-household-costs": {
+   "text": "说出一样家庭要花钱的东西。",
+   "rules": "维持一个家或家庭的任何日常开销，每周、每月或每年的：账单、食物、交通、费用等等。"
+  },
+  "economics-government-services": {
+   "text": "说出一样由政府出钱或提供的东西。",
+   "rules": "在澳大利亚或任何地方，主要由联邦、州或地方政府出钱的任何服务、补贴、建筑或机构。"
+  },
+  "economics-economy-states": {
+   "text": "说出一个用来描述经济状况的词或短语。",
+   "rules": "描述经济或经济周期的状态、阶段或转折的任何术语，好的坏的、正式的日常的都算。"
+  },
+  "economics-market-failures": {
+   "text": "说出一种市场失灵或其原因。",
+   "rules": "经济学课上讲到的、自由市场可能给社会带来不良结果的任何原因，或其经典例子。"
+  },
+  "economics-models-laws": {
+   "text": "说出一个经济学模型、定律、曲线、定理或效应。",
+   "rules": "经济学中任何有名字的模型、图示、定律、曲线、定理、原理或悖论。整个思想流派属于另一道题。"
+  },
+  "economics-australian-reforms": {
+   "text": "说出澳大利亚历史上一项重大的经济改革或政策。",
+   "rules": "从联邦成立至今，联邦或州层面对澳大利亚经济运作、税收或监管的任何重大改变，无论你觉得它成功与否。"
+  },
+  "economics-price-rises": {
+   "text": "说出一样近几年变贵了的东西。",
+   "rules": "过去几年在澳大利亚价格明显上涨的任何东西，商店里的、账单上的或服务方面的都算。"
+  },
+  "economics-shop-types": {
+   "text": "说出一种商店或小生意。",
+   "rules": "商业街或购物中心里现在或过去可能有的任何一种商店或小生意。说种类，不要说品牌。"
+  },
+  "economics-natural-resources": {
+   "text": "说出一种自然资源。",
+   "rules": "任何取自自然、为人所用的东西：矿物、燃料、植物、动物、土地、水、能源。"
+  },
+  "economics-industries": {
+   "text": "说出一个行业或经济部门。",
+   "rules": "任何行业、部门或业务门类，宽泛或细分都可以：农业、采矿、旅游等等。"
+  },
+  "economics-free-things": {
+   "text": "说出一样可以免费得到的东西。",
+   "rules": "在澳大利亚或任何地方，人们通常不用付钱就能得到的任何东西。经济学家说没有真正免费的东西，但我们宽容一点。"
+  },
+  "economics-australian-money": {
+   "text": "说出一种现在或过去的澳大利亚硬币或纸币。",
+   "rules": "在澳大利亚做过法定货币的任何硬币或纸币，十进制的或 1966 年以前的都算，说面值或俗称。"
+  },
+  "economics-business-departments": {
+   "text": "说出大公司里会有的一个部门或团队。",
+   "rules": "公司或机构里的任何部门、分部、团队或职能。"
+  },
+  "economics-moving-goods": {
+   "text": "说出一种把货物从一地运到另一地的方式。",
+   "rules": "现在或历史上用来运送货物的任何车辆、船只、方法或服务。"
+  },
+  "economics-reasons-prices-rise": {
+   "text": "说出一个东西可能涨价的原因。",
+   "rules": "任何能推高价格的原因，从供求到税收、天气或战争。"
+  },
+  "economics-wartime-rationing": {
+   "text": "说出一样第二次世界大战期间实行配给的东西。",
+   "rules": "二战期间或刚结束后，在澳大利亚、英国、美国或其他地方对普通人实行配给或严格限量的任何东西。"
+  },
+  "economics-famous-markets": {
+   "text": "说出一个著名的市场、集市或交易场所。",
+   "rules": "澳大利亚或世界任何地方、过去或现在的任何著名市场、集市、阿拉伯市集、博览会或交易大厅。网上交易平台也算。"
+  },
+  "economics-australian-business-people": {
+   "text": "说出一位著名的澳大利亚商人或企业家。",
+   "rules": "任何澳大利亚籍或在澳大利亚成名的知名企业主、创始人、高管或企业家，在世或已故。被定罪的诈骗犯属于另一道题。"
+  },
+  "economics-apec": {
+   "text": "说出一个亚太经合组织（APEC）成员。",
+   "rules": "APEC 的 21 个成员经济体中的任何一个。APEC 称它们为\"经济体\"而不是\"国家\"，因为有几个成员不是独立国家。"
+  },
+  "economics-money-books": {
+   "text": "说出一本关于经济、商业或金钱的名著。",
+   "rules": "任何主要讲经济、商业、投资、个人理财或金钱的知名书籍，小说或非小说都算。"
+  },
+  "economics-things-to-rent": {
+   "text": "说出一样人们租用而不买的东西。",
+   "rules": "人们通常租借一段时间、而不是直接买下的任何东西。"
+  },
+  "economics-economic-policies": {
+   "text": "说出一个著名的经济计划或政策。",
+   "rules": "历史上任何有名字的国家经济计划、改革或主张，比如罗斯福新政。"
+  },
+  "economics-hyperinflation": {
+   "text": "说出一个经历过恶性通货膨胀的国家。",
+   "rules": "物价曾经失控、达到或接近经典标准\"每月 50%\"的任何国家或政权。"
+  },
+  "economics-tax-havens": {
+   "text": "说出一个被称为避税天堂的地方。",
+   "rules": "被普遍称为避税天堂或离岸金融中心的任何国家、地区、州或城市。"
+  },
+  "economics-game-theory-games": {
+   "text": "说出一个博弈论中的博弈或概念。",
+   "rules": "博弈论中任何有名字的博弈、策略、谜题或概念，用常见名称回答。"
+  },
+  "economics-old-companies": {
+   "text": "说出一家 1900 年以前成立的公司。",
+   "rules": "1900 年以前成立的任何公司或银行，仍在经营或早已消失的都算，说名称。"
+  },
+  "economics-sale-events": {
+   "text": "说出一个大型购物日、促销或购物季。",
+   "rules": "商店大规模打折或人们大量购物的任何日子、活动或时节。"
+  },
+  "economics-australian-made": {
+   "text": "说出一样澳大利亚发明或制造的产品。",
+   "rules": "任何来自澳大利亚的产品、食品、品牌或发明。"
+  },
+  "economics-second-hand": {
+   "text": "说出一样人们常买二手的东西。",
+   "rules": "任何常被买二手的东西，或者买二手货的地方。"
+  },
+  "economics-big-economies": {
+   "text": "说出世界上 25 个最大经济体之一。",
+   "rules": "近年按 GDP（按市场汇率计算）排名世界前 25 的任何国家。"
+  },
+  "economics-farm-products": {
+   "text": "说出一样澳大利亚种植或养殖的东西。",
+   "rules": "澳大利亚农场、果园、牧场或渔场出产的任何作物、动物或产品。"
+  },
+  "economics-factors-of-production": {
+   "text": "说出一样企业制造或销售产品所需要的东西。",
+   "rules": "企业需要的任何生产要素或资源，用经济学名称或大白话回答都可以。"
+  },
+  "economics-saving-money": {
+   "text": "说出一种省钱的办法。",
+   "rules": "任何帮助个人或家庭少花钱或多存钱的习惯、窍门或选择。"
+  },
+  "economics-australian-companies": {
+   "text": "说出一家澳大利亚大公司。",
+   "rules": "任何在澳大利亚创立或总部设在澳大利亚的大公司，现在或过去的都算。"
+  },
+  "economics-farm-crops": {
+   "text": "说出一种农场种植的作物。",
+   "rules": "作为食物、纤维、燃料或贸易而种植的任何农作物。"
+  },
+  "economics-tech-companies": {
+   "text": "说出一家科技公司。",
+   "rules": "任何以电脑、软件、手机、芯片、互联网或电子产品出名的公司，现在或过去的都算。"
+  },
+  "economics-made-in-china": {
+   "text": "说出一样常常在中国制造的东西。",
+   "rules": "现在或过去通常在中国生产的任何一类产品。"
+  },
+  "economics-australian-imports": {
+   "text": "说出一样澳大利亚从其他国家进口的东西。",
+   "rules": "澳大利亚大量从海外购买的任何产品或服务。"
+  },
+  "economics-got-cheaper": {
+   "text": "说出一样现在比过去便宜得多的东西。",
+   "rules": "实际价格多年来大幅下降的任何商品或服务。"
+  },
+  "economics-sells-out": {
+   "text": "说出一样很快卖光或者人们排队抢购的东西。",
+   "rules": "以卖光、缺货或排长队闻名的任何产品、门票、活动或东西。"
+  },
+  "economics-robot-jobs": {
+   "text": "说出一种可能被机器人、机器或人工智能取代的工作。",
+   "rules": "机器、机器人、电脑或人工智能已经代替人在做、或很可能会代替人去做的任何工作或任务。"
+  },
+  "economics-gst-free": {
+   "text": "说出一样在澳大利亚免征商品及服务税（GST）的东西。",
+   "rules": "在澳大利亚不收 GST 的任何商品或服务，无论是因为免税还是属于进项征税项目。"
+  },
+  "economics-shortages": {
+   "text": "说出一样曾经短缺过的东西。",
+   "rules": "在某时某地出了名地短缺过的任何商品、服务、劳动力或资源。"
+  },
+  "economics-auctions": {
+   "text": "说出一样常常通过拍卖出售的东西。",
+   "rules": "通常以拍卖方式出售的任何物品、动物、房产或权利，线上或现场都算。"
+  },
+  "economics-cattle-breeds": {
+   "text": "说出一个牛的品种。",
+   "rules": "任何家牛品种，肉牛或奶牛都算，说品种名。"
+  },
+  "economics-sheep-breeds": {
+   "text": "说出一个绵羊品种。",
+   "rules": "任何家养绵羊品种，产毛、产肉或产奶的都算，说品种名。"
+  },
+  "economics-grains-and-cereals": {
+   "text": "说出一种谷物或粮食作物。",
+   "rules": "任何为籽粒而种植的禾谷类作物，或像藜麦、荞麦那样当谷物吃的种子。早餐麦片的品牌不算。"
+  },
+  "economics-wine-grapes": {
+   "text": "说出一种用来酿酒的葡萄品种。",
+   "rules": "任何用来酿葡萄酒的葡萄品种，用它的任何一个名字都可以。产区、酒的风格、混酿和品牌不算。"
+  },
+  "economics-farm-animals": {
+   "text": "说出一种农场动物。",
+   "rules": "世界上任何地方的农场为食物、羊毛、劳作或蛋而饲养或繁育的任何动物，包括养殖鱼和农场的工作动物。公的、母的或幼崽的叫法也算这种动物。"
+  },
+  "economics-tourist-spending": {
+   "text": "说出一样游客会花钱的东西。",
+   "rules": "游客度假时通常付钱的任何商品、服务或活动。"
+  },
+  "economics-big-employers": {
+   "text": "说出一个澳大利亚的大雇主。",
+   "rules": "在澳大利亚雇用大量员工的任何机构或行业。"
+  },
+  "economics-sold-by-weight": {
+   "text": "说出一样按重量出售的东西。",
+   "rules": "通常按重量定价或出售的任何商品，按克、千克、吨或盎司都算。"
+  },
+  "economics-job-perks": {
+   "text": "说出一种某些工作附带的福利。",
+   "rules": "雇主在基本工资之外给员工的任何福利、额外待遇或好处。"
+  },
+  "economics-subscriptions": {
+   "text": "说出一样人们付订阅费的东西。",
+   "rules": "人们通常以定期订阅或会员方式付费的任何产品或服务。"
+  },
+  "economics-beef-cuts": {
+   "text": "说出一种牛肉部位或牛排。",
+   "rules": "任何牛肉部位或牛排种类，用肉铺的叫法或常见叫法回答。"
+  },
+  "economics-chicken-breeds": {
+   "text": "说出一个鸡的品种。",
+   "rules": "任何家鸡品种，说品种名。"
+  },
+  "economics-seafood": {
+   "text": "说出一种可以吃的海鲜。",
+   "rules": "任何作为食物的鱼、贝类或其他海洋生物，或一道海鲜菜，说名称。"
+  },
+  "economics-soft-drink-brands": {
+   "text": "说出一个软饮料品牌。",
+   "rules": "任何地方的任何软饮料、汽水品牌，说名称。"
+  },
+  "economics-sportswear-brands": {
+   "text": "说出一个运动服饰或运动装备品牌。",
+   "rules": "任何运动服、运动鞋或体育器材品牌，说名称。"
+  },
+  "economics-move-country": {
+   "text": "说出一个人们移居其他国家的理由。",
+   "rules": "人们移民到另一个国家生活的任何理由，永久或暂时的都算。"
+  },
+  "economics-scarce-resources": {
+   "text": "说出一样如果用得太多可能会用光的东西。",
+   "rules": "任何有限的、过度使用就可能短缺的资源，自然的或日常的都算。"
+  },
+  "economics-swap-and-trade": {
+   "text": "说出一样孩子或大人常常互相交换的东西。",
+   "rules": "人们通常不用钱、互相交换的任何东西。"
+  },
+  "economics-airport-jobs": {
+   "text": "说出一种在机场的工作。",
+   "rules": "在机场或机场周边做的任何工作，在航站楼、在跑道上或在空中都算。"
+  },
+  "economics-summer-business": {
+   "text": "说出一种夏天生意更忙的行业。",
+   "rules": "在夏季卖得更多或更忙的任何企业、商店或服务。"
+  },
+  "economics-farm-things": {
+   "text": "说出一样农场上会有的东西。",
+   "rules": "农场上会有的任何动物、机器、建筑、作物、工具或人，用日常叫法回答。"
+  },
+  "economics-garden-things": {
+   "text": "说出一样花园里可能有的东西。",
+   "rules": "花园或后院里的任何东西：植物、小动物、工具或家具，用日常叫法回答。"
+  },
+  "economics-things-in-a-car": {
+   "text": "说出一样汽车里面或上面会有的东西。",
+   "rules": "汽车的任何部件，或人们通常放在车里或在车里用的任何东西，用日常叫法回答。"
+  },
+  "economics-vehicles": {
+   "text": "说出一种交通工具。",
+   "rules": "在陆地、水上、轨道、冰面、空中或太空中载人或运货的任何一种交通工具。品牌和型号，比如丰田或波音 747，不算。"
+  },
+  "economics-breakfast-foods": {
+   "text": "说出一样人们早餐吃或喝的东西。",
+   "rules": "世界某地早餐或早午餐常吃常喝的任何食物或饮料。麦片和涂抹酱的品牌名也可以。"
+  },
+  "economics-lunchbox-foods": {
+   "text": "说出一样学校午餐盒里可能有的食物。",
+   "rules": "你可能为学校午餐或课间休息准备的任何食物或饮料，用日常叫法回答。"
+  },
+  "economics-aussie-foods": {
+   "text": "说出一样经典的澳大利亚食物。",
+   "rules": "被认为典型澳大利亚的任何食物或菜肴，包括品牌、面包店经典、外卖和老牌最爱。"
+  },
+  "economics-bush-tucker": {
+   "text": "说出一种澳大利亚丛林食物（bush tucker）。",
+   "rules": "原住民和托雷斯海峡岛民传统上食用的任何澳大利亚本土植物或动物，或现在作为澳大利亚本土食物出售的东西。"
+  },
+  "economics-outdoor-jobs": {
+   "text": "说出一种主要在户外工作的职业。",
+   "rules": "大部分工作在户外完成的任何职业。"
+  },
+  "economics-buy-in-bulk": {
+   "text": "说出一样人们常常大批量购买的东西。",
+   "rules": "人们为了省钱或省时间，通常买大包装或大量购买的任何东西。"
+  }
+ }
+}

@@ -186,7 +186,7 @@ async function seance(m, s, sign) {
     }
     await p.waitForTimeout(3000);
     await shot(p, '01-phone-title');
-    const modes = (await p.locator('.mode-btn').allInnerTexts()).map(flat);
+    const modes = (await p.locator('.practice-way, .mode-btn').allInnerTexts()).map(flat);
     pass(`The title loads on a phone (390×844). Modes: ${modes.join(' | ')}`);
     const relay = modes.some((t) => /join with a sign/i.test(t));
     const webgl = await p.evaluate(() => !document.documentElement.classList.contains('no-webgl'));
@@ -234,11 +234,11 @@ async function seance(m, s, sign) {
     await p.goto(BASE + '?scale=1');
     await p.waitForSelector('.title-screen', { timeout: 30000 });
     await p.waitForTimeout(1000);
-    if (!(await p.locator('.mode-btn', { hasText: 'Charted Waters' }).count())) {
+    if (!(await p.locator('.practice-way, .mode-btn', { hasText: 'Charted Waters' }).count())) {
       missing('The title has no Charted Waters.');
     } else {
       try {
-        await p.locator('.mode-btn', { hasText: 'Charted Waters' }).click();
+        await p.locator('.practice-way, .mode-btn', { hasText: 'Charted Waters' }).click();
         await p.waitForSelector('.sheet .tp-chip', { timeout: 20000 });
         // The class packs arrive a moment after the daily topics.
         await p.waitForFunction(() => document.querySelectorAll('.sheet .tp-group').length > 1, null, { timeout: 15000 }).catch(() => {});

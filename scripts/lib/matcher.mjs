@@ -6,6 +6,14 @@
 // browser.
 
 const APOSTROPHES = /['‘’ʻʼ`´]/g;
+// Chinese and Japanese letters a key keeps: kana (katakana read as hiragana,
+// so フランス meets ふらんす), the voicing marks, the long-vowel mark, kanji and
+// hanzi. The middle dot ・ and the CJK punctuation become spaces like any other.
+const CJK_LETTER = "\u3041-\u3096\u3099-\u309f\u30fc\u3005\u3400-\u4dbf\u4e00-\u9fff";
+const NOT_LETTER = new RegExp(`[^a-z0-9${CJK_LETTER}]+`, "g");
+const KATAKANA = /[\u30a1-\u30f6\u30fd\u30fe]/g;
+/** Whether a key holds Chinese or Japanese letters: those are matched exactly, never as typos. */
+export const hasCjk = (key) => /[^a-z0-9 ]/.test(key);
 const SPECIAL_LETTERS = {
   "ß": "ss", "æ": "ae", "œ": "oe", "ø": "o", "ł": "l",
   "đ": "d", "ð": "d", "þ": "th", "ı": "i",
@@ -20,7 +28,8 @@ export function normalize(input) {
   s = s.normalize("NFKD").replace(/[̀-ͯ]/g, "");
   s = s.replace(APOSTROPHES, "");
   s = s.replace(/&/g, " and ").replace(/\+/g, " plus ").replace(/#/g, " sharp ");
-  s = s.replace(/[^a-z0-9]+/g, " ").trim();
+  s = s.replace(KATAKANA, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  s = s.replace(NOT_LETTER, " ").trim();
   s = s.replace(/^(the|a|an) (?=\S)/, "");
   return s;
 }
@@ -687,10 +696,10 @@ function typoMatch(compiled, input) {
   let best = Infinity;
   let hits = [];
   for (const entry of compiled.entries) {
-    if (!entry.typo) continue;
+    if (!entry.typo || hasCjk(entry.key)) continue;
     let d = Infinity;
     for (const key of typoKeys) {
-      if (digitsOf(key) !== entry.digits) continue;
+      if (digitsOf(key) !== entry.digits || hasCjk(key)) continue;
       let limit = allowedEdits(Math.min(key.length, entry.key.length));
       const tail = tails.find((t) => key.length > t.length && entry.key.length > t.length && key.endsWith(t) && entry.key.endsWith(t));
       if (tail) limit = Math.min(limit, allowedEdits(Math.max(key.length, entry.key.length) - tail.length));

@@ -1,0 +1,366 @@
+{
+ "lang": "zh",
+ "pack": "accounting",
+ "prompts": {
+  "accounting-accounts": {
+   "text": "说出一个总分类账中会有的账户。",
+   "rules": "企业账簿中可能设立的任何资产、负债、权益、收入或费用账户。"
+  },
+  "accounting-source-documents": {
+   "text": "说出一种原始凭证或商业记录。",
+   "rules": "任何记录交易或支持账簿分录的文件。"
+  },
+  "accounting-principles": {
+   "text": "说出一项会计原则、假设或概念。",
+   "rules": "指导记账方式的任何原则、假设、惯例或质量特征。"
+  },
+  "accounting-firms-bodies": {
+   "text": "说出一家会计师事务所、职业团体或准则制定机构。",
+   "rules": "任何会计或审计事务所、任何会计职业团体，或任何制定会计或审计准则的委员会。"
+  },
+  "accounting-software": {
+   "text": "说出一款会计或企业财务软件。",
+   "rules": "任何用于记账、工资、开票、税务、费用或电子表格的程序，过去或现在的都算。"
+  },
+  "accounting-methods": {
+   "text": "说出一种会计、成本核算或预算方法。",
+   "rules": "任何有名称的存货计价、资产折旧、产品成本核算、预算或投资评估方法。"
+  },
+  "accounting-reports": {
+   "text": "说出一种财务报表或会计报告。",
+   "rules": "企业编制的任何报表、报告、明细表或账簿。"
+  },
+  "accounting-ways-to-pay": {
+   "text": "说出一种付款方式。",
+   "rules": "任何付款方式，用日常名称或知名品牌：现金、银行卡、应用、赊账以及更古老的结账方式。"
+  },
+  "accounting-business-costs": {
+   "text": "说出一样企业必须付钱的东西。",
+   "rules": "经营企业的任何成本或费用：人员、场地、用品、服务、税费。"
+  },
+  "accounting-invoice-details": {
+   "text": "说出一样发票或税务发票上会有的东西。",
+   "rules": "澳大利亚商业发票上常印的任何细节、项目或数字。"
+  },
+  "accounting-business-assets": {
+   "text": "说出一样企业可能作为资产拥有的东西。",
+   "rules": "企业通常拥有或控制、具有价值的任何东西：有形的、金融的或无形的。"
+  },
+  "accounting-business-debts": {
+   "text": "说出一样企业可能欠下的东西，即一项负债。",
+   "rules": "企业通常欠别人、以后必须支付或清偿的任何东西。"
+  },
+  "accounting-office-supplies": {
+   "text": "说出一种办公用品或文具。",
+   "rules": "办公室、学校或家里书桌上常用的任何文具或小用品。"
+  },
+  "accounting-revenue-sources": {
+   "text": "说出一种企业赚钱的方式。",
+   "rules": "企业任何常见的收入来源。"
+  },
+  "accounting-startup-costs": {
+   "text": "说出一项开办新企业的成本。",
+   "rules": "新企业在开张前或开张时任何常见的开办费用。"
+  },
+  "accounting-cutting-costs": {
+   "text": "说出一种企业削减成本的方法。",
+   "rules": "企业减少开支的任何常见方法。"
+  },
+  "accounting-why-businesses-fail": {
+   "text": "说出一个企业可能失败的原因。",
+   "rules": "企业关闭、破产或倒闭的任何常见原因。"
+  },
+  "accounting-spreadsheet-functions": {
+   "text": "说出 Excel 或 Google 表格中的一个函数或公式。",
+   "rules": "Excel 或 Google 表格中的任何内置函数，带不带括号都可以。"
+  },
+  "accounting-budget-categories": {
+   "text": "说出一样人们列入家庭预算的东西。",
+   "rules": "个人或家庭预算中任何常见的支出或储蓄类别。"
+  },
+  "accounting-collapsed-companies": {
+   "text": "说出一家倒闭或破产的著名公司。",
+   "rules": "世界任何地方任何破产、进入接管或停业的知名公司。"
+  },
+  "accounting-accounting-terms": {
+   "text": "说出一个会计人员使用的词或术语。",
+   "rules": "记账或会计中任何常见的术语，比如分录、账户类型或概念。"
+  },
+  "accounting-audit-terms": {
+   "text": "说出一个审计中的词或观念。",
+   "rules": "财务审计中使用的任何常见术语、步骤、意见或观念。"
+  },
+  "accounting-accounting-history": {
+   "text": "说出会计或记账史上的一个人物、地点、发明或事件。",
+   "rules": "在会计、记账或记录保存史上重要的任何人物、发明、记录或事件。"
+  },
+  "accounting-ato-things": {
+   "text": "说出一种在澳大利亚税务局（ATO）打交道时会用到的表格、号码或系统。",
+   "rules": "与 ATO 打交道时常用的任何表格、号码、申报、计划或在线系统。"
+  },
+  "accounting-business-insurance": {
+   "text": "说出一种个人或企业可以购买的保险。",
+   "rules": "针对个人、住房、车辆或企业的任何常见保险。"
+  },
+  "accounting-checkout-items": {
+   "text": "说出一样在商店收银台会看到的东西。",
+   "rules": "超市或商店收银台处或附近常见的任何东西：设备、人员或在那里出售的小商品。"
+  },
+  "accounting-reasons-to-borrow": {
+   "text": "说出一个人或企业借钱的理由。",
+   "rules": "贷款、使用信用或借钱的任何常见理由。"
+  },
+  "accounting-car-costs": {
+   "text": "说出一项拥有汽车的成本。",
+   "rules": "在澳大利亚购买、使用或保有汽车的任何常见费用。"
+  },
+  "accounting-fictional-accountants": {
+   "text": "说出一位虚构的会计、记账员、职员或银行家。",
+   "rules": "书籍、电影、电视剧或游戏中任何以会计、记账、银行、审计或文书工作为职业的角色。"
+  },
+  "accounting-business-acronyms": {
+   "text": "说出一个商业中使用的首字母缩略词或缩写。",
+   "rules": "商业、工作、金融或办公室中常见的任何缩略词或缩写，说字母或全称都可以。"
+  },
+  "accounting-business-jargon": {
+   "text": "说出一个办公室或商业行话。",
+   "rules": "办公室和商业用语中的任何流行语或套话，用几个词说出。"
+  },
+  "accounting-business-tv": {
+   "text": "说出一部关于商业、工作或金钱的电视节目。",
+   "rules": "任何主要围绕企业、办公室、职场或金钱展开的电视剧、喜剧或真人秀。"
+  },
+  "accounting-departments": {
+   "text": "说出大公司里可能有的一个部门。",
+   "rules": "大公司通常设有的任何部门、团队或分部。"
+  },
+  "accounting-job-titles": {
+   "text": "说出公司里可能有的一个职位名称。",
+   "rules": "企业中任何常见的职位名称，从老板往下。"
+  },
+  "accounting-entrepreneurs": {
+   "text": "说出一位著名的企业创始人或企业家。",
+   "rules": "任何以创办或打造企业而闻名的真实人物，在世或已故。"
+  },
+  "accounting-employee-pay": {
+   "text": "说出一种企业支付或奖励员工的方式。",
+   "rules": "雇主给员工的任何形式的工资、奖金、福利或奖励。"
+  },
+  "accounting-taxes": {
+   "text": "说出一种税。",
+   "rules": "政府征收的任何税、关税、征费或收费，澳大利亚或其他地方、现在或历史上的都算。"
+  },
+  "accounting-high-street": {
+   "text": "说出一种在购物街上会看到的小商家。",
+   "rules": "在本地购物街或商业街上可能看到的任何商店或小生意。"
+  },
+  "accounting-franchises": {
+   "text": "说出一家在澳大利亚以特许经营方式运营的企业。",
+   "rules": "澳大利亚任何由加盟商经营众多门店的品牌，现在或过去的都算。"
+  },
+  "accounting-job-interview": {
+   "text": "说出一个求职面试中可能被问到的问题。",
+   "rules": "任何常见的求职面试问题。措辞相近也算。"
+  },
+  "accounting-employability-skills": {
+   "text": "说出一种雇主看重的技能或品质。",
+   "rules": "雇主通常希望员工具备的任何技能、品质或习惯。"
+  },
+  "accounting-business-measures": {
+   "text": "说出一样企业用来衡量经营状况的指标。",
+   "rules": "企业跟踪以评判其业绩的任何数字、比率或指标。"
+  },
+  "accounting-grow-business": {
+   "text": "说出一种企业发展壮大的方式。",
+   "rules": "企业变大、多卖或接触新顾客的任何方式。"
+  },
+  "accounting-bank-account-id": {
+   "text": "说出一样在澳大利亚开银行账户可能需要的东西。",
+   "rules": "在澳大利亚开户时银行可能要求的任何文件、信息或东西。"
+  },
+  "accounting-employment-contract": {
+   "text": "说出一样写在劳动合同里的东西。",
+   "rules": "劳动合同或录用通知书中常写明的任何条款、细节或条件。"
+  },
+  "accounting-open-24-hours": {
+   "text": "说出一种经常 24 小时营业的商家或服务。",
+   "rules": "任何通常全天候营业的商家、服务或场所。"
+  },
+  "accounting-end-of-financial-year": {
+   "text": "说出一件在澳大利亚财政年度末前后发生的事。",
+   "rules": "在 6 月 30 日（澳大利亚财政年度结束）前后人们或企业所做或处理的任何事。"
+  },
+  "accounting-why-accountant": {
+   "text": "说出一个人们雇用会计的理由。",
+   "rules": "个人、家庭或企业可能花钱请会计或记账员的任何理由。"
+  },
+  "accounting-public-holidays": {
+   "text": "说出澳大利亚的一个公共假日。",
+   "rules": "澳大利亚任何全国、州或领地的公共假日，包括当地的展会日。"
+  },
+  "accounting-teen-businesses": {
+   "text": "说出一种中学生可以开的小生意。",
+   "rules": "任何学龄学生可以实际经营的小生意或副业。"
+  },
+  "accounting-shop-jobs": {
+   "text": "说出商店或超市里的一种工作。",
+   "rules": "在商店、超市或购物中心工作的人所做的任何工作或角色。"
+  },
+  "accounting-cafe-costs": {
+   "text": "说出一项经营咖啡馆的成本。",
+   "rules": "咖啡馆或小餐饮企业为维持运营必须支付的任何费用。"
+  },
+  "accounting-lemonade-stand": {
+   "text": "说出一样经营柠檬水摊需要的东西。",
+   "rules": "摆一个小柠檬水摊并经营下去所需的任何物品、原料、技能或成本。"
+  },
+  "accounting-big-numbers": {
+   "text": "说出一个表示非常大的数的词。",
+   "rules": "任何表示大数的词或名称，真实的或编造的，包括表示\"很多\"的日常用语。"
+  },
+  "accounting-maths-symbols": {
+   "text": "说出一个数学符号。",
+   "rules": "数学中使用的任何符号，说名称或它的含义。"
+  },
+  "accounting-calculator-buttons": {
+   "text": "说出计算器上的一个按键。",
+   "rules": "普通或科学计算器上的任何键或按钮，说名称或标记。"
+  },
+  "accounting-percentages": {
+   "text": "说出一样常以百分比衡量或表示的东西。",
+   "rules": "任何通常以百分比给出的日常或专业数量。"
+  },
+  "accounting-things-people-count": {
+   "text": "说出一样人们会数的东西。",
+   "rules": "人们在家里、工作中、运动中或生活中常数或记录的任何东西。"
+  },
+  "accounting-fake-money-games": {
+   "text": "说出一个使用假钱的游戏。",
+   "rules": "玩家使用假钱或游戏内货币的任何桌游、纸牌游戏、电子游戏或游戏活动。"
+  },
+  "accounting-sell-unwanted": {
+   "text": "说出一种卖掉不再需要的东西的方式。",
+   "rules": "人们用来出售闲置物品的任何地方、应用、网站或方法。"
+  },
+  "accounting-computer-parts": {
+   "text": "说出电脑的一个部件。",
+   "rules": "电脑内部或插在电脑上的任何硬件部件，用名称、缩写或不带品牌的日常说法。"
+  },
+  "accounting-school-supplies": {
+   "text": "说出一样书包或笔袋里会有的东西。",
+   "rules": "学生可能放进笔袋或书包带去学校的任何东西，用日常名称。"
+  },
+  "accounting-maths-terms": {
+   "text": "说出一个数学术语。",
+   "rules": "中小学或大学数学中使用的任何词或短语：运算、数、图形、代数、微积分、数据等等。"
+  },
+  "accounting-shapes": {
+   "text": "说出一种几何图形。",
+   "rules": "任何几何图形，平面或立体、曲线或多面体，任何维度都算。按边数命名的多边形算，7-gon 这样的 N-gon 形式也算。"
+  },
+  "accounting-things-with-barcodes": {
+   "text": "说出一样通常带有条形码的东西。",
+   "rules": "任何通常印有条形码或二维码的产品、物品或文件。"
+  },
+  "accounting-by-the-dozen": {
+   "text": "说出一样常按打（12 个）出售或计数的东西。",
+   "rules": "任何通常按一打、半打或其他十二个一组出售、包装或计数的东西。"
+  },
+  "accounting-documents-to-keep": {
+   "text": "说出一份人们应该妥善保管的重要文件。",
+   "rules": "任何值得妥善保管的个人、法律、财务或家庭文件。"
+  },
+  "accounting-units-of-time": {
+   "text": "说出一个时间单位或时段。",
+   "rules": "从极短到宇宙级的任何时间单位或时长。"
+  },
+  "accounting-things-in-pairs": {
+   "text": "说出一样成对出售或成对出现的东西。",
+   "rules": "任何通常成对出售、穿戴或使用的东西，包括被称为\"一副\"或\"一双\"的东西。"
+  },
+  "accounting-units-of-measure": {
+   "text": "说出一个计量单位。",
+   "rules": "任何用于测量长度、质量、体积、面积、温度、能量或其他东西的单位，公制的或旧制的都算。"
+  },
+  "accounting-famous-computers": {
+   "text": "说出一台著名的电脑，真实的或虚构的都可以。",
+   "rules": "历史、小说或电影中任何著名的电脑、电脑型号或人工智能，说名称。"
+  },
+  "accounting-party-foods": {
+   "text": "说出一种派对食物。",
+   "rules": "派对上常见的任何食物，从儿童生日会经典到鸡尾酒会小吃和手指食物。"
+  },
+  "accounting-sports-equipment": {
+   "text": "说出一件体育器材。",
+   "rules": "任何用于进行或训练某项运动的球、球棒、球拍、护具或其他物品。"
+  },
+  "accounting-barbecue-foods": {
+   "text": "说出一样烧烤时会烤或吃的东西。",
+   "rules": "在澳式烧烤或任何地方的烧烤上常烤的或一起上桌的任何东西。"
+  },
+  "accounting-vending-machine": {
+   "text": "说出一样可以从自动售货机买到的东西。",
+   "rules": "世界任何地方投币、刷卡或感应支付的自动售货机出售的任何东西。"
+  },
+  "accounting-night-shift": {
+   "text": "说出一种人们常在夜间工作的职业。",
+   "rules": "任何常有夜班或通宵工作的职业。"
+  },
+  "accounting-post-office": {
+   "text": "说出一件在邮局可以办或买的东西。",
+   "rules": "澳大利亚邮局现在或过去常有的任何服务或商品。"
+  },
+  "accounting-cafe-menu": {
+   "text": "说出一样在澳大利亚咖啡馆可能点的东西。",
+   "rules": "澳大利亚咖啡馆菜单上常有的任何食物或饮料。"
+  },
+  "accounting-hardware-store": {
+   "text": "说出一样可以在五金店买到的东西。",
+   "rules": "在 Bunnings 或 Mitre 10 这样的五金店常出售的任何工具、材料或产品。"
+  },
+  "accounting-sold-by-the-metre": {
+   "text": "说出一样按米出售的东西。",
+   "rules": "商店里通常按米（或按长度）剪裁出售的任何东西。"
+  },
+  "accounting-round-things": {
+   "text": "说出一样圆的东西。",
+   "rules": "任何圆的东西，像圆圈或球，按人们通常的想象。"
+  },
+  "accounting-square-things": {
+   "text": "说出一样方的东西。",
+   "rules": "任何正方形或立方体的东西，按人们通常的想象。"
+  },
+  "accounting-things-with-buttons": {
+   "text": "说出一样有按钮或纽扣的东西。",
+   "rules": "任何有可按的按钮，或有可扣的纽扣的东西，用日常名称。"
+  },
+  "accounting-kitchen-things": {
+   "text": "说出一样厨房里会有的东西。",
+   "rules": "厨房里会有的任何电器、餐具、炊具、设施或食物。食物也算，但不会让你潜得很深。"
+  },
+  "accounting-fridge-things": {
+   "text": "说出一样冰箱里会有的东西。",
+   "rules": "通常放在冰箱冷藏或冷冻室的任何食物、饮料或东西，用日常名称。"
+  },
+  "accounting-chores": {
+   "text": "说出一项家务活。",
+   "rules": "家里或院子里做的任何活，孩子做了可能拿零花钱的那种，用几个词说出。"
+  },
+  "accounting-bakery": {
+   "text": "说出一样可以在面包店买到的东西。",
+   "rules": "澳大利亚面包店或面包房常出售的任何东西。"
+  },
+  "accounting-paid-by-the-hour": {
+   "text": "说出一种人们常按小时付费的工作或服务。",
+   "rules": "任何通常按小时收费的工作或服务。"
+  },
+  "accounting-tinned-food": {
+   "text": "说出一种常装在罐头里的食物。",
+   "rules": "通常以罐头出售的任何食物或饮料。"
+  },
+  "accounting-reasons-for-a-sale": {
+   "text": "说出一个商店打折促销的理由。",
+   "rules": "商店或企业通常暂时降价的任何理由。"
+  }
+ }
+}

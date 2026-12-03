@@ -16,6 +16,7 @@ import { questionBlock, riseMs } from '../seance/candle';
 import { sameWords } from '../seance/model';
 import { addTry, answerForm, CandleRow, sealEl, signEl, tierName, unsaidList, type FormParts } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
+import { htmlLang, prefetchTopics, takesLocalNames, translated, translatedNow, words, type Words } from './lingo';
 import { answerList, boutLine, classLine, classStandings, lanternsEl, MODE_COPY, mySide, nth, placeOf, plural, questionOf, tableBoard, tableName, tableRows, tableStyle } from './parts';
 
 /** Where this diver's table stands, in words: "Kraken is 2nd of 4 tables". */
@@ -26,6 +27,20 @@ function tableLine(view: ClassView): string | null {
   const mine = rows.find((r) => r.table === t);
   if (!mine) return null;
   return `${tableName(t)} is ${nth(mine.rank)} of ${rows.length} tables, at ${fmtMetres(mine.total)} m.`;
+}
+
+/** Marks text written in the diver's own language. */
+const langAttr = (): Record<string, string> => (words() ? { lang: htmlLang() } : {});
+
+function waitLine(n: number): string {
+  const w = words();
+  return n ? (w?.watchNext ?? 'Watch the big screen. The host will ask the next question.') : (w?.watchFirst ?? 'Watch the big screen. The host will ask the first question.');
+}
+
+/** "Question 3 of 10", in the diver's language. */
+function questionLine(view: Pick<ClassView, 'n' | 'config'>): string {
+  const w = words();
+  return w ? w.question(view.n, Math.max(view.n, view.config.questions)) : questionOf(view);
 }
 
 // ------------------------------------------------------------------ the lobby
@@ -59,13 +74,13 @@ export class DiverLobbyScene extends Scene {
       h(
         'div',
         { class: 'sc-sign-block cv-seated' },
-        h('p', { class: 'kicker' }, 'You are in'),
+        h('p', { class: 'kicker', ...langAttr() }, words()?.youAreIn ?? 'You are in'),
         this.heading('h2', view.you?.name ?? 'Seated', 'cv-seated-name', titleId),
         signEl(view.sign, signSpoken(view.sign), 'sc-sign cv-seated-sign'),
         this.count,
       ),
       this.tables,
-      h('div', { class: 'sc-wait' }, h('p', { class: 'sc-wait-line' }, view.n ? 'Watch the big screen. The host will ask the next question.' : 'Watch the big screen. The host will ask the first question.'), this.read),
+      h('div', { class: 'sc-wait' }, h('p', { class: 'sc-wait-line', ...langAttr() }, waitLine(view.n)), this.read),
     );
     this.update(view);
   }
@@ -73,7 +88,10 @@ export class DiverLobbyScene extends Scene {
   update(view: ClassView) {
     const tablesWere = this.view.config.tables;
     this.view = view;
-    this.count.textContent = view.seats <= 1 ? 'You are the first to sit down.' : `${plural(view.seats, 'diver')} seated.`;
+    const w = words();
+    this.count.textContent = view.seats <= 1 ? (w?.first ?? 'You are the first to sit down.') : (w?.seated(view.seats) ?? `${plural(view.seats, 'diver')} seated.`);
+    if (w) this.count.setAttribute('lang', htmlLang());
+    prefetchTopics(view.config.topics);
     this.read.textContent = `${classLine(view.config)}. ${MODE_COPY[view.config.mode].how}`;
     const n = view.config.tables;
     this.tables.hidden = !n;
@@ -127,6 +145,12 @@ export class DiverAskScene extends Scene {
   private warned = new Set<number>();
   private blitz: boolean;
   private view: ClassView;
+  private w: Words | null = null;
+  private q: HTMLElement;
+  private rules: HTMLElement | null;
+  private flavor: HTMLElement | null;
+  private english: HTMLElement;
+  private qnote: HTMLElement | null = null;
 
   constructor(
     ctx: Ctx,
@@ -141,11 +165,31 @@ export class DiverAskScene extends Scene {
     const prompt = view.prompt!;
     const qid = uniq('cv-q');
     const rid = uniq('cv-rules');
-    const { q, rules, flavor } = questionBlock(prompt, qid, rid);
+    // In the diver's own language when the question has been translated; the English stays beside it.
+    const w = (this.w = words());
+    const tx = w ? translatedNow(prompt.id) : null;
+    const { q, rules, flavor } = questionBlock(tx ? { ...prompt, text: tx.text, rules: tx.rules ?? prompt.rules } : prompt, qid, rid);
+    this.q = q;
+    this.rules = rules;
+    this.flavor = flavor;
+    this.english = h('p', { class: 'cv-q-english', hidden: true });
+    this.qnote = w ? h('p', { class: 'cv-q-note', lang: htmlLang() }, takesLocalNames(prompt.id) ? w.localOk : w.englishOnly) : null;
+    if (tx) this.translate(tx);
+    else if (w)
+      void translated(prompt.id).then((t) => {
+        if (this.gone) return;
+        if (t) this.translate(t);
+        else if (this.qnote) this.qnote.textContent = `${w.noTranslation} ${this.qnote.textContent}`;
+      });
     const filed = filedUnder(this.env.theme, prompt);
     this.parts = answerForm(prompt.rules ? `${qid} ${rid}` : qid, () => this.env.sound?.key?.());
+    if (w) {
+      this.parts.input.placeholder = w.placeholder;
+      this.parts.button.textContent = w.seal;
+      this.parts.button.setAttribute('lang', htmlLang());
+    }
     if (this.blitz) {
-      this.parts.input.placeholder = 'Another name…';
+      this.parts.input.placeholder = w?.another ?? 'Another name…';
       this.parts.input.setAttribute('enterkeyhint', 'send');
     }
     this.clock = new CandleRow({
@@ -166,11 +210,13 @@ export class DiverAskScene extends Scene {
     const plate = h(
       'div',
       { class: 'plate question-plate sc-qplate' },
-      h('p', { class: 'kicker' }, `${questionOf(view)}${this.blitz ? ' · Blitz' : ''}`),
+      h('p', { class: 'kicker', ...langAttr() }, `${questionLine(view)}${this.blitz ? ` · ${w?.blitz ?? 'Blitz'}` : ''}`),
       madCat,
       q,
       rules,
       flavor,
+      this.english,
+      this.qnote,
       h('div', { class: 'sc-wick' }, this.clock.el, h('div', { class: 'sc-wick-side' }, this.count)),
       this.slot,
       this.parts.feedback,
@@ -197,6 +243,23 @@ export class DiverAskScene extends Scene {
     this.update(view);
   }
 
+  /** Show the question in the diver's language, with the English below it. */
+  private translate(t: { text: string; rules?: string }) {
+    const lang = htmlLang();
+    const prompt = this.view.prompt;
+    if (this.q.textContent !== t.text) this.q.textContent = t.text;
+    this.q.setAttribute('lang', lang);
+    if (this.rules && t.rules) {
+      this.rules.textContent = t.rules;
+      this.rules.setAttribute('lang', lang);
+    }
+    if (this.flavor) this.flavor.hidden = true;
+    if (prompt && this.w) {
+      this.english.replaceChildren(h('span', { class: 'cv-q-english-k', lang }, this.w.english), h('span', { lang: 'en' }, prompt.text));
+      this.english.hidden = false;
+    }
+  }
+
   private submit() {
     if (this.locked || this.pending || (!this.blitz && this.sealed.length)) return;
     const text = this.parts.input.value.trim();
@@ -205,7 +268,7 @@ export class DiverAskScene extends Scene {
       return;
     }
     if (!this.actions.say(text)) {
-      this.note('The line to the surface is lost. Say it again when it comes back.');
+      this.note(this.w?.lineLost ?? 'The line to the surface is lost. Say it again when it comes back.');
       return;
     }
     // The deep answers from the surface: hold the line until it does.
@@ -232,15 +295,18 @@ export class DiverAskScene extends Scene {
     if (this.gone || (!this.blitz && this.sealed.length)) return;
     const fb = this.parts.feedback;
     fb.textContent = '';
+    const w = this.w;
     if (r.verdict === 'said') {
-      const words = r.reason ?? 'You have already given that one.';
+      const words = w?.already ?? r.reason ?? 'You have already given that one.';
       fb.append(h('span', { class: 'sc-note' }, words));
       this.env.announce(words);
     } else {
       const lines = this.env.theme.refused.lines;
-      const line = r.verdict === 'trap' && r.reason ? r.reason : pickLine(r.verdict === 'decoy' ? lines.decoy : r.verdict === 'ambiguous' ? lines.ambiguous : lines.unknown, this.view.prompt?.id ?? '', r.text);
-      fb.append(h('span', { class: 'said' }, `${this.env.theme.refused.name}: “${r.text}”.`), ' ', line);
-      this.env.shout(`${this.env.theme.refused.name}: ${r.text}. ${line}`);
+      // A trap's own reason is the bank's, in English; the rest are said in the diver's language.
+      const line = r.verdict === 'trap' && r.reason ? r.reason : w ? (r.verdict === 'decoy' ? w.decoy : r.verdict === 'ambiguous' ? w.ambiguous : w.unknown) : pickLine(r.verdict === 'decoy' ? lines.decoy : r.verdict === 'ambiguous' ? lines.ambiguous : lines.unknown, this.view.prompt?.id ?? '', r.text);
+      const name = w?.refused ?? this.env.theme.refused.name;
+      fb.append(h('span', { class: 'said', ...langAttr() }, w ? w.said(name, r.text) : `${name}: “${r.text}”.`), ' ', h('span', r.verdict === 'trap' && r.reason ? {} : langAttr(), line));
+      this.env.shout(`${name}: ${r.text}. ${line}`);
       addTry(this.parts.tries, r.text);
       this.env.sound?.refuse?.();
       this.env.buzz?.(45);
@@ -266,6 +332,7 @@ export class DiverAskScene extends Scene {
   private seal(input: string, answer: string, say: boolean, lenient?: Leniency) {
     if (this.sealed.includes(answer)) return;
     this.sealed.push(answer);
+    const w = this.w;
     const style = this.view.you?.table ? tableStyle(this.view.you.table) : '--sitter: var(--color-glow)';
     // A borderline answer the deep let through: this diver is told so, on their own screen and no other.
     const stretch = lenient ? lenientRemark(this.env.theme.lenient.lines, lenient, this.view.prompt?.id ?? '') : null;
@@ -274,25 +341,25 @@ export class DiverAskScene extends Scene {
         'div',
         { class: `sc-sealed${stretch ? ' has-lenient' : ''}`, role: 'status', style },
         h('span', { class: 'sc-sealed-hand', html: handSvg() }),
-        h('p', { class: 'sc-sealed-line' }, 'Sealed: ', h('q', {}, answer), '.'),
+        h('p', { class: 'sc-sealed-line' }, h('span', langAttr(), w?.sealed ?? 'Sealed: '), h('q', {}, answer), w ? (sameWords(input, answer) ? '' : w.from(input)) : '.'),
         stretch ? lenientNode('p', 'sc-sealed-lenient', stretch) : null,
-        h('p', { class: 'sc-sealed-sub' }, this.clock.isOut ? 'The candle is out. The answers are surfacing.' : 'It stays sealed until the candle is out.'),
+        h('p', { class: 'sc-sealed-sub', ...langAttr() }, this.clock.isOut ? (w?.outSurfacing ?? 'The candle is out. The answers are surfacing.') : (w?.staysSealed ?? 'It stays sealed until the candle is out.')),
       );
       this.parts.input.blur();
       this.slot.replaceChildren(panel);
       this.parts.feedback.textContent = '';
-      if (say) this.env.announce(`Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}It stays sealed until the candle is out.`);
+      if (say) this.env.announce(w ? `${w.sealed}${answer}。${w.staysSealed}` : `Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}It stays sealed until the candle is out.`);
     } else {
       this.mine.prepend(h('li', { class: 'cv-mine-a' }, answer));
       this.tally.hidden = false;
-      this.tally.textContent = `${plural(this.sealed.length, 'answer')} sealed`;
+      this.tally.textContent = w?.countSealed(this.sealed.length) ?? `${plural(this.sealed.length, 'answer')} sealed`;
       const fb = this.parts.feedback;
       fb.textContent = '';
-      fb.append(h('span', { class: 'cv-took' }, 'Sealed: ', h('q', {}, answer), sameWords(input, answer) ? '.' : `, from “${input}”.`));
+      fb.append(h('span', { class: 'cv-took' }, h('span', langAttr(), w?.sealed ?? 'Sealed: '), h('q', {}, answer), sameWords(input, answer) ? (w ? '' : '.') : (w?.from(input) ?? `, from “${input}”.`)));
       if (stretch) fb.append(' ', lenientNode('span', 'cv-lenient', stretch));
       this.parts.input.value = '';
       if (say) {
-        this.env.announce(`Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}${plural(this.sealed.length, 'answer')} so far.`);
+        this.env.announce(w ? `${w.sealed}${answer}。${w.countSealed(this.sealed.length)}` : `Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}${plural(this.sealed.length, 'answer')} so far.`);
         if (!this.locked) this.parts.input.focus();
       }
     }
@@ -305,7 +372,9 @@ export class DiverAskScene extends Scene {
   /** The class as it answers, and anything of this diver's sealed on another of their screens. */
   update(view: ClassView) {
     this.view = view;
-    this.count.textContent = this.blitz ? `${plural(view.said, 'answer')} from the class` : `${view.answered} of ${Math.max(view.here, view.answered)} have answered`;
+    const w = this.w;
+    this.count.textContent = this.blitz ? (w?.classSaid(view.said) ?? `${plural(view.said, 'answer')} from the class`) : (w?.answered(view.answered, Math.max(view.here, view.answered)) ?? `${view.answered} of ${Math.max(view.here, view.answered)} have answered`);
+    if (w) this.count.setAttribute('lang', htmlLang());
     for (const s of view.you?.sealed ?? []) this.seal(s.input, s.answer, false);
     for (const t of view.you?.tries ?? []) addTry(this.parts.tries, t);
   }
@@ -314,7 +383,7 @@ export class DiverAskScene extends Scene {
     if (secs <= 5 && secs > 0) this.env.sound?.tick?.(secs <= 3);
     if ((secs === 10 || secs === 5) && !this.warned.has(secs) && (this.blitz || !this.sealed.length)) {
       this.warned.add(secs);
-      this.env.announce(secs === 10 ? 'Ten seconds of candle left.' : 'Five seconds left.');
+      this.env.announce(secs === 10 ? (this.w?.tenSec ?? 'Ten seconds of candle left.') : (this.w?.fiveSec ?? 'Five seconds left.'));
     }
   }
 
@@ -323,19 +392,20 @@ export class DiverAskScene extends Scene {
     this.release();
     this.parts.input.disabled = true;
     this.parts.button.disabled = true;
+    const w = this.w;
     if (this.blitz) {
       const n = this.sealed.length;
-      this.slot.replaceChildren(h('div', { class: 'sc-sealed is-out', role: 'status' }, h('p', { class: 'sc-sealed-line' }, 'The candle is out.'), h('p', { class: 'sc-sealed-sub' }, n ? `You sealed ${plural(n, 'answer')}. They are surfacing.` : 'Nothing was sealed this time.')));
+      this.slot.replaceChildren(h('div', { class: 'sc-sealed is-out', role: 'status', ...langAttr() }, h('p', { class: 'sc-sealed-line' }, w?.wentOut ?? 'The candle is out.'), h('p', { class: 'sc-sealed-sub' }, n ? (w?.sealedN(n) ?? `You sealed ${plural(n, 'answer')}. They are surfacing.`) : (w?.nothingSealed ?? 'Nothing was sealed this time.'))));
       this.parts.feedback.textContent = '';
-      this.env.announce(`The candle is out. You sealed ${plural(n, 'answer')}.`);
+      this.env.announce(w ? `${w.wentOut}${w.sealedN(n)}` : `The candle is out. You sealed ${plural(n, 'answer')}.`);
       this.env.buzz?.([60, 40, 60]);
     } else if (!this.sealed.length) {
-      this.slot.replaceChildren(h('div', { class: 'sc-sealed is-out', role: 'status' }, h('p', { class: 'sc-sealed-line' }, 'The candle went out.'), h('p', { class: 'sc-sealed-sub' }, 'The answers are surfacing.')));
-      this.env.announce('The candle went out.');
+      this.slot.replaceChildren(h('div', { class: 'sc-sealed is-out', role: 'status', ...langAttr() }, h('p', { class: 'sc-sealed-line' }, w?.wentOut ?? 'The candle went out.'), h('p', { class: 'sc-sealed-sub' }, w?.surfacing ?? 'The answers are surfacing.')));
+      this.env.announce(w?.wentOut ?? 'The candle went out.');
       this.env.buzz?.([60, 40, 60]);
     } else {
       const sub = this.slot.querySelector('.sc-sealed-sub');
-      if (sub) sub.textContent = 'The candle is out. The answers are surfacing.';
+      if (sub) sub.textContent = w?.outSurfacing ?? 'The candle is out. The answers are surfacing.';
     }
   }
 
@@ -375,14 +445,15 @@ export class DiverAskScene extends Scene {
 
 /** One of this diver's own answers, once revealed: what they said, how rare, how many said it, how deep. */
 function myAnswer(theme: Ctx['env']['theme'], a: { input: string; answer: string; tier: number; voices: number; depth: number }, bout = false): HTMLElement {
+  const w = words();
   return h(
     'li',
     { class: `cv-answer${a.voices === 1 && !bout ? ' is-lone' : ''}`, 'data-tier': String(a.tier), style: `--tier-color: var(--color-tier-${a.tier})` },
     sealEl(a.tier, 'seal cv-answer-seal'),
-    h('span', { class: 'cv-answer-a' }, a.answer, a.input && !sameWords(a.input, a.answer) ? h('span', { class: 'cv-answer-from' }, ` from “${a.input}”`) : null),
-    h('span', { class: 'cv-answer-t' }, tierName(theme, a.tier)),
+    h('span', { class: 'cv-answer-a' }, a.answer, a.input && !sameWords(a.input, a.answer) ? h('span', { class: 'cv-answer-from' }, w ? ` ${w.from(a.input)}` : ` from “${a.input}”`) : null),
+    h('span', { class: 'cv-answer-t', ...langAttr() }, w?.tiers[a.tier - 1] ?? tierName(theme, a.tier)),
     // In a bout every answer is named once, so there is no chorus to count.
-    h('span', { class: 'cv-answer-who' }, bout ? '' : a.voices === 1 ? 'a lone voice' : `${a.voices} voices`),
+    h('span', { class: 'cv-answer-who', ...langAttr() }, bout ? '' : a.voices === 1 ? (w?.lone ?? 'a lone voice') : (w?.voices(a.voices) ?? `${a.voices} voices`)),
     h('span', { class: 'cv-answer-d' }, `+${fmtMetres(a.depth)}`, h('span', { class: 'u' }, ' m')),
   );
 }
@@ -391,7 +462,8 @@ function myAnswer(theme: Ctx['env']['theme'], a: { input: string; answer: string
 function placeLine(view: ClassView): string {
   const you = view.you;
   if (!you) return '';
-  return `You are ${placeOf(you.rank, view.seats)}, at ${fmtMetres(you.total)} m.`;
+  const w = words();
+  return w ? w.place(you.rank, view.seats, fmtMetres(you.total)) : `You are ${placeOf(you.rank, view.seats)}, at ${fmtMetres(you.total)} m.`;
 }
 
 /** The deepest few, with this diver's own row added below when they are not among them. */
@@ -421,19 +493,22 @@ export class DiverRevealScene extends Scene {
     const mine = h('section', { class: 'plate cv-yours', 'aria-label': bout ? 'What you named' : 'Your answer' });
     const gave = out?.answers ?? [];
     const gained = h('span', { class: 'sc-count cv-gain' }, `+${fmtMetres(out?.gain ?? 0)} m`);
+    const w = bout ? null : words();
     if (!gave.length) {
-      mine.append(h('p', { class: 'cv-yours-none' }, bout ? (stood && !tables ? 'You named nothing, and still stood last.' : 'You named nothing in this bout.') : 'The candle went out before you sealed an answer.'));
+      mine.append(h('p', { class: 'cv-yours-none', ...(w ? { lang: htmlLang() } : {}) }, bout ? (stood && !tables ? 'You named nothing, and still stood last.' : 'You named nothing in this bout.') : (w?.none ?? 'The candle went out before you sealed an answer.')));
       if (bout && out?.gain) mine.prepend(h('h3', { class: 'sc-h' }, 'For standing last', gained));
     } else {
       const best = [...gave].sort((a, b) => b.depth - a.depth);
       mine.append(
-        h('h3', { class: 'sc-h' }, bout ? (gave.length === 1 ? 'You named' : `You named ${gave.length}`) : gave.length === 1 ? 'Your answer' : `Your ${gave.length} answers`, gained),
+        h('h3', { class: 'sc-h', ...(w ? { lang: htmlLang() } : {}) }, bout ? (gave.length === 1 ? 'You named' : `You named ${gave.length}`) : gave.length === 1 ? (w?.yourAnswer ?? 'Your answer') : (w?.yourN(gave.length) ?? `Your ${gave.length} answers`), gained),
         h('ul', { class: 'cv-answers is-mine' }, ...best.slice(0, 12).map((a) => myAnswer(theme, a, !!bout))),
       );
-      if (best.length > 12) mine.append(h('p', { class: 'cv-answer-more' }, `and ${plural(best.length - 12, 'more')}`));
+      if (best.length > 12) mine.append(h('p', { class: 'cv-answer-more' }, w?.more(best.length - 12) ?? `and ${plural(best.length - 12, 'more')}`));
       if (bout && stood && !tables) mine.append(h('p', { class: 'cv-answer-more' }, `and ${fmtMetres(bout.bonus)} m for standing last`));
     }
-    const place = h('p', { class: 'cv-place' }, placeLine(view));
+    const place = h('p', { class: 'cv-place', ...langAttr() }, placeLine(view));
+    const qid = result?.prompt.id ?? view.prompt?.id ?? '';
+    const qText = (qid && translatedNow(qid)?.text) || (result?.prompt.text ?? view.prompt?.text ?? '');
     const tline = tableLine(view);
     const rows: ClassAnswerRow[] = result?.answers ?? [];
     const lit = (pick: (s: NonNullable<typeof bout>['sides'][number]) => boolean) => {
@@ -444,8 +519,8 @@ export class DiverRevealScene extends Scene {
       h(
         'header',
         { class: 'sc-reveal-head' },
-        h('p', { class: 'kicker' }, `${questionOf(view)} · ${bout ? 'the bout is over' : 'the answers surface'}`),
-        this.heading('h2', result?.prompt.text ?? view.prompt?.text ?? '', 'sc-reveal-q cv-reveal-q', titleId),
+        h('p', { class: 'kicker', ...(w ? { lang: htmlLang() } : {}) }, w ? w.surfaceKicker(questionLine(view)) : `${questionOf(view)} · ${bout ? 'the bout is over' : 'the answers surface'}`),
+        this.heading('h2', qText, 'sc-reveal-q cv-reveal-q', titleId),
         bout ? h('p', { class: `cv-hr-won${stood ? ' is-yours' : ''}` }, `${won}.`, stood && tables ? h('span', { class: 'cv-hr-bonus' }, ` +${fmtMetres(bout.bonus)} m for the table`) : null) : null,
       ),
       mine,
@@ -454,14 +529,14 @@ export class DiverRevealScene extends Scene {
         ? h(
             'section',
             { class: 'plate cv-said', 'aria-label': bout ? 'What was named' : 'What the class said' },
-            h('h3', { class: 'sc-h' }, bout ? 'What was named' : 'What the class said', h('span', { class: 'sc-count' }, bout ? plural(result?.given ?? rows.length, 'answer') : plural(result?.given ?? rows.length, 'different answer'))),
+            h('h3', { class: 'sc-h', ...(w ? { lang: htmlLang() } : {}) }, bout ? 'What was named' : (w?.whatClassSaid ?? 'What the class said'), h('span', { class: 'sc-count' }, bout ? plural(result?.given ?? rows.length, 'answer') : (w?.differentN(result?.given ?? rows.length) ?? plural(result?.given ?? rows.length, 'different answer')))),
             answerList(theme, rows, { given: result?.given, bout: !!bout }),
           )
         : null,
-      result?.unsaid.length ? h('section', { class: 'sc-unsaid' }, h('h3', { class: 'sc-h sc-unsaid-k' }, 'What the deep knew'), h('p', { class: 'sc-unsaid-sub' }, bout ? 'The rarest answers nobody named.' : 'The rarest answers nobody gave.'), unsaidList(theme, result.unsaid)) : null,
-      tables ? h('section', { class: 'plate cv-board', 'aria-label': 'The tables' }, h('h3', { class: 'sc-h' }, 'The tables'), tableBoard(tableRows(view, result?.tables), { you: view.you?.table, gains: true, ...(bout ? { marks: (t: number) => lit((s) => s.table === t) } : {}) })) : null,
-      h('section', { class: 'plate cv-board', 'aria-label': 'The deepest divers' }, h('h3', { class: 'sc-h' }, 'The deepest'), deepestBoard(view, true, bout && !tables ? (id: string) => lit((s) => s.id === id) : undefined)),
-      h('div', { class: 'sc-wait' }, h('p', { class: 'sc-wait-line' }, 'Watch the big screen. The host asks the next question.')),
+      result?.unsaid.length ? h('section', { class: 'sc-unsaid', ...(w ? { lang: htmlLang() } : {}) }, h('h3', { class: 'sc-h sc-unsaid-k' }, w?.deepKnew ?? 'What the deep knew'), h('p', { class: 'sc-unsaid-sub' }, bout ? 'The rarest answers nobody named.' : (w?.nobodyGave ?? 'The rarest answers nobody gave.')), unsaidList(theme, result.unsaid)) : null,
+      tables ? h('section', { class: 'plate cv-board', 'aria-label': 'The tables' }, h('h3', { class: 'sc-h', ...langAttr() }, words()?.tables ?? 'The tables'), tableBoard(tableRows(view, result?.tables), { you: view.you?.table, gains: true, ...(bout ? { marks: (t: number) => lit((s) => s.table === t) } : {}) })) : null,
+      h('section', { class: 'plate cv-board', 'aria-label': 'The deepest divers' }, h('h3', { class: 'sc-h', ...langAttr() }, words()?.deepest ?? 'The deepest'), deepestBoard(view, true, bout && !tables ? (id: string) => lit((s) => s.id === id) : undefined)),
+      h('div', { class: 'sc-wait' }, h('p', { class: 'sc-wait-line', ...langAttr() }, words()?.watchNext ?? 'Watch the big screen. The host asks the next question.')),
     ];
     this.el = h('div', { class: `sc-scene cv-reveal${bout ? ' is-bout' : ''}`, 'aria-labelledby': titleId }, ...parts);
     const gain = out?.gain ?? 0;
@@ -486,7 +561,8 @@ export class DiverEndScene extends Scene {
     const you = view.you;
     const first = (view.standings ?? []).filter((s) => s.rank === 1 && s.total > 0);
     const won = !!you && first.some((s) => s.id === you.id);
-    const leave = h('button', { class: 'btn ghost', type: 'button' }, 'Leave the class');
+    const w = words();
+    const leave = h('button', { class: 'btn ghost', type: 'button', ...langAttr() }, w?.leave ?? 'Leave the class');
     leave.addEventListener('click', () => {
       this.click();
       actions.leave();
@@ -498,14 +574,14 @@ export class DiverEndScene extends Scene {
       h(
         'header',
         { class: 'sc-reveal-head cv-end-head' },
-        h('p', { class: 'kicker' }, 'The class has surfaced'),
-        this.heading('h2', won ? 'You are the Herald of the Deep' : you ? `You finished ${placeOf(you.rank, view.seats)}` : 'The class is over', 'cv-end-title', titleId),
+        h('p', { class: 'kicker', ...langAttr() }, w?.surfaced ?? 'The class has surfaced'),
+        this.heading('h2', won ? (w?.herald ?? 'You are the Herald of the Deep') : you ? (w?.finished(you.rank) ?? `You finished ${placeOf(you.rank, view.seats)}`) : (w?.over ?? 'The class is over'), 'cv-end-title', titleId),
         you ? h('p', { class: 'cv-end-depth' }, fmtMetres(you.total), h('span', { class: 'u' }, ' m')) : null,
         tline ? h('p', { class: 'cv-place-table' }, tline) : null,
       ),
-      view.config.tables ? h('section', { class: 'plate cv-board', 'aria-label': 'The tables' }, h('h3', { class: 'sc-h' }, 'The tables'), tableBoard(tableRows(view), { you: you?.table })) : null,
-      h('section', { class: 'plate cv-board', 'aria-label': 'The deepest divers' }, h('h3', { class: 'sc-h' }, 'The deepest'), deepestBoard(view, false)),
-      h('div', { class: 'sc-actions' }, h('p', { class: 'sc-hint' }, 'Stay seated if the host holds another round.'), leave),
+      view.config.tables ? h('section', { class: 'plate cv-board', 'aria-label': 'The tables' }, h('h3', { class: 'sc-h', ...langAttr() }, w?.tables ?? 'The tables'), tableBoard(tableRows(view), { you: you?.table })) : null,
+      h('section', { class: 'plate cv-board', 'aria-label': 'The deepest divers' }, h('h3', { class: 'sc-h', ...langAttr() }, w?.deepest ?? 'The deepest'), deepestBoard(view, false)),
+      h('div', { class: 'sc-actions' }, h('p', { class: 'sc-hint', ...langAttr() }, w?.stay ?? 'Stay seated if the host holds another round.'), leave),
     );
     this.env.announce(you ? `The class has surfaced. You finished ${placeOf(you.rank, view.seats)}, at ${fmtMetres(you.total)} metres.` : 'The class has surfaced.');
     this.ctx.sink(you?.total ?? 0);

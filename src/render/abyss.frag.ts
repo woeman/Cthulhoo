@@ -778,9 +778,10 @@ void main() {
           float pulse = 0.5 + 0.5 * sin(t * 0.8976 + fi * 2.0);
           float d = medusa(q, pulse, t + fi * 3.0) * sz;
           float m = smoothstep(0.002, -0.002, d) * uZone.x * (1.0 - fi * 0.35);
-          nearC = mix(nearC, uGround * 0.35 + uFog * 0.08 * day, m);
-          nearM = max(nearM, m * 0.85);
-          add += mix(uLine, uAccent, 0.5) * smoothstep(0.003, 0.0, abs(d)) * 0.25 * uZone.x * step(q.y, 0.3);
+          // glass, not a silhouette: the far water shows through, only the rim is drawn
+          nearC = mix(nearC, uGround * 0.5 + uFog * 0.12 * day, m * 0.22);
+          nearM = max(nearM, m * 0.18);
+          add += mix(uLine, uAccent, 0.5) * smoothstep(0.003, 0.0, abs(d)) * 0.3 * uZone.x;
         }
       }
     }
