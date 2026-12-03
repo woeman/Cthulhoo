@@ -1,0 +1,1008 @@
+{
+ "id": "accounting-cleaning-tools",
+ "text": "Name a tool or product used for cleaning.",
+ "category": "misc",
+ "flavor": "Scrub the deck, swab the hull, polish the brass. The barnacles always come back.",
+ "rules": "Any tool, machine or product used to clean a home, car, body or object, by its everyday or brand name.",
+ "answers": [
+  {
+   "answer": "Mop",
+   "aliases": [
+    "Mops",
+    "Mopp",
+    "Mop and bucket",
+    "Squeegee mop",
+    "Spin mop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Broom",
+   "aliases": [
+    "Brooms",
+    "Brum",
+    "Sweeping brush",
+    "Witches broom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vacuum cleaner",
+   "aliases": [
+    "Vacuum",
+    "Vacuums",
+    "Vacuum cleaners",
+    "Vaccum",
+    "Vacumm",
+    "Vaccuum",
+    "Hoover",
+    "Dyson",
+    "Robot vacuum",
+    "Roomba"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sponge",
+   "aliases": [
+    "Sponges",
+    "Spunge",
+    "Kitchen sponge",
+    "Scourer",
+    "Scourers",
+    "Scrubber",
+    "Scrubbing sponge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dustpan",
+   "aliases": [
+    "Dustpan and brush",
+    "Pan and brush"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cloth",
+   "aliases": [
+    "Cloths",
+    "Dishcloth",
+    "Wipe",
+    "Wipes",
+    "Chux",
+    "Microfibre cloth",
+    "Microfiber cloth",
+    "Rag",
+    "Rags",
+    "Cleaning cloth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Soaps",
+    "Sope",
+    "Hand soap",
+    "Bar of soap",
+    "Liquid soap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bleach",
+   "aliases": [
+    "Bleech",
+    "Chlorine bleach",
+    "White King"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Detergent",
+   "aliases": [
+    "Laundry detergent",
+    "Washing powder",
+    "Laundry powder",
+    "Washing liquid",
+    "Detergant",
+    "Detergent powder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dishwashing liquid",
+   "aliases": [
+    "Dish soap",
+    "Washing-up liquid",
+    "Dishwashing detergent",
+    "Morning Fresh",
+    "Fairy liquid",
+    "Dish liquid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duster",
+   "aliases": [
+    "Feather duster",
+    "Dusters",
+    "Dusting cloth",
+    "Dustter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scrubbing brush",
+   "aliases": [
+    "Scrub brush",
+    "Brush",
+    "Brushes",
+    "Bristle brush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet brush",
+   "aliases": [
+    "Loo brush",
+    "Toilet brushes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steel wool",
+   "aliases": [
+    "Steelo",
+    "Steelo pad",
+    "Brillo pad",
+    "Brillo",
+    "Wire wool",
+    "Scouring pad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spray bottle",
+   "aliases": [
+    "Spray",
+    "Squirt bottle",
+    "Spray and Wipe",
+    "Spray n' Wipe",
+    "Surface spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Disinfectant",
+   "aliases": [
+    "Dettol",
+    "Pine O Cleen",
+    "Lysol",
+    "Disinfectant spray",
+    "Desinfectant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass cleaner",
+   "aliases": [
+    "Windex",
+    "Window cleaner",
+    "Glass and window cleaner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squeegee",
+   "aliases": [
+    "Squeegees",
+    "Window squeegee",
+    "Squeege"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bucket",
+   "aliases": [
+    "Buckets",
+    "Mop bucket",
+    "Pail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber gloves",
+   "aliases": [
+    "Gloves",
+    "Washing-up gloves",
+    "Dishwashing gloves",
+    "Marigolds",
+    "Kitchen gloves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper towel",
+   "aliases": [
+    "Paper towels",
+    "Kitchen towel",
+    "Kitchen roll",
+    "Handee towel",
+    "Viva"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dishwasher",
+   "aliases": [
+    "Dishwashers",
+    "Dishwasher tablets",
+    "Finish",
+    "Dishwashing tablets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washing machine",
+   "aliases": [
+    "Washer",
+    "Washing machines",
+    "Washing machin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pressure washer",
+   "aliases": [
+    "Gerni",
+    "Karcher",
+    "Jet washer",
+    "Power washer",
+    "High-pressure cleaner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steam cleaner",
+   "aliases": [
+    "Steam mop",
+    "Steamer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpet cleaner",
+   "aliases": [
+    "Carpet shampooer",
+    "Rug Doctor",
+    "Carpet shampoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lint roller",
+   "aliases": [
+    "Lint brush",
+    "Fluff roller",
+    "Sticky roller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet cleaner",
+   "aliases": [
+    "Harpic",
+    "Domestos",
+    "Duck",
+    "Toilet Duck",
+    "Bowl cleaner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oven cleaner",
+   "aliases": [
+    "Easy-Off",
+    "Mr Muscle",
+    "Oven spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bicarb soda",
+   "aliases": [
+    "Bicarbonate of soda",
+    "Baking soda",
+    "Bicarb",
+    "Sodium bicarbonate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vinegar",
+   "aliases": [
+    "White vinegar",
+    "Cleaning vinegar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cream cleanser",
+   "aliases": [
+    "Jif",
+    "Cif",
+    "Gumption",
+    "Ajax",
+    "Scouring powder",
+    "Vim",
+    "Bar Keepers Friend"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polish",
+   "aliases": [
+    "Furniture polish",
+    "Mr Sheen",
+    "Pledge",
+    "Wax",
+    "Beeswax",
+    "Silver polish",
+    "Brasso"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoe polish",
+   "aliases": [
+    "Kiwi polish",
+    "Nugget",
+    "Boot polish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand sanitiser",
+   "aliases": [
+    "Hand sanitizer",
+    "Sanitiser",
+    "Sanitizer",
+    "Hand gel",
+    "Alcohol gel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shampoo",
+   "tier": 2
+  },
+  {
+   "answer": "Body wash",
+   "tier": 2,
+   "aliases": [
+    "Shower gel"
+   ]
+  },
+  {
+   "answer": "Toothbrush",
+   "tier": 2
+  },
+  {
+   "answer": "Toothpaste",
+   "tier": 2
+  },
+  {
+   "answer": "Dental floss",
+   "tier": 2,
+   "aliases": [
+    "Floss"
+   ]
+  },
+  {
+   "answer": "Mouthwash",
+   "tier": 2
+  },
+  {
+   "answer": "Leaf blower",
+   "aliases": [
+    "Blower",
+    "Leaf vacuum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rake",
+   "aliases": [
+    "Rakes",
+    "Leaf rake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hose",
+   "aliases": [
+    "Garden hose",
+    "Hosepipe",
+    "Water hose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pool cleaner",
+   "aliases": [
+    "Kreepy Krauly",
+    "Pool vacuum",
+    "Pool scoop",
+    "Leaf net",
+    "Pool net"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chamois",
+   "aliases": [
+    "Shammy",
+    "Shammy cloth",
+    "Chamois leather",
+    "Car chamois"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car wash",
+   "aliases": [
+    "Car shampoo",
+    "Car wash soap",
+    "Wash mitt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wet wipes",
+   "aliases": [
+    "Baby wipes",
+    "Disinfectant wipes",
+    "Antibacterial wipes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stain remover",
+   "aliases": [
+    "Napisan",
+    "Vanish",
+    "Sard",
+    "Sard Wonder Soap",
+    "Oxi",
+    "OxiClean",
+    "Stain spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fabric softener",
+   "aliases": [
+    "Softener",
+    "Comfort",
+    "Fabric conditioner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air freshener",
+   "aliases": [
+    "Glen 20",
+    "Febreze",
+    "Air spray",
+    "Deodoriser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottle brush",
+   "aliases": [
+    "Bottle brushes",
+    "Dish brush",
+    "Washing-up brush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plunger",
+   "aliases": [
+    "Plungers",
+    "Plunjer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drain cleaner",
+   "aliases": [
+    "Drano",
+    "Draino",
+    "Drain unblocker",
+    "Plumbing snake",
+    "Drain snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar soap",
+   "tier": 2
+  },
+  {
+   "answer": "Methylated spirits",
+   "aliases": [
+    "Metho",
+    "Isopropyl alcohol",
+    "Rubbing alcohol",
+    "Alcohol wipes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newspaper",
+   "aliases": [
+    "Scrunched newspaper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemon",
+   "aliases": [
+    "Lemons",
+    "Lemon juice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salt",
+   "aliases": [
+    "Coarse salt",
+    "Rock salt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ammonia",
+   "aliases": [
+    "Cloudy ammonia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eucalyptus oil",
+   "aliases": [
+    "Eucy oil",
+    "Tea tree oil",
+    "Eucalyptus spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grill brush",
+   "aliases": [
+    "BBQ brush",
+    "Barbecue brush",
+    "Grill scraper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scraper",
+   "aliases": [
+    "Scrapers",
+    "Paint scraper",
+    "Glass scraper",
+    "Razor scraper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic eraser",
+   "aliases": [
+    "Melamine sponge",
+    "Magic sponge",
+    "Mr Clean Magic Eraser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Handheld vacuum",
+   "aliases": [
+    "Dustbuster",
+    "Hand vac",
+    "Stick vacuum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mop head",
+   "aliases": [
+    "Mop refill",
+    "Swiffer",
+    "Floor wipes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dish rack",
+   "aliases": [
+    "Dish drainer",
+    "Drying rack",
+    "Tea towel",
+    "Tea towels",
+    "Dish towel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "Toilet roll",
+    "Loo paper",
+    "Bog roll",
+    "Dunny roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loofah",
+   "aliases": [
+    "Luffa",
+    "Loofa",
+    "Washcloth",
+    "Face washer",
+    "Flannel",
+    "Bath sponge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nail brush",
+   "tier": 2
+  },
+  {
+   "answer": "Pumice stone",
+   "aliases": [
+    "Pumice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cotton bud",
+   "aliases": [
+    "Cotton buds",
+    "Q-tip",
+    "Q-tips",
+    "Cotton swab",
+    "Ear bud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpet sweeper",
+   "aliases": [
+    "Ewbank",
+    "Bissell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chimney brush",
+   "aliases": [
+    "Chimney sweep brush",
+    "Flue brush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gutter scoop",
+   "aliases": [
+    "Gutter cleaner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wire brush",
+   "aliases": [
+    "Wire brushes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grout brush",
+   "aliases": [
+    "Grout cleaner",
+    "Tile brush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deck brush",
+   "aliases": [
+    "Yard broom",
+    "Push broom",
+    "Stiff broom",
+    "Straw broom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobweb brush",
+   "aliases": [
+    "Cobweb duster",
+    "Ceiling brush",
+    "Long-handled duster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lambswool duster",
+   "aliases": [
+    "Ostrich feather duster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microfibre mop",
+   "aliases": [
+    "Flat mop",
+    "Dust mop",
+    "String mop",
+    "Cotton mop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Floor polisher",
+   "aliases": [
+    "Floor buffer",
+    "Scrubber dryer",
+    "Floor scrubber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wet and dry vacuum",
+   "aliases": [
+    "Shop vac",
+    "Wet vac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ultrasonic cleaner",
+   "aliases": [
+    "Ultrasonic bath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jewellery cleaner",
+   "aliases": [
+    "Jewelry cleaner",
+    "Silver dip",
+    "Silver cloth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lens cloth",
+   "aliases": [
+    "Lens wipes",
+    "Screen wipes",
+    "Screen cleaner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compressed air",
+   "aliases": [
+    "Air duster",
+    "Canned air"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keyboard brush",
+   "aliases": [
+    "Cleaning putty",
+    "Cleaning gel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Washing soda",
+   "aliases": [
+    "Soda crystals",
+    "Sodium carbonate",
+    "Lectric soda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borax",
+   "aliases": [
+    "Sodium borate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Citric acid",
+   "tier": 3
+  },
+  {
+   "answer": "Oxalic acid",
+   "tier": 3
+  },
+  {
+   "answer": "Hydrogen peroxide",
+   "aliases": [
+    "Peroxide"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enzyme cleaner",
+   "aliases": [
+    "Enzymatic cleaner",
+    "Pet stain remover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Descaler",
+   "aliases": [
+    "Limescale remover",
+    "CLR",
+    "Kettle descaler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Washboard",
+   "aliases": [
+    "Scrubbing board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mangle",
+   "aliases": [
+    "Wringer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copper",
+   "aliases": [
+    "Washing copper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluing",
+   "aliases": [
+    "Reckitt's Blue",
+    "Blue bag",
+    "Dolly blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lye soap",
+   "aliases": [
+    "Laundry soap",
+    "Sunlight soap",
+    "Velvet soap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castile soap",
+   "aliases": [
+    "Dr Bronner's",
+    "Marseille soap",
+    "Savon de Marseille"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soapnuts",
+   "aliases": [
+    "Soapberries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipe cleaner",
+   "aliases": [
+    "Pipe cleaners"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tongue scraper",
+   "aliases": [
+    "Tongue cleaner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interdental brush",
+   "aliases": [
+    "Interdental brushes",
+    "Water flosser",
+    "Waterpik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandpaper",
+   "aliases": [
+    "Emery paper",
+    "Emery board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pooper scooper",
+   "aliases": [
+    "Poop scoop",
+    "Dog poo bags"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Litter scoop",
+   "aliases": [
+    "Kitty litter",
+    "Cat litter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soapwort",
+   "tier": 6,
+   "lore": "A pink-flowered garden plant whose crushed leaves and roots foam up in water; it was used to wash wool and cloth for centuries."
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Hot water",
+    "Soapy water"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not much of a product, but nothing gets clean without it. The deep allows it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dirt",
+   "aliases": [
+    "Dust",
+    "Mess",
+    "Rubbish",
+    "Germs"
+   ],
+   "reason": "That is what gets cleaned, not what cleans it."
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Cleaning product",
+    "Product",
+    "Tool"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Business life"
+}

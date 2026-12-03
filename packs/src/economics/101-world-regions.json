@@ -1,0 +1,1448 @@
+{
+ "id": "economics-world-regions",
+ "text": "Name a region of the world that is not a country.",
+ "category": "geography",
+ "flavor": "Some lands have no flag and no border post, only a name sailors and traders have used for centuries.",
+ "rules": "Any real, well-known region of the world bigger than a city, such as a continent, part of one or part of a country, but not a country itself.",
+ "answers": [
+  {
+   "answer": "Scandinavia",
+   "aliases": [
+    "Scandanavia",
+    "Scandinavea",
+    "Skandinavia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Middle East",
+   "aliases": [
+    "Mid East"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Siberia",
+   "aliases": [
+    "Siberea",
+    "Syberia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Outback",
+   "tier": 1
+  },
+  {
+   "answer": "Balkans",
+   "aliases": [
+    "Balkan Peninsula",
+    "Balkins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Patagonia",
+   "aliases": [
+    "Patagonea",
+    "Patigonia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sahara",
+   "aliases": [
+    "Sahara Desert",
+    "Sahra"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caribbean",
+   "aliases": [
+    "West Indies",
+    "Carribean",
+    "Carribbean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mediterranean",
+   "aliases": [
+    "Mediteranean",
+    "Meditteranean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arctic",
+   "aliases": [
+    "Artic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antarctica",
+   "aliases": [
+    "Antarctic",
+    "Antartica",
+    "Antartic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southeast Asia",
+   "aliases": [
+    "SE Asia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Central Asia",
+   "tier": 2
+  },
+  {
+   "answer": "East Asia",
+   "aliases": [
+    "Far East"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Asia",
+   "aliases": [
+    "Indian subcontinent",
+    "Subcontinent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Middle America",
+   "aliases": [
+    "Central America"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Latin America",
+   "tier": 2
+  },
+  {
+   "answer": "South America",
+   "tier": 2
+  },
+  {
+   "answer": "North America",
+   "tier": 2
+  },
+  {
+   "answer": "Europe",
+   "tier": 2
+  },
+  {
+   "answer": "Asia",
+   "tier": 2
+  },
+  {
+   "answer": "Africa",
+   "tier": 2
+  },
+  {
+   "answer": "Sub-Saharan Africa",
+   "tier": 2
+  },
+  {
+   "answer": "North Africa",
+   "aliases": [
+    "Maghreb",
+    "Magreb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horn of Africa",
+   "aliases": [
+    "The Horn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "West Africa",
+   "tier": 2
+  },
+  {
+   "answer": "East Africa",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Africa",
+   "tier": 2
+  },
+  {
+   "answer": "Sahel",
+   "tier": 2
+  },
+  {
+   "answer": "Oceania",
+   "tier": 2
+  },
+  {
+   "answer": "Polynesia",
+   "aliases": [
+    "Polynesea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melanesia",
+   "aliases": [
+    "Melanesea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Micronesia",
+   "aliases": [
+    "Micronesian islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australasia",
+   "tier": 2
+  },
+  {
+   "answer": "Pacific Islands",
+   "aliases": [
+    "South Pacific",
+    "South Seas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Western Europe",
+   "tier": 2
+  },
+  {
+   "answer": "Eastern Europe",
+   "tier": 2
+  },
+  {
+   "answer": "Northern Europe",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Europe",
+   "tier": 2
+  },
+  {
+   "answer": "Central Europe",
+   "tier": 2
+  },
+  {
+   "answer": "Nordic countries",
+   "aliases": [
+    "Nordics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baltic States",
+   "aliases": [
+    "Baltics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iberia",
+   "aliases": [
+    "Iberian Peninsula",
+    "Iberean Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "British Isles",
+   "tier": 2
+  },
+  {
+   "answer": "Benelux",
+   "aliases": [
+    "Low Countries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caucasus",
+   "aliases": [
+    "Caucasia",
+    "Caucuses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anatolia",
+   "aliases": [
+    "Asia Minor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Levant",
+   "tier": 2
+  },
+  {
+   "answer": "Arabia",
+   "aliases": [
+    "Arabian Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mesopotamia",
+   "aliases": [
+    "Mesopotamea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gulf States",
+   "aliases": [
+    "Persian Gulf states"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kashmir",
+   "tier": 2
+  },
+  {
+   "answer": "Tibet",
+   "aliases": [
+    "Tibetan Plateau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Himalayas",
+   "aliases": [
+    "Himalaya",
+    "Himalayan region",
+    "Himilayas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manchuria",
+   "tier": 2
+  },
+  {
+   "answer": "Indochina",
+   "tier": 2
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Amazonia",
+    "Amazon Basin",
+    "Amazon rainforest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andes",
+   "aliases": [
+    "Andean region"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pampas",
+   "tier": 2
+  },
+  {
+   "answer": "Tierra del Fuego",
+   "tier": 2
+  },
+  {
+   "answer": "Great Plains",
+   "aliases": [
+    "Prairies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midwest",
+   "tier": 2
+  },
+  {
+   "answer": "New England",
+   "tier": 2
+  },
+  {
+   "answer": "Deep South",
+   "aliases": [
+    "The South"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild West",
+   "aliases": [
+    "Old West",
+    "The West"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pacific Northwest",
+   "tier": 2
+  },
+  {
+   "answer": "Rust Belt",
+   "tier": 2
+  },
+  {
+   "answer": "Silicon Valley",
+   "tier": 2
+  },
+  {
+   "answer": "Appalachia",
+   "aliases": [
+    "Appalachians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocky Mountains",
+   "aliases": [
+    "Rockies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alaska Panhandle",
+   "aliases": [
+    "The Panhandle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yukon",
+   "tier": 2
+  },
+  {
+   "answer": "Lapland",
+   "aliases": [
+    "Sápmi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arctic Circle",
+   "tier": 2
+  },
+  {
+   "answer": "Highlands",
+   "aliases": [
+    "Scottish Highlands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lowlands",
+   "tier": 2
+  },
+  {
+   "answer": "Home Counties",
+   "tier": 2
+  },
+  {
+   "answer": "Midlands",
+   "tier": 2
+  },
+  {
+   "answer": "West Country",
+   "tier": 2
+  },
+  {
+   "answer": "Lake District",
+   "aliases": [
+    "The Lakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cornwall",
+   "tier": 2
+  },
+  {
+   "answer": "Yorkshire",
+   "tier": 2
+  },
+  {
+   "answer": "Bavaria",
+   "aliases": [
+    "Bayern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuscany",
+   "aliases": [
+    "Toscana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Provence",
+   "tier": 2
+  },
+  {
+   "answer": "Normandy",
+   "tier": 2
+  },
+  {
+   "answer": "Brittany",
+   "tier": 2
+  },
+  {
+   "answer": "Catalonia",
+   "aliases": [
+    "Catalunya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andalusia",
+   "aliases": [
+    "Andalucia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basque Country",
+   "aliases": [
+    "Euskadi",
+    "Pais Vasco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alps",
+   "aliases": [
+    "Alpine region"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Riviera",
+   "aliases": [
+    "French Riviera",
+    "Côte d'Azur",
+    "Italian Riviera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transylvania",
+   "aliases": [
+    "Transilvania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bohemia",
+   "tier": 2
+  },
+  {
+   "answer": "Silesia",
+   "tier": 2
+  },
+  {
+   "answer": "Galicia",
+   "tier": 2
+  },
+  {
+   "answer": "Russian Far East",
+   "tier": 2
+  },
+  {
+   "answer": "Ural",
+   "aliases": [
+    "Urals",
+    "Ural Mountains"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crimea",
+   "tier": 2
+  },
+  {
+   "answer": "Kimberley",
+   "aliases": [
+    "Kimberly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Top End",
+   "tier": 2
+  },
+  {
+   "answer": "Red Centre",
+   "tier": 2
+  },
+  {
+   "answer": "Pilbara",
+   "tier": 2
+  },
+  {
+   "answer": "Nullarbor",
+   "aliases": [
+    "Nullarbor Plain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gippsland",
+   "tier": 2
+  },
+  {
+   "answer": "Riverina",
+   "tier": 2
+  },
+  {
+   "answer": "Hunter Valley",
+   "aliases": [
+    "The Hunter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barossa",
+   "aliases": [
+    "Barossa Valley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape York",
+   "aliases": [
+    "Cape York Peninsula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold Coast",
+   "tier": 2
+  },
+  {
+   "answer": "Sunshine Coast",
+   "tier": 2
+  },
+  {
+   "answer": "Wheatbelt",
+   "tier": 2
+  },
+  {
+   "answer": "Snowy Mountains",
+   "aliases": [
+    "The Snowies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Mountains",
+   "tier": 2
+  },
+  {
+   "answer": "Northern Rivers",
+   "tier": 2
+  },
+  {
+   "answer": "Arnhem Land",
+   "aliases": [
+    "Arnhem"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gulf Country",
+   "tier": 3
+  },
+  {
+   "answer": "Channel Country",
+   "tier": 3
+  },
+  {
+   "answer": "Murray-Darling Basin",
+   "aliases": [
+    "Murray Darling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goldfields",
+   "aliases": [
+    "Eastern Goldfields"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mallee",
+   "tier": 3
+  },
+  {
+   "answer": "Wimmera",
+   "tier": 3
+  },
+  {
+   "answer": "Limestone Coast",
+   "tier": 3
+  },
+  {
+   "answer": "Eyre Peninsula",
+   "aliases": [
+    "Eyre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fleurieu Peninsula",
+   "aliases": [
+    "Fleurieu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flinders Ranges",
+   "tier": 3
+  },
+  {
+   "answer": "Atherton Tableland",
+   "aliases": [
+    "Tablelands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darling Downs",
+   "tier": 3
+  },
+  {
+   "answer": "New England Tablelands",
+   "aliases": [
+    "Northern Tablelands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Illawarra",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Highlands",
+   "tier": 3
+  },
+  {
+   "answer": "Central West",
+   "tier": 3
+  },
+  {
+   "answer": "Far North Queensland",
+   "aliases": [
+    "FNQ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canterbury",
+   "tier": 3
+  },
+  {
+   "answer": "Otago",
+   "tier": 3
+  },
+  {
+   "answer": "Waikato",
+   "tier": 3
+  },
+  {
+   "answer": "Northland",
+   "tier": 3
+  },
+  {
+   "answer": "Hawke's Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Marlborough",
+   "tier": 3
+  },
+  {
+   "answer": "Fiordland",
+   "tier": 3
+  },
+  {
+   "answer": "Bay of Plenty",
+   "tier": 3
+  },
+  {
+   "answer": "Central Otago",
+   "tier": 3
+  },
+  {
+   "answer": "Karelia",
+   "tier": 3
+  },
+  {
+   "answer": "Pomerania",
+   "tier": 3
+  },
+  {
+   "answer": "East Prussia",
+   "aliases": [
+    "Prussia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flanders",
+   "aliases": [
+    "Vlaanderen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wallonia",
+   "aliases": [
+    "Wallonie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alsace",
+   "tier": 3
+  },
+  {
+   "answer": "Lorraine",
+   "tier": 3
+  },
+  {
+   "answer": "Burgundy",
+   "aliases": [
+    "Bourgogne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Champagne",
+   "tier": 3
+  },
+  {
+   "answer": "Aquitaine",
+   "tier": 3
+  },
+  {
+   "answer": "Dordogne",
+   "tier": 3
+  },
+  {
+   "answer": "Loire Valley",
+   "aliases": [
+    "Loire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Occitania",
+   "aliases": [
+    "Occitanie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corsica",
+   "tier": 3
+  },
+  {
+   "answer": "Lombardy",
+   "aliases": [
+    "Lombardia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piedmont",
+   "aliases": [
+    "Piemonte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Veneto",
+   "tier": 3
+  },
+  {
+   "answer": "Sicily",
+   "tier": 3
+  },
+  {
+   "answer": "Calabria",
+   "tier": 3
+  },
+  {
+   "answer": "Puglia",
+   "aliases": [
+    "Apulia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dalmatia",
+   "tier": 3
+  },
+  {
+   "answer": "Istria",
+   "tier": 3
+  },
+  {
+   "answer": "Macedonia",
+   "tier": 3
+  },
+  {
+   "answer": "Thrace",
+   "tier": 3
+  },
+  {
+   "answer": "Peloponnese",
+   "tier": 3
+  },
+  {
+   "answer": "Moravia",
+   "tier": 3
+  },
+  {
+   "answer": "Wallachia",
+   "tier": 3
+  },
+  {
+   "answer": "Moldavia",
+   "tier": 3
+  },
+  {
+   "answer": "Bessarabia",
+   "tier": 3
+  },
+  {
+   "answer": "Volga region",
+   "aliases": [
+    "Volga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kamchatka",
+   "tier": 3
+  },
+  {
+   "answer": "Chukotka",
+   "tier": 3
+  },
+  {
+   "answer": "Tartary",
+   "tier": 3
+  },
+  {
+   "answer": "Turkestan",
+   "tier": 3
+  },
+  {
+   "answer": "Xinjiang",
+   "tier": 3
+  },
+  {
+   "answer": "Inner Mongolia",
+   "tier": 3
+  },
+  {
+   "answer": "Punjab",
+   "tier": 3
+  },
+  {
+   "answer": "Bengal",
+   "tier": 3
+  },
+  {
+   "answer": "Deccan",
+   "aliases": [
+    "Deccan Plateau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rajasthan",
+   "tier": 3
+  },
+  {
+   "answer": "Kerala",
+   "tier": 3
+  },
+  {
+   "answer": "Kansai",
+   "tier": 3
+  },
+  {
+   "answer": "Kanto",
+   "tier": 3
+  },
+  {
+   "answer": "Tohoku",
+   "tier": 3
+  },
+  {
+   "answer": "Borneo",
+   "tier": 3
+  },
+  {
+   "answer": "Sabah",
+   "tier": 3
+  },
+  {
+   "answer": "Sarawak",
+   "tier": 3
+  },
+  {
+   "answer": "Kurdistan",
+   "tier": 3
+  },
+  {
+   "answer": "Hejaz",
+   "tier": 3
+  },
+  {
+   "answer": "Sinai",
+   "aliases": [
+    "Sinai Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Negev",
+   "tier": 3
+  },
+  {
+   "answer": "Nubia",
+   "tier": 3
+  },
+  {
+   "answer": "Darfur",
+   "tier": 3
+  },
+  {
+   "answer": "Ogaden",
+   "tier": 3
+  },
+  {
+   "answer": "Kalahari",
+   "tier": 3
+  },
+  {
+   "answer": "Karoo",
+   "tier": 3
+  },
+  {
+   "answer": "Highveld",
+   "tier": 3
+  },
+  {
+   "answer": "Serengeti",
+   "tier": 3
+  },
+  {
+   "answer": "Rift Valley",
+   "aliases": [
+    "Great Rift Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maasai Mara",
+   "aliases": [
+    "Masai Mara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Okavango",
+   "aliases": [
+    "Okavango Delta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Congo Basin",
+   "tier": 3
+  },
+  {
+   "answer": "Gran Chaco",
+   "aliases": [
+    "Chaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Altiplano",
+   "tier": 3
+  },
+  {
+   "answer": "Atacama",
+   "tier": 3
+  },
+  {
+   "answer": "Mato Grosso",
+   "tier": 3
+  },
+  {
+   "answer": "Pantanal",
+   "tier": 3
+  },
+  {
+   "answer": "Yucatán",
+   "aliases": [
+    "Yucatan Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baja California",
+   "aliases": [
+    "Baja"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mosquito Coast",
+   "aliases": [
+    "Miskito Coast"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guianas",
+   "tier": 3
+  },
+  {
+   "answer": "Sonoran Desert",
+   "aliases": [
+    "Sonora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southwest",
+   "aliases": [
+    "American Southwest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Florida Panhandle",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf Coast",
+   "tier": 3
+  },
+  {
+   "answer": "Great Lakes region",
+   "aliases": [
+    "Great Lakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tidewater",
+   "tier": 3
+  },
+  {
+   "answer": "Low Country",
+   "tier": 3
+  },
+  {
+   "answer": "Ozarks",
+   "tier": 3
+  },
+  {
+   "answer": "Texas Hill Country",
+   "aliases": [
+    "Hill Country"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Everglades",
+   "tier": 3
+  },
+  {
+   "answer": "Mojave",
+   "aliases": [
+    "Mojave Desert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Death Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Napa Valley",
+   "aliases": [
+    "Napa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Central Valley",
+   "tier": 3
+  },
+  {
+   "answer": "Maritimes",
+   "aliases": [
+    "Maritime provinces",
+    "Atlantic Canada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Labrador",
+   "tier": 3
+  },
+  {
+   "answer": "Nunavik",
+   "tier": 3
+  },
+  {
+   "answer": "Klondike",
+   "tier": 3
+  },
+  {
+   "answer": "Prairie provinces",
+   "aliases": [
+    "Canadian Prairies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dzungaria",
+   "tier": 4
+  },
+  {
+   "answer": "Transoxiana",
+   "tier": 4
+  },
+  {
+   "answer": "Khorasan",
+   "tier": 4
+  },
+  {
+   "answer": "Sogdiana",
+   "tier": 4
+  },
+  {
+   "answer": "Bactria",
+   "tier": 4
+  },
+  {
+   "answer": "Ferghana Valley",
+   "aliases": [
+    "Fergana Valley"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kutch",
+   "aliases": [
+    "Rann of Kutch"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruhr",
+   "aliases": [
+    "Ruhrgebiet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swabia",
+   "tier": 4
+  },
+  {
+   "answer": "Franconia",
+   "tier": 4
+  },
+  {
+   "answer": "Saxony",
+   "tier": 4
+  },
+  {
+   "answer": "Westphalia",
+   "tier": 4
+  },
+  {
+   "answer": "Friesland",
+   "aliases": [
+    "Frisia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jutland",
+   "tier": 4
+  },
+  {
+   "answer": "Scania",
+   "aliases": [
+    "Skåne"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Finnmark",
+   "tier": 4
+  },
+  {
+   "answer": "Lusatia",
+   "tier": 4
+  },
+  {
+   "answer": "Galilee",
+   "tier": 4
+  },
+  {
+   "answer": "Samaria",
+   "tier": 4
+  },
+  {
+   "answer": "Judea",
+   "tier": 4
+  },
+  {
+   "answer": "Hadhramaut",
+   "tier": 4
+  },
+  {
+   "answer": "Dhofar",
+   "tier": 4
+  },
+  {
+   "answer": "Fezzan",
+   "tier": 4
+  },
+  {
+   "answer": "Cyrenaica",
+   "tier": 4
+  },
+  {
+   "answer": "Tripolitania",
+   "tier": 4
+  },
+  {
+   "answer": "Kabylie",
+   "aliases": [
+    "Kabylia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rif",
+   "tier": 4
+  },
+  {
+   "answer": "Casamance",
+   "tier": 4
+  },
+  {
+   "answer": "Katanga",
+   "tier": 4
+  },
+  {
+   "answer": "Ovamboland",
+   "tier": 4
+  },
+  {
+   "answer": "Zululand",
+   "tier": 4
+  },
+  {
+   "answer": "Mashonaland",
+   "tier": 4
+  },
+  {
+   "answer": "Matabeleland",
+   "tier": 4
+  },
+  {
+   "answer": "Araucanía",
+   "tier": 4
+  },
+  {
+   "answer": "Llanos",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Sabana",
+   "tier": 4
+  },
+  {
+   "answer": "Sertão",
+   "tier": 4
+  },
+  {
+   "answer": "Dobruja",
+   "aliases": [
+    "Dobrogea"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bukovina",
+   "tier": 5
+  },
+  {
+   "answer": "Banat",
+   "tier": 5
+  },
+  {
+   "answer": "Podolia",
+   "tier": 5
+  },
+  {
+   "answer": "Volhynia",
+   "tier": 5
+  },
+  {
+   "answer": "Ultima Thule",
+   "aliases": [
+    "Thule"
+   ],
+   "tier": 6,
+   "lore": "Ancient Greek and Roman writers used this name for the most northerly land they knew of, possibly Norway, Iceland or Shetland."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Australia",
+   "aliases": [
+    "France",
+    "Brazil",
+    "Canada"
+   ],
+   "reason": "That is a whole country."
+  }
+ ],
+ "section": "Everyday economics"
+}

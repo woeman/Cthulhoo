@@ -1,0 +1,2140 @@
+{
+ "id": "languages-silent-letter-words",
+ "text": "Name an English word with a silent letter in it.",
+ "category": "language",
+ "flavor": "Some letters sit in a word and never make a sound, like the drowned. You know they are there.",
+ "rules": "Any ordinary English word with a letter you write but do not say, like the k in knee. Plurals and other forms count.",
+ "answers": [
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Knives",
+    "Knifes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knee",
+   "aliases": [
+    "Knees",
+    "Kneel",
+    "Kneeling",
+    "Knelt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Know",
+   "aliases": [
+    "Knows",
+    "Knew",
+    "Known",
+    "Knowing",
+    "Knowledge",
+    "Knowlege"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knock",
+   "aliases": [
+    "Knocks",
+    "Knocked",
+    "Knocking",
+    "Knocker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Write",
+   "aliases": [
+    "Writes",
+    "Writing",
+    "Written",
+    "Wrote",
+    "Writer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lamb",
+   "aliases": [
+    "Lambs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thumb",
+   "aliases": [
+    "Thumbs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Comb",
+   "aliases": [
+    "Combs",
+    "Combing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Climb",
+   "aliases": [
+    "Climbs",
+    "Climbing",
+    "Climber",
+    "Climbed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Island",
+   "aliases": [
+    "Islands",
+    "Iland"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Listen",
+   "aliases": [
+    "Listens",
+    "Listening",
+    "Listened",
+    "Lisen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hour",
+   "aliases": [
+    "Hours",
+    "Hourly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honest",
+   "aliases": [
+    "Honesty",
+    "Honestly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ghost",
+   "aliases": [
+    "Ghosts",
+    "Ghostly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Castle",
+   "aliases": [
+    "Castles",
+    "Casle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wednesday",
+   "aliases": [
+    "Wensday",
+    "Wedensday",
+    "Wendsday"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knight",
+   "aliases": [
+    "Knights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knot",
+   "aliases": [
+    "Knots",
+    "Knotted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knit",
+   "aliases": [
+    "Knits",
+    "Knitting",
+    "Knitted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knuckle",
+   "aliases": [
+    "Knuckles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knob",
+   "aliases": [
+    "Knobs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knack",
+   "tier": 2
+  },
+  {
+   "answer": "Knapsack",
+   "aliases": [
+    "Knapsacks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knead",
+   "aliases": [
+    "Kneads",
+    "Kneading"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrist",
+   "aliases": [
+    "Wrists"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrong",
+   "aliases": [
+    "Wrongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrap",
+   "aliases": [
+    "Wraps",
+    "Wrapping",
+    "Wrapped",
+    "Wrapper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wreck",
+   "aliases": [
+    "Wrecks",
+    "Wreckage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wren",
+   "aliases": [
+    "Wrens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrestle",
+   "aliases": [
+    "Wrestling",
+    "Wrestler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wriggle",
+   "aliases": [
+    "Wriggles",
+    "Wriggling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wrinkle",
+   "aliases": [
+    "Wrinkles",
+    "Wrinkly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wreath",
+   "aliases": [
+    "Wreaths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword",
+   "aliases": [
+    "Swords"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Answer",
+   "aliases": [
+    "Answers",
+    "Answered",
+    "Anser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Two",
+   "tier": 2
+  },
+  {
+   "answer": "Who",
+   "tier": 2,
+   "aliases": [
+    "Whom",
+    "Whose"
+   ]
+  },
+  {
+   "answer": "Whole",
+   "tier": 2,
+   "aliases": [
+    "Wholly"
+   ]
+  },
+  {
+   "answer": "Bomb",
+   "aliases": [
+    "Bombs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crumb",
+   "aliases": [
+    "Crumbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dumb",
+   "tier": 2
+  },
+  {
+   "answer": "Numb",
+   "tier": 2
+  },
+  {
+   "answer": "Plumber",
+   "aliases": [
+    "Plumbing",
+    "Plumb",
+    "Plumbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tomb",
+   "aliases": [
+    "Tombs",
+    "Tombstone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Womb",
+   "tier": 2
+  },
+  {
+   "answer": "Limb",
+   "aliases": [
+    "Limbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Debt",
+   "aliases": [
+    "Debts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doubt",
+   "aliases": [
+    "Doubts",
+    "Doubtful"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Subtle",
+   "aliases": [
+    "Subtlety"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gnome",
+   "aliases": [
+    "Gnomes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gnaw",
+   "aliases": [
+    "Gnaws",
+    "Gnawing",
+    "Gnawed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gnat",
+   "aliases": [
+    "Gnats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sign",
+   "tier": 2,
+   "aliases": [
+    "Signs",
+    "Signpost"
+   ]
+  },
+  {
+   "answer": "Design",
+   "tier": 2
+  },
+  {
+   "answer": "Resign",
+   "tier": 2
+  },
+  {
+   "answer": "Assign",
+   "tier": 2
+  },
+  {
+   "answer": "Foreign",
+   "aliases": [
+    "Foreigner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reign",
+   "aliases": [
+    "Reigns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Campaign",
+   "aliases": [
+    "Campaigns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Champagne",
+   "tier": 2
+  },
+  {
+   "answer": "Psychology",
+   "aliases": [
+    "Psychologist",
+    "Psychic",
+    "Psycho",
+    "Psychiatrist",
+    "Psyche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pneumonia",
+   "tier": 2
+  },
+  {
+   "answer": "Psalm",
+   "aliases": [
+    "Psalms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pterodactyl",
+   "tier": 2,
+   "aliases": [
+    "Pterodactyls"
+   ]
+  },
+  {
+   "answer": "Pteranodon",
+   "tier": 2
+  },
+  {
+   "answer": "Receipt",
+   "aliases": [
+    "Receipts",
+    "Reciept"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hymn",
+   "aliases": [
+    "Hymns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Autumn",
+   "tier": 2
+  },
+  {
+   "answer": "Column",
+   "aliases": [
+    "Columns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solemn",
+   "tier": 2
+  },
+  {
+   "answer": "Damn",
+   "tier": 2
+  },
+  {
+   "answer": "Condemn",
+   "tier": 2
+  },
+  {
+   "answer": "Calm",
+   "aliases": [
+    "Calmly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palm",
+   "aliases": [
+    "Palms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half",
+   "aliases": [
+    "Halves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calf",
+   "aliases": [
+    "Calves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talk",
+   "aliases": [
+    "Talks",
+    "Talking",
+    "Talked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walk",
+   "aliases": [
+    "Walks",
+    "Walking",
+    "Walked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chalk",
+   "tier": 2
+  },
+  {
+   "answer": "Stalk",
+   "aliases": [
+    "Stalks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yolk",
+   "aliases": [
+    "Yolks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Folk",
+   "aliases": [
+    "Folks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salmon",
+   "tier": 2
+  },
+  {
+   "answer": "Could",
+   "tier": 2
+  },
+  {
+   "answer": "Would",
+   "tier": 2
+  },
+  {
+   "answer": "Should",
+   "tier": 2
+  },
+  {
+   "answer": "Light",
+   "tier": 2,
+   "aliases": [
+    "Lights"
+   ]
+  },
+  {
+   "answer": "Night",
+   "tier": 2
+  },
+  {
+   "answer": "Right",
+   "tier": 2
+  },
+  {
+   "answer": "Fight",
+   "tier": 2
+  },
+  {
+   "answer": "Bright",
+   "tier": 2
+  },
+  {
+   "answer": "Might",
+   "tier": 2
+  },
+  {
+   "answer": "Sight",
+   "tier": 2
+  },
+  {
+   "answer": "Tight",
+   "tier": 2
+  },
+  {
+   "answer": "Flight",
+   "tier": 2
+  },
+  {
+   "answer": "Daughter",
+   "aliases": [
+    "Daughters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eight",
+   "tier": 2
+  },
+  {
+   "answer": "Weight",
+   "tier": 2
+  },
+  {
+   "answer": "Height",
+   "tier": 2
+  },
+  {
+   "answer": "Freight",
+   "tier": 2
+  },
+  {
+   "answer": "Neighbour",
+   "tier": 2,
+   "aliases": [
+    "Neighbor"
+   ]
+  },
+  {
+   "answer": "Through",
+   "tier": 2
+  },
+  {
+   "answer": "Though",
+   "tier": 2
+  },
+  {
+   "answer": "Thought",
+   "tier": 2
+  },
+  {
+   "answer": "Bought",
+   "tier": 2
+  },
+  {
+   "answer": "Caught",
+   "tier": 2
+  },
+  {
+   "answer": "Taught",
+   "tier": 2
+  },
+  {
+   "answer": "Brought",
+   "tier": 2
+  },
+  {
+   "answer": "Fought",
+   "tier": 2
+  },
+  {
+   "answer": "High",
+   "tier": 2
+  },
+  {
+   "answer": "Thigh",
+   "tier": 2
+  },
+  {
+   "answer": "Sigh",
+   "tier": 2
+  },
+  {
+   "answer": "Honour",
+   "aliases": [
+    "Honor",
+    "Honourable",
+    "Honorable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heir",
+   "aliases": [
+    "Heiress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exhaust",
+   "tier": 2,
+   "aliases": [
+    "Exhausted"
+   ]
+  },
+  {
+   "answer": "Exhibit",
+   "tier": 2,
+   "aliases": [
+    "Exhibition"
+   ]
+  },
+  {
+   "answer": "Ghastly",
+   "tier": 2
+  },
+  {
+   "answer": "Ghetto",
+   "tier": 2
+  },
+  {
+   "answer": "Gherkin",
+   "tier": 2
+  },
+  {
+   "answer": "Ghoul",
+   "tier": 2
+  },
+  {
+   "answer": "Rhyme",
+   "tier": 2,
+   "aliases": [
+    "Rhymes"
+   ]
+  },
+  {
+   "answer": "Rhythm",
+   "tier": 2
+  },
+  {
+   "answer": "Rhino",
+   "tier": 2
+  },
+  {
+   "answer": "Rhinoceros",
+   "tier": 2
+  },
+  {
+   "answer": "Rhubarb",
+   "tier": 2
+  },
+  {
+   "answer": "What",
+   "tier": 2
+  },
+  {
+   "answer": "When",
+   "tier": 2
+  },
+  {
+   "answer": "Where",
+   "tier": 2
+  },
+  {
+   "answer": "Why",
+   "tier": 2
+  },
+  {
+   "answer": "Which",
+   "tier": 2
+  },
+  {
+   "answer": "While",
+   "tier": 2
+  },
+  {
+   "answer": "White",
+   "tier": 2
+  },
+  {
+   "answer": "Whale",
+   "tier": 2
+  },
+  {
+   "answer": "Wheel",
+   "tier": 2
+  },
+  {
+   "answer": "Whisper",
+   "tier": 2
+  },
+  {
+   "answer": "Wheat",
+   "tier": 2
+  },
+  {
+   "answer": "Christmas",
+   "tier": 2
+  },
+  {
+   "answer": "Fasten",
+   "aliases": [
+    "Fastened"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Often",
+   "tier": 2
+  },
+  {
+   "answer": "Soften",
+   "tier": 2
+  },
+  {
+   "answer": "Whistle",
+   "aliases": [
+    "Whistles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thistle",
+   "aliases": [
+    "Thistles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bristle",
+   "aliases": [
+    "Bristles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hustle",
+   "tier": 2
+  },
+  {
+   "answer": "Bustle",
+   "tier": 2
+  },
+  {
+   "answer": "Mortgage",
+   "aliases": [
+    "Mortgages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scissors",
+   "tier": 2
+  },
+  {
+   "answer": "Science",
+   "tier": 2,
+   "aliases": [
+    "Scientist"
+   ]
+  },
+  {
+   "answer": "Scene",
+   "tier": 2
+  },
+  {
+   "answer": "Scent",
+   "tier": 2
+  },
+  {
+   "answer": "Muscle",
+   "aliases": [
+    "Muscles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ascend",
+   "tier": 2
+  },
+  {
+   "answer": "Descend",
+   "tier": 2
+  },
+  {
+   "answer": "Fascinate",
+   "tier": 2
+  },
+  {
+   "answer": "Fascinating",
+   "tier": 2
+  },
+  {
+   "answer": "Guess",
+   "tier": 2
+  },
+  {
+   "answer": "Guest",
+   "tier": 2
+  },
+  {
+   "answer": "Guitar",
+   "tier": 2
+  },
+  {
+   "answer": "Guard",
+   "tier": 2
+  },
+  {
+   "answer": "Guide",
+   "tier": 2
+  },
+  {
+   "answer": "Guilty",
+   "tier": 2
+  },
+  {
+   "answer": "Build",
+   "tier": 2
+  },
+  {
+   "answer": "Biscuit",
+   "tier": 2
+  },
+  {
+   "answer": "Tongue",
+   "aliases": [
+    "Tongues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "League",
+   "tier": 2
+  },
+  {
+   "answer": "Colleague",
+   "tier": 2
+  },
+  {
+   "answer": "Vague",
+   "tier": 2
+  },
+  {
+   "answer": "Plague",
+   "tier": 2
+  },
+  {
+   "answer": "Rogue",
+   "tier": 2
+  },
+  {
+   "answer": "Vogue",
+   "tier": 2
+  },
+  {
+   "answer": "Catalogue",
+   "tier": 2
+  },
+  {
+   "answer": "Dialogue",
+   "tier": 2
+  },
+  {
+   "answer": "Aisle",
+   "tier": 2
+  },
+  {
+   "answer": "Isle",
+   "tier": 2
+  },
+  {
+   "answer": "Debris",
+   "tier": 2
+  },
+  {
+   "answer": "Ballet",
+   "tier": 2
+  },
+  {
+   "answer": "Buffet",
+   "tier": 2
+  },
+  {
+   "answer": "Depot",
+   "tier": 2
+  },
+  {
+   "answer": "Bouquet",
+   "tier": 2
+  },
+  {
+   "answer": "Rapport",
+   "tier": 2
+  },
+  {
+   "answer": "Corps",
+   "tier": 2
+  },
+  {
+   "answer": "Wrangle",
+   "tier": 2
+  },
+  {
+   "answer": "Hedge",
+   "aliases": [
+    "Bridge",
+    "Badge",
+    "Edge",
+    "Fridge",
+    "Judge",
+    "Ledge",
+    "Dodge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Match",
+   "aliases": [
+    "Watch",
+    "Catch",
+    "Kitchen",
+    "Witch",
+    "Itch",
+    "Scratch",
+    "Fetch",
+    "Butcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cupboard",
+   "aliases": [
+    "Cupboards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry",
+   "aliases": [
+    "Raspberries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Handsome",
+   "tier": 2
+  },
+  {
+   "answer": "Handkerchief",
+   "tier": 2
+  },
+  {
+   "answer": "Sandwich",
+   "tier": 2
+  },
+  {
+   "answer": "Grandma",
+   "tier": 2
+  },
+  {
+   "answer": "Grandpa",
+   "tier": 2
+  },
+  {
+   "answer": "Grandson",
+   "tier": 2
+  },
+  {
+   "answer": "Granddaughter",
+   "tier": 2
+  },
+  {
+   "answer": "Ptarmigan",
+   "aliases": [
+    "Ptarmigans"
+   ],
+   "tier": 6,
+   "lore": "The silent p was added in the 1600s by writers who wrongly guessed the Gaelic name, tarmachan, came from Greek."
+  },
+  {
+   "answer": "Mnemonic",
+   "tier": 2
+  },
+  {
+   "answer": "Indict",
+   "aliases": [
+    "Indictment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Victuals",
+   "tier": 2
+  },
+  {
+   "answer": "Knell",
+   "tier": 3
+  },
+  {
+   "answer": "Knave",
+   "tier": 3
+  },
+  {
+   "answer": "Knoll",
+   "tier": 3
+  },
+  {
+   "answer": "Knickers",
+   "aliases": [
+    "Knickerbockers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gnu",
+   "aliases": [
+    "Gnus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gnocchi",
+   "tier": 3
+  },
+  {
+   "answer": "Gnarled",
+   "aliases": [
+    "Gnarly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gnash",
+   "aliases": [
+    "Gnashing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gnostic",
+   "tier": 3
+  },
+  {
+   "answer": "Wrath",
+   "tier": 3
+  },
+  {
+   "answer": "Wry",
+   "tier": 3
+  },
+  {
+   "answer": "Wrought",
+   "aliases": [
+    "Wrought iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wrung",
+   "tier": 3
+  },
+  {
+   "answer": "Writhe",
+   "tier": 3
+  },
+  {
+   "answer": "Wrack",
+   "tier": 3
+  },
+  {
+   "answer": "Playwright",
+   "tier": 3
+  },
+  {
+   "answer": "Wheelwright",
+   "tier": 3
+  },
+  {
+   "answer": "Shipwright",
+   "tier": 3
+  },
+  {
+   "answer": "Answerable",
+   "tier": 3
+  },
+  {
+   "answer": "Sovereign",
+   "aliases": [
+    "Sovereignty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benign",
+   "tier": 3
+  },
+  {
+   "answer": "Malign",
+   "tier": 3
+  },
+  {
+   "answer": "Cologne",
+   "tier": 3
+  },
+  {
+   "answer": "Feign",
+   "tier": 3
+  },
+  {
+   "answer": "Phlegm",
+   "tier": 3
+  },
+  {
+   "answer": "Paradigm",
+   "tier": 3
+  },
+  {
+   "answer": "Diaphragm",
+   "tier": 3
+  },
+  {
+   "answer": "Align",
+   "aliases": [
+    "Alignment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lasagne",
+   "aliases": [
+    "Lasagna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bologna",
+   "tier": 3
+  },
+  {
+   "answer": "Poignant",
+   "tier": 3
+  },
+  {
+   "answer": "Hasten",
+   "tier": 3
+  },
+  {
+   "answer": "Glisten",
+   "aliases": [
+    "Glistening"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christen",
+   "aliases": [
+    "Christening"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moisten",
+   "tier": 3
+  },
+  {
+   "answer": "Mistletoe",
+   "tier": 3
+  },
+  {
+   "answer": "Apostle",
+   "tier": 3
+  },
+  {
+   "answer": "Epistle",
+   "tier": 3
+  },
+  {
+   "answer": "Jostle",
+   "tier": 3
+  },
+  {
+   "answer": "Nestle",
+   "aliases": [
+    "Nestled"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rustle",
+   "tier": 3
+  },
+  {
+   "answer": "Bustling",
+   "tier": 3
+  },
+  {
+   "answer": "Pestle",
+   "tier": 3
+  },
+  {
+   "answer": "Crescent",
+   "tier": 3
+  },
+  {
+   "answer": "Abscess",
+   "tier": 3
+  },
+  {
+   "answer": "Isthmus",
+   "tier": 3
+  },
+  {
+   "answer": "Asthma",
+   "aliases": [
+    "Asthmatic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psoriasis",
+   "tier": 3
+  },
+  {
+   "answer": "Pseudonym",
+   "aliases": [
+    "Pseudo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemy",
+   "tier": 3
+  },
+  {
+   "answer": "Pneumatic",
+   "tier": 3
+  },
+  {
+   "answer": "Coup",
+   "tier": 3
+  },
+  {
+   "answer": "Faux",
+   "tier": 3
+  },
+  {
+   "answer": "Rendezvous",
+   "tier": 3
+  },
+  {
+   "answer": "Chassis",
+   "tier": 3
+  },
+  {
+   "answer": "Hors d'oeuvre",
+   "aliases": [
+    "Hors d'oeuvres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gourmet",
+   "tier": 3
+  },
+  {
+   "answer": "Beret",
+   "tier": 3
+  },
+  {
+   "answer": "Chalet",
+   "tier": 3
+  },
+  {
+   "answer": "Croquet",
+   "tier": 3
+  },
+  {
+   "answer": "Ricochet",
+   "tier": 3
+  },
+  {
+   "answer": "Valet",
+   "tier": 3
+  },
+  {
+   "answer": "Silhouette",
+   "tier": 3
+  },
+  {
+   "answer": "Rhetoric",
+   "aliases": [
+    "Rhetorical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhapsody",
+   "tier": 3
+  },
+  {
+   "answer": "Rheumatism",
+   "tier": 3
+  },
+  {
+   "answer": "Rhododendron",
+   "tier": 3
+  },
+  {
+   "answer": "Rhombus",
+   "tier": 3
+  },
+  {
+   "answer": "Myrrh",
+   "tier": 3
+  },
+  {
+   "answer": "Catarrh",
+   "tier": 3
+  },
+  {
+   "answer": "Haemorrhage",
+   "aliases": [
+    "Hemorrhage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diarrhoea",
+   "aliases": [
+    "Diarrhea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herb",
+   "aliases": [
+    "Herbs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hourglass",
+   "tier": 3
+  },
+  {
+   "answer": "Honorary",
+   "tier": 3
+  },
+  {
+   "answer": "Vehicle",
+   "tier": 3
+  },
+  {
+   "answer": "Shepherd",
+   "aliases": [
+    "Shepherds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Annihilate",
+   "tier": 3
+  },
+  {
+   "answer": "Khaki",
+   "tier": 3
+  },
+  {
+   "answer": "Exhilarating",
+   "aliases": [
+    "Exhilarate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vehement",
+   "tier": 3
+  },
+  {
+   "answer": "Thyme",
+   "tier": 3
+  },
+  {
+   "answer": "Thames",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas",
+   "tier": 3
+  },
+  {
+   "answer": "Plough",
+   "tier": 3
+  },
+  {
+   "answer": "Bough",
+   "tier": 3
+  },
+  {
+   "answer": "Dough",
+   "tier": 3
+  },
+  {
+   "answer": "Drought",
+   "tier": 3
+  },
+  {
+   "answer": "Neighbourhood",
+   "tier": 3
+  },
+  {
+   "answer": "Straight",
+   "aliases": [
+    "Straighten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleigh",
+   "tier": 3
+  },
+  {
+   "answer": "Weigh",
+   "aliases": [
+    "Weighs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Naughty",
+   "tier": 3
+  },
+  {
+   "answer": "Slaughter",
+   "tier": 3
+  },
+  {
+   "answer": "Ought",
+   "tier": 3
+  },
+  {
+   "answer": "Ghoulish",
+   "tier": 3
+  },
+  {
+   "answer": "Spaghetti",
+   "tier": 3
+  },
+  {
+   "answer": "Ghana",
+   "tier": 3
+  },
+  {
+   "answer": "Whey",
+   "tier": 3
+  },
+  {
+   "answer": "Whelk",
+   "aliases": [
+    "Whelks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whim",
+   "tier": 3
+  },
+  {
+   "answer": "Whimsical",
+   "tier": 3
+  },
+  {
+   "answer": "Whip",
+   "tier": 3
+  },
+  {
+   "answer": "Whiff",
+   "tier": 3
+  },
+  {
+   "answer": "Whine",
+   "tier": 3
+  },
+  {
+   "answer": "Whirl",
+   "tier": 3
+  },
+  {
+   "answer": "Almond",
+   "aliases": [
+    "Almonds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balm",
+   "aliases": [
+    "Lip balm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Psalmist",
+   "tier": 3
+  },
+  {
+   "answer": "Embalm",
+   "tier": 3
+  },
+  {
+   "answer": "Qualm",
+   "tier": 3
+  },
+  {
+   "answer": "Alms",
+   "tier": 3
+  },
+  {
+   "answer": "Caulk",
+   "tier": 3
+  },
+  {
+   "answer": "Baulk",
+   "aliases": [
+    "Balk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Folklore",
+   "tier": 3
+  },
+  {
+   "answer": "Behalf",
+   "tier": 3
+  },
+  {
+   "answer": "Calve",
+   "tier": 3
+  },
+  {
+   "answer": "Halfway",
+   "tier": 3
+  },
+  {
+   "answer": "Lincoln",
+   "tier": 3
+  },
+  {
+   "answer": "Viscount",
+   "tier": 3
+  },
+  {
+   "answer": "Indebted",
+   "tier": 3
+  },
+  {
+   "answer": "Doubtless",
+   "tier": 3
+  },
+  {
+   "answer": "Subtly",
+   "tier": 3
+  },
+  {
+   "answer": "Succumb",
+   "tier": 3
+  },
+  {
+   "answer": "Jamb",
+   "aliases": [
+    "Door jamb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aplomb",
+   "tier": 3
+  },
+  {
+   "answer": "Dumbbell",
+   "tier": 3
+  },
+  {
+   "answer": "Numbskull",
+   "tier": 3
+  },
+  {
+   "answer": "Solemnly",
+   "tier": 3
+  },
+  {
+   "answer": "Damned",
+   "tier": 3
+  },
+  {
+   "answer": "Limn",
+   "tier": 3
+  },
+  {
+   "answer": "Clapboard",
+   "tier": 3
+  },
+  {
+   "answer": "Blackguard",
+   "tier": 3
+  },
+  {
+   "answer": "Gauge",
+   "tier": 3
+  },
+  {
+   "answer": "Guarantee",
+   "tier": 3
+  },
+  {
+   "answer": "Guerrilla",
+   "tier": 3
+  },
+  {
+   "answer": "Guillotine",
+   "tier": 3
+  },
+  {
+   "answer": "Guinea pig",
+   "aliases": [
+    "Guinea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guild",
+   "tier": 3
+  },
+  {
+   "answer": "Disguise",
+   "tier": 3
+  },
+  {
+   "answer": "Baguette",
+   "tier": 3
+  },
+  {
+   "answer": "Boutique",
+   "tier": 3
+  },
+  {
+   "answer": "Antique",
+   "tier": 3
+  },
+  {
+   "answer": "Unique",
+   "tier": 3
+  },
+  {
+   "answer": "Technique",
+   "tier": 3
+  },
+  {
+   "answer": "Physique",
+   "tier": 3
+  },
+  {
+   "answer": "Cheque",
+   "tier": 3
+  },
+  {
+   "answer": "Plaque",
+   "tier": 3
+  },
+  {
+   "answer": "Mosque",
+   "tier": 3
+  },
+  {
+   "answer": "Opaque",
+   "tier": 3
+  },
+  {
+   "answer": "Grotesque",
+   "tier": 3
+  },
+  {
+   "answer": "Picturesque",
+   "tier": 3
+  },
+  {
+   "answer": "Mosquito",
+   "tier": 3
+  },
+  {
+   "answer": "Bisque",
+   "tier": 3
+  },
+  {
+   "answer": "Conquer",
+   "tier": 3
+  },
+  {
+   "answer": "Liquor",
+   "tier": 3
+  },
+  {
+   "answer": "Debut",
+   "tier": 3
+  },
+  {
+   "answer": "Corpuscle",
+   "tier": 3
+  },
+  {
+   "answer": "Science-fiction",
+   "tier": 3
+  },
+  {
+   "answer": "Scythe",
+   "tier": 3
+  },
+  {
+   "answer": "Scimitar",
+   "tier": 3
+  },
+  {
+   "answer": "Scenery",
+   "tier": 3
+  },
+  {
+   "answer": "Discipline",
+   "tier": 3
+  },
+  {
+   "answer": "Fluorescent",
+   "tier": 3
+  },
+  {
+   "answer": "Adolescent",
+   "tier": 3
+  },
+  {
+   "answer": "Ascent",
+   "tier": 3
+  },
+  {
+   "answer": "Descent",
+   "tier": 3
+  },
+  {
+   "answer": "Obscene",
+   "tier": 3
+  },
+  {
+   "answer": "Jeopardy",
+   "tier": 3
+  },
+  {
+   "answer": "Leopard",
+   "tier": 3
+  },
+  {
+   "answer": "Business",
+   "tier": 3
+  },
+  {
+   "answer": "February",
+   "tier": 3
+  },
+  {
+   "answer": "Parliament",
+   "tier": 3
+  },
+  {
+   "answer": "Choir",
+   "tier": 3
+  },
+  {
+   "answer": "Chorus",
+   "tier": 3
+  },
+  {
+   "answer": "Choreography",
+   "tier": 3
+  },
+  {
+   "answer": "Chord",
+   "tier": 3
+  },
+  {
+   "answer": "Chaos",
+   "tier": 3
+  },
+  {
+   "answer": "Character",
+   "tier": 3
+  },
+  {
+   "answer": "Chemist",
+   "tier": 3,
+   "aliases": [
+    "Chemistry"
+   ]
+  },
+  {
+   "answer": "Christ",
+   "tier": 3
+  },
+  {
+   "answer": "Chrome",
+   "tier": 3
+  },
+  {
+   "answer": "Chronic",
+   "tier": 3
+  },
+  {
+   "answer": "Ache",
+   "tier": 3
+  },
+  {
+   "answer": "Anchor",
+   "tier": 3
+  },
+  {
+   "answer": "Echo",
+   "tier": 3
+  },
+  {
+   "answer": "Mechanic",
+   "tier": 3
+  },
+  {
+   "answer": "Orchestra",
+   "tier": 3
+  },
+  {
+   "answer": "School",
+   "tier": 3
+  },
+  {
+   "answer": "Stomach",
+   "tier": 3
+  },
+  {
+   "answer": "Technology",
+   "tier": 3
+  },
+  {
+   "answer": "Ptomaine",
+   "tier": 3
+  },
+  {
+   "answer": "Gneiss",
+   "tier": 4
+  },
+  {
+   "answer": "Knout",
+   "tier": 4
+  },
+  {
+   "answer": "Pharaoh",
+   "tier": 4
+  },
+  {
+   "answer": "Yacht",
+   "aliases": [
+    "Yachts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Czar",
+   "tier": 4
+  },
+  {
+   "answer": "Tsar",
+   "tier": 4
+  },
+  {
+   "answer": "Tsunami",
+   "tier": 4
+  },
+  {
+   "answer": "Bourgeois",
+   "tier": 4
+  },
+  {
+   "answer": "Draught",
+   "aliases": [
+    "Draughts"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Comptroller",
+   "tier": 4
+  },
+  {
+   "answer": "Victualler",
+   "tier": 4
+  },
+  {
+   "answer": "Psittacosis",
+   "tier": 4
+  },
+  {
+   "answer": "Wright",
+   "tier": 4
+  },
+  {
+   "answer": "Worcestershire",
+   "tier": 4
+  },
+  {
+   "answer": "Worcester",
+   "tier": 4
+  },
+  {
+   "answer": "Leicester",
+   "tier": 4
+  },
+  {
+   "answer": "Gloucester",
+   "tier": 4
+  },
+  {
+   "answer": "Woolwich",
+   "tier": 4
+  },
+  {
+   "answer": "Greenwich",
+   "tier": 4
+  },
+  {
+   "answer": "Norwich",
+   "tier": 4
+  },
+  {
+   "answer": "Edinburgh",
+   "tier": 4
+  },
+  {
+   "answer": "Arkansas",
+   "tier": 4
+  },
+  {
+   "answer": "Illinois",
+   "tier": 4
+  },
+  {
+   "answer": "Connecticut",
+   "tier": 4
+  },
+  {
+   "answer": "Ptisan",
+   "tier": 5
+  },
+  {
+   "answer": "Ctenophore",
+   "tier": 5
+  },
+  {
+   "answer": "Mnemosyne",
+   "tier": 5
+  },
+  {
+   "answer": "Gnomon",
+   "tier": 5
+  },
+  {
+   "answer": "Pneumatology",
+   "tier": 5
+  },
+  {
+   "answer": "Phthalate",
+   "aliases": [
+    "Phthalates"
+   ],
+   "tier": 5
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Dog",
+    "Sun"
+   ],
+   "reason": "Every letter in that word is spoken; there is no silent letter."
+  },
+  {
+   "answer": "Silent",
+   "aliases": [
+    "Letter",
+    "Quiet"
+   ],
+   "reason": "That is a word about silence, but each letter in it is spoken."
+  }
+ ],
+ "section": "Word play"
+}

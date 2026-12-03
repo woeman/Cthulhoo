@@ -1,0 +1,968 @@
+{
+ "id": "law-australian-electorates",
+ "text": "Name a federal electorate (seat) in Australia's House of Representatives.",
+ "category": "geography",
+ "flavor": "A hundred and fifty seats in the chamber, and one wet chair below the tide that never faces a by-election.",
+ "rules": "Any current or former federal electoral division of the House of Representatives, by its name.",
+ "answers": [
+  {
+   "answer": "Wentworth",
+   "aliases": [
+    "Division of Wentworth",
+    "Wentwroth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Warringah",
+   "aliases": [
+    "Waringah",
+    "Warringa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kooyong",
+   "aliases": [
+    "Kooyoung",
+    "Kooyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Melbourne",
+   "aliases": [
+    "Division of Melbourne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sydney",
+   "aliases": [
+    "Division of Sydney"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grayndler",
+   "aliases": [
+    "Graydler",
+    "Grayndlar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bennelong",
+   "aliases": [
+    "Benelong",
+    "Bennellong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dickson",
+   "aliases": [
+    "Dixon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Griffith",
+   "aliases": [
+    "Grifith"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Higgins",
+   "aliases": [
+    "Higgens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brisbane",
+   "tier": 2
+  },
+  {
+   "answer": "Canberra",
+   "tier": 2
+  },
+  {
+   "answer": "Adelaide",
+   "tier": 2
+  },
+  {
+   "answer": "Perth",
+   "tier": 2
+  },
+  {
+   "answer": "Newcastle",
+   "tier": 2
+  },
+  {
+   "answer": "Ballarat",
+   "aliases": [
+    "Ballaarat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bendigo",
+   "tier": 2
+  },
+  {
+   "answer": "Fremantle",
+   "aliases": [
+    "Freemantle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kingsford Smith",
+   "aliases": [
+    "Kingsford Smyth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eden-Monaro",
+   "tier": 2
+  },
+  {
+   "answer": "New England",
+   "tier": 2
+  },
+  {
+   "answer": "Indi",
+   "aliases": [
+    "Indie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mackellar",
+   "aliases": [
+    "McKellar",
+    "Mackeller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Sydney",
+   "tier": 2
+  },
+  {
+   "answer": "Goldstein",
+   "aliases": [
+    "Goldstien"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curtin",
+   "aliases": [
+    "Curtain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lalor",
+   "aliases": [
+    "Lawler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mayo",
+   "tier": 2
+  },
+  {
+   "answer": "Clark",
+   "tier": 2
+  },
+  {
+   "answer": "Denison",
+   "tier": 2
+  },
+  {
+   "answer": "Bass",
+   "tier": 2
+  },
+  {
+   "answer": "Braddon",
+   "tier": 2
+  },
+  {
+   "answer": "Franklin",
+   "tier": 2
+  },
+  {
+   "answer": "Lyons",
+   "tier": 2
+  },
+  {
+   "answer": "Solomon",
+   "tier": 2
+  },
+  {
+   "answer": "Lingiari",
+   "aliases": [
+    "Lingari"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fenner",
+   "tier": 2
+  },
+  {
+   "answer": "Bean",
+   "tier": 2
+  },
+  {
+   "answer": "Kennedy",
+   "tier": 2
+  },
+  {
+   "answer": "Leichhardt",
+   "aliases": [
+    "Leichardt",
+    "Leichhart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herbert",
+   "tier": 2
+  },
+  {
+   "answer": "Capricornia",
+   "aliases": [
+    "Capricorna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ryan",
+   "tier": 2
+  },
+  {
+   "answer": "Lilley",
+   "aliases": [
+    "Lilly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrie",
+   "tier": 2
+  },
+  {
+   "answer": "Forde",
+   "tier": 2
+  },
+  {
+   "answer": "Moreton",
+   "tier": 2
+  },
+  {
+   "answer": "Oxley",
+   "tier": 2
+  },
+  {
+   "answer": "Brand",
+   "tier": 2
+  },
+  {
+   "answer": "Swan",
+   "tier": 2
+  },
+  {
+   "answer": "Hasluck",
+   "tier": 2
+  },
+  {
+   "answer": "Tangney",
+   "aliases": [
+    "Tangeny"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cowan",
+   "tier": 2
+  },
+  {
+   "answer": "Canning",
+   "tier": 2
+  },
+  {
+   "answer": "Forrest",
+   "tier": 2
+  },
+  {
+   "answer": "Durack",
+   "tier": 2
+  },
+  {
+   "answer": "O'Connor",
+   "tier": 2
+  },
+  {
+   "answer": "Pearce",
+   "tier": 2
+  },
+  {
+   "answer": "Moore",
+   "tier": 2
+  },
+  {
+   "answer": "Burt",
+   "tier": 2
+  },
+  {
+   "answer": "Bullwinkel",
+   "aliases": [
+    "Bullwinkle"
+   ],
+   "tier": 6,
+   "lore": "A WA seat first contested in 2025, named after Vivian Bullwinkel, a Second World War army nurse who survived years as a prisoner of war."
+  },
+  {
+   "answer": "Sturt",
+   "tier": 2
+  },
+  {
+   "answer": "Boothby",
+   "aliases": [
+    "Boothbey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hindmarsh",
+   "tier": 2
+  },
+  {
+   "answer": "Kingston",
+   "tier": 2
+  },
+  {
+   "answer": "Makin",
+   "tier": 2
+  },
+  {
+   "answer": "Spence",
+   "tier": 2
+  },
+  {
+   "answer": "Grey",
+   "tier": 2
+  },
+  {
+   "answer": "Barker",
+   "tier": 2
+  },
+  {
+   "answer": "Parramatta",
+   "aliases": [
+    "Paramatta",
+    "Parramatt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reid",
+   "tier": 2
+  },
+  {
+   "answer": "Watson",
+   "tier": 2
+  },
+  {
+   "answer": "Barton",
+   "tier": 2
+  },
+  {
+   "answer": "Blaxland",
+   "tier": 2
+  },
+  {
+   "answer": "Banks",
+   "tier": 2
+  },
+  {
+   "answer": "Cook",
+   "tier": 2
+  },
+  {
+   "answer": "Hughes",
+   "tier": 2
+  },
+  {
+   "answer": "Werriwa",
+   "aliases": [
+    "Werriwah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chifley",
+   "aliases": [
+    "Chiffley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "McMahon",
+   "aliases": [
+    "MacMahon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fowler",
+   "tier": 2
+  },
+  {
+   "answer": "Lindsay",
+   "tier": 2
+  },
+  {
+   "answer": "Macarthur",
+   "tier": 2
+  },
+  {
+   "answer": "Hume",
+   "tier": 2
+  },
+  {
+   "answer": "Whitlam",
+   "tier": 2
+  },
+  {
+   "answer": "Cunningham",
+   "tier": 2
+  },
+  {
+   "answer": "Gilmore",
+   "tier": 2
+  },
+  {
+   "answer": "Riverina",
+   "aliases": [
+    "Riverena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farrer",
+   "tier": 2
+  },
+  {
+   "answer": "Calare",
+   "aliases": [
+    "Callare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parkes",
+   "tier": 2
+  },
+  {
+   "answer": "Macquarie",
+   "aliases": [
+    "Macquarrie",
+    "Maquarie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenway",
+   "tier": 2
+  },
+  {
+   "answer": "Mitchell",
+   "tier": 2
+  },
+  {
+   "answer": "Berowra",
+   "aliases": [
+    "Berowa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bradfield",
+   "tier": 2
+  },
+  {
+   "answer": "Robertson",
+   "tier": 2
+  },
+  {
+   "answer": "Dobell",
+   "aliases": [
+    "Dobel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shortland",
+   "tier": 2
+  },
+  {
+   "answer": "Hunter",
+   "tier": 2
+  },
+  {
+   "answer": "Paterson",
+   "aliases": [
+    "Patterson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lyne",
+   "tier": 2
+  },
+  {
+   "answer": "Cowper",
+   "tier": 2
+  },
+  {
+   "answer": "Page",
+   "tier": 2
+  },
+  {
+   "answer": "Richmond",
+   "tier": 2
+  },
+  {
+   "answer": "Aston",
+   "tier": 2
+  },
+  {
+   "answer": "Bruce",
+   "tier": 2
+  },
+  {
+   "answer": "Calwell",
+   "tier": 2
+  },
+  {
+   "answer": "Casey",
+   "tier": 2
+  },
+  {
+   "answer": "Chisholm",
+   "aliases": [
+    "Chisolm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooper",
+   "tier": 2
+  },
+  {
+   "answer": "Corangamite",
+   "aliases": [
+    "Coranamite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corio",
+   "tier": 2
+  },
+  {
+   "answer": "Deakin",
+   "tier": 2
+  },
+  {
+   "answer": "Dunkley",
+   "aliases": [
+    "Dunkly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flinders",
+   "tier": 2
+  },
+  {
+   "answer": "Fraser",
+   "tier": 2
+  },
+  {
+   "answer": "Gellibrand",
+   "aliases": [
+    "Gelibrand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gippsland",
+   "aliases": [
+    "Gipsland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gorton",
+   "tier": 2
+  },
+  {
+   "answer": "Hawke",
+   "tier": 2
+  },
+  {
+   "answer": "Holt",
+   "tier": 2
+  },
+  {
+   "answer": "Hotham",
+   "tier": 2
+  },
+  {
+   "answer": "Isaacs",
+   "tier": 2
+  },
+  {
+   "answer": "Jagajaga",
+   "aliases": [
+    "Jagajagga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "La Trobe",
+   "tier": 2
+  },
+  {
+   "answer": "Macnamara",
+   "aliases": [
+    "McNamara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mallee",
+   "tier": 2
+  },
+  {
+   "answer": "Maribyrnong",
+   "aliases": [
+    "Maribynong",
+    "Marybyrnong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "McEwen",
+   "aliases": [
+    "MacEwen",
+    "McEwan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Menzies",
+   "tier": 2
+  },
+  {
+   "answer": "Monash",
+   "tier": 2
+  },
+  {
+   "answer": "Nicholls",
+   "aliases": [
+    "Nichols"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scullin",
+   "tier": 2
+  },
+  {
+   "answer": "Wannon",
+   "tier": 2
+  },
+  {
+   "answer": "Wills",
+   "tier": 2
+  },
+  {
+   "answer": "Blair",
+   "tier": 2
+  },
+  {
+   "answer": "Bonner",
+   "tier": 2
+  },
+  {
+   "answer": "Bowman",
+   "tier": 2
+  },
+  {
+   "answer": "Dawson",
+   "tier": 2
+  },
+  {
+   "answer": "Fadden",
+   "tier": 2
+  },
+  {
+   "answer": "Fairfax",
+   "tier": 2
+  },
+  {
+   "answer": "Fisher",
+   "tier": 2
+  },
+  {
+   "answer": "Flynn",
+   "tier": 2
+  },
+  {
+   "answer": "Groom",
+   "tier": 2
+  },
+  {
+   "answer": "Hinkler",
+   "tier": 2
+  },
+  {
+   "answer": "Longman",
+   "tier": 2
+  },
+  {
+   "answer": "Maranoa",
+   "tier": 2
+  },
+  {
+   "answer": "McPherson",
+   "aliases": [
+    "MacPherson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moncrieff",
+   "aliases": [
+    "Moncreiff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rankin",
+   "tier": 2
+  },
+  {
+   "answer": "Wide Bay",
+   "tier": 2
+  },
+  {
+   "answer": "Wright",
+   "tier": 2
+  },
+  {
+   "answer": "Batman",
+   "tier": 3
+  },
+  {
+   "answer": "Melbourne Ports",
+   "tier": 3
+  },
+  {
+   "answer": "McMillan",
+   "tier": 3
+  },
+  {
+   "answer": "Murray",
+   "tier": 3
+  },
+  {
+   "answer": "Wakefield",
+   "tier": 3
+  },
+  {
+   "answer": "Port Adelaide",
+   "tier": 3
+  },
+  {
+   "answer": "Stirling",
+   "tier": 3
+  },
+  {
+   "answer": "Throsby",
+   "tier": 3
+  },
+  {
+   "answer": "Charlton",
+   "tier": 3
+  },
+  {
+   "answer": "Prospect",
+   "tier": 3
+  },
+  {
+   "answer": "Kalgoorlie",
+   "tier": 3
+  },
+  {
+   "answer": "Bligh",
+   "tier": 3
+  },
+  {
+   "answer": "Darling Downs",
+   "tier": 3
+  },
+  {
+   "answer": "Lowe",
+   "tier": 3
+  },
+  {
+   "answer": "Gwydir",
+   "tier": 3
+  },
+  {
+   "answer": "Burke",
+   "tier": 3
+  },
+  {
+   "answer": "Bonython",
+   "tier": 3
+  },
+  {
+   "answer": "Hawker",
+   "tier": 3
+  },
+  {
+   "answer": "Henty",
+   "tier": 3
+  },
+  {
+   "answer": "Corinella",
+   "tier": 3
+  },
+  {
+   "answer": "Angas",
+   "tier": 3
+  },
+  {
+   "answer": "Darling",
+   "tier": 3
+  },
+  {
+   "answer": "Dalley",
+   "tier": 3
+  },
+  {
+   "answer": "East Sydney",
+   "tier": 3
+  },
+  {
+   "answer": "West Sydney",
+   "tier": 3
+  },
+  {
+   "answer": "South Sydney",
+   "tier": 3
+  },
+  {
+   "answer": "Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Phillip",
+   "tier": 3
+  },
+  {
+   "answer": "St George",
+   "tier": 3
+  },
+  {
+   "answer": "Namadgi",
+   "tier": 3
+  },
+  {
+   "answer": "Darebin",
+   "tier": 3
+  },
+  {
+   "answer": "Wimmera",
+   "tier": 3
+  },
+  {
+   "answer": "Echuca",
+   "tier": 3
+  },
+  {
+   "answer": "Bourke",
+   "tier": 3
+  },
+  {
+   "answer": "Yarra",
+   "tier": 3
+  },
+  {
+   "answer": "Fawkner",
+   "tier": 3
+  },
+  {
+   "answer": "Northern Territory",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Capital Territory",
+   "tier": 3
+  },
+  {
+   "answer": "Wilmot",
+   "tier": 3
+  },
+  {
+   "answer": "Darwin",
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "New South Wales",
+   "aliases": [
+    "Victoria",
+    "Queensland",
+    "Tasmania",
+    "Western Australia",
+    "South Australia"
+   ],
+   "reason": "A state, not one seat. Which electorate?"
+  },
+  {
+   "answer": "Hawkesbury",
+   "aliases": [
+    "Pittwater",
+    "Manly",
+    "Vaucluse"
+   ],
+   "reason": "A NSW state seat, not a federal one."
+  },
+  {
+   "answer": "Senate",
+   "aliases": [
+    "Parliament House",
+    "House of Representatives",
+    "Electorate",
+    "Seat",
+    "Marginal"
+   ],
+   "reason": "A place or a word. Which seat?"
+  }
+ ],
+ "section": "Government"
+}

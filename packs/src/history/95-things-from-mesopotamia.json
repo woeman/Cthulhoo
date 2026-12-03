@@ -1,0 +1,1358 @@
+{
+ "id": "history-things-from-mesopotamia",
+ "text": "Name something from ancient Mesopotamia that is not a god.",
+ "category": "history",
+ "flavor": "Between two rivers, the first cities rose from mud brick. Their clay tablets still whisper in the silt.",
+ "rules": "Any real city, ruler, people, invention, building, object or idea from ancient Mesopotamia (now mostly Iraq), but not a god or goddess.",
+ "answers": [
+  {
+   "answer": "Babylon",
+   "aliases": [
+    "Babylonia",
+    "Babylonian",
+    "Babylonians",
+    "Babilon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ziggurat",
+   "aliases": [
+    "Ziggurats",
+    "Zigurat",
+    "Ziggarat",
+    "Ziggerat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cuneiform",
+   "aliases": [
+    "Cuniform",
+    "Cuneform",
+    "Cunieform"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wheel",
+   "aliases": [
+    "Potter's wheel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hammurabi",
+   "aliases": [
+    "Code of Hammurabi",
+    "Hammurabi's Code",
+    "Hammurapi",
+    "Hamurabi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hanging Gardens of Babylon",
+   "aliases": [
+    "Hanging Gardens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tigris",
+   "aliases": [
+    "Tigris River",
+    "Tigres"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Euphrates",
+   "aliases": [
+    "Euphrates River",
+    "Euphratees",
+    "Eufrates"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sumer",
+   "aliases": [
+    "Sumerians",
+    "Sumerian",
+    "Sumeria",
+    "Summer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clay tablets",
+   "aliases": [
+    "Clay tablet",
+    "Tablets",
+    "Tablet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Epic of Gilgamesh",
+   "aliases": [
+    "Gilgamesh",
+    "Gilgamash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ur",
+   "aliases": [
+    "City of Ur",
+    "Ur of the Chaldees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uruk",
+   "aliases": [
+    "Erech",
+    "Warka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nineveh",
+   "aliases": [
+    "Ninevah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assyria",
+   "aliases": [
+    "Assyrians",
+    "Assyrian",
+    "Assyrian Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Akkad",
+   "aliases": [
+    "Akkadian Empire",
+    "Akkadians",
+    "Akkadian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sargon of Akkad",
+   "aliases": [
+    "Sargon",
+    "Sargon the Great"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nebuchadnezzar",
+   "aliases": [
+    "Nebuchadnezzar II",
+    "Nebuchadrezzar",
+    "Nebuchadnezar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ishtar Gate",
+   "aliases": [
+    "Gate of Ishtar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tower of Babel",
+   "aliases": [
+    "Babel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fertile Crescent",
+   "aliases": [
+    "Cradle of civilisation",
+    "Cradle of civilization"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Irrigation",
+   "aliases": [
+    "Canals",
+    "Irrigation canals",
+    "Shaduf",
+    "Shadoof"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Writing",
+   "aliases": [
+    "First writing",
+    "Scribes",
+    "Scribe",
+    "Stylus",
+    "Reed stylus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mud bricks",
+   "aliases": [
+    "Mud brick",
+    "Bricks",
+    "Sun-dried bricks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laws",
+   "aliases": [
+    "Law code",
+    "Eye for an eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sexagesimal",
+   "aliases": [
+    "Base 60",
+    "60 minutes",
+    "60 seconds",
+    "360 degrees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plough",
+   "aliases": [
+    "Plow",
+    "Seeder plough"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sailboat",
+   "aliases": [
+    "Sail",
+    "Reed boats",
+    "Coracle",
+    "Quffa",
+    "Guffa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chariot",
+   "aliases": [
+    "Chariots",
+    "War chariot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamassu",
+   "aliases": [
+    "Lamassus",
+    "Winged bull",
+    "Human-headed winged bull",
+    "Shedu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cylinder seal",
+   "aliases": [
+    "Cylinder seals",
+    "Seal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Standard of Ur",
+   "aliases": [
+    "Royal Standard of Ur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal Tombs of Ur",
+   "aliases": [
+    "Royal Cemetery of Ur",
+    "Queen Puabi",
+    "Puabi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Ziggurat of Ur",
+   "aliases": [
+    "Ziggurat of Ur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ashurbanipal",
+   "aliases": [
+    "Assurbanipal",
+    "Library of Ashurbanipal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sennacherib",
+   "tier": 2
+  },
+  {
+   "answer": "Tiglath-Pileser",
+   "aliases": [
+    "Tiglath-Pileser III"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shalmaneser",
+   "aliases": [
+    "Shalmaneser III"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ashurnasirpal",
+   "aliases": [
+    "Ashurnasirpal II"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Esarhaddon",
+   "tier": 2
+  },
+  {
+   "answer": "Nabopolassar",
+   "tier": 2
+  },
+  {
+   "answer": "Nabonidus",
+   "tier": 2
+  },
+  {
+   "answer": "Belshazzar",
+   "aliases": [
+    "Belshazzar's feast",
+    "Writing on the wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyrus the Great",
+   "aliases": [
+    "Cyrus",
+    "Cyrus Cylinder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chaldeans",
+   "aliases": [
+    "Chaldea",
+    "Neo-Babylonian Empire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amorites",
+   "aliases": [
+    "Amorite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hittites",
+   "aliases": [
+    "Hittite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kassites",
+   "aliases": [
+    "Kassite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elam",
+   "aliases": [
+    "Elamites",
+    "Susa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gudea",
+   "aliases": [
+    "Gudea statues"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ur-Nammu",
+   "aliases": [
+    "Code of Ur-Nammu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enheduanna",
+   "tier": 2
+  },
+  {
+   "answer": "Enkidu",
+   "tier": 2
+  },
+  {
+   "answer": "Utnapishtim",
+   "aliases": [
+    "Flood story",
+    "Great Flood",
+    "Ziusudra",
+    "Atrahasis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beer",
+   "aliases": [
+    "Barley beer",
+    "Brewing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barley",
+   "aliases": [
+    "Wheat",
+    "Dates",
+    "Date palm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Flatbread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pottery",
+   "aliases": [
+    "Pots",
+    "Clay pots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copper",
+   "aliases": [
+    "Bronze",
+    "Bronze Age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lapis lazuli",
+   "aliases": [
+    "Lapis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Gold jewellery",
+    "Gold helmet",
+    "Meskalamdug helmet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lyre",
+   "aliases": [
+    "Lyres of Ur",
+    "Bull lyre",
+    "Harp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Game of Ur",
+   "aliases": [
+    "Royal Game of Ur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abacus",
+   "tier": 2
+  },
+  {
+   "answer": "Astronomy",
+   "aliases": [
+    "Astrology",
+    "Zodiac",
+    "Star charts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calendar",
+   "aliases": [
+    "Lunar calendar",
+    "12 months"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Week",
+   "aliases": [
+    "Seven-day week"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mathematics",
+   "aliases": [
+    "Maths",
+    "Multiplication tables",
+    "Plimpton 322"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Doctors",
+    "Asu",
+    "Ashipu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Map",
+   "aliases": [
+    "Babylonian Map of the World",
+    "Imago Mundi",
+    "World map"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Temple",
+   "aliases": [
+    "Temples",
+    "Temple complex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palace",
+   "aliases": [
+    "Palaces",
+    "Palace of Sargon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "City walls",
+   "aliases": [
+    "Walls",
+    "Walls of Babylon",
+    "Walls of Uruk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "City-state",
+   "aliases": [
+    "City-states"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King",
+   "aliases": [
+    "Kings",
+    "Lugal",
+    "Ensi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Priests",
+   "aliases": [
+    "Priest",
+    "Priestess",
+    "Priestesses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merchants",
+   "aliases": [
+    "Trade",
+    "Traders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Shekel",
+    "Shekels",
+    "Silver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contracts",
+   "aliases": [
+    "Receipts",
+    "Accounting",
+    "Tokens",
+    "Clay tokens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schools",
+   "aliases": [
+    "School",
+    "Edubba",
+    "Tablet house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mesopotamian art",
+   "aliases": [
+    "Reliefs",
+    "Lion Hunt reliefs",
+    "Assyrian reliefs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eridu",
+   "tier": 3
+  },
+  {
+   "answer": "Lagash",
+   "tier": 3
+  },
+  {
+   "answer": "Umma",
+   "tier": 3
+  },
+  {
+   "answer": "Kish",
+   "tier": 3
+  },
+  {
+   "answer": "Nippur",
+   "tier": 3
+  },
+  {
+   "answer": "Larsa",
+   "tier": 3
+  },
+  {
+   "answer": "Isin",
+   "tier": 3
+  },
+  {
+   "answer": "Mari",
+   "tier": 3
+  },
+  {
+   "answer": "Ebla",
+   "tier": 3
+  },
+  {
+   "answer": "Ashur",
+   "aliases": [
+    "Assur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nimrud",
+   "aliases": [
+    "Kalhu",
+    "Calah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dur-Sharrukin",
+   "aliases": [
+    "Khorsabad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sippar",
+   "tier": 3
+  },
+  {
+   "answer": "Shuruppak",
+   "tier": 3
+  },
+  {
+   "answer": "Girsu",
+   "aliases": [
+    "Tello"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eshnunna",
+   "tier": 3
+  },
+  {
+   "answer": "Nuzi",
+   "tier": 3
+  },
+  {
+   "answer": "Tell Brak",
+   "tier": 3
+  },
+  {
+   "answer": "Jemdet Nasr",
+   "tier": 3
+  },
+  {
+   "answer": "Ubaid",
+   "aliases": [
+    "Ubaid period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uruk period",
+   "tier": 3
+  },
+  {
+   "answer": "Early Dynastic period",
+   "tier": 3
+  },
+  {
+   "answer": "Ur III",
+   "aliases": [
+    "Third Dynasty of Ur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Babylonian period",
+   "tier": 3
+  },
+  {
+   "answer": "Hurrians",
+   "aliases": [
+    "Mitanni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gutians",
+   "aliases": [
+    "Gutium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arameans",
+   "aliases": [
+    "Aramaic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akkadian language",
+   "aliases": [
+    "Sumerian language"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumerian King List",
+   "aliases": [
+    "King List"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stele of the Vultures",
+   "aliases": [
+    "Vulture Stele"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victory Stele of Naram-Sin",
+   "aliases": [
+    "Naram-Sin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black Obelisk",
+   "aliases": [
+    "Black Obelisk of Shalmaneser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taylor Prism",
+   "aliases": [
+    "Sennacherib's Prism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warka Vase",
+   "aliases": [
+    "Uruk Vase"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mask of Warka",
+   "aliases": [
+    "Lady of Uruk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ram in a Thicket",
+   "tier": 3
+  },
+  {
+   "answer": "Burney Relief",
+   "aliases": [
+    "Queen of the Night relief"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tell Asmar Hoard",
+   "aliases": [
+    "Tell Asmar statues",
+    "Worshipper statues"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion of Babylon",
+   "tier": 3
+  },
+  {
+   "answer": "Processional Way",
+   "tier": 3
+  },
+  {
+   "answer": "Etemenanki",
+   "tier": 3
+  },
+  {
+   "answer": "Esagila",
+   "tier": 3
+  },
+  {
+   "answer": "Eanna",
+   "tier": 3
+  },
+  {
+   "answer": "White Temple",
+   "tier": 3
+  },
+  {
+   "answer": "Rim-Sin",
+   "tier": 3
+  },
+  {
+   "answer": "Shulgi",
+   "tier": 3
+  },
+  {
+   "answer": "Naram-Sin of Akkad",
+   "tier": 3
+  },
+  {
+   "answer": "Rimush",
+   "tier": 3
+  },
+  {
+   "answer": "Manishtushu",
+   "tier": 3
+  },
+  {
+   "answer": "Lugalzagesi",
+   "tier": 3
+  },
+  {
+   "answer": "Eannatum",
+   "tier": 3
+  },
+  {
+   "answer": "Urukagina",
+   "aliases": [
+    "Uruinimgina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shamshi-Adad",
+   "aliases": [
+    "Shamshi-Adad I"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zimri-Lim",
+   "tier": 3
+  },
+  {
+   "answer": "Semiramis",
+   "aliases": [
+    "Shammuramat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sargon II",
+   "tier": 3
+  },
+  {
+   "answer": "Ashur-uballit",
+   "tier": 3
+  },
+  {
+   "answer": "Kudurru",
+   "aliases": [
+    "Boundary stones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumerian proverbs",
+   "aliases": [
+    "Proverbs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Instructions of Shuruppak",
+   "tier": 3
+  },
+  {
+   "answer": "Enuma Elish",
+   "tier": 3
+  },
+  {
+   "answer": "Atrahasis epic",
+   "tier": 3
+  },
+  {
+   "answer": "Descent of Inanna",
+   "tier": 3
+  },
+  {
+   "answer": "Lament for Ur",
+   "tier": 3
+  },
+  {
+   "answer": "Erra Epic",
+   "tier": 3
+  },
+  {
+   "answer": "Ea-nasir",
+   "aliases": [
+    "Complaint tablet",
+    "Complaint to Ea-nasir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gimil-Ninurta",
+   "aliases": [
+    "Poor Man of Nippur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dilmun",
+   "aliases": [
+    "Bahrain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magan",
+   "aliases": [
+    "Oman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meluhha",
+   "aliases": [
+    "Indus Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsh Arabs",
+   "aliases": [
+    "Marshes",
+    "Reed houses",
+    "Mudhif"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bitumen",
+   "aliases": [
+    "Tar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glass",
+   "aliases": [
+    "Glassmaking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wool",
+   "aliases": [
+    "Weaving",
+    "Textiles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Goats",
+    "Cattle",
+    "Donkeys"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Onagers",
+   "aliases": [
+    "Onager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kiln",
+   "aliases": [
+    "Kilns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lost-wax casting",
+   "aliases": [
+    "Lost wax"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arch",
+   "aliases": [
+    "Arches",
+    "Vault"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water clock",
+   "aliases": [
+    "Clepsydra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sundial",
+   "tier": 3
+  },
+  {
+   "answer": "Pi",
+   "aliases": [
+    "Babylonian pi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Square root of two",
+   "aliases": [
+    "YBC 7289"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pythagorean triples",
+   "tier": 3
+  },
+  {
+   "answer": "Saros cycle",
+   "aliases": [
+    "Eclipse prediction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venus tablet",
+   "aliases": [
+    "Venus Tablet of Ammisaduqa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omens",
+   "aliases": [
+    "Divination",
+    "Liver models",
+    "Haruspicy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dowry",
+   "aliases": [
+    "Bride price"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taxes",
+   "aliases": [
+    "Tribute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soldiers",
+   "aliases": [
+    "Army",
+    "Siege engines",
+    "Battering ram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Lachish",
+   "aliases": [
+    "Lachish reliefs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fall of Nineveh",
+   "tier": 3
+  },
+  {
+   "answer": "Fall of Babylon",
+   "tier": 3
+  },
+  {
+   "answer": "Persian conquest",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander the Great",
+   "aliases": [
+    "Alexander"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seleucids",
+   "aliases": [
+    "Seleucia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parthians",
+   "aliases": [
+    "Ctesiphon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Layard",
+   "aliases": [
+    "Austen Henry Layard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leonard Woolley",
+   "aliases": [
+    "Woolley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Rawlinson",
+   "aliases": [
+    "Rawlinson",
+    "Behistun Inscription"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Smith",
+   "aliases": [
+    "Flood tablet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Koldewey",
+   "aliases": [
+    "Koldewey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tell Halaf",
+   "aliases": [
+    "Halaf culture"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Samarra culture",
+   "tier": 4
+  },
+  {
+   "answer": "Hassuna culture",
+   "tier": 4
+  },
+  {
+   "answer": "Jarmo",
+   "tier": 4
+  },
+  {
+   "answer": "Kültepe",
+   "aliases": [
+    "Kanesh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tell Leilan",
+   "tier": 4
+  },
+  {
+   "answer": "Tell Hamoukar",
+   "tier": 4
+  },
+  {
+   "answer": "Ninevite 5",
+   "tier": 4
+  },
+  {
+   "answer": "Bad-tibira",
+   "tier": 4
+  },
+  {
+   "answer": "Larak",
+   "tier": 4
+  },
+  {
+   "answer": "Adab",
+   "tier": 4
+  },
+  {
+   "answer": "Kutha",
+   "tier": 4
+  },
+  {
+   "answer": "Borsippa",
+   "tier": 4
+  },
+  {
+   "answer": "Dur-Kurigalzu",
+   "tier": 4
+  },
+  {
+   "answer": "Tukulti-Ninurta",
+   "tier": 4
+  },
+  {
+   "answer": "Adad-nirari",
+   "tier": 4
+  },
+  {
+   "answer": "Ashur-dan",
+   "tier": 4
+  },
+  {
+   "answer": "Kurigalzu",
+   "tier": 4
+  },
+  {
+   "answer": "Ku-Baba",
+   "tier": 4
+  },
+  {
+   "answer": "Ubaid lizard figurines",
+   "aliases": [
+    "Lizard-headed figurines"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kushim",
+   "tier": 6,
+   "lore": "Perhaps the first person in history known by name: it appears on a clay record of barley from Uruk, about 5,000 years old."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pyramid",
+   "aliases": [
+    "Pharaoh",
+    "Sphinx"
+   ],
+   "reason": "That belongs to ancient Egypt, on the Nile."
+  },
+  {
+   "answer": "Marduk",
+   "aliases": [
+    "Enlil",
+    "Inanna",
+    "Ishtar"
+   ],
+   "reason": "That is a god or goddess, and the question asks for anything but."
+  }
+ ],
+ "section": "Ancient worlds"
+}

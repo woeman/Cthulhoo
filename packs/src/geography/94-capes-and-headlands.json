@@ -1,0 +1,2094 @@
+{
+ "id": "geography-capes-and-headlands",
+ "text": "Name a cape, point or headland.",
+ "category": "geography",
+ "flavor": "Where the land juts out into the swell, lighthouses blink and old ships went down. We remember every one.",
+ "rules": "Any real named cape, point, headland, promontory or \"head\" on a coast anywhere in the world.",
+ "answers": [
+  {
+   "answer": "Cape Horn",
+   "aliases": [
+    "Cape Hoorn",
+    "Cabo de Hornos",
+    "The Horn",
+    "Cape Horne"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape of Good Hope",
+   "aliases": [
+    "Good Hope",
+    "Cape Good Hope",
+    "Cape of Storms",
+    "Cabo da Boa Esperança"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape York",
+   "aliases": [
+    "Cape York Peninsula",
+    "Pajinka",
+    "Cape Yorke"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Byron",
+   "aliases": [
+    "Byron Bay headland",
+    "Cape Byron Lighthouse",
+    "Walgun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Cod",
+   "aliases": [
+    "Cap Cod",
+    "Cape Codd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Canaveral",
+   "aliases": [
+    "Cape Kennedy",
+    "Cape Canaveril",
+    "Cape Canavaral"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Land's End",
+   "aliases": [
+    "Land End"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Reinga",
+   "aliases": [
+    "Te Rerenga Wairua",
+    "Cape Rienga",
+    "Cape Reigna"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Leeuwin",
+   "aliases": [
+    "Cape Leuwin",
+    "Cape Lewin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cape Otway",
+   "aliases": [
+    "Cape Ottway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Schanck",
+   "aliases": [
+    "Cape Shanck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wilsons Promontory",
+   "aliases": [
+    "The Prom",
+    "Wilsons Prom",
+    "South Point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South East Cape",
+   "aliases": [
+    "South East Cape Tasmania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Pillar",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Raoul",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Hauy",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Grim",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Tribulation",
+   "aliases": [
+    "Cape Trib",
+    "Cape Tribulaton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Hillsborough",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Moreton",
+   "tier": 2
+  },
+  {
+   "answer": "Point Danger",
+   "aliases": [
+    "Point Danger Coolangatta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Hawke",
+   "tier": 2
+  },
+  {
+   "answer": "Smoky Cape",
+   "aliases": [
+    "Smokey Cape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugarloaf Point",
+   "tier": 2
+  },
+  {
+   "answer": "Nobbys Head",
+   "aliases": [
+    "Nobbys Beach headland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barrenjoey Head",
+   "aliases": [
+    "Barrenjoey Headland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Head",
+   "aliases": [
+    "North Head Manly",
+    "Car-rang-gel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Head",
+   "aliases": [
+    "South Head Sydney",
+    "Hornby Lighthouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ben Buckler",
+   "aliases": [
+    "Ben Buckler Point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mackenzies Point",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Solander",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Banks",
+   "tier": 2
+  },
+  {
+   "answer": "Inscription Point",
+   "aliases": [
+    "Inscription Point Kurnell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Point Perpendicular",
+   "tier": 2
+  },
+  {
+   "answer": "Cape St George",
+   "tier": 2
+  },
+  {
+   "answer": "Green Cape",
+   "aliases": [
+    "Green Cape Lighthouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Howe",
+   "tier": 2
+  },
+  {
+   "answer": "Point Hicks",
+   "aliases": [
+    "Cape Everard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Conran",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Nelson",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Bridgewater",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Jaffa",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Jervis",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Willoughby",
+   "tier": 2
+  },
+  {
+   "answer": "Cape du Couedic",
+   "aliases": [
+    "Cape de Couedic",
+    "Admirals Arch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Borda",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Spencer",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Catastrophe",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Naturaliste",
+   "aliases": [
+    "Cape Naturalist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Inscription",
+   "aliases": [
+    "Dirk Hartog",
+    "Dirk Hartog Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steep Point",
+   "aliases": [
+    "Steep Pt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North West Cape",
+   "aliases": [
+    "Exmouth Cape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Leveque",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Londonderry",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Arnhem",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Wessel",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Melville",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Bedford",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Flattery",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Sorell",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Bruny",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Wickham",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Wrath",
+   "tier": 2
+  },
+  {
+   "answer": "John o' Groats",
+   "aliases": [
+    "Dunnet Head"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard Point",
+   "aliases": [
+    "The Lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beachy Head",
+   "tier": 2
+  },
+  {
+   "answer": "Flamborough Head",
+   "tier": 2
+  },
+  {
+   "answer": "Spurn Head",
+   "aliases": [
+    "Spurn Point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Bees Head",
+   "tier": 2
+  },
+  {
+   "answer": "Mull of Kintyre",
+   "aliases": [
+    "Mull of Galloway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mizen Head",
+   "tier": 2
+  },
+  {
+   "answer": "Malin Head",
+   "tier": 2
+  },
+  {
+   "answer": "Slea Head",
+   "tier": 2
+  },
+  {
+   "answer": "Old Head of Kinsale",
+   "tier": 2
+  },
+  {
+   "answer": "Cap Gris-Nez",
+   "aliases": [
+    "Gris-Nez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pointe du Raz",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Finisterre",
+   "aliases": [
+    "Fisterra",
+    "Cabo Fisterra",
+    "Cape Finistère"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape St Vincent",
+   "aliases": [
+    "Cabo de São Vicente"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cabo da Roca",
+   "aliases": [
+    "Cape Roca",
+    "Cape Rocha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Trafalgar",
+   "aliases": [
+    "Cabo Trafalgar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock of Gibraltar",
+   "aliases": [
+    "Europa Point"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Matapan",
+   "aliases": [
+    "Cape Tainaron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Sounion",
+   "aliases": [
+    "Sounio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Passero",
+   "aliases": [
+    "Capo Passero"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Bon",
+   "aliases": [
+    "Cap Bon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Spartel",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Verde",
+   "aliases": [
+    "Cap-Vert",
+    "Cape Vert"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Agulhas",
+   "aliases": [
+    "Cabo das Agulhas",
+    "Cape Aghulas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Point",
+   "aliases": [
+    "Cape Point Lighthouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Guardafui",
+   "aliases": [
+    "Ras Asir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Comorin",
+   "aliases": [
+    "Kanyakumari",
+    "Kanniyakumari"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Dezhnev",
+   "aliases": [
+    "East Cape Russia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Chelyuskin",
+   "tier": 2
+  },
+  {
+   "answer": "Nordkapp",
+   "aliases": [
+    "North Cape",
+    "Nordkapp Norway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knivskjellodden",
+   "aliases": [
+    "Knivskjelodden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Farewell",
+   "aliases": [
+    "Farewell Spit",
+    "Kap Farvel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Palliser",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Kidnappers",
+   "tier": 2
+  },
+  {
+   "answer": "East Cape",
+   "aliases": [
+    "East Cape NZ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Foulwind",
+   "tier": 2
+  },
+  {
+   "answer": "Bluff",
+   "aliases": [
+    "Stirling Point",
+    "Bluff Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Brett",
+   "tier": 2
+  },
+  {
+   "answer": "Slope Point",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Columbia",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Race",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Spear",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Breton",
+   "aliases": [
+    "Cape Breton Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peggy's Cove",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Hatteras",
+   "aliases": [
+    "Cape Hateras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Fear",
+   "tier": 2
+  },
+  {
+   "answer": "Cape May",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Ann",
+   "tier": 2
+  },
+  {
+   "answer": "Montauk Point",
+   "tier": 2
+  },
+  {
+   "answer": "Point Reyes",
+   "aliases": [
+    "Point Reyes Lighthouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Point Conception",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Mendocino",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Flattery Washington",
+   "aliases": [
+    "Cape Flattery USA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Disappointment",
+   "tier": 2
+  },
+  {
+   "answer": "Point Barrow",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Prince of Wales",
+   "tier": 2
+  },
+  {
+   "answer": "Southernmost Point",
+   "aliases": [
+    "Southernmost Point Buoy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Sable",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Froward",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Frio",
+   "aliases": [
+    "Cabo Frio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cabo San Lucas",
+   "aliases": [
+    "Land's End Cabo",
+    "El Arco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Gracias a Dios",
+   "tier": 2
+  },
+  {
+   "answer": "Punta Gallinas",
+   "tier": 2
+  },
+  {
+   "answer": "Cape São Roque",
+   "aliases": [
+    "Cabo de São Roque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Branco",
+   "aliases": [
+    "Cabo Branco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Point Pedro",
+   "aliases": [
+    "Point Pedro Sri Lanka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dondra Head",
+   "aliases": [
+    "Dondra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Piai",
+   "aliases": [
+    "Tanjung Piai",
+    "Tanjung Piai Malaysia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Rachado",
+   "aliases": [
+    "Tanjung Tuan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Soya",
+   "aliases": [
+    "Soya Misaki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Ashizuri",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Muroto",
+   "tier": 2
+  },
+  {
+   "answer": "Cape Inubō",
+   "aliases": [
+    "Inubosaki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Eluanbi",
+   "aliases": [
+    "Oluanpi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Arid",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Le Grand",
+   "tier": 3
+  },
+  {
+   "answer": "Point Ann",
+   "aliases": [
+    "Point Ann WA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Riche",
+   "tier": 3
+  },
+  {
+   "answer": "Bald Head",
+   "aliases": [
+    "Bald Head Albany"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point D'Entrecasteaux",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Mentelle",
+   "aliases": [
+    "Mentelle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Peron",
+   "tier": 3
+  },
+  {
+   "answer": "Point Quobba",
+   "aliases": [
+    "Quobba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lambert",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Keraudren",
+   "aliases": [
+    "Keraudren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Domett",
+   "aliases": [
+    "Domett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Hotham",
+   "tier": 3
+  },
+  {
+   "answer": "Point Charles",
+   "aliases": [
+    "Charles Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Grenville",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Kimberley",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Grafton",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cleveland",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Upstart",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Gloucester",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Manifold",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Capricorn",
+   "tier": 3
+  },
+  {
+   "answer": "Bustard Head",
+   "tier": 3
+  },
+  {
+   "answer": "Double Island Point",
+   "aliases": [
+    "Double Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noosa Head",
+   "aliases": [
+    "Noosa Heads",
+    "Noosa headland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Cartwright",
+   "tier": 3
+  },
+  {
+   "answer": "Point Arkwright",
+   "tier": 3
+  },
+  {
+   "answer": "Burleigh Head",
+   "aliases": [
+    "Burleigh Heads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fingal Head",
+   "tier": 3
+  },
+  {
+   "answer": "Ballina Head",
+   "aliases": [
+    "Lighthouse Beach Ballina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Evans Head",
+   "tier": 3
+  },
+  {
+   "answer": "Yamba Point",
+   "tier": 3
+  },
+  {
+   "answer": "Woody Head",
+   "tier": 3
+  },
+  {
+   "answer": "Arrawarra Headland",
+   "tier": 3
+  },
+  {
+   "answer": "Crescent Head",
+   "tier": 3
+  },
+  {
+   "answer": "Tacking Point",
+   "aliases": [
+    "Tacking Point Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Plomer",
+   "tier": 3
+  },
+  {
+   "answer": "Birubi Point",
+   "tier": 3
+  },
+  {
+   "answer": "Tomaree Head",
+   "tier": 3
+  },
+  {
+   "answer": "Norah Head",
+   "aliases": [
+    "Norah Head Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wybung Head",
+   "tier": 3
+  },
+  {
+   "answer": "Crackneck Point",
+   "tier": 3
+  },
+  {
+   "answer": "Box Head",
+   "tier": 3
+  },
+  {
+   "answer": "West Head",
+   "aliases": [
+    "West Head Lookout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long Reef Point",
+   "tier": 3
+  },
+  {
+   "answer": "Dee Why Head",
+   "aliases": [
+    "Dee Why Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Fish Point",
+   "tier": 3
+  },
+  {
+   "answer": "Shelly Beach Headland",
+   "aliases": [
+    "Fairy Bower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dobroyd Head",
+   "tier": 3
+  },
+  {
+   "answer": "Middle Head",
+   "aliases": [
+    "Gubbuh Gubbuh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Georges Head",
+   "tier": 3
+  },
+  {
+   "answer": "Bradleys Head",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Macquaries Point",
+   "aliases": [
+    "Mrs Macquarie's Chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dawes Point",
+   "aliases": [
+    "Tar-ra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malabar Headland",
+   "aliases": [
+    "Boora Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Head",
+   "aliases": [
+    "Henry Head Battery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bass Point",
+   "tier": 3
+  },
+  {
+   "answer": "Blowhole Point",
+   "aliases": [
+    "Kiama Blowhole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crookhaven Heads",
+   "tier": 3
+  },
+  {
+   "answer": "Beecroft Head",
+   "aliases": [
+    "Beecroft Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Upright",
+   "tier": 3
+  },
+  {
+   "answer": "Mowarry Point",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Liptrap",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Paterson",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Woolamai",
+   "tier": 3
+  },
+  {
+   "answer": "The Nobbies",
+   "aliases": [
+    "Point Grant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Nepean",
+   "tier": 3
+  },
+  {
+   "answer": "Point Lonsdale",
+   "tier": 3
+  },
+  {
+   "answer": "Point Addis",
+   "tier": 3
+  },
+  {
+   "answer": "Split Point",
+   "aliases": [
+    "Split Point Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Patton",
+   "tier": 3
+  },
+  {
+   "answer": "Moonlight Head",
+   "tier": 3
+  },
+  {
+   "answer": "Point Ronald",
+   "tier": 3
+  },
+  {
+   "answer": "Point Danger Portland",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Northumberland",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Banks SA",
+   "aliases": [
+    "Cape Banks Lighthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Torrens",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Donington",
+   "aliases": [
+    "Donington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Labatt",
+   "tier": 3
+  },
+  {
+   "answer": "Head of Bight",
+   "aliases": [
+    "Head of the Bight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Nuyts",
+   "tier": 3
+  },
+  {
+   "answer": "Point Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Adieu",
+   "tier": 3
+  },
+  {
+   "answer": "Table Cape",
+   "tier": 3
+  },
+  {
+   "answer": "Rocky Cape",
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Nut",
+   "aliases": [
+    "The Nut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eddystone Point",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Tourville",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Frederick Hendrick",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Portland",
+   "aliases": [
+    "Portland Tasmania"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Deslacs",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Maria van Diemen",
+   "tier": 3
+  },
+  {
+   "answer": "North Cape NZ",
+   "aliases": [
+    "Otou",
+    "Surville Cliffs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Egmont",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Turnagain",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Campbell",
+   "tier": 3
+  },
+  {
+   "answer": "Kaikōura Peninsula",
+   "aliases": [
+    "Point Kean"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Godley Head",
+   "tier": 3
+  },
+  {
+   "answer": "Taiaroa Head",
+   "aliases": [
+    "Pukekura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nugget Point",
+   "aliases": [
+    "The Nuggets",
+    "Tokatā"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waipapa Point",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Saunders",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Rodney",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Colville",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Runaway",
+   "tier": 3
+  },
+  {
+   "answer": "Mahia Peninsula",
+   "aliases": [
+    "Table Cape NZ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castlepoint",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Terawhiti",
+   "tier": 3
+  },
+  {
+   "answer": "Pencarrow Head",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cross",
+   "aliases": [
+    "Cape Cross seals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lopez",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Three Points",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Palmas",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Mount",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Blanc",
+   "aliases": [
+    "Ras Nouadhibou",
+    "Cap Blanc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Bojador",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Juby",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Ghir",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Delgado",
+   "tier": 3
+  },
+  {
+   "answer": "Cape St Francis",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Recife",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Hangklip",
+   "tier": 3
+  },
+  {
+   "answer": "Ras Hafun",
+   "tier": 3
+  },
+  {
+   "answer": "Ras al Hadd",
+   "tier": 3
+  },
+  {
+   "answer": "Ras Musandam",
+   "tier": 3
+  },
+  {
+   "answer": "Ras Muhammad",
+   "aliases": [
+    "Ras Mohammed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Greco",
+   "aliases": [
+    "Cape Gkreko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Andreas",
+   "aliases": [
+    "Apostolos Andreas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Emine",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Kaliakra",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Tarkhankut",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Fiolent",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Arkona",
+   "tier": 3
+  },
+  {
+   "answer": "Skagen Odde",
+   "aliases": [
+    "Skagen point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoek van Holland",
+   "aliases": [
+    "Hook of Holland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cap de la Hague",
+   "tier": 3
+  },
+  {
+   "answer": "Pointe du Hoc",
+   "tier": 3
+  },
+  {
+   "answer": "Cap Fréhel",
+   "tier": 3
+  },
+  {
+   "answer": "Pointe Saint-Mathieu",
+   "tier": 3
+  },
+  {
+   "answer": "Cap Ferret",
+   "tier": 3
+  },
+  {
+   "answer": "Cap d'Antibes",
+   "tier": 3
+  },
+  {
+   "answer": "Cap Ferrat",
+   "aliases": [
+    "Saint-Jean-Cap-Ferrat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cap Corse",
+   "aliases": [
+    "Cape Corse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cap de Creus",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo de Gata",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo de Palos",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo de la Nao",
+   "aliases": [
+    "La Nao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Ortegal",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Peñas",
+   "aliases": [
+    "Peñas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponta de Sagres",
+   "aliases": [
+    "Sagres Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Espichel",
+   "tier": 3
+  },
+  {
+   "answer": "Ponta da Piedade",
+   "tier": 3
+  },
+  {
+   "answer": "Butt of Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Duncansby Head",
+   "tier": 3
+  },
+  {
+   "answer": "Rattray Head",
+   "tier": 3
+  },
+  {
+   "answer": "St Abb's Head",
+   "tier": 3
+  },
+  {
+   "answer": "Great Orme",
+   "tier": 3
+  },
+  {
+   "answer": "St David's Head",
+   "tier": 3
+  },
+  {
+   "answer": "Worm's Head",
+   "tier": 3
+  },
+  {
+   "answer": "Hartland Point",
+   "tier": 3
+  },
+  {
+   "answer": "Start Point",
+   "tier": 3
+  },
+  {
+   "answer": "Portland Bill",
+   "aliases": [
+    "Bill of Portland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Harry Rocks",
+   "aliases": [
+    "Handfast Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Needles",
+   "tier": 3
+  },
+  {
+   "answer": "Dungeness",
+   "tier": 3
+  },
+  {
+   "answer": "North Foreland",
+   "tier": 3
+  },
+  {
+   "answer": "Orford Ness",
+   "tier": 3
+  },
+  {
+   "answer": "Ness Point",
+   "aliases": [
+    "Lowestoft Ness"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blakeney Point",
+   "tier": 3
+  },
+  {
+   "answer": "Hook Head",
+   "tier": 3
+  },
+  {
+   "answer": "Howth Head",
+   "tier": 3
+  },
+  {
+   "answer": "Bray Head",
+   "tier": 3
+  },
+  {
+   "answer": "Loop Head",
+   "tier": 3
+  },
+  {
+   "answer": "Erris Head",
+   "tier": 3
+  },
+  {
+   "answer": "Fair Head",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Clear",
+   "aliases": [
+    "Cape Clear Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Maleas",
+   "aliases": [
+    "Malea",
+    "Cape Malea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Spatha",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lefkatas",
+   "aliases": [
+    "Lefkada cape"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capo Vaticano",
+   "tier": 3
+  },
+  {
+   "answer": "Capo Miseno",
+   "tier": 3
+  },
+  {
+   "answer": "Punta Campanella",
+   "tier": 3
+  },
+  {
+   "answer": "Capo Spartivento",
+   "aliases": [
+    "Spartivento"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capo Santa Maria di Leuca",
+   "aliases": [
+    "Santa Maria di Leuca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capo Testa",
+   "tier": 3
+  },
+  {
+   "answer": "Capo Caccia",
+   "tier": 3
+  },
+  {
+   "answer": "Capo Carbonara",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lindesnes",
+   "tier": 3
+  },
+  {
+   "answer": "Kinnarodden",
+   "aliases": [
+    "Cape Nordkinn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Kanin",
+   "aliases": [
+    "Kanin Nos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Fligely",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lopatka",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Navarin",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lisburne",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Krusenstern",
+   "tier": 3
+  },
+  {
+   "answer": "Point Hope",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Saint Elias",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Mudge",
+   "tier": 3
+  },
+  {
+   "answer": "Point Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Blanco",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Perpetua",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Arago",
+   "tier": 3
+  },
+  {
+   "answer": "Point Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Point Lobos",
+   "tier": 3
+  },
+  {
+   "answer": "Point Loma",
+   "tier": 3
+  },
+  {
+   "answer": "Point Sur",
+   "tier": 3
+  },
+  {
+   "answer": "Point Dume",
+   "tier": 3
+  },
+  {
+   "answer": "Point Fermin",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Lookout",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Charles",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Henry",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Henlopen",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Elizabeth Maine",
+   "aliases": [
+    "Portland Head Light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "West Quoddy Head",
+   "aliases": [
+    "Quoddy Head"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point Judith",
+   "tier": 3
+  },
+  {
+   "answer": "Sandy Hook",
+   "tier": 3
+  },
+  {
+   "answer": "Cape San Blas",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Florida",
+   "aliases": [
+    "Bill Baggs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Romano",
+   "tier": 3
+  },
+  {
+   "answer": "Point Pelee",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Chidley",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Bauld",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Bonavista",
+   "tier": 3
+  },
+  {
+   "answer": "Cape St Mary's",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Gaspé",
+   "aliases": [
+    "Gaspé"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape North",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Sable Island",
+   "aliases": [
+    "Cape Sable Nova Scotia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Catoche",
+   "tier": 3
+  },
+  {
+   "answer": "Punta Mala",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Corrientes",
+   "tier": 3
+  },
+  {
+   "answer": "Cape San Antonio",
+   "aliases": [
+    "Cabo San Antonio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Maisí",
+   "tier": 3
+  },
+  {
+   "answer": "Point Galera",
+   "aliases": [
+    "Galera Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Blanco Peru",
+   "tier": 3
+  },
+  {
+   "answer": "Punta Pariñas",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Vírgenes",
+   "aliases": [
+    "Cape Virgins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punta del Este",
+   "tier": 3
+  },
+  {
+   "answer": "Cabo Polonio",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Santa Marta Grande",
+   "tier": 3
+  },
+  {
+   "answer": "Cape São Tomé",
+   "aliases": [
+    "Cabo de São Tomé"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Mondego",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Negrais",
+   "aliases": [
+    "Negrais"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Cà Mau",
+   "aliases": [
+    "Ca Mau",
+    "Mũi Cà Mau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Engaño",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Bojeador",
+   "tier": 3
+  },
+  {
+   "answer": "Tanjung Datu",
+   "tier": 3
+  },
+  {
+   "answer": "Cape York Greenland",
+   "aliases": [
+    "Kap York"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Adare",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Evans",
+   "aliases": [
+    "Evans Antarctica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Royds",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Crozier",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Denison",
+   "aliases": [
+    "Commonwealth Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Hallett",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Washington",
+   "aliases": [
+    "Washington Antarctica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hut Point",
+   "aliases": [
+    "Hut Point Peninsula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Morris Jesup",
+   "aliases": [
+    "Kap Morris Jesup"
+   ],
+   "tier": 6,
+   "lore": "The northern tip of Greenland, once thought the most northerly land on Earth. Peary named it in 1900 after the banker who paid for his voyages."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cape",
+   "aliases": [
+    "Point",
+    "Headland",
+    "Peninsula",
+    "Coast",
+    "Cliff",
+    "Beach"
+   ],
+   "reason": "Which one? The deep wants a named point of land."
+  },
+  {
+   "answer": "Cape Town",
+   "reason": "That is a city named after a cape. Which cape stands nearby?"
+  },
+  {
+   "answer": "Superman's cape",
+   "aliases": [
+    "Cloak",
+    "Batman's cape",
+    "Cape costume"
+   ],
+   "reason": "That cape is for wearing. The deep wants one of land."
+  }
+ ],
+ "section": "Landforms and places"
+}

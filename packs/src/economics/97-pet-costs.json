@@ -1,0 +1,706 @@
+{
+ "id": "economics-pet-costs",
+ "text": "Name something you have to pay for when you own a pet.",
+ "category": "misc",
+ "flavor": "Pets are free, said nobody ever. The thing in the deep tank eats a lot, and it is still growing.",
+ "rules": "Anything that costs money when you have a pet, from food and the vet to toys, gear and care.",
+ "answers": [
+  {
+   "answer": "Food",
+   "aliases": [
+    "Pet food",
+    "Dog food",
+    "Cat food",
+    "Fish food",
+    "Bird seed",
+    "Kibble",
+    "Biscuits",
+    "Dry food",
+    "Tinned food",
+    "Wet food",
+    "Meat",
+    "Bones",
+    "Dog biscuits",
+    "Cat biscuits",
+    "Fod",
+    "Pet fod"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vet",
+   "aliases": [
+    "Vet bills",
+    "Vet visits",
+    "Veterinarian",
+    "Vet check",
+    "Check-up",
+    "Checkups",
+    "Vets",
+    "Vet fees",
+    "Vetinarian",
+    "Vet bill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vaccinations",
+   "aliases": [
+    "Vaccines",
+    "Vaccine",
+    "Shots",
+    "Injections",
+    "Needles",
+    "Boosters",
+    "Vacinations",
+    "Vaccinatons",
+    "Jabs",
+    "C5",
+    "F3"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "Toy",
+    "Dog toys",
+    "Cat toys",
+    "Chew toys",
+    "Balls",
+    "Squeaky toys",
+    "Ball",
+    "Tennis balls",
+    "Rope toy",
+    "Kong",
+    "Toyz"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Dog bed",
+    "Cat bed",
+    "Pet bed",
+    "Blanket",
+    "Blankets",
+    "Cushion",
+    "Basket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Collar",
+   "aliases": [
+    "Collars",
+    "Lead",
+    "Leash",
+    "Harness",
+    "Dog lead",
+    "Coller",
+    "Leesh",
+    "Name tag",
+    "ID tag",
+    "Tag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Registration",
+   "aliases": [
+    "Rego",
+    "Council registration",
+    "Pet registration",
+    "Dog registration",
+    "Council rego",
+    "Licence",
+    "License",
+    "Registraton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Microchip",
+   "aliases": [
+    "Microchipping",
+    "Chip",
+    "Microchiping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desexing",
+   "aliases": [
+    "Neutering",
+    "Spaying",
+    "Desex",
+    "Getting fixed",
+    "Spay",
+    "Neuter",
+    "Desexed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flea treatment",
+   "aliases": [
+    "Flea",
+    "Fleas",
+    "Flea collar",
+    "Flea medicine",
+    "Flea and tick",
+    "Tick treatment",
+    "Ticks",
+    "Frontline",
+    "NexGard",
+    "Bravecto",
+    "Advocate",
+    "Flee treatment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Worming",
+   "aliases": [
+    "Worming tablets",
+    "Wormer",
+    "Worm tablets",
+    "Heartworm",
+    "Heartworm tablets",
+    "Dewormer",
+    "Drontal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pet insurance",
+   "aliases": [
+    "Insurance",
+    "Pet insurence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grooming",
+   "aliases": [
+    "Groomer",
+    "Dog grooming",
+    "Haircut",
+    "Dog wash",
+    "Clipping",
+    "Nail clipping",
+    "Bath",
+    "Shampoo",
+    "Pet shampoo",
+    "Brush",
+    "Grooming brush",
+    "Groming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kennel",
+   "aliases": [
+    "Kennels",
+    "Boarding",
+    "Cattery",
+    "Pet hotel",
+    "Pet sitter",
+    "Pet sitting",
+    "Dog sitter",
+    "Boarding kennel",
+    "Kenel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog walker",
+   "aliases": [
+    "Dog walking",
+    "Walker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Training",
+   "aliases": [
+    "Puppy school",
+    "Obedience classes",
+    "Dog training",
+    "Trainer",
+    "Puppy classes",
+    "Obedience school"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Litter",
+   "aliases": [
+    "Cat litter",
+    "Kitty litter",
+    "Litter box",
+    "Litter tray",
+    "Kitty litter tray",
+    "Liter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cage",
+   "aliases": [
+    "Hutch",
+    "Rabbit hutch",
+    "Bird cage",
+    "Enclosure",
+    "Pen",
+    "Crate",
+    "Dog crate",
+    "Playpen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tank",
+   "aliases": [
+    "Fish tank",
+    "Aquarium",
+    "Filter",
+    "Fish tank filter",
+    "Heater",
+    "Tank heater",
+    "Gravel",
+    "Pump",
+    "Air pump",
+    "Akwarium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowl",
+   "aliases": [
+    "Food bowl",
+    "Water bowl",
+    "Bowls",
+    "Dog bowl",
+    "Feeder",
+    "Water dispenser",
+    "Bowll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treats",
+   "aliases": [
+    "Dog treats",
+    "Cat treats",
+    "Snacks",
+    "Chews",
+    "Dentastix",
+    "Rawhide",
+    "Liver treats",
+    "Treets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Medication",
+    "Tablets",
+    "Pills",
+    "Antibiotics",
+    "Ear drops",
+    "Eye drops",
+    "Pain relief"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surgery",
+   "aliases": [
+    "Operation",
+    "Emergency vet",
+    "Emergency",
+    "Vet hospital",
+    "Animal hospital",
+    "X-ray",
+    "X-rays",
+    "Blood tests"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Teeth cleaning",
+    "Dental",
+    "Dental care",
+    "Toothbrush",
+    "Dog toothpaste"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buying the pet",
+   "aliases": [
+    "Adoption fee",
+    "Adoption",
+    "Breeder",
+    "Pet shop",
+    "Price of the pet",
+    "Purchase price",
+    "RSPCA adoption fee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fence",
+   "aliases": [
+    "Fencing",
+    "Dog door",
+    "Pet door",
+    "Cat flap",
+    "Gate",
+    "Pet gate",
+    "Cat run",
+    "Catio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scratching post",
+   "aliases": [
+    "Scratcher",
+    "Cat tree",
+    "Cat scratcher",
+    "Cat tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poo bags",
+   "aliases": [
+    "Doggy bags",
+    "Dog poo bags",
+    "Poop bags",
+    "Pooper scooper",
+    "Poo bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothes",
+   "aliases": [
+    "Dog coat",
+    "Jumper",
+    "Dog jumper",
+    "Raincoat",
+    "Booties",
+    "Costume",
+    "Pet costume"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car seat",
+   "aliases": [
+    "Pet carrier",
+    "Carrier",
+    "Travel crate",
+    "Car harness",
+    "Seat cover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaning",
+   "aliases": [
+    "Carpet cleaner",
+    "Odour remover",
+    "Cleaning products",
+    "Stain remover",
+    "Vacuum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Funeral",
+   "aliases": [
+    "Cremation",
+    "Pet cremation",
+    "Burial",
+    "Pet funeral"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Driving to the vet",
+    "Taxi",
+    "Pet taxi",
+    "Transport"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hay",
+   "aliases": [
+    "Straw",
+    "Sawdust",
+    "Bedding",
+    "Wood shavings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saddle",
+   "aliases": [
+    "Bridle",
+    "Horse float",
+    "Stable",
+    "Farrier",
+    "Horse shoes",
+    "Paddock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perch",
+   "aliases": [
+    "Bird toys",
+    "Mirror",
+    "Swing",
+    "Cuttlebone",
+    "Seed bell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamp",
+   "aliases": [
+    "Heat lamp",
+    "UV light",
+    "Reptile light",
+    "Basking light",
+    "Heat mat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Live food",
+   "aliases": [
+    "Crickets",
+    "Mealworms",
+    "Mice",
+    "Frozen mice",
+    "Insects"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pet sitter app",
+   "aliases": [
+    "Pet camera",
+    "Pet cam",
+    "GPS tracker",
+    "Tracker",
+    "AirTag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pet passport",
+   "aliases": [
+    "Quarantine",
+    "Pet flights",
+    "Pet travel",
+    "Export permit",
+    "Import permit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Behaviourist",
+   "aliases": [
+    "Pet psychologist",
+    "Animal behaviourist",
+    "Behaviorist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Physio",
+   "aliases": [
+    "Hydrotherapy",
+    "Pet physio",
+    "Acupuncture",
+    "Massage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Special diet",
+   "aliases": [
+    "Prescription food",
+    "Allergy food",
+    "Vitamins",
+    "Supplements",
+    "Fish oil",
+    "Joint supplements"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muzzle",
+   "aliases": [
+    "Head halter",
+    "Gentle leader"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shows",
+   "aliases": [
+    "Dog shows",
+    "Pet shows",
+    "Entry fees",
+    "Competitions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dog park fees",
+   "aliases": [
+    "Doggy daycare",
+    "Daycare",
+    "Doggie daycare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Repairs",
+   "aliases": [
+    "Chewed furniture",
+    "Chewed shoes",
+    "Broken things",
+    "Damage",
+    "Garden damage",
+    "New couch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pet bond",
+   "aliases": [
+    "Pet rent",
+    "Pet deposit",
+    "Extra rent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pet portrait",
+   "aliases": [
+    "Pet photos",
+    "Photoshoot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Birthday party",
+   "aliases": [
+    "Pet birthday cake",
+    "Puppuccino",
+    "Pupcake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water conditioner",
+   "aliases": [
+    "Water test kit",
+    "Dechlorinator",
+    "Water treatment"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electricity",
+   "aliases": [
+    "Power bill",
+    "Heating",
+    "Air conditioning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fish plants",
+   "aliases": [
+    "Aquarium plants",
+    "Ornaments",
+    "Tank decorations",
+    "Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wheel",
+   "aliases": [
+    "Hamster wheel",
+    "Exercise wheel",
+    "Hamster ball",
+    "Tunnels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pet stairs",
+   "aliases": [
+    "Ramp",
+    "Dog ramp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wound collar",
+   "aliases": [
+    "Cone",
+    "Cone of shame",
+    "Buster collar",
+    "E-collar",
+    "Elizabethan collar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agistment",
+   "aliases": [
+    "Horse agistment"
+   ],
+   "tier": 6,
+   "lore": "Agistment is paying to keep your horse or other animal on someone else's land. It is often one of the biggest costs of owning a horse."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Love",
+   "aliases": [
+    "Cuddles",
+    "Hugs",
+    "Pats"
+   ],
+   "reason": "those are free (luckily)"
+  },
+  {
+   "answer": "Pet",
+   "aliases": [
+    "Dog",
+    "Cat"
+   ],
+   "reason": "that's the pet itself; what does it cost you?"
+  }
+ ],
+ "section": "Everyday economics"
+}

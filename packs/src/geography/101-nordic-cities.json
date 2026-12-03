@@ -1,0 +1,1403 @@
+{
+ "id": "geography-nordic-cities",
+ "text": "Name a city or town in a Nordic country.",
+ "category": "geography",
+ "flavor": "Long white nights, longer dark ones, and harbours where the cold sea knocks on painted wooden doors.",
+ "rules": "Any real city or town in Norway, Sweden, Denmark, Finland or Iceland, or in the Faroe Islands, Greenland or Åland.",
+ "answers": [
+  {
+   "answer": "Stockholm",
+   "aliases": [
+    "Stokholm",
+    "Stockholme",
+    "Stockhom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oslo",
+   "aliases": [
+    "Olso",
+    "Osloe",
+    "Christiania",
+    "Kristiania"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Copenhagen",
+   "aliases": [
+    "Kobenhavn",
+    "Copenhagan",
+    "Coppenhagen",
+    "Copenhaggen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Helsinki",
+   "aliases": [
+    "Helsinky",
+    "Helsingfors",
+    "Helsinkki"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Reykjavík",
+   "aliases": [
+    "Reykjavic",
+    "Rekjavik",
+    "Reykyavik",
+    "Reykavik"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bergen",
+   "aliases": [
+    "Bergan",
+    "Bergin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gothenburg",
+   "aliases": [
+    "Göteborg",
+    "Gothenberg",
+    "Gotenburg",
+    "Goeteborg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Malmö",
+   "aliases": [
+    "Malmoe",
+    "Malmoh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aarhus",
+   "aliases": [
+    "Århus",
+    "Arrhus",
+    "Aarhuus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Odense",
+   "aliases": [
+    "Odensee",
+    "Odence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aalborg",
+   "aliases": [
+    "Ålborg",
+    "Aalburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Esbjerg",
+   "aliases": [
+    "Esbierg",
+    "Esberg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roskilde",
+   "aliases": [
+    "Roskild",
+    "Roskilda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helsingør",
+   "aliases": [
+    "Elsinore",
+    "Helsingoer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Billund",
+   "aliases": [
+    "Bilund"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trondheim",
+   "aliases": [
+    "Trondhiem",
+    "Trondhjem",
+    "Nidaros"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stavanger",
+   "aliases": [
+    "Stavenger",
+    "Stavangar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tromsø",
+   "aliases": [
+    "Tromsoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ålesund",
+   "aliases": [
+    "Aalesund"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kristiansand",
+   "aliases": [
+    "Kristiansands",
+    "Christiansand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drammen",
+   "aliases": [
+    "Dramen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bodø",
+   "aliases": [
+    "Bodoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lillehammer",
+   "aliases": [
+    "Lilehammer",
+    "Lillehamer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narvik",
+   "aliases": [
+    "Narvick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammerfest",
+   "aliases": [
+    "Hamerfest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kirkenes",
+   "aliases": [
+    "Kirkines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Longyearbyen",
+   "aliases": [
+    "Longyear",
+    "Longyerbyen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fredrikstad",
+   "aliases": [
+    "Fredrickstad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uppsala",
+   "aliases": [
+    "Upsala",
+    "Uppsalla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Västerås",
+   "aliases": [
+    "Vesteras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Örebro",
+   "aliases": [
+    "Oerebro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Linköping",
+   "aliases": [
+    "Linkoeping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norrköping",
+   "aliases": [
+    "Norrkoeping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helsingborg",
+   "aliases": [
+    "Helsingburg",
+    "Hälsingborg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jönköping",
+   "aliases": [
+    "Joenkoeping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umeå",
+   "aliases": [
+    "Umeaa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lund",
+   "aliases": [
+    "Lund Sweden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiruna",
+   "aliases": [
+    "Kirruna",
+    "Kiruna Sweden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luleå",
+   "aliases": [
+    "Luleaa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Visby",
+   "aliases": [
+    "Visbee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gävle",
+   "aliases": [
+    "Gaevle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sundsvall",
+   "aliases": [
+    "Sundsval"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Östersund",
+   "tier": 2
+  },
+  {
+   "answer": "Karlstad",
+   "aliases": [
+    "Carlstad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kalmar",
+   "aliases": [
+    "Calmar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Espoo",
+   "aliases": [
+    "Espo",
+    "Esbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tampere",
+   "aliases": [
+    "Tamperre",
+    "Tammerfors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vantaa",
+   "aliases": [
+    "Vanta",
+    "Vanda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turku",
+   "aliases": [
+    "Turko",
+    "Åbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oulu",
+   "aliases": [
+    "Ulu",
+    "Uleåborg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rovaniemi",
+   "aliases": [
+    "Rovanemi",
+    "Rovaniemmi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lahti",
+   "aliases": [
+    "Lahtie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jyväskylä",
+   "aliases": [
+    "Jyvaskylae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kuopio",
+   "aliases": [
+    "Kupio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porvoo",
+   "aliases": [
+    "Borgå",
+    "Porvo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Savonlinna",
+   "aliases": [
+    "Savonlina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Akureyri",
+   "aliases": [
+    "Akureyi",
+    "Akureiri",
+    "Akureri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kópavogur",
+   "tier": 2
+  },
+  {
+   "answer": "Hafnarfjörður",
+   "aliases": [
+    "Hafnarfjodur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vík",
+   "aliases": [
+    "Vík í Mýrdal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Húsavík",
+   "tier": 2
+  },
+  {
+   "answer": "Tórshavn",
+   "aliases": [
+    "Thorshavn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nuuk",
+   "aliases": [
+    "Godthåb",
+    "Nook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ilulissat",
+   "aliases": [
+    "Ilulisat",
+    "Jakobshavn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mariehamn",
+   "aliases": [
+    "Maarianhamina",
+    "Marieham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Randers",
+   "aliases": [
+    "Randers Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kolding",
+   "aliases": [
+    "Kolding Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horsens",
+   "aliases": [
+    "Horsens Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vejle",
+   "aliases": [
+    "Veile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herning",
+   "aliases": [
+    "Hearning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silkeborg",
+   "aliases": [
+    "Silkeburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Næstved",
+   "tier": 3
+  },
+  {
+   "answer": "Fredericia",
+   "aliases": [
+    "Fredricia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viborg",
+   "aliases": [
+    "Viborg Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Køge",
+   "aliases": [
+    "Koege"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holstebro",
+   "aliases": [
+    "Holstebro Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slagelse",
+   "aliases": [
+    "Slagelsee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hillerød",
+   "aliases": [
+    "Hilleroed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Svendborg",
+   "aliases": [
+    "Svendburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sønderborg",
+   "tier": 3
+  },
+  {
+   "answer": "Hjørring",
+   "tier": 3
+  },
+  {
+   "answer": "Frederikshavn",
+   "aliases": [
+    "Fredrikshavn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skagen",
+   "aliases": [
+    "Skaw",
+    "Skagan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ribe",
+   "aliases": [
+    "Ribe Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nyborg",
+   "aliases": [
+    "Nyborg Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rønne",
+   "aliases": [
+    "Roenne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ebeltoft",
+   "aliases": [
+    "Ebeltoft Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grenaa",
+   "aliases": [
+    "Grenå"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haderslev",
+   "aliases": [
+    "Haderslev Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aabenraa",
+   "aliases": [
+    "Åbenrå"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tønder",
+   "tier": 3
+  },
+  {
+   "answer": "Thisted",
+   "aliases": [
+    "Thisted Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skive",
+   "aliases": [
+    "Skive Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nykøbing Falster",
+   "aliases": [
+    "Nykøbing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandnes",
+   "aliases": [
+    "Sandness"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sarpsborg",
+   "aliases": [
+    "Sarpsburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skien",
+   "aliases": [
+    "Skeen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arendal",
+   "aliases": [
+    "Arendahl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tønsberg",
+   "aliases": [
+    "Toensberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moss",
+   "aliases": [
+    "Moss Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haugesund",
+   "aliases": [
+    "Haugesund Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandefjord",
+   "aliases": [
+    "Sandefjord Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Larvik",
+   "aliases": [
+    "Larvick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halden",
+   "aliases": [
+    "Halden Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamar",
+   "aliases": [
+    "Hamar Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gjøvik",
+   "tier": 3
+  },
+  {
+   "answer": "Molde",
+   "aliases": [
+    "Molde Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kristiansund",
+   "aliases": [
+    "Kristiansund Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harstad",
+   "aliases": [
+    "Harstad Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alta",
+   "aliases": [
+    "Alta Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lillestrøm",
+   "tier": 3
+  },
+  {
+   "answer": "Kongsberg",
+   "aliases": [
+    "Kongsburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Røros",
+   "tier": 3
+  },
+  {
+   "answer": "Geiranger",
+   "aliases": [
+    "Geirangerfjord"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flåm",
+   "tier": 3
+  },
+  {
+   "answer": "Honningsvåg",
+   "tier": 3
+  },
+  {
+   "answer": "Vadsø",
+   "tier": 3
+  },
+  {
+   "answer": "Vardø",
+   "tier": 3
+  },
+  {
+   "answer": "Svolvær",
+   "tier": 3
+  },
+  {
+   "answer": "Reine",
+   "aliases": [
+    "Reine Lofoten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mo i Rana",
+   "tier": 3
+  },
+  {
+   "answer": "Steinkjer",
+   "aliases": [
+    "Steinkjer Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elverum",
+   "aliases": [
+    "Elverum Norway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hønefoss",
+   "tier": 3
+  },
+  {
+   "answer": "Halmstad",
+   "aliases": [
+    "Halmstad Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borås",
+   "tier": 3
+  },
+  {
+   "answer": "Eskilstuna",
+   "aliases": [
+    "Eskilstunna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Södertälje",
+   "tier": 3
+  },
+  {
+   "answer": "Karlskrona",
+   "aliases": [
+    "Carlskrona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Växjö",
+   "aliases": [
+    "Vaexjoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kristianstad",
+   "aliases": [
+    "Christianstad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trollhättan",
+   "tier": 3
+  },
+  {
+   "answer": "Uddevalla",
+   "aliases": [
+    "Udevalla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falun",
+   "aliases": [
+    "Falun Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borlänge",
+   "tier": 3
+  },
+  {
+   "answer": "Skellefteå",
+   "tier": 3
+  },
+  {
+   "answer": "Örnsköldsvik",
+   "tier": 3
+  },
+  {
+   "answer": "Härnösand",
+   "tier": 3
+  },
+  {
+   "answer": "Nyköping",
+   "tier": 3
+  },
+  {
+   "answer": "Motala",
+   "aliases": [
+    "Motala Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trelleborg",
+   "aliases": [
+    "Treleborg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ystad",
+   "aliases": [
+    "Ystad Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Landskrona",
+   "aliases": [
+    "Landscrona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kungsbacka",
+   "aliases": [
+    "Kungsbaka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Varberg",
+   "aliases": [
+    "Varberg Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mölndal",
+   "tier": 3
+  },
+  {
+   "answer": "Solna",
+   "aliases": [
+    "Solna Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sigtuna",
+   "aliases": [
+    "Sigtunna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norrtälje",
+   "tier": 3
+  },
+  {
+   "answer": "Mora",
+   "aliases": [
+    "Mora Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jokkmokk",
+   "aliases": [
+    "Jockmock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gällivare",
+   "tier": 3
+  },
+  {
+   "answer": "Haparanda",
+   "aliases": [
+    "Haparanda Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strömstad",
+   "tier": 3
+  },
+  {
+   "answer": "Marstrand",
+   "aliases": [
+    "Marstrand Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vadstena",
+   "aliases": [
+    "Vadstena Sweden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pori",
+   "aliases": [
+    "Björneborg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joensuu",
+   "aliases": [
+    "Joensu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lappeenranta",
+   "aliases": [
+    "Lappenranta",
+    "Villmanstrand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vaasa",
+   "aliases": [
+    "Vasa",
+    "Vaasa Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kotka",
+   "aliases": [
+    "Kotka Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hämeenlinna",
+   "aliases": [
+    "Tavastehus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kouvola",
+   "aliases": [
+    "Kouvola Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mikkeli",
+   "aliases": [
+    "St Michel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rauma",
+   "aliases": [
+    "Raumo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kokkola",
+   "aliases": [
+    "Gamlakarleby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seinäjoki",
+   "tier": 3
+  },
+  {
+   "answer": "Kajaani",
+   "aliases": [
+    "Kajana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kemi",
+   "aliases": [
+    "Kemi Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tornio",
+   "aliases": [
+    "Torneå"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hanko",
+   "aliases": [
+    "Hangö"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Naantali",
+   "aliases": [
+    "Nådendal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kerava",
+   "aliases": [
+    "Kerava Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lohja",
+   "aliases": [
+    "Lojo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salo",
+   "aliases": [
+    "Salo Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inari",
+   "aliases": [
+    "Enare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivalo",
+   "aliases": [
+    "Ivalo Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sodankylä",
+   "tier": 3
+  },
+  {
+   "answer": "Kittilä",
+   "tier": 3
+  },
+  {
+   "answer": "Levi",
+   "aliases": [
+    "Levi Finland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saariselkä",
+   "tier": 3
+  },
+  {
+   "answer": "Reykjanesbær",
+   "aliases": [
+    "Keflavík"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garðabær",
+   "tier": 3
+  },
+  {
+   "answer": "Mosfellsbær",
+   "tier": 3
+  },
+  {
+   "answer": "Selfoss",
+   "aliases": [
+    "Selfoss Iceland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ísafjörður",
+   "tier": 3
+  },
+  {
+   "answer": "Egilsstaðir",
+   "tier": 3
+  },
+  {
+   "answer": "Höfn",
+   "tier": 3
+  },
+  {
+   "answer": "Seyðisfjörður",
+   "tier": 3
+  },
+  {
+   "answer": "Stykkishólmur",
+   "tier": 3
+  },
+  {
+   "answer": "Hveragerði",
+   "tier": 3
+  },
+  {
+   "answer": "Borgarnes",
+   "aliases": [
+    "Borgarnes Iceland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vestmannaeyjar",
+   "aliases": [
+    "Heimaey",
+    "Westman Islands town"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siglufjörður",
+   "tier": 3
+  },
+  {
+   "answer": "Dalvík",
+   "tier": 3
+  },
+  {
+   "answer": "Grindavík",
+   "tier": 3
+  },
+  {
+   "answer": "Klaksvík",
+   "tier": 3
+  },
+  {
+   "answer": "Runavík",
+   "tier": 3
+  },
+  {
+   "answer": "Sisimiut",
+   "aliases": [
+    "Holsteinsborg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qaqortoq",
+   "aliases": [
+    "Julianehåb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tasiilaq",
+   "aliases": [
+    "Ammassalik"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aasiaat",
+   "aliases": [
+    "Egedesminde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangerlussuaq",
+   "aliases": [
+    "Søndre Strømfjord"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qaanaaq",
+   "aliases": [
+    "Thule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kautokeino",
+   "aliases": [
+    "Guovdageaidnu"
+   ],
+   "tier": 6,
+   "lore": "A town on the Finnmark plateau in Norway's far north where most people speak Northern Sámi. It is a heartland of reindeer herding and Sámi culture."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Scandinavia",
+   "aliases": [
+    "Nordic",
+    "Lapland",
+    "Lofoten",
+    "Jutland",
+    "Zealand",
+    "Funen"
+   ],
+   "reason": "A region or an island, not a town. Name a city in it."
+  },
+  {
+   "answer": "Norway",
+   "aliases": [
+    "Sweden",
+    "Denmark",
+    "Finland",
+    "Iceland"
+   ],
+   "reason": "A country, not a city. Name one of its towns."
+  },
+  {
+   "answer": "Asgard",
+   "aliases": [
+    "Valhalla",
+    "Arendelle",
+    "Midgard"
+   ],
+   "reason": "A place from myth or a film. The deep wants a real town."
+  },
+  {
+   "answer": "Saint Petersburg",
+   "aliases": [
+    "St Petersburg",
+    "Tallinn",
+    "Riga",
+    "Hamburg",
+    "Amsterdam",
+    "Edinburgh"
+   ],
+   "reason": "A city near the north, but not in a Nordic country."
+  }
+ ],
+ "section": "Landforms and places"
+}

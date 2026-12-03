@@ -1,0 +1,606 @@
+{
+ "id": "geography-brazilian-cities",
+ "text": "Name a city in Brazil.",
+ "category": "geography",
+ "flavor": "Carnival drums carry a long way underwater. The deep has learned to dance to them, badly.",
+ "rules": "Any real city or large town in Brazil, with or without accents.",
+ "answers": [
+  {
+   "answer": "Rio de Janeiro",
+   "aliases": [
+    "Rio",
+    "Rio de Janero",
+    "Rio de Janiero",
+    "Rio de Janerio"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "São Paulo",
+   "aliases": [
+    "Sao Paolo",
+    "San Paulo",
+    "Sampa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brasília",
+   "aliases": [
+    "Brazilia",
+    "Brazillia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Salvador",
+   "aliases": [
+    "Salvador da Bahia",
+    "Salvadore"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Manaus",
+   "aliases": [
+    "Manaos",
+    "Manous"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fortaleza",
+   "aliases": [
+    "Fortalesa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Recife",
+   "aliases": [
+    "Resife"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Belo Horizonte",
+   "aliases": [
+    "BH",
+    "Belo Horisonte",
+    "Bello Horizonte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curitiba",
+   "aliases": [
+    "Curitiva",
+    "Curitba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porto Alegre",
+   "aliases": [
+    "Porto Allegre",
+    "Porto Alegra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belém",
+   "aliases": [
+    "Bellem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florianópolis",
+   "aliases": [
+    "Floripa",
+    "Florianapolis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Natal",
+   "tier": 2
+  },
+  {
+   "answer": "Goiânia",
+   "aliases": [
+    "Goyania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Campinas",
+   "aliases": [
+    "Campinos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santos",
+   "tier": 2
+  },
+  {
+   "answer": "Foz do Iguaçu",
+   "aliases": [
+    "Iguazu",
+    "Foz",
+    "Foz de Iguazu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paraty",
+   "aliases": [
+    "Parati"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Búzios",
+   "aliases": [
+    "Armação dos Búzios"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Niterói",
+   "aliases": [
+    "Niteroy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maceió",
+   "aliases": [
+    "Masseio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "João Pessoa",
+   "tier": 2
+  },
+  {
+   "answer": "Vitória",
+   "tier": 2
+  },
+  {
+   "answer": "São Luís",
+   "aliases": [
+    "Sao Luiz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teresina",
+   "tier": 2
+  },
+  {
+   "answer": "Cuiabá",
+   "tier": 2
+  },
+  {
+   "answer": "Campo Grande",
+   "tier": 2
+  },
+  {
+   "answer": "Aracaju",
+   "tier": 2
+  },
+  {
+   "answer": "Porto Velho",
+   "tier": 2
+  },
+  {
+   "answer": "Macapá",
+   "tier": 2
+  },
+  {
+   "answer": "Boa Vista",
+   "tier": 2
+  },
+  {
+   "answer": "Palmas",
+   "tier": 2
+  },
+  {
+   "answer": "Rio Branco",
+   "tier": 2
+  },
+  {
+   "answer": "Ouro Preto",
+   "tier": 2
+  },
+  {
+   "answer": "Petrópolis",
+   "tier": 2
+  },
+  {
+   "answer": "Guarulhos",
+   "tier": 3
+  },
+  {
+   "answer": "São Gonçalo",
+   "tier": 3
+  },
+  {
+   "answer": "Duque de Caxias",
+   "aliases": [
+    "Caxias"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nova Iguaçu",
+   "tier": 3
+  },
+  {
+   "answer": "São Bernardo do Campo",
+   "aliases": [
+    "Sao Bernardo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Santo André",
+   "tier": 3
+  },
+  {
+   "answer": "Osasco",
+   "tier": 3
+  },
+  {
+   "answer": "Ribeirão Preto",
+   "tier": 3
+  },
+  {
+   "answer": "Sorocaba",
+   "tier": 3
+  },
+  {
+   "answer": "São José dos Campos",
+   "tier": 3
+  },
+  {
+   "answer": "Uberlândia",
+   "tier": 3
+  },
+  {
+   "answer": "Contagem",
+   "tier": 3
+  },
+  {
+   "answer": "Juiz de Fora",
+   "tier": 3
+  },
+  {
+   "answer": "Joinville",
+   "tier": 3
+  },
+  {
+   "answer": "Londrina",
+   "tier": 3
+  },
+  {
+   "answer": "Maringá",
+   "tier": 3
+  },
+  {
+   "answer": "Caxias do Sul",
+   "tier": 3
+  },
+  {
+   "answer": "Pelotas",
+   "tier": 3
+  },
+  {
+   "answer": "Feira de Santana",
+   "tier": 3
+  },
+  {
+   "answer": "Jaboatão dos Guararapes",
+   "aliases": [
+    "Jaboatao"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olinda",
+   "tier": 3
+  },
+  {
+   "answer": "Campina Grande",
+   "tier": 3
+  },
+  {
+   "answer": "Mossoró",
+   "tier": 3
+  },
+  {
+   "answer": "Caruaru",
+   "tier": 3
+  },
+  {
+   "answer": "Petrolina",
+   "tier": 3
+  },
+  {
+   "answer": "Ilhéus",
+   "tier": 3
+  },
+  {
+   "answer": "Porto Seguro",
+   "tier": 3
+  },
+  {
+   "answer": "Vila Velha",
+   "tier": 3
+  },
+  {
+   "answer": "Serra",
+   "tier": 3
+  },
+  {
+   "answer": "Santarém",
+   "tier": 3
+  },
+  {
+   "answer": "Blumenau",
+   "tier": 3
+  },
+  {
+   "answer": "Itajaí",
+   "tier": 3
+  },
+  {
+   "answer": "Balneário Camboriú",
+   "aliases": [
+    "Camboriu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ponta Grossa",
+   "tier": 3
+  },
+  {
+   "answer": "Cascavel",
+   "tier": 3
+  },
+  {
+   "answer": "Gramado",
+   "tier": 3
+  },
+  {
+   "answer": "Bonito",
+   "tier": 3
+  },
+  {
+   "answer": "Jericoacoara",
+   "aliases": [
+    "Jeri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anápolis",
+   "tier": 3
+  },
+  {
+   "answer": "Montes Claros",
+   "tier": 3
+  },
+  {
+   "answer": "Diamantina",
+   "tier": 3
+  },
+  {
+   "answer": "Tiradentes",
+   "tier": 3
+  },
+  {
+   "answer": "Angra dos Reis",
+   "aliases": [
+    "Angra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volta Redonda",
+   "tier": 3
+  },
+  {
+   "answer": "Campos dos Goytacazes",
+   "aliases": [
+    "Campos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piracicaba",
+   "tier": 3
+  },
+  {
+   "answer": "Jundiaí",
+   "tier": 3
+  },
+  {
+   "answer": "Bauru",
+   "tier": 3
+  },
+  {
+   "answer": "São José do Rio Preto",
+   "tier": 3
+  },
+  {
+   "answer": "Santa Maria",
+   "tier": 3
+  },
+  {
+   "answer": "Chapecó",
+   "tier": 3
+  },
+  {
+   "answer": "Dourados",
+   "tier": 3
+  },
+  {
+   "answer": "Imperatriz",
+   "tier": 3
+  },
+  {
+   "answer": "Marabá",
+   "tier": 3
+  },
+  {
+   "answer": "Parintins",
+   "tier": 3
+  },
+  {
+   "answer": "Arapiraca",
+   "tier": 3
+  },
+  {
+   "answer": "Juazeiro do Norte",
+   "aliases": [
+    "Juazeiro"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sobral",
+   "tier": 4
+  },
+  {
+   "answer": "Crato",
+   "tier": 4
+  },
+  {
+   "answer": "Lençóis",
+   "tier": 4
+  },
+  {
+   "answer": "Itabuna",
+   "tier": 4
+  },
+  {
+   "answer": "Vitória da Conquista",
+   "tier": 4
+  },
+  {
+   "answer": "Governador Valadares",
+   "tier": 4
+  },
+  {
+   "answer": "Ipatinga",
+   "tier": 4
+  },
+  {
+   "answer": "Uberaba",
+   "tier": 4
+  },
+  {
+   "answer": "Franca",
+   "tier": 4
+  },
+  {
+   "answer": "Presidente Prudente",
+   "tier": 4
+  },
+  {
+   "answer": "Araraquara",
+   "tier": 4
+  },
+  {
+   "answer": "São Carlos",
+   "tier": 4
+  },
+  {
+   "answer": "Taubaté",
+   "tier": 4
+  },
+  {
+   "answer": "Novo Hamburgo",
+   "tier": 4
+  },
+  {
+   "answer": "Passo Fundo",
+   "tier": 4
+  },
+  {
+   "answer": "Rio Grande",
+   "tier": 4
+  },
+  {
+   "answer": "Guarapuava",
+   "tier": 4
+  },
+  {
+   "answer": "Rondonópolis",
+   "tier": 4
+  },
+  {
+   "answer": "Sinop",
+   "tier": 4
+  },
+  {
+   "answer": "Altamira",
+   "tier": 4
+  },
+  {
+   "answer": "Tabatinga",
+   "tier": 4
+  },
+  {
+   "answer": "Corumbá",
+   "tier": 4
+  },
+  {
+   "answer": "Ji-Paraná",
+   "tier": 4
+  },
+  {
+   "answer": "Parnaíba",
+   "tier": 4
+  },
+  {
+   "answer": "Fordlândia",
+   "tier": 5
+  },
+  {
+   "answer": "Brasileia",
+   "tier": 6,
+   "lore": "A small town in Acre state on the Bolivian border. Its name is spelt almost the same as the national capital's."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Buenos Aires",
+   "aliases": [
+    "Montevideo",
+    "Lima"
+   ],
+   "reason": "A South American capital, but not in Brazil."
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "Amazonia"
+   ],
+   "reason": "A river and rainforest, not a city."
+  },
+  {
+   "answer": "Copacabana",
+   "aliases": [
+    "Ipanema"
+   ],
+   "reason": "A famous beach suburb of a city, not a city itself."
+  }
+ ],
+ "section": "Landforms and places"
+}

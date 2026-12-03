@@ -1,0 +1,982 @@
+{
+ "id": "ethics-un-agencies",
+ "text": "Name a United Nations agency, body or programme.",
+ "category": "history",
+ "flavor": "Blue flags, many languages, one very long table. Even the ocean floor has a treaty, and a committee.",
+ "rules": "Any UN organ, specialised agency, fund, programme, court, commission or office, past or present, by name or initials.",
+ "answers": [
+  {
+   "answer": "UNICEF",
+   "aliases": [
+    "United Nations Children's Fund",
+    "United Nations International Children's Emergency Fund",
+    "Unisef"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "WHO",
+   "aliases": [
+    "World Health Organization",
+    "World Health Organisation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "UNESCO",
+   "aliases": [
+    "United Nations Educational, Scientific and Cultural Organization",
+    "Unesko"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Security Council",
+   "aliases": [
+    "UN Security Council",
+    "UNSC",
+    "United Nations Security Council",
+    "Security Counsel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "General Assembly",
+   "aliases": [
+    "UN General Assembly",
+    "UNGA",
+    "United Nations General Assembly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "UNHCR",
+   "aliases": [
+    "UN Refugee Agency",
+    "United Nations High Commissioner for Refugees",
+    "Refugee agency"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "World Food Programme",
+   "aliases": [
+    "WFP",
+    "World Food Program",
+    "UN World Food Programme"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peacekeepers",
+   "aliases": [
+    "UN peacekeeping",
+    "Peacekeeping",
+    "Blue Helmets",
+    "Department of Peace Operations"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "International Court of Justice",
+   "aliases": [
+    "ICJ",
+    "World Court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Secretariat",
+   "aliases": [
+    "UN Secretariat",
+    "Secretary-General",
+    "UN Secretary-General"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Economic and Social Council",
+   "aliases": [
+    "ECOSOC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trusteeship Council",
+   "tier": 2
+  },
+  {
+   "answer": "International Monetary Fund",
+   "aliases": [
+    "IMF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "World Bank",
+   "aliases": [
+    "World Bank Group",
+    "IBRD",
+    "International Bank for Reconstruction and Development"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food and Agriculture Organization",
+   "aliases": [
+    "FAO",
+    "Food and Agriculture Organisation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Labour Organization",
+   "aliases": [
+    "ILO",
+    "International Labor Organization",
+    "International Labour Organisation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Maritime Organization",
+   "aliases": [
+    "IMO",
+    "International Maritime Organisation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Civil Aviation Organization",
+   "aliases": [
+    "ICAO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Telecommunication Union",
+   "aliases": [
+    "ITU"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Universal Postal Union",
+   "aliases": [
+    "UPU"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "World Meteorological Organization",
+   "aliases": [
+    "WMO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "World Intellectual Property Organization",
+   "aliases": [
+    "WIPO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Atomic Energy Agency",
+   "aliases": [
+    "IAEA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UN Development Programme",
+   "aliases": [
+    "UNDP",
+    "United Nations Development Programme"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UN Environment Programme",
+   "aliases": [
+    "UNEP",
+    "UN Environment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UN Population Fund",
+   "aliases": [
+    "UNFPA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UN Women",
+   "tier": 2
+  },
+  {
+   "answer": "UNAIDS",
+   "aliases": [
+    "Joint United Nations Programme on HIV/AIDS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UN-Habitat",
+   "tier": 2
+  },
+  {
+   "answer": "UNRWA",
+   "aliases": [
+    "UN Relief and Works Agency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Human Rights Council",
+   "aliases": [
+    "UN Human Rights Council",
+    "UNHRC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Office of the High Commissioner for Human Rights",
+   "aliases": [
+    "OHCHR",
+    "High Commissioner for Human Rights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "OCHA",
+   "aliases": [
+    "Office for the Coordination of Humanitarian Affairs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UNCTAD",
+   "aliases": [
+    "UN Conference on Trade and Development"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IPCC",
+   "aliases": [
+    "Intergovernmental Panel on Climate Change"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UNFCCC",
+   "aliases": [
+    "UN Framework Convention on Climate Change",
+    "COP",
+    "Conference of the Parties"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UN Tourism",
+   "aliases": [
+    "World Tourism Organization",
+    "UNWTO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "International Fund for Agricultural Development",
+   "aliases": [
+    "IFAD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UNIDO",
+   "aliases": [
+    "UN Industrial Development Organization"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "League of Nations",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The League came before the UN and closed in 1946, but it was the UN's ancestor. Fair enough."
+    }
+   ]
+  },
+  {
+   "answer": "UN Office on Drugs and Crime",
+   "aliases": [
+    "UNODC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office for Disaster Risk Reduction",
+   "aliases": [
+    "UNDRR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office for Outer Space Affairs",
+   "aliases": [
+    "UNOOSA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Volunteers",
+   "aliases": [
+    "UNV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UNITAR",
+   "aliases": [
+    "UN Institute for Training and Research"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN University",
+   "aliases": [
+    "UNU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Capital Development Fund",
+   "aliases": [
+    "UNCDF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office for Project Services",
+   "aliases": [
+    "UNOPS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UNICRI",
+   "tier": 3
+  },
+  {
+   "answer": "UNIDIR",
+   "aliases": [
+    "UN Institute for Disarmament Research"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UNRISD",
+   "tier": 3
+  },
+  {
+   "answer": "UN Office for Disarmament Affairs",
+   "aliases": [
+    "UNODA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Department of Political and Peacebuilding Affairs",
+   "aliases": [
+    "DPPA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Department of Economic and Social Affairs",
+   "aliases": [
+    "DESA",
+    "UN DESA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Department of Global Communications",
+   "aliases": [
+    "DGC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Statistics Division",
+   "aliases": [
+    "UN Statistical Commission"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peacebuilding Commission",
+   "aliases": [
+    "Peacebuilding Fund"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Central Emergency Response Fund",
+   "aliases": [
+    "CERF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Global Compact",
+   "tier": 3
+  },
+  {
+   "answer": "UN Democracy Fund",
+   "aliases": [
+    "UNDEF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UNOSAT",
+   "tier": 3
+  },
+  {
+   "answer": "International Trade Centre",
+   "aliases": [
+    "ITC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Finance Corporation",
+   "aliases": [
+    "IFC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Development Association",
+   "aliases": [
+    "IDA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Multilateral Investment Guarantee Agency",
+   "aliases": [
+    "MIGA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ICSID",
+   "aliases": [
+    "International Centre for Settlement of Investment Disputes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Law Commission",
+   "aliases": [
+    "ILC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Residual Mechanism for Criminal Tribunals",
+   "aliases": [
+    "IRMCT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Criminal Tribunal for the former Yugoslavia",
+   "aliases": [
+    "ICTY"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Criminal Tribunal for Rwanda",
+   "aliases": [
+    "ICTR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Special Court for Sierra Leone",
+   "tier": 3
+  },
+  {
+   "answer": "International Tribunal for the Law of the Sea",
+   "aliases": [
+    "ITLOS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commission on the Limits of the Continental Shelf",
+   "aliases": [
+    "CLCS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commission on the Status of Women",
+   "aliases": [
+    "CSW"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commission for Social Development",
+   "tier": 3
+  },
+  {
+   "answer": "Commission on Narcotic Drugs",
+   "aliases": [
+    "CND"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commission on Sustainable Development",
+   "aliases": [
+    "High-level Political Forum",
+    "HLPF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commission on Population and Development",
+   "tier": 3
+  },
+  {
+   "answer": "UN Forum on Forests",
+   "tier": 3
+  },
+  {
+   "answer": "Permanent Forum on Indigenous Issues",
+   "aliases": [
+    "UNPFII"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Committee on the Rights of the Child",
+   "aliases": [
+    "CRC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Human Rights Committee",
+   "tier": 3
+  },
+  {
+   "answer": "Committee against Torture",
+   "aliases": [
+    "CAT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CEDAW Committee",
+   "aliases": [
+    "Committee on the Elimination of Discrimination against Women"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Economic Commission for Europe",
+   "aliases": [
+    "UNECE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Economic Commission for Africa",
+   "aliases": [
+    "UNECA",
+    "ECA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Economic Commission for Latin America and the Caribbean",
+   "aliases": [
+    "ECLAC",
+    "CEPAL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Economic and Social Commission for Asia and the Pacific",
+   "aliases": [
+    "ESCAP",
+    "UNESCAP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Economic and Social Commission for Western Asia",
+   "aliases": [
+    "ESCWA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Interim Force in Lebanon",
+   "aliases": [
+    "UNIFIL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Truce Supervision Organization",
+   "aliases": [
+    "UNTSO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Military Observer Group in India and Pakistan",
+   "aliases": [
+    "UNMOGIP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Peacekeeping Force in Cyprus",
+   "aliases": [
+    "UNFICYP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Disengagement Observer Force",
+   "aliases": [
+    "UNDOF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Mission in South Sudan",
+   "aliases": [
+    "UNMISS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MINUSCA",
+   "tier": 3
+  },
+  {
+   "answer": "MONUSCO",
+   "tier": 3
+  },
+  {
+   "answer": "MINURSO",
+   "tier": 3
+  },
+  {
+   "answer": "UNMIK",
+   "tier": 3
+  },
+  {
+   "answer": "UN Transitional Administration in East Timor",
+   "aliases": [
+    "UNTAET"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Transitional Authority in Cambodia",
+   "aliases": [
+    "UNTAC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Assistance Mission in Afghanistan",
+   "aliases": [
+    "UNAMA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Mine Action Service",
+   "aliases": [
+    "UNMAS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Command",
+   "aliases": [
+    "United Nations Command"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Relief and Rehabilitation Administration",
+   "aliases": [
+    "UNRRA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Emergency Force",
+   "aliases": [
+    "UNEF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Operation in the Congo",
+   "aliases": [
+    "ONUC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Joint Staff Pension Fund",
+   "aliases": [
+    "UNJSPF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Postal Administration",
+   "aliases": [
+    "UNPA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Library",
+   "aliases": [
+    "Dag Hammarskjöld Library"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office at Geneva",
+   "aliases": [
+    "UNOG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office at Vienna",
+   "aliases": [
+    "UNOV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office at Nairobi",
+   "aliases": [
+    "UNON"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Codex Alimentarius Commission",
+   "aliases": [
+    "Codex Alimentarius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "World Health Assembly",
+   "aliases": [
+    "WHA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Agency for Research on Cancer",
+   "aliases": [
+    "IARC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pan American Health Organization",
+   "aliases": [
+    "PAHO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Narcotics Control Board",
+   "aliases": [
+    "INCB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "World Trade Organization",
+   "aliases": [
+    "WTO"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The WTO works closely with the UN but is not officially part of it. Near enough."
+    }
+   ]
+  },
+  {
+   "answer": "International Organization for Migration",
+   "aliases": [
+    "IOM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green Climate Fund",
+   "aliases": [
+    "GCF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Global Environment Facility",
+   "aliases": [
+    "GEF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Ocean Decade",
+   "aliases": [
+    "Decade of Ocean Science"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Special Rapporteur",
+   "aliases": [
+    "Special Rapporteurs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Ombudsman",
+   "tier": 3
+  },
+  {
+   "answer": "Office of Internal Oversight Services",
+   "aliases": [
+    "OIOS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Military Staff Committee",
+   "tier": 3
+  },
+  {
+   "answer": "Disarmament Commission",
+   "aliases": [
+    "Conference on Disarmament"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Counter-Terrorism Committee",
+   "aliases": [
+    "Office of Counter-Terrorism",
+    "UNOCT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UN Office for Partnerships",
+   "tier": 3
+  },
+  {
+   "answer": "Executive Office of the Secretary-General",
+   "aliases": [
+    "EOSG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intergovernmental Oceanographic Commission",
+   "aliases": [
+    "IOC-UNESCO",
+    "IOC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "World Heritage Committee",
+   "aliases": [
+    "World Heritage Centre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "International Bureau of Education",
+   "aliases": [
+    "IBE"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "International Institute for Educational Planning",
+   "aliases": [
+    "IIEP"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "UNSCEAR",
+   "tier": 4
+  },
+  {
+   "answer": "UN Atomic Energy Commission",
+   "tier": 4
+  },
+  {
+   "answer": "UN War Crimes Commission",
+   "tier": 4
+  },
+  {
+   "answer": "International Seabed Authority",
+   "aliases": [
+    "ISA"
+   ],
+   "tier": 6,
+   "lore": "Based in Kingston, Jamaica, the ISA controls mining of the deep seabed beyond any nation's waters, which the Law of the Sea calls the common heritage of mankind."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "NATO",
+   "aliases": [
+    "European Union",
+    "Red Cross"
+   ],
+   "reason": "important international groups, but not part of the UN"
+  },
+  {
+   "answer": "Greenpeace",
+   "aliases": [
+    "Amnesty International",
+    "Oxfam"
+   ],
+   "reason": "famous NGOs, not UN bodies"
+  }
+ ],
+ "section": "Society"
+}

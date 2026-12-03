@@ -1,0 +1,1018 @@
+{
+ "id": "law-us-federal-agencies",
+ "text": "Name a US federal government agency or department.",
+ "category": "misc",
+ "flavor": "Three letters on a jacket, a badge in a wallet, a file in a cabinet at the bottom of the sea.",
+ "rules": "Any current or former US federal department, agency, bureau, service or commission, by its name or initials.",
+ "answers": [
+  {
+   "answer": "FBI",
+   "aliases": [
+    "Federal Bureau of Investigation",
+    "The Bureau"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "CIA",
+   "aliases": [
+    "Central Intelligence Agency",
+    "The Agency"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "NASA",
+   "aliases": [
+    "National Aeronautics and Space Administration"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "IRS",
+   "aliases": [
+    "Internal Revenue Service"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "FDA",
+   "aliases": [
+    "Food and Drug Administration"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "CDC",
+   "aliases": [
+    "Centers for Disease Control and Prevention",
+    "Centres for Disease Control",
+    "Centers for Disease Control"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "NSA",
+   "aliases": [
+    "National Security Agency"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Secret Service",
+   "aliases": [
+    "United States Secret Service",
+    "USSS"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Department of Defense",
+   "aliases": [
+    "Pentagon",
+    "DoD",
+    "Defense Department",
+    "Department of War"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "EPA",
+   "aliases": [
+    "Environmental Protection Agency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DEA",
+   "aliases": [
+    "Drug Enforcement Administration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ATF",
+   "aliases": [
+    "Bureau of Alcohol, Tobacco, Firearms and Explosives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FEMA",
+   "aliases": [
+    "Federal Emergency Management Agency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FAA",
+   "aliases": [
+    "Federal Aviation Administration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FCC",
+   "aliases": [
+    "Federal Communications Commission"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SEC",
+   "aliases": [
+    "Securities and Exchange Commission"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FTC",
+   "aliases": [
+    "Federal Trade Commission"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TSA",
+   "aliases": [
+    "Transportation Security Administration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "USPS",
+   "aliases": [
+    "United States Postal Service",
+    "Postal Service",
+    "US Mail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NIH",
+   "aliases": [
+    "National Institutes of Health"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NOAA",
+   "aliases": [
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "National Weather Service",
+   "aliases": [
+    "NWS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "National Park Service",
+   "aliases": [
+    "NPS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ICE",
+   "aliases": [
+    "Immigration and Customs Enforcement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CBP",
+   "aliases": [
+    "Customs and Border Protection",
+    "Border Patrol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DHS",
+   "aliases": [
+    "Department of Homeland Security",
+    "Homeland Security"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Federal Reserve",
+   "aliases": [
+    "The Fed",
+    "Federal Reserve System"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "State Department",
+   "aliases": [
+    "Department of State"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treasury",
+   "aliases": [
+    "Department of the Treasury",
+    "US Treasury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Justice",
+   "aliases": [
+    "DOJ",
+    "Justice Department"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Education",
+   "aliases": [
+    "Education Department"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Energy",
+   "aliases": [
+    "DOE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Agriculture",
+   "aliases": [
+    "USDA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Labor",
+   "aliases": [
+    "Labor Department",
+    "Department of Labour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Commerce",
+   "aliases": [
+    "Commerce Department"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Transportation",
+   "aliases": [
+    "DOT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of the Interior",
+   "aliases": [
+    "Interior Department"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Veterans Affairs",
+   "aliases": [
+    "VA",
+    "Veterans Affairs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Health and Human Services",
+   "aliases": [
+    "HHS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Department of Housing and Urban Development",
+   "aliases": [
+    "HUD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "US Marshals",
+   "aliases": [
+    "US Marshals Service",
+    "United States Marshals",
+    "Marshals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coast Guard",
+   "aliases": [
+    "US Coast Guard",
+    "USCG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Census Bureau",
+   "aliases": [
+    "US Census Bureau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Social Security Administration",
+   "aliases": [
+    "SSA",
+    "Social Security"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peace Corps",
+   "tier": 2
+  },
+  {
+   "answer": "Smithsonian",
+   "aliases": [
+    "Smithsonian Institution"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Library of Congress",
+   "tier": 2
+  },
+  {
+   "answer": "US Mint",
+   "aliases": [
+    "United States Mint",
+    "The Mint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NTSB",
+   "aliases": [
+    "National Transportation Safety Board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "FDIC",
+   "aliases": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amtrak",
+   "tier": 2
+  },
+  {
+   "answer": "USGS",
+   "aliases": [
+    "United States Geological Survey",
+    "Geological Survey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Forest Service",
+   "aliases": [
+    "Forest Service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fish and Wildlife Service",
+   "aliases": [
+    "US Fish and Wildlife Service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Land Management",
+   "aliases": [
+    "BLM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Indian Affairs",
+   "aliases": [
+    "BIA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Prisons",
+   "aliases": [
+    "Federal Bureau of Prisons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Engraving and Printing",
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Labor Statistics",
+   "aliases": [
+    "BLS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureau of Economic Analysis",
+   "aliases": [
+    "BEA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NHTSA",
+   "aliases": [
+    "National Highway Traffic Safety Administration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "OSHA",
+   "aliases": [
+    "Occupational Safety and Health Administration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Small Business Administration",
+   "aliases": [
+    "SBA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Election Commission",
+   "aliases": [
+    "FEC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Labor Relations Board",
+   "aliases": [
+    "NLRB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consumer Financial Protection Bureau",
+   "aliases": [
+    "CFPB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consumer Product Safety Commission",
+   "aliases": [
+    "CPSC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuclear Regulatory Commission",
+   "aliases": [
+    "NRC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FERC",
+   "aliases": [
+    "Federal Energy Regulatory Commission"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CFTC",
+   "aliases": [
+    "Commodity Futures Trading Commission"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Office of Personnel Management",
+   "aliases": [
+    "OPM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "General Services Administration",
+   "aliases": [
+    "GSA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Archives",
+   "aliases": [
+    "NARA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Government Accountability Office",
+   "aliases": [
+    "GAO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Congressional Budget Office",
+   "aliases": [
+    "CBO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Office of Management and Budget",
+   "aliases": [
+    "OMB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "USAID",
+   "aliases": [
+    "US Agency for International Development"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DARPA",
+   "aliases": [
+    "Defense Advanced Research Projects Agency"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Science Foundation",
+   "aliases": [
+    "NSF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Endowment for the Arts",
+   "aliases": [
+    "NEA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Endowment for the Humanities",
+   "aliases": [
+    "NEH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corporation for Public Broadcasting",
+   "aliases": [
+    "CPB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tennessee Valley Authority",
+   "aliases": [
+    "TVA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Army Corps of Engineers",
+   "aliases": [
+    "US Army Corps of Engineers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Guard",
+   "tier": 3
+  },
+  {
+   "answer": "US Army",
+   "aliases": [
+    "Army"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Navy",
+   "aliases": [
+    "Navy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Air Force",
+   "aliases": [
+    "Air Force"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Marine Corps",
+   "aliases": [
+    "Marines",
+    "Marine Corps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Space Force",
+   "aliases": [
+    "US Space Force"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NGA",
+   "aliases": [
+    "National Geospatial-Intelligence Agency"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NRO",
+   "aliases": [
+    "National Reconnaissance Office"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DIA",
+   "aliases": [
+    "Defense Intelligence Agency"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Office of the Director of National Intelligence",
+   "aliases": [
+    "ODNI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Security Council",
+   "aliases": [
+    "NSC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cybersecurity and Infrastructure Security Agency",
+   "aliases": [
+    "CISA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Citizenship and Immigration Services",
+   "aliases": [
+    "USCIS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Highway Administration",
+   "aliases": [
+    "FHWA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Railroad Administration",
+   "aliases": [
+    "FRA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Transit Administration",
+   "aliases": [
+    "FTA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Housing Administration",
+   "aliases": [
+    "FHA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fannie Mae",
+   "aliases": [
+    "Federal National Mortgage Association"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freddie Mac",
+   "aliases": [
+    "Federal Home Loan Mortgage Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Export-Import Bank",
+   "aliases": [
+    "Ex-Im Bank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Medicare",
+   "aliases": [
+    "Centers for Medicare and Medicaid Services",
+    "CMS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indian Health Service",
+   "tier": 3
+  },
+  {
+   "answer": "Office of the Comptroller of the Currency",
+   "aliases": [
+    "OCC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Institute of Standards and Technology",
+   "aliases": [
+    "NIST"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Cancer Institute",
+   "tier": 3
+  },
+  {
+   "answer": "Patent and Trademark Office",
+   "aliases": [
+    "USPTO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copyright Office",
+   "aliases": [
+    "US Copyright Office"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Food and Nutrition Service",
+   "tier": 3
+  },
+  {
+   "answer": "National Hurricane Center",
+   "tier": 3
+  },
+  {
+   "answer": "US Fish Commission",
+   "tier": 3
+  },
+  {
+   "answer": "National Park Police",
+   "aliases": [
+    "US Park Police"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capitol Police",
+   "aliases": [
+    "US Capitol Police"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Supreme Court Police",
+   "tier": 3
+  },
+  {
+   "answer": "Office of Special Counsel",
+   "tier": 3
+  },
+  {
+   "answer": "Federal Mediation and Conciliation Service",
+   "tier": 3
+  },
+  {
+   "answer": "Selective Service",
+   "aliases": [
+    "Selective Service System"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AmeriCorps",
+   "tier": 3
+  },
+  {
+   "answer": "Voice of America",
+   "aliases": [
+    "VOA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Federal Prison Industries",
+   "aliases": [
+    "UNICOR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonneville Power Administration",
+   "tier": 3
+  },
+  {
+   "answer": "Government Publishing Office",
+   "aliases": [
+    "Government Printing Office",
+    "GPO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Architect of the Capitol",
+   "tier": 3
+  },
+  {
+   "answer": "Botanic Garden",
+   "aliases": [
+    "United States Botanic Garden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Works Progress Administration",
+   "aliases": [
+    "WPA"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Civilian Conservation Corps",
+   "aliases": [
+    "CCC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Atomic Energy Commission",
+   "aliases": [
+    "AEC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Interstate Commerce Commission",
+   "aliases": [
+    "ICC"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Civil Aeronautics Board",
+   "tier": 4
+  },
+  {
+   "answer": "Immigration and Naturalization Service",
+   "aliases": [
+    "INS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Office of Strategic Services",
+   "aliases": [
+    "OSS"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "National Recovery Administration",
+   "aliases": [
+    "NRA"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freedmen's Bureau",
+   "aliases": [
+    "Bureau of Refugees, Freedmen, and Abandoned Lands"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bureau of Prohibition",
+   "tier": 4
+  },
+  {
+   "answer": "NACA",
+   "aliases": [
+    "National Advisory Committee for Aeronautics"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Department of Health, Education, and Welfare",
+   "aliases": [
+    "HEW"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Post Office Department",
+   "tier": 4
+  },
+  {
+   "answer": "War Department",
+   "tier": 4
+  },
+  {
+   "answer": "Resolution Trust Corporation",
+   "tier": 4
+  },
+  {
+   "answer": "US Lighthouse Service",
+   "aliases": [
+    "Lighthouse Service",
+    "Lighthouse Board"
+   ],
+   "tier": 6,
+   "lore": "Once ran every US lighthouse and lightship. It began in 1789 with a law passed by the first Congress, and was folded into the Coast Guard in 1939."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "ASIO",
+   "aliases": [
+    "ASIS",
+    "AFP",
+    "ATO",
+    "Centrelink"
+   ],
+   "reason": "An Australian agency, not an American one."
+  },
+  {
+   "answer": "MI5",
+   "aliases": [
+    "MI6",
+    "Scotland Yard",
+    "GCHQ",
+    "KGB",
+    "Mossad"
+   ],
+   "reason": "A foreign agency, not an American one."
+  },
+  {
+   "answer": "SHIELD",
+   "aliases": [
+    "Men in Black",
+    "Torchwood",
+    "Umbrella Corporation"
+   ],
+   "reason": "A made-up agency from the screen."
+  },
+  {
+   "answer": "White House",
+   "aliases": [
+    "Congress",
+    "Senate",
+    "Supreme Court",
+    "Capitol"
+   ],
+   "reason": "A branch or a building, not an agency."
+  }
+ ],
+ "section": "Government"
+}

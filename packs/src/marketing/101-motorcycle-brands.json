@@ -1,0 +1,775 @@
+{
+ "id": "marketing-motorcycle-brands",
+ "text": "Name a motorbike or scooter maker.",
+ "category": "misc",
+ "flavor": "Two wheels, one engine and a long coast road at night. Something with headlights follows from the water.",
+ "rules": "Any real company or brand that makes motorbikes, scooters or mopeds, past or present, from any country.",
+ "answers": [
+  {
+   "answer": "Harley-Davidson",
+   "aliases": [
+    "Harley",
+    "Harleys",
+    "Harley Davison",
+    "Harly Davidson",
+    "Harley Davidsen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honda",
+   "aliases": [
+    "Honda Motorcycles",
+    "Hondas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yamaha",
+   "aliases": [
+    "Yamaha Motor",
+    "Yamah",
+    "Yamaya"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kawasaki",
+   "aliases": [
+    "Kawasaki Motorcycles",
+    "Kawazaki",
+    "Kawasake",
+    "Kwaka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Suzuki",
+   "aliases": [
+    "Suzuki Motorcycles",
+    "Susuki",
+    "Suzuky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ducati",
+   "aliases": [
+    "Ducatti",
+    "Ducarti",
+    "Docati"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vespa",
+   "aliases": [
+    "Vesper",
+    "Vespas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BMW",
+   "aliases": [
+    "BMW Motorrad",
+    "Beemer",
+    "Beamer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Triumph",
+   "aliases": [
+    "Triumph Motorcycles",
+    "Triumf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "KTM",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Enfield",
+   "aliases": [
+    "Enfield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indian",
+   "aliases": [
+    "Indian Motorcycle",
+    "Indian Motorcycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aprilia",
+   "aliases": [
+    "Aprillia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moto Guzzi",
+   "aliases": [
+    "Guzzi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MV Agusta",
+   "aliases": [
+    "MV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piaggio",
+   "tier": 2
+  },
+  {
+   "answer": "Husqvarna",
+   "aliases": [
+    "Husky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benelli",
+   "tier": 2
+  },
+  {
+   "answer": "Norton",
+   "aliases": [
+    "Norton Motorcycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BSA",
+   "aliases": [
+    "Birmingham Small Arms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bajaj",
+   "aliases": [
+    "Bajaj Auto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hero",
+   "aliases": [
+    "Hero MotoCorp",
+    "Hero Honda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TVS",
+   "aliases": [
+    "TVS Motor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lambretta",
+   "tier": 2
+  },
+  {
+   "answer": "Zero",
+   "aliases": [
+    "Zero Motorcycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Can-Am",
+   "tier": 2
+  },
+  {
+   "answer": "Polaris",
+   "tier": 2
+  },
+  {
+   "answer": "Victory",
+   "aliases": [
+    "Victory Motorcycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buell",
+   "tier": 2
+  },
+  {
+   "answer": "Gas Gas",
+   "tier": 2
+  },
+  {
+   "answer": "Beta",
+   "tier": 2
+  },
+  {
+   "answer": "Sherco",
+   "tier": 3
+  },
+  {
+   "answer": "Husaberg",
+   "tier": 3
+  },
+  {
+   "answer": "Bimota",
+   "tier": 2
+  },
+  {
+   "answer": "Cagiva",
+   "tier": 2
+  },
+  {
+   "answer": "Gilera",
+   "tier": 3
+  },
+  {
+   "answer": "Laverda",
+   "tier": 3
+  },
+  {
+   "answer": "Vincent",
+   "aliases": [
+    "Vincent HRD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Velocette",
+   "tier": 3
+  },
+  {
+   "answer": "Matchless",
+   "tier": 3
+  },
+  {
+   "answer": "AJS",
+   "tier": 3
+  },
+  {
+   "answer": "Ariel",
+   "tier": 3
+  },
+  {
+   "answer": "Brough Superior",
+   "tier": 3
+  },
+  {
+   "answer": "Excelsior",
+   "aliases": [
+    "Excelsior-Henderson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henderson",
+   "tier": 3
+  },
+  {
+   "answer": "Crocker",
+   "tier": 3
+  },
+  {
+   "answer": "Kymco",
+   "tier": 2
+  },
+  {
+   "answer": "SYM",
+   "aliases": [
+    "Sanyang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CFMoto",
+   "tier": 2
+  },
+  {
+   "answer": "Loncin",
+   "tier": 3
+  },
+  {
+   "answer": "Zongshen",
+   "tier": 3
+  },
+  {
+   "answer": "Lifan",
+   "tier": 3
+  },
+  {
+   "answer": "QJ Motor",
+   "aliases": [
+    "Qianjiang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daelim",
+   "tier": 3
+  },
+  {
+   "answer": "Hyosung",
+   "tier": 2
+  },
+  {
+   "answer": "Niu",
+   "tier": 2
+  },
+  {
+   "answer": "Segway",
+   "aliases": [
+    "Segway-Ninebot",
+    "Ninebot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Super Soco",
+   "tier": 2
+  },
+  {
+   "answer": "Energica",
+   "tier": 3
+  },
+  {
+   "answer": "LiveWire",
+   "tier": 3
+  },
+  {
+   "answer": "Cake",
+   "tier": 3
+  },
+  {
+   "answer": "Stark Future",
+   "aliases": [
+    "Stark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sur-Ron",
+   "tier": 2
+  },
+  {
+   "answer": "Talaria",
+   "tier": 3
+  },
+  {
+   "answer": "Peugeot Motocycles",
+   "aliases": [
+    "Peugeot Scooters",
+    "Peugeot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Derbi",
+   "tier": 3
+  },
+  {
+   "answer": "Rieju",
+   "tier": 3
+  },
+  {
+   "answer": "Montesa",
+   "tier": 3
+  },
+  {
+   "answer": "Bultaco",
+   "tier": 3
+  },
+  {
+   "answer": "Ossa",
+   "tier": 3
+  },
+  {
+   "answer": "Sanglas",
+   "tier": 3
+  },
+  {
+   "answer": "Mash",
+   "tier": 3
+  },
+  {
+   "answer": "Brixton",
+   "tier": 3
+  },
+  {
+   "answer": "Lexmoto",
+   "tier": 3
+  },
+  {
+   "answer": "Herald",
+   "aliases": [
+    "Herald Motor Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CCM",
+   "tier": 3
+  },
+  {
+   "answer": "Hesketh",
+   "tier": 3
+  },
+  {
+   "answer": "Rokon",
+   "tier": 3
+  },
+  {
+   "answer": "Ural",
+   "aliases": [
+    "IMZ-Ural"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dnepr",
+   "tier": 3
+  },
+  {
+   "answer": "Jawa",
+   "tier": 2
+  },
+  {
+   "answer": "ČZ",
+   "tier": 3
+  },
+  {
+   "answer": "MZ",
+   "aliases": [
+    "MuZ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simson",
+   "tier": 3
+  },
+  {
+   "answer": "DKW",
+   "tier": 3
+  },
+  {
+   "answer": "NSU",
+   "tier": 3
+  },
+  {
+   "answer": "Zündapp",
+   "tier": 3
+  },
+  {
+   "answer": "Horex",
+   "tier": 3
+  },
+  {
+   "answer": "Hercules",
+   "tier": 3
+  },
+  {
+   "answer": "Kreidler",
+   "tier": 3
+  },
+  {
+   "answer": "Puch",
+   "tier": 3
+  },
+  {
+   "answer": "Motobécane",
+   "tier": 3
+  },
+  {
+   "answer": "Solex",
+   "aliases": [
+    "VéloSoleX"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garelli",
+   "tier": 3
+  },
+  {
+   "answer": "Italjet",
+   "tier": 3
+  },
+  {
+   "answer": "Malaguti",
+   "tier": 3
+  },
+  {
+   "answer": "Mondial",
+   "aliases": [
+    "FB Mondial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fantic",
+   "tier": 3
+  },
+  {
+   "answer": "SWM",
+   "tier": 3
+  },
+  {
+   "answer": "Moto Morini",
+   "aliases": [
+    "Morini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahindra",
+   "aliases": [
+    "Mahindra Two Wheelers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ather",
+   "aliases": [
+    "Ather Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ola Electric",
+   "aliases": [
+    "Ola"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Revolt",
+   "tier": 3
+  },
+  {
+   "answer": "Kinetic",
+   "tier": 3
+  },
+  {
+   "answer": "Rajdoot",
+   "tier": 3
+  },
+  {
+   "answer": "Jawa Yezdi",
+   "aliases": [
+    "Yezdi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Modenas",
+   "tier": 3
+  },
+  {
+   "answer": "Vinfast",
+   "tier": 3
+  },
+  {
+   "answer": "Gogoro",
+   "tier": 3
+  },
+  {
+   "answer": "Yadea",
+   "tier": 3
+  },
+  {
+   "answer": "Aima",
+   "tier": 3
+  },
+  {
+   "answer": "Tailg",
+   "tier": 3
+  },
+  {
+   "answer": "Haojue",
+   "tier": 3
+  },
+  {
+   "answer": "Dayang",
+   "tier": 3
+  },
+  {
+   "answer": "Keeway",
+   "tier": 3
+  },
+  {
+   "answer": "Daimler",
+   "aliases": [
+    "Daimler Motoren Gesellschaft"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope",
+   "aliases": [
+    "Pope Manufacturing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thor",
+   "tier": 3
+  },
+  {
+   "answer": "Flying Merkel",
+   "aliases": [
+    "Merkel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pierce",
+   "aliases": [
+    "Pierce-Arrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleveland",
+   "tier": 3
+  },
+  {
+   "answer": "Ace",
+   "aliases": [
+    "Ace Motor Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iver Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "Cyclone",
+   "tier": 3
+  },
+  {
+   "answer": "Sunbeam",
+   "tier": 3
+  },
+  {
+   "answer": "Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Rudge",
+   "aliases": [
+    "Rudge-Whitworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Douglas",
+   "tier": 3
+  },
+  {
+   "answer": "Francis-Barnett",
+   "tier": 3
+  },
+  {
+   "answer": "James",
+   "tier": 3
+  },
+  {
+   "answer": "Greeves",
+   "tier": 3
+  },
+  {
+   "answer": "Panther",
+   "aliases": [
+    "Phelon & Moore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silk",
+   "tier": 3
+  },
+  {
+   "answer": "Quasar",
+   "tier": 3
+  },
+  {
+   "answer": "Wilkinson",
+   "aliases": [
+    "TMC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bradbury",
+   "tier": 3
+  },
+  {
+   "answer": "Sondors",
+   "tier": 3
+  },
+  {
+   "answer": "Arch Motorcycle",
+   "aliases": [
+    "Arch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Confederate",
+   "aliases": [
+    "Curtiss Motorcycles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viper",
+   "tier": 3
+  },
+  {
+   "answer": "Motus",
+   "tier": 3
+  },
+  {
+   "answer": "Janus",
+   "tier": 3
+  },
+  {
+   "answer": "Hildebrand & Wolfmüller",
+   "tier": 6,
+   "lore": "Built in Munich from 1894, the Hildebrand & Wolfmüller was the first motorcycle ever sold to the public in numbers, and the first called a motorrad."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ninja",
+   "aliases": [
+    "Fireblade",
+    "Vespa GTS",
+    "Sportster"
+   ],
+   "reason": "that's a model, not the maker"
+  },
+  {
+   "answer": "Toyota",
+   "aliases": [
+    "Ford",
+    "Holden"
+   ],
+   "reason": "they make cars, not motorbikes"
+  }
+ ],
+ "section": "Brands"
+}

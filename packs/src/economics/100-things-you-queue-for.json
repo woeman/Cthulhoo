@@ -1,0 +1,585 @@
+{
+ "id": "economics-things-you-queue-for",
+ "text": "Name something people often line up (queue) for.",
+ "category": "misc",
+ "flavor": "The queue down here never moves, but nobody leaves it. Someone at the front has been waiting since the 1800s.",
+ "rules": "Anything people commonly wait in a line or queue for, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Rides",
+   "aliases": [
+    "Ride",
+    "Roller coaster",
+    "Theme park rides",
+    "Ferris wheel",
+    "Water slide"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Toilets",
+    "Bathroom",
+    "Loo",
+    "Restroom",
+    "Ladies toilets",
+    "Portaloo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Checkout",
+   "aliases": [
+    "Supermarket checkout",
+    "Cashier",
+    "Till",
+    "Register",
+    "Self-checkout",
+    "Self serve checkout"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tickets",
+   "aliases": [
+    "Ticket",
+    "Ticket office",
+    "Box office",
+    "Concert tickets",
+    "Movie tickets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Food",
+   "aliases": [
+    "Lunch",
+    "Canteen",
+    "Tuckshop",
+    "School canteen",
+    "Lunch line",
+    "Buffet",
+    "Food truck",
+    "Food trucks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Buses",
+    "Bus stop",
+    "Train",
+    "Taxi",
+    "Taxi rank",
+    "Uber",
+    "Ferry",
+    "Tram"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Coffees",
+    "Coffee shop",
+    "Café",
+    "Barista"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Gelato",
+    "Ice cream van",
+    "Mr Whippy",
+    "Soft serve"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sausage sizzle",
+   "aliases": [
+    "Bunnings sausage",
+    "Snag",
+    "Democracy sausage",
+    "Sausage sandwich",
+    "Bunnings snag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Concert",
+   "aliases": [
+    "Concerts",
+    "Gig",
+    "Festival",
+    "Music festival",
+    "Show",
+    "Shows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Airport check-in",
+   "aliases": [
+    "Check-in",
+    "Security",
+    "Airport security",
+    "Passport control",
+    "Customs",
+    "Boarding",
+    "Bag drop",
+    "Immigration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Voting",
+   "aliases": [
+    "Vote",
+    "Polling booth",
+    "Election",
+    "Polling place"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bank",
+   "aliases": [
+    "Bank teller",
+    "Teller",
+    "ATM",
+    "Cash machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Post office",
+   "aliases": [
+    "Parcel",
+    "Parcels",
+    "Post",
+    "Mail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doctor",
+   "aliases": [
+    "Doctor's",
+    "Hospital",
+    "Emergency department",
+    "Emergency",
+    "ED",
+    "Chemist",
+    "Pharmacy",
+    "Flu shot",
+    "Vaccination"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deli",
+   "aliases": [
+    "Deli counter",
+    "Bakery",
+    "Butcher",
+    "Fish market",
+    "Fish and chips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fast food",
+   "aliases": [
+    "McDonald's",
+    "Maccas",
+    "Drive-through",
+    "Drive-thru",
+    "KFC",
+    "Hungry Jack's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Restaurant",
+   "aliases": [
+    "Restaurant table",
+    "Popular restaurant",
+    "Brunch",
+    "Dumplings",
+    "Yum cha",
+    "Ramen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New phone",
+   "aliases": [
+    "iPhone",
+    "iPhone launch",
+    "Apple store",
+    "New iPhone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sale",
+   "aliases": [
+    "Sales",
+    "Boxing Day sales",
+    "Black Friday",
+    "Stocktake sale",
+    "Opening sale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Autograph",
+   "aliases": [
+    "Autographs",
+    "Signing",
+    "Book signing",
+    "Meet and greet",
+    "Photo with Santa",
+    "Santa photos",
+    "Santa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Movies",
+   "aliases": [
+    "Cinema",
+    "Popcorn",
+    "Candy bar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Elevator",
+    "Escalator",
+    "Chairlift",
+    "Ski lift",
+    "Gondola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water fountain",
+   "aliases": [
+    "Bubbler",
+    "Drinking fountain",
+    "Drink tap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Footy",
+   "aliases": [
+    "Football",
+    "Grand final",
+    "Stadium",
+    "Footy tickets",
+    "Gate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Museum",
+   "aliases": [
+    "Gallery",
+    "Exhibition",
+    "Zoo",
+    "Aquarium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nightclub",
+   "aliases": [
+    "Club",
+    "Bouncer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Licence",
+   "aliases": [
+    "Driver's licence",
+    "Service NSW",
+    "VicRoads",
+    "Registry",
+    "Passport",
+    "Passport office",
+    "Centrelink",
+    "Medicare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Servo",
+    "Petrol station",
+    "Fuel",
+    "Petrol bowser",
+    "EV charger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car wash",
+   "aliases": [
+    "Drive-in",
+    "Drive-in movies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slide",
+   "aliases": [
+    "Playground",
+    "Swing",
+    "Swings",
+    "Monkey bars",
+    "Flying fox",
+    "Trampoline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photo booth",
+   "aliases": [
+    "Photo",
+    "Photos",
+    "Selfie spot",
+    "Photo spot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Free stuff",
+   "aliases": [
+    "Freebies",
+    "Free samples",
+    "Free ice cream",
+    "Free food",
+    "Giveaway",
+    "Giveaways"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Showbag",
+   "aliases": [
+    "Showbags",
+    "Easter Show",
+    "Show rides"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Library",
+   "aliases": [
+    "Library books",
+    "Borrowing books"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doughnuts",
+   "aliases": [
+    "Donuts",
+    "Cronuts",
+    "Croissants",
+    "New bakery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "New toy",
+    "Limited edition",
+    "Labubu",
+    "Sneakers",
+    "Sneaker drop",
+    "New shoes",
+    "Trading cards",
+    "Pokemon cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haircut",
+   "aliases": [
+    "Barber",
+    "Hairdresser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Change rooms",
+   "aliases": [
+    "Changing rooms",
+    "Fitting rooms",
+    "Dressing rooms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wristbands",
+   "aliases": [
+    "Wristband",
+    "Entry",
+    "Door",
+    "Front door"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raffle",
+   "aliases": [
+    "Raffle tickets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talent show auditions",
+   "aliases": [
+    "Audition",
+    "Auditions",
+    "Tryouts",
+    "Trials"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Customer service",
+   "aliases": [
+    "Help desk",
+    "Returns",
+    "Refunds",
+    "Returns desk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deli ticket",
+   "aliases": [
+    "Take a number",
+    "Deli number"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bread line",
+   "aliases": [
+    "Soup kitchen",
+    "Food bank",
+    "Charity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water slide tube",
+   "aliases": [
+    "Tube",
+    "Inflatable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telephone box",
+   "aliases": [
+    "Payphone",
+    "Phone booth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fireworks",
+   "aliases": [
+    "New Year's Eve",
+    "NYE",
+    "Fireworks spot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boarding gate",
+   "aliases": [
+    "Gate lounge",
+    "Plane",
+    "Flight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Train ticket machine",
+   "aliases": [
+    "Ticket machine",
+    "Opal top-up",
+    "Myki top-up"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roller rink",
+   "aliases": [
+    "Ice rink",
+    "Skating",
+    "Ice skating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Theme park entry",
+   "aliases": [
+    "Disneyland",
+    "Dreamworld",
+    "Movie World",
+    "Luna Park"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour",
+   "aliases": [
+    "Tours",
+    "Guided tour",
+    "Bridge climb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wimbledon queue",
+   "aliases": [
+    "Wimbledon",
+    "Wimbledon tickets"
+   ],
+   "tier": 6,
+   "lore": "Fans camp overnight in a park for tickets to Wimbledon. The line is so famous it has its own printed code of conduct."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Waiting",
+   "aliases": [
+    "Line",
+    "Queue",
+    "Patience",
+    "Number",
+    "Turn"
+   ],
+   "reason": "That is the waiting. What are they waiting for?"
+  }
+ ],
+ "section": "Everyday economics"
+}

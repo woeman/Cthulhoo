@@ -1,0 +1,1717 @@
+{
+ "id": "history-things-from-tudor-times",
+ "text": "Name something or someone from Tudor England.",
+ "category": "history",
+ "flavor": "A ruff, a velvet doublet and a sealed letter drift past. The Tower's ravens never warned of this deep.",
+ "rules": "Any real person, object, place, event, custom or idea from England under the Tudors, from 1485 to 1603.",
+ "answers": [
+  {
+   "answer": "Henry VIII",
+   "aliases": [
+    "Henry the Eighth",
+    "King Henry VIII",
+    "Henry the 8th",
+    "Henery VIII"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elizabeth I",
+   "aliases": [
+    "Elizabeth the First",
+    "Queen Elizabeth I",
+    "Good Queen Bess",
+    "The Virgin Queen",
+    "Gloriana",
+    "Elizabeth Tudor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anne Boleyn",
+   "aliases": [
+    "Ann Boleyn",
+    "Anne Bolyn",
+    "Anne Bullen",
+    "Boleyn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Six wives",
+   "aliases": [
+    "Six wives of Henry VIII",
+    "Wives of Henry VIII"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "William Shakespeare",
+   "aliases": [
+    "Shakespeare",
+    "The Bard",
+    "Shakespear",
+    "Shakespere"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ruff",
+   "aliases": [
+    "Ruffs",
+    "Neck ruff",
+    "Ruffle collar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tower of London",
+   "aliases": [
+    "The Tower"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spanish Armada",
+   "aliases": [
+    "Armada",
+    "Spanish Amarda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mary I",
+   "aliases": [
+    "Bloody Mary",
+    "Mary Tudor",
+    "Queen Mary I",
+    "Mary the First"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Henry VII",
+   "aliases": [
+    "Henry the Seventh",
+    "Henry Tudor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catherine of Aragon",
+   "aliases": [
+    "Katherine of Aragon",
+    "Catherine of Arragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jane Seymour",
+   "aliases": [
+    "Jane Seymore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anne of Cleves",
+   "aliases": [
+    "Ann of Cleves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catherine Howard",
+   "aliases": [
+    "Katherine Howard",
+    "Kathryn Howard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catherine Parr",
+   "aliases": [
+    "Katherine Parr",
+    "Kateryn Parr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edward VI",
+   "aliases": [
+    "Edward the Sixth",
+    "Boy king"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady Jane Grey",
+   "aliases": [
+    "Jane Grey",
+    "Nine Days' Queen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary, Queen of Scots",
+   "aliases": [
+    "Mary Stuart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Cromwell",
+   "aliases": [
+    "Cromwell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas More",
+   "aliases": [
+    "Sir Thomas More",
+    "St Thomas More",
+    "Utopia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cardinal Wolsey",
+   "aliases": [
+    "Thomas Wolsey",
+    "Wolsey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Cranmer",
+   "aliases": [
+    "Cranmer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis Drake",
+   "aliases": [
+    "Sir Francis Drake",
+    "Drake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walter Raleigh",
+   "aliases": [
+    "Sir Walter Raleigh",
+    "Raleigh",
+    "Walter Ralegh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Dudley",
+   "aliases": [
+    "Earl of Leicester",
+    "Dudley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Cecil",
+   "aliases": [
+    "Lord Burghley",
+    "Burghley",
+    "Cecil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Francis Walsingham",
+   "aliases": [
+    "Walsingham",
+    "Spymaster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christopher Marlowe",
+   "aliases": [
+    "Marlowe",
+    "Kit Marlowe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hans Holbein",
+   "aliases": [
+    "Holbein",
+    "Hans Holbein the Younger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mary Rose",
+   "tier": 2
+  },
+  {
+   "answer": "Hampton Court",
+   "aliases": [
+    "Hampton Court Palace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Globe Theatre",
+   "aliases": [
+    "The Globe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Field of the Cloth of Gold",
+   "aliases": [
+    "Cloth of Gold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Bosworth",
+   "aliases": [
+    "Bosworth",
+    "Bosworth Field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard III",
+   "aliases": [
+    "Richard the Third"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wars of the Roses",
+   "aliases": [
+    "War of the Roses",
+    "Tudor rose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reformation",
+   "aliases": [
+    "English Reformation",
+    "Break with Rome",
+    "Protestant Reformation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Church of England",
+   "aliases": [
+    "Anglican Church",
+    "Act of Supremacy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dissolution of the Monasteries",
+   "aliases": [
+    "Monasteries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pilgrimage of Grace",
+   "tier": 2
+  },
+  {
+   "answer": "Traitors' Gate",
+   "tier": 2
+  },
+  {
+   "answer": "Beefeaters",
+   "aliases": [
+    "Yeomen Warders",
+    "Yeoman Warders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doublet",
+   "aliases": [
+    "Doublets",
+    "Hose",
+    "Doublet and hose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farthingale",
+   "aliases": [
+    "Farthingales",
+    "Hooped skirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Codpiece",
+   "aliases": [
+    "Codpieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corset",
+   "aliases": [
+    "Bodice",
+    "Stomacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "French hood",
+   "aliases": [
+    "Gable hood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banquet",
+   "aliases": [
+    "Feast",
+    "Tudor feast",
+    "Banquets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mead",
+   "aliases": [
+    "Ale",
+    "Small beer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pottage",
+   "tier": 2
+  },
+  {
+   "answer": "Marchpane",
+   "aliases": [
+    "Marzipan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trencher",
+   "aliases": [
+    "Trenchers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Manchet bread",
+   "aliases": [
+    "Manchet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jester",
+   "aliases": [
+    "Fool",
+    "Court jester",
+    "Will Somers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jousting",
+   "aliases": [
+    "Joust",
+    "Tournament",
+    "Tilt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Real tennis",
+   "aliases": [
+    "Royal tennis",
+    "Tennis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bear-baiting",
+   "aliases": [
+    "Bear garden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archery",
+   "aliases": [
+    "Longbow",
+    "Archery practice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lute",
+   "aliases": [
+    "Lutes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galliard",
+   "aliases": [
+    "Pavane",
+    "Volta",
+    "Lavolta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Madrigal",
+   "aliases": [
+    "Madrigals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greensleeves",
+   "tier": 2
+  },
+  {
+   "answer": "Tudor houses",
+   "aliases": [
+    "Half-timbered houses",
+    "Timber-framed houses",
+    "Wattle and daub",
+    "Black and white houses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thatched roof",
+   "aliases": [
+    "Thatch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimney",
+   "aliases": [
+    "Chimneys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass windows",
+   "aliases": [
+    "Leaded windows",
+    "Lattice windows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Four-poster bed",
+   "tier": 2
+  },
+  {
+   "answer": "Long gallery",
+   "tier": 2
+  },
+  {
+   "answer": "Knot garden",
+   "aliases": [
+    "Knot gardens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Privy",
+   "aliases": [
+    "Garderobe",
+    "Close stool",
+    "Groom of the Stool"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chamber pot",
+   "aliases": [
+    "Chamber pots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plague",
+   "aliases": [
+    "Sweating sickness",
+    "Sweat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barber-surgeon",
+   "aliases": [
+    "Barber surgeons",
+    "Leeches",
+    "Bloodletting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smallpox",
+   "tier": 2
+  },
+  {
+   "answer": "Pomander",
+   "aliases": [
+    "Pomanders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ceruse",
+   "aliases": [
+    "White lead makeup",
+    "White face paint",
+    "Venetian ceruse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hornbook",
+   "aliases": [
+    "Hornbooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grammar school",
+   "aliases": [
+    "Grammar schools"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quill",
+   "aliases": [
+    "Quill pen",
+    "Ink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wax seal",
+   "aliases": [
+    "Seal",
+    "Great Seal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Printing press",
+   "aliases": [
+    "Printing",
+    "Caxton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tyndale Bible",
+   "aliases": [
+    "William Tyndale",
+    "Tyndale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Book of Common Prayer",
+   "aliases": [
+    "Prayer Book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galleon",
+   "aliases": [
+    "Galleons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Privateer",
+   "aliases": [
+    "Privateers",
+    "Sea dogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Hawkins",
+   "aliases": [
+    "Hawkins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Martin Frobisher",
+   "aliases": [
+    "Frobisher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roanoke",
+   "aliases": [
+    "Lost Colony",
+    "Roanoke Colony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virginia",
+   "tier": 2
+  },
+  {
+   "answer": "Tobacco",
+   "aliases": [
+    "Pipe smoking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potato",
+   "aliases": [
+    "Potatoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Turkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sumptuary laws",
+   "aliases": [
+    "Sumptuary law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poor Laws",
+   "aliases": [
+    "Poor Law",
+    "Elizabethan Poor Law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vagabonds",
+   "aliases": [
+    "Sturdy beggars",
+    "Beggars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stocks",
+   "aliases": [
+    "Pillory"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ducking stool",
+   "tier": 2
+  },
+  {
+   "answer": "Babington Plot",
+   "tier": 2
+  },
+  {
+   "answer": "Ridolfi Plot",
+   "tier": 2
+  },
+  {
+   "answer": "Throckmorton Plot",
+   "tier": 2
+  },
+  {
+   "answer": "Essex Rebellion",
+   "aliases": [
+    "Earl of Essex",
+    "Robert Devereux"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wyatt's Rebellion",
+   "aliases": [
+    "Thomas Wyatt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kett's Rebellion",
+   "aliases": [
+    "Robert Kett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cornish Rebellion",
+   "aliases": [
+    "Prayer Book Rebellion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lambert Simnel",
+   "aliases": [
+    "Simnel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perkin Warbeck",
+   "aliases": [
+    "Warbeck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Princes in the Tower",
+   "tier": 2
+  },
+  {
+   "answer": "Elizabeth of York",
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Beaufort",
+   "aliases": [
+    "Lady Margaret Beaufort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur, Prince of Wales",
+   "aliases": [
+    "Prince Arthur",
+    "Arthur Tudor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margaret Tudor",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Tudor, Queen of France",
+   "aliases": [
+    "Mary, Queen of France"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry FitzRoy",
+   "aliases": [
+    "Duke of Richmond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip II",
+   "aliases": [
+    "Philip of Spain",
+    "King Philip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bess of Hardwick",
+   "aliases": [
+    "Hardwick Hall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Brandon",
+   "aliases": [
+    "Duke of Suffolk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Howard",
+   "aliases": [
+    "Duke of Norfolk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Howard",
+   "aliases": [
+    "Earl of Surrey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Seymour",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Seymour",
+   "aliases": [
+    "Duke of Somerset",
+    "Lord Protector Somerset"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Dudley",
+   "aliases": [
+    "Duke of Northumberland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Boleyn",
+   "tier": 3
+  },
+  {
+   "answer": "George Boleyn",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Boleyn",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Culpeper",
+   "aliases": [
+    "Culpeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francis Dereham",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Smeaton",
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Gardiner",
+   "tier": 3
+  },
+  {
+   "answer": "Reginald Pole",
+   "aliases": [
+    "Cardinal Pole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Fisher",
+   "aliases": [
+    "Bishop Fisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hugh Latimer",
+   "aliases": [
+    "Latimer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicholas Ridley",
+   "aliases": [
+    "Ridley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anne Askew",
+   "tier": 3
+  },
+  {
+   "answer": "Edmund Campion",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Cecil",
+   "tier": 3
+  },
+  {
+   "answer": "John Dee",
+   "aliases": [
+    "Dr Dee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edmund Spenser",
+   "aliases": [
+    "Spenser",
+    "The Faerie Queene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip Sidney",
+   "aliases": [
+    "Sir Philip Sidney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ben Jonson",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Kyd",
+   "aliases": [
+    "The Spanish Tragedy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richard Burbage",
+   "aliases": [
+    "Burbage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Byrd",
+   "aliases": [
+    "Byrd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Tallis",
+   "aliases": [
+    "Tallis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Dowland",
+   "aliases": [
+    "Dowland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicholas Hilliard",
+   "aliases": [
+    "Hilliard",
+    "Miniatures"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Wyatt the poet",
+   "aliases": [
+    "Sir Thomas Wyatt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roger Ascham",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Gresham",
+   "aliases": [
+    "Gresham",
+    "Royal Exchange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richard Grenville",
+   "aliases": [
+    "Revenge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humphrey Gilbert",
+   "tier": 3
+  },
+  {
+   "answer": "John Cabot",
+   "aliases": [
+    "Cabot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sebastian Cabot",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cavendish",
+   "tier": 3
+  },
+  {
+   "answer": "Ark Royal",
+   "tier": 3
+  },
+  {
+   "answer": "Fire ships",
+   "tier": 3
+  },
+  {
+   "answer": "Gravelines",
+   "aliases": [
+    "Battle of Gravelines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tilbury",
+   "aliases": [
+    "Tilbury speech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loss of Calais",
+   "aliases": [
+    "Calais"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flodden",
+   "aliases": [
+    "Battle of Flodden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solway Moss",
+   "aliases": [
+    "Battle of Solway Moss"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rough Wooing",
+   "tier": 3
+  },
+  {
+   "answer": "Laws in Wales Acts",
+   "aliases": [
+    "Act of Union 1536"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nine Years' War",
+   "aliases": [
+    "Tyrone's Rebellion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Star Chamber",
+   "aliases": [
+    "Court of Star Chamber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Privy Council",
+   "tier": 3
+  },
+  {
+   "answer": "Justices of the Peace",
+   "aliases": [
+    "JP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muster",
+   "aliases": [
+    "Musters",
+    "Trained bands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beacons",
+   "aliases": [
+    "Beacon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enclosure",
+   "aliases": [
+    "Enclosures"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wool trade",
+   "aliases": [
+    "Wool",
+    "Cloth trade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Merchant Adventurers",
+   "tier": 3
+  },
+  {
+   "answer": "Muscovy Company",
+   "tier": 3
+  },
+  {
+   "answer": "East India Company",
+   "tier": 3
+  },
+  {
+   "answer": "The Theatre",
+   "tier": 3
+  },
+  {
+   "answer": "The Curtain",
+   "tier": 3
+  },
+  {
+   "answer": "Rose Theatre",
+   "tier": 3,
+   "aliases": [
+    "The Rose"
+   ]
+  },
+  {
+   "answer": "Swan Theatre",
+   "tier": 3,
+   "aliases": [
+    "The Swan"
+   ]
+  },
+  {
+   "answer": "Morality play",
+   "aliases": [
+    "Mystery plays",
+    "Mummers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maypole",
+   "aliases": [
+    "May Day"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twelfth Night",
+   "aliases": [
+    "Wassail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lord of Misrule",
+   "tier": 3
+  },
+  {
+   "answer": "Hawking",
+   "aliases": [
+    "Falconry",
+    "Falcon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hunting",
+   "aliases": [
+    "Deer park"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bowls",
+   "aliases": [
+    "Bowling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockfighting",
+   "tier": 3
+  },
+  {
+   "answer": "Football",
+   "aliases": [
+    "Mob football"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nonsuch Palace",
+   "aliases": [
+    "Nonsuch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whitehall Palace",
+   "aliases": [
+    "Whitehall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greenwich Palace",
+   "aliases": [
+    "Palace of Placentia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Eltham Palace",
+   "tier": 3
+  },
+  {
+   "answer": "Leeds Castle",
+   "tier": 3
+  },
+  {
+   "answer": "Hever Castle",
+   "aliases": [
+    "Hever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sudeley Castle",
+   "aliases": [
+    "Sudeley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kenilworth",
+   "aliases": [
+    "Kenilworth Castle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burghley House",
+   "tier": 3
+  },
+  {
+   "answer": "Longleat",
+   "tier": 3
+  },
+  {
+   "answer": "Hatfield House",
+   "aliases": [
+    "Hatfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Moreton Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Sutton Place",
+   "tier": 3
+  },
+  {
+   "answer": "Compton Wynyates",
+   "tier": 3
+  },
+  {
+   "answer": "Gentleman",
+   "aliases": [
+    "Gentry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yeoman",
+   "aliases": [
+    "Yeomen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apprentice",
+   "aliases": [
+    "Apprentices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guilds",
+   "aliases": [
+    "Guild"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mercers",
+   "aliases": [
+    "Mercer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Groats",
+   "aliases": [
+    "Groat",
+    "Shilling",
+    "Sovereign",
+    "Angel coin",
+    "Testoon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Debasement",
+   "aliases": [
+    "Great Debasement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gillyflowers",
+   "aliases": [
+    "Gillyflower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar",
+   "aliases": [
+    "Sugar teeth",
+    "Black teeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spices",
+   "aliases": [
+    "Nutmeg",
+    "Cloves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venison",
+   "tier": 3
+  },
+  {
+   "answer": "Pies",
+   "aliases": [
+    "Pie",
+    "Coffin pastry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sack",
+   "aliases": [
+    "Sherry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hippocras",
+   "tier": 3
+  },
+  {
+   "answer": "Cushion",
+   "aliases": [
+    "Embroidery",
+    "Blackwork"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lace",
+   "aliases": [
+    "Bobbin lace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starch",
+   "tier": 3
+  },
+  {
+   "answer": "Partlet",
+   "tier": 3
+  },
+  {
+   "answer": "Jerkin",
+   "tier": 3
+  },
+  {
+   "answer": "Bonnet",
+   "aliases": [
+    "Flat cap",
+    "Tudor bonnet",
+    "Statute cap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gauntlets",
+   "aliases": [
+    "Gloves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rapier",
+   "aliases": [
+    "Swordsmanship"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arquebus",
+   "aliases": [
+    "Matchlock",
+    "Musket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pike",
+   "aliases": [
+    "Pikemen",
+    "Halberd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cannon",
+   "aliases": [
+    "Culverin",
+    "Demi-culverin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Book of Martyrs",
+   "aliases": [
+    "Foxe's Book of Martyrs",
+    "John Foxe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Act of Uniformity",
+   "tier": 3
+  },
+  {
+   "answer": "Act of Succession",
+   "tier": 3
+  },
+  {
+   "answer": "Elizabethan Religious Settlement",
+   "aliases": [
+    "Religious Settlement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thirty-Nine Articles",
+   "tier": 3
+  },
+  {
+   "answer": "Recusants",
+   "aliases": [
+    "Recusant",
+    "Priest holes",
+    "Priest hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pope",
+   "aliases": [
+    "Papal Bull",
+    "Excommunication"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Divorce",
+   "aliases": [
+    "Annulment",
+    "King's Great Matter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wolf Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Tudor Navy",
+   "aliases": [
+    "Navy Royal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Grace à Dieu",
+   "aliases": [
+    "Great Harry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden Hind",
+   "tier": 3
+  },
+  {
+   "answer": "Circumnavigation",
+   "tier": 3
+  },
+  {
+   "answer": "Northwest Passage",
+   "tier": 3
+  },
+  {
+   "answer": "Newfoundland",
+   "tier": 3
+  },
+  {
+   "answer": "Cheapside Hoard",
+   "tier": 4
+  },
+  {
+   "answer": "Holbein's Ambassadors",
+   "aliases": [
+    "The Ambassadors"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Armada Portrait",
+   "tier": 4
+  },
+  {
+   "answer": "Ditchley Portrait",
+   "tier": 4
+  },
+  {
+   "answer": "Rainbow Portrait",
+   "tier": 4
+  },
+  {
+   "answer": "Darnley Portrait",
+   "tier": 4
+  },
+  {
+   "answer": "Anthony Babington",
+   "aliases": [
+    "Babington"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mary Shelton",
+   "tier": 4
+  },
+  {
+   "answer": "Jane Boleyn",
+   "aliases": [
+    "Lady Rochford"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Will Kemp",
+   "aliases": [
+    "Kemp's Jig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Richard Tarlton",
+   "aliases": [
+    "Tarlton"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Edward Alleyn",
+   "aliases": [
+    "Alleyn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philip Henslowe",
+   "aliases": [
+    "Henslowe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bishops' Bible",
+   "tier": 4
+  },
+  {
+   "answer": "Geneva Bible",
+   "tier": 4
+  },
+  {
+   "answer": "Great Bible",
+   "tier": 4
+  },
+  {
+   "answer": "Valor Ecclesiasticus",
+   "tier": 4
+  },
+  {
+   "answer": "Robert Aske",
+   "aliases": [
+    "Aske"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ermine Portrait",
+   "tier": 6,
+   "lore": "A 1585 portrait at Hatfield House shows the queen with a small ermine on her sleeve, itself wearing a tiny gold crown."
+  }
+ ],
+ "section": "Ancient worlds"
+}

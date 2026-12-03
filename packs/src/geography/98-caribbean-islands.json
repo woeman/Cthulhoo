@@ -1,0 +1,739 @@
+{
+ "id": "geography-caribbean-islands",
+ "text": "Name an island in the Caribbean.",
+ "category": "geography",
+ "flavor": "Warm blue water, white sand, old wrecks on the reef. The pirates never really left this sea.",
+ "rules": "Any real island or island group in the Caribbean Sea or the nearby Bahamas, Turks and Caicos, or Bermuda region.",
+ "answers": [
+  {
+   "answer": "Jamaica",
+   "aliases": [
+    "Jamacia",
+    "Jamaca"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cuba",
+   "tier": 1
+  },
+  {
+   "answer": "Barbados",
+   "aliases": [
+    "Barbadoes",
+    "Barbardos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bahamas",
+   "aliases": [
+    "Bahama Islands",
+    "Bahama"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puerto Rico",
+   "aliases": [
+    "Porto Rico",
+    "Puerto Rica"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Trinidad",
+   "aliases": [
+    "Trinadad",
+    "Trinidad and Tobago"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hispaniola",
+   "aliases": [
+    "Hispanola",
+    "Espanola"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aruba",
+   "tier": 1
+  },
+  {
+   "answer": "St Lucia",
+   "tier": 1
+  },
+  {
+   "answer": "Tobago",
+   "tier": 2
+  },
+  {
+   "answer": "Antigua",
+   "aliases": [
+    "Antiqua",
+    "Antigua and Barbuda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbuda",
+   "tier": 2
+  },
+  {
+   "answer": "Grenada",
+   "aliases": [
+    "Grenadia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dominica",
+   "aliases": [
+    "Dominika"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Kitts",
+   "aliases": [
+    "St Christopher",
+    "St Kitts and Nevis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nevis",
+   "tier": 2
+  },
+  {
+   "answer": "St Vincent",
+   "aliases": [
+    "St Vincent and the Grenadines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grenadines",
+   "tier": 2
+  },
+  {
+   "answer": "Martinique",
+   "aliases": [
+    "Martinique Island",
+    "Martinik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guadeloupe",
+   "aliases": [
+    "Guadaloupe",
+    "Guadalupe Island",
+    "Gwadeloupe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curaçao",
+   "aliases": [
+    "Curacau",
+    "Curasao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonaire",
+   "tier": 2
+  },
+  {
+   "answer": "Cayman Islands",
+   "aliases": [
+    "Caymans",
+    "Grand Cayman",
+    "Cayman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turks and Caicos",
+   "aliases": [
+    "Turks and Caicos Islands",
+    "Caicos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virgin Islands",
+   "aliases": [
+    "British Virgin Islands",
+    "BVI",
+    "US Virgin Islands",
+    "USVI"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Martin",
+   "aliases": [
+    "Sint Maarten",
+    "St Maarten"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Barts",
+   "aliases": [
+    "St Barths",
+    "Saint Barthélemy",
+    "St Barthelemy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anguilla",
+   "tier": 2
+  },
+  {
+   "answer": "Montserrat",
+   "tier": 2
+  },
+  {
+   "answer": "St Thomas",
+   "tier": 2
+  },
+  {
+   "answer": "St John",
+   "tier": 2
+  },
+  {
+   "answer": "St Croix",
+   "tier": 2
+  },
+  {
+   "answer": "Tortola",
+   "tier": 2
+  },
+  {
+   "answer": "Virgin Gorda",
+   "tier": 2
+  },
+  {
+   "answer": "Mustique",
+   "tier": 2
+  },
+  {
+   "answer": "Bequia",
+   "tier": 2
+  },
+  {
+   "answer": "Isla Margarita",
+   "aliases": [
+    "Margarita Island",
+    "Margarita"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cozumel",
+   "tier": 2
+  },
+  {
+   "answer": "Isla Mujeres",
+   "tier": 2
+  },
+  {
+   "answer": "New Providence",
+   "aliases": [
+    "Nassau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Bahama",
+   "tier": 2
+  },
+  {
+   "answer": "Eleuthera",
+   "tier": 2
+  },
+  {
+   "answer": "Andros",
+   "tier": 2
+  },
+  {
+   "answer": "Abaco",
+   "aliases": [
+    "Abacos",
+    "Great Abaco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exuma",
+   "aliases": [
+    "Exumas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bimini",
+   "tier": 2
+  },
+  {
+   "answer": "Isla de la Juventud",
+   "aliases": [
+    "Isle of Youth",
+    "Isle of Pines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tortuga",
+   "aliases": [
+    "Île de la Tortue",
+    "Tortue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bermuda",
+   "tier": 2
+  },
+  {
+   "answer": "Jost Van Dyke",
+   "tier": 3
+  },
+  {
+   "answer": "Anegada",
+   "tier": 3
+  },
+  {
+   "answer": "Water Island",
+   "tier": 3
+  },
+  {
+   "answer": "Saba",
+   "tier": 3
+  },
+  {
+   "answer": "Sint Eustatius",
+   "aliases": [
+    "Statia",
+    "St Eustatius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marie-Galante",
+   "tier": 3
+  },
+  {
+   "answer": "Basse-Terre",
+   "tier": 3
+  },
+  {
+   "answer": "Grande-Terre",
+   "tier": 3
+  },
+  {
+   "answer": "Les Saintes",
+   "aliases": [
+    "Îles des Saintes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Désirade",
+   "tier": 3
+  },
+  {
+   "answer": "Carriacou",
+   "tier": 3
+  },
+  {
+   "answer": "Petite Martinique",
+   "tier": 3
+  },
+  {
+   "answer": "Union Island",
+   "tier": 3
+  },
+  {
+   "answer": "Canouan",
+   "tier": 3
+  },
+  {
+   "answer": "Mayreau",
+   "tier": 3
+  },
+  {
+   "answer": "Tobago Cays",
+   "tier": 3
+  },
+  {
+   "answer": "Palm Island",
+   "tier": 3
+  },
+  {
+   "answer": "Petit St Vincent",
+   "tier": 3
+  },
+  {
+   "answer": "Young Island",
+   "tier": 3
+  },
+  {
+   "answer": "Redonda",
+   "tier": 3
+  },
+  {
+   "answer": "Sombrero",
+   "tier": 3
+  },
+  {
+   "answer": "Little Cayman",
+   "tier": 3
+  },
+  {
+   "answer": "Cayman Brac",
+   "tier": 3
+  },
+  {
+   "answer": "Providenciales",
+   "aliases": [
+    "Provo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Turk",
+   "tier": 3
+  },
+  {
+   "answer": "North Caicos",
+   "tier": 3
+  },
+  {
+   "answer": "Middle Caicos",
+   "tier": 3
+  },
+  {
+   "answer": "South Caicos",
+   "tier": 3
+  },
+  {
+   "answer": "Salt Cay",
+   "tier": 3
+  },
+  {
+   "answer": "Inagua",
+   "aliases": [
+    "Great Inagua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long Island Bahamas",
+   "aliases": [
+    "Long Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat Island",
+   "tier": 3
+  },
+  {
+   "answer": "San Salvador",
+   "aliases": [
+    "Guanahani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acklins",
+   "tier": 3
+  },
+  {
+   "answer": "Crooked Island",
+   "tier": 3
+  },
+  {
+   "answer": "Mayaguana",
+   "tier": 3
+  },
+  {
+   "answer": "Ragged Island",
+   "tier": 3
+  },
+  {
+   "answer": "Berry Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Harbour Island",
+   "tier": 3
+  },
+  {
+   "answer": "Paradise Island",
+   "tier": 3
+  },
+  {
+   "answer": "Vieques",
+   "tier": 3
+  },
+  {
+   "answer": "Culebra",
+   "tier": 3
+  },
+  {
+   "answer": "Mona Island",
+   "aliases": [
+    "Isla de Mona",
+    "Mona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla Saona",
+   "aliases": [
+    "Saona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla Beata",
+   "aliases": [
+    "Beata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Île à Vache",
+   "tier": 3
+  },
+  {
+   "answer": "Île de la Gonâve",
+   "aliases": [
+    "Gonave",
+    "La Gonâve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Navassa Island",
+   "aliases": [
+    "Navassa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cayo Coco",
+   "tier": 3
+  },
+  {
+   "answer": "Cayo Largo",
+   "tier": 3
+  },
+  {
+   "answer": "Cayo Santa María",
+   "tier": 3
+  },
+  {
+   "answer": "Cayo Guillermo",
+   "tier": 3
+  },
+  {
+   "answer": "Roatán",
+   "tier": 3
+  },
+  {
+   "answer": "Utila",
+   "tier": 3
+  },
+  {
+   "answer": "Guanaja",
+   "tier": 3
+  },
+  {
+   "answer": "Bay Islands",
+   "aliases": [
+    "Islas de la Bahía"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ambergris Caye",
+   "aliases": [
+    "San Pedro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caye Caulker",
+   "tier": 3
+  },
+  {
+   "answer": "Corn Islands",
+   "aliases": [
+    "Big Corn",
+    "Little Corn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "San Andrés",
+   "tier": 3
+  },
+  {
+   "answer": "Providencia",
+   "aliases": [
+    "Old Providence"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bocas del Toro",
+   "aliases": [
+    "Isla Colón"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "San Blas Islands",
+   "aliases": [
+    "Guna Yala",
+    "Kuna Yala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla Contadora",
+   "tier": 3
+  },
+  {
+   "answer": "Los Roques",
+   "tier": 3
+  },
+  {
+   "answer": "La Tortuga Island Venezuela",
+   "aliases": [
+    "Isla La Tortuga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla de Coche",
+   "aliases": [
+    "Coche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cubagua",
+   "tier": 3
+  },
+  {
+   "answer": "Isla Holbox",
+   "aliases": [
+    "Holbox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isla Contoy",
+   "aliases": [
+    "Contoy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swan Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Cayos Miskitos",
+   "tier": 3
+  },
+  {
+   "answer": "Alto Velo",
+   "tier": 3
+  },
+  {
+   "answer": "Klein Curaçao",
+   "tier": 3
+  },
+  {
+   "answer": "Klein Bonaire",
+   "tier": 3
+  },
+  {
+   "answer": "Prickly Pear Cays",
+   "tier": 3
+  },
+  {
+   "answer": "Dog Island",
+   "tier": 3
+  },
+  {
+   "answer": "Norman Island",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Island",
+   "tier": 3
+  },
+  {
+   "answer": "Guana Island",
+   "tier": 3
+  },
+  {
+   "answer": "Necker Island",
+   "tier": 3
+  },
+  {
+   "answer": "Buck Island",
+   "tier": 3
+  },
+  {
+   "answer": "Desecheo",
+   "tier": 3
+  },
+  {
+   "answer": "Caja de Muertos",
+   "tier": 3
+  },
+  {
+   "answer": "Aves Island",
+   "aliases": [
+    "Isla de Aves",
+    "Bird Island"
+   ],
+   "tier": 6,
+   "lore": "A tiny sandbank far out in the eastern Caribbean, claimed by Venezuela. It rises only a few metres above the sea."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hawaii",
+   "aliases": [
+    "Fiji",
+    "Bali",
+    "Tahiti"
+   ],
+   "reason": "A famous tropical island, but in the Pacific or Indian Ocean."
+  },
+  {
+   "answer": "Florida",
+   "aliases": [
+    "Mexico",
+    "Venezuela",
+    "Belize"
+   ],
+   "reason": "A mainland coast, not an island."
+  }
+ ],
+ "section": "Landforms and places"
+}

@@ -1,0 +1,1218 @@
+{
+ "id": "finance-insurance-companies",
+ "text": "Name an insurance company or health fund.",
+ "category": "misc",
+ "flavor": "Cover for fire, flood and theft. Ask about sea monsters and the agent goes very quiet.",
+ "rules": "Any real insurer, health fund or insurance brand, past or present, from any country.",
+ "answers": [
+  {
+   "answer": "AAMI",
+   "aliases": [
+    "Ammy",
+    "Ammi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "NRMA",
+   "aliases": [
+    "NRMA Insurance",
+    "National Roads and Motorists' Association",
+    "NMRA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Allianz",
+   "aliases": [
+    "Alianz",
+    "Allianz Australia",
+    "Allians"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Medibank",
+   "aliases": [
+    "Medibank Private",
+    "Medibanc"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bupa",
+   "aliases": [
+    "Boopa",
+    "Bupa Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Budget Direct",
+   "aliases": [
+    "Budget Direct Insurance"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "RACV",
+   "aliases": [
+    "RACV Insurance"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Youi",
+   "aliases": [
+    "Yoo-ee",
+    "Youie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "HCF",
+   "aliases": [
+    "Hospitals Contribution Fund"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "nib",
+   "aliases": [
+    "nib Health Funds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "HBF",
+   "aliases": [
+    "HBF Health"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Unity",
+   "tier": 2
+  },
+  {
+   "answer": "Teachers Health",
+   "aliases": [
+    "Teachers Health Fund"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Defence Health",
+   "tier": 2
+  },
+  {
+   "answer": "GMHBA",
+   "tier": 2
+  },
+  {
+   "answer": "Frank Health Insurance",
+   "aliases": [
+    "Frank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ahm",
+   "aliases": [
+    "ahm health insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CUA Health",
+   "aliases": [
+    "Health Partners"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfund",
+   "tier": 3
+  },
+  {
+   "answer": "Health.com.au",
+   "tier": 3
+  },
+  {
+   "answer": "Peoplecare",
+   "tier": 3
+  },
+  {
+   "answer": "Suncorp",
+   "aliases": [
+    "Suncorp Group",
+    "Suncorp Insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GIO",
+   "tier": 2
+  },
+  {
+   "answer": "Vero",
+   "tier": 2
+  },
+  {
+   "answer": "Shannons",
+   "tier": 2
+  },
+  {
+   "answer": "Apia",
+   "tier": 2
+  },
+  {
+   "answer": "Bingle",
+   "tier": 2
+  },
+  {
+   "answer": "Insurance Australia Group",
+   "aliases": [
+    "IAG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CGU",
+   "tier": 2
+  },
+  {
+   "answer": "SGIO",
+   "aliases": [
+    "SGIC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "RACQ",
+   "tier": 2
+  },
+  {
+   "answer": "RAC",
+   "aliases": [
+    "RAC WA",
+    "RAC Insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RAA",
+   "aliases": [
+    "RAA Insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RACT",
+   "tier": 3
+  },
+  {
+   "answer": "QBE",
+   "aliases": [
+    "QBE Insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zurich",
+   "aliases": [
+    "Zurich Insurance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AIA",
+   "aliases": [
+    "AIA Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "TAL",
+   "tier": 2
+  },
+  {
+   "answer": "MLC",
+   "aliases": [
+    "MLC Life"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AMP",
+   "aliases": [
+    "Australian Mutual Provident",
+    "AMP Society"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Real Insurance",
+   "tier": 2
+  },
+  {
+   "answer": "Woolworths Insurance",
+   "tier": 2
+  },
+  {
+   "answer": "Coles Insurance",
+   "tier": 2
+  },
+  {
+   "answer": "ING Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Huddle Insurance",
+   "aliases": [
+    "Huddle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hollard",
+   "tier": 3
+  },
+  {
+   "answer": "Bendigo Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Qantas Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Virgin Money Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Kogan Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Cover-More",
+   "tier": 2
+  },
+  {
+   "answer": "1Cover",
+   "tier": 3
+  },
+  {
+   "answer": "World Nomads",
+   "tier": 3
+  },
+  {
+   "answer": "Fast Cover",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Cross Travel Insurance",
+   "aliases": [
+    "SCTI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PetSure",
+   "tier": 3
+  },
+  {
+   "answer": "Bow Wow Meow",
+   "tier": 3
+  },
+  {
+   "answer": "Pet Insurance Australia",
+   "aliases": [
+    "PIA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knose",
+   "tier": 3
+  },
+  {
+   "answer": "Prudential",
+   "aliases": [
+    "Prudential plc",
+    "Prudential Financial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MetLife",
+   "tier": 2
+  },
+  {
+   "answer": "AXA",
+   "tier": 2
+  },
+  {
+   "answer": "Aviva",
+   "tier": 2
+  },
+  {
+   "answer": "Generali",
+   "aliases": [
+    "Assicurazioni Generali"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Munich Re",
+   "tier": 3
+  },
+  {
+   "answer": "Swiss Re",
+   "tier": 3
+  },
+  {
+   "answer": "Lloyd's of London",
+   "aliases": [
+    "Lloyd's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Berkshire Hathaway",
+   "aliases": [
+    "GEICO"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "State Farm",
+   "tier": 2
+  },
+  {
+   "answer": "Allstate",
+   "tier": 2
+  },
+  {
+   "answer": "Progressive",
+   "tier": 3
+  },
+  {
+   "answer": "Liberty Mutual",
+   "tier": 3
+  },
+  {
+   "answer": "Nationwide",
+   "tier": 3
+  },
+  {
+   "answer": "Farmers Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "USAA",
+   "tier": 3
+  },
+  {
+   "answer": "Travelers",
+   "aliases": [
+    "The Travelers Companies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chubb",
+   "tier": 3
+  },
+  {
+   "answer": "AIG",
+   "aliases": [
+    "American International Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Hartford",
+   "tier": 3
+  },
+  {
+   "answer": "New York Life",
+   "tier": 3
+  },
+  {
+   "answer": "Northwestern Mutual",
+   "tier": 3
+  },
+  {
+   "answer": "MassMutual",
+   "tier": 3
+  },
+  {
+   "answer": "Aflac",
+   "tier": 3
+  },
+  {
+   "answer": "UnitedHealth",
+   "aliases": [
+    "UnitedHealthcare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anthem",
+   "aliases": [
+    "Elevance Health",
+    "Elevance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cigna",
+   "tier": 3
+  },
+  {
+   "answer": "Aetna",
+   "tier": 3
+  },
+  {
+   "answer": "Humana",
+   "tier": 3
+  },
+  {
+   "answer": "Kaiser Permanente",
+   "aliases": [
+    "Kaiser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Cross Blue Shield",
+   "aliases": [
+    "Blue Cross",
+    "Blue Shield",
+    "BCBS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manulife",
+   "aliases": [
+    "John Hancock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sun Life",
+   "aliases": [
+    "Sun Life Financial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great-West Lifeco",
+   "aliases": [
+    "Canada Life"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intact",
+   "aliases": [
+    "Intact Financial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Legal & General",
+   "tier": 3
+  },
+  {
+   "answer": "Direct Line",
+   "tier": 3
+  },
+  {
+   "answer": "Admiral",
+   "tier": 3
+  },
+  {
+   "answer": "Hastings Direct",
+   "tier": 3
+  },
+  {
+   "answer": "Churchill",
+   "tier": 3
+  },
+  {
+   "answer": "Saga Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "LV=",
+   "aliases": [
+    "Liverpool Victoria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal London",
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Group",
+   "aliases": [
+    "Standard Life"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "RSA",
+   "aliases": [
+    "Royal & Sun Alliance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ping An",
+   "aliases": [
+    "Ping An Insurance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Life",
+   "aliases": [
+    "China Life Insurance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PICC",
+   "aliases": [
+    "People's Insurance Company of China"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Pacific Insurance",
+   "aliases": [
+    "CPIC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nippon Life",
+   "tier": 3
+  },
+  {
+   "answer": "Dai-ichi Life",
+   "aliases": [
+    "Dai-ichi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tokio Marine",
+   "aliases": [
+    "Tokio Marine & Nichido"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sompo",
+   "aliases": [
+    "Sompo Japan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MS&AD",
+   "tier": 3
+  },
+  {
+   "answer": "Samsung Life",
+   "aliases": [
+    "Samsung Fire & Marine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LIC",
+   "aliases": [
+    "Life Insurance Corporation of India"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HDFC Life",
+   "tier": 3
+  },
+  {
+   "answer": "ICICI Lombard",
+   "aliases": [
+    "ICICI Prudential"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Eastern",
+   "tier": 3
+  },
+  {
+   "answer": "Old Mutual",
+   "tier": 3
+  },
+  {
+   "answer": "Sanlam",
+   "tier": 3
+  },
+  {
+   "answer": "Discovery",
+   "aliases": [
+    "Discovery Health",
+    "Vitality"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ergo",
+   "tier": 3
+  },
+  {
+   "answer": "Mapfre",
+   "tier": 3
+  },
+  {
+   "answer": "Mutua Madrileña",
+   "tier": 3
+  },
+  {
+   "answer": "CNP Assurances",
+   "tier": 3
+  },
+  {
+   "answer": "Groupama",
+   "tier": 3
+  },
+  {
+   "answer": "Ageas",
+   "tier": 3
+  },
+  {
+   "answer": "NN Group",
+   "aliases": [
+    "Nationale-Nederlanden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achmea",
+   "tier": 3
+  },
+  {
+   "answer": "Baloise",
+   "tier": 3
+  },
+  {
+   "answer": "Helvetia",
+   "tier": 3
+  },
+  {
+   "answer": "Swiss Life",
+   "tier": 3
+  },
+  {
+   "answer": "Talanx",
+   "aliases": [
+    "HDI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hannover Re",
+   "tier": 3
+  },
+  {
+   "answer": "SCOR",
+   "tier": 3
+  },
+  {
+   "answer": "Gen Re",
+   "aliases": [
+    "General Re"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Everest Re",
+   "tier": 3
+  },
+  {
+   "answer": "Tower Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "AA Insurance",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Cross Health Insurance",
+   "aliases": [
+    "Southern Cross Health"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "State Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "AMI",
+   "tier": 3
+  },
+  {
+   "answer": "ACC",
+   "aliases": [
+    "Accident Compensation Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "icare",
+   "tier": 3
+  },
+  {
+   "answer": "WorkSafe Victoria",
+   "aliases": [
+    "WorkSafe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "WorkCover",
+   "aliases": [
+    "WorkCover Queensland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TAC",
+   "aliases": [
+    "Transport Accident Commission"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Comcare",
+   "tier": 3
+  },
+  {
+   "answer": "Medicare",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Medicare is the government's health scheme rather than a fund, but it is insurance. Fair enough."
+    }
+   ]
+  },
+  {
+   "answer": "ReturnToWorkSA",
+   "tier": 3
+  },
+  {
+   "answer": "EML",
+   "aliases": [
+    "Employers Mutual"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gallagher",
+   "aliases": [
+    "Arthur J. Gallagher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsh",
+   "aliases": [
+    "Marsh McLennan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aon",
+   "tier": 3
+  },
+  {
+   "answer": "Willis Towers Watson",
+   "aliases": [
+    "WTW",
+    "Willis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steadfast",
+   "tier": 3
+  },
+  {
+   "answer": "PSC Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "AUB Group",
+   "aliases": [
+    "Austbrokers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compare the Market",
+   "tier": 3
+  },
+  {
+   "answer": "iSelect",
+   "tier": 3
+  },
+  {
+   "answer": "Choosi",
+   "tier": 3
+  },
+  {
+   "answer": "Canstar",
+   "tier": 3
+  },
+  {
+   "answer": "Finder",
+   "tier": 3
+  },
+  {
+   "answer": "Clearsurance",
+   "tier": 3
+  },
+  {
+   "answer": "Latitude Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Westpac General Insurance",
+   "aliases": [
+    "BT Insurance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CommInsure",
+   "tier": 3
+  },
+  {
+   "answer": "ANZ Insurance",
+   "aliases": [
+    "OnePath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colonial Mutual",
+   "aliases": [
+    "Colonial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Mutual",
+   "aliases": [
+    "AXA Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mercantile Mutual",
+   "tier": 3
+  },
+  {
+   "answer": "City Mutual",
+   "tier": 3
+  },
+  {
+   "answer": "FAI Insurance",
+   "aliases": [
+    "FAI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HIH Insurance",
+   "aliases": [
+    "HIH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NZI",
+   "tier": 3
+  },
+  {
+   "answer": "Lumley",
+   "aliases": [
+    "Lumley General"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calliden",
+   "tier": 3
+  },
+  {
+   "answer": "Elders Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Club Marine",
+   "tier": 3
+  },
+  {
+   "answer": "Hallmark Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Guild Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Medical Indemnity Protection Society",
+   "aliases": [
+    "MIPS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avant",
+   "tier": 3
+  },
+  {
+   "answer": "MDA National",
+   "tier": 3
+  },
+  {
+   "answer": "ClearView",
+   "tier": 3
+  },
+  {
+   "answer": "Neos Life",
+   "tier": 3
+  },
+  {
+   "answer": "Integrity Life",
+   "tier": 3
+  },
+  {
+   "answer": "Resolution Life",
+   "tier": 3
+  },
+  {
+   "answer": "St Lukes Health",
+   "tier": 3
+  },
+  {
+   "answer": "Navy Health",
+   "tier": 3
+  },
+  {
+   "answer": "Police Health",
+   "tier": 3
+  },
+  {
+   "answer": "Doctors' Health Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Nurses & Midwives Health",
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Health Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Reserve Bank Health Society",
+   "tier": 3
+  },
+  {
+   "answer": "Queensland Country Health Fund",
+   "aliases": [
+    "Queensland Country Health"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Health Care Insurance",
+   "aliases": [
+    "HCi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mildura Health Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Latrobe Health Services",
+   "tier": 3
+  },
+  {
+   "answer": "Emergency Services Health",
+   "aliases": [
+    "ESH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "UniHealth",
+   "tier": 3
+  },
+  {
+   "answer": "Onemedifund",
+   "tier": 3
+  },
+  {
+   "answer": "CBHS",
+   "aliases": [
+    "CBHS Health Fund"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transport Health",
+   "tier": 3
+  },
+  {
+   "answer": "rt health",
+   "tier": 3
+  },
+  {
+   "answer": "Union Health",
+   "aliases": [
+    "TUH",
+    "TUH Health Fund"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ACA Health",
+   "tier": 3
+  },
+  {
+   "answer": "Health Insurance Fund of Australia",
+   "aliases": [
+    "HIF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GU Health",
+   "tier": 3
+  },
+  {
+   "answer": "Hunter Health Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Hiscox",
+   "tier": 3
+  },
+  {
+   "answer": "Beazley",
+   "tier": 3
+  },
+  {
+   "answer": "Markel",
+   "tier": 3
+  },
+  {
+   "answer": "Lemonade",
+   "tier": 3
+  },
+  {
+   "answer": "Root Insurance",
+   "aliases": [
+    "Root"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oscar Health",
+   "aliases": [
+    "Oscar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hippo",
+   "tier": 3
+  },
+  {
+   "answer": "Clover Health",
+   "tier": 3
+  },
+  {
+   "answer": "Zego",
+   "tier": 3
+  },
+  {
+   "answer": "Cuvva",
+   "tier": 3
+  },
+  {
+   "answer": "By Miles",
+   "tier": 3
+  },
+  {
+   "answer": "Bought By Many",
+   "aliases": [
+    "ManyPets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petplan",
+   "tier": 3
+  },
+  {
+   "answer": "Trupanion",
+   "tier": 3
+  },
+  {
+   "answer": "Equitable Life Assurance Society",
+   "aliases": [
+    "The Equitable"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sun Fire Office",
+   "tier": 4
+  },
+  {
+   "answer": "Hand in Hand Fire Office",
+   "tier": 4
+  },
+  {
+   "answer": "Amicable Society",
+   "tier": 6,
+   "lore": "Founded in London in 1706, the Amicable Society for a Perpetual Assurance Office is often called the first life insurance company in the world."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Insurance",
+   "aliases": [
+    "Policy",
+    "Premium",
+    "Excess"
+   ],
+   "reason": "name an insurer, not an insurance word"
+  }
+ ],
+ "section": "Companies"
+}

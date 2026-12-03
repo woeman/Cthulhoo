@@ -1,0 +1,600 @@
+{
+ "id": "anatomy-things-that-help-you-see",
+ "text": "Name something that helps you see.",
+ "category": "science",
+ "flavor": "Down here, past the last of the sunlight, you would give anything for one of these.",
+ "rules": "Anything that helps people see better, further, closer or in the dark, from glasses to torches to telescopes.",
+ "answers": [
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Spectacles",
+    "Specs",
+    "Eyeglasses",
+    "Glases",
+    "Reading glasses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Flashlight",
+    "Torches",
+    "Head torch",
+    "Headlamp",
+    "Tourch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Telescope",
+   "aliases": [
+    "Telescopes",
+    "Telescop",
+    "Telliscope"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Microscope",
+   "aliases": [
+    "Microscopes",
+    "Microscop",
+    "Mircoscope"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Binoculars",
+   "aliases": [
+    "Binoculers",
+    "Binocculars",
+    "Field glasses",
+    "Binos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magnifying glass",
+   "aliases": [
+    "Magnifier",
+    "Magnifing glass",
+    "Hand lens",
+    "Magnifying lens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light",
+   "aliases": [
+    "Lights",
+    "Light bulb",
+    "Lamp",
+    "Lamps",
+    "Globe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Contact lenses",
+   "aliases": [
+    "Contacts",
+    "Contact lens",
+    "Contacts lenses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun",
+   "aliases": [
+    "Sunlight",
+    "Daylight"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eyes",
+   "aliases": [
+    "Eye",
+    "Eyeballs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sunglasses",
+   "aliases": [
+    "Sunnies",
+    "Shades"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candle",
+   "aliases": [
+    "Candles",
+    "Candlelight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lantern",
+   "aliases": [
+    "Lanterns",
+    "Oil lamp",
+    "Kerosene lamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night vision goggles",
+   "aliases": [
+    "Night vision",
+    "NVG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goggles",
+   "aliases": [
+    "Swimming goggles",
+    "Ski goggles",
+    "Safety goggles",
+    "Diving mask",
+    "Snorkel mask"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Rear-view mirror",
+    "Side mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Periscope",
+   "aliases": [
+    "Periscopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "aliases": [
+    "Cameras",
+    "Zoom lens",
+    "Lens",
+    "Lenses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone torch",
+   "aliases": [
+    "Phone camera",
+    "Phone flashlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headlights",
+   "aliases": [
+    "Headlight",
+    "High beam",
+    "Car lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Street lights",
+   "aliases": [
+    "Street lamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lighthouse",
+   "aliases": [
+    "Lighthouses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moon",
+   "aliases": [
+    "Moonlight",
+    "Full moon",
+    "Stars",
+    "Starlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire",
+   "aliases": [
+    "Campfire",
+    "Bonfire",
+    "Fireplace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spotlight",
+   "aliases": [
+    "Spotlights",
+    "Floodlight",
+    "Floodlights",
+    "Searchlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night light",
+   "aliases": [
+    "Lava lamp",
+    "Fairy lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glow stick",
+   "aliases": [
+    "Glow sticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Optometrist",
+   "aliases": [
+    "Optician",
+    "Eye doctor",
+    "Eye test",
+    "Eye chart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laser eye surgery",
+   "aliases": [
+    "LASIK",
+    "Eye surgery",
+    "Cataract surgery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eye drops",
+   "tier": 2
+  },
+  {
+   "answer": "Monocle",
+   "tier": 2
+  },
+  {
+   "answer": "Opera glasses",
+   "tier": 2
+  },
+  {
+   "answer": "Bifocals",
+   "aliases": [
+    "Progressive lenses",
+    "Varifocals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnifying app",
+   "aliases": [
+    "Screen reader",
+    "Zoom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "Cap",
+    "Visor",
+    "Sun visor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "Windscreen",
+    "Windshield",
+    "Wipers",
+    "Windscreen wipers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spyglass",
+   "aliases": [
+    "Monocular",
+    "Pirate telescope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "X-rays",
+    "MRI",
+    "Ultrasound",
+    "Scan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermal camera",
+   "aliases": [
+    "Thermal imaging",
+    "Infrared camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radar",
+   "aliases": [
+    "Sonar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Security camera",
+   "aliases": [
+    "CCTV",
+    "Doorbell camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peephole",
+   "aliases": [
+    "Spy hole",
+    "Door viewer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass",
+   "aliases": [
+    "Clear glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lens cleaner",
+   "aliases": [
+    "Glasses cloth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reflector",
+   "aliases": [
+    "Reflectors",
+    "Cat's eyes",
+    "Hi-vis vest",
+    "Hi-vis",
+    "Reflective tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carrots",
+   "aliases": [
+    "Vitamin A"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Carrots will not give you night vision, but their vitamin A does help keep eyes healthy."
+    }
+   ]
+  },
+  {
+   "answer": "Big print",
+   "aliases": [
+    "Large print"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guide dog",
+   "aliases": [
+    "Seeing-eye dog",
+    "Cane",
+    "White cane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drone",
+   "aliases": [
+    "Drones",
+    "Satellite",
+    "Satellites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hubble",
+   "aliases": [
+    "Hubble Space Telescope",
+    "James Webb",
+    "James Webb Space Telescope",
+    "Webb"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Observatory",
+   "aliases": [
+    "Observatories"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Endoscope",
+   "aliases": [
+    "Camera pill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ophthalmoscope",
+   "aliases": [
+    "Otoscope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stage lights",
+   "aliases": [
+    "Torchlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bike light",
+   "aliases": [
+    "Bicycle light",
+    "Bike lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lightning",
+   "aliases": [
+    "Lightning flash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fireflies",
+   "aliases": [
+    "Firefly",
+    "Glow worms",
+    "Bioluminescence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neon sign",
+   "aliases": [
+    "Neon lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fresnel lens",
+   "aliases": [
+    "Page magnifier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loupe",
+   "aliases": [
+    "Jeweller's loupe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaleidoscope",
+   "tier": 3
+  },
+  {
+   "answer": "Camera obscura",
+   "tier": 3
+  },
+  {
+   "answer": "Pinhole viewer",
+   "aliases": [
+    "Eclipse glasses",
+    "Solar viewer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viewmaster",
+   "aliases": [
+    "Stereoscope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rangefinder",
+   "tier": 3
+  },
+  {
+   "answer": "Theodolite",
+   "tier": 3
+  },
+  {
+   "answer": "Sextant",
+   "tier": 3
+  },
+  {
+   "answer": "Bathyscope",
+   "aliases": [
+    "Glass-bottom boat",
+    "Water scope",
+    "Viewing bucket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dive torch",
+   "aliases": [
+    "Underwater torch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prism",
+   "aliases": [
+    "Prisms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Head mirror",
+   "tier": 3
+  },
+  {
+   "answer": "Light pipe",
+   "aliases": [
+    "Optical fibre",
+    "Fibre optics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibn al-Haytham's Book of Optics",
+   "aliases": [
+    "Book of Optics"
+   ],
+   "tier": 6,
+   "lore": "Written in Cairo about 1,000 years ago, it showed that we see because light enters the eye, not because eyes send rays out."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Blindfold",
+   "aliases": [
+    "Sleep mask",
+    "Eye mask"
+   ],
+   "reason": "That stops you seeing, rather than helping."
+  }
+ ],
+ "section": "Health"
+}

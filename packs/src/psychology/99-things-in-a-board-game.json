@@ -1,0 +1,803 @@
+{
+ "id": "psychology-things-in-a-board-game",
+ "text": "Name something you find in a board game box.",
+ "category": "misc",
+ "flavor": "A board game washes up, soggy, its pieces scattered on the sand. One counter is missing. Something kept it.",
+ "rules": "Any piece, part or common feature of board games: dice, counters, cards, boards, money, rules and so on.",
+ "answers": [
+  {
+   "answer": "Dice",
+   "aliases": [
+    "Die",
+    "Dices",
+    "Dise",
+    "Six-sided dice",
+    "D6"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Board",
+   "aliases": [
+    "Game board",
+    "Boards",
+    "Bored"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Counters",
+   "aliases": [
+    "Counter",
+    "Tokens",
+    "Token",
+    "Pieces",
+    "Game pieces",
+    "Playing pieces",
+    "Markers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cards",
+   "aliases": [
+    "Card",
+    "Playing cards",
+    "Card deck",
+    "Deck of cards",
+    "Chance cards",
+    "Community Chest cards",
+    "Chance",
+    "Community Chest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Money",
+   "aliases": [
+    "Fake money",
+    "Play money",
+    "Monopoly money",
+    "Cash",
+    "Notes",
+    "Paper money"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rules",
+   "aliases": [
+    "Rule book",
+    "Instructions",
+    "Instruction booklet",
+    "Rules sheet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spinner",
+   "aliases": [
+    "Spinners",
+    "Spinning arrow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Timer",
+   "aliases": [
+    "Sand timer",
+    "Egg timer",
+    "Hourglass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pawns",
+   "aliases": [
+    "Pawn",
+    "Player pieces",
+    "Meeples",
+    "Meeple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hotels",
+   "aliases": [
+    "Hotel",
+    "Houses",
+    "House",
+    "Little houses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Property cards",
+   "aliases": [
+    "Title deeds",
+    "Deeds",
+    "Properties"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chess pieces",
+   "aliases": [
+    "King",
+    "Queen",
+    "Bishop",
+    "Knight",
+    "Rook",
+    "Castle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Draughts pieces",
+   "aliases": [
+    "Checkers",
+    "Draughts",
+    "Kings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Letter tiles",
+   "aliases": [
+    "Tiles",
+    "Scrabble tiles",
+    "Letters",
+    "Tile rack",
+    "Racks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Score pad",
+   "aliases": [
+    "Score sheet",
+    "Pencil",
+    "Pencils",
+    "Pen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box",
+   "aliases": [
+    "Game box",
+    "Lid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snakes",
+   "aliases": [
+    "Ladders",
+    "Snakes and ladders",
+    "Chutes and ladders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jail",
+   "aliases": [
+    "Go to Jail",
+    "Free Parking",
+    "Get out of jail free card",
+    "Jail card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Top hat",
+   "aliases": [
+    "Boot",
+    "Thimble",
+    "Iron",
+    "Dog",
+    "Car",
+    "Battleship",
+    "Wheelbarrow",
+    "Monopoly pieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Banker",
+   "aliases": [
+    "Bank",
+    "Bank tray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pegs",
+   "aliases": [
+    "Peg",
+    "Pegboard",
+    "Cribbage board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marbles",
+   "aliases": [
+    "Marble",
+    "Chinese checkers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plastic people",
+   "aliases": [
+    "Little people",
+    "Figurines",
+    "Figures",
+    "Miniatures"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cluedo suspects",
+   "aliases": [
+    "Miss Scarlett",
+    "Colonel Mustard",
+    "Professor Plum",
+    "Reverend Green",
+    "Mrs Peacock",
+    "Mrs White",
+    "Dr Orchid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weapons",
+   "aliases": [
+    "Candlestick",
+    "Dagger",
+    "Lead pipe",
+    "Revolver",
+    "Rope",
+    "Spanner",
+    "Wrench"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envelope",
+   "aliases": [
+    "Murder envelope",
+    "Secret envelope",
+    "Confidential envelope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Detective notepad",
+   "aliases": [
+    "Notepad",
+    "Notebook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Question cards",
+   "aliases": [
+    "Trivia cards",
+    "Questions",
+    "Answer cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wedges",
+   "aliases": [
+    "Pie",
+    "Trivial Pursuit wedges",
+    "Cheese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buzzer",
+   "aliases": [
+    "Bell",
+    "Buttons",
+    "Button"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stand",
+   "aliases": [
+    "Card stand",
+    "Card holder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cars",
+   "aliases": [
+    "Little cars",
+    "Game of Life cars",
+    "Peg people"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheel",
+   "aliases": [
+    "Spinning wheel",
+    "Wheel of fortune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridges",
+   "aliases": [
+    "Mountain",
+    "Trees",
+    "Cardboard pieces",
+    "Punch-out pieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hex tiles",
+   "aliases": [
+    "Hexes",
+    "Hexagons",
+    "Catan tiles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Resource cards",
+   "aliases": [
+    "Wood",
+    "Brick",
+    "Sheep",
+    "Wheat",
+    "Ore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robber",
+   "aliases": [
+    "Thief"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roads",
+   "aliases": [
+    "Settlements",
+    "Cities"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armies",
+   "aliases": [
+    "Soldiers",
+    "Tanks",
+    "Troops",
+    "Cannons",
+    "Cavalry",
+    "Risk pieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Map",
+   "aliases": [
+    "World map",
+    "Countries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hit pegs",
+   "aliases": [
+    "Miss pegs",
+    "Red pegs",
+    "White pegs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blocks",
+   "aliases": [
+    "Jenga blocks",
+    "Wooden blocks",
+    "Tower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Operation patient",
+   "aliases": [
+    "Tweezers",
+    "Funny bones",
+    "Buzzing nose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guess Who faces",
+   "aliases": [
+    "Faces",
+    "Character cards",
+    "Flip-up faces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drawing pad",
+   "aliases": [
+    "Whiteboard",
+    "Whiteboard marker",
+    "Drawing paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clay",
+   "aliases": [
+    "Play-Doh",
+    "Playdough",
+    "Modelling clay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charades cards",
+   "aliases": [
+    "Charades"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taboo cards",
+   "aliases": [
+    "Squeaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plastic tray",
+   "aliases": [
+    "Insert",
+    "Box insert",
+    "Storage tray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zip-lock bags",
+   "aliases": [
+    "Plastic bags",
+    "Bags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Expansion pack",
+   "aliases": [
+    "Expansion",
+    "Extra pieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spare pieces",
+   "aliases": [
+    "Missing pieces",
+    "Lost pieces"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Advertisement",
+   "aliases": [
+    "Leaflet",
+    "Catalogue",
+    "Flyer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battery",
+   "aliases": [
+    "Batteries",
+    "Electronic unit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rings",
+   "aliases": [
+    "Ring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Health tokens",
+   "aliases": [
+    "Life tokens",
+    "Hearts",
+    "Damage tokens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turn tracker",
+   "aliases": [
+    "Score track",
+    "Score board",
+    "Track"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First player marker",
+   "aliases": [
+    "Start player token"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crown",
+   "aliases": [
+    "Crowns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flags",
+   "aliases": [
+    "Flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polyhedral dice",
+   "aliases": [
+    "D20",
+    "D12",
+    "D10",
+    "D8",
+    "D4",
+    "Twenty-sided dice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dice tower",
+   "aliases": [
+    "Dice cup",
+    "Shaker",
+    "Dice shaker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dice tray",
+   "tier": 3
+  },
+  {
+   "answer": "Card sleeves",
+   "aliases": [
+    "Sleeves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Standees",
+   "aliases": [
+    "Cardboard standees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plastic bases",
+   "aliases": [
+    "Bases"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minis",
+   "aliases": [
+    "Painted minis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Errata",
+   "aliases": [
+    "FAQ",
+    "Rules errata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scenario book",
+   "aliases": [
+    "Campaign book",
+    "Legacy deck",
+    "Stickers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sealed envelopes",
+   "aliases": [
+    "Do not open boxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shuffle",
+   "aliases": [
+    "Discard pile",
+    "Draw pile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doubles",
+   "aliases": [
+    "Rolling doubles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snake eyes",
+   "aliases": [
+    "Double six",
+    "Box cars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Backgammon board",
+   "aliases": [
+    "Backgammon",
+    "Doubling cube",
+    "Points"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahjong tiles",
+   "aliases": [
+    "Mahjong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dominoes",
+   "aliases": [
+    "Domino",
+    "Dominos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mancala stones",
+   "aliases": [
+    "Mancala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse Trap",
+   "aliases": [
+    "Mouse trap pieces",
+    "Cage",
+    "Crank",
+    "Bathtub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hungry Hippos",
+   "aliases": [
+    "Hippos",
+    "Hippo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battleships",
+   "aliases": [
+    "Ships",
+    "Ship pegs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Connect Four frame",
+   "aliases": [
+    "Discs",
+    "Coloured discs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gems",
+   "aliases": [
+    "Jewels",
+    "Crystals",
+    "Gold coins",
+    "Coins",
+    "Treasure"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squares",
+   "aliases": [
+    "Spaces",
+    "Start square",
+    "Finish",
+    "Home"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Go square",
+   "aliases": [
+    "Pass Go",
+    "Collect $200"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Role cards",
+   "aliases": [
+    "Player cards",
+    "Character sheets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Go stones",
+   "aliases": [
+    "Goban",
+    "Stones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pips",
+   "aliases": [
+    "Spots on the dice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squidger",
+   "aliases": [
+    "Tiddlywinks",
+    "Winks"
+   ],
+   "tier": 6,
+   "lore": "The larger disc in tiddlywinks, used to flick the little winks into the pot; Cambridge students revived the game in 1955."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Joystick",
+   "aliases": [
+    "Controller",
+    "Screen"
+   ],
+   "reason": "That's a video game, not a board game."
+  }
+ ],
+ "section": "Everyday mind"
+}

@@ -1,0 +1,480 @@
+{
+ "id": "languages-rhymes-with-sea",
+ "text": "Name a word that rhymes with sea.",
+ "category": "language",
+ "flavor": "Salt, spray and a long way down. The tide hums the same note over and over, all night long.",
+ "rules": "Any real English word that ends on a stressed ee sound, like agree. Names and phrases don't count, and spelling must be exact.",
+ "exact": true,
+ "answers": [
+  {
+   "answer": "Me",
+   "tier": 1
+  },
+  {
+   "answer": "See",
+   "tier": 1
+  },
+  {
+   "answer": "Tea",
+   "tier": 1
+  },
+  {
+   "answer": "Tree",
+   "tier": 1
+  },
+  {
+   "answer": "Free",
+   "tier": 1
+  },
+  {
+   "answer": "Bee",
+   "tier": 1
+  },
+  {
+   "answer": "Key",
+   "tier": 1
+  },
+  {
+   "answer": "Knee",
+   "tier": 1
+  },
+  {
+   "answer": "Three",
+   "tier": 1
+  },
+  {
+   "answer": "We",
+   "tier": 1
+  },
+  {
+   "answer": "He",
+   "tier": 1
+  },
+  {
+   "answer": "She",
+   "tier": 1
+  },
+  {
+   "answer": "Be",
+   "tier": 1
+  },
+  {
+   "answer": "Pea",
+   "tier": 1
+  },
+  {
+   "answer": "Flea",
+   "tier": 2
+  },
+  {
+   "answer": "Flee",
+   "tier": 2
+  },
+  {
+   "answer": "Glee",
+   "tier": 2
+  },
+  {
+   "answer": "Agree",
+   "tier": 2
+  },
+  {
+   "answer": "Degree",
+   "tier": 2
+  },
+  {
+   "answer": "Ski",
+   "tier": 2
+  },
+  {
+   "answer": "Spree",
+   "tier": 2
+  },
+  {
+   "answer": "Plea",
+   "tier": 2
+  },
+  {
+   "answer": "Tee",
+   "tier": 2
+  },
+  {
+   "answer": "Fee",
+   "tier": 2
+  },
+  {
+   "answer": "Wee",
+   "tier": 2
+  },
+  {
+   "answer": "Lee",
+   "tier": 2
+  },
+  {
+   "answer": "Gee",
+   "tier": 2
+  },
+  {
+   "answer": "Thee",
+   "tier": 2
+  },
+  {
+   "answer": "Ye",
+   "tier": 2
+  },
+  {
+   "answer": "Brie",
+   "tier": 2
+  },
+  {
+   "answer": "Quay",
+   "tier": 2
+  },
+  {
+   "answer": "Chimpanzee",
+   "tier": 2
+  },
+  {
+   "answer": "Guarantee",
+   "tier": 2
+  },
+  {
+   "answer": "Referee",
+   "tier": 2
+  },
+  {
+   "answer": "Refugee",
+   "tier": 2
+  },
+  {
+   "answer": "Jamboree",
+   "tier": 2
+  },
+  {
+   "answer": "Disagree",
+   "tier": 2
+  },
+  {
+   "answer": "Decree",
+   "tier": 2
+  },
+  {
+   "answer": "Employee",
+   "tier": 2
+  },
+  {
+   "answer": "Trainee",
+   "tier": 2
+  },
+  {
+   "answer": "Bumblebee",
+   "tier": 2
+  },
+  {
+   "answer": "Honeybee",
+   "tier": 2
+  },
+  {
+   "answer": "Debris",
+   "tier": 2
+  },
+  {
+   "answer": "Marquee",
+   "tier": 2
+  },
+  {
+   "answer": "Puree",
+   "tier": 2
+  },
+  {
+   "answer": "Sightsee",
+   "tier": 2
+  },
+  {
+   "answer": "Oversee",
+   "tier": 2
+  },
+  {
+   "answer": "Foresee",
+   "tier": 2
+  },
+  {
+   "answer": "Teepee",
+   "tier": 2
+  },
+  {
+   "answer": "Tepee",
+   "tier": 2
+  },
+  {
+   "answer": "Repartee",
+   "tier": 2
+  },
+  {
+   "answer": "Pedigree",
+   "tier": 2
+  },
+  {
+   "answer": "Jubilee",
+   "tier": 2
+  },
+  {
+   "answer": "Manatee",
+   "tier": 2
+  },
+  {
+   "answer": "Wannabe",
+   "tier": 2
+  },
+  {
+   "answer": "Absentee",
+   "tier": 2
+  },
+  {
+   "answer": "Addressee",
+   "tier": 2
+  },
+  {
+   "answer": "Devotee",
+   "tier": 2
+  },
+  {
+   "answer": "Divorcee",
+   "tier": 2
+  },
+  {
+   "answer": "Payee",
+   "tier": 2
+  },
+  {
+   "answer": "Nominee",
+   "tier": 2
+  },
+  {
+   "answer": "Licensee",
+   "tier": 2
+  },
+  {
+   "answer": "Detainee",
+   "tier": 2
+  },
+  {
+   "answer": "Draftee",
+   "tier": 2
+  },
+  {
+   "answer": "Escapee",
+   "tier": 2
+  },
+  {
+   "answer": "Retiree",
+   "tier": 2
+  },
+  {
+   "answer": "Returnee",
+   "tier": 2
+  },
+  {
+   "answer": "Amputee",
+   "tier": 2
+  },
+  {
+   "answer": "Interviewee",
+   "tier": 2
+  },
+  {
+   "answer": "Attendee",
+   "tier": 2
+  },
+  {
+   "answer": "Inductee",
+   "tier": 2
+  },
+  {
+   "answer": "Appointee",
+   "tier": 2
+  },
+  {
+   "answer": "Trustee",
+   "tier": 2
+  },
+  {
+   "answer": "Goatee",
+   "tier": 2
+  },
+  {
+   "answer": "Banshee",
+   "tier": 2
+  },
+  {
+   "answer": "Dungaree",
+   "tier": 2
+  },
+  {
+   "answer": "Chickadee",
+   "tier": 2
+  },
+  {
+   "answer": "Fricassee",
+   "tier": 2
+  },
+  {
+   "answer": "Filigree",
+   "tier": 2
+  },
+  {
+   "answer": "Potpourri",
+   "tier": 2
+  },
+  {
+   "answer": "Shoetree",
+   "tier": 2
+  },
+  {
+   "answer": "Bootee",
+   "tier": 3
+  },
+  {
+   "answer": "Fleur-de-lis",
+   "tier": 3
+  },
+  {
+   "answer": "Fleur-de-lys",
+   "tier": 3
+  },
+  {
+   "answer": "Kedgeree",
+   "tier": 3
+  },
+  {
+   "answer": "Settee",
+   "tier": 3
+  },
+  {
+   "answer": "Grantee",
+   "tier": 3
+  },
+  {
+   "answer": "Lessee",
+   "tier": 3
+  },
+  {
+   "answer": "Mortgagee",
+   "tier": 3
+  },
+  {
+   "answer": "Patentee",
+   "tier": 3
+  },
+  {
+   "answer": "Bargee",
+   "tier": 3
+  },
+  {
+   "answer": "Emcee",
+   "tier": 3
+  },
+  {
+   "answer": "Chickpea",
+   "tier": 3
+  },
+  {
+   "answer": "Sweetpea",
+   "tier": 3
+  },
+  {
+   "answer": "Carefree",
+   "tier": 3
+  },
+  {
+   "answer": "Duty-free",
+   "tier": 3
+  },
+  {
+   "answer": "Tax-free",
+   "tier": 3
+  },
+  {
+   "answer": "Fancy-free",
+   "tier": 3
+  },
+  {
+   "answer": "Scot-free",
+   "tier": 3
+  },
+  {
+   "answer": "Hands-free",
+   "tier": 3
+  },
+  {
+   "answer": "Sugar-free",
+   "tier": 3
+  },
+  {
+   "answer": "Fat-free",
+   "tier": 3
+  },
+  {
+   "answer": "Rent-free",
+   "tier": 3
+  },
+  {
+   "answer": "Toll-free",
+   "tier": 3
+  },
+  {
+   "answer": "Gluten-free",
+   "tier": 3
+  },
+  {
+   "answer": "Smoke-free",
+   "tier": 3
+  },
+  {
+   "answer": "Bourgeoisie",
+   "tier": 3
+  },
+  {
+   "answer": "Undersea",
+   "tier": 3
+  },
+  {
+   "answer": "Unfree",
+   "tier": 3
+  },
+  {
+   "answer": "Pongee",
+   "tier": 3
+  },
+  {
+   "answer": "Ti",
+   "tier": 3
+  },
+  {
+   "answer": "Ghee",
+   "tier": 3
+  },
+  {
+   "answer": "Qi",
+   "tier": 3
+  },
+  {
+   "answer": "Grandee",
+   "tier": 6,
+   "lore": "A Spanish or Portuguese nobleman of the very highest rank, who was allowed to keep his hat on in front of the king."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Happy",
+   "aliases": [
+    "Funny",
+    "Money",
+    "Pretty",
+    "Coffee"
+   ],
+   "reason": "The ee is not stressed, so it only half rhymes. Try a word that ends on a strong ee."
+  }
+ ],
+ "section": "Word play"
+}

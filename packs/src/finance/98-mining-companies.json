@@ -1,0 +1,1154 @@
+{
+ "id": "finance-mining-companies",
+ "text": "Name a mining company.",
+ "category": "misc",
+ "flavor": "Dig deep enough and you find iron, gold and coal. Dig deeper still and something finds you.",
+ "rules": "Any real company that mines metals, minerals, coal or gems, past or present, from any country.",
+ "answers": [
+  {
+   "answer": "BHP",
+   "aliases": [
+    "BHP Billiton",
+    "Broken Hill Proprietary",
+    "Broken Hill Proprietary Company",
+    "Big Australian",
+    "BHP Group",
+    "BPH"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rio Tinto",
+   "aliases": [
+    "Rio",
+    "Rio Tinto Group",
+    "CRA",
+    "Conzinc Riotinto",
+    "Rio Tinto Zinc",
+    "RTZ",
+    "Rio Tino",
+    "Rio Tinta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fortescue",
+   "aliases": [
+    "Fortescue Metals Group",
+    "FMG",
+    "Fortescue Metals",
+    "Fortesque"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Newmont",
+   "aliases": [
+    "Newmont Mining",
+    "Newcrest",
+    "Newcrest Mining",
+    "Newmount"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hancock Prospecting",
+   "aliases": [
+    "Hancock",
+    "Roy Hill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glencore",
+   "aliases": [
+    "Glencore Xstrata",
+    "Xstrata",
+    "Glencor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vale",
+   "aliases": [
+    "Vale SA",
+    "Companhia Vale do Rio Doce",
+    "CVRD"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anglo American",
+   "aliases": [
+    "Anglo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "De Beers",
+   "aliases": [
+    "De Beer",
+    "De Beers Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South32",
+   "tier": 2
+  },
+  {
+   "answer": "Northern Star",
+   "aliases": [
+    "Northern Star Resources"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Evolution Mining",
+   "aliases": [
+    "Evolution"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mineral Resources",
+   "aliases": [
+    "MinRes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pilbara Minerals",
+   "aliases": [
+    "PLS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IGO",
+   "aliases": [
+    "Independence Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lynas",
+   "aliases": [
+    "Lynas Rare Earths",
+    "Lynas Corporation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iluka",
+   "aliases": [
+    "Iluka Resources"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitehaven",
+   "aliases": [
+    "Whitehaven Coal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yancoal",
+   "aliases": [
+    "Yancoal Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Hope",
+   "aliases": [
+    "New Hope Coal",
+    "New Hope Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coronado",
+   "aliases": [
+    "Coronado Global Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peabody",
+   "aliases": [
+    "Peabody Energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barrick",
+   "aliases": [
+    "Barrick Gold",
+    "Barrick Mining"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freeport-McMoRan",
+   "aliases": [
+    "Freeport"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teck",
+   "aliases": [
+    "Teck Resources",
+    "Teck Cominco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agnico Eagle",
+   "aliases": [
+    "Agnico Eagle Mines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinross",
+   "aliases": [
+    "Kinross Gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gold Fields",
+   "tier": 2
+  },
+  {
+   "answer": "AngloGold Ashanti",
+   "aliases": [
+    "AngloGold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sibanye-Stillwater",
+   "aliases": [
+    "Sibanye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norilsk Nickel",
+   "aliases": [
+    "Nornickel",
+    "Norilsk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alrosa",
+   "tier": 2
+  },
+  {
+   "answer": "Polyus",
+   "aliases": [
+    "Polyus Gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rusal",
+   "aliases": [
+    "United Company Rusal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antofagasta",
+   "aliases": [
+    "Antofagasta Minerals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Codelco",
+   "tier": 2
+  },
+  {
+   "answer": "Southern Copper",
+   "aliases": [
+    "Grupo México"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First Quantum",
+   "aliases": [
+    "First Quantum Minerals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zijin Mining",
+   "aliases": [
+    "Zijin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "China Shenhua",
+   "aliases": [
+    "Shenhua",
+    "China Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coal India",
+   "aliases": [
+    "Coal India Limited"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vedanta",
+   "aliases": [
+    "Vedanta Resources",
+    "Hindustan Zinc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Albemarle",
+   "tier": 2
+  },
+  {
+   "answer": "SQM",
+   "aliases": [
+    "Sociedad Química y Minera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cameco",
+   "tier": 2
+  },
+  {
+   "answer": "Kazatomprom",
+   "tier": 3
+  },
+  {
+   "answer": "Alcoa",
+   "aliases": [
+    "Aluminum Company of America"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arch Resources",
+   "aliases": [
+    "Arch Coal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consol Energy",
+   "aliases": [
+    "Consol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleveland-Cliffs",
+   "aliases": [
+    "Cliffs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nutrien",
+   "aliases": [
+    "PotashCorp",
+    "Agrium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mosaic",
+   "aliases": [
+    "The Mosaic Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imerys",
+   "tier": 3
+  },
+  {
+   "answer": "Boliden",
+   "tier": 3
+  },
+  {
+   "answer": "LKAB",
+   "aliases": [
+    "Luossavaara-Kiirunavaara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ArcelorMittal",
+   "tier": 2
+  },
+  {
+   "answer": "Tata Steel",
+   "tier": 2
+  },
+  {
+   "answer": "Ok Tedi",
+   "aliases": [
+    "Ok Tedi Mining"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Western Mining Corporation",
+   "aliases": [
+    "WMC",
+    "WMC Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MIM",
+   "aliases": [
+    "Mount Isa Mines",
+    "MIM Holdings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Broken Hill",
+   "aliases": [
+    "North Limited",
+    "North Ltd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pasminco",
+   "tier": 3
+  },
+  {
+   "answer": "Normandy Mining",
+   "aliases": [
+    "Normandy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sons of Gwalia",
+   "tier": 3
+  },
+  {
+   "answer": "Hamersley Iron",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Newman Mining",
+   "aliases": [
+    "Mount Newman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Comalco",
+   "tier": 3
+  },
+  {
+   "answer": "OZ Minerals",
+   "aliases": [
+    "Zinifex",
+    "Oxiana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Perseverance",
+   "aliases": [
+    "Perseverance Mining"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paladin Energy",
+   "aliases": [
+    "Paladin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Energy Resources of Australia",
+   "aliases": [
+    "ERA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boss Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Liontown",
+   "aliases": [
+    "Liontown Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Core Lithium",
+   "tier": 3
+  },
+  {
+   "answer": "Allkem",
+   "aliases": [
+    "Galaxy Resources",
+    "Orocobre",
+    "Arcadium Lithium",
+    "Arcadium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sayona",
+   "aliases": [
+    "Sayona Mining"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chalice",
+   "aliases": [
+    "Chalice Mining"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sandfire",
+   "aliases": [
+    "Sandfire Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "29Metals",
+   "tier": 3
+  },
+  {
+   "answer": "Aeris Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Capricorn Metals",
+   "tier": 3
+  },
+  {
+   "answer": "Ramelius",
+   "aliases": [
+    "Ramelius Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regis Resources",
+   "aliases": [
+    "Regis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westgold",
+   "aliases": [
+    "Westgold Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gold Road",
+   "aliases": [
+    "Gold Road Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Perseus",
+   "aliases": [
+    "Perseus Mining"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genesis Minerals",
+   "tier": 3
+  },
+  {
+   "answer": "De Grey Mining",
+   "aliases": [
+    "De Grey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bellevue Gold",
+   "tier": 3
+  },
+  {
+   "answer": "St Barbara",
+   "tier": 3
+  },
+  {
+   "answer": "Silver Lake Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Red 5",
+   "tier": 3
+  },
+  {
+   "answer": "Emerald Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Resolute Mining",
+   "aliases": [
+    "Resolute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Champion Iron",
+   "tier": 3
+  },
+  {
+   "answer": "Mount Gibson Iron",
+   "aliases": [
+    "Mount Gibson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grange Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Arrium",
+   "aliases": [
+    "OneSteel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BlueScope",
+   "aliases": [
+    "BlueScope Steel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas Iron",
+   "tier": 3
+  },
+  {
+   "answer": "CITIC Pacific Mining",
+   "aliases": [
+    "Sino Iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mineral Commodities",
+   "tier": 3
+  },
+  {
+   "answer": "Base Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Alkane Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Australian Strategic Materials",
+   "aliases": [
+    "ASM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arafura",
+   "aliases": [
+    "Arafura Rare Earths"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hastings Technology Metals",
+   "tier": 3
+  },
+  {
+   "answer": "Nickel Industries",
+   "aliases": [
+    "Nickel Mines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Areas",
+   "tier": 3
+  },
+  {
+   "answer": "Panoramic Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Bathurst Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Stanmore Resources",
+   "aliases": [
+    "Stanmore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bowen Coking Coal",
+   "tier": 3
+  },
+  {
+   "answer": "Terracom",
+   "tier": 3
+  },
+  {
+   "answer": "Centennial Coal",
+   "tier": 3
+  },
+  {
+   "answer": "Idemitsu Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Wesfarmers Curragh",
+   "aliases": [
+    "Curragh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thiess",
+   "tier": 3
+  },
+  {
+   "answer": "Leighton",
+   "tier": 3,
+   "aliases": [
+    "Leighton Holdings"
+   ]
+  },
+  {
+   "answer": "CIMIC",
+   "tier": 3
+  },
+  {
+   "answer": "Macmahon",
+   "tier": 3
+  },
+  {
+   "answer": "Perenti",
+   "aliases": [
+    "Ausdrill",
+    "Barminco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NRW",
+   "aliases": [
+    "NRW Holdings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orica",
+   "tier": 3
+  },
+  {
+   "answer": "Argyle Diamonds",
+   "aliases": [
+    "Argyle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ellendale Diamonds",
+   "aliases": [
+    "Kimberley Diamond Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ivanhoe Mines",
+   "aliases": [
+    "Ivanhoe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lundin Mining",
+   "tier": 3
+  },
+  {
+   "answer": "Hudbay Minerals",
+   "aliases": [
+    "Hudbay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pan American Silver",
+   "tier": 3
+  },
+  {
+   "answer": "Fresnillo",
+   "tier": 3
+  },
+  {
+   "answer": "Hochschild",
+   "tier": 3
+  },
+  {
+   "answer": "Wheaton Precious Metals",
+   "aliases": [
+    "Silver Wheaton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Franco-Nevada",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Gold",
+   "tier": 3
+  },
+  {
+   "answer": "Hecla Mining",
+   "aliases": [
+    "Hecla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coeur Mining",
+   "tier": 3
+  },
+  {
+   "answer": "Endeavour Mining",
+   "tier": 3
+  },
+  {
+   "answer": "Randgold",
+   "aliases": [
+    "Randgold Resources"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harmony Gold",
+   "aliases": [
+    "Harmony"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Impala Platinum",
+   "aliases": [
+    "Implats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anglo American Platinum",
+   "aliases": [
+    "Amplats",
+    "Valterra Platinum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kumba Iron Ore",
+   "aliases": [
+    "Kumba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exxaro",
+   "tier": 3
+  },
+  {
+   "answer": "African Rainbow Minerals",
+   "aliases": [
+    "ARM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Debswana",
+   "tier": 3
+  },
+  {
+   "answer": "Namdeb",
+   "tier": 3
+  },
+  {
+   "answer": "Gécamines",
+   "tier": 3
+  },
+  {
+   "answer": "ERG",
+   "aliases": [
+    "Eurasian Resources Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kazakhmys",
+   "aliases": [
+    "KAZ Minerals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metalloinvest",
+   "tier": 3
+  },
+  {
+   "answer": "Evraz",
+   "tier": 3
+  },
+  {
+   "answer": "Severstal",
+   "tier": 3
+  },
+  {
+   "answer": "Uralkali",
+   "tier": 3
+  },
+  {
+   "answer": "PhosAgro",
+   "tier": 3
+  },
+  {
+   "answer": "KGHM",
+   "tier": 3
+  },
+  {
+   "answer": "Rio Tinto Alcan",
+   "aliases": [
+    "Alcan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inco",
+   "aliases": [
+    "Vale Inco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Falconbridge",
+   "tier": 3
+  },
+  {
+   "answer": "Asarco",
+   "tier": 3
+  },
+  {
+   "answer": "Phelps Dodge",
+   "tier": 3
+  },
+  {
+   "answer": "Kennecott",
+   "aliases": [
+    "Kennecott Utah Copper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anaconda Copper",
+   "aliases": [
+    "Anaconda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Homestake Mining",
+   "aliases": [
+    "Homestake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dominion Diamond",
+   "tier": 3
+  },
+  {
+   "answer": "Petra Diamonds",
+   "tier": 3
+  },
+  {
+   "answer": "Gem Diamonds",
+   "tier": 3
+  },
+  {
+   "answer": "Lucara Diamond",
+   "aliases": [
+    "Lucara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gemfields",
+   "tier": 3
+  },
+  {
+   "answer": "China Molybdenum",
+   "aliases": [
+    "CMOC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jiangxi Copper",
+   "tier": 3
+  },
+  {
+   "answer": "Ganfeng Lithium",
+   "aliases": [
+    "Ganfeng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tianqi Lithium",
+   "aliases": [
+    "Tianqi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "China Northern Rare Earth",
+   "tier": 3
+  },
+  {
+   "answer": "Shandong Gold",
+   "tier": 3
+  },
+  {
+   "answer": "Aluminum Corporation of China",
+   "aliases": [
+    "Chalco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hindalco",
+   "tier": 3
+  },
+  {
+   "answer": "NMDC",
+   "tier": 3
+  },
+  {
+   "answer": "Adaro",
+   "aliases": [
+    "Adaro Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bumi Resources",
+   "tier": 3
+  },
+  {
+   "answer": "Antam",
+   "aliases": [
+    "Aneka Tambang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Semirara",
+   "tier": 3
+  },
+  {
+   "answer": "Electrolytic Zinc Company",
+   "aliases": [
+    "EZ Company"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Lyell Mining and Railway Company",
+   "aliases": [
+    "Mount Lyell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mount Morgan Gold Mining Company",
+   "aliases": [
+    "Mount Morgan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Great Boulder Proprietary Gold Mines",
+   "aliases": [
+    "Great Boulder"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kalgoorlie Consolidated Gold Mines",
+   "aliases": [
+    "KCGM"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zinc Corporation",
+   "aliases": [
+    "Zinc Corp"
+   ],
+   "tier": 6,
+   "lore": "Formed in 1905 to treat waste from Broken Hill, the Zinc Corporation later became Consolidated Zinc, which merged with Rio Tinto in 1962 to form CRA."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Iron ore",
+    "Coal"
+   ],
+   "reason": "those are what gets mined, not the company"
+  },
+  {
+   "answer": "Super Pit",
+   "reason": "that is a famous mine, not the company that runs it"
+  }
+ ],
+ "section": "Companies"
+}

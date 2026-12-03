@@ -1,0 +1,719 @@
+{
+ "id": "marketing-stationery-brands",
+ "text": "Name a brand of stationery (pens, pencils, markers, glue and so on).",
+ "category": "misc",
+ "flavor": "Ink leaks from a sunken pencil case and writes one word on the sand. The tide always rubs it out first.",
+ "rules": "Any company or brand that makes or made pens, pencils, markers, crayons, paper, glue, tape or other stationery, past or present.",
+ "answers": [
+  {
+   "answer": "Bic",
+   "aliases": [
+    "Bic Cristal",
+    "Bic pen",
+    "Bik"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Staedtler",
+   "aliases": [
+    "Steadtler",
+    "Staedler",
+    "Stadler",
+    "Staedtlar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Faber-Castell",
+   "aliases": [
+    "Faber"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crayola",
+   "aliases": [
+    "Crayloa",
+    "Creyola"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sharpie",
+   "aliases": [
+    "Sharpy",
+    "Sharpies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Artline",
+   "tier": 1
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Pilot pens",
+    "Pilot G2",
+    "Frixion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Papermate",
+   "aliases": [
+    "Papermate pen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stabilo",
+   "aliases": [
+    "Stabillo",
+    "Stabilo Boss"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Post-it",
+   "aliases": [
+    "Post-it Notes",
+    "3M"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Uni-ball",
+   "aliases": [
+    "Uni",
+    "Uni-ball pen",
+    "Mitsubishi Pencil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pentel",
+   "tier": 2
+  },
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Zebra pens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Derwent",
+   "tier": 2
+  },
+  {
+   "answer": "Prismacolor",
+   "tier": 2
+  },
+  {
+   "answer": "Tombow",
+   "tier": 2
+  },
+  {
+   "answer": "Copic",
+   "tier": 2
+  },
+  {
+   "answer": "Posca",
+   "tier": 2
+  },
+  {
+   "answer": "Sakura",
+   "aliases": [
+    "Micron",
+    "Pigma Micron",
+    "Gelly Roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moleskine",
+   "tier": 2
+  },
+  {
+   "answer": "Parker",
+   "aliases": [
+    "Parker pens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waterman",
+   "tier": 2
+  },
+  {
+   "answer": "Montblanc",
+   "tier": 2
+  },
+  {
+   "answer": "Lamy",
+   "tier": 2
+  },
+  {
+   "answer": "Cross",
+   "aliases": [
+    "A.T. Cross"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheaffer",
+   "aliases": [
+    "Schaeffer",
+    "Sheafer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelikan",
+   "tier": 2
+  },
+  {
+   "answer": "Kaweco",
+   "tier": 2
+  },
+  {
+   "answer": "Caran d'Ache",
+   "tier": 2
+  },
+  {
+   "answer": "Blu Tack",
+   "aliases": [
+    "Blue Tack",
+    "Bostik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liquid Paper",
+   "tier": 2
+  },
+  {
+   "answer": "Tipp-Ex",
+   "tier": 2
+  },
+  {
+   "answer": "Clag",
+   "tier": 2
+  },
+  {
+   "answer": "UHU",
+   "tier": 2
+  },
+  {
+   "answer": "Elmer's",
+   "tier": 2
+  },
+  {
+   "answer": "Pritt",
+   "aliases": [
+    "Pritt Stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scotch",
+   "tier": 2,
+   "aliases": [
+    "Scotch tape"
+   ]
+  },
+  {
+   "answer": "Sellotape",
+   "tier": 2,
+   "aliases": [
+    "Sello"
+   ]
+  },
+  {
+   "answer": "Spirax",
+   "tier": 2
+  },
+  {
+   "answer": "Olympic",
+   "aliases": [
+    "Olympic notebooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reflex",
+   "aliases": [
+    "Reflex paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marbig",
+   "tier": 2
+  },
+  {
+   "answer": "Esselte",
+   "aliases": [
+    "Leitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rexel",
+   "tier": 2
+  },
+  {
+   "answer": "Swingline",
+   "tier": 2
+  },
+  {
+   "answer": "Casio",
+   "aliases": [
+    "Casio calculators"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Texas Instruments",
+   "aliases": [
+    "TI"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smiggle",
+   "tier": 2
+  },
+  {
+   "answer": "Typo",
+   "tier": 2
+  },
+  {
+   "answer": "Kikki.K",
+   "tier": 2
+  },
+  {
+   "answer": "Keji",
+   "tier": 2
+  },
+  {
+   "answer": "Micador",
+   "tier": 2
+  },
+  {
+   "answer": "Mont Marte",
+   "tier": 2
+  },
+  {
+   "answer": "Maped",
+   "tier": 3
+  },
+  {
+   "answer": "Helix",
+   "aliases": [
+    "Helix Oxford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxford",
+   "tier": 3
+  },
+  {
+   "answer": "Five Star",
+   "aliases": [
+    "Mead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhodia",
+   "tier": 3
+  },
+  {
+   "answer": "Clairefontaine",
+   "tier": 3
+  },
+  {
+   "answer": "Leuchtturm1917",
+   "aliases": [
+    "Leuchtturm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midori",
+   "tier": 3
+  },
+  {
+   "answer": "Hobonichi",
+   "tier": 4
+  },
+  {
+   "answer": "Muji",
+   "tier": 3
+  },
+  {
+   "answer": "Kokuyo",
+   "aliases": [
+    "Campus notebook"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomoe River",
+   "tier": 4
+  },
+  {
+   "answer": "Platinum",
+   "aliases": [
+    "Platinum pens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sailor",
+   "aliases": [
+    "Sailor pens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ohto",
+   "tier": 4
+  },
+  {
+   "answer": "Schneider",
+   "aliases": [
+    "Schneider pens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edding",
+   "tier": 3
+  },
+  {
+   "answer": "Lyra",
+   "tier": 4
+  },
+  {
+   "answer": "Koh-i-Noor",
+   "tier": 3
+  },
+  {
+   "answer": "Winsor & Newton",
+   "tier": 3
+  },
+  {
+   "answer": "Daler-Rowney",
+   "tier": 3
+  },
+  {
+   "answer": "Liquitex",
+   "tier": 3
+  },
+  {
+   "answer": "Sennelier",
+   "tier": 3
+  },
+  {
+   "answer": "Holbein",
+   "tier": 3
+  },
+  {
+   "answer": "Schmincke",
+   "tier": 3
+  },
+  {
+   "answer": "Arches",
+   "tier": 3
+  },
+  {
+   "answer": "Canson",
+   "tier": 3
+  },
+  {
+   "answer": "Strathmore",
+   "tier": 3
+  },
+  {
+   "answer": "Fabriano",
+   "tier": 3
+  },
+  {
+   "answer": "Dixon",
+   "aliases": [
+    "Dixon Ticonderoga",
+    "Ticonderoga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palomino Blackwing",
+   "aliases": [
+    "Blackwing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "General's",
+   "tier": 3
+  },
+  {
+   "answer": "Musgrave",
+   "tier": 3
+  },
+  {
+   "answer": "Giotto",
+   "tier": 3
+  },
+  {
+   "answer": "Jovi",
+   "tier": 4
+  },
+  {
+   "answer": "Mungyo",
+   "tier": 4
+  },
+  {
+   "answer": "Sargent Art",
+   "tier": 4
+  },
+  {
+   "answer": "Cra-Z-Art",
+   "tier": 3
+  },
+  {
+   "answer": "RoseArt",
+   "tier": 3
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Gorilla Glue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Selleys",
+   "tier": 3
+  },
+  {
+   "answer": "Aquadhere",
+   "tier": 3
+  },
+  {
+   "answer": "Tarzan's Grip",
+   "tier": 3
+  },
+  {
+   "answer": "Loctite",
+   "tier": 3
+  },
+  {
+   "answer": "Kores",
+   "tier": 4
+  },
+  {
+   "answer": "Avery",
+   "tier": 3
+  },
+  {
+   "answer": "Brother",
+   "aliases": [
+    "Brother label maker",
+    "P-touch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dymo",
+   "tier": 3
+  },
+  {
+   "answer": "Fellowes",
+   "tier": 3
+  },
+  {
+   "answer": "GBC",
+   "tier": 3
+  },
+  {
+   "answer": "Kangaro",
+   "tier": 4
+  },
+  {
+   "answer": "Max",
+   "aliases": [
+    "Max staplers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Novus",
+   "tier": 4
+  },
+  {
+   "answer": "Bostitch",
+   "tier": 3
+  },
+  {
+   "answer": "Acco",
+   "tier": 3
+  },
+  {
+   "answer": "Quill",
+   "tier": 3
+  },
+  {
+   "answer": "Cumberland",
+   "tier": 4
+  },
+  {
+   "answer": "Bantex",
+   "tier": 3
+  },
+  {
+   "answer": "Colby",
+   "tier": 3
+  },
+  {
+   "answer": "Celco",
+   "tier": 3
+  },
+  {
+   "answer": "Kuretake",
+   "tier": 4
+  },
+  {
+   "answer": "Zig",
+   "tier": 4
+  },
+  {
+   "answer": "Akashiya",
+   "tier": 4
+  },
+  {
+   "answer": "Noodler's",
+   "tier": 4
+  },
+  {
+   "answer": "J. Herbin",
+   "aliases": [
+    "Herbin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diamine",
+   "tier": 4
+  },
+  {
+   "answer": "De Atramentis",
+   "tier": 4
+  },
+  {
+   "answer": "Visconti",
+   "tier": 4
+  },
+  {
+   "answer": "Aurora",
+   "tier": 4
+  },
+  {
+   "answer": "Montegrappa",
+   "tier": 4
+  },
+  {
+   "answer": "Omas",
+   "tier": 4
+  },
+  {
+   "answer": "Conway Stewart",
+   "tier": 4
+  },
+  {
+   "answer": "Onoto",
+   "tier": 4
+  },
+  {
+   "answer": "Esterbrook",
+   "tier": 4
+  },
+  {
+   "answer": "Wahl-Eversharp",
+   "aliases": [
+    "Eversharp"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Scripto",
+   "tier": 4
+  },
+  {
+   "answer": "Eberhard Faber",
+   "tier": 4
+  },
+  {
+   "answer": "Venus",
+   "aliases": [
+    "Venus pencils"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mongol",
+   "tier": 4
+  },
+  {
+   "answer": "Rotring",
+   "aliases": [
+    "Tikky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alvin",
+   "tier": 4
+  },
+  {
+   "answer": "Conté",
+   "aliases": [
+    "Conté à Paris"
+   ],
+   "tier": 6,
+   "lore": "Named for Nicolas-Jacques Conté, who in 1795 invented modern pencil lead by baking graphite with clay, when France was cut off from English graphite."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Officeworks",
+   "aliases": [
+    "Staples",
+    "Kmart",
+    "Big W",
+    "Newsagency"
+   ],
+   "reason": "A shop, not a stationery brand."
+  },
+  {
+   "answer": "Pen",
+   "aliases": [
+    "Pencil",
+    "Ruler",
+    "Eraser",
+    "Rubber",
+    "Highlighter",
+    "Texta",
+    "Stapler",
+    "Glue stick"
+   ],
+   "reason": "A thing, not a brand. Who made it?"
+  }
+ ],
+ "section": "Brands"
+}

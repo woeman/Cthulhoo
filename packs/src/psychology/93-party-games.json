@@ -1,0 +1,1321 @@
+{
+ "id": "psychology-party-games",
+ "text": "Name a party game.",
+ "category": "misc",
+ "flavor": "The music stops. Everyone grabs a chair. There is always one chair too few down here, and one guest too many.",
+ "rules": "Any game played at kids' parties, sleepovers, family get-togethers or game nights, including card, word and drawing games.",
+ "answers": [
+  {
+   "answer": "Musical chairs",
+   "aliases": [
+    "Musical chair"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pass the parcel",
+   "aliases": [
+    "Pass the package",
+    "Pass the parcle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pin the tail on the donkey",
+   "aliases": [
+    "Pin the tail",
+    "Pin the tail on the donky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Charades",
+   "aliases": [
+    "Sharades",
+    "Charade"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hide and seek",
+   "aliases": [
+    "Hide n seek",
+    "Hide and go seek"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Musical statues",
+   "aliases": [
+    "Statues"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Truth or dare",
+   "tier": 1
+  },
+  {
+   "answer": "Piñata",
+   "aliases": [
+    "Pinyata",
+    "Pinata smashing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Twister",
+   "aliases": [
+    "Twister game"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Simon says",
+   "aliases": [
+    "Simon Sez"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pictionary",
+   "aliases": [
+    "Pictionery"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Musical bumps",
+   "aliases": [
+    "Musical bumps game",
+    "Bumps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duck, duck, goose",
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping lions",
+   "aliases": [
+    "Dead lions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "What's the time, Mr Wolf?",
+   "aliases": [
+    "Mr Wolf",
+    "What time is it Mr Wolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg and spoon race",
+   "aliases": [
+    "Egg and spoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sack race",
+   "aliases": [
+    "Sack races",
+    "Potato sack race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three-legged race",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow race",
+   "aliases": [
+    "Wheelbarrow races"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Treasure hunt",
+   "aliases": [
+    "Scavenger hunt",
+    "Easter egg hunt",
+    "Egg hunt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tug of war",
+   "tier": 2
+  },
+  {
+   "answer": "Limbo",
+   "aliases": [
+    "Limbo dancing",
+    "How low can you go"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bobbing for apples",
+   "aliases": [
+    "Apple bobbing",
+    "Apple bobbing game"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot potato",
+   "tier": 2
+  },
+  {
+   "answer": "Freeze dance",
+   "aliases": [
+    "Dance freeze",
+    "Freeze tag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tag",
+   "aliases": [
+    "Tiggy",
+    "Tip",
+    "Chasey",
+    "It",
+    "Tig",
+    "Chasings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sardines",
+   "tier": 2
+  },
+  {
+   "answer": "Murder mystery",
+   "aliases": [
+    "Murder in the dark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Werewolf",
+   "aliases": [
+    "Mafia",
+    "Werewolves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Two truths and a lie",
+   "tier": 2
+  },
+  {
+   "answer": "Never have I ever",
+   "tier": 2
+  },
+  {
+   "answer": "Would you rather",
+   "tier": 2
+  },
+  {
+   "answer": "Heads up",
+   "tier": 2
+  },
+  {
+   "answer": "Celebrity",
+   "aliases": [
+    "Hat game",
+    "Fishbowl",
+    "Salad bowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Who am I?",
+   "aliases": [
+    "Post-it note game",
+    "Headbanz",
+    "Guess who you are"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "20 Questions",
+   "aliases": [
+    "Twenty questions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "I spy",
+   "tier": 2
+  },
+  {
+   "answer": "Chinese whispers",
+   "aliases": [
+    "Telephone",
+    "Broken telephone",
+    "Whisper down the lane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marco Polo",
+   "tier": 2
+  },
+  {
+   "answer": "Red rover",
+   "tier": 2
+  },
+  {
+   "answer": "Red light, green light",
+   "aliases": [
+    "Traffic lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother may I",
+   "tier": 2
+  },
+  {
+   "answer": "Doughnut on a string",
+   "aliases": [
+    "Donut on a string",
+    "Eating doughnuts on a string"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate game",
+   "aliases": [
+    "Chocolate eating game",
+    "Hat scarf gloves chocolate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mummy wrap",
+   "aliases": [
+    "Toilet paper mummy",
+    "Mummy race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon pop",
+   "aliases": [
+    "Balloon stomp",
+    "Balloon race",
+    "Balloon between knees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musical hats",
+   "aliases": [
+    "Pass the hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bingo",
+   "aliases": [
+    "Housie",
+    "Tombola"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uno",
+   "tier": 2
+  },
+  {
+   "answer": "Jenga",
+   "tier": 2
+  },
+  {
+   "answer": "Scattergories",
+   "tier": 2
+  },
+  {
+   "answer": "Taboo",
+   "tier": 2
+  },
+  {
+   "answer": "Articulate",
+   "tier": 2
+  },
+  {
+   "answer": "Boggle",
+   "tier": 2
+  },
+  {
+   "answer": "Bananagrams",
+   "tier": 2
+  },
+  {
+   "answer": "Codenames",
+   "tier": 2
+  },
+  {
+   "answer": "Exploding Kittens",
+   "tier": 2
+  },
+  {
+   "answer": "Dobble",
+   "aliases": [
+    "Spot It"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kahoot",
+   "tier": 2
+  },
+  {
+   "answer": "Trivia",
+   "aliases": [
+    "Quiz",
+    "Pub quiz",
+    "Trivial Pursuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karaoke",
+   "aliases": [
+    "SingStar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Just Dance",
+   "tier": 2
+  },
+  {
+   "answer": "Mario Party",
+   "tier": 2
+  },
+  {
+   "answer": "Jackbox",
+   "aliases": [
+    "Jackbox Games",
+    "Quiplash",
+    "Drawful"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Among Us",
+   "tier": 2
+  },
+  {
+   "answer": "Cornhole",
+   "aliases": [
+    "Bean bag toss",
+    "Bags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring toss",
+   "aliases": [
+    "Quoits",
+    "Hoopla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water balloon fight",
+   "aliases": [
+    "Water balloons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duck pond",
+   "aliases": [
+    "Hook a duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lucky dip",
+   "tier": 2
+  },
+  {
+   "answer": "Corners",
+   "aliases": [
+    "Four corners"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dead fish",
+   "aliases": [
+    "Sleeping bunnies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pass the orange",
+   "aliases": [
+    "Pass the orange under the chin",
+    "Orange pass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cereal box game",
+   "aliases": [
+    "Pick up the cereal box",
+    "Box game"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wink assassin",
+   "tier": 2
+  },
+  {
+   "answer": "Squeak piggy squeak",
+   "tier": 2
+  },
+  {
+   "answer": "Blind man's buff",
+   "aliases": [
+    "Blind man's bluff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hunt the thimble",
+   "tier": 2
+  },
+  {
+   "answer": "Grandmother's footsteps",
+   "aliases": [
+    "Grandma's footsteps",
+    "Granny's footsteps",
+    "Peep behind the curtain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The farmer's in his den",
+   "aliases": [
+    "Farmer in the dell",
+    "Farmer's in the den"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring a ring o' roses",
+   "aliases": [
+    "Ring around the rosie",
+    "Ring a rosie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oranges and lemons",
+   "tier": 2
+  },
+  {
+   "answer": "London Bridge",
+   "tier": 2
+  },
+  {
+   "answer": "Hokey cokey",
+   "aliases": [
+    "Hokey pokey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conga line",
+   "aliases": [
+    "Conga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mr and Mrs",
+   "tier": 3,
+   "aliases": [
+    "Newlywed game"
+   ]
+  },
+  {
+   "answer": "Pass the balloon",
+   "tier": 3
+  },
+  {
+   "answer": "Balloon volleyball",
+   "tier": 3,
+   "aliases": [
+    "Keepy uppy balloon"
+   ]
+  },
+  {
+   "answer": "Musical islands",
+   "tier": 3
+  },
+  {
+   "answer": "Musical mats",
+   "tier": 3
+  },
+  {
+   "answer": "Musical hoops",
+   "tier": 3
+  },
+  {
+   "answer": "Musical newspaper",
+   "tier": 3
+  },
+  {
+   "answer": "Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Traffic jam",
+   "tier": 3
+  },
+  {
+   "answer": "Shipwreck",
+   "tier": 3,
+   "aliases": [
+    "Ship shore shark",
+    "Captain's coming",
+    "Ship to shore"
+   ]
+  },
+  {
+   "answer": "Fruit salad",
+   "tier": 3
+  },
+  {
+   "answer": "Port and starboard",
+   "tier": 3
+  },
+  {
+   "answer": "Splat",
+   "tier": 3
+  },
+  {
+   "answer": "Heads down thumbs up",
+   "tier": 3,
+   "aliases": [
+    "Seven up"
+   ]
+  },
+  {
+   "answer": "Silent ball",
+   "tier": 3
+  },
+  {
+   "answer": "Hangman",
+   "tier": 3
+  },
+  {
+   "answer": "Noughts and crosses",
+   "tier": 3,
+   "aliases": [
+    "Tic-tac-toe"
+   ]
+  },
+  {
+   "answer": "Consequences",
+   "tier": 3,
+   "aliases": [
+    "Exquisite corpse"
+   ]
+  },
+  {
+   "answer": "Paper fortune teller",
+   "tier": 3,
+   "aliases": [
+    "Chatterbox",
+    "Cootie catcher"
+   ]
+  },
+  {
+   "answer": "Fizz buzz",
+   "tier": 3
+  },
+  {
+   "answer": "Buzz",
+   "tier": 3,
+   "aliases": [
+    "Buzz game"
+   ]
+  },
+  {
+   "answer": "Categories",
+   "tier": 3,
+   "aliases": [
+    "Name five",
+    "Five second rule",
+    "5 Second Rule"
+   ]
+  },
+  {
+   "answer": "Alphabet game",
+   "tier": 3
+  },
+  {
+   "answer": "Name, place, animal, thing",
+   "tier": 3,
+   "aliases": [
+    "Stop the bus"
+   ]
+  },
+  {
+   "answer": "Granny's going on holiday",
+   "tier": 3,
+   "aliases": [
+    "I went on a picnic",
+    "I packed my bag"
+   ]
+  },
+  {
+   "answer": "Contact",
+   "tier": 3,
+   "aliases": [
+    "Contact word game"
+   ]
+  },
+  {
+   "answer": "Botticelli",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost",
+   "tier": 3,
+   "aliases": [
+    "Superghost"
+   ]
+  },
+  {
+   "answer": "Mad Libs",
+   "tier": 3
+  },
+  {
+   "answer": "Story chain",
+   "tier": 3,
+   "aliases": [
+    "Pass the story",
+    "One-word story"
+   ]
+  },
+  {
+   "answer": "Desert island",
+   "tier": 3,
+   "aliases": [
+    "Desert island discs"
+   ]
+  },
+  {
+   "answer": "Fortunately unfortunately",
+   "tier": 3
+  },
+  {
+   "answer": "Spoons",
+   "tier": 3
+  },
+  {
+   "answer": "Snap",
+   "tier": 3
+  },
+  {
+   "answer": "Slapjack",
+   "tier": 3
+  },
+  {
+   "answer": "Go Fish",
+   "tier": 3
+  },
+  {
+   "answer": "Crazy eights",
+   "tier": 3,
+   "aliases": [
+    "Crazy 8s"
+   ]
+  },
+  {
+   "answer": "Old maid",
+   "tier": 3
+  },
+  {
+   "answer": "Sevens",
+   "tier": 3,
+   "aliases": [
+    "Fan tan"
+   ]
+  },
+  {
+   "answer": "Speed",
+   "tier": 3,
+   "aliases": [
+    "Spit"
+   ]
+  },
+  {
+   "answer": "Nertz",
+   "tier": 3
+  },
+  {
+   "answer": "Pig",
+   "tier": 3,
+   "aliases": [
+    "Donkey"
+   ]
+  },
+  {
+   "answer": "Egyptian ratscrew",
+   "tier": 3
+  },
+  {
+   "answer": "Concentration",
+   "tier": 3,
+   "aliases": [
+    "Memory",
+    "Pairs"
+   ]
+  },
+  {
+   "answer": "Happy families",
+   "tier": 3
+  },
+  {
+   "answer": "Cluedo",
+   "tier": 3,
+   "aliases": [
+    "Clue"
+   ]
+  },
+  {
+   "answer": "Guess Who",
+   "tier": 3
+  },
+  {
+   "answer": "Hungry Hungry Hippos",
+   "tier": 3,
+   "aliases": [
+    "Hungry Hippos"
+   ]
+  },
+  {
+   "answer": "Operation",
+   "tier": 3
+  },
+  {
+   "answer": "Buckaroo",
+   "tier": 3
+  },
+  {
+   "answer": "Kerplunk",
+   "tier": 3
+  },
+  {
+   "answer": "Don't Break the Ice",
+   "tier": 3
+  },
+  {
+   "answer": "Pop-up Pirate",
+   "tier": 3
+  },
+  {
+   "answer": "Pie Face",
+   "tier": 3
+  },
+  {
+   "answer": "Hedbanz",
+   "tier": 3
+  },
+  {
+   "answer": "Speak Out",
+   "tier": 3,
+   "aliases": [
+    "Mouthguard challenge"
+   ]
+  },
+  {
+   "answer": "Bop It",
+   "tier": 3
+  },
+  {
+   "answer": "Catch Phrase",
+   "tier": 3
+  },
+  {
+   "answer": "Outburst",
+   "tier": 3
+  },
+  {
+   "answer": "Balderdash",
+   "tier": 3,
+   "aliases": [
+    "Dictionary",
+    "Fictionary"
+   ]
+  },
+  {
+   "answer": "Cranium",
+   "tier": 3
+  },
+  {
+   "answer": "Herd Mentality",
+   "tier": 3
+  },
+  {
+   "answer": "The Resistance",
+   "tier": 3
+  },
+  {
+   "answer": "Avalon",
+   "tier": 3,
+   "aliases": [
+    "The Resistance: Avalon"
+   ]
+  },
+  {
+   "answer": "One Night Ultimate Werewolf",
+   "tier": 3
+  },
+  {
+   "answer": "Coup",
+   "tier": 3
+  },
+  {
+   "answer": "Love Letter",
+   "tier": 3
+  },
+  {
+   "answer": "Dixit",
+   "tier": 3
+  },
+  {
+   "answer": "Wavelength",
+   "tier": 3
+  },
+  {
+   "answer": "Just One",
+   "tier": 3
+  },
+  {
+   "answer": "Monikers",
+   "tier": 3
+  },
+  {
+   "answer": "Tapple",
+   "tier": 3
+  },
+  {
+   "answer": "Ninja",
+   "tier": 3,
+   "aliases": [
+    "Ninja game"
+   ]
+  },
+  {
+   "answer": "Zip zap boing",
+   "tier": 3,
+   "aliases": [
+    "Zip zap zop"
+   ]
+  },
+  {
+   "answer": "Wah",
+   "tier": 3
+  },
+  {
+   "answer": "Bang",
+   "tier": 3
+  },
+  {
+   "answer": "Signs",
+   "tier": 3,
+   "aliases": [
+    "Sign game"
+   ]
+  },
+  {
+   "answer": "Psychiatrist",
+   "tier": 3
+  },
+  {
+   "answer": "Coffee pot",
+   "tier": 3,
+   "aliases": [
+    "Teapot"
+   ]
+  },
+  {
+   "answer": "Guess the song",
+   "tier": 3,
+   "aliases": [
+    "Name that tune"
+   ]
+  },
+  {
+   "answer": "Lip sync battle",
+   "tier": 3,
+   "aliases": [
+    "Lip Sync"
+   ]
+  },
+  {
+   "answer": "Air guitar",
+   "tier": 3
+  },
+  {
+   "answer": "Dance-off",
+   "tier": 3
+  },
+  {
+   "answer": "Talent show",
+   "tier": 3
+  },
+  {
+   "answer": "Fashion show",
+   "tier": 3
+  },
+  {
+   "answer": "Rock paper scissors",
+   "tier": 3,
+   "aliases": [
+    "Paper scissors rock",
+    "Scissors paper rock"
+   ]
+  },
+  {
+   "answer": "Thumb wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Arm wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Staring contest",
+   "tier": 3
+  },
+  {
+   "answer": "Blindfold taste test",
+   "tier": 3,
+   "aliases": [
+    "Taste test"
+   ]
+  },
+  {
+   "answer": "Guess the smell",
+   "tier": 3,
+   "aliases": [
+    "Mystery box",
+    "Feely box",
+    "What's in the box"
+   ]
+  },
+  {
+   "answer": "Guess how many",
+   "tier": 3,
+   "aliases": [
+    "Guess the jelly beans",
+    "Lollies in a jar"
+   ]
+  },
+  {
+   "answer": "Guess the baby photo",
+   "tier": 3,
+   "aliases": [
+    "Baby photo game"
+   ]
+  },
+  {
+   "answer": "Baby shower games",
+   "tier": 3,
+   "aliases": [
+    "Nappy changing race",
+    "Guess the bump"
+   ]
+  },
+  {
+   "answer": "Toilet paper wedding dress",
+   "tier": 3
+  },
+  {
+   "answer": "Sock wrestling",
+   "tier": 3
+  },
+  {
+   "answer": "Ankle tag",
+   "tier": 3,
+   "aliases": [
+    "Balloon tag"
+   ]
+  },
+  {
+   "answer": "Stuck in the mud",
+   "tier": 3
+  },
+  {
+   "answer": "Octopus",
+   "tier": 3,
+   "aliases": [
+    "Sharks and minnows"
+   ]
+  },
+  {
+   "answer": "Cops and robbers",
+   "tier": 3
+  },
+  {
+   "answer": "Capture the flag",
+   "tier": 3
+  },
+  {
+   "answer": "Kick the can",
+   "tier": 3
+  },
+  {
+   "answer": "Torch tag",
+   "tier": 3,
+   "aliases": [
+    "Flashlight tag"
+   ]
+  },
+  {
+   "answer": "Ghost in the graveyard",
+   "tier": 3
+  },
+  {
+   "answer": "Pillow fight",
+   "tier": 3
+  },
+  {
+   "answer": "Glow stick hunt",
+   "tier": 3
+  },
+  {
+   "answer": "Dodgeball",
+   "tier": 3
+  },
+  {
+   "answer": "Nerf war",
+   "tier": 3,
+   "aliases": [
+    "Nerf battle"
+   ]
+  },
+  {
+   "answer": "Cup stacking",
+   "tier": 3,
+   "aliases": [
+    "Speed stacking"
+   ]
+  },
+  {
+   "answer": "Minute to Win It",
+   "tier": 3
+  },
+  {
+   "answer": "Cookie face",
+   "tier": 3,
+   "aliases": [
+    "Face the cookie"
+   ]
+  },
+  {
+   "answer": "Stack the cups",
+   "tier": 3
+  },
+  {
+   "answer": "Ping pong toss",
+   "tier": 3
+  },
+  {
+   "answer": "Flour game",
+   "tier": 3,
+   "aliases": [
+    "Cut the flour",
+    "Flour tower"
+   ]
+  },
+  {
+   "answer": "Chocolate in the flour",
+   "tier": 3
+  },
+  {
+   "answer": "Cotton ball race",
+   "tier": 3,
+   "aliases": [
+    "Cotton ball scoop"
+   ]
+  },
+  {
+   "answer": "Feather blow",
+   "tier": 3,
+   "aliases": [
+    "Blow the feather"
+   ]
+  },
+  {
+   "answer": "Straw race",
+   "tier": 3,
+   "aliases": [
+    "Straw and paper race"
+   ]
+  },
+  {
+   "answer": "Paper plane contest",
+   "tier": 3,
+   "aliases": [
+    "Paper aeroplane race"
+   ]
+  },
+  {
+   "answer": "Dress up relay",
+   "tier": 3
+  },
+  {
+   "answer": "Hula hoop contest",
+   "tier": 3
+  },
+  {
+   "answer": "Pass the hula hoop",
+   "tier": 3,
+   "aliases": [
+    "Hula hoop pass"
+   ]
+  },
+  {
+   "answer": "Over and under",
+   "tier": 3,
+   "aliases": [
+    "Over under relay"
+   ]
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 3
+  },
+  {
+   "answer": "Crab walk race",
+   "tier": 3,
+   "aliases": [
+    "Crab race"
+   ]
+  },
+  {
+   "answer": "Frog race",
+   "tier": 3,
+   "aliases": [
+    "Bunny hop race"
+   ]
+  },
+  {
+   "answer": "Animal charades",
+   "tier": 3
+  },
+  {
+   "answer": "Reverse charades",
+   "tier": 3
+  },
+  {
+   "answer": "Hunt the slipper",
+   "tier": 4
+  },
+  {
+   "answer": "Forfeits",
+   "tier": 4,
+   "aliases": [
+    "Redeeming forfeits"
+   ]
+  },
+  {
+   "answer": "Bullet pudding",
+   "tier": 4
+  },
+  {
+   "answer": "Charades in tableau",
+   "tier": 4,
+   "aliases": [
+    "Tableau vivant",
+    "Tableaux vivants"
+   ]
+  },
+  {
+   "answer": "Dumb crambo",
+   "tier": 4
+  },
+  {
+   "answer": "Crambo",
+   "tier": 4
+  },
+  {
+   "answer": "Shadow buff",
+   "tier": 4
+  },
+  {
+   "answer": "How, when and where",
+   "tier": 4
+  },
+  {
+   "answer": "Hot cockles",
+   "tier": 4
+  },
+  {
+   "answer": "Hunt the whistle",
+   "tier": 4
+  },
+  {
+   "answer": "Buffy Gruffy",
+   "tier": 4
+  },
+  {
+   "answer": "Steal the bacon",
+   "tier": 4
+  },
+  {
+   "answer": "Puss in the corner",
+   "tier": 4
+  },
+  {
+   "answer": "Kim's game",
+   "tier": 4
+  },
+  {
+   "answer": "Pig in the middle",
+   "tier": 4,
+   "aliases": [
+    "Monkey in the middle",
+    "Piggy in the middle"
+   ]
+  },
+  {
+   "answer": "Snapdragon",
+   "tier": 6,
+   "lore": "A Victorian Christmas game: raisins were set in a bowl of flaming brandy, lights dimmed, and guests snatched them from the blue flames."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Balloons",
+   "aliases": [
+    "Cake",
+    "Party bag",
+    "Lolly bag",
+    "Presents",
+    "Fairy bread"
+   ],
+   "reason": "That is party stuff, not a game. Something you play, diver."
+  }
+ ],
+ "section": "Everyday mind"
+}

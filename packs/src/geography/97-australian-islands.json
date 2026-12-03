@@ -1,0 +1,1138 @@
+{
+ "id": "geography-australian-islands",
+ "text": "Name an Australian island.",
+ "category": "geography",
+ "flavor": "Thousands of islands ring the continent. A few of them, on old charts, were marked only with a warning.",
+ "rules": "Any real island that is part of Australia or its territories, including tiny harbour and reef islands.",
+ "answers": [
+  {
+   "answer": "Tasmania",
+   "aliases": [
+    "Tassie",
+    "Tazzie",
+    "Tasmainia",
+    "Tasmenia",
+    "Van Diemen's Land"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "K'gari",
+   "aliases": [
+    "Fraser Island",
+    "Fraser",
+    "Gari",
+    "Frazer Island"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kangaroo Island",
+   "aliases": [
+    "KI",
+    "Kangeroo Island",
+    "Kangaroo Is"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rottnest Island",
+   "aliases": [
+    "Rottnest",
+    "Rotto",
+    "Rotnest",
+    "Wadjemup"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Phillip Island",
+   "aliases": [
+    "Philip Island",
+    "Phillip Is",
+    "Philip Is"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magnetic Island",
+   "aliases": [
+    "Maggie Island",
+    "Maggie",
+    "Magnetic Is"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hamilton Island",
+   "aliases": [
+    "Hamo",
+    "Hamilton Is"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whitsunday Island",
+   "aliases": [
+    "Whitsundays",
+    "Whitsunday Islands",
+    "Witsunday"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lord Howe Island",
+   "aliases": [
+    "Lord Howe",
+    "Lord How Island"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Norfolk Island",
+   "aliases": [
+    "Norfolk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christmas Island",
+   "aliases": [
+    "Xmas Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moreton Island",
+   "aliases": [
+    "Moreton",
+    "Mulgumpin",
+    "Morton Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Stradbroke Island",
+   "aliases": [
+    "Straddie",
+    "North Straddie",
+    "Minjerribah",
+    "North Stradbroke",
+    "Stradbroke Island",
+    "Stradbroke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "South Stradbroke Island",
+   "aliases": [
+    "South Straddie",
+    "South Stradbroke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bribie Island",
+   "aliases": [
+    "Bribie",
+    "Brybie Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Melville Island",
+   "aliases": [
+    "Melville"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bathurst Island",
+   "aliases": [
+    "Bathurst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiwi Islands",
+   "aliases": [
+    "Tiwi",
+    "Tiwis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Groote Eylandt",
+   "aliases": [
+    "Groote",
+    "Groote Island",
+    "Grootie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King Island",
+   "aliases": [
+    "King Is"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flinders Island",
+   "aliases": [
+    "Flinders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bruny Island",
+   "aliases": [
+    "Bruny",
+    "Brunie Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maria Island",
+   "aliases": [
+    "Maria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heron Island",
+   "aliases": [
+    "Heron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lady Elliot Island",
+   "aliases": [
+    "Lady Elliot",
+    "Lady Eliot Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard Island",
+   "aliases": [
+    "Lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daydream Island",
+   "aliases": [
+    "Daydream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hayman Island",
+   "aliases": [
+    "Hayman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunk Island",
+   "aliases": [
+    "Dunk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hinchinbrook Island",
+   "aliases": [
+    "Hinchinbrook",
+    "Hinchenbrook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fitzroy Island",
+   "aliases": [
+    "Fitzroy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green Island",
+   "aliases": [
+    "Green Is"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thursday Island",
+   "aliases": [
+    "TI",
+    "Waiben"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horn Island",
+   "aliases": [
+    "Ngurupai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockatoo Island",
+   "aliases": [
+    "Wareamah",
+    "Cockatoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fort Denison",
+   "aliases": [
+    "Pinchgut",
+    "Mat-te-wan-ye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macquarie Island",
+   "aliases": [
+    "Macca",
+    "Macquarie Is"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heard Island",
+   "aliases": [
+    "Heard",
+    "Heard and McDonald Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cocos Islands",
+   "aliases": [
+    "Cocos Keeling Islands",
+    "Cocos",
+    "Keeling Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dirk Hartog Island",
+   "aliases": [
+    "Dirk Hartog",
+    "Dirk Hartogg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Houtman Abrolhos",
+   "aliases": [
+    "Abrolhos Islands",
+    "Abrolhos",
+    "Houtman Abrolhos Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garden Island",
+   "tier": 2
+  },
+  {
+   "answer": "Penguin Island",
+   "tier": 2
+  },
+  {
+   "answer": "Badu Island",
+   "aliases": [
+    "Badu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murray Island",
+   "aliases": [
+    "Mer",
+    "Murray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saibai Island",
+   "aliases": [
+    "Saibai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mornington Island",
+   "aliases": [
+    "Mornington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wellesley Islands",
+   "aliases": [
+    "Wellesley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bentinck Island",
+   "aliases": [
+    "Bentinck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweers Island",
+   "aliases": [
+    "Sweers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elcho Island",
+   "aliases": [
+    "Galiwinku",
+    "Elcho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Croker Island",
+   "aliases": [
+    "Croker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wessel Islands",
+   "aliases": [
+    "Wessels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barrow Island",
+   "aliases": [
+    "Barrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montebello Islands",
+   "aliases": [
+    "Montebellos",
+    "Montebello"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faure Island",
+   "aliases": [
+    "Faure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cape Barren Island",
+   "aliases": [
+    "Cape Barren",
+    "Truwana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clarke Island",
+   "aliases": [
+    "Clarke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Three Hummock Island",
+   "aliases": [
+    "Three Hummock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hunter Island",
+   "aliases": [
+    "Hunter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robbins Island",
+   "aliases": [
+    "Robbins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schouten Island",
+   "aliases": [
+    "Schouten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sarah Island",
+   "aliases": [
+    "Sarah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deal Island",
+   "aliases": [
+    "Deal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Furneaux Group",
+   "aliases": [
+    "Furneaux Islands",
+    "Furneaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "French Island",
+   "aliases": [
+    "French"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Churchill Island",
+   "aliases": [
+    "Churchill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mud Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Gabo Island",
+   "aliases": [
+    "Gabo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Montague Island",
+   "aliases": [
+    "Montague",
+    "Barunguba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broughton Island",
+   "aliases": [
+    "Broughton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solitary Islands",
+   "aliases": [
+    "Solitary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muttonbird Island",
+   "aliases": [
+    "Muttonbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cook Island",
+   "aliases": [
+    "Cook"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dangar Island",
+   "aliases": [
+    "Dangar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scotland Island",
+   "aliases": [
+    "Scotland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goat Island",
+   "aliases": [
+    "Me-mel",
+    "Goat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shark Island",
+   "aliases": [
+    "Shark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clark Island",
+   "aliases": [
+    "Clark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rodd Island",
+   "aliases": [
+    "Rodd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spectacle Island",
+   "aliases": [
+    "Spectacle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snapper Island",
+   "aliases": [
+    "Snapper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion Island",
+   "aliases": [
+    "Lion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Granite Island",
+   "aliases": [
+    "Granite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thistle Island",
+   "aliases": [
+    "Thistle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wedge Island",
+   "aliases": [
+    "Wedge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sir Joseph Banks Group",
+   "aliases": [
+    "Sir Joseph Banks Islands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Investigator Group",
+   "tier": 3
+  },
+  {
+   "answer": "Nuyts Archipelago",
+   "aliases": [
+    "Nuyts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Recherche Archipelago",
+   "aliases": [
+    "Recherche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buccaneer Archipelago",
+   "aliases": [
+    "Buccaneer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonaparte Archipelago",
+   "aliases": [
+    "Bonaparte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dampier Archipelago",
+   "aliases": [
+    "Dampier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carnac Island",
+   "aliases": [
+    "Carnac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "South Molle Island",
+   "aliases": [
+    "South Molle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long Island",
+   "aliases": [
+    "Long Is"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lindeman Island",
+   "aliases": [
+    "Lindeman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brampton Island",
+   "aliases": [
+    "Brampton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keswick Island",
+   "aliases": [
+    "Keswick"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orpheus Island",
+   "aliases": [
+    "Orpheus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Palm Islands",
+   "aliases": [
+    "Great Palm Island",
+    "Palm Island",
+    "Bwgcolman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bedarra Island",
+   "aliases": [
+    "Bedarra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Keppel Island",
+   "aliases": [
+    "Great Keppel",
+    "Keppel",
+    "Woppa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "North Keppel Island",
+   "aliases": [
+    "North Keppel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curtis Island",
+   "aliases": [
+    "Curtis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Facing Island",
+   "aliases": [
+    "Facing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Musgrave Island",
+   "aliases": [
+    "Lady Musgrave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peel Island",
+   "aliases": [
+    "Teerk Roo Ra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coochiemudlo Island",
+   "aliases": [
+    "Coochie",
+    "Coochiemudlo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russell Island",
+   "aliases": [
+    "Russell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macleay Island",
+   "aliases": [
+    "Macleay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lamb Island",
+   "aliases": [
+    "Lamb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karragarra Island",
+   "aliases": [
+    "Karragarra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Helena Island",
+   "aliases": [
+    "St Helena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Low Isles",
+   "tier": 3
+  },
+  {
+   "answer": "Michaelmas Cay",
+   "aliases": [
+    "Michaelmas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Julia Percy Island",
+   "aliases": [
+    "Julia Percy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snake Island",
+   "aliases": [
+    "Snake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raine Island",
+   "aliases": [
+    "Raine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willis Island",
+   "aliases": [
+    "Willis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ashmore Reef",
+   "aliases": [
+    "Ashmore and Cartier Islands",
+    "Ashmore Islands",
+    "Cartier Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coral Sea Islands",
+   "tier": 3
+  },
+  {
+   "answer": "Balls Pyramid",
+   "tier": 3,
+   "lore": "A sheer volcanic spike near Lord Howe, it is where the \"extinct\" tree lobster was found alive in 2001."
+  },
+  {
+   "answer": "Boigu Island",
+   "aliases": [
+    "Boigu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dauan Island",
+   "aliases": [
+    "Dauan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Moa Island",
+   "aliases": [
+    "Moa"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mabuiag Island",
+   "aliases": [
+    "Mabuiag"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yorke Islands",
+   "aliases": [
+    "Masig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Darnley Island",
+   "aliases": [
+    "Erub"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stephen Island",
+   "aliases": [
+    "Ugar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Prince of Wales Island",
+   "aliases": [
+    "Muralag"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hammond Island",
+   "aliases": [
+    "Keriri"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Possession Island",
+   "aliases": [
+    "Bedanug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vanderlin Island",
+   "aliases": [
+    "Vanderlin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marchinbar Island",
+   "aliases": [
+    "Marchinbar"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Goulburn Islands",
+   "aliases": [
+    "Warruwi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Field Island",
+   "tier": 4
+  },
+  {
+   "answer": "Adele Island",
+   "aliases": [
+    "Adele"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lacepede Islands",
+   "aliases": [
+    "Lacepede"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rosemary Island",
+   "aliases": [
+    "Rosemary"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Muiron Islands",
+   "aliases": [
+    "Muiron"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thevenard Island",
+   "aliases": [
+    "Thevenard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bernier Island",
+   "aliases": [
+    "Bernier"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dorre Island",
+   "aliases": [
+    "Dorre"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Middle Island",
+   "aliases": [
+    "Middle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Woody Island",
+   "aliases": [
+    "Woody"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kent Group",
+   "tier": 4
+  },
+  {
+   "answer": "Babel Island",
+   "aliases": [
+    "Babel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Maatsuyker Island",
+   "aliases": [
+    "Maatsuyker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "De Witt Island",
+   "aliases": [
+    "De Witt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tasman Island",
+   "aliases": [
+    "Tasman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Betsey Island",
+   "aliases": [
+    "Betsey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hope Island",
+   "tier": 4
+  },
+  {
+   "answer": "McDonald Islands",
+   "aliases": [
+    "McDonald Island"
+   ],
+   "tier": 6,
+   "lore": "Australia's only active volcanoes are on Heard and the McDonald Islands, about 4,000 km south-west of Perth."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "Fiji",
+    "Bali",
+    "New Guinea"
+   ],
+   "reason": "An island near Australia, but not part of the country."
+  },
+  {
+   "answer": "Island",
+   "aliases": [
+    "Reef",
+    "Beach"
+   ],
+   "reason": "A general word, not a named island."
+  }
+ ],
+ "section": "Landforms and places"
+}

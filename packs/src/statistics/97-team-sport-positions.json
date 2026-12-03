@@ -1,0 +1,2292 @@
+{
+ "id": "statistics-team-sport-positions",
+ "text": "Name a playing position in a team sport.",
+ "category": "sport",
+ "flavor": "Every team needs someone guarding the goal. Down here, something is always standing behind you.",
+ "rules": "Any named position or playing role in a team sport, from football and rugby to netball, curling and rowing. Captains, coaches, officials and plain substitutes don't count.",
+ "answers": [
+  {
+   "answer": "Goalkeeper",
+   "aliases": [
+    "Goalie",
+    "Keeper",
+    "Goaltender",
+    "Netminder",
+    "GK",
+    "Custodian",
+    "Shot-stopper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Defender",
+   "aliases": [
+    "Defence",
+    "Defense"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Midfielder",
+   "aliases": [
+    "Midfield",
+    "Middie",
+    "Mid"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Striker",
+   "aliases": [
+    "Strike",
+    "Stiker",
+    "Sriker",
+    "Lone striker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Forward",
+   "tier": 1
+  },
+  {
+   "answer": "Winger",
+   "aliases": [
+    "Wide man",
+    "Wide player",
+    "Wide forward"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Full-back",
+   "tier": 1
+  },
+  {
+   "answer": "Centre-back",
+   "aliases": [
+    "Center back",
+    "Central defender",
+    "Centre-half",
+    "Center half",
+    "Central back"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Quarterback",
+   "aliases": [
+    "QB",
+    "Signal caller"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pitcher",
+   "tier": 1
+  },
+  {
+   "answer": "Catcher",
+   "aliases": [
+    "Backstop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Point guard",
+   "aliases": [
+    "PG",
+    "Floor general"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wicketkeeper",
+   "aliases": [
+    "Stumper",
+    "WK",
+    "Keeper-batter",
+    "Wicketkeeper-batter",
+    "Wicky",
+    "Wicketkeeper-batsman",
+    "Keeper-batsman"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweeper",
+   "aliases": [
+    "Seeper",
+    "Weeper",
+    "Sweeper cover",
+    "Deep sweeper",
+    "Cover sweeper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Left-back",
+   "aliases": [
+    "Left full-back"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Right-back",
+   "aliases": [
+    "Right full-back"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wing-back",
+   "aliases": [
+    "Left wing-back",
+    "Right wing-back"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Defensive midfielder",
+   "aliases": [
+    "Holding midfielder",
+    "Defensive mid",
+    "Number six",
+    "DM",
+    "CDM",
+    "Destroyer",
+    "Ball-winning midfielder",
+    "Ball winner",
+    "Number 6",
+    "No. 6",
+    "Water carrier"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Water carrier"
+     ],
+     "line": "Cantona's jibe at Deschamps, and the holding midfielder's lot. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Attacking midfielder",
+   "aliases": [
+    "Number ten",
+    "No. 10",
+    "CAM",
+    "Attacking mid",
+    "Number 10"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centre-forward",
+   "aliases": [
+    "Center forward",
+    "Number nine",
+    "No. 9",
+    "Number 9"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Playmaker",
+   "tier": 2
+  },
+  {
+   "answer": "Centre",
+   "aliases": [
+    "Center",
+    "Centreman",
+    "Centerman",
+    "Midfield back",
+    "C"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wing",
+   "aliases": [
+    "Wing three-quarter",
+    "Wingman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prop",
+   "aliases": [
+    "Prop forward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hooker",
+   "aliases": [
+    "Rake"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "Named for hooking the ball back with a foot when the scrum goes down."
+  },
+  {
+   "answer": "Flanker",
+   "aliases": [
+    "Wing forward",
+    "Breakaway"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lock",
+   "aliases": [
+    "Lock forward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fly-half",
+   "aliases": [
+    "Outside half",
+    "Outhalf",
+    "Stand-off",
+    "Stand-off half",
+    "First five-eighth",
+    "First five",
+    "Five-eighth",
+    "1st five-eighth",
+    "1st five"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scrum-half",
+   "tier": 2
+  },
+  {
+   "answer": "Number eight",
+   "aliases": [
+    "No. 8",
+    "Eightman",
+    "Eighthman",
+    "Number 8"
+   ],
+   "tier": 2,
+   "lore": "The only position in rugby union known by its number rather than a name."
+  },
+  {
+   "answer": "Running back",
+   "aliases": [
+    "RB",
+    "Tailback",
+    "Feature back"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wide receiver",
+   "aliases": [
+    "WR",
+    "Wideout",
+    "Receiver",
+    "Reciever",
+    "Split end"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tight end",
+   "aliases": [
+    "TE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Linebacker",
+   "aliases": [
+    "LB",
+    "Middle linebacker",
+    "Outside linebacker",
+    "Inside linebacker",
+    "Mike linebacker",
+    "Sam linebacker",
+    "Strongside linebacker",
+    "Weakside linebacker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cornerback",
+   "aliases": [
+    "Corner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shortstop",
+   "aliases": [
+    "SS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First baseman",
+   "aliases": [
+    "First base",
+    "1B",
+    "First basewoman",
+    "1st base",
+    "1st baseman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shooting guard",
+   "aliases": [
+    "SG",
+    "Off guard",
+    "Two guard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Small forward",
+   "aliases": [
+    "SF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power forward",
+   "aliases": [
+    "PF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goal shooter",
+   "aliases": [
+    "GS",
+    "Shooter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goal attack",
+   "aliases": [
+    "GA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowler",
+   "aliases": [
+    "Strike bowler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batsman",
+   "aliases": [
+    "Batter",
+    "Bater",
+    "Batswoman",
+    "Top-order batsman",
+    "Middle-order batsman",
+    "Hitter",
+    "Top order",
+    "Top-order batter",
+    "Middle order",
+    "Middle-order batter",
+    "Lower order",
+    "Lower-order batter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slip",
+   "aliases": [
+    "Slip cordon",
+    "The cordon",
+    "In the slips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Central midfielder",
+   "aliases": [
+    "Centre midfielder",
+    "Center midfielder",
+    "Central midfield",
+    "CM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wide midfielder",
+   "aliases": [
+    "Left midfielder",
+    "Right midfielder",
+    "Left midfield",
+    "Right midfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Box-to-box midfielder",
+   "aliases": [
+    "Box-to-box"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second striker",
+   "aliases": [
+    "Shadow striker",
+    "Support striker",
+    "Withdrawn striker",
+    "Deep-lying forward",
+    "Second forward",
+    "2nd striker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "False nine",
+   "aliases": [
+    "False 9"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Target man",
+   "aliases": [
+    "Target striker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Libero",
+   "tier": 3,
+   "lore": "Italian for 'free'. In volleyball the libero wears a different colour from the rest of the team."
+  },
+  {
+   "answer": "Half-back",
+   "aliases": [
+    "Halves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Left wing",
+   "aliases": [
+    "Left winger",
+    "Outside left"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Right wing",
+   "aliases": [
+    "Right winger",
+    "Outside right"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Attacker",
+   "aliases": [
+    "Attack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Utility player",
+   "aliases": [
+    "Utility",
+    "Utility man",
+    "Utility back",
+    "Utility infielder",
+    "Utility forward"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anchor",
+   "aliases": [
+    "Anchorman",
+    "Anchor leg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second row",
+   "aliases": [
+    "Second-rower",
+    "Second-row forward",
+    "2nd row",
+    "2nd rower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Back row",
+   "aliases": [
+    "Back-row forward",
+    "Back-rower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Front row",
+   "aliases": [
+    "Front-row forward",
+    "Front-rower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loose forward",
+   "aliases": [
+    "Loosie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inside centre",
+   "aliases": [
+    "Inside center",
+    "Second five-eighth",
+    "Second five",
+    "2nd five-eighth",
+    "2nd five"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outside centre",
+   "aliases": [
+    "Outside center"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Openside flanker",
+   "aliases": [
+    "Openside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blindside flanker",
+   "aliases": [
+    "Blindside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Loosehead prop",
+   "aliases": [
+    "Loosehead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tighthead prop",
+   "aliases": [
+    "Tighthead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Three-quarter",
+   "tier": 3
+  },
+  {
+   "answer": "Back",
+   "tier": 3
+  },
+  {
+   "answer": "Offensive lineman",
+   "aliases": [
+    "O-lineman",
+    "Lineman",
+    "Offensive line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guard",
+   "aliases": [
+    "Offensive guard",
+    "Left guard",
+    "Right guard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tackle",
+   "aliases": [
+    "Offensive tackle",
+    "Left tackle",
+    "Right tackle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Defensive end",
+   "aliases": [
+    "DE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Defensive tackle",
+   "aliases": [
+    "DT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Safety",
+   "aliases": [
+    "Free safety",
+    "Strong safety"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kicker",
+   "aliases": [
+    "Placekicker",
+    "Goalkicker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punter",
+   "tier": 3
+  },
+  {
+   "answer": "Defensive back",
+   "aliases": [
+    "DB",
+    "Defensive halfback"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nickelback",
+   "aliases": [
+    "Nickel corner",
+    "Nickel cornerback"
+   ],
+   "tier": 3,
+   "lore": "The fifth defensive back, named because a nickel is worth five cents."
+  },
+  {
+   "answer": "Kick returner",
+   "aliases": [
+    "Punt returner",
+    "Returner",
+    "Return specialist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edge rusher",
+   "aliases": [
+    "Edge",
+    "Pass rusher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slot receiver",
+   "aliases": [
+    "Slot",
+    "Slotback"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second baseman",
+   "aliases": [
+    "Second base",
+    "2B",
+    "Second basewoman",
+    "2nd base",
+    "2nd baseman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Third baseman",
+   "aliases": [
+    "Third base",
+    "3B",
+    "Hot corner",
+    "Third basewoman",
+    "3rd base",
+    "3rd baseman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outfielder",
+   "aliases": [
+    "Outfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Infielder",
+   "aliases": [
+    "Infield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Left fielder",
+   "aliases": [
+    "Left field",
+    "LF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centre fielder",
+   "aliases": [
+    "Center fielder",
+    "Centre field",
+    "Center field",
+    "CF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Right fielder",
+   "aliases": [
+    "Right field",
+    "RF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Designated hitter",
+   "aliases": [
+    "DH"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Relief pitcher",
+   "aliases": [
+    "Reliever",
+    "Releiver",
+    "Bullpen pitcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starting pitcher",
+   "aliases": [
+    "Starter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Closer",
+   "aliases": [
+    "Closing pitcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sixth man",
+   "aliases": [
+    "6th man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swingman",
+   "tier": 3
+  },
+  {
+   "answer": "Combo guard",
+   "tier": 3
+  },
+  {
+   "answer": "Wing attack",
+   "aliases": [
+    "WA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wing defence",
+   "aliases": [
+    "Wing defense",
+    "WD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goal defence",
+   "aliases": [
+    "Goal defense",
+    "GD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Defenceman",
+   "aliases": [
+    "Defenseman",
+    "D-man",
+    "Blueliner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enforcer",
+   "aliases": [
+    "Goon",
+    "Tough guy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Setter",
+   "tier": 3
+  },
+  {
+   "answer": "Outside hitter",
+   "aliases": [
+    "Left-side hitter",
+    "Outside spiker",
+    "Wing spiker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opposite hitter",
+   "aliases": [
+    "Opposite",
+    "Right-side hitter",
+    "Opposite spiker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Middle blocker",
+   "aliases": [
+    "Middle hitter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "All-rounder",
+   "tier": 3
+  },
+  {
+   "answer": "Opener",
+   "aliases": [
+    "Opening batsman",
+    "Opening batter",
+    "Opening bowler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spin bowler",
+   "aliases": [
+    "Spinner",
+    "Spiner",
+    "Slow bowler",
+    "Left-arm spinner",
+    "Left-arm orthodox spinner",
+    "Slow left-arm orthodox",
+    "Left-arm orthodox",
+    "SLA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fast bowler",
+   "aliases": [
+    "Pace bowler",
+    "Paceman",
+    "Quick bowler",
+    "Quick",
+    "Tearaway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Full-forward",
+   "tier": 3
+  },
+  {
+   "answer": "Corner-forward",
+   "tier": 3
+  },
+  {
+   "answer": "Half-forward",
+   "tier": 3
+  },
+  {
+   "answer": "Centre half-forward",
+   "aliases": [
+    "CHF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centre half-back",
+   "aliases": [
+    "CHB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruckman",
+   "aliases": [
+    "Ruck",
+    "Ruckwoman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Back pocket",
+   "tier": 3
+  },
+  {
+   "answer": "Forward pocket",
+   "tier": 3
+  },
+  {
+   "answer": "Half-back flank",
+   "aliases": [
+    "Half-back flanker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Half-forward flank",
+   "aliases": [
+    "Half-forward flanker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skip",
+   "tier": 3
+  },
+  {
+   "answer": "Cox",
+   "aliases": [
+    "Coxswain"
+   ],
+   "tier": 3,
+   "lore": "Steers the boat and calls the rhythm. By tradition, a winning crew throws its cox into the river."
+  },
+  {
+   "answer": "Stroke",
+   "aliases": [
+    "Stroke seat",
+    "Stroke oar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bow",
+   "aliases": [
+    "Bow seat",
+    "Bowman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gully",
+   "aliases": [
+    "Gulley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Point",
+   "tier": 3
+  },
+  {
+   "answer": "Cover",
+   "aliases": [
+    "Covers",
+    "In the covers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mid-off",
+   "aliases": [
+    "Middle wicket off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mid-on",
+   "aliases": [
+    "Middle wicket on"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Square leg",
+   "tier": 3
+  },
+  {
+   "answer": "Fine leg",
+   "aliases": [
+    "Very fine leg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Third man",
+   "aliases": [
+    "3rd man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long-on",
+   "aliases": [
+    "Deep mid-on",
+    "Long field on"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long-off",
+   "aliases": [
+    "Deep mid-off",
+    "Long field off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Silly point",
+   "tier": 3
+  },
+  {
+   "answer": "Silly mid-on",
+   "tier": 3
+  },
+  {
+   "answer": "Silly mid-off",
+   "tier": 3
+  },
+  {
+   "answer": "Inside forward",
+   "aliases": [
+    "Inside left",
+    "Inside right"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wing-half",
+   "aliases": [
+    "Left half",
+    "Right half"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Inverted winger",
+   "aliases": [
+    "Inverted wing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Regista",
+   "aliases": [
+    "Deep-lying playmaker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trequartista",
+   "tier": 4
+  },
+  {
+   "answer": "Poacher",
+   "aliases": [
+    "Goal-hanger",
+    "Fox in the box"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sweeper-keeper",
+   "tier": 4
+  },
+  {
+   "answer": "Stopper",
+   "tier": 4
+  },
+  {
+   "answer": "Dummy-half",
+   "aliases": [
+    "Acting half-back",
+    "Acting half"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nose tackle",
+   "aliases": [
+    "Nose guard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long snapper",
+   "aliases": [
+    "Snapper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dimeback",
+   "tier": 4,
+   "lore": "The sixth defensive back. Two nickels make a dime."
+  },
+  {
+   "answer": "Holder",
+   "tier": 4
+  },
+  {
+   "answer": "Gunner",
+   "tier": 4
+  },
+  {
+   "answer": "H-back",
+   "tier": 4
+  },
+  {
+   "answer": "Defensive lineman",
+   "aliases": [
+    "D-lineman",
+    "Defensive line"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Setup man",
+   "aliases": [
+    "Setup pitcher"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pinch hitter",
+   "tier": 4
+  },
+  {
+   "answer": "Pinch runner",
+   "tier": 4
+  },
+  {
+   "answer": "Leadoff hitter",
+   "aliases": [
+    "Leadoff man",
+    "Leadoff"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cleanup hitter",
+   "aliases": [
+    "Cleanup",
+    "Cleanup batter"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Two-way player",
+   "aliases": [
+    "Two-way forward"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stretch four",
+   "aliases": [
+    "Stretch big",
+    "Stretch five",
+    "Stretch 4",
+    "Stretch 5"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Point forward",
+   "tier": 4
+  },
+  {
+   "answer": "Big man",
+   "tier": 4
+  },
+  {
+   "answer": "Rover",
+   "tier": 4,
+   "lore": "Ice hockey once had seven players a side, and the rover roamed the ice at will. The big leagues had dropped it by 1923."
+  },
+  {
+   "answer": "Pivot",
+   "aliases": [
+    "Line player",
+    "Circle runner"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Defensive specialist",
+   "tier": 4
+  },
+  {
+   "answer": "Spiker",
+   "tier": 4
+  },
+  {
+   "answer": "Blocker",
+   "tier": 4
+  },
+  {
+   "answer": "Jammer",
+   "aliases": [
+    "Lead jammer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Attackman",
+   "aliases": [
+    "Crease attackman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Driver",
+   "tier": 4
+  },
+  {
+   "answer": "Nightwatchman",
+   "tier": 4
+  },
+  {
+   "answer": "Tail-ender",
+   "tier": 4
+  },
+  {
+   "answer": "Twelfth man",
+   "aliases": [
+    "12th man",
+    "Twelfth player"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Seam bowler",
+   "aliases": [
+    "Seamer",
+    "Swing bowler",
+    "Medium pacer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lead",
+   "tier": 4
+  },
+  {
+   "answer": "Vice-skip",
+   "aliases": [
+    "Vice",
+    "Third",
+    "Mate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Second",
+   "tier": 4
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Bobsleigh pilot",
+    "Bobsleigh driver",
+    "Bobsled driver",
+    "Bobsled pilot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Brakeman",
+   "aliases": [
+    "Brakewoman"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruck-rover",
+   "tier": 4
+  },
+  {
+   "answer": "Handler",
+   "tier": 4
+  },
+  {
+   "answer": "Cutter",
+   "tier": 4
+  },
+  {
+   "answer": "Raider",
+   "tier": 4
+  },
+  {
+   "answer": "Chaser",
+   "tier": 4
+  },
+  {
+   "answer": "Beater",
+   "tier": 4
+  },
+  {
+   "answer": "Seeker",
+   "tier": 4
+  },
+  {
+   "answer": "Short leg",
+   "aliases": [
+    "Bat-pad",
+    "Short square leg",
+    "Boot hill",
+    "Short square"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mid-wicket",
+   "aliases": [
+    "Middle wicket"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Extra cover",
+   "tier": 4
+  },
+  {
+   "answer": "Cover point",
+   "tier": 4
+  },
+  {
+   "answer": "Deep square leg",
+   "aliases": [
+    "Deep square"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Leg slip",
+   "tier": 4
+  },
+  {
+   "answer": "Deep fine leg",
+   "aliases": [
+    "Long leg",
+    "Deep fine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "First slip",
+   "aliases": [
+    "1st slip"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Second slip",
+   "aliases": [
+    "2nd slip"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Third slip",
+   "aliases": [
+    "3rd slip"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Deep mid-wicket",
+   "tier": 4
+  },
+  {
+   "answer": "Backward point",
+   "tier": 4
+  },
+  {
+   "answer": "Leg gully",
+   "tier": 4
+  },
+  {
+   "answer": "Deep cover",
+   "tier": 4
+  },
+  {
+   "answer": "Short fine leg",
+   "aliases": [
+    "On the 45",
+    "The 45",
+    "Short fine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Backward square leg",
+   "aliases": [
+    "Backward square"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cow corner",
+   "tier": 4
+  },
+  {
+   "answer": "Helmsman",
+   "aliases": [
+    "Helm",
+    "Helmswoman",
+    "Helmsperson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Trimmer",
+   "aliases": [
+    "Sail trimmer",
+    "Main trimmer",
+    "Jib trimmer"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grinder",
+   "tier": 4
+  },
+  {
+   "answer": "Tactician",
+   "tier": 4
+  },
+  {
+   "answer": "Key forward",
+   "aliases": [
+    "Key position forward",
+    "Tall forward"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Key defender",
+   "aliases": [
+    "Key position defender",
+    "Tall defender"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Drag flicker",
+   "tier": 4
+  },
+  {
+   "answer": "Finisher",
+   "tier": 4
+  },
+  {
+   "answer": "Edge forward",
+   "aliases": [
+    "Left edge",
+    "Right edge",
+    "Left edge forward",
+    "Right edge forward"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Middle forward",
+   "tier": 4
+  },
+  {
+   "answer": "Inside midfielder",
+   "aliases": [
+    "Inside mid",
+    "Inside midfield"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mezzala",
+   "tier": 5
+  },
+  {
+   "answer": "Enganche",
+   "tier": 5
+  },
+  {
+   "answer": "Volante",
+   "tier": 5
+  },
+  {
+   "answer": "Inverted full-back",
+   "tier": 5
+  },
+  {
+   "answer": "Upback",
+   "aliases": [
+    "Personal protector"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Long reliever",
+   "aliases": [
+    "Long man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Middle reliever",
+   "tier": 5
+  },
+  {
+   "answer": "Short fielder",
+   "tier": 5
+  },
+  {
+   "answer": "Long-stick midfielder",
+   "aliases": [
+    "LSM",
+    "Long pole"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Face-off specialist",
+   "aliases": [
+    "FOGO",
+    "Face-off man"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "First home",
+   "aliases": [
+    "1st home"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Second home",
+   "aliases": [
+    "2nd home"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Third home",
+   "aliases": [
+    "3rd home"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hole set",
+   "aliases": [
+    "Two-metre man",
+    "Two-meter man",
+    "2-metre man",
+    "2-meter man",
+    "Holeman"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Push athlete",
+   "aliases": [
+    "Pusher",
+    "Side pusher"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Domestique",
+   "aliases": [
+    "Gregario",
+    "Super-domestique"
+   ],
+   "tier": 5,
+   "lore": "French for 'servant'. Domestiques fetch bottles and shelter their leader from the wind."
+  },
+  {
+   "answer": "Lead-out man",
+   "aliases": [
+    "Lead-out rider"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Leg spinner",
+   "aliases": [
+    "Leggie",
+    "Wrist spinner",
+    "Left-arm wrist spinner",
+    "Left-arm unorthodox spinner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Off spinner",
+   "aliases": [
+    "Offie",
+    "Finger spinner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Alternate",
+   "tier": 5
+  },
+  {
+   "answer": "Deep point",
+   "tier": 5
+  },
+  {
+   "answer": "Deep extra cover",
+   "aliases": [
+    "Deep extra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep third man",
+   "aliases": [
+    "Deep 3rd man",
+    "Deep third"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Short third man",
+   "aliases": [
+    "Short 3rd man",
+    "Short third"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fourth slip",
+   "aliases": [
+    "4th slip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Forward short leg",
+   "tier": 5
+  },
+  {
+   "answer": "Backward short leg",
+   "tier": 5
+  },
+  {
+   "answer": "Deep backward square leg",
+   "aliases": [
+    "Deep backward square"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Short mid-wicket",
+   "tier": 5
+  },
+  {
+   "answer": "Short extra cover",
+   "aliases": [
+    "Short extra"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Short cover",
+   "tier": 5
+  },
+  {
+   "answer": "Deep backward point",
+   "tier": 5
+  },
+  {
+   "answer": "Straight hit",
+   "aliases": [
+    "Deep straight",
+    "Long straight"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fifth slip",
+   "aliases": [
+    "5th slip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silly mid-wicket",
+   "tier": 5
+  },
+  {
+   "answer": "Short mid-on",
+   "tier": 5
+  },
+  {
+   "answer": "Short mid-off",
+   "tier": 5
+  },
+  {
+   "answer": "Forward square leg",
+   "tier": 5
+  },
+  {
+   "answer": "Deep forward square leg",
+   "tier": 5
+  },
+  {
+   "answer": "Straight fine leg",
+   "tier": 5
+  },
+  {
+   "answer": "Fine third man",
+   "aliases": [
+    "Fine 3rd man",
+    "Fine third"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deep cover point",
+   "tier": 5
+  },
+  {
+   "answer": "Short point",
+   "tier": 5
+  },
+  {
+   "answer": "Straight long-off",
+   "tier": 5
+  },
+  {
+   "answer": "Straight long-on",
+   "tier": 5
+  },
+  {
+   "answer": "Sixth slip",
+   "aliases": [
+    "6th slip"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fly slip",
+   "tier": 5
+  },
+  {
+   "answer": "Short slip",
+   "tier": 5
+  },
+  {
+   "answer": "Wide long-off",
+   "tier": 5
+  },
+  {
+   "answer": "Wide long-on",
+   "tier": 5
+  },
+  {
+   "answer": "Long slip",
+   "tier": 5
+  },
+  {
+   "answer": "Runner",
+   "tier": 5
+  },
+  {
+   "answer": "Navigator",
+   "tier": 5
+  },
+  {
+   "answer": "Mastman",
+   "tier": 5
+  },
+  {
+   "answer": "Pitman",
+   "tier": 5
+  },
+  {
+   "answer": "Strokeside",
+   "tier": 5
+  },
+  {
+   "answer": "Bowside",
+   "tier": 5
+  },
+  {
+   "answer": "Drummer",
+   "tier": 5
+  },
+  {
+   "answer": "Steerer",
+   "aliases": [
+    "Steersman",
+    "Steersperson"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Climber",
+   "aliases": [
+    "Grimpeur"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sprinter",
+   "tier": 5
+  },
+  {
+   "answer": "Rouleur",
+   "tier": 5
+  },
+  {
+   "answer": "Puncheur",
+   "tier": 5
+  },
+  {
+   "answer": "Fourth",
+   "aliases": [
+    "Fourth thrower"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tagger",
+   "aliases": [
+    "Run-with player"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Follower",
+   "tier": 5
+  },
+  {
+   "answer": "Injector",
+   "aliases": [
+    "Inserter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Corner defender",
+   "aliases": [
+    "Left corner",
+    "Right corner"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cover defender",
+   "aliases": [
+    "Left cover",
+    "Right cover"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tekong",
+   "tier": 5
+  },
+  {
+   "answer": "Feeder",
+   "tier": 5
+  },
+  {
+   "answer": "Death bowler",
+   "aliases": [
+    "Death-overs bowler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Change bowler",
+   "aliases": [
+    "First-change bowler"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Part-time bowler",
+   "aliases": [
+    "Part-timer"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mystery spinner",
+   "tier": 5
+  },
+  {
+   "answer": "Rim protector",
+   "tier": 5
+  },
+  {
+   "answer": "3-and-D",
+   "aliases": [
+    "Three-and-D",
+    "3-and-D wing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "LOOGY",
+   "aliases": [
+    "Left-handed specialist",
+    "Lefty specialist",
+    "Situational lefty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Short-stick defensive midfielder",
+   "aliases": [
+    "SSDM"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pest",
+   "aliases": [
+    "Agitator"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Less a position than a personality. Ice hockey has made it a job. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fixo",
+   "tier": 5
+  },
+  {
+   "answer": "Hole defender",
+   "aliases": [
+    "Two-metre defender",
+    "Two-meter defender",
+    "2-metre defender",
+    "2-meter defender"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Serving specialist",
+   "tier": 5
+  },
+  {
+   "answer": "Outside midfielder",
+   "aliases": [
+    "Outside mid",
+    "Outside midfield"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loose man",
+   "aliases": [
+    "Spare man",
+    "Loose man in defence"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "First drop",
+   "aliases": [
+    "One drop",
+    "Number three batter",
+    "No. 3 batter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lineout jumper",
+   "aliases": [
+    "Jumper",
+    "Lineout forward"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Inside back",
+   "tier": 5
+  },
+  {
+   "answer": "Outside back",
+   "tier": 5
+  },
+  {
+   "answer": "Raumdeuter",
+   "tier": 6,
+   "lore": "German for 'interpreter of space'. It was the nickname of Thomas Müller, a forward famous for drifting into gaps."
+  },
+  {
+   "answer": "Long stop",
+   "tier": 6,
+   "lore": "Stood behind the wicketkeeper in cricket's early days, and faded away once keepers got better in the 1880s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Captain",
+   "aliases": [
+    "Skipper",
+    "Vice-captain"
+   ],
+   "reason": "A job, not a position. Captains can play anywhere."
+  },
+  {
+   "answer": "Substitute",
+   "aliases": [
+    "Sub",
+    "Reserve",
+    "Bench",
+    "Benchwarmer",
+    "Replacement",
+    "Interchange",
+    "Super-sub",
+    "Impact sub",
+    "Impact player",
+    "Substitute fielder",
+    "Interchange player",
+    "Bench player",
+    "Concussion sub",
+    "Concussion substitute",
+    "Blood replacement"
+   ],
+   "reason": "Not a position, just a long wait on the bench."
+  },
+  {
+   "answer": "Manager",
+   "aliases": [
+    "Coach",
+    "Head coach",
+    "Offensive coordinator",
+    "Defensive coordinator",
+    "Physio",
+    "Kit man",
+    "Water boy",
+    "Mascot",
+    "Cheerleader",
+    "Ball boy",
+    "Ball girl",
+    "Chairman",
+    "Selector",
+    "Commentator",
+    "Stretcher bearer"
+   ],
+   "reason": "Off the field, not a playing position."
+  },
+  {
+   "answer": "Referee",
+   "aliases": [
+    "Umpire",
+    "Linesman",
+    "Assistant referee",
+    "Touch judge",
+    "Fourth official",
+    "VAR",
+    "Line judge",
+    "Third umpire",
+    "Timekeeper",
+    "3rd umpire",
+    "4th official",
+    "Video referee",
+    "Video ref",
+    "TMO",
+    "Television match official",
+    "Goal umpire",
+    "Boundary umpire",
+    "Field umpire",
+    "Goal judge"
+   ],
+   "reason": "Officials don't play."
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Fans",
+    "Supporter",
+    "Ultras",
+    "Spectator"
+   ],
+   "reason": "The loudest member of the team, but not on the pitch."
+  },
+  {
+   "answer": "Back four",
+   "aliases": [
+    "Back five",
+    "Back three",
+    "Front three",
+    "Midfield three",
+    "Back line",
+    "Pack",
+    "Front five",
+    "Tight five",
+    "Backfield",
+    "Secondary",
+    "Bullpen",
+    "Battery"
+   ],
+   "reason": "A group of players, not one position."
+  },
+  {
+   "answer": "Formation",
+   "aliases": [
+    "4-4-2",
+    "4-3-3",
+    "Line-up",
+    "Starting eleven",
+    "Batting order",
+    "Rotation"
+   ],
+   "reason": "A shape for the whole team, not one position."
+  },
+  {
+   "answer": "Offside",
+   "aliases": [
+    "Offside trap"
+   ],
+   "reason": "A rule, not a position."
+  },
+  {
+   "answer": "Scrum",
+   "aliases": [
+    "Maul",
+    "Lineout",
+    "Scrummage"
+   ],
+   "reason": "Forwards pack into one, but it isn't a position."
+  },
+  {
+   "answer": "Goalposts",
+   "aliases": [
+    "Net",
+    "Crossbar",
+    "Goal line",
+    "Penalty box",
+    "Penalty area",
+    "Six-yard box",
+    "Touchline",
+    "Halfway line",
+    "Centre circle",
+    "Sideline",
+    "End zone"
+   ],
+   "reason": "That's what you aim at, not where you play."
+  },
+  {
+   "answer": "Pole position",
+   "reason": "A starting spot in motor racing, which isn't a team sport."
+  },
+  {
+   "answer": "Jungler",
+   "aliases": [
+    "Support",
+    "Tank",
+    "Carry",
+    "Mid laner",
+    "Top laner",
+    "Healer"
+   ],
+   "reason": "A role in a video game, not a position in a team sport."
+  },
+  {
+   "answer": "Golden Snitch",
+   "aliases": [
+    "Snitch",
+    "Quaffle",
+    "Bludger"
+   ],
+   "reason": "That's the ball, not a player."
+  },
+  {
+   "answer": "Chinaman bowler",
+   "aliases": [
+    "Chinaman"
+   ],
+   "reason": "That old name gives offence. The bowling is now called left-arm wrist spin."
+  },
+  {
+   "answer": "Most valuable player",
+   "aliases": [
+    "MVP",
+    "Star player",
+    "Marquee player",
+    "Designated player",
+    "Franchise player",
+    "Veteran"
+   ],
+   "reason": "A label for a player, not a place on the field."
+  },
+  {
+   "answer": "Brownlow Medal",
+   "aliases": [
+    "Brownlow",
+    "Brownlow Medallist",
+    "Best and fairest",
+    "Dally M",
+    "Dally M Medal",
+    "Clive Churchill Medal",
+    "Norm Smith Medal",
+    "Coleman Medal",
+    "Golden Boot",
+    "Ballon d'Or",
+    "Man of the match",
+    "Player of the match",
+    "Top scorer",
+    "Leading goalkicker"
+   ],
+   "reason": "A prize for playing well, not a position to play in."
+  }
+ ],
+ "section": "Stats in life"
+}

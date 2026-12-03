@@ -1,0 +1,528 @@
+{
+ "id": "marketing-camera-brands",
+ "text": "Name a brand of camera.",
+ "category": "misc",
+ "flavor": "A flash goes off in the black water, just once. Nobody down here has ever seen the photo it took.",
+ "rules": "Any company or brand that makes or made cameras, film, digital, video, action or instant, past or present.",
+ "answers": [
+  {
+   "answer": "Canon",
+   "aliases": [
+    "Cannon",
+    "Canon EOS"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nikon",
+   "aliases": [
+    "Nikkon",
+    "Nickon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sony",
+   "aliases": [
+    "Sony Alpha",
+    "Soni"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kodak",
+   "aliases": [
+    "Kodac",
+    "Eastman Kodak",
+    "Kodak Brownie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Polaroid",
+   "aliases": [
+    "Polariod",
+    "Polaroid camera"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fujifilm",
+   "aliases": [
+    "Fuji",
+    "Fujiflim",
+    "Instax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "GoPro",
+   "aliases": [
+    "GoPro Hero"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Olympus",
+   "aliases": [
+    "Olimpus",
+    "OM System"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Panasonic",
+   "aliases": [
+    "Lumix",
+    "Panasonic Lumix"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leica",
+   "aliases": [
+    "Lieca",
+    "Leika"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pentax",
+   "aliases": [
+    "Asahi Pentax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hasselblad",
+   "aliases": [
+    "Haselblad",
+    "Hassleblad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minolta",
+   "aliases": [
+    "Konica Minolta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Konica",
+   "tier": 2
+  },
+  {
+   "answer": "Ricoh",
+   "aliases": [
+    "Rico"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sigma",
+   "tier": 2
+  },
+  {
+   "answer": "Samsung",
+   "aliases": [
+    "Samsung camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Casio",
+   "aliases": [
+    "Casio Exilim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DJI",
+   "aliases": [
+    "DJI Osmo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insta360",
+   "tier": 2
+  },
+  {
+   "answer": "Blackmagic",
+   "aliases": [
+    "Blackmagic Design"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "RED",
+   "aliases": [
+    "Red Digital Cinema"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arri",
+   "tier": 2
+  },
+  {
+   "answer": "Phase One",
+   "tier": 2
+  },
+  {
+   "answer": "Mamiya",
+   "tier": 2
+  },
+  {
+   "answer": "Bronica",
+   "aliases": [
+    "Zenza Bronica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rollei",
+   "aliases": [
+    "Rolleiflex",
+    "Rollei camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeiss",
+   "aliases": [
+    "Carl Zeiss",
+    "Zeiss Ikon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contax",
+   "tier": 2
+  },
+  {
+   "answer": "Yashica",
+   "tier": 2
+  },
+  {
+   "answer": "Voigtländer",
+   "tier": 2
+  },
+  {
+   "answer": "Lomography",
+   "aliases": [
+    "Lomo",
+    "LC-A"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holga",
+   "tier": 2
+  },
+  {
+   "answer": "Diana",
+   "tier": 2
+  },
+  {
+   "answer": "Agfa",
+   "aliases": [
+    "Agfa camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praktica",
+   "tier": 2
+  },
+  {
+   "answer": "Zenit",
+   "tier": 2
+  },
+  {
+   "answer": "Kiev",
+   "tier": 2
+  },
+  {
+   "answer": "Lubitel",
+   "tier": 2
+  },
+  {
+   "answer": "Fed",
+   "tier": 2
+  },
+  {
+   "answer": "Chinon",
+   "tier": 2
+  },
+  {
+   "answer": "Cosina",
+   "tier": 2
+  },
+  {
+   "answer": "Vivitar",
+   "tier": 2
+  },
+  {
+   "answer": "Kyocera",
+   "tier": 2
+  },
+  {
+   "answer": "Sinar",
+   "tier": 2
+  },
+  {
+   "answer": "Linhof",
+   "tier": 2
+  },
+  {
+   "answer": "Graflex",
+   "aliases": [
+    "Speed Graphic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Argus",
+   "tier": 2
+  },
+  {
+   "answer": "Bell & Howell",
+   "tier": 2
+  },
+  {
+   "answer": "Bolex",
+   "tier": 2
+  },
+  {
+   "answer": "Beaulieu",
+   "tier": 4
+  },
+  {
+   "answer": "Ilford",
+   "tier": 3
+  },
+  {
+   "answer": "Exakta",
+   "aliases": [
+    "Ihagee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Topcon",
+   "tier": 4
+  },
+  {
+   "answer": "Petri",
+   "tier": 4
+  },
+  {
+   "answer": "Miranda",
+   "tier": 4
+  },
+  {
+   "answer": "Ansco",
+   "tier": 4
+  },
+  {
+   "answer": "Fujica",
+   "tier": 4
+  },
+  {
+   "answer": "Kowa",
+   "tier": 4
+  },
+  {
+   "answer": "Plaubel",
+   "tier": 4
+  },
+  {
+   "answer": "Horseman",
+   "tier": 4
+  },
+  {
+   "answer": "Wista",
+   "tier": 4
+  },
+  {
+   "answer": "Ebony",
+   "tier": 4
+  },
+  {
+   "answer": "Chamonix",
+   "tier": 4
+  },
+  {
+   "answer": "Intrepid",
+   "tier": 4
+  },
+  {
+   "answer": "Shen Hao",
+   "tier": 4
+  },
+  {
+   "answer": "Fotoman",
+   "tier": 4
+  },
+  {
+   "answer": "Widelux",
+   "tier": 4
+  },
+  {
+   "answer": "Pentacon",
+   "tier": 4
+  },
+  {
+   "answer": "Ensign",
+   "tier": 4
+  },
+  {
+   "answer": "Halina",
+   "tier": 4
+  },
+  {
+   "answer": "Sony Handycam",
+   "aliases": [
+    "Handycam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "JVC",
+   "aliases": [
+    "JVC camcorder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hitachi",
+   "tier": 3
+  },
+  {
+   "answer": "Sharp",
+   "aliases": [
+    "Sharp Viewcam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flip",
+   "aliases": [
+    "Flip Video"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akaso",
+   "tier": 3
+  },
+  {
+   "answer": "Yi",
+   "aliases": [
+    "YI Technology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SJCam",
+   "tier": 3
+  },
+  {
+   "answer": "Garmin VIRB",
+   "aliases": [
+    "VIRB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wyze",
+   "tier": 3
+  },
+  {
+   "answer": "Arlo",
+   "tier": 3
+  },
+  {
+   "answer": "Logitech",
+   "aliases": [
+    "Logitech webcam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polaroid Originals",
+   "aliases": [
+    "Impossible Project"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pixii",
+   "tier": 4
+  },
+  {
+   "answer": "Minox",
+   "tier": 4
+  },
+  {
+   "answer": "Tessina",
+   "tier": 4
+  },
+  {
+   "answer": "Edixa",
+   "tier": 4
+  },
+  {
+   "answer": "Balda",
+   "tier": 4
+  },
+  {
+   "answer": "Welta",
+   "tier": 4
+  },
+  {
+   "answer": "Giroux",
+   "aliases": [
+    "Alphonse Giroux"
+   ],
+   "tier": 6,
+   "lore": "In 1839 this Paris firm sold the first camera made for sale to the public, built to Louis Daguerre's design."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "iPhone",
+   "aliases": [
+    "Google Pixel",
+    "Pixel",
+    "Galaxy",
+    "Smartphone"
+   ],
+   "reason": "A phone, not a camera brand. Nice photos though."
+  },
+  {
+   "answer": "Lens",
+   "aliases": [
+    "Tripod",
+    "Flash",
+    "Film",
+    "SLR",
+    "DSLR",
+    "Mirrorless",
+    "Selfie stick"
+   ],
+   "reason": "A part or a type of camera, not a brand."
+  },
+  {
+   "answer": "Instagram",
+   "aliases": [
+    "Snapchat",
+    "Photoshop"
+   ],
+   "reason": "An app, not a camera."
+  }
+ ],
+ "section": "Brands"
+}

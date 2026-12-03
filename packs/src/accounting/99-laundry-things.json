@@ -1,0 +1,677 @@
+{
+ "id": "accounting-laundry-things",
+ "text": "Name something you would find in a laundry or use to wash clothes.",
+ "category": "misc",
+ "flavor": "Spin, rinse, spin again. Somewhere below, a single lost sock drifts slowly into the dark.",
+ "rules": "Anything you use, see or keep in a laundry, or use to wash, dry, iron or fold clothes.",
+ "answers": [
+  {
+   "answer": "Washing machine",
+   "aliases": [
+    "Washer",
+    "Washing machin",
+    "Washing mashine",
+    "Front loader",
+    "Top loader",
+    "Machine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dryer",
+   "aliases": [
+    "Clothes dryer",
+    "Tumble dryer",
+    "Drier",
+    "Tumble drier",
+    "Dryer machine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Washing powder",
+   "aliases": [
+    "Laundry powder",
+    "Detergent",
+    "Laundry detergent",
+    "Washing liquid",
+    "Laundry liquid",
+    "Detergant",
+    "Omo",
+    "Cold Power",
+    "Biozet",
+    "Dynamo",
+    "Persil",
+    "Tide"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pegs",
+   "aliases": [
+    "Peg",
+    "Clothes pegs",
+    "Clothespins",
+    "Pegs basket",
+    "Peg bag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clothesline",
+   "aliases": [
+    "Washing line",
+    "Line",
+    "Hills Hoist",
+    "Rotary line",
+    "Clothes hoist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Laundry basket",
+   "aliases": [
+    "Washing basket",
+    "Basket",
+    "Clothes basket",
+    "Hamper",
+    "Laundry hamper",
+    "Linen basket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Clothes iron",
+    "Steam iron",
+    "Ironing",
+    "Irn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ironing board",
+   "aliases": [
+    "Iron board",
+    "Ironing bord"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clothes",
+   "aliases": [
+    "Dirty clothes",
+    "Washing",
+    "Laundry",
+    "Dirty washing",
+    "Clean clothes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
+    "Sock",
+    "Odd socks",
+    "Lost sock",
+    "Sox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sink",
+   "aliases": [
+    "Laundry tub",
+    "Trough",
+    "Laundry sink",
+    "Tub"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fabric softener",
+   "aliases": [
+    "Softener",
+    "Fabric conditioner",
+    "Comfort",
+    "Downy",
+    "Fabric softner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stain remover",
+   "aliases": [
+    "Napisan",
+    "Vanish",
+    "Sard",
+    "Sard Wonder Soap",
+    "OxiClean",
+    "Preen",
+    "Stain spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bleach",
+   "aliases": [
+    "White King",
+    "Bleech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clothes horse",
+   "aliases": [
+    "Drying rack",
+    "Clothes airer",
+    "Airer",
+    "Clothes rack",
+    "Drying horse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coat hangers",
+   "aliases": [
+    "Hangers",
+    "Coathanger",
+    "Hanger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Towels",
+   "aliases": [
+    "Towel",
+    "Bath towel",
+    "Beach towel",
+    "Tea towels",
+    "Tea towel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheets",
+   "aliases": [
+    "Sheet",
+    "Bed sheets",
+    "Pillowcase",
+    "Pillowcases",
+    "Doona cover",
+    "Duvet cover",
+    "Linen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lint",
+   "aliases": [
+    "Fluff",
+    "Lint trap",
+    "Lint filter",
+    "Fluff filter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lint roller",
+   "aliases": [
+    "Lint brush",
+    "Fluff roller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bucket",
+   "aliases": [
+    "Buckets",
+    "Mop bucket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mop",
+   "tier": 2,
+   "aliases": [
+    "Mops"
+   ]
+  },
+  {
+   "answer": "Broom",
+   "tier": 2,
+   "aliases": [
+    "Brooms"
+   ]
+  },
+  {
+   "answer": "Dryer sheets",
+   "aliases": [
+    "Dryer sheet",
+    "Tumble dryer sheets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wool wash",
+   "aliases": [
+    "Delicates wash",
+    "Softly",
+    "Earth Choice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laundry bag",
+   "aliases": [
+    "Mesh bag",
+    "Delicates bag",
+    "Washing bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Laundry soap",
+    "Bar of soap",
+    "Sunlight soap",
+    "Soap flakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniform",
+   "aliases": [
+    "School uniform",
+    "Work clothes",
+    "Footy jumper",
+    "Sports uniform"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starch",
+   "aliases": [
+    "Spray starch",
+    "Ironing spray",
+    "Linen water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sewing kit",
+   "tier": 2,
+   "aliases": [
+    "Sewing basket",
+    "Needle and thread"
+   ]
+  },
+  {
+   "answer": "Buttons",
+   "tier": 2
+  },
+  {
+   "answer": "Safety pins",
+   "tier": 2
+  },
+  {
+   "answer": "Water",
+   "tier": 2,
+   "aliases": [
+    "Hot water",
+    "Cold water"
+   ]
+  },
+  {
+   "answer": "Taps",
+   "tier": 2,
+   "aliases": [
+    "Tap"
+   ]
+  },
+  {
+   "answer": "Hot water system",
+   "tier": 2
+  },
+  {
+   "answer": "Shelf",
+   "aliases": [
+    "Shelves",
+    "Cupboard",
+    "Laundry cupboard",
+    "Linen cupboard",
+    "Linen press"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rags",
+   "aliases": [
+    "Rag",
+    "Old towels",
+    "Cleaning cloths",
+    "Chux"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vacuum cleaner",
+   "aliases": [
+    "Vacuum",
+    "Hoover",
+    "Vaccum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaning products",
+   "aliases": [
+    "Spray and Wipe",
+    "Disinfectant",
+    "Cleaning spray",
+    "Multi-purpose spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber gloves",
+   "aliases": [
+    "Gloves",
+    "Washing gloves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeans",
+   "tier": 2
+  },
+  {
+   "answer": "Shirts",
+   "tier": 2,
+   "aliases": [
+    "Shirt",
+    "T-shirts"
+   ]
+  },
+  {
+   "answer": "Pants",
+   "tier": 2
+  },
+  {
+   "answer": "Undies",
+   "tier": 2,
+   "aliases": [
+    "Underwear"
+   ]
+  },
+  {
+   "answer": "Jumpers",
+   "tier": 2
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Tissue in the pocket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coins",
+   "aliases": [
+    "Coins in pockets",
+    "Lost coins",
+    "Loose change"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steam",
+   "aliases": [
+    "Steamer",
+    "Clothes steamer",
+    "Garment steamer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spin cycle",
+   "aliases": [
+    "Rinse cycle",
+    "Wash cycle",
+    "Spin",
+    "Rinse",
+    "Cycle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washing tablets",
+   "aliases": [
+    "Laundry pods",
+    "Detergent pods",
+    "Wash pods",
+    "Capsules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin",
+   "aliases": [
+    "Rubbish bin",
+    "Lint bin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat litter",
+   "aliases": [
+    "Kitty litter",
+    "Litter tray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mould",
+   "aliases": [
+    "Mold",
+    "Mildew",
+    "Damp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Folding",
+   "aliases": [
+    "Folded clothes",
+    "Pile of clothes",
+    "Pile of washing",
+    "Folding board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Extension cord",
+   "aliases": [
+    "Power point",
+    "Plug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Washboard",
+   "aliases": [
+    "Scrubbing board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mangle",
+   "aliases": [
+    "Wringer",
+    "Clothes wringer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copper",
+   "aliases": [
+    "Washing copper",
+    "Wash copper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue bag",
+   "aliases": [
+    "Reckitt's Blue",
+    "Bluing",
+    "Dolly blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laundromat",
+   "aliases": [
+    "Laundrette",
+    "Coin laundry",
+    "Laundry mat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dry cleaner",
+   "aliases": [
+    "Dry cleaning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lavender bags",
+   "aliases": [
+    "Lavender sachet",
+    "Sachets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mothballs",
+   "aliases": [
+    "Camphor",
+    "Cedar balls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spin dryer",
+   "aliases": [
+    "Spinner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pressing cloth",
+   "aliases": [
+    "Ironing cloth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleeve board",
+   "aliases": [
+    "Tailor's ham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Darning egg",
+   "aliases": [
+    "Darning mushroom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dolly peg",
+   "aliases": [
+    "Dolly tub"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fabric shaver",
+   "aliases": [
+    "Pill remover",
+    "Lint shaver",
+    "De-piller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wool dryer balls",
+   "aliases": [
+    "Dryer balls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bicarb",
+   "tier": 3,
+   "aliases": [
+    "Bicarb soda",
+    "Baking soda"
+   ]
+  },
+  {
+   "answer": "Washing soda",
+   "tier": 3
+  },
+  {
+   "answer": "Vinegar",
+   "tier": 3
+  },
+  {
+   "answer": "Eucalyptus wool wash",
+   "aliases": [
+    "Eucalyptus oil",
+    "Eucy oil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drain",
+   "aliases": [
+    "Floor drain",
+    "Floor waste"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Posser",
+   "aliases": [
+    "Possing stick"
+   ],
+   "tier": 6,
+   "lore": "A copper bell on a long handle, pumped up and down in a tub of hot soapy water to wash clothes before machines did it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dishwasher",
+   "aliases": [
+    "Dishes",
+    "Dish soap"
+   ],
+   "reason": "That washes the dishes, not the clothes."
+  },
+  {
+   "answer": "Shower",
+   "aliases": [
+    "Bath",
+    "Shampoo"
+   ],
+   "reason": "That washes you, not the washing."
+  }
+ ],
+ "section": "Business life"
+}

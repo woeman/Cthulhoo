@@ -1,0 +1,1100 @@
+{
+ "id": "biology-meat-eaters",
+ "text": "Name a carnivore, an animal that mainly eats meat.",
+ "category": "nature",
+ "flavor": "Teeth in the dark, patience in the cold. Down here, everything is hunting something.",
+ "rules": "Any animal whose diet is mostly other animals, whether it hunts, ambushes or scavenges them.",
+ "answers": [
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions",
+    "Lioness",
+    "Lionesses",
+    "Lyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Bengal tiger",
+    "Siberian tiger",
+    "Tigress",
+    "Tyger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks",
+    "Great white shark",
+    "Great white",
+    "White shark",
+    "Tiger shark",
+    "Bull shark",
+    "Hammerhead",
+    "Sharck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Wolves",
+    "Grey wolf",
+    "Gray wolf",
+    "Timber wolf",
+    "Wolfe",
+    "Woolf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Crocs",
+    "Saltwater crocodile",
+    "Saltie",
+    "Crocodyle",
+    "Crocadile",
+    "Crocodial"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eagle",
+   "aliases": [
+    "Eagles",
+    "Bald eagle",
+    "Golden eagle",
+    "Wedge-tailed eagle",
+    "Wedgie",
+    "Eagel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheetah",
+   "aliases": [
+    "Cheetahs",
+    "Cheeta",
+    "Cheetha",
+    "Cheater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Leopards",
+    "Leopord",
+    "Lepard",
+    "Leapard"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Polar bears",
+    "Ice bear",
+    "Polar bare"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Python",
+    "Pythons",
+    "Cobra",
+    "Rattlesnake",
+    "Boa constrictor",
+    "Anaconda",
+    "Snaik"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Alligator",
+   "aliases": [
+    "Alligators",
+    "Gator",
+    "Gators",
+    "Aligator",
+    "Alligater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars",
+    "Jagwar",
+    "Jaguare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyena",
+   "aliases": [
+    "Hyenas",
+    "Hyaena",
+    "Spotted hyena",
+    "Laughing hyena",
+    "Hiena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Foxes",
+    "Red fox",
+    "Arctic fox",
+    "Fennec fox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dingo",
+   "aliases": [
+    "Dingoes",
+    "Dingos",
+    "Wild dog",
+    "Wild dogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tasmanian devil",
+   "aliases": [
+    "Tassie devil",
+    "Tasmanian devils",
+    "Devil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Cats",
+    "House cat",
+    "Domestic cat",
+    "Kitten",
+    "Moggy",
+    "Feral cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Dogs",
+    "Puppy"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Pet dogs will eat almost anything, but they are meat-eaters at heart. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hawk",
+   "aliases": [
+    "Hawks",
+    "Goshawk",
+    "Sparrowhawk",
+    "Red-tailed hawk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Falcon",
+   "aliases": [
+    "Falcons",
+    "Peregrine falcon",
+    "Peregrine",
+    "Kestrel",
+    "Falcan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Barn owl",
+    "Snowy owl",
+    "Powerful owl",
+    "Great horned owl",
+    "Barking owl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vulture",
+   "aliases": [
+    "Vultures",
+    "Condor",
+    "Condors",
+    "Buzzard",
+    "Vulcher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orca",
+   "aliases": [
+    "Orcas",
+    "Killer whale",
+    "Killer whales",
+    "Orka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seal",
+   "aliases": [
+    "Seals",
+    "Leopard seal",
+    "Sea lion",
+    "Sea lions",
+    "Fur seal",
+    "Elephant seal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dolphin",
+   "aliases": [
+    "Dolphins",
+    "Bottlenose dolphin",
+    "Porpoise",
+    "Dolfin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopuses",
+    "Octopi",
+    "Octopusses",
+    "Octapus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Giant squid",
+    "Colossal squid",
+    "Squids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Komodo dragon",
+   "aliases": [
+    "Komodo dragons",
+    "Komodo",
+    "Komodo monitor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goanna",
+   "aliases": [
+    "Goannas",
+    "Monitor lizard",
+    "Monitor",
+    "Perentie",
+    "Lace monitor",
+    "Goana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cougar",
+   "aliases": [
+    "Cougars",
+    "Puma",
+    "Pumas",
+    "Mountain lion",
+    "Panther",
+    "Catamount"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lynx",
+   "aliases": [
+    "Lynxes",
+    "Bobcat",
+    "Bobcats",
+    "Caracal",
+    "Links"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow leopard",
+   "aliases": [
+    "Snow leopards",
+    "Ounce"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black panther",
+   "aliases": [
+    "Panthers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weasel",
+   "aliases": [
+    "Weasels",
+    "Stoat",
+    "Stoats",
+    "Ermine",
+    "Mink",
+    "Polecat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferret",
+   "aliases": [
+    "Ferrets",
+    "Black-footed ferret"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolverine",
+   "aliases": [
+    "Wolverines",
+    "Gulo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Otter",
+   "aliases": [
+    "Otters",
+    "Sea otter",
+    "River otter",
+    "Giant otter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quoll",
+   "aliases": [
+    "Quolls",
+    "Spotted-tailed quoll",
+    "Tiger quoll",
+    "Eastern quoll",
+    "Native cat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pike",
+   "aliases": [
+    "Pikes",
+    "Northern pike",
+    "Muskie",
+    "Muskellunge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piranha",
+   "aliases": [
+    "Piranhas",
+    "Pirahna",
+    "Piranah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barracuda",
+   "aliases": [
+    "Barracudas",
+    "Baracuda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moray eel",
+   "aliases": [
+    "Moray",
+    "Morays",
+    "Eel",
+    "Eels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Tunas",
+    "Bluefin tuna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swordfish",
+   "aliases": [
+    "Marlin",
+    "Sailfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anglerfish",
+   "aliases": [
+    "Anglerfishes",
+    "Monkfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
+    "Box jellyfish",
+    "Jellyfishes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Tarantula",
+    "Funnel-web",
+    "Huntsman",
+    "Redback",
+    "Black widow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions",
+    "Scorpian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praying mantis",
+   "aliases": [
+    "Mantis",
+    "Preying mantis",
+    "Mantises"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragonfly",
+   "aliases": [
+    "Dragonflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Bullfrog",
+    "Pacman frog",
+    "Horned frog",
+    "Toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Emperor penguin",
+    "Little penguin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelican",
+   "aliases": [
+    "Pelicans",
+    "Pellican"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heron",
+   "aliases": [
+    "Herons",
+    "Egret",
+    "Egrets",
+    "Stork",
+    "Storks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kingfisher",
+   "aliases": [
+    "Kingfishers",
+    "Kookaburra",
+    "Kookaburras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Osprey",
+   "aliases": [
+    "Ospreys",
+    "Fish hawk",
+    "Sea eagle",
+    "White-bellied sea eagle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrike",
+   "aliases": [
+    "Shrikes",
+    "Butcherbird",
+    "Butcherbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raccoon dog",
+   "aliases": [
+    "Tanuki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey badger",
+   "aliases": [
+    "Ratel",
+    "Honey badgers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mongoose",
+   "aliases": [
+    "Mongooses",
+    "Meerkat",
+    "Meerkats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Bears",
+    "Grizzly",
+    "Grizzly bear",
+    "Brown bear",
+    "Kodiak bear"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Most bears eat berries too, but they belong to the great meat-eating family. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Walrus",
+   "aliases": [
+    "Walruses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Narwhal",
+   "aliases": [
+    "Narwhals",
+    "Beluga",
+    "Belugas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sperm whale",
+   "aliases": [
+    "Sperm whales",
+    "Cachalot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tyrannosaurus rex",
+   "aliases": [
+    "T. rex",
+    "Tyrannosaurus",
+    "Velociraptor",
+    "Raptor",
+    "Spinosaurus",
+    "Allosaurus",
+    "Giganotosaurus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Serval",
+   "aliases": [
+    "Servals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocelot",
+   "aliases": [
+    "Ocelots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clouded leopard",
+   "aliases": [
+    "Clouded leopards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fishing cat",
+   "aliases": [
+    "Fishing cats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand cat",
+   "aliases": [
+    "Sand cats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pallas's cat",
+   "aliases": [
+    "Pallas cat",
+    "Manul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Margay",
+   "aliases": [
+    "Margays"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jaguarundi",
+   "aliases": [
+    "Jaguarundis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fossa",
+   "aliases": [
+    "Fossas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genet",
+   "aliases": [
+    "Genets",
+    "Civet",
+    "Civets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dhole",
+   "aliases": [
+    "Dholes",
+    "Asiatic wild dog",
+    "Red dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "African wild dog",
+   "aliases": [
+    "Painted dog",
+    "Painted wolf",
+    "Cape hunting dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jackal",
+   "aliases": [
+    "Jackals",
+    "Golden jackal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coyote",
+   "aliases": [
+    "Coyotes",
+    "Coywolf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maned wolf",
+   "aliases": [
+    "Maned wolves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ethiopian wolf",
+   "aliases": [
+    "Simien jackal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunnart",
+   "aliases": [
+    "Dunnarts",
+    "Antechinus",
+    "Phascogale",
+    "Kowari",
+    "Mulgara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thylacine",
+   "aliases": [
+    "Tasmanian tiger",
+    "Tassie tiger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marten",
+   "aliases": [
+    "Pine marten",
+    "Fisher",
+    "Sable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Secretary bird",
+   "tier": 3
+  },
+  {
+   "answer": "Harpy eagle",
+   "aliases": [
+    "Harpy eagles",
+    "Philippine eagle",
+    "Monkey-eating eagle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kite",
+   "aliases": [
+    "Kites",
+    "Black kite",
+    "Whistling kite",
+    "Brahminy kite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harrier",
+   "aliases": [
+    "Harriers",
+    "Swamp harrier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skua",
+   "aliases": [
+    "Skuas",
+    "Jaeger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frigatebird",
+   "tier": 3
+  },
+  {
+   "answer": "Gannet",
+   "aliases": [
+    "Gannets",
+    "Booby",
+    "Boobies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Cormorants",
+    "Shag",
+    "Darter",
+    "Anhinga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shoebill",
+   "aliases": [
+    "Shoebill stork"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roadrunner",
+   "aliases": [
+    "Roadrunners"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gharial",
+   "aliases": [
+    "Gharials"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caiman",
+   "aliases": [
+    "Caimans",
+    "Black caiman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuatara",
+   "aliases": [
+    "Tuataras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gila monster",
+   "aliases": [
+    "Beaded lizard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mamba",
+   "aliases": [
+    "Black mamba",
+    "Taipan",
+    "Inland taipan",
+    "Brown snake",
+    "Tiger snake",
+    "King cobra",
+    "Viper",
+    "Adder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stonefish",
+   "aliases": [
+    "Lionfish",
+    "Scorpionfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grouper",
+   "aliases": [
+    "Groupers",
+    "Gropers",
+    "Cod",
+    "Murray cod"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gar",
+   "aliases": [
+    "Gars",
+    "Alligator gar",
+    "Longnose gar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wels catfish",
+   "aliases": [
+    "Goliath tigerfish",
+    "Tigerfish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arapaima",
+   "aliases": [
+    "Pirarucu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viperfish",
+   "aliases": [
+    "Dragonfish",
+    "Gulper eel",
+    "Fangtooth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cone snail",
+   "aliases": [
+    "Cone snails",
+    "Cone shell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea star",
+   "aliases": [
+    "Starfish",
+    "Crown-of-thorns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea anemone",
+   "aliases": [
+    "Anemone",
+    "Anemones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mantis shrimp",
+   "aliases": [
+    "Mantis shrimps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leech",
+   "aliases": [
+    "Leeches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robber fly",
+   "aliases": [
+    "Robber flies",
+    "Assassin bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ant lion",
+   "aliases": [
+    "Antlions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Army ant",
+   "aliases": [
+    "Army ants",
+    "Bull ant",
+    "Bulldog ant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornet",
+   "aliases": [
+    "Hornets",
+    "Wasp",
+    "Wasps",
+    "Tarantula hawk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venus flytrap",
+   "aliases": [
+    "Pitcher plant",
+    "Sundew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kodkod",
+   "tier": 6,
+   "lore": "The smallest wild cat in the Americas, about two kilograms, hunting birds and rodents in the forests of Chile."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Panda",
+   "aliases": [
+    "Giant panda",
+    "Koala",
+    "Cow",
+    "Horse",
+    "Rabbit",
+    "Elephant",
+    "Giraffe"
+   ],
+   "reason": "A plant-eater. Leaves, grass or bamboo, not meat."
+  },
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Predator",
+    "Hunter",
+    "Carnivore",
+    "Bird",
+    "Fish"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

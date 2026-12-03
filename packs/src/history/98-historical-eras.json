@@ -1,0 +1,1811 @@
+{
+ "id": "history-historical-eras",
+ "text": "Name a period or era of human history.",
+ "category": "history",
+ "flavor": "Ages pile up like silt on the sea floor. Dig down far enough and every one of them is still there.",
+ "rules": "Any named age, era or period of human history, worldwide, including named reigns and dynasties used as eras. Rock and dinosaur periods do not count.",
+ "answers": [
+  {
+   "answer": "Stone Age",
+   "aliases": [
+    "Stone Ages",
+    "Stoneage period"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bronze Age",
+   "aliases": [
+    "Bronze Ages",
+    "Bronze Aged"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron Age",
+   "aliases": [
+    "Iron Ages",
+    "Iron Aged"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Middle Ages",
+   "aliases": [
+    "Medieval",
+    "Medieval period",
+    "Mediaeval",
+    "Medievil",
+    "Middle Age",
+    "Medieval times",
+    "Midieval"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Renaissance",
+   "aliases": [
+    "Renaisance",
+    "Renassaince",
+    "Rennaisance",
+    "Renaissence"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Victorian Era",
+   "aliases": [
+    "Victorian",
+    "Victorian times",
+    "Victorian age",
+    "Victorian period"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Industrial Revolution",
+   "aliases": [
+    "Industrial Age",
+    "Industrial Era",
+    "Industrial Revelution"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dark Ages",
+   "aliases": [
+    "Dark Age"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ice Age",
+   "aliases": [
+    "Ice Ages",
+    "Last Ice Age",
+    "Last Glacial Period"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Space Age",
+   "aliases": [
+    "Space Race era",
+    "Space Age era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Information Age",
+   "aliases": [
+    "Digital Age",
+    "Computer Age",
+    "Internet Age",
+    "Information Era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atomic Age",
+   "aliases": [
+    "Nuclear Age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jazz Age",
+   "aliases": [
+    "Roaring Twenties",
+    "Roaring 20s",
+    "The Twenties"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Great Depression",
+   "aliases": [
+    "The Depression",
+    "Depression era",
+    "Great Depresion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold War",
+   "aliases": [
+    "Cold War era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enlightenment",
+   "aliases": [
+    "Age of Enlightenment",
+    "Age of Reason",
+    "Enlightment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age of Discovery",
+   "aliases": [
+    "Age of Exploration",
+    "Age of Discoveries",
+    "Age of Sail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Classical Antiquity",
+   "aliases": [
+    "Antiquity",
+    "Ancient times",
+    "Ancient history",
+    "Classical era",
+    "Classical period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prehistory",
+   "aliases": [
+    "Prehistoric",
+    "Prehistoric times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palaeolithic",
+   "aliases": [
+    "Paleolithic",
+    "Old Stone Age",
+    "Palaeolithic era",
+    "Paleolithic era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mesolithic",
+   "aliases": [
+    "Middle Stone Age",
+    "Mesolithic era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neolithic",
+   "aliases": [
+    "New Stone Age",
+    "Neolithic era",
+    "Neolithic Revolution",
+    "Neolitic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Copper Age",
+   "aliases": [
+    "Chalcolithic",
+    "Eneolithic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edwardian Era",
+   "aliases": [
+    "Edwardian",
+    "Edwardian period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgian Era",
+   "aliases": [
+    "Georgian",
+    "Georgian period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regency Era",
+   "aliases": [
+    "Regency",
+    "Regency period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elizabethan Era",
+   "aliases": [
+    "Elizabethan",
+    "Elizabethan age",
+    "Elizabethan times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tudor period",
+   "aliases": [
+    "Tudor",
+    "Tudors",
+    "Tudor times",
+    "Tudor era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stuart period",
+   "aliases": [
+    "Stuart",
+    "Stuarts",
+    "Stuart era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacobean era",
+   "aliases": [
+    "Jacobean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Restoration",
+   "aliases": [
+    "Restoration era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norman period",
+   "aliases": [
+    "Norman Conquest",
+    "Normans",
+    "Norman era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anglo-Saxon period",
+   "aliases": [
+    "Anglo-Saxon",
+    "Anglo-Saxon England",
+    "Saxon times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Viking Age",
+   "aliases": [
+    "Viking era",
+    "Vikings",
+    "Viking times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roman Britain",
+   "aliases": [
+    "Roman period",
+    "Roman era",
+    "Roman times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roman Empire",
+   "aliases": [
+    "Roman Republic",
+    "Ancient Rome",
+    "Pax Romana",
+    "Rome era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ancient Greece",
+   "aliases": [
+    "Classical Greece",
+    "Golden Age of Athens",
+    "Hellenistic period",
+    "Hellenistic",
+    "Archaic Greece",
+    "Greek Dark Ages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ancient Egypt",
+   "aliases": [
+    "Old Kingdom",
+    "Middle Kingdom",
+    "New Kingdom",
+    "Pharaonic era",
+    "Pharaonic Egypt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Byzantine era",
+   "aliases": [
+    "Byzantine",
+    "Byzantine Empire period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Late Antiquity",
+   "aliases": [
+    "Late antique"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Early Middle Ages",
+   "aliases": [
+    "Early Medieval",
+    "High Middle Ages",
+    "Late Middle Ages",
+    "High Medieval",
+    "Late Medieval"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crusades",
+   "aliases": [
+    "Crusader era",
+    "Crusading era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reformation",
+   "aliases": [
+    "Protestant Reformation",
+    "Counter-Reformation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baroque",
+   "aliases": [
+    "Baroque period",
+    "Baroque era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age of Revolutions",
+   "aliases": [
+    "Age of Revolution",
+    "Revolutionary era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Napoleonic era",
+   "aliases": [
+    "Napoleonic",
+    "Napoleonic Wars era",
+    "Napoleonic period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belle Époque",
+   "aliases": [
+    "La Belle Epoque",
+    "Beautiful Era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gilded Age",
+   "aliases": [
+    "Guilded Age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Progressive Era",
+   "tier": 2
+  },
+  {
+   "answer": "Reconstruction",
+   "aliases": [
+    "Reconstruction era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antebellum",
+   "aliases": [
+    "Antebellum period",
+    "Antebellum era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild West",
+   "aliases": [
+    "Old West",
+    "Frontier era",
+    "American frontier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prohibition",
+   "aliases": [
+    "Prohibition era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interwar period",
+   "aliases": [
+    "Interwar",
+    "Between the wars",
+    "Interwar years"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swinging Sixties",
+   "aliases": [
+    "The Sixties",
+    "60s"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Post-war era",
+   "aliases": [
+    "Postwar",
+    "Post-war period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age of Imperialism",
+   "aliases": [
+    "New Imperialism",
+    "Imperial era",
+    "Colonial era",
+    "Age of Empire",
+    "Colonial period",
+    "Colonialism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Machine Age",
+   "aliases": [
+    "Steam Age",
+    "Age of Steam",
+    "Railway Age",
+    "Steam era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold Rush era",
+   "aliases": [
+    "Gold Rush",
+    "Gold rushes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Federation",
+   "aliases": [
+    "Federation era",
+    "Federation period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colonial Australia",
+   "aliases": [
+    "Convict era",
+    "Colonial era Australia",
+    "Convict period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edo period",
+   "aliases": [
+    "Edo",
+    "Tokugawa period",
+    "Tokugawa shogunate",
+    "Edo era",
+    "Edo jidai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meiji era",
+   "aliases": [
+    "Meiji",
+    "Meiji period",
+    "Meiji Restoration"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heian period",
+   "aliases": [
+    "Heian",
+    "Heian era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shōwa era",
+   "aliases": [
+    "Showa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heisei era",
+   "aliases": [
+    "Heisei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reiwa era",
+   "aliases": [
+    "Reiwa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sengoku period",
+   "aliases": [
+    "Sengoku",
+    "Warring States period Japan",
+    "Sengoku jidai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kamakura period",
+   "aliases": [
+    "Kamakura"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nara period",
+   "aliases": [
+    "Nara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jōmon period",
+   "aliases": [
+    "Jomon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warring States period",
+   "aliases": [
+    "Warring States",
+    "Zhanguo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spring and Autumn period",
+   "aliases": [
+    "Spring and Autumn",
+    "Chunqiu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three Kingdoms",
+   "aliases": [
+    "Three Kingdoms period",
+    "Sanguo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Han dynasty",
+   "aliases": [
+    "Han",
+    "Han era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tang dynasty",
+   "aliases": [
+    "Tang",
+    "Tang era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Song dynasty",
+   "aliases": [
+    "Song",
+    "Song era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ming dynasty",
+   "aliases": [
+    "Ming",
+    "Ming era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qing dynasty",
+   "aliases": [
+    "Qing",
+    "Ching dynasty",
+    "Ching",
+    "Manchu dynasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mughal era",
+   "aliases": [
+    "Mughal",
+    "Mughal period",
+    "Mogul era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vedic period",
+   "aliases": [
+    "Vedic",
+    "Vedic age"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gupta period",
+   "aliases": [
+    "Gupta",
+    "Gupta era",
+    "Gupta Empire",
+    "Golden Age of India"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "British Raj",
+   "aliases": [
+    "The Raj",
+    "Raj era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Islamic Golden Age",
+   "aliases": [
+    "Golden Age of Islam",
+    "Islamic golden era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ottoman era",
+   "aliases": [
+    "Ottoman",
+    "Ottoman period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abbasid era",
+   "aliases": [
+    "Abbasid",
+    "Abbasid Caliphate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mayan Classic period",
+   "aliases": [
+    "Classic Maya",
+    "Maya Classic period",
+    "Classic period Maya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pre-Columbian era",
+   "aliases": [
+    "Pre-Columbian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aztec period",
+   "aliases": [
+    "Aztec era",
+    "Mexica period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inca period",
+   "aliases": [
+    "Inca era",
+    "Inca Empire era",
+    "Inka era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Age of Piracy",
+   "aliases": [
+    "Age of Piracy",
+    "Pirate era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dutch Golden Age",
+   "aliases": [
+    "Golden Age of the Netherlands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanish Golden Age",
+   "aliases": [
+    "Siglo de Oro",
+    "Golden Century"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Romantic era",
+   "aliases": [
+    "Romanticism",
+    "Romantic period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Modern era",
+   "aliases": [
+    "Modernity",
+    "Modern history",
+    "Modern times",
+    "Modern period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Early modern period",
+   "aliases": [
+    "Early modern",
+    "Early modern era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contemporary era",
+   "aliases": [
+    "Contemporary history",
+    "Present day",
+    "Post-modern era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bronze Age collapse",
+   "aliases": [
+    "Late Bronze Age collapse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Migration Period",
+   "aliases": [
+    "Barbarian Invasions",
+    "Völkerwanderung",
+    "Age of Migrations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carolingian era",
+   "aliases": [
+    "Carolingian",
+    "Carolingian Renaissance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merovingian era",
+   "aliases": [
+    "Merovingian",
+    "Merovingians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feudal era",
+   "aliases": [
+    "Feudalism",
+    "Feudal period",
+    "Feudal times"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Death",
+   "aliases": [
+    "Plague years",
+    "Black Plague era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hundred Years' War era",
+   "aliases": [
+    "Hundred Years War"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wars of the Roses",
+   "aliases": [
+    "War of the Roses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plantagenet era",
+   "aliases": [
+    "Plantagenet",
+    "Plantagenets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interregnum",
+   "aliases": [
+    "English Interregnum",
+    "Commonwealth period",
+    "Protectorate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age of Absolutism",
+   "aliases": [
+    "Absolutism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long Nineteenth Century",
+   "aliases": [
+    "Long 19th Century"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fin de siècle",
+   "tier": 2
+  },
+  {
+   "answer": "Weimar Republic",
+   "aliases": [
+    "Weimar era",
+    "Weimar period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Third Republic",
+   "aliases": [
+    "French Third Republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ancien Régime",
+   "aliases": [
+    "Old Regime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reign of Terror",
+   "aliases": [
+    "The Terror",
+    "La Terreur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sumerian period",
+   "aliases": [
+    "Sumerian",
+    "Early Dynastic period",
+    "Uruk period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Akkadian period",
+   "aliases": [
+    "Akkadian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Babylonian period",
+   "aliases": [
+    "Babylonian era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achaemenid era",
+   "aliases": [
+    "Achaemenid",
+    "Achaemenid period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minoan period",
+   "aliases": [
+    "Minoan",
+    "Minoan era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mycenaean period",
+   "aliases": [
+    "Mycenaean",
+    "Mycenean"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archaic period",
+   "aliases": [
+    "Archaic era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hallstatt culture",
+   "aliases": [
+    "Hallstatt",
+    "Hallstatt period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Tène",
+   "aliases": [
+    "La Tène culture",
+    "La Tene period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beaker period",
+   "aliases": [
+    "Bell Beaker",
+    "Beaker culture"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Natufian",
+   "aliases": [
+    "Natufian culture"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Upper Palaeolithic",
+   "aliases": [
+    "Upper Paleolithic",
+    "Late Stone Age"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lower Palaeolithic",
+   "aliases": [
+    "Lower Paleolithic",
+    "Early Stone Age"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yayoi period",
+   "aliases": [
+    "Yayoi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kofun period",
+   "aliases": [
+    "Kofun"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asuka period",
+   "aliases": [
+    "Asuka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muromachi period",
+   "aliases": [
+    "Muromachi",
+    "Ashikaga period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Azuchi–Momoyama period",
+   "aliases": [
+    "Azuchi-Momoyama",
+    "Momoyama period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taishō era",
+   "aliases": [
+    "Taisho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseon era",
+   "aliases": [
+    "Joseon",
+    "Joseon dynasty",
+    "Choson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goryeo era",
+   "aliases": [
+    "Goryeo",
+    "Koryo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Three Kingdoms of Korea",
+   "aliases": [
+    "Silla",
+    "Baekje",
+    "Goguryeo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhou dynasty",
+   "aliases": [
+    "Zhou",
+    "Chou dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shang dynasty",
+   "aliases": [
+    "Shang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qin dynasty",
+   "aliases": [
+    "Qin",
+    "Chin dynasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yuan dynasty",
+   "aliases": [
+    "Yuan",
+    "Mongol era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sui dynasty",
+   "aliases": [
+    "Sui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northern and Southern dynasties",
+   "aliases": [
+    "Six Dynasties"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Five Dynasties and Ten Kingdoms",
+   "aliases": [
+    "Five Dynasties"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Republican era China",
+   "aliases": [
+    "Republic of China era",
+    "Warlord era",
+    "Nanjing decade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maurya era",
+   "aliases": [
+    "Maurya",
+    "Mauryan period",
+    "Mauryan Empire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harappan period",
+   "aliases": [
+    "Harappan",
+    "Indus Valley period",
+    "Indus Valley Civilisation",
+    "Indus Valley Civilization"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chola period",
+   "aliases": [
+    "Chola",
+    "Chola era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delhi Sultanate",
+   "aliases": [
+    "Sultanate period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sangam period",
+   "aliases": [
+    "Sangam age"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angkor period",
+   "aliases": [
+    "Angkorian period",
+    "Angkor era",
+    "Khmer Empire era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Majapahit era",
+   "aliases": [
+    "Majapahit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Srivijaya",
+   "aliases": [
+    "Srivijayan era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umayyad era",
+   "aliases": [
+    "Umayyad",
+    "Umayyad Caliphate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rashidun era",
+   "aliases": [
+    "Rashidun Caliphate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fatimid era",
+   "aliases": [
+    "Fatimid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Safavid era",
+   "aliases": [
+    "Safavid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sasanian era",
+   "aliases": [
+    "Sasanian",
+    "Sassanid",
+    "Sassanian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parthian era",
+   "aliases": [
+    "Parthian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seljuk era",
+   "aliases": [
+    "Seljuk",
+    "Seljuq"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tulip Era",
+   "aliases": [
+    "Tulip Period",
+    "Lale Devri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tanzimat",
+   "aliases": [
+    "Tanzimat era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemaic period",
+   "aliases": [
+    "Ptolemaic",
+    "Ptolemaic Egypt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amarna period",
+   "aliases": [
+    "Amarna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ramesside period",
+   "aliases": [
+    "Ramesside"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Predynastic Egypt",
+   "aliases": [
+    "Predynastic period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "First Intermediate Period",
+   "aliases": [
+    "Second Intermediate Period",
+    "Third Intermediate Period",
+    "Intermediate Period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Late Period of Egypt",
+   "aliases": [
+    "Late Period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Napatan period",
+   "aliases": [
+    "Kushite period",
+    "Kingdom of Kush",
+    "Meroitic period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aksumite era",
+   "aliases": [
+    "Aksumite",
+    "Axumite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Zimbabwe era",
+   "aliases": [
+    "Great Zimbabwe period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mfecane",
+   "aliases": [
+    "Difaqane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scramble for Africa",
+   "aliases": [
+    "Partition of Africa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Olmec period",
+   "aliases": [
+    "Olmec era",
+    "Preclassic period",
+    "Formative period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Postclassic period",
+   "aliases": [
+    "Postclassic",
+    "Maya Postclassic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colonial Mexico",
+   "aliases": [
+    "New Spain era",
+    "Viceroyalty period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porfiriato",
+   "aliases": [
+    "Porfirian era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Era Vargas",
+   "aliases": [
+    "Vargas era",
+    "Estado Novo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Anne period",
+   "aliases": [
+    "Queen Anne",
+    "Queen Anne era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caroline era",
+   "aliases": [
+    "Caroline"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hanoverian era",
+   "aliases": [
+    "Hanoverian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angevin era",
+   "aliases": [
+    "Angevin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anarchy",
+   "tier": 3
+  },
+  {
+   "answer": "Heptarchy",
+   "aliases": [
+    "Anglo-Saxon Heptarchy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sub-Roman Britain",
+   "aliases": [
+    "Post-Roman Britain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pictish period",
+   "aliases": [
+    "Pictish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celtic Iron Age",
+   "aliases": [
+    "Celtic period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vendel period",
+   "aliases": [
+    "Vendel era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Age of Liberty",
+   "aliases": [
+    "Frihetstiden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danish Golden Age",
+   "aliases": [
+    "Golden Age of Denmark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biedermeier",
+   "aliases": [
+    "Biedermeier period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vormärz",
+   "tier": 3
+  },
+  {
+   "answer": "Gründerzeit",
+   "tier": 3
+  },
+  {
+   "answer": "Wilhelmine era",
+   "aliases": [
+    "Wilhelmine",
+    "Kaiserreich"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Risorgimento",
+   "aliases": [
+    "Italian unification era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quattrocento",
+   "aliases": [
+    "Trecento",
+    "Cinquecento"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mannerism",
+   "aliases": [
+    "Mannerist period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rococo",
+   "aliases": [
+    "Rococo period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Age of Pericles",
+   "aliases": [
+    "Periclean Age"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Augustan Age",
+   "aliases": [
+    "Augustan era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tetrarchy",
+   "aliases": [
+    "Crisis of the Third Century",
+    "Third Century Crisis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Time of Troubles",
+   "aliases": [
+    "Smuta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kievan Rus' era",
+   "aliases": [
+    "Kievan Rus",
+    "Kyivan Rus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tsarist era",
+   "aliases": [
+    "Tsarist",
+    "Imperial Russia",
+    "Romanov era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soviet era",
+   "aliases": [
+    "Soviet",
+    "Soviet period",
+    "USSR era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stagnation",
+   "aliases": [
+    "Era of Stagnation",
+    "Brezhnev era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Perestroika",
+   "aliases": [
+    "Glasnost",
+    "Perestroika era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thaw",
+   "aliases": [
+    "Khrushchev Thaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swing era",
+   "aliases": [
+    "Big Band era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Disco era",
+   "aliases": [
+    "Disco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second Industrial Revolution",
+   "aliases": [
+    "Technological Revolution"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Acceleration",
+   "tier": 3
+  },
+  {
+   "answer": "Fourth Industrial Revolution",
+   "aliases": [
+    "Industry 4.0"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Great Divergence",
+   "tier": 3
+  },
+  {
+   "answer": "Pax Britannica",
+   "tier": 3
+  },
+  {
+   "answer": "Pax Mongolica",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Age of Hollywood",
+   "aliases": [
+    "Classical Hollywood"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "McCarthy era",
+   "aliases": [
+    "McCarthyism",
+    "Red Scare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Civil Rights era",
+   "aliases": [
+    "Civil Rights Movement era"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jim Crow era",
+   "aliases": [
+    "Jim Crow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Era of Good Feelings",
+   "tier": 3
+  },
+  {
+   "answer": "Jacksonian era",
+   "aliases": [
+    "Jacksonian democracy",
+    "Age of Jackson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New Deal era",
+   "aliases": [
+    "New Deal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long Peace",
+   "tier": 3
+  },
+  {
+   "answer": "Great Moderation",
+   "tier": 3
+  },
+  {
+   "answer": "Axial Age",
+   "aliases": [
+    "Axial Period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ubaid period",
+   "aliases": [
+    "Ubaid"
+   ],
+   "tier": 6,
+   "lore": "A prehistoric era in Mesopotamia from about 6500 to 3800 BC, before writing, when the first temples and towns rose on the marshy plains of what is now Iraq."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Jurassic",
+   "aliases": [
+    "Triassic",
+    "Cretaceous",
+    "Cambrian",
+    "Mesozoic",
+    "Pleistocene",
+    "Precambrian",
+    "Carboniferous"
+   ],
+   "reason": "A slice of Earth's rock record, not of human history."
+  },
+  {
+   "answer": "Monday",
+   "aliases": [
+    "Weekend",
+    "Century",
+    "Decade",
+    "Millennium",
+    "Year"
+   ],
+   "reason": "A length of time, not a named era."
+  },
+  {
+   "answer": "Hogwarts",
+   "aliases": [
+    "Middle-earth",
+    "Third Age",
+    "Age of Aquarius"
+   ],
+   "reason": "An era of a story or a star sign, not of human history."
+  }
+ ],
+ "section": "Ancient worlds"
+}

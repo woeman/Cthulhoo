@@ -1,0 +1,728 @@
+{
+ "id": "anatomy-things-you-do-when-sick",
+ "text": "Name something you do or use when you are sick.",
+ "category": "science",
+ "flavor": "Blankets, soup and a day off school. Even the creatures of the deep curl up when they feel poorly.",
+ "rules": "Anything people do, take, use or eat to feel well again when they have a cold, flu or tummy bug.",
+ "answers": [
+  {
+   "answer": "Rest",
+   "aliases": [
+    "Resting",
+    "Have a rest",
+    "Relax"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleep",
+   "aliases": [
+    "Sleeping",
+    "Nap",
+    "Naps",
+    "Go to bed",
+    "Stay in bed",
+    "Bed rest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stay home",
+   "aliases": [
+    "Stay at home",
+    "Day off",
+    "Day off school",
+    "Day off work",
+    "Sick day",
+    "Home from school"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Go to the doctor",
+   "aliases": [
+    "Doctor",
+    "Doctors",
+    "See a doctor",
+    "Visit the doctor",
+    "GP",
+    "Docter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Medicines",
+    "Medication",
+    "Take medicine",
+    "Medecine",
+    "Medicin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drink water",
+   "aliases": [
+    "Water",
+    "Fluids",
+    "Drink lots of water",
+    "Drinks",
+    "Hydrate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soup",
+   "aliases": [
+    "Chicken soup",
+    "Chicken noodle soup",
+    "Hot soup",
+    "Soop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Tissue",
+    "Hankie",
+    "Hanky",
+    "Handkerchief",
+    "Blow your nose",
+    "Kleenex",
+    "Tisues"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Take your temperature",
+    "Temperature",
+    "Thermomiter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blanket",
+   "aliases": [
+    "Blankets",
+    "Doona",
+    "Duvet",
+    "Quilt",
+    "Rug"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tablets",
+   "aliases": [
+    "Pills",
+    "Panadol",
+    "Paracetamol",
+    "Nurofen",
+    "Ibuprofen",
+    "Painkillers",
+    "Tylenol",
+    "Aspirin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cough syrup",
+   "aliases": [
+    "Cough medicine",
+    "Cough mixture",
+    "Syrup",
+    "Cough lollies",
+    "Lozenges",
+    "Throat lozenges",
+    "Strepsils",
+    "Cough drops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honey",
+   "aliases": [
+    "Honey and lemon",
+    "Lemon and honey",
+    "Hot lemon drink",
+    "Lemsip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Hot tea",
+    "Herbal tea",
+    "Cup of tea",
+    "Ginger tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot water bottle",
+   "aliases": [
+    "Heat pack",
+    "Wheat bag",
+    "Hot pack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice pack",
+   "aliases": [
+    "Cold compress",
+    "Cold flannel",
+    "Wet face washer",
+    "Washcloth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watch TV",
+   "aliases": [
+    "TV",
+    "Television",
+    "Movies",
+    "Watch movies",
+    "Netflix",
+    "Cartoons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Read",
+   "aliases": [
+    "Read a book",
+    "Books",
+    "Comics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Video games",
+   "aliases": [
+    "Play games",
+    "iPad",
+    "Tablet",
+    "Phone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wash your hands",
+   "aliases": [
+    "Hand washing",
+    "Handwash",
+    "Hand sanitiser",
+    "Hand sanitizer",
+    "Sanitiser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cover your cough",
+   "aliases": [
+    "Cough into your elbow",
+    "Sneeze into your elbow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wear a mask",
+   "aliases": [
+    "Mask",
+    "Face mask"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacy",
+   "aliases": [
+    "Chemist",
+    "Go to the chemist",
+    "Pharmacist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antibiotics",
+   "aliases": [
+    "Antibiotic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prescription",
+   "aliases": [
+    "Script"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vitamins",
+   "aliases": [
+    "Vitamin C",
+    "Vitamin tablets",
+    "Zinc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange juice",
+   "aliases": [
+    "Juice",
+    "OJ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydrolyte",
+   "aliases": [
+    "Electrolytes",
+    "Gastrolyte",
+    "Sports drink",
+    "Lemonade",
+    "Flat lemonade",
+    "Ginger ale",
+    "Ice blocks",
+    "Icy poles",
+    "Hydralyte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toast",
+   "aliases": [
+    "Dry toast",
+    "Crackers",
+    "Plain crackers",
+    "Jatz",
+    "Rice",
+    "Bananas",
+    "Dry biscuits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bucket",
+   "aliases": [
+    "Spew bucket",
+    "Sick bucket",
+    "Vomit bucket",
+    "Bowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steam",
+   "aliases": [
+    "Steam inhalation",
+    "Hot shower",
+    "Shower",
+    "Bath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vapour rub",
+   "aliases": [
+    "Vicks",
+    "Vicks VapoRub",
+    "Vapor rub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nasal spray",
+   "aliases": [
+    "Nose spray",
+    "Saline spray",
+    "Decongestant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inhaler",
+   "aliases": [
+    "Puffer",
+    "Ventolin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gargle",
+   "aliases": [
+    "Gargle salt water",
+    "Salt water gargle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sore throat spray",
+   "aliases": [
+    "Throat spray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cuddle",
+   "aliases": [
+    "Cuddles",
+    "Hugs",
+    "Teddy",
+    "Teddy bear",
+    "Pet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pyjamas",
+   "aliases": [
+    "Pajamas",
+    "PJs",
+    "Jammies",
+    "Trackies",
+    "Dressing gown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ugg boots",
+   "aliases": [
+    "Uggs",
+    "Slippers",
+    "Socks",
+    "Warm socks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Pillows",
+    "Extra pillow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couch",
+   "aliases": [
+    "Sofa",
+    "Lie on the couch",
+    "Lounge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Air conditioner",
+    "Open the window",
+    "Fresh air"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mum",
+   "aliases": [
+    "Dad",
+    "Parents",
+    "Grandma",
+    "Nan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sick note",
+   "aliases": [
+    "Doctor's certificate",
+    "Medical certificate",
+    "Doctor's note"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Call in sick",
+   "aliases": [
+    "Ring work",
+    "Email the teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandaid",
+   "aliases": [
+    "Plaster",
+    "Bandage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ambulance",
+   "aliases": [
+    "Hospital",
+    "Emergency"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nurse",
+   "aliases": [
+    "School nurse",
+    "Sick bay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telehealth",
+   "aliases": [
+    "Phone doctor",
+    "Video call doctor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blood test",
+   "aliases": [
+    "Swab",
+    "Test",
+    "RAT",
+    "Rapid test",
+    "COVID test"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vaccine",
+   "aliases": [
+    "Flu shot",
+    "Vaccination",
+    "Injection",
+    "Jab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cold medicine",
+   "aliases": [
+    "Flu tablets",
+    "Cold and flu tablets",
+    "Codral",
+    "Demazin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antihistamine",
+   "aliases": [
+    "Allergy tablets",
+    "Claratyne",
+    "Zyrtec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lip balm",
+   "aliases": [
+    "Chapstick",
+    "Paw paw ointment",
+    "Lucas Papaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Jelly",
+    "Custard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porridge",
+   "aliases": [
+    "Congee",
+    "Jook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ginger",
+   "aliases": [
+    "Garlic",
+    "Chilli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleep in",
+   "aliases": [
+    "Lie in",
+    "Stay in pyjamas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cry",
+   "aliases": [
+    "Moan",
+    "Complain",
+    "Whinge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cough",
+   "aliases": [
+    "Sneeze",
+    "Blow nose",
+    "Sniffle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Get better",
+   "aliases": [
+    "Recover",
+    "Get well",
+    "Heal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Get well card",
+   "aliases": [
+    "Get well soon card",
+    "Flowers",
+    "Grapes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puzzle",
+   "aliases": [
+    "Jigsaw",
+    "Colouring in",
+    "Colouring book",
+    "Drawing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Audiobook",
+   "aliases": [
+    "Podcast",
+    "Music",
+    "Radio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Humidifier",
+   "aliases": [
+    "Diffuser",
+    "Eucalyptus oil",
+    "Eucalyptus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neti pot",
+   "aliases": [
+    "Sinus rinse",
+    "Saline rinse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Throat lozenge",
+   "aliases": [
+    "Butter menthol",
+    "Fisherman's Friend"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicken broth",
+   "aliases": [
+    "Bone broth",
+    "Broth",
+    "Miso soup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dry crackers",
+   "aliases": [
+    "Saladas",
+    "Sao",
+    "Arrowroot biscuits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cold flannel on the forehead",
+   "aliases": [
+    "Damp cloth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quarantine",
+   "aliases": [
+    "Isolate",
+    "Isolation",
+    "Keep away from others"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Disinfect",
+   "aliases": [
+    "Wipe down",
+    "Clean",
+    "Disinfectant",
+    "Glen 20",
+    "Dettol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Change the sheets",
+   "aliases": [
+    "Clean sheets",
+    "Wash the sheets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Open a window",
+   "aliases": [
+    "Air out the room"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Posset",
+   "tier": 6,
+   "lore": "An old British cure of hot milk curdled with wine or ale and spiced, given to the sick for hundreds of years."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Go to school",
+   "aliases": [
+    "Play sport",
+    "Go swimming",
+    "Party"
+   ],
+   "reason": "The opposite: stay home and rest instead."
+  }
+ ],
+ "section": "Health"
+}

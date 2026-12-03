@@ -1,0 +1,525 @@
+{
+ "id": "economics-commonwealth-countries",
+ "text": "Name a member country of the Commonwealth of Nations.",
+ "category": "geography",
+ "flavor": "A club of 56 nations spread over every ocean, bound by an old empire's tides. The games still run.",
+ "rules": "Any country that is a current member of the Commonwealth of Nations. Former members do not count.",
+ "answers": [
+  {
+   "answer": "Australia",
+   "aliases": [
+    "Aussie",
+    "Straya",
+    "Australa",
+    "Austrailia",
+    "Austraila"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Britain",
+    "Great Britain",
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland",
+    "GB"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canada",
+   "aliases": [
+    "Canda",
+    "Canadia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Aotearoa",
+    "Kiwi land",
+    "New Zeland",
+    "New Zealnd"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "India",
+   "aliases": [
+    "Indea",
+    "Bharat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "South Africa",
+   "aliases": [
+    "RSA",
+    "Sth Africa",
+    "S Africa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jamaica",
+   "aliases": [
+    "Jamaca",
+    "Jamica"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fiji",
+   "aliases": [
+    "Fidji",
+    "Feegee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pakistan",
+   "aliases": [
+    "Pakastan",
+    "Pakisthan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bangladesh",
+   "aliases": [
+    "Bangledesh",
+    "Bangladash"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sri Lanka",
+   "aliases": [
+    "Shri Lanka",
+    "Sri Lancka",
+    "Ceylon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malaysia",
+   "aliases": [
+    "Malasia",
+    "Malaysa",
+    "Malayasia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Singapore",
+   "aliases": [
+    "Singapor",
+    "Singapure",
+    "Singers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nigeria",
+   "aliases": [
+    "Nigera",
+    "Nigeriaa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenya",
+   "aliases": [
+    "Kenia",
+    "Kenyah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghana",
+   "aliases": [
+    "Gana",
+    "Ghanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uganda",
+   "aliases": [
+    "Ugandah",
+    "Ouganda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tanzania",
+   "aliases": [
+    "Tanzainia",
+    "Tansania",
+    "Tanzannia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Papua New Guinea",
+   "aliases": [
+    "PNG",
+    "Papua New Gunea",
+    "Papua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samoa",
+   "aliases": [
+    "Samao",
+    "Western Samoa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tonga",
+   "aliases": [
+    "Tonga Islands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solomon Islands",
+   "aliases": [
+    "Solomons",
+    "Solomon Island"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanuatu",
+   "aliases": [
+    "Vanuatoo",
+    "Vanatu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiribati",
+   "aliases": [
+    "Kirabati",
+    "Kiribas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuvalu",
+   "aliases": [
+    "Tuvallu",
+    "Tuvaloo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nauru",
+   "aliases": [
+    "Naru",
+    "Nauroo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cyprus",
+   "aliases": [
+    "Cyprus Republic",
+    "Cypress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malta",
+   "aliases": [
+    "Malte",
+    "Maltah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barbados",
+   "aliases": [
+    "Barbadoes",
+    "Barbadose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trinidad and Tobago",
+   "aliases": [
+    "Trinidad",
+    "Tobago",
+    "T&T"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bahamas",
+   "aliases": [
+    "Bahama",
+    "Bahammas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belize",
+   "aliases": [
+    "Belise",
+    "Beleez"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guyana",
+   "aliases": [
+    "Guiana",
+    "Guyanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zambia",
+   "aliases": [
+    "Zambiah",
+    "Zambea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malawi",
+   "aliases": [
+    "Malawai",
+    "Malawee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Botswana",
+   "aliases": [
+    "Botswanna",
+    "Botsuana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Namibia",
+   "aliases": [
+    "Nambia",
+    "Namibea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mozambique",
+   "aliases": [
+    "Mozambeek",
+    "Mozambik",
+    "Mosambique"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rwanda",
+   "aliases": [
+    "Ruanda",
+    "Rawanda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cameroon",
+   "aliases": [
+    "Cameroun",
+    "Camaroon",
+    "Cameron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sierra Leone",
+   "aliases": [
+    "Sierra Leon",
+    "Siera Leone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Gambia",
+   "aliases": [
+    "Gambiah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mauritius",
+   "aliases": [
+    "Mauritious",
+    "Mauritus",
+    "Moritius"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seychelles",
+   "aliases": [
+    "Seychelle",
+    "Seashells",
+    "Seychells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maldives",
+   "aliases": [
+    "Maldive",
+    "Maldivs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brunei",
+   "aliases": [
+    "Brunei Darussalam",
+    "Brunai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eswatini",
+   "aliases": [
+    "Swaziland",
+    "Eswatani",
+    "Eswatinee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lesotho",
+   "aliases": [
+    "Lesoto",
+    "Lesothoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gabon",
+   "aliases": [
+    "Gaboon",
+    "Gabun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antigua and Barbuda",
+   "aliases": [
+    "Antigua",
+    "Barbuda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Lucia",
+   "aliases": [
+    "St Lucia",
+    "Sainte Lucie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Kitts and Nevis",
+   "aliases": [
+    "St Kitts and Nevis",
+    "St Kitts",
+    "Nevis",
+    "Saint Christopher and Nevis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Vincent and the Grenadines",
+   "aliases": [
+    "St Vincent and the Grenadines",
+    "St Vincent",
+    "Grenadines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grenada",
+   "aliases": [
+    "Grenadah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dominica",
+   "aliases": [
+    "Dominika",
+    "Commonwealth of Dominica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Togo",
+   "aliases": [
+    "Toga",
+    "Republic of Togo"
+   ],
+   "tier": 6,
+   "lore": "Joined in 2022 alongside Gabon, though it was never part of the British Empire. It had been a German and then a French territory."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ireland",
+   "aliases": [
+    "Republic of Ireland",
+    "Éire"
+   ],
+   "reason": "Once a member, but it left in 1949 and is not one today."
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "America",
+    "US"
+   ],
+   "reason": "It broke away from Britain long before the Commonwealth began, and never joined."
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "Gibraltar",
+    "Bermuda",
+    "Falklands",
+    "Falkland Islands",
+    "Cayman Islands"
+   ],
+   "reason": "A British territory, not a member country in its own right."
+  },
+  {
+   "answer": "Commonwealth",
+   "aliases": [
+    "British Empire",
+    "Empire"
+   ],
+   "reason": "Name one country in it."
+  },
+  {
+   "answer": "Dominican Republic",
+   "reason": "A different country from Dominica. The Dominican Republic is not in the Commonwealth."
+  }
+ ],
+ "section": "Everyday economics"
+}

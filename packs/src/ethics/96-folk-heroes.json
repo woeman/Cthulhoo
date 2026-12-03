@@ -1,0 +1,1623 @@
+{
+ "id": "ethics-folk-heroes",
+ "text": "Name a folk hero or legendary hero.",
+ "category": "myth",
+ "flavor": "Every coast has a hero who sleeps under a hill until needed. Ours sleeps under the sea, and is not needed yet.",
+ "rules": "Any hero of legend, folklore, epic or tall tale from any culture, real or not, by name. Gods and superheroes do not count.",
+ "answers": [
+  {
+   "answer": "Robin Hood",
+   "aliases": [
+    "Robin of Locksley",
+    "Robin Hod",
+    "Robbin Hood"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "King Arthur",
+   "aliases": [
+    "Arthur",
+    "Arthur Pendragon",
+    "King Author"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hercules",
+   "aliases": [
+    "Heracles",
+    "Herakles",
+    "Hercules the hero",
+    "Hurcules"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "William Tell",
+   "aliases": [
+    "Wilhelm Tell",
+    "William Tel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ned Kelly",
+   "aliases": [
+    "Kelly",
+    "Edward Kelly",
+    "Ned Kelley"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beowulf",
+   "aliases": [
+    "Beowolf",
+    "Bewulf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Davy Crockett",
+   "aliases": [
+    "Davey Crockett",
+    "Davy Crocket"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paul Bunyan",
+   "aliases": [
+    "Bunyan",
+    "Paul Bunyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Joan of Arc",
+   "aliases": [
+    "Jeanne d'Arc",
+    "Saint Joan",
+    "Maid of Orléans",
+    "Joan of Ark"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mulan",
+   "aliases": [
+    "Hua Mulan",
+    "Fa Mulan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Achilles",
+   "aliases": [
+    "Achillies",
+    "Akilles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Odysseus",
+   "aliases": [
+    "Ulysses",
+    "Odyseus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perseus",
+   "tier": 2
+  },
+  {
+   "answer": "Theseus",
+   "tier": 2
+  },
+  {
+   "answer": "Jason",
+   "aliases": [
+    "Jason and the Argonauts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gilgamesh",
+   "aliases": [
+    "Gilgamish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sir Lancelot",
+   "aliases": [
+    "Lancelot",
+    "Launcelot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sir Galahad",
+   "aliases": [
+    "Galahad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sir Gawain",
+   "aliases": [
+    "Gawain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint George",
+   "aliases": [
+    "St George",
+    "George and the Dragon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siegfried",
+   "aliases": [
+    "Sigurd",
+    "Sigurðr",
+    "Sigfried"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cú Chulainn",
+   "aliases": [
+    "Cuchulain",
+    "Setanta",
+    "Coo Hullin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fionn mac Cumhaill",
+   "aliases": [
+    "Finn McCool",
+    "Fionn MacCool",
+    "Finn MacCool",
+    "Fionn",
+    "Finn McCoul"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Cid",
+   "aliases": [
+    "Rodrigo Díaz de Vivar",
+    "Rodrigo Diaz",
+    "Cid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roland",
+   "aliases": [
+    "Orlando",
+    "Song of Roland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Wallace",
+   "aliases": [
+    "Braveheart",
+    "Wallace"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rob Roy",
+   "aliases": [
+    "Rob Roy MacGregor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Johnny Appleseed",
+   "aliases": [
+    "John Chapman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pecos Bill",
+   "tier": 2
+  },
+  {
+   "answer": "John Henry",
+   "aliases": [
+    "Steel-driving man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Casey Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Daniel Boone",
+   "aliases": [
+    "Boone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Annie Oakley",
+   "tier": 2
+  },
+  {
+   "answer": "Calamity Jane",
+   "tier": 2
+  },
+  {
+   "answer": "Buffalo Bill",
+   "aliases": [
+    "William Cody",
+    "Buffalo Bill Cody"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild Bill Hickok",
+   "aliases": [
+    "Wild Bill",
+    "James Butler Hickok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jesse James",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An outlaw more than a hero, but folk songs made him one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Billy the Kid",
+   "tier": 2
+  },
+  {
+   "answer": "Dick Turpin",
+   "aliases": [
+    "Turpin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Captain Moonlite",
+   "tier": 2
+  },
+  {
+   "answer": "Ben Hall",
+   "tier": 2
+  },
+  {
+   "answer": "Thunderbolt",
+   "aliases": [
+    "Captain Thunderbolt",
+    "Frederick Ward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Man from Snowy River",
+   "aliases": [
+    "Jim Craig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clancy of the Overflow",
+   "aliases": [
+    "Clancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simpson and his donkey",
+   "aliases": [
+    "John Simpson Kirkpatrick",
+    "Simpson",
+    "Simpson and the donkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hereward the Wake",
+   "aliases": [
+    "Hereward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boudica",
+   "aliases": [
+    "Boudicca",
+    "Boadicea",
+    "Bodicea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owain Glyndŵr",
+   "aliases": [
+    "Owen Glendower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brian Boru",
+   "tier": 2
+  },
+  {
+   "answer": "Ilya Muromets",
+   "aliases": [
+    "Ilya of Murom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dobrynya Nikitich",
+   "aliases": [
+    "Dobrynya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alyosha Popovich",
+   "tier": 2
+  },
+  {
+   "answer": "Sadko",
+   "tier": 2
+  },
+  {
+   "answer": "Väinämöinen",
+   "tier": 2
+  },
+  {
+   "answer": "Lemminkäinen",
+   "tier": 2
+  },
+  {
+   "answer": "Kullervo",
+   "tier": 2
+  },
+  {
+   "answer": "Rostam",
+   "aliases": [
+    "Rustam",
+    "Rustum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arjuna",
+   "tier": 2
+  },
+  {
+   "answer": "Rama",
+   "aliases": [
+    "Lord Rama",
+    "Ram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bhima",
+   "aliases": [
+    "Bheem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karna",
+   "tier": 2
+  },
+  {
+   "answer": "Hanuman",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A god more than a folk hero, but nobody in legend is braver. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Sun Wukong",
+   "aliases": [
+    "Monkey King",
+    "Monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guan Yu",
+   "tier": 2
+  },
+  {
+   "answer": "Yue Fei",
+   "tier": 2
+  },
+  {
+   "answer": "Wu Song",
+   "tier": 2
+  },
+  {
+   "answer": "Momotarō",
+   "aliases": [
+    "Peach Boy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kintarō",
+   "aliases": [
+    "Golden Boy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Urashima Tarō",
+   "tier": 2
+  },
+  {
+   "answer": "Minamoto no Yoshitsune",
+   "aliases": [
+    "Yoshitsune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benkei",
+   "aliases": [
+    "Saitō Musashibō Benkei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Miyamoto Musashi",
+   "aliases": [
+    "Musashi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yamato Takeru",
+   "tier": 2
+  },
+  {
+   "answer": "Jumong",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Gildong",
+   "tier": 2
+  },
+  {
+   "answer": "Maui",
+   "aliases": [
+    "Maui the demigod"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiawatha",
+   "tier": 2
+  },
+  {
+   "answer": "Pocahontas",
+   "tier": 2
+  },
+  {
+   "answer": "Sundiata",
+   "aliases": [
+    "Sundiata Keita",
+    "Sundjata",
+    "Sunjata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaka Zulu",
+   "aliases": [
+    "Shaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anansi",
+   "aliases": [
+    "Ananse",
+    "Kwaku Anansi",
+    "Anancy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aladdin",
+   "aliases": [
+    "Ala al-Din"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinbad",
+   "aliases": [
+    "Sinbad the Sailor",
+    "Sindbad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ali Baba",
+   "tier": 2
+  },
+  {
+   "answer": "Antar",
+   "aliases": [
+    "Antarah ibn Shaddad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nasreddin",
+   "aliases": [
+    "Mulla Nasruddin",
+    "Nasreddin Hodja",
+    "Nasruddin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baron Munchausen",
+   "aliases": [
+    "Munchausen",
+    "Münchhausen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Till Eulenspiegel",
+   "aliases": [
+    "Eulenspiegel",
+    "Tyl Ulenspiegel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juraj Jánošík",
+   "aliases": [
+    "Jánošík"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skanderbeg",
+   "tier": 2
+  },
+  {
+   "answer": "Marko Kraljević",
+   "aliases": [
+    "Prince Marko",
+    "Kraljević Marko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Digenis Akritas",
+   "tier": 2
+  },
+  {
+   "answer": "Bernardo del Carpio",
+   "tier": 2
+  },
+  {
+   "answer": "Little John",
+   "tier": 3
+  },
+  {
+   "answer": "Friar Tuck",
+   "tier": 3
+  },
+  {
+   "answer": "Maid Marian",
+   "tier": 3
+  },
+  {
+   "answer": "Will Scarlet",
+   "tier": 3
+  },
+  {
+   "answer": "Alan-a-Dale",
+   "tier": 3
+  },
+  {
+   "answer": "Much the Miller's Son",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Gareth",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Percival",
+   "tier": 3,
+   "aliases": [
+    "Percival",
+    "Parzival",
+    "Perceval"
+   ]
+  },
+  {
+   "answer": "Sir Tristan",
+   "tier": 3,
+   "aliases": [
+    "Tristan",
+    "Tristram"
+   ]
+  },
+  {
+   "answer": "Isolde",
+   "tier": 3,
+   "aliases": [
+    "Iseult"
+   ]
+  },
+  {
+   "answer": "Sir Bedivere",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Kay",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Bors",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Lamorak",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Ector",
+   "tier": 3
+  },
+  {
+   "answer": "Sir Pellinore",
+   "tier": 3,
+   "aliases": [
+    "King Pellinore"
+   ]
+  },
+  {
+   "answer": "Guinevere",
+   "tier": 3
+  },
+  {
+   "answer": "Lady of the Lake",
+   "tier": 3
+  },
+  {
+   "answer": "Mordred",
+   "tier": 3
+  },
+  {
+   "answer": "Bran the Blessed",
+   "tier": 3
+  },
+  {
+   "answer": "Pwyll",
+   "tier": 3
+  },
+  {
+   "answer": "Pryderi",
+   "tier": 3
+  },
+  {
+   "answer": "Culhwch",
+   "tier": 3
+  },
+  {
+   "answer": "Lleu Llaw Gyffes",
+   "tier": 3
+  },
+  {
+   "answer": "Taliesin",
+   "tier": 3
+  },
+  {
+   "answer": "Gelert",
+   "tier": 3,
+   "aliases": [
+    "Beddgelert"
+   ]
+  },
+  {
+   "answer": "Cormac mac Airt",
+   "tier": 3
+  },
+  {
+   "answer": "Oisín",
+   "tier": 3,
+   "aliases": [
+    "Ossian"
+   ]
+  },
+  {
+   "answer": "Diarmuid",
+   "tier": 3,
+   "aliases": [
+    "Diarmuid Ua Duibhne"
+   ]
+  },
+  {
+   "answer": "Gráinne",
+   "tier": 3
+  },
+  {
+   "answer": "Conall Cernach",
+   "tier": 3
+  },
+  {
+   "answer": "Fergus mac Róich",
+   "tier": 3
+  },
+  {
+   "answer": "Deirdre",
+   "tier": 3
+  },
+  {
+   "answer": "Ferdiad",
+   "tier": 3
+  },
+  {
+   "answer": "Queen Maeve",
+   "tier": 3,
+   "aliases": [
+    "Medb"
+   ]
+  },
+  {
+   "answer": "Amergin",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Patrick",
+   "tier": 3
+  },
+  {
+   "answer": "Saint Brigid",
+   "tier": 3
+  },
+  {
+   "answer": "Grace O'Malley",
+   "tier": 3,
+   "aliases": [
+    "Granuaile"
+   ]
+  },
+  {
+   "answer": "Wolfe Tone",
+   "tier": 3
+  },
+  {
+   "answer": "Robert the Bruce",
+   "tier": 3,
+   "aliases": [
+    "Robert Bruce"
+   ]
+  },
+  {
+   "answer": "Black Agnes",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas the Rhymer",
+   "tier": 3,
+   "aliases": [
+    "True Thomas"
+   ]
+  },
+  {
+   "answer": "Tam Lin",
+   "tier": 3
+  },
+  {
+   "answer": "Tam o' Shanter",
+   "tier": 3
+  },
+  {
+   "answer": "Bonnie Prince Charlie",
+   "tier": 3
+  },
+  {
+   "answer": "Flora MacDonald",
+   "tier": 3
+  },
+  {
+   "answer": "Lady Godiva",
+   "tier": 3
+  },
+  {
+   "answer": "Guy of Warwick",
+   "tier": 3
+  },
+  {
+   "answer": "Bevis of Hampton",
+   "tier": 3
+  },
+  {
+   "answer": "Havelok the Dane",
+   "tier": 3
+  },
+  {
+   "answer": "Jack the Giant Killer",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Thumb",
+   "tier": 3
+  },
+  {
+   "answer": "Dick Whittington",
+   "tier": 3
+  },
+  {
+   "answer": "Herne the Hunter",
+   "tier": 3
+  },
+  {
+   "answer": "Wayland the Smith",
+   "tier": 3,
+   "aliases": [
+    "Weyland"
+   ]
+  },
+  {
+   "answer": "Hengist and Horsa",
+   "tier": 3
+  },
+  {
+   "answer": "Alfred the Great",
+   "tier": 3
+  },
+  {
+   "answer": "Ragnar Lodbrok",
+   "tier": 3,
+   "aliases": [
+    "Ragnar Lothbrok",
+    "Ragnar"
+   ]
+  },
+  {
+   "answer": "Ivar the Boneless",
+   "tier": 3
+  },
+  {
+   "answer": "Lagertha",
+   "tier": 3
+  },
+  {
+   "answer": "Erik the Red",
+   "tier": 3
+  },
+  {
+   "answer": "Leif Erikson",
+   "tier": 3,
+   "aliases": [
+    "Leif Erickson"
+   ]
+  },
+  {
+   "answer": "Egil Skallagrimsson",
+   "tier": 3,
+   "aliases": [
+    "Egill"
+   ]
+  },
+  {
+   "answer": "Grettir",
+   "tier": 3,
+   "aliases": [
+    "Grettir the Strong"
+   ]
+  },
+  {
+   "answer": "Njáll",
+   "tier": 3,
+   "aliases": [
+    "Njal"
+   ]
+  },
+  {
+   "answer": "Sigmund",
+   "tier": 3
+  },
+  {
+   "answer": "Helgi",
+   "tier": 3
+  },
+  {
+   "answer": "Starkad",
+   "tier": 3
+  },
+  {
+   "answer": "Hrolf Kraki",
+   "tier": 3
+  },
+  {
+   "answer": "Bödvar Bjarki",
+   "tier": 3
+  },
+  {
+   "answer": "Holger Danske",
+   "tier": 3,
+   "aliases": [
+    "Ogier the Dane"
+   ]
+  },
+  {
+   "answer": "Frithiof",
+   "tier": 3
+  },
+  {
+   "answer": "Gudrun",
+   "tier": 3
+  },
+  {
+   "answer": "Brynhild",
+   "tier": 3,
+   "aliases": [
+    "Brunhilde"
+   ]
+  },
+  {
+   "answer": "Hagen",
+   "tier": 3
+  },
+  {
+   "answer": "Dietrich von Bern",
+   "tier": 3
+  },
+  {
+   "answer": "Hildebrand",
+   "tier": 3
+  },
+  {
+   "answer": "Lohengrin",
+   "tier": 3
+  },
+  {
+   "answer": "Tannhäuser",
+   "tier": 3
+  },
+  {
+   "answer": "Charlemagne",
+   "tier": 3
+  },
+  {
+   "answer": "Renaud de Montauban",
+   "tier": 3
+  },
+  {
+   "answer": "Huon of Bordeaux",
+   "tier": 3
+  },
+  {
+   "answer": "Bertrand du Guesclin",
+   "tier": 3
+  },
+  {
+   "answer": "Bayard",
+   "tier": 3
+  },
+  {
+   "answer": "Rinaldo",
+   "tier": 3
+  },
+  {
+   "answer": "Bradamante",
+   "tier": 3
+  },
+  {
+   "answer": "Ruggiero",
+   "tier": 3
+  },
+  {
+   "answer": "Guillaume d'Orange",
+   "tier": 3
+  },
+  {
+   "answer": "Don Pelayo",
+   "tier": 3
+  },
+  {
+   "answer": "Viriathus",
+   "tier": 3
+  },
+  {
+   "answer": "Nuno Álvares Pereira",
+   "tier": 3
+  },
+  {
+   "answer": "Inês de Castro",
+   "tier": 3
+  },
+  {
+   "answer": "Arminius",
+   "tier": 3,
+   "aliases": [
+    "Hermann"
+   ]
+  },
+  {
+   "answer": "Vercingetorix",
+   "tier": 3
+  },
+  {
+   "answer": "Spartacus",
+   "tier": 3
+  },
+  {
+   "answer": "Horatius",
+   "tier": 3,
+   "aliases": [
+    "Horatius at the Bridge"
+   ]
+  },
+  {
+   "answer": "Cincinnatus",
+   "tier": 3
+  },
+  {
+   "answer": "Romulus and Remus",
+   "tier": 3,
+   "aliases": [
+    "Romulus",
+    "Remus"
+   ]
+  },
+  {
+   "answer": "Aeneas",
+   "tier": 3
+  },
+  {
+   "answer": "Hector",
+   "tier": 3
+  },
+  {
+   "answer": "Ajax",
+   "tier": 3
+  },
+  {
+   "answer": "Diomedes",
+   "tier": 3
+  },
+  {
+   "answer": "Atalanta",
+   "tier": 3
+  },
+  {
+   "answer": "Bellerophon",
+   "tier": 3
+  },
+  {
+   "answer": "Orpheus",
+   "tier": 3
+  },
+  {
+   "answer": "Cadmus",
+   "tier": 3
+  },
+  {
+   "answer": "Meleager",
+   "tier": 3
+  },
+  {
+   "answer": "Castor and Pollux",
+   "tier": 3,
+   "aliases": [
+    "Dioscuri"
+   ]
+  },
+  {
+   "answer": "Hippolyta",
+   "tier": 3
+  },
+  {
+   "answer": "Penthesilea",
+   "tier": 3
+  },
+  {
+   "answer": "Leonidas",
+   "tier": 3
+  },
+  {
+   "answer": "Pheidippides",
+   "tier": 3
+  },
+  {
+   "answer": "Mike Fink",
+   "tier": 3
+  },
+  {
+   "answer": "Febold Feboldson",
+   "tier": 3
+  },
+  {
+   "answer": "Alfred Bulltop Stormalong",
+   "tier": 3,
+   "aliases": [
+    "Old Stormalong"
+   ]
+  },
+  {
+   "answer": "Joe Magarac",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Beaver",
+   "tier": 3
+  },
+  {
+   "answer": "Big Mose",
+   "tier": 3
+  },
+  {
+   "answer": "Kemp Morgan",
+   "tier": 3
+  },
+  {
+   "answer": "Molly Pitcher",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Revere",
+   "tier": 3
+  },
+  {
+   "answer": "Betsy Ross",
+   "tier": 3
+  },
+  {
+   "answer": "Sacagawea",
+   "tier": 3
+  },
+  {
+   "answer": "Kit Carson",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Bowie",
+   "tier": 3
+  },
+  {
+   "answer": "Wyatt Earp",
+   "tier": 3
+  },
+  {
+   "answer": "Doc Holliday",
+   "tier": 3
+  },
+  {
+   "answer": "Sam Bass",
+   "tier": 3
+  },
+  {
+   "answer": "Belle Starr",
+   "tier": 3
+  },
+  {
+   "answer": "Joaquin Murrieta",
+   "tier": 3
+  },
+  {
+   "answer": "Gregorio Cortez",
+   "tier": 3
+  },
+  {
+   "answer": "Pancho Villa",
+   "tier": 3
+  },
+  {
+   "answer": "Emiliano Zapata",
+   "tier": 3
+  },
+  {
+   "answer": "Juan Bobo",
+   "tier": 3
+  },
+  {
+   "answer": "Pedro Urdemales",
+   "tier": 3,
+   "aliases": [
+    "Pedro de Urdemalas"
+   ]
+  },
+  {
+   "answer": "Bernardo O'Higgins",
+   "tier": 3
+  },
+  {
+   "answer": "Tupac Amaru",
+   "tier": 3
+  },
+  {
+   "answer": "Lautaro",
+   "tier": 3
+  },
+  {
+   "answer": "Glooscap",
+   "tier": 3,
+   "aliases": [
+    "Gluskap"
+   ]
+  },
+  {
+   "answer": "Nanabozho",
+   "tier": 3,
+   "aliases": [
+    "Nanabush",
+    "Manabozho"
+   ]
+  },
+  {
+   "answer": "Sweet Medicine",
+   "tier": 3
+  },
+  {
+   "answer": "Kahekili",
+   "tier": 3
+  },
+  {
+   "answer": "Kamehameha",
+   "tier": 3
+  },
+  {
+   "answer": "Hiʻiaka",
+   "tier": 3
+  },
+  {
+   "answer": "Rata",
+   "tier": 3
+  },
+  {
+   "answer": "Tāwhaki",
+   "tier": 3
+  },
+  {
+   "answer": "Hatupatu",
+   "tier": 3
+  },
+  {
+   "answer": "Kupe",
+   "tier": 3
+  },
+  {
+   "answer": "Hinemoa and Tūtānekai",
+   "tier": 3,
+   "aliases": [
+    "Hinemoa"
+   ]
+  },
+  {
+   "answer": "Tinirau",
+   "tier": 3
+  },
+  {
+   "answer": "Tūtānekai",
+   "tier": 3
+  },
+  {
+   "answer": "Dan Morgan",
+   "tier": 3,
+   "aliases": [
+    "Mad Dan Morgan"
+   ]
+  },
+  {
+   "answer": "Captain Starlight",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Donahue",
+   "tier": 3,
+   "aliases": [
+    "Bold Jack Donahue"
+   ]
+  },
+  {
+   "answer": "Matthew Brady",
+   "tier": 3
+  },
+  {
+   "answer": "Martin Cash",
+   "tier": 3
+  },
+  {
+   "answer": "Frank Gardiner",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny Gilbert",
+   "tier": 3
+  },
+  {
+   "answer": "Mary Ann Bugg",
+   "tier": 3
+  },
+  {
+   "answer": "Jandamarra",
+   "tier": 3
+  },
+  {
+   "answer": "Pemulwuy",
+   "tier": 3
+  },
+  {
+   "answer": "Windradyne",
+   "tier": 3
+  },
+  {
+   "answer": "Yagan",
+   "tier": 3
+  },
+  {
+   "answer": "Tarenorerer",
+   "tier": 3,
+   "aliases": [
+    "Walyer"
+   ]
+  },
+  {
+   "answer": "Grace Bussell",
+   "tier": 3
+  },
+  {
+   "answer": "Breaker Morant",
+   "tier": 3
+  },
+  {
+   "answer": "Weary Dunlop",
+   "tier": 3
+  },
+  {
+   "answer": "The Swagman",
+   "tier": 3,
+   "aliases": [
+    "Jolly Swagman"
+   ]
+  },
+  {
+   "answer": "Crooked Mick",
+   "tier": 3
+  },
+  {
+   "answer": "Ginger Mick",
+   "tier": 3
+  },
+  {
+   "answer": "Dad and Dave",
+   "tier": 3
+  },
+  {
+   "answer": "Saltbush Bill",
+   "tier": 3
+  },
+  {
+   "answer": "Mulga Bill",
+   "tier": 3
+  },
+  {
+   "answer": "Kaveh the Blacksmith",
+   "tier": 4,
+   "aliases": [
+    "Kaveh"
+   ]
+  },
+  {
+   "answer": "Esfandiyar",
+   "tier": 4
+  },
+  {
+   "answer": "Sohrab",
+   "tier": 4
+  },
+  {
+   "answer": "Bahram Gur",
+   "tier": 4
+  },
+  {
+   "answer": "Koroghlu",
+   "tier": 4,
+   "aliases": [
+    "Köroğlu"
+   ]
+  },
+  {
+   "answer": "Dede Korkut",
+   "tier": 4
+  },
+  {
+   "answer": "Manas",
+   "tier": 4
+  },
+  {
+   "answer": "Alpamysh",
+   "tier": 4
+  },
+  {
+   "answer": "Jangar",
+   "tier": 4
+  },
+  {
+   "answer": "Geser",
+   "tier": 4,
+   "aliases": [
+    "King Gesar",
+    "Gesar of Ling"
+   ]
+  },
+  {
+   "answer": "Er Töshtük",
+   "tier": 4
+  },
+  {
+   "answer": "Battal Gazi",
+   "tier": 4
+  },
+  {
+   "answer": "Amirani",
+   "tier": 4
+  },
+  {
+   "answer": "Tariel",
+   "tier": 4
+  },
+  {
+   "answer": "Sasuntsi Davit",
+   "tier": 4,
+   "aliases": [
+    "David of Sasun"
+   ]
+  },
+  {
+   "answer": "Mher",
+   "tier": 4
+  },
+  {
+   "answer": "Hayk",
+   "tier": 4
+  },
+  {
+   "answer": "Vardan Mamikonian",
+   "tier": 4
+  },
+  {
+   "answer": "Lạc Long Quân",
+   "tier": 4
+  },
+  {
+   "answer": "Thánh Gióng",
+   "tier": 4,
+   "aliases": [
+    "Saint Giong"
+   ]
+  },
+  {
+   "answer": "Trưng Sisters",
+   "tier": 4
+  },
+  {
+   "answer": "Lê Lợi",
+   "tier": 4
+  },
+  {
+   "answer": "Ken Angrok",
+   "tier": 4
+  },
+  {
+   "answer": "Hang Tuah",
+   "tier": 4
+  },
+  {
+   "answer": "Lam Ang",
+   "tier": 4
+  },
+  {
+   "answer": "Bernardo Carpio",
+   "tier": 4
+  },
+  {
+   "answer": "Lapu-Lapu",
+   "tier": 4
+  },
+  {
+   "answer": "Khun Chang Khun Phaen",
+   "tier": 4,
+   "aliases": [
+    "Khun Phaen"
+   ]
+  },
+  {
+   "answer": "Mwindo",
+   "tier": 4
+  },
+  {
+   "answer": "Lianja",
+   "tier": 4
+  },
+  {
+   "answer": "Ozidi",
+   "tier": 4
+  },
+  {
+   "answer": "Moremi",
+   "tier": 4,
+   "aliases": [
+    "Moremi Ajasoro"
+   ]
+  },
+  {
+   "answer": "Queen Amina",
+   "tier": 4,
+   "aliases": [
+    "Amina of Zazzau"
+   ]
+  },
+  {
+   "answer": "Yaa Asantewaa",
+   "tier": 4
+  },
+  {
+   "answer": "Nyikang",
+   "tier": 4
+  },
+  {
+   "answer": "Liyongo",
+   "tier": 4,
+   "aliases": [
+    "Fumo Liyongo"
+   ]
+  },
+  {
+   "answer": "Kirikou",
+   "tier": 4
+  },
+  {
+   "answer": "Sosruquo",
+   "aliases": [
+    "Sosruko",
+    "Soslan"
+   ],
+   "tier": 6,
+   "lore": "A Nart hero of the Caucasus, born from a stone and tempered by the smith god; his knees were his only weak spot, like Achilles' heel."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Zeus",
+   "aliases": [
+    "Thor",
+    "Odin",
+    "Apollo",
+    "Ra"
+   ],
+   "reason": "That is a god. Heroes are the ones the gods meddle with."
+  }
+ ],
+ "section": "Society"
+}

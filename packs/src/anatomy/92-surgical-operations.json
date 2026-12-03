@@ -1,0 +1,1002 @@
+{
+ "id": "anatomy-surgical-operations",
+ "text": "Name a type of surgery or operation.",
+ "category": "science",
+ "flavor": "Steady hands, bright lights and a long sleep. Down here, nobody wakes from the anaesthetic quite the same.",
+ "rules": "Any real kind of surgical operation or procedure done by a surgeon, by its medical name or everyday name.",
+ "answers": [
+  {
+   "answer": "Appendectomy",
+   "aliases": [
+    "Appendicectomy",
+    "Appendix removal",
+    "Appendix out",
+    "Appendectomey",
+    "Appendix operation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tonsillectomy",
+   "aliases": [
+    "Tonsils out",
+    "Tonsil removal",
+    "Tonsilectomy",
+    "Tonsillectomey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caesarean",
+   "aliases": [
+    "C-section",
+    "Caesarean section",
+    "Cesarean",
+    "Caesar",
+    "Cesarian",
+    "Caesarian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heart transplant",
+   "aliases": [
+    "Transplant",
+    "Organ transplant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Heart bypass",
+   "aliases": [
+    "Bypass",
+    "Bypass surgery",
+    "Coronary bypass",
+    "CABG",
+    "Triple bypass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knee replacement",
+   "aliases": [
+    "Knee reconstruction",
+    "Knee surgery",
+    "Knee op"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hip replacement",
+   "aliases": [
+    "Hip surgery",
+    "Hip op"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plastic surgery",
+   "aliases": [
+    "Cosmetic surgery",
+    "Facelift"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Laser eye surgery",
+   "aliases": [
+    "LASIK",
+    "Laser eye"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brain surgery",
+   "aliases": [
+    "Neurosurgery",
+    "Brain operation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kidney transplant",
+   "aliases": [
+    "Renal transplant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liver transplant",
+   "tier": 2
+  },
+  {
+   "answer": "Lung transplant",
+   "tier": 2
+  },
+  {
+   "answer": "Bone marrow transplant",
+   "aliases": [
+    "Stem cell transplant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cornea transplant",
+   "aliases": [
+    "Corneal transplant",
+    "Keratoplasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Face transplant",
+   "tier": 2
+  },
+  {
+   "answer": "Hand transplant",
+   "tier": 2
+  },
+  {
+   "answer": "ACL reconstruction",
+   "aliases": [
+    "ACL surgery",
+    "ACL repair",
+    "Knee reco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arthroscopy",
+   "aliases": [
+    "Keyhole surgery",
+    "Knee arthroscopy",
+    "Laparoscopy",
+    "Laparoscopic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cataract surgery",
+   "aliases": [
+    "Cataract removal",
+    "Cataract operation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wisdom teeth removal",
+   "aliases": [
+    "Wisdom teeth out",
+    "Wisdom tooth extraction",
+    "Tooth extraction",
+    "Extraction"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Root canal",
+   "aliases": [
+    "Root canal treatment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grommets",
+   "aliases": [
+    "Ear tubes",
+    "Myringotomy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adenoidectomy",
+   "aliases": [
+    "Adenoids out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gallbladder removal",
+   "aliases": [
+    "Cholecystectomy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hernia repair",
+   "aliases": [
+    "Herniorrhaphy",
+    "Hernia operation",
+    "Hernioplasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hysterectomy",
+   "tier": 2
+  },
+  {
+   "answer": "Mastectomy",
+   "aliases": [
+    "Lumpectomy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vasectomy",
+   "tier": 2
+  },
+  {
+   "answer": "Rhinoplasty",
+   "aliases": [
+    "Nose job"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liposuction",
+   "aliases": [
+    "Lipo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tummy tuck",
+   "aliases": [
+    "Abdominoplasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skin graft",
+   "aliases": [
+    "Skin grafting",
+    "Grafting",
+    "Graft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amputation",
+   "aliases": [
+    "Amputate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tracheostomy",
+   "aliases": [
+    "Tracheotomy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angioplasty",
+   "aliases": [
+    "Stent",
+    "Stenting",
+    "Balloon angioplasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pacemaker",
+   "aliases": [
+    "Pacemaker insertion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valve replacement",
+   "aliases": [
+    "Heart valve replacement",
+    "Valve repair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Open-heart surgery",
+   "tier": 2
+  },
+  {
+   "answer": "Gastric bypass",
+   "aliases": [
+    "Gastric sleeve",
+    "Lap band",
+    "Bariatric surgery",
+    "Weight-loss surgery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spinal fusion",
+   "aliases": [
+    "Back surgery",
+    "Spine surgery",
+    "Discectomy",
+    "Laminectomy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpal tunnel release",
+   "aliases": [
+    "Carpal tunnel surgery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bunion surgery",
+   "aliases": [
+    "Bunionectomy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoulder reconstruction",
+   "aliases": [
+    "Shoulder surgery",
+    "Rotator cuff repair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biopsy",
+   "aliases": [
+    "Biopsies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colonoscopy",
+   "aliases": [
+    "Endoscopy",
+    "Gastroscopy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bronchoscopy",
+   "tier": 2
+  },
+  {
+   "answer": "Cystoscopy",
+   "tier": 2
+  },
+  {
+   "answer": "AV fistula",
+   "aliases": [
+    "Fistula surgery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mole removal",
+   "aliases": [
+    "Excision"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stitches",
+   "aliases": [
+    "Sutures",
+    "Suturing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Setting a bone",
+   "aliases": [
+    "Reduction",
+    "Bone setting",
+    "ORIF",
+    "Pins and plates"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joint replacement",
+   "aliases": [
+    "Shoulder replacement",
+    "Elbow replacement",
+    "Ankle replacement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Splenectomy",
+   "tier": 2
+  },
+  {
+   "answer": "Thyroidectomy",
+   "tier": 2
+  },
+  {
+   "answer": "Nephrectomy",
+   "aliases": [
+    "Kidney removal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colectomy",
+   "aliases": [
+    "Bowel resection"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prostatectomy",
+   "tier": 2
+  },
+  {
+   "answer": "Craniotomy",
+   "tier": 2
+  },
+  {
+   "answer": "Spinal tap",
+   "aliases": [
+    "Lumbar puncture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robotic surgery",
+   "aliases": [
+    "Da Vinci surgery",
+    "Robot surgery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microsurgery",
+   "tier": 2
+  },
+  {
+   "answer": "Keyhole heart surgery",
+   "aliases": [
+    "Minimally invasive surgery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ear pinning",
+   "aliases": [
+    "Otoplasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eyelid surgery",
+   "aliases": [
+    "Blepharoplasty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breast reconstruction",
+   "tier": 2
+  },
+  {
+   "answer": "Cleft lip repair",
+   "aliases": [
+    "Cleft palate repair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair transplant",
+   "tier": 2
+  },
+  {
+   "answer": "Dental implant",
+   "aliases": [
+    "Implants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thoracotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Sternotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Laparotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Lobectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Pneumonectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Oesophagectomy",
+   "aliases": [
+    "Esophagectomy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gastrectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Whipple procedure",
+   "aliases": [
+    "Pancreaticoduodenectomy",
+    "Whipple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hepatectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Pancreatectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Adrenalectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Parathyroidectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Oophorectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Salpingectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Tubal ligation",
+   "aliases": [
+    "Tubes tied"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myomectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Dilation and curettage",
+   "aliases": [
+    "D and C"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cone biopsy",
+   "aliases": [
+    "LEEP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Episiotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Cerclage",
+   "tier": 3
+  },
+  {
+   "answer": "Orchidopexy",
+   "aliases": [
+    "Orchiopexy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyloromyotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Hypospadias repair",
+   "tier": 3
+  },
+  {
+   "answer": "Fundoplication",
+   "tier": 3
+  },
+  {
+   "answer": "Haemorrhoidectomy",
+   "aliases": [
+    "Hemorrhoidectomy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colostomy",
+   "aliases": [
+    "Ileostomy",
+    "Stoma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laparoscopic appendectomy",
+   "aliases": [
+    "Keyhole appendectomy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Septoplasty",
+   "tier": 3
+  },
+  {
+   "answer": "Sinus surgery",
+   "aliases": [
+    "FESS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stapedectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Cochlear implant",
+   "tier": 3
+  },
+  {
+   "answer": "Mastoidectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Uvulopalatopharyngoplasty",
+   "aliases": [
+    "UPPP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vitrectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Trabeculectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Corneal cross-linking",
+   "tier": 3
+  },
+  {
+   "answer": "PRK",
+   "aliases": [
+    "SMILE eye surgery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strabismus surgery",
+   "aliases": [
+    "Squint surgery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enucleation",
+   "tier": 3
+  },
+  {
+   "answer": "Carotid endarterectomy",
+   "aliases": [
+    "Endarterectomy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aneurysm repair",
+   "aliases": [
+    "AAA repair",
+    "EVAR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Embolectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Varicose vein surgery",
+   "aliases": [
+    "Vein stripping",
+    "Sclerotherapy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ablation",
+   "aliases": [
+    "Cardiac ablation",
+    "Catheter ablation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TAVI",
+   "aliases": [
+    "TAVR",
+    "Transcatheter valve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heart-lung transplant",
+   "tier": 3
+  },
+  {
+   "answer": "Ross procedure",
+   "tier": 3
+  },
+  {
+   "answer": "Fontan procedure",
+   "aliases": [
+    "Fontan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blalock-Taussig shunt",
+   "aliases": [
+    "Blue baby operation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ventriculoperitoneal shunt",
+   "aliases": [
+    "VP shunt",
+    "Shunt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deep brain stimulation",
+   "aliases": [
+    "DBS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hemispherectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Awake craniotomy",
+   "aliases": [
+    "Awake brain surgery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microdiscectomy",
+   "tier": 3
+  },
+  {
+   "answer": "Kyphoplasty",
+   "aliases": [
+    "Vertebroplasty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Osteotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Arthrodesis",
+   "aliases": [
+    "Joint fusion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthroplasty",
+   "tier": 3
+  },
+  {
+   "answer": "Meniscectomy",
+   "aliases": [
+    "Meniscus repair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achilles tendon repair",
+   "tier": 3
+  },
+  {
+   "answer": "Tendon transfer",
+   "tier": 3
+  },
+  {
+   "answer": "Ilizarov frame",
+   "aliases": [
+    "Limb lengthening"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bone graft",
+   "tier": 3
+  },
+  {
+   "answer": "Fasciotomy",
+   "tier": 3
+  },
+  {
+   "answer": "Debridement",
+   "tier": 3
+  },
+  {
+   "answer": "Incision and drainage",
+   "aliases": [
+    "Lancing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skin flap",
+   "aliases": [
+    "Flap surgery",
+    "Free flap"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mohs surgery",
+   "aliases": [
+    "Mohs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cryosurgery",
+   "aliases": [
+    "Freezing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Electrocautery",
+   "aliases": [
+    "Cautery",
+    "Cauterising"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lithotripsy",
+   "aliases": [
+    "Kidney stone surgery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TURP",
+   "tier": 3
+  },
+  {
+   "answer": "Bladder augmentation",
+   "tier": 3
+  },
+  {
+   "answer": "Pyeloplasty",
+   "tier": 3
+  },
+  {
+   "answer": "Transurethral resection",
+   "tier": 3
+  },
+  {
+   "answer": "Organ donation surgery",
+   "aliases": [
+    "Organ retrieval"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Separation of conjoined twins",
+   "tier": 3
+  },
+  {
+   "answer": "Fetal surgery",
+   "aliases": [
+    "Foetal surgery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ex utero intrapartum treatment",
+   "aliases": [
+    "EXIT procedure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trepanning",
+   "aliases": [
+    "Trepanation",
+    "Trephination"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Couching",
+   "tier": 4
+  },
+  {
+   "answer": "Lithotomy",
+   "tier": 4
+  },
+  {
+   "answer": "Bloodletting",
+   "aliases": [
+    "Venesection",
+    "Phlebotomy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cupping",
+   "tier": 4
+  },
+  {
+   "answer": "Leeching",
+   "aliases": [
+    "Hirudotherapy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sushruta's nose repair",
+   "aliases": [
+    "Indian rhinoplasty",
+    "Indian method"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Tagliacozzi method",
+   "aliases": [
+    "Italian method"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rotationplasty",
+   "aliases": [
+    "Van Nes rotationplasty"
+   ],
+   "tier": 6,
+   "lore": "After a bone tumour, a surgeon may turn the lower leg around so the ankle works as a new knee inside a prosthetic."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pills",
+   "aliases": [
+    "Antibiotics",
+    "Medicine"
+   ],
+   "reason": "A treatment, but nobody needs a scalpel for that."
+  }
+ ],
+ "section": "Health"
+}

@@ -1,0 +1,1022 @@
+{
+ "id": "languages-interjections",
+ "text": "Name an interjection, a word you exclaim like wow or ouch.",
+ "category": "language",
+ "flavor": "Something brushed the diver's leg. What came out of the regulator was not a word, exactly.",
+ "rules": "Any English word or short cry used on its own to show surprise, pain, joy, disgust or another feeling. Spelling can be loose.",
+ "answers": [
+  {
+   "answer": "Wow",
+   "aliases": [
+    "Woww",
+    "Wowww",
+    "Wowee",
+    "Wowzers",
+    "Wowza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ouch",
+   "aliases": [
+    "Owch",
+    "Ouchie",
+    "Ow",
+    "Oww",
+    "Owww",
+    "Ow ow ow"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oops",
+   "aliases": [
+    "Whoops",
+    "Oopsie",
+    "Oopsy",
+    "Whoopsie",
+    "Oops-a-daisy",
+    "Upsy-daisy",
+    "Whoopsie-daisy",
+    "Oopsie daisy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yay",
+   "aliases": [
+    "Yaay",
+    "Yayy",
+    "Yey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hooray",
+   "aliases": [
+    "Hurray",
+    "Hurrah",
+    "Huzzah",
+    "Hoorah",
+    "Horray",
+    "Hip hip hooray"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Yuck",
+   "aliases": [
+    "Yuk",
+    "Yucky",
+    "Eww",
+    "Ew",
+    "Ewww",
+    "Ick",
+    "Icky",
+    "Bleurgh",
+    "Blech",
+    "Bleh",
+    "Ugh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oh",
+   "aliases": [
+    "Ohh",
+    "Ohhh",
+    "O"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hey",
+   "aliases": [
+    "Heyy",
+    "Oi",
+    "Oy",
+    "Hoy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Phew",
+   "aliases": [
+    "Pfew",
+    "Whew",
+    "Pheww"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hello",
+   "aliases": [
+    "Hi",
+    "Hiya",
+    "Hallo",
+    "Hullo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boo",
+   "aliases": [
+    "Booo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hmm",
+   "aliases": [
+    "Hmmm",
+    "Hm",
+    "Hmmmm",
+    "Mmm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aha",
+   "aliases": [
+    "A-ha",
+    "Ah-ha",
+    "Ahah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ah",
+   "aliases": [
+    "Ahh",
+    "Ahhh",
+    "Aah",
+    "Aaah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alas",
+   "aliases": [
+    "Alack",
+    "Alas and alack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bravo",
+   "aliases": [
+    "Brava",
+    "Bravissimo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheers",
+   "aliases": [
+    "Cheerio",
+    "Ta",
+    "Ta-ta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eek",
+   "aliases": [
+    "Eeek",
+    "Eep",
+    "Yikes",
+    "Yipes",
+    "Yoiks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gosh",
+   "aliases": [
+    "Golly",
+    "Gee",
+    "Gee whiz",
+    "Gee whizz",
+    "Golly gosh",
+    "By golly",
+    "Goodness",
+    "Goodness gracious",
+    "Good gracious",
+    "Gracious"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uh-oh",
+   "aliases": [
+    "Oh no",
+    "Oh dear",
+    "Dear me",
+    "Oh my",
+    "Oh my gosh",
+    "OMG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Huh",
+   "aliases": [
+    "Eh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Um",
+   "aliases": [
+    "Umm",
+    "Er",
+    "Erm",
+    "Uh",
+    "Uhh",
+    "Err"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shh",
+   "aliases": [
+    "Shhh",
+    "Sh",
+    "Shush",
+    "Hush",
+    "Ssh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whoa",
+   "aliases": [
+    "Woah",
+    "Whoah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yippee",
+   "aliases": [
+    "Yipee",
+    "Yippie",
+    "Yahoo",
+    "Woohoo",
+    "Whoopee",
+    "Whoo",
+    "Woo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bingo",
+   "aliases": [
+    "Eureka",
+    "Voila",
+    "Ta-da",
+    "Ta-dah",
+    "Presto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Darn",
+   "aliases": [
+    "Dang",
+    "Drat",
+    "Rats",
+    "Blast",
+    "Bother",
+    "Heck",
+    "Shoot",
+    "Shucks",
+    "Fiddlesticks",
+    "Nuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crikey",
+   "aliases": [
+    "Strewth",
+    "Struth",
+    "Blimey",
+    "Cor",
+    "Cor blimey",
+    "Gorblimey",
+    "Stone the crows",
+    "Strike a light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jeez",
+   "aliases": [
+    "Geez",
+    "Jeepers",
+    "Jeepers creepers",
+    "Jiminy",
+    "Jiminy cricket",
+    "Gadzooks",
+    "Zounds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duh",
+   "aliases": [
+    "Doh",
+    "Derr",
+    "Der"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meh",
+   "aliases": [
+    "Bah",
+    "Pah",
+    "Pfft",
+    "Psh",
+    "Pish",
+    "Pshaw",
+    "Tsk",
+    "Tut",
+    "Tut-tut",
+    "Humph",
+    "Hmph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aw",
+   "aliases": [
+    "Aww",
+    "Awww",
+    "Awwww"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ahem",
+   "aliases": [
+    "A-hem",
+    "Ahem ahem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brr",
+   "aliases": [
+    "Brrr",
+    "Burr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yum",
+   "aliases": [
+    "Yummy",
+    "Mmm yum",
+    "Nom nom",
+    "Yum yum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haha",
+   "aliases": [
+    "Hahaha",
+    "Hehe",
+    "Heehee",
+    "Lol",
+    "Tee-hee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bam",
+   "aliases": [
+    "Boom",
+    "Pow",
+    "Wham",
+    "Kapow",
+    "Ka-boom",
+    "Zap",
+    "Bang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wahoo",
+   "aliases": [
+    "Yeehaw",
+    "Yeehah",
+    "Giddy-up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ahoy",
+   "aliases": [
+    "Ahoy there",
+    "Avast",
+    "Arr",
+    "Arrr",
+    "Shiver me timbers",
+    "Yo ho ho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Okay",
+   "aliases": [
+    "OK",
+    "Okey-dokey",
+    "Okie dokie",
+    "Alright",
+    "All right"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yes",
+   "aliases": [
+    "Yeah",
+    "Yep",
+    "Yup",
+    "Yeh",
+    "Yea",
+    "Aye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "No",
+   "aliases": [
+    "Nope",
+    "Nah",
+    "Nay",
+    "Nup",
+    "Nah yeah",
+    "Yeah nah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thanks",
+   "tier": 2,
+   "aliases": [
+    "Thank you"
+   ]
+  },
+  {
+   "answer": "Sorry",
+   "tier": 2
+  },
+  {
+   "answer": "Pardon",
+   "tier": 2
+  },
+  {
+   "answer": "Bye",
+   "aliases": [
+    "Goodbye",
+    "Bye-bye",
+    "See ya",
+    "Toodles",
+    "Toodle-oo",
+    "Toodle pip",
+    "Ciao",
+    "Adios"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hallelujah",
+   "aliases": [
+    "Alleluia",
+    "Amen",
+    "Glory be"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mamma mia",
+   "aliases": [
+    "Mama mia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oh la la",
+   "aliases": [
+    "Ooh la la",
+    "Oo la la"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ooh",
+   "aliases": [
+    "Oooh",
+    "Ooooh",
+    "Oo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gesundheit",
+   "aliases": [
+    "Bless you"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Encore",
+   "aliases": [
+    "Hear hear",
+    "Here here"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ahh-choo",
+   "aliases": [
+    "Achoo",
+    "Atishoo",
+    "Atchoo",
+    "A-choo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boo-hoo",
+   "aliases": [
+    "Waah",
+    "Wah",
+    "Sob"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gotcha",
+   "aliases": [
+    "Got ya",
+    "Gotchya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Touché",
+   "tier": 2
+  },
+  {
+   "answer": "Fore",
+   "aliases": [
+    "Timber",
+    "Heads up",
+    "Look out",
+    "Watch out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Help",
+   "aliases": [
+    "Mayday",
+    "SOS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cowabunga",
+   "tier": 2
+  },
+  {
+   "answer": "Shazam",
+   "aliases": [
+    "Abracadabra",
+    "Hocus pocus",
+    "Alakazam",
+    "Open sesame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Psst",
+   "aliases": [
+    "Pssst",
+    "Pst",
+    "Psssst"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiss",
+   "aliases": [
+    "Hisss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whee",
+   "aliases": [
+    "Wheee",
+    "Weee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ho hum",
+   "tier": 2
+  },
+  {
+   "answer": "Zzz",
+   "aliases": [
+    "Zzzz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egad",
+   "aliases": [
+    "Egads",
+    "Begad",
+    "By Jove",
+    "Good heavens",
+    "Heavens",
+    "Heavens above",
+    "Heavens to Betsy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lawks",
+   "aliases": [
+    "Lordy",
+    "Lawdy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fie",
+   "aliases": [
+    "Fie upon you",
+    "Pooh",
+    "Pooh-pooh",
+    "Fiddle-dee-dee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forsooth",
+   "aliases": [
+    "Prithee",
+    "Marry",
+    "Odds bodkins",
+    "Gramercy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huzza",
+   "tier": 3
+  },
+  {
+   "answer": "Hist",
+   "aliases": [
+    "Harken",
+    "Hark",
+    "Lo",
+    "Behold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tally-ho",
+   "aliases": [
+    "Halloo",
+    "View halloo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yoicks",
+   "tier": 3
+  },
+  {
+   "answer": "Pip pip",
+   "aliases": [
+    "Chin-chin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jolly good",
+   "aliases": [
+    "Righto",
+    "Rightio",
+    "Righty-o",
+    "Righty-ho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonzer",
+   "aliases": [
+    "Beauty",
+    "Bewdy",
+    "You beauty",
+    "Ripper",
+    "Grouse",
+    "Bottler",
+    "Bonza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fair dinkum",
+   "aliases": [
+    "Fair suck of the sav",
+    "Fair crack of the whip",
+    "Good on ya",
+    "Onya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hooroo",
+   "aliases": [
+    "Ooroo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coo-ee",
+   "aliases": [
+    "Cooey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hip hip",
+   "aliases": [
+    "Hip hip hip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tsk tsk",
+   "aliases": [
+    "Tut tut tut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ach",
+   "aliases": [
+    "Och",
+    "Och aye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oy vey",
+   "aliases": [
+    "Oy vay",
+    "Oi vey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ay caramba",
+   "aliases": [
+    "Ay",
+    "Ay ay ay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sacré bleu",
+   "aliases": [
+    "Zut",
+    "Zut alors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wunderbar",
+   "tier": 3
+  },
+  {
+   "answer": "Ole",
+   "tier": 3
+  },
+  {
+   "answer": "Kia ora",
+   "aliases": [
+    "Ka pai",
+    "Chur",
+    "Sweet as"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aloha",
+   "aliases": [
+    "Mahalo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hasta la vista",
+   "aliases": [
+    "Hasta luego"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gee willikers",
+   "aliases": [
+    "Jeepers willikers",
+    "Gee willickers",
+    "Willikers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jumping Jehoshaphat",
+   "aliases": [
+    "Great Scott",
+    "Holy cow",
+    "Holy moly",
+    "Holy mackerel",
+    "Holy smoke",
+    "Holy guacamole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golly gumdrops",
+   "aliases": [
+    "Gumdrops",
+    "Great balls of fire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Criminy",
+   "aliases": [
+    "Crikey Moses",
+    "Crumbs",
+    "Crivens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot diggity",
+   "aliases": [
+    "Hot diggity dog",
+    "Hot dog",
+    "Hot dawg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boo-yah",
+   "aliases": [
+    "Booya",
+    "Boom shakalaka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dagnabbit",
+   "aliases": [
+    "Consarn it",
+    "Dadgum",
+    "Doggone",
+    "Dang it"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goodness me",
+   "aliases": [
+    "My word",
+    "My goodness",
+    "Well I never",
+    "Fancy that"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bazinga",
+   "tier": 3
+  },
+  {
+   "answer": "Zoinks",
+   "aliases": [
+    "Jinkies",
+    "Ruh-roh",
+    "Scooby-dooby-doo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yabba dabba doo",
+   "tier": 3
+  },
+  {
+   "answer": "Excelsior",
+   "tier": 3
+  },
+  {
+   "answer": "Hubba hubba",
+   "tier": 3
+  },
+  {
+   "answer": "Ahoy-hoy",
+   "tier": 3
+  },
+  {
+   "answer": "Gangway",
+   "aliases": [
+    "Make way"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heigh-ho",
+   "aliases": [
+    "Hey-ho",
+    "Hi-ho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hey presto",
+   "aliases": [
+    "Hey nonny no",
+    "Hey nonny nonny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yo",
+   "aliases": [
+    "Yoo-hoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shoo",
+   "aliases": [
+    "Scat",
+    "Begone",
+    "Shoo fly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whoopsie-doodle",
+   "tier": 3
+  },
+  {
+   "answer": "Sheesh",
+   "aliases": [
+    "Jeepers peepers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hwæt",
+   "tier": 6,
+   "lore": "The very first word of the Old English poem Beowulf, a cry to grab the listeners' attention, often translated as \"Listen!\" or \"So!\"."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Exclamation mark",
+   "aliases": [
+    "Exclamation",
+    "Interjection",
+    "Word"
+   ],
+   "reason": "That is the name or the mark, not one of the words itself."
+  },
+  {
+   "answer": "Run",
+   "aliases": [
+    "Jump",
+    "Happy",
+    "Scared",
+    "Sad"
+   ],
+   "reason": "An ordinary word, not a cry you blurt out."
+  }
+ ],
+ "section": "Word play"
+}

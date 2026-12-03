@@ -1,0 +1,2446 @@
+{
+ "id": "finance-british-companies",
+ "text": "Name a company from the United Kingdom.",
+ "category": "misc",
+ "flavor": "Tea at four, even at four miles down. The deep keeps a stiff upper lip and a stiffer ledger.",
+ "rules": "Any company founded or headquartered in the UK, past or present, by its name or a famous brand of its own.",
+ "answers": [
+  {
+   "answer": "Rolls-Royce",
+   "aliases": [
+    "Rolls",
+    "Rolls-Royce Motor Cars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BP",
+   "aliases": [
+    "British Petroleum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tesco",
+   "aliases": [
+    "Tescos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marks & Spencer",
+   "aliases": [
+    "M&S",
+    "Marks & Sparks",
+    "Marks n Spencer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BBC",
+   "aliases": [
+    "British Broadcasting Corporation",
+    "Beeb"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "British Airways",
+   "aliases": [
+    "BA"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Virgin",
+   "aliases": [
+    "Virgin Group",
+    "Virgin Atlantic",
+    "Virgin Records"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cadbury",
+   "aliases": [
+    "Cadburys",
+    "Cadberry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "HSBC",
+   "tier": 1
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguar Land Rover",
+    "JLR",
+    "Jag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Land Rover",
+   "aliases": [
+    "Range Rover"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aston Martin",
+   "aliases": [
+    "Aston"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bentley",
+   "aliases": [
+    "Bently"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "McLaren",
+   "aliases": [
+    "McClaren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lotus",
+   "aliases": [
+    "Lotus Cars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mini",
+   "tier": 2
+  },
+  {
+   "answer": "MG",
+   "aliases": [
+    "Morris Garages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morgan",
+   "aliases": [
+    "Morgan Motor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triumph",
+   "aliases": [
+    "Triumph Motorcycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vauxhall",
+   "aliases": [
+    "Vauxhal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barclays",
+   "aliases": [
+    "Barclays Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lloyds",
+   "aliases": [
+    "Lloyds Bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "NatWest",
+   "aliases": [
+    "National Westminster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal Bank of Scotland",
+   "aliases": [
+    "RBS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Standard Chartered",
+   "tier": 2
+  },
+  {
+   "answer": "Prudential",
+   "aliases": [
+    "Pru"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aviva",
+   "aliases": [
+    "Norwich Union"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Legal & General",
+   "tier": 2
+  },
+  {
+   "answer": "Lloyd's of London",
+   "tier": 2
+  },
+  {
+   "answer": "London Stock Exchange",
+   "aliases": [
+    "LSE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shell",
+   "aliases": [
+    "Shell plc",
+    "Royal Dutch Shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unilever",
+   "aliases": [
+    "Lever Brothers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GSK",
+   "aliases": [
+    "GlaxoSmithKline",
+    "Glaxo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AstraZeneca",
+   "tier": 2
+  },
+  {
+   "answer": "Reckitt",
+   "aliases": [
+    "Reckitt Benckiser",
+    "Dettol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diageo",
+   "tier": 2
+  },
+  {
+   "answer": "Guinness",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Brewed in Dublin, Ireland, though its owner Diageo is based in London. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "BAE Systems",
+   "aliases": [
+    "British Aerospace",
+    "BAE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vodafone",
+   "aliases": [
+    "Vodaphone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BT",
+   "aliases": [
+    "British Telecom",
+    "British Telecommunications"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sky",
+   "aliases": [
+    "BSkyB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ITV",
+   "tier": 2
+  },
+  {
+   "answer": "Channel 4",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Mail",
+   "tier": 2
+  },
+  {
+   "answer": "Sainsbury's",
+   "aliases": [
+    "Sainsbury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asda",
+   "tier": 2
+  },
+  {
+   "answer": "Morrisons",
+   "tier": 2
+  },
+  {
+   "answer": "Waitrose",
+   "aliases": [
+    "John Lewis",
+    "John Lewis Partnership"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "aliases": [
+    "Boots the Chemist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Superdrug",
+   "tier": 2
+  },
+  {
+   "answer": "WHSmith",
+   "tier": 2
+  },
+  {
+   "answer": "Waterstones",
+   "tier": 2
+  },
+  {
+   "answer": "Argos",
+   "tier": 2
+  },
+  {
+   "answer": "Currys",
+   "aliases": [
+    "Currys PC World",
+    "Dixons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Primark",
+   "aliases": [
+    "Associated British Foods",
+    "ABF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Next",
+   "tier": 2
+  },
+  {
+   "answer": "Burberry",
+   "aliases": [
+    "Burbery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mulberry",
+   "tier": 2
+  },
+  {
+   "answer": "Paul Smith",
+   "tier": 2
+  },
+  {
+   "answer": "Ted Baker",
+   "tier": 2
+  },
+  {
+   "answer": "Barbour",
+   "tier": 2
+  },
+  {
+   "answer": "Hunter",
+   "aliases": [
+    "Hunter Boots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dr. Martens",
+   "aliases": [
+    "Doc Martens",
+    "Docs",
+    "DMs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clarks",
+   "aliases": [
+    "Clarks Shoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reebok",
+   "aliases": [
+    "J.W. Foster and Sons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbro",
+   "tier": 2
+  },
+  {
+   "answer": "Admiral",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Perry",
+   "tier": 2
+  },
+  {
+   "answer": "Ben Sherman",
+   "tier": 2
+  },
+  {
+   "answer": "Superdry",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Wills",
+   "tier": 2
+  },
+  {
+   "answer": "Topshop",
+   "tier": 2
+  },
+  {
+   "answer": "ASOS",
+   "tier": 3
+  },
+  {
+   "answer": "Boohoo",
+   "tier": 3
+  },
+  {
+   "answer": "Selfridges",
+   "tier": 2
+  },
+  {
+   "answer": "Harrods",
+   "tier": 2
+  },
+  {
+   "answer": "Liberty",
+   "aliases": [
+    "Liberty London"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fortnum & Mason",
+   "aliases": [
+    "Fortnums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twinings",
+   "tier": 2
+  },
+  {
+   "answer": "PG Tips",
+   "tier": 2
+  },
+  {
+   "answer": "Yorkshire Tea",
+   "aliases": [
+    "Taylors of Harrogate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tetley",
+   "tier": 3
+  },
+  {
+   "answer": "Typhoo",
+   "tier": 3
+  },
+  {
+   "answer": "McVitie's",
+   "aliases": [
+    "McVitie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walkers",
+   "aliases": [
+    "Walkers Crisps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bisto",
+   "tier": 3
+  },
+  {
+   "answer": "Marmite",
+   "tier": 2
+  },
+  {
+   "answer": "Branston",
+   "tier": 3
+  },
+  {
+   "answer": "HP Sauce",
+   "tier": 2
+  },
+  {
+   "answer": "Colman's",
+   "tier": 3
+  },
+  {
+   "answer": "Bird's",
+   "aliases": [
+    "Bird's Custard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tate & Lyle",
+   "aliases": [
+    "Lyle's Golden Syrup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robinsons",
+   "tier": 3
+  },
+  {
+   "answer": "Ribena",
+   "tier": 2
+  },
+  {
+   "answer": "Lucozade",
+   "tier": 2
+  },
+  {
+   "answer": "Irn-Bru",
+   "aliases": [
+    "Barr",
+    "AG Barr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vimto",
+   "tier": 3
+  },
+  {
+   "answer": "Fever-Tree",
+   "tier": 3
+  },
+  {
+   "answer": "Innocent",
+   "aliases": [
+    "Innocent Drinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gordon's",
+   "tier": 2
+  },
+  {
+   "answer": "Tanqueray",
+   "tier": 3
+  },
+  {
+   "answer": "Bombay Sapphire",
+   "tier": 3
+  },
+  {
+   "answer": "Beefeater",
+   "tier": 3
+  },
+  {
+   "answer": "Hendrick's",
+   "tier": 3
+  },
+  {
+   "answer": "Pimm's",
+   "tier": 3
+  },
+  {
+   "answer": "Johnnie Walker",
+   "aliases": [
+    "Johnny Walker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glenfiddich",
+   "tier": 3
+  },
+  {
+   "answer": "Greggs",
+   "tier": 2
+  },
+  {
+   "answer": "Pret A Manger",
+   "aliases": [
+    "Pret"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Costa Coffee",
+   "aliases": [
+    "Costa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wagamama",
+   "tier": 2
+  },
+  {
+   "answer": "Pizza Express",
+   "tier": 2
+  },
+  {
+   "answer": "Wetherspoon",
+   "aliases": [
+    "JD Wetherspoon",
+    "Spoons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whitbread",
+   "aliases": [
+    "Premier Inn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dyson",
+   "tier": 2
+  },
+  {
+   "answer": "Raleigh",
+   "tier": 2
+  },
+  {
+   "answer": "Brompton",
+   "tier": 2
+  },
+  {
+   "answer": "Arm",
+   "aliases": [
+    "ARM Holdings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raspberry Pi",
+   "tier": 3
+  },
+  {
+   "answer": "Sinclair",
+   "aliases": [
+    "Sinclair Research",
+    "ZX Spectrum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acorn",
+   "aliases": [
+    "Acorn Computers",
+    "BBC Micro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amstrad",
+   "tier": 3
+  },
+  {
+   "answer": "Psion",
+   "tier": 3
+  },
+  {
+   "answer": "Deliveroo",
+   "tier": 3
+  },
+  {
+   "answer": "Ocado",
+   "tier": 3
+  },
+  {
+   "answer": "Revolut",
+   "tier": 3
+  },
+  {
+   "answer": "Monzo",
+   "tier": 3
+  },
+  {
+   "answer": "Wise",
+   "aliases": [
+    "TransferWise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skyscanner",
+   "tier": 3
+  },
+  {
+   "answer": "Rightmove",
+   "tier": 3
+  },
+  {
+   "answer": "Just Eat",
+   "aliases": [
+    "Just Eat Takeaway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DeepMind",
+   "aliases": [
+    "Google DeepMind"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rockstar North",
+   "aliases": [
+    "DMA Design"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rare",
+   "aliases": [
+    "Rare Ltd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Codemasters",
+   "tier": 3
+  },
+  {
+   "answer": "Sports Interactive",
+   "tier": 3
+  },
+  {
+   "answer": "Frontier",
+   "aliases": [
+    "Frontier Developments"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Games Workshop",
+   "aliases": [
+    "Warhammer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hornby",
+   "tier": 3
+  },
+  {
+   "answer": "Meccano",
+   "tier": 3
+  },
+  {
+   "answer": "Airfix",
+   "tier": 3
+  },
+  {
+   "answer": "Corgi",
+   "tier": 3
+  },
+  {
+   "answer": "Matchbox",
+   "aliases": [
+    "Lesney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waddingtons",
+   "tier": 3
+  },
+  {
+   "answer": "Mamas & Papas",
+   "tier": 3
+  },
+  {
+   "answer": "Penguin Books",
+   "aliases": [
+    "Penguin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bloomsbury",
+   "tier": 3
+  },
+  {
+   "answer": "Pearson",
+   "tier": 3
+  },
+  {
+   "answer": "Oxford University Press",
+   "aliases": [
+    "OUP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge University Press",
+   "aliases": [
+    "CUP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Economist",
+   "tier": 3
+  },
+  {
+   "answer": "The Guardian",
+   "aliases": [
+    "Guardian Media Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Times",
+   "aliases": [
+    "The Sunday Times"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Financial Times",
+   "aliases": [
+    "FT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reuters",
+   "tier": 3
+  },
+  {
+   "answer": "Daily Mail",
+   "aliases": [
+    "DMGT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aardman",
+   "aliases": [
+    "Aardman Animations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EMI",
+   "tier": 3
+  },
+  {
+   "answer": "Marshall",
+   "aliases": [
+    "Marshall Amplification"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vox",
+   "tier": 3
+  },
+  {
+   "answer": "Orange Amplification",
+   "aliases": [
+    "Orange Amps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bowers & Wilkins",
+   "aliases": [
+    "B&W"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KEF",
+   "tier": 3
+  },
+  {
+   "answer": "Naim",
+   "tier": 3
+  },
+  {
+   "answer": "Cambridge Audio",
+   "tier": 3
+  },
+  {
+   "answer": "Wedgwood",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Doulton",
+   "tier": 3
+  },
+  {
+   "answer": "Denby",
+   "tier": 3
+  },
+  {
+   "answer": "Portmeirion",
+   "tier": 3
+  },
+  {
+   "answer": "Emma Bridgewater",
+   "tier": 3
+  },
+  {
+   "answer": "Cath Kidston",
+   "tier": 3
+  },
+  {
+   "answer": "Laura Ashley",
+   "tier": 3
+  },
+  {
+   "answer": "Habitat",
+   "tier": 3
+  },
+  {
+   "answer": "Lush",
+   "tier": 2
+  },
+  {
+   "answer": "The Body Shop",
+   "tier": 2
+  },
+  {
+   "answer": "Molton Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Jo Malone",
+   "tier": 3
+  },
+  {
+   "answer": "Penhaligon's",
+   "tier": 3
+  },
+  {
+   "answer": "Rimmel",
+   "tier": 3
+  },
+  {
+   "answer": "Charlotte Tilbury",
+   "tier": 3
+  },
+  {
+   "answer": "Rolex",
+   "aliases": [
+    "Wilsdorf and Davis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bremont",
+   "tier": 3
+  },
+  {
+   "answer": "Smiths",
+   "aliases": [
+    "Smiths Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wilkinson Sword",
+   "tier": 3
+  },
+  {
+   "answer": "JCB",
+   "aliases": [
+    "J.C. Bamford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rio Tinto",
+   "tier": 2
+  },
+  {
+   "answer": "Anglo American",
+   "tier": 3
+  },
+  {
+   "answer": "Centrica",
+   "aliases": [
+    "British Gas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Grid",
+   "tier": 3
+  },
+  {
+   "answer": "SSE",
+   "tier": 3
+  },
+  {
+   "answer": "Octopus Energy",
+   "aliases": [
+    "Octopus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thames Water",
+   "tier": 3
+  },
+  {
+   "answer": "Network Rail",
+   "tier": 3
+  },
+  {
+   "answer": "easyJet",
+   "tier": 2
+  },
+  {
+   "answer": "Jet2",
+   "aliases": [
+    "Jet2holidays"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virgin Trains",
+   "tier": 3
+  },
+  {
+   "answer": "Stagecoach",
+   "tier": 3
+  },
+  {
+   "answer": "FirstGroup",
+   "aliases": [
+    "First Bus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arriva",
+   "tier": 3
+  },
+  {
+   "answer": "National Express",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Cook",
+   "tier": 3
+  },
+  {
+   "answer": "P&O",
+   "aliases": [
+    "P&O Ferries",
+    "Peninsular and Oriental"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cunard",
+   "tier": 3
+  },
+  {
+   "answer": "Kwik Fit",
+   "tier": 3
+  },
+  {
+   "answer": "Halfords",
+   "tier": 3
+  },
+  {
+   "answer": "Wickes",
+   "tier": 3
+  },
+  {
+   "answer": "B&Q",
+   "tier": 3
+  },
+  {
+   "answer": "Homebase",
+   "tier": 3
+  },
+  {
+   "answer": "Screwfix",
+   "tier": 3
+  },
+  {
+   "answer": "Kingfisher plc",
+   "aliases": [
+    "Kingfisher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poundland",
+   "tier": 2
+  },
+  {
+   "answer": "Iceland",
+   "aliases": [
+    "Iceland Foods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Co-op",
+   "aliases": [
+    "The Co-operative",
+    "Co-operative Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Holland & Barrett",
+   "tier": 3
+  },
+  {
+   "answer": "JD Sports",
+   "aliases": [
+    "JD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports Direct",
+   "aliases": [
+    "Frasers Group",
+    "Frasers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House of Fraser",
+   "tier": 3
+  },
+  {
+   "answer": "Debenhams",
+   "tier": 3
+  },
+  {
+   "answer": "BHS",
+   "aliases": [
+    "British Home Stores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woolworths",
+   "aliases": [
+    "Woolies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mothercare",
+   "tier": 3
+  },
+  {
+   "answer": "HMV",
+   "tier": 3
+  },
+  {
+   "answer": "Hamleys",
+   "tier": 3
+  },
+  {
+   "answer": "Mappin & Webb",
+   "tier": 3
+  },
+  {
+   "answer": "Asprey",
+   "tier": 3
+  },
+  {
+   "answer": "Garrard",
+   "tier": 3
+  },
+  {
+   "answer": "Graff",
+   "tier": 3
+  },
+  {
+   "answer": "De Beers",
+   "tier": 3
+  },
+  {
+   "answer": "Jaeger",
+   "tier": 3
+  },
+  {
+   "answer": "Aquascutum",
+   "tier": 3
+  },
+  {
+   "answer": "Gieves & Hawkes",
+   "tier": 3
+  },
+  {
+   "answer": "Hackett",
+   "tier": 3
+  },
+  {
+   "answer": "Boden",
+   "tier": 3
+  },
+  {
+   "answer": "White Stuff",
+   "tier": 3
+  },
+  {
+   "answer": "FatFace",
+   "tier": 3
+  },
+  {
+   "answer": "Joules",
+   "tier": 3
+  },
+  {
+   "answer": "Hobbs",
+   "tier": 3
+  },
+  {
+   "answer": "Whistles",
+   "tier": 3
+  },
+  {
+   "answer": "Reiss",
+   "tier": 3
+  },
+  {
+   "answer": "AllSaints",
+   "tier": 3
+  },
+  {
+   "answer": "Karen Millen",
+   "tier": 3
+  },
+  {
+   "answer": "Monsoon",
+   "aliases": [
+    "Accessorize"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New Look",
+   "tier": 3
+  },
+  {
+   "answer": "River Island",
+   "tier": 3
+  },
+  {
+   "answer": "Matalan",
+   "tier": 3
+  },
+  {
+   "answer": "Peacocks",
+   "tier": 3
+  },
+  {
+   "answer": "George at Asda",
+   "aliases": [
+    "George"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rapha",
+   "tier": 3
+  },
+  {
+   "answer": "Belstaff",
+   "tier": 3
+  },
+  {
+   "answer": "Lyle & Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Pringle of Scotland",
+   "aliases": [
+    "Pringle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johnstons of Elgin",
+   "tier": 3
+  },
+  {
+   "answer": "Harris Tweed",
+   "tier": 3
+  },
+  {
+   "answer": "Church's",
+   "tier": 3
+  },
+  {
+   "answer": "Crockett & Jones",
+   "tier": 3
+  },
+  {
+   "answer": "Loake",
+   "tier": 3
+  },
+  {
+   "answer": "Grenson",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander McQueen",
+   "tier": 3
+  },
+  {
+   "answer": "Vivienne Westwood",
+   "tier": 3
+  },
+  {
+   "answer": "Stella McCartney",
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Beckham",
+   "tier": 3
+  },
+  {
+   "answer": "Anya Hindmarch",
+   "tier": 3
+  },
+  {
+   "answer": "Smythson",
+   "tier": 3
+  },
+  {
+   "answer": "Wilkin & Sons",
+   "aliases": [
+    "Tiptree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hartley's",
+   "tier": 3
+  },
+  {
+   "answer": "Robertson's",
+   "tier": 3
+  },
+  {
+   "answer": "Rowntree's",
+   "aliases": [
+    "Rowntree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terry's",
+   "aliases": [
+    "Terry's Chocolate Orange"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorntons",
+   "tier": 3
+  },
+  {
+   "answer": "Green & Black's",
+   "tier": 3
+  },
+  {
+   "answer": "Bassett's",
+   "aliases": [
+    "Liquorice Allsorts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maynards",
+   "tier": 3
+  },
+  {
+   "answer": "Fox's",
+   "aliases": [
+    "Fox's Biscuits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacob's",
+   "tier": 3
+  },
+  {
+   "answer": "Tunnock's",
+   "tier": 3
+  },
+  {
+   "answer": "Walkers Shortbread",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Kipling",
+   "tier": 3
+  },
+  {
+   "answer": "Warburtons",
+   "tier": 3
+  },
+  {
+   "answer": "Hovis",
+   "tier": 3
+  },
+  {
+   "answer": "Kingsmill",
+   "tier": 3
+  },
+  {
+   "answer": "Quorn",
+   "tier": 3
+  },
+  {
+   "answer": "Linda McCartney Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Bernard Matthews",
+   "tier": 3
+  },
+  {
+   "answer": "Richmond Sausages",
+   "aliases": [
+    "Richmond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ginsters",
+   "tier": 3
+  },
+  {
+   "answer": "Hula Hoops",
+   "aliases": [
+    "KP Snacks",
+    "KP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monster Munch",
+   "tier": 3
+  },
+  {
+   "answer": "Quavers",
+   "tier": 3
+  },
+  {
+   "answer": "Wotsits",
+   "tier": 3
+  },
+  {
+   "answer": "Skips",
+   "tier": 3
+  },
+  {
+   "answer": "Scampi Fries",
+   "tier": 3
+  },
+  {
+   "answer": "Tyrrells",
+   "tier": 3
+  },
+  {
+   "answer": "Fentimans",
+   "tier": 3
+  },
+  {
+   "answer": "Britvic",
+   "tier": 3
+  },
+  {
+   "answer": "Schweppes",
+   "tier": 3
+  },
+  {
+   "answer": "Bulmers",
+   "tier": 3
+  },
+  {
+   "answer": "Strongbow",
+   "tier": 3
+  },
+  {
+   "answer": "Thatchers",
+   "tier": 3
+  },
+  {
+   "answer": "Fuller's",
+   "tier": 3
+  },
+  {
+   "answer": "Greene King",
+   "tier": 3
+  },
+  {
+   "answer": "Bass",
+   "aliases": [
+    "Bass Brewery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newcastle Brown Ale",
+   "aliases": [
+    "Newcastle Brown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BrewDog",
+   "tier": 3
+  },
+  {
+   "answer": "Old Speckled Hen",
+   "tier": 3
+  },
+  {
+   "answer": "Boddingtons",
+   "tier": 3
+  },
+  {
+   "answer": "Tennent's",
+   "tier": 3
+  },
+  {
+   "answer": "Glenlivet",
+   "tier": 3
+  },
+  {
+   "answer": "Macallan",
+   "tier": 3
+  },
+  {
+   "answer": "Laphroaig",
+   "tier": 3
+  },
+  {
+   "answer": "Talisker",
+   "tier": 3
+  },
+  {
+   "answer": "Lagavulin",
+   "tier": 3
+  },
+  {
+   "answer": "Glenmorangie",
+   "tier": 3
+  },
+  {
+   "answer": "Famous Grouse",
+   "tier": 3
+  },
+  {
+   "answer": "Bell's",
+   "aliases": [
+    "Bells Whisky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chivas Regal",
+   "aliases": [
+    "Chivas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ballantine's",
+   "tier": 3
+  },
+  {
+   "answer": "Dewar's",
+   "tier": 3
+  },
+  {
+   "answer": "East India Company",
+   "aliases": [
+    "Honourable East India Company",
+    "EIC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hudson's Bay Company",
+   "aliases": [
+    "HBC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lloyd's Register",
+   "tier": 3
+  },
+  {
+   "answer": "Bank of England",
+   "tier": 3
+  },
+  {
+   "answer": "Coutts",
+   "tier": 3
+  },
+  {
+   "answer": "Hoare & Co",
+   "aliases": [
+    "C. Hoare & Co"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Child & Co",
+   "tier": 3
+  },
+  {
+   "answer": "Schroders",
+   "tier": 3
+  },
+  {
+   "answer": "N M Rothschild & Sons",
+   "aliases": [
+    "Rothschild"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barings",
+   "aliases": [
+    "Barings Bank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hargreaves Lansdown",
+   "tier": 3
+  },
+  {
+   "answer": "Nationwide",
+   "aliases": [
+    "Nationwide Building Society"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Halifax",
+   "tier": 3
+  },
+  {
+   "answer": "Abbey National",
+   "tier": 3
+  },
+  {
+   "answer": "TSB",
+   "tier": 3
+  },
+  {
+   "answer": "Metro Bank",
+   "tier": 3
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Starling Bank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virgin Money",
+   "tier": 3
+  },
+  {
+   "answer": "Admiral Group",
+   "tier": 3
+  },
+  {
+   "answer": "Direct Line",
+   "tier": 3
+  },
+  {
+   "answer": "Hiscox",
+   "tier": 3
+  },
+  {
+   "answer": "RSA Insurance",
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Group",
+   "tier": 3
+  },
+  {
+   "answer": "Experian",
+   "tier": 3
+  },
+  {
+   "answer": "RELX",
+   "aliases": [
+    "Reed Elsevier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "WPP",
+   "tier": 3
+  },
+  {
+   "answer": "Sage",
+   "aliases": [
+    "Sage Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Autonomy",
+   "tier": 3
+  },
+  {
+   "answer": "Darktrace",
+   "tier": 3
+  },
+  {
+   "answer": "Imagination Technologies",
+   "tier": 3
+  },
+  {
+   "answer": "Graphcore",
+   "tier": 3
+  },
+  {
+   "answer": "Wolfson Microelectronics",
+   "tier": 3
+  },
+  {
+   "answer": "Ferranti",
+   "tier": 3
+  },
+  {
+   "answer": "Marconi",
+   "tier": 3
+  },
+  {
+   "answer": "GEC",
+   "aliases": [
+    "General Electric Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plessey",
+   "tier": 3
+  },
+  {
+   "answer": "ICL",
+   "aliases": [
+    "International Computers Limited"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lyons",
+   "aliases": [
+    "J. Lyons",
+    "LEO computer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leyland",
+   "aliases": [
+    "British Leyland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Austin",
+   "tier": 3
+  },
+  {
+   "answer": "Morris",
+   "tier": 3
+  },
+  {
+   "answer": "Rover",
+   "tier": 3
+  },
+  {
+   "answer": "Hillman",
+   "tier": 3
+  },
+  {
+   "answer": "Humber",
+   "tier": 3
+  },
+  {
+   "answer": "Sunbeam",
+   "tier": 3
+  },
+  {
+   "answer": "Riley",
+   "tier": 3
+  },
+  {
+   "answer": "Wolseley",
+   "tier": 3
+  },
+  {
+   "answer": "Reliant",
+   "tier": 3
+  },
+  {
+   "answer": "TVR",
+   "tier": 3
+  },
+  {
+   "answer": "Caterham",
+   "tier": 3
+  },
+  {
+   "answer": "Ariel",
+   "tier": 3
+  },
+  {
+   "answer": "Noble",
+   "tier": 3
+  },
+  {
+   "answer": "Ginetta",
+   "tier": 3
+  },
+  {
+   "answer": "Bristol Cars",
+   "tier": 3
+  },
+  {
+   "answer": "AC Cars",
+   "tier": 3
+  },
+  {
+   "answer": "Jensen",
+   "tier": 3
+  },
+  {
+   "answer": "De Havilland",
+   "tier": 3
+  },
+  {
+   "answer": "Supermarine",
+   "tier": 3
+  },
+  {
+   "answer": "Hawker",
+   "aliases": [
+    "Hawker Siddeley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Avro",
+   "tier": 3
+  },
+  {
+   "answer": "Vickers",
+   "tier": 3
+  },
+  {
+   "answer": "Short Brothers",
+   "aliases": [
+    "Shorts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westland",
+   "tier": 3
+  },
+  {
+   "answer": "Bristol Aeroplane Company",
+   "tier": 3
+  },
+  {
+   "answer": "Handley Page",
+   "tier": 3
+  },
+  {
+   "answer": "Sopwith",
+   "tier": 3
+  },
+  {
+   "answer": "Norton",
+   "tier": 3
+  },
+  {
+   "answer": "BSA",
+   "aliases": [
+    "Birmingham Small Arms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Enfield",
+   "tier": 3
+  },
+  {
+   "answer": "Brough Superior",
+   "tier": 3
+  },
+  {
+   "answer": "Vincent",
+   "aliases": [
+    "Vincent HRD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matchless",
+   "tier": 3
+  },
+  {
+   "answer": "Velocette",
+   "tier": 3
+  },
+  {
+   "answer": "Moulton",
+   "tier": 3
+  },
+  {
+   "answer": "Pashley",
+   "tier": 3
+  },
+  {
+   "answer": "Dawes",
+   "tier": 3
+  },
+  {
+   "answer": "Boardman",
+   "tier": 3
+  },
+  {
+   "answer": "Hope",
+   "aliases": [
+    "Hope Technology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunspel",
+   "tier": 3
+  },
+  {
+   "answer": "John Smedley",
+   "tier": 3
+  },
+  {
+   "answer": "Turnbull & Asser",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Tyrwhitt",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Pink",
+   "tier": 3
+  },
+  {
+   "answer": "Hawes & Curtis",
+   "tier": 3
+  },
+  {
+   "answer": "Lock & Co",
+   "aliases": [
+    "Lock & Co Hatters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swaine Adeney Brigg",
+   "tier": 3
+  },
+  {
+   "answer": "Brigg",
+   "aliases": [
+    "Brigg umbrellas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fox Umbrellas",
+   "tier": 3
+  },
+  {
+   "answer": "Globe-Trotter",
+   "tier": 3
+  },
+  {
+   "answer": "Ettinger",
+   "tier": 3
+  },
+  {
+   "answer": "Tanner Krolle",
+   "tier": 3
+  },
+  {
+   "answer": "Halcyon Days",
+   "tier": 3
+  },
+  {
+   "answer": "Spode",
+   "tier": 3
+  },
+  {
+   "answer": "Minton",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Crown Derby",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Worcester",
+   "tier": 3
+  },
+  {
+   "answer": "Moorcroft",
+   "tier": 3
+  },
+  {
+   "answer": "Burleigh",
+   "tier": 3
+  },
+  {
+   "answer": "Aga",
+   "tier": 3
+  },
+  {
+   "answer": "Rayburn",
+   "tier": 3
+  },
+  {
+   "answer": "Morphy Richards",
+   "tier": 3
+  },
+  {
+   "answer": "Russell Hobbs",
+   "tier": 3
+  },
+  {
+   "answer": "Kenwood",
+   "aliases": [
+    "Kenwood Chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swan",
+   "tier": 3
+  },
+  {
+   "answer": "Vax",
+   "tier": 3
+  },
+  {
+   "answer": "Henry",
+   "aliases": [
+    "Numatic",
+    "Henry Hoover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hotpoint",
+   "tier": 3
+  },
+  {
+   "answer": "Belling",
+   "tier": 3
+  },
+  {
+   "answer": "Stannah",
+   "tier": 3
+  },
+  {
+   "answer": "Ronseal",
+   "tier": 3
+  },
+  {
+   "answer": "Dulux",
+   "aliases": [
+    "ICI",
+    "Imperial Chemical Industries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Farrow & Ball",
+   "tier": 3
+  },
+  {
+   "answer": "Crown Paints",
+   "aliases": [
+    "Crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pilkington",
+   "tier": 3
+  },
+  {
+   "answer": "Tarmac",
+   "tier": 3
+  },
+  {
+   "answer": "Balfour Beatty",
+   "tier": 3
+  },
+  {
+   "answer": "Laing O'Rourke",
+   "tier": 3
+  },
+  {
+   "answer": "Taylor Wimpey",
+   "aliases": [
+    "Wimpey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barratt",
+   "aliases": [
+    "Barratt Homes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Persimmon",
+   "tier": 3
+  },
+  {
+   "answer": "Berkeley Group",
+   "tier": 3
+  },
+  {
+   "answer": "British Land",
+   "tier": 3
+  },
+  {
+   "answer": "Land Securities",
+   "aliases": [
+    "Landsec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Savills",
+   "tier": 3
+  },
+  {
+   "answer": "Knight Frank",
+   "tier": 3
+  },
+  {
+   "answer": "Foxtons",
+   "tier": 3
+  },
+  {
+   "answer": "Zoopla",
+   "tier": 3
+  },
+  {
+   "answer": "Auto Trader",
+   "tier": 3
+  },
+  {
+   "answer": "Moneysupermarket",
+   "tier": 3
+  },
+  {
+   "answer": "Compare the Market",
+   "tier": 3
+  },
+  {
+   "answer": "Confused.com",
+   "tier": 3
+  },
+  {
+   "answer": "Gumtree",
+   "tier": 3
+  },
+  {
+   "answer": "Moonpig",
+   "tier": 3
+  },
+  {
+   "answer": "Funky Pigeon",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Chocolat",
+   "tier": 3
+  },
+  {
+   "answer": "Charbonnel et Walker",
+   "tier": 3
+  },
+  {
+   "answer": "Montezuma's",
+   "tier": 3
+  },
+  {
+   "answer": "Whittard",
+   "aliases": [
+    "Whittard of Chelsea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clipper",
+   "aliases": [
+    "Clipper Teas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pukka",
+   "aliases": [
+    "Pukka Herbs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teapigs",
+   "tier": 3
+  },
+  {
+   "answer": "Ringtons",
+   "tier": 3
+  },
+  {
+   "answer": "Bettys",
+   "aliases": [
+    "Bettys and Taylors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Patisserie Valerie",
+   "tier": 3
+  },
+  {
+   "answer": "Leon",
+   "tier": 3
+  },
+  {
+   "answer": "Itsu",
+   "tier": 3
+  },
+  {
+   "answer": "Wasabi",
+   "tier": 3
+  },
+  {
+   "answer": "Yo! Sushi",
+   "tier": 3
+  },
+  {
+   "answer": "Byron",
+   "tier": 3
+  },
+  {
+   "answer": "GBK",
+   "aliases": [
+    "Gourmet Burger Kitchen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prezzo",
+   "tier": 3
+  },
+  {
+   "answer": "Zizzi",
+   "tier": 3
+  },
+  {
+   "answer": "ASK Italian",
+   "tier": 3
+  },
+  {
+   "answer": "Bella Italia",
+   "tier": 3
+  },
+  {
+   "answer": "Harvester",
+   "tier": 3
+  },
+  {
+   "answer": "Toby Carvery",
+   "tier": 3
+  },
+  {
+   "answer": "Little Chef",
+   "tier": 3
+  },
+  {
+   "answer": "Wimpy",
+   "tier": 3
+  },
+  {
+   "answer": "Upper Crust",
+   "tier": 3
+  },
+  {
+   "answer": "Caffè Nero",
+   "tier": 3
+  },
+  {
+   "answer": "Black Sheep Coffee",
+   "tier": 3
+  },
+  {
+   "answer": "Whitechapel Bell Foundry",
+   "tier": 4
+  },
+  {
+   "answer": "John Brooke & Sons",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Mint",
+   "tier": 4
+  },
+  {
+   "answer": "Berry Bros. & Rudd",
+   "aliases": [
+    "Berry Bros"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Floris",
+   "tier": 4
+  },
+  {
+   "answer": "James Smith & Sons",
+   "aliases": [
+    "James Smith umbrellas"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shepherd Neame",
+   "aliases": [
+    "Shepherd Neame Brewery"
+   ],
+   "tier": 6,
+   "lore": "A Kent brewer founded in 1698 that calls itself Britain's oldest brewer. It still uses water from an artesian well beneath the brewery."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Heinz",
+   "aliases": [
+    "Kellogg's",
+    "Coca-Cola",
+    "McDonald's"
+   ],
+   "reason": "An American company, not a British one."
+  },
+  {
+   "answer": "Nestlé",
+   "aliases": [
+    "Lindt",
+    "Swatch"
+   ],
+   "reason": "A Swiss company, not a British one."
+  },
+  {
+   "answer": "Britain",
+   "aliases": [
+    "England",
+    "London",
+    "Plc",
+    "Limited",
+    "Ltd"
+   ],
+   "reason": "A place or a word on a company name. Which company?"
+  }
+ ],
+ "section": "Companies"
+}

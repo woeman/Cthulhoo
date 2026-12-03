@@ -1,0 +1,367 @@
+{
+ "id": "law-nz-prime-ministers",
+ "text": "Name a Prime Minister (or Premier) of New Zealand.",
+ "category": "history",
+ "flavor": "Across the ditch and down a bit further. The Beehive has a twin on the seabed, and it hums.",
+ "rules": "Anyone who has led a New Zealand government, as Premier or Prime Minister, by surname or full name.",
+ "answers": [
+  {
+   "answer": "Jacinda Ardern",
+   "aliases": [
+    "Ardern",
+    "Jacinda",
+    "Jacinda Arden",
+    "Jacinta Ardern",
+    "Jacinda Adern"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "John Key",
+   "aliases": [
+    "Key",
+    "Sir John Key",
+    "Jon Key"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Helen Clark",
+   "aliases": [
+    "Clark",
+    "Helen Clarke"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Christopher Luxon",
+   "aliases": [
+    "Luxon",
+    "Chris Luxon",
+    "Christopher Luxton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chris Hipkins",
+   "aliases": [
+    "Hipkins",
+    "Chippy",
+    "Chris Hipkens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "David Lange",
+   "aliases": [
+    "Lange",
+    "David Longy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bill English",
+   "aliases": [
+    "English",
+    "Sir Bill English"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jenny Shipley",
+   "aliases": [
+    "Shipley",
+    "Jenny Shipely"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jim Bolger",
+   "aliases": [
+    "Bolger",
+    "Jim Bolgar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Muldoon",
+   "aliases": [
+    "Muldoon",
+    "Rob Muldoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norman Kirk",
+   "aliases": [
+    "Kirk",
+    "Big Norm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keith Holyoake",
+   "aliases": [
+    "Holyoake",
+    "Kiwi Keith"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Joseph Savage",
+   "aliases": [
+    "Savage",
+    "Mickey Savage",
+    "Michael Savage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Seddon",
+   "aliases": [
+    "Seddon",
+    "King Dick",
+    "Dick Seddon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mike Moore",
+   "aliases": [
+    "Moore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geoffrey Palmer",
+   "aliases": [
+    "Palmer",
+    "Sir Geoffrey Palmer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Fraser",
+   "aliases": [
+    "Fraser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill Rowling",
+   "aliases": [
+    "Rowling",
+    "Wallace Rowling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sidney Holland",
+   "aliases": [
+    "Holland",
+    "Sid Holland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter Nash",
+   "aliases": [
+    "Nash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack Marshall",
+   "aliases": [
+    "Marshall",
+    "John Marshall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Massey",
+   "aliases": [
+    "Massey",
+    "Bill Massey",
+    "Farmer Bill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Ward",
+   "aliases": [
+    "Sir Joseph Ward"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gordon Coates",
+   "aliases": [
+    "Coates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Forbes",
+   "aliases": [
+    "Forbes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Francis Bell",
+   "aliases": [
+    "Sir Francis Bell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Mackenzie",
+   "aliases": [
+    "Sir Thomas Mackenzie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Hall-Jones",
+   "aliases": [
+    "Hall-Jones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Ballance",
+   "aliases": [
+    "Ballance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Stout",
+   "aliases": [
+    "Sir Robert Stout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harry Atkinson",
+   "aliases": [
+    "Sir Harry Atkinson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Hall",
+   "aliases": [
+    "Sir John Hall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Grey",
+   "aliases": [
+    "Sir George Grey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Julius Vogel",
+   "aliases": [
+    "Vogel",
+    "Sir Julius Vogel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Pollen",
+   "aliases": [
+    "Pollen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Waterhouse",
+   "aliases": [
+    "Waterhouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Fox",
+   "aliases": [
+    "Fox",
+    "Sir William Fox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward Stafford",
+   "aliases": [
+    "Stafford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alfred Domett",
+   "aliases": [
+    "Domett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frederick Whitaker",
+   "aliases": [
+    "Whitaker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frederick Weld",
+   "aliases": [
+    "Weld"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Sewell",
+   "aliases": [
+    "Sewell"
+   ],
+   "tier": 6,
+   "lore": "Usually counted as the first premier of New Zealand, in 1856. His government lasted only about two weeks."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Winston Peters",
+   "aliases": [
+    "Judith Collins",
+    "Phil Goff",
+    "Don Brash",
+    "Andrew Little",
+    "Simon Bridges",
+    "David Seymour"
+   ],
+   "reason": "A party leader, never Prime Minister."
+  },
+  {
+   "answer": "Ernest Rutherford",
+   "aliases": [
+    "Edmund Hillary",
+    "Kate Sheppard"
+   ],
+   "reason": "A famous New Zealander, never Prime Minister."
+  },
+  {
+   "answer": "Prime Minister",
+   "aliases": [
+    "Premier",
+    "Governor-General",
+    "King",
+    "Kiwi"
+   ],
+   "reason": "The title, not the person. Which one?"
+  }
+ ],
+ "section": "Government"
+}

@@ -1,0 +1,1265 @@
+{
+ "id": "law-australian-premiers",
+ "text": "Name a Premier of an Australian state (or a territory Chief Minister).",
+ "category": "history",
+ "flavor": "Six states, two territories, and one more parliament below the reef where nobody ever calls an election.",
+ "rules": "Anyone who has been Premier of an Australian state or colony, or Chief Minister of the NT or ACT, by surname or full name.",
+ "answers": [
+  {
+   "answer": "Daniel Andrews",
+   "aliases": [
+    "Dan Andrews",
+    "Andrews",
+    "Daniel Andrew"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gladys Berejiklian",
+   "aliases": [
+    "Berejiklian",
+    "Gladys",
+    "Gladys Berejiklan",
+    "Gladys Berijiklian"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Annastacia Palaszczuk",
+   "aliases": [
+    "Palaszczuk",
+    "Annastacia",
+    "Anastasia Palaszczuk",
+    "Annastacia Palaszuk",
+    "Palaszcuk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mark McGowan",
+   "aliases": [
+    "McGowan",
+    "Mark McGowen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chris Minns",
+   "aliases": [
+    "Minns",
+    "Chris Mins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jacinta Allan",
+   "aliases": [
+    "Allan",
+    "Jacinta Allen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peter Malinauskas",
+   "aliases": [
+    "Malinauskas",
+    "Peter Mali",
+    "Peter Malinaskas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Joh Bjelke-Petersen",
+   "aliases": [
+    "Bjelke-Petersen",
+    "Joh",
+    "Sir Joh",
+    "Jo Bjelke-Petersen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bob Carr",
+   "aliases": [
+    "Carr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dominic Perrottet",
+   "aliases": [
+    "Perrottet",
+    "Dom Perrottet",
+    "Dominic Perrotet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jeff Kennett",
+   "aliases": [
+    "Kennett",
+    "Jeff Kennet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steven Miles",
+   "aliases": [
+    "Miles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David Crisafulli",
+   "aliases": [
+    "Crisafulli",
+    "David Crisafuli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mike Baird",
+   "aliases": [
+    "Baird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barry O'Farrell",
+   "aliases": [
+    "O'Farrell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kristina Keneally",
+   "aliases": [
+    "Keneally",
+    "Kristina Kenneally"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Morris Iemma",
+   "aliases": [
+    "Iemma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nathan Rees",
+   "aliases": [
+    "Rees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neville Wran",
+   "aliases": [
+    "Wran"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nick Greiner",
+   "aliases": [
+    "Greiner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Brumby",
+   "aliases": [
+    "Brumby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steve Bracks",
+   "aliases": [
+    "Bracks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ted Baillieu",
+   "aliases": [
+    "Baillieu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Denis Napthine",
+   "aliases": [
+    "Napthine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joan Kirner",
+   "aliases": [
+    "Kirner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Bolte",
+   "aliases": [
+    "Bolte",
+    "Sir Henry Bolte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Campbell Newman",
+   "aliases": [
+    "Newman",
+    "Can-do Campbell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anna Bligh",
+   "aliases": [
+    "Bligh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Beattie",
+   "aliases": [
+    "Beattie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wayne Goss",
+   "aliases": [
+    "Goss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steven Marshall",
+   "tier": 2
+  },
+  {
+   "answer": "Jay Weatherill",
+   "aliases": [
+    "Weatherill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mike Rann",
+   "aliases": [
+    "Rann"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Don Dunstan",
+   "aliases": [
+    "Dunstan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thomas Playford",
+   "aliases": [
+    "Tom Playford",
+    "Sir Thomas Playford",
+    "Playford"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colin Barnett",
+   "aliases": [
+    "Barnett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geoff Gallop",
+   "aliases": [
+    "Gallop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alan Carpenter",
+   "aliases": [
+    "Carpenter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carmen Lawrence",
+   "aliases": [
+    "Lawrence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brian Burke",
+   "aliases": [
+    "Burke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richard Court",
+   "aliases": [
+    "Court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Court",
+   "aliases": [
+    "Sir Charles Court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roger Cook",
+   "tier": 2
+  },
+  {
+   "answer": "Jeremy Rockliff",
+   "aliases": [
+    "Rockliff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peter Gutwein",
+   "aliases": [
+    "Gutwein"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Will Hodgman",
+   "aliases": [
+    "Hodgman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lara Giddings",
+   "aliases": [
+    "Giddings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Lennon",
+   "aliases": [
+    "Lennon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jim Bacon",
+   "aliases": [
+    "Bacon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Henry Parkes",
+   "aliases": [
+    "Sir Henry Parkes",
+    "Parkes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Lang",
+   "aliases": [
+    "Lang",
+    "The Big Fella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joseph Lyons",
+   "aliases": [
+    "Joe Lyons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Andrew Barr",
+   "aliases": [
+    "Barr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katy Gallagher",
+   "aliases": [
+    "Gallagher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Michael Gunner",
+   "aliases": [
+    "Gunner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lia Finocchiaro",
+   "aliases": [
+    "Finocchiaro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Askin",
+   "aliases": [
+    "Bob Askin",
+    "Askin",
+    "Sir Robert Askin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Fahey",
+   "aliases": [
+    "Fahey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barrie Unsworth",
+   "aliases": [
+    "Unsworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eric Willis",
+   "aliases": [
+    "Willis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tom Lewis",
+   "aliases": [
+    "Thomas Lewis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack Renshaw",
+   "aliases": [
+    "Renshaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bob Heffron",
+   "aliases": [
+    "Robert Heffron",
+    "Heffron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Cahill",
+   "aliases": [
+    "Joe Cahill",
+    "Cahill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James McGirr",
+   "aliases": [
+    "McGirr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William McKell",
+   "aliases": [
+    "McKell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Mair",
+   "aliases": [
+    "Mair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bertram Stevens",
+   "aliases": [
+    "Stevens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Bavin",
+   "aliases": [
+    "Bavin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Fuller",
+   "aliases": [
+    "Sir George Fuller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Dooley",
+   "aliases": [
+    "Dooley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Storey",
+   "aliases": [
+    "Storey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Holman",
+   "aliases": [
+    "Holman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James McGowen",
+   "aliases": [
+    "McGowen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Carruthers",
+   "aliases": [
+    "Carruthers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Reid",
+   "aliases": [
+    "Reid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Robertson",
+   "aliases": [
+    "Sir John Robertson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Martin",
+   "aliases": [
+    "Sir James Martin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Cowper",
+   "aliases": [
+    "Cowper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Cain",
+   "aliases": [
+    "John Cain Jr",
+    "John Cain Sr",
+    "Cain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lindsay Thompson",
+   "aliases": [
+    "Thompson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rupert Hamer",
+   "aliases": [
+    "Dick Hamer",
+    "Hamer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albert Dunstan",
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Hollway",
+   "aliases": [
+    "Hollway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John McDonald",
+   "aliases": [
+    "Sir John McDonald"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Haines",
+   "aliases": [
+    "Haines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Graham Berry",
+   "aliases": [
+    "Berry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Service",
+   "tier": 3
+  },
+  {
+   "answer": "Duncan Gillies",
+   "aliases": [
+    "Gillies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Turner",
+   "aliases": [
+    "Sir George Turner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Bent",
+   "aliases": [
+    "Bent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Murray",
+   "aliases": [
+    "Murray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harry Lawson",
+   "aliases": [
+    "Lawson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rob Borbidge",
+   "aliases": [
+    "Borbidge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Russell Cooper",
+   "aliases": [
+    "Cooper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mike Ahern",
+   "aliases": [
+    "Ahern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Nicklin",
+   "aliases": [
+    "Nicklin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jack Pizzey",
+   "aliases": [
+    "Pizzey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gordon Chalk",
+   "aliases": [
+    "Chalk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vince Gair",
+   "aliases": [
+    "Gair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ned Hanlon",
+   "aliases": [
+    "Hanlon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "William Forgan Smith",
+   "aliases": [
+    "Forgan Smith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Moore",
+   "aliases": [
+    "Moore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William McCormack",
+   "aliases": [
+    "McCormack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ted Theodore",
+   "aliases": [
+    "Theodore",
+    "Edward Theodore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "T. J. Ryan",
+   "aliases": [
+    "Thomas Ryan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Digby Denham",
+   "aliases": [
+    "Denham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Philp",
+   "aliases": [
+    "Philp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Griffith",
+   "aliases": [
+    "Griffith",
+    "Sir Samuel Griffith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas McIlwraith",
+   "aliases": [
+    "McIlwraith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Herbert",
+   "aliases": [
+    "Herbert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anderson Dawson",
+   "aliases": [
+    "Dawson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rob Kerin",
+   "aliases": [
+    "Kerin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Olsen",
+   "aliases": [
+    "Olsen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dean Brown",
+   "tier": 3
+  },
+  {
+   "answer": "Lynn Arnold",
+   "aliases": [
+    "Arnold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Bannon",
+   "aliases": [
+    "Bannon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Tonkin",
+   "tier": 3
+  },
+  {
+   "answer": "Des Corcoran",
+   "aliases": [
+    "Corcoran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steele Hall",
+   "aliases": [
+    "Hall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Walsh",
+   "aliases": [
+    "Walsh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Kingston",
+   "aliases": [
+    "Kingston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Richard Butler",
+   "aliases": [
+    "Butler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lionel Hill",
+   "aliases": [
+    "Hill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Verran",
+   "aliases": [
+    "Verran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tom Price",
+   "aliases": [
+    "Thomas Price"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Downer",
+   "aliases": [
+    "Downer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Tonkin",
+   "tier": 3
+  },
+  {
+   "answer": "David Brand",
+   "aliases": [
+    "Brand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bert Hawke",
+   "aliases": [
+    "Albert Hawke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ross McLarty",
+   "aliases": [
+    "McLarty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Willcock",
+   "aliases": [
+    "Willcock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip Collier",
+   "aliases": [
+    "Collier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Mitchell",
+   "aliases": [
+    "Mitchell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ray O'Connor",
+   "aliases": [
+    "O'Connor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peter Dowding",
+   "aliases": [
+    "Dowding"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Forrest",
+   "aliases": [
+    "Sir John Forrest",
+    "Forrest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Scaddan",
+   "aliases": [
+    "Scaddan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Wilson",
+   "aliases": [
+    "Wilson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Walter James",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Rundle",
+   "aliases": [
+    "Rundle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ray Groom",
+   "aliases": [
+    "Groom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michael Field",
+   "aliases": [
+    "Field"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robin Gray",
+   "aliases": [
+    "Gray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harry Holgate",
+   "aliases": [
+    "Holgate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doug Lowe",
+   "aliases": [
+    "Lowe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bill Neilson",
+   "aliases": [
+    "Neilson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eric Reece",
+   "aliases": [
+    "Reece"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angus Bethune",
+   "aliases": [
+    "Bethune"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Cosgrove",
+   "aliases": [
+    "Cosgrove"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albert Ogilvie",
+   "aliases": [
+    "Ogilvie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Earle",
+   "aliases": [
+    "Earle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elliott Lewis",
+   "tier": 3
+  },
+  {
+   "answer": "Edward Braddon",
+   "aliases": [
+    "Braddon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Bartlett",
+   "aliases": [
+    "Bartlett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Natasha Fyles",
+   "aliases": [
+    "Fyles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eva Lawler",
+   "aliases": [
+    "Lawler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adam Giles",
+   "aliases": [
+    "Giles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terry Mills",
+   "aliases": [
+    "Mills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Henderson",
+   "aliases": [
+    "Henderson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clare Martin",
+   "tier": 3
+  },
+  {
+   "answer": "Denis Burke",
+   "tier": 3
+  },
+  {
+   "answer": "Shane Stone",
+   "aliases": [
+    "Stone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marshall Perron",
+   "aliases": [
+    "Perron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steve Hatton",
+   "aliases": [
+    "Hatton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ian Tuxworth",
+   "aliases": [
+    "Tuxworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paul Everingham",
+   "aliases": [
+    "Everingham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jon Stanhope",
+   "aliases": [
+    "Stanhope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gary Humphries",
+   "aliases": [
+    "Humphries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kate Carnell",
+   "aliases": [
+    "Carnell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosemary Follett",
+   "aliases": [
+    "Follett"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trevor Kaine",
+   "aliases": [
+    "Kaine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stuart Donaldson",
+   "aliases": [
+    "Sir Stuart Donaldson"
+   ],
+   "tier": 6,
+   "lore": "The first Premier of New South Wales, in 1856. His government lasted less than three months."
+  },
+  {
+   "answer": "Boyle Travers Finniss",
+   "aliases": [
+    "Boyle Finniss",
+    "Finniss"
+   ],
+   "tier": 6,
+   "lore": "South Australia's first Premier, in 1857. Years earlier he had helped Colonel William Light survey the site of Adelaide."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Robert Menzies",
+   "aliases": [
+    "Bob Hawke",
+    "John Howard",
+    "Anthony Albanese",
+    "Paul Keating",
+    "Kevin Rudd",
+    "Gough Whitlam",
+    "Scott Morrison"
+   ],
+   "reason": "A Prime Minister who was never a state Premier."
+  },
+  {
+   "answer": "Clover Moore",
+   "aliases": [
+    "Lord Mayor",
+    "Mayor",
+    "Governor",
+    "Premier"
+   ],
+   "reason": "A mayor, a governor or a title. Which Premier?"
+  }
+ ],
+ "section": "Government"
+}

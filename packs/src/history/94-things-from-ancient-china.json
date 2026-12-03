@@ -1,0 +1,1528 @@
+{
+ "id": "history-things-from-ancient-china",
+ "text": "Name something from ancient or imperial China that is not a dynasty.",
+ "category": "history",
+ "flavor": "Jade, silk and temple smoke. A dragon once slept in every river here, and some swam all the way down.",
+ "rules": "Any real invention, building, object, custom, idea, place or person from China before 1912, but not a dynasty's name.",
+ "answers": [
+  {
+   "answer": "Great Wall of China",
+   "aliases": [
+    "Great Wall"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Terracotta Army",
+   "aliases": [
+    "Terracotta Warriors",
+    "Terracotta Soldiers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silk",
+   "aliases": [
+    "Silkworm",
+    "Silk making"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paper",
+   "aliases": [
+    "Papermaking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gunpowder",
+   "aliases": [
+    "Black powder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Compass",
+   "aliases": [
+    "Magnetic compass",
+    "South-pointing spoon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Forbidden City",
+   "aliases": [
+    "Palace Museum",
+    "Imperial Palace"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fireworks",
+   "aliases": [
+    "Firecrackers"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kung fu",
+   "aliases": [
+    "Martial arts",
+    "Wushu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Confucius",
+   "aliases": [
+    "Kong Fuzi",
+    "Kongzi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Printing",
+   "aliases": [
+    "Woodblock printing",
+    "Movable type",
+    "Block printing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Porcelain",
+   "aliases": [
+    "China",
+    "Fine china",
+    "Ming vase",
+    "Ming vases"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tea",
+   "aliases": [
+    "Tea drinking",
+    "Green tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chopsticks",
+   "tier": 2
+  },
+  {
+   "answer": "Kite",
+   "aliases": [
+    "Kites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abacus",
+   "aliases": [
+    "Suanpan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silk Road",
+   "aliases": [
+    "Silk Route"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Canal",
+   "tier": 2
+  },
+  {
+   "answer": "Emperor",
+   "aliases": [
+    "Son of Heaven",
+    "Huangdi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Qin Shi Huang",
+   "aliases": [
+    "First Emperor",
+    "Shi Huangdi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kublai Khan",
+   "aliases": [
+    "Khubilai Khan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Genghis Khan",
+   "tier": 2
+  },
+  {
+   "answer": "Empress Wu",
+   "aliases": [
+    "Wu Zetian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Empress Dowager Cixi",
+   "aliases": [
+    "Cixi",
+    "Tzu Hsi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puyi",
+   "aliases": [
+    "Last Emperor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zheng He",
+   "aliases": [
+    "Cheng Ho",
+    "Treasure fleet",
+    "Treasure ships"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marco Polo",
+   "tier": 2
+  },
+  {
+   "answer": "Sun Tzu",
+   "aliases": [
+    "Sunzi",
+    "The Art of War"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laozi",
+   "aliases": [
+    "Lao Tzu",
+    "Tao Te Ching",
+    "Daodejing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Confucianism",
+   "tier": 2
+  },
+  {
+   "answer": "Taoism",
+   "aliases": [
+    "Daoism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yin and yang",
+   "aliases": [
+    "Yin yang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calligraphy",
+   "aliases": [
+    "Chinese calligraphy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese characters",
+   "aliases": [
+    "Hanzi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jade",
+   "tier": 2
+  },
+  {
+   "answer": "Junk",
+   "aliases": [
+    "Junk ship",
+    "Chinese junk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pagoda",
+   "aliases": [
+    "Pagodas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Chinese dragon",
+    "Dragon dance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion dance",
+   "tier": 2
+  },
+  {
+   "answer": "Lantern",
+   "aliases": [
+    "Lanterns",
+    "Lantern Festival"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese New Year",
+   "aliases": [
+    "Spring Festival",
+    "Lunar New Year"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese zodiac",
+   "aliases": [
+    "Zodiac animals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon Boat Festival",
+   "aliases": [
+    "Dragon boat",
+    "Dragon boats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acupuncture",
+   "tier": 2
+  },
+  {
+   "answer": "Tai chi",
+   "aliases": [
+    "Taiji",
+    "Tai chi chuan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaolin Temple",
+   "aliases": [
+    "Shaolin",
+    "Shaolin monks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandarin",
+   "aliases": [
+    "Mandarins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Imperial examinations",
+   "aliases": [
+    "Civil service exams",
+    "Keju"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opium Wars",
+   "aliases": [
+    "Opium War"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxer Rebellion",
+   "aliases": [
+    "Boxers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mahjong",
+   "aliases": [
+    "Mahjongg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Go",
+   "aliases": [
+    "Weiqi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tangram",
+   "aliases": [
+    "Tangrams"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow",
+   "tier": 2
+  },
+  {
+   "answer": "Seismograph",
+   "aliases": [
+    "Zhang Heng's seismoscope",
+    "Earthquake detector"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella",
+   "aliases": [
+    "Paper umbrella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paper money",
+   "aliases": [
+    "Banknotes",
+    "Jiaozi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noodles",
+   "tier": 2
+  },
+  {
+   "answer": "Rice",
+   "tier": 2
+  },
+  {
+   "answer": "Cheongsam",
+   "aliases": [
+    "Qipao"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hanfu",
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Folding fan",
+    "Paper fan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gong",
+   "aliases": [
+    "Gongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Erhu",
+   "aliases": [
+    "Guzheng",
+    "Pipa",
+    "Guqin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peking Opera",
+   "aliases": [
+    "Beijing Opera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shadow puppets",
+   "aliases": [
+    "Shadow puppetry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wok",
+   "tier": 2
+  },
+  {
+   "answer": "Dim sum",
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong",
+   "tier": 2
+  },
+  {
+   "answer": "Beijing",
+   "aliases": [
+    "Peking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xi'an",
+   "aliases": [
+    "Chang'an"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanjing",
+   "aliases": [
+    "Nanking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luoyang",
+   "tier": 2
+  },
+  {
+   "answer": "Kaifeng",
+   "tier": 2
+  },
+  {
+   "answer": "Hangzhou",
+   "tier": 2
+  },
+  {
+   "answer": "Temple of Heaven",
+   "tier": 2
+  },
+  {
+   "answer": "Summer Palace",
+   "aliases": [
+    "Old Summer Palace",
+    "Yuanmingyuan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ming Tombs",
+   "tier": 2
+  },
+  {
+   "answer": "Yellow River",
+   "aliases": [
+    "Huang He"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yangtze",
+   "aliases": [
+    "Yangtze River",
+    "Chang Jiang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossbow",
+   "aliases": [
+    "Repeating crossbow",
+    "Chu-ko-nu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire lance",
+   "tier": 3
+  },
+  {
+   "answer": "Rocket",
+   "aliases": [
+    "Rockets",
+    "Fire arrow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cast iron",
+   "aliases": [
+    "Blast furnace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rudder",
+   "aliases": [
+    "Sternpost rudder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watertight compartments",
+   "tier": 3
+  },
+  {
+   "answer": "Stirrup",
+   "aliases": [
+    "Stirrups"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horse collar",
+   "tier": 3
+  },
+  {
+   "answer": "Seed drill",
+   "tier": 3
+  },
+  {
+   "answer": "Iron plough",
+   "aliases": [
+    "Moldboard plough"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chain pump",
+   "aliases": [
+    "Square-pallet chain pump"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suspension bridge",
+   "aliases": [
+    "Anji Bridge",
+    "Zhaozhou Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Su Song's clock",
+   "aliases": [
+    "Astronomical clock tower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Armillary sphere",
+   "tier": 3
+  },
+  {
+   "answer": "Oracle bones",
+   "aliases": [
+    "Oracle bone script"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bronze ding",
+   "aliases": [
+    "Ding",
+    "Bronze vessels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bianzhong",
+   "aliases": [
+    "Bronze bells",
+    "Marquis Yi bells"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jade burial suit",
+   "aliases": [
+    "Jade suit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady Dai",
+   "aliases": [
+    "Xin Zhui",
+    "Mawangdui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sanxingdui",
+   "aliases": [
+    "Sanxingdui bronze masks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banpo",
+   "tier": 3
+  },
+  {
+   "answer": "Anyang",
+   "aliases": [
+    "Yinxu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dunhuang",
+   "aliases": [
+    "Mogao Caves",
+    "Mogao Grottoes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diamond Sutra",
+   "tier": 3
+  },
+  {
+   "answer": "Longmen Grottoes",
+   "aliases": [
+    "Longmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yungang Grottoes",
+   "aliases": [
+    "Yungang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leshan Giant Buddha",
+   "aliases": [
+    "Leshan Buddha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dujiangyan",
+   "tier": 3
+  },
+  {
+   "answer": "Lingqu Canal",
+   "aliases": [
+    "Lingqu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jiayuguan",
+   "aliases": [
+    "Jiayu Pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shanhaiguan",
+   "aliases": [
+    "Shanhai Pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Badaling",
+   "tier": 3
+  },
+  {
+   "answer": "Mutianyu",
+   "tier": 3
+  },
+  {
+   "answer": "Pingyao",
+   "tier": 3
+  },
+  {
+   "answer": "Suzhou",
+   "aliases": [
+    "Suzhou gardens",
+    "Humble Administrator's Garden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yuan Ming Yuan bronze heads",
+   "aliases": [
+    "Zodiac heads"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mausoleum of the First Emperor",
+   "aliases": [
+    "Qin Shi Huang's tomb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gaozu",
+   "aliases": [
+    "Liu Bang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emperor Wu of Han",
+   "aliases": [
+    "Han Wudi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taizong",
+   "aliases": [
+    "Emperor Taizong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yongle Emperor",
+   "aliases": [
+    "Yongle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangxi Emperor",
+   "aliases": [
+    "Kangxi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qianlong Emperor",
+   "aliases": [
+    "Qianlong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hongwu Emperor",
+   "aliases": [
+    "Zhu Yuanzhang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cao Cao",
+   "tier": 3
+  },
+  {
+   "answer": "Liu Bei",
+   "tier": 3
+  },
+  {
+   "answer": "Zhuge Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Guan Yu",
+   "tier": 3
+  },
+  {
+   "answer": "Sima Qian",
+   "aliases": [
+    "Records of the Grand Historian",
+    "Shiji"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ban Zhao",
+   "tier": 3
+  },
+  {
+   "answer": "Cai Lun",
+   "tier": 3
+  },
+  {
+   "answer": "Bi Sheng",
+   "tier": 3
+  },
+  {
+   "answer": "Zhang Heng",
+   "tier": 3
+  },
+  {
+   "answer": "Shen Kuo",
+   "tier": 3
+  },
+  {
+   "answer": "Zu Chongzhi",
+   "tier": 3
+  },
+  {
+   "answer": "Hua Tuo",
+   "tier": 3
+  },
+  {
+   "answer": "Li Bai",
+   "aliases": [
+    "Li Po"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Du Fu",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Wei",
+   "tier": 3
+  },
+  {
+   "answer": "Su Shi",
+   "aliases": [
+    "Su Dongpo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Li Qingzhao",
+   "tier": 3
+  },
+  {
+   "answer": "Wang Xizhi",
+   "tier": 3
+  },
+  {
+   "answer": "Mencius",
+   "aliases": [
+    "Mengzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mozi",
+   "tier": 3
+  },
+  {
+   "answer": "Zhuangzi",
+   "aliases": [
+    "Chuang Tzu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Han Feizi",
+   "aliases": [
+    "Legalism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xuanzang",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Xiuquan",
+   "aliases": [
+    "Taiping Rebellion",
+    "Taiping"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lin Zexu",
+   "tier": 3
+  },
+  {
+   "answer": "Yue Fei",
+   "tier": 3
+  },
+  {
+   "answer": "Mulan",
+   "aliases": [
+    "Hua Mulan"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "She comes from an old ballad and may never have lived, but the deep salutes her. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Xi Shi",
+   "tier": 3
+  },
+  {
+   "answer": "Four Great Inventions",
+   "tier": 3
+  },
+  {
+   "answer": "Analects",
+   "tier": 3
+  },
+  {
+   "answer": "I Ching",
+   "aliases": [
+    "Book of Changes",
+    "Yijing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Journey to the West",
+   "tier": 3
+  },
+  {
+   "answer": "Romance of the Three Kingdoms",
+   "aliases": [
+    "Three Kingdoms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dream of the Red Chamber",
+   "tier": 3
+  },
+  {
+   "answer": "Water Margin",
+   "tier": 3
+  },
+  {
+   "answer": "Feng shui",
+   "tier": 3
+  },
+  {
+   "answer": "Qi",
+   "aliases": [
+    "Chi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ancestor worship",
+   "aliases": [
+    "Ancestor veneration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Filial piety",
+   "tier": 3
+  },
+  {
+   "answer": "Mandate of Heaven",
+   "tier": 3
+  },
+  {
+   "answer": "Jinshi",
+   "tier": 3
+  },
+  {
+   "answer": "Hanlin Academy",
+   "tier": 3
+  },
+  {
+   "answer": "Dragon Throne",
+   "tier": 3
+  },
+  {
+   "answer": "Jade Seal",
+   "aliases": [
+    "Heirloom Seal of the Realm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imperial yellow",
+   "tier": 3
+  },
+  {
+   "answer": "Kowtow",
+   "tier": 3
+  },
+  {
+   "answer": "Queue",
+   "aliases": [
+    "Pigtail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tang poetry",
+   "tier": 3
+  },
+  {
+   "answer": "Celadon",
+   "tier": 3
+  },
+  {
+   "answer": "Blue and white porcelain",
+   "aliases": [
+    "Blue and white"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jingdezhen",
+   "tier": 3
+  },
+  {
+   "answer": "Lacquer",
+   "aliases": [
+    "Lacquerware"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cloisonné",
+   "tier": 3
+  },
+  {
+   "answer": "Ink and wash",
+   "aliases": [
+    "Ink painting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Along the River During the Qingming Festival",
+   "aliases": [
+    "Qingming scroll"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ru ware",
+   "tier": 3
+  },
+  {
+   "answer": "Tea horse road",
+   "tier": 3
+  },
+  {
+   "answer": "Canton system",
+   "aliases": [
+    "Thirteen Factories"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mooncake",
+   "aliases": [
+    "Mooncakes",
+    "Mid-Autumn Festival"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qingming",
+   "aliases": [
+    "Tomb-sweeping Day"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hutong",
+   "aliases": [
+    "Hutongs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siheyuan",
+   "aliases": [
+    "Courtyard house"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tulou",
+   "tier": 3
+  },
+  {
+   "answer": "Bao",
+   "aliases": [
+    "Baozi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peking duck",
+   "tier": 3
+  },
+  {
+   "answer": "Tofu",
+   "aliases": [
+    "Bean curd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soy sauce",
+   "tier": 3
+  },
+  {
+   "answer": "Lychee",
+   "tier": 3
+  },
+  {
+   "answer": "Han Xin",
+   "tier": 4
+  },
+  {
+   "answer": "Xiang Yu",
+   "tier": 4
+  },
+  {
+   "answer": "Wang Mang",
+   "tier": 4
+  },
+  {
+   "answer": "Ban Chao",
+   "tier": 4
+  },
+  {
+   "answer": "Zhang Qian",
+   "tier": 4
+  },
+  {
+   "answer": "Faxian",
+   "aliases": [
+    "Fa Hsien"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yixing",
+   "tier": 4
+  },
+  {
+   "answer": "Guo Shoujing",
+   "tier": 4
+  },
+  {
+   "answer": "Huang Daopo",
+   "tier": 4
+  },
+  {
+   "answer": "Song Yingxing",
+   "aliases": [
+    "Tiangong Kaiwu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lu Yu",
+   "aliases": [
+    "Classic of Tea"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Xu Xiake",
+   "tier": 4
+  },
+  {
+   "answer": "Gu Kaizhi",
+   "tier": 4
+  },
+  {
+   "answer": "Wu Daozi",
+   "tier": 4
+  },
+  {
+   "answer": "Zhang Zeduan",
+   "tier": 4
+  },
+  {
+   "answer": "Emperor Huizong",
+   "aliases": [
+    "Huizong"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fu Hao",
+   "tier": 4
+  },
+  {
+   "answer": "Shang Yang",
+   "tier": 4
+  },
+  {
+   "answer": "Li Si",
+   "tier": 4
+  },
+  {
+   "answer": "Meng Tian",
+   "tier": 4
+  },
+  {
+   "answer": "Zhao Kuangyin",
+   "aliases": [
+    "Taizu of Song"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Empress Lü",
+   "aliases": [
+    "Lü Zhi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shangguan Wan'er",
+   "tier": 4
+  },
+  {
+   "answer": "Yang Guifei",
+   "tier": 4
+  },
+  {
+   "answer": "Wen Cheng",
+   "aliases": [
+    "Princess Wencheng"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lu Ban",
+   "tier": 4
+  },
+  {
+   "answer": "Bian Que",
+   "tier": 4
+  },
+  {
+   "answer": "Zhenmushou",
+   "aliases": [
+    "Tomb guardian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flying Horse of Gansu",
+   "aliases": [
+    "Galloping Horse"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liangzhu jade",
+   "aliases": [
+    "Cong",
+    "Bi disc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Erlitou",
+   "tier": 4
+  },
+  {
+   "answer": "Hongshan culture",
+   "aliases": [
+    "Hongshan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Yangshao culture",
+   "aliases": [
+    "Yangshao"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Longshan culture",
+   "aliases": [
+    "Longshan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Liangzhu",
+   "tier": 4
+  },
+  {
+   "answer": "Jiahu flutes",
+   "aliases": [
+    "Jiahu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mawangdui silk texts",
+   "tier": 4
+  },
+  {
+   "answer": "Guodian bamboo slips",
+   "aliases": [
+    "Bamboo slips"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Qin bamboo slips",
+   "aliases": [
+    "Shuihudi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kaogongji",
+   "tier": 4
+  },
+  {
+   "answer": "Nine Chapters",
+   "aliases": [
+    "Nine Chapters on the Mathematical Art"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zhoubi Suanjing",
+   "tier": 4
+  },
+  {
+   "answer": "Wujing Zongyao",
+   "tier": 4
+  },
+  {
+   "answer": "Huolongjing",
+   "tier": 4
+  },
+  {
+   "answer": "Mengxi Bitan",
+   "aliases": [
+    "Dream Pool Essays"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bencao Gangmu",
+   "aliases": [
+    "Compendium of Materia Medica",
+    "Li Shizhen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Suanchou",
+   "aliases": [
+    "Counting rods"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Gnomon",
+   "aliases": [
+    "Guibiao"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Liubo",
+   "tier": 5
+  },
+  {
+   "answer": "Touhu",
+   "tier": 5
+  },
+  {
+   "answer": "Jianzi",
+   "aliases": [
+    "Shuttlecock kicking"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cuju",
+   "tier": 6,
+   "lore": "An ancient kicking game played with a stuffed leather ball, which FIFA has called the earliest form of football. Han soldiers trained with it."
+  },
+  {
+   "answer": "Changxin Palace Lamp",
+   "aliases": [
+    "Changxin lamp"
+   ],
+   "tier": 6,
+   "lore": "A gilded bronze lamp over 2,000 years old, shaped as a kneeling servant. Smoke rises up her hollow sleeve and into her body, keeping the room clean."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ming",
+   "aliases": [
+    "Qing",
+    "Han",
+    "Tang",
+    "Song",
+    "Shang",
+    "Zhou",
+    "Qin",
+    "Yuan",
+    "Sui",
+    "Xia",
+    "Jin"
+   ],
+   "reason": "A dynasty. The deep wants anything else from those years."
+  },
+  {
+   "answer": "Chinese",
+   "aliases": [
+    "Ancient China",
+    "People's Republic of China",
+    "PRC"
+   ],
+   "reason": "Something from it, please."
+  },
+  {
+   "answer": "Mao Zedong",
+   "aliases": [
+    "Mao",
+    "Chairman Mao",
+    "Deng Xiaoping",
+    "Sun Yat-sen",
+    "Bruce Lee",
+    "Jackie Chan"
+   ],
+   "reason": "A real Chinese figure, but from after 1912, not imperial times."
+  },
+  {
+   "answer": "Fortune cookie",
+   "aliases": [
+    "Fortune cookies",
+    "Chop suey",
+    "General Tso's chicken"
+   ],
+   "reason": "Invented much later, and mostly in America."
+  },
+  {
+   "answer": "Samurai",
+   "aliases": [
+    "Ninja",
+    "Origami",
+    "Geisha",
+    "Kimono"
+   ],
+   "reason": "That is from Japan, not China."
+  }
+ ],
+ "section": "Ancient worlds"
+}

@@ -1,0 +1,1540 @@
+{
+ "id": "languages-irregular-verbs",
+ "text": "Name an irregular English verb, like go and went.",
+ "category": "language",
+ "flavor": "Sink, sank, sunk. The deep conjugates that one every day, and never gets it wrong.",
+ "rules": "Any English verb whose past tense or past participle doesn't simply add -ed. Give any form of it.",
+ "answers": [
+  {
+   "answer": "Go",
+   "aliases": [
+    "Went",
+    "Gone",
+    "Goes",
+    "Wennt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Be",
+   "aliases": [
+    "Was",
+    "Were",
+    "Been",
+    "Am",
+    "Is",
+    "Are"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Have",
+   "aliases": [
+    "Had",
+    "Has"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Do",
+   "aliases": [
+    "Did",
+    "Done",
+    "Does"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eat",
+   "aliases": [
+    "Ate",
+    "Eaten",
+    "Eated",
+    "Eatten"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Run",
+   "aliases": [
+    "Ran",
+    "Runned"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "See",
+   "aliases": [
+    "Saw",
+    "Seen",
+    "Seed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swim",
+   "aliases": [
+    "Swam",
+    "Swum",
+    "Swimmed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sing",
+   "aliases": [
+    "Sang",
+    "Sung",
+    "Singed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drink",
+   "aliases": [
+    "Drank",
+    "Drunk",
+    "Drinked"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Come",
+   "aliases": [
+    "Came",
+    "Comed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Take",
+   "aliases": [
+    "Took",
+    "Taken",
+    "Taked"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Give",
+   "aliases": [
+    "Gave",
+    "Given",
+    "Gived"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Write",
+   "aliases": [
+    "Wrote",
+    "Written",
+    "Writed",
+    "Writen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Break",
+   "aliases": [
+    "Broke",
+    "Broken",
+    "Breaked"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flew",
+    "Flown",
+    "Flyed",
+    "Flied"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Buy",
+   "aliases": [
+    "Bought",
+    "Buyed",
+    "Bougt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Think",
+   "aliases": [
+    "Thought",
+    "Thinked",
+    "Thougt"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Catch",
+   "aliases": [
+    "Caught",
+    "Catched",
+    "Cought"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teach",
+   "aliases": [
+    "Taught",
+    "Teached",
+    "Tought"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bring",
+   "aliases": [
+    "Brought",
+    "Bringed",
+    "Brang",
+    "Brung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make",
+   "aliases": [
+    "Made"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Say",
+   "aliases": [
+    "Said",
+    "Sayed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Get",
+   "aliases": [
+    "Got",
+    "Gotten",
+    "Getted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Know",
+   "aliases": [
+    "Knew",
+    "Known",
+    "Knowed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Find",
+   "aliases": [
+    "Found",
+    "Finded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tell",
+   "aliases": [
+    "Told",
+    "Telled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleep",
+   "aliases": [
+    "Slept",
+    "Sleeped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Keep",
+   "aliases": [
+    "Kept",
+    "Keeped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feel",
+   "aliases": [
+    "Felt",
+    "Feeled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leave",
+   "aliases": [
+    "Left",
+    "Leaved"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meet",
+   "aliases": [
+    "Met",
+    "Meeted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sit",
+   "aliases": [
+    "Sat",
+    "Sitted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stand",
+   "aliases": [
+    "Stood",
+    "Standed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Understand",
+   "aliases": [
+    "Understood",
+    "Understanded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hear",
+   "aliases": [
+    "Heard",
+    "Heared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lose",
+   "aliases": [
+    "Lost",
+    "Losed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pay",
+   "aliases": [
+    "Paid",
+    "Payed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Send",
+   "aliases": [
+    "Sent",
+    "Sended"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spend",
+   "aliases": [
+    "Spent",
+    "Spended"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Build",
+   "aliases": [
+    "Built",
+    "Builded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lend",
+   "aliases": [
+    "Lent",
+    "Lended"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bend",
+   "aliases": [
+    "Bent",
+    "Bended"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hold",
+   "aliases": [
+    "Held",
+    "Holded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fight",
+   "aliases": [
+    "Fought",
+    "Fighted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seek",
+   "aliases": [
+    "Sought",
+    "Seeked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sell",
+   "aliases": [
+    "Sold",
+    "Selled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Win",
+   "aliases": [
+    "Won",
+    "Winned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Begin",
+   "aliases": [
+    "Began",
+    "Begun",
+    "Beginned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ring",
+   "aliases": [
+    "Rang",
+    "Rung",
+    "Ringed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrink",
+   "aliases": [
+    "Shrank",
+    "Shrunk",
+    "Shrinked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sink",
+   "aliases": [
+    "Sank",
+    "Sunk",
+    "Sinked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spring",
+   "aliases": [
+    "Sprang",
+    "Sprung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stink",
+   "aliases": [
+    "Stank",
+    "Stunk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Choose",
+   "aliases": [
+    "Chose",
+    "Chosen",
+    "Choosed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freeze",
+   "aliases": [
+    "Froze",
+    "Frozen",
+    "Freezed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speak",
+   "aliases": [
+    "Spoke",
+    "Spoken",
+    "Speaked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steal",
+   "aliases": [
+    "Stole",
+    "Stolen",
+    "Stealed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wake",
+   "aliases": [
+    "Woke",
+    "Woken",
+    "Waked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drive",
+   "aliases": [
+    "Drove",
+    "Driven",
+    "Drived"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ride",
+   "aliases": [
+    "Rode",
+    "Ridden",
+    "Rided"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rise",
+   "aliases": [
+    "Rose",
+    "Risen",
+    "Rised"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hide",
+   "aliases": [
+    "Hid",
+    "Hidden",
+    "Hided"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bite",
+   "aliases": [
+    "Bit",
+    "Bitten",
+    "Bited"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forget",
+   "aliases": [
+    "Forgot",
+    "Forgotten",
+    "Forgetted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forgive",
+   "aliases": [
+    "Forgave",
+    "Forgiven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throw",
+   "aliases": [
+    "Threw",
+    "Thrown",
+    "Throwed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grow",
+   "aliases": [
+    "Grew",
+    "Grown",
+    "Growed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blow",
+   "aliases": [
+    "Blew",
+    "Blown",
+    "Blowed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Draw",
+   "aliases": [
+    "Drew",
+    "Drawn",
+    "Drawed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Show",
+   "aliases": [
+    "Showed",
+    "Shown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wear",
+   "aliases": [
+    "Wore",
+    "Worn",
+    "Weared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tear",
+   "aliases": [
+    "Tore",
+    "Torn",
+    "Teared"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swear",
+   "aliases": [
+    "Swore",
+    "Sworn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Bore",
+    "Borne",
+    "Born"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fall",
+   "aliases": [
+    "Fell",
+    "Fallen",
+    "Falled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shake",
+   "aliases": [
+    "Shook",
+    "Shaken",
+    "Shaked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forsake",
+   "aliases": [
+    "Forsook",
+    "Forsaken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lie",
+   "aliases": [
+    "Lay",
+    "Lain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laid",
+   "tier": 2
+  },
+  {
+   "answer": "Dig",
+   "aliases": [
+    "Dug",
+    "Digged"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stick",
+   "aliases": [
+    "Stuck",
+    "Sticked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strike",
+   "aliases": [
+    "Struck",
+    "Stricken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swing",
+   "aliases": [
+    "Swung",
+    "Swinged"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hang",
+   "aliases": [
+    "Hung",
+    "Hanged"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cling",
+   "aliases": [
+    "Clung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sting",
+   "aliases": [
+    "Stung",
+    "Stinged"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fling",
+   "aliases": [
+    "Flung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spin",
+   "aliases": [
+    "Spun",
+    "Spinned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Put",
+   "aliases": [
+    "Putted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cut",
+   "aliases": [
+    "Cutted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hit",
+   "aliases": [
+    "Hitted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Let",
+   "aliases": [
+    "Letted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Set",
+   "tier": 2
+  },
+  {
+   "answer": "Shut",
+   "aliases": [
+    "Shutted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hurt",
+   "aliases": [
+    "Hurted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cost",
+   "aliases": [
+    "Costed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quit",
+   "aliases": [
+    "Quitted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spread",
+   "aliases": [
+    "Spreaded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burst",
+   "aliases": [
+    "Bursted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Read",
+   "aliases": [
+    "Readed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lead",
+   "aliases": [
+    "Led",
+    "Leaded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feed",
+   "aliases": [
+    "Fed",
+    "Feeded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bleed",
+   "aliases": [
+    "Bled",
+    "Bleeded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breed",
+   "aliases": [
+    "Bred"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flee",
+   "aliases": [
+    "Fled",
+    "Fleed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoot",
+   "aliases": [
+    "Shot",
+    "Shooted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light",
+   "aliases": [
+    "Lit",
+    "Lighted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slide",
+   "aliases": [
+    "Slid",
+    "Slided"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mean",
+   "aliases": [
+    "Meant",
+    "Meaned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deal",
+   "aliases": [
+    "Dealt",
+    "Dealed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dream",
+   "aliases": [
+    "Dreamt",
+    "Dreamed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Learn",
+   "aliases": [
+    "Learnt",
+    "Learned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burn",
+   "aliases": [
+    "Burnt",
+    "Burned"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spell",
+   "aliases": [
+    "Spelt",
+    "Spelled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smell",
+   "aliases": [
+    "Smelt",
+    "Smelled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spill",
+   "aliases": [
+    "Spilt",
+    "Spilled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spoil",
+   "aliases": [
+    "Spoilt",
+    "Spoiled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kneel",
+   "aliases": [
+    "Knelt",
+    "Kneeled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leap",
+   "aliases": [
+    "Leapt",
+    "Leaped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Creep",
+   "aliases": [
+    "Crept",
+    "Creeped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweep",
+   "aliases": [
+    "Swept",
+    "Sweeped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weep",
+   "aliases": [
+    "Wept",
+    "Weeped"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweat",
+   "tier": 2
+  },
+  {
+   "answer": "Become",
+   "aliases": [
+    "Became",
+    "Becomed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Overcome",
+   "aliases": [
+    "Overcame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Undo",
+   "aliases": [
+    "Undid",
+    "Undone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Withdraw",
+   "aliases": [
+    "Withdrew",
+    "Withdrawn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mistake",
+   "aliases": [
+    "Mistook",
+    "Mistaken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Undertake",
+   "aliases": [
+    "Undertook",
+    "Undertaken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Overtake",
+   "aliases": [
+    "Overtook",
+    "Overtaken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bet",
+   "aliases": [
+    "Betted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wind",
+   "aliases": [
+    "Wound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grind",
+   "aliases": [
+    "Ground"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bind",
+   "aliases": [
+    "Bound"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weave",
+   "aliases": [
+    "Wove",
+    "Woven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beat",
+   "aliases": [
+    "Beaten"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bid",
+   "aliases": [
+    "Bade",
+    "Bidden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slay",
+   "aliases": [
+    "Slew",
+    "Slain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tread",
+   "aliases": [
+    "Trod",
+    "Trodden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thrive",
+   "aliases": [
+    "Throve",
+    "Thriven",
+    "Thrived"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strive",
+   "aliases": [
+    "Strove",
+    "Striven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dive",
+   "aliases": [
+    "Dove",
+    "Dived"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sneak",
+   "aliases": [
+    "Snuck",
+    "Sneaked"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shine",
+   "aliases": [
+    "Shone",
+    "Shined"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Awake",
+   "aliases": [
+    "Awoke",
+    "Awoken"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arise",
+   "aliases": [
+    "Arose",
+    "Arisen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forbid",
+   "aliases": [
+    "Forbade",
+    "Forbidden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Foresee",
+   "aliases": [
+    "Foresaw",
+    "Foreseen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sew",
+   "aliases": [
+    "Sewed",
+    "Sewn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sow",
+   "aliases": [
+    "Sowed",
+    "Sown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mow",
+   "aliases": [
+    "Mowed",
+    "Mown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sawed",
+   "aliases": [
+    "Sawn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swell",
+   "aliases": [
+    "Swelled",
+    "Swollen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prove",
+   "aliases": [
+    "Proved",
+    "Proven"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stride",
+   "aliases": [
+    "Strode",
+    "Stridden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String",
+   "aliases": [
+    "Strung"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slink",
+   "aliases": [
+    "Slunk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smite",
+   "aliases": [
+    "Smote",
+    "Smitten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleave",
+   "aliases": [
+    "Clove",
+    "Cleft",
+    "Cloven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shear",
+   "aliases": [
+    "Sheared",
+    "Shorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hew",
+   "aliases": [
+    "Hewed",
+    "Hewn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rend",
+   "aliases": [
+    "Rent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gird",
+   "aliases": [
+    "Girt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geld",
+   "aliases": [
+    "Gelt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wring",
+   "aliases": [
+    "Wrung"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sling",
+   "aliases": [
+    "Slung"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spit",
+   "aliases": [
+    "Spat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knit",
+   "tier": 3
+  },
+  {
+   "answer": "Alight",
+   "aliases": [
+    "Alit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abide",
+   "aliases": [
+    "Abode"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beseech",
+   "aliases": [
+    "Besought"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Behold",
+   "aliases": [
+    "Beheld"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beget",
+   "aliases": [
+    "Begot",
+    "Begotten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forswear",
+   "aliases": [
+    "Forswore",
+    "Forsworn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outdo",
+   "aliases": [
+    "Outdid",
+    "Outdone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broadcast",
+   "tier": 3
+  },
+  {
+   "answer": "Forecast",
+   "tier": 3
+  },
+  {
+   "answer": "Upset",
+   "tier": 3
+  },
+  {
+   "answer": "Shed",
+   "tier": 3
+  },
+  {
+   "answer": "Slit",
+   "tier": 3
+  },
+  {
+   "answer": "Split",
+   "tier": 3
+  },
+  {
+   "answer": "Thrust",
+   "tier": 3
+  },
+  {
+   "answer": "Cast",
+   "tier": 3
+  },
+  {
+   "answer": "Rid",
+   "tier": 3
+  },
+  {
+   "answer": "Wed",
+   "tier": 3
+  },
+  {
+   "answer": "Bust",
+   "tier": 3
+  },
+  {
+   "answer": "Plead",
+   "aliases": [
+    "Pled"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dwell",
+   "aliases": [
+    "Dwelt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speed",
+   "aliases": [
+    "Sped"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stave",
+   "aliases": [
+    "Stove"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heave",
+   "aliases": [
+    "Hove"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shrive",
+   "aliases": [
+    "Shrove",
+    "Shriven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wit",
+   "aliases": [
+    "Wist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seethe",
+   "aliases": [
+    "Sod",
+    "Sodden"
+   ],
+   "tier": 6,
+   "lore": "Seethe once meant to boil, and its old past forms were sod and sodden; sodden survives today for anything soaked through."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Walk",
+   "aliases": [
+    "Walked",
+    "Jump",
+    "Jumped",
+    "Play",
+    "Played",
+    "Talk",
+    "Talked"
+   ],
+   "reason": "Regular as clockwork: it just adds -ed."
+  }
+ ],
+ "section": "Word play"
+}

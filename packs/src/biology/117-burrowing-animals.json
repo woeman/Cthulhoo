@@ -1,0 +1,808 @@
+{
+ "id": "biology-burrowing-animals",
+ "text": "Name an animal that digs a burrow or lives underground.",
+ "category": "nature",
+ "flavor": "Some flee the light by digging down. The deep understands; it has been hiding for ages.",
+ "rules": "Any animal that digs its own burrow or tunnel, or lives mostly in holes in the ground.",
+ "answers": [
+  {
+   "answer": "Rabbit",
+   "aliases": [
+    "Rabbits",
+    "Bunny",
+    "Bunnies",
+    "Rabbitt",
+    "Rabit",
+    "Wild rabbit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wombat",
+   "aliases": [
+    "Wombats",
+    "Wombatt",
+    "Common wombat",
+    "Hairy-nosed wombat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mole",
+   "aliases": [
+    "Moles",
+    "European mole",
+    "Star-nosed mole",
+    "Golden mole"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Meerkat",
+   "aliases": [
+    "Meerkats",
+    "Meercat",
+    "Meerkatt",
+    "Suricate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Badger",
+   "aliases": [
+    "Badgers",
+    "Honey badger",
+    "Ratel",
+    "Badjer",
+    "Bager"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Worms",
+    "Earthworm",
+    "Earthworms"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Ant colony"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Foxes",
+    "Red fox",
+    "Fennec fox",
+    "Fennec",
+    "Arctic fox"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prairie dog",
+   "aliases": [
+    "Prairie dogs",
+    "Prarie dog",
+    "Prairie dogg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidnas",
+    "Ekidna",
+    "Echidner",
+    "Spiny anteater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Platypuses",
+    "Platypi",
+    "Platipus",
+    "Platapus",
+    "Duck-billed platypus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Bilbies",
+    "Greater bilby",
+    "Bilbie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Groundhog",
+   "aliases": [
+    "Groundhogs",
+    "Woodchuck",
+    "Woodchucks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gopher",
+   "aliases": [
+    "Gophers",
+    "Pocket gopher",
+    "Gofer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chipmunk",
+   "aliases": [
+    "Chipmunks",
+    "Chipmonk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Hamsters",
+    "Hampster",
+    "Golden hamster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gerbil",
+   "aliases": [
+    "Gerbils",
+    "Jerbil",
+    "Gerbill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Field mouse",
+    "Spinifex hopping mouse",
+    "Hopping mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rat",
+   "aliases": [
+    "Rats",
+    "Brown rat",
+    "Water rat",
+    "Rakali"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vole",
+   "aliases": [
+    "Voles",
+    "Water vole",
+    "Field vole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Naked mole-rat",
+   "aliases": [
+    "Mole rat",
+    "Mole rats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo",
+   "aliases": [
+    "Armadillos",
+    "Armadilo",
+    "Nine-banded armadillo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aardvark",
+   "aliases": [
+    "Aardvarks",
+    "Ardvark",
+    "Aardvarc",
+    "Earth pig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ground squirrel",
+   "aliases": [
+    "Ground squirrels",
+    "Squirrel",
+    "Gopher squirrel",
+    "Souslik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmot",
+   "aliases": [
+    "Marmots",
+    "Alpine marmot",
+    "Hoary marmot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins",
+    "Pangolen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Tortoises",
+    "Gopher tortoise",
+    "Desert tortoise",
+    "Tortise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Trapdoor spider",
+    "Trapdoor spiders",
+    "Funnel-web",
+    "Funnel-web spider",
+    "Tarantula",
+    "Wolf spider",
+    "Mouse spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions",
+    "Scorpian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crab",
+   "aliases": [
+    "Ghost crab",
+    "Ghost crabs",
+    "Soldier crab",
+    "Soldier crabs",
+    "Fiddler crab",
+    "Crabs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Yabbie",
+    "Crayfish",
+    "Burrowing crayfish",
+    "Crawfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mole cricket",
+   "aliases": [
+    "Mole crickets",
+    "Cricket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cicada",
+   "aliases": [
+    "Cicada nymph",
+    "Cicadas",
+    "Cicada larvae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "Termites",
+    "White ants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Dung beetle",
+    "Dung beetles",
+    "Beetles",
+    "Scarab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Burrowing snake",
+    "Blind snake",
+    "Worm snake",
+    "Sand boa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Skink",
+    "Skinks",
+    "Sand lizard",
+    "Goanna",
+    "Sand goanna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Burrowing frog",
+    "Water-holding frog",
+    "Spadefoot toad",
+    "Spadefoot",
+    "Toad",
+    "Toads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puffin",
+   "aliases": [
+    "Puffins",
+    "Atlantic puffin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little penguin",
+   "tier": 2,
+   "aliases": [
+    "Fairy penguin"
+   ]
+  },
+  {
+   "answer": "Penguin",
+   "tier": 2
+  },
+  {
+   "answer": "Penguins",
+   "tier": 2
+  },
+  {
+   "answer": "Burrowing owl",
+   "tier": 2
+  },
+  {
+   "answer": "Kingfisher",
+   "aliases": [
+    "Kingfishers",
+    "Bee-eater",
+    "Rainbow bee-eater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Hedgehogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandicoot",
+   "aliases": [
+    "Bandicoots",
+    "Bandycoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tasmanian devil",
+   "aliases": [
+    "Tassie devil",
+    "Devil",
+    "Tasmanian devils"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferret",
+   "aliases": [
+    "Ferrets",
+    "Polecat",
+    "Black-footed ferret"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stoat",
+   "aliases": [
+    "Weasel",
+    "Weasels",
+    "Stoats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Otter",
+   "aliases": [
+    "Otters",
+    "River otter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwi",
+   "aliases": [
+    "Kiwis",
+    "Kiwi bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jerboa",
+   "aliases": [
+    "Jerboas",
+    "Jerbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mongoose",
+   "aliases": [
+    "Mongooses",
+    "Mongeese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coyote",
+   "aliases": [
+    "Coyotes",
+    "Wolf",
+    "Wolves",
+    "Dingo",
+    "Dingoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyena",
+   "aliases": [
+    "Hyenas",
+    "Hyaena",
+    "Spotted hyena"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clam",
+   "aliases": [
+    "Clams",
+    "Razor clam",
+    "Pipi",
+    "Pipis",
+    "Cockle",
+    "Cockles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost shrimp",
+   "aliases": [
+    "Yabby pump",
+    "Bait yabby",
+    "Mud shrimp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuco-tuco",
+   "tier": 3
+  },
+  {
+   "answer": "Degu",
+   "aliases": [
+    "Degus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viscacha",
+   "aliases": [
+    "Vizcacha",
+    "Plains viscacha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mara",
+   "aliases": [
+    "Patagonian mara",
+    "Maras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Springhare",
+   "aliases": [
+    "Springhaas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pika",
+   "aliases": [
+    "Pikas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muskrat",
+   "aliases": [
+    "Muskrats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beaver",
+   "aliases": [
+    "Beavers",
+    "Bank beaver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caecilian",
+   "aliases": [
+    "Caecilians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amphisbaenian",
+   "aliases": [
+    "Worm lizard",
+    "Worm lizards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marsupial mole",
+   "aliases": [
+    "Marsupial moles",
+    "Itjaritjari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burrowing bettong",
+   "aliases": [
+    "Boodie",
+    "Bettong",
+    "Bettongs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sand martin",
+   "aliases": [
+    "Bank swallow",
+    "Sand martins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shearwater",
+   "aliases": [
+    "Shearwaters",
+    "Muttonbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Storm petrel",
+   "aliases": [
+    "Petrel",
+    "Petrels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bank vole",
+   "aliases": [
+    "Pine vole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lugworm",
+   "aliases": [
+    "Lugworms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peanut worm",
+   "aliases": [
+    "Spoon worm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mantis shrimp",
+   "aliases": [
+    "Mantis shrimps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garden eel",
+   "aliases": [
+    "Garden eels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jawfish",
+   "aliases": [
+    "Jawfishes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Goby",
+   "aliases": [
+    "Gobies",
+    "Shrimp goby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lungfish",
+   "aliases": [
+    "African lungfish",
+    "Lungfishes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mudskipper",
+   "aliases": [
+    "Mudskippers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ant lion",
+   "aliases": [
+    "Doodlebug",
+    "Antlions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiger beetle larva",
+   "aliases": [
+    "Tiger beetle",
+    "Tiger beetles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Digger wasp",
+   "aliases": [
+    "Digger wasps",
+    "Sand wasp",
+    "Cicada killer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bumblebee",
+   "aliases": [
+    "Bumblebees",
+    "Mining bee",
+    "Mining bees"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gila monster",
+   "aliases": [
+    "Gila monsters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ground pangolin",
+   "aliases": [
+    "Temminck's pangolin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kangaroo rat",
+   "aliases": [
+    "Kangaroo rats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bobak marmot",
+   "aliases": [
+    "Steppe marmot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kit fox",
+   "aliases": [
+    "Swift fox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aardwolf",
+   "aliases": [
+    "Aardwolves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pink fairy armadillo",
+   "tier": 6,
+   "lore": "A tiny pink armadillo from Argentina, about 12 cm long, that swims through sand and almost never comes up."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroos",
+    "Wallaby"
+   ],
+   "reason": "Bounds over the open land, never digs a home."
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Animal",
+    "Insect",
+    "Bug",
+    "Rodent"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

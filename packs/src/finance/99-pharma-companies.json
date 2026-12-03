@@ -1,0 +1,1004 @@
+{
+ "id": "finance-pharma-companies",
+ "text": "Name a pharmaceutical, vaccine or medical company.",
+ "category": "science",
+ "flavor": "Pills, potions and patents worth billions. The deep keeps its own remedies, and charges dearly.",
+ "rules": "Any real company that makes medicines, vaccines, medical devices or health products, past or present.",
+ "answers": [
+  {
+   "answer": "Pfizer",
+   "aliases": [
+    "Phizer",
+    "Pfizer Inc",
+    "Pfiser",
+    "Fizer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Johnson & Johnson",
+   "aliases": [
+    "J&J",
+    "JNJ",
+    "Johnson & Jonson"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moderna",
+   "aliases": [
+    "Moderna Inc",
+    "Madorna"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "AstraZeneca",
+   "aliases": [
+    "Astrazenica",
+    "Astrazeneka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "GSK",
+   "aliases": [
+    "GlaxoSmithKline",
+    "Glaxo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Novartis",
+   "aliases": [
+    "Novatis",
+    "Novartiss"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bayer",
+   "aliases": [
+    "Bayer AG",
+    "Bayor",
+    "Baier"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "CSL",
+   "aliases": [
+    "CSL Limited",
+    "Commonwealth Serum Laboratories",
+    "CSL Behring",
+    "Seqirus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Roche",
+   "aliases": [
+    "Hoffmann-La Roche",
+    "Hoffman La Roche",
+    "Genentech",
+    "Rosh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merck",
+   "aliases": [
+    "Merck & Co",
+    "MSD",
+    "Merck Sharp & Dohme",
+    "Merk",
+    "Merck KGaA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sanofi",
+   "aliases": [
+    "Sanofi-Aventis",
+    "Sanofi Pasteur",
+    "Sanofy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Novo Nordisk",
+   "aliases": [
+    "Novo",
+    "Novo Nordisc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eli Lilly",
+   "aliases": [
+    "Lilly",
+    "Eli Lily",
+    "Eli Lilly and Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AbbVie",
+   "aliases": [
+    "Abvie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abbott",
+   "aliases": [
+    "Abbott Laboratories",
+    "Abbot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bristol-Myers Squibb",
+   "aliases": [
+    "BMS",
+    "Bristol Myers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amgen",
+   "tier": 2
+  },
+  {
+   "answer": "Gilead",
+   "aliases": [
+    "Gilead Sciences",
+    "Gilead Science"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BioNTech",
+   "tier": 2
+  },
+  {
+   "answer": "Novavax",
+   "tier": 2
+  },
+  {
+   "answer": "Teva",
+   "aliases": [
+    "Teva Pharmaceutical"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Takeda",
+   "aliases": [
+    "Takeda Pharmaceutical"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boehringer Ingelheim",
+   "aliases": [
+    "Boehringer",
+    "Boeringer Ingelheim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regeneron",
+   "aliases": [
+    "Regeneron Pharmaceuticals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biogen",
+   "aliases": [
+    "Biogen Idec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vertex",
+   "aliases": [
+    "Vertex Pharmaceuticals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viatris",
+   "aliases": [
+    "Mylan",
+    "Upjohn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandoz",
+   "tier": 2
+  },
+  {
+   "answer": "Medtronic",
+   "tier": 2
+  },
+  {
+   "answer": "Stryker",
+   "tier": 3
+  },
+  {
+   "answer": "Cochlear",
+   "aliases": [
+    "Cochlear Limited"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ResMed",
+   "tier": 2
+  },
+  {
+   "answer": "Ansell",
+   "tier": 2
+  },
+  {
+   "answer": "Sigma Pharmaceuticals",
+   "aliases": [
+    "Sigma Healthcare",
+    "Sigma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackmores",
+   "tier": 2
+  },
+  {
+   "answer": "Swisse",
+   "aliases": [
+    "Swisse Wellness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chemist Warehouse",
+   "aliases": [
+    "Chemist Warehouse Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Priceline Pharmacy",
+   "aliases": [
+    "Priceline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terry White Chemmart",
+   "aliases": [
+    "Terry White"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boots",
+   "aliases": [
+    "Walgreens Boots Alliance",
+    "Walgreens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CVS",
+   "aliases": [
+    "CVS Health",
+    "CVS Pharmacy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reckitt",
+   "aliases": [
+    "Reckitt Benckiser",
+    "RB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenvue",
+   "aliases": [
+    "Johnson & Johnson Consumer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Procter & Gamble",
+   "aliases": [
+    "P&G",
+    "Proctor and Gamble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unilever",
+   "tier": 2
+  },
+  {
+   "answer": "Colgate-Palmolive",
+   "aliases": [
+    "Colgate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Becton Dickinson",
+   "aliases": [
+    "BD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siemens Healthineers",
+   "aliases": [
+    "Siemens Healthcare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philips",
+   "aliases": [
+    "Philips Healthcare",
+    "Phillips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GE HealthCare",
+   "tier": 3
+  },
+  {
+   "answer": "Thermo Fisher",
+   "aliases": [
+    "Thermo Fisher Scientific"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baxter",
+   "aliases": [
+    "Baxter International"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Serum Institute of India",
+   "aliases": [
+    "Serum Institute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinovac",
+   "aliases": [
+    "Sinovac Biotech"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinopharm",
+   "aliases": [
+    "China National Pharmaceutical Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Astellas",
+   "aliases": [
+    "Astellas Pharma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Daiichi Sankyo",
+   "tier": 3
+  },
+  {
+   "answer": "Eisai",
+   "tier": 3
+  },
+  {
+   "answer": "Otsuka",
+   "aliases": [
+    "Otsuka Pharmaceutical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chugai",
+   "aliases": [
+    "Chugai Pharmaceutical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shionogi",
+   "tier": 3
+  },
+  {
+   "answer": "Sumitomo Pharma",
+   "aliases": [
+    "Sumitomo Dainippon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ono Pharmaceutical",
+   "aliases": [
+    "Ono"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kyowa Kirin",
+   "tier": 3
+  },
+  {
+   "answer": "UCB",
+   "tier": 3
+  },
+  {
+   "answer": "Ipsen",
+   "tier": 3
+  },
+  {
+   "answer": "Servier",
+   "tier": 3
+  },
+  {
+   "answer": "Pierre Fabre",
+   "tier": 3
+  },
+  {
+   "answer": "Lundbeck",
+   "aliases": [
+    "H. Lundbeck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grifols",
+   "tier": 3
+  },
+  {
+   "answer": "Almirall",
+   "tier": 3
+  },
+  {
+   "answer": "Menarini",
+   "tier": 3
+  },
+  {
+   "answer": "Chiesi",
+   "tier": 3
+  },
+  {
+   "answer": "Recordati",
+   "tier": 3
+  },
+  {
+   "answer": "Zambon",
+   "tier": 3
+  },
+  {
+   "answer": "Angelini",
+   "tier": 3
+  },
+  {
+   "answer": "Merck Serono",
+   "aliases": [
+    "EMD Serono",
+    "Serono"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fresenius",
+   "aliases": [
+    "Fresenius Kabi",
+    "Fresenius Medical Care"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "B. Braun",
+   "tier": 3
+  },
+  {
+   "answer": "Stada",
+   "aliases": [
+    "STADA Arzneimittel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hexal",
+   "tier": 3
+  },
+  {
+   "answer": "Gedeon Richter",
+   "aliases": [
+    "Richter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krka",
+   "tier": 3
+  },
+  {
+   "answer": "Polpharma",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Pharma",
+   "aliases": [
+    "Sun Pharmaceutical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Reddy's",
+   "aliases": [
+    "Dr Reddys Laboratories"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cipla",
+   "tier": 3
+  },
+  {
+   "answer": "Lupin",
+   "tier": 3
+  },
+  {
+   "answer": "Aurobindo",
+   "aliases": [
+    "Aurobindo Pharma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bharat Biotech",
+   "tier": 3
+  },
+  {
+   "answer": "Zydus",
+   "aliases": [
+    "Zydus Cadila",
+    "Cadila"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glenmark",
+   "tier": 3
+  },
+  {
+   "answer": "Biocon",
+   "tier": 3
+  },
+  {
+   "answer": "Hikma",
+   "tier": 3
+  },
+  {
+   "answer": "Celltrion",
+   "tier": 3
+  },
+  {
+   "answer": "Samsung Biologics",
+   "aliases": [
+    "Samsung Bioepis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hanmi",
+   "aliases": [
+    "Hanmi Pharmaceutical"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SK Bioscience",
+   "tier": 3
+  },
+  {
+   "answer": "WuXi AppTec",
+   "aliases": [
+    "WuXi Biologics",
+    "WuXi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BeiGene",
+   "aliases": [
+    "BeOne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hengrui",
+   "aliases": [
+    "Jiangsu Hengrui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CanSino",
+   "aliases": [
+    "CanSino Biologics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gamaleya",
+   "aliases": [
+    "Gamaleya Institute"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valneva",
+   "tier": 3
+  },
+  {
+   "answer": "Bavarian Nordic",
+   "tier": 3
+  },
+  {
+   "answer": "CureVac",
+   "tier": 3
+  },
+  {
+   "answer": "Alnylam",
+   "tier": 3
+  },
+  {
+   "answer": "Incyte",
+   "tier": 3
+  },
+  {
+   "answer": "Seagen",
+   "aliases": [
+    "Seattle Genetics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexion",
+   "tier": 3
+  },
+  {
+   "answer": "Celgene",
+   "tier": 3
+  },
+  {
+   "answer": "Genzyme",
+   "tier": 3
+  },
+  {
+   "answer": "Wyeth",
+   "tier": 3
+  },
+  {
+   "answer": "Schering-Plough",
+   "aliases": [
+    "Schering"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warner-Lambert",
+   "aliases": [
+    "Parke-Davis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Searle",
+   "aliases": [
+    "G. D. Searle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burroughs Wellcome",
+   "aliases": [
+    "Wellcome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smith & Nephew",
+   "tier": 3
+  },
+  {
+   "answer": "Zimmer Biomet",
+   "aliases": [
+    "Zimmer",
+    "Biomet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boston Scientific",
+   "tier": 3
+  },
+  {
+   "answer": "Edwards Lifesciences",
+   "aliases": [
+    "Edwards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intuitive Surgical",
+   "aliases": [
+    "Intuitive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Illumina",
+   "tier": 3
+  },
+  {
+   "answer": "Danaher",
+   "tier": 3
+  },
+  {
+   "answer": "Hologic",
+   "tier": 3
+  },
+  {
+   "answer": "Dexcom",
+   "tier": 3
+  },
+  {
+   "answer": "Insulet",
+   "tier": 3
+  },
+  {
+   "answer": "Fisher & Paykel Healthcare",
+   "tier": 3
+  },
+  {
+   "answer": "Nanosonics",
+   "tier": 3
+  },
+  {
+   "answer": "Pro Medicus",
+   "tier": 3
+  },
+  {
+   "answer": "Telix",
+   "aliases": [
+    "Telix Pharmaceuticals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mesoblast",
+   "tier": 3
+  },
+  {
+   "answer": "Clinuvel",
+   "tier": 3
+  },
+  {
+   "answer": "Polynovo",
+   "tier": 3
+  },
+  {
+   "answer": "Neuren",
+   "aliases": [
+    "Neuren Pharmaceuticals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sonic Healthcare",
+   "aliases": [
+    "Sonic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Healius",
+   "tier": 3
+  },
+  {
+   "answer": "Ramsay Health Care",
+   "aliases": [
+    "Ramsay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mayne Pharma",
+   "aliases": [
+    "Mayne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arrotex",
+   "aliases": [
+    "Apotex"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aspen",
+   "aliases": [
+    "Aspen Pharmacare"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "API",
+   "aliases": [
+    "Australian Pharmaceutical Industries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faulding",
+   "aliases": [
+    "FH Faulding"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herron",
+   "tier": 3
+  },
+  {
+   "answer": "Nature's Way",
+   "tier": 3
+  },
+  {
+   "answer": "Bioceuticals",
+   "tier": 3
+  },
+  {
+   "answer": "Ego Pharmaceuticals",
+   "aliases": [
+    "Ego"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hamilton Laboratories",
+   "aliases": [
+    "Hamilton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Organon",
+   "tier": 3
+  },
+  {
+   "answer": "Bausch Health",
+   "aliases": [
+    "Bausch & Lomb",
+    "Valeant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alcon",
+   "tier": 3
+  },
+  {
+   "answer": "Allergan",
+   "tier": 3
+  },
+  {
+   "answer": "Jazz Pharmaceuticals",
+   "aliases": [
+    "Jazz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horizon Therapeutics",
+   "tier": 3
+  },
+  {
+   "answer": "Perrigo",
+   "tier": 3
+  },
+  {
+   "answer": "Galderma",
+   "tier": 3
+  },
+  {
+   "answer": "Haleon",
+   "aliases": [
+    "Haleon plc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Squibb",
+   "aliases": [
+    "E. R. Squibb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beiersdorf",
+   "tier": 3
+  },
+  {
+   "answer": "Mundipharma",
+   "tier": 3
+  },
+  {
+   "answer": "Elanco",
+   "tier": 4
+  },
+  {
+   "answer": "Zoetis",
+   "tier": 4
+  },
+  {
+   "answer": "Idexx",
+   "aliases": [
+    "IDEXX Laboratories"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Virbac",
+   "tier": 4
+  },
+  {
+   "answer": "Nicholas Laboratories",
+   "aliases": [
+    "Nicholas",
+    "Nicholas Kiwi"
+   ],
+   "tier": 6,
+   "lore": "When World War I cut Australia off from German aspirin in 1915, Melbourne chemist George Nicholas made his own, and his company grew into a global firm."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Panadol",
+   "aliases": [
+    "Nurofen",
+    "Ventolin",
+    "Viagra"
+   ],
+   "reason": "those are brand names of medicines, not the companies that make them"
+  },
+  {
+   "answer": "Chemist",
+   "aliases": [
+    "Pharmacy",
+    "Hospital"
+   ],
+   "reason": "name the company, not the kind of place"
+  }
+ ],
+ "section": "Companies"
+}

@@ -1,0 +1,693 @@
+{
+ "id": "economics-school-costs",
+ "text": "Name something families have to pay for when a kid goes to school.",
+ "category": "misc",
+ "flavor": "Back to school means back to spending. Even the drowned academy still sends home a list of supplies.",
+ "rules": "Anything that costs money for going to school, from uniforms and books to trips, tech and lunches.",
+ "answers": [
+  {
+   "answer": "Uniform",
+   "aliases": [
+    "Uniforms",
+    "School uniform",
+    "Uniforn",
+    "Uniformm",
+    "Jumper",
+    "School jumper",
+    "Blazer",
+    "Polo shirt",
+    "Dress",
+    "Tunic",
+    "Skirt",
+    "Shorts",
+    "Pants",
+    "Socks",
+    "Tights"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "School shoes",
+    "Black shoes",
+    "Runners",
+    "Sneakers",
+    "Sports shoes",
+    "Joggers",
+    "Trainers",
+    "Shooes",
+    "Shoe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Books",
+   "aliases": [
+    "Textbooks",
+    "Exercise books",
+    "Workbooks",
+    "Booklist",
+    "Bookz",
+    "Text book",
+    "Reading books"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stationery",
+   "aliases": [
+    "Stationary",
+    "Pencils",
+    "Pens",
+    "Pencil case",
+    "Ruler",
+    "Eraser",
+    "Rubber",
+    "Glue stick",
+    "Sharpener",
+    "Highlighters",
+    "Coloured pencils",
+    "Textas",
+    "Markers",
+    "Scissors",
+    "Stationry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "School bag",
+   "aliases": [
+    "Bag",
+    "Backpack",
+    "Satchel",
+    "School backpack"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lunch",
+   "aliases": [
+    "Lunchbox",
+    "Canteen",
+    "Tuck shop",
+    "Lunch order",
+    "Lunch orders",
+    "Recess",
+    "Snacks",
+    "Food",
+    "Canteen money"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "School fees",
+   "aliases": [
+    "Fees",
+    "Tuition",
+    "School fee",
+    "Tuition fees",
+    "Private school fees",
+    "Voluntary contributions",
+    "Contributions",
+    "Levies",
+    "Levy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Excursions",
+   "aliases": [
+    "Excursion",
+    "School trip",
+    "Field trip",
+    "Excursion money",
+    "Incursion",
+    "Incursions",
+    "Excurshun"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Laptop",
+   "aliases": [
+    "Computer",
+    "iPad",
+    "Tablet",
+    "Chromebook",
+    "Device",
+    "BYOD",
+    "Bring your own device",
+    "Laptop program"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calculator",
+   "aliases": [
+    "Scientific calculator",
+    "Graphics calculator",
+    "Calculater",
+    "CAS calculator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat",
+   "aliases": [
+    "School hat",
+    "Sun hat",
+    "Bucket hat",
+    "Broad brim hat",
+    "Cap",
+    "Legionnaire hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports uniform",
+   "aliases": [
+    "PE uniform",
+    "Sport uniform",
+    "Tracksuit",
+    "Trackies",
+    "House shirt",
+    "Sports shirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camp",
+   "aliases": [
+    "School camp",
+    "Camps",
+    "Year 6 camp",
+    "Year 9 camp",
+    "Overnight camp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus fare",
+   "aliases": [
+    "Bus",
+    "School bus",
+    "Transport",
+    "Train fare",
+    "Opal card",
+    "Myki",
+    "Go card",
+    "Petrol",
+    "Driving",
+    "Bus pass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Drink bottle",
+    "Bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports",
+   "aliases": [
+    "Sport fees",
+    "Sports carnival",
+    "Swimming carnival",
+    "Athletics carnival",
+    "Swimming lessons",
+    "Interschool sport"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music lessons",
+   "aliases": [
+    "Instrument",
+    "Instrument hire",
+    "Band",
+    "Music",
+    "Piano lessons",
+    "Guitar lessons",
+    "Instrumental program"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tutoring",
+   "aliases": [
+    "Tutor",
+    "Tutors",
+    "Homework help",
+    "Kumon",
+    "Coaching college",
+    "Tutering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photos",
+   "aliases": [
+    "School photos",
+    "Class photo",
+    "School photo",
+    "Photo day"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yearbook",
+   "aliases": [
+    "School magazine",
+    "Annual"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Formal",
+   "aliases": [
+    "School formal",
+    "Formal dress",
+    "Suit",
+    "Prom",
+    "Year 12 formal",
+    "Graduation",
+    "Formal tickets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Before school care",
+   "aliases": [
+    "After school care",
+    "OSHC",
+    "Before and after school care",
+    "Vacation care",
+    "Holiday care"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fundraising",
+   "aliases": [
+    "Fundraiser",
+    "Raffle tickets",
+    "Chocolate drive",
+    "Fete",
+    "School fete",
+    "Walkathon",
+    "Colour run",
+    "Lapathon",
+    "Bake sale",
+    "Cake stall",
+    "Mufti day",
+    "Free dress day",
+    "Gold coin donation",
+    "Gold coin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Library fines",
+   "aliases": [
+    "Lost books",
+    "Overdue books",
+    "Library book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lost property",
+   "aliases": [
+    "Replacing lost things",
+    "Lost jumper",
+    "Lost hat",
+    "Lost drink bottle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Art supplies",
+   "aliases": [
+    "Art smock",
+    "Paint",
+    "Paints",
+    "Paintbrushes",
+    "Art kit",
+    "Art fee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headphones",
+   "aliases": [
+    "Earphones",
+    "Earbuds",
+    "Headset"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Book covers",
+   "aliases": [
+    "Contact",
+    "Contact paper",
+    "Book cover",
+    "Labels",
+    "Name labels",
+    "Name tags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming gear",
+   "aliases": [
+    "Swimmers",
+    "Goggles",
+    "Swimming cap",
+    "Togs",
+    "Bathers",
+    "Rash vest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haircut",
+   "aliases": [
+    "Hair ties",
+    "Hair bands",
+    "Scrunchies",
+    "Hair ribbons",
+    "Hair clips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Reading glasses",
+    "Eye test",
+    "Contacts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Braces",
+    "Orthodontist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bike",
+   "aliases": [
+    "Bicycle",
+    "Scooter",
+    "Helmet",
+    "Bike helmet",
+    "Bike lock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Mobile",
+    "Mobile phone",
+    "Phone plan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Internet",
+   "aliases": [
+    "Wi-Fi",
+    "Home internet",
+    "Printer",
+    "Printer ink",
+    "Printing",
+    "Paper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desk",
+   "aliases": [
+    "Study desk",
+    "Desk lamp",
+    "Chair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Concert",
+   "aliases": [
+    "School concert",
+    "School play",
+    "Musical",
+    "Costume",
+    "Costumes",
+    "Dress-up day",
+    "Book Week costume",
+    "Book week"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Competitions",
+   "aliases": [
+    "Maths competition",
+    "Spelling bee",
+    "Debating",
+    "ICAS",
+    "ICAS tests",
+    "Olympiad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elective fees",
+   "aliases": [
+    "Subject fees",
+    "Cooking ingredients",
+    "Food tech",
+    "Woodwork materials",
+    "Science kit",
+    "Materials fee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apps",
+   "aliases": [
+    "Software",
+    "Subscriptions",
+    "Mathletics",
+    "Reading Eggs",
+    "Canva",
+    "Microsoft Office",
+    "Online program"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lunch money",
+   "aliases": [
+    "Pocket money",
+    "Spending money"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raincoat",
+   "aliases": [
+    "Umbrella",
+    "Rain jacket",
+    "Winter coat",
+    "Jacket",
+    "Scarf",
+    "Gloves",
+    "Beanie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enrolment fee",
+   "aliases": [
+    "Application fee",
+    "Waiting list fee",
+    "Registration fee",
+    "Enrollment fee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "School building fund",
+   "aliases": [
+    "Building fund",
+    "Library fund"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Overseas trip",
+   "aliases": [
+    "Exchange program",
+    "Language trip",
+    "Ski trip",
+    "Snow trip",
+    "Trip to Canberra",
+    "Canberra trip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leavers jersey",
+   "aliases": [
+    "Leavers jumper",
+    "Year 12 jersey",
+    "Senior jersey",
+    "Year 6 shirt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muck-up day",
+   "aliases": [
+    "Schoolies",
+    "Graduation dinner",
+    "Valedictory dinner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "School banking",
+   "aliases": [
+    "Dollarmites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parents and friends",
+   "aliases": [
+    "P&F",
+    "P&C",
+    "PTA",
+    "P&C levy",
+    "Parent association"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boarding fees",
+   "aliases": [
+    "Boarding school",
+    "Boarding house"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lockers",
+   "aliases": [
+    "Locker",
+    "Locker hire",
+    "Padlock",
+    "Combination lock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Medical forms",
+   "aliases": [
+    "Medication",
+    "First aid",
+    "EpiPen",
+    "Puffer",
+    "Asthma puffer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Exam fees",
+   "aliases": [
+    "Exams",
+    "NAPLAN prep",
+    "Practice papers",
+    "Trial papers",
+    "HSC study guides",
+    "Study guides"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Driving lessons",
+   "aliases": [
+    "L plates",
+    "Learner driving"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Selective school coaching",
+   "aliases": [
+    "Scholarship test",
+    "Entrance exam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uniform shop",
+   "aliases": [
+    "Second-hand uniform",
+    "Secondhand uniform shop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Badges",
+   "aliases": [
+    "Captain badge",
+    "Pins",
+    "Patches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boater",
+   "aliases": [
+    "School boater",
+    "Straw boater",
+    "Boater hat"
+   ],
+   "tier": 6,
+   "lore": "Some schools still make students buy a boater, a stiff, flat straw hat first worn by sailors and rowers in the 1800s."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "School",
+   "aliases": [
+    "Teacher",
+    "Principal"
+   ],
+   "reason": "the school and the teachers are not a thing you buy"
+  },
+  {
+   "answer": "Homework",
+   "reason": "free (sadly)"
+  }
+ ],
+ "section": "Everyday economics"
+}

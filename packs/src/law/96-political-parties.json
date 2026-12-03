@@ -1,0 +1,1184 @@
+{
+ "id": "law-political-parties",
+ "text": "Name a political party, from any country, past or present.",
+ "category": "history",
+ "flavor": "Red, blue, green and every shade between. Even the drowned cities had elections, once.",
+ "rules": "Any real political party from any country or era, by its name, short name or well-known nickname.",
+ "answers": [
+  {
+   "answer": "Labor Party",
+   "aliases": [
+    "Labor",
+    "ALP",
+    "Australian Labor Party",
+    "Laber",
+    "Labor Partie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Labour Party",
+   "aliases": [
+    "Labour",
+    "UK Labour",
+    "British Labour",
+    "Labour party UK"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liberal Party",
+   "aliases": [
+    "Liberals",
+    "Libs",
+    "Liberal Party of Australia",
+    "Liberal",
+    "Libral Party"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Greens",
+   "aliases": [
+    "Australian Greens",
+    "Green Party",
+    "Greens party"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Democratic Party",
+   "aliases": [
+    "Democrats",
+    "Democrat",
+    "Dems",
+    "Democractic Party"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Republican Party",
+   "aliases": [
+    "Republicans",
+    "GOP",
+    "Grand Old Party",
+    "Republican",
+    "Repulican Party"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Conservative Party",
+   "aliases": [
+    "Conservatives",
+    "Tories",
+    "Tory",
+    "Tory Party",
+    "Conservative and Unionist Party"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "National Party",
+   "aliases": [
+    "Nationals",
+    "Nats",
+    "Country Party",
+    "National Party of Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "One Nation",
+   "aliases": [
+    "Pauline Hanson's One Nation",
+    "One Nation Party"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Liberal National Party",
+   "aliases": [
+    "LNP",
+    "Liberal National Party of Queensland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coalition",
+   "aliases": [
+    "Liberal-National Coalition"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The Coalition is really the Liberals and Nationals together, not one party, but close enough."
+    }
+   ]
+  },
+  {
+   "answer": "Liberal Democrats",
+   "aliases": [
+    "Lib Dems",
+    "Lib Dem",
+    "Liberal Democrat Party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scottish National Party",
+   "aliases": [
+    "SNP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reform UK",
+   "aliases": [
+    "Brexit Party",
+    "Reform"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "UKIP",
+   "aliases": [
+    "UK Independence Party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plaid Cymru",
+   "aliases": [
+    "Plaid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinn Féin",
+   "aliases": [
+    "Shin Fain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fianna Fáil",
+   "tier": 2
+  },
+  {
+   "answer": "Fine Gael",
+   "tier": 2
+  },
+  {
+   "answer": "Democratic Unionist Party",
+   "aliases": [
+    "DUP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Communist Party of China",
+   "aliases": [
+    "Chinese Communist Party",
+    "CCP",
+    "CPC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Communist Party of the Soviet Union",
+   "aliases": [
+    "CPSU",
+    "Soviet Communist Party",
+    "Bolsheviks",
+    "Bolshevik Party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indian National Congress",
+   "aliases": [
+    "Congress Party",
+    "INC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bharatiya Janata Party",
+   "aliases": [
+    "BJP",
+    "Bharatiya Janta Party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "African National Congress",
+   "aliases": [
+    "ANC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christian Democratic Union",
+   "aliases": [
+    "CDU",
+    "Christian Democrats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Social Democratic Party of Germany",
+   "aliases": [
+    "SPD",
+    "Social Democrats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alternative for Germany",
+   "aliases": [
+    "AfD",
+    "Alternative für Deutschland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liberal Party of Canada",
+   "aliases": [
+    "Canadian Liberals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conservative Party of Canada",
+   "aliases": [
+    "Canadian Conservatives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Democratic Party",
+   "aliases": [
+    "NDP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bloc Québécois",
+   "tier": 3
+  },
+  {
+   "answer": "New Zealand Labour Party",
+   "aliases": [
+    "NZ Labour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Zealand National Party",
+   "aliases": [
+    "NZ National",
+    "NZ Nats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ACT Party",
+   "aliases": [
+    "ACT New Zealand",
+    "ACT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "New Zealand First",
+   "aliases": [
+    "NZ First"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Te Pāti Māori",
+   "aliases": [
+    "Māori Party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green Party of Aotearoa",
+   "aliases": [
+    "NZ Greens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whig Party",
+   "aliases": [
+    "Whigs",
+    "Whig"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Federalist Party",
+   "aliases": [
+    "Federalists"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Democratic-Republican Party",
+   "aliases": [
+    "Democratic-Republicans",
+    "Jeffersonian Republicans"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Libertarian Party",
+   "aliases": [
+    "Libertarians"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Australian Democrats",
+   "aliases": [
+    "Aussie Democrats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palmer United Party",
+   "aliases": [
+    "United Australia Party",
+    "UAP",
+    "Clive Palmer's party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Katter's Australian Party",
+   "aliases": [
+    "KAP",
+    "Katter's party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacqui Lambie Network",
+   "aliases": [
+    "Lambie Network",
+    "JLN"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Animal Justice Party",
+   "aliases": [
+    "Animal Justice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shooters, Fishers and Farmers Party",
+   "aliases": [
+    "Shooters Fishers and Farmers",
+    "SFF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liberal Democratic Party",
+   "aliases": [
+    "Liberal Democrats Australia",
+    "LDP",
+    "Libertarian Party Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Country Liberal Party",
+   "aliases": [
+    "CLP"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Family First",
+   "aliases": [
+    "Family First Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Democratic Labour Party",
+   "aliases": [
+    "DLP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nick Xenophon Team",
+   "aliases": [
+    "NXT",
+    "Centre Alliance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sustainable Australia Party",
+   "tier": 3
+  },
+  {
+   "answer": "Pirate Party",
+   "aliases": [
+    "Pirate Party Australia",
+    "Pirates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Socialist Alliance",
+   "aliases": [
+    "Victorian Socialists"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Communist Party of Australia",
+   "aliases": [
+    "CPA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Protectionist Party",
+   "aliases": [
+    "Free Trade Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commonwealth Liberal Party",
+   "aliases": [
+    "Fusion Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nationalist Party",
+   "aliases": [
+    "Nationalist Party of Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liberal Democratic Party of Japan",
+   "aliases": [
+    "LDP Japan",
+    "Jimintō"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Constitutional Democratic Party of Japan",
+   "aliases": [
+    "CDP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Komeito",
+   "tier": 3
+  },
+  {
+   "answer": "Kuomintang",
+   "aliases": [
+    "KMT",
+    "Nationalist Party of China",
+    "Guomindang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Democratic Progressive Party",
+   "aliases": [
+    "DPP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Workers' Party of Korea",
+   "aliases": [
+    "WPK"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "People Power Party",
+   "tier": 3
+  },
+  {
+   "answer": "Democratic Party of Korea",
+   "tier": 3
+  },
+  {
+   "answer": "People's Action Party",
+   "aliases": [
+    "PAP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "United Malays National Organisation",
+   "aliases": [
+    "UMNO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pakatan Harapan",
+   "tier": 3
+  },
+  {
+   "answer": "Pakistan Muslim League",
+   "aliases": [
+    "PML-N",
+    "Muslim League",
+    "All-India Muslim League"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pakistan Tehreek-e-Insaf",
+   "aliases": [
+    "PTI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pakistan Peoples Party",
+   "aliases": [
+    "PPP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Awami League",
+   "tier": 3
+  },
+  {
+   "answer": "Aam Aadmi Party",
+   "aliases": [
+    "AAP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Communist Party of India",
+   "aliases": [
+    "CPI",
+    "CPI(M)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shiv Sena",
+   "tier": 3
+  },
+  {
+   "answer": "Golkar",
+   "tier": 3
+  },
+  {
+   "answer": "PDI-P",
+   "aliases": [
+    "Indonesian Democratic Party of Struggle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Justice and Development Party",
+   "aliases": [
+    "AKP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Republican People's Party",
+   "aliases": [
+    "CHP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Likud",
+   "tier": 3
+  },
+  {
+   "answer": "Israeli Labor Party",
+   "aliases": [
+    "Avoda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ba'ath Party",
+   "aliases": [
+    "Ba'ath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wafd Party",
+   "aliases": [
+    "Wafd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "United Russia",
+   "aliases": [
+    "Yedinaya Rossiya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Law and Justice",
+   "aliases": [
+    "PiS",
+    "Prawo i Sprawiedliwość"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Civic Platform",
+   "aliases": [
+    "PO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fidesz",
+   "tier": 3
+  },
+  {
+   "answer": "Syriza",
+   "tier": 3
+  },
+  {
+   "answer": "New Democracy",
+   "aliases": [
+    "Nea Dimokratia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PASOK",
+   "tier": 3
+  },
+  {
+   "answer": "Brothers of Italy",
+   "aliases": [
+    "Fratelli d'Italia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forza Italia",
+   "tier": 3
+  },
+  {
+   "answer": "Lega",
+   "aliases": [
+    "Northern League",
+    "Lega Nord"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Five Star Movement",
+   "aliases": [
+    "M5S",
+    "Movimento 5 Stelle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christian Democracy",
+   "aliases": [
+    "Democrazia Cristiana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Italian Communist Party",
+   "aliases": [
+    "PCI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Renaissance",
+   "aliases": [
+    "La République En Marche",
+    "En Marche",
+    "LREM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Les Républicains",
+   "aliases": [
+    "The Republicans (France)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Rally",
+   "aliases": [
+    "Rassemblement National",
+    "Front National",
+    "National Front"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "French Socialist Party",
+   "aliases": [
+    "Parti Socialiste",
+    "PS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La France Insoumise",
+   "aliases": [
+    "LFI",
+    "France Unbowed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spanish Socialist Workers' Party",
+   "aliases": [
+    "PSOE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "People's Party",
+   "aliases": [
+    "Partido Popular",
+    "PP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vox",
+   "tier": 3
+  },
+  {
+   "answer": "Podemos",
+   "tier": 3
+  },
+  {
+   "answer": "Sumar",
+   "tier": 3
+  },
+  {
+   "answer": "Swedish Social Democratic Party",
+   "aliases": [
+    "Social Democrats (Sweden)",
+    "Socialdemokraterna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweden Democrats",
+   "tier": 3
+  },
+  {
+   "answer": "Moderate Party",
+   "aliases": [
+    "Moderaterna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norwegian Labour Party",
+   "aliases": [
+    "Arbeiderpartiet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Progress Party",
+   "aliases": [
+    "Fremskrittspartiet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Danish Social Democrats",
+   "aliases": [
+    "Socialdemokratiet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Venstre",
+   "tier": 3
+  },
+  {
+   "answer": "Finns Party",
+   "aliases": [
+    "True Finns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centre Party",
+   "tier": 3
+  },
+  {
+   "answer": "Free Democratic Party",
+   "aliases": [
+    "FDP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Left",
+   "aliases": [
+    "Die Linke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alliance 90/The Greens",
+   "aliases": [
+    "German Greens",
+    "Die Grünen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christian Social Union",
+   "aliases": [
+    "CSU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Austrian People's Party",
+   "aliases": [
+    "ÖVP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freedom Party of Austria",
+   "aliases": [
+    "FPÖ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swiss People's Party",
+   "aliases": [
+    "SVP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Party for Freedom",
+   "aliases": [
+    "PVV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "People's Party for Freedom and Democracy",
+   "aliases": [
+    "VVD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social Democratic and Labour Party",
+   "aliases": [
+    "SDLP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ulster Unionist Party",
+   "aliases": [
+    "UUP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alliance Party of Northern Ireland",
+   "aliases": [
+    "Alliance Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Co-operative Party",
+   "aliases": [
+    "Co-op Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monster Raving Loony Party",
+   "aliases": [
+    "Official Monster Raving Loony Party",
+    "Loony Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morena",
+   "aliases": [
+    "National Regeneration Movement"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Institutional Revolutionary Party",
+   "aliases": [
+    "PRI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Action Party",
+   "aliases": [
+    "PAN"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Workers' Party",
+   "aliases": [
+    "PT",
+    "Partido dos Trabalhadores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liberal Party (Brazil)",
+   "aliases": [
+    "PL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Peronist Party",
+   "aliases": [
+    "Justicialist Party",
+    "Peronists"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radical Civic Union",
+   "aliases": [
+    "UCR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Communist Party of Cuba",
+   "tier": 3
+  },
+  {
+   "answer": "Sandinista National Liberation Front",
+   "aliases": [
+    "Sandinistas",
+    "FSLN"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zanu-PF",
+   "aliases": [
+    "ZANU"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Economic Freedom Fighters",
+   "aliases": [
+    "EFF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Democratic Alliance",
+   "aliases": [
+    "DA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inkatha Freedom Party",
+   "aliases": [
+    "IFP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chama Cha Mapinduzi",
+   "aliases": [
+    "CCM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "All Progressives Congress",
+   "aliases": [
+    "APC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Progressive Conservative Party",
+   "aliases": [
+    "PC Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reform Party",
+   "aliases": [
+    "Reform Party of the United States"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green Party of the United States",
+   "aliases": [
+    "US Greens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bull Moose Party",
+   "aliases": [
+    "Progressive Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Know Nothing Party",
+   "aliases": [
+    "Know-Nothings",
+    "American Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Free Soil Party",
+   "aliases": [
+    "Free Soilers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Populist Party",
+   "aliases": [
+    "People's Party (US)"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Socialist Party of America",
+   "tier": 3
+  },
+  {
+   "answer": "Constitution Party",
+   "tier": 3
+  },
+  {
+   "answer": "Nazi Party",
+   "aliases": [
+    "NSDAP",
+    "National Socialist German Workers' Party"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fascist Party",
+   "aliases": [
+    "National Fascist Party",
+    "PNF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacobins",
+   "aliases": [
+    "Jacobin Club"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Girondins",
+   "aliases": [
+    "Girondists"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Natural Law Party",
+   "tier": 4
+  },
+  {
+   "answer": "Science Party",
+   "aliases": [
+    "Science Party Australia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rhinoceros Party",
+   "aliases": [
+    "Parti Rhinocéros",
+    "Rhino Party"
+   ],
+   "tier": 6,
+   "lore": "A Canadian joke party founded in 1963, it once promised to repeal the law of gravity and to count Canada's money in base-eight."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Parliament",
+   "aliases": [
+    "Senate"
+   ],
+   "reason": "that is where parties sit, not a party itself"
+  },
+  {
+   "answer": "Independent",
+   "aliases": [
+    "Independents"
+   ],
+   "reason": "an independent is someone who runs without a party"
+  },
+  {
+   "answer": "Communism",
+   "aliases": [
+    "Socialism",
+    "Capitalism"
+   ],
+   "reason": "those are ideas or systems; name an actual party"
+  }
+ ],
+ "section": "Government"
+}

@@ -1,0 +1,628 @@
+{
+ "id": "ethics-jobs-that-help-people",
+ "text": "Name a job where you help people.",
+ "category": "misc",
+ "flavor": "Helpers keep the world afloat, from the lifesaver to the librarian. Even the deep needs someone on call.",
+ "rules": "Any job whose main purpose is helping, caring for, protecting, teaching or serving other people.",
+ "answers": [
+  {
+   "answer": "Doctor",
+   "aliases": [
+    "Doctors",
+    "Docter",
+    "GP",
+    "Surgeon",
+    "Physician",
+    "Dr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nurse",
+   "aliases": [
+    "Nurses",
+    "Nurce",
+    "Nursing",
+    "Midwife"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teacher",
+   "aliases": [
+    "Teachers",
+    "Techer",
+    "Teecher",
+    "Tutor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Firefighter",
+   "aliases": [
+    "Fireman",
+    "Firewoman",
+    "Firefigher",
+    "Firie",
+    "Firey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Police officer",
+   "aliases": [
+    "Police",
+    "Policeman",
+    "Policewoman",
+    "Cop",
+    "Officer",
+    "Pollice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paramedic",
+   "aliases": [
+    "Ambulance officer",
+    "Ambo",
+    "Paramedics",
+    "Ambulance driver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lifeguard",
+   "aliases": [
+    "Lifesaver",
+    "Surf lifesaver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Counsellor",
+   "aliases": [
+    "Counselor",
+    "Psychologist",
+    "Therapist",
+    "Psychiatrist",
+    "Councellor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Social worker",
+   "aliases": [
+    "Case worker",
+    "Youth worker",
+    "Community worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carer",
+   "aliases": [
+    "Aged care worker",
+    "Disability support worker",
+    "Support worker",
+    "Personal carer",
+    "Care worker",
+    "Caregiver",
+    "Nursing home worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Dental nurse",
+    "Hygienist",
+    "Orthodontist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacist",
+   "aliases": [
+    "Chemist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vet",
+   "aliases": [
+    "Veterinarian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Librarian",
+   "aliases": [
+    "Library worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Childcare worker",
+   "aliases": [
+    "Early childhood educator",
+    "Kindy teacher",
+    "Nanny",
+    "Babysitter",
+    "Au pair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charity worker",
+   "aliases": [
+    "Volunteer",
+    "Aid worker",
+    "Red Cross worker",
+    "Salvos",
+    "Salvation Army",
+    "Vinnies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lawyer",
+   "aliases": [
+    "Solicitor",
+    "Legal aid lawyer",
+    "Barrister",
+    "Advocate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Physio",
+   "aliases": [
+    "Physiotherapist",
+    "Occupational therapist",
+    "OT",
+    "Speech pathologist",
+    "Speech therapist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chaplain",
+   "aliases": [
+    "Priest",
+    "Minister",
+    "Pastor",
+    "Imam",
+    "Rabbi",
+    "Nun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SES volunteer",
+   "aliases": [
+    "SES",
+    "Rescue worker",
+    "Search and rescue",
+    "Lifeboat crew",
+    "Coast guard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interpreter",
+   "aliases": [
+    "Translator",
+    "Sign language interpreter",
+    "Auslan interpreter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossing guard",
+   "aliases": [
+    "Lollipop lady",
+    "Lollipop man",
+    "School crossing supervisor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Customer service",
+   "aliases": [
+    "Call centre worker",
+    "Help desk",
+    "Receptionist",
+    "Customer service officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shop assistant",
+   "aliases": [
+    "Sales assistant",
+    "Retail worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
+    "Waitress",
+    "Server",
+    "Hospitality worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus driver",
+   "aliases": [
+    "Driver",
+    "Taxi driver",
+    "Train driver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plumber",
+   "aliases": [
+    "Electrician",
+    "Tradie",
+    "Handyman",
+    "Builder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairdresser",
+   "aliases": [
+    "Barber",
+    "Beautician"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Janitor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coach",
+   "aliases": [
+    "Personal trainer",
+    "Sports coach",
+    "Swimming teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mental health worker",
+   "aliases": [
+    "Mental health nurse",
+    "Lifeline counsellor",
+    "Crisis counsellor",
+    "Helpline worker",
+    "Kids Helpline counsellor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Optometrist",
+   "aliases": [
+    "Audiologist",
+    "Podiatrist",
+    "Chiropractor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dietitian",
+   "aliases": [
+    "Nutritionist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Financial adviser",
+   "aliases": [
+    "Financial counsellor",
+    "Accountant",
+    "Tax agent",
+    "Bank teller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Real estate agent",
+   "aliases": [
+    "Travel agent",
+    "Tour guide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Politician",
+   "aliases": [
+    "Member of Parliament",
+    "MP",
+    "Mayor",
+    "Councillor",
+    "Public servant",
+    "Centrelink worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postie",
+   "aliases": [
+    "Postman",
+    "Mail carrier",
+    "Courier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garbage collector",
+   "aliases": [
+    "Garbo",
+    "Bin man",
+    "Rubbish collector"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soldier",
+   "aliases": [
+    "Peacekeeper",
+    "Navy",
+    "Army",
+    "Air force"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judge",
+   "aliases": [
+    "Magistrate",
+    "Mediator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scientist",
+   "aliases": [
+    "Medical researcher",
+    "Researcher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Cook",
+    "Canteen worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Flight attendant",
+    "Cabin crew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Security guard",
+   "aliases": [
+    "Bouncer",
+    "Guard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ranger",
+   "aliases": [
+    "Park ranger",
+    "Wildlife carer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Refugee worker",
+   "aliases": [
+    "Settlement worker",
+    "Migration agent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Homeless shelter worker",
+   "aliases": [
+    "Outreach worker",
+    "Food bank worker",
+    "OzHarvest worker",
+    "Soup kitchen volunteer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ombudsman",
+   "aliases": [
+    "Advocate for patients",
+    "Patient advocate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doula",
+   "aliases": [
+    "Lactation consultant",
+    "Maternal health nurse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Funeral director",
+   "aliases": [
+    "Celebrant",
+    "Marriage celebrant",
+    "Grief counsellor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guide dog trainer",
+   "aliases": [
+    "Assistance dog trainer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Life coach",
+   "aliases": [
+    "Careers adviser",
+    "Careers counsellor",
+    "Mentor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teacher's aide",
+   "aliases": [
+    "Learning support officer",
+    "Integration aide"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prison officer",
+   "aliases": [
+    "Corrections officer",
+    "Parole officer",
+    "Probation officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Remedial massage therapist",
+   "aliases": [
+    "Massage therapist",
+    "Masseuse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diplomat",
+   "aliases": [
+    "Ambassador",
+    "Consul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Union organiser",
+   "aliases": [
+    "Union rep",
+    "Delegate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mechanic",
+   "aliases": [
+    "Roadside assistance",
+    "NRMA patrol",
+    "RACV patrol",
+    "Tow truck driver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IT support",
+   "aliases": [
+    "Tech support"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kids' entertainer",
+   "aliases": [
+    "Clown",
+    "Magician",
+    "Party entertainer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Music therapist",
+   "aliases": [
+    "Art therapist",
+    "Play therapist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radiographer",
+   "aliases": [
+    "Sonographer",
+    "Lab technician",
+    "Pathology collector"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wedding planner",
+   "aliases": [
+    "Event planner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air traffic controller",
+   "tier": 3
+  },
+  {
+   "answer": "Tutor for reading",
+   "aliases": [
+    "Literacy tutor",
+    "ESL teacher",
+    "English teacher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volunteer firefighter",
+   "aliases": [
+    "RFS volunteer",
+    "CFA volunteer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying doctor",
+   "aliases": [
+    "Royal Flying Doctor Service",
+    "RFDS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clown doctor",
+   "tier": 6,
+   "lore": "Clown doctors are trained performers who visit children in hospital to make them laugh. In Australia, the Humour Foundation has run them since 1997."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Superhero",
+   "aliases": [
+    "Batman",
+    "Superman"
+   ],
+   "reason": "they help, but it's not a real job"
+  }
+ ],
+ "section": "Society"
+}

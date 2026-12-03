@@ -1,0 +1,975 @@
+{
+ "id": "psychology-colour-idioms",
+ "text": "Name an idiom or saying that mentions a colour.",
+ "category": "language",
+ "flavor": "Out of the blue, a light in the black water. Down here, every colour fades to grey in the end.",
+ "rules": "Any English idiom, saying or set phrase that names a colour, in its usual wording or a close variant.",
+ "answers": [
+  {
+   "answer": "Out of the blue",
+   "aliases": [
+    "Bolt from the blue",
+    "Came out of the blue"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Green with envy",
+   "aliases": [
+    "Green-eyed monster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Caught red-handed",
+   "aliases": [
+    "Red-handed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Once in a blue moon",
+   "aliases": [
+    "Blue moon",
+    "In a blue moon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Seeing red",
+   "aliases": [
+    "See red",
+    "Saw red"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tickled pink",
+   "tier": 1
+  },
+  {
+   "answer": "Feeling blue",
+   "aliases": [
+    "Feel blue",
+    "The blues",
+    "Got the blues"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black sheep",
+   "aliases": [
+    "Black sheep of the family"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "White lie",
+   "aliases": [
+    "White lies"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grey area",
+   "aliases": [
+    "Gray area"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Red carpet",
+   "aliases": [
+    "Roll out the red carpet",
+    "Red carpet treatment"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Green light",
+   "aliases": [
+    "Get the green light",
+    "Give the green light",
+    "Given the green light"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Red tape",
+   "aliases": [
+    "Cut the red tape",
+    "Cut through red tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White elephant",
+   "tier": 2
+  },
+  {
+   "answer": "Paint the town red",
+   "aliases": [
+    "Painting the town red"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red herring",
+   "tier": 2
+  },
+  {
+   "answer": "In the red",
+   "tier": 2,
+   "aliases": [
+    "Out of the red"
+   ]
+  },
+  {
+   "answer": "In the black",
+   "tier": 2,
+   "aliases": [
+    "Into the black",
+    "Back in the black"
+   ]
+  },
+  {
+   "answer": "Black and white",
+   "aliases": [
+    "In black and white"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green thumb",
+   "aliases": [
+    "Green fingers",
+    "Have a green thumb",
+    "Greenfingered"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-bellied",
+   "aliases": [
+    "Yellow belly",
+    "Yellow streak",
+    "A yellow streak down your back"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden opportunity",
+   "tier": 2
+  },
+  {
+   "answer": "Golden rule",
+   "tier": 2
+  },
+  {
+   "answer": "Silver lining",
+   "aliases": [
+    "Every cloud has a silver lining"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Born with a silver spoon",
+   "aliases": [
+    "Silver spoon",
+    "Born with a silver spoon in your mouth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heart of gold",
+   "tier": 2
+  },
+  {
+   "answer": "Good as gold",
+   "aliases": [
+    "As good as gold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silence is golden",
+   "aliases": [
+    "Speech is silver, silence is golden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black eye",
+   "tier": 2
+  },
+  {
+   "answer": "Black market",
+   "aliases": [
+    "On the black market"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blacklist",
+   "aliases": [
+    "Blacklisted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black mark",
+   "tier": 2
+  },
+  {
+   "answer": "Black box",
+   "tier": 2
+  },
+  {
+   "answer": "Pot calling the kettle black",
+   "aliases": [
+    "Pot calls the kettle black"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Not as black as it's painted",
+   "aliases": [
+    "Not as black as he's painted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitewash",
+   "aliases": [
+    "Whitewashed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White as a sheet",
+   "aliases": [
+    "As white as a sheet",
+    "White as a ghost",
+    "Pale as a ghost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White flag",
+   "aliases": [
+    "Wave the white flag",
+    "Raise the white flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White knuckle",
+   "aliases": [
+    "White-knuckle ride",
+    "White-knuckled"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White noise",
+   "tier": 2
+  },
+  {
+   "answer": "Blue blood",
+   "aliases": [
+    "Blue-blooded"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue-collar",
+   "tier": 2
+  },
+  {
+   "answer": "White-collar",
+   "tier": 2
+  },
+  {
+   "answer": "Blue in the face",
+   "aliases": [
+    "Until you're blue in the face",
+    "Till you're blue in the face"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Talk a blue streak",
+   "aliases": [
+    "Swear a blue streak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue ribbon",
+   "aliases": [
+    "Blue riband"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "True blue",
+   "tier": 2
+  },
+  {
+   "answer": "Red-letter day",
+   "tier": 2
+  },
+  {
+   "answer": "Red flag",
+   "aliases": [
+    "Raise a red flag",
+    "Red flags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-faced",
+   "aliases": [
+    "Red in the face",
+    "Go red",
+    "Turn red"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Like a red rag to a bull",
+   "aliases": [
+    "Red rag to a bull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red eye",
+   "aliases": [
+    "Red-eye flight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Code red",
+   "tier": 2
+  },
+  {
+   "answer": "Rose-coloured glasses",
+   "aliases": [
+    "Rose-tinted glasses",
+    "Rose-colored glasses",
+    "Rose-tinted spectacles",
+    "Through rose-coloured glasses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink slip",
+   "aliases": [
+    "Get the pink slip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green around the gills",
+   "aliases": [
+    "Green about the gills",
+    "Looking green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenhorn",
+   "aliases": [
+    "Green as grass",
+    "Still green"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greenwash",
+   "aliases": [
+    "Greenwashing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The grass is always greener",
+   "aliases": [
+    "The grass is greener on the other side"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grey matter",
+   "aliases": [
+    "Gray matter",
+    "Use your grey matter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grey nomad",
+   "aliases": [
+    "Grey nomads"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grey hairs",
+   "aliases": [
+    "Give me grey hairs",
+    "Gives me grey hair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brown-nose",
+   "aliases": [
+    "Brown-noser",
+    "Brown-nosing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purple patch",
+   "tier": 2
+  },
+  {
+   "answer": "Purple prose",
+   "tier": 2
+  },
+  {
+   "answer": "Born to the purple",
+   "aliases": [
+    "Born in the purple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange is the new black",
+   "aliases": [
+    "X is the new black",
+    "The new black"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold star",
+   "aliases": [
+    "Give yourself a gold star"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold standard",
+   "tier": 2
+  },
+  {
+   "answer": "Golden boy",
+   "aliases": [
+    "Golden girl",
+    "Golden child"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden handshake",
+   "tier": 2
+  },
+  {
+   "answer": "Golden years",
+   "tier": 2
+  },
+  {
+   "answer": "Golden oldie",
+   "tier": 2,
+   "aliases": [
+    "Golden oldies"
+   ]
+  },
+  {
+   "answer": "Silver screen",
+   "tier": 2
+  },
+  {
+   "answer": "Silver fox",
+   "tier": 2
+  },
+  {
+   "answer": "Silver tongue",
+   "aliases": [
+    "Silver-tongued"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black dog",
+   "tier": 2
+  },
+  {
+   "answer": "Black humour",
+   "aliases": [
+    "Black comedy",
+    "Dark humour"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Friday",
+   "tier": 2
+  },
+  {
+   "answer": "Blackout",
+   "aliases": [
+    "Blacked out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black as night",
+   "aliases": [
+    "As black as night",
+    "Pitch black",
+    "Black as pitch",
+    "Jet black"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red as a beetroot",
+   "aliases": [
+    "As red as a beetroot",
+    "Red as a tomato"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red sky at night, shepherd's delight",
+   "aliases": [
+    "Red sky at night",
+    "Red sky in the morning, shepherd's warning",
+    "Red sky at night sailors delight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roses are red",
+   "aliases": [
+    "Roses are red, violets are blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black tie",
+   "tier": 2
+  },
+  {
+   "answer": "White tie",
+   "tier": 2
+  },
+  {
+   "answer": "Blue sky thinking",
+   "tier": 2
+  },
+  {
+   "answer": "Blue chip",
+   "aliases": [
+    "Blue chip stock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boys in blue",
+   "aliases": [
+    "Men in blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black and blue",
+   "aliases": [
+    "Beaten black and blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink elephants",
+   "aliases": [
+    "Seeing pink elephants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow journalism",
+   "aliases": [
+    "Yellow press"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow card",
+   "tier": 3,
+   "aliases": [
+    "Show a yellow card"
+   ]
+  },
+  {
+   "answer": "Red card",
+   "tier": 3,
+   "aliases": [
+    "Show the red card"
+   ]
+  },
+  {
+   "answer": "Mellow yellow",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-eyed boy",
+   "aliases": [
+    "Blue-eyed girl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue-sky research",
+   "tier": 3
+  },
+  {
+   "answer": "Blue language",
+   "aliases": [
+    "Turn the air blue",
+    "The air turned blue",
+    "Make the air blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Monday",
+   "tier": 3
+  },
+  {
+   "answer": "Into the wild blue yonder",
+   "aliases": [
+    "Wild blue yonder",
+    "The wide blue yonder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Between the devil and the deep blue sea",
+   "aliases": [
+    "Devil and the deep blue sea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue on blue",
+   "tier": 3
+  },
+  {
+   "answer": "Grey eminence",
+   "aliases": [
+    "Éminence grise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Men in grey suits",
+   "aliases": [
+    "Grey suits",
+    "Man in a grey suit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Greenback",
+   "aliases": [
+    "Greenbacks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green belt",
+   "tier": 3
+  },
+  {
+   "answer": "Green room",
+   "tier": 3
+  },
+  {
+   "answer": "Greenfield site",
+   "tier": 3,
+   "aliases": [
+    "Greenfield"
+   ]
+  },
+  {
+   "answer": "Brownfield site",
+   "tier": 3,
+   "aliases": [
+    "Brownfield"
+   ]
+  },
+  {
+   "answer": "Brown study",
+   "aliases": [
+    "In a brown study"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Browned off",
+   "aliases": [
+    "Brown off"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-blooded",
+   "tier": 3
+  },
+  {
+   "answer": "Red-hot",
+   "aliases": [
+    "Red-hot favourite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red alert",
+   "aliases": [
+    "On red alert"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red line",
+   "aliases": [
+    "Draw a red line",
+    "Crossed a red line"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red meat",
+   "tier": 3
+  },
+  {
+   "answer": "Reds under the bed",
+   "tier": 3
+  },
+  {
+   "answer": "White Christmas",
+   "tier": 3
+  },
+  {
+   "answer": "Whiter than white",
+   "tier": 3
+  },
+  {
+   "answer": "White-hot",
+   "tier": 3
+  },
+  {
+   "answer": "White hat",
+   "tier": 3,
+   "aliases": [
+    "White-hat hacker"
+   ]
+  },
+  {
+   "answer": "Black hat",
+   "tier": 3,
+   "aliases": [
+    "Black-hat hacker"
+   ]
+  },
+  {
+   "answer": "White knight",
+   "tier": 3
+  },
+  {
+   "answer": "Show the white feather",
+   "aliases": [
+    "White feather"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black spot",
+   "aliases": [
+    "Accident black spot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black ice",
+   "tier": 3
+  },
+  {
+   "answer": "Blackmail",
+   "aliases": [
+    "Blackmailed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black belt",
+   "tier": 3
+  },
+  {
+   "answer": "In the pink",
+   "tier": 3
+  },
+  {
+   "answer": "Violet",
+   "aliases": [
+    "Shrinking violet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gild the lily",
+   "aliases": [
+    "Gilding the lily",
+    "Gild the gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cross my palm with silver",
+   "aliases": [
+    "Cross my palm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Not all that glitters is gold",
+   "aliases": [
+    "All that glitters is not gold",
+    "All that glisters is not gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Worth its weight in gold",
+   "aliases": [
+    "Worth his weight in gold",
+    "Worth her weight in gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strike gold",
+   "aliases": [
+    "Struck gold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden goose",
+   "aliases": [
+    "Kill the golden goose",
+    "Killing the goose that lays the golden eggs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golden mean",
+   "tier": 3
+  },
+  {
+   "answer": "Golden hour",
+   "tier": 3
+  },
+  {
+   "answer": "Olive branch",
+   "aliases": [
+    "Offer an olive branch",
+    "Extend an olive branch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Code amber",
+   "aliases": [
+    "Amber warning"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rosy outlook",
+   "aliases": [
+    "Everything's rosy",
+    "Everything's coming up roses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue pencil",
+   "tier": 3
+  },
+  {
+   "answer": "Bluestocking",
+   "tier": 3
+  },
+  {
+   "answer": "Blue funk",
+   "aliases": [
+    "In a blue funk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little green men",
+   "tier": 3
+  },
+  {
+   "answer": "Green shoots",
+   "aliases": [
+    "The green shoots of recovery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pink collar",
+   "tier": 3
+  },
+  {
+   "answer": "Purple with rage",
+   "aliases": [
+    "Purple in the face",
+    "Turn purple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red ink",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-ribbon panel",
+   "tier": 3
+  },
+  {
+   "answer": "Sky-blue pink",
+   "tier": 6,
+   "lore": "An old British and Aussie joke colour, the answer you give when you can't, or won't, say what colour something is."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Colourful",
+    "Colours",
+    "Black-and-white film"
+   ],
+   "reason": "Mentions colour, but no colour by name, or it is not an idiom."
+  }
+ ],
+ "section": "Everyday mind"
+}

@@ -1,0 +1,560 @@
+{
+ "id": "marketing-tyre-brands",
+ "text": "Name a brand of car or truck tyre.",
+ "category": "misc",
+ "flavor": "Black rubber rolls along the seabed, tread still deep. Whatever drove it here is not on any map.",
+ "rules": "Any company or brand that makes tyres for cars, trucks, motorbikes or bicycles, past or present.",
+ "answers": [
+  {
+   "answer": "Michelin",
+   "aliases": [
+    "Michellin",
+    "Michlin",
+    "Mitchelin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bridgestone",
+   "aliases": [
+    "Bridgstone",
+    "Bridgestone Tyres",
+    "Bridgestone Tires"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goodyear",
+   "aliases": [
+    "Goodyear Tyres",
+    "Goodyears"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pirelli",
+   "aliases": [
+    "Pirreli",
+    "Pirelly",
+    "Perelli"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Continental",
+   "aliases": [
+    "Conti",
+    "Continental Tyres"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dunlop",
+   "aliases": [
+    "Dunlop Tyres",
+    "Dunlap"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Firestone",
+   "tier": 1
+  },
+  {
+   "answer": "Yokohama",
+   "aliases": [
+    "Yokahama",
+    "Yokohama Tyres"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hankook",
+   "aliases": [
+    "Hancook",
+    "Hankok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kumho",
+   "aliases": [
+    "Kumo",
+    "Kumho Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toyo",
+   "aliases": [
+    "Toyo Tires",
+    "Toyo Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "BFGoodrich",
+   "aliases": [
+    "Goodrich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooper",
+   "aliases": [
+    "Cooper Tires",
+    "Cooper Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Falken",
+   "tier": 2
+  },
+  {
+   "answer": "Nexen",
+   "aliases": [
+    "Nexen Tire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nitto",
+   "tier": 2
+  },
+  {
+   "answer": "Maxxis",
+   "aliases": [
+    "Maxis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kenda",
+   "tier": 2
+  },
+  {
+   "answer": "General Tire",
+   "aliases": [
+    "General"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniroyal",
+   "tier": 2
+  },
+  {
+   "answer": "Nokian",
+   "aliases": [
+    "Nokian Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vredestein",
+   "tier": 2
+  },
+  {
+   "answer": "Kleber",
+   "tier": 2
+  },
+  {
+   "answer": "Sumitomo",
+   "tier": 2
+  },
+  {
+   "answer": "Mickey Thompson",
+   "tier": 2
+  },
+  {
+   "answer": "Achilles",
+   "tier": 2
+  },
+  {
+   "answer": "GT Radial",
+   "aliases": [
+    "Giti",
+    "GT Radial Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westlake",
+   "tier": 2
+  },
+  {
+   "answer": "Sailun",
+   "tier": 2
+  },
+  {
+   "answer": "Linglong",
+   "tier": 2
+  },
+  {
+   "answer": "Triangle",
+   "tier": 2
+  },
+  {
+   "answer": "Double Coin",
+   "tier": 2
+  },
+  {
+   "answer": "Federal",
+   "aliases": [
+    "Federal Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nankang",
+   "tier": 2
+  },
+  {
+   "answer": "Apollo",
+   "aliases": [
+    "Apollo Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MRF",
+   "tier": 2
+  },
+  {
+   "answer": "CEAT",
+   "tier": 2
+  },
+  {
+   "answer": "JK Tyre",
+   "aliases": [
+    "JK Tyres"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lassa",
+   "tier": 2
+  },
+  {
+   "answer": "Petlas",
+   "tier": 2
+  },
+  {
+   "answer": "Barum",
+   "tier": 2
+  },
+  {
+   "answer": "Semperit",
+   "tier": 2
+  },
+  {
+   "answer": "Fulda",
+   "tier": 2
+  },
+  {
+   "answer": "Matador",
+   "tier": 2
+  },
+  {
+   "answer": "Avon",
+   "aliases": [
+    "Avon Tyres"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marangoni",
+   "tier": 3
+  },
+  {
+   "answer": "Mitas",
+   "tier": 3
+  },
+  {
+   "answer": "Trelleborg",
+   "tier": 3
+  },
+  {
+   "answer": "Alliance",
+   "aliases": [
+    "Alliance Tire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titan",
+   "aliases": [
+    "Titan Tire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galaxy",
+   "tier": 3
+  },
+  {
+   "answer": "Metzeler",
+   "tier": 3
+  },
+  {
+   "answer": "Schwalbe",
+   "tier": 3
+  },
+  {
+   "answer": "Vittoria",
+   "tier": 3
+  },
+  {
+   "answer": "Hutchinson",
+   "tier": 3
+  },
+  {
+   "answer": "Panaracer",
+   "tier": 3
+  },
+  {
+   "answer": "WTB",
+   "aliases": [
+    "Wilderness Trail Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roadstone",
+   "tier": 3
+  },
+  {
+   "answer": "Accelera",
+   "tier": 4
+  },
+  {
+   "answer": "Aeolus",
+   "tier": 3
+  },
+  {
+   "answer": "Zeetex",
+   "tier": 4
+  },
+  {
+   "answer": "Davanti",
+   "tier": 3
+  },
+  {
+   "answer": "Landsail",
+   "tier": 3
+  },
+  {
+   "answer": "Hifly",
+   "tier": 4
+  },
+  {
+   "answer": "Atturo",
+   "tier": 4
+  },
+  {
+   "answer": "Delinte",
+   "tier": 4
+  },
+  {
+   "answer": "Kinforest",
+   "tier": 4
+  },
+  {
+   "answer": "Rapid",
+   "tier": 4
+  },
+  {
+   "answer": "Infinity",
+   "tier": 4
+  },
+  {
+   "answer": "Sentury",
+   "tier": 4
+  },
+  {
+   "answer": "Arivo",
+   "tier": 4
+  },
+  {
+   "answer": "Goodride",
+   "aliases": [
+    "Westlake Goodride"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chaoyang",
+   "tier": 4
+  },
+  {
+   "answer": "Wanli",
+   "tier": 4
+  },
+  {
+   "answer": "Riken",
+   "tier": 4
+  },
+  {
+   "answer": "Kormoran",
+   "tier": 4
+  },
+  {
+   "answer": "Tigar",
+   "tier": 4
+  },
+  {
+   "answer": "Debica",
+   "tier": 3
+  },
+  {
+   "answer": "Sava",
+   "tier": 3
+  },
+  {
+   "answer": "Viking",
+   "tier": 3
+  },
+  {
+   "answer": "Gislaved",
+   "tier": 3
+  },
+  {
+   "answer": "Mastercraft",
+   "tier": 3
+  },
+  {
+   "answer": "Hercules",
+   "aliases": [
+    "Hercules Tires"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ironman",
+   "tier": 3
+  },
+  {
+   "answer": "Kelly",
+   "aliases": [
+    "Kelly Springfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Armstrong",
+   "tier": 4
+  },
+  {
+   "answer": "Mohawk",
+   "tier": 4
+  },
+  {
+   "answer": "Dayton",
+   "tier": 3
+  },
+  {
+   "answer": "Seiberling",
+   "tier": 4
+  },
+  {
+   "answer": "Fisk",
+   "tier": 4
+  },
+  {
+   "answer": "Mansfield",
+   "tier": 4
+  },
+  {
+   "answer": "Olympic",
+   "aliases": [
+    "Olympic Tyres"
+   ],
+   "tier": 6,
+   "lore": "An Australian brand made in Footscray, Melbourne, from the 1930s. It merged with Dunlop in 1980 to form Dunlop Olympic."
+  },
+  {
+   "answer": "Pneumant",
+   "tier": 4
+  },
+  {
+   "answer": "Starmaxx",
+   "tier": 4
+  },
+  {
+   "answer": "Kama",
+   "aliases": [
+    "Kama Tyres"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cordiant",
+   "tier": 4
+  },
+  {
+   "answer": "Amtel",
+   "tier": 4
+  },
+  {
+   "answer": "Belshina",
+   "tier": 4
+  },
+  {
+   "answer": "Heidenau",
+   "tier": 4
+  },
+  {
+   "answer": "Shinko",
+   "tier": 3
+  },
+  {
+   "answer": "Duro",
+   "tier": 4
+  },
+  {
+   "answer": "IRC",
+   "aliases": [
+    "Inoue"
+   ],
+   "tier": 3
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Beaurepaires",
+   "aliases": [
+    "Bob Jane T-Marts",
+    "Bob Jane",
+    "Tyrepower",
+    "Tyreright",
+    "Kmart Tyre and Auto",
+    "Tempe Tyres",
+    "Jax Tyres"
+   ],
+   "reason": "A tyre shop, not a tyre brand. Which brand do they fit?"
+  },
+  {
+   "answer": "Michelin Man",
+   "aliases": [
+    "Michelin star",
+    "Michelin Guide"
+   ],
+   "reason": "The mascot or the food guide. Say the company."
+  },
+  {
+   "answer": "Radial",
+   "aliases": [
+    "Tread",
+    "Spare tyre",
+    "Tube",
+    "Rubber",
+    "Wheel",
+    "Rim",
+    "Hubcap"
+   ],
+   "reason": "A tyre part or word, not a brand."
+  }
+ ],
+ "section": "Brands"
+}

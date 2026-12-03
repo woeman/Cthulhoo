@@ -1,0 +1,1093 @@
+{
+ "id": "accounting-containers",
+ "text": "Name a type of container.",
+ "category": "misc",
+ "flavor": "Something to hold something else. Sealed jars wash up on the shore; nobody opens them twice.",
+ "rules": "Any object made to hold, carry or store things or liquids, from a cup to a shipping container.",
+ "answers": [
+  {
+   "answer": "Box",
+   "aliases": [
+    "Boxes",
+    "Cardboard box",
+    "Shoebox",
+    "Bocks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jar",
+   "aliases": [
+    "Jars",
+    "Glass jar",
+    "Jam jar",
+    "Mason jar",
+    "Jarr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bottle",
+   "aliases": [
+    "Bottles",
+    "Water bottle",
+    "Botle",
+    "Bottel",
+    "Glass bottle",
+    "Plastic bottle",
+    "Drink bottle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bucket",
+   "aliases": [
+    "Buckets",
+    "Pail",
+    "Pails",
+    "Bukket",
+    "Buckit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bag",
+   "aliases": [
+    "Bags",
+    "Plastic bag",
+    "Paper bag",
+    "Shopping bag",
+    "Carry bag",
+    "Tote bag",
+    "Tote"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bowl",
+   "aliases": [
+    "Bowls",
+    "Mixing bowl"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cup",
+   "tier": 1,
+   "aliases": [
+    "Cups",
+    "Teacup",
+    "Coffee cup"
+   ]
+  },
+  {
+   "answer": "Mug",
+   "tier": 1,
+   "aliases": [
+    "Mugs"
+   ]
+  },
+  {
+   "answer": "Basket",
+   "aliases": [
+    "Baskets",
+    "Laundry basket",
+    "Picnic basket",
+    "Baskit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tin",
+   "aliases": [
+    "Tins",
+    "Can",
+    "Cans",
+    "Tin can",
+    "Biscuit tin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bin",
+   "aliases": [
+    "Bins",
+    "Rubbish bin",
+    "Wheelie bin",
+    "Trash can",
+    "Garbage bin",
+    "Wastepaper basket",
+    "Dustbin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lunchbox",
+   "aliases": [
+    "Lunchboxes",
+    "Bento box",
+    "Bento",
+    "Lunch bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tupperware",
+   "aliases": [
+    "Plastic container",
+    "Takeaway container",
+    "Food container",
+    "Tupperwear",
+    "Glad container"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crate",
+   "aliases": [
+    "Crates",
+    "Milk crate",
+    "Fruit crate",
+    "Wooden crate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barrel",
+   "tier": 2,
+   "aliases": [
+    "Barrels"
+   ]
+  },
+  {
+   "answer": "Keg",
+   "tier": 2,
+   "aliases": [
+    "Kegs"
+   ]
+  },
+  {
+   "answer": "Cask",
+   "tier": 2,
+   "aliases": [
+    "Casks"
+   ]
+  },
+  {
+   "answer": "Drum",
+   "tier": 2,
+   "aliases": [
+    "Drums",
+    "Oil drum"
+   ]
+  },
+  {
+   "answer": "Chest",
+   "tier": 2,
+   "aliases": [
+    "Chests",
+    "Treasure chest"
+   ]
+  },
+  {
+   "answer": "Toy box",
+   "tier": 2,
+   "aliases": [
+    "Toy chest"
+   ]
+  },
+  {
+   "answer": "Trunk",
+   "tier": 2,
+   "aliases": [
+    "Trunks"
+   ]
+  },
+  {
+   "answer": "Suitcase",
+   "aliases": [
+    "Suitcases",
+    "Luggage",
+    "Port"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Backpack",
+   "aliases": [
+    "Backpacks",
+    "Schoolbag",
+    "Rucksack",
+    "Knapsack",
+    "Bag pack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envelope",
+   "tier": 2,
+   "aliases": [
+    "Envelopes",
+    "Envelop"
+   ]
+  },
+  {
+   "answer": "Parcel",
+   "tier": 2
+  },
+  {
+   "answer": "Packet",
+   "tier": 2
+  },
+  {
+   "answer": "Jug",
+   "aliases": [
+    "Jugs",
+    "Pitcher",
+    "Pitchers",
+    "Carafe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vase",
+   "aliases": [
+    "Vases",
+    "Vayse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pot",
+   "tier": 2,
+   "aliases": [
+    "Pots",
+    "Cooking pot"
+   ]
+  },
+  {
+   "answer": "Saucepan",
+   "tier": 2,
+   "aliases": [
+    "Pan"
+   ]
+  },
+  {
+   "answer": "Flowerpot",
+   "tier": 2,
+   "aliases": [
+    "Plant pot"
+   ]
+  },
+  {
+   "answer": "Kettle",
+   "tier": 2,
+   "aliases": [
+    "Kettles"
+   ]
+  },
+  {
+   "answer": "Teapot",
+   "tier": 2
+  },
+  {
+   "answer": "Coffee pot",
+   "tier": 2
+  },
+  {
+   "answer": "Thermos",
+   "aliases": [
+    "Flask",
+    "Flasks",
+    "Vacuum flask",
+    "Thermos flask"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Esky",
+   "aliases": [
+    "Cooler",
+    "Cool box",
+    "Chilly bin",
+    "Cooler box",
+    "Ice box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shipping container",
+   "aliases": [
+    "Container",
+    "Freight container",
+    "Sea container",
+    "Cargo container"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tank",
+   "tier": 2,
+   "aliases": [
+    "Tanks",
+    "Water tank",
+    "Rainwater tank",
+    "Petrol tank"
+   ]
+  },
+  {
+   "answer": "Fish tank",
+   "tier": 2,
+   "aliases": [
+    "Aquarium"
+   ]
+  },
+  {
+   "answer": "Jerry can",
+   "aliases": [
+    "Fuel can",
+    "Petrol can",
+    "Gerry can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carton",
+   "aliases": [
+    "Cartons",
+    "Milk carton",
+    "Egg carton",
+    "Juice box",
+    "Poppers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tube",
+   "aliases": [
+    "Tubes",
+    "Toothpaste tube"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canister",
+   "aliases": [
+    "Canisters",
+    "Tea canister",
+    "Caddy",
+    "Tea caddy",
+    "Cannister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ziplock bag",
+   "aliases": [
+    "Snap lock bag",
+    "Sandwich bag",
+    "Freezer bag",
+    "Cooler bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purse",
+   "tier": 2,
+   "aliases": [
+    "Coin purse"
+   ]
+  },
+  {
+   "answer": "Wallet",
+   "tier": 2
+  },
+  {
+   "answer": "Handbag",
+   "tier": 2,
+   "aliases": [
+    "Clutch"
+   ]
+  },
+  {
+   "answer": "Pencil case",
+   "aliases": [
+    "Pencil cases"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toolbox",
+   "aliases": [
+    "Toolboxes",
+    "Tackle box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jewellery box",
+   "aliases": [
+    "Jewelry box",
+    "Trinket box",
+    "Music box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Piggy bank",
+   "aliases": [
+    "Money box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drawer",
+   "tier": 2,
+   "aliases": [
+    "Drawers"
+   ]
+  },
+  {
+   "answer": "Cupboard",
+   "tier": 2,
+   "aliases": [
+    "Cupboards"
+   ]
+  },
+  {
+   "answer": "Cabinet",
+   "tier": 2
+  },
+  {
+   "answer": "Wardrobe",
+   "tier": 2
+  },
+  {
+   "answer": "Sack",
+   "aliases": [
+    "Sacks",
+    "Hessian sack",
+    "Potato sack",
+    "Sandbag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass",
+   "aliases": [
+    "Glasses",
+    "Tumbler",
+    "Beaker",
+    "Beakers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plate",
+   "tier": 2,
+   "aliases": [
+    "Plates"
+   ]
+  },
+  {
+   "answer": "Tray",
+   "tier": 2,
+   "aliases": [
+    "Trays"
+   ]
+  },
+  {
+   "answer": "Platter",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow",
+   "tier": 2
+  },
+  {
+   "answer": "Trolley",
+   "tier": 2,
+   "aliases": [
+    "Shopping trolley"
+   ]
+  },
+  {
+   "answer": "Cage",
+   "aliases": [
+    "Cages",
+    "Birdcage",
+    "Hutch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Test tube",
+   "tier": 2,
+   "aliases": [
+    "Test tubes"
+   ]
+  },
+  {
+   "answer": "Conical flask",
+   "tier": 2
+  },
+  {
+   "answer": "Petri dish",
+   "tier": 2
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Refrigerator",
+    "Freezer",
+    "Crisper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vat",
+   "tier": 2,
+   "aliases": [
+    "Vats"
+   ]
+  },
+  {
+   "answer": "Tub",
+   "tier": 2,
+   "aliases": [
+    "Tubs",
+    "Ice cream tub"
+   ]
+  },
+  {
+   "answer": "Bathtub",
+   "tier": 2,
+   "aliases": [
+    "Bath"
+   ]
+  },
+  {
+   "answer": "Pouch",
+   "aliases": [
+    "Pouches",
+    "Bum bag",
+    "Fanny pack",
+    "Belt bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quiver",
+   "aliases": [
+    "Quivers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holster",
+   "tier": 2
+  },
+  {
+   "answer": "Scabbard",
+   "tier": 2
+  },
+  {
+   "answer": "Sheath",
+   "tier": 2
+  },
+  {
+   "answer": "Briefcase",
+   "tier": 2,
+   "aliases": [
+    "Briefcases",
+    "Attaché case"
+   ]
+  },
+  {
+   "answer": "Satchel",
+   "tier": 2,
+   "aliases": [
+    "Satchels"
+   ]
+  },
+  {
+   "answer": "Hamper",
+   "aliases": [
+    "Hampers",
+    "Christmas hamper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg cup",
+   "tier": 2
+  },
+  {
+   "answer": "Ramekin",
+   "tier": 2,
+   "aliases": [
+    "Ramekins"
+   ]
+  },
+  {
+   "answer": "Gravy boat",
+   "tier": 2,
+   "aliases": [
+    "Sauce boat"
+   ]
+  },
+  {
+   "answer": "Butter dish",
+   "tier": 2
+  },
+  {
+   "answer": "Sugar bowl",
+   "tier": 2
+  },
+  {
+   "answer": "Salt shaker",
+   "tier": 2,
+   "aliases": [
+    "Salt cellar"
+   ]
+  },
+  {
+   "answer": "Storage box",
+   "aliases": [
+    "Storage tub",
+    "Plastic tub"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Punnet",
+   "aliases": [
+    "Punnets",
+    "Strawberry punnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Time capsule",
+   "aliases": [
+    "Capsule",
+    "Capsules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silo",
+   "aliases": [
+    "Silos",
+    "Grain silo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skip",
+   "aliases": [
+    "Skip bin",
+    "Dumpster",
+    "Skip bins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hatbox",
+   "tier": 2
+  },
+  {
+   "answer": "Watering can",
+   "aliases": [
+    "Watering cans",
+    "Water can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basin",
+   "tier": 2,
+   "aliases": [
+    "Wash basin"
+   ]
+  },
+  {
+   "answer": "Ewer",
+   "tier": 2
+  },
+  {
+   "answer": "Sink",
+   "tier": 2
+  },
+  {
+   "answer": "Goblet",
+   "tier": 2
+  },
+  {
+   "answer": "Chalice",
+   "tier": 2
+  },
+  {
+   "answer": "Stein",
+   "tier": 2
+  },
+  {
+   "answer": "Tankard",
+   "tier": 2
+  },
+  {
+   "answer": "Canteen",
+   "aliases": [
+    "Water canteen",
+    "Waterskin",
+    "Camelbak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Safe",
+   "aliases": [
+    "Safes",
+    "Strongbox",
+    "Lockbox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Locker",
+   "aliases": [
+    "Lockers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amphora",
+   "aliases": [
+    "Amphorae",
+    "Amphoras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urn",
+   "aliases": [
+    "Urns",
+    "Tea urn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hogshead",
+   "aliases": [
+    "Firkin",
+    "Tun",
+    "Puncheon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Demijohn",
+   "aliases": [
+    "Carboy",
+    "Demijohns"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ampoule",
+   "tier": 3,
+   "aliases": [
+    "Ampule"
+   ]
+  },
+  {
+   "answer": "Vial",
+   "tier": 3,
+   "aliases": [
+    "Vials",
+    "Phial"
+   ]
+  },
+  {
+   "answer": "Decanter",
+   "aliases": [
+    "Decanters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tureen",
+   "aliases": [
+    "Soup tureen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crock",
+   "aliases": [
+    "Crocks",
+    "Crock pot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Billy",
+   "aliases": [
+    "Billycan",
+    "Pannikin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dilly bag",
+   "tier": 3
+  },
+  {
+   "answer": "Coolamon",
+   "tier": 3,
+   "aliases": [
+    "Coolamons"
+   ]
+  },
+  {
+   "answer": "Gourd",
+   "aliases": [
+    "Gourds",
+    "Calabash",
+    "Calabashes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiffin",
+   "aliases": [
+    "Tiffin box",
+    "Tiffin carrier",
+    "Dabba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hip flask",
+   "tier": 3
+  },
+  {
+   "answer": "Coffer",
+   "aliases": [
+    "Coffers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bandbox",
+   "tier": 3
+  },
+  {
+   "answer": "Creel",
+   "aliases": [
+    "Fish creel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pannier",
+   "aliases": [
+    "Panniers",
+    "Saddlebag",
+    "Saddlebags"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hope chest",
+   "tier": 3,
+   "aliases": [
+    "Kist",
+    "Blanket box"
+   ]
+  },
+  {
+   "answer": "Ottoman",
+   "tier": 3
+  },
+  {
+   "answer": "Cruet",
+   "aliases": [
+    "Cruets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cachepot",
+   "tier": 3
+  },
+  {
+   "answer": "Planter",
+   "aliases": [
+    "Jardinière",
+    "Window box"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hod",
+   "tier": 3
+  },
+  {
+   "answer": "Coal scuttle",
+   "tier": 3,
+   "aliases": [
+    "Scuttle"
+   ]
+  },
+  {
+   "answer": "Bushel basket",
+   "tier": 3,
+   "aliases": [
+    "Bushel"
+   ]
+  },
+  {
+   "answer": "Trug",
+   "tier": 3,
+   "aliases": [
+    "Trugs"
+   ]
+  },
+  {
+   "answer": "Pithos",
+   "aliases": [
+    "Pithoi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Krater",
+   "tier": 3
+  },
+  {
+   "answer": "Kylix",
+   "tier": 3
+  },
+  {
+   "answer": "Tinderbox",
+   "tier": 3
+  },
+  {
+   "answer": "Matchbox",
+   "tier": 3
+  },
+  {
+   "answer": "Pill box",
+   "aliases": [
+    "Pill organiser",
+    "Dosette box"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blister pack",
+   "aliases": [
+    "Blister packs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CD case",
+   "aliases": [
+    "Jewel case",
+    "DVD case"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Portmanteau",
+   "tier": 3
+  },
+  {
+   "answer": "Steamer trunk",
+   "tier": 3
+  },
+  {
+   "answer": "Gladstone bag",
+   "tier": 3,
+   "aliases": [
+    "Doctor's bag",
+    "Doctor bag"
+   ]
+  },
+  {
+   "answer": "Carpet bag",
+   "tier": 3
+  },
+  {
+   "answer": "Duffel bag",
+   "aliases": [
+    "Duffle bag",
+    "Kit bag",
+    "Sea bag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ditty bag",
+   "aliases": [
+    "Ditty box"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bilum",
+   "aliases": [
+    "String bag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Furoshiki",
+   "tier": 3
+  },
+  {
+   "answer": "Etui",
+   "aliases": [
+    "Needle case"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cista",
+   "tier": 6,
+   "lore": "An ancient Etruscan and Roman box, usually a bronze cylinder with feet, used to keep mirrors, combs and perfume bottles."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Lid",
+   "aliases": [
+    "Cork",
+    "Cap",
+    "Stopper",
+    "Plug"
+   ],
+   "reason": "That closes a container. It does not hold anything."
+  },
+  {
+   "answer": "Shelf",
+   "aliases": [
+    "Hook",
+    "Rack",
+    "Table"
+   ],
+   "reason": "Things sit on it, not inside it."
+  },
+  {
+   "answer": "Thing",
+   "aliases": [
+    "Storage",
+    "Object"
+   ],
+   "reason": "Too general. Which container?"
+  }
+ ],
+ "section": "Business life"
+}

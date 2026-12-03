@@ -1,0 +1,1646 @@
+{
+ "id": "psychology-hobbies",
+ "text": "Name a hobby.",
+ "category": "misc",
+ "flavor": "What do you do on a long night at the bottom of the sea? The divers knit. The things outside watch them knit.",
+ "rules": "Any pastime people do for fun in their spare time: making, collecting, playing, learning or getting outdoors.",
+ "answers": [
+  {
+   "answer": "Reading",
+   "aliases": [
+    "Reading books",
+    "Read",
+    "Raeding"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gaming",
+   "aliases": [
+    "Video games",
+    "Playing video games",
+    "Gamer",
+    "Video gaming",
+    "Computer games"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drawing",
+   "aliases": [
+    "Sketching",
+    "Draw",
+    "Doodling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Painting",
+   "aliases": [
+    "Paint",
+    "Watercolour",
+    "Watercolor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cooking",
+   "aliases": [
+    "Baking",
+    "Cook",
+    "Bake",
+    "Cookery"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gardening",
+   "aliases": [
+    "Garden",
+    "Gardenning"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knitting",
+   "aliases": [
+    "Knit",
+    "Kniting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fishing",
+   "aliases": [
+    "Fish",
+    "Angling",
+    "Fishin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Photography",
+   "aliases": [
+    "Taking photos",
+    "Photos",
+    "Photographer",
+    "Photograpy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Collecting",
+   "aliases": [
+    "Stamp collecting",
+    "Philately",
+    "Coin collecting",
+    "Collect"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sport",
+   "aliases": [
+    "Sports",
+    "Playing sport"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Playing music",
+    "Playing an instrument",
+    "Listening to music",
+    "Guitar",
+    "Piano"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dancing",
+   "aliases": [
+    "Dance",
+    "Ballet",
+    "Hip hop dance",
+    "Ballroom dancing",
+    "Line dancing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Singing",
+   "aliases": [
+    "Karaoke",
+    "Choir",
+    "Sing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Writing",
+   "aliases": [
+    "Creative writing",
+    "Poetry",
+    "Journaling",
+    "Diary",
+    "Blogging",
+    "Writing stories"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crochet",
+   "aliases": [
+    "Crocheting",
+    "Crochetting",
+    "Crotchet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sewing",
+   "aliases": [
+    "Sew",
+    "Quilting",
+    "Embroidery",
+    "Cross-stitch",
+    "Needlepoint",
+    "Tapestry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiking",
+   "aliases": [
+    "Bushwalking",
+    "Trekking",
+    "Rambling",
+    "Tramping",
+    "Walking",
+    "Hillwalking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camping",
+   "tier": 2
+  },
+  {
+   "answer": "Cycling",
+   "aliases": [
+    "Bike riding",
+    "Riding a bike",
+    "Mountain biking",
+    "BMX"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Running",
+   "aliases": [
+    "Jogging",
+    "Parkrun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming",
+   "tier": 2
+  },
+  {
+   "answer": "Surfing",
+   "aliases": [
+    "Bodyboarding",
+    "Boogie boarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skateboarding",
+   "aliases": [
+    "Skating",
+    "Rollerskating",
+    "Rollerblading",
+    "Inline skating",
+    "Scootering",
+    "Scooter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yoga",
+   "aliases": [
+    "Pilates",
+    "Meditation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Going to the gym",
+   "aliases": [
+    "Gym",
+    "Weightlifting",
+    "Working out",
+    "Bodybuilding",
+    "Exercise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lego",
+   "aliases": [
+    "Building Lego",
+    "Lego building"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jigsaw puzzles",
+   "aliases": [
+    "Jigsaws",
+    "Puzzles",
+    "Jigsaw",
+    "Crosswords",
+    "Sudoku",
+    "Wordle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Board games",
+   "aliases": [
+    "Chess",
+    "Card games",
+    "Tabletop games",
+    "Dungeons and Dragons",
+    "D&D",
+    "Tabletop RPG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Model building",
+   "aliases": [
+    "Model making",
+    "Model trains",
+    "Model railways",
+    "Model planes",
+    "Scale models",
+    "Airfix",
+    "Warhammer",
+    "Miniature painting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird watching",
+   "aliases": [
+    "Birding",
+    "Twitching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Origami",
+   "aliases": [
+    "Paper folding",
+    "Paper craft",
+    "Scrapbooking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pottery",
+   "aliases": [
+    "Ceramics",
+    "Clay",
+    "Sculpting",
+    "Sculpture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woodworking",
+   "aliases": [
+    "Woodwork",
+    "Carpentry",
+    "Whittling",
+    "Wood carving",
+    "Woodturning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Travelling",
+   "aliases": [
+    "Traveling",
+    "Travel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Watching movies",
+   "aliases": [
+    "Movies",
+    "Films",
+    "Watching TV",
+    "TV",
+    "Binge-watching",
+    "Netflix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Podcasts",
+   "aliases": [
+    "Listening to podcasts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coding",
+   "aliases": [
+    "Programming",
+    "Computers",
+    "Making apps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volunteering",
+   "aliases": [
+    "Volunteer work",
+    "Charity work"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Learning a language",
+   "aliases": [
+    "Languages",
+    "Language learning",
+    "Duolingo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic",
+   "aliases": [
+    "Magic tricks",
+    "Juggling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horse riding",
+   "aliases": [
+    "Horseback riding",
+    "Riding",
+    "Equestrian",
+    "Pony club"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock climbing",
+   "aliases": [
+    "Climbing",
+    "Bouldering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skiing",
+   "aliases": [
+    "Snowboarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golf",
+   "aliases": [
+    "Mini golf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Pickleball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowling",
+   "aliases": [
+    "Tenpin bowling",
+    "Lawn bowls",
+    "Bowls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scuba diving",
+   "aliases": [
+    "Diving",
+    "Snorkelling",
+    "Snorkeling",
+    "Freediving"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sailing",
+   "aliases": [
+    "Kayaking",
+    "Canoeing",
+    "Rowing",
+    "Paddleboarding",
+    "Stand up paddle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Martial arts",
+   "aliases": [
+    "Karate",
+    "Taekwondo",
+    "Judo",
+    "Boxing",
+    "Kickboxing",
+    "Jiu-jitsu",
+    "BJJ",
+    "Kung fu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calligraphy",
+   "aliases": [
+    "Hand lettering",
+    "Lettering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jewellery making",
+   "aliases": [
+    "Jewelry making",
+    "Beading",
+    "Beadwork",
+    "Friendship bracelets",
+    "Bracelet making"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candle making",
+   "aliases": [
+    "Soap making"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brewing",
+   "aliases": [
+    "Home brewing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fossil hunting",
+   "aliases": [
+    "Rock collecting",
+    "Rockhounding",
+    "Fossicking",
+    "Gem fossicking",
+    "Gold panning",
+    "Metal detecting",
+    "Beachcombing",
+    "Shell collecting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Astronomy",
+   "aliases": [
+    "Stargazing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishkeeping",
+   "aliases": [
+    "Aquariums",
+    "Keeping fish",
+    "Aquascaping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pets",
+   "aliases": [
+    "Keeping pets",
+    "Dog training",
+    "Dog walking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thrifting",
+   "aliases": [
+    "Op shopping",
+    "Antiquing",
+    "Garage sales",
+    "Vintage shopping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cosplay",
+   "aliases": [
+    "Costume making"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anime",
+   "aliases": [
+    "Manga",
+    "Watching anime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Comic books",
+   "aliases": [
+    "Comics",
+    "Collecting comics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trading cards",
+   "aliases": [
+    "Pokémon cards",
+    "Footy cards",
+    "Sports cards",
+    "Magic: The Gathering",
+    "Yu-Gi-Oh cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kite flying",
+   "aliases": [
+    "Flying kites",
+    "Kites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drones",
+   "aliases": [
+    "Flying drones",
+    "Drone racing",
+    "Remote control cars",
+    "RC cars"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geocaching",
+   "tier": 2
+  },
+  {
+   "answer": "Escape rooms",
+   "tier": 2
+  },
+  {
+   "answer": "Quizzes",
+   "aliases": [
+    "Trivia",
+    "Pub trivia",
+    "Quiz nights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stand-up comedy",
+   "aliases": [
+    "Improv",
+    "Acting",
+    "Theatre",
+    "Drama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card making",
+   "tier": 2
+  },
+  {
+   "answer": "Colouring in",
+   "aliases": [
+    "Coloring",
+    "Colouring",
+    "Adult colouring"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diamond painting",
+   "aliases": [
+    "Paint by numbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubik's cube",
+   "aliases": [
+    "Speedcubing",
+    "Cubing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yo-yo",
+   "aliases": [
+    "Kendama",
+    "Fidget spinning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tie-dye",
+   "aliases": [
+    "Screen printing",
+    "Lino printing",
+    "Printmaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macramé",
+   "tier": 3
+  },
+  {
+   "answer": "Weaving",
+   "tier": 3
+  },
+  {
+   "answer": "Spinning",
+   "tier": 3,
+   "aliases": [
+    "Yarn spinning"
+   ]
+  },
+  {
+   "answer": "Felting",
+   "tier": 3,
+   "aliases": [
+    "Needle felting"
+   ]
+  },
+  {
+   "answer": "Lace making",
+   "tier": 3,
+   "aliases": [
+    "Tatting"
+   ]
+  },
+  {
+   "answer": "Rug hooking",
+   "tier": 3,
+   "aliases": [
+    "Latch hook"
+   ]
+  },
+  {
+   "answer": "Punch needle",
+   "tier": 3
+  },
+  {
+   "answer": "Patchwork",
+   "tier": 3
+  },
+  {
+   "answer": "Upcycling",
+   "tier": 3
+  },
+  {
+   "answer": "Furniture restoration",
+   "tier": 3,
+   "aliases": [
+    "Restoring furniture"
+   ]
+  },
+  {
+   "answer": "Car restoration",
+   "tier": 3,
+   "aliases": [
+    "Restoring cars"
+   ]
+  },
+  {
+   "answer": "Motorbikes",
+   "tier": 3,
+   "aliases": [
+    "Motorcycling"
+   ]
+  },
+  {
+   "answer": "Car tinkering",
+   "tier": 3,
+   "aliases": [
+    "Working on cars"
+   ]
+  },
+  {
+   "answer": "Go-karting",
+   "tier": 3,
+   "aliases": [
+    "Karting"
+   ]
+  },
+  {
+   "answer": "Fourwheel driving",
+   "tier": 3,
+   "aliases": [
+    "4WD",
+    "Off-roading"
+   ]
+  },
+  {
+   "answer": "Caravanning",
+   "tier": 3
+  },
+  {
+   "answer": "Glamping",
+   "tier": 3
+  },
+  {
+   "answer": "Backpacking",
+   "tier": 3
+  },
+  {
+   "answer": "Hunting",
+   "tier": 3
+  },
+  {
+   "answer": "Archery",
+   "tier": 3
+  },
+  {
+   "answer": "Fencing",
+   "tier": 3
+  },
+  {
+   "answer": "Shooting",
+   "tier": 3,
+   "aliases": [
+    "Target shooting",
+    "Clay pigeon shooting"
+   ]
+  },
+  {
+   "answer": "Paintball",
+   "tier": 3
+  },
+  {
+   "answer": "Laser tag",
+   "tier": 3
+  },
+  {
+   "answer": "Airsoft",
+   "tier": 3
+  },
+  {
+   "answer": "Parkour",
+   "tier": 3,
+   "aliases": [
+    "Freerunning"
+   ]
+  },
+  {
+   "answer": "Trampolining",
+   "tier": 3
+  },
+  {
+   "answer": "Gymnastics",
+   "tier": 3
+  },
+  {
+   "answer": "Cheerleading",
+   "tier": 3
+  },
+  {
+   "answer": "Hula hooping",
+   "tier": 3,
+   "aliases": [
+    "Hula hoop"
+   ]
+  },
+  {
+   "answer": "Skipping",
+   "tier": 3,
+   "aliases": [
+    "Jump rope"
+   ]
+  },
+  {
+   "answer": "Frisbee",
+   "tier": 3,
+   "aliases": [
+    "Disc golf",
+    "Ultimate frisbee"
+   ]
+  },
+  {
+   "answer": "Slacklining",
+   "tier": 3
+  },
+  {
+   "answer": "Unicycling",
+   "tier": 3
+  },
+  {
+   "answer": "Paragliding",
+   "tier": 3,
+   "aliases": [
+    "Hang gliding"
+   ]
+  },
+  {
+   "answer": "Skydiving",
+   "tier": 3
+  },
+  {
+   "answer": "Bungee jumping",
+   "tier": 3
+  },
+  {
+   "answer": "Kitesurfing",
+   "tier": 3,
+   "aliases": [
+    "Windsurfing"
+   ]
+  },
+  {
+   "answer": "Wakeboarding",
+   "tier": 3,
+   "aliases": [
+    "Waterskiing"
+   ]
+  },
+  {
+   "answer": "Spearfishing",
+   "tier": 3
+  },
+  {
+   "answer": "Fly fishing",
+   "tier": 3,
+   "aliases": [
+    "Fly-tying"
+   ]
+  },
+  {
+   "answer": "Beekeeping",
+   "tier": 3
+  },
+  {
+   "answer": "Chicken keeping",
+   "tier": 3,
+   "aliases": [
+    "Keeping chickens"
+   ]
+  },
+  {
+   "answer": "Bonsai",
+   "tier": 3
+  },
+  {
+   "answer": "Composting",
+   "tier": 3
+  },
+  {
+   "answer": "Foraging",
+   "tier": 3,
+   "aliases": [
+    "Mushroom hunting"
+   ]
+  },
+  {
+   "answer": "Orchid growing",
+   "tier": 3,
+   "aliases": [
+    "Growing orchids"
+   ]
+  },
+  {
+   "answer": "Succulents",
+   "tier": 3,
+   "aliases": [
+    "Houseplants",
+    "Plant collecting"
+   ]
+  },
+  {
+   "answer": "Terrariums",
+   "tier": 3
+  },
+  {
+   "answer": "Flower arranging",
+   "tier": 3,
+   "aliases": [
+    "Ikebana",
+    "Floristry"
+   ]
+  },
+  {
+   "answer": "Pressing flowers",
+   "tier": 3,
+   "aliases": [
+    "Flower pressing"
+   ]
+  },
+  {
+   "answer": "Cake decorating",
+   "tier": 3
+  },
+  {
+   "answer": "Bread making",
+   "tier": 3,
+   "aliases": [
+    "Sourdough"
+   ]
+  },
+  {
+   "answer": "Cheese making",
+   "tier": 3
+  },
+  {
+   "answer": "Pickling",
+   "tier": 3,
+   "aliases": [
+    "Fermenting",
+    "Fermentation"
+   ]
+  },
+  {
+   "answer": "Coffee",
+   "tier": 3,
+   "aliases": [
+    "Home barista"
+   ]
+  },
+  {
+   "answer": "Tea",
+   "tier": 3,
+   "aliases": [
+    "Tea ceremony"
+   ]
+  },
+  {
+   "answer": "Food blogging",
+   "tier": 3
+  },
+  {
+   "answer": "Vlogging",
+   "tier": 3,
+   "aliases": [
+    "YouTube",
+    "Making videos",
+    "Streaming",
+    "Twitch"
+   ]
+  },
+  {
+   "answer": "Video editing",
+   "tier": 3
+  },
+  {
+   "answer": "Animation",
+   "tier": 3,
+   "aliases": [
+    "Stop motion"
+   ]
+  },
+  {
+   "answer": "Digital art",
+   "tier": 3,
+   "aliases": [
+    "Graphic design"
+   ]
+  },
+  {
+   "answer": "3D printing",
+   "tier": 3
+  },
+  {
+   "answer": "Electronics",
+   "tier": 3,
+   "aliases": [
+    "Arduino",
+    "Raspberry Pi",
+    "Robotics"
+   ]
+  },
+  {
+   "answer": "Ham radio",
+   "tier": 3,
+   "aliases": [
+    "Amateur radio"
+   ]
+  },
+  {
+   "answer": "Lock picking",
+   "tier": 3
+  },
+  {
+   "answer": "Genealogy",
+   "tier": 3,
+   "aliases": [
+    "Family history",
+    "Family tree"
+   ]
+  },
+  {
+   "answer": "Cartography",
+   "tier": 3,
+   "aliases": [
+    "Map making"
+   ]
+  },
+  {
+   "answer": "Worldbuilding",
+   "tier": 3
+  },
+  {
+   "answer": "Fan fiction",
+   "tier": 3
+  },
+  {
+   "answer": "Book club",
+   "tier": 3
+  },
+  {
+   "answer": "Poetry slam",
+   "tier": 3
+  },
+  {
+   "answer": "Debating",
+   "tier": 3
+  },
+  {
+   "answer": "Bridge",
+   "tier": 3,
+   "aliases": [
+    "Contract bridge"
+   ]
+  },
+  {
+   "answer": "Mahjong",
+   "tier": 3
+  },
+  {
+   "answer": "Backgammon",
+   "tier": 3
+  },
+  {
+   "answer": "Go",
+   "tier": 3,
+   "aliases": [
+    "Weiqi",
+    "Baduk"
+   ]
+  },
+  {
+   "answer": "Dominoes",
+   "tier": 3
+  },
+  {
+   "answer": "Darts",
+   "tier": 3
+  },
+  {
+   "answer": "Pool",
+   "tier": 3,
+   "aliases": [
+    "Billiards",
+    "Snooker"
+   ]
+  },
+  {
+   "answer": "Table tennis",
+   "tier": 3,
+   "aliases": [
+    "Ping pong"
+   ]
+  },
+  {
+   "answer": "Badminton",
+   "tier": 3
+  },
+  {
+   "answer": "Squash",
+   "tier": 3
+  },
+  {
+   "answer": "Croquet",
+   "tier": 3
+  },
+  {
+   "answer": "Petanque",
+   "tier": 3,
+   "aliases": [
+    "Boules",
+    "Bocce"
+   ]
+  },
+  {
+   "answer": "Train spotting",
+   "tier": 3
+  },
+  {
+   "answer": "Plane spotting",
+   "tier": 3
+  },
+  {
+   "answer": "Bus spotting",
+   "tier": 3
+  },
+  {
+   "answer": "Storm chasing",
+   "tier": 3
+  },
+  {
+   "answer": "Urban exploring",
+   "tier": 3,
+   "aliases": [
+    "Urbex"
+   ]
+  },
+  {
+   "answer": "Ghost hunting",
+   "tier": 3
+  },
+  {
+   "answer": "Brass rubbing",
+   "tier": 3
+  },
+  {
+   "answer": "Fountain pens",
+   "tier": 3,
+   "aliases": [
+    "Pen collecting"
+   ]
+  },
+  {
+   "answer": "Watch collecting",
+   "tier": 3
+  },
+  {
+   "answer": "Vinyl",
+   "tier": 3,
+   "aliases": [
+    "Record collecting"
+   ]
+  },
+  {
+   "answer": "Sneaker collecting",
+   "tier": 3,
+   "aliases": [
+    "Sneakerhead"
+   ]
+  },
+  {
+   "answer": "Toy collecting",
+   "tier": 3,
+   "aliases": [
+    "Action figures",
+    "Funko Pops"
+   ]
+  },
+  {
+   "answer": "Doll collecting",
+   "tier": 3,
+   "aliases": [
+    "Dollhouses"
+   ]
+  },
+  {
+   "answer": "Postcard collecting",
+   "tier": 3,
+   "aliases": [
+    "Deltiology"
+   ]
+  },
+  {
+   "answer": "Matchbox cars",
+   "tier": 3,
+   "aliases": [
+    "Hot Wheels"
+   ]
+  },
+  {
+   "answer": "Autograph collecting",
+   "tier": 3,
+   "aliases": [
+    "Autographs"
+   ]
+  },
+  {
+   "answer": "Badge collecting",
+   "tier": 3,
+   "aliases": [
+    "Pin trading",
+    "Pins"
+   ]
+  },
+  {
+   "answer": "Rock painting",
+   "tier": 3,
+   "aliases": [
+    "Painted rocks"
+   ]
+  },
+  {
+   "answer": "Sandcastle building",
+   "tier": 3,
+   "aliases": [
+    "Sandcastles"
+   ]
+  },
+  {
+   "answer": "Ice skating",
+   "tier": 3
+  },
+  {
+   "answer": "Roller derby",
+   "tier": 3
+  },
+  {
+   "answer": "Dragon boating",
+   "tier": 3,
+   "aliases": [
+    "Dragon boat"
+   ]
+  },
+  {
+   "answer": "Surf lifesaving",
+   "tier": 3,
+   "aliases": [
+    "Nippers"
+   ]
+  },
+  {
+   "answer": "Footy",
+   "tier": 3,
+   "aliases": [
+    "Football",
+    "Soccer",
+    "AFL",
+    "Rugby league"
+   ]
+  },
+  {
+   "answer": "Basketball",
+   "tier": 3
+  },
+  {
+   "answer": "Netball",
+   "tier": 3
+  },
+  {
+   "answer": "Cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Volleyball",
+   "tier": 3,
+   "aliases": [
+    "Beach volleyball"
+   ]
+  },
+  {
+   "answer": "Hockey",
+   "tier": 3
+  },
+  {
+   "answer": "Lacrosse",
+   "tier": 3
+  },
+  {
+   "answer": "Baseball",
+   "tier": 3,
+   "aliases": [
+    "Softball"
+   ]
+  },
+  {
+   "answer": "Puppetry",
+   "tier": 3
+  },
+  {
+   "answer": "Ventriloquism",
+   "tier": 3
+  },
+  {
+   "answer": "Busking",
+   "tier": 3
+  },
+  {
+   "answer": "DJing",
+   "tier": 3,
+   "aliases": [
+    "DJ"
+   ]
+  },
+  {
+   "answer": "Music production",
+   "tier": 3,
+   "aliases": [
+    "Making beats"
+   ]
+  },
+  {
+   "answer": "Songwriting",
+   "tier": 3
+  },
+  {
+   "answer": "Band",
+   "tier": 3,
+   "aliases": [
+    "Playing in a band"
+   ]
+  },
+  {
+   "answer": "Ukulele",
+   "tier": 3
+  },
+  {
+   "answer": "Drums",
+   "tier": 3
+  },
+  {
+   "answer": "Violin",
+   "tier": 3
+  },
+  {
+   "answer": "Harmonica",
+   "tier": 3
+  },
+  {
+   "answer": "Beatboxing",
+   "tier": 3
+  },
+  {
+   "answer": "Rapping",
+   "tier": 3
+  },
+  {
+   "answer": "Tap dancing",
+   "tier": 3,
+   "aliases": [
+    "Tap dance"
+   ]
+  },
+  {
+   "answer": "Salsa",
+   "tier": 3,
+   "aliases": [
+    "Swing dancing",
+    "Tango"
+   ]
+  },
+  {
+   "answer": "Zumba",
+   "tier": 3
+  },
+  {
+   "answer": "Belly dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Morris dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Square dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Irish dancing",
+   "tier": 3
+  },
+  {
+   "answer": "Breakdancing",
+   "tier": 3,
+   "aliases": [
+    "Breaking"
+   ]
+  },
+  {
+   "answer": "Letterboxing",
+   "tier": 4
+  },
+  {
+   "answer": "Orienteering",
+   "tier": 4,
+   "aliases": [
+    "Rogaining"
+   ]
+  },
+  {
+   "answer": "Cup stacking",
+   "tier": 4,
+   "aliases": [
+    "Sport stacking"
+   ]
+  },
+  {
+   "answer": "Extreme ironing",
+   "tier": 4
+  },
+  {
+   "answer": "Bog snorkelling",
+   "tier": 4
+  },
+  {
+   "answer": "Conlanging",
+   "tier": 4,
+   "aliases": [
+    "Inventing languages"
+   ]
+  },
+  {
+   "answer": "Ship in a bottle",
+   "tier": 4,
+   "aliases": [
+    "Ships in bottles"
+   ]
+  },
+  {
+   "answer": "Marquetry",
+   "tier": 4
+  },
+  {
+   "answer": "Pyrography",
+   "tier": 4,
+   "aliases": [
+    "Wood burning"
+   ]
+  },
+  {
+   "answer": "Lapidary",
+   "tier": 4,
+   "aliases": [
+    "Gem cutting"
+   ]
+  },
+  {
+   "answer": "Silversmithing",
+   "tier": 4,
+   "aliases": [
+    "Metalwork",
+    "Blacksmithing"
+   ]
+  },
+  {
+   "answer": "Glassblowing",
+   "tier": 4,
+   "aliases": [
+    "Stained glass",
+    "Mosaic"
+   ]
+  },
+  {
+   "answer": "Bookbinding",
+   "tier": 4
+  },
+  {
+   "answer": "Falconry",
+   "tier": 4
+  },
+  {
+   "answer": "Pigeon racing",
+   "tier": 4,
+   "aliases": [
+    "Pigeon fancying"
+   ]
+  },
+  {
+   "answer": "Dog showing",
+   "tier": 4,
+   "aliases": [
+    "Cat showing"
+   ]
+  },
+  {
+   "answer": "Bird keeping",
+   "tier": 4,
+   "aliases": [
+    "Budgies"
+   ]
+  },
+  {
+   "answer": "Moth trapping",
+   "tier": 4
+  },
+  {
+   "answer": "Microscopy",
+   "tier": 4
+  },
+  {
+   "answer": "Meteorology",
+   "tier": 4,
+   "aliases": [
+    "Weather watching"
+   ]
+  },
+  {
+   "answer": "Rocketry",
+   "tier": 4,
+   "aliases": [
+    "Model rocketry"
+   ]
+  },
+  {
+   "answer": "Paper planes",
+   "tier": 4,
+   "aliases": [
+    "Paper aeroplanes"
+   ]
+  },
+  {
+   "answer": "Dioramas",
+   "tier": 4
+  },
+  {
+   "answer": "Quilling",
+   "tier": 4
+  },
+  {
+   "answer": "Decoupage",
+   "tier": 4
+  },
+  {
+   "answer": "Pysanky",
+   "tier": 4,
+   "aliases": [
+    "Egg decorating"
+   ]
+  },
+  {
+   "answer": "Sashiko",
+   "tier": 4
+  },
+  {
+   "answer": "Kumihimo",
+   "tier": 4
+  },
+  {
+   "answer": "Shibori",
+   "tier": 4
+  },
+  {
+   "answer": "Sleeping",
+   "aliases": [
+    "Napping",
+    "Eating",
+    "Scrolling",
+    "Doomscrolling"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not a hobby in the brochure sense, but who are we to judge. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Change ringing",
+   "aliases": [
+    "Bell ringing",
+    "Campanology"
+   ],
+   "tier": 6,
+   "lore": "Ringing church bells in mathematical orders rather than tunes. A full extent on eight bells has 40,320 changes and takes about a day."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Work",
+   "aliases": [
+    "Job",
+    "School",
+    "Homework",
+    "Chores"
+   ],
+   "reason": "That is the opposite of a hobby, diver."
+  }
+ ],
+ "section": "Everyday mind"
+}

@@ -1,0 +1,1445 @@
+{
+ "id": "psychology-magic-tricks",
+ "text": "Name a magic trick or illusion.",
+ "category": "misc",
+ "flavor": "Pick a card, any card. Now look behind you. The card is in the mouth of something with too many teeth.",
+ "rules": "Any stage, street or close-up magic trick, illusion, escape or magician's technique, by its usual name.",
+ "answers": [
+  {
+   "answer": "Sawing a woman in half",
+   "aliases": [
+    "Sawing someone in half",
+    "Saw a lady in half",
+    "Sawing a person in half",
+    "Sawing in half",
+    "Sawn in half"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pulling a rabbit out of a hat",
+   "aliases": [
+    "Rabbit out of a hat",
+    "Rabbit from a hat",
+    "Rabbit in a hat",
+    "Pull a rabbit out of a hat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Card trick",
+   "aliases": [
+    "Card tricks",
+    "Pick a card",
+    "Pick a card, any card"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Disappearing act",
+   "aliases": [
+    "Vanishing act",
+    "Disappearing",
+    "Making something disappear",
+    "Vanish",
+    "Disappear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Levitation",
+   "aliases": [
+    "Levitating",
+    "Floating lady",
+    "Levitation trick",
+    "Levetation"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coin behind the ear",
+   "aliases": [
+    "Coin from behind the ear",
+    "Pulling a coin from behind your ear",
+    "Coin trick",
+    "Coin tricks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Escape act",
+   "aliases": [
+    "Escapology",
+    "Straitjacket escape",
+    "Straight jacket escape",
+    "Handcuff escape",
+    "Escape artist"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mind reading",
+   "aliases": [
+    "Mentalism",
+    "Mind reader",
+    "Telepathy act"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Linking rings",
+   "aliases": [
+    "Chinese linking rings",
+    "Linking ring trick"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cups and balls",
+   "aliases": [
+    "Cup and ball",
+    "Cups and balls trick",
+    "Three cups"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water torture cell",
+   "aliases": [
+    "Chinese Water Torture Cell",
+    "Houdini's water torture cell",
+    "Water tank escape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zig Zag Girl",
+   "aliases": [
+    "Zig zag lady"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Metamorphosis",
+   "aliases": [
+    "Substitution trunk",
+    "Trunk swap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bullet catch",
+   "aliases": [
+    "Bullet catching",
+    "Catching a bullet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indian rope trick",
+   "aliases": [
+    "Rope trick",
+    "Hindu rope trick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cut and restored rope",
+   "aliases": [
+    "Cut rope trick",
+    "Rope cut and restored",
+    "Rope trick restored"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torn and restored newspaper",
+   "aliases": [
+    "Torn and restored",
+    "Torn and restored card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spoon bending",
+   "aliases": [
+    "Bending spoons",
+    "Spoon bend",
+    "Bent spoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card through window",
+   "aliases": [
+    "Card in the window"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card to wallet",
+   "aliases": [
+    "Card in wallet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ambitious card",
+   "aliases": [
+    "Ambitious card routine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three-card monte",
+   "aliases": [
+    "Find the lady",
+    "Three card trick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shell game",
+   "aliases": [
+    "Pea and shell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mismade flag",
+   "aliases": [
+    "Silk to flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Multiplying balls",
+   "aliases": [
+    "Multiplying billiard balls",
+    "Billiard balls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floating table",
+   "aliases": [
+    "Table levitation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floating card",
+   "aliases": [
+    "Rising card",
+    "Rising cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card force",
+   "aliases": [
+    "Forcing a card",
+    "Force"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "False shuffle",
+   "aliases": [
+    "False cut",
+    "False shuffles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleight of hand",
+   "aliases": [
+    "Prestidigitation",
+    "Legerdemain",
+    "Slight of hand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palming",
+   "aliases": [
+    "Palm",
+    "Card palm",
+    "Coin palm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "French drop",
+   "tier": 2
+  },
+  {
+   "answer": "Coin vanish",
+   "aliases": [
+    "Vanishing coin",
+    "Coin through table",
+    "Coins across",
+    "Coin matrix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dove production",
+   "aliases": [
+    "Doves from a handkerchief",
+    "Producing doves",
+    "Dove pan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flower from a wand",
+   "aliases": [
+    "Flower production",
+    "Bouquet production",
+    "Appearing cane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanishing cane",
+   "aliases": [
+    "Cane to flower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silk from a hand",
+   "aliases": [
+    "Silk production",
+    "Endless handkerchief",
+    "Scarf from a sleeve",
+    "Never-ending scarf",
+    "Silks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card in an orange",
+   "aliases": [
+    "Card in lemon",
+    "Bill in lemon",
+    "Note in orange"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubber band trick",
+   "aliases": [
+    "Crazy man's handcuffs",
+    "Jumping rubber band"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thumb tip",
+   "aliases": [
+    "Detachable thumb",
+    "Removing your thumb",
+    "Fake thumb",
+    "Thumb trick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magic wand",
+   "aliases": [
+    "Wand trick",
+    "Breakaway wand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Disappearing elephant",
+   "aliases": [
+    "Vanishing elephant",
+    "Elephant vanish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanishing Statue of Liberty",
+   "aliases": [
+    "Statue of Liberty disappearance",
+    "Making the Statue of Liberty disappear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walking through the Great Wall",
+   "aliases": [
+    "Walking through a wall",
+    "Walk through wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walking on water",
+   "tier": 2
+  },
+  {
+   "answer": "Flying",
+   "aliases": [
+    "Flying illusion",
+    "Copperfield flying"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword cabinet",
+   "aliases": [
+    "Sword box",
+    "Swords through a box",
+    "Sword basket",
+    "Basket trick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Head twister",
+   "aliases": [
+    "Twisted head"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror box",
+   "aliases": [
+    "Mirror illusion",
+    "Pepper's ghost"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bed of nails",
+   "aliases": [
+    "Lying on nails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fire eating",
+   "aliases": [
+    "Fire breathing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sword swallowing",
+   "tier": 2
+  },
+  {
+   "answer": "Buried alive",
+   "aliases": [
+    "Buried alive escape",
+    "Coffin escape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Milk can escape",
+   "aliases": [
+    "Milk can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Underwater escape",
+   "tier": 2
+  },
+  {
+   "answer": "Card at any number",
+   "aliases": [
+    "ACAAN",
+    "Any Card at Any Number"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Invisible deck",
+   "tier": 2
+  },
+  {
+   "answer": "Svengali deck",
+   "aliases": [
+    "Trick deck",
+    "Marked cards",
+    "Stripper deck",
+    "Forcing deck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Twenty-one card trick",
+   "tier": 2
+  },
+  {
+   "answer": "Self-working trick",
+   "aliases": [
+    "Self working card trick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asrah levitation",
+   "aliases": [
+    "Asrah",
+    "Princess of Karnac"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Origami illusion",
+   "tier": 2
+  },
+  {
+   "answer": "Shadow box",
+   "aliases": [
+    "Appearance cabinet",
+    "Production box",
+    "Square circle",
+    "Tip-over trunk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card fan",
+   "aliases": [
+    "Fanning cards",
+    "Card flourish",
+    "Cardistry",
+    "Card spring",
+    "Springing cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Card through hand",
+   "tier": 2
+  },
+  {
+   "answer": "Pencil through coin",
+   "aliases": [
+    "Pen through note",
+    "Pen through bill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egg bag",
+   "aliases": [
+    "Egg on fan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lota bowl",
+   "aliases": [
+    "Lota vase",
+    "Never-empty bowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese sticks",
+   "tier": 2
+  },
+  {
+   "answer": "Sponge balls",
+   "aliases": [
+    "Sponge bunnies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hippity Hop Rabbits",
+   "tier": 2
+  },
+  {
+   "answer": "Rice bowls",
+   "aliases": [
+    "Chinese rice bowls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Die box",
+   "aliases": [
+    "Dice box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Six card repeat",
+   "tier": 2
+  },
+  {
+   "answer": "Coin roll",
+   "aliases": [
+    "Coin walk",
+    "Knuckle roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddle trick",
+   "aliases": [
+    "Paddle move"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill change",
+   "aliases": [
+    "Money change",
+    "Note change"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prediction",
+   "aliases": [
+    "Book test",
+    "Newspaper prediction",
+    "Billet reading",
+    "Nail writer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spirit cabinet",
+   "aliases": [
+    "Séance",
+    "Table tipping",
+    "Table turning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ghost show",
+   "aliases": [
+    "Spook show"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Out of This World",
+   "tier": 3
+  },
+  {
+   "answer": "Triumph",
+   "tier": 3
+  },
+  {
+   "answer": "Oil and Water",
+   "tier": 3
+  },
+  {
+   "answer": "Twisting the Aces",
+   "tier": 3
+  },
+  {
+   "answer": "Elmsley count",
+   "tier": 3,
+   "aliases": [
+    "Ghost count"
+   ]
+  },
+  {
+   "answer": "Double lift",
+   "tier": 3,
+   "aliases": [
+    "Double turnover"
+   ]
+  },
+  {
+   "answer": "Pass",
+   "tier": 3,
+   "aliases": [
+    "Classic pass",
+    "Shift"
+   ]
+  },
+  {
+   "answer": "Top change",
+   "tier": 3,
+   "aliases": [
+    "Bottom deal",
+    "Second deal",
+    "Centre deal",
+    "Center deal"
+   ]
+  },
+  {
+   "answer": "Glide",
+   "tier": 3
+  },
+  {
+   "answer": "Hindu shuffle",
+   "tier": 3
+  },
+  {
+   "answer": "Overhand shuffle control",
+   "tier": 3
+  },
+  {
+   "answer": "Riffle force",
+   "tier": 3,
+   "aliases": [
+    "Classic force",
+    "Cross-cut force"
+   ]
+  },
+  {
+   "answer": "Key card",
+   "tier": 3
+  },
+  {
+   "answer": "Stack",
+   "tier": 3,
+   "aliases": [
+    "Stacked deck",
+    "Memorized deck",
+    "Mnemonica",
+    "Si Stebbins"
+   ]
+  },
+  {
+   "answer": "Faro shuffle",
+   "tier": 3,
+   "aliases": [
+    "Perfect shuffle",
+    "Out faro",
+    "In faro"
+   ]
+  },
+  {
+   "answer": "Pinky break",
+   "tier": 3,
+   "aliases": [
+    "Little finger break"
+   ]
+  },
+  {
+   "answer": "Kelly bottom placement",
+   "tier": 3
+  },
+  {
+   "answer": "Tilt",
+   "tier": 3
+  },
+  {
+   "answer": "Biddle trick",
+   "tier": 3,
+   "aliases": [
+    "Biddle grip"
+   ]
+  },
+  {
+   "answer": "Hamman count",
+   "tier": 3
+  },
+  {
+   "answer": "Jordan count",
+   "tier": 3
+  },
+  {
+   "answer": "Erdnase colour change",
+   "tier": 3,
+   "aliases": [
+    "Color change"
+   ]
+  },
+  {
+   "answer": "Chicago opener",
+   "tier": 3,
+   "aliases": [
+    "Red hot mama"
+   ]
+  },
+  {
+   "answer": "Card to pocket",
+   "tier": 3
+  },
+  {
+   "answer": "Card to mouth",
+   "tier": 3
+  },
+  {
+   "answer": "Sandwich trick",
+   "tier": 3,
+   "aliases": [
+    "Sandwich effect"
+   ]
+  },
+  {
+   "answer": "Collectors",
+   "tier": 3
+  },
+  {
+   "answer": "Aces assembly",
+   "tier": 3,
+   "aliases": [
+    "Ace assembly"
+   ]
+  },
+  {
+   "answer": "Matrix",
+   "tier": 3
+  },
+  {
+   "answer": "Spellbound",
+   "tier": 3,
+   "aliases": [
+    "Spellbound coin"
+   ]
+  },
+  {
+   "answer": "Shuttle pass",
+   "tier": 3
+  },
+  {
+   "answer": "Muscle pass",
+   "tier": 3
+  },
+  {
+   "answer": "Retention vanish",
+   "tier": 3
+  },
+  {
+   "answer": "Bobo switch",
+   "tier": 3
+  },
+  {
+   "answer": "Click pass",
+   "tier": 3
+  },
+  {
+   "answer": "Coin bite",
+   "tier": 3,
+   "aliases": [
+    "Bite out coin",
+    "Bitten coin"
+   ]
+  },
+  {
+   "answer": "Expanded shell",
+   "tier": 3,
+   "aliases": [
+    "Shell coin"
+   ]
+  },
+  {
+   "answer": "Coin through glass",
+   "tier": 3
+  },
+  {
+   "answer": "Coins to glass",
+   "tier": 3
+  },
+  {
+   "answer": "Miser's dream",
+   "tier": 3
+  },
+  {
+   "answer": "Scotch and soda",
+   "tier": 3
+  },
+  {
+   "answer": "Copper silver",
+   "tier": 3,
+   "aliases": [
+    "Copper silver brass"
+   ]
+  },
+  {
+   "answer": "Okito box",
+   "tier": 3
+  },
+  {
+   "answer": "Boston box",
+   "tier": 3
+  },
+  {
+   "answer": "Hopping half",
+   "tier": 3
+  },
+  {
+   "answer": "Three fly",
+   "tier": 3
+  },
+  {
+   "answer": "Chop cup",
+   "tier": 3
+  },
+  {
+   "answer": "Cups and balls final load",
+   "tier": 3,
+   "aliases": [
+    "Final loads"
+   ]
+  },
+  {
+   "answer": "Ball and vase",
+   "tier": 3
+  },
+  {
+   "answer": "Ring on stick",
+   "tier": 3,
+   "aliases": [
+    "Ring on string"
+   ]
+  },
+  {
+   "answer": "Ring flight",
+   "tier": 3
+  },
+  {
+   "answer": "Floating ring",
+   "tier": 3
+  },
+  {
+   "answer": "Floating bill",
+   "tier": 3
+  },
+  {
+   "answer": "Zombie ball",
+   "tier": 3,
+   "aliases": [
+    "Floating ball",
+    "Zombie"
+   ]
+  },
+  {
+   "answer": "Dancing cane",
+   "tier": 3
+  },
+  {
+   "answer": "Dancing hank",
+   "tier": 3,
+   "aliases": [
+    "Dancing handkerchief"
+   ]
+  },
+  {
+   "answer": "Appearing pole",
+   "tier": 3
+  },
+  {
+   "answer": "Silk to egg",
+   "tier": 3
+  },
+  {
+   "answer": "Twentieth Century Silks",
+   "tier": 3,
+   "aliases": [
+    "20th Century Silks"
+   ]
+  },
+  {
+   "answer": "Blendo",
+   "tier": 3
+  },
+  {
+   "answer": "Snake can",
+   "tier": 3,
+   "aliases": [
+    "Spring snakes"
+   ]
+  },
+  {
+   "answer": "Change bag",
+   "tier": 3
+  },
+  {
+   "answer": "Dove from a fire",
+   "tier": 3
+  },
+  {
+   "answer": "Bird cage vanish",
+   "tier": 3,
+   "aliases": [
+    "Vanishing birdcage"
+   ]
+  },
+  {
+   "answer": "Lady to tiger",
+   "tier": 3,
+   "aliases": [
+    "Tiger appearance"
+   ]
+  },
+  {
+   "answer": "Girl without a middle",
+   "tier": 3,
+   "aliases": [
+    "Thin model",
+    "Thin Model Sawing"
+   ]
+  },
+  {
+   "answer": "Modern Art",
+   "tier": 3
+  },
+  {
+   "answer": "Mismade girl",
+   "tier": 3,
+   "aliases": [
+    "Mismade lady"
+   ]
+  },
+  {
+   "answer": "Assistant's revenge",
+   "tier": 3
+  },
+  {
+   "answer": "Doll house illusion",
+   "tier": 3,
+   "aliases": [
+    "Dollhouse"
+   ]
+  },
+  {
+   "answer": "Crystal casket",
+   "tier": 3,
+   "aliases": [
+    "Crystal box"
+   ]
+  },
+  {
+   "answer": "Fire cage",
+   "tier": 3
+  },
+  {
+   "answer": "Card stab",
+   "tier": 3,
+   "aliases": [
+    "Card on knife",
+    "Card stab knife"
+   ]
+  },
+  {
+   "answer": "Knife through arm",
+   "tier": 3,
+   "aliases": [
+    "Knife through coat"
+   ]
+  },
+  {
+   "answer": "Razor blade swallowing",
+   "tier": 3,
+   "aliases": [
+    "Razor blades"
+   ]
+  },
+  {
+   "answer": "Needle swallowing",
+   "tier": 3,
+   "aliases": [
+    "Hindu needle trick"
+   ]
+  },
+  {
+   "answer": "Blindfold drive",
+   "tier": 3,
+   "aliases": [
+    "Blindfold driving"
+   ]
+  },
+  {
+   "answer": "Thought projection",
+   "tier": 3,
+   "aliases": [
+    "Second sight",
+    "Two-person telepathy"
+   ]
+  },
+  {
+   "answer": "Muscle reading",
+   "tier": 3,
+   "aliases": [
+    "Hellstromism"
+   ]
+  },
+  {
+   "answer": "Centre tear",
+   "tier": 3,
+   "aliases": [
+    "Center tear"
+   ]
+  },
+  {
+   "answer": "Swami gimmick",
+   "tier": 3
+  },
+  {
+   "answer": "Peek wallet",
+   "tier": 3
+  },
+  {
+   "answer": "One-ahead",
+   "tier": 3,
+   "aliases": [
+    "One ahead principle"
+   ]
+  },
+  {
+   "answer": "Equivoque",
+   "tier": 3,
+   "aliases": [
+    "Magician's choice"
+   ]
+  },
+  {
+   "answer": "Cold reading",
+   "tier": 3
+  },
+  {
+   "answer": "Hot reading",
+   "tier": 3
+  },
+  {
+   "answer": "Q&A act",
+   "tier": 3,
+   "aliases": [
+    "Question and answer act"
+   ]
+  },
+  {
+   "answer": "Stopping your pulse",
+   "tier": 3,
+   "aliases": [
+    "Pulse stop"
+   ]
+  },
+  {
+   "answer": "Upside down straitjacket",
+   "tier": 3,
+   "aliases": [
+    "Upside-down straitjacket escape"
+   ]
+  },
+  {
+   "answer": "Overboard box escape",
+   "tier": 3,
+   "aliases": [
+    "Overboard box"
+   ]
+  },
+  {
+   "answer": "Packing case escape",
+   "tier": 3
+  },
+  {
+   "answer": "Mail bag escape",
+   "tier": 3
+  },
+  {
+   "answer": "Prison escape",
+   "tier": 3,
+   "aliases": [
+    "Jail escape"
+   ]
+  },
+  {
+   "answer": "Rope escape",
+   "tier": 3,
+   "aliases": [
+    "Rope tie escape",
+    "Tie-up"
+   ]
+  },
+  {
+   "answer": "Thumb tie",
+   "tier": 3
+  },
+  {
+   "answer": "Hindu sand",
+   "tier": 3,
+   "aliases": [
+    "Sands of the Desert"
+   ]
+  },
+  {
+   "answer": "Gypsy thread",
+   "tier": 3,
+   "aliases": [
+    "Hindu thread",
+    "Broken and restored thread"
+   ]
+  },
+  {
+   "answer": "Needle through balloon",
+   "tier": 3
+  },
+  {
+   "answer": "Balloon swallow",
+   "tier": 3,
+   "aliases": [
+    "Balloon swallowing"
+   ]
+  },
+  {
+   "answer": "Flash paper",
+   "tier": 3,
+   "aliases": [
+    "Flash cotton",
+    "Fire wallet"
+   ]
+  },
+  {
+   "answer": "Appearing candle",
+   "tier": 3,
+   "aliases": [
+    "Vanishing candle"
+   ]
+  },
+  {
+   "answer": "Fire from hand",
+   "tier": 3,
+   "aliases": [
+    "Fire in the hand"
+   ]
+  },
+  {
+   "answer": "Wine glass production",
+   "tier": 3
+  },
+  {
+   "answer": "Vanishing glass of milk",
+   "tier": 3,
+   "aliases": [
+    "Milk pitcher",
+    "Vanishing milk"
+   ]
+  },
+  {
+   "answer": "Coin to cola",
+   "tier": 3,
+   "aliases": [
+    "Coke can restore",
+    "Crushed can restore"
+   ]
+  },
+  {
+   "answer": "Card on ceiling",
+   "tier": 3,
+   "aliases": [
+    "Card to ceiling"
+   ]
+  },
+  {
+   "answer": "Rising deck",
+   "tier": 3
+  },
+  {
+   "answer": "Card in balloon",
+   "tier": 3
+  },
+  {
+   "answer": "Card to box",
+   "tier": 3,
+   "aliases": [
+    "Card in box"
+   ]
+  },
+  {
+   "answer": "Brainwave deck",
+   "tier": 3,
+   "aliases": [
+    "Mental photography deck",
+    "Mental photography"
+   ]
+  },
+  {
+   "answer": "Rainbow deck",
+   "tier": 3
+  },
+  {
+   "answer": "Blank deck",
+   "tier": 3,
+   "aliases": [
+    "Blank cards"
+   ]
+  },
+  {
+   "answer": "Changing deck",
+   "tier": 3,
+   "aliases": [
+    "Colour changing deck",
+    "Color changing deck"
+   ]
+  },
+  {
+   "answer": "Bang gun",
+   "tier": 3,
+   "aliases": [
+    "Flag gun"
+   ]
+  },
+  {
+   "answer": "Breakaway fan",
+   "tier": 3
+  },
+  {
+   "answer": "Lottery prediction",
+   "tier": 3,
+   "aliases": [
+    "Lotto prediction"
+   ]
+  },
+  {
+   "answer": "Walking through glass",
+   "tier": 3,
+   "aliases": [
+    "Walking through mirror"
+   ]
+  },
+  {
+   "answer": "Teleportation",
+   "tier": 3,
+   "aliases": [
+    "Transportation illusion"
+   ]
+  },
+  {
+   "answer": "Jet vanish",
+   "tier": 3,
+   "aliases": [
+    "Vanishing plane",
+    "Vanishing jet"
+   ]
+  },
+  {
+   "answer": "Vanishing train",
+   "tier": 3
+  },
+  {
+   "answer": "Vanishing helicopter",
+   "tier": 3,
+   "aliases": [
+    "Appearing helicopter"
+   ]
+  },
+  {
+   "answer": "Appearing car",
+   "tier": 3,
+   "aliases": [
+    "Vanishing car"
+   ]
+  },
+  {
+   "answer": "Street magic levitation",
+   "tier": 3,
+   "aliases": [
+    "Balducci levitation"
+   ]
+  },
+  {
+   "answer": "Sawing through a woman",
+   "tier": 4,
+   "aliases": [
+    "Selbit sawing"
+   ]
+  },
+  {
+   "answer": "Robert-Houdin's Orange Tree",
+   "tier": 4,
+   "aliases": [
+    "Marvellous Orange Tree",
+    "Orange tree"
+   ]
+  },
+  {
+   "answer": "Light and Heavy Chest",
+   "tier": 4
+  },
+  {
+   "answer": "Ethereal suspension",
+   "tier": 4
+  },
+  {
+   "answer": "The Mango Tree",
+   "tier": 4,
+   "aliases": [
+    "Mango tree trick"
+   ]
+  },
+  {
+   "answer": "Basket trick of India",
+   "tier": 4,
+   "aliases": [
+    "Indian basket trick"
+   ]
+  },
+  {
+   "answer": "Vanishing Lady",
+   "tier": 4,
+   "aliases": [
+    "Vanishing Lady chair"
+   ]
+  },
+  {
+   "answer": "Proteus cabinet",
+   "tier": 4
+  },
+  {
+   "answer": "Sphinx illusion",
+   "tier": 4,
+   "aliases": [
+    "The Sphinx"
+   ]
+  },
+  {
+   "answer": "Aga levitation",
+   "tier": 4
+  },
+  {
+   "answer": "Spirit Cabinet of the Davenport Brothers",
+   "tier": 4,
+   "aliases": [
+    "Davenport cabinet"
+   ]
+  },
+  {
+   "answer": "Gilbreath principle",
+   "tier": 4
+  },
+  {
+   "answer": "Princess card trick",
+   "tier": 4,
+   "aliases": [
+    "Princess card"
+   ]
+  },
+  {
+   "answer": "Kruskal count",
+   "tier": 6,
+   "lore": "A maths principle found by Martin Kruskal in the 1970s: count along a shuffled deck by card values and two people almost always land on the same card."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "52 pickup",
+   "aliases": [
+    "Fifty-two pickup"
+   ],
+   "reason": "That is a prank, not magic. The cards stay on the floor."
+  },
+  {
+   "answer": "Houdini",
+   "aliases": [
+    "David Copperfield",
+    "Penn and Teller",
+    "Dynamo"
+   ],
+   "reason": "A magician, not a trick. Name what they did."
+  }
+ ],
+ "section": "Everyday mind"
+}

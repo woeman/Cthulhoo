@@ -1,0 +1,1449 @@
+{
+ "id": "languages-irregular-plurals",
+ "text": "Name a noun with an irregular plural, like mouse and mice.",
+ "category": "language",
+ "flavor": "One fish, many fish. One kraken is plenty, and nobody has ever needed the plural.",
+ "rules": "Any English noun whose plural is not made by simply adding -s or -es. Give the singular or the plural.",
+ "answers": [
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Mouses",
+    "Mise"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Child",
+   "aliases": [
+    "Children",
+    "Childs",
+    "Childen",
+    "Chidren"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tooth",
+   "aliases": [
+    "Teeth",
+    "Tooths",
+    "Teath"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Foot",
+   "aliases": [
+    "Feet",
+    "Foots",
+    "Feat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Goose",
+   "aliases": [
+    "Geese",
+    "Gooses",
+    "Geeze",
+    "Geece"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Man",
+   "aliases": [
+    "Men",
+    "Mans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Woman",
+   "aliases": [
+    "Women",
+    "Womans",
+    "Wimmin",
+    "Womens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Person",
+   "aliases": [
+    "People",
+    "Peeple",
+    "Peopel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sheep",
+   "aliases": [
+    "Sheeps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Fishes",
+    "Fishs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Deer",
+   "aliases": [
+    "Deers",
+    "Dear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ox",
+   "aliases": [
+    "Oxen",
+    "Oxes",
+    "Oxe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cactus",
+   "aliases": [
+    "Cacti",
+    "Cactuses",
+    "Cactii",
+    "Kacti"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Louse",
+   "aliases": [
+    "Lice",
+    "Lices"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Knives",
+    "Knifes",
+    "Knifs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wife",
+   "aliases": [
+    "Wives",
+    "Wifes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Life",
+   "aliases": [
+    "Lives",
+    "Lifes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaf",
+   "aliases": [
+    "Leaves",
+    "Leafs",
+    "Leeves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Wolves",
+    "Wolfs",
+    "Wolfes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half",
+   "aliases": [
+    "Halves",
+    "Halfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calf",
+   "aliases": [
+    "Calves",
+    "Calfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Loaf",
+   "aliases": [
+    "Loaves",
+    "Loafs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elf",
+   "aliases": [
+    "Elves",
+    "Elfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelf",
+   "aliases": [
+    "Shelves",
+    "Shelfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thief",
+   "aliases": [
+    "Thieves",
+    "Thiefs",
+    "Theives"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Self",
+   "aliases": [
+    "Selves",
+    "Selfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarf",
+   "aliases": [
+    "Scarves",
+    "Scarfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoof",
+   "aliases": [
+    "Hooves",
+    "Hoofs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dwarf",
+   "aliases": [
+    "Dwarves",
+    "Dwarfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wharf",
+   "aliases": [
+    "Wharves",
+    "Wharfs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheaf",
+   "aliases": [
+    "Sheaves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moose",
+   "aliases": [
+    "Mooses",
+    "Meese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fungus",
+   "aliases": [
+    "Fungi",
+    "Funguses",
+    "Fungii"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Octopus",
+   "aliases": [
+    "Octopi",
+    "Octopuses",
+    "Octopusses",
+    "Octopodes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nucleus",
+   "aliases": [
+    "Nuclei"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radius",
+   "aliases": [
+    "Radii",
+    "Radiuses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stimulus",
+   "aliases": [
+    "Stimuli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alumnus",
+   "aliases": [
+    "Alumni",
+    "Alumna",
+    "Alumnae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Syllabus",
+   "aliases": [
+    "Syllabi",
+    "Syllabuses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Focus",
+   "aliases": [
+    "Foci",
+    "Focuses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bacterium",
+   "aliases": [
+    "Bacteria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medium",
+   "aliases": [
+    "Media",
+    "Mediums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Datum",
+   "aliases": [
+    "Data"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curriculum",
+   "aliases": [
+    "Curricula",
+    "Curriculums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millennium",
+   "aliases": [
+    "Millennia",
+    "Millenniums",
+    "Millenium",
+    "Millenia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Memorandum",
+   "aliases": [
+    "Memoranda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stadium",
+   "aliases": [
+    "Stadia",
+    "Stadiums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aquarium",
+   "aliases": [
+    "Aquaria",
+    "Aquariums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Criterion",
+   "aliases": [
+    "Criteria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phenomenon",
+   "aliases": [
+    "Phenomena",
+    "Phenomenons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crisis",
+   "aliases": [
+    "Crises"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Analysis",
+   "aliases": [
+    "Analyses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thesis",
+   "aliases": [
+    "Theses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hypothesis",
+   "aliases": [
+    "Hypotheses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oasis",
+   "aliases": [
+    "Oases"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Axis",
+   "aliases": [
+    "Axes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basis",
+   "aliases": [
+    "Bases"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diagnosis",
+   "aliases": [
+    "Diagnoses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parenthesis",
+   "aliases": [
+    "Parentheses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Appendix",
+   "aliases": [
+    "Appendices",
+    "Appendixes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Index",
+   "aliases": [
+    "Indices",
+    "Indexes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matrix",
+   "aliases": [
+    "Matrices",
+    "Matrixes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vertex",
+   "aliases": [
+    "Vertices",
+    "Vertexes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vortex",
+   "aliases": [
+    "Vortices",
+    "Vortexes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antenna",
+   "aliases": [
+    "Antennae",
+    "Antennas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Larva",
+   "aliases": [
+    "Larvae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Formula",
+   "aliases": [
+    "Formulae",
+    "Formulas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vertebra",
+   "aliases": [
+    "Vertebrae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nebula",
+   "aliases": [
+    "Nebulae",
+    "Nebulas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alga",
+   "aliases": [
+    "Algae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Die",
+   "aliases": [
+    "Dice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Penny",
+   "aliases": [
+    "Pence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salmon",
+   "aliases": [
+    "Salmons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Trouts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cod",
+   "aliases": [
+    "Cods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tuna",
+   "aliases": [
+    "Tunas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bison",
+   "aliases": [
+    "Bisons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buffalo",
+   "aliases": [
+    "Buffaloes",
+    "Buffalos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aircraft",
+   "aliases": [
+    "Aircrafts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spacecraft",
+   "aliases": [
+    "Spacecrafts",
+    "Hovercraft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Species",
+   "aliases": [
+    "Specie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Series",
+   "tier": 2
+  },
+  {
+   "answer": "Offspring",
+   "aliases": [
+    "Offsprings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swine",
+   "tier": 2
+  },
+  {
+   "answer": "Squid",
+   "aliases": [
+    "Squids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrimp",
+   "aliases": [
+    "Shrimps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fruit",
+   "aliases": [
+    "Fruits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Passer-by",
+   "aliases": [
+    "Passers-by"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother-in-law",
+   "aliases": [
+    "Mothers-in-law",
+    "Father-in-law",
+    "Fathers-in-law",
+    "Son-in-law",
+    "Sons-in-law"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Runner-up",
+   "aliases": [
+    "Runners-up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Attorney general",
+   "aliases": [
+    "Attorneys general"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Court martial",
+   "aliases": [
+    "Courts martial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grouse",
+   "tier": 2
+  },
+  {
+   "answer": "Elk",
+   "aliases": [
+    "Elks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reindeer",
+   "aliases": [
+    "Reindeers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barracks",
+   "tier": 2
+  },
+  {
+   "answer": "Headquarters",
+   "tier": 2
+  },
+  {
+   "answer": "Crossroads",
+   "tier": 2
+  },
+  {
+   "answer": "Gallows",
+   "tier": 2
+  },
+  {
+   "answer": "Cherub",
+   "aliases": [
+    "Cherubim",
+    "Cherubs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seraph",
+   "aliases": [
+    "Seraphim",
+    "Seraphs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kibbutz",
+   "aliases": [
+    "Kibbutzim"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genus",
+   "aliases": [
+    "Genera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corpus",
+   "aliases": [
+    "Corpora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opus",
+   "aliases": [
+    "Opera",
+    "Opuses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viscus",
+   "aliases": [
+    "Viscera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phylum",
+   "aliases": [
+    "Phyla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ovum",
+   "aliases": [
+    "Ova"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ganglion",
+   "aliases": [
+    "Ganglia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Automaton",
+   "aliases": [
+    "Automata",
+    "Automatons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polyhedron",
+   "aliases": [
+    "Polyhedra",
+    "Polyhedrons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mitochondrion",
+   "aliases": [
+    "Mitochondria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schema",
+   "aliases": [
+    "Schemata",
+    "Schemas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stigma",
+   "aliases": [
+    "Stigmata",
+    "Stigmas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemma",
+   "aliases": [
+    "Lemmata",
+    "Lemmas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stoma",
+   "aliases": [
+    "Stomata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ellipsis",
+   "aliases": [
+    "Ellipses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Synopsis",
+   "aliases": [
+    "Synopses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neurosis",
+   "aliases": [
+    "Neuroses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prognosis",
+   "aliases": [
+    "Prognoses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emphasis",
+   "aliases": [
+    "Emphases"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nemesis",
+   "aliases": [
+    "Nemeses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apex",
+   "aliases": [
+    "Apices",
+    "Apexes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Codex",
+   "aliases": [
+    "Codices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cortex",
+   "aliases": [
+    "Cortices",
+    "Cortexes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Helix",
+   "aliases": [
+    "Helices",
+    "Helixes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Simplex",
+   "aliases": [
+    "Simplices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radix",
+   "aliases": [
+    "Radices"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Larynx",
+   "aliases": [
+    "Larynges",
+    "Larynxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pharynx",
+   "aliases": [
+    "Pharynges"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phalanx",
+   "aliases": [
+    "Phalanges",
+    "Phalanxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sphinx",
+   "aliases": [
+    "Sphinges",
+    "Sphinxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minutia",
+   "aliases": [
+    "Minutiae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vita",
+   "aliases": [
+    "Vitae",
+    "Curriculum vitae",
+    "Curricula vitae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Persona",
+   "aliases": [
+    "Personae",
+    "Personas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Supernova",
+   "aliases": [
+    "Supernovae",
+    "Supernovas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hippopotamus",
+   "aliases": [
+    "Hippopotami",
+    "Hippopotamuses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhinoceros",
+   "aliases": [
+    "Rhinoceroses",
+    "Rhinocerotes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terminus",
+   "aliases": [
+    "Termini"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Locus",
+   "aliases": [
+    "Loci"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fulcrum",
+   "aliases": [
+    "Fulcra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Addendum",
+   "aliases": [
+    "Addenda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erratum",
+   "aliases": [
+    "Errata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Referendum",
+   "aliases": [
+    "Referenda",
+    "Referendums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Symposium",
+   "aliases": [
+    "Symposia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consortium",
+   "aliases": [
+    "Consortia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maximum",
+   "aliases": [
+    "Maxima",
+    "Maximums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minimum",
+   "aliases": [
+    "Minima",
+    "Minimums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quantum",
+   "aliases": [
+    "Quanta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spectrum",
+   "aliases": [
+    "Spectra",
+    "Spectrums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Momentum",
+   "aliases": [
+    "Momenta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ultimatum",
+   "aliases": [
+    "Ultimata",
+    "Ultimatums"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cello",
+   "aliases": [
+    "Celli",
+    "Cellos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Libretto",
+   "aliases": [
+    "Libretti",
+    "Librettos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Graffito",
+   "aliases": [
+    "Graffiti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paparazzo",
+   "aliases": [
+    "Paparazzi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Concerto",
+   "aliases": [
+    "Concerti",
+    "Concertos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tempo",
+   "aliases": [
+    "Tempi",
+    "Tempos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virtuoso",
+   "aliases": [
+    "Virtuosi",
+    "Virtuosos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureau",
+   "aliases": [
+    "Bureaux",
+    "Bureaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chateau",
+   "aliases": [
+    "Châteaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gateau",
+   "aliases": [
+    "Gateaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plateau",
+   "aliases": [
+    "Plateaux",
+    "Plateaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tableau",
+   "aliases": [
+    "Tableaux"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beau",
+   "aliases": [
+    "Beaux",
+    "Beaus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faux pas",
+   "tier": 3
+  },
+  {
+   "answer": "Corps",
+   "tier": 3
+  },
+  {
+   "answer": "Chassis",
+   "tier": 3
+  },
+  {
+   "answer": "Rendezvous",
+   "tier": 3
+  },
+  {
+   "answer": "Matzah",
+   "aliases": [
+    "Matzot",
+    "Matzos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inuk",
+   "aliases": [
+    "Inuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brother-in-arms",
+   "aliases": [
+    "Brothers-in-arms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lady-in-waiting",
+   "aliases": [
+    "Ladies-in-waiting"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Man-of-war",
+   "aliases": [
+    "Men-of-war"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hanger-on",
+   "aliases": [
+    "Hangers-on"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titmouse",
+   "aliases": [
+    "Titmice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dormouse",
+   "aliases": [
+    "Dormice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Woodlouse",
+   "aliases": [
+    "Woodlice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grandchild",
+   "aliases": [
+    "Grandchildren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fireman",
+   "tier": 3,
+   "aliases": [
+    "Firemen"
+   ]
+  },
+  {
+   "answer": "Policeman",
+   "tier": 3,
+   "aliases": [
+    "Policemen"
+   ]
+  },
+  {
+   "answer": "Snowman",
+   "aliases": [
+    "Snowmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gentleman",
+   "aliases": [
+    "Gentlemen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chairman",
+   "aliases": [
+    "Chairmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Postman",
+   "aliases": [
+    "Postmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bacillus",
+   "aliases": [
+    "Bacilli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cumulus",
+   "aliases": [
+    "Cumuli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stratum",
+   "aliases": [
+    "Strata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desideratum",
+   "aliases": [
+    "Desiderata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brethren",
+   "tier": 3
+  },
+  {
+   "answer": "Aurochs",
+   "tier": 3
+  },
+  {
+   "answer": "Kine",
+   "tier": 6,
+   "lore": "The old plural of cow, from Old English cy with an extra -n added on top, the same doubling that turned childer into children."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dog",
+   "aliases": [
+    "Cat",
+    "Car",
+    "Book",
+    "Box",
+    "Bus"
+   ],
+   "reason": "That one just adds -s or -es. No surprises."
+  },
+  {
+   "answer": "Scissors",
+   "aliases": [
+    "Trousers",
+    "Pants",
+    "Glasses",
+    "Jeans"
+   ],
+   "reason": "Only ever plural, so there is no singular to change."
+  }
+ ],
+ "section": "Word play"
+}
