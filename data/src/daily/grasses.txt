@@ -1,0 +1,98 @@
+id: grasses
+text: Name a type of grass, including grass crops.
+category: nature
+flavor: Green blades bending in the wind, or in the current. The meadow above is a sea of its own.
+rules: Any true grass, lawn grass, wild grass or cereal crop from the grass family, by common or scientific name.
+---
+1 Wheat | Wheet | Weat | Durum | Durum wheat | Spelt
+1 Rice | Rice plant | Paddy rice
+1 Corn | Maize | Sweetcorn | Sweet corn | Maise | Corn plant
+1 Bamboo | Bamboos | Bambo | Bambu | Giant bamboo
+1 Sugarcane | Sugar cane | Sugar-cane | Cane | Sugercane
+1 Barley | Barly | Barlie | Barely
+1 Oats | Oat | Oates | Wild oats
+1 Buffalo grass | Buffalo | Sir Walter | Sir Walter buffalo | Soft-leaf buffalo | Bufalo grass | St Augustine grass | St. Augustine | Saint Augustine grass
+1+ Couch grass / Couch / Bermuda grass / Bermuda / Cooch grass | Kikuyu / Kikuyu grass / Kikuyou
+2 Rye | Rye grass | Ryegrass | Perennial ryegrass | Italian ryegrass | Rie
+2 Sorghum | Milo | Broomcorn | Sorgum | Sorghm
+2 Millet | Millets | Pearl millet | Finger millet | Foxtail millet | Proso millet | Millit
+2 Spinifex | Spinafex | Triodia | Porcupine grass | Hummock grass
+2 Pampas grass | Pampas | Pampass grass
+2 Lemongrass | Lemon grass | Lemmongrass
+2 Kangaroo grass | Themeda | Roo grass
+2 Fescue | Tall fescue | Red fescue | Fescue grass | Fesque
+2 Bluegrass | Kentucky bluegrass | Blue grass | Meadow grass | Poa
+2 Zoysia | Zoysia grass | Zoisia
+2 Bent grass | Bentgrass | Creeping bent | Browntop
+2 Marram grass | Marram | Beach grass | Dune grass
+2 Tussock grass | Tussock | Snow grass | Snowgrass | Tussocks
+2 Elephant grass | Napier grass | Elefant grass
+2 Reed | Reeds | Common reed | Phragmites | Giant reed | Arundo
+2 Teff | Tef | Teff grass
+2 Triticale | Triticali
+2 Cogon grass | Blady grass | Cogongrass | Cogon
+2 Lovegrass | Love grass | African lovegrass | Weeping lovegrass
+2 Wallaby grass | Rytidosperma | Danthonia
+2 Paspalum | Paspalam
+2 Crabgrass | Crab grass | Summer grass | Crab-grass
+2 Barnyard grass | Barnyard millet | Japanese millet | Cockspur
+2 Foxtail | Foxtail grass | Bristlegrass | Setaria
+2 Timothy | Timothy grass | Timothy hay
+2 Cocksfoot | Orchard grass | Orchardgrass | Cock's-foot
+2 Wild rice | Manoomin | Zizania
+2 Vetiver | Vetiver grass | Khus
+2 Citronella grass | Citronella
+2 Switchgrass | Switch grass | Panicum
+2 Johnson grass | Johnsongrass
+2 Bunch grass | Bunchgrass
+2 Quack grass | Couch wheatgrass | Twitch | Wheatgrass | Wheat grass
+2 Cheatgrass | Cheat grass | Downy brome | Brome | Brome grass | Bromegrass
+2~ Seagrass | Sea grass | Eelgrass :: A sea-floor plant with grassy leaves, not a true grass. The deep allows it.
+3 Mitchell grass | Astrebla
+3 Feathertop | Feather grass | Stipa | Needle grass | Spear grass | Speargrass
+3 Wiregrass | Wire grass | Aristida | Three-awn
+3 Bluestem | Big bluestem | Little bluestem | Andropogon
+3 Buffel grass | Buffelgrass | Cenchrus
+3 Rhodes grass | Rhodes
+3 Gamba grass
+3 Para grass
+3 Signal grass | Brachiaria | Urochloa
+3 Guinea grass | Megathyrsus
+3 Pangola grass
+3 Bahia grass | Bahiagrass
+3 Centipede grass | Centipedegrass
+3 Carpet grass | Carpetgrass | Axonopus
+3 Seashore paspalum
+3 Hair grass | Tufted hair grass | Deschampsia
+3 Quaking grass | Briza | Shivery grass
+3 Fountain grass | Pennisetum | Purple fountain grass
+3 Blue fescue | Festuca glauca
+3 Miscanthus | Silver grass | Maiden grass | Chinese silver grass
+3~ Mondo grass | Mondo :: A lily cousin with grassy leaves, not a real grass. The deep allows it.
+3 Job's tears | Jobs tears | Adlay
+3 Fonio | Acha
+3 Kodo millet | Little millet | Browntop millet
+3 Einkorn | Emmer | Farro | Khorasan | Kamut
+3 Wild sorghum | Sudan grass | Sudangrass
+3 Canary grass | Reed canary grass | Phalaris
+3 Sweet vernal grass | Vernal grass | Anthoxanthum
+3 Yorkshire fog | Holcus | Velvet grass
+3 Sheep's fescue | Sheeps fescue
+3 Cord grass | Cordgrass | Spartina
+3 Saltgrass | Salt grass | Distichlis
+3 Wild oat grass | Oat grass | False oat-grass | Arrhenatherum
+3 Meadow foxtail | Alopecurus
+3 Esparto | Esparto grass | Halfa
+3 Ravenna grass | Plume grass
+3 Giant feather grass | Stipa gigantea
+3 Bottlebrush grass
+3 Lyme grass | Lymegrass | Wild rye | Elymus arenarius
+3 Fingergrass | Finger grass | Digitaria
+3 Goosegrass | Eleusine | Crowsfoot grass
+3 Windmill grass | Chloris
+3 Silky oil grass | Barbed-wire grass | Cymbopogon
+3 Bamboo grass | Sasa | Dwarf bamboo
+3 Moso bamboo | Golden bamboo | Black bamboo
+6 Melocanna | Muli bamboo | Melocanna baccifera :: A bamboo of north-east India that flowers all at once about every 48 years; its fallen fruit sets off huge rat plagues.
+x Clover | Shamrock | Dandelion | Moss :: Lawns have them, but they are not grasses at all.
+x Grass | Lawn | Turf | Hay | Weeds :: Too general. Which grass?

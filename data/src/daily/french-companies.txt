@@ -1,0 +1,309 @@
+id: french-companies
+text: Name a company from France.
+category: misc
+flavor: A boutique on a drowned boulevard still opens every morning. Its customers have no faces, only taste.
+rules: Any company founded or headquartered in France, past or present, by its name or a famous brand of its own.
+---
+1 Louis Vuitton | LV | Louis Vitton | Louis Vuiton | Lois Vuitton | Louie Vuitton
+1 Chanel | Channel | Chanell | Chanelle
+1 L'Oréal | L'Oreal | Loreal | L Oreal | Lorial | Loreal Paris
+1 Peugeot | Peugot | Pugeot | Peugeut
+1 Renault | Renalt | Reno | Renaut
+1 Citroën | Citroen | Citron | Citreon
+1 Michelin | Michellin | Michlin
+1 Danone | Dannon | Danon
+1 Hermès | Hermes | Hermez
+1 Dior | Christian Dior | Dior Couture
+2 LVMH | Moët Hennessy Louis Vuitton
+2 Yves Saint Laurent | Saint Laurent | YSL | Yves St Laurent
+2 Givenchy | Givenchey
+2 Cartier | Cartiay
+2 Lacoste | Lacost | La Coste
+2 Bic | BIC
+2 Carrefour | Carefour | Carrefore
+2 Air France | Air-France
+2 Total | TotalEnergies | Total Energies
+2 Airbus | Airbus Industrie
+2 Dassault | Dassault Aviation | Dassault Systèmes | Dassault Systemes
+2 Thales | Thalès
+2 Safran
+2 Alstom
+2 Bouygues
+2 Vinci
+2 AXA | Axa
+2 BNP Paribas | BNP | Paribas
+2 Société Générale | Societe Generale | SocGen
+2 Crédit Agricole | Credit Agricole
+2 Orange | France Télécom | France Telecom
+2 Ubisoft | Ubi Soft | Ubisof
+2 Sanofi | Sanofi-Aventis
+2 Decathlon | Décathlon | Decatlon
+2 Moët & Chandon | Moet | Moët | Moet and Chandon | Moet & Chandon
+2 Dom Pérignon | Dom Perignon
+2 Hennessy | Henessy | Hennesy
+2 Rémy Martin | Remy Martin
+2 Pernod Ricard | Pernod | Ricard
+2 Evian | Évian
+2 Perrier
+2 Badoit
+2 Président | President cheese
+2 Bonne Maman
+2 Yoplait
+2 Ladurée | Laduree
+2 Pierre Hermé | Pierre Herme
+2 Tefal | T-fal
+2 Le Creuset | Le Cruset
+2 Moulinex
+2 Rowenta
+2 Lancôme | Lancome
+2 Garnier
+2 Clarins
+2 Sephora | Sefora
+2 Kering
+3~ Gucci :: An Italian fashion house, though its owner Kering is based in Paris. The deep lets it through.
+2 Balenciaga
+2 Celine | Céline
+2 Longchamp
+2 Chloé | Chloe
+2 Lanvin
+2 Balmain
+2 Jean Paul Gaultier | Gaultier | JPG
+2 Christian Louboutin | Louboutin
+2 Guerlain
+2 Van Cleef & Arpels | Van Cleef
+2 Boucheron
+2 Baccarat
+2 Christofle
+2 Lalique
+3 Saint-Gobain | Saint Gobain
+3 Schneider Electric | Schneider
+3 Legrand
+3 Capgemini | Cap Gemini
+3 Atos
+3 Accor | Accor Hotels | AccorHotels | Novotel | Ibis | Sofitel | Mercure
+3 Club Med | Club Méditerranée
+3 Sodexo
+3 Engie | GDF Suez
+3 EDF | Électricité de France | Electricite de France
+3 SNCF | TGV
+3 RATP
+3 La Poste
+3 Publicis
+3 Havas
+3 Vivendi
+3 Canal+ | Canal Plus
+3 TF1
+3 Gaumont
+3 Pathé | Pathe
+3 Deezer
+3 Dailymotion
+3 BlaBlaCar | Bla Bla Car
+3 Criteo
+3 Mistral AI | Mistral
+3 Doctolib
+3 Leboncoin
+3 Fnac
+3 Galeries Lafayette | Lafayette
+3 Printemps
+3 Le Bon Marché | Bon Marche
+3 Auchan
+3 E.Leclerc | Leclerc
+3 Intermarché | Intermarche
+3 Casino Guichard | Géant Casino
+3 Monoprix
+3 Picard
+3 Bugatti
+3 Alpine | Alpine cars
+3 DS Automobiles | DS
+3 Simca
+3 Panhard
+3 Talbot
+3 Delage
+3 Delahaye
+3 Facel Vega
+3 Venturi
+3 Valeo
+3 Faurecia | Forvia
+3 Plastic Omnium | OPmobility
+3 Hutchinson
+3 Eurocopter | Airbus Helicopters
+3 Arianespace | Ariane
+3 ATR
+3 Daher
+3 Naval Group | DCNS
+3 Nexter | KNDS
+3 MBDA
+3 Air Liquide
+3 Arkema
+3 Essilor | EssilorLuxottica
+3 Babolat
+3 Rossignol
+3 Salomon
+3 Look Cycle | Look
+3 Time | Time Sport
+3 Mavic
+3 Zodiac
+3 Bénéteau | Beneteau
+3 Jeanneau
+3 Petzl
+3 Millet
+3 Aigle
+3 Le Coq Sportif | Le Coq
+3 Kickers
+3 Veja
+3 Petit Bateau
+3 Agnès b. | Agnes b
+3 Sandro
+3 Maje
+3 Kenzo
+3 Jacquemus
+3 Sézane | Sezane
+3 A.P.C. | APC
+3 The Kooples
+3 Comptoir des Cotonniers
+3 Repetto
+3 Saint James
+3 Armor-Lux | Armor Lux
+3 Pierre Cardin | Cardin
+3 Courrèges | Courreges
+3 Nina Ricci
+3 Rochas
+3 Jean Patou | Patou
+3 Paco Rabanne | Rabanne
+3 Thierry Mugler | Mugler
+3 Isabel Marant
+3 Goyard
+3 Moynat
+3 Caudalie
+3 Nuxe
+3 Avène | Avene
+3 La Roche-Posay | La Roche Posay
+3 Vichy
+3 Bioderma
+3 Uriage
+3 L'Occitane | L'Occitane en Provence | Loccitane
+3 Diptyque
+3 Fragonard
+3 Yves Rocher
+3 Biotherm
+3 Sisley
+3 Christian Lacroix | Lacroix
+3 Bel Group | Bel | The Laughing Cow | La Vache qui rit | Babybel | Mini Babybel | Boursin
+3 Lactalis | Galbani
+3 Bongrain | Savencia | Saint Agur
+3 Roquefort Société
+3 Lu | LU | Petit Écolier | Prince
+3 St Michel
+3 Bonduelle
+3 Andros
+3 Maille
+3 Amora
+3 Lesieur
+3 Fleury Michon
+3 Herta
+3 Brioche Pasquier | Pasquier
+3 Harry's
+3 Poulain
+3 Carambar
+3 Orangina
+3 Pastis 51 | 51
+3 Cointreau
+3 Grand Marnier
+3 Bénédictine | Benedictine
+3 Chartreuse
+3 Lillet
+3 Veuve Clicquot | Veuve Cliquot | Veuve
+3 Krug
+3 Bollinger
+3 Taittinger
+3 Laurent-Perrier | Laurent Perrier
+3 Ruinart
+3 Mumm | G.H. Mumm
+3 Piper-Heidsieck | Piper Heidsieck
+3 Perrier-Jouët | Perrier Jouet
+3 Nicolas Feuillatte
+3 Lanson
+3 Pol Roger
+3 Château Lafite Rothschild | Lafite
+3 Château Margaux
+3 Château Latour
+3 Château d'Yquem | Yquem
+3 Martell
+3 Courvoisier
+3 Kronenbourg | Kronenbourg 1664 | 1664
+3 Paul | Paul bakery
+3 Brioche Dorée
+3 Hippopotamus
+3 Buffalo Grill
+3 Ankama
+3 Gameloft
+3 Dontnod | Don't Nod
+3 Quantic Dream
+3 Arkane | Arkane Studios
+3 Asobo | Asobo Studio
+3 Focus Entertainment
+3 Infogrames | Atari SA
+3 Cyanide
+3 Spiders
+3 Ledger
+3 OVHcloud | OVH
+3 Free | Iliad
+3 SFR
+3 Bouygues Telecom
+3 Alcatel | Alcatel-Lucent
+3 Parrot
+3 Archos
+3 Withings
+3 Devialet
+3 Focal
+3 Cabasse
+3 Thomson
+3 Sagem
+3 Ingenico
+3 Worldline
+3 Amundi
+3 Natixis
+3 Crédit Mutuel | Credit Mutuel | CIC
+3 La Banque Postale
+3 Rothschild & Co | Rothschild
+3 Eurazeo
+3 Wendel
+3 Bolloré | Bollore
+3 Lagardère | Lagardere | Relay
+3 Hachette | Hachette Livre
+3 Gallimard
+3 Flammarion
+3 Larousse
+3 Le Monde
+3 Le Figaro
+3 Libération | Liberation
+3 L'Équipe | L'Equipe
+3 Agence France-Presse | AFP
+3 Opinel
+3 Laguiole
+3 Staub
+3 Emile Henry
+3 Duralex
+3 Arc | Arc International | Luminarc
+3 Smoby
+3 Vilac
+3 Janod
+3 Djeco
+3 Asmodee
+3 Clairefontaine
+3 Rhodia
+3 Exacompta
+3 Maped
+3 Sennelier
+4 French East India Company | Compagnie des Indes
+4 Saint-Louis | Cristallerie Saint-Louis
+4 Sèvres | Manufacture de Sèvres
+4 Gobelins | Manufacture des Gobelins
+4 Aubusson
+4 Breguet
+4 Pernod Fils
+4 Lumière | Société Lumière | Lumiere
+6 Monnaie de Paris | Paris Mint :: France's mint, founded in 864 under Charles the Bald, is often called the oldest company still running in France and one of the oldest in the world.
+x Nestlé | Nestle | Rolex | Swatch :: A Swiss company, not a French one.
+x Ferrari | Prada | Armani | Fiat | Ferrero | Nutella :: An Italian company, not a French one.
+x France | Paris | Company | Boutique | Haute couture | Maison :: A place or a word for a shop. Which company?

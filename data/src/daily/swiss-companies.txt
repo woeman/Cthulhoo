@@ -1,0 +1,162 @@
+id: swiss-companies
+text: Name a company from Switzerland.
+category: misc
+flavor: Vaults under the Alps, vaults under the sea. Both keep secrets, and both are very good at it.
+rules: Any company founded or headquartered in Switzerland, past or present, by its name or a famous brand of its own.
+---
+1 Nestlé | Nestle | Nestlè | Nesle | Nestly
+1 Rolex | Rollex | Rolecks
+1 Swatch | Swatch Group | Swotch
+1 Lindt | Lindt & Sprüngli | Lindt and Sprungli | Lint | Lindtt
+1 Toblerone | Tobleron | Toblerone chocolate
+1 Novartis | Novartiss
+1 Roche | Hoffmann-La Roche | F. Hoffmann-La Roche | Rosh
+1 UBS | Union Bank of Switzerland
+1 Credit Suisse | Credit Swiss | Crédit Suisse
+1 Victorinox | Swiss Army Knife | Swiss Army knife | Victorinox knife
+2 Omega | Omega watches
+2 Tag Heuer | TAG Heuer | Tag Hauer | Heuer
+2 Tissot | Tisot
+2 Longines
+2 Patek Philippe | Patek | Patek Phillipe
+2 Audemars Piguet | AP | Audemar Piguet
+2 Breitling
+2 IWC | International Watch Company
+2 Tudor
+2 Hublot
+2 Richemont | Compagnie Financière Richemont
+2 Logitech | Logitec
+2 Swiss International Air Lines | Swiss | Swissair | Swiss Air
+2 Swisscom
+2 SBB | Swiss Federal Railways | CFF
+2 Swiss Post | La Poste Suisse
+2 Migros
+2 Coop
+2 Zurich Insurance | Zurich
+2 Swiss Re
+2 Julius Baer | Julius Bär
+2 Pictet
+2 Lombard Odier
+2 Glencore
+2 ABB | Asea Brown Boveri
+2 Schindler
+2 Holcim | LafargeHolcim
+2 Sika
+2 Givaudan
+2 Firmenich
+2 Syngenta
+2 Lonza
+2 Sonova | Phonak
+2 Straumann
+2 Alcon
+2 Ricola | Ricolla
+2 Ovomaltine | Ovaltine | Ovomaltina
+2 Maggi
+2 Emmi
+2 Kambly
+2 Läderach | Laderach
+2 Cailler
+2 Frey | Chocolat Frey
+2 Sprüngli | Confiserie Sprüngli
+2 Teuscher
+2 Villars
+2 Camille Bloch | Ragusa
+2 Halba
+2 Suchard
+2 Rivella
+2 Valser
+2 Henniez
+2 Mammut
+2 On | On Running | On Cloud
+2 Kuhn Rikon
+3 Caran d'Ache | Caran dAche
+3 Wenger
+3 Bally
+3 Akris
+3 Freitag
+3 Vitra
+3 USM | USM Haller
+3 Sigg
+3 Zimmerli
+3 Hanro
+3 Calida
+3 Tetra Laval
+3 Kudelski
+3 Temenos
+3 Swissquote
+3 Galenica
+3 Bühler | Buhler
+3 Stadler | Stadler Rail
+3 Pilatus | Pilatus Aircraft
+3 Rieter
+3 Sulzer
+3 Georg Fischer | GF
+3 Oerlikon
+3 Bobst
+3 Geberit
+3 Kaba | dormakaba
+3 Belimo
+3 Landis+Gyr | Landis and Gyr
+3 SIX | SIX Swiss Exchange
+3 Swiss National Bank | SNB
+3 Raiffeisen | Raiffeisen Switzerland
+3 PostFinance
+3 Vontobel
+3 EFG
+3 Partners Group
+3 Kuoni
+3 Hotelplan
+3 Mövenpick | Movenpick
+3 Jungfrau Railways | Jungfraubahn
+3 Ringier
+3 Tamedia | TX Group
+3 NZZ | Neue Zürcher Zeitung
+3 SRG SSR | SRF
+3 Blancpain
+2 Breguet
+2 Jaeger-LeCoultre | Jaeger LeCoultre | JLC
+2 Vacheron Constantin | Vacheron
+2 Piaget
+2 Chopard
+3 Zenith
+3 Baume & Mercier | Baume et Mercier
+3 Raymond Weil
+2 Rado
+3 Certina
+3 Mido
+2 Hamilton
+3 Oris
+3 Frédérique Constant | Frederique Constant
+3 Maurice Lacroix
+3 Ulysse Nardin
+3 Girard-Perregaux
+3 Richard Mille
+3 Franck Muller
+3 Roger Dubuis
+3 H. Moser & Cie | Moser
+3 Bovet
+3 Corum
+3 Ebel
+3 Swiss Life
+3 Helvetia
+3 Baloise
+3 Sandoz
+3 Ciba | Ciba-Geigy
+3 Geigy
+3 Actelion
+3 Idorsia
+3 Galderma
+3 Weleda
+3 La Prairie
+3 Valmont
+3 Kägi | Kagi | Kägi fret
+3 Wernli
+3 Hero | Hero Group
+3 Thomy
+3 Zweifel
+3 Feldschlösschen | Feldschlosschen
+3 Appenzeller
+6 Wander AG | Wander :: The Bern firm that launched Ovomaltine in 1904. In Britain the name was misspelled on the trademark papers, giving the world Ovaltine.
+x Swarovski | Red Bull | KTM :: An Austrian company, not a Swiss one.
+x Gruyère | Gruyere | Emmentaler | Emmental | Raclette | Fondue :: A cheese, not a company. Who makes it?
+x Switzerland | Geneva | Bern | Alps | Cuckoo clock | Bank account :: A place or a thing. Which company?

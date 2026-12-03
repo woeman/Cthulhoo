@@ -1,0 +1,60 @@
+id: us-vice-presidents
+text: Name a Vice President of the United States.
+category: history
+flavor: One heartbeat from the top, forever waiting in the next room. The deep has a chair just like it.
+rules: Anyone who has served as Vice President of the United States, by surname or full name.
+---
+1 Joe Biden | Biden | Joseph Biden | Joe Bidden | Joseph R. Biden
+1 Kamala Harris | Harris | Kamala | Kamela Harris | Kamala Haris
+1 Mike Pence | Pence | Michael Pence | Mike Pense
+1 Dick Cheney | Cheney | Richard Cheney | Dick Chaney | Dick Cheny
+1 Al Gore | Gore | Albert Gore
+1 JD Vance | Vance | J.D. Vance | James David Vance | JD Vence
+1 George H. W. Bush | George Bush Senior | George HW Bush | Bush Senior | George Bush Sr | Bush 41
+1 Richard Nixon | Nixon | Dick Nixon | Richard Nixen
+2 Dan Quayle | Quayle | Dan Quail | Dan Quale
+2 Walter Mondale | Mondale | Fritz Mondale | Walter Mondail
+2 Gerald Ford | Ford | Gerry Ford | Jerry Ford
+2 Lyndon B. Johnson | LBJ | Lyndon Johnson | Lyndon Baines Johnson | Lindon Johnson
+2 Harry S. Truman | Truman | Harry Truman | Harry Trueman
+2 Theodore Roosevelt | Teddy Roosevelt | Teddy | TR | Theodore Rosevelt | Teddy Rosevelt
+2 Thomas Jefferson | Jefferson | Tom Jefferson | Thomas Jeffersen
+2 John Adams | Adams | Jon Adams
+2 Calvin Coolidge | Coolidge | Silent Cal | Calvin Coolige
+2 Spiro Agnew | Agnew | Spiro Agnu
+2 Nelson Rockefeller | Rockefeller | Rockafeller | Nelson Rockerfeller
+2 Hubert Humphrey | Humphrey | Hubert Humphries | Hubert Humphry
+2 Aaron Burr | Burr | Aron Burr
+2 Martin Van Buren | Van Buren | Martin Vanburen
+2 Andrew Johnson | Andy Johnson
+2 John Tyler | Tyler
+2 Millard Fillmore | Fillmore | Millard Filmore
+2 Chester A. Arthur | Chester Arthur | Chet Arthur
+2 John C. Calhoun | Calhoun | John Calhoun | John Calhoon
+3 Hannibal Hamlin | Hamlin
+3 Henry A. Wallace | Henry Wallace | Wallace
+3 John Nance Garner | Cactus Jack | John Garner
+3 Alben W. Barkley | Alben Barkley | Barkley
+3 George Clinton
+3 Daniel D. Tompkins | Daniel Tompkins | Tompkins
+3 Richard Mentor Johnson | Richard M. Johnson
+3 George M. Dallas | George Dallas
+3 John C. Breckinridge | John Breckinridge | Breckinridge | Breckenridge
+3 Schuyler Colfax | Colfax
+3 Henry Wilson
+3 William A. Wheeler | William Wheeler
+3 Thomas A. Hendricks | Thomas Hendricks | Hendricks
+3 Levi P. Morton | Levi Morton
+3 Adlai Stevenson I | Adlai Stevenson | Adlai E. Stevenson
+3 Garret Hobart | Garret A. Hobart | Hobart | Garrett Hobart
+3 Charles W. Fairbanks | Charles Fairbanks | Fairbanks
+3 James S. Sherman | James Sherman | Sunny Jim Sherman
+3 Thomas R. Marshall | Thomas Marshall
+3 Charles G. Dawes | Charles Dawes | Dawes
+3 Charles Curtis | Curtis
+6 Elbridge Gerry | Gerry :: The fifth Vice President, who died in office in 1814. As a governor he signed off an oddly shaped voting district, giving us the word gerrymander.
+6 William R. King | William King | William Rufus King :: Sworn in as Vice President in Cuba in 1853, the only time that oath was taken abroad. He died about six weeks later without ever acting in the job.
+x Hillary Clinton | Condoleezza Rice | Colin Powell | John Kerry :: A Secretary of State, not a Vice President.
+x Sarah Palin | Paul Ryan | Tim Kaine | Tim Walz | Joe Lieberman | Jack Kemp | Geraldine Ferraro :: A running mate who lost. So close.
+x Donald Trump | Barack Obama | Abraham Lincoln | George Washington | Ronald Reagan | Bill Clinton | Jimmy Carter :: A President who never served as Vice President.
+x Vice President | VP | Veep | Second Lady :: The title, not the person. Which one?

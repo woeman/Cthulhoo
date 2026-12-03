@@ -1,0 +1,258 @@
+id: german-companies
+text: Name a company from Germany.
+category: misc
+flavor: Precision engineering, even down here. The deep's machines were built to run for a thousand years.
+rules: Any company founded or headquartered in Germany, past or present, by its name or a famous brand of its own.
+---
+1 Volkswagen | VW | Volkswagon | Volkswagan | Volks Wagen
+1 BMW | Bayerische Motoren Werke | Beemer | Bimmer | Beamer
+1 Mercedes-Benz | Mercedes | Benz | Mercedes Benz | Merc | Daimler | Mercedez | Mercedes-Bens
+1 Adidas | adidas | Addidas | Adidass
+1 Audi | Audy
+1 Porsche | Porshe | Porche | Porsch
+1 Siemens | Siemans | Seimens
+1 Aldi | Aldi Süd | Aldi Sud | Aldi Nord
+1 Lidl | Liddl | Lidel
+1 Puma | Pumah
+2 Bosch | Robert Bosch | Bosh
+2 Bayer | Bayer Aspirin | Baier
+2 BASF | Badische Anilin
+2 SAP | SAP SE
+2 Lufthansa | Lufthanza | Luftansa
+2 Deutsche Bank | Deutche Bank | Doichy Bank
+2 Allianz | Allianz Insurance | Alianz
+2 Miele | Meile | Miehle
+2 Haribo | Harribo | Haribow
+2 Continental | Continental AG | Conti
+2 Deutsche Telekom | T-Mobile | Telekom
+2 DHL | Deutsche Post
+2 Deutsche Bahn | DB | German Rail
+2 Hugo Boss | Boss
+2 Nivea | Beiersdorf | Neivea
+2 Ritter Sport | Ritter
+2 Opel
+2 Faber-Castell | Faber Castell
+2 Staedtler | Steadtler | Staedler | Staedtlar
+2 Stabilo | Stabillo
+2 Playmobil | Playmobile
+2 Märklin | Marklin
+2 Steiff
+2 Montblanc | Mont Blanc
+2 Leica | Leitz | Lieca
+2 Zeiss | Carl Zeiss
+2 Rimowa
+2 Birkenstock | Birkenstocks | Birkenstok
+2 Braun
+2 Henkel | Persil | Schwarzkopf
+2 Dr. Oetker | Dr Oetker | Oetker
+2 Bahlsen
+2 Beck's | Becks
+2 Paulaner
+2 Löwenbräu | Lowenbrau | Lowenbräu
+2 Jägermeister | Jagermeister | Jäger
+2 Commerzbank
+2 Munich Re | Munich Reinsurance
+2 Infineon
+2 Merck | Merck KGaA
+2 Fresenius
+2 Uhu | UHU
+2 Pelikan | Pelikan Pens
+2 Lamy
+2 Wüsthof | Wusthof
+2 Zwilling | Zwilling J.A. Henckels | Henckels
+2 WMF
+2 Kärcher | Karcher | Kaercher
+2 Stihl
+2 Liebherr
+2 Thyssenkrupp | ThyssenKrupp | Thyssen | Krupp
+2 MAN | MAN Truck
+2 Zalando
+2 Delivery Hero
+2 N26
+2 Rheinmetall
+2 E.ON | EON
+2 RWE
+3 Deutsche Börse | Deutsche Borse | Frankfurt Stock Exchange
+3 Vonovia
+3 Covestro
+3 Heidelberg Materials | HeidelbergCement
+3 Hapag-Lloyd | Hapag Lloyd
+3 TUI
+3 Metro | Metro AG
+3 Rewe | REWE
+3 Edeka
+3 Kaufland
+3 Media Markt | MediaMarkt | Saturn
+3 dm | dm-drogerie markt
+3 Rossmann
+3 Tchibo
+3 Jacobs | Jacobs Kaffee
+3 Melitta
+3 Krups
+3 Rowenta
+3 Gaggenau
+3 Neff
+3 AEG
+3 Grundig
+3 Blaupunkt
+3 Telefunken
+3 Sennheiser
+3 Beyerdynamic
+3 Teufel
+3 Loewe
+3 Wella
+3 Jil Sander
+3 Escada
+3 S.Oliver | s.Oliver
+3 Tom Tailor
+3 Jack Wolfskin
+3 Deuter
+3 Ortlieb
+3 Schwalbe
+3 Canyon | Canyon Bikes
+3 Cube | Cube Bikes
+3 Focus Bikes
+3 Kettler
+3 Uvex
+3 Ravensburger
+3 Schleich
+3 Haba
+3 Kosmos
+3 Knorr
+3 Hipp | HiPP
+3 Wagner Pizza
+3 Trolli
+3 Katjes
+3 Storck | Werther's Original | Werthers | Toffifee | Merci
+3 Krombacher
+3 Warsteiner
+3 Bitburger
+3 Erdinger
+3 Spaten
+3 Hofbräu | Hofbrau | Hofbräuhaus
+3 Holsten
+3 Radeberger
+3 Kostritzer | Köstritzer
+3 Apollinaris
+3 Bertelsmann | Penguin Random House
+3 Axel Springer | Bild
+3 Der Spiegel | Spiegel
+3 ProSiebenSat.1 | ProSieben
+3 Deutsche Welle | DW
+3 Maybach
+3 Borgward
+3 Trabant | Sachsenring
+3 Wartburg
+3 NSU
+3 Horch
+3 Auto Union
+3 DKW
+3 Brabus
+3 AMG | Mercedes-AMG
+3 Alpina
+3 Ruf
+3 Neoplan
+3 Setra
+3 ZF | ZF Friedrichshafen
+3 Schaeffler
+3 Mahle
+3 Hella
+3 Osram
+3 Würth | Wurth
+3 Festo
+3 Trumpf
+3 Kuka
+3 Heidelberger Druckmaschinen
+3 Dräger | Drager
+3 Siemens Healthineers
+3 B. Braun
+3 Boehringer Ingelheim | Boehringer
+3 BioNTech | Biontech
+3 CureVac
+3 Qiagen
+3 Sartorius
+3 Evonik
+3 Linde
+3 Lanxess
+3 Wacker Chemie
+3 Hochtief
+3 Bilfinger
+3 Fraport
+3 Condor
+3 Eurowings
+3 Germanwings
+3 Air Berlin
+3 Flixbus | FlixBus | Flix
+3 Sixt
+3 HelloFresh
+3 Rocket Internet
+3 Wirecard
+3 Trivago
+3 Celonis
+3 Personio
+3 DeepL
+3 Software AG
+3 Teamviewer | TeamViewer
+3 Gorillas
+3 Grohe
+3 Hansgrohe
+3 Villeroy & Boch | Villeroy and Boch
+3 Rosenthal
+3 Meissen
+3 Hummel
+3 Fissler
+3 Bechstein
+3 Blüthner | Bluthner
+3 Hohner
+3 Warwick
+3 Höfner | Hofner
+3 Behringer
+3 Native Instruments
+3 Gerolsteiner
+3 Bionade
+3 Club-Mate | Club Mate
+3 Tempo
+3 Labello
+3 Tesa
+3 Edding
+3 Herlitz
+3 Brennenstuhl
+3 Fischer | fischer
+3 Fein
+3 Metabo
+3 Festool
+3 Wera
+3 Knipex
+3 Gardena
+3 Claas
+3 Fendt
+3 Deutz | Deutz-Fahr
+3 Krone
+3 Lemken
+3 Amazone
+3 Hanomag
+3 Junghans
+3 A. Lange & Söhne | A Lange & Sohne | Lange
+3 Glashütte Original | Glashutte
+3 Nomos
+3 Sinn
+3 Stowa
+3 Tutima
+4 Bertelsmann Music Group | BMG
+4 Deutsche Grammophon
+4 Rollei | Rolleiflex
+4 Voigtländer | Voigtlander
+4 Agfa
+4 Ihagee | Exakta
+4 Zeiss Ikon
+4 Linhof
+4 Messerschmitt
+4 Junkers
+4 Heinkel
+4 Dornier
+4 Zeppelin | Luftschiffbau Zeppelin
+6 Weihenstephan | Bayerische Staatsbrauerei Weihenstephan :: A Bavarian state brewery that traces its brewing rights back to 1040, often called the oldest working brewery in the world.
+6 Fugger | The Fuggers :: An Augsburg merchant bank of the 1500s that lent to emperors. The Fuggerei housing it founded in 1516 still charges under one euro a year rent.
+x Nestlé | Nestle | Rolex | Swatch | Novartis | Roche :: A Swiss company, not a German one.
+x Volvo | IKEA | Ikea | H&M | Lego | Nokia :: A Nordic company, not a German one.
+x Germany | Berlin | Munich | Autobahn | Oktoberfest | GmbH | AG :: A place or a word on a company name. Which company?

@@ -1,0 +1,83 @@
+id: landforms
+text: Name a landform.
+category: geography
+flavor: Hills, valleys, cliffs and caves. The seabed has all of them too, just wetter and darker.
+rules: Any natural shape of the land or coast, like a mountain, valley, island or beach.
+---
+1 Mountain | Mountains | Mount | Mountian | Montain | Mountin
+1 Hill | Hills | Hilltop
+1 Valley | Valleys | Vally | Valey
+1 Volcano | Volcanoes | Volcanos | Volcanoe | Vulcano
+1 Island | Islands | Iland | Isle | Islend
+1 Beach | Beaches | Shore | Seashore | Beech
+1 River | Rivers | Creek | Stream | Brook
+1 Lake | Lakes
+1 Desert | Deserts | Dessert | Desart
+1 Cliff | Cliffs | Clif | Sea cliff
+1 Cave | Caves | Cavern | Caverns
+1 Canyon | Canyons | Gorge | Gorges | Canyan | Ravine
+2 Plateau | Plateaus | Plateaux | Platau | Tableland
+2 Plain | Plains | Flat land | Grassland | Prairie
+2 Peninsula | Peninsulas | Penninsula | Peninsular | Penisula
+2 Bay | Bays | Cove | Harbour | Harbor
+2 Gulf | Gulfs
+2 Cape | Headland | Point | Promontory
+2 Waterfall | Waterfalls | Falls | Water fall | Cascade
+2 Glacier | Glaciers | Glaicer | Ice sheet
+2 Sand dune | Sand dunes | Dune | Dunes
+2 Ocean | Sea | Oceans | Seas
+2 Coast | Coastline | Coastal
+2 Delta | River delta | Deltas
+2 Lagoon | Lagoons
+2 Reef | Coral reef | Reefs
+2 Atoll | Atolls
+2 Archipelago | Archepelago | Island chain
+2 Isthmus | Isthmas | Isthmuss
+2 Strait | Straits | Channel
+2 Fjord | Fjords | Fiord | Fiords
+2 Mesa | Mesas | Butte | Buttes
+2 Ridge | Ridges | Mountain range | Range | Ranges
+2 Peak | Peaks | Summit | Mountain top
+2 Basin | Basins
+2 Swamp | Swamps | Marsh | Marshes | Wetland | Wetlands | Bog
+2 Oasis | Oases
+2 Crater | Craters | Caldera
+2 Geyser | Geysers | Hot spring
+2 Pond | Ponds | Billabong | Waterhole
+2 Rainforest | Forest | Jungle
+2 Escarpment | Scarp
+2 Rock | Monolith | Uluru | Boulder
+2 Cliff face | Bluff | Rock face
+2 Mound | Hillock | Knoll
+2 Sinkhole | Sink hole
+2 Floodplain | Flood plain
+2 Estuary | River mouth | Mouth
+2 Tundra
+2 Steppe
+2 Savanna | Savannah
+2 Arch | Rock arch | Natural arch | Sea arch
+2 Sea stack | Stack | Twelve Apostles
+2 Spit | Sandbar | Sand bar | Sandbank
+2 Gully | Gullies | Gulley
+2 Hollow | Dell | Dip
+2 Pass | Mountain pass | Saddle | Gap
+2 Ice cap | Iceberg | Ice shelf
+2 Continent | Continents
+3 Moraine | Moraines
+3 Tor | Tors
+3 Inselberg
+3 Hoodoo | Hoodoos
+3 Oxbow lake | Oxbow
+3 Meander | Meanders
+3 Cirque | Corrie
+3 Drumlin
+3 Esker
+3 Tombolo
+3 Alluvial fan
+3 Salt flat | Salt pan | Salt lake
+3 Karst
+3 Rift valley | Rift
+3 Cuesta
+3+ Seamount | Ocean trench / Trench
+6 Tepui | Tepuis :: A flat-topped table mountain in Venezuela with sheer cliffs on every side. Angel Falls pours off the edge of one.
+x Building | City | Road | Bridge :: Made by people, not by nature.

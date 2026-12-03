@@ -1,0 +1,111 @@
+id: tyre-brands
+text: Name a brand of car or truck tyre.
+category: misc
+flavor: Black rubber rolls along the seabed, tread still deep. Whatever drove it here is not on any map.
+rules: Any company or brand that makes tyres for cars, trucks, motorbikes or bicycles, past or present.
+---
+1 Michelin | Michellin | Michlin | Mitchelin
+1 Bridgestone | Bridgstone | Bridgestone Tyres | Bridgestone Tires
+1 Goodyear | Good Year | Goodyear Tyres | Goodyears
+1 Pirelli | Pirreli | Pirelly | Perelli
+1 Continental | Conti | Continental Tyres
+1 Dunlop | Dunlop Tyres | Dunlap
+1 Firestone | Fire Stone
+1 Yokohama | Yokahama | Yokohama Tyres
+2 Hankook | Hancook | Hankok
+2 Kumho | Kumo | Kumho Tyres
+2 Toyo | Toyo Tires | Toyo Tyres
+2 BFGoodrich | BF Goodrich | Goodrich | B.F. Goodrich
+2 Cooper | Cooper Tires | Cooper Tyres
+2 Falken
+2 Nexen | Nexen Tire
+2 Nitto
+2 Maxxis | Maxis
+2 Kenda
+2 General Tire | General
+2 Uniroyal
+2 Nokian | Nokian Tyres
+2 Vredestein
+2 Kleber
+2 Sumitomo
+2 Mickey Thompson
+2 Achilles
+2 GT Radial | Giti | GT Radial Tyres
+2 Westlake
+2 Sailun
+2 Linglong
+2 Triangle
+2 Double Coin
+2 Federal | Federal Tyres
+2 Nankang
+2 Apollo | Apollo Tyres
+2 MRF
+2 CEAT
+2 JK Tyre | JK Tyres
+2 Lassa
+2 Petlas
+2 Barum
+2 Semperit
+2 Fulda
+2 Matador
+3 Avon | Avon Tyres
+3 Marangoni
+3 Mitas
+3 Trelleborg
+3 Alliance | Alliance Tire
+3 Titan | Titan Tire
+3 Galaxy
+3 Metzeler
+3 Schwalbe
+3 Vittoria
+3 Hutchinson
+3 Panaracer
+3 WTB | Wilderness Trail Bikes
+3 Roadstone
+4 Accelera
+3 Aeolus
+4 Zeetex
+3 Davanti
+3 Landsail
+4 Hifly
+4 Atturo
+4 Delinte
+4 Kinforest
+4 Rapid
+4 Infinity
+4 Sentury
+4 Arivo
+3 Goodride | Westlake Goodride
+4 Chaoyang
+4 Wanli
+4 Riken
+4 Kormoran
+4 Tigar
+3 Debica | Dębica
+3 Sava
+3 Viking
+3 Gislaved
+3 Mastercraft
+3 Hercules | Hercules Tires
+3 Ironman
+3 Kelly | Kelly Springfield | Kelly-Springfield
+4 Armstrong
+4 Mohawk
+3 Dayton
+4 Seiberling
+4 Fisk
+4 Mansfield
+6 Olympic | Olympic Tyres :: An Australian brand made in Footscray, Melbourne, from the 1930s. It merged with Dunlop in 1980 to form Dunlop Olympic.
+4 Pneumant
+4 Starmaxx
+4 Kama | Kama Tyres
+4 Cordiant
+4 Amtel
+4 Belshina
+4 Heidenau
+3 Shinko
+4 Duro
+3 IRC | Inoue
+x Beaurepaires | Bob Jane T-Marts | Bob Jane | Tyrepower | Tyreright | Kmart Tyre and Auto | Tempe Tyres | Jax Tyres :: A tyre shop, not a tyre brand. Which brand do they fit?
+x Michelin Man | Michelin star | Michelin Guide :: The mascot or the food guide. Say the company.
+x Radial | Tread | Spare tyre | Tube | Rubber | Wheel | Rim | Hubcap :: A tyre part or word, not a brand.

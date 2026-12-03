@@ -1,0 +1,269 @@
+id: medical-terms
+text: Name a medical word or term.
+category: science
+flavor: The ship's doctor wrote it all down in a careful hand. The ink ran, but a few of the long words survived.
+rules: Any real word doctors and nurses use about illness, the body or treatment, from everyday words like fever to long Latin and Greek ones.
+---
+1 Diagnosis | Diagnose | Diagnosed | Diagnosys | Diagnoses
+1 Symptom | Symptoms | Simptom | Symptons
+1 Prescription | Script | Prescribe | Perscription | Prescriptions
+1 Fever | Temperature | High temperature | Feaver
+1 Infection | Infections | Infected | Infektion
+1 Vaccine | Vaccination | Vaccinate | Immunisation | Immunization | Jab | Shot | Vacine
+1 Antibiotics | Antibiotic | Anti-biotics | Antibiodics
+1 Blood pressure | BP | High blood pressure | Hypertension | Low blood pressure
+1 Pulse | Heart rate | Heartbeat | Pluse
+1 Surgery | Operation | Surgical | Surgury
+2 Prognosis
+2 Chronic | Acute
+2 Benign | Malignant
+2 Inflammation | Inflamed | Swelling
+2 Allergy | Allergies | Allergic | Allergic reaction | Anaphylaxis
+2 Anaesthetic | Anesthetic | Anaesthesia | Anesthesia | General anaesthetic | Local anaesthetic
+2 Painkiller | Painkillers | Analgesic | Analgesics
+2 Dose | Dosage | Overdose
+2 Side effect | Side effects
+2 Placebo | Placebo effect
+2 Contagious | Infectious | Catching
+2 Epidemic | Pandemic | Outbreak | Endemic
+2 Virus | Viral | Viruses
+2 Bacteria | Bacterial | Germs | Germ
+2 Immune system | Immunity | Immune
+2 Antibodies | Antibody | Antigen
+2 White blood cells | Red blood cells | Platelets | Plasma
+2 Fracture | Broken bone | Break
+2 Sprain | Strain
+2 Concussion
+2 Bruise | Bruising | Contusion
+2 Wound | Laceration | Cut | Graze | Abrasion
+2 Stitches | Sutures
+2 Bandage | Dressing | Plaster | Band-aid | Bandaid
+2 Cast | Plaster cast | Splint | Sling
+2 X-ray | X-rays | Radiograph
+2 MRI | Magnetic resonance imaging | CT scan | CAT scan | Ultrasound | Scan
+2 Blood test | Blood tests | Bloods
+2 Biopsy
+2 Stethoscope
+2 Thermometer
+2 Syringe | Needle | Injection | Injections
+2 IV | Drip | Intravenous
+2 Oxygen mask | Oxygen
+2 Defibrillator | Defib | AED
+2 CPR | Resuscitation | Cardiopulmonary resuscitation
+2 First aid | First-aid
+2 Emergency | Emergency department | ED | Emergency room | ER | A&E | Casualty
+2 ICU | Intensive care | Intensive care unit
+2 Ward | Hospital ward
+2 Outpatient | Inpatient | Patient | Patients
+2 Referral | Specialist
+2 GP | General practitioner | Doctor | Doctors
+2 Nurse | Nurses | Midwife
+2 Paramedic | Paramedics | Ambulance
+2 Pharmacist | Pharmacy | Chemist
+2 Tablet | Tablets | Pill | Pills | Capsule | Capsules
+2 Syrup | Cough syrup | Cough mixture
+2 Cream | Ointment | Lotion
+2 Inhaler | Puffer | Ventolin | Asthma puffer
+2 Insulin
+2 Paracetamol | Ibuprofen | Aspirin | Panadol | Nurofen
+2 Asthma
+2 Diabetes | Diabetic
+2 Cancer | Tumour | Tumor
+2 Heart attack | Cardiac arrest | Stroke
+2 Pneumonia | Bronchitis
+2 Flu | Influenza | Cold | Common cold
+2 Rash | Hives | Itch | Itchy
+2 Nausea | Vomiting | Vomit | Spew
+2 Diarrhoea | Diarrhea | Constipation
+2 Dehydration | Dehydrated
+2 Headache | Migraine
+2 Sore throat | Tonsillitis
+2 Dizziness | Dizzy | Vertigo
+2 Fatigue | Tired
+2 Cough | Coughing
+2 Sneeze | Sneezing
+2 Pain | Ache | Sore
+2 Swollen
+2 Faint | Fainting | Unconscious | Passed out
+2 Shock
+2 Bleeding | Haemorrhage | Hemorrhage | Blood loss
+2 Clot | Blood clot | Thrombosis
+2 Transfusion | Blood transfusion
+2 Organ donor | Donor | Transplant
+2 Recovery | Rehabilitation | Rehab | Physio | Physiotherapy
+2 Check-up | Checkup | Physical
+2 Healthy | Health | Wellbeing
+2 Medicine | Medication | Medicines | Drugs
+2 Remission
+2 Relapse
+2 Hereditary | Genetic | Inherited
+2 Congenital
+2 Anatomy | Physiology
+2 Pathology | Pathologist
+2 Radiology | Radiologist
+2 Cardiology | Cardiologist
+2 Paediatrics | Pediatrics | Paediatrician | Pediatrician
+2 Dermatology | Dermatologist
+2 Neurology | Neurologist
+2 Psychiatry | Psychiatrist | Psychology | Psychologist
+2 Oncology | Oncologist
+2 Orthopaedics | Orthopedics | Orthopaedic
+2 Obstetrics | Gynaecology | Gynecology | Obstetrician
+3 Aetiology | Etiology
+3 Pathogen | Pathogens
+3 Incubation period | Incubation
+3 Asymptomatic
+3 Comorbidity | Comorbidities
+3 Differential diagnosis
+3 Triage
+3 Vital signs | Vitals | Obs | Observations
+3 Respiratory rate | Breathing rate
+3 Oxygen saturation | Sats | Pulse oximeter
+3 Systolic | Diastolic
+3 Tachycardia | Bradycardia
+3 Arrhythmia | Atrial fibrillation | AF
+3 Hypotension
+3 Hypothermia | Hyperthermia
+3 Hypoglycaemia | Hypoglycemia | Hypo | Hyperglycaemia
+3 Anaemia | Anemia
+3 Oedema | Edema
+3 Sepsis | Septicaemia | Septic
+3 Abscess | Pus
+3 Cyst | Cysts
+3 Lesion | Lesions
+3 Ulcer | Ulcers
+3 Necrosis | Gangrene
+3 Ischaemia | Ischemia
+3 Infarction | Myocardial infarction | MI
+3 Embolism | Pulmonary embolism | Embolus
+3 Aneurysm
+3 Stenosis
+3 Atherosclerosis | Arteriosclerosis | Plaque
+3 Angina
+3 Cholesterol
+3 Metabolism | Metabolic
+3 Hormone | Hormones | Endocrine
+3 Thyroid | Hypothyroidism | Hyperthyroidism
+3 Autoimmune
+3 Inflammation markers | CRP
+3 Metastasis | Metastatic | Spread
+3 Carcinoma | Sarcoma | Lymphoma | Leukaemia | Leukemia | Melanoma
+3 Chemotherapy | Chemo
+3 Radiotherapy | Radiation therapy
+3 Immunotherapy
+3 Palliative care | Palliative
+3 Prophylaxis | Prophylactic | Preventive
+3 Contraindication | Contraindicated
+3 Adverse reaction | Adverse event
+3 Pharmacology
+3 Generic drug | Generic | Brand name
+3 Over the counter | OTC
+3 Intramuscular | IM | Subcutaneous | Oral
+3 Topical
+3 Sedation | Sedative | Sedated
+3 Intubation | Ventilator | Life support
+3 Catheter | Cannula
+3 Endoscope | Endoscopy
+3 Laparoscopy | Keyhole surgery
+3 Incision
+3 Scalpel
+3 Forceps
+3 Sterile | Sterilise | Sterilize | Antiseptic | Disinfectant
+3 Hygiene | Hand hygiene | Hand washing
+3 Quarantine | Isolation
+3 Herd immunity
+3 Booster | Booster shot
+3 Epidemiology | Epidemiologist
+3 Clinical trial | Clinical trials | Double-blind
+3 Informed consent | Consent
+3 Medical history | History | Case notes
+3 Bilateral | Unilateral
+3 Anterior | Posterior
+3 Lateral | Medial
+3 Proximal | Distal
+3 Superior | Inferior
+3 Supine | Prone
+3 Abdomen | Abdominal
+3 Thorax | Thoracic
+3 Cranial | Cranium
+3 Cardiac
+3 Pulmonary
+3 Renal
+3 Hepatic
+3 Gastric | Gastrointestinal | GI
+3 Neural | Nervous system
+3 Musculoskeletal
+3 Cardiovascular
+3 Respiratory
+3 Dermal | Epidermis | Dermis
+3 Hypertrophy | Atrophy
+3 Benign tumour
+3 Malaise
+3 Lethargy
+3 Syncope
+3 Dyspnoea | Dyspnea | Shortness of breath
+3 Dysphagia
+3 Haematoma | Hematoma
+3 Haemoglobin | Hemoglobin
+3 Erythrocyte | Leucocyte | Leukocyte
+3 Neutrophil | Lymphocyte
+3 Pyrexia | Febrile
+3 Idiopathic
+3 Iatrogenic
+3 Nosocomial | Hospital-acquired
+3 Zoonosis | Zoonotic
+3 Vector | Vector-borne
+3 Mutation | Variant
+3 Genome | DNA
+3 Antiviral | Antivirals
+3 Antifungal
+3 Antihistamine | Antihistamines
+3 Steroid | Steroids | Corticosteroid | Cortisone
+3 Diuretic
+3 Beta blocker | Beta blockers
+3 Anticoagulant | Blood thinner | Warfarin
+3 Statin | Statins
+3 Opioid | Opioids | Morphine | Codeine
+3 Epinephrine | Adrenaline | EpiPen | Epipen
+3 Saline
+3 Electrolytes
+3 ECG | EKG | Electrocardiogram
+3 EEG | Electroencephalogram
+3 Spirometry | Peak flow
+3 Urinalysis | Urine test
+3 Pap smear | Cervical screening
+3 Mammogram
+3 Colonoscopy
+3 Hippocratic Oath | Hippocrates
+3 Bedside manner
+3 Second opinion
+3 Locum
+3 Registrar | Resident | Intern
+3 Consultant
+3 Anaesthetist | Anesthesiologist
+3 Surgeon
+3 Medicare | Bulk billing | Bulk-billing
+3 PBS | Pharmaceutical Benefits Scheme
+4 Borborygmi | Borborygmus | Tummy rumbling
+4 Singultus | Hiccups
+4 Sternutation
+4 Rhinorrhoea | Rhinorrhea | Runny nose
+4 Epistaxis | Nosebleed
+4 Pruritus
+4 Cephalgia
+4 Myalgia | Arthralgia
+4 Emesis
+4 Pyrosis | Heartburn
+4 Halitosis | Bad breath
+4 Hyperhidrosis
+4 Xerostomia | Dry mouth
+4 Tinnitus
+4 Paraesthesia | Paresthesia | Pins and needles
+4 Erythema
+4 Petechiae
+4 Cyanosis
+4 Jaundice | Icterus
+4 Diaphoresis
+5 Sphenopalatine ganglioneuralgia | Brain freeze | Ice-cream headache
+6 Defervescence :: The moment a fever breaks and the body temperature falls back to normal, often with a burst of sweating.
+x Abracadabra | Potion :: Sounds like a cure, but that is magic, not medicine.

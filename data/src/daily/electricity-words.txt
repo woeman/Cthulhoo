@@ -1,0 +1,182 @@
+id: electricity-words
+text: Name a word to do with electricity.
+category: science
+flavor: Eels in the trench carry their own charge. Touch the wrong wire down here and you will light up too.
+rules: Any real word, unit, part or idea from the science of electricity and circuits, including everyday words like plug or fuse.
+---
+1 Volt | Volts | Voltage | Vots
+1 Current | Electric current | Currant
+1 Circuit | Circuits | Electric circuit | Circut | Curcuit
+1 Battery | Batteries | Batery | Battary
+1 Wire | Wires | Wiring | Cable | Cables
+1 Plug | Plugs | Power plug
+1 Switch | Switches | Light switch
+1 Amp | Amps | Ampere | Amperes | Amperage | Ampre
+1 Power | Electric power | Power point | Powerpoint
+1 Light bulb | Lightbulb | Bulb | Globe | Lamp
+2 Watt | Watts | Wattage | Kilowatt | Kilowatts | kW | Megawatt
+2 Ohm | Ohms | Resistance | Resistence
+2 Resistor | Resistors
+2 Fuse | Fuses | Fuse box
+2 Socket | Power socket | Outlet | Power outlet | GPO
+2 Conductor | Conductors | Conduction
+2 Insulator | Insulators | Insulation
+2 Charge | Electric charge | Charging | Charger
+2 Electron | Electrons | Electorn
+2 Positive | Negative | Positive terminal | Negative terminal
+2 Terminal | Terminals
+2 Static | Static electricity | Static shock
+2 Shock | Electric shock | Electrocution
+2 Spark | Sparks
+2 Lightning | Lightning bolt | Lightening
+2 Generator | Generators
+2 Dynamo
+2 Motor | Electric motor | Motors
+2 Magnet | Magnets | Electromagnet | Magnetism | Magnetic field
+2 Transformer | Transformers
+2 Capacitor | Capacitors | Condenser
+2 Diode | Diodes | LED | Light-emitting diode
+2 Transistor | Transistors
+2 Semiconductor | Semiconductors
+2 Silicon | Silicon chip | Microchip | Chip
+2 Series | Series circuit
+2 Parallel | Parallel circuit
+2 Short circuit | Short-circuit | Short
+2 Earth | Earth wire | Ground | Grounding | Earthing
+2 Live wire | Live | Active | Active wire
+2 Neutral | Neutral wire
+2 AC | Alternating current
+2 DC | Direct current
+2 Mains | Mains power | Mains electricity
+2 Grid | Power grid | National grid | Electricity grid
+2 Power station | Power plant | Powerhouse
+2 Power lines | Powerlines | Pylon | Pylons | Transmission lines | Power pole | Power poles
+2 Substation | Substations
+2 Solar panel | Solar panels | Solar cell | Photovoltaic | PV
+2 Wind turbine | Wind turbines | Turbine
+2 Electrician | Sparky | Sparkie | Electricians
+2 Kilowatt-hour | kWh | Kilowatt hour | Unit
+2 Meter | Electricity meter | Smart meter
+2 Blackout | Power cut | Outage | Brownout | Power outage
+2 Circuit breaker | Breaker | Safety switch | RCD
+2 Extension cord | Extension lead | Power board | Powerboard | Power strip | Double adaptor
+2 Adaptor | Adapter | Travel adaptor
+2 Copper | Copper wire
+2 Electrode | Electrodes | Anode | Cathode
+2 Electrolysis | Electrolyte
+2 Cell | Cells | Dry cell
+2 Ammeter
+2 Voltmeter
+2 Multimeter
+2 Galvanometer
+2 Ohm's law | Ohms law | V = IR
+2 Coulomb | Coulombs
+2 Farad | Farads
+2 Joule | Joules
+2 Henry | Henries | Inductance | Inductor | Coil
+2 Frequency | Hertz | Hz | 50 hertz
+2 Volta | Alessandro Volta
+2 Faraday | Michael Faraday
+2 Edison | Thomas Edison
+2 Tesla | Nikola Tesla | Tesla coil
+2 Franklin | Benjamin Franklin | Kite experiment
+2 Ampère | André-Marie Ampère
+2 Electricity bill | Power bill
+2 Electric car | EV | Electric vehicle
+2 Electric eel | Eel
+2 Lightning rod | Lightning conductor
+2 Van de Graaff generator | Van de Graaff | Van der Graaf
+3 Potential difference | PD
+3 Electromotive force | EMF
+3 Resistivity | Conductivity
+3 Superconductor | Superconductivity
+3 Plasma
+3 Ion | Ions | Ionisation | Ionization
+3 Proton | Protons
+3 Electric field | Field lines
+3 Induction | Electromagnetic induction
+3 Faraday's law
+3 Lenz's law
+3 Kirchhoff's laws | Kirchhoff
+3 Coulomb's law
+3 Joule heating | Heating effect
+3 Rheostat | Variable resistor | Potentiometer | Dimmer | Dimmer switch
+3 Relay | Relays
+3 Solenoid
+3 Rectifier | Bridge rectifier
+3 Inverter
+3 Oscilloscope
+3 Circuit board | PCB | Printed circuit board
+3 Breadboard
+3 Solder | Soldering | Soldering iron
+3 Logic gate | Logic gates | AND gate | OR gate | NOT gate
+3 Integrated circuit | IC
+3 Microprocessor | Processor | CPU
+3 Thermistor | LDR | Light-dependent resistor
+3 Thermocouple
+3 Piezoelectric | Piezo
+3 Photoelectric effect
+3 Leyden jar
+3 Voltaic pile
+3 Daniell cell
+3 Lead-acid battery | Car battery
+3 Lithium-ion | Lithium ion battery | Li-ion
+3 Alkaline battery | AA | AAA | Button battery | 9 volt
+3 Rechargeable | Rechargeable battery
+3 Supercapacitor
+3 Fuel cell
+3 Hydroelectric | Hydro | Hydropower | Snowy Hydro
+3 Nuclear power | Nuclear reactor
+3 Coal-fired | Coal power
+3 Gas turbine
+3 Renewable energy | Renewables
+3 Battery storage | Big battery | Home battery
+3 Feed-in tariff
+3 Peak load | Peak demand | Off-peak
+3 Three-phase | Three phase | Single phase
+3 240 volts | 230 volts | 110 volts
+3 Step-up transformer | Step-down transformer
+3 Busbar
+3 Conduit
+3 Junction box
+3 Switchboard | Fuse board | Consumer unit
+3 Tagging | Test and tag
+3 Arc | Electric arc | Arc welding
+3 Spark plug
+3 Electroplating | Galvanising
+3 Electrostatic | Electrostatics
+3 Triboelectric | Rubbing a balloon | Balloon static
+3 Electroscope | Gold-leaf electroscope
+3 Faraday cage
+3 Earth leakage
+3 Impedance
+3 Reactance
+3 Power factor
+3 Wattmeter
+3 Kilovolt | kV | Millivolt | mV
+3 Milliamp | mA | Milliamp-hour | mAh
+3 Siemens | Mho | Conductance
+3 Electrical engineer | Electrical engineering
+3 Electronics
+3 Static discharge | ESD
+3 Bioelectricity | Nerve impulse
+3 Pacemaker | Defibrillator
+3 Taser
+4 Wimshurst machine
+4 Electrophorus
+4 Triode | Vacuum tube | Valve
+4 Cathode ray tube | CRT
+4 Thyristor
+4 MOSFET
+4 Op-amp | Operational amplifier
+4 Wheatstone bridge
+4 Shunt
+4 Eddy current | Eddy currents
+4 Hall effect
+4 Skin effect
+4 Dielectric
+4 Permittivity
+5 Seebeck effect
+5 Peltier effect
+6 Kelvin water dropper | Kelvin's thunderstorm :: Lord Kelvin's 1867 device makes sparks of thousands of volts from nothing but dripping water and two cans.
+x Gas | Petrol | Diesel :: A fuel, but it burns rather than flowing down a wire.

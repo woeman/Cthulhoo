@@ -1,0 +1,125 @@
+id: meat-eaters
+text: Name a carnivore, an animal that mainly eats meat.
+category: nature
+flavor: Teeth in the dark, patience in the cold. Down here, everything is hunting something.
+rules: Any animal whose diet is mostly other animals, whether it hunts, ambushes or scavenges them.
+---
+1 Lion | Lions | Lioness | Lionesses | Lyon
+1 Tiger | Tigers | Bengal tiger | Siberian tiger | Tigress | Tyger
+1 Shark | Sharks | Great white shark | Great white | White shark | Tiger shark | Bull shark | Hammerhead | Sharck
+1 Wolf | Wolves | Grey wolf | Gray wolf | Timber wolf | Wolfe | Woolf
+1 Crocodile | Crocodiles | Croc | Crocs | Saltwater crocodile | Saltie | Crocodyle | Crocadile | Crocodial
+1 Eagle | Eagles | Bald eagle | Golden eagle | Wedge-tailed eagle | Wedgie | Eagel
+1 Cheetah | Cheetahs | Cheeta | Cheetha | Cheater
+1 Leopard | Leopards | Leopord | Lepard | Leapard
+1 Polar bear | Polar bears | Ice bear | Polar bare
+1 Snake | Snakes | Python | Pythons | Cobra | Rattlesnake | Boa constrictor | Anaconda | Snaik
+2 Alligator | Alligators | Gator | Gators | Aligator | Alligater
+2 Jaguar | Jaguars | Jagwar | Jaguare
+2 Hyena | Hyenas | Hyaena | Spotted hyena | Laughing hyena | Hiena
+2 Fox | Foxes | Red fox | Arctic fox | Fennec fox
+2 Dingo | Dingoes | Dingos | Wild dog | Wild dogs
+2 Tasmanian devil | Tassie devil | Tasmanian devils | Devil
+2 Cat | Cats | House cat | Domestic cat | Kitten | Moggy | Feral cat
+2~ Dog | Dogs | Puppy :: Pet dogs will eat almost anything, but they are meat-eaters at heart. The deep allows it.
+2 Hawk | Hawks | Goshawk | Sparrowhawk | Red-tailed hawk
+2 Falcon | Falcons | Peregrine falcon | Peregrine | Kestrel | Falcan
+2 Owl | Owls | Barn owl | Snowy owl | Powerful owl | Great horned owl | Barking owl
+2 Vulture | Vultures | Condor | Condors | Buzzard | Vulcher
+2 Orca | Orcas | Killer whale | Killer whales | Orka
+2 Seal | Seals | Leopard seal | Sea lion | Sea lions | Fur seal | Elephant seal
+2 Dolphin | Dolphins | Bottlenose dolphin | Porpoise | Dolfin
+2 Octopus | Octopuses | Octopi | Octopusses | Octapus
+2 Squid | Giant squid | Colossal squid | Squids
+2 Komodo dragon | Komodo dragons | Komodo | Komodo monitor
+2 Goanna | Goannas | Monitor lizard | Monitor | Perentie | Lace monitor | Goana
+2 Cougar | Cougars | Puma | Pumas | Mountain lion | Panther | Catamount
+2 Lynx | Lynxes | Bobcat | Bobcats | Caracal | Links
+2 Snow leopard | Snow leopards | Ounce
+2 Black panther | Panthers
+2 Weasel | Weasels | Stoat | Stoats | Ermine | Mink | Polecat
+2 Ferret | Ferrets | Black-footed ferret
+2 Wolverine | Wolverines | Gulo
+2 Otter | Otters | Sea otter | River otter | Giant otter
+2 Quoll | Quolls | Spotted-tailed quoll | Tiger quoll | Eastern quoll | Native cat
+2 Pike | Pikes | Northern pike | Muskie | Muskellunge
+2 Piranha | Piranhas | Pirahna | Piranah
+2 Barracuda | Barracudas | Baracuda
+2 Moray eel | Moray | Morays | Eel | Eels
+2 Tuna | Tunas | Bluefin tuna
+2 Swordfish | Marlin | Sailfish
+2 Anglerfish | Angler fish | Anglerfishes | Monkfish
+2 Jellyfish | Box jellyfish | Jellyfishes | Jelly fish
+2 Spider | Spiders | Tarantula | Funnel-web | Huntsman | Redback | Black widow
+2 Scorpion | Scorpions | Scorpian
+2 Praying mantis | Mantis | Preying mantis | Mantises
+2 Dragonfly | Dragonflies | Dragon fly
+2 Centipede | Centipedes
+2 Frog | Frogs | Bullfrog | Pacman frog | Horned frog | Toad
+2 Penguin | Penguins | Emperor penguin | Little penguin
+2 Pelican | Pelicans | Pellican
+2 Heron | Herons | Egret | Egrets | Stork | Storks
+2 Kingfisher | Kingfishers | Kookaburra | Kookaburras
+2 Osprey | Ospreys | Fish hawk | Sea eagle | White-bellied sea eagle
+2 Shrike | Shrikes | Butcherbird | Butcherbirds
+2 Raccoon dog | Tanuki
+2 Honey badger | Ratel | Honey badgers
+2 Mongoose | Mongooses | Meerkat | Meerkats
+2~ Bear | Bears | Grizzly | Grizzly bear | Brown bear | Kodiak bear :: Most bears eat berries too, but they belong to the great meat-eating family. The deep allows it.
+2 Walrus | Walruses
+2 Narwhal | Narwhals | Beluga | Belugas
+2 Sperm whale | Sperm whales | Cachalot
+2 Tyrannosaurus rex | T. rex | T-rex | T rex | Tyrannosaurus | Velociraptor | Raptor | Spinosaurus | Allosaurus | Giganotosaurus
+3 Serval | Servals
+3 Ocelot | Ocelots
+3 Clouded leopard | Clouded leopards
+3 Fishing cat | Fishing cats
+3 Sand cat | Sand cats
+3 Pallas's cat | Pallas cat | Manul
+3 Margay | Margays
+3 Jaguarundi | Jaguarundis
+3 Fossa | Fossas
+3 Genet | Genets | Civet | Civets
+3 Dhole | Dholes | Asiatic wild dog | Red dog
+3 African wild dog | Painted dog | Painted wolf | Cape hunting dog
+3 Jackal | Jackals | Golden jackal
+3 Coyote | Coyotes | Coywolf
+3 Maned wolf | Maned wolves
+3 Ethiopian wolf | Simien jackal
+3 Dunnart | Dunnarts | Antechinus | Phascogale | Kowari | Mulgara
+3 Thylacine | Tasmanian tiger | Tassie tiger
+3 Marten | Pine marten | Fisher | Sable
+3 Secretary bird | Secretarybird
+3 Harpy eagle | Harpy eagles | Philippine eagle | Monkey-eating eagle
+3 Kite | Kites | Black kite | Whistling kite | Brahminy kite
+3 Harrier | Harriers | Swamp harrier
+3 Skua | Skuas | Jaeger
+3 Frigatebird | Frigate bird
+3 Gannet | Gannets | Booby | Boobies
+3 Cormorant | Cormorants | Shag | Darter | Anhinga
+3 Shoebill | Shoebill stork
+3 Roadrunner | Roadrunners
+3 Gharial | Gharials
+3 Caiman | Caimans | Black caiman
+3 Tuatara | Tuataras
+3 Gila monster | Beaded lizard
+3 Mamba | Black mamba | Taipan | Inland taipan | Brown snake | Tiger snake | King cobra | Viper | Adder
+3 Stonefish | Lionfish | Scorpionfish
+3 Grouper | Groupers | Gropers | Cod | Murray cod
+3 Gar | Gars | Alligator gar | Longnose gar
+3 Wels catfish | Goliath tigerfish | Tigerfish
+3 Arapaima | Pirarucu
+3 Viperfish | Dragonfish | Gulper eel | Fangtooth
+3 Cone snail | Cone snails | Cone shell
+3 Sea star | Starfish | Crown-of-thorns
+3 Sea anemone | Anemone | Anemones
+3 Mantis shrimp | Mantis shrimps
+3 Leech | Leeches
+3 Robber fly | Robber flies | Assassin bug
+3 Ant lion | Antlion | Antlions
+3 Army ant | Army ants | Bull ant | Bulldog ant
+3 Hornet | Hornets | Wasp | Wasps | Tarantula hawk
+3 Venus flytrap | Pitcher plant | Sundew
+6 Kodkod :: The smallest wild cat in the Americas, about two kilograms, hunting birds and rodents in the forests of Chile.
+x Panda | Giant panda | Koala | Cow | Horse | Rabbit | Elephant | Giraffe :: A plant-eater. Leaves, grass or bamboo, not meat.
+x Animal | Predator | Hunter | Carnivore | Bird | Fish :: Too general. Which one?

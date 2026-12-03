@@ -1,0 +1,153 @@
+id: bicycle-brands
+text: Name a brand of bicycle.
+category: misc
+flavor: A bell rings once on the seabed. Two wheels, no rider, still pedalling slowly toward the trench.
+rules: Any company or brand that makes or made complete bicycles, including BMX, e-bikes and kids' bikes, past or present.
+---
+1 Trek | Treck | Trek Bikes
+1 Giant | Giant Bicycles | Giant Bikes
+1 Specialized | Specialised | Specialized Bikes | Specialzed
+1 Cannondale | Canondale | Cannondal
+1 Malvern Star | Malvern | Malvern Stars | Malven Star
+1 Mongoose | Mongoose Bikes
+1 Huffy | Huffie
+1 Schwinn | Schwin | Shwinn
+1 Raleigh | Raleigh Bikes | Raleigh Chopper | Rally
+2 Scott | Scott Bikes
+2 Merida
+2 Bianchi | Bianchii
+2 Pinarello | Pinerello
+2 Colnago
+2 Cervélo | Cervelo
+2 BMC
+2 Canyon | Canyon Bikes
+2 Orbea
+2 Santa Cruz | Santa Cruz Bicycles
+2 GT | GT Bicycles
+2 Kona
+2 Marin | Marin Bikes
+2 Felt
+2 Fuji | Fuji Bikes
+2 Cube | Cube Bikes
+2 Focus | Focus Bikes
+2 Ridley
+2 Look
+2 Lapierre
+2 Brompton
+2 Dahon
+2 Tern
+2 Avanti | Avanti Plus
+2 Apollo | Apollo Bikes
+2 Reid | Reid Cycles
+2 Repco | Repco bikes
+2 Diamondback | Diamond Back
+2 Haro
+2 Redline
+2 Kuwahara
+2 Peugeot
+2 Liv | Liv Cycling
+2 Polygon
+2 Norco
+2 Rocky Mountain
+2 Yeti | Yeti Cycles
+2 Pivot | Pivot Cycles
+2 Ibis
+2 Surly
+2 Salsa
+2 Electra
+3 Gazelle
+3 Batavus
+3 VanMoof
+3 Rad Power Bikes | Rad Power
+3 Lekker
+3 Factor
+3 Argon 18
+3 Wilier | Wilier Triestina
+3 De Rosa
+3 Cinelli
+3 Time
+4 Bottecchia
+4 Gios
+4 Olmo
+3 Basso
+3 Pashley
+3 Dawes
+3 Boardman
+3 Ribble
+4 Claud Butler
+3 Carrera | Carrera bikes
+3 Hercules
+3 Hero | Hero Cycles
+3 Atlas | Atlas Cycles
+3 BSA | BSA bicycles
+4 Phoenix
+4 Flying Pigeon
+4 Forever
+3 Motobécane | Motobecane
+4 Gitane
+4 Mercier
+3 Decathlon | B'Twin | Btwin | Triban | Rockrider
+3 Sunn
+3 Commençal | Commencal
+3 YT Industries | YT
+4 Propain
+3 Nukeproof
+3 Transition
+3 Evil
+3 Devinci
+4 Guerrilla Gravity
+3 Niner
+4 Revel
+3 Orange | Orange Bikes
+3 Whyte
+3 Vitus
+3 Genesis
+3 Kinesis
+3 Condor
+3 Bombtrack
+3 State Bicycle Co | State Bicycle
+3 Pure Cycles
+3 Linus
+3 Woom | woom
+3 Frog | Frog Bikes
+3 Islabikes
+3 Strider
+3 Early Rider
+4 Kokua | Like-a-bike
+3 Puky
+4 Moots
+4 Litespeed
+4 Lynskey
+4 Seven Cycles
+4 Mosaic
+4 Parlee
+4 Allied
+3 Open | OPEN Cycle
+3 3T
+3 Storck
+3 Rose | Rose Bikes
+3 Stevens
+3 Ghost
+3 Haibike
+3 Riese & Müller | Riese and Muller
+3 Kalkhoff
+4 Corratec
+3 KTM | KTM Bikes
+4 Chumba
+4 Turner
+3 Intense
+4 Foes
+4 Ellsworth
+3 Ritchey
+4 Fat Chance
+4 Klein
+4 Bridgestone | Bridgestone Cycle
+4 Panasonic | Panasonic bicycles
+4 Miyata
+4 Nishiki
+4 Centurion
+4 Univega
+6 Speedwell | Speedwell bicycles :: A bicycle brand of Sydney firm Bennett & Wood, sold from the 1890s and for decades a big rival of Malvern Star.
+x Shimano | SRAM | Campagnolo | Fox | RockShox | Continental | Schwalbe :: A parts or tyre maker, not a bike brand.
+x Bicycle | Bike | Mountain bike | Road bike | Penny-farthing | Penny farthing | Tandem | Unicycle | Tricycle :: A kind of bike, not a brand.
+x Tour de France | Lycra | Peloton | Velodrome :: A race or a thing, not a brand.

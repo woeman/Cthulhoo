@@ -1,0 +1,79 @@
+id: us-state-nicknames
+text: Give the nickname of a US state.
+category: geography
+flavor: Fifty states, each with a pet name on its number plates. The deep calls them all by one word: "far".
+rules: Any real official or well-known nickname of a US state, such as "Sunshine State", with or without "The" and "State".
+---
+1 Sunshine State | The Sunshine State | Sunshine
+1 Lone Star State | The Lone Star State | Lone Star
+1 Golden State | The Golden State
+1 Empire State | The Empire State
+1 Aloha State | The Aloha State | Aloha
+1 Garden State | The Garden State
+1 Big Sky Country | Big Sky | Treasure State
+1 Last Frontier | The Last Frontier
+1 Grand Canyon State | The Grand Canyon State
+1 Peach State | The Peach State
+2 Bluegrass State | The Bluegrass State | Bluegrass
+2 Volunteer State | The Volunteer State
+2 Show Me State | Show-Me State | The Show Me State
+2 Keystone State | The Keystone State | Keystone
+2 Evergreen State | The Evergreen State
+2 Beaver State | The Beaver State
+2 Silver State | Battle Born State | Sagebrush State
+2 Centennial State | Colorful Colorado
+2 Land of Enchantment
+2 Land of Lincoln | Prairie State
+2 Great Lakes State | Wolverine State | Mitten State
+2 Badger State | America's Dairyland
+2 Land of 10,000 Lakes | Land of Ten Thousand Lakes | North Star State | Gopher State
+2 Hawkeye State
+2 Buckeye State | Birthplace of Aviation
+2 Hoosier State | Crossroads of America
+2 Bay State | Old Colony State
+2 Green Mountain State
+2 Granite State
+2 Pine Tree State | Vacationland
+2 Ocean State | Little Rhody
+2 Constitution State | Nutmeg State
+2 First State | Diamond State | Small Wonder
+2 Old Line State | Free State
+2 Old Dominion | Mother of Presidents
+2 Mountain State | Almost Heaven
+2 Tar Heel State | Old North State
+2 Palmetto State
+2 Yellowhammer State | Cotton State
+2 Magnolia State
+2 Pelican State | Bayou State | Sportsman's Paradise
+2 Natural State | Land of Opportunity
+2 Sooner State
+2 Sunflower State | Jayhawk State | Wheat State
+2 Cornhusker State | Beef State
+2 Mount Rushmore State | Coyote State
+2 Peace Garden State | Roughrider State | Flickertail State
+2 Cowboy State | Equality State
+2 Beehive State
+2 Gem State | Potato State
+2 Hospitality State
+3 Great Land
+3 Spud State
+3 Bear Flag State | Bear Republic
+3 Copper State | Valentine State
+3 Cactus State
+3 Empire State of the South
+3 Alligator State | Flower State | Everglades State
+3 Excelsior State
+3 Quaker State
+3 Blue Hen State
+3 America in Miniature
+3 Lumber State
+3 Big Bend State
+3 Land of the Midnight Sun
+3 Paradise of the Pacific | Rainbow State
+3 Chinook State
+3 Wonder State
+3 Bullion State
+3 Panhandle State
+3 Lead State
+6 Mudcat State :: An old nickname for Mississippi, from the big catfish found in its rivers and swamps.
+x Big Apple | Windy City | Big Easy | City of Angels :: That is a city's nickname, not a state's.

@@ -1,0 +1,220 @@
+id: nationalities
+text: Name a nationality.
+category: geography
+flavor: Divers from every shore have come down here. The deep asks each of them the same question: where from?
+rules: Any word for the people of a real country, past or present, such as the word used on a passport or in everyday speech.
+---
+1 Australian | Aussie | Australien | Austrailian | Ozzie | Strayan
+1 American | Yank | Yankee | Amercian | Americian | US citizen
+1 British | Brit | Briton | Britsh | Pom | Pommy | Pommie
+1 English | Englishman | Englishwoman | Inglish
+1 Chinese | Chineese | Chinease
+1 Japanese | Japaneese | Japanease
+1 French | Frenchman | Frenchwoman
+1 Italian | Itallian | Italien
+1 German | Germen | Jerman
+1 Canadian | Canadien | Canadan | Canuck
+1 Indian | Indien
+2 Irish | Irishman | Irishwoman
+2 Scottish | Scot | Scots | Scotsman | Scotswoman | Scotish
+2 Welsh | Welshman | Welshwoman
+2 New Zealander | Kiwi | Kiwis | Newzealander
+2 Spanish | Spaniard | Spainish | Spannish
+2 Mexican | Mexiccan
+2 Brazilian | Brasilian | Brazillian
+2 Russian | Rusian | Russain
+2 Greek | Grecian | Greeek
+2 Korean | South Korean | North Korean | Koriean
+2 Vietnamese | Vietnameese | Vietnamease
+2 Thai | Thailander
+2 Filipino | Filipina | Philippine | Phillipino | Philipino | Pinoy | Pinay
+2 Indonesian | Indonesion | Indonisian
+2 Malaysian | Malaysion | Malasian
+2 Egyptian | Egyption | Egytian
+2 Dutch | Netherlander | Hollander
+2 Swedish | Swede | Sweedish
+2 Norwegian | Norweigan | Norweigian
+2 Danish | Dane | Daneish
+2 Finnish | Finn | Finish
+2 Polish | Pole
+2 Portuguese | Portugese | Portugeese | Portugeuse
+2 Swiss
+2 Austrian | Austrain
+2 Belgian | Belgium | Beljian
+2 Turkish | Turk
+2 Lebanese | Lebanease | Lebaneese
+2 Fijian | Fijiian
+2 Samoan
+2 Tongan
+2 Argentinian | Argentine | Argentinean | Argentinien
+2 Chilean | Chillean | Chilian
+2 Peruvian | Peruvan
+2 Colombian | Columbian
+2 Cuban
+2 Jamaican | Jamacian
+2 South African | Saffa | Saffer | Sth African
+2 Nigerian | Nigerean
+2 Kenyan | Kenian
+2 Pakistani | Pakistanni | Pakastani
+2 Bangladeshi | Bangladeshie
+2 Sri Lankan | Srilankan | Sri Lankian
+2 Nepalese | Nepali | Nepaleese
+2 Afghan | Afghani | Afghanistani
+2 Iranian | Persian | Irani
+2 Iraqi | Iraki
+2 Israeli | Isreali
+2 Saudi | Saudi Arabian
+2 Ukrainian | Ukranian | Ukrainan
+2 Hungarian | Hungarien
+2 Czech | Chech | Czeck
+2 Croatian | Croat | Croation
+2 Serbian | Serb
+2 Romanian | Rumanian | Roumanian
+2 Icelandic | Icelander
+2 Singaporean | Singaporian | Singapourean
+2 Papua New Guinean | PNG | Papuan | Papua New Guinian
+2 Maltese
+2 Cypriot | Cypriote
+2 Ethiopian | Ethiopien
+2 Moroccan | Morroccan | Moroccon
+2 Ghanaian | Ghanian | Ghanaean
+3 Bulgarian
+3 Slovak | Slovakian
+3 Slovenian | Slovene
+3 Bosnian | Bosniak | Bosnian and Herzegovinian
+3 Montenegrin
+3 Macedonian | North Macedonian
+3 Albanian | Albanien
+3 Kosovan | Kosovar
+3 Lithuanian
+3 Latvian | Lett
+3 Estonian | Estonien
+3 Belarusian | Belarussian | Byelorussian
+3 Moldovan | Moldavian
+3 Georgian
+3 Armenian
+3 Azerbaijani | Azeri
+3 Kazakh | Kazakhstani | Kazak
+3 Uzbek | Uzbekistani
+3 Turkmen | Turkmenistani
+3 Kyrgyz | Kirghiz | Kyrgyzstani
+3 Tajik | Tajikistani
+3 Mongolian | Mongol
+3 Taiwanese | Taiwaneese
+3 Cambodian | Khmer
+3 Laotian | Lao
+3 Burmese | Myanmar | Myanmese
+3 Bhutanese
+3 Maldivian
+3 Bruneian | Bruneiian
+3 Timorese | East Timorese
+3 Syrian
+3 Jordanian
+3 Kuwaiti
+3 Qatari
+3 Emirati | Emirian
+3 Omani
+3 Yemeni | Yemenite
+3 Bahraini
+3 Palestinian
+3 Libyan
+3 Tunisian
+3 Algerian
+3 Sudanese
+3 South Sudanese
+3 Somali | Somalian
+3 Eritrean
+3 Djiboutian
+3 Ugandan
+3 Tanzanian
+3 Rwandan
+3 Burundian
+3 Congolese
+3 Angolan
+3 Zambian
+3 Zimbabwean | Zimbabwian
+3 Mozambican
+3 Malawian
+3 Botswanan | Motswana | Batswana | Botswanian
+3 Namibian
+3 Malagasy | Madagascan
+3 Mauritian
+3 Seychellois
+3 Senegalese
+3 Malian
+3 Ivorian
+3 Cameroonian
+3 Gabonese
+3 Liberian
+3 Sierra Leonean
+3 Guinean
+3 Gambian
+3 Burkinabé | Burkinabe
+3 Nigerien
+3 Chadian
+3 Beninese
+3 Togolese
+3 Mauritanian
+3 Cape Verdean
+3 Comorian
+3 Basotho | Mosotho | Lesothan
+3 Swazi | Eswatini
+3 Equatorial Guinean | Equatoguinean
+3 Venezuelan | Venezualan
+3 Ecuadorian | Ecuadorean
+3 Bolivian
+3 Paraguayan
+3 Uruguayan
+3 Guyanese
+3 Surinamese
+3 Panamanian
+3 Costa Rican
+3 Nicaraguan
+3 Honduran
+3 Salvadoran | Salvadorean
+3 Guatemalan
+3 Belizean
+3 Haitian
+3 Dominican
+3 Puerto Rican
+3 Bahamian
+3 Barbadian | Bajan
+3 Trinidadian | Tobagonian | Trini
+3 Grenadian
+3 Vanuatuan | Ni-Vanuatu
+3 Solomon Islander
+3 Kiribati | I-Kiribati
+3 Tuvaluan
+3 Nauruan
+3 Palauan
+3 Marshallese
+3 Micronesian
+3 Monegasque
+3 Liechtensteiner
+3 Luxembourger | Luxembourgish
+3 Andorran
+3 Sammarinese
+3 Manx
+3 Greenlandic | Greenlander
+3 Faroese
+4 Saint Lucian
+4 Vincentian
+4 Kittitian | Nevisian
+4 Antiguan | Barbudan
+4 Cook Islander
+4 Niuean
+4 Tokelauan
+4 São Toméan | Sao Tomean
+4 Bissau-Guinean
+4 Central African
+4 Vatican | Vatican citizen
+5 Yugoslav | Yugoslavian
+5 Soviet
+5 Czechoslovak | Czechoslovakian
+5 Prussian
+5 Rhodesian
+5 Ceylonese
+5 Siamese
+6 Gibraltarian | Llanito :: People from Gibraltar call themselves Llanitos, and their speech mixes Spanish and English.
+x Europe | Asia | Africa | Oceania :: That is a continent, not a nationality.
+x Latino | Arab | Hispanic :: That groups people across many countries, not one nationality.

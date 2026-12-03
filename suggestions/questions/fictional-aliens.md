@@ -1,0 +1,304 @@
+# Name a famous fictional alien.
+
+Question id: `fictional-aliens` · category: culture · source: `data/daily-more.json`
+
+Rules: Any named alien character or alien species from films, TV, books, comics, cartoons or games.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (274 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- E.T. — E.T. the Extra-Terrestrial | Extra-Terrestrial
+- Stitch — Experiment 626 | Stich
+- Superman — Kal-El | Clark Kent
+- Yoda — Master Yoda
+- Chewbacca — Chewie | Chewbaca | Chewbacka
+- Alf — Gordon Shumway
+- Marvin the Martian — Marvin | Marvin Martian
+- Xenomorph — The Alien | Xenomorf
+- Predator — Yautja
+- Daleks — Dalek | Daleck | Daleks from Doctor Who
+- Groot — I am Groot | Baby Groot
+- Spock — Mr Spock | Mister Spock
+
+### Tier 2: common (128)
+
+- The Doctor — Doctor Who | Time Lord | Time Lords | Dr Who
+- Klingons — Klingon | Worf
+- Vulcans — Vulcan
+- Romulans — Romulan
+- Borg — Borg Queen
+- Ferengi — Quark
+- Wookiees — Wookiee | Wookies | Wookie
+- Ewoks — Ewok | Wicket
+- Jawas — Jawa
+- Jabba the Hutt — Jabba | Jaba the Hut | Jabba the Hut | Hutts
+- Greedo
+- Jar Jar Binks — Jar Jar
+- Grogu — Baby Yoda | The Child
+- Ahsoka Tano — Ahsoka
+- Admiral Ackbar — Ackbar
+- Darth Maul — Maul
+- Gamora
+- Drax — Drax the Destroyer
+- Rocket — Rocket Raccoon
+- Thanos
+- Mantis
+- Nebula
+- Yondu — Yondu Udonta
+- Ronan — Ronan the Accuser
+- Silver Surfer — Norrin Radd
+- Galactus
+- Venom — Symbiote | Symbiotes
+- Carnage
+- Skrulls — Skrull | Talos
+- Kree — Captain Mar-Vell | Mar-Vell
+- Martian Manhunter — J'onn J'onzz
+- Supergirl — Kara Zor-El | Kara Danvers
+- Brainiac
+- General Zod — Zod
+- Darkseid
+- Starfire — Koriand'r
+- Mork — Mork from Ork
+- Zim — Invader Zim | GIR
+- Kang and Kodos — Kang | Kodos
+- Roger — Roger the alien | Roger Smith
+- Zoidberg — Dr Zoidberg
+- Nibbler — Lord Nibbler
+- Kif — Kif Kroker
+- Lrrr
+- Little Green Men — Aliens from Toy Story | The Claw | Squeeze toy aliens | Pizza Planet aliens | Ooooh
+- Megamind
+- Oh — Captain Smek | Boov
+- Ben 10 aliens — Heatblast | Four Arms | XLR8 | Diamondhead | Grey Matter | Upgrade | Ghostfreak
+- Vilgax
+- Na'vi — Neytiri
+- Prawns — District 9 prawns | Christopher Johnson
+- Heptapods
+- Tripods — Martians | War of the Worlds Martians
+- Body Snatchers — Pod people | Pods
+- The Thing
+- Blob
+- Klaatu
+- Gort
+- Ming the Merciless — Ming
+- Zorgons
+- Ford Prefect
+- Zaphod Beeblebrox — Zaphod
+- Vogons — Vogon
+- Slartibartfast
+- Sarek
+- Transformers — Autobots | Decepticons | Megatron | Bumblebee | Optimus Prime
+- Clangers — Clanger
+- Ood
+- Sontarans — Sontaran | Strax
+- Weeping Angels — Weeping Angel
+- Slitheen
+- Adipose
+- Zygons — Zygon
+- Cybermen — Cyberman
+- Judoon
+- Silence
+- Gallifreyans
+- Davros
+- Ice Warriors — Ice Warrior
+- Tribbles — Tribble
+- Q
+- Gorn
+- Cardassians — Cardassian | Garak | Gul Dukat
+- Bajorans — Kira Nerys
+- Odo
+- Andorians — Andorian
+- Neelix
+- Species 8472
+- Goku — Son Goku | Kakarot | Saiyan | Saiyans | Vegeta
+- Frieza — Freeza
+- Piccolo — Namekian | Namekians
+- Kirby
+- Critters — Crites
+- Mars Attacks Martians — Martians from Mars Attacks
+- Coneheads — Beldar Conehead
+- Alien from Paul — Paul
+- Twi'lek — Twi'leks
+- Rodians — Rodian
+- Gungans — Gungan
+- Mon Calamari — Mon Cala
+- Tusken Raiders — Sand People | Tuskens
+- Kaminoans
+- Togruta
+- Zabrak
+- Krang — Kraang
+- Birdperson
+- Squanchy
+- Meeseeks — Mr Meeseeks
+- Pleakley — Agent Pleakley
+- Jumba — Jumba Jookiba
+- Captain Gantu — Gantu
+- Angel — Experiment 624
+- Frank the Pug — Frank
+- Edgar the Bug — Bug | Edgar
+- Arquillians
+- Visitors — Lizard people | Diana
+- Overlords — Karellen
+- Thermians — Mathesar | Sarris
+- Cylons — Cylon
+- Goa'uld — Apophis | Teal'c
+- Wraith
+- Minbari — Delenn
+- Centauri — Londo Mollari
+- Narn — G'Kar
+- Vorlons — Kosh
+- Engineers — Space Jockey
+- Mekon
+- Treens
+
+### Tier 3: known to fans (132)
+
+- Kryptonians
+- Bizarro
+- Mxyzptlk — Mr Mxyzptlk | Mister Mxyzptlk
+- Lobo
+- Kilowog
+- Sinestro
+- Abin Sur
+- Mongul
+- Despero
+- Starro — Starro the Conqueror
+- Impossible Man
+- Watcher — Uatu
+- Beta Ray Bill
+- Annihilus
+- Super-Skrull
+- Ego — Ego the Living Planet
+- Korg
+- Howard the Duck
+- Mangalores
+- Leeloo
+- Diva Plavalaguna — Plavalaguna
+- Orson
+- Gazoo — The Great Gazoo
+- Tenctonese — Newcomers
+- Unas
+- Thals
+- Axons
+- Autons
+- Rutans
+- Draconians
+- Ogrons
+- Vashta Nerada
+- Raxacoricofallapatorians
+- Tharils
+- Krynoids
+- Sycorax
+- Menoptra
+- Mechonoids
+- Kaleds
+- Monoids
+- Krotons
+- Dominators
+- Quarks
+- Voord
+- Sensorites
+- Wirrn
+- Hath
+- Tetraps
+- Porgs — Porg
+- Salacious Crumb
+- Bib Fortuna
+- Nien Nunb
+- Max Rebo
+- Watto
+- Sebulba
+- Plo Koon
+- Kit Fisto
+- Aayla Secura
+- Ki-Adi-Mundi
+- Yaddle
+- Hondo Ohnaka
+- Cad Bane
+- Grand Admiral Thrawn — Thrawn
+- Zeb — Garazeb Orrelios
+- Babu Frik
+- Maz Kanata
+- Unkar Plutt
+- Rathtars
+- Sarlacc
+- Rancor
+- Tauntaun
+- Wampa
+- Dianoga
+- Exogorth — Space slug
+- Ithorians — Hammerhead
+- Bothans
+- Sullustans
+- Trandoshans — Bossk
+- Duros
+- Weequay
+- Gamorreans — Gamorrean guard
+- Ugnaughts
+- Kel Dor
+- Nautolans
+- Mirialans
+- Chiss
+- Talz
+- Yuuzhan Vong
+- Ssi-Ruuk
+- Tholians
+- Horta
+- Ocampa — Kes
+- Hirogen
+- Kazon
+- Vidiians
+- Xindi
+- Changelings — Founders
+- Jem'Hadar
+- Vorta — Weyoun
+- Trill — Jadzia Dax | Dax
+- Betazoids — Deanna Troi | Troi
+- Bolians
+- Breen
+- Tellarites
+- Orions
+- Pakleds
+- Benzites
+- Sheliak
+- Nausicaans
+- Talosians
+- Metrons
+- Organians
+- Excalbians
+- Kelvans
+- Salt vampire — M-113 creature
+- Formics — Buggers
+- Puppeteers — Pierson's Puppeteers
+- Kzinti — Kzin
+- Moties
+- Ramans
+- Tralfamadorians
+- Selenites
+- Heechee
+- Thranx
+- Pequeninos — Piggies
+- Oankali
+- Babel fish
+- Dentrassi
+- Golgafrinchans
+- Magratheans
+- Jatravartids
+- Krikkiters
+
+### Tier 6: rare jackpots (2)
+
+- Hooloovoo
+- Zarbi
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- R2-D2 | C-3PO | Darth Vader — "Famous from Star Wars, but a droid and a human, not aliens."
+- Godzilla | King Kong — "Monsters from Earth, not visitors from space."

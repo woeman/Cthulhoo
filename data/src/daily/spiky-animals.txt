@@ -1,0 +1,77 @@
+id: spiky-animals
+text: Name an animal with spikes, spines or quills.
+category: nature
+flavor: Touch nothing on the sea floor. Half of it bristles, and the other half bites.
+rules: Any animal whose body is covered or armed with spikes, spines, quills or sharp prickles.
+---
+1 Hedgehog | Hedgehogs | Hedge hog | Hedgehogg | Hegdehog
+1 Porcupine | Porcupines | Porcupin | Porkupine | Porcypine | Porcapine
+1 Echidna | Echidnas | Ekidna | Echidner | Echidnna | Spiny anteater
+1 Pufferfish | Puffer fish | Puffer | Blowfish | Blow fish | Toadfish | Fugu | Puffa fish
+1 Sea urchin | Sea urchins | Urchin | Urchins | Sea urchen | Kina
+1 Thorny devil | Thorny devils | Thorny dragon | Moloch | Mountain devil | Thorny devel
+1 Stegosaurus | Stegosaur | Stegasaurus | Stegosaurous | Stegasaurous
+1 Ankylosaurus | Ankylosaur | Ankylosaurs | Ankilosaurus | Ankylosauros
+2 Porcupinefish | Porcupine fish | Balloonfish | Spiny puffer
+2 Lionfish | Lion fish | Lionfishes | Red lionfish | Firefish | Turkeyfish
+2 Stonefish | Stone fish | Reef stonefish
+2 Scorpionfish | Scorpion fish | Scorpionfishes
+2 Crown-of-thorns starfish | Crown of thorns | Crown-of-thorns | Crown of thorns starfish | COTS
+2 Starfish | Sea star | Spiny starfish
+2 Horned lizard | Horny toad | Horned toad | Horned lizards
+2 Tenrec | Tenrecs | Lowland streaked tenrec | Hedgehog tenrec
+2 Caterpillar | Spiny caterpillar | Hairy caterpillar | Saddleback caterpillar | Itchy grub | Catapillar
+2 Stingray | Sting ray | Stingrays | Ray
+2 Spiny lobster | Crayfish | Rock lobster | Painted crayfish | Spiny lobsters
+2 King crab | Red king crab | Spider crab | Spiny crab
+2 Armadillo lizard | Armadillo girdled lizard
+2 Frill-necked lizard | Frilled lizard | Frilly | Frillneck
+2 Bearded dragon | Beardie | Bearded dragons | Beardy
+2 Iguana | Iguanas | Marine iguana | Spiny-tailed iguana
+3 Jackson's chameleon | Horned chameleon
+2~ Crocodile | Crocodiles | Croc | Alligator :: Bumpy armour more than spikes, but a prickly customer all the same. The deep allows it.
+2 Triceratops | Tricerotops | Triceratop
+2 Spinosaurus | Spinosaur | Spinosaurous
+2 Kentrosaurus | Kentrosaur
+2 Styracosaurus | Styracosaur
+2 Dimetrodon | Dimetradon
+2 Spiny dogfish | Dogfish | Spurdog | Piked dogfish
+2 Weever | Weever fish | Weeverfish
+2 Catfish | Catfishes | Cat fish
+2 Stickleback | Sticklebacks
+3 Sea cucumber | Spiny sea cucumber
+2 Rabbitfish | Rabbit fish | Spinefoot
+2 Spiny orb-weaver | Spiny orb weaver | Jewel spider | Kite spider | Christmas spider | Crab-like spiny orb weaver
+2 Stick insect | Spiny leaf insect | Giant prickly stick insect | Macleay's spectre
+2 Thorn bug | Thornbug | Treehopper
+2~ Armadillo | Armadillos | Armadilo | Pangolin | Pangolins :: Armour plates, not spikes, but nobody wants to pat one. The deep allows it.
+3 Spiny mouse | Spiny mice | African spiny mouse
+3 Spiny rat | Spiny rats
+3 Short-beaked echidna | Long-beaked echidna | Long beaked echidna
+3 Crested porcupine | North American porcupine | Brush-tailed porcupine | Prehensile-tailed porcupine
+3 Gymnure | Moonrat | Moon rat
+3 Pricklenape | Mountain horned dragon
+3 Spiny-tailed monitor | Ridge-tailed monitor | Ackie
+3 Uromastyx | Spiny-tailed lizard | Dabb lizard
+3 Spiny softshell turtle | Spiny turtle | Spiny hill turtle
+3 Alligator snapping turtle | Snapping turtle
+3 Sharp-ribbed salamander | Spanish ribbed newt | Iberian ribbed newt
+3 Spiny eel | Spiny eels
+3 Ghost pipefish | Pipefish | Seahorse | Sea horse | Thorny seahorse
+3 Surgeonfish | Surgeon fish | Tang | Unicornfish
+3 Triggerfish | Trigger fish | Filefish | Leatherjacket
+3 Brittle star | Brittle stars | Basket star
+3 Slate pencil urchin | Pencil urchin | Fire urchin | Flower urchin | Diadema
+3 Sea mouse | Fire worm | Bristle worm | Bearded fireworm
+3 Spiny water flea
+3 Spiny katydid | Spiny devil katydid
+3 Puss caterpillar | Puss moth caterpillar | Io moth caterpillar | Buck moth caterpillar
+3 Spiny ant | Spiny ants | Polyrhachis
+3 Spiny-backed orb-weaver | Spinybacked orbweaver | Gasteracantha
+3 Euoplocephalus | Sauropelta | Edmontonia | Gastonia | Polacanthus
+3 Amargasaurus
+3 Horned frog | Pacman frog
+6 Hairy frog :: A Central African frog that, when grabbed, breaks its own toe bones so they poke out through the skin as claws.
+x Cactus | Rose | Thistle | Bramble :: A plant. Prickly, but not an animal.
+x Rhino | Rhinoceros | Unicorn :: One horn on the nose is not a coat of spikes.
+x Animal | Fish | Lizard | Dinosaur :: Too general. Which one?

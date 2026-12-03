@@ -1,0 +1,142 @@
+id: caribbean-islands
+text: Name an island in the Caribbean.
+category: geography
+flavor: Warm blue water, white sand, old wrecks on the reef. The pirates never really left this sea.
+rules: Any real island or island group in the Caribbean Sea or the nearby Bahamas, Turks and Caicos, or Bermuda region.
+---
+1 Jamaica | Jamacia | Jamaca
+1 Cuba
+1 Barbados | Barbadoes | Barbardos
+1 Bahamas | The Bahamas | Bahama Islands | Bahama
+1 Puerto Rico | Porto Rico | Puerto Rica
+1 Trinidad | Trinadad | Trinidad and Tobago
+1 Hispaniola | Hispanola | Espanola
+1 Aruba
+1 St Lucia | Saint Lucia | St. Lucia
+2 Tobago
+2 Antigua | Antiqua | Antigua and Barbuda
+2 Barbuda
+2 Grenada | Grenadia
+2 Dominica | Dominika
+2 St Kitts | Saint Kitts | St Christopher | Saint Christopher | St Kitts and Nevis
+2 Nevis
+2 St Vincent | Saint Vincent | St Vincent and the Grenadines
+2 Grenadines | The Grenadines
+2 Martinique | Martinique Island | Martinik
+2 Guadeloupe | Guadaloupe | Guadalupe Island | Gwadeloupe
+2 Curaçao | Curacao | Curacau | Curasao
+2 Bonaire
+2 Cayman Islands | Caymans | Grand Cayman | Cayman
+2 Turks and Caicos | Turks and Caicos Islands | Turks & Caicos | Caicos
+2 Virgin Islands | British Virgin Islands | BVI | US Virgin Islands | USVI
+2 St Martin | Sint Maarten | Saint Martin | St Maarten | Saint-Martin
+2 St Barts | St Barths | Saint Barthélemy | Saint Barthelemy | St Barthelemy
+2 Anguilla
+2 Montserrat
+2 St Thomas | Saint Thomas
+2 St John | Saint John
+2 St Croix | Saint Croix
+2 Tortola
+2 Virgin Gorda
+2 Mustique
+2 Bequia
+2 Isla Margarita | Margarita Island | Margarita
+2 Cozumel
+2 Isla Mujeres
+2 New Providence | Nassau
+2 Grand Bahama
+2 Eleuthera
+2 Andros
+2 Abaco | Abacos | Great Abaco
+2 Exuma | Exumas | The Exumas
+2 Bimini
+2 Isla de la Juventud | Isle of Youth | Isle of Pines
+2 Tortuga | Île de la Tortue | Ile de la Tortue | Tortue
+2 Bermuda
+3 Jost Van Dyke
+3 Anegada
+3 Water Island
+3 Saba
+3 Sint Eustatius | Statia | St Eustatius
+3 Marie-Galante | Marie Galante
+3 Basse-Terre | Basse Terre
+3 Grande-Terre | Grande Terre
+3 Les Saintes | Îles des Saintes | Iles des Saintes
+3 La Désirade | La Desirade
+3 Carriacou
+3 Petite Martinique
+3 Union Island
+3 Canouan
+3 Mayreau
+3 Tobago Cays
+3 Palm Island
+3 Petit St Vincent
+3 Young Island
+3 Redonda
+3 Sombrero
+3 Little Cayman
+3 Cayman Brac
+3 Providenciales | Provo
+3 Grand Turk
+3 North Caicos
+3 Middle Caicos
+3 South Caicos
+3 Salt Cay
+3 Inagua | Great Inagua
+3 Long Island Bahamas | Long Island
+3 Cat Island
+3 San Salvador | Guanahani
+3 Acklins
+3 Crooked Island
+3 Mayaguana
+3 Ragged Island
+3 Berry Islands
+3 Harbour Island
+3 Paradise Island
+3 Vieques
+3 Culebra
+3 Mona Island | Isla de Mona | Mona
+3 Isla Saona | Saona
+3 Isla Beata | Beata
+3 Île à Vache | Ile a Vache
+3 Île de la Gonâve | Gonave | La Gonâve
+3 Navassa Island | Navassa
+3 Cayo Coco
+3 Cayo Largo
+3 Cayo Santa María | Cayo Santa Maria
+3 Cayo Guillermo
+3 Roatán | Roatan
+3 Utila
+3 Guanaja
+3 Bay Islands | Islas de la Bahía
+3 Ambergris Caye | San Pedro
+3 Caye Caulker
+3 Corn Islands | Big Corn | Little Corn
+3 San Andrés | San Andres
+3 Providencia | Old Providence
+3 Bocas del Toro | Isla Colón | Isla Colon
+3 San Blas Islands | Guna Yala | Kuna Yala
+3 Isla Contadora
+3 Los Roques
+3 La Tortuga Island Venezuela | Isla La Tortuga
+3 Isla de Coche | Coche
+3 Cubagua
+3 Isla Holbox | Holbox
+3 Isla Contoy | Contoy
+3 Swan Islands
+3 Cayos Miskitos
+3 Alto Velo
+3 Klein Curaçao | Klein Curacao
+3 Klein Bonaire
+3 Prickly Pear Cays
+3 Dog Island
+3 Norman Island
+3 Peter Island
+3 Guana Island
+3 Necker Island
+3 Buck Island
+3 Desecheo
+3 Caja de Muertos
+6 Aves Island | Isla de Aves | Bird Island :: A tiny sandbank far out in the eastern Caribbean, claimed by Venezuela. It rises only a few metres above the sea.
+x Hawaii | Fiji | Bali | Tahiti :: A famous tropical island, but in the Pacific or Indian Ocean.
+x Florida | Mexico | Venezuela | Belize :: A mainland coast, not an island.

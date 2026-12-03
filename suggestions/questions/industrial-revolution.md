@@ -1,0 +1,302 @@
+# Name something or someone from the Industrial Revolution.
+
+Question id: `industrial-revolution` · category: history · source: `data/daily-more.json`
+
+Rules: Any real invention, machine, person, place, idea or event linked to the Industrial Revolution, roughly 1750 to 1900.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (276 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Steam engine — Steam engines | Steam power | Steam
+- Factory — Factories | Factory system | Mill | Mills
+- Coal — Coal mining | Coal mine | Coal mines
+- Railway — Railways | Railroad | Railroads | Trains | Steam train | Steam trains | Train
+- James Watt — Watt | James Wat
+- Spinning jenny — Spinning jennie | Jenny
+- Cotton — Cotton mill | Cotton mills | Textiles
+- Child labour — Child labor | Child workers | Children working
+- Iron — Cast iron | Wrought iron | Ironworks
+- Locomotive — Locomotives | Steam locomotive
+
+### Tier 2: common (94)
+
+- George Stephenson — Stephenson | Stevenson
+- Rocket — Stephenson's Rocket
+- Robert Stephenson
+- Richard Trevithick — Trevithick | Puffing Devil | Penydarren
+- Isambard Kingdom Brunel — Brunel | IK Brunel | Isambard Brunel
+- Great Western Railway — GWR | Great Western
+- SS Great Britain — Great Britain ship
+- SS Great Eastern — Great Eastern
+- Clifton Suspension Bridge
+- Thomas Newcomen — Newcomen | Newcomen engine | Atmospheric engine
+- Richard Arkwright — Arkwright | Water frame
+- James Hargreaves — Hargreaves
+- Samuel Crompton — Crompton | Spinning mule | Mule
+- Edmund Cartwright — Cartwright | Power loom
+- John Kay — Flying shuttle
+- Eli Whitney — Whitney | Cotton gin
+- Jacquard loom — Joseph Marie Jacquard | Jacquard | Punched cards
+- Loom — Looms | Weaving
+- Spinning wheel — Spinning
+- Abraham Darby — Darby | Coalbrookdale
+- Iron Bridge
+- Henry Bessemer — Bessemer | Bessemer process | Bessemer converter
+- Steel — Steelworks
+- Blast furnace — Furnace | Furnaces
+- Coke — Coking
+- Canal — Canals | Bridgewater Canal | Canal boats | Narrowboat
+- Duke of Bridgewater — James Brindley | Brindley
+- Thomas Telford — Telford
+- John McAdam — McAdam | Macadam | Tarmac
+- Stockton and Darlington Railway — Stockton and Darlington
+- Liverpool and Manchester Railway
+- Rainhill Trials — Rainhill
+- Telegraph — Electric telegraph | Morse code | Samuel Morse | Morse
+- Telephone — Alexander Graham Bell | Graham Bell | Bell
+- Light bulb — Thomas Edison | Edison | Electric light
+- Electricity — Michael Faraday | Faraday | Dynamo | Electric motor
+- Nikola Tesla — Tesla | Alternating current | AC
+- Steamship — Steamships | Steamboat | Paddle steamer | Robert Fulton | Fulton
+- Sewing machine — Isaac Singer | Singer | Elias Howe
+- Gas lighting — Gas lamps | Gaslight | Street lamps
+- Machine — Machines | Machinery
+- Engine — Engines
+- Smokestack — Chimneys | Chimney stacks | Smoke | Smog | Pollution | Soot
+- Chimney sweep — Chimney sweeps | Climbing boys
+- Workhouse — Workhouses
+- Slums — Slum | Back-to-back houses | Back to backs | Terraced houses
+- Urbanisation — Urbanization | Cities | Towns | Moving to the city
+- Cholera — Typhoid | Disease
+- Factory Acts — Factory Act | Mines Act | Ten Hours Act
+- Luddites — Luddite | Ned Ludd | Machine breaking
+- Trade unions — Unions | Trade union | Tolpuddle Martyrs
+- Chartists — Chartism | People's Charter
+- Peterloo — Peterloo Massacre
+- Karl Marx — Marx | Friedrich Engels | Engels | Communist Manifesto
+- Adam Smith — Wealth of Nations | Capitalism | Free market
+- Robert Owen — Owen | New Lanark
+- Titus Salt — Saltaire
+- Cadbury — Bournville | Lever Brothers | Port Sunlight
+- Manchester — Cottonopolis
+- Birmingham — Black Country
+- Sheffield — Leeds | Bradford
+- Liverpool — Glasgow | Newcastle
+- Lancashire — Yorkshire
+- Great Exhibition — Crystal Palace | Exhibition of 1851
+- Queen Victoria — Victoria | Victorian era | Prince Albert | Albert
+- Charles Dickens — Dickens | Oliver Twist | Hard Times
+- Factory owner — Mill owner | Capitalist | Industrialist
+- Workers — Factory workers | Mill workers | Working class
+- Shifts — Long hours | Factory bell | Clocking in
+- Mass production — Assembly line | Production line | Henry Ford | Ford
+- Interchangeable parts
+- Oil — Petroleum | Kerosene | Paraffin
+- Gas — Coal gas | Town gas
+- Bicycle — Penny-farthing | Velocipede | Safety bicycle
+- Car — Motor car | Automobile | Karl Benz | Benz
+- Camera — Photography | Daguerreotype | Louis Daguerre
+- Typewriter
+- Refrigeration — Refrigerator | Fridge | Ice box
+- Canned food — Tinned food | Tin can | Canning
+- Matches — Match girls | Matchgirls' strike | Bryant and May
+- Postage stamp — Penny Black | Penny Post | Rowland Hill
+- Andrew Carnegie — Carnegie
+- John D. Rockefeller — Rockefeller | Standard Oil
+- Cornelius Vanderbilt — Vanderbilt
+- J.P. Morgan
+- Lowell mills — Lowell | Lowell mill girls
+- Transcontinental railroad — Golden spike | Union Pacific | Central Pacific
+- Suez Canal
+- Steam hammer — James Nasmyth | Nasmyth
+- Lathe — Machine tools | Henry Maudslay | Maudslay
+- Boulton and Watt — Matthew Boulton | Boulton | Soho Manufactory
+- Josiah Wedgwood — Wedgwood | Pottery | Potteries
+- Lunar Society
+- Patent — Patents | Patent Office
+
+### Tier 3: known to fans (143)
+
+- Separate condenser — Condenser
+- Watt governor — Centrifugal governor
+- Horsepower
+- Beam engine — Beam engines
+- Stationary engine
+- Rotative engine — Sun and planet gear
+- High-pressure steam
+- Thomas Savery — Savery | Miner's Friend
+- Puddling — Henry Cort | Cort
+- Crucible steel — Benjamin Huntsman | Huntsman
+- Hot blast — James Beaumont Neilson | Neilson
+- Open-hearth furnace — Siemens-Martin process | Siemens
+- Sidney Gilchrist Thomas — Gilchrist Thomas | Basic process
+- Davy lamp — Safety lamp | Humphry Davy | Davy | Geordie lamp
+- Pit ponies — Pit pony
+- Pit head — Winding gear | Headframe
+- Fire damp — Methane
+- Trapper boys — Trappers | Hurriers | Putters
+- Tram — Trams | Horse tram | Tramway
+- Viaduct — Viaducts
+- Tunnel — Box Tunnel | Thames Tunnel | Marc Brunel
+- Navvies — Navvy
+- Signal box — Signals | Semaphore
+- Railway time — Standard time | Greenwich Mean Time
+- Bradshaw's — Bradshaw | Railway timetable
+- Thomas Cook — Cook's tours | Package holiday
+- Seaside holidays — Blackpool | Day trippers
+- Pullman — Pullman car | George Pullman | Sleeping car
+- Locomotion No. 1 — Locomotion
+- Puffing Billy — William Hedley
+- Salamanca — Middleton Railway | Matthew Murray
+- Flying Scotsman
+- Mallard
+- Stourbridge Lion
+- Tom Thumb — Peter Cooper
+- Baltimore and Ohio Railroad — B&O
+- Charlotte Dundas — William Symington
+- Clermont — North River Steamboat
+- Savannah
+- Cutty Sark — Clipper | Clippers | Tea clippers
+- Screw propeller — Propeller | Francis Pettit Smith
+- Ironclad — Ironclads | HMS Warrior | USS Monitor
+- Transatlantic cable — Atlantic telegraph cable | Cyrus Field
+- William Fothergill Cooke — Charles Wheatstone | Cooke and Wheatstone
+- Analytical Engine — Difference Engine | Charles Babbage | Babbage | Ada Lovelace | Lovelace
+- Mechanical calculator — Arithmometer
+- Water wheel — Water mill
+- Cromford Mill — Cromford
+- Masson Mill
+- Quarry Bank Mill — Styal | Samuel Greg
+- Ancoats
+- Murrays' Mills
+- Ditherington Flax Mill
+- Derwent Valley Mills — Strutt | Jedediah Strutt
+- Lombe's Mill — Silk mill | Thomas Lombe
+- Slater Mill — Samuel Slater | Slater the Traitor
+- Francis Cabot Lowell
+- Waltham-Lowell system — Boarding houses
+- Carding machine — Carding
+- Roller spinning — Lewis Paul | John Wyatt
+- Self-acting mule — Richard Roberts
+- Ring spinning — Throstle
+- Dye — Dyes | Mauve | William Perkin | Perkin | Aniline dye
+- Bleach — Bleaching powder | Charles Tennant | Chlorine bleach
+- Soda ash — Leblanc process | Solvay process
+- Sulphuric acid — Sulfuric acid | Lead chamber process
+- Portland cement — Cement | Concrete | Joseph Aspdin
+- Vulcanised rubber — Vulcanized rubber | Charles Goodyear | Goodyear | Rubber
+- Pneumatic tyre — John Boyd Dunlop | Dunlop
+- Dynamite — Alfred Nobel | Nobel
+- Gatling gun — Maxim gun | Machine gun
+- Revolver — Samuel Colt | Colt
+- Mechanical reaper — Cyrus McCormick | McCormick | Reaper
+- Seed drill — Jethro Tull
+- Threshing machine — Swing Riots | Captain Swing
+- Agricultural Revolution — Crop rotation | Turnip Townshend | Enclosure
+- Corn Laws — Anti-Corn Law League
+- Poor Law Amendment Act — New Poor Law
+- Public Health Act — Edwin Chadwick | Chadwick
+- John Snow — Broad Street pump
+- Great Stink — Joseph Bazalgette | Bazalgette | Sewers
+- London Underground — Metropolitan Railway | The Tube
+- Elevator — Lift | Elisha Otis | Otis
+- Skyscraper — Home Insurance Building
+- Eiffel Tower — Gustave Eiffel
+- Brooklyn Bridge — John Roebling | Roebling
+- Forth Bridge
+- Tay Bridge
+- Menai Suspension Bridge — Menai Bridge
+- Pontcysyllte Aqueduct
+- Royal Albert Bridge
+- Britannia Bridge
+- Hackney carriage — Hansom cab | Omnibus | Horse bus
+- Penny dreadful — Penny dreadfuls
+- Newspapers — Steam press | Rotary press | The Times
+- Elizabeth Gaskell — Gaskell | North and South | Mary Barton
+- William Blake — Dark Satanic Mills | Jerusalem
+- J.M.W. Turner — Turner | Rain, Steam and Speed
+- L.S. Lowry — Lowry | Matchstick men
+- Joseph Wright of Derby — Wright of Derby
+- Lord Shaftesbury — Shaftesbury | Earl of Shaftesbury
+- Michael Sadler — Sadler Report
+- Richard Oastler — Oastler
+- Annie Besant — Besant
+- Keir Hardie — Labour Party
+- Samuel Smiles — Self-Help
+- Thomas Malthus — Malthus
+- David Ricardo — Ricardo
+- Jeremy Bentham — Bentham | Utilitarianism
+- John Stuart Mill — J.S. Mill
+- Co-operative movement — Rochdale Pioneers | The Co-op
+- Friendly societies
+- Combination Acts
+- Grand National Consolidated Trades Union
+- Pinkerton — Pinkerton Agency
+- Homestead Strike — Pullman Strike | Haymarket affair
+- Gilded Age — Robber barons | Robber baron
+- Ruhr
+- Krupp — Alfred Krupp
+- Essen
+- Liège
+- Ghent
+- John Cockerill — Cockerill
+- Meiji industrialisation — Tomioka Silk Mill
+- Zollverein
+- Second Industrial Revolution — Technological Revolution
+- Electric tram — Electric railway | Werner von Siemens
+- Phonograph — Gramophone | Emile Berliner
+- Internal combustion engine — Nikolaus Otto | Otto engine | Rudolf Diesel | Diesel engine | Gottlieb Daimler | Daimler
+- Petrol — Gasoline
+- Oil well — Drake Well | Edwin Drake | Titusville
+- Kerosene lamp — Oil lamp
+- Standardised screw threads — Joseph Whitworth | Whitworth
+- Steam tractor — Traction engine | Steamroller
+- Steam crane — Steam shovel
+- Hydraulic press — Joseph Bramah | Bramah | Bramah lock
+- Hydraulic accumulator — William Armstrong | Armstrong | Cragside
+- Turbine — Steam turbine | Charles Parsons | Parsons | Turbinia
+- Galvanising — Galvanized iron | Corrugated iron
+- Plate glass — Chance Brothers | Pilkington
+- Gutta-percha
+- Ice trade — Frederic Tudor
+- Gas works — Gasometer | Gas holder | William Murdoch | Murdoch
+
+### Tier 4: obscure (28)
+
+- Grand Junction Canal
+- Leeds and Liverpool Canal
+- Sankey Canal
+- Manchester Ship Canal
+- Erie Canal
+- Anderton Boat Lift
+- Saltaire Mill — Salts Mill
+- Calico Acts
+- Fustian
+- Calico printing — Calico
+- Flax — Linen
+- Jute — Dundee | Juteopolis
+- Shoddy — Mungo
+- Truck system — Tommy shop | Company store
+- Paternalism
+- Murdoch's model steam carriage — Murdoch's steam carriage
+- Catch Me Who Can
+- Blücher — Killingworth
+- Hetton Colliery Railway
+- Coalbrookdale by Night — Philip James de Loutherbourg
+- Bridgewater Foundry
+- Carron Company — Carronade
+- Cyfarthfa — Merthyr Tydfil | Dowlais
+- Blaenavon — Big Pit
+- Cornish engine — Cornish engines | Cornish mines | Tin mining
+- Arthur Woolf — Compound engine
+- Oliver Evans — Grist mill
+- Marc Seguin — Tubular boiler
+
+### Tier 6: rare jackpots (1)
+
+- Cugnot's fardier — Fardier à vapeur | Nicolas-Joseph Cugnot | Cugnot

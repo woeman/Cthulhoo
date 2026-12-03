@@ -1,0 +1,93 @@
+id: pollinators
+text: Name an animal that pollinates flowers.
+category: nature
+flavor: Flower to flower, dust on its legs. Even the drowned gardens below once needed a visitor.
+rules: Any animal that carries pollen between flowers while feeding or visiting, by its common name.
+---
+1 Bee | Bees | Honeybee | Honey bee | Honeybees | Bumblebee | Bumble bee | Bumblebees | Native bee | Bea
+1 Butterfly | Butterflies | Butterflys | Buterfly | Monarch butterfly | Monarch
+1 Moth | Moths | Hawk moth | Hawkmoth | Sphinx moth | Hummingbird hawk-moth
+1 Hummingbird | Hummingbirds | Humming bird | Hummingbirb | Huming bird
+1 Bat | Bats | Fruit bat | Flying fox | Flying foxes | Nectar bat | Long-nosed bat
+1 Wasp | Wasps | Fig wasp | Fig wasps | Hornet | Wassp
+1 Fly | Flies | Hoverfly | Hover fly | Hoverflies | Flower fly | Bee fly
+1 Beetle | Beetles | Flower beetle | Flower chafer | Scarab | Beatle
+1 Ant | Ants
+2 Honeyeater | Honeyeaters | Honey eater | New Holland honeyeater
+2 Lorikeet | Lorikeets | Rainbow lorikeet | Lorrikeet | Musk lorikeet
+2 Sunbird | Sunbirds
+2 Wattlebird | Wattlebirds | Red wattlebird
+2 Friarbird | Friarbirds | Noisy friarbird
+2 White-eye | Silvereye | Silvereyes | White eye
+2 Possum | Honey possum | Noolbenger | Pygmy possum | Pygmy possums
+2 Sugar glider | Sugar gliders | Glider
+2 Lemur | Lemurs
+2 Gecko | Geckos | Day gecko | Day geckos
+2 Lizard | Lizards | Skink | Skinks
+2 Mosquito | Mosquitoes | Mosquitos | Mozzie | Mozzies
+2 Midge | Midges | Chocolate midge | Biting midge
+2 Thrip | Thrips | Thunderbug | Thunderbugs
+2 Blowfly | Blow fly | Blowflies | Carrion fly
+2~ Bird | Birds :: A whole class, not one animal, but plenty of them sip nectar. The deep allows it.
+2 Carpenter bee | Carpenter bees | Blue-banded bee | Teddy bear bee
+2 Mason bee | Mason bees | Leafcutter bee | Leafcutter bees | Sweat bee | Sweat bees | Stingless bee | Sugarbag bee
+2 Orchid bee | Orchid bees | Euglossine bee
+2 Tarantula hawk | Spider wasp
+2 Hummingbird moth | Hummingbird hawkmoth | Bee hawk-moth
+2 Yucca moth | Yucca moths
+2 Skipper | Skippers | Skipper butterfly
+2 Swallowtail | Swallowtails | Ulysses butterfly | Birdwing
+2 Mouse | Mice | Rodent | Rat | Rats
+2 Monkey | Monkeys | Marmoset | Tamarin | Capuchin
+2 Bushbaby | Bush baby | Galago
+3 Slug | Slugs | Snail | Snails
+2 Parrot | Parrots | Kaka
+3 Bellbird | Bellbirds | Tui | Tuis
+3 Oriole | Orioles | Baltimore oriole
+3 Tanager | Tanagers | Honeycreeper | Honeycreepers | Hawaiian honeycreeper
+3 Bananaquit | Flowerpiercer
+3 Myzomela | Scarlet honeyeater | Scarlet myzomela
+3 Spinebill | Eastern spinebill | Western spinebill
+3 Regent honeyeater | Blue-faced honeyeater | Bluey
+3 Sunbird-asity | Asity
+3 Starling | Starlings
+3 Mynah | Myna | Mynas | Indian myna
+3 Spectacled flying fox | Grey-headed flying fox | Black flying fox | Little red flying fox
+3 Blossom bat | Queensland blossom bat | Common blossom bat
+3 Lesser long-nosed bat | Mexican long-tongued bat | Tube-lipped nectar bat
+3 Feathertail glider | Pygmy glider | Acrobat
+3 Mouse lemur | Mouse lemurs
+3 Aye-aye | Aye aye
+3 Kinkajou | Kinkajous | Honey bear
+3 Genet | Genets | Civet | Civets
+3 Elephant shrew | Sengi | Sengis
+3 Gerbil | Gerbils | Namaqua rock mouse
+3 Fungus gnat | Fungus gnats | Gnat | Gnats
+3 March fly | March flies | Horse fly | Horsefly | Tachinid fly
+3 Soldier beetle | Soldier beetles | Plague soldier beetle
+3 Jewel beetle | Jewel beetles | Christmas beetle | Christmas beetles
+3 Long-horned beetle | Longhorn beetle | Longicorn
+3 Weevil | Weevils | Palm weevil
+3 Thynnid wasp | Thynnid wasps | Flower wasp
+3 Scoliid wasp | Hairy flower wasp
+3 Cuckoo wasp | Cuckoo wasps
+3 Sawfly | Sawflies
+3 Lacewing | Lacewings
+3 Cockroach | Cockroaches | Roach
+3 Cricket | Crickets | Weta | Raspy cricket
+3 Katydid | Katydids
+3 Owlet moth | Noctuid | Bogong moth | Bogong
+3 Underwing moth
+3 Day-flying moth | Burnet moth | Burnet
+3 Zebra butterfly | Heliconius | Postman butterfly | Longwing
+3 Cabbage white | Cabbage white butterfly
+3 Painted lady | Red admiral | Peacock butterfly
+3 Blue butterfly | Blues | Common blue | Grass blue
+3 Mauritius day gecko | Blue-tailed day gecko
+3 Noronha skink
+3 Giraffe | Giraffes
+3 Bulbul | Bulbuls
+6 Black-and-white ruffed lemur :: Possibly the world's largest pollinator, it pokes its snout into traveller's palm flowers in Madagascar and carries the pollen off on its fur.
+x Wind | Water | Breeze | Rain :: Wind and water move pollen too, but they are not animals.
+x Flower | Pollen | Nectar | Plant :: That is what gets pollinated, not the visitor.
+x Insect | Animal | Bug :: Too general. Which one?

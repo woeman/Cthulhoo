@@ -1,0 +1,61 @@
+id: hairdresser-things
+text: Name something you might find or see at a hairdresser or barber.
+category: misc
+flavor: The barber's chair spins slowly in the current. The haircut is free, but nobody has ever left with less hair.
+rules: Anything you would find, use, buy or see at a hairdresser, hair salon or barber shop, by its everyday name.
+---
+1 Scissors | Sissors | Scisors | Hair scissors | Shears | Thinning scissors
+1 Comb | Combs | Fine-tooth comb | Tail comb
+1 Hair dryer | Hairdryer | Blow dryer | Blowdryer | Hair drier | Blow-dry | Blow dry
+1 Mirror | Mirrors | Hand mirror | Big mirror
+1 Chair | Chairs | Barber chair | Barber's chair | Hairdresser chair | Spinning chair | Salon chair
+1 Clippers | Hair clippers | Trimmer | Trimmers | Electric clippers | Buzzer
+1 Shampoo | Conditioner | Hair wash | Washing hair
+1 Hairbrush | Brush | Brushes | Round brush | Paddle brush
+1 Hairspray | Hair spray | Hair gel | Gel | Wax | Mousse | Pomade | Hair product | Hair products | Clay
+1 Hair | Cut hair | Hair on the floor | Hair clippings | Fallen hair
+2 Cape | Hair cape | Gown | Smock | Apron | Barber cape | Bib
+2 Basin | Sink | Hair-washing basin | Washbasin | Wash basin
+2 Hair straightener | Straightener | Straighteners | Flat iron | GHD | Hair iron
+2 Curling iron | Curling wand | Curling tongs | Curlers | Rollers | Hot rollers | Velcro rollers
+2 Hair dye | Hair colour | Hair color | Dye | Bleach | Foils | Highlights | Toner | Colour bowl | Tint brush
+2 Spray bottle | Water spray | Water bottle | Mister
+2 Hair clips | Clips | Sectioning clips | Bobby pins | Hair pins | Hair ties | Hair elastics | Scrunchies
+2 Broom | Sweeping | Dustpan | Dust pan | Hair vacuum
+2 Towel | Towels | Neck towel
+2 Razor | Straight razor | Cut-throat razor | Shaving | Shave | Shaving cream | Shaving brush | Aftershave
+2 Neck brush | Neck duster | Duster | Talc | Talcum powder | Powder
+2 Magazines | Magazine | Hairstyle books | Style book | Look book | Pictures of haircuts
+2 Barber pole | Barber's pole | Red and white pole | Spinning pole
+2 Waiting area | Couch | Waiting chairs | Reception | Front desk | Bookings | Appointment book | Appointment
+2 Hairdresser | Hairstylist | Hair stylist | Barber | Stylist | Colourist | Apprentice
+2 Haircut | Hair cut | Trim | Fade | Short back and sides | Bob | Fringe | Buzz cut | Mullet | Undercut | Layers
+2 Perm | Perms | Perm rods | Perm solution
+2 Hair mask | Hair treatment | Hair oil | Serum | Leave-in conditioner | Heat protectant
+2 Hair extensions | Extensions | Wigs | Wig | Hair pieces
+2 Dryer hood | Hood dryer | Hair dryer hood | Hooded dryer
+2 Trolley | Hairdressing trolley | Tool trolley | Tool belt
+2 Disinfectant | Barbicide | Blue liquid | Sanitiser | Steriliser
+2 Gloves | Rubber gloves | Plastic gloves
+2 Plants | Pot plants | Candles | Music | Radio | Speaker
+2 Coffee | Tea | Water | Lollies | Glass of water
+2 Cash register | Till | EFTPOS | Card machine | Tip jar | Tips | Gift cards | Gift vouchers
+2 Hair accessories | Headbands | Bows | Hair bows | Hair bands | Barrettes
+2 Beard oil | Beard trim | Beard | Moustache | Mustache | Beard balm | Moustache wax
+2 Booster seat | Kids chair | Car chair | Lollipop | Lollipops | Stickers
+2 Plug | Power point | Extension cord | Cords
+2 Wash | Head massage | Scalp massage
+3 Timer | Clock
+3 Hair net | Hairnet | Shower cap
+3 Cotton wool | Neck strip | Neck strips | Paper neck strip
+3 Diffuser | Diffuser attachment | Nozzle
+3 Crimper | Hair crimper | Volumizer
+3 Tweezers | Eyebrow wax | Waxing | Wax strips | Threading
+3 Hair dryer holder | Holster
+3 Posters | Price list | Price board | Opening hours | Sign
+3 Mannequin head | Practice head | Doll head | Training head
+3 Hair donation | Ponytail donation | Ponytail
+3 Ear trimmer | Nose trimmer | Nose hair trimmer
+6 Lather machine :: A barber's gadget that whips shaving cream into hot foam at the push of a button, still used in some traditional shops.
+x Hat | Hats | Helmet :: You might wear one in, but it is not what you find at a hairdresser.
+x Doctor | Dentist | Vet :: That is a different appointment. What do you see at the hairdresser?

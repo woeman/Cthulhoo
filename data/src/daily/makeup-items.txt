@@ -1,0 +1,111 @@
+id: makeup-items
+text: Name a type of make-up or make-up tool.
+category: culture
+flavor: A drowned actress still sits at her dressing-table mirror, waiting for the curtain call.
+rules: Any make-up product, cosmetic or tool used to apply it, by its general name; brand names do not count.
+---
+1 Lipstick | Lip stick | Lippy | Lipstik
+1 Mascara | Mascarra | Mascera
+1 Eyeliner | Eye liner | Eyeliner pencil | Liquid liner | Kohl | Kajal | Kohl pencil
+1 Foundation | Foundaton | Liquid foundation
+1 Blush | Blusher | Rouge | Cheek tint | Blush on
+1 Eyeshadow | Eye shadow | Eyeshadow palette | Eye shadows
+1 Concealer | Concealler | Conceeler
+1 Lip gloss | Lipgloss | Gloss
+1 Powder | Face powder | Setting powder | Pressed powder | Loose powder
+1 Nail polish | Nail varnish | Nail paint | Polish | Nail lacquer
+2 Bronzer | Bronzing powder
+2 Highlighter | Highlight | Strobing cream | Illuminator
+2 Primer | Face primer | Eyeshadow primer
+2 Setting spray | Fixing spray
+2 BB cream | CC cream | Tinted moisturiser | Tinted moisturizer
+2 Contour | Contouring | Contour stick | Contour kit
+2 Lip liner | Lipliner | Lip pencil
+2 Lip balm | Lip balm stick | Chapstick | Lip salve | Lip butter
+2 Lip stain | Lip tint | Lip oil
+2 Lip plumper
+2 Eyebrow pencil | Brow pencil | Brow gel | Brow pomade | Brow powder | Eyebrow gel
+2 False eyelashes | Fake eyelashes | Fake lashes | False lashes | Falsies | Lash extensions | Strip lashes
+2 Eyelash glue | Lash glue
+2 Eyelash curler | Lash curler | Eye lash curler
+2 Glitter | Body glitter | Face glitter | Glitter gel
+2 Face paint | Face painting | Facepaint
+2 Body paint
+2 Stage make-up | Greasepaint | Stage makeup | Pancake
+2 Colour corrector | Color corrector | Green concealer
+2 Cushion compact | Cushion foundation
+2 Compact | Powder compact | Compact mirror
+2 Palette | Palettes | Makeup palette
+2 Makeup brush | Make-up brush | Brushes | Brush | Foundation brush | Powder brush | Blush brush | Kabuki brush
+2 Beauty blender | Beautyblender | Makeup sponge | Sponge | Blending sponge
+2 Powder puff | Puff
+2 Eyeshadow brush | Blending brush | Angled brush
+2 Spoolie | Mascara wand | Wand
+2 Tweezers | Tweezer
+2 Makeup remover | Make-up remover | Cleansing wipes | Makeup wipes | Micellar water | Cleansing water
+2 Cotton pads | Cotton wool | Cotton buds | Cotton balls | Q-tips | Cotton swabs
+2 Mirror | Vanity mirror | Magnifying mirror
+2 Makeup bag | Make-up bag | Cosmetics bag | Vanity case | Beauty case
+2 Sharpener | Pencil sharpener | Eyeliner sharpener
+2 Nail file | Emery board | Nail buffer | Buffer
+2 Cuticle pusher | Cuticle oil
+2 Top coat | Base coat | Topcoat | Basecoat
+2 Gel nails | Gel polish | Acrylic nails | Acrylics | Press-on nails | Fake nails | False nails
+2 Nail polish remover | Acetone
+2 Fake tan | Self-tanner | Spray tan | Tanning lotion | Bronzing lotion | Self tan
+2 Freckle pen | Fake freckles
+2 Liquid lipstick | Matte lipstick
+2 Lip crayon
+2 Cream blush | Stick blush | Liquid blush
+2 Eye primer
+2 Waterline pencil | White eyeliner
+2 Gel liner | Pencil liner | Felt-tip liner
+2 Cake eyeliner | Cake mascara
+2 Waterproof mascara
+2 Tinted brow gel
+2 Henna | Henna brows
+2 Stick-on gems | Face gems | Face jewels | Rhinestones
+2 Translucent powder | Baking powder makeup
+2 Mineral powder | Mineral foundation
+2 Stick foundation | Foundation stick | Powder foundation | Cream foundation | Pancake foundation
+2 Skin tint | Serum foundation
+2 Airbrush makeup | Airbrush
+2 Pore filler | Pore primer
+2 Blotting paper | Blotting papers | Oil blotting sheets
+2 Facial mist | Face mist
+2 Cold cream
+2 Clown white | Clown make-up | Clown makeup
+2 Special effects makeup | SFX makeup | Prosthetics | Fake blood | Scar wax | Liquid latex | Nose putty
+2 Cheek stain
+2 Glitter eyeliner
+2 Coloured mascara | Colored mascara
+2 Eyelash tint | Lash tint | Brow tint
+2 Brow stencil | Eyebrow stencil
+2 Brow razor | Dermaplaning razor
+3 Rice powder
+3 Carmine
+3 Beauty spot | Mouche | Patches
+3 Kumadori
+3 Beni
+3 Thanaka
+3 Surma
+3 Lash comb
+3 Lip brush
+3 Fan brush
+3 Stippling brush
+3 Duo fibre brush | Duo-fibre brush
+3 Smudge brush | Pencil brush
+3 Concealer brush
+3 Flat top brush | Buffing brush
+3 Silicone sponge | Silisponge
+3 Velour puff
+3 Pigment | Loose pigment
+3 Cream eyeshadow | Eyeshadow stick
+3 Shimmer | Shimmer powder
+3 Liquid highlighter
+3 Nail art | Nail stickers | Nail decals
+2 Winged liner | Cat eye liner
+6 Ceruse | Venetian ceruse :: A white lead face paint worn for centuries, famously by Elizabeth I; it slowly poisoned its wearers.
+6 Oshiroi :: The traditional white face powder of Japanese geisha and kabuki actors, once lead-based and now made from rice or other powders.
+x Shampoo | Conditioner | Toothpaste :: Bathroom products, but not make-up.
+x Hairspray | Hair gel :: That's for hair, not the face.

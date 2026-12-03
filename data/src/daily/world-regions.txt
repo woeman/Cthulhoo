@@ -1,0 +1,276 @@
+id: world-regions
+text: Name a region of the world that is not a country.
+category: geography
+flavor: Some lands have no flag and no border post, only a name sailors and traders have used for centuries.
+rules: Any real, well-known region of the world bigger than a city, such as a continent, part of one or part of a country, but not a country itself.
+---
+1 Scandinavia | Scandanavia | Scandinavea | Skandinavia
+1 Middle East | The Middle East | Mid East | Middle-East
+1 Siberia | Siberea | Syberia
+1 The Outback | Outback | Out back
+1 Balkans | The Balkans | Balkan Peninsula | Balkins
+1 Patagonia | Patagonea | Patigonia
+1 Sahara | The Sahara | Sahara Desert | Sahra
+1 Caribbean | The Caribbean | West Indies | Carribean | Carribbean
+1 Mediterranean | The Mediterranean | Mediteranean | Meditteranean
+1 Arctic | The Arctic | Artic
+2 Antarctica | Antarctic | Antartica | Antartic
+2 Southeast Asia | South-East Asia | SE Asia | South East Asia
+2 Central Asia
+2 East Asia | Far East | The Far East
+2 South Asia | Indian subcontinent | Subcontinent
+2 Middle America | Central America
+2 Latin America
+2 South America
+2 North America
+2+ Europe | Asia | Africa
+2 Sub-Saharan Africa | Subsaharan Africa
+2 North Africa | Maghreb | The Maghreb | Magreb
+2 Horn of Africa | The Horn
+2 West Africa
+2 East Africa
+2 Southern Africa
+2 Sahel | The Sahel
+2 Oceania
+2 Polynesia | Polynesea
+2 Melanesia | Melanesea
+2 Micronesia | Micronesian islands
+2 Australasia
+2 Pacific Islands | South Pacific | South Seas
+2 Western Europe
+2 Eastern Europe
+2 Northern Europe
+2 Southern Europe
+2 Central Europe
+2 Nordic countries | Nordics | The Nordics
+2 Baltic States | Baltics | The Baltics
+2 Iberia | Iberian Peninsula | Iberean Peninsula
+2 British Isles
+2 Benelux | Low Countries | The Low Countries
+2 Caucasus | The Caucasus | Caucasia | Caucuses
+2 Anatolia | Asia Minor
+2 Levant | The Levant
+2 Arabia | Arabian Peninsula
+2 Mesopotamia | Mesopotamea
+2 Gulf States | The Gulf States | Persian Gulf states
+2 Kashmir
+2 Tibet | Tibetan Plateau
+2 Himalayas | Himalaya | Himalayan region | Himilayas
+2 Manchuria
+2 Indochina | Indo-China
+2 Amazon | Amazonia | Amazon Basin | Amazon rainforest
+2 Andes | Andean region
+2 Pampas | The Pampas
+2 Tierra del Fuego
+2 Great Plains | Prairies | The Prairies
+2 Midwest | The Midwest | Mid-West
+2 New England
+2 Deep South | The South
+2 Wild West | Old West | The West
+2 Pacific Northwest
+2 Rust Belt
+2 Silicon Valley
+2 Appalachia | Appalachians
+2 Rocky Mountains | Rockies
+2 Alaska Panhandle | The Panhandle
+2 Yukon
+2 Lapland | Sápmi | Sapmi
+2 Arctic Circle
+2 Highlands | Scottish Highlands | The Highlands
+2 Lowlands
+2 Home Counties
+2 Midlands | The Midlands
+2 West Country
+2 Lake District | The Lakes
+2 Cornwall
+2 Yorkshire
+2 Bavaria | Bayern
+2 Tuscany | Toscana
+2 Provence
+2 Normandy
+2 Brittany
+2 Catalonia | Catalunya
+2 Andalusia | Andalucia | Andalucía
+2 Basque Country | Euskadi | Pais Vasco
+2 Alps | The Alps | Alpine region
+2 Riviera | French Riviera | Côte d'Azur | Cote d'Azur | Italian Riviera
+2 Transylvania | Transilvania
+2 Bohemia
+2 Silesia
+2 Galicia
+2 Russian Far East
+2 Ural | Urals | Ural Mountains
+2 Crimea
+2 Kimberley | The Kimberley | Kimberly
+2 Top End | The Top End
+2 Red Centre | The Red Centre
+2 Pilbara | The Pilbara
+2 Nullarbor | Nullarbor Plain
+2 Gippsland
+2 Riverina
+2 Hunter Valley | The Hunter
+2 Barossa | Barossa Valley
+2 Cape York | Cape York Peninsula
+2 Gold Coast
+2 Sunshine Coast
+2 Wheatbelt | The Wheatbelt
+2 Snowy Mountains | The Snowies
+2 Blue Mountains
+2 Northern Rivers
+3 Arnhem Land | Arnhem
+3 Gulf Country
+3 Channel Country
+3 Murray-Darling Basin | Murray Darling
+3 Goldfields | Eastern Goldfields
+3 Mallee | The Mallee
+3 Wimmera
+3 Limestone Coast
+3 Eyre Peninsula | Eyre
+3 Fleurieu Peninsula | Fleurieu
+3 Flinders Ranges
+3 Atherton Tableland | Tablelands
+3 Darling Downs
+3 New England Tablelands | Northern Tablelands
+3 Illawarra
+3 Southern Highlands
+3 Central West
+3 Far North Queensland | FNQ
+3 Canterbury
+3 Otago
+3 Waikato
+3 Northland
+3 Hawke's Bay | Hawkes Bay
+3 Marlborough
+3 Fiordland
+3 Bay of Plenty
+3 Central Otago
+3 Karelia
+3 Pomerania
+3 East Prussia | Prussia
+3 Flanders | Vlaanderen
+3 Wallonia | Wallonie
+3 Alsace
+3 Lorraine
+3 Burgundy | Bourgogne
+3 Champagne
+3 Aquitaine
+3 Dordogne
+3 Loire Valley | Loire
+3 Occitania | Occitanie
+3 Corsica
+3 Lombardy | Lombardia
+3 Piedmont | Piemonte
+3 Veneto
+3 Sicily
+3 Calabria
+3 Puglia | Apulia
+3 Dalmatia
+3 Istria
+3 Macedonia
+3 Thrace
+3 Peloponnese
+3 Moravia
+3 Wallachia
+3 Moldavia
+3 Bessarabia
+3 Volga region | Volga
+3 Kamchatka
+3 Chukotka
+3 Tartary
+3 Turkestan
+3 Xinjiang
+3 Inner Mongolia
+3 Punjab
+3 Bengal
+3 Deccan | Deccan Plateau
+3 Rajasthan
+3 Kerala
+3+ Kansai | Kanto | Tohoku
+3+ Borneo | Sabah | Sarawak
+3 Kurdistan
+3 Hejaz
+3 Sinai | Sinai Peninsula
+3 Negev
+3 Nubia
+3 Darfur
+3 Ogaden
+3 Kalahari
+3 Karoo
+3 Highveld
+3 Serengeti
+3 Rift Valley | Great Rift Valley
+3 Maasai Mara | Masai Mara
+3 Okavango | Okavango Delta
+3 Congo Basin
+3 Gran Chaco | Chaco
+3 Altiplano
+3 Atacama
+3 Mato Grosso
+3 Pantanal
+3 Yucatán | Yucatan | Yucatan Peninsula
+3 Baja California | Baja
+3 Mosquito Coast | Miskito Coast
+3 Guianas | The Guianas
+3 Sonoran Desert | Sonora
+3 Southwest | American Southwest
+3 Florida Panhandle
+3 Gulf Coast
+3 Great Lakes region | Great Lakes
+3 Tidewater
+3 Low Country | Lowcountry
+3 Ozarks
+3 Texas Hill Country | Hill Country
+3 Everglades
+3 Mojave | Mojave Desert
+3 Death Valley
+3 Napa Valley | Napa
+3 Central Valley
+3 Maritimes | Maritime provinces | Atlantic Canada
+3 Labrador
+3 Nunavik
+3 Klondike
+3 Prairie provinces | Canadian Prairies
+4 Dzungaria
+4 Transoxiana
+4 Khorasan
+4 Sogdiana
+4 Bactria
+4 Ferghana Valley | Fergana Valley
+4 Kutch | Rann of Kutch
+4 Ruhr | Ruhrgebiet
+4 Swabia
+4 Franconia
+4 Saxony
+4 Westphalia
+4 Friesland | Frisia
+4 Jutland
+4 Scania | Skåne
+4 Finnmark
+4 Lusatia
+4 Galilee
+4 Samaria
+4 Judea
+4 Hadhramaut
+4 Dhofar
+4 Fezzan
+4 Cyrenaica
+4 Tripolitania
+4 Kabylie | Kabylia
+4 Rif
+4 Casamance
+4 Katanga
+4 Ovamboland
+4 Zululand
+4 Mashonaland
+4 Matabeleland
+4 Araucanía | Araucania
+4 Llanos
+4 Gran Sabana
+4 Sertão | Sertao
+5 Dobruja | Dobrogea
+5 Bukovina
+5 Banat
+5 Podolia
+5 Volhynia
+6 Ultima Thule | Thule :: Ancient Greek and Roman writers used this name for the most northerly land they knew of, possibly Norway, Iceland or Shetland.
+x Australia | France | Brazil | Canada :: That is a whole country.

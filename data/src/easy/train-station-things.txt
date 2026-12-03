@@ -1,0 +1,69 @@
+id: train-station-things
+text: Name something you might see at a train station.
+category: misc
+flavor: Platform 13 stands at the bottom of the harbour. The last train is always running late, and always full.
+rules: Anything you would see, use or buy at a train or railway station, by its everyday name.
+---
+1 Train | Trains | Trian | Carriage | Carriages | Locomotive | Engine | Railcar
+1 Platform | Platforms | Platfrom | Station platform
+1 Tracks | Track | Railway tracks | Rail | Rails | Railway line | Train tracks | Sleepers
+1 Ticket | Tickets | Train ticket | Tiket | Ticket machine | Ticket office | Ticket booth | Ticket window
+1 Bench | Benches | Seat | Seats | Seating | Chairs
+1 Timetable | Timetables | Time table | Schedule | Departure board | Departures board | Screen | Arrivals board | Information screen
+1 Clock | Clocks | Station clock | Big clock
+1 Opal card | Myki | Go card | Metrocard | SmartRider | Travel card | Smart card | Card reader | Tap on | Tap off | Opal reader | Myki reader
+1 Passengers | People | Commuters | Travellers | Crowds | Crowd
+1 Suitcases | Suitcase | Luggage | Bags | Backpacks | Bag
+2 Ticket barrier | Barriers | Gates | Ticket gates | Turnstile | Turnstiles | Fare gates
+2 Yellow line | Safety line | Tactile strip | Bumpy tiles | Mind the gap | Platform edge
+2 Announcements | Loudspeaker | Speakers | PA | Announcer | Public address
+2 Station master | Station attendant | Staff | Guard | Conductor | Driver | Train driver | Ticket inspector | Transit officer | Porter
+2 Signals | Signal | Signal lights | Traffic lights | Red light | Green light
+2 Overhead wires | Wires | Power lines | Catenary | Pantograph
+2 Stairs | Steps | Escalator | Escalators | Lift | Elevator | Ramp | Overpass | Footbridge | Underpass | Subway
+2 Map | Network map | Train map | Route map | Line map
+2 Station sign | Sign | Signs | Station name | Exit sign | Platform number | Way out
+2 Toilets | Toilet | Restrooms | Bathrooms | Loos
+2 Kiosk | Newsagent | Shop | Convenience store | Cafe | Café | Coffee cart | Food stall
+2 Coffee | Coffees | Takeaway coffee
+2 Vending machine | Vending machines | Snack machine | Drinks machine | Snacks | Chocolate | Chips | Drinks
+2 Newspaper | Newspapers | Free newspaper | Magazines
+2 Bins | Bin | Rubbish bin | Recycling bin
+2 Pigeons | Pigeon | Birds | Seagulls | Ibis
+2 Waiting room | Shelter | Canopy | Roof | Waiting area
+2 Car park | Parking | Commuter car park | Bike racks | Bike rack | Bikes
+2 Bus stop | Bus | Buses | Taxi rank | Taxis | Taxi | Rideshare | Uber
+2 Security camera | CCTV | Cameras
+2 Help point | Help button | Emergency button | Intercom | Information desk | Info desk
+2 Advertisements | Ads | Billboards | Posters | Advertising
+2 Lost property | Lost and found
+2 Umbrellas | Umbrella
+2 Phone | Phones | Mobile phones | People on phones | Payphone | Public phone
+2 Fence | Fences | Gate | Railings
+2 Lights | Lighting | Lamps | Street lights
+2 Water fountain | Bubbler | Drinking fountain
+2 Police | Police officers | Transit police | Security guard | Security guards
+2 Busker | Buskers | Musician | Piano | Station piano
+2 Graffiti | Tags | Street art | Murals
+2 Whistle | Guard's whistle | Horn | Train horn | Bell
+2 Doors | Train doors | Sliding doors | Open doors button
+2 Flowers | Garden | Plants | Hanging baskets
+3 Points | Switches | Rail switch | Junction
+3 Buffer stop | Buffers | End of the line
+3 Level crossing | Boom gate | Boom gates | Railway crossing | Crossing
+3 Signal box | Signal cabin | Control room
+3 Freight train | Goods train | Coal train | Freight wagons | Wagons
+3 Steam train | Steam engine | Heritage train | Puffing Billy | Old train
+3 Tram | Trams | Light rail | Metro | Monorail
+3 Platform screen doors | Screen doors | Glass doors
+3 Train spotter | Trainspotters | Railfan | Railway enthusiast
+3 Wheelchair ramp | Boarding ramp | Accessible ramp | Wheelchair
+3 Prams | Pram | Stroller | Strollers
+3 Luggage trolley | Trolley | Trolleys | Baggage cart
+3 Ticket inspector's machine | Fine | Ticket check
+3 Rail replacement buses | Replacement bus | Trackwork sign | Trackwork
+3 Station cat | Station dog | Cat
+3 Memorial | Plaque | Statue | Honour board
+6 Platform ticket | Platform tickets :: A cheap ticket once sold just to let you onto the platform to wave someone off, without riding the train yourself.
+x Airport | Plane | Runway | Bus station :: A different kind of station. What is at the train station?
+x Thomas the Tank Engine | Hogwarts Express | Platform 9 3/4 :: A story train. What would you see at a real station?

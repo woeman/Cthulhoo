@@ -1,0 +1,76 @@
+id: hotel-room-things
+text: Name something you might find in a hotel room.
+category: misc
+flavor: Room 1408 fathoms. Check-out is at ten, but the door only ever opens inward.
+rules: Anything you would expect to find in a hotel or motel room or its bathroom, by its everyday name.
+---
+1 Bed | Beds | Double bed | Queen bed | King bed | Single bed | Twin beds | Bunk bed
+1 Pillow | Pillows | Pilow | Pillowcase | Pillow case
+1 TV | Television | Telly | Flat screen | Smart TV | Remote | Remote control | TV remote
+1 Towel | Towels | Bath towel | Hand towel | Towl | Face washer | Flannel
+1 Shower | Showers | Bath | Bathtub | Bath tub | Spa bath | Spa
+1 Toilet | Loo | Dunny | Bathroom | Ensuite | En suite | Washroom
+1 Minibar | Mini bar | Mini fridge | Fridge | Bar fridge | Mini-bar
+1 Kettle | Jug | Electric kettle | Tea and coffee | Tea bags | Coffee sachets | Instant coffee | Sugar sachets | Coffee pods | Coffee machine | Nespresso
+1 Soap | Shampoo | Conditioner | Body wash | Little shampoo | Mini shampoo | Toiletries | Lotion | Shower gel
+1 Key card | Room key | Key | Keycard | Card key | Swipe card
+2 Blanket | Blankets | Doona | Duvet | Quilt | Bedspread | Comforter | Throw | Sheets | Bed sheets | Linen
+2 Wardrobe | Closet | Cupboard | Coat hangers | Hangers | Coathangers | Clothes hangers
+2 Safe | Room safe | In-room safe | Safety deposit box
+2 Phone | Telephone | Room phone | Hotel phone
+2 Desk | Table | Chair | Desk chair | Armchair | Couch | Sofa | Lounge
+2 Lamp | Lamps | Bedside lamp | Reading lamp | Light | Lights | Light switch
+2 Curtains | Blinds | Drapes | Blackout curtains | Shutters
+2 Window | Windows | View | Balcony | Veranda
+2 Mirror | Mirrors | Full-length mirror | Makeup mirror
+2 Hair dryer | Hairdryer | Hair drier | Blow dryer | Blowdryer
+2 Iron | Ironing board | Iron and ironing board
+2 Bathrobe | Robe | Dressing gown | Slippers | Hotel slippers
+2 Do not disturb sign | Do Not Disturb | DND sign | Please make up room sign
+2 Bible | Gideon Bible | Holy Bible
+2 Room service menu | Menu | Room service | Breakfast menu
+2 Wi-Fi | WiFi | Wifi password | Internet | Wi-fi card
+2 Air conditioner | Air con | Aircon | AC | Heater | Fan | Ceiling fan | Thermostat
+2 Alarm clock | Clock | Clock radio | Bedside clock
+2 Bedside table | Nightstand | Side table | Bedside drawer | Drawers | Chest of drawers
+2 Power point | Power points | Power socket | Plug | USB port | Charger | Adapter | Power adapter
+2 Rubbish bin | Bin | Wastepaper basket | Trash can
+2 Toilet paper | Toilet roll | Loo paper | Tissues | Tissue box | Kleenex
+2 Glasses | Cups | Mugs | Wine glasses | Water glasses | Tumblers | Teaspoons | Spoon
+2 Bottled water | Water bottles | Water | Complimentary water
+2 Chocolate on the pillow | Pillow mint | Mints | Chocolates | Welcome treat | Cookies
+2 Notepad | Hotel notepad | Pen | Hotel pen | Pencil | Stationery | Envelope | Postcards
+2 Luggage rack | Suitcase stand | Suitcase rack | Luggage stand
+2 Peephole | Door chain | Chain lock | Lock | Deadlock | Door
+2 Smoke alarm | Smoke detector | Sprinkler | Fire evacuation map | Evacuation plan | Fire exit sign
+2 Shower cap | Shower caps
+2 Toothbrush | Toothpaste | Dental kit | Shaving kit | Razor | Comb | Cotton buds | Cotton balls | Sewing kit | Vanity kit
+2 Laundry bag | Laundry list | Laundry service
+2 Magazines | Magazine | Brochures | Tourist brochures | Guide book | Local map | Map
+2 Artwork | Painting | Paintings | Picture | Pictures | Art on the wall
+2 Carpet | Rug | Floor
+2 Microwave | Toaster | Kitchenette | Sink | Stove | Hotplate | Dishes
+2 Sofa bed | Fold-out bed | Rollaway bed | Cot | Baby cot | Portacot
+3 Scales | Bathroom scales
+3 Bath mat | Bathmat | Shower mat
+3 Basin | Vanity | Tap | Taps
+3 Shower curtain | Shower screen
+3 Umbrella | Brolly
+3 Feedback card | Survey | Comment card | Guest book | Guestbook | Hotel directory | Compendium
+3 Snacks | Pringles | Peanuts | Nuts | Chips | Lollies | Chocolate bar
+3 Mini bottles | Tiny bottles | Soft drink | Juice | Wine | Beer | Champagne
+3 Bluetooth speaker | Speaker | Radio | iPod dock
+3 Wake-up call | Wake up call
+3 Connecting door | Adjoining door
+3 Dressing table | Makeup table
+3 Ice bucket | Ice
+3 Extra pillows | Pillow menu | Spare blanket
+3 Fruit bowl | Fruit | Apples
+3 Tea tray | Tray
+3 Air freshener | Room spray | Candle
+3 Bottle opener | Corkscrew
+3 Shoe horn | Shoe shine kit | Shoe polish
+3 Housekeeping cart | Trolley | Cleaner | Housekeeper
+6 Trouser press | Corby trouser press :: A heated stand that presses creases into trousers overnight, once standard in British hotel rooms. Most guests have never used one.
+x Pool | Gym | Lobby | Reception | Lift | Elevator | Restaurant | Car park :: That is elsewhere in the hotel, not in your room.
+x Hotel | Motel | Holiday | Suitcase | Luggage :: Not something in the room itself. What did you find when you opened the door?

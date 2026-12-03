@@ -1,0 +1,164 @@
+id: surgical-operations
+text: Name a type of surgery or operation.
+category: science
+flavor: Steady hands, bright lights and a long sleep. Down here, nobody wakes from the anaesthetic quite the same.
+rules: Any real kind of surgical operation or procedure done by a surgeon, by its medical name or everyday name.
+---
+1 Appendectomy | Appendicectomy | Appendix removal | Appendix out | Appendectomey | Appendix operation
+1 Tonsillectomy | Tonsils out | Tonsil removal | Tonsilectomy | Tonsillectomey
+1 Caesarean | C-section | Caesarean section | Cesarean | Caesar | Cesarian | Caesarian
+1 Heart transplant | Transplant | Organ transplant
+1 Heart bypass | Bypass | Bypass surgery | Coronary bypass | CABG | Triple bypass
+1 Knee replacement | Knee reconstruction | Knee surgery | Knee op
+1 Hip replacement | Hip surgery | Hip op
+1 Plastic surgery | Cosmetic surgery | Facelift | Face lift
+1 Laser eye surgery | LASIK | Lasik | Laser eye
+1 Brain surgery | Neurosurgery | Brain operation
+2 Kidney transplant | Renal transplant
+2 Liver transplant
+2 Lung transplant
+2 Bone marrow transplant | Stem cell transplant
+2 Cornea transplant | Corneal transplant | Keratoplasty
+2 Face transplant
+2 Hand transplant
+2 ACL reconstruction | ACL surgery | ACL repair | Knee reco
+2 Arthroscopy | Keyhole surgery | Knee arthroscopy | Laparoscopy | Laparoscopic
+2 Cataract surgery | Cataract removal | Cataract operation
+2 Wisdom teeth removal | Wisdom teeth out | Wisdom tooth extraction | Tooth extraction | Extraction
+2 Root canal | Root canal treatment
+2 Grommets | Ear tubes | Myringotomy
+2 Adenoidectomy | Adenoids out
+2 Gallbladder removal | Cholecystectomy | Gall bladder removal
+2 Hernia repair | Herniorrhaphy | Hernia operation | Hernioplasty
+2 Hysterectomy
+2 Mastectomy | Lumpectomy
+2 Vasectomy
+2 Rhinoplasty | Nose job
+2 Liposuction | Lipo
+2 Tummy tuck | Abdominoplasty
+2 Skin graft | Skin grafting | Grafting | Graft
+2 Amputation | Amputate
+2 Tracheostomy | Tracheotomy
+2 Angioplasty | Stent | Stenting | Balloon angioplasty
+2 Pacemaker | Pacemaker insertion
+2 Valve replacement | Heart valve replacement | Valve repair
+2 Open-heart surgery | Open heart surgery
+2 Gastric bypass | Gastric sleeve | Lap band | Bariatric surgery | Weight-loss surgery
+2 Spinal fusion | Back surgery | Spine surgery | Discectomy | Laminectomy
+2 Carpal tunnel release | Carpal tunnel surgery
+2 Bunion surgery | Bunionectomy
+2 Shoulder reconstruction | Shoulder surgery | Rotator cuff repair
+2 Biopsy | Biopsies
+2 Colonoscopy | Endoscopy | Gastroscopy
+2 Bronchoscopy
+2 Cystoscopy
+2 AV fistula | Fistula surgery
+2 Mole removal | Excision
+2 Stitches | Sutures | Suturing
+2 Setting a bone | Reduction | Bone setting | ORIF | Pins and plates
+2 Joint replacement | Shoulder replacement | Elbow replacement | Ankle replacement
+2 Splenectomy
+2 Thyroidectomy
+2 Nephrectomy | Kidney removal
+2 Colectomy | Bowel resection
+2 Prostatectomy
+2 Craniotomy
+2 Spinal tap | Lumbar puncture
+2 Robotic surgery | Da Vinci surgery | Robot surgery
+2 Microsurgery
+2 Keyhole heart surgery | Minimally invasive surgery
+2 Ear pinning | Otoplasty
+2 Eyelid surgery | Blepharoplasty
+2 Breast reconstruction
+2 Cleft lip repair | Cleft palate repair
+2 Hair transplant
+2 Dental implant | Implants
+3 Thoracotomy
+3 Sternotomy
+3 Laparotomy
+3 Lobectomy
+3 Pneumonectomy
+3 Oesophagectomy | Esophagectomy
+3 Gastrectomy
+3 Whipple procedure | Pancreaticoduodenectomy | Whipple
+3 Hepatectomy
+3 Pancreatectomy
+3 Adrenalectomy
+3 Parathyroidectomy
+3 Oophorectomy
+3 Salpingectomy
+3 Tubal ligation | Tubes tied
+3 Myomectomy
+3 Dilation and curettage | D and C | D&C
+3 Cone biopsy | LEEP
+3 Episiotomy
+3 Cerclage
+3 Orchidopexy | Orchiopexy
+3 Pyloromyotomy
+3 Hypospadias repair
+3 Fundoplication
+3 Haemorrhoidectomy | Hemorrhoidectomy
+3 Colostomy | Ileostomy | Stoma
+3 Laparoscopic appendectomy | Keyhole appendectomy
+3 Septoplasty
+3 Sinus surgery | FESS
+3 Stapedectomy
+3 Cochlear implant
+3 Mastoidectomy
+3 Uvulopalatopharyngoplasty | UPPP
+3 Vitrectomy
+3 Trabeculectomy
+3 Corneal cross-linking
+3 PRK | SMILE eye surgery
+3 Strabismus surgery | Squint surgery
+3 Enucleation
+3 Carotid endarterectomy | Endarterectomy
+3 Aneurysm repair | AAA repair | EVAR
+3 Embolectomy
+3 Varicose vein surgery | Vein stripping | Sclerotherapy
+3 Ablation | Cardiac ablation | Catheter ablation
+3 TAVI | TAVR | Transcatheter valve
+3 Heart-lung transplant
+3 Ross procedure
+3 Fontan procedure | Fontan
+3 Blalock-Taussig shunt | Blue baby operation
+3 Ventriculoperitoneal shunt | VP shunt | Shunt
+3 Deep brain stimulation | DBS
+3 Hemispherectomy
+3 Awake craniotomy | Awake brain surgery
+3 Microdiscectomy
+3 Kyphoplasty | Vertebroplasty
+3 Osteotomy
+3 Arthrodesis | Joint fusion
+3 Arthroplasty
+3 Meniscectomy | Meniscus repair
+3 Achilles tendon repair
+3 Tendon transfer
+3 Ilizarov frame | Limb lengthening
+3 Bone graft
+3 Fasciotomy
+3 Debridement
+3 Incision and drainage | Lancing
+3 Skin flap | Flap surgery | Free flap
+3 Mohs surgery | Mohs
+3 Cryosurgery | Freezing
+3 Electrocautery | Cautery | Cauterising
+3 Lithotripsy | Kidney stone surgery
+3 TURP
+3 Bladder augmentation
+3 Pyeloplasty
+3 Transurethral resection
+3 Organ donation surgery | Organ retrieval
+3 Separation of conjoined twins
+3 Fetal surgery | Foetal surgery
+3 Ex utero intrapartum treatment | EXIT procedure
+4 Trepanning | Trepanation | Trephination
+4 Couching
+4 Lithotomy
+4 Bloodletting | Venesection | Phlebotomy
+4 Cupping
+4 Leeching | Hirudotherapy
+5 Sushruta's nose repair | Indian rhinoplasty | Indian method
+5 Tagliacozzi method | Italian method
+6 Rotationplasty | Van Nes rotationplasty :: After a bone tumour, a surgeon may turn the lower leg around so the ankle works as a new knee inside a prosthetic.
+x Pills | Antibiotics | Medicine :: A treatment, but nobody needs a scalpel for that.
