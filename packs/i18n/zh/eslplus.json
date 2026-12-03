@@ -93,6 +93,114 @@
   "eslplus-in-nature": {
    "text": "说出大自然里的一样东西。",
    "rules": "任何自然的东西或地方，比如河流、山、树或月亮。人造的东西不算。"
+  },
+  "eslplus-phrasal-down": {
+   "text": "说出一个带 \"down\" 的短语动词。",
+   "rules": "任何由动词加 \"down\" 组成的短语动词，任何形式都可以：sit down、sat down 或 sitting down。"
+  },
+  "eslplus-phrasal-off": {
+   "text": "说出一个带 \"off\" 的短语动词。",
+   "rules": "任何由动词加 \"off\" 组成的短语动词，任何形式都可以：turn off、turned off 或 turning off。"
+  },
+  "eslplus-phrasal-in": {
+   "text": "说出一个带 \"in\" 或 \"into\" 的短语动词。",
+   "rules": "任何由动词加 \"in\" 或 \"into\" 组成的短语动词，任何形式都可以：log in、logged in 或 logging in。"
+  },
+  "eslplus-less-words": {
+   "text": "说出一个以 -less 结尾的单词。",
+   "rules": "任何以 -less 结尾、表示\"没有\"的英文单词，比如 careless 或 homeless。"
+  },
+  "eslplus-ness-words": {
+   "text": "说出一个以 -ness 结尾的单词。",
+   "rules": "任何以 -ness 结尾的英文名词，比如 happiness 或 kindness。"
+  },
+  "eslplus-able-words": {
+   "text": "说出一个以 -able 或 -ible 结尾的单词。",
+   "rules": "任何以 -able 或 -ible 结尾的英文形容词，比如 comfortable 或 possible。"
+  },
+  "eslplus-re-words": {
+   "text": "说出一个以 re- 开头、意思是\"再一次\"的动词。",
+   "rules": "任何 re- 表示\"再一次\"或\"回来\"的动词，比如 redo、rewrite 或 return。"
+  },
+  "eslplus-dis-words": {
+   "text": "说出一个以 dis- 开头、表示\"不\"或\"相反\"的单词。",
+   "rules": "任何 dis- 表示\"不\"或\"相反\"的单词，比如 dislike、disagree 或 dishonest。"
+  },
+  "eslplus-ment-words": {
+   "text": "说出一个以 -ment 结尾的单词。",
+   "rules": "任何以 -ment 结尾的英文名词，比如 government 或 excitement。"
+  },
+  "eslplus-ous-words": {
+   "text": "说出一个以 -ous 结尾的单词。",
+   "rules": "任何以 -ous 结尾的英文形容词，比如 famous 或 nervous。"
+  },
+  "eslplus-ist-jobs": {
+   "text": "说出一个以 -ist 结尾的职业或人。",
+   "rules": "任何英文名称以 -ist 结尾的职业、角色或人，比如 artist 或 dentist。"
+  },
+  "eslplus-ology-words": {
+   "text": "说出一门以 -ology 结尾的学科或科学。",
+   "rules": "任何名称以 -ology 结尾的学科，比如 biology 或 psychology。"
+  },
+  "eslplus-sad-words": {
+   "text": "说出一个意思是 \"sad\" 的词或短语。",
+   "rules": "任何表示伤心或不高兴的词或短语，比如 upset 或 miserable。"
+  },
+  "eslplus-small-words": {
+   "text": "说出一个意思是 \"small\" 的词。",
+   "rules": "任何表示小或少的词或短语，比如 tiny 或 mini。"
+  },
+  "eslplus-angry-words": {
+   "text": "说出一个意思是 \"angry\" 的词或短语。",
+   "rules": "任何表示生气或恼火的词或短语，比如 furious 或 cross。"
+  },
+  "eslplus-good-words": {
+   "text": "说出一个意思是 \"very good\" 的词。",
+   "rules": "任何表示非常好的词或短语，比如 great 或 excellent。"
+  },
+  "eslplus-make-collocations": {
+   "text": "说出一个英语里和 \"make\" 搭配的东西，比如 \"make a mistake\"。",
+   "rules": "任何在常用英语中和 \"make\" 搭配的名词，比如 a cake、a mistake 或 a decision。只说名词也可以。"
+  },
+  "eslplus-do-collocations": {
+   "text": "说出一个英语里和 \"do\" 搭配的东西，比如 \"do your homework\"。",
+   "rules": "任何在常用英语中和 \"do\" 搭配的名词，比如 homework、the dishes 或 a favour。只说名词也可以。"
+  },
+  "eslplus-take-collocations": {
+   "text": "说出一个英语里和 \"take\" 搭配的东西，比如 \"take a photo\"。",
+   "rules": "任何在常用英语中和 \"take\" 搭配的名词，比如 a photo、a bus 或 a break。只说名词也可以。"
+  },
+  "eslplus-body-idioms": {
+   "text": "说出一个带身体部位的英语习语。",
+   "rules": "任何带有身体部位的常用英语习语或俗语，比如 \"break a leg\" 或 \"keep an eye on\"。"
+  },
+  "eslplus-idioms-with-animals": {
+   "text": "说出一个带动物的英语习语或俗语。",
+   "rules": "任何带有动物的常用英语习语或俗语，比如 \"raining cats and dogs\"。"
+  },
+  "eslplus-environment-words": {
+   "text": "说出一个和环境或气候有关的词。",
+   "rules": "任何关于环境、自然、污染或气候变化的词或短语，比如 recycling 或 global warming。"
+  },
+  "eslplus-tech-words": {
+   "text": "说出一个和电脑、手机或互联网有关的词。",
+   "rules": "任何关于电脑、手机、应用或互联网的词或短语，比如 download、password 或 Wi-Fi。"
+  },
+  "eslplus-hotel-words": {
+   "text": "说出一个在酒店会听到或用到的词。",
+   "rules": "任何关于住酒店的词或短语，比如 reception、booking 或 room service。"
+  },
+  "eslplus-job-interview-words": {
+   "text": "说出一个在求职面试或找工作时会听到或用到的词。",
+   "rules": "任何关于申请工作或求职面试的词或短语，比如 resume、experience 或 salary。"
+  },
+  "eslplus-news-words": {
+   "text": "说出一个在新闻里会听到或在报纸上会读到的词。",
+   "rules": "任何新闻中常见的词或短语，比如 election、weather 或 headline。"
+  },
+  "eslplus-crime-and-law-words": {
+   "text": "说出一个和犯罪、警察或法律有关的词。",
+   "rules": "任何关于犯罪、警察、法院或法律的词或短语，比如 thief、judge 或 arrest。"
   }
  }
 }

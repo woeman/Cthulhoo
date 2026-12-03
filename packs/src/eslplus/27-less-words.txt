@@ -1,0 +1,19 @@
+id: eslplus-less-words
+text: Name a word that ends in "-less".
+category: language
+flavor: The deep has no light, no air and no end. Name a word that ends in "-less".
+rules: Any English word ending in -less that means "without", like careless or homeless.
+section: Word building
+---
+1 Careless | Carless | Carelss
+1 Homeless | Homless
+1 Useless | Usless
+1 Hopeless | Hopless
+1 Helpless | Helples
+1 Endless | Endles
+2+ Wireless | Cordless | Sleepless | Fearless | Harmless | Pointless | Painless | Powerless | Speechless | Thoughtless | Heartless | Friendless | Jobless | Hairless | Sugarless | Fatless | Colourless / Colorless | Spotless | Flawless | Priceless | Worthless | Selfless | Restless | Breathless | Countless | Timeless | Ageless | Nameless | Faceless | Lifeless | Motionless | Sleeveless | Strapless | Backless | Shoeless | Toothless | Meaningless | Senseless | Tasteless | Shameless | Clueless | Penniless | Defenceless / Defenseless | Lawless | Childless | Fatherless | Motherless | Parentless | Brainless | Mindless | Spineless | Weightless | Waterless | Treeless | Sunless | Cloudless | Starless | Moonless | Windless | Rainless | Seamless | Effortless | Tireless | Thankless | Graceless | Merciless | Pitiless | Reckless | Needless | Doubtless | Regardless | Nevertheless | Wordless | Voiceless | Soundless | Noiseless | Odourless / Odorless | Flavourless / Flavorless | Boundless | Limitless | Bottomless | Topless | Headless | Legless | Armless | Wingless | Tailless | Boneless | Seedless | Stainless | Blameless | Guiltless | Landless | Paperless | Cashless | Contactless | Driverless | Keyless | Bladeless | Brimless | Smokeless | Shapeless | Formless
+3+ Lightless | Airless | Dauntless | Feckless | Hapless | Listless | Artless | Guileless | Matchless | Peerless | Fathomless | Measureless | Numberless | Dreamless | Joyless | Loveless | Humourless / Humorless | Charmless | Witless | Cheerless | Sightless | Godless | Soulless | Luckless | Aimless | Directionless | Rudderless | Leaderless | Pilotless | Crewless | Bloodless | Remorseless | Relentless | Fruitless | Bootless | Thriftless | Shiftless | Tactless | Gutless | Nerveless | Classless | Stateless | Roofless | Fenceless | Pathless | Trackless | Featureless | Characterless | Expressionless | Emotionless
+4+ Hatless | Shirtless | Pantless | Wigless | Gloveless | Hornless | Fangless | Clawless | Fireless | Fuelless
+5 Gormless :: British slang for foolish or lacking sense; it comes from "gaum", an old northern word for understanding.
+6 Ruthless :: Without pity; "ruth" is an old English word for pity, now almost only seen inside "ruthless".
+x Less | Unless | Bless :: That ends in -less, but it doesn't mean "without".

@@ -1,0 +1,19 @@
+id: eslplus-ist-jobs
+text: Name a job or person that ends in "-ist".
+category: language
+flavor: The marine biologist wrote one word in her logbook before the boat came back empty. It ended in "-ist".
+rules: Any job, role or person whose English name ends in -ist, like artist or dentist.
+section: Work
+---
+1 Artist | Artis | Artiste
+1 Dentist | Dentis
+1 Scientist | Sientist | Scientis
+1 Tourist | Turist
+1 Journalist | Jounalist | Journalis
+1 Pianist | Pianis
+2+ Guitarist | Violinist | Cellist | Flautist / Flutist | Harpist | Bassist | Vocalist | Soloist | Cyclist | Motorist | Chemist | Physicist | Biologist | Geologist | Psychologist | Ecologist | Zoologist | Archaeologist / Archeologist | Anthropologist | Sociologist | Economist | Linguist | Novelist | Columnist | Cartoonist | Florist | Pharmacist | Optometrist | Physiotherapist | Therapist | Psychiatrist | Specialist | Receptionist | Typist | Stylist | Hairstylist | Manicurist | Tattooist | Machinist | Botanist | Meteorologist | Seismologist | Volcanologist | Activist | Environmentalist | Feminist | Socialist | Capitalist | Nationalist | Extremist | Optimist | Pessimist | Realist | Idealist | Perfectionist | Finalist | Semi-finalist | Medallist / Medalist | Strategist | Analyst | Lyricist | Satirist | Humorist | Essayist | Publicist | Lobbyist | Futurist | Hypnotist | Ventriloquist | Illusionist | Escapologist | Balloonist | Motorcyclist | Organist | Percussionist | Accompanist | Instrumentalist | Dramatist | Panellist / Panelist | Nutritionist | Podiatrist | Orthodontist | Anaesthetist / Anesthetist | Gynaecologist / Gynecologist | Cardiologist | Neurologist | Dermatologist | Radiologist | Oncologist | Pathologist | Hygienist | Dental hygienist | Taxidermist | Genealogist | Cosmetologist
+3+ Entomologist | Ornithologist | Ichthyologist | Herpetologist | Mycologist | Palaeontologist / Paleontologist | Egyptologist | Etymologist | Graphologist | Criminologist | Toxicologist | Epidemiologist | Virologist | Immunologist | Physiologist | Agronomist | Horticulturist | Arborist | Apiarist | Taxonomist | Cryptologist | Numismatist | Philatelist | Polygamist | Pacifist | Anarchist | Monarchist | Loyalist | Separatist | Abolitionist | Suffragist | Evangelist | Baptist | Methodist | Buddhist | Atheist | Theist | Humanist | Existentialist | Surrealist | Impressionist | Cubist | Modernist | Minimalist | Purist | Elitist | Cultist | Occultist | Alchemist | Exorcist | Spiritualist | Diarist | Copyist | Archivist | Conservationist | Naturalist | Hobbyist | Lepidopterist | Speleologist | Glaciologist | Cosmologist | Astrophysicist
+4+ Thalassophile-ist | Oneirologist | Malacologist | Limnologist | Oologist
+5 Teuthologist :: A scientist who studies squid and octopus; from the Greek "teuthis", meaning squid.
+6 Cryptozoologist :: Someone who searches for creatures not proven to exist, like the bunyip, yowie or Loch Ness monster.
+x Mist | Twist | List | Wrist :: That ends in "-ist", but it isn't a person.

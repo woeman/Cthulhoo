@@ -1,0 +1,114 @@
+id: esl-meat-or-fish
+text: Name a kind of meat or fish people eat.
+category: food
+flavor: The fishermen of the deep caught something for dinner. Nobody asked what it was.
+rules: Any meat, fish or seafood people eat, or a common cut or product made from it.
+section: Food
+---
+1 Chicken | Chiken | Chicken breast | Chicken wings | Drumstick
+1 Beef | Beef mince
+1 Steak | Stake | Steaks
+1 Mince | Minced meat
+1 Pork | Pork chop | Pig meat
+1 Lamb | Lam | Lamb chop
+1 Mutton
+1 Fish | Fishes
+1 Sausage | Sausages | Sosage | Snag | Snags
+2 Bacon | Bakon
+2 Ham
+2 Turkey | Turky
+2 Duck | Roast duck
+2 Salmon | Salmun | Samon
+2 Tuna | Tunafish | Tuna fish
+2 Prawns | Prawn | Shrimp | Shrimps
+2 Crab | Crabs
+2 Lobster | Lobsters
+2 Squid | Calamari
+2 Octopus
+2 Fish fingers
+2 Fish and chips
+2 Fish cake | Fish cakes
+2 Meatballs | Meat balls
+2 Hamburger | Burger | Burger patty | Patty
+2 Ribs | Spare ribs | Pork ribs | Beef ribs
+2 Salami
+2 Pepperoni
+2 Chorizo
+2 Hot dog | Frankfurter | Frankfurt
+2 Barramundi
+2 Snapper
+2 Cod
+2 Flathead
+2 Whiting
+2 Trout
+2 Sardines | Sardine
+2 Anchovies | Anchovy
+2 Oysters | Oyster
+2 Mussels | Mussel
+2 Scallops | Scallop
+2 Clams | Clam
+2 Pipis
+2 Kangaroo | Roo
+2 Goat
+2 Veal
+2 Venison | Deer
+2 Rabbit
+2 Roast | Roast beef | Roast chicken | Roast pork | Roast lamb
+2 Chicken nuggets | Nuggets
+2 Schnitzel | Chicken schnitzel | Parma | Parmy
+2 Meat pie | Pie
+2 Sausage roll | Sausage rolls
+3 Brisket
+3 Pulled pork
+3 Pork belly
+3 Char siu | BBQ pork
+3 Mackerel
+3 Herring
+3 Eel | Unagi
+3 Tilapia
+3 Catfish
+3 Carp
+3 Sushi
+3 Sashimi
+3 Kebab | Doner | Doner kebab
+3 Souvlaki | Gyros
+3 Shawarma
+3 Liver
+3 Kidney
+3 Tripe
+3 Offal
+3 Chicken feet
+3 Tongue
+3 Jerky | Beef jerky
+3 Biltong
+3 Prosciutto
+3 Pastrami
+3 Corned beef | Silverside
+3 Spam
+3 Lamb shank
+3 Lamb cutlets
+3 T-bone
+3 Rump
+3 Scotch fillet
+3 Sirloin
+3 Wagyu
+3 Quail
+3 Goose
+3 Pheasant
+4 Crocodile
+4 Emu
+4 Camel
+4 Buffalo
+4 Ostrich
+4 Abalone
+4 Sea urchin | Uni
+4 Roe | Fish eggs
+4 Caviar
+4 Moreton Bay bug | Bugs | Balmain bug
+4 Yabbies | Yabby
+4 Marron
+5 Haggis
+5 Black pudding | Blood sausage
+6 Kobe beef :: Beef from Wagyu cattle raised near Kobe in Japan; only a few thousand cattle a year qualify for the name.
+x Tofu | Egg | Eggs | Cheese :: Food with protein, but not meat or fish.
+x Vegetables | Carrot :: Not meat.
