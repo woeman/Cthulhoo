@@ -1,0 +1,71 @@
+id: market-stall-things
+text: Name something you might buy at a weekend market or farmers' market.
+category: misc
+flavor: Stalls go up at dawn on the seabed. The vendors call their prices in voices like bubbles, and nobody haggles.
+rules: Anything sold at a farmers' market, craft market, night market or weekend market stall, by its everyday name.
+---
+1 Fruit | Fresh fruit | Apples | Apple | Bananas | Oranges | Strawberries | Berries | Mangoes | Peaches | Grapes
+1 Vegetables | Veggies | Veg | Fresh veg | Vegies | Vegtables | Tomatoes | Potatoes | Carrots | Lettuce | Pumpkin
+1 Honey | Hunny | Honeycomb | Raw honey | Local honey
+1 Bread | Sourdough | Loaf | Loaves | Bread rolls | Baguette | Fresh bread
+1 Eggs | Free-range eggs | Free range eggs | Egg
+1 Flowers | Bunch of flowers | Cut flowers | Bouquet | Roses | Sunflowers | Flower bunch
+1 Plants | Seedlings | Pot plants | Succulents | Herbs | Herb pots | Potted plants
+1 Coffee | Coffees | Coffee van | Barista | Latte | Cappuccino | Flat white | Iced coffee
+1 Jam | Jams | Preserves | Marmalade | Chutney | Relish | Pickles
+1 Cheese | Cheeses | Fetta | Feta | Brie | Goat's cheese | Goats cheese | Cheddar
+2 Sausage sizzle | Sausage | Sausages | Snag | Snags | Bacon and egg roll | Bacon and egg rolls
+2 Meat | Steak | Lamb | Chicken | Pork | Mince | Butcher | Beef
+2 Fish | Seafood | Prawns | Oysters | Smoked salmon | Mussels
+2 Cakes | Cake | Slices | Biscuits | Cookies | Brownies | Muffins | Cupcakes | Lamingtons | Scones
+2 Pastries | Croissants | Croissant | Danishes | Pies | Pie | Quiche | Sausage rolls
+2 Doughnuts | Donuts | Hot jam donuts | Jam doughnuts | Churros | Crepes | Pancakes | Poffertjes
+2 Olive oil | Olives | Dips | Hummus | Pesto | Tapenade
+2 Nuts | Macadamias | Almonds | Pecans | Peanuts | Cashews | Walnuts
+2 Juice | Fresh juice | Orange juice | Smoothie | Smoothies | Lemonade | Kombucha | Cold drinks | Sugarcane juice
+2 Candles | Soy candles | Candle | Beeswax candles
+2 Soap | Handmade soap | Soaps | Bath bombs | Body scrub | Lip balm
+2 Jewellery | Jewelry | Earrings | Necklaces | Bracelets | Rings | Handmade jewellery
+2 Clothes | Clothing | Vintage clothes | T-shirts | Dresses | Hats | Scarves | Second-hand clothes
+2 Books | Second-hand books | Old books | Comics | Records | Vinyl | Vinyl records | CDs
+2 Toys | Wooden toys | Handmade toys | Teddy bears | Soft toys
+2 Art | Paintings | Prints | Pottery | Ceramics | Mugs | Bowls | Woodwork | Crafts | Handmade crafts | Cards
+2 Knitting | Knitted beanies | Beanies | Crochet | Knitted toys | Tea cosies
+2 Street food | Food truck | Food trucks | Dumplings | Gozleme | Gözleme | Tacos | Burgers | Pizza | Paella | Bao
+2 Spices | Spice mix | Chilli | Chilli sauce | Hot sauce | Sauces
+2 Tea | Loose leaf tea | Herbal tea | Chai
+2 Chocolate | Fudge | Lollies | Toffee | Nougat | Turkish delight | Fairy floss | Cotton candy | Toffee apples
+2 Ice cream | Gelato | Sorbet | Ice-cream | Icecream | Frozen yoghurt
+2 Kettle corn | Popcorn | Caramel popcorn
+2 Bags | Tote bags | Baskets | Woven baskets | Leather goods | Wallets | Belts
+2 Mushrooms | Mushroom
+2 Avocados | Avocado | Avos
+2 Garlic | Onions | Ginger | Chillies | Chillis
+2 Citrus | Lemons | Limes | Mandarins
+2 Milk | Yoghurt | Yogurt | Butter | Cream | Raw milk
+2 Drinks | Wine | Cider | Beer | Craft beer | Gin
+2 Antiques | Bric-a-brac | Vintage | Old stuff | Collectables | Collectibles | Junk
+2 Furniture | Old furniture | Chairs | Tables
+2 Phone cases | Phone accessories | Sunglasses | Sunnies | Caps
+2 Dog treats | Pet treats | Dog collars | Pet toys
+2 Firewood | Kindling
+2 Seeds | Seed packets | Bulbs | Compost | Mulch | Worm farm
+2 Face painting | Henna | Henna tattoo | Temporary tattoos
+3 Tarot reading | Palm reading | Fortune teller
+3 Massage | Neck massage | Shoulder massage
+3 Pony rides | Jumping castle | Bouncy castle | Rides
+3 Busker | Buskers | Live music | Street performer | Musician
+3 Raffle | Raffle tickets | Charity stall
+3 Sharpening | Knife sharpening | Scissor sharpening
+3 Microgreens | Sprouts | Edible flowers
+3 Sauerkraut | Kimchi | Fermented foods | Pickled vegetables
+3 Dried fruit | Dates | Figs | Apricots | Prunes | Sultanas | Raisins
+3 Truffles | Truffle | Truffle oil
+3 Maple syrup | Golden syrup | Treacle | Cordial | Syrups
+3 Vanilla | Vanilla beans | Vanilla pods
+3 Pasta | Fresh pasta | Ravioli | Gnocchi
+3 Fresh flowers wreath | Wreath | Wreaths | Dried flowers | Lavender
+3 Bush tucker | Lemon myrtle | Wattleseed | Finger limes | Quandong | Kakadu plum
+6 Bunya nuts | Bunya nut | Bunya pine nuts :: Giant pine cones from Queensland's bunya pine can weigh up to 10 kilos. Their nuts are roasted and sold at some markets in the season.
+x Supermarket | Woolworths | Coles | Aldi | IGA :: A supermarket, not a market stall.
+x Money | Cash | Coins | Bargain | Stall | Tent | Trestle table :: That is part of the market. What did you buy?

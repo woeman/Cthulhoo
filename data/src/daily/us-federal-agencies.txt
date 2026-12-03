@@ -1,0 +1,153 @@
+id: us-federal-agencies
+text: Name a US federal government agency or department.
+category: misc
+flavor: Three letters on a jacket, a badge in a wallet, a file in a cabinet at the bottom of the sea.
+rules: Any current or former US federal department, agency, bureau, service or commission, by its name or initials.
+---
+1 FBI | Federal Bureau of Investigation | The Bureau
+1 CIA | Central Intelligence Agency | The Agency
+1 NASA | National Aeronautics and Space Administration | Nasa
+1 IRS | Internal Revenue Service
+1 FDA | Food and Drug Administration
+1 CDC | Centers for Disease Control and Prevention | Centres for Disease Control | Centers for Disease Control
+1 NSA | National Security Agency
+1 Secret Service | United States Secret Service | USSS
+1 Department of Defense | Pentagon | DoD | Defense Department | Department of War
+2 EPA | Environmental Protection Agency
+2 DEA | Drug Enforcement Administration
+2 ATF | Bureau of Alcohol, Tobacco, Firearms and Explosives
+2 FEMA | Federal Emergency Management Agency
+2 FAA | Federal Aviation Administration
+2 FCC | Federal Communications Commission
+2 SEC | Securities and Exchange Commission
+2 FTC | Federal Trade Commission
+2 TSA | Transportation Security Administration
+2 USPS | United States Postal Service | Postal Service | US Mail
+2 NIH | National Institutes of Health
+2 NOAA | National Oceanic and Atmospheric Administration
+2 National Weather Service | NWS
+2 National Park Service | NPS
+2 ICE | Immigration and Customs Enforcement
+2 CBP | Customs and Border Protection | Border Patrol
+2 DHS | Department of Homeland Security | Homeland Security
+2 Federal Reserve | The Fed | Fed | Federal Reserve System
+2 State Department | Department of State
+2 Treasury | Department of the Treasury | US Treasury
+2 Department of Justice | DOJ | Justice Department
+2 Department of Education | Education Department
+2 Department of Energy | DOE
+2 Department of Agriculture | USDA
+2 Department of Labor | Labor Department | Department of Labour
+2 Department of Commerce | Commerce Department
+2 Department of Transportation | DOT
+2 Department of the Interior | Interior Department
+2 Department of Veterans Affairs | VA | Veterans Affairs
+2 Department of Health and Human Services | HHS
+2 Department of Housing and Urban Development | HUD
+2 US Marshals | US Marshals Service | United States Marshals | Marshals
+2 Coast Guard | US Coast Guard | USCG
+2 Census Bureau | US Census Bureau
+2 Social Security Administration | SSA | Social Security
+2 Peace Corps
+2 Smithsonian | Smithsonian Institution
+2 Library of Congress
+2 US Mint | United States Mint | The Mint
+2 NTSB | National Transportation Safety Board
+2 FDIC | Federal Deposit Insurance Corporation
+2 Amtrak
+3 USGS | United States Geological Survey | Geological Survey
+3 US Forest Service | Forest Service
+3 Fish and Wildlife Service | US Fish and Wildlife Service
+3 Bureau of Land Management | BLM
+3 Bureau of Indian Affairs | BIA
+3 Bureau of Prisons | Federal Bureau of Prisons
+3 Bureau of Engraving and Printing
+3 Bureau of Labor Statistics | BLS
+3 Bureau of Economic Analysis | BEA
+3 NHTSA | National Highway Traffic Safety Administration
+3 OSHA | Occupational Safety and Health Administration
+3 Small Business Administration | SBA
+3 Federal Election Commission | FEC
+3 National Labor Relations Board | NLRB
+3 Consumer Financial Protection Bureau | CFPB
+3 Consumer Product Safety Commission | CPSC
+3 Nuclear Regulatory Commission | NRC
+3 FERC | Federal Energy Regulatory Commission
+3 CFTC | Commodity Futures Trading Commission
+3 Office of Personnel Management | OPM
+3 General Services Administration | GSA
+3 National Archives | NARA
+3 Government Accountability Office | GAO
+3 Congressional Budget Office | CBO
+3 Office of Management and Budget | OMB
+3 USAID | US Agency for International Development
+3 DARPA | Defense Advanced Research Projects Agency
+3 National Science Foundation | NSF
+3 National Endowment for the Arts | NEA
+3 National Endowment for the Humanities | NEH
+3 Corporation for Public Broadcasting | CPB
+3 Tennessee Valley Authority | TVA
+3 Army Corps of Engineers | US Army Corps of Engineers
+3 National Guard
+3 US Army | Army
+3 US Navy | Navy
+3 US Air Force | Air Force
+3 US Marine Corps | Marines | Marine Corps
+3 Space Force | US Space Force
+3 NGA | National Geospatial-Intelligence Agency
+3 NRO | National Reconnaissance Office
+3 DIA | Defense Intelligence Agency
+3 Office of the Director of National Intelligence | ODNI
+3 National Security Council | NSC
+3 Cybersecurity and Infrastructure Security Agency | CISA
+3 US Citizenship and Immigration Services | USCIS
+3 Federal Highway Administration | FHWA
+3 Federal Railroad Administration | FRA
+3 Federal Transit Administration | FTA
+3 Federal Housing Administration | FHA
+3 Fannie Mae | Federal National Mortgage Association
+3 Freddie Mac | Federal Home Loan Mortgage Corporation
+3 Export-Import Bank | Ex-Im Bank
+3 Medicare | Centers for Medicare and Medicaid Services | CMS
+3 Indian Health Service
+3 Office of the Comptroller of the Currency | OCC
+3 National Institute of Standards and Technology | NIST
+3 National Cancer Institute
+3 Patent and Trademark Office | USPTO
+3 Copyright Office | US Copyright Office
+3 Food and Nutrition Service
+3 National Hurricane Center
+3 US Fish Commission
+3 National Park Police | US Park Police
+3 Capitol Police | US Capitol Police
+3 Supreme Court Police
+3 Office of Special Counsel
+3 Federal Mediation and Conciliation Service
+3 Selective Service | Selective Service System
+3 AmeriCorps
+3 Voice of America | VOA
+3 Federal Prison Industries | UNICOR
+3 Bonneville Power Administration
+3 Government Publishing Office | Government Printing Office | GPO
+3 Architect of the Capitol
+3 Botanic Garden | United States Botanic Garden
+4 Works Progress Administration | WPA
+4 Civilian Conservation Corps | CCC
+4 Atomic Energy Commission | AEC
+4 Interstate Commerce Commission | ICC
+4 Civil Aeronautics Board
+4 Immigration and Naturalization Service | INS
+4 Office of Strategic Services | OSS
+4 National Recovery Administration | NRA
+4 Freedmen's Bureau | Bureau of Refugees, Freedmen, and Abandoned Lands
+4 Bureau of Prohibition
+4 NACA | National Advisory Committee for Aeronautics
+4 Department of Health, Education, and Welfare | HEW
+4 Post Office Department
+4 War Department
+4 Resolution Trust Corporation
+6 US Lighthouse Service | Lighthouse Service | Lighthouse Board :: Once ran every US lighthouse and lightship. It began in 1789 with a law passed by the first Congress, and was folded into the Coast Guard in 1939.
+x ASIO | ASIS | AFP | ATO | Centrelink :: An Australian agency, not an American one.
+x MI5 | MI6 | Scotland Yard | GCHQ | KGB | Mossad :: A foreign agency, not an American one.
+x SHIELD | S.H.I.E.L.D. | Men in Black | Torchwood | Umbrella Corporation :: A made-up agency from the screen.
+x White House | Congress | Senate | Supreme Court | Capitol :: A branch or a building, not an agency.

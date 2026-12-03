@@ -1,0 +1,81 @@
+id: household-pests
+text: Name a pest that can get into your house.
+category: nature
+flavor: Something scuttles behind the fridge. In the old houses by the harbour, it is never only mice.
+rules: Any animal, bug or mould that commonly turns up as an unwanted guest in a home, shed or pantry.
+---
+1 Cockroach | Cockroaches | Roach | Roaches | Cockroch | Cockraoch | Cocroach | Cockie
+1 Mouse | Mice | House mouse | Mouses | Mous
+1 Rat | Rats | Black rat | Brown rat | Roof rat | Sewer rat | Ratt
+1 Ant | Ants | Sugar ant | Sugar ants | Black ants | Bull ants
+1 Termite | Termites | White ants | White ant | Termits | Termmite
+1 Spider | Spiders | Huntsman | Redback | Daddy long legs | Daddy longlegs | White-tail | Whitetail | Spyder
+1 Fly | Flies | House fly | Housefly | Blowfly | Blow fly | Blowie | Blowies | Fruit fly | Fruit flies
+1 Mosquito | Mosquitoes | Mosquitos | Mozzie | Mozzies | Mozzy | Mosquitto | Musquito
+1 Bed bug | Bed bugs | Bedbug | Bedbugs | Bedbugg
+1 Flea | Fleas | Cat flea | Dog flea | Flee | Flees
+2 Moth | Moths | Clothes moth | Pantry moth | Indian meal moth | Bogong moth
+2 Silverfish | Silver fish | Silverfishes | Silvefish
+2 Weevil | Weevils | Rice weevil | Flour weevil | Pantry weevil | Weavil
+2 Possum | Possums | Brushtail possum | Posum
+2 Bat | Bats
+2 Pigeon | Pigeons | Pidgeon | Myna | Indian myna | Mynah | Starling | Starlings | Sparrow | Sparrows
+2 Wasp | Wasps | European wasp | Paper wasp | Hornet | Hornets | Mud dauber
+2 Bee | Bees | Swarm of bees | Bee swarm
+2 Tick | Ticks | Paralysis tick | Dog tick
+2 Head lice | Lice | Louse | Nits | Headlice | Nit
+2 Dust mite | Dust mites | Mites | House dust mite
+2 Mould | Mold | Black mould | Black mold | Mildew | Mouldy | Moldy
+2 Carpet beetle | Carpet beetles | Carpet bug
+2 Gecko | Geckos | House gecko | Asian house gecko
+2 Snake | Snakes | Python | Carpet python | Brown snake | Eastern brown
+2 Slater | Slaters | Woodlouse | Woodlice | Pill bug | Roly-poly | Roly poly | Sowbug
+2 Earwig | Earwigs | Ear wig
+2 Centipede | Centipedes | House centipede | Millipede | Millipedes
+2 Cricket | Crickets | House cricket | Camel cricket | Cave cricket
+2 Gnat | Gnats | Fungus gnat | Fungus gnats | Midge | Midges
+2 Drain fly | Drain flies | Moth fly
+2 Squirrel | Squirrels | Raccoon | Racoon | Raccoons
+2 Snail | Snails | Slug | Slugs
+2 Frog | Frogs | Cane toad | Toad | Toads
+2 Borer | Borers | Furniture beetle | Woodworm | Wood worm | Powderpost beetle
+2 Stink bug | Stink bugs | Stinkbug | Shield bug
+2 Ladybird | Ladybirds | Ladybug | Ladybugs | Asian lady beetle
+2 Bird lice | Bird mites | Bird mite
+2 Scabies mite | Scabies
+2 Fox | Foxes | Urban fox
+2 Feral cat | Stray cat | Stray cats | Feral cats
+2 Seagull | Seagulls | Gull | Gulls
+3 German cockroach | American cockroach | Oriental cockroach | Australian cockroach | Brown-banded cockroach | Smokybrown cockroach
+3 Argentine ant | Coastal brown ant | Fire ant | Red imported fire ant | Pharaoh ant | Carpenter ant | Ghost ant | Odorous house ant
+3 Drywood termite | Subterranean termite | Coptotermes
+3 Grain borer | Lesser grain borer | Sawtoothed grain beetle | Saw-toothed grain beetle
+3 Flour beetle | Red flour beetle | Confused flour beetle | Mealworm | Mealworms
+3 Cigarette beetle | Drugstore beetle | Biscuit beetle | Bread beetle
+3 Larder beetle | Hide beetle | Spider beetle
+3 Booklice | Book louse | Booklouse | Psocid | Barklice
+3 Firebrat | Firebrats
+3 Springtail | Springtails
+3 Thrips | Thunderbug | Thunderbugs
+3 Clover mite | Clover mites
+3 Flour mite | Grain mite | Cheese mite
+3 Webbing clothes moth | Case-bearing clothes moth | Brown house moth
+3 Cluster fly | Cluster flies | Lesser house fly
+3 Phorid fly | Scuttle fly | Humpbacked fly
+3 Box elder bug | Boxelder bug
+3 Brown marmorated stink bug | Marmorated stink bug
+3 Black widow | Brown recluse | Hobo spider | Wolf spider | Funnel-web | Funnel web | Black house spider
+3 Yellowjacket | Yellow jacket
+3 Mason bee | Carpenter bee | Carpenter bees
+3 Antechinus | Antechinuses | Marsupial mouse
+3 Bush rat | Water rat | Rakali
+3 Mole | Moles | Vole | Voles
+3 Skunk | Skunks | Opossum | Opossums
+3 Groundhog | Woodchuck | Chipmunk | Chipmunks
+3 Dry rot | Wet rot | Rot | Serpula
+3 Bandicoot | Bandicoots
+3 Swallow | Swallows | Welcome swallow
+3 Monkey | Monkeys | Macaque | Macaques | Baboon | Baboons
+6 Deathwatch beetle | Death watch beetle :: Bores into old oak beams; on quiet nights the adults can be heard tapping their heads on the wood to find a mate.
+x Dog | Cat | Goldfish | Budgie | Guinea pig :: A pet, not a pest. At least, not usually.
+x Bug | Insect | Animal | Vermin | Pest :: Too general. Which one?

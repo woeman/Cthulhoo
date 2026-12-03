@@ -1,0 +1,519 @@
+# Name a company from the United Kingdom.
+
+Question id: `british-companies` · category: misc · source: `data/daily-more.json`
+
+Rules: Any company founded or headquartered in the UK, past or present, by its name or a famous brand of its own.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (485 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Rolls-Royce — Rolls | Rolls-Royce Motor Cars
+- BP — British Petroleum
+- Tesco — Tescos
+- Marks & Spencer — M&S | Marks & Sparks | Marks n Spencer
+- BBC — British Broadcasting Corporation | Beeb
+- British Airways — BA
+- Virgin — Virgin Group | Virgin Atlantic | Virgin Records
+- Cadbury — Cadburys | Cadberry
+- HSBC
+- Jaguar — Jaguar Land Rover | JLR | Jag
+- Land Rover — Range Rover
+
+### Tier 2: common (96)
+
+- Aston Martin — Aston
+- Bentley — Bently
+- McLaren — McClaren
+- Lotus — Lotus Cars
+- Mini
+- MG — Morris Garages
+- Morgan — Morgan Motor
+- Triumph — Triumph Motorcycles
+- Vauxhall — Vauxhal
+- Barclays — Barclays Bank
+- Lloyds — Lloyds Bank
+- NatWest — National Westminster
+- Royal Bank of Scotland — RBS
+- Standard Chartered
+- Prudential — Pru
+- Aviva — Norwich Union
+- Legal & General
+- Lloyd's of London
+- London Stock Exchange — LSE
+- Shell — Shell plc | Royal Dutch Shell
+- Unilever — Lever Brothers
+- GSK — GlaxoSmithKline | Glaxo
+- AstraZeneca
+- Reckitt — Reckitt Benckiser | Dettol
+- Diageo
+- BAE Systems — British Aerospace | BAE
+- Vodafone — Vodaphone
+- BT — British Telecom | British Telecommunications
+- Sky — BSkyB
+- ITV
+- Channel 4
+- Royal Mail
+- Sainsbury's — Sainsbury
+- Asda
+- Morrisons
+- Waitrose — John Lewis | John Lewis Partnership
+- Boots — Boots the Chemist
+- Superdrug
+- WHSmith
+- Waterstones
+- Argos
+- Currys — Currys PC World | Dixons
+- Primark — Associated British Foods | ABF
+- Next
+- Burberry — Burbery
+- Mulberry
+- Paul Smith
+- Ted Baker
+- Barbour
+- Hunter — Hunter Boots
+- Dr. Martens — Doc Martens | Docs | DMs
+- Clarks — Clarks Shoes
+- Reebok — J.W. Foster and Sons
+- Umbro
+- Admiral
+- Fred Perry
+- Ben Sherman
+- Superdry
+- Jack Wills
+- Topshop
+- Selfridges
+- Harrods
+- Twinings
+- PG Tips
+- McVitie's — McVitie
+- Walkers — Walkers Crisps
+- Marmite
+- HP Sauce
+- Ribena
+- Lucozade
+- Irn-Bru — Barr | AG Barr
+- Innocent — Innocent Drinks
+- Gordon's
+- Johnnie Walker — Johnny Walker
+- Greggs
+- Pret A Manger — Pret
+- Costa Coffee — Costa
+- Wagamama
+- Pizza Express
+- Dyson
+- Raleigh
+- Brompton
+- Games Workshop — Warhammer
+- Penguin Books — Penguin
+- Aardman — Aardman Animations
+- Wedgwood
+- Lush
+- The Body Shop
+- JCB — J.C. Bamford
+- Rio Tinto
+- easyJet
+- Poundland
+- Iceland — Iceland Foods
+- JD Sports — JD
+- Sports Direct — Frasers Group | Frasers
+- Walkers Shortbread
+
+### Tier 3: known to fans (371)
+
+- Guinness
+- ASOS
+- Boohoo
+- Liberty — Liberty London
+- Fortnum & Mason — Fortnums
+- Yorkshire Tea — Taylors of Harrogate
+- Tetley
+- Typhoo
+- Bisto
+- Branston
+- Colman's
+- Bird's — Bird's Custard
+- Tate & Lyle — Lyle's Golden Syrup
+- Robinsons
+- Vimto
+- Fever-Tree
+- Tanqueray
+- Bombay Sapphire
+- Beefeater
+- Hendrick's
+- Pimm's
+- Glenfiddich
+- Wetherspoon — JD Wetherspoon | Spoons
+- Whitbread — Premier Inn
+- Arm — ARM Holdings
+- Raspberry Pi
+- Sinclair — Sinclair Research | ZX Spectrum
+- Acorn — Acorn Computers | BBC Micro
+- Amstrad
+- Psion
+- Deliveroo
+- Ocado
+- Revolut
+- Monzo
+- Wise — TransferWise
+- Skyscanner
+- Rightmove
+- Just Eat — Just Eat Takeaway
+- DeepMind — Google DeepMind
+- Rockstar North — DMA Design
+- Rare — Rare Ltd
+- Codemasters
+- Sports Interactive
+- Frontier — Frontier Developments
+- Hornby
+- Meccano
+- Airfix
+- Corgi
+- Matchbox — Lesney
+- Waddingtons
+- Mamas & Papas
+- Bloomsbury
+- Pearson
+- Oxford University Press — OUP
+- Cambridge University Press — CUP
+- The Economist
+- The Guardian — Guardian Media Group
+- The Times — The Sunday Times
+- Financial Times — FT
+- Reuters
+- Daily Mail — DMGT
+- EMI
+- Marshall — Marshall Amplification
+- Vox
+- Orange Amplification — Orange Amps
+- Bowers & Wilkins — B&W
+- KEF
+- Naim
+- Cambridge Audio
+- Royal Doulton
+- Denby
+- Portmeirion
+- Emma Bridgewater
+- Cath Kidston
+- Laura Ashley
+- Habitat
+- Molton Brown
+- Jo Malone
+- Penhaligon's
+- Rimmel
+- Charlotte Tilbury
+- Rolex — Wilsdorf and Davis
+- Bremont
+- Smiths — Smiths Group
+- Wilkinson Sword
+- Anglo American
+- Centrica — British Gas
+- National Grid
+- SSE
+- Octopus Energy — Octopus
+- Thames Water
+- Network Rail
+- Jet2 — Jet2holidays
+- Virgin Trains
+- Stagecoach
+- FirstGroup — First Bus
+- Arriva
+- National Express
+- Thomas Cook
+- P&O — P&O Ferries | Peninsular and Oriental
+- Cunard
+- Kwik Fit
+- Halfords
+- Wickes
+- B&Q
+- Homebase
+- Screwfix
+- Kingfisher plc — Kingfisher
+- Co-op — The Co-operative | Co-operative Group
+- Holland & Barrett
+- House of Fraser
+- Debenhams
+- BHS — British Home Stores
+- Woolworths — Woolies
+- Mothercare
+- HMV
+- Hamleys
+- Mappin & Webb
+- Asprey
+- Garrard
+- Graff
+- De Beers
+- Jaeger
+- Aquascutum
+- Gieves & Hawkes
+- Hackett
+- Boden
+- White Stuff
+- FatFace
+- Joules
+- Hobbs
+- Whistles
+- Reiss
+- AllSaints
+- Karen Millen
+- Monsoon — Accessorize
+- New Look
+- River Island
+- Matalan
+- Peacocks
+- George at Asda — George
+- Rapha
+- Belstaff
+- Lyle & Scott
+- Pringle of Scotland — Pringle
+- Johnstons of Elgin
+- Harris Tweed
+- Church's
+- Crockett & Jones
+- Loake
+- Grenson
+- Alexander McQueen
+- Vivienne Westwood
+- Stella McCartney
+- Victoria Beckham
+- Anya Hindmarch
+- Smythson
+- Wilkin & Sons — Tiptree
+- Hartley's
+- Robertson's
+- Rowntree's — Rowntree
+- Terry's — Terry's Chocolate Orange
+- Thorntons
+- Green & Black's
+- Bassett's — Liquorice Allsorts
+- Maynards
+- Fox's — Fox's Biscuits
+- Jacob's
+- Tunnock's
+- Mr Kipling
+- Warburtons
+- Hovis
+- Kingsmill
+- Quorn
+- Linda McCartney Foods
+- Bernard Matthews
+- Richmond Sausages — Richmond
+- Ginsters
+- Hula Hoops — KP Snacks | KP
+- Monster Munch
+- Quavers
+- Wotsits
+- Skips
+- Scampi Fries
+- Tyrrells
+- Fentimans
+- Britvic
+- Schweppes
+- Bulmers
+- Strongbow
+- Thatchers
+- Fuller's
+- Greene King
+- Bass — Bass Brewery
+- Newcastle Brown Ale — Newcastle Brown
+- BrewDog
+- Old Speckled Hen
+- Boddingtons
+- Tennent's
+- Glenlivet
+- Macallan
+- Laphroaig
+- Talisker
+- Lagavulin
+- Glenmorangie
+- Famous Grouse
+- Bell's — Bells Whisky
+- Chivas Regal — Chivas
+- Ballantine's
+- Dewar's
+- East India Company — Honourable East India Company | EIC
+- Hudson's Bay Company — HBC
+- Lloyd's Register
+- Bank of England
+- Coutts
+- Hoare & Co — C. Hoare & Co
+- Child & Co
+- Schroders
+- N M Rothschild & Sons — Rothschild
+- Barings — Barings Bank
+- Hargreaves Lansdown
+- Nationwide — Nationwide Building Society
+- Halifax
+- Abbey National
+- TSB
+- Metro Bank
+- Starling — Starling Bank
+- Virgin Money
+- Admiral Group
+- Direct Line
+- Hiscox
+- RSA Insurance
+- Phoenix Group
+- Experian
+- RELX — Reed Elsevier
+- WPP
+- Sage — Sage Group
+- Autonomy
+- Darktrace
+- Imagination Technologies
+- Graphcore
+- Wolfson Microelectronics
+- Ferranti
+- Marconi
+- GEC — General Electric Company
+- Plessey
+- ICL — International Computers Limited
+- Lyons — J. Lyons | LEO computer
+- Leyland — British Leyland
+- Austin
+- Morris
+- Rover
+- Hillman
+- Humber
+- Sunbeam
+- Riley
+- Wolseley
+- Reliant
+- TVR
+- Caterham
+- Ariel
+- Noble
+- Ginetta
+- Bristol Cars
+- AC Cars
+- Jensen
+- De Havilland
+- Supermarine
+- Hawker — Hawker Siddeley
+- Avro
+- Vickers
+- Short Brothers — Shorts
+- Westland
+- Bristol Aeroplane Company
+- Handley Page
+- Sopwith
+- Norton
+- BSA — Birmingham Small Arms
+- Royal Enfield
+- Brough Superior
+- Vincent — Vincent HRD
+- Matchless
+- Velocette
+- Moulton
+- Pashley
+- Dawes
+- Boardman
+- Hope — Hope Technology
+- Sunspel
+- John Smedley
+- Turnbull & Asser
+- Charles Tyrwhitt
+- Thomas Pink
+- Hawes & Curtis
+- Lock & Co — Lock & Co Hatters
+- Swaine Adeney Brigg
+- Brigg — Brigg umbrellas
+- Fox Umbrellas
+- Globe-Trotter
+- Ettinger
+- Tanner Krolle
+- Halcyon Days
+- Spode
+- Minton
+- Royal Crown Derby
+- Royal Worcester
+- Moorcroft
+- Burleigh
+- Aga
+- Rayburn
+- Morphy Richards
+- Russell Hobbs
+- Kenwood — Kenwood Chef
+- Swan
+- Vax
+- Henry — Numatic | Henry Hoover
+- Hotpoint
+- Belling
+- Stannah
+- Ronseal
+- Dulux — ICI | Imperial Chemical Industries
+- Farrow & Ball
+- Crown Paints — Crown
+- Pilkington
+- Tarmac
+- Balfour Beatty
+- Laing O'Rourke
+- Taylor Wimpey — Wimpey
+- Barratt — Barratt Homes
+- Persimmon
+- Berkeley Group
+- British Land
+- Land Securities — Landsec
+- Savills
+- Knight Frank
+- Foxtons
+- Zoopla
+- Auto Trader
+- Moneysupermarket
+- Compare the Market
+- Confused.com
+- Gumtree
+- Moonpig
+- Funky Pigeon
+- Hotel Chocolat
+- Charbonnel et Walker
+- Montezuma's
+- Whittard — Whittard of Chelsea
+- Clipper — Clipper Teas
+- Pukka — Pukka Herbs
+- Teapigs
+- Ringtons
+- Bettys — Bettys and Taylors
+- Patisserie Valerie
+- Leon
+- Itsu
+- Wasabi
+- Yo! Sushi
+- Byron
+- GBK — Gourmet Burger Kitchen
+- Prezzo
+- Zizzi
+- ASK Italian
+- Bella Italia
+- Harvester
+- Toby Carvery
+- Little Chef
+- Wimpy
+- Upper Crust
+- Caffè Nero
+- Black Sheep Coffee
+
+### Tier 4: obscure (6)
+
+- Whitechapel Bell Foundry
+- John Brooke & Sons
+- Royal Mint
+- Berry Bros. & Rudd — Berry Bros
+- Floris
+- James Smith & Sons — James Smith umbrellas
+
+### Tier 6: rare jackpots (1)
+
+- Shepherd Neame — Shepherd Neame Brewery
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Heinz | Kellogg's | Coca-Cola | McDonald's — "An American company, not a British one."
+- Nestlé | Lindt | Swatch — "A Swiss company, not a British one."
+- Britain | England | London | Plc | Limited | Ltd — "A place or a word on a company name. Which company?"

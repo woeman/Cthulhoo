@@ -1,0 +1,100 @@
+id: camera-brands
+text: Name a brand of camera.
+category: misc
+flavor: A flash goes off in the black water, just once. Nobody down here has ever seen the photo it took.
+rules: Any company or brand that makes or made cameras, film, digital, video, action or instant, past or present.
+---
+1 Canon | Cannon | Canon EOS
+1 Nikon | Nikkon | Nickon
+1 Sony | Sony Alpha | Soni
+1 Kodak | Kodac | Eastman Kodak | Kodak Brownie
+1 Polaroid | Polariod | Polaroid camera
+1 Fujifilm | Fuji | Fuji Film | Fujiflim | Instax
+1 GoPro | Go Pro | GoPro Hero
+1 Olympus | Olimpus | OM System
+1 Panasonic | Lumix | Panasonic Lumix
+1 Leica | Lieca | Leika
+2 Pentax | Asahi Pentax
+2 Hasselblad | Haselblad | Hassleblad
+2 Minolta | Konica Minolta
+2 Konica
+2 Ricoh | Rico
+2 Sigma
+2 Samsung | Samsung camera
+2 Casio | Casio Exilim
+2 DJI | DJI Osmo
+2 Insta360 | Insta 360
+2 Blackmagic | Blackmagic Design
+2 RED | Red Digital Cinema
+2 Arri | ARRI
+2 Phase One
+2 Mamiya
+2 Bronica | Zenza Bronica
+2 Rollei | Rolleiflex | Rollei camera
+2 Zeiss | Carl Zeiss | Zeiss Ikon
+2 Contax
+2 Yashica
+2 Voigtländer | Voigtlander
+2 Lomography | Lomo | LC-A
+2 Holga
+2 Diana
+2 Agfa | Agfa camera
+2 Praktica
+2 Zenit
+2 Kiev
+2 Lubitel
+2 Fed
+2 Chinon
+2 Cosina
+2 Vivitar
+2 Kyocera
+2 Sinar
+2 Linhof
+2 Graflex | Speed Graphic
+2 Argus
+2 Bell & Howell | Bell and Howell
+2 Bolex
+4 Beaulieu
+3 Ilford
+3 Exakta | Ihagee
+4 Topcon
+4 Petri
+4 Miranda
+4 Ansco
+4 Fujica
+4 Kowa
+4 Plaubel
+4 Horseman
+4 Wista
+4 Ebony
+4 Chamonix
+4 Intrepid
+4 Shen Hao
+4 Fotoman
+4 Widelux
+4 Pentacon
+4 Ensign
+4 Halina
+3 Sony Handycam | Handycam
+3 JVC | JVC camcorder
+3 Hitachi
+3 Sharp | Sharp Viewcam
+3 Flip | Flip Video
+3 Akaso
+3 Yi | YI Technology
+3 SJCam
+3 Garmin VIRB | VIRB
+3 Wyze
+3 Arlo
+3 Logitech | Logitech webcam
+3 Polaroid Originals | Impossible Project
+4 Pixii
+4 Minox
+4 Tessina
+4 Edixa
+4 Balda
+4 Welta
+6 Giroux | Alphonse Giroux :: In 1839 this Paris firm sold the first camera made for sale to the public, built to Louis Daguerre's design.
+x iPhone | Google Pixel | Pixel | Galaxy | Smartphone :: A phone, not a camera brand. Nice photos though.
+x Lens | Tripod | Flash | Film | SLR | DSLR | Mirrorless | Selfie stick :: A part or a type of camera, not a brand.
+x Instagram | Snapchat | Photoshop :: An app, not a camera.

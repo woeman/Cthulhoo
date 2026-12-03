@@ -1,0 +1,401 @@
+# Name a company from Italy.
+
+Question id: `italian-companies` · category: misc · source: `data/daily-more.json`
+
+Rules: Any company founded or headquartered in Italy, past or present, by its name or a famous brand of its own.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (367 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Ferrari — Ferarri | Ferrarri | Farrari
+- Lamborghini — Lambo | Lamborgini | Lamborghinni | Lamborgheni
+- Fiat — Fiatt
+- Gucci — Guchi | Guccy
+- Prada — Pradda
+- Armani — Giorgio Armani | Emporio Armani | Armani Exchange
+- Ferrero — Nutella | Ferrero Rocher | Kinder | Ferero | Nutela | Kinder Surprise | Tic Tac
+- Barilla — Barila | Barrilla
+- Maserati — Masserati | Maseratti
+- Versace — Versachi | Versache | Gianni Versace
+
+### Tier 2: common (60)
+
+- Alfa Romeo — Alfa | Alpha Romeo | Alfa Romero
+- Lancia — Lanchia
+- Ducati — Ducatti
+- Vespa — Piaggio | Vesper
+- Aprilia — Aprillia
+- Moto Guzzi — Guzzi
+- MV Agusta — Agusta
+- Pirelli — Pirreli | Pirelly
+- Benetton — United Colors of Benetton | Beneton
+- Dolce & Gabbana — D&G | Dolce Gabbana
+- Valentino — Valentino Garavani
+- Fendi — Fendy
+- Bottega Veneta — Bottega
+- Salvatore Ferragamo — Ferragamo
+- Moschino
+- Missoni
+- Bulgari — Bvlgari
+- Diesel — Diesel Jeans
+- Fila
+- Kappa
+- Lotto
+- Diadora
+- Ellesse
+- Superga
+- Geox
+- Moncler
+- Stone Island
+- Max Mara
+- Miu Miu
+- Luxottica — Ray-Ban | Oakley
+- Lavazza — Lavazza Coffee
+- Illy — illycaffè
+- Segafredo
+- Kimbo
+- Bialetti — Moka pot
+- De'Longhi
+- Smeg
+- Gaggia
+- Saeco
+- Alessi
+- Olivetti — Olivetti typewriter
+- San Pellegrino — S.Pellegrino
+- Campari
+- Aperol
+- Martini — Martini & Rossi
+- Cinzano
+- Disaronno
+- Peroni — Birra Peroni
+- Moretti — Birra Moretti
+- Nastro Azzurro
+- Galbani
+- Parmalat
+- Granarolo
+- Mutti
+- Cirio
+- De Cecco
+- Buitoni
+- Rummo
+- Garofalo
+- Rana — Giovanni Rana
+
+### Tier 3: known to fans (286)
+
+- Perugina — Baci
+- Bauli
+- Balocco
+- Mulino Bianco
+- Loacker
+- Motta
+- Algida
+- Eni — Agip
+- Enel
+- Leonardo — Finmeccanica
+- Fincantieri
+- Iveco
+- New Holland — CNH
+- Brembo
+- Magneti Marelli — Marelli
+- Pininfarina
+- Bertone
+- Italdesign — Giugiaro
+- Zagato
+- Abarth
+- Autobianchi
+- Innocenti
+- Bugatti Automobili — Bugatti
+- Pagani — Pagani Automobili
+- De Tomaso
+- Iso
+- Benelli
+- Bianchi
+- Pinarello
+- Colnago
+- Campagnolo
+- Wilier — Wilier Triestina
+- De Rosa
+- Cinelli
+- Selle Italia
+- Castelli
+- Alitalia
+- ITA Airways — ITA
+- Trenitalia
+- Italo
+- Poste Italiane
+- UniCredit
+- Intesa Sanpaolo — Intesa
+- Monte dei Paschi di Siena — Monte dei Paschi | MPS
+- Generali — Assicurazioni Generali
+- Mediobanca
+- Telecom Italia — TIM
+- Mediaset
+- RAI
+- Mondadori
+- Feltrinelli
+- Corriere della Sera
+- La Gazzetta dello Sport — Gazzetta
+- Ricordi
+- Fabriano
+- Moleskine
+- FILA Giotto — Giotto | Das
+- Giochi Preziosi
+- Clementoni
+- Lisciani
+- Bburago
+- Liu Jo
+- Furla
+- Tod's — Hogan
+- Etro
+- Brioni
+- Zegna — Ermenegildo Zegna
+- Loro Piana
+- Brunello Cucinelli — Cucinelli
+- Kiton
+- Canali
+- Corneliani
+- Marni
+- Pucci — Emilio Pucci
+- Roberto Cavalli — Cavalli
+- Trussardi
+- Blumarine
+- Golden Goose
+- Off-White
+- Calzedonia — Intimissimi | Tezenis
+- OVS
+- Sisley
+- Pinko
+- Patrizia Pepe
+- Twinset
+- Replay
+- Carrera
+- Persol
+- Safilo
+- Marcolin
+- Panerai
+- Breil
+- Pomellato
+- Damiani
+- Buccellati
+- Acqua di Parma
+- Kiko — Kiko Milano
+- Collistar
+- Intercos
+- Diego Dalla Palma
+- Borghese
+- Kartell
+- Cassina
+- B&B Italia
+- Natuzzi
+- Poltrona Frau
+- Molteni
+- Flos
+- Artemide
+- Foscarini
+- Magis
+- Bormioli Rocco
+- Lagostina
+- Ballarini
+- Tescoma
+- Guzzini
+- Candy
+- Indesit
+- Ariston
+- Zanussi
+- Riello
+- AgustaWestland
+- Piaggio Aerospace
+- Avio
+- Ansaldo
+- Atlantia — Mundys
+- Autogrill — Avolta
+- Esselunga
+- Coop Italia
+- Conad
+- Eataly
+- Rinascente — La Rinascente
+- Prénatal
+- Unieuro
+- Edizione
+- Exor
+- Fiat Chrysler — FCA
+- Lamborghini Trattori
+- Same Deutz-Fahr — SDF
+- Landini
+- Antonio Carraro
+- Goldoni
+- BCS
+- Carpigiani
+- Faema
+- La Marzocco
+- Rancilio
+- Nuova Simonelli
+- Rocket Espresso
+- Menabrea
+- Ichnusa
+- Forst
+- Birra Messina
+- Sanbittèr
+- Crodino
+- Chinotto Neri — Neri
+- Lurisia
+- Acqua Panna — Panna
+- Ferrarelle
+- Levissima
+- Galvanina
+- Strega
+- Amaro Montenegro — Montenegro
+- Averna
+- Fernet-Branca — Branca
+- Ramazzotti
+- Limoncello di Capri
+- Nardini
+- Antinori — Marchesi Antinori
+- Frescobaldi
+- Gaja
+- Sassicaia — Tenuta San Guido
+- Ornellaia
+- Banfi — Castello Banfi
+- Zonin
+- Cantine Riunite — Riunite
+- Mionetto
+- Bellavista
+- Ca' del Bosco
+- Grana Padano — Consorzio Grana Padano
+- Parmigiano Reggiano — Consorzio Parmigiano
+- Beretta Salumi — Fratelli Beretta
+- Rovagnati
+- Citterio
+- Novi
+- Venchi
+- Caffarel
+- Amedei
+- Domori
+- Elah Dufour
+- Fabbri — Fabbri 1905
+- Sperlari
+- Divella
+- La Molisana
+- Voiello
+- Agnesi
+- Sacla
+- Star — Star Doppio Brodo
+- Pomì
+- Annalisa
+- Colavita
+- Bertolli
+- Carapelli
+- Monini
+- Filippo Berio
+- Sasso
+- Ferrari Trento — Ferrari Spumante
+- Pastiglie Leone — Leone
+- Golia
+- Big Babol — Brooklyn
+- Perfetti Van Melle — Perfetti | Vigorsol
+- Dallara
+- Minardi
+- AGV
+- Dainese
+- Alpinestars
+- Nolan
+- Tecnica
+- Nordica
+- Scarpa
+- La Sportiva
+- Dolomite
+- Vibram
+- Kask
+- Cressi
+- Mares
+- Technisub
+- Arena — Arena swimwear
+- Slam
+- Riva — Riva yachts
+- Azimut — Azimut Benetti
+- Ferretti
+- Sanlorenzo
+- Perini Navi
+- Costa Cruises — Costa Crociere | Costa
+- Grimaldi
+- Tirrenia
+- Moby Lines — Moby
+- Telepass
+- Satispay
+- Yoox
+- Bending Spoons
+- Prysmian
+- Datalogic
+- Ansaldo Energia
+- Saipem
+- Snam
+- Terna
+- A2A
+- Edison
+- Erg
+- Italcementi
+- Buzzi
+- Mapei
+- Marazzi
+- Florim
+- Webuild — Salini Impregilo
+- Recordati
+- Menarini
+- Chiesi
+- Zambon
+- Angelini
+- DiaSorin
+- Bracco
+- Mediolanum — Banca Mediolanum
+- Fineco — FinecoBank
+- Banco BPM
+- BPER
+- Unipol — UnipolSai
+- Borsa Italiana
+- Cinecittà
+- Lux Vide
+- La Repubblica
+- La Stampa
+- Il Sole 24 Ore
+- Bompiani
+- Einaudi
+- Rizzoli
+- Adelphi
+- Panini — Panini stickers
+- Bonelli — Sergio Bonelli Editore
+- Lamborghini Calor
+- Fazioli
+- Farfisa
+- Eko
+- Bontempi
+
+### Tier 4: obscure (10)
+
+- Barovier & Toso — Barovier
+- Venini
+- Richard Ginori — Ginori
+- Rubelli
+- Officina Profumo-Farmaceutica di Santa Maria Novella — Santa Maria Novella
+- Amarelli
+- Isotta Fraschini
+- Itala
+- Ceirano
+- OM — Officine Meccaniche
+
+### Tier 6: rare jackpots (1)
+
+- Marinelli Bell Foundry — Pontificia Fonderia Marinelli | Marinelli
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Ferrari F40 | Testarossa | Huracán | Cinquecento — "A model, not the company. Which company made it?"
+- Chanel | Louis Vuitton | Hermès | Dior | Peugeot — "A French company, not an Italian one."
+- Italy | Rome | Milan | Pasta | Pizza | Espresso — "A place or a thing. Which company?"

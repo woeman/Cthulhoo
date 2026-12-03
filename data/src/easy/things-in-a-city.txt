@@ -1,0 +1,107 @@
+id: things-in-a-city
+text: Name something you might see in a big city.
+category: geography
+flavor: Towers, traffic and a million lights. The drowned cities down here are much quieter.
+rules: Any building, vehicle, person, place or object you would expect to see in a big city.
+---
+1 Skyscraper | Skyscrapers | Tall buildings | Tower | Towers | Skyscaper | Skyscrapper
+1 Cars | Car | Traffic | Traffic jam | Taxi | Taxis | Cab | Uber
+1 Bus | Buses | Busses | Bus stop | Double-decker
+1 Train | Trains | Train station | Subway | Underground | Metro | Tube | Railway station
+1 People | Crowds | Crowd | Pedestrians | Commuters | Tourists
+1 Shops | Shop | Stores | Shopping centre | Mall | Shopping mall | Department store
+1 Traffic lights | Traffic light | Stop lights | Lights | Pedestrian crossing | Crossing | Zebra crossing
+1 Roads | Road | Streets | Street | Footpath | Sidewalk | Pavement
+1 Park | Parks | Playground | Gardens | Botanic gardens
+1 Restaurants | Restaurant | Cafe | Cafes | Café | Coffee shop | Food court
+1 Apartments | Apartment | Flats | Units | Apartment block
+2 Office | Offices | Office building | Office block
+2 Bridge | Bridges | Harbour Bridge
+2 Hotel | Hotels
+2 Hospital | Hospitals
+2 School | Schools | University | Uni | TAFE
+2 Library | Libraries
+2 Museum | Museums | Art gallery | Gallery
+2 Cinema | Movie theatre | Movies | Theatre | Theater | Opera house
+2 Stadium | Stadiums | Sports ground | Arena
+2 Church | Cathedral | Mosque | Temple | Synagogue
+2 Statue | Statues | Monument | Fountain | Fountains
+2 Police | Police car | Police station | Police officer | Cops
+2 Ambulance | Fire truck | Fire engine | Fire station | Firefighters
+2 Tram | Trams | Light rail | Monorail | Cable car
+2 Bike | Bikes | Bicycle | Bike lane | Cyclists | E-scooter | Scooters
+2 Motorbike | Motorbikes | Motorcycle | Scooter
+2 Truck | Trucks | Delivery van | Van | Garbage truck | Bin truck
+2 Car park | Parking | Parking lot | Parking meter | Multi-storey car park
+2 Petrol station | Service station | Gas station
+2 Supermarket | Woolies | Coles | Aldi | Grocery store
+2 Bank | Banks | ATM | Cash machine
+2 Post office | Post box | Letterbox | Mailbox
+2 Street lights | Streetlights | Lamp posts | Lamp post
+2 Signs | Street signs | Billboards | Billboard | Advertising | Neon signs
+2 Bins | Rubbish bins | Bin | Trash can | Litter | Rubbish
+2 Pigeons | Pigeon | Seagulls | Ibis | Bin chickens | Rats | Crows
+2 Dogs | Dog walkers | Cats
+2 Trees | Street trees
+2 Bench | Benches | Park bench
+2 Market | Markets | Food market | Street stall | Food truck | Street food
+2 Airport | Planes | Helicopter
+2 Harbour | Port | Ferry | Ferries | Docks | Wharf
+2 River | Canal
+2 Beach | Waterfront | Promenade
+2 Lift | Elevator | Escalator | Escalators
+2 Stairs | Steps | Staircase
+2 Construction | Cranes | Crane | Building site | Roadworks | Scaffolding
+2 Noise | Horns | Sirens | Car horns | Busy
+2 Pollution | Smog | Smoke | Exhaust
+2 Graffiti | Street art | Murals
+2 Buskers | Busker | Street performer | Street musicians
+2 Shopping bags | Shoppers
+2 Phone box | Telephone booth
+2 Gym | Gyms
+2 Hairdresser | Barber | Salon
+2 Pharmacy | Chemist
+2 Doctor | Medical centre | Clinic
+2 Car wash | Mechanic | Garage
+2 Pub | Bar | Bars | Nightclub | Club
+2 Zoo | Aquarium
+2 Town hall | City hall | Council | Parliament | Parliament House | Courthouse | Court
+2 Clock tower | Clock | Big clock
+2 Tunnel | Tunnels | Motorway | Freeway | Highway | Overpass | Underpass
+2 Tollway | Toll | Toll road
+2 Footbridge | Pedestrian bridge
+2 Square | Plaza | Town square | Mall walk
+2 Chinatown | Little Italy | Laneways | Alleys | Lanes
+2 Skyline | City lights | Rooftop | Rooftops
+2 Observation deck | Lookout | Sky tower | Viewing deck
+2 Ferris wheel | Big wheel | Eye
+2 Wi-Fi | Phone towers | Power lines | Wires
+2 Drain | Drains | Gutter | Manhole | Sewer | Storm drain
+2 Taxi rank | Bus shelter | Bus lane
+2 Cycleway | Bike share | Hire bikes
+2 Security guard | Guard | Doorman
+2 Businesspeople | Suits | Office workers | Workers
+2 Cleaner | Street sweeper | Garbage collector
+2 Traffic warden | Parking inspector | Parking officer
+2 Newspaper stand | Newsagent | Newsstand
+2 Vending machine
+2 Playground | Skate park | Skatepark
+2 Sports field | Oval | Basketball court
+2 Swimming pool | Pool | Public pool
+3 Light show | Vivid
+3 Fireworks
+3 Parade | Festival | Protest | March
+3 Rickshaw | Pedicab | Tuk-tuk
+3 Smart car | Electric car charger | EV charger
+3 Hot dog stand | Kebab shop | Pizza shop | Fish and chip shop
+3 Bakery | Butcher | Florist | Bookshop | Toy shop
+3 Dry cleaner | Laundromat
+3 Pawn shop | Op shop | Charity shop
+3 Embassy | Consulate
+3 Stock exchange
+3 Water tower | Reservoir
+3 Gargoyles | Old buildings | Heritage buildings
+3 Green roof | Rooftop garden | Vertical garden
+3 Possums | Flying foxes | Bats
+6 Tank Stream | Sydney's Tank Stream :: The fresh stream that drew Sydney's first settlers to Sydney Cove now runs in a tunnel beneath the city's streets.
+x Cows | Tractor | Haystack | Barn :: That belongs on a farm in the country, not the big city.

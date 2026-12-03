@@ -1,0 +1,261 @@
+id: famous-universities
+text: Name a famous university.
+category: geography
+flavor: Old halls of learning line distant shores. None of them offer a degree in what lives down here.
+rules: Any real university or university-level institute, anywhere in the world, by its name or a common short name.
+---
+1 Harvard | Harvard University | Havard | Harverd
+1 Oxford | University of Oxford | Oxford University | Oxford Uni
+1 Cambridge | University of Cambridge | Cambridge University | Cambrige
+1 Yale | Yale University
+1 Stanford | Stanford University | Standford
+1 MIT | Massachusetts Institute of Technology
+1 Princeton | Princeton University
+1 University of Sydney | Sydney Uni | Sydney University | USyd | Usyd
+1 University of Melbourne | Melbourne Uni | Melbourne University | Unimelb
+1 Australian National University | ANU
+2 UNSW | University of New South Wales | UNSW Sydney
+2 Monash | Monash University
+2 University of Queensland | UQ
+2 University of Western Australia | UWA
+2 University of Adelaide | Adelaide Uni | Adelaide University
+2 Macquarie University | Macquarie | Macca Uni
+2 University of Technology Sydney | UTS
+2 University of Tasmania | UTAS
+2 RMIT | RMIT University | Royal Melbourne Institute of Technology
+2 QUT | Queensland University of Technology
+2 Deakin | Deakin University
+2 La Trobe | La Trobe University
+2 University of Newcastle | Newcastle Uni
+2 University of Wollongong | UOW
+2 Western Sydney University | WSU | UWS
+2 Griffith | Griffith University
+2 James Cook University | JCU
+2 Curtin | Curtin University
+2 Flinders | Flinders University
+2 Charles Darwin University | CDU
+2 Bond | Bond University
+2 University of Auckland | Auckland Uni
+2 University of Otago | Otago
+2 Columbia | Columbia University
+2 University of Chicago | UChicago
+2 UCLA | University of California, Los Angeles
+2 UC Berkeley | Berkeley | University of California, Berkeley | Cal
+2 Caltech | California Institute of Technology
+2 Cornell | Cornell University
+2 University of Pennsylvania | UPenn | Penn
+2 Brown | Brown University
+2 Dartmouth | Dartmouth College
+2 Johns Hopkins | Johns Hopkins University | John Hopkins
+2 Duke | Duke University
+2 Northwestern | Northwestern University
+2 NYU | New York University
+2 University of Michigan | Michigan
+2 Georgetown | Georgetown University
+2 Notre Dame | University of Notre Dame
+2 University of Texas | UT Austin
+2 USC | University of Southern California
+2 West Point | United States Military Academy
+2 Imperial College London | Imperial | Imperial College
+2 UCL | University College London
+2 LSE | London School of Economics
+2 King's College London | KCL | Kings College
+2 University of Edinburgh | Edinburgh Uni
+2 University of St Andrews | St Andrews
+2 University of Glasgow | Glasgow Uni
+2 Trinity College Dublin | Trinity | TCD
+2 University of Manchester | Manchester Uni
+2 Durham University | Durham
+2 University of Bristol | Bristol
+2 Open University | The Open University
+2 Sorbonne | Paris-Sorbonne | Sorbonne University | University of Paris
+2 Heidelberg University | Heidelberg | University of Heidelberg
+2 ETH Zurich | ETH | ETH Zürich
+2 University of Bologna | Bologna
+2 University of Salamanca | Salamanca
+2 University of Coimbra | Coimbra
+2 KU Leuven | Leuven | Louvain
+2 University of Amsterdam
+2 Leiden University | Leiden
+2 Karolinska Institute | Karolinska
+2 Uppsala University | Uppsala
+2 University of Copenhagen | Copenhagen
+2 University of Toronto | U of T | UofT
+2 McGill | McGill University
+2 University of British Columbia | UBC
+2 University of Tokyo | Todai | Tokyo University
+2 Kyoto University
+2 Peking University | Beida | PKU
+2 Tsinghua | Tsinghua University
+2 Fudan University | Fudan
+2 National University of Singapore | NUS
+2 Nanyang Technological University | NTU
+2 University of Hong Kong | HKU
+2 Seoul National University | SNU
+2 KAIST
+2 IIT | Indian Institutes of Technology | IIT Bombay | IIT Delhi
+2 University of Cape Town | UCT
+2 Al-Azhar University | Al-Azhar
+2 University of al-Qarawiyyin | Al-Qarawiyyin | Qarawiyyin
+2 Moscow State University | Lomonosov Moscow State University | MSU
+2 Technion
+2 Hebrew University of Jerusalem | Hebrew University
+2 Universidad de Buenos Aires | University of Buenos Aires | UBA
+2 University of São Paulo | USP | University of Sao Paulo
+2 UNAM | National Autonomous University of Mexico
+3 Charles Sturt University | CSU
+3 Southern Cross University | SCU
+3 University of New England | UNE
+3 University of the Sunshine Coast | UniSC | USC Sunshine Coast
+3 Federation University | Federation Uni
+3 Victoria University | VU
+3 Swinburne | Swinburne University
+3 Edith Cowan University | ECU
+3 Murdoch University | Murdoch
+3 Notre Dame Australia | University of Notre Dame Australia
+3 Australian Catholic University | ACU
+3 Central Queensland University | CQUniversity | CQU
+3 University of Southern Queensland | UniSQ | USQ
+3 University of Canberra | UC
+3 University of South Australia | UniSA
+3 Torrens University | Torrens
+3 Victoria University of Wellington | Te Herenga Waka
+3 University of Canterbury
+3 Massey University | Massey
+3 University of Waikato | Waikato
+3 Lincoln University
+3 AUT | Auckland University of Technology
+3 University of the South Pacific | USP Fiji
+3 University of Papua New Guinea | UPNG
+3 Rice University | Rice
+3 Vanderbilt | Vanderbilt University
+3 Emory | Emory University
+3 Carnegie Mellon | CMU
+3 Georgia Tech | Georgia Institute of Technology
+3 Purdue | Purdue University
+3 University of Washington | UW
+3 University of Wisconsin | UW-Madison
+3 University of Illinois | UIUC
+3 Ohio State | Ohio State University | OSU
+3 Penn State | Pennsylvania State University
+3 University of Florida | UF
+3 University of Virginia | UVA
+3 University of North Carolina | UNC
+3 Boston University | BU
+3 Boston College | BC
+3 Tufts | Tufts University
+3 Brandeis
+3 Howard University | Howard
+3 Spelman College | Spelman
+3 Juilliard | The Juilliard School
+3 Berklee | Berklee College of Music
+3 Naval Academy | Annapolis | US Naval Academy
+3 Air Force Academy
+3 Wellesley | Wellesley College
+3 Vassar | Vassar College
+3 Williams College
+3 Amherst College | Amherst
+3 Swarthmore
+3 University of Warwick | Warwick
+3 University of Leeds | Leeds
+3 University of Birmingham | Birmingham
+3 University of Nottingham | Nottingham
+3 University of Sheffield | Sheffield
+3 University of Southampton | Southampton
+3 University of Exeter | Exeter
+3 University of York | York
+3 Lancaster University | Lancaster
+3 Loughborough University | Loughborough
+3 University of Bath | Bath
+3 Cardiff University | Cardiff
+3 Aberystwyth University | Aberystwyth
+3 Queen's University Belfast | Queen's Belfast
+3 University of Aberdeen | Aberdeen
+3 Royal College of Art | RCA
+3 Central Saint Martins
+3 Goldsmiths
+3 SOAS
+3 Sciences Po
+3 École Polytechnique | Polytechnique
+3 École Normale Supérieure | ENS
+3 HEC Paris | HEC
+3 INSEAD
+3 LMU Munich | Ludwig Maximilian University
+3 Technical University of Munich | TUM
+3 Humboldt University | Humboldt
+3 Free University of Berlin | FU Berlin
+3 University of Göttingen | Göttingen
+3 University of Vienna
+3 Charles University | Charles University Prague
+3 Jagiellonian University | Jagiellonian
+3 University of Padua | Padua
+3 Sapienza | Sapienza University of Rome
+3 Bocconi | Bocconi University
+3 Politecnico di Milano | Polimi
+3 University of Barcelona
+3 Complutense University of Madrid | Complutense
+3 EPFL
+3 University of Geneva
+3 University of Zurich
+3 University of Oslo
+3 University of Helsinki
+3 Aalto University | Aalto
+3 Lund University | Lund
+3 Stockholm University
+3 Delft University of Technology | TU Delft | Delft
+3 University of Groningen | Groningen
+3 Utrecht University | Utrecht
+3 Ghent University | Ghent
+3 Saint Petersburg State University
+3 Istanbul University
+3 Boğaziçi University | Bogazici
+3 American University of Beirut | AUB
+3 Cairo University
+3 University of Tehran
+3 King Abdullah University of Science and Technology | KAUST
+3 Osaka University
+3 Tohoku University
+3 Keio University | Keio
+3 Waseda University | Waseda
+3 Yonsei University | Yonsei
+3 Korea University
+3 Zhejiang University
+3 Shanghai Jiao Tong University | SJTU
+3 Nanjing University
+3 Chinese University of Hong Kong | CUHK
+3 HKUST
+3 National Taiwan University | NTU Taiwan
+3 University of Malaya
+3 Chulalongkorn University | Chulalongkorn
+3 University of the Philippines | UP Diliman
+3 University of Indonesia
+3 Delhi University | University of Delhi
+3 Jawaharlal Nehru University | JNU
+3 IISc | Indian Institute of Science
+3 IIM | Indian Institutes of Management
+3 Nalanda | Nalanda University
+3 University of Dhaka
+3 University of Witwatersrand | Wits
+3 Stellenbosch University | Stellenbosch
+3 Makerere University | Makerere
+3 University of Nairobi
+3 University of Ibadan
+3 University of Lagos | UNILAG
+3 University of Ghana
+3 University of Chile
+3 Pontifical Catholic University of Chile | PUC
+3 University of the Andes | Uniandes
+3 National University of Colombia
+3 University of San Marcos | San Marcos
+3 University of Havana
+3 University of the West Indies | UWI
+3 McMaster University | McMaster
+3 Queen's University | Queen's
+3 University of Waterloo | Waterloo
+3 Université de Montréal
+3 Université Laval | Laval
+3 University of Alberta
+5 University of Timbuktu | Sankore | Sankore Madrasah
+6 Taxila | Takshashila :: An ancient centre of learning in what is now Pakistan, where students came to study medicine, law and more over 2,000 years ago.
+x Hogwarts | Starfleet Academy :: A famous school of learning, but only in fiction.
+x High school | Primary school | TAFE :: A place to learn, but not a university.

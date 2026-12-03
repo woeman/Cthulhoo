@@ -1,0 +1,135 @@
+id: guitar-brands
+text: Name a brand of guitar.
+category: culture
+flavor: Six strings, rusted but in tune. On quiet nights a chord drifts up from the wreck of an old music shop.
+rules: Any company or brand that makes or made guitars or basses, acoustic or electric, past or present.
+---
+1 Fender | Fender Stratocaster | Fender Telecaster | Fendor
+1 Gibson | Gibson Les Paul | Gibbson | Gibsen
+1 Yamaha | Yamahah
+1 Ibanez | Ibanes | Ibanez Guitars | Ibaniz
+1 Martin | C.F. Martin | Martin Guitars | CF Martin
+1 Taylor | Taylor Guitars
+1 Epiphone | Epiphone Guitars | Epifone
+1 Squier | Squire | Squier by Fender
+1 Maton | Maton Guitars | Mayton
+1 Gretsch | Gretch | Gretsh
+2 Rickenbacker | Rickenbacher | Rickenbaker | Rickenbacker bass
+2 PRS | Paul Reed Smith
+2 ESP | ESP Guitars | LTD
+2 Jackson | Jackson Guitars
+2 Schecter | Schechter | Shecter
+2 Washburn
+2 Takamine | Takamini
+2 Cort | Cort Guitars
+2 Ovation
+2 Guild | Guild Guitars
+2 Dean | Dean Guitars
+2 Charvel
+2 Music Man | Ernie Ball Music Man | Musicman | Sterling by Music Man
+2 Cole Clark
+2 Godin
+2 Seagull | Seagull Guitars
+2 Höfner | Hofner | Hofner Violin Bass
+2 Danelectro
+2 Kramer
+2 BC Rich | B.C. Rich
+2 Steinberger
+2 Peavey
+2 Hagstrom
+2 Burns | Burns London
+2 Vox
+2 Silvertone
+2 Harmony
+2 Kay
+2 Teisco
+2 Supro
+2 National | National Reso-Phonic
+2 Dobro
+2 Alvarez
+2 Eastman
+2 Lowden
+2 Furch
+2 Breedlove
+2 Collings
+2 Santa Cruz Guitar Company | Santa Cruz
+2 Larrivée | Larrivee
+3 Simon & Patrick
+3 Norman
+3 Art & Lutherie
+3 Recording King
+3 Gold Tone
+3 Sire
+3 Harley Benton
+3 Donner
+3 Aria | Aria Pro II
+3 Tokai
+3 Greco
+3 Fernandes
+4 Burny
+4 Edwards
+4 Grass Roots
+4 Navigator
+4 Bacchus
+4 Morris
+3 K. Yairi | K Yairi
+3 Sigma | Sigma Guitars
+3 Chapman | Chapman Guitars
+3 Strandberg | .strandberg*
+3 Kiesel | Carvin
+3 Suhr
+3 Tom Anderson | Anderson
+3 James Tyler
+3 G&L
+3 Reverend
+3 Duesenberg
+3 Framus
+3 Warwick
+3 Spector
+3 Fodera
+3 Sadowsky
+3 Lakland
+3 Alembic
+4 MTD
+4 Ken Smith
+4 Status | Status Graphite
+3 Ampeg
+3 Hamer
+3 Heritage | Heritage Guitars
+3 D'Angelico | DAngelico
+3 Benedetto
+3 Ramírez | Ramirez | José Ramírez
+3 Cordoba | Córdoba
+3 Alhambra
+4 Admira
+3 Valencia
+4 Katoh
+4 Hanika
+4 Kremona
+4 Esteve
+4 Prudencio Saez
+3 Manuel Rodríguez | Manuel Rodriguez
+3 Selmer | Selmer-Maccaferri | Maccaferri
+3 Vintage | Vintage Guitars
+3 Jay Turser
+3 Brian May Guitars | BMG
+3 Ozark
+3 Stagg
+4 Mosrite
+4 Coral
+4 Airline
+4 Valco
+4 Univox
+4 Ventura
+4 Kawai
+4 Guyatone
+4 Hondo
+4 Matsumoku
+4 Westone
+4 Electra
+3 Parker
+3 Ormsby | Ormsby Guitars
+6 Lyon & Healy | Lyon and Healy :: A Chicago firm best known for its concert harps. In the 1880s it launched the Washburn brand of guitars and mandolins.
+x Stratocaster | Strat | Telecaster | Tele | Les Paul | SG | Flying V | Jazzmaster | Explorer :: A guitar model. Which brand makes it?
+x Marshall | Orange | Boss | Mesa Boogie :: An amp or effects maker. Which guitar brand?
+x Guitar | Ukulele | Bass | Electric guitar | Acoustic guitar | Banjo | Plectrum | Pick :: An instrument or a part. Which brand?

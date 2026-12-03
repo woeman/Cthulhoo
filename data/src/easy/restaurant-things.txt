@@ -1,0 +1,70 @@
+id: restaurant-things
+text: Name something you might find or see in a restaurant.
+category: misc
+flavor: A table for one, set for a guest who never arrives. The waiter has held that menu for a century.
+rules: Anything you would find, use or see in a restaurant, cafe or bistro, by its everyday name.
+---
+1 Table | Tables | Tabel | Dining table
+1 Chair | Chairs | Seats | Seat | Booth | Booths | Bench | Highchair | High chair | Bar stool | Stools
+1 Menu | Menus | Menue | Specials board | Blackboard menu | Wine list | Drinks menu | QR code menu
+1 Plates | Plate | Dishes | Bowls | Bowl | Side plate | Dinner plate
+1 Knife | Knives | Fork | Forks | Spoon | Spoons | Cutlery | Silverware | Knife and fork | Teaspoon | Steak knife
+1 Glasses | Glass | Wine glass | Wine glasses | Cups | Cup | Mugs | Tumblers | Water glass
+1 Waiter | Waitress | Waiters | Server | Waitstaff | Wait staff | Host | Hostess | Maître d' | Maitre d | Sommelier
+1 Food | Meals | Dinner | Lunch | Breakfast | Dessert | Entrée | Entree | Main course | Mains | Starter
+1 Chef | Chefs | Cook | Cooks | Head chef | Kitchen hand | Dishwasher | Kitchen staff
+1 Napkin | Napkins | Serviette | Serviettes | Napkin ring
+2 Tablecloth | Tablecloths | Table cloth | Placemat | Placemats | Table runner
+2 Salt and pepper | Salt | Pepper | Salt shaker | Pepper grinder | Pepper mill | Salt and pepper shakers
+2 Sauces | Tomato sauce | Ketchup | Sauce bottle | Mustard | Condiments | Soy sauce | Chilli sauce | Vinegar
+2 Water jug | Jug | Water | Carafe | Water bottle | Sparkling water
+2 Candles | Candle | Candlelight | Tea light | Lanterns
+2 Flowers | Vase | Vase of flowers | Flower vase | Plants | Pot plants
+2 Kitchen | Open kitchen | Pass | Oven | Pizza oven | Grill | Woodfired oven | Stove
+2 Bar | Counter | Coffee machine | Espresso machine | Barista
+2 Drinks | Soft drink | Juice | Wine | Beer | Cocktails | Mocktails | Milkshake | Coffee | Tea
+2 Bread | Bread basket | Bread and butter | Garlic bread | Bread rolls | Butter
+2 Bill | Check | Receipt | Docket | Bill folder | Cheque
+2 EFTPOS | Card machine | Cash register | Till | Tip jar | Tips | Tipping | Tip
+2 Toilets | Toilet | Bathroom | Restroom | Loo | Ladies | Gents
+2 Customers | Diners | People | Guests | Families | Couples
+2 Reservation | Booking | Bookings | Reserved sign | Reserved | Waitlist | Booking book
+2 Music | Background music | Speakers | Live music | Band | Pianist | Piano | Violinist
+2 Lights | Lighting | Lamps | Chandelier | Chandeliers | Fairy lights | Pendant lights
+2 Paintings | Art | Pictures | Photos | Mirrors | Mirror | Decorations
+2 Tray | Trays | Serving tray
+2 Chopsticks | Chopstick
+2 Ice | Ice bucket | Wine bucket | Ice cubes
+2 Toothpicks | Toothpick | Mints | After-dinner mints | Fortune cookies | Fortune cookie
+2 Kids menu | Kids' menu | Colouring sheet | Crayons | Colouring in | Pencils | Activity sheet
+2 Doggy bag | Takeaway container | Takeaway box | Leftovers | Containers
+2 Order pad | Notepad | Order notepad | iPad | Tablet | Order docket | Buzzer
+2 Aprons | Apron | Uniform | Chef's hat | Chef hat | Toque | Bow tie
+2 Cake display | Dessert cabinet | Cake stand | Cabinet | Display fridge | Fridge
+2 Dessert | Desserts | Ice cream | Cake | Tiramisu | Pavlova | Sundae | Cheesecake | Pudding | Crème brûlée | Creme brulee
+2 Soup | Soup spoon | Salad | Pasta | Pizza | Steak | Fish | Chips | Burgers | Rice | Noodles | Curry
+2 Air conditioner | Air con | Heater | Fans | Fan | Outdoor heater
+2 Window | Windows | View | Courtyard | Outdoor seating | Beer garden | Balcony | Terrace | Umbrellas
+2 Coat rack | Coat hooks | Coat check | Cloakroom | Hat stand
+2 Sign | Open sign | Neon sign | Closed sign | Exit sign | Opening hours
+2 Fish tank | Lobster tank | Aquarium | Live seafood tank
+2 Teapot | Tea pot | Milk jug | Sugar bowl | Sugar | Sugar sachets | Sweetener
+2 Birthday cake | Birthday candles | Singing happy birthday | Sparkler | Sparklers
+3 Bin | Bins | Recycling | Compost bin
+3 Fire extinguisher | Fire blanket | Smoke alarm
+3 Hand sanitiser | Hand sanitizer | Hand wash | Soap | Paper towels
+3 Mop | Broom | Bucket | Cleaning cloth | Cloths | Spray bottle
+3 Wine rack | Wine cellar | Wine fridge | Wine bottles | Corkscrew | Bottle opener
+3 Lazy Susan | Turntable
+3 Hot pot | Barbecue grill | Table grill | Teppanyaki grill | Fondue pot
+3 Sushi train | Conveyor belt
+3 Bread knife | Cheese board | Cheese knife | Pizza cutter | Steak board
+3 Gravy boat | Sauce boat | Ramekin | Ramekins | Dipping bowl
+3 Finger bowl | Lemon water bowl | Hot towel | Wet towel | Wet wipes
+3 Bib | Lobster bib | Crab crackers | Nutcracker
+3 Doorbell | Bell | Service bell | Order bell
+3 Cash | Coins | Money | Gift voucher | Gift card
+3 Food critic | Reviewer | Michelin star | Hats | Chef's hats | Certificates | Awards on the wall
+6 Amuse-bouche | Amuse bouche | Amuse-gueule :: A free bite-sized treat sent out by the chef before the meal. The name is French for "amuse the mouth".
+x Restaurant | Cafe | Café | Bistro | Diner | McDonald's :: That is the place itself. What is inside?
+x Bed | Shower | Sofa bed :: That belongs in a hotel or a home, not a restaurant.

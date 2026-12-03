@@ -1,0 +1,148 @@
+id: appliance-brands
+text: Name a brand of home appliance (fridge, washing machine, kettle and so on).
+category: misc
+flavor: A fridge hums on the ocean floor, door shut tight, light still on. Do not open it. It is not empty.
+rules: Any company or brand that makes or made household appliances, big or small, from fridges to toasters, past or present.
+---
+1 Samsung | Samsong | Samsumg
+1 LG | Lucky Goldstar | Goldstar
+1 Bosch | Bosh
+1 Miele | Meile | Mielle
+1 Fisher & Paykel | Fisher and Paykel | Fisher Paykel | F&P | Fischer & Paykel
+1 Westinghouse | Westing House | Westinghous
+1 Electrolux | Electrolucks | Elektrolux
+1 Breville | Brevile | Brevill
+1 Sunbeam | Sun Beam
+1 Dyson | Dysen
+1 Whirlpool | Whirl Pool
+1 Kelvinator | Kelvinater
+2 Simpson | Simpson washing machine
+2 Chef | Chef ovens
+2 Hoover | Hoovr
+2 Kenwood | Kenwood Chef
+2 Smeg | SMEG
+2 Panasonic | Panasonnic
+2 Sharp
+2 Haier
+2 Hisense | Hisence
+2 Beko
+2 Siemens | Siemans
+2 KitchenAid | Kitchen Aid
+2 GE | General Electric | GE Appliances
+2 Frigidaire | Frigidair
+2 Maytag
+2 Kenmore
+2 Indesit
+2 Hotpoint
+2 Zanussi
+2 AEG
+2 Neff
+2 Gaggenau
+2 Sub-Zero | Sub Zero
+2 Wolf
+2 Asko
+2 Euromaid
+2 Omega | Omega appliances
+2 Kambrook
+2 Russell Hobbs | Russel Hobbs | Russell Hobs
+2 De'Longhi | DeLonghi | Delonghi | De Longhi
+2 Tefal | T-fal
+2 Morphy Richards
+2 Philips | Phillips
+2 Ninja | Ninja Foodi
+2 Instant Pot | Instant Brands
+2 Nutribullet | NutriBullet
+2 Vitamix
+2 Thermomix | Vorwerk
+2 Nespresso
+2 Rinnai
+2 Rheem
+2 Dux
+2 Daikin
+2 Mitsubishi Electric | Mitsubishi
+2 Fujitsu
+3 Carrier
+3 Toshiba
+3 Midea
+3 Gree
+3 TCL
+3 Teka
+3 Ilve
+3 Falcon | Falcon range
+3 Aga | AGA
+3 Rangemaster
+4 Belling
+4 Stoves
+4 Baumatic
+3 Blanco
+3 Franke
+4 Emilia
+4 Lemair
+3 Vax
+3 Shark | SharkNinja
+3 Roomba | iRobot
+3 Eufy
+3 Roborock
+3 Ecovacs
+3 Dreame
+3 Bissell
+3 Black & Decker | Black and Decker | Black+Decker
+3 Rowenta
+3 Braun
+3 Moulinex
+3 Krups
+3 Cuisinart
+3 Hamilton Beach
+3 Oster
+3 Magimix
+3 Kmart Anko | Anko
+3 Lenoxx
+3 Healthy Choice
+4 Tiffany
+4 Heller
+3 Devanti
+3 Kogan
+3 Akai
+4 Esatto
+4 Sheffield
+3 Chiq | CHiQ
+4 Teco
+3 Kleenmaid
+3 Everdure
+3 Ariston
+3 Candy
+3 Grundig
+3 Arçelik | Arcelik
+3 Vestel
+3 Liebherr
+3 Gorenje
+4 Amica
+4 Toyotomi
+3 Zojirushi
+3 Tiger | Tiger Corporation
+3 Cuckoo
+3 Coway
+3 Winia | Daewoo
+3 Amana
+3 Speed Queen
+3 Thermador
+3 Viking | Viking Range
+3 JennAir | Jenn-Air
+4 Dacor
+3 Bertazzoni
+4 Fulgor Milano
+4 La Cornue
+4 Lacanche
+4 Godin
+4 Admiral
+4 Norge
+4 Philco
+4 Crosley
+4 Servis
+4 Creda
+4 Tricity Bendix | Tricity | Bendix
+4 Malleys
+6 Metters | Early Kooka | Kooka | Metters Kooka :: An Adelaide firm whose Early Kooka gas stoves, with a kookaburra on the oven door, were in Australian kitchens from the 1930s.
+x Harvey Norman | The Good Guys | JB Hi-Fi | Bing Lee | Appliances Online | Myer :: A shop, not an appliance brand. Which brand did you buy?
+x Fridge | Freezer | Washing machine | Dishwasher | Oven | Microwave | Toaster | Kettle | Vacuum :: An appliance, not a brand. Who made it?
+x Apple | Nintendo | PlayStation :: A tech gadget brand, not a home appliance one.

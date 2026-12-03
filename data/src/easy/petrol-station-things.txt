@@ -1,0 +1,77 @@
+id: petrol-station-things
+text: Name something you might buy or see at a petrol station.
+category: misc
+flavor: The servo at the edge of the trench never closes. The pumps tick over, and something always needs filling up.
+rules: Anything sold at, found at or seen at a petrol station (servo, gas station), by its everyday name.
+---
+1 Petrol | Fuel | Gas | Gasoline | Unleaded | Premium | Petrel | Petroll | ULP | E10 | 91 | 95 | 98
+1 Diesel | Deisel | Disel
+1 Petrol pump | Bowser | Pump | Fuel pump | Petrol bowser | Nozzle | Fuel nozzle | Hose
+1 Snacks | Chips | Crisps | Lollies | Sweets | Candy | Chocolate | Chocolate bar | Chocolates
+1 Drinks | Soft drink | Softdrink | Cold drink | Coke | Water | Bottled water | Energy drink | Red Bull | Slushie | Slurpee | Iced coffee | Milk
+1 Pie | Pies | Meat pie | Sausage roll | Sausage rolls | Pasty | Hot food | Hot dog | Hotdog
+1 Coffee | Coffees | Cappuccino | Flat white | Latte
+1 Ice | Bag of ice | Ice bag
+1 Car wash | Carwash | Car washing | Wash bay
+1 Air pump | Air | Tyre pump | Tyre air | Air hose | Air machine | Tire pump | Tyre pressure
+2 Oil | Engine oil | Motor oil | Oil can
+2 Water for the radiator | Radiator water | Coolant | Water hose | Windscreen wash | Washer fluid
+2 Toilet | Toilets | Bathroom | Restroom | Loo | Dunny
+2 Newspaper | Newspapers | Paper | Magazine | Magazines
+2 Gas bottle | Gas bottles | LPG | Swap n Go | Gas cylinder | Barbecue gas | BBQ gas | Autogas
+2 Firewood | Wood | Kindling | Heat beads
+2 Milk and bread | Bread | Loaf of bread
+2 Ice cream | Ice-cream | Icecream | Icy pole | Ice block | Iceblock | Paddle pop | Magnum | Gelato
+2 Gum | Chewing gum | Mints | Chuppa chups | Chupa Chups
+2 Sandwich | Sandwiches | Sanga | Wrap | Roll | Toastie
+2 Cash register | Register | Checkout | Counter | Till | Cashier | Console operator | Attendant | Servo worker
+2 EFTPOS | Card machine | Tap and go | EFTPOS machine | Paywave
+2 ATM | Cash machine | Cash out | Hole in the wall
+2 Price sign | Fuel prices | Price board | Petrol prices | Big sign | Sign
+2 Squeegee | Windscreen squeegee | Windscreen cleaner | Window washer | Sponge
+2 Bin | Bins | Rubbish bin | Trash can
+2 Paper towel | Paper towels | Towels | Gloves | Plastic gloves
+2 Jerry can | Jerry cans | Fuel can | Petrol can | Jerrycan
+2 Car | Cars | Ute | Truck | Trucks | Motorbike | Van | Caravan | Bus
+2 Trolley | Shopping basket | Basket
+2 Phone charger | Charger | Car charger | USB cable | Cables | Phone cable
+2 Batteries | Battery | AA batteries | Car battery
+2 Maps | Map | Road map | Street directory | UBD | Gregory's
+2 Sunglasses | Sunnies | Shades
+2 Air freshener | Car freshener | Little tree | Car air freshener
+2 Light bulbs | Globes | Headlight globe | Fuse | Fuses
+2 Car wash tokens | Tokens | Vacuum | Car vacuum | Vacuum machine
+2 EV charger | Electric car charger | Charging station | Car charger station | Fast charger
+2 Canopy | Roof | Shelter
+2 Tank | Underground tank | Fuel tanker | Tanker | Petrol tanker
+2 Fire extinguisher | Extinguisher
+2 Emergency stop button | Stop button | Emergency stop
+2 No smoking sign | No mobile phones sign | Warning sign
+3 Rewards card | Loyalty card | Fuel docket | Shopper docket | Discount docket | 4c off | Everyday Rewards | Flybuys
+3 Receipt | Docket | Tax invoice
+3 Gift cards | Gift card | Phone credit | Recharge card | Prepaid card
+3 Car accessories | Car mats | Floor mats | Steering wheel cover | Sun shade | Seat covers
+3 Funnel | Funnels
+3 Tyre gauge | Pressure gauge | Gauge
+3 Wiper blades | Windscreen wipers | Wipers
+3 Jumper leads | Jump leads | Jumper cables
+3 AdBlue | Ad Blue
+3 Two-stroke fuel | 2 stroke oil | Mower fuel | Lawnmower fuel
+3 Kerosene | Shellite | Methylated spirits | Metho
+3 Ice box | Esky | Cooler
+3 Doughnut | Donut | Donuts | Doughnuts | Muffin | Muffins | Cookie | Cookies | Pastry
+3 Hot chips | Chips and gravy | Wedges | Potato wedges | Dim sims | Dim sim | Spring rolls
+3 Microwave | Pie warmer | Hot food cabinet | Pie oven
+3 Fridge | Drinks fridge | Cold room | Freezer
+3 Security camera | CCTV | Camera
+3 Toll tag | E-tag | E-toll | Linkt
+3 Flowers | Bunch of flowers
+3 Toys | Toy cars | Matchbox cars
+3 Pet food | Dog food | Cat food
+3 Pain relief | Panadol | Nurofen | Paracetamol | Headache tablets | Tissues
+3 Toilet paper | Loo paper | Toilet roll
+3 Night light | Lights | Bright lights | Floodlights
+3 Tow truck | Breakdown | Roadside assistance | NRMA | RACV | RACQ | RAA | RAC | Mechanic | Workshop
+3 Car keys | Keys | Key ring | Keyrings
+6 Dipstick :: The long metal stick under the bonnet that shows how much engine oil is left. Servos once had attendants check it for you.
+x Shopping centre | Supermarket | Mall :: A bigger shop than a servo. What would you grab while filling up?

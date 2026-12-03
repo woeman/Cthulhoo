@@ -1,0 +1,318 @@
+# Name a compound word, two words joined into one like sunflower.
+
+Question id: `compound-words` · category: language · source: `data/easy.json`
+
+Rules: Any English word made by joining two whole words, written as one word with no space or hyphen.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (289 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (15)
+
+- Sunflower — Sunflour | Sunflowers
+- Rainbow — Rainbo | Rainbows
+- Butterfly — Buterfly | Butterflys | Butterflies
+- Football
+- Toothbrush — Toothbrushes
+- Cupcake — Cupcakes
+- Snowman — Snowmen
+- Bedroom
+- Pancake — Pancakes
+- Sunshine
+- Popcorn
+- Homework
+- Birthday — Birthdays | Brithday
+- Basketball
+- Fireworks — Firework
+
+### Tier 2: common (180)
+
+- Airport
+- Backpack
+- Bathroom
+- Bedtime
+- Blackboard
+- Bookshelf
+- Bookworm
+- Breakfast
+- Campfire
+- Cowboy
+- Daydream
+- Doorbell
+- Dragonfly
+- Earthquake
+- Eyeball
+- Fingernail
+- Firefly
+- Fireman
+- Fireplace
+- Fishbowl
+- Flashlight
+- Footprint
+- Goldfish
+- Grandmother — Grandma
+- Grandfather — Grandpa
+- Hairbrush
+- Handbag
+- Handshake
+- Headache
+- Heartbeat
+- Honeybee
+- Horseshoe
+- Houseboat
+- Jellyfish
+- Keyboard
+- Ladybird
+- Ladybug
+- Lighthouse
+- Lipstick
+- Mailbox
+- Milkshake
+- Moonlight
+- Motorbike
+- Newspaper
+- Notebook
+- Pineapple
+- Playground
+- Postcard
+- Railway
+- Raincoat
+- Raindrop
+- Rattlesnake
+- Sandcastle
+- Seashell
+- Seahorse
+- Shipwreck
+- Skateboard
+- Snowball
+- Snowflake
+- Spaceship
+- Starfish
+- Strawberry — Strawberries | Strawbery
+- Sunglasses
+- Sunburn
+- Superhero
+- Sweetheart
+- Tablespoon
+- Teapot
+- Teaspoon
+- Thunderstorm
+- Toothpaste
+- Treehouse
+- Underwater
+- Watermelon — Watermellon
+- Waterfall
+- Weekend
+- Wheelchair
+- Windmill
+- Windscreen
+- Windshield
+- Wristwatch
+- Afternoon
+- Anybody
+- Anything
+- Anyway
+- Everybody
+- Everyone
+- Everything
+- Everywhere
+- Somebody
+- Someone
+- Something
+- Sometimes
+- Somewhere
+- Nobody
+- Nothing
+- Nowhere
+- Inside
+- Upstairs
+- Downstairs
+- Without
+- Himself
+- Herself
+- Myself
+- Yourself
+- Itself
+- Bulldog
+- Bullfrog
+- Catfish
+- Blueberry
+- Blackberry
+- Cheesecake
+- Chopstick
+- Cobweb
+- Crossword
+- Cupboard
+- Dishwasher
+- Doghouse
+- Doorway
+- Driveway
+- Drumstick
+- Eggshell
+- Eyebrow
+- Eyelash
+- Farmyard
+- Firetruck
+- Flowerpot
+- Footpath
+- Gingerbread
+- Grasshopper
+- Greenhouse
+- Hairdresser
+- Hamburger
+- Handball
+- Haystack
+- Hedgehog
+- Highway
+- Horsefly
+- Iceberg
+- Jigsaw
+- Kneecap
+- Landslide
+- Lifeguard
+- Lunchbox
+- Meatball
+- Moonwalk
+- Nightgown
+- Nighttime
+- Nutshell
+- Pigtail
+- Ponytail
+- Quicksand
+- Rainforest
+- Roadwork
+- Rooftop
+- Saucepan
+- Scarecrow
+- Screwdriver
+- Shoelace
+- Sidewalk
+- Skyscraper
+- Snowboard
+- Spaceman
+- Sunrise
+- Sunset
+- Suitcase
+- Surfboard
+- Sweatshirt
+- Tadpole
+- Tailgate
+- Tiptoe
+- Toenail
+- Toolbox
+- Trapdoor
+- Wallpaper
+- Washcloth
+- Whiteboard
+- Wildlife
+- Woodpecker
+- Workshop
+
+### Tier 3: known to fans (93)
+
+- Bootlace
+- Breadcrumb
+- Buttercup
+- Candlestick
+- Carpool
+- Chalkboard
+- Checkmate
+- Clockwork
+- Copycat
+- Crowbar
+- Dashboard
+- Dumbbell
+- Earring
+- Earwig
+- Fingerprint
+- Fishhook
+- Flagpole
+- Frostbite
+- Gumboot
+- Hairpin
+- Handcuff
+- Headlight
+- Hilltop
+- Horseradish
+- Housefly
+- Jackpot
+- Keyhole
+- Kingfisher
+- Knapsack
+- Lampshade
+- Leapfrog
+- Limestone
+- Locksmith
+- Longboat
+- Lowercase
+- Marketplace
+- Masterpiece
+- Matchbox
+- Mousetrap
+- Nursemaid
+- Oatmeal
+- Outback
+- Overboard
+- Paperclip
+- Passport
+- Peppermint
+- Pickpocket
+- Pinwheel
+- Pitchfork
+- Placemat
+- Plaything
+- Porthole
+- Quarterback
+- Rattletrap
+- Sandpaper
+- Sawdust
+- Scrapbook
+- Seaweed
+- Sheepdog
+- Shipyard
+- Shortbread
+- Silverware
+- Slingshot
+- Snapshot
+- Soundproof
+- Spearmint
+- Spotlight
+- Stagecoach
+- Starlight
+- Steamboat
+- Stopwatch
+- Sundial
+- Sunbeam
+- Tablecloth
+- Thumbtack
+- Timetable
+- Toothpick
+- Touchdown
+- Trademark
+- Turtleneck
+- Typewriter
+- Uppercase
+- Wasteland
+- Watchdog
+- Waterproof
+- Wavelength
+- Wheelbarrow
+- Whirlpool
+- Windowsill
+- Wishbone
+- Woodland
+- Worldwide
+- Yardstick
+
+### Tier 6: rare jackpots (1)
+
+- Bellwether
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Butter | Sun | Rain | Fire — "Only half a compound. Stick another word on."

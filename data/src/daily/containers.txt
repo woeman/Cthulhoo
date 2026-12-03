@@ -1,0 +1,112 @@
+id: containers
+text: Name a type of container.
+category: misc
+flavor: Something to hold something else. Sealed jars wash up on the shore; nobody opens them twice.
+rules: Any object made to hold, carry or store things or liquids, from a cup to a shipping container.
+---
+1 Box | Boxes | Cardboard box | Shoebox | Shoe box | Bocks
+1 Jar | Jars | Glass jar | Jam jar | Mason jar | Jarr
+1 Bottle | Bottles | Water bottle | Botle | Bottel | Glass bottle | Plastic bottle | Drink bottle
+1 Bucket | Buckets | Pail | Pails | Bukket | Buckit
+1 Bag | Bags | Plastic bag | Paper bag | Shopping bag | Carry bag | Tote bag | Tote
+1 Bowl | Bowls | Mixing bowl
+1+ Cup / Cups / Teacup / Tea cup / Coffee cup | Mug / Mugs
+1 Basket | Baskets | Laundry basket | Picnic basket | Baskit
+1 Tin | Tins | Can | Cans | Tin can | Biscuit tin
+1 Bin | Bins | Rubbish bin | Wheelie bin | Trash can | Garbage bin | Wastepaper basket | Dustbin
+2 Lunchbox | Lunch box | Lunchboxes | Bento box | Bento | Lunch bag
+2 Tupperware | Plastic container | Takeaway container | Food container | Tupperwear | Glad container
+2 Crate | Crates | Milk crate | Fruit crate | Wooden crate
+2+ Barrel / Barrels | Keg / Kegs | Cask / Casks | Drum / Drums / Oil drum
+2+ Chest / Chests / Treasure chest | Toy box / Toy chest | Trunk / Trunks
+2 Suitcase | Suitcases | Luggage | Suit case | Port
+2 Backpack | Backpacks | Schoolbag | School bag | Rucksack | Knapsack | Bag pack
+2+ Envelope / Envelopes / Envelop | Parcel | Packet
+2 Jug | Jugs | Pitcher | Pitchers | Carafe
+2 Vase | Vases | Vayse
+2+ Pot / Pots / Cooking pot | Saucepan / Pan | Flowerpot / Flower pot / Plant pot
+2+ Kettle / Kettles | Teapot / Tea pot | Coffee pot
+2 Thermos | Flask | Flasks | Vacuum flask | Thermos flask
+2 Esky | Cooler | Cool box | Chilly bin | Cooler box | Ice box
+2 Shipping container | Container | Freight container | Sea container | Cargo container
+2+ Tank / Tanks / Water tank / Rainwater tank / Petrol tank | Fish tank / Aquarium
+2 Jerry can | Jerrycan | Fuel can | Petrol can | Gerry can
+2 Carton | Cartons | Milk carton | Egg carton | Juice box | Poppers
+2 Tube | Tubes | Toothpaste tube
+2 Canister | Canisters | Tea canister | Caddy | Tea caddy | Cannister
+2 Ziplock bag | Zip-lock bag | Snap lock bag | Sandwich bag | Freezer bag | Cooler bag
+2+ Purse / Coin purse | Wallet | Handbag / Clutch
+2 Pencil case | Pencil cases | Pencilcase
+2 Toolbox | Tool box | Toolboxes | Tackle box
+2 Jewellery box | Jewelry box | Trinket box | Music box
+2 Piggy bank | Money box | Moneybox | Piggybank
+2+ Drawer / Drawers | Cupboard / Cupboards | Cabinet | Wardrobe
+2 Sack | Sacks | Hessian sack | Potato sack | Sandbag
+2 Glass | Glasses | Tumbler | Beaker | Beakers
+2+ Plate / Plates | Tray / Trays | Platter
+2+ Wheelbarrow / Wheel barrow | Trolley / Shopping trolley
+2 Cage | Cages | Birdcage | Hutch
+2+ Test tube / Test tubes | Conical flask | Petri dish
+2 Fridge | Refrigerator | Freezer | Crisper
+2+ Vat / Vats | Tub / Tubs / Ice cream tub | Bathtub / Bath
+2 Pouch | Pouches | Bum bag | Fanny pack | Belt bag
+2 Quiver | Quivers
+2+ Holster | Scabbard | Sheath
+2+ Briefcase / Briefcases / Attaché case / Attache case | Satchel / Satchels
+2 Hamper | Hampers | Christmas hamper
+2+ Egg cup / Eggcup | Ramekin / Ramekins
+2+ Gravy boat / Sauce boat | Butter dish | Sugar bowl | Salt shaker / Salt cellar
+2 Storage box | Storage tub | Plastic tub
+2 Punnet | Punnets | Strawberry punnet
+2 Time capsule | Capsule | Capsules
+2 Silo | Silos | Grain silo
+2 Skip | Skip bin | Dumpster | Skip bins
+2 Hatbox | Hat box
+2 Watering can | Watering cans | Water can
+2+ Basin / Wash basin | Ewer | Sink
+2+ Goblet | Chalice | Stein | Tankard
+2 Canteen | Water canteen | Waterskin | Camelbak
+2 Safe | Safes | Strongbox | Strong box | Lockbox
+2 Locker | Lockers
+3 Amphora | Amphorae | Amphoras
+3 Urn | Urns | Tea urn
+3 Hogshead | Firkin | Tun | Puncheon
+3 Demijohn | Carboy | Demijohns
+3+ Ampoule / Ampule | Vial / Vials / Phial
+3 Decanter | Decanters
+3 Tureen | Soup tureen
+3 Crock | Crocks | Crock pot
+3 Billy | Billycan | Billy can | Pannikin
+3+ Dilly bag | Coolamon / Coolamons
+3 Gourd | Gourds | Calabash | Calabashes
+3 Tiffin | Tiffin box | Tiffin carrier | Dabba
+3 Hip flask
+3 Coffer | Coffers
+3 Bandbox
+3 Creel | Fish creel
+3 Pannier | Panniers | Saddlebag | Saddlebags
+3+ Hope chest / Kist / Blanket box | Ottoman
+3 Cruet | Cruets
+3 Cachepot
+3 Planter | Jardinière | Jardiniere | Window box
+3+ Hod | Coal scuttle / Scuttle
+3+ Bushel basket / Bushel | Trug / Trugs
+3 Pithos | Pithoi
+3+ Krater | Kylix
+3 Tinderbox | Tinder box
+3 Matchbox | Match box
+3 Pill box | Pillbox | Pill organiser | Dosette box
+3 Blister pack | Blister packs
+3 CD case | Jewel case | DVD case
+3 Portmanteau
+3 Steamer trunk
+3+ Gladstone bag / Doctor's bag / Doctor bag | Carpet bag
+3 Duffel bag | Duffle bag | Kit bag | Kitbag | Sea bag
+3 Ditty bag | Ditty box
+3 Bilum | String bag
+3 Furoshiki
+3 Etui | Étui | Needle case
+6 Cista :: An ancient Etruscan and Roman box, usually a bronze cylinder with feet, used to keep mirrors, combs and perfume bottles.
+x Lid | Cork | Cap | Stopper | Plug :: That closes a container. It does not hold anything.
+x Shelf | Hook | Rack | Table :: Things sit on it, not inside it.
+x Thing | Storage | Object :: Too general. Which container?
