@@ -391,7 +391,7 @@ export class DiverAskScene extends Scene {
     if (!this.blitz) {
       const panel = h(
         'div',
-        { class: `sc-sealed${stretch ? ' has-lenient' : ''}`, role: 'status', style },
+        { class: `sc-sealed${stretch ? ' has-lenient' : ''}${spell ? ' has-spell' : ''}`, role: 'status', style },
         h('span', { class: 'sc-sealed-hand', html: handSvg() }),
         h('p', { class: 'sc-sealed-line' }, h('span', langAttr(), w?.sealed ?? 'Sealed: '), h('q', {}, answer), w ? (sameWords(input, answer) ? '' : w.from(input)) : '.'),
         stretch ? lenientNode('p', 'sc-sealed-lenient', stretch) : null,

@@ -68,6 +68,12 @@ describe('gentle spelling', () => {
     expect(gentleMatch(fruit, 'Calot')).toBeNull(); // as near the trap Carrot as any fruit
   });
 
+  it('a sound-alike must still be close in letters', () => {
+    // played 3 Dec 2026: "Austrailia" was sealed as Ice block (alias Ice lolly) on "something to do with summer"
+    const summer: PromptDef = { id: 't-summer', text: 'Name something to do with summer.', category: 'misc', answers: [{ answer: 'Ice block', aliases: ['Ice lolly'], tier: 1 }] };
+    expect(gentleMatch(summer, 'Austrailia')).toBeNull();
+  });
+
   it('never picks between two right answers', () => {
     const p: PromptDef = { id: 't', text: 'Name a thing.', category: 'misc', answers: [{ answer: 'Bread', tier: 1 }, { answer: 'Break', tier: 1 }] };
     expect(gentleMatch(p, 'Breat')).toBeNull();
