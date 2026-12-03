@@ -42,7 +42,8 @@ export interface Ornament {
   kind:
     | 'kelp-arch' | 'kelp' | 'shafts' | 'fan' | 'brain' | 'urchin' | 'school' | 'bubbles' | 'jelly' | 'chain' | 'lily' | 'snow' | 'lanterns' | 'ribbon'
     | 'sponge' | 'glasstree' | 'ribs' | 'vertebrae' | 'bonefield' | 'lake' | 'mussels' | 'mist' | 'chimney' | 'tubeworms' | 'shimmer'
-    | 'stair' | 'monolith' | 'roots' | 'slab' | 'crack' | 'pipes' | 'rings' | 'mandala' | 'watcher' | 'tendril' | 'motes';
+    | 'stair' | 'monolith' | 'roots' | 'slab' | 'crack' | 'pipes' | 'rings' | 'mandala' | 'watcher' | 'tendril' | 'motes'
+    | 'reef' | 'coldreef';
   /** Encounters per 100 m. */
   per100: number;
   /** Depth band within the zone where it appears, as 0..1 of the zone. */
@@ -81,6 +82,7 @@ export const ZONES: Zone[] = [
       { kind: 'kelp', per100: 2.6, from: 0, to: 0.85 },
       { kind: 'school', per100: 1.4, from: 0, to: 0.6 },
       { kind: 'bubbles', per100: 3 },
+      { kind: 'reef', per100: 1.6, from: 0.12, to: 0.9 },
       { kind: 'fan', per100: 1.8, from: 0.2 },
       { kind: 'brain', per100: 1.6, from: 0.25 },
       { kind: 'urchin', per100: 1.2, from: 0.3 },
@@ -101,6 +103,7 @@ export const ZONES: Zone[] = [
       { kind: 'lily', per100: 2.4, from: 0.15 },
       { kind: 'lanterns', per100: 2 },
       { kind: 'fan', per100: 0.8, to: 0.3 },
+      { kind: 'coldreef', per100: 1.4, from: 0.2 },
     ],
   },
   {
@@ -115,6 +118,7 @@ export const ZONES: Zone[] = [
       { kind: 'sponge', per100: 3.2 },
       { kind: 'glasstree', per100: 2.6 },
       { kind: 'jelly', per100: 1, to: 0.3 },
+      { kind: 'coldreef', per100: 0.9, to: 0.6 },
       { kind: 'lanterns', per100: 1 },
     ],
   },

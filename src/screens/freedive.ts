@@ -123,7 +123,7 @@ interface Tentacle {
   from: number;
 }
 
-const SIDE_KINDS = new Set<Ornament['kind']>(['fan', 'brain', 'urchin', 'lily']);
+const SIDE_KINDS = new Set<Ornament['kind']>(['fan', 'brain', 'urchin', 'lily', 'reef', 'coldreef']);
 
 /** The ornaments and creatures of one stretch of the deep, the same every time for a dive's seed. */
 function chunkThings(c: number, seed: number): Thing[] {
@@ -149,7 +149,7 @@ function chunkThings(c: number, seed: number): Thing[] {
               : o.kind === 'kelp'
                 ? side * (0.35 + r() * 0.6)
                 : (r() - 0.5) * 1.5;
-        const reach = o.kind === 'kelp' ? 26 + r() * 18 : o.kind === 'kelp-arch' ? 40 : o.kind === 'shafts' ? 30 : o.kind === 'snow' ? 18 : o.kind === 'chain' ? 22 : 12;
+        const reach = o.kind === 'kelp' ? 26 + r() * 18 : o.kind === 'kelp-arch' ? 40 : o.kind === 'shafts' ? 30 : o.kind === 'snow' ? 18 : o.kind === 'chain' ? 22 : o.kind === 'reef' || o.kind === 'coldreef' ? 20 : 12;
         out.push({
           key: `${c}:${oi}:${out.length}`,
           kind: o.kind,

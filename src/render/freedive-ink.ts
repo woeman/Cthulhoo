@@ -449,22 +449,54 @@ export class Ink {
     this.ledge(k * 0.6, r, fade);
   }
 
+  /**
+   * A small fish, drawn as the engravers drew specimens: a long tapering body,
+   * an underslung jaw left a little open with needle teeth, an empty eye ring,
+   * spines along the back and a forked tail. Lean, not round; nothing smiles.
+   */
   fish(p: Path2D, x: number, y: number, ang: number, len: number) {
     const ca = Math.cos(ang);
     const sa = Math.sin(ang);
-    const nx = -sa * len * 0.22;
-    const ny = ca * len * 0.22;
-    const hx = x + ca * len * 0.5;
-    const hy = y + sa * len * 0.5;
-    const tx = x - ca * len * 0.5;
-    const ty = y - sa * len * 0.5;
-    p.moveTo(hx, hy);
-    p.quadraticCurveTo(x + nx, y + ny, tx, ty);
-    p.quadraticCurveTo(x - nx, y - ny, hx, hy);
-    p.moveTo(tx, ty);
-    p.lineTo(tx - ca * len * 0.25 + nx * 0.8, ty - sa * len * 0.25 + ny * 0.8);
-    p.lineTo(tx - ca * len * 0.25 - nx * 0.8, ty - sa * len * 0.25 - ny * 0.8);
-    p.closePath();
+    // local (u along the body, head at +0.5; v across) to canvas
+    const at = (u: number, v: number): [number, number] => [x + ca * u * len - sa * v * len, y + sa * u * len + ca * v * len];
+    const back = (u: number) => 0.13 * Math.pow(Math.sin(Math.PI * (0.5 - u * 0.9 + 0.05)), 0.8);
+    p.moveTo(...at(0.5, -0.01));
+    for (let i = 1; i <= 8; i++) {
+      const u = 0.5 - i / 8;
+      p.lineTo(...at(u, -back(u) - 0.01));
+    }
+    // the forked tail
+    p.lineTo(...at(-0.72, -0.17));
+    p.lineTo(...at(-0.58, 0));
+    p.lineTo(...at(-0.72, 0.17));
+    for (let i = 8; i >= 1; i--) {
+      const u = 0.5 - i / 8;
+      p.lineTo(...at(u, back(u) * 0.85 + 0.01));
+    }
+    // the lower jaw, hanging open
+    p.lineTo(...at(0.52, 0.07));
+    p.lineTo(...at(0.34, 0.05));
+    p.moveTo(...at(0.5, -0.01));
+    p.lineTo(...at(0.33, 0.03));
+    // needle teeth
+    for (let t = 0; t < 3; t++) {
+      const u = 0.36 + t * 0.05;
+      p.moveTo(...at(u, 0.045));
+      p.lineTo(...at(u + 0.01, 0.015));
+    }
+    // dorsal spines
+    for (let t = 0; t < 5; t++) {
+      const u = 0.15 - t * 0.08;
+      const [bx, by] = at(u, -back(u) - 0.01);
+      p.moveTo(bx, by);
+      p.lineTo(...at(u - 0.05, -back(u) - 0.1));
+    }
+    // the gill line and the eye, an empty ring
+    p.moveTo(...at(0.3, -0.09));
+    p.quadraticCurveTo(...at(0.25, 0), ...at(0.29, 0.08));
+    const [ex, ey] = at(0.39, -0.03);
+    p.moveTo(ex + len * 0.035, ey);
+    p.arc(ex, ey, len * 0.035, 0, TAU);
   }
 
   school(k: number, seed: number, T: number, fade: number, n: number) {
@@ -499,43 +531,95 @@ export class Ink {
     this.stroke(p, 0.7, fade * 0.8);
   }
 
+  /**
+   * A jellyfish as a naturalist would draw it, not a cartoon: a thin glassy bell,
+   * lopsided as it pulses, its radial canals and four horseshoe gonads showing
+   * through like a face that is not one; frilled oral arms hanging in ribbons; and
+   * a curtain of hair-fine tentacles far longer than the bell, beaded with stings.
+   */
   jelly(k: number, seed: number, T: number, fade: number) {
     const r = stream(seed);
-    const R = k * (0.1 + r() * 0.08);
-    const beat = Math.sin(T * 1.6 + seed);
-    const bw = R * (1 + beat * 0.08);
-    const bh = R * (0.8 - beat * 0.06);
-    const tint = r() < 0.35 ? hueTurn(this.f.pal.glow, (T * 8 + seed) % 360) : this.f.pal.line;
+    const R = k * (0.11 + r() * 0.09);
+    const beat = Math.sin(T * 1.4 + seed);
+    const bw = R * (1 + beat * 0.07);
+    const bh = R * (0.72 - beat * 0.08);
+    const lean = Math.sin(T * 0.4 + seed) * 0.06;
+    const tint = r() < 0.4 ? hueTurn(this.f.pal.glow, (T * 6 + seed) % 360) : this.f.pal.line;
     const col = mix(INK, tint, this.f.invert);
+    const { ctx } = this.f;
+    ctx.save();
+    ctx.rotate(lean);
+    // the bell: a thin double line, the inner one fainter, with a fringe of bulbs at the rim
     const bell = new Path2D();
+    const rim: Array<[number, number]> = [];
     bell.moveTo(-bw, 0);
-    bell.bezierCurveTo(-bw, -bh * 1.3, bw, -bh * 1.3, bw, 0);
-    const scallops = 8;
-    for (let i = scallops; i > 0; i--) {
-      const x0 = -bw + (2 * bw * i) / scallops;
-      const x1 = -bw + (2 * bw * (i - 1)) / scallops;
-      bell.quadraticCurveTo((x0 + x1) / 2, bh * 0.12, x1, 0);
+    bell.bezierCurveTo(-bw * 1.02, -bh * 1.25, bw * 1.02, -bh * 1.35, bw, 0);
+    const n = 16;
+    for (let i = n; i >= 0; i--) {
+      const x = -bw + (2 * bw * i) / n;
+      const y = Math.sin(i * 1.7 + T * 2) * R * 0.025 + R * 0.04;
+      rim.push([x, y]);
+      bell.lineTo(x, y);
     }
-    this.fill(bell, 0.55);
-    this.stroke(bell, 1, fade, col);
+    const inner = new Path2D();
+    inner.moveTo(-bw * 0.82, R * 0.02);
+    inner.bezierCurveTo(-bw * 0.85, -bh * 0.98, bw * 0.85, -bh * 1.06, bw * 0.82, R * 0.02);
+    this.fill(bell, 0.16);
+    this.stroke(bell, 0.9, fade, col);
+    this.stroke(inner, 0.4, fade * 0.5, col);
+    // radial canals
     const canals = new Path2D();
-    for (let i = 1; i < 6; i++) {
-      const x = -bw + (2 * bw * i) / 6;
-      canals.moveTo(x * 0.3, -bh * 0.95);
-      canals.quadraticCurveTo(x * 0.8, -bh * 0.5, x, 0);
+    for (let i = 0; i < 16; i++) {
+      const u = (i + 0.5) / 16;
+      const x = -bw + 2 * bw * u;
+      canals.moveTo(x * 0.15, -bh * 0.85);
+      canals.quadraticCurveTo(x * 0.75, -bh * 0.55 * (1 - Math.abs(u - 0.5)), x * 0.97, R * 0.03);
     }
-    this.stroke(canals, 0.5, fade * 0.55, col);
+    this.stroke(canals, 0.3, fade * 0.45, col);
+    // four horseshoe gonads, the thing that looks back
+    const gon = new Path2D();
+    for (let g = 0; g < 4; g++) {
+      const gx = (g - 1.5) * bw * 0.34;
+      const gy = -bh * 0.55 + Math.abs(g - 1.5) * bh * 0.12;
+      gon.moveTo(gx - R * 0.09, gy + R * 0.06);
+      gon.bezierCurveTo(gx - R * 0.12, gy - R * 0.12, gx + R * 0.12, gy - R * 0.12, gx + R * 0.09, gy + R * 0.06);
+    }
+    this.stroke(gon, 0.8, fade * 0.7, this.f.invert > 0.35 ? hueTurn(this.f.pal.accent, 330) : col);
+    // the rim's tentacle bulbs and the tentacles, hair-fine, very long, beaded with stings
     const tent = new Path2D();
-    for (let i = 0; i < 7; i++) {
-      const x0 = -bw * 0.8 + (1.6 * bw * i) / 6;
-      tent.moveTo(x0, 0);
-      const L = R * (2.5 + r() * 2.5);
-      for (let s = 1; s <= 10; s++) {
-        const u = s / 10;
-        tent.lineTo(x0 + Math.sin(T * 1.1 + i + u * 4) * R * 0.25 * u, u * L);
+    const stings: Array<[number, number]> = [];
+    rim.forEach(([x0, y0], i) => {
+      if (i % 2) return;
+      tent.moveTo(x0 + R * 0.015, y0);
+      tent.arc(x0, y0, R * 0.015, 0, TAU);
+      tent.moveTo(x0, y0);
+      const L = R * (3 + r() * 5);
+      for (let s = 1; s <= 16; s++) {
+        const u = s / 16;
+        const tx = x0 + Math.sin(T * 0.9 + i * 0.7 + u * 5) * R * 0.3 * u - lean * u * L;
+        const ty = y0 + u * L;
+        tent.lineTo(tx, ty);
+        if (s % 4 === 0) stings.push([tx, ty]);
+      }
+    });
+    this.stroke(tent, 0.3, fade * 0.65, col);
+    // the oral arms: frilled ribbons, twisting, hanging from the centre
+    const arms = new Path2D();
+    for (let a = 0; a < 4; a++) {
+      const off = (a - 1.5) * R * 0.12;
+      const L = R * (1.6 + r() * 0.8);
+      for (const side of [-1, 1]) {
+        arms.moveTo(off, R * 0.04);
+        for (let s = 1; s <= 18; s++) {
+          const u = s / 18;
+          const twist = Math.sin(u * 9 + T * 1.3 + a);
+          arms.lineTo(off + Math.sin(T * 0.7 + a + u * 3) * R * 0.25 * u + side * R * 0.06 * twist * (0.4 + u), R * 0.04 + u * L);
+        }
       }
     }
-    this.stroke(tent, 0.5, fade * 0.7, col);
+    this.stroke(arms, 0.5, fade * 0.85, col);
+    if (this.f.invert > 0.35) for (const [x, y] of stings) this.dot(x, y, 0.6, tint, fade * 0.5);
+    ctx.restore();
   }
 
   private chain(k: number, seed: number, T: number, fade: number) {

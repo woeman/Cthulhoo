@@ -95,6 +95,10 @@ export function drawDeepOrnament(ink: Ink, kind: Ornament['kind'] | 'creature', 
       return tendril(ink, k, r, T, fade, span);
     case 'motes':
       return motes(ink, k, r, T, fade);
+    case 'reef':
+      return reef(ink, k, r, T, fade);
+    case 'coldreef':
+      return coldreef(ink, k, r, T, fade);
   }
 }
 
@@ -1941,4 +1945,193 @@ function echo(ink: Ink, k: number, T: number) {
   ink.stroke(p, 1.1, a, ink.f.pal.glow);
   ctx.restore();
   lamp(ink, R * 0.12, -R * 1.25, 1.6, ink.f.pal.glow, a);
+}
+
+// ------------------------------------------------------------ reefs
+
+/**
+ * A coral reef in the last of the light, engraved: a mound of rock and old coral,
+ * staghorn branching up out of it, a table coral on its stalk, brain domes, anemones
+ * reaching, and small hard fish keeping close to the holes. It sits low on its side.
+ */
+function reef(ink: Ink, k: number, r: () => number, T: number, fade: number) {
+  const W = k * (0.9 + r() * 0.4);
+  // the mound: old coral rock, lumpy, rounded, falling away at the sides
+  const base = new Path2D();
+  const pts: Array<[number, number]> = [];
+  for (let i = 0; i <= 14; i++) {
+    const u = i / 14;
+    const x = (u - 0.5) * W * 1.2;
+    const y = k * 0.32 - Math.pow(Math.sin(u * Math.PI), 0.7) * k * (0.2 + r() * 0.07);
+    pts.push([x, y]);
+  }
+  base.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length - 1; i++) {
+    const mx = (pts[i][0] + pts[i + 1][0]) / 2;
+    const my = (pts[i][1] + pts[i + 1][1]) / 2;
+    base.quadraticCurveTo(pts[i][0], pts[i][1], mx, my);
+  }
+  base.lineTo(pts[pts.length - 1][0], pts[pts.length - 1][1]);
+  ink.fill(base, 0.55);
+  ink.stroke(base, 1, fade);
+  // its grain, hatched
+  const hatch = new Path2D();
+  for (let i = 1; i < pts.length - 1; i += 1) {
+    const [x, y] = pts[i];
+    hatch.moveTo(x, y + k * 0.015);
+    hatch.lineTo(x - k * 0.03, y + k * 0.06 + r() * k * 0.04);
+  }
+  ink.stroke(hatch, 0.5, fade * 0.5);
+  const pits = new Path2D();
+  for (let i = 0; i < 26; i++) ring(pits, (r() - 0.5) * W * 0.9, k * (0.2 + r() * 0.1), k * (0.004 + r() * 0.008));
+  ink.stroke(pits, 0.5, fade * 0.6);
+  // staghorn: forking branches with blunt tips
+  const stag = new Path2D();
+  const tips: Array<[number, number]> = [];
+  const grow = (x: number, y: number, a: number, L: number, d: number) => {
+    const sw = Math.sin(T * 0.25 + x * 0.02) * 0.02;
+    const ex = x + Math.cos(a + sw) * L;
+    const ey = y + Math.sin(a + sw) * L;
+    stag.moveTo(x, y);
+    stag.lineTo(ex, ey);
+    if (d > 0) {
+      grow(ex, ey, a - 0.35 - r() * 0.25, L * 0.75, d - 1);
+      if (r() < 0.8) grow(ex, ey, a + 0.3 + r() * 0.25, L * 0.72, d - 1);
+    } else tips.push([ex, ey]);
+  };
+  const clumps = 2 + Math.floor(r() * 2);
+  for (let c = 0; c < clumps; c++) grow((r() - 0.5) * W * 0.8, k * 0.08, -Math.PI / 2 + (r() - 0.5) * 0.5, k * (0.09 + r() * 0.04), 3);
+  ink.stroke(stag, 2.2, fade);
+  ink.stroke(stag, 1, fade, ink.water);
+  const caps = new Path2D();
+  tips.forEach(([x, y]) => ring(caps, x, y, k * 0.008));
+  ink.stroke(caps, 0.7, fade);
+  // a table coral: a flat plate on a stalk, ribbed underneath
+  const tx = (r() - 0.5) * W * 0.6;
+  const tw = k * (0.18 + r() * 0.08);
+  const table = new Path2D();
+  table.moveTo(tx, k * 0.08);
+  table.lineTo(tx, -k * 0.1);
+  table.addPath(oval(tx, -k * 0.11, tw, tw * 0.13));
+  for (let i = 0; i < 9; i++) {
+    const u = i / 8 - 0.5;
+    table.moveTo(tx, -k * 0.1);
+    table.lineTo(tx + u * tw * 1.9, -k * 0.11 + tw * 0.08 * (1 - Math.abs(u)));
+  }
+  ink.fill(oval(tx, -k * 0.11, tw, tw * 0.13), 0.8);
+  ink.stroke(table, 0.8, fade);
+  // anemones: a column and a crown of tentacles that reach and draw back
+  const an = new Path2D();
+  for (let a = 0; a < 3; a++) {
+    const ax = (r() - 0.5) * W;
+    const ay = k * (0.03 + r() * 0.06);
+    const reach = 0.75 + 0.25 * Math.sin(T * 0.8 + a * 2);
+    an.moveTo(ax - k * 0.02, ay + k * 0.05);
+    an.lineTo(ax - k * 0.025, ay);
+    an.moveTo(ax + k * 0.02, ay + k * 0.05);
+    an.lineTo(ax + k * 0.025, ay);
+    for (let t = 0; t < 14; t++) {
+      const ang = -Math.PI / 2 + (t - 6.5) * 0.2;
+      const L = k * 0.07 * reach;
+      an.moveTo(ax, ay);
+      an.quadraticCurveTo(ax + Math.cos(ang) * L * 0.6 + Math.sin(T + t) * k * 0.006, ay + Math.sin(ang) * L * 0.6, ax + Math.cos(ang) * L, ay + Math.sin(ang) * L);
+    }
+  }
+  ink.stroke(an, 0.6, fade, ink.f.invert > 0.35 ? hueTurn(ink.f.pal.accent, 300) : undefined);
+  // brain domes, ridged
+  const dome = new Path2D();
+  for (let b = 0; b < 2; b++) {
+    const bx = (r() - 0.5) * W;
+    const R = k * (0.05 + r() * 0.03);
+    dome.moveTo(bx - R, k * 0.12);
+    dome.quadraticCurveTo(bx, k * 0.12 - R * 1.6, bx + R, k * 0.12);
+    for (let i = 1; i < 4; i++) {
+      dome.moveTo(bx - R * (1 - i * 0.25), k * 0.12);
+      dome.quadraticCurveTo(bx + Math.sin(i * 3) * R * 0.2, k * 0.12 - R * (1.6 - i * 0.4), bx + R * (1 - i * 0.25), k * 0.12);
+    }
+  }
+  ink.stroke(dome, 0.7, fade);
+  // fish keeping close, darting
+  const fishes = new Path2D();
+  for (let f = 0; f < 5; f++) {
+    const a = T * 0.5 + f * 1.3;
+    const fx = Math.cos(a) * W * 0.35 + (r() - 0.5) * k * 0.1;
+    const fy = -k * 0.15 + Math.sin(a * 1.3) * k * 0.05;
+    ink.fish(fishes, fx, fy, Math.sin(a) > 0 ? Math.PI : 0, k * 0.06);
+  }
+  ink.stroke(fishes, 0.7, fade * 0.9);
+}
+
+/**
+ * A cold-water coral reef, below the light: white branching Lophelia, each tip a
+ * cup with a polyp in it, old dead coral grey underneath, and the long arms of a
+ * squat lobster feeling out from a crevice.
+ */
+function coldreef(ink: Ink, k: number, r: () => number, T: number, fade: number) {
+  const W = k * (0.8 + r() * 0.4);
+  const rubble = new Path2D();
+  for (let i = 0; i < 30; i++) {
+    const x = (r() - 0.5) * W;
+    const y = k * (0.18 + r() * 0.1);
+    const a = r() * Math.PI;
+    const L = k * (0.02 + r() * 0.03);
+    rubble.moveTo(x - Math.cos(a) * L, y - Math.sin(a) * L);
+    rubble.lineTo(x + Math.cos(a) * L, y + Math.sin(a) * L);
+  }
+  ink.stroke(rubble, 0.6, fade * 0.6);
+  const live = new Path2D();
+  const cups: Array<[number, number, number]> = [];
+  const grow = (x: number, y: number, a: number, L: number, d: number) => {
+    let cx = x;
+    let cy = y;
+    let ca = a;
+    for (let s = 0; s < 3; s++) {
+      ca += (r() - 0.5) * 0.7;
+      const nx = cx + Math.cos(ca) * L;
+      const ny = cy + Math.sin(ca) * L;
+      live.moveTo(cx, cy);
+      live.lineTo(nx, ny);
+      cups.push([nx, ny, ca]);
+      cx = nx;
+      cy = ny;
+    }
+    if (d > 0) {
+      grow(cx, cy, ca - 0.5, L * 0.85, d - 1);
+      grow(cx, cy, ca + 0.5, L * 0.85, d - 1);
+    }
+  };
+  for (let c = 0; c < 3; c++) grow((r() - 0.5) * W * 0.8, k * 0.2, -Math.PI / 2 + (r() - 0.5) * 0.6, k * 0.035, 3);
+  ink.stroke(live, 1.1, fade);
+  const cupP = new Path2D();
+  const polyp = new Path2D();
+  cups.forEach(([x, y, a], i) => {
+    const w = k * 0.012;
+    cupP.moveTo(x - Math.sin(a) * w, y + Math.cos(a) * w);
+    cupP.lineTo(x + Math.cos(a) * w * 1.6 - Math.sin(a) * w * 1.3, y + Math.sin(a) * w * 1.6 + Math.cos(a) * w * 1.3);
+    cupP.moveTo(x + Math.sin(a) * w, y - Math.cos(a) * w);
+    cupP.lineTo(x + Math.cos(a) * w * 1.6 + Math.sin(a) * w * 1.3, y + Math.sin(a) * w * 1.6 - Math.cos(a) * w * 1.3);
+    if (i % 2 === 0) {
+      const open = 0.5 + 0.5 * Math.sin(T * 0.7 + i);
+      for (let t = -2; t <= 2; t++) {
+        polyp.moveTo(x + Math.cos(a) * w * 1.6, y + Math.sin(a) * w * 1.6);
+        polyp.lineTo(x + Math.cos(a + t * 0.35) * w * (2.2 + open * 1.4), y + Math.sin(a + t * 0.35) * w * (2.2 + open * 1.4));
+      }
+    }
+  });
+  ink.stroke(cupP, 0.6, fade);
+  ink.stroke(polyp, 0.4, fade * 0.8, ink.f.pal.glow);
+  // a squat lobster's arms, feeling out from under the coral
+  const lob = new Path2D();
+  const lx = (r() - 0.5) * W * 0.5;
+  const ly = k * 0.2;
+  for (const s2 of [-1, 1]) {
+    const reach = 0.8 + 0.2 * Math.sin(T * 0.6 + s2);
+    lob.moveTo(lx, ly);
+    lob.lineTo(lx + s2 * k * 0.08 * reach, ly - k * 0.03);
+    lob.lineTo(lx + s2 * k * 0.16 * reach, ly - k * 0.01);
+    lob.moveTo(lx + s2 * k * 0.16 * reach, ly - k * 0.01);
+    lob.lineTo(lx + s2 * k * 0.19 * reach, ly - k * 0.03);
+  }
+  ink.stroke(lob, 0.9, fade, ink.f.invert > 0.35 ? hueTurn(ink.f.pal.accent, 350) : undefined);
+  eyes(ink, [[lx - k * 0.01, ly - k * 0.015, k * 0.006], [lx + k * 0.01, ly - k * 0.015, k * 0.006]], fade);
 }
