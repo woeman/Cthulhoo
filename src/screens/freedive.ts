@@ -223,7 +223,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   const flowEl = h('div', { class: 'fd-flow', 'aria-hidden': 'true' });
   const tapZone = h('button', { class: 'fd-offer', type: 'button', hidden: true, 'aria-label': 'Touch the tentacle and be taken deeper' });
   const beast = h('img', { class: 'fd-vista fd-beast', src: 'freedive/m-siphon.webp', alt: '', 'aria-hidden': 'true', decoding: 'async' }) as HTMLImageElement;
-  const el = h('section', { class: 'screen fd-screen', 'aria-label': 'Free Dive' }, vista, beast, canvas, veil, blots, bar, depthEl, banner, whisperEl, warnEl, flowEl, hint, tapZone, card);
+  const reel = h('video', { class: 'fd-reel', muted: '', loop: '', playsinline: '', preload: 'none', 'aria-hidden': 'true', disablepictureinpicture: '' }) as HTMLVideoElement;
+  reel.muted = true;
+  const el = h('section', { class: 'screen fd-screen', 'aria-label': 'Free Dive' }, vista, reel, beast, canvas, veil, blots, bar, depthEl, banner, whisperEl, warnEl, flowEl, hint, tapZone, card);
 
   // ------------------------------------------------------------ state
 
@@ -872,7 +874,6 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   // Will's painted plates, from his comic, met once each on the way down; past the named
   // zones they come back in other inks, and some of them hang upside down
   const PLATES: Array<{ at: number; src: string }> = [
-    { at: 400, src: 'kelp-cathedral' },
     { at: 1000, src: 'doorway' },
     { at: 2400, src: 'zone-sponges' },
     { at: 3300, src: 'zone-whalefall' },
@@ -898,8 +899,44 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (i < 0 || Math.abs(d - at) > PLATE_NEAR) return null;
     return { at, src: DEEP_PLATES[hash(i * 911 + 5) % DEEP_PLATES.length], flip: i % 3 === 1 };
   }
+  // Will's three moving pictures, aged like the plates: they take a plate's place while
+  // you pass them, and play only then
+  const REELS = [
+    { at: 400, src: 'v-kelp' },
+    { at: 1700, src: 'v-biolum' },
+    { at: 10250, src: 'v-eye' },
+  ];
+  const REEL_NEAR = 300;
+  let reelSrc = '';
+  const reelExt = reel.canPlayType('video/mp4; codecs="avc1.42E01E"') ? 'mp4' : 'webm';
+  function placeReel(): boolean {
+    const r = REELS.find((x) => Math.abs(cam - x.at) <= REEL_NEAR);
+    if (!r) {
+      if (reelSrc && !reel.paused) reel.pause();
+      if (reel.style.opacity !== '0') reel.style.opacity = '0';
+      return false;
+    }
+    if (r.src !== reelSrc) {
+      reelSrc = r.src;
+      reel.src = `freedive/${r.src}.${reelExt}`;
+    }
+    if (reel.paused) void reel.play().catch(() => {});
+    const near = Math.abs(cam - r.at);
+    const iw = Math.max(W, H * 0.5625) * 1.05;
+    const ih = iw / 0.5625;
+    const top = H / 2 + (r.at - cam) * pxPerM * 0.35 - ih / 2;
+    reel.style.width = `${iw}px`;
+    reel.style.transform = `translate(${(W - iw) / 2}px, ${top}px)`;
+    reel.style.opacity = String(Math.min(1, Math.max(0, 1 - near / REEL_NEAR) * 1.5) * 0.9);
+    return true;
+  }
+
   let vistaSrc = 'doorway';
   function placeVista() {
+    if (placeReel()) {
+      if (vista.style.opacity !== '0') vista.style.opacity = '0';
+      return;
+    }
     const p = plateNear(cam);
     if (!p) {
       if (vista.style.opacity !== '0') vista.style.opacity = '0';
@@ -931,7 +968,6 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     { at: 6000, src: 'm-tripod', way: 'floor', size: 1.0 },
     { at: 7200, src: 'm-coil', way: 'cross', size: 1.7 },
     { at: 8400, src: 'm-spiral', way: 'turn', size: 1.15 },
-    { at: 10000, src: 'm-eye', way: 'open', size: 1.25 },
   ];
   const BEAST_NEAR = 260;
   const beastsSeen = new Set<number>();
