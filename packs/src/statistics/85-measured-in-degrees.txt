@@ -1,0 +1,46 @@
+id: statistics-measured-in-degrees
+text: Name something measured in degrees.
+flavor: The angle of the wreck was 37 degrees yesterday. Today it is 38, and nothing touched it.
+rules: Anything measured in degrees: temperature, angles, positions on Earth and so on.
+section: Data
+---
+1 Temperature | Temperatures | The weather | Weather
+1 Angles | Angle | Corners
+1 Oven | Oven temperature | Cooking temperature
+1 Body temperature | Fever
+1 Compass | Compass direction | Direction | Bearing | Bearings
+1 Circle | A full circle | 360 | Turn
+2 Latitude | Longitude | Coordinates | Map coordinates
+2 Water temperature | Pool temperature | Bath temperature | Ocean temperature
+2 Air conditioning | Thermostat | Heater
+2 Triangle | Triangles | Right angle | Shapes
+2 Pie chart | Sectors
+2 Slope | Hill | Gradient | Incline | Ramp
+2 Skateboarding tricks | 360 | 180 | 540 | 900 | Ollie | Skateboarding | Skateboard
+2 Fridge | Freezer
+2 Snowboarding | Spins | Twists
+2 Car wheels | Steering | Wheel alignment
+2 Clock hands | Clock
+2 Longitude lines | Equator | Prime meridian
+2 Burns | First-degree burn | Second-degree burn | Third-degree burn
+2 Kelvin | Celsius | Fahrenheit
+2 Golf club | Loft | Club face
+2 Tilt | Earth's tilt | Axial tilt
+2 Protractor | Set square
+3 Star positions | Altitude | Declination | Right ascension
+3 Arc | Arc of a circle | Sector angle
+3 Knee bend | Joint angle | Range of motion | Flexibility | Knee | Elbow
+3 Wind direction
+3 Roof pitch | Pitch
+3 Solar panel angle | Solar panel | Solar panels
+3 Coffee | Tea | Roasting
+3 Frost | Freezing point | Boiling point | Melting point
+3 Spinal curve | Scoliosis | Cobb angle
+3 Alcohol strength | Proof | Alcohol
+4 Sun's elevation | Solar elevation | Zenith angle
+4 Brewster's angle | Angle of incidence | Angle of refraction
+4 Magnetic declination | Magnetic variation
+4 Baumé | Brix | Plato
+6 Degree of frost :: An old way of saying how far below freezing it is: in Fahrenheit, 10 degrees of frost means 22 °F.
+x Kilometres | Metres :: Those measure distance, not degrees.
+- Kilograms | Litres

@@ -1,0 +1,38 @@
+id: statistics-survey-question-types
+text: Name a type of question or answer you might find on a survey.
+flavor: Question 1: Are you alone? Tick yes or no. Question 2: Are you sure?
+rules: Any kind of survey question, or any way a survey lets you answer.
+section: Data
+---
+1 Multiple choice | Multiple-choice | Multi choice | Pick one
+1 Yes or no | Yes/no | Yes no question | Yes or no question | True or false | True/false
+1 Rating scale | Rating | Rate from 1 to 10 | 1 to 10 | Scale of 1 to 10 | Out of 10 | Rate out of 5 | Scale | Scales | 1-10 | 1 to 5
+1 Open-ended question | Open question | Open ended | Free text | Short answer | Write your own answer | Comment box | Comments | Long answer | Written answer | Fill in the blank | Paragraph
+1 Tick box | Tick boxes | Checkbox | Check box | Tick all that apply | Select all that apply
+2 Likert scale | Strongly agree | Agree or disagree | Agree disagree | Strongly disagree | Neutral
+2 Star rating | Stars | Five stars | 5 stars
+2 Closed question | Closed-ended question | Closed ended
+2 Dropdown | Drop-down list | Drop down menu | Pick from a list
+2 Ranking question | Rank in order | Ranking | Put in order | Order of preference | Rank
+2 Smiley faces | Emoji scale | Happy or sad face | Faces scale | Emoji
+2 Thumbs up or down | Thumbs up | Like or dislike
+2 Slider | Sliding scale
+2 Number answer | Numerical answer | How many | Enter a number | Number | Numbers
+2 Demographic questions | Age question | Gender question | Postcode question | Demographic | Demographics | Age | Gender
+2 Other (please specify) | Other | Please specify
+3 Net Promoter Score | NPS | How likely are you to recommend | Recommend to a friend
+3 Matrix question | Grid question | Table of questions | Matrix
+3 Semantic differential | Opposite words scale
+3 Dichotomous question | Two-choice question | Either or
+3 Filter question | Skip question | Screening question | Skip logic
+3 Leading question | Loaded question | Double-barrelled question | Double barrelled question
+3 Attention check | Trick question
+3 Constant sum | Share out 100 points
+4 Visual analogue scale | VAS
+4 Guttman scale | Cumulative scale
+4 MaxDiff | Best-worst scaling | Best worst
+4 Conjoint analysis | Conjoint | Choice-based conjoint
+4 Randomised response | Randomized response
+6 Bogus pipeline :: An old trick: researchers wired people to a fake "lie detector" so they answered survey questions more honestly. It worked, though the machine did nothing.
+x Essay | Exam :: That's schoolwork, not a survey.
+- Crossword | Sudoku

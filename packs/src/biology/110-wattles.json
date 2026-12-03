@@ -1,0 +1,795 @@
+{
+ "id": "biology-wattles",
+ "text": "Name a kind of wattle or acacia.",
+ "category": "nature",
+ "flavor": "Gold puffs bloom along the cliff above. Their pollen drifts down and settles on black water.",
+ "rules": "Any wattle or acacia, from Australia or anywhere else, including the African thorn trees now called Vachellia or Senegalia.",
+ "answers": [
+  {
+   "answer": "Golden wattle",
+   "aliases": [
+    "Acacia pycnantha",
+    "Gold wattle",
+    "Broad-leaved wattle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Silver wattle",
+   "aliases": [
+    "Acacia dealbata",
+    "Mimosa",
+    "Mimosa tree"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black wattle",
+   "aliases": [
+    "Late black wattle",
+    "Acacia mearnsii",
+    "Callicoma",
+    "Early black wattle",
+    "Acacia decurrens"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cootamundra wattle",
+   "aliases": [
+    "Acacia baileyana",
+    "Cootamundra",
+    "Bailey's wattle",
+    "Purple-leaf wattle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mulga",
+   "aliases": [
+    "Acacia aneura",
+    "Mulga tree",
+    "Mulga scrub"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sydney golden wattle",
+   "aliases": [
+    "Acacia longifolia",
+    "Sallow wattle",
+    "Long-leaved wattle",
+    "Coastal wattle",
+    "Acacia sophorae",
+    "Sydney wattle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blackwood",
+   "aliases": [
+    "Acacia melanoxylon",
+    "Tasmanian blackwood",
+    "Australian blackwood"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gidgee",
+   "aliases": [
+    "Gidyea",
+    "Gidgea",
+    "Stinking wattle",
+    "Acacia cambagei",
+    "Stinking gidgee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brigalow",
+   "aliases": [
+    "Acacia harpophylla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Myall",
+   "aliases": [
+    "Weeping myall",
+    "Boree",
+    "Acacia pendula",
+    "Silver myall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yarran",
+   "aliases": [
+    "Acacia homalophylla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lancewood",
+   "aliases": [
+    "Acacia shirleyi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mudgee wattle",
+   "aliases": [
+    "Acacia spectabilis",
+    "Glory wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ovens wattle",
+   "aliases": [
+    "Acacia pravissima",
+    "Wedge-leaved wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knife-leaf wattle",
+   "aliases": [
+    "Acacia cultriformis",
+    "Dog-tooth wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Queensland silver wattle",
+   "aliases": [
+    "Acacia podalyriifolia",
+    "Pearl wattle",
+    "Mount Morgan wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hickory wattle",
+   "aliases": [
+    "Acacia implexa",
+    "Lightwood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prickly Moses",
+   "aliases": [
+    "Acacia verticillata",
+    "Prickly mimosa",
+    "Star-leaf wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juniper wattle",
+   "aliases": [
+    "Acacia ulicifolia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedge wattle",
+   "aliases": [
+    "Kangaroo thorn",
+    "Kangaroo wattle",
+    "Acacia paradoxa",
+    "Paradox wattle",
+    "Acacia armata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunshine wattle",
+   "aliases": [
+    "Acacia terminalis",
+    "Peppermint wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Myrtle wattle",
+   "aliases": [
+    "Acacia myrtifolia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweet wattle",
+   "aliases": [
+    "Acacia suaveolens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gold dust wattle",
+   "aliases": [
+    "Acacia acinacea",
+    "Wreath wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wirilda",
+   "aliases": [
+    "Acacia retinodes",
+    "Swamp wattle",
+    "Everblooming wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green wattle",
+   "aliases": [
+    "Acacia irrolata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry jam wattle",
+   "aliases": [
+    "Jam wattle",
+    "Acacia acuminata",
+    "Raspberry jam tree",
+    "Jam tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elegant wattle",
+   "aliases": [
+    "Acacia victoriae",
+    "Bramble wattle",
+    "Prickly wattle",
+    "Gundabluey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coojong",
+   "aliases": [
+    "Acacia saligna",
+    "Golden wreath wattle",
+    "Orange wattle",
+    "Port Jackson willow",
+    "Blue-leaved wattle",
+    "Port Jackson wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-stemmed wattle",
+   "aliases": [
+    "Acacia rubida",
+    "Red-leaved wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snowy River wattle",
+   "aliases": [
+    "Acacia boormanii"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cedar wattle",
+   "aliases": [
+    "Acacia elata",
+    "Mountain cedar wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella bush",
+   "aliases": [
+    "Acacia ligulata",
+    "Umbrella wattle",
+    "Sandhill wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dead finish",
+   "aliases": [
+    "Acacia tetragonophylla",
+    "Kurara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Witchetty bush",
+   "aliases": [
+    "Acacia kempeana",
+    "Witjuti bush"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ironwood",
+   "aliases": [
+    "Acacia estrophiolata",
+    "Ironwood wattle",
+    "Southern ironwood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ear-pod wattle",
+   "aliases": [
+    "Acacia auriculiformis",
+    "Earleaf acacia",
+    "Northern black wattle",
+    "Auri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spearwood",
+   "aliases": [
+    "Acacia doratoxylon",
+    "Currawang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willow wattle",
+   "aliases": [
+    "Acacia salicina",
+    "Cooba",
+    "Native willow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "River cooba",
+   "aliases": [
+    "Acacia stenophylla",
+    "Eumong",
+    "Belalie",
+    "Dalby myall",
+    "Shoestring acacia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flax-leaf wattle",
+   "aliases": [
+    "Acacia linifolia",
+    "White wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sickle wattle",
+   "aliases": [
+    "Acacia falcata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fringed wattle",
+   "aliases": [
+    "Acacia fimbriata",
+    "Brisbane wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Box-leaf wattle",
+   "aliases": [
+    "Acacia buxifolia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spike wattle",
+   "aliases": [
+    "Acacia oxycedrus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden rain wattle",
+   "aliases": [
+    "Acacia prominens",
+    "Gosford wattle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain hickory",
+   "aliases": [
+    "Acacia penninervis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weeping boree",
+   "aliases": [
+    "Hairy wattle",
+    "Acacia vestita"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wallangarra wattle",
+   "aliases": [
+    "Acacia adunca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden mimosa",
+   "aliases": [
+    "Acacia farnesiana",
+    "Vachellia farnesiana",
+    "Sweet acacia",
+    "Mimosa bush",
+    "Needle bush",
+    "Cassie",
+    "Huisache"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Koa",
+   "aliases": [
+    "Acacia koa",
+    "Hawaiian koa",
+    "Koa tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Georgina gidgee",
+   "aliases": [
+    "Acacia georginae",
+    "Poison gidgee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bowyakka",
+   "aliases": [
+    "Acacia microsperma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western myall",
+   "aliases": [
+    "Acacia papyrocarpa",
+    "Acacia sclerophylla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bastard mulga",
+   "aliases": [
+    "Horse mulga",
+    "Acacia ramulosa",
+    "Acacia stowardii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snakewood",
+   "aliases": [
+    "Acacia xiphophylla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turpentine mulga",
+   "aliases": [
+    "Acacia brachystachya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black gidgee",
+   "aliases": [
+    "Acacia argyrodendron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nealie",
+   "aliases": [
+    "Acacia rigens",
+    "Needle wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acacia parramattensis",
+   "aliases": [
+    "Parramatta wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cinnamon wattle",
+   "aliases": [
+    "Acacia leprosa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Showy wattle",
+   "aliases": [
+    "Acacia decora",
+    "Western silver wattle",
+    "Graceful wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acacia gunnii",
+   "aliases": [
+    "Ploughshare wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wyalong wattle",
+   "aliases": [
+    "Acacia cardiophylla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acacia beckleri",
+   "aliases": [
+    "Barrier Range wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dagger wattle",
+   "aliases": [
+    "Acacia siculiformis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zig-zag wattle",
+   "aliases": [
+    "Acacia macradenia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fern-leaf wattle",
+   "aliases": [
+    "Acacia filicifolia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mallee wattle",
+   "aliases": [
+    "Acacia montana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Acacia floribunda",
+   "aliases": [
+    "White sallow wattle",
+    "Gossamer wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wallowa",
+   "aliases": [
+    "Acacia calamifolia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bent-leaf wattle",
+   "aliases": [
+    "Acacia flexifolia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umbrella thorn",
+   "aliases": [
+    "Vachellia tortilis",
+    "Acacia tortilis",
+    "Umbrella acacia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fever tree",
+   "aliases": [
+    "Vachellia xanthophloea",
+    "Acacia xanthophloea",
+    "Yellow fever acacia",
+    "Fever tree acacia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gum arabic tree",
+   "aliases": [
+    "Senegalia senegal",
+    "Acacia senegal",
+    "Gum acacia",
+    "Kher",
+    "Hashab"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Babul",
+   "aliases": [
+    "Vachellia nilotica",
+    "Acacia nilotica",
+    "Gum arabic acacia",
+    "Prickly acacia",
+    "Egyptian thorn",
+    "Babool"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whistling thorn",
+   "aliases": [
+    "Vachellia drepanolobium",
+    "Acacia drepanolobium",
+    "Ant-gall acacia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camel thorn",
+   "aliases": [
+    "Vachellia erioloba",
+    "Acacia erioloba",
+    "Giraffe thorn",
+    "Kameeldoring"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweet thorn",
+   "aliases": [
+    "Vachellia karroo",
+    "Acacia karroo",
+    "Karoo thorn",
+    "Cape thorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Knob thorn",
+   "aliases": [
+    "Senegalia nigrescens",
+    "Acacia nigrescens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catclaw acacia",
+   "aliases": [
+    "Senegalia greggii",
+    "Acacia greggii",
+    "Catclaw",
+    "Wait-a-minute bush",
+    "Texas catclaw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red acacia",
+   "aliases": [
+    "Vachellia seyal",
+    "Acacia seyal",
+    "Shittim wood",
+    "Talh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blackthorn acacia",
+   "aliases": [
+    "Senegalia mellifera",
+    "Acacia mellifera",
+    "Hook thorn",
+    "Swarthaak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monkey thorn",
+   "aliases": [
+    "Senegalia galpinii",
+    "Acacia galpinii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bullhorn acacia",
+   "aliases": [
+    "Vachellia cornigera",
+    "Acacia cornigera",
+    "Bull's horn acacia",
+    "Bullhorn wattle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shittah tree",
+   "aliases": [
+    "Acacia raddiana",
+    "Vachellia raddiana",
+    "Shittah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waddywood",
+   "aliases": [
+    "Acacia peuce",
+    "Waddi",
+    "Waddi tree",
+    "Birdsville wattle"
+   ],
+   "tier": 6,
+   "lore": "A rare, slow-growing desert wattle with very hard wood. It grows in only three places, near Birdsville, Boulia and Andado, on the edges of the Simpson Desert."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Wattle",
+   "aliases": [
+    "Wattles",
+    "Acacia",
+    "Acacias",
+    "Wattle tree",
+    "Wattle bush"
+   ],
+   "reason": "Which kind? The deep wants a species."
+  },
+  {
+   "answer": "Wattlebird",
+   "aliases": [
+    "Red wattlebird",
+    "Little wattlebird",
+    "Wattleseed",
+    "Wattle and daub",
+    "Wattle Day"
+   ],
+   "reason": "Named after the plant, but not a kind of it."
+  },
+  {
+   "answer": "Sensitive plant",
+   "aliases": [
+    "Mimosa pudica",
+    "Black locust",
+    "Robinia",
+    "False acacia",
+    "Silk tree",
+    "Albizia",
+    "Persian silk tree",
+    "Jacaranda",
+    "Cassia",
+    "Golden shower",
+    "Pea flower"
+   ],
+   "reason": "A cousin of the wattle in looks or family, but not one. Which one?"
+  }
+ ],
+ "section": "Plants"
+}

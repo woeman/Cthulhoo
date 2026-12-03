@@ -1,0 +1,1214 @@
+{
+ "id": "biology-jungle-animals",
+ "text": "Name an animal that lives in the jungle.",
+ "category": "nature",
+ "flavor": "Green walls, dripping leaves and eyes in every shadow. The deep has its own jungle, of weed and bone.",
+ "rules": "Any animal that lives in tropical rainforest or jungle anywhere in the world, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Tiger",
+   "aliases": [
+    "Tigers",
+    "Bengal tiger",
+    "Sumatran tiger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gorilla",
+   "aliases": [
+    "Gorillas",
+    "Silverback",
+    "Mountain gorilla",
+    "Lowland gorilla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Parrots",
+    "Macaw",
+    "Macaws",
+    "Scarlet macaw"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Python",
+    "Boa",
+    "Boa constrictor",
+    "Anaconda",
+    "Green anaconda"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Orangutan",
+   "aliases": [
+    "Orangutans",
+    "Orangutang"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimp",
+    "Chimps",
+    "Chimpanzees"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toucan",
+   "aliases": [
+    "Toucans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sloth",
+   "aliases": [
+    "Sloths",
+    "Three-toed sloth",
+    "Two-toed sloth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Leopard",
+   "aliases": [
+    "Leopards",
+    "Panther",
+    "Black panther"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Asian elephant",
+    "Forest elephant",
+    "Elephants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Tree frog",
+    "Red-eyed tree frog",
+    "Poison dart frog",
+    "Poison frog",
+    "Dart frog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider monkey",
+   "aliases": [
+    "Spider monkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Howler monkey",
+   "aliases": [
+    "Howler",
+    "Howler monkeys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capuchin",
+   "aliases": [
+    "Capuchin monkey",
+    "Capuchins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Squirrel monkey",
+   "tier": 2
+  },
+  {
+   "answer": "Marmoset",
+   "aliases": [
+    "Marmosets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tamarin",
+   "aliases": [
+    "Golden lion tamarin",
+    "Tamarins",
+    "Emperor tamarin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baboon",
+   "aliases": [
+    "Mandrill",
+    "Drill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gibbon",
+   "aliases": [
+    "Gibbons",
+    "Siamang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonobo",
+   "aliases": [
+    "Bonobos",
+    "Pygmy chimpanzee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Lemurs",
+    "Ring-tailed lemur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Okapi",
+   "tier": 2
+  },
+  {
+   "answer": "Tapir",
+   "aliases": [
+    "Tapirs",
+    "Malayan tapir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhinoceros",
+   "aliases": [
+    "Rhino",
+    "Sumatran rhino",
+    "Javan rhino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hippo",
+   "aliases": [
+    "Pygmy hippo",
+    "Pygmy hippopotamus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Caiman",
+    "Caimans",
+    "Alligator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards",
+    "Iguana",
+    "Green iguana",
+    "Basilisk",
+    "Jesus Christ lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Chameleons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Komodo dragon",
+   "aliases": [
+    "Komodo",
+    "Monitor lizard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cobra",
+   "aliases": [
+    "King cobra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Viper",
+   "aliases": [
+    "Bushmaster",
+    "Fer-de-lance",
+    "Gaboon viper",
+    "Eyelash viper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tree python",
+   "aliases": [
+    "Green tree python",
+    "Reticulated python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Leafcutter ant",
+    "Army ant",
+    "Bullet ant",
+    "Fire ant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Blue morpho",
+    "Morpho",
+    "Birdwing butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Rhinoceros beetle",
+    "Goliath beetle",
+    "Hercules beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Mozzie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Tarantula",
+    "Goliath birdeater",
+    "Bird-eating spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Millipede"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stick insect",
+   "aliases": [
+    "Leaf insect",
+    "Walking stick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praying mantis",
+   "aliases": [
+    "Mantis",
+    "Orchid mantis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Fruit bat",
+    "Flying fox",
+    "Vampire bat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ocelot",
+   "tier": 3
+  },
+  {
+   "answer": "Clouded leopard",
+   "tier": 3
+  },
+  {
+   "answer": "Sun bear",
+   "aliases": [
+    "Sun bears"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sloth bear",
+   "tier": 3
+  },
+  {
+   "answer": "Anteater",
+   "aliases": [
+    "Giant anteater",
+    "Tamandua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo",
+   "tier": 3
+  },
+  {
+   "answer": "Capybara",
+   "aliases": [
+    "Capybaras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agouti",
+   "tier": 3
+  },
+  {
+   "answer": "Coati",
+   "aliases": [
+    "Coatimundi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinkajou",
+   "tier": 3
+  },
+  {
+   "answer": "Peccary",
+   "aliases": [
+    "Javelina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Piranha",
+   "aliases": [
+    "Piranhas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric eel",
+   "aliases": [
+    "Eel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "River dolphin",
+   "aliases": [
+    "Pink river dolphin",
+    "Amazon river dolphin",
+    "Boto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Otter",
+   "aliases": [
+    "Giant otter",
+    "Giant river otter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manatee",
+   "aliases": [
+    "Amazonian manatee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornbill",
+   "aliases": [
+    "Hornbills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bird of paradise",
+   "aliases": [
+    "Birds of paradise"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cassowary",
+   "aliases": [
+    "Cassowaries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harpy eagle",
+   "tier": 3
+  },
+  {
+   "answer": "Quetzal",
+   "aliases": [
+    "Resplendent quetzal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hummingbird",
+   "aliases": [
+    "Hummingbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peafowl",
+    "Peahen",
+    "Green peafowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cockatoo",
+   "aliases": [
+    "Palm cockatoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lorikeet",
+   "aliases": [
+    "Lory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tree kangaroo",
+   "tier": 3
+  },
+  {
+   "answer": "Cuscus",
+   "tier": 3
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Binturong",
+   "aliases": [
+    "Bearcat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Civet",
+   "aliases": [
+    "Palm civet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mongoose",
+   "tier": 3
+  },
+  {
+   "answer": "Slow loris",
+   "aliases": [
+    "Loris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarsier",
+   "tier": 3
+  },
+  {
+   "answer": "Proboscis monkey",
+   "tier": 3
+  },
+  {
+   "answer": "Colobus",
+   "aliases": [
+    "Colobus monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macaque",
+   "aliases": [
+    "Macaques",
+    "Rhesus monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Langur",
+   "aliases": [
+    "Leaf monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uakari",
+   "aliases": [
+    "Bald uakari"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saki",
+   "aliases": [
+    "Saki monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Titi monkey",
+   "aliases": [
+    "Titi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owl monkey",
+   "aliases": [
+    "Night monkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Muntjac",
+   "aliases": [
+    "Barking deer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse deer",
+   "aliases": [
+    "Chevrotain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bongo",
+   "tier": 3
+  },
+  {
+   "answer": "Forest buffalo",
+   "tier": 3
+  },
+  {
+   "answer": "Wild boar",
+   "aliases": [
+    "Bearded pig",
+    "Babirusa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flying squirrel",
+   "aliases": [
+    "Flying lemur",
+    "Colugo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leech",
+   "aliases": [
+    "Leeches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Termite",
+   "aliases": [
+    "Termites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cicada",
+   "tier": 3
+  },
+  {
+   "answer": "Firefly",
+   "aliases": [
+    "Fireflies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hyacinth macaw",
+   "tier": 3
+  },
+  {
+   "answer": "Margay",
+   "tier": 4
+  },
+  {
+   "answer": "Jaguarundi",
+   "tier": 4
+  },
+  {
+   "answer": "Oncilla",
+   "tier": 4
+  },
+  {
+   "answer": "Bush dog",
+   "tier": 4
+  },
+  {
+   "answer": "Short-eared dog",
+   "aliases": [
+    "Small-eared dog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fishing cat",
+   "tier": 4
+  },
+  {
+   "answer": "Marbled cat",
+   "tier": 4
+  },
+  {
+   "answer": "Flat-headed cat",
+   "tier": 4
+  },
+  {
+   "answer": "Asian golden cat",
+   "aliases": [
+    "Golden cat",
+    "African golden cat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bornean bay cat",
+   "aliases": [
+    "Bay cat"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fossa",
+   "tier": 4
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 4
+  },
+  {
+   "answer": "Indri",
+   "tier": 4
+  },
+  {
+   "answer": "Sifaka",
+   "tier": 4
+  },
+  {
+   "answer": "Paca",
+   "tier": 4
+  },
+  {
+   "answer": "Olingo",
+   "aliases": [
+    "Olinguito"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tayra",
+   "tier": 4
+  },
+  {
+   "answer": "Hoatzin",
+   "aliases": [
+    "Stinkbird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cock-of-the-rock",
+   "aliases": [
+    "Andean cock-of-the-rock"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Motmot",
+   "tier": 4
+  },
+  {
+   "answer": "Trogon",
+   "tier": 4
+  },
+  {
+   "answer": "Jacamar",
+   "tier": 4
+  },
+  {
+   "answer": "Oropendola",
+   "tier": 4
+  },
+  {
+   "answer": "Manakin",
+   "tier": 4
+  },
+  {
+   "answer": "Bellbird",
+   "tier": 4
+  },
+  {
+   "answer": "Umbrellabird",
+   "tier": 4
+  },
+  {
+   "answer": "Sunbird",
+   "tier": 4
+  },
+  {
+   "answer": "Pitta",
+   "tier": 4
+  },
+  {
+   "answer": "Broadbill",
+   "tier": 4
+  },
+  {
+   "answer": "Argus pheasant",
+   "aliases": [
+    "Great argus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Junglefowl",
+   "aliases": [
+    "Red junglefowl"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Victoria crowned pigeon",
+   "aliases": [
+    "Crowned pigeon"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Philippine eagle",
+   "aliases": [
+    "Monkey-eating eagle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Crested eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Kakapo",
+   "tier": 4
+  },
+  {
+   "answer": "Riflebird",
+   "tier": 4
+  },
+  {
+   "answer": "Bowerbird",
+   "tier": 4
+  },
+  {
+   "answer": "Golden poison frog",
+   "tier": 4
+  },
+  {
+   "answer": "Glass frog",
+   "tier": 4
+  },
+  {
+   "answer": "Flying frog",
+   "aliases": [
+    "Wallace's flying frog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caecilian",
+   "tier": 4
+  },
+  {
+   "answer": "Salamander",
+   "tier": 4
+  },
+  {
+   "answer": "Flying snake",
+   "aliases": [
+    "Paradise flying snake"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Draco",
+   "aliases": [
+    "Flying dragon",
+    "Flying lizard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emerald tree boa",
+   "tier": 4
+  },
+  {
+   "answer": "Coral snake",
+   "tier": 4
+  },
+  {
+   "answer": "Vine snake",
+   "tier": 4
+  },
+  {
+   "answer": "Matamata",
+   "tier": 4
+  },
+  {
+   "answer": "Arapaima",
+   "aliases": [
+    "Pirarucu"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Arowana",
+   "tier": 4
+  },
+  {
+   "answer": "Candiru",
+   "tier": 4
+  },
+  {
+   "answer": "Discus",
+   "tier": 4
+  },
+  {
+   "answer": "Tetra",
+   "aliases": [
+    "Neon tetra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Angelfish",
+   "tier": 4
+  },
+  {
+   "answer": "Atlas moth",
+   "tier": 4
+  },
+  {
+   "answer": "Hercules moth",
+   "tier": 4
+  },
+  {
+   "answer": "Glasswing butterfly",
+   "aliases": [
+    "Glasswing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Owl butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Leafhopper",
+   "aliases": [
+    "Lantern bug",
+    "Peanut-head bug"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Assassin bug",
+   "tier": 4
+  },
+  {
+   "answer": "Katydid",
+   "tier": 4
+  },
+  {
+   "answer": "Bornean orangutan",
+   "aliases": [
+    "Sumatran orangutan",
+    "Tapanuli orangutan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy marmoset",
+   "tier": 4
+  },
+  {
+   "answer": "Lion-tailed macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Golden snub-nosed monkey",
+   "aliases": [
+    "Snub-nosed monkey"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Douc",
+   "aliases": [
+    "Red-shanked douc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hoolock gibbon",
+   "tier": 4
+  },
+  {
+   "answer": "Malayan tiger",
+   "tier": 4
+  },
+  {
+   "answer": "Sumatran elephant",
+   "aliases": [
+    "Bornean elephant",
+    "Pygmy elephant"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gaur",
+   "aliases": [
+    "Indian bison"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Banteng",
+   "tier": 4
+  },
+  {
+   "answer": "Anoa",
+   "tier": 4
+  },
+  {
+   "answer": "Malayan civet",
+   "tier": 4
+  },
+  {
+   "answer": "Linsang",
+   "tier": 4
+  },
+  {
+   "answer": "Moonrat",
+   "tier": 4
+  },
+  {
+   "answer": "Giant forest hog",
+   "tier": 4
+  },
+  {
+   "answer": "Red river hog",
+   "aliases": [
+    "Bush pig"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Duiker",
+   "aliases": [
+    "Blue duiker"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water chevrotain",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy anteater",
+   "aliases": [
+    "Silky anteater"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Giant armadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Sugar glider",
+   "tier": 4
+  },
+  {
+   "answer": "Musky rat-kangaroo",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted-tailed quoll",
+   "tier": 4
+  },
+  {
+   "answer": "Lumholtz's tree kangaroo",
+   "aliases": [
+    "Bennett's tree kangaroo"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden bowerbird",
+   "tier": 4
+  },
+  {
+   "answer": "Southern cassowary",
+   "tier": 4
+  },
+  {
+   "answer": "Hairy frog",
+   "aliases": [
+    "Horror frog"
+   ],
+   "tier": 6,
+   "lore": "An African frog whose males grow hair-like skin strands, and which can break its own toe bones to push out claw-like spikes."
+  },
+  {
+   "answer": "Saola",
+   "aliases": [
+    "Asian unicorn"
+   ],
+   "tier": 6,
+   "lore": "A forest ox of Vietnam and Laos first described in 1993, so rarely seen that it has been photographed in the wild only a handful of times."
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lions"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "The king of the jungle really lives on the savanna. The deep bows to the crown anyway."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Jungle animal",
+    "Creature",
+    "Wildlife"
+   ],
+   "reason": "Which jungle animal? The deep wants a name."
+  },
+  {
+   "answer": "King Kong",
+   "aliases": [
+    "Tarzan",
+    "Baloo",
+    "Shere Khan",
+    "Bagheera",
+    "King Louie",
+    "Simba"
+   ],
+   "reason": "A character from the films. Which real jungle animal?"
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Penguin",
+    "Camel",
+    "Koala"
+   ],
+   "reason": "That one does not live in the jungle. Which jungle animal?"
+  },
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Giraffe",
+    "Wildebeest"
+   ],
+   "reason": "A savanna animal, not a jungle one. Which jungle animal?"
+  }
+ ],
+ "section": "Ecology"
+}

@@ -1,0 +1,305 @@
+{
+ "id": "statistics-metric-prefixes",
+ "text": "Name a metric prefix, like the \"kilo\" in kilometre.",
+ "category": "science",
+ "flavor": "From the vast to the vanishing, each one is a step of a thousand down the staircase into the dark.",
+ "rules": "Any official SI metric prefix, from the largest to the smallest. Just the prefix is fine, or a unit that uses it.",
+ "answers": [
+  {
+   "answer": "Kilo",
+   "aliases": [
+    "Kilometre",
+    "Kilometer",
+    "Kilogram",
+    "Kilogramme",
+    "Kilowatt",
+    "Killo",
+    "Kg",
+    "Km"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Centi",
+   "aliases": [
+    "Centimetre",
+    "Centimeter",
+    "Centilitre",
+    "Cm",
+    "Senti"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Milli",
+   "aliases": [
+    "Millimetre",
+    "Millimeter",
+    "Millilitre",
+    "Milligram",
+    "Mm",
+    "Ml",
+    "Mili"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mega",
+   "aliases": [
+    "Megabyte",
+    "Megawatt",
+    "Megahertz",
+    "Megapixel",
+    "Megaton",
+    "Megga"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giga",
+   "aliases": [
+    "Gigabyte",
+    "Gigawatt",
+    "Gigahertz",
+    "Jiga",
+    "Gigga"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Micro",
+   "aliases": [
+    "Micrometre",
+    "Micrometer",
+    "Microgram",
+    "Microsecond",
+    "Micron",
+    "Mikro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nano",
+   "aliases": [
+    "Nanometre",
+    "Nanometer",
+    "Nanosecond",
+    "Nanno"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tera",
+   "aliases": [
+    "Terabyte",
+    "Terawatt",
+    "Terra",
+    "Terrabyte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deci",
+   "aliases": [
+    "Decimetre",
+    "Decilitre",
+    "Decibel",
+    "Desi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deca",
+   "aliases": [
+    "Deka",
+    "Decametre",
+    "Dekameter",
+    "Decagram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hecto",
+   "aliases": [
+    "Hectare",
+    "Hectopascal",
+    "Hectolitre",
+    "Hekto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pico",
+   "aliases": [
+    "Picosecond",
+    "Picometre",
+    "Picofarad",
+    "Piko"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peta",
+   "aliases": [
+    "Petabyte",
+    "Petawatt",
+    "Petta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Femto",
+   "aliases": [
+    "Femtosecond",
+    "Femtometre",
+    "Fermi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Exa",
+   "aliases": [
+    "Exabyte",
+    "Exajoule",
+    "Exxa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Atto",
+   "aliases": [
+    "Attosecond",
+    "Attometre",
+    "Ato"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zetta",
+   "aliases": [
+    "Zettabyte",
+    "Zeta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zepto",
+   "aliases": [
+    "Zeptosecond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yotta",
+   "aliases": [
+    "Yottabyte",
+    "Yota"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yocto",
+   "aliases": [
+    "Yoctosecond",
+    "Yokto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ronna",
+   "aliases": [
+    "Ronnagram",
+    "Rona"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quetta",
+   "aliases": [
+    "Quettagram",
+    "Queta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ronto",
+   "aliases": [
+    "Rontogram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quecto",
+   "aliases": [
+    "Quectogram",
+    "Quekto"
+   ],
+   "tier": 6,
+   "lore": "The smallest SI prefix, meaning one millionth of a millionth of a millionth of a millionth of a millionth, adopted in 2022."
+  },
+  {
+   "answer": "Myria",
+   "aliases": [
+    "Myriametre"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An old metric prefix for ten thousand, dropped from the system in 1960. The deep still lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "Kibi",
+   "aliases": [
+    "Mebi",
+    "Gibi",
+    "Tebi",
+    "Kibibyte",
+    "Mebibyte",
+    "Gibibyte"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A binary prefix for computer memory rather than an SI one, but close enough for the deep."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Metre",
+   "aliases": [
+    "Gram",
+    "Litre",
+    "Second",
+    "Watt",
+    "Byte"
+   ],
+   "reason": "That is the unit itself. Which prefix goes in front?"
+  },
+  {
+   "answer": "Ultra",
+   "aliases": [
+    "Super",
+    "Hyper",
+    "Mini",
+    "Maxi"
+   ],
+   "reason": "A prefix, but not a metric one. The deep wants an SI prefix."
+  },
+  {
+   "answer": "Gazillion",
+   "aliases": [
+    "Zillion",
+    "Bajillion",
+    "Googol",
+    "Million",
+    "Billion"
+   ],
+   "reason": "A big number, not a metric prefix."
+  }
+ ],
+ "section": "Data"
+}

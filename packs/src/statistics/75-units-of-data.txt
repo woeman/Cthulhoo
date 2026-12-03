@@ -1,0 +1,36 @@
+id: statistics-units-of-data
+text: Name a unit for measuring computer data or storage.
+flavor: The last message from the deep was 1 kilobyte. It took four days to download, and nobody has opened it.
+rules: Any unit for the size of computer data, storage or memory.
+section: Data
+---
+1 Byte | Bytes
+1 Megabyte | Megabytes | MB | Meg | Megs
+1 Gigabyte | Gigabytes | GB | Gig | Gigs
+1 Kilobyte | Kilobytes | KB | K
+1 Terabyte | Terabytes | TB
+1 Bit | Bits
+2 Petabyte | Petabytes | PB
+2 Exabyte | Exabytes | EB
+2 Zettabyte | Zettabytes | ZB
+2 Yottabyte | Yottabytes | YB
+2 Megabit | Megabits | Mb | Mbps | Megabits per second
+2 Kilobit | Kilobits | Gigabit | Gigabits | Gbps
+2 Nibble | Nybble :: Four bits, or half a byte.
+2 Pixel | Pixels | Megapixel | Megapixels
+3 Word | Words :: A "word" is the natural chunk of data a computer processor works with, often 32 or 64 bits.
+3 Ronnabyte | Quettabyte :: Added in 2022, the newest metric prefixes: a quettabyte is 10 to the power 30 bytes.
+3 Kibibyte | KiB | Mebibyte | MiB | Gibibyte | GiB | Tebibyte | TiB :: Units based on 1,024 rather than 1,000; a kibibyte is exactly 1,024 bytes.
+3 Octet | Octets :: The networking word for exactly eight bits.
+3 Baud | Baud rate
+3 Brontobyte | Geopbyte
+3 Block | Sector | Page | Cluster
+3 Character | Characters | Token | Tokens
+4 Trit | Qubit | Qutrit
+4 Shannon | Nat | Hartley | Ban :: Units of information in information theory; the shannon is the same size as a bit.
+4 Crumb | Two bits
+4 Doublet | Quadlet | Dibit | Tribit
+6 Library of Congress | Libraries of Congress :: A joke unit for huge amounts of data, after the US national library: about 10 terabytes of text by one common estimate.
+x Gram | Kilogram | Metre :: Those measure weight or length, not data.
+x Hertz | Gigahertz | GHz :: That measures processor speed, not data.
+- Watt | Volt

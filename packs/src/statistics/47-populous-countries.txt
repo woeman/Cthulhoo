@@ -1,0 +1,28 @@
+id: statistics-populous-countries
+text: Name a country with more than 100 million people.
+flavor: The census of the deep counts more than a hundred million. The surface census counts them as missing.
+rules: Any country whose population is over 100 million, by recent United Nations estimates.
+section: Stats in life
+---
+1 India :: India passed China in 2023 to become the most populous country, with over 1.4 billion people.
+1 China | People's Republic of China | PRC
+1 United States | USA | US | America | United States of America
+1 Indonesia
+1 Brazil
+2 Pakistan
+2 Nigeria
+2 Bangladesh
+2 Russia | Russian Federation
+2 Mexico
+2 Japan :: Japan's population peaked at about 128 million in 2008 and has been falling ever since.
+3 Ethiopia
+3 Philippines | The Philippines
+3 Egypt
+3 Democratic Republic of the Congo | DR Congo | DRC | Congo-Kinshasa | Congo
+6 Vietnam | Viet Nam :: Vietnam's population passed 100 million in 2023, making it the newest member of the hundred-million club.
+x Germany | United Kingdom | UK | France | Italy :: Big, but under 100 million people each.
+x Australia :: About 27 million people: a long way short.
+x Iran | Turkey | Thailand :: Close, but still under 100 million.
+x South Korea | Canada | Spain :: Under 100 million.
+x European Union | EU | Africa | Asia :: That's a group or a continent, not a country.
+- Indonesia and Malaysia

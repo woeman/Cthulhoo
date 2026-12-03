@@ -1,0 +1,1144 @@
+{
+ "id": "biology-seabirds",
+ "text": "Name a seabird.",
+ "category": "nature",
+ "flavor": "They ride the storms and sleep on the swell. Some have seen what rises at night, and they do not land.",
+ "rules": "Any bird that lives at sea or feeds mainly from the ocean, including gulls, terns, penguins and shorebirds of the coast.",
+ "answers": [
+  {
+   "answer": "Seagull",
+   "aliases": [
+    "Gull",
+    "Seagulls",
+    "Gulls",
+    "Silver gull"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pelican",
+   "aliases": [
+    "Pelicans",
+    "Australian pelican",
+    "Brown pelican"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Albatross",
+   "aliases": [
+    "Albatrosses",
+    "Wandering albatross",
+    "Albatros"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Penguins",
+    "Little penguin",
+    "Fairy penguin",
+    "Little blue penguin",
+    "Emperor penguin",
+    "King penguin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puffin",
+   "aliases": [
+    "Puffins",
+    "Atlantic puffin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Cormorants",
+    "Shag",
+    "Shags"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tern",
+   "aliases": [
+    "Terns",
+    "Crested tern",
+    "Arctic tern",
+    "Sooty tern"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gannet",
+   "aliases": [
+    "Gannets",
+    "Australasian gannet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frigatebird",
+   "aliases": [
+    "Man o' war bird",
+    "Frigatebirds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Booby",
+   "aliases": [
+    "Boobies",
+    "Blue-footed booby",
+    "Red-footed booby",
+    "Brown booby",
+    "Masked booby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrel",
+   "aliases": [
+    "Petrels",
+    "Storm petrel",
+    "Giant petrel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shearwater",
+   "aliases": [
+    "Shearwaters",
+    "Muttonbird",
+    "Short-tailed shearwater",
+    "Wedge-tailed shearwater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fulmar",
+   "aliases": [
+    "Northern fulmar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prion",
+   "aliases": [
+    "Prions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skua",
+   "aliases": [
+    "Skuas",
+    "Great skua",
+    "Bonxie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jaeger",
+   "aliases": [
+    "Parasitic jaeger",
+    "Arctic skua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kittiwake",
+   "aliases": [
+    "Black-legged kittiwake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Auk",
+   "aliases": [
+    "Little auk",
+    "Dovekie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guillemot",
+   "aliases": [
+    "Common murre",
+    "Murre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Razorbill",
+   "tier": 2
+  },
+  {
+   "answer": "Tropicbird",
+   "aliases": [
+    "Red-tailed tropicbird",
+    "White-tailed tropicbird",
+    "Bosun bird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noddy",
+   "aliases": [
+    "Brown noddy",
+    "Black noddy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pacific gull",
+   "tier": 2
+  },
+  {
+   "answer": "Kelp gull",
+   "aliases": [
+    "Dominican gull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Herring gull",
+   "tier": 2
+  },
+  {
+   "answer": "Black-backed gull",
+   "aliases": [
+    "Great black-backed gull",
+    "Lesser black-backed gull"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laughing gull",
+   "tier": 2
+  },
+  {
+   "answer": "Black-headed gull",
+   "tier": 2
+  },
+  {
+   "answer": "Oystercatcher",
+   "aliases": [
+    "Pied oystercatcher",
+    "Sooty oystercatcher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandpiper",
+   "aliases": [
+    "Sandpipers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plover",
+   "aliases": [
+    "Hooded plover",
+    "Red-capped plover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sanderling",
+   "tier": 2
+  },
+  {
+   "answer": "Osprey",
+   "aliases": [
+    "Sea hawk",
+    "Eastern osprey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea eagle",
+   "aliases": [
+    "White-bellied sea eagle",
+    "White-tailed eagle",
+    "Steller's sea eagle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brahminy kite",
+   "tier": 2
+  },
+  {
+   "answer": "Eider",
+   "aliases": [
+    "Common eider",
+    "Eider duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scoter",
+   "tier": 2
+  },
+  {
+   "answer": "Loon",
+   "aliases": [
+    "Diver",
+    "Common loon",
+    "Great northern diver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rockhopper penguin",
+   "aliases": [
+    "Rockhopper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Macaroni penguin",
+   "tier": 2
+  },
+  {
+   "answer": "Gentoo penguin",
+   "aliases": [
+    "Gentoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Adélie penguin",
+   "aliases": [
+    "Adelie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinstrap penguin",
+   "aliases": [
+    "Chinstrap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yellow-eyed penguin",
+   "aliases": [
+    "Hoiho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galápagos penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt penguin",
+   "tier": 3
+  },
+  {
+   "answer": "African penguin",
+   "aliases": [
+    "Jackass penguin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magellanic penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Royal penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Fiordland penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Snares penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Erect-crested penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Royal albatross",
+   "aliases": [
+    "Southern royal albatross",
+    "Northern royal albatross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black-browed albatross",
+   "aliases": [
+    "Mollymawk",
+    "Mollymawks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laysan albatross",
+   "aliases": [
+    "Wisdom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sooty albatross",
+   "aliases": [
+    "Light-mantled albatross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shy albatross",
+   "aliases": [
+    "White-capped albatross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waved albatross",
+   "tier": 3
+  },
+  {
+   "answer": "Short-tailed albatross",
+   "aliases": [
+    "Steller's albatross"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snow petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Cape petrel",
+   "aliases": [
+    "Pintado petrel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diving petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Wilson's storm petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Gadfly petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Mottled petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Westland petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Gould's petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Providence petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Kermadec petrel",
+   "tier": 3
+  },
+  {
+   "answer": "Sooty shearwater",
+   "aliases": [
+    "Tītī"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fluttering shearwater",
+   "tier": 3
+  },
+  {
+   "answer": "Hutton's shearwater",
+   "tier": 3
+  },
+  {
+   "answer": "Manx shearwater",
+   "tier": 3
+  },
+  {
+   "answer": "Flesh-footed shearwater",
+   "tier": 3
+  },
+  {
+   "answer": "Little shearwater",
+   "tier": 3
+  },
+  {
+   "answer": "Caspian tern",
+   "tier": 3
+  },
+  {
+   "answer": "Fairy tern",
+   "tier": 3
+  },
+  {
+   "answer": "Little tern",
+   "tier": 3
+  },
+  {
+   "answer": "White tern",
+   "aliases": [
+    "Angel tern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roseate tern",
+   "tier": 3
+  },
+  {
+   "answer": "Bridled tern",
+   "tier": 3
+  },
+  {
+   "answer": "Common tern",
+   "tier": 3
+  },
+  {
+   "answer": "Gull-billed tern",
+   "tier": 3
+  },
+  {
+   "answer": "Inca tern",
+   "tier": 3
+  },
+  {
+   "answer": "Black skimmer",
+   "aliases": [
+    "Skimmer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pied cormorant",
+   "aliases": [
+    "Little pied cormorant",
+    "Black-faced cormorant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "King shag",
+   "aliases": [
+    "Imperial shag",
+    "Spotted shag"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flightless cormorant",
+   "aliases": [
+    "Galápagos cormorant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northern gannet",
+   "tier": 3
+  },
+  {
+   "answer": "Cape gannet",
+   "tier": 3
+  },
+  {
+   "answer": "Tufted puffin",
+   "tier": 4
+  },
+  {
+   "answer": "Horned puffin",
+   "tier": 4
+  },
+  {
+   "answer": "Rhinoceros auklet",
+   "aliases": [
+    "Auklet",
+    "Crested auklet",
+    "Least auklet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murrelet",
+   "aliases": [
+    "Marbled murrelet",
+    "Ancient murrelet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black guillemot",
+   "aliases": [
+    "Tystie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thick-billed murre",
+   "aliases": [
+    "Brünnich's guillemot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ivory gull",
+   "tier": 4
+  },
+  {
+   "answer": "Ross's gull",
+   "tier": 4
+  },
+  {
+   "answer": "Sabine's gull",
+   "tier": 4
+  },
+  {
+   "answer": "Glaucous gull",
+   "tier": 4
+  },
+  {
+   "answer": "Iceland gull",
+   "tier": 4
+  },
+  {
+   "answer": "Franklin's gull",
+   "tier": 4
+  },
+  {
+   "answer": "Heermann's gull",
+   "tier": 4
+  },
+  {
+   "answer": "Swallow-tailed gull",
+   "tier": 4
+  },
+  {
+   "answer": "Lava gull",
+   "tier": 4
+  },
+  {
+   "answer": "Dolphin gull",
+   "tier": 4
+  },
+  {
+   "answer": "Western gull",
+   "tier": 4
+  },
+  {
+   "answer": "California gull",
+   "tier": 4
+  },
+  {
+   "answer": "Ring-billed gull",
+   "tier": 4
+  },
+  {
+   "answer": "Mew gull",
+   "aliases": [
+    "Common gull"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Little gull",
+   "tier": 4
+  },
+  {
+   "answer": "Sooty gull",
+   "tier": 4
+  },
+  {
+   "answer": "Red-billed gull",
+   "tier": 4
+  },
+  {
+   "answer": "Black-billed gull",
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic tern",
+   "tier": 4
+  },
+  {
+   "answer": "Kerguelen tern",
+   "tier": 4
+  },
+  {
+   "answer": "Sandwich tern",
+   "tier": 4
+  },
+  {
+   "answer": "Elegant tern",
+   "tier": 4
+  },
+  {
+   "answer": "Royal tern",
+   "tier": 4
+  },
+  {
+   "answer": "Lesser crested tern",
+   "tier": 4
+  },
+  {
+   "answer": "Whiskered tern",
+   "aliases": [
+    "Marsh tern"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-fronted tern",
+   "tier": 4
+  },
+  {
+   "answer": "Black-naped tern",
+   "tier": 4
+  },
+  {
+   "answer": "Grey noddy",
+   "aliases": [
+    "Blue noddy"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abbott's booby",
+   "tier": 4
+  },
+  {
+   "answer": "Nazca booby",
+   "tier": 4
+  },
+  {
+   "answer": "Peruvian booby",
+   "tier": 4
+  },
+  {
+   "answer": "Magnificent frigatebird",
+   "tier": 4
+  },
+  {
+   "answer": "Great frigatebird",
+   "tier": 4
+  },
+  {
+   "answer": "Lesser frigatebird",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas frigatebird",
+   "aliases": [
+    "Christmas Island frigatebird"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Kerguelen petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Great-winged petrel",
+   "aliases": [
+    "Grey-faced petrel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-chinned petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Black petrel",
+   "aliases": [
+    "Parkinson's petrel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grey petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Blue petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Chatham petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Bermuda petrel",
+   "aliases": [
+    "Cahow"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hawaiian petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Herald petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Tahiti petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Fiji petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Southern giant petrel",
+   "aliases": [
+    "Northern giant petrel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "White-faced storm petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Black-bellied storm petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Leach's storm petrel",
+   "tier": 4
+  },
+  {
+   "answer": "European storm petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Ashy storm petrel",
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand storm petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Common diving petrel",
+   "aliases": [
+    "South Georgian diving petrel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fairy prion",
+   "aliases": [
+    "Antarctic prion",
+    "Broad-billed prion",
+    "Fulmar prion"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Buller's shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Pink-footed shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Cory's shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Balearic shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Great shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Townsend's shearwater",
+   "tier": 4
+  },
+  {
+   "answer": "Tristan albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Amsterdam albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Antipodean albatross",
+   "aliases": [
+    "Gibson's albatross"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grey-headed albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Buller's albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Salvin's albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Chatham albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-nosed albatross",
+   "aliases": [
+    "Atlantic yellow-nosed albatross",
+    "Indian yellow-nosed albatross"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Black-footed albatross",
+   "tier": 4
+  },
+  {
+   "answer": "Campbell albatross",
+   "tier": 4
+  },
+  {
+   "answer": "South polar skua",
+   "tier": 4
+  },
+  {
+   "answer": "Brown skua",
+   "aliases": [
+    "Subantarctic skua"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pomarine skua",
+   "aliases": [
+    "Pomarine jaeger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Long-tailed skua",
+   "aliases": [
+    "Long-tailed jaeger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sheathbill",
+   "aliases": [
+    "Snowy sheathbill"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Phalarope",
+   "aliases": [
+    "Red phalarope",
+    "Red-necked phalarope"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ruddy turnstone",
+   "aliases": [
+    "Turnstone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bar-tailed godwit",
+   "aliases": [
+    "Godwit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red knot",
+   "aliases": [
+    "Knot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eastern curlew",
+   "aliases": [
+    "Curlew"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Whimbrel",
+   "tier": 4
+  },
+  {
+   "answer": "Red-necked stint",
+   "aliases": [
+    "Stint"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Beach stone-curlew",
+   "aliases": [
+    "Beach thick-knee"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Reef egret",
+   "aliases": [
+    "Eastern reef egret"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin duck",
+   "tier": 4
+  },
+  {
+   "answer": "Long-tailed duck",
+   "aliases": [
+    "Oldsquaw"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Steamer duck",
+   "tier": 4
+  },
+  {
+   "answer": "Red-throated loon",
+   "aliases": [
+    "Red-throated diver"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emperor shag",
+   "tier": 4
+  },
+  {
+   "answer": "Bank cormorant",
+   "tier": 4
+  },
+  {
+   "answer": "Guanay cormorant",
+   "tier": 4
+  },
+  {
+   "answer": "Brandt's cormorant",
+   "tier": 4
+  },
+  {
+   "answer": "Double-crested cormorant",
+   "tier": 4
+  },
+  {
+   "answer": "Great cormorant",
+   "tier": 4
+  },
+  {
+   "answer": "Pelagic cormorant",
+   "tier": 4
+  },
+  {
+   "answer": "Peruvian pelican",
+   "tier": 4
+  },
+  {
+   "answer": "Dalmatian pelican",
+   "tier": 4
+  },
+  {
+   "answer": "Great white pelican",
+   "tier": 4
+  },
+  {
+   "answer": "Great auk",
+   "tier": 6,
+   "lore": "A flightless North Atlantic bird, the first bird to be called a penguin. The last confirmed pair was killed in Iceland in 1844."
+  },
+  {
+   "answer": "Magenta petrel",
+   "aliases": [
+    "Chatham Island taiko",
+    "Taiko"
+   ],
+   "tier": 6,
+   "lore": "A Chatham Islands petrel lost to science after 1867 for over a century, until it was found again in 1978."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Seabird",
+    "Waterbird"
+   ],
+   "reason": "Which seabird? The deep wants a kind."
+  },
+  {
+   "answer": "Swan",
+   "aliases": [
+    "Black swan",
+    "Goose"
+   ],
+   "reason": "A water bird, but not one of the open sea. Which seabird?"
+  },
+  {
+   "answer": "Flamingo",
+   "aliases": [
+    "Emu",
+    "Ibis",
+    "Bin chicken"
+   ],
+   "reason": "Not a seabird. Which one rides the ocean?"
+  },
+  {
+   "answer": "Seahorse",
+   "aliases": [
+    "Sea dragon"
+   ],
+   "reason": "A fish, not a bird. Which seabird?"
+  }
+ ],
+ "section": "Animals"
+}

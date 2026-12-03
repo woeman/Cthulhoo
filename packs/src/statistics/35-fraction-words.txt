@@ -1,0 +1,40 @@
+id: statistics-fraction-words
+text: Name a word for a fraction or part of a whole.
+flavor: Half the crew came back. A quarter of them were themselves.
+rules: Any word or phrase that names a fraction, share or part of a whole amount.
+section: Starters
+---
+1 Half | Halves | One half | 1/2 | A half
+1 Quarter | Quarters | One quarter | 1/4 | A quarter
+1 Third | Thirds | One third | 1/3 | A third
+1 Three quarters | Three-quarters | 3/4
+1 Percent | Per cent | Percentage
+2 Fifth | Fifths | One fifth | Tenth | Tenths | Eighth | Eighths | Sixth | Sixths | Sixteenth | Twelfth | Ninth | Seventh
+2 Two thirds | Two-thirds | 2/3
+2 Hundredth | Hundredths | Thousandth | Thousandths
+2 Fraction | Fractions | Numerator | Denominator
+2 Portion | Share | Part | Slice | Piece | Segment | Section | Bit
+2 Decimal | Decimals | Point five | 0.5
+2 Proportion | Ratio | Rate
+2 Majority | Minority | Most | Some
+2 Whole | Whole number | Entire
+2 Half and half | Fifty-fifty | 50/50 | Split
+2 Tithe :: A tithe is a tenth, once paid to the church from a harvest or income.
+2 Dozen | Half a dozen | Baker's dozen
+3 Mixed number | Improper fraction | Proper fraction | Unit fraction
+3 Moiety | Moieties
+3 Fragment | Fraction of a second | Sliver | Smidgen | Morsel | Iota | Jot
+3 Quorum | Plurality
+3 Per mille | Permille | Parts per thousand
+3 Parts per million | PPM
+3 Quintile | Quartile | Decile | Percentile
+3 Lion's share | Fair share
+3 Semi | Hemi | Demi | Hemisphere | Semicircle
+4 Sesqui | Sesquicentenary | One and a half
+4 Aliquot | Aliquot part
+4 Vulgar fraction | Common fraction
+4 Farthing :: A farthing was a quarter of a penny; the name comes from Old English feorthing, a fourth.
+4 Egyptian fraction | Eye of Horus fractions
+6 Scruple :: In old apothecaries' weights a scruple was a third of a dram; it also gave its name to a tiny doubt.
+x Plus | Minus | Times :: Those are operations, not parts of a whole.
+- Square | Cube

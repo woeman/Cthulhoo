@@ -1,0 +1,53 @@
+id: biology-immune-system
+text: Name a word or part to do with the immune system.
+flavor: The diver's immune system went to war with something from the trench. The doctors still can't say who won.
+rules: Any cell, organ, process or word to do with how the body fights disease.
+section: Microbes and fungi
+---
+1 White blood cells | White cells | Leukocytes
+1 Antibodies | Antibody
+1 Vaccine | Vaccines | Vaccination | Immunisation | Jab | Injection
+1 Fever | Temperature
+1 Germs | Bacteria | Virus | Viruses | Pathogens | Pathogen
+1 Skin
+2 Antigens | Antigen
+2 Lymph nodes | Lymph glands | Glands | Swollen glands
+2 Inflammation | Swelling | Redness
+2 T cells | T-cells | Killer T cells | Helper T cells
+2 B cells | B-cells | Plasma cells
+2 Phagocytes | Macrophages | Neutrophils
+2 Immunity | Herd immunity | Natural immunity
+2 Allergy | Allergies | Hay fever | Histamine | Antihistamine
+2 Spleen | Thymus | Bone marrow | Tonsils | Appendix
+2 Mucus | Snot | Sneezing | Coughing | Tears | Saliva
+2 Stomach acid | Acid
+2 Infection | Infections | Disease | Diseases
+2 Memory cells | Memory | Immune memory
+2 Booster | Booster shot
+2 Autoimmune disease | Autoimmune | Lupus | Type 1 diabetes | Coeliac disease
+2 Immune response | Immune reaction
+2 Lymphatic system | Lymph
+3 Innate immunity | Adaptive immunity | Acquired immunity
+3 Cytokines | Interferon | Interleukins
+3 Complement system | Complement
+3 Natural killer cells | NK cells
+3 Dendritic cells
+3 Mast cells | Eosinophils | Basophils
+3 Anaphylaxis | EpiPen | Adrenaline
+3 Immunodeficiency | Immunocompromised | HIV | AIDS
+3 Passive immunity | Active immunity | Antivenom | Breast milk
+3 MHC | HLA | Tissue type
+3 Pus | Abscess
+3 Cytokine storm
+3 Edward Jenner | Smallpox | Cowpox
+3 Antibiotics | Penicillin
+3 mRNA vaccine | mRNA
+4 Immunoglobulin | IgG | IgE | IgM | IgA
+4 Clonal selection :: Macfarlane Burnet, an Australian, proposed in 1957 that each immune cell makes one antibody and the right ones multiply when needed.
+4 Opsonisation | Opsonization
+4 Toll-like receptors
+4 Regulatory T cells | Tregs
+4 Peyer's patches
+6 Variolation :: Before vaccines, people were deliberately infected with mild smallpox through a cut; Lady Mary Wortley Montagu promoted it in England in 1721.
+x Muscles | Bones :: They keep you moving, not free of infection.
+- Heart | Lungs

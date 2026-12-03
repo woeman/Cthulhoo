@@ -1,0 +1,777 @@
+{
+ "id": "statistics-heavy-things",
+ "text": "Name something that is heavy.",
+ "category": "misc",
+ "flavor": "Too heavy to lift, too heavy to float. Heavy things only go one way in the sea, and that is down.",
+ "rules": "Anything known for being heavy, as people usually picture it: animals, vehicles, objects or materials.",
+ "answers": [
+  {
+   "answer": "Elephant",
+   "aliases": [
+    "Elephants",
+    "Elefant",
+    "Elephent",
+    "African elephant",
+    "Asian elephant"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Whale",
+   "aliases": [
+    "Whales",
+    "Blue whale",
+    "Blue whales",
+    "Humpback whale",
+    "Wale"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Car",
+   "aliases": [
+    "Cars",
+    "Truck",
+    "Trucks",
+    "Lorry",
+    "Semi",
+    "Semi-trailer",
+    "Road train",
+    "Big rig"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Rocks",
+    "Boulder",
+    "Boulders",
+    "Stone",
+    "Stones",
+    "Big rock"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brick",
+   "aliases": [
+    "Bricks",
+    "Concrete",
+    "Cement",
+    "Concrete block",
+    "Cinder block",
+    "Besser block"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Weights",
+   "aliases": [
+    "Weight",
+    "Dumbbell",
+    "Dumbbells",
+    "Barbell",
+    "Barbells",
+    "Kettlebell",
+    "Kettlebells",
+    "Gym weights",
+    "Dumbell"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anvil",
+   "aliases": [
+    "Anvils",
+    "Anvill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Piano",
+   "aliases": [
+    "Pianos",
+    "Grand piano",
+    "Pianno"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hippo",
+   "aliases": [
+    "Hippos",
+    "Hippopotamus",
+    "Rhino",
+    "Rhinos",
+    "Rhinoceros"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fridge",
+   "aliases": [
+    "Fridges",
+    "Refrigerator",
+    "Freezer",
+    "Washing machine",
+    "Dryer",
+    "Dishwasher",
+    "Frige"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Steel",
+    "Metal",
+    "Metals",
+    "Lead",
+    "Gold",
+    "Gold bar",
+    "Gold bars",
+    "Tungsten",
+    "Uranium",
+    "Osmium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "School bag",
+   "aliases": [
+    "Backpack",
+    "Heavy backpack",
+    "Rucksack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suitcase",
+   "aliases": [
+    "Suitcases",
+    "Luggage",
+    "Heavy suitcase",
+    "Bags",
+    "Shopping bags",
+    "Groceries",
+    "Shopping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Buses",
+    "Train",
+    "Trains",
+    "Tram",
+    "Locomotive",
+    "Steam train",
+    "Tank",
+    "Army tank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plane",
+   "aliases": [
+    "Aeroplane",
+    "Airplane",
+    "Jumbo jet",
+    "Airbus A380",
+    "Boeing 747",
+    "Jet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ship",
+   "aliases": [
+    "Ships",
+    "Cruise ship",
+    "Oil tanker",
+    "Tanker",
+    "Container ship",
+    "Aircraft carrier",
+    "Titanic",
+    "Anchor",
+    "Anchors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bulldozer",
+   "aliases": [
+    "Digger",
+    "Excavator",
+    "Crane",
+    "Dump truck",
+    "Tractor",
+    "Steamroller",
+    "Road roller",
+    "Forklift"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain",
+   "aliases": [
+    "Mountains",
+    "Mount Everest",
+    "Everest",
+    "Uluru",
+    "Ayers Rock",
+    "Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Planet",
+   "aliases": [
+    "Planets",
+    "Earth",
+    "Jupiter",
+    "Sun",
+    "Moon",
+    "Star",
+    "Stars",
+    "Black hole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Building",
+   "aliases": [
+    "Buildings",
+    "House",
+    "Houses",
+    "Skyscraper",
+    "Skyscrapers",
+    "Tower",
+    "Castle",
+    "Pyramid",
+    "Pyramids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Book",
+   "aliases": [
+    "Books",
+    "Dictionary",
+    "Encyclopaedia",
+    "Encyclopedia",
+    "Textbook",
+    "Atlas",
+    "Big book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bowling ball",
+   "aliases": [
+    "Bowling balls",
+    "Shot put",
+    "Medicine ball",
+    "Cannonball",
+    "Wrecking ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes",
+    "Bear",
+    "Bears",
+    "Polar bear",
+    "Grizzly bear",
+    "Gorilla",
+    "Gorillas",
+    "Moose",
+    "Bison",
+    "Buffalo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Cows",
+    "Bull",
+    "Bulls",
+    "Ox",
+    "Horse",
+    "Horses",
+    "Clydesdale",
+    "Camel",
+    "Camels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walrus",
+   "aliases": [
+    "Walruses",
+    "Elephant seal",
+    "Elephant seals",
+    "Sea lion",
+    "Seal",
+    "Manatee",
+    "Dugong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Sharks",
+    "Whale shark",
+    "Great white shark",
+    "Great white",
+    "Orca",
+    "Killer whale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosaurs",
+    "T. rex",
+    "Brontosaurus",
+    "Argentinosaurus",
+    "Diplodocus",
+    "Triceratops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crocodile",
+   "aliases": [
+    "Crocodiles",
+    "Croc",
+    "Saltwater crocodile",
+    "Saltie",
+    "Alligator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sumo wrestler",
+   "aliases": [
+    "Sumo",
+    "Weightlifter",
+    "Strongman",
+    "Bodybuilder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couch",
+   "aliases": [
+    "Sofa",
+    "Furniture",
+    "Wardrobe",
+    "Bed",
+    "Bookcase",
+    "Chest of drawers",
+    "Table",
+    "Desk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Bucket of water",
+    "Water bottle",
+    "Wet clothes",
+    "Wet towel",
+    "Wet washing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sand",
+   "aliases": [
+    "Bag of sand",
+    "Sandbag",
+    "Sandbags",
+    "Dirt",
+    "Soil",
+    "Bag of potatoes",
+    "Sack of potatoes",
+    "Bag of flour",
+    "Bag of rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Log",
+   "aliases": [
+    "Logs",
+    "Tree trunk",
+    "Tree",
+    "Trees",
+    "Firewood",
+    "Wood",
+    "Timber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Safe",
+   "aliases": [
+    "Safes",
+    "Bank vault",
+    "Vault",
+    "Treasure chest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Statue",
+   "aliases": [
+    "Statues",
+    "Marble",
+    "Marble statue",
+    "Bronze statue",
+    "Statue of Liberty",
+    "Moai"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Television",
+   "aliases": [
+    "TV",
+    "Old TV",
+    "Big TV"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bell",
+   "aliases": [
+    "Church bell",
+    "Big Ben",
+    "Bells"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pot",
+   "aliases": [
+    "Cast iron pot",
+    "Cast-iron pan",
+    "Dutch oven",
+    "Camp oven",
+    "Saucepan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammer",
+   "aliases": [
+    "Sledgehammer",
+    "Mallet",
+    "Axe",
+    "Toolbox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tyre",
+   "aliases": [
+    "Tyres",
+    "Tire",
+    "Tires",
+    "Tractor tyre",
+    "Car battery",
+    "Battery",
+    "Engine",
+    "Car engine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barrel",
+   "aliases": [
+    "Barrels",
+    "Keg",
+    "Kegs",
+    "Drum",
+    "Oil drum",
+    "Water tank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping baby",
+   "aliases": [
+    "Sleeping child",
+    "Sleeping toddler",
+    "Sleepy kid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Pumpkins",
+    "Giant pumpkin",
+    "Watermelon",
+    "Watermelons",
+    "Jackfruit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gravel",
+   "aliases": [
+    "Coal",
+    "Rubble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Block of ice",
+    "Iceberg",
+    "Icebergs",
+    "Glacier",
+    "Snow",
+    "Wet snow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thor's hammer",
+   "aliases": [
+    "Mjolnir",
+    "Thor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armour",
+   "aliases": [
+    "Armor",
+    "Suit of armour",
+    "Knight's armour",
+    "Chain mail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chain",
+   "aliases": [
+    "Chains",
+    "Ball and chain",
+    "Padlock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weight plates",
+   "aliases": [
+    "Plates",
+    "Squat rack",
+    "Gym equipment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heavy heart",
+   "aliases": [
+    "Heavy rain",
+    "Heavy traffic",
+    "Heavy metal",
+    "Heavy metal music",
+    "Heavy eyelids"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A different kind of heavy, but heavy all the same, so in it goes."
+    }
+   ]
+  },
+  {
+   "answer": "Bag of cement",
+   "aliases": [
+    "Cement bag",
+    "Bag of fertiliser",
+    "Bag of dog food"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snorlax",
+   "aliases": [
+    "Hulk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neutron star",
+   "aliases": [
+    "White dwarf",
+    "Dwarf star",
+    "Supermassive black hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mercury",
+   "aliases": [
+    "Liquid mercury",
+    "Quicksilver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Platinum",
+   "aliases": [
+    "Iridium",
+    "Plutonium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Granite",
+   "aliases": [
+    "Basalt",
+    "Marble slab",
+    "Bluestone",
+    "Sandstone block",
+    "Paving stones",
+    "Pavers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipe organ",
+   "aliases": [
+    "Organ",
+    "Harp",
+    "Double bass",
+    "Tuba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Megalodon",
+   "aliases": [
+    "Mammoth",
+    "Woolly mammoth",
+    "Blue whale heart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunken treasure",
+   "aliases": [
+    "Shipwreck",
+    "Shipwrecks",
+    "Diving helmet",
+    "Diving bell",
+    "Deep-sea diving suit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas stone",
+   "aliases": [
+    "Atlas stones",
+    "Strongman stone",
+    "Tractor tyre flip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monster truck",
+   "aliases": [
+    "Monster trucks",
+    "Mining truck",
+    "Haul truck",
+    "Space shuttle",
+    "Rocket",
+    "Saturn V"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gold nugget",
+   "aliases": [
+    "Gold nuggets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water buffalo",
+   "aliases": [
+    "Gaur",
+    "Yak",
+    "Eland",
+    "Kodiak bear",
+    "Cape buffalo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lead apron",
+   "aliases": [
+    "X-ray apron",
+    "Lead blanket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bowling pin",
+   "aliases": [
+    "Curling stone",
+    "Curling stones",
+    "Hammer throw",
+    "Discus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Welcome Stranger",
+   "tier": 6,
+   "lore": "The biggest gold nugget ever found, dug up near Moliagul in Victoria in 1869. It weighed about 72 kilograms."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Heavy",
+   "aliases": [
+    "Heaviest",
+    "Weighs",
+    "Tonne",
+    "Ton",
+    "Kilogram",
+    "Kilo"
+   ],
+   "reason": "That is the heaviness. What is heavy?"
+  },
+  {
+   "answer": "Feather",
+   "aliases": [
+    "Feathers",
+    "Balloon",
+    "Leaf",
+    "Leaves",
+    "Bubble",
+    "Tissue",
+    "Cotton wool"
+   ],
+   "reason": "Light as anything. That one would float away."
+  }
+ ],
+ "section": "Data"
+}

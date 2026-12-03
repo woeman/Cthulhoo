@@ -1,0 +1,44 @@
+id: statistics-data-errors
+text: Name something that can go wrong with a set of data.
+flavor: Row 47 of the crew list keeps changing. Every morning it has a new name, and no one remembers adding it.
+rules: Any mistake, flaw or problem that can spoil a set of data.
+section: Data
+---
+1 Typo | Typos | Spelling mistake | Typing error | Typing mistake
+1 Missing data | Missing values | Missing | Blanks | Blank cells | Empty cells | Gaps
+1 Wrong numbers | Wrong data | Mistakes | Errors | Wrong answers | Incorrect data | Bad data | Dirty data | Messy data
+1 Lost data | Deleted data | Data loss | Deleted | Corrupted | Corrupt file
+1 Outliers | Outlier
+2 Duplicates | Duplicate data | Double counting | Duplicate entries | Repeats
+2 Bias | Biased | Sampling bias | Biased sample | Cherry picking | Cherry-picking
+2 Small sample | Too small | Not enough data | Sample too small
+2 Wrong units | Mixed units | Unit errors | Metres and feet
+2 Rounding errors | Rounding
+2 Out of date | Old data | Outdated | Stale data
+2 Lying | Lies | Fake answers | People lying | Made up data | Fake data
+2 Hacked | Hacking | Data breach | Leaked | Leak
+2 Measurement error | Measuring wrong | Inaccurate measurement | Faulty equipment | Broken sensor
+2 Wrong format | Formatting | Date format | Dates mixed up | Text instead of numbers
+2 Mislabelled | Wrong labels | Mixed up columns | Wrong column
+2 Virus | Malware | Ransomware
+2 Copy and paste errors | Copy paste | Pasted wrong
+3 Non-response | Non-response bias | People not answering
+3 Selection bias | Survivorship bias | Self-selection
+3 Transposition error | Swapped digits
+3 Confounding | Confounding variable | Lurking variable
+3 Data entry error | Human error | Keying error
+3 Sampling error | Random error | Systematic error
+3 Truncation | Cut off | Overflow
+3 Leading questions | Bad questions
+3 Contamination | Cross contamination
+3 Fabrication | Falsification | Fraud | Data fraud
+3 Y2K | Millennium bug
+3 Excel autocorrect | Gene names turned into dates :: Excel turned gene names like SEPT2 and MARCH1 into dates so often that in 2020 scientists renamed 27 human genes.
+4 Garbage in, garbage out | GIGO
+4 Reliability | Validity | Precision errors
+4 Floating point error | Floating-point error
+4 Encoding errors | Mojibake | Garbled text
+4 Overfitting | Data dredging | P-hacking
+6 Mars Climate Orbiter | Pounds and newtons :: NASA lost this $125 million probe in 1999 because one team used imperial units and another metric.
+x Too much data | Big data :: Lots of data isn't a mistake by itself.
+- Spreadsheet | Graph

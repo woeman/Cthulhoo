@@ -1,0 +1,44 @@
+id: statistics-units-of-time
+text: Name a unit or length of time.
+flavor: Down here the clocks count something. Nobody agrees it is minutes.
+rules: Any unit, span or period used to measure time, from tiny to huge.
+section: Data
+---
+1 Second | Seconds | Sec | Secs
+1 Minute | Minutes | Min | Mins
+1 Hour | Hours | Hr | Hrs
+1 Day | Days
+1 Week | Weeks
+1 Month | Months
+1 Year | Years | Yr
+2 Decade | Decades | Ten years
+2 Century | Centuries | Hundred years | 100 years
+2 Millennium | Millennia | Millenium | Thousand years | 1000 years
+2 Fortnight | Fortnights | Two weeks
+2 Millisecond | Milliseconds | Ms
+2 Moment | Instant | Jiffy | Tick | Split second | Blink of an eye
+2 Season | Seasons | Quarter | Term | Semester
+2 Leap year | Leap years
+2 Weekend | Weekends
+2 Lifetime | Generation | Era | Age | Eon | Aeon | Epoch
+2 Microsecond | Microseconds
+2 Nanosecond | Nanoseconds
+2 Half an hour | Quarter of an hour | Half hour
+3 Picosecond | Femtosecond | Attosecond
+3 Olympiad | Four years
+3 Sesquicentennial | 150 years | Bicentennial | Centennial | Jubilee
+3 Shake :: A "shake" is ten nanoseconds, a unit nuclear physicists used for very fast reactions.
+3 Sidereal day | Solar day | Sidereal year | Tropical year
+3 Lustrum :: A lustrum is five years, from the Roman census held every five years.
+3 Score | Twenty years
+4 Planck time | Planck second
+4 Galactic year | Cosmic year :: The time the Sun takes to orbit the centre of the Milky Way: about 230 million years.
+4 Indiction | Fifteen years
+4 Nundinae | Roman market week | Eight days
+4 Sennight | Seven nights
+4 Kalpa | Yuga | Mahayuga
+6 Helek :: The Hebrew calendar divides each hour into 1,080 parts called halakim; one helek is three and a third seconds.
+x Metre | Kilometre | Kilogram :: That measures size or weight, not time.
+x Light year | Light years :: Despite the name, that is a distance: how far light travels in a year.
+x Clock | Watch :: That shows the time; it isn't a unit of it.
+- Calendar | Timer

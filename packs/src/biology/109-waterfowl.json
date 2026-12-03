@@ -1,0 +1,1047 @@
+{
+ "id": "biology-waterfowl",
+ "text": "Name a kind of duck, goose or swan.",
+ "category": "nature",
+ "flavor": "Something paddles calmly on the surface. Below, its feet work hard over a very deep pond.",
+ "rules": "Any species or farm breed of duck, goose or swan, wild or domestic, by its common or scientific name.",
+ "answers": [
+  {
+   "answer": "Mallard",
+   "aliases": [
+    "Mallard duck",
+    "Mallards",
+    "Wild duck",
+    "Greenhead"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Black swan",
+   "aliases": [
+    "Black swans",
+    "Cygnus atratus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mute swan",
+   "aliases": [
+    "Mute swans",
+    "White swan",
+    "Cygnus olor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canada goose",
+   "aliases": [
+    "Canadian goose",
+    "Canada geese",
+    "Canadian geese",
+    "Honker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wood duck",
+   "tier": 1,
+   "aliases": [
+    "Australian wood duck",
+    "Maned duck",
+    "Maned goose"
+   ]
+  },
+  {
+   "answer": "North American wood duck",
+   "tier": 1,
+   "aliases": [
+    "Carolina duck",
+    "American wood duck"
+   ]
+  },
+  {
+   "answer": "Pacific black duck",
+   "aliases": [
+    "Australian black duck",
+    "Grey duck",
+    "Black duck",
+    "Parera"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Muscovy duck",
+   "aliases": [
+    "Muscovy",
+    "Muscovies",
+    "Barbary duck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pekin duck",
+   "aliases": [
+    "Pekin",
+    "White Pekin",
+    "American Pekin",
+    "Peking duck",
+    "Long Island duck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mandarin duck",
+   "aliases": [
+    "Mandarin",
+    "Mandarin ducks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eider",
+   "aliases": [
+    "Common eider",
+    "Eider duck",
+    "Eiders",
+    "King eider",
+    "Spectacled eider",
+    "Steller's eider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teal",
+   "aliases": [
+    "Green-winged teal",
+    "Eurasian teal",
+    "Grey teal",
+    "Chestnut teal",
+    "Blue-winged teal",
+    "Cinnamon teal",
+    "Common teal",
+    "Baikal teal",
+    "Marbled teal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wigeon",
+   "aliases": [
+    "Widgeon",
+    "Eurasian wigeon",
+    "American wigeon",
+    "Baldpate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pintail",
+   "aliases": [
+    "Northern pintail",
+    "Pintail duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoveler",
+   "aliases": [
+    "Northern shoveler",
+    "Australasian shoveler",
+    "Shoveller",
+    "Spoonbill duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gadwall",
+   "tier": 2
+  },
+  {
+   "answer": "Merganser",
+   "aliases": [
+    "Common merganser",
+    "Goosander",
+    "Red-breasted merganser",
+    "Hooded merganser",
+    "Mergansers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smew",
+   "tier": 2
+  },
+  {
+   "answer": "Goldeneye",
+   "aliases": [
+    "Common goldeneye",
+    "Barrow's goldeneye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bufflehead",
+   "tier": 2
+  },
+  {
+   "answer": "Canvasback",
+   "tier": 2
+  },
+  {
+   "answer": "Redhead",
+   "aliases": [
+    "Redhead duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pochard",
+   "aliases": [
+    "Common pochard",
+    "Red-crested pochard",
+    "Baer's pochard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tufted duck",
+   "aliases": [
+    "Tufted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scaup",
+   "aliases": [
+    "Greater scaup",
+    "Lesser scaup",
+    "Bluebill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scoter",
+   "aliases": [
+    "Common scoter",
+    "Black scoter",
+    "Surf scoter",
+    "Velvet scoter",
+    "White-winged scoter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long-tailed duck",
+   "aliases": [
+    "Oldsquaw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harlequin duck",
+   "aliases": [
+    "Harlequin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ruddy duck",
+   "aliases": [
+    "Ruddy ducks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Musk duck",
+   "aliases": [
+    "Musk ducks",
+    "Biziura lobata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink-eared duck",
+   "aliases": [
+    "Zebra duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hardhead",
+   "aliases": [
+    "White-eyed duck",
+    "Australian white-eyed duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ferruginous duck",
+   "aliases": [
+    "Ferruginous pochard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whistling duck",
+   "tier": 2,
+   "aliases": [
+    "Whistling ducks",
+    "Whistling tree duck",
+    "Tree duck"
+   ]
+  },
+  {
+   "answer": "Plumed whistling duck",
+   "tier": 2,
+   "aliases": [
+    "Grass whistling duck"
+   ]
+  },
+  {
+   "answer": "Wandering whistling duck",
+   "tier": 2
+  },
+  {
+   "answer": "Fulvous whistling duck",
+   "tier": 2
+  },
+  {
+   "answer": "Black-bellied whistling duck",
+   "tier": 2
+  },
+  {
+   "answer": "Magpie goose",
+   "aliases": [
+    "Pied goose",
+    "Magpie geese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cape Barren goose",
+   "aliases": [
+    "Cape Barren geese",
+    "Cereopsis goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Greylag goose",
+   "aliases": [
+    "Greylag",
+    "Greylag geese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow goose",
+   "aliases": [
+    "Snow geese",
+    "Blue goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barnacle goose",
+   "aliases": [
+    "Barnacle geese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brent goose",
+   "aliases": [
+    "Brant",
+    "Brant goose",
+    "Brent geese",
+    "Black brant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Egyptian goose",
+   "aliases": [
+    "Egyptian geese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nene",
+   "aliases": [
+    "Hawaiian goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bean goose",
+   "aliases": [
+    "Taiga bean goose",
+    "Tundra bean goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White-fronted goose",
+   "aliases": [
+    "Greater white-fronted goose",
+    "Lesser white-fronted goose",
+    "Specklebelly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink-footed goose",
+   "aliases": [
+    "Pinkfoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bar-headed goose",
+   "tier": 2
+  },
+  {
+   "answer": "Emperor goose",
+   "tier": 2
+  },
+  {
+   "answer": "Ross's goose",
+   "aliases": [
+    "Ross goose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-breasted goose",
+   "tier": 2
+  },
+  {
+   "answer": "Swan goose",
+   "aliases": [
+    "Chinese goose",
+    "Chinese geese"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trumpeter swan",
+   "aliases": [
+    "Trumpeter swans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whooper swan",
+   "aliases": [
+    "Whooper",
+    "Whooper swans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tundra swan",
+   "aliases": [
+    "Bewick's swan",
+    "Whistling swan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black-necked swan",
+   "tier": 2
+  },
+  {
+   "answer": "Coscoroba swan",
+   "aliases": [
+    "Coscoroba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelduck",
+   "tier": 2,
+   "aliases": [
+    "Common shelduck"
+   ]
+  },
+  {
+   "answer": "Australian shelduck",
+   "tier": 2,
+   "aliases": [
+    "Mountain duck"
+   ]
+  },
+  {
+   "answer": "Paradise shelduck",
+   "tier": 2,
+   "aliases": [
+    "Paradise duck",
+    "Pūtangitangi"
+   ]
+  },
+  {
+   "answer": "Ruddy shelduck",
+   "tier": 2,
+   "aliases": [
+    "Brahminy duck"
+   ]
+  },
+  {
+   "answer": "Radjah shelduck",
+   "tier": 2,
+   "aliases": [
+    "Burdekin duck",
+    "Raja shelduck"
+   ]
+  },
+  {
+   "answer": "Blue duck",
+   "aliases": [
+    "Whio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torrent duck",
+   "tier": 2
+  },
+  {
+   "answer": "Steamer duck",
+   "aliases": [
+    "Flightless steamer duck",
+    "Falkland steamer duck",
+    "Flying steamer duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freckled duck",
+   "aliases": [
+    "Monkey duck",
+    "Oatmeal duck"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pygmy goose",
+   "tier": 3,
+   "aliases": [
+    "Pygmy geese"
+   ]
+  },
+  {
+   "answer": "Cotton pygmy goose",
+   "tier": 3,
+   "aliases": [
+    "Cotton teal",
+    "White pygmy goose"
+   ]
+  },
+  {
+   "answer": "Green pygmy goose",
+   "tier": 3
+  },
+  {
+   "answer": "African pygmy goose",
+   "tier": 3
+  },
+  {
+   "answer": "Spur-winged goose",
+   "tier": 3
+  },
+  {
+   "answer": "Comb duck",
+   "aliases": [
+    "Knob-billed duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marbled duck",
+   "tier": 3
+  },
+  {
+   "answer": "White-headed duck",
+   "tier": 3
+  },
+  {
+   "answer": "Hottentot teal",
+   "aliases": [
+    "Blue-billed teal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue-billed duck",
+   "aliases": [
+    "Australian blue-billed duck",
+    "Stiff-tailed duck",
+    "Stifftail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Masked duck",
+   "tier": 3
+  },
+  {
+   "answer": "Laysan duck",
+   "aliases": [
+    "Laysan teal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawaiian duck",
+   "aliases": [
+    "Koloa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mottled duck",
+   "aliases": [
+    "Florida duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "American black duck",
+   "tier": 3
+  },
+  {
+   "answer": "Mexican duck",
+   "tier": 3
+  },
+  {
+   "answer": "Philippine duck",
+   "tier": 3
+  },
+  {
+   "answer": "Spot-billed duck",
+   "aliases": [
+    "Indian spot-billed duck",
+    "Eastern spot-billed duck",
+    "Chinese spot-billed duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yellow-billed duck",
+   "tier": 3
+  },
+  {
+   "answer": "African black duck",
+   "tier": 3
+  },
+  {
+   "answer": "Meller's duck",
+   "tier": 3
+  },
+  {
+   "answer": "Crested duck",
+   "tier": 3
+  },
+  {
+   "answer": "Spectacled duck",
+   "tier": 3,
+   "aliases": [
+    "Bronze-winged duck"
+   ]
+  },
+  {
+   "answer": "Brazilian teal",
+   "tier": 3,
+   "aliases": [
+    "Brazilian duck"
+   ]
+  },
+  {
+   "answer": "Ringed teal",
+   "tier": 3
+  },
+  {
+   "answer": "Silver teal",
+   "tier": 3
+  },
+  {
+   "answer": "Puna teal",
+   "tier": 3
+  },
+  {
+   "answer": "Speckled teal",
+   "tier": 3,
+   "aliases": [
+    "Yellow-billed teal"
+   ]
+  },
+  {
+   "answer": "Andean teal",
+   "tier": 3
+  },
+  {
+   "answer": "Garganey",
+   "tier": 3
+  },
+  {
+   "answer": "Falcated duck",
+   "aliases": [
+    "Falcated teal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scaly-sided merganser",
+   "tier": 3,
+   "aliases": [
+    "Chinese merganser"
+   ]
+  },
+  {
+   "answer": "Brazilian merganser",
+   "tier": 3
+  },
+  {
+   "answer": "Labrador duck",
+   "tier": 3
+  },
+  {
+   "answer": "Pink-headed duck",
+   "tier": 3
+  },
+  {
+   "answer": "Auckland Islands teal",
+   "tier": 3
+  },
+  {
+   "answer": "Campbell Island teal",
+   "tier": 3
+  },
+  {
+   "answer": "Brown teal",
+   "tier": 3,
+   "aliases": [
+    "Pāteke"
+   ]
+  },
+  {
+   "answer": "New Zealand scaup",
+   "aliases": [
+    "Pāpango",
+    "Black teal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salvadori's teal",
+   "aliases": [
+    "Salvadori's duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kelp goose",
+   "tier": 3
+  },
+  {
+   "answer": "Upland goose",
+   "tier": 3,
+   "aliases": [
+    "Magellan goose"
+   ]
+  },
+  {
+   "answer": "Ashy-headed goose",
+   "tier": 3
+  },
+  {
+   "answer": "Ruddy-headed goose",
+   "tier": 3
+  },
+  {
+   "answer": "Andean goose",
+   "tier": 3
+  },
+  {
+   "answer": "Orinoco goose",
+   "tier": 3
+  },
+  {
+   "answer": "Blue-winged goose",
+   "aliases": [
+    "Abyssinian blue-winged goose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red-billed teal",
+   "tier": 3
+  },
+  {
+   "answer": "Cape teal",
+   "tier": 3
+  },
+  {
+   "answer": "Cape shoveler",
+   "tier": 3
+  },
+  {
+   "answer": "Maccoa duck",
+   "tier": 3
+  },
+  {
+   "answer": "Hartlaub's duck",
+   "tier": 3
+  },
+  {
+   "answer": "Ring-necked duck",
+   "tier": 3
+  },
+  {
+   "answer": "Domestic goose",
+   "tier": 3
+  },
+  {
+   "answer": "Embden goose",
+   "tier": 3,
+   "aliases": [
+    "Emden goose"
+   ]
+  },
+  {
+   "answer": "Toulouse goose",
+   "tier": 3
+  },
+  {
+   "answer": "Pilgrim goose",
+   "tier": 3
+  },
+  {
+   "answer": "Sebastopol goose",
+   "tier": 3
+  },
+  {
+   "answer": "African goose",
+   "tier": 3
+  },
+  {
+   "answer": "Roman goose",
+   "tier": 3
+  },
+  {
+   "answer": "Brecon Buff",
+   "tier": 3
+  },
+  {
+   "answer": "Pomeranian goose",
+   "tier": 3
+  },
+  {
+   "answer": "Steinbacher goose",
+   "tier": 3
+  },
+  {
+   "answer": "American Buff goose",
+   "tier": 3
+  },
+  {
+   "answer": "Indian Runner",
+   "aliases": [
+    "Runner duck",
+    "Indian Runner duck",
+    "Runner ducks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khaki Campbell",
+   "aliases": [
+    "Campbell duck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rouen duck",
+   "tier": 3,
+   "aliases": [
+    "Rouen"
+   ]
+  },
+  {
+   "answer": "Aylesbury duck",
+   "tier": 3,
+   "aliases": [
+    "Aylesbury"
+   ]
+  },
+  {
+   "answer": "Cayuga duck",
+   "tier": 3,
+   "aliases": [
+    "Cayuga"
+   ]
+  },
+  {
+   "answer": "Swedish blue duck",
+   "tier": 3,
+   "aliases": [
+    "Blue Swedish"
+   ]
+  },
+  {
+   "answer": "Welsh Harlequin",
+   "tier": 3
+  },
+  {
+   "answer": "Magpie duck",
+   "tier": 3
+  },
+  {
+   "answer": "Buff Orpington duck",
+   "tier": 3,
+   "aliases": [
+    "Orpington duck"
+   ]
+  },
+  {
+   "answer": "Call duck",
+   "tier": 3,
+   "aliases": [
+    "Call ducks"
+   ]
+  },
+  {
+   "answer": "Crested duck breed",
+   "tier": 3,
+   "aliases": [
+    "Crested white"
+   ]
+  },
+  {
+   "answer": "Saxony duck",
+   "tier": 3
+  },
+  {
+   "answer": "Silver Appleyard",
+   "tier": 3,
+   "aliases": [
+    "Appleyard"
+   ]
+  },
+  {
+   "answer": "Silver Bantam duck",
+   "tier": 3
+  },
+  {
+   "answer": "Rouen Clair",
+   "tier": 3
+  },
+  {
+   "answer": "Duclair duck",
+   "tier": 3
+  },
+  {
+   "answer": "Hook Bill duck",
+   "tier": 3,
+   "aliases": [
+    "Dutch Hookbill"
+   ]
+  },
+  {
+   "answer": "Black East Indian",
+   "tier": 3,
+   "aliases": [
+    "East Indian duck"
+   ]
+  },
+  {
+   "answer": "Mulard",
+   "tier": 3,
+   "aliases": [
+    "Moulard duck"
+   ]
+  },
+  {
+   "answer": "Shetland duck",
+   "tier": 3
+  },
+  {
+   "answer": "Abacot Ranger",
+   "tier": 3
+  },
+  {
+   "answer": "Ancona duck",
+   "tier": 3
+  },
+  {
+   "answer": "Auckland Islands merganser",
+   "aliases": [
+    "Auckland merganser"
+   ],
+   "tier": 6,
+   "lore": "A small dark merganser from islands far south of New Zealand. It was last seen in 1902 and is now extinct."
+  },
+  {
+   "answer": "Moa-nalo",
+   "tier": 6,
+   "lore": "Large flightless ducks of Hawaii, now extinct, known only from bones. They did the grazing on islands that had no big mammals."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks",
+    "Duckling",
+    "Goose",
+    "Geese",
+    "Gosling",
+    "Swan",
+    "Cygnet",
+    "Drake",
+    "Gander",
+    "Pen",
+    "Cob",
+    "Hen",
+    "Waterfowl",
+    "Wildfowl"
+   ],
+   "reason": "Which kind? The deep wants a species or a breed."
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Duck-billed platypus",
+    "Coot",
+    "Moorhen",
+    "Dusky moorhen",
+    "Swamphen",
+    "Purple swamphen",
+    "Pukeko",
+    "Grebe",
+    "Loon",
+    "Diver",
+    "Cormorant",
+    "Shag",
+    "Pelican",
+    "Darter",
+    "Heron",
+    "Spoonbill"
+   ],
+   "reason": "A water bird, but not a duck, goose or swan."
+  },
+  {
+   "answer": "Donald Duck",
+   "aliases": [
+    "Daffy Duck",
+    "Mother Goose",
+    "Ugly Duckling",
+    "Scrooge McDuck",
+    "Duckworth",
+    "Jemima Puddle-Duck"
+   ],
+   "reason": "A story bird. The deep wants a real kind."
+  }
+ ],
+ "section": "Animals"
+}

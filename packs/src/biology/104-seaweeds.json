@@ -1,0 +1,958 @@
+{
+ "id": "biology-seaweeds",
+ "text": "Name a seaweed or other alga.",
+ "category": "nature",
+ "flavor": "Long brown ribbons sway in the current. Swim close and they wrap around your ankles.",
+ "rules": "Any seaweed, kelp or alga, including pond algae and tiny ones, by its common, food or scientific name.",
+ "answers": [
+  {
+   "answer": "Kelp",
+   "aliases": [
+    "Kelps",
+    "Kelp forest",
+    "Laminaria",
+    "Oarweed",
+    "Tangle",
+    "Cuvie",
+    "Laminaria digitata",
+    "Laminaria hyperborea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nori",
+   "aliases": [
+    "Laver",
+    "Purple laver",
+    "Porphyra",
+    "Pyropia",
+    "Gim",
+    "Kim",
+    "Zicai",
+    "Laverbread",
+    "Bara lawr",
+    "Sushi seaweed",
+    "Nori sheets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wakame",
+   "aliases": [
+    "Undaria",
+    "Undaria pinnatifida",
+    "Miyeok",
+    "Sea mustard",
+    "Asian kelp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kombu",
+   "aliases": [
+    "Konbu",
+    "Haidai",
+    "Dashima",
+    "Kombu kelp",
+    "Edible kelp",
+    "Saccharina japonica"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giant kelp",
+   "aliases": [
+    "Macrocystis",
+    "Macrocystis pyrifera",
+    "String kelp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bull kelp",
+   "tier": 1,
+   "aliases": [
+    "Durvillaea",
+    "Southern bull kelp",
+    "Rimurapa",
+    "Cochayuyo"
+   ]
+  },
+  {
+   "answer": "Bullwhip kelp",
+   "tier": 1,
+   "aliases": [
+    "Nereocystis"
+   ]
+  },
+  {
+   "answer": "Sea lettuce",
+   "aliases": [
+    "Ulva",
+    "Ulva lactuca",
+    "Green laver",
+    "Aonori"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bladderwrack",
+   "aliases": [
+    "Fucus",
+    "Fucus vesiculosus",
+    "Rockweed",
+    "Black tang",
+    "Bladder fucus",
+    "Wrack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neptune's necklace",
+   "aliases": [
+    "Hormosira",
+    "Hormosira banksii",
+    "Bubbleweed",
+    "Neptune's pearls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sea grapes",
+   "aliases": [
+    "Umibudo",
+    "Green caviar",
+    "Caulerpa lentillifera",
+    "Lato",
+    "Grape seaweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caulerpa",
+   "aliases": [
+    "Caulerpa taxifolia",
+    "Killer algae",
+    "Killer alga",
+    "Caulerpa racemosa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sargassum",
+   "aliases": [
+    "Sargasso weed",
+    "Gulfweed",
+    "Sargassum weed",
+    "Japanese wireweed",
+    "Wireweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dulse",
+   "aliases": [
+    "Palmaria palmata",
+    "Dillisk",
+    "Dilsk",
+    "Creathnach",
+    "Red dulse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Irish moss",
+   "aliases": [
+    "Carrageen",
+    "Carrageen moss",
+    "Chondrus crispus",
+    "Carragheen",
+    "Sea moss",
+    "Jamaican sea moss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hijiki",
+   "aliases": [
+    "Hiziki",
+    "Sargassum fusiforme",
+    "Hijiki seaweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arame",
+   "aliases": [
+    "Eisenia bicyclis",
+    "Sea oak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agar",
+   "tier": 2,
+   "aliases": [
+    "Agar-agar",
+    "Kanten"
+   ]
+  },
+  {
+   "answer": "Gelidium",
+   "tier": 2,
+   "aliases": [
+    "Tengusa",
+    "Agarweed"
+   ]
+  },
+  {
+   "answer": "Gracilaria",
+   "tier": 2,
+   "aliases": [
+    "Ogonori",
+    "Ogo",
+    "Red ogo",
+    "Limu manauea"
+   ]
+  },
+  {
+   "answer": "Spirulina",
+   "aliases": [
+    "Arthrospira"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chlorella",
+   "aliases": [
+    "Chlorella algae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ecklonia",
+   "tier": 2,
+   "aliases": [
+    "Common kelp",
+    "Golden kelp",
+    "Ecklonia radiata"
+   ]
+  },
+  {
+   "answer": "Sea bamboo",
+   "tier": 2,
+   "aliases": [
+    "Ecklonia maxima"
+   ]
+  },
+  {
+   "answer": "Kajime",
+   "tier": 2,
+   "aliases": [
+    "Ecklonia cava"
+   ]
+  },
+  {
+   "answer": "Kurome",
+   "tier": 2
+  },
+  {
+   "answer": "Sea spaghetti",
+   "aliases": [
+    "Thongweed",
+    "Himanthalia",
+    "Himanthalia elongata",
+    "Sea thong",
+    "Buttonweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pepper dulse",
+   "aliases": [
+    "Osmundea",
+    "Osmundea pinnatifida"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coralline algae",
+   "aliases": [
+    "Coralline",
+    "Coralline red algae",
+    "Crustose coralline algae",
+    "Corallina",
+    "Coral weed",
+    "Lithothamnion",
+    "Maerl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red algae",
+   "aliases": [
+    "Red seaweed",
+    "Rhodophyta",
+    "Rhodophytes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brown algae",
+   "aliases": [
+    "Brown seaweed",
+    "Phaeophyceae",
+    "Phaeophytes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Green algae",
+   "aliases": [
+    "Green seaweed",
+    "Chlorophyta",
+    "Chlorophytes",
+    "Pond scum",
+    "Blanket weed",
+    "Pond algae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spirogyra",
+   "aliases": [
+    "Water silk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diatoms",
+   "aliases": [
+    "Diatom",
+    "Bacillariophyta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinoflagellates",
+   "aliases": [
+    "Dinoflagellate",
+    "Noctiluca",
+    "Sea sparkle",
+    "Red tide algae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phytoplankton",
+   "aliases": [
+    "Microalgae",
+    "Microalga",
+    "Algal bloom"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Mostly tiny algae floating in the sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Blue-green algae",
+   "aliases": [
+    "Cyanobacteria",
+    "Cyanobacterium",
+    "Toxic algae"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Really bacteria, not true algae. Everyone calls them algae, so the deep counts them."
+    }
+   ]
+  },
+  {
+   "answer": "Egg wrack",
+   "aliases": [
+    "Knotted wrack",
+    "Ascophyllum",
+    "Ascophyllum nodosum",
+    "Norwegian kelp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Channelled wrack",
+   "tier": 2,
+   "aliases": [
+    "Pelvetia"
+   ]
+  },
+  {
+   "answer": "Spiral wrack",
+   "tier": 2,
+   "aliases": [
+    "Fucus spiralis"
+   ]
+  },
+  {
+   "answer": "Serrated wrack",
+   "tier": 2,
+   "aliases": [
+    "Toothed wrack",
+    "Fucus serratus"
+   ]
+  },
+  {
+   "answer": "Sugar kelp",
+   "aliases": [
+    "Saccharina latissima",
+    "Sea belt",
+    "Sweet kelp",
+    "Poor man's weatherglass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winged kelp",
+   "aliases": [
+    "Alaria",
+    "Alaria esculenta",
+    "Atlantic wakame",
+    "Dabberlocks",
+    "Badderlocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gutweed",
+   "aliases": [
+    "Enteromorpha",
+    "Ulva intestinalis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mozuku",
+   "aliases": [
+    "Cladosiphon",
+    "Nemacystus",
+    "Okinawa mozuku"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Funori",
+   "aliases": [
+    "Gloiopeltis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tosaka nori",
+   "aliases": [
+    "Meristotheca",
+    "Cockscomb seaweed",
+    "Rainbow seaweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chara",
+   "aliases": [
+    "Stonewort",
+    "Stoneworts",
+    "Charophyte",
+    "Muskgrass",
+    "Nitella"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Volvox",
+   "tier": 2
+  },
+  {
+   "answer": "Chlamydomonas",
+   "tier": 2
+  },
+  {
+   "answer": "Euglena",
+   "aliases": [
+    "Euglenids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snow algae",
+   "aliases": [
+    "Red snow",
+    "Watermelon snow",
+    "Chlamydomonas nivalis",
+    "Sanguina nivaloides"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Haematococcus",
+   "aliases": [
+    "Haematococcus pluvialis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desmids",
+   "aliases": [
+    "Desmid",
+    "Closterium",
+    "Micrasterias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zooxanthellae",
+   "aliases": [
+    "Symbiodinium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pleurococcus",
+   "tier": 2,
+   "aliases": [
+    "Desmococcus",
+    "Green tree algae"
+   ]
+  },
+  {
+   "answer": "Trentepohlia",
+   "tier": 2
+  },
+  {
+   "answer": "Dunaliella",
+   "aliases": [
+    "Pink lake algae",
+    "Dunaliella salina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nannochloropsis",
+   "tier": 2
+  },
+  {
+   "answer": "Coccolithophores",
+   "aliases": [
+    "Coccolithophore",
+    "Emiliania huxleyi",
+    "Emiliania"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden algae",
+   "tier": 2,
+   "aliases": [
+    "Prymnesium"
+   ]
+  },
+  {
+   "answer": "Golden-brown algae",
+   "tier": 2,
+   "aliases": [
+    "Chrysophytes"
+   ]
+  },
+  {
+   "answer": "Cladophora",
+   "tier": 2
+  },
+  {
+   "answer": "Marimo",
+   "aliases": [
+    "Moss ball",
+    "Moss balls",
+    "Marimo moss ball",
+    "Lake ball",
+    "Aegagropila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acetabularia",
+   "aliases": [
+    "Mermaid's wineglass",
+    "Mermaid's cup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halimeda",
+   "aliases": [
+    "Cactus algae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Codium",
+   "aliases": [
+    "Dead man's fingers",
+    "Velvet horn",
+    "Oyster thief",
+    "Codium fragile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Padina",
+   "aliases": [
+    "Peacock's tail",
+    "Peacock tail seaweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dictyota",
+   "tier": 2
+  },
+  {
+   "answer": "Turbinaria",
+   "tier": 2
+  },
+  {
+   "answer": "Lessonia",
+   "aliases": [
+    "Chilean kelp",
+    "Huiro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Postelsia",
+   "aliases": [
+    "Sea palm",
+    "Postelsia palmaeformis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phyllospora",
+   "aliases": [
+    "Crayweed",
+    "Phyllospora comosa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cystophora",
+   "tier": 2
+  },
+  {
+   "answer": "Mastocarpus",
+   "aliases": [
+    "False Irish moss",
+    "Mastocarpus stellatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gigartina",
+   "tier": 3
+  },
+  {
+   "answer": "Furcellaria",
+   "aliases": [
+    "Black carrageen",
+    "Danish agar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kappaphycus",
+   "tier": 3,
+   "aliases": [
+    "Cottonii"
+   ]
+  },
+  {
+   "answer": "Eucheuma",
+   "tier": 3,
+   "aliases": [
+    "Spinosum"
+   ]
+  },
+  {
+   "answer": "Ceramium",
+   "tier": 3
+  },
+  {
+   "answer": "Polysiphonia",
+   "tier": 3
+  },
+  {
+   "answer": "Delesseria",
+   "aliases": [
+    "Sea beech",
+    "Delesseria sanguinea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Plocamium",
+   "tier": 3
+  },
+  {
+   "answer": "Asparagopsis",
+   "aliases": [
+    "Asparagopsis taxiformis",
+    "Asparagopsis armata",
+    "Red sea plume",
+    "Harpoon weed",
+    "Limu kohu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonnemaisonia",
+   "tier": 3
+  },
+  {
+   "answer": "Ahnfeltia",
+   "tier": 3
+  },
+  {
+   "answer": "Batrachospermum",
+   "aliases": [
+    "Frog spawn alga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemanea",
+   "tier": 3
+  },
+  {
+   "answer": "Hildenbrandia",
+   "tier": 3
+  },
+  {
+   "answer": "Peyssonnelia",
+   "tier": 3
+  },
+  {
+   "answer": "Sea lace",
+   "aliases": [
+    "Chorda",
+    "Chorda filum",
+    "Dead man's rope",
+    "Mermaid's tresses",
+    "Bootlace weed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desmarestia",
+   "aliases": [
+    "Acid kelp",
+    "Acid weed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leathesia",
+   "aliases": [
+    "Sea cauliflower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colpomenia",
+   "tier": 3
+  },
+  {
+   "answer": "Scytosiphon",
+   "aliases": [
+    "Soda straws",
+    "Whip tube"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ectocarpus",
+   "tier": 3
+  },
+  {
+   "answer": "Pylaiella",
+   "tier": 3
+  },
+  {
+   "answer": "Splachnidium",
+   "aliases": [
+    "Gummy weed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Xiphophora",
+   "tier": 3
+  },
+  {
+   "answer": "Carpophyllum",
+   "aliases": [
+    "Flapjack",
+    "Flapjack seaweed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marginariella",
+   "tier": 3
+  },
+  {
+   "answer": "Landsburgia",
+   "tier": 3
+  },
+  {
+   "answer": "Bryopsis",
+   "aliases": [
+    "Sea fern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chaetomorpha",
+   "aliases": [
+    "Green hair algae",
+    "Spaghetti algae",
+    "Hair algae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrodictyon",
+   "aliases": [
+    "Water net"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ulothrix",
+   "tier": 3
+  },
+  {
+   "answer": "Oedogonium",
+   "tier": 3
+  },
+  {
+   "answer": "Zygnema",
+   "tier": 3
+  },
+  {
+   "answer": "Mougeotia",
+   "tier": 3
+  },
+  {
+   "answer": "Prototheca",
+   "tier": 3
+  },
+  {
+   "answer": "Botryococcus",
+   "tier": 3
+  },
+  {
+   "answer": "Pediastrum",
+   "tier": 3
+  },
+  {
+   "answer": "Scenedesmus",
+   "tier": 3
+  },
+  {
+   "answer": "Desmodesmus",
+   "tier": 3
+  },
+  {
+   "answer": "Gonium",
+   "tier": 3
+  },
+  {
+   "answer": "Pandorina",
+   "tier": 3
+  },
+  {
+   "answer": "Eudorina",
+   "tier": 3
+  },
+  {
+   "answer": "Ostreococcus",
+   "tier": 3
+  },
+  {
+   "answer": "Sailor's eyeballs",
+   "aliases": [
+    "Valonia",
+    "Valonia ventricosa",
+    "Ventricaria",
+    "Bubble algae"
+   ],
+   "tier": 6,
+   "lore": "Glossy green bubbles that are among the largest single cells on Earth, sometimes as big as a golf ball."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Seaweed",
+   "aliases": [
+    "Seaweeds",
+    "Algae",
+    "Alga",
+    "Weed",
+    "Sea plant",
+    "Marine plant",
+    "Macroalgae",
+    "Sea vegetable",
+    "Sea vegetables"
+   ],
+   "reason": "Which one? The deep wants a kind."
+  },
+  {
+   "answer": "Seagrass",
+   "aliases": [
+    "Eelgrass",
+    "Posidonia",
+    "Zostera",
+    "Turtle grass",
+    "Manatee grass",
+    "Neptune grass"
+   ],
+   "reason": "A flowering plant that lives under the sea, not an alga."
+  },
+  {
+   "answer": "Coral",
+   "aliases": [
+    "Sponge",
+    "Sea anemone",
+    "Anemone",
+    "Sea pen",
+    "Sea fan",
+    "Bryozoan",
+    "Hydroid"
+   ],
+   "reason": "An animal, though it looks a bit like a plant."
+  },
+  {
+   "answer": "Lichen",
+   "aliases": [
+    "Moss",
+    "Duckweed",
+    "Water lily",
+    "Mangrove",
+    "Samphire",
+    "Glasswort",
+    "Water hyacinth"
+   ],
+   "reason": "A plant or a lichen, not an alga. Which alga?"
+  }
+ ],
+ "section": "Plants"
+}

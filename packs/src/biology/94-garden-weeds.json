@@ -1,0 +1,751 @@
+{
+ "id": "biology-garden-weeds",
+ "text": "Name a garden weed.",
+ "category": "nature",
+ "flavor": "Pull it up and it comes back by Tuesday, roots reaching deeper each time. The deep has weeds like that.",
+ "rules": "Any plant commonly treated as a weed in gardens, lawns, paddocks or footpaths, by its common name.",
+ "answers": [
+  {
+   "answer": "Dandelion",
+   "aliases": [
+    "Dandelions",
+    "Dandylion",
+    "Dandelyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clover",
+   "aliases": [
+    "White clover",
+    "Clovers",
+    "Four-leaf clover"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bindii",
+   "aliases": [
+    "Bindi",
+    "Bindi-eye",
+    "Bindis",
+    "Bindy eye",
+    "Jo-jo",
+    "Joey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thistle",
+   "aliases": [
+    "Thistles",
+    "Scotch thistle",
+    "Spear thistle",
+    "Milk thistle",
+    "Sow thistle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Onion weed",
+   "tier": 1
+  },
+  {
+   "answer": "Ivy",
+   "aliases": [
+    "English ivy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nettle",
+   "aliases": [
+    "Stinging nettle",
+    "Nettles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crabgrass",
+   "aliases": [
+    "Summer grass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oxalis",
+   "aliases": [
+    "Wood sorrel",
+    "Soursob",
+    "Soursobs",
+    "Creeping oxalis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lantana",
+   "tier": 1
+  },
+  {
+   "answer": "Bindweed",
+   "aliases": [
+    "Morning glory",
+    "Convolvulus",
+    "Field bindweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blackberry",
+   "aliases": [
+    "Bramble",
+    "Brambles",
+    "Blackberries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couch grass",
+   "aliases": [
+    "Couch",
+    "Twitch",
+    "Quackgrass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kikuyu",
+   "aliases": [
+    "Kikuyu grass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paspalum",
+   "tier": 2
+  },
+  {
+   "answer": "Nutgrass",
+   "aliases": [
+    "Nutsedge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Capeweed",
+   "tier": 2
+  },
+  {
+   "answer": "Flatweed",
+   "aliases": [
+    "Catsear",
+    "False dandelion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chickweed",
+   "tier": 2
+  },
+  {
+   "answer": "Plantain",
+   "aliases": [
+    "Ribwort",
+    "Broadleaf plantain",
+    "Lamb's tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dock",
+   "aliases": [
+    "Curled dock",
+    "Broadleaf dock",
+    "Dock weed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fat hen",
+   "aliases": [
+    "Lamb's quarters",
+    "Goosefoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purslane",
+   "aliases": [
+    "Pigweed",
+    "Portulaca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paterson's curse",
+   "aliases": [
+    "Pattersons curse",
+    "Salvation Jane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fleabane",
+   "aliases": [
+    "Flaxleaf fleabane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cobbler's pegs",
+   "aliases": [
+    "Farmer's friends",
+    "Beggar's ticks",
+    "Stickybeaks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleavers",
+   "aliases": [
+    "Sticky weed",
+    "Goosegrass",
+    "Sticky willy",
+    "Bedstraw",
+    "Catchweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wandering Jew",
+   "aliases": [
+    "Wandering trad",
+    "Tradescantia",
+    "Wandering dude"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mother of millions",
+   "tier": 2
+  },
+  {
+   "answer": "Privet",
+   "aliases": [
+    "Small-leaved privet",
+    "Broad-leaf privet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asparagus fern",
+   "aliases": [
+    "Ground asparagus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agapanthus",
+   "tier": 2
+  },
+  {
+   "answer": "Moss",
+   "aliases": [
+    "Lawn moss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bamboo",
+   "aliases": [
+    "Running bamboo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mint",
+   "aliases": [
+    "Wild mint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Japanese knotweed",
+   "aliases": [
+    "Knotweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Buttercup",
+   "aliases": [
+    "Creeping buttercup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daisy",
+   "aliases": [
+    "Lawn daisy",
+    "Common daisy",
+    "English daisy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild garlic",
+   "aliases": [
+    "Three-cornered garlic",
+    "Angled onion",
+    "Ramsons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horsetail",
+   "aliases": [
+    "Mare's tail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ragwort",
+   "aliases": [
+    "Fireweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bracken",
+   "aliases": [
+    "Bracken fern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mallow",
+   "aliases": [
+    "Marshmallow weed",
+    "Small-flowered mallow",
+    "Marsh mallow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winter grass",
+   "aliases": [
+    "Poa annua",
+    "Annual meadow grass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ryegrass",
+   "tier": 2
+  },
+  {
+   "answer": "Prickly pear",
+   "aliases": [
+    "Opuntia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gorse",
+   "aliases": [
+    "Furze"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broom",
+   "aliases": [
+    "Scotch broom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boneseed",
+   "tier": 3
+  },
+  {
+   "answer": "Bitou bush",
+   "tier": 3
+  },
+  {
+   "answer": "Balloon vine",
+   "tier": 3
+  },
+  {
+   "answer": "Madeira vine",
+   "aliases": [
+    "Lamb's tail vine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat's claw creeper",
+   "tier": 3
+  },
+  {
+   "answer": "Dutchman's pipe",
+   "tier": 3
+  },
+  {
+   "answer": "Moth vine",
+   "aliases": [
+    "Moth plant",
+    "Cruel vine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camphor laurel",
+   "tier": 3
+  },
+  {
+   "answer": "Tobacco weed",
+   "aliases": [
+    "Wild tobacco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Castor oil plant",
+   "aliases": [
+    "Castor bean"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crofton weed",
+   "tier": 3
+  },
+  {
+   "answer": "Mist flower",
+   "tier": 3
+  },
+  {
+   "answer": "Sida",
+   "aliases": [
+    "Paddy's lucerne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stinking Roger",
+   "aliases": [
+    "Tagetes minuta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apple of Sodom",
+   "tier": 3
+  },
+  {
+   "answer": "Blackberry nightshade",
+   "aliases": [
+    "Black nightshade",
+    "Nightshade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thornapple",
+   "aliases": [
+    "Datura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wild radish",
+   "tier": 3
+  },
+  {
+   "answer": "Wild turnip",
+   "tier": 3
+  },
+  {
+   "answer": "Shepherd's purse",
+   "tier": 3
+  },
+  {
+   "answer": "Hairy bittercress",
+   "aliases": [
+    "Bittercress",
+    "Flickweed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henbit",
+   "aliases": [
+    "Dead nettle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ground ivy",
+   "aliases": [
+    "Creeping Charlie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Self-heal",
+   "tier": 3
+  },
+  {
+   "answer": "Yarrow",
+   "tier": 3
+  },
+  {
+   "answer": "Prickly lettuce",
+   "aliases": [
+    "Wild lettuce"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hawkweed",
+   "tier": 3
+  },
+  {
+   "answer": "Spurge",
+   "aliases": [
+    "Petty spurge",
+    "Milkweed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asthma weed",
+   "aliases": [
+    "Pellitory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bathurst burr",
+   "tier": 3
+  },
+  {
+   "answer": "Noogoora burr",
+   "aliases": [
+    "Cocklebur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caltrop",
+   "aliases": [
+    "Puncture vine",
+    "Goathead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saffron thistle",
+   "tier": 3
+  },
+  {
+   "answer": "Variegated thistle",
+   "tier": 3
+  },
+  {
+   "answer": "Artichoke thistle",
+   "tier": 3
+  },
+  {
+   "answer": "Serrated tussock",
+   "tier": 3
+  },
+  {
+   "answer": "African lovegrass",
+   "tier": 3
+  },
+  {
+   "answer": "Parramatta grass",
+   "tier": 3
+  },
+  {
+   "answer": "Whisky grass",
+   "tier": 3
+  },
+  {
+   "answer": "Chilean needle grass",
+   "tier": 3
+  },
+  {
+   "answer": "Pampas grass",
+   "tier": 4
+  },
+  {
+   "answer": "Fountain grass",
+   "tier": 4
+  },
+  {
+   "answer": "Johnson grass",
+   "tier": 4
+  },
+  {
+   "answer": "Barnyard grass",
+   "tier": 4
+  },
+  {
+   "answer": "Crowsfoot grass",
+   "aliases": [
+    "Crowsfoot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Blue morning glory",
+   "tier": 4
+  },
+  {
+   "answer": "Salvinia",
+   "tier": 4
+  },
+  {
+   "answer": "Water hyacinth",
+   "tier": 4
+  },
+  {
+   "answer": "Alligator weed",
+   "tier": 4
+  },
+  {
+   "answer": "Duckweed",
+   "tier": 4
+  },
+  {
+   "answer": "Bluebell",
+   "aliases": [
+    "Spanish bluebell"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Montbretia",
+   "tier": 4
+  },
+  {
+   "answer": "Freesia",
+   "tier": 4
+  },
+  {
+   "answer": "Watsonia",
+   "tier": 4
+  },
+  {
+   "answer": "Arum lily",
+   "aliases": [
+    "Calla lily"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nasturtium",
+   "tier": 4
+  },
+  {
+   "answer": "Fennel",
+   "aliases": [
+    "Wild fennel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wild oats",
+   "tier": 4
+  },
+  {
+   "answer": "Scarlet pimpernel",
+   "aliases": [
+    "Pimpernel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fumitory",
+   "tier": 4
+  },
+  {
+   "answer": "Mugwort",
+   "tier": 4
+  },
+  {
+   "answer": "Groundsel",
+   "tier": 4
+  },
+  {
+   "answer": "Knotgrass",
+   "aliases": [
+    "Wireweed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Red sorrel",
+   "aliases": [
+    "Sorrel"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cudweed",
+   "tier": 4
+  },
+  {
+   "answer": "Hogweed",
+   "aliases": [
+    "Giant hogweed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Himalayan balsam",
+   "tier": 4
+  },
+  {
+   "answer": "Lesser celandine",
+   "aliases": [
+    "Celandine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ochna",
+   "aliases": [
+    "Mickey Mouse plant"
+   ],
+   "tier": 6,
+   "lore": "A garden shrub whose black berries sit on red stalks like the ears and face of Mickey Mouse. Birds spread it into Australian bushland."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Weed",
+   "aliases": [
+    "Weeds",
+    "Grass",
+    "Lawn",
+    "Plant"
+   ],
+   "reason": "Which weed? The deep wants a name."
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Tulip",
+    "Tomato",
+    "Basil",
+    "Lettuce"
+   ],
+   "reason": "A plant people grow on purpose. Which weed?"
+  }
+ ],
+ "section": "Plants"
+}

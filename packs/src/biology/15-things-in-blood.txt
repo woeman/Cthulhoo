@@ -1,0 +1,53 @@
+id: biology-things-in-blood
+text: Name something found in human blood.
+flavor: The blood test from the trench came back with something in it the lab has no word for.
+rules: Any cell, substance or part found in normal human blood.
+section: Human body
+---
+1 Red blood cells | Red cells | Erythrocytes | Red blood cell | RBC
+1 White blood cells | White cells | Leukocytes | White blood cell | WBC
+1 Platelets | Platelet | Thrombocytes
+1 Plasma | Blood plasma
+1 Water
+1 Oxygen | O2
+2 Haemoglobin | Hemoglobin
+2 Iron
+2 Sugar | Glucose | Blood sugar
+2 Carbon dioxide | CO2
+2 Proteins | Protein
+2 Antibodies | Antibody | Immunoglobulin
+2 Hormones | Hormone | Adrenaline | Insulin | Cortisol | Testosterone | Oestrogen
+2 Salt | Salts | Sodium | Potassium | Calcium | Electrolytes | Minerals
+2 Fat | Fats | Cholesterol | Lipids | Triglycerides
+2 Vitamins | Vitamin
+2 Nutrients | Food
+2 Lymphocytes | T cells | B cells | Neutrophils | Monocytes | Macrophages | Eosinophils | Basophils
+2 Clotting factors | Fibrin | Fibrinogen
+2 Antigens | Blood type | Blood group
+2 Urea | Waste | Waste products
+2 Alcohol | Caffeine | Drugs | Medicine
+2 Stem cells
+3 Albumin | Globulin
+3 Serum
+3 Bilirubin
+3 Lactic acid | Lactate
+3 Amino acids
+3 Bicarbonate
+3 Creatinine
+3 Uric acid
+3 Ferritin | Transferrin
+3 Natural killer cells | NK cells
+3 Rhesus factor | Rh factor | Rhesus
+3 Ketones
+3 DNA | Cell-free DNA
+3 Reticulocytes
+3 Dendritic cells
+4 Haptoglobin
+4 Complement proteins | Complement
+4 Cytokines | Interleukins | Interferons
+4 Thrombopoietin | Erythropoietin | EPO
+4 Prothrombin | Thrombin
+4 Exosomes
+6 Megakaryocytes :: Giant bone-marrow cells that make platelets by shedding them; some slip into the blood and lodge in the lungs, which make platelets too.
+x Bone | Hair | Muscle :: Part of the body, but not part of the blood.
+- Saliva | Tears

@@ -1,0 +1,48 @@
+id: statistics-number-patterns
+text: Name a pattern or sequence of numbers.
+flavor: The tapping from the wreck comes in a sequence. Two, three, five, seven, eleven. Someone down there can count.
+rules: Any named sequence or pattern of numbers.
+section: Starters
+---
+1 Even numbers | Evens | Even
+1 Odd numbers | Odds | Odd
+1 Times tables | Multiples | Times table | Counting by twos | Skip counting
+1 Fibonacci | Fibonacci sequence | Fibonacci numbers
+1 Prime numbers | Primes | Prime
+1 Square numbers | Squares | Square
+2 Cube numbers | Cubes | Cubed numbers
+2 Triangular numbers | Triangle numbers
+2 Counting numbers | Natural numbers | Whole numbers | 1 2 3 | One two three
+2 Powers of two | Doubling | Powers of 2 | Powers of ten
+2 Arithmetic sequence | Arithmetic progression | Linear sequence
+2 Geometric sequence | Geometric progression
+2 Countdown | Counting backwards | Count down
+2 Negative numbers | Integers
+2 Pascal's triangle
+2 Factors | Divisors
+2 Palindromes | Palindromic numbers
+2 Digits of pi | Pi
+2 Decimals | Fractions
+3 Perfect numbers
+3 Lucas numbers
+3 Catalan numbers
+3 Harmonic series
+3 Factorials | Factorial numbers
+3 Mersenne primes
+3 Twin primes
+3 Look-and-say sequence | Look and say
+3 Collatz sequence | Hailstone numbers | 3n plus 1 | Collatz | Collatz conjecture
+3 Golden ratio
+3 Tetrahedral numbers | Pyramid numbers
+3 Happy numbers | Lucky numbers | Amicable numbers
+3 Binary | Binary numbers
+3 Recurring decimals | Repeating decimals
+4 Bell numbers | Stirling numbers
+4 Padovan sequence | Perrin numbers
+4 Kaprekar numbers | Narcissistic numbers | Armstrong numbers
+4 Recamán's sequence | Recaman
+4 Busy beaver
+4 Sylvester's sequence
+6 Kolakoski sequence | Kolakoski :: A sequence of 1s and 2s that describes itself: 1, 2, 2, 1, 1, 2, 1... read the lengths of its own runs and you get the sequence back.
+x Phone number | Postcode :: Numbers, but no pattern to them.
+- Alphabet | ABC

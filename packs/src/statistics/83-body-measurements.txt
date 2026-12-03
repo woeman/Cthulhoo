@@ -1,0 +1,51 @@
+id: statistics-body-measurements
+text: Name a measurement people take of the human body.
+flavor: The diving suits are made to measure. Every measurement on file is taken twice: before the dive, and after.
+rules: Any measurement of a person's body, health or size.
+section: Data
+---
+1 Height | How tall you are | Tallness | Length | Body length
+1 Weight | Body weight | How heavy you are | Mass
+1 Temperature | Body temperature | Fever
+1 Heart rate | Pulse | Heartbeat | Beats per minute
+1 Shoe size | Foot size | Feet
+1 Blood pressure
+2 Waist | Waist size | Waist measurement | Waistline
+2 Chest | Chest size | Bust | Bust size
+2 Hips | Hip measurement
+2 Arm span | Wingspan | Reach
+2 BMI | Body mass index
+2 Head circumference | Head size | Hat size
+2 Clothes size | Dress size | Shirt size | Collar size | Inside leg | Inseam
+2 Hand span | Hand size | Ring size | Glove size | Finger length
+2 Arm length | Leg length | Sleeve length
+2 Eyesight | Vision | Eye test
+2 Hearing | Hearing test
+2 Blood oxygen | Oxygen saturation
+2 Blood sugar | Blood glucose | Cholesterol
+2 Body fat | Body fat percentage | Skinfold | Skin fold
+2 Lung capacity | Breathing rate | Peak flow
+2 Grip strength | Strength
+2 Reaction time | Reflexes
+2 Sitting height | Seated height
+2 Bone density
+3 Waist-to-hip ratio
+3 Muscle mass | Lean mass
+3 Resting metabolic rate | Metabolic rate | BMR
+3 VO2 max
+3 Vertical jump | Sit and reach | Flexibility | Beep test
+3 Growth percentile | Growth chart | Percentile
+3 Birth weight | Birth length | Apgar score
+3 Thigh | Calf | Neck | Neck size | Bicep
+3 Blood count | Haemoglobin | Iron levels
+3 Pupil size | Eye pressure | Intraocular pressure
+3 Visceral fat | Abdominal fat
+3 Tooth decay | Dental chart | Gum depth
+4 Anthropometry | Anthropometrics
+4 Interpupillary distance | Pupil distance
+4 Basal body temperature
+4 Glasgow Coma Scale
+4 Ankle-brachial index
+6 Digit ratio | 2D:4D ratio :: The length of your index finger divided by your ring finger; scientists study it because hormones before birth are thought to shape it.
+x Age | Birthday :: That's how old you are, not a measurement of your body.
+- Address | Phone number

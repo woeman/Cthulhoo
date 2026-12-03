@@ -42,9 +42,77 @@
    "text": "说出一种植物传播种子的方式。",
    "rules": "种子、孢子或果实被带离母株的任何方式，或以传播种子方式而闻名的植物。"
   },
+  "biology-pond-life": {
+   "text": "说出一种可能在池塘里或池塘边发现的生物或植物。",
+   "rules": "任何通常生活在池塘、水坝、牛轭湖或缓流小溪中、水面上或岸边的动物或植物，用它的常用名称。"
+  },
+  "biology-rodents": {
+   "text": "说出一种啮齿动物。",
+   "rules": "任何野生的或作为宠物饲养的啮齿动物，用常用名回答。"
+  },
+  "biology-seabirds": {
+   "text": "说出一种海鸟。",
+   "rules": "任何生活在海上或主要以海洋为食的鸟，包括海鸥、燕鸥、企鹅和海岸的滨鸟。"
+  },
+  "biology-seashells": {
+   "text": "说出一种海贝壳。",
+   "rules": "任何海洋或海滨软体动物的壳，或制造它的动物，用常用名或学名。"
+  },
+  "biology-seaweeds": {
+   "text": "说出一种海藻或其他藻类。",
+   "rules": "任何海藻、海带或藻类，包括池塘藻类和微小藻类，用常用名、食品名或学名。"
+  },
+  "biology-songbirds": {
+   "text": "说出一种鸣禽。",
+   "rules": "世界各地任何栖木鸣禽（雀形目），用常用名或类群名。乌鸦和喜鹊也算鸣禽。"
+  },
+  "biology-south-american-animals": {
+   "text": "说出一种生活在南美洲的动物。",
+   "rules": "任何原产于南美洲、在野外生活的动物，用日常名称回答。"
+  },
+  "biology-turtles-and-tortoises": {
+   "text": "说出一种海龟、陆龟或水龟。",
+   "rules": "任何海龟、陆龟或淡水龟的物种或知名种类，用常用名回答。"
+  },
+  "biology-venomous-australian-animals": {
+   "text": "说出一种有毒的澳大利亚动物。",
+   "rules": "澳大利亚或其水域中、陆地或海里的任何有毒动物，用常用名或学名都可以。"
+  },
+  "biology-waterfowl": {
+   "text": "说出一种鸭、鹅或天鹅。",
+   "rules": "任何野生或家养的鸭、鹅或天鹅的物种或品种，用常用名或学名。"
+  },
   "biology-egg-layers": {
    "text": "说出一种产卵的动物。",
    "rules": "任何产卵的动物，说名称或类群。"
+  },
+  "biology-wattles": {
+   "text": "说出一种金合欢（澳洲称为 wattle）。",
+   "rules": "任何来自澳大利亚或其他地方的金合欢，包括现在被称为 Vachellia 或 Senegalia 的非洲有刺树种。"
+  },
+  "biology-organs": {
+   "text": "说出人体的一个器官。",
+   "rules": "从皮肤往里的任何人体器官或腺体，包括退化器官及其有名字的部分。血液之类的组织和整个系统不算。"
+  },
+  "biology-brain-parts": {
+   "text": "说出人脑的一个部位。",
+   "rules": "人脑任何有名字的部位：脑叶、脑回、神经核、脑室以及包裹大脑的膜。单个细胞和从脑发出的神经不算。"
+  },
+  "biology-baby-animals": {
+   "text": "说出一个表示幼小动物的词。",
+   "rules": "任何专门表示动物出生头几天或几个月时的词，比如表示很小的狗或青蛙的词。动物本身的名称不算。"
+  },
+  "biology-garden-minibeasts": {
+   "text": "说出一种可能在花园里发现的小动物。",
+   "rules": "任何可能在后院或花园里发现的小生物，比如昆虫、蜘蛛、蚯蚓、蜗牛或鼠妇。"
+  },
+  "biology-things-that-grow": {
+   "text": "说出一样会生长的东西。",
+   "rules": "任何会随着时间自己变大或变长的东西，比如植物、婴儿、头发或晶体。"
+  },
+  "biology-senses": {
+   "text": "说出人的一种感官。",
+   "rules": "传统五感中的任何一种，或身体拥有的其他任何感觉，比如让你保持平衡或告诉你饿了的感觉。用学名也可以。"
   },
   "biology-glowing-life": {
    "text": "说出一种能在黑暗中发光的生物。",
@@ -53,6 +121,46 @@
   "biology-famous-science-animals": {
    "text": "说出一只在科学、医学或太空旅行中出名的动物。",
    "rules": "任何因科学实验、发现、纪录或太空之旅而出名的真实动物（个体，说名字或描述）。"
+  },
+  "biology-body-systems": {
+   "text": "说出人体的一个系统。",
+   "rules": "身体的任何器官系统，用通常名称或相近的日常叫法都可以。"
+  },
+  "biology-things-in-blood": {
+   "text": "说出一样人体血液中含有的东西。",
+   "rules": "正常人体血液中的任何细胞、物质或成分。"
+  },
+  "biology-life-processes": {
+   "text": "说出一件所有或大多数生物都会做的事情。",
+   "rules": "生物共有的任何生命活动，比如生长或进食。"
+  },
+  "biology-lab-equipment": {
+   "text": "说出一样实验室器材。",
+   "rules": "科学实验室里的任何仪器、玻璃器皿、设备或安全装备。"
+  },
+  "biology-symbiosis-partners": {
+   "text": "说出一种以与其他物种共生而闻名的动物、植物或微生物。",
+   "rules": "任何以与另一物种关系密切（有益、有害或无害）而闻名的生物。"
+  },
+  "biology-migrating-animals": {
+   "text": "说出一种会迁徙的动物。",
+   "rules": "任何因季节或生命阶段而定期长途往返于不同地点的动物。"
+  },
+  "biology-camouflaged-animals": {
+   "text": "说出一种以伪装闻名的动物。",
+   "rules": "任何以融入环境、靠颜色或花纹隐藏或改变体色而闻名的动物。"
+  },
+  "biology-evolution-words": {
+   "text": "说出一个与进化有关的词或概念。",
+   "rules": "进化研究中的任何词语、概念或著名例子。"
+  },
+  "biology-immune-system": {
+   "text": "说出一个与免疫系统有关的词或部分。",
+   "rules": "任何与身体对抗疾病方式有关的细胞、器官、过程或词语。"
+  },
+  "biology-record-breaking-animals": {
+   "text": "说出一种保持纪录的动物：最大、最快、最长寿等。",
+   "rules": "任何以纪录闻名的动物，比如最大、最小、最快、最长寿或最响亮。"
   },
   "biology-cell-parts": {
    "text": "说出细胞的一个组成部分。",
@@ -173,6 +281,86 @@
   "biology-dog-breeds": {
    "text": "说出一个狗的品种。",
    "rules": "任何狗的品种，过去或现在的都算。拉布拉多贵宾犬这样有自己名字的固定杂交品种也算。"
+  },
+  "biology-african-animals": {
+   "text": "说出一种生活在非洲的动物。",
+   "rules": "任何原产于非洲、在野外生活的动物，用日常名称回答。"
+  },
+  "biology-animals-that-hibernate": {
+   "text": "说出一种会冬眠的动物。",
+   "rules": "任何会冬眠或进入长时间冬季休眠或蛰伏的动物，包括冬季蛰伏的爬行动物和两栖动物，以及以休眠状态越冬的昆虫。"
+  },
+  "biology-animals-with-shells": {
+   "text": "说出一种有壳的动物。",
+   "rules": "任何身体带有硬壳、甲壳或骨质外壳的动物，用常用名。复数和种类都算。"
+  },
+  "biology-asian-animals": {
+   "text": "说出一种生活在亚洲的动物。",
+   "rules": "任何原产于亚洲、在野外生活的动物，用日常名称回答。"
+  },
+  "biology-australian-wildflowers": {
+   "text": "说出一种澳大利亚野花。",
+   "rules": "任何以花闻名的澳大利亚原生开花植物，用常用名或园艺上用的属名都可以。"
+  },
+  "biology-beetles": {
+   "text": "说出一种甲虫。",
+   "rules": "任何种类的甲虫，用常用名、类群名或学名。"
+  },
+  "biology-butterflies-moths": {
+   "text": "说出一种蝴蝶或蛾子。",
+   "rules": "任何蝴蝶或蛾，用常用名或学名都可以。"
+  },
+  "biology-cacti-succulents": {
+   "text": "说出一种仙人掌或多肉植物。",
+   "rules": "任何仙人掌或多肉植物，用常用名、属名或种名。"
+  },
+  "biology-climbing-plants": {
+   "text": "说出一种攀缘植物或藤蔓。",
+   "rules": "任何会沿着墙、篱笆、树或格架攀爬、缠绕、蔓生或垂挂的植物，用常用名或园艺名。"
+  },
+  "biology-coral-reef-animals": {
+   "text": "说出一种生活在珊瑚礁的动物。",
+   "rules": "任何生活在珊瑚礁上或周围的动物，用日常名称回答。"
+  },
+  "biology-deer-antelope": {
+   "text": "说出一种鹿或羚羊。",
+   "rules": "任何鹿、羚羊、瞪羚或其近亲物种，用常用名回答。"
+  },
+  "biology-desert-animals": {
+   "text": "说出一种生活在沙漠里的动物。",
+   "rules": "任何以沙漠或干旱荒漠地区为家的动物，用日常名称回答。"
+  },
+  "biology-eucalypts": {
+   "text": "说出一种桉树（gum tree）。",
+   "rules": "任何桉属、伞房桉属或杯果木属的物种，用常用名或学名都可以。"
+  },
+  "biology-freshwater-fish": {
+   "text": "说出一种淡水鱼。",
+   "rules": "一生全部或部分时间生活在淡水中的任何鱼，包括河鱼、湖鱼、观赏鱼和养殖鱼。"
+  },
+  "biology-garden-weeds": {
+   "text": "说出一种花园杂草。",
+   "rules": "任何通常在花园、草坪、牧场或人行道上被当作杂草的植物，用常用名。"
+  },
+  "biology-jungle-animals": {
+   "text": "说出一种生活在丛林里的动物。",
+   "rules": "任何生活在世界各地热带雨林或丛林中的动物，用日常名称回答。"
+  },
+  "biology-lizards": {
+   "text": "说出一种蜥蜴。",
+   "rules": "任何野生的或作为宠物饲养的蜥蜴，用常用名回答。"
+  },
+  "biology-owls": {
+   "text": "说出一种猫头鹰。",
+   "rules": "任何猫头鹰物种或常见的猫头鹰种类，用常用名回答。"
+  },
+  "biology-parrots": {
+   "text": "说出一种鹦鹉。",
+   "rules": "任何鹦鹉、凤头鹦鹉、吸蜜鹦鹉、金刚鹦鹉或其他鹦形目成员，用常用名或知名种类回答。"
+  },
+  "biology-polar-animals": {
+   "text": "说出一种生活在北极或南极的动物。",
+   "rules": "任何生活在北极或南极陆地、冰上或海里的动物，用常用名回答。"
   }
  }
 }

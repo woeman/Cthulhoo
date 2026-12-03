@@ -1,0 +1,48 @@
+id: statistics-probability-puzzles
+text: Name a famous puzzle, paradox or mistake about probability.
+flavor: Three hatches. Behind one, the way home. Something in the dark opens one and asks: switch?
+rules: Any well-known probability puzzle, paradox, trap or thinking error about chance.
+section: Probability
+---
+1 Monty Hall problem | Monty Hall | Three doors | Goat and car | Goats and a car | Goat | Goats
+1 Gambler's fallacy | Hot hand | Due a win | Due for a win
+1 Birthday problem | Birthday paradox | Shared birthdays
+1 Coin toss | Coin flip | Heads or tails | Fifty fifty
+2 Lottery fallacy | Winning the lottery | Lotto odds | Lottery | Lotto
+2 Hot hand fallacy
+2 Law of averages
+2 Correlation is not causation | Correlation and causation
+2 Simpson's paradox
+2 Base rate fallacy | Base rate neglect | False positive paradox | False positives
+2 Prosecutor's fallacy
+2 Regression to the mean | Sports Illustrated curse | Madden curse
+2 Survivorship bias
+2 Infinite monkeys | Infinite monkey theorem | Monkeys on typewriters
+2 Two-child problem | Boy or girl paradox | Boy girl paradox
+2 Three cards | Three card problem | Bertrand's box
+2 Russian roulette | Dice odds | Rolling a six
+3 St Petersburg paradox | Saint Petersburg paradox | St. Petersburg paradox
+3 Gambler's ruin
+3 Bertrand paradox
+3 Linda problem | Conjunction fallacy :: Kahneman and Tversky found most people judged "Linda is a bank teller and a feminist" likelier than just "a bank teller", which can't be.
+3 Sleeping Beauty problem | Sleeping Beauty
+3 Two envelopes problem | Two envelope paradox | Exchange paradox | Two envelopes | Two envelope problem
+3 Buffon's needle :: Drop needles on a lined floor and count how many cross a line: from that you can estimate pi.
+3 Secretary problem | Marriage problem | 37% rule | Optimal stopping
+3 Prisoner's dilemma
+3 Newcomb's problem | Newcomb's paradox
+3 Penney's game
+3 Inspection paradox | Waiting time paradox | Friendship paradox
+3 Benford's law
+3 Coupon collector's problem | Collecting stickers
+3 Ellsberg paradox | Allais paradox
+4 Problem of points :: The puzzle of splitting the pot of an unfinished game, which Pascal and Fermat solved in letters in 1654, founding probability theory.
+4 Berkson's paradox
+4 Parrondo's paradox
+4 Nontransitive dice | Efron's dice
+4 Doomsday argument
+4 Bayes' theorem | Bayes
+4 Boy born on a Tuesday | Tuesday boy
+6 Chevalier de Méré's problem | De Mere's problem | Chevalier de Mere | De Mere | De Méré :: A French gambler asked Pascal in 1654 why betting on a double six in 24 rolls of two dice lost money. The answer: the odds were just under half.
+x Sudoku | Rubik's cube :: A puzzle, but not one about chance.
+- Crossword | Jigsaw

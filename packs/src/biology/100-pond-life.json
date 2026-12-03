@@ -1,0 +1,967 @@
+{
+ "id": "biology-pond-life",
+ "text": "Name a creature or plant you might find in or around a pond.",
+ "category": "nature",
+ "flavor": "A pond is a small deep. Look long enough at the still water and something always looks back.",
+ "rules": "Any animal or plant that commonly lives in, on or beside a pond, dam, billabong or slow creek, by its common name.",
+ "answers": [
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Froggy",
+    "Frogg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tadpole",
+   "aliases": [
+    "Tadpoles",
+    "Taddies",
+    "Taddy",
+    "Pollywog",
+    "Polliwog",
+    "Tadpoal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Fishes",
+    "Goldfish",
+    "Koi",
+    "Koi carp",
+    "Carp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks",
+    "Duckling",
+    "Ducklings",
+    "Mallard",
+    "Black duck",
+    "Wood duck"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dragonfly",
+   "aliases": [
+    "Dragonflies",
+    "Dragonfly nymph"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lily pad",
+   "aliases": [
+    "Water lily",
+    "Lily pads",
+    "Water lilies",
+    "Lilly pad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Pond snail",
+    "Water snail"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Mozzie",
+    "Mozzies",
+    "Mosquito larvae",
+    "Wrigglers",
+    "Mosquitos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Turtles",
+    "Long-necked turtle",
+    "Freshwater turtle",
+    "Terrapin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Reeds",
+   "aliases": [
+    "Reed",
+    "Bulrush",
+    "Bulrushes",
+    "Cumbungi",
+    "Cattail",
+    "Cattails",
+    "Rushes",
+    "Rush"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toad",
+   "aliases": [
+    "Toads",
+    "Cane toad",
+    "Common toad"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newt",
+   "aliases": [
+    "Newts",
+    "Salamander"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water boatman",
+   "aliases": [
+    "Water boatmen",
+    "Backswimmer",
+    "Backswimmers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pond skater",
+   "aliases": [
+    "Pond skaters",
+    "Water strider",
+    "Water striders",
+    "Water skater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Damselfly",
+   "aliases": [
+    "Damselflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diving beetle",
+   "aliases": [
+    "Water beetle",
+    "Great diving beetle",
+    "Whirligig beetle",
+    "Beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leech",
+   "aliases": [
+    "Leeches"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Worm",
+   "aliases": [
+    "Worms",
+    "Bloodworm",
+    "Bloodworms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swan",
+   "aliases": [
+    "Swans",
+    "Black swan",
+    "Mute swan",
+    "Cygnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goose",
+   "aliases": [
+    "Geese",
+    "Gosling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heron",
+   "aliases": [
+    "Herons",
+    "White-faced heron",
+    "Egret",
+    "Grey heron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kingfisher",
+   "aliases": [
+    "Kingfishers",
+    "Azure kingfisher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moorhen",
+   "aliases": [
+    "Coot",
+    "Dusky moorhen",
+    "Purple swamphen",
+    "Pukeko",
+    "Swamphen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grebe",
+   "aliases": [
+    "Little grebe",
+    "Dabchick",
+    "Australasian grebe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ibis",
+   "aliases": [
+    "White ibis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Platypuses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water rat",
+   "aliases": [
+    "Rakali",
+    "Water vole",
+    "Vole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yabby",
+   "aliases": [
+    "Yabbies",
+    "Crayfish",
+    "Crawfish",
+    "Crawdad",
+    "Freshwater crayfish",
+    "Marron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrimp",
+   "aliases": [
+    "Freshwater shrimp",
+    "Pond shrimp",
+    "Glass shrimp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water flea",
+   "aliases": [
+    "Daphnia",
+    "Water fleas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Algae",
+   "aliases": [
+    "Pond scum",
+    "Green algae",
+    "Blue-green algae",
+    "Slime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duckweed",
+   "tier": 2
+  },
+  {
+   "answer": "Pondweed",
+   "aliases": [
+    "Waterweed",
+    "Elodea",
+    "Canadian pondweed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lotus",
+   "aliases": [
+    "Lotus flower",
+    "Sacred lotus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fern",
+   "aliases": [
+    "Ferns",
+    "Water fern",
+    "Azolla",
+    "Nardoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water hyacinth",
+   "tier": 2
+  },
+  {
+   "answer": "Iris",
+   "aliases": [
+    "Water iris",
+    "Yellow flag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sedge",
+   "aliases": [
+    "Sedges",
+    "Grass",
+    "Water grass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willow",
+   "aliases": [
+    "Weeping willow",
+    "Willow tree"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Water spider",
+    "Fishing spider",
+    "Nursery web spider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midge",
+   "aliases": [
+    "Midges",
+    "Gnat",
+    "Gnats",
+    "Mayfly",
+    "Mayflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caddisfly",
+   "aliases": [
+    "Caddis larva",
+    "Caddis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Water snake",
+    "Grass snake",
+    "Red-bellied black snake",
+    "Tiger snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Water dragon",
+    "Eastern water dragon",
+    "Skink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eel",
+   "aliases": [
+    "Eels",
+    "Longfin eel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minnow",
+   "aliases": [
+    "Minnows",
+    "Stickleback",
+    "Sticklebacks",
+    "Galaxias"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perch",
+   "aliases": [
+    "Redfin",
+    "Redfin perch",
+    "Pike",
+    "Roach",
+    "Tench",
+    "Rudd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Catfish",
+   "aliases": [
+    "Freshwater catfish",
+    "Eel-tailed catfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gambusia",
+   "aliases": [
+    "Mosquitofish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guppy",
+   "aliases": [
+    "Guppies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mussel",
+   "aliases": [
+    "Mussels",
+    "Freshwater mussel",
+    "Clam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flatworm",
+   "aliases": [
+    "Planarian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rotifer",
+   "aliases": [
+    "Rotifers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amoeba",
+   "aliases": [
+    "Protozoa",
+    "Paramecium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water scorpion",
+   "aliases": [
+    "Needle bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giant water bug",
+   "aliases": [
+    "Toe-biter",
+    "Water bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water measurer",
+   "tier": 3
+  },
+  {
+   "answer": "Water mite",
+   "aliases": [
+    "Water mites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phantom midge",
+   "aliases": [
+    "Glassworm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rat-tailed maggot",
+   "tier": 3
+  },
+  {
+   "answer": "Alderfly",
+   "aliases": [
+    "Dobsonfly",
+    "Hellgrammite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stonefly",
+   "tier": 3
+  },
+  {
+   "answer": "Ramshorn snail",
+   "aliases": [
+    "Bladder snail",
+    "Great pond snail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freshwater limpet",
+   "tier": 3
+  },
+  {
+   "answer": "Pea mussel",
+   "aliases": [
+    "Swan mussel",
+    "Duck mussel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copepod",
+   "aliases": [
+    "Cyclops"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ostracod",
+   "aliases": [
+    "Seed shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fairy shrimp",
+   "aliases": [
+    "Brine shrimp",
+    "Triops",
+    "Shield shrimp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water bear",
+   "aliases": [
+    "Tardigrade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Volvox",
+   "tier": 3
+  },
+  {
+   "answer": "Spirogyra",
+   "tier": 3
+  },
+  {
+   "answer": "Diatom",
+   "aliases": [
+    "Diatoms"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Euglena",
+   "tier": 3
+  },
+  {
+   "answer": "Stentor",
+   "tier": 3
+  },
+  {
+   "answer": "Hornwort",
+   "tier": 3
+  },
+  {
+   "answer": "Water milfoil",
+   "aliases": [
+    "Milfoil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stonewort",
+   "aliases": [
+    "Chara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water crowfoot",
+   "tier": 3
+  },
+  {
+   "answer": "Water soldier",
+   "tier": 3
+  },
+  {
+   "answer": "Frogbit",
+   "tier": 3
+  },
+  {
+   "answer": "Water plantain",
+   "tier": 3
+  },
+  {
+   "answer": "Arrowhead",
+   "tier": 3
+  },
+  {
+   "answer": "Pickerelweed",
+   "tier": 3
+  },
+  {
+   "answer": "Marsh marigold",
+   "aliases": [
+    "Kingcup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purple loosestrife",
+   "aliases": [
+    "Loosestrife"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water mint",
+   "tier": 3
+  },
+  {
+   "answer": "Watercress",
+   "tier": 3
+  },
+  {
+   "answer": "Brooklime",
+   "tier": 3
+  },
+  {
+   "answer": "Forget-me-not",
+   "aliases": [
+    "Water forget-me-not"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meadowsweet",
+   "tier": 3
+  },
+  {
+   "answer": "Flowering rush",
+   "tier": 3
+  },
+  {
+   "answer": "Horsetail",
+   "tier": 3
+  },
+  {
+   "answer": "Sundew",
+   "tier": 3
+  },
+  {
+   "answer": "Bladderwort",
+   "tier": 3
+  },
+  {
+   "answer": "Melaleuca",
+   "aliases": [
+    "Paperbark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spotted marsh frog",
+   "aliases": [
+    "Banjo frog",
+    "Pobblebonk",
+    "Growling grass frog",
+    "Green tree frog",
+    "Striped marsh frog",
+    "Brown tree frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bullfrog",
+   "tier": 3
+  },
+  {
+   "answer": "Spring peeper",
+   "tier": 3
+  },
+  {
+   "answer": "Snapping turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Painted turtle",
+   "tier": 3
+  },
+  {
+   "answer": "Red-eared slider",
+   "aliases": [
+    "Slider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water shrew",
+   "tier": 3
+  },
+  {
+   "answer": "Swallow",
+   "aliases": [
+    "Martin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reed warbler",
+   "aliases": [
+    "Warbler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wagtail",
+   "aliases": [
+    "Willie wagtail",
+    "Grey wagtail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bittern",
+   "tier": 3
+  },
+  {
+   "answer": "Rail",
+   "aliases": [
+    "Crake",
+    "Water rail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Teal",
+   "aliases": [
+    "Grey teal",
+    "Shoveler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hardhead",
+   "tier": 3
+  },
+  {
+   "answer": "Musk duck",
+   "tier": 3
+  },
+  {
+   "answer": "Darter",
+   "aliases": [
+    "Anhinga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spoonbill",
+   "aliases": [
+    "Royal spoonbill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacana",
+   "aliases": [
+    "Comb-crested jacana",
+    "Lotusbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swamp harrier",
+   "aliases": [
+    "Marsh harrier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wolffia",
+   "aliases": [
+    "Watermeal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ludwigia",
+   "aliases": [
+    "Water primrose"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ribbonweed",
+   "aliases": [
+    "Vallisneria",
+    "Eelgrass"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water ribbons",
+   "aliases": [
+    "Triglochin"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Native water lily",
+   "aliases": [
+    "Blue water lily"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Nymphoides",
+   "aliases": [
+    "Marshwort"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water poppy",
+   "tier": 4
+  },
+  {
+   "answer": "Moss",
+   "aliases": [
+    "Mosses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cormorant",
+   "aliases": [
+    "Shag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelican",
+   "aliases": [
+    "Pelicans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Otter",
+   "aliases": [
+    "Otters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hydra",
+   "aliases": [
+    "Hydras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freshwater sponge",
+   "tier": 3
+  },
+  {
+   "answer": "Freshwater jellyfish",
+   "tier": 3
+  },
+  {
+   "answer": "Water stick insect",
+   "tier": 3
+  },
+  {
+   "answer": "Freshwater crocodile",
+   "aliases": [
+    "Freshie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gastrotrich",
+   "aliases": [
+    "Gastrotrichs",
+    "Hairyback"
+   ],
+   "tier": 6,
+   "lore": "A microscopic, bristly worm-like animal that glides over pond mud on tiny hairs; many species never need a male to reproduce."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shark",
+   "aliases": [
+    "Whale",
+    "Octopus",
+    "Starfish",
+    "Dolphin"
+   ],
+   "reason": "That lives in the sea, not a pond."
+  },
+  {
+   "answer": "Water",
+   "aliases": [
+    "Rock",
+    "Bridge",
+    "Bench"
+   ],
+   "reason": "That might be at a pond, but it is not alive."
+  }
+ ],
+ "section": "Ecology"
+}

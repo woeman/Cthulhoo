@@ -1,0 +1,828 @@
+{
+ "id": "biology-climbing-plants",
+ "text": "Name a climbing plant or vine.",
+ "category": "nature",
+ "flavor": "Vines creep up the wrecks and wind through the portholes. Given time, they hold everything together.",
+ "rules": "Any plant that climbs, twines, scrambles or trails up walls, fences, trees or trellises, by its common or garden name.",
+ "answers": [
+  {
+   "answer": "Ivy",
+   "aliases": [
+    "English ivy",
+    "Common ivy",
+    "Ivey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grapevine",
+   "aliases": [
+    "Grape",
+    "Grapes",
+    "Vine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jasmine",
+   "aliases": [
+    "Star jasmine",
+    "Jasmin",
+    "Jazmine",
+    "Jasmine vine",
+    "Chinese star jasmine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wisteria",
+   "aliases": [
+    "Wistaria",
+    "Wysteria",
+    "Chinese wisteria",
+    "Japanese wisteria"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Passionfruit",
+   "aliases": [
+    "Passionflower",
+    "Passiflora",
+    "Passion vine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bougainvillea",
+   "aliases": [
+    "Bougainvillia",
+    "Bougainvilla",
+    "Bouganvillea",
+    "Bougainvillaea",
+    "Bogenvilla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Climbing rose",
+   "aliases": [
+    "Rose",
+    "Roses",
+    "Rambling rose",
+    "Rambler",
+    "Climbing roses",
+    "Banksia rose"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honeysuckle",
+   "aliases": [
+    "Honeysuckles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clematis",
+   "aliases": [
+    "Clemetis",
+    "Clematis vine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Morning glory",
+   "aliases": [
+    "Morning glories",
+    "Ipomoea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweet pea",
+   "aliases": [
+    "Sweet peas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pea",
+   "aliases": [
+    "Peas",
+    "Snow pea",
+    "Sugar snap pea",
+    "Garden pea",
+    "Pea plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bean",
+   "aliases": [
+    "Beans",
+    "Climbing bean",
+    "Runner bean",
+    "Scarlet runner bean",
+    "Green bean",
+    "Pole bean",
+    "Snake bean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cucumber",
+   "aliases": [
+    "Cucumbers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin",
+   "aliases": [
+    "Pumpkins",
+    "Pumpkin vine",
+    "Squash",
+    "Butternut",
+    "Zucchini"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Choko",
+   "aliases": [
+    "Chayote",
+    "Chokos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwifruit",
+   "aliases": [
+    "Kiwi vine",
+    "Chinese gooseberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hops",
+   "aliases": [
+    "Hop",
+    "Hop vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virginia creeper",
+   "aliases": [
+    "Boston ivy",
+    "Creeper",
+    "Creepers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hoya",
+   "aliases": [
+    "Wax plant",
+    "Hoyas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pothos",
+   "aliases": [
+    "Devil's ivy",
+    "Golden pothos",
+    "Epipremnum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philodendron",
+   "aliases": [
+    "Heartleaf philodendron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monstera",
+   "aliases": [
+    "Swiss cheese plant",
+    "Monstera deliciosa",
+    "Fruit salad plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String of pearls",
+   "aliases": [
+    "String of hearts",
+    "Chain of hearts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black-eyed Susan",
+   "aliases": [
+    "Black eyed Susan vine",
+    "Thunbergia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nasturtium",
+   "aliases": [
+    "Nasturtiums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hardenbergia",
+   "aliases": [
+    "Happy wanderer",
+    "False sarsaparilla",
+    "Purple coral pea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pandorea",
+   "aliases": [
+    "Bower vine",
+    "Bower of beauty",
+    "Wonga wonga vine",
+    "Wonga vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandevilla",
+   "aliases": [
+    "Dipladenia",
+    "Chilean jasmine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trumpet vine",
+   "aliases": [
+    "Trumpet creeper",
+    "Campsis",
+    "Pink trumpet vine",
+    "Podranea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potato vine",
+   "aliases": [
+    "Solanum",
+    "Blue potato vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climbing hydrangea",
+   "tier": 2
+  },
+  {
+   "answer": "Blackberry",
+   "aliases": [
+    "Bramble",
+    "Blackberries",
+    "Brambles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raspberry",
+   "aliases": [
+    "Boysenberry",
+    "Loganberry",
+    "Youngberry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake vine",
+   "aliases": [
+    "Hibbertia scandens",
+    "Guinea flower vine",
+    "Golden guinea flower"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lawyer vine",
+   "aliases": [
+    "Calamus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dodder",
+   "aliases": [
+    "Dodder vine",
+    "Cassytha",
+    "Devil's twine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cucamelon",
+   "aliases": [
+    "Mouse melon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tromboncino",
+   "tier": 3
+  },
+  {
+   "answer": "Butterfly pea",
+   "aliases": [
+    "Clitoria",
+    "Blue pea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Winged bean",
+   "tier": 3
+  },
+  {
+   "answer": "Vetch",
+   "aliases": [
+    "Hairy vetch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sweet potato vine",
+   "aliases": [
+    "Ornamental sweet potato"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "String of turtles",
+   "tier": 3
+  },
+  {
+   "answer": "Rhaphidophora",
+   "aliases": [
+    "Mini monstera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Syngonium",
+   "aliases": [
+    "Arrowhead vine",
+    "Arrowhead plant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scindapsus",
+   "aliases": [
+    "Satin pothos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purple wreath",
+   "aliases": [
+    "Petrea",
+    "Sandpaper vine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Schisandra",
+   "aliases": [
+    "Magnolia vine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Poison ivy",
+   "tier": 3
+  },
+  {
+   "answer": "Poison oak",
+   "tier": 3
+  },
+  {
+   "answer": "Climbing snapdragon",
+   "aliases": [
+    "Asarina",
+    "Maurandya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lapageria",
+   "aliases": [
+    "Chilean bellflower",
+    "Copihue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banana passionfruit",
+   "tier": 3
+  },
+  {
+   "answer": "Giant granadilla",
+   "aliases": [
+    "Granadilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bittersweet nightshade",
+   "aliases": [
+    "Woody nightshade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bryony",
+   "aliases": [
+    "White bryony",
+    "Black bryony"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cleavers",
+   "aliases": [
+    "Goosegrass",
+    "Sticky weed",
+    "Sticky willy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kudzu",
+   "tier": 2
+  },
+  {
+   "answer": "Bindweed",
+   "aliases": [
+    "Field bindweed",
+    "Convolvulus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liana",
+   "aliases": [
+    "Lianas",
+    "Jungle vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gourd",
+   "aliases": [
+    "Gourds",
+    "Bottle gourd",
+    "Loofah",
+    "Luffa",
+    "Bitter melon",
+    "Bitter gourd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vanilla",
+   "aliases": [
+    "Vanilla orchid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Creeping fig",
+   "aliases": [
+    "Climbing fig",
+    "Ficus pumila"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grape ivy",
+   "aliases": [
+    "Kangaroo vine",
+    "Cissus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coral pea vine",
+   "aliases": [
+    "Running postman",
+    "Kennedia",
+    "Dusky coral pea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cat's claw creeper",
+   "aliases": [
+    "Cat's claw",
+    "Cats claw vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jade vine",
+   "aliases": [
+    "Emerald vine",
+    "Red jade vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Old man's beard",
+   "aliases": [
+    "Traveller's joy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mile-a-minute",
+   "aliases": [
+    "Russian vine",
+    "Fallopia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cup-and-saucer vine",
+   "aliases": [
+    "Cathedral bells",
+    "Cobaea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glory lily",
+   "aliases": [
+    "Gloriosa",
+    "Flame lily"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dutchman's pipe",
+   "aliases": [
+    "Aristolochia",
+    "Pipevine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate vine",
+   "aliases": [
+    "Akebia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stephanotis",
+   "aliases": [
+    "Madagascar jasmine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Allamanda",
+   "aliases": [
+    "Golden trumpet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bleeding heart vine",
+   "aliases": [
+    "Clerodendrum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flame vine",
+   "aliases": [
+    "Orange trumpet vine",
+    "Pyrostegia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moonflower",
+   "aliases": [
+    "Moon vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cypress vine",
+   "aliases": [
+    "Cardinal climber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanish flag",
+   "aliases": [
+    "Firecracker vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Madeira vine",
+   "aliases": [
+    "Mignonette vine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloon vine",
+   "tier": 2
+  },
+  {
+   "answer": "Moth vine",
+   "aliases": [
+    "Moth plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malabar spinach",
+   "aliases": [
+    "Ceylon spinach",
+    "Climbing spinach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rangoon creeper",
+   "tier": 2
+  },
+  {
+   "answer": "Pepper vine",
+   "aliases": [
+    "Black pepper",
+    "Betel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rattan",
+   "aliases": [
+    "Lawyer cane",
+    "Wait-a-while"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hyacinth bean",
+   "aliases": [
+    "Lablab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snail vine",
+   "tier": 2
+  },
+  {
+   "answer": "Climbing guinea flower",
+   "tier": 3
+  },
+  {
+   "answer": "Wombat berry",
+   "tier": 3
+  },
+  {
+   "answer": "Native sarsaparilla",
+   "aliases": [
+    "Smilax",
+    "Sarsaparilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Velvet bean",
+   "aliases": [
+    "Mucuna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Persian ivy",
+   "aliases": [
+    "Algerian ivy",
+    "Canary ivy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maypop",
+   "tier": 3
+  },
+  {
+   "answer": "Purple bell vine",
+   "aliases": [
+    "Rhodochiton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chilean glory flower",
+   "aliases": [
+    "Eccremocarpus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bittersweet",
+   "tier": 3
+  },
+  {
+   "answer": "Porcelain berry",
+   "tier": 3
+  },
+  {
+   "answer": "Muscadine",
+   "tier": 3
+  },
+  {
+   "answer": "Crimson glory vine",
+   "tier": 3
+  },
+  {
+   "answer": "Apple berry",
+   "aliases": [
+    "Billardiera",
+    "Bluebell creeper"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fraser Island creeper",
+   "aliases": [
+    "Tecomanthe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Climbing maidenhair",
+   "aliases": [
+    "Lygodium"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rubber vine",
+   "tier": 4
+  },
+  {
+   "answer": "Gnetum",
+   "tier": 5
+  },
+  {
+   "answer": "Ceropegia",
+   "aliases": [
+    "Lantern flower",
+    "Lantern flowers"
+   ],
+   "tier": 6,
+   "lore": "Twining plants whose lantern-shaped flowers trap small flies for a while so they carry pollen, then let them go free."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Oak",
+   "aliases": [
+    "Gum tree",
+    "Palm",
+    "Pine"
+   ],
+   "reason": "That is a tree that stands on its own, not a climber."
+  },
+  {
+   "answer": "Daisy",
+   "aliases": [
+    "Tulip",
+    "Cactus",
+    "Grass"
+   ],
+   "reason": "That plant grows upright and does not climb."
+  }
+ ],
+ "section": "Plants"
+}

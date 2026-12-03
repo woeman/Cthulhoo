@@ -1,0 +1,49 @@
+id: statistics-personal-information
+text: Name a piece of personal information that should be kept private or safe.
+flavor: The drowned keep no secrets. Their names, their addresses, their last words: all on file, in the deep.
+rules: Any detail about a person that counts as personal or private information.
+section: Data
+---
+1 Name | Full name | Your name
+1 Address | Home address | Where you live
+1 Phone number | Mobile number | Phone
+1 Password | Passwords | PIN | Pin number
+1 Date of birth | Birthday | Birth date | Age | DOB
+1 Email address | Email
+2 Bank details | Bank account number | Credit card | Credit card number | Card number | BSB | Bank account | Bank account details
+2 Tax file number | TFN | Social security number | SSN
+2 Medicare number | Medicare card
+2 Passport number | Passport
+2 Driver's licence | Licence number | Drivers license
+2 Photos | Photo | Pictures | Selfies | Face
+2 Location | GPS location | Where you are
+2 School | Which school you go to | School name
+2 Health information | Medical records | Medical history
+2 Fingerprints | Fingerprint | Face ID | Biometrics
+2 Usernames | Login | Account details
+2 Student number | Student ID
+2 Signature
+2 Salary | Income | Wages | How much you earn
+2 Mother's maiden name | Security questions | Security answers
+2 IP address
+3 Religion | Religious beliefs
+3 Sexual orientation | Gender identity | Gender | Sex
+3 Political views | Political opinions
+3 Ethnicity | Racial origin | Cultural background
+3 Criminal record | Police record
+3 Genetic information | DNA
+3 Search history | Browsing history | Internet history
+3 Voice recording | Voice | Voiceprint
+3 Number plate | Licence plate | Car registration | Rego
+3 Centrelink number | Customer reference number | CRN
+3 Union membership | Trade union membership
+3 Two-factor code | Verification code | One-time password
+3 Contacts | Messages | Text messages | Private messages
+3 Travel plans | Holiday dates
+4 Sensitive information :: Australia's Privacy Act gives extra protection to "sensitive information" like health, religion and political views.
+4 Metadata | Call records
+4 Seed phrase | Recovery phrase | Private key
+4 Keystroke data | Typing patterns
+6 Unique Student Identifier | USI :: Every Australian student in vocational training or university gets a USI, a lifelong ten-character code linking all their qualifications.
+x Favourite colour | Favourite food :: Personal, but not a privacy risk.
+- Weather | Time

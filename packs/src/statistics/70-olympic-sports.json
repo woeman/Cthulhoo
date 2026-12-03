@@ -1,0 +1,912 @@
+{
+ "id": "statistics-olympic-sports",
+ "text": "Name a sport that has been played at the Summer Olympics.",
+ "category": "sport",
+ "flavor": "Every four years the nations gather to compete. Some of their games have since sunk without trace.",
+ "rules": "Any sport or discipline from the official Summer programme, past or present. Single events, like the javelin, don't count.",
+ "answers": [
+  {
+   "answer": "Athletics",
+   "aliases": [
+    "Track and field",
+    "Track",
+    "Running",
+    "Track and field athletics",
+    "Track athletics"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Running"
+     ],
+     "line": "Most sports involve running. The deep assumes the one on the track. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Swimming",
+   "aliases": [
+    "Aquatics",
+    "Swim",
+    "Olympic swimming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gymnastics",
+   "aliases": [
+    "Artistic gymnastics",
+    "Gymnastic",
+    "Gym"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Football",
+   "aliases": [
+    "Soccer",
+    "Association football"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Basketball",
+   "tier": 1
+  },
+  {
+   "answer": "Tennis",
+   "aliases": [
+    "Lawn tennis"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boxing",
+   "aliases": [
+    "Pugilism",
+    "Olympic boxing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cycling",
+   "aliases": [
+    "Road cycling",
+    "Track cycling",
+    "Cycle racing",
+    "Bike racing",
+    "Bicycle racing",
+    "Bicycling",
+    "Biking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Diving",
+   "aliases": [
+    "Springboard diving",
+    "Platform diving",
+    "Synchronised diving",
+    "Synchronized diving",
+    "High diving",
+    "Plain high diving",
+    "Fancy diving",
+    "Springboard"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Springboard"
+     ],
+     "line": "That is the board, not the sport. The deep has pushed you off it into diving. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Rowing",
+   "aliases": [
+    "Sculling",
+    "Crew",
+    "Olympic rowing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sailing",
+   "aliases": [
+    "Yachting",
+    "Windsurfing",
+    "Kitesurfing",
+    "Kiteboarding",
+    "Boardsailing",
+    "Windsurf",
+    "Kitesurf",
+    "Yacht racing",
+    "Dinghy sailing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Archery",
+   "tier": 2
+  },
+  {
+   "answer": "Fencing",
+   "aliases": [
+    "Epee",
+    "Foil",
+    "Sabre",
+    "Saber"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Epee",
+      "Foil",
+      "Sabre",
+      "Saber"
+     ],
+     "line": "{said} is one of the three swords, not the whole sport. The deep counts the sport around it."
+    }
+   ]
+  },
+  {
+   "answer": "Judo",
+   "tier": 2
+  },
+  {
+   "answer": "Wrestling",
+   "aliases": [
+    "Greco-Roman wrestling",
+    "Freestyle wrestling",
+    "Greco-Roman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weightlifting",
+   "aliases": [
+    "Olympic weightlifting",
+    "Olympic lifting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Table tennis",
+   "aliases": [
+    "Ping pong"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badminton",
+   "tier": 2
+  },
+  {
+   "answer": "Volleyball",
+   "aliases": [
+    "Indoor volleyball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beach volleyball",
+   "aliases": [
+    "Beach volley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Equestrian",
+   "aliases": [
+    "Equestrianism",
+    "Horse riding",
+    "Show jumping",
+    "Dressage",
+    "Eventing",
+    "Three-day eventing",
+    "Equestrian sports",
+    "Horse jumping",
+    "Equestrian vaulting",
+    "Horse vaulting",
+    "Horseback riding",
+    "Equitation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hockey",
+   "aliases": [
+    "Field hockey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water polo",
+   "tier": 2
+  },
+  {
+   "answer": "Triathlon",
+   "tier": 2
+  },
+  {
+   "answer": "Golf",
+   "tier": 2
+  },
+  {
+   "answer": "Skateboarding",
+   "aliases": [
+    "Skateboard",
+    "Street skateboarding",
+    "Park skateboarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Surfing",
+   "aliases": [
+    "Surf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shooting",
+   "aliases": [
+    "Rifle shooting",
+    "Pistol shooting",
+    "Clay pigeon shooting",
+    "Clay shooting",
+    "Trap shooting",
+    "Skeet shooting",
+    "Skeet",
+    "Sport shooting",
+    "Shooting sports",
+    "Target shooting",
+    "Live pigeon shooting",
+    "Air rifle",
+    "Air pistol"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Skeet",
+      "Air rifle",
+      "Air pistol"
+     ],
+     "line": "{said} is one event, and single events do not count. The deep has counted shooting instead."
+    }
+   ]
+  },
+  {
+   "answer": "Rugby",
+   "aliases": [
+    "Rugby sevens",
+    "Rugby union",
+    "Sevens",
+    "Rugby 7s",
+    "Rugby football"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baseball",
+   "tier": 2
+  },
+  {
+   "answer": "Tug of war",
+   "aliases": [
+    "Tug-o-war"
+   ],
+   "tier": 2,
+   "openSecret": true,
+   "lore": "An Olympic sport from 1900 to 1920. The City of London Police won gold twice."
+  },
+  {
+   "answer": "Canoeing",
+   "aliases": [
+    "Kayaking",
+    "Canoe",
+    "Kayak",
+    "Canoe sprint",
+    "Canoe slalom",
+    "Canoe kayak",
+    "Kayak cross",
+    "Extreme slalom",
+    "Whitewater slalom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taekwondo",
+   "aliases": [
+    "TKD"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Handball",
+   "aliases": [
+    "Team handball",
+    "Field handball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Modern pentathlon",
+   "aliases": [
+    "Pentathlon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trampoline",
+   "aliases": [
+    "Trampolining"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhythmic gymnastics",
+   "aliases": [
+    "Rhythmic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sport climbing",
+   "aliases": [
+    "Climbing",
+    "Rock climbing",
+    "Bouldering",
+    "Speed climbing",
+    "Lead climbing",
+    "Wall climbing",
+    "Indoor climbing"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Bouldering"
+     ],
+     "line": "One part of the climbing event at most. The deep counts the whole wall."
+    }
+   ]
+  },
+  {
+   "answer": "Breaking",
+   "aliases": [
+    "Breakdancing",
+    "Breakdance",
+    "B-boying",
+    "B-girling",
+    "Breakin'"
+   ],
+   "tier": 3,
+   "lore": "Made its debut at Paris in 2024, and is already gone from Los Angeles 2028."
+  },
+  {
+   "answer": "BMX",
+   "aliases": [
+    "BMX racing",
+    "BMX freestyle",
+    "Freestyle BMX"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain biking",
+   "aliases": [
+    "Mountain bike",
+    "Mountain bike racing",
+    "MTB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Softball",
+   "tier": 3
+  },
+  {
+   "answer": "Karate",
+   "tier": 3,
+   "lore": "Made its debut at Tokyo 2020, in the country of its birth, and was dropped straight after."
+  },
+  {
+   "answer": "Artistic swimming",
+   "aliases": [
+    "Synchronised swimming",
+    "Synchronized swimming",
+    "Synchro"
+   ],
+   "tier": 3,
+   "lore": "Known as synchronised swimming until 2017."
+  },
+  {
+   "answer": "Marathon swimming",
+   "aliases": [
+    "Open water swimming",
+    "Open water"
+   ],
+   "tier": 4,
+   "lore": "Ten kilometres in open water. The Paris 2024 races were swum in the Seine."
+  },
+  {
+   "answer": "3x3 basketball",
+   "aliases": [
+    "3x3",
+    "Three-on-three basketball",
+    "3 on 3 basketball"
+   ],
+   "tier": 4,
+   "lore": "Born on street courts, it became an Olympic sport at Tokyo 2020."
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "T20 cricket",
+    "Twenty20"
+   ],
+   "tier": 4,
+   "lore": "Played once, at Paris in 1900, when a British club side beat a French team in the only match. It returns at Los Angeles in 2028.",
+   "lenient": [
+    {
+     "said": [
+      "Twenty20"
+     ],
+     "line": "That is a format, not a sport, though it is the one coming to the 2028 Games. The deep counts cricket."
+    }
+   ]
+  },
+  {
+   "answer": "Polo",
+   "tier": 4,
+   "lore": "Played at five Games, the last of them in Berlin in 1936."
+  },
+  {
+   "answer": "Croquet",
+   "tier": 4,
+   "lore": "Played only at Paris in 1900. It is said a single ticket was sold, to an Englishman who had come from Nice."
+  },
+  {
+   "answer": "Lacrosse",
+   "aliases": [
+    "Lacrosse sixes"
+   ],
+   "tier": 4,
+   "lore": "Won by Canada in 1904 and 1908. A six-a-side version returns at Los Angeles in 2028."
+  },
+  {
+   "answer": "Figure skating",
+   "aliases": [
+    "Ice skating",
+    "Skating"
+   ],
+   "tier": 5,
+   "lore": "Skated at the London Summer Games in 1908, sixteen years before the first Winter Olympics."
+  },
+  {
+   "answer": "Ice hockey",
+   "tier": 5,
+   "lore": "First played at the Olympics in April 1920, at the Antwerp Summer Games. Canada won."
+  },
+  {
+   "answer": "Basque pelota",
+   "aliases": [
+    "Pelota",
+    "Jai alai",
+    "Cesta punta",
+    "Pelota vasca"
+   ],
+   "tier": 5,
+   "lore": "Played for medals once, at Paris in 1900. Only Spain and France entered, and France pulled out, so Spain won by walkover."
+  },
+  {
+   "answer": "Rackets",
+   "aliases": [
+    "Racquets"
+   ],
+   "tier": 5,
+   "lore": "The game that gave birth to squash, played for medals once, in London in 1908. Only Britons entered."
+  },
+  {
+   "answer": "Roque",
+   "tier": 6,
+   "lore": "An American cousin of croquet, played on a hard court. It was contested once, at St. Louis in 1904, and only Americans entered."
+  },
+  {
+   "answer": "Jeu de paume",
+   "aliases": [
+    "Real tennis",
+    "Court tennis",
+    "Royal tennis"
+   ],
+   "tier": 6,
+   "lore": "Real tennis, the indoor game that gave tennis its name and its scoring. It was played for medals once, in London in 1908."
+  },
+  {
+   "answer": "Motorboating",
+   "aliases": [
+    "Powerboating",
+    "Powerboat racing",
+    "Motorboat racing",
+    "Powerboat",
+    "Motorboat",
+    "Water motorsports"
+   ],
+   "tier": 6,
+   "lore": "Powerboats raced for medals once, on Southampton Water in 1908. No motorsport has been back since."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Javelin",
+   "aliases": [
+    "Pole vault",
+    "High jump",
+    "Long jump",
+    "Triple jump",
+    "Shot put",
+    "Discus",
+    "Discus throw",
+    "Hammer throw",
+    "Decathlon",
+    "Heptathlon",
+    "Marathon",
+    "Sprinting",
+    "Sprint",
+    "Hurdles",
+    "Relay",
+    "Steeplechase",
+    "Race walking",
+    "100 metres",
+    "100m",
+    "Standing high jump",
+    "Standing long jump",
+    "Cross-country running",
+    "Cross country",
+    "Hurdling",
+    "Pole vaulting",
+    "Long-distance running",
+    "Middle-distance running"
+   ],
+   "reason": "An event within athletics, not a sport of its own."
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Breaststroke",
+    "Backstroke",
+    "Front crawl",
+    "Freestyle",
+    "Crawl",
+    "Medley",
+    "Individual medley"
+   ],
+   "reason": "A swimming stroke, not a sport of its own."
+  },
+  {
+   "answer": "Pommel horse",
+   "aliases": [
+    "Rings",
+    "Still rings",
+    "Vault",
+    "Balance beam",
+    "Beam",
+    "Parallel bars",
+    "Uneven bars",
+    "High bar",
+    "Horizontal bar",
+    "Floor exercise",
+    "Rope climbing",
+    "Club swinging",
+    "Indian clubs",
+    "Side horse"
+   ],
+   "reason": "A piece of gymnastics apparatus, not a sport of its own."
+  },
+  {
+   "answer": "Skiing",
+   "aliases": [
+    "Alpine skiing",
+    "Cross-country skiing",
+    "Ski jumping",
+    "Snowboarding",
+    "Bobsleigh",
+    "Bobsled",
+    "Luge",
+    "Skeleton",
+    "Curling",
+    "Biathlon",
+    "Speed skating",
+    "Short track",
+    "Nordic combined",
+    "Freestyle skiing",
+    "Bandy",
+    "Snowboard",
+    "Ski mountaineering",
+    "Sled dog racing",
+    "Dog sledding"
+   ],
+   "reason": "A Winter Games sport, never part of the summer programme."
+  },
+  {
+   "answer": "Squash",
+   "reason": "Joins at Los Angeles in 2028. Until then, never Olympic."
+  },
+  {
+   "answer": "Flag football",
+   "reason": "Makes its Olympic debut at Los Angeles in 2028."
+  },
+  {
+   "answer": "American football",
+   "aliases": [
+    "Gridiron",
+    "NFL"
+   ],
+   "reason": "Only ever a demonstration, at Los Angeles in 1932."
+  },
+  {
+   "answer": "Korfball",
+   "reason": "Only ever a demonstration, in 1920 and 1928."
+  },
+  {
+   "answer": "Kabaddi",
+   "reason": "Demonstrated at Berlin in 1936, but never a medal sport."
+  },
+  {
+   "answer": "Gliding",
+   "reason": "Demonstrated in 1936 and due to award medals in 1940, until the war cancelled those Games."
+  },
+  {
+   "answer": "Water skiing",
+   "reason": "Only ever a demonstration, at Munich in 1972."
+  },
+  {
+   "answer": "Bowling",
+   "aliases": [
+    "Ten-pin bowling",
+    "Tenpin"
+   ],
+   "reason": "Only ever a demonstration, at Seoul in 1988."
+  },
+  {
+   "answer": "Roller hockey",
+   "aliases": [
+    "Rink hockey",
+    "Roller skating"
+   ],
+   "reason": "Roller hockey was only a demonstration, at Barcelona in 1992."
+  },
+  {
+   "answer": "Pesäpallo",
+   "aliases": [
+    "Finnish baseball"
+   ],
+   "reason": "Finnish baseball, demonstrated at Helsinki in 1952 and never again."
+  },
+  {
+   "answer": "Australian rules football",
+   "aliases": [
+    "Aussie rules",
+    "Australian football",
+    "AFL"
+   ],
+   "reason": "Only ever a demonstration, at Melbourne in 1956."
+  },
+  {
+   "answer": "Darts",
+   "reason": "Never an Olympic sport, despite years of campaigning."
+  },
+  {
+   "answer": "Snooker",
+   "aliases": [
+    "Billiards",
+    "Pool",
+    "Eight-ball"
+   ],
+   "reason": "Never Olympic, though its players have long campaigned to join."
+  },
+  {
+   "answer": "Chess",
+   "reason": "Recognised by the IOC as a sport, but never played at the Games."
+  },
+  {
+   "answer": "Netball",
+   "aliases": [
+    "Lawn bowls",
+    "Bowls"
+   ],
+   "reason": "A Commonwealth Games sport, never an Olympic one."
+  },
+  {
+   "answer": "Cheerleading",
+   "reason": "Recognised by the IOC, but never on the programme."
+  },
+  {
+   "answer": "Ultimate frisbee",
+   "aliases": [
+    "Ultimate",
+    "Frisbee",
+    "Flying disc"
+   ],
+   "reason": "Recognised by the IOC, but never on the programme."
+  },
+  {
+   "answer": "Muay Thai",
+   "aliases": [
+    "Thai boxing",
+    "Kickboxing"
+   ],
+   "reason": "Recognised by the IOC, but never on the programme."
+  },
+  {
+   "answer": "Wushu",
+   "aliases": [
+    "Kung fu"
+   ],
+   "reason": "A tournament was held alongside Beijing 2008, but it was never an Olympic sport."
+  },
+  {
+   "answer": "Mixed martial arts",
+   "aliases": [
+    "MMA",
+    "UFC",
+    "Cage fighting"
+   ],
+   "reason": "Never part of the Olympics."
+  },
+  {
+   "answer": "Sumo",
+   "aliases": [
+    "Bodybuilding",
+    "Racquetball",
+    "Racketball",
+    "Pickleball",
+    "Padel",
+    "Dodgeball",
+    "Kickball",
+    "Rounders",
+    "Paintball",
+    "Arm wrestling",
+    "Tiddlywinks",
+    "Jiu-jitsu",
+    "Capoeira",
+    "Orienteering"
+   ],
+   "reason": "Never an Olympic medal sport."
+  },
+  {
+   "answer": "Rugby league",
+   "reason": "Never Olympic. The rugby at the Games has always been union or sevens."
+  },
+  {
+   "answer": "Motor racing",
+   "aliases": [
+    "Formula 1",
+    "Formula One",
+    "F1",
+    "Motorsport",
+    "NASCAR",
+    "Rallying",
+    "Motorcycle racing",
+    "Motocross"
+   ],
+   "reason": "Nothing with an engine on wheels has ever raced at the Games."
+  },
+  {
+   "answer": "Horse racing",
+   "reason": "Olympic horses jump and dance, but they never race."
+  },
+  {
+   "answer": "Powerlifting",
+   "aliases": [
+    "Para powerlifting",
+    "Goalball",
+    "Boccia",
+    "Wheelchair basketball",
+    "Wheelchair rugby",
+    "Sitting volleyball",
+    "Blind football"
+   ],
+   "reason": "A Paralympic sport, never an Olympic one."
+  },
+  {
+   "answer": "Art competitions",
+   "aliases": [
+    "Art",
+    "Painting",
+    "Poetry",
+    "Music",
+    "Literature",
+    "Sculpture",
+    "Architecture"
+   ],
+   "reason": "Medals were awarded for painting, music and poetry from 1912 to 1948. Impressive, but not a sport."
+  },
+  {
+   "answer": "Ballroom dancing",
+   "aliases": [
+    "Ballroom",
+    "Latin dance"
+   ],
+   "reason": "Ballroom has never been on the Olympic programme."
+  },
+  {
+   "answer": "Parkour",
+   "aliases": [
+    "Freerunning"
+   ],
+   "reason": "Never on the programme, though gymnastics now governs it."
+  },
+  {
+   "answer": "Esports",
+   "aliases": [
+    "Video games",
+    "Gaming"
+   ],
+   "reason": "Never part of the Summer Games."
+  },
+  {
+   "answer": "Hurling",
+   "aliases": [
+    "Gaelic football"
+   ],
+   "reason": "Irish-American clubs played it at St. Louis in 1904, but never for Olympic medals."
+  },
+  {
+   "answer": "Mountaineering",
+   "aliases": [
+    "Alpinism"
+   ],
+   "reason": "Medals were awarded for famous ascents in 1932 and 1936, but no mountain was climbed at the Games."
+  },
+  {
+   "answer": "Baseball5",
+   "reason": "A five-a-side street game, never part of the Summer Games."
+  },
+  {
+   "answer": "Kendo",
+   "aliases": [
+    "Kyudo",
+    "Budo"
+   ],
+   "reason": "Japanese budo, shown only as a demonstration at Tokyo in 1964."
+  },
+  {
+   "answer": "Sambo",
+   "reason": "A Soviet martial art, shown only as a demonstration at Moscow in 1980."
+  },
+  {
+   "answer": "Wheelchair racing",
+   "reason": "Only ever an exhibition at the Olympics, first in 1984. Its home is the Paralympics."
+  },
+  {
+   "answer": "Chariot racing",
+   "aliases": [
+    "Pankration",
+    "Hoplitodromos"
+   ],
+   "reason": "A sport of the ancient Games, never part of the modern ones."
+  },
+  {
+   "answer": "Martial arts",
+   "aliases": [
+    "Combat sports",
+    "Martial art"
+   ],
+   "reason": "A whole family of sports. Name one, like judo."
+  }
+ ],
+ "decoys": [
+  "Ludo",
+  "Duathlon",
+  "Aquathlon",
+  "Driving"
+ ],
+ "section": "Stats in life"
+}

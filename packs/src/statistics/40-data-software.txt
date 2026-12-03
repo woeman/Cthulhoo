@@ -1,0 +1,48 @@
+id: statistics-data-software
+text: Name a computer program or app used to work with data.
+flavor: The expedition's data is in a spreadsheet. Sheet 2 is labelled in a language no one on board speaks.
+rules: Any software, programming language, app or website used to store, analyse or show data.
+section: Data
+---
+1 Excel | Microsoft Excel | MS Excel
+1 Google Sheets | Sheets | Google Spreadsheets
+1 Google Forms | Forms | Microsoft Forms
+1 Numbers | Apple Numbers
+1 Calculator | Calculator app
+2 Python | Pandas | NumPy | Jupyter | Jupyter Notebook | JavaScript | Java | C++
+2 R | RStudio | R language
+2 Tableau
+2 Power BI | PowerBI | Microsoft Power BI
+2 SPSS | IBM SPSS
+2 SQL | MySQL | PostgreSQL | Postgres | SQLite | Database
+2 Microsoft Access | Access
+2 Desmos
+2 GeoGebra
+2 SurveyMonkey | Qualtrics | Typeform
+2 MATLAB | Matlab
+2 Stata
+2 SAS
+2 Google Analytics | Analytics
+2 ChatGPT | AI
+2 Wolfram Alpha | Mathematica | Wolfram
+2 Canva | Infogram | Flourish
+3 Minitab
+3 JASP | Jamovi
+3 Looker | Looker Studio | Google Data Studio | Data Studio
+3 Fathom | TinkerPlots | CODAP
+3 Julia | Scala | Spark | Apache Spark | Hadoop
+3 Airtable | Notion | Smartsheet
+3 LibreOffice Calc | OpenOffice Calc | Calc | Lotus 1-2-3 | LibreOffice | OpenOffice
+3 D3 | D3.js | ggplot | ggplot2 | Matplotlib
+3 Kaggle | Colab | Google Colab
+3 BigQuery | Snowflake | Databricks
+3 QGIS | ArcGIS | GIS
+3 TI-84 | Graphics calculator | Graphing calculator | CAS calculator | Casio
+4 Gnuplot | Origin | Prism | GraphPad
+4 SAP | Oracle | Salesforce
+4 EViews | Gretl
+4 NVivo | Atlas.ti
+4 Weka | Orange | KNIME
+6 VisiCalc :: The first spreadsheet program for personal computers, released in 1979 for the Apple II. People bought the computer just to run it.
+x Word | Microsoft Word | PowerPoint :: Mostly for writing or slides, not data.
+- Paint | Solitaire

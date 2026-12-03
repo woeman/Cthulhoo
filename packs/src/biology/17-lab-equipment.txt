@@ -1,0 +1,53 @@
+id: biology-lab-equipment
+text: Name a piece of equipment used in a biology lab.
+flavor: Petri dish 14 is sealed and labelled "do not open". The lid has been pushed up from the inside.
+rules: Any tool, instrument or piece of equipment a biology lab uses.
+section: Cells
+---
+1 Microscope | Microscopes | Light microscope
+1 Petri dish | Petri dishes | Agar plate | Agar plates | Agar
+1 Test tube | Test tubes | Test tube rack
+1 Beaker | Beakers
+1 Gloves | Lab coat | Safety glasses | Goggles | Safety goggles
+1 Slides | Microscope slide | Slide | Cover slip | Coverslip
+2 Pipette | Pipettes | Dropper | Eye dropper | Micropipette
+2 Bunsen burner | Bunsen | Burner
+2 Scalpel | Scalpels | Tweezers | Forceps | Scissors | Probe | Dissecting kit | Dissection kit
+2 Conical flask | Flask | Erlenmeyer flask
+2 Measuring cylinder | Graduated cylinder
+2 Thermometer
+2 Scales | Balance | Electronic balance
+2 Magnifying glass | Hand lens | Magnifier
+2 Incubator
+2 Centrifuge
+2 Fridge | Freezer | Ice box
+2 Stopwatch | Timer
+2 Funnel | Filter paper
+2 Dissecting tray | Dissection tray | Dissecting board
+2 Spatula
+2 Stain | Iodine | Methylene blue | Food colouring
+2 Fume hood | Fume cupboard
+2 Swabs | Cotton swabs | Inoculating loop | Loop
+2 Quadrat | Quadrats | Pitfall trap | Sweep net | Pooter | Butterfly net
+3 Electron microscope | Scanning electron microscope | SEM | TEM
+3 Autoclave
+3 PCR machine | Thermal cycler | Thermocycler
+3 Gel electrophoresis | Electrophoresis | Gel tank
+3 Spectrophotometer | Colorimeter
+3 Biosafety cabinet | Laminar flow hood | Laminar flow cabinet
+3 Haemocytometer | Hemocytometer
+3 Potometer :: A potometer measures how fast a plant takes up water, usually by watching a bubble move along a thin tube.
+3 Respirometer
+3 Data logger | pH meter | Oxygen probe | Sensors
+3 Water bath | Hot plate
+3 Eppendorf tube | Eppendorf | Microcentrifuge tube
+3 Vortex mixer | Magnetic stirrer
+3 Berlese funnel | Tullgren funnel
+4 Flow cytometer | FACS
+4 DNA sequencer | Sequencer
+4 Microtome :: A machine that cuts tissue into slices thin enough to see through under a microscope.
+4 Bioreactor | Fermenter
+4 Cryostat | Liquid nitrogen | Dewar
+6 Winogradsky column :: A tall tube of pond mud and water left in the light; over weeks, bands of different microbes colour it green, red and black.
+x Telescope | Stethoscope :: Not standard kit in a biology lab.
+- Hammer | Saw

@@ -1,0 +1,612 @@
+{
+ "id": "biology-animals-that-hibernate",
+ "text": "Name an animal that hibernates.",
+ "category": "nature",
+ "flavor": "Curled up somewhere cold and dark, heart slowed to almost nothing. Some sleepers wait out more than winter.",
+ "rules": "Any animal that hibernates or sinks into a long winter sleep or torpor, including reptiles and amphibians that brumate and insects that overwinter dormant.",
+ "answers": [
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Bears",
+    "Brown bear",
+    "Black bear",
+    "Grizzly bear",
+    "Grizzly",
+    "American black bear"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Hedgehogs",
+    "Hedgie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Little brown bat",
+    "Horseshoe bat",
+    "Microbat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Squirrel",
+   "aliases": [
+    "Ground squirrel",
+    "Squirrels",
+    "Arctic ground squirrel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dormouse",
+   "aliases": [
+    "Dormice",
+    "Hazel dormouse",
+    "Edible dormouse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Groundhog",
+   "aliases": [
+    "Woodchuck",
+    "Groundhogs",
+    "Punxsutawney Phil"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chipmunk",
+   "aliases": [
+    "Chipmunks"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Tortoises"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Wood frog",
+    "Toad",
+    "Toads",
+    "Common toad"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Snakes",
+    "Garter snake",
+    "Rattlesnake"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidnas",
+    "Short-beaked echidna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pygmy possum",
+   "aliases": [
+    "Mountain pygmy possum",
+    "Eastern pygmy possum",
+    "Pygmy possums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marmot",
+   "aliases": [
+    "Marmots",
+    "Alpine marmot",
+    "Yellow-bellied marmot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bumblebee",
+   "aliases": [
+    "Bumblebee queen",
+    "Queen bumblebee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybug",
+    "Ladybirds",
+    "Ladybugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Mourning cloak",
+    "Peacock butterfly",
+    "Brimstone",
+    "Small tortoiseshell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turtle",
+   "aliases": [
+    "Turtles",
+    "Painted turtle",
+    "Box turtle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polar bear",
+   "aliases": [
+    "Pregnant polar bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badger",
+   "aliases": [
+    "Badgers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skunk",
+   "aliases": [
+    "Skunks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raccoon",
+   "aliases": [
+    "Racoon",
+    "Raccoons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prairie dog",
+   "aliases": [
+    "White-tailed prairie dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hamster",
+   "aliases": [
+    "Hamsters",
+    "Golden hamster",
+    "European hamster",
+    "Syrian hamster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jumping mouse",
+   "aliases": [
+    "Meadow jumping mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snail",
+   "aliases": [
+    "Snails",
+    "Garden snail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slug",
+   "aliases": [
+    "Slugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newt",
+   "aliases": [
+    "Newts",
+    "Salamander",
+    "Salamanders"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fat-tailed dwarf lemur",
+   "aliases": [
+    "Dwarf lemur",
+    "Lemur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Poorwill",
+   "aliases": [
+    "Common poorwill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hummingbird",
+   "aliases": [
+    "Hummingbirds"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "They drop into torpor on cold nights rather than all winter. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bearded dragon",
+   "aliases": [
+    "Beardie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue-tongue lizard",
+   "aliases": [
+    "Bluetongue",
+    "Blue-tongued skink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alligator",
+   "aliases": [
+    "Alligators",
+    "American alligator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carp",
+   "aliases": [
+    "Crucian carp",
+    "Goldfish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Wasps",
+    "Queen wasp",
+    "Paper wasp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "House mosquito"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earthworm",
+   "aliases": [
+    "Worms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feathertail glider",
+   "tier": 3
+  },
+  {
+   "answer": "Dunnart",
+   "aliases": [
+    "Fat-tailed dunnart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antechinus",
+   "tier": 3
+  },
+  {
+   "answer": "Gould's wattled bat",
+   "aliases": [
+    "Wattled bat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long-eared bat",
+   "aliases": [
+    "Brown long-eared bat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipistrelle",
+   "tier": 3
+  },
+  {
+   "answer": "Noctule",
+   "tier": 3
+  },
+  {
+   "answer": "Daubenton's bat",
+   "tier": 3
+  },
+  {
+   "answer": "Big brown bat",
+   "tier": 3
+  },
+  {
+   "answer": "Bent-wing bat",
+   "aliases": [
+    "Eastern bent-wing bat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Garden dormouse",
+   "tier": 3
+  },
+  {
+   "answer": "Thirteen-lined ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Golden-mantled ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Richardson's ground squirrel",
+   "aliases": [
+    "Gopher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Columbian ground squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Bobak marmot",
+   "aliases": [
+    "Himalayan marmot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoary marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Olympic marmot",
+   "tier": 3
+  },
+  {
+   "answer": "Alpine chipmunk",
+   "aliases": [
+    "Eastern chipmunk",
+    "Siberian chipmunk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Birch mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Pocket mouse",
+   "tier": 3
+  },
+  {
+   "answer": "Mouse lemur",
+   "aliases": [
+    "Grey mouse lemur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tenrec",
+   "aliases": [
+    "Common tenrec"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lesser hedgehog tenrec",
+   "tier": 3
+  },
+  {
+   "answer": "Long-eared hedgehog",
+   "aliases": [
+    "Desert hedgehog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asiatic black bear",
+   "aliases": [
+    "Moon bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adder",
+   "aliases": [
+    "European adder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Copperhead",
+   "tier": 3
+  },
+  {
+   "answer": "Smooth snake",
+   "tier": 3
+  },
+  {
+   "answer": "Sand lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Common lizard",
+   "aliases": [
+    "Viviparous lizard"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tuatara",
+   "tier": 4
+  },
+  {
+   "answer": "Snapping turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Wood turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Blanding's turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Spadefoot toad",
+   "tier": 4
+  },
+  {
+   "answer": "Spring peeper",
+   "tier": 4
+  },
+  {
+   "answer": "Grey tree frog",
+   "aliases": [
+    "Gray treefrog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Chorus frog",
+   "tier": 4
+  },
+  {
+   "answer": "Great crested newt",
+   "tier": 4
+  },
+  {
+   "answer": "Fire salamander",
+   "tier": 4
+  },
+  {
+   "answer": "Comma butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Red admiral",
+   "tier": 4
+  },
+  {
+   "answer": "Woolly bear caterpillar",
+   "aliases": [
+    "Woolly bear",
+    "Arctic woolly bear"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Honeybee",
+   "tier": 4
+  },
+  {
+   "answer": "Lacewing",
+   "tier": 4
+  },
+  {
+   "answer": "Harlequin ladybird",
+   "tier": 4
+  },
+  {
+   "answer": "Monito del monte",
+   "tier": 6,
+   "lore": "A tiny Chilean marsupial that fattens its tail in autumn and hibernates through the cold months in a mossy nest."
+  },
+  {
+   "answer": "Bogong moth",
+   "aliases": [
+    "Bogong"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "These moths rest through summer in alpine caves rather than winter. The deep lets them sleep here."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Animal",
+   "aliases": [
+    "Hibernation",
+    "Sleep"
+   ],
+   "reason": "Which animal hibernates? The deep wants a name."
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Sloth",
+    "Cat",
+    "Lion",
+    "Dog"
+   ],
+   "reason": "Sleeps a lot, but does not hibernate. Which animal hibernates?"
+  },
+  {
+   "answer": "Penguin",
+   "aliases": [
+    "Emperor penguin",
+    "Swallow",
+    "Whale",
+    "Caribou"
+   ],
+   "reason": "Stays busy or migrates through winter instead. Which animal hibernates?"
+  }
+ ],
+ "section": "Adaptations"
+}
