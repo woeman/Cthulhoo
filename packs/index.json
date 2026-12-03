@@ -167,6 +167,30 @@
    "file": "biology.json",
    "prompts": 43,
    "answers": 11570
+  },
+  {
+   "id": "esl",
+   "name": "ESL Everyday",
+   "title": "First Words from the Deep",
+   "blurb": "Everyday English for learners: fruit, jobs, the kitchen, colours, feelings and more.",
+   "group": "Languages",
+   "order": 15,
+   "asOf": "2026-12-04",
+   "file": "esl.json",
+   "prompts": 30,
+   "answers": 1895
+  },
+  {
+   "id": "eslplus",
+   "name": "ESL Stretch",
+   "title": "The Deeper Vocabulary",
+   "blurb": "Harder English for learners: phrasal verbs, word endings, synonyms, idioms and work words.",
+   "group": "Languages",
+   "order": 16,
+   "asOf": "2026-12-04",
+   "file": "eslplus.json",
+   "prompts": 23,
+   "answers": 3307
   }
  ]
 }

@@ -1,0 +1,88 @@
+id: eslplus-silent-letter
+text: Name a word with a silent letter.
+category: language
+flavor: Some letters sleep inside words and never speak, like things that sleep in the deep. Name a word with one.
+rules: Any English word with a letter you do not say, like the k in knife or the b in lamb. A final silent e does not count.
+section: Spelling
+---
+1 Knife | Knives | Nife
+1 Knee | Knees
+1 Know | Knowledge | Known | Knew
+1 Lamb | Lambs | Lam
+1 Write | Writing | Wrote | Written
+1 Hour | Hours | Our
+1 Island | Islands | Iland
+1 Listen | Lisen | Listening
+2 Knock | Knocked
+2 Knight | Knights | Nite
+2 Thumb | Thumbs | Thum
+2 Comb | Combs
+2 Climb | Climbing | Climber
+2 Honest | Honesty
+2 Ghost | Ghosts | Gost
+2 Wrong | Rong
+2 Wrist | Wrists
+2 Castle | Castles | Casle
+2 Doubt | Doubts | Dout
+2 Answer | Answers | Anser
+2+ Talk | Walk | Chalk
+2+ Half | Calf
+2+ Hymn | Autumn | Column
+2 Sword | Swords
+2 Wednesday | Wensday
+2 Psychology | Psychologist | Psycho
+2+ Foreign | Sign | Design
+2+ Light | Night | Right | Fight | Bright | Might | Tight
+2+ Daughter | Caught | Taught
+3 Debt | Debts
+3 Subtle
+3 Receipt | Receipts | Reciept
+3 Salmon | Samon
+3+ Should | Would | Could
+3+ Bomb | Tomb | Womb | Plumb | Plumber | Crumb | Numb | Limb | Dumb
+3+ Wreck | Wrap | Wreath | Wrestle | Wren | Wrinkle
+3+ Knot | Knob | Knit | Knuckle | Kneel | Knack
+3+ Gnome | Gnat | Gnaw | Gnu
+3+ Whole | Who | Whom
+3 Honour | Honor
+3+ Heir | Herb
+3+ Guitar | Guest | Guess | Guard | Guide | Guilt
+3+ Scissors | Science | Scene | Muscle | Fascinate
+3+ Calm | Palm
+3+ Sandwich | Handsome
+3+ Biscuit | Build | Built
+3+ Rhythm | Rhyme | Rhino
+3+ Ballet | Buffet | Debut | Depot
+3+ Christmas | Whistle | Fasten | Often | Soften
+3+ Cupboard | Raspberry
+3+ Pneumonia | Psalm | Pseudonym
+3 Business
+3+ Yolk | Folk
+3+ Through | Though | Thought | Dough | Borough
+3+ Campaign | Champagne | Reign
+3 Mortgage
+3 Friend :: Not silent for everyone, but many say the i is silent: we say "frend". So the deep lets it count.
+4+ Solemn | Condemn | Damn
+4 Indict
+4 Colonel
+4+ Aisle | Isle
+4 Viscount
+4 Corps
+4 Faux
+4 Mnemonic
+4+ Asthma | Isthmus
+4 Wrath
+4+ Plough | Bough | Sigh | Weigh | Neighbour | Height
+4+ Gnarled | Gnash
+4 Knapsack
+4+ Ptarmigan | Pterodactyl
+4 Tsunami
+5 Bdellium
+5 Czar | Tsar
+5 Llama :: In Spanish the double l sounds like a y, but in English we just say "lama", so for us the extra l sleeps.
+5 Quay
+5 Hautboy
+6 Phthisis :: An old name for the lung disease tuberculosis. It starts with a ph and th, and is said "tie-sis", so three letters sleep.
+6 Thames :: The river through London is said "temz": the h is silent. The spelling was changed in the 1600s to look more like Latin.
+x Cake | Make | Name | Home | Time :: Words ending in a silent e do not count here. Find another silent letter.
+x Cat | Dog | Run | Big | Bed :: Every letter in that word is said.

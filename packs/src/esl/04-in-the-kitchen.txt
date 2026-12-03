@@ -1,0 +1,77 @@
+id: esl-in-the-kitchen
+text: Name something in a kitchen.
+category: misc
+flavor: The drowned kitchens still hum with cold. Name something you would find in one.
+rules: Anything usually found in a kitchen: machines, furniture, tools, dishes or things to eat with. Food alone does not count.
+section: Home
+---
+1 Fridge | Refrigerator | Frige | Refridgerator | Fridg | Freezer
+1 Oven | Stove | Ovens | Cooker | Uven
+1 Knife | Knives | Nife | Knive
+1 Fork | Forks | Folk
+1 Spoon | Spoons | Supoon | Teaspoon | Tablespoon
+1 Plate | Plates | Plait | Dish | Dishes
+1 Cup | Cups | Mug | Mugs | Coffee cup | Tea cup | Teacup
+1 Microwave | Microwave oven | Microwaves | Maikurowave | Micro wave
+2 Sink | Kitchen sink | Sinks
+2 Table | Kitchen table | Tables
+2 Chair | Chairs | Stool
+2 Bowl | Bowls | Bole
+2 Pan | Frying pan | Pans | Fry pan | Skillet
+2 Pot | Pots | Saucepan | Saucepans | Cooking pot
+2 Kettle | Electric kettle | Kettel | Ketle
+2 Toaster | Toasters | Toster
+2 Glass | Glasses | Drinking glass
+2 Chopsticks | Chopstick | Chop sticks | Hashi
+2 Dishwasher | Dish washer
+2 Tap | Faucet | Water tap
+2 Cupboard | Cupboards | Cabinet | Cabinets | Pantry | Cubboard | Cupbord
+2 Rice cooker | Rice cookers
+2 Bin | Rubbish bin | Trash can | Garbage bin | Trash | Garbage can
+3 Chopping board | Cutting board | Chopping block
+3 Blender | Blenders | Mixer | Food processor
+3 Spatula | Spatulas | Egg flip | Flipper
+3 Ladle | Ladles
+3 Whisk | Whisks | Wisk
+3 Tea towel | Dish cloth | Dishcloth | Towel | Kitchen towel
+3 Sponge | Sponges | Scrubber
+3 Grater | Cheese grater
+3 Peeler | Potato peeler | Vegetable peeler
+3 Tray | Baking tray | Oven tray | Trays
+3 Jug | Pitcher | Jugs
+3 Teapot | Tea pot
+3 Coffee machine | Coffee maker | Espresso machine
+3 Wok | Woks
+3 Bottle | Bottles
+3 Scissors | Kitchen scissors
+3 Can opener | Tin opener
+3 Bench | Benchtop | Counter | Countertop | Worktop
+3 Lid | Lids
+3 Apron | Aprons
+3 Oven mitt | Oven glove | Oven mitts | Mitten
+3 Salt | Salt shaker | Pepper | Pepper grinder | Salt and pepper
+3 Clock | Kitchen clock | Timer
+4 Colander | Strainer | Sieve
+4 Rolling pin
+4 Tongs
+4 Measuring cup | Measuring cups | Measuring spoon | Measuring jug
+4 Scales | Kitchen scales | Scale
+4 Steamer | Bamboo steamer
+4 Plastic wrap | Cling wrap | Cling film | Glad wrap | Foil | Aluminium foil | Tin foil
+4 Range hood | Exhaust fan | Extractor fan
+4 Napkin | Napkins | Serviette | Serviettes | Paper towel
+4 Placemat | Placemats | Tablecloth
+4 Bread box | Bread bin
+4 Air fryer | Airfryer
+4 Corkscrew | Bottle opener
+4 Thermos | Flask | Lunchbox | Lunch box
+5 Mortar and pestle | Mortar | Pestle
+5 Garlic press
+5 Dish rack | Dish drainer | Drying rack
+5 Ice cube tray | Ice tray
+5 Fire extinguisher | Fire blanket
+5 Cookbook | Recipe book
+6 Kamado | Kamado stove :: A traditional Japanese cooking stove of clay or stone, burning wood under a pot of rice. Its name gave the egg-shaped barbecue its name.
+x Kitchen | Room :: Something in the kitchen, not the kitchen itself.
+x Food | Meat | Rice | Bread | Egg | Eggs | Milk :: That is food. Name a thing in the kitchen, like a tool or a machine.
+x Bed | Toilet | Shower | Bath | Sofa :: That is usually in another room.

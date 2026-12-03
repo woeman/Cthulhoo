@@ -1,0 +1,59 @@
+id: esl-a-pet
+text: Name an animal people keep as a pet.
+category: nature
+flavor: Some people keep strange pets. We keep ours in the dark. Name an animal that lives in a home.
+rules: Any animal people often keep at home as a pet.
+section: Animals
+---
+1 Dog | Dogs | Puppy | Puppies | Doggy | Dogu
+1 Cat | Cats | Kitten | Kittens | Kitty | Neko
+1 Fish | Goldfish | Fishes | Gold fish
+1 Rabbit | Rabbits | Bunny | Rabit | Habbit
+1 Hamster | Hamsters | Hamstar | Hamuster
+2 Bird | Birds | Budgie | Budgerigar | Parakeet | Canary
+2 Guinea pig | Guinea pigs | Cavy | Ginnie pig
+2 Turtle | Turtles | Tortoise | Tortoises
+2 Mouse | Mice
+2 Parrot | Parrots | Cockatoo | Cockatiel | Parot
+2 Horse | Horses | Pony | Ponies
+2 Snake | Snakes | Python | Snek
+2 Rat | Rats
+2 Lizard | Lizards | Bearded dragon | Gecko | Iguana
+3 Chicken | Chickens | Hen | Hens
+3 Frog | Frogs
+3 Ferret | Ferrets
+3 Duck | Ducks
+3 Goat | Goats
+3 Pig | Pigs | Mini pig
+3 Spider | Tarantula
+3 Hermit crab | Crab
+3 Axolotl | Axolotls
+3 Chinchilla
+3 Gerbil | Gerbils
+3 Stick insect | Stick insects
+3 Cow | Sheep | Lamb
+3 Hedgehog
+3 Koi | Koi carp | Carp
+3 Beetle | Beetles | Rhinoceros beetle | Stag beetle
+3 Cricket | Crickets | Bell cricket | Suzumushi
+4 Ant farm | Ants
+4 Snail | Snails
+4 Silkworm | Silkworms
+4 Scorpion
+4 Sugar glider
+4 Alpaca | Llama
+4 Owl
+4 Pigeon | Dove
+4 Chameleon
+4 Shrimp | Prawn
+4 Donkey
+4 Degu
+5 Fennec fox | Fox
+5 Capybara
+5 Hedgehog tenrec | Tenrec
+5 Mynah | Myna bird
+5 Sea monkey | Sea monkeys | Brine shrimp
+5 Millipede
+6 Hissing cockroach | Madagascar hissing cockroach :: A big cockroach from Madagascar that hisses by pushing air out of holes in its sides. Some people keep them as calm pets.
+x Pet | Pets | Animal :: Name one kind of animal.
+x Lion | Tiger | Elephant | Shark | Bear | Crocodile :: That animal is too wild or too dangerous to keep at home!

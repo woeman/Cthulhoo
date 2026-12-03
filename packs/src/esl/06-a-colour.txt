@@ -1,0 +1,51 @@
+id: esl-a-colour
+text: Name a colour.
+category: language
+flavor: Down here there is only black and the glow of strange lights. Remind us of a colour.
+rules: Any colour word in English. "Color" and "colour" are both fine. Light and dark colours count.
+section: Words
+---
+1 Red | Reds | Redd
+1 Blue | Blues | Bule | Bloo | Buru
+1 Green | Greens | Gleen | Grean
+1 Yellow | Yelow | Yello | Yerrow | Yeloow
+1 Black | Blak | Burakku | Brack
+1 White | Wite | Whight | Howaito
+1 Pink | Pinc | Pinku
+1 Purple | Purpel | Perple | Parple | Violet
+1 Orange | Orang | Orenji | Oringe
+2 Brown | Braun | Browm
+2 Grey | Gray | Grei | Glay
+2 Gold | Golden | Goold
+2 Silver | Silvar | Sliver
+3 Navy | Navy blue | Dark blue
+3 Light blue | Sky blue | Baby blue | Pale blue
+3 Turquoise | Turqoise | Turquoize | Teal | Aqua | Cyan | Aquamarine
+3 Beige | Biege | Cream | Ivory | Off white
+3 Maroon | Burgundy | Dark red | Wine red | Wine
+3 Lime | Lime green | Light green
+3 Dark green | Forest green | Olive | Olive green | Khaki
+3 Lavender | Lilac | Mauve
+3 Magenta | Fuchsia | Hot pink
+3 Indigo
+3 Scarlet | Crimson | Ruby
+3 Peach | Apricot | Salmon | Coral
+4 Bronze | Copper
+4 Tan | Camel | Caramel | Chocolate | Chocolate brown
+4 Charcoal | Dark grey | Dark gray | Slate
+4 Emerald | Emerald green | Jade | Mint | Mint green
+4 Sapphire | Royal blue | Cobalt | Cobalt blue | Azure | Cerulean
+4 Amber | Mustard | Ochre
+4 Rose | Blush
+4 Plum | Aubergine | Eggplant
+4 Rainbow | Multicoloured | Multicolored
+5 Vermilion | Vermillion
+5 Sepia
+5 Ultramarine
+5 Chartreuse
+5 Taupe
+5 Periwinkle
+6 Mummy brown | Mummy :: A real paint once made by grinding up ancient Egyptian mummies. Artists stopped using it when they learned what it was.
+6 Vantablack :: One of the darkest materials ever made. It swallows almost all the light that hits it, so shapes painted with it look like holes.
+x Colour | Color | Colours | Colors | Paint :: Which colour? Name one.
+x Rainbow colours | Light | Dark :: Name one colour.

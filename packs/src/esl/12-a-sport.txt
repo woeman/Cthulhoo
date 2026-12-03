@@ -1,0 +1,73 @@
+id: esl-a-sport
+text: Name a sport.
+category: sport
+flavor: Up there, people run and kick and swim for fun. Down here we only sink. Name a sport.
+rules: Any sport or game played as a sport, by its usual English name.
+section: Free time
+---
+1 Football | Soccer | Futbol | Footbol | Sakka
+1 Basketball | Basket ball | Baskettball | Basuketto
+1 Tennis | Tenis | Tenisu
+1 Swimming | Swim | Swiming | Suimingu
+1 Cricket | Criket
+1 Running | Run | Jogging | Athletics | Track | Track and field | Marathon
+1 Volleyball | Volley ball | Voleyball | Bareboru
+1 Baseball | Base ball | Beisball
+2 Table tennis | Ping pong | Ping-pong | Pingpong
+2 Badminton | Badmington | Badmenton
+2 Golf | Gorf
+2 Rugby | Rugby league | Rugby union | Ragby | Lugby
+2 Cycling | Bike riding | Biking | Bicycling | Cycle
+2 Boxing | Box | Boxer
+2 Skiing | Ski | Sking
+2 Surfing | Surf | Surfboarding
+2 Hockey | Ice hockey | Field hockey | Hokey
+2 Australian rules football | AFL | Aussie rules | Footy
+2 Gymnastics | Gym | Gymnastic
+2 Netball | Net ball
+2 Karate | Judo | Taekwondo | Kung fu | Martial arts | Kendo
+3 Skateboarding | Skateboard | Skating
+3 Snowboarding | Snowboard
+3 Ice skating | Figure skating | Speed skating
+3 Wrestling | Sumo | Sumo wrestling
+3 Horse riding | Horseriding | Equestrian | Horse racing
+3 Rowing | Canoeing | Kayaking | Kayak | Canoe
+3 Sailing | Yachting
+3 Diving | Scuba diving | Snorkelling
+3 Climbing | Rock climbing | Bouldering
+3 Archery
+3 Fencing
+3 Handball
+3 Softball
+3 Water polo | Waterpolo
+3 Triathlon
+3 Weightlifting | Weight lifting
+3 Bowling | Ten pin bowling | Tenpin bowling
+3 Darts
+3 Snooker | Pool | Billiards
+3 Yoga
+3 Dancing | Dance
+3 Chess :: Many countries call chess a sport, and it has world championships, so it counts.
+3 Esports | E-sports | Video games | Gaming
+4 Lacrosse
+4 Curling
+4 Polo
+4 Squash
+4 Motor racing | Formula One | Formula 1 | F1 | Car racing
+4 Bobsleigh | Bobsled | Luge
+4 Cheerleading
+4 Hiking | Bushwalking | Trekking
+4 Mountain biking | BMX
+4 Kitesurfing | Windsurfing
+4 Parkour
+4 Frisbee | Ultimate frisbee | Ultimate
+5 Sepak takraw | Takraw
+5 Kabaddi
+5 Hurling
+5 Jai alai
+5 Pickleball
+5 Korfball
+6 Underwater hockey | Octopush :: Players in snorkels and fins push a heavy puck along the bottom of a swimming pool with short sticks.
+6 Chess boxing | Chessboxing :: A sport that mixes rounds of chess with rounds of boxing. You can win by checkmate or by knockout.
+x Sport | Sports | Game | Games | Exercise :: Which sport? Name one.
+x Ball | Racket | Net | Goal | Stadium :: That is used in a sport. Name the sport.

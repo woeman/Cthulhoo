@@ -1,0 +1,95 @@
+id: esl-action
+text: Name an action word (a verb).
+category: language
+flavor: Down here nothing moves fast. Name something people do, a doing word, and we will try it slowly.
+rules: Any verb, a word for something you do. Any form is fine: run, runs, ran or running.
+section: Words
+---
+1 Run | Runs | Ran | Running | Runing | Lun
+1 Walk | Walks | Walked | Walking | Wark | Wolk
+1 Eat | Eats | Ate | Eaten | Eating | Eet
+1 Drink | Drinks | Drank | Drinking | Dlink
+1 Sleep | Sleeps | Slept | Sleeping | Sreep
+1 Jump | Jumps | Jumped | Jumping | Janp
+1 Swim | Swims | Swam | Swimming | Swiming
+1 Read | Reads | Reading | Lead
+1 Write | Writes | Wrote | Written | Writing | Rite | Wright | Raito
+1 Play | Plays | Played | Playing | Pray
+2 Sing | Sings | Sang | Singing
+2 Dance | Dances | Danced | Dancing | Dans
+2 Talk | Talks | Talked | Talking | Speak | Speaks | Spoke | Speaking | Say | Said
+2 Cook | Cooks | Cooked | Cooking | Kook
+2 Sit | Sits | Sat | Sitting
+2 Stand | Stands | Stood | Standing
+2 Go | Goes | Went | Going | Gone
+2 Come | Comes | Came | Coming
+2 Look | Looks | Looked | Looking | See | Sees | Saw | Seeing | Watch | Watching
+2 Listen | Listens | Listened | Listening | Hear | Heard | Lisen
+2 Think | Thinks | Thought | Thinking | Sink
+2 Learn | Learns | Learned | Learnt | Learning | Study | Studies | Studied | Studying
+2 Cry | Cries | Cried | Crying
+2 Laugh | Laughs | Laughed | Laughing | Laf
+2 Smile | Smiles | Smiled | Smiling
+2 Open | Opens | Opened | Opening
+2 Close | Closes | Closed | Closing | Shut
+2 Climb | Climbs | Climbed | Climbing | Clime
+2 Throw | Throws | Threw | Throwing | Slow
+2 Catch | Catches | Caught | Catching | Cach
+2 Kick | Kicks | Kicked | Kicking
+2 Fly | Flies | Flew | Flying
+3 Push | Pushes | Pushed | Pushing
+3 Pull | Pulls | Pulled | Pulling
+3 Drive | Drives | Drove | Driving | Driven
+3 Ride | Rides | Rode | Riding
+3 Wash | Washes | Washed | Washing
+3 Clean | Cleans | Cleaned | Cleaning
+3 Buy | Buys | Bought | Buying | Shop | Shopping
+3 Sell | Sells | Sold | Selling
+3 Give | Gives | Gave | Giving
+3 Take | Takes | Took | Taking
+3 Make | Makes | Made | Making
+3 Draw | Draws | Drew | Drawing
+3 Paint | Paints | Painted | Painting
+3 Help | Helps | Helped | Helping
+3 Carry | Carries | Carried | Carrying
+3 Wait | Waits | Waited | Waiting
+3 Work | Works | Worked | Working
+3 Love | Loves | Loved | Loving
+3 Hug | Hugs | Hugged | Hugging
+3 Kiss | Kisses | Kissed | Kissing
+3 Teach | Teaches | Taught | Teaching
+3 Shout | Shouts | Shouted | Shouting | Yell | Scream
+3 Hit | Hits | Hitting
+3 Fall | Falls | Fell | Falling
+3 Grow | Grows | Grew | Growing
+3 Win | Wins | Won | Winning
+3 Wake | Wakes | Woke | Waking
+3 Bring | Brings | Brought
+3 Count | Counts | Counted | Counting
+4 Crawl | Crawls | Crawled | Crawling
+4 Whisper | Whispers | Whispered
+4 Breathe | Breathes | Breathed | Breathing | Breath
+4 Sneeze | Sneezes | Sneezed
+4 Bake | Bakes | Baked | Baking
+4 Dig | Digs | Dug | Digging
+4 Knock | Knocks | Knocked
+4 Borrow | Borrows | Borrowed
+4 Forget | Forgets | Forgot | Forgotten
+4 Remember | Remembers | Remembered
+4 Travel | Travels | Travelled | Traveled
+4 Explain | Explains | Explained
+4 Shake | Shakes | Shook
+4 Spin | Spins | Spun
+4 Bounce | Bounces | Bounced
+4 Hide | Hides | Hid | Hidden
+4 Wink | Winks | Blink | Blinks
+5 Tiptoe | Tiptoes | Tiptoed
+5 Juggle | Juggles | Juggled
+5 Somersault | Cartwheel
+5 Gallop | Gallops
+5 Stumble | Stumbles
+5 Yawn | Yawns | Yawned
+6 Defenestrate :: To throw someone or something out of a window. It is a real English verb, and it comes from a famous event in Prague in 1618.
+6 Snorkel | Snorkelling :: To swim with a breathing tube. The word comes from German Schnorchel, a tube that let submarines breathe air under water.
+x Verb | Action | Doing :: Name one action word.
+x Happy | Big | Fast | Beautiful | Good :: That describes something. Name a doing word.

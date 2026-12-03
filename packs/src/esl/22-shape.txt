@@ -1,0 +1,59 @@
+id: esl-shape
+text: Name a shape.
+category: science
+flavor: The old city was built in shapes that are wrong, with angles that should not exist. Name a normal one.
+rules: Any shape, flat or solid, in its usual English name.
+section: Words
+---
+1 Circle | Circles | Cercle | Sircle | Saakuru
+1 Square | Squares | Squere | Sukuea
+1 Triangle | Triangles | Triangel | Tryangle | Toraianguru
+1 Rectangle | Rectangles | Rectangel | Rectangular
+1 Star | Stars | Sta
+1 Heart | Hearts | Hart
+2 Oval | Ovals | Ellipse
+2 Diamond | Diamonds | Rhombus | Diamon
+2 Pentagon | Pentagons | Pentagone
+2 Hexagon | Hexagons | Hexagone | Hexegon
+2 Cube | Cubes | Kube
+2 Sphere | Spheres | Ball | Sfere
+2 Cylinder | Cylinders | Cilinder | Silinder
+2 Cone | Cones
+2 Pyramid | Pyramids | Piramid
+2 Octagon | Octagons | Octogon
+3 Semicircle | Semi-circle | Half circle | Half moon
+3 Crescent | Moon shape | Crescent moon
+3 Arrow | Arrows
+3 Cross | Plus sign
+3 Spiral | Spirals | Swirl
+3 Line | Straight line
+3 Parallelogram | Paralellogram
+3 Trapezium | Trapezoid
+3 Cuboid | Rectangular prism | Box
+3 Prism | Triangular prism
+3 Heptagon | Septagon
+3 Kite
+3 Polygon
+3 Ring | Doughnut | Donut | Torus
+3 Zigzag | Zig zag | Zig-zag
+3 Egg shape | Egg
+4 Nonagon
+4 Decagon
+4 Quadrilateral
+4 Hemisphere
+4 Wave | Wavy line
+4 Teardrop | Droplet
+4 Arch
+4 Tetrahedron
+4 Octahedron
+4 Dodecagon
+4 Lightning bolt
+5 Dodecahedron
+5 Icosahedron
+5 Rhomboid
+5 Ellipsoid
+5 Hendecagon | Undecagon
+6 Reuleaux triangle :: A triangle with curved sides that is the same width all the way round, so it can roll like a wheel. Some coins use the shape.
+6 Möbius strip | Mobius strip | Moebius strip :: A loop of paper with one twist in it. It has only one side and one edge: an ant could walk all over it without crossing an edge.
+x Shape | Shapes :: Name one shape.
+x Red | Blue | Big | Small :: That is a colour or a size. Name a shape.

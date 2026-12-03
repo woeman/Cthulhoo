@@ -1,0 +1,71 @@
+id: esl-school-subject
+text: Name a school subject.
+category: misc
+flavor: The drowned school still has its timetable on the wall. Name a subject from it.
+rules: Any subject taught at school or university, in its usual English name.
+section: School
+---
+1 Maths | Math | Mathematics | Mathmatics | Mathematic | Mass
+1 English | Inglish | Engrish | English language
+1 Science | Sience | Saiensu
+1 History | Histry | Historie
+1 Music | Musik | Myuzikku
+1 Art | Arts | Visual art | Visual arts
+1 PE | Physical education | P.E. | Sport | Sports | Gym | PE class
+2 Geography | Geografy | Jiography
+2 Chemistry | Chemestry | Kemistry
+2 Physics | Phisics | Fysics
+2 Biology | Biologie | Byology
+2 Chinese | Mandarin | Chinese language
+2 Japanese | Japanese language | Kokugo
+2 Computing | Computer science | IT | ICT | Computers | Information technology | Coding
+2 French | Spanish | German | Italian | Korean | Languages | Foreign language
+2 Drama | Theatre | Theater | Acting
+3 Economics | Econ | Economy
+3 Business | Business studies
+3 Health | Health education
+3 Literature | English literature
+3 Religion | Religious education | RE | Religious studies | Ethics | Moral education
+3 Social studies | Humanities | HASS | Civics | Citizenship
+3 Design | Design and technology | Technology | D&T
+3 Accounting | Accounts
+3 Legal studies | Law
+3 Psychology
+3 Philosophy
+3 Home economics | Cooking | Food technology | Food tech
+3 Woodwork | Metalwork | Shop
+3 Media studies | Media | Film studies
+3 Dance
+3 Statistics | Stats
+3 Algebra | Geometry | Calculus
+3 Environmental science | Earth science
+3 Latin
+3 Reading | Spelling | Writing
+3 Calligraphy | Shodo | Handwriting
+3 Finance
+4 Astronomy
+4 Engineering
+4 Medicine
+4 Sociology
+4 Politics | Political science | Government
+4 Agriculture | Agricultural science
+4 Marketing
+4 Anthropology
+4 Nursing
+4 Architecture
+4 Robotics
+4 Ancient Greek | Classics
+4 Sewing | Textiles
+4 Graphic design
+4 Photography
+4 Outdoor education
+5 Archaeology
+5 Linguistics
+5 Geology
+5 Zoology | Botany
+5 Theology
+5 Criminology
+6 Rhetoric :: The old art of speaking and writing to persuade. For about 2,000 years it was one of the main subjects of a good education in Europe.
+6 Astrology :: Today it is not a science, but in medieval universities astrology was taught beside astronomy and medicine.
+x Subject | Subjects | Lesson | Class | Homework :: Name one subject.
+x Lunch | Recess | Break | Lunchtime :: Everyone's favourite part of school, but not a subject!

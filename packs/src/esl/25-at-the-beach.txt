@@ -1,0 +1,73 @@
+id: esl-at-the-beach
+text: Name something you see at the beach.
+category: nature
+flavor: The beach is where the land ends and our world begins. Name something you would see there.
+rules: Anything you might see, bring or find at the beach.
+section: Places
+---
+1 Sand | Sands | Sando
+1 Sea | Ocean | Water | Sii
+1 Waves | Wave | Weiv
+1 Sun | Sunshine
+1 Shells | Shell | Seashell | Seashells | Sea shell
+1 Towel | Beach towel | Towels
+1 Umbrella | Beach umbrella | Umbrela | Unbrella | Parasol
+2 Sunscreen | Sunblock | Sun cream | Suncream | Sunscreem
+2 Swimsuit | Bikini | Swimmers | Togs | Bathers | Cozzie | Board shorts
+2 Sandcastle | Sand castle | Sandcastles
+2 Surfboard | Surfboards | Surf board
+2 Bucket | Spade | Bucket and spade | Shovel
+2 Crab | Crabs | Kurabu
+2 Seagull | Seagulls | Gull | Gulls | Sea gull
+2 Sunglasses | Sunnies | Shades
+2 Lifeguard | Lifesaver | Life guard | Lifeguards
+2 Rock | Rocks | Rockpool | Rock pool
+2 Hat | Sun hat | Cap
+2 Fish
+2 People | Surfers
+3 Boat | Boats | Yacht
+3 Ice cream | Icecream | Ice-cream
+3 Beach ball | Ball
+3 Palm tree | Palm trees | Coconut tree
+3 Starfish | Sea star
+3 Jellyfish | Bluebottle | Bluebottles
+3 Flags | Flag | Red and yellow flags
+3 Seaweed | Kelp
+3 Dolphin | Dolphins
+3 Shark | Sharks
+3 Pier | Jetty | Wharf
+3 Lighthouse
+3 Footprints | Footprint
+3 Sandals | Flip flops | Thongs | Jandals
+3 Chair | Beach chair | Deckchair | Deck chair
+3 Tent | Beach tent | Cabana
+3 Kite | Kites
+3 Rubbish | Litter | Plastic | Bottles
+3 Cliff | Cliffs
+3 Dunes | Sand dunes | Sand dune
+3 Island
+3 Picnic
+3 Bird | Birds | Pelican | Pelicans
+3 Snorkel | Mask | Flippers | Goggles
+4 Sea glass | Beach glass
+4 Driftwood
+4 Pebbles | Pebble | Stones
+4 Horizon
+4 Tide | High tide | Low tide
+4 Kayak | Canoe
+4 Jet ski
+4 Volleyball | Beach volleyball
+4 Lifebuoy | Life ring | Life jacket
+4 Clouds
+4 Rash vest | Rashie | Wetsuit
+4 Beach hut
+4 Crab hole | Crab holes
+5 Sea urchin | Sea urchins
+5 Sea cucumber
+5 Sand dollar
+5 Cuttlebone | Cuttlefish bone
+5 Hermit crab
+6 Message in a bottle :: Some do wash up. In 2018 a woman in Western Australia found one that was thrown into the sea in 1886, the oldest ever found.
+6 Sea foam | Seafoam :: The froth of waves, made when the sea is shaken up with tiny bits of dead plants and plankton. In storms it can pile up like snow.
+x Beach | Coast | Seaside :: Something you see at the beach, not the beach itself.
+x Snow | Ski | Mountain | Forest :: That is not usually at the beach.

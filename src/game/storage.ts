@@ -422,3 +422,14 @@ export function loadFreeDive(): FreeDiveKept {
 export function saveFreeDive(k: FreeDiveKept): void {
   write('freedive', JSON.stringify(k));
 }
+
+// ------------------------------------------------------------------ small kept records
+
+/** A record kept under its own name (the ESL help's settings and word list): undefined when none is kept. */
+export function loadKept(name: string): unknown {
+  return readJson(name);
+}
+
+export function saveKept(name: string, value: unknown): void {
+  write(name, JSON.stringify(value));
+}

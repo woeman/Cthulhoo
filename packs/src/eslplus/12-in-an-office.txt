@@ -1,0 +1,36 @@
+id: eslplus-in-an-office
+text: Name something in an office.
+category: misc
+flavor: The drowned offices still have their lights on, very dimly. Name something you would find inside one.
+rules: Any thing usually found in an office: furniture, machines, supplies or places in it.
+section: Work
+---
+1 Computer | Computers | Konpyuta | Compiter | PC
+1 Desk | Desks | Desuku
+1 Chair | Chairs | Office chair
+1 Phone | Telephone | Phones | Fone | Mobile
+1 Printer | Printers | Purinta
+1 Paper | Papers | Peipa
+1 Pen | Pens
+2 Laptop | Laptops
+2 Keyboard | Keyboards | Kiboad
+2 Mouse | Computer mouse | Mice
+2 Screen | Monitor | Monitors | Screens
+2 Stapler | Staplers | Staples
+2 File | Files | Folder | Folders
+2 Filing cabinet | File cabinet | Filing cabinets
+2 Photocopier | Copier | Copy machine | Photocopy machine | Xerox
+2 Whiteboard | White board | Board
+2 Calendar | Calender | Diary | Planner
+2 Clock
+2 Notebook | Notepad | Notepads | Sticky notes | Post-it notes | Post-its
+2 Meeting room | Boardroom | Conference room
+2 Coffee machine | Coffee maker | Kettle
+2 Boss | Manager | Colleagues | Coworkers | Workers | Staff
+2 Email | Emails | E-mail
+3+ Scanner | Fax / Fax machine | Shredder / Paper shredder | Projector | Headset / Headphones | Webcam | Speaker | Router / Wi-fi | Cables | Charger | USB stick / USB / Flash drive | Hard drive | Server | Desk lamp / Lamp | Paper clip / Paperclips | Rubber band / Rubber bands | Envelope / Envelopes | Stamp / Stamps | Sticky tape / Tape | Scissors | Ruler | Highlighter | Marker | Pencil | Eraser | Hole punch | Binder | Clipboard | Calculator | Business cards | Name tag / Lanyard / ID card | Key card | Water cooler / Water dispenser | Fridge | Microwave | Kitchen | Toilets / Bathroom | Lift / Elevator | Reception | Receptionist | Plant / Pot plant | Bin / Rubbish bin | Recycling bin | Window | Blinds | Air conditioner | Heater | Noticeboard / Bulletin board | Bookshelf / Shelves | Cupboard | Locker | Cubicle | Partition | Sofa | Couch | Mug / Mugs | Lunch | Snacks | Biscuits | Tea | Coffee | Wastepaper basket | Desk drawer / Drawers | Mousepad / Mouse pad | Inbox | Spreadsheet | Report | Contract | Invoice | Timesheet | Schedule | Agenda | Minutes | Memo | Presentation | Safe | Fire extinguisher | First aid kit | Security guard | Printer paper | Ink / Toner | Envelope opener
+4+ Swivel chair | Standing desk | Ergonomic chair | Docking station | Ethernet cable | Laminator | Label maker | Franking machine | Dictaphone | Rolodex | Desk organiser / Desk organizer | In-tray / Out-tray | Ring binder | Lever arch file | Hot desk | Open plan | Break room | Staff room | Kitchenette | Coat rack | Umbrella stand | Visitor book | Punch clock | Time clock
+5+ Typewriter | Carbon paper | Telex | Pneumatic tube | Abacus | Spike file | Blotter | Inkwell
+6 Paternoster | Paternoster lift :: An old kind of office lift with open boxes that never stop, moving in a loop. You jump on and off as they pass. A few still run in Europe.
+x Office | Work | Job | Building :: Something in the office, not the office itself.
+x Bed | Shower | Oven | Bath :: That is usually at home.

@@ -1,0 +1,91 @@
+id: esl-describe-person
+text: Name a word to describe a person.
+category: language
+flavor: We have forgotten what people are like. Give us one word, a describing word, to help us remember.
+rules: Any adjective (a describing word) for how a person looks or what they are like, such as tall or kind.
+section: Words
+---
+1 Tall | Tol | Taller
+1 Short | Shot | Shorter
+1 Kind | Kaind | Nice
+1 Funny | Funy | Fanny | Humorous
+1 Friendly | Frendly | Friendy | Friendley
+1 Beautiful | Beutiful | Beatiful | Beautifull | Pretty | Handsome | Good-looking | Good looking
+1 Smart | Clever | Intelligent | Inteligent | Clevar | Bright
+2 Happy | Cheerful
+2 Old | Older
+2 Young | Yung | Younger
+2 Strong | Storong | Stronger
+2 Lazy | Lazi | Rasy
+2 Shy | Quiet | Shai
+2 Brave | Courageous | Breiv
+2 Rich | Wealthy
+2 Poor | Pua
+2 Fat | Big | Large | Overweight
+2 Thin | Slim | Skinny | Slender
+2 Cute | Kyuuto | Kawaii
+2 Ugly | Agly
+2 Honest | Onest | Truthful
+2 Polite | Porite | Well-mannered
+2 Rude | Ruud | Impolite
+2 Busy | Bizy
+2 Hard-working | Hardworking | Hard working | Diligent
+3 Generous | Generos | Jenerous
+3 Selfish | Self-centred | Greedy
+3 Patient | Pacient
+3 Calm | Relaxed | Easy-going | Easygoing | Laid-back
+3 Loud | Noisy
+3 Mean | Unkind | Nasty
+3 Gentle | Soft
+3 Confident | Self-confident
+3 Creative | Artistic | Imaginative
+3 Curious | Interested
+3 Serious
+3 Silly | Goofy
+3 Sporty | Athletic | Fit
+3 Strict
+3 Wise
+3 Talkative | Chatty
+3 Helpful
+3 Careful | Careless
+3 Weak
+3 Fast | Quick
+3 Slow
+3 Angry | Grumpy
+3 Sad
+3 Healthy | Sick
+3 Famous | Popular
+3 Blonde | Blond | Brunette | Redhead | Dark-haired
+3 Bald
+3 Loyal | Faithful
+3 Caring | Thoughtful | Considerate
+3 Lovely | Sweet
+3 Cool
+4 Ambitious
+4 Stubborn
+4 Outgoing | Sociable | Extroverted | Extrovert
+4 Introverted | Introvert | Reserved
+4 Reliable | Dependable | Responsible
+4 Arrogant | Proud | Vain
+4 Modest | Humble
+4 Cheeky | Naughty
+4 Sensitive
+4 Charming
+4 Energetic | Lively
+4 Sensible
+4 Brilliant | Genius
+4 Elegant | Stylish | Fashionable
+4 Freckled | Freckly
+4 Muscular
+4 Wrinkly | Wrinkled
+4 Grateful | Thankful
+5 Eccentric
+5 Gregarious
+5 Conscientious
+5 Meticulous
+5 Charismatic
+5 Pessimistic | Optimistic
+6 Sesquipedalian :: Someone who uses long words. The word itself is long on purpose: it comes from Latin for a foot and a half long.
+6 Ultracrepidarian :: A person who gives opinions about things they know nothing about. The word was first used in English about 200 years ago.
+x Person | People | Man | Woman | Boy | Girl | Friend :: That is a person. Name a word that describes one.
+x Teacher | Doctor | Student :: That is a job or a role. Name a describing word.

@@ -1,0 +1,73 @@
+id: esl-bathroom
+text: Name something in a bathroom.
+category: misc
+flavor: Water drips in every bathroom of the drowned town. Name something you would find in one.
+rules: Anything usually found in a bathroom: the fittings, or things you use to wash and get ready.
+section: Home
+---
+1 Toilet | Toilets | Toilette | Toire | WC | Loo
+1 Shower | Showers | Shawa | Shouer
+1 Bath | Bathtub | Bath tub | Tub | Basu
+1 Sink | Basin | Wash basin | Hand basin
+1 Towel | Towels | Tawel | Taoru
+1 Soap | Soaps | Sope | Sorp
+1 Toothbrush | Toothbrushes | Tooth brush | Tuthbrush
+1 Mirror | Mirrors | Miror | Mirra | Mira
+2 Toothpaste | Tooth paste | Tuthpaste
+2 Shampoo | Shampoos | Shanpoo | Shampu
+2 Toilet paper | Toilet roll | Loo paper | Bog roll | Tissue | Toilet tissue
+2 Tap | Taps | Faucet | Faucets
+2 Hairbrush | Comb | Brush | Hair brush
+2 Hair dryer | Hairdryer | Blow dryer | Hair drier | Dryer
+2 Conditioner | Hair conditioner
+2 Water
+3 Body wash | Shower gel
+3 Razor | Shaver | Razors
+3 Bathmat | Bath mat | Mat
+3 Shower curtain | Shower screen
+3 Cabinet | Bathroom cabinet | Medicine cabinet | Cupboard
+3 Washing machine | Washer
+3 Bin | Rubbish bin
+3 Plug | Plughole | Drain
+3 Sponge | Loofah | Washcloth | Face washer | Flannel
+3 Deodorant | Antiperspirant
+3 Perfume | Cologne
+3 Makeup | Make-up | Lipstick | Mascara
+3 Toilet brush
+3 Hand towel
+3 Dental floss | Floss
+3 Mouthwash
+3 Scales | Bathroom scales | Scale
+3 Moisturiser | Moisturizer | Lotion | Cream | Face cream
+3 Sunscreen | Sunblock
+3 Cotton buds | Cotton bud | Q-tips | Cotton swabs | Cotton balls
+3 Tissues | Tissue box
+3 Light | Lights
+3 Fan | Exhaust fan
+3 Window
+3 Tiles | Tile
+3 Rubber duck | Rubber ducky
+3 Bubble bath | Bath bomb | Bath salts
+4 Heater | Heated towel rail | Towel rail
+4 Nail clippers | Nail scissors | Nail file
+4 Tweezers
+4 Shower cap
+4 Bidet
+4 Plunger
+4 Bucket
+4 Laundry basket | Hamper
+4 Hand dryer
+4 Bath robe | Bathrobe | Dressing gown
+4 Face wash | Cleanser
+4 Hair gel | Hair wax | Hair spray
+4 Medicine | Pills | Band-aid | Plaster | First aid kit
+5 Shaving cream | Shaving foam
+5 Pumice stone | Pumice
+5 Toilet seat
+5 Cistern
+5 Grab rail | Handrail
+5 Ofuro | Furo
+6 Washlet :: A Japanese toilet seat with buttons that can warm the seat, wash you with water and even play a flushing sound.
+6 Strigil :: A curved metal scraper the ancient Romans and Greeks used to scrape oil, sweat and dirt off their skin after exercise, before soap was common.
+x Bathroom | Room | Washroom :: Something in the bathroom, not the room itself.
+x Bed | Fridge | Oven | Sofa :: That usually lives in another room.

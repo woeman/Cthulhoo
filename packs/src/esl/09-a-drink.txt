@@ -1,0 +1,59 @@
+id: esl-a-drink
+text: Name a drink.
+category: food
+flavor: Water is everywhere down here, and none of it is safe. Name something you would rather drink.
+rules: Any drink people have, hot or cold, with or without alcohol.
+section: Food
+---
+1 Water | Wota | Wotter | Watter | Mineral water | Sparkling water
+1 Milk | Miruku | Mik
+1 Tea | Teas | Tee | Green tea | Black tea
+1 Coffee | Coffees | Cofee | Coffe | Kohi | Koohii
+1 Juice | Orange juice | Apple juice | Fruit juice | Jus | Juse
+1 Coke | Coca-Cola | Coca Cola | Cola | Pepsi
+2 Soft drink | Soda | Fizzy drink | Pop | Lemonade | Sprite | Fanta | Soda water
+2 Beer | Beers | Bier | Biiru
+2 Wine | Red wine | White wine | Wain
+2 Hot chocolate | Hot cocoa | Cocoa | Chocolate milk | Milo
+2 Smoothie | Smoothies | Smoothy
+2 Milkshake | Milk shake | Milkshakes | Shake
+2 Bubble tea | Boba | Boba tea | Pearl milk tea | Milk tea | Tapioca tea
+2 Energy drink | Red Bull | Monster
+3 Sake | Saké | Rice wine | Nihonshu
+3 Soy milk | Soya milk | Soymilk | Oat milk | Almond milk
+3 Iced tea | Ice tea | Lemon tea
+3 Cocktail | Cocktails | Mojito | Margarita
+3 Champagne | Sparkling wine | Prosecco
+3 Whisky | Whiskey | Vodka | Rum | Gin | Tequila
+3 Latte | Cappuccino | Espresso | Flat white | Mocha | Americano | Long black
+3 Matcha | Matcha latte
+3 Yakult | Yoghurt drink | Yogurt drink | Lassi
+3 Lemon water | Lemonade water
+3 Sports drink | Gatorade | Powerade | Pocari Sweat
+3 Ginger ale | Ginger beer
+3 Coconut water
+3 Baijiu | Chinese spirit
+3 Oolong tea | Oolong | Jasmine tea | Chrysanthemum tea | Barley tea | Mugicha
+4 Cider | Apple cider
+4 Kombucha
+4 Chai | Masala chai | Chai latte
+4 Soup | Broth :: Most people eat soup with a spoon, but you can drink it from a cup, so the deep lets it pass.
+4 Ramune
+4 Calpis | Calpico
+4 Plum wine | Umeshu
+4 Soju
+4 Horchata
+4 Eggnog | Egg nog
+4 Mulled wine | Gluhwein
+4 Tomato juice
+5 Kvass
+5 Mead
+5 Kefir
+5 Amazake
+5 Yerba mate | Mate
+5 Ayran
+6 Kopi luwak | Civet coffee :: Coffee from beans eaten and passed by a small animal, the civet. It is one of the most expensive coffees in the world.
+6 Butter tea | Po cha :: A Tibetan tea made with butter and salt. People in the cold high mountains drink many cups a day for warmth.
+x Drink | Drinks | Beverage | Liquid :: Which drink? Name one kind.
+x Ice | Ice cream | Ice cubes :: Frozen, so it is food, not a drink.
+x Cup | Glass | Bottle | Straw :: That holds a drink. Name the drink.

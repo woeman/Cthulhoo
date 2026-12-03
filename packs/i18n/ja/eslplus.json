@@ -1,0 +1,98 @@
+{
+ "lang": "ja",
+ "pack": "eslplus",
+ "prompts": {
+  "eslplus-phrasal-up": {
+   "text": "\"up\" を使う句動詞を一つ挙げてください。",
+   "rules": "動詞と \"up\" でできた句動詞なら何でも。どの形でも大丈夫です：give up、gave up、giving up。"
+  },
+  "eslplus-phrasal-out": {
+   "text": "\"out\" を使う句動詞を一つ挙げてください。",
+   "rules": "動詞と \"out\" でできた句動詞なら何でも。どの形でも大丈夫です：find out、found out、finding out。"
+  },
+  "eslplus-irregular-past": {
+   "text": "不規則動詞の過去形を一つ挙げてください。",
+   "rules": "不規則な英語の動詞の過去形なら何でも。went（go の過去形）や ate（eat の過去形）など。"
+  },
+  "eslplus-silent-letter": {
+   "text": "発音しない文字（黙字）がある単語を一つ挙げてください。",
+   "rules": "発音しない文字がある英単語なら何でも。knife の k や lamb の b など。最後の発音しない e は数えません。"
+  },
+  "eslplus-tion-words": {
+   "text": "-tion で終わる単語を一つ挙げてください。",
+   "rules": "-tion で終わる英単語なら何でも。複数形（stations）も数えます。"
+  },
+  "eslplus-ful-words": {
+   "text": "-ful で終わる単語を一つ挙げてください。",
+   "rules": "-ful で終わる英単語なら何でも。careful や beautiful など。-full とつづっても大目に見ます。"
+  },
+  "eslplus-un-words": {
+   "text": "「〜でない」を意味する un- で始まる単語を一つ挙げてください。",
+   "rules": "un- と別の単語でできた言葉で、un- が「〜でない」や「反対」を意味するもの。unhappy や untie など。"
+  },
+  "eslplus-happy-words": {
+   "text": "\"happy\" と同じ意味の言葉を一つ挙げてください。",
+   "rules": "うれしい、とてもうれしいという意味の言葉や短い表現なら何でも。かたい言い方でもくだけた言い方でも大丈夫です。"
+  },
+  "eslplus-big-words": {
+   "text": "\"big\" と同じ意味の言葉を一つ挙げてください。",
+   "rules": "大きい、とても大きいという意味の言葉なら何でも。"
+  },
+  "eslplus-say-words": {
+   "text": "特別な「言い方」を表す言葉を一つ挙げてください。",
+   "rules": "ある言い方で話すことを表す動詞なら何でも。whisper、shout、mumble など。どの形でも大丈夫です（shouted、shouting）。"
+  },
+  "eslplus-cooking-verbs": {
+   "text": "料理の動詞を一つ挙げてください。",
+   "rules": "料理するときや食べ物を準備するときにする動作の動詞なら何でも。どの形でも大丈夫です（fry、fried、frying）。"
+  },
+  "eslplus-in-an-office": {
+   "text": "オフィスにある物を一つ挙げてください。",
+   "rules": "オフィスによくある物なら何でも：家具、機械、事務用品、オフィスの中の場所。"
+  },
+  "eslplus-hospital-words": {
+   "text": "病院にいる人、または病院にある物を一つ挙げてください。",
+   "rules": "病院にある仕事、人、部屋、機械、物なら何でも。"
+  },
+  "eslplus-money-words": {
+   "text": "お金に関する言葉を一つ挙げてください。",
+   "rules": "お金、支払い、貯金、銀行、買い物に関する英単語や短い表現なら何でも。"
+  },
+  "eslplus-at-the-airport": {
+   "text": "空港にある物を一つ挙げてください。",
+   "rules": "空港で見たり使ったりする人、場所、物なら何でも。"
+  },
+  "eslplus-uncountable": {
+   "text": "数えられない名詞（不可算名詞）を一つ挙げてください。",
+   "rules": "ふつう数で数えない名詞なら何でも。\"two\" をつけて言わない物、たとえば water や advice。"
+  },
+  "eslplus-group-words": {
+   "text": "人・動物・物の「集まり」を表す言葉を一つ挙げてください。",
+   "rules": "集まりを表す言葉（集合名詞）なら何でも。team、crowd、herd、flock など。"
+  },
+  "eslplus-ly-adverbs": {
+   "text": "-ly で終わる副詞を一つ挙げてください。",
+   "rules": "-ly で終わり、どのように何かをするかを表す副詞なら何でも。slowly や quickly など。"
+  },
+  "eslplus-shops": {
+   "text": "お店の種類を一つ挙げてください。",
+   "rules": "売っている物やしている仕事で呼ぶお店の種類なら何でも。bakery や bookshop など。"
+  },
+  "eslplus-ways-of-moving": {
+   "text": "体を動かして移動する方法を一つ挙げてください。",
+   "rules": "ある場所から別の場所へ動くことを表す動詞なら何でも。walk、run、crawl など。どの形でも大丈夫です。"
+  },
+  "eslplus-homophones": {
+   "text": "ほかの単語と発音が同じでつづりが違う単語を一つ挙げてください。",
+   "rules": "英語の同音異義語なら何でも：つづりは違うけれど、ほかの単語と同じ音の単語。ペアのうち一つだけで大丈夫です。"
+  },
+  "eslplus-er-jobs": {
+   "text": "-er で終わる仕事を一つ挙げてください。",
+   "rules": "英語の名前が -er で終わる仕事なら何でも。teacher や farmer など。"
+  },
+  "eslplus-in-nature": {
+   "text": "自然の中にある物を一つ挙げてください。",
+   "rules": "自然の物や場所なら何でも。川、山、木、月など。人が作った物は数えません。"
+  }
+ }
+}

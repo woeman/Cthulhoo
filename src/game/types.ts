@@ -221,6 +221,8 @@ export interface ActivePrompt {
   whisperUsed?: boolean;
   /** Easy mode: the free first-letter hint has been shown for this question. */
   hinted?: boolean;
+  /** ESL help: the word bank has been opened for this question. */
+  banked?: boolean;
 }
 
 export interface DayRecord {

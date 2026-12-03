@@ -1,0 +1,36 @@
+id: eslplus-hospital-words
+text: Name a person or thing in a hospital.
+category: science
+flavor: The hospital on the hill has been very quiet since the water came. Name someone or something inside it.
+rules: Any job, person, room, machine or thing you find in a hospital.
+section: Work
+---
+1 Doctor | Doctors | Docter | Doc
+1 Nurse | Nurses | Nerse
+1 Bed | Beds | Hospital bed
+1 Patient | Patients | Pacient | Sick person
+1 Medicine | Medicines | Medisin | Pills | Tablets | Drugs
+1 Ambulance | Ambulances | Ambulence | Anbulance
+2 Surgeon | Surgeons | Sergeon
+2 Wheelchair | Wheelchairs | Wheel chair
+2 Needle | Needles | Injection | Syringe | Shot | Vaccine
+2 Bandage | Bandages | Band-aid | Plaster | Bandaid
+2 X-ray | Xray | X ray | X-rays
+2 Stethoscope | Stethescope | Stethoscop
+2 Thermometer | Thermometre | Termometer
+2 Operating theatre | Operating room | Theatre | Surgery | Operation
+2 Emergency | Emergency room | Emergency department | ER | ED | A&E | Casualty
+2 Waiting room | Reception
+2 Pharmacy | Pharmacist | Chemist
+2 Mask | Face mask | Masks | Gloves
+2 Ward | Wards
+2 Blood | Blood test
+2 Visitor | Visitors | Family
+2 Paramedic | Paramedics | Ambulance officer
+2 Baby | Babies | Newborn | Maternity ward
+3+ Midwife | Dentist | Specialist | Cleaner | Porter | Receptionist | Radiographer | Physiotherapist / Physio | Anaesthetist / Anesthetist | Cardiologist | Paediatrician / Pediatrician | Psychiatrist | Intern | Medical student | Volunteer | Security | Chaplain | Lab | Laboratory | Scan | MRI | CT scan | Ultrasound | Heart monitor / Monitor | Drip / IV | Oxygen / Oxygen mask | Crutches | Stretcher | Trolley | Cast / Plaster cast | Sling | Stitches | Scalpel | Gown / Hospital gown | Curtain | Lift | Helipad | Helicopter | Canteen / Cafe | Gift shop | Flowers | Chart / Medical chart | Clipboard | Hand sanitiser / Hand sanitizer | Soap | Tissues | Bin | Sharps bin | ICU / Intensive care | Morgue | Pain | Sickness | Germs / Bacteria / Virus
+4+ Defibrillator | Ventilator | Incubator | Dialysis machine | Catheter | Cannula | Splint | Tourniquet | Scrubs | Bedpan | Pacemaker | Endoscope | Forceps | Gurney | Triage | Oncology | Radiology | Haematologist / Hematologist | Neurologist | Dermatologist | Orthopaedic surgeon / Orthopedic surgeon | Obstetrician | Registrar | Consultant | Orderly | Pathologist | Sonographer | Phlebotomist
+5+ Lumbar puncture | Iron lung | Leech / Leeches | Trepanning | Petri dish | Centrifuge | Autoclave | Sphygmomanometer
+6 Hospital clown | Clown doctor | Clown doctors :: Trained performers who visit sick children in hospital to make them laugh. Groups like this work in many countries, including Australia.
+x Hospital | Clinic :: Someone or something in the hospital, not the hospital itself.
+x Teacher | Pilot | Chef | Lawyer :: That person usually works somewhere else.

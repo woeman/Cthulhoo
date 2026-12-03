@@ -1,0 +1,93 @@
+id: esl-an-animal
+text: Name an animal.
+category: nature
+flavor: Every creature on land once came from the sea. Name an animal, and we will call it home.
+rules: Any animal: mammals, birds, fish, insects or reptiles. One or many both count.
+section: Animals
+---
+1 Dog | Dogs | Puppy | Doggy | Dogg
+1 Cat | Cats | Kitten | Kitty | Kat
+1 Lion | Lions | Raion | Lyon
+1 Elephant | Elephants | Elefant | Elephent
+1 Tiger | Tigers | Tigar | Taiga
+1 Monkey | Monkeys | Monky | Munkey
+1 Horse | Horses | Hors | Pony
+1 Cow | Cows | Bull | Cattle | Ox
+2 Bird | Birds | Bard
+2 Fish | Fishes
+2 Rabbit | Rabbits | Bunny | Rabit | Habbit
+2 Panda | Pandas | Giant panda
+2 Bear | Bears | Bare | Brown bear | Polar bear
+2 Giraffe | Giraffes | Girafe | Jiraffe | Giraff
+2 Pig | Pigs | Piggy
+2 Sheep | Lamb | Sheeps
+2 Mouse | Mice | Rat | Rats
+2 Snake | Snakes | Snek | Sneak
+2 Kangaroo | Kangaroos | Kangeroo | Kangaru
+2 Koala | Koalas | Koala bear | Kowala
+2 Duck | Ducks | Dak
+2 Chicken | Chickens | Hen | Rooster | Chiken
+2 Zebra | Zebras | Zeebra
+2 Wolf | Wolves | Wolfs | Uruf
+2 Fox | Foxes
+2 Dolphin | Dolphins | Dolfin
+2 Shark | Sharks | Sharc
+2 Whale | Whales | Wale
+3 Goat | Goats
+3 Deer | Reindeer | Stag
+3 Frog | Frogs | Toad
+3 Turtle | Turtles | Tortoise | Tortoises
+3 Crocodile | Crocodiles | Alligator | Croc | Crocodail
+3 Penguin | Penguins | Pengin | Pengwin
+3 Owl | Owls
+3 Eagle | Eagles | Hawk
+3 Parrot | Parrots | Parot
+3 Bee | Bees | Honey bee | Bumblebee
+3 Butterfly | Butterflies | Butterfry
+3 Ant | Ants
+3 Spider | Spiders | Spaider
+3 Camel | Camels | Camal
+3 Hippo | Hippopotamus | Hippos | Hipo
+3 Gorilla | Gorillas | Gorila
+3 Squirrel | Squirrels | Squirel | Squirrell
+3 Octopus | Octopuses | Octopi | Octapus
+3 Donkey | Donkeys | Donky
+3 Hamster | Hamsters | Hamstar
+3 Leopard | Leopards | Cheetah | Cheetahs | Jaguar | Lepard
+3 Rhino | Rhinoceros | Rhinos | Raino
+3 Bat | Bats
+3 Goose | Geese | Swan | Swans
+3 Crab | Crabs
+3 Lizard | Lizards | Gecko
+3 Kiwi | Kiwi bird :: A small bird from New Zealand that cannot fly. It has its nostrils at the very end of its long beak.
+4 Wombat | Wombats
+4 Platypus | Platypuses
+4 Emu | Emus
+4 Ostrich | Ostriches
+4 Peacock | Peacocks | Peafowl
+4 Flamingo | Flamingos | Flamingoes
+4 Jellyfish | Jelly fish
+4 Seal | Seals | Sea lion
+4 Moose | Elk
+4 Raccoon | Racoon | Raccoons
+4 Hedgehog | Hedgehogs
+4 Otter | Otters | Sea otter
+4 Sloth | Sloths
+4 Snail | Snails
+4 Mosquito | Mosquitoes | Mosquitos | Fly | Flies
+4 Chimpanzee | Chimp | Chimps
+4 Red panda
+4 Tanuki | Raccoon dog
+5 Echidna | Echidnas
+5 Axolotl | Axolotls
+5 Pangolin | Pangolins
+5 Lemur | Lemurs
+5 Narwhal | Narwhals
+5 Okapi
+5 Capybara | Capybaras
+5 Quokka | Quokkas
+6 Aye-aye | Aye aye :: A lemur from Madagascar with one very long middle finger. It taps on trees and listens for grubs inside.
+6 Tardigrade | Water bear :: A tiny eight-legged animal, smaller than a grain of sand, that can live through freezing, boiling and even outer space.
+x Animal | Animals | Pet | Pets | Insect | Mammal :: Which animal? Name one kind.
+x Dragon | Unicorn | Mermaid | Monster :: That is a creature from stories. Name a real animal.
+x Tree | Flower | Plant | Grass :: That is a plant, not an animal.

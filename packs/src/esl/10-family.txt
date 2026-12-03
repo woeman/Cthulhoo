@@ -1,0 +1,56 @@
+id: esl-family
+text: Name a family member.
+category: language
+flavor: Somewhere above, your family is waiting. Name one of them, so we know who to call.
+rules: Any word for a person in a family, such as a parent, child or cousin. Informal names like "mum" count.
+section: People
+---
+1 Mother | Mum | Mom | Mommy | Mummy | Ma | Mama | Muther | Mather
+1 Father | Dad | Daddy | Papa | Pa | Farther | Fathar
+1 Brother | Brothers | Bro | Brotha | Blother | Big brother | Little brother
+1 Sister | Sisters | Sis | Sista | Big sister | Little sister
+1 Grandmother | Grandma | Granny | Nana | Nan | Grandmum | Gran | Grand mother | Grandmom
+1 Grandfather | Grandpa | Grandad | Granddad | Pop | Poppa | Grand father | Gramps
+2 Aunt | Aunty | Auntie | Aunts | Ant | Anty
+2 Uncle | Uncles | Uncel | Ankle
+2 Cousin | Cousins | Cuzin | Cosin | Cuz
+2 Son | Sons
+2 Daughter | Daughters | Dauter | Doughter
+2 Baby | Babies | Bebe
+2 Parents | Parent
+2 Wife | Wives
+2 Husband | Husbands | Hasband
+2 Child | Children | Kid | Kids
+3 Grandson | Granddaughter | Grandchild | Grandchildren | Grandkid | Grandkids | Grand daughter
+3 Niece | Nieces | Neice
+3 Nephew | Nephews | Nefew
+3 Twin | Twins
+3 Sibling | Siblings
+3 Grandparents | Grandparent
+3 Stepmother | Stepmum | Stepmom | Step mother
+3 Stepfather | Stepdad | Step father
+3 Stepbrother | Stepsister | Step brother | Step sister
+3 Half brother | Half sister
+3 Spouse | Partner
+3 Mother-in-law | Father-in-law | Mother in law | Father in law | In-laws | In laws
+3 Brother-in-law | Sister-in-law | Brother in law | Sister in law
+3 Great-grandmother | Great grandmother | Great-grandfather | Great grandfather | Great grandma | Great grandpa | Great-grandparents
+4 Godmother | Godfather | Godparent | Godparents
+4 Godson | Goddaughter | Godchild
+4 Ancestor | Ancestors
+4 Relative | Relatives | Relation | Relations
+4 Fiance | Fiancee | Fiancé | Fiancée
+4 Son-in-law | Daughter-in-law | Son in law | Daughter in law
+4 Great-aunt | Great aunt | Great-uncle | Great uncle
+4 Second cousin
+4 Stepson | Stepdaughter | Stepchild
+4 Foster parent | Foster child | Foster mother | Foster father
+4 Adopted child | Adoptive parent
+5 Descendant | Descendants | Offspring
+5 Matriarch | Patriarch
+5 Widow | Widower
+5 Cousin once removed | First cousin once removed
+6 Triplets | Triplet :: Three babies born at the same birth. Identical triplets, from one egg, are very rare: about one in every 60 to 200 million births.
+6 Great-great-grandmother | Great great grandmother | Great-great-grandfather | Great great grandfather :: Your parents' grandparents' parents: eight people for each of us, usually born more than a hundred years before you.
+x Family | Families | Friend | Friends | Neighbour :: Name one person in a family.
+x Pet | Dog | Cat :: Some people think so! But name a person.
