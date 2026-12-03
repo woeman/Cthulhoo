@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aladdin — Disney's Aladdin | Walt Disney's Aladdin | Alladin | Alladdin
 - Beauty and the Beast — Disney's Beauty and the Beast | Walt Disney's Beauty and the Beast
 - The Little Mermaid — Disney's The Little Mermaid | Walt Disney's The Little Mermaid
-- Snow White and the Seven Dwarfs — Snow White | Seven Dwarfs | Disney's Snow White and the Seven Dwarfs | Disney's Snow White | Disney's Seven Dwarfs | Walt Disney's Snow White and the Seven Dwarfs
+- Snow White and the Seven Dwarfs — Snow White | Seven Dwarfs | Disney's Snow White and the Seven Dwarfs | Disney's Snow White | Disney's Seven Dwarfs | Walt Disney's Snow White and the Seven Dwarfs | Snow White and the Seven Dwarves | Snow White and Seven Dwarfs | Snow White and Seven Dwarves | Snow White and the 7 Dwarfs
 - Cinderella — Disney's Cinderella | Walt Disney's Cinderella
 - Moana — Vaiana | Oceania | Moana 1 | Disney's Moana | Disney's Vaiana | Disney's Oceania | Disney's Moana 1 | Walt Disney's Moana
 - Tangled — Rapunzel | Rapunzel: Tangled | Tangled (Rapunzel) | Disney's Tangled | Disney's Rapunzel | Disney's Rapunzel: Tangled | Disney's Tangled (Rapunzel) | Walt Disney's Tangled
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (29)
 
-- Pinocchio — Disney's Pinocchio | Walt Disney's Pinocchio
+- Pinocchio — Disney's Pinocchio | Walt Disney's Pinocchio | Pinocio
 - Dumbo — Disney's Dumbo | Walt Disney's Dumbo
 - Fantasia — Disney's Fantasia | Walt Disney's Fantasia | The Sorcerer's Apprentice | Night on Bald Mountain
 - Peter Pan — Disney's Peter Pan | Walt Disney's Peter Pan
@@ -88,9 +88,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - The Three Caballeros — Los tres caballeros | Disney's The Three Caballeros | Disney's Los tres caballeros | Walt Disney's The Three Caballeros
 - Make Mine Music — Disney's Make Mine Music | Walt Disney's Make Mine Music
-- Fun and Fancy Free — Disney's Fun and Fancy Free | Walt Disney's Fun and Fancy Free
+- Fun and Fancy Free — Disney's Fun and Fancy Free | Walt Disney's Fun and Fancy Free | Mickey and the Beanstalk
 - Melody Time — Disney's Melody Time | Walt Disney's Melody Time
-- The Adventures of Ichabod and Mr. Toad — Ichabod and Mr. Toad | Ichabod | Mr. Toad | Disney's The Adventures of Ichabod and Mr. Toad | Disney's Ichabod and Mr. Toad | Disney's Ichabod | Disney's Mr. Toad | Walt Disney's The Adventures of Ichabod and Mr. Toad
+- The Adventures of Ichabod and Mr. Toad — Ichabod and Mr. Toad | Ichabod | Mr. Toad | Disney's The Adventures of Ichabod and Mr. Toad | Disney's Ichabod and Mr. Toad | Disney's Ichabod | Disney's Mr. Toad | Walt Disney's The Adventures of Ichabod and Mr. Toad | The Legend of Sleepy Hollow | Sleepy Hollow | The Wind in the Willows
 - DuckTales the Movie: Treasure of the Lost Lamp — DuckTales the Movie | Treasure of the Lost Lamp | Disney's DuckTales the Movie: Treasure of the Lost Lamp | Disney's DuckTales the Movie | Disney's Treasure of the Lost Lamp | Walt Disney's DuckTales the Movie: Treasure of the Lost Lamp | DuckTales
 - Return to Never Land — Peter Pan 2 | Peter Pan: Return to Never Land | Peter Pan II | Peter Pan 2: Return to Neverland | Disney's Return to Never Land | Disney's Peter Pan 2 | Disney's Peter Pan: Return to Never Land | Disney's Peter Pan II | Disney's Peter Pan 2: Return to Neverland | Walt Disney's Return to Never Land
 - The Jungle Book 2 — Disney's The Jungle Book 2 | Walt Disney's The Jungle Book 2
@@ -148,7 +148,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tinker Bell and the Great Fairy Rescue — Disney's Tinker Bell and the Great Fairy Rescue | Walt Disney's Tinker Bell and the Great Fairy Rescue
 - Secret of the Wings — Disney's Secret of the Wings | Walt Disney's Secret of the Wings
 - The Pirate Fairy — Tinker Bell and the Pirate Fairy | Disney's The Pirate Fairy | Disney's Tinker Bell and the Pirate Fairy | Walt Disney's The Pirate Fairy
-- Tinker Bell and the Legend of the NeverBeast — Disney's Tinker Bell and the Legend of the NeverBeast | Walt Disney's Tinker Bell and the Legend of the NeverBeast
+- Tinker Bell and the Legend of the NeverBeast — Disney's Tinker Bell and the Legend of the NeverBeast | Walt Disney's Tinker Bell and the Legend of the NeverBeast | Legend of the NeverBeast | The NeverBeast
 - Strange Magic — Disney's Strange Magic | Walt Disney's Strange Magic
 - Mickey's Twice Upon a Christmas — Disney's Mickey's Twice Upon a Christmas | Walt Disney's Mickey's Twice Upon a Christmas
 - Pooh's Grand Adventure: The Search for Christopher Robin — Pooh's Grand Adventure | The Search for Christopher Robin | Disney's Pooh's Grand Adventure: The Search for Christopher Robin | Disney's Pooh's Grand Adventure | Disney's The Search for Christopher Robin | Walt Disney's Pooh's Grand Adventure: The Search for Christopher Robin
@@ -180,12 +180,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Victory Through Air Power — Victory Thru Air Power | Disney's Victory Through Air Power | Disney's Victory Thru Air Power | Walt Disney's Victory Through Air Power
 
-## Refused on purpose (25)
+## Refused on purpose (26)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Toy Story | Finding Nemo | Monsters, Inc. | The Incredibles | Cars | Up | Inside Out | Ratatouille | WALL-E | Coco | Toy Story 2 | Toy Story 3 | Toy Story 4 | A Bug's Life | Brave | Finding Dory | Monsters University | Incredibles 2 | Inside Out 2 | Soul | Luca | Turning Red | Cars 2 | Cars 3 | Onward | Elemental | The Good Dinosaur | Lightyear | Toy Story 5 | Elio | Hoppers — "Pixar's. So close."
-- Shrek | Kung Fu Panda | How to Train Your Dragon | Madagascar | The Prince of Egypt | The Wild Robot | Antz — "DreamWorks. Shrek would be offended."
+- Toy Story | Finding Nemo | Monsters, Inc. | The Incredibles | Cars | Up | Inside Out | Ratatouille | WALL-E | Coco | Toy Story 2 | Toy Story 3 | Toy Story 4 | A Bug's Life | Brave | Finding Dory | Monsters University | Incredibles 2 | Inside Out 2 | Soul | Luca | Turning Red | Cars 2 | Cars 3 | Onward | Elemental | The Good Dinosaur | Lightyear | Toy Story 5 | Elio | Hoppers | Pixar | Pixar Animation Studios — "Pixar's. So close."
+- Shrek | Kung Fu Panda | How to Train Your Dragon | Madagascar | The Prince of Egypt | The Wild Robot | Antz | DreamWorks | DreamWorks Animation — "DreamWorks. Shrek would be offended."
 - Despicable Me | Minions | Sing | The Secret Life of Pets | The Super Mario Bros. Movie | Mario Movie — "Illumination, not Disney."
 - Anastasia — "Made by Fox and Don Bluth. Disney only acquired it later, along with the rest of Fox."
 - Ice Age | Rio — "Blue Sky Studios, at Fox. Disney bought it later and closed the studio."
@@ -194,7 +194,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - The Iron Giant | Space Jam | Quest for Camelot | The Lego Movie | Happy Feet | Scooby-Doo | The Polar Express — "Warner Bros."
 - Coraline — "Laika's stop-motion nightmare, not Disney."
 - Corpse Bride — "Tim Burton's, but for Warner Bros. The Nightmare Before Christmas is the Disney one."
-- The Swan Princess | FernGully | FernGully: The Last Rainforest — "Not Disney, despite appearances."
+- The Swan Princess | FernGully | FernGully: The Last Rainforest | The Pagemaster — "Not Disney, despite appearances."
 - Mary Poppins | Mary Poppins Returns | Enchanted | Bedknobs and Broomsticks | Pete's Dragon | Song of the South | Who Framed Roger Rabbit | The Reluctant Dragon | Space Jam: A New Legacy | Chip 'n Dale: Rescue Rangers | Disenchanted | So Dear to My Heart | Roger Rabbit | Christopher Robin — "Live action with cartoon scenes. The deep wants the fully drawn kind."
 - Mufasa | Mufasa: The Lion King — "A photorealistic prequel, made to look like live action."
 - Steamboat Willie | The Old Mill | Flowers and Trees | Paperman | Feast | Get a Horse! | Mickey's Christmas Carol | Once Upon a Studio | Frozen Fever | Olaf's Frozen Adventure | Prep & Landing | Tangled Ever After | The Band Concert | Ferdinand the Bull | The Little House | Lorenzo | John Henry | Destino | The Ugly Duckling | The Tortoise and the Hare | Three Little Pigs | The Brave Engineer | Runaway Brain | Mickey's Trailer | Plane Crazy | Oswald the Lucky Rabbit — "A short, not a feature."
@@ -202,10 +202,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - The Lion King (2019) — "The photorealistic remake, made to look like live action."
 - Spider-Man: Into the Spider-Verse | Into the Spider-Verse | Spider-Verse | Across the Spider-Verse | Hotel Transylvania | Cloudy with a Chance of Meatballs | The Mitchells vs. the Machines | KPop Demon Hunters — "Sony's, not Disney's."
 - Kingdom Hearts | Epic Mickey | Disney Infinity — "A video game, though Disney's worlds are in it."
-- Elsa | Simba | Olaf | Ariel | Mowgli | Baloo | Belle | Jasmine | Aurora | Mickey Mouse | Mickey | Minnie Mouse | Donald Duck | Goofy | Elsa and Anna | Anna and Elsa — "A character, not a film. Name the film."
+- Elsa | Simba | Olaf | Ariel | Mowgli | Baloo | Belle | Jasmine | Aurora | Mickey Mouse | Mickey | Minnie Mouse | Donald Duck | Goofy | Elsa and Anna | Anna and Elsa | Anna | Kristoff | Sven | Hans | Maui — "A character, not a film. Name the film."
 - Let It Go | We Don't Talk About Bruno | Hakuna Matata | Circle of Life | A Whole New World | Under the Sea | Be Our Guest | You're Welcome | How Far I'll Go | Bibbidi-Bobbidi-Boo | Can You Feel the Love Tonight — "A song, not a film. Name the film it comes from."
 - Disney | Walt Disney | Disneyland | Disney World | Disney Plus — "The studio. Name one of its films."
 - Maleficent | Cruella | 102 Dalmatians | Pirates of the Caribbean | High School Musical | Hocus Pocus | Tron | Tron Legacy | Oz the Great and Powerful | Descendants | Honey, I Shrunk the Kids | The Parent Trap | Freaky Friday | The Princess Diaries | Cool Runnings | The Mighty Ducks | Jungle Cruise | Haunted Mansion | Star Wars | The Avengers | Avatar — "Live action. The deep wants the drawn kind."
 - The Simpsons Movie | The Simpsons — "Made at Fox, long before Disney bought the studio."
 - Chicken Run | Wallace and Gromit | Flushed Away | Shaun the Sheep — "Aardman's plasticine, not Disney's ink."
 - Blinky Bill | Dot and the Kangaroo | The Magic Pudding — "Australian animation, and none of Disney's doing."
+- Bluey — "A TV show made in Brisbane, not a Disney film."

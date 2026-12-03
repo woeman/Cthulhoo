@@ -6,7 +6,7 @@ Rules: Any musical instrument, from any culture or century.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (558 answers)
+## Accepted now (560 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,14 +20,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flute — Concert flute | Transverse flute | Western concert flute | Irish flute | Wooden flute | Silver flute | Boehm flute | Baroque flute | Traverso | Flauto traverso | Floot
 - Saxophone — Sax | Alto Saxophone | Tenor Saxophone | Baritone Saxophone | Soprano Saxophone | Alto Sax | Tenor Sax | Sopranino saxophone | Bass saxophone | Contrabass saxophone | Bari sax | Soprano sax | Baritone sax
 - Cello — Violoncello | Electric cello | Baroque cello
-- Clarinet — Clarionet | E-flat clarinet | B-flat clarinet
+- Clarinet — Clarionet | E-flat clarinet | B-flat clarinet | Bb clarinet
 - Harp — Concert harp | Pedal harp | Lever harp | Celtic harp | Irish harp | Clàrsach | Folk harp | Gaelic harp
 
 ### Tier 2: common (36)
 
 - Bass Guitar — Bass | Electric Bass | Fretless bass | Acoustic bass guitar | Precision Bass | Fender Precision | Five-string bass
 - Electric Guitar — Stratocaster | Strat | Fender Stratocaster | Telecaster | Les Paul | Gibson Les Paul | Semi-acoustic guitar | Hollow-body guitar | Solid-body guitar | Lead guitar | Rhythm guitar | Flying V
-- Keyboard — Electronic Keyboard | Casio keyboard | Digital keyboard | Portable keyboard | Home keyboard | Keyboards | MIDI keyboard | Electric keyboard
+- Keyboard — Electronic Keyboard | Casio keyboard | Digital keyboard | Portable keyboard | Home keyboard | Keyboards | MIDI keyboard | Electric keyboard | Keys
 - Ukulele — Uke | Ukelele | Ukalele | Tenor ukulele | Baritone ukulele | Soprano ukulele | Concert ukulele
 - Banjo — Five-string banjo | Tenor banjo | Plectrum banjo | Bluegrass banjo
 - Harmonica — Mouth Organ | Blues Harp | Chromatic harmonica | Diatonic harmonica | French harp | Moothie
@@ -39,13 +39,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bassoon
 - Viola
 - Double Bass — Upright Bass | Contrabass | String Bass | Bass Fiddle | Bull fiddle | Doghouse bass | Stand-up bass | Acoustic bass
-- Xylophone — Zylophone
+- Xylophone — Zylophone | Xylo
 - Organ — Pipe Organ | Church Organ | Hammond Organ | Hammond | Electric organ | Electronic organ | Hammond B3 | Chamber organ | Cathedral organ
 - Recorder — Descant recorder | Soprano recorder | Treble recorder | Alto recorder | Tenor recorder | Bass recorder | Blockflöte | Flûte à bec
 - Triangle
 - Tambourine — Timbrel | Tambo
 - Bagpipes — Great Highland Bagpipe | Pipes | Highland bagpipes | Scottish bagpipes | Cornemuse | Highland pipes | Great Highland pipes
-- Synthesizer — Synth | Synthesiser | Moog | Minimoog | Modular synth | Modular synthesizer | Analogue synth | Analog synthesizer
+- Synthesizer — Synth | Synthesiser | Moog | Minimoog | Modular synth | Modular synthesizer | Analogue synth | Analog synthesizer | Bass synth | Synth bass
 - Mandolin
 - Piccolo
 - Cymbals — Hi-hat | Crash Cymbal | Ride cymbal | Splash cymbal | China cymbal | Crash | Ride | Hi-hats | Clash cymbals | Orchestral cymbals | Suspended cymbal | Symbols | Symbals | High hat | High hats
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sitar
 - Kazoo
 - Harpsichord — Cembalo | Clavecin | Clavicembalo
-- Bell — Bells | Church bell | Church bells
+- Bell — Bells | Church bell | Church bells | Bike bell | Bicycle bell
 - Tom-tom — Tom | Floor tom | Rack tom
 - Whistle
 - Music Box — Musical box
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (89)
 
 - Lute — Renaissance lute | Baroque lute
-- Lyre
+- Lyre — Lyre harp
 - Sousaphone
 - Euphonium
 - Cornet
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ocarina — Sweet potato | Vessel flute
 - Tin Whistle — Penny Whistle | Irish Whistle | Feadóg
 - Castanets — Castañuelas | Palillos
-- Cowbell
+- Cowbell — More cowbell
 - Gong — Chinese gong | Chau gong | Wind gong | Opera gong
 - Djembe — Jembe
 - Conga — Conga Drum
@@ -247,7 +247,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rebab
 - Bullroarer — Pūrerehua | Turndun
 - Clapsticks — Bilma
-- Lagerphone — Zob stick | Monkey stick
+- Lagerphone — Zob stick | Monkey stick | Murrumbidgee river rattler
 - Cornett — Zink | Cornetto
 - Tenor Horn — Alto Horn
 - Baritone Horn — Baritone
@@ -477,7 +477,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Siren
 - Comb and paper — Paper and comb
 - Wobble board
-- Gum leaf
+- Gum leaf — Eucalyptus leaf
 - Marimbula
 - Dungchen — Tibetan horn | Radung
 - Kangling
@@ -571,7 +571,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ashiko
 - Triple harp — Welsh triple harp
 - Garmon
-- Bass ukulele — U-Bass | Bass uke
+- Bass ukulele — U-Bass | Bass uke | Ukulele bass
 - Guitalele — Guitarlele | Guilele
 - Mandocello
 - Turntables — Turntable | Decks | DJ decks | Record decks
@@ -580,11 +580,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tenor guitar
 - Tenori-on
 
-### Tier 6: rare jackpots (3)
+### Tier 6: rare jackpots (5)
 
 - Sea Organ — Zadar Sea Organ | Morske Orgulje
 - Great Stalacpipe Organ — Stalacpipe Organ | Stalacpipe
 - Waterphone
+- Typewriter
+- Car horn — Car horns | Taxi horn | Bulb horn
 
 ## Refused on purpose (11)
 

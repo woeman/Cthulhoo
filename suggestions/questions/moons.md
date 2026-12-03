@@ -6,13 +6,13 @@ Rules: Any named moon of a planet, dwarf planet or asteroid. Earth's own Moon co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (202 answers)
+## Accepted now (203 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Moon — Luna | Earth's Moon | Selene | Harvest Moon | Blue Moon | Blood Moon | Supermoon | Full Moon | New Moon | Half Moon | Crescent Moon | Hunter's Moon | Wolf Moon | Our Moon | Moon of Earth | Earth Moon | Earths satellite | Lunar | La Luna | Mond | Lune
+- Moon — Luna | Earth's Moon | Selene | Harvest Moon | Blue Moon | Blood Moon | Supermoon | Full Moon | New Moon | Half Moon | Crescent Moon | Hunter's Moon | Wolf Moon | Our Moon | Moon of Earth | Earth Moon | Earths satellite | Lunar | La Luna | Mond | Lune | Strawberry Moon | Pink Moon | Snow Moon | Worm Moon | Sturgeon Moon | Buck Moon | Beaver Moon | Cold Moon | Flower Moon | Corn Moon | Cynthia
 - Titan — Saturn VI | Titan moon | Saturn VI moon
 - Europa — Jupiter II | Europa moon | Jupiter II moon
 - Io — Jupiter I | Jupiter I moon | Io moon | Moon Io | Eyeo | Eye-oh
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (13)
 
 - Mimas — Saturn I | Mimas moon | Saturn I moon
-- Rhea — Rhea moon
+- Rhea — Rhea moon | Rea
 - Iapetus — Saturn VIII | Japetus | Iapetos | Iapetus moon | Saturn VIII moon | Japetus moon | Iapetos moon
 - Dione — Saturn IV | Dione moon | Saturn IV moon
 - Tethys — Saturn III | Tethis | Thetys | Tethys moon | Saturn III moon | Tethis moon | Thetys moon
@@ -225,12 +225,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Squannit — Squannit moon
 - Skamandrios — Skamandrios moon
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Valetudo — Valetudo moon
 - Hippocamp — Hippocamp moon
+- MK2 — S/2015 (136472) 1 | Makemake's moon | Moon of Makemake
 
-## Refused on purpose (17)
+## Refused on purpose (19)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -238,16 +239,18 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Ceres — "A dwarf planet in the asteroid belt, not a moon."
 - Vesta | Bennu | Asteroid — "An asteroid, not a moon."
 - Sun — "A star. The deep is worried about you."
-- Death Star — "That's no moon. It's a space station."
+- Death Star | That's no moon | That's no moon, it's a space station — "That's no moon. It's a space station."
 - Mercury | Venus — "A planet, and one of only two with no moons at all."
 - Mars — "A planet. Its two moons are what you want."
 - Jupiter | Saturn | Uranus | Neptune | Earth — "A planet, not a moon."
-- Endor | Forest moon of Endor — "Fictional. The Ewoks are also fictional, sadly."
+- Endor | Forest moon of Endor | Moon of Endor | Endor moon — "Fictional. The Ewoks are also fictional, sadly."
 - Didymos | Ida | Kalliope | Dinkinesh | Eugenia | Sylvia — "An asteroid, though it has a little moon of its own."
-- Cruithne | 3753 Cruithne | Kamoʻoalewa | Second moon | Mini moon — "An asteroid that shadows Earth around the Sun. Some call it a second moon, but it orbits the Sun, not us."
+- Cruithne | 3753 Cruithne | Kamoʻoalewa | Second moon | Mini moon | 2016 HO3 | Quasi-moon | Quasi-satellite — "An asteroid that shadows Earth around the Sun. Some call it a second moon, but it orbits the Sun, not us."
 - Eris | Makemake | Haumea | Sedna | Gonggong | Quaoar | Orcus | Dwarf planet — "A dwarf planet out past Neptune, not a moon, though most of them keep one."
 - Yavin 4 | Yavin IV | Yavin | LV-426 | Tatooine | Krypton | Arrakis | Mustafar | Mun — "Fictional. The deep has checked."
-- ISS | International Space Station | Space station | Sputnik | Hubble | Hubble Space Telescope | Satellite | Starlink | Mir | Tiangong | Skylab — "Built by people. The deep wants the natural kind."
+- ISS | International Space Station | Space station | Sputnik | Hubble | Hubble Space Telescope | Satellite | Starlink | Mir | Tiangong | Skylab | Apollo 11 | Lunar module | Lunar lander | Moon lander | Moon landing — "Built by people. The deep wants the natural kind."
 - Galilean moons | Galilean moon | Galilean — "Four moons, not one: Io, Europa, Ganymede and Callisto. Pick any of them."
 - Neith — "Reported beside Venus for a century, and never there. Venus has no moon."
 - Lilith — "A dark second moon of Earth, claimed in 1898 and kept alive by astrologers. Nobody has seen it."
+- Sailor Moon | Keith Moon | Moon Unit | Moon Unit Zappa | Moonwalk | Moonwalker | Mooncake | Honeymoon | Moonlight | Moon River | Moonshine | Moon boot | Moon boots | Moon Knight | Man in the Moon | Moonraker | Moonbeam | Moonstone | Ban Ki-moon | Moon Jae-in — "Moon in name only. The deep checked the sky anyway."
+- Sea of Tranquility | Tranquility | Tranquillity | Sea of Tranquillity | Tranquility Base | Tranquillity Base | Mare Tranquillitatis | Dark side of the Moon | Far side of the Moon | Tycho crater | Copernicus crater | Mare Imbrium | Ocean of Storms — "A place on the Moon, not a moon. The Moon itself would have counted."

@@ -1129,7 +1129,8 @@
   {
    "answer": "Teapot",
    "aliases": [
-    "Milk Dipper"
+    "Milk Dipper",
+    "Little Teapot"
    ],
    "reason": "An asterism inside the Archer. The archer counts; the teapot doesn't."
   },
@@ -1221,7 +1222,9 @@
     "Job's Coffin",
     "Southern Pointers",
     "Pointers",
-    "Asterism"
+    "Asterism",
+    "Teaspoon",
+    "Brocchi's Cluster"
    ],
    "reason": "An asterism, a star pattern inside the constellations. Name the constellation instead."
   },
@@ -1251,7 +1254,8 @@
     "Vespa",
     "Polophylax",
     "Telescopium Herschelii",
-    "Mural Quadrant"
+    "Mural Quadrant",
+    "Musca Borealis"
    ],
    "reason": "An old constellation, dropped when the official 88 were fixed in 1922."
   },
@@ -1308,7 +1312,9 @@
    "aliases": [
     "Star sign",
     "Star signs",
-    "Constellation"
+    "Constellation",
+    "Horoscope",
+    "Horoscopes"
    ],
    "reason": "The whole band of star signs. Name one of its constellations."
   },
@@ -1319,7 +1325,10 @@
     "Dark Emu",
     "Gawarrgay",
     "Tchingal",
-    "Djulpan"
+    "Djulpan",
+    "Celestial Emu",
+    "Big Emu",
+    "Sky Emu"
    ],
    "reason": "A constellation of Australia's First Peoples, older than any name on the list, but not one of the official 88."
   },
@@ -1337,7 +1346,9 @@
     "Omega Centauri",
     "Southern Pleiades",
     "47 Tucanae",
-    "Beehive Cluster"
+    "Beehive Cluster",
+    "Black hole",
+    "Supernova"
    ],
    "reason": "Something inside a constellation, not the constellation itself. Name the pattern it sits in."
   },
@@ -1351,7 +1362,9 @@
     "Satellite",
     "International Space Station",
     "ISS",
-    "Starlink"
+    "Starlink",
+    "Quadrantids",
+    "Eta Aquariids"
    ],
    "reason": "A visitor passing through, not a pattern of stars."
   },

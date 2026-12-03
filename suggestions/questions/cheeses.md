@@ -6,19 +6,19 @@ Rules: Any named cheese from anywhere in the world, brands included. A kind of m
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (640 answers)
+## Accepted now (642 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Cheddar — Mature cheddar | Mild cheddar | Extra mature cheddar | Vintage cheddar | Sharp cheddar | Cheddar cheese | Mature cheddar cheese | Mild cheddar cheese | Extra mature cheddar cheese | Vintage cheddar cheese | Sharp cheddar cheese | Tasty | Tasty cheese | Farmhouse cheddar | West Country Farmhouse Cheddar | Somerset cheddar | Vermont cheddar | Wisconsin cheddar | White cheddar | Red cheddar | Smoked cheddar | Montgomery's Cheddar | Keen's Cheddar | Westcombe Cheddar | Quicke's Cheddar | Wookey Hole Cheddar | Cheddar Gorge cheese | Chedder | Old cheddar | Medium cheddar | Irish cheddar | Mature Irish cheddar | Scottish cheddar | Welsh cheddar | Canadian cheddar | Farmhouse cheddar cheese | West Country Farmhouse Cheddar cheese | Somerset cheddar cheese | Vermont cheddar cheese | Wisconsin cheddar cheese | White cheddar cheese | Red cheddar cheese | Smoked cheddar cheese | Montgomery's Cheddar cheese | Keen's Cheddar cheese | Westcombe Cheddar cheese | Quicke's Cheddar cheese | Wookey Hole Cheddar cheese | Chedder cheese | Old cheddar cheese | Medium cheddar cheese | Irish cheddar cheese | Mature Irish cheddar cheese | Scottish cheddar cheese | Welsh cheddar cheese | Canadian cheddar cheese | Cheder | Tasty cheddar | Extra tasty | Extra tasty cheddar | Vintage | Vintage tasty | Mild | Clothbound cheddar | Cloth cheddar | Cave aged cheddar | Quicke's
-- Brie — Brie de Meaux | Brie cheese | Brie de Meaux cheese | Brie de Melun | Somerset Brie | Cornish Brie | Brie de Melun cheese | Somerset Brie cheese | Cornish Brie cheese | Triple cream brie | Double brie | Double cream brie
-- Mozzarella — Mozzarella cheese | Mozz | Fresh mozzarella | Smoked mozzarella | Mozarella | Low-moisture mozzarella | Mozz cheese | Fresh mozzarella cheese | Smoked mozzarella cheese | Mozarella cheese | Low-moisture mozzarella cheese
-- Parmesan — Parmigiano-Reggiano | Parmigiano | Parmesan cheese | Parmigiano-Reggiano cheese | Parmigiano cheese | Parm | Reggiano | Parmezan | Parmesano | Parm cheese | Reggiano cheese | Parmezan cheese | Parmesano cheese
+- Cheddar — Mature cheddar | Mild cheddar | Extra mature cheddar | Vintage cheddar | Sharp cheddar | Cheddar cheese | Mature cheddar cheese | Mild cheddar cheese | Extra mature cheddar cheese | Vintage cheddar cheese | Sharp cheddar cheese | Tasty | Tasty cheese | Farmhouse cheddar | West Country Farmhouse Cheddar | Somerset cheddar | Vermont cheddar | Wisconsin cheddar | White cheddar | Red cheddar | Smoked cheddar | Montgomery's Cheddar | Keen's Cheddar | Westcombe Cheddar | Quicke's Cheddar | Wookey Hole Cheddar | Cheddar Gorge cheese | Chedder | Old cheddar | Medium cheddar | Irish cheddar | Mature Irish cheddar | Scottish cheddar | Welsh cheddar | Canadian cheddar | Farmhouse cheddar cheese | West Country Farmhouse Cheddar cheese | Somerset cheddar cheese | Vermont cheddar cheese | Wisconsin cheddar cheese | White cheddar cheese | Red cheddar cheese | Smoked cheddar cheese | Montgomery's Cheddar cheese | Keen's Cheddar cheese | Westcombe Cheddar cheese | Quicke's Cheddar cheese | Wookey Hole Cheddar cheese | Chedder cheese | Old cheddar cheese | Medium cheddar cheese | Irish cheddar cheese | Mature Irish cheddar cheese | Scottish cheddar cheese | Welsh cheddar cheese | Canadian cheddar cheese | Cheder | Tasty cheddar | Extra tasty | Extra tasty cheddar | Vintage | Vintage tasty | Mild | Clothbound cheddar | Cloth cheddar | Cave aged cheddar | Quicke's | Extra sharp cheddar | Extra sharp cheddar cheese | Keen's | Westcombe | Wookey Hole | Wookey Hole cave aged cheddar | Montgomery's | Grated cheddar | Shredded cheddar | Grated tasty | Shredded tasty
+- Brie — Brie de Meaux | Brie cheese | Brie de Meaux cheese | Brie de Melun | Somerset Brie | Cornish Brie | Brie de Melun cheese | Somerset Brie cheese | Cornish Brie cheese | Triple cream brie | Double brie | Double cream brie | Triple brie
+- Mozzarella — Mozzarella cheese | Mozz | Fresh mozzarella | Smoked mozzarella | Mozarella | Low-moisture mozzarella | Mozz cheese | Fresh mozzarella cheese | Smoked mozzarella cheese | Mozarella cheese | Low-moisture mozzarella cheese | Grated mozzarella | Shredded mozzarella | Pizza mozzarella
+- Parmesan — Parmigiano-Reggiano | Parmigiano | Parmesan cheese | Parmigiano-Reggiano cheese | Parmigiano cheese | Parm | Reggiano | Parmezan | Parmesano | Parm cheese | Reggiano cheese | Parmezan cheese | Parmesano cheese | Grated parmesan | Shaved parmesan | Shredded parmesan | Grated parmigiano
 - Camembert — Camembert cheese | Camembert de Normandie | Camembert de Normandie cheese
 - Stilton — Blue Stilton | Stilton cheese | Blue Stilton cheese | Colston Bassett Stilton | White Stilton | Cropwell Bishop Stilton | Long Clawson Stilton | Colston Bassett Stilton cheese | White Stilton cheese | Cropwell Bishop Stilton cheese | Long Clawson Stilton cheese | Stilton blue
-- Feta — Fetta | Feta cheese | Fetta cheese | Fega | Persian feta | Persian fetta | Danish feta | Danish fetta | Greek feta | Greek fetta | Marinated feta | Marinated fetta | Australian feta | Australian fetta
+- Feta — Fetta | Feta cheese | Fetta cheese | Fega | Persian feta | Persian fetta | Danish feta | Danish fetta | Greek feta | Greek fetta | Marinated feta | Marinated fetta | Australian feta | Australian fetta | Goat's feta | Goat feta | Sheep's feta | Sheep feta
 - Gouda — Smoked Gouda | Gouda cheese | Smoked Gouda cheese | Goudse kaas | Aged Gouda | Young Gouda | Goudse kaas cheese | Aged Gouda cheese | Young Gouda cheese
 - Edam — Edam cheese | Edammer | Queso de bola | Eidam | Edammer cheese | Queso de bola cheese | Eidam cheese
 - Swiss cheese — Swiss | Baby Swiss | Schweizer Käse | Baby Swiss cheese | Schweizer Käse cheese
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (23)
 
 - Roquefort — Roquefort cheese | Société Roquefort | Société Roquefort cheese | Rockfort | Rochefort | Rokfor | Roqfort | Roquefort blue
-- Halloumi — Hellim | Haloumi | Halloumi cheese | Hellim cheese | Haloumi cheese | Hallumi | Hallumi cheese
+- Halloumi — Hellim | Haloumi | Halloumi cheese | Hellim cheese | Haloumi cheese | Hallumi | Hallumi cheese | Halloumi fries | Haloumi fries | Halloumi chips | Haloumi chips | Grilled halloumi | Fried halloumi
 - Red Leicester — Leicester | Red Leicester cheese | Leicester cheese | Sparkenhoe Red Leicester | Sparkenhoe Red Leicester cheese | Red Lester
 - Wensleydale — Wensleydale cheese | Yorkshire Wensleydale | Wensleydale with cranberries | Yorkshire Wensleydale cheese | Wensleydale with cranberries cheese
 - Gorgonzola — Gorgonzola cheese | Gorgonzola dolce | Gorgonzola piccante | Gorgonzola dolce cheese | Gorgonzola piccante cheese
@@ -40,13 +40,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manchego — Manchego cheese | Queso manchego | Queso manchego cheese
 - Monterey Jack — Jack cheese | Pepper Jack | Monterey Jack cheese | Pepper Jack cheese | Jack | Monterrey Jack | Dry Jack | Monterrey Jack cheese | Dry Jack cheese
 - Provolone — Provolone cheese | Provolone piccante | Provolone dolce | Provolone Valpadana | Provolone piccante cheese | Provolone dolce cheese | Provolone Valpadana cheese
-- Pecorino — Pecorino Sardo | Pecorino Toscano | Pecorino cheese | Pecorino Sardo cheese | Pecorino Toscano cheese | Pecorino Siciliano | Pecorino di Pienza | Pecorino Siciliano cheese | Pecorino di Pienza cheese
-- Burrata — Burrata cheese
+- Pecorino — Pecorino Sardo | Pecorino Toscano | Pecorino cheese | Pecorino Sardo cheese | Pecorino Toscano cheese | Pecorino Siciliano | Pecorino di Pienza | Pecorino Siciliano cheese | Pecorino di Pienza cheese | Grated pecorino
+- Burrata — Burrata cheese | Buratta
 - Double Gloucester — Gloucester | Double Gloucester cheese | Gloucester cheese
-- American cheese — Processed cheese | Cheese slices | Kraft Singles | Kraft Singles cheese | American | Kraft | Kraft cheese | Process cheese | Plastic cheese | Cheese singles | Burger cheese | Singles | Sliced cheese | Kraft cheddar
+- American cheese — Processed cheese | Cheese slices | Kraft Singles | Kraft Singles cheese | American | Kraft | Kraft cheese | Process cheese | Plastic cheese | Cheese singles | Burger cheese | Singles | Sliced cheese | Kraft cheddar | Kraft slices | Kraft cheese slices
 - Danish Blue — Danish Blue cheese | Danablu | Danablu cheese
 - Cathedral City — Cathedral City cheese
-- Chèvre — Chèvre cheese | Goat's cheese | Goat cheese | Fromage de chèvre | Goat's milk cheese | Chèvre log | Fromage de chèvre cheese | Chevr | Chever | Goat
+- Chèvre — Chèvre cheese | Goat's cheese | Goat cheese | Fromage de chèvre | Goat's milk cheese | Chèvre log | Fromage de chèvre cheese | Chevr | Chever | Goat | Goat's curd | Goat curd
 - Blue cheese — Blue | Blue vein | Blue veined cheese
 
 ### Tier 3: known to fans (45)
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taleggio — Taleggio cheese | Taleggio Valsassina | Taleggio Valsassina cheese
 - Fontina — Fontina cheese | Fontina Val d'Aosta | Fontina Val d'Aosta cheese
 - Asiago — Asiago cheese | Asiago Pressato | Asiago d'Allevo | Asiago Pressato cheese | Asiago d'Allevo cheese
-- Pecorino Romano — Pecorino Romano cheese
+- Pecorino Romano — Pecorino Romano cheese | Romano cheese
 - Grana Padano — Grana Padano cheese | Grana | Grana cheese
 - Havarti — Havarti cheese | Harvati
 - Boursin — Boursin cheese
@@ -79,7 +79,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Queso fresco — Fresh cheese | Queso fresco cheese | Queijo fresco | Queijo fresco cheese
 - Dolcelatte — Dolcelatte cheese
 - Cambozola — Cambozola cheese | Blue brie
-- Philadelphia — Philadelphia cheese | Philly | Philly cream cheese | Philadelphia cream cheese
+- Philadelphia — Philadelphia cheese | Philly | Philly cream cheese | Philadelphia cream cheese | Kraft Philadelphia | Kraft Philly
 - Laughing Cow — La Vache qui rit | Laughing Cow cheese | La Vache qui rit cheese
 - Dairylea — Dairylea cheese
 - Applewood — Applewood cheese
@@ -154,7 +154,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pilgrims Choice — Pilgrims Choice cheese
 - Castello — Castello cheese | Castello Blue | Blue Castello | Creamy blue
 - Galbani — Galbani cheese
-- Easy Cheese — Squirty cheese | Spray cheese | Cheese in a can
+- Easy Cheese — Squirty cheese | Spray cheese | Cheese in a can | Squeezy cheese | Squeeze cheese | Squirt cheese
 - Single Gloucester — Single Gloucester cheese
 - Derby — Derby cheese
 - Huntsman — Huntsman cheese
@@ -257,14 +257,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Liederkranz — Liederkranz cheese
 - Cheer — Cheer cheese | Cheer Tasty | Cheer Tasty cheese | Coon | Coon cheese | Cher
 - Bega — Bega cheese | Bega Tasty | Bega cheddar
-- Mainland — Mainland cheese | Epicure | Mainland Epicure
+- Mainland — Mainland cheese | Epicure | Mainland Epicure | Mainland Tasty | Mainland Tasty cheese
 - King Island — King Island Dairy | King Island cheese | King Island Dairy cheese | King Island brie | King Island cheddar
 - Kapiti — Kapiti cheese
 - Milkana — Milkana cheese
 - Cracker Barrel — Kraft Cracker Barrel | Cracker Barrel cheese | Kraft Cracker Barrel cheese
 - Saganaki — Saganaki cheese
 
-### Tier 5: expert (396)
+### Tier 5: expert (398)
 
 - Chaource — Chaource cheese
 - Banon — Banon cheese
@@ -613,7 +613,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Woombye — Woombye cheese
 - Bruny Island — Bruny Island cheese | Bruny Island Cheese Co
 - Heidi Gruyère — Heidi Farm Gruyère | Heidi Gruyère cheese | Heidi Farm Gruyère cheese
-- Tarago River — Tarago River cheese | Shadows of Blue
+- Tarago River — Tarago River cheese | Shadows of Blue | Tarago River Cheese Company
 - Meredith — Meredith Dairy | Meredith cheese | Meredith Dairy cheese | Meredith goat cheese | Meredith marinated goat cheese | Meredith chevre
 - Milawa — Milawa cheese | Milawa Blue | Milawa Gold
 - Gippsland Blue — Gippsland Blue cheese
@@ -632,7 +632,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nimbin — Nimbin Natural
 - Kameruka — Kameruka cheddar
 - Ashgrove — Ashgrove cheddar
-- Heidi Farm — Heidi Farm raclette | Heidi tilsit
+- Heidi Farm — Heidi Farm raclette | Heidi tilsit | Heidi | Heidi cheese
 - Tilba — Tilba Club | Tilba Real Dairy | ABC Cheese Factory | ABC cheese
 - Bodalla — Bodalla Dairy
 - Woodside — Woodside Cheese Wrights | Woodside Edith | Edith
@@ -662,6 +662,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bonbel
 - Ile de France
 - Coastal cheddar — Coastal
+- Coal River Farm — Coal River Farm cheese | Coal River
+- Grandvewe — Grandvewe cheese | Grandvewe Cheeses | Grandvewe sheep cheese
 
 ### Tier 6: rare jackpots (2)
 
@@ -674,12 +676,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Cheese | Hard cheese | Soft cheese | Smoked cheese | Mature cheese | Mild cheese | Pizza cheese | Grated cheese | Shredded cheese | Smelly cheese | Stinky cheese | Dutch cheese | Cheese with holes | Cheese spread | Fromage | Formaggio | Queso | Triple cream | Washed rind | White mould — "Yes, but which?"
 - Tofu — "Bean curd. A cheese only in spirit."
-- Butter | Yoghurt | Yogurt | Cream | Milk | Ghee | Sour cream | Kefir | Custard | Ice cream — "Dairy, but not cheese."
+- Butter | Yoghurt | Yogurt | Cream | Milk | Ghee | Sour cream | Kefir | Custard | Ice cream | Western Star | Buttermilk — "Dairy, but not cheese."
 - Cheesecake — "A pudding, not a cheese."
-- Fondue | Welsh rarebit | Mac and cheese | Macaroni cheese | Cheese on toast | Cheese toastie | Toastie | Cheeseburger | Cauliflower cheese | Cheese pizza | Cheese sandwich | Grilled cheese | Cheese platter | Cheese board — "A dish of melted cheese, not a cheese."
+- Fondue | Welsh rarebit | Mac and cheese | Macaroni cheese | Cheese on toast | Cheese toastie | Toastie | Cheeseburger | Cauliflower cheese | Cheese pizza | Cheese sandwich | Grilled cheese | Cheese platter | Cheese board | Pizza | Cheese and crackers | Cheese and biscuits — "A dish of melted cheese, not a cheese."
 - Nacho cheese | Cheese sauce | Cheez Whiz — "A sauce."
 - Moon — "Not made of cheese, whatever you were told."
-- Sheep's cheese | Cow's cheese | Buffalo cheese | Moose cheese | Camel cheese — "A kind of milk, not a named cheese."
+- Sheep's cheese | Cow's cheese | Buffalo cheese | Moose cheese | Camel cheese | Sheep's milk cheese | Sheep milk cheese | Cow's milk cheese — "A kind of milk, not a named cheese."
 - Vegan cheese | Cashew cheese | Bio cheese | Nutritional yeast | Nooch | Dairy-free cheese | Plant-based cheese — "No milk in it. The deep keeps to the dairy."
 - Head cheese | Brawn — "A meat terrine, despite the name. No milk came near it."
-- Cheezels | Cheetos | Twisties | Cheese and bacon balls | CC's | Cheese puffs — "A cheese-flavoured snack, not a cheese."
+- Cheezels | Cheetos | Twisties | Cheese and bacon balls | CC's | Cheese puffs | Cheez-It | Cheez-Its — "A cheese-flavoured snack, not a cheese."

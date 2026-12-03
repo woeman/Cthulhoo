@@ -6,7 +6,7 @@ Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1291 answers)
+## Accepted now (1295 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cordial — Squash | Ribena | Kool-Aid | Tang
 - Energy drink — Red Bull | Monster | V | Mother | Gatorade | Powerade | Sports drink | Lucozade
 - Vodka — Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum | Vodka shot | Vodka shots | Mother's ruin | Ginebra | Ron | Rhum | Uisge beatha | Usquebaugh | Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Reposado tequila | Añejo tequila | Joven tequila | Tequila shot | Tequila shots | Weinbrand | Napoleon brandy | Grape brandy | Bourbon whiskey | Kentucky bourbon | Straight bourbon | Kentucky straight bourbon | Scotch whisky | Scottish whisky | Scotch ale | Wee heavy | Strong Scotch ale | Scotch beer
-- Cocktail — Mojito | Margarita | Martini | Pina colada | Cosmopolitan | Daiquiri | Bloody Mary | Negroni | Espresso martini | Mai tai | Long Island iced tea | Aperol spritz | Spritz | Espresso martini cocktail | Espresso tini | Coffee martini | Mohito | Strawberry mojito | Classic mojito | Moheeto | Mojeeto | Moheto | Mojitos | Passionfruit mojito | Mango mojito | Raspberry mojito | Frozen margarita | Strawberry margarita | Marg | Margs | Spicy margarita | Cadillac margarita | Classic margarita | Margarita on the rocks | Mango margarita | Watermelon margarita | Tequila margarita | Mezcal margarita | Margie | Margy | Margaritas | Chilli margarita | Chili margarita | Coconut margarita | Frozen marg | Dirty martini | Vodka martini | Dry martini | Gin martini | Vodkatini | Gin and French | Wet martini | Perfect martini | Classic martini | Extra dry martini | Shaken not stirred | Bond martini | James Bond martini | Colada | Piña colada cocktail | Pina | Cosmo | Daquiri | Daiquiry | Strawberry daiquiri | Frozen daiquiri | Banana daiquiri | Classic daiquiri | Rum daiquiri | Dakiri | Dackery | Dakery | Daquiry | Mango daiquiri | Bloody Marys | Bloody Marie | Long Island | Long Island Tea | LIIT | Long Island Ice Tea | Long Island Iced Teas | Expresso martini | Vodka espresso | Classic Negroni | Mezcal Negroni | Spritz Veneziano | Venetian spritz | Aperol spritzer
+- Cocktail — Mojito | Margarita | Martini | Pina colada | Cosmopolitan | Daiquiri | Bloody Mary | Negroni | Espresso martini | Mai tai | Long Island iced tea | Aperol spritz | Spritz | Espresso martini cocktail | Espresso tini | Coffee martini | Mohito | Strawberry mojito | Classic mojito | Moheeto | Mojeeto | Moheto | Mojitos | Passionfruit mojito | Mango mojito | Raspberry mojito | Frozen margarita | Strawberry margarita | Marg | Margs | Spicy margarita | Cadillac margarita | Classic margarita | Margarita on the rocks | Mango margarita | Watermelon margarita | Tequila margarita | Mezcal margarita | Margie | Margy | Margaritas | Chilli margarita | Chili margarita | Coconut margarita | Frozen marg | Dirty martini | Vodka martini | Dry martini | Gin martini | Vodkatini | Gin and French | Wet martini | Perfect martini | Classic martini | Extra dry martini | Shaken not stirred | Bond martini | James Bond martini | Colada | Piña colada cocktail | Pina | Cosmo | Cosmo Royale | Cosmopolitan martini | Cosmo martini | Daquiri | Daiquiry | Strawberry daiquiri | Frozen daiquiri | Banana daiquiri | Classic daiquiri | Rum daiquiri | Dakiri | Dackery | Dakery | Daquiry | Mango daiquiri | Bloody Marys | Bloody Marie | Long Island | Long Island Tea | LIIT | Long Island Ice Tea | Long Island Iced Teas | Expresso martini | Vodka espresso | Classic Negroni | Mezcal Negroni | Spritz Veneziano | Venetian spritz | Aperol spritzer
 - Cider — Apple cider | Pear cider
 - Kombucha — Kefir | Booch | Kombucha tea | Booch tea
 - Coconut water
@@ -189,7 +189,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Billy tea — Swagman's tea
 - Old Fashioned — Bourbon Old Fashioned | Whisky Old Fashioned | Whiskey Old Fashioned | Old Fashion | Rye Old Fashioned
 - Sex on the Beach — Sex on a Beach | Sex on Beach
-- Gin and tonic — G&T | Gin tonic | Gin tonica | Gin and tonic water | GT
+- Gin and tonic — G&T | Gin tonic | Gin tonica | Gin and tonic water | GT | Pink gin and tonic | Pink G&T | Pink gin tonic
 - Pornstar Martini — Passion fruit martini | Pornstar
 - Manhattan — Perfect Manhattan | Dry Manhattan | Rye Manhattan | Bourbon Manhattan
 - Caipirinha — Caipi
@@ -416,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ordinary bitter — Ordinary | Session bitter | Session bitter beer
 - Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
 
-### Tier 5: expert (896)
+### Tier 5: expert (900)
 
 - Cortadito
 - Café de olla
@@ -756,6 +756,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chūhai — Chu-hi | Shochu highball
 - Long Beach Iced Tea — Long Beach
 - John Daly — Spiked Arnold Palmer
+- Miami Vice — Miami Vice cocktail
 - Navy Grog
 - Fog Cutter
 - Missionary's Downfall
@@ -968,6 +969,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mauresque
 - Monaco
 - Lemon Sour
+- Fluffy Duck — Fluffy Duck cocktail
+- Purple Nurple
+- Gin Buck — Gin and ginger ale | Gin ginger ale
 - Satan's Whiskers
 - Blue Blazer
 - Grain whisky — Grain whiskey | Single grain | Single grain whisky

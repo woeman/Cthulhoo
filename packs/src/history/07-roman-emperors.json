@@ -183,10 +183,19 @@
     "Emperor Commodus",
     "Lucius Aurelius Commodus",
     "Emperor Lucius Aurelius Commodus",
-    "Commodus Aurelius"
+    "Commodus Aurelius",
+    "Commodore"
    ],
    "tier": 1,
-   "lore": "Fought as a gladiator in the arena, and was strangled in his bath by a wrestler named Narcissus."
+   "lore": "Fought as a gladiator in the arena, and was strangled in his bath by a wrestler named Narcissus.",
+   "lenient": [
+    {
+     "said": [
+      "Commodore"
+     ],
+     "line": "That's a Holden, or a rank at sea. The deep knows you meant Commodus. Counted."
+    }
+   ]
   },
   {
    "answer": "Trajan",
@@ -427,7 +436,8 @@
    "aliases": [
     "Didius Julian",
     "Emperor Didius Julianus",
-    "Emperor Didius Julian"
+    "Emperor Didius Julian",
+    "Didius"
    ],
    "tier": 3,
    "lore": "Bought the throne at auction from the Praetorian Guard in 193. He lasted 66 days."
@@ -2985,7 +2995,14 @@
     "President Snow",
     "Titus Andronicus",
     "Lucius Vorenus",
-    "Titus Pullo"
+    "Titus Pullo",
+    "Ming the Merciless",
+    "Emperor Ming",
+    "Ben-Hur",
+    "Judah Ben-Hur",
+    "Messala",
+    "Emperor Kuzco",
+    "Kuzco"
    ],
    "reason": "A creature of fiction. Rome's real emperors were stranger."
   },
@@ -3035,7 +3052,18 @@
    "answer": "Kaiser",
    "aliases": [
     "Tsar",
-    "Czar"
+    "Czar",
+    "Kaiser Wilhelm",
+    "Kaiser Wilhelm II",
+    "Wilhelm II",
+    "Kaiser Bill",
+    "Franz Joseph",
+    "Franz Josef",
+    "Emperor Franz Joseph",
+    "Nicholas II",
+    "Tsar Nicholas II",
+    "Peter the Great",
+    "Ivan the Terrible"
    ],
    "reason": "A title that grew from Caesar's own name, centuries on. Name one of the Romans who wore the original."
   },
@@ -3134,6 +3162,76 @@
     "Trajan's Market"
    ],
    "reason": "A thing an emperor built, not the emperor. Name the man behind it."
+  },
+  {
+   "answer": "Numa Pompilius",
+   "aliases": [
+    "Numa",
+    "Servius Tullius",
+    "Ancus Marcius",
+    "Tullus Hostilius",
+    "Tarquinius Priscus",
+    "Lucius Tarquinius Priscus",
+    "Tarquin the Elder"
+   ],
+   "reason": "One of Rome's seven kings, centuries before the emperors."
+  },
+  {
+   "answer": "Joaquin Phoenix",
+   "aliases": [
+    "Peter Ustinov",
+    "Derek Jacobi",
+    "Malcolm McDowell",
+    "Richard Harris",
+    "Christopher Plummer",
+    "John Hurt",
+    "Joseph Quinn",
+    "Fred Hechinger",
+    "Charles Laughton"
+   ],
+   "reason": "An actor who played an emperor. The deep wants the emperor himself."
+  },
+  {
+   "answer": "Vercingetorix",
+   "aliases": [
+    "Asterix",
+    "Obelix",
+    "Ambiorix",
+    "Getafix"
+   ],
+   "reason": "A Gaul who fought Rome, not one who ruled it."
+  },
+  {
+   "answer": "Rome",
+   "aliases": [
+    "SPQR",
+    "Roman Empire",
+    "Byzantium",
+    "Byzantine Empire",
+    "Eastern Roman Empire",
+    "Western Roman Empire",
+    "Ancient Rome"
+   ],
+   "reason": "The empire, not an emperor. Name the man in purple."
+  },
+  {
+   "answer": "Caesar salad",
+   "aliases": [
+    "Little Caesars"
+   ],
+   "reason": "Lunch, not an emperor. The salad's Caesar ran a restaurant in Tijuana."
+  },
+  {
+   "answer": "Augustus Gloop",
+   "reason": "He fell into a chocolate river. He never wore the purple."
+  },
+  {
+   "answer": "Emperor penguin",
+   "aliases": [
+    "Emperor penguins",
+    "Penguin"
+   ],
+   "reason": "A penguin. It huddles in the cold and has never ruled anything."
   }
  ],
  "section": "World history",

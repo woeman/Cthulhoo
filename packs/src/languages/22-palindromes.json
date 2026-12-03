@@ -423,6 +423,9 @@
   },
   {
    "answer": "Amor, Roma",
+   "aliases": [
+    "Amore, Roma"
+   ],
    "tier": 3
   },
   {
@@ -960,6 +963,16 @@
   {
    "answer": "Engage le jeu que je le gagne",
    "tier": 4
+  },
+  {
+   "answer": "I",
+   "tier": 4,
+   "lore": "One letter. Technically flawless, and the deep resents it."
+  },
+  {
+   "answer": "A",
+   "tier": 4,
+   "lore": "One letter. Technically flawless, and the deep resents it."
   },
   {
    "answer": "Detartrated",
@@ -2447,6 +2460,15 @@
    "tier": 5
   },
   {
+   "answer": "Eevee",
+   "tier": 5
+  },
+  {
+   "answer": "Name now one man",
+   "tier": 5,
+   "lore": "Not the famous one, which is Name no one man, but it reads both ways all the same."
+  },
+  {
    "answer": "Saippuakivikauppias",
    "tier": 6,
    "lore": "Finnish for a soapstone seller. Nineteen letters, the longest palindrome in everyday use."
@@ -2455,6 +2477,11 @@
    "answer": "Tattarrattat",
    "tier": 6,
    "lore": "James Joyce's word for a knock at the door in Ulysses, and in the Oxford English Dictionary."
+  },
+  {
+   "answer": "Uwu",
+   "tier": 6,
+   "lore": "Internet noise, but it reads both ways. The deep is ashamed of itself."
   }
  ],
  "traps": [
@@ -2464,6 +2491,9 @@
   },
   {
    "answer": "Palindrome",
+   "aliases": [
+    "Palindromes"
+   ],
    "reason": "The word itself isn't one. Check."
   },
   {
@@ -2582,7 +2612,8 @@
     "Toots",
     "Nuns",
     "Refers",
-    "Tenets"
+    "Tenets",
+    "Tacocats"
    ],
    "reason": "The S spoils it."
   },
@@ -2871,9 +2902,33 @@
     "22/02/2022",
     "11/11/11",
     "12/02/2021",
-    "20/02/2002"
+    "20/02/2002",
+    "2020-02-02",
+    "0",
+    "1"
    ],
    "reason": "A palindromic number, true. The deep wants words."
+  },
+  {
+   "answer": "Madame",
+   "reason": "The E spoils it. Madam, on her own, reads both ways."
+  },
+  {
+   "answer": "Level up",
+   "aliases": [
+    "Racecar driver",
+    "Radar gun",
+    "Civic duty",
+    "Honda Civic",
+    "Kayak race",
+    "Mom and dad",
+    "Mum and dad",
+    "Dad and mum",
+    "Hannah and Anna",
+    "Eve and Adam",
+    "Rotator cuff"
+   ],
+   "reason": "Only part of it reads both ways. The deep wants the whole thing to."
   }
  ],
  "section": "Word play"
