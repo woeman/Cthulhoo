@@ -1,0 +1,158 @@
+{
+ "lang": "zh",
+ "pack": "statistics",
+ "prompts": {
+  "statistics-graph-types": {
+   "text": "说出一种图表。",
+   "rules": "任何用来展示数据的图、表、绘图或示意图。"
+  },
+  "statistics-averages-and-spread": {
+   "text": "说出一种衡量一组数据平均水平或离散程度的方法。",
+   "rules": "统计学中使用的任何集中趋势（平均）或离散程度（变异）的度量。"
+  },
+  "statistics-probability-words": {
+   "text": "说出一个描述某事可能性大小的词或短语。",
+   "rules": "从不可能到必然，可能性刻度上的任何词或短语，包括赔率或百分比等表示机会的写法。"
+  },
+  "statistics-survey-topics": {
+   "text": "说出一样调查或民意测验可能问你的东西。",
+   "rules": "调查、问卷、民意测验或市场调研中常问的任何话题。"
+  },
+  "statistics-census-questions": {
+   "text": "说出一样澳大利亚人口普查会问的东西。",
+   "rules": "澳大利亚人口和住房普查现在或过去问过的任何话题。"
+  },
+  "statistics-sports-stats": {
+   "text": "说出一项体育中记录的统计数据或数字。",
+   "rules": "任何运动中常记录的关于球员或球队的统计数据、比分或指标。"
+  },
+  "statistics-random-things": {
+   "text": "说出一样能产生随机结果的东西。",
+   "rules": "任何用来得到随机或偶然结果的物品、游戏、方法或机器。"
+  },
+  "statistics-dice-games": {
+   "text": "说出一种用骰子玩的游戏。",
+   "rules": "任何以骰子为玩法一部分的桌游、聚会游戏、赌博游戏或桌面游戏。"
+  },
+  "statistics-big-numbers": {
+   "text": "说出一个表示大于一千的数的数词。",
+   "rules": "任何表示 1,000 以上的数的名称，正式或非正式的，英语的或英语中使用的外来词。"
+  },
+  "statistics-famous-numbers": {
+   "text": "说出一个著名的数或数学常数。",
+   "rules": "任何在数学、科学或文化中著名的数，或有名称的数学或物理常数。"
+  },
+  "statistics-measuring-scales": {
+   "text": "说出一种用来测量或评级的量表或指数。",
+   "rules": "任何用来测量或排名的有名称的量表、评级或指数，从地震到辣椒辣度。"
+  },
+  "statistics-misleading-stats": {
+   "text": "说出一种图表或统计数据可能误导人的方式。",
+   "rules": "任何让图表、调查或统计数据给人错误印象的手法、错误或偏差。"
+  },
+  "statistics-statisticians": {
+   "text": "说出一位著名的统计学家或数据与概率领域的先驱。",
+   "rules": "任何以统计、概率、数据分析或用图表展示数据的工作而闻名的真实人物。"
+  },
+  "statistics-collecting-data": {
+   "text": "说出一种收集数据或选取样本的方法。",
+   "rules": "任何收集数据或选择研究对象的方法，从调查到抽样方法。"
+  },
+  "statistics-things-counted": {
+   "text": "说出一样人们会数或记数的东西。",
+   "rules": "人们常数、跟踪或记数的任何东西，用手或用应用或机器。"
+  },
+  "statistics-weather-forecast": {
+   "text": "说出一样天气预报会告诉你的东西。",
+   "rules": "澳大利亚天气预报中常给出的任何读数、数字、警告或预测。"
+  },
+  "statistics-deck-of-cards": {
+   "text": "说出一样标准扑克牌中会有的东西。",
+   "rules": "一副标准 52 张扑克牌（加上大小王）中的任何一张牌、花色、颜色或特征。"
+  },
+  "statistics-data-types": {
+   "text": "说出一种数据或变量的类型。",
+   "rules": "统计学中表示数据种类、变量或测量水平的任何术语。"
+  },
+  "statistics-percentages": {
+   "text": "说出一样常以百分比给出的东西。",
+   "rules": "任何通常以百分比（满分 100 的数）表示的日常数字。"
+  },
+  "statistics-lucky-numbers": {
+   "text": "说出一个在世界某地被认为吉利或不吉利的数字。",
+   "rules": "在某种文化、运动或传统中有吉利或不吉利名声的任何数字。"
+  },
+  "statistics-stats-jobs": {
+   "text": "说出一种每天都要用统计或数据的工作。",
+   "rules": "任何与数字、数据或统计打交道是工作重要部分的工作或职业。"
+  },
+  "statistics-bell-curve": {
+   "text": "说出一样大致符合钟形曲线（正态分布）的东西。",
+   "rules": "任何往往集中在平均值附近、极端值较少的测量值，或一个显示钟形曲线的工具。"
+  },
+  "statistics-spreadsheet-things": {
+   "text": "说出一样电子表格中会有或会用到的东西。",
+   "rules": "Excel 或 Google 表格等电子表格程序的任何部分、功能、函数或工具。"
+  },
+  "statistics-data-organisations": {
+   "text": "说出一个在澳大利亚收集数据或统计资料的机构。",
+   "rules": "任何以收集或发布数据而闻名的澳大利亚政府机构、公司、民调或研究团体，现在或过去的都算。"
+  },
+  "statistics-every-four-years": {
+   "text": "说出一件大约每四年发生一次的事。",
+   "rules": "世界任何地方通常（大约）每四年举行一次的任何定期事件。"
+  },
+  "statistics-nutrition-label": {
+   "text": "说出一样营养标签或食品包装上会有的东西。",
+   "rules": "澳大利亚食品包装上印的任何东西：营养数据、健康星级、日期和标签。"
+  },
+  "statistics-trends-over-time": {
+   "text": "说出一样随时间变化、常用折线图表示的东西。",
+   "rules": "任何常被长期跟踪的数量：价格、人口、气温、纪录等等。"
+  },
+  "statistics-parts-of-a-graph": {
+   "text": "说出图表的一个组成部分。",
+   "rules": "图或表上画出的任何部分、标签或特征。"
+  },
+  "statistics-statistics-terms": {
+   "text": "说出一个统计学术语。",
+   "rules": "统计或概率中使用的任何词或短语，用通常的名称。"
+  },
+  "statistics-maths-terms": {
+   "text": "说出一个数学术语。",
+   "rules": "中小学或大学数学中使用的任何词或短语：运算、数、图形、代数、微积分、数据等等。"
+  },
+  "statistics-mathematicians": {
+   "text": "说出一位著名的数学家。",
+   "rules": "任何知名的数学家，过去或现在的都算，说名字。"
+  },
+  "statistics-women-in-science": {
+   "text": "说出一位科学或数学领域的著名女性。",
+   "rules": "任何以科学、医学、数学或工程方面的工作而闻名的女性，过去或现在的都算，说名字。"
+  },
+  "statistics-game-theory-games": {
+   "text": "说出一个博弈论中的游戏或观念。",
+   "rules": "博弈论中任何有名称的博弈、策略、谜题或概念，用常见名称。"
+  },
+  "statistics-card-games": {
+   "text": "说出一种纸牌游戏。",
+   "rules": "任何主要用纸牌玩的游戏：传统和赌博游戏、单人接龙、聚会游戏、集换式卡牌和电子卡牌游戏，包括 Uno 这样的专用牌。棋盘、牌块和骰子游戏不算。"
+  },
+  "statistics-board-games": {
+   "text": "说出一种桌游。",
+   "rules": "任何桌游，古代或现代的都算，包括麻将这样的牌类游戏。扑克这样单纯的纸牌和骰子游戏不算。"
+  },
+  "statistics-units": {
+   "text": "说出一个计量单位。",
+   "rules": "任何测量东西的单位：长度、质量、时间、温度、能量、数据等等。带前缀的单位比如千米也算。"
+  },
+  "statistics-shapes": {
+   "text": "说出一种几何图形。",
+   "rules": "任何几何图形，平面或立体、曲线或多面体，任何维度都算。按边数命名的多边形算，7-gon 这样的 N-gon 形式也算。"
+  },
+  "statistics-sports-trophies": {
+   "text": "说出一座体育奖杯。",
+   "rules": "体育中任何有名字的奖杯、奖盘、盾、碟或腰带，加上绿夹克这样的著名奖品。说奖杯，不要说联赛或赛事：超级碗的奖杯算，比赛本身不算。"
+  }
+ }
+}

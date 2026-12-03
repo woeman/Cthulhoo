@@ -179,6 +179,18 @@
         { "answer": "Freya", "tier": 2 },
         { "answer": "Thor", "tier": 1 }
       ]
+    },
+    "localnames": {
+      "id": "test-localnames",
+      "text": "Name a country.",
+      "category": "geography",
+      "answers": [
+        { "answer": "France", "aliases": ["法国", "フランス"], "tier": 1 },
+        { "answer": "Japan", "aliases": ["日本", "にほん"], "tier": 1 },
+        { "answer": "Georgia", "aliases": ["格鲁吉亚", "ジョージア"], "tier": 3 },
+        { "answer": "Austria", "aliases": ["奥地利", "オーストリア"], "tier": 2 },
+        { "answer": "Australia", "aliases": ["澳大利亚", "オーストラリア"], "tier": 1 }
+      ]
     }
   },
   "cases": [
@@ -308,6 +320,20 @@
     { "prompt": "films", "input": "Toy Story film", "expect": "accepted", "answer": "Toy Story" },
     { "prompt": "gods", "input": "Goddess Freya", "expect": "accepted", "answer": "Freya", "note": "the question's own word before a name is left out too" },
     { "prompt": "gods", "input": "Freya goddess", "expect": "accepted", "answer": "Freya" },
-    { "prompt": "palindromes", "input": "Racecar 2020", "expect": "unknown", "note": "word play never gets a second chance" }
+    { "prompt": "palindromes", "input": "Racecar 2020", "expect": "unknown", "note": "word play never gets a second chance" },
+    { "prompt": "localnames", "input": "フランス", "expect": "accepted", "answer": "France", "note": "Chinese and Japanese names: katakana" },
+    { "prompt": "localnames", "input": "ふらんす", "expect": "accepted", "answer": "France", "note": "hiragana reads as katakana" },
+    { "prompt": "localnames", "input": "ﾌﾗﾝｽ", "expect": "accepted", "answer": "France", "note": "half-width katakana" },
+    { "prompt": "localnames", "input": "法国", "expect": "accepted", "answer": "France", "note": "simplified Chinese" },
+    { "prompt": "localnames", "input": "　法国　", "expect": "accepted", "answer": "France", "note": "ideographic spaces are trimmed" },
+    { "prompt": "localnames", "input": "france", "expect": "accepted", "answer": "France", "note": "English still works beside them" },
+    { "prompt": "localnames", "input": "法", "expect": "unknown", "note": "part of a Chinese name is not the name" },
+    { "prompt": "localnames", "input": "フランヌ", "expect": "unknown", "note": "no typos are forgiven in kana" },
+    { "prompt": "localnames", "input": "奥地利亚", "expect": "unknown", "note": "no typos in hanzi: Austria is not Australia" },
+    { "prompt": "localnames", "input": "オーストリア", "expect": "accepted", "answer": "Austria", "note": "the long-vowel mark is kept" },
+    { "prompt": "localnames", "input": "オストリア", "expect": "unknown", "note": "without the long-vowel mark it is another word" },
+    { "prompt": "localnames", "input": "ジョージア", "expect": "accepted", "answer": "Georgia", "note": "voiced kana" },
+    { "prompt": "localnames", "input": "シヨージア", "expect": "unknown", "note": "voicing marks matter" },
+    { "prompt": "localnames", "input": "日本", "expect": "accepted", "answer": "Japan", "note": "kanji" }
   ]
 }
