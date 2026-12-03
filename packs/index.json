@@ -10,7 +10,7 @@
    "group": "Business",
    "file": "finance.json",
    "prompts": 100,
-   "answers": 18946
+   "answers": 18953
   },
   {
    "id": "economics",
@@ -22,7 +22,7 @@
    "group": "Business",
    "file": "economics.json",
    "prompts": 100,
-   "answers": 10984
+   "answers": 10988
   },
   {
    "id": "ethics",
@@ -34,7 +34,7 @@
    "group": "Business",
    "file": "ethics.json",
    "prompts": 100,
-   "answers": 8692
+   "answers": 8713
   },
   {
    "id": "anatomy",
@@ -46,7 +46,7 @@
    "asOf": "2026-11-28",
    "file": "anatomy.json",
    "prompts": 100,
-   "answers": 10508
+   "answers": 10516
   },
   {
    "id": "chemistry",
@@ -130,7 +130,7 @@
    "asOf": "2026-11-28",
    "file": "law.json",
    "prompts": 100,
-   "answers": 7725
+   "answers": 7738
   },
   {
    "id": "psychology",
