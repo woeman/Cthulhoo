@@ -10,6 +10,7 @@ import { SEATS, type SeatState } from '../seance/model';
 import { loadName, saveName } from '../seance/parts';
 import { Scene, uniq, type Ctx } from '../seance/scene';
 import { LANGS, classLang, htmlLang, setClassLang, words, type Lang } from './lingo';
+import { eslOn, loadGlossary, setEsl } from '../../game/esl';
 
 export type ClassPanel = 'ways' | 'join';
 
@@ -139,10 +140,26 @@ export class ClassEntryScene extends Scene {
       b.addEventListener('click', () => {
         this.click();
         setClassLang(l.id);
+        // The ESL help's translations follow the language picked here.
+        if (l.id !== 'en') setEsl({ lang: l.id });
         relabel(l.id);
       });
       langRow.append(b);
     }
+    // ESL help, for students learning English: off unless ticked, and only on this phone.
+    const esl = h('input', { type: 'checkbox', class: 'cv-esl-box' }) as HTMLInputElement;
+    esl.checked = eslOn();
+    esl.addEventListener('change', () => {
+      const lang = classLang();
+      setEsl({ on: esl.checked, ...(lang !== 'en' ? { lang } : {}) });
+      if (esl.checked) void loadGlossary();
+    });
+    const eslRow = h(
+      'label',
+      { class: 'sc-field cv-esl' },
+      esl,
+      h('span', { class: 'cv-esl-k' }, h('span', {}, 'ESL help: I am learning English'), h('span', { class: 'cv-esl-tr', lang: 'zh-Hans' }, ' · 英语学习帮助'), h('span', { class: 'cv-esl-tr', lang: 'ja' }, ' · 英語学習サポート')),
+    );
     back.addEventListener('click', () => {
       this.click();
       this.show('ways');
@@ -153,6 +170,7 @@ export class ClassEntryScene extends Scene {
       { class: 'sc-panel sc-join', hidden: true, novalidate: true },
       joinK,
       h('div', { class: 'sc-field cv-lang' }, langK, langRow),
+      eslRow,
       h('div', { class: 'sc-field' }, nameK, this.nameInput),
       h('div', { class: 'sc-field' }, signK, this.signInput),
       signNote,

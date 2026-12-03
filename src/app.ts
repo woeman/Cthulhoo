@@ -13,6 +13,9 @@ import { isEphemeral, loadTopics, saveTopics, keepCensus, loadCensusKept, loadDa
 import { lenientFor, lenientRemark, type Leniency } from './game/lenient';
 import { slipRemark } from './game/slips';
 import { easyHint } from './game/hint';
+import { ESL_LANGS, drillCheck, drillWord, eslHtmlLang, eslLabel, eslOn, eslSettings, eslSpellLine, eslSpellNote, forgetWord, gentleMatch, loadGlossary, noteWord, othersSaid, revisionIds, setEsl, translateWord, wordList, type EslLang } from './game/esl';
+import { bilingual, hearButton, micButton, othersBlock, spellNote, wordBankBlock, wordChip } from './ui/esl';
+import { speak } from './ui/speech';
 import { cultRankFor, landmarkFor, pickLine, tierDef, zoneFor } from './game/theme';
 import { TopicBook, filedUnder, packFetcher } from './game/packs';
 import { dealByTopic, dropCopies, packOfTopic } from './game/topics';
@@ -546,6 +549,7 @@ export class App {
   start() {
     // Disputes that could not be sent last time go up to the surveyors now.
     void sendDisputes();
+    if (eslOn()) void loadGlossary();
     const q = new URLSearchParams(location.search);
     const sign = q.get('seance');
     const cls = q.get('class');
@@ -756,6 +760,7 @@ export class App {
         { class: 'row' },
         h('button', { class: 'btn ghost', type: 'button', onclick: () => this.openHowTo() }, 'How to play'),
         h('button', { class: 'btn ghost', type: 'button', onclick: () => this.openLogbook() }, 'Logbook'),
+        eslOn() ? h('button', { class: 'btn ghost esl-words-btn', type: 'button', onclick: () => this.openWords() }, 'My words') : null,
         h(
           'button',
           { class: 'btn ghost archive-btn', type: 'button', onclick: () => this.openArchive() },
@@ -1239,6 +1244,28 @@ export class App {
         plate.append(btn);
       }
     }
+    // ESL help (opt-in): a word bank with translations, and an answer said aloud.
+    if (eslOn()) {
+      const tools = h('div', { class: 'esl-tools' });
+      const mic = micButton(
+        input,
+        (heard) => {
+          const pick = heard.find((t) => matchAnswer(prompt, t).kind === 'accept') ?? heard.find((t) => gentleMatch(prompt, t));
+          if (!pick) return false;
+          input.value = pick;
+          form.requestSubmit();
+          return true;
+        },
+        (msg) => {
+          feedback.textContent = msg;
+          this.announce(msg);
+        },
+      );
+      if (mic) tools.append(mic);
+      const bank = wordBankBlock(prompt, rec.date, { open: !!act.banked, onOpen: () => ((act.banked = true), saveDay(rec)), focusBack: () => input.focus() });
+      if (bank) tools.append(bank);
+      if (tools.childElementCount) plate.insertBefore(tools, feedback);
+    }
     const screen = h('section', { class: 'screen prompt-screen', 'aria-labelledby': 'question' }, plate);
     const token = this.show(screen, 'down', { back: () => this.askLeaveDive() });
     if (bell) this.sound.toll();
@@ -1322,6 +1349,15 @@ export class App {
         void this.accept(prompt, res.answer, text, plate, res.fuzzy, lenientFor(res.answer, res.via));
         return;
       }
+      // ESL help: a spelling close enough to one answer, and to nothing wrong, counts in full.
+      const gentle = res.kind === 'reject' && eslOn() ? gentleMatch(prompt, text) : null;
+      if (gentle) {
+        locked = true;
+        input.blur();
+        input.disabled = true;
+        void this.accept(prompt, gentle, text, plate, true, null);
+        return;
+      }
       let line = '';
       if (res.kind === 'trap') line = res.trap.reason;
       else if (res.kind === 'decoy') line = pickLine(this.theme.refused.lines.decoy, prompt.id, text);
@@ -1391,6 +1427,7 @@ export class App {
     rec.answers.push(record);
     rec.active = null;
     rec.sanity = sanityAfterAnswer(rec.sanity, gain, answer.tier);
+    if (eslOn()) noteWord({ en: answer.answer, promptId: prompt.id, question: prompt.text, why: slip ? 'spelling' : 'said', ...(slip ? { typed: input } : {}) });
     if (rec.answers.length >= rec.promptIds.length) rec.finished = true;
     saveDay(rec);
     // The census hears it while the line pays out, so its share is ready for the reveal.
@@ -1431,6 +1468,7 @@ export class App {
     rec.sanity = clampSanity(rec.sanity - SANITY.timeout);
     if (rec.answers.length >= rec.promptIds.length) rec.finished = true;
     saveDay(rec);
+    if (eslOn()) for (const en of othersSaid(prompt, [], [], 3)) noteWord({ en, promptId: prompt.id, question: prompt.text, why: 'missed' });
     this.tellCensus(rec, prompt.id, null);
     this.setMadness(rec.sanity);
     this.sound.timeout();
@@ -1554,12 +1592,17 @@ export class App {
       // A borderline answer the deep let through is told how lenient the deep is being. It shows the
       // spelling that was taken, so it stands in for the wry word a forgiven spelling slip gets.
       const stretch = lenient ? lenientRemark(this.theme.lenient.lines, lenient, prompt.id) : null;
-      const remark = slip && !stretch ? slipRemark(this.theme.slips.lines, answer.answer, prompt.id, record.input ?? '') : null;
+      const esl = eslOn();
+      const plain = slip && !stretch && esl ? eslSpellLine(answer.answer, `${prompt.id}|${record.input ?? ''}`) : null;
+      const remark = slip && !stretch && !plain ? slipRemark(this.theme.slips.lines, answer.answer, prompt.id, record.input ?? '') : null;
+      const tr = esl ? translateWord(answer.answer) : null;
       kids.push(
         medallion(tier.tier, 88),
         h('h2', { class: `tier-name${tier.tier === 6 ? ' iridescent' : ''}`, id: 'reveal-title', style: `--tier-color: var(--color-tier-${tier.tier})` }, tier.name),
-        h('div', { class: 'answer-row' }, h('p', { class: 'echo' }, `“${answer.answer}”`), h('p', { class: 'gain' }, `+${fmtMetres(record.depth)} m`)),
+        h('div', { class: 'answer-row' }, h('p', { class: 'echo' }, `“${answer.answer}”`, esl ? hearButton(answer.answer) : null), h('p', { class: 'gain' }, `+${fmtMetres(record.depth)} m`)),
+        tr ? h('p', { class: 'esl-echo-tr', lang: eslHtmlLang() }, tr) : null,
         stretch ? lenientNode('p', 'slip lenient', stretch) : null,
+        plain ? spellNote(plain, eslSpellNote()) : null,
         remark ? h('p', { class: 'slip' }, remark.before, h('span', { class: 'spelt' }, remark.answer), remark.after) : null,
         census?.el ?? null,
         bell ? h('p', { class: 'bell-mark' }, '♁ The bell tolled: twice as deep') : null,
@@ -1567,7 +1610,7 @@ export class App {
         h('p', { class: 'line' }, line),
         answer.lore ? h('p', { class: 'lore' }, answer.lore) : null,
       );
-      said.push(`${tier.name}. ${answer.answer}.`, stretch?.text ?? remark?.text ?? '', `${fmtMetres(record.depth)} metres deeper, ${fmtMetres(total)} in all.`, census?.said ?? '');
+      said.push(`${tier.name}. ${answer.answer}.`, stretch?.text ?? plain?.text ?? remark?.text ?? '', `${fmtMetres(record.depth)} metres deeper, ${fmtMetres(total)} in all.`, census?.said ?? '');
       if (bell) said.push('The bell tolled: twice as deep.');
       if (answer.openSecret) said.push(`${this.theme.openSecret.name}.`);
       // Some lines open with the tier's own name; say it once.
@@ -1591,6 +1634,20 @@ export class App {
         might ? h('p', { class: 'lore' }, might) : null,
       );
       said.push('Out of air. No depth gained.', census?.said ?? '', line, might);
+    }
+    // ESL help: the words others gave, to read, hear and learn.
+    if (eslOn()) {
+      const top = this.heard.get(`${rec.day}|${prompt.id}`)?.count?.top.map(([a]) => a).filter(Boolean) ?? [];
+      const others = othersSaid(prompt, answer ? [answer.answer] : [], top, 5);
+      const block = othersBlock(others);
+      if (block) {
+        kids.push(block);
+        void loadGlossary().then(() => {
+          if (!block.isConnected) return;
+          const fresh = othersBlock(others);
+          if (fresh) block.replaceWith(fresh);
+        });
+      }
     }
     let leaving = false;
     const next = h(
@@ -2566,8 +2623,155 @@ export class App {
       h('label', { class: 'setting' }, h('span', {}, 'Reduce motion'), motion),
       canBuzz ? h('label', { class: 'setting' }, h('span', {}, 'Vibration'), haptics) : null,
       h('p', { class: 'flavor' }, 'No sound on an iPhone? Check the silent switch. Everything you play is kept only in this browser.'),
+      ...this.eslSection(),
       ...this.disputesSection(),
     ]);
+  }
+
+  // ================================================================ ESL help (opt-in)
+
+  /** The ESL switch in Settings: off unless turned on, for students learning English. */
+  private eslSection(): HTMLElement[] {
+    const on = h('input', { type: 'checkbox' }) as HTMLInputElement;
+    on.checked = eslOn();
+    const lang = h('select', { class: 'esl-lang-pick', 'aria-label': 'Translations in' }, ...ESL_LANGS.map((l) => h('option', { value: l.id, lang: l.html }, l.name))) as HTMLSelectElement;
+    lang.value = eslSettings().lang;
+    const langRow = h('label', { class: 'setting' }, h('span', {}, 'Translations in'), lang);
+    const words = h('button', { class: 'btn ghost', type: 'button', onclick: () => this.openWords() }, 'My words');
+    const sync = () => {
+      langRow.hidden = !on.checked;
+      words.hidden = !on.checked;
+    };
+    on.addEventListener('change', () => {
+      setEsl({ on: on.checked });
+      if (on.checked) void loadGlossary();
+      sync();
+    });
+    lang.addEventListener('change', () => setEsl({ lang: lang.value as EslLang }));
+    sync();
+    return [
+      h('h3', { class: 'setting-h' }, 'ESL help'),
+      h('label', { class: 'setting' }, h('span', {}, 'Help for English learners'), on),
+      h('p', { class: 'flavor' }, 'For students learning English. A word bank under each question, spelling that is close enough counts, a button to say your answer aloud, and the words others gave with translations. Your own word list keeps the words to practise.'),
+      langRow,
+      words,
+    ];
+  }
+
+  /** The player's own word list: words to practise and words learned, each to read and hear. */
+  private openWords() {
+    this.sound.click();
+    void loadGlossary().then(() => {
+      const practise = wordList('practise');
+      const learned = wordList('learned');
+      const row = (w: ReturnType<typeof wordList>[number]) => {
+        const li = wordChip(w.en);
+        li.append(
+          h('span', { class: 'esl-word-q' }, w.why === 'spelling' && w.typed ? `You wrote “${w.typed}”` : w.question),
+          h('button', {
+            class: 'esl-forget',
+            type: 'button',
+            'aria-label': `Remove ${w.en}`,
+            onclick: () => {
+              forgetWord(w.key);
+              li.remove();
+            },
+            html: icon('close'),
+          }),
+        );
+        return li;
+      };
+      const ids = revisionIds();
+      const sheet = this.sheet(eslLabel('words').tr ? `My words · ${eslLabel('words').tr}` : 'My words', [
+        h('p', { class: 'flavor' }, practise.length || learned.length ? 'Words you missed or misspelt wait here to practise. Spell a word right twice and it is learned.' : 'No words yet. Play a dive with ESL help on, and the words you miss or misspell are kept here.'),
+        practise.length ? h('h3', { class: 'setting-h' }, bilingual('practise'), ` (${practise.length})`) : null,
+        practise.length ? h('ul', { class: 'esl-words esl-list' }, ...practise.slice(0, 120).map(row)) : null,
+        learned.length ? h('h3', { class: 'setting-h' }, bilingual('learned'), ` (${learned.length})`) : null,
+        learned.length ? h('ul', { class: 'esl-words esl-list' }, ...learned.slice(0, 120).map(row)) : null,
+      ], {
+        actions: [
+          practise.length ? h('button', { class: 'btn primary', type: 'button', onclick: () => (sheet.close(true), this.openDrill()) }, 'Spelling practice') : null,
+          ids.length ? h('button', { class: 'btn ghost', type: 'button', onclick: () => (sheet.close(true), void this.beginWordDive(ids)) }, 'Revision dive') : null,
+        ].filter((b): b is HTMLButtonElement => !!b),
+      });
+    });
+  }
+
+  /** Spelling practice: hear a word (and read it in your language), then write it in English. */
+  private openDrill() {
+    const list = wordList('practise').slice(0, 10);
+    if (!list.length) return;
+    let i = 0;
+    const body = h('div', { class: 'esl-drill' });
+    const sheet = this.sheet('Spelling practice', [body], { onClose: () => window.speechSynthesis?.cancel?.() });
+    const show = () => {
+      const w = list[i];
+      if (!w) {
+        body.replaceChildren(h('p', { class: 'esl-drill-done' }, 'All done! Well practised.'), h('button', { class: 'btn primary', type: 'button', onclick: () => (sheet.close(true), this.openWords()) }, 'Back to my words'));
+        return;
+      }
+      const tr = translateWord(w.en);
+      const input = h('input', { class: 'answer', type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', 'aria-label': 'Write the word in English', placeholder: 'Write it in English…' }) as HTMLInputElement;
+      const fb = h('p', { class: 'feedback', 'aria-live': 'polite' });
+      const next = h('button', { class: 'btn primary', type: 'button', hidden: true, onclick: () => ((i += 1), show()) }, i + 1 < list.length ? 'Next word' : 'Finish');
+      const form = h('form', { class: 'answer-form', autocomplete: 'off' }, input, h('button', { class: 'btn primary', type: 'submit' }, 'Check'));
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!input.value.trim() || input.disabled) return;
+        const v = drillCheck(w.en, input.value);
+        drillWord(w.key, v === 'right');
+        fb.replaceChildren(
+          v === 'right' ? 'Correct! ' : v === 'close' ? 'Very close. The spelling is ' : 'Not quite. The word is ',
+          v === 'right' ? '' : h('span', { class: 'spelt' }, w.en),
+          v === 'right' ? '' : '.',
+        );
+        if (v !== 'right') speak(w.en);
+        input.disabled = true;
+        next.hidden = false;
+        next.focus();
+      });
+      body.replaceChildren(
+        ...([
+        h('p', { class: 'kicker' }, `Word ${i + 1} of ${list.length}`),
+        h('p', { class: 'esl-drill-q' }, w.question),
+        tr ? h('p', { class: 'esl-drill-tr', lang: eslHtmlLang() }, tr) : null,
+        h('div', { class: 'esl-drill-hear' }, hearButton(w.en) ?? h('span', {}, `It has ${w.en.replace(/[^a-z]/gi, '').length} letters and begins with ${w.en[0].toUpperCase()}.`)),
+        form,
+        fb,
+        next,
+        ] as Array<HTMLElement | null>).filter((x): x is HTMLElement => !!x),
+      );
+      input.focus();
+      speak(w.en);
+    };
+    show();
+  }
+
+  /** A revision dive: a practice dive over the questions whose words are still being practised. */
+  private async beginWordDive(ids: string[]): Promise<void> {
+    void this.sound.start();
+    this.sound.click();
+    const today = this.dailyRecord();
+    await this.topics.ensure(ids);
+    // Today's own unfinished dive is never given away.
+    const ask = ids.filter((id) => this.bank.byId.has(id) && (today.finished || !today.promptIds.includes(this.topics.sameAs(id))));
+    if (!ask.length) {
+      this.toast('Those questions are not here right now. Try again later.');
+      return;
+    }
+    this.diveTopics = null;
+    this.rec = {
+      day: this.today,
+      date: localDateKey(new Date()),
+      omen: 'still',
+      promptIds: ask.slice(0, PROMPTS_PER_DAY),
+      answers: [],
+      sanity: SANITY.start,
+      finished: false,
+      active: null,
+      practice: true,
+    };
+    await this.plunge();
   }
 }
 

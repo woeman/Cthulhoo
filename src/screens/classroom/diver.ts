@@ -3,6 +3,10 @@
 // in a blitz), and reading how they and the class did once the answers surface.
 
 import { lenientRemark } from '../../game/lenient';
+import { eslLabel, eslOn, eslSpellLine, eslSpellNote, gentleMatch, loadGlossary, noteWord } from '../../game/esl';
+import { matchAnswer } from '../../game/matcher';
+import type { PromptDef } from '../../game/types';
+import { bilingual, micButton, othersBlock, spellNote, wordBankBlock } from '../../ui/esl';
 import { filedUnder } from '../../game/packs';
 import { pickLine } from '../../game/theme';
 import type { Leniency } from '../../game/types';
@@ -151,6 +155,10 @@ export class DiverAskScene extends Scene {
   private flavor: HTMLElement | null;
   private english: HTMLElement;
   private qnote: HTMLElement | null = null;
+  /** ESL help: the question whole, answers and all, when it can be had on this phone. */
+  private full: PromptDef | null = null;
+  /** ESL help: a spelling read gently, sent as the answer it is close to. */
+  private gentle: { input: string; answer: string } | null = null;
 
   constructor(
     ctx: Ctx,
@@ -224,6 +232,7 @@ export class DiverAskScene extends Scene {
       this.parts.tries,
     );
     this.el = h('div', { class: `sc-scene sc-candle-scene cv-ask${this.blitz ? ' is-blitz' : ''}`, 'aria-labelledby': qid }, plate);
+    if (eslOn()) void this.eslTools(plate, prompt.id);
     this.parts.form.addEventListener('submit', (e) => {
       e.preventDefault();
       this.submit();
@@ -260,12 +269,49 @@ export class DiverAskScene extends Scene {
     }
   }
 
+  /** ESL help on a class phone: the speak button, and the word bank once the question is here whole. */
+  private async eslTools(plate: HTMLElement, id: string) {
+    const tools = h('div', { class: 'esl-tools' });
+    const mic = micButton(
+      this.parts.input,
+      (heard) => {
+        const full = this.full;
+        const pick = full ? (heard.find((t) => matchAnswer(full, t).kind === 'accept') ?? heard.find((t) => gentleMatch(full, t))) : null;
+        if (!pick) return false;
+        this.parts.input.value = pick;
+        this.submit();
+        return true;
+      },
+      (msg) => this.note(msg),
+    );
+    if (mic) tools.append(mic);
+    plate.insertBefore(tools, this.parts.feedback);
+    try {
+      await Promise.all([loadGlossary(), this.env.topics?.ensure([id])]);
+    } catch {
+      return;
+    }
+    if (this.gone) return;
+    this.full = this.env.byId.get(id) ?? null;
+    const bank = this.full ? wordBankBlock(this.full, String(this.view.n), { focusBack: () => this.parts.input.focus() }) : null;
+    if (bank) tools.append(bank);
+  }
+
   private submit() {
     if (this.locked || this.pending || (!this.blitz && this.sealed.length)) return;
-    const text = this.parts.input.value.trim();
+    let text = this.parts.input.value.trim();
     if (!text) {
       this.parts.input.focus();
       return;
+    }
+    // ESL help: a spelling close enough to one answer, and to nothing wrong, is sent as that answer.
+    this.gentle = null;
+    if (eslOn() && this.full && matchAnswer(this.full, text).kind === 'reject') {
+      const g = gentleMatch(this.full, text);
+      if (g) {
+        this.gentle = { input: text, answer: g.answer };
+        text = g.answer;
+      }
     }
     if (!this.actions.say(text)) {
       this.note(this.w?.lineLost ?? 'The line to the surface is lost. Say it again when it comes back.');
@@ -333,6 +379,12 @@ export class DiverAskScene extends Scene {
     if (this.sealed.includes(answer)) return;
     this.sealed.push(answer);
     const w = this.w;
+    // ESL help: a gently read spelling is shown right, in plain words, and kept to practise.
+    const gentle = this.gentle && this.gentle.answer === answer ? this.gentle : null;
+    if (gentle) input = gentle.input;
+    const slip = say && eslOn() ? (gentle ?? (!sameWords(input, answer) && this.full && matchAnswer(this.full, input).kind === 'accept' && keyDiffers(input, answer) ? { input, answer } : null)) : null;
+    const spell = slip ? spellNote(eslSpellLine(answer, `${this.view.prompt?.id ?? ''}|${slip.input}`), eslSpellNote()) : null;
+    if (say && eslOn() && this.view.prompt) noteWord({ en: answer, promptId: this.view.prompt.id, question: this.view.prompt.text, why: gentle ? 'spelling' : 'said', ...(gentle ? { typed: gentle.input } : {}) });
     const style = this.view.you?.table ? tableStyle(this.view.you.table) : '--sitter: var(--color-glow)';
     // A borderline answer the deep let through: this diver is told so, on their own screen and no other.
     const stretch = lenient ? lenientRemark(this.env.theme.lenient.lines, lenient, this.view.prompt?.id ?? '') : null;
@@ -343,6 +395,7 @@ export class DiverAskScene extends Scene {
         h('span', { class: 'sc-sealed-hand', html: handSvg() }),
         h('p', { class: 'sc-sealed-line' }, h('span', langAttr(), w?.sealed ?? 'Sealed: '), h('q', {}, answer), w ? (sameWords(input, answer) ? '' : w.from(input)) : '.'),
         stretch ? lenientNode('p', 'sc-sealed-lenient', stretch) : null,
+        spell,
         h('p', { class: 'sc-sealed-sub', ...langAttr() }, this.clock.isOut ? (w?.outSurfacing ?? 'The candle is out. The answers are surfacing.') : (w?.staysSealed ?? 'It stays sealed until the candle is out.')),
       );
       this.parts.input.blur();
@@ -357,6 +410,7 @@ export class DiverAskScene extends Scene {
       fb.textContent = '';
       fb.append(h('span', { class: 'cv-took' }, h('span', langAttr(), w?.sealed ?? 'Sealed: '), h('q', {}, answer), sameWords(input, answer) ? (w ? '' : '.') : (w?.from(input) ?? `, from “${input}”.`)));
       if (stretch) fb.append(' ', lenientNode('span', 'cv-lenient', stretch));
+      if (spell) fb.append(spell);
       this.parts.input.value = '';
       if (say) {
         this.env.announce(w ? `${w.sealed}${answer}。${w.countSealed(this.sealed.length)}` : `Sealed: ${answer}. ${stretch ? `${stretch.text} ` : ''}${plural(this.sealed.length, 'answer')} so far.`);
@@ -474,6 +528,36 @@ function deepestBoard(view: ClassView, gains: boolean, marks?: (id: string) => H
   return classStandings(rows, { you: you?.id, gains, tables: !!view.config.tables, ...(marks ? { marks } : {}) });
 }
 
+/** Whether two spellings are more than a case or spacing apart (a slip the deep forgave). */
+function keyDiffers(a: string, b: string): boolean {
+  return a.toLowerCase().replace(/[^a-z0-9]/g, '') !== b.toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+
+/**
+ * ESL help: the words the class gave that this diver did not, to read and hear.
+ * When the diver gave nothing, the commonest go on their word list to practise.
+ */
+function classWords(rows: ClassAnswerRow[], mine: string[], prompt?: { id: string; text: string }): HTMLElement | null {
+  const said = new Set(mine);
+  const others = [...rows]
+    .filter((r) => !said.has(r.answer))
+    .sort((a, b) => b.voices - a.voices || a.tier - b.tier)
+    .slice(0, 6)
+    .map((r) => r.answer);
+  if (prompt && !mine.length) for (const en of others.slice(0, 3)) noteWord({ en, promptId: prompt.id, question: prompt.text, why: 'missed' });
+  const l = eslLabel('others');
+  const block = othersBlock(others, bilingual('others'));
+  if (block) {
+    block.setAttribute('aria-label', l.en);
+    // The translations may still be on their way.
+    void loadGlossary().then(() => {
+      const fresh = block.isConnected ? othersBlock(others, bilingual('others')) : null;
+      if (fresh) block.replaceWith(fresh);
+    });
+  }
+  return block;
+}
+
 export class DiverRevealScene extends Scene {
   readonly key: string;
 
@@ -533,6 +617,7 @@ export class DiverRevealScene extends Scene {
             answerList(theme, rows, { given: result?.given, bout: !!bout }),
           )
         : null,
+      !bout && eslOn() ? classWords(rows, gave.map((a) => a.answer), result?.prompt) : null,
       result?.unsaid.length ? h('section', { class: 'sc-unsaid', ...(w ? { lang: htmlLang() } : {}) }, h('h3', { class: 'sc-h sc-unsaid-k' }, w?.deepKnew ?? 'What the deep knew'), h('p', { class: 'sc-unsaid-sub' }, bout ? 'The rarest answers nobody named.' : (w?.nobodyGave ?? 'The rarest answers nobody gave.')), unsaidList(theme, result.unsaid)) : null,
       tables ? h('section', { class: 'plate cv-board', 'aria-label': 'The tables' }, h('h3', { class: 'sc-h', ...langAttr() }, words()?.tables ?? 'The tables'), tableBoard(tableRows(view, result?.tables), { you: view.you?.table, gains: true, ...(bout ? { marks: (t: number) => lit((s) => s.table === t) } : {}) })) : null,
       h('section', { class: 'plate cv-board', 'aria-label': 'The deepest divers' }, h('h3', { class: 'sc-h', ...langAttr() }, words()?.deepest ?? 'The deepest'), deepestBoard(view, true, bout && !tables ? (id: string) => lit((s) => s.id === id) : undefined)),

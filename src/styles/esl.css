@@ -1,0 +1,257 @@
+/* ESL help (opt-in): the word bank, the speak button, the words others gave and
+   the word list. Plain and readable first: these are for students reading a
+   second language, so the words sit upright in the text face, not in caps. */
+
+.esl-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.esl-tools > .esl-bank {
+  flex: 1 1 14rem;
+}
+
+.esl-mic,
+.esl-bank-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 44px;
+  padding-inline: var(--space-2);
+}
+
+.esl-mic.is-on {
+  color: var(--color-glow);
+  border-color: var(--color-glow);
+  animation: esl-listen 1.2s var(--ease-drift, ease-in-out) infinite alternate;
+}
+
+@keyframes esl-listen {
+  from {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-glow) 40%, transparent);
+  }
+  to {
+    box-shadow: 0 0 0 6px color-mix(in oklab, var(--color-glow) 0%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .esl-mic.is-on {
+    animation: none;
+  }
+}
+
+.esl-tr {
+  color: var(--color-ink-muted);
+  font-style: normal;
+}
+
+.esl-label {
+  font-family: var(--font-text);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.esl-bank-open {
+  padding: var(--space-2) var(--space-3);
+  border: 1px dotted var(--color-rule-soft);
+  border-radius: var(--radius-hair, 2px);
+  text-align: left;
+}
+
+.esl-bank-k,
+.esl-others-k {
+  margin: 0 0 var(--space-1);
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.esl-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.esl-word {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  padding: 0.15em 0.2em 0.15em 0.55em;
+  border: 1px solid var(--color-rule-soft);
+  border-radius: 999px;
+  font-family: var(--font-text);
+  font-size: var(--step-0);
+  line-height: 1.3;
+  background: color-mix(in oklab, var(--color-ground) 70%, transparent);
+}
+
+.esl-en {
+  color: var(--color-ink);
+}
+
+.esl-word .esl-tr {
+  font-size: 0.92em;
+}
+
+.esl-hear {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin: -4px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-glow);
+  cursor: pointer;
+}
+
+.esl-hear:hover,
+.esl-hear:focus-visible {
+  background: color-mix(in oklab, var(--color-glow) 16%, transparent);
+}
+
+.esl-hear:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.esl-others {
+  margin: var(--space-2) auto 0;
+  max-width: 30rem;
+  padding: var(--space-2) var(--space-3);
+  border-top: 1px dotted var(--color-rule-soft);
+  text-align: left;
+}
+
+.esl-others .esl-words {
+  justify-content: flex-start;
+}
+
+.reveal-screen .esl-spell,
+.esl-spell {
+  font-style: normal;
+}
+
+.esl-spell .esl-hear {
+  vertical-align: middle;
+}
+
+.esl-echo-tr {
+  margin: calc(-1 * var(--space-2)) auto 0;
+  font-size: var(--step-0);
+  color: var(--color-ink-muted);
+}
+
+.reveal-screen .answer-row .echo .esl-hear {
+  margin-left: 0.2em;
+  vertical-align: middle;
+}
+
+/* The word list in Settings. */
+.setting-h {
+  margin: var(--space-4) 0 var(--space-1);
+  font-family: var(--font-display-caps);
+  font-size: var(--step--1);
+  letter-spacing: var(--tracking-caps);
+  color: var(--color-ink-muted);
+}
+
+.esl-lang-pick {
+  min-height: 40px;
+  font: inherit;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  border: 1px solid var(--color-rule);
+}
+
+.esl-list {
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+
+.esl-list .esl-word {
+  border-radius: var(--radius-hair, 2px);
+  justify-content: flex-start;
+}
+
+.esl-word-q {
+  flex: 1 1 100%;
+  order: 5;
+  font-size: var(--step--1);
+  color: var(--color-ink-muted);
+}
+
+.esl-forget {
+  margin-left: auto;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink-muted);
+  cursor: pointer;
+}
+
+.esl-forget svg {
+  width: 100%;
+  height: 100%;
+}
+
+.esl-drill {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.esl-drill-q {
+  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+.esl-drill-tr {
+  margin: 0;
+  font-size: var(--step-2);
+  color: var(--color-ink);
+}
+
+.esl-drill-hear .esl-hear {
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--color-rule);
+}
+
+.esl-drill-hear .esl-hear svg {
+  width: 26px;
+  height: 26px;
+}
+
+.esl-drill .spelt {
+  color: var(--color-glow);
+}
+
+/* The class join form's tick-box. */
+.cv-esl {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.cv-esl-box {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.cv-esl-tr {
+  color: var(--color-ink-muted);
+}
