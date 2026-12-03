@@ -4,15 +4,15 @@ flavor: The shop offers a refund, a repair or a replacement. The deep offers no 
 rules: Any remedy or right a shopper can ask for under Australian Consumer Law, or a word to do with it.
 section: Contracts
 ---
-1 Refund | Money back | Full refund | Your money back
-1 Replacement | Replace it | Swap | Exchange | New one
-1 Repair | Fix it | Get it fixed | Repairs
+1 Refund | Money back | Full refund | Your money back | Return it | Return | Money
+1 Replacement | Replace it | Swap | Exchange | New one | Swap it | Repair or replace
+1 Repair | Fix it | Get it fixed | Repairs | Free repair | Free repairs
 1 Warranty | Guarantee | Consumer guarantee | Consumer guarantees
 1 Receipt | Proof of purchase
 1 Store credit | Credit note | Voucher | Gift card
 2 Australian Consumer Law | ACL | Consumer law :: The Australian Consumer Law, since 2011, gives automatic guarantees that a product works, whatever the shop's sign says.
 2 Compensation | Damages
-2 Manager | Speak to the manager | Complaint | Make a complaint
+2 Manager | Speak to the manager | Complaint | Make a complaint | Talk to the manager | Ask for the manager | An apology | Apology
 2 Discount | Partial refund | Price reduction
 2 ACCC | Fair Trading | Consumer Affairs | NSW Fair Trading | Consumer Affairs Victoria
 2 Extended warranty

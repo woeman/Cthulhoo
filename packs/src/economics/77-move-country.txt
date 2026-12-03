@@ -13,10 +13,10 @@ section: People
 2 Refugee | Asylum | Persecution | Escape danger | Fleeing persecution | Seeking asylum
 2 Adventure | Travel | See the world | Working holiday | Gap year | Backpacking
 2 Retirement | Retire | Retire overseas
-2 Healthcare | Better healthcare | Medical treatment
-2 Freedom | Democracy | Free speech | Religious freedom | Escape a dictator
+2 Healthcare | Better healthcare | Medical treatment | Health
+2 Freedom | Democracy | Free speech | Religious freedom | Escape a dictator | Religion | Politics
 2 Natural disasters | Drought | Floods | Earthquake | Famine | Climate change
-2 Cheaper living | Lower cost of living | Cheaper houses | Cheaper rent | Housing
+2 Cheaper living | Lower cost of living | Cheaper houses | Cheaper rent | Housing | Cheaper | Cost of living
 2 Transfer | Work transfer | Company transfer | Posting | Diplomat | Military posting
 2 Culture | Learn a language | New culture | Heritage | Return home | Roots
 2 Business | Start a business | Opportunity | Opportunities
@@ -30,7 +30,7 @@ section: People
 2 Visa | Skilled visa | Permanent residency | Citizenship
 2 Ten Pound Poms | Assisted passage | £10 Pom :: After WWII, more than a million Britons moved to Australia under the assisted passage scheme, paying just £10 for the voyage.
 2 Racism | Discrimination | Equality
-3 Chain migration | Following friends | Community
+3 Chain migration | Following friends | Community | Friends
 3 Remittances | Send money home :: Remittances, money migrants send home, add up to more than foreign aid for many poorer countries.
 6 Brain drain | Human capital flight :: "Brain drain" was coined in 1963 by Britain's Royal Society for the scientists leaving the UK; the opposite is "brain gain".
 x Holiday | Tourism | Plane | Airport | Passport :: That's the trip. Name a reason to move for good.
