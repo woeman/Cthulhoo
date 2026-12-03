@@ -1,0 +1,154 @@
+id: dutch-companies
+text: Name a company from the Netherlands.
+category: misc
+flavor: The dykes hold back the sea for now. Behind them, merchants still count coins by candlelight.
+rules: Any company founded or headquartered in the Netherlands, past or present, by its name or a famous brand of its own.
+---
+1 Philips | Phillips | Philips Electronics | Royal Philips | Phillips Electronics
+1 Shell | Royal Dutch Shell | Royal Dutch Petroleum
+1 Heineken | Heiniken | Heinekin | Hieneken
+1 KLM | Royal Dutch Airlines | KLM Royal Dutch Airlines
+1 ING | ING Bank | ING Direct | ING Group
+1 Unilever | Unilever NV
+1 Booking.com | Booking | Booking dot com
+1 Dutch East India Company | VOC | Vereenigde Oostindische Compagnie | East India Company Dutch
+2 ASML
+2 Albert Heijn | Albert Hein | AH | Ahold | Ahold Delhaize
+2 Rabobank | Rabo | Rabo Bank
+2 ABN AMRO | ABN Amro | ABN
+2 Aegon
+2 NN Group | Nationale-Nederlanden
+2 Akzo Nobel | AkzoNobel | Akzo
+2 DSM | DSM-Firmenich
+2 TomTom | Tom Tom
+2 Bugaboo
+2 Gazelle | Gazelle bikes
+2 Batavus
+2 Sparta
+2 VanMoof | Van Moof
+2 Cortina | Cortina bikes
+2 Grolsch
+2 Amstel
+2 Bavaria | Swinkels
+2 Hertog Jan
+2 Bols | Lucas Bols
+2 Ketel One | Nolet
+2 Douwe Egberts | Douwe Egbert
+2 Verkade
+2 Droste
+2 Van Houten
+2 Tony's Chocolonely | Tonys Chocolonely | Tony's
+2 Venz
+2 De Ruijter
+2 Calvé | Calve
+2 Unox
+2 Conimex
+2 Duyvis
+2 Lassie
+2 Hollandia | FrieslandCampina | Friesland Campina | Campina
+2 Frico
+2 Beemster
+2 Old Amsterdam
+2 Leerdammer
+2 Mentos | Van Melle
+2 Fruittella
+2 Red Band | Redband
+2 Peijnenburg
+2 Bolletje
+2 Hema | HEMA
+2 Blokker
+2 Action
+2 Jumbo | Jumbo supermarket
+2 Kruidvat
+2 Etos
+2 De Bijenkorf | Bijenkorf
+3 V&D | Vroom & Dreesmann
+3 C&A
+3 G-Star | G-Star Raw | GStar
+3 Scotch & Soda | Scotch and Soda
+3 Mexx
+3 Suitsupply | Suit Supply
+3 Hunkemöller | Hunkemoller
+3 WE Fashion
+3 Zeeman
+3 Coolblue
+3 Bol.com | Bol
+3 Adyen
+3 Mollie
+3 Elastic
+3 Takeaway.com | Thuisbezorgd | Just Eat Takeaway
+3 Picnic
+3 Guerrilla Games | Guerrilla
+3 Nixxes
+3 Vlambeer
+3 Endemol | Endemol Shine
+3 Talpa
+3 ID&T
+3 Spinnin' Records | Spinnin Records
+3 Armada Music | Armada
+3 Wolters Kluwer
+3 Elsevier
+3 Brill
+3 TNT | TNT Post | PostNL
+3 NS | Nederlandse Spoorwegen | Dutch Railways
+3 Transavia
+3 Martinair
+3 Fokker
+3 Spyker
+3 DAF | DAF Trucks
+3 VDL | VDL Groep
+3 Damen | Damen Shipyards
+3 Royal Huisman
+3 Feadship
+3 Heerema
+3 Boskalis
+3 Van Oord
+3 Fugro
+3 SBM Offshore
+3 Vopak
+3 Randstad
+3 Prosus
+3 NXP | NXP Semiconductors
+3 ASM International
+3 BE Semiconductor | Besi
+3 Signify | Philips Lighting
+3 Stellantis
+3~ Airbus | Airbus SE :: Legally registered in Leiden, though it is run from Toulouse. The deep lets it through.
+3 Corendon
+3 Center Parcs
+3 Efteling
+3 Royal Delft | De Porceleyne Fles
+3 Royal Leerdam
+3 Gispen
+3 Moooi
+3 Leolux
+3 Auping
+3 Rituals
+3~ Tommy Hilfiger :: An American label, though its global base is in Amsterdam. The deep lets it through.
+3 Fairphone
+3 Lightyear
+3 Tikkie
+3 Bunq | bunq
+3 Triodos | Triodos Bank
+3 SNS Bank | SNS
+3 Van Lanschot
+3 Euronext
+3 Aalberts
+3 Heijmans
+3 BAM | Royal BAM
+3 Ballast Nedam
+3 Gasunie
+3 Eneco
+3 Essent
+3 KPN
+3 Ziggo | VodafoneZiggo
+3 Odido | T-Mobile Netherlands
+3 RTL Nederland | RTL
+3 NOS
+3 De Telegraaf | Telegraaf
+3 NRC
+3 De Volkskrant | Volkskrant
+6 Dutch West India Company | WIC | West-Indische Compagnie :: A Dutch trading company chartered in 1621. It founded New Amsterdam, the town that became New York, and bought Manhattan in 1626.
+x Lego | Carlsberg | Maersk :: A Danish company, not a Dutch one.
+x Stroopwafel | Stroopwafels | Hagelslag | Gouda | Edam :: A treat or a cheese, not a company. Who makes it?
+x Netherlands | Holland | Amsterdam | Tulips | Windmill | Clogs :: A place or a thing. Which company?

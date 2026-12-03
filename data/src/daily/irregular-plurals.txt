@@ -1,0 +1,199 @@
+id: irregular-plurals
+text: Name a noun with an irregular plural, like mouse and mice.
+category: language
+flavor: One fish, many fish. One kraken is plenty, and nobody has ever needed the plural.
+rules: Any English noun whose plural is not made by simply adding -s or -es. Give the singular or the plural.
+---
+1 Mouse | Mice | Mouses | Mise
+1 Child | Children | Childs | Childen | Chidren
+1 Tooth | Teeth | Tooths | Teath
+1 Foot | Feet | Foots | Feat
+1 Goose | Geese | Gooses | Geeze | Geece
+1 Man | Men | Mans
+1 Woman | Women | Womans | Wimmin | Womens
+1 Person | People | Peeple | Peopel
+1 Sheep | Sheeps
+1 Fish | Fishes | Fishs
+1 Deer | Deers | Dear
+1 Ox | Oxen | Oxes | Oxe
+1 Cactus | Cacti | Cactuses | Cactii | Kacti
+2 Louse | Lice | Lices
+2 Knife | Knives | Knifes | Knifs
+2 Wife | Wives | Wifes
+2 Life | Lives | Lifes
+2 Leaf | Leaves | Leafs | Leeves
+2 Wolf | Wolves | Wolfs | Wolfes
+2 Half | Halves | Halfs
+2 Calf | Calves | Calfs
+2 Loaf | Loaves | Loafs
+2 Elf | Elves | Elfs
+2 Shelf | Shelves | Shelfs
+2 Thief | Thieves | Thiefs | Theives
+2 Self | Selves | Selfs
+2 Scarf | Scarves | Scarfs
+2 Hoof | Hooves | Hoofs
+2 Dwarf | Dwarves | Dwarfs
+2 Wharf | Wharves | Wharfs
+2 Sheaf | Sheaves
+2 Moose | Mooses | Meese
+2 Fungus | Fungi | Funguses | Fungii
+2 Octopus | Octopi | Octopuses | Octopusses | Octopodes
+2 Nucleus | Nuclei
+2 Radius | Radii | Radiuses
+2 Stimulus | Stimuli
+2 Alumnus | Alumni | Alumna | Alumnae
+2 Syllabus | Syllabi | Syllabuses
+2 Focus | Foci | Focuses
+2 Bacterium | Bacteria
+2 Medium | Media | Mediums
+2 Datum | Data
+2 Curriculum | Curricula | Curriculums
+2 Millennium | Millennia | Millenniums | Millenium | Millenia
+2 Memorandum | Memoranda
+2 Stadium | Stadia | Stadiums
+2 Aquarium | Aquaria | Aquariums
+2 Criterion | Criteria
+2 Phenomenon | Phenomena | Phenomenons
+2 Crisis | Crises
+2 Analysis | Analyses
+2 Thesis | Theses
+2 Hypothesis | Hypotheses
+2 Oasis | Oases
+2 Axis | Axes
+2 Basis | Bases
+2 Diagnosis | Diagnoses
+2 Parenthesis | Parentheses
+2 Appendix | Appendices | Appendixes
+2 Index | Indices | Indexes
+2 Matrix | Matrices | Matrixes
+2 Vertex | Vertices | Vertexes
+2 Vortex | Vortices | Vortexes
+2 Antenna | Antennae | Antennas
+2 Larva | Larvae
+2 Formula | Formulae | Formulas
+2 Vertebra | Vertebrae
+2 Nebula | Nebulae | Nebulas
+2 Alga | Algae
+2 Die | Dice
+2 Penny | Pence
+2 Salmon | Salmons
+2 Trout | Trouts
+2 Cod | Cods
+2 Tuna | Tunas
+2 Bison | Bisons
+2 Buffalo | Buffaloes | Buffalos
+2 Aircraft | Aircrafts
+2 Spacecraft | Spacecrafts | Hovercraft
+2 Species | Specie
+2 Series
+2 Offspring | Offsprings
+2 Swine
+2 Squid | Squids
+2 Shrimp | Shrimps
+2 Fruit | Fruits
+2 Passer-by | Passers-by | Passerby | Passersby
+2 Mother-in-law | Mothers-in-law | Father-in-law | Fathers-in-law | Son-in-law | Sons-in-law
+2 Runner-up | Runners-up
+2 Attorney general | Attorneys general
+2 Court martial | Courts martial
+2 Grouse
+2 Elk | Elks
+2 Reindeer | Reindeers
+2 Barracks
+2 Headquarters
+2 Crossroads
+2 Gallows
+3 Cherub | Cherubim | Cherubs
+3 Seraph | Seraphim | Seraphs
+3 Kibbutz | Kibbutzim
+3 Genus | Genera
+3 Corpus | Corpora
+3 Opus | Opera | Opuses
+3 Viscus | Viscera
+3 Phylum | Phyla
+3 Ovum | Ova
+3 Ganglion | Ganglia
+3 Automaton | Automata | Automatons
+3 Polyhedron | Polyhedra | Polyhedrons
+3 Mitochondrion | Mitochondria
+3 Schema | Schemata | Schemas
+3 Stigma | Stigmata | Stigmas
+3 Lemma | Lemmata | Lemmas
+3 Stoma | Stomata
+3 Ellipsis | Ellipses
+3 Synopsis | Synopses
+3 Neurosis | Neuroses
+3 Prognosis | Prognoses
+3 Emphasis | Emphases
+3 Nemesis | Nemeses
+3 Apex | Apices | Apexes
+3 Codex | Codices
+3 Cortex | Cortices | Cortexes
+3 Helix | Helices | Helixes
+3 Simplex | Simplices
+3 Radix | Radices
+3 Larynx | Larynges | Larynxes
+3 Pharynx | Pharynges
+3 Phalanx | Phalanges | Phalanxes
+3 Sphinx | Sphinges | Sphinxes
+3 Minutia | Minutiae
+3 Vita | Vitae | Curriculum vitae | Curricula vitae
+3 Persona | Personae | Personas
+3 Supernova | Supernovae | Supernovas
+3 Hippopotamus | Hippopotami | Hippopotamuses
+3 Rhinoceros | Rhinoceroses | Rhinocerotes
+3 Terminus | Termini
+3 Locus | Loci
+3 Fulcrum | Fulcra
+3 Addendum | Addenda
+3 Erratum | Errata
+3 Referendum | Referenda | Referendums
+3 Symposium | Symposia
+3 Consortium | Consortia
+3 Maximum | Maxima | Maximums
+3 Minimum | Minima | Minimums
+3 Quantum | Quanta
+3 Spectrum | Spectra | Spectrums
+3 Momentum | Momenta
+3 Ultimatum | Ultimata | Ultimatums
+3 Cello | Celli | Cellos
+3 Libretto | Libretti | Librettos
+3 Graffito | Graffiti
+3 Paparazzo | Paparazzi
+3 Concerto | Concerti | Concertos
+3 Tempo | Tempi | Tempos
+3 Virtuoso | Virtuosi | Virtuosos
+3 Bureau | Bureaux | Bureaus
+3 Chateau | Châteaux | Chateaux | Château
+3 Gateau | Gateaux | Gâteau | Gâteaux
+3 Plateau | Plateaux | Plateaus
+3 Tableau | Tableaux
+3 Beau | Beaux | Beaus
+3 Faux pas
+3 Corps
+3 Chassis
+3 Rendezvous
+3 Matzah | Matzot | Matzos
+3 Inuk | Inuit
+3 Brother-in-arms | Brothers-in-arms
+3 Lady-in-waiting | Ladies-in-waiting
+3 Man-of-war | Men-of-war
+3 Hanger-on | Hangers-on
+3 Titmouse | Titmice
+3 Dormouse | Dormice
+3 Woodlouse | Woodlice
+3 Grandchild | Grandchildren
+3+ Fireman / Firemen | Policeman / Policemen
+3 Snowman | Snowmen
+3 Gentleman | Gentlemen
+3 Chairman | Chairmen
+3 Postman | Postmen
+3 Bacillus | Bacilli
+3 Cumulus | Cumuli
+3 Stratum | Strata
+3 Desideratum | Desiderata
+3 Brethren
+3 Aurochs
+6 Kine :: The old plural of cow, from Old English cy with an extra -n added on top, the same doubling that turned childer into children.
+x Dog | Cat | Car | Book | Box | Bus :: That one just adds -s or -es. No surprises.
+x Scissors | Trousers | Pants | Glasses | Jeans :: Only ever plural, so there is no singular to change.

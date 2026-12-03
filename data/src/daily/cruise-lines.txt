@@ -1,0 +1,98 @@
+id: cruise-lines
+text: Name a cruise line.
+category: misc
+flavor: Buffet at seven, a show at nine, and at midnight the lights go on, one deck at a time, far below the hull.
+rules: Any company that runs or ran ocean, river or expedition cruises or passenger liners, past or present, by its name.
+---
+1 Carnival | Carnival Cruise Line | Carnival Cruises | Carnaval
+1 Royal Caribbean | Royal Carribean | Royal Caribean | Royal Caribbean International | RCI
+1 P&O | P&O Cruises | P and O | P&O Australia | Pacific and Orient
+1 Princess | Princess Cruises | Love Boat
+1 Norwegian Cruise Line | NCL | Norwegian | Norweigan Cruise Line
+1 Celebrity | Celebrity Cruises
+1 Disney Cruise Line | Disney Cruises | Disney Cruise
+1 Cunard | Cunard Line | Cunnard
+1 MSC | MSC Cruises
+1 Holland America | Holland America Line | HAL
+2 Viking | Viking Cruises | Viking River Cruises | Viking Ocean
+2 Virgin Voyages | Virgin Cruises
+2 Costa | Costa Cruises | Costa Crociere
+2 Silversea | Silver Sea | Silversea Cruises
+2 Seabourn | Sea Bourne
+2 Regent Seven Seas | Regent | Seven Seas
+2 Oceania | Oceania Cruises
+2 Azamara
+2 Windstar | Windstar Cruises
+2 Hurtigruten | Hurtigruten Coastal Express | Havila
+2 AIDA | AIDA Cruises
+2 TUI Cruises | Mein Schiff
+2 Marella | Marella Cruises | Thomson Cruises
+2 Ponant
+2 Crystal | Crystal Cruises
+2 Scenic | Scenic Cruises | Scenic Tours
+2 APT | Australian Pacific Touring
+2 Uniworld
+2 AmaWaterways | Ama Waterways | AmaWaterway
+2 Avalon | Avalon Waterways
+2 Emerald Cruises | Emerald Waterways
+2 Star Clippers
+2 Lindblad | Lindblad Expeditions | National Geographic Expeditions
+2 Coral Expeditions | Coral Princess
+2 Explora Journeys | Explora
+2 Ritz-Carlton Yacht Collection | Ritz-Carlton Yachts
+2 Saga | Saga Cruises
+2 Fred. Olsen | Fred Olsen | Fred Olsen Cruise Lines
+2 Ambassador Cruise Line | Ambassador
+2 Celestyal | Celestyal Cruises
+2 Dream Cruises
+2 Star Cruises
+2 Resorts World Cruises
+2 Margaritaville at Sea
+2 Pullmantur
+2 Swan Hellenic
+2 Quark Expeditions | Quark
+2 Aurora Expeditions | Aurora
+2 Heritage Expeditions
+2 Atlas Ocean Voyages | Atlas
+3 Hapag-Lloyd Cruises | Hapag Lloyd Cruises
+4 Phoenix Reisen
+4 Plantours
+3 Nicko Cruises | Nicko
+3 Riviera Travel
+3 CroisiEurope | Croisi Europe
+3 Tauck
+3 American Cruise Lines
+3 American Queen Voyages | American Queen
+3 UnCruise | Un-Cruise
+3 Alaskan Dream Cruises
+3 Paul Gauguin | Paul Gauguin Cruises
+3 Aranui | Aranui Cruises
+3 Captain Cook Cruises
+3 Seadream | SeaDream Yacht Club
+3 Sea Cloud | Sea Cloud Cruises
+3 Variety Cruises
+3 Grand Circle | Grand Circle Cruise Line
+4 Peter Deilmann
+4 Mano Cruise
+3 Cordelia Cruises | Cordelia
+4 Astoria Grande
+4 Royal Viking Line | Royal Viking
+4 Sitmar | Sitmar Cruises
+4 Chandris | Chandris Lines
+4 Home Lines
+4 Renaissance Cruises
+4 Premier Cruises | Big Red Boat
+4 Commodore Cruise Line
+4 Royal Cruise Line
+4 Epirotiki
+4 Regency Cruises
+4 Imperial Majesty
+4 Ocean Village
+4 Island Cruises
+3 Peace Boat
+4 White Star Line
+4 Orient Line | Orient Steam Navigation Company
+6 Union-Castle Line | Union Castle :: A British line whose lavender-hulled mail ships sailed every week from Southampton to Cape Town for most of the 1900s, until 1977.
+x Titanic | Queen Mary | Queen Mary 2 | Queen Elizabeth | Pacific Explorer | Icon of the Seas | Oasis of the Seas :: A ship, not the cruise line. Which line runs it?
+x Ferry | Spirit of Tasmania | Manly Ferry | Sealink :: A ferry, not a cruise line.
+x Cruise | Cruise ship | Liner | Ocean liner | Buffet | Cabin | Deck :: A word, not a company.

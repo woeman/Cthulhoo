@@ -1,0 +1,267 @@
+id: famous-ships
+text: Name a famous real ship.
+category: history
+flavor: Hulls of oak and iron rest all around you. Some of the names on their bows are still legible.
+rules: Any real, named ship or boat from history, past or present, but not a fictional one or just a type of vessel.
+---
+1 Titanic | RMS Titanic | The Titanic | Titannic | Titanik
+1 Endeavour | HMS Endeavour | HM Bark Endeavour | Endeavor | Endevour
+1 Mayflower | The Mayflower | Mayflour
+1 HMS Victory | Victory | Nelson's Victory
+1 HMS Bounty | Bounty | The Bounty | Mutiny on the Bounty
+1 Mary Rose | The Mary Rose
+1 Santa María | Santa Maria | Santa Mariah
+1 Queen Mary | RMS Queen Mary | Queen Mary 2 | QM2 | RMS Queen Mary 2
+1 Cutty Sark | The Cutty Sark | Cuttie Sark
+1 HMS Beagle | Beagle | The Beagle
+2 Lusitania | RMS Lusitania
+2 Bismarck | The Bismarck | Battleship Bismarck
+2 Yamato | Battleship Yamato
+2 USS Missouri | Missouri | Mighty Mo
+2 USS Arizona | Arizona
+2 USS Enterprise | Enterprise | Big E
+2 USS Constitution | Old Ironsides | Constitution
+2 HMS Dreadnought | Dreadnought
+2 HMS Hood | Hood
+2 HMAS Sydney | Sydney
+2 HMAS Australia
+2+ Sirius / HMS Sirius | Supply / HMS Supply | Scarborough | Alexander | Lady Penrhyn | Charlotte | Friendship | Prince of Wales | Borrowdale | Fishburn | Golden Grove
+2~ First Fleet :: A whole fleet of eleven ships rather than one, but we will let it sail in.
+2 Golden Hind | Golden Hinde | Pelican
+2+ Niña / Nina | Pinta
+2 Vasa | Wasa | Vasa ship
+2 Batavia | VOC Batavia
+2 Duyfken
+2 Endurance | Shackleton's Endurance
+2 Fram
+2 Terra Nova
+2 Discovery | RRS Discovery | HMS Discovery
+2 Aurora | SY Aurora
+2 Erebus | HMS Erebus
+2 Terror | HMS Terror
+2 Resolution | HMS Resolution
+2 Adventure | HMS Adventure
+2 Investigator | HMS Investigator
+2 Kon-Tiki | Kon Tiki
+2 Ra II | Ra
+2 Calypso
+2 Rainbow Warrior
+2 Arctic Sunrise
+2 Queen Elizabeth 2 | QE2
+2 RMS Queen Elizabeth | Queen Elizabeth
+2 Queen Victoria | MS Queen Victoria
+2 Oasis of the Seas
+2 Icon of the Seas
+2 Wonder of the Seas
+2 Allure of the Seas
+2 Symphony of the Seas
+2 Normandie | SS Normandie
+2 Olympic | RMS Olympic
+2 Britannic | HMHS Britannic
+2 Carpathia | RMS Carpathia
+2 Mauretania | RMS Mauretania
+2 SS Great Britain | Great Britain
+2 SS Great Eastern | Great Eastern
+2 SS Great Western | Great Western
+2 SS United States | United States
+2 Andrea Doria | SS Andrea Doria
+2 Edmund Fitzgerald | SS Edmund Fitzgerald
+2 Exxon Valdez
+2 Ever Given
+2 Costa Concordia
+2 Mary Celeste | Marie Celeste
+2 Flying Cloud
+2 Thermopylae
+2 Sea Witch
+2 Amistad | La Amistad
+2 Mayflower II
+2 Bluenose
+2 USS Monitor | Monitor
+2 CSS Virginia | Merrimack | Merrimac | USS Merrimack
+2 CSS Hunley | H.L. Hunley | Hunley
+2 HMS Warrior | Warrior
+2 HMS Belfast | Belfast
+2 HMS Ark Royal | Ark Royal
+2 HMS Invincible | Invincible
+2 HMS Queen Elizabeth
+2 USS Nimitz | Nimitz
+2 USS Gerald R. Ford | Gerald R Ford | USS Ford
+2 USS Nautilus | Nautilus
+2 USS Indianapolis | Indianapolis
+2 Graf Spee | Admiral Graf Spee
+2 Tirpitz
+2 Scharnhorst
+2 Prinz Eugen
+2 Musashi
+2 Akagi
+2 Kaga
+2 Mikasa
+2 Aurora cruiser | Cruiser Aurora
+2 Potemkin | Battleship Potemkin
+2 Varyag
+2 Kursk
+2 Admiral Kuznetsov | Kuznetsov
+2 Liaoning
+2 Polly Woodside
+2 James Craig
+2 Krait | MV Krait
+2 HMAS Perth | Perth
+2 HMAS Canberra | Canberra
+2 HMAS Vampire | Vampire
+2 HMAS Melbourne | Melbourne
+2 Centaur | AHS Centaur
+2 Loch Ard
+2 Dunbar
+2 SS Yongala | Yongala
+2 Cataraqui
+2 Admella
+2 Ly-ee-Moon
+3 Marigold
+3 Essex | Whaleship Essex
+3 Charles W. Morgan | Charles W Morgan
+3 Matthew | The Matthew
+3+ Victoria / Magellan's Victoria | Trinidad | Concepción / Concepcion
+3 Revenge | HMS Revenge
+3 Ark Raleigh
+3 Henry Grace à Dieu | Great Harry
+3 Great Michael
+3 Sovereign of the Seas
+3 Kronan
+3 Mars | Mars ship
+3 La Belle
+3 Whydah | Whydah Gally
+3 Queen Anne's Revenge
+3 Adventure Galley
+3 Royal Fortune
+3 Fancy
+3 HMS Pandora | Pandora
+3 HMS Guerriere | Guerriere
+3 USS Chesapeake | Chesapeake
+3 HMS Shannon | Shannon
+3 L'Orient | Orient
+3 Bucentaur | Bucintoro
+3 Agamemnon | HMS Agamemnon
+3 Temeraire | HMS Temeraire | Fighting Temeraire
+3 Santísima Trinidad | Santisima Trinidad
+3 Bellerophon | HMS Bellerophon | Billy Ruffian
+3 HMS Challenger | Challenger
+3 HMS Rattlesnake | Rattlesnake
+3 Lady Nelson
+3 Tom Thumb
+3 Norfolk sloop | Norfolk
+3 Cumberland schooner
+3 Success | HMS Success
+3 Buffalo | HMS Buffalo
+3 Zeehaen | Zeehan
+3 Heemskerck | Heemskerk
+3 Leeuwin | Leeuwin ship
+3 Eendracht
+3 Zuytdorp
+3 Vergulde Draeck | Gilt Dragon
+3 Zeewijk
+3 Rose Hill packet
+3 Waratah | SS Waratah
+3 Wahine | TEV Wahine
+3 Mikhail Lermontov
+3 Rainbow Warrior II
+3 MY Steve Irwin | Steve Irwin ship
+3 Aurora Australis | RSV Aurora Australis
+3 Nuyina | RSV Nuyina
+3 Polarstern
+3 Belgica
+3 Gauss
+3 Nimrod
+3 Quest
+3 James Caird
+3 Pourquoi-Pas | Pourquoi Pas
+3 Southern Cross
+3 Morning
+3 Jeannette | USS Jeannette
+3 Vega
+3 Gjøa | Gjoa
+3 St. Roch | St Roch
+3 Polaris
+3 Hesperus
+3 Half Moon | Halve Maen
+3 Dove
+3 Susan Constant
+3 Godspeed
+3 Speedwell
+3 Griffon | Le Griffon
+3 Clermont
+3 Savannah | SS Savannah
+3 Royal William
+3 Britannia | HMY Britannia | Royal Yacht Britannia
+3 Victoria and Albert | HMY Victoria and Albert
+3 Shtandart
+3 Amerigo Vespucci
+3 Sea Cloud
+3 Sedov
+3 Kruzenshtern
+3 Gorch Fock
+3 Esmeralda
+3 Juan Sebastián de Elcano | Juan Sebastian de Elcano
+3 Eagle | USCGC Eagle
+3 Star of India
+3 Balclutha
+3 Passat
+3 Pommern
+3 Peking
+3 Moshulu
+3 Glenlee
+3 Wavertree
+3 Falls of Clyde
+3 Joseph Conrad
+3 Duchesse Anne
+3 Statsraad Lehmkuhl
+3 Christian Radich
+3 Danmark
+3 Cuauhtémoc | Cuauhtemoc
+3 Libertad
+3 Dar Pomorza
+3 Dar Młodzieży
+3 Mircea
+3 Nippon Maru
+3 Kaiwo Maru
+3 Spirit of New Zealand
+3 Young Endeavour | STS Young Endeavour
+3 One and All
+3 Leeuwin II
+3 Søren Larsen | Soren Larsen
+3 Australia II | Australia 2
+3 America | Schooner America
+3 Endeavour J-class
+3 Shamrock
+3 Wild Oats XI | Wild Oats
+3 Comanche
+3 Black Jack
+3 Morning Glory
+3 Turbinia
+3 Bluebird K7 | Bluebird
+3 Spirit of Australia
+3 Gipsy Moth IV | Gipsy Moth
+3 Suhaili
+3 Ella's Pink Lady | Ellas Pink Lady
+3 Lionheart
+3 Wild Eyes
+3 Spray
+3 Joshua
+3 Tinkerbelle
+3 Lively Lady
+3 Tzu Hang
+4 Pamir
+4 København | Kobenhavn
+4 Preussen
+4 Thomas W. Lawson | Thomas W Lawson
+4 France II
+4 Great Republic
+4 Champion of the Seas
+4 Marco Polo
+4 Lightning
+4 Ariel
+4 Taeping
+4 Fiery Cross
+4 Serica
+4 Red Jacket
+4 James Baines
+6 Tryall | Trial :: An English East India Company ship wrecked off the Pilbara coast in 1622, the first known shipwreck in Australian waters.

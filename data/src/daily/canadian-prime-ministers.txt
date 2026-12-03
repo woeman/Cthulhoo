@@ -1,0 +1,32 @@
+id: canadian-prime-ministers
+text: Name a Prime Minister of Canada.
+category: history
+flavor: Ottawa in deep winter, a frozen river under a parliament. Something under the ice keeps the minutes.
+rules: Anyone who has served as Prime Minister of Canada, by surname or full name.
+---
+1 Justin Trudeau | Trudeau | Justin Trudo | Justin Treaudeau
+1 Pierre Trudeau | Pierre Elliott Trudeau | Pierre Trudo | Trudeau Senior
+1 Stephen Harper | Harper | Steven Harper
+1 Mark Carney | Carney | Mark Carny
+1 Jean Chrétien | Chretien | Jean Chretien | Chrétien | Jean Cretien
+1 Brian Mulroney | Mulroney | Brian Mulrooney | Brian Mulrony
+1 John A. Macdonald | Sir John A. Macdonald | John A | John Macdonald | John A. MacDonald | John McDonald
+2 Kim Campbell | Campbell | Kim Campbel
+2 Paul Martin | Paul Martin Jr
+2 Lester B. Pearson | Lester Pearson | Mike Pearson | Pearson
+2 John Diefenbaker | Diefenbaker | Dief | Dief the Chief | John Diefenbacker
+2 Joe Clark | Clark
+2 John Turner | Turner
+2 William Lyon Mackenzie King | Mackenzie King | W. L. Mackenzie King | Mackenzie-King
+2 Wilfrid Laurier | Laurier | Sir Wilfrid Laurier | Wilfred Laurier
+2 Robert Borden | Borden | Sir Robert Borden
+2 Louis St. Laurent | St Laurent | Louis St-Laurent | Uncle Louis | Louis Saint-Laurent
+2 R. B. Bennett | Richard Bedford Bennett | Bennett | RB Bennett
+3 Arthur Meighen | Meighen | Arthur Meighan
+3 Alexander Mackenzie | Alexander MacKenzie
+3 Charles Tupper | Tupper | Sir Charles Tupper
+3 John Thompson | John Sparrow David Thompson | Sir John Thompson
+3 John Abbott | Sir John Abbott | John Joseph Caldwell Abbott
+6 Mackenzie Bowell | Bowell | Sir Mackenzie Bowell :: Prime Minister from 1894 to 1896 while sitting in the Senate. In 1896 seven of his own ministers quit at once to force him out.
+x Pierre Poilievre | Jagmeet Singh | Tommy Douglas | Jack Layton | Lucien Bouchard :: A Canadian party leader, never Prime Minister.
+x Governor General | Queen | King | Premier | Doug Ford | François Legault :: Not a Prime Minister of Canada. Which one?

@@ -1,0 +1,36 @@
+id: french-presidents
+text: Name a President of France.
+category: history
+flavor: The Élysée has a cellar, and the cellar has a stair that keeps going down. Mind the tricolour on the way.
+rules: Anyone who has served as President of the French Republic, including interim presidents, by surname or full name.
+---
+1 Emmanuel Macron | Macron | Emmanuel Macaron | Emanuel Macron | Emmanuelle Macron
+1 Charles de Gaulle | De Gaulle | Charles De Gaul | De Gaul | Degaulle | Charles DeGaulle
+1 Nicolas Sarkozy | Sarkozy | Sarko | Nicholas Sarkozy | Nicolas Sarkosy
+1 Jacques Chirac | Chirac | Jacques Shirac
+1 François Hollande | Francois Hollande | Hollande | François Holland
+1 François Mitterrand | Francois Mitterrand | Mitterrand | Mitterand | Francois Mitterand
+2 Valéry Giscard d'Estaing | Giscard d'Estaing | Giscard | VGE | Valery Giscard d'Estaing | Valery Giscard Destaing
+2 Georges Pompidou | Pompidou | George Pompidou | Pompidoo
+2 Louis-Napoléon Bonaparte | Louis Napoleon | Louis-Napoleon Bonaparte | Napoleon III | Louis Napoléon
+3 Adolphe Thiers | Thiers
+3 Patrice de MacMahon | MacMahon | Mac-Mahon | Patrice MacMahon
+3 Jules Grévy | Jules Grevy | Grévy | Grevy
+3 Sadi Carnot | Marie François Sadi Carnot | Carnot
+3 Jean Casimir-Perier | Casimir-Perier | Casimir Perier
+3 Félix Faure | Felix Faure
+3 Émile Loubet | Emile Loubet | Loubet
+3 Armand Fallières | Armand Fallieres | Fallières | Fallieres
+3 Raymond Poincaré | Raymond Poincare | Poincaré | Poincare
+3 Paul Deschanel | Deschanel
+3 Alexandre Millerand | Millerand
+3 Gaston Doumergue | Doumergue
+3 Paul Doumer | Doumer
+3 Albert Lebrun | Lebrun
+3 Vincent Auriol | Auriol
+3 René Coty | Rene Coty | Coty
+6 Alain Poher | Poher :: President of the Senate who twice stepped in as interim President of France, in 1969 and 1974. He also ran in 1969 and lost to Pompidou.
+x Napoleon | Napoléon Bonaparte | Napoleon Bonaparte | Louis XIV | Marie Antoinette | Louis XVI :: An emperor or royal, not a President of the Republic.
+x Marine Le Pen | Jean-Marie Le Pen | Ségolène Royal | Segolene Royal | Édouard Philippe | Edouard Philippe | Gabriel Attal :: A politician, never President.
+x Philippe Pétain | Philippe Petain | Pétain | Petain :: He led Vichy France as head of state, not as President of the Republic.
+x President | Élysée | Elysee | Prime Minister | Republic :: The job or the palace. Who held it?

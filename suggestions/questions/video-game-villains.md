@@ -1,0 +1,309 @@
+# Name a video game villain or boss.
+
+Question id: `video-game-villains` · category: culture · source: `data/daily-more.json`
+
+Rules: Any named villain, boss or antagonist from a video game, by name or well-known title.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (279 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (13)
+
+- Bowser — King Koopa | Bowzer | Bowser Koopa
+- Ganon — Ganondorf | Calamity Ganon
+- Dr. Robotnik — Dr Eggman | Eggman | Robotnik | Ivo Robotnik
+- Wario
+- King K. Rool — K. Rool
+- Creeper — Creepers | Creaper
+- Ender Dragon
+- Team Rocket — Jessie and James
+- Sephiroth — Sephirot | Sepiroth
+- Blinky — Pac-Man ghosts
+- Inky
+- Pinky
+- Clyde
+
+### Tier 2: common (227)
+
+- Giovanni
+- Waluigi
+- Kamek
+- Bowser Jr. — Bowser Junior
+- Koopalings — Koopa Kids
+- Larry Koopa — Larry
+- Morton Koopa — Morton
+- Wendy O. Koopa — Wendy
+- Iggy Koopa — Iggy
+- Roy Koopa — Roy
+- Lemmy Koopa — Lemmy
+- Ludwig von Koopa — Ludwig
+- King Boo
+- Boo — Boos
+- Petey Piranha
+- Fawful
+- Cackletta
+- Dimentio — Count Bleck
+- Tatanga
+- King Dedede — Dedede
+- Meta Knight
+- Marx
+- Magolor
+- Dark Matter
+- Zant
+- Vaati
+- Majora — Majora's Mask | Skull Kid
+- Ghirahim
+- Demise
+- Yuga
+- Mother Brain
+- Ridley
+- Kraid
+- Dark Samus
+- Andross
+- Wolf O'Donnell — Wolf
+- Giygas
+- Porky Minch — Pokey Minch
+- Porky
+- Tabuu
+- Master Hand
+- Crazy Hand
+- Mewtwo
+- Team Galactic — Cyrus
+- Team Magma — Team Aqua | Maxie | Archie
+- Team Plasma — Ghetsis
+- Team Flare — Lysandre
+- Team Skull — Guzma | Lusamine
+- Chairman Rose — Rose
+- Metal Sonic
+- Dr. Wily
+- Sigma
+- Bass — Forte
+- Dracula — Count Dracula
+- Shao Kahn
+- Shang Tsung
+- Quan Chi
+- Goro
+- Akuma — Gouki
+- Heihachi — Heihachi Mishima
+- Kazuya — Kazuya Mishima
+- Albert Wesker — Wesker
+- Nemesis — Mr X | Tyrant
+- Umbrella Corporation — Umbrella
+- Lady Dimitrescu — Alcina Dimitrescu
+- GLaDOS — Glaedos
+- Wheatley
+- SHODAN
+- Handsome Jack — Jack
+- Vaas — Vaas Montenegro
+- Pagan Min
+- Joseph Seed
+- Andrew Ryan
+- Atlas — Frank Fontaine | Fontaine
+- Comstock — Zachary Comstock
+- Big Daddy — Big Daddies | Big Sister
+- Liquid Snake — Liquid
+- Revolver Ocelot — Ocelot
+- Psycho Mantis
+- Solidus Snake — Solidus
+- The Boss
+- Volgin
+- Skull Face
+- Senator Armstrong — Armstrong
+- Big Boss
+- Vergil
+- Mundus
+- Ares
+- Baldur
+- Arthas — Lich King
+- Illidan — Illidan Stormrage
+- Deathwing
+- Kel'Thuzad
+- Diablo
+- Baal
+- Mephisto
+- Lilith
+- Kerrigan — Sarah Kerrigan | Queen of Blades
+- Amon
+- The Flood — Gravemind
+- Prophet of Truth — Truth
+- Covenant
+- Atriox
+- Locust — Queen Myrrah
+- Cerberus — The Illusive Man
+- Reapers — Sovereign | Harbinger
+- Saren — Saren Arterius
+- Darth Malak — Malak
+- Darth Nihilus — Nihilus
+- Kreia — Darth Traya
+- Loghain
+- Corypheus
+- Alduin
+- Miraak
+- Mehrunes Dagon
+- Kefka — Kefka Palazzo
+- Kuja
+- Seymour — Seymour Guado
+- Sin
+- Ultimecia
+- Exdeath
+- Golbez
+- Garland
+- Jenova
+- Vayne
+- Ardyn — Ardyn Izunia
+- Ultima
+- Lavos
+- Magus
+- Xehanort — Master Xehanort
+- Ansem
+- Xemnas
+- Organization XIII
+- Dr. Nefarious — Nefarious
+- Neo Cortex — Doctor Neo Cortex | Dr Neo Cortex | Cortex
+- N. Tropy
+- Uka Uka
+- Ripto
+- Gnasty Gnorc
+- Malefor
+- Gruntilda — Grunty
+- Dark Link
+- Agahnim
+- Onox
+- Veran
+- Bellum
+- Malladus
+- Hades
+- The Devil — Cuphead's Devil
+- King Dice
+- The Radiance
+- Hollow Knight
+- Grimm
+- Ornstein and Smough — Ornstein | Smough
+- Gwyn — Lord Gwyn
+- Artorias
+- Malenia
+- Radahn — Starscourge Radahn
+- Godrick — Godrick the Grafted
+- Margit
+- Maliketh
+- Rykard
+- Mohg
+- Messmer
+- Gehrman
+- Moon Presence
+- Orphan of Kos
+- Isshin
+- Genichiro
+- Lady Maria
+- Nameless King
+- Soul of Cinder
+- Sister Friede
+- Slave Knight Gael — Gael
+- Pontiff Sulyvahn
+- Pyramid Head
+- Dahlia Gillespie
+- Alma — Alma Wade
+- Father Gascoigne
+- The Joker
+- Scarecrow
+- Arkham Knight — Jason Todd
+- Doctor Octopus — Doc Ock
+- Venom
+- Micah Bell — Micah
+- Colm O'Driscoll
+- Cut Man
+- Air Man
+- Metal Man
+- Yellow Devil
+- Freddy Fazbear — Freddy
+- Springtrap — William Afton
+- Afton
+- Huggy Wuggy
+- Baldi
+- Slender Man
+- Herobrine
+- The Wither
+- Warden
+- Elder Guardian
+- Evoker — Pillagers | Illagers
+- Bendy — Ink Demon
+- Flowey — Asriel
+- Asgore
+- Jevil
+- Spamton
+- Mr. House
+- Caesar — Caesar's Legion
+- The Master
+- Frank Horrigan
+- Father — The Institute
+- The Enclave
+- Cyberdemon
+- Icon of Sin
+- Spider Mastermind
+- Makron
+- Nihilanth
+- The Combine
+- Dr Breen — Wallace Breen
+- Dr. Zomboss — Zomboss
+- King Pig — Pigs | Green pigs | Bad Piggies
+- Chaos — Perfect Chaos
+- Infinite
+- Black Doom
+- Erazor Djinn
+- Mephiles
+- Zavok — Deadly Six
+
+### Tier 3: known to fans (37)
+
+- Nergal
+- Medeus
+- Grima
+- Garon
+- Smithy
+- Bowyer
+- Necrozma
+- Eternatus
+- Darkrai
+- Sheogorath
+- Dagoth Ur
+- Mannimarco
+- Umaril
+- Molag Bal
+- Irenicus — Jon Irenicus
+- Sarevok
+- The Transcendent One
+- Ravel
+- The Absolute
+- Orin
+- Gortash
+- Ketheric Thorm
+- Yiga Clan — Master Kohga | Kohga
+- Ghoma — Queen Gohma | Gohma
+- King Dodongo
+- Phantom Ganon
+- Twinrova
+- Volvagia
+- Bongo Bongo
+- Morpha
+- Cia
+- Chairman Drek — Drek
+- Tachyon — Emperor Tachyon
+- Captain Qwark
+- Clockwerk
+- Le Paradox
+- LeChuck
+
+### Tier 6: rare jackpots (2)
+
+- Culex
+- Jagar Tharn
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Mario | Link | Sonic | Pikachu — "That's the hero, not the villain."
+- Darth Vader | Voldemort — "Famous villains, but from films and books."

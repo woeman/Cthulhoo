@@ -1,0 +1,81 @@
+id: grows-underground
+text: Name a food that grows underground.
+category: food
+flavor: Pulled up from the dark soil, still cold. Not everything worth eating grows in the light.
+rules: Any edible root, tuber, bulb, corm, rhizome or underground pod or fungus, by its everyday name.
+---
+1 Potato | Potatoes | Potatos | Potatoe | Spud | Spuds | Tater | Taters | Pototo | Kipfler | Dutch cream | Desiree | King Edward | Russet | Maris Piper | Pink fir apple
+1 Carrot | Carrots | Carot | Carrott | Carrotts | Baby carrots | Dutch carrots | Purple carrots
+1 Onion | Onions | Brown onion | Red onion | White onion | Spanish onion | Onyon | Oinion
+1 Sweet potato | Sweet potatoes | Kumara | Kūmara | Yam | Sweet potatos | Sweet potatoe
+1 Garlic | Garlics | Garlick | Garlic bulb | Garlic clove | Black garlic
+1 Beetroot | Beetroots | Beet | Beets | Beatroot | Beet root | Golden beetroot | Chioggia
+1 Peanut | Peanuts | Groundnut | Groundnuts | Ground nut | Monkey nut | Penut
+1 Radish | Radishes | Raddish | Red radish
+1 Ginger | Ginger root | Gingers | Ginja
+1 Turnip | Turnips | Turnup | Neeps
+2 Parsnip | Parsnips | Parsnipp | Pasnip
+2 Swede | Swedes | Rutabaga | Rutabagas | Yellow turnip
+2 Cassava | Yuca | Manioc | Tapioca | Cassava root | Kasava | Mandioca
+2 Taro | Taro root | Dasheen | Eddo | Eddoes | Kalo | Talo
+2 Yam root | True yam | Purple yam | Ube | Ube yam
+2 Leek | Leeks | Leak
+2 Shallot | Shallots | Eschalot | Eschallot | French shallot | Sholot
+2 Spring onion | Spring onions | Scallion | Scallions | Green onion | Green onions
+2 Turmeric | Tumeric | Turmeric root | Termeric
+2 Horseradish | Horse radish | Horseradish root
+2 Wasabi | Wasabi root | Japanese horseradish
+2 Celeriac | Celery root | Celeriac root
+2 Daikon | Daikon radish | White radish | Mooli | Lobak
+2 Jerusalem artichoke | Sunchoke | Sunchokes | Jerusalem artichokes | Sunroot
+2 Truffle | Truffles | Black truffle | White truffle | Truffel
+2 Water chestnut | Water chestnuts | Waterchestnut
+2 Lotus root | Lotus roots | Renkon | Lotus stem
+2 Yacon | Yacón | Peruvian ground apple
+2 Jicama | Jícama | Yam bean | Mexican turnip | Sengkuang
+2 Salsify | Oyster plant | Scorzonera | Black salsify
+2 Burdock | Burdock root | Gobo | Gobō
+2 Galangal | Galingale | Blue ginger | Thai ginger | Lengkuas
+2 Arrowroot | Arrowroot powder | Arrow root
+2 Liquorice root | Licorice root | Liquorice | Licorice
+2 Konjac | Konnyaku | Konjac yam | Elephant yam | Devil's tongue
+2 Purple sweet potato | Okinawan sweet potato
+2 Ulluco | Olluco | Papa lisa
+2 Oca | New Zealand yam
+2 Mashua | Añu
+2 Chinese artichoke | Crosne | Crosnes | Knotroot | Chorogi
+2 Sugar beet | Sugarbeet
+2 Bambara groundnut | Bambara nut | Bambara bean
+2 Tiger nut | Tiger nuts | Tigernut | Chufa | Earth almond
+2 Wild garlic | Ramsons | Ramps | Wild leek | Bear's garlic
+2 Pearl onion | Pearl onions | Cocktail onions | Pickling onions | Silverskin onions
+2 Elephant garlic
+3+ Bush potato | Bush onion / Yalka | Desert yam
+3 Kudzu | Kudzu root | Kuzu
+3 Skirret | Skirrets
+3 Parsley root | Hamburg parsley | Root parsley
+3 Chervil root | Tuberous chervil
+3 Earthnut pea | Tuberous pea
+3 Hopniss | Groundnut tuber | Potato bean | Apios
+3 Camas | Camas bulb | Quamash
+3 Biscuitroot | Lomatium | Kouse
+3 Arracacha | White carrot | Peruvian parsnip
+3 Maca | Maca root | Peruvian ginseng
+3 Ginseng | Ginseng root | Korean ginseng
+3 Lily bulb | Lily bulbs | Bai he
+3 Malanga | Yautia | Tannia | Cocoyam
+3 Achira | Queensland arrowroot | Edible canna
+3 Ensete | False banana | Enset | Kocho
+3 Mauka | Chago
+3 Prairie turnip | Timpsila | Tipsin | Breadroot
+3 Bitterroot | Lewisia
+3 Fingerroot | Krachai | Chinese keys | Lesser galangal
+3 Zedoary | White turmeric | Mango ginger
+3 Desert truffle | Terfez | Kalahari truffle
+3 Burgundy truffle | Périgord truffle | Perigord truffle | Alba truffle
+3 Pignut | Earthnut | Conopodium
+3 Rampion | Rampion root
+6 Murnong | Yam daisy | Microseris :: A dandelion-like daisy whose sweet little tubers were a staple food for Aboriginal people in Victoria until sheep grazed them out.
+x Mushroom | Mushrooms | Button mushroom :: The bit we eat pops up above the soil, unlike its buried cousin.
+x Apple | Banana | Orange | Strawberry | Tomato | Corn | Pumpkin :: Grows up in the sunshine, on a tree, bush or vine.
+x Vegetable | Root | Root vegetable | Tuber :: Too general. Which one?

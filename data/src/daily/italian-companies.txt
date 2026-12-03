@@ -1,0 +1,376 @@
+id: italian-companies
+text: Name a company from Italy.
+category: misc
+flavor: A red car idles on the seabed, engine purring in the dark. Something with too many arms admires the paintwork.
+rules: Any company founded or headquartered in Italy, past or present, by its name or a famous brand of its own.
+---
+1 Ferrari | Ferarri | Ferrarri | Farrari
+1 Lamborghini | Lambo | Lamborgini | Lamborghinni | Lamborgheni
+1 Fiat | FIAT | Fiatt
+1 Gucci | Guchi | Guccy
+1 Prada | Pradda
+1 Armani | Giorgio Armani | Emporio Armani | Armani Exchange
+1 Ferrero | Nutella | Ferrero Rocher | Kinder | Ferero | Nutela | Kinder Surprise | Tic Tac
+1 Barilla | Barila | Barrilla
+1 Maserati | Masserati | Maseratti
+1 Versace | Versachi | Versache | Gianni Versace
+2 Alfa Romeo | Alfa | Alpha Romeo | Alfa Romero
+2 Lancia | Lanchia
+2 Ducati | Ducatti
+2 Vespa | Piaggio | Vesper
+2 Aprilia | Aprillia
+2 Moto Guzzi | Guzzi
+2 MV Agusta | Agusta
+2 Pirelli | Pirreli | Pirelly
+2 Benetton | United Colors of Benetton | Beneton
+2 Dolce & Gabbana | Dolce and Gabbana | D&G | Dolce Gabbana
+2 Valentino | Valentino Garavani
+2 Fendi | Fendy
+2 Bottega Veneta | Bottega
+2 Salvatore Ferragamo | Ferragamo
+2 Moschino
+2 Missoni
+2 Bulgari | Bvlgari
+2 Diesel | Diesel Jeans
+2 Fila
+2 Kappa
+2 Lotto
+2 Diadora
+2 Ellesse
+2 Superga
+2 Geox
+2 Moncler
+2 Stone Island
+2 Max Mara | MaxMara
+2 Miu Miu
+2 Luxottica | Ray-Ban | Rayban | Ray Ban | Oakley
+2 Lavazza | Lavazza Coffee
+2 Illy | illycaffè | Illy Caffe
+2 Segafredo
+2 Kimbo
+2 Bialetti | Moka pot
+2 De'Longhi | DeLonghi | Delonghi | De Longhi
+2 Smeg | SMEG
+2 Gaggia
+2 Saeco
+2 Alessi
+2 Olivetti | Olivetti typewriter
+2 San Pellegrino | S.Pellegrino | Sanpellegrino
+2 Campari
+2 Aperol
+2 Martini | Martini & Rossi
+2 Cinzano
+2 Disaronno
+2 Peroni | Birra Peroni
+2 Moretti | Birra Moretti
+2 Nastro Azzurro
+2 Galbani
+2 Parmalat
+2 Granarolo
+2 Mutti
+2 Cirio
+2 De Cecco
+2 Buitoni
+2 Rummo
+2 Garofalo
+2 Rana | Giovanni Rana
+3 Perugina | Baci
+3 Bauli
+3 Balocco
+3 Mulino Bianco
+3 Loacker
+3 Motta
+3 Algida
+3 Eni | ENI | Agip
+3 Enel
+3 Leonardo | Finmeccanica
+3 Fincantieri
+3 Iveco
+3 New Holland | CNH
+3 Brembo
+3 Magneti Marelli | Marelli
+3 Pininfarina
+3 Bertone
+3 Italdesign | Giugiaro
+3 Zagato
+3 Abarth
+3 Autobianchi
+3 Innocenti
+3 Bugatti Automobili | Bugatti
+3 Pagani | Pagani Automobili
+3 De Tomaso
+3 Iso
+3 Benelli
+3 Bianchi
+3 Pinarello
+3 Colnago
+3 Campagnolo
+3 Wilier | Wilier Triestina
+3 De Rosa
+3 Cinelli
+3 Selle Italia
+3 Castelli
+3 Alitalia
+3 ITA Airways | ITA
+3 Trenitalia
+3 Italo
+3 Poste Italiane
+3 UniCredit
+3 Intesa Sanpaolo | Intesa
+3 Monte dei Paschi di Siena | Monte dei Paschi | MPS
+3 Generali | Assicurazioni Generali
+3 Mediobanca
+3 Telecom Italia | TIM
+3 Mediaset
+3 RAI
+3 Mondadori
+3 Feltrinelli
+3 Corriere della Sera
+3 La Gazzetta dello Sport | Gazzetta
+3 Ricordi
+3 Fabriano
+3 Moleskine
+3 FILA Giotto | Giotto | Das
+3 Giochi Preziosi
+3 Clementoni
+3 Lisciani
+3 Bburago
+3 Liu Jo
+3 Furla
+3 Tod's | Tods | Hogan
+3 Etro
+3 Brioni
+3 Zegna | Ermenegildo Zegna
+3 Loro Piana
+3 Brunello Cucinelli | Cucinelli
+3 Kiton
+3 Canali
+3 Corneliani
+3 Marni
+3 Pucci | Emilio Pucci
+3 Roberto Cavalli | Cavalli
+3 Trussardi
+3 Blumarine
+3 Golden Goose
+3 Off-White | Off White
+3 Calzedonia | Intimissimi | Tezenis
+3 OVS
+3 Sisley
+3 Pinko
+3 Patrizia Pepe
+3 Twinset
+3 Replay
+3 Carrera
+3 Persol
+3 Safilo
+3 Marcolin
+3 Panerai
+3 Breil
+3 Pomellato
+3 Damiani
+3 Buccellati
+3 Acqua di Parma
+3 Kiko | Kiko Milano
+3 Collistar
+3 Intercos
+3 Diego Dalla Palma
+3 Borghese
+3 Kartell
+3 Cassina
+3 B&B Italia
+3 Natuzzi
+3 Poltrona Frau
+3 Molteni
+3 Flos
+3 Artemide
+3 Foscarini
+3 Magis
+3 Bormioli Rocco
+3 Lagostina
+3 Ballarini
+3 Tescoma
+3 Guzzini
+3 Candy
+3 Indesit
+3 Ariston
+3 Zanussi
+3 Riello
+3 Agusta | AgustaWestland
+3 Piaggio Aerospace
+3 Avio
+3 Ansaldo
+3 Atlantia | Mundys
+3 Autogrill | Avolta
+3 Esselunga
+3 Coop Italia
+3 Conad
+3 Eataly
+3 Rinascente | La Rinascente
+3 Prénatal | Prenatal
+3 Unieuro
+3 Edizione
+3 Exor
+3 Fiat Chrysler | FCA
+3 Lamborghini Trattori
+3 Same Deutz-Fahr | SDF
+3 Landini
+3 Antonio Carraro
+3 Goldoni
+3 BCS
+3 Carpigiani
+3 Faema
+3 La Marzocco
+3 Rancilio
+3 Nuova Simonelli
+3 Rocket Espresso
+3 Menabrea
+3 Ichnusa
+3 Forst
+3 Birra Messina
+3 Sanbittèr | Sanbitter
+3 Crodino
+3 Chinotto Neri | Neri
+3 Lurisia
+3 Acqua Panna | Panna
+3 Ferrarelle
+3 Levissima
+3 Galvanina
+3 Strega
+3 Amaro Montenegro | Montenegro
+3 Averna
+3 Fernet-Branca | Fernet Branca | Branca
+3 Ramazzotti
+3 Limoncello di Capri
+3 Nardini
+3 Antinori | Marchesi Antinori
+3 Frescobaldi
+3 Gaja
+3 Sassicaia | Tenuta San Guido
+3 Ornellaia
+3 Banfi | Castello Banfi
+3 Zonin
+3 Cantine Riunite | Riunite
+3 Mionetto
+3 Bellavista
+3 Ca' del Bosco
+3 Grana Padano | Consorzio Grana Padano
+3 Parmigiano Reggiano | Consorzio Parmigiano
+3 Beretta Salumi | Fratelli Beretta
+3 Rovagnati
+3 Citterio
+3 Novi
+3 Venchi
+3 Caffarel
+3 Amedei
+3 Domori
+3 Elah Dufour
+3 Fabbri | Fabbri 1905
+3 Sperlari
+3 Divella
+3 La Molisana
+3 Voiello
+3 Agnesi
+3 Sacla | Saclà
+3 Star | Star Doppio Brodo
+3 Pomì | Pomi
+3 Annalisa
+3 Colavita
+3 Bertolli
+3 Carapelli
+3 Monini
+3 Filippo Berio
+3 Sasso
+3 Ferrari Trento | Ferrari Spumante
+3 Pastiglie Leone | Leone
+3 Golia
+3 Big Babol | Brooklyn
+3 Perfetti Van Melle | Perfetti | Vigorsol
+3 Dallara
+3 Minardi
+3 AGV
+3 Dainese
+3 Alpinestars
+3 Nolan
+3 Tecnica
+3 Nordica
+3 Scarpa
+3 La Sportiva
+3 Dolomite
+3 Vibram
+3 Kask
+3 Cressi
+3 Mares
+3 Technisub
+3 Arena | Arena swimwear
+3 Slam
+3 Riva | Riva yachts
+3 Azimut | Azimut Benetti
+3 Ferretti
+3 Sanlorenzo
+3 Perini Navi
+3 Costa Cruises | Costa Crociere | Costa
+3 Grimaldi
+3 Tirrenia
+3 Moby Lines | Moby
+3 Telepass
+3 Satispay
+3 Yoox
+3 Bending Spoons
+3 Prysmian
+3 Datalogic
+3 Ansaldo Energia
+3 Saipem
+3 Snam
+3 Terna
+3 A2A
+3 Edison
+3 Erg | ERG
+3 Italcementi
+3 Buzzi
+3 Mapei
+3 Marazzi
+3 Florim
+3 Webuild | Salini Impregilo
+3 Recordati
+3 Menarini
+3 Chiesi
+3 Zambon
+3 Angelini
+3 DiaSorin
+3 Bracco
+3 Mediolanum | Banca Mediolanum
+3 Fineco | FinecoBank
+3 Banco BPM
+3 BPER
+3 Unipol | UnipolSai
+3 Borsa Italiana
+3 Cinecittà | Cinecitta
+3 Lux Vide
+3 La Repubblica
+3 La Stampa
+3 Il Sole 24 Ore
+3 Bompiani
+3 Einaudi
+3 Rizzoli
+3 Adelphi
+3 Panini | Panini stickers
+3 Bonelli | Sergio Bonelli Editore
+3 Lamborghini Calor
+3 Fazioli
+3 Farfisa
+3 Eko
+3 Bontempi
+4 Barovier & Toso | Barovier
+4 Venini
+4 Richard Ginori | Ginori
+4 Rubelli
+4 Officina Profumo-Farmaceutica di Santa Maria Novella | Santa Maria Novella
+4 Amarelli
+4 Isotta Fraschini
+4 Itala
+4 Ceirano
+4 OM | Officine Meccaniche
+6 Marinelli Bell Foundry | Pontificia Fonderia Marinelli | Marinelli :: An Agnone family foundry casting church bells since at least the 1300s, among the world's oldest family firms. Pope Pius XI let it use the title Pontificia in 1924.
+x Ferrari F40 | Testarossa | Huracán | Huracan | Cinquecento :: A model, not the company. Which company made it?
+x Chanel | Louis Vuitton | Hermès | Hermes | Dior | Peugeot :: A French company, not an Italian one.
+x Italy | Rome | Milan | Pasta | Pizza | Espresso :: A place or a thing. Which company?

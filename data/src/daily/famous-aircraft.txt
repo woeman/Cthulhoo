@@ -1,0 +1,303 @@
+id: famous-aircraft
+text: Name a famous aircraft.
+category: history
+flavor: Far above the waves, wings once roared past. A few fell, and their engines rust quietly down here.
+rules: Any real, famous aircraft, either a named individual plane or a well-known model, from any era.
+---
+1 Concorde | Concord | Concorde jet
+1 Boeing 747 | 747 | Jumbo jet | Jumbo | Queen of the Skies | Boeing Jumbo
+1 Wright Flyer | Wright Flyer I | Kitty Hawk | Wright brothers' plane | Wright Brothers plane | Flyer
+1 Spitfire | Supermarine Spitfire | Spitfighter
+1 Airbus A380 | A380 | Superjumbo | Airbus 380
+1 Air Force One | Airforce One | Air Force 1
+1 Spirit of St. Louis | Spirit of St Louis | Spirit of Saint Louis
+1 Red Baron's triplane | Fokker Dr.I | Fokker Triplane | Fokker | Red Baron plane
+1 Hindenburg | The Hindenburg | Hindenberg
+1 Southern Cross | The Southern Cross
+2 Boeing 737 | 737 | 737 MAX
+2 Boeing 787 | 787 | Dreamliner
+2 Boeing 777 | 777 | Triple Seven
+2 Boeing 707 | 707
+2 Boeing 727 | 727
+2 Boeing 757 | 757
+2 Boeing 767 | 767
+2 Airbus A320 | A320 | A321 | A319
+2 Airbus A330 | A330
+2 Airbus A350 | A350
+2 Douglas DC-3 | DC-3 | Dakota | C-47 | Gooney Bird
+2 Lockheed Constellation | Constellation | Connie | Super Constellation
+2 De Havilland Comet | Comet | Comet airliner
+2 Tupolev Tu-144 | Tu-144 | Concordski
+2 Antonov An-225 | An-225 | Mriya | Antonov Mriya
+2 Hughes H-4 Hercules | Spruce Goose | H-4 Hercules
+2 Lockheed C-130 Hercules | C-130 | Hercules | Herc
+2 Lockheed SR-71 Blackbird | SR-71 | Blackbird | SR71
+2 Lockheed U-2 | U-2 | U2 | Dragon Lady
+2 F-16 | F-16 Fighting Falcon | Fighting Falcon | Viper
+2 F-15 | F-15 Eagle | Eagle
+2 F-14 | F-14 Tomcat | Tomcat
+2 F-18 | F/A-18 Hornet | Super Hornet | Hornet
+2 F-22 Raptor | F-22 | Raptor
+2 F-35 | F-35 Lightning II | Lightning II | Joint Strike Fighter
+2 F-111 | Aardvark | Pig | F-111 Aardvark
+2 Hawker Hurricane | Hurricane
+2 Avro Lancaster | Lancaster
+2 De Havilland Mosquito | Mosquito | Wooden Wonder
+2 Messerschmitt Bf 109 | Bf 109 | Me 109 | Messerschmitt
+2 Mitsubishi Zero | Zero | A6M Zero | Zeke
+2 P-51 Mustang | Mustang | P51
+2 B-17 Flying Fortress | B-17 | Flying Fortress
+2 B-29 Superfortress | B-29 | Superfortress
+2 B-52 Stratofortress | B-52 | BUFF | Stratofortress
+2 B-2 Spirit | B-2 | Stealth bomber
+2 F-117 Nighthawk | F-117 | Stealth fighter | Nighthawk
+2 Sopwith Camel | Camel
+2 Red Arrows Hawk | BAE Hawk | Hawk
+2 Harrier | Harrier Jump Jet | Jump jet | AV-8B Harrier
+2 MiG-15 | MiG-21 | MiG-29 | MiG | Mig
+2 Sukhoi Su-27 | Su-27 | Flanker | Su-57 | Sukhoi
+2 Eurofighter Typhoon | Typhoon | Eurofighter
+2 Dassault Rafale | Rafale
+2 Avro Vulcan | Vulcan bomber | Vulcan
+2 Mirage III | Dassault Mirage | Mirage
+2 Bell X-1 | X-1 | Glamorous Glennis
+2 North American X-15 | X-15
+2 Space Shuttle | Shuttle | Space Shuttle Columbia | Space Shuttle Discovery | Space Shuttle Endeavour | Atlantis | Challenger
+2 Enola Gay
+2 Memphis Belle
+2 Bockscar
+2 Amelia Earhart's Electra | Lockheed Electra | Electra
+2 Vin Fiz
+2 Winnie Mae
+2 Bleriot XI | Blériot XI | Bleriot
+2 Vickers Vimy | Vimy
+2 Lady Southern Cross
+2 Gipsy Moth | De Havilland Gipsy Moth | Jason
+2 Tiger Moth | De Havilland Tiger Moth
+2 Flying Doctor plane | Royal Flying Doctor Service | Victory | DH.50
+2 Qantas Catalina | Catalina | PBY Catalina | Double Sunrise
+2 Short Sunderland | Sunderland
+2 Short Empire | Empire flying boat | Coriolanus
+2 Hughes H-1 | H-1 Racer
+2 Cessna 172 | Cessna | Skyhawk
+2 Piper Cub | J-3 Cub | Cub
+2 Learjet | Lear Jet
+2 Gulfstream | Gulfstream G650
+2 Beechcraft King Air | King Air
+2 Pilatus PC-12 | PC-12
+2 De Havilland Beaver | Beaver | DHC-2
+2 Twin Otter | DHC-6
+2 Dash 8 | Q400 | DHC-8
+2 Embraer E-Jet | Embraer E190 | Embraer
+2 Bombardier CRJ | CRJ
+2 ATR 72 | ATR
+2 Fokker F27 | F27 Friendship | Fokker 100 | Fokker 50
+2 BAe 146 | Whisperjet | Jumbolino | Avro RJ
+2 Vickers Viscount | Viscount
+2 Lockheed Electra airliner | L-188 Electra
+2 Lockheed L-1011 TriStar | TriStar | L-1011
+2 McDonnell Douglas DC-10 | DC-10 | MD-11
+2 McDonnell Douglas MD-80 | MD-80 | DC-9
+2 Ilyushin Il-76 | Il-76
+2 Antonov An-124 | An-124 | Ruslan
+2 Airbus Beluga | Beluga | Beluga XL
+2 Boeing Dreamlifter | Dreamlifter
+2 Super Guppy | Pregnant Guppy | Guppy
+2 C-5 Galaxy | Galaxy
+2 C-17 Globemaster | Globemaster | C-17
+2 V-22 Osprey | Osprey
+2 AH-64 Apache | Apache
+2 UH-1 Huey | Huey | Iroquois
+2 Black Hawk | UH-60 Black Hawk | Blackhawk
+2 Chinook | CH-47 Chinook
+2 Sikorsky R-4 | Sikorsky
+2 Bell 47 | M*A*S*H helicopter
+2 Westland Sea King | Sea King
+2 Graf Zeppelin | LZ 127 Graf Zeppelin | Zeppelin
+2 R101 | R100
+2 Montgolfier balloon | Montgolfier
+2 Breitling Orbiter | Breitling Orbiter 3
+2 Solar Impulse | Solar Impulse 2
+2 Voyager | Rutan Voyager
+2 SpaceShipOne | SpaceShipTwo | White Knight
+2 Gossamer Albatross | Gossamer Condor
+2 Ingenuity | Mars helicopter
+2 Global Hawk | RQ-4
+2 MQ-9 Reaper | Reaper | Predator | MQ-1 Predator
+2 MQ-28 Ghost Bat | Ghost Bat
+2 CAC Boomerang | Boomerang
+2 CAC Wirraway | Wirraway
+2 GAF Nomad | Nomad
+2 Jindivik
+2 Bristol Beaufighter | Beaufighter
+2 Bristol Beaufort | Beaufort
+2 Lockheed Hudson | Hudson
+3 Wright Flyer III
+3 Langley Aerodrome | Aerodrome
+3 Santos-Dumont 14-bis | 14-bis | Santos-Dumont
+3 Demoiselle
+3 Lilienthal glider | Otto Lilienthal
+3 Cayley glider | George Cayley
+3 Avion III | Clément Ader | Éole
+3 Curtiss June Bug | June Bug
+3 Curtiss NC-4 | NC-4
+3 Fokker E.I | Fokker Eindecker | Eindecker
+3 Albatros D.III | Albatros
+3 SPAD S.XIII | SPAD
+3 Nieuport 17 | Nieuport
+3 Sopwith Pup | Pup
+3 Sopwith Snipe
+3 Bristol F.2 Fighter | Bristol Fighter | Brisfit
+3 Royal Aircraft Factory S.E.5 | SE5a | S.E.5
+3 Gotha G.IV | Gotha
+3 Handley Page O/400
+3 Junkers J 1 | Tin Donkey
+3 Junkers Ju 52 | Ju 52 | Tante Ju
+3 Junkers Ju 87 Stuka | Stuka | Ju 87
+3 Heinkel He 111 | He 111
+3 Heinkel He 178 | He 178
+3 Messerschmitt Me 262 | Me 262 | Schwalbe
+3 Messerschmitt Me 163 Komet | Komet
+3 Focke-Wulf Fw 190 | Fw 190 | Butcher Bird
+3 Horten Ho 229 | Horten
+3 Arado Ar 234
+3 Gloster Meteor | Meteor
+3 Gloster E.28/39
+3 Bell P-39 Airacobra | Airacobra
+3 Lockheed P-38 Lightning | P-38 | Fork-tailed devil
+3 Republic P-47 Thunderbolt | Thunderbolt | Jug
+3 Vought F4U Corsair | Corsair
+3 Grumman F6F Hellcat | Hellcat
+3 Grumman F4F Wildcat | Wildcat
+3 Douglas SBD Dauntless | Dauntless
+3 Grumman TBF Avenger | Avenger
+3 Curtiss P-40 Warhawk | Kittyhawk | Tomahawk | P-40
+3 Brewster Buffalo
+3 Consolidated B-24 Liberator | Liberator | B-24
+3 North American B-25 Mitchell | Mitchell | B-25
+3 Martin B-26 Marauder | Marauder
+3 Douglas A-20 Havoc | Boston
+3 Short Stirling | Stirling
+3 Handley Page Halifax | Halifax
+3 Vickers Wellington | Wellington | Wimpy
+3 Fairey Swordfish | Swordfish | Stringbag
+3 Westland Lysander | Lysander | Lizzie
+3 Gloster Gladiator | Gladiator | Faith, Hope and Charity
+3 Boulton Paul Defiant | Defiant
+3 Ilyushin Il-2 Sturmovik | Sturmovik | Il-2
+3 Polikarpov I-16 | I-16
+3 Yakovlev Yak-3 | Yak-3 | Yak
+3 Lavochkin La-5 | La-5
+3 Tupolev Tu-95 | Bear | Tu-95
+3 Tupolev Tu-160 | Blackjack | White Swan
+3 Myasishchev M-4 | Bison
+3 Kawanishi H8K | Emily
+3 Nakajima Ki-43 | Oscar | Hayabusa
+3 Kawasaki Ki-61 | Tony | Hien
+3 Aichi D3A | Val
+3 Nakajima B5N | Kate
+3 Saab Draken | Draken
+3 Saab Viggen | Viggen
+3 Saab Gripen | Gripen
+3 English Electric Lightning | Lightning
+3 English Electric Canberra | Canberra bomber
+3 Handley Page Victor | Victor
+3 Vickers Valiant | Valiant
+3 Hawker Hunter | Hunter
+3 De Havilland Vampire | Vampire jet
+3 North American F-86 Sabre | Sabre | F-86
+3 Lockheed F-104 Starfighter | Starfighter | F-104
+3 McDonnell Douglas F-4 Phantom | Phantom | F-4
+3 Republic F-105 Thunderchief | Thud
+3 Convair B-58 Hustler | Hustler
+3 North American XB-70 Valkyrie | XB-70 | Valkyrie
+3 Lockheed A-12 | Oxcart
+3 Fairchild A-10 Thunderbolt II | A-10 | Warthog
+3 Rockwell B-1 Lancer | B-1 | Bone
+3 Northrop B-21 Raider | B-21 | Raider
+3 Northrop YF-23 | YF-23 | Black Widow II
+3 Grumman X-29 | X-29
+3 Sukhoi Su-47 | Berkut
+3 Chengdu J-20 | J-20 | Mighty Dragon
+3 Shenyang J-15 | J-15
+3 HAL Tejas | Tejas
+3 Mitsubishi F-2 | F-2
+3 Kawasaki C-2
+3 Shinmaywa US-2 | US-2
+3 Beriev Be-200 | Be-200
+3 Canadair CL-415 | Superscooper | CL-415 | CL-215
+3 Avro Arrow | Arrow
+3 Avro Lancastrian | Lancastrian
+3 Avro Anson | Anson | Faithful Annie
+3 Avro 504
+3 Bristol Britannia | Whispering Giant
+3 Bristol Brabazon | Brabazon
+3 Saunders-Roe Princess | Princess flying boat
+3 Vickers VC10 | VC10
+3 Hawker Siddeley Trident | Trident
+3 BAC One-Eleven | One-Eleven
+3 Sud Aviation Caravelle | Caravelle
+3 Dassault Falcon | Falcon jet
+3 Tupolev Tu-104 | Tu-104
+3 Tupolev Tu-154 | Tu-154
+3 Ilyushin Il-62 | Il-62
+3 Ilyushin Il-86 | Il-86
+3 Yakovlev Yak-42 | Yak-42
+3 Sukhoi Superjet 100 | Superjet
+3 Comac C919 | C919
+3 Mitsubishi SpaceJet | SpaceJet | MRJ
+3 Boeing 247 | Boeing 247D
+3 Boeing 307 Stratoliner | Stratoliner
+3 Boeing 314 Clipper | Boeing Clipper | Yankee Clipper | Dixie Clipper
+3 Martin M-130 | China Clipper
+3 Sikorsky S-42
+3 Ford Trimotor | Tin Goose
+3 Junkers F 13
+3 Fokker F.VII | Fokker Trimotor
+3 Douglas DC-2 | DC-2 | Uiver
+3 Douglas DC-4 | DC-4 | Skymaster | C-54
+3 Douglas DC-6 | DC-6
+3 Douglas DC-7 | DC-7
+3 Douglas DC-8 | DC-8
+3 Lockheed Vega | Vega
+3 Lockheed Sirius | Tingmissartoq
+3 Lockheed Altair
+3 Northrop Gamma | Polar Star
+3 Ryan NYP | Ryan monoplane
+3 Bellanca WB-2 | Columbia
+3 Fokker C-2 | America
+3 Question Mark | Atlantic-Fokker C-2A
+3 Josephine Ford | Fokker F.VIIa Josephine Ford
+3 Norge | Airship Norge
+3 Italia | Airship Italia
+3 Akron | USS Akron
+3 Macon | USS Macon
+3 Shenandoah | USS Shenandoah
+3 Goodyear Blimp | Blimp
+3 Airlander 10 | Airlander | Flying Bum
+3 Bird of Paradise | Atlantic-Fokker C-2 Bird of Paradise
+3 Southern Cross Minor | Southern Cross Junior
+3 Southern Cloud
+3 Kookaburra
+3 Faith in Australia
+4 Avro Avian | Red Rose
+4 G-EBOV | Hinkler's Avian
+4 Comper Swift
+4 Percival Gull | Gull
+4 Percival Mew Gull | Mew Gull
+4 De Havilland DH.88 Comet | Grosvenor House | Black Magic
+4 Miles Messenger | Miles
+4 Short Mayo Composite | Mercury and Maia
+4 Short Scion
+4 Short Calcutta
+4 Felixstowe F.5 | Felixstowe
+4 Supermarine S.6B | S.6B | Supermarine S.5
+4 Macchi M.C.72 | M.C.72
+4 Gee Bee | Gee Bee Model R | Gee Bee R-1
+4 Laird Super Solution
+4 Travel Air Mystery Ship | Mystery Ship
+5 Pou-du-Ciel | Flying Flea | Mignet Flying Flea
+5 Caproni Ca.60 | Noviplano | Transaereo
+6 Bartini Beriev VVA-14 | VVA-14 :: A Soviet 1970s flying boat built to skim low over the sea on a cushion of air, meant for hunting submarines.
+x Superman | Dumbo :: That flies, but it is fiction, not an aircraft.
+x Rocket | Saturn V | Falcon 9 :: A rocket for space, not an aircraft flying in the air.

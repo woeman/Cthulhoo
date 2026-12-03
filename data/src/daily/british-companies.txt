@@ -1,0 +1,494 @@
+id: british-companies
+text: Name a company from the United Kingdom.
+category: misc
+flavor: Tea at four, even at four miles down. The deep keeps a stiff upper lip and a stiffer ledger.
+rules: Any company founded or headquartered in the UK, past or present, by its name or a famous brand of its own.
+---
+1 Rolls-Royce | Rolls Royce | Rolls | Rolls-Royce Motor Cars
+1 BP | British Petroleum
+1 Tesco | Tescos | Tesco's
+1 Marks & Spencer | Marks and Spencer | M&S | Marks & Sparks | Marks n Spencer
+1 BBC | British Broadcasting Corporation | Beeb
+1 British Airways | BA
+1 Virgin | Virgin Group | Virgin Atlantic | Virgin Records
+1 Cadbury | Cadburys | Cadbury's | Cadberry
+1 HSBC
+1 Jaguar | Jaguar Land Rover | JLR | Jag
+1 Land Rover | Range Rover | Landrover
+2 Aston Martin | Aston
+2 Bentley | Bently
+2 McLaren | Mclaren | McClaren
+2 Lotus | Lotus Cars
+2 Mini | MINI
+2 MG | Morris Garages
+2 Morgan | Morgan Motor
+2 Triumph | Triumph Motorcycles
+2 Vauxhall | Vauxhal
+2 Barclays | Barclay's | Barclays Bank
+2 Lloyds | Lloyds Bank | Lloyd's
+2 NatWest | Nat West | National Westminster
+2 Royal Bank of Scotland | RBS
+2 Standard Chartered
+2 Prudential | Pru
+2 Aviva | Norwich Union
+2 Legal & General | Legal and General
+2 Lloyd's of London
+2 London Stock Exchange | LSE
+2 Shell | Shell plc | Royal Dutch Shell
+2 Unilever | Lever Brothers
+2 GSK | GlaxoSmithKline | Glaxo
+2 AstraZeneca | Astra Zeneca
+2 Reckitt | Reckitt Benckiser | Dettol
+2 Diageo
+3~ Guinness :: Brewed in Dublin, Ireland, though its owner Diageo is based in London. The deep lets it through.
+2 BAE Systems | British Aerospace | BAE
+2 Vodafone | Vodaphone
+2 BT | British Telecom | British Telecommunications
+2 Sky | BSkyB
+2 ITV
+2 Channel 4
+2 Royal Mail
+2 Sainsbury's | Sainsburys | Sainsbury
+2 Asda
+2 Morrisons
+2 Waitrose | John Lewis | John Lewis Partnership
+2 Boots | Boots the Chemist
+2 Superdrug
+2 WHSmith | WH Smith
+2 Waterstones
+2 Argos
+2 Currys | Currys PC World | Dixons
+2 Primark | Associated British Foods | ABF
+2 Next
+2 Burberry | Burbery
+2 Mulberry
+2 Paul Smith
+2 Ted Baker
+2 Barbour
+2 Hunter | Hunter Boots
+2 Dr. Martens | Dr Martens | Doc Martens | Docs | DMs
+2 Clarks | Clarks Shoes
+2 Reebok | J.W. Foster and Sons
+2 Umbro
+2 Admiral
+2 Fred Perry
+2 Ben Sherman
+2 Superdry
+2 Jack Wills
+2 Topshop
+3 ASOS | Asos
+3 Boohoo | boohoo
+2 Selfridges | Selfridge's
+2 Harrods
+3 Liberty | Liberty London
+3 Fortnum & Mason | Fortnum and Mason | Fortnums
+2 Twinings
+2 PG Tips
+3 Yorkshire Tea | Taylors of Harrogate
+3 Tetley
+3 Typhoo
+2 McVitie's | McVities | McVitie
+2 Walkers | Walkers Crisps
+3 Bisto
+2 Marmite
+3 Branston
+2 HP Sauce
+3 Colman's | Colmans
+3 Bird's | Bird's Custard
+3 Tate & Lyle | Tate and Lyle | Lyle's Golden Syrup
+3 Robinsons
+2 Ribena
+2 Lucozade
+2 Irn-Bru | Irn Bru | Barr | AG Barr
+3 Vimto
+3 Fever-Tree | Fever Tree
+2 Innocent | Innocent Drinks
+2 Gordon's | Gordons
+3 Tanqueray
+3 Bombay Sapphire
+3 Beefeater
+3 Hendrick's | Hendricks
+3 Pimm's | Pimms
+2 Johnnie Walker | Johnny Walker
+3 Glenfiddich
+2 Greggs
+2 Pret A Manger | Pret | Pret a Manger
+2 Costa Coffee | Costa
+2 Wagamama
+2 Pizza Express | PizzaExpress
+3 Wetherspoon | JD Wetherspoon | Spoons
+3 Whitbread | Premier Inn
+2 Dyson
+2 Raleigh
+2 Brompton
+3 Arm | ARM Holdings
+3 Raspberry Pi
+3 Sinclair | Sinclair Research | ZX Spectrum
+3 Acorn | Acorn Computers | BBC Micro
+3 Amstrad
+3 Psion
+3 Deliveroo
+3 Ocado
+3 Revolut
+3 Monzo
+3 Wise | TransferWise
+3 Skyscanner
+3 Rightmove
+3 Just Eat | Just Eat Takeaway
+3 DeepMind | Google DeepMind
+3 Rockstar North | DMA Design
+3 Rare | Rare Ltd
+3 Codemasters
+3 Sports Interactive
+3 Frontier | Frontier Developments
+2 Games Workshop | Warhammer
+3 Hornby
+3 Meccano
+3 Airfix
+3 Corgi
+3 Matchbox | Lesney
+3 Waddingtons
+3 Mamas & Papas | Mamas and Papas
+2 Penguin Books | Penguin
+3 Bloomsbury
+3 Pearson
+3 Oxford University Press | OUP
+3 Cambridge University Press | CUP
+3 The Economist
+3 The Guardian | Guardian Media Group
+3 The Times | The Sunday Times
+3 Financial Times | FT
+3 Reuters
+3 Daily Mail | DMGT
+2 Aardman | Aardman Animations
+3 EMI
+3 Marshall | Marshall Amplification
+3 Vox
+3 Orange Amplification | Orange Amps
+3 Bowers & Wilkins | B&W | Bowers and Wilkins
+3 KEF
+3 Naim
+3 Cambridge Audio
+2 Wedgwood
+3 Royal Doulton
+3 Denby
+3 Portmeirion
+3 Emma Bridgewater
+3 Cath Kidston
+3 Laura Ashley
+3 Habitat
+2 Lush
+2 The Body Shop | Body Shop
+3 Molton Brown
+3 Jo Malone
+3 Penhaligon's | Penhaligons
+3 Rimmel
+3 Charlotte Tilbury
+3 Rolex | Wilsdorf and Davis
+3 Bremont
+3 Smiths | Smiths Group
+3 Wilkinson Sword
+2 JCB | J.C. Bamford
+2 Rio Tinto
+3 Anglo American
+3 Centrica | British Gas
+3 National Grid
+3 SSE
+3 Octopus Energy | Octopus
+3 Thames Water
+3 Network Rail
+2 easyJet | Easyjet | easy Jet
+3 Jet2 | Jet2holidays
+3 Virgin Trains
+3 Stagecoach
+3 FirstGroup | First Bus
+3 Arriva
+3 National Express
+3 Thomas Cook
+3 P&O | P&O Ferries | Peninsular and Oriental
+3 Cunard
+3 Kwik Fit
+3 Halfords
+3 Wickes
+3 B&Q
+3 Homebase
+3 Screwfix
+3 Kingfisher plc | Kingfisher
+2 Poundland
+2 Iceland | Iceland Foods
+3 Co-op | The Co-operative | Co-operative Group
+3 Holland & Barrett | Holland and Barrett
+2 JD Sports | JD
+2 Sports Direct | Frasers Group | Frasers
+3 House of Fraser
+3 Debenhams
+3 BHS | British Home Stores
+3 Woolworths | Woolies
+3 Mothercare
+3 HMV
+3 Hamleys
+3 Mappin & Webb
+3 Asprey
+3 Garrard
+3 Graff
+3 De Beers
+3 Jaeger
+3 Aquascutum
+3 Gieves & Hawkes
+3 Hackett
+3 Boden
+3 White Stuff
+3 FatFace | Fat Face
+3 Joules
+3 Hobbs
+3 Whistles
+3 Reiss
+3 AllSaints | All Saints
+3 Karen Millen
+3 Monsoon | Accessorize
+3 New Look
+3 River Island
+3 Matalan
+3 Peacocks
+3 George at Asda | George
+3 Rapha
+3 Belstaff
+3 Lyle & Scott | Lyle and Scott
+3 Pringle of Scotland | Pringle
+3 Johnstons of Elgin
+3 Harris Tweed
+3 Church's | Churchs
+3 Crockett & Jones
+3 Loake
+3 Grenson
+3 Alexander McQueen
+3 Vivienne Westwood
+3 Stella McCartney
+3 Victoria Beckham
+3 Anya Hindmarch
+3 Smythson
+3 Wilkin & Sons | Tiptree
+3 Hartley's | Hartleys
+3 Robertson's | Robertsons
+3 Rowntree's | Rowntrees | Rowntree
+3 Terry's | Terrys | Terry's Chocolate Orange
+3 Thorntons
+3 Green & Black's | Green and Blacks
+3 Bassett's | Bassetts | Liquorice Allsorts
+3 Maynards
+3 Fox's | Fox's Biscuits
+3 Jacob's | Jacobs
+3 Tunnock's | Tunnocks
+2 Walkers Shortbread
+3 Mr Kipling
+3 Warburtons
+3 Hovis
+3 Kingsmill
+3 Quorn
+3 Linda McCartney Foods
+3 Bernard Matthews
+3 Richmond Sausages | Richmond
+3 Ginsters
+3 Hula Hoops | KP Snacks | KP
+3 Monster Munch
+3 Quavers
+3 Wotsits
+3 Skips
+3 Scampi Fries
+3 Tyrrells
+3 Fentimans
+3 Britvic
+3 Schweppes
+3 Bulmers
+3 Strongbow
+3 Thatchers
+3 Fuller's | Fullers
+3 Greene King
+3 Bass | Bass Brewery
+3 Newcastle Brown Ale | Newcastle Brown
+3 BrewDog | Brewdog
+3 Old Speckled Hen
+3 Boddingtons
+3 Tennent's | Tennents
+3 Glenlivet
+3 Macallan | The Macallan
+3 Laphroaig
+3 Talisker
+3 Lagavulin
+3 Glenmorangie
+3 Famous Grouse | The Famous Grouse
+3 Bell's | Bells Whisky
+3 Chivas Regal | Chivas
+3 Ballantine's | Ballantines
+3 Dewar's | Dewars
+3 East India Company | Honourable East India Company | EIC
+3 Hudson's Bay Company | HBC | Hudsons Bay Company
+3 Lloyd's Register
+3 Bank of England
+3 Coutts
+3 Hoare & Co | C. Hoare & Co
+3 Child & Co
+3 Schroders
+3 N M Rothschild & Sons | Rothschild
+3 Barings | Barings Bank
+3 Hargreaves Lansdown
+3 Nationwide | Nationwide Building Society
+3 Halifax
+3 Abbey National
+3 TSB
+3 Metro Bank
+3 Starling | Starling Bank
+3 Virgin Money
+3 Admiral Group
+3 Direct Line
+3 Hiscox
+3 RSA Insurance
+3 Phoenix Group
+3 Experian
+3 RELX | Reed Elsevier
+3 WPP
+3 Sage | Sage Group
+3 Autonomy
+3 Darktrace
+3 Imagination Technologies
+3 Graphcore
+3 Wolfson Microelectronics
+3 Ferranti
+3 Marconi
+3 GEC | General Electric Company
+3 Plessey
+3 ICL | International Computers Limited
+3 Lyons | J. Lyons | LEO computer
+3 Leyland | British Leyland
+3 Austin
+3 Morris
+3 Rover
+3 Hillman
+3 Humber
+3 Sunbeam
+3 Riley
+3 Wolseley
+3 Reliant
+3 TVR
+3 Caterham
+3 Ariel
+3 Noble
+3 Ginetta
+3 Bristol Cars
+3 AC Cars
+3 Jensen
+3 De Havilland | de Havilland
+3 Supermarine
+3 Hawker | Hawker Siddeley
+3 Avro
+3 Vickers
+3 Short Brothers | Shorts
+3 Westland
+3 Bristol Aeroplane Company
+3 Handley Page
+3 Sopwith
+3 Norton
+3 BSA | Birmingham Small Arms
+3 Royal Enfield
+3 Brough Superior
+3 Vincent | Vincent HRD
+3 Matchless
+3 Velocette
+3 Moulton
+3 Pashley
+3 Dawes
+3 Boardman
+3 Hope | Hope Technology
+3 Sunspel
+3 John Smedley
+3 Turnbull & Asser
+3 Charles Tyrwhitt
+3 Thomas Pink
+3 Hawes & Curtis
+3 Lock & Co | Lock & Co Hatters
+3 Swaine Adeney Brigg
+3 Brigg | Brigg umbrellas
+3 Fox Umbrellas
+3 Globe-Trotter
+3 Ettinger
+3 Tanner Krolle
+3 Halcyon Days
+3 Spode
+3 Minton
+3 Royal Crown Derby
+3 Royal Worcester
+3 Moorcroft
+3 Burleigh
+3 Aga | AGA
+3 Rayburn
+3 Morphy Richards
+3 Russell Hobbs
+3 Kenwood | Kenwood Chef
+3 Swan
+3 Vax
+3 Henry | Numatic | Henry Hoover
+3 Hotpoint
+3 Belling
+3 Stannah
+3 Ronseal
+3 Dulux | ICI | Imperial Chemical Industries
+3 Farrow & Ball | Farrow and Ball
+3 Crown Paints | Crown
+3 Pilkington
+3 Tarmac
+3 Balfour Beatty
+3 Laing O'Rourke
+3 Taylor Wimpey | Wimpey
+3 Barratt | Barratt Homes
+3 Persimmon
+3 Berkeley Group
+3 British Land
+3 Land Securities | Landsec
+3 Savills
+3 Knight Frank
+3 Foxtons
+3 Zoopla
+3 Auto Trader | Autotrader
+3 Moneysupermarket
+3 Compare the Market
+3 Confused.com
+3 Gumtree
+3 Moonpig
+3 Funky Pigeon
+3 Hotel Chocolat
+3 Charbonnel et Walker
+3 Montezuma's
+3 Whittard | Whittard of Chelsea
+3 Clipper | Clipper Teas
+3 Pukka | Pukka Herbs
+3 Teapigs
+3 Ringtons
+3 Bettys | Bettys and Taylors
+3 Patisserie Valerie
+3 Leon
+3 Itsu
+3 Wasabi
+3 Yo! Sushi | YO! Sushi | Yo Sushi
+3 Byron
+3 GBK | Gourmet Burger Kitchen
+3 Prezzo
+3 Zizzi
+3 ASK Italian
+3 Bella Italia
+3 Harvester
+3 Toby Carvery
+3 Little Chef
+3 Wimpy
+3 Upper Crust
+3 Caffè Nero | Caffe Nero
+3 Black Sheep Coffee
+4 Whitechapel Bell Foundry
+4 John Brooke & Sons
+4 Royal Mint
+4 Berry Bros. & Rudd | Berry Bros
+4 Floris
+4 James Smith & Sons | James Smith umbrellas
+6 Shepherd Neame | Shepherd Neame Brewery :: A Kent brewer founded in 1698 that calls itself Britain's oldest brewer. It still uses water from an artesian well beneath the brewery.
+x Heinz | Kellogg's | Kelloggs | Coca-Cola | McDonald's :: An American company, not a British one.
+x Nestlé | Nestle | Lindt | Swatch :: A Swiss company, not a British one.
+x Britain | England | London | Plc | Limited | Ltd :: A place or a word on a company name. Which company?

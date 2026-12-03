@@ -1,0 +1,110 @@
+id: plant-eaters
+text: Name an animal that eats plants.
+category: nature
+flavor: Munching quietly on the kelp forest. Grazers never notice the shadow passing over them.
+rules: Any animal that mainly eats grass, leaves, fruit, seeds, nectar or other plants: a herbivore.
+---
+1 Cow | Cows | Cattle | Bull | Calf | Kow
+1 Horse | Horses | Pony | Ponies | Hourse
+1 Sheep | Lamb | Lambs | Ewe | Ram
+1 Rabbit | Rabbits | Bunny | Bunnies | Rabit | Hare | Hares
+1 Elephant | Elephants | Elefant | Elephent | African elephant | Asian elephant
+1 Giraffe | Giraffes | Giraf | Girafe | Jiraffe | Giraff
+1 Kangaroo | Kangaroos | Roo | Roos | Kangaru | Kangeroo | Wallaby | Wallabies
+1 Koala | Koalas | Koala bear | Kaola | Koalla
+1 Panda | Giant panda | Pandas | Panda bear | Pander
+1 Goat | Goats | Billy goat | Nanny goat | Kid | Gote
+1 Deer | Deers | Reindeer | Moose | Elk | Stag | Fawn | Dear
+1 Zebra | Zebras | Zeebra | Zebbra
+1 Hippo | Hippopotamus | Hippos | Hippopotamuses | Hippopotami | Hipo
+1 Guinea pig | Guinea pigs | Guineapig | Guinnea pig | Cavy
+1 Tortoise | Tortoises | Tortise | Tortoyse | Giant tortoise
+2 Wombat | Wombats | Wombatt
+2 Rhinoceros | Rhino | Rhinos | Rinoceros | Rhinocerous | White rhino | Black rhino
+2 Camel | Camels | Dromedary | Bactrian camel | Camal
+2 Llama | Llamas | Lama | Alpaca | Alpacas | Alpacca
+2 Donkey | Donkeys | Ass | Mule | Mules | Burro | Donky
+2 Gorilla | Gorillas | Gorrilla | Gorila
+2 Caterpillar | Caterpillars | Catapillar | Catterpillar
+2 Grasshopper | Grasshoppers | Locust | Locusts | Cricket | Crickets
+2 Snail | Snails | Slug | Slugs | Snale
+2 Bison | Buffalo | Buffaloes | American bison | Water buffalo | Cape buffalo
+2 Antelope | Antelopes | Gazelle | Gazelles | Impala | Springbok | Wildebeest | Gnu | Oryx | Kudu | Antilope
+2 Manatee | Manatees | Dugong | Dugongs | Sea cow | Sea cows
+2 Hamster | Hamsters | Hampster
+2 Squirrel | Squirrels | Squirel | Chipmunk | Chipmunks
+2 Mouse | Mice | Rat | Rats
+2 Beaver | Beavers | Bever
+2~ Pig | Pigs | Piglet | Hog :: Pigs will eat almost anything, but plenty of it is plants. The deep allows it.
+2 Possum | Possums | Brushtail possum | Ringtail possum | Posum
+2 Sloth | Sloths
+2 Parrot | Parrots | Cockatoo | Cockatoos | Galah | Galahs | Budgie | Budgies | Lorikeet | Rainbow lorikeet | Macaw | Parakeet
+2 Bee | Bees | Honeybee | Honey bee | Bumblebee
+2 Butterfly | Butterflies | Moth | Moths | Butterflys
+2 Iguana | Iguanas | Marine iguana | Green iguana
+2 Turtle | Green sea turtle | Green turtle | Sea turtle
+2 Duck | Ducks | Goose | Geese | Swan | Swans
+2 Emu | Emus | Ostrich | Ostriches
+2~ Chicken | Chickens | Hen | Hens | Chook | Chooks :: Chooks love a worm too, but they peck up plenty of seeds and greens. The deep allows it.
+2 Dinosaur | Brontosaurus | Diplodocus | Triceratops | Stegosaurus | Brachiosaurus | Ankylosaurus | Iguanodon | Parasaurolophus | Apatosaurus | Sauropod
+2 Orangutan | Orangutans | Orang-utan | Orangatan
+2 Capybara | Capybaras | Capibara
+2 Porcupine | Porcupines | Porcupin
+2 Tapir | Tapirs
+2 Yak | Yaks
+2 Ox | Oxen | Steer | Bullock
+2 Okapi | Okapis
+2 Fruit bat | Flying fox | Flying foxes | Fruit bats
+2 Toucan | Toucans | Hornbill
+2 Hummingbird | Hummingbirds | Honeyeater | Honeyeaters
+2 Pigeon | Pigeons | Dove | Doves
+2 Lemur | Lemurs
+2 Monkey | Monkeys | Howler monkey | Colobus
+2 Parrotfish | Parrot fish | Surgeonfish | Rabbitfish
+2 Sea urchin | Sea urchins | Urchin
+2 Aphid | Aphids | Greenfly | Weevil | Weevils | Termite | Termites
+2 Stick insect | Stick insects | Leaf insect
+2 Leafcutter ant | Leaf-cutter ant | Leafcutter ants
+2 Prairie dog | Prairie dogs | Marmot | Groundhog | Woodchuck
+2 Chinchilla | Chinchillas
+2 Gerbil | Gerbils
+2 Quokka | Quokkas | Quoka
+2 Pademelon | Pademelons | Potoroo | Bettong
+2 Vole | Voles | Lemming | Lemmings
+2 Pika | Pikas
+2 Hyrax | Rock hyrax | Dassie
+3 Muntjac | Barking deer
+3 Gerenuk | Giraffe gazelle
+3 Dik-dik | Dikdik
+3 Bongo | Bongos
+3 Nyala | Eland | Sable antelope | Gemsbok
+3 Takin | Takins
+3 Saiga | Saiga antelope
+3 Chevrotain | Mouse deer
+3 Guanaco | Vicuña | Vicuna
+3 Agouti | Paca | Mara | Viscacha
+3 Greater glider | Greater gliders
+3 Kakapo | Kākāpō
+3 Takahe | Takahē
+3 Cockatiel | Cockatiels
+3 Finch | Finches | Sparrow | Sparrows
+3 Grouse | Ptarmigan
+3 Tortoise beetle | Leaf beetle | Christmas beetle
+3 Katydid | Katydids
+3 Sawfly | Sawflies
+3 Shield bug | Stink bug | Stinkbug
+3 Grass carp | Carp | Koi
+3 Rudd | Tilapia
+3 Musk ox | Muskox
+3 Wisent | European bison | Aurochs
+3 Przewalski's horse | Przewalski horse | Takhi
+3 Onager | Kiang | Wild ass
+3 Pygmy hippo | Pygmy hippopotamus
+3 Gaur | Banteng | Zebu
+3 Markhor | Ibex | Chamois | Tahr
+3 Mountain goat | Bighorn sheep | Mouflon | Argali
+3 Proboscis monkey
+3 Gelada | Gelada baboon
+6 Hoatzin | Stinkbird :: A South American bird that eats only leaves and ferments them in its crop like a cow does, so it smells like manure.
+x Lion | Tiger | Shark | Wolf | Crocodile | Eagle :: A meat-eater, not interested in leaves at all.
+x Animal | Herbivore | Vegetarian :: Too general. Which animal?

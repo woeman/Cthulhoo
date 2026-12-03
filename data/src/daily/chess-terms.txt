@@ -1,0 +1,211 @@
+id: chess-terms
+text: Name a chess word or term.
+category: sport
+flavor: A board lies on the seabed mid-game. Something with too many arms is thinking about its next move.
+rules: Any chess term for moves, rules, tactics, strategy, notation, time controls or chess slang; piece names count too.
+---
+1 Checkmate | Check mate | Mate | Checkmated
+1 Check | In check | Checks
+1 Castling | Castle | Castled | Castles | Castleing
+1 Stalemate | Stale mate | Stalemated
+1 King | Kings
+1 Queen | Queens
+1 Knight | Knights | Horse | Nite
+1 Pawn | Pawns | Paun | Pawne
+1 Bishop | Bishops
+1 Rook | Rooks | Castle piece
+1 Grandmaster | Grand master | GM | Grandmasters
+2 En passant | En pasant | Enpassant | En passent
+2 Promotion | Promote | Pawn promotion | Queening | Queen a pawn | Underpromotion
+2 Opening | Openings
+2 Middlegame | Middle game
+2 Endgame | End game | Endgames | Ending
+2 Gambit | Gambits | Queen's Gambit | Queens Gambit
+2 Fork | Forks | Knight fork | Royal fork | Family fork
+2 Pin | Pins | Pinned | Absolute pin | Relative pin
+2 Skewer | Skewers | Skewered
+2 Discovered attack | Discovered check | Discovery
+2 Double check
+2 Sacrifice | Sac | Sacrificed | Exchange sacrifice
+2 Blunder | Blunders | Blundered
+2 Draw | Drawn | Drawn game | Draw offer
+2 Resign | Resignation | Resigns | Resigned
+2 Threefold repetition | Repetition | Three-fold repetition | Perpetual check | Perpetual
+2 Fifty-move rule | 50-move rule | Fifty move rule
+2 Insufficient material
+2 Touch-move | Touch move | J'adoube | Jadoube | I adjust
+2 Rank | Ranks
+2 File | Files | Open file | Half-open file
+2 Diagonal | Diagonals | Long diagonal
+2 Square | Squares | Light square | Dark square
+2 Board | Chessboard | Chess board
+2 White | Black
+2 Kingside | King's side | Kingside castling | Short castling | O-O
+2 Queenside | Queen's side | Queenside castling | Long castling | O-O-O
+2 Notation | Algebraic notation | Descriptive notation | PGN
+2 Clock | Chess clock | Timer
+2 Blitz | Blitz chess
+2 Bullet | Bullet chess
+2 Rapid | Rapid chess
+2 Classical | Classical chess
+2 Time control | Increment | Delay | Time trouble | Zeitnot | Flag | Flagged | Flagging
+2 Elo | Elo rating | Rating | ELO
+2 FIDE
+2 International Master | IM
+2 FIDE Master | FM | Candidate Master | CM
+2 World Champion | World Championship
+2 Candidates | Candidates Tournament
+2 Simul | Simultaneous exhibition | Simultaneous
+2 Blindfold chess | Blindfold
+2 Tournament | Swiss | Round robin | Swiss system
+2 Opponent
+2 Tempo | Tempi
+2 Zugzwang | Zugswang
+2 Zwischenzug | Intermezzo | In-between move
+2 Fianchetto | Fianchetto bishop | Fiancetto
+2 Develop | Development | Developing
+2 Centre | Center | Control the centre
+2 Pawn structure | Pawn chain | Pawn island
+2 Passed pawn | Passer | Protected passed pawn
+2 Doubled pawns | Doubled pawn
+2 Isolated pawn | Isolani | IQP
+2 Backward pawn
+2 Hanging pawns | Hanging piece | Hanging | En prise
+2 Outpost | Outposts
+2 Battery
+2 Exchange | Trade | Trading | Exchanges | The exchange
+2 Material | Material advantage | Up material
+2 Point count | Piece value | Piece values
+2 Minor piece | Minor pieces
+2 Major piece | Major pieces | Heavy pieces
+2 Back rank | Back-rank mate | Back rank mate
+2 Smothered mate
+2 Scholar's mate | Scholars mate
+2 Fool's mate | Fools mate
+2 Mate in one | Mate in two | Mate in 2 | Mate in 1
+2 Puzzle | Puzzles | Tactics | Tactic
+2 Combination | Combo
+2 Attack | Attacking
+2 Defence | Defense | Defending
+2 Threat | Threats
+2 Trap | Traps | Opening trap
+2 Variation | Variations | Line | Main line | Sideline
+2 Theory | Opening theory | Book | Book move | Out of book | Prep | Preparation
+2 Novelty | Theoretical novelty | TN
+2 Engine | Chess engine | Stockfish | Computer | AlphaZero | Leela
+2 Analysis | Analyse | Analyze
+2 Brilliant move | Brilliancy | Exclamation mark
+2 Question mark | Dubious move | Mistake | Inaccuracy
+2 Swindle | Swindled
+2 Opposition | Distant opposition
+2 Triangulation
+2 Lucena position | Lucena
+2 Philidor position | Philidor
+2 Fortress
+2 Desperado
+2 Windmill
+2 Deflection | Decoy
+2 Overloading | Overloaded
+2 Interference
+2 Clearance
+2 X-ray | X-ray attack
+2 Removing the defender | Remove the guard
+2 Trapped piece
+2 Bad bishop | Good bishop
+2 Bishop pair | Two bishops
+2 Opposite-coloured bishops | Opposite coloured bishops | Opposite-colored bishops
+2 Kingside attack | Pawn storm
+2 Minority attack
+2 Prophylaxis
+2 Initiative
+2 Space | Space advantage
+2 Compensation
+2 Counterplay
+2 Weakness | Weak square | Hole
+2 Luft
+2 Patzer | Fish | Woodpusher | Wood pusher
+2 Kibitzer | Kibitz | Kibitzing
+2 Coffeehouse | Coffee house chess
+2 Hope chess
+2 Chess960 | Fischer Random | Chess 960 | Freestyle chess
+2 Bughouse | Bug house
+2 Correspondence chess
+2 Armageddon
+2 Tiebreak | Tiebreaks | Tie-break
+2 Adjournment | Adjourned | Sealed move
+2 Arbiter
+2 Score sheet | Scoresheet
+2 Illegal move
+2 Sicilian | Sicilian Defence | Sicilian Defense
+2 Ruy Lopez | Spanish | Spanish Opening
+2 French Defence | French Defense | French
+2 Caro-Kann | Caro Kann
+2 King's Indian | King's Indian Defence | Kings Indian
+2 Italian Game | Italian | Giuoco Piano
+2 London System | London
+2 English Opening | English
+3 Interpose | Interposition | Block
+3 Quiet move
+3 Waiting move
+3 Pawn break | Lever
+3 Hypermodern | Hypermodernism
+3 Blockade | Blockader
+3 Overprotection
+3 Rook lift
+3 Seventh rank | Pigs on the seventh | Rook on the seventh
+3 Greek gift | Greek gift sacrifice | Bxh7
+3 Anastasia's mate
+3 Arabian mate
+3 Boden's mate
+3 Epaulette mate
+3 Legal's mate
+3 Opera mate
+3 Damiano's mate
+3 Hook mate
+3 Corridor mate
+3 Ladder mate | Lawnmower mate
+3 Réti manoeuvre | Reti maneuver
+3 Saavedra position
+3 Vancura position
+3 Key square | Key squares
+3 Square of the pawn | Rule of the square
+3 Wrong bishop | Wrong rook pawn
+3 Shouldering
+3 Mutual zugzwang
+3 Problem | Chess problem | Composition | Study | Endgame study
+3 Helpmate | Selfmate
+3 Retrograde analysis
+3 Tablebase | Endgame tablebase
+3 Horizon effect
+3 Ply
+3 Centipawn
+3 Draw by agreement | Grandmaster draw
+3 Berlin draw | Berlin Defence | Berlin wall
+3 Poisoned pawn
+3 Marshall Attack
+3 Fried Liver | Fried Liver Attack
+3 Dragon | Sicilian Dragon
+3 Najdorf
+3 Hedgehog
+3 Stonewall
+3 Benko Gambit
+3 Evans Gambit
+3 King's Gambit
+3 Grob | Orangutan | Bongcloud
+3 Elephant Gambit
+3 Scandinavian | Centre Counter
+3 Alekhine's Defence | Alekhine
+3 Pirc
+3 Grünfeld | Grunfeld
+3 Nimzo-Indian | Nimzo
+3 Dutch Defence | Dutch
+3 Slav | Semi-Slav
+3 Catalan
+3 Petroff | Petrov | Russian Game
+3 Two Knights
+3 Vienna Game | Vienna
+3 Scotch | Scotch Game
+6 Trébuchet | Trebuchet :: A king-and-pawn endgame of mutual zugzwang: whoever has to move loses, named after the medieval siege engine.
+6 Swallow's tail mate | Guéridon mate :: A queen checkmate with the king's two retreat squares blocked by its own pieces, forming a shape like a swallow's tail.
+x Checkers | Draughts | Kinged :: That's the other board game on these squares.
+x Snap | Bingo :: Wrong game entirely.

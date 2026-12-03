@@ -1,0 +1,286 @@
+# Name something or someone from Tudor England.
+
+Question id: `things-from-tudor-times` · category: history · source: `data/daily-more.json`
+
+Rules: Any real person, object, place, event, custom or idea from England under the Tudors, from 1485 to 1603.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (260 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Henry VIII — Henry the Eighth | King Henry VIII | Henry the 8th | Henery VIII
+- Elizabeth I — Elizabeth the First | Queen Elizabeth I | Good Queen Bess | The Virgin Queen | Gloriana | Elizabeth Tudor
+- Anne Boleyn — Ann Boleyn | Anne Bolyn | Anne Bullen | Boleyn
+- Six wives — Six wives of Henry VIII | Wives of Henry VIII
+- William Shakespeare — Shakespeare | The Bard | Shakespear | Shakespere
+- Ruff — Ruffs | Neck ruff | Ruffle collar
+- Tower of London — The Tower
+- Spanish Armada — Armada | Spanish Amarda
+- Mary I — Bloody Mary | Mary Tudor | Queen Mary I | Mary the First
+- Henry VII — Henry the Seventh | Henry Tudor
+
+### Tier 2: common (97)
+
+- Catherine of Aragon — Katherine of Aragon | Catherine of Arragon
+- Jane Seymour — Jane Seymore
+- Anne of Cleves — Ann of Cleves
+- Catherine Howard — Katherine Howard | Kathryn Howard
+- Catherine Parr — Katherine Parr | Kateryn Parr
+- Edward VI — Edward the Sixth | Boy king
+- Lady Jane Grey — Jane Grey | Nine Days' Queen
+- Mary, Queen of Scots — Mary Stuart
+- Thomas Cromwell — Cromwell
+- Thomas More — Sir Thomas More | St Thomas More | Utopia
+- Cardinal Wolsey — Thomas Wolsey | Wolsey
+- Thomas Cranmer — Cranmer
+- Francis Drake — Sir Francis Drake | Drake
+- Walter Raleigh — Sir Walter Raleigh | Raleigh | Walter Ralegh
+- Robert Dudley — Earl of Leicester | Dudley
+- William Cecil — Lord Burghley | Burghley | Cecil
+- Francis Walsingham — Walsingham | Spymaster
+- Christopher Marlowe — Marlowe | Kit Marlowe
+- Hans Holbein — Holbein | Hans Holbein the Younger
+- Mary Rose
+- Hampton Court — Hampton Court Palace
+- Globe Theatre — The Globe
+- Field of the Cloth of Gold — Cloth of Gold
+- Battle of Bosworth — Bosworth | Bosworth Field
+- Richard III — Richard the Third
+- Wars of the Roses — War of the Roses | Tudor rose
+- Reformation — English Reformation | Break with Rome | Protestant Reformation
+- Church of England — Anglican Church | Act of Supremacy
+- Dissolution of the Monasteries — Monasteries
+- Pilgrimage of Grace
+- Traitors' Gate
+- Beefeaters — Yeomen Warders | Yeoman Warders
+- Doublet — Doublets | Hose | Doublet and hose
+- Farthingale — Farthingales | Hooped skirt
+- Codpiece — Codpieces
+- Corset — Bodice | Stomacher
+- French hood — Gable hood
+- Banquet — Feast | Tudor feast | Banquets
+- Mead — Ale | Small beer
+- Pottage
+- Marchpane — Marzipan
+- Trencher — Trenchers
+- Manchet bread — Manchet
+- Jester — Fool | Court jester | Will Somers
+- Jousting — Joust | Tournament | Tilt
+- Real tennis — Royal tennis | Tennis
+- Bear-baiting — Bear garden
+- Archery — Longbow | Archery practice
+- Lute — Lutes
+- Galliard — Pavane | Volta | Lavolta
+- Madrigal — Madrigals
+- Greensleeves
+- Tudor houses — Half-timbered houses | Timber-framed houses | Wattle and daub | Black and white houses
+- Thatched roof — Thatch
+- Chimney — Chimneys
+- Glass windows — Leaded windows | Lattice windows
+- Four-poster bed
+- Long gallery
+- Knot garden — Knot gardens
+- Privy — Garderobe | Close stool | Groom of the Stool
+- Chamber pot — Chamber pots
+- Plague — Sweating sickness | Sweat
+- Barber-surgeon — Barber surgeons | Leeches | Bloodletting
+- Smallpox
+- Pomander — Pomanders
+- Ceruse — White lead makeup | White face paint | Venetian ceruse
+- Hornbook — Hornbooks
+- Grammar school — Grammar schools
+- Quill — Quill pen | Ink
+- Wax seal — Seal | Great Seal
+- Printing press — Printing | Caxton
+- Tyndale Bible — William Tyndale | Tyndale
+- Book of Common Prayer — Prayer Book
+- Galleon — Galleons
+- Privateer — Privateers | Sea dogs
+- John Hawkins — Hawkins
+- Martin Frobisher — Frobisher
+- Roanoke — Lost Colony | Roanoke Colony
+- Virginia
+- Tobacco — Pipe smoking
+- Potato — Potatoes
+- Turkey — Turkeys
+- Sumptuary laws — Sumptuary law
+- Poor Laws — Poor Law | Elizabethan Poor Law
+- Vagabonds — Sturdy beggars | Beggars
+- Stocks — Pillory
+- Ducking stool
+- Babington Plot
+- Ridolfi Plot
+- Throckmorton Plot
+- Essex Rebellion — Earl of Essex | Robert Devereux
+- Wyatt's Rebellion — Thomas Wyatt
+- Kett's Rebellion — Robert Kett
+- Cornish Rebellion — Prayer Book Rebellion
+- Lambert Simnel — Simnel
+- Perkin Warbeck — Warbeck
+- Princes in the Tower
+
+### Tier 3: known to fans (134)
+
+- Elizabeth of York
+- Margaret Beaufort — Lady Margaret Beaufort
+- Arthur, Prince of Wales — Prince Arthur | Arthur Tudor
+- Margaret Tudor
+- Mary Tudor, Queen of France — Mary, Queen of France
+- Henry FitzRoy — Duke of Richmond
+- Philip II — Philip of Spain | King Philip
+- Bess of Hardwick — Hardwick Hall
+- Charles Brandon — Duke of Suffolk
+- Thomas Howard — Duke of Norfolk
+- Henry Howard — Earl of Surrey
+- Thomas Seymour
+- Edward Seymour — Duke of Somerset | Lord Protector Somerset
+- John Dudley — Duke of Northumberland
+- Thomas Boleyn
+- George Boleyn
+- Mary Boleyn
+- Thomas Culpeper — Culpeper
+- Francis Dereham
+- Mark Smeaton
+- Stephen Gardiner
+- Reginald Pole — Cardinal Pole
+- John Fisher — Bishop Fisher
+- Hugh Latimer — Latimer
+- Nicholas Ridley — Ridley
+- Anne Askew
+- Edmund Campion
+- Robert Cecil
+- John Dee — Dr Dee
+- Edmund Spenser — Spenser | The Faerie Queene
+- Philip Sidney — Sir Philip Sidney
+- Ben Jonson
+- Thomas Kyd — The Spanish Tragedy
+- Richard Burbage — Burbage
+- William Byrd — Byrd
+- Thomas Tallis — Tallis
+- John Dowland — Dowland
+- Nicholas Hilliard — Hilliard | Miniatures
+- Thomas Wyatt the poet — Sir Thomas Wyatt
+- Roger Ascham
+- Thomas Gresham — Gresham | Royal Exchange
+- Richard Grenville — Revenge
+- Humphrey Gilbert
+- John Cabot — Cabot
+- Sebastian Cabot
+- Thomas Cavendish
+- Ark Royal
+- Fire ships
+- Gravelines — Battle of Gravelines
+- Tilbury — Tilbury speech
+- Loss of Calais — Calais
+- Flodden — Battle of Flodden
+- Solway Moss — Battle of Solway Moss
+- Rough Wooing
+- Laws in Wales Acts — Act of Union 1536
+- Nine Years' War — Tyrone's Rebellion
+- Star Chamber — Court of Star Chamber
+- Privy Council
+- Justices of the Peace — JP
+- Muster — Musters | Trained bands
+- Beacons — Beacon
+- Enclosure — Enclosures
+- Wool trade — Wool | Cloth trade
+- Merchant Adventurers
+- Muscovy Company
+- East India Company
+- The Theatre
+- The Curtain
+- Rose Theatre — The Rose
+- Swan Theatre — The Swan
+- Morality play — Mystery plays | Mummers
+- Maypole — May Day
+- Twelfth Night — Wassail
+- Lord of Misrule
+- Hawking — Falconry | Falcon
+- Hunting — Deer park
+- Bowls — Bowling
+- Cockfighting
+- Football — Mob football
+- Nonsuch Palace — Nonsuch
+- Whitehall Palace — Whitehall
+- Greenwich Palace — Palace of Placentia
+- Richmond Palace
+- Eltham Palace
+- Leeds Castle
+- Hever Castle — Hever
+- Sudeley Castle — Sudeley
+- Kenilworth — Kenilworth Castle
+- Burghley House
+- Longleat
+- Hatfield House — Hatfield
+- Little Moreton Hall
+- Sutton Place
+- Compton Wynyates
+- Gentleman — Gentry
+- Yeoman — Yeomen
+- Apprentice — Apprentices
+- Guilds — Guild
+- Mercers — Mercer
+- Groats — Groat | Shilling | Sovereign | Angel coin | Testoon
+- Debasement — Great Debasement
+- Gillyflowers — Gillyflower
+- Sugar — Sugar teeth | Black teeth
+- Spices — Nutmeg | Cloves
+- Venison
+- Pies — Pie | Coffin pastry
+- Sack — Sherry
+- Hippocras
+- Cushion — Embroidery | Blackwork
+- Lace — Bobbin lace
+- Starch
+- Partlet
+- Jerkin
+- Bonnet — Flat cap | Tudor bonnet | Statute cap
+- Gauntlets — Gloves
+- Rapier — Swordsmanship
+- Arquebus — Matchlock | Musket
+- Pike — Pikemen | Halberd
+- Cannon — Culverin | Demi-culverin
+- Book of Martyrs — Foxe's Book of Martyrs | John Foxe
+- Act of Uniformity
+- Act of Succession
+- Elizabethan Religious Settlement — Religious Settlement
+- Thirty-Nine Articles
+- Recusants — Recusant | Priest holes | Priest hole
+- Pope — Papal Bull | Excommunication
+- Divorce — Annulment | King's Great Matter
+- Wolf Hall
+- Tudor Navy — Navy Royal
+- Henry Grace à Dieu — Great Harry
+- Golden Hind
+- Circumnavigation
+- Northwest Passage
+- Newfoundland
+
+### Tier 4: obscure (18)
+
+- Cheapside Hoard
+- Holbein's Ambassadors — The Ambassadors
+- Armada Portrait
+- Ditchley Portrait
+- Rainbow Portrait
+- Darnley Portrait
+- Anthony Babington — Babington
+- Mary Shelton
+- Jane Boleyn — Lady Rochford
+- Will Kemp — Kemp's Jig
+- Richard Tarlton — Tarlton
+- Edward Alleyn — Alleyn
+- Philip Henslowe — Henslowe
+- Bishops' Bible
+- Geneva Bible
+- Great Bible
+- Valor Ecclesiasticus
+- Robert Aske — Aske
+
+### Tier 6: rare jackpots (1)
+
+- Ermine Portrait

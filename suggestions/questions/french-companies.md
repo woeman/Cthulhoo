@@ -1,0 +1,334 @@
+# Name a company from France.
+
+Question id: `french-companies` · category: misc · source: `data/daily-more.json`
+
+Rules: Any company founded or headquartered in France, past or present, by its name or a famous brand of its own.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (300 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Louis Vuitton — LV | Louis Vitton | Louis Vuiton | Lois Vuitton | Louie Vuitton
+- Chanel — Channel | Chanell | Chanelle
+- L'Oréal — Lorial | Loreal Paris
+- Peugeot — Peugot | Pugeot | Peugeut
+- Renault — Renalt | Reno | Renaut
+- Citroën — Citron | Citreon
+- Michelin — Michellin | Michlin
+- Danone — Dannon | Danon
+- Hermès — Hermez
+- Dior — Christian Dior | Dior Couture
+
+### Tier 2: common (60)
+
+- LVMH — Moët Hennessy Louis Vuitton
+- Yves Saint Laurent — Saint Laurent | YSL | Yves St Laurent
+- Givenchy — Givenchey
+- Cartier — Cartiay
+- Lacoste — Lacost
+- Bic
+- Carrefour — Carefour | Carrefore
+- Air France
+- Total — TotalEnergies
+- Airbus — Airbus Industrie
+- Dassault — Dassault Aviation | Dassault Systèmes
+- Thales
+- Safran
+- Alstom
+- Bouygues
+- Vinci
+- AXA
+- BNP Paribas — BNP | Paribas
+- Société Générale — SocGen
+- Crédit Agricole
+- Orange — France Télécom
+- Ubisoft — Ubisof
+- Sanofi — Sanofi-Aventis
+- Decathlon — Decatlon
+- Moët & Chandon — Moet
+- Dom Pérignon
+- Hennessy — Henessy | Hennesy
+- Rémy Martin
+- Pernod Ricard — Pernod | Ricard
+- Evian
+- Perrier
+- Badoit
+- Président — President cheese
+- Bonne Maman
+- Yoplait
+- Ladurée
+- Pierre Hermé
+- Tefal — T-fal
+- Le Creuset — Le Cruset
+- Moulinex
+- Rowenta
+- Lancôme
+- Garnier
+- Clarins
+- Sephora — Sefora
+- Kering
+- Balenciaga
+- Celine
+- Longchamp
+- Chloé
+- Lanvin
+- Balmain
+- Jean Paul Gaultier — Gaultier | JPG
+- Christian Louboutin — Louboutin
+- Guerlain
+- Van Cleef & Arpels — Van Cleef
+- Boucheron
+- Baccarat
+- Christofle
+- Lalique
+
+### Tier 3: known to fans (221)
+
+- Gucci
+- Saint-Gobain
+- Schneider Electric — Schneider
+- Legrand
+- Capgemini
+- Atos
+- Accor — Accor Hotels | Novotel | Ibis | Sofitel | Mercure
+- Club Med — Club Méditerranée
+- Sodexo
+- Engie — GDF Suez
+- EDF — Électricité de France
+- SNCF — TGV
+- RATP
+- La Poste
+- Publicis
+- Havas
+- Vivendi
+- Canal+
+- TF1
+- Gaumont
+- Pathé
+- Deezer
+- Dailymotion
+- BlaBlaCar
+- Criteo
+- Mistral AI — Mistral
+- Doctolib
+- Leboncoin
+- Fnac
+- Galeries Lafayette — Lafayette
+- Printemps
+- Le Bon Marché — Bon Marche
+- Auchan
+- E.Leclerc — Leclerc
+- Intermarché
+- Casino Guichard — Géant Casino
+- Monoprix
+- Picard
+- Bugatti
+- Alpine — Alpine cars
+- DS Automobiles — DS
+- Simca
+- Panhard
+- Talbot
+- Delage
+- Delahaye
+- Facel Vega
+- Venturi
+- Valeo
+- Faurecia — Forvia
+- Plastic Omnium — OPmobility
+- Hutchinson
+- Eurocopter — Airbus Helicopters
+- Arianespace — Ariane
+- ATR
+- Daher
+- Naval Group — DCNS
+- Nexter — KNDS
+- MBDA
+- Air Liquide
+- Arkema
+- Essilor — EssilorLuxottica
+- Babolat
+- Rossignol
+- Salomon
+- Look Cycle — Look
+- Time — Time Sport
+- Mavic
+- Zodiac
+- Bénéteau
+- Jeanneau
+- Petzl
+- Millet
+- Aigle
+- Le Coq Sportif — Le Coq
+- Kickers
+- Veja
+- Petit Bateau
+- Agnès b.
+- Sandro
+- Maje
+- Kenzo
+- Jacquemus
+- Sézane
+- A.P.C. — APC
+- The Kooples
+- Comptoir des Cotonniers
+- Repetto
+- Saint James
+- Armor-Lux
+- Pierre Cardin — Cardin
+- Courrèges
+- Nina Ricci
+- Rochas
+- Jean Patou — Patou
+- Paco Rabanne — Rabanne
+- Thierry Mugler — Mugler
+- Isabel Marant
+- Goyard
+- Moynat
+- Caudalie
+- Nuxe
+- Avène
+- La Roche-Posay
+- Vichy
+- Bioderma
+- Uriage
+- L'Occitane — L'Occitane en Provence
+- Diptyque
+- Fragonard
+- Yves Rocher
+- Biotherm
+- Sisley
+- Christian Lacroix — Lacroix
+- Bel Group — Bel | The Laughing Cow | La Vache qui rit | Babybel | Mini Babybel | Boursin
+- Lactalis — Galbani
+- Bongrain — Savencia | Saint Agur
+- Roquefort Société
+- Lu — Petit Écolier | Prince
+- St Michel
+- Bonduelle
+- Andros
+- Maille
+- Amora
+- Lesieur
+- Fleury Michon
+- Herta
+- Brioche Pasquier — Pasquier
+- Harry's
+- Poulain
+- Carambar
+- Orangina
+- Pastis 51 — 51
+- Cointreau
+- Grand Marnier
+- Bénédictine
+- Chartreuse
+- Lillet
+- Veuve Clicquot — Veuve Cliquot | Veuve
+- Krug
+- Bollinger
+- Taittinger
+- Laurent-Perrier
+- Ruinart
+- Mumm — G.H. Mumm
+- Piper-Heidsieck
+- Perrier-Jouët
+- Nicolas Feuillatte
+- Lanson
+- Pol Roger
+- Château Lafite Rothschild — Lafite
+- Château Margaux
+- Château Latour
+- Château d'Yquem — Yquem
+- Martell
+- Courvoisier
+- Kronenbourg — Kronenbourg 1664 | 1664
+- Paul — Paul bakery
+- Brioche Dorée
+- Hippopotamus
+- Buffalo Grill
+- Ankama
+- Gameloft
+- Dontnod
+- Quantic Dream
+- Arkane — Arkane Studios
+- Asobo — Asobo Studio
+- Focus Entertainment
+- Infogrames — Atari SA
+- Cyanide
+- Spiders
+- Ledger
+- OVHcloud — OVH
+- Free — Iliad
+- SFR
+- Bouygues Telecom
+- Alcatel — Alcatel-Lucent
+- Parrot
+- Archos
+- Withings
+- Devialet
+- Focal
+- Cabasse
+- Thomson
+- Sagem
+- Ingenico
+- Worldline
+- Amundi
+- Natixis
+- Crédit Mutuel — CIC
+- La Banque Postale
+- Rothschild & Co — Rothschild
+- Eurazeo
+- Wendel
+- Bolloré
+- Lagardère — Relay
+- Hachette — Hachette Livre
+- Gallimard
+- Flammarion
+- Larousse
+- Le Monde
+- Le Figaro
+- Libération
+- L'Équipe
+- Agence France-Presse — AFP
+- Opinel
+- Laguiole
+- Staub
+- Emile Henry
+- Duralex
+- Arc — Arc International | Luminarc
+- Smoby
+- Vilac
+- Janod
+- Djeco
+- Asmodee
+- Clairefontaine
+- Rhodia
+- Exacompta
+- Maped
+- Sennelier
+
+### Tier 4: obscure (8)
+
+- French East India Company — Compagnie des Indes
+- Saint-Louis — Cristallerie Saint-Louis
+- Sèvres — Manufacture de Sèvres
+- Gobelins — Manufacture des Gobelins
+- Aubusson
+- Breguet
+- Pernod Fils
+- Lumière — Société Lumière
+
+### Tier 6: rare jackpots (1)
+
+- Monnaie de Paris — Paris Mint
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Nestlé | Rolex | Swatch — "A Swiss company, not a French one."
+- Ferrari | Prada | Armani | Fiat | Ferrero | Nutella — "An Italian company, not a French one."
+- France | Paris | Company | Boutique | Haute couture | Maison — "A place or a word for a shop. Which company?"

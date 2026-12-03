@@ -1,0 +1,146 @@
+id: contractions
+text: Give a contraction, a shortened word with an apostrophe like can't.
+category: language
+flavor: The old charts are full of shortened words, scratched in a hurry by sailors with no time for the rest.
+rules: Any English contraction made by squashing words together, usually with an apostrophe. Apostrophes can be left out.
+---
+1 Can't | Cant | Can,t | Carnt
+1 Don't | Dont | Do'nt
+1 Won't | Wont | Wo'nt
+1 Isn't | Isnt | Is'nt
+1 I'm
+1 It's | Its
+1 Didn't | Didnt | Did'nt
+1 Doesn't | Doesnt | Does'nt | Dosen't | Dosent
+1 Aren't | Arent | Are'nt
+1 Wasn't | Wasnt | Was'nt
+1 You're | Youre | Your'e
+1 They're | Theyre | They'r
+1 We're
+1 Couldn't | Couldnt | Could'nt | Coudn't
+1 Wouldn't | Wouldnt | Would'nt | Woudn't
+1 Shouldn't | Shouldnt | Should'nt | Shoudn't
+1 Haven't | Havent | Have'nt
+1 Let's | Lets
+2 Hasn't | Hasnt
+2 Hadn't | Hadnt
+2 Weren't | Werent
+2 Mustn't | Mustnt | Musn't
+2 Needn't | Neednt
+2 Mightn't | Mightnt
+2 Shan't | Shant | Sha'n't
+2 Ain't | Aint
+2 I've | Ive
+2 I'll
+2 I'd
+2 You've | Youve
+2 You'll | Youll
+2 You'd | Youd
+2 He's | Hes
+2 He'll
+2 He'd | Hed
+2 She's | Shes
+2 She'll
+2 She'd
+2 It'll | Itll
+2 It'd | Itd
+2 We've | Weve
+2 We'll
+2 We'd
+2 They've | Theyve
+2 They'll | Theyll
+2 They'd | Theyd
+2 That's | Thats
+2 That'll | Thatll
+2 That'd | Thatd
+2 There's | Theres
+2 There'll | Therell
+2 There'd | Thered
+2 Here's | Heres
+2 What's | Whats
+2 What'll | Whatll
+2 What're | Whatre
+2 What've | Whatve
+2 Where's | Wheres
+2 Where'd | Whered
+2 When's | Whens
+2 Who's | Whos
+2 Who'll | Wholl
+2 Who'd | Whod
+2 Who've | Whove
+2 Why's | Whys
+2 Why'd | Whyd
+2 How's | Hows
+2 How'd | Howd
+2 Could've | Couldve | Could of
+2 Would've | Wouldve | Would of
+2 Should've | Shouldve | Should of
+2 Might've | Mightve
+2 Must've | Mustve
+2 Y'all | Yall | Ya'll
+2 Ma'am | Maam
+2 O'clock | Oclock
+2 Gonna
+2 Wanna
+2 Gotta
+2 Gimme
+2 Lemme
+2 Dunno
+2 Kinda
+2 Sorta
+2 Outta
+2 Lotta
+2 'Cause | Cause | Cos | Coz | 'Cos
+2 Rock 'n' roll | Rock n roll | Rock 'n roll
+3 Oughtn't | Oughtnt
+3 Daren't | Darent
+3 Mayn't
+3 Shouldn't've | Shouldntve
+3 Wouldn't've | Wouldntve
+3 Couldn't've | Couldntve
+3 Y'all'd've
+3 'Tis | Tis | Tis'
+3 'Twas | Twas
+3 'Twill
+3 E'er
+3 Ne'er | Neer
+3 O'er | Oer
+3 E'en
+3 'Em
+3 Gov't | Govt
+3 Int'l | Intl
+3 Nat'l | Natl
+3 C'mon | Cmon
+3 G'day | Gday | G'Day
+3 Howdy
+3 Y'know | Yknow
+3 D'you | Dyou
+3 Whatcha | Watcha
+3 Gotcha
+3 Betcha
+3 Dontcha
+3 Wassup | Wazzup | Whassup
+3 Innit
+3 S'pose | Spose
+3 Bo'sun | Bosun | Bo's'n | Boatswain
+3 Hallowe'en | Halloween
+3 Ol' | Ol
+3 Li'l | Lil
+3 Fish 'n' chips | Fish n chips
+3 Amn't | Amnt
+3 There're | Therere
+3 Here'll
+3 This'll
+3 How'll
+3 Where've
+3 Where're
+3 Somebody's
+3 Everyone's
+3 Nothing's
+3 Something's
+3 I'd've | Id've
+3 Ne'er-do-well | Neer-do-well
+3 Will-o'-the-wisp | Will o the wisp
+3 Jack-o'-lantern | Jack o lantern | Jack-o-lantern
+3 Man-o'-war | Man o war | Man-of-war
+6 Fo'c'sle | Fo'c's'le | Focsle | Forecastle :: Sailors' squashed way of saying forecastle, the crew's quarters up at the bow, often written with two or even three apostrophes.

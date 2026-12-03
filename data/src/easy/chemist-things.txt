@@ -1,0 +1,69 @@
+id: chemist-things
+text: Name something you can buy at a chemist (pharmacy).
+category: misc
+flavor: A bottle with no label waits on the top shelf of the drowned pharmacy. Take two, says the dark.
+rules: Anything sold at a chemist or pharmacy, by its everyday or brand name.
+---
+1 Medicine | Medication | Medicines | Tablets | Pills | Capsules | Prescription | Script | Prescriptions | Meds
+1 Panadol | Paracetamol | Pain relief | Painkillers | Pain killers | Tylenol | Panadeine | Headache tablets
+1 Band-Aids | Bandaids | Band aids | Plasters | Bandaid | Band-aid | Elastoplast | Bandage | Bandages
+1 Nurofen | Ibuprofen | Advil | Aspirin | Disprin | Anti-inflammatories
+1 Cough syrup | Cough medicine | Cough mixture | Cough drops | Lozenges | Strepsils | Throat lozenges | Cough lollies | Bisolvon
+1 Sunscreen | Sunblock | Suncream | Sun cream | Sunscream | SPF | Zinc | Cancer Council sunscreen
+1 Vitamins | Vitamin C | Multivitamins | Supplements | Fish oil | Vitamin D | Berocca | Gummy vitamins | Iron tablets
+1 Toothpaste | Toothbrush | Floss | Dental floss | Mouthwash | Colgate | Oral-B | Electric toothbrush
+1 Shampoo | Conditioner | Hair dye | Hair colour | Dry shampoo
+1 Makeup | Make-up | Lipstick | Mascara | Foundation | Eyeliner | Nail polish | Nail varnish | Blush | Concealer | Maybelline
+2 Tissues | Kleenex | Tissue | Hankies
+2 Soap | Body wash | Hand wash | Shower gel | Dove | Hand sanitiser | Hand sanitizer | Sanitiser
+2 Moisturiser | Moisturizer | Lotion | Body lotion | Hand cream | Sorbolene | Cetaphil | QV | Nivea | Vaseline | Lip balm | Chapstick | Paw Paw cream | Lucas Papaw
+2 Deodorant | Deoderant | Roll-on | Antiperspirant | Rexona | Lynx | Body spray
+2 Perfume | Cologne | Aftershave | Fragrance
+2 Razors | Razor | Shaving cream | Shaving foam | Gillette | Wax strips | Hair removal | Veet
+2 Nappies | Diapers | Huggies | Baby wipes | Wipes | Nappy rash cream | Sudocrem | Baby formula | Formula | Dummy | Baby bottles
+2 Antiseptic | Dettol | Savlon | Betadine | Antiseptic cream | Bepanthen | Burn cream | Tea tree oil
+2 Thermometer | Thermometers
+2 Hay fever tablets | Antihistamine | Antihistamines | Claratyne | Telfast | Zyrtec | Allergy tablets | Nasal spray | Eye drops
+2 Cold and flu tablets | Cold and flu | Codral | Sudafed | Lemsip | Vicks | Vicks VapoRub | Lemon drink
+2 Ventolin | Puffer | Asthma puffer | Inhaler | Spacer
+2 Hot water bottle | Heat pack | Wheat bag | Ice pack | Cold pack | Deep Heat | Voltaren | Tiger Balm | Dencorub
+2 Glasses | Reading glasses | Readers | Sunglasses | Contact lens solution | Contact lenses
+2 First aid kit | First-aid kit | Gauze | Crepe bandage | Sling | Tweezers | Tape | Medical tape | Cotton wool
+2 Hair ties | Hair elastics | Bobby pins | Hairbrush | Brush | Comb | Hair clips | Scrunchies
+2 Nail clippers | Nail file | Emery board | Nail scissors
+2 Cotton buds | Cotton tips | Q-tips | Cotton balls | Ear buds
+2 Lollies | Mints | Chewing gum | Gum | Chocolate | Snacks | Drinks | Protein bars | Muesli bars
+2 Gift sets | Gifts | Gift | Gift boxes | Gift cards | Candles
+2 Insect repellent | Aerogard | Rid | Bug spray | Mozzie spray | Stingose | Antihistamine cream
+2 Flu shot | Vaccine | Vaccination | Flu jab | Injection
+2 Blood pressure check | Blood pressure monitor | Scales | Weighing scales
+2 Heartburn tablets | Antacid | Mylanta | Gaviscon | Quick-Eze | Rennie
+2 Laxatives | Fibre supplement | Metamucil | Probiotics | Hydralyte | Electrolytes | Gastrolyte | Rehydration
+2 Sleeping tablets | Melatonin | Sleep aid | Restavit
+2 Ear plugs | Earplugs | Ear drops | Eye mask
+2 Wart treatment | Corn pads | Blister pads | Foot cream | Foot powder | Athlete's foot cream | Scholl | Orthotics | Insoles
+2 Head lice treatment | Nit comb | Lice shampoo | KP24 | Nit treatment
+2 Hair gel | Hairspray | Hair spray | Wax | Mousse
+2 Face wash | Cleanser | Face mask | Face masks | Serum | Toner | Skin care | Skincare | Acne cream | Clearasil | Pimple patches
+2 Hair straightener | Hair dryer | Hairdryer | Curling iron | Electric shaver | Shaver
+2 Walking stick | Crutches | Wheelchair | Walker | Walking frame | Mobility aids
+2 Pill box | Pill organiser | Webster pack | Dose box
+2 Bath salts | Epsom salts | Bath bombs | Bubble bath
+3 Smoking patches | Nicotine patches | Nicotine gum | Quit smoking
+3 Glucose tablets | Jelly beans | Blood glucose meter | Glucose monitor | Test strips | Insulin
+3 Rubbing alcohol | Isopropyl alcohol | Hydrogen peroxide | Saline | Salt water spray | Nasal rinse
+3 Calamine lotion | Calamine | After-sun | Aloe vera | Aloe vera gel
+3 Teething gel | Teething ring | Bonjela | Infant Panadol | Children's Panadol | Baby medicine
+3 Syringe | Medicine cup | Measuring spoon | Dropper | Oral syringe
+3 Fake tan | Tanning lotion | Self tanner | Bronzer
+3 False eyelashes | Fake eyelashes | Lash glue | Fake nails | Press-on nails
+3 Hair removal cream | Epilator
+3 Hearing aid batteries | Batteries
+3 Magnifying glass
+3 Photo printing | Passport photos | Photos
+3 Compression socks | Flight socks | Support stockings
+3 Surgical masks | Surgical mask | N95 | P2 mask
+3 Hot and cold gel pack | Kinesiology tape | Strapping tape | Knee brace | Wrist brace | Ankle brace
+6 Leeches :: Pharmacies once sold live medicinal leeches in jars. Some hospitals still use them today to help reattached fingers heal.
+x Hospital | Doctor | Nurse | Surgery | X-ray :: You get that from a doctor or hospital, not off the chemist's shelf.
+x Pharmacist | Chemist | Chemist Warehouse | Priceline | Terry White | Pharmacy :: That is the shop or the person. What did you buy?

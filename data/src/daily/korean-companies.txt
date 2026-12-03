@@ -1,0 +1,171 @@
+id: korean-companies
+text: Name a company from South Korea.
+category: misc
+flavor: Seoul glows all night above, and the deep keeps the same hours. Somewhere a factory hums in the trench.
+rules: Any company founded or headquartered in South Korea, past or present, by its name or a famous brand of its own.
+---
+1 Samsung | Samsung Electronics | Samsung Group | Samsong | Sumsung | Samsumg
+1 Hyundai | Hyundai Motor | Hundai | Hyundia | Hyundae | Hyunday
+1 LG | LG Electronics | Lucky Goldstar | Goldstar | Lucky-Goldstar
+1 Kia | Kia Motors | Kia Motor
+2 SK | SK Group | SK Hynix | Hynix | SK Telecom
+2 Lotte | Lotte Group | Lotte World | Lotty
+2 Daewoo | Daewo | Dewoo
+2 SsangYong | Ssangyong | Ssang Yong | KGM | KG Mobility
+2 Korean Air | Korean Airlines | Korean Air Lines
+2 Asiana | Asiana Airlines
+2 Naver
+2 Kakao | KakaoTalk | Kakao Talk
+2 Nongshim | Nong Shim | Shin Ramyun
+2 Samyang | Buldak
+2 Orion | Choco Pie
+2 HYBE | Hybe | Big Hit | Big Hit Entertainment | Big Hit Music
+2 SM Entertainment | SM | S.M. Entertainment
+2 JYP Entertainment | JYP
+2 YG Entertainment | YG
+2 Hanwha | Hanwah
+2 Doosan | Doosan Bobcat
+2 POSCO | Pohang Iron and Steel | Posco
+2 CJ Group | CJ | CJ CheilJedang | CJ ENM
+2 Coupang
+2 Amorepacific | Amore Pacific | Sulwhasoo | Laneige | Innisfree
+2 Paris Baguette | SPC
+2 Krafton | PUBG Corporation | Bluehole
+2 Nexon
+2 NCSoft | NCsoft | NC Soft
+2 Netmarble
+2 Pearl Abyss
+2 Hyundai Heavy Industries | HD Hyundai
+2 Samsung Heavy Industries
+2 Genesis
+2 Hankook | Hankook Tire | Hancook
+2 Kumho | Kumho Tire
+2 Nexen | Nexen Tire
+2 Shinhan | Shinhan Bank
+2 KB Kookmin | KB Financial | Kookmin Bank
+2 Woori | Woori Bank
+2 Hana | Hana Bank | Hana Financial
+2 Korea Electric Power | KEPCO
+2 KT | Korea Telecom
+2 Hite Jinro | Jinro | Hite
+2 Binggrae | Banana Milk
+2 Cosrx | COSRX
+2 Missha
+2 Etude House | Etude
+2 The Face Shop
+2 Tony Moly | TonyMoly
+2 Mobis | Hyundai Mobis
+3 Shinsegae | E-Mart | Emart
+3 Hyundai Department Store
+3 GS Group | GS Caltex | GS25
+3 CU | BGF Retail
+3 Lotte Mart
+3 Homeplus
+3 Olive Young | CJ Olive Young
+3 Musinsa
+3 Baemin | Baedal Minjok | Woowa Brothers
+3 Toss | Viva Republica
+3 Kakao Bank | KakaoBank
+3 Line Friends
+3 Pinkfong | The Pinkfong Company | Smart Study
+3 Smilegate
+3 Kakao Games
+3 Gravity | Ragnarok Online
+3 Webzen
+3 Com2uS
+3 Gamevil
+3 Devsisters | Cookie Run
+3 Shift Up
+3 Coway
+3 Cuckoo | Cuckoo Electronics
+3 Winia | Daewoo Electronics
+3 Pantech
+3 Humax
+3 iriver | Iriver
+3 Cowon
+3 Samsung Biologics
+3 Celltrion
+3 SK Bioscience
+3 Yuhan
+3 Hanmi
+3 Daewoong
+3 Jeju Air
+3 Jin Air
+3 T'way | Tway Air
+3 Air Busan
+3 Korail
+3 Hyundai Rotem
+3 KAI | Korea Aerospace Industries
+3 Hyundai Glovis
+3 HMM | Hyundai Merchant Marine
+3 Hanjin | Hanjin Shipping
+3 Daewoo Shipbuilding | Hanwha Ocean
+3 Hyosung
+3 Kolon
+3 LS Group | LS Cable | LS Tractor
+3 Kumho Asiana
+3 Lotte Confectionery | Pepero
+3 Haitai
+3 Crown Confectionery
+3 Ottogi
+3 Pulmuone
+3 Daesang | Chung Jung One
+3 Bibigo
+3 Maeil Dairies | Maeil
+3 Namyang
+3 Seoul Milk
+3 OB Brewery | OB Lager | Cass
+3 Lotte Chilsung | Chilsung Cider
+3 Woongjin
+3 Dong-A Pharmaceutical | Dong-A | Bacchus
+3 Fila | Fila Holdings
+3 E-Land | Eland
+3 Gentle Monster
+3 Ader Error
+3 MCM
+3 Dr. Jart+ | Dr Jart
+3 Banila Co
+3 Skinfood
+3 Holika Holika
+3 Mediheal
+3 Beauty of Joseon
+3 Klairs
+3 Anua
+3 Round Lab
+3 Some By Mi
+3 Starship Entertainment | Starship
+3 Cube Entertainment | Cube
+3 FNC Entertainment
+3 Pledis Entertainment | Pledis
+3 Kakao Entertainment
+3 Studio Dragon
+3 CJ CGV | CGV
+3 Megabox
+3 Hyundai Construction | Hyundai E&C
+3 Samsung C&T
+3 Daelim | DL
+3 GS Engineering
+3 Hanssem
+3 Lock & Lock | LocknLock
+3 Happycall
+3 Monami
+3 Morning Glory
+4 Samsung Life
+4 Mirae Asset
+4 Kiwoom
+4 NH Nonghyup | Nonghyup
+4 Korea Exchange | KRX
+4 Gmarket
+4 11th Street | 11st
+4 Danawa
+4 Yanolja
+4 Zigbang
+4 Bithumb
+4 Upbit | Dunamu
+4 Daum
+4 Cyworld
+4 Nate
+6 Dongwha Pharmaceutical | Dongwha | Hwalmyungsu :: Founded in Seoul in 1897, often called Korea's oldest company. Its stomach tonic has been sold for well over a century.
+x Sony | Toyota | Nintendo | Honda | Mitsubishi :: A Japanese company, not a Korean one.
+x Huawei | Xiaomi | Lenovo | TikTok | Alibaba :: A Chinese company, not a Korean one.
+x Korea | Seoul | Chaebol | K-pop | Company :: A place or a word for a big company. Which company?

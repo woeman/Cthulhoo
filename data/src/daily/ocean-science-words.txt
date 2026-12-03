@@ -1,0 +1,198 @@
+id: ocean-science-words
+text: Name a word to do with ocean science.
+category: science
+flavor: You are swimming through the subject itself. The sea has been keeping notes on you, too.
+rules: Any real word, process, zone, tool or idea from oceanography and marine science, from tides to trenches.
+---
+1 Tide | Tides | High tide | Low tide | Tidal
+1 Wave | Waves | Swell | Waive
+1 Current | Currents | Ocean current | Ocean currents
+1 Salt | Salinity | Saltwater | Salt water | Salty | Salinty
+1 Coral reef | Coral | Reef | Reefs | Coral reefs
+1 Plankton | Plancton | Plankon
+1 Trench | Trenches | Ocean trench | Mariana Trench | Marianas Trench
+1 Seabed | Sea floor | Seafloor | Ocean floor | Sea bed
+1 Submarine | Submarines | Sub | Submersible
+1 Pressure | Water pressure
+2 Phytoplankton | Zooplankton | Krill
+2 Algae | Seaweed | Kelp | Kelp forest
+2 Gulf Stream
+2 East Australian Current | EAC
+2 Rip | Rip current | Rips | Undertow | Rip tide
+2 Tsunami | Tidal wave
+2 Spring tide | Neap tide | King tide
+2 Moon | Gravity | Tidal pull
+2 Depth | Fathom | Fathoms
+2 Sonar | Echo sounder | Echolocation
+2 Scuba | Scuba diving | Diving | Diver
+2 Snorkel | Snorkelling | Snorkeling
+2 Oxygen | Dissolved oxygen
+2 Temperature | Sea temperature | Ocean temperature | Sea surface temperature
+2 Thermocline
+2 Upwelling
+2 El Niño | El Nino | La Niña | La Nina | ENSO
+2 Ocean acidification | Acidification
+2 Coral bleaching | Bleaching
+2 Sea level | Sea level rise | Rising sea levels
+2 Marine biology | Marine biologist | Oceanography | Oceanographer
+2 Continental shelf | Shelf
+2 Continental slope | Slope
+2 Abyss | Abyssal plain | Abyssal zone
+2 Sunlight zone | Twilight zone | Midnight zone | Epipelagic | Mesopelagic | Bathypelagic
+2 Hadal zone | Hadal
+2 Bioluminescence | Bioluminescent | Glowing
+2 Food chain | Food web
+2 Ecosystem | Marine ecosystem
+2 Biodiversity
+2 Habitat | Habitats
+2 Estuary | Estuaries
+2 Mangroves | Mangrove
+2 Lagoon | Lagoons
+2 Atoll | Atolls
+2 Seamount | Seamounts
+2 Hydrothermal vent | Hydrothermal vents | Black smoker | Vent
+2 Mid-ocean ridge
+2 Gyre | Gyres | Garbage patch | Great Pacific Garbage Patch
+2 Plastic pollution | Microplastics | Pollution | Marine debris
+2 Oil spill | Oil spills
+2 Overfishing | Bycatch | Fishing
+2 Marine park | Marine reserve | Sanctuary | Marine protected area
+2 Great Barrier Reef | GBR
+2 Iceberg | Icebergs | Sea ice | Pack ice | Ice shelf
+2 Polar ice | Ice caps
+2 Beach | Shore | Shoreline | Coast | Coastline
+2 Erosion | Coastal erosion
+2 Sand | Sandbar | Sandbank
+2 Intertidal zone | Rock pool | Rock pools | Rockpool
+2 Bay | Gulf | Sound | Cove
+2 Strait | Channel
+2 Sea | Ocean | Seas | Oceans
+2 Surf | Breakers | Surf zone
+2 Wind | Trade winds | Westerlies | Roaring Forties
+2 Storm surge
+2 Cyclone | Hurricane | Typhoon
+2 Compass | Navigation | GPS
+2 Buoy | Buoys | Weather buoy | Argo float | Argo floats
+2 Research vessel | Research ship | RV
+2 ROV | Remotely operated vehicle | Underwater robot
+2 Bathysphere | Bathyscaphe | Trieste | Alvin | Deepsea Challenger
+2 Jacques Cousteau | Cousteau | Aqualung
+2 Sylvia Earle | Her Deepness
+2 Challenger Deep | HMS Challenger | Challenger expedition
+2 Marine snow
+2 Dead zone | Dead zones | Hypoxia
+2 Carbon sink | Blue carbon
+2 Desalination
+2 Density | Water density
+3 Halocline
+3 Pycnocline
+3 Thermohaline circulation | Ocean conveyor belt | Global conveyor belt
+3 Ekman transport | Ekman spiral
+3 Coriolis effect | Coriolis
+3 Geostrophic current
+3 Eddy | Eddies | Mesoscale eddy
+3 Western boundary current
+3 Kuroshio Current | Kuroshio
+3 Humboldt Current | Peru Current
+3 Antarctic Circumpolar Current | Circumpolar Current
+3 Leeuwin Current
+3 Agulhas Current
+3 California Current
+3 Labrador Current
+3 North Atlantic Drift
+3 Benguela Current
+3 Canary Current
+3 Somali Current
+3 Indian Ocean Dipole | IOD
+3 Antarctic Bottom Water | Bottom water
+3 North Atlantic Deep Water
+3 Water mass | Water masses
+3 CTD | Conductivity temperature depth
+3 Niskin bottle
+3 Secchi disk | Secchi disc
+3 Plankton net
+3 Sediment core | Core sample
+3 Grab sampler | Box corer
+3 Multibeam sonar | Bathymetry | Seafloor mapping
+3 Satellite altimetry | Altimetry
+3 Hydrophone | Hydrophones
+3 Sofar channel | SOFAR
+3 Pelagic | Benthic | Demersal | Neritic
+3 Photic zone | Aphotic zone | Euphotic zone
+3 Littoral zone | Sublittoral
+3 Oligotrophic | Eutrophic | Eutrophication
+3 Algal bloom | Red tide | Harmful algal bloom
+3 Diatoms | Diatom | Dinoflagellates | Coccolithophores
+3 Copepods | Copepod
+3 Larvae | Larval
+3 Nekton
+3 Detritus
+3 Filter feeder | Filter feeding
+3 Chemosynthesis
+3 Photosynthesis
+3 Primary production | Primary productivity
+3 Chlorophyll | Ocean colour
+3 Biological pump
+3 Calcium carbonate | Aragonite | Calcite
+3 Carbonate compensation depth | CCD
+3 Ooze | Calcareous ooze | Siliceous ooze
+3 Manganese nodules | Polymetallic nodules
+3 Methane seep | Cold seep
+3 Brine pool | Brine pools
+3 Guyot | Guyots
+3 Fringing reef | Barrier reef | Platform reef
+3 Polyp | Polyps | Zooxanthellae
+3 Spawning | Coral spawning
+3 Seagrass | Seagrass meadow
+3 Salt marsh | Saltmarsh
+3 Tidal range | Tidal bore | Bay of Fundy
+3 Amphidromic point
+3 Slack water | Slack tide
+3 Ebb tide | Flood tide | Ebb
+3 Wavelength | Wave height | Wave period | Fetch
+3 Rogue wave | Rogue waves
+3 Swash | Backwash
+3 Groyne | Seawall | Breakwater
+3 Longshore drift
+3 Spit | Tombolo
+3 Sea stack | Sea arch | Sea cave
+3 Rip current sign | Swim between the flags
+3 Marine heatwave
+3 Sea surface height
+3 Exclusive economic zone | EEZ
+3 Law of the Sea | UNCLOS
+3 Territorial waters
+3 Ballast water
+3 Invasive species
+3 Ghost nets | Ghost fishing
+3 Whaling | Whale watching
+3 Migration | Whale migration | Humpback migration
+3 Echo sounding
+3 Plimsoll line
+3 Nautical mile | Knots | Knot
+3 Fathometer
+3 Mariana Snailfish | Snailfish
+3 Ocean Decade
+3 Census of Marine Life
+3 Deep-sea mining
+3 Abyssal gigantism | Deep-sea gigantism
+3 Cold-water corals
+3 Twilight zone fish | Lanternfish | Myctophids
+3 Diel vertical migration | Vertical migration
+3 Deep scattering layer
+4 Ekman pumping
+4 Kelvin wave | Rossby wave
+4 Internal wave | Internal waves
+4 Langmuir circulation
+4 Seiche
+4 Meddy | Mediterranean eddy
+4 Polynya
+4 Brinicle
+4 Lysocline
+4 Redfield ratio
+4 Mixed layer
+4 Thermosteric | Steric sea level
+4 Hadopelagic
+5 Whale fall
+6 Sverdrup :: The unit oceanographers use for ocean currents: one sverdrup is a million cubic metres of water flowing past every second.
+x Lake | River | Pond :: Fresh water on land, not the open sea.

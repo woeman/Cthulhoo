@@ -1,0 +1,300 @@
+# Name a famous real ship.
+
+Question id: `famous-ships` · category: history · source: `data/daily-more.json`
+
+Rules: Any real, named ship or boat from history, past or present, but not a fictional one or just a type of vessel.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (274 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Titanic — RMS Titanic | Titannic | Titanik
+- Endeavour — HMS Endeavour | HM Bark Endeavour | Endeavor | Endevour
+- Mayflower — Mayflour
+- HMS Victory — Victory | Nelson's Victory
+- HMS Bounty — Bounty | Mutiny on the Bounty
+- Mary Rose
+- Santa María — Santa Mariah
+- Queen Mary — RMS Queen Mary | Queen Mary 2 | QM2 | RMS Queen Mary 2
+- Cutty Sark — Cuttie Sark
+- HMS Beagle — Beagle
+
+### Tier 2: common (113)
+
+- Lusitania — RMS Lusitania
+- Bismarck — Battleship Bismarck
+- Yamato — Battleship Yamato
+- USS Missouri — Missouri | Mighty Mo
+- USS Arizona — Arizona
+- USS Enterprise — Enterprise | Big E
+- USS Constitution — Old Ironsides | Constitution
+- HMS Dreadnought — Dreadnought
+- HMS Hood — Hood
+- HMAS Sydney — Sydney
+- HMAS Australia
+- Sirius — HMS Sirius
+- Supply — HMS Supply
+- Scarborough
+- Alexander
+- Lady Penrhyn
+- Charlotte
+- Friendship
+- Prince of Wales
+- Borrowdale
+- Fishburn
+- Golden Grove
+- First Fleet
+- Golden Hind — Golden Hinde | Pelican
+- Niña
+- Pinta
+- Vasa — Wasa | Vasa ship
+- Batavia — VOC Batavia
+- Duyfken
+- Endurance — Shackleton's Endurance
+- Fram
+- Terra Nova
+- Discovery — RRS Discovery | HMS Discovery
+- Aurora — SY Aurora
+- Erebus — HMS Erebus
+- Terror — HMS Terror
+- Resolution — HMS Resolution
+- Adventure — HMS Adventure
+- Investigator — HMS Investigator
+- Kon-Tiki
+- Ra II — Ra
+- Calypso
+- Rainbow Warrior
+- Arctic Sunrise
+- Queen Elizabeth 2 — QE2
+- RMS Queen Elizabeth — Queen Elizabeth
+- Queen Victoria — MS Queen Victoria
+- Oasis of the Seas
+- Icon of the Seas
+- Wonder of the Seas
+- Allure of the Seas
+- Symphony of the Seas
+- Normandie — SS Normandie
+- Olympic — RMS Olympic
+- Britannic — HMHS Britannic
+- Carpathia — RMS Carpathia
+- Mauretania — RMS Mauretania
+- SS Great Britain — Great Britain
+- SS Great Eastern — Great Eastern
+- SS Great Western — Great Western
+- SS United States — United States
+- Andrea Doria — SS Andrea Doria
+- Edmund Fitzgerald — SS Edmund Fitzgerald
+- Exxon Valdez
+- Ever Given
+- Costa Concordia
+- Mary Celeste — Marie Celeste
+- Flying Cloud
+- Thermopylae
+- Sea Witch
+- Amistad — La Amistad
+- Mayflower II
+- Bluenose
+- USS Monitor — Monitor
+- CSS Virginia — Merrimack | Merrimac | USS Merrimack
+- CSS Hunley — H.L. Hunley | Hunley
+- HMS Warrior — Warrior
+- HMS Belfast — Belfast
+- HMS Ark Royal — Ark Royal
+- HMS Invincible — Invincible
+- HMS Queen Elizabeth
+- USS Nimitz — Nimitz
+- USS Gerald R. Ford — Gerald R Ford | USS Ford
+- USS Nautilus — Nautilus
+- USS Indianapolis — Indianapolis
+- Graf Spee — Admiral Graf Spee
+- Tirpitz
+- Scharnhorst
+- Prinz Eugen
+- Musashi
+- Akagi
+- Kaga
+- Mikasa
+- Aurora cruiser — Cruiser Aurora
+- Potemkin — Battleship Potemkin
+- Varyag
+- Kursk
+- Admiral Kuznetsov — Kuznetsov
+- Liaoning
+- Polly Woodside
+- James Craig
+- Krait — MV Krait
+- HMAS Perth — Perth
+- HMAS Canberra — Canberra
+- HMAS Vampire — Vampire
+- HMAS Melbourne — Melbourne
+- Centaur — AHS Centaur
+- Loch Ard
+- Dunbar
+- SS Yongala — Yongala
+- Cataraqui
+- Admella
+- Ly-ee-Moon
+
+### Tier 3: known to fans (135)
+
+- Marigold
+- Essex — Whaleship Essex
+- Charles W. Morgan
+- Matthew
+- Victoria — Magellan's Victoria
+- Trinidad
+- Concepción
+- Revenge — HMS Revenge
+- Ark Raleigh
+- Henry Grace à Dieu — Great Harry
+- Great Michael
+- Sovereign of the Seas
+- Kronan
+- Mars — Mars ship
+- La Belle
+- Whydah — Whydah Gally
+- Queen Anne's Revenge
+- Adventure Galley
+- Royal Fortune
+- Fancy
+- HMS Pandora — Pandora
+- HMS Guerriere — Guerriere
+- USS Chesapeake — Chesapeake
+- HMS Shannon — Shannon
+- L'Orient — Orient
+- Bucentaur — Bucintoro
+- Agamemnon — HMS Agamemnon
+- Temeraire — HMS Temeraire | Fighting Temeraire
+- Santísima Trinidad
+- Bellerophon — HMS Bellerophon | Billy Ruffian
+- HMS Challenger — Challenger
+- HMS Rattlesnake — Rattlesnake
+- Lady Nelson
+- Tom Thumb
+- Norfolk sloop — Norfolk
+- Cumberland schooner
+- Success — HMS Success
+- Buffalo — HMS Buffalo
+- Zeehaen — Zeehan
+- Heemskerck — Heemskerk
+- Leeuwin — Leeuwin ship
+- Eendracht
+- Zuytdorp
+- Vergulde Draeck — Gilt Dragon
+- Zeewijk
+- Rose Hill packet
+- Waratah — SS Waratah
+- Wahine — TEV Wahine
+- Mikhail Lermontov
+- Rainbow Warrior II
+- MY Steve Irwin — Steve Irwin ship
+- Aurora Australis — RSV Aurora Australis
+- Nuyina — RSV Nuyina
+- Polarstern
+- Belgica
+- Gauss
+- Nimrod
+- Quest
+- James Caird
+- Pourquoi-Pas
+- Southern Cross
+- Morning
+- Jeannette — USS Jeannette
+- Vega
+- Gjøa
+- St. Roch
+- Polaris
+- Hesperus
+- Half Moon — Halve Maen
+- Dove
+- Susan Constant
+- Godspeed
+- Speedwell
+- Griffon — Le Griffon
+- Clermont
+- Savannah — SS Savannah
+- Royal William
+- Britannia — HMY Britannia | Royal Yacht Britannia
+- Victoria and Albert — HMY Victoria and Albert
+- Shtandart
+- Amerigo Vespucci
+- Sea Cloud
+- Sedov
+- Kruzenshtern
+- Gorch Fock
+- Esmeralda
+- Juan Sebastián de Elcano
+- Eagle — USCGC Eagle
+- Star of India
+- Balclutha
+- Passat
+- Pommern
+- Peking
+- Moshulu
+- Glenlee
+- Wavertree
+- Falls of Clyde
+- Joseph Conrad
+- Duchesse Anne
+- Statsraad Lehmkuhl
+- Christian Radich
+- Danmark
+- Cuauhtémoc
+- Libertad
+- Dar Pomorza
+- Dar Młodzieży
+- Mircea
+- Nippon Maru
+- Kaiwo Maru
+- Spirit of New Zealand
+- Young Endeavour — STS Young Endeavour
+- One and All
+- Leeuwin II
+- Søren Larsen
+- Australia II
+- America — Schooner America
+- Endeavour J-class
+- Shamrock
+- Wild Oats XI — Wild Oats
+- Comanche
+- Black Jack
+- Morning Glory
+- Turbinia
+- Bluebird K7 — Bluebird
+- Spirit of Australia
+- Gipsy Moth IV — Gipsy Moth
+- Suhaili
+- Ella's Pink Lady
+- Lionheart
+- Wild Eyes
+- Spray
+- Joshua
+- Tinkerbelle
+- Lively Lady
+- Tzu Hang
+
+### Tier 4: obscure (15)
+
+- Pamir
+- København
+- Preussen
+- Thomas W. Lawson
+- France II
+- Great Republic
+- Champion of the Seas
+- Marco Polo
+- Lightning
+- Ariel
+- Taeping
+- Fiery Cross
+- Serica
+- Red Jacket
+- James Baines
+
+### Tier 6: rare jackpots (1)
+
+- Tryall — Trial

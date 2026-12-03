@@ -1,0 +1,127 @@
+id: brazilian-cities
+text: Name a city in Brazil.
+category: geography
+flavor: Carnival drums carry a long way underwater. The deep has learned to dance to them, badly.
+rules: Any real city or large town in Brazil, with or without accents.
+---
+1 Rio de Janeiro | Rio | Rio de Janero | Rio de Janiero | Rio de Janerio | Rio De Janeiro
+1 São Paulo | Sao Paulo | Sao Paolo | São Paolo | San Paulo | Sampa
+1 Brasília | Brasilia | Brazilia | Brazillia
+1 Salvador | Salvador da Bahia | Salvadore
+1 Manaus | Manaos | Manous
+1 Fortaleza | Fortalesa
+1 Recife | Recifé | Resife
+2 Belo Horizonte | BH | Belo Horisonte | Bello Horizonte
+2 Curitiba | Curitiva | Curitba
+2 Porto Alegre | Porto Allegre | Porto Alegra
+2 Belém | Belem | Bellem
+2 Florianópolis | Florianopolis | Floripa | Florianapolis
+2 Natal
+2 Goiânia | Goiania | Goyania
+2 Campinas | Campinos
+2 Santos
+2 Foz do Iguaçu | Foz do Iguacu | Iguazu | Foz | Foz de Iguazu
+2 Paraty | Parati
+2 Búzios | Buzios | Armação dos Búzios
+2 Niterói | Niteroi | Niteroy
+2 Maceió | Maceio | Masseio
+2 João Pessoa | Joao Pessoa
+2 Vitória | Vitoria
+2 São Luís | Sao Luis | Sao Luiz
+2 Teresina
+2 Cuiabá | Cuiaba
+2 Campo Grande
+2 Aracaju
+2 Porto Velho
+2 Macapá | Macapa
+2 Boa Vista
+2 Palmas
+2 Rio Branco
+2 Ouro Preto | Ouro Prêto
+2 Petrópolis | Petropolis
+3 Guarulhos
+3 São Gonçalo | Sao Goncalo
+3 Duque de Caxias | Caxias
+3 Nova Iguaçu | Nova Iguacu
+3 São Bernardo do Campo | Sao Bernardo do Campo | Sao Bernardo
+3 Santo André | Santo Andre
+3 Osasco
+3 Ribeirão Preto | Ribeirao Preto
+3 Sorocaba
+3 São José dos Campos | Sao Jose dos Campos
+3 Uberlândia | Uberlandia
+3 Contagem
+3 Juiz de Fora
+3 Joinville
+3 Londrina
+3 Maringá | Maringa
+3 Caxias do Sul
+3 Pelotas
+3 Feira de Santana
+3 Jaboatão dos Guararapes | Jaboatao
+3 Olinda
+3 Campina Grande
+3 Mossoró | Mossoro
+3 Caruaru
+3 Petrolina
+3 Ilhéus | Ilheus
+3 Porto Seguro
+3 Vila Velha
+3 Serra
+3 Santarém | Santarem
+3 Blumenau
+3 Itajaí | Itajai
+3 Balneário Camboriú | Balneario Camboriu | Camboriu
+3 Ponta Grossa
+3 Cascavel
+3 Gramado
+3 Bonito
+3 Jericoacoara | Jeri
+3 Anápolis | Anapolis
+3 Montes Claros
+3 Diamantina
+3 Tiradentes
+3 Angra dos Reis | Angra
+3 Volta Redonda
+3 Campos dos Goytacazes | Campos
+3 Piracicaba
+3 Jundiaí | Jundiai
+3 Bauru
+3 São José do Rio Preto | Sao Jose do Rio Preto
+3 Santa Maria
+3 Chapecó | Chapeco
+3 Dourados
+3 Imperatriz
+3 Marabá | Maraba
+3 Parintins
+3 Arapiraca
+4 Juazeiro do Norte | Juazeiro
+4 Sobral
+4 Crato
+4 Lençóis | Lencois
+4 Itabuna
+4 Vitória da Conquista | Vitoria da Conquista
+4 Governador Valadares
+4 Ipatinga
+4 Uberaba
+4 Franca
+4 Presidente Prudente
+4 Araraquara
+4 São Carlos | Sao Carlos
+4 Taubaté | Taubate
+4 Novo Hamburgo
+4 Passo Fundo
+4 Rio Grande
+4 Guarapuava
+4 Rondonópolis | Rondonopolis
+4 Sinop
+4 Altamira
+4 Tabatinga
+4 Corumbá | Corumba
+4 Ji-Paraná | Ji-Parana
+4 Parnaíba | Parnaiba
+5 Fordlândia | Fordlandia
+6 Brasileia | Brasiléia :: A small town in Acre state on the Bolivian border. Its name is spelt almost the same as the national capital's.
+x Buenos Aires | Montevideo | Lima :: A South American capital, but not in Brazil.
+x Amazon | Amazonia :: A river and rainforest, not a city.
+x Copacabana | Ipanema :: A famous beach suburb of a city, not a city itself.

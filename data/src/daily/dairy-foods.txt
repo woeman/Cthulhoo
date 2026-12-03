@@ -1,0 +1,99 @@
+id: dairy-foods
+text: Name a food or drink made from milk.
+category: food
+flavor: White as sea foam, sour if left too long. The deep keeps nothing fresh for ever.
+rules: Any food or drink made mainly from animal milk or cream, including dairy desserts and milk drinks.
+---
+1 Cheese | Cheeses | Chese | Cheeze | Cheddar | Tasty cheese | Mozzarella | Parmesan | Feta | Brie
+1 Yoghurt | Yogurt | Yoghurts | Yogurts | Yoghourt | Yogourt | Yohgurt | Greek yoghurt | Greek yogurt
+1 Butter | Butters | Buttter | Salted butter | Unsalted butter
+1 Cream | Creams | Thickened cream | Whipped cream | Double cream | Single cream | Pouring cream | Creme
+1 Ice cream | Ice-cream | Icecream | Ice creams | Icecream cone | Soft serve | Soft-serve | Gelato
+1 Milkshake | Milkshakes | Milk shake | Thickshake | Thick shake | Shake | Milkshak
+1 Custard | Custards | Custerd | Egg custard | Vanilla custard
+1 Sour cream | Soured cream | Sourcream | Sour creme
+1 Cream cheese | Philadelphia | Philly | Cream chese
+2 Cottage cheese | Cotage cheese | Cottage chese
+2 Ricotta | Ricota | Riccota
+2 Mascarpone | Marscapone | Mascapone | Mascarponi
+2 Ghee | Clarified butter | Ghi
+2 Buttermilk | Butter milk
+2 Kefir | Keffir | Kefir milk | Milk kefir
+2 Condensed milk | Sweetened condensed milk | Condenced milk | Carnation milk
+2 Evaporated milk | Evaporated | Evap milk
+2 Milk powder | Powdered milk | Dried milk | Formula | Baby formula
+2 Chocolate milk | Choc milk | Flavoured milk | Flavored milk | Iced coffee milk | Strawberry milk | Big M | Oak | Moove | Milo
+2 Hot chocolate | Hot choc | Cocoa | Drinking chocolate
+2 Latte | Lattes | Cappuccino | Flat white | Cafe latte | Babycino | Babyccino | Babychino
+2 Crème fraîche | Creme fraiche | Crème fraiche | Creme fraîche
+2 Clotted cream | Devonshire cream | Clotted creme
+2 Rice pudding | Rice puddings | Creamed rice | Rice pud
+2 Panna cotta | Pannacotta | Pana cotta
+2 Cheesecake | Cheesecakes | Cheese cake | Baked cheesecake
+2 Crème brûlée | Creme brulee | Crème brulee | Creme brûlée
+2 Junket | Rennet custard
+2 Paneer | Panir | Indian cottage cheese
+2 Halloumi | Haloumi | Hallumi | Halloumi cheese
+2 Lassi | Mango lassi | Lassie
+2 Labneh | Labne | Labna | Yoghurt cheese
+2 Tzatziki | Tsatsiki | Tzaziki | Cacik
+2 Raita | Raitha
+2 Dulce de leche | Dulce de lece | Cajeta | Milk caramel
+2 Fudge | Fudges | Milk fudge
+2 Frozen yoghurt | Frozen yogurt | Froyo | Fro-yo
+2 Mousse | Chocolate mousse | Mouse
+2 Blancmange | Blanc mange | Blamange
+2 Trifle | Trifles
+2 Bechamel | Béchamel | White sauce | Bechamel sauce
+2 Alfredo sauce | Alfredo | Cheese sauce | Mornay
+2 Quark | Quarg | Topfen
+2 Curd | Curds | Cheese curds | Curds and whey
+2 Whey | Whey protein | Protein shake
+2 Skim milk | Skimmed milk | Full cream milk | Whole milk | Lite milk | Low-fat milk | Milk
+2 Eggnog | Egg nog
+2 Smoothie | Smoothies | Banana smoothie
+2 Yakult | Probiotic drink | Yoghurt drink | Drinking yoghurt
+2 Kulfi | Kulfee
+2 Gulab jamun | Gulab jamon | Gulaab jamun
+2 Rasgulla | Rasgulla balls | Rosogolla | Rasagola
+2 Sundae | Sundaes | Banana split | Ice cream sundae
+3 Skyr | Icelandic yoghurt
+3 Ayran | Doogh
+3 Kumis | Koumiss | Kumiss | Mare's milk
+3 Kashk | Kurut | Qurut
+3 Clabber | Clabbered milk | Bonnyclabber
+3 Filmjölk | Filmjolk | Viili
+3 Smetana | Smatana
+3 Tvorog | Twarog
+3 Kaymak | Kajmak | Qaymaq
+3 Malai | Rabri | Rabdi
+3 Khoa | Khoya | Mawa
+3 Shrikhand | Srikhand
+3 Kheer | Payasam | Payasa
+3 Rasmalai | Ras malai
+3 Burfi | Barfi | Milk barfi
+3 Sandesh | Sondesh
+3 Peda | Pedha
+3 Brigadeiro | Brigadeiros
+3 Leche flan | Flan | Crème caramel | Creme caramel
+3 Natillas | Natilla
+3 Arroz con leche | Rizogalo | Sütlaç | Sutlac
+3 Crème anglaise | Creme anglaise | Pouring custard
+3 Syllabub | Syllabubs
+3 Posset | Lemon posset | Possets
+3 Fool | Gooseberry fool | Mango fool
+3 Bavarian cream | Bavarois
+3 Semifreddo | Semi freddo
+3 Affogato | Affogatos
+3 Milk tea | Bubble tea | Boba | Pearl milk tea | Teh tarik | Chai latte | Masala chai | Chai
+3 Malted milk | Malted | Horlicks | Malt shake
+3 Paneer tikka | Palak paneer | Saag paneer | Matar paneer
+3 Mac and cheese | Macaroni cheese | Mac n cheese | Macaroni and cheese
+3 Fondue | Cheese fondue | Raclette
+3 Cheese on toast | Welsh rarebit | Rarebit
+3 Queso | Queso dip | Queso fresco | Nacho cheese
+3 Brunost | Brown cheese | Gjetost | Mysost
+6 Kalvdans :: Swedish "calf dance", a baked pudding traditionally made from beestings, the very first rich milk a cow gives after calving.
+x Egg | Eggs | Mayonnaise | Mayo :: Creamy, but it comes from hens, not from milk.
+x Soy milk | Almond milk | Oat milk | Coconut milk | Rice milk :: Made from plants, so not dairy, whatever the label says.
+x Food | Dairy | Drink | Dessert :: Too general. Which one?

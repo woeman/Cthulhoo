@@ -1,0 +1,177 @@
+id: world-cuisines
+text: Name a national or regional cuisine.
+category: food
+flavor: Every port has its own pot on the stove. The sailors carried the recipes down with them.
+rules: Any country's, region's or people's style of cooking, by its adjective or place name, such as Thai or Mexico.
+---
+1 Italian | Italy | Itallian | Italien | Italian food
+1 Chinese | China | Chinease | Chineese | Chinese food
+1 Japanese | Japan | Japenese | Japanease | Japanese food
+1 Mexican | Mexico | Mexcian | Mexican food | Tex-Mex | Tex Mex
+1 Indian | India | Indain | Indian food
+1 Thai | Thailand | Thia | Thai food
+1 French | France | Frensh | French food
+1 Greek | Greece | Greak | Greek food
+1 American | USA | United States | Amercian | US | American food
+1 Lebanese | Lebanon | Lebenese | Lebanise | Lebanese food
+2 Vietnamese | Vietnam | Vietnamise | Vietnamease | Viet
+2 Korean | Korea | South Korean | Corean
+2 Spanish | Spain | Spannish
+2 Turkish | Turkey | Turkiye | Türkiye
+2 Malaysian | Malaysia | Malasian | Malaysain
+2 Indonesian | Indonesia | Indonesien
+2 Filipino | Philippines | Philippine | Phillipino | Filipeno | Pilipino
+2 Australian | Australia | Aussie | Austrailian | Australien
+2 British | Britain | English | England | UK
+2 Scottish | Scotland
+2 Welsh | Wales
+2 German | Germany | Germen
+2 Moroccan | Morocco | Morrocan | Moroccon
+2 Ethiopian | Ethiopia | Etheopian
+2 Brazilian | Brazil | Brasilian
+2 Peruvian | Peru | Peruvien
+2 Argentinian | Argentina | Argentine | Argentinean
+2 Caribbean | West Indian | Carribean | Caribean
+2 Jamaican | Jamaica
+2 Middle Eastern | Middle East | Arabic | Arab
+2 Mediterranean | Mediteranean | Meditteranean
+2 Persian | Iranian | Iran | Persia
+2 Israeli | Israel
+2 Portuguese | Portugal | Portugese | Portugeuse
+2 Russian | Russia
+2 Polish | Poland
+2 Irish | Ireland
+2 Cajun | Creole | Louisiana
+2 Soul food | Southern | Southern US | Deep South
+2 Sri Lankan | Sri Lanka | Ceylonese
+2 Nepalese | Nepali | Nepal
+2 Pakistani | Pakistan
+2 Afghan | Afghanistan | Afghani
+2 Egyptian | Egypt
+2 Singaporean | Singapore
+2 Taiwanese | Taiwan
+2 Hawaiian | Hawaii
+2 Swedish | Sweden
+2 Scandinavian | Nordic
+2 Norwegian | Norway
+2 Danish | Denmark
+2 Finnish | Finland
+2 Hungarian | Hungary
+2 Swiss | Switzerland
+2 Belgian | Belgium
+2 Dutch | Netherlands | Holland
+2 Austrian | Austria
+2 Sichuan | Szechuan | Szechwan | Sichuanese
+2 Cantonese | Canton | Guangdong
+2 Hong Kong | Hong Kong style | Cha chaan teng
+2 Cuban | Cuba
+2 Colombian | Colombia | Columbian
+2 Venezuelan | Venezuela
+2 Chilean | Chile
+2 Nigerian | Nigeria
+2 South African | South Africa
+2 Kenyan | Kenya
+2+ Maori / Māori / Hangi | New Zealand / Kiwi / NZ
+2 Pacific Islander | Polynesian | Pacific Island
+2 Samoan | Samoa
+2 Tongan | Tonga
+2 Fijian | Fiji
+2 Canadian | Canada
+2 Québécois | Quebecois | Quebec
+2 Puerto Rican | Puerto Rico
+2 Aboriginal | Indigenous Australian | Bush food | Bush tucker
+3 Burmese | Myanmar
+3 Cambodian | Khmer | Cambodia
+3 Laotian | Lao | Laos
+3 Mongolian | Mongolia
+3 Tibetan | Tibet
+3 Bangladeshi | Bangladesh
+3 Bengali | Bengal
+3 Uzbek | Uzbekistan | Uzbeki
+3 Georgian | Georgia
+3 Armenian | Armenia
+3 Syrian | Syria
+3 Iraqi | Iraq
+3 Yemeni | Yemen
+3 Palestinian | Palestine
+3 Jordanian | Jordan
+3 Tunisian | Tunisia
+3 Algerian | Algeria
+3 Senegalese | Senegal
+3 Ghanaian | Ghana
+3 Eritrean | Eritrea
+3 Somali | Somalia | Somalian
+3 Ukrainian | Ukraine
+3 Czech | Czechia | Bohemian
+3 Croatian | Croatia
+3 Serbian | Serbia
+3 Bulgarian | Bulgaria
+3 Romanian | Romania
+3 Basque | Basque Country
+3 Catalan | Catalonia
+3 Sicilian | Sicily
+3 Provençal | Provencal | Provence
+3 Peranakan | Nyonya | Nonya | Straits Chinese
+3 Hakka
+3 Hunan | Hunanese
+3 Shanghainese | Shanghai
+3 Teochew | Chiu Chow | Chaozhou
+3 Uyghur | Uighur | Xinjiang
+3 Okinawan | Okinawa
+3 Goan | Goa
+3 Keralan | Kerala | Malayali
+3 Punjabi | Punjab
+3 Gujarati | Gujarat
+3 Tamil | Chettinad | Tamil Nadu
+3 Hyderabadi | Hyderabad
+3 Mughlai | Mughal
+3 Kashmiri | Kashmir
+3 Balinese | Bali
+3 Javanese | Java
+3 Padang | Minangkabau | Nasi Padang
+3 Oaxacan | Oaxaca
+3 Yucatecan | Yucatán | Yucatan
+3 Salvadoran | El Salvador
+3 Guatemalan | Guatemala
+3 Haitian | Haiti
+3 Trinidadian | Trinidad | Trini
+3 Bolivian | Bolivia
+3 Ecuadorian | Ecuador
+3 Uruguayan | Uruguay
+3 Nikkei | Peruvian Japanese
+3 Chifa | Peruvian Chinese
+3 Texan | Texas
+3 Gullah | Lowcountry
+3 Pennsylvania Dutch | Amish
+3 Jewish | Ashkenazi | Sephardic
+3 Icelandic | Iceland
+3 Cornish | Cornwall
+3 Maltese | Malta
+3 Cypriot | Cyprus
+3 Albanian | Albania
+3 Bosnian | Bosnia
+3 Lithuanian | Lithuania
+3 Latvian | Latvia
+3 Estonian | Estonia
+3 Kazakh | Kazakhstan
+3 Bhutanese | Bhutan
+3 Macanese | Macau | Macao
+3 Timorese | East Timor | Timor-Leste
+3 Papua New Guinean | Papua New Guinea | PNG
+3 Mauritian | Mauritius
+3 Malagasy | Madagascar
+3 Tanzanian | Tanzania | Zanzibari | Zanzibar
+3 Ugandan | Uganda
+3 Cape Malay
+3 Sámi | Sami | Saami
+3 Inuit | Inuit food
+3 Navajo | Native American | First Nations
+3 Andalusian | Andalusia
+3 Tuscan | Tuscany
+3 Neapolitan | Naples
+3 Bavarian | Bavaria
+3 Alsatian | Alsace
+3 Lyonnaise | Lyon
+6 Ainu :: The Indigenous people of Hokkaido, who traditionally cook salmon, deer and wild plants into hearty soups called ohaw.
+x Asian | European | African | Western | Fusion | Fast food :: Too wide. Name one country or region.
+x Food | Cooking | Cuisine :: Too general. Which cuisine?

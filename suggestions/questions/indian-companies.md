@@ -1,0 +1,321 @@
+# Name a company from India.
+
+Question id: `indian-companies` · category: misc · source: `data/daily-more.json`
+
+Rules: Any company founded or headquartered in India, past or present, by its name or a famous brand of its own.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (288 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (8)
+
+- Tata — Tata Group | Tata Sons | Tata Motors | Tatta
+- Reliance — Reliance Industries | Reliance Jio | Jio | Reliance Jio Infocomm | Reliance Retail
+- Infosys — Infosis | Infosys Technologies
+- Wipro — Wipro Limited | Whipro
+- Mahindra — Mahindra & Mahindra | Mahendra
+- Air India
+- Tata Consultancy Services — TCS
+- Bajaj — Bajaj Auto
+
+### Tier 2: common (60)
+
+- Adani — Adani Group | Adani Enterprises
+- Hero MotoCorp — Hero Honda
+- Maruti Suzuki — Maruti | Maruthi
+- Ashok Leyland
+- Royal Enfield — Eicher | Eicher Motors
+- TVS — TVS Motor
+- Birla — Aditya Birla | Aditya Birla Group | Birla Group
+- Godrej
+- Larsen & Toubro — L&T
+- HCL — HCLTech | HCL Technologies
+- Tech Mahindra
+- HDFC — HDFC Bank
+- ICICI — ICICI Bank
+- State Bank of India — SBI
+- Axis Bank
+- Kotak Mahindra Bank — Kotak
+- Bank of Baroda
+- Punjab National Bank — PNB
+- LIC — Life Insurance Corporation
+- Amul — Amool
+- Britannia — Britania | Brittania
+- Parle — Parle-G | Parle Products
+- Haldiram's — Haldiram
+- Dabur
+- Patanjali — Patanjali Ayurved
+- Hindustan Unilever — HUL
+- ITC — Indian Tobacco Company
+- Asian Paints
+- Titan — Titan Company | Tanishq | Fastrack
+- Tata Steel
+- JSW — JSW Steel
+- Jindal — Jindal Steel
+- Vedanta
+- Coal India
+- ONGC — Oil and Natural Gas Corporation
+- Indian Oil — IOCL
+- Bharat Petroleum — BPCL
+- Hindustan Petroleum — HPCL
+- NTPC
+- Bharti Airtel — Airtel | Bharti
+- Vodafone Idea — Vi | Idea Cellular
+- BSNL
+- Indian Railways — IRCTC
+- IndiGo
+- SpiceJet
+- Vistara
+- Jet Airways
+- Kingfisher — Kingfisher Airlines | United Breweries
+- Flipkart — Flipcart
+- Paytm
+- PhonePe
+- Zomato — Eternal
+- Swiggy
+- Ola — Ola Cabs | Ola Electric
+- Oyo — Oyo Rooms
+- Byju's
+- Nykaa
+- Myntra
+- Zoho
+- Freshworks
+
+### Tier 3: known to fans (208)
+
+- Dream11
+- Sun Pharma — Sun Pharmaceutical
+- Cipla
+- Dr. Reddy's
+- Lupin
+- Biocon
+- Serum Institute of India — Serum Institute
+- Bharat Biotech — Covaxin
+- Apollo Hospitals
+- Yash Raj Films — YRF
+- T-Series
+- Zee — Zee Entertainment | Zee TV
+- Star India
+- Times of India — Times Group | Bennett Coleman
+- Hindustan Times
+- The Hindu
+- MRF — Madras Rubber Factory
+- Apollo Tyres
+- CEAT
+- Raymond
+- Fabindia
+- Biba
+- W for Woman
+- Manyavar
+- Allen Solly
+- Peter England
+- Arvind — Arvind Mills
+- Welspun
+- Trident
+- Pidilite — Fevicol | Fevikwik
+- Berger Paints — Berger
+- Havells
+- Bajaj Electricals
+- Crompton
+- Usha
+- Voltas
+- Blue Star
+- Videocon
+- Onida
+- BPL
+- Micromax
+- Lava
+- Karbonn
+- boAt
+- Noise
+- Ather — Ather Energy
+- Force Motors
+- Hindustan Motors — Ambassador
+- Premier Padmini — Premier
+- Sonalika
+- Swaraj
+- Escorts — Escorts Kubota
+- TAFE — Tractors and Farm Equipment
+- Bharat Forge
+- BHEL — Bharat Heavy Electricals
+- BEL — Bharat Electronics
+- HAL — Hindustan Aeronautics
+- Mazagon Dock
+- GAIL
+- Power Grid — Power Grid Corporation
+- Adani Ports
+- GMR
+- DLF
+- Godrej Properties
+- Lodha — Macrotech
+- Prestige Group
+- Sobha
+- UltraTech — UltraTech Cement
+- ACC — Associated Cement Companies
+- Ambuja Cements — Ambuja
+- Shree Cement
+- Hindalco
+- Hindustan Zinc
+- NMDC
+- SAIL — Steel Authority of India
+- Bajaj Finance — Bajaj Finserv
+- Muthoot Finance — Muthoot
+- Shriram
+- IndusInd Bank — IndusInd
+- Yes Bank
+- Canara Bank
+- Union Bank of India
+- Bank of India
+- IDFC First
+- Federal Bank
+- Bandhan Bank
+- SBI Life
+- HDFC Life
+- ICICI Prudential
+- New India Assurance
+- National Stock Exchange — NSE
+- Bombay Stock Exchange — BSE
+- Zerodha
+- Groww
+- CRED
+- Razorpay
+- Pine Labs
+- MobiKwik
+- BharatPe
+- Policybazaar
+- MakeMyTrip
+- Yatra
+- Cleartrip
+- BookMyShow
+- Naukri — Info Edge
+- Justdial
+- Meesho
+- Snapdeal
+- BigBasket
+- Blinkit — Grofers
+- Zepto
+- Dunzo
+- Lenskart
+- FirstCry
+- Urban Company — UrbanClap
+- Unacademy
+- upGrad
+- Vedantu
+- PhysicsWallah
+- ShareChat
+- Moj
+- Hike
+- Mu Sigma
+- Mphasis
+- LTIMindtree — Mindtree
+- Persistent Systems
+- Genpact
+- Glenmark
+- Torrent — Torrent Pharma
+- Zydus — Zydus Cadila | Cadila
+- Aurobindo Pharma
+- Divi's
+- Himalaya — Himalaya Wellness
+- Emami — Boroplus | Navratna
+- Marico — Parachute | Saffola
+- Nirma
+- Ghadi
+- Mysore Sandal — Karnataka Soaps
+- Lakmé
+- Sugar Cosmetics
+- Mamaearth
+- Forest Essentials
+- Kama Ayurveda
+- Baidyanath
+- Vicco
+- MTR Foods — MTR
+- Everest Spices — Everest
+- MDH
+- Catch
+- Aashirvaad
+- Bikaji
+- Bikanervala
+- Mother Dairy
+- Nandini
+- Aavin
+- Kwality Wall's — Kwality
+- Havmor
+- Vadilal
+- Thums Up — Thumbs Up
+- Paper Boat
+- Rasna
+- Frooti — Parle Agro | Appy Fizz
+- Bisleri
+- Tata Tea — Tata Consumer
+- Wagh Bakri
+- Taj Hotels — Taj | IHCL | Indian Hotels Company
+- Oberoi — Oberoi Hotels | EIH
+- ITC Hotels
+- Leela
+- Café Coffee Day — CCD
+- Chaayos
+- Wow! Momo
+- Barbeque Nation
+- Saravana Bhavan
+- Indian Coffee House
+- Jubilant FoodWorks — Jubilant
+- PVR — PVR INOX | INOX
+- Eros
+- Balaji Telefilms
+- Dharma Productions
+- Red Chillies — Red Chillies Entertainment
+- Excel Entertainment
+- Saregama — HMV India
+- Doordarshan
+- All India Radio — Akashvani
+- NDTV
+- India Today
+- Malayala Manorama
+- Dainik Bhaskar
+- Ananda Bazar Patrika
+- Amar Chitra Katha
+- Classmate
+- Camlin — Kokuyo Camlin
+- Natraj — Hindustan Pencils | Apsara
+- Cello
+- Milton
+- TTK Prestige
+- Hawkins — Hawkins Cookers
+- Butterfly Appliances
+- Preethi
+- Bajaj Allianz
+- Wockhardt
+- Max Healthcare
+- Fortis
+- Narayana Health
+- Manipal Hospitals
+- Dr Lal PathLabs
+- Metropolis
+
+### Tier 4: obscure (11)
+
+- Grasim — Gwalior Rayon
+- Bombay Burmah
+- Kirloskar
+- Murugappa — Murugappa Group | TI Cycles | Hercules
+- Atlas Cycles
+- Avon Cycles
+- Hero Cycles
+- Bajaj Chetak — Chetak
+- Duncans
+- Kesoram
+- Ruchi Soya
+
+### Tier 6: rare jackpots (1)
+
+- Wadia Group — Bombay Dyeing
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Samsung | Sony | Toyota | Nokia — "A foreign company, not an Indian one."
+- Bollywood | India | Mumbai | Bangalore | Bengaluru | Startup — "A place or a word. Which company?"
