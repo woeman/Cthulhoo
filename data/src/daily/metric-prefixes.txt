@@ -1,0 +1,35 @@
+id: metric-prefixes
+text: Name a metric prefix, like the "kilo" in kilometre.
+category: science
+flavor: From the vast to the vanishing, each one is a step of a thousand down the staircase into the dark.
+rules: Any official SI metric prefix, from the largest to the smallest. Just the prefix is fine, or a unit that uses it.
+---
+1 Kilo | Kilo- | Kilometre | Kilometer | Kilogram | Kilogramme | Kilowatt | Killo | Kg | Km
+1 Centi | Centi- | Centimetre | Centimeter | Centilitre | Cm | Senti
+1 Milli | Milli- | Millimetre | Millimeter | Millilitre | Milligram | Mm | Ml | Mili
+1 Mega | Mega- | Megabyte | Megawatt | Megahertz | Megapixel | Megaton | Megga
+1 Giga | Giga- | Gigabyte | Gigawatt | Gigahertz | Jiga | Gigga
+1 Micro | Micro- | Micrometre | Micrometer | Microgram | Microsecond | Micron | Mikro
+1 Nano | Nano- | Nanometre | Nanometer | Nanosecond | Nanno
+2 Tera | Tera- | Terabyte | Terawatt | Terra | Terrabyte
+2 Deci | Deci- | Decimetre | Decilitre | Decibel | Desi
+2 Deca | Deca- | Deka | Decametre | Dekameter | Decagram | Deka-
+2 Hecto | Hecto- | Hectare | Hectopascal | Hectolitre | Hekto
+2 Pico | Pico- | Picosecond | Picometre | Picofarad | Piko
+2 Peta | Peta- | Petabyte | Petawatt | Petta
+2 Femto | Femto- | Femtosecond | Femtometre | Fermi
+2 Exa | Exa- | Exabyte | Exajoule | Exxa
+2 Atto | Atto- | Attosecond | Attometre | Ato
+2 Zetta | Zetta- | Zettabyte | Zeta
+2 Zepto | Zepto- | Zeptosecond
+2 Yotta | Yotta- | Yottabyte | Yota
+2 Yocto | Yocto- | Yoctosecond | Yokto
+3 Ronna | Ronna- | Ronnagram | Rona
+3 Quetta | Quetta- | Quettagram | Queta
+3 Ronto | Ronto- | Rontogram
+6 Quecto | Quecto- | Quectogram | Quekto :: The smallest SI prefix, meaning one millionth of a millionth of a millionth of a millionth of a millionth, adopted in 2022.
+2~ Myria | Myria- | Myriametre :: An old metric prefix for ten thousand, dropped from the system in 1960. The deep still lets it count.
+2~ Kibi | Mebi | Gibi | Tebi | Kibibyte | Mebibyte | Gibibyte :: A binary prefix for computer memory rather than an SI one, but close enough for the deep.
+x Metre | Gram | Litre | Second | Watt | Byte :: That is the unit itself. Which prefix goes in front?
+x Ultra | Super | Hyper | Mini | Maxi :: A prefix, but not a metric one. The deep wants an SI prefix.
+x Gazillion | Zillion | Bajillion | Googol | Million | Billion :: A big number, not a metric prefix.

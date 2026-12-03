@@ -1,0 +1,338 @@
+# Name a famous museum or gallery.
+
+Question id: `famous-museums` · category: history · source: `data/daily-more.json`
+
+Rules: Any real named museum, art gallery or public collection anywhere in the world, past or present.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (307 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Louvre — Musée du Louvre | Louve | Lourve | Louvre Museum
+- British Museum — British Musem | Brittish Museum
+- Smithsonian — Smithsonian Institution | Smithsonian Museum | Smithsonion | Smithonian
+- Natural History Museum — Natural History Museum London | NHM | Natural History Musuem
+- Metropolitan Museum of Art — The Met | Met Museum | Metropolitan Museum | The Metropolitan
+- Australian Museum — Australian Museam
+- Powerhouse Museum — Powerhouse | Museum of Applied Arts and Sciences | MAAS
+- Museum of Modern Art — MoMA | Modern Art Museum
+- Australian War Memorial — War Memorial | AWM | Australian War Memorial Canberra
+- National Gallery — National Gallery London | National Galery
+
+### Tier 2: common (70)
+
+- Art Gallery of New South Wales — AGNSW | Art Gallery NSW | NSW Art Gallery | Art Gallery of NSW
+- Museum of Contemporary Art Australia — MCA | Museum of Contemporary Art | MCA Sydney
+- Australian National Maritime Museum — Maritime Museum | National Maritime Museum Sydney | ANMM
+- Hyde Park Barracks Museum — Hyde Park Barracks
+- National Gallery of Victoria — NGV | NGV International | National Gallery Victoria
+- Melbourne Museum — Melb Museum
+- Scienceworks
+- ACMI — Australian Centre for the Moving Image
+- Shrine of Remembrance
+- Queensland Museum — QLD Museum
+- Queensland Art Gallery — QAGOMA | Gallery of Modern Art | GOMA | Queensland Gallery of Modern Art
+- South Australian Museum — SA Museum
+- Western Australian Museum — WA Museum | WA Museum Boola Bardip | Boola Bardip
+- MONA — Museum of Old and New Art | Mona Hobart
+- National Museum of Australia — NMA | National Museum Canberra
+- National Gallery of Australia — NGA | National Gallery Canberra
+- Questacon — National Science and Technology Centre
+- Old Parliament House — Museum of Australian Democracy | MoAD
+- Te Papa — Te Papa Tongarewa | Museum of New Zealand | Te Papa Museum
+- Auckland Museum — Auckland War Memorial Museum | Tāmaki Paenga Hira
+- Tate Modern — Tate | Tate Britain | Tate Gallery | Tate Liverpool | Tate St Ives
+- Victoria and Albert Museum — V&A | Victoria and Albert
+- Science Museum — Science Museum London
+- Imperial War Museum — IWM | Imperial War Museums
+- National Portrait Gallery — NPG | National Portrait Gallery London
+- Madame Tussauds — Tussauds | Madam Tussauds | Madame Tusauds
+- Museum of London — London Museum
+- Royal Observatory Greenwich — Royal Observatory | Greenwich Observatory
+- Ashmolean Museum — Ashmolean | Ashmolian
+- Museo del Prado — Prado | Prado Museum | El Prado
+- Guggenheim Museum — Guggenheim | Guggenheim Bilbao | Guggenheim New York | Guggenhiem | Solomon R Guggenheim Museum
+- Musée d'Orsay — Orsay | Orsay Museum | d'Orsay
+- Centre Pompidou — Pompidou Centre | Pompidou | Beaubourg | Pompidou Center
+- Uffizi — Uffizi Gallery | Galleria degli Uffizi | Uffizzi | Ufizzi
+- Galleria dell'Accademia — Accademia Gallery
+- Vatican Museums — Vatican Museum | Musei Vaticani | Sistine Chapel museum
+- Borghese Gallery — Galleria Borghese | Borghese
+- Egyptian Museum — Egyptian Museum Cairo | Cairo Museum | Museum of Egyptian Antiquities
+- Grand Egyptian Museum — GEM | Grand Egyptian Musuem
+- Rijksmuseum — Ryksmuseum | Rijksmusem
+- Van Gogh Museum — Van Gogh Museam | Vincent van Gogh Museum
+- Anne Frank House — Anne Frank Huis | Anne Frank Museum
+- Pergamon Museum
+- Deutsches Museum — Deutsche Museum
+- Hermitage Museum — Hermitage | State Hermitage | Hermitage St Petersburg | Ermitazh
+- Acropolis Museum — Acropolis Museam
+- Topkapı Palace — Topkapi | Topkapi Museum
+- Hagia Sophia — Ayasofya | Haghia Sophia
+- Vasa Museum — Vasamuseet
+- Louvre Abu Dhabi — Louvre AD
+- Museum of the Future — Museum of Future Dubai
+- Palace Museum — Forbidden City museum | Palace Museum Beijing
+- Tokyo National Museum — Tokyo Museum | TNM
+- Ghibli Museum — Studio Ghibli Museum
+- Hiroshima Peace Memorial Museum — Hiroshima Peace Museum | Peace Memorial Museum
+- Apartheid Museum — Apartheid Museum Johannesburg
+- Robben Island Museum — Robben Island
+- National Museum of Anthropology — Museo Nacional de Antropología | Anthropology Museum Mexico City
+- Frida Kahlo Museum — Casa Azul | Museo Frida Kahlo
+- Art Institute of Chicago — Art Institute | AIC
+- Field Museum — Field Museum of Natural History | The Field
+- American Museum of Natural History — AMNH | Natural History Museum New York | Museum of Natural History
+- 9/11 Memorial and Museum — 9/11 Museum | National September 11 Memorial & Museum
+- Ellis Island — Ellis Island Museum | Ellis Island Immigration Museum
+- National Air and Space Museum — Air and Space Museum | NASM
+- Holocaust Memorial Museum — United States Holocaust Memorial Museum | USHMM
+- Getty Center — Getty | Getty Museum | J Paul Getty Museum | Getty Villa
+- Kennedy Space Center — KSC Visitor Complex | Kennedy Space Centre
+- Royal Ontario Museum — ROM | Royal Ontario
+- Royal Tyrrell Museum — Tyrrell Museum | Royal Tyrell Museum
+
+### Tier 3: known to fans (226)
+
+- Museum of Sydney — Museum of Sydney site of First Government House
+- Chau Chak Wing Museum — Chau Chak Wing | Nicholson Museum
+- Immigration Museum — Melbourne Immigration Museum
+- Art Gallery of South Australia — AGSA
+- Art Gallery of Western Australia — AGWA
+- Tasmanian Museum and Art Gallery — TMAG
+- National Portrait Gallery Australia — National Portrait Gallery Canberra
+- Museum and Art Gallery of the Northern Territory — MAGNT
+- National Maritime Museum — National Maritime Museum Greenwich
+- Fitzwilliam Museum — Fitzwilliam
+- Pitt Rivers Museum — Pitt Rivers
+- National Museum of Scotland — Scottish National Museum
+- Kelvingrove Art Gallery and Museum — Kelvingrove | Kelvingrove Museum
+- Reina Sofía — Museo Reina Sofía
+- Musée Rodin — Rodin Museum
+- Musée de l'Orangerie — Orangerie
+- Musée Picasso — Picasso Museum | Museu Picasso
+- Capitoline Museums — Capitoline Museum | Musei Capitolini
+- Mauritshuis — Mauritshuis museum
+- Museum Island — Museumsinsel
+- Neues Museum
+- Kunsthistorisches Museum — Kunsthistorisches | KHM
+- Albertina — Albertina Museum
+- Belvedere — Belvedere Museum | Upper Belvedere
+- Pushkin Museum — Pushkin State Museum of Fine Arts
+- Tretyakov Gallery — Tretyakov | Tretiakov Gallery
+- National Archaeological Museum Athens — National Archaeological Museum
+- Nobel Prize Museum — Nobel Museum
+- Viking Ship Museum — Vikingskipshuset
+- Munch Museum — MUNCH | Munchmuseet
+- Fram Museum — Frammuseet
+- Kon-Tiki Museum
+- Louisiana Museum of Modern Art — Louisiana Museum
+- National Museum of Denmark — Nationalmuseet
+- Ny Carlsberg Glyptotek — Glyptotek
+- Kiasma — Kiasma Museum
+- Ateneum — Ateneum Art Museum
+- Musée de l'Homme
+- Musée des Arts et Métiers — Arts et Metiers
+- Museum of Islamic Art — MIA Doha | Museum of Islamic Art Doha
+- National Museum of Qatar — Qatar National Museum
+- Israel Museum — Israel Museum Jerusalem
+- Yad Vashem — Yad Vashem museum
+- National Palace Museum — Palace Museum Taipei | National Palace Museum Taipei
+- National Museum of China — China National Museum
+- Shanghai Museum — Shanghai Musuem
+- M+ — M+ Hong Kong
+- TeamLab Borderless — teamLab | teamLab Planets
+- National Museum of Korea — Korea National Museum
+- National Museum Singapore — National Museum of Singapore
+- ArtScience Museum
+- Asian Civilisations Museum — ACM Singapore
+- National Gallery Singapore — National Gallery of Singapore
+- Indian Museum — Indian Museum Kolkata
+- Chhatrapati Shivaji Maharaj Vastu Sangrahalaya — Prince of Wales Museum | CSMVS
+- Victoria Memorial — Victoria Memorial Kolkata
+- National Museum New Delhi — National Museum India
+- Zeitz MOCAA — Zeitz Museum | Museum of Contemporary Art Africa
+- Museum of Black Civilisations — Musée des Civilisations noires | Museum of Black Civilizations
+- Museo Soumaya — Soumaya
+- Museo Larco — Larco Museum | Larco
+- MALBA — Museo de Arte Latinoamericano de Buenos Aires
+- Museu do Amanhã — Museum of Tomorrow
+- MASP — São Paulo Museum of Art
+- Inhotim — Instituto Inhotim
+- Museum of Fine Arts Boston — MFA Boston | Museum of Fine Arts
+- Museum of Science and Industry — MSI Chicago
+- Whitney Museum — The Whitney | Whitney Museum of American Art
+- Frick Collection — The Frick
+- Cooper Hewitt — Cooper Hewitt Smithsonian Design Museum
+- Intrepid Sea, Air & Space Museum — Intrepid Museum | Intrepid
+- National Museum of American History — American History Museum
+- National Museum of Natural History — Smithsonian Natural History
+- National Museum of African American History and Culture — NMAAHC | African American Museum
+- National Gallery of Art — NGA Washington | National Gallery Washington
+- LACMA — Los Angeles County Museum of Art
+- The Broad — Broad Museum
+- SFMOMA — San Francisco Museum of Modern Art
+- Exploratorium — Exploritorium
+- California Academy of Sciences — Cal Academy
+- Philadelphia Museum of Art — Philly Art Museum
+- Franklin Institute — Franklin Institute Philadelphia
+- Henry Ford Museum — The Henry Ford | Greenfield Village
+- Rock and Roll Hall of Fame — Rock Hall
+- Baseball Hall of Fame — National Baseball Hall of Fame | Cooperstown
+- Space Center Houston — Johnson Space Center | Houston Space Center
+- Canadian Museum of History — Museum of Civilization | Canadian Museum of Civilization
+- Art Gallery of Ontario — AGO
+- Canadian Museum for Human Rights — CMHR
+- Penrith Regional Gallery
+- Australian Centre for Contemporary Art — ACCA
+- Heide Museum of Modern Art — Heide
+- Bendigo Art Gallery — Bendigo Gallery
+- Sovereign Hill — Sovereign Hill Ballarat
+- Old Melbourne Gaol — Melbourne Gaol
+- Port Arthur Historic Site — Port Arthur museum
+- Fremantle Prison — Fremantle Gaol
+- Shipwreck Galleries — WA Shipwreck Museum | Shipwrecks Museum Fremantle
+- Sydney Jewish Museum — Jewish Museum Sydney
+- Susannah Place Museum — Susannah Place
+- Elizabeth Bay House — Elizabeth Bay House museum
+- Vaucluse House — Vaucluse House museum
+- Justice and Police Museum — Police Museum Sydney
+- Brett Whiteley Studio — Whiteley Studio
+- White Rabbit Gallery — White Rabbit
+- National Motor Racing Museum — Bathurst motor museum
+- Australian Stockman's Hall of Fame — Stockmans Hall of Fame
+- Qantas Founders Museum — Qantas Museum
+- Australian Age of Dinosaurs — Age of Dinosaurs Winton
+- Australian Fossil and Mineral Museum — Fossil and Mineral Museum Bathurst
+- Canterbury Museum — Canterbury Museum Christchurch
+- Otago Museum
+- Museum of Transport and Technology — MOTAT
+- Hunterian Museum — Hunterian
+- Horniman Museum — Horniman
+- Sir John Soane's Museum — Soane Museum | John Soane Museum
+- Wallace Collection
+- Courtauld Gallery — Courtauld
+- Saatchi Gallery — Saatchi
+- Serpentine Galleries — Serpentine Gallery
+- Churchill War Rooms — Cabinet War Rooms
+- HMS Belfast — Belfast ship museum
+- Titanic Belfast — Titanic Museum Belfast
+- National Railway Museum — NRM York | Railway Museum York
+- Jorvik Viking Centre — Jorvik | Yorvik
+- Royal Armouries — Royal Armouries Museum
+- Beamish — Beamish Museum
+- Ironbridge Gorge Museums — Ironbridge
+- Bletchley Park — Bletchley Park museum
+- Eden Project
+- National Museum Cardiff — National Museum Wales | Amgueddfa Cymru
+- St Fagans — St Fagans National Museum of History
+- Chester Beatty — Chester Beatty Library
+- EPIC The Irish Emigration Museum — EPIC Museum
+- Musée de Cluny — Cluny Museum
+- Musée Marmottan Monet — Marmottan | Musee Marmottan
+- Musée Grévin — Grevin Museum
+- Musée des Confluences — Confluences
+- Fondation Louis Vuitton — Louis Vuitton Foundation
+- Palais de Tokyo
+- Bargello — Museo Nazionale del Bargello
+- Pitti Palace — Palazzo Pitti
+- Doge's Palace — Palazzo Ducale
+- Peggy Guggenheim Collection — Peggy Guggenheim
+- Egyptian Museum of Turin — Museo Egizio | Turin Egyptian Museum
+- Naples National Archaeological Museum — MANN | Museo Archeologico Nazionale di Napoli
+- Pinacoteca di Brera — Brera | Brera Gallery
+- Museo Thyssen-Bornemisza — Thyssen | Thyssen-Bornemisza
+- Dalí Theatre-Museum — Dali Museum | Teatre-Museu Dalí
+- Fundació Joan Miró — Miro Foundation | Joan Miro Museum
+- Gulbenkian Museum — Calouste Gulbenkian Museum | Gulbenkian
+- National Tile Museum — Museu Nacional do Azulejo | Azulejo Museum
+- Alte Pinakothek — Pinakothek | Neue Pinakothek | Pinakothek der Moderne
+- Mercedes-Benz Museum — Mercedes Museum
+- Porsche Museum — Porsche Museum Stuttgart
+- BMW Museum — BMW Welt
+- Zwinger — Dresden Zwinger | Old Masters Picture Gallery
+- Green Vault — Grünes Gewölbe
+- Jewish Museum Berlin — Jüdisches Museum Berlin
+- DDR Museum — GDR Museum
+- Checkpoint Charlie Museum — Mauermuseum | Wall Museum
+- Museum Ludwig — Ludwig Museum
+- Kunsthaus Zürich
+- Fondation Beyeler — Beyeler
+- Olympic Museum — Olympic Museum Lausanne
+- Museum of Broken Relationships — Broken Relationships Museum
+- Mucha Museum
+- National Museum Prague — Národní muzeum
+- Hungarian National Museum — Magyar Nemzeti Múzeum
+- House of Terror — Terror Háza
+- Wieliczka Salt Mine — Wieliczka
+- POLIN Museum — POLIN | Museum of the History of Polish Jews
+- Auschwitz-Birkenau Memorial and Museum — Auschwitz Museum | Auschwitz Memorial
+- Kremlin Armoury — Armoury Chamber | Kremlin Armory
+- Fabergé Museum
+- Benaki Museum — Benaki
+- Heraklion Archaeological Museum — Heraklion Museum
+- Delphi Archaeological Museum — Delphi Museum
+- Istanbul Archaeology Museums — Istanbul Archaeological Museum
+- Museum of Anatolian Civilizations — Anatolian Civilisations Museum
+- Bardo National Museum — Bardo Museum | Bardo
+- National Museum of Iran — Iran Bastan Museum
+- Iraq Museum — National Museum of Iraq | Baghdad Museum
+- Jordan Museum — Jordan Museum Amman
+- Petrie Museum — Petrie Museum of Egyptian Archaeology
+- Mori Art Museum — Mori Museum
+- Edo-Tokyo Museum
+- Miraikan — National Museum of Emerging Science and Innovation
+- Cup Noodles Museum — Cup Noodle Museum
+- Kyoto National Museum — Kyoto Museum
+- Chichu Art Museum — Chichu | Benesse House
+- Leeum — Leeum Samsung Museum of Art
+- Terracotta Warriors Museum — Emperor Qinshihuang's Mausoleum Site Museum
+- Hong Kong Palace Museum — HK Palace Museum
+- Hong Kong Museum of History
+- Vietnam Museum of Ethnology — Museum of Ethnology Hanoi
+- War Remnants Museum — War Remnants Museum Saigon
+- Jim Thompson House — Jim Thompson Museum
+- Islamic Arts Museum Malaysia — IAMM
+- Salar Jung Museum — Salar Jung
+- Calico Museum of Textiles — Calico Museum
+- Sabarmati Ashram — Gandhi Ashram
+- National Museum of Kenya — Nairobi National Museum
+- Ditsong Museum — Transvaal Museum | Ditsong National Museum of Natural History
+- Iziko South African Museum — Iziko
+- Museum of Fine Arts Houston — MFAH
+- Crystal Bridges — Crystal Bridges Museum
+- Barnes Foundation
+- Norton Simon Museum — Norton Simon
+- Huntington Library — The Huntington
+- Petersen Automotive Museum — Petersen
+- Computer History Museum — CHM
+- Corning Museum of Glass — Corning
+- Mütter Museum
+- International Spy Museum — Spy Museum
+- National WWII Museum — WWII Museum New Orleans | National World War II Museum
+- Country Music Hall of Fame — Country Music Museum
+- Graceland — Graceland museum
+- Museum of Pop Culture — MoPOP | EMP Museum
+- Musée des beaux-arts de Montréal — Montreal Museum of Fine Arts | MMFA
+- Canadian War Museum — War Museum Ottawa
+- National Gallery of Canada — Gallery of Canada
+- Museum of Anthropology UBC — UBC Museum of Anthropology | MOA Vancouver
+- Museo Nacional de Bellas Artes — Bellas Artes Buenos Aires | MNBA
+- Museo de Oro — Gold Museum | Museo del Oro | Museo del Oro Bogota
+- Museo Botero — Botero Museum
+
+### Tier 6: rare jackpots (1)
+
+- Museum of Bad Art — MOBA
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Museum | Gallery | Art gallery | Exhibition | Library — "Which one? The deep wants a museum with a name."
+- Night at the Museum | Jurassic Park | Hogwarts — "A museum from a story, not a real one."
+- Mona Lisa | Venus de Milo | Rosetta Stone | The Thinker — "A famous piece in a museum. Which museum holds it?"

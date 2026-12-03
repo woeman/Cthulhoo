@@ -1,0 +1,427 @@
+# Name a cape, point or headland.
+
+Question id: `capes-and-headlands` · category: geography · source: `data/daily-more.json`
+
+Rules: Any real named cape, point, headland, promontory or "head" on a coast anywhere in the world.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (396 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Cape Horn — Cape Hoorn | Cabo de Hornos | The Horn | Cape Horne
+- Cape of Good Hope — Good Hope | Cape Good Hope | Cape of Storms | Cabo da Boa Esperança
+- Cape York — Cape York Peninsula | Pajinka | Cape Yorke
+- Cape Byron — Byron Bay headland | Cape Byron Lighthouse | Walgun
+- Cape Cod — Cap Cod | Cape Codd
+- Cape Canaveral — Cape Kennedy | Cape Canaveril | Cape Canavaral
+- Land's End — Land End
+- Cape Reinga — Te Rerenga Wairua | Cape Rienga | Cape Reigna
+- Cape Leeuwin — Cape Leuwin | Cape Lewin
+
+### Tier 2: common (129)
+
+- Cape Otway — Cape Ottway
+- Cape Schanck — Cape Shanck
+- Wilsons Promontory — The Prom | Wilsons Prom | South Point
+- South East Cape — South East Cape Tasmania
+- Cape Pillar
+- Cape Raoul
+- Cape Hauy
+- Cape Grim
+- Cape Tribulation — Cape Trib | Cape Tribulaton
+- Cape Hillsborough
+- Cape Moreton
+- Point Danger — Point Danger Coolangatta
+- Cape Hawke
+- Smoky Cape — Smokey Cape
+- Sugarloaf Point
+- Nobbys Head — Nobbys Beach headland
+- Barrenjoey Head — Barrenjoey Headland
+- North Head — North Head Manly | Car-rang-gel
+- South Head — South Head Sydney | Hornby Lighthouse
+- Ben Buckler — Ben Buckler Point
+- Mackenzies Point
+- Cape Solander
+- Cape Banks
+- Inscription Point — Inscription Point Kurnell
+- Point Perpendicular
+- Cape St George
+- Green Cape — Green Cape Lighthouse
+- Cape Howe
+- Point Hicks — Cape Everard
+- Cape Conran
+- Cape Nelson
+- Cape Bridgewater
+- Cape Jaffa
+- Cape Jervis
+- Cape Willoughby
+- Cape du Couedic — Cape de Couedic | Admirals Arch
+- Cape Borda
+- Cape Spencer
+- Cape Catastrophe
+- Cape Naturaliste — Cape Naturalist
+- Cape Inscription — Dirk Hartog | Dirk Hartog Island
+- Steep Point — Steep Pt
+- North West Cape — Exmouth Cape
+- Cape Leveque
+- Cape Londonderry
+- Cape Arnhem
+- Cape Wessel
+- Cape Melville
+- Cape Bedford
+- Cape Flattery
+- Cape Sorell
+- Cape Bruny
+- Cape Wickham
+- Cape Wrath
+- John o' Groats — Dunnet Head
+- Lizard Point — The Lizard
+- Beachy Head
+- Flamborough Head
+- Spurn Head — Spurn Point
+- St Bees Head
+- Mull of Kintyre — Mull of Galloway
+- Mizen Head
+- Malin Head
+- Slea Head
+- Old Head of Kinsale
+- Cap Gris-Nez — Gris-Nez
+- Pointe du Raz
+- Cape Finisterre — Fisterra | Cabo Fisterra | Cape Finistère
+- Cape St Vincent — Cabo de São Vicente
+- Cabo da Roca — Cape Roca | Cape Rocha
+- Cape Trafalgar — Cabo Trafalgar
+- Rock of Gibraltar — Europa Point
+- Cape Matapan — Cape Tainaron
+- Cape Sounion — Sounio
+- Cape Passero — Capo Passero
+- Cape Bon — Cap Bon
+- Cape Spartel
+- Cape Verde — Cap-Vert | Cape Vert
+- Cape Agulhas — Cabo das Agulhas | Cape Aghulas
+- Cape Point — Cape Point Lighthouse
+- Cape Guardafui — Ras Asir
+- Cape Comorin — Kanyakumari | Kanniyakumari
+- Cape Dezhnev — East Cape Russia
+- Cape Chelyuskin
+- Nordkapp — North Cape | Nordkapp Norway
+- Knivskjellodden — Knivskjelodden
+- Cape Farewell — Farewell Spit | Kap Farvel
+- Cape Palliser
+- Cape Kidnappers
+- East Cape — East Cape NZ
+- Cape Foulwind
+- Bluff — Stirling Point | Bluff Hill
+- Cape Brett
+- Slope Point
+- Cape Columbia
+- Cape Race
+- Cape Spear
+- Cape Breton — Cape Breton Island
+- Peggy's Cove
+- Cape Hatteras — Cape Hateras
+- Cape Fear
+- Cape May
+- Cape Ann
+- Montauk Point
+- Point Reyes — Point Reyes Lighthouse
+- Point Conception
+- Cape Mendocino
+- Cape Flattery Washington — Cape Flattery USA
+- Cape Disappointment
+- Point Barrow
+- Cape Prince of Wales
+- Southernmost Point — Southernmost Point Buoy
+- Cape Sable
+- Cape Froward
+- Cape Frio — Cabo Frio
+- Cabo San Lucas — Land's End Cabo | El Arco
+- Cape Gracias a Dios
+- Punta Gallinas
+- Cape São Roque — Cabo de São Roque
+- Cape Branco — Cabo Branco
+- Point Pedro — Point Pedro Sri Lanka
+- Dondra Head — Dondra
+- Cape Piai — Tanjung Piai | Tanjung Piai Malaysia
+- Cape Rachado — Tanjung Tuan
+- Cape Soya — Soya Misaki
+- Cape Ashizuri
+- Cape Muroto
+- Cape Inubō — Inubosaki
+- Cape Eluanbi — Oluanpi
+
+### Tier 3: known to fans (257)
+
+- Cape Arid
+- Cape Le Grand
+- Point Ann — Point Ann WA
+- Cape Riche
+- Bald Head — Bald Head Albany
+- Point D'Entrecasteaux
+- Cape Mentelle — Mentelle
+- Cape Peron
+- Point Quobba — Quobba
+- Cape Lambert
+- Cape Keraudren — Keraudren
+- Cape Domett — Domett
+- Cape Hotham
+- Point Charles — Charles Point
+- Cape Grenville
+- Cape Kimberley
+- Cape Grafton
+- Cape Cleveland
+- Cape Upstart
+- Cape Gloucester
+- Cape Manifold
+- Cape Capricorn
+- Bustard Head
+- Double Island Point — Double Island
+- Noosa Head — Noosa Heads | Noosa headland
+- Point Cartwright
+- Point Arkwright
+- Burleigh Head — Burleigh Heads
+- Fingal Head
+- Ballina Head — Lighthouse Beach Ballina
+- Evans Head
+- Yamba Point
+- Woody Head
+- Arrawarra Headland
+- Crescent Head
+- Tacking Point — Tacking Point Lighthouse
+- Point Plomer
+- Birubi Point
+- Tomaree Head
+- Norah Head — Norah Head Lighthouse
+- Wybung Head
+- Crackneck Point
+- Box Head
+- West Head — West Head Lookout
+- Long Reef Point
+- Dee Why Head — Dee Why Point
+- Blue Fish Point
+- Shelly Beach Headland — Fairy Bower
+- Dobroyd Head
+- Middle Head — Gubbuh Gubbuh
+- Georges Head
+- Bradleys Head
+- Mrs Macquaries Point — Mrs Macquarie's Chair
+- Dawes Point — Tar-ra
+- Malabar Headland — Boora Point
+- Henry Head — Henry Head Battery
+- Bass Point
+- Blowhole Point — Kiama Blowhole
+- Crookhaven Heads
+- Beecroft Head — Beecroft Peninsula
+- Point Upright
+- Mowarry Point
+- Cape Liptrap
+- Cape Paterson
+- Cape Woolamai
+- The Nobbies — Point Grant
+- Point Nepean
+- Point Lonsdale
+- Point Addis
+- Split Point — Split Point Lighthouse
+- Cape Patton
+- Moonlight Head
+- Point Ronald
+- Point Danger Portland
+- Cape Northumberland
+- Cape Banks SA — Cape Banks Lighthouse
+- Cape Martin
+- Cape Torrens
+- Cape Donington — Donington
+- Point Labatt
+- Head of Bight — Head of the Bight
+- Cape Nuyts
+- Point Brown
+- Cape Adieu
+- Table Cape
+- Rocky Cape
+- Stanley Nut — The Nut
+- Eddystone Point
+- Cape Tourville
+- Cape Frederick Hendrick
+- Cape Portland — Portland Tasmania
+- Cape Deslacs
+- Cape Maria van Diemen
+- North Cape NZ — Otou | Surville Cliffs
+- Cape Egmont
+- Cape Turnagain
+- Cape Campbell
+- Kaikōura Peninsula — Point Kean
+- Godley Head
+- Taiaroa Head — Pukekura
+- Nugget Point — The Nuggets | Tokatā
+- Waipapa Point
+- Cape Saunders
+- Cape Rodney
+- Cape Colville
+- Cape Runaway
+- Mahia Peninsula — Table Cape NZ
+- Castlepoint
+- Cape Terawhiti
+- Pencarrow Head
+- Cape Cross — Cape Cross seals
+- Cape Lopez
+- Cape Three Points
+- Cape Palmas
+- Cape Mount
+- Cape Blanc — Ras Nouadhibou | Cap Blanc
+- Cape Bojador
+- Cape Juby
+- Cape Ghir
+- Cape Delgado
+- Cape St Francis
+- Cape Recife
+- Cape Hangklip
+- Ras Hafun
+- Ras al Hadd
+- Ras Musandam
+- Ras Muhammad — Ras Mohammed
+- Cape Greco — Cape Gkreko
+- Cape Andreas — Apostolos Andreas
+- Cape Emine
+- Cape Kaliakra
+- Cape Tarkhankut
+- Cape Fiolent
+- Cape Arkona
+- Skagen Odde — Skagen point
+- Hoek van Holland — Hook of Holland
+- Cap de la Hague
+- Pointe du Hoc
+- Cap Fréhel
+- Pointe Saint-Mathieu
+- Cap Ferret
+- Cap d'Antibes
+- Cap Ferrat — Saint-Jean-Cap-Ferrat
+- Cap Corse — Cape Corse
+- Cap de Creus
+- Cabo de Gata
+- Cabo de Palos
+- Cabo de la Nao — La Nao
+- Cabo Ortegal
+- Cabo Peñas — Peñas
+- Ponta de Sagres — Sagres Point
+- Cabo Espichel
+- Ponta da Piedade
+- Butt of Lewis
+- Duncansby Head
+- Rattray Head
+- St Abb's Head
+- Great Orme
+- St David's Head
+- Worm's Head
+- Hartland Point
+- Start Point
+- Portland Bill — Bill of Portland
+- Old Harry Rocks — Handfast Point
+- The Needles
+- Dungeness
+- North Foreland
+- Orford Ness
+- Ness Point — Lowestoft Ness
+- Blakeney Point
+- Hook Head
+- Howth Head
+- Bray Head
+- Loop Head
+- Erris Head
+- Fair Head
+- Cape Clear — Cape Clear Island
+- Cape Maleas — Malea | Cape Malea
+- Cape Spatha
+- Cape Lefkatas — Lefkada cape
+- Capo Vaticano
+- Capo Miseno
+- Punta Campanella
+- Capo Spartivento — Spartivento
+- Capo Santa Maria di Leuca — Santa Maria di Leuca
+- Capo Testa
+- Capo Caccia
+- Capo Carbonara
+- Cape Lindesnes
+- Kinnarodden — Cape Nordkinn
+- Cape Kanin — Kanin Nos
+- Cape Fligely
+- Cape Lopatka
+- Cape Navarin
+- Cape Lisburne
+- Cape Krusenstern
+- Point Hope
+- Cape Saint Elias
+- Cape Scott
+- Cape Mudge
+- Point Grey
+- Cape Blanco
+- Cape Perpetua
+- Cape Arago
+- Point Arena
+- Point Lobos
+- Point Loma
+- Point Sur
+- Point Dume
+- Point Fermin
+- Cape Lookout
+- Cape Charles
+- Cape Henry
+- Cape Henlopen
+- Cape Elizabeth Maine — Portland Head Light
+- West Quoddy Head — Quoddy Head
+- Point Judith
+- Sandy Hook
+- Cape San Blas
+- Cape Florida — Bill Baggs
+- Cape Romano
+- Point Pelee
+- Cape Chidley
+- Cape Bauld
+- Cape Bonavista
+- Cape St Mary's
+- Cape Gaspé — Gaspé
+- Cape North
+- Cape Sable Island — Cape Sable Nova Scotia
+- Cabo Catoche
+- Punta Mala
+- Cabo Corrientes
+- Cape San Antonio — Cabo San Antonio
+- Cape Maisí
+- Point Galera — Galera Point
+- Cabo Blanco Peru
+- Punta Pariñas
+- Cabo Vírgenes — Cape Virgins
+- Punta del Este
+- Cabo Polonio
+- Cape Santa Marta Grande
+- Cape São Tomé — Cabo de São Tomé
+- Cape Mondego
+- Cape Negrais — Negrais
+- Cape Cà Mau — Ca Mau | Mũi Cà Mau
+- Cape Engaño
+- Cape Bojeador
+- Tanjung Datu
+- Cape York Greenland — Kap York
+- Cape Adare
+- Cape Evans — Evans Antarctica
+- Cape Royds
+- Cape Crozier
+- Cape Denison — Commonwealth Bay
+- Cape Hallett
+- Cape Washington — Washington Antarctica
+- Hut Point — Hut Point Peninsula
+
+### Tier 6: rare jackpots (1)
+
+- Cape Morris Jesup — Kap Morris Jesup
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Cape | Point | Headland | Peninsula | Coast | Cliff | Beach — "Which one? The deep wants a named point of land."
+- Cape Town — "That is a city named after a cape. Which cape stands nearby?"
+- Superman's cape | Cloak | Batman's cape | Cape costume — "That cape is for wearing. The deep wants one of land."

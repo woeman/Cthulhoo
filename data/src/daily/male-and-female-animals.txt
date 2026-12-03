@@ -1,0 +1,82 @@
+id: male-and-female-animals
+text: Name a special word for a male or female animal.
+category: language
+flavor: Every creature down here has two names, one for him and one for her. The deep knows both.
+rules: Any English word that means specifically the male or the female of an animal kind, like the words for a boy or girl horse.
+---
+1 Bull | Bulls | Bul | Bull elephant | Bull whale | Bull seal | Bull moose | Bull giraffe
+1 Cow | Cows | Cow elephant | Cow whale | Cow seal | Cow moose | Cow giraffe
+1 Mare | Mares | Mair | Broodmare | Brood mare
+1 Stallion | Stallions | Stalion | Stallian | Stalian
+1 Rooster | Roosters | Roster | Rooester
+1 Hen | Hens | Hen bird | Henbird | Turkey hen
+1 Ram | Rams | Ram lamb
+1 Ewe | Ewes | Yew | Yoe | Ewe lamb
+2 Sow | Sows | Sow badger | Sow hedgehog
+2 Boar | Boars | Bore | Boar badger | Boar hedgehog
+2 Doe | Does | Dough | Doe rabbit | Doe goat | Doe hare
+2 Buck | Bucks | Buck rabbit | Buck goat
+2 Stag | Stags
+2 Hind | Hinds
+2 Vixen | Vixens | Vixon | Vixxen
+2 Drake | Drakes
+2 Gander | Ganders | Gandar
+2 Goose | Geese
+2 Lioness | Lionesses | Lionness | Lionnes
+2 Tigress | Tigresses | Tigeress | Tigris
+2 Cockerel | Cockerels | Cockrel | Cockeral
+2 Cock | Cocks | Cock bird | Cockbird
+2 Billy goat | Billy | Billygoat | Billy-goat | Billie goat
+2 Nanny goat | Nanny | Nannygoat | Nanny-goat | Nannie goat
+2 Tomcat | Tom | Tom cat | Tom-cat | Toms
+2 Queen | Queens | Queen cat
+2 Jack | Jackass | Jacks | Jack donkey | Jack hare
+2 Jenny | Jennet | Jennies | Jenny donkey | Jenney
+2 Colt | Colts
+2 Filly | Fillies | Filley | Filli
+2 Gelding | Geldings
+2 Dog | Dogs | Dog fox | Dog otter | Dog wolf
+2 Ox | Oxen | Bullock | Steer | Bullocks | Steers
+2 Heifer | Heifers | Hefer | Heffer | Heiffer
+2 Drone | Drones | Drone bee
+2 Queen bee | Queen ant | Queen wasp | Queen termite
+2 Cob | Cobs | Cob swan
+2 Pen | Pens | Pen swan
+2 Peacock | Peacocks | Pea cock
+2 Peahen | Peahens | Pea hen
+2 Boomer | Boomers | Old man kangaroo | Big red boomer
+2 Flyer | Flier | Flyers
+3 Wether | Wethers | Weather
+3 Hog | Hogs | Barrow | Barrows
+3 Gilt | Gilts
+3 Tup | Tups
+3 Hob | Hobs | Hob ferret
+3 Jill | Jills | Jill ferret
+3 Bitch | Bitches
+3+ Sire / Sires | Dam / Dams
+3 Capon | Capons | Caypon
+3 Pullet | Pullets | Pulet
+3 Duck | Ducks
+3 Tiercel | Tercel | Tiercels | Tercels
+3 Falcon | Falcons
+3 Gobbler | Gobblers | Tom turkey | Stag turkey
+3 Gib | Gib cat | Gibs
+3 Molly | Mollie | Molly cat | Molly mule
+3 She-wolf | She wolf | Shewolf
+3 Stud | Studs | Stud horse | Stud bull
+3 Lion | Lions
+3 Tiger | Tigers
+4 Hart | Harts
+4 Brocket | Brockets
+4 Leopardess | Leopardesses
+5 Sorrel | Sorel | Sorels
+5 Gimmer | Gimmers
+5 Rig | Ridgling | Ridgeling | Rigs
+5 Grimalkin
+5 John | John mule
+5 Poularde | Poulard
+6 Pricket | Prickets :: A male fallow deer in its second year, named for the single unbranched spikes of its first antlers.
+6 Freemartin :: A heifer born as twin to a bull calf, usually unable to breed because she shared her brother's hormones before birth.
+x Kitten | Puppy | Calf | Cub | Foal | Lamb | Piglet | Chick | Joey :: That is a baby, not a word for male or female.
+x Herd | Flock | Pride | Pack :: That is a group of animals, not a male or a female.
+x Horse | Sheep | Pig | Chicken | Peafowl :: That is the whole animal kind, not just the male or the female.

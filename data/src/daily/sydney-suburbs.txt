@@ -1,0 +1,515 @@
+id: sydney-suburbs
+text: Name a suburb of Sydney.
+category: geography
+flavor: Red roofs, jacarandas and a train line humming out to the edge. Every street leads to the harbour.
+rules: Any official suburb or locality inside Greater Sydney, from the coast to the mountains' foot.
+---
+1 Bondi | Bondi Beach | Bondai | Bondie | Bundi
+1 Manly | Manley | Manlee
+1 Parramatta | Parramata | Paramatta | Parammatta | Parra | Paramata
+1 Surry Hills | Surrey Hills | Surry Hill | Surryhills
+1 Newtown | New Town | Newton
+1 Chatswood | Chatswod | Chattswood | Chatsworth
+1 Cronulla | Cronula | Cronnulla | Cronulah
+1 Penrith | Penrif | Penrithe
+1 Liverpool | Liverpol | Liverpoole
+1 Blacktown | Black Town | Blaktown
+2 Bondi Junction | Bondi Jnct | Bondi Jct
+2 Coogee | Coogie | Coojee | Cooge
+2 Bronte | Bronty | Brontë
+2 Tamarama | Tamarrama | Glamarama
+2 Clovelly | Clovely | Clovelley
+2 Maroubra | Marubra | Maroubrah | Maroobra
+2 Randwick | Randwik | Randwich
+3 Kingsford | Kingsfod
+2 Kensington | Kensinton
+2 Paddington | Paddo | Padington
+2 Woollahra | Woolahra | Wollahra | Woolhara
+2 Double Bay | Double Bae | Double Pay
+2 Rose Bay | Rosebay
+2 Vaucluse | Vaucluse Heights | Vauclose | Vaclues
+2 Watsons Bay | Watson's Bay | Watsons Bae
+2 Darlinghurst | Darlo | Darlinghirst | Darlington Hurst
+2 Potts Point | Pots Point | Potts Pt
+2 Kings Cross | King's Cross | The Cross | Kings X
+2 Woolloomooloo | Woolloomooloo Bay | Wooloomooloo | Woolloomoolloo | Woolamooloo | Woolloomoolo
+2 Elizabeth Bay | Elizabeth Bae
+3 Rushcutters Bay | Rushcutter's Bay | Rushcutters
+3 Edgecliff | Edgecliffe | Edge Cliff
+2 Bellevue Hill | Bellvue Hill | Belleview Hill
+2 Point Piper | Point Pieper
+3 Dover Heights | Dover Hights
+2 North Bondi | Nth Bondi
+2 The Rocks | Rocks
+3 Millers Point | Miller's Point | Millers Pt
+3 Dawes Point | Dawes Pt
+2 Barangaroo | Barangeroo | Barangaru
+2 Haymarket | Hay Market | Chinatown
+2 Ultimo | Ultimmo | Ultemo
+2 Pyrmont | Pyrmount | Pyrmonte | Pirmont
+2 Glebe | Gleeb | Gleebe
+2 Chippendale | Chipendale | Chippo
+3 Darlington | Darlinton
+2 Redfern | Redferne | Red Fern
+2 Waterloo | Waterlou
+2 Zetland | Zettland | Zedland
+2 Alexandria | Alexandra | Alexandrea
+2 Erskineville | Erko | Erskinville | Erskenville
+2 St Peters | Saint Peters | St Peter's
+3 Sydenham | Sydneham | Sidenham
+3 Tempe | Tempi
+2 Marrickville | Marricville | Marickville | Marrickvile
+2 Enmore | Enmor | En More
+3 Stanmore | Stanmor
+3 Petersham | Peter Sham | Petersam
+3 Lewisham | Lewisam | Lewis Ham
+2 Dulwich Hill | Dulwhich Hill | Dulwitch Hill
+2 Camperdown | Camperdowne | Campertown
+2 Annandale | Anandale | Annandail | Anandail
+2 Leichhardt | Leichardt | Liechhardt | Leichhart | Lychhardt
+3 Lilyfield | Lillyfield | Lily Field
+2 Rozelle | Rozell | Rozel | Roselle
+2 Balmain | Balmaine | Balmian
+3 Birchgrove | Birch Grove
+2 Drummoyne | Drumoyne | Drummoine
+2 Five Dock | Fivedock | Five Docks
+3 Haberfield | Haberfeild | Habberfield
+2 Ashfield | Ashfeild | Ash Field
+2 Summer Hill | Summerhill | Sumer Hill
+3 Croydon | Croyden | Croydon Park
+2 Burwood | Burwod | Burrwood
+2 Strathfield | Strathfeild | Strathfeld | Strath Field
+2 Homebush | Home Bush | Homebush Bay
+2 Concord | Concorde | Concord West
+2 Rhodes | Rodes | Roads
+2 Olympic Park | Sydney Olympic Park | Homebush Olympic Park
+2 Auburn | Aubern | Auburne
+2 Lidcombe | Lidcomb | Lidcome
+2 Granville | Granvil | Granvill
+2 Merrylands | Merrilands | Merry Lands
+3 Guildford | Guilford | Gildford
+2 Harris Park | Haris Park
+2 Westmead | West Mead | Westmeade
+3 Wentworthville | Wenty | Wentworthvile | Wentworth Ville
+3 Toongabbie | Toongabie | Toongabby
+2 Seven Hills | 7 Hills | Sevenhills
+2 Baulkham Hills | Baulkham | Baulkam Hills | Balkham Hills | Bulkham Hills
+2 Castle Hill | Castlehill | Castle Hil
+2 Kellyville | Kelleyville | Kelly Ville
+2 Rouse Hill | Rous Hill | Rouse Hil
+3 Norwest | Nor West
+3 Bella Vista | Belle Vista | Bellavista
+2 Epping | Eping | Epping NSW
+2 Eastwood | East Wood | Eastwod
+2 Ryde | Ride | Ryd
+3 West Ryde | W Ryde
+2 Gladesville | Gladsville | Gladesvile
+2 Hunters Hill | Hunter's Hill | Hunters Hil
+2 Macquarie Park | Macquarie | Macqaurie Park | Macquery Park | Maquarie Park
+3 North Ryde | Nth Ryde
+3 Carlingford | Carlinford
+3 Pennant Hills | Penant Hills | Pennent Hills
+3 Beecroft | Beechcroft | Bee Croft
+3 Cheltenham | Cheltnam
+2 Hornsby | Hornsbey | Hornsbie
+2 Wahroonga | Wahroongah | Waroonga | Wahronga
+3 Turramurra | Turramura | Turamurra
+2 Pymble | Pimble | Pymbel
+2 Gordon | Gorden
+3 Killara | Kilara | Killarah
+3 Lindfield | Lindfeild | Linfield
+3 Roseville | Rosevile | Rose Ville
+2 St Ives | Saint Ives | St Ive
+2 Artarmon | Artarmen | Artamon
+2 Willoughby | Willoughbie | Willoby | Wiloughby
+3 Naremburn | Narembern
+2 Crows Nest | Crow's Nest | Crowsnest
+2 St Leonards | Saint Leonards | St Leonard's
+2 North Sydney | Nth Sydney | North Syd
+2 Milsons Point | Milson's Point | Milsons Pt
+2 Kirribilli | Kirribili | Kiribilli | Kirrabilli | Kiribili
+2 Neutral Bay | Neutral Bae
+3 Cremorne | Cremorn | Cremorne Point
+2 Mosman | Mossman | Mosmon | Mosmann
+2 Balmoral | Balmorel
+3 Cammeray | Cameray | Cammerey
+2 Lane Cove | Lanecove | Lane Cove West
+3 Greenwich | Grenwich | Greenwhich
+3 Wollstonecraft | Wolstonecraft | Woolstonecraft
+3 Waverton | Waverten
+3 McMahons Point | McMahon's Point
+3 Seaforth | Sea Forth
+3 Balgowlah | Balgowla | Balgola
+3 Fairlight | Fair Light
+2 Freshwater | Fresh Water | Harbord
+2 Curl Curl | Curlcurl | North Curl Curl
+2 Dee Why | Deewhy | Dee-Why | D Why
+2 Collaroy | Colaroy | Colleroy
+2 Narrabeen | Narabeen | Narrabean | Narrabeen Lakes
+2 Mona Vale | Monavale | Mona Vail
+2 Newport | New Port
+2 Avalon | Avalon Beach | Avelon
+2 Palm Beach | Palmy | Palm Bch
+3 Whale Beach | Whale Bch
+3 Bilgola | Bilgola Beach | Bilgolla
+2 Brookvale | Brook Vale | Brookvail
+3 Frenchs Forest | French's Forest | Frenchs Forrest
+3 Belrose | Bel Rose
+3 Terrey Hills | Terry Hills
+2 Mascot | Mascott
+2 Botany | Botony | Botany Bay
+3 Rosebery | Roseberry | Rosebury
+3 Eastlakes | East Lakes
+3 Matraville | Matravile | Matterville
+3 Little Bay | Little Bae
+2 La Perouse | La Perouze | Laperouse | La Peruse
+3 Malabar | Malabah
+3 Arncliffe | Arncliff | Arn Cliffe
+2 Rockdale | Rockdail | Rock Dale
+2 Kogarah | Kogara | Kogera
+2 Hurstville | Hurtsville | Hurstvile | Hurstvill
+2 Brighton-Le-Sands | Brighton Le Sands | Brighton | Brighton-le-Sands
+3 Ramsgate | Ramsgate Beach
+3 Sans Souci | Sans Soucci | Sanssouci
+3 Bexley | Bexly
+3 Earlwood | Earl Wood | Earlwod
+3 Kingsgrove | Kings Grove
+3 Beverly Hills | Beverley Hills
+3 Mortdale | Mortdail
+3 Oatley | Oatly
+3 Penshurst | Pensurst
+3 Riverwood | River Wood
+3 Padstow | Padsto
+3 Revesby | Revesbie | Revsby
+3 Panania | Pananea | Panaina
+2 Bankstown | Banksdown | Bankstowm
+3 Punchbowl | Punch Bowl
+2 Lakemba | Lakembah | Lakemba Station
+3 Belmore | Bellmore
+2 Campsie | Campsy | Campsey
+2 Canterbury | Canterbery | Canturbury
+3 Ashbury | Ashberry
+3 Belfield | Bellfield
+3 Greenacre | Green Acre | Greenacres
+3 Yagoona | Yagona | Yagoonah
+3 Bass Hill | Bass Hil
+3 Chester Hill | Chester Hil
+3 Villawood | Villa Wood | Vilawood
+2 Cabramatta | Cabramata | Cabra | Cabbramatta
+3 Canley Vale | Canley Vail
+3 Canley Heights
+2 Fairfield | Fairfeild | Fair Field
+3 Bonnyrigg | Bonny Rigg | Bonnyrig
+3 Wetherill Park | Wetherel Park | Weatherill Park
+3 Smithfield | Smithfeild
+3 Prairiewood | Prairie Wood
+3 Bossley Park | Bosley Park
+3 Green Valley | Greenvalley
+3 Casula | Casulla
+3 Moorebank | Moore Bank | Moorbank
+3 Hammondville | Hammondvile
+3 Holsworthy | Holdsworthy | Holsworthey
+3 Ingleburn | Inglburn | Ingleburne
+3 Minto | Mintoe
+2 Campbelltown | Campbeltown | Cambelltown
+3 Leumeah | Leumea | Lumeah
+2 Narellan | Narelan | Narrellan
+2 Camden | Camdon
+3 Oran Park | Oranpark
+3 Leppington | Lepington
+3 Austral | Australl
+3 Badgerys Creek | Badgery's Creek | Badgerys Crk
+3 Kemps Creek | Kemp's Creek
+3 Horsley Park | Horsely Park
+2 Mount Druitt | Mt Druitt | Mount Druit | Mt Druit | Druitt
+2 Rooty Hill | Rooty Hil | Rootie Hill
+3 Doonside | Doon Side
+3 Quakers Hill | Quaker's Hill | Quakers Hil
+3 Riverstone | River Stone
+3 Schofields | Schofield | Scofields
+3 Marsden Park | Marsdon Park
+2 St Marys | Saint Marys | St Mary's
+3 Kingswood | Kings Wood
+3 Emu Plains | Emu Plain
+3 Glenmore Park | Glenmore
+3 Jamisontown | Jamieson Town | Jamisontowm
+2 Richmond | Richmund
+2 Windsor | Windser | Winsor
+3 Glenwood | Glen Wood
+3 Stanhope Gardens | Stanhope
+3 The Ponds | Ponds
+3 Dural | Durral
+3 Galston | Galsten
+3 Berowra | Berowa | Berrowra
+3 Asquith | Asquith NSW
+3 Mount Colah | Mt Colah
+3 Brooklyn | Brooklin
+2 Sutherland | Sutherlend | Southerland
+2 Miranda | Meranda
+2 Caringbah | Caringba | Carringbah
+3 Gymea | Gymeah | Gimea
+3 Kirrawee | Kirawee | Kirrawe
+3 Jannali | Janali | Jannalli
+3 Como | Komo
+2 Engadine | Engadeen | Engedine
+3 Heathcote | Heathcoat
+3 Loftus | Loftis
+3 Menai | Menaii | Menay
+3 Illawong | Ilawong
+2 Bundeena | Bundina | Bundena
+2 Kurnell | Kurnel | Kurnelle
+3 Woolooware | Wooloware
+3 Taren Point | Taren Pt
+2 Sylvania | Sylvannia | Silvania
+3 Oyster Bay | Oyster Bae
+3 Lilli Pilli | Lillipilli | Lilly Pilly
+3 Dolans Bay | Dolan's Bay
+3 Port Hacking | Pt Hacking
+3 Maianbar | Mainbar
+3 Yowie Bay | Yowie
+3 Grays Point | Gray's Point
+3 Kareela | Karela
+3 Bonnet Bay | Bonnet
+3 Barden Ridge
+3 Alfords Point | Alford's Point
+3 Lugarno | Lugano
+3 Peakhurst | Peak Hurst
+3 Picnic Point | Picnic Pt
+3 East Hills | Easthills
+3 Milperra | Milpera | Milperah
+3 Condell Park | Condel Park
+3 Georges Hall | George's Hall
+3 Birrong | Birong
+3 Regents Park | Regent's Park
+3 Sefton | Sefton NSW
+3 Berala | Berrala
+3 Silverwater | Silver Water
+3 Newington | Newinton
+3 Wentworth Point | Wentworth Pt
+3 Ermington | Erminton
+3 Rydalmere | Rydelmere
+3 Dundas | Dundass
+3 Telopea | Telopia
+3 Oatlands | Oatland
+3 North Rocks | Nth Rocks
+3 Northmead | North Mead
+3 Winston Hills | Winston Hils
+3 Old Toongabbie | Old Toongabie
+3 Pendle Hill | Pendle Hil
+3 Girraween | Girawheen
+3 Greystanes | Grey Stanes | Graystanes
+3 Pemulwuy | Pemulwy
+3 Prospect | Prospect NSW
+3 Lalor Park | Lawler Park
+3 Kings Langley | King's Langley
+3 Glendenning | Glendening
+3 Plumpton | Plumton
+3 Hebersham | Heberesham
+3 Emerton | Emmerton
+3 Lethbridge Park | Lethbrige Park
+3 Bidwill | Bidwell
+3 Shalvey | Shalvy
+3 Tregear | Tregeer
+3 Whalan | Whalen
+3 Dharruk | Daruk
+3 Minchinbury | Minchinberry
+3 Colyton | Colliton
+3 Oxley Park | Oxly Park
+3 Werrington | Werington
+3 Cambridge Park | Cambrige Park
+3 Claremont Meadows | Claremont
+3 Erskine Park | Erskin Park
+3 St Clair | Saint Clair
+3 Cranebrook | Crane Brook
+3 Llandilo | Landilo
+3 Londonderry | London Derry
+3 Castlereagh | Castlereigh
+3 Agnes Banks | Agnes Bank
+3 Wallacia | Walacia
+3 Mulgoa | Mulgowa
+3 Luddenham | Ludenham
+3 Orchard Hills | Orchard Hils
+3 Leonay | Leonnay
+3 Lapstone | Lap Stone
+3 Glenbrook | Glen Brook
+3 Blaxland | Blacksland
+3 Hobartville | Hobartvile
+3 North Richmond | Nth Richmond
+3 Kurrajong | Kurajong | Curryjong
+3 Pitt Town | Pittown
+3 McGraths Hill | McGrath's Hill
+3 Mulgrave | Mulgrave NSW
+3 Vineyard | Vinyard
+3 Box Hill NSW | Box Hill
+3 Nelson | Nelson NSW
+3 Annangrove | Anangrove
+3 Kenthurst | Kent Hurst
+3 Glenhaven | Glen Haven
+3 Cherrybrook | Cherry Brook
+3 West Pennant Hills | West Pennant
+3 Westleigh | West Leigh
+3 Thornleigh | Thornley
+3 Normanhurst | Normanhirst
+3 Waitara | Waitarra
+3 Hornsby Heights | Hornsby Hts
+3 Mount Kuring-gai | Mt Kuring-gai | Mount Kuringai
+3 Cowan | Cowen
+3 Wisemans Ferry | Wiseman's Ferry
+3 Warrawee | Warawee
+3 North Turramurra | Nth Turramurra
+3 South Turramurra | Sth Turramurra
+3 West Pymble | W Pymble
+3 East Killara | E Killara
+3 East Lindfield | E Lindfield
+3 Castle Cove | Castlecove
+3 Middle Cove | Middlecove
+3 Castlecrag | Castle Crag
+3 Northbridge | North Bridge
+3 Chatswood West | West Chatswood
+3 Lane Cove North | Lane Cove Nth
+3 Riverview | River View
+3 Longueville | Longeville | Longuevile
+3 Northwood | North Wood
+3 Linley Point | Linley Pt
+3 Henley | Henly
+3 Huntleys Point | Huntley's Point
+3 Woolwich | Woolich
+3 Putney | Putny
+3 Tennyson Point | Tennyson Pt
+3 Meadowbank | Meadow Bank
+3 Denistone | Dennistone
+3 Marsfield | Marsfeild
+3 East Ryde | E Ryde
+3 Chiswick | Chiswik
+3 Abbotsford | Abbottsford
+3 Russell Lea | Russel Lea
+3 Rodd Point | Rod Point
+3 Wareemba | Wareamba
+3 Canada Bay | Canada Bae
+3 Cabarita | Cabbarita
+3 Mortlake | Mort Lake
+3 Breakfast Point
+3 North Strathfield | Nth Strathfield
+3 Burwood Heights | Burwood Hts
+3 Enfield | Enfeild
+3 Hurlstone Park | Hurlston Park
+3 Clemton Park | Clempton Park
+3 Bardwell Park | Bardwell
+3 Turrella | Turella
+3 Bexley North | Nth Bexley
+3 Carlton | Carlton NSW
+3 Allawah | Alawah
+3 Carss Park | Cars Park
+3 Blakehurst | Blake Hurst
+3 Connells Point | Connell's Point
+3 Kyle Bay | Kyle Bae
+3 Monterey | Monteray
+3 Kyeemagh | Kyemagh | Kyeemah
+3 Banksia | Banksea
+3 Wolli Creek | Woolli Creek | Wolli
+3 Hillsdale | Hilsdale
+3 Pagewood | Page Wood
+3 Daceyville | Dacyville | Daceyvile
+3 Banksmeadow | Banks Meadow
+3 Phillip Bay | Philip Bay
+3 Chifley | Chiffley
+3 South Coogee | Sth Coogee
+3 Moore Park | Moore Pk
+3 Centennial Park | Centenial Park
+3 Queens Park | Queen's Park
+3 Beaconsfield | Beaconfield
+3 Eveleigh | Everleigh
+3 Forest Lodge | Forrest Lodge
+3 Elanora Heights | Elanora
+3 Ingleside | Ingle Side
+3 Warriewood | Warriwood | Warrywood
+3 Bayview | Bay View
+3 Church Point | Church Pt
+3 Clareville | Clairville
+3 Careel Bay | Careel
+3 Allambie Heights | Allambie
+3 Manly Vale | Manly Vail
+3 North Balgowlah | Nth Balgowlah
+3 Clontarf | Clontarff
+3 Beacon Hill | Beacon Hil
+3 Narraweena | Narrawena
+3 Cromer | Cromer NSW
+3 Wheeler Heights | Wheeler Hts
+3 Oxford Falls | Oxford Fall
+3 Davidson | Davidsen
+3 Forestville | Forrestville
+3 Killarney Heights | Killarney
+3 Duffys Forest | Duffy's Forest
+3 St Ives Chase | Saint Ives Chase
+3 Mount Annan | Mt Annan
+3 Currans Hill | Curran's Hill
+3 Harrington Park | Harington Park
+3 Gregory Hills | Gregory Hils
+3 Spring Farm | Springfarm
+3 Elderslie | Eldersley
+3 Cobbitty | Cobbity
+3 Bringelly | Bringely
+3 Rossmore | Ross More
+3 Catherine Field | Catherine Fields
+3 Edmondson Park | Edmonson Park
+3 Glenfield | Glenfeild
+3 Macquarie Fields | Macquarie Field
+3 Ambarvale | Ambervale
+3 Rosemeadow | Rose Meadow
+3 Airds | Aird
+3 Bradbury | Bradberry
+3 Ruse | Ruse NSW
+3 Eagle Vale | Eaglevale
+3 Eschol Park | Eshcol Park
+3 Kearns | Kerns
+3 Raby | Rabey
+3 St Andrews | Saint Andrews
+3 Bow Bowing | Bowbowing
+3 Claymore | Clay More
+3 Blair Athol | Blairathol
+3 Wedderburn | Wederburn
+3 Appin | Apin
+3 Douglas Park | Douglass Park
+3 Lurnea | Lurnia
+3 Cartwright | Cartright
+3 Miller | Miller NSW
+3 Sadleir | Sadlier
+3 Busby | Busbee
+3 Heckenberg | Heckenburg
+3 Ashcroft | Ash Croft
+3 Hinchinbrook | Hinchenbrook
+3 Hoxton Park | Hoxten Park
+3 Prestons | Preston
+3 Wattle Grove | Wattlegrove
+3 Chipping Norton | Chipping Nortan
+3 Warwick Farm | Warwick Fm
+3 Lansvale | Lansvail
+3 Mount Pritchard | Mt Pritchard
+3 Edensor Park | Edenser Park
+3 Abbotsbury | Abbotsberry
+3 Cecil Hills | Cecil Hils
+3 Elizabeth Hills | Elizabeth Hils
+3 St Johns Park | St John's Park
+3 Wakeley | Wakely
+3 Carramar | Caramar
+3 Old Guildford | Old Guilford
+3 Yennora | Yenora
+3 South Granville | Sth Granville
+3 Woodpark | Wood Park
+3 Waterfall | Water Fall
+3 Helensburgh | Helensborough
+3 Otford | Otferd
+3 Stanwell Park | Stanwel Park
+3 Bangor | Banger
+3 Woronora | Woronorah
+3 Woronora Heights | Woronora Hts
+3 Kangaroo Point | Kangaroo Pt
+3 Gymea Bay | Gymea Bae
+3 Caringbah South | Sth Caringbah
+3 Burraneer | Buraneer
+3 Greenhills Beach | Green Hills Beach
+6 Lucas Heights :: A quiet bushland suburb in the Sutherland Shire that hides Australia's only nuclear reactor, OPAL, used to make medicines and for science.
+x Sydney | Sydney CBD | City | The city | CBD :: The heart, not a suburb. Name a suburb around it.
+x Wollongong | Newcastle | Gosford | Katoomba | Central Coast | Canberra :: A town beyond Greater Sydney, not one of its suburbs.
+x Melbourne | Brisbane | Perth | Adelaide :: That is another city. Name a suburb of Sydney.
+x Summer Bay | Erinsborough | Ramsay Street :: A place from a TV show. The deep wants a real suburb.

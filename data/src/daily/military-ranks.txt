@@ -1,0 +1,91 @@
+id: military-ranks
+text: Name a military rank.
+category: history
+flavor: Salute the stripes, and the stars on the shoulder. The deep has a chain of command all its own.
+rules: Any rank, past or present, in an army, navy, air force or marine corps, from any country.
+---
+1 General | Genral | Generel | Four-star general
+1 Captain | Capt | Captian | Capitan
+1 Sergeant | Sarge | Sargent | Sergent | Seargent | Sgt
+1 Private | Pvt | Pte | Private soldier
+1 Colonel | Col | Kernel | Colonal | Cornel
+1 Lieutenant | Lt | Leftenant | Lootenant | Lieutenent | Lieutenaut | First lieutenant | Second lieutenant
+1 Major | Maj
+1 Corporal | Cpl | Coporal | Corprol
+1 Admiral | Admirall | Admiril
+2 Brigadier | Brigadier general | Brig | Brigadeer
+2 Lieutenant colonel | Lt Col | Lieutenant-colonel | Light colonel
+2 Lieutenant general | Lt Gen | Three-star general
+2 Major general | Maj Gen | Two-star general
+2 Field marshal | Field marshall | Feild marshal | Marshal | Marshall
+2 Commander | Cdr
+2 Lieutenant commander | Lt Cdr
+2 Commodore | Comodore | Commadore
+2+ Rear admiral | Vice admiral | Fleet admiral / Admiral of the fleet
+2 Ensign
+2 Midshipman | Middy
+2 Warrant officer | WO | Warrant officer class one | Warrant officer class two | Chief warrant officer
+2 Lance corporal | L/Cpl | Lance-corporal | Lance jack
+2+ Staff sergeant | Master sergeant | First sergeant | Sergeant first class | Flight sergeant
+2 Sergeant major | Regimental sergeant major | RSM | Company sergeant major | Command sergeant major | Sergeant major of the army
+2+ Petty officer / PO | Chief petty officer / CPO | Master chief petty officer
+2+ Able seaman / Seaman | Ordinary seaman | Leading seaman | Seaman recruit
+2+ Airman / Airwoman | Aircraftman / Aircraftwoman | Leading aircraftman / Leading aircraftwoman | Senior airman
+2+ Air marshal | Air chief marshal | Air vice-marshal / Air vice marshal | Marshal of the Royal Air Force
+2 Air commodore
+2+ Group captain | Wing commander | Squadron leader
+2+ Flight lieutenant | Flying officer | Pilot officer
+2+ Specialist | Private first class / PFC
+2 Cadet | Officer cadet | Midshipman cadet
+2+ Gunner | Bombardier | Lance bombardier
+2+ Trooper | Sapper | Signaller / Signalman | Craftsman | Rifleman | Guardsman | Fusilier
+2 Second-in-command | 2IC | Second in command
+3 Generalissimo | Generalísimo
+3 General of the Army | General of the Armies | Five-star general
+3 Grand admiral | Großadmiral | Grossadmiral
+3 Captain general
+3 Sub-lieutenant | Sublieutenant | Acting sub-lieutenant
+3 Subaltern
+3 Cornet
+3 Centurion
+3 Legate | Legatus
+3 Tribune | Military tribune
+3 Optio
+3 Decurion
+3 Primus pilus
+3 Aquilifer | Signifer | Standard-bearer | Standard bearer
+3 Strategos | Strategoi
+3 Polemarch
+3 Lochagos
+3+ Taishō / Taisho | Shogun
+3+ Hetman | Ataman
+3 Esaul | Yesaul
+3+ Pasha | Bey | Agha / Aga
+3 Recruit
+3+ Drum major | Drummer | Bugler | Piper
+3 Pipe major
+3 Quartermaster sergeant | Quartermaster | QMS
+3 Colour sergeant | Color sergeant
+3 Gunnery sergeant | Gunny | Master gunnery sergeant
+3 Sergeant major of the Marine Corps
+3 Corporal major
+3 Lance sergeant
+3+ Chief master sergeant | Senior master sergeant | Technical sergeant
+3+ Seaman apprentice | Seaman second class
+3+ Warrant Officer of the Navy | Warrant Officer of the Air Force
+3 Leading hand | Leading rate
+3+ Flight officer | Section officer
+3 Master warrant officer
+3 Lieutenant junior grade | Lieutenant (junior grade) | LTJG
+3 Kapitän | Kapitan | Kapitein
+3+ Feldwebel | Oberst | Hauptmann | Leutnant | Gefreiter | Generalmajor
+3+ Capitaine | Caporal | Adjudant
+3+ Starshina | Praporshchik
+3+ Subedar | Havildar | Naik | Jemadar | Risaldar
+3+ Marshal of France | Marshal of the Soviet Union
+4 Brevet major | Brevet
+4 Banneret | Knight banneret
+6 Admiral of the Navy :: Only one American, George Dewey, ever held the rank of Admiral of the Navy, created for him in 1903 after the Battle of Manila Bay.
+x Soldier | Warrior :: a soldier is a person who serves, not a rank
+x King | Emperor | President :: a head of state may command the forces, but it's a title, not a military rank
+x Knight :: a knight is a title of honour, not a rank in an army

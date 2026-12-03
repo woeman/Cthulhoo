@@ -1,0 +1,69 @@
+id: famous-architects
+text: Name a famous architect.
+category: culture
+flavor: Who drew the plans for the sunken city? Angles that are wrong, and stairs that only go down.
+rules: Any famous architect, ancient or modern, real people only, by surname or full name.
+---
+1 Frank Lloyd Wright | Lloyd Wright | Frank Loyd Wright | Frank Lloyd Write
+1 Antoni Gaudí | Antoni Gaudi | Gaudí | Gaudi | Antonio Gaudi | Gowdy
+1 Zaha Hadid | Hadid | Zaha Hadeed | Zara Hadid
+1 Le Corbusier | Corbusier | Charles-Édouard Jeanneret | Le Corbusiere | Le Courbusier
+1 Jørn Utzon | Jorn Utzon | Utzon | Jorn Utson | Joern Utzon
+1 Frank Gehry | Gehry | Frank Gary | Frank Gehrey
+1 Christopher Wren | Sir Christopher Wren | Wren | Christopher Ren
+1 I. M. Pei | IM Pei | Pei | Ieoh Ming Pei | I.M. Pei
+1 Michelangelo | Michaelangelo | Michelangelo Buonarroti | Michael Angelo
+2 Norman Foster | Lord Foster | Foster | Sir Norman Foster
+2 Renzo Piano | Piano
+2 Richard Rogers | Lord Rogers | Rogers
+2 Ludwig Mies van der Rohe | Mies van der Rohe | Mies | Mies Van Der Rohe
+2 Walter Gropius | Gropius
+2 Filippo Brunelleschi | Brunelleschi | Brunelleski
+2 Andrea Palladio | Palladio
+2 Gian Lorenzo Bernini | Bernini
+2 Donato Bramante | Bramante
+2 Leonardo da Vinci | Da Vinci | Leonardo
+2 Imhotep
+2 Vitruvius | Marcus Vitruvius Pollio
+2 Sinan | Mimar Sinan
+2 Rem Koolhaas | Koolhaas | Rem Koolhas
+2 Santiago Calatrava | Calatrava
+2 Daniel Libeskind | Libeskind
+2 Bjarke Ingels | BIG | Bjarke Ingles
+2 Tadao Ando | Ando
+2 Kengo Kuma | Kuma
+2 Oscar Niemeyer | Niemeyer | Oscar Neimeyer
+2 Louis Kahn | Kahn
+2 Louis Sullivan | Sullivan
+2 Eero Saarinen | Saarinen | Eero Sarinen
+2 Alvar Aalto | Aalto
+2 Buckminster Fuller | Bucky Fuller | R. Buckminster Fuller
+2 Philip Johnson
+2 Charles Rennie Mackintosh | Rennie Mackintosh | Mackintosh
+2 Inigo Jones
+2 Augustus Pugin | A.W.N. Pugin | Pugin
+2 Charles Barry | Sir Charles Barry
+2 John Nash
+2 Edwin Lutyens | Sir Edwin Lutyens | Lutyens
+2~ Gustave Eiffel | Eiffel :: An engineer more than an architect, but that tower is all his. Counted.
+2 Walter Burley Griffin | Burley Griffin | Walter Burly Griffin
+2 Marion Mahony Griffin | Marion Mahony
+2 Francis Greenway | Greenway
+2 Harry Seidler | Seidler
+2 Glenn Murcutt | Murcutt | Glen Murcutt
+2 Peter Hall
+2 Robin Boyd | Boyd
+2 Richard Meier | Meier
+2 Jean Nouvel | Nouvel
+2 Herzog & de Meuron | Herzog and de Meuron | Jacques Herzog | Pierre de Meuron
+2 Shigeru Ban
+2 Kazuyo Sejima | SANAA | Ryue Nishizawa
+2 Thomas Heatherwick | Heatherwick
+2 David Adjaye | Adjaye
+2 Gottfried Semper | Semper
+3+ Karl Friedrich Schinkel / Schinkel | Leo von Klenze | Otto Wagner | Adolf Loos | Josef Hoffmann | Joseph Maria Olbrich | Victor Horta | Hector Guimard | Henry van de Velde | H.P. Berlage / Hendrik Petrus Berlage | Gerrit Rietveld | J.J.P. Oud | Marcel Breuer | Erich Mendelsohn | Hans Scharoun | Bruno Taut | Peter Behrens | Eileen Gray | Charlotte Perriand | Lina Bo Bardi | Luis Barragán / Luis Barragan | Carlo Scarpa | Gio Ponti | Aldo Rossi | Pier Luigi Nervi | Arata Isozaki | Kenzo Tange | Fumihiko Maki | Toyo Ito | Kisho Kurokawa | Sou Fujimoto | Balkrishna Doshi | Charles Correa | Geoffrey Bawa | Laurie Baker | Hassan Fathy | Francis Kéré / Diébédo Francis Kéré | Peter Zumthor / Zumthor | Mario Botta | Álvaro Siza / Alvaro Siza | Eduardo Souto de Moura | Rafael Moneo | Ricardo Bofill | Enric Miralles | Josep Lluís Sert | Paulo Mendes da Rocha | Alejandro Aravena | Rogelio Salmona | Clorindo Testa | Moshe Safdie / Safdie | Arthur Erickson | Daniel Burnham / Burnham | H. H. Richardson / Henry Hobson Richardson | Stanford White / McKim, Mead & White | Cass Gilbert | William Van Alen | Raymond Hood | Julia Morgan | Paul Revere Williams / Paul R. Williams | Richard Neutra | Rudolph Schindler | John Lautner | Bruce Goff | Paul Rudolph | Minoru Yamasaki / Yamasaki | Gordon Bunshaft | Fazlur Rahman Khan | Bertrand Goldberg | Helmut Jahn | Michael Graves | Robert Venturi | Denise Scott Brown | Charles Moore | Frank Furness | Thomas Jefferson | Benjamin Latrobe | Charles Bulfinch | Pierre L'Enfant / Pierre Charles L'Enfant | Thom Mayne | Steven Holl | Elizabeth Diller / Diller Scofidio + Renfro | Jeanne Gang | Tod Williams / Billie Tsien | Maya Lin | Cesar Pelli | Kevin Roche | Adrian Smith | Charles Holden | Giles Gilbert Scott | George Gilbert Scott | Alfred Waterhouse | Decimus Burton | Joseph Paxton | John Soane / Sir John Soane | Nicholas Hawksmoor / Hawksmoor | John Vanbrugh / Vanbrugh | Robert Adam | James Gibbs | William Kent | Denys Lasdun | Ernő Goldfinger / Erno Goldfinger | Basil Spence | James Stirling | Alison and Peter Smithson / Alison Smithson / Peter Smithson | Cedric Price | Archigram | Nicholas Grimshaw | Michael Hopkins | Terry Farrell | David Chipperfield | Amanda Levete | Edmund Blacket | James Barnet | William Wardell | Joseph Reed | Walter Liberty Vernon | Emil Sodersten | Bruce Dellit | Roy Grounds | Kerry Hill | Richard Leplastrier | Peter Stutchbury | Ken Woolley | Sydney Ancher | John Andrews | Denton Corker Marshall | Fender Katsalidis | Koichi Takada | Kathryn Findlay
+4+ Hippodamus of Miletus | Ictinus / Iktinos | Callicrates / Kallikrates | Apollodorus of Damascus | Isidore of Miletus | Anthemius of Tralles | Senenmut | Ustad Ahmad Lahauri | Abbot Suger | Villard de Honnecourt | William of Sens | Henry Yevele | Arnolfo di Cambio | Leon Battista Alberti / Alberti | Michelozzo | Giuliano da Sangallo / Antonio da Sangallo | Giulio Romano | Jacopo Sansovino | Baldassare Longhena | Francesco Borromini / Borromini | Pietro da Cortona | Guarino Guarini | Filippo Juvarra | Balthasar Neumann | Johann Bernhard Fischer von Erlach | Jules Hardouin-Mansart / Mansart | François Mansart | Louis Le Vau | Claude Perrault | Jacques-Germain Soufflot | Claude-Nicolas Ledoux | Étienne-Louis Boullée | Charles Garnier | Eugène Viollet-le-Duc / Viollet-le-Duc | Henri Labrouste | Juan de Herrera | Andrei Voronikhin | Bartolomeo Rastrelli | Vasily Bazhenov | Konstantin Melnikov | Vladimir Tatlin | Ödön Lechner | Jože Plečnik | Lluís Domènech i Montaner | Josep Puig i Cadafalch | Gunnar Asplund | Sverre Fehn | Arne Jacobsen | Jan Kaplický / Future Systems
+
+x Builder | Engineer | Draftsman | Bricklayer :: That is a job, not a famous person. Give a name.
+x Taj Mahal | Sydney Opera House | Eiffel Tower | Colosseum :: That is a building, not the person who designed it.
+6 Hemiunu :: Nephew of Pharaoh Khufu, believed to be the architect of the Great Pyramid of Giza. His tomb sits right beside it.

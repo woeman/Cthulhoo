@@ -1,0 +1,194 @@
+id: mining-companies
+text: Name a mining company.
+category: misc
+flavor: Dig deep enough and you find iron, gold and coal. Dig deeper still and something finds you.
+rules: Any real company that mines metals, minerals, coal or gems, past or present, from any country.
+---
+1 BHP | BHP Billiton | Broken Hill Proprietary | Broken Hill Proprietary Company | Big Australian | BHP Group | BPH
+1 Rio Tinto | Rio | Rio Tinto Group | CRA | Conzinc Riotinto | Rio Tinto Zinc | RTZ | Rio Tino | Rio Tinta
+1 Fortescue | Fortescue Metals Group | FMG | Fortescue Metals | Fortesque
+1 Newmont | Newmont Mining | Newcrest | Newcrest Mining | Newmount
+1 Hancock Prospecting | Hancock | Roy Hill
+1 Glencore | Glencore Xstrata | Xstrata | Glencor
+1 Vale | Vale SA | Companhia Vale do Rio Doce | CVRD
+1 Anglo American | Anglo | Anglo-American
+2 De Beers | DeBeers | De Beer | De Beers Group
+2 South32 | South 32
+2 Northern Star | Northern Star Resources
+2 Evolution Mining | Evolution
+2 Mineral Resources | MinRes | Min Res
+2 Pilbara Minerals | PLS
+2 IGO | Independence Group
+2 Lynas | Lynas Rare Earths | Lynas Corporation
+2 Iluka | Iluka Resources
+2 Whitehaven | Whitehaven Coal
+2 Yancoal | Yancoal Australia
+2 New Hope | New Hope Coal | New Hope Group
+3 Coronado | Coronado Global Resources
+2 Peabody | Peabody Energy
+2 Barrick | Barrick Gold | Barrick Mining
+2 Freeport-McMoRan | Freeport | Freeport McMoran | Freeport-McMoran
+2 Teck | Teck Resources | Teck Cominco
+3 Agnico Eagle | Agnico Eagle Mines
+3 Kinross | Kinross Gold
+2 Gold Fields | Goldfields
+2 AngloGold Ashanti | AngloGold | Anglo Gold
+3 Sibanye-Stillwater | Sibanye Stillwater | Sibanye
+2 Norilsk Nickel | Nornickel | Norilsk
+2 Alrosa
+3 Polyus | Polyus Gold
+2 Rusal | United Company Rusal
+3 Antofagasta | Antofagasta Minerals
+2 Codelco
+3 Southern Copper | Grupo México | Grupo Mexico
+3 First Quantum | First Quantum Minerals
+2 Zijin Mining | Zijin
+3 China Shenhua | Shenhua | China Energy
+2 Coal India | Coal India Limited
+2 Vedanta | Vedanta Resources | Hindustan Zinc
+2 Albemarle
+2 SQM | Sociedad Química y Minera | Sociedad Quimica y Minera
+2 Cameco
+3 Kazatomprom
+2 Alcoa | Aluminum Company of America
+3 Arch Resources | Arch Coal
+3 Consol Energy | Consol | CONSOL
+3 Cleveland-Cliffs | Cleveland Cliffs | Cliffs
+3 Nutrien | PotashCorp | Agrium
+3 Mosaic | The Mosaic Company
+3 Imerys
+3 Boliden
+3 LKAB | Luossavaara-Kiirunavaara
+2 ArcelorMittal | Arcelor Mittal
+2 Tata Steel
+2 Ok Tedi | Ok Tedi Mining
+3 Western Mining Corporation | WMC | WMC Resources
+3 MIM | Mount Isa Mines | MIM Holdings
+3 North Broken Hill | North Limited | North Ltd
+3 Pasminco
+3 Normandy Mining | Normandy
+3 Sons of Gwalia
+3 Hamersley Iron
+3 Mount Newman Mining | Mount Newman
+3 Comalco
+3 OZ Minerals | Oz Minerals | Zinifex | Oxiana
+3 Perseverance | Perseverance Mining
+3 Paladin Energy | Paladin
+3 Energy Resources of Australia | ERA
+3 Boss Energy
+3 Liontown | Liontown Resources
+3 Core Lithium
+3 Allkem | Galaxy Resources | Orocobre | Arcadium Lithium | Arcadium
+3 Sayona | Sayona Mining
+3 Chalice | Chalice Mining
+3 Sandfire | Sandfire Resources
+3 29Metals
+3 Aeris Resources
+3 Capricorn Metals
+3 Ramelius | Ramelius Resources
+3 Regis Resources | Regis
+3 Westgold | Westgold Resources
+3 Gold Road | Gold Road Resources
+3 Perseus | Perseus Mining
+3 Genesis Minerals
+3 De Grey Mining | De Grey
+3 Bellevue Gold
+3 St Barbara
+3 Silver Lake Resources
+3 Red 5
+3 Emerald Resources
+3 Resolute Mining | Resolute
+3 Champion Iron
+3 Mount Gibson Iron | Mount Gibson
+3 Grange Resources
+3 Arrium | OneSteel
+3 BlueScope | BlueScope Steel
+3 Atlas Iron
+3 CITIC Pacific Mining | Sino Iron
+3 Mineral Commodities
+3 Base Resources
+3 Alkane Resources
+3 Australian Strategic Materials | ASM
+3 Arafura | Arafura Rare Earths
+3 Hastings Technology Metals
+3 Nickel Industries | Nickel Mines
+3 Western Areas
+3 Panoramic Resources
+3 Bathurst Resources
+3 Stanmore Resources | Stanmore
+3 Bowen Coking Coal
+3 Terracom
+3 Centennial Coal
+3 Idemitsu Australia
+3 Wesfarmers Curragh | Curragh
+3+ Thiess | Leighton / Leighton Holdings | CIMIC
+3 Macmahon
+3 Perenti | Ausdrill | Barminco
+3 NRW | NRW Holdings
+3 Orica
+3 Argyle Diamonds | Argyle
+3 Ellendale Diamonds | Kimberley Diamond Company
+3 Ivanhoe Mines | Ivanhoe
+3 Lundin Mining
+3 Hudbay Minerals | Hudbay
+3 Pan American Silver
+3 Fresnillo
+3 Hochschild
+3 Wheaton Precious Metals | Silver Wheaton
+3 Franco-Nevada
+3 Royal Gold
+3 Hecla Mining | Hecla
+3 Coeur Mining
+3 Endeavour Mining
+3 Randgold | Randgold Resources
+3 Harmony Gold | Harmony
+3 Impala Platinum | Implats
+3 Anglo American Platinum | Amplats | Valterra Platinum
+3 Kumba Iron Ore | Kumba
+3 Exxaro
+3 African Rainbow Minerals | ARM
+3 Debswana
+3 Namdeb
+3 Gécamines | Gecamines
+3 ERG | Eurasian Resources Group
+3 Kazakhmys | KAZ Minerals
+3 Metalloinvest
+3 Evraz
+3 Severstal
+3 Uralkali
+3 PhosAgro
+3 KGHM
+3 Rio Tinto Alcan | Alcan
+3 Inco | Vale Inco
+3 Falconbridge
+3 Asarco
+3 Phelps Dodge
+3 Kennecott | Kennecott Utah Copper
+3 Anaconda Copper | Anaconda
+3 Homestake Mining | Homestake
+3 Dominion Diamond
+3 Petra Diamonds
+3 Gem Diamonds
+3 Lucara Diamond | Lucara
+3 Gemfields
+3 China Molybdenum | CMOC
+3 Jiangxi Copper
+3 Ganfeng Lithium | Ganfeng
+3 Tianqi Lithium | Tianqi
+3 China Northern Rare Earth
+3 Shandong Gold
+3 Aluminum Corporation of China | Chalco
+3 Hindalco
+3 NMDC
+3 Adaro | Adaro Energy
+3 Bumi Resources
+3 Antam | Aneka Tambang
+3 Semirara
+4 Electrolytic Zinc Company | EZ Company
+4 Mount Lyell Mining and Railway Company | Mount Lyell
+4 Mount Morgan Gold Mining Company | Mount Morgan
+4 Great Boulder Proprietary Gold Mines | Great Boulder
+4 Kalgoorlie Consolidated Gold Mines | KCGM
+6 Zinc Corporation | Zinc Corp :: Formed in 1905 to treat waste from Broken Hill, the Zinc Corporation later became Consolidated Zinc, which merged with Rio Tinto in 1962 to form CRA.
+x Gold | Iron ore | Coal :: those are what gets mined, not the company
+x Super Pit :: that is a famous mine, not the company that runs it

@@ -1,0 +1,121 @@
+id: farm-jobs
+text: Name a job on a farm, station or orchard.
+category: nature
+flavor: Up before the sun, fences to mend and mobs to move. Out past the last paddock, the dark is very wide.
+rules: Any real job done on a farm, cattle or sheep station, orchard, vineyard, dairy or fish farm.
+---
+1 Farmer | Farmhand | Farm hand | Farm worker | Farmworker | Famer | Farmar
+1 Shearer | Sheep shearer | Sherer | Shearers | Shearing
+1 Fruit picker | Picker | Apple picker | Strawberry picker | Grape picker | Harvest worker | Fruit pickers
+1 Jackaroo | Jackeroo | Jillaroo | Jilleroo | Jackaroo and jillaroo | Station hand
+1 Tractor driver | Tractor operator | Harvester driver | Header driver | Machinery operator
+1 Dairy farmer | Milker | Dairy hand | Dairyman | Dairy worker
+1 Vet | Veterinarian | Large animal vet | Farm vet | Vetinarian
+2 Cattle farmer | Grazier | Beef farmer | Rancher | Cattleman | Pastoralist
+2 Sheep farmer | Sheep grazier | Woolgrower | Wool grower
+2 Drover | Droving | Cattle drover | Stockman | Stockwoman | Stockmen
+2 Cowboy | Cowgirl | Cowhand | Cowpoke | Vaquero | Gaucho
+2 Rouseabout | Roustabout | Shed hand | Shedhand | Rousie
+2 Wool classer | Woolclasser | Wool presser | Presser
+2 Station manager | Farm manager | Overseer | Head stockman | Manager
+2 Pig farmer | Piggery worker
+2 Chicken farmer | Poultry farmer | Egg farmer | Chook farmer | Poultry worker
+2 Beekeeper | Apiarist | Bee keeper | Beekeper
+2 Horse breeder | Stud master | Stud manager | Breeder
+2 Stablehand | Stable hand | Groom | Strapper
+2 Farrier | Horseshoer | Blacksmith
+2 Fencer | Fencing contractor | Boundary rider
+2 Orchardist | Orchardman | Fruit grower
+2 Viticulturist | Vigneron | Grape grower | Winemaker | Vineyard worker | Vineyard hand
+2 Market gardener | Vegetable grower | Grower
+2 Crop farmer | Grain farmer | Wheat farmer | Wheat grower | Cropper | Arable farmer
+2 Cotton farmer | Cotton grower | Sugar cane farmer | Cane farmer | Cane cutter | Canecutter
+2 Agronomist | Agricultural scientist | Ag scientist
+2 Farm mechanic | Diesel mechanic | Machinery mechanic
+2 Crop duster | Crop-duster | Aerial agriculture pilot | Ag pilot | Top dresser
+2 Dog trainer | Sheepdog handler | Kelpie trainer | Working dog trainer
+2 Truck driver | Road train driver | Cattle truck driver | Livestock carrier
+2 Cook | Station cook | Shearers' cook | Camp cook
+2 Governess | Home tutor | Distance education supervisor
+2 Fruit packer | Packer | Packing shed worker | Packhouse worker
+2 Goat farmer | Goatherd | Goat herder
+2 Shepherd | Shepherdess
+2 Herdsman | Herder | Cowherd | Cowman
+2 Fish farmer | Aquaculturist | Oyster farmer | Prawn farmer | Salmon farmer
+2 Gardener | Groundskeeper
+2 Irrigator | Irrigation manager | Water manager
+3 Mustering pilot | Helicopter musterer | Chopper pilot | Musterer
+3 Bore runner | Windmill man | Windmill mechanic
+3 Ringer | Head ringer
+3 Shed boss | Ganger | Shearing contractor
+3 Crutcher | Crutching
+3 Lamb marker | Lamb marking
+3 Sheep classer | Livestock classer
+3 Wool buyer | Stock agent | Livestock agent | Auctioneer
+3 Stud stock agent
+3 Artificial insemination technician | AI technician
+3 Calf rearer | Calf feeder
+3 Feedlot worker | Feedlot manager | Pen rider
+3 Saleyard worker | Yardman | Yard hand
+3 Hay baler | Baler | Hay carter | Haymaker
+3 Harvest contractor | Header contractor | Contract harvester
+3 Seeder | Sower | Planter
+3 Spray operator | Spray contractor
+3 Weeder | Weed controller
+3 Pruner | Tree pruner
+3 Grafter | Budder
+3 Thinning crew | Fruit thinner
+3 Nursery worker | Nurseryman | Propagator
+3 Greenhouse worker | Glasshouse worker | Hydroponic grower
+3 Mushroom picker | Mushroom farmer
+3 Flower grower | Flower farmer | Cut flower grower
+3 Tea picker | Coffee picker | Coffee farmer | Cocoa farmer
+3 Rice farmer | Rice grower
+3 Olive grower | Olive picker
+3 Nut farmer | Macadamia farmer | Almond grower
+3 Banana grower | Banana farmer | Banana packer
+3 Avocado grower | Avocado farmer
+3 Mango picker | Mango farmer
+3 Tomato picker | Tomato grower
+3 Potato farmer | Potato grower | Spud farmer
+3 Hop picker | Hop grower
+3 Cellar hand | Cellar door staff
+3 Cheesemaker | Cheese maker
+3 Egg collector | Egg grader
+3 Shearing shed tar boy | Tar boy | Tarboy
+3 Wool roller | Fleece-o | Fleecie | Fleece picker
+3 Penner-up | Penner up
+3 Sheep dipper | Dipper
+3 Branding crew | Brander
+3 Horse breaker | Horsebreaker | Rough rider | Horse tamer
+3 Dogger | Dingo trapper | Trapper
+3 Feral animal controller | Pest animal controller
+3 Land care officer | Landcare coordinator | NRM officer
+3 Farm accountant | Bookkeeper
+3 Farm consultant | Agricultural consultant | Agricultural adviser | Extension officer
+3 Soil scientist | Soil tester
+3 Biosecurity officer | Quarantine officer
+3 Dairy herd tester | Herd tester
+3 Milk tanker driver | Milk truck driver
+3 Grain receiver | Silo operator | Silo worker
+3 Seed merchant | Produce merchant
+3 Wwoofer | WWOOF volunteer | Backpacker
+3 Farm sitter | Caretaker
+3 Sharecropper | Share farmer | Sharefarmer
+3 Tenant farmer
+3 Smallholder | Hobby farmer | Crofter
+3 Agricultural engineer
+3 Ploughman | Plowman
+3 Cooper
+3 Thatcher
+3 Milkmaid
+3 Swineherd | Pig keeper
+3 Gooseherd | Goose girl
+3 Hedger | Hedge layer | Hedgelayer
+3 Drystone waller | Dry stone waller
+4 Overlander
+3 Gun shearer
+4 Bullocky | Bullock driver | Teamster
+6 Hutkeeper | Hut keeper | Shepherd's hutkeeper :: On early Australian sheep runs, a hutkeeper stayed at the shepherds' hut to cook, guard supplies and count the sheep in each night.
+x Tractor | Paddock | Barn :: that's a thing on the farm, not a job
+x Farmers' market :: that's a place to shop, not a farm job

@@ -1,0 +1,375 @@
+# Name a Roman or Latin name for a place.
+
+Question id: `roman-place-names` · category: history · source: `data/daily-more.json`
+
+Rules: Any Latin name for a town, region, province, river or sea, used by the Romans or later Latin mapmakers. Its modern name does not count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (344 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (8)
+
+- Londinium — Londinum | Londinuim | Lundinium
+- Britannia — Brittania | Britania | Brittannia
+- Gaul — Gallia | Gallia Narbonensis | Cisalpine Gaul | Transalpine Gaul
+- Hispania — Hispana | Hispaniae
+- Caledonia — Caledonnia | Calidonia
+- Germania — Germanica | Germania Magna
+- Lutetia — Lutetia Parisiorum | Lutecia | Lutetia Parisorum
+- Mare Nostrum — Our Sea | Mare Nostram
+
+### Tier 2: common (134)
+
+- Hibernia — Hibernea | Hiberina
+- Eboracum — Eboracum York | Eburacum | Eboracum Ebor
+- Aquae Sulis — Aquae Sullis | Aqua Sulis
+- Camulodunum — Camulodunon | Camulodonum
+- Deva Victrix — Deva | Deva Victrix Chester
+- Verulamium — Verulamiun | Verulamium St Albans
+- Lindum Colonia — Lindum | Lincoln Lindum
+- Glevum — Glevum Colonia
+- Isca Dumnoniorum — Isca
+- Durovernum Cantiacorum — Durovernum
+- Mamucium — Mancunium | Mamucium Manchester
+- Luguvalium — Luguvalium Carlisle
+- Pons Aelius — Pons Aelius Newcastle
+- Vindolanda — Vindolanda fort
+- Segedunum — Segedunum Wallsend
+- Noviomagus Reginorum — Noviomagus
+- Calleva Atrebatum — Calleva
+- Venta Belgarum — Venta
+- Corinium Dobunnorum — Corinium | Corinium Cirencester
+- Ratae Corieltauvorum — Ratae
+- Viroconium Cornoviorum — Viroconium | Wroxeter
+- Dubris — Dubrae | Portus Dubris
+- Rutupiae — Rutupiae Richborough
+- Mona — Mona Insula
+- Vectis — Insula Vecta | Vecta
+- Tamesis — Tamesa | Thamesis
+- Sabrina — Sabrina river
+- Mediolanum — Mediolanium | Mediolanum Milan
+- Neapolis — Neapolis Naples
+- Florentia — Florentia Florence
+- Venetia — Venetia et Histria
+- Ostia — Ostia Antica
+- Brundisium — Brundusium
+- Tarentum — Tarentium
+- Genua — Genua Genoa
+- Augusta Taurinorum — Taurinorum | Augusta Taurinorum Turin
+- Bononia — Bononia Bologna
+- Patavium — Patavium Padua
+- Aquileia — Aquilea
+- Syracusae — Syracusa
+- Sicilia — Trinacria
+- Massilia — Massalia | Massillia
+- Lugdunum — Lugdunum Lyon | Lugudunum
+- Burdigala — Burdigala Bordeaux
+- Narbo Martius — Narbo
+- Nemausus — Nemausus Nimes
+- Arelate — Arelatum
+- Tolosa — Tolosa Toulouse
+- Augusta Treverorum — Treveri | Treverorum
+- Colonia Agrippina — Colonia | Colonia Claudia Ara Agrippinensium | CCAA
+- Moguntiacum — Mogontiacum | Mainz Moguntiacum
+- Castra Regina — Regina Castra | Reginum
+- Augusta Vindelicorum — Augusta Vindelicum
+- Vindobona — Vindobonna
+- Aquincum — Aquincum Budapest
+- Argentoratum — Argentorate
+- Basilea — Basilia
+- Turicum — Turicum Zurich
+- Aventicum — Aventicum Avenches
+- Bonna — Castra Bonnensis
+- Confluentes — Confluentes Koblenz
+- Aquisgranum — Aquae Granni
+- Trajectum ad Mosam — Traiectum ad Mosam | Mosae Trajectum
+- Noviomagus Batavorum — Ulpia Noviomagus
+- Olisipo — Olisippo | Felicitas Julia Olisipo
+- Bracara Augusta — Bracara
+- Portus Cale — Cale
+- Gades — Gadir | Gadira
+- Hispalis — Hispalis Seville
+- Corduba — Colonia Patricia
+- Toletum — Toletum Toledo
+- Caesaraugusta
+- Emerita Augusta — Emerita
+- Tarraco — Tarraco Tarragona
+- Barcino — Barcino Barcelona
+- Valentia — Valentia Edetanorum
+- Carthago Nova — Cartago Nova | New Carthage
+- Lusitania — Lusitannia
+- Baetica — Hispania Baetica
+- Tarraconensis — Hispania Tarraconensis
+- Aquitania — Gallia Aquitania
+- Belgica — Gallia Belgica
+- Helvetia — Confoederatio Helvetica
+- Raetia — Rhaetia
+- Noricum — Norricum
+- Pannonia — Panonia
+- Dacia — Dacia Traiana
+- Illyricum — Illyria
+- Dalmatia — Dalmacia
+- Moesia — Mesia
+- Thracia — Thrace
+- Macedonia — Macedonia province
+- Achaea — Achaia
+- Byzantium — Byzantion | Constantinopolis | Constantinople
+- Asia — Asia Minor | Asia province
+- Bithynia — Bithinia
+- Cappadocia — Capadocia
+- Galatia — Gallatia
+- Cilicia — Cilicea
+- Syria Palaestina — Syria | Judaea | Iudaea
+- Aegyptus — Egyptus | Aegyptus province
+- Alexandria — Alexandria ad Aegyptum
+- Africa Proconsularis — Africa | Africa province
+- Carthago — Carthage | Colonia Iulia Carthago
+- Mauretania — Mauretania Tingitana | Mauretania Caesariensis
+- Numidia — Numedia
+- Cyrenaica — Cyrene
+- Leptis Magna — Lepcis Magna
+- Tingis — Tingis Tangier
+- Arabia Petraea — Arabia
+- Mesopotamia — Mesopotamia province
+- Armenia — Armenia Minor
+- Creta et Cyrenaica — Creta
+- Rhenus — Rhenus River | Rhenus fluvius
+- Danubius — Danuvius | Ister
+- Tiberis — Tibris
+- Rhodanus — Rhodanus river
+- Sequana — Sequana river
+- Liger — Liger river
+- Padus — Padus river | Eridanus
+- Mosella — Mosella river
+- Albis — Albis river
+- Iberus — Hiberus | Iberus river
+- Nilus — Nilus river
+- Oceanus — Oceanus Atlanticus | Mare Atlanticum
+- Mare Internum — Mediterraneum | Mare Mediterraneum
+- Pontus Euxinus — Euxine Sea | Pontus
+- Mare Adriaticum — Adriaticum
+- Mare Germanicum — Oceanus Germanicus
+- Fretum Gallicum — Fretum Britannicum
+- Columns of Hercules — Pillars of Hercules | Herculis Columnae
+- Alpes — Alpes Maritimae | Alpes Poeninae
+- Thule — Ultima Thule
+- Roma
+
+### Tier 3: known to fans (201)
+
+- Bremetennacum — Bremetenacum
+- Coria — Corstopitum
+- Cataractonium — Cataractonium Catterick
+- Danum — Danum Doncaster
+- Derventio — Derventio Malton
+- Lactodurum — Lactodorum
+- Durobrivae — Durobrivae Rochester
+- Portus Adurni — Portchester Roman
+- Anderitum — Anderida
+- Moridunum — Maridunum
+- Segontium — Segontium Caernarfon
+- Isca Silurum — Isca Augusta | Caerleon
+- Venta Silurum — Venta Silurum Caerwent
+- Nidum — Nidum Neath
+- Bravoniacum — Bravoniacum Kirkby Thore
+- Banna — Banna Birdoswald
+- Arbeia — Arbeia South Shields
+- Habitancum — Habitancum Risingham
+- Trimontium — Trimontium Newstead
+- Inchtuthil — Pinnata Castra
+- Alauna — Alauna Maryport
+- Glanoventa — Glannoventa
+- Mediobogdum — Hardknott Roman fort
+- Durnovaria — Durnovaria Dorchester
+- Lindinis — Lindinis Ilchester
+- Sorviodunum — Sorviodunum Old Sarum
+- Durolipons — Durolipons Cambridge
+- Venta Icenorum — Venta Icenorum Caistor
+- Branodunum — Branodunum Brancaster
+- Gariannonum — Burgh Castle Roman
+- Othona — Othona Bradwell
+- Durocobrivis — Durocobrivis Dunstable
+- Magiovinium — Magiovinium Fenny Stratford
+- Lemanis — Portus Lemanis
+- Regulbium — Regulbium Reculver
+- Tripontium — Tripontium Rugby
+- Letocetum — Letocetum Wall
+- Pennocrucium — Pennocrucium Water Eaton
+- Ad Pontem — Ad Pontem Thorpe
+- Margidunum — Margidunum Bingham
+- Lutudarum — Lutudarum Derbyshire
+- Aquae Arnemetiae — Aquae Arnemetiae Buxton
+- Olicana — Olicana Ilkley
+- Calcaria — Calcaria Tadcaster
+- Isurium Brigantum — Isurium | Aldborough Roman
+- Petuaria — Petuaria Brough
+- Cambodunum — Cambodunum Slack
+- Brocavum — Brocavum Brougham
+- Verteris — Verteris Brough
+- Lavatrae — Lavatrae Bowes
+- Vinovia — Vinovium | Binchester
+- Longovicium — Longovicium Lanchester
+- Concangis — Concangis Chester-le-Street
+- Vercovicium — Housesteads | Borcovicium
+- Cilurnum — Cilurnum Chesters
+- Onnum — Onnum Halton Chesters
+- Aesica — Aesica Great Chesters
+- Camboglanna — Camboglanna Castlesteads
+- Uxelodunum — Petriana | Stanwix
+- Aballava — Aballava Burgh by Sands
+- Maia — Maia Bowness
+- Clausentum — Clausentum Southampton
+- Durocornovium — Durocornovium Wanborough
+- Aquae Mattiacorum — Aquae Mattiacae | Wiesbaden Roman
+- Castra Vetera — Vetera | Xanten Roman
+- Colonia Ulpia Traiana — Ulpia Traiana
+- Novaesium — Novaesium Neuss
+- Durocortorum — Durocortorum Reims
+- Samarobriva — Samarobriva Amiens
+- Rotomagus — Rotomagus Rouen
+- Caesarodunum — Caesarodunum Tours
+- Cenabum — Genabum | Aurelianum
+- Augustodunum — Augustodunum Autun
+- Divodurum — Divodurum Metz
+- Vesontio — Vesontio Besancon
+- Avaricum — Avaricum Bourges
+- Alesia — Alise
+- Gergovia — Gergovie
+- Bibracte — Bibracte Mont Beuvray
+- Forum Julii — Forum Iulii | Frejus Roman
+- Nicaea — Nikaia
+- Antipolis — Antipolis Antibes
+- Avenio — Avennio
+- Vienna Allobrogum — Vienna Gaul | Vienne Roman
+- Cularo — Gratianopolis
+- Augusta Praetoria — Augusta Praetoria Salassorum | Aosta Roman
+- Comum — Novum Comum
+- Brixia — Brixia Brescia
+- Cremona — Cremona Roman
+- Placentia — Placentia Piacenza
+- Mutina — Mutina Modena
+- Ariminum — Ariminum Rimini
+- Ancona — Ancon
+- Pisae — Pisae Pisa
+- Luca — Luca Lucca
+- Senae — Saena Julia | Sena Julia
+- Perusia — Perusia Perugia
+- Arretium — Arretium Arezzo
+- Tibur — Tibur Tivoli
+- Praeneste — Praeneste Palestrina
+- Herculaneum — Herculanium
+- Stabiae — Stabiae Castellammare
+- Puteoli — Puteoli Pozzuoli
+- Baiae — Baiae Baia
+- Beneventum — Maleventum
+- Rhegium — Rhegium Reggio
+- Messana — Messana Messina
+- Panormus — Panormus Palermo
+- Catana — Catina
+- Caralis — Karalis | Calaris
+- Tergeste — Tergeste Trieste
+- Pola — Pietas Iulia
+- Salona — Salonae
+- Spalatum — Aspalathos
+- Iader — Iadera
+- Siscia — Siscia Sisak
+- Sirmium — Sirmium Sremska Mitrovica
+- Singidunum — Singidunum Belgrade
+- Naissus — Naissus Nis
+- Serdica — Sardica
+- Philippopolis — Trimontium Thrace
+- Odessus — Odessos
+- Tomis — Tomis Constanta
+- Apulum — Apulum Alba Iulia
+- Napoca — Napoca Cluj
+- Sarmizegetusa — Ulpia Traiana Sarmizegetusa
+- Carnuntum — Carnuntum Austria
+- Lauriacum — Lauriacum Enns
+- Iuvavum — Juvavum
+- Brigantium — Brigantium Bregenz
+- Teurnia — Teurnia Austria
+- Savaria — Sabaria
+- Scarbantia — Scarbantia Sopron
+- Sopianae — Sopianae Pecs
+- Emona — Aemona
+- Poetovio — Poetovio Ptuj
+- Celeia — Celeia Celje
+- Dyrrachium — Epidamnos | Epidamnus
+- Thessalonica — Thessalonika
+- Athenae — Athenae Athens
+- Corinthus — Corinthus Corinth
+- Nicomedia — Nicomedia Izmit
+- Ephesus — Ephesos
+- Smyrna — Smyrna Izmir
+- Pergamum — Pergamon
+- Ancyra — Ancyra Ankara
+- Antiochia — Antioch | Antiochia ad Orontem
+- Caesarea Maritima — Caesarea
+- Aelia Capitolina — Aelia
+- Berytus — Berytus Beirut
+- Palmyra — Tadmor
+- Gerasa — Gerasa Jerash
+- Philadelphia — Philadelphia Amman
+- Bostra — Bosra
+- Pelusium — Pelusium Egypt
+- Thebae — Thebes Egypt
+- Hippo Regius — Hippo
+- Cirta — Cirta Constantine
+- Caesarea Mauretaniae — Iol Caesarea | Iol
+- Volubilis — Volubilis Morocco
+- Sala Colonia — Sala
+- Lixus — Lixus Morocco
+- Thugga — Dougga
+- Thysdrus — Thysdrus El Djem
+- Sabratha — Sabrata
+- Oea — Oea Tripoli
+- Utica — Utica Tunisia
+- Hadrumetum — Hadrumetum Sousse
+- Taprobane — Taprobana
+- Serica — Seres
+- Sinae — Sinae China
+- Scandia — Scandza | Scandinavia Latin
+- Sarmatia — Sarmatia Europaea
+- Scythia — Scythia Minor
+- Mare Suebicum — Mare Balticum
+- Mare Erythraeum — Erythraean Sea
+- Sinus Arabicus
+- Sinus Persicus
+- Lacus Lemannus — Lemannus
+- Lacus Benacus — Benacus
+- Lacus Larius — Larius
+- Lacus Verbanus — Verbanus
+- Vesuvius — Mons Vesuvius | Vesevus
+- Aetna — Mons Aetna
+- Rubicon — Rubico | Rubicone
+- Arnus — Arnus river
+- Athesis — Athesis river
+- Mosa — Mosa river
+- Scaldis — Scaldis river
+- Garumna — Garumna river
+- Durius — Durius river
+- Anas — Anas river
+- Baetis — Baetis river
+- Sabis — Sabis river
+- Isara — Isara river
+- Moenus — Moenus river
+- Visurgis — Visurgis river
+- Tyras — Tyras river
+- Borysthenes — Borysthenes river
+- Tanais — Tanais river
+- Iordanes — Iordanes river
+
+### Tier 6: rare jackpots (1)
+
+- Terra Australis — Terra Australis Incognita
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- York | London | Paris | Bath | Chester | Milan | Lyon | Cologne — "That is the modern name. What did the Romans call it?"
+- Atlantis | Avalon | Camelot | Narnia — "A place from legend or story, not one the Romans named."
+- Hogwarts | Gondor — "Not Latin, and not real."

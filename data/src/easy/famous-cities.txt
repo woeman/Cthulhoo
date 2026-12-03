@@ -1,0 +1,404 @@
+id: famous-cities
+text: Name a city anywhere in the world.
+category: geography
+flavor: Lights along the coast at night, millions of windows. From down here, every city looks like a reef.
+rules: Any real city or big town anywhere on Earth, past or present.
+---
+1 Sydney | Sidney | Sydny | Sydey | Syd
+1 Melbourne | Melborne | Melbourn | Melburn | Melbs
+1 London | Londen | Londin | Lundon
+1 Paris | Pariss | Parris | Pari
+1 New York | New York City | NYC | NY | Newyork | New Yourk | Big Apple
+1 Tokyo | Tokio | Toyko | Tokyo City
+1 Brisbane | Brisbin | Brisbaine | Brissie | Brisvegas
+1 Perth | Pirth | Perth WA
+1 Rome | Roma | Rom
+1 Los Angeles | LA | L.A. | Los Angelas | Los Angelis | Las Angeles
+2 Adelaide | Adelade | Adalaide | Adeliade
+2 Canberra | Canbera | Canberrah | Kanberra
+2 Hobart | Hobbart | Hobert
+2 Darwin | Darwen | Darwine
+2 Gold Coast | Goldcoast | Goldie
+2 Newcastle | New Castle | Newy
+2 Wollongong | Wolongong | Woolongong | The Gong
+2 Geelong | Gelong | Geelonge
+2 Cairns | Cains | Cairnes | Canes
+2 Townsville | Townsvile | Townville
+2 Toowoomba | Toowomba | Toowoombah
+2 Alice Springs | Alice Spring | The Alice
+2 Ballarat | Ballerat | Balarat
+2 Bendigo | Bendego | Bendigoh
+2 Launceston | Lonceston | Launcestion
+2 Auckland | Aukland | Auckand | Ockland
+2 Wellington | Welington | Wellingtown
+2 Christchurch | Christ Church | Chrischurch | Christchurh
+2 Queenstown | Queens Town | Queenstowm
+2 Dunedin | Dunedine | Dunneden
+2 Beijing | Peking | Bejing | Beijin | Beijeng
+2 Shanghai | Shangai | Shanghi | Shang Hai
+2 Hong Kong | Hongkong | HK | Hong Kon
+2 Singapore | Singapor | Singapure
+2 Bangkok | Bankok | Bangcock | Bangkock
+2 Seoul | Soul | Seol | Seoule
+2 Mumbai | Bombay | Mumbay | Mumbi
+2 Delhi | New Delhi | Dehli | Deli | Dilli
+2 Dubai | Dubay | Doobai
+2 Cairo | Kairo | Ciaro
+2 Moscow | Moskow | Moskva | Mosco
+2 Berlin | Berline | Burlin
+2 Madrid | Madrd | Madrit
+2 Barcelona | Barcellona | Barselona | Barca
+2 Amsterdam | Amsterdan | Amsterdamm
+2 Venice | Venise | Venezia | Vennice
+2 Milan | Milano | Millan
+2 Florence | Firenze | Florance
+2 Athens | Athen
+2 Istanbul | Instanbul | Istambul | Constantinople
+2 Dublin | Dublen | Dubline
+2 Edinburgh | Edinborough | Edinburg | Edinbrugh
+2 Manchester | Manchestor | Manchster
+2 Liverpool | Liverpol | Liverpoole
+2 Vienna | Wien | Viena
+2 Prague | Praha | Prage | Pragh
+2 Lisbon | Lisboa | Lisbonne
+2 Stockholm | Stokholm | Stockhom
+2 Copenhagen | Copenhagan | Kobenhavn
+2 Oslo | Olso | Osloe
+2 Helsinki | Helsinky | Helsinkki
+2 Brussels | Brussel | Bruxelles | Brussells
+2 Zurich | Zürich | Zuerich | Zurik
+2 Geneva | Geneve | Genève | Genava
+2 Munich | München | Munchen | Munnich
+2 Toronto | Torronto | Torono
+2 Vancouver | Vancover | Vancoover
+2 Montreal | Montréal | Montrial
+2 Chicago | Chicargo | Chigago | Chicaco
+2 San Francisco | San Fran | Frisco | San Fransisco | SF
+2 Las Vegas | Vegas | Las Vagas
+2 Miami | Myami | Miama
+2 Washington | Washington DC | Washington D.C. | DC | Washinton
+2 Boston | Bostin | Bostan
+2 Seattle | Seatle | Seattel
+2 Houston | Huston | Houstin
+2 Dallas | Dalas | Dallass
+2 New Orleans | Nawlins | NOLA | New Orleens
+2 Honolulu | Honalulu | Honolulou
+2 Mexico City | Ciudad de Mexico | CDMX | Mexico Cty
+2 Rio de Janeiro | Rio | Rio de Janero | Rio de Janiero
+2 São Paulo | Sao Paulo | San Paulo | Sao Paolo
+2 Buenos Aires | Buenos Ares | Bueno Aires | Buenas Aires
+2 Lima | Leema | Lima Peru
+2 Santiago | Santiago de Chile | Santiago Chile
+2 Bogotá | Bogota | Bogata
+2 Havana | La Habana | Havanna | Habana
+2 Cape Town | Capetown | Cape Toun
+2 Johannesburg | Joburg | Jo'burg | Jozi | Johannesberg
+2 Nairobi | Nairobbi | Nirobi
+2 Lagos | Lagoss | Lago
+2 Marrakesh | Marrakech | Marakesh | Marakech
+2 Casablanca | Casa Blanca | Casablanka
+2 Jerusalem | Jerusalam | Jerusaleum
+2 Mecca | Makkah | Meca
+2 Tehran | Teheran | Tehrann
+2 Baghdad | Bagdad | Baghdhad
+2 Karachi | Karachy | Karrachi
+2 Kolkata | Calcutta | Kolkatta
+2 Bangalore | Bengaluru | Banglore
+2 Kathmandu | Katmandu | Kathmandoo
+2 Manila | Manilla | Maniila
+2 Jakarta | Djakarta | Jakkarta
+2 Kuala Lumpur | KL | Kuala Lumper | Kuala Lumpar
+2 Ho Chi Minh City | Saigon | Ho Chi Min City | HCMC
+2 Hanoi | Hanoy | Ha Noi
+2 Taipei | Taipai | Tai Pei
+2 Osaka | Ozaka | Osakka
+2 Kyoto | Kioto | Kyoto City
+2 Hiroshima | Hiroshma | Hiroshema
+3 Port Moresby | Port Morsby | Moresby
+3 Suva | Suvah
+3 Nouméa | Noumea | Nomea
+3 Apia | Appia
+3 Nuku'alofa | Nukualofa
+3 Port Vila | Port Villa
+3 Honiara | Honniara
+3 Hamilton | Hamelton
+3 Tauranga | Taurunga
+3 Rotorua | Roturua | Rotorrua
+3 Napier | Naper
+3 Nelson | Nelsen
+3 Invercargill | Invercargil
+3 Palmerston North | Palmy
+3 Hastings | Hasting
+3 Whangārei | Whangarei | Fangarei
+3 Gisborne | Gisbourne
+3 Mackay | McKay | Mackai
+3 Rockhampton | Rocky | Rockhamton
+3 Bundaberg | Bundy | Bundaburg
+3 Mount Isa | Mt Isa | Mount Iza
+3 Broome | Broom
+3 Bunbury | Bunberry
+3 Kalgoorlie | Kalgoorly | Kalgurli
+3 Geraldton | Geraldtown
+3 Albany | Albanie
+3 Esperance | Esperence
+3 Port Hedland | Port Headland
+3 Mildura | Mildurra
+3 Shepparton | Shepp | Sheparton
+3 Wagga Wagga | Wagga | Waga Waga
+3 Albury | Albery | Albury-Wodonga
+3 Wodonga | Wodongah
+3 Dubbo | Dubboh | Dubo
+3 Orange | Orange NSW
+3 Bathurst | Bathhurst | Bathirst
+3 Tamworth | Tamwoth | Tamwerth
+3 Armidale | Armadale NSW | Armidail
+3 Lismore | Lismoor
+3 Byron Bay | Byron | Byron Bae
+3 Coffs Harbour | Coffs | Coffs Harbor
+3 Port Macquarie | Port Maquarie | Port Mac
+3 Gosford | Gosferd
+3 Nowra | Nowrah
+3 Goulburn | Goulborn | Goulbourn
+3 Broken Hill | Broken Hil
+3 Devonport | Devenport
+3 Burnie | Burny
+3 Mount Gambier | Mt Gambier
+3 Whyalla | Wyalla
+3 Port Augusta | Port Augusta SA
+3 Port Lincoln | Port Linken
+3 Katherine | Katharine
+3 Tennant Creek | Tennant Crk
+3 Warrnambool | Warnambool | Warrnambul
+3 Mandurah | Mandura
+3 Sunshine Coast | Sunny Coast
+3 Ipswich | Ipswitch
+3 Logan | Logan City
+3 Hervey Bay | Harvey Bay
+3 Gladstone | Gladston
+3 Gympie | Gimpie
+3 Taree | Tarree
+3 Queanbeyan | Queanbeyon | Quanbeyan
+3 Birmingham | Birmingam | Brum
+3 Glasgow | Glasgo | Glasgaw
+3 Cardiff | Cardif | Kardiff
+3 Belfast | Belfarst
+3 Leeds | Leads
+3 Bristol | Bristle
+3 Sheffield | Sheffeild
+3 Newcastle upon Tyne | Newcastle UK
+3 Oxford | Oxferd
+3 Cambridge | Cambrige
+3 York | Yorke
+3 Bath | Barth
+3 Brighton | Brighten
+3 Nottingham | Notingham
+3 Leicester | Lester | Leicster
+3 Plymouth | Plimouth
+3 Southampton | Southhampton
+3 Aberdeen | Aberdean
+3 Cork | Cork City
+3 Galway | Galwey
+3 Lyon | Lyons
+3 Marseille | Marseilles | Marsay
+3 Nice | Nice France
+3 Bordeaux | Bordo | Bordeux
+3 Toulouse | Toulose | Tulouse
+3 Strasbourg | Strasburg
+3 Nantes | Nant
+3 Lille | Lile
+3 Hamburg | Hamberg | Hambourg
+3 Frankfurt | Frankfort | Francfurt
+3 Cologne | Köln | Koln | Koeln
+3 Stuttgart | Stutgart
+3 Düsseldorf | Dusseldorf | Duesseldorf
+3 Dresden | Dresdon
+3 Leipzig | Liepzig | Leipsig
+3 Seville | Sevilla | Sevile
+3 Valencia | Valenca | Valensia
+3 Bilbao | Bilbo
+3 Granada | Grenada Spain
+3 Málaga | Malaga | Malagga
+3 Porto | Oporto
+3 Naples | Napoli | Napels
+3 Turin | Torino | Turino
+3 Genoa | Genova
+3 Bologna | Bolonia | Bolognia
+3 Verona | Veronna
+3 Pisa | Pissa
+3 Palermo | Palermmo
+3 Rotterdam | Roterdam
+3 The Hague | Den Haag | Hague
+3 Antwerp | Antwerpen | Anvers
+3 Bruges | Brugge | Brugges
+3 Ghent | Gent | Gand
+3 Luxembourg | Luxembourg City | Luxemburg
+3 Monaco | Monte Carlo | Monacco
+3 Budapest | Budapesht | Budapast
+3 Warsaw | Warszawa | Warshaw
+3 Kraków | Krakow | Cracow | Krakov
+3 Bucharest | Bucarest | Bukarest
+3 Sofia | Sofiya
+3 Belgrade | Beograd | Belgrad
+3 Zagreb | Zagreb Croatia
+3 Dubrovnik | Dubrovnic
+3 Split | Split Croatia
+3 Ljubljana | Lubljana | Ljubliana
+3 Bratislava | Bratislawa
+3 Kyiv | Kiev | Kiyv
+3 Minsk | Minsc
+3 Riga | Rega
+3 Tallinn | Talinn | Tallin
+3 Vilnius | Vilnus
+3 Saint Petersburg | St Petersburg | St Petersberg | Leningrad
+3 Reykjavík | Reykjavik | Rekjavik
+3 Bergen | Bergan
+3 Gothenburg | Göteborg | Goteborg
+3 Valletta | Valetta | Valeta
+3 Nicosia | Nikosia
+3 Thessaloniki | Salonica | Thessalonika
+3 Ankara | Ancara
+3 Tbilisi | Tiblisi
+3 Yerevan | Erevan
+3 Baku | Bakou
+3 Tashkent | Taskent
+3 Samarkand | Samarqand
+3 Almaty | Alma-Ata | Almatty
+3 Astana | Nur-Sultan
+3 Ulaanbaatar | Ulan Bator | Ulaan Baatar
+3 Kabul | Kabool
+3 Islamabad | Islambad
+3 Lahore | Lahor
+3 Dhaka | Dacca | Daka
+3 Colombo | Columbo
+3 Chennai | Madras | Chenai
+3 Hyderabad | Hyderbad
+3 Jaipur | Jaypur
+3 Agra | Agrah
+3 Varanasi | Benares | Banaras
+3 Male | Malé
+3 Yangon | Rangoon
+3 Phnom Penh | Pnom Penh | Phnom Pen
+3 Vientiane | Vientienne
+3 Chiang Mai | Chang Mai | Chiangmai
+3 Phuket | Puket | Phucket
+3 Penang | George Town Penang | Georgetown
+3 Surabaya | Surabaja
+3 Busan | Pusan
+3 Pyongyang | Pyong Yang
+3 Guangzhou | Canton | Guangzou
+3 Shenzhen | Shenzen | Shenjen
+3 Chengdu | Chengtu
+3 Xi'an | Xian | Sian
+3 Wuhan | Woohan
+3 Chongqing | Chungking | Chong Qing
+3 Nanjing | Nanking
+3 Hangzhou | Hangchow | Hangzou
+3 Harbin | Harbinn
+3 Macau | Macao
+3 Lhasa | Lasa
+3 Sapporo | Saporo
+3 Nagoya | Nagoyah
+3 Yokohama | Yokahama
+3 Nagasaki | Nagasacki
+3 Fukuoka | Fukouka
+3 Kobe | Kobe Japan
+3 Nara | Nara Japan
+3 Abu Dhabi | Abu Dabi | Abudhabi
+3 Doha | Dohar
+3 Riyadh | Riyad | Riad
+3 Jeddah | Jedda | Jiddah
+3 Muscat | Muskat
+3 Kuwait City | Kuwait Cty
+3 Manama | Manamah
+3 Amman | Aman
+3 Beirut | Beyrouth | Bayrut
+3 Damascus | Damaskus
+3 Tel Aviv | Telaviv | Tel-Aviv
+3 Alexandria | Alexandrea
+3 Luxor | Luxer
+3 Tunis | Tunis City
+3 Algiers | Alger | Algers
+3 Tripoli | Tripolli
+3 Khartoum | Khartum
+3 Addis Ababa | Adis Ababa | Addis
+3 Mombasa | Mombassa
+3 Zanzibar City | Stone Town | Zanzibar
+3 Dar es Salaam | Dar es Salam
+3 Kampala | Kampalla
+3 Kigali | Kigalli
+3 Kinshasa | Kinshassa
+3 Luanda | Luwanda
+3 Lusaka | Lusacka
+3 Harare | Harrare
+3 Maputo | Mapoto
+3 Windhoek | Windhuk
+3 Gaborone | Gaberone
+3 Durban | Durbin
+3 Pretoria | Tshwane
+3 Port Elizabeth | Gqeberha
+3 Antananarivo | Tana | Antananarivu
+3 Accra | Acra
+3 Dakar | Dakkar
+3 Abuja | Abujah
+3 Timbuktu | Timbuctoo | Tombouctou
+3 Fez | Fes
+3 Tangier | Tangiers | Tanger
+3 Quebec City | Québec | Quebec
+3 Ottawa | Otawa
+3 Calgary | Calgery
+3 Edmonton | Edmonten
+3 Winnipeg | Winipeg
+3 Halifax | Hallifax
+3 Anchorage | Ankorage
+3 Philadelphia | Philly | Philidelphia
+3 Atlanta | Atlantar
+3 Detroit | Detriot
+3 Denver | Denvar
+3 Phoenix | Pheonix
+3 San Diego | San Deigo
+3 Austin | Austen
+3 Nashville | Nashvile
+3 Memphis | Memfis
+3 Orlando | Orlanda
+3 Minneapolis | Mineapolis
+3 Portland | Portland Oregon
+3 Salt Lake City | Salt Lake
+3 Baltimore | Baltimor
+3 Pittsburgh | Pittsburg
+3 Cleveland | Cleaveland
+3 St Louis | Saint Louis | St. Louis
+3 Kansas City | Kansas Cty
+3 Indianapolis | Indy
+3 Cincinnati | Cincinatti
+3 San Antonio | San Antonia
+3 Guadalajara | Guadalahara
+3 Monterrey | Monteray
+3 Cancún | Cancun | Kankun
+3 Tijuana | Tiajuana
+3 Acapulco | Acapulko
+3 Guatemala City | Guatemala Cty
+3 San José | San Jose
+3 Panama City | Panama Cty
+3 Caracas | Carracas
+3 Medellín | Medellin | Medelin
+3 Cartagena | Cartegena
+3 Quito | Kito
+3 Guayaquil | Guayakil
+3 Cusco | Cuzco | Cusko
+3 La Paz | LaPaz
+3 Montevideo | Montevidio
+3 Asunción | Asuncion
+3 Brasília | Brasilia
+3 Salvador | Salvador Bahia
+3 Recife | Resife
+3 Manaus | Manaos
+3 Kingston | Kingstown
+3 Nassau | Nasau
+3 Port-au-Prince | Port au Prince
+3 Santo Domingo | Sto Domingo
+3 San Juan | San Juan PR
+6 Ushuaia :: Often called the southernmost city on Earth, on Tierra del Fuego in Argentina. Ships leave from its harbour for Antarctica.
+x Australia | England | France | America | USA | Japan | China | Italy :: A country, not a city. Name a city in it.
+x Gotham | Gotham City | Metropolis | Springfield | Atlantis | Bikini Bottom :: A city from a story, not a real one.
+x Bondi | Manly | Surfers Paradise | Hollywood | Manhattan | Soho :: A suburb or part of a city. Name the whole city.
+x Europe | Asia | Africa | Tasmania | Bali | Hawaii | Texas | California :: A continent, island or state, not a city.

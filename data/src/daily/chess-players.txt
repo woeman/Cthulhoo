@@ -1,0 +1,55 @@
+id: chess-players
+text: Name a famous chess player.
+category: sport
+flavor: Sixty-four squares and a clock that ticks like a heartbeat. Down here, every pawn is a sacrifice.
+rules: Any famous chess player, world champion, grandmaster or chess personality, real people only, by surname or full name.
+---
+1 Magnus Carlsen | Carlsen | Magnus | Magnus Carlson | Carlson | Magnus Karlsen
+1 Garry Kasparov | Kasparov | Gary Kasparov | Garry Kasparoff | Kasparoff | Gary Kasperov
+1 Bobby Fischer | Fischer | Robert Fischer | Bobby Fisher | Fisher
+1 Hikaru Nakamura | Nakamura | Hikaru | Hikaru Nakamora
+1 Anatoly Karpov | Karpov | Anatoli Karpov | Karpoff
+1 Judit Polgar | Judit Polgár | Judith Polgar | Polgar
+2~ Beth Harmon :: She only exists in The Queen's Gambit, but the deep has watched it too. Counted.
+2 Viswanathan Anand | Anand | Vishy Anand | Vishy | Viswanathan Annand
+2 Mikhail Tal | Tal | Misha Tal | The Magician from Riga | Mikhail Taal
+2 José Raúl Capablanca | Jose Raul Capablanca | Capablanca | Capablanka
+2 Paul Morphy | Morphy | Paul Murphy
+2 Emanuel Lasker | Lasker | Emmanuel Lasker
+2 Alexander Alekhine | Alekhine | Alexandre Alekhine | Alekhin | Alehkine
+2 Wilhelm Steinitz | Steinitz | William Steinitz | Steinits
+2 Mikhail Botvinnik | Botvinnik | Botvinik
+2 Boris Spassky | Spassky | Spasski | Boris Spasky
+2 Tigran Petrosian | Petrosian | Petrosyan | Tigran Petrosyan
+2 Vladimir Kramnik | Kramnik | Vlad Kramnik
+2 Ding Liren | Ding | Liren
+2 Gukesh Dommaraju | Gukesh | D Gukesh | Gukesh D
+2 Fabiano Caruana | Caruana | Fabi | Fabiano Carauna
+2 Ian Nepomniachtchi | Nepomniachtchi | Nepo | Ian Nepomniachi | Nepomnyashchy
+2 Hou Yifan | Hou | Yifan
+2 Levon Aronian | Aronian
+2 Wesley So | So
+2 Alireza Firouzja | Firouzja | Alireza
+2 Praggnanandhaa | Rameshbabu Praggnanandhaa | Pragg | Praggnanandha | Pragnanandhaa
+2 Viktor Korchnoi | Korchnoi | Victor Korchnoi | Kortchnoi
+2 Mikhail Chigorin | Chigorin | Tchigorin
+2 Vasyl Ivanchuk | Ivanchuk
+2 Veselin Topalov | Topalov
+2 Ruslan Ponomariov | Ponomariov
+2 Rustam Kasimdzhanov | Kasimdzhanov
+2 Alexander Khalifman | Khalifman
+2 Max Euwe | Euwe | Machgielis Euwe
+2 Vasily Smyslov | Smyslov | Vassily Smyslov
+2 Susan Polgar | Zsuzsa Polgar | Susan Polgár
+2 Sofia Polgar | Zsófia Polgár | Sofia Polgár
+2 Levy Rozman | GothamChess | Gotham Chess | Levy
+2 Anna Cramling | Cramling
+2 Alexandra Botez | Botez | Andrea Botez | Botez sisters
+2 Daniel Naroditsky | Naroditsky | Danya
+2 Eric Rosen
+2 Benjamin Bok
+3+ Aron Nimzowitsch / Nimzowitsch / Nimzovich | Richard Réti / Richard Reti / Reti | Siegbert Tarrasch / Tarrasch | Akiba Rubinstein / Rubinstein | Frank Marshall | Harry Nelson Pillsbury / Pillsbury | Adolf Anderssen / Anderssen | Howard Staunton / Staunton | François-André Philidor / Philidor | Ruy López / Ruy Lopez | Gioachino Greco / Greco | Louis-Charles Mahé de La Bourdonnais / La Bourdonnais | Johannes Zukertort / Zukertort | Carl Schlechter | Géza Maróczy / Maroczy | Savielly Tartakower / Tartakower | Efim Bogoljubov / Bogoljubow | Rudolf Spielmann | Salo Flohr | Paul Keres / Keres | Reuben Fine | Samuel Reshevsky / Reshevsky | David Bronstein / Bronstein | Isaac Boleslavsky | Yuri Averbakh | Efim Geller / Geller | Mark Taimanov | Lev Polugaevsky | Bent Larsen / Larsen | Svetozar Gligorić / Gligoric | Lajos Portisch / Portisch | Leonid Stein | Mikhail Gurevich | Jan Timman / Timman | Ulf Andersson | Robert Hübner / Robert Huebner | Lev Psakhis | Artur Yusupov | Alexander Beliavsky | Nigel Short / Short | Michael Adams / Mickey Adams | Luke McShane | David Howell | Jonathan Speelman | Tony Miles | Raymond Keene / Ray Keene | Alexei Shirov / Shirov | Peter Svidler / Svidler | Peter Leko / Leko | Boris Gelfand / Gelfand | Alexander Morozevich / Morozevich | Sergey Karjakin / Karjakin | Teimour Radjabov / Radjabov | Shakhriyar Mamedyarov / Mamedyarov | Maxime Vachier-Lagrave / MVL | Anish Giri / Giri | Wei Yi | Yu Yangyi | Richard Rapport | Jan-Krzysztof Duda / Duda | Arjun Erigaisi | Nodirbek Abdusattorov / Abdusattorov | Vincent Keymer | Hans Niemann / Hans Moke Niemann | Sam Shankland | Leinier Domínguez / Leinier Dominguez | Ju Wenjun | Xie Jun | Maia Chiburdanidze | Nona Gaprindashvili | Vera Menchik | Pia Cramling | Koneru Humpy / Humpy Koneru | Harika Dronavalli | Alexandra Kosteniuk | Aleksandra Goryachkina | Kateryna Lagno | Mariya Muzychuk / Anna Muzychuk | Tan Zhongyi | Elisabeth Pähtz | Irina Krush | Divya Deshmukh | Vaishali Rameshbabu / Vaishali | Nihal Sarin
+4+ Joshua Waitzkin / Josh Waitzkin | Phiona Mutesi | Maurice Ashley | Yasser Seirawan / Seirawan | Larry Evans | Arthur Bisguier | Pal Benko / Benko | Lubomir Kavalek | Walter Browne | Ian Rogers | Max Illingworth | Anton Smirnov | Temur Kuybokarov | Darryl Johansen | Cecil Purdy | Murray Chandler | Bhupendra Singh | Edward Lasker | George Koltanowski | Carlos Torre | Oscar Panno | Miguel Najdorf / Najdorf | Henrique Mecking | Gata Kamsky | Boris Kostić | Milan Vidmar | Fridrik Olafsson
+x Deep Blue | Stockfish | AlphaZero | Leela :: That is a chess computer or engine, not a player of flesh.
+x King | Queen | Rook | Bishop | Knight | Pawn | Grandmaster :: A piece or a title, not a person.
+6 Mir Sultan Khan :: A servant from Punjab who learned chess in India, then beat Capablanca in 1930 and won the British Championship three times in just a few years.

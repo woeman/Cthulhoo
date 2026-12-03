@@ -1,0 +1,337 @@
+# Name a folk hero or legendary hero.
+
+Question id: `folk-heroes` · category: myth · source: `data/daily-more.json`
+
+Rules: Any hero of legend, folklore, epic or tall tale from any culture, real or not, by name. Gods and superheroes do not count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (305 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Robin Hood — Robin of Locksley | Robin Hod | Robbin Hood
+- King Arthur — Arthur | Arthur Pendragon | King Author
+- Hercules — Heracles | Herakles | Hercules the hero | Hurcules
+- William Tell — Wilhelm Tell | William Tel
+- Ned Kelly — Kelly | Edward Kelly | Ned Kelley
+- Beowulf — Beowolf | Bewulf
+- Davy Crockett — Davey Crockett | Davy Crocket
+- Paul Bunyan — Bunyan | Paul Bunyon
+- Joan of Arc — Jeanne d'Arc | Saint Joan | Maid of Orléans | Joan of Ark
+- Mulan — Hua Mulan | Fa Mulan
+- Achilles — Achillies | Akilles
+
+### Tier 2: common (82)
+
+- Odysseus — Ulysses | Odyseus
+- Perseus
+- Theseus
+- Jason — Jason and the Argonauts
+- Gilgamesh — Gilgamish
+- Sir Lancelot — Lancelot | Launcelot
+- Sir Galahad — Galahad
+- Sir Gawain — Gawain
+- Saint George — St George | George and the Dragon
+- Siegfried — Sigurd | Sigurðr | Sigfried
+- Cú Chulainn — Cuchulain | Setanta | Coo Hullin
+- Fionn mac Cumhaill — Finn McCool | Fionn MacCool | Finn MacCool | Fionn | Finn McCoul
+- El Cid — Rodrigo Díaz de Vivar | Rodrigo Diaz | Cid
+- Roland — Orlando | Song of Roland
+- William Wallace — Braveheart | Wallace
+- Rob Roy — Rob Roy MacGregor
+- Johnny Appleseed — John Chapman
+- Pecos Bill
+- John Henry — Steel-driving man
+- Casey Jones
+- Daniel Boone — Boone
+- Annie Oakley
+- Calamity Jane
+- Buffalo Bill — William Cody | Buffalo Bill Cody
+- Wild Bill Hickok — Wild Bill | James Butler Hickok
+- Jesse James
+- Billy the Kid
+- Dick Turpin — Turpin
+- Captain Moonlite
+- Ben Hall
+- Thunderbolt — Captain Thunderbolt | Frederick Ward
+- The Man from Snowy River — Jim Craig
+- Clancy of the Overflow — Clancy
+- Simpson and his donkey — John Simpson Kirkpatrick | Simpson | Simpson and the donkey
+- Hereward the Wake — Hereward
+- Boudica — Boudicca | Boadicea | Bodicea
+- Owain Glyndŵr — Owen Glendower
+- Brian Boru
+- Ilya Muromets — Ilya of Murom
+- Dobrynya Nikitich — Dobrynya
+- Alyosha Popovich
+- Sadko
+- Väinämöinen
+- Lemminkäinen
+- Kullervo
+- Rostam — Rustam | Rustum
+- Arjuna
+- Rama — Lord Rama | Ram
+- Bhima — Bheem
+- Karna
+- Hanuman
+- Sun Wukong — Monkey King | Monkey
+- Guan Yu
+- Yue Fei
+- Wu Song
+- Momotarō — Peach Boy
+- Kintarō — Golden Boy
+- Urashima Tarō
+- Minamoto no Yoshitsune — Yoshitsune
+- Benkei — Saitō Musashibō Benkei
+- Miyamoto Musashi — Musashi
+- Yamato Takeru
+- Jumong
+- Hong Gildong
+- Maui — Maui the demigod
+- Hiawatha
+- Pocahontas
+- Sundiata — Sundiata Keita | Sundjata | Sunjata
+- Shaka Zulu — Shaka
+- Anansi — Ananse | Kwaku Anansi | Anancy
+- Aladdin — Ala al-Din
+- Sinbad — Sinbad the Sailor | Sindbad
+- Ali Baba
+- Antar — Antarah ibn Shaddad
+- Nasreddin — Mulla Nasruddin | Nasreddin Hodja | Nasruddin
+- Baron Munchausen — Munchausen | Münchhausen
+- Till Eulenspiegel — Eulenspiegel | Tyl Ulenspiegel
+- Juraj Jánošík — Jánošík
+- Skanderbeg
+- Marko Kraljević — Prince Marko | Kraljević Marko
+- Digenis Akritas
+- Bernardo del Carpio
+
+### Tier 3: known to fans (174)
+
+- Little John
+- Friar Tuck
+- Maid Marian
+- Will Scarlet
+- Alan-a-Dale
+- Much the Miller's Son
+- Sir Gareth
+- Sir Percival — Percival | Parzival | Perceval
+- Sir Tristan — Tristan | Tristram
+- Isolde — Iseult
+- Sir Bedivere
+- Sir Kay
+- Sir Bors
+- Sir Lamorak
+- Sir Ector
+- Sir Pellinore — King Pellinore
+- Guinevere
+- Lady of the Lake
+- Mordred
+- Bran the Blessed
+- Pwyll
+- Pryderi
+- Culhwch
+- Lleu Llaw Gyffes
+- Taliesin
+- Gelert — Beddgelert
+- Cormac mac Airt
+- Oisín — Ossian
+- Diarmuid — Diarmuid Ua Duibhne
+- Gráinne
+- Conall Cernach
+- Fergus mac Róich
+- Deirdre
+- Ferdiad
+- Queen Maeve — Medb
+- Amergin
+- Saint Patrick
+- Saint Brigid
+- Grace O'Malley — Granuaile
+- Wolfe Tone
+- Robert the Bruce — Robert Bruce
+- Black Agnes
+- Thomas the Rhymer — True Thomas
+- Tam Lin
+- Tam o' Shanter
+- Bonnie Prince Charlie
+- Flora MacDonald
+- Lady Godiva
+- Guy of Warwick
+- Bevis of Hampton
+- Havelok the Dane
+- Jack the Giant Killer
+- Tom Thumb
+- Dick Whittington
+- Herne the Hunter
+- Wayland the Smith — Weyland
+- Hengist and Horsa
+- Alfred the Great
+- Ragnar Lodbrok — Ragnar Lothbrok | Ragnar
+- Ivar the Boneless
+- Lagertha
+- Erik the Red
+- Leif Erikson — Leif Erickson
+- Egil Skallagrimsson — Egill
+- Grettir — Grettir the Strong
+- Njáll — Njal
+- Sigmund
+- Helgi
+- Starkad
+- Hrolf Kraki
+- Bödvar Bjarki
+- Holger Danske — Ogier the Dane
+- Frithiof
+- Gudrun
+- Brynhild — Brunhilde
+- Hagen
+- Dietrich von Bern
+- Hildebrand
+- Lohengrin
+- Tannhäuser
+- Charlemagne
+- Renaud de Montauban
+- Huon of Bordeaux
+- Bertrand du Guesclin
+- Bayard
+- Rinaldo
+- Bradamante
+- Ruggiero
+- Guillaume d'Orange
+- Don Pelayo
+- Viriathus
+- Nuno Álvares Pereira
+- Inês de Castro
+- Arminius — Hermann
+- Vercingetorix
+- Spartacus
+- Horatius — Horatius at the Bridge
+- Cincinnatus
+- Romulus and Remus — Romulus | Remus
+- Aeneas
+- Hector
+- Ajax
+- Diomedes
+- Atalanta
+- Bellerophon
+- Orpheus
+- Cadmus
+- Meleager
+- Castor and Pollux — Dioscuri
+- Hippolyta
+- Penthesilea
+- Leonidas
+- Pheidippides
+- Mike Fink
+- Febold Feboldson
+- Alfred Bulltop Stormalong — Old Stormalong
+- Joe Magarac
+- Tony Beaver
+- Big Mose
+- Kemp Morgan
+- Molly Pitcher
+- Paul Revere
+- Betsy Ross
+- Sacagawea
+- Kit Carson
+- Jim Bowie
+- Wyatt Earp
+- Doc Holliday
+- Sam Bass
+- Belle Starr
+- Joaquin Murrieta
+- Gregorio Cortez
+- Pancho Villa
+- Emiliano Zapata
+- Juan Bobo
+- Pedro Urdemales — Pedro de Urdemalas
+- Bernardo O'Higgins
+- Tupac Amaru
+- Lautaro
+- Glooscap — Gluskap
+- Nanabozho — Nanabush | Manabozho
+- Sweet Medicine
+- Kahekili
+- Kamehameha
+- Hiʻiaka
+- Rata
+- Tāwhaki
+- Hatupatu
+- Kupe
+- Hinemoa and Tūtānekai — Hinemoa
+- Tinirau
+- Tūtānekai
+- Dan Morgan — Mad Dan Morgan
+- Captain Starlight
+- Jack Donahue — Bold Jack Donahue
+- Matthew Brady
+- Martin Cash
+- Frank Gardiner
+- Johnny Gilbert
+- Mary Ann Bugg
+- Jandamarra
+- Pemulwuy
+- Windradyne
+- Yagan
+- Tarenorerer — Walyer
+- Grace Bussell
+- Breaker Morant
+- Weary Dunlop
+- The Swagman — Jolly Swagman
+- Crooked Mick
+- Ginger Mick
+- Dad and Dave
+- Saltbush Bill
+- Mulga Bill
+
+### Tier 4: obscure (37)
+
+- Kaveh the Blacksmith — Kaveh
+- Esfandiyar
+- Sohrab
+- Bahram Gur
+- Koroghlu — Köroğlu
+- Dede Korkut
+- Manas
+- Alpamysh
+- Jangar
+- Geser — King Gesar | Gesar of Ling
+- Er Töshtük
+- Battal Gazi
+- Amirani
+- Tariel
+- Sasuntsi Davit — David of Sasun
+- Mher
+- Hayk
+- Vardan Mamikonian
+- Lạc Long Quân
+- Thánh Gióng — Saint Giong
+- Trưng Sisters
+- Lê Lợi
+- Ken Angrok
+- Hang Tuah
+- Lam Ang
+- Bernardo Carpio
+- Lapu-Lapu
+- Khun Chang Khun Phaen — Khun Phaen
+- Mwindo
+- Lianja
+- Ozidi
+- Moremi — Moremi Ajasoro
+- Queen Amina — Amina of Zazzau
+- Yaa Asantewaa
+- Nyikang
+- Liyongo — Fumo Liyongo
+- Kirikou
+
+### Tier 6: rare jackpots (1)
+
+- Sosruquo — Sosruko | Soslan
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Zeus | Thor | Odin | Apollo | Ra — "That is a god. Heroes are the ones the gods meddle with."

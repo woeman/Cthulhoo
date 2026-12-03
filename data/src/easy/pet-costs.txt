@@ -1,0 +1,65 @@
+id: pet-costs
+text: Name something you have to pay for when you own a pet.
+category: misc
+flavor: Pets are free, said nobody ever. The thing in the deep tank eats a lot, and it is still growing.
+rules: Anything that costs money when you have a pet, from food and the vet to toys, gear and care.
+---
+1 Food | Pet food | Dog food | Cat food | Fish food | Bird seed | Birdseed | Kibble | Biscuits | Dry food | Tinned food | Wet food | Meat | Bones | Dog biscuits | Cat biscuits | Fod | Pet fod
+1 Vet | Vet bills | Vet visits | Veterinarian | Vet check | Check-up | Checkups | Vets | Vet fees | Vetinarian | Vet bill
+1 Vaccinations | Vaccines | Vaccine | Shots | Injections | Needles | Boosters | Vacinations | Vaccinatons | Jabs | C5 | F3
+1 Toys | Toy | Dog toys | Cat toys | Chew toys | Balls | Squeaky toys | Ball | Tennis balls | Rope toy | Kong | Toyz
+1 Bed | Dog bed | Cat bed | Pet bed | Blanket | Blankets | Cushion | Basket
+1 Collar | Collars | Lead | Leash | Harness | Dog lead | Coller | Leesh | Name tag | ID tag | Tag
+1 Registration | Rego | Council registration | Pet registration | Dog registration | Council rego | Licence | License | Registraton
+2 Microchip | Microchipping | Chip | Micro chip | Microchiping
+2 Desexing | Neutering | Spaying | Desex | Getting fixed | Spay | Neuter | Desexed
+2 Flea treatment | Flea | Fleas | Flea collar | Flea medicine | Flea and tick | Tick treatment | Ticks | Frontline | NexGard | Bravecto | Advocate | Flee treatment
+2 Worming | Worming tablets | Wormer | Worm tablets | Heartworm | Heartworm tablets | Dewormer | Drontal
+2 Pet insurance | Insurance | Pet insurence
+2 Grooming | Groomer | Dog grooming | Haircut | Dog wash | Clipping | Nail clipping | Bath | Shampoo | Pet shampoo | Brush | Grooming brush | Groming
+2 Kennel | Kennels | Boarding | Cattery | Pet hotel | Pet sitter | Pet sitting | Dog sitter | Boarding kennel | Kenel
+2 Dog walker | Dog walking | Walker
+2 Training | Puppy school | Obedience classes | Dog training | Trainer | Puppy classes | Obedience school
+2 Litter | Cat litter | Kitty litter | Litter box | Litter tray | Kitty litter tray | Liter
+2 Cage | Hutch | Rabbit hutch | Bird cage | Birdcage | Enclosure | Pen | Crate | Dog crate | Playpen
+2 Tank | Fish tank | Aquarium | Filter | Fish tank filter | Heater | Tank heater | Gravel | Pump | Air pump | Akwarium
+2 Bowl | Food bowl | Water bowl | Bowls | Dog bowl | Feeder | Water dispenser | Bowll
+2 Treats | Dog treats | Cat treats | Snacks | Chews | Dentastix | Rawhide | Liver treats | Treets
+2 Medicine | Medication | Tablets | Pills | Antibiotics | Ear drops | Eye drops | Pain relief
+2 Surgery | Operation | Emergency vet | Emergency | Vet hospital | Animal hospital | X-ray | X-rays | Blood tests
+2 Dentist | Teeth cleaning | Dental | Dental care | Toothbrush | Dog toothpaste
+2 Buying the pet | Adoption fee | Adoption | Breeder | Pet shop | Price of the pet | Purchase price | RSPCA adoption fee
+2 Fence | Fencing | Dog door | Pet door | Cat flap | Gate | Pet gate | Cat run | Catio
+2 Scratching post | Scratcher | Cat tree | Cat scratcher | Cat tower
+2 Poo bags | Doggy bags | Dog poo bags | Poop bags | Pooper scooper | Poo bag
+2 Clothes | Dog coat | Jumper | Dog jumper | Raincoat | Booties | Costume | Pet costume
+2 Car seat | Pet carrier | Carrier | Travel crate | Car harness | Seat cover
+2 Cleaning | Carpet cleaner | Odour remover | Cleaning products | Stain remover | Vacuum
+2 Funeral | Cremation | Pet cremation | Burial | Pet funeral
+2 Petrol | Driving to the vet | Taxi | Pet taxi | Transport
+2 Hay | Straw | Sawdust | Bedding | Wood shavings
+2 Saddle | Bridle | Horse float | Stable | Farrier | Horse shoes | Horseshoes | Paddock
+2 Perch | Bird toys | Mirror | Swing | Cuttlebone | Seed bell
+2 Lamp | Heat lamp | UV light | Reptile light | Basking light | Heat mat
+2 Live food | Crickets | Mealworms | Mice | Frozen mice | Insects
+3 Pet sitter app | Pet camera | Pet cam | GPS tracker | Tracker | AirTag
+3 Pet passport | Quarantine | Pet flights | Pet travel | Export permit | Import permit
+3 Behaviourist | Pet psychologist | Animal behaviourist | Behaviorist
+3 Physio | Hydrotherapy | Pet physio | Acupuncture | Massage
+3 Special diet | Prescription food | Allergy food | Vitamins | Supplements | Fish oil | Joint supplements
+3 Muzzle | Head halter | Gentle leader
+3 Shows | Dog shows | Pet shows | Entry fees | Competitions
+3 Dog park fees | Doggy daycare | Daycare | Doggie daycare
+3 Repairs | Chewed furniture | Chewed shoes | Broken things | Damage | Garden damage | New couch
+3 Pet bond | Pet rent | Pet deposit | Extra rent
+3 Pet portrait | Pet photos | Photoshoot
+3 Birthday party | Pet birthday cake | Puppuccino | Pupcake
+3 Water conditioner | Water test kit | Dechlorinator | Water treatment
+3 Electricity | Power bill | Heating | Air conditioning
+3 Fish plants | Aquarium plants | Ornaments | Tank decorations | Castle
+3 Wheel | Hamster wheel | Exercise wheel | Hamster ball | Tunnels
+3 Pet stairs | Ramp | Dog ramp
+3 Wound collar | Cone | Cone of shame | Buster collar | E-collar | Elizabethan collar
+6 Agistment | Horse agistment :: Agistment is paying to keep your horse or other animal on someone else's land. It is often one of the biggest costs of owning a horse.
+x Love | Cuddles | Hugs | Pats :: those are free (luckily)
+x Pet | Dog | Cat :: that's the pet itself; what does it cost you?

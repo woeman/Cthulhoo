@@ -1,0 +1,109 @@
+id: animals-that-swim
+text: Name an animal that can swim.
+category: nature
+flavor: Down here, everything swims or sinks. Name one of the lucky ones that swims.
+rules: Any animal that swims, in the sea, rivers or ponds, including ones that also live on land, like dogs and ducks.
+---
+1 Fish | Fishes | Goldfish | Gold fish | Fishy
+1 Shark | Sharks | Great white shark | Great white | Hammerhead | Tiger shark | Whale shark | Sharc
+1 Dolphin | Dolphins | Bottlenose dolphin | Dolfin | Dolphine
+1 Whale | Whales | Blue whale | Humpback whale | Humpback | Killer whale | Orca | Wale | Sperm whale | Beluga
+1 Duck | Ducks | Duckling | Ducklings | Duk
+1 Turtle | Turtles | Sea turtle | Turtel
+1 Seal | Seals | Sea lion | Sea lions | Fur seal | Leopard seal | Seel
+1 Penguin | Penguins | Little penguin | Fairy penguin | Emperor penguin | Pengiun | Penguine
+1 Octopus | Octopuses | Octopi | Octapus | Octopuss
+1 Frog | Frogs | Tadpole | Tadpoles | Toad
+1 Dog | Dogs | Puppy | Labrador | Golden retriever
+1 Crocodile | Crocodiles | Croc | Crocs | Alligator | Alligators | Crocodyle | Aligator
+2 Jellyfish | Jelly fish | Box jellyfish | Bluebottle | Jellyfishes
+2 Squid | Squids | Giant squid | Calamari
+2 Crab | Crabs | Blue swimmer crab | Swimmer crab
+2 Prawn | Prawns | Shrimp | Shrimps | Krill
+2 Lobster | Lobsters | Crayfish | Yabby | Yabbies
+2 Swan | Swans | Black swan | Goose | Geese
+2 Platypus | Platypuses | Platypi | Platipus
+2 Otter | Otters | Sea otter | River otter
+2 Beaver | Beavers
+2 Hippo | Hippopotamus | Hippos | Hipo
+2 Polar bear | Polar bears | Bear | Bears | Grizzly bear
+2 Walrus | Walruses
+2 Manatee | Manatees | Dugong | Dugongs | Sea cow
+2 Stingray | Stingrays | Ray | Manta ray | Manta | Sting ray
+2 Eel | Eels | Moray eel | Electric eel
+2 Seahorse | Seahorses | Sea horse | Sea dragon | Leafy sea dragon | Weedy sea dragon
+2 Salmon | Trout | Tuna | Cod | Barramundi | Snapper | Flathead | Bream | Whiting | Mackerel | Sardine | Herring
+2 Clownfish | Clown fish | Nemo | Dory | Blue tang | Angelfish | Parrotfish | Pufferfish | Puffer fish
+2 Swordfish | Marlin | Sailfish
+2 Piranha | Piranhas | Catfish | Carp | Koi | Pike
+2 Sea snake | Water snake | Anaconda
+2 Pelican | Pelicans | Cormorant | Gannet | Puffin | Seagull | Gull
+2 Tiger | Tigers | Jaguar | Fishing cat
+2 Elephant | Elephants
+2 Horse | Horses | Pony
+2 Cow | Cows | Water buffalo | Buffalo | Moose | Deer
+2 Human | Humans | People | Person | Me | Swimmer
+2 Capybara | Capybaras
+2 Water rat | Rakali | Muskrat | Water vole
+2 Mink | Weasel
+2 Newt | Newts | Salamander | Axolotl
+2 Lizard | Water dragon | Marine iguana | Iguana | Goanna | Monitor lizard | Komodo dragon
+2 Mosquito larvae | Water beetle | Diving beetle | Water boatman | Backswimmer
+2 Narwhal | Narwhals
+2 Porpoise | Porpoises
+2 Cuttlefish | Nautilus
+2 Pig | Pigs | Swimming pigs
+2 Monkey | Proboscis monkey | Macaque | Snow monkey
+2 Kangaroo | Kangaroos | Wallaby
+2 Cat | Cats | Turkish Van
+3 Coelacanth
+3 Lungfish
+3 Mudskipper
+3 Flying fish
+3 Sunfish | Ocean sunfish | Mola
+3 Oarfish
+3 Anglerfish | Angler fish
+3 Lanternfish | Viperfish | Gulper eel
+3 Barracuda
+3 Grouper | Groper | Blue groper
+3 Wrasse | Humphead wrasse
+3 Lionfish
+3 Stonefish
+3 Archerfish
+3 Betta | Siamese fighting fish | Guppy | Guppies | Tetra | Neon tetra | Molly | Platy | Zebra fish
+3 Sturgeon
+3 Mullet
+3 Murray cod
+3 Lamprey
+3 Hagfish
+3 Mantis shrimp
+3 Elephant seal
+3 Water shrew
+3 Desman
+3 Water opossum | Yapok
+3 Tapir
+3 Rhino
+3 Grebe | Loon | Coot | Moorhen
+3 Albatross | Petrel | Shearwater
+3 Kingfisher | Osprey
+3 Darter | Anhinga
+3 Sea krait
+3 Leatherback
+3 Water spider | Diving bell spider | Fishing spider
+3 Dragonfly nymph
+3 Triops
+3 Daphnia | Water flea
+3 Copepod
+4 Vaquita
+4 Olm
+4 Hellbender
+4 Paddlefish
+4 Arapaima
+4 Pacu
+4 Pygmy seahorse
+2 Sea slug | Nudibranch | Spanish dancer
+3 Comb jelly | Salp
+3 Scallop | Swimming scallop
+6 Dumbo octopus :: A deep-sea octopus that swims by flapping two ear-like fins on its head, like the flying elephant Dumbo; it lives deeper than almost any other octopus.
+x Bird | Eagle | Budgie | Parrot :: That bird is not known for swimming.
+x Submarine | Boat | Surfboard :: That floats or goes underwater, but it is not an animal.

@@ -1,0 +1,480 @@
+# Name a classic novel.
+
+Question id: `classic-novels` · category: culture · source: `data/daily-more.json`
+
+Rules: Any well-known novel widely read and taught as a classic, by title. Short forms of the title count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (448 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Pride and Prejudice — Pride and Predjudice | Pride and Prejudise
+- To Kill a Mockingbird — Kill a Mockingbird | To Kill a Mockinbird
+- Nineteen Eighty-Four — 1984 by George Orwell
+- The Great Gatsby — Gatsby | The Great Gatsbey
+- Frankenstein — Frankenstien | Frankenstein; or, The Modern Prometheus | Frankinstein
+- Jane Eyre — Jane Air | Jane Ayre
+- Wuthering Heights — Withering Heights | Wuthering Hights
+- Moby-Dick — Moby-Dick; or, The Whale | Mobey Dick
+- Dracula — Drakula | Draccula
+- Little Women — Little Woman
+
+### Tier 2: common (88)
+
+- Animal Farm — Animal Farm by George Orwell
+- Lord of the Flies
+- The Catcher in the Rye — Catcher in the Rhy
+- Of Mice and Men
+- The Grapes of Wrath
+- Great Expectations — Great Expectation
+- A Tale of Two Cities
+- Oliver Twist — Oliver Twist by Dickens
+- David Copperfield — David Copperfeild
+- A Christmas Carol
+- Emma — Emma by Jane Austen
+- Sense and Sensibility
+- Persuasion
+- Northanger Abbey
+- Mansfield Park
+- War and Peace
+- Anna Karenina — Ana Karenina | Anna Karenena
+- Crime and Punishment
+- The Brothers Karamazov — The Brothers Karamazof
+- Don Quixote — Don Quijote | Don Quixotte | Don Kihote
+- Les Misérables — Les Mis | Les Miz | Les Miserable
+- The Count of Monte Cristo — The Count of Monte Christo
+- The Three Musketeers
+- The Hunchback of Notre-Dame — Notre-Dame de Paris
+- Madame Bovary — Madam Bovary
+- Treasure Island — Tresure Island
+- Robinson Crusoe — Robinson Cruso
+- Gulliver's Travels — Gulliver's Travel
+- Strange Case of Dr Jekyll and Mr Hyde — Dr Jekyll and Mr Hyde | Jekyll and Hyde | Doctor Jekyll and Mister Hyde
+- The Picture of Dorian Gray — Dorian Gray | The Picture of Dorian Grey
+- Alice's Adventures in Wonderland — Alice in Wonderland | Alice's Adventures
+- The Adventures of Huckleberry Finn — Huckleberry Finn | Huck Finn
+- The Adventures of Tom Sawyer — Tom Sawyer
+- Brave New World — Brave New Wold
+- Fahrenheit 451 — Farenheit 451 | Fahrenheight 451
+- The Hobbit — The Hobbit, or There and Back Again
+- The Lord of the Rings — LOTR | Lord of the Rings trilogy
+- Heart of Darkness
+- Tess of the d'Urbervilles — Tess
+- Middlemarch
+- Rebecca — Rebecca by Daphne du Maurier
+- The Old Man and the Sea
+- The Scarlet Letter
+- Black Beauty
+- The Secret Garden
+- Anne of Green Gables — Ann of Green Gables
+- Catch-22 — Catch Twenty-Two
+- One Hundred Years of Solitude — Cien años de soledad
+- The Call of the Wild
+- The Wind in the Willows
+- Of Human Bondage
+- The War of the Worlds
+- The Time Machine
+- Twenty Thousand Leagues Under the Seas — 20,000 Leagues Under the Sea | Twenty Thousand Leagues Under the Sea
+- Around the World in Eighty Days
+- Journey to the Centre of the Earth — Journey to the Center of the Earth
+- Slaughterhouse-Five
+- Lolita
+- The Bell Jar
+- Things Fall Apart
+- Beloved
+- Invisible Man
+- Mrs Dalloway
+- To the Lighthouse
+- Ulysses
+- Jude the Obscure
+- Far from the Madding Crowd — Far From the Maddening Crowd
+- North and South
+- The Woman in White
+- Vanity Fair
+- East of Eden
+- On the Road
+- Watership Down
+- A Clockwork Orange
+- Rebecca of Sunnybrook Farm
+- The Jungle Book
+- Peter Pan — Peter and Wendy
+- Heidi
+- Pinocchio — The Adventures of Pinocchio
+- Charlotte's Web
+- The Lion, the Witch and the Wardrobe — Lion Witch and the Wardrobe
+- My Brilliant Career
+- Picnic at Hanging Rock
+- For the Term of His Natural Life
+- The Thorn Birds
+- Seven Little Australians
+- A Town Like Alice
+- We of the Never Never
+
+### Tier 3: known to fans (290)
+
+- The Magic Pudding
+- Robbery Under Arms
+- The Getting of Wisdom
+- Voss
+- The Tree of Man
+- The Harp in the South
+- Power Without Glory
+- The Shiralee
+- Wake in Fright
+- Capricornia
+- Coonardoo
+- The Fortunes of Richard Mahony
+- Such Is Life
+- Storm Boy
+- They're a Weird Mob
+- Come in Spinner
+- Careful, He Might Hear You
+- The Man Who Loved Children
+- Johnno
+- Monkey Grip
+- Bleak House
+- Hard Times
+- Little Dorrit
+- Our Mutual Friend
+- The Pickwick Papers
+- Nicholas Nickleby
+- The Old Curiosity Shop
+- Dombey and Son
+- Barnaby Rudge
+- Martin Chuzzlewit
+- The Mystery of Edwin Drood — Edwin Drood
+- Silas Marner
+- The Mill on the Floss
+- Adam Bede
+- Daniel Deronda
+- Cranford
+- Wives and Daughters
+- Mary Barton
+- The Tenant of Wildfell Hall
+- Agnes Grey
+- Villette
+- Shirley
+- The Professor
+- The Mayor of Casterbridge
+- The Return of the Native
+- Under the Greenwood Tree
+- The Moonstone
+- Barchester Towers
+- The Way We Live Now
+- Lorna Doone
+- Ivanhoe
+- Rob Roy
+- Waverley
+- Kidnapped
+- The Master of Ballantrae
+- King Solomon's Mines
+- She
+- The Prisoner of Zenda
+- The Hound of the Baskervilles
+- A Study in Scarlet
+- The Lost World
+- The Island of Doctor Moreau — The Island of Dr Moreau
+- Kim
+- Lord Jim
+- Nostromo
+- The Secret Agent
+- Howards End
+- A Room with a View
+- A Passage to India
+- Maurice
+- Sons and Lovers
+- Women in Love
+- Lady Chatterley's Lover
+- The Rainbow
+- Brideshead Revisited
+- Decline and Fall
+- Scoop
+- A Handful of Dust
+- Goodbye, Mr Chips
+- Lost Horizon
+- Cold Comfort Farm
+- Jamaica Inn
+- Frenchman's Creek
+- My Cousin Rachel
+- The Go-Between
+- Brighton Rock
+- The Power and the Glory
+- The End of the Affair
+- The Heart of the Matter
+- The Quiet American
+- Our Man in Havana
+- Mrs Miniver
+- I Capture the Castle
+- The Remains of the Day
+- The French Lieutenant's Woman
+- The Prime of Miss Jean Brodie
+- Lucky Jim
+- Room at the Top
+- Saturday Night and Sunday Morning
+- A Kestrel for a Knave — Kes
+- The Day of the Triffids
+- The Midwich Cuckoos
+- The Chrysalids
+- Keep the Aspidistra Flying
+- Burmese Days
+- Down and Out in Paris and London
+- Gormenghast — Titus Groan
+- The Once and Future King
+- Mary Poppins
+- The Borrowers
+- The Railway Children
+- Five Children and It
+- Swallows and Amazons
+- Tom's Midnight Garden
+- The Water-Babies
+- Through the Looking-Glass
+- The Wonderful Wizard of Oz — The Wizard of Oz
+- Little House on the Prairie
+- Little Men
+- Pollyanna
+- What Katy Did
+- Little Lord Fauntleroy
+- A Little Princess
+- Swiss Family Robinson
+- The Coral Island
+- The Last of the Mohicans
+- The Deerslayer
+- Uncle Tom's Cabin
+- The House of the Seven Gables
+- Billy Budd
+- Typee
+- The Red Badge of Courage
+- The Age of Innocence
+- The House of Mirth
+- Ethan Frome
+- The Portrait of a Lady
+- The Turn of the Screw
+- Daisy Miller
+- The Ambassadors
+- Washington Square
+- The Awakening
+- Sister Carrie
+- An American Tragedy
+- The Jungle
+- Main Street
+- Babbitt
+- Tender Is the Night
+- This Side of Paradise
+- The Beautiful and Damned
+- The Sun Also Rises — Fiesta
+- A Farewell to Arms
+- For Whom the Bell Tolls
+- The Sound and the Fury
+- As I Lay Dying
+- Light in August
+- Absalom, Absalom!
+- Gone with the Wind
+- Their Eyes Were Watching God
+- Native Son
+- Go Tell It on the Mountain
+- Cannery Row
+- Tortilla Flat
+- The Pearl
+- The Red Pony
+- The Heart Is a Lonely Hunter
+- A Tree Grows in Brooklyn
+- The Fountainhead
+- Atlas Shrugged
+- The Naked and the Dead
+- From Here to Eternity
+- Breakfast at Tiffany's
+- In Cold Blood
+- A Separate Peace
+- Franny and Zooey
+- Revolutionary Road
+- Rabbit, Run
+- Portnoy's Complaint
+- One Flew Over the Cuckoo's Nest
+- Something Wicked This Way Comes
+- Dandelion Wine
+- The Martian Chronicles
+- I, Robot
+- Foundation
+- Dune
+- Stranger in a Strange Land
+- Starship Troopers
+- Childhood's End
+- 2001: A Space Odyssey
+- Do Androids Dream of Electric Sheep?
+- The Left Hand of Darkness
+- A Wizard of Earthsea
+- Flowers for Algernon
+- The Haunting of Hill House
+- We Have Always Lived in the Castle
+- Rosemary's Baby
+- Carrie
+- The Shining
+- Jaws
+- The Godfather
+- The Day of the Jackal
+- The Spy Who Came in from the Cold
+- Casino Royale
+- Murder on the Orient Express
+- And Then There Were None
+- The Murder of Roger Ackroyd
+- The Big Sleep
+- The Maltese Falcon
+- The Thirty-Nine Steps
+- Charlie and the Chocolate Factory
+- The Outsiders
+- A Wrinkle in Time
+- Where the Red Fern Grows
+- Old Yeller
+- Bridge to Terabithia
+- The Phantom Tollbooth
+- Stuart Little
+- Tuck Everlasting
+- Island of the Blue Dolphins
+- The Snow Goose
+- The Little Prince — Le Petit Prince
+- The Stranger — The Outsider | L'Étranger
+- The Plague — La Peste
+- Nausea
+- Candide
+- Germinal
+- Nana
+- Thérèse Raquin
+- Father Goriot — Le Père Goriot
+- Eugénie Grandet
+- The Red and the Black — Le Rouge et le Noir
+- The Charterhouse of Parma
+- Dangerous Liaisons — Les Liaisons dangereuses
+- The Phantom of the Opera — Le Fantôme de l'Opéra
+- Twenty Years After
+- The Man in the Iron Mask
+- Swann's Way — In Search of Lost Time | Remembrance of Things Past
+- Bonjour Tristesse
+- The Idiot
+- Notes from Underground
+- Demons — The Possessed | Devils
+- The Death of Ivan Ilyich
+- Resurrection
+- Fathers and Sons
+- Dead Souls
+- Eugene Onegin
+- A Hero of Our Time
+- Oblomov
+- Doctor Zhivago
+- The Master and Margarita
+- One Day in the Life of Ivan Denisovich
+- We
+- The Trial
+- The Castle
+- The Metamorphosis
+- The Magic Mountain
+- Buddenbrooks
+- Death in Venice
+- Steppenwolf
+- Siddhartha
+- All Quiet on the Western Front
+- The Sorrows of Young Werther
+- The Tin Drum
+- The Good Soldier Švejk
+- The Leopard
+- The Betrothed
+- The Name of the Rose
+- Love in the Time of Cholera
+- Pedro Páramo
+- The House of the Spirits
+- Ficciones
+- Hopscotch
+- Journey to the West — Monkey
+- Dream of the Red Chamber — The Story of the Stone
+- Romance of the Three Kingdoms
+- Water Margin — Outlaws of the Marsh
+- The Tale of Genji
+- Snow Country
+- No Longer Human
+- The Sound of Waves
+- Cry, the Beloved Country
+- Wide Sargasso Sea
+- The Grass Is Singing
+- The Golden Notebook
+- Midnight's Children
+- The God of Small Things
+- A Fine Balance
+- Arrow of God
+- No Longer at Ease
+- Season of Migration to the North
+- Nervous Conditions
+
+### Tier 4: obscure (59)
+
+- Evelina
+- Pamela
+- Clarissa
+- Tom Jones — The History of Tom Jones
+- Tristram Shandy — The Life and Opinions of Tristram Shandy
+- Joseph Andrews
+- Moll Flanders
+- Roxana
+- A Journal of the Plague Year
+- The Vicar of Wakefield
+- The Castle of Otranto
+- The Mysteries of Udolpho
+- The Monk
+- Vathek
+- Melmoth the Wanderer
+- Castle Rackrent
+- Belinda
+- Caleb Williams
+- The Last Man
+- Wieland
+- Hyperion
+- Gargantua and Pantagruel
+- Lazarillo de Tormes
+- The Princess of Clèves — La Princesse de Clèves
+- Oroonoko
+- The Pilgrim's Progress
+- Utopia
+- Erewhon
+- News from Nowhere
+- Looking Backward
+- The Coming Race
+- Carmilla
+- Uncle Silas
+- The Beetle
+- Trilby
+- The Riddle of the Sands
+- The Man Who Was Thursday
+- Zuleika Dobson
+- Kipps
+- Tono-Bungay
+- The History of Mr Polly
+- Lord of the World
+- Ann Veronica
+- Mr Standfast
+- The Scarlet Pimpernel
+- Beau Geste
+- Captain Blood
+- Scaramouche
+- The Constant Nymph
+- Precious Bane
+- South Riding
+- Nightwood
+- Party Going
+- Miss Lonelyhearts
+- Call It Sleep
+- Under the Volcano
+- Mrs Palfrey at the Claremont
+- The Ginger Man
+- Lanark
+
+### Tier 6: rare jackpots (1)
+
+- Simplicius Simplicissimus
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Romeo and Juliet | Hamlet | Macbeth | The Odyssey | The Iliad — "A play or epic poem, not a novel. Classic, yes; novel, no."

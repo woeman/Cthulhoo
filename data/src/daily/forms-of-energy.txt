@@ -1,0 +1,73 @@
+id: forms-of-energy
+text: Name a form or type of energy.
+category: science
+flavor: Heat in the vents, light in the lures, motion in the currents. The deep runs on all of it.
+rules: Any recognised form or store of energy from physics, like kinetic or chemical, by its usual name.
+---
+1 Kinetic energy | Kinetic | Kenetic | Kinectic | Movement energy | Motion energy
+1 Potential energy | Potential | Potentional energy | Stored energy
+1 Heat energy | Heat | Thermal energy | Thermal | Internal energy
+1 Light energy | Light | Radiant energy | Radiant | Electromagnetic energy | Electromagnetic radiation | Radiation
+1 Sound energy | Sound | Acoustic energy | Acoustic
+1 Electrical energy | Electrical | Electricity | Electric energy | Electrical current
+1 Chemical energy | Chemical | Chemical potential energy
+1 Nuclear energy | Nuclear | Atomic energy | Nuclear power
+2 Gravitational potential energy | Gravitational energy | Gravitational | GPE | Gravitational potential
+2 Elastic potential energy | Elastic energy | Elastic | Strain energy | Spring energy | EPE
+2 Mechanical energy | Mechanical
+2 Magnetic energy | Magnetic | Magnetic field energy
+2 Electrostatic energy | Electrostatic | Static electricity | Static
+2 Solar energy | Solar | Sunlight | Solar power
+2 Wind energy | Wind | Wind power
+2 Hydroelectric energy | Hydro | Hydroelectric | Hydropower | Hydroelectricity | Water power
+2 Geothermal energy | Geothermal
+2 Tidal energy | Tidal | Tidal power | Wave energy | Wave power
+2 Rest energy | Rest mass energy | Mass energy | E=mc2 | E = mc²
+2 Nuclear fission | Fission
+2 Nuclear fusion | Fusion
+2 Binding energy | Nuclear binding energy
+2 Ionisation energy | Ionization energy
+2 Activation energy | Activation
+2 Rotational energy | Rotational kinetic energy | Rotational
+2 Vibrational energy | Vibrational
+2 Translational energy | Translational kinetic energy
+2 Dark energy | Dark Energy
+2 Zero-point energy | Zero point energy | Vacuum energy
+2 Free energy | Gibbs free energy | Helmholtz free energy | Gibbs energy
+2 Lattice energy | Lattice enthalpy
+2 Bond energy | Bond enthalpy | Bond dissociation energy
+2 Enthalpy | Heat of reaction
+2 Latent heat | Latent heat energy | Heat of fusion | Heat of vaporisation
+2 Surface energy | Surface tension energy
+2 Seismic energy | Seismic
+2 Food energy | Calories | Kilojoules | Dietary energy
+2 Biomass energy | Biomass | Bioenergy | Biofuel energy
+2 Fossil fuel energy | Fossil fuels | Fossil fuel
+2 Muscle energy | Human power | Muscle power
+2 Photon energy | Photon
+2 Ionising radiation | Ionizing radiation
+2 Microwave energy | Microwaves | Microwave
+2 Infrared energy | Infrared | Infra-red | IR
+2 Ultraviolet energy | Ultraviolet | UV
+2 Pressure energy | Pressure potential energy | Flow energy
+2 Hydraulic energy | Hydraulic
+2 Pneumatic energy | Compressed air energy | Pneumatic
+2 Osmotic energy | Osmotic power | Salinity gradient power | Blue energy
+3 Gravitational wave energy | Gravitational waves
+3 Electrochemical energy | Electrochemical | Battery energy
+3 Thermoelectric energy | Thermoelectric
+3 Piezoelectric energy | Piezoelectric | Piezoelectricity
+3 Triboelectric energy | Triboelectric
+3 Photovoltaic energy | Photovoltaic | PV
+3 Ocean thermal energy | OTEC | Ocean thermal
+3 Fermi energy | Fermi level
+3 Exchange energy | Exchange interaction
+3 Ground state energy | Ground state
+3 Excitation energy | Excitation
+3 Self energy | Self-energy
+3 Casimir energy | Casimir effect
+3 Hawking radiation | Black hole radiation
+6 Exergy | Available energy | Availability :: The share of a system's energy that can actually be turned into useful work before it settles to match its surroundings. Engineers use it to grade power plants.
+x Energy | Power | Force | Work | Joule | Watt :: A word or unit about energy, not a form of it. Which kind?
+x Chi | Qi | Mana | The Force | Aura | Chakra :: An idea from belief or a story, not a form of energy in physics.
+x Energy drink | Red Bull | Coffee | Sugar | Caffeine :: That gives you a boost, but which form of energy is it?

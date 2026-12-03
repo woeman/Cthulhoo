@@ -1,0 +1,173 @@
+id: pharma-companies
+text: Name a pharmaceutical, vaccine or medical company.
+category: science
+flavor: Pills, potions and patents worth billions. The deep keeps its own remedies, and charges dearly.
+rules: Any real company that makes medicines, vaccines, medical devices or health products, past or present.
+---
+1 Pfizer | Phizer | Pfizer Inc | Pfiser | Fizer
+1 Johnson & Johnson | Johnson and Johnson | J&J | JNJ | Johnson & Jonson
+1 Moderna | Moderna Inc | Madorna
+1 AstraZeneca | Astra Zeneca | Astrazenica | Astra Zenica | Astrazeneka
+1 GSK | GlaxoSmithKline | Glaxo | Glaxo Smith Kline | Glaxosmithkline
+1 Novartis | Novatis | Novartiss
+1 Bayer | Bayer AG | Bayor | Baier
+1 CSL | CSL Limited | Commonwealth Serum Laboratories | CSL Behring | Seqirus
+2 Roche | Hoffmann-La Roche | Hoffman La Roche | Genentech | Rosh
+2 Merck | Merck & Co | MSD | Merck Sharp & Dohme | Merk | Merck KGaA
+2 Sanofi | Sanofi-Aventis | Sanofi Pasteur | Sanofy
+2 Novo Nordisk | Novo | Novo Nordisc | Novonordisk
+2 Eli Lilly | Lilly | Eli Lily | Eli Lilly and Company
+2 AbbVie | Abbvie | Abvie
+2 Abbott | Abbott Laboratories | Abbot
+2 Bristol-Myers Squibb | Bristol Myers Squibb | BMS | Bristol Myers
+2 Amgen
+2 Gilead | Gilead Sciences | Gilead Science
+2 BioNTech | Biontech | Bio N Tech
+2 Novavax
+2 Teva | Teva Pharmaceutical
+2 Takeda | Takeda Pharmaceutical
+2 Boehringer Ingelheim | Boehringer | Boeringer Ingelheim
+2 Regeneron | Regeneron Pharmaceuticals
+2 Biogen | Biogen Idec
+3 Vertex | Vertex Pharmaceuticals
+2 Viatris | Mylan | Upjohn
+2 Sandoz
+2 Medtronic
+3 Stryker
+2 Cochlear | Cochlear Limited
+2 ResMed | Resmed
+2 Ansell
+2 Sigma Pharmaceuticals | Sigma Healthcare | Sigma
+2 Blackmores
+2 Swisse | Swisse Wellness
+2 Chemist Warehouse | Chemist Warehouse Group
+2 Priceline Pharmacy | Priceline
+2 Terry White Chemmart | TerryWhite Chemmart | Terry White
+2 Boots | Walgreens Boots Alliance | Walgreens
+2 CVS | CVS Health | CVS Pharmacy
+2 Reckitt | Reckitt Benckiser | RB
+3 Kenvue | Johnson & Johnson Consumer
+2 Procter & Gamble | P&G | Procter and Gamble | Proctor and Gamble
+2 Unilever
+2 Colgate-Palmolive | Colgate | Colgate Palmolive
+3 Becton Dickinson | BD
+3 Siemens Healthineers | Siemens Healthcare
+2 Philips | Philips Healthcare | Phillips
+3 GE HealthCare | GE Healthcare
+3 Thermo Fisher | Thermo Fisher Scientific | ThermoFisher
+3 Baxter | Baxter International
+2 Serum Institute of India | Serum Institute
+2 Sinovac | Sinovac Biotech
+2 Sinopharm | China National Pharmaceutical Group
+3 Astellas | Astellas Pharma
+3 Daiichi Sankyo | Daiichi-Sankyo
+3 Eisai
+3 Otsuka | Otsuka Pharmaceutical
+3 Chugai | Chugai Pharmaceutical
+3 Shionogi
+3 Sumitomo Pharma | Sumitomo Dainippon
+3 Ono Pharmaceutical | Ono
+3 Kyowa Kirin
+3 UCB
+3 Ipsen
+3 Servier
+3 Pierre Fabre
+3 Lundbeck | H. Lundbeck
+3 Grifols
+3 Almirall
+3 Menarini
+3 Chiesi
+3 Recordati
+3 Zambon
+3 Angelini
+3 Merck Serono | EMD Serono | Serono
+3 Fresenius | Fresenius Kabi | Fresenius Medical Care
+3 B. Braun | B Braun
+3 Stada | STADA Arzneimittel
+3 Hexal
+3 Gedeon Richter | Richter
+3 Krka
+3 Polpharma
+3 Sun Pharma | Sun Pharmaceutical
+3 Dr. Reddy's | Dr Reddy's | Dr Reddys Laboratories
+3 Cipla
+3 Lupin
+3 Aurobindo | Aurobindo Pharma
+3 Bharat Biotech
+3 Zydus | Zydus Cadila | Cadila
+3 Glenmark
+3 Biocon
+3 Hikma
+3 Celltrion
+3 Samsung Biologics | Samsung Bioepis
+3 Hanmi | Hanmi Pharmaceutical
+3 SK Bioscience
+3 WuXi AppTec | WuXi Biologics | WuXi
+3 BeiGene | BeOne
+3 Hengrui | Jiangsu Hengrui
+3 CanSino | CanSino Biologics
+3 Gamaleya | Gamaleya Institute
+3 Valneva
+3 Bavarian Nordic
+3 CureVac
+3 Alnylam
+3 Incyte
+3 Seagen | Seattle Genetics
+3 Alexion
+3 Celgene
+3 Genzyme
+3 Wyeth
+3 Schering-Plough | Schering
+3 Warner-Lambert | Parke-Davis
+3 Searle | G. D. Searle
+3 Burroughs Wellcome | Wellcome
+3 Smith & Nephew | Smith and Nephew
+3 Zimmer Biomet | Zimmer | Biomet
+3 Boston Scientific
+3 Edwards Lifesciences | Edwards
+3 Intuitive Surgical | Intuitive
+3 Illumina
+3 Danaher
+3 Hologic
+3 Dexcom
+3 Insulet
+3 Fisher & Paykel Healthcare | Fisher and Paykel Healthcare
+3 Nanosonics
+3 Pro Medicus
+3 Telix | Telix Pharmaceuticals
+3 Mesoblast
+3 Clinuvel
+3 Polynovo
+3 Neuren | Neuren Pharmaceuticals
+3 Sonic Healthcare | Sonic
+3 Healius
+3 Ramsay Health Care | Ramsay
+3 Mayne Pharma | Mayne
+3 Arrotex | Apotex
+3 Aspen | Aspen Pharmacare
+3 API | Australian Pharmaceutical Industries
+3 Faulding | FH Faulding
+3 Herron
+3 Nature's Way | Natures Way
+3 Bioceuticals
+3 Ego Pharmaceuticals | Ego
+3 Hamilton Laboratories | Hamilton
+3 Organon
+3 Bausch Health | Bausch & Lomb | Bausch and Lomb | Valeant
+3 Alcon
+3 Allergan
+3 Jazz Pharmaceuticals | Jazz
+3 Horizon Therapeutics
+3 Perrigo
+3 Galderma
+3 Haleon | Haleon plc
+3 Squibb | E. R. Squibb | E R Squibb
+3 Beiersdorf
+3 Mundipharma
+4 Elanco
+4 Zoetis
+4 Idexx | IDEXX Laboratories
+4 Virbac
+6 Nicholas Laboratories | Nicholas | Nicholas Kiwi :: When World War I cut Australia off from German aspirin in 1915, Melbourne chemist George Nicholas made his own, and his company grew into a global firm.
+x Panadol | Nurofen | Ventolin | Viagra :: those are brand names of medicines, not the companies that make them
+x Chemist | Pharmacy | Hospital :: name the company, not the kind of place

@@ -1,0 +1,85 @@
+id: jobs-with-uniforms
+text: Name a job where people wear a uniform.
+category: misc
+flavor: Badges, caps and hi-vis vests. Down here the crew still wear the uniform of a ship that sank long ago.
+rules: Any job where workers usually wear a uniform, special outfit or work clothes that show what they do.
+---
+1 Police officer | Police | Policeman | Policewoman | Cop | Copper | Officer | Constable | Detective | Pollice | Policeofficer
+1 Firefighter | Fireman | Firewoman | Fire fighter | Firie | Firey | Fire brigade | Firefigher
+1 Nurse | Nurses | Nurce | Nursing
+1 Doctor | Surgeon | Doctors | Docter | Dr
+1 Soldier | Army | Military | Sailor | Navy | Airman | Air force | Marine | Soilder | Solider
+1 Pilot | Airline pilot | Captain | Pilott
+1 Chef | Cook | Chefs | Shef
+1 Flight attendant | Air hostess | Hostie | Steward | Stewardess | Cabin crew | Flight attendent
+1 Paramedic | Ambulance | Ambulance officer | Ambo | Paramedics | Paramedik
+2 Security guard | Security | Bouncer | Guard | Securty guard
+2 Mail carrier | Postie | Postman | Postwoman | Mail man | Mailman | Post office worker
+2 Bus driver | Driver | Train driver | Tram driver | Conductor | Ticket inspector | Transit officer
+2 Lifeguard | Lifesaver | Surf lifesaver | Clubbie | Life guard
+2 Waiter | Waitress | Server | Waiting staff
+2 Shop assistant | Checkout operator | Cashier | Retail worker | Supermarket worker | Shop worker | Sales assistant
+2 Fast food worker | McDonald's worker | Maccas worker | Crew member | Kitchen hand
+2 Builder | Construction worker | Tradie | Labourer | Road worker | Traffic controller | Lollipop man
+2 Referee | Umpire | Ref | Linesman
+2 Athlete | Sports player | Footballer | Cricketer | Netballer | Player
+2 Judge | Barrister | Lawyer
+2 Priest | Nun | Minister | Monk | Chaplain
+2 Mechanic | Garage worker
+2 Cleaner | Janitor | Housekeeper | Maid | Caretaker
+2 Vet | Vet nurse | Veterinarian
+2 Dentist | Dental nurse | Hygienist
+2 Pharmacist | Chemist
+2 Scientist | Lab technician
+2 Hairdresser | Barber | Beautician
+2 Zookeeper | Ranger | Park ranger | Wildlife carer
+2 Train guard | Station staff | Railway worker
+2 Hotel worker | Receptionist | Bellhop | Porter | Doorman | Concierge
+2 Customs officer | Border Force | Border Force officer | Immigration officer
+2 Prison officer | Corrections officer | Jail guard | Prison guard | Warder
+2 Parking inspector | Parking officer | Grey ghost | Brown bomber
+2 Delivery driver | Courier | Delivery person | Truck driver
+2 Garbage collector | Garbo | Rubbish collector | Bin man | Binman | Sanitation worker
+2 Teacher | PE teacher | Teacher's aide
+2 Crossing guard | Lollipop lady | School crossing supervisor
+2 Usher | Cinema worker | Theatre usher | Box office
+2+ Cheerleader | Mascot | Dancer
+2 Astronaut
+2 Sailor on a ship | Ship's crew | Deckhand | Ship captain
+2 Guard at Buckingham Palace | King's Guard | Queen's Guard | Royal guard
+2+ Butcher | Baker
+2 Factory worker | Process worker | Food factory worker
+2 Miner | Coal miner | Mine worker
+2 Farmer | Farmhand
+2 Clown | Circus performer | Ringmaster
+2 Jockey
+2 Ski patrol | Ski instructor | Ski patroller
+2 Pest controller | Exterminator
+2 Electrician | Plumber | Sparky
+2 Scout leader | Guide leader | Cub leader
+2 SES volunteer | SES | State Emergency Service | RFS | CFA | Rural Fire Service | Country Fire Authority
+2 Coast guard | Volunteer Marine Rescue | Water police | Coastguard
+3 Beekeeper
+3 Fencer
+3 Diver | Commercial diver
+3 Hazmat worker | Bomb squad | Bomb disposal
+3 Air traffic controller | Ground crew | Baggage handler | Airport worker | Ramp worker
+3 Cricket umpire | Tennis umpire
+3 Theme park worker | Disneyland cast member | Cast member | Character performer
+3 Pharmacy assistant
+3 Choir member | Chorister | Orchestra musician
+3 Bandsman | Marching band | Drum major
+3 Chauffeur | Limo driver
+3 Butler | Footman | Valet
+3 Croupier | Casino dealer
+3 Air marshal | Sky marshal
+3 Bank teller | Bank worker
+3 Toll booth worker | Toll collector
+3 Petrol station attendant | Servo attendant
+3 Ice cream seller | Mr Whippy driver | Ice cream man
+3 Tour guide | Museum guide | Gallery attendant
+3 Pageboy | Page
+3 Town crier
+6 Yeoman Warder :: The Yeoman Warders, nicknamed Beefeaters, guard the Tower of London and still wear red and gold Tudor-style state dress on special days.
+x Uniform | Hat | Badge | Hi-vis vest :: name the job, not the clothes
+x Superhero | Batman | Spider-Man :: costumes, not uniforms, and not a real job

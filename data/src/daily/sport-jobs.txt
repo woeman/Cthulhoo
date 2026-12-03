@@ -1,0 +1,100 @@
+id: sport-jobs
+text: Name a job in sport, other than being a player.
+category: sport
+flavor: The crowd roars, the siren sounds, and a hundred people you never see keep the whole game afloat.
+rules: Any paid or official role in sport besides playing: coaching, officiating, medical, media, admin or ground staff.
+---
+1 Coach | Head coach | Coatch | Trainer | Coaches
+1 Referee | Ref | Refferee | Refree | Referree
+1 Umpire | Ump | Umpie | Umpier
+1 Physio | Physiotherapist | Sports physio | Physical therapist | Fisio
+1 Commentator | Sports commentator | Caller | Comentator | Commentater
+1 Team doctor | Club doctor | Sports doctor | Sports physician | Doctor
+1 Manager | Team manager | Football manager
+2 Assistant coach | Assistant | Development coach | Line coach
+2 Personal trainer | PT | Fitness coach | Strength and conditioning coach | S&C coach | Conditioning coach
+2 Linesman | Lineswoman | Line judge | Assistant referee | Touch judge | Linesperson
+2 Goal umpire | Boundary umpire | Field umpire | Third umpire | TV umpire | Video referee | VAR
+2 Groundskeeper | Groundsman | Curator | Pitch curator | Greenkeeper | Turf manager
+2 Sports journalist | Sports reporter | Sports writer | Sportswriter
+2 Sports presenter | Sports broadcaster | Sports host | Sports anchor
+2 Agent | Sports agent | Player manager | Player agent
+2 Scout | Talent scout | Recruiter | Recruiting manager | List manager
+2 Sports psychologist | Mental performance coach | Sport psychologist
+2 Dietitian | Sports dietitian | Nutritionist | Sports nutritionist
+2 Massage therapist | Sports massage therapist | Masseur | Masseuse
+2 Water boy | Water carrier | Runner | Water runner | Waterboy
+2 Ball boy | Ball girl | Ball kid | Ball person
+2 Sports photographer | Photographer
+2 Mascot | Club mascot | Mascot performer
+2 Cheerleader | Cheer squad | Dancer
+2 Team captain | Captain | Vice-captain
+2 Selector | Chairman of selectors | Selection panel
+2 Chief executive | CEO | Club CEO | President | Club president | Chairman | Chair
+2 Sports administrator | Administrator | General manager | Football director | Director of football
+2 Timekeeper | Time keeper | Scorer | Scorekeeper | Statistician | Stats person
+2 Sports scientist | Exercise physiologist | Biomechanist
+2 Trainer of racehorses | Horse trainer | Racehorse trainer
+2+ Riding instructor | Swimming instructor / Swim teacher | Ski instructor | Surf coach
+2 PE teacher | Sports teacher | Physical education teacher | Phys ed teacher
+2 Lifeguard | Lifesaver
+2 Caddie | Caddy | Golf caddie
+2 Pit crew | Pit stop crew | Mechanic | Race engineer
+2 Starter | Race starter | Starter official
+2 Judge | Gymnastics judge | Diving judge | Boxing judge | Judging panel
+2 Security | Steward | Event steward
+2 Ticket seller | Box office | Gate attendant | Turnstile operator
+2 Kit manager | Kitman | Kit man | Equipment manager | Property steward | Boot studder
+3 Match referee | Fourth official | Reserve referee
+3 Video assistant referee | Bunker official | TMO | Television match official | Decision review official
+3 Hawk-Eye operator | Ball tracking operator
+3 Chair umpire | Tennis umpire | Line umpire
+3 Stipendiary steward | Stewards | Racing steward
+3 Clerk of the course | Clerk of the scales
+3 Handicapper
+3 Track official | Field official | Marshal | Race marshal | Flag marshal | Course marshal
+3 Race director | Race control
+3 Anti-doping officer | Doping control officer | Chaperone | Drug tester
+3 Integrity officer | Integrity unit
+3 Sports lawyer | Player lawyer
+3 Sports medicine specialist | Orthopaedic surgeon | Podiatrist | Chiropractor | Osteopath
+3 Sports trainer | First aider | Medic | Club trainer | Paramedic
+3 Strapper | Strapping | Taping specialist
+3 Hydration manager | Hydration specialist
+3 Performance analyst | Video analyst | Data analyst | Opposition analyst
+3 Match analyst | Fantasy analyst
+3+ Kicking coach | Batting coach | Bowling coach | Goalkeeping coach | Skills coach | Defensive coach | Forwards coach
+3 High performance manager | Head of performance
+3 Talent identification manager | Pathways manager | Academy coach | Academy manager
+3 Welfare manager | Player welfare officer | Wellbeing manager
+3 Media manager | Communications manager | Press officer | Club media officer
+3 Social media manager | Content producer
+3 Camera operator | Broadcast camera operator | Spider cam operator | Spidercam operator
+3 Sports producer | Broadcast producer | Director
+3 Expert analyst | Pundit | Special comments
+3 Stadium manager | Venue manager | Facility manager
+3 Event manager | Tournament director | Meet director
+3 Sponsorship manager | Partnerships manager | Commercial manager
+3 Marketing manager | Membership manager
+3 Merchandise manager | Club shop attendant
+3 Sports retailer | Sports shop assistant
+3 Gym manager | Gym owner | Fitness centre manager
+3 Esports coach | Esports manager | Esports caster | Shoutcaster | Caster
+3 Bookmaker | Bookie | Odds compiler | Trader
+3 Starter's assistant | Photo finish judge | Photo-finish operator
+3 Wind gauge operator
+3 Pool deck official | Stroke judge | Turn judge
+3 Dog trainer | Greyhound trainer
+3 Stable hand | Stablehand | Groom
+3+ Farrier | Saddler
+3+ Bat maker | Ball maker | Racquet stringer / Stringer
+3 Ski patroller | Ski patrol
+3 Boat builder | Boatbuilder | Rigger
+3 Golf course superintendent | Course superintendent
+3 Pro shop manager | Golf pro | Club professional
+4 Sweeper car driver | Broom wagon driver
+4 Bunker raker | Course ranger
+4 Club historian | Archivist
+6 Soigneur :: In pro cycling, a soigneur looks after riders off the bike: massages, food bags in the race, laundry and lifting spirits. The French word means one who cares.
+x Fan | Supporter | Spectator | Barracker :: they cheer for free
+x Player | Athlete :: the question asks for jobs other than playing

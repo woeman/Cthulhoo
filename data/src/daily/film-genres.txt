@@ -1,0 +1,50 @@
+id: film-genres
+text: Name a film genre.
+category: culture
+flavor: Every film is a horror film if you watch it at the bottom of the sea with the lights off.
+rules: Any genre, subgenre or common category of film or movie, by its usual name.
+---
+1 Horror | Horror film | Horror movie | Scary movie | Horor
+1 Comedy | Comedies | Funny movie | Comedy film
+1 Action | Action film | Action movie
+1 Drama | Dramas | Drama film
+1 Romance | Romantic | Romantic film | Love story
+1 Science fiction | Sci-fi | Sci fi | SciFi | Syfy | Scifi | SF
+1 Thriller | Thrillers | Thriler
+1 Fantasy | Fantasy film | Fantacy
+1 Animation | Animated | Cartoon | Animated film | Cartoons
+1 Musical | Musicals | Musical film
+2 Romantic comedy | Romcom | Rom-com | Rom com
+2 Documentary | Doco | Doc | Documentaries | Docudrama
+2 Western | Westerns | Cowboy film | Cowboy movie
+2 War | War film | War movie
+2 Crime | Crime film | Crime drama | Gangster | Gangster film | Mob movie | Mafia film
+2 Mystery | Mysteries | Whodunit | Whodunnit | Murder mystery | Detective film
+2 Adventure | Adventure film
+2 Superhero | Superhero film | Superhero movie | Comic book movie
+2 Family | Family film | Kids movie | Children's film | Kids film
+2 Disaster | Disaster film | Disaster movie
+2 Biopic | Biographical | Biography | Biographical film
+2 Historical | Period drama | Period piece | Costume drama | History film | Historical drama
+2 Sports | Sports film | Sport movie
+2 Teen | Teen movie | Teen comedy | Coming of age | Coming-of-age
+2 Psychological thriller | Psych thriller
+2 Slasher | Slasher film
+2 Zombie | Zombie film | Zombie movie
+2 Monster | Monster movie | Creature feature | Kaiju
+2 Spy | Spy film | Espionage
+2 Heist | Heist film | Caper | Caper film
+2 Martial arts | Kung fu | Kung fu film | Wuxia
+2 Noir | Film noir | Neo-noir
+2 Silent film | Silent | Silent movie
+2 Black comedy | Dark comedy
+2 Parody | Spoof | Spoof film
+2 Christmas | Christmas film | Christmas movie | Holiday movie
+2 Epic | Epic film | Historical epic
+2 Space opera | Space film
+2 Dystopian | Dystopia | Post-apocalyptic | Apocalyptic
+3+ Mockumentary | Satire | Slapstick | Screwball comedy | Buddy comedy | Buddy cop | Gross-out comedy | Stoner comedy | Comedy of manners | Comedy-drama / Dramedy | Tragicomedy | Melodrama | Tearjerker / Weepie | Chick flick | Bromance | Legal drama / Courtroom drama | Medical drama | Political thriller | Conspiracy thriller | Techno-thriller | Action thriller | Survival / Survival film | Found footage | Supernatural / Supernatural horror | Ghost story / Ghost film | Haunted house | Folk horror | Body horror | Cosmic horror / Lovecraftian | Psychological horror | Gothic / Gothic horror | Vampire film / Vampire | Werewolf film / Werewolf | Splatter / Gore | Giallo | Exploitation | Grindhouse | B movie / B-movie | Cult film | Midnight movie | Arthouse / Art film / Art house | Independent / Indie | Avant-garde / Experimental | Surrealist / Surreal | French New Wave / Nouvelle Vague | Italian neorealism / Neorealism | German Expressionism / Expressionist | Spaghetti western | Revisionist western / Acid western | Neo-western / Contemporary western | Space western | Swashbuckler / Swashbuckling | Pirate film | Sword and sandal / Peplum | Sword and sorcery | High fantasy | Dark fantasy | Urban fantasy | Fairy tale / Fairytale | Time travel | Alien invasion | First contact | Cyberpunk | Steampunk | Hard science fiction / Hard sci-fi | Military science fiction | Mecha | Tokusatsu | Anime | Stop motion / Stop-motion | Claymation | Computer animation / CGI | Live action / Live-action | Short film / Short | Feature film | Anthology film | Concert film | Dance film | Jukebox musical | Rock opera | Music film / Music video | Road movie | Prison film | Courtroom film | Boxing film | Surf film | Car chase / Car film | Ozploitation | Bollywood | Nollywood | Hong Kong action | Samurai film / Chanbara / Jidaigeki | Yakuza film | Kitchen sink drama / Kitchen sink realism | Social realism | Mumblecore | Hyperlink cinema | Docuseries | Nature documentary / Wildlife documentary | True crime | Propaganda film | Newsreel | Educational film | Psychological drama | Family drama | Sports drama | Political drama | War drama | Romantic drama | Romantic fantasy | Romantic thriller | Action comedy | Horror comedy | Comedy horror | Science fantasy | Sci-fi horror | Space horror | Monster horror | Natural horror / Animal attack | Shark film / Shark movie | Eco-horror | Disaster epic | Epic fantasy | Coming-of-age drama | High school film / High school movie | Campus film / College film | Dance movie | Fighting film | Kung fu comedy | Gun fu | Heroic bloodshed | Wire fu | Mob film | Neo-noir thriller | Tech noir | Neo-western thriller
+4+ Mondo film | Kaiju eiga | Cinéma vérité / Cinema verite | Direct cinema | Free Cinema | Dogme 95 / Dogma 95 | Cinéma du look | Third Cinema | Slow cinema | Structural film | Essay film | City symphony | Kammerspielfilm | Heimatfilm | Krimi | Poliziottesco | Euro spy | Wuxia pian | Masala film | Parallel cinema | Bushranger film | Ealing comedy | Carry On film | Telenovela | Pre-Code / Pre-Code Hollywood | Serial / Movie serial | Cliffhanger serial | Blaxploitation | Elevated horror
+
+x Netflix | Disney | Marvel | Pixar | Hollywood :: That is a studio, place or company, not a genre.
+6 Bergfilm | Mountain film :: German mountain films of the 1920s and 30s, with real climbers shot on real peaks. Leni Riefenstahl began as a Bergfilm actress.

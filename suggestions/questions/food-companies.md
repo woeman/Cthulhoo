@@ -1,0 +1,422 @@
+# Name a big food or drink company.
+
+Question id: `food-companies` · category: food · source: `data/daily-more.json`
+
+Rules: Any real food or drink maker, past or present. A famous brand that began as its own company counts too.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (389 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Nestlé — Nestlay | Nestley | Nesle
+- Coca-Cola — Coke | The Coca-Cola Company | Coca-Cola Amatil | Coca-Cola Europacific Partners
+- PepsiCo — Pepsi
+- Kellogg's — Kellogg | Kellanova | WK Kellogg | Kelogs | Kellog's
+- Arnott's — Arnott | Arnott's Biscuits | Arnots
+- Cadbury — Cadburys | Cadbery | Cadbry
+- Kraft Heinz — Kraft | Heinz | H. J. Heinz | Kraft Foods
+- Mars — Mars Incorporated | Mars Inc | Mars Wrigley
+- Unilever — Unilevar
+
+### Tier 2: common (46)
+
+- Mondelēz — Mondelez International
+- Danone — Dannon
+- General Mills
+- Ferrero — Ferrero Rocher company | Ferero
+- Hershey — Hershey's | The Hershey Company
+- Lindt — Lindt & Sprüngli
+- McCain — McCain Foods
+- Sanitarium — Sanitarium Health Food Company | Weet-Bix company
+- Goodman Fielder — Goodman Fielder Wattie's
+- George Weston Foods — Tip Top | Weston
+- Simplot — Simplot Australia | Birds Eye
+- SunRice — Ricegrowers
+- Bega — Bega Cheese | Bega Group
+- Fonterra
+- Saputo — Devondale | Murray Goulburn | Devondale Murray Goulburn
+- a2 Milk — a2 Milk Company | a2
+- Lion — Lion Nathan | Lion Dairy | Dairy Farmers
+- Patties Foods — Patties | Four'N Twenty
+- Peters — Peters Ice Cream | Froneri
+- Streets — Streets Ice Cream
+- Smith's — The Smith's Snackfood Company
+- Allen's — Allen's Lollies
+- Darrell Lea — Darrel Lea | Darell Lea
+- Bundaberg Brewed Drinks — Bundaberg | Bundy
+- Schweppes — Asahi Beverages
+- Golden Circle
+- SPC — SPC Ardmona | Shepparton Preserving Company
+- Edgell — Edgell-Birds Eye
+- Masterfoods
+- Uncle Tobys
+- Bulla — Bulla Dairy Foods
+- Inghams — Ingham
+- Steggles — Baiada
+- Tyson Foods — Tyson
+- Cargill
+- Campbell's — Campbell Soup | Campbell Soup Company
+- Kikkoman
+- Nissin — Nissin Foods
+- Haribo
+- Red Bull — Red Bull GmbH
+- Starbucks
+- Nespresso
+- Del Monte
+- Dole — Dole Food Company
+- Quaker — Quaker Oats | Quaker Oats Company
+- Frito-Lay
+
+### Tier 3: known to fans (331)
+
+- JBS — JBS Australia
+- ADM — Archer Daniels Midland
+- Bunge
+- Associated British Foods — ABF
+- Twinings
+- Conagra
+- Hormel
+- Smucker's — J.M. Smucker
+- Ajinomoto
+- Meiji
+- Morinaga
+- Lotte
+- CJ CheilJedang — CJ
+- Nongshim
+- Yakult
+- Calbee
+- Glico — Ezaki Glico
+- Wilmar — Wilmar International
+- Indofood — Indomie
+- Want Want
+- Tingyi — Master Kong
+- Mengniu
+- Yili
+- Britannia — Britannia Industries
+- Amul
+- Parle — Parle Products | Parle Agro
+- Haldiram's
+- Tata Consumer — Tata Tea | Tetley
+- Barilla
+- De Cecco
+- Lavazza
+- Illy — illycaffè
+- Dr. Oetker
+- Bahlsen
+- Storck
+- Lactalis — Président | President cheese
+- Bel — Bel Group | The Laughing Cow company
+- Bonduelle
+- Arla — Arla Foods
+- FrieslandCampina
+- Oatly
+- Monster Beverage — Monster
+- Keurig Dr Pepper — Dr Pepper Snapple | Keurig
+- Suntory — Suntory Holdings
+- Kirin
+- Asahi
+- Chiquita
+- Ocean Spray
+- Tropicana
+- Bimbo — Grupo Bimbo
+- Pillsbury
+- Post — Post Holdings | Post Consumer Brands
+- Fred Walker — Fred Walker & Co
+- MacRobertson's — MacRobertson
+- Hoadley's
+- Menz — Menz FruChocs
+- Haigh's
+- Rosella
+- IXL — Henry Jones IXL
+- Aeroplane Jelly — Aeroplane
+- Kia-Ora
+- Cottee's
+- Big Sister
+- Laucke — Laucke Flour Mills
+- Allied Mills — Allied Pinnacle
+- Manildra — Manildra Group
+- CSR — CSR Sugar | Sucrogen | Wilmar Sugar
+- Bundaberg Sugar
+- MSF Sugar
+- Mackay Sugar
+- Defiance Mills — Defiance
+- Buttercup — Buttercup Bakeries
+- Noble Rise — Mr Chen's
+- Mrs Mac's
+- Herbert Adams
+- Leggo's
+- Maggi
+- Heinz Watties — Wattie's
+- Hubbards
+- Griffin's
+- Whittaker's
+- Kapiti
+- Tasti — Tasti Products
+- Bluebird — Bluebird Foods
+- Freedom Foods — Noumi
+- Carman's
+- Brookfarm
+- Bellamy's — Bellamy's Organic
+- Rafferty's Garden
+- Bubs — Bubs Australia
+- Jalna
+- Chobani
+- Yoplait
+- Gippsland Dairy
+- Pauls — Parmalat
+- Norco
+- Brownes — Brownes Dairy
+- Harvey Fresh
+- Bannister Downs
+- Riverina Fresh
+- Barambah Organics
+- King Island Dairy
+- Tasmanian Heritage
+- Weis — Weis Frosty Fruits
+- Sara Lee — Sara Lee Australia
+- Hans — Hans Continental Smallgoods
+- Primo Smallgoods — Primo
+- Don — Don Smallgoods
+- KR Castlemaine — Castlemaine
+- Bertocchi
+- Plumrose
+- Beak & Johnston
+- Teys — Teys Australia
+- NH Foods — Nippon Ham
+- Kilcoy Pastoral
+- AACo — Australian Agricultural Company
+- Costa Group — Costa
+- Perfection Fresh
+- Mitolo
+- Oz Group
+- Tassal
+- Huon Aquaculture — Huon
+- Petuna
+- John West
+- Sirena
+- Safcol
+- Greenseas
+- Thai Union
+- Bumble Bee
+- StarKist
+- Rio Mare — Bolton Group
+- Mowi — Marine Harvest
+- Maruha Nichiro
+- Nippon Suisan — Nissui
+- Charoen Pokphand — CP Foods | CP Group
+- San Miguel — San Miguel Food
+- Universal Robina — URC
+- Monde Nissin
+- Mayora
+- Garudafood
+- Oishi
+- Orion
+- Binggrae
+- Ottogi
+- Paldo
+- Samyang
+- Uni-President — President Enterprises
+- Wahaha
+- Nongfu Spring
+- Bright Dairy
+- Feihe
+- Foshan Haitian — Haitian
+- Lee Kum Kee
+- Amoy
+- Kewpie
+- Mizkan
+- House Foods
+- S&B Foods — S&B
+- Kagome
+- Nisshin Seifun — Nisshin
+- Itoham
+- Fujiya
+- Bourbon
+- Tirol
+- Kracie
+- Marico
+- ITC — ITC Foods
+- Dabur
+- MTR Foods — MTR
+- Bikaji
+- Mother Dairy
+- Patanjali
+- Olam — Olam Food Ingredients
+- Tiger Brands
+- Pioneer Foods
+- Tongaat Hulett
+- Dangote
+- Juhayna
+- Almarai
+- Savola
+- Americana
+- Ülker
+- Pladis
+- McVitie's
+- Eti
+- Şölen
+- Torku
+- Wedel — E. Wedel
+- Orkla
+- Fazer
+- Valio
+- Marabou
+- Freia
+- Toms
+- Anthon Berg
+- Cloetta
+- Leaf
+- Perfetti Van Melle — Perfetti
+- Chupa Chups
+- Ritter Sport — Alfred Ritter
+- Lambertz
+- Katjes
+- Trolli
+- Zentis
+- Müller — Müllermilch
+- Ehrmann
+- Zott
+- Hochland
+- Emmi
+- Callebaut — Barry Callebaut
+- Valrhona
+- Côte d'Or
+- Neuhaus
+- Godiva
+- Leonidas
+- Lotus Bakeries — Lotus | Biscoff
+- Bonne Maman — Andros
+- St Michel
+- LU
+- Fleury Michon
+- Lesieur
+- Panzani
+- Herta
+- Savencia
+- Mutti
+- Cirio
+- Granarolo
+- Galbusera
+- Loacker
+- Balocco
+- Perugina
+- Novi
+- Bauli
+- Motta
+- Rummo
+- Garofalo
+- Gallo
+- Ebro Foods
+- Calvo
+- Campofrío
+- ElPozo
+- Gullón
+- Sumol + Compal — Compal
+- Tate & Lyle
+- Warburtons
+- Hovis
+- Walkers
+- Jacob's
+- Tunnock's
+- Baxters
+- Quorn
+- Bird's — Bird's Custard
+- Hartley's
+- Britvic
+- Innocent — Innocent Drinks
+- Pukka
+- Tyrrells
+- Greggs
+- Thorntons
+- Rowntree's — Rowntree
+- Fry's — J. S. Fry & Sons
+- Terry's
+- Bassett's
+- Mackintosh's — Mackintosh
+- Huntley & Palmers
+- Peek Freans
+- Crosse & Blackwell
+- Lea & Perrins
+- HP Sauce
+- Colman's
+- Hellmann's
+- Knorr
+- Ben & Jerry's
+- Wall's
+- Häagen-Dazs
+- Baskin-Robbins
+- Blue Bell
+- Breyers
+- Dreyer's — Edy's
+- Tillamook
+- Land O'Lakes
+- Dean Foods
+- Borden
+- Oscar Mayer
+- Smithfield
+- Perdue
+- Pilgrim's Pride — Pilgrim's
+- Sanderson Farms
+- Jimmy Dean
+- Hillshire — Hillshire Brands
+- Nathan's Famous — Nathan's
+- Hebrew National
+- Nabisco
+- Keebler
+- Pepperidge Farm
+- Sunshine Biscuits
+- Little Debbie — McKee Foods
+- Hostess — Hostess Brands
+- Entenmann's
+- Flowers Foods
+- Utz — Utz Brands
+- Snyder's-Lance — Snyder's of Hanover
+- Herr's
+- Wise
+- Planters
+- Blue Diamond
+- Wonderful Company — Wonderful Pistachios | POM Wonderful
+- Sun-Maid
+- Welch's
+- Mott's
+- Minute Maid
+- Snapple
+- Arizona — AriZona Beverages
+- Celestial Seasonings
+- Folgers
+- Maxwell House
+- Peet's — Peet's Coffee
+- JDE Peet's — Jacobs Douwe Egberts | Douwe Egberts
+- Tchibo
+- Melitta
+- Segafredo
+- Kimbo
+- Vittoria — Vittoria Coffee
+- Robert Timms
+- Grinders — Grinders Coffee
+- Campos — Campos Coffee
+- Bushells
+- Dilmah
+- T2 — T2 Tea
+- Madura Tea — Madura
+- Nerada
+
+### Tier 4: obscure (2)
+
+- James Stedman — Stedman-Henderson
+- Plaistowe — Plaistowe & Co
+
+### Tier 6: rare jackpots (1)
+
+- Swallow & Ariell
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Woolworths | Coles | Aldi — "those are supermarkets that sell food, not companies that mainly make it"
+- McDonald's | KFC | Subway — "fast food restaurants, not food manufacturers"

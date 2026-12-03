@@ -1,0 +1,104 @@
+id: rhymes-with-cat
+text: Name a word that rhymes with cat.
+category: language
+flavor: Cat, bat, rat. Down here every word that ends the same way swims in the same dark shoal.
+rules: Any real English word that rhymes with cat. Short phrases ending in a rhyme count too, but spelling must be exact.
+exact: true
+---
+1 Hat
+1 Bat
+1 Mat
+1 Rat
+1 Sat
+1 Fat
+1 Pat
+1 That
+1 Flat
+1 Chat
+2 Splat
+2 Brat
+2 Gnat
+2 Spat
+2 Vat
+2 Scat
+2 Slat
+2 At
+2 Drat
+2 Tat
+2 Sprat
+2 Stat
+2 Matt
+2 Nat
+2 Kat
+2 Wombat
+2 Acrobat
+2 Doormat
+2 Combat
+2 Numbat
+2 Chitchat
+2 Format
+2 Habitat
+2 Thermostat
+2 Diplomat
+2 Cravat
+2 Top hat
+2 Sun hat
+2 Hard hat
+2 Bath mat
+2 Placemat
+2 Fruit bat
+2 Cricket bat
+2 Baseball bat
+2 Muskrat
+2 Pack rat
+2 Lab rat
+2 Begat
+2 Copycat | Copy cat
+2 Tomcat | Tom cat
+2 Bobcat
+2 Wildcat
+2 Polecat
+2 Fat cat
+3 Laundromat
+3 Democrat
+3 Aristocrat
+3 Bureaucrat
+3 Technocrat
+3 Autocrat
+3 Plutocrat
+3 Photostat
+3 Rheostat
+3 Hydrostat
+3 Automat
+3 Ziggurat
+3 Ararat
+3 Concordat
+3 Dingbat
+3 Hazmat
+3 Mousemat
+3 Yoga mat
+3 Welcome mat
+3 Bowler hat
+3 Party hat
+3 Cowboy hat
+3 Rat-a-tat
+3 Pitapat | Pit-a-pat
+3 Kersplat
+3 Tit for tat
+3 Brickbat
+3 Hellcat
+3 Alley cat
+3 Scaredy-cat | Scaredy cat
+3 Fraidy-cat | Fraidy cat
+3 Bearcat
+3 Housecat
+3 Mallrat
+3 Desert rat
+3 Water rat
+3 Kangaroo rat
+3 Vampire bat
+4 Heliostat
+4 Cryostat
+6 Pussycat :: A word that rhymes by repeating cat; English has had pussycat since the 1700s, when puss was already an old pet name for a cat.
+x Cat :: That is the word itself; give one that rhymes with it.
+x Cut | Cot | Kit | Cap | Can :: That sounds close, but it does not rhyme with cat.

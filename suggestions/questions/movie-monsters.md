@@ -1,0 +1,311 @@
+# Name a famous monster from film or TV.
+
+Question id: `movie-monsters` · category: culture · source: `data/daily-more.json`
+
+Rules: Any famous monster, creature or beast from a film or TV show, by name or by how it is known. Monster-movie villains are fine too.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (279 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Godzilla — Gojira | Godzila | Godzillah
+- King Kong — Kong | King Kongg
+- Frankenstein's monster — Frankenstein | The Monster | Frankenstien | Frankenstein monster
+- Dracula — Count Dracula | Drakula
+- The Wolf Man — Werewolf
+- The Mummy — Imhotep
+- The Alien — Xenomorph | Xenomorf
+- Predator — Yautja
+- Jaws — Bruce | The shark from Jaws | Jaws shark
+- Sulley — James P. Sullivan | Sully | Mike Wazowski | Mike | Wazowski
+- The Gremlins — Gremlin | Stripe | Gizmo | Mogwai
+
+### Tier 2: common (74)
+
+- The Creature from the Black Lagoon — Gill-man | The Creature
+- The Blob
+- Mothra
+- King Ghidorah — Ghidorah
+- Rodan
+- Mechagodzilla
+- Gamera
+- The Kraken
+- Medusa
+- Cyclops
+- The Thing
+- Cloverfield monster — Clawdia | Cloverfield
+- The Demogorgon
+- Vecna — Henry Creel | One | Mind Flayer
+- Pennywise — It | Pennywise the Dancing Clown | Pennywise the clown
+- Slimer — Stay Puft Marshmallow Man | Stay Puft | Marshmallow Man
+- The Babadook — Mister Babadook
+- Chucky — Charles Lee Ray | Chuckie
+- M3GAN — Megan
+- The Invisible Man
+- The Phantom of the Opera — Phantom | Erik
+- Nosferatu — Count Orlok | Orlok
+- Dementors — Dementor
+- Basilisk
+- Aragog — Acromantula
+- Shelob
+- Balrog — Durin's Bane
+- Gollum — Sméagol
+- Smaug
+- Rancor
+- Sarlacc — Sarlacc pit
+- Wampa
+- Jabba the Hutt — Jabba
+- Graboid — Graboids | Tremors worm | Tremors
+- Sandworm — Sandworms | Shai-Hulud
+- Tyrannosaurus rex — T. rex | Rexy
+- Indominus rex — Indominus
+- Velociraptor — Raptors | Raptor | Blue
+- The Gruffalo
+- Wild Things — Carol | KW
+- Shrek
+- Cookie Monster
+- Grover
+- Oscar the Grouch — Oscar
+- Randall — Randall Boggs
+- Monster from Monster House — Monster House | Nebbercracker's house
+- Frankenweenie — Sparky
+- Oogie Boogie
+- Beetlejuice — Betelgeuse
+- The Headless Horseman
+- Venom
+- Davy Jones
+- Chernabog
+- Monstro — Monstro the whale
+- Jabberwocky — Jabberwock
+- Bandersnatch
+- The Hulk
+- Jack Skellington
+- Pumpkin King
+- Kaiju — Kaijus
+- Knifehead — Leatherback | Otachi | Slattern | Pacific Rim kaiju
+- Zilla
+- Anguirus
+- Biollante
+- Destoroyah
+- Shin Godzilla
+- Kong's Skullcrawlers — Skullcrawlers | Skull Crawler
+- Kumonga
+- Megalon
+- Hedorah — Smog Monster
+- Space Godzilla
+- Minilla — Minya
+- Ultraman monsters — Baltan | Alien Baltan
+- Daimajin
+
+### Tier 3: known to fans (159)
+
+- Gozer
+- Vigo — Vigo the Carpathian
+- Zuul
+- Gatekeeper
+- Keymaster
+- Mr Hyde — Dr Jekyll and Mr Hyde
+- The Fly — Brundlefly
+- The Hunchback — Quasimodo
+- The Bride of Frankenstein
+- Igor
+- Ymir — 20 Million Miles to Earth creature
+- The Beast from 20,000 Fathoms
+- It Came from Beneath the Sea octopus — Giant octopus
+- Them! ants — Giant ants
+- Tarantula
+- The Deadly Mantis
+- Gorgo
+- Reptilicus
+- Yongary
+- Pulgasari
+- The Host monster — Gwoemul
+- The Tingler
+- The Monolith Monsters
+- Q — Quetzalcoatl from Q
+- Ray Harryhausen skeletons — Skeleton warriors
+- Talos
+- Hydra
+- Harpies
+- Calibos
+- Ro-Man
+- Robot Monster
+- Mars Attacks Martians — Martians
+- The Martian war machines — Tripods
+- Triffids
+- The Pod people
+- Body snatchers
+- The Wendigo
+- Pumpkinhead
+- Critters — Crites
+- Ghoulies
+- Munchies
+- Hobgoblins
+- Audrey II — Audrey Two
+- Killer Klowns — Killer Klowns from Outer Space
+- Killer tomatoes — Attack of the Killer Tomatoes
+- Sharknado
+- Megalodon — The Meg
+- Mega Shark
+- Piranha — Piranhas
+- Lake Placid crocodile
+- Anaconda
+- Arachnophobia spiders
+- Eight Legged Freaks
+- Mimic bugs — Judas Breed
+- Starship Troopers bugs — Arachnids
+- Bugs from Starship Troopers
+- Facehugger — Chestburster
+- Alien Queen — Xenomorph Queen
+- Engineers
+- Deacon
+- Neomorph
+- The Ring girl — Samara | Sadako
+- Kayako — The Grudge
+- Annabelle
+- Valak — The Nun
+- Slender Man
+- The Tall Man
+- The Shape of Water creature — Amphibian Man | The Asset
+- Pan's Labyrinth Faun — The Faun
+- Pale Man
+- Hellboy
+- Abe Sapien
+- Krampus
+- The Grinch
+- Large Marge
+- Dianoga
+- Exogorth — Space slug
+- Reek
+- Acklay
+- Nexu
+- Zillo Beast
+- Mynock
+- Sando aqua monster
+- Opee sea killer
+- Rathtar — Rathtars
+- Mudhorn
+- Krayt dragon
+- Mothman
+- Bigfoot
+- Harry and the Hendersons — Harry
+- Yeti — Abominable Snowman | Bumble
+- Bumble the Abominable Snow Monster
+- Krang
+- Rocksteady — Bebop | Bebop and Rocksteady
+- Godzooky
+- Stitch
+- Chupacabra
+- The Langoliers
+- Langolier
+- The Mist creatures — The Mist
+- Lovecraft's Cthulhu — Cthulhu
+- Dagon
+- The Deep Ones
+- Shoggoth
+- Leviathan
+- The Abyss aliens — NTIs
+- The Thing from Another World
+- It Follows entity
+- The Entity
+- Cujo
+- Zombie — Zombies
+- Walkers
+- Clickers
+- Ghouls
+- Vampires
+- Count von Count — The Count
+- Herman Munster — The Munsters
+- Lurch
+- Cousin Itt
+- Grandpa Munster
+- Eddie Munster
+- Lily Munster
+- Mavis — Mavis Dracula
+- Drac — Count Dracula from Hotel Transylvania
+- Murray the Mummy
+- Wayne the werewolf
+- Griffin the invisible man
+- Blobby
+- Waternoose — Henry J. Waternoose
+- Fungus
+- Roz
+- Celia Mae
+- George Sanderson
+- Art
+- Squishy
+- Terri and Terry
+- Don Carlton
+- Johnny Worthington
+- Dean Hardscrabble
+- Bob the blob — B.O.B.
+- Insectosaurus
+- Dr Cockroach
+- The Missing Link
+- Ginormica
+- Ickis — Krumm | Oblina
+- Aaahh!!! Real Monsters
+- Boogeyman — Bogeyman
+- The Gruffalo's Child
+- Fizzgig
+- Skeksis
+- Garthim
+- Mystics — urRu
+- Ludo
+- The Firey — Fireys
+- Goblin King — Jareth
+- The Nothing — Gmork
+- Rockbiter
+- Morla
+- Snuffleupagus — Mr Snuffleupagus
+
+### Tier 4: obscure (34)
+
+- Desghidorah
+- Battra
+- Orga
+- Megaguirus
+- Kiryu
+- Titanosaurus
+- Gabara
+- Ebirah
+- Kamacuras
+- Varan
+- Baragon
+- Gezora
+- Ganimes
+- Kameba
+- Guiron
+- Gyaos
+- Jiger
+- Zigra
+- Viras
+- Barugon
+- Legion
+- Iris
+- Gigan
+- Manda
+- Maguma
+- Dogora
+- Ookondoru
+- Gorosaurus
+- King Caesar
+- Moguera
+- Yog
+- Muto — MUTOs
+- Shimo
+- Skar King
+
+### Tier 6: rare jackpots (1)
+
+- Rhedosaurus
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Dinosaur | Shark | Spider | Robot — "A kind of creature, not a named monster. Which one?"

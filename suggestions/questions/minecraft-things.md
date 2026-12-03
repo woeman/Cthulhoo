@@ -1,0 +1,354 @@
+# Name a mob, block or item in Minecraft.
+
+Question id: `minecraft-things` · category: culture · source: `data/daily-more.json`
+
+Rules: Any mob, block, item, tool, food, biome or structure that appears in Minecraft, by its in-game name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (321 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Creeper — Creepers | Creaper | Creepa
+- Zombie — Zombies | Zombe
+- Skeleton — Skeletons | Skelaton | Skeleton archer
+- Enderman — Endermen | Endaman
+- Diamond — Diamonds | Diamond ore | Diamond block | Daimond
+- Pig — Pigs
+- Cow — Cows | Mooshroom
+- Sword — Diamond sword | Iron sword | Wooden sword | Stone sword | Netherite sword | Gold sword | Golden sword
+- Pickaxe — Diamond pickaxe | Pick | Iron pickaxe | Pickax
+- Steve — Alex
+- Ender Dragon — Dragon
+- TNT — Dynamite
+
+### Tier 2: common (106)
+
+- Spider — Spiders | Cave spider
+- Villager — Villagers | Librarian | Farmer villager
+- Iron Golem — Golem
+- Snow Golem — Snowman
+- Wither — Wither boss
+- Wither Skeleton
+- Ghast — Ghasts | Happy Ghast
+- Blaze — Blazes | Blaze rod | Blaze powder
+- Slime — Slimes | Slime ball | Slime block
+- Magma Cube — Lava slime
+- Witch — Witches
+- Pillager — Pillagers | Illager | Illagers
+- Ravager
+- Evoker — Vex | Vindicator
+- Phantom — Phantoms
+- Drowned — Drowned zombie
+- Guardian — Elder Guardian | Guardians
+- Shulker — Shulker box | Shulkers
+- Warden
+- Piglin — Piglins | Zombified Piglin | Zombie pigman | Pigman | Piglin Brute
+- Hoglin — Zoglin
+- Strider
+- Axolotl — Axolotls | Axolotyl
+- Allay
+- Sniffer
+- Wolf — Wolves | Dog | Tamed wolf
+- Cat — Ocelot | Cats
+- Horse — Donkey | Mule | Horses | Skeleton horse | Zombie horse
+- Chicken — Chickens | Egg | Eggs
+- Sheep — Wool | Sheeps
+- Bee — Bees | Beehive | Bee nest | Honey | Honeycomb | Honey block
+- Fox — Foxes
+- Panda — Pandas
+- Parrot — Parrots
+- Llama — Trader llama | Llamas
+- Goat — Goats | Goat horn
+- Frog — Frogs | Tadpole | Froglight
+- Turtle — Turtles | Turtle shell | Scute | Turtle egg
+- Dolphin — Dolphins
+- Squid — Glow squid | Ink sac | Glow ink sac
+- Fish — Cod | Salmon | Pufferfish | Tropical fish
+- Bat — Bats
+- Rabbit — Bunny | Rabbits | Killer bunny
+- Polar bear
+- Armadillo — Armadillo scute
+- Camel
+- Breeze — Wind charge
+- Creaking — Creaking heart
+- Wandering trader — Trader
+- Silverfish — Endermite
+- Stray — Husk | Bogged
+- Netherite — Netherite ingot | Ancient debris | Netherite scrap
+- Iron — Iron ingot | Iron ore | Iron block
+- Gold — Gold ingot | Gold ore | Gold block | Gold nugget
+- Coal — Coal ore | Charcoal
+- Emerald — Emeralds | Emerald ore
+- Redstone — Redstone dust | Redstone torch | Redstone ore
+- Lapis lazuli — Lapis | Lapis ore
+- Copper — Copper ingot | Copper ore | Copper block | Oxidized copper
+- Obsidian — Crying obsidian
+- Bedrock
+- Dirt — Grass block | Grass | Coarse dirt | Podzol | Mycelium
+- Stone — Cobblestone | Cobble | Mossy cobblestone | Smooth stone
+- Wood — Oak log | Log | Planks | Wood planks | Oak planks | Spruce | Birch | Jungle wood | Acacia | Dark oak | Mangrove | Cherry | Pale oak | Bamboo
+- Sand — Sandstone | Red sand | Gravel
+- Glass — Glass pane | Stained glass
+- Crafting table — Workbench | Crafting bench
+- Furnace — Blast furnace | Smoker
+- Chest — Ender chest | Trapped chest | Barrel
+- Bed — Beds
+- Torch — Torches | Soul torch | Lantern
+- Door — Trapdoor | Iron door | Fence | Gate | Fence gate
+- Bow — Arrow | Arrows | Crossbow
+- Trident
+- Shield
+- Axe — Diamond axe
+- Shovel — Spade
+- Hoe — Diamond hoe
+- Armour — Armor | Helmet | Chestplate | Leggings | Boots | Diamond armour | Diamond armor | Netherite armour
+- Elytra — Wings
+- Ender pearl — Eye of Ender
+- Nether portal — Portal | End portal | Nether
+- Bucket — Water bucket | Lava bucket | Milk bucket
+- Lava — Water
+- Apple — Golden apple | Enchanted golden apple | Notch apple
+- Bread — Wheat | Seeds | Wheat seeds
+- Steak — Cooked beef | Porkchop | Raw beef | Cooked chicken | Mutton
+- Carrot — Golden carrot | Potato | Baked potato | Poisonous potato | Beetroot
+- Cake — Cookie | Pumpkin pie
+- Melon — Melon slice | Pumpkin | Jack o'lantern | Carved pumpkin
+- Sugar cane — Sugar | Paper | Book | Bookshelf
+- Enchanting table — Enchantment table | Enchanted book
+- Anvil — Grindstone | Smithing table
+- Brewing stand — Potion | Potions | Splash potion | Cauldron
+- Map — Compass | Clock | Recovery compass
+- Minecart — Rail | Rails | Powered rail
+- Boat — Raft
+- Saddle
+- Lead — Name tag
+- Fishing rod
+- Flint and steel — Fire charge | Fire
+- Totem of Undying — Totem
+- Beacon
+- Note block — Jukebox | Music disc
+- Piston — Sticky piston | Observer | Hopper | Dispenser | Dropper | Lever | Button | Pressure plate | Repeater | Comparator
+- Spawner — Monster spawner | Trial spawner
+
+### Tier 3: known to fans (181)
+
+- Netherrack
+- Soul sand
+- Soul soil
+- Glowstone
+- Nether quartz — Quartz
+- Nether bricks
+- Magma block
+- Basalt
+- Blackstone
+- Gilded blackstone
+- Crimson nylium — Warped nylium
+- Crimson fungus — Warped fungus
+- Shroomlight
+- Nether wart — Nether wart block
+- Warped wart block
+- Weeping vines — Twisting vines
+- End stone
+- Purpur — Purpur block
+- Chorus fruit — Chorus plant | Chorus flower
+- Dragon egg
+- Dragon's breath — Dragon breath
+- End crystal — Ender crystal
+- End rod
+- End gateway
+- Shulker shell
+- Deepslate — Cobbled deepslate
+- Tuff
+- Calcite
+- Dripstone — Pointed dripstone
+- Amethyst — Amethyst shard | Amethyst geode | Budding amethyst
+- Sculk — Sculk sensor | Sculk shrieker | Sculk catalyst | Sculk vein
+- Echo shard
+- Disc fragment
+- Moss — Moss block | Moss carpet
+- Azalea — Flowering azalea
+- Glow berries
+- Glow lichen
+- Spore blossom
+- Dripleaf — Big dripleaf | Small dripleaf
+- Hanging roots
+- Rooted dirt
+- Mud — Packed mud | Mud bricks
+- Mangrove roots
+- Frogspawn
+- Clay — Clay ball
+- Terracotta — Glazed terracotta
+- Concrete — Concrete powder
+- Brick — Bricks
+- Granite — Diorite | Andesite
+- Prismarine — Prismarine shard | Prismarine crystals | Sea lantern
+- Sponge — Wet sponge
+- Coral — Coral block | Coral fan
+- Kelp — Dried kelp | Dried kelp block
+- Seagrass — Sea pickle
+- Heart of the Sea
+- Conduit
+- Nautilus shell
+- Ice — Packed ice | Blue ice | Frosted ice
+- Snow — Snow block | Powder snow | Snowball
+- Cactus
+- Dead bush
+- Lily pad
+- Vines — Vine
+- Leaves — Oak leaves
+- Sapling
+- Flower — Poppy | Dandelion | Cornflower | Allium | Azure bluet | Blue orchid | Oxeye daisy | Tulip | Lily of the valley | Wither rose | Sunflower | Lilac | Peony | Rose bush | Torchflower | Pitcher plant
+- Mushroom — Red mushroom | Brown mushroom | Mushroom stew | Suspicious stew
+- Bone — Bone meal | Bone block
+- Rotten flesh
+- String — Cobweb
+- Gunpowder
+- Feather
+- Leather
+- Rabbit hide — Rabbit's foot
+- Spider eye — Fermented spider eye
+- Phantom membrane
+- Ghast tear
+- Magma cream
+- Glistering melon — Glistering melon slice
+- Experience — XP | Experience orb | Bottle o' enchanting
+- Firework rocket — Fireworks | Firework star
+- Banner — Shield banner
+- Armour stand — Armor stand
+- Item frame — Glow item frame
+- Painting
+- Sign — Hanging sign
+- Lectern
+- Loom
+- Cartography table
+- Fletching table
+- Stonecutter
+- Composter
+- Campfire — Soul campfire
+- Bell
+- Scaffolding
+- Ladder
+- Chain
+- Lightning rod
+- Target block
+- Daylight detector
+- Tripwire hook — Tripwire
+- Slime piston
+- Crafter
+- Trial key — Ominous trial key | Vault
+- Heavy core — Mace
+- Wolf armour — Wolf armor
+- Horse armour — Horse armor
+- Turtle helmet
+- Spyglass
+- Bundle
+- Brush
+- Suspicious sand — Suspicious gravel
+- Pottery sherd — Decorated pot
+- Armour trim — Armor trim | Smithing template
+- Pigstep
+- Command block
+- Structure block
+- Barrier — Barrier block
+- Light block
+- Debug stick
+- Knowledge book
+- Spawn egg
+- Village
+- Desert temple — Desert pyramid
+- Jungle temple
+- Ocean monument
+- Woodland mansion — Mansion
+- Stronghold
+- Nether fortress — Fortress
+- Bastion — Bastion remnant
+- End city — End ship
+- Ancient city
+- Trail ruins
+- Trial chambers
+- Mineshaft — Abandoned mineshaft
+- Dungeon
+- Shipwreck
+- Ocean ruins
+- Buried treasure
+- Pillager outpost
+- Igloo
+- Ruined portal
+- Witch hut — Swamp hut
+- Desert well
+- Fossil
+- Geode
+- Plains
+- Forest
+- Desert
+- Jungle
+- Taiga
+- Savanna
+- Badlands — Mesa
+- Swamp — Mangrove swamp
+- Ocean — Deep ocean | Warm ocean | Frozen ocean
+- Mushroom fields — Mushroom island
+- Snowy tundra — Snowy plains
+- Ice spikes
+- Dark forest
+- Cherry grove
+- Lush caves
+- Dripstone caves
+- Deep dark
+- Pale garden
+- Meadow
+- Mountains — Jagged peaks | Frozen peaks | Stony peaks
+- Nether wastes
+- Crimson forest
+- Warped forest
+- Soul sand valley
+- Basalt deltas
+- The End
+- Overworld
+- Zombie villager
+- Chicken jockey — Spider jockey
+- Baby zombie
+- Charged creeper
+- Illusioner
+- Giant
+- Brown mooshroom
+- Tropical fish bucket — Axolotl bucket | Bucket of fish
+
+### Tier 4: obscure (21)
+
+- Command block minecart
+- Jigsaw block
+- Structure void
+- Lingering potion
+- Tipped arrow — Spectral arrow
+- Mojang banner pattern — Banner pattern
+- Popped chorus fruit
+- Ender dragon head — Dragon head
+- Piglin head
+- Creeper head — Zombie head | Skeleton skull | Wither skeleton skull | Mob head
+- Player head
+- Calibrated sculk sensor
+- Reinforced deepslate
+- Infested stone — Infested block
+- Spawner minecart
+- Agent
+- NPC
+- Allow block — Deny block | Border block
+- Ominous banner
+- Ominous bottle
+- Breeze rod
+
+### Tier 6: rare jackpots (1)
+
+- Petrified oak slab
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Herobrine — "A creepypasta legend, never actually in the game. Mojang still jokes it was removed."
+- Roblox | Fortnite | Terraria | Mario | Pokémon — "That is a different game, diver."

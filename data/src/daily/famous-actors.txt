@@ -1,0 +1,138 @@
+id: famous-actors
+text: Name a famous film actor or actress.
+category: culture
+flavor: The projector flickers on the seabed and the stars of old films watch from the dark. They never blink.
+rules: Any famous screen actor or actress, past or present, by surname or full name. Stage names and well-known nicknames count.
+---
+1 Tom Hanks | Hanks | Tom Hank
+1 Leonardo DiCaprio | DiCaprio | Leo DiCaprio | Leonardo Di Caprio | Leonardo Dicaprio | Leo Dicaprio | Leonardo DeCaprio
+1 Meryl Streep | Streep | Meryl Strep | Merryl Streep
+1 Brad Pitt | Pitt
+1 Tom Cruise | Cruise | Tom Cruse
+1 Will Smith | The Fresh Prince
+1 Nicole Kidman | Kidman | Nicole Kiddman
+1 Hugh Jackman | Jackman | Hugh Jackmann
+1 Margot Robbie | Robbie | Margot Robby | Margo Robbie
+1 Chris Hemsworth | Hemsworth | Chris Hemsworh
+1 Marilyn Monroe | Monroe | Marilyn Monro | Marylin Monroe
+1 Audrey Hepburn | Audrey Hepbern
+2 Cate Blanchett | Blanchett | Kate Blanchett | Cate Blanchet
+2 Russell Crowe | Crowe | Russel Crowe
+2 Heath Ledger | Ledger
+2 Mel Gibson | Gibson
+2 Geoffrey Rush | Rush | Geoffrey Rusch
+2 Naomi Watts | Watts
+2 Toni Collette | Collette | Tony Collette
+2 Rose Byrne | Byrne
+2 Liam Hemsworth
+2 Eric Bana | Bana
+2 Guy Pearce | Pearce
+2 Joel Edgerton | Edgerton
+2 Jacob Elordi | Elordi
+2 Paul Hogan | Hoges | Crocodile Dundee
+2 Rebel Wilson
+2 Sam Neill | Sam Neil
+2 Johnny Depp | Depp | Jonny Depp
+2 Denzel Washington | Denzel
+2 Morgan Freeman | Freeman
+2 Robert De Niro | De Niro | Robert Deniro | Bobby De Niro
+2 Al Pacino | Pacino
+2 Jack Nicholson | Nicholson | Jack Nicolson
+2 Harrison Ford | Ford
+2 Robert Downey Jr | Robert Downey Jr. | RDJ | Robert Downey Junior | Downey
+2 Scarlett Johansson | Johansson | ScarJo | Scarlet Johansson | Scarlett Johanson
+2 Jennifer Lawrence | J-Law | JLaw | Jennifer Laurence
+2 Julia Roberts | Roberts
+2 Sandra Bullock | Bullock | Sandra Bulloch
+2 Angelina Jolie | Jolie | Angelina Jolee
+2 Emma Watson | Watson
+2 Emma Stone | Stone
+2 Natalie Portman | Portman
+2 Anne Hathaway | Hathaway | Ann Hathaway
+2 Keanu Reeves | Reeves | Keanu Reaves
+2 Dwayne Johnson | The Rock | Dwayne The Rock Johnson | Dwayne Jonson
+2 Jim Carrey | Carrey | Jim Carey
+2 Robin Williams
+2 Matt Damon | Damon
+2 Ryan Reynolds | Reynolds | Ryan Renolds
+2 Ryan Gosling | Gosling
+2 Zendaya | Zendaya Coleman
+2 Timothée Chalamet | Timothee Chalamet | Chalamet | Timmy Chalamet | Timothy Chalamet
+2 Tom Holland | Holland
+2 Chris Evans
+2 Chris Pratt | Pratt
+2 Samuel L. Jackson | Samuel L Jackson | Sam Jackson | Samuel Jackson
+2 Arnold Schwarzenegger | Schwarzenegger | Arnie | Arnold Schwarzeneger | Arnold Schwarzenneger | Schwarzenager
+2 Sylvester Stallone | Stallone | Sly Stallone | Sylvester Stalone
+2 Bruce Willis | Willis
+2 Jackie Chan | Chan
+2 Bruce Lee
+2 Charlie Chaplin | Chaplin | Charles Chaplin
+2 Humphrey Bogart | Bogart | Bogie
+2 Cary Grant | Grant | Carey Grant
+2 James Dean | Dean
+2 Marlon Brando | Brando
+2 Clint Eastwood | Eastwood
+2 John Wayne | The Duke
+2 Elizabeth Taylor | Liz Taylor
+2 Grace Kelly
+2 Judy Garland | Garland
+2 Shirley Temple
+2 Julie Andrews
+2 Katharine Hepburn | Katherine Hepburn
+2 Bette Davis
+2 Ingrid Bergman | Bergman
+2 Sean Connery | Connery | Sean Conery
+2 Daniel Craig | Craig
+2 Daniel Radcliffe | Radcliffe | Daniel Radcliff
+2 Benedict Cumberbatch | Cumberbatch | Benedict Cumberbach
+2 Tom Hiddleston | Hiddleston
+2 Kate Winslet | Winslet | Kate Winslett
+2 Keira Knightley | Knightley | Kiera Knightley | Keira Knightly
+2 Judi Dench | Dame Judi Dench | Judy Dench
+2 Helen Mirren | Dame Helen Mirren
+2 Maggie Smith | Dame Maggie Smith
+2 Ian McKellen | Sir Ian McKellen | McKellen | Ian McKellan
+2 Anthony Hopkins | Sir Anthony Hopkins | Hopkins
+2 Michael Caine | Sir Michael Caine | Caine
+2 Hugh Grant
+2 Colin Firth | Firth
+2 Gary Oldman | Oldman
+2 Christian Bale | Bale
+2 Cillian Murphy | Murphy | Killian Murphy
+2 Florence Pugh | Pugh
+2 Viola Davis
+2 Halle Berry | Hallie Berry
+2 Whoopi Goldberg | Whoopi
+2 Eddie Murphy
+2 Owen Wilson
+2 Ben Stiller | Stiller
+2 Adam Sandler | Sandler
+2 Jack Black
+2 Michelle Yeoh | Yeoh
+2 Gal Gadot | Gadot
+2 Penélope Cruz | Penelope Cruz | Cruz
+2 Antonio Banderas | Banderas
+2 Javier Bardem | Bardem
+2 Salma Hayek | Hayek
+2 Pedro Pascal | Pascal
+2 Oscar Isaac
+2 Jennifer Aniston | Aniston | Jen Aniston | Jennifer Anniston
+2 Reese Witherspoon | Witherspoon
+2 Cameron Diaz | Diaz
+2 Drew Barrymore | Barrymore
+2 Jodie Foster | Jody Foster
+2 Sigourney Weaver | Weaver
+2 Tilda Swinton | Swinton
+2 Saoirse Ronan | Ronan | Sersha Ronan
+2 Sydney Sweeney | Sweeney
+2 Jamie Lee Curtis
+2 Joaquin Phoenix | Phoenix
+2 Matthew McConaughey | McConaughey | Matthew McConaughy | Mathew McConaughey
+2 George Clooney | Clooney
+2 Mark Wahlberg | Wahlberg | Marky Mark
+2 Steve Carell | Carell | Steve Carrell
+3+ Mia Wasikowska | Abbie Cornish | Yvonne Strahovski | Isla Fisher | Teresa Palmer | Elizabeth Debicki | Simon Baker | Anthony LaPaglia | Jack Thompson | Bryan Brown | Judy Davis | Jacki Weaver | Barry Otto | Ben Mendelsohn | Rachel Griffiths | Noah Taylor | Hugo Weaving | Bill Hunter | Chips Rafferty | Errol Flynn | Peter Finch | Rod Taylor | Leo McKern | Mia Farrow | Olivia Newton-John | Deborah Mailman | David Gulpilil / Gulpilil | Ernie Dingo | Aaron Pedersen | Miranda Otto | Sarah Snook | Kodi Smit-McPhee | Thomas Brodie-Sangster | Angourie Rice | Jai Courtney | Sam Worthington | Ryan Kwanten | Dev Patel | Riz Ahmed | Idris Elba | Daniel Kaluuya | Chiwetel Ejiofor | John Boyega | Letitia Wright | Lupita Nyong'o | Chadwick Boseman | Michael B. Jordan / Michael B Jordan | Mahershala Ali | Forest Whitaker | Jamie Foxx | Don Cheadle | Laurence Fishburne | Wesley Snipes | Sidney Poitier | James Earl Jones | Danny Glover | Octavia Spencer | Taraji P. Henson | Angela Bassett | Regina King | Zoe Saldaña / Zoe Saldana | Ke Huy Quan | Awkwafina | Constance Wu | Simu Liu | Henry Golding | Lucy Liu | Sandra Oh | Steven Yeun | Song Kang-ho | Gong Li | Zhang Ziyi | Chow Yun-fat | Jet Li | Donnie Yen | Tony Leung | Maggie Cheung | Ken Watanabe | Toshiro Mifune | Hiroyuki Sanada | Rinko Kikuchi | Amitabh Bachchan | Shah Rukh Khan / SRK | Aamir Khan | Salman Khan | Priyanka Chopra | Deepika Padukone | Aishwarya Rai | Irrfan Khan | Hrithik Roshan | Gérard Depardieu / Gerard Depardieu | Catherine Deneuve | Brigitte Bardot | Juliette Binoche | Marion Cotillard | Audrey Tautou | Léa Seydoux / Lea Seydoux | Jean Dujardin | Omar Sy | Isabelle Huppert | Alain Delon | Jean-Paul Belmondo | Sophia Loren | Marcello Mastroianni | Roberto Benigni | Monica Bellucci | Mads Mikkelsen | Alicia Vikander | Max von Sydow | Greta Garbo | Marlene Dietrich | Christoph Waltz | Diane Kruger | Daniel Brühl / Daniel Bruhl | Liv Ullmann | Ricardo Darín | Gael García Bernal / Gael Garcia Bernal | Diego Luna | Ana de Armas | Sofía Vergara / Sofia Vergara | Rita Moreno | Anthony Quinn | Omar Sharif | Rami Malek | Peter O'Toole | Richard Burton | Laurence Olivier / Olivier | Alec Guinness | John Gielgud | Vivien Leigh | Julie Christie | Vanessa Redgrave | Emma Thompson | Kenneth Branagh | Ralph Fiennes | Liam Neeson | Pierce Brosnan | Roger Moore | Timothy Dalton | George Lazenby | Jude Law | Ewan McGregor | Orlando Bloom | Eddie Redmayne | Andrew Garfield | Tom Hardy | Henry Cavill | Robert Pattinson / RPatz | Kristen Stewart | Taylor Lautner | Millie Bobby Brown | Finn Wolfhard | Jenna Ortega | Hailee Steinfeld | Anya Taylor-Joy | Austin Butler | Paul Mescal | Barry Keoghan | Colin Farrell | Brendan Gleeson | Michael Fassbender | Jessica Chastain | Amy Adams | Charlize Theron | Halle Bailey | Rachel Zegler | Lily James | Felicity Jones | Carey Mulligan | Emily Blunt | Rachel Weisz | Olivia Colman | Gemma Arterton | Rosamund Pike | Helena Bonham Carter | Alan Rickman | Richard Harris | Michael Gambon | Robbie Coltrane | Rupert Grint | Tom Felton | Bonnie Wright | Evanna Lynch | Warwick Davis | Andy Serkis | Elijah Wood | Viggo Mortensen | Sean Astin | Sean Bean | Billy Boyd | Dominic Monaghan | Mark Hamill | Carrie Fisher | Adam Driver | Daisy Ridley | John Travolta | Nicolas Cage | Kevin Costner | Kevin Bacon | Kevin Spacey | Tommy Lee Jones | Dustin Hoffman | Robert Redford | Paul Newman | Steve McQueen | Gene Hackman | Gene Wilder | Mel Brooks | Danny DeVito | Michael Douglas | Kirk Douglas | Burt Reynolds | Jeff Bridges | Woody Harrelson | Ed Harris | Willem Dafoe | Christopher Walken | Christopher Lee | Peter Cushing | Boris Karloff | Bela Lugosi | Vincent Price | Lon Chaney | Fred Astaire | Ginger Rogers | Gene Kelly | Frank Sinatra | Bing Crosby | Bob Hope | Doris Day | Rita Hayworth | Lauren Bacall | Joan Crawford | Ava Gardner | Natalie Wood | Kim Novak | Jimmy Stewart / James Stewart | Gregory Peck | Henry Fonda | Jane Fonda | Spencer Tracy | Clark Gable | Buster Keaton | Harold Lloyd | Stan Laurel | Oliver Hardy | Groucho Marx | Mary Pickford | Lillian Gish | Rudolph Valentino | Douglas Fairbanks | Louise Brooks | Clara Bow | Anna May Wong | Hattie McDaniel | Dorothy Dandridge | Paul Robeson | Sean Penn | Philip Seymour Hoffman | Edward Norton | Jake Gyllenhaal | Maggie Gyllenhaal | Tobey Maguire | Kirsten Dunst | Andrew McCarthy | Molly Ringwald | Michael J. Fox / Michael J Fox | Christopher Lloyd | Macaulay Culkin | Mila Kunis | Seth Rogen | Jonah Hill | Paul Rudd | Will Ferrell | Melissa McCarthy | Kristen Wiig | Tina Fey | Amy Poehler | Bill Murray | Dan Aykroyd | Harold Ramis | Chevy Chase | John Candy | Rick Moranis | Steve Martin | Martin Short | Leslie Nielsen | Mike Myers | Dana Carvey | Chris Farley | Eddie Izzard | Rowan Atkinson / Mr Bean | Simon Pegg | Nick Frost | Martin Freeman | Glenn Close | Susan Sarandon | Geena Davis | Holly Hunter | Frances McDormand | Kathy Bates | Sissy Spacek | Diane Keaton | Goldie Hawn | Kate Hudson | Michelle Pfeiffer | Demi Moore | Sharon Stone | Meg Ryan | Winona Ryder | Gwyneth Paltrow | Uma Thurman | Lucy Lawless | Karl Urban | Taika Waititi | Kylie Minogue | Ariana Grande | Hulk Hogan | Dean Martin | Cliff Curtis | Keisha Castle-Hughes | Anna Paquin | Thandiwe Newton | Naomie Harris | Gugu Mbatha-Raw | Cynthia Erivo | Jason Momoa | Jason Statham | Vin Diesel | Michelle Rodriguez | Paul Walker | John Cena | Dave Bautista | Chuck Norris | Jean-Claude Van Damme | Steven Seagal | Dolph Lundgren
+4+ Conrad Veidt | Emil Jannings | Peter Lorre | Sessue Hayakawa | Theda Bara | Pola Negri | Asta Nielsen | Ivan Mosjoukine | Raj Kapoor | Nargis | Madhubala | Dilip Kumar | Sivaji Ganesan | Rajinikanth | Kamal Haasan | Mohanlal | Mammootty | Setsuko Hara | Takashi Shimura | Machiko Kyō | Brandon Lee | Charles Tingwell | Ruth Cracknell | Frank Thring | Ray Barrett | John Meillon | Gordon Chater
+x Steven Spielberg | Christopher Nolan | Alfred Hitchcock | Quentin Tarantino :: A director, not an actor. They stay behind the camera.
+6 Max Schreck :: Played the vampire Count Orlok in Nosferatu, 1922. Rumours that he really was a vampire later inspired the film Shadow of the Vampire.

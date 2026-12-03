@@ -1,0 +1,351 @@
+# Name a word you could use instead of "said".
+
+Question id: `words-for-said` · category: language · source: `data/daily-more.json`
+
+Rules: Any verb for speaking that could replace "said" in a story, in any tense, like "whispered" or "asked".
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (314 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Shouted — Shout | Shouts | Shouting | Shoutted
+- Whispered — Whisper | Whispers | Whispering | Wispered | Whisperd
+- Yelled — Yell | Yells | Yelling | Yeled
+- Asked — Ask | Asks | Asking | Askd
+- Replied — Reply | Replies | Replying | Replyed
+- Screamed — Scream | Screams | Screaming | Screemed
+- Answered — Answer | Answers | Answering | Ansered
+- Cried — Cry | Cries | Crying
+- Exclaimed — Exclaim | Exclaims | Exclaiming | Exclamed | Exclaimd
+- Told — Tell | Tells | Telling
+
+### Tier 2: common (102)
+
+- Muttered — Mutter | Mutters | Muttering | Mutterd
+- Mumbled — Mumble | Mumbles | Mumbling
+- Murmured — Murmur | Murmurs | Murmuring | Murmered
+- Called — Call | Calls | Calling | Called out
+- Begged — Beg | Begs | Begging
+- Pleaded — Plead | Pleads | Pleading | Pled
+- Explained — Explain | Explains | Explaining | Explaned
+- Stated — State | States | Stating
+- Declared — Declare | Declares | Declaring
+- Announced — Announce | Announces | Announcing
+- Added — Add | Adds | Adding
+- Responded — Respond | Responds | Responding
+- Commented — Comment | Comments | Commenting
+- Remarked — Remark | Remarks | Remarking
+- Mentioned — Mention | Mentions | Mentioning
+- Suggested — Suggest | Suggests | Suggesting | Sugested
+- Demanded — Demand | Demands | Demanding
+- Ordered — Order | Orders | Ordering
+- Commanded — Command | Commands | Commanding
+- Insisted — Insist | Insists | Insisting
+- Argued — Argue | Argues | Arguing
+- Complained — Complain | Complains | Complaining | Complaned
+- Moaned — Moan | Moans | Moaning
+- Groaned — Groan | Groans | Groaning
+- Grumbled — Grumble | Grumbles | Grumbling
+- Whined — Whine | Whines | Whining
+- Sobbed — Sob | Sobs | Sobbing
+- Wailed — Wail | Wails | Wailing
+- Laughed — Laugh | Laughs | Laughing
+- Giggled — Giggle | Giggles | Giggling
+- Chuckled — Chuckle | Chuckles | Chuckling
+- Snorted — Snort | Snorts | Snorting
+- Sighed — Sigh | Sighs | Sighing
+- Gasped — Gasp | Gasps | Gasping
+- Stammered — Stammer | Stammers | Stammering
+- Stuttered — Stutter | Stutters | Stuttering
+- Roared — Roar | Roars | Roaring
+- Bellowed — Bellow | Bellows | Bellowing | Belowed
+- Hollered — Holler | Hollers | Hollering
+- Shrieked — Shriek | Shrieks | Shrieking | Shreiked
+- Squealed — Squeal | Squeals | Squealing
+- Snapped — Snap | Snaps | Snapping
+- Barked — Bark | Barks | Barking
+- Growled — Growl | Growls | Growling
+- Snarled — Snarl | Snarls | Snarling
+- Hissed — Hiss | Hisses | Hissing
+- Grunted — Grunt | Grunts | Grunting
+- Boasted — Boast | Boasts | Boasting
+- Bragged — Brag | Brags | Bragging
+- Admitted — Admit | Admits | Admitting | Admited
+- Confessed — Confess | Confesses | Confessing
+- Agreed — Agree | Agrees | Agreeing
+- Promised — Promise | Promises | Promising
+- Warned — Warn | Warns | Warning
+- Threatened — Threaten | Threatens | Threatening
+- Questioned — Question | Questions | Questioning
+- Wondered — Wonder | Wonders | Wondering
+- Enquired — Enquire | Enquires | Enquiring | Inquired | Inquire | Inquires | Inquiring
+- Queried — Query | Queries | Querying
+- Interrupted — Interrupt | Interrupts | Interrupting
+- Continued — Continue | Continues | Continuing
+- Repeated — Repeat | Repeats | Repeating
+- Reminded — Remind | Reminds | Reminding
+- Spoke — Speak | Speaks | Speaking | Spoken
+- Talked — Talk | Talks | Talking
+- Uttered — Utter | Utters | Uttering
+- Blurted — Blurt | Blurts | Blurting | Blurted out
+- Joked — Joke | Jokes | Joking
+- Teased — Tease | Teases | Teasing
+- Sang — Sing | Sings | Singing | Sung
+- Chirped — Chirp | Chirps | Chirping
+- Squeaked — Squeak | Squeaks | Squeaking
+- Screeched — Screech | Screeches | Screeching
+- Hinted — Hint | Hints | Hinting
+- Lied — Lie | Lies | Lying
+- Protested — Protest | Protests | Protesting
+- Objected — Object | Objects | Objecting
+- Cheered — Cheer | Cheers | Cheering
+- Greeted — Greet | Greets | Greeting
+- Thanked — Thank | Thanks | Thanking
+- Apologised — Apologise | Apologises | Apologising | Apologized | Apologize | Apologizes | Apologizing
+- Advised — Advise | Advises | Advising
+- Instructed — Instruct | Instructs | Instructing
+- Informed — Inform | Informs | Informing
+- Reported — Report | Reports | Reporting
+- Claimed — Claim | Claims | Claiming
+- Noted — Note | Notes | Noting
+- Observed — Observe | Observes | Observing
+- Pointed out — Point out | Points out
+- Raged — Rage | Rages | Raging
+- Fumed — Fume | Fumes | Fuming
+- Huffed — Huff | Huffs | Huffing
+- Puffed — Puff | Puffs | Puffing | Panted | Pant | Panting
+- Rambled — Ramble | Rambles | Rambling
+- Babbled — Babble | Babbles | Babbling
+- Chattered — Chatter | Chatters | Chattering
+- Gossiped — Gossip | Gossips | Gossiping
+- Nagged — Nag | Nags | Nagging
+- Scolded — Scold | Scolds | Scolding
+- Prayed — Pray | Prays | Praying
+- Cooed — Coo | Coos | Cooing
+- Purred — Purr | Purrs | Purring
+
+### Tier 3: known to fans (149)
+
+- Retorted — Retort | Retorts | Retorting
+- Grizzled — Grizzle | Grizzles | Grizzling
+- Whimpered — Whimper | Whimpers | Whimpering
+- Blubbered — Blubber | Blubbers | Blubbering
+- Bawled — Bawl | Bawls | Bawling
+- Howled — Howl | Howls | Howling
+- Yelped — Yelp | Yelps | Yelping
+- Bleated — Bleat | Bleats | Bleating
+- Squawked — Squawk | Squawks | Squawking
+- Crowed — Crow | Crows | Crowing
+- Trilled — Trill | Trills | Trilling
+- Warbled — Warble | Warbles | Warbling
+- Crooned — Croon | Croons | Crooning
+- Chanted — Chant | Chants | Chanting
+- Recited — Recite | Recites | Reciting
+- Rasped — Rasp | Rasps | Rasping
+- Croaked — Croak | Croaks | Croaking
+- Wheezed — Wheeze | Wheezes | Wheezing
+- Spluttered — Splutter | Splutters | Spluttering | Sputtered | Sputter
+- Gabbled — Gabble | Gabbles | Gabbling
+- Jabbered — Jabber | Jabbers | Jabbering
+- Prattled — Prattle | Prattles | Prattling
+- Blathered — Blather | Blathers | Blathering
+- Drawled — Drawl | Drawls | Drawling
+- Lisped — Lisp | Lisps | Lisping
+- Slurred — Slur | Slurs | Slurring
+- Intoned — Intone | Intones | Intoning
+- Proclaimed — Proclaim | Proclaims | Proclaiming
+- Pronounced — Pronounce | Pronounces | Pronouncing
+- Asserted — Assert | Asserts | Asserting
+- Affirmed — Affirm | Affirms | Affirming
+- Maintained — Maintain | Maintains | Maintaining
+- Contended — Contend | Contends | Contending
+- Reasoned — Reason | Reasons | Reasoning
+- Concluded — Conclude | Concludes | Concluding
+- Acknowledged — Acknowledge | Acknowledges | Acknowledging
+- Conceded — Concede | Concedes | Conceding
+- Revealed — Reveal | Reveals | Revealing
+- Disclosed — Disclose | Discloses | Disclosing
+- Divulged — Divulge | Divulges | Divulging
+- Confided — Confide | Confides | Confiding
+- Implied — Imply | Implies | Implying
+- Insinuated — Insinuate | Insinuates | Insinuating
+- Implored — Implore | Implores | Imploring
+- Beseeched — Beseech | Beseeches | Beseeching | Besought
+- Entreated — Entreat | Entreats | Entreating
+- Urged — Urge | Urges | Urging
+- Coaxed — Coax | Coaxes | Coaxing
+- Encouraged — Encourage | Encourages | Encouraging
+- Reassured — Reassure | Reassures | Reassuring
+- Soothed — Soothe | Soothes | Soothing
+- Consoled — Console | Consoles | Consoling
+- Comforted — Comfort | Comforts | Comforting
+- Praised — Praise | Praises | Praising
+- Complimented — Compliment | Compliments | Complimenting
+- Flattered — Flatter | Flatters | Flattering
+- Gushed — Gush | Gushes | Gushing
+- Enthused — Enthuse | Enthuses | Enthusing
+- Raved — Rave | Raves | Raving
+- Ranted — Rant | Rants | Ranting
+- Stormed — Storm | Storms | Storming
+- Thundered — Thunder | Thunders | Thundering
+- Boomed — Boom | Booms | Booming
+- Blared — Blare | Blares | Blaring
+- Hooted — Hoot | Hoots | Hooting
+- Jeered — Jeer | Jeers | Jeering
+- Taunted — Taunt | Taunts | Taunting
+- Mocked — Mock | Mocks | Mocking
+- Sneered — Sneer | Sneers | Sneering
+- Scoffed — Scoff | Scoffs | Scoffing
+- Quipped — Quip | Quips | Quipping
+- Jested — Jest | Jests | Jesting
+- Chortled — Chortle | Chortles | Chortling
+- Cackled — Cackle | Cackles | Cackling
+- Tittered — Titter | Titters | Tittering
+- Sniggered — Snigger | Sniggers | Sniggering | Snickered | Snicker
+- Guffawed — Guffaw | Guffaws | Guffawing
+- Sniffed — Sniff | Sniffs | Sniffing
+- Sniffled — Sniffle | Sniffles | Sniffling
+- Snivelled — Snivel | Snivels | Snivelling | Sniveled
+- Faltered — Falter | Falters | Faltering
+- Hesitated — Hesitate | Hesitates | Hesitating
+- Ventured — Venture | Ventures | Venturing
+- Offered — Offer | Offers | Offering
+- Volunteered — Volunteer | Volunteers | Volunteering
+- Proposed — Propose | Proposes | Proposing
+- Recommended — Recommend | Recommends | Recommending
+- Predicted — Predict | Predicts | Predicting
+- Guessed — Guess | Guesses | Guessing
+- Speculated — Speculate | Speculates | Speculating
+- Mused — Muse | Muses | Musing
+- Pondered — Ponder | Ponders | Pondering
+- Recalled — Recall | Recalls | Recalling
+- Recounted — Recount | Recounts | Recounting
+- Narrated — Narrate | Narrates | Narrating
+- Described — Describe | Describes | Describing
+- Corrected — Correct | Corrects | Correcting
+- Clarified — Clarify | Clarifies | Clarifying
+- Emphasised — Emphasise | Emphasises | Emphasising | Emphasized | Emphasize
+- Stressed — Stress | Stresses | Stressing
+- Echoed — Echo | Echoes | Echoing
+- Parroted — Parrot | Parrots | Parroting
+- Mimicked — Mimic | Mimics | Mimicking
+- Countered — Counter | Counters | Countering
+- Rebutted — Rebut | Rebuts | Rebutting
+- Challenged — Challenge | Challenges | Challenging
+- Accused — Accuse | Accuses | Accusing
+- Blamed — Blame | Blames | Blaming
+- Criticised — Criticise | Criticises | Criticising | Criticized | Criticize
+- Lectured — Lecture | Lectures | Lecturing
+- Preached — Preach | Preaches | Preaching
+- Reprimanded — Reprimand | Reprimands | Reprimanding
+- Chided — Chide | Chides | Chiding
+- Rebuked — Rebuke | Rebukes | Rebuking
+- Directed — Direct | Directs | Directing
+- Decreed — Decree | Decrees | Decreeing
+- Vowed — Vow | Vows | Vowing
+- Swore — Swear | Swears | Swearing | Sworn
+- Pledged — Pledge | Pledges | Pledging
+- Assured — Assure | Assures | Assuring
+- Guaranteed — Guarantee | Guarantees | Guaranteeing
+- Lamented — Lament | Laments | Lamenting
+- Mourned — Mourn | Mourns | Mourning
+- Fretted — Fret | Frets | Fretting
+- Worried — Worry | Worries | Worrying
+- Panicked — Panic | Panics | Panicking
+- Quavered — Quaver | Quavers | Quavering
+- Trembled — Tremble | Trembles | Trembling
+- Piped — Pipe | Piped up | Pipes up | Piping up
+- Chimed — Chime | Chimed in | Chimes in | Chiming in
+- Butted in — Butt in | Cut in | Broke in
+- Interjected — Interject | Interjects | Interjecting
+- Rejoined — Rejoin | Rejoins
+- Riposted — Riposte | Ripostes
+- Hailed — Hail | Hails | Hailing
+- Summoned — Summon | Summons | Summoning
+- Conveyed — Convey | Conveys | Conveying
+- Communicated — Communicate | Communicates | Communicating
+- Articulated — Articulate | Articulates | Articulating
+- Voiced — Voice | Voices | Voicing
+- Expressed — Express | Expresses | Expressing
+- Grilled — Grill | Grills | Grilling
+- Interrogated — Interrogate | Interrogates | Interrogating
+- Probed — Probe | Probes | Probing
+- Quizzed — Quiz | Quizzes | Quizzing
+- Mouthed — Mouth | Mouths | Mouthing
+- Gurgled — Gurgle | Gurgles | Gurgling
+- Bubbled — Bubble | Bubbles | Bubbling
+- Burbled — Burble | Burbles | Burbling
+
+### Tier 4: obscure (47)
+
+- Expostulated — Expostulate | Expostulates | Expostulating
+- Remonstrated — Remonstrate | Remonstrates | Remonstrating
+- Harangued — Harangue | Harangues | Haranguing
+- Upbraided — Upbraid | Upbraids | Upbraiding
+- Admonished — Admonish | Admonishes | Admonishing
+- Castigated — Castigate | Castigates | Castigating
+- Berated — Berate | Berates | Berating
+- Vociferated — Vociferate
+- Ululated — Ululate | Ululates | Ululating
+- Keened — Keen | Keens | Keening
+- Caterwauled — Caterwaul | Caterwauls | Caterwauling
+- Opined — Opine | Opines | Opining
+- Averred — Aver | Avers | Averring
+- Avowed — Avow | Avows | Avowing
+- Attested — Attest | Attests | Attesting
+- Professed — Profess | Professes | Professing
+- Postulated — Postulate | Postulates | Postulating
+- Hypothesised — Hypothesise | Hypothesized | Hypothesize
+- Surmised — Surmise | Surmises | Surmising
+- Conjectured — Conjecture | Conjectures | Conjecturing
+- Soliloquised — Soliloquize | Soliloquized
+- Orated — Orate | Orates | Orating
+- Declaimed — Declaim | Declaims | Declaiming
+- Pontificated — Pontificate | Pontificates | Pontificating
+- Sermonised — Sermonized | Sermonise | Sermonize
+- Blustered — Bluster | Blusters | Blustering
+- Gibbered — Gibber | Gibbers | Gibbering
+- Yammered — Yammer | Yammers | Yammering
+- Nattered — Natter | Natters | Nattering
+- Yakked — Yak | Yaks | Yakking | Yacked
+- Gabbed — Gab | Gabs | Gabbing
+- Chirruped — Chirrup | Chirrups | Chirruping
+- Twittered — Twitter | Twitters | Twittering
+- Tutted — Tut | Tuts | Tutting | Tut-tutted
+- Harrumphed — Harrumph | Harrumphs | Harrumphing
+- Hemmed — Hummed and hawed | Hummed | Hemmed and hawed
+- Wittered — Witter | Witters | Wittering
+- Rhapsodised — Rhapsodized | Rhapsodise | Rhapsodize
+- Extolled — Extol | Extols | Extolling
+- Lauded — Laud | Lauds | Lauding
+- Simpered — Simper | Simpers | Simpering
+- Wheedled — Wheedle | Wheedles | Wheedling
+- Cajoled — Cajole | Cajoles | Cajoling
+- Importuned — Importune | Importunes | Importuning
+- Petitioned — Petition | Petitions | Petitioning
+- Supplicated — Supplicate | Supplicates
+- Quoth
+
+### Tier 5: expert (5)
+
+- Asseverated — Asseverate
+- Animadverted — Animadvert
+- Obtested — Obtest
+- Adjured — Adjure | Adjures | Adjuring
+- Expatiated — Expatiate
+
+### Tier 6: rare jackpots (1)
+
+- Susurrated — Susurrate | Susurrates | Susurrating
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Said | Say | Says | Saying — "That is the very word you are replacing."
+- Wrote | Typed | Texted — "That is writing, not speaking aloud."
+- Nodded | Shrugged | Smiled | Frowned | Winked | Grinned | Waved — "That is a gesture, not a way of speaking."

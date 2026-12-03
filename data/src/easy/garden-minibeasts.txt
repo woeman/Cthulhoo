@@ -1,0 +1,97 @@
+id: garden-minibeasts
+text: Name a minibeast you might find in a garden.
+category: nature
+flavor: Turn over any stone and the little ones scatter. Down here, the minibeasts are not so mini.
+rules: Any small creature, such as an insect, spider, worm, snail or slater, that you might find in a backyard or garden.
+---
+1 Ant | Ants | Bull ant | Sugar ant | Green ant | Black ant | Jumper ant | Meat ant | Bulldog ant | Ent
+1 Spider | Spiders | Huntsman | Redback | Daddy long legs spider | Garden spider | Orb weaver | Jumping spider | Wolf spider | White-tail | Spyder
+1 Worm | Worms | Earthworm | Earth worm | Earthworms | Wurm
+1 Snail | Snails | Garden snail | Snale
+1 Slug | Slugs | Slugg
+1 Butterfly | Butterflies | Cabbage white | Monarch | Wanderer | Butterfy | Buterfly
+1 Bee | Bees | Honeybee | Honey bee | Bumblebee | Bumble bee | Native bee | Blue-banded bee | Carpenter bee | Bea
+1 Ladybird | Ladybirds | Ladybug | Ladybugs | Lady bird | Lady bug | Ladybeetle
+1 Caterpillar | Caterpillars | Catapillar | Caterpiller | Catterpillar | Grub | Grubs
+1 Beetle | Beetles | Christmas beetle | Dung beetle | Stag beetle | Rhinoceros beetle | Weevil | Beatle
+1 Slater | Slaters | Woodlouse | Woodlice | Pill bug | Roly poly | Roly-poly 
+1 Fly | Flies | Blowfly | Housefly | House fly | Fruit fly | March fly | Hoverfly
+2 Grasshopper | Grasshoppers | Locust | Locusts | Grass hopper | Grashopper
+2 Cricket | Crickets | Field cricket | Mole cricket | King cricket
+2 Moth | Moths | Bogong moth | Emperor gum moth | Hawk moth
+2 Dragonfly | Dragonflies | Damselfly | Damselflies | Dragon fly
+2 Mosquito | Mosquitoes | Mozzie | Mozzies | Mosquitos | Mosquitto
+2 Wasp | Wasps | Paper wasp | European wasp | Mud dauber | Hornet
+2 Centipede | Centipedes | Centapede
+2 Millipede | Millipedes | Millapede | Milipede
+2 Earwig | Earwigs | Ear wig
+2 Cockroach | Cockroaches | Roach | Cockaroach | Cocroach
+2 Praying mantis | Mantis | Mantids | Preying mantis | Praying mantid
+2 Stick insect | Stick insects | Phasmid | Walking stick | Leaf insect
+2 Cicada | Cicadas | Green grocer | Greengrocer | Black prince | Yellow Monday | Cicadda
+2 Aphid | Aphids | Greenfly | Blackfly
+2 Termite | Termites | White ant | White ants
+2 Flea | Fleas
+2 Tick | Ticks | Paralysis tick
+2 Mite | Mites
+2 Leech | Leeches
+2 Firefly | Fireflies | Glow-worm | Glow worm | Lightning bug
+2 Lacewing | Lacewings
+2 Shield bug | Stink bug | Stinkbug | Bronze orange bug | Harlequin bug
+2 Assassin bug | Bug | Bugs
+2 Scale insect | Mealybug | Mealy bug | Whitefly | Thrips
+2 Weevil | Weevils
+2 Maggot | Maggots | Larva | Larvae
+2 Cocoon | Chrysalis | Pupa
+2 Silverfish
+2 Gnat | Gnats | Midge | Midges | Fungus gnat
+2 Scorpion | Scorpions
+2 St Andrew's Cross spider
+2 Funnel-web | Funnel web
+2 Trapdoor spider
+2 Mouse spider
+2 Sawfly | Sawfly larvae | Spitfire grubs
+2 Witchetty grub
+2 Curl grub | Curl grubs
+2 Cutworm | Armyworm
+2 Hairy caterpillar | Processionary caterpillar
+3 Springtail | Springtails
+3 Harvestman | Harvestmen
+3 Pseudoscorpion
+3 Flatworm | Planarian
+3 Nematode | Roundworm
+3 Pot worm
+3 Tardigrade | Water bear
+3 Cranefly | Crane fly | Daddy long legs fly
+3 Robber fly
+3 Bee fly
+3 Soldier fly | Black soldier fly
+3 Sweat bee | Leafcutter bee | Resin bee | Teddy bear bee
+3 Ichneumon wasp | Ichneumon
+3 Spider wasp
+3 Cuckoo wasp
+3 Lerp | Psyllid
+3 Leafhopper | Planthopper | Froghopper
+3 Spittlebug
+3 Katydid
+3 Jewel beetle
+3 Click beetle
+3 Longhorn beetle
+3 Ground beetle
+3 Rove beetle | Devil's coach horse
+3 Fungus beetle
+3 Pie dish beetle
+3 Antlion | Doodlebug
+3 Bristletail
+3 Booklouse | Booklice
+3 Pill millipede
+3 Garden centipede | Symphylan
+4 Peacock spider
+4 Jewel spider | Christmas spider
+4 Bird-dropping spider
+4 Net-casting spider
+4 Wheel bug
+2~ Frog | Frogs | Toad | Lizard | Skink | Gecko | Blue-tongue :: A bit big for a minibeast, but they do hide in the garden, so it counts.
+6 Velvet worm | Peripatus | Velvet worms :: Soft, many-legged, caterpillar-like hunters of damp leaf litter that catch prey by squirting sticky slime; their family is over 500 million years old.
+x Bird | Magpie | Cat | Dog | Possum | Rat | Mouse :: That is too big to be a minibeast.
+x Flower | Leaf | Rose | Weed :: That is a plant, not a creature.

@@ -1,0 +1,216 @@
+id: city-parks
+text: Name a famous park in a town or city.
+category: geography
+flavor: Lawns, ponds and old trees in the middle of the traffic. After dark the paths curl somewhere new.
+rules: Any real named public park, common or city garden inside a town or city. National parks in the wild do not count.
+---
+1 Central Park | Centrel Park | Central Pk | Centre Park
+1 Hyde Park | Hide Park | Hyde Pk
+1 Kings Park | King's Park | Kings Park and Botanic Garden | Kaarta Gar-up
+1 Centennial Park | Centenial Park | Centennial Parklands | Centenial Parklands
+1 Royal Botanic Garden Sydney | Royal Botanic Gardens | Botanic Gardens | Sydney Botanic Gardens | Botanical Gardens | Royal Botanical Gardens
+1 Golden Gate Park | Golden Gate Pk
+1 Stanley Park | Stanly Park | Stanley Pk
+1 Regent's Park | Regents Park | Regent Park
+1 St James's Park | St James Park | Saint James's Park | St James' Park
+2 Green Park | The Green Park
+2 Kensington Gardens | Kensington Garden | Kensington Gdns
+2 Hampstead Heath | Hamstead Heath
+2 Richmond Park | Richmond Pk
+2 Greenwich Park | Grenwich Park
+3 Victoria Park | Victoria Pk
+2 Battersea Park | Batersea Park
+2 Holland Park | Holland Pk
+2 Clapham Common
+2 Primrose Hill
+3 Bushy Park | Bushey Park
+2 Phoenix Park | Pheonix Park | Phoenix Pk
+2 St Stephen's Green | St Stephens Green | Stephen's Green
+2 Princes Street Gardens | Princes St Gardens | Princes Street Garden
+2 Holyrood Park | Arthur's Seat
+3 Kelvingrove Park | Kelvingrove
+3 Glasgow Green
+3 Heaton Park
+3 Sefton Park
+3 Roundhay Park
+3 Bute Park
+2 Prospect Park
+2 Bryant Park
+2 Washington Square Park | Washington Sq Park
+2 High Line | The High Line | Highline
+2 Battery Park | The Battery
+2 Flushing Meadows | Flushing Meadows Corona Park | Flushing Meadows-Corona Park
+3 Brooklyn Bridge Park
+2 Boston Common | Boston Commons
+3 Boston Public Garden | Public Garden Boston
+2 Millennium Park | Millenium Park | Millennium Pk
+2 Grant Park
+2 Lincoln Park
+2 Forest Park | Forest Pk
+3 Fairmount Park | Fairmount
+2 Balboa Park | Balboa
+2 Griffith Park | Grifith Park
+2 Presidio | The Presidio
+3 Piedmont Park
+3 City Park New Orleans | City Park
+3 Audubon Park
+3 Zilker Park | Zilker | Zilker Metropolitan Park
+3 Hermann Park | Herman Park
+3 Garden of the Gods | Garden of Gods
+2 Mont Royal | Mount Royal Park | Parc du Mont-Royal | Parc du Mont Royal | Mount Royal
+3 High Park | High Pk
+3 Queen's Park | Queens Park
+3 Assiniboine Park | Assiniboine
+3 Point Pleasant Park | Point Pleasant
+2 Jardin du Luxembourg | Luxembourg Gardens | Luxembourg Garden | Jardin de Luxembourg | Luxemburg Gardens
+2 Jardin des Tuileries | Tuileries | Tuileries Garden | Tuileries Gardens | Tuilleries
+2 Bois de Boulogne | Bois du Boulogne
+3 Bois de Vincennes
+3 Parc des Buttes-Chaumont | Buttes-Chaumont | Buttes Chaumont
+3 Jardin des Plantes | Jardin de Plantes
+3 Parc de la Villette | La Villette
+3 Parc Monceau | Monceau
+2 Champ de Mars | Champs de Mars
+2 Tiergarten | Grosser Tiergarten | Großer Tiergarten | Teirgarten
+3 Tempelhofer Feld | Tempelhof Field | Tempelhofer Park
+2 Englischer Garten | English Garden | Englischer Garden | English Garden Munich
+3 Volkspark Friedrichshain | Friedrichshain
+3 Planten un Blomen
+3 Stadtpark | Stadtpark Vienna | City Park Vienna
+2 Prater | Wurstelprater | Vienna Prater
+2 Schönbrunn Gardens | Schonbrunn Gardens | Schönbrunn Park | Schonbrunn | Schoenbrunn
+2 Vondelpark | Vondel Park | Vondelpark Amsterdam
+2 Keukenhof | Keukenhof Gardens | Kuekenhof
+2 Tivoli Gardens | Tivoli | Tivoli Garden
+3 Kongens Have | King's Garden | Rosenborg Gardens
+2 Frogner Park | Frognerparken | Vigeland Park | Vigelandsparken | Vigeland
+3 Djurgården | Djurgarden
+2 Retiro Park | Parque del Retiro | El Retiro | Buen Retiro | Retiro
+2 Park Güell | Parc Güell | Park Guell | Parc Guell | Guell Park
+3 Parc de la Ciutadella | Ciutadella Park | Ciutadella | Parque de la Ciudadela
+3 Montjuïc | Montjuic | Montjuic Park
+3 María Luisa Park | Maria Luisa Park | Parque de María Luisa | Parque de Maria Luisa
+2 Villa Borghese | Borghese Gardens | Villa Borghese Gardens | Villa Borgese
+2 Boboli Gardens | Giardino di Boboli | Boboli | Bobolli Gardens
+3 Parco Sempione | Sempione Park | Sempione
+3 Giardini | Giardini della Biennale
+2 Łazienki Park | Lazienki Park | Royal Baths Park | Łazienki | Lazienki
+2 Margaret Island | Margitsziget | Margit Island
+3 City Park Budapest | Városliget | Varosliget
+2 Gorky Park | Gorki Park | Gorky Central Park
+3 Zaryadye Park | Zaryadye
+3 Summer Garden | Letny Sad | Summer Gardens
+2 Yoyogi Park | Yoyogi | Yoyogi Koen | Yoyogi Kōen
+2 Ueno Park | Ueno Koen | Ueno Kōen
+2 Shinjuku Gyoen | Shinjuku Gyo-en | Shinjuku Gardens | Shinjuku Gyōen
+3 Hibiya Park
+3 Kenroku-en | Kenrokuen | Kenroku Garden
+3 Nara Park | Nara Deer Park
+2 Peace Memorial Park | Hiroshima Peace Park | Hiroshima Peace Memorial Park
+2 Gardens by the Bay | Garden by the Bay | Gardens By The Bay Singapore
+2 Singapore Botanic Gardens | Singapore Botanical Gardens
+3 East Coast Park
+2 Lumphini Park | Lumpini Park | Lumpini | Lumphini
+3 Beihai Park | Beihai
+3 Jingshan Park | Jingshan
+3 Temple of Heaven Park | Tiantan Park
+2 Summer Palace | Yiheyuan
+3 Yuyuan Garden | Yu Garden | Yuyuan
+3 Humble Administrator's Garden | Humble Administrators Garden | Zhuozheng Yuan
+3 Victoria Park Hong Kong
+3 Kowloon Park
+3 Hong Kong Park
+2 Seoul Forest | Seoul Forest Park
+3 Namsan Park
+3 Lodhi Garden | Lodhi Gardens | Lodi Gardens
+3 Cubbon Park | Cubbon | Kubbon Park
+3 Lalbagh | Lalbagh Botanical Garden | Lal Bagh
+3 Maidan Kolkata | The Maidan | Brigade Parade Ground
+3 Hanging Gardens of Mumbai | Hanging Gardens | Pherozeshah Mehta Gardens
+3 Shalimar Bagh | Shalimar Gardens | Shalimar Garden
+3 Nishat Bagh | Nishat Gardens
+3 Al-Azhar Park | Al Azhar Park | Azhar Park
+3 Majorelle Garden | Jardin Majorelle | Majorelle
+2 Kirstenbosch | Kirstenbosch Gardens | Kirstenbosch National Botanical Garden | Kirstenbosh
+3 Company's Garden | Companys Garden | Company Gardens
+3 Uhuru Park | Uhuru
+3 Ibirapuera Park | Ibirapuera | Parque Ibirapuera
+3 Tijuca Forest | Floresta da Tijuca
+3 Flamengo Park | Aterro do Flamengo | Parque do Flamengo
+2 Bosque de Chapultepec | Chapultepec Park | Chapultepec | Chapultepec Forest
+3 Parque Kennedy | Kennedy Park
+3 Bosques de Palermo | Palermo Woods | Parque Tres de Febrero
+3 Parque Forestal
+3 Cerro Santa Lucía | Santa Lucia Hill | Cerro Santa Lucia
+2 Hagley Park | Hagley | North Hagley Park | South Hagley Park
+2 Auckland Domain | The Domain Auckland
+3 Cornwall Park | One Tree Hill | Maungakiekie
+2 Albert Park Auckland | Albert Park
+3 Western Springs | Western Springs Park
+3 Wellington Botanic Garden | Wellington Botanic Gardens
+3 Otari-Wilton's Bush | Otari
+2 Royal Botanic Gardens Melbourne | Melbourne Botanic Gardens | Melbourne Botanical Gardens
+2 Fitzroy Gardens | Fitzroy Garden
+2 Carlton Gardens | Carlton Garden
+2 Treasury Gardens | Treasury Garden
+2 Flagstaff Gardens
+2 Alexandra Gardens
+2 Queen Victoria Gardens
+2 Kings Domain | King's Domain
+2 Birrarung Marr | Birrung Marr
+2 Princes Park | Princes Park Carlton
+3 Yarra Bend Park | Yarra Bend
+3 Studley Park
+2 Fawkner Park
+2 Edinburgh Gardens | Edinburgh Garden
+2 Royal Park
+3 Catani Gardens
+3 St Kilda Botanical Gardens
+3 Werribee Park
+2 Moore Park | Moore Pk
+2 Hyde Park Sydney | Sydney Hyde Park
+2 The Domain | Domain Sydney | Sydney Domain
+2 Victoria Park Sydney
+2 Bicentennial Park | Bicentenial Park
+2 Sydney Park | Sydney Pk
+2 Prince Alfred Park | Prince Alfred
+3 Wentworth Park
+3 Rushcutters Bay Park | Rushcutters Bay | Rushcutters
+3 Cooper Park
+2 Parramatta Park | Parramatta Pk
+3 Bradfield Park
+2 Barangaroo Reserve
+2 Tumbalong Park | Tumbalong
+2 Chinese Garden of Friendship | Chinese Gardens | Chinese Garden
+3 Ballast Point Park | Ballast Point
+3 Callan Park
+2 Nielsen Park | Neilsen Park | Nielson Park
+3 Wendy Whiteley's Secret Garden | Wendy's Secret Garden | Secret Garden
+3 Mount Annan | Australian Botanic Garden Mount Annan
+2 South Bank Parklands | South Bank | Southbank Parklands | Southbank
+2 Roma Street Parkland | Roma Street | Roma St Parkland
+2 City Botanic Gardens | Brisbane City Botanic Gardens | Brisbane Botanic Gardens
+2 Mount Coot-tha | Mt Coot-tha | Mount Coot-tha Botanic Gardens | Coot-tha
+2 New Farm Park
+2 Victoria Park Brisbane | Barrambin
+2 Botanic Park | Adelaide Botanic Garden | Adelaide Botanic Gardens
+2 Rymill Park | Rymill | Murlawirrapurka
+2 Elder Park
+3 Veale Gardens
+2 Hyde Park Perth
+3 Queens Gardens Perth | Queens Gardens
+3 Lake Monger | Lake Monger Reserve
+3 Royal Tasmanian Botanical Gardens | Hobart Botanical Gardens | Tasmanian Botanic Gardens
+3 St David's Park | St Davids Park
+2 Commonwealth Park | Commonwealth Pk
+3 Glebe Park
+3 Haig Park
+3 Weston Park
+2 Australian National Botanic Gardens | ANBG | National Botanic Gardens
+3 George Brown Darwin Botanic Gardens | Darwin Botanic Gardens
+3 Bicentennial Park Darwin
+6 Orto botanico di Padova | Orto Botanico di Padova | Padua Botanical Garden | Botanical Garden of Padua :: Founded in 1545 for medical students, it is the oldest university botanic garden still on its first site. A palm planted in 1585 still grows there.
+x Park | Garden | Playground | Oval | Reserve | Botanic garden :: Which one? The deep wants a park with a name.
+x Yellowstone | Kakadu | Yosemite | Uluru | Blue Mountains | Grand Canyon :: A wild national park, not a park in a city. Name one in town.
+x Disneyland | Disney World | Luna Park | Dreamworld | Movie World | Wet'n'Wild :: A theme park charges at the gate. The deep wants a public park.
+x Jurassic Park | South Park | Hogwarts :: A park from a story. Name a real one.

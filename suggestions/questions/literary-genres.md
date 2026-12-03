@@ -1,0 +1,325 @@
+# Name a genre of book or writing.
+
+Question id: `literary-genres` · category: culture · source: `data/daily-more.json`
+
+Rules: Any genre, subgenre or form of fiction, non-fiction or poetry that a library or bookshop would shelve by, by its usual name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (292 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Fantasy — Fantacy | Fantasey
+- Science fiction — Sci-fi | SF | Speculative fiction
+- Mystery — Mysteries | Whodunit | Whodunnit | Murder mystery
+- Romance — Romance novel | Love story | Romantic fiction
+- Horror — Horor | Scary stories
+- Crime — Crime fiction | Detective fiction | Detective story | Crime novel
+- Thriller — Thrillers | Suspense | Thriler
+- Biography — Biographies | Bio | Biograpy
+- Non-fiction — Fact
+- Poetry — Poems | Poetery | Verse
+
+### Tier 2: common (32)
+
+- Autobiography — Memoir | Memoirs | Autobiographies | Life story
+- Historical fiction — Historical novel | Historical | Period novel
+- Adventure — Adventure story | Action and adventure | Action-adventure
+- Comedy — Humour | Humor | Funny books
+- Graphic novel — Graphic novels | Comic | Comics | Comic book
+- Manga — Manhwa
+- Fairy tale — Fairy tales | Fairy stories
+- Fable — Fables
+- Myth — Mythology | Myths | Legends | Folklore | Folk tale
+- Young adult — YA | Teen fiction
+- Children's books — Children's fiction | Kids books | Picture book | Picture books
+- Dystopian — Dystopia | Dystopian fiction | Post-apocalyptic
+- Self-help — Personal development
+- Cookbook — Recipe book | Cookery
+- Travel — Travel writing | Travel book | Travelogue
+- True crime
+- Short story — Short stories | Anthology
+- Play — Drama | Plays | Script | Playscript
+- Classic — Classics | Classic literature
+- Literary fiction — Literary | Literature
+- Gothic — Gothic fiction | Gothic novel | Gothic horror
+- Satire — Satirical
+- Paranormal — Paranormal romance | Supernatural
+- Western — Westerns
+- Spy — Spy fiction | Espionage | Spy novel
+- Encyclopedia — Encyclopaedia | Reference | Dictionary | Atlas
+- History — History books | Popular history
+- Science — Popular science | Pop science
+- Diary — Journal | Diaries
+- Epic — Epic poem | Epic poetry
+- Tragedy — Tragedies
+- Novel — Novels | Novella
+
+### Tier 3: known to fans (194)
+
+- Cosy mystery — Cozy mystery | Cosy crime
+- Police procedural
+- Hardboiled
+- Noir — Neo-noir
+- Locked room mystery — Locked-room
+- Legal thriller
+- Medical thriller
+- Psychological thriller
+- Domestic noir
+- Techno-thriller
+- Political thriller
+- Military fiction — War fiction | War novel
+- Sea story — Nautical fiction
+- Swashbuckler
+- Picaresque
+- Bildungsroman — Coming of age
+- Campus novel — School story
+- Epistolary — Epistolary novel
+- Stream of consciousness
+- Magical realism — Magic realism
+- Surrealism — Surreal fiction
+- Absurdist — Absurdism
+- Existentialist fiction
+- Modernist — Modernism
+- Postmodern — Postmodernism
+- Metafiction
+- Autofiction
+- Allegory
+- Parable
+- Utopian — Utopia
+- Alternate history — Alternative history
+- Steampunk
+- Cyberpunk
+- Solarpunk
+- Space opera
+- Hard science fiction — Hard SF
+- Military science fiction
+- Time travel
+- First contact
+- Climate fiction — Cli-fi
+- High fantasy — Epic fantasy
+- Low fantasy
+- Urban fantasy
+- Dark fantasy
+- Grimdark
+- Sword and sorcery
+- Portal fantasy
+- Fantasy of manners
+- Cosy fantasy — Cozy fantasy
+- Romantasy
+- LitRPG
+- Isekai
+- Fan fiction — Fanfic
+- Light novel
+- Webcomic
+- Web novel
+- Chick lit
+- Women's fiction
+- Regency romance
+- Historical romance
+- Contemporary romance
+- Romantic suspense
+- Rom-com
+- Sagas — Family saga | Saga
+- Aga saga
+- Gothic romance
+- Ghost story — Ghost stories
+- Weird fiction
+- Cosmic horror — Lovecraftian
+- Folk horror
+- Splatterpunk
+- Vampire fiction
+- Zombie fiction
+- Creepypasta
+- Psychological horror
+- Supernatural horror
+- Survival fiction
+- Robinsonade
+- Lost world
+- Bush poetry — Bush ballad
+- Outback fiction — Rural romance
+- Australian Gothic
+- Nature writing
+- Essay — Essays
+- Literary criticism
+- Philosophy
+- Religious — Religion | Spirituality
+- Inspirational
+- Devotional
+- Prayer book
+- Hymnal
+- Sacred text — Scripture
+- Political — Politics
+- Economics
+- Business
+- Finance
+- Psychology
+- Health
+- Fitness
+- Diet book
+- Parenting
+- Gardening
+- Crafts
+- DIY
+- How-to
+- Manual
+- Textbook
+- Workbook
+- Study guide
+- Guidebook — Guide
+- Field guide
+- Coffee table book
+- Art book
+- Photography — Photo book
+- Music
+- Sport — Sports writing
+- Joke book
+- Puzzle book — Crosswords
+- Activity book
+- Colouring book — Coloring book
+- Board book
+- Early reader — Early readers
+- Chapter book
+- Middle grade
+- New adult
+- Choose your own adventure — Gamebook
+- Pop-up book
+- Lift-the-flap
+- Nursery rhymes
+- Lullabies
+- Alphabet book — ABC book
+- Counting book
+- Bedtime stories
+- Animal stories
+- Pony book
+- Boarding school story
+- Series fiction
+- Journalism — Long-form journalism | New Journalism
+- Reportage
+- Investigative journalism
+- Oral history
+- Letters — Correspondence
+- Speeches
+- Obituary
+- Chronicle
+- Annals
+- Almanac
+- Manifesto
+- Treatise
+- Pamphlet
+- Polemic
+- Sermon
+- Aphorism — Aphorisms
+- Epigram
+- Haiku
+- Sonnet
+- Limerick
+- Ballad
+- Ode
+- Elegy
+- Free verse
+- Slam poetry — Spoken word
+- Lyric poetry
+- Narrative poetry
+- Verse novel
+- Prose poetry
+- Concrete poetry — Shape poetry
+- Acrostic
+- Nonsense verse — Nonsense literature
+- Light verse
+- Children's poetry
+- Dramatic monologue
+- Pastoral
+- Romanticism
+- Realism
+- Naturalism
+- Social realism
+- Comic novel
+- Farce
+- Parody
+- Pastiche
+- Burlesque
+- Melodrama
+- Tragicomedy
+- Musical theatre
+- Libretto
+- Screenplay
+- Radio play
+- Monologue
+- Morality play
+- Mystery play
+- Masque
+- Kitchen sink drama
+- Theatre of the absurd
+
+### Tier 4: obscure (55)
+
+- Roman à clef
+- Künstlerroman
+- Roman-fleuve
+- Nouveau roman
+- Penny dreadful
+- Dime novel
+- Pulp — Pulp fiction
+- Shilling shocker
+- Yellowback
+- Silver fork novel — Silver-fork
+- Newgate novel
+- Sensation novel
+- Condition of England novel
+- Industrial novel
+- Mirror for princes
+- Courtesy book
+- Commonplace book
+- Bestiary
+- Herbal
+- Lapidary
+- Florilegium
+- Chapbook
+- Broadside ballad
+- Saga literature — Icelandic sagas
+- Chanson de geste
+- Romance of chivalry — Chivalric romance
+- Courtly love poetry
+- Dream vision
+- Fabliau
+- Exemplum
+- Hagiography
+- Wuxia
+- Xianxia
+- I-novel — Shishōsetsu
+- Monogatari
+- Nikki bungaku — Diary literature
+- Ghazal
+- Rubaiyat — Rubai
+- Qasida
+- Pantoum
+- Villanelle
+- Sestina
+- Tanka
+- Renga
+- Clerihew
+- Cento
+- Ekphrasis
+- Georgic
+- Epyllion
+- Mock-heroic — Mock epic
+- Gesta
+- Pilgrimage narrative
+- Captivity narrative
+- Slave narrative
+- Utopian satire
+
+### Tier 6: rare jackpots (1)
+
+- Zuihitsu
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Netflix | Kindle | Audiobook | E-book | Paperback | Hardback | Hardcover — "That is a format, not a genre. It says how, not what."
+- Penguin | HarperCollins | Puffin — "A publisher, not a genre."

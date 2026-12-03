@@ -1,0 +1,95 @@
+id: pickled-foods
+text: Name a food that is often pickled.
+category: food
+flavor: Brine keeps things for a very long time. The deep knows a great deal about keeping things.
+rules: Any food commonly preserved in vinegar, brine or by fermenting, either the food itself or the name of the pickle, like "gherkin" or "kimchi".
+---
+1 Cucumber | Cucumbers | Cucumba | Cucumbers in brine
+1 Gherkin | Gherkins | Gerkin | Gherkins in vinegar | Pickle | Pickles | Dill pickle | Dill pickles
+1 Onion | Onions | Pickled onion | Pickled onions | Pickling onions | Cocktail onions | Silverskin onions
+1 Beetroot | Beets | Pickled beetroot | Beet root | Beetroots
+1 Cabbage | Red cabbage | Pickled cabbage
+1 Sauerkraut | Sourkraut | Sauerkrout | Sauer kraut
+1 Kimchi | Kimchee | Gimchi | Kim chi
+1 Olives | Olive | Green olives | Black olives | Kalamata olives | Kalamata | Olivs
+1 Eggs | Egg | Pickled eggs | Pickled egg
+1 Jalapeños | Jalapenos | Jalapeno | Jalapeño | Halapeno | Jalepeno
+2 Capers | Caper | Caper berries | Caperberries
+2 Carrots | Carrot | Pickled carrots
+2 Chillies | Chilli | Chili | Chilis | Pickled chillies | Pickled chillis | Pepperoncini | Banana peppers
+2 Ginger | Pickled ginger | Gari | Sushi ginger | Beni shoga
+2 Garlic | Pickled garlic | Garlic cloves
+2 Herring | Pickled herring | Rollmops | Rollmop
+2 Mango | Mango pickle | Green mango | Aam ka achar
+2 Lime | Limes | Lime pickle | Lemon pickle | Preserved lemons | Preserved lemon
+2 Cauliflower | Pickled cauliflower
+2 Radish | Radishes | Daikon | Pickled daikon | Pickled radish | Takuan | Danmuji
+2 Turnip | Turnips | Pickled turnips | Pink pickled turnips
+2 Piccalilli | Picallili | Piccalilly
+2 Chutney | Chutneys
+2 Relish | Relishes | Sweet relish
+2 Peppers | Capsicum | Roasted capsicum | Pickled capsicum
+2 Mushrooms | Mushroom | Pickled mushrooms
+2 Walnuts | Pickled walnuts
+2 Plums | Umeboshi | Pickled plums | Ume
+2 Artichokes | Artichoke hearts | Marinated artichokes
+2 Green beans | Beans | Dilly beans | Pickled beans
+2 Asparagus | Pickled asparagus
+2 Okra | Pickled okra
+2 Watermelon rind | Pickled watermelon rind
+2 Peaches | Pickled peaches | Spiced peaches
+2 Cherries | Pickled cherries | Maraschino cherries
+2 Fish | Pickled fish | Soused herring | Soused mackerel | Escabeche
+2 Pig's trotters | Pigs feet | Pickled pigs feet | Pig's feet
+2 Ham hock | Corned beef | Silverside | Corned silverside
+2 Sardines | Anchovies | White anchovies | Boquerones
+2 Red onion | Pink pickled onions | Quick pickled red onion
+2 Zucchini | Courgette | Pickled zucchini | Bread and butter zucchini
+2 Bread and butter pickles | Bread and butter cucumbers | Bread & butter pickles
+2 Sweet pickles | Sweet gherkins | Cornichons | Cornichon
+2 Branston pickle | Branston | Ploughman's pickle
+2 Mustard pickle | Mustard pickles | Chow chow | Chowchow
+2 Achar | Achaar | Atchar | Acar
+2 Tsukemono
+2 Pickled lotus root | Lotus root | Lotus
+2 Bamboo shoots | Pickled bamboo shoots
+2 Pickled mustard greens | Mustard greens | Suan cai | Zha cai | Sichuan vegetable
+3 Torshi | Tursu | Turshi
+3 Giardiniera
+3 Atchara | Achara | Pickled papaya | Green papaya
+3 Pickled quail eggs | Quail eggs | Century eggs | Century egg | Thousand-year egg
+3 Salted duck eggs | Salted egg | Salted duck egg
+3 Kosher dill | Half-sour | Half sour pickles | Full sour
+3 Curtido
+3 Bismarck herring
+3 Matjes | Matjes herring
+3 Pickled garlic scapes | Garlic scapes
+3 Pickled ramps | Ramps | Wild garlic
+3 Samphire | Sea asparagus
+3 Nasturtium seeds | Nasturtium capers | Poor man's capers
+3 Rhubarb | Pickled rhubarb
+3 Kumquats | Cumquats | Pickled cumquats
+3 Tomatoes | Green tomatoes | Pickled green tomatoes
+3 Eggplant | Aubergine | Pickled eggplant | Melanzane sott'olio
+3 Gooseberries | Amla | Amla pickle
+3 Bilimbi
+3 Narazuke
+3 Rakkyo
+3 Nukazuke
+3 Fukujinzuke
+3 Jangajji
+3 Oi sobagi | Cucumber kimchi
+3 Baechu kimchi
+3 Pao cai | Paocai
+3 Mixed pickles | Mixed pickle
+2 Vine leaves | Grape leaves | Dolmades | Dolmas
+3 Cucamelons | Mouse melons
+3 Pickled red cabbage | Rotkohl
+3 Shallots | Pickled shallots | Eschalots
+3 Celery | Pickled celery
+3 Ox tongue | Pickled tongue
+4 Pickled purslane | Purslane
+4 Pickled snake beans | Snake beans
+x Jam | Honey | Peanut butter :: That is a spread, not a pickle.
+6 Kkakdugi | Cubed radish kimchi | Kakdugi | Ggakdugi :: Korean kimchi of radish cut into small cubes; the name comes from kkakduk, a word for chopping things into neat dice.
+x Vinegar | Brine | Salt | Jar :: That is what you pickle with, not the food that gets pickled.

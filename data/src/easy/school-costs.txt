@@ -1,0 +1,67 @@
+id: school-costs
+text: Name something families have to pay for when a kid goes to school.
+category: misc
+flavor: Back to school means back to spending. Even the drowned academy still sends home a list of supplies.
+rules: Anything that costs money for going to school, from uniforms and books to trips, tech and lunches.
+---
+1 Uniform | Uniforms | School uniform | Uniforn | Uniformm | Jumper | School jumper | Blazer | Polo shirt | Dress | Tunic | Skirt | Shorts | Pants | Socks | Tights
+1 Shoes | School shoes | Black shoes | Runners | Sneakers | Sports shoes | Joggers | Trainers | Shooes | Shoe
+1 Books | Textbooks | Text books | Exercise books | Workbooks | Booklist | Book list | Bookz | Text book | Reading books
+1 Stationery | Stationary | Pencils | Pens | Pencil case | Ruler | Eraser | Rubber | Glue stick | Sharpener | Highlighters | Coloured pencils | Textas | Markers | Scissors | Stationry
+1 School bag | Bag | Backpack | Schoolbag | Back pack | Satchel | School backpack
+1 Lunch | Lunchbox | Lunch box | Canteen | Tuck shop | Tuckshop | Lunch order | Lunch orders | Recess | Snacks | Food | Canteen money
+1 School fees | Fees | Tuition | School fee | Tuition fees | Private school fees | Voluntary contributions | Contributions | Levies | Levy
+1 Excursions | Excursion | School trip | Field trip | Excursion money | Incursion | Incursions | Excurshun
+2 Laptop | Computer | iPad | Tablet | Chromebook | Device | BYOD | Bring your own device | Laptop program
+2 Calculator | Scientific calculator | Graphics calculator | Calculater | CAS calculator
+2 Hat | School hat | Sun hat | Bucket hat | Broad brim hat | Cap | Legionnaire hat
+2 Sports uniform | PE uniform | Sport uniform | Tracksuit | Trackies | House shirt | Sports shirt
+2 Camp | School camp | Camps | Year 6 camp | Year 9 camp | Overnight camp
+2 Bus fare | Bus | School bus | Transport | Train fare | Opal card | Myki | Go card | Petrol | Driving | Bus pass
+2 Water bottle | Drink bottle | Bottle | Waterbottle
+2 Sports | Sport fees | Sports carnival | Swimming carnival | Athletics carnival | Swimming lessons | Interschool sport
+2 Music lessons | Instrument | Instrument hire | Band | Music | Piano lessons | Guitar lessons | Instrumental program
+2 Tutoring | Tutor | Tutors | Homework help | Kumon | Coaching college | Tutering
+2 Photos | School photos | Class photo | School photo | Photo day
+2 Yearbook | Year book | School magazine | Annual
+2 Formal | School formal | Formal dress | Suit | Prom | Year 12 formal | Graduation | Formal tickets
+2 Before school care | After school care | OSHC | Before and after school care | Vacation care | Holiday care
+2 Fundraising | Fundraiser | Raffle tickets | Chocolate drive | Fete | School fete | Walkathon | Colour run | Lapathon | Bake sale | Cake stall | Mufti day | Free dress day | Gold coin donation | Gold coin
+2 Library fines | Lost books | Overdue books | Library book
+2 Lost property | Replacing lost things | Lost jumper | Lost hat | Lost drink bottle
+2 Art supplies | Art smock | Paint | Paints | Paintbrushes | Art kit | Art fee
+2 Headphones | Earphones | Earbuds | Headset
+2 Book covers | Contact | Contact paper | Book cover | Labels | Name labels | Name tags
+2 Swimming gear | Swimmers | Goggles | Swimming cap | Togs | Bathers | Rash vest
+2 Sunscreen | Sunblock | Suncream | Sun cream
+2 Haircut | Hair ties | Hair bands | Scrunchies | Hair ribbons | Hair clips
+2 Glasses | Reading glasses | Eye test | Contacts
+2 Dentist | Braces | Orthodontist
+2 Bike | Bicycle | Scooter | Helmet | Bike helmet | Bike lock
+2 Phone | Mobile | Mobile phone | Phone plan
+2 Internet | Wi-Fi | WiFi | Home internet | Printer | Printer ink | Printing | Paper
+2 Desk | Study desk | Desk lamp | Chair
+2 Concert | School concert | School play | Musical | Costume | Costumes | Dress-up day | Book Week costume | Book week
+2 Competitions | Maths competition | Spelling bee | Debating | ICAS | ICAS tests | Olympiad
+2 Elective fees | Subject fees | Cooking ingredients | Food tech | Woodwork materials | Science kit | Materials fee
+2 Apps | Software | Subscriptions | Mathletics | Reading Eggs | Canva | Microsoft Office | Online program
+2 Lunch money | Pocket money | Spending money
+2 Raincoat | Umbrella | Rain jacket | Winter coat | Jacket | Scarf | Gloves | Beanie
+3 Enrolment fee | Application fee | Waiting list fee | Registration fee | Enrollment fee
+3 School building fund | Building fund | Library fund
+3 Overseas trip | Exchange program | Language trip | Ski trip | Snow trip | Trip to Canberra | Canberra trip
+3 Leavers jersey | Leavers jumper | Year 12 jersey | Senior jersey | Year 6 shirt
+3 Muck-up day | Schoolies | Graduation dinner | Valedictory dinner
+3 School banking | Dollarmites
+3 Parents and friends | P&F | P&C | PTA | P&C levy | Parent association
+3 Boarding fees | Boarding school | Boarding house
+3 Lockers | Locker | Locker hire | Padlock | Combination lock
+3 Medical forms | Medication | First aid | EpiPen | Puffer | Asthma puffer
+3 Exam fees | Exams | NAPLAN prep | Practice papers | Trial papers | HSC study guides | Study guides
+3 Driving lessons | L plates | Learner driving
+3 Selective school coaching | Scholarship test | Entrance exam
+3 Uniform shop | Second-hand uniform | Secondhand uniform shop
+3 Badges | Captain badge | Pins | Patches
+6 Boater | School boater | Straw boater | Boater hat :: Some schools still make students buy a boater, a stiff, flat straw hat first worn by sailors and rowers in the 1800s.
+x School | Teacher | Principal :: the school and the teachers are not a thing you buy
+x Homework :: free (sadly)

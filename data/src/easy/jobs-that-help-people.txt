@@ -1,0 +1,75 @@
+id: jobs-that-help-people
+text: Name a job where you help people.
+category: misc
+flavor: Helpers keep the world afloat, from the lifesaver to the librarian. Even the deep needs someone on call.
+rules: Any job whose main purpose is helping, caring for, protecting, teaching or serving other people.
+---
+1 Doctor | Doctors | Docter | GP | Surgeon | Physician | Dr
+1 Nurse | Nurses | Nurce | Nursing | Midwife
+1 Teacher | Teachers | Techer | Teecher | Tutor
+1 Firefighter | Fireman | Firewoman | Firefigher | Fire fighter | Firie | Firey
+1 Police officer | Police | Policeman | Policewoman | Cop | Officer | Pollice
+1 Paramedic | Ambulance officer | Ambo | Paramedics | Ambulance driver
+1 Lifeguard | Lifesaver | Life guard | Surf lifesaver
+2 Counsellor | Counselor | Psychologist | Therapist | Psychiatrist | Councellor
+2 Social worker | Case worker | Caseworker | Youth worker | Community worker
+2 Carer | Aged care worker | Disability support worker | Support worker | Personal carer | Care worker | Caregiver | Nursing home worker
+2 Dentist | Dental nurse | Hygienist | Orthodontist
+2 Pharmacist | Chemist
+2 Vet | Veterinarian
+2 Librarian | Library worker
+2 Childcare worker | Child care worker | Early childhood educator | Kindy teacher | Nanny | Babysitter | Au pair
+2 Charity worker | Volunteer | Aid worker | Red Cross worker | Salvos | Salvation Army | Vinnies
+2 Lawyer | Solicitor | Legal aid lawyer | Barrister | Advocate
+2 Physio | Physiotherapist | Occupational therapist | OT | Speech pathologist | Speech therapist
+2 Chaplain | Priest | Minister | Pastor | Imam | Rabbi | Nun
+2 SES volunteer | SES | Rescue worker | Search and rescue | Lifeboat crew | Coast guard
+2 Interpreter | Translator | Sign language interpreter | Auslan interpreter
+2 Crossing guard | Lollipop lady | Lollipop man | School crossing supervisor
+2 Customer service | Call centre worker | Help desk | Receptionist | Customer service officer
+2 Shop assistant | Sales assistant | Retail worker
+2 Waiter | Waitress | Server | Hospitality worker
+2 Bus driver | Driver | Taxi driver | Train driver
+2 Plumber | Electrician | Tradie | Handyman | Builder
+2 Hairdresser | Barber | Beautician
+2 Cleaner | Janitor
+2 Coach | Personal trainer | Sports coach | Swimming teacher
+2 Mental health worker | Mental health nurse | Lifeline counsellor | Crisis counsellor | Helpline worker | Kids Helpline counsellor
+2 Optometrist | Audiologist | Podiatrist | Chiropractor
+2 Dietitian | Nutritionist
+2 Financial adviser | Financial counsellor | Accountant | Tax agent | Bank teller
+2 Real estate agent | Travel agent | Tour guide
+2 Politician | Member of Parliament | MP | Mayor | Councillor | Public servant | Centrelink worker
+2 Postie | Postman | Mail carrier | Courier
+2 Garbage collector | Garbo | Bin man | Rubbish collector
+2 Soldier | Peacekeeper | Navy | Army | Air force
+2 Judge | Magistrate | Mediator
+2 Scientist | Medical researcher | Researcher
+2 Chef | Cook | Canteen worker
+2 Pilot | Flight attendant | Cabin crew
+2 Security guard | Bouncer | Guard
+3 Ranger | Park ranger | Wildlife carer
+3 Refugee worker | Settlement worker | Migration agent
+3 Homeless shelter worker | Outreach worker | Food bank worker | OzHarvest worker | Soup kitchen volunteer
+3 Ombudsman | Advocate for patients | Patient advocate
+3 Doula | Lactation consultant | Maternal health nurse
+3 Funeral director | Celebrant | Marriage celebrant | Grief counsellor
+3 Guide dog trainer | Assistance dog trainer
+3 Life coach | Careers adviser | Careers counsellor | Mentor
+3 Teacher's aide | Learning support officer | Integration aide
+3 Prison officer | Corrections officer | Parole officer | Probation officer
+3 Remedial massage therapist | Massage therapist | Masseuse
+3 Diplomat | Ambassador | Consul
+3 Union organiser | Union rep | Delegate
+3 Mechanic | Roadside assistance | NRMA patrol | RACV patrol | Tow truck driver
+3 IT support | Tech support
+3 Kids' entertainer | Clown | Magician | Party entertainer
+3 Music therapist | Art therapist | Play therapist
+3 Radiographer | Sonographer | Lab technician | Pathology collector
+3 Wedding planner | Event planner
+3 Air traffic controller
+3 Tutor for reading | Literacy tutor | ESL teacher | English teacher
+3 Volunteer firefighter | RFS volunteer | CFA volunteer
+3 Flying doctor | Royal Flying Doctor Service | RFDS
+6 Clown doctor :: Clown doctors are trained performers who visit children in hospital to make them laugh. In Australia, the Humour Foundation has run them since 1997.
+x Superhero | Batman | Superman :: they help, but it's not a real job

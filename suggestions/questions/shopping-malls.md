@@ -1,0 +1,376 @@
+# Name a famous shopping centre, mall, arcade or shopping street.
+
+Question id: `shopping-malls` · category: geography · source: `data/daily-more.json`
+
+Rules: Any real shopping centre, mall, arcade, bazaar, market hall or famous shopping street, past or present.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (343 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (8)
+
+- Chadstone — Chadstone Shopping Centre | Chaddy | Chadston | Chadstone the Fashion Capital
+- Westfield Bondi Junction — Bondi Junction | Westfield Bondi
+- Queen Victoria Building — QVB | Queen Vic Building
+- Mall of America — Mall of Amercia
+- Dubai Mall
+- Westfield Sydney — Westfield Pitt Street | Westfield Sydney City
+- Highpoint — Highpoint Shopping Centre | Highpoint Maribyrnong
+- Pacific Fair — Pacific Fair Shopping Centre
+
+### Tier 2: common (46)
+
+- Westfield Parramatta — Parramatta Westfield
+- Westfield Chermside — Chermside
+- Westfield Doncaster — Doncaster Shoppingtown | Shoppingtown
+- Westfield Fountain Gate — Fountain Gate
+- Westfield Southland — Southland
+- Westfield Garden City — Garden City
+- Westfield Carindale — Carindale
+- Westfield Marion — Marion
+- Westfield Carousel — Carousel
+- Westfield London
+- Westfield Stratford City — Westfield Stratford
+- Macquarie Centre — Macquarie Shopping Centre
+- Castle Towers — Castle Hill Towers
+- The Strand Arcade
+- Pitt Street Mall
+- Melbourne Central
+- Emporium Melbourne — Emporium
+- Bourke Street Mall
+- The Block Arcade
+- Queen Street Mall
+- Rundle Mall
+- Robina Town Centre — Robina
+- Sunshine Plaza
+- Westfield Coomera
+- Harbour Town — Harbour Town Gold Coast
+- Indooroopilly Shopping Centre — Indooroopilly | Indro
+- Eastland — Eastland Shopping Centre
+- Northland — Northland Shopping Centre
+- DFO — Direct Factory Outlets | DFO Homebush | DFO South Wharf | DFO Moorabbin
+- Sylvia Park
+- Harrods
+- Selfridges
+- Covent Garden — Covent Garden Market
+- Galeries Lafayette
+- Galleria Vittorio Emanuele II — Galleria Vittorio Emanuele | Vittorio Emanuele Gallery
+- Mall of the Emirates
+- Grand Bazaar — Kapalıçarşı
+- Marina Bay Sands — Shoppes at Marina Bay Sands
+- Siam Paragon
+- Chatuchak Market — Chatuchak | JJ Market
+- Times Square Hong Kong — Times Square HK
+- Shibuya 109 — 109
+- West Edmonton Mall
+- Rodeo Drive
+- Oculus — Westfield World Trade Center
+- Pike Place Market
+
+### Tier 3: known to fans (284)
+
+- Westfield Knox — Knox City
+- Westfield Hornsby
+- Westfield Chatswood
+- Chatswood Chase
+- Westfield Miranda — Miranda Fair
+- Westfield Penrith
+- Westfield Liverpool
+- Westfield Mt Druitt
+- Westfield Tea Tree Plaza — Tea Tree Plaza
+- Westfield Innaloo
+- Westfield Whitford City — Whitford City
+- Rouse Hill Town Centre
+- Top Ryde City — Top Ryde
+- Broadway Sydney — Broadway Shopping Centre
+- Royal Arcade — Royal Arcade Melbourne
+- Galleria — Melbourne Galleria
+- Adelaide Arcade
+- Hay Street Mall
+- Murray Street Mall
+- Garden City Booragoon — Booragoon
+- Karrinyup — Karrinyup Shopping Centre
+- Westfield Belconnen
+- Canberra Centre
+- Westfield Woden
+- Casuarina Square
+- Westfield Plenty Valley — Plenty Valley
+- Pacific Werribee — Werribee Plaza
+- Birkenhead Point — Birkenhead Point Outlet
+- Westfield Eastgardens — Eastgardens
+- Stockland Merrylands
+- Stockland Shellharbour
+- Stockland Green Hills
+- Westfield Newmarket — Newmarket
+- Commercial Bay
+- Burlington Arcade
+- Bluewater
+- Trafford Centre
+- Meadowhall
+- Bullring — Bullring Birmingham
+- Metrocentre — MetroCentre Gateshead
+- Lakeside — Lakeside Thurrock
+- Printemps
+- Le Bon Marché — Bon Marche
+- Forum des Halles — Les Halles | Westfield Forum des Halles
+- KaDeWe — Kaufhaus des Westens
+- Ibn Battuta Mall
+- Yas Mall
+- Spice Bazaar — Egyptian Bazaar
+- Istinye Park
+- Cevahir — Istanbul Cevahir
+- Iran Mall
+- Avenues Mall — The Avenues
+- ION Orchard
+- VivoCity
+- Orchard Road
+- CentralWorld
+- IconSiam
+- MBK Center — MBK | Mah Boon Krong
+- Terminal 21
+- Suria KLCC — KLCC
+- Pavilion Kuala Lumpur — Pavilion KL
+- Mid Valley Megamall — Mid Valley
+- 1 Utama
+- SM Megamall — Megamall
+- SM Mall of Asia — Mall of Asia
+- Grand Indonesia
+- Plaza Indonesia
+- Pondok Indah Mall
+- Harbour City
+- IFC Mall
+- Pacific Place
+- Ladies' Market
+- Taipei 101 Mall
+- Wangfujing
+- Nanjing Road
+- New South China Mall
+- Golden Resources Mall
+- Global Harbor
+- Raffles City
+- IFS Chengdu
+- Ginza Six — Ginza
+- Omotesando Hills
+- Roppongi Hills
+- Tokyo Midtown
+- Lalaport — LaLaport Tokyo-Bay
+- Aeon Mall — Aeon Lake Town
+- Canal City Hakata
+- Lotte World Mall — Lotte World
+- COEX Mall — Starfield COEX
+- Starfield Hanam
+- Myeongdong
+- Dongdaemun — Doota
+- Phoenix Marketcity
+- Lulu Mall
+- DLF Mall of India
+- Select Citywalk
+- Chandni Chowk
+- Eaton Centre — Toronto Eaton Centre | CF Toronto Eaton Centre
+- Yorkdale
+- Square One
+- Metrotown
+- The Grove
+- Beverly Center
+- South Coast Plaza
+- King of Prussia — King of Prussia Mall
+- Aventura Mall
+- Sawgrass Mills
+- Tysons Corner Center — Tysons Corner
+- Roosevelt Field
+- American Dream
+- The Galleria Houston — Houston Galleria
+- Water Tower Place
+- Woodfield Mall
+- Ala Moana Center — Ala Moana
+- Fashion Show Mall
+- Caesars Forum Shops — Forum Shops at Caesars
+- Southdale Center — Southdale
+- Faneuil Hall — Quincy Market
+- The Shops at Columbus Circle
+- Hudson Yards
+- Brookfield Place
+- Centro Santa Fe
+- Plaza Satélite
+- Antara
+- Shopping Iguatemi — Iguatemi
+- JK Iguatemi
+- Galerías Pacífico — Galerias Pacificas
+- Costanera Center
+- Parque Arauco
+- Sandton City
+- Mall of Africa
+- Canal Walk
+- V&A Waterfront — Victoria & Alfred Waterfront
+- Menlyn Park — Menlyn
+- Gateway Theatre of Shopping — Gateway
+- Two Rivers Mall
+- Mall of Egypt
+- City Stars
+- Arndale — Manchester Arndale
+- Brent Cross
+- Westfield Shepherd's Bush
+- Liverpool ONE
+- St David's — St David's Cardiff
+- Buchanan Galleries
+- Princes Square
+- Silverburn
+- Leeds Kirkgate Market — Kirkgate Market
+- Victoria Quarter
+- Westquay
+- Cabot Circus
+- Highcross
+- Grand Arcade
+- Leadenhall Market
+- Royal Exchange
+- Piccadilly Arcade
+- Passage des Panoramas
+- Galerie Vivienne
+- Passage Jouffroy
+- La Samaritaine — Samaritaine
+- Galleria Umberto I — Galleria Umberto
+- Mall of Berlin
+- Westfield Hamburg-Überseequartier
+- Mall of Scandinavia
+- Emporia
+- Nordstan
+- Fisketorvet
+- Field's
+- Kamppi
+- Stockmann
+- GUM — GUM Moscow
+- Aviapark
+- Afimall
+- Westfield Mall of the Netherlands — Mall of the Netherlands
+- Magna Plaza
+- Galeries Royales Saint-Hubert — Saint-Hubert Galleries
+- Centro Comercial Colombo — Colombo
+- Vasco da Gama
+- La Maquinista
+- Xanadú
+- Parquesur
+- Puerto Venecia
+- El Corte Inglés
+- Arkadia
+- Złote Tarasy
+- Palladium Prague
+- Westend City Center — WestEnd
+- Belgrade Waterfront Galerija — Galerija Belgrade
+- Ocean Plaza
+- Lavina Mall
+- Mega Silk Way
+- Dordoi Bazaar
+- Siab Bazaar
+- Chorsu Bazaar
+- Tehran Grand Bazaar — Tehran Bazaar
+- Isfahan Grand Bazaar — Isfahan Bazaar
+- Tabriz Bazaar
+- Khan el-Khalili — Khan al-Khalili
+- Souq Waqif
+- Gold Souk — Dubai Gold Souk
+- Mall of Qatar
+- Villaggio Mall
+- The Mall Athens
+- Golden Hall
+- Sarona Market
+- Azrieli Center — Azrieli Mall
+- Mahane Yehuda — Mahane Yehuda Market
+- Mamilla Mall
+- Morocco Mall
+- Garden City Mall Nairobi
+- Ikeja City Mall
+- Accra Mall
+- Westfield Valley Fair — Valley Fair
+- Westfield San Francisco Centre
+- Stanford Shopping Center
+- Fashion Island
+- Glendale Galleria
+- The Americana at Brand — Americana
+- Del Amo Fashion Center — Del Amo
+- Westfield Century City — Century City
+- Westfield Topanga
+- Scottsdale Fashion Square
+- Cherry Creek Shopping Center
+- NorthPark Center
+- Lenox Square
+- Bal Harbour Shops
+- Dadeland Mall
+- Destiny USA
+- Garden State Plaza
+- Mall at Short Hills — Short Hills
+- Natick Mall
+- Easton Town Center
+- Galleria Dallas
+- Woodbury Common
+- Northgate Mall
+- Dixie Square Mall
+- Randall Park Mall
+- Rolling Acres Mall
+- Roselands
+- Westfield Burwood
+- Westfield Warringah Mall — Warringah Mall
+- Westfield Kotara — Kotara
+- Westfield Tuggerah — Tuggerah
+- Stockland Wetherill Park — Wetherill Park
+- Bankstown Central — Bankstown Square
+- Westfield Hurstville — Hurstville
+- Westfield North Lakes — North Lakes
+- Westfield Helensvale — Helensvale
+- Westfield West Lakes — West Lakes
+- Lakeside Joondalup — Joondalup
+- Midland Gate
+- Morley Galleria — Galleria Morley
+- Westfield Airport West — Airport West
+- Westfield Geelong — Geelong
+- Pacific Epping — Epping Plaza
+- Northcote Plaza
+- The Glen — The Glen Shopping Centre
+- Forest Hill Chase
+- Box Hill Central
+- Brandon Park
+- Eastlands — Eastlands Rosny Park
+- Cat & Fiddle Arcade
+- Centrepoint Arcade — Centrepoint Mall Hobart
+- The Myer Centre — Myer Centre Brisbane | Myer Centre Adelaide
+- Brisbane Arcade
+- Regent Arcade
+- Rundle Place
+- Adelaide Central Plaza
+- Harbour Town Adelaide
+- Imperial Arcade
+- Capitol Arcade
+- Centre Place — Centre Way
+- Howey Place
+- Southgate — Southgate Arts & Leisure
+- QV Melbourne — QV
+- Queen Victoria Market — Queen Vic Market | Vic Market
+- Prahran Market
+- South Melbourne Market
+- Paddy's Markets
+- Rocks Markets
+- Salamanca Market
+- Eumundi Markets
+- Fremantle Markets
+- Adelaide Central Market
+- Mindil Beach Sunset Market — Mindil Beach Market
+
+### Tier 4: obscure (4)
+
+- Stoa of Attalos
+- Agora of Athens — Ancient Agora
+- Grainger Market
+- Royal Arcade Norwich
+
+### Tier 6: rare jackpots (1)
+
+- Trajan's Market — Mercati di Traiano | Markets of Trajan
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Coles | Woolworths | Kmart | Myer — "those are shops, not the centre they sit in"
+- Amazon | eBay — "that's online shopping, not a centre you visit"

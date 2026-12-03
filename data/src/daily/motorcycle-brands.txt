@@ -1,0 +1,152 @@
+id: motorcycle-brands
+text: Name a motorbike or scooter maker.
+category: misc
+flavor: Two wheels, one engine and a long coast road at night. Something with headlights follows from the water.
+rules: Any real company or brand that makes motorbikes, scooters or mopeds, past or present, from any country.
+---
+1 Harley-Davidson | Harley Davidson | Harley | Harleys | Harley Davison | Harly Davidson | Harley Davidsen
+1 Honda | Honda Motorcycles | Hondas
+1 Yamaha | Yamaha Motor | Yamah | Yamaya
+1 Kawasaki | Kawasaki Motorcycles | Kawazaki | Kawasake | Kwaka
+1 Suzuki | Suzuki Motorcycles | Susuki | Suzuky
+1 Ducati | Ducatti | Ducarti | Docati
+1 Vespa | Vesper | Vespas
+1 BMW | BMW Motorrad | Beemer | Beamer
+2 Triumph | Triumph Motorcycles | Triumf
+2 KTM
+2 Royal Enfield | Enfield
+2 Indian | Indian Motorcycle | Indian Motorcycles
+2 Aprilia | Aprillia
+2 Moto Guzzi | Guzzi
+2 MV Agusta | MV
+2 Piaggio
+2 Husqvarna | Husky
+2 Benelli
+2 Norton | Norton Motorcycles
+2 BSA | Birmingham Small Arms
+2 Bajaj | Bajaj Auto
+2 Hero | Hero MotoCorp | Hero Honda
+2 TVS | TVS Motor
+2 Lambretta
+2 Zero | Zero Motorcycles
+2 Can-Am | Can Am
+2 Polaris
+2 Victory | Victory Motorcycles
+2 Buell
+2 Gas Gas | GasGas
+2 Beta
+3 Sherco
+3 Husaberg
+2 Bimota
+2 Cagiva
+3 Gilera
+3 Laverda
+2 Vincent | Vincent HRD
+3 Velocette
+3 Matchless
+3 AJS
+3 Ariel
+3 Brough Superior
+3 Excelsior | Excelsior-Henderson
+3 Henderson
+3 Crocker
+2 Kymco
+2 SYM | Sanyang
+2 CFMoto | CF Moto
+3 Loncin
+3 Zongshen
+3 Lifan
+3 QJ Motor | Qianjiang
+3 Daelim
+2 Hyosung
+2 Niu | NIU
+2 Segway | Segway-Ninebot | Ninebot
+2 Super Soco
+3 Energica
+3 LiveWire
+3 Cake
+3 Stark Future | Stark
+2 Sur-Ron | Surron
+3 Talaria
+2 Peugeot Motocycles | Peugeot Scooters | Peugeot
+3 Derbi
+3 Rieju
+3 Montesa
+3 Bultaco
+3 Ossa
+3 Sanglas
+3 Mash
+3 Brixton
+3 Lexmoto
+3 Herald | Herald Motor Company
+3 CCM
+3 Hesketh
+3 Rokon
+2 Ural | IMZ-Ural
+3 Dnepr
+2 Jawa
+3 ČZ | CZ
+3 MZ | MuZ
+3 Simson
+3 DKW
+3 NSU
+3 Zündapp | Zundapp
+3 Horex
+3 Hercules
+3 Kreidler
+3 Puch
+3 Motobécane | Motobecane
+3 Solex | VéloSoleX | Velosolex
+3 Garelli
+3 Italjet
+3 Malaguti
+3 Mondial | FB Mondial
+3 Fantic
+3 SWM
+3 Moto Morini | Morini
+2 Mahindra | Mahindra Two Wheelers
+3 Ather | Ather Energy
+3 Ola Electric | Ola
+3 Revolt
+3 Kinetic
+3 Rajdoot
+3 Jawa Yezdi | Yezdi
+3 Modenas
+3 Vinfast | VinFast
+3 Gogoro
+3 Yadea
+3 Aima
+3 Tailg
+3 Haojue
+3 Dayang
+3 Keeway
+3 Daimler | Daimler Motoren Gesellschaft
+3 Pope | Pope Manufacturing
+3 Thor
+3 Flying Merkel | Merkel
+3 Pierce | Pierce-Arrow
+3 Cleveland
+3 Ace | Ace Motor Corporation
+3 Iver Johnson
+3 Cyclone
+3 Sunbeam
+3 Scott
+3 Rudge | Rudge-Whitworth
+3 Douglas
+3 Francis-Barnett
+3 James
+3 Greeves
+3 Panther | Phelon & Moore
+3 Silk
+3 Quasar
+3 Wilkinson | TMC
+3 Bradbury
+3 Sondors
+3 Arch Motorcycle | Arch
+3 Confederate | Curtiss Motorcycles
+3 Viper
+3 Motus
+3 Janus
+6 Hildebrand & Wolfmüller | Hildebrand and Wolfmuller | Hildebrand & Wolfmuller :: Built in Munich from 1894, the Hildebrand & Wolfmüller was the first motorcycle ever sold to the public in numbers, and the first called a motorrad.
+x Ninja | Fireblade | Vespa GTS | Sportster :: that's a model, not the maker
+x Toyota | Ford | Holden :: they make cars, not motorbikes

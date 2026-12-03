@@ -1,0 +1,84 @@
+id: things-in-a-museum
+text: Name something you might see in a museum.
+category: culture
+flavor: Glass cases line the drowned halls. One of them is empty, and the little card says it is still on display.
+rules: Any exhibit, object, display or everyday museum thing you could see on a visit, by its usual name.
+---
+1 Dinosaur | Dinosaurs | Dinosaur bones | Dinosaur skeleton | T. rex | T-rex | Dinasour | Dinosour
+1 Skeleton | Skeletons | Bones | Skelaton
+1 Fossil | Fossils | Fosil | Fossills
+1 Mummy | Mummies | Egyptian mummy | Mumy
+1 Painting | Paintings | Art | Artwork | Pictures | Paintng
+1 Statue | Statues | Sculpture | Sculptures | Bust | Busts | Statchoo
+1 Display case | Glass case | Cabinet | Display cabinet | Showcase | Glass box | Case
+1 Tour guide | Guide | Museum guide | Docent | Tour
+1 Gift shop | Museum shop | Souvenir shop | Souvenirs | Gift store | Shop
+1 Signs | Labels | Information signs | Plaques | Placard | Info boards | Captions
+2 Artefacts | Artifacts | Artefact | Artifact | Relics | Antiques | Old things
+2 Gems | Gemstones | Crystals | Minerals | Rocks | Diamonds | Gold
+2 Coins | Old coins | Old money | Medals
+2 Pottery | Vases | Vase | Pots | Urns | Ancient pots | Amphora
+2 Jewellery | Jewelry | Crowns | Crown | Crown jewels | Necklaces | Rings
+2 Weapons | Swords | Sword | Spears | Shields | Bows | Cannon | Guns
+2 Armour | Armor | Suit of armour | Suit of armor | Knight's armour | Helmet | Helmets
+2 Tools | Stone tools | Ancient tools | Axes | Spearheads
+2 Maps | Old maps | Map | Globe | Globes
+2 Stuffed animals | Taxidermy | Stuffed birds | Specimens | Animal specimens
+2 Whale skeleton | Blue whale skeleton | Whale bones | Giant squid | Squid in a jar
+2 Butterflies | Insects | Beetles | Bugs | Pinned butterflies
+2 Jars | Specimen jars | Things in jars | Pickled animals
+2 Meteorite | Meteorites | Space rock | Moon rock
+2 Rocket | Space suit | Spacesuit | Astronaut suit | Satellite | Space shuttle | Spacecraft
+2 Planes | Plane | Old plane | Aeroplane | Airplane | Biplane | Helicopter
+2 Cars | Old cars | Vintage cars | Steam engine | Train | Trains | Locomotive | Carriage
+2 Boats | Ship | Ships | Model ship | Canoe | Shipwreck
+2 Costumes | Clothes | Old clothes | Dresses | Uniforms | Historic clothing
+2 Books | Old books | Manuscripts | Scrolls | Letters | Documents | Diaries
+2 Photos | Photographs | Old photos | Black and white photos
+2 Models | Model | Dioramas | Diorama | Scale model
+2 Touch screens | Screens | Interactive displays | Videos | Buttons to press
+2 Hands-on exhibits | Interactive exhibits | Science experiments | Activities | Kids' area | Play area
+2 Audio guide | Headphones | Audio tour
+2 Map of the museum | Floor plan | Museum map | Brochure | Pamphlet
+2 Security guard | Guard | Guards | Security | Cameras | CCTV
+2 Velvet rope | Rope barrier | Barrier | Do not touch sign | Do not touch | Please do not touch
+2 Tickets | Ticket desk | Entry | Admission | Front desk | Reception
+2 Café | Cafe | Coffee shop | Museum café
+2 Lockers | Cloakroom | Coat check
+2 Toilets | Bathrooms | Restrooms
+2 Benches | Bench | Seats | Chairs
+2 School groups | School excursion | Students | Class trip | Excursion | Field trip
+2 Lifts | Elevator | Stairs | Escalator | Ramps
+2 Exhibition | Exhibit | Exhibits | Gallery | Galleries | Halls | Rooms
+2 Pharaoh | Sarcophagus | Coffin | Tomb | Egyptian tomb
+2 Hieroglyphics | Hieroglyphs | Rosetta Stone | Papyrus
+2 Totem pole | Masks | Mask | Headdress
+2 Tapestry | Tapestries | Rugs | Quilts | Flags
+2 Clocks | Clock | Old clocks | Grandfather clock | Sundial
+2 Telescope | Microscope | Scientific instruments
+2 Old phones | Old computers | Typewriter | Radio | Gramophone | Record player | Old TV
+2 Toys | Old toys | Dolls | Dollhouse | Teddy bears | Tin toys
+2 Musical instruments | Old instruments | Violin | Piano | Harpsichord
+2 Furniture | Old furniture | Throne | Chairs from history
+2 Woolly mammoth | Mammoth | Sabre-tooth tiger | Megafauna | Diprotodon
+2 Megalodon tooth | Shark teeth | Teeth
+2 Volcano model | Earthquake simulator | Planetarium | Dome
+2 Water fountain | Bubbler
+3 Mosaic | Mosaics | Fresco | Frescos | Stained glass
+3 Tablets | Clay tablets | Cuneiform
+3 Bog body | Bog bodies
+3 Pendulum | Foucault pendulum
+3 Dodo | Dodo skeleton | Thylacine | Tasmanian tiger
+3 Rocking horse | Penny-farthing | Penny farthing | Old bicycle | Bicycles
+3 Wax figures | Waxworks | Wax statues | Mannequins
+3 Holograms | Virtual reality | VR | Projection
+3 Conservator | Curator | Archivist | Restorer
+3 Climate control | Dim lights | Humidity meter
+3 Donation box | Donations box | Donations
+3 Lanyard | Visitor badge | Wristband | Sticker
+3 Ancient Greek vase | Greek vase | Roman coins | Viking helmet | Samurai armour | Samurai sword | Katana
+3 Gold nugget | Welcome Stranger | Gold rush
+3 Ned Kelly's armour | Ned Kelly armour | Phar Lap | Phar Lap's heart
+3 Elgin Marbles | Parthenon Marbles | Mona Lisa | Venus de Milo | Terracotta warriors
+6 Cabinet of curiosities | Wunderkammer | Curiosity cabinet :: Before museums, rich collectors kept rooms crammed with odd objects. These cabinets of wonders grew into the first public museums.
+x Rides | Roller coaster | Ferris wheel | Dodgem cars :: That is a theme park day out, not a museum one.

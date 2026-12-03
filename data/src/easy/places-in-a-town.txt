@@ -1,0 +1,139 @@
+id: places-in-a-town
+text: Name a place or building you might find in a town.
+category: geography
+flavor: Main street, the post office, the pub on the corner. Every town has one door that nobody opens.
+rules: Any kind of building, shop, service or public place you would find in a town or city, by its everyday name.
+---
+1 School | Schools | Skool | Primary school | High school | Public school
+1 Library | Libary | Liberry | Public library | Libraries
+1 Hospital | Hospitol | Hopsital | Hosptial
+1 Shop | Shops | Store | Stores | Corner shop | Corner store
+1 Supermarket | Super market | Grocery store | Coles | Woolworths | Woolies | Aldi | IGA | Grocer
+1 Park | Parks | Playground | Play ground | Reserve
+1 Post office | Post Office | PO | Australia Post | Postoffice
+1 Bank | Banks | ATM
+1 Police station | Cop shop | Police | Police Station | Polise station
+1 Church | Churches | Chapel | Cathedral
+2 Fire station | Fire Station | Fire brigade | Firestation
+2 Pub | Hotel pub | Tavern | Bar | Pubs
+2 Hotel | Motel | Inn | Hostel | Hotell
+2 Cafe | Café | Coffee shop | Cafeteria | Caffe
+2 Restaurant | Restraunt | Resturant | Restaraunt | Diner | Bistro
+2 Bakery | Bakers | Baker | Bakehouse | Bakerie
+2 Butcher | Butchers | Butcher shop | Butchery
+2 Chemist | Pharmacy | Drug store | Drugstore | Chemmist
+2 Doctor | Doctors | Doctor's surgery | Medical centre | Clinic | GP | Surgery
+2 Dentist | Dentists | Dental clinic
+2 Vet | Vets | Veterinary clinic | Vet clinic | Animal hospital
+2 Petrol station | Servo | Service station | Gas station | Garage | Petrol stattion
+2 Train station | Railway station | Station | Train Station | Railway
+2 Bus stop | Bus station | Bus depot | Bus interchange
+2 Town hall | Council | Council chambers | City hall | Town Hall | Shire hall
+2 Court | Courthouse | Court house | Law court
+2 Museum | Museums | Musuem
+2 Art gallery | Gallery | Galleries
+2 Cinema | Movie theatre | Movies | Picture theatre | Pictures | Movie theater | Cinemas
+2 Theatre | Theater | Playhouse
+2 Shopping centre | Mall | Shopping mall | Westfield | Shopping center | Plaza
+2 Market | Markets | Farmers market | Flea market
+2 Swimming pool | Pool | Aquatic centre | Swim centre | Public pool | Baths
+2 Gym | Gymnasium | Fitness centre | Leisure centre
+2 Sports ground | Oval | Footy oval | Stadium | Sports field | Football field | Cricket ground
+2 Newsagent | Newsagency | Newsagents | Paper shop
+2 Hairdresser | Hairdressers | Barber | Barbers | Hair salon | Salon
+2 Bottle shop | Bottle-o | Bottlo | Liquor store | Off-licence
+2 Fish and chip shop | Fish and chips | Chippy | Chip shop | Takeaway | Take away
+2 McDonald's | Maccas | McDonalds | KFC | Hungry Jack's | Fast food | Burger King
+2 Pizza shop | Pizza place | Pizzeria | Dominos
+2 Fruit shop | Greengrocer | Fruit and veg shop | Green grocer
+2 Hardware store | Hardware | Bunnings | Hardware shop
+2 Clothes shop | Clothing store | Boutique | Op shop | Opportunity shop | Charity shop | Thrift shop
+2 Toy shop | Toy store | Toyshop
+2 Bookshop | Book shop | Bookstore | Book store
+2 Department store | Kmart | Target | Big W | Myer | David Jones
+2 Laundromat | Laundrette | Dry cleaner | Dry cleaners
+2 Car park | Parking lot | Carpark | Parking
+2 Kindergarten | Kindy | Preschool | Pre-school | Childcare | Daycare | Day care
+2 University | Uni | College | TAFE | Universty
+2 Nursing home | Aged care | Retirement village | Old people's home
+2 Mosque | Masjid
+2 Temple | Synagogue | Gurdwara | Mandir
+2 Cemetery | Graveyard | Cemetary | Cemetry
+2 Factory | Factories | Warehouse | Workshop
+2 Office | Offices | Office building | Office block
+2 Skyscraper | Tower | Tower block | High rise
+2 Apartment | Apartments | Flats | Block of flats | Units
+2 House | Houses | Home | Homes
+2 Farm | Farms
+2 Airport | Aerodrome | Airfield | Air port
+2 Port | Harbour | Wharf | Marina | Jetty | Pier | Dock
+2 Beach | Beaches
+2 Zoo | Wildlife park | Petting zoo | Aquarium
+2 Bridge | Bridges
+2 Road | Street | Main street | High street | Roundabout | Traffic lights | Footpath
+2 Fountain | Statue | Monument | War memorial | Clock tower | Memorial
+2 Garden | Botanic garden | Botanical gardens | Community garden
+2 Skate park | Skatepark | BMX track
+2 Bowling alley | Ten pin bowling | Tenpin bowling | Bowling club | Lawn bowls club
+2 Golf course | Golf club | Mini golf | Putt putt
+2 Tennis court | Tennis club | Tennis courts
+2 RSL | RSL club | Leagues club | Club | Bowlo
+2 Community centre | Community hall | Scout hall | Youth centre | Hall
+2 Tourist information | Visitor centre | Info centre | Information centre
+2 Ambulance station | Ambo station
+2 Electricity substation | Power station | Power plant
+2 Water tower | Water tank | Dam | Reservoir
+2 Rubbish tip | Tip | Dump | Recycling centre | Landfill
+2 Car wash | Carwash
+2 Mechanic | Car repairs | Auto shop | Tyre shop
+2 Car yard | Car dealer | Car dealership | Car showroom
+2 Ice cream shop | Gelato shop | Ice creamery | Gelateria
+2 Sweet shop | Lolly shop | Candy store | Milk bar | Deli | Corner deli
+2 Florist | Flower shop | Florists
+2 Jeweller | Jewellery shop | Jewelry store | Jewellers
+2 Pet shop | Pet store | Petshop
+2 Real estate agent | Real estate | Estate agent
+2 Lawyer | Solicitor | Law firm
+2 Gaol | Jail | Prison | Lock-up | Lockup
+3 Arcade | Video arcade | Timezone | Amusement arcade
+3 Escape room | Laser tag | Trampoline park
+3 Music shop | Record shop | Record store
+3 Phone shop | Phone store | Telstra shop | Optus shop
+3 Electronics store | JB Hi-Fi | Harvey Norman | The Good Guys
+3 Optometrist | Optician | Specsavers | Eye doctor
+3 Physio | Physiotherapist | Chiropractor
+3 Nail salon | Beauty salon | Spa | Day spa
+3 Tattoo parlour | Tattoo shop
+3 Tailor | Dressmaker | Alterations
+3 Shoe shop | Shoe store | Cobbler | Shoe repair | Key cutting
+3 Antique shop | Antiques | Second-hand shop | Pawn shop
+3 Craft shop | Spotlight | Art supply shop
+3 Sports shop | Rebel | Sports store
+3 Bike shop | Bicycle shop
+3 Travel agent | Travel agency | Flight Centre
+3 Courier depot | Parcel locker
+3 Printer | Print shop | Officeworks
+3 Brewery | Winery | Distillery
+3 Bike path | Cycleway | Walking track
+3 Lookout | Look out | Scenic lookout
+3 Lighthouse | Light house
+3 Showground | Show grounds | Racecourse | Race track | Speedway
+3 Caravan park | Campground | Holiday park
+3 Picnic area | Barbecue area | BBQ area
+3 Public toilet | Toilets | Toilet block | Dunny | Restroom
+3 Bus shelter | Taxi rank | Rideshare pickup
+3 Sale yards | Saleyards | Livestock market
+3 Grain silo | Silos | Silo
+3 Fire tower | Lookout tower
+3 Velodrome | Ice rink | Ice skating rink | Roller rink
+3 Planetarium | Observatory | Science centre
+3 Concert hall | Opera house | Music venue
+3 Convention centre | Exhibition centre | Showroom
+3 Radio station | TV station | Newspaper office
+3 Embassy | Consulate
+3 Parliament | Parliament House
+3 Mint | Coin factory
+3 Abattoir | Slaughterhouse
+6 Mechanics' Institute | Mechanics Institute | School of Arts :: A 19th-century hall where working people could borrow books and attend lectures. Many Australian towns still have one, now used as a library or hall.
+x Town | City | Village | Suburb | Country :: That is the whole place, not a building in it.
+x Moon | Space station | Volcano :: You would not find that in a town.

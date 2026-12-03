@@ -1,0 +1,367 @@
+# Name a famous novelist.
+
+Question id: `novelists` · category: culture · source: `data/daily-more.json`
+
+Rules: Any famous writer of novels, from any country or century, by surname, full name or pen name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (335 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Jane Austen — Austen | Jane Austin | Austin
+- Charles Dickens — Dickens | Charles Dickins | Dickins
+- J.K. Rowling — Rowling | Joanne Rowling | Robert Galbraith | JK Rowlings
+- Stephen King — King | Steven King
+- George Orwell — Orwell | Eric Blair | Eric Arthur Blair | George Orwel
+- Agatha Christie — Christie | Agatha Christy
+- Mark Twain — Twain | Samuel Clemens | Samuel Langhorne Clemens
+- Ernest Hemingway — Hemingway | Earnest Hemingway | Hemmingway
+- Leo Tolstoy — Tolstoy | Lev Tolstoy | Tolstoi | Leo Tolstoi
+- J.R.R. Tolkien — Tolkien | Tolkein
+
+### Tier 2: common (61)
+
+- Charlotte Brontë
+- Emily Brontë
+- Anne Brontë
+- Mary Shelley — Mary Wollstonecraft Shelley | Shelley
+- Bram Stoker — Stoker | Abraham Stoker
+- F. Scott Fitzgerald — Scott Fitzgerald | Fitzgerald | Scott Fitzgerrald
+- John Steinbeck — Steinbeck | John Steinbek
+- Harper Lee — Nelle Harper Lee
+- Virginia Woolf — Woolf | Virginia Wolf | Virginia Wolfe
+- Fyodor Dostoevsky — Dostoevsky | Dostoyevsky | Dostoevski | Dostoyevski | Fyodor Dostoyevsky
+- Victor Hugo — Hugo
+- Alexandre Dumas — Dumas | Alexander Dumas
+- Jules Verne — Verne | Jules Vern
+- H.G. Wells — Herbert George Wells
+- Thomas Hardy — Hardy
+- George Eliot — Mary Ann Evans | George Elliot
+- Oscar Wilde — Wilde | Oscar Wild
+- Robert Louis Stevenson — Stevenson | RL Stevenson | Robert Louis Stephenson
+- Arthur Conan Doyle — Conan Doyle | Sir Arthur Conan Doyle | Doyle
+- Herman Melville — Melville | Herman Melvile
+- Nathaniel Hawthorne — Hawthorne | Nathaniel Hawthorn
+- Louisa May Alcott — Alcott | Louisa Alcott
+- Toni Morrison — Morrison
+- William Faulkner — Faulkner | William Falkner
+- James Joyce — Joyce
+- Aldous Huxley — Huxley | Aldus Huxley
+- Ray Bradbury — Bradbury
+- Margaret Atwood — Atwood
+- Gabriel García Márquez — Garcia Marquez | Gabo | Márquez
+- Franz Kafka — Kafka
+- Haruki Murakami — Murakami
+- Kazuo Ishiguro — Ishiguro
+- Salman Rushdie — Rushdie
+- C.S. Lewis — Clive Staples Lewis | Jack Lewis
+- Roald Dahl — Dahl | Ronald Dahl
+- Enid Blyton — Blyton | Enid Blighton
+- Terry Pratchett — Pratchett | Sir Terry Pratchett | Terry Pratchet
+- Neil Gaiman — Gaiman | Neil Gaimen
+- Douglas Adams — Adams
+- George R.R. Martin — GRRM
+- Dan Brown
+- John Grisham — Grisham
+- James Patterson — Patterson
+- Danielle Steel — Danielle Steele
+- Ian Fleming — Fleming
+- John le Carré — Le Carré | David Cornwell
+- Tim Winton — Winton
+- Patrick White
+- Miles Franklin — Stella Miles Franklin
+- Colleen McCullough — McCullough | Colleen McCullagh
+- Markus Zusak — Zusak | Marcus Zusak
+- Kate Grenville — Grenville
+- Peter Carey — Carey
+- Thomas Keneally — Keneally | Tom Keneally | Thomas Kenneally
+- Richard Flanagan — Flanagan
+- Liane Moriarty — Moriarty | Leanne Moriarty
+- Bryce Courtenay — Courtenay | Bryce Courtney
+- Ruth Park
+- Morris Gleitzman — Gleitzman
+- Andy Griffiths
+- John Marsden — Marsden
+
+### Tier 3: known to fans (216)
+
+- Daphne du Maurier — Du Maurier
+- Evelyn Waugh — Waugh
+- Graham Greene — Greene
+- E.M. Forster — Forster
+- D.H. Lawrence
+- Joseph Conrad — Conrad
+- Rudyard Kipling — Kipling
+- Henry James
+- Edith Wharton — Wharton
+- Anthony Trollope — Trollope
+- Elizabeth Gaskell — Mrs Gaskell | Gaskell
+- Wilkie Collins
+- Walter Scott — Sir Walter Scott
+- Jonathan Swift — Swift
+- Daniel Defoe — Defoe
+- Henry Fielding — Fielding
+- Samuel Richardson
+- Laurence Sterne — Sterne
+- Fanny Burney — Frances Burney
+- Ann Radcliffe
+- Lewis Carroll — Charles Dodgson
+- J.M. Barrie — Barrie
+- Kenneth Grahame
+- Frances Hodgson Burnett
+- L.M. Montgomery — Lucy Maud Montgomery
+- A.A. Milne — AA Milne | Milne
+- P.G. Wodehouse — Wodehouse
+- Somerset Maugham — W. Somerset Maugham
+- Muriel Spark
+- Iris Murdoch
+- Doris Lessing
+- Kingsley Amis
+- Martin Amis
+- Ian McEwan — McEwan
+- Julian Barnes
+- Hilary Mantel — Mantel
+- Zadie Smith
+- Sally Rooney
+- Philip Pullman — Pullman
+- Anthony Horowitz
+- J.G. Ballard
+- Anthony Burgess
+- William Golding — Golding
+- John Wyndham — Wyndham
+- Arthur C. Clarke
+- Isaac Asimov — Asimov
+- Robert A. Heinlein — Heinlein
+- Frank Herbert
+- Philip K. Dick
+- Ursula K. Le Guin — Ursula Le Guin | Le Guin
+- Kurt Vonnegut — Vonnegut
+- Joseph Heller — Heller
+- J.D. Salinger — Salinger
+- Jack Kerouac — Kerouac
+- Truman Capote — Capote
+- Sylvia Plath — Plath
+- Vladimir Nabokov — Nabokov
+- Saul Bellow
+- Philip Roth
+- John Updike — Updike
+- Cormac McCarthy — McCarthy
+- Thomas Pynchon — Pynchon
+- Don DeLillo
+- Jonathan Franzen
+- Donna Tartt
+- Ralph Ellison
+- James Baldwin — Baldwin
+- Zora Neale Hurston
+- Richard Wright
+- Alice Walker
+- Jack London
+- Upton Sinclair
+- Sinclair Lewis
+- Theodore Dreiser
+- Willa Cather
+- Pearl S. Buck — Pearl Buck
+- Margaret Mitchell
+- Ayn Rand
+- Louis L'Amour
+- Zane Grey
+- Edgar Rice Burroughs
+- L. Frank Baum — Frank Baum
+- Laura Ingalls Wilder
+- E.B. White
+- Judy Blume
+- Beverly Cleary
+- S.E. Hinton
+- Madeleine L'Engle
+- Lois Lowry
+- Suzanne Collins
+- Stephenie Meyer — Stephanie Meyer
+- Rick Riordan — Riordan
+- John Green
+- Michael Crichton — Crichton
+- Tom Clancy — Clancy
+- Anne Rice
+- Dean Koontz
+- Raymond Chandler
+- Dashiell Hammett
+- Patricia Highsmith
+- Dorothy L. Sayers — Dorothy Sayers
+- P.D. James
+- Ruth Rendell
+- Ian Rankin
+- Lee Child
+- Jojo Moyes
+- Nicholas Sparks
+- Stieg Larsson
+- Jo Nesbø
+- Paulo Coelho — Coelho
+- Isabel Allende
+- Jorge Luis Borges — Borges
+- Mario Vargas Llosa
+- Julio Cortázar
+- Umberto Eco
+- Italo Calvino
+- Elena Ferrante
+- Primo Levi
+- Albert Camus — Camus
+- Jean-Paul Sartre — Sartre
+- Gustave Flaubert — Flaubert
+- Honoré de Balzac — Balzac
+- Émile Zola — Zola
+- Stendhal
+- Marcel Proust — Proust
+- Voltaire
+- Simone de Beauvoir
+- Colette
+- Antoine de Saint-Exupéry — Saint-Exupery
+- Thomas Mann
+- Hermann Hesse — Herman Hesse
+- Günter Grass
+- Erich Maria Remarque — Remarque
+- Johann Wolfgang von Goethe — Goethe
+- Anton Chekhov — Chekhov
+- Ivan Turgenev — Turgenev
+- Nikolai Gogol — Gogol
+- Alexander Pushkin — Pushkin
+- Mikhail Bulgakov — Bulgakov
+- Boris Pasternak — Pasternak
+- Aleksandr Solzhenitsyn — Solzhenitsyn
+- Miguel de Cervantes — Cervantes
+- Chinua Achebe — Achebe
+- Ngũgĩ wa Thiong'o
+- Wole Soyinka
+- Chimamanda Ngozi Adichie — Adichie
+- J.M. Coetzee — Coetzee
+- Nadine Gordimer
+- Arundhati Roy
+- Vikram Seth
+- R.K. Narayan
+- Rohinton Mistry
+- Yukio Mishima — Mishima
+- Yasunari Kawabata — Kawabata
+- Kenzaburō Ōe
+- Banana Yoshimoto
+- Lu Xun
+- Mo Yan
+- Han Kang
+- Orhan Pamuk
+- Naguib Mahfouz
+- Khaled Hosseini
+- Yann Martel
+- Alice Munro
+- Michael Ondaatje
+- Robertson Davies
+- Eleanor Catton
+- Keri Hulme
+- Janet Frame
+- Witi Ihimaera
+- Christina Stead
+- Henry Handel Richardson
+- Ethel Turner
+- Norman Lindsay
+- Mary Grant Bruce
+- Joan Lindsay
+- Rolf Boldrewood
+- Marcus Clarke
+- Xavier Herbert
+- Katharine Susannah Prichard
+- Eleanor Dark
+- Kylie Tennant
+- George Johnston
+- Charmian Clift
+- Nevil Shute
+- Morris West
+- Arthur Upfield
+- Thea Astley
+- Elizabeth Jolley
+- Helen Garner
+- David Malouf — Malouf
+- Christos Tsiolkas
+- Alexis Wright
+- Kim Scott
+- Melissa Lucashenko
+- Tara June Winch
+- Jane Harper
+- Hannah Kent
+- Trent Dalton
+- Craig Silvey
+- Garth Nix
+- Isobelle Carmody
+- Jackie French
+- Paul Jennings
+- Melina Marchetta
+- Jaclyn Moriarty
+- Emily Rodda
+- Kerry Greenwood
+- Peter Temple
+- Matthew Reilly
+- Di Morrissey
+- Judy Nunn
+- Gerald Murnane
+- Steve Toltz
+- M.L. Stedman
+- Delia Owens
+
+### Tier 4: obscure (47)
+
+- Cao Xueqin
+- Wu Cheng'en
+- Luo Guanzhong
+- Ihara Saikaku
+- Rabelais — François Rabelais
+- Madame de La Fayette
+- Aphra Behn
+- Tobias Smollett
+- Oliver Goldsmith
+- Horace Walpole
+- Matthew Lewis
+- William Beckford
+- Maria Edgeworth
+- Charles Maturin
+- Sheridan Le Fanu
+- Charles Kingsley
+- George MacDonald
+- Elizabeth von Arnim
+- Stella Gibbons
+- Ivy Compton-Burnett
+- Barbara Pym
+- Elizabeth Bowen
+- Rosamond Lehmann
+- Anthony Powell
+- Henry Green
+- Flann O'Brien
+- Machado de Assis
+- Halldór Laxness
+- Knut Hamsun
+- Selma Lagerlöf
+- Sigrid Undset
+- Jaroslav Hašek
+- Bohumil Hrabal
+- Milan Kundera
+- Ismail Kadare
+- Ivo Andrić
+- Giuseppe Tomasi di Lampedusa
+- Alessandro Manzoni
+- Natsume Sōseki
+- Ryūnosuke Akutagawa
+- Tayeb Salih
+- Tsitsi Dangarembga
+- Ama Ata Aidoo
+- Bessie Head
+- Mulk Raj Anand
+- Rabindranath Tagore
+- Qurratulain Hyder
+
+### Tier 6: rare jackpots (1)
+
+- Murasaki Shikibu
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Shakespeare | William Shakespeare | Homer | Emily Dickinson | Robert Frost | Banjo Paterson — "Famous writer, yes, but a playwright or poet rather than a novelist."

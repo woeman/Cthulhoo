@@ -1,0 +1,215 @@
+id: nordic-cities
+text: Name a city or town in a Nordic country.
+category: geography
+flavor: Long white nights, longer dark ones, and harbours where the cold sea knocks on painted wooden doors.
+rules: Any real city or town in Norway, Sweden, Denmark, Finland or Iceland, or in the Faroe Islands, Greenland or Åland.
+---
+1 Stockholm | Stokholm | Stockholme | Stockhom
+1 Oslo | Olso | Osloe | Christiania | Kristiania
+1 Copenhagen | Kobenhavn | København | Copenhagan | Coppenhagen | Copenhaggen
+1 Helsinki | Helsinky | Helsingfors | Helsinkki
+1 Reykjavík | Reykjavik | Reykjavic | Rekjavik | Reykyavik | Reykavik
+1 Bergen | Bergan | Bergin
+1 Gothenburg | Göteborg | Goteborg | Gothenberg | Gotenburg | Goeteborg
+1 Malmö | Malmo | Malmoe | Malmoh
+2 Aarhus | Århus | Arhus | Arrhus | Aarhuus
+2 Odense | Odensee | Odence
+2 Aalborg | Ålborg | Alborg | Aalburg
+2 Esbjerg | Esbierg | Esberg
+2 Roskilde | Roskild | Roskilda
+2 Helsingør | Helsingor | Elsinore | Helsingoer
+2 Billund | Bilund
+2 Trondheim | Trondhiem | Trondhjem | Nidaros
+2 Stavanger | Stavenger | Stavangar
+2 Tromsø | Tromso | Tromsoe | Tromsö
+2 Ålesund | Alesund | Aalesund
+2 Kristiansand | Kristiansands | Christiansand
+2 Drammen | Dramen
+2 Bodø | Bodo | Bodoe
+2 Lillehammer | Lilehammer | Lillehamer
+2 Narvik | Narvick
+2 Hammerfest | Hamerfest
+2 Kirkenes | Kirkines
+2 Longyearbyen | Longyear | Longyerbyen
+2 Fredrikstad | Fredrickstad
+2 Uppsala | Upsala | Uppsalla
+2 Västerås | Vasteras | Västeras | Vesteras
+2 Örebro | Orebro | Oerebro
+2 Linköping | Linkoping | Linkoeping
+2 Norrköping | Norrkoping | Norrkoeping
+2 Helsingborg | Helsingburg | Hälsingborg
+2 Jönköping | Jonkoping | Joenkoeping
+2 Umeå | Umea | Umeaa
+2 Lund | Lund Sweden
+2 Kiruna | Kirruna | Kiruna Sweden
+2 Luleå | Lulea | Luleaa
+2 Visby | Visbee
+2 Gävle | Gavle | Gaevle
+2 Sundsvall | Sundsval
+2 Östersund | Ostersund
+2 Karlstad | Carlstad
+2 Kalmar | Calmar
+2 Espoo | Espo | Esbo
+2 Tampere | Tamperre | Tammerfors
+2 Vantaa | Vanta | Vanda
+2 Turku | Turko | Åbo | Abo
+2 Oulu | Ulu | Uleåborg
+2 Rovaniemi | Rovanemi | Rovaniemmi
+2 Lahti | Lahtie
+2 Jyväskylä | Jyvaskyla | Jyvaskylae
+2 Kuopio | Kupio
+2 Porvoo | Borgå | Borga | Porvo
+2 Savonlinna | Savonlina
+2 Akureyri | Akureyi | Akureiri | Akureri
+2 Kópavogur | Kopavogur
+2 Hafnarfjörður | Hafnarfjordur | Hafnarfjodur
+2 Vík | Vik | Vík í Mýrdal | Vik i Myrdal
+2 Húsavík | Husavik
+2 Tórshavn | Torshavn | Thorshavn
+2 Nuuk | Godthåb | Godthab | Nook
+2 Ilulissat | Ilulisat | Jakobshavn
+2 Mariehamn | Maarianhamina | Marieham
+3 Randers | Randers Denmark
+3 Kolding | Kolding Denmark
+3 Horsens | Horsens Denmark
+3 Vejle | Veile
+3 Herning | Hearning
+3 Silkeborg | Silkeburg
+3 Næstved | Naestved
+3 Fredericia | Fredricia
+3 Viborg | Viborg Denmark
+3 Køge | Koge | Koege
+3 Holstebro | Holstebro Denmark
+3 Slagelse | Slagelsee
+3 Hillerød | Hillerod | Hilleroed
+3 Svendborg | Svendburg
+3 Sønderborg | Sonderborg
+3 Hjørring | Hjorring
+3 Frederikshavn | Fredrikshavn
+3 Skagen | Skaw | Skagan
+3 Ribe | Ribe Denmark
+3 Nyborg | Nyborg Denmark
+3 Rønne | Ronne | Roenne
+3 Ebeltoft | Ebeltoft Denmark
+3 Grenaa | Grenå | Grena
+3 Haderslev | Haderslev Denmark
+3 Aabenraa | Åbenrå | Abenra
+3 Tønder | Tonder
+3 Thisted | Thisted Denmark
+3 Skive | Skive Denmark
+3 Nykøbing Falster | Nykobing Falster | Nykøbing
+3 Sandnes | Sandness
+3 Sarpsborg | Sarpsburg
+3 Skien | Skeen
+3 Arendal | Arendahl
+3 Tønsberg | Tonsberg | Toensberg
+3 Moss | Moss Norway
+3 Haugesund | Haugesund Norway
+3 Sandefjord | Sandefjord Norway
+3 Larvik | Larvick
+3 Halden | Halden Norway
+3 Hamar | Hamar Norway
+3 Gjøvik | Gjovik
+3 Molde | Molde Norway
+3 Kristiansund | Kristiansund Norway
+3 Harstad | Harstad Norway
+3 Alta | Alta Norway
+3 Lillestrøm | Lillestrom
+3 Kongsberg | Kongsburg
+3 Røros | Roros
+3 Geiranger | Geirangerfjord
+3 Flåm | Flam
+3 Honningsvåg | Honningsvag
+3 Vadsø | Vadso
+3 Vardø | Vardo
+3 Svolvær | Svolvaer
+3 Reine | Reine Lofoten
+3 Mo i Rana | Mo-i-Rana
+3 Steinkjer | Steinkjer Norway
+3 Elverum | Elverum Norway
+3 Hønefoss | Honefoss
+3 Halmstad | Halmstad Sweden
+3 Borås | Boras
+3 Eskilstuna | Eskilstunna
+3 Södertälje | Sodertalje
+3 Karlskrona | Carlskrona
+3 Växjö | Vaxjo | Vaexjoe
+3 Kristianstad | Christianstad
+3 Trollhättan | Trollhattan
+3 Uddevalla | Udevalla
+3 Falun | Falun Sweden
+3 Borlänge | Borlange
+3 Skellefteå | Skelleftea
+3 Örnsköldsvik | Ornskoldsvik
+3 Härnösand | Harnosand
+3 Nyköping | Nykoping
+3 Motala | Motala Sweden
+3 Trelleborg | Treleborg
+3 Ystad | Ystad Sweden
+3 Landskrona | Landscrona
+3 Kungsbacka | Kungsbaka
+3 Varberg | Varberg Sweden
+3 Mölndal | Molndal
+3 Solna | Solna Sweden
+3 Sigtuna | Sigtunna
+3 Norrtälje | Norrtalje
+3 Mora | Mora Sweden
+3 Jokkmokk | Jockmock
+3 Gällivare | Gallivare
+3 Haparanda | Haparanda Sweden
+3 Strömstad | Stromstad
+3 Marstrand | Marstrand Sweden
+3 Vadstena | Vadstena Sweden
+3 Pori | Björneborg | Bjorneborg
+3 Joensuu | Joensu
+3 Lappeenranta | Lappenranta | Villmanstrand
+3 Vaasa | Vasa | Vaasa Finland
+3 Kotka | Kotka Finland
+3 Hämeenlinna | Hameenlinna | Tavastehus
+3 Kouvola | Kouvola Finland
+3 Mikkeli | St Michel
+3 Rauma | Raumo
+3 Kokkola | Gamlakarleby
+3 Seinäjoki | Seinajoki
+3 Kajaani | Kajana
+3 Kemi | Kemi Finland
+3 Tornio | Torneå | Tornea
+3 Hanko | Hangö | Hango
+3 Naantali | Nådendal | Nadendal
+3 Kerava | Kerava Finland
+3 Lohja | Lojo
+3 Salo | Salo Finland
+3 Inari | Enare
+3 Ivalo | Ivalo Finland
+3 Sodankylä | Sodankyla
+3 Kittilä | Kittila
+3 Levi | Levi Finland
+3 Saariselkä | Saariselka
+3 Reykjanesbær | Reykjanesbaer | Keflavík | Keflavik
+3 Garðabær | Gardabaer
+3 Mosfellsbær | Mosfellsbaer
+3 Selfoss | Selfoss Iceland
+3 Ísafjörður | Isafjordur
+3 Egilsstaðir | Egilsstadir
+3 Höfn | Hofn
+3 Seyðisfjörður | Seydisfjordur
+3 Stykkishólmur | Stykkisholmur
+3 Hveragerði | Hveragerdi
+3 Borgarnes | Borgarnes Iceland
+3 Vestmannaeyjar | Heimaey | Westman Islands town
+3 Siglufjörður | Siglufjordur
+3 Dalvík | Dalvik
+3 Grindavík | Grindavik
+3 Klaksvík | Klaksvik
+3 Runavík | Runavik
+3 Sisimiut | Holsteinsborg
+3 Qaqortoq | Julianehåb | Julianehab
+3 Tasiilaq | Ammassalik
+3 Aasiaat | Egedesminde
+3 Kangerlussuaq | Søndre Strømfjord | Sondre Stromfjord
+3 Qaanaaq | Thule
+6 Kautokeino | Guovdageaidnu :: A town on the Finnmark plateau in Norway's far north where most people speak Northern Sámi. It is a heartland of reindeer herding and Sámi culture.
+x Scandinavia | Nordic | Lapland | Lofoten | Jutland | Zealand | Funen :: A region or an island, not a town. Name a city in it.
+x Norway | Sweden | Denmark | Finland | Iceland :: A country, not a city. Name one of its towns.
+x Asgard | Valhalla | Arendelle | Midgard :: A place from myth or a film. The deep wants a real town.
+x Saint Petersburg | St Petersburg | Tallinn | Riga | Hamburg | Amsterdam | Edinburgh :: A city near the north, but not in a Nordic country.

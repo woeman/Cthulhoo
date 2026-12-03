@@ -1,0 +1,497 @@
+# Name a famous battle from before 1900.
+
+Question id: `historic-battles` · category: history · source: `data/daily-more.json`
+
+Rules: Any real named land or sea battle or siege fought anywhere in the world before the year 1900.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (466 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Battle of Hastings — Hastings | Battle of Hastings 1066 | Hastings 1066 | Battle of Hastins
+- Battle of Waterloo — Waterloo | Battle of Waterlo | Waterlou
+- Battle of Gettysburg — Gettysburg | Battle of Gettisburg | Gettysberg
+- Battle of Trafalgar — Trafalgar | Battle of Trafalger | Trafalger
+- Battle of Thermopylae — Thermopylae | Thermopoly | Thermopolae | Thermopyle | Battle of the 300 | 300 Spartans
+- Battle of Agincourt — Agincourt | Azincourt | Battle of Agincort
+- Battle of the Little Bighorn — Little Bighorn | Custer's Last Stand | Battle of Little Big Horn | Battle of the Greasy Grass
+- Battle of Marathon — Marathon | Battle of Marathon 490 BC
+- Siege of Troy — Trojan War | Fall of Troy | Battle of Troy
+- Battle of Bunker Hill — Bunker Hill | Breed's Hill
+
+### Tier 2: common (167)
+
+- Battle of Bosworth Field — Bosworth | Battle of Bosworth | Bosworth Field
+- Battle of Culloden — Culloden | Culloden Moor | Battle of Culodden
+- Battle of Bannockburn — Bannockburn | Bannockburn 1314
+- Battle of Stirling Bridge — Stirling Bridge | Stirling
+- Battle of Crécy — Crécy | Cressy
+- Battle of Poitiers — Poitiers | Battle of Tours | Tours
+- Siege of Orléans — Orléans
+- Battle of Naseby — Naseby
+- Battle of Marston Moor — Marston Moor
+- Battle of Edgehill — Edgehill
+- Battle of the Boyne — Boyne
+- Battle of Blenheim — Blenheim
+- Battle of Austerlitz — Austerlitz | Battle of the Three Emperors | Austerliz
+- Battle of Borodino — Borodino
+- Battle of Leipzig — Leipzig | Battle of the Nations
+- Battle of Jena — Jena | Jena-Auerstedt | Battle of Jena-Auerstedt
+- Battle of Wagram — Wagram
+- Battle of the Nile — Battle of Aboukir Bay | Aboukir Bay | Nile
+- Battle of the Pyramids — Battle of Embabeh
+- Battle of Copenhagen — Copenhagen 1801
+- Battle of Salamanca — Salamanca
+- Battle of Vitoria — Vitoria
+- Battle of Quatre Bras — Quatre Bras
+- Battle of Yorktown — Siege of Yorktown | Yorktown
+- Battles of Lexington and Concord — Lexington and Concord | Lexington | Concord | Shot heard round the world
+- Battle of Saratoga — Saratoga | Battles of Saratoga
+- Battle of Trenton — Trenton | Washington crossing the Delaware
+- Battle of New Orleans — New Orleans 1815
+- Battle of the Alamo — Alamo | Remember the Alamo
+- Battle of San Jacinto — San Jacinto
+- Battle of Antietam — Antietam | Battle of Sharpsburg | Sharpsburg
+- Battle of Bull Run — Bull Run | First Bull Run | Manassas | First Manassas | Second Bull Run
+- Battle of Fort Sumter — Fort Sumter | Sumter
+- Battle of Shiloh — Shiloh
+- Siege of Vicksburg — Vicksburg
+- Battle of Chancellorsville — Chancellorsville
+- Battle of Fredericksburg — Fredericksburg
+- Battle of Chickamauga — Chickamauga
+- Battle of Appomattox Court House — Appomattox
+- Battle of Hampton Roads — Monitor and Merrimack | Monitor vs Merrimack | Ironclads battle
+- Battle of Quebec — Plains of Abraham | Battle of the Plains of Abraham
+- Battle of Lake Erie — Lake Erie
+- Battle of Tippecanoe — Tippecanoe
+- Battle of Isandlwana — Isandlwana | Isandhlwana
+- Battle of Rorke's Drift — Rorke's Drift
+- Battle of Omdurman — Omdurman
+- Battle of Adwa — Adwa | Adowa | Battle of Adowa
+- Charge of the Light Brigade — Battle of Balaclava | Balaclava | Balaklava
+- Siege of Sevastopol — Sevastopol | Sebastopol
+- Battle of Inkerman — Inkerman
+- Battle of the Alma — Alma
+- Battle of Solferino — Solferino
+- Battle of Königgrätz — Königgrätz | Battle of Sadowa | Sadowa
+- Battle of Sedan — Sedan 1870
+- Siege of Paris — Siege of Paris 1870
+- Battle of Gravelotte — Gravelotte
+- Battle of Navarino — Navarino
+- Battle of Lepanto — Lepanto
+- Spanish Armada — Defeat of the Spanish Armada | Battle of Gravelines | Gravelines | Armada
+- Siege of Vienna — Battle of Vienna | Vienna 1683 | Siege of Vienna 1529
+- Fall of Constantinople — Siege of Constantinople | Constantinople 1453
+- Battle of Manzikert — Manzikert | Malazgirt
+- Battle of Mohács — Mohács
+- Battle of Kosovo — Kosovo Polje | Battle of Kosovo 1389
+- Battle of Grunwald — Grunwald | Battle of Tannenberg 1410 | Zalgiris
+- Battle on the Ice — Battle of Lake Peipus | Lake Peipus
+- Battle of Kulikovo — Kulikovo
+- Battle of Poltava — Poltava
+- Battle of Lützen — Lützen
+- Battle of Breitenfeld — Breitenfeld
+- Battle of White Mountain — White Mountain
+- Battle of Rocroi — Rocroi
+- Battle of Fontenoy — Fontenoy
+- Battle of Rossbach — Rossbach
+- Battle of Leuthen — Leuthen
+- Battle of Plassey — Plassey | Palashi
+- Battle of Panipat — Panipat | First Battle of Panipat | Third Battle of Panipat
+- Battle of Talikota — Talikota
+- Battle of Haldighati — Haldighati
+- Battle of Seringapatam — Siege of Seringapatam | Seringapatam | Srirangapatna
+- Battle of Assaye — Assaye
+- Siege of Lucknow — Lucknow
+- Battle of Saragarhi — Saragarhi
+- Battle of Red Cliffs — Red Cliffs | Chibi | Battle of Chibi
+- Battle of Talas — Talas | Battle of Talas River
+- Battle of Yamen — Yamen
+- Battle of Sekigahara — Sekigahara | Sekigahara 1600
+- Battle of Nagashino — Nagashino
+- Battle of Okehazama — Okehazama
+- Battle of Dan-no-ura — Dan-no-ura
+- Battle of Bun'ei — Battle of Kōan | Mongol invasions of Japan
+- Battle of Hansan Island — Hansando | Battle of Hansando
+- Battle of Myeongnyang — Myeongnyang | Myongnyang
+- Battle of the Yalu River — Yalu River 1894 | Yalu
+- Battle of Bạch Đằng — Bach Dang
+- Battle of Gaugamela — Gaugamela | Battle of Arbela | Arbela
+- Battle of Issus — Issus
+- Battle of the Granicus — Granicus
+- Battle of the Hydaspes — Hydaspes | Jhelum
+- Battle of Salamis — Salamis | Battle of Salamis 480 BC
+- Battle of Plataea — Plataea
+- Battle of Leuctra — Leuctra
+- Battle of Chaeronea — Chaeronea
+- Siege of Syracuse — Syracuse
+- Battle of Kadesh — Kadesh | Qadesh
+- Battle of Megiddo — Megiddo
+- Battle of Cannae — Cannae | Cannae 216 BC
+- Battle of Zama — Zama
+- Battle of Lake Trasimene — Trasimene | Lake Trasimeno
+- Battle of Alesia — Alesia | Siege of Alesia
+- Battle of Actium — Actium
+- Battle of Pharsalus — Pharsalus
+- Battle of Philippi — Philippi
+- Battle of Teutoburg Forest — Teutoburg Forest | Teutoburg | Varus disaster
+- Siege of Masada — Masada
+- Siege of Jerusalem — Fall of Jerusalem | Jerusalem 70 AD
+- Siege of Carthage — Fall of Carthage
+- Battle of Adrianople — Adrianople
+- Battle of the Milvian Bridge — Milvian Bridge
+- Battle of the Catalaunian Plains — Catalaunian Plains | Battle of Chalons | Chalons
+- Battle of Stamford Bridge — Stamford Bridge
+- Battle of Brunanburh — Brunanburh
+- Battle of Clontarf — Clontarf
+- Battle of Maldon — Maldon
+- Battle of Edington — Edington | Ethandun
+- Battle of Hattin — Hattin | Horns of Hattin
+- Siege of Acre — Acre | Siege of Acre 1191
+- Battle of Arsuf — Arsuf
+- Siege of Antioch — Antioch
+- Battle of Ain Jalut — Ain Jalut
+- Battle of Legnica — Legnica | Liegnitz
+- Battle of Kalka River — Kalka | Battle of the Kalka River
+- Battle of Las Navas de Tolosa — Las Navas de Tolosa | Navas de Tolosa
+- Battle of Roncevaux Pass — Roncevaux | Roncesvalles
+- Battle of Courtrai — Battle of the Golden Spurs | Golden Spurs | Kortrijk
+- Battle of Sluys — Sluys | Sluis
+- Battle of Towton — Towton
+- Battle of Tewkesbury — Tewkesbury
+- Battle of Flodden — Flodden | Flodden Field
+- Battle of Pinkie — Pinkie Cleugh | Battle of Pinkie Cleugh
+- Battle of Killiecrankie — Killiecrankie
+- Battle of Prestonpans — Prestonpans
+- Battle of Sedgemoor — Sedgemoor
+- Battle of Worcester — Worcester
+- Battle of Lewes — Lewes
+- Battle of Evesham — Evesham
+- Battle of Shrewsbury — Shrewsbury
+- Battle of Otterburn — Otterburn | Chevy Chase
+- Battle of Falkirk — Falkirk
+- Eureka Stockade — Eureka Rebellion | Battle of the Eureka Stockade
+- Battle of Vinegar Hill — Castle Hill convict rebellion | Vinegar Hill
+- Battle of Ruapekapeka — Ruapekapeka
+- Battle of Gate Pā — Gate Pa | Pukehinahina
+- Battle of Rangiriri — Rangiriri
+- Battle of Ōrākau — Orakau
+- Battle of Ayacucho — Ayacucho
+- Battle of Boyacá — Boyacá
+- Battle of Carabobo — Carabobo
+- Battle of Pichincha — Pichincha
+- Battle of Maipú — Maipú
+- Battle of Chacabuco — Chacabuco
+- Battle of Puebla — Cinco de Mayo battle | Puebla
+- Battle of Chapultepec — Chapultepec
+- Battle of Tenochtitlan — Fall of Tenochtitlan | Siege of Tenochtitlan
+- Battle of Cajamarca — Cajamarca
+- Battle of Manila Bay — Manila Bay
+- Battle of Santiago de Cuba — San Juan Hill | Battle of San Juan Hill | Kettle Hill
+
+### Tier 3: known to fans (288)
+
+- Battle of Qarqar — Qarqar | Karkar
+- Battle of Nineveh — Fall of Nineveh
+- Battle of Opis — Opis
+- Battle of Thymbra — Thymbra
+- Battle of Mycale — Mycale
+- Battle of Artemisium — Artemisium
+- Battle of Aegospotami — Aegospotami
+- Battle of Arginusae — Arginusae
+- Battle of Mantinea — Mantinea
+- Battle of Sphacteria — Sphacteria | Battle of Pylos
+- Battle of Cunaxa — Cunaxa
+- Battle of Ipsus — Ipsus
+- Battle of Raphia — Raphia
+- Battle of Heraclea — Heraclea
+- Battle of Asculum — Asculum | Pyrrhic victory
+- Battle of Cynoscephalae — Cynoscephalae
+- Battle of Pydna — Pydna
+- Battle of Magnesia — Magnesia
+- Battle of the Allia — Allia
+- Battle of Mylae — Mylae
+- Battle of Ecnomus — Ecnomus
+- Battle of the Trebia — Trebia
+- Battle of Ilipa — Ilipa
+- Battle of the Metaurus — Metaurus
+- Battle of Carrhae — Carrhae
+- Battle of Aquae Sextiae — Aquae Sextiae
+- Battle of Vercellae — Vercellae
+- Battle of Arausio — Arausio
+- Battle of Watling Street — Boudica's last battle
+- Battle of Mons Graupius — Mons Graupius
+- Battle of Mount Badon — Mount Badon | Badon
+- Battle of Yarmouk — Yarmouk
+- Battle of al-Qadisiyyah — Qadisiyyah | Qadisiya
+- Battle of Nahavand — Nahavand
+- Battle of Badr — Badr
+- Battle of Uhud — Uhud
+- Battle of Guadalete — Guadalete
+- Battle of Covadonga — Covadonga
+- Battle of Lechfeld — Lechfeld
+- Battle of Kleidion — Kleidion
+- Battle of Myriokephalon — Myriokephalon
+- Battle of Dorylaeum — Dorylaeum
+- Battle of Montgisard — Montgisard
+- Battle of Bouvines — Bouvines
+- Battle of Muret — Muret
+- Battle of Mohi — Mohi | Battle of the Sajó River
+- Battle of Benevento — Benevento
+- Battle of Tagliacozzo — Tagliacozzo
+- Battle of Campaldino — Campaldino
+- Battle of Montaperti — Montaperti
+- Battle of Laupen — Laupen
+- Battle of Morgarten — Morgarten
+- Battle of Sempach — Sempach
+- Battle of Nicopolis — Nicopolis
+- Battle of Ankara — Ankara 1402
+- Battle of Varna — Varna
+- Battle of Castillon — Castillon
+- Battle of Formigny — Formigny
+- Battle of Verneuil — Verneuil
+- Battle of Patay — Patay
+- Battle of Grandson — Grandson
+- Battle of Morat — Murten | Battle of Murten
+- Battle of Nancy — Nancy 1477
+- Battle of Fornovo — Fornovo
+- Battle of Marignano — Marignano
+- Battle of Pavia — Pavia
+- Battle of Ravenna — Ravenna 1512
+- Battle of Chaldiran — Chaldiran
+- Battle of Marj Dabiq — Marj Dabiq
+- Battle of Ridaniya — Ridaniya
+- Battle of Preveza — Preveza
+- Siege of Malta — Great Siege of Malta
+- Siege of Rhodes — Rhodes 1522
+- Battle of Alcácer Quibir — Battle of the Three Kings | Ksar el Kebir
+- Battle of Nieuwpoort — Nieuwpoort
+- Battle of Turnhout — Turnhout
+- Siege of Leiden — Leiden
+- Siege of Breda — Breda
+- Battle of the Downs — The Downs
+- Four Days' Battle
+- Raid on the Medway — Medway raid
+- Battle of Texel — Texel
+- Battle of La Hogue — Barfleur and La Hogue
+- Battle of Ramillies — Ramillies
+- Battle of Oudenarde — Oudenarde
+- Battle of Malplaquet — Malplaquet
+- Battle of Almansa — Almansa
+- Battle of Narva — Narva
+- Battle of Gangut — Gangut | Hanko
+- Battle of Mollwitz — Mollwitz
+- Battle of Dettingen — Dettingen
+- Battle of Kolin — Kolin
+- Battle of Zorndorf — Zorndorf
+- Battle of Kunersdorf — Kunersdorf
+- Battle of Minden — Minden
+- Battle of Quiberon Bay — Quiberon Bay
+- Battle of Lagos — Lagos 1759
+- Battle of the Saintes — Saintes
+- Battle of Cape St Vincent — Cape St Vincent
+- Battle of Camperdown — Camperdown
+- Battle of the Glorious First of June — Glorious First of June
+- Battle of Valmy — Valmy
+- Battle of Fleurus — Fleurus
+- Battle of Rivoli — Rivoli
+- Battle of Arcole — Arcole
+- Battle of Lodi — Lodi
+- Battle of Marengo — Marengo
+- Battle of Hohenlinden — Hohenlinden
+- Battle of Ulm — Ulm
+- Battle of Eylau — Eylau
+- Battle of Friedland — Friedland
+- Battle of Aspern-Essling — Aspern | Essling
+- Battle of Talavera — Talavera
+- Battle of Bussaco — Bussaco
+- Battle of Albuera — Albuera
+- Siege of Badajoz — Badajoz
+- Siege of Ciudad Rodrigo — Ciudad Rodrigo
+- Battle of Corunna — Corunna | A Coruña
+- Battle of Bailén — Bailén
+- Battle of Dresden — Dresden 1813
+- Battle of Ligny — Ligny
+- Battle of Wavre — Wavre
+- Battle of Maida — Maida
+- Battle of Smolensk 1812 — Smolensk
+- Battle of Berezina — Berezina
+- Battle of Maloyaroslavets — Maloyaroslavets
+- Battle of Missolonghi — Siege of Missolonghi | Missolonghi
+- Battle of Konya — Konya
+- Battle of Nizib — Nizib
+- Battle of Novara — Novara
+- Battle of Custoza — Custoza
+- Battle of Magenta — Magenta
+- Battle of Calatafimi — Calatafimi
+- Battle of Volturno — Volturno
+- Battle of Lissa — Lissa
+- Battle of Dybbøl — Dybbøl
+- Battle of Mars-la-Tour — Mars-la-Tour
+- Siege of Metz — Metz
+- Battle of Plevna — Siege of Plevna | Plevna | Pleven
+- Battle of Shipka Pass — Shipka Pass | Shipka
+- Battle of Geok Tepe — Geok Tepe
+- Battle of Maiwand — Maiwand
+- Battle of Kandahar — Kandahar
+- Battle of Majuba Hill — Majuba Hill | Majuba
+- Battle of Ulundi — Ulundi
+- Battle of Blood River — Blood River | Ncome
+- Battle of Tel el-Kebir — Tel el-Kebir
+- Siege of Khartoum — Khartoum | Fall of Khartoum
+- Battle of Abu Klea — Abu Klea
+- Battle of Atbara — Atbara
+- Battle of Dogali — Dogali
+- Battle of Spion Kop — Spion Kop | Spioenkop
+- Siege of Mafeking — Mafeking | Mahikeng
+- Siege of Ladysmith — Ladysmith
+- Battle of Magersfontein — Magersfontein
+- Battle of Colenso — Colenso
+- Battle of Elands River — Elands River
+- Battle of Paardeberg — Paardeberg
+- Battle of Chillianwala — Chillianwala | Chilianwala
+- Battle of Gujrat — Gujrat
+- Battle of Sobraon — Sobraon
+- Battle of Ferozeshah — Ferozeshah
+- Battle of Mudki — Mudki
+- Battle of Meeanee — Miani | Meeanee
+- Battle of Buxar — Buxar
+- Battle of Wandiwash — Wandiwash
+- Battle of Pollilur — Pollilur
+- Battle of Khanwa — Khanwa
+- Battle of Tarain — Tarain
+- Battle of Kalinga — Kalinga War
+- Battle of Pratapgarh — Pratapgarh
+- Battle of Saraighat — Saraighat
+- Battle of Karnal — Karnal
+- Battle of Changping — Changping
+- Battle of Gaixia — Gaixia
+- Battle of Julu — Julu
+- Battle of Feishui — Fei River | Battle of Fei River
+- Battle of Guandu — Guandu
+- Battle of Yiling — Yiling
+- Battle of Xiangyang — Siege of Xiangyang | Xiangyang
+- Battle of Lake Poyang — Lake Poyang | Poyang
+- Battle of Shanhai Pass — Shanhai Pass
+- Battle of Sarhu — Sarhu
+- Battle of Tumu — Tumu Crisis
+- Battle of Ningyuan — Ningyuan
+- Third Battle of Nanking — Nanjing 1864
+- Battle of Chuenpi — Chuenpi | Bogue
+- Battle of Taku Forts — Taku Forts | Dagu Forts
+- Battle of Weihaiwei — Weihaiwei
+- Battle of Pyongyang 1894 — Pyongyang
+- Battle of Ichi-no-Tani — Ichi-no-Tani
+- Battle of Yashima — Yashima
+- Battle of Kawanakajima — Kawanakajima
+- Battle of Mikatagahara — Mikatagahara
+- Siege of Osaka — Osaka Castle siege
+- Battle of Toba–Fushimi — Toba-Fushimi
+- Battle of Hakodate — Hakodate
+- Battle of Shiroyama — Shiroyama
+- Battle of Noryang — Noryang
+- Battle of Haengju — Haengju
+- Battle of Salsu — Salsu | Battle of Salsu River
+- Battle of Ngọc Hồi-Đống Đa — Battle of Dong Da | Dong Da | Ngoc Hoi
+- Battle of Nong Sarai — Nong Sarai
+- Battle of Ayutthaya — Fall of Ayutthaya | Siege of Ayutthaya
+- Battle of Mactan — Mactan
+- Siege of Malacca — Capture of Malacca | Malacca 1511
+- Battle of Diu — Diu
+- Battle of Ormuz — Hormuz
+- Battle of Swally — Swally
+- Battle of Otumba — Otumba
+- La Noche Triste — Noche Triste | Night of Sorrows
+- Battle of Cusco — Siege of Cusco | Cuzco
+- Battle of Sacsayhuamán — Sacsayhuaman
+- Battle of Vilcabamba — Vilcabamba
+- Battle of Centla — Centla
+- Battle of Tucumán — Tucumán
+- Battle of Junín — Junín
+- Battle of Riachuelo — Riachuelo
+- Battle of Tuyutí — Tuyuti
+- Battle of Curupayty — Curupayty
+- Battle of Iquique — Iquique
+- Battle of Angamos — Angamos
+- Battle of Arica — Arica
+- Battle of Tacna — Tacna
+- Battle of Miraflores — Miraflores
+- Battle of Monte Caseros — Caseros
+- Battle of Pavón — Pavon
+- Battle of Ituzaingó — Ituzaingo
+- Battle of Vertières — Vertières
+- Battle of Crête-à-Pierrot — Crete-a-Pierrot
+- Battle of Fort Ticonderoga — Ticonderoga | Capture of Fort Ticonderoga
+- Battle of Brandywine — Brandywine
+- Battle of Germantown — Germantown
+- Battle of Monmouth — Monmouth
+- Battle of Cowpens — Cowpens
+- Battle of Kings Mountain — Kings Mountain
+- Battle of Camden — Camden
+- Battle of Guilford Court House — Guilford Courthouse
+- Battle of Long Island — Battle of Brooklyn | Long Island
+- Battle of Princeton — Princeton
+- Battle of the Chesapeake — Battle of the Virginia Capes | Chesapeake
+- Battle of Flamborough Head — Bonhomme Richard
+- Battle of Fort McHenry — Fort McHenry
+- Battle of Bladensburg — Bladensburg | Burning of Washington
+- Battle of Queenston Heights — Queenston Heights
+- Battle of Lundy's Lane — Lundy's Lane
+- Battle of the Thames — Battle of Moraviantown
+- Battle of Plattsburgh — Plattsburgh | Battle of Lake Champlain
+- Battle of Horseshoe Bend — Horseshoe Bend
+- Battle of Fallen Timbers — Fallen Timbers
+- Battle of the Wabash — St. Clair's Defeat
+- Battle of Fort Necessity — Fort Necessity
+- Battle of the Monongahela — Braddock's Defeat | Monongahela
+- Battle of Carillon — Battle of Ticonderoga 1758
+- Siege of Louisbourg — Louisbourg
+- Battle of Goliad — Goliad
+- Battle of Palo Alto — Palo Alto
+- Battle of Resaca de la Palma — Resaca de la Palma
+- Battle of Buena Vista — Buena Vista
+- Battle of Cerro Gordo — Cerro Gordo
+- Battle of Veracruz — Siege of Veracruz | Veracruz
+- Battle of Spotsylvania — Spotsylvania | Spotsylvania Court House
+- Battle of the Wilderness — The Wilderness
+- Battle of Cold Harbor — Cold Harbor
+- Siege of Petersburg — Petersburg
+- Battle of Franklin — Franklin 1864
+- Battle of Nashville — Nashville 1864
+- Battle of Atlanta — Atlanta Campaign
+- Battle of Mobile Bay — Mobile Bay
+- Battle of Fort Wagner — Fort Wagner | Second Battle of Fort Wagner
+- Battle of Stones River — Stones River | Murfreesboro
+- Battle of Perryville — Perryville
+- Battle of Pea Ridge — Pea Ridge
+- Battle of Wilson's Creek — Wilson's Creek
+- Battle of Glorieta Pass — Glorieta Pass
+- Battle of Cedar Creek — Cedar Creek
+- Battle of Five Forks — Five Forks
+- Battle of Fort Donelson — Fort Donelson
+- Battle of Chattanooga — Lookout Mountain | Missionary Ridge
+- Battle of Fort Henry — Fort Henry
+- Battle of Seven Pines — Fair Oaks
+- Seven Days Battles — Seven Days
+- Battle of the Rosebud — Rosebud
+- Battle of Adobe Walls — Adobe Walls
+- Battle of Beecher Island — Beecher Island
+- Battle of Bear Paw — Bear Paw
+- Battle of Big Hole — Big Hole
+- Battle of Apache Pass — Apache Pass
+
+### Tier 6: rare jackpots (1)
+
+- Battle of the Herrings — Battle of Rouvray
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Battle of Britain | Battle of the Somme | Somme | Gallipoli | Stalingrad | D-Day | Pearl Harbor | Kokoda | Midway — "That battle was fought after 1900. Name an older one."
+- Battle of Helm's Deep | Helm's Deep | Battle of Hogwarts | Battle of Yavin | Battle of Winterfell — "A battle from a story, not one fought in the real world."
+- Battle of the Bands | Battle of the Sexes | Battle Royale | Battleship — "Not a real battle of war. Name one fought on a field or sea."

@@ -1,0 +1,67 @@
+id: commonwealth-countries
+text: Name a member country of the Commonwealth of Nations.
+category: geography
+flavor: A club of 56 nations spread over every ocean, bound by an old empire's tides. The games still run.
+rules: Any country that is a current member of the Commonwealth of Nations. Former members do not count.
+---
+1 Australia | Aussie | Straya | Australa | Austrailia | Austraila
+1 United Kingdom | UK | Britain | Great Britain | England | Scotland | Wales | Northern Ireland | U.K. | GB
+1 Canada | Canda | Canadia
+1 New Zealand | NZ | Aotearoa | Kiwi land | New Zeland | New Zealnd
+1 India | Indea | Bharat
+1 South Africa | RSA | Sth Africa | S Africa
+1 Jamaica | Jamaca | Jamica
+1 Fiji | Fidji | Feegee
+2 Pakistan | Pakastan | Pakisthan
+2 Bangladesh | Bangledesh | Bangladash
+2 Sri Lanka | Shri Lanka | Sri Lancka | Srilanka | Ceylon
+2 Malaysia | Malasia | Malaysa | Malayasia
+2 Singapore | Singapor | Singapure | Singers
+2 Nigeria | Nigera | Nigeriaa
+2 Kenya | Kenia | Kenyah
+2 Ghana | Gana | Ghanna
+2 Uganda | Ugandah | Ouganda
+2 Tanzania | Tanzainia | Tansania | Tanzannia
+2 Papua New Guinea | PNG | Papua New Gunea | Papua
+2 Samoa | Samao | Western Samoa
+2 Tonga | Tonga Islands
+2 Solomon Islands | Solomons | Solomon Island
+2 Vanuatu | Vanuatoo | Vanatu
+2 Kiribati | Kirabati | Kiribas
+2 Tuvalu | Tuvallu | Tuvaloo
+2 Nauru | Naru | Nauroo
+2 Cyprus | Cyprus Republic | Cypress
+2 Malta | Malte | Maltah
+2 Barbados | Barbadoes | Barbadose
+2 Trinidad and Tobago | Trinidad | Tobago | Trinidad & Tobago | T&T
+2 Bahamas | The Bahamas | Bahama | Bahammas
+2 Belize | Belise | Beleez
+2 Guyana | Guiana | Guyanna
+2 Zambia | Zambiah | Zambea
+2 Malawi | Malawai | Malawee
+2 Botswana | Botswanna | Botsuana
+2 Namibia | Nambia | Namibea
+2 Mozambique | Mozambeek | Mozambik | Mosambique
+2 Rwanda | Ruanda | Rawanda
+2 Cameroon | Cameroun | Camaroon | Cameron
+2 Sierra Leone | Sierra Leon | Siera Leone
+2 The Gambia | Gambia | Gambiah
+2 Mauritius | Mauritious | Mauritus | Moritius
+2 Seychelles | Seychelle | Seashells | Seychells
+2 Maldives | Maldive | The Maldives | Maldivs
+2 Brunei | Brunei Darussalam | Brunai
+2 Eswatini | Swaziland | Eswatani | Eswatinee
+2 Lesotho | Lesoto | Lesothoe
+2 Gabon | Gaboon | Gabun
+2 Antigua and Barbuda | Antigua | Barbuda | Antigua & Barbuda
+2 Saint Lucia | St Lucia | St. Lucia | Sainte Lucie
+2 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts | Nevis | St Kitts & Nevis | Saint Christopher and Nevis
+2 Saint Vincent and the Grenadines | St Vincent and the Grenadines | St Vincent | Saint Vincent | Grenadines | St Vincent & the Grenadines
+2 Grenada | Grenadah
+2 Dominica | Dominika | Commonwealth of Dominica
+6 Togo | Toga | Republic of Togo :: Joined in 2022 alongside Gabon, though it was never part of the British Empire. It had been a German and then a French territory.
+x Ireland | Republic of Ireland | Éire | Eire :: Once a member, but it left in 1949 and is not one today.
+x United States | USA | America | US :: It broke away from Britain long before the Commonwealth began, and never joined.
+x Hong Kong | Gibraltar | Bermuda | Falklands | Falkland Islands | Cayman Islands :: A British territory, not a member country in its own right.
+x Commonwealth | British Empire | Empire :: Name one country in it.
+x Dominican Republic :: A different country from Dominica. The Dominican Republic is not in the Commonwealth.
