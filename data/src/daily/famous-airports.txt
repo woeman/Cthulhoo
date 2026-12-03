@@ -1,0 +1,178 @@
+id: famous-airports
+text: Name a famous airport.
+category: geography
+flavor: Departures board flickering, last call for a flight that never lands. Some planes come down to us instead.
+rules: Any real airport, past or present, by its name, its city or its three-letter code.
+---
+1 Heathrow | London Heathrow | LHR | Heathrow Airport
+1 JFK | John F. Kennedy Airport | JFK Airport | Kennedy Airport | John F Kennedy International | Idlewild
+1 LAX | Los Angeles International | Los Angeles Airport
+1 Sydney Airport | Kingsford Smith | Mascot | SYD | Sydney Kingsford Smith
+1 Changi | Singapore Changi | Changi Airport | SIN
+1 Dubai International | Dubai Airport | DXB
+1 Gatwick | London Gatwick | LGW
+1 Melbourne Airport | Tullamarine | Tulla | MEL
+1 Charles de Gaulle | CDG | Roissy | Paris Charles de Gaulle | Paris CDG
+2 Brisbane Airport | BNE
+2 Perth Airport | PER
+2 Adelaide Airport | ADL
+2 Auckland Airport | AKL
+2 Avalon Airport | Avalon
+2 Western Sydney Airport | Badgerys Creek | Nancy-Bird Walton Airport
+2 O'Hare | Chicago O'Hare | ORD | OHare
+2 Atlanta Airport | Hartsfield-Jackson | Hartsfield Jackson | ATL
+2 Schiphol | Amsterdam Schiphol | AMS
+2 Frankfurt Airport | FRA
+2 Hong Kong International | Chek Lap Kok | HKG
+2 Kai Tak | Kai Tak Airport
+2 Narita | Tokyo Narita | NRT
+2 Haneda | Tokyo Haneda | HND
+2 Incheon | Seoul Incheon | ICN
+2 Hamad International | Doha Airport | DOH
+2 Istanbul Airport | IST
+2 Stansted | London Stansted | STN
+2 Luton | London Luton | LTN
+2 London City Airport | LCY
+2 Orly | Paris Orly | ORY
+2 Newark | Newark Liberty | EWR
+2 LaGuardia | La Guardia | LGA
+2 San Francisco International | SFO
+2 Las Vegas Airport | Harry Reid | McCarran | LAS
+2 Denver International | DEN
+2 Dallas Fort Worth | DFW
+2 Miami International | MIA
+2 Orlando International | MCO
+2 Seattle-Tacoma | Sea-Tac | SEA
+2 Toronto Pearson | Pearson | YYZ
+2 Vancouver International | YVR
+2 Dublin Airport | DUB
+2 Madrid Barajas | Barajas | MAD
+2 Barcelona El Prat | El Prat | BCN
+2 Rome Fiumicino | Fiumicino | Leonardo da Vinci Airport | FCO
+2 Munich Airport | MUC
+2 Zurich Airport | ZRH
+2 Beijing Capital | PEK
+2 Beijing Daxing | Daxing | PKX
+2 Shanghai Pudong | Pudong | PVG
+2 Bangkok Suvarnabhumi | Suvarnabhumi | BKK
+2 Don Mueang
+2 Kuala Lumpur International | KLIA
+2 Ngurah Rai | Bali Airport | Denpasar Airport | DPS
+2 Soekarno-Hatta | Jakarta Airport | CGK
+2 Indira Gandhi International | Delhi Airport | DEL
+2 Chhatrapati Shivaji | Mumbai Airport | BOM
+2 Abu Dhabi Airport | Zayed International | AUH
+2 Cairo Airport | CAI
+2 OR Tambo | Johannesburg Airport | JNB
+2 Cape Town International | CPT
+2 São Paulo Guarulhos | Guarulhos | GRU
+2 Mexico City Airport | Benito Juárez | MEX
+2 Reykjavik Keflavik | Keflavik | KEF
+2 Gold Coast Airport | Coolangatta | OOL
+2 Cairns Airport | CNS
+2 Hobart Airport | HBA
+2 Darwin Airport | DRW
+2 Canberra Airport | CBR
+2 Christchurch Airport | CHC
+2 Wellington Airport | WLG
+2 Queenstown Airport | ZQN
+3 Tempelhof
+3 Croydon Airport
+3 Essendon Airport | Essendon
+3 Bankstown Airport
+3 Archerfield
+3 Parafield
+3 Jandakot
+3 Moorabbin Airport
+3 Longreach Airport | Longreach
+3 Alice Springs Airport
+3 Uluru Airport | Ayers Rock Airport | Connellan
+3 Lord Howe Island Airport
+3 Norfolk Island Airport
+3 Princess Juliana | St Maarten Airport | SXM | Maho Beach
+3 Gibraltar Airport
+3 Lukla | Tenzing-Hillary Airport
+3 Paro Airport | Paro
+3 Courchevel Altiport | Courchevel
+3 Madeira Airport | Cristiano Ronaldo Airport | Funchal
+3 Juancho E. Yrausquin | Saba Airport
+3 Toncontín | Toncontin
+3 Kansai | Kansai International | KIX
+3 Chubu Centrair | Centrair
+3 Berlin Brandenburg | BER
+3 Berlin Tegel | Tegel
+3 Sheremetyevo
+3 Domodedovo
+3 Vnukovo
+3 Ben Gurion | Tel Aviv Airport | TLV
+3 King Fahd International
+3 King Abdulaziz International | Jeddah Airport
+3 Dulles | Washington Dulles | IAD
+3 Reagan National | Washington National | DCA
+3 Logan | Boston Logan | BOS
+3 Midway | Chicago Midway
+3 Honolulu Airport | Daniel K. Inouye | HNL
+3 Anchorage Airport | Ted Stevens
+3 Burbank Airport | Hollywood Burbank
+3 Teterboro
+3 Roswell Airport
+3 Gander Airport | Gander
+3 Mirabel | Montreal Mirabel
+3 Trudeau Airport | Montreal Trudeau | Dorval
+3 Ezeiza
+3 Jorge Chávez | Lima Airport
+3 El Alto | La Paz Airport
+3 Mataveri | Easter Island Airport
+3 Jorge Newbery | Aeroparque
+3 Malé Airport | Velana | Hulhulé
+3 Nadi Airport | Nadi
+3 Faleolo
+3 Port Moresby Airport | Jacksons
+3 Bora Bora Airport | Motu Mute
+3 Tahiti Faa'a | Faa'a
+3 Wake Island Airfield
+3 McMurdo airfield | Pegasus Field | Phoenix Airfield
+3 Le Bourget
+3 Farnborough
+3 Shoreham Airport
+3 Biggin Hill
+3 Duxford
+4 Daocheng Yading
+4 Qamdo Bamda
+4 Svalbard Airport | Longyearbyen Airport
+4 Alert Airport
+4 Ushuaia Airport
+4 Westray Airport
+4 Kirkwall Airport
+4 Sumburgh
+4 Tiree Airport
+4 Campbeltown Airport
+4 Birdsville Airport
+4 William Creek
+4 Coober Pedy Airport
+4 Kalgoorlie Airport
+4 Broome Airport
+4 Kununurra Airport
+4 Christmas Island Airport
+4 Cocos Islands Airport
+4 Horn Island Airport
+4 Momote Airport
+4 Funafuti Airport
+4 Bonriki
+4 Cassidy International | Kiritimati Airport
+4 Amami Airport
+4 Kobe Airport
+4 Hiroshima Airport
+4 Gimpo
+4 Songshan
+4 Taoyuan
+4 Macau International
+4 Shenzhen Bao'an | Bao'an
+4 Guangzhou Baiyun | Baiyun
+4 Chengdu Tianfu | Tianfu
+6 Papa Westray Airport | Papa Westray :: The hop from Westray to Papa Westray in Orkney is the shortest scheduled flight in the world, under 3 km and often over in about a minute.
+6 Barra Airport | Barra | Traigh Mhor :: On this Scottish island, planes land on a beach. The timetable follows the tides, since the runway is under the sea at high water.
+3~ Area 51 | Groom Lake :: A secret air base, not an airport anyone can book. The deep counts it, very quietly.
+x Airport | Airfield | Runway | Terminal | Hangar | Control tower :: Which airport? The deep wants a name.
+x Qantas | Virgin | Emirates | British Airways | Jetstar | Singapore Airlines | Air New Zealand :: An airline, not an airport.
+x Boeing | Airbus | Concorde | Jumbo jet | Boeing 747 :: A plane, not an airport.

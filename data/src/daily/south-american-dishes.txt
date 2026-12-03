@@ -1,0 +1,184 @@
+id: south-american-dishes
+text: Name a South American dish.
+category: food
+flavor: Meat sizzles over coals on a long southern coast. The smoke rolls out to sea and sinks.
+rules: Any dish, snack, bread or sweet from a South American country, by its Spanish, Portuguese, local or English name.
+---
+1+ Empanada / Empanadas / Empanada argentina / Empanada chilena / Empanada de pino | Salteña / Saltenas / Salteñas / Saltena
+1 Ceviche | Cebiche | Seviche | Peruvian ceviche | Ceviche peruano | Ceviche de pescado | Ceviche mixto | Leche de tigre | Tiger's milk
+1+ Asado / Argentine asado / Parrillada / Parrilla / Argentine barbecue / Asado de tira | Choripán / Choripan / Chori
+1 Churrasco | Churrascaria | Picanha | Rodízio | Rodizio | Brazilian barbecue
+1 Feijoada | Feijoada completa | Brazilian black bean stew
+1 Arepa | Arepas | Arepa reina pepiada | Reina pepiada | Arepa de queso | Arepa con queso
+1 Dulce de leche | Doce de leite | Manjar | Arequipe
+1+ Pão de queijo / Pao de queijo / Cheese bread / Brazilian cheese bread | Chipá / Chipa | Cuñapé / Cunape | Pandebono / Pan de yuca
+1 Alfajores | Alfajor | Alfajor de maicena
+2 Lomo saltado | Lomo saltado peruano | Saltado
+2 Ají de gallina | Aji de gallina
+2 Papa a la huancaína | Papa a la huancaina | Huancaína | Huancaina sauce
+2 Causa | Causa limeña | Causa rellena | Causa limena
+2 Anticuchos | Anticucho | Anticuchos de corazón | Beef heart skewers
+2 Pollo a la brasa | Peruvian chicken | Peruvian roast chicken | Pollo a la brasa peruano
+2 Rocoto relleno | Stuffed rocoto
+2 Arroz chaufa | Chaufa | Chifa fried rice | Chifa
+2 Tacu tacu | Tacutacu
+2 Cuy | Guinea pig | Cuy chactado | Cuy al horno | Roast guinea pig
+2 Pachamanca
+2 Tiradito
+2 Chupe de camarones | Chupe
+2 Seco de cordero | Seco | Seco de res | Seco de chivo
+2 Carapulcra
+2 Picarones | Picaron
+2 Suspiro a la limeña | Suspiro limeño | Suspiro de limeña
+2 Mazamorra morada | Purple corn pudding | Mazamorra
+2~ Chicha morada :: A purple corn drink, not a dish. The deep allows it.
+2+ Tamales / Tamal / Tamal peruano | Humitas / Humita / Humitas en chala
+2 Pastel de choclo | Corn pie | Pastel de choclo chileno
+2 Cazuela | Cazuela de vacuno | Cazuela de ave
+2 Curanto | Curanto en hoyo | Curanto al hoyo
+2 Completo | Chilean hot dog | Completo italiano | Italiano
+2 Chorrillana
+2 Sopaipillas | Sopaipilla | Sopapillas | Sopaipillas pasadas
+2 Pebre
+2 Porotos granados
+2 Charquicán | Charquican
+2 Machas a la parmesana | Machas parmesana
+2+ Chacarero | Barros Luco | Barros Jarpa | Lomito
+2 Milanesa | Milanesas | Milanesa napolitana | Milanesa a la napolitana | Mila
+2 Locro | Locro argentino | Locro de papa | Locro de zapallo
+2 Provoleta | Provoleta asada
+2 Matambre | Matambre arrollado | Matambre a la pizza
+2~ Chimichurri :: A sauce, but every asado needs it. The deep allows it.
+2+ Fainá / Faina | Fugazza | Fugazzeta
+2 Medialunas | Medialuna | Argentine croissant
+2+ Bife de chorizo | Ojo de bife | Vacío / Vacio | Entraña / Entrana
+2 Carbonada | Carbonada criolla
+2 Chivito | Chivito al plato | Chivito uruguayo
+2 Pascualina | Torta pascualina
+2 Bizcochos | Bizcochos uruguayos
+2 Postre chajá | Chajá | Chaja
+2 Moqueca | Moqueca baiana | Moqueca capixaba | Fish moqueca
+2+ Acarajé / Acaraje | Abará / Abara
+2 Vatapá | Vatapa
+2 Bobó de camarão | Bobo de camarao | Shrimp bobó
+2 Coxinha | Coxinhas
+2 Pastel | Pastéis | Pasteis | Pastel de feira
+2+ Brigadeiro / Brigadeiros | Beijinho / Beijinhos | Cajuzinho
+2 Quindim | Quindins
+2 Pudim | Pudim de leite | Brazilian flan
+2 Farofa | Farofa de banana
+2+ Feijão tropeiro / Feijao tropeiro | Tutu de feijão / Tutu
+2 Baião de dois | Baiao de dois
+2 Escondidinho | Escondidinho de carne seca
+2 Moqueca de banana
+2 Tapioca | Tapioca crepe | Beiju
+2 Açaí na tigela | Acai bowl | Açaí bowl | Acai na tigela
+2 Picadinho | Picadinho de carne
+2 Galinhada
+2 Arroz carreteiro | Carreteiro
+2 Tacacá | Tacaca
+2 Pato no tucupi | Duck in tucupi
+2 Caruru
+2 Pamonha
+2 Bolo de rolo
+2 Romeu e Julieta | Romeo and Juliet
+2 Cocada | Cocadas
+2 Pabellón criollo | Pabellon criollo | Pabellón
+2 Hallaca | Hallacas | Ayaca
+2 Cachapa | Cachapas
+2 Tequeños | Tequenos | Tequeño
+2 Asado negro
+2 Patacones | Tostones | Patacón | Patacon
+2 Bandeja paisa | Bandeja paisa colombiana
+2 Ajiaco | Ajiaco santafereño | Ajiaco bogotano
+2 Sancocho | Sancocho de gallina | Sancocho trifásico
+2 Changua
+2 Lechona | Lechona tolimense
+2 Buñuelos | Bunuelos | Buñuelo colombiano
+2 Natilla | Natilla colombiana
+2 Obleas | Oblea
+2 Arepa de huevo
+2 Encebollado | Encebollado de pescado
+2 Llapingachos | Llapingacho
+2 Fanesca
+2 Bolón de verde | Bolon de verde | Bolón
+2+ Hornado | Fritada
+2 Encocado | Encocado de pescado
+2 Pique a lo macho | Pique macho
+2 Silpancho
+2 Sopa de maní
+2 Chairo
+2 Sopa paraguaya | Paraguayan soup
+2 Chipa guasu | Chipa guazú
+2 Mbejú | Mbeju
+2 Vori vori | Bori bori
+2 Pepperpot | Guyanese pepperpot | Pepper pot
+2 Cook-up rice | Cook up rice
+2 Pom | Pomtajer
+2 Moksi alesi
+2 Bami | Surinamese bami
+2 Roti Suriname | Surinamese roti
+3 Ocopa | Ocopa arequipeña
+3 Chiriuchu
+3 Juane | Juanes
+3 Tacacho | Tacacho con cecina
+3 Inchicapi
+3 Patarashca
+3 Rachi
+3 Sopa seca | Sopa seca chinchana
+3 Caigua rellena
+3 Leche asada
+3 Turrón de Doña Pepa | Turron de Dona Pepa
+3 King Kong | King Kong lambayecano
+3 Arroz con pato
+3 Paila marina
+3 Caldillo de congrio
+3 Chapalele
+3~ Mote con huesillo :: A sweet peach drink with wheat. The deep allows it.
+3 Kuchen
+3 Tortilla de rescoldo
+3 Vitel toné | Vitel tone
+3 Pastelitos criollos | Pastelitos
+3 Tortas fritas | Torta frita
+3 Pastafrola | Pasta frola
+3 Chocotorta
+3 Humita en olla
+3 So'o yosopy
+3 Kiveve
+3 Pira caldo
+3 Sopa de quinua
+3 Saice
+3 Fricasé | Fricase paceño
+3 Api con pastel
+3 Sonso de yuca
+3 Majadito
+3 Mote pillo
+3 Guatita
+3 Biche de pescado
+3 Bolón de queso
+3 Tigrillo
+3 Seco de pollo
+3 Corviche
+3 Cazuela de mariscos
+3 Mute
+3 Mondongo
+3 Tamal tolimense
+3 Arroz atollado
+3 Fritanga
+3 Mamona | Ternera a la llanera
+3 Cabeza de gato
+3 Cuchuco
+3 Asado de olla
+3 Polvorosas
+3 Bienmesabe
+3 Quesillo
+3 Golfeados
+3 Asopado
+3 Talkari
+3 Saoto | Saoto soup
+3 Pastei
+3 Metemgee
+6 Milcao | Milcaos | Melcao :: A potato bread from the island of Chiloé, made from raw grated and cooked mashed potato, often baked in the curanto pit of hot stones.
+x Tacos | Burrito | Enchilada | Nachos | Quesadilla | Fajitas | Paella | Jerk chicken | Gumbo :: A dish from Mexico, Spain, the Caribbean or the US, not South America.
+x Food | Dish | Meat | Steak | Beef | Rice | Beans | Corn | Potato :: Which dish? The deep wants a name.
+x Mate | Yerba mate | Pisco | Pisco sour | Caipirinha | Inca Kola | Guaraná :: A drink, not a dish.

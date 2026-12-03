@@ -1,0 +1,152 @@
+id: sushi
+text: Name a type of sushi or a sushi topping.
+category: food
+flavor: Raw fish on cold rice. Down here the fish are fresh, and some of them are still watching.
+rules: Any style of sushi, named roll, or fish or other topping or filling served as sushi, by its Japanese or English name.
+---
+1 Nigiri | Nigirizushi | Nigiri sushi | Nigiri-zushi | Hand-pressed sushi
+1 Maki | Makizushi | Maki roll | Maki rolls | Sushi roll | Rolls | Norimaki | Maki sushi | Makisushi
+1 California roll | California rolls | Cali roll | California maki | Kalifornia roll
+1 Salmon | Sake | Shake | Salmon nigiri | Salmon sushi | Salmon roll | Salmon avocado roll | Salmon and avocado roll | Raw salmon | Smoked salmon roll | Aburi salmon | Seared salmon
+1 Tuna | Maguro | Tuna nigiri | Tuna roll | Tekka maki | Tekkamaki | Tuna sushi | Akami | Bluefin tuna | Yellowfin tuna | Spicy tuna roll | Spicy tuna | Tuna mayo roll | Tuna mayo | Canned tuna roll
+1~ Sashimi :: Raw fish without the rice, so not quite sushi. The deep allows it.
+1 Hand roll | Temaki | Temakizushi | Hand rolls | Cone roll | Temaki sushi
+1 Inari | Inarizushi | Inari sushi | Inari pocket | Tofu pocket | Bean curd pocket | Fried tofu sushi | Inari-zushi
+1 Cucumber roll | Kappa maki | Kappamaki | Kappa roll | Cucumber maki | Cucumber sushi
+2 Uramaki | Inside-out roll | Inside out roll | Reverse roll | Ura-maki
+2 Futomaki | Futo maki | Fat roll | Thick roll | Big roll | Ehomaki | Eho-maki
+2 Hosomaki | Hoso maki | Thin roll | Small roll
+2 Chirashi | Chirashizushi | Chirashi sushi | Scattered sushi | Chirashi bowl | Barachirashi | Bara chirashi | Kaisendon | Sushi bowl
+2 Gunkan | Gunkanmaki | Gunkan maki | Battleship sushi | Battleship roll | Gunkan sushi | Warship roll
+2 Oshizushi | Oshi sushi | Pressed sushi | Box sushi | Hakozushi | Battera | Saba battera | Osaka sushi
+2 Temari sushi | Temarizushi | Ball sushi | Sushi balls | Temari
+2 Sushi burrito | Sushirrito | Sushi burritos
+2 Sushi bake | Baked sushi
+2 Sushi pizza
+2 Sushi sandwich | Onigirazu | Sushi sando
+2 Dragon roll | Dragon rolls | Green dragon roll | Red dragon roll | Black dragon roll
+2 Rainbow roll | Rainbow rolls
+2 Caterpillar roll | Caterpillar rolls
+2 Spider roll | Soft-shell crab roll | Soft shell crab roll | Spider rolls
+2 Philadelphia roll | Philly roll | Philadelphia rolls | Cream cheese roll | Salmon cream cheese roll
+2 Boston roll
+2 Alaska roll | Alaskan roll
+2 Volcano roll | Lava roll
+2 Dynamite roll | Dynamite rolls
+2 Tempura roll | Prawn tempura roll | Shrimp tempura roll | Ebi tempura roll | Tempura prawn roll | Crunchy roll | Ebi fry roll
+2 Chicken roll | Teriyaki chicken roll | Chicken teriyaki roll | Chicken katsu roll | Katsu roll | Teriyaki chicken sushi | Crispy chicken roll | Chicken avocado roll
+2 Avocado roll | Avocado maki | Avo roll | Avocado sushi
+2 Vegetable roll | Veggie roll | Vegetarian sushi | Vegetable sushi | Futomaki vegetarian | Vegan sushi | Kanpyo maki | Kampyo roll | Pickled radish roll | Oshinko maki | Shinko maki | Takuan maki | Oshinko roll
+2 Unagi | Eel | Freshwater eel | Grilled eel | Unagi nigiri | Eel roll | Unakyu | Unagi roll | Kabayaki eel
+2 Anago | Sea eel | Conger eel | Saltwater eel | Anago nigiri
+2 Ebi | Prawn | Shrimp | Prawn nigiri | Ebi nigiri | Cooked prawn | Shrimp sushi | Amaebi | Sweet shrimp | Sweet prawn | Botan ebi | Botan shrimp | Kuruma ebi | Ama ebi
+2 Tamago | Tamagoyaki | Egg sushi | Sweet egg | Omelette sushi | Tamago nigiri | Dashimaki | Egg omelette sushi
+2 Ikura | Salmon roe | Salmon caviar | Ikura gunkan | Salmon eggs
+2+ Tobiko / Flying fish roe / Orange roe / Fish roe / Roe | Masago / Capelin roe | Ebiko
+2 Uni | Sea urchin | Sea urchin roe | Uni gunkan | Uni nigiri
+2 Ika | Squid | Squid nigiri | Ika nigiri | Surume ika | Aori ika | Calamari sushi
+2 Tako | Octopus | Octopus nigiri | Tako nigiri | Boiled octopus
+2 Hamachi | Yellowtail | Buri | Kingfish | Yellowtail kingfish | Hiramasa | Inada | Warasa | Yellowtail roll | Negihama | Negi hama
+2 Toro | Fatty tuna | Otoro | O-toro | Chutoro | Chu-toro | Tuna belly | Negitoro | Negi toro | Toro taku
+2 Saba | Mackerel | Shime saba | Shimesaba | Cured mackerel | Pickled mackerel
+2 Aji | Horse mackerel | Jack mackerel | Scad
+2 Hotate | Scallop | Scallops | Hotategai | Scallop nigiri
+2 Kani | Crab | Crab stick | Kanikama | Crab sticks | Imitation crab | Seafood stick | Surimi | Crab roll | Crab salad roll | Kani salad | Snow crab | Zuwaigani | Kanimiso
+2 Tai | Madai | Sea bream | Red snapper | Snapper | Red sea bream | Tai nigiri
+2 Hirame | Flounder | Halibut | Fluke | Engawa | Flatfish
+2 Kanpachi | Amberjack | Greater amberjack | Kampachi
+2 Shima aji | Shimaaji | Striped jack | White trevally
+2 Katsuo | Bonito | Skipjack | Skipjack tuna | Katsuo tataki | Seared bonito
+2 Iwashi | Sardine | Sardines | Japanese sardine
+2 Kohada | Gizzard shad | Shad | Konoshiro | Shinko
+2 Sanma | Pacific saury | Saury | Mackerel pike
+2 Suzuki | Sea bass | Japanese sea bass | Seabass
+2 Kinmedai | Golden eye snapper | Splendid alfonsino | Alfonsino | Golden eye
+2 Nodoguro | Blackthroat seaperch | Akamutsu | Rosy seabass
+2 Akagai | Ark shell | Blood clam | Red clam | Ark clam
+2 Hokkigai | Surf clam | Arctic surf clam | Hokki
+2 Mirugai | Geoduck | Mirukui | Horse clam
+2 Torigai | Japanese cockle | Cockle | Egg cockle
+2 Awabi | Abalone | Ear shell
+2 Tsubugai | Whelk | Sea snail | Tsubu
+2 Kaki | Oyster | Oysters | Oyster sushi | Oyster shooter
+2 Sazae | Turban shell | Turban snail
+2 Hokke | Atka mackerel
+2 Kazunoko | Herring roe | Kazunoko konbu
+2 Tarako | Mentaiko | Pollock roe | Cod roe | Spicy cod roe
+2 Shirako | Cod milt | Soft roe
+2 Shirasu | Whitebait | Baby sardines | Chirimen jako
+2 Ankimo | Monkfish liver | Anglerfish liver
+2 Fugu | Pufferfish | Blowfish | Torafugu | Fugu sashimi | Tessa
+2 Nasu | Eggplant sushi | Aubergine sushi | Grilled eggplant nigiri
+2 Kampyo | Kanpyo | Dried gourd | Gourd strips | Calabash strips
+2 Natto maki | Natto roll | Natto | Fermented soybean roll
+2 Ume shiso maki | Umeshiso roll | Plum roll | Ume roll | Ume kyu
+2 Shiitake nigiri | Mushroom sushi | Mushroom nigiri | Shiitake
+2 Tofu skin | Yuba | Yuba nigiri
+2 Asparagus roll | Asparagus sushi
+2 Corn mayo gunkan | Corn gunkan | Corn mayo | Sweetcorn sushi | Corn sushi
+2 Tuna salad gunkan | Tuna salad sushi
+2 Wagyu nigiri | Beef sushi | Seared beef sushi | Aburi beef | Gyu nigiri | Wagyu sushi
+2 Raw horse | Basashi | Horse meat sushi | Sakura niku
+2 Duck sushi | Duck roll
+2 Hamburger sushi | Hamburg sushi
+2 Aburi | Aburi sushi | Seared sushi | Flame-seared sushi | Blow-torched sushi
+2 Kaisen maki | Seafood roll | Seafood maki
+2 Salmon skin roll | Salmon skin | Crispy salmon skin roll
+2 Negi hamachi roll | Scallion yellowtail roll
+2 Spicy scallop roll | Spicy scallop
+2 Kamikaze roll
+2 Tiger roll | Tiger rolls
+2 Firecracker roll
+2 Las Vegas roll | Vegas roll | Deep fried roll | Fried roll | Tempura fried roll
+2 Hawaiian roll | Poke roll | Ahi roll
+2 Mango roll | Fruit sushi
+2 Lobster roll sushi | Lobster sushi | Ise ebi | Spiny lobster
+2 Sushi cake | Sushi tower
+3 Kakinoha zushi | Kakinohazushi | Persimmon leaf sushi
+3 Sasazushi | Bamboo leaf sushi | Sasa sushi
+3 Masuzushi | Trout sushi | Masu sushi | Trout pressed sushi
+3 Saba zushi | Sabazushi | Mackerel pressed sushi | Bozushi | Bou zushi | Stick sushi
+3 Narezushi | Funazushi | Fermented sushi | Nare-zushi
+3 Kazari maki | Kazarimaki | Decorative sushi | Character sushi | Kawaii sushi | Sushi art
+3 Mushizushi | Steamed sushi | Mushi sushi
+3 Gomoku zushi | Gomokuzushi | Barazushi | Bara sushi | Five-ingredient sushi
+3 Hikarimono | Silver fish | Silver-skinned fish
+3 Shiromi | White fish | White-fleshed fish
+3 Edomae | Edomae sushi | Edo-style sushi | Edomae zushi
+3~ Kaiten | Kaitenzushi | Conveyor belt sushi | Sushi train | Kaiten sushi :: A way of serving, not a type, but the deep loves a sushi train.
+3 Tazuna maki | Tazunazushi | Rope roll | Striped roll
+3 Te-kone zushi | Tekonezushi | Tekone sushi
+3 Ikura don | Ikuradon | Salmon roe bowl
+3 Tekkadon | Tekka don | Tuna bowl
+3 Shako | Mantis shrimp | Mantis prawn
+3 Bachi maguro | Bigeye tuna
+3 Mekajiki | Swordfish | Kajiki | Marlin
+3 Isaki | Grunt | Threeline grunt
+3 Kawahagi | Filefish | Thread-sail filefish | Leatherjacket
+3 Kamasu | Barracuda | Japanese barracuda
+3 Sayori | Halfbeak | Needlefish | Garfish
+3 Ainame | Fat greenling | Greenling
+3 Mebaru | Rockfish | Japanese rockfish
+3 Ayu | Sweetfish
+3 Tachiuo | Cutlassfish | Hairtail | Beltfish
+3 Hata | Grouper | Kue | Longtooth grouper
+3 Hoya | Sea pineapple | Sea squirt
+3 Namako | Sea cucumber | Konowata
+3 Hotaru ika | Firefly squid
+3 Shiroebi | White shrimp | Glass shrimp
+3 Kurumaebi | Japanese tiger prawn
+3 Mizudako | Giant Pacific octopus
+3 Kibinago | Silver-stripe round herring | Banded blue sprat
+3 Tobiuo | Flying fish
+3 Nishin | Herring | Pacific herring
+3 Masu | Cherry salmon | Sakuramasu
+3 Ikanago | Sand lance | Sand eel | Kounago
+3 Aoyagi | Bakagai | Hen clam | Trough shell
+3 Tairagai | Pen shell | Tairagi
+3 Sea grape nigiri | Umibudo gunkan | Umibudo sushi
+6 Mehari zushi | Meharizushi | Mehari-zushi | Takana leaf sushi :: Rice balls wrapped in pickled mustard leaves, from the Kumano region. The name is said to mean eye-opening sushi, for the wide mouth you need to eat it.
+x Sushi | Fish | Raw fish | Rice | Sushi rice | Shari | Nori | Seaweed | Wasabi | Soy sauce | Gari | Pickled ginger | Ginger | Chopsticks | Neta :: Part of sushi, but which type or topping? The deep wants a name.
+x Onigiri | Rice ball | Ramen | Udon | Tempura | Teriyaki | Gyoza | Miso soup | Edamame | Bento | Poke | Poke bowl | Mochi :: Japanese food, but not sushi.
+x Spring roll | Rice paper roll | Kimbap | Gimbap | Burrito | Swiss roll :: A roll, but not sushi.

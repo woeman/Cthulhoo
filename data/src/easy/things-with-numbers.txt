@@ -1,0 +1,76 @@
+id: things-with-numbers
+text: Name something that has numbers on it.
+category: misc
+flavor: One, two, three, count them down. Down here the numbers on the depth gauge only ever go up.
+rules: Anything that has numbers printed, shown or written on it, by its everyday name.
+---
+1 Clock | Clocks | Wall clock | Alarm clock | Watch | Watches | Wristwatch | Digital clock | Clok
+1 Phone | Phones | Mobile | Mobile phone | Smartphone | Keypad | Phone keypad | Telephone | Fone
+1 Calculator | Calculators | Calculater | Calulator | Calcuator
+1 Ruler | Rulers | Tape measure | Measuring tape | Metre ruler | Ruller
+1 Money | Coins | Coin | Notes | Banknotes | Cash | Dollar | Dollars | Dollar note | Five dollar note
+1 Calendar | Calendars | Calender | Diary | Planner | Callendar
+1 Dice | Die | Dices | Dise
+1 House | Houses | Letterbox | Mailbox | House number | Street number | Front door | Apartment door
+1 Jersey | Jerseys | Footy jersey | Football jersey | Sports jersey | Guernsey | Footy jumper | Shirt number | Uniform
+1 Keyboard | Computer keyboard | Remote | Remote control | TV remote
+2 Book | Books | Page numbers | Pages | Page | Textbook | Chapter book
+2 Bus | Buses | Bus route | Train | Trains | Tram | Platform | Train platform
+2 Number plate | Number plates | Licence plate | License plate | Rego plate | Car | Cars | Rego
+2 Playing cards | Cards | Card | Deck of cards | Uno cards | Uno
+2 Scoreboard | Scoreboards | Scoreboard at the footy | Score sheet | Scorecard | Score card
+2 Thermometer | Thermometers | Thermostat | Temperature gauge
+2 Scales | Bathroom scales | Kitchen scales | Weighing scales | Scale
+2 Speedometer | Speedo | Odometer | Dashboard | Fuel gauge | Petrol gauge
+2 Speed sign | Speed limit sign | Road sign | Road signs | Street sign | Signs
+2 Price tag | Price tags | Price | Prices | Label | Labels | Barcode | Barcodes | Receipt | Docket | Receipts
+2 Credit card | Bank card | Debit card | Card number | Gift card | Membership card | Library card
+2 Ticket | Tickets | Raffle ticket | Movie ticket | Seat number | Boarding pass
+2 Lift | Elevator | Lift buttons | Lift button | Floor numbers
+2 Microwave | Oven | Oven dial | Washing machine | Dishwasher | Air conditioner | Aircon remote
+2 Birthday card | Birthday cake | Birthday candles | Number candles | Badge | Birthday badge
+2 Bingo card | Bingo | Bingo balls | Raffle
+2 Maths book | Maths | Math | Maths worksheet | Worksheet | Times tables | Times table chart | Number line | Hundreds chart
+2 Map | Maps | Grid map | Street directory | Gregory's | Melway | Atlas
+2 Measuring cup | Measuring cups | Measuring jug | Measuring spoons | Jug
+2 Sudoku | Crossword | Puzzle book | Dot-to-dot | Dot to dot | Colour by numbers | Paint by numbers
+2 Room door | Hotel room | Hotel room door | Classroom door | Locker | Lockers | Seat
+2 Exit sign | Gate | Airport gate | Gate number | Departures board | Flight board | Flight number
+2 Hopscotch | Hopscotch grid | Number mat | Number puzzle | Abacus
+2 Computer | Laptop | Tablet | iPad | Screen | Spreadsheet | Excel
+2 Stopwatch | Timer | Egg timer | Kitchen timer | Countdown clock
+2 Medicine bottle | Medicine | Medicine cup | Syringe | Panadol packet | Pill packet
+2 Milk carton | Food packet | Packet | Cereal box | Tin | Can | Nutrition label | Use-by date | Best before date
+2 Bank statement | Bill | Bills | Invoice | Payslip | Cheque
+2 Combination lock | Padlock | Safe | Lock | Bike lock | PIN pad | ATM | Eftpos machine | Card machine
+2 Petrol pump | Bowser | Fuel pump | Parking meter | Taxi meter | Ticket machine
+2 Race bib | Running bib | Bib | Racehorse | Race car | Racing car | Formula One car
+2 Graph | Graphs | Chart | Charts | Data table
+2 Height chart | Growth chart | Measuring chart
+2 Sports field | Football field | Rugby field | Yard lines | Golf hole | Golf course | Flag numbers
+2 Mailing label | Envelope | Postcode | Parcel | Stamp | Stamps
+2 Newspaper | Newspapers | Magazine | Magazines | Comic | Comics
+2 Dartboard | Dart board | Darts | Pinball machine | Arcade game
+2 Phone book | Address book | Contacts | Business card | Business cards
+2 Volume knob | Dial | Dials | Radio | Radio dial | Stereo
+2 Shoe | Shoes | Shoe size | Clothes tag | Clothing label | Size tag
+2 Pool balls | Snooker balls | Billiard balls | Eight ball
+2 Baby bottle | Measuring bottle
+2 Train timetable | Timetable | Bus timetable | School timetable | Timetables
+3 Domino | Dominoes | Dominos
+3 Protractor | Set square | Compass | Trundle wheel
+3 Fridge dial | Freezer dial
+3 Sundial | Sundials | Pocket watch | Grandfather clock | Cuckoo clock
+3 Measuring wheel | Tyre pressure gauge | Pressure gauge | Barometer
+3 Spirit level | Level | Callipers | Calipers | Micrometer
+3 Tax file number | Medicare card | Passport | Driver's licence | Drivers licence | Licence | Birth certificate
+3 Cricket scorebook | Scorebook | Rugby jersey | Basketball jersey | NBA jersey
+3 Rainfall gauge | Rain gauge | Tide chart | Tide times
+3 Monopoly money | Board game money | Board game | Snakes and ladders | Snakes and ladders board
+3 Fire hydrant | Hydrant sign | Power pole | Telegraph pole
+3 Mile marker | Kilometre peg | Distance sign | Milestone
+3 Cinema seat | Stadium seat | Row number
+3 Library book spine | Call number | Dewey number
+6 Antikythera mechanism :: An ancient Greek gear machine, about 2,000 years old, with numbered dials for tracking the Sun, Moon and the calendar.
+x Number | Numbers | Digits | Digit :: That is the number itself. What has numbers on it?
+x Blank page | Leaf | Rock | Cloud | Pillow :: No numbers on that one, unless someone has written them there.

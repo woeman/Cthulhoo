@@ -1,0 +1,162 @@
+id: antarctic-places
+text: Name a place, station or feature in Antarctica.
+category: geography
+flavor: White silence above, black water below. Under the ice shelf, something has been waiting since the last thaw.
+rules: Any named place in or around Antarctica: research stations, mountains, ice shelves, seas, islands, bays or glaciers.
+---
+1 South Pole | Geographic South Pole | The South Pole
+1 McMurdo Station | McMurdo | McMurdo Base | Mac Town | McMurdo Sound
+1 Mawson Station | Mawson | Mawson Base
+1 Ross Ice Shelf | Ross Ice Barrier | Great Ice Barrier
+1 Mount Erebus | Erebus | Mt Erebus
+1 Ross Sea
+1 Weddell Sea
+1 Drake Passage | Drakes Passage | Drake Strait
+2 Amundsen-Scott South Pole Station | Amundsen-Scott Station | South Pole Station | Amundsen Scott
+2 Casey Station | Casey
+2 Davis Station | Davis
+2 Macquarie Island | Macca
+2 Vostok Station | Vostok
+2 Lake Vostok
+2 Antarctic Peninsula | Graham Land | Palmer Land
+2 Vinson Massif | Mount Vinson | Mt Vinson | Vinson
+3 Mount Terror | Mt Terror
+2 Ross Island
+2 South Shetland Islands | South Shetlands
+2 South Georgia
+3 South Orkney Islands | South Orkneys
+2 Elephant Island
+2 Deception Island
+3 King George Island
+2 Ronne Ice Shelf | Filchner-Ronne Ice Shelf | Filchner Ice Shelf | Ronne-Filchner
+2 Larsen Ice Shelf | Larsen B | Larsen C | Larsen A
+3 Lambert Glacier
+3 Beardmore Glacier
+2 Thwaites Glacier | Doomsday Glacier
+3 Pine Island Glacier
+2 Transantarctic Mountains
+2 Dry Valleys | McMurdo Dry Valleys
+3 Cape Denison | Commonwealth Bay
+2 Mawson's Huts | Mawsons Huts
+2 Scott's Hut | Scotts Hut | Discovery Hut | Terra Nova Hut | Cape Evans
+3 Shackleton's Hut | Cape Royds
+2 Southern Ocean | Antarctic Ocean
+3 Heard Island | Heard and McDonald Islands
+2 Australian Antarctic Territory
+3 Ross Dependency
+3 Marie Byrd Land
+3 Queen Maud Land | Dronning Maud Land
+2 East Antarctica
+2 West Antarctica
+3 Scott Base
+3 Palmer Station
+3 Rothera Research Station | Rothera
+3 Halley Research Station | Halley | Halley VI
+3 Concordia Station | Concordia | Dome C
+3 Dome A | Dome Argus
+4 Dome Fuji | Dome F
+4 Kunlun Station
+3 Great Wall Station
+3 Zhongshan Station
+5 Taishan Station
+5 Qinling Station
+4 Syowa Station | Showa Station
+4 Neumayer Station | Neumayer III
+4 Troll Station | Troll
+4 Princess Elisabeth Station
+4 Maitri | Maitri Station
+4 Bharati | Bharati Station
+4 Dumont d'Urville Station | Dumont dUrville
+4 Mario Zucchelli Station
+5 Jang Bogo Station
+4 King Sejong Station
+4 Esperanza Base | Esperanza
+4 Marambio Base | Marambio
+4 Villa Las Estrellas
+4 Bellingshausen Station
+4 Mirny Station | Mirny
+4 Progress Station
+4 Novolazarevskaya Station | Novo
+3 Port Lockroy
+4 Lemaire Channel
+3 Paradise Harbour | Paradise Bay
+4 Neko Harbour
+5 Half Moon Island
+4 Livingston Island
+4 Anvers Island
+4 Adelaide Island
+4 Alexander Island
+4 James Ross Island
+4 Snow Hill Island
+4 Paulet Island
+5 Peter I Island
+4 Balleny Islands
+3 Bouvet Island
+5 Scott Island
+5 Coulman Island
+4 Cape Adare
+4 Cape Crozier
+4 Cape Hallett
+4 Hut Point
+4 Observation Hill
+4 Prince Charles Mountains
+3 Ellsworth Mountains
+4 Sentinel Range
+4 Mount Kirkpatrick
+4 Mount Sidley
+4 Mount Melbourne
+5 Mount Siple
+5 Mount Takahe
+4 Shackleton Range
+3 Pole of Inaccessibility | Southern Pole of Inaccessibility
+3 South Magnetic Pole | Magnetic South Pole
+3 Bellingshausen Sea
+3 Amundsen Sea
+3 Scotia Sea
+5 Davis Sea
+5 Mawson Sea
+4 Dumont d'Urville Sea
+5 Cosmonauts Sea
+5 Lazarev Sea
+5 Riiser-Larsen Sea
+3 Prydz Bay
+4 Amery Ice Shelf
+4 Shackleton Ice Shelf
+5 West Ice Shelf
+4 Brunt Ice Shelf
+4 Wilkins Ice Shelf
+4 George VI Ice Shelf
+5 Getz Ice Shelf
+4 Totten Glacier
+4 Denman Glacier
+4 Byrd Glacier
+4 Mertz Glacier
+5 Ninnis Glacier
+4 Taylor Glacier
+5 Lake Whillans
+4 Lake Ellsworth
+4 Lake Vanda
+4 Wright Valley
+4 Taylor Valley
+3 Victoria Land
+3 Wilkes Land
+4 Enderby Land
+5 Kemp Land
+4 Mac. Robertson Land | MacRobertson Land | Mac Robertson Land
+5 Princess Elizabeth Land
+4 Coats Land
+4 Ellsworth Land
+5 Oates Land
+3 George V Land | King George V Land
+3 Adélie Land | Adelie Land | Terre Adélie
+4 Vestfold Hills
+5 Bunger Hills
+4 Windmill Islands
+5 Framheim
+4 Little America
+4 Bay of Whales
+6 Blood Falls :: Salty, iron-rich water seeps from the Taylor Glacier and rusts blood-red in the air. Microbes live in it, sealed away for over a million years.
+6 Don Juan Pond :: A shallow pond in the Dry Valleys so salty it stays liquid far below freezing, perhaps the saltiest water on Earth.
+x Antarctica | Antarctic | Ice | Iceberg | Glacier | Ice shelf :: Which one? The deep wants a name.
+x North Pole | Arctic | Greenland | Svalbard | Alaska | Iceland :: That is at the other end of the world.
+x Ushuaia | Hobart | Christchurch | Punta Arenas | Cape Town :: A gateway city for ships heading south, but not in Antarctica.

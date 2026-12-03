@@ -1,0 +1,173 @@
+id: french-dishes
+text: Name a savoury French dish.
+category: food
+flavor: A copper pot simmers somewhere below deck. It smells of wine, garlic and something that is not beef.
+rules: Any savoury dish, soup, sauce-based main or snack from French cooking, by its French or English name. Sweets and pastries are for another day.
+---
+1 Coq au vin | Coq au vin rouge | Chicken in wine | Coq au vin blanc | Cock au vin
+1 Boeuf bourguignon | Beef bourguignon | Bœuf bourguignon | Beef burgundy | Bourguignon | Boeuf bourguignonne | Beef bourguignonne | Boeuf a la bourguignonne
+1 Ratatouille | Ratatouile | Rattatouille | Ratatoulle
+1 French onion soup | Soupe à l'oignon | Onion soup | Soupe a l'oignon | Soupe à l'oignon gratinée | Gratinée
+1 Quiche Lorraine | Quiche | Quiches | Quiche lorraine
+1 Croque monsieur | Croque-monsieur | Croque madame | Croque-madame | Croque | Croque monseiur
+1 Escargots | Escargot | Snails | Escargots de Bourgogne | Garlic snails | Escargots à la bourguignonne
+1 Frog legs | Frogs' legs | Frog's legs | Cuisses de grenouille | Frogs legs | Frog's leg
+1 Bouillabaisse | Bouillabaise | Fish stew from Marseille | Marseille fish stew
+1 Cassoulet | Cassoulet de Castelnaudary | Cassoulet toulousain
+2+ Steak frites / Steak and frites / Steak-frites / Entrecôte frites | Steak au poivre / Pepper steak
+2 Duck à l'orange | Duck a l'orange | Canard à l'orange | Canard a l'orange | Orange duck
+2 Duck confit | Confit de canard | Confit of duck | Confit duck | Duck leg confit | Confit
+2 Foie gras | Foie gras terrine | Pâté de foie gras | Foie gras poêlé
+2 Pâté | Pate | Pâté de campagne | Country pâté | Pâté en croûte | Liver pâté | Chicken liver pâté
+2 Terrine | Terrine de campagne | Terrines
+2 Rillettes | Pork rillettes | Rillettes de Tours | Rillettes du Mans
+2 Moules marinières | Moules mariniere | Moules frites | Mussels in white wine | Moules marinieres | Moules
+2 Sole meunière | Sole meuniere | Meunière | Sole à la meunière | Trout meunière
+2 Blanquette de veau | Blanquette | Veal blanquette | Blanquette de veau à l'ancienne
+2 Pot-au-feu | Pot au feu | Potaufeu
+2 Navarin | Navarin d'agneau | Lamb navarin | Navarin printanier
+2 Hachis parmentier | Hachis Parmentier | Parmentier | French shepherd's pie
+2 Gratin dauphinois | Dauphinoise potatoes | Potatoes dauphinoise | Dauphinoise | Gratin dauphinoise
+2 Tartiflette
+2 Raclette | Raclette cheese | Raclette party
+2 Fondue | Cheese fondue | Fondue savoyarde | Fondue au fromage
+2 Aligot
+2 Choucroute garnie | Choucroute | Alsatian sauerkraut | Choucroute alsacienne
+2 Tarte flambée | Flammekueche | Flammkuchen | Tarte flambee | Flammeküche
+2 Salade niçoise | Salade nicoise | Nicoise salad | Niçoise salad | Nicoise
+2 Pissaladière | Pissaladiere | Onion tart Nice | Provençal onion tart
+2 Socca | Farinata de Nice
+2 Pan bagnat | Pan-bagnat | Pain bagnat
+2 Soupe au pistou | Pistou | Pistou soup
+2 Vichyssoise | Vichysoisse | Cold leek and potato soup
+2 Potage parmentier | Leek and potato soup | Potage
+2 Bisque | Lobster bisque | Bisque de homard | Crab bisque | Prawn bisque | Shrimp bisque
+2 Velouté | Veloute | Velouté soup
+2 Consommé | Consomme | Beef consommé
+2 Croquette | Croquettes | Croquette de pommes de terre
+2 Gougères | Gougere | Gougères au fromage | Cheese puffs | Gougeres
+2 Soufflé au fromage | Cheese soufflé | Cheese souffle | Soufflé | Souffle
+2 Omelette | French omelette | Omelette aux fines herbes | Omelette au fromage | Omelet | Omelette baveuse
+2 Oeufs en cocotte | Œufs en cocotte | Eggs en cocotte | Baked eggs | Oeufs cocotte
+2 Oeufs mayonnaise | Œufs mayonnaise | Eggs mayonnaise | Egg mayonnaise
+2 Oeufs meurette | Œufs en meurette | Eggs in red wine
+2 Galette complète | Galette | Buckwheat galette | Savoury crêpe | Savoury crepe | Galette de sarrasin | Breton galette
+2~ Crêpe | Crepe | Crêpes | Crepes :: Usually sweet, but fill it with ham and cheese and the deep allows it.
+2 Crudités | Crudites | Assiette de crudités
+2 Steak tartare | Tartare | Beef tartare | Steak tartar | Tartare de boeuf
+2~ Carpaccio de boeuf | Beef carpaccio | Carpaccio :: Italian at heart, but on every Paris bistro menu. The deep allows it.
+2 Chateaubriand | Châteaubriand | Chateaubriand steak
+2 Tournedos Rossini | Tournedos | Tournedos rossini
+2 Entrecôte | Entrecote | Entrecôte bordelaise | Entrecote bordelaise
+2 Boeuf en daube | Daube | Daube provençale | Provençal beef stew | Daube de boeuf
+2 Gigot d'agneau | Gigot | Roast leg of lamb | Gigot de sept heures | Seven-hour lamb
+2 Poulet rôti | Roast chicken | Poulet roti | Poulet de Bresse rôti
+2 Poulet basquaise | Basque chicken | Poulet à la basquaise | Chicken basquaise
+2 Chicken chasseur | Poulet chasseur | Hunter's chicken | Chasseur
+2 Chicken fricassée | Fricassée | Fricassee | Fricassée de poulet | Chicken fricassee
+2 Poulet à la crème | Poulet à la crème | Chicken in cream | Poulet de Bresse à la crème
+2 Chicken Marengo | Poulet Marengo | Marengo
+2 Coquilles Saint-Jacques | Coquille Saint-Jacques | Coquilles St Jacques | Scallops Saint-Jacques | Coquille St Jacques
+2 Lobster thermidor | Homard thermidor | Thermidor
+2 Plateau de fruits de mer | Seafood platter | Fruits de mer
+2 Brandade | Brandade de morue | Salt cod brandade
+2 Quenelles | Quenelle | Quenelles de brochet | Pike quenelles | Quenelle lyonnaise
+2+ Andouillette | Andouille / Andouille de Guémené
+2+ Boudin noir / Boudin | Boudin blanc / White pudding
+2 Saucisson | Saucisson sec | Saucisson de Lyon | Rosette de Lyon
+2 Jambon-beurre | Jambon beurre | Ham baguette | Le jambon-beurre | Parisien sandwich
+2 Tapenade | Tapenade noire | Olive tapenade
+2 Aïoli | Aioli | Le grand aïoli | Grand aïoli | Aïoli provençal | Aioli platter
+2 Rouille
+2 Anchoïade | Anchoiade | Anchovy dip
+2 Sauce béarnaise | Béarnaise | Bearnaise | Bearnaise sauce
+2 Hollandaise | Hollandaise sauce | Sauce hollandaise
+2 Béchamel | Bechamel | Béchamel sauce | White sauce
+2 Beurre blanc | Beurre blanc sauce | White butter sauce
+2 Pommes frites | Frites | French fries
+2 Pommes Anna | Pommes Anna potatoes
+2 Pommes purée | Pomme purée | Purée de pommes de terre | Robuchon mash | Pommes purée Robuchon
+2 Haricots verts | Haricots verts amandine | Green beans amandine | Beans amandine
+2 Petits pois à la française | Peas French style | French peas | Petit pois a la francaise
+2+ Gratin / Au gratin / Cauliflower gratin / Gratin de chou-fleur | Endives au jambon / Gratin d'endives
+2 Bouchée à la reine | Vol-au-vent | Vol au vent | Vol-au-vents | Bouchees a la reine
+2 Tourte | Tourte au poulet | Tourte lorraine | Savoury pie
+2 Pithiviers | Pithivier
+2 Garbure | Garbure béarnaise
+2 Potée | Potée auvergnate | Potée lorraine
+2 Petit salé aux lentilles | Petit salé | Salt pork with lentils
+2 Lentilles du Puy | Puy lentils
+2 Salade lyonnaise | Lyonnaise salad | Frisée aux lardons | Frisee aux lardons
+2 Salade de chèvre chaud | Warm goat's cheese salad | Chèvre chaud | Goats cheese salad
+2 Céleri rémoulade | Celeri remoulade | Celeriac remoulade | Rémoulade
+2 Carottes râpées | Carottes rapees | Grated carrot salad
+2 Poireaux vinaigrette | Leeks vinaigrette | Leeks in vinaigrette
+2 Tian | Tian provençal | Vegetable tian | Provençal tian
+3 Confit byaldi | Byaldi
+2 Baeckeoffe | Baekeoffe | Bäckeoffe | Baeckaoffa
+2 Fricandeau
+2 Tête de veau | Tete de veau | Calf's head
+2 Rognons | Rognons de veau | Veal kidneys | Kidneys in mustard sauce
+2 Ris de veau | Sweetbreads | Veal sweetbreads
+2 Lapin à la moutarde | Rabbit in mustard | Lapin moutarde | Rabbit with mustard
+2 Civet | Civet de lièvre | Civet de lapin | Jugged hare | Hare stew
+2 Magret de canard | Magret | Duck breast | Duck magret
+2 Canard aux cerises | Duck with cherries
+2 Pigeonneau | Squab | Roast squab
+2 Caille | Quails | Roast quail | Cailles aux raisins
+2 Truite aux amandes | Trout amandine | Trout with almonds | Truite amandine
+2 Saumon en papillote | En papillote | Papillote | Fish en papillote
+2 Raie au beurre noir | Skate in black butter | Skate wing | Raie au beurre
+2 Huîtres | Oysters | Huitres | Oysters on the half shell
+2 Soupe de poissons | Fish soup | Soupe de poisson
+2 Bourride
+2 Cotriade
+2 Matelote | Matelote d'anguille | Eel stew
+2~ Waterzooi :: A Flemish stew, also eaten in the far north of France. The deep allows it.
+2~ Welsh rarebit | Rarebit :: A British dish, though bistros in the north of France serve their own cheesy version. The deep allows it.
+2 Ficelle picarde
+2 Flamiche | Flamiche aux poireaux | Leek tart
+2 Carbonnade flamande | Carbonnade | Flemish beef stew | Carbonade
+2 Hochepot
+3 Poule au pot | Chicken in the pot | Poule-au-pot
+3 Truffade
+3 Pounti
+3 Farçous | Farcous
+3 Estouffade | Estouffade de boeuf
+3 Tripes à la mode de Caen | Tripes | Tripe Caen style | Tripes à la Caen
+3 Pieds paquets | Pieds et paquets
+3+ Gras-double | Tablier de sapeur
+3 Cervelle de canut | Cervelle de canut lyonnaise
+3 Saucisson brioché | Saucisson en brioche
+3 Poulet au vinaigre | Poulet sauté au vinaigre
+3 Kig ha farz
+3 Potjevleesch | Potje vleesch
+3 Welsh | Le welsh | Welsh à la française
+3 Piperade | Pipérade
+3 Axoa | Axoa de veau
+3 Ttoro
+3 Bouillinade
+3 Ouillade
+3 Bourguignonne fondue | Fondue bourguignonne
+3 Tartine | Tartines
+3 Pâté aux pommes de terre | Potato pâté
+3 Pâté lorrain
+3 Mouclade
+3 Chaudrée | Chaudrée charentaise
+3 Éclade | Eclade | Églade
+3 Pâté de Pézenas | Petit pâté de Pézenas
+3 Coq au Riesling | Coq au riesling
+3 Gratin savoyard
+3 Croziflette
+3 Diots | Diots au vin blanc | Diot
+3 Berthoud
+3 Chou farci | Stuffed cabbage | Chou farci auvergnat
+3 Petits farcis | Farcis niçois | Stuffed vegetables Nice
+3 Barbajuan | Barbajuans
+3 Cagouilles | Cagouilles à la charentaise
+3 Grenouilles à la provençale
+6 Pâté Hénaff | Henaff pâté | Henaff pate | Pâté Henaff :: A Breton pork pâté in a little blue tin, made since 1915 and long a favourite of fishermen and sailors at sea.
+6 Oreiller de la Belle Aurore :: A huge square game pie named after the mother of the famous food writer Brillat-Savarin. It holds many meats in pastry.
+x Croissant | Croissants | Baguette | Brioche | Crème brûlée | Creme brulee | Éclair | Eclair | Macaron | Macarons | Madeleine | Tarte Tatin | Profiteroles | Mousse au chocolat | Chocolate mousse | Crème caramel | Mille-feuille | Soufflé au chocolat | Pain perdu | French toast :: Lovely, but sweet or baked. The deep wants a savoury French dish today.
+x French dressing | French stick | French vanilla | French mustard | Dijon mustard :: French in name or origin, but not a savoury French dish.
+x Food | Dish | Cheese | Wine | French food | Brie | Camembert | Roquefort :: Which dish? The deep wants a name.

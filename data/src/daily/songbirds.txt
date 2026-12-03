@@ -1,0 +1,152 @@
+id: songbirds
+text: Name a songbird.
+category: nature
+flavor: A sweet whistle drifts down from the surface world. Nothing that lives this deep can sing.
+rules: Any perching songbird (the passerines), from anywhere in the world, by its common or group name. Crows and magpies count: they are songbirds too.
+---
+1 Robin | European robin | Robin redbreast | American robin | Robins | Redbreast | Scarlet robin | Flame robin | Red-capped robin | Eastern yellow robin | Yellow robin | Pink robin | Rose robin | Hooded robin
+1 Nightingale | Nightingales | Common nightingale | Thrush nightingale | Nightengale
+1 Canary | Canaries | Atlantic canary | Island canary | Domestic canary | Canary bird
+1 Sparrow | Sparrows | House sparrow | Tree sparrow | Song sparrow | Eurasian tree sparrow | Spadger | Sparrer
+1 Blackbird | Common blackbird | Eurasian blackbird | Red-winged blackbird | Blackbirds | Merle
+1 Finch | Finches | Zebra finch | Gouldian finch | Goldfinch | Greenfinch | Chaffinch | Bullfinch | Double-barred finch | Red-browed finch | Star finch | House finch | Rainbow finch | Lady Gouldian finch
+1 Magpie | Australian magpie | Magpies | Maggie | Maggies | Piping shrike | Eurasian magpie | Black-billed magpie
+1 Lyrebird | Superb lyrebird | Albert's lyrebird | Lyre bird | Lyrebirds | Lyre-bird
+1 Wren | Wrens | Fairy-wren | Fairy wren | Superb fairy-wren | Blue wren | Splendid fairy-wren | Variegated fairy-wren | Red-backed fairy-wren | Jenny wren | Eurasian wren | Winter wren | Carolina wren | House wren
+2 Thrush | Song thrush | Mistle thrush | Thrushes | Hermit thrush | Wood thrush | Bassian thrush | Russet-tailed thrush | Throstle | Missel thrush
+2 Lark | Skylark | Larks | Woodlark | Horned lark | Shore lark | Eurasian skylark | Bushlark | Singing bushlark | Crested lark
+2 Starling | Starlings | Common starling | European starling | Superb starling | Glossy starling | Metallic starling | Shining starling
+2 Myna | Mynah | Indian myna | Common myna | Myna bird | Mynah bird | Hill myna | Indian mynah | Bali myna | Bali starling
+2 Mockingbird | Northern mockingbird | Mocking bird | Mockingbirds
+2 Warbler | Warblers | Reed warbler | Willow warbler | Wood warbler | Garden warbler | Sedge warbler | Yellow warbler | Great reed warbler | Clamorous reed warbler | Australian reed warbler
+2 Swallow | Swallows | Barn swallow | Welcome swallow | Tree swallow | House martin | Martin | Sand martin | Fairy martin | Tree martin | Purple martin | Bank swallow
+2 Crow | Crows | Carrion crow | American crow | Torresian crow | House crow | Hooded crow | Little crow
+2 Raven | Ravens | Common raven | Australian raven | Little raven | Forest raven
+2 Jay | Blue jay | Eurasian jay | Jays | Steller's jay | Scrub jay | Florida scrub jay | Green jay | Grey jay | Canada jay | Whisky jack
+2 Rook | Rooks
+2 Jackdaw | Jackdaws | Daw | Western jackdaw
+2+ Chough / Choughs / Red-billed chough / Alpine chough | White-winged chough | Apostlebird / Apostle bird / Twelve apostles
+2 Currawong | Pied currawong | Grey currawong | Black currawong | Currawongs
+2 Butcherbird | Grey butcherbird | Pied butcherbird | Black butcherbird | Butcher bird | Butcherbirds
+2 Magpie-lark | Magpie lark | Peewee | Pee-wee | Mudlark | Pugwall | Murray magpie
+2+ Willie wagtail / Willy wagtail / Willie-wagtail / Willy-wagtail | Wagtail / Pied wagtail / White wagtail / Grey wagtail / Yellow wagtail
+2 Fantail | Grey fantail | Fantails | Rufous fantail | Mangrove fantail | Pīwakawaka | Piwakawaka
+2 Honeyeater | Honeyeaters | New Holland honeyeater | Yellow-faced honeyeater | White-plumed honeyeater | Lewin's honeyeater | Blue-faced honeyeater | Regent honeyeater | Singing honeyeater | Brown honeyeater | Helmeted honeyeater | Spiny-cheeked honeyeater
+2 Wattlebird | Red wattlebird | Little wattlebird | Wattlebirds | Brush wattlebird | Yellow wattlebird
+2+ Noisy miner / Miner / Mickey bird / Soldier bird / Noisy miners | Bell miner / Bellbird / Bell-bird / Bellminer | Yellow-throated miner
+2 Friarbird | Noisy friarbird | Leatherhead | Little friarbird | Helmeted friarbird
+2 Spinebill | Eastern spinebill | Western spinebill
+2 Pardalote | Spotted pardalote | Striated pardalote | Diamond bird | Diamondbird | Forty-spotted pardalote
+2 Silvereye | Silvereyes | White-eye | Wax-eye | Waxeye | Tauhou | Japanese white-eye | Warbling white-eye
+2 Bowerbird | Satin bowerbird | Regent bowerbird | Great bowerbird | Spotted bowerbird | Bowerbirds | Golden bowerbird | Tooth-billed bowerbird | Catbird | Green catbird | Spotted catbird
+2 Bird of paradise | Birds of paradise | Bird-of-paradise | Riflebird | Paradise riflebird | Victoria's riflebird | Magnificent riflebird | Raggiana bird-of-paradise | King of Saxony bird-of-paradise | Wilson's bird-of-paradise
+2 Whipbird | Eastern whipbird | Western whipbird | Coachwhip bird | Stockwhip bird
+2 Grey shrike-thrush | Shrike-thrush | Shrike thrush | Harmonious shrike-thrush
+2 Whistler | Golden whistler | Rufous whistler | Thickhead | Olive whistler | Gilbert's whistler
+2 Thornbill | Brown thornbill | Yellow-rumped thornbill | Buff-rumped thornbill | Striated thornbill | Thornbills
+2 Scrubwren | White-browed scrubwren | Large-billed scrubwren | Yellow-throated scrubwren | Scrub wren
+2 Gerygone | White-throated gerygone | Brown gerygone | Grey warbler | Riroriro | Mangrove gerygone | Western gerygone
+2 Emu-wren | Southern emu-wren | Mallee emu-wren | Rufous-crowned emu-wren | Emu wren
+2 Grasswren | Striated grasswren | Black grasswren | Carpentarian grasswren | Grass wren | Kalkadoon grasswren
+2+ Chat / Chats / Crimson chat / Orange chat / White-fronted chat / Yellow chat / Gibberbird | Stonechat / Bush chat | Whinchat
+2 Wheatear | Northern wheatear | Isabelline wheatear
+2 Redstart | Common redstart | Black redstart | American redstart | Painted redstart
+2+ Bluethroat | Robin chat | Magpie-robin / Oriental magpie-robin | Shama / White-rumped shama / Shama thrush
+2 Flycatcher | Flycatchers | Spotted flycatcher | Pied flycatcher | Leaden flycatcher | Restless flycatcher | Satin flycatcher | Shining flycatcher | Broad-billed flycatcher | Scissors grinder | Paradise flycatcher | Asian paradise flycatcher
+2 Monarch flycatcher | Black-faced monarch | Spectacled monarch | Pied monarch | Frill-necked monarch | White-eared monarch
+2+ Cuckoo-shrike / Black-faced cuckoo-shrike / Shufflewing / Cuckooshrike / White-bellied cuckoo-shrike | Cicadabird | Triller / White-winged triller / Varied triller
+2+ Oriole / Golden oriole / Olive-backed oriole / Baltimore oriole / Green oriole / Yellow oriole / Orioles | Figbird / Australasian figbird / Green figbird / Yellow figbird
+2 Drongo | Spangled drongo | Fork-tailed drongo | Drongos | Hair-crested drongo
+2 Woodswallow | Wood swallow | Dusky woodswallow | White-browed woodswallow | Masked woodswallow | Black-faced woodswallow | White-breasted woodswallow | Little woodswallow
+2 Tit | Great tit | Blue tit | Coal tit | Marsh tit | Willow tit | Crested tit | Long-tailed tit | Bushtit | Titmouse | Tufted titmouse | Penduline tit
+2 Chickadee | Black-capped chickadee | Carolina chickadee | Chickadees | Mountain chickadee
+2 Nuthatch | Nuthatches | Eurasian nuthatch | White-breasted nuthatch | Red-breasted nuthatch | Wallcreeper
+2 Treecreeper | Tree creeper | Treecreepers | Brown treecreeper | White-throated treecreeper | Brown creeper | Short-toed treecreeper | Red-browed treecreeper
+2 Sittella | Varied sittella | Sittellas | Australian nuthatch | Orange-winged sittella
+2 Cardinal | Northern cardinal | Cardinals | Redbird | Red cardinal | Red-crested cardinal | Cardinal bird | Pyrrhuloxia | Desert cardinal
+2 Tanager | Tanagers | Scarlet tanager | Summer tanager | Western tanager | Paradise tanager | Seven-coloured tanager
+2 Bunting | Buntings | Indigo bunting | Painted bunting | Lazuli bunting | Snow bunting | Corn bunting | Reed bunting | Yellowhammer | Ortolan | Cirl bunting
+2 Grosbeak | Rose-breasted grosbeak | Evening grosbeak | Pine grosbeak | Blue grosbeak | Grosbeaks | Hawfinch
+2 Waxwing | Bohemian waxwing | Cedar waxwing | Waxwings | Japanese waxwing
+2 Shrike | Red-backed shrike | Great grey shrike | Loggerhead shrike | Woodchat shrike | Fiscal | Fiscal shrike | Northern shrike | Brown shrike
+2 Pipit | Pipits | Meadow pipit | Tree pipit | Australian pipit | Rock pipit | Richard's pipit | Water pipit
+2 Dipper | White-throated dipper | American dipper | Water ouzel | Dippers
+2 Ring ouzel | Ouzel | Ousel
+2 Bulbul | Red-whiskered bulbul | Bulbuls | Red-vented bulbul | Common bulbul | Yellow-vented bulbul | Bulbul bird
+2+ Babbler / Grey-crowned babbler / Chestnut-crowned babbler / Babblers / Arabian babbler / Jungle babbler / Seven sisters | Laughingthrush / Laughing thrush | Hwamei / Chinese hwamei
+2 Sunbird | Olive-backed sunbird | Yellow-bellied sunbird | Sunbirds | Malachite sunbird | Purple sunbird
+2+ Weaver / Weaverbird / Weaver bird / Village weaver / Sociable weaver / Masked weaver / Baya weaver / Weavers | Red bishop / Southern red bishop
+2 Quelea | Red-billed quelea | Queleas
+2 Whydah | Widowbird | Long-tailed widowbird | Pin-tailed whydah | Paradise whydah | Indigobird
+2 Munia | Mannikin | Nutmeg mannikin | Scaly-breasted munia | Chestnut-breasted mannikin | Chestnut-breasted munia | Java sparrow | Bengalese finch | Society finch
+2 Waxbill | Common waxbill | Red avadavat | Strawberry finch | Cordon-bleu | Blue waxbill | Firefinch
+2+ Siskin / Eurasian siskin / Pine siskin / Siskins | Redpoll / Common redpoll | Twite | Linnet | Serin / European serin | Crossbill / Red crossbill
+2 Brambling | Bramblings
+2 Meadowlark | Western meadowlark | Eastern meadowlark | Meadowlarks
+2 Bobolink | Bobolinks | Ricebird
+2 Grackle | Common grackle | Great-tailed grackle | Boat-tailed grackle | Grackles
+2 Cowbird | Brown-headed cowbird | Cowbirds
+2 Vireo | Red-eyed vireo | Vireos | White-eyed vireo
+2 Kinglet | Goldcrest | Firecrest | Golden-crowned kinglet | Ruby-crowned kinglet | Kinglets
+2 Accentor | Dunnock | Hedge sparrow | Hedge accentor | Alpine accentor
+2 Grey catbird | Gray catbird
+2 Thrasher | Brown thrasher | Curve-billed thrasher | Thrashers | California thrasher
+2 Tui | Tūī | Parson bird
+2 New Zealand bellbird | Korimako | Makomako
+2+ Kōkako / Kokako / Blue wattled crow / Orange-wattled kokako | Huia | Saddleback / Tieke
+2+ Rifleman / Titipounamu | Bush wren | Rock wren | Stephens Island wren / Lyall's wren | New Zealand wren
+2 Stitchbird | Hihi
+2 Fernbird | Mātātā | Matata
+2+ Toutouwai / North Island robin | South Island robin / Kakaruai | Black robin / Chatham Island black robin | Tomtit / Miromiro
+2+ Yellowhead / Mohua | Whitehead / Pōpokotea | Pīpipi / Pipipi
+3 Rockwarbler | Origma | Rock warbler
+3 Pilotbird
+3 Bristlebird | Eastern bristlebird | Rufous bristlebird | Western bristlebird
+3 Scrub-bird | Noisy scrub-bird | Rufous scrub-bird | Scrub bird | Scrubbird
+3+ Logrunner / Australian logrunner | Chowchilla
+3 Quail-thrush | Spotted quail-thrush | Cinnamon quail-thrush | Chestnut quail-thrush | Quail thrush
+3 Jacky winter | Jacky-winter | Brown flycatcher | Post-sitter | Peter-peter
+3 Mistletoebird | Mistletoe bird | Flowerpecker | Mistletoe flowerpecker
+3 Firetail | Beautiful firetail | Red-eared firetail | Painted firetail | Diamond firetail | Painted finch
+3 Crested bellbird | Dick-dick-the-devil | Panpanpanella
+3 Crested shrike-tit | Shrike-tit | Shriketit | Eastern shrike-tit | Frontal shrike-tit
+3 Weebill | Weebills
+3 Speckled warbler | Chthonicola
+3 Songlark | Rufous songlark | Brown songlark | Song lark
+3+ Cisticola / Golden-headed cisticola / Zitting cisticola / Fan-tailed warbler | Tailorbird / Common tailorbird
+3 Fieldwren | Striated fieldwren | Rufous fieldwren | Calamanthus
+3 Heathwren | Chestnut-rumped heathwren | Shy heathwren
+3 Fernwren
+3 Sicklebill | Black sicklebill | Brown sicklebill
+3 Manucode | Trumpet manucode
+3+ Berrypecker | Longbill | Satinbird
+3 Boatbill | Yellow-breasted boatbill
+3+ Ifrit / Blue-capped ifrit | Pitohui / Hooded pitohui / Variable pitohui
+3+ Lark bunting / Lark-bunting | Longspur / Lapland longspur / Lapland bunting
+3 Towhee | Eastern towhee | Spotted towhee | Rufous-sided towhee
+3 Junco | Dark-eyed junco | Slate-coloured junco | Snowbird
+3+ Ovenbird / Ovenbirds / Hornero / Rufous hornero / Furnariid | Woodcreeper
+3 Antbird | Antbirds | Antpitta | Antshrike | Antwren
+3 Manakin | Club-winged manakin | Wire-tailed manakin | Red-capped manakin | Manakins | Long-tailed manakin
+3+ Cotinga / Cotingas | Three-wattled bellbird | White bellbird | Cock-of-the-rock / Andean cock-of-the-rock / Guianan cock-of-the-rock | Umbrellabird | Capuchinbird
+3+ Tyrant flycatcher | Kingbird / Eastern kingbird | Phoebe / Eastern phoebe | Wood pewee / Pewee | Scissor-tailed flycatcher | Kiskadee / Great kiskadee | Vermilion flycatcher
+3 Pitta | Noisy pitta | Rainbow pitta | Red-bellied pitta | Indian pitta | Pittas
+3 Broadbill | Green broadbill | Long-tailed broadbill | Broadbills
+3+ Leafbird / Golden-fronted leafbird | Fairy-bluebird / Asian fairy-bluebird | Iora / Common iora
+3 Bluebird | Eastern bluebird | Western bluebird | Mountain bluebird | Bluebirds
+3 Solitaire | Townsend's solitaire | Rufous-throated solitaire | Brown-backed solitaire
+3 Wood-warbler | Prothonotary warbler | Blackburnian warbler | Cerulean warbler | Kirtland's warbler | Common yellowthroat | Yellowthroat | Parula
+3 Rockfowl | Picathartes | Bald crow | White-necked rockfowl
+3 Sugarbird | Cape sugarbird | Gurney's sugarbird
+3 Oxpecker | Red-billed oxpecker | Yellow-billed oxpecker | Tick bird | Tickbird
+3 Hypocolius | Grey hypocolius
+3 Hawaiian honeycreeper | Honeycreeper | Iiwi | ʻIʻiwi | Apapane | Akiapolaau | Palila | Amakihi | Po'ouli | Akohekohe | Crested honeycreeper
+3 Darwin's finch | Darwin's finches | Galapagos finch | Ground finch | Cactus finch | Woodpecker finch | Medium ground finch | Vampire finch
+3 Bananaquit | Sugar thief
+3 Dickcissel
+3 Paradise-crow | Paradise crow | Lycocorax
+3 Wagtail-flycatcher | Peltops | Mountain peltops | Lowland peltops
+6 Bornean bristlehead | Bristlehead | Pityriasis :: A strange red-headed bird of the forests of Borneo, the only member of its family. Its nearest kin seem to be the butcherbirds and woodswallows.
+x Bird | Birds | Songbird | Songbirds | Passerine | Passerines | Perching bird | Perching birds | Tweety | Tweety Bird | Big Bird :: Which songbird? The deep wants a kind.
+x Kookaburra | Laughing kookaburra | Parrot | Budgie | Budgerigar | Cockatoo | Galah | Rosella | Lorikeet | Rainbow lorikeet | Cockatiel | Owl | Dove | Pigeon | Kingfisher | Woodpecker | Hummingbird | Cuckoo | Koel | Swift | Bee-eater | Rainbow bee-eater | Hornbill | Toucan | Kiwi | Emu :: It may call or sing, but it is not a perching songbird.
+x Eagle | Hawk | Falcon | Kestrel | Seagull | Gull | Pelican | Penguin | Duck | Swan | Goose | Chicken | Rooster | Turkey | Peacock | Ibis | Bin chicken :: Not a songbird. Which songbird?

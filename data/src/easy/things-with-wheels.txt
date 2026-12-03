@@ -1,0 +1,69 @@
+id: things-with-wheels
+text: Name something that has wheels.
+category: misc
+flavor: Round and round they go, rolling over land. Down here nothing rolls, it only drifts and sinks.
+rules: Anything that has wheels or rolls along on them, by its everyday name.
+---
+1 Car | Cars | Motor car | Automobile | Carr
+1 Bike | Bicycle | Bikes | Bicycles | Push bike | Pushbike | Bmx | BMX bike | Mountain bike | Bysicle | Bicycel | Bicicle
+1 Bus | Buses | Busses | School bus | Coach
+1 Truck | Trucks | Lorry | Semi | Semi-trailer | Road train | Big rig | Truk
+1 Skateboard | Skateboards | Skate board | Skatebored | Longboard | Penny board
+1 Scooter | Scooters | Kick scooter | Razor scooter | Scooty
+1 Train | Trains | Tram | Trams | Light rail | Locomotive | Steam train | Trolley car | Streetcar
+1 Motorbike | Motorcycle | Motorbikes | Motor bike | Dirt bike | Moped | Vespa | Motor scooter
+1 Pram | Stroller | Pusher | Baby pram | Buggy | Pushchair | Baby stroller
+1 Shopping trolley | Trolley | Shopping cart | Cart | Trolly | Trolleys
+2 Wheelbarrow | Wheel barrow | Barrow | Wheelbarrel | Wheely barrow
+2 Tricycle | Trike | Three-wheeler | Balance bike | Training wheels | Tricycel
+2 Roller skates | Roller skate | Rollerblades | Rollerblade | Inline skates | Skates | Rollerskates | Heelys
+2 Wheelchair | Wheel chair | Wheelchairs
+2 Suitcase | Suitcases | Luggage | Wheelie bag | Wheeled suitcase | Carry-on | Trolley bag
+2 Wheelie bin | Wheelie bins | Bin | Garbage bin | Rubbish bin | Wheely bin | Wheelybin
+2 Tractor | Tractors | Trackter
+2 Van | Vans | Minivan | People mover | Campervan | Kombi | Ute | Utes | Pickup truck | Pickup
+2 Taxi | Taxis | Cab | Uber
+2 Ambulance | Fire truck | Fire engine | Police car | Cop car
+2 Plane | Aeroplane | Airplane | Jet | Planes
+2 Office chair | Desk chair | Computer chair | Swivel chair | Spinny chair
+2 Go-kart | Go kart | Gokart | Billy cart | Billycart | Soapbox car | Kart
+2 Toy car | Toy cars | Matchbox car | Hot Wheels | Remote control car | RC car | Toy truck
+2 Caravan | Caravans | Trailer | Trailers | Box trailer | Horse float | Camper trailer
+2 Digger | Excavator | Bulldozer | Dump truck | Tip truck | Crane | Cement mixer | Concrete mixer | Steamroller | Forklift
+2 Golf cart | Golf buggy | Buggy cart | Dune buggy | Quad bike | Quad | ATV
+2 Unicycle | Unicycles | Unicycel
+2 Hand truck | Sack truck | Trolley jack | Dolly | Furniture dolly
+2 Horse and cart | Cart and horse | Carriage | Horse-drawn carriage | Wagon | Chariot | Stagecoach | Cinderella's carriage
+2 Lawn mower | Lawnmower | Mower | Ride-on mower | Ride on mower | Victa
+2 Hospital bed | Trolley bed | Gurney | Stretcher
+2 Hamster wheel | Hamster ball | Exercise wheel
+3 Clock | Clocks | Cogs | Gears | Cogwheel | Cog wheel | Gearbox
+2 Ferris wheel | Big wheel | Ferris weel
+2 Roller coaster | Rollercoaster | Dodgem | Dodgems | Bumper cars | Rides
+2 Cannon | Cannons
+2 Spinning wheel | Pottery wheel | Potter's wheel
+2 Tank | Army tank | Tanks
+2 Rubbish truck | Garbage truck | Bin truck | Bin lorry | Dustcart
+2 Limousine | Limo | Sports car | Racing car | Race car | Formula One car | F1 car
+2 Electric scooter | E-scooter | Lime scooter | Segway | Hoverboard | Mobility scooter | Gopher
+2 Tea trolley | Drinks trolley | Food trolley | Airline trolley | Serving cart
+2 Baby walker | Walker | Walking frame | Zimmer frame | Rollator
+2~ Steering wheel | Steering weel :: That one is a wheel rather than a thing with wheels, but it steers four of them, so in it rolls.
+3 Pizza cutter | Pizza wheel
+3 Tape measure | Measuring wheel | Trundle wheel
+3 Paint roller | Lint roller
+3 Monster truck | Monster trucks | Bigfoot truck
+3 Rickshaw | Tuk-tuk | Tuk tuk | Pedicab | Auto rickshaw
+3 Penny-farthing | Penny farthing | Tandem | Tandem bike | Tandem bicycle
+3 Combine harvester | Header | Harvester
+3 Mars rover | Rover | Moon buggy | Lunar rover | Curiosity
+3 Computer mouse | Scroll wheel | Mouse wheel
+3 Watermill | Water mill | Water wheel | Waterwheel
+3 Gun carriage | Field gun
+3 Pallet jack | Pallet truck
+3 Cable car | Gondola | Ski lift | Chairlift
+3 Roulette wheel | Wheel of Fortune | Prize wheel | Spinning prize wheel
+6 Pottery kick wheel :: A potter's wheel spun by foot, used for thousands of years before electric motors took over.
+x Wheel | Wheels | Tyre | Tyres | Tire | Tires | Axle :: That is the wheel itself. What has them?
+x Boat | Ship | Canoe | Kayak | Sled | Sledge | Toboggan | Skis | Snowboard | Ice skates :: That glides on water, snow or ice, not on wheels.
+x Horse | Donkey | Camel :: An animal that pulls or carries things, but it walks on legs.

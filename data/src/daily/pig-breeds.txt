@@ -1,0 +1,106 @@
+id: pig-breeds
+text: Name a breed of pig.
+category: nature
+flavor: Snuffling in the mud at the edge of the tide. Some say the old farm went under, pigs and all.
+rules: Any domestic pig breed from anywhere in the world, by its usual name.
+---
+1 Large White | Yorkshire | English Large White | Yorkshire pig | Large White pig | Large Whites
+1 Berkshire | Berkshire pig | Kurobuta | Black Berkshire | Berkshires
+1 Landrace | Danish Landrace | British Landrace | Australian Landrace | American Landrace | Swedish Landrace | Norwegian Landrace | Landrace pig
+1 Tamworth | Tamworth pig | Tamworths | Sandy Back | Irish Grazer
+1 Duroc | Duroc pig | Duroc-Jersey | Jersey Red | Durocs
+1 Kunekune | Kune kune | Kune-kune | Kunekune pig | Kune Kune pig
+1 Vietnamese pot-bellied pig | Pot-bellied pig | Pot belly pig | Potbelly pig | Potbellied pig | Vietnamese potbelly | Pot-bellied
+1 Gloucestershire Old Spots | Gloucester Old Spot | Gloucestershire Old Spot | Old Spot | Old Spots | Orchard pig | Cottage pig
+2 Hampshire | Hampshire pig | Thin Rind | Hampshires
+2 Saddleback | British Saddleback | Wessex Saddleback | Essex | Essex pig | Wessex | Essex Saddleback
+2 Large Black | Large Black pig | Devon Black | Cornish Black | Lop-eared Black
+2 Middle White | Middle White pig | Middle Yorkshire
+2 Mangalica | Mangalitsa | Mangalitza | Mangalitsa pig | Woolly pig | Wooly pig | Sheep pig | Hungarian woolly pig | Swallow-bellied Mangalica | Blonde Mangalica | Red Mangalica
+2 Pietrain | Piétrain | Pietrain pig
+2 Hereford | Hereford pig | Hereford hog
+2 Welsh | Welsh pig
+2 British Lop | Lop | Long White Lop-eared | Cornish White
+2 Oxford Sandy and Black | Plum Pudding pig | Oxford Forest pig | OSB | Oxford sandy & black
+2 Meishan | Meishan pig | Taihu
+2 Iberian | Iberian pig | Black Iberian | Cerdo ibérico | Pata negra | Ibérico | Iberico | Black-footed pig
+2 Poland China | Poland China pig | Poland-China
+2 Chester White | Chester County | Chester White pig
+2 Spotted | Spotted pig | Spotted Poland China
+2 Red Wattle | Red Wattle hog | Wattle hog
+2 Mulefoot | Mulefoot hog | Mule-foot | Mule foot pig
+2 Ossabaw Island | Ossabaw Island hog | Ossabaw | Ossabaw hog
+2 Guinea Hog | American Guinea Hog | Guinea Forest Hog
+2 Choctaw | Choctaw hog
+2 Lacombe | Lacombe pig
+2 Bazna | Bazna pig
+2 Turopolje | Turopolje pig | Turopoljska svinja
+2 Cinta Senese | Cinta Senese pig | Belted Sienese
+2 Bísaro | Bisaro | Bísaro pig | Bízaro
+2 Basque pig | Kintoa | Pie Noir du Pays Basque | Basque Black Pied | Euskal Txerria | Euskal txerri
+2 Gascon | Gascon pig | Noir de Bigorre | Black Gascony
+2 Bayeux | Bayeux pig | Porc de Bayeux
+2 Mora Romagnola | Mora Romagnola pig | Romagnola pig
+2 Casertana | Casertana pig | Pelatella
+2 Nero dei Nebrodi | Black Sicilian | Nero Siciliano | Suino Nero dei Nebrodi
+2 Jinhua | Jinhua pig | Two-end black
+2 Göttingen minipig | Gottingen minipig | Juliana pig | Juliana | Painted miniature pig
+2~ Minipig | Mini pig | Micro pig | Teacup pig | Miniature pig :: A size of pig more than one breed, but the deep counts it.
+2 Tibetan pig | Tibetan
+2 Angeln Saddleback | Angler Sattelschwein | Angeln
+2 Swabian-Hall | Schwäbisch-Hällisches | Schwäbisch Hällisches Landschwein | Swabian Hall | Schwäbisch-Hällisches Schwein
+2 German Landrace | Deutsche Landrasse
+2 Bentheim Black Pied | Bunte Bentheimer | Bentheimer Schwein | Bentheim
+2 Linderöd | Linderödsvin | Linderod
+3 Lincolnshire Curly Coat | Curly Coat | Lincolnshire curly-coated pig | Lincolnshire Curly-coat
+2 Ulster White | Large White Ulster
+2 Cumberland | Cumberland pig
+2 Dorset Gold Tip | Dorset Gold Tip pig
+2 Yorkshire Blue and White | Bilsdale
+2 Arapawa | Arapawa pig | Arapawa Island pig
+2 Auckland Island pig | Auckland Island
+3 Ba Xuyen | Ba Xuyên | Ba Xuyen pig
+3 Mong Cai | Móng Cái | Mong Cai pig
+3 Mukota | Zimbabwean Mukota
+3 Ashanti Dwarf | West African Dwarf pig
+3+ Windsnyer | Kolbroek
+3+ Mexican Hairless pig / Pelón Mexicano / Pelon / Pelón | Cuino
+3 Criollo pig | Creole pig | Haitian Creole pig
+3+ Zungo | San Pedreño / Sanpedreño
+3 Casco de Mula
+3+ Moura | Piau | Canastra | Canastrão | Pirapetinga
+3 Bamei | Bamei pig
+3 Neijiang | Neijiang pig
+3 Rongchang | Rongchang pig
+3 Min | Min pig
+3 Jeju Black | Jeju black pig | Jeju heukdwaeji | Heukdwaeji
+3 Agu | Agu pig | Okinawan Agu | Aguu
+3 Kagoshima Berkshire | Kagoshima Kurobuta
+3 Ghungroo | Ghoongroo | Ghungroo pig
+3 Wuzhishan | Wuzhishan pig
+3 Bama Xiang | Bama miniature pig | Bama pig
+3 Krškopolje | Krskopolje | Krškopoljski prašič | Krsko polje pig
+3 Black Slavonian | Crna slavonska svinja | Fajferica | Slavonian Black
+3 Moravka | Morava pig
+3 Złotnicka White | Zlotnicka White | Złotnicka Spotted | Zlotnicka Spotted | Złotnicka | Zlotnicka
+3 Puławska | Pulawska | Puławy pig
+3 Prestice Black-Pied | Přeštice | Prestice | Přeštice Black-Pied
+3 Lithuanian White | Lithuanian Native
+3 Latvian White
+3 Estonian Bacon pig | Estonian Large White
+3 Finnish Landrace
+3 Leicoma | Leicoma pig
+3 Sattelschwein | German Saddleback
+3 Alentejano | Alentejana | Alentejano pig | Porco Alentejano
+3 Celtic pig | Porco Celta | Celta
+3 Chato Murciano | Chato Murciano pig | Murcian
+3 Negro Canario | Canarian Black | Cochino Negro
+3 Nustrale | Corsican pig | Porc Corse | Porcu Nustrale
+3 Apulo-Calabrese | Calabrese | Nero Calabrese | Nero di Calabria
+3 Sarda | Sardinian pig | Sardo
+3 Limousin pig | Cul Noir du Limousin | Cul noir
+3 Blanc de l'Ouest | Blanc de l'Ouest pig
+6 Husum Red Pied | Rotbunte Husumer | Husumer | Danish Protest Pig | Danish protest pig | Protestschwein :: Danes under German rule in Schleswig could not fly their flag, so the story goes they bred red pigs with a white belt instead.
+x Pig | Pigs | Hog | Hogs | Swine | Boar | Sow | Piglet | Gilt | Barrow | Porker | Wild boar | Feral pig | Razorback | Babirusa | Warthog | Peccary | Javelina :: Which breed? The deep wants a farm breed name.
+x Peppa Pig | Babe | Wilbur | Miss Piggy | Porky Pig | Napoleon | Pumbaa | Hamm :: A famous pig, but not a breed.
+x Guinea pig | Sea pig | Aardvark | Hedgehog :: Not a pig at all. Which breed?

@@ -1,0 +1,220 @@
+id: programming-terms
+text: Name a word or term used in computer programming.
+category: science
+flavor: Some code compiles in the dark and runs for ever. The deep has a loop with no exit.
+rules: Any word or phrase coders use for parts of code, data, tools or ways of working. Not a whole language.
+---
+1 Code | Coding | Source code
+1 Bug | Bugs
+1 Debug | Debugging | Debugger
+1 Loop | Loops | For loop | While loop | Do-while loop
+1 Variable | Variables | Var
+1 Function | Functions | Func
+1 Algorithm | Algorithms | Algorythm
+1 If statement | If | If-else | If then else | Else | Conditional | Conditionals
+1 Program | Programme | Computer program
+1 Binary | Ones and zeros | Binary code
+2 Array | Arrays
+2 String | Strings
+2 Integer | Int | Integers
+2 Boolean | Bool | Booleans | True or false
+2 Float | Floating point | Floating-point number | Double
+2 Data type | Data types | Type
+2 Syntax | Syntax error
+2 Compiler | Compile | Compiling
+2 Interpreter
+2 Script | Scripting
+2 Class | Classes
+2 Object | Objects | Object-oriented | Object-oriented programming | OOP
+2 Method | Methods
+2 Parameter | Parameters | Argument | Arguments | Param
+2 Return | Return value
+2 Input | Output | Input and output | I/O
+2 Print | Print statement | Hello World | Hello, World
+2 Comment | Comments
+2 Library | Libraries
+2 API | Application programming interface
+2 Database | Databases | SQL
+2 Error | Errors | Exception | Exceptions
+2 Crash
+2 Recursion | Recursive
+2 Indentation | Indent
+2 Semicolon
+2 Brackets | Curly braces | Braces | Parentheses
+2 Pseudocode | Pseudo code
+2 Flowchart | Flow chart
+2 Frontend | Front end | Front-end
+2 Backend | Back end | Back-end
+2 Full stack | Full-stack
+2 Open source | Open-source
+2 Git | Version control
+2 GitHub
+2 Repository | Repo
+2 Commit
+2 Branch
+2 Merge
+2 Push | Pull
+2 Software
+2 App | Application
+2 Glitch
+2 Hack | Hacking
+2 Patch
+2 Update
+2 Machine code | Machine language
+3 Operator | Operators
+3 Modulo | Modulus | Mod
+3 Increment | Decrement
+3 Concatenation | Concatenate
+3 Index | Indexing | Zero-indexed
+3 List | Lists
+3 Dictionary | Dict | Hash map | Hashmap | Hash table | Map
+3 Tuple
+3 Set
+3 Stack
+3 Queue
+3 Linked list
+3 Tree | Binary tree
+3 Graph
+3 Pointer | Pointers
+3 Reference
+3 Null | Nil | None
+3 Undefined
+3 NaN | Not a number
+3 Constant | Const
+3 Global variable | Local variable | Scope
+3 Declaration | Declare
+3 Assignment | Assign
+3 Expression
+3 Statement
+3 Iteration | Iterate | Iterator
+3 Break | Continue
+3 Switch statement | Switch | Case statement | Match
+3 Try | Catch | Try-catch | Throw
+3 Infinite loop
+3 Stack overflow
+3 Overflow | Integer overflow
+3 Memory leak
+3 Garbage collection | Garbage collector
+3 Runtime | Run time
+3 Compile time
+3 Bytecode
+3 Assembly | Assembly language | Assembler
+3 Hexadecimal | Hex
+3 Bit | Byte
+3 Inheritance
+3 Encapsulation
+3 Polymorphism
+3 Abstraction
+3 Interface
+3 Constructor
+3 Instance
+3 Module | Modules
+3 Package | Package manager
+3 Framework
+3 Dependency | Dependencies
+3 IDE | Integrated development environment
+3 Text editor | Code editor
+3 Terminal | Command line | Console | Shell
+3 Unit test | Unit testing | Testing | Test
+3 Refactor | Refactoring
+3 Pull request | PR
+3 Code review
+3 Fork
+3 Clone
+3 Deploy | Deployment
+3 Server | Client
+3 JSON
+3 Regular expression | Regex
+3 Sorting | Sort | Bubble sort | Quicksort | Merge sort
+3 Searching | Binary search | Linear search
+3 Big O | Big O notation | Time complexity
+3 Thread | Threads | Multithreading
+3 Async | Asynchronous | Await | Async/await
+3 Callback
+3 Event | Event handler | Event listener
+3 Lambda | Anonymous function
+3 Boilerplate
+3 Spaghetti code
+3 Legacy code
+3 Hard-coded | Hardcode
+3 Edge case
+3 Agile | Scrum | Sprint
+3 Hackathon
+3 Rubber duck debugging | Rubber ducking
+3 Copy and paste | Ctrl C Ctrl V
+3 Camel case | camelCase | Snake case | snake_case | Kebab case | Pascal case
+3 Off-by-one error | Off by one
+3 Stack trace
+3 Breakpoint
+3 Log | Logging | Console log
+4 Closure
+4 Currying
+4 Memoisation | Memoization
+4 Monad
+4 Generics | Generic
+4 Template | Templates
+4 Macro | Macros
+4 Preprocessor
+4 Linker | Linking
+4 Header file
+4 Namespace
+4 Singleton
+4 Design pattern | Design patterns
+4 Mutex | Lock
+4 Semaphore
+4 Deadlock
+4 Race condition
+4 Heap
+4 Segmentation fault | Segfault
+4 Null pointer | Null pointer exception
+4 Dangling pointer
+4 Buffer overflow
+4 Bitwise | Bit shift | Bitmask
+4 Ternary operator | Ternary
+4 Short-circuit evaluation | Short circuit
+4 Truthy | Falsy
+4 Type casting | Casting | Type conversion
+4 Static typing | Dynamic typing | Duck typing
+4 Immutable | Mutable
+4 Pure function
+4 Side effect
+4 Higher-order function
+4 Tail recursion | Tail call
+4 Hash function | Hashing
+4 Linter | Linting
+4 Minify | Minification
+4 Transpile | Transpiler
+4 Continuous integration | CI | CI/CD
+4 Kernel
+4 Daemon
+4 Sandbox
+4 Container | Docker
+4 Microservices
+4 Technical debt | Tech debt
+4 Yak shaving
+4 Foo | Bar | Foobar
+4 Syntactic sugar
+4 Heisenbug
+4 Kludge | Kluge
+4 Magic number
+4 Dead code
+4 Code smell
+4 Regression
+4 Hotfix
+4 Rollback
+4 Stand-up | Standup
+4 SQL injection
+5 Trampoline
+5 Thunk
+5 Continuation
+5 Coroutine | Coroutines
+5 Monkey patch | Monkey patching
+5 Bikeshedding | Bike shedding
+5 Mandelbug
+5 Schrödinger bug | Schrodinger bug | Schroedinbug
+5 Bohrbug
+6 Quine :: A program whose only output is an exact copy of its own source code, named after the philosopher Willard Van Orman Quine.
+6 Duff's device | Duffs device :: A 1983 trick by Tom Duff that weaves a C switch statement into the middle of a loop to unroll it. It looks impossible, but it compiles.
+x Python | Java | JavaScript | C++ | Ruby | Scratch | Swift | Rust | Go | PHP :: A whole language, not a term used inside one.
+x Computer | Laptop | Keyboard | Mouse | Monitor | Hard drive | Printer :: A piece of hardware, not a programming term.
+x Google | Microsoft | Apple | Facebook | Instagram | YouTube :: A company or website, not a programming term.

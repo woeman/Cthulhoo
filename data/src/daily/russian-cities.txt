@@ -1,0 +1,225 @@
+id: russian-cities
+text: Name a city or town in Russia.
+category: geography
+flavor: Onion domes in the snow, and rivers frozen a metre thick. Beneath the ice, the old currents still run north.
+rules: Any city or town in Russia today, by its current name or a well-known former name.
+---
+1 Moscow | Moskva | Moskow | Moscou
+1 St Petersburg | Saint Petersburg | St. Petersburg | Petersburg | Leningrad | Petrograd | Piter | St Petersberg
+1 Vladivostok | Vladivostock
+1 Sochi
+1 Novosibirsk
+1 Kazan
+1 Yekaterinburg | Ekaterinburg | Sverdlovsk | Yekaterinberg
+1 Volgograd | Stalingrad | Tsaritsyn
+2 Murmansk
+2 Kaliningrad | Königsberg | Konigsberg
+2 Nizhny Novgorod | Gorky | Nizhniy Novgorod | Nizhni Novgorod
+2 Samara | Kuybyshev | Kuibyshev
+2 Omsk
+2 Tomsk
+2 Irkutsk
+2 Krasnoyarsk
+2 Rostov-on-Don | Rostov | Rostov-na-Donu | Rostov on Don
+2 Ufa
+2 Perm
+2 Chelyabinsk
+2 Krasnodar
+2 Voronezh
+2 Saratov
+2 Yakutsk
+2 Novgorod | Veliky Novgorod
+2 Arkhangelsk | Archangel
+2 Norilsk
+2 Magadan
+2 Petropavlovsk-Kamchatsky | Petropavlovsk | Petropavlovsk Kamchatsky
+2 Khabarovsk
+2 Tula
+2 Suzdal
+2 Vladimir
+2 Yaroslavl
+2 Kursk
+2 Smolensk
+2 Pskov
+3 Tver | Kalinin
+3 Kostroma
+3 Sergiev Posad | Sergiyev Posad | Zagorsk
+3 Ivanovo
+3 Ryazan
+3 Kaluga
+3 Bryansk
+3 Oryol | Orel
+3 Belgorod
+3 Lipetsk
+3 Tambov
+3 Penza
+3 Ulyanovsk | Simbirsk
+3 Tolyatti | Togliatti | Stavropol-on-Volga
+3 Astrakhan
+3 Orenburg
+3 Izhevsk | Ustinov
+3 Kirov | Vyatka
+3 Syktyvkar
+3 Vologda
+3 Cherepovets
+3 Petrozavodsk
+3 Veliky Ustyug
+3 Barnaul
+3 Kemerovo
+3 Novokuznetsk
+3 Chita
+3 Ulan-Ude | Ulan Ude
+3 Blagoveshchensk
+3 Komsomolsk-on-Amur | Komsomolsk
+3 Yuzhno-Sakhalinsk | Yuzhno Sakhalinsk
+3 Nakhodka
+3 Tyumen
+3 Tobolsk
+3 Surgut
+3 Khanty-Mansiysk
+3 Salekhard
+3 Vorkuta
+3 Anadyr
+3 Pevek
+3 Tiksi
+3 Dudinka
+3 Grozny
+3 Makhachkala
+3 Derbent
+3 Vladikavkaz
+3 Nalchik
+3 Pyatigorsk
+3 Kislovodsk
+3 Stavropol
+3 Novorossiysk
+3 Anapa
+3 Gelendzhik
+3 Tuapse
+3 Taganrog
+3 Elista
+3 Cheboksary
+3 Yoshkar-Ola | Yoshkar Ola
+3 Saransk
+3 Magnitogorsk
+3 Zlatoust
+3 Miass
+3 Kurgan
+3 Abakan
+3 Kyzyl
+3 Gorno-Altaysk | Gorno Altaysk
+3 Bratsk
+3 Listvyanka
+3 Severobaykalsk
+3 Tynda
+3 Birobidzhan
+3 Ussuriysk
+3 Kolomna
+3 Zelenograd
+3 Khimki
+3 Podolsk
+3 Mytishchi
+3 Korolyov | Korolev
+3 Dubna
+3 Obninsk
+3 Peterhof | Petergof
+3 Pushkin | Tsarskoye Selo
+3 Kronstadt
+3 Vyborg
+3 Gatchina
+3 Staraya Russa
+3 Uglich
+3 Rostov Veliky | Rostov the Great
+3 Pereslavl-Zalessky | Pereslavl
+5 Myshkin
+4 Mirny
+4 Udachny
+4 Nadym
+4 Novy Urengoy
+4 Noyabrsk
+4 Nizhnevartovsk
+4 Kogalym
+4 Ukhta
+4 Pechora
+4 Inta
+4 Kirovsk
+4 Apatity
+4 Severomorsk
+4 Polyarny
+4 Monchegorsk
+4 Kandalaksha
+4 Belomorsk
+5 Kem
+5 Onega
+4 Kotlas
+5 Velsk
+5 Totma
+4 Kargopol
+4 Torzhok
+5 Staritsa
+4 Kineshma
+4 Plyos | Ples
+4 Gus-Khrustalny | Gus Khrustalny
+4 Murom
+4 Kasimov
+4 Yelets
+4 Bolgar
+4 Yelabuga
+4 Chistopol
+4 Naberezhnye Chelny | Brezhnev
+4 Nizhnekamsk
+4 Sterlitamak
+4 Salavat
+4 Orsk
+4 Novotroitsk
+4 Sarapul
+4 Votkinsk
+4 Glazov
+4 Solikamsk
+4 Berezniki
+4 Kungur
+5 Verkhoturye
+4 Nizhny Tagil
+4 Kamensk-Uralsky
+4 Asbest
+5 Satka
+4 Ozyorsk
+4 Snezhinsk
+4 Sarov | Arzamas-16
+4 Seversk
+5 Kolpashevo
+5 Igarka
+5 Turukhansk
+4 Yeniseysk
+4 Kansk
+4 Achinsk
+4 Minusinsk
+5 Shushenskoye
+5 Nerchinsk
+5 Kyakhta
+4 Vanino
+4 Sovetskaya Gavan
+4 Nikolayevsk-on-Amur
+4 Okha
+4 Korsakov
+4 Kholmsk
+5 Severo-Kurilsk
+4 Yelizovo
+5 Bilibino
+5 Chersky
+5 Srednekolymsk
+5 Batagay
+5 Khandyga
+4 Lensk
+5 Olyokminsk
+4 Neryungri
+4 Aldan
+4 Sovetsk | Tilsit
+4 Baltiysk | Pillau
+4 Chernyakhovsk | Insterburg
+4 Zelenogradsk | Cranz
+4 Svetlogorsk | Rauschen
+6 Oymyakon | Oimyakon :: A Yakutian village where about minus 67.7 degrees was recorded in 1933, often called the coldest place on Earth where people live all year.
+6 Verkhoyansk :: A Siberian town that shares the northern record for cold, yet in June 2020 hit 38 degrees, the hottest reading ever confirmed in the Arctic.
+x Russia | Siberia | Russian Federation | USSR | Soviet Union | Moscow Oblast | Kamchatka | Sakhalin | Chukotka | Karelia | Tatarstan | Chechnya | Yakutia :: A country or region, not a town. Which town in it?
+x Kyiv | Kiev | Minsk | Tashkent | Almaty | Astana | Tbilisi | Baku | Yerevan | Riga | Tallinn | Vilnius | Chisinau | Odesa | Odessa | Kharkiv :: Once in the Soviet Union, but not a Russian city today.
+x Volga | Lena | Ob | Yenisei | Amur | Lake Baikal | Baikal | Urals | Ural Mountains | Kremlin | Red Square :: A river, lake, range or landmark, not a town.
