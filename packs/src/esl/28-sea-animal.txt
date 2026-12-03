@@ -1,0 +1,80 @@
+id: esl-sea-animal
+text: Name an animal that lives in the sea.
+category: nature
+flavor: These are our neighbours. Name one, and it may swim up to look at you.
+rules: Any animal that lives in the sea or ocean, from fish to whales to tiny shellfish.
+section: Animals
+---
+1 Shark | Sharks | Sharc | Shaaku
+1 Whale | Whales | Wale | Weil
+1 Dolphin | Dolphins | Dolfin | Dorufin
+1 Fish | Fishes | Fishs
+1 Octopus | Octopuses | Octopi | Octapus | Octpus | Tako
+1 Crab | Crabs | Klab | Kurabu
+1 Jellyfish | Jelly fish | Jerryfish | Jelly
+2 Turtle | Turtles | Sea turtle | Sea turtles | Tartle
+2 Starfish | Sea star | Starfishes | Star fish
+2 Seal | Seals | Sea lion | Sea lions
+2 Squid | Squids | Calamari | Ika
+2 Penguin | Penguins | Pengin
+2 Lobster | Lobsters | Robster | Crayfish
+2 Shrimp | Prawn | Shrimps | Prawns | Ebi
+2 Seahorse | Seahorses | Sea horse
+2 Tuna | Tunas | Maguro
+2 Salmon | Salmons | Samon | Sake
+2 Clownfish | Clown fish | Nemo
+2 Killer whale | Orca | Orcas
+3 Stingray | Ray | Manta ray | Manta | Stingrays
+3 Eel | Eels | Moray eel | Moray | Unagi
+3 Sea urchin | Urchin | Uni
+3 Oyster | Oysters | Clam | Clams | Mussel | Mussels | Scallop | Scallops
+3 Coral | Corals
+3 Sea otter | Otter
+3 Walrus | Walruses
+3 Blue whale
+3 Humpback whale | Humpback
+3 Swordfish
+3 Sardine | Sardines
+3 Cod
+3 Anchovy | Anchovies
+3 Pufferfish | Puffer fish | Blowfish | Fugu
+3 Great white shark | Great white
+3 Hammerhead shark | Hammerhead
+3 Sea snake
+3 Barracuda
+3 Cuttlefish
+3 Mackerel | Saba
+3 Plankton | Krill
+3 Sea cucumber
+3 Dugong | Manatee | Sea cow
+3 Anglerfish | Angler fish | Angler
+3 Snail | Sea snail | Abalone | Whelk
+4 Narwhal
+4 Beluga | Beluga whale
+4 Sea anemone | Anemone
+4 Sea slug | Nudibranch
+4 Flying fish
+4 Marlin
+4 Sunfish | Ocean sunfish | Mola
+4 Barnacle | Barnacles
+4 Sponge | Sea sponge
+4 Lionfish
+4 Sperm whale
+4 Whale shark
+4 Flounder | Flatfish | Halibut | Sole
+4 Hermit crab
+4 Seabird | Albatross | Pelican | Gull
+4 Sea dragon | Leafy sea dragon
+4 Grouper | Snapper
+5 Giant squid
+5 Oarfish
+5 Coelacanth
+5 Horseshoe crab
+5 Mantis shrimp
+5 Blobfish
+5 Goblin shark
+5 Vampire squid
+6 Dumbo octopus :: The deepest-living octopus, found more than 7,000 metres down. It flaps two ear-like fins, like the flying elephant in the film.
+6 Immortal jellyfish | Turritopsis :: A tiny jellyfish that can turn itself young again when it is hurt or old, and in theory may never die of old age.
+x Sea animal | Sea animals | Sea creature | Animal | Marine life :: Name one animal.
+x Mermaid | Kraken | Cthulhu | Sea monster :: We know them well down here, but name a real animal.

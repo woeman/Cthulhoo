@@ -1,0 +1,62 @@
+id: esl-piece-of-furniture
+text: Name a piece of furniture.
+category: misc
+flavor: The sea has moved all the furniture in the drowned houses, very slowly. Name a piece of it.
+rules: Any piece of furniture in a home, office or school: something to sit on, lie on, or keep things in.
+section: Home
+---
+1 Chair | Chairs | Chea | Cheer
+1 Table | Tables | Teible | Teburu
+1 Bed | Beds | Bedd | Baddo
+1 Sofa | Couch | Sofas | Couches | Settee | Soffa
+1 Desk | Desks | Desuku
+1 Wardrobe | Wardrobes | Closet | Warddrobe | Woredrobe
+2 Bookshelf | Bookshelves | Bookcase | Shelf | Shelves | Book shelf
+2 Cupboard | Cupboards | Cabinet | Cabinets | Cubboard
+2 Drawers | Chest of drawers | Drawer | Dresser | Draws
+2 Armchair | Armchairs | Arm chair | Recliner
+2 Stool | Stools | Bar stool
+2 Bench | Benches
+2 Lamp | Lamps | Ranpu
+2 TV stand | Television stand | TV cabinet | Entertainment unit
+3 Bunk bed | Bunk beds | Bunkbed
+3 Coffee table | Coffee tables
+3 Dining table | Kitchen table
+3 Bedside table | Nightstand | Bedside cabinet | Night table
+3 Mirror | Mirrors
+3 Rug | Carpet | Mat
+3 Cot | Crib | Cradle
+3 Futon
+3 Sofa bed
+3 Rocking chair
+3 Office chair | Swivel chair
+3 Dressing table | Vanity
+3 Mattress
+3 Shoe rack | Shoe cabinet
+3 Kotatsu :: A low Japanese table with a heater underneath and a thick blanket around it. In winter the family sits with their legs inside.
+3 Bean bag | Beanbag
+3 Highchair | High chair
+3 Filing cabinet | File cabinet
+3 Hammock
+3 Footstool | Ottoman | Pouffe
+4 Sideboard | Buffet | Credenza
+4 Chest | Trunk | Toy box | Blanket box
+4 Coat rack | Coat stand | Hat stand
+4 Hall table | Console table
+4 Sun lounger | Deck chair | Deckchair
+4 Display cabinet | China cabinet
+4 Folding chair
+4 Tatami | Tatami mat
+4 Zabuton | Floor cushion
+4 Screen | Folding screen | Byobu
+4 Waterbed
+4 Throne
+5 Chaise longue | Chaise lounge
+5 Four-poster bed | Four poster bed | Canopy bed
+5 Grandfather clock
+5 Chesterfield
+5 Davenport
+6 Ottoman bed :: A bed whose base lifts up on hinges like a box lid, with storage space inside. It is named after the Ottoman Empire.
+6 Murphy bed | Wall bed :: A bed that folds up into a cupboard in the wall. It was made popular by William Murphy in America around 1900.
+x Furniture | Furnitures :: Name one piece of furniture.
+x Fridge | Oven | Television | TV | Computer | Washing machine :: That is a machine. Name a piece of furniture.

@@ -1,0 +1,61 @@
+id: esl-weather-word
+text: Name a kind of weather.
+category: nature
+flavor: There is no weather in the deep, only the slow fall of snow that is not snow. Name some weather.
+rules: Any weather word: what the sky or the air is doing, like rain or a storm, or how hot or cold it is.
+section: Nature
+---
+1 Rain | Rainy | Raining | Rein | Lain
+1 Sun | Sunny | Sunshine | Sanny
+1 Snow | Snowy | Snowing | Sno
+1 Wind | Windy | Wint
+1 Cloud | Cloudy | Clouds | Clowdy | Croudy
+1 Storm | Stormy | Storms | Sutorm
+2 Hot | Heat | Hotto
+2 Cold | Chilly | Colde
+2 Fog | Foggy | Mist | Misty
+2 Thunder | Thunderstorm | Thunder storm | Sunder
+2 Lightning | Lightening | Lighting
+2 Hail | Hailstorm | Hailstones
+2 Rainbow | Rainbows | Lainbow
+2 Warm
+2 Cool
+2 Ice | Icy
+2 Typhoon | Taifu | Taifuu
+3 Hurricane | Hurricanes | Cyclone | Cyclones
+3 Tornado | Tornadoes | Twister
+3 Drizzle | Light rain | Shower | Showers
+3 Humid | Humidity | Muggy
+3 Frost | Frosty
+3 Breeze | Breezy
+3 Sleet
+3 Heatwave | Heat wave
+3 Blizzard | Snowstorm | Snow storm
+3 Dry | Drought
+3 Wet
+3 Flood | Flooding | Floods
+3 Overcast | Grey sky | Gray sky
+3 Clear | Clear sky | Fine
+3 Monsoon | Rainy season | Plum rain | Tsuyu
+3 Dust storm | Sandstorm | Sand storm
+3 Gale | Strong wind
+4 Smog | Haze | Hazy
+4 Dew
+4 Freezing | Frozen
+4 Downpour | Pouring | Bucketing
+4 Sunrise | Sunset
+4 Temperature
+4 Climate
+4 Gust | Gusts | Gusty
+4 Scorching | Boiling | Sweltering
+5 Squall
+5 Black ice
+5 Whiteout
+5 Willy-willy | Willy willy | Dust devil
+5 Cold snap | Cold front
+5 Indian summer
+6 Ball lightning :: A glowing ball of light, sometimes seen in thunderstorms, that floats for a few seconds and then vanishes. Science still cannot fully explain it.
+6 Sun shower | Fox's wedding | Kitsune no yomeiri :: Rain falling while the sun shines. In Japan people say it is a fox's wedding.
+x Weather | Season | Seasons | Sky :: Name one kind of weather.
+x Summer | Winter | Spring | Autumn | Fall :: That is a season. Name the weather.
+x Earthquake | Volcano | Tsunami :: That is a natural disaster, but not weather.

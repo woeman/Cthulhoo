@@ -1,0 +1,75 @@
+id: esl-in-town
+text: Name a place in a town or city.
+category: geography
+flavor: Our drowned city has shops and squares and parks, all very quiet now. Name a place in yours.
+rules: Any kind of building or place you could find in a town or city, such as a shop or a park.
+section: Places
+---
+1 School | Schools | Sukuru | Shool
+1 Hospital | Hospitals | Hospitel | Hosptal
+1 Park | Parks | Paak
+1 Supermarket | Supermarkets | Super market | Grocery store | Grocer
+1 Bank | Banks
+1 Restaurant | Restaurants | Restraunt | Resturant | Restoran
+1 Shop | Shops | Store | Stores
+2 Library | Libraries | Libary | Librery | Raiburari
+2 Post office | Post Office | Postoffice
+2 Police station | Police
+2 Cafe | Café | Coffee shop | Cafes | Kafe
+2 Cinema | Movie theatre | Movie theater | Movies | Theatre | Theater
+2 Train station | Railway station | Station | Bus station | Bus stop
+2 Museum | Museums | Musium | Myuzium
+2 Shopping centre | Shopping center | Mall | Shopping mall
+2 Airport | Airports | Eapoto
+2 Church | Churches | Cathedral | Temple | Mosque | Shrine
+2 Swimming pool | Pool | Aquatic centre
+2 Hotel | Hotels | Motel | Hostel
+2 Bakery | Bakeries | Bakary
+2 Pharmacy | Chemist | Drugstore | Farmacy
+2 Fire station
+3 University | Uni | College | Campus
+3 Gym | Fitness centre
+3 Zoo
+3 Stadium | Sports ground | Oval | Arena
+3 Beach
+3 Market | Markets | Night market | Fish market
+3 Petrol station | Gas station | Service station
+3 Bookshop | Bookstore | Book shop
+3 Office | Offices | Office building | Skyscraper
+3 Car park | Parking lot | Parking
+3 Playground
+3 Bridge | Bridges
+3 Factory | Factories
+3 Town hall | City hall | Council
+3 Pub | Bar | Bars | Pubs
+3 Hairdresser | Barber | Salon | Hair salon
+3 Butcher | Butcher shop
+3 Convenience store | Konbini | 7-Eleven | Corner shop | Milk bar
+3 Square | Town square | Plaza
+3 Street | Road | Streets | Roads
+3 Clinic | Doctor's surgery | Medical centre
+3 Dentist | Dental clinic
+4 Court | Courthouse | Law court
+4 Prison | Jail | Gaol
+4 Art gallery | Gallery
+4 Laundromat | Laundry
+4 Bowling alley
+4 Aquarium
+4 Theme park | Amusement park
+4 Cemetery | Graveyard
+4 Port | Harbour | Harbor | Wharf
+4 Tower | Clock tower
+4 Fountain | Statue | Monument
+4 Embassy
+4 Karaoke | Karaoke bar
+4 Hot spring | Onsen | Bathhouse | Sento
+4 Garage | Mechanic
+5 Observatory
+5 Botanic garden | Botanical gardens
+5 Lighthouse
+5 Fish and chip shop | Chippy
+5 Recycling centre | Tip | Dump
+5 Planetarium
+6 Cat cafe | Cat café :: A cafe where you can drink coffee with cats walking around you. The first famous one opened in Taipei in 1998.
+6 Capsule hotel :: A Japanese hotel of tiny sleeping pods stacked like boxes, each just big enough to lie down in.
+x Town | City | Village | Country | Place :: Name one place in the town.

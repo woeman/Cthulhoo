@@ -1,0 +1,80 @@
+id: esl-a-body-part
+text: Name a part of the body.
+category: science
+flavor: The deep is patient. It would like to know what you are made of, piece by piece.
+rules: Any part of the human body, inside or outside, in its everyday English name. One or two (eye or eyes) both count.
+section: Body
+---
+1 Head | Heads | Hed
+1 Hand | Hands | Hando
+1 Eye | Eyes | Ai | Eys
+1 Nose | Noses | Nouse | Noze
+1 Mouth | Mouths | Mouse | Mous
+1 Ear | Ears | Iyaa
+1 Arm | Arms | Alm
+1 Leg | Legs | Reg | Legg
+1 Foot | Feet | Foots | Fut
+2 Hair | Hairs | Hare | Hea
+2 Finger | Fingers | Fingar | Finga
+2 Toe | Toes | Tow
+2 Knee | Knees | Nee | Nie
+2 Shoulder | Shoulders | Sholder | Shoulda
+2 Neck | Necks | Nek
+2 Face | Faces | Feis
+2 Heart | Hearts | Hart | Haato
+2 Teeth | Tooth | Teath
+2 Tongue | Tongues | Tong | Tung | Tounge
+2 Back | Backs
+2 Stomach | Belly | Tummy | Stomache | Stomack | Abdomen
+2 Lips | Lip | Rip
+2 Elbow | Elbows | Erbow
+2 Chest | Chests
+3 Brain | Brains | Brein | Blain
+3 Bone | Bones | Skeleton
+3 Skin
+3 Thumb | Thumbs | Thum
+3 Chin | Chins
+3 Cheek | Cheeks
+3 Forehead | Fore head | Forhead
+3 Eyebrow | Eyebrows | Eye brow
+3 Eyelash | Eyelashes | Eye lash
+3 Wrist | Wrists | Rist
+3 Ankle | Ankles | Ankel
+3 Hip | Hips
+3 Waist | Waists | Waste
+3 Lung | Lungs
+3 Blood
+3 Nail | Nails | Fingernail | Fingernails | Toenail
+3 Heel | Heels
+3 Bottom | Bum | Butt | Buttocks
+3 Throat | Throats
+3 Liver
+3 Kidney | Kidneys
+3 Muscle | Muscles | Mussle
+3 Beard | Moustache | Mustache
+4 Palm | Palms
+4 Skull
+4 Rib | Ribs
+4 Spine | Backbone
+4 Intestine | Intestines | Gut | Guts | Bowel
+4 Jaw | Jaws
+4 Thigh | Thighs
+4 Calf | Calves
+4 Eyelid | Eyelids
+4 Nostril | Nostrils
+4 Gums | Gum
+4 Armpit | Armpits | Underarm
+4 Belly button | Navel | Bellybutton
+4 Vein | Veins | Artery | Arteries
+4 Knuckle | Knuckles
+5 Earlobe | Ear lobe
+5 Pupil | Iris
+5 Eardrum
+5 Appendix
+5 Bladder
+5 Tonsils | Tonsil
+5 Kneecap | Patella
+6 Philtrum :: The small groove between your nose and your top lip. Everybody has one, but very few people know its name.
+6 Lunula :: The pale half-moon at the bottom of a fingernail. Its name comes from the Latin for little moon.
+x Body | Person | Human :: Which part of the body?
+x Shoe | Shoes | Hat | Glove | Ring :: That is something you wear, not a part of the body.

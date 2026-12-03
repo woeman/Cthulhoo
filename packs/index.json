@@ -167,6 +167,18 @@
    "file": "biology.json",
    "prompts": 43,
    "answers": 11570
+  },
+  {
+   "id": "esl",
+   "name": "ESL Everyday",
+   "title": "First Words from the Deep",
+   "blurb": "Everyday English for learners: fruit, jobs, the kitchen, colours, feelings and more.",
+   "group": "Languages",
+   "order": 15,
+   "asOf": "2026-12-04",
+   "file": "esl.json",
+   "prompts": 30,
+   "answers": 1895
   }
  ]
 }

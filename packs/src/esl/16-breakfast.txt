@@ -1,0 +1,71 @@
+id: esl-breakfast
+text: Name a food people eat for breakfast.
+category: food
+flavor: The first meal of the day, eaten in the light. Down here we have forgotten the taste. Remind us.
+rules: Any food people often eat for breakfast somewhere in the world. Drinks alone do not count.
+section: Food
+---
+1 Eggs | Egg | Eg | Egs | Fried egg | Boiled egg | Scrambled eggs | Omelette | Omelet
+1 Toast | Tost | Toasts
+1 Bread | Bred | Buread
+1 Cereal | Cereals | Serial | Cornflakes | Corn flakes | Coco Pops | Weet-Bix | Weetbix | Muesli | Granola
+1 Pancakes | Pancake | Pankake | Hotcakes | Pan cake
+1 Bacon | Beicon | Bacan
+1 Rice | Rais | Gohan | Lice
+2 Yoghurt | Yogurt | Yoghurts | Yogurts | Yoguruto
+2 Banana | Bananas | Fruit
+2 Porridge | Oatmeal | Oats | Poridge | Congee | Jook | Rice porridge
+2 Croissant | Croissants | Crossant | Croisant
+2 Sausage | Sausages | Sosage | Sossage
+2 Cheese | Chese
+2 Ham
+2 Waffles | Waffle | Wafles
+2 Jam | Toast and jam | Jelly
+2 Butter
+2 Honey | Hony
+2 Miso soup | Miso | Misoshiru
+2 Natto | Nattō
+2 Dumplings | Dumpling | Baozi | Bao | Steamed buns | Steamed bun | Pork buns
+2 Noodles | Noodle | Noodle soup
+3 Bagel | Bagels
+3 Muffin | Muffins | English muffin
+3 Avocado toast | Smashed avocado | Avo toast
+3 Beans | Baked beans | Beans on toast
+3 Hash brown | Hash browns | Hashbrown
+3 Mushrooms | Mushroom
+3 Tomato | Tomatoes | Grilled tomato
+3 Vegemite | Marmite | Peanut butter | Nutella
+3 Fried rice
+3 Youtiao | Fried dough stick | Chinese doughnut | Dough stick
+3 Grilled fish | Fish | Salmon
+3 Rice ball | Onigiri | Rice balls
+3 French toast
+3 Smoothie bowl | Acai bowl | Açaí bowl
+3 Sandwich | Sandwiches | Breakfast sandwich
+3 Doughnut | Donut | Doughnuts | Donuts
+3 Tamagoyaki | Japanese omelette | Rolled omelette
+3 Soy milk | Soymilk
+3 Fruit salad
+4 Crumpets | Crumpet
+4 Scone | Scones
+4 Pastry | Pastries | Danish
+4 Breakfast burrito | Burrito
+4 Bircher muesli | Overnight oats
+4 Eggs Benedict | Eggs Benny
+4 Kippers | Smoked fish
+4 Jianbing | Chinese crepe
+4 Pickles | Tsukemono
+4 Tofu | Soft tofu | Douhua
+4 Shakshuka
+4 Churros | Churro
+4 Chia pudding
+5 Black pudding | Blood sausage
+5 Huevos rancheros
+5 Idli | Dosa
+5 Roti canai | Paratha
+5 Nasi lemak
+5 Ful medames | Ful
+6 Kedgeree :: A British breakfast of rice, smoked fish and eggs, brought home from India by the British in the 1800s.
+6 Pho | Phở :: The famous Vietnamese noodle soup. In Vietnam many people eat it for breakfast, at street stalls from early morning.
+x Breakfast | Food | Meal :: Name one food.
+x Coffee | Tea | Juice | Milk | Water :: That is a drink. Name a food.

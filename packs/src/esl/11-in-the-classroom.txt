@@ -1,0 +1,71 @@
+id: esl-in-the-classroom
+text: Name something in a classroom.
+category: misc
+flavor: The drowned school still waits for its last lesson. Name something you would see in the room.
+rules: Any thing or person you would usually find in a classroom.
+section: School
+---
+1 Desk | Desks | Desuk | Dest
+1 Chair | Chairs | Cheer | Chea
+1 Pen | Pens | Pin
+1 Pencil | Pencils | Pensil | Pencel
+1 Book | Books | Buk
+1 Teacher | Teachers | Ticher | Teecher
+1 Whiteboard | White board | Board | Blackboard | Chalkboard | Black board
+1 Student | Students | Pupil | Pupils | Studant | Stoodent
+2 Ruler | Rulers | Rular | Luler
+2 Eraser | Rubber | Erasers | Erasor
+2 Paper | Papers | Peipa
+2 Bag | Bags | Schoolbag | Backpack | School bag
+2 Computer | Computers | Laptop | Laptops | Konpyuta | Compiter
+2 Window | Windows | Windo
+2 Door | Doors | Doa
+2 Clock | Clocks | Crock
+2 Notebook | Notebooks | Exercise book | Workbook | Note book
+2 Scissors | Sissors | Scisors
+2 Glue | Glue stick | Gluestick
+2 Marker | Markers | Whiteboard marker | Felt pen | Highlighter
+2 Pencil case | Pencil cases
+2 Calculator | Calculators | Calculater
+3 Chalk
+3 Map | Maps | World map
+3 Globe | Globes
+3 Dictionary | Dictionaries | Dictionery
+3 Projector | Projectors | Screen | Smartboard | Interactive whiteboard
+3 Bookshelf | Bookcase | Shelf | Shelves | Bookshelves
+3 Sharpener | Pencil sharpener | Sharpner
+3 Light | Lights | Lamp | Ceiling light
+3 Fan | Ceiling fan | Air conditioner | Aircon
+3 Poster | Posters | Chart | Charts
+3 Bin | Rubbish bin | Wastepaper basket | Trash can
+3 Tablet | iPad | Tablets
+3 Textbook | Textbooks | Text book
+3 Crayons | Crayon | Coloured pencils | Colored pencils | Colour pencils
+3 Stapler | Staples | Staple
+3 Sticky tape | Tape | Sellotape | Scotch tape
+3 Homework | Worksheet | Worksheets | Test | Exam
+3 Timetable | Schedule | Calendar
+3 Speaker | Speakers
+4 Locker | Lockers
+4 Noticeboard | Notice board | Bulletin board | Pinboard
+4 Folder | Folders | Binder | File
+4 Paper clip | Paperclip | Paper clips
+4 Hole punch | Hole puncher
+4 Duster | Board eraser | Board duster
+4 Microscope
+4 Easel
+4 Fish tank | Aquarium | Class pet
+4 Flag | Flags
+4 Headphones | Earphones | Headset
+4 Printer
+4 Lunchbox | Lunch box | Water bottle
+5 Abacus
+5 Protractor | Compass | Set square
+5 Overhead projector
+5 Pointer | Laser pointer
+5 Tissues | Tissue box
+5 Hand sanitiser | Hand sanitizer
+6 Inkwell | Ink well :: A small hole in old school desks that held a pot of ink, for dipping pens. They vanished when ballpoint pens arrived.
+6 Slate | Writing slate :: Before paper was cheap, children wrote their lessons on small boards of slate stone, wiping them clean to use again.
+x Classroom | School | Class | Lesson :: Something in the classroom, not the room itself.
+x Bed | Fridge | Toilet | Shower :: That is usually somewhere else.

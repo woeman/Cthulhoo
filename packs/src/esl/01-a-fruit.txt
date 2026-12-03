@@ -1,0 +1,75 @@
+id: esl-a-fruit
+text: Name a fruit.
+category: food
+flavor: Sweet things fall from the trees and sink slowly down to us. Name one.
+rules: Any fruit you can eat. One fruit or many (apple or apples) both count.
+section: Food
+---
+1 Apple | Apples | Aple | Appel | Appl | Red apple | Green apple
+1 Banana | Bananas | Banan | Bannana | Banane
+1 Orange | Oranges | Orenji | Orang | Orrange | Oringe
+1 Strawberry | Strawberries | Strawbery | Strowberry | Strawbeery | Sutoroberi
+1 Grape | Grapes | Grap | Graip | Gurape
+1 Mango | Mangoes | Mangos | Mongo
+1 Watermelon | Watermelons | Water melon | Watermellon | Watamelon
+1 Pear | Pears | Pare | Peer
+2 Pineapple | Pineapples | Pine apple | Pinapple | Painapuru
+2 Peach | Peaches | Peech | Pich
+2 Cherry | Cherries | Chery | Cherri
+2 Lemon | Lemons | Lemmon | Remon
+2 Kiwi fruit | Kiwi | Kiwifruit | Kiwis | Kiwi fruits | Chinese gooseberry
+2 Blueberry | Blueberries | Blue berry | Bluberry
+2 Lychee | Lychees | Litchi | Lichee | Lichi | Leechee
+2 Plum | Plums | Plam
+2 Melon | Melons | Mellon | Rockmelon | Cantaloupe | Honeydew | Honeydew melon
+2 Coconut | Coconuts | Coco nut | Cocunut
+2 Lime | Limes
+2 Avocado | Avocados | Avacado | Avocardo
+2 Mandarin | Mandarins | Tangerine | Tangerines | Mandarine | Clementine
+3 Raspberry | Raspberries | Rasberry | Rasbery | Raspbery
+3 Papaya | Papayas | Pawpaw | Paw paw | Papaw
+3 Apricot | Apricots | Aprico | Apricott
+3 Pomegranate | Pomegranates | Pomgranate | Pomegranite
+3 Passionfruit | Passion fruit | Passionfruits | Passion fruits | Granadilla
+3 Dragon fruit | Dragonfruit | Pitaya | Pitahaya
+3 Fig | Figs
+3 Grapefruit | Grapefruits | Grape fruit
+3 Nectarine | Nectarines | Nectarin
+3 Persimmon | Persimmons | Kaki | Sharon fruit
+3 Blackberry | Blackberries | Black berry | Blackbery
+3 Date | Dates
+3 Guava | Guavas | Guayaba
+3 Longan | Longans | Dragon eye | Dragon's eye
+3 Durian | Durians | Durien
+3 Cranberry | Cranberries | Cranbery
+3 Tomato | Tomatoes | Tomatos | Tomatoe :: Yes, really: a tomato grows from a flower and holds seeds, so botanists call it a fruit.
+3 Olive | Olives
+3 Jackfruit | Jack fruit | Jackfruits
+3 Star fruit | Starfruit | Carambola
+4 Mangosteen | Mangosteens | Mangostin
+4 Rambutan | Rambutans
+4 Gooseberry | Gooseberries | Goosberry
+4 Quince | Quinces
+4 Kumquat | Kumquats | Cumquat
+4 Loquat | Loquats | Japanese plum | Pipa
+4 Yuzu
+4 Feijoa | Feijoas | Pineapple guava
+4 Mulberry | Mulberries
+4 Nashi | Nashi pear | Asian pear | Nashi pears
+4 Pomelo | Pomelos | Pummelo | Shaddock
+4 Blackcurrant | Blackcurrants | Black currant | Currant | Currants | Redcurrant
+4 Plantain | Plantains
+4 Rhubarb :: Cooked like a fruit in pies, but the part you eat is really the stalk of the plant.
+5 Salak | Snake fruit | Snakefruit
+5 Soursop | Guanabana | Graviola
+5 Cherimoya | Custard apple | Sugar apple
+5 Medlar | Medlars
+5 Ugli fruit | Ugli | Ugly fruit
+5 Jabuticaba
+5 Elderberry | Elderberries
+5 Finger lime | Finger limes
+6 Miracle fruit | Miracle berry :: A small red berry from West Africa. After eating one, sour food like lemon tastes sweet for about an hour.
+6 Ackee | Akee :: The national fruit of Jamaica. It must be eaten only when ripe and open: unripe ackee is poisonous.
+x Fruit | Fruits | Fruit salad :: Which fruit? Name one kind.
+x Potato | Potatoes | Carrot | Carrots | Onion | Onions | Cabbage | Lettuce | Broccoli :: That is a vegetable, not a fruit.
+x Juice | Jam | Orange juice | Apple juice :: That is made from fruit. Name the fruit itself.

@@ -1,0 +1,65 @@
+id: esl-transport
+text: Name a way to travel.
+category: misc
+flavor: The current carries us wherever it likes. Name a way that people on the surface travel.
+rules: Any vehicle or way of getting from place to place, on land, water or in the air.
+section: Travel
+---
+1 Car | Cars | Kaa | Caa
+1 Bus | Buses | Busses | Bass
+1 Train | Trains | Tlain | Trein
+1 Plane | Aeroplane | Airplane | Aircraft | Planes | Plain | Purein
+1 Bike | Bicycle | Bicycles | Bikes | Bysicle | Bycicle | Baiku
+1 Walking | Walk | On foot | Woking
+1 Boat | Boats | Boot | Bote
+2 Taxi | Taxis | Cab | Uber | Takushi
+2 Ship | Ships | Cruise ship | Sheep
+2 Motorbike | Motorcycle | Motorbikes | Motor bike
+2 Subway | Metro | Underground | Tube | MRT
+2 Truck | Trucks | Lorry | Trak
+2 Helicopter | Helicopters | Helicoptor | Helikopter
+2 Tram | Trams | Streetcar | Light rail
+2 Ferry | Ferries | Ferri
+2 Bullet train | Shinkansen | High-speed train | High speed train | Fast train
+2 Van | Vans | Minivan
+3 Horse | Horse riding | Riding a horse
+3 Skateboard | Skateboarding
+3 Scooter | E-scooter | Electric scooter | Kick scooter
+3 Rocket | Spaceship | Space shuttle | Spacecraft
+3 Running | Run
+3 Swimming | Swim
+3 Hot air balloon | Balloon
+3 Yacht | Sailboat | Sailing boat
+3 Canoe | Kayak
+3 Ambulance | Fire engine | Fire truck | Police car
+3 Tractor
+3 Jet | Jet plane | Private jet
+3 Coach | Long-distance bus
+3 Cable car | Gondola | Chairlift | Ski lift
+3 Rickshaw | Tuk-tuk | Tuk tuk | Pedicab
+3 Camel | Camel riding
+3 Elevator | Lift | Escalator
+4 Submarine
+4 Hovercraft
+4 Monorail
+4 Jet ski | Jetski
+4 Roller skates | Rollerblades | Skates
+4 Hitchhiking | Hitchhike
+4 Caravan | Camper van | Motorhome
+4 Sled | Sledge | Sleigh | Toboggan
+4 Wheelchair
+4 Glider | Hang glider | Paraglider
+4 Raft | Rowboat | Rowing boat
+4 Limousine | Limo
+4 Moped
+4 Segway
+5 Maglev
+5 Unicycle
+5 Airship | Blimp | Zeppelin
+5 Dog sled | Dogsled
+5 Gondola boat | Venetian gondola
+5 Jetpack | Jet pack
+6 Penny-farthing | Penny farthing :: An early bicycle with a huge front wheel and a tiny back one, popular in the 1870s. Riders sat high up, and falls were common.
+6 Pogo stick :: A spring-loaded stick you stand on and bounce. In 2018 a man jumped more than 3 metres high on one.
+x Travel | Transport | Vehicle | Holiday | Trip :: Name one way to travel.
+x Road | Airport | Station | Ticket :: That helps you travel. Name the way you go.

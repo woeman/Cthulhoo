@@ -1,0 +1,87 @@
+id: esl-a-job
+text: Name a job.
+category: misc
+flavor: Up on the surface everyone has work to do. Down here, only the waiting. Name a job.
+rules: Any job or kind of work a person can do, in its usual English name.
+section: People
+---
+1 Teacher | Teachers | Teecher | Ticher | School teacher
+1 Doctor | Doctors | Docter | Doktor | GP | Physician
+1 Nurse | Nurses | Nerse
+1 Police officer | Policeman | Policewoman | Police | Cop | Police man | Polis
+1 Firefighter | Fireman | Firemen | Fire fighter | Firewoman
+1 Chef | Cook | Chief cook | Shef
+1 Farmer | Farmers | Famer
+2 Engineer | Engineers | Enginer | Enjineer
+2 Dentist | Dentists | Dantist
+2 Lawyer | Lawyers | Solicitor | Barrister | Attorney | Loyer
+2 Pilot | Pilots | Airline pilot | Pirot
+2 Driver | Taxi driver | Bus driver | Truck driver | Uber driver
+2 Builder | Builders | Construction worker | Bilder
+2 Shop assistant | Sales assistant | Shopkeeper | Cashier | Checkout operator | Salesperson
+2 Waiter | Waitress | Waiters | Server | Weiter
+2 Scientist | Scientists | Sientist | Researcher
+2 Singer | Singers | Musician | Musicians
+2 Artist | Artists | Painter | Painters
+2 Hairdresser | Barber | Hair dresser | Hairstylist | Hair stylist
+2 Accountant | Accountants | Acountant
+2 Vet | Veterinarian | Vets | Veterinary surgeon
+2 Actor | Actress | Actors
+2 Soldier | Soldiers | Soljer
+3 Programmer | Software engineer | Software developer | Developer | Coder | Computer programmer
+3 Plumber | Plumbers | Plumer
+3 Electrician | Electricians | Electrition
+3 Mechanic | Mechanics | Mecanic | Car mechanic
+3 Carpenter | Carpenters | Carpanter | Woodworker
+3 Baker | Bakers
+3 Butcher | Butchers
+3 Postman | Postie | Mail carrier | Postal worker | Mailman | Courier
+3 Cleaner | Cleaners | Janitor | Caretaker
+3 Journalist | Reporter | Journalists | Reporters
+3 Photographer | Photographers | Fotographer
+3 Pharmacist | Chemist | Pharmacists
+3 Architect | Architects | Arkitect
+3 Secretary | Receptionist | Personal assistant | Office worker
+3 Banker | Bank teller | Bank worker
+3 Writer | Author | Novelist | Poet
+3 Dancer | Dancers | Ballerina
+3 Footballer | Athlete | Sportsperson | Football player | Soccer player
+3 Librarian | Librarians | Libralian
+3 Gardener | Gardeners | Landscaper
+3 Fisherman | Fisher | Fishermen
+3 Tour guide | Guide
+3 Translator | Interpreter | Translators
+3 Manager | Boss | Managers | Director
+3 Flight attendant | Air hostess | Steward | Stewardess | Cabin crew
+3 Security guard | Guard | Bouncer
+3 Designer | Graphic designer | Fashion designer
+4 Optometrist | Optician
+4 Surgeon | Surgeons
+4 Judge | Magistrate
+4 Astronaut | Astronauts
+4 Lifeguard | Lifesaver | Life guard
+4 Zookeeper | Zoo keeper
+4 Tailor | Dressmaker | Seamstress
+4 Real estate agent | Estate agent | Realtor
+4 Paramedic | Ambulance officer
+4 Physiotherapist | Physio | Physical therapist
+4 Psychologist | Counsellor | Therapist
+4 Economist | Economists
+4 Miner | Coal miner
+4 Sailor | Seaman | Captain | Ship captain
+4 Florist
+4 Barista | Coffee maker
+4 Influencer | YouTuber | Streamer
+4 Professor | Lecturer | Tutor
+5 Locksmith
+5 Beekeeper | Apiarist
+5 Archaeologist
+5 Blacksmith
+5 Undertaker | Funeral director | Mortician
+5 Cartographer | Mapmaker
+5 Sommelier | Wine waiter
+6 Lighthouse keeper :: Lighthouses once needed someone to keep the lamp burning all night. Most are now automatic, so this old job has almost gone.
+6 Knocker-upper | Knocker upper :: Before alarm clocks, a knocker-upper was paid to tap on bedroom windows with a long stick to wake workers in time.
+x Job | Work | Worker | Employee | Staff :: Which job? Name one kind of work.
+x Student | Students | Child | Baby | Retired :: That is a person, but not a job.
+x Money | Office | School | Hospital :: That is a place or a thing. Name the job a person does.

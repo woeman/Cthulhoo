@@ -1,0 +1,73 @@
+id: esl-a-vegetable
+text: Name a vegetable.
+category: food
+flavor: Even down here something must grow. Name a vegetable from the gardens of the surface.
+rules: Any vegetable you can eat, including beans and herbs eaten as vegetables. One or many both count.
+section: Food
+---
+1 Carrot | Carrots | Carot | Carrott | Kyarotto
+1 Potato | Potatoes | Potatos | Potatoe | Poteto | Spud | Spuds
+1 Tomato | Tomatoes | Tomatos | Tomatoe | Tomate
+1 Onion | Onions | Onyon | Oniyon | Union
+1 Broccoli | Brocoli | Brocolli | Broccolli | Burokkori
+1 Cabbage | Cabbages | Cabage | Kyabetsu
+1 Lettuce | Lettuces | Letuce | Lettus | Retasu
+1 Cucumber | Cucumbers | Cucomber | Kyuuri | Cucumba
+2 Corn | Sweetcorn | Sweet corn | Maize | Corn on the cob
+2 Pea | Peas | Green peas | Snow peas | Snow pea | Sugar snap peas
+2 Pumpkin | Pumpkins | Pumkin | Punkin
+2 Spinach | Spinich | Spinage
+2 Capsicum | Capsicums | Bell pepper | Bell peppers | Pepper | Peppers | Red pepper | Green pepper | Paprika
+2 Mushroom | Mushrooms | Mushrom | Mashroom
+2 Garlic | Garlik | Galic
+2 Bean | Beans | Green beans | Green bean | String beans
+2 Cauliflower | Cauliflowers | Cauliflour | Coliflower
+2 Celery | Selery | Cellery
+2 Sweet potato | Sweet potatoes | Kumara | Yam | Yams
+2 Eggplant | Eggplants | Aubergine | Aubergines | Egg plant | Brinjal
+3 Zucchini | Zucchinis | Courgette | Courgettes | Zuchini | Zucchine
+3 Asparagus | Asparagas | Aspargus
+3 Radish | Radishes | Daikon | White radish
+3 Beetroot | Beetroots | Beet | Beets
+3 Chilli | Chillies | Chili | Chilies | Chile | Hot pepper
+3 Leek | Leeks
+3 Ginger | Ginger root
+3 Bok choy | Bok choi | Pak choi | Pak choy | Chinese cabbage | Napa cabbage | Wombok
+3 Kale
+3 Brussels sprout | Brussels sprouts | Brussel sprouts | Brussel sprout | Sprouts
+3 Spring onion | Spring onions | Green onion | Green onions | Scallion | Scallions | Shallot | Shallots
+3 Lotus root | Lotus roots | Renkon
+3 Bean sprouts | Bean sprout | Moyashi | Beansprouts
+3 Taro | Taro root | Satoimo
+3 Okra | Ladies fingers | Lady's fingers
+3 Turnip | Turnips
+3 Parsnip | Parsnips
+3 Avocado | Avocados :: A fruit to a botanist, but most kitchens use it like a vegetable, so it counts here.
+3 Edamame | Soy beans | Soybeans | Soybean
+3 Seaweed | Nori | Kelp | Wakame | Kombu
+3 Bamboo shoot | Bamboo shoots | Takenoko
+4 Artichoke | Artichokes | Globe artichoke
+4 Rocket | Arugula
+4 Watercress | Cress
+4 Silverbeet | Silver beet | Chard | Swiss chard
+4 Fennel
+4 Bitter melon | Bitter gourd | Goya | Karela
+4 Chickpea | Chickpeas | Garbanzo | Garbanzo beans
+4 Lentil | Lentils
+4 Water chestnut | Water chestnuts
+4 Burdock | Burdock root | Gobo
+4 Choy sum | Chinese broccoli | Gai lan | Kai lan
+4 Snake bean | Snake beans | Long bean | Long beans
+5 Kohlrabi
+5 Celeriac
+5 Jerusalem artichoke | Sunchoke
+5 Rutabaga | Swede
+5 Salsify
+5 Cassava | Yuca | Manioc
+5 Jicama | Yam bean
+5 Mooli
+6 Romanesco | Romanesco broccoli :: A green cauliflower cousin whose little cones copy the shape of the whole head again and again, like a fractal.
+6 Oca | New Zealand yam :: A small, bright tuber from the Andes in South America, grown there for thousands of years beside the potato.
+x Vegetable | Vegetables | Veggies | Salad :: Which vegetable? Name one kind.
+x Apple | Banana | Orange | Grape | Strawberry | Mango :: That is a fruit. Name a vegetable.
+x Rice | Bread | Noodles | Meat | Chicken :: That is food, but not a vegetable.

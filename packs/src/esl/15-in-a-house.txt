@@ -1,0 +1,61 @@
+id: esl-in-a-house
+text: Name a room or part of a house.
+category: misc
+flavor: Every house in the sunken town has its doors open to the tide. Name a room or part of one.
+rules: Any room in a home, or a part of the building such as the roof, stairs or garden.
+section: Home
+---
+1 Kitchen | Kichen | Kitchin | Kicchin
+1 Bedroom | Bed room | Bedrooms
+1 Bathroom | Bath room | Bathrooms
+1 Living room | Lounge | Lounge room | Sitting room | Family room | Livingroom
+1 Toilet | Toilets | WC | Loo | Restroom | Water closet
+1 Door | Doors | Front door | Door way
+1 Window | Windows | Windo
+2 Garden | Yard | Backyard | Back yard | Gaden
+2 Garage | Garages | Carport | Garaj
+2 Dining room | Dining | Dinning room
+2 Stairs | Staircase | Steps | Stair | Stears
+2 Roof | Roofs | Ruf | Rooftop
+2 Wall | Walls | Woll
+2 Floor | Floors | Flor | Furoa
+2 Balcony | Balconies | Verandah | Veranda | Barcony
+2 Ceiling | Celing | Cieling
+3 Laundry | Laundry room | Washroom | Utility room
+3 Hallway | Hall | Corridor | Passage
+3 Attic | Loft
+3 Basement | Cellar
+3 Study | Office | Home office
+3 Porch | Deck | Patio | Terrace
+3 Chimney | Fireplace
+3 Driveway | Drive
+3 Fence | Gate
+3 Pool | Swimming pool
+3 Closet | Wardrobe | Walk-in wardrobe | Walk in robe
+3 Spare room | Guest room | Guest bedroom
+3 Playroom | Games room | Rumpus room
+3 Shed | Garden shed
+3 Entrance | Entry | Foyer
+3 Pantry | Storeroom | Store room
+3 Genkan :: In a Japanese home, the genkan is the entrance area where you take off your shoes before stepping up into the house.
+4 Lawn | Grass
+4 Doorbell
+4 Mailbox | Letterbox | Postbox
+4 Gutter | Gutters
+4 Ensuite | En suite
+4 Nursery
+4 Sunroom | Conservatory
+4 Gym | Home gym
+4 Tatami room | Washitsu | Tatami
+4 Courtyard
+4 Kennel | Dog house
+5 Mudroom
+5 Dumbwaiter
+5 Skylight
+5 Bay window
+5 Panic room | Safe room
+5 Wine cellar
+6 Priest hole :: A secret hiding place built into old English houses in the 1500s, to hide Catholic priests when they were not allowed by law.
+6 Larder :: An old cool room for keeping meat and food before fridges. The name comes from lard, the pig fat they once kept there.
+x House | Home | Apartment | Flat | Building | Room :: Name one room or part of the house.
+x Bed | Sofa | Table | Chair | Fridge | TV :: That is something in a room. Name the room.

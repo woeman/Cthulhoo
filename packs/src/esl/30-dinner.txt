@@ -1,0 +1,78 @@
+id: esl-dinner
+text: Name a food people eat for dinner.
+category: food
+flavor: Dinner is a warm table and a lamp in the window. We have the dark. Name what you would eat.
+rules: Any dish or food people often eat for an evening meal somewhere in the world.
+section: Food
+---
+1 Rice | Lice | Rais | Gohan | Fried rice
+1 Pasta | Spaghetti | Pastas | Spagetti | Spagheti
+1 Pizza | Pizzas | Piza | Pitza
+1 Chicken | Chiken | Chikin | Roast chicken | Fried chicken
+1 Noodles | Noodle | Nudles | Ramen | Udon
+1 Steak | Stake | Beef | Beefsteak
+1 Fish | Fishes | Grilled fish | Fried fish
+2 Hamburger | Burger | Burgers | Hamburgers | Hambaga
+2 Curry | Curries | Kare | Curry rice | Japanese curry | Kare raisu
+2 Soup | Soups | Supu
+2 Salad | Salads | Sarada
+2 Sushi | Susi | Sashimi
+2 Dumplings | Dumpling | Jiaozi | Gyoza | Potstickers | Wontons | Wonton
+2 Hot pot | Hotpot | Huoguo | Nabe | Shabu shabu | Sukiyaki
+2 Sausages | Sausage | Snags | Bangers and mash
+2 Vegetables | Veggies | Vegetable
+2 Roast | Roast dinner | Roast beef | Roast lamb | Roast pork
+2 Fish and chips | Fish n chips | Fish & chips
+2 Lasagne | Lasagna | Lazanya
+2 Stir-fry | Stir fry | Stirfry
+2 Tacos | Taco
+3 Pork | Pork chops | Sweet and sour pork | Char siu
+3 Lamb | Lamb chops | Mutton
+3 Bread | Garlic bread
+3 Potatoes | Potato | Mashed potato | Mash | Chips | Fries | French fries
+3 Kebab | Kebabs | Souvlaki | Shish kebab
+3 Tofu | Mapo tofu
+3 Sandwich | Sandwiches
+3 Pie | Meat pie | Shepherd's pie | Cottage pie
+3 Stew | Beef stew | Casserole
+3 Tempura
+3 Yakitori | Skewers
+3 Teriyaki | Teriyaki chicken
+3 Katsu | Tonkatsu | Katsu curry
+3 Peking duck | Roast duck | Duck
+3 Kung pao chicken | Kung Pao | Gong bao chicken
+3 Omelette | Omurice | Eggs
+3 Burrito | Burritos | Nachos | Quesadilla | Enchiladas
+3 Risotto
+3 Pad thai | Pad Thai
+3 Pho | Phở
+3 Bibimbap | Korean barbecue | Bulgogi | Kimchi
+3 Meatballs | Meat balls
+3 Prawns | Shrimp | Seafood
+3 Sweet potato | Pumpkin
+3 Chow mein | Lo mein
+4 Paella
+4 Moussaka
+4 Goulash
+4 Biryani
+4 Fajitas
+4 Okonomiyaki
+4 Hainanese chicken rice | Chicken rice
+4 Laksa
+4 Nasi goreng
+4 Butter chicken | Tikka masala | Chicken tikka
+4 Schnitzel | Chicken schnitzel | Parmigiana | Parma | Chicken parmi
+4 Quiche
+4 Ratatouille
+4 Gnocchi
+4 Spring rolls | Spring roll
+5 Haggis
+5 Bouillabaisse
+5 Beef Wellington
+5 Coq au vin
+5 Jollof rice | Jollof
+5 Pierogi
+6 Hangi :: A Maori way of cooking: meat and vegetables are cooked for hours in a pit in the ground over hot stones.
+6 Lutefisk :: A Norwegian Christmas dinner of dried fish soaked in lye until it turns soft and jelly-like. Many love it, many do not.
+x Dinner | Food | Meal | Supper :: Name one food.
+x Water | Wine | Beer | Tea | Coffee :: That is a drink. Name a food.

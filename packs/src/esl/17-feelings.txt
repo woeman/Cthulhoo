@@ -1,0 +1,70 @@
+id: esl-feelings
+text: Name a feeling.
+category: language
+flavor: The deep feels everything you feel, and more slowly. Tell it a feeling, in one word.
+rules: Any word for an emotion or how a person feels, as an adjective (happy) or a noun (happiness).
+section: Words
+---
+1 Happy | Happiness | Hapy | Happi | Glad
+1 Sad | Sadness | Sadd | Unhappy
+1 Angry | Anger | Angri | Angery | Mad
+1 Scared | Afraid | Fear | Frightened | Scard | Sacred | Skared
+1 Tired | Tiredness | Taired | Tierd | Sleepy | Exhausted
+1 Excited | Excitement | Exited | Exiting | Exciting
+1 Bored | Boredom | Bord | Boaring | Boring
+2 Love | Loving | In love | Lov
+2 Nervous | Nervousness | Nervus | Nervouse | Anxious | Anxiety | Worried | Worry
+2 Surprised | Surprise | Suprised | Surprized
+2 Hungry | Hunger | Hangry
+2 Lonely | Loneliness | Lonley | Alone
+2 Calm | Peaceful | Relaxed | Relax
+2 Proud | Pride | Prowd
+2 Shy | Shyness
+2 Jealous | Jealousy | Jelous | Envy | Envious
+2 Embarrassed | Embarrassment | Embarassed | Embarased
+2 Confused | Confusion | Confuse | Confusing
+2 Hate | Hatred
+2 Joy | Joyful
+3 Grateful | Thankful | Gratitude
+3 Hopeful | Hope
+3 Disappointed | Disappointment | Dissapointed | Disapointed
+3 Stressed | Stress | Stressful
+3 Upset
+3 Sorry | Regret | Guilty | Guilt
+3 Cheerful | Cheery
+3 Curious | Curiosity
+3 Brave | Courage | Confident | Confidence
+3 Shocked | Shock
+3 Annoyed | Annoying | Irritated | Frustrated | Frustration
+3 Thirsty | Thirst
+3 Sick | Ill | Unwell
+3 Homesick
+3 Comfortable | Cosy | Cozy
+3 Satisfied | Content | Contented
+3 Kind | Caring
+3 Delighted | Thrilled | Overjoyed
+3 Disgusted | Disgust | Gross
+3 Hurt | Pain
+3 Miserable | Depressed | Down | Gloomy
+4 Furious | Rage | Livid
+4 Terrified | Terror | Horrified | Horror
+4 Ashamed | Shame
+4 Amused | Amusement
+4 Relieved | Relief
+4 Nostalgic | Nostalgia
+4 Grumpy | Moody | Cranky
+4 Sympathy | Empathy | Compassion
+4 Eager | Keen
+4 Heartbroken | Broken-hearted | Grief | Grieving
+4 Overwhelmed
+4 Inspired
+4 Silly | Giddy
+5 Melancholy
+5 Ecstatic | Elated | Euphoric
+5 Apprehensive
+5 Bewildered | Baffled
+5 Wistful
+5 Indifferent
+6 Schadenfreude :: A German word English borrowed: the guilty pleasure of seeing someone else get into trouble.
+6 Hygge :: A Danish word now used in English: the cosy, warm feeling of candles, blankets and friends on a dark night.
+x Feeling | Feelings | Emotion | Emotions | Mood :: Name one feeling.

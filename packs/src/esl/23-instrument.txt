@@ -1,0 +1,73 @@
+id: esl-instrument
+text: Name a musical instrument.
+category: culture
+flavor: Sometimes, far below, something plays music that no person wrote. Name an instrument from above.
+rules: Any musical instrument, from any country.
+section: Free time
+---
+1 Piano | Pianos | Pianno | Keyboard | Piyano
+1 Guitar | Guitars | Gitar | Gutar | Gitaa
+1 Drums | Drum | Drum kit | Dram | Drumkit
+1 Violin | Violins | Vaiolin | Viorin | Fiddle
+1 Flute | Flutes | Fruit | Flut
+2 Trumpet | Trumpets | Trampet | Torampetto
+2 Saxophone | Sax | Saxaphone | Saxophon
+2 Cello | Cellos | Chello | Violoncello
+2 Clarinet | Clarinets | Clarinette
+2 Ukulele | Ukelele | Uke
+2 Recorder | Recorders
+2 Harp | Harps
+2 Bass | Bass guitar | Electric bass | Double bass
+2 Electric guitar | Electric guitars
+2 Triangle
+2 Xylophone | Xylophones | Zylophone
+3 Harmonica | Mouth organ
+3 Trombone | Trombones
+3 Tuba
+3 Accordion | Accordian
+3 Tambourine | Tamborine
+3 Bagpipes | Bagpipe
+3 Viola
+3 Oboe
+3 French horn | Horn
+3 Banjo
+3 Organ | Pipe organ
+3 Erhu | Chinese violin
+3 Guzheng | Zither | Koto
+3 Pipa | Chinese lute
+3 Shamisen
+3 Taiko | Taiko drum
+3 Shakuhachi | Bamboo flute | Dizi
+3 Bongo | Bongos | Conga | Congas
+3 Maracas | Maraca
+3 Cymbals | Cymbal
+3 Bell | Bells
+3 Synthesizer | Synth | Synthesiser
+3 Mandolin
+4 Bassoon
+4 Glockenspiel
+4 Didgeridoo | Didjeridu | Yidaki
+4 Sitar
+4 Steel drum | Steelpan
+4 Castanets
+4 Marimba
+4 Harpsichord
+4 Lute
+4 Gong
+4 Panpipes | Pan flute | Pan pipes
+4 Cajon
+4 Kalimba | Thumb piano
+4 Melodica
+4 Djembe
+5 Theremin
+5 Hurdy-gurdy | Hurdy gurdy
+5 Sousaphone
+5 Piccolo
+5 Ocarina
+5 Hang drum | Handpan
+5 Tabla
+5 Celesta
+6 Glass harmonica | Armonica :: Invented by Benjamin Franklin: spinning glass bowls you play with wet fingers. Mozart wrote music for it.
+6 Serpent :: A real old wind instrument shaped like a snake, used in church music and bands from the 1590s to the 1800s.
+x Instrument | Music | Song | Band | Orchestra :: Name one instrument.
+x Microphone | Speaker | Radio | Headphones :: That plays or records sound, but it is not an instrument.
