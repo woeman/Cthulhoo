@@ -269,6 +269,8 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   let patchIdx = -1;
   let flow = 0;
   let flowUntil = 0;
+  /** A note about the water held back while a zone's name is up, so the two never sit on each other. */
+  let flowLater: string | null = null;
   let nextOmen = 45;
   let heartUntil = 0;
   let heartOn = false;
@@ -402,6 +404,11 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     void banner.offsetWidth;
     banner.classList.add('on');
     bannerTimer = t + 6;
+    if (flowUntil) {
+      flowLater = flowEl.textContent;
+      flowEl.classList.remove('on');
+      flowUntil = 0;
+    }
     zoneName.textContent = z.name;
     env.announce(`${fmtMetres(km)} metres. ${z.name}.`);
     if (depth > 50) env.sound.zone();
@@ -826,6 +833,11 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (bannerTimer && t > bannerTimer) {
       banner.classList.remove('on');
       bannerTimer = 0;
+      if (flowLater) {
+        const note = flowLater;
+        flowLater = null;
+        flowNote(note);
+      }
     }
     if (whisperUntil && t > whisperUntil) {
       whisperEl.classList.remove('on');
@@ -1051,6 +1063,11 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   // ------------------------------------------------------------ the deep going wrong
 
   function flowNote(text: string) {
+    if (bannerTimer) {
+      flowLater = text;
+      return;
+    }
+    flowLater = null;
     flowEl.textContent = text;
     flowEl.classList.remove('on');
     void flowEl.offsetWidth;

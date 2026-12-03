@@ -213,7 +213,8 @@ function nearness(input: string, form: string): Near | null {
   const len = Math.min(a.length, b.length);
   if (len < 4) return null;
   const limit = gentleAllowance(len);
-  const d = osaDistance(a, b, limit + 1);
+  // the cap sits past limit + 2, so the sound-alike rule below can tell "a little further" from "far"
+  const d = osaDistance(a, b, limit + 3);
   if (d <= limit) return { d, sound: false };
   const sa = soundKey(a);
   const sb = soundKey(b);

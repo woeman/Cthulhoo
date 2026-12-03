@@ -918,6 +918,9 @@ export class App {
       backdrop: (d) => {
         // the camera sits just under the waterline at 0 m, like a dive's first question
         this.abyss.depth = d + 14;
+        // without WebGL the abyss never runs its own frames, so the page colours, the
+        // phone's top bar and the sound would stay on the surface: tell them here
+        if (!this.abyss.ok) this.abyss.onDepth?.(d + 14);
       },
       pulse: (x) => this.abyss.pulse(x),
       tension: (x) => {
