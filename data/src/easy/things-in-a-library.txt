@@ -1,0 +1,82 @@
+id: things-in-a-library
+text: Name something you would find in a library.
+category: misc
+flavor: Shh. The drowned library is very quiet. The books whisper to each other when the lights go out.
+rules: Anything you would see, use, borrow or do in a library, by its everyday name.
+---
+1 Books | Book | Bookz | Boooks
+1 Bookshelves | Bookshelf | Shelves | Shelf | Book shelf | Book shelves | Bookcase | Bookcases
+1 Librarian | Librarians | Library staff | Libarian | Librarien
+1 Computers | Computer | PCs | Laptops | Laptop | Library computers | Computor
+1 Library card | Membership card | Card | Library cards | Borrower's card
+1 Desks | Desk | Tables | Table | Study desks | Study tables
+1 Chairs | Chair | Seats | Beanbags | Bean bags | Armchairs | Couches | Comfy chairs
+1 Magazines | Magazine | Comics | Comic books | Graphic novels | Manga
+1 Quiet | Silence | Shh | Shhh | Quiet sign | Be quiet | Silent
+1 Dictionary | Dictionaries | Encyclopedia | Encyclopaedia | Encyclopedias | Thesaurus | Atlas | Reference books
+2 Newspapers | Newspaper | Papers
+2 Picture books | Kids books | Children's books | Children's section | Kids corner | Story books
+2 Novels | Fiction | Non-fiction | Nonfiction | Chapter books
+2 DVDs | DVD | Movies | Films | CDs | Audiobooks | Audio books | Blu-rays
+2 E-books | Ebooks | Kindle | E-readers | Tablets | iPads
+2 Returns chute | Book return | Returns box | Return slot | Drop box | Returns
+2 Borrowing desk | Front desk | Circulation desk | Help desk | Counter | Loans desk
+2 Self-checkout | Self checkout | Self-service machine | Scanner | Barcode scanner | Barcode | Barcodes
+2 Due date | Due date slip | Date stamp | Stamp | Receipt | Overdue | Late fees | Fines | Library fines
+2 Bookmark | Bookmarks
+2 Catalogue | Catalog | Card catalogue | Search computer | Online catalogue
+2 Dewey Decimal | Dewey numbers | Call numbers | Spine labels | Labels | Dewey Decimal System
+2 Printer | Printers | Photocopier | Copier | Scanner and printer | Printing
+2 Wi-Fi | WiFi | Wifi | Internet | Free Wi-Fi | Power points | Chargers
+2 Study rooms | Study room | Meeting rooms | Group rooms | Quiet room | Quiet zone
+2 Story time | Storytime | Rhyme time | Baby Rhyme Time | Reading time | Read-aloud
+2 Students | Kids | Children | People reading | Readers | Members
+2 Rug | Carpet | Reading corner | Reading nook | Cushions | Pillows
+2 Posters | Signs | Notice board | Noticeboard | Displays | Book displays
+2 Trolley | Book trolley | Book cart | Cart
+2 Step stool | Stool | Ladder | Kick stool
+2 Holds shelf | Holds | Reserves | Reserved books | Requests
+2 Lockers | Bag storage | Cloakroom
+2 Water fountain | Bubbler | Toilets | Bathroom
+2 Maps | Globe | Globes | Atlases
+2 History books | Local history | Old books | Rare books | Archives
+2 Poetry | Poems | Plays
+2 Cookbooks | Recipe books
+2 Textbooks | Study guides | Homework help | Workbooks
+2 Board games | Games | Puzzles | Jigsaws | Chess | Toys | Lego
+2 Book club | Reading club | Reading challenge | Summer reading
+2 Author talk | Author visit | Events | Workshops | Classes
+2 Book week | Book Week costumes | Book parade
+2 Sticky notes | Post-its | Pencils | Pencil | Paper | Scrap paper
+2 Glasses | Reading glasses | Magnifying glass | Lamp | Reading lamp | Lights
+2 Security gates | Alarm gates | Sensors | Book alarm
+2 Book covers | Plastic covers | Contact | Book covering | Dust jacket | Spines
+2 Large print books | Large print | Braille books | Braille
+2 Languages | Foreign language books | Language books | Community language collection
+2 Biographies | Autobiographies | Memoirs
+2 Fantasy books | Mystery books | Horror books | Sci-fi books | Romance novels | Series | Book series
+2 Harry Potter | Roald Dahl books | Dr Seuss | Diary of a Wimpy Kid | Treehouse books | The Treehouse series | Goosebumps
+2 Clock | Clocks
+2 Air con | Air conditioning | Heater
+2 Plants | Pot plants
+3 Microfiche | Microfilm | Microfilm reader
+3 Special collections | Manuscripts | Maps room
+3 Book drop | After-hours return
+3 Inter-library loan | Interlibrary loan | ILL
+3 Barcode sticker | RFID tag | RFID
+3 Seed library | Seeds | Tool library | Musical instruments to borrow
+3 Makerspace | 3D printer | Robotics | Coding club
+3 Genealogy | Family history | Family history resources
+3 JP | Justice of the Peace
+3 Book sale | Discarded books | Sale shelf
+3 Mending tape | Book repair | Book tape
+3 Return trolley | Sorting shelves | Shelving
+3 Lost property
+3 Library cat
+3~ Ghost | Library ghost :: Every old library has one, surely. Counted.
+3 Mobile library | Library bus | Bookmobile
+3 Dust | Old book smell | Book smell
+3 Book stand | Lectern | Book cradle
+3 Scrolls | Codex | Papyrus | Illuminated manuscript
+6 Chained books | Chained library :: In medieval libraries, books were chained to shelves to stop theft. Hereford Cathedral still has the largest chained library left.
+x Bookshop | Shop | Cash register | Buying books :: That is a bookshop. A library lends them for free.

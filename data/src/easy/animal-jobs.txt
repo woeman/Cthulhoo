@@ -1,0 +1,91 @@
+id: animal-jobs
+text: Name a job where you work with animals.
+category: nature
+flavor: Feeding time at the zoo, the farm and the aquarium. Feeding time down here is best left alone.
+rules: Any job where working with, caring for, training or studying animals is a big part of the work.
+---
+1 Vet | Veterinarian | Vetinarian | Veterinary surgeon | Animal doctor | Vets | Vetrinarian
+1 Zookeeper | Zoo keeper | Keeper | Zoo worker | Animal keeper | Zoo-keeper
+1 Farmer | Farmhand | Farm hand | Grazier | Dairy farmer | Cattle farmer | Sheep farmer | Famer
+1 Dog walker | Dog walking | Dog-walker
+1 Vet nurse | Veterinary nurse | Vet assistant | Vet tech | Veterinary technician
+1 Dog groomer | Pet groomer | Groomer | Dog grooming | Grommer
+1 Animal trainer | Dog trainer | Horse trainer | Trainer | Dolphin trainer | Animal trainner
+1 Marine biologist | Marine scientist | Marine biolagist
+2 Pet shop worker | Pet store worker | Pet shop owner | Pet shop assistant
+2 Pet sitter | Pet minder | House sitter | Dog sitter | Cat sitter
+2 Kennel worker | Kennel hand | Cattery worker | Boarding kennel | Doggy daycare worker | Dog daycare
+2 Wildlife carer | Wildlife rescuer | WIRES volunteer | Wildlife rehabilitator | Animal rescuer
+2 Park ranger | Ranger | Wildlife ranger | Game ranger | Marine park ranger
+2 Jockey | Horse rider | Trackwork rider | Strapper
+2 Stable hand | Stablehand | Groom | Horse groom
+2 Farrier | Horseshoer | Blacksmith
+2 Shearer | Sheep shearer | Shed hand | Rouseabout
+2 Beekeeper | Apiarist | Bee keeper
+2 Fisherman | Fisher | Fisherwoman | Fishing | Trawlerman | Fish farmer | Oyster farmer
+2 Zoologist | Wildlife biologist | Biologist | Animal scientist
+2 Entomologist | Bug scientist | Insect scientist
+2 Ornithologist | Bird scientist | Bird watcher
+2 Herpetologist | Reptile keeper | Snake catcher | Snake handler | Reptile handler
+2 Aquarium worker | Aquarist | Aquarium keeper
+2 RSPCA inspector | Animal welfare officer | RSPCA worker | Animal shelter worker | Shelter worker
+2 Dog catcher | Animal control officer | Council ranger | Pound worker
+2 Police dog handler | K9 handler | Dog handler | Dog squad | Mounted police | Mounted police officer
+2 Guide dog trainer | Seeing eye dog trainer | Assistance dog trainer
+2 Stockman | Drover | Jackaroo | Jillaroo | Cowboy | Cowgirl | Ringer | Station hand
+2 Shepherd | Sheepdog handler | Shepherdess
+2 Horse breeder | Dog breeder | Breeder | Cat breeder
+2 Animal photographer | Wildlife photographer | Pet photographer
+2 Documentary maker | Wildlife filmmaker | Nature presenter | Wildlife presenter
+2+ Butcher | Meat inspector
+2 Animal nutritionist | Pet food scientist
+2 Pest controller | Exterminator | Pest control
+2 Circus performer | Lion tamer | Ringmaster | Animal act
+2 Rodeo rider | Bull rider | Rodeo clown | Bronc rider
+2 Riding instructor | Horse riding coach | Pony club instructor
+2 Racehorse trainer | Greyhound trainer
+2 Equine dentist | Horse dentist
+2 Pet behaviourist | Animal behaviourist | Dog behaviourist | Pet psychologist
+2 Animal physio | Animal physiotherapist | Canine hydrotherapist | Hydrotherapy
+2 Animal chiropractor | Animal massage therapist
+2 Pet taxi | Pet transport driver | Animal transporter
+2 Animal handler for films | Animal wrangler | Wrangler | Movie animal trainer
+2 Pig farmer | Chicken farmer | Poultry farmer | Egg farmer | Goat farmer
+2 Wool classer | Wool buyer
+2 Stock agent | Livestock agent | Auctioneer
+2 Dairy hand | Milker | Dairy worker
+3 Taxidermist
+3 Animal artist | Wildlife artist | Wildlife illustrator
+3 Museum curator | Natural history curator
+3 Conservationist | Conservation officer | Ecologist
+3 Whale watching guide | Tour guide | Safari guide | Dive guide
+3 Dolphin researcher | Whale researcher | Cetologist
+3 Shark scientist | Shark biologist | Shark researcher
+3 Primatologist | Gorilla keeper | Monkey keeper
+3 Penguin keeper | Seal trainer | Sea lion trainer
+3 Koala keeper | Kangaroo carer | Joey carer
+3 Bat carer | Flying fox carer
+3 Bird of prey handler | Falconer | Falconry
+3 Snake milker | Venom collector | Venom researcher
+3 Crocodile farmer | Crocodile handler | Croc handler | Croc catcher
+3 Turtle rescuer | Turtle researcher
+3 Bird keeper | Aviary keeper | Bird trainer
+3 Animal shelter manager | Rescue coordinator
+3 Pet food maker
+3 Biosecurity officer | Quarantine officer | Sniffer dog handler | Detector dog handler
+3 Wildlife vet | Zoo vet | Exotic vet | Horse vet | Equine vet
+3 Laboratory animal technician | Animal technician
+3 Artificial insemination technician | AI technician
+3 Shearing contractor
+3 Elephant keeper | Elephant handler
+3 Camel driver | Cameleer | Camel trainer
+3 Dog musher | Musher | Sled dog driver
+3 Fishmonger
+3 Pet portrait artist
+3 Horse float driver
+3 Pony ride operator | Petting zoo operator | Petting zoo worker
+3 Pigeon fancier | Pigeon racer
+3 Bird bander
+6 Mahout | Mahut :: A mahout is a person who works with and rides an elephant, often staying with the same elephant for many years. The word comes from Hindi.
+x Pet owner | Animal lover :: lovely, but not a job
+x Pet | Dog | Cat :: name the job, not the animal

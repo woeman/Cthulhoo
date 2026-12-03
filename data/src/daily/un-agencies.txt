@@ -1,0 +1,147 @@
+id: un-agencies
+text: Name a United Nations agency, body or programme.
+category: history
+flavor: Blue flags, many languages, one very long table. Even the ocean floor has a treaty, and a committee.
+rules: Any UN organ, specialised agency, fund, programme, court, commission or office, past or present, by name or initials.
+---
+1 UNICEF | Unicef | United Nations Children's Fund | United Nations International Children's Emergency Fund | Unisef
+1 WHO | World Health Organization | World Health Organisation | W.H.O.
+1 UNESCO | Unesco | United Nations Educational, Scientific and Cultural Organization | Unesko
+1 Security Council | UN Security Council | UNSC | United Nations Security Council | Security Counsel
+1 General Assembly | UN General Assembly | UNGA | United Nations General Assembly
+1 UNHCR | UN Refugee Agency | United Nations High Commissioner for Refugees | Refugee agency
+1 World Food Programme | WFP | World Food Program | UN World Food Programme
+1 Peacekeepers | UN peacekeeping | Peacekeeping | Blue Helmets | Department of Peace Operations | Peace keepers
+2 International Court of Justice | ICJ | World Court
+2 Secretariat | UN Secretariat | Secretary-General | UN Secretary-General | Secretary General
+2 Economic and Social Council | ECOSOC
+2 Trusteeship Council
+2 International Monetary Fund | IMF
+2 World Bank | World Bank Group | IBRD | International Bank for Reconstruction and Development
+2 Food and Agriculture Organization | FAO | Food and Agriculture Organisation
+2 International Labour Organization | ILO | International Labor Organization | International Labour Organisation
+2 International Maritime Organization | IMO | International Maritime Organisation
+2 International Civil Aviation Organization | ICAO
+2 International Telecommunication Union | ITU
+2 Universal Postal Union | UPU
+2 World Meteorological Organization | WMO
+2 World Intellectual Property Organization | WIPO
+2 International Atomic Energy Agency | IAEA
+2 UN Development Programme | UNDP | United Nations Development Programme
+2 UN Environment Programme | UNEP | UN Environment
+2 UN Population Fund | UNFPA
+2 UN Women
+2 UNAIDS | Joint United Nations Programme on HIV/AIDS
+2 UN-Habitat | UN Habitat
+2 UNRWA | UN Relief and Works Agency
+2 Human Rights Council | UN Human Rights Council | UNHRC
+2 Office of the High Commissioner for Human Rights | OHCHR | High Commissioner for Human Rights
+2 OCHA | Office for the Coordination of Humanitarian Affairs
+2 UNCTAD | UN Conference on Trade and Development
+2 IPCC | Intergovernmental Panel on Climate Change
+2 UNFCCC | UN Framework Convention on Climate Change | COP | Conference of the Parties
+2 UN Tourism | World Tourism Organization | UNWTO
+2 International Fund for Agricultural Development | IFAD
+2 UNIDO | UN Industrial Development Organization
+2~ League of Nations :: The League came before the UN and closed in 1946, but it was the UN's ancestor. Fair enough.
+3 UN Office on Drugs and Crime | UNODC
+3 UN Office for Disaster Risk Reduction | UNDRR
+3 UN Office for Outer Space Affairs | UNOOSA
+3 UN Volunteers | UNV
+3 UNITAR | UN Institute for Training and Research
+3 UN University | UNU
+3 UN Capital Development Fund | UNCDF
+3 UN Office for Project Services | UNOPS
+3 UNICRI
+3 UNIDIR | UN Institute for Disarmament Research
+3 UNRISD
+3 UN Office for Disarmament Affairs | UNODA
+3 Department of Political and Peacebuilding Affairs | DPPA
+3 Department of Economic and Social Affairs | DESA | UN DESA
+3 Department of Global Communications | DGC
+3 UN Statistics Division | UN Statistical Commission
+3 Peacebuilding Commission | Peacebuilding Fund
+3 Central Emergency Response Fund | CERF
+3 UN Global Compact
+3 UN Democracy Fund | UNDEF
+3 UNOSAT
+3 International Trade Centre | ITC
+3 International Finance Corporation | IFC
+3 International Development Association | IDA
+3 Multilateral Investment Guarantee Agency | MIGA
+3 ICSID | International Centre for Settlement of Investment Disputes
+3 International Law Commission | ILC
+3 International Residual Mechanism for Criminal Tribunals | IRMCT
+3 International Criminal Tribunal for the former Yugoslavia | ICTY
+3 International Criminal Tribunal for Rwanda | ICTR
+3 Special Court for Sierra Leone
+3 International Tribunal for the Law of the Sea | ITLOS
+3 Commission on the Limits of the Continental Shelf | CLCS
+3 Commission on the Status of Women | CSW
+3 Commission for Social Development
+3 Commission on Narcotic Drugs | CND
+3 Commission on Sustainable Development | High-level Political Forum | HLPF
+3 Commission on Population and Development
+3 UN Forum on Forests
+3 Permanent Forum on Indigenous Issues | UNPFII
+3 Committee on the Rights of the Child | CRC
+3 Human Rights Committee
+3 Committee against Torture | CAT
+3 CEDAW Committee | Committee on the Elimination of Discrimination against Women
+3 Economic Commission for Europe | UNECE
+3 Economic Commission for Africa | UNECA | ECA
+3 Economic Commission for Latin America and the Caribbean | ECLAC | CEPAL
+3 Economic and Social Commission for Asia and the Pacific | ESCAP | UNESCAP
+3 Economic and Social Commission for Western Asia | ESCWA
+3 UN Interim Force in Lebanon | UNIFIL
+3 UN Truce Supervision Organization | UNTSO
+3 UN Military Observer Group in India and Pakistan | UNMOGIP
+3 UN Peacekeeping Force in Cyprus | UNFICYP
+3 UN Disengagement Observer Force | UNDOF
+3 UN Mission in South Sudan | UNMISS
+3 MINUSCA
+3 MONUSCO
+3 MINURSO
+3 UNMIK
+3 UN Transitional Administration in East Timor | UNTAET
+3 UN Transitional Authority in Cambodia | UNTAC
+3 UN Assistance Mission in Afghanistan | UNAMA
+3 UN Mine Action Service | UNMAS
+3 UN Command | United Nations Command
+3 UN Relief and Rehabilitation Administration | UNRRA
+3 UN Emergency Force | UNEF
+3 UN Operation in the Congo | ONUC
+3 UN Joint Staff Pension Fund | UNJSPF
+3 UN Postal Administration | UNPA
+3 UN Library | Dag Hammarskjöld Library | Dag Hammarskjold Library
+3 UN Office at Geneva | UNOG
+3 UN Office at Vienna | UNOV
+3 UN Office at Nairobi | UNON
+3 Codex Alimentarius Commission | Codex Alimentarius
+3 World Health Assembly | WHA
+3 International Agency for Research on Cancer | IARC
+3 Pan American Health Organization | PAHO
+3 International Narcotics Control Board | INCB
+3~ World Trade Organization | WTO :: The WTO works closely with the UN but is not officially part of it. Near enough.
+3 International Organization for Migration | IOM
+3 Green Climate Fund | GCF
+3 Global Environment Facility | GEF
+3 UN Ocean Decade | Decade of Ocean Science
+3 UN Special Rapporteur | Special Rapporteurs
+3 UN Ombudsman
+3 Office of Internal Oversight Services | OIOS
+3 Military Staff Committee
+3 Disarmament Commission | Conference on Disarmament
+3 Counter-Terrorism Committee | Office of Counter-Terrorism | UNOCT
+3 UN Office for Partnerships
+3 Executive Office of the Secretary-General | EOSG
+3 Intergovernmental Oceanographic Commission | IOC-UNESCO | IOC
+3 World Heritage Committee | World Heritage Centre
+4 International Bureau of Education | IBE
+4 International Institute for Educational Planning | IIEP
+4 UNSCEAR
+4 UN Atomic Energy Commission
+4 UN War Crimes Commission
+6 International Seabed Authority | ISA :: Based in Kingston, Jamaica, the ISA controls mining of the deep seabed beyond any nation's waters, which the Law of the Sea calls the common heritage of mankind.
+x NATO | European Union | Red Cross :: important international groups, but not part of the UN
+x Greenpeace | Amnesty International | Oxfam :: famous NGOs, not UN bodies

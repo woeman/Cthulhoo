@@ -1,0 +1,332 @@
+# Name a suburb of Melbourne.
+
+Question id: `melbourne-suburbs` · category: geography · source: `data/daily-more.json`
+
+Rules: Any official suburb or locality inside Greater Melbourne, from the bay to the hills.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (300 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- St Kilda — St Kilder | St Kildah
+- Fitzroy — Fitzroi
+- Richmond — Richmund | Richmind
+- Carlton — Carltun | Carleton
+- Brunswick — Brunswik | Brunswich
+- Collingwood — Colingwood | Collingwod | Collingwoods
+- South Yarra — Sth Yarra | South Yara
+- Footscray — Footscrey | Footscary | Footscry
+- Frankston — Frankstone | Frankstun
+- Box Hill — Box Hil
+
+### Tier 2: common (104)
+
+- Prahran — Prahan | Prarhan | Pran
+- Toorak — Toorack | Turak
+- Windsor — Windser
+- Elwood — Ellwood
+- Brighton — Brighten
+- Sandringham — Sandringam
+- Hampton — Hamton
+- Black Rock
+- Beaumaris — Beumaris | Beaumarris
+- Mentone — Mentown
+- Mordialloc — Mordi | Mordiallock | Mordialock
+- Chelsea — Chelsey
+- Carrum — Carum
+- Seaford
+- Elsternwick — Elsternick | Elsterwick
+- Caulfield — Caulfeild | Caufield | Colefield
+- Malvern — Malvurn
+- Armadale — Armidale | Armadail
+- Glen Iris
+- Camberwell — Camberwel | Cambrewell
+- Hawthorn — Hawthorne | Hawthon
+- Kew — Kew Victoria
+- Balwyn — Balwin
+- Doncaster — Donny | Doncastor
+- Templestowe — Templestow
+- Ringwood
+- Croydon — Croyden
+- Lilydale — Lillydale
+- Belgrave — Bellgrave
+- Ferntree Gully — Ferntree Gulley
+- Boronia — Boronnia
+- Bayswater — Bayswaters
+- Glen Waverley — Glen Waverly | Glen Wav
+- Mount Waverley — Mt Waverley | Mount Waverly
+- Clayton — Claytown
+- Oakleigh — Oakley | Oakleigh South
+- Dandenong — Dandenongs | Danenong | Dandy | Dandenon
+- Springvale
+- Noble Park — Nobel Park
+- Berwick — Berwik
+- Narre Warren — Narre Waren | Nar Warren
+- Cranbourne — Cranborne | Cranbourn
+- Pakenham — Packenham | Pakenam
+- Werribee — Weribee | Werribbee | Werrabee
+- Point Cook — Pt Cook
+- Hoppers Crossing
+- Williamstown — Willy | Willamstown
+- Altona — Altonna
+- Newport
+- Yarraville — Yarravile
+- Seddon — Sedon
+- Kensington — Kensinton
+- Flemington — Flemmington
+- Ascot Vale
+- Moonee Ponds — Mooney Ponds | Moonee Pond
+- Essendon — Essendun | Esendon
+- Pascoe Vale — Pasco Vale
+- Coburg — Coberg | Cobourg
+- Preston — Prestin
+- Northcote — Northcoat
+- Thornbury — Thornberry
+- Reservoir — Rezza | Resevoir
+- Heidelberg — Heidleberg | Heidelburg
+- Ivanhoe — Ivanho
+- Bundoora — Bundora
+- Epping — Eping
+- South Morang — Sth Morang
+- Broadmeadows — Broadies | Broadmeadow
+- Craigieburn — Craigiburn | Craigeburn
+- Sunbury — Sunberry
+- Tullamarine — Tulla | Tullamareen
+- Sunshine
+- St Albans — St Albens
+- Deer Park — Dear Park
+- Melton — Meltun
+- Caroline Springs — Caroline Spring
+- Docklands
+- Southbank
+- South Melbourne — Sth Melbourne | South Melb
+- Port Melbourne — Port Melb
+- Albert Park — Albert Pk
+- Middle Park — Middle Pk
+- East Melbourne — East Melb
+- North Melbourne — Nth Melbourne | North Melb | Hotham
+- West Melbourne — West Melb
+- Parkville — Parkvile
+- Abbotsford — Abbottsford
+- Cremorne — Cremorn
+- Clifton Hill — Clifton Hil
+- Fairfield — Fairfeild
+- Alphington — Alfington
+- Sorrento — Sorento
+- Portsea
+- Rosebud
+- Mornington — Morningtown
+- Mount Martha — Mt Martha
+- Dromana — Dromanna
+- Healesville — Healsville | Heelsville
+- Warrandyte — Warrandite | Warandyte
+- Eltham — Eltam
+- Hurstbridge
+- Olinda — Olynda
+- Sassafras — Sasafras
+- Monbulk — Monbolk
+
+### Tier 3: known to fans (185)
+
+- Ripponlea
+- Balaclava — Balaklava
+- St Kilda East — East St Kilda
+- St Kilda West — West St Kilda
+- Carnegie — Carnegy
+- Murrumbeena — Murumbeena
+- Hughesdale — Hughsdale
+- Bentleigh — Bentley
+- Bentleigh East — East Bentleigh
+- McKinnon
+- Ormond — Ormand
+- Moorabbin — Moorabin | Morrabin
+- Highett — Hyett
+- Cheltenham — Cheltnam
+- Parkdale
+- Aspendale
+- Edithvale
+- Bonbeach
+- Patterson Lakes — Paterson Lakes
+- Carrum Downs — Carrum Down
+- Langwarrin — Langwarren
+- Skye — Skye Victoria
+- Somerville — Summerville
+- Hastings — Hasting
+- Mount Eliza — Mt Eliza
+- Safety Beach — Safety Bch
+- Rye — Rye Victoria
+- Blairgowrie — Blairgowry
+- Flinders — Flinders Victoria
+- Red Hill
+- Kooyong — Kooyonge
+- Malvern East — East Malvern
+- Ashburton — Ashberton
+- Ashwood
+- Burwood — Burwod
+- Burwood East — East Burwood
+- Surrey Hills — Surry Hills Melbourne
+- Canterbury — Canterbery
+- Mont Albert — Mont Albert North
+- Balwyn North — North Balwyn
+- Deepdene
+- Kew East — East Kew
+- Hawthorn East — East Hawthorn
+- Blackburn
+- Nunawading — Nunawadding
+- Mitcham — Mitchem
+- Vermont — Vermont South
+- Forest Hill — Forrest Hill
+- Wantirna — Wantirna South
+- Scoresby — Scoresbie
+- Rowville — Roweville
+- Knoxfield
+- Lysterfield — Lysterfeild
+- Upwey
+- Tecoma — Tekoma
+- Montrose
+- Kilsyth — Kilsith
+- Mooroolbark — Moorolbark | Mooroolbarke
+- Chirnside Park — Chirnside
+- Wonga Park — Wonga
+- Park Orchards — Park Orchard
+- Donvale
+- Doncaster East — East Doncaster
+- Warranwood — Warrenwood
+- Heathmont
+- Bulleen — Bullen
+- Lower Plenty — Lower Plentey
+- Viewbank
+- Rosanna — Rosana
+- Macleod — McLeod
+- Watsonia — Watsonya
+- Greensborough — Greensboro | Greensbrough
+- Montmorency — Montmorancy
+- Briar Hill — Brier Hill
+- Diamond Creek — Diamond Crk
+- Kangaroo Ground — Kangaroo Grounds
+- St Helena
+- Mill Park
+- Lalor — Lawler
+- Thomastown
+- Mernda — Merndah
+- Doreen — Dorene
+- Wollert — Wolert
+- Kingsbury — Kingsberry
+- Brunswick East — East Brunswick
+- Brunswick West — West Brunswick
+- Fawkner — Faulkner
+- Glenroy
+- Hadfield — Hatfield
+- Oak Park
+- Strathmore
+- Airport West — Airport Wst
+- Niddrie — Nidrie
+- Keilor — Kealor | Kielor
+- Keilor East — East Keilor
+- Avondale Heights — Avondale
+- Aberfeldie — Aberfeldy
+- Travancore — Travencore
+- Maribyrnong — Maribynong | Maribernong | Maribyrnong River
+- Braybrook
+- Maidstone
+- West Footscray — West Footscrey
+- Tottenham — Totenham
+- Albion — Albeon
+- Ardeer — Ardear
+- Sunshine West — West Sunshine
+- Sunshine North — North Sunshine
+- Kealba — Kelba
+- Delahey — Delahay
+- Taylors Lakes
+- Sydenham — Sidenham
+- Hillside
+- Burnside
+- Ravenhall
+- Truganina — Trugannina | Truganinna
+- Tarneit — Tarnit
+- Wyndham Vale — Windham Vale
+- Manor Lakes — Manor Lake
+- Laverton — Laverten
+- Williams Landing
+- Seabrook
+- Altona Meadows — Altona Mdws
+- Altona North — North Altona
+- Brooklyn — Brooklin
+- Spotswood — Spottswood
+- South Kingsville — Kingsville
+- Fishermans Bend
+- Carlton North — North Carlton
+- Fitzroy North — North Fitzroy
+- Princes Hill
+- Burnley — Burnly
+- South Wharf — Sth Wharf
+- Hampton Park — Hampton Pk
+- Lynbrook
+- Lyndhurst — Lindhurst
+- Keysborough — Keysboro
+- Dingley Village — Dingley
+- Braeside
+- Clarinda — Clarinder
+- Clayton South — South Clayton
+- Mulgrave
+- Wheelers Hill
+- Notting Hill — Notting Hil
+- Chadstone — Chaddy | Chadston
+- Huntingdale — Huntingdail
+- Dandenong North — North Dandenong
+- Doveton — Doverton
+- Endeavour Hills — Endeavor Hills
+- Hallam — Hallum
+- Narre Warren South — Narre Warren Sth
+- Hampton East — East Hampton
+- Officer — Officer Victoria
+- Beaconsfield — Beaconfield
+- Emerald — Emerald Victoria
+- Cockatoo — Cockatoo Victoria
+- Gembrook
+- Clyde — Clyde North
+- Botanic Ridge — Botanic Rdg
+- Yarra Glen — Yarra Glenn
+- Coldstream
+- Yarra Junction — Yarra Jnct
+- Warburton — Warberton
+- Wandin — Wandin North
+- Seville — Seville Victoria
+- Kalorama — Kalorarma
+- Mount Dandenong — Mt Dandenong
+- Sherbrooke — Sherbrook
+- Kallista — Kalista
+- The Basin
+- Gisborne — Gisbourne
+- Macedon — Masedon
+- Diggers Rest
+- Bulla — Bullah
+- Greenvale
+- Roxburgh Park — Roxborough Park
+- Meadow Heights — Meadow Hts
+- Coolaroo — Coolaru
+- Dallas — Dallas Victoria
+- Campbellfield — Campbelfield
+- Somerton — Sommerton
+- Kalkallo — Kalkalo
+- Donnybrook
+- Beveridge — Beverage
+- Whittlesea — Whittlesee | Whittlesey
+- Yarrambat — Yarambat
+
+### Tier 6: rare jackpots (1)
+
+- Research — Research Victoria
+
+## Refused on purpose (4)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Melbourne | Melbourne CBD | The CBD | City | Melb CBD — "The heart, not a suburb. Name one around it."
+- Geelong | Ballarat | Bendigo | Phillip Island | Lorne | Torquay — "A town beyond Greater Melbourne, not one of its suburbs."
+- Sydney | Bondi | Parramatta | Manly — "That is in Sydney. The deep wants Melbourne."
+- Erinsborough | Ramsay Street | Ramsay St — "The street from Neighbours is not a real suburb."

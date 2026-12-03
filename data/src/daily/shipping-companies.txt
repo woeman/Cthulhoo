@@ -1,0 +1,226 @@
+id: shipping-companies
+text: Name a shipping line, cruise line or freight company.
+category: misc
+flavor: Steel boxes stacked to the sky, crossing the deep on schedule. Not every container reaches port.
+rules: Any real company that moves goods or passengers by sea, air, rail or road, or delivers parcels, past or present.
+---
+1 Maersk | A.P. Moller-Maersk | AP Moller Maersk | Maersk Line | Mærsk | Mersk | Maerske
+1 Carnival | Carnival Cruise Line | Carnival Cruises | Carnival Corporation
+1 Royal Caribbean | Royal Caribbean International | Royal Carribean | Royal Caribean
+1 P&O | P&O Cruises | P and O | P&O Ferries | Peninsular and Oriental | P & O
+1 FedEx | Federal Express | Fedex | Fed Ex
+1 DHL | DHL Express
+1 UPS | United Parcel Service
+1 Australia Post | AusPost | Aus Post | StarTrack
+2 MSC | Mediterranean Shipping Company | MSC Cruises
+2 CMA CGM | CMA-CGM
+2 COSCO | China Ocean Shipping Company | COSCO Shipping
+2 Hapag-Lloyd | Hapag Lloyd | Hapag-Loyd
+2 Evergreen | Evergreen Marine | Evergreen Line
+2 ONE | Ocean Network Express
+3 Yang Ming | Yang Ming Marine
+3 HMM | Hyundai Merchant Marine
+3 ZIM | Zim Integrated Shipping
+3 Wan Hai | Wan Hai Lines
+3 PIL | Pacific International Lines
+3 OOCL | Orient Overseas Container Line
+3 Hamburg Süd | Hamburg Sud
+3 NYK | NYK Line | Nippon Yusen
+3 MOL | Mitsui O.S.K. Lines | Mitsui OSK
+3 K Line | Kawasaki Kisen Kaisha
+2 Norwegian Cruise Line | NCL | Norwegian
+2 Princess Cruises | Princess
+2 Celebrity Cruises | Celebrity
+2 Cunard | Cunard Line
+2 Holland America Line | Holland America
+2 Disney Cruise Line | Disney Cruises
+2 Virgin Voyages
+2 Viking | Viking Cruises
+2 Costa Cruises | Costa
+3 AIDA Cruises | AIDA
+3 Silversea | Silversea Cruises
+3 Seabourn
+3 Oceania Cruises
+3 Regent Seven Seas | Regent Seven Seas Cruises
+3 Azamara
+3 Ponant
+3 Hurtigruten
+3 Coral Expeditions
+2 Spirit of Tasmania | TT-Line | TT Line
+2 SeaLink | Kelsian
+2 Sydney Ferries
+2 Stena Line | Stena
+3 DFDS
+3 Brittany Ferries
+3 Irish Ferries
+2 Toll | Toll Group | Toll Holdings
+2 Linfox
+2 Qube | Qube Holdings
+2 Aurizon | QR National
+2 Pacific National
+2 Patrick | Patrick Corporation | Patrick Stevedores
+2 DP World | Dubai Ports World
+3 Hutchison Ports
+2 Sendle
+2 Aramex | Fastway
+2 CouriersPlease | Couriers Please
+2 TNT | TNT Express
+3 Kuehne+Nagel | Kuehne + Nagel | Kuehne Nagel
+3 DB Schenker | Schenker
+3 DSV
+3 Expeditors
+3 C.H. Robinson | CH Robinson
+3 XPO | XPO Logistics
+2 Amazon Logistics | Amazon Air
+2 Royal Mail | Parcelforce
+2 USPS | United States Postal Service | US Postal Service
+2 Canada Post
+2 NZ Post | New Zealand Post
+3 Japan Post
+3 La Poste
+3 Deutsche Post
+3 PostNL
+3 SF Express
+3 J&T Express
+3 Ninja Van
+3 Yamato Transport | Yamato | Kuroneko
+3 Sagawa Express | Sagawa
+3 Evri | Hermes
+3 Yodel
+3 GLS
+3 DPD
+3 Purolator
+2 Union Pacific
+3 BNSF | Burlington Northern Santa Fe
+3 CSX
+3 Canadian National | CN Rail | CN
+3 Canadian Pacific | CP Rail | CPKC
+3 Atlas Air
+3 Cargolux
+3 Qantas Freight
+3 Emirates SkyCargo
+3 Cathay Cargo
+2 White Star Line | White Star
+2 East India Company | British East India Company | Honourable East India Company
+2 Dutch East India Company | VOC | Vereenigde Oostindische Compagnie
+2 Hudson's Bay Company | Hudson Bay Company | HBC
+3 Swire | Swire Shipping | China Navigation Company
+3 Burns Philp | Burns, Philp and Company
+3 Adelaide Steamship Company | Adsteam
+3 Australian National Line | ANL
+3 Howard Smith | Howard Smith Limited
+3 McIlwraith McEacharn
+3 Huddart Parker
+3 Union Steam Ship Company | Union Company
+3 Orient Line | Orient Steam Navigation Company
+3 Blue Funnel Line | Blue Funnel
+3 Ben Line
+3 Ellerman Lines | Ellerman
+3 Elder Dempster
+3 Bibby Line
+3 Furness Withy
+3 Royal Mail Steam Packet Company
+3 Union-Castle Line | Union Castle
+3 Anchor Line
+3 Inman Line
+3 Collins Line
+3 Red Star Line
+3 Norddeutscher Lloyd | North German Lloyd
+3 HAPAG | Hamburg America Line
+3 Compagnie Générale Transatlantique | French Line | CGT
+3 Italian Line | Italia di Navigazione
+3 Messageries Maritimes
+3 Sea-Land | Sea-Land Service | SeaLand
+3 American President Lines | APL
+3 Matson
+3 Crowley
+3 Lykes Lines
+3 Grimaldi | Grimaldi Group
+3 Wallenius Wilhelmsen | Wallenius | Wilhelmsen
+3 Höegh Autoliners | Hoegh
+3 Frontline
+3 Euronav
+3 Teekay
+3 Bahri
+3 Scorpio Tankers | Scorpio
+3 Golden Ocean
+3 Star Bulk
+3 Pacific Basin
+3 Bergesen
+3 Torm
+3 Seaspan
+3 Danaos
+3 Costamare
+3 Hanjin | Hanjin Shipping
+3 Sinokor
+3 SITC
+3 X-Press Feeders
+3 Unifeeder
+3 Samskip
+3 Eimskip
+3 Swire Pacific
+3 Pacific Forum Line
+3 Neptune Orient Lines | NOL
+3 Sofrana
+3 Searoad
+3 Interislander
+3 Bluebridge
+3 Fullers
+3 Captain Cook Cruises
+3 Lindblad Expeditions | Lindblad
+3 Quark Expeditions
+3 Aurora Expeditions
+3 Windstar Cruises | Windstar
+3 Star Clippers
+3 Uniworld
+3 APT | Australian Pacific Touring
+3 Scenic | Scenic Cruises
+3 Explora Journeys
+3 Ritz-Carlton Yacht Collection
+3 Fred. Olsen | Fred Olsen Cruise Lines
+3 Saga Cruises | Saga
+3 Marella Cruises | Marella
+3 TUI Cruises
+3 Dream Cruises | Genting
+3 Star Cruises
+3 Carnival Australia
+3 Pandaw
+3 Tasmanian Steamers
+3 Mayne Nickless
+3 Brambles
+3 Ansett Freight
+3 Kwikasair
+3 Cope Sensitive Freight
+3 Hunter Express
+3 Mainfreight
+3 Border Express
+3 K&S Corporation | K&S
+3 Followmont
+3 Northline
+3 Team Global Express
+3 Allied Express
+3 Direct Couriers
+3 Zoom2u
+3 Uber Freight
+3 Flexport
+3 Ceva | CEVA Logistics
+3 Bolloré | Bollore
+3 Nippon Express
+3 Yusen Logistics
+3 Kintetsu World Express
+3 Agility
+3 GEODIS
+3 Rhenus
+3 Dachser
+3 Panalpina
+3 Sinotrans
+3 Cainiao
+3 Pony Express
+4 Loch Line
+4 Aberdeen Line
+4 Shaw, Savill & Albion | Shaw Savill
+4 Blue Star Line
+4 Lamport and Holt
+6 Black Ball Line :: The Black Ball Line began in 1818 and was the first transatlantic line to sail on a fixed schedule, leaving New York on set dates, full or not.
+x Titanic | Queen Mary | Queen Elizabeth 2 :: that's a ship, not the company that runs it
+x Container | Cargo ship | Ferry :: name the company, not the kind of vessel

@@ -1,0 +1,525 @@
+# Name a famous film actor or actress.
+
+Question id: `famous-actors` · category: culture · source: `data/daily-more.json`
+
+Rules: Any famous screen actor or actress, past or present, by surname or full name. Stage names and well-known nicknames count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (493 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Tom Hanks — Hanks | Tom Hank
+- Leonardo DiCaprio — DiCaprio | Leo DiCaprio | Leonardo DeCaprio
+- Meryl Streep — Streep | Meryl Strep | Merryl Streep
+- Brad Pitt — Pitt
+- Tom Cruise — Cruise | Tom Cruse
+- Will Smith — The Fresh Prince
+- Nicole Kidman — Kidman | Nicole Kiddman
+- Hugh Jackman — Jackman | Hugh Jackmann
+- Margot Robbie — Robbie | Margot Robby | Margo Robbie
+- Chris Hemsworth — Hemsworth | Chris Hemsworh
+- Marilyn Monroe — Monroe | Marilyn Monro | Marylin Monroe
+- Audrey Hepburn — Audrey Hepbern
+
+### Tier 2: common (116)
+
+- Cate Blanchett — Blanchett | Kate Blanchett | Cate Blanchet
+- Russell Crowe — Crowe | Russel Crowe
+- Heath Ledger — Ledger
+- Mel Gibson — Gibson
+- Geoffrey Rush — Rush | Geoffrey Rusch
+- Naomi Watts — Watts
+- Toni Collette — Collette | Tony Collette
+- Rose Byrne — Byrne
+- Liam Hemsworth
+- Eric Bana — Bana
+- Guy Pearce — Pearce
+- Joel Edgerton — Edgerton
+- Jacob Elordi — Elordi
+- Paul Hogan — Hoges | Crocodile Dundee
+- Rebel Wilson
+- Sam Neill — Sam Neil
+- Johnny Depp — Depp | Jonny Depp
+- Denzel Washington — Denzel
+- Morgan Freeman — Freeman
+- Robert De Niro — De Niro | Bobby De Niro
+- Al Pacino — Pacino
+- Jack Nicholson — Nicholson | Jack Nicolson
+- Harrison Ford — Ford
+- Robert Downey Jr — RDJ | Robert Downey Junior | Downey
+- Scarlett Johansson — Johansson | ScarJo | Scarlet Johansson | Scarlett Johanson
+- Jennifer Lawrence — J-Law | Jennifer Laurence
+- Julia Roberts — Roberts
+- Sandra Bullock — Bullock | Sandra Bulloch
+- Angelina Jolie — Jolie | Angelina Jolee
+- Emma Watson — Watson
+- Emma Stone — Stone
+- Natalie Portman — Portman
+- Anne Hathaway — Hathaway | Ann Hathaway
+- Keanu Reeves — Reeves | Keanu Reaves
+- Dwayne Johnson — The Rock | Dwayne The Rock Johnson | Dwayne Jonson
+- Jim Carrey — Carrey | Jim Carey
+- Robin Williams
+- Matt Damon — Damon
+- Ryan Reynolds — Reynolds | Ryan Renolds
+- Ryan Gosling — Gosling
+- Zendaya — Zendaya Coleman
+- Timothée Chalamet — Chalamet | Timmy Chalamet | Timothy Chalamet
+- Tom Holland — Holland
+- Chris Evans
+- Chris Pratt — Pratt
+- Samuel L. Jackson — Sam Jackson | Samuel Jackson
+- Arnold Schwarzenegger — Schwarzenegger | Arnie | Arnold Schwarzeneger | Arnold Schwarzenneger | Schwarzenager
+- Sylvester Stallone — Stallone | Sly Stallone | Sylvester Stalone
+- Bruce Willis — Willis
+- Jackie Chan — Chan
+- Bruce Lee
+- Charlie Chaplin — Chaplin | Charles Chaplin
+- Humphrey Bogart — Bogart | Bogie
+- Cary Grant — Grant | Carey Grant
+- James Dean — Dean
+- Marlon Brando — Brando
+- Clint Eastwood — Eastwood
+- John Wayne — The Duke
+- Elizabeth Taylor — Liz Taylor
+- Grace Kelly
+- Judy Garland — Garland
+- Shirley Temple
+- Julie Andrews
+- Katharine Hepburn — Katherine Hepburn
+- Bette Davis
+- Ingrid Bergman — Bergman
+- Sean Connery — Connery | Sean Conery
+- Daniel Craig — Craig
+- Daniel Radcliffe — Radcliffe | Daniel Radcliff
+- Benedict Cumberbatch — Cumberbatch | Benedict Cumberbach
+- Tom Hiddleston — Hiddleston
+- Kate Winslet — Winslet | Kate Winslett
+- Keira Knightley — Knightley | Kiera Knightley | Keira Knightly
+- Judi Dench — Dame Judi Dench | Judy Dench
+- Helen Mirren — Dame Helen Mirren
+- Maggie Smith — Dame Maggie Smith
+- Ian McKellen — Sir Ian McKellen | McKellen | Ian McKellan
+- Anthony Hopkins — Sir Anthony Hopkins | Hopkins
+- Michael Caine — Sir Michael Caine | Caine
+- Hugh Grant
+- Colin Firth — Firth
+- Gary Oldman — Oldman
+- Christian Bale — Bale
+- Cillian Murphy — Murphy | Killian Murphy
+- Florence Pugh — Pugh
+- Viola Davis
+- Halle Berry — Hallie Berry
+- Whoopi Goldberg — Whoopi
+- Eddie Murphy
+- Owen Wilson
+- Ben Stiller — Stiller
+- Adam Sandler — Sandler
+- Jack Black
+- Michelle Yeoh — Yeoh
+- Gal Gadot — Gadot
+- Penélope Cruz — Cruz
+- Antonio Banderas — Banderas
+- Javier Bardem — Bardem
+- Salma Hayek — Hayek
+- Pedro Pascal — Pascal
+- Oscar Isaac
+- Jennifer Aniston — Aniston | Jen Aniston | Jennifer Anniston
+- Reese Witherspoon — Witherspoon
+- Cameron Diaz — Diaz
+- Drew Barrymore — Barrymore
+- Jodie Foster — Jody Foster
+- Sigourney Weaver — Weaver
+- Tilda Swinton — Swinton
+- Saoirse Ronan — Ronan | Sersha Ronan
+- Sydney Sweeney — Sweeney
+- Jamie Lee Curtis
+- Joaquin Phoenix — Phoenix
+- Matthew McConaughey — McConaughey | Matthew McConaughy | Mathew McConaughey
+- George Clooney — Clooney
+- Mark Wahlberg — Wahlberg | Marky Mark
+- Steve Carell — Carell | Steve Carrell
+
+### Tier 3: known to fans (337)
+
+- Mia Wasikowska
+- Abbie Cornish
+- Yvonne Strahovski
+- Isla Fisher
+- Teresa Palmer
+- Elizabeth Debicki
+- Simon Baker
+- Anthony LaPaglia
+- Jack Thompson
+- Bryan Brown
+- Judy Davis
+- Jacki Weaver
+- Barry Otto
+- Ben Mendelsohn
+- Rachel Griffiths
+- Noah Taylor
+- Hugo Weaving
+- Bill Hunter
+- Chips Rafferty
+- Errol Flynn
+- Peter Finch
+- Rod Taylor
+- Leo McKern
+- Mia Farrow
+- Olivia Newton-John
+- Deborah Mailman
+- David Gulpilil — Gulpilil
+- Ernie Dingo
+- Aaron Pedersen
+- Miranda Otto
+- Sarah Snook
+- Kodi Smit-McPhee
+- Thomas Brodie-Sangster
+- Angourie Rice
+- Jai Courtney
+- Sam Worthington
+- Ryan Kwanten
+- Dev Patel
+- Riz Ahmed
+- Idris Elba
+- Daniel Kaluuya
+- Chiwetel Ejiofor
+- John Boyega
+- Letitia Wright
+- Lupita Nyong'o
+- Chadwick Boseman
+- Michael B. Jordan
+- Mahershala Ali
+- Forest Whitaker
+- Jamie Foxx
+- Don Cheadle
+- Laurence Fishburne
+- Wesley Snipes
+- Sidney Poitier
+- James Earl Jones
+- Danny Glover
+- Octavia Spencer
+- Taraji P. Henson
+- Angela Bassett
+- Regina King
+- Zoe Saldaña
+- Ke Huy Quan
+- Awkwafina
+- Constance Wu
+- Simu Liu
+- Henry Golding
+- Lucy Liu
+- Sandra Oh
+- Steven Yeun
+- Song Kang-ho
+- Gong Li
+- Zhang Ziyi
+- Chow Yun-fat
+- Jet Li
+- Donnie Yen
+- Tony Leung
+- Maggie Cheung
+- Ken Watanabe
+- Toshiro Mifune
+- Hiroyuki Sanada
+- Rinko Kikuchi
+- Amitabh Bachchan
+- Shah Rukh Khan — SRK
+- Aamir Khan
+- Salman Khan
+- Priyanka Chopra
+- Deepika Padukone
+- Aishwarya Rai
+- Irrfan Khan
+- Hrithik Roshan
+- Gérard Depardieu
+- Catherine Deneuve
+- Brigitte Bardot
+- Juliette Binoche
+- Marion Cotillard
+- Audrey Tautou
+- Léa Seydoux
+- Jean Dujardin
+- Omar Sy
+- Isabelle Huppert
+- Alain Delon
+- Jean-Paul Belmondo
+- Sophia Loren
+- Marcello Mastroianni
+- Roberto Benigni
+- Monica Bellucci
+- Mads Mikkelsen
+- Alicia Vikander
+- Max von Sydow
+- Greta Garbo
+- Marlene Dietrich
+- Christoph Waltz
+- Diane Kruger
+- Daniel Brühl
+- Liv Ullmann
+- Ricardo Darín
+- Gael García Bernal
+- Diego Luna
+- Ana de Armas
+- Sofía Vergara
+- Rita Moreno
+- Anthony Quinn
+- Omar Sharif
+- Rami Malek
+- Peter O'Toole
+- Richard Burton
+- Laurence Olivier — Olivier
+- Alec Guinness
+- John Gielgud
+- Vivien Leigh
+- Julie Christie
+- Vanessa Redgrave
+- Emma Thompson
+- Kenneth Branagh
+- Ralph Fiennes
+- Liam Neeson
+- Pierce Brosnan
+- Roger Moore
+- Timothy Dalton
+- George Lazenby
+- Jude Law
+- Ewan McGregor
+- Orlando Bloom
+- Eddie Redmayne
+- Andrew Garfield
+- Tom Hardy
+- Henry Cavill
+- Robert Pattinson — RPatz
+- Kristen Stewart
+- Taylor Lautner
+- Millie Bobby Brown
+- Finn Wolfhard
+- Jenna Ortega
+- Hailee Steinfeld
+- Anya Taylor-Joy
+- Austin Butler
+- Paul Mescal
+- Barry Keoghan
+- Colin Farrell
+- Brendan Gleeson
+- Michael Fassbender
+- Jessica Chastain
+- Amy Adams
+- Charlize Theron
+- Halle Bailey
+- Rachel Zegler
+- Lily James
+- Felicity Jones
+- Carey Mulligan
+- Emily Blunt
+- Rachel Weisz
+- Olivia Colman
+- Gemma Arterton
+- Rosamund Pike
+- Helena Bonham Carter
+- Alan Rickman
+- Richard Harris
+- Michael Gambon
+- Robbie Coltrane
+- Rupert Grint
+- Tom Felton
+- Bonnie Wright
+- Evanna Lynch
+- Warwick Davis
+- Andy Serkis
+- Elijah Wood
+- Viggo Mortensen
+- Sean Astin
+- Sean Bean
+- Billy Boyd
+- Dominic Monaghan
+- Mark Hamill
+- Carrie Fisher
+- Adam Driver
+- Daisy Ridley
+- John Travolta
+- Nicolas Cage
+- Kevin Costner
+- Kevin Bacon
+- Kevin Spacey
+- Tommy Lee Jones
+- Dustin Hoffman
+- Robert Redford
+- Paul Newman
+- Steve McQueen
+- Gene Hackman
+- Gene Wilder
+- Mel Brooks
+- Danny DeVito
+- Michael Douglas
+- Kirk Douglas
+- Burt Reynolds
+- Jeff Bridges
+- Woody Harrelson
+- Ed Harris
+- Willem Dafoe
+- Christopher Walken
+- Christopher Lee
+- Peter Cushing
+- Boris Karloff
+- Bela Lugosi
+- Vincent Price
+- Lon Chaney
+- Fred Astaire
+- Ginger Rogers
+- Gene Kelly
+- Frank Sinatra
+- Bing Crosby
+- Bob Hope
+- Doris Day
+- Rita Hayworth
+- Lauren Bacall
+- Joan Crawford
+- Ava Gardner
+- Natalie Wood
+- Kim Novak
+- Jimmy Stewart — James Stewart
+- Gregory Peck
+- Henry Fonda
+- Jane Fonda
+- Spencer Tracy
+- Clark Gable
+- Buster Keaton
+- Harold Lloyd
+- Stan Laurel
+- Oliver Hardy
+- Groucho Marx
+- Mary Pickford
+- Lillian Gish
+- Rudolph Valentino
+- Douglas Fairbanks
+- Louise Brooks
+- Clara Bow
+- Anna May Wong
+- Hattie McDaniel
+- Dorothy Dandridge
+- Paul Robeson
+- Sean Penn
+- Philip Seymour Hoffman
+- Edward Norton
+- Jake Gyllenhaal
+- Maggie Gyllenhaal
+- Tobey Maguire
+- Kirsten Dunst
+- Andrew McCarthy
+- Molly Ringwald
+- Michael J. Fox
+- Christopher Lloyd
+- Macaulay Culkin
+- Mila Kunis
+- Seth Rogen
+- Jonah Hill
+- Paul Rudd
+- Will Ferrell
+- Melissa McCarthy
+- Kristen Wiig
+- Tina Fey
+- Amy Poehler
+- Bill Murray
+- Dan Aykroyd
+- Harold Ramis
+- Chevy Chase
+- John Candy
+- Rick Moranis
+- Steve Martin
+- Martin Short
+- Leslie Nielsen
+- Mike Myers
+- Dana Carvey
+- Chris Farley
+- Eddie Izzard
+- Rowan Atkinson — Mr Bean
+- Simon Pegg
+- Nick Frost
+- Martin Freeman
+- Glenn Close
+- Susan Sarandon
+- Geena Davis
+- Holly Hunter
+- Frances McDormand
+- Kathy Bates
+- Sissy Spacek
+- Diane Keaton
+- Goldie Hawn
+- Kate Hudson
+- Michelle Pfeiffer
+- Demi Moore
+- Sharon Stone
+- Meg Ryan
+- Winona Ryder
+- Gwyneth Paltrow
+- Uma Thurman
+- Lucy Lawless
+- Karl Urban
+- Taika Waititi
+- Kylie Minogue
+- Ariana Grande
+- Hulk Hogan
+- Dean Martin
+- Cliff Curtis
+- Keisha Castle-Hughes
+- Anna Paquin
+- Thandiwe Newton
+- Naomie Harris
+- Gugu Mbatha-Raw
+- Cynthia Erivo
+- Jason Momoa
+- Jason Statham
+- Vin Diesel
+- Michelle Rodriguez
+- Paul Walker
+- John Cena
+- Dave Bautista
+- Chuck Norris
+- Jean-Claude Van Damme
+- Steven Seagal
+- Dolph Lundgren
+
+### Tier 4: obscure (27)
+
+- Conrad Veidt
+- Emil Jannings
+- Peter Lorre
+- Sessue Hayakawa
+- Theda Bara
+- Pola Negri
+- Asta Nielsen
+- Ivan Mosjoukine
+- Raj Kapoor
+- Nargis
+- Madhubala
+- Dilip Kumar
+- Sivaji Ganesan
+- Rajinikanth
+- Kamal Haasan
+- Mohanlal
+- Mammootty
+- Setsuko Hara
+- Takashi Shimura
+- Machiko Kyō
+- Brandon Lee
+- Charles Tingwell
+- Ruth Cracknell
+- Frank Thring
+- Ray Barrett
+- John Meillon
+- Gordon Chater
+
+### Tier 6: rare jackpots (1)
+
+- Max Schreck
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Steven Spielberg | Christopher Nolan | Alfred Hitchcock | Quentin Tarantino — "A director, not an actor. They stay behind the camera."

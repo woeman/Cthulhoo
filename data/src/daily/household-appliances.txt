@@ -1,0 +1,146 @@
+id: household-appliances
+text: Name a household appliance.
+category: misc
+flavor: Every drowned house still hums somewhere. A fridge light flickers on in a kitchen full of fish.
+rules: Any electrical or gas machine used around the home, big or small, by its everyday name or a well-known brand used as its name.
+---
+1 Fridge | Refrigerator | Fridge freezer | Fridge-freezer | Refridgerator | Refrigerater | Frige
+1 Washing machine | Washer | Washing mashine | Washingmachine | Front loader | Top loader
+1 Dishwasher | Dish washer | Dishwasher machine
+1 Microwave | Microwave oven | Micro | Microwav | Mircowave
+1 Toaster | Toastor | Pop-up toaster
+1 Kettle | Electric kettle | Jug | Electric jug | Kettel
+1 Oven | Stove | Cooker | Range | Cooktop | Stovetop | Hotplate | Hotplates | Wall oven | Gas stove
+1 Vacuum cleaner | Vacuum | Vacum | Vaccum | Hoover | Vac | Robot vacuum | Roomba | Stick vacuum | Dyson
+1 Dryer | Clothes dryer | Tumble dryer | Tumble drier | Drier | Dryer machine
+1 Freezer | Chest freezer | Deep freezer | Deep freeze
+1 Television | TV | Telly | Tele | Smart TV | Televison | Televsion
+2 Air conditioner | Air con | Aircon | Air conditioning | AC | Split system | Reverse cycle | Air conditoner
+2 Heater | Fan heater | Oil heater | Column heater | Space heater | Gas heater | Panel heater | Radiator | Bar heater
+2 Fan | Ceiling fan | Pedestal fan | Desk fan | Tower fan | Pedestal
+2 Blender | Smoothie maker | Nutribullet | Bullet blender | Vitamix | Stick blender | Hand blender | Bamix | Blendar
+2 Food processor | Food processer | Magimix | Thermomix | Thermo mix
+2 Mixer | Stand mixer | Hand mixer | Electric mixer | Beater | Beaters | KitchenAid | Kitchen Aid | Mixmaster | Sunbeam Mixmaster
+2 Coffee machine | Coffee maker | Espresso machine | Nespresso | Coffee pod machine | Percolator | Drip coffee maker
+2 Iron | Steam iron | Clothes iron
+2 Hair dryer | Hairdryer | Blow dryer | Hair drier | Blow drier
+2 Hair straightener | Straighteners | Straightener | GHDs | Flat iron | Hair straightners
+2 Curling iron | Curling wand | Curler | Hair curler | Heated rollers
+2 Electric toothbrush | Electric tooth brush
+2 Electric shaver | Shaver | Electric razor | Beard trimmer | Clippers | Hair clippers
+2 Air fryer | Airfryer | Air frier | Air fryer oven
+2 Slow cooker | Crockpot | Crock-pot | Crock pot
+2 Pressure cooker | Instant Pot | Multicooker | Multi cooker
+2 Rice cooker | Rice cooker machine
+2 Sandwich press | Jaffle maker | Jaffle iron | Toastie maker | Sandwich maker | Panini press | Breville
+2 Waffle maker | Waffle iron
+2 Bread maker | Breadmaker | Bread machine
+2 Juicer | Juice extractor | Citrus juicer
+2 Deep fryer | Deep fat fryer | Deep-fryer
+2 Electric frypan | Electric frying pan | Frypan
+2 Grill | Electric grill | Griddle | Health grill | George Foreman grill | George Foreman
+2 Barbecue | BBQ | Barbie | Gas barbecue | Weber | Bbq
+2 Toaster oven | Benchtop oven | Mini oven
+2 Popcorn maker | Popcorn machine
+2 Ice cream maker | Ice-cream maker | Gelato maker
+2 Ice maker | Ice machine
+2 Water cooler | Water dispenser | Water filter | Chiller
+2 Soda maker | SodaStream | Soda Stream | Sparkling water maker
+2 Milk frother | Frother
+2 Egg cooker | Egg boiler
+2 Rangehood | Range hood | Extractor fan | Exhaust fan | Cooker hood
+2 Dehumidifier | De-humidifier
+2 Humidifier | Diffuser | Oil diffuser | Vaporiser | Vaporizer
+2 Air purifier | Air filter | Air cleaner
+2 Electric blanket | Heated blanket
+2 Hot water system | Hot water heater | Water heater | Hot water tank | Boiler | Instantaneous hot water
+2 Gas fireplace | Fireplace | Heat pump | Wood heater
+2 Lamp | Light | Lights | Desk lamp | Floor lamp | Bedside lamp | Lamps
+2 Alarm clock | Clock radio | Clock
+2 Radio | Stereo | Speaker | Speakers | Bluetooth speaker | Smart speaker | Alexa | Google Home | Sound bar | Soundbar
+2 Computer | Laptop | PC | Desktop computer
+2 Printer | Printers
+2 Game console | Gaming console | PlayStation | Xbox | Nintendo Switch | Console
+2 DVD player | Blu-ray player | VCR | Video player | Video recorder
+2 Phone | Telephone | Landline | Cordless phone
+2 Router | Modem | Wi-Fi router | Wifi router
+2 Security camera | Doorbell camera | Video doorbell | Ring doorbell
+2 Garage door opener | Garage door motor | Roller door
+2 Steam mop | Carpet cleaner | Carpet shampooer | Steam cleaner | Rug Doctor
+2 Pressure washer | Gurney | High pressure cleaner | Karcher
+2 Lawn mower | Lawnmower | Mower | Ride-on mower | Victa
+2 Whipper snipper | Line trimmer | Whippersnipper | Edger | Brush cutter
+2 Leaf blower | Blower | Blower vac
+2 Hedge trimmer | Hedge cutter
+2 Pool pump | Pool filter | Pool cleaner | Kreepy Krauly
+2 Sewing machine | Overlocker | Sewing machene
+2 Can opener | Electric can opener | Tin opener
+2 Electric knife | Carving knife
+2 Knife sharpener | Electric knife sharpener
+2 Kitchen scales | Scales | Bathroom scales
+2 Hand vacuum | Dustbuster | Handheld vacuum
+2 Clothes steamer | Garment steamer | Steamer
+2 Bar fridge | Mini fridge | Wine fridge
+2 Dish drawer
+2 Garbage disposal | Waste disposal | Insinkerator | Garbage disposer
+2 Trash compactor
+2 Induction cooktop | Induction stove | Induction hob
+2 Hob | Gas hob | Ceramic hob
+2 Steam oven | Combi oven | Convection oven
+2 Food dehydrator | Dehydrator
+2 Sous vide | Sous-vide | Immersion circulator
+2 Yoghurt maker | Yogurt maker
+2 Pasta maker | Pasta machine
+2 Mincer | Meat grinder | Mincing machine
+2 Hot chocolate maker
+2 Fondue set | Fondue pot | Chocolate fountain
+2 Crepe maker | Pancake maker | Pikelet maker
+2 Fairy floss machine | Cotton candy machine
+2 Slushie machine | Slushy maker | Slushie maker
+3 Rotisserie | Rotisserie oven
+3 Teppanyaki grill
+3 Raclette grill | Raclette
+3 Hot pot | Electric hot pot | Steamboat
+3 Food warmer | Bain-marie | Bain marie
+3 Bottle warmer | Baby bottle warmer
+3 Bottle steriliser | Sterilizer | Steriliser
+3 Baby monitor
+3 Breast pump
+3 White noise machine | Sound machine
+3 Evaporative cooler | Swamp cooler | Evap cooler
+3 Ducted heating | Ducted air conditioning | Ducted air
+3 Wet and dry vacuum | Shop vac | Shop vacuum
+3 Trouser press | Corby trouser press
+3 Mangle | Wringer | Clothes wringer
+3 Spin dryer
+3 Twin tub
+3 Washer dryer | Washer-dryer | Combo washer dryer
+3 Heat pump dryer
+3 Epilator
+3 Hair crimper | Crimper
+3 Hot brush | Dyson Airwrap | Airwrap
+3 Nail dryer | UV lamp | LED nail lamp
+3 Water flosser | Waterpik
+3 Record player | Turntable
+3 CD player
+3 Cassette player | Tape deck
+4 Icebox | Ice chest
+4 Copper | Wash copper
+4 Wood stove | Wood-fired stove | Aga | AGA | Rayburn | Kitchener | Metters
+3 Electric wok
+3 Smoke alarm | Smoke detector
+3 Robot mop | Mopping robot
+3 Projector | Home projector
+3 Treadmill | Exercise bike
+3 Bug zapper | Insect zapper | Mozzie zapper
+3 Electric fireplace
+3 Heated towel rail | Towel rail
+3 Plate warmer | Warming drawer
+3 Massage chair | Foot spa
+3 Coffee grinder | Spice grinder | Burr grinder
+3 Doughnut maker | Donut maker | Cupcake maker
+3 Smoker | Electric smoker
+3 Pizza oven
+6 Teasmade | Teasmaid | Tea maker alarm :: A bedside machine, popular in Britain from the 1930s, that joins an alarm clock to a kettle so the tea is brewed as you wake.
+x Saucepan | Frying pan | Knife | Spoon | Whisk | Bowl :: That is a kitchen tool, not an appliance with a motor or element.
+x Broom | Mop | Bucket | Dustpan :: That cleans, but it is not an appliance.

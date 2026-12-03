@@ -1,0 +1,79 @@
+id: school-staff
+text: Name a person who works at a school.
+category: misc
+flavor: The bell rings, the halls fill up, and somebody has to run it all. In the sunken school, roll call never ends.
+rules: Any job done by staff at a school, from teaching and leading to cleaning, coaching, cooking and caring.
+---
+1 Teacher | Teachers | Techer | Teecher | Classroom teacher | Class teacher | Miss | Sir | Mr | Mrs | Ms
+1 Principal | Head teacher | Headmaster | Headmistress | Head | Principle | Principel | Headteacher
+1 Deputy principal | Deputy | Vice principal | Assistant principal | Deputy head | Deputy Principle | Vice-principal | AP | DP
+1 Librarian | Teacher librarian | Library teacher | Libarian | Library staff
+1 Cleaner | Janitor | Cleaners | Custodian | Clener
+1 Groundskeeper | Gardener | Groundsman | Grounds staff | Caretaker | General assistant | GA | Handyman | Maintenance
+1 Receptionist | Front office | Office lady | Office staff | School office | Admin | Administration | Secretary | Office manager | Receptionest
+1 Canteen worker | Canteen lady | Tuckshop lady | Tuck shop worker | Canteen manager | Cook | School cook | Dinner lady | Lunch lady | Canteen
+2 PE teacher | Sports teacher | Sport teacher | Phys ed teacher | Gym teacher | Physical education teacher
+2 Music teacher | Band teacher | Choir teacher | Instrumental teacher | Music tutor | Piano teacher
+2+ Art teacher | Drama teacher | Dance teacher
+2+ Science teacher | Maths teacher / Math teacher | English teacher | History teacher | Geography teacher | Language teacher | French teacher | Japanese teacher | Chinese teacher | Indonesian teacher | Italian teacher
+2 Teacher's aide | Teachers aide | Teacher aide | Learning support officer | LSO | Education assistant | Integration aide | SLSO | Classroom assistant | Teaching assistant | TA
+2 School nurse | Nurse | First aid officer | Sick bay
+2 Counsellor | School counsellor | Counselor | Psychologist | School psychologist | Wellbeing officer | Wellbeing coordinator
+2 Chaplain | School chaplain | Pastoral care worker | Youth worker
+2 Year coordinator | Year adviser | Year advisor | Head of year | Year level coordinator | House leader | Head of house
+2 Head of department | HOD | Faculty head | Head teacher of maths | KLA leader | Curriculum leader
+2 Coach | Sports coach | Swimming coach | Team coach
+2 Crossing guard | Lollipop lady | Lollipop man | School crossing supervisor | Crossing supervisor
+2 Bus driver | School bus driver
+2 Relief teacher | Substitute teacher | Sub | Casual teacher | CRT | Supply teacher | Emergency teacher
+2 Student teacher | Prac teacher | Pre-service teacher | Trainee teacher
+2 IT technician | IT support | Computer technician | Tech support | IT manager
+2 Lab technician | Science technician | Lab tech | Lab assistant
+2 Special education teacher | Learning support teacher | Special needs teacher | Inclusion teacher | Learning support
+2 Speech therapist | Speech pathologist | Occupational therapist | OT
+2 Careers adviser | Careers counsellor | Careers teacher | VET coordinator
+2 Business manager | Bursar | Finance officer | Accounts officer
+2 Uniform shop worker | Uniform shop volunteer
+2 Security guard | Security
+2 Before and after school care worker | OSHC worker | After school care worker | Vacation care staff
+2 Kindy teacher | Kindergarten teacher | Prep teacher | Foundation teacher | Early childhood teacher | Reception teacher
+2 Boarding house staff | Boarding master | Housemaster | Housemistress | House parent | Boarding supervisor
+2 Parent helper | Volunteer | Reading volunteer | Canteen volunteer | P&C member | P&F member
+2 Sports coordinator | Sports master | Director of sport | Sports organiser
+2 Literacy coach | Instructional coach | Numeracy coach | Mentor teacher
+2 EAL teacher | ESL teacher | EAL/D teacher | English as an additional language teacher
+2 Aboriginal education officer | AEO | Aboriginal and Torres Strait Islander education officer | Indigenous education worker
+2 Tutor | Homework tutor | Homework club
+2 Swimming instructor | Swim teacher
+3 Registrar | Enrolment officer | Admissions officer
+3 Timetabler | Daily organiser | Daily org
+3 Exams officer | Assessment coordinator
+3 Marketing manager | Communications officer | Community relations manager
+3 Development officer | Fundraising manager
+3 Archivist | School historian
+3 Instrumental music tutor | Guitar tutor | Drum tutor | Violin teacher
+3 Debating coach | Chess coach
+3 Robotics teacher | Coding teacher | Digital technologies teacher
+3 Agriculture teacher | Ag teacher | Farm assistant | School farm hand
+3 Woodwork teacher | Technology teacher | Design and technology teacher | Shop teacher | Metalwork teacher
+3 Food tech teacher | Home economics teacher | Hospitality teacher
+3 Religion teacher | Scripture teacher | Religious education teacher | SRE teacher | Ethics teacher
+3 Outdoor education teacher | Outdoor ed teacher | Camp leader
+3 Learning designer | Curriculum designer | Curriculum coordinator
+3 Therapy dog handler | School dog handler | Wellbeing dog handler
+3 Nurse aide | Health aide | Medical officer
+3 Social worker | Family liaison officer | Community liaison officer
+3 Attendance officer | Truancy officer
+3 Grounds manager | Facilities manager | Property manager
+3 Bus supervisor | Bus duty teacher | Playground duty teacher
+3 Laundry staff | Matron
+3 Executive principal | Head of school | Head of campus | Director
+3 Dean | Dean of students | Director of studies
+3 Chief executive | School board member | School council member | Governor | Board chair
+3 Inspector | School inspector | Education officer
+3 Photographer | School photographer
+3 Exam supervisor
+3 Interpreter | Auslan interpreter | Sign language interpreter
+6 Invigilator :: An invigilator is the person who supervises students while they sit an exam. The word comes from the Latin invigilare, to keep watch.
+x Student | Pupil | Kid :: they go to school, they don't work there (despite all the homework)
+x Parent | Mum | Dad :: name someone on the school staff

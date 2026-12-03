@@ -1,0 +1,51 @@
+id: video-game-genres
+text: Name a video game genre.
+category: culture
+flavor: Insert coin. Press start. The deep has one life left, and it has been saving it for you.
+rules: Any genre or common type of video game, by its usual name or abbreviation.
+---
+1 Shooter | First-person shooter | FPS | First person shooter | Shooting game | Shooters
+1 Racing | Racing game | Racer | Driving game | Kart racer | Racing games
+1 Platformer | Platform game | Platformers | Platform | Platformer game
+1 Role-playing game | RPG | Role playing game | Roleplaying | Role-playing
+1 Sports | Sports game | Sport game
+1 Puzzle | Puzzle game | Puzzles | Puzle
+1 Fighting | Fighting game | Beat 'em up | Beat em up | Brawler | Fighter
+1 Battle royale | Battle Royal | Battle royale game | BR
+1 Adventure | Adventure game | Action-adventure | Action adventure
+1 Horror | Survival horror | Horror game | Horor
+2 Sandbox | Open world | Open-world | Sandbox game
+2 Strategy | Strategy game | Real-time strategy | RTS | Turn-based strategy | TBS
+2 Simulation | Sim | Simulator | Simulation game | Life sim | Life simulation
+2 MMORPG | MMO | Massively multiplayer online | MMORPGs
+2 Third-person shooter | Third person shooter | TPS
+2 Action | Action game
+2 Survival | Survival game | Survival crafting
+2 Stealth | Stealth game
+2 Rhythm | Rhythm game | Music game | Dance game
+2 Party game | Party | Party games
+2 MOBA | Multiplayer online battle arena
+2 Roguelike | Roguelite | Rogue-like | Rogue-lite | Roguelikes
+2 Metroidvania | Metroid-vania
+2 Soulslike | Souls-like | Soulsborne
+2 Hack and slash | Hack 'n' slash | Hack n slash | Hack-and-slash
+2 Visual novel | Visual novels | VN
+2 Point-and-click | Point and click | Point & click | Point-and-click adventure
+2 Text adventure | Interactive fiction | Text-based
+2 Tower defence | Tower defense | TD
+2 City builder | City-building | City building game | Base building
+2 Farming | Farming sim | Farming game | Cosy game | Cozy game
+2 Card game | Deck-building | Deckbuilder | Collectible card game | CCG | Digital card game
+2 Arcade | Arcade game | Retro arcade
+2 Educational | Edutainment | Educational game
+2 Flight simulator | Flight sim | Flight simulation
+2 Shoot 'em up | Shmup | Shoot em up | Bullet hell | Shoot-em-up
+2 Mobile game | Mobile | Phone game | Casual | Casual game | Hyper-casual
+2 VR | Virtual reality | VR game | AR | Augmented reality
+2 Idle game | Idle | Clicker | Incremental | Clicker game
+2 Tactical shooter | Tactics | Tactical RPG | Tactics game | TRPG
+3+ JRPG / Japanese role-playing game | Action RPG / ARPG / Action role-playing | CRPG / Computer role-playing game | Dungeon crawler / Dungeon crawl | Looter shooter | Hero shooter | Arena shooter | Extraction shooter | Rail shooter / On-rails shooter | Light gun / Light gun shooter | Run and gun / Run-and-gun | Twin-stick shooter / Twin stick | Precision platformer | Puzzle platformer | 3D platformer / Collect-a-thon / Collectathon | Endless runner / Runner | Auto-runner | Kart racing / Kart racer | Sim racing | Arcade racing | Combat racing | Extreme sports | Skateboarding game | Snowboarding game | Golf game | Fishing game | Hunting game | Pinball / Video pinball | Sports management / Football manager / Management sim | Tycoon / Business sim / Tycoon game | God game | Grand strategy / 4X | Wargame / War game | Real-time tactics / RTT | Auto battler / Auto chess | Turn-based / Turn-based RPG | Tactical role-playing | Monster tamer / Monster collecting / Creature collector | Gacha / Gacha game | Life simulation / Social simulation | Dating sim / Dating simulation | Pet sim / Virtual pet | Colony sim / Colony simulation | Survival horror / Psychological horror | Walking simulator / Walking sim | Narrative game / Story-driven / Interactive story / Interactive drama | Choose your own adventure | Escape room / Escape game | Hidden object / Hidden object game | Match-three / Match 3 / Tile-matching | Falling block / Falling blocks | Word game | Trivia / Quiz game | Logic puzzle | Physics puzzle / Physics game | Sokoban | Maze game | Typing game | Brain training | Exergame / Fitness game | Karaoke game | Dance game / Dance mat | Music rhythm | Toys-to-life | Party brawler | Platform fighter | 2D fighter / 3D fighter | Arena fighter | Wrestling game | Boxing game | Character action / Spectacle fighter | Immersive sim | Stealth action | Open-world RPG | Western RPG / WRPG | Space sim / Space combat / Space trading | Vehicle simulation / Driving sim / Truck sim / Train sim | Farming simulator | Construction sim | Job simulator | Cooking game / Cooking sim | Crafting game | Voxel game / Block game | Sandbox survival | MMOFPS | MMORTS | Asynchronous multiplayer | Co-op / Cooperative / Couch co-op | PvP / Player versus player | PvE / Player versus environment | Social deduction | Battle arena | Asymmetric multiplayer / Asymmetrical | Augmented reality game / Location-based game | Alternate reality game / ARG | Browser game / Flash game / Web game | Indie game / Indie | AAA / Triple-A | Retro / Pixel art / 8-bit / 16-bit | Mascot platformer | Licensed game / Movie tie-in | Cinematic platformer | Boomer shooter / Retro shooter | Horde shooter / Wave shooter | Bullet heaven / Survivors-like / Survivor-like | Deckbuilding roguelike / Roguelike deckbuilder | Puzzle adventure | Graphic adventure | Cosy / Cozy | Wholesome game
+4+ Shmup vertical scroller / Vertical scroller / Vertically scrolling shooter | Horizontal scroller / Side-scroller / Side scroller | Isometric game | Top-down / Top-down shooter | Maze chase | Fixed shooter | Tube shooter | Multidirectional shooter | Scrolling beat 'em up | Belt-scroller | Breakout clone / Brick breaker | Pong clone | Snake game | Shovelware | Kusoge | Otome game | Danmaku | Musou / Warriors game | Monster Hunter-like / Hunting action | Nonogram / Picross | Sudoku game | MUD / Multi-user dungeon | Programming game | Factory game / Automation game | Hex wargame | Interactive movie / FMV / Full motion video | Mascot horror | Analog horror | Liminal horror
+x Nintendo | PlayStation | Xbox | Steam | Switch :: That is a console or a store, not a genre.
+x Minecraft | Fortnite | Mario | Zelda | Tetris :: That is a game, not a genre. What kind is it?
+6 Zachlike | Zach-like :: Puzzle games about building tiny machines or code, named after designer Zach Barth, whose studio made SpaceChem and Opus Magnum.

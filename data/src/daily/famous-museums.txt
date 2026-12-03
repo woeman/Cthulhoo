@@ -1,0 +1,316 @@
+id: famous-museums
+text: Name a famous museum or gallery.
+category: history
+flavor: Glass cases, hushed halls and labels in tiny print. After closing, the exhibits shift in their sleep.
+rules: Any real named museum, art gallery or public collection anywhere in the world, past or present.
+---
+1 Louvre | The Louvre | Musée du Louvre | Musee du Louvre | Louve | Lourve | Louvre Museum
+1 British Museum | The British Museum | British Musem | Brittish Museum
+1 Smithsonian | Smithsonian Institution | Smithsonian Museum | Smithsonion | Smithonian
+1 Natural History Museum | Natural History Museum London | NHM | Natural History Musuem
+1 Metropolitan Museum of Art | The Met | Met Museum | Metropolitan Museum | Met | The Metropolitan
+1 Australian Museum | Australian Museam
+1 Powerhouse Museum | Powerhouse | Museum of Applied Arts and Sciences | MAAS | Power House Museum
+1 Museum of Modern Art | MoMA | MOMA | Moma | Modern Art Museum
+1 Australian War Memorial | War Memorial | AWM | Australian War Memorial Canberra
+1 National Gallery | National Gallery London | National Galery
+2 Art Gallery of New South Wales | AGNSW | Art Gallery NSW | NSW Art Gallery | Art Gallery of NSW
+2 Museum of Contemporary Art Australia | MCA | Museum of Contemporary Art | MCA Sydney
+2 Australian National Maritime Museum | Maritime Museum | National Maritime Museum Sydney | ANMM
+2 Hyde Park Barracks Museum | Hyde Park Barracks
+3 Museum of Sydney | Museum of Sydney site of First Government House
+3 Chau Chak Wing Museum | Chau Chak Wing | Nicholson Museum
+2 National Gallery of Victoria | NGV | NGV International | National Gallery Victoria
+2 Melbourne Museum | Melb Museum
+2 Scienceworks | Science Works
+3 Immigration Museum | Melbourne Immigration Museum
+2 ACMI | Australian Centre for the Moving Image
+2 Shrine of Remembrance
+2 Queensland Museum | QLD Museum
+2 Queensland Art Gallery | QAGOMA | Gallery of Modern Art | GOMA | Queensland Gallery of Modern Art
+2 South Australian Museum | SA Museum
+3 Art Gallery of South Australia | AGSA
+2 Western Australian Museum | WA Museum | WA Museum Boola Bardip | Boola Bardip
+3 Art Gallery of Western Australia | AGWA
+2 MONA | Museum of Old and New Art | Mona Hobart | Museum of Old & New Art
+3 Tasmanian Museum and Art Gallery | TMAG
+2 National Museum of Australia | NMA | National Museum Canberra
+2 National Gallery of Australia | NGA | National Gallery Canberra
+3 National Portrait Gallery Australia | National Portrait Gallery Canberra
+2 Questacon | National Science and Technology Centre
+2 Old Parliament House | Museum of Australian Democracy | MoAD
+3 Museum and Art Gallery of the Northern Territory | MAGNT
+2 Te Papa | Te Papa Tongarewa | Museum of New Zealand | Te Papa Museum
+2 Auckland Museum | Auckland War Memorial Museum | Tāmaki Paenga Hira
+2 Tate Modern | Tate | Tate Britain | Tate Gallery | Tate Liverpool | Tate St Ives
+2 Victoria and Albert Museum | V&A | V and A | Victoria & Albert Museum | Victoria and Albert
+2 Science Museum | Science Museum London
+2 Imperial War Museum | IWM | Imperial War Museums
+2 National Portrait Gallery | NPG | National Portrait Gallery London
+2 Madame Tussauds | Madame Tussaud's | Tussauds | Madam Tussauds | Madame Tusauds
+2 Museum of London | London Museum
+2 Royal Observatory Greenwich | Royal Observatory | Greenwich Observatory
+3 National Maritime Museum | National Maritime Museum Greenwich
+2 Ashmolean Museum | Ashmolean | Ashmolian
+3 Fitzwilliam Museum | Fitzwilliam
+3 Pitt Rivers Museum | Pitt Rivers
+3 National Museum of Scotland | Scottish National Museum
+3 Kelvingrove Art Gallery and Museum | Kelvingrove | Kelvingrove Museum
+2 Museo del Prado | Prado | Prado Museum | El Prado | The Prado
+3 Reina Sofía | Reina Sofia | Museo Reina Sofía | Museo Reina Sofia
+2 Guggenheim Museum | Guggenheim | Guggenheim Bilbao | Guggenheim New York | Guggenhiem | Solomon R Guggenheim Museum
+2 Musée d'Orsay | Musee d'Orsay | Orsay | Orsay Museum | d'Orsay
+2 Centre Pompidou | Pompidou Centre | Pompidou | Beaubourg | Pompidou Center
+3 Musée Rodin | Musee Rodin | Rodin Museum
+3 Musée de l'Orangerie | Orangerie | Musee de l'Orangerie
+3 Musée Picasso | Picasso Museum | Museu Picasso | Musee Picasso
+2 Uffizi | Uffizi Gallery | Galleria degli Uffizi | Uffizzi | Ufizzi
+2 Galleria dell'Accademia | Accademia Gallery
+2 Vatican Museums | Vatican Museum | Musei Vaticani | Sistine Chapel museum
+2 Borghese Gallery | Galleria Borghese | Borghese
+3 Capitoline Museums | Capitoline Museum | Musei Capitolini
+2 Egyptian Museum | Egyptian Museum Cairo | Cairo Museum | Museum of Egyptian Antiquities
+2 Grand Egyptian Museum | GEM | Grand Egyptian Musuem
+2 Rijksmuseum | Rijks Museum | Ryksmuseum | Rijksmusem
+2 Van Gogh Museum | Van Gogh Museam | Vincent van Gogh Museum
+2 Anne Frank House | Anne Frank Huis | Anne Frank Museum
+3 Mauritshuis | Mauritshuis museum
+2 Pergamon Museum | Pergamonmuseum
+3 Museum Island | Museumsinsel
+3 Neues Museum
+2 Deutsches Museum | Deutsche Museum
+3 Kunsthistorisches Museum | Kunsthistorisches | KHM
+3 Albertina | Albertina Museum
+3 Belvedere | Belvedere Museum | Upper Belvedere
+2 Hermitage Museum | Hermitage | State Hermitage | Hermitage St Petersburg | Ermitazh
+3 Pushkin Museum | Pushkin State Museum of Fine Arts
+3 Tretyakov Gallery | Tretyakov | Tretiakov Gallery
+2 Acropolis Museum | Acropolis Museam
+3 National Archaeological Museum Athens | National Archaeological Museum
+2 Topkapı Palace | Topkapi Palace | Topkapi | Topkapı | Topkapi Museum
+2 Hagia Sophia | Ayasofya | Aya Sofya | Haghia Sophia
+2 Vasa Museum | Vasamuseet
+3 Nobel Prize Museum | Nobel Museum
+3 Viking Ship Museum | Vikingskipshuset
+3 Munch Museum | MUNCH | Munchmuseet
+3 Fram Museum | Frammuseet
+3 Kon-Tiki Museum | Kon Tiki Museum
+3 Louisiana Museum of Modern Art | Louisiana Museum
+3 National Museum of Denmark | Nationalmuseet
+3 Ny Carlsberg Glyptotek | Glyptotek
+3 Kiasma | Kiasma Museum
+3 Ateneum | Ateneum Art Museum
+3 Musée de l'Homme | Musee de l'Homme
+3 Musée des Arts et Métiers | Arts et Metiers
+2 Louvre Abu Dhabi | Louvre AD
+3 Museum of Islamic Art | MIA Doha | Museum of Islamic Art Doha
+3 National Museum of Qatar | Qatar National Museum
+2 Museum of the Future | Museum of Future Dubai
+3 Israel Museum | Israel Museum Jerusalem
+3 Yad Vashem | Yad Vashem museum
+3 National Palace Museum | Palace Museum Taipei | National Palace Museum Taipei
+2 Palace Museum | Forbidden City museum | Palace Museum Beijing
+3 National Museum of China | China National Museum
+3 Shanghai Museum | Shanghai Musuem
+3 M+ | M Plus | M+ Hong Kong
+2 Tokyo National Museum | Tokyo Museum | TNM
+2 Ghibli Museum | Studio Ghibli Museum
+2 Hiroshima Peace Memorial Museum | Hiroshima Peace Museum | Peace Memorial Museum
+3 TeamLab Borderless | teamLab | Team Lab | teamLab Planets
+3 National Museum of Korea | Korea National Museum
+3 National Museum Singapore | National Museum of Singapore
+3 ArtScience Museum | Art Science Museum
+3 Asian Civilisations Museum | ACM Singapore
+3 National Gallery Singapore | National Gallery of Singapore
+3 Indian Museum | Indian Museum Kolkata
+3 Chhatrapati Shivaji Maharaj Vastu Sangrahalaya | Prince of Wales Museum | CSMVS
+3 Victoria Memorial | Victoria Memorial Kolkata
+3 National Museum New Delhi | National Museum India
+3 Zeitz MOCAA | Zeitz Museum | Museum of Contemporary Art Africa
+2 Apartheid Museum | Apartheid Museum Johannesburg
+2 Robben Island Museum | Robben Island
+3 Museum of Black Civilisations | Musée des Civilisations noires | Museum of Black Civilizations
+2 National Museum of Anthropology | Museo Nacional de Antropología | Museo Nacional de Antropologia | Anthropology Museum Mexico City
+2 Frida Kahlo Museum | Casa Azul | Museo Frida Kahlo
+3 Museo Soumaya | Soumaya
+3 Museo Larco | Larco Museum | Larco
+3 MALBA | Museo de Arte Latinoamericano de Buenos Aires
+3 Museu do Amanhã | Museu do Amanha | Museum of Tomorrow
+3 MASP | São Paulo Museum of Art | Sao Paulo Museum of Art
+3 Inhotim | Instituto Inhotim
+3 Museum of Fine Arts Boston | MFA Boston | Museum of Fine Arts
+2 Art Institute of Chicago | Art Institute | AIC
+2 Field Museum | Field Museum of Natural History | The Field
+3 Museum of Science and Industry | MSI Chicago
+2 American Museum of Natural History | AMNH | Natural History Museum New York | Museum of Natural History
+3 Whitney Museum | The Whitney | Whitney Museum of American Art
+3 Frick Collection | The Frick | Frick
+3 Cooper Hewitt | Cooper-Hewitt | Cooper Hewitt Smithsonian Design Museum
+3 Intrepid Sea, Air & Space Museum | Intrepid Museum | Intrepid
+2 9/11 Memorial and Museum | 9/11 Museum | National September 11 Memorial & Museum
+2 Ellis Island | Ellis Island Museum | Ellis Island Immigration Museum
+2 National Air and Space Museum | Air and Space Museum | Air & Space Museum | NASM
+3 National Museum of American History | American History Museum
+3 National Museum of Natural History | Smithsonian Natural History
+3 National Museum of African American History and Culture | NMAAHC | African American Museum
+3 National Gallery of Art | NGA Washington | National Gallery Washington
+2 Holocaust Memorial Museum | United States Holocaust Memorial Museum | USHMM
+2 Getty Center | Getty | Getty Museum | J Paul Getty Museum | Getty Villa
+3 LACMA | Los Angeles County Museum of Art
+3 The Broad | Broad Museum
+3 SFMOMA | San Francisco Museum of Modern Art
+3 Exploratorium | Exploritorium
+3 California Academy of Sciences | Cal Academy
+3 Philadelphia Museum of Art | Philly Art Museum
+3 Franklin Institute | Franklin Institute Philadelphia
+3 Henry Ford Museum | The Henry Ford | Greenfield Village
+3 Rock and Roll Hall of Fame | Rock Hall | Rock & Roll Hall of Fame
+3 Baseball Hall of Fame | National Baseball Hall of Fame | Cooperstown
+2 Kennedy Space Center | KSC Visitor Complex | Kennedy Space Centre
+3 Space Center Houston | Johnson Space Center | Houston Space Center
+2 Royal Ontario Museum | ROM | Royal Ontario
+3 Canadian Museum of History | Museum of Civilization | Canadian Museum of Civilization
+3 Art Gallery of Ontario | AGO
+2 Royal Tyrrell Museum | Tyrrell Museum | Royal Tyrell Museum
+3 Canadian Museum for Human Rights | CMHR
+3 Penrith Regional Gallery | Penrith Regional Gallery
+3 Australian Centre for Contemporary Art | ACCA
+3 Heide Museum of Modern Art | Heide
+3 Bendigo Art Gallery | Bendigo Gallery
+3 Sovereign Hill | Sovereign Hill Ballarat
+3 Old Melbourne Gaol | Melbourne Gaol
+3 Port Arthur Historic Site | Port Arthur museum
+3 Fremantle Prison | Fremantle Gaol
+3 Shipwreck Galleries | WA Shipwreck Museum | Shipwrecks Museum Fremantle
+3 Sydney Jewish Museum | Jewish Museum Sydney
+3 Susannah Place Museum | Susannah Place
+3 Elizabeth Bay House | Elizabeth Bay House museum
+3 Vaucluse House | Vaucluse House museum
+3 Justice and Police Museum | Police Museum Sydney
+3 Brett Whiteley Studio | Whiteley Studio
+3 White Rabbit Gallery | White Rabbit
+3 National Motor Racing Museum | Bathurst motor museum
+3 Australian Stockman's Hall of Fame | Stockmans Hall of Fame | Stockman's Hall of Fame
+3 Qantas Founders Museum | Qantas Museum
+3 Australian Age of Dinosaurs | Age of Dinosaurs Winton
+3 Australian Fossil and Mineral Museum | Fossil and Mineral Museum Bathurst
+3 Canterbury Museum | Canterbury Museum Christchurch
+3 Otago Museum
+3 Museum of Transport and Technology | MOTAT
+3 Hunterian Museum | Hunterian
+3 Horniman Museum | Horniman
+3 Sir John Soane's Museum | Soane Museum | John Soane Museum
+3 Wallace Collection
+3 Courtauld Gallery | Courtauld
+3 Saatchi Gallery | Saatchi
+3 Serpentine Galleries | Serpentine Gallery
+3 Churchill War Rooms | Cabinet War Rooms
+3 HMS Belfast | Belfast ship museum
+3 Titanic Belfast | Titanic Museum Belfast
+3 National Railway Museum | NRM York | Railway Museum York
+3 Jorvik Viking Centre | Jorvik | Yorvik
+3 Royal Armouries | Royal Armouries Museum
+3 Beamish | Beamish Museum
+3 Ironbridge Gorge Museums | Ironbridge
+3 Bletchley Park | Bletchley Park museum
+3 Eden Project
+3 National Museum Cardiff | National Museum Wales | Amgueddfa Cymru
+3 St Fagans | St Fagans National Museum of History
+3 Chester Beatty | Chester Beatty Library
+3 EPIC The Irish Emigration Museum | EPIC Museum
+3 Musée de Cluny | Cluny Museum | Musee de Cluny
+3 Musée Marmottan Monet | Marmottan | Musee Marmottan
+3 Musée Grévin | Grevin Museum | Musee Grevin
+3 Musée des Confluences | Confluences
+3 Fondation Louis Vuitton | Louis Vuitton Foundation
+3 Palais de Tokyo | Palais de Tokyo
+3 Bargello | Museo Nazionale del Bargello
+3 Pitti Palace | Palazzo Pitti
+3 Doge's Palace | Palazzo Ducale | Doges Palace
+3 Peggy Guggenheim Collection | Peggy Guggenheim
+3 Egyptian Museum of Turin | Museo Egizio | Turin Egyptian Museum
+3 Naples National Archaeological Museum | MANN | Museo Archeologico Nazionale di Napoli
+3 Pinacoteca di Brera | Brera | Brera Gallery
+3 Museo Thyssen-Bornemisza | Thyssen | Thyssen-Bornemisza
+3 Dalí Theatre-Museum | Dali Museum | Teatre-Museu Dalí | Dali Theatre Museum
+3 Fundació Joan Miró | Miro Foundation | Joan Miro Museum
+3 Gulbenkian Museum | Calouste Gulbenkian Museum | Gulbenkian
+3 National Tile Museum | Museu Nacional do Azulejo | Azulejo Museum
+3 Alte Pinakothek | Pinakothek | Neue Pinakothek | Pinakothek der Moderne
+3 Mercedes-Benz Museum | Mercedes Museum
+3 Porsche Museum | Porsche Museum Stuttgart
+3 BMW Museum | BMW Welt
+3 Zwinger | Dresden Zwinger | Old Masters Picture Gallery
+3 Green Vault | Grünes Gewölbe | Grunes Gewolbe
+3 Jewish Museum Berlin | Jüdisches Museum Berlin
+3 DDR Museum | GDR Museum
+3 Checkpoint Charlie Museum | Mauermuseum | Wall Museum
+3 Museum Ludwig | Ludwig Museum
+3 Kunsthaus Zürich | Kunsthaus Zurich
+3 Fondation Beyeler | Beyeler
+3 Olympic Museum | Olympic Museum Lausanne
+3 Museum of Broken Relationships | Broken Relationships Museum
+3 Mucha Museum
+3 National Museum Prague | Národní muzeum | Narodni muzeum
+3 Hungarian National Museum | Magyar Nemzeti Múzeum
+3 House of Terror | Terror Háza | Terror Haza
+3 Wieliczka Salt Mine | Wieliczka
+3 POLIN Museum | POLIN | Museum of the History of Polish Jews
+3 Auschwitz-Birkenau Memorial and Museum | Auschwitz Museum | Auschwitz Memorial
+3 Kremlin Armoury | Armoury Chamber | Kremlin Armory
+3 Fabergé Museum | Faberge Museum
+3 Benaki Museum | Benaki
+3 Heraklion Archaeological Museum | Heraklion Museum
+3 Delphi Archaeological Museum | Delphi Museum
+3 Istanbul Archaeology Museums | Istanbul Archaeological Museum
+3 Museum of Anatolian Civilizations | Anatolian Civilisations Museum
+3 Bardo National Museum | Bardo Museum | Bardo
+3 National Museum of Iran | Iran Bastan Museum
+3 Iraq Museum | National Museum of Iraq | Baghdad Museum
+3 Jordan Museum | Jordan Museum Amman
+3 Petrie Museum | Petrie Museum of Egyptian Archaeology
+3 Mori Art Museum | Mori Museum
+3 Edo-Tokyo Museum | Edo Tokyo Museum
+3 Miraikan | National Museum of Emerging Science and Innovation
+3 Cup Noodles Museum | CupNoodles Museum | Cup Noodle Museum
+3 Kyoto National Museum | Kyoto Museum
+3 Chichu Art Museum | Chichu | Benesse House
+3 Leeum | Leeum Samsung Museum of Art
+3 Terracotta Warriors Museum | Emperor Qinshihuang's Mausoleum Site Museum
+3 Hong Kong Palace Museum | HK Palace Museum
+3 Hong Kong Museum of History
+3 Vietnam Museum of Ethnology | Museum of Ethnology Hanoi
+3 War Remnants Museum | War Remnants Museum Saigon
+3 Jim Thompson House | Jim Thompson Museum
+3 Islamic Arts Museum Malaysia | IAMM
+3 Salar Jung Museum | Salar Jung
+3 Calico Museum of Textiles | Calico Museum
+3 Sabarmati Ashram | Gandhi Ashram
+3 National Museum of Kenya | Nairobi National Museum
+3 Ditsong Museum | Transvaal Museum | Ditsong National Museum of Natural History
+3 Iziko South African Museum | Iziko
+3 Museum of Fine Arts Houston | MFAH
+3 Crystal Bridges | Crystal Bridges Museum
+3 Barnes Foundation
+3 Norton Simon Museum | Norton Simon
+3 Huntington Library | The Huntington
+3 Petersen Automotive Museum | Petersen
+3 Computer History Museum | CHM
+3 Corning Museum of Glass | Corning
+3 Mütter Museum | Mutter Museum
+3 International Spy Museum | Spy Museum
+3 National WWII Museum | WWII Museum New Orleans | National World War II Museum
+3 Country Music Hall of Fame | Country Music Museum
+3 Graceland | Graceland museum
+3 Museum of Pop Culture | MoPOP | EMP Museum
+3 Musée des beaux-arts de Montréal | Montreal Museum of Fine Arts | MMFA
+3 Canadian War Museum | War Museum Ottawa
+3 National Gallery of Canada | Gallery of Canada
+3 Museum of Anthropology UBC | UBC Museum of Anthropology | MOA Vancouver
+3 Museo Nacional de Bellas Artes | Bellas Artes Buenos Aires | MNBA
+3 Museo de Oro | Gold Museum | Museo del Oro | Museo del Oro Bogota
+3 Museo Botero | Botero Museum
+6 Museum of Bad Art | MOBA :: A small Massachusetts collection founded in 1994 devoted to art "too bad to be ignored". It began with a painting rescued from a kerbside rubbish pile.
+x Museum | Gallery | Art gallery | Exhibition | Library :: Which one? The deep wants a museum with a name.
+x Night at the Museum | Jurassic Park | Hogwarts :: A museum from a story, not a real one.
+x Mona Lisa | Venus de Milo | Rosetta Stone | The Thinker :: A famous piece in a museum. Which museum holds it?

@@ -1,0 +1,92 @@
+id: ship-crew-jobs
+text: Name a job or rank on a ship.
+category: misc
+flavor: Every hand has a post when the hull groans. Down here, the crew list never gets any shorter.
+rules: Any job, rank or role held by crew on a ship, past or present, naval, merchant, cruise or fishing.
+---
+1 Captain | Capt | Skipper | Ship's captain | Sea captain | Captian | Capitan
+1 Sailor | Seaman | Seamen | Mariner | Seafarer | Sailer | Saylor
+1 Deckhand | Deck hand | Deckie | Deck crew | Deckhands
+1 First mate | Mate | First officer | Chief mate | Chief officer | 1st mate
+1 Navigator | Navigater | Ship's navigator
+1 Cook | Ship's cook | Galley cook | Chef | Cookie
+1 Engineer | Ship's engineer | Marine engineer | Engineer officer
+2 Bosun | Boatswain | Bo'sun | Bosn | Bos'n | Bosun's mate | Boatswain's mate
+2 Helmsman | Helmswoman | Steersman | Helmsperson | Coxswain | Cox
+2 Lookout | Look-out | Watchman | Crow's nest lookout
+2 Second mate | Second officer | 2nd mate
+2 Third mate | Third officer | 3rd mate
+2 Chief engineer | Chief | Chief engineer officer
+2 Purser | Pursar | Purser's office
+2 Steward | Stewardess | Cabin steward | Cabin crew | Cabin attendant
+2 Admiral | Rear admiral | Vice admiral | Fleet admiral | Admirall
+2 Commodore
+2 Commander | Lieutenant commander
+2 Lieutenant | Leftenant | Lootenant | Lieutenent | Sub-lieutenant | Sublieutenant
+2 Midshipman | Middy | Midshipmen
+2 Able seaman | AB | Able-bodied seaman | Ordinary seaman | OS | Rating
+2 Cabin boy | Ship's boy | Cabin girl
+2 Ship's doctor | Surgeon | Doctor | Medic | Ship's surgeon | Ship's nurse
+2 Radio operator | Radioman | Sparks | Wireless operator | Radio officer
+2 Quartermaster | Quarter master
+2 Pilot | Harbour pilot | Harbor pilot | Maritime pilot | Marine pilot
+2 Cruise director | Entertainment director
+2 Chaplain | Ship's chaplain | Padre
+2 Fisherman | Fisher | Fishermen | Trawlerman | Deckhand fisher
+2 Gunner | Master gunner | Gun captain | Gunner's mate
+2 Marine | Royal Marine | Ship's marine
+2 Oiler | Greaser | Wiper | Motorman
+2 Stoker | Fireman | Coal trimmer | Trimmer
+2 Carpenter | Ship's carpenter | Shipwright
+2 Master | Master mariner | Ship master | Shipmaster
+2 Officer of the watch | Watch officer | Officer on watch | OOW
+2 Galley hand | Kitchen hand | Mess hand | Messman
+3 Cabin crew manager | Hotel director | Hotel manager
+3 Bartender | Barman | Bar staff | Bartendor
+3 Waiter | Waitress | Waiting staff | Server
+3 Housekeeper | Room steward | Room attendant
+3 Lifeguard | Pool attendant
+3 Entertainer | Performer | Singer | Dancer
+3 Croupier | Casino dealer
+3 Electrician | Electro-technical officer | ETO | Electrical officer
+3 Rigger | Topman | Topmen | Yardman
+3 Sailmaker | Sail maker
+3 Cooper | Barrel maker
+3 Powder monkey | Powder boy
+3 Master-at-arms | Master at arms | Ship's police | Security officer | Ship's security
+3 Ship's clerk | Clerk | Writer
+3 Yeoman | Signalman | Signaller | Signaler | Yeoman of signals
+3 Sonar operator | Sonar technician | Sonarman
+3 Radar operator | Radar plotter
+3 Executive officer | XO | Second in command | Exec
+3 Chief petty officer | Petty officer | CPO | PO | Warrant officer
+3 Ensign
+3 Leading seaman | Leading hand
+3 Second engineer | Third engineer | Fourth engineer | Junior engineer
+3 Pumpman | Pump man
+3 Fitter | Mechanic | Engine fitter
+3 Cadet | Deck cadet | Engine cadet | Apprentice
+3 Stevedore | Docker | Longshoreman | Wharfie | Dock worker
+3 Harpooner | Harpoonist | Whaler
+3 Surgeon's mate
+3 Chief steward | Head steward | Second steward
+3 Dive master | Divemaster | Diver | Ship's diver
+3 Crane operator | Crane driver | Winchman | Winch operator
+3 Supercargo | Super cargo
+3 Lamp trimmer | Lamp trimmer and storekeeper | Storekeeper
+3 Sea cook | Ship's baker | Baker
+3 Captain's steward | Captain's tiger | Tiger
+3 Cabin purser | Assistant purser
+3 Hydrographer | Surveyor
+3 Marine biologist | Ship's scientist | Research scientist
+3 Ice pilot | Ice master
+3 Fishing master | Skipper fisher
+3 Mess cook | Mess attendant
+3 Deck boy | Deck girl
+4 Lascar | Lascars
+4 Sailing master
+4 Coxswain's mate
+6 Loblolly boy :: The loblolly boy was a surgeon's assistant on old Royal Navy ships, named after the thick porridge he served to sick sailors.
+3~ Pirate | Buccaneer | Privateer :: Pirates did crew ships, if not quite on the right side of the law. We will let it sail.
+x Mermaid | Siren :: myths, not crew
+x Passenger | Tourist :: they ride the ship but work no post on it

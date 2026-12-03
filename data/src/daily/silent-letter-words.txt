@@ -1,0 +1,314 @@
+id: silent-letter-words
+text: Name an English word with a silent letter in it.
+category: language
+flavor: Some letters sit in a word and never make a sound, like the drowned. You know they are there.
+rules: Any ordinary English word with a letter you write but do not say, like the k in knee. Plurals and other forms count.
+---
+1 Knife | Knives | Knifes
+1 Knee | Knees | Kneel | Kneeling | Knelt
+1 Know | Knows | Knew | Known | Knowing | Knowledge | Knowlege
+1 Knock | Knocks | Knocked | Knocking | Knocker
+1 Write | Writes | Writing | Written | Wrote | Writer
+1 Lamb | Lambs
+1 Thumb | Thumbs
+1 Comb | Combs | Combing
+1 Climb | Climbs | Climbing | Climber | Climbed
+1 Island | Islands | Iland
+1 Listen | Listens | Listening | Listened | Lisen
+1 Hour | Hours | Hourly
+1 Honest | Honesty | Honestly
+1 Ghost | Ghosts | Ghostly
+1 Castle | Castles | Casle
+1 Wednesday | Wensday | Wedensday | Wendsday
+2 Knight | Knights
+2 Knot | Knots | Knotted
+2 Knit | Knits | Knitting | Knitted
+2 Knuckle | Knuckles
+2 Knob | Knobs
+2 Knack
+2 Knapsack | Knapsacks
+2 Knead | Kneads | Kneading
+2 Wrist | Wrists
+2 Wrong | Wrongs
+2 Wrap | Wraps | Wrapping | Wrapped | Wrapper
+2 Wreck | Wrecks | Wreckage
+2 Wren | Wrens
+2 Wrestle | Wrestling | Wrestler
+2 Wriggle | Wriggles | Wriggling
+2 Wrinkle | Wrinkles | Wrinkly
+2 Wreath | Wreaths
+2 Sword | Swords
+2 Answer | Answers | Answered | Anser
+2 Two
+2+ Who / Whom / Whose | Whole / Wholly
+2 Bomb | Bombs
+2 Crumb | Crumbs
+2 Dumb
+2 Numb
+2 Plumber | Plumbing | Plumb | Plumbers
+2 Tomb | Tombs | Tombstone
+2 Womb
+2 Limb | Limbs
+2 Debt | Debts
+2 Doubt | Doubts | Doubtful
+2 Subtle | Subtlety
+2 Gnome | Gnomes
+2 Gnaw | Gnaws | Gnawing | Gnawed
+2 Gnat | Gnats
+2+ Sign / Signs / Signpost | Design | Resign | Assign
+2 Foreign | Foreigner
+2 Reign | Reigns
+2 Campaign | Campaigns
+2 Champagne
+2 Psychology | Psychologist | Psychic | Psycho | Psychiatrist | Psyche
+2 Pneumonia
+2 Psalm | Psalms
+2+ Pterodactyl / Pterodactyls | Pteranodon
+2 Receipt | Receipts | Reciept
+2 Hymn | Hymns
+2 Autumn
+2 Column | Columns
+2 Solemn
+2+ Damn | Condemn
+2 Calm | Calmly
+2 Palm | Palms
+2 Half | Halves
+2 Calf | Calves
+2 Talk | Talks | Talking | Talked
+2 Walk | Walks | Walking | Walked
+2 Chalk
+2 Stalk | Stalks
+2 Yolk | Yolks
+2 Folk | Folks
+2 Salmon
+2+ Could | Would | Should
+2+ Light / Lights | Night | Right | Fight | Bright | Might | Sight | Tight | Flight
+2 Daughter | Daughters
+2+ Eight | Weight | Height | Freight | Neighbour / Neighbor
+2+ Through | Though | Thought | Bought | Caught | Taught | Brought | Fought
+2+ High | Thigh | Sigh
+2 Honour | Honor | Honourable | Honorable
+2 Heir | Heiress
+2+ Exhaust / Exhausted | Exhibit / Exhibition
+2+ Ghastly | Ghetto | Gherkin | Ghoul
+2+ Rhyme / Rhymes | Rhythm | Rhino | Rhinoceros | Rhubarb
+2+ What | When | Where | Why | Which | While | White | Whale | Wheel | Whisper | Wheat
+2 Christmas
+2 Fasten | Fastened
+2 Often
+2 Soften
+2 Whistle | Whistles
+2 Thistle | Thistles
+2 Bristle | Bristles
+2+ Hustle | Bustle
+2 Mortgage | Mortgages
+2 Scissors
+2+ Science / Scientist | Scene | Scent
+2 Muscle | Muscles
+2+ Ascend | Descend | Fascinate | Fascinating
+2+ Guess | Guest | Guitar | Guard | Guide | Guilty | Build | Biscuit
+2 Tongue | Tongues
+2+ League | Colleague | Vague | Plague | Rogue | Vogue | Catalogue | Dialogue
+2+ Aisle | Isle
+2 Debris
+2 Ballet
+2 Buffet
+2 Depot
+2 Bouquet
+2 Rapport
+2 Corps
+2 Wrangle
+3 Hedge | Bridge | Badge | Edge | Fridge | Judge | Ledge | Dodge
+3 Match | Watch | Catch | Kitchen | Witch | Itch | Scratch | Fetch | Butcher
+2 Cupboard | Cupboards
+2 Raspberry | Raspberries
+2+ Handsome | Handkerchief | Sandwich | Grandma | Grandpa | Grandson | Granddaughter
+6 Ptarmigan | Ptarmigans :: The silent p was added in the 1600s by writers who wrongly guessed the Gaelic name, tarmachan, came from Greek.
+2 Mnemonic
+2 Indict | Indictment
+2 Victuals
+3 Knell
+3 Knave
+3 Knoll
+3 Knickers | Knickerbockers
+3 Gnu | Gnus
+3 Gnocchi
+3 Gnarled | Gnarly
+3 Gnash | Gnashing
+3 Gnostic
+3 Wrath
+3 Wry
+3 Wrought | Wrought iron
+3 Wrung
+3 Writhe
+3 Wrack
+3+ Playwright | Wheelwright | Shipwright
+3 Answerable
+3 Sovereign | Sovereignty
+3 Benign
+3 Malign
+3 Cologne
+3 Feign
+3 Phlegm
+3 Paradigm
+3 Diaphragm
+3 Align | Alignment
+3 Lasagne | Lasagna
+3 Bologna
+3 Poignant
+3 Hasten
+3 Glisten | Glistening
+3 Christen | Christening
+3 Moisten
+3 Mistletoe
+3+ Apostle | Epistle
+3 Jostle
+3 Nestle | Nestled
+3 Rustle
+3 Bustling
+3 Pestle
+3 Crescent
+3 Abscess
+3 Isthmus
+3 Asthma | Asthmatic
+3 Psoriasis
+3 Pseudonym | Pseudo
+3 Ptolemy
+3 Pneumatic
+3 Coup
+3 Faux
+3 Rendezvous
+3 Chassis
+3 Hors d'oeuvre | Hors d'oeuvres
+3 Gourmet
+3 Beret
+3 Chalet
+3 Croquet
+3 Ricochet
+3 Valet
+3 Silhouette
+3 Rhetoric | Rhetorical
+3 Rhapsody
+3 Rheumatism
+3 Rhododendron
+3 Rhombus
+3 Myrrh
+3 Catarrh
+3 Haemorrhage | Hemorrhage
+3 Diarrhoea | Diarrhea
+3 Herb | Herbs
+3 Hourglass
+3 Honorary
+3 Vehicle
+3 Shepherd | Shepherds
+3 Annihilate
+3 Khaki
+3 Exhilarating | Exhilarate
+3 Vehement
+3 Thyme
+3 Thames
+3 Thomas
+3+ Plough | Bough | Dough | Drought
+3 Neighbourhood
+3 Straight | Straighten
+3 Sleigh
+3 Weigh | Weighs
+3 Naughty
+3 Slaughter
+3 Ought
+3 Ghoulish
+3 Spaghetti
+3 Ghana
+3 Whey
+3 Whelk | Whelks
+3 Whim
+3 Whimsical
+3 Whip
+3 Whiff
+3 Whine
+3 Whirl
+3 Almond | Almonds
+3 Balm | Lip balm
+3 Psalmist
+3 Embalm
+3 Qualm
+3 Alms
+3 Caulk
+3 Baulk | Balk
+3 Folklore
+3 Behalf
+3 Calve
+3 Halfway
+3 Lincoln
+3 Viscount
+3 Indebted
+3 Doubtless
+3 Subtly
+3 Succumb
+3 Jamb | Door jamb
+3 Aplomb
+3 Dumbbell
+3 Numbskull
+3 Solemnly
+3 Damned
+3 Limn
+3 Clapboard
+3 Blackguard
+3 Gauge
+3 Guarantee
+3 Guerrilla
+3 Guillotine
+3 Guinea pig | Guinea
+3 Guild
+3 Disguise
+3 Baguette
+3 Boutique
+3+ Antique | Unique | Technique | Physique | Cheque | Plaque | Mosque | Opaque | Grotesque | Picturesque
+3 Mosquito
+3 Bisque
+3 Conquer
+3 Liquor
+3 Debut
+3 Corpuscle
+3 Science-fiction
+3 Scythe
+3 Scimitar
+3 Scenery
+3 Discipline
+3 Fluorescent
+3 Adolescent
+3 Ascent
+3 Descent
+3 Obscene
+3 Jeopardy
+3 Leopard
+3 Business
+3 February
+3 Parliament
+3+ Choir | Chorus | Choreography | Chord | Chaos | Character | Chemist / Chemistry | Christ | Chrome | Chronic | Ache | Anchor | Echo | Mechanic | Orchestra | School | Stomach | Technology
+3 Ptomaine
+4 Gneiss
+4 Knout
+4 Pharaoh
+4 Yacht | Yachts
+4+ Czar | Tsar
+4 Tsunami
+4 Bourgeois
+4 Draught | Draughts
+4 Comptroller
+4 Victualler
+4 Psittacosis
+4 Wright
+4+ Worcestershire | Worcester | Leicester | Gloucester | Woolwich | Greenwich | Norwich
+4 Edinburgh
+4 Arkansas
+4 Illinois
+4 Connecticut
+5 Ptisan
+5 Ctenophore
+5 Mnemosyne
+5 Gnomon
+5 Pneumatology
+5 Phthalate | Phthalates
+x Cat | Dog | Sun :: Every letter in that word is spoken; there is no silent letter.
+x Silent | Letter | Quiet :: That is a word about silence, but each letter in it is spoken.

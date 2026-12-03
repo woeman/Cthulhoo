@@ -1,0 +1,92 @@
+id: restaurant-jobs
+text: Name a job in a restaurant, cafe or commercial kitchen.
+category: food
+flavor: Orders up, plates out, and the kitchen roars. Something hungry waits for a table far below.
+rules: Any job done by staff in a restaurant, cafe, bar or professional kitchen, front of house or back.
+---
+1 Chef | Cheff | Shef | Cook
+1 Waiter | Waitress | Waiting staff | Waitstaff | Wait staff | Server | Waitor | Wayter
+1 Head chef | Executive chef | Chef de cuisine | Exec chef | Head cook
+1 Dishwasher | Dish washer | Dishie | Dishpig | Dish pig | Pot washer | Plongeur | Kitchen porter | KP
+1 Barista | Baristas | Barrista | Coffee maker
+1 Manager | Restaurant manager | Cafe manager | Café manager | General manager | GM
+1 Bartender | Barman | Barmaid | Bar staff | Barkeep | Bartendor | Mixologist | Cocktail maker
+2 Sous chef | Sous-chef | Sue chef | Soo chef | Second chef
+2 Kitchen hand | Kitchenhand | Kitchen assistant
+2 Host | Hostess | Greeter | Front desk
+2 Maître d' | Maitre d | Maitre de | Maître d'hôtel | Maitre d'hotel | Head waiter | Mater d
+2 Sommelier | Wine waiter | Somm | Somelier | Sommalier | Sommelier's assistant
+2 Pastry chef | Pâtissier | Patissier | Pastry cook | Dessert chef
+2 Line cook | Short-order cook | Short order cook | Fry cook | Grill cook
+2 Busser | Busboy | Bus boy | Bus person | Table clearer | Glassie | Glassy
+2 Cashier | Checkout | Till operator
+2 Delivery driver | Delivery rider | Delivery person | Food delivery
+2 Owner | Restaurateur | Restauranteur | Proprietor
+2 Food runner | Runner
+2 Baker | Bread baker | Boulanger
+2 Chef de partie | Station chef | Section chef | CDP
+2 Commis chef | Commis | Commis cook | Junior chef
+2 Apprentice chef | Apprentice | Trainee chef | Apprentice cook
+2 Pizza maker | Pizzaiolo | Pizza chef
+2 Sushi chef | Itamae | Sushi maker
+2 Butcher | Meat cutter
+2 Cleaner | Janitor | Cleaning staff
+2 Food and beverage manager | F&B manager | Food and beverage
+2 Duty manager | Shift manager | Supervisor | Shift supervisor
+2 Front of house manager | FOH manager | Front of house
+2 Kitchen manager | Back of house manager | Head of kitchen
+2 Bouncer | Doorman | Security
+3 Saucier | Sauce chef
+3 Grillardin | Grill chef | Rôtisseur | Rotisseur | Roast chef
+3 Poissonnier | Fish chef
+3 Garde manger | Garde-manger | Pantry chef | Cold kitchen chef | Larder chef
+3 Entremetier | Vegetable chef
+3 Tournant | Roundsman | Relief chef | Swing cook
+3 Chef de rang | Commis de rang | Captain
+3 Expeditor | Expo | Expediter | Kitchen expeditor
+3 Chocolatier | Chocolate maker
+3 Confectioner | Sugar artist
+3 Prep cook | Prep chef | Kitchen prep
+3 Breakfast cook | Breakfast chef
+3 Banquet chef | Banqueting chef | Function chef | Events chef
+3 Private chef | Personal chef
+3 Caterer | Catering assistant | Catering staff
+3 Dietitian | Nutritionist | Menu dietitian
+3 Food stylist | Food photographer
+3 Purchasing manager | Buyer | Purchaser
+3 Bar manager | Bar back | Barback | Bar porter
+3 Cellar hand | Cellar master | Cellarman
+3 Coffee roaster | Roaster
+3 Teppanyaki chef | Hibachi chef
+3 Tandoor chef | Tandoori chef
+3 Dim sum chef | Wok chef | Wok cook
+3 Chef-patron | Chef owner | Chef-owner
+3 Culinary director | Executive sous chef
+3 Room service attendant | Room service
+3 Reservations manager | Reservationist | Booking manager
+3 Event coordinator | Events manager | Functions manager | Functions coordinator
+3 Social media manager | Marketing manager
+3 Accountant | Bookkeeper | Book keeper
+3 Order taker | Drive-thru attendant | Counter staff | Counter hand | Crew member
+3 Tea maker | Tea master | Tea sommelier
+3 Cheesemonger | Fromager | Cheese sommelier
+3 Water sommelier
+3 Ice cream maker | Gelato maker | Gelataio
+3 Fishmonger
+3 Charcutier | Charcuterie chef
+3 Hygiene officer | Food safety supervisor | Health inspector
+3 Dessert waiter | Trolley waiter
+3 Coat check | Cloakroom attendant
+3 Valet | Car valet | Parking valet
+3 Glass washer | Glasswasher
+4 Potager | Soup chef
+4 Légumier | Legumier
+4 Friturier | Fry chef
+4 Boucher
+4 Communard | Staff meal cook
+4 Débarrasseur | Debarrasseur
+4 Chef de salle | Head of the dining room
+4 Écailler | Ecailler | Oyster shucker | Shucker
+6 Aboyeur :: In the old French kitchen brigade, the aboyeur (barker) shouted orders from the pass to the cooks. The job is now usually called the expeditor.
+x Customer | Diner | Guest :: they eat the meal, they don't work for it
+x Critic | Food critic :: critics review restaurants but are not on staff

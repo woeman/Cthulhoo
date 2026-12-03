@@ -1,0 +1,177 @@
+id: baking-ingredients
+text: Name an ingredient you might use for baking.
+category: food
+flavor: Flour drifts down through the water like snow. Something in the deep is baking, and it smells sweet.
+rules: Any ingredient commonly used in baking cakes, biscuits, breads, pastries or slices, by its everyday name or a common brand.
+---
+1 Flour | Plain flour | Self-raising flour | Self raising flour | SR flour | All-purpose flour | Flower | Flor
+1 Sugar | Caster sugar | White sugar | Castor sugar | Granulated sugar | Suger | Shugar
+1 Eggs | Egg | Egg yolks | Egg whites | Egg yolk | Egg white | Egs
+1 Butter | Unsalted butter | Salted butter | Buter
+1 Milk | Full cream milk | Milk powder | Powdered milk
+1 Baking powder | Baking pouder | Baking powda
+1 Bicarbonate of soda | Bicarb | Bicarb soda | Baking soda | Bi-carb | Bicarbonate soda | Sodium bicarbonate
+1 Vanilla | Vanilla essence | Vanilla extract | Vanilla bean | Vanilla paste | Vanilla bean paste | Vanila | Vannila
+1 Cocoa | Cocoa powder | Coco | Coco powder | Cacao | Cacao powder | Cocoa poweder
+1 Chocolate | Chocolate chips | Choc chips | Choc bits | Chocolate bits | Dark chocolate | Milk chocolate | White chocolate | Cooking chocolate | Chocolate melts
+1 Yeast | Dried yeast | Instant yeast | Fresh yeast | Yeest
+1 Salt | Pinch of salt
+2 Brown sugar | Dark brown sugar | Light brown sugar | Raw sugar | Demerara | Demerara sugar | Muscovado | Muscovado sugar
+2 Icing sugar | Powdered sugar | Confectioners sugar | Icing mixture | Pure icing sugar | Confectioner's sugar
+2 Cream | Thickened cream | Heavy cream | Pouring cream | Double cream | Whipping cream | Whipped cream | Single cream
+2 Sour cream | Crème fraîche | Creme fraiche
+2 Buttermilk | Butter milk
+2 Yoghurt | Yogurt | Greek yoghurt | Natural yoghurt
+2 Cream cheese | Philadelphia | Philly | Philadelphia cream cheese
+2 Oil | Vegetable oil | Canola oil | Sunflower oil | Olive oil | Coconut oil | Rice bran oil
+2 Margarine | Marg | Nuttelex | Baking spread
+2 Golden syrup | Golden sirup
+2 Honey | Honney
+2 Maple syrup | Maple sirup
+2 Treacle | Black treacle | Molasses
+2 Condensed milk | Sweetened condensed milk | Carnation | Nestlé condensed milk
+2 Evaporated milk
+2 Oats | Rolled oats | Porridge oats | Quick oats | Oatmeal
+2 Desiccated coconut | Coconut | Shredded coconut | Coconut flakes | Flaked coconut | Dessicated coconut
+2 Coconut milk | Coconut cream
+2 Cinnamon | Ground cinnamon | Cinamon | Cinnammon
+2 Nutmeg | Ground nutmeg
+2 Ginger | Ground ginger | Crystallised ginger | Glacé ginger
+2 Mixed spice | All spice | Allspice | Pumpkin spice
+2 Cloves | Ground cloves
+2 Cardamom | Cardamon
+2 Sultanas | Sultana | Raisins | Raisin | Currants | Currant | Dried fruit | Mixed fruit
+2 Dates | Date
+2 Glacé cherries | Glace cherries | Cherries | Maraschino cherries
+2 Dried apricots | Apricots
+2 Cranberries | Dried cranberries | Craisins
+2 Blueberries | Blueberry | Frozen blueberries
+2 Raspberries | Raspberry
+2 Strawberries | Strawberry
+2 Bananas | Banana | Overripe bananas
+2 Apples | Apple | Granny Smiths | Stewed apple
+2 Lemons | Lemon | Lemon juice | Lemon zest | Lemon rind
+2 Oranges | Orange | Orange zest | Orange juice
+2 Passionfruit | Passion fruit
+2 Pumpkin | Pumpkin puree
+2 Carrots | Carrot | Grated carrot
+2 Zucchini | Courgette
+2 Walnuts | Walnut
+2 Pecans | Pecan
+2 Almonds | Almond | Almond meal | Ground almonds | Almond flour | Flaked almonds | Slivered almonds
+2 Hazelnuts | Hazelnut | Hazelnut meal
+2 Macadamias | Macadamia | Macadamia nuts
+2 Peanuts | Peanut | Peanut butter
+2 Pistachios | Pistachio
+2 Nutella | Hazelnut spread
+2 Jam | Raspberry jam | Strawberry jam | Apricot jam
+2 Lemon curd | Passionfruit curd | Curd
+2 Custard powder | Custard | Custard powda
+2 Cornflour | Cornstarch | Corn flour | Corn starch | Cornflower
+2 Gelatine | Gelatin | Gelatin sheets
+2 Food colouring | Food coloring | Colouring | Gel colour | Food dye
+2 Sprinkles | Hundreds and thousands | 100s and 1000s | Nonpareils | Sprinkels | Jimmies
+2 Icing | Frosting | Buttercream | Butter cream | Fondant | Royal icing | Glaze
+2 Marshmallows | Marshmallow | Marshmellows
+2 Rice Bubbles | Rice Krispies | Puffed rice
+2 Cornflakes | Corn flakes
+2 Copha | Vegetable shortening | Shortening | Crisco
+2 Lard | Dripping | Suet
+2 Wholemeal flour | Whole wheat flour | Wholewheat flour
+2 Bread flour | Strong flour | Baker's flour | Bakers flour
+2 Rye flour | Rye
+2 Spelt | Spelt flour
+2 Gluten-free flour | Gluten free flour | GF flour
+2 Rice flour | Glutinous rice flour
+2 Semolina
+2 Polenta | Cornmeal
+2 Bran | Wheat bran | Oat bran
+2 Wheat germ | Wheatgerm
+2 Seeds | Sesame seeds | Sunflower seeds | Pumpkin seeds | Pepitas | Chia seeds | Poppy seeds | Linseed | Flaxseed
+2 Cream of tartar | Creme of tartar
+2 Puff pastry | Shortcrust pastry | Pastry | Filo pastry | Filo | Phyllo
+2 Biscuits | Crushed biscuits | Marie biscuits | Arnott's Marie | Digestives | Graham crackers | Granita biscuits
+2 Caramel | Dulce de leche | Top 'n' Fill | Caramel Top n Fill
+2 Malt | Malt extract | Malted milk powder
+2 Rosewater | Rose water | Orange blossom water
+2 Peppermint essence | Peppermint | Peppermint extract | Mint
+2 Almond essence | Almond extract
+2 Lemon essence | Lemon extract
+2 Glucose | Glucose syrup | Corn syrup | Liquid glucose
+2 Stevia | Sweetener | Erythritol | Splenda
+2 Coconut sugar | Rapadura | Palm sugar | Jaggery
+3 Arrowroot | Arrowroot powder | Arrowroot flour
+3 Tapioca flour | Tapioca starch | Tapioca
+3 Potato starch | Potato flour
+3 Buckwheat flour | Buckwheat
+3 Chickpea flour | Besan | Gram flour
+3 Coconut flour
+3 Oat flour
+3 Xanthan gum | Xantham gum
+3 Psyllium husk | Psyllium
+3 Agar agar | Agar | Agar-agar
+3 Pectin | Jam setter | Jamsetta
+3 Bread improver
+3 Sourdough starter | Starter | Levain | Mother dough
+3 Pearl sugar | Nib sugar
+3 Sanding sugar | Coarse sugar | Turbinado sugar | Turbinado
+3 Date syrup | Rice malt syrup | Agave | Agave syrup
+3 Tahini | Halva
+3 Marzipan | Almond paste
+3 Praline | Pralines
+3 Figs | Dried figs
+3 Prunes
+3 Quince | Quince paste
+3 Saffron
+3 Star anise | Anise | Aniseed
+3 Fennel seeds
+3 Caraway seeds | Caraway
+3 Pandan | Pandan extract | Pandan essence
+3 Matcha | Matcha powder | Green tea powder
+3 Cacao nibs | Cocoa nibs
+3 Cocoa butter
+3 Carob | Carob powder
+3 Edible glitter | Lustre dust | Luster dust
+3 Edible gold leaf | Gold leaf
+3 Wafer paper | Rice paper | Edible paper
+3 Gum paste | Modelling chocolate | Sugarpaste | Sugar paste
+3 Meringue powder | Egg white powder
+3 Aquafaba
+3 Flax egg
+3 Applesauce | Apple sauce | Apple puree
+3 Vinegar | White vinegar | Apple cider vinegar
+3 Ghee | Clarified butter
+3 Crème pâtissière | Creme patissiere | Pastry cream
+3 Ganache
+3 Choux pastry | Choux
+3 Lady fingers | Savoiardi | Sponge fingers
+3 Amaretti
+4 Fleur de sel | Sea salt flakes | Maldon | Flaky salt
+4 Black sesame | Black sesame paste
+4 Red bean paste | Anko | Adzuki bean paste
+4 Sago | Sago pearls
+4 Tonka bean | Tonka beans
+5 Pearl ash | Pearlash
+2 Coffee | Instant coffee | Espresso | Coffee granules
+2 Water | Warm water | Boiling water
+2 Cheese | Cheddar | Grated cheese | Parmesan
+3 Ricotta | Mascarpone | Cottage cheese | Quark
+3 Pears | Pear
+3 Pineapple | Crushed pineapple
+3 Rhubarb
+3 Skim milk | Almond milk | Soy milk | Oat milk
+3 Mixed peel | Candied peel | Candied orange peel
+3 Lavender | Culinary lavender
+3 Ube | Ube extract | Ube halaya
+3 Gingernut biscuits | Gingernuts | Ginger nuts | Ginger snaps
+3 Mayonnaise | Mayo
+3 Teff | Teff flour
+4 Black pepper
+4 Kinako | Roasted soybean flour
+4 Mahlab | Mahleb
+4 Mastic | Mastiha
+4 Nigella seeds | Kalonji
+4 Baker's ammonia | Ammonium bicarbonate | Hartshorn | Hartshorn salt
+6 Wattleseed | Wattle seed | Wattleseeds :: Roasted, ground seeds of certain Australian acacias, long eaten by First Nations people; in baking it tastes of coffee, chocolate and hazelnut.
+x Oven | Mixing bowl | Whisk | Cake tin | Rolling pin | Spatula :: That is baking equipment, not an ingredient.
+x Cake | Biscuit | Muffin | Bread :: That is what you bake, not an ingredient you put in.

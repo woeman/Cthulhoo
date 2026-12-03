@@ -1,0 +1,318 @@
+# Name a famous town or city square.
+
+Question id: `famous-squares` · category: geography · source: `data/daily-more.json`
+
+Rules: Any real named public square, plaza, piazza or place in a town or city, past or present.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (287 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (8)
+
+- Times Square — Time Square | Times Sqaure | Times Sq
+- Trafalgar Square — Trafalgar | Trafalger Square | Trafalgar Sqaure
+- Red Square — Krasnaya Ploshchad | Red Sqaure
+- Tiananmen Square — Tiananmen | Tienanmen Square | Tianamen Square | Tiananmen Sqaure
+- St Peter's Square — Piazza San Pietro | St Peter Square
+- St Mark's Square — Piazza San Marco | San Marco | St Mark Square
+- Federation Square — Fed Square | Fed Sq | Federation Sqaure
+- Martin Place — Martin Pl
+
+### Tier 2: common (62)
+
+- Piccadilly Circus — Piccadilly | Picadilly Circus | Piccadily Circus
+- Leicester Square — Leicester | Lester Square | Leicster Square
+- Grand Place — Grote Markt | Grand Place Brussels
+- Old Town Square — Staroměstské náměstí | Prague Old Town Square
+- Wenceslas Square — Václavské náměstí | Wenceslaus Square
+- Place de la Concorde — Concorde | Place de la Concord
+- Place des Vosges — Vosges
+- Place Vendôme — Vendome
+- Place de l'Étoile — Place Charles de Gaulle | Étoile
+- Piazza Navona — Navona | Piazza Navonna
+- Piazza del Campo — Il Campo | Campo | Siena square
+- Piazza della Signoria — Signoria
+- Piazza del Duomo — Duomo square | Piazza Duomo
+- Campo de' Fiori — Campo dei Fiori
+- Piazza di Spagna — Spanish Steps | Spanish Square
+- Piazza del Popolo — Popolo
+- Plaza Mayor — Plaza Mayor Madrid | Plaza Major
+- Puerta del Sol — Sol | Puerta de Sol
+- Plaza de España — Plaza Espana | Plaza de Espanya
+- Plaça de Catalunya — Plaza de Cataluña | Plaza Catalunya
+- Praça do Comércio — Commerce Square | Terreiro do Paço
+- Alexanderplatz — Alexanderplats
+- Potsdamer Platz — Potsdamer | Potsdammer Platz
+- Marienplatz — Marienplats
+- Dam Square — Dam | De Dam | Dam Sqaure
+- Senate Square — Senaatintori
+- Palace Square — Dvortsovaya Ploshchad
+- Main Market Square — Rynek Główny | Kraków Market Square
+- Heroes' Square — Hősök tere
+- Maidan Nezalezhnosti — Maidan | Independence Square | Independence Square Kyiv
+- Syntagma Square — Syntagma | Sintagma Square | Constitution Square
+- Taksim Square — Taksim | Taxim Square
+- Jemaa el-Fnaa — Jemaa el Fna | Djemaa el Fna | Jamaa el Fna | Djemaa el-Fnaa
+- Tahrir Square — Tahrir | Midan Tahrir
+- Naqsh-e Jahan Square — Naqsh-e Jahan | Imam Square | Meidan Emam | Naghsh-e Jahan
+- Registan — Registan Square
+- Zócalo — Plaza de la Constitución | El Zocalo
+- Plaza de Mayo — Plaza de Mayo Buenos Aires | Plaza Mayo
+- Plaza de Armas — Plaza de Armas Cusco | Plaza de Armas Lima
+- Union Square — Union Sq
+- Washington Square — Washington Square Park
+- Herald Square — Herald
+- Rockefeller Plaza — Rockefeller Center | Rockefeller Centre
+- Dealey Plaza — Dealey | Dealy Plaza
+- George Square — George Sq
+- Parliament Square — Parliament Sq
+- Russell Square — Russell | Russel Square
+- Covent Garden Piazza — Covent Garden | Covent Gardens
+- Sloane Square — Sloane
+- Victoria Square — Victoria Sq | Tarntanyangga
+- King George Square — King George Sq
+- Forrest Place — Forrest Pl
+- City Square Melbourne — City Square
+- Taylor Square — Taylor Sq | Taylor Square Darlinghurst
+- Darling Square
+- Cathedral Square — Cathedral Sq
+- Merdeka Square — Dataran Merdeka | Lapangan Merdeka | Medan Merdeka
+- Durbar Square — Kathmandu Durbar Square | Basantapur Durbar Square
+- Patan Durbar Square — Patan Durbar
+- Bhaktapur Durbar Square — Bhaktapur
+- Gwanghwamun Square — Gwanghwamun | Gwanghwamoon
+- Revolution Square — Plaza de la Revolución
+
+### Tier 3: known to fans (216)
+
+- Place du Tertre — Tertre
+- Piazza Venezia
+- Rossio — Rossio Square | Praça Dom Pedro IV
+- Pariser Platz — Pariser
+- Gendarmenmarkt
+- Rembrandtplein — Rembrandt Square
+- Museumplein — Museum Square
+- Kongens Nytorv
+- Rådhuspladsen — City Hall Square Copenhagen
+- Monastiraki Square — Monastiraki
+- Sultanahmet Square — Sultanahmet | Hippodrome of Constantinople | Hippodrome
+- Praça dos Três Poderes — Three Powers Plaza
+- Plaza Bolívar — Bolivar Square
+- Madison Square — Madison Square Park
+- Copley Square — Copley
+- Harvard Square
+- Pioneer Courthouse Square — Pioneer Square
+- Jackson Square
+- Nathan Phillips Square — Nathan Philips Square
+- Yonge-Dundas Square — Sankofa Square | Dundas Square
+- Place Jacques-Cartier
+- Place d'Armes — Place d'Armes Montreal
+- St Andrew Square — St Andrews Square Edinburgh
+- Berkeley Square — Berkeley | Berkley Square
+- Grosvenor Square — Grosvenor | Grovenor Square
+- Bedford Square
+- Soho Square — Soho
+- Eldon Square — Eldon
+- Franklin Square
+- Civic Square Canberra — Canberra Civic Square | Civic Square
+- Aotea Square — Aotea
+- Te Ngākau Civic Square — Wellington Civic Square
+- Ba Đình Square — Ba Dinh
+- Kim Il Sung Square
+- Sükhbaatar Square — Chinggis Square | Genghis Square
+- Freedom Square — Tavisuplebis Moedani
+- Republic Square — Hraparak
+- Plaza Vieja — Plaza Vieja Havana
+- Piazza San Carlo — San Carlo
+- Piazza Castello — Castello
+- Piazza Maggiore — Maggiore
+- Piazza dei Miracoli — Campo dei Miracoli | Square of Miracles | Piazza del Duomo Pisa
+- Piazza del Plebiscito — Plebiscito
+- Piazza della Rotonda — Rotonda
+- Piazza Unità d'Italia — Piazza Unita
+- Piazza delle Erbe — Erbe
+- Piazza Bra — Bra
+- Piazza Grande — Piazza Grande Arezzo
+- Prato della Valle — Prato
+- Place Stanislas — Stanislas | Place Stanislas Nancy
+- Place Bellecour — Bellecour
+- Place du Capitole — Capitole
+- Place de la Bastille — Bastille
+- Place de la République — Republique
+- Place des Terreaux — Terreaux
+- Place Kléber — Kleber
+- Place Masséna — Massena
+- Place de la Bourse — Bourse | Miroir d'eau
+- Plaza de la Virgen — Plaza de la Virgen Valencia
+- Plaza del Obradoiro — Obradoiro
+- Plaza de Cibeles — Cibeles
+- Plaza de Oriente — Oriente
+- Plaça Reial — Plaza Real
+- Plaza de San Francisco — Plaza de San Francisco Seville
+- Plaza del Pilar — Pilar
+- Praça da Liberdade — Liberty Square Porto
+- Praça da Figueira
+- Römerberg — Roemerberg
+- Hauptmarkt — Hauptmarkt Nuremberg
+- Schlossplatz — Palace Square Stuttgart
+- Königsplatz — Koenigsplatz
+- Odeonsplatz — Odeon Square
+- Stephansplatz
+- Heldenplatz — Heldenplatz Vienna
+- Residenzplatz — Residenz Square
+- Bundesplatz — Federal Square Bern
+- Paradeplatz — Parade Square
+- Place du Bourg-de-Four — Bourg-de-Four
+- Markt Bruges — Bruges Markt | Market Square Bruges | Grote Markt Bruges
+- Vrijdagmarkt — Friday Market
+- Grote Markt Antwerp
+- Stortorget — Big Square Stockholm
+- Sergels torg — Sergel's Square
+- Gustav Adolfs torg — Gustav Adolf Square
+- Stortorvet — Stortorvet Oslo
+- Rådhusplassen — City Hall Square Oslo
+- Amagertorv — Amager Square
+- Town Hall Square Tallinn — Raekoja plats
+- Cathedral Square Vilnius — Katedros aikštė
+- Dom Square — Doma laukums | Cathedral Square Riga
+- Castle Square — Plac Zamkowy | Castle Square Warsaw
+- Market Square Wrocław — Rynek Wrocław | Wroclaw Market Square
+- Old Market Square Poznań — Stary Rynek | Poznan Old Market
+- Main Square Bratislava — Hlavné námestie
+- Prešeren Square — Prešernov trg
+- Ban Jelačić Square — Trg bana Jelačića | Jelacic Square
+- Republic Square Belgrade — Trg Republike
+- Terazije
+- Union Square Bucharest — Piața Unirii
+- Revolution Square Bucharest — Piața Revoluției
+- Council Square — Piața Sfatului
+- Manezhnaya Square — Manege Square | Manezhnaya
+- Pushkin Square — Pushkinskaya
+- Lubyanka Square — Lubyanka
+- Rynok Square — Ploshcha Rynok | Lviv Market Square
+- Sofia Square — Sofiivska Square
+- Aristotelous Square — Aristotelous
+- Omonia Square — Omonia | Omonoia
+- Kızılay Square — Kizilay
+- Beyazıt Square — Beyazit
+- Konak Square — Konak
+- Martyrs' Square — Place des Martyrs
+- Place des Nations — Place des Nations Geneva
+- Mohammed V Square — Place Mohammed V
+- Place de l'Indépendance
+- Independence Square Accra — Black Star Square | Black Star Gate
+- Tafawa Balewa Square — TBS
+- Church Square — Kerkplein | Church Square Pretoria
+- Greenmarket Square — Greenmarket
+- Mary Fitzgerald Square — Mary Fitzgerald
+- Nelson Mandela Square — Mandela Square
+- Azadi Square — Azadi | Freedom Square Tehran
+- Imam Hussein Square — Imam Hossein Square
+- Firdos Square — Firdos | Paradise Square
+- Tahrir Square Baghdad
+- Hashemite Plaza — Hashemite Square
+- Lal Chowk — Lal Chowk Srinagar
+- Connaught Place — CP | Rajiv Chowk
+- Sanam Luang — Royal Field
+- Fatahillah Square — Taman Fatahillah | Fatahillah
+- Plaza Miranda — Miranda
+- Statue Square — Statue Sq
+- Golden Bauhinia Square — Bauhinia Square
+- Senado Square — Largo do Senado | Senate Square Macau
+- People's Square — Renmin Square | People's Square Shanghai | Renmin Guangchang
+- Xinghai Square — Xinghai
+- Liberty Square — Liberty Square Taipei | Freedom Square Taipei | CKS Square
+- Hachikō Square — Shibuya Crossing | Shibuya Scramble
+- Plaza de Bolívar Bogotá
+- Plaza San Martín
+- Plaza de la Independencia — Plaza Independencia | Independence Plaza Montevideo
+- Plaza Murillo — Murillo
+- Praça da Sé — Sé Square
+- Largo do Pelourinho — Pelourinho
+- Praça XV — Praca Quinze
+- Plaza de Armas Santiago — Santiago Plaza de Armas
+- Plaza Grande — Plaza de la Independencia Quito
+- Plaza de la Catedral — Cathedral Square Havana
+- Plaza de Armas Havana
+- Plaza Garibaldi
+- Plaza de Santo Domingo
+- Plaza Tapatía
+- Fountain Square — Fountain Square Cincinnati
+- Public Square Cleveland — Cleveland Public Square
+- Kennedy Plaza — Kennedy Plaza Providence
+- Lafayette Square — Lafayette Park
+- Farragut Square — Farragut
+- Dupont Circle — Dupont
+- Columbus Circle
+- Foley Square — Foley
+- Rittenhouse Square — Rittenhouse | Ritenhouse Square
+- Logan Circle — Logan Square
+- Daley Plaza — Richard J Daley Center | Daley Center
+- Pershing Square — Pershing
+- Ghirardelli Square — Ghirardelli | Ghiradelli Square
+- Sundance Square — Sundance
+- Congo Square
+- Monument Circle — Monument Circle Indianapolis
+- Kenmore Square — Kenmore
+- Post Office Square — Post Office Sq
+- Albert Square — Albert Square Manchester
+- Piccadilly Gardens
+- St Ann's Square
+- Exchange Square — Exchange Sq
+- Old Market Square — Slab Square | Nottingham Old Market Square
+- Victoria Square Birmingham
+- Centenary Square — Centenary Sq
+- Williamson Square — Williamson
+- Millennium Square — Millennium Sq
+- Merrion Square — Merrion
+- Eyre Square — Eyre | John F Kennedy Memorial Park
+- Grand Parade — Grand Parade Cork
+- Donegall Square — Donegall
+- Royal Exchange Square
+- Charlotte Square
+- Grassmarket
+- Queen Square — Queen Sq
+- Belgrave Square — Belgrave
+- Cavendish Square — Cavendish
+- Portman Square — Portman
+- Fitzroy Square — Fitzroy
+- Golden Square
+- Hanover Square
+- Tavistock Square — Tavistock
+- Gordon Square
+- Lincoln's Inn Fields
+- Seven Dials
+- St James's Square — St James Square | St James's
+- Smith Square
+- Horse Guards Parade
+- Customs House Square — Custom House Square | Customs Square
+- Chifley Square — Chifley
+- Railway Square — Railway Sq
+- Centenary Square Parramatta
+- Salamanca Square — Salamanca Place | Salamanca
+- Light Square — Wauwi
+- Hindmarsh Square — Mukata
+- Hurtle Square — Tangkaira
+- Whitmore Square — Iparrityi
+- Wellington Square — Kudnartu
+- Anzac Square — Anzac Sq
+- Reddacliff Place — Reddacliff
+- Post Office Square Brisbane
+- Yagan Square — Yagan
+- Garema Place — Garema
+- Petrie Plaza — Petrie
+
+### Tier 6: rare jackpots (1)
+
+- Place de Grève
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Square | Plaza | Piazza | Town square | Village green — "The deep wants a square with a name, not the word."
+- Champs-Élysées | Oxford Street | Fifth Avenue | Las Ramblas | La Rambla | Broadway — "A street, not a square. Name the open place itself."
+- Central Park | Hyde Park — "A park, not a paved square. Name the plaza instead."

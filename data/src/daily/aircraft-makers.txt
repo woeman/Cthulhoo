@@ -1,0 +1,217 @@
+id: aircraft-makers
+text: Name a company that makes planes, helicopters or rockets.
+category: science
+flavor: Wings, rotors and rockets, built by the thousand. Not all of them land; the sea keeps the rest.
+rules: Any real company, past or present, that builds aircraft, helicopters, drones, rockets, spacecraft or jet engines.
+---
+1 Boeing | Boeing Company | Boing | Boieng | Beoing
+1 Airbus | Air Bus | Airbus Industrie | Airbus SE | Arebus
+1 Lockheed Martin | Lockheed | Lockheed-Martin | Lockheed Martian | Lockhead Martin
+1 SpaceX | Space X | Space Exploration Technologies
+1 Cessna | Cesna | Cessna Aircraft
+1 Rolls-Royce | Rolls Royce | Rolls-Royce Holdings | Rolls Royce Aerospace
+1 Bombardier | Bombadier | Bombardier Aerospace
+2 Embraer | Embrear | Embraer SA
+2 Northrop Grumman | Northrop | Northrop Grumman Corporation
+2 General Dynamics | Gulfstream | Gulfstream Aerospace
+2 Raytheon | RTX | Raytheon Technologies | Pratt & Whitney | Pratt and Whitney
+2 General Electric | GE Aerospace | GE Aviation | GE
+2 McDonnell Douglas | McDonnell | Douglas | Douglas Aircraft
+2 Bell | Bell Helicopter | Bell Textron
+2 Sikorsky | Sikorsky Aircraft
+2 Textron | Textron Aviation | Beechcraft | Beech | Hawker Beechcraft
+2 Piper | Piper Aircraft
+3 Cirrus | Cirrus Aircraft
+2 Dassault | Dassault Aviation | Dassault Falcon
+2 BAE Systems | BAE | British Aerospace
+2 Saab
+2 Leonardo | AgustaWestland | Agusta | Westland | Finmeccanica
+2 Airbus Helicopters | Eurocopter | Aérospatiale | Aerospatiale
+2 Robinson Helicopter | Robinson
+3 ATR | Avions de Transport Régional
+2 de Havilland | De Havilland | DH | de Havilland Canada | DHC
+2 Supermarine
+2 Hawker | Hawker Siddeley | Hawker Aircraft
+2 Avro | A.V. Roe
+3 Handley Page
+3 Vickers | Vickers-Armstrongs
+3 Bristol Aeroplane Company | Bristol
+3 Short Brothers | Shorts
+2 Fokker
+2 Messerschmitt
+3 Junkers
+3 Heinkel
+3 Focke-Wulf
+3 Dornier
+3 Zeppelin | Luftschiffbau Zeppelin
+2 Mitsubishi | Mitsubishi Heavy Industries | MHI
+3 Kawasaki | Kawasaki Heavy Industries
+3 Nakajima
+3 Honda Aircraft | HondaJet
+2 Sukhoi
+2 Mikoyan | MiG | Mikoyan-Gurevich
+2 Tupolev
+3 Ilyushin
+2 Antonov
+3 Yakovlev | Yak
+3 Mil | Mil Moscow Helicopter Plant
+3 Kamov
+2 COMAC | Commercial Aircraft Corporation of China
+3 AVIC | Aviation Industry Corporation of China
+3 HAL | Hindustan Aeronautics
+2 Blue Origin
+2 Rocket Lab
+2 Virgin Galactic
+3 Virgin Orbit
+3 ULA | United Launch Alliance
+2 Arianespace | Ariane | ArianeGroup
+3 Safran | Snecma
+3 CFM International | CFM
+3 Honeywell | Honeywell Aerospace
+2 DJI
+2 Wright Company | Wright brothers' company
+3 Curtiss | Curtiss-Wright | Curtiss Aeroplane
+3 Grumman Aircraft
+3 Republic Aviation | Republic
+3 Vought | Chance Vought
+3 North American Aviation | North American | Rockwell | Rockwell International
+3 Convair | Consolidated | Consolidated Aircraft
+3 Martin | Glenn L. Martin Company | Martin Marietta
+3 Hughes Aircraft | Hughes
+2 Learjet
+3 Mooney
+3 Diamond Aircraft | Diamond
+3 Pilatus
+3 Daher | Socata
+3 Commonwealth Aircraft Corporation | CAC
+3 Hawker de Havilland | Boeing Australia
+3 Gippsland Aeronautics | GippsAero
+3 Jabiru | Jabiru Aircraft
+3 Seabird Aviation
+3 Victa | Victa Aircraft
+3 Gilmour Space | Gilmour Space Technologies
+3 Pacific Aerospace
+3 Aero Vodochody
+3 Let Kunovice | Let
+3 PZL Mielec | PZL
+3 Zlin | Zlín Aircraft
+3 Tecnam
+3 Piaggio | Piaggio Aerospace
+3 Aermacchi | Macchi
+3 SIAI-Marchetti
+3 Caproni
+3 Fiat Aviazione
+3 CASA | Construcciones Aeronáuticas
+3 Breguet
+3 Blériot | Bleriot
+3 Nieuport
+3 SPAD
+3 Morane-Saulnier
+3 Sud Aviation
+3 Potez
+3 Latécoère | Latecoere
+3 Sopwith | Sopwith Aviation
+3 Bristol Siddeley
+3 Armstrong Whitworth
+3 Blackburn
+3 Fairey
+3 Gloster
+3 Miles Aircraft | Miles
+3 Percival
+3 Auster
+3 Britten-Norman
+3 English Electric
+3 BAC | British Aircraft Corporation
+3 Napier
+3 Arado
+3 Bücker | Bucker
+3 Henschel
+3 Blohm & Voss | Blohm und Voss
+3 Grob | Grob Aircraft
+3 Extra Aircraft | Extra
+3 Fieseler
+3 Kawanishi
+3 Aichi
+3 Yokosuka
+3 Shin Meiwa | ShinMaywa
+3 Fuji Heavy Industries | Subaru
+3 Polikarpov
+3 Lavochkin
+3 Petlyakov
+3 Beriev
+3 Myasishchev
+3 Energia | RKK Energia
+3 Roscosmos
+3 Xian Aircraft | XAC
+3 Shenyang Aircraft | Shenyang
+3 Chengdu Aircraft | Chengdu
+3 Harbin Aircraft
+3 KAI | Korea Aerospace Industries
+3 Indonesian Aerospace | IPTN
+3 Aeronca
+3 Stinson
+3 Taylorcraft
+3 Ryan Aeronautical | Ryan
+3 Lockheed Skunk Works | Skunk Works
+3 Bell Boeing
+3 Boeing Vertol | Vertol | Piasecki
+3 Hiller
+3 Kaman
+3 MD Helicopters
+3 Enstrom
+3 Schweizer
+3 Brantly
+3 Joby Aviation | Joby
+3 Archer Aviation | Archer
+3 Wisk
+3 Lilium
+3 Volocopter
+3 EHang
+3 Vertical Aerospace
+3 Eviation
+3 ZeroAvia
+3 Heart Aerospace
+3 Boom Supersonic | Boom
+3 Scaled Composites
+3 Stratolaunch
+3 Sierra Space
+3 Firefly Aerospace | Firefly
+3 Relativity Space
+3 Astra
+3 Orbital ATK | Orbital Sciences
+3 Aerojet Rocketdyne | Rocketdyne | Aerojet
+3 Thiokol
+3 Space Systems/Loral | Loral
+3 Thales | Thales Alenia Space
+3 Airbus Defence and Space
+3 OHB
+3 General Atomics
+3 AeroVironment
+3 Insitu
+3 Baykar
+3 Turkish Aerospace | TAI | TUSAŞ
+3 Elbit | Elbit Systems
+3 IAI | Israel Aerospace Industries
+3 Denel
+3 Atlas Aircraft
+3 FMA | Fábrica Militar de Aviones
+3 Aerostar
+3 IAR
+3 Soko
+3 Utva
+3 MTU Aero Engines | MTU
+3 Allison | Allison Engine Company
+3 Lycoming
+3 Continental Motors | Continental
+3 Wright Aeronautical
+3 Hispano-Suiza
+3 Gnome et Rhône | Gnome-Rhône
+3 Klimov
+3 Saturn
+3 Kuznetsov
+3 Ivchenko-Progress | Motor Sich
+3 Williams International
+3 Garrett AiResearch | Garrett
+6 Government Aircraft Factories | GAF :: Australia's Government Aircraft Factories at Fishermans Bend built the Nomad, a small twin-engine utility plane, from the 1970s.
+x Qantas | Emirates | Virgin Australia :: airlines fly planes; they don't build them
+x Jet | Helicopter | Rocket :: name the maker, not the machine

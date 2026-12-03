@@ -1,0 +1,211 @@
+id: energy-companies
+text: Name an oil, gas or energy company.
+category: misc
+flavor: Black gold pumped from under the seabed. The rigs hum all night, and something below hums back.
+rules: Any real company that drills, refines or sells oil and gas, or makes and sells electricity, past or present.
+---
+1 Shell | Royal Dutch Shell | Shell plc | Shel
+1 BP | British Petroleum | Beyond Petroleum | BP Australia
+1 ExxonMobil | Exxon | Mobil | Exxon Mobil | Esso | Exon
+1 Chevron | Caltex | Texaco | Chevron Corporation | Chevron Texaco | Shevron
+1 Saudi Aramco | Aramco | Saudi Arabian Oil Company | Saudi Armco
+1 Ampol | Ampol Limited | Ampoll
+1 Woodside | Woodside Energy | Woodside Petroleum
+1 AGL | AGL Energy | Australian Gas Light Company | Australian Gas Light
+2 Origin Energy | Origin
+2 Santos | Santos Limited | South Australia Northern Territory Oil Search
+2 Viva Energy | Viva
+2 EnergyAustralia | Energy Australia | TRUenergy
+2 Red Energy
+2 Alinta | Alinta Energy
+2 Simply Energy
+2 Powershop
+2 Momentum Energy
+2 Lumo Energy | Lumo
+3 Amber Electric | Amber
+2 Snowy Hydro | Snowy Hydro Limited | Snowy Mountains Hydro-Electric Authority | Snowy Mountains Authority
+2 Synergy
+2 Ausgrid
+2 Energex | Ergon Energy | Energy Queensland
+3 Aurora Energy | Aurora
+2 TotalEnergies | Total | Total SA | Totalenergies
+2 ConocoPhillips | Conoco | Phillips 66 | Conoco Phillips
+2 Eni | Agip
+2 Equinor | Statoil
+2 Petrobras | Petróleo Brasileiro
+2 Gazprom | Gasprom
+2 Rosneft
+3 Lukoil
+2 PetroChina | China National Petroleum Corporation | CNPC
+2 Sinopec | China Petroleum and Chemical
+3 CNOOC | China National Offshore Oil Corporation
+2 Pemex | Petróleos Mexicanos | Petroleos Mexicanos
+2 Petronas
+2 ADNOC | Abu Dhabi National Oil Company
+3 Kuwait Petroleum | KPC | Kuwait Petroleum Corporation | Q8
+3 Qatar Energy | QatarEnergy | Qatar Petroleum
+3 National Iranian Oil Company | NIOC
+2 Repsol
+2 Occidental | Occidental Petroleum | Oxy
+3 Marathon | Marathon Oil | Marathon Petroleum
+2 Valero
+2 Halliburton
+3 Schlumberger | SLB
+3 Baker Hughes
+2 Gulf Oil | Gulf
+2 Standard Oil | Standard Oil Company | Standard Oil Trust
+2 Enron
+2 Tesla Energy | Tesla
+2 EDF | Électricité de France | Electricite de France
+3 E.ON | EON
+3 RWE
+3 Iberdrola
+3 Enel
+3 Engie | GDF Suez
+3 Ørsted | Orsted | DONG Energy
+3 Vattenfall
+3 National Grid
+2 British Gas | Centrica
+2 Octopus Energy | Octopus
+3 SSE | Scottish and Southern Energy
+3 Duke Energy
+3 Exelon
+3 NextEra Energy | NextEra | Florida Power & Light | FPL
+3 Pacific Gas and Electric | PG&E | PG and E
+3 Southern Company
+3 Dominion Energy | Dominion
+3 Consolidated Edison | Con Edison | ConEd
+3 Tokyo Electric Power Company | TEPCO | Tepco
+3 Kansai Electric | KEPCO
+3 State Grid | State Grid Corporation of China
+3 Eskom
+3 Hydro-Québec | Hydro Quebec | Hydro-Quebec
+3 Ontario Power Generation | OPG
+3 Meridian Energy | Meridian
+3 Contact Energy | Contact
+3 Genesis Energy | Genesis
+3 Mercury Energy | Mercury NZ | Mercury
+3 Beach Energy | Beach Petroleum
+3 Karoon | Karoon Energy
+3 Cooper Energy | Amplitude Energy
+3 Strike Energy
+3 Senex | Senex Energy
+3 Oil Search
+3 Inpex
+3 Japex
+3 ENEOS | JX Nippon Oil
+3 Idemitsu | Idemitsu Kosan
+3 Cosmo Oil | Cosmo Energy
+3+ Mitsubishi | Mitsui | Marubeni
+3 Pertamina
+3 PTT | PTT Public Company
+3 Indian Oil | Indian Oil Corporation | IOCL
+3 ONGC | Oil and Natural Gas Corporation
+3 Reliance Industries | Reliance
+3 Bharat Petroleum | BPCL
+3 Hindustan Petroleum | HPCL
+3 Adani Green | Adani Power | Adani
+3 Tata Power
+3 OMV
+3 MOL | MOL Group
+3 PKN Orlen | Orlen
+3 Neste
+3 Galp | Galp Energia
+3 Wintershall | Wintershall Dea
+3 Harbour Energy | Premier Oil
+3 Tullow Oil | Tullow
+3 Cairn Energy | Capricorn Energy
+3 Lundin | Lundin Energy
+3 Aker BP | Aker
+3 Vår Energi | Var Energi
+3 Maersk Oil
+3 Sonatrach
+3 Sonangol
+3 NNPC | Nigerian National Petroleum Corporation
+3 Libyan National Oil Corporation | NOC
+3 PDVSA | Petróleos de Venezuela
+3 Ecopetrol
+3 YPF
+3 Petroperu | Petroperú
+3 Suncor | Suncor Energy | Petro-Canada | Petro Canada
+3 Imperial Oil
+3 Canadian Natural Resources | CNRL
+3 Cenovus | Husky Energy
+3 Enbridge
+3 TC Energy | TransCanada
+3 Kinder Morgan
+3 Williams Companies | Williams
+3 Cheniere | Cheniere Energy
+3 EOG Resources | EOG
+3 Pioneer Natural Resources | Pioneer
+3 Devon Energy | Devon
+3 Hess | Hess Corporation | Amerada Hess
+3 Diamondback Energy | Diamondback
+3 Chesapeake Energy | Chesapeake | Expand Energy
+3 Apache | APA Corporation
+3 Anadarko
+3 Sunoco
+3 Citgo
+3 Getty Oil
+3 Sinclair Oil | Sinclair
+3 Amoco
+3 Arco | Atlantic Richfield
+3 Phillips Petroleum
+3 Unocal | Union Oil
+3 Burmah Oil | Burmah-Castrol | Castrol
+3 Petrofina | Fina
+3 Elf Aquitaine | Elf
+3 Transocean
+3 Weatherford
+3 Saipem
+3 TechnipFMC | Technip
+3 Wood | John Wood Group | Wood Group
+3 Vestas
+3 Siemens Gamesa | Siemens Energy
+3 Brookfield Renewable | Brookfield
+3 Neoen
+3 Tilt Renewables
+3 Squadron Energy
+3 Fortescue Future Industries | Fortescue Energy
+3 CS Energy | Stanwell
+3 Delta Electricity
+3 Jemena
+3 Ausnet | AusNet Services
+3 Transgrid | TransGrid
+3 Powerlink
+3 Western Power
+3 Horizon Power
+3 Hydro Tasmania
+3 Endeavour Energy
+3 Essential Energy
+3 SA Power Networks
+3 CitiPower | Powercor
+3 United Energy
+3 Evoenergy | ActewAGL
+3 Jacana Energy | Power and Water Corporation
+3 Globird | GloBird Energy
+3 Sumo | Sumo Power
+3 Dodo | Dodo Power and Gas
+3 Kogan Energy
+3 Ovo Energy | OVO
+3 Tango Energy
+3 1st Energy | First Energy
+3 Diamond Energy
+3 Enova Energy
+3 Mojo Power
+3 Elysian Energy
+3 Shell Energy | ERM Power
+3 Vector
+3 Trustpower | Manawa Energy
+3 Nova Energy
+3 Electric Kiwi
+3 Pulse Energy
+4 Bass Strait Oil Company
+4 Naftogaz
+4 KazMunayGas
+4 SOCAR | State Oil Company of Azerbaijan
+4 Turkmengaz
+4 Qatargas
+6 Anglo-Persian Oil Company :: BP began in 1909 as the Anglo-Persian Oil Company, after oil was struck in Persia (Iran) the year before at Masjed Soleyman.
+x Petrol | Diesel | Gas | Oil :: those are the fuels, not the companies
+x 7-Eleven | Coles Express :: they run servos, but buy fuel from the big energy companies

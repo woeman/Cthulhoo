@@ -1,0 +1,455 @@
+# Name an English word with a silent letter in it.
+
+Question id: `silent-letter-words` · category: language · source: `data/daily-more.json`
+
+Rules: Any ordinary English word with a letter you write but do not say, like the k in knee. Plurals and other forms count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (419 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (16)
+
+- Knife — Knives | Knifes
+- Knee — Knees | Kneel | Kneeling | Knelt
+- Know — Knows | Knew | Known | Knowing | Knowledge | Knowlege
+- Knock — Knocks | Knocked | Knocking | Knocker
+- Write — Writes | Writing | Written | Wrote | Writer
+- Lamb — Lambs
+- Thumb — Thumbs
+- Comb — Combs | Combing
+- Climb — Climbs | Climbing | Climber | Climbed
+- Island — Islands | Iland
+- Listen — Listens | Listening | Listened | Lisen
+- Hour — Hours | Hourly
+- Honest — Honesty | Honestly
+- Ghost — Ghosts | Ghostly
+- Castle — Castles | Casle
+- Wednesday — Wensday | Wedensday | Wendsday
+
+### Tier 2: common (178)
+
+- Knight — Knights
+- Knot — Knots | Knotted
+- Knit — Knits | Knitting | Knitted
+- Knuckle — Knuckles
+- Knob — Knobs
+- Knack
+- Knapsack — Knapsacks
+- Knead — Kneads | Kneading
+- Wrist — Wrists
+- Wrong — Wrongs
+- Wrap — Wraps | Wrapping | Wrapped | Wrapper
+- Wreck — Wrecks | Wreckage
+- Wren — Wrens
+- Wrestle — Wrestling | Wrestler
+- Wriggle — Wriggles | Wriggling
+- Wrinkle — Wrinkles | Wrinkly
+- Wreath — Wreaths
+- Sword — Swords
+- Answer — Answers | Answered | Anser
+- Two
+- Who — Whom | Whose
+- Whole — Wholly
+- Bomb — Bombs
+- Crumb — Crumbs
+- Dumb
+- Numb
+- Plumber — Plumbing | Plumb | Plumbers
+- Tomb — Tombs | Tombstone
+- Womb
+- Limb — Limbs
+- Debt — Debts
+- Doubt — Doubts | Doubtful
+- Subtle — Subtlety
+- Gnome — Gnomes
+- Gnaw — Gnaws | Gnawing | Gnawed
+- Gnat — Gnats
+- Sign — Signs | Signpost
+- Design
+- Resign
+- Assign
+- Foreign — Foreigner
+- Reign — Reigns
+- Campaign — Campaigns
+- Champagne
+- Psychology — Psychologist | Psychic | Psycho | Psychiatrist | Psyche
+- Pneumonia
+- Psalm — Psalms
+- Pterodactyl — Pterodactyls
+- Pteranodon
+- Receipt — Receipts | Reciept
+- Hymn — Hymns
+- Autumn
+- Column — Columns
+- Solemn
+- Damn
+- Condemn
+- Calm — Calmly
+- Palm — Palms
+- Half — Halves
+- Calf — Calves
+- Talk — Talks | Talking | Talked
+- Walk — Walks | Walking | Walked
+- Chalk
+- Stalk — Stalks
+- Yolk — Yolks
+- Folk — Folks
+- Salmon
+- Could
+- Would
+- Should
+- Light — Lights
+- Night
+- Right
+- Fight
+- Bright
+- Might
+- Sight
+- Tight
+- Flight
+- Daughter — Daughters
+- Eight
+- Weight
+- Height
+- Freight
+- Neighbour — Neighbor
+- Through
+- Though
+- Thought
+- Bought
+- Caught
+- Taught
+- Brought
+- Fought
+- High
+- Thigh
+- Sigh
+- Honour — Honor | Honourable | Honorable
+- Heir — Heiress
+- Exhaust — Exhausted
+- Exhibit — Exhibition
+- Ghastly
+- Ghetto
+- Gherkin
+- Ghoul
+- Rhyme — Rhymes
+- Rhythm
+- Rhino
+- Rhinoceros
+- Rhubarb
+- What
+- When
+- Where
+- Why
+- Which
+- While
+- White
+- Whale
+- Wheel
+- Whisper
+- Wheat
+- Christmas
+- Fasten — Fastened
+- Often
+- Soften
+- Whistle — Whistles
+- Thistle — Thistles
+- Bristle — Bristles
+- Hustle
+- Bustle
+- Mortgage — Mortgages
+- Scissors
+- Science — Scientist
+- Scene
+- Scent
+- Muscle — Muscles
+- Ascend
+- Descend
+- Fascinate
+- Fascinating
+- Guess
+- Guest
+- Guitar
+- Guard
+- Guide
+- Guilty
+- Build
+- Biscuit
+- Tongue — Tongues
+- League
+- Colleague
+- Vague
+- Plague
+- Rogue
+- Vogue
+- Catalogue
+- Dialogue
+- Aisle
+- Isle
+- Debris
+- Ballet
+- Buffet
+- Depot
+- Bouquet
+- Rapport
+- Corps
+- Wrangle
+- Cupboard — Cupboards
+- Raspberry — Raspberries
+- Handsome
+- Handkerchief
+- Sandwich
+- Grandma
+- Grandpa
+- Grandson
+- Granddaughter
+- Mnemonic
+- Indict — Indictment
+- Victuals
+
+### Tier 3: known to fans (194)
+
+- Hedge — Bridge | Badge | Edge | Fridge | Judge | Ledge | Dodge
+- Match — Watch | Catch | Kitchen | Witch | Itch | Scratch | Fetch | Butcher
+- Knell
+- Knave
+- Knoll
+- Knickers — Knickerbockers
+- Gnu — Gnus
+- Gnocchi
+- Gnarled — Gnarly
+- Gnash — Gnashing
+- Gnostic
+- Wrath
+- Wry
+- Wrought — Wrought iron
+- Wrung
+- Writhe
+- Wrack
+- Playwright
+- Wheelwright
+- Shipwright
+- Answerable
+- Sovereign — Sovereignty
+- Benign
+- Malign
+- Cologne
+- Feign
+- Phlegm
+- Paradigm
+- Diaphragm
+- Align — Alignment
+- Lasagne — Lasagna
+- Bologna
+- Poignant
+- Hasten
+- Glisten — Glistening
+- Christen — Christening
+- Moisten
+- Mistletoe
+- Apostle
+- Epistle
+- Jostle
+- Nestle — Nestled
+- Rustle
+- Bustling
+- Pestle
+- Crescent
+- Abscess
+- Isthmus
+- Asthma — Asthmatic
+- Psoriasis
+- Pseudonym — Pseudo
+- Ptolemy
+- Pneumatic
+- Coup
+- Faux
+- Rendezvous
+- Chassis
+- Hors d'oeuvre — Hors d'oeuvres
+- Gourmet
+- Beret
+- Chalet
+- Croquet
+- Ricochet
+- Valet
+- Silhouette
+- Rhetoric — Rhetorical
+- Rhapsody
+- Rheumatism
+- Rhododendron
+- Rhombus
+- Myrrh
+- Catarrh
+- Haemorrhage — Hemorrhage
+- Diarrhoea — Diarrhea
+- Herb — Herbs
+- Hourglass
+- Honorary
+- Vehicle
+- Shepherd — Shepherds
+- Annihilate
+- Khaki
+- Exhilarating — Exhilarate
+- Vehement
+- Thyme
+- Thames
+- Thomas
+- Plough
+- Bough
+- Dough
+- Drought
+- Neighbourhood
+- Straight — Straighten
+- Sleigh
+- Weigh — Weighs
+- Naughty
+- Slaughter
+- Ought
+- Ghoulish
+- Spaghetti
+- Ghana
+- Whey
+- Whelk — Whelks
+- Whim
+- Whimsical
+- Whip
+- Whiff
+- Whine
+- Whirl
+- Almond — Almonds
+- Balm — Lip balm
+- Psalmist
+- Embalm
+- Qualm
+- Alms
+- Caulk
+- Baulk — Balk
+- Folklore
+- Behalf
+- Calve
+- Halfway
+- Lincoln
+- Viscount
+- Indebted
+- Doubtless
+- Subtly
+- Succumb
+- Jamb — Door jamb
+- Aplomb
+- Dumbbell
+- Numbskull
+- Solemnly
+- Damned
+- Limn
+- Clapboard
+- Blackguard
+- Gauge
+- Guarantee
+- Guerrilla
+- Guillotine
+- Guinea pig — Guinea
+- Guild
+- Disguise
+- Baguette
+- Boutique
+- Antique
+- Unique
+- Technique
+- Physique
+- Cheque
+- Plaque
+- Mosque
+- Opaque
+- Grotesque
+- Picturesque
+- Mosquito
+- Bisque
+- Conquer
+- Liquor
+- Debut
+- Corpuscle
+- Science-fiction
+- Scythe
+- Scimitar
+- Scenery
+- Discipline
+- Fluorescent
+- Adolescent
+- Ascent
+- Descent
+- Obscene
+- Jeopardy
+- Leopard
+- Business
+- February
+- Parliament
+- Choir
+- Chorus
+- Choreography
+- Chord
+- Chaos
+- Character
+- Chemist — Chemistry
+- Christ
+- Chrome
+- Chronic
+- Ache
+- Anchor
+- Echo
+- Mechanic
+- Orchestra
+- School
+- Stomach
+- Technology
+- Ptomaine
+
+### Tier 4: obscure (24)
+
+- Gneiss
+- Knout
+- Pharaoh
+- Yacht — Yachts
+- Czar
+- Tsar
+- Tsunami
+- Bourgeois
+- Draught — Draughts
+- Comptroller
+- Victualler
+- Psittacosis
+- Wright
+- Worcestershire
+- Worcester
+- Leicester
+- Gloucester
+- Woolwich
+- Greenwich
+- Norwich
+- Edinburgh
+- Arkansas
+- Illinois
+- Connecticut
+
+### Tier 5: expert (6)
+
+- Ptisan
+- Ctenophore
+- Mnemosyne
+- Gnomon
+- Pneumatology
+- Phthalate — Phthalates
+
+### Tier 6: rare jackpots (1)
+
+- Ptarmigan — Ptarmigans
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Cat | Dog | Sun — "Every letter in that word is spoken; there is no silent letter."
+- Silent | Letter | Quiet — "That is a word about silence, but each letter in it is spoken."

@@ -1,0 +1,235 @@
+id: insurance-companies
+text: Name an insurance company or health fund.
+category: misc
+flavor: Cover for fire, flood and theft. Ask about sea monsters and the agent goes very quiet.
+rules: Any real insurer, health fund or insurance brand, past or present, from any country.
+---
+1 AAMI | Aami | Ammy | Ammi
+1 NRMA | NRMA Insurance | National Roads and Motorists' Association | NMRA
+1 Allianz | Alianz | Allianz Australia | Allians
+1 Medibank | Medibank Private | Medi bank | Medibanc
+1 Bupa | BUPA | Boopa | Bupa Australia
+1 Budget Direct | Budget Direct Insurance
+1 RACV | RACV Insurance
+1 Youi | You-i | Yoo-ee | Youie
+2 HCF | Hospitals Contribution Fund
+2 nib | NIB | nib Health Funds
+2 HBF | HBF Health
+2 Australian Unity
+2 Teachers Health | Teachers Health Fund
+2 Defence Health
+2 GMHBA
+3 Frank Health Insurance | Frank
+2 ahm | AHM | ahm health insurance
+3 CUA Health | Health Partners
+3 Westfund
+3 Health.com.au
+3 Peoplecare
+2 Suncorp | Suncorp Group | Suncorp Insurance
+2 GIO
+2 Vero
+2 Shannons
+2 Apia
+2 Bingle
+2 Insurance Australia Group | IAG
+2 CGU
+3 SGIO | SGIC
+2 RACQ
+2 RAC | RAC WA | RAC Insurance
+2 RAA | RAA Insurance
+3 RACT
+2 QBE | QBE Insurance
+2 Zurich | Zurich Insurance
+2 AIA | AIA Australia
+2 TAL
+2 MLC | MLC Life
+2 AMP | Australian Mutual Provident | AMP Society
+2 Real Insurance
+2 Woolworths Insurance
+2 Coles Insurance
+3 ING Insurance
+3 Huddle Insurance | Huddle
+3 Hollard
+3 Bendigo Insurance
+3 Qantas Insurance
+3 Virgin Money Insurance
+3 Kogan Insurance
+2 Cover-More | Covermore | Cover More
+3 1Cover
+3 World Nomads
+3 Fast Cover
+3 Southern Cross Travel Insurance | SCTI
+3 PetSure
+3 Bow Wow Meow
+3 Pet Insurance Australia | PIA
+3 Knose
+2 Prudential | Prudential plc | Prudential Financial
+2 MetLife | Met Life
+2 AXA
+2 Aviva
+3 Generali | Assicurazioni Generali
+3 Munich Re
+3 Swiss Re
+2 Lloyd's of London | Lloyd's | Lloyds of London
+2 Berkshire Hathaway | GEICO | Geico
+2 State Farm
+2 Allstate
+3 Progressive
+3 Liberty Mutual
+3 Nationwide
+3 Farmers Insurance
+3 USAA
+3 Travelers | The Travelers Companies
+3 Chubb
+2 AIG | American International Group
+3 The Hartford | Hartford
+3 New York Life
+3 Northwestern Mutual
+3 MassMutual
+3 Aflac
+3 UnitedHealth | UnitedHealthcare | United Healthcare
+3 Anthem | Elevance Health | Elevance
+3 Cigna
+3 Aetna
+3 Humana
+3 Kaiser Permanente | Kaiser
+3 Blue Cross Blue Shield | Blue Cross | Blue Shield | BCBS
+3 Manulife | John Hancock
+3 Sun Life | Sun Life Financial
+3 Great-West Lifeco | Canada Life
+3 Intact | Intact Financial
+3 Legal & General | Legal and General
+3 Direct Line
+3 Admiral
+3 Hastings Direct
+3 Churchill
+3 Saga Insurance
+3 LV= | Liverpool Victoria
+3 Royal London
+3 Phoenix Group | Standard Life
+3 RSA | Royal & Sun Alliance | Royal and SunAlliance
+3 Ping An | Ping An Insurance
+3 China Life | China Life Insurance
+3 PICC | People's Insurance Company of China
+3 China Pacific Insurance | CPIC
+3 Nippon Life
+3 Dai-ichi Life | Dai-ichi
+3 Tokio Marine | Tokio Marine & Nichido
+3 Sompo | Sompo Japan
+3 MS&AD
+3 Samsung Life | Samsung Fire & Marine
+3 LIC | Life Insurance Corporation of India
+3 HDFC Life
+3 ICICI Lombard | ICICI Prudential
+3 Great Eastern
+3 Old Mutual
+3 Sanlam
+3 Discovery | Discovery Health | Vitality
+3 Ergo
+3 Mapfre
+3 Mutua Madrileña
+3 CNP Assurances
+3 Groupama
+3 Ageas
+3 NN Group | Nationale-Nederlanden
+3 Achmea
+3 Baloise
+3 Helvetia
+3 Swiss Life
+3 Talanx | HDI
+3 Hannover Re
+3 SCOR
+3 Gen Re | General Re
+3 Everest Re
+3 Tower Insurance
+2 AA Insurance
+2 Southern Cross Health Insurance | Southern Cross Health
+3 State Insurance
+3 AMI
+3 ACC | Accident Compensation Corporation
+3 icare | iCare
+3 WorkSafe Victoria | WorkSafe
+3 WorkCover | WorkCover Queensland
+3 TAC | Transport Accident Commission
+3 Comcare
+3~ Medicare :: Medicare is the government's health scheme rather than a fund, but it is insurance. Fair enough.
+3 ReturnToWorkSA
+3 EML | Employers Mutual
+3 Gallagher | Arthur J. Gallagher
+3 Marsh | Marsh McLennan
+3 Aon
+3 Willis Towers Watson | WTW | Willis
+3 Steadfast
+3 PSC Insurance
+3 AUB Group | Austbrokers
+3 Compare the Market
+3 iSelect
+3 Choosi
+3 Canstar
+3 Finder
+3 Clearsurance
+3 Latitude Insurance
+3 Westpac General Insurance | BT Insurance
+3 CommInsure
+3 ANZ Insurance | OnePath
+3 Colonial Mutual | Colonial
+3 National Mutual | AXA Australia
+3 Mercantile Mutual
+3 City Mutual
+3 FAI Insurance | FAI
+3 HIH Insurance | HIH
+3 NZI
+3 Lumley | Lumley General
+3 Calliden
+3 Elders Insurance
+3 Club Marine
+3 Hallmark Insurance
+3 Guild Insurance
+3 Medical Indemnity Protection Society | MIPS
+3 Avant
+3 MDA National
+3 ClearView
+3 Neos Life
+3 Integrity Life
+3 Resolution Life
+3 St Lukes Health | St. Luke's Health
+3 Navy Health
+3 Police Health
+3 Doctors' Health Fund | Doctors Health Fund
+3 Nurses & Midwives Health | Nurses and Midwives Health
+3 Phoenix Health Fund
+3 Reserve Bank Health Society
+3 Queensland Country Health Fund | Queensland Country Health
+3 Health Care Insurance | HCi
+3 Mildura Health Fund
+3 Latrobe Health Services
+3 Emergency Services Health | ESH
+3 UniHealth | Uni Health
+3 Onemedifund
+3 CBHS | CBHS Health Fund
+3 Transport Health
+3 rt health | RT Health
+3 Union Health | TUH | TUH Health Fund
+3 ACA Health
+3 Health Insurance Fund of Australia | HIF
+3 GU Health
+3 Hunter Health Insurance
+3 Hiscox
+3 Beazley
+3 Markel
+3 Lemonade
+3 Root Insurance | Root
+3 Oscar Health | Oscar
+3 Hippo
+3 Clover Health
+3 Zego
+3 Cuvva
+3 By Miles
+3 Bought By Many | ManyPets
+3 Petplan
+3 Trupanion
+4 Equitable Life Assurance Society | The Equitable
+4 Sun Fire Office
+4 Hand in Hand Fire Office
+6 Amicable Society :: Founded in London in 1706, the Amicable Society for a Perpetual Assurance Office is often called the first life insurance company in the world.
+x Insurance | Policy | Premium | Excess :: name an insurer, not an insurance word

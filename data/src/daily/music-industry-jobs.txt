@@ -1,0 +1,96 @@
+id: music-industry-jobs
+text: Name a job in the music industry.
+category: culture
+flavor: The show must go on, even here. Roadies haul speakers through the dark, and the bass never stops.
+rules: Any real job in making, recording, performing, selling or managing music, on stage or behind it.
+---
+1 Singer | Vocalist | Lead singer | Backing singer | Backup singer | Siner
+1 Musician | Muso | Musicain | Musican | Session musician
+1 DJ | Disc jockey | Deejay | Radio DJ | Club DJ
+1 Songwriter | Song writer | Lyricist | Lyric writer
+1 Producer | Music producer | Record producer | Beatmaker | Beat maker | Producor
+1 Composer | Composor | Music composer
+1 Band manager | Manager | Music manager | Artist manager | Talent manager
+2 Sound engineer | Audio engineer | Recording engineer | Mixing engineer | Sound tech | Sound technician | Front of house engineer
+2 Roadie | Road crew | Stagehand | Stage hand | Roadies | Backline tech
+2 Conductor | Orchestra conductor | Bandleader | Band leader | Maestro
+2 Drummer | Percussionist
+2 Guitarist | Bassist | Bass player | Guitar player
+2 Pianist | Keyboardist | Keyboard player | Keys player
+2 Violinist | Cellist | Fiddler | Violist
+2 Rapper | MC | Emcee
+2 Music teacher | Music tutor | Piano teacher | Guitar teacher | Singing teacher | Voice teacher | Vocal coach
+2 Record label executive | A&R | A and R | Artists and repertoire | Talent scout | A&R rep
+2 Tour manager | Road manager | Tour manger
+2 Promoter | Concert promoter | Gig promoter | Booking agent | Agent
+2 Publicist | Music publicist | PR manager
+2 Music journalist | Music critic | Music reviewer | Music writer
+2 Radio presenter | Radio host | Radio announcer
+2 Lighting designer | Lighting tech | Lighting technician | Light tech
+2 Stage manager | Production manager
+2 Mastering engineer | Mastering
+2 Session singer | Backing vocalist
+2 Busker | Street performer | Street musician
+2 Choreographer | Backup dancer | Dancer | Back-up dancer
+2 Music video director | Video director
+2 Instrument maker | Luthier | Guitar maker | Violin maker | Piano maker
+2 Piano tuner | Piano technician | Guitar tech | Drum tech
+2 Music therapist
+2 Orchestra member | Orchestral musician | Choir member | Chorister
+2 Music store worker | Record store clerk | Music shop assistant
+2 Merch seller | Merchandiser | Merch manager | Merchandise manager
+2 Security | Bouncer | Crowd security
+3 Arranger | Orchestrator | Music arranger
+3 Music publisher | Publishing manager
+3 Music supervisor | Music director | Musical director
+3 Copyist | Music copyist | Music engraver | Engraver
+3 Accompanist | Repetiteur | Répétiteur | Collaborative pianist
+3 Concertmaster | Leader of the orchestra | Concertmistress
+3 Organist | Church organist
+3 Cantor | Choir director | Choirmaster | Choir master | Chorus master
+3 Opera singer | Soprano | Tenor | Baritone | Mezzo-soprano | Bass singer
+3 Film composer | Game composer | Jingle writer | Jingle composer
+3 Sound designer | Foley artist
+3 Monitor engineer | Monitor mixer
+3 Pyrotechnician | Pyro technician | Pyro tech
+3 Rigger | Production rigger
+3 Venue manager | Festival director | Festival organiser | Festival organizer
+3 Ticketing manager | Box office manager | Ticket seller
+3 Talent buyer | Booker | Booking manager
+3 Entertainment lawyer | Music lawyer
+3 Business manager | Royalty accountant | Music accountant
+3 Royalties administrator | Royalty manager
+3 Playlist curator | Playlist editor
+3 Streaming editor | Music programmer | Radio programmer | Program director
+3 Social media manager | Content creator | Digital marketer
+3 Graphic designer | Album cover designer | Album artist | Cover artist
+3 Photographer | Music photographer | Concert photographer
+3 Stylist | Wardrobe stylist | Costume designer
+3 Makeup artist | Hair stylist
+3 Bodyguard | Personal security
+3 Personal assistant | Artist assistant
+3 Tour bus driver | Bus driver | Driver
+3 Caterer | Tour caterer
+3 Studio manager | Studio owner | Recording studio manager
+3 Tape operator | Assistant engineer | Studio assistant | Runner
+3 Remixer | Remix artist
+3 Ghostwriter | Ghost producer | Topliner | Top-liner
+3 Vocal producer | Vocal tuner
+3 Beat seller | Sample maker | Sample pack producer
+3 Musicologist | Ethnomusicologist | Music historian
+3 Music librarian | Orchestra librarian
+3 Archivist | Sound archivist
+3 Conductor's assistant | Assistant conductor
+3 Click track operator | Playback engineer | Playback operator
+3 Drum programmer
+3 Synthesiser programmer | Synth programmer | Synthesizer programmer
+3 Orchestra manager | Ensemble manager
+3 Artistic director
+3 Session drummer | Session guitarist | Session bassist | Session player
+3 Tribute act | Cover band musician | Wedding singer | Wedding band
+3 Karaoke host | KJ | Karaoke jockey
+4 Bandsman | Bandswoman | Military musician
+4 Bell ringer | Campanologist
+6 Carillonneur | Carillonist | Carilloneur :: A carillonneur plays a carillon: at least 23 tuned bells in a tower, struck from a keyboard played with fists and feet.
+x Fan | Groupie | Audience :: fans love the music, but it's not a job
+x Music lover :: lovely, but unpaid

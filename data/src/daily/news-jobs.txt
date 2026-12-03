@@ -1,0 +1,116 @@
+id: news-jobs
+text: Name a job in news, journalism or publishing.
+category: culture
+flavor: Stop the presses: something has surfaced off the coast. Every desk in the newsroom wants the story.
+rules: Any real job in newspapers, magazines, TV or radio news, online news, or book publishing.
+---
+1 Journalist | Journo | Jornalist | Journelist | Journalest
+1 Reporter | News reporter | Repoter | Reportor
+1 Editor | Editer | Edditor | Newspaper editor
+1 News presenter | Newsreader | News anchor | Anchor | Newscaster | News reader | Anchorman | Anchorwoman
+1 Photographer | Photojournalist | Press photographer | News photographer | Photo journalist
+1+ Writer / Author | Columnist / Colomnist / Collumnist
+1 Weather presenter | Weatherman | Weather girl | Weather reporter | Meteorologist | Weather man
+2 Foreign correspondent | Correspondent | Overseas correspondent | War correspondent
+2 Political reporter | Political correspondent | Political editor | Press gallery journalist
+2 Sports reporter | Sports journalist | Sports editor
+2 Editor-in-chief | Editor in chief | Chief editor | EIC
+2 Sub-editor | Subeditor | Sub editor | Copy editor | Copyeditor | Sub
+2 Proofreader | Proof reader | Proofer
+2 Fact checker | Fact-checker | Verification editor
+2 Producer | News producer | Executive producer | Segment producer
+2 Camera operator | Cameraman | Camerawoman | Camera person | Video journalist | VJ
+2 Sound recordist | Sound operator | Audio technician
+2 News director | Head of news | News editor | Chief of staff
+2 Publisher | Book publisher | Newspaper publisher | Proprietor | Newspaper owner | Media mogul
+2 Literary agent | Agent
+2 Illustrator | Cartoonist | Political cartoonist | Comic artist
+2 Graphic designer | Designer | Page designer | Layout artist
+2 Critic | Film critic | Book reviewer | Restaurant critic | Reviewer | Food critic | Theatre critic
+2 Radio host | Radio presenter | Talkback host | Shock jock | Announcer
+2 Podcaster | Podcast host | Podcast producer
+2 Blogger | Newsletter writer | Substacker
+2 Investigative journalist | Investigative reporter
+2 Data journalist
+2 Business reporter | Finance reporter | Business editor | Economics editor | Finance journalist
+2 Crime reporter | Police reporter | Court reporter
+2 Entertainment reporter | Showbiz reporter | Gossip columnist | Celebrity reporter
+2 Feature writer | Features editor
+2 Opinion writer | Opinion editor | Op-ed writer | Leader writer | Editorial writer
+2 Paperboy | Paper boy | Paper girl | Newspaper delivery | Paper run | Newsboy | Newsie
+2 Newsagent | Newsagency owner
+2 Press secretary | Media adviser | Media advisor | Spin doctor
+2 Publicist | PR officer | Public relations officer | Media relations
+2 Ghostwriter | Ghost writer
+2 Translator | Interpreter
+2 Copywriter | Advertising copywriter
+2 Social media editor | Social media manager | Audience editor
+2 Web editor | Digital editor | Online editor
+2 Printer | Press operator | Pressman | Print worker | Printing press operator
+2 Typesetter | Compositor
+3 Stringer | Freelancer | Freelance journalist
+3 Cadet | Cadet journalist | Trainee journalist | Intern
+3 Copy boy | Copy girl | Copy kid
+3 Night editor | Overnight editor
+3 Picture editor | Photo editor
+3 Chief sub-editor | Chief sub | Chief subeditor
+3 Managing editor | Deputy editor | Associate editor | Assistant editor
+3 Commissioning editor | Acquisitions editor
+3 Developmental editor | Structural editor | Line editor
+3 Indexer
+3 Book designer | Cover designer
+3 Literary editor | Books editor
+3 Travel writer | Travel editor
+3 Food writer | Food editor
+3 Fashion editor | Beauty editor | Style editor
+3 Science reporter | Science journalist | Medical reporter | Health reporter
+3 Technology reporter | Tech journalist
+3 Environment reporter | Climate reporter
+3 Education reporter
+3 Rural reporter | Agriculture reporter | Country reporter
+3 Music journalist | Music critic
+3 Video editor | News video editor
+3 Floor manager | Studio manager
+3+ Vision mixer | TV director / Director
+3 Autocue operator | Teleprompter operator | Prompter
+3 Satellite truck operator | OB technician | Outside broadcast engineer
+3 Live cross reporter | Roving reporter | Field reporter
+3 Traffic reporter | Helicopter reporter | Eye in the sky
+3 Breaking news editor | Live blogger | Live blog editor
+3 Wire reporter | Wire service journalist | Agency reporter
+3 Bureau chief
+3 Ombudsman | Readers' editor | Public editor
+3 Standards editor | Legal reader | Media lawyer
+3 Researcher | News researcher | Librarian | News librarian | Archivist
+3 Crossword setter | Crossword compiler | Puzzle editor | Cruciverbalist
+3 Horoscope writer | Astrologer
+3 Agony aunt | Advice columnist | Agony uncle
+3 Obituary writer | Obituarist
+3 Letters editor
+3 Sports commentator | Race caller
+3 Talkback producer | Panel operator | Panel op
+3 Newsroom manager
+3 Graphic journalist | Infographics designer | Data visualisation designer
+3 Audience researcher | Analytics editor | SEO editor
+3 Advertising sales | Ad sales rep | Classifieds manager | Media buyer
+3 Circulation manager | Distribution manager | Subscriptions manager
+3 Paper delivery driver | Newspaper truck driver
+3 Bookseller | Bookshop owner
+3 Literary scout | Book scout
+3 Rights manager | Foreign rights manager
+3 Marketing manager | Book publicist
+3 Audiobook narrator | Narrator
+3 Lexicographer | Dictionary editor
+3 Anthologist
+3 Calligrapher | Letterer | Comic letterer
+3 Colourist | Comic colourist | Colorist
+3 Inker | Penciller | Penciler
+3 Bookbinder
+3 Paper maker | Papermaker
+4 Stone hand | Stonehand
+4 Linotype operator
+4 Hot metal compositor
+4 Town crier
+4 Reader | Publisher's reader | Manuscript reader
+6 Printer's devil :: A printer's devil was a young apprentice in an old printing shop who mixed ink and fetched type, and usually got covered in black ink.
+x Newspaper | Magazine | Website :: that's the product, not the job

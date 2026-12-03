@@ -1,0 +1,171 @@
+id: political-parties
+text: Name a political party, from any country, past or present.
+category: history
+flavor: Red, blue, green and every shade between. Even the drowned cities had elections, once.
+rules: Any real political party from any country or era, by its name, short name or well-known nickname.
+---
+1 Labor Party | Labor | ALP | Australian Labor Party | Laber | Labor Partie
+1 Labour Party | Labour | UK Labour | British Labour | Labour party UK
+1 Liberal Party | Liberals | Libs | Liberal Party of Australia | Liberal | Libral Party
+1 The Greens | Greens | Australian Greens | Green Party | Green party | Greens party
+1 Democratic Party | Democrats | Democrat | Dems | Democratic party | Democractic Party
+1 Republican Party | Republicans | GOP | Grand Old Party | Republican | Repulican Party
+1 Conservative Party | Conservatives | Tories | Tory | Tory Party | Conservative and Unionist Party
+1 National Party | Nationals | The Nationals | Nats | Country Party | National Party of Australia
+1 One Nation | Pauline Hanson's One Nation | One Nation Party
+2 Liberal National Party | LNP | Liberal National Party of Queensland
+2~ Coalition | The Coalition | Liberal-National Coalition :: The Coalition is really the Liberals and Nationals together, not one party, but close enough.
+2 Liberal Democrats | Lib Dems | Lib Dem | Liberal Democrat Party
+2 Scottish National Party | SNP
+2 Reform UK | Brexit Party | Reform
+2 UKIP | UK Independence Party
+2 Plaid Cymru | Plaid
+2 Sinn Féin | Sinn Fein | Shin Fain
+2 Fianna Fáil | Fianna Fail
+2 Fine Gael
+2 Democratic Unionist Party | DUP
+2 Communist Party of China | Chinese Communist Party | CCP | CPC
+2 Communist Party of the Soviet Union | CPSU | Soviet Communist Party | Bolsheviks | Bolshevik Party
+2 Indian National Congress | Congress Party | INC
+2 Bharatiya Janata Party | BJP | Bharatiya Janta Party
+2 African National Congress | ANC
+2 Christian Democratic Union | CDU | Christian Democrats
+2 Social Democratic Party of Germany | SPD | Social Democrats
+3 Alternative for Germany | AfD | Alternative für Deutschland
+2 Liberal Party of Canada | Canadian Liberals
+2 Conservative Party of Canada | Canadian Conservatives
+2 New Democratic Party | NDP
+3 Bloc Québécois | Bloc Quebecois
+2 New Zealand Labour Party | NZ Labour
+2 New Zealand National Party | NZ National | NZ Nats
+2 ACT Party | ACT New Zealand | ACT
+2 New Zealand First | NZ First
+2 Te Pāti Māori | Te Pati Maori | Māori Party | Maori Party
+2 Green Party of Aotearoa | NZ Greens
+2 Whig Party | Whigs | Whig
+2 Federalist Party | Federalists
+3 Democratic-Republican Party | Democratic-Republicans | Jeffersonian Republicans
+2 Libertarian Party | Libertarians
+2 Australian Democrats | Aussie Democrats
+2 Palmer United Party | United Australia Party | UAP | Clive Palmer's party
+2 Katter's Australian Party | KAP | Katter's party
+2 Jacqui Lambie Network | Lambie Network | JLN
+2 Animal Justice Party | Animal Justice
+3 Shooters, Fishers and Farmers Party | Shooters Fishers and Farmers | SFF
+3 Liberal Democratic Party | Liberal Democrats Australia | LDP | Libertarian Party Australia
+2 Country Liberal Party | CLP
+3 Family First | Family First Party
+3 Democratic Labour Party | DLP
+3 Nick Xenophon Team | NXT | Centre Alliance
+3 Sustainable Australia Party
+3 Pirate Party | Pirate Party Australia | Pirates
+3 Socialist Alliance | Victorian Socialists
+3 Communist Party of Australia | CPA
+3 Protectionist Party | Free Trade Party
+3 Commonwealth Liberal Party | Fusion Party
+3 Nationalist Party | Nationalist Party of Australia
+3 Liberal Democratic Party of Japan | LDP Japan | Jimintō | Jiminto
+3 Constitutional Democratic Party of Japan | CDP
+3 Komeito | Kōmeitō
+3 Kuomintang | KMT | Nationalist Party of China | Guomindang
+3 Democratic Progressive Party | DPP
+3 Workers' Party of Korea | WPK
+3+ People Power Party | Democratic Party of Korea
+3 People's Action Party | PAP
+3 United Malays National Organisation | UMNO
+3 Pakatan Harapan
+3 Pakistan Muslim League | PML-N | Muslim League | All-India Muslim League
+3 Pakistan Tehreek-e-Insaf | PTI
+3 Pakistan Peoples Party | PPP
+3 Awami League
+3 Aam Aadmi Party | AAP
+3 Communist Party of India | CPI | CPI(M)
+3 Shiv Sena
+3 Golkar
+3 PDI-P | Indonesian Democratic Party of Struggle
+3 Justice and Development Party | AKP
+3 Republican People's Party | CHP
+3 Likud
+3 Israeli Labor Party | Avoda
+3 Ba'ath Party | Baath Party | Ba'ath
+3 Wafd Party | Wafd
+3 United Russia | Yedinaya Rossiya
+3 Law and Justice | PiS | Prawo i Sprawiedliwość
+3 Civic Platform | PO
+3 Fidesz
+3 Syriza
+3 New Democracy | Nea Dimokratia
+3 PASOK
+3 Brothers of Italy | Fratelli d'Italia
+3 Forza Italia
+3 Lega | Northern League | Lega Nord
+3 Five Star Movement | M5S | Movimento 5 Stelle
+3 Christian Democracy | Democrazia Cristiana
+3 Italian Communist Party | PCI
+3 Renaissance | La République En Marche | En Marche | LREM
+3 Les Républicains | The Republicans (France)
+3 National Rally | Rassemblement National | Front National | National Front
+3 French Socialist Party | Parti Socialiste | PS
+3 La France Insoumise | LFI | France Unbowed
+3 Spanish Socialist Workers' Party | PSOE
+3 People's Party | Partido Popular | PP
+3 Vox
+3 Podemos
+3 Sumar
+3 Swedish Social Democratic Party | Social Democrats (Sweden) | Socialdemokraterna
+3 Sweden Democrats
+3 Moderate Party | Moderaterna
+3 Norwegian Labour Party | Arbeiderpartiet
+3 Progress Party | Fremskrittspartiet
+3 Danish Social Democrats | Socialdemokratiet
+3 Venstre
+3 Finns Party | True Finns
+3 Centre Party
+3 Free Democratic Party | FDP
+3 The Left | Die Linke
+3 Alliance 90/The Greens | German Greens | Die Grünen | Die Grunen
+3 Christian Social Union | CSU
+3 Austrian People's Party | ÖVP | OVP
+3 Freedom Party of Austria | FPÖ | FPO
+3 Swiss People's Party | SVP
+3 Party for Freedom | PVV
+3 People's Party for Freedom and Democracy | VVD
+3 Social Democratic and Labour Party | SDLP
+3 Ulster Unionist Party | UUP
+3 Alliance Party of Northern Ireland | Alliance Party
+3 Co-operative Party | Co-op Party
+3 Monster Raving Loony Party | Official Monster Raving Loony Party | Loony Party
+3 Morena | National Regeneration Movement
+3 Institutional Revolutionary Party | PRI
+3 National Action Party | PAN
+3 Workers' Party | PT | Partido dos Trabalhadores
+3 Liberal Party (Brazil) | PL
+3 Peronist Party | Justicialist Party | Peronists
+3 Radical Civic Union | UCR
+3 Communist Party of Cuba
+3 Sandinista National Liberation Front | Sandinistas | FSLN
+3 Zanu-PF | ZANU-PF | ZANU
+3 Economic Freedom Fighters | EFF
+3 Democratic Alliance | DA
+3 Inkatha Freedom Party | IFP
+3 Chama Cha Mapinduzi | CCM
+3 All Progressives Congress | APC
+3 Progressive Conservative Party | PC Party
+3 Reform Party | Reform Party of the United States
+3 Green Party of the United States | US Greens
+3 Bull Moose Party | Progressive Party
+3 Know Nothing Party | Know-Nothings | American Party
+3 Free Soil Party | Free Soilers
+3 Populist Party | People's Party (US)
+3 Socialist Party of America
+3 Constitution Party
+3 Nazi Party | NSDAP | National Socialist German Workers' Party
+3 Fascist Party | National Fascist Party | PNF
+3 Jacobins | Jacobin Club
+3 Girondins | Girondists
+4 Natural Law Party
+4 Science Party | Science Party Australia
+6 Rhinoceros Party | Parti Rhinocéros | Rhino Party :: A Canadian joke party founded in 1963, it once promised to repeal the law of gravity and to count Canada's money in base-eight.
+x Parliament | Senate :: that is where parties sit, not a party itself
+x Independent | Independents :: an independent is someone who runs without a party
+x Communism | Socialism | Capitalism :: those are ideas or systems; name an actual party

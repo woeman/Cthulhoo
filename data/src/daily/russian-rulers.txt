@@ -1,0 +1,98 @@
+id: russian-rulers
+text: Name a ruler or leader of Russia, past or present.
+category: history
+flavor: Onion domes under snow, and a long line of crowns, red stars and portraits staring down the frozen centuries.
+rules: Any tsar, empress, grand prince, Soviet leader, president or prime minister who ruled or led Russia, the USSR or Kievan Rus'.
+---
+1 Vladimir Putin | Putin | Vladamir Putin | Vladimir Puttin | Pootin
+1 Joseph Stalin | Stalin | Josef Stalin | Iosif Stalin | Joseph Stallin | Uncle Joe
+1 Vladimir Lenin | Lenin | Vladimir Ilyich Lenin | Vladimir Ulyanov | Lennin
+1 Peter the Great | Peter I | Pyotr I | Peter the Grate
+1 Catherine the Great | Catherine II | Yekaterina II | Katherine the Great
+1 Ivan the Terrible | Ivan IV | Ivan Grozny | Ivan the Terible
+1 Nicholas II | Tsar Nicholas II | Nicholas the Second | Nikolai II | Czar Nicholas II | Nicolas II
+1 Mikhail Gorbachev | Gorbachev | Gorby | Michael Gorbachev | Mikhail Gorbachov | Gorbachov
+1 Boris Yeltsin | Yeltsin | Boris Yeltzin | Boris Eltsin
+2 Nikita Khrushchev | Khrushchev | Kruschev | Khruschev | Krushchev | Nikita Kruschev
+2 Leonid Brezhnev | Brezhnev | Breshnev | Brezhniev
+2 Yuri Andropov | Andropov | Yury Andropov
+2 Konstantin Chernenko | Chernenko | Chernenco
+2 Georgy Malenkov | Malenkov | Georgi Malenkov
+2 Dmitry Medvedev | Medvedev | Dmitri Medvedev | Medvedyev
+2 Alexander Kerensky | Kerensky | Kerenski
+2 Alexander I | Tsar Alexander I | Alexander the Blessed
+2 Alexander II | Tsar Alexander II | Alexander the Liberator | Tsar Liberator
+2 Alexander III | Tsar Alexander III | Alexander the Peacemaker
+2 Nicholas I | Tsar Nicholas I | Nikolai I
+2 Paul I | Tsar Paul | Pavel I | Paul I of Russia
+2 Elizabeth of Russia | Empress Elizabeth | Elizaveta Petrovna | Elizabeth Petrovna
+2 Anna of Russia | Empress Anna | Anna Ivanovna | Anna Ioannovna
+2 Catherine I | Catherine I of Russia | Yekaterina I | Marta Skavronskaya
+2 Peter II | Peter II of Russia | Pyotr II
+2 Peter III | Peter III of Russia | Pyotr III
+2 Ivan VI | Ivan VI of Russia | Ivan Antonovich
+2 Ivan V | Ivan V of Russia
+2 Alexis of Russia | Alexei Mikhailovich | Tsar Alexis | Aleksey Mikhaylovich
+2 Michael I | Mikhail Romanov | Michael Romanov | Mikhail I | Michael Fyodorovich
+2 Feodor I | Fyodor I | Theodore I | Fedor I
+2 Feodor III | Fyodor III | Fedor III
+2 Boris Godunov | Godunov | Godunoff
+2 False Dmitry I | False Dmitry | Dmitry the Pretender | Pseudo-Dmitry
+2 Vasili IV | Vasily Shuysky | Vasily IV | Vasili Shuisky
+2 Ivan the Great | Ivan III | Ivan III of Russia
+2 Vasili III | Vasily III | Basil III
+2 Dmitry Donskoy | Dmitri Donskoi | Dmitry of the Don
+2 Ivan Kalita | Ivan I | Ivan Moneybags | Ivan I of Moscow
+2 Alexander Nevsky | Nevsky | Aleksandr Nevsky | Alexander Nevski
+2 Yaroslav the Wise | Yaroslav I | Jaroslav the Wise
+2 Vladimir the Great | Vladimir I | Volodymyr the Great | Saint Vladimir | Vladimir of Kiev
+2 Olga of Kiev | Saint Olga | Princess Olga | Olga of Kyiv
+2 Sviatoslav I | Svyatoslav | Sviatoslav the Brave
+2 Oleg of Novgorod | Oleg the Wise | Oleg | Prophetic Oleg
+2 Rurik | Rurik of Novgorod | Ryurik | Riurik
+2 Igor of Kiev | Prince Igor | Igor I
+2 Vladimir Monomakh | Monomakh | Vladimir II Monomakh
+2 Yuri Dolgorukiy | Yury Dolgoruky | Yuri Dolgoruky | Yuri the Long-Armed
+2 Andrey Bogolyubsky | Andrei Bogolyubsky
+2 Mikhail Mishustin | Mishustin
+2 Viktor Chernomyrdin | Chernomyrdin
+2 Yevgeny Primakov | Primakov
+2 Sergei Kiriyenko | Kiriyenko
+2 Mikhail Kasyanov | Kasyanov
+2 Mikhail Fradkov | Fradkov
+2 Viktor Zubkov | Zubkov
+2 Sergei Stepashin | Stepashin
+2 Yegor Gaidar | Gaidar
+2 Alexei Kosygin | Kosygin
+2 Nikolai Bulganin | Bulganin
+2 Nikolai Ryzhkov | Ryzhkov
+2 Valentin Pavlov
+2 Georgy Lvov | Prince Lvov | Georgi Lvov
+2 Sergei Witte | Witte | Count Witte
+2 Pyotr Stolypin | Stolypin
+2 Mikhail Kalinin | Kalinin
+2 Sofia Alekseyevna | Sophia Alekseyevna | Regent Sophia | Sophia of Russia
+2 Grand Duke Michael | Michael Alexandrovich | Mikhail II
+3 Anna Leopoldovna | Anna Leopoldovna regent
+3 Ivan II | Ivan the Fair | Ivan II of Moscow
+3 Simeon the Proud | Simeon of Moscow | Semyon the Proud
+3 Vasily I | Vasili I | Basil I of Moscow
+3 Vasily II | Vasili II | Vasily the Blind
+3 Yury of Zvenigorod | Yuri of Zvenigorod
+3 Daniel of Moscow | Daniil Aleksandrovich | Daniel Alexandrovich
+3 Yuri of Moscow | Yury Danilovich
+3 Vsevolod the Big Nest | Vsevolod III
+3 Mstislav the Great | Mstislav I
+3 Iziaslav I | Izyaslav Yaroslavich
+3 Sviatopolk the Accursed | Sviatopolk I
+3 Simeon Bekbulatovich | Sain-Bulat
+3 Fyodor II | Feodor II | Fyodor Godunov
+3 Władysław IV Vasa | Wladyslaw IV | Vladislav of Moscow
+3 Vyacheslav Molotov | Molotov
+3 Alexei Rykov | Rykov
+3 Yakov Sverdlov | Sverdlov
+6 Gennady Yanayev | Yanayev :: Soviet vice president who declared himself acting president during the failed August 1991 coup. He held the title for three days.
+x Rasputin | Grigori Rasputin | Anastasia | Leon Trotsky | Trotsky :: Close to power and famous, but never Russia's ruler.
+x Karl Marx | Marx | Friedrich Engels | Engels :: The Germans whose ideas inspired the Soviet state. They never led Russia.
+x Genghis Khan | Napoleon | Hitler :: An invader, not one of Russia's own rulers.
+x Tsar | Czar | Empress | Kremlin | Romanov | Romanovs :: Which one? Name the ruler.

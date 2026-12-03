@@ -1,0 +1,111 @@
+id: tradie-jobs
+text: Name a trade, or a tradie's job.
+category: misc
+flavor: Hi-vis on, ute loaded, smoko at ten. The pipes down here have leaked for a thousand years.
+rules: Any skilled trade or hands-on building, repair or maintenance job, by its proper name or Aussie nickname.
+---
+1 Electrician | Sparky | Sparkie | Electrition | Electricain | Lecky | Sparks
+1 Plumber | Plumba | Plummer | Plumer
+1 Carpenter | Chippy | Chippie | Carpentor | Joiner
+1 Builder | Home builder | Building contractor
+1 Bricklayer | Brickie | Bricky | Brick layer
+1 Painter | House painter | Painter and decorator | Decorator
+1 Mechanic | Motor mechanic | Car mechanic | Mechanick | Grease monkey
+1 Tiler | Tile layer | Tiller
+2 Plasterer | Plaster | Gyprocker | Gyprock fixer | Drywaller | Plasterboard fixer
+2 Roofer | Roof tiler | Roof plumber
+2 Welder | Boilermaker | Welder fitter | Weldor
+2 Landscaper | Landscape gardener | Gardener
+2 Concreter | Concretor | Concrete finisher | Cement finisher
+2 Glazier | Glass fitter | Glasier | Glazer
+2 Locksmith | Lock smith
+2 Air conditioning technician | Aircon tech | Air con installer | HVAC technician | HVAC | Refrigeration mechanic | Fridgie
+2 Cabinetmaker | Cabinet maker | Joiner and cabinetmaker
+2 Stonemason | Mason | Stone mason
+2 Fitter and turner | Fitter | Turner | Machinist
+2 Labourer | Laborer | Builder's labourer | BL | Trades assistant | TA
+2 Scaffolder | Scaffolding | Scaffie | Scaffy
+2 Excavator operator | Digger driver | Plant operator | Earthmover | Bobcat operator
+2 Crane operator | Crane driver | Dogman | Rigger
+2 Floor sander | Floor layer | Carpet layer | Flooring installer | Floorer
+2 Fencer | Fence builder | Fencing contractor
+2 Hairdresser | Barber | Hairstylist | Hair stylist
+2 Chef | Cook
+2 Baker | Pastry cook
+2 Butcher
+2 Panel beater | Smash repairer | Panelbeater | Spray painter | Auto body repairer
+2 Auto electrician | Auto sparky
+2 Diesel mechanic | Heavy diesel fitter | Heavy vehicle mechanic
+2 Pest controller | Exterminator | Pest control | Pest man
+2 Handyman | Handyperson | Handy man | Odd-job man
+2 Gasfitter | Gas fitter | Gas plumber
+2 Drainer | Drainlayer | Drain layer
+2 Arborist | Tree surgeon | Tree lopper | Tree loppers
+2 Signwriter | Sign writer | Sign maker
+2 Upholsterer | Upholstery | Upholsterer and trimmer | Motor trimmer
+2 Blacksmith | Smith | Farrier
+2 Shopfitter | Shop fitter
+2 Solar installer | Solar panel installer
+3 Sheet metal worker | Sheetmetal worker | Tinsmith | Tinker
+3 Steel fixer | Steelfixer | Reo fixer
+3 Formworker | Form worker | Formwork carpenter
+3 Renderer | Render | Solid plasterer
+3 Waterproofer | Waterproofing
+3 Insulation installer | Insulator
+3 Data cabler | Cabler | Communications technician | Comms tech
+3 Lift mechanic | Elevator mechanic | Lift technician
+3 Pool builder | Pool technician
+3 Paver | Paving | Pavier
+3 Surveyor | Land surveyor
+3 Demolition worker | Demolisher | Demo worker
+3 Window cleaner
+3 Gutter cleaner
+3 Chimney sweep | Sweep
+3 Thatcher
+3 Cooper
+3 Wheelwright
+3 Jeweller | Jeweler | Goldsmith | Silversmith
+3 Watchmaker | Clockmaker | Horologist
+3 Shoemaker | Cobbler | Shoe repairer | Bootmaker
+3 Tailor | Dressmaker | Seamstress
+3 Printer | Print finisher | Bookbinder
+3 Florist
+3 Boat builder | Shipwright
+3 Saddler | Leatherworker | Leather worker
+3 Toolmaker | Tool maker | Die maker
+3 Patternmaker | Pattern maker
+3 Millwright
+3 Sawmill worker | Sawyer | Timber cutter
+3 Glassblower | Glass blower
+3 Potter | Ceramicist
+3 Piano tuner | Piano technician
+3 Appliance repairer | Appliance technician
+3 Motorcycle mechanic
+3 Marine mechanic | Outboard mechanic
+3 Aircraft mechanic | Aircraft maintenance engineer | LAME
+3 Bicycle mechanic | Bike mechanic
+3 Plant mechanic
+3 Line worker | Linesman | Lineworker | Powerline worker
+3 Instrument technician | Instrument fitter
+3 Fibreglasser | Fiberglasser
+3 Ceiling fixer | Ceiling installer
+3 Stair builder | Stairbuilder
+3 Kitchen installer | Kitchen fitter
+3 Garage door installer
+3 Curtain installer | Blind installer
+3 Security system installer | Alarm installer
+3 Antenna installer | Antenna technician
+3 Irrigation technician
+3 Fire sprinkler fitter | Sprinkler fitter
+3 Shearer | Shed hand | Rouseabout
+3 Wool classer
+3 Engraver
+3 Taxidermist
+4 Lagger
+4 Dry stone waller | Stone waller
+4 Lead lighter | Leadlighter | Stained glass maker
+4 Pargeter
+4 French polisher
+4 Gilder
+6 Steeplejack :: A steeplejack climbs and repairs tall structures like church spires, chimneys and towers, often working from ropes and ladders high off the ground.
+x Architect :: architects design buildings, but it is a university profession, not a trade

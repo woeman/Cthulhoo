@@ -1,0 +1,112 @@
+id: film-crew-jobs
+text: Name a job on a film or TV set.
+category: culture
+flavor: Lights, camera, a long night on set. Somewhere below, a crew still waits for someone to yell cut.
+rules: Any real job done by cast or crew in making a film or TV show, before, during or after the shoot.
+---
+1 Director | Film director | Directer | Directo | TV director
+1 Actor | Actress | Acter | Cast member | Performer | Lead actor | Star
+1 Producer | Film producer | Producor | Produser | TV producer
+1 Camera operator | Cameraman | Camerawoman | Camera man | Camera person | Cameraperson | Cameramen
+1 Editor | Film editor | Video editor | Editer | Picture editor
+1 Screenwriter | Writer | Scriptwriter | Script writer | Screen writer | Screenplay writer
+1 Stunt performer | Stuntman | Stuntwoman | Stunt double | Stunt man | Stunt woman | Stuntie
+1 Makeup artist | Make-up artist | Makeup | Make up artist | Makup artist
+2 Cinematographer | Director of photography | DP | DOP | Cinematographor | Cinematografer
+2 Sound recordist | Sound mixer | Production sound mixer | Sound guy | Sound engineer
+2 Boom operator | Boom op | Boom mic operator | Boom swinger
+2 Costume designer | Costume maker | Costumier | Costumer | Costume desiner
+2 Wardrobe | Wardrobe assistant | Wardrobe supervisor | Dresser | Wardrobe department
+2 Hairdresser | Hair stylist | Hair and makeup | Hairstylist
+2 Set designer | Production designer | Set desiner
+2 Art director | Art department
+2 Set builder | Carpenter | Set carpenter | Construction crew
+2 Set decorator | Set dresser | Set dec
+2 Props master | Prop master | Property master | Props person | Prop maker | Props | Propmaker
+2 Gaffer | Chief lighting technician | Gafer
+2 Best boy | Best girl | Best boy electric | Best boy grip
+2 Grip | Key grip | Dolly grip
+2 Lighting technician | Electrician | Sparky | Spark | Lighting crew
+2 Assistant director | First assistant director | 1st AD | First AD | AD | Second assistant director
+2 Runner | Production assistant | PA | Set runner | Gofer | Go-fer
+2 Script supervisor | Continuity | Continuity person | Continuity supervisor
+2 Casting director | Casting agent | Casting
+2 Composer | Film composer | Music composer | Composor
+2 Visual effects artist | VFX artist | VFX | Special effects | CGI artist | Visual effects
+2 Special effects technician | SFX | Practical effects | Pyrotechnician | Pyro
+2 Stunt coordinator | Fight coordinator | Fight choreographer | Stunt co-ordinator
+2 Extra | Extras | Background actor | Background artist | Background extra | Supporting artist
+2 Location manager | Location scout | Locations
+2 Caterer | Catering | Craft services | Crafty | Craft service
+2 Animator | 3D animator | Animater
+2 Executive producer | EP | Exec producer
+2 Line producer | Co-producer | Associate producer
+2 Focus puller | First assistant camera | 1st AC | Assistant camera
+2 Clapper loader | Second assistant camera | 2nd AC | Clapper | Clapperboard operator | Slate operator
+2 Stand-in | Stand in | Body double | Photo double
+2 Voice actor | Voice-over artist | Voiceover | Voice artist
+2 Colourist | Colorist | Colour grader | Color grader
+2 Sound designer | Foley artist | Foley | Sound effects editor
+2 Production manager | Unit production manager | UPM | Production coordinator
+2 Unit publicist | Publicist | Still photographer | Stills photographer | Set photographer
+3 Showrunner | Show runner
+3 Storyboard artist | Storyboarder | Storyboard
+3 Dialogue coach | Dialect coach | Accent coach | Voice coach
+3 Intimacy coordinator
+3 Animal trainer | Animal wrangler | Wrangler | Horse wrangler
+3 Armourer | Armorer | Weapons master
+3 Medic | Set medic | Unit nurse
+3 Driver | Unit driver | Transport captain | Picture car coordinator
+3 Steadicam operator | Steadicam
+3 Drone operator | Drone pilot | Aerial cinematographer
+3 Digital imaging technician | DIT
+3 Data wrangler | Data manager
+3 Rigger | Rigging grip | Lighting rigger
+3 Dolly operator | Crane operator | Jib operator | Technocrane operator
+3 Matte painter | Concept artist
+3 Prosthetics artist | Special makeup effects | SFX makeup | Prosthetic makeup artist
+3 Puppeteer | Creature effects
+3 Choreographer | Dance choreographer
+3 Script editor | Story editor | Story producer
+3 Unit manager | Unit base manager
+3 Floor manager | Stage manager | Floor director
+3 Vision mixer | Technical director
+3 Autocue operator | Teleprompter operator | Prompter
+3 Re-recording mixer | Dubbing mixer | Mixer
+3 Music supervisor | Music editor
+3 ADR mixer | ADR | Dialogue editor
+3 Assistant editor | Edit assistant
+3 Compositor | Rotoscope artist | Roto artist
+3 Tutor | Studio teacher | Set tutor | Chaperone
+3 Security | Set security | Unit security
+3 Accountant | Production accountant
+3 Researcher | Fact checker
+3 Translator | Interpreter
+3 Wig maker | Wigmaker
+3 Scenic artist | Scenic painter | Set painter
+3 Greensman | Greens | Greensperson | Plant hire
+3 Swing gang | Swing
+3 Electrical rigger | Generator operator | Genny operator
+3 Safety officer | Safety supervisor
+3 Cast assistant | Personal assistant | Assistant to the director
+3 Second unit director | Second unit
+3 Video assist operator | Video assist | Playback operator
+3 Clearance coordinator | Clearances | Rights clearance
+3 Distributor | Film distributor | Sales agent
+3 Projectionist
+3 Trailer editor
+3 Title designer | Title sequence designer | Graphics designer
+4 Lead man | Leadman
+4 Grip department | Key rigging grip
+4 Loader
+4 Grip electric | Lamp operator
+4 Production buyer | Props buyer
+4 Costume standby | Wardrobe standby | Standby props | Standby carpenter | Standby painter
+4 Script coordinator
+4 Utility sound technician | Cable puller | Cable basher
+4 Pyrotechnics supervisor
+4 Marine coordinator | Water safety | Underwater camera operator
+4 Aerial coordinator | Helicopter pilot
+6 Foley walker :: A Foley artist who performs footsteps is often called a Foley walker, after Jack Foley, who added sound effects to Universal films in the 1920s.
+x Audience | Viewer | Critic :: they watch the finished film, but are not on the set
+x Usher :: ushers work in the cinema, not on the set

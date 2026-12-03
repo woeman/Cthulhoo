@@ -1,0 +1,106 @@
+id: things-with-engines
+text: Name something that has an engine or motor.
+category: science
+flavor: Pistons pumping, propellers turning, a deep growl in the dark water. Something down here has a motor too.
+rules: Any machine or vehicle that runs on an engine or electric motor, by its everyday name.
+---
+1 Car | Cars | Motor car | Auto | Automobile | Ute | Kar
+1 Truck | Trucks | Lorry | Semi | Semi-trailer | Big rig | Truk
+1 Motorbike | Motorcycle | Motor bike | Motorcyle | Dirt bike | Scooter | Moped | Vespa
+1 Bus | Buses | Busses | Coach | School bus
+1 Plane | Aeroplane | Airplane | Jet | Aircraft | Jumbo jet | Airoplane | Aeroplain
+1 Boat | Boats | Motorboat | Speedboat | Speed boat | Tinnie | Dinghy
+1 Train | Trains | Locomotive | Steam train | Tram | Light rail
+1 Lawnmower | Lawn mower | Mower | Ride-on mower | Ride on mower | Lawnmover | Victa
+1 Helicopter | Chopper | Helecopter | Helicoptor | Heli
+1 Tractor | Tractors | Tracter
+2 Rocket | Rockets | Space shuttle | Spaceship | Space ship
+2 Ship | Ships | Cruise ship | Ferry | Ocean liner | Container ship | Tanker | Tugboat | Tug
+2 Submarine | Sub | Submareen | Submerine
+2 Jet ski | Jetski | Jet-ski | Personal watercraft
+2 Quad bike | Quad | ATV | Four wheeler | Buggy | Dune buggy | Go-kart | Go kart | Gokart | Kart
+2 Fire engine | Fire truck | Firetruck | Fire Engine
+2 Ambulance | Ambulence | Ambo
+2 Police car | Cop car | Paddy wagon | Police van
+2 Tank | Army tank | Tanks
+2 Digger | Excavator | Bulldozer | Dozer | Backhoe | Bobcat | Crane | Forklift | Fork lift | Dump truck | Steamroller | Road roller
+2 Garbage truck | Rubbish truck | Bin truck | Dustcart
+2 Van | Minivan | Camper van | Campervan | Caravan | Motorhome | RV | Kombi
+2 Taxi | Cab | Uber
+2 Race car | Racing car | Formula 1 car | F1 car | Dragster | Supercar | V8 Supercar
+2 Electric scooter | E-scooter | E scooter | Lime scooter
+2 Electric bike | E-bike | Ebike | E bike
+2 Chainsaw | Chain saw | Chainsore
+2 Leaf blower | Blower | Leafblower
+2 Whipper snipper | Whippersnipper | Line trimmer | Weed eater | Strimmer | Brush cutter
+2 Hedge trimmer | Hedge cutter
+2 Generator | Genny | Generater
+2 Snowmobile | Snow mobile | Ski-doo | Skidoo
+2 Hovercraft | Hover craft
+2 Blimp | Airship | Zeppelin
+2 Drone | Drones | Quadcopter | Remote control plane | RC car | Remote control car
+2 Robot | Robots | Robot vacuum | Roomba
+2 Washing machine | Washer | Washing machien | Dryer | Clothes dryer | Tumble dryer
+2 Dishwasher | Dish washer
+2 Fridge | Refrigerator | Freezer | Frig
+2 Vacuum cleaner | Vacuum | Vacuum cleanor | Hoover | Vacume
+2 Blender | Food processor | Mixer | Stand mixer | Thermomix | Beater
+2 Fan | Ceiling fan | Pedestal fan | Desk fan | Air conditioner | Aircon | Air con
+2 Hair dryer | Hairdryer | Blow dryer | Hair drier
+2 Electric toothbrush | Electric tooth brush
+2 Shaver | Electric razor | Electric shaver | Clippers | Hair clippers
+2 Drill | Power drill | Electric drill | Cordless drill
+2 Power saw | Circular saw | Jigsaw | Angle grinder | Sander | Electric saw
+2 Pressure washer | Gurney | High pressure cleaner
+2 Pool pump | Pool cleaner | Water pump | Pump
+2 Garage door | Roller door | Electric gate
+2 Lift | Elevator | Escalator | Travelator
+2 Ferris wheel | Roller coaster | Rollercoaster | Merry-go-round | Carousel | Dodgem | Bumper cars
+2 Golf cart | Golf buggy
+2 Wheelchair | Electric wheelchair | Mobility scooter | Gopher
+2 Tuk-tuk | Tuk tuk | Auto rickshaw
+2 Outboard motor | Outboard | Boat motor
+2 Combine harvester | Harvester | Header
+2 Cement mixer | Concrete mixer | Concrete truck
+2 Tow truck | Tilt tray | Wrecker
+2 Street sweeper | Road sweeper
+2 Monster truck | Monster trucks
+2 Toy car | Wind-up toy | Remote control boat
+2 Computer | Laptop | Hard drive | Printer
+2 Treadmill | Exercise bike | Rowing machine
+2 Sewing machine | Sewing machien
+2 Ice cream van | Mr Whippy | Ice cream truck | Food truck
+3 Zamboni | Ice resurfacer
+3 Segway | Hoverboard | Electric skateboard | Onewheel | Electric unicycle
+3 Microlight | Ultralight | Gyrocopter | Autogyro
+3 Seaplane | Float plane | Flying boat
+3 Fighter jet | Jet fighter | Bomber | Spitfire
+3 Mars rover | Rover | Lunar rover | Moon buggy
+3 Snow plough | Snowplough | Snow plow | Snowcat | Piste basher
+3 Cherry picker | Scissor lift | Boom lift
+3 Grader | Road grader | Paver
+3 Mining truck | Haul truck | Dragline
+3 Monorail | Maglev | Bullet train | Shinkansen
+3 Cable car | Gondola | Chairlift | Ski lift | Funicular
+3 Paddle steamer | Steamboat | Steam ship | Paddleboat
+3 Icebreaker | Ice breaker
+3 Airboat | Swamp boat
+3 Amphibious vehicle | Duck boat | Amphicar
+3 Motorised wheelbarrow | Power barrow
+3 Rotary hoe | Rotavator | Rototiller | Tiller
+3 Wood chipper | Mulcher | Log splitter
+3 Pottery wheel | Potter's wheel
+3 Fish tank pump | Aquarium filter
+3 Conveyor belt | Conveyor
+3 Printing press | Press
+3 Pinball machine | Arcade machine | Claw machine
+3 Slot car | Scalextric
+3 Model train | Train set
+3 Massage chair | Recliner
+3 Sump pump | Bilge pump
+3 Steam engine | Traction engine | Steam roller
+3 Movie projector | Projector | Film projector
+3 Record player | Turntable
+6 Stirling engine :: An engine invented by Scottish minister Robert Stirling in 1816 that runs on heat from outside, so it can run quietly on almost any fire or even sunlight.
+x Bicycle | Bike | Push bike | Skateboard | Rowing boat | Canoe | Kayak | Horse :: Powered by legs, arms or wind, not a motor.
+x Engine | Motor | Petrol | Fuel | Battery :: The engine itself. Name something that has one.

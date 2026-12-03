@@ -73,6 +73,16 @@ hard: old-norse-words, asterix-characters, antarctic-places, geological-periods,
 hard: tectonic-plates, japanese-prefectures, russian-cities, seaweeds, wattles, pig-breeds
 hard: potato-varieties, filipino-dishes, caribbean-dishes, african-dishes
 
+# more daily questions, batch 5, 3 Dec 2026
+easy: animals-with-shells, baking-ingredients, black-and-white-animals, famous-actors, film-genres
+easy: frozen-foods, household-appliances, hobbies, made-of-glass, made-of-wood, party-games
+easy: movie-monsters, minecraft-things, things-with-strings, things-with-teeth, words-for-big
+easy: words-for-said, words-for-walk, words-for-friend, sour-foods, foods-on-a-stick, restaurant-jobs
+hard: african-myth, ancient-greek-cities, archaeological-finds, asteroids-and-dwarf-planets
+hard: called-the-great, capes-and-headlands, famous-engineers, glaciers, insurance-companies
+hard: mining-companies, native-american-nations, nordic-cities, pharma-companies, roman-place-names
+hard: russian-rulers, shipping-companies, telecom-companies, un-agencies, us-first-ladies, tricksters
+
 # ---------------------------------------------------------------- class packs
 easy: anatomy-bones, anatomy-specialties
 hard: anatomy-nerves, anatomy-hormones

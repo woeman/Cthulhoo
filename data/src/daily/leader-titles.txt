@@ -1,0 +1,86 @@
+id: leader-titles
+text: Name a title used by a ruler or head of a country, past or present.
+category: history
+flavor: Crowns, chains of office and very tall chairs. Even the drowned kingdoms still keep a throne warm.
+rules: Any official title of a monarch, head of state or head of government, from any country or era.
+---
+1 King | Kings | Kinng
+1 Queen | Queeen | Qween
+1 President | Presidant | Presedent | Prez | Madam President | Mr President
+1 Prime Minister | PM | Primeminister | Prime minster | Prim minister
+1 Emperor | Emporer | Emperer | Empress | Emporor
+1 Pharaoh | Pharoah | Pharao | Farrow | Pharoh | Faro
+1 Tsar | Czar | Tzar | Csar | Tsarina | Czarina | Tsaritsa
+1 Sultan | Sultana | Sulten
+2 Chancellor | Chancelor | Federal Chancellor | Bundeskanzler | Kanzler
+2+ Premier | First Minister | Chief Minister
+2 Prince | Princess | Reigning prince | Fürst | Furst
+2 Shah | Shahanshah | King of kings
+2 Emir | Amir | Emeer
+2 Kaiser | Kaiserin
+2 Khan | Great Khan | Khagan | Kagan
+2 Caesar | Ceasar | Cesar
+2 Mikado | Tennō | Tenno | Emperor of Japan
+2 Shogun | Shōgun | Sei-i Taishōgun
+2 Rajah | Raja | Maharaja | Maharajah | Rani | Maharani
+2+ Grand Duke / Grand Duchess | Duke / Duchess | Archduke / Archduchess
+2+ Dictator | Supreme Leader
+2+ Governor-General / Governor General / GG | Viceroy / Vicereine
+2 Taoiseach | Teeshuck | Tee-shock | Teashock | Taoiseac
+2 Doge
+2 Pope | Holy Father | Supreme Pontiff | Pontiff
+2 Chief | Paramount chief | High chief | Chieftain
+2 Monarch | Sovereign | Ruler
+2 Regent | Prince Regent | Regent of the realm
+2 Lord Protector
+3 Führer | Fuhrer | Fuehrer
+3 Duce | Il Duce
+2 Caliph | Khalif | Khalifa | Calif
+3+ Chairman | Paramount leader
+3+ General Secretary | First Secretary
+3 Rahbar
+3 Basileus
+3 Autokrator | Autocrat
+3 Archon | Eponymous archon
+3 Tyrant | Tyrannos
+3 Consul | Proconsul
+3 Augustus | Augusta
+3 Imperator
+3 Princeps
+3 Rex | Regina
+3+ Lugal | Ensi
+3 Satrap
+3 Sapa Inca | Sapa Inka | Inca
+3 Tlatoani | Huey Tlatoani | Hueyi Tlatoani
+3 Ajaw | K'uhul Ajaw | Ahau
+3 Negus | Negusa Nagast | Negus Negast
+3+ Mwami | Kabaka | Omukama | Asantehene | Oba | Mansa
+3+ Yang di-Pertuan Agong / Agong | Yang di-Pertuan Besar
+3+ Aliʻi nui / Ali'i nui / Alii nui | Ariki / Ariki nui | Tuʻi Tonga / Tui Tonga
+3+ Padishah / Padshah | Mughal emperor / Mogul emperor
+3+ Nizam | Nawab | Peshwa | Chhatrapati
+3+ Bey | Dey | Pasha | Khedive
+3+ Hetman | Ataman | Voivode / Voivod | Hospodar
+3 Jarl
+3+ High King / Ard Rí / Ard Ri | Bretwalda
+3+ Elector / Prince-elector | Prince-bishop | Margrave | Landgrave | Count Palatine
+3+ Stadtholder / Stadhouder | Grand Pensionary
+3 Co-Prince | Co-prince of Andorra
+3+ Gonfaloniere | Podestà / Podesta | Signore
+3+ Huangdi / Huáng dì | Son of Heaven / Tianzi
+3+ Wang | Hwangje
+3+ Chakravartin | Samrat
+3 Federal President | Bundespräsident | Bundesprasident
+3+ State President | Captain-General
+3 Sheikh | Shaikh | Sheik
+3 Imam | Supreme Imam
+3 Dalai Lama
+3 Ras
+3 Tuanku
+4 Ban | Banus
+4 Zhupan | Župan | Zupan
+4 Knyaz | Veliky Knyaz | Grand Prince
+4 Sachem | Sagamore
+6 Captains Regent :: San Marino is led by two Captains Regent at once, elected every six months, a system dating back to 1243.
+x Knight | Sir | Dame :: a knight is honoured by a ruler but is not a ruler
+x Minister | Senator | MP :: they help run a country, but they are not its head

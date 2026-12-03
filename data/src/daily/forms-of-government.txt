@@ -1,0 +1,97 @@
+id: forms-of-government
+text: Name a form or system of government.
+category: history
+flavor: Who rules the abyss: one, few, many, or nobody at all? The deep has tried them all and kept none.
+rules: Any recognised way a country or state can be governed or organised, past or present, by its usual name.
+---
+1 Democracy | Democrasy | Democracey | Demoracy | Democratic
+1 Monarchy | Monachy | Monarky | Monarchey | Kingdom
+1 Dictatorship | Dictatorshp | Dictator | Dicatorship
+1 Republic | Repubic | Republik | Repulic
+1 Communism | Communist | Comunism | Communist state | One-party communist state
+1 Anarchy | Anarchism | No government | Anarky
+1 Oligarchy | Oligarchie | Oligarky | Oligachy
+1 Theocracy | Theocrasy | Theocricy | Religious rule
+2 Constitutional monarchy | Parliamentary monarchy | Limited monarchy
+2 Absolute monarchy | Absolutism | Absolute rule
+2 Parliamentary democracy | Parliamentary system | Westminster system | Westminster | Parliamentary republic
+2 Presidential system | Presidential republic | Presidential democracy | Presidentialism
+2 Direct democracy | Pure democracy
+2 Representative democracy | Indirect democracy
+2 Federation | Federal system | Federalism | Federal republic
+2 Totalitarianism | Totalitarian state | Totalitarian
+2 Authoritarianism | Authoritarian | Authoritarian regime
+2 Fascism | Fascist state | Facism | Fashism
+2 Socialism | Socialist state
+2 Aristocracy | Aristocrasy | Rule by nobles
+2 Plutocracy | Rule by the rich
+2 Autocracy | Autocrat | Autocrasy
+2 Military junta | Junta | Military dictatorship | Military rule | Stratocracy
+2 Empire | Imperial rule | Imperialism
+2 Feudalism | Feudal system | Feudal monarchy
+2 Meritocracy | Rule by merit
+2 Technocracy | Rule by experts
+2 One-party state | Single-party state | One party state
+2 Tribal government | Chiefdom | Tribal council | Tribal chiefdom
+2 Colony | Colonial rule | Colonialism | Protectorate
+2 Confederation | Confederacy | Confederal system
+2 Unitary state | Unitary system | Unitary government
+2 City-state | City state | Polis
+2 Kleptocracy | Rule by thieves
+3 Semi-presidential system | Semi-presidential republic | Semi-presidentialism
+3 Elective monarchy
+3 Hereditary monarchy
+3 Diarchy | Dyarchy
+3 Triumvirate
+3 Tetrarchy
+3 Gerontocracy | Rule by the old
+3 Ochlocracy | Mob rule | Mobocracy
+3 Timocracy
+3 Kakistocracy
+3 Ergatocracy
+3 Netocracy
+3 Noocracy
+3 Geniocracy
+3 Sortition | Lottocracy | Demarchy
+3 Liquid democracy | Delegative democracy
+3 Deliberative democracy
+3 Consensus democracy | Consociationalism
+3 Social democracy
+3 Liberal democracy
+3 Illiberal democracy | Hybrid regime | Managed democracy
+3 People's republic | People's democratic republic
+3 Islamic republic
+3 Caliphate
+3+ Sultanate | Emirate | Khanate | Shogunate
+3+ Principality | Duchy / Grand duchy
+3 Viceroyalty | Viceroy rule
+3 Dominion | Commonwealth realm
+3+ Commonwealth | Free state
+3 Directorial system | Directorial republic | Directory
+3 Assembly-independent system | Council system
+3 Soviet republic | Council republic | Soviet democracy
+3 Corporatism | Corporate state | Corporatocracy
+3 Bureaucracy | Rule by officials
+3 Tyranny | Despotism | Despot rule
+3 Benevolent dictatorship | Enlightened absolutism | Enlightened despotism
+3 Personalist dictatorship | Cult of personality
+3 Hereditary dictatorship | Dynastic rule
+3+ Puppet state | Client state / Vassal state
+3 Mandate | Trust territory | League of Nations mandate
+3 Interim government | Provisional government | Caretaker government | Transitional government
+3 Government in exile
+3+ Minority government | Coalition government | Majority government | Hung parliament
+3 Devolution | Devolved government | Home rule
+3 Local government | Municipal government | Council
+3 Anarcho-syndicalism | Syndicalism
+3 Anarcho-capitalism
+3+ Libertarianism | Minarchism / Night-watchman state
+3 Martial law
+3 Rule by decree | Decree rule
+4 Hierocracy
+4 Exarchate
+4 Polyarchy
+4 Heptarchy
+6 Thalassocracy :: A thalassocracy is a state whose power rests on ruling the sea, like ancient Minoan Crete or the Venetian Republic.
+x Parliament | Senate | Congress :: that is a part of a government, not a system of one
+x Capitalism :: that is an economic system, not a form of government

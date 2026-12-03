@@ -1,0 +1,86 @@
+id: hotel-jobs
+text: Name a job in a hotel or resort.
+category: misc
+flavor: The lobby is grand, the halls go on forever, and room 13 has not checked out since 1923.
+rules: Any job done by staff in a hotel, motel or resort, from the front desk to the kitchen to the roof.
+---
+1 Receptionist | Front desk | Front desk clerk | Front desk agent | Recepcionist | Reseptionist | Front office
+1 Housekeeper | Housekeeping | Room attendant | Maid | Chambermaid | Room cleaner | Housekeepr
+1 Concierge | Consierge | Concierg | Conserge | Head concierge
+1 Bellhop | Bellboy | Bell boy | Bell hop | Porter | Luggage porter | Bellman | Belhop
+1 Manager | Hotel manager | General manager | GM | Duty manager | Night manager
+1 Chef | Cook | Head chef
+1 Waiter | Waitress | Server | Waiting staff | Waitstaff
+1 Cleaner | Janitor | Public area cleaner
+2 Doorman | Door attendant | Doorperson | Doormen
+2 Valet | Car valet | Valet parking attendant | Valet attendant | Parking attendant
+2 Bartender | Barman | Barmaid | Bar staff | Mixologist
+2 Room service attendant | Room service | In-room dining | Room service waiter
+2 Lifeguard | Pool attendant | Pool lifeguard
+2 Spa therapist | Massage therapist | Masseuse | Masseur | Beauty therapist | Spa attendant
+2 Maintenance worker | Maintenance | Handyman | Maintenance technician | Engineer | Hotel engineer
+2 Security guard | Security | Security officer | Bouncer
+2 Night auditor | Night audit | Night porter | Night clerk
+2 Reservations agent | Reservations | Reservationist | Booking agent
+2 Event coordinator | Events manager | Event planner | Wedding coordinator | Functions coordinator | Conference manager
+2 Laundry attendant | Laundry worker | Launderer | Laundry
+2+ Sous chef | Pastry chef | Kitchen hand | Dishwasher
+2 Barista | Coffee maker
+2 Sommelier | Wine waiter
+2 Gardener | Groundskeeper | Grounds keeper | Landscaper
+2 Executive housekeeper | Head housekeeper | Housekeeping supervisor
+2 Front office manager | Front desk manager | Rooms division manager
+2 Food and beverage manager | F&B manager | Restaurant manager
+2 Sales manager | Sales | Marketing manager | Revenue manager
+2 Butler | Personal butler | Valet de chambre
+2 Driver | Shuttle driver | Chauffeur | Chauffer | Shofer
+2 Entertainer | Entertainment staff | Animator | Kids club leader | Kids club attendant
+2 Tour desk | Tour guide | Tour desk agent | Activities coordinator
+2 Fitness instructor | Personal trainer | Gym instructor
+2 Guest relations officer | Guest relations | Guest services agent | Guest experience manager
+2 Owner | Hotelier | Proprietor | Innkeeper | Motel owner
+3 Turndown attendant | Turndown service
+3 Minibar attendant | Mini bar attendant
+3 Linen porter | Linen room attendant | Linen keeper
+3 Houseman | House porter | House attendant
+3 Lobby attendant | Lobby ambassador
+3 Bell captain | Head porter
+3 Luggage storage attendant | Cloakroom attendant | Coat check
+3 Elevator operator | Lift operator | Liftman | Lift attendant
+3 Switchboard operator | Telephone operator | PBX operator
+3+ Golf pro | Tennis coach | Ski instructor
+3+ Dive instructor | Water sports instructor | Surf instructor
+3+ Hairdresser / Hair stylist | Nail technician / Manicurist
+3 Florist
+3 Accountant | Finance manager | Payroll officer
+3 HR manager | Human resources | Recruiter | Training manager
+3 IT technician | IT support
+3 Purchasing officer | Storekeeper | Store manager | Stores clerk
+3 Banquet captain | Banquet server | Banqueting staff
+3 Executive chef | Culinary director
+3 Breakfast attendant | Breakfast chef
+3 Casino dealer | Croupier
+3 Shop assistant | Gift shop attendant | Boutique attendant
+3 Babysitter | Nanny | Child minder | Childminder
+3 Pet concierge | Pet sitter | Dog walker
+3 Doctor on call | Resort nurse | Nurse
+3 Interpreter | Translator
+3 Resort manager | Assistant manager | Deputy manager
+3 Cluster manager | Area manager | Regional manager
+3 Pool bar attendant | Swim-up bar attendant
+3 Beach attendant | Beach butler | Cabana attendant
+3 Housekeeping coordinator | Housekeeping dispatcher
+3 Inspector | Room inspector | Floor supervisor
+3+ Upholsterer | Painter | Carpenter | Electrician | Plumber
+3 Pest controller | Pest control
+3+ Social media manager | Photographer
+3 Mixology manager | Bar manager | Head bartender
+3 Car park attendant | Parking officer
+3 Bike hire attendant | Rental attendant
+3 Ski valet | Boot room attendant
+4 Majordomo | Major-domo
+4 Voiturier
+4 Page boy | Pageboy | Page
+6 Les Clefs d'Or :: The best concierges belong to Les Clefs d'Or, a society founded in Paris in 1929, and wear crossed golden keys on their lapels as its badge.
+x Guest | Tourist :: guests stay at the hotel; they don't work there
+x Travel agent :: travel agents book hotels but don't work in them

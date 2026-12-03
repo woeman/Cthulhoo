@@ -1,0 +1,94 @@
+id: tech-jobs
+text: Name a job in computing, IT or tech.
+category: science
+flavor: Servers hum in the dark like something breathing. Someone down here is still waiting on a ticket.
+rules: Any real job title in computing, software, IT, data or the tech industry.
+---
+1 Programmer | Computer programmer | Coder | Programer | Progammer
+1 Software engineer | Software developer | Developer | Dev | Software dev | Sofware engineer | Software enginer
+1 Web developer | Web designer | Web dev | Website designer | Website developer
+1 IT support | IT technician | Help desk | Helpdesk | Tech support | IT guy | Desktop support | Service desk
+1 Game developer | Game designer | Video game designer | Games developer | Game dev
+1 Data scientist | Data science
+1 Cybersecurity analyst | Cyber security | Cybersecurity | Security analyst | Ethical hacker | Penetration tester | Pen tester | White hat hacker
+2 Data analyst | Data analytics | Business intelligence analyst | BI analyst
+2 Systems administrator | Sysadmin | System administrator | Systems admin
+2 Network engineer | Network administrator | Network admin | Network technician
+2 Database administrator | DBA | Database admin
+2 App developer | Mobile developer | iOS developer | Android developer | App designer
+2 Front-end developer | Frontend developer | Front end developer | Front-end engineer
+2 Back-end developer | Backend developer | Back end developer | Back-end engineer
+2 Full-stack developer | Full stack developer | Fullstack developer
+2 UX designer | User experience designer | UI designer | User interface designer | UX/UI designer | Product designer
+2 Project manager | IT project manager | Scrum master | Delivery manager
+2 Product manager | Product owner | PM
+2 Software tester | Tester | QA | Quality assurance | QA engineer | Test engineer | Game tester
+2 Machine learning engineer | ML engineer | AI engineer | AI researcher | AI developer
+2 Cloud engineer | Cloud architect | AWS engineer
+2 DevOps engineer | DevOps | Site reliability engineer | SRE
+2 Data engineer | Big data engineer
+2 Computer scientist | Computer science researcher
+2 Chief technology officer | CTO | Chief information officer | CIO
+2 Chief information security officer | CISO
+2 Solutions architect | Software architect | Enterprise architect | Systems architect
+2 Business analyst | Systems analyst | IT analyst
+2 IT manager | IT director | Head of IT | Engineering manager
+2 Hardware engineer | Computer engineer | Chip designer | Electronics engineer
+2 Technical writer | Documentation writer
+2 Robotics engineer | Roboticist
+2 Animator | 3D artist | 3D modeller | 3D modeler | Graphic designer
+2 Content moderator | Community manager
+2 Social media manager | Digital marketer | SEO specialist | SEO
+2 Computer repair technician | PC technician | Computer technician | Phone repair technician
+3 Embedded systems engineer | Embedded developer | Firmware engineer
+3 Blockchain developer | Smart contract developer | Crypto developer
+3 Prompt engineer
+3 AI ethicist | AI safety researcher | Alignment researcher
+3 Data entry clerk | Data entry operator
+3 Data architect | Information architect
+3 Statistician | Quantitative analyst | Quant | Quant developer
+3 Bioinformatician | Computational biologist
+3 Computational linguist | NLP engineer
+3 Computer vision engineer
+3 Security engineer | Security architect | Incident responder | SOC analyst | Threat hunter
+3 Digital forensics analyst | Forensic computer analyst
+3 Release manager | Build engineer | Release engineer
+3 Platform engineer | Infrastructure engineer
+3 Developer advocate | Developer relations | DevRel | Tech evangelist | Technology evangelist
+3 Solutions engineer | Sales engineer | Pre-sales engineer
+3 Technical support engineer | Support engineer | Customer success manager
+3 IT trainer | Technology teacher | Computing teacher | Coding instructor
+3 Telecommunications engineer | Telecoms technician | Telco technician
+3 Data centre technician | Data center technician
+3 Cabling technician | Network cabler | Data cabler
+3 Level designer | Game artist | Narrative designer | Technical artist | Game programmer
+3 Sound designer | Audio programmer
+3 Esports manager | Esports coach
+3 Webmaster | Site administrator
+3 Information security officer | Compliance analyst | IT auditor
+3 Chief data officer | CDO | Head of data
+3 Scrum coach | Agile coach
+3 Mainframe programmer | COBOL programmer
+3 Kernel developer | Operating system developer | OS developer
+3 Compiler engineer
+3 Accessibility specialist | Accessibility tester
+3 Localisation specialist | Localization engineer
+3 Research scientist | Research engineer
+3 Quantum computing researcher | Quantum engineer
+3 VR developer | AR developer | Virtual reality developer | XR developer
+3 Drone pilot | Drone operator
+3 Electronics technician | Technician
+3 GIS analyst | GIS specialist | Geospatial analyst
+3 Data annotator | Data labeller | Data labeler
+3 Startup founder | Tech founder | Tech entrepreneur
+3 Venture capitalist | VC
+3 Tech journalist | Technology journalist | Tech reviewer | Tech YouTuber
+3 Penetration testing manager | Red teamer | Red team
+3 Help desk manager | Service desk manager
+3 Automation engineer | RPA developer | Test automation engineer
+3 Copywriter | UX writer | Content designer
+4 Bug bounty hunter
+4 Chaos engineer
+4 Growth hacker
+6 Ontologist :: In tech, an ontologist designs the categories and links a knowledge graph uses, so a computer can tell that a whale is a kind of mammal.
+x Computer | Laptop | Robot :: that is the machine, not the job

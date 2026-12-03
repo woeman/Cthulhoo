@@ -1,0 +1,537 @@
+# Name a suburb of Sydney.
+
+Question id: `sydney-suburbs` · category: geography · source: `data/daily-more.json`
+
+Rules: Any official suburb or locality inside Greater Sydney, from the coast to the mountains' foot.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (505 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Bondi — Bondi Beach | Bondai | Bondie | Bundi
+- Manly — Manley | Manlee
+- Parramatta — Parramata | Paramatta | Parammatta | Parra | Paramata
+- Surry Hills — Surrey Hills | Surry Hill
+- Newtown — Newton
+- Chatswood — Chatswod | Chattswood | Chatsworth
+- Cronulla — Cronula | Cronnulla | Cronulah
+- Penrith — Penrif | Penrithe
+- Liverpool — Liverpol | Liverpoole
+- Blacktown — Blaktown
+
+### Tier 2: common (124)
+
+- Bondi Junction — Bondi Jnct | Bondi Jct
+- Coogee — Coogie | Coojee | Cooge
+- Bronte — Bronty
+- Tamarama — Tamarrama | Glamarama
+- Clovelly — Clovely | Clovelley
+- Maroubra — Marubra | Maroubrah | Maroobra
+- Randwick — Randwik | Randwich
+- Kensington — Kensinton
+- Paddington — Paddo | Padington
+- Woollahra — Woolahra | Wollahra | Woolhara
+- Double Bay — Double Bae | Double Pay
+- Rose Bay
+- Vaucluse — Vaucluse Heights | Vauclose | Vaclues
+- Watsons Bay — Watsons Bae
+- Darlinghurst — Darlo | Darlinghirst | Darlington Hurst
+- Potts Point — Pots Point | Potts Pt
+- Kings Cross — The Cross | Kings X
+- Woolloomooloo — Woolloomooloo Bay | Wooloomooloo | Woolloomoolloo | Woolamooloo | Woolloomoolo
+- Elizabeth Bay — Elizabeth Bae
+- Bellevue Hill — Bellvue Hill | Belleview Hill
+- Point Piper — Point Pieper
+- North Bondi — Nth Bondi
+- The Rocks
+- Barangaroo — Barangeroo | Barangaru
+- Haymarket — Chinatown
+- Ultimo — Ultimmo | Ultemo
+- Pyrmont — Pyrmount | Pyrmonte | Pirmont
+- Glebe — Gleeb | Gleebe
+- Chippendale — Chipendale | Chippo
+- Redfern — Redferne
+- Waterloo — Waterlou
+- Zetland — Zettland | Zedland
+- Alexandria — Alexandra | Alexandrea
+- Erskineville — Erko | Erskinville | Erskenville
+- St Peters
+- Marrickville — Marricville | Marickville | Marrickvile
+- Enmore — Enmor
+- Dulwich Hill — Dulwhich Hill | Dulwitch Hill
+- Camperdown — Camperdowne | Campertown
+- Annandale — Anandale | Annandail | Anandail
+- Leichhardt — Leichardt | Liechhardt | Leichhart | Lychhardt
+- Rozelle — Rozell | Rozel | Roselle
+- Balmain — Balmaine | Balmian
+- Drummoyne — Drumoyne | Drummoine
+- Five Dock — Five Docks
+- Ashfield — Ashfeild
+- Summer Hill — Sumer Hill
+- Burwood — Burwod | Burrwood
+- Strathfield — Strathfeild | Strathfeld
+- Homebush — Homebush Bay
+- Concord — Concorde | Concord West
+- Rhodes — Rodes | Roads
+- Olympic Park — Sydney Olympic Park | Homebush Olympic Park
+- Auburn — Aubern | Auburne
+- Lidcombe — Lidcomb | Lidcome
+- Granville — Granvil | Granvill
+- Merrylands — Merrilands
+- Harris Park — Haris Park
+- Westmead — Westmeade
+- Seven Hills
+- Baulkham Hills — Baulkham | Baulkam Hills | Balkham Hills | Bulkham Hills
+- Castle Hill — Castle Hil
+- Kellyville — Kelleyville
+- Rouse Hill — Rous Hill | Rouse Hil
+- Epping — Eping | Epping NSW
+- Eastwood — Eastwod
+- Ryde — Ride | Ryd
+- Gladesville — Gladsville | Gladesvile
+- Hunters Hill — Hunters Hil
+- Macquarie Park — Macquarie | Macqaurie Park | Macquery Park | Maquarie Park
+- Hornsby — Hornsbey | Hornsbie
+- Wahroonga — Wahroongah | Waroonga | Wahronga
+- Pymble — Pimble | Pymbel
+- Gordon — Gorden
+- St Ives — St Ive
+- Artarmon — Artarmen | Artamon
+- Willoughby — Willoughbie | Willoby | Wiloughby
+- Crows Nest
+- St Leonards
+- North Sydney — Nth Sydney | North Syd
+- Milsons Point — Milsons Pt
+- Kirribilli — Kirribili | Kiribilli | Kirrabilli | Kiribili
+- Neutral Bay — Neutral Bae
+- Mosman — Mossman | Mosmon | Mosmann
+- Balmoral — Balmorel
+- Lane Cove — Lane Cove West
+- Freshwater — Harbord
+- Curl Curl — North Curl Curl
+- Dee Why — D Why
+- Collaroy — Colaroy | Colleroy
+- Narrabeen — Narabeen | Narrabean | Narrabeen Lakes
+- Mona Vale — Mona Vail
+- Newport
+- Avalon — Avalon Beach | Avelon
+- Palm Beach — Palmy | Palm Bch
+- Brookvale — Brookvail
+- Mascot — Mascott
+- Botany — Botony | Botany Bay
+- La Perouse — La Perouze | La Peruse
+- Rockdale — Rockdail
+- Kogarah — Kogara | Kogera
+- Hurstville — Hurtsville | Hurstvile | Hurstvill
+- Brighton-Le-Sands — Brighton
+- Bankstown — Banksdown | Bankstowm
+- Lakemba — Lakembah | Lakemba Station
+- Campsie — Campsy | Campsey
+- Canterbury — Canterbery | Canturbury
+- Cabramatta — Cabramata | Cabra | Cabbramatta
+- Fairfield — Fairfeild
+- Campbelltown — Campbeltown | Cambelltown
+- Narellan — Narelan | Narrellan
+- Camden — Camdon
+- Mount Druitt — Mt Druitt | Mount Druit | Mt Druit | Druitt
+- Rooty Hill — Rooty Hil | Rootie Hill
+- St Marys
+- Richmond — Richmund
+- Windsor — Windser | Winsor
+- Sutherland — Sutherlend | Southerland
+- Miranda — Meranda
+- Caringbah — Caringba | Carringbah
+- Engadine — Engadeen | Engedine
+- Bundeena — Bundina | Bundena
+- Kurnell — Kurnel | Kurnelle
+- Sylvania — Sylvannia | Silvania
+
+### Tier 3: known to fans (370)
+
+- Kingsford — Kingsfod
+- Rushcutters Bay — Rushcutters
+- Edgecliff — Edgecliffe
+- Dover Heights — Dover Hights
+- Millers Point — Millers Pt
+- Dawes Point — Dawes Pt
+- Darlington — Darlinton
+- Sydenham — Sydneham | Sidenham
+- Tempe — Tempi
+- Stanmore — Stanmor
+- Petersham — Petersam
+- Lewisham — Lewisam
+- Lilyfield — Lillyfield
+- Birchgrove
+- Haberfield — Haberfeild | Habberfield
+- Croydon — Croyden | Croydon Park
+- Guildford — Guilford | Gildford
+- Wentworthville — Wenty | Wentworthvile
+- Toongabbie — Toongabie | Toongabby
+- Norwest
+- Bella Vista — Belle Vista
+- West Ryde — W Ryde
+- North Ryde — Nth Ryde
+- Carlingford — Carlinford
+- Pennant Hills — Penant Hills | Pennent Hills
+- Beecroft — Beechcroft
+- Cheltenham — Cheltnam
+- Turramurra — Turramura | Turamurra
+- Killara — Kilara | Killarah
+- Lindfield — Lindfeild | Linfield
+- Roseville — Rosevile
+- Naremburn — Narembern
+- Cremorne — Cremorn | Cremorne Point
+- Cammeray — Cameray | Cammerey
+- Greenwich — Grenwich | Greenwhich
+- Wollstonecraft — Wolstonecraft | Woolstonecraft
+- Waverton — Waverten
+- McMahons Point
+- Seaforth
+- Balgowlah — Balgowla | Balgola
+- Fairlight
+- Whale Beach — Whale Bch
+- Bilgola — Bilgola Beach | Bilgolla
+- Frenchs Forest — Frenchs Forrest
+- Belrose
+- Terrey Hills — Terry Hills
+- Rosebery — Roseberry | Rosebury
+- Eastlakes
+- Matraville — Matravile | Matterville
+- Little Bay — Little Bae
+- Malabar — Malabah
+- Arncliffe — Arncliff
+- Ramsgate — Ramsgate Beach
+- Sans Souci — Sans Soucci
+- Bexley — Bexly
+- Earlwood — Earlwod
+- Kingsgrove
+- Beverly Hills — Beverley Hills
+- Mortdale — Mortdail
+- Oatley — Oatly
+- Penshurst — Pensurst
+- Riverwood
+- Padstow — Padsto
+- Revesby — Revesbie | Revsby
+- Panania — Pananea | Panaina
+- Punchbowl
+- Belmore — Bellmore
+- Ashbury — Ashberry
+- Belfield — Bellfield
+- Greenacre — Greenacres
+- Yagoona — Yagona | Yagoonah
+- Bass Hill — Bass Hil
+- Chester Hill — Chester Hil
+- Villawood — Vilawood
+- Canley Vale — Canley Vail
+- Canley Heights
+- Bonnyrigg — Bonnyrig
+- Wetherill Park — Wetherel Park | Weatherill Park
+- Smithfield — Smithfeild
+- Prairiewood
+- Bossley Park — Bosley Park
+- Green Valley
+- Casula — Casulla
+- Moorebank — Moorbank
+- Hammondville — Hammondvile
+- Holsworthy — Holdsworthy | Holsworthey
+- Ingleburn — Inglburn | Ingleburne
+- Minto — Mintoe
+- Leumeah — Leumea | Lumeah
+- Oran Park
+- Leppington — Lepington
+- Austral — Australl
+- Badgerys Creek — Badgerys Crk
+- Kemps Creek
+- Horsley Park — Horsely Park
+- Doonside
+- Quakers Hill — Quakers Hil
+- Riverstone
+- Schofields — Schofield | Scofields
+- Marsden Park — Marsdon Park
+- Kingswood
+- Emu Plains — Emu Plain
+- Glenmore Park — Glenmore
+- Jamisontown — Jamieson Town | Jamisontowm
+- Glenwood
+- Stanhope Gardens — Stanhope
+- The Ponds
+- Dural — Durral
+- Galston — Galsten
+- Berowra — Berowa | Berrowra
+- Asquith — Asquith NSW
+- Mount Colah — Mt Colah
+- Brooklyn — Brooklin
+- Gymea — Gymeah | Gimea
+- Kirrawee — Kirawee | Kirrawe
+- Jannali — Janali | Jannalli
+- Como — Komo
+- Heathcote — Heathcoat
+- Loftus — Loftis
+- Menai — Menaii | Menay
+- Illawong — Ilawong
+- Woolooware — Wooloware
+- Taren Point — Taren Pt
+- Oyster Bay — Oyster Bae
+- Lilli Pilli — Lilly Pilly
+- Dolans Bay
+- Port Hacking — Pt Hacking
+- Maianbar — Mainbar
+- Yowie Bay — Yowie
+- Grays Point
+- Kareela — Karela
+- Bonnet Bay — Bonnet
+- Barden Ridge
+- Alfords Point
+- Lugarno — Lugano
+- Peakhurst
+- Picnic Point — Picnic Pt
+- East Hills
+- Milperra — Milpera | Milperah
+- Condell Park — Condel Park
+- Georges Hall
+- Birrong — Birong
+- Regents Park
+- Sefton — Sefton NSW
+- Berala — Berrala
+- Silverwater
+- Newington — Newinton
+- Wentworth Point — Wentworth Pt
+- Ermington — Erminton
+- Rydalmere — Rydelmere
+- Dundas — Dundass
+- Telopea — Telopia
+- Oatlands — Oatland
+- North Rocks — Nth Rocks
+- Northmead
+- Winston Hills — Winston Hils
+- Old Toongabbie — Old Toongabie
+- Pendle Hill — Pendle Hil
+- Girraween — Girawheen
+- Greystanes — Graystanes
+- Pemulwuy — Pemulwy
+- Prospect — Prospect NSW
+- Lalor Park — Lawler Park
+- Kings Langley
+- Glendenning — Glendening
+- Plumpton — Plumton
+- Hebersham — Heberesham
+- Emerton — Emmerton
+- Lethbridge Park — Lethbrige Park
+- Bidwill — Bidwell
+- Shalvey — Shalvy
+- Tregear — Tregeer
+- Whalan — Whalen
+- Dharruk — Daruk
+- Minchinbury — Minchinberry
+- Colyton — Colliton
+- Oxley Park — Oxly Park
+- Werrington — Werington
+- Cambridge Park — Cambrige Park
+- Claremont Meadows — Claremont
+- Erskine Park — Erskin Park
+- St Clair
+- Cranebrook
+- Llandilo — Landilo
+- Londonderry
+- Castlereagh — Castlereigh
+- Agnes Banks — Agnes Bank
+- Wallacia — Walacia
+- Mulgoa — Mulgowa
+- Luddenham — Ludenham
+- Orchard Hills — Orchard Hils
+- Leonay — Leonnay
+- Lapstone
+- Glenbrook
+- Blaxland — Blacksland
+- Hobartville — Hobartvile
+- North Richmond — Nth Richmond
+- Kurrajong — Kurajong | Curryjong
+- Pitt Town — Pittown
+- McGraths Hill
+- Mulgrave — Mulgrave NSW
+- Vineyard — Vinyard
+- Box Hill NSW — Box Hill
+- Nelson — Nelson NSW
+- Annangrove — Anangrove
+- Kenthurst
+- Glenhaven
+- Cherrybrook
+- West Pennant Hills — West Pennant
+- Westleigh
+- Thornleigh — Thornley
+- Normanhurst — Normanhirst
+- Waitara — Waitarra
+- Hornsby Heights — Hornsby Hts
+- Mount Kuring-gai — Mt Kuring-gai | Mount Kuringai
+- Cowan — Cowen
+- Wisemans Ferry
+- Warrawee — Warawee
+- North Turramurra — Nth Turramurra
+- South Turramurra — Sth Turramurra
+- West Pymble — W Pymble
+- East Killara — E Killara
+- East Lindfield — E Lindfield
+- Castle Cove
+- Middle Cove
+- Castlecrag
+- Northbridge
+- Chatswood West — West Chatswood
+- Lane Cove North — Lane Cove Nth
+- Riverview
+- Longueville — Longeville | Longuevile
+- Northwood
+- Linley Point — Linley Pt
+- Henley — Henly
+- Huntleys Point
+- Woolwich — Woolich
+- Putney — Putny
+- Tennyson Point — Tennyson Pt
+- Meadowbank
+- Denistone — Dennistone
+- Marsfield — Marsfeild
+- East Ryde — E Ryde
+- Chiswick — Chiswik
+- Abbotsford — Abbottsford
+- Russell Lea — Russel Lea
+- Rodd Point — Rod Point
+- Wareemba — Wareamba
+- Canada Bay — Canada Bae
+- Cabarita — Cabbarita
+- Mortlake
+- Breakfast Point
+- North Strathfield — Nth Strathfield
+- Burwood Heights — Burwood Hts
+- Enfield — Enfeild
+- Hurlstone Park — Hurlston Park
+- Clemton Park — Clempton Park
+- Bardwell Park — Bardwell
+- Turrella — Turella
+- Bexley North — Nth Bexley
+- Carlton — Carlton NSW
+- Allawah — Alawah
+- Carss Park — Cars Park
+- Blakehurst
+- Connells Point
+- Kyle Bay — Kyle Bae
+- Monterey — Monteray
+- Kyeemagh — Kyemagh | Kyeemah
+- Banksia — Banksea
+- Wolli Creek — Woolli Creek | Wolli
+- Hillsdale — Hilsdale
+- Pagewood
+- Daceyville — Dacyville | Daceyvile
+- Banksmeadow
+- Phillip Bay — Philip Bay
+- Chifley — Chiffley
+- South Coogee — Sth Coogee
+- Moore Park — Moore Pk
+- Centennial Park — Centenial Park
+- Queens Park
+- Beaconsfield — Beaconfield
+- Eveleigh — Everleigh
+- Forest Lodge — Forrest Lodge
+- Elanora Heights — Elanora
+- Ingleside
+- Warriewood — Warriwood | Warrywood
+- Bayview
+- Church Point — Church Pt
+- Clareville — Clairville
+- Careel Bay — Careel
+- Allambie Heights — Allambie
+- Manly Vale — Manly Vail
+- North Balgowlah — Nth Balgowlah
+- Clontarf — Clontarff
+- Beacon Hill — Beacon Hil
+- Narraweena — Narrawena
+- Cromer — Cromer NSW
+- Wheeler Heights — Wheeler Hts
+- Oxford Falls — Oxford Fall
+- Davidson — Davidsen
+- Forestville — Forrestville
+- Killarney Heights — Killarney
+- Duffys Forest
+- St Ives Chase
+- Mount Annan — Mt Annan
+- Currans Hill
+- Harrington Park — Harington Park
+- Gregory Hills — Gregory Hils
+- Spring Farm
+- Elderslie — Eldersley
+- Cobbitty — Cobbity
+- Bringelly — Bringely
+- Rossmore
+- Catherine Field — Catherine Fields
+- Edmondson Park — Edmonson Park
+- Glenfield — Glenfeild
+- Macquarie Fields — Macquarie Field
+- Ambarvale — Ambervale
+- Rosemeadow
+- Airds — Aird
+- Bradbury — Bradberry
+- Ruse — Ruse NSW
+- Eagle Vale
+- Eschol Park — Eshcol Park
+- Kearns — Kerns
+- Raby — Rabey
+- St Andrews
+- Bow Bowing
+- Claymore
+- Blair Athol
+- Wedderburn — Wederburn
+- Appin — Apin
+- Douglas Park — Douglass Park
+- Lurnea — Lurnia
+- Cartwright — Cartright
+- Miller — Miller NSW
+- Sadleir — Sadlier
+- Busby — Busbee
+- Heckenberg — Heckenburg
+- Ashcroft
+- Hinchinbrook — Hinchenbrook
+- Hoxton Park — Hoxten Park
+- Prestons — Preston
+- Wattle Grove
+- Chipping Norton — Chipping Nortan
+- Warwick Farm — Warwick Fm
+- Lansvale — Lansvail
+- Mount Pritchard — Mt Pritchard
+- Edensor Park — Edenser Park
+- Abbotsbury — Abbotsberry
+- Cecil Hills — Cecil Hils
+- Elizabeth Hills — Elizabeth Hils
+- St Johns Park
+- Wakeley — Wakely
+- Carramar — Caramar
+- Old Guildford — Old Guilford
+- Yennora — Yenora
+- South Granville — Sth Granville
+- Woodpark
+- Waterfall
+- Helensburgh — Helensborough
+- Otford — Otferd
+- Stanwell Park — Stanwel Park
+- Bangor — Banger
+- Woronora — Woronorah
+- Woronora Heights — Woronora Hts
+- Kangaroo Point — Kangaroo Pt
+- Gymea Bay — Gymea Bae
+- Caringbah South — Sth Caringbah
+- Burraneer — Buraneer
+- Greenhills Beach
+
+### Tier 6: rare jackpots (1)
+
+- Lucas Heights
+
+## Refused on purpose (4)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Sydney | Sydney CBD | City | CBD — "The heart, not a suburb. Name a suburb around it."
+- Wollongong | Newcastle | Gosford | Katoomba | Central Coast | Canberra — "A town beyond Greater Sydney, not one of its suburbs."
+- Melbourne | Brisbane | Perth | Adelaide — "That is another city. Name a suburb of Sydney."
+- Summer Bay | Erinsborough | Ramsay Street — "A place from a TV show. The deep wants a real suburb."

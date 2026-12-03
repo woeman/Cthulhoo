@@ -1,0 +1,38 @@
+id: arabic-speaking-countries
+text: Name a country where Arabic is an official language.
+category: geography
+flavor: From the Atlantic surf to the Gulf's warm shallows, one tongue rides the desert wind.
+rules: Any country or state where Arabic is an official or national language, including Arab League members.
+---
+1 Egypt | Egipt | Eygpt | Egpyt | Misr
+1 Saudi Arabia | Saudi | KSA | Saudia Arabia | Saudi Arabi | Sudi Arabia
+1 United Arab Emirates | UAE | Emirates | U.A.E. | United Arab Emirate | The Emirates
+1 Morocco | Marocco | Morroco | Moroco | Maroc
+1 Iraq | Irak | Iraqi
+1 Jordan | Jordon | Jordaan
+1 Lebanon | Lebannon | Lebenon | Liban
+1 Syria | Siria | Syrea
+2 Qatar | Quatar | Katar | Qatarr
+2 Kuwait | Kuweit | Kuwayt | Quwait
+2 Oman | Omaan | Sultanate of Oman
+2 Bahrain | Bahrein | Barain | Bahrian
+2 Yemen | Yeman | Yemin
+2 Tunisia | Tunesia | Tunisa
+2 Algeria | Algeriah | Algerie | Aljeria
+2 Libya | Lybia | Libia | Lybya
+2 Sudan | Soudan | Sudaan
+2 Palestine | State of Palestine | Palestina | Palestinian territories
+2 Mauritania | Mauretania | Mauritainia
+2 Somalia | Somallia | Somali
+2 Djibouti | Jibuti | Djibuti | Djiboutii
+2 Chad | Tchad | Chad Republic
+3 Western Sahara | Sahrawi Republic | Sahrawi Arab Democratic Republic | SADR
+3 Eritrea | Eritria | Eritrea Africa
+3~ Israel :: Arabic has a special status there rather than full official status, but many people speak it. The deep allows it.
+3~ South Sudan :: English is its official language, but many people speak a local Arabic. The deep allows it.
+6 Comoros | Comores | Comoro Islands | Comorros | Union of the Comoros :: Islands between Mozambique and Madagascar and a full Arab League member, where most people speak Comorian, a cousin of Swahili.
+x Iran | Persia :: Persian, not Arabic, is its language, though it is written in Arabic letters.
+x Turkey | Türkiye | Turkiye :: Turkish is its language, not Arabic.
+x Pakistan | Afghanistan | Indonesia | Malaysia :: Many people there learn Arabic for religion, but it is not an official language.
+x Dubai | Abu Dhabi | Cairo | Baghdad | Riyadh | Doha | Beirut :: A city, not a country. Which country is it in?
+x Arabia | Middle East | Arab world | Gulf :: A region. Name one country in it.

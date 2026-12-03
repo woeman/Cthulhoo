@@ -46,6 +46,8 @@ interface Compiled {
   exact: Map<string, Entry>;
   /** Words of the question itself ("cheese" in "Name a cheese"), which a player may add after an answer. */
   generic: Set<string>;
+  /** Kinds of place word that are optional on this question ("bridge", "mount"): see placeKinds. */
+  places: Set<string>;
 }
 
 const APOSTROPHES = /['‘’ʻʼ`´]/g;
@@ -330,6 +332,9 @@ function objectsOf<T extends { answer: string }>(value: unknown): T[] {
   return Array.isArray(value) ? value.filter((v): v is T => !!v && typeof v === 'object' && typeof (v as T).answer === 'string') : [];
 }
 
+/** An answer's tier, for choosing between answers that share a shorter reading. */
+const tierOf = (a: AnswerDef): number => (typeof a.tier === 'number' ? a.tier : 9);
+
 function compile(p: PromptDef): Compiled {
   let c = cache.get(p);
   if (c) return c;
@@ -347,7 +352,33 @@ function compile(p: PromptDef): Compiled {
   for (const e of entries) if (!exact.has(e.key)) exact.set(e.key, e);
   // A riddle's text is its verse, which says nothing about what kind of answer it wants.
   const generic = p.category === 'riddle' ? new Set<string>() : genericWords(p.text);
-  c = { entries, exact, generic };
+  const answers = objectsOf<AnswerDef>(p.answers);
+  const places = exactMode || p.category === 'riddle' ? new Set<string>() : placeKinds(p.text, answers.map((a) => [a.answer, ...listOf(a.aliases)]), p.category);
+  // Each answer's spellings without their place words (see withoutPlaceWords), kept only
+  // where nothing else in the question has that key and no other answer shortens to it.
+  if (places.size) {
+    const taken = (key: string) => keyVariants(key).some((v) => exact.has(v));
+    const shorter = new Map<string, { form: string; ref: AnswerDef }>();
+    for (const a of answers) {
+      for (const form of [a.answer, ...listOf(a.aliases)]) {
+        for (const short of withoutPlaceWords(normalize(form), places)) {
+          for (const key of keysOf(short)) {
+            if (key.length < 4 || taken(key)) continue;
+            // Shared by two answers ("Victoria" for Lake Victoria and Victoria Falls): the best known one, as for any shared name.
+            const had = shorter.get(key);
+            if (!had || (had.ref !== a && tierOf(a) < tierOf(had.ref))) shorter.set(key, { form, ref: a });
+          }
+        }
+      }
+    }
+    // A shorter reading takes no typos: a slip of a whole name must not land on it.
+    for (const [key, s] of shorter) {
+      const e = { key, form: s.form, typo: false, digits: digitsOf(key), kind: 'answer', ref: s.ref } as Entry;
+      entries.push(e);
+      exact.set(key, e);
+    }
+  }
+  c = { entries, exact, generic, places };
   cache.set(p, c);
   return c;
 }
@@ -461,6 +492,148 @@ export function secondChances(normalized: string, generic: Set<string>): string[
   return out;
 }
 
+// ---------------------------------------------------------------- place words
+// Many answers carry the kind of thing they are as a word of their own: "Tower
+// Bridge", "Lake Eyre", "Mount Everest", "Isle of Skye", "Niagara Falls". Players
+// often leave it out ("Tower", "Everest") or add it to a name the bank keeps bare,
+// so on a question where such a word is at home, it is optional both ways. A word
+// is at home when the question names its kind ("Name a famous bridge") or when at
+// least three answers begin or end with a word of that kind. An answer's shorter
+// reading only counts when no other spelling, answer or trap has that key, and when
+// no other answer shortens to it too, so it can never steal another answer's match.
+
+/** Place and landmark words, each with the kind it belongs to. */
+const PLACE_KINDS: Record<string, string[]> = {
+  bridge: ['bridge', 'bridges', 'viaduct'],
+  mount: ['mount', 'mt', 'mountain', 'mountains', 'mont', 'monte'],
+  lake: ['lake', 'lakes', 'loch', 'lough'],
+  river: ['river', 'rivers'],
+  creek: ['creek'],
+  island: ['island', 'islands', 'isle', 'isles'],
+  sea: ['sea', 'seas'],
+  ocean: ['ocean'],
+  bay: ['bay'],
+  gulf: ['gulf'],
+  strait: ['strait', 'straits'],
+  desert: ['desert'],
+  falls: ['falls', 'waterfall', 'waterfalls'],
+  tower: ['tower'],
+  cathedral: ['cathedral', 'basilica', 'minster'],
+  abbey: ['abbey'],
+  church: ['church'],
+  mosque: ['mosque'],
+  temple: ['temple'],
+  castle: ['castle'],
+  palace: ['palace'],
+  street: ['street', 'road', 'avenue', 'boulevard', 'lane'],
+  square: ['square'],
+  glacier: ['glacier'],
+  peninsula: ['peninsula'],
+  cape: ['cape'],
+  canyon: ['canyon', 'gorge'],
+  valley: ['valley'],
+  forest: ['forest'],
+  reef: ['reef'],
+  harbour: ['harbour', 'harbor'],
+  volcano: ['volcano'],
+  range: ['range', 'ranges'],
+  canal: ['canal'],
+  lighthouse: ['lighthouse'],
+  park: ['park'],
+  beach: ['beach'],
+  plateau: ['plateau'],
+  dam: ['dam'],
+  cave: ['cave', 'caves'],
+  airport: ['airport'],
+  lagoon: ['lagoon'],
+  peak: ['peak'],
+  crater: ['crater'],
+};
+const PLACE_KIND = new Map<string, string>();
+for (const [kind, words] of Object.entries(PLACE_KINDS)) for (const w of words) PLACE_KIND.set(w, kind);
+/** Question words that name a kind under another word ("Name a mountain or volcano"). */
+const PLACE_TEXT_KIND = new Map<string, string>(Object.entries({ hill: 'mount', waterway: 'river', isle: 'island', building: 'tower' }));
+
+/** Small words that can sit before a place word: "Wolf of Wall (Street)", "Swim at a patrolled (beach)". */
+const TRAILING_JOINERS = new Set(['of', 'the', 'a', 'an', 'in', 'at', 'on', 'to']);
+/** Words that may follow the kind of thing a question asks for: "a bay or harbour", "a beach in Australia". */
+const TEXT_JOINERS = new Set(['or', 'and', 'in', 'of', 'on', 'at', 'that', 'which', 'you', 'from', 'with', 'by', 'for', 'to', 'near', 'around', 'past', 'station', 'feature']);
+/** Categories whose questions are about places, where answers often carry a place word. */
+const PLACE_CATEGORIES = new Set(['geography', 'history', 'myth', 'sport']);
+/** The kinds of place word that are at home on a question (see above). */
+export function placeKinds(text: unknown, forms: string[][], category?: unknown): Set<string> {
+  const kinds = new Set<string>();
+  // Only on questions about places: elsewhere a word like "sea" or "mountain" is part of a name ("Sea lion").
+  if (!PLACE_CATEGORIES.has(String(category))) return kinds;
+  const words = normalize(typeof text === 'string' ? text : '').split(' ');
+  for (let i = 0; i < words.length; i++) {
+    const w = words[i];
+    // A word that only describes the next one is not the kind asked for: "sea" in "a sea monster".
+    if (i + 1 < words.length && !TEXT_JOINERS.has(words[i + 1])) continue;
+    const k = PLACE_KIND.get(w) ?? PLACE_KIND.get(singular(w)) ?? PLACE_TEXT_KIND.get(singular(w));
+    if (k) kinds.add(k);
+  }
+  const counts = new Map<string, number>();
+  for (const answerForms of forms) {
+    const seen = new Set<string>();
+    for (const f of answerForms) {
+      const w = normalize(f).split(' ').filter(Boolean);
+      if (w.length < 2) continue;
+      for (const edge of [w[0], w[w.length - 1]]) {
+        const k = PLACE_KIND.get(edge);
+        if (k) seen.add(k);
+      }
+    }
+    for (const k of seen) counts.set(k, (counts.get(k) ?? 0) + 1);
+  }
+  // "Sea" and "square" are as often part of a name ("Sea King", "Square leg"): they count only when the question names them.
+  for (const [k, n] of counts) if (n >= 3 && n >= forms.length * 0.05 && k !== 'sea' && k !== 'square') kinds.add(k);
+  return kinds;
+}
+
+/** A normalised spelling without its place words, if it has any: "tower bridge" gives "tower", "isle of skye" gives "skye". */
+export function withoutPlaceWords(normalized: string, kinds: Set<string>): string[] {
+  if (!kinds.size) return [];
+  const at = (w: string | undefined) => (w === undefined ? undefined : PLACE_KIND.get(w));
+  const words = normalized.split(' ').filter(Boolean);
+  const lead = (w: string[]) => {
+    const k = at(w[0]);
+    if (w.length < 2 || !k || !kinds.has(k)) return w;
+    let i = 1;
+    while (i < w.length - 1 && (w[i] === 'of' || w[i] === 'the')) i++;
+    return w.slice(i);
+  };
+  const trail = (w: string[]) => {
+    let end = w.length;
+    while (end > 1) {
+      const k = at(w[end - 1]);
+      if (k && kinds.has(k)) {
+        end--;
+        if (k === 'park' && end > 1 && w[end - 1] === 'national') end--;
+      } else break;
+    }
+    // Small words left hanging once the place word has gone: "Unicorn of the (sea)".
+    if (end < w.length) while (end > 1 && TRAILING_JOINERS.has(w[end - 1])) end--;
+    return w.slice(0, end);
+  };
+  const out: string[] = [];
+  const led = lead(words);
+  const tail = trail(words);
+  for (const w of [led, tail, trail(led)]) {
+    // Nothing left but place words: "Volcano Island" is not "Island", though "Tower Bridge" is "Tower".
+    const placeOnly = (x: string) => (w === tail ? kinds.has(at(x) ?? '') : at(x) !== undefined) || TRAILING_JOINERS.has(x);
+    if (w.every(placeOnly)) continue;
+    const s = w.join(' ');
+    if (s && s !== normalized && !out.includes(s)) out.push(s);
+  }
+  return out;
+}
+
+/** Readings of a refused input without its place words, each at least four letters and not starting with a lone letter ("Isle o Man" is not "o Man"). */
+export function placeReadings(normalized: string, kinds: Set<string>): string[] {
+  return withoutPlaceWords(normalized, kinds).filter((s) => s.replace(/ /g, '').length >= 4 && (s.split(' ')[0] ?? '').length > 1);
+}
+
 /** Singular and plural forms tried for an exact match. */
 export function keyVariants(key: string): string[] {
   const out = [key];
@@ -502,6 +675,13 @@ export function matchAnswer(prompt: PromptDef, input: string): MatchResult {
   // 3. Forgiven typos on the whole input.
   const typo = typoMatch(c, input);
   if (typo.kind !== 'reject') return typo;
+
+  // 3b. Without a place word the bank leaves out ("Mount Kilimanjaro" for "Kilimanjaro"): an
+  //     exact match on a right answer only, so a guessed shortening never lands on a refusal.
+  for (const shorter of placeReadings(normalize(input), c.places)) {
+    const hit = exactMatch(c, shorter);
+    if (hit?.kind === 'accept') return hit;
+  }
 
   // 4. Forgiven typos without the question's own words, a year or "teh" ("Mojto cocktail").
   const rest = typoReading(normalize(input), c.generic);

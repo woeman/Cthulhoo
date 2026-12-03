@@ -1,0 +1,237 @@
+id: renaissance-figures
+text: Name a famous person of the European Renaissance.
+category: history
+flavor: Candlelit workshops, wet plaster and ink-stained fingers. The masters still sketch in the drowned cathedrals.
+rules: Any notable artist, writer, thinker, scientist, explorer, patron or ruler active in Europe from about 1300 to 1620.
+---
+1 Leonardo da Vinci | Leonardo | Da Vinci | Leonardo Da Vinci | Leonardo DaVinci | Leanardo da Vinci | Leonard da Vinci
+1 Michelangelo | Michelangelo Buonarroti | Michaelangelo | Michael Angelo | Michelangello | Micheal Angelo
+1 Raphael | Raffaello | Raffaello Sanzio | Raphael Sanzio | Rafael | Raphel
+1 Donatello | Donatelo | Donato di Niccolò
+1 William Shakespeare | Shakespeare | Shakespear | Shakespere | The Bard | Shakspeare
+1 Galileo Galilei | Galileo | Gallileo | Galilleo
+1 Nicolaus Copernicus | Copernicus | Nicholas Copernicus | Kopernik | Copernicous
+1 Christopher Columbus | Columbus | Cristoforo Colombo | Cristobal Colon | Christopher Colombus
+1 Lorenzo de' Medici | Lorenzo the Magnificent | Lorenzo de Medici | Lorenzo Medici
+2 Botticelli | Sandro Botticelli | Boticelli | Botticeli
+2 Titian | Tiziano | Tiziano Vecellio
+2 Niccolò Machiavelli | Machiavelli | Niccolo Machiavelli | Machiaveli | Macchiavelli
+2 Dante Alighieri | Dante | Dante Aligheri
+2 Petrarch | Francesco Petrarca | Petrarca | Petrach
+2 Giovanni Boccaccio | Boccaccio | Bocaccio | Boccacio
+2 Filippo Brunelleschi | Brunelleschi | Brunneleschi | Brunellesci
+2 Giotto | Giotto di Bondone | Gioto
+2 Lorenzo Ghiberti | Ghiberti | Gilberti
+2 Masaccio | Masacio
+2 Fra Angelico | Fra Angelo | Beato Angelico | Guido di Pietro
+2 Paolo Uccello | Uccello | Ucello
+2 Piero della Francesca | Della Francesca
+2 Andrea Mantegna | Mantegna | Mantenga
+2 Giovanni Bellini | Bellini | Gentile Bellini | Jacopo Bellini
+2 Giorgione | Giorgio da Castelfranco
+2 Tintoretto | Tintoreto | Jacopo Tintoretto
+2 Paolo Veronese | Veronese
+2 Correggio | Antonio da Correggio | Corregio
+2 Andrea del Verrocchio | Verrocchio | Verocchio
+2 Domenico Ghirlandaio | Ghirlandaio | Ghirlandajo
+2 Benvenuto Cellini | Cellini | Celini
+2 Giorgio Vasari | Vasari
+2 Andrea Palladio | Palladio | Paladio
+2 Donato Bramante | Bramante
+2 Leon Battista Alberti | Alberti
+2 Albrecht Dürer | Albrecht Durer | Dürer | Durer | Duerer
+2 Hans Holbein | Holbein | Hans Holbein the Younger | Holbien
+2 Jan van Eyck | Van Eyck | Jan Van Eick
+2 Hieronymus Bosch | Bosch | Hieronymous Bosch | Jheronimus Bosch
+2 Pieter Bruegel | Bruegel | Brueghel | Pieter Brueghel | Breugel | Pieter Bruegel the Elder
+2 Rogier van der Weyden | Van der Weyden
+2 El Greco | Domenikos Theotokopoulos | El Grecco
+2 Erasmus | Desiderius Erasmus | Erasmus of Rotterdam
+2 Thomas More | Sir Thomas More | St Thomas More | Thomas Moore
+2 Martin Luther | Luther | Martin Luter
+2 John Calvin | Calvin | Jean Calvin
+2 Johannes Gutenberg | Gutenberg | Johann Gutenberg | Guttenberg
+2 Christopher Marlowe | Marlowe | Kit Marlowe | Christopher Marlow
+2 Edmund Spenser | Spenser | Edmund Spencer
+2 Ben Jonson | Jonson | Ben Johnson
+2 Francis Bacon | Bacon | Sir Francis Bacon
+2 Miguel de Cervantes | Cervantes | Miguel Cervantes | Cervantez
+2 Lope de Vega | Lope | Lope de Vegas
+2 Michel de Montaigne | Montaigne | Montaign
+2 François Rabelais | Francois Rabelais | Rabelais
+2 Tycho Brahe | Brahe | Tycho | Tyco Brahe
+2 Johannes Kepler | Kepler | Johann Kepler | Keppler
+2 Andreas Vesalius | Vesalius | Vesallius
+2 Paracelsus | Paracelcus
+2 Gerardus Mercator | Mercator | Gerard Mercator
+2 Vasco da Gama | Da Gama | Vasco de Gama
+2 Ferdinand Magellan | Magellan | Fernão de Magalhães | Fernando de Magallanes | Magellen
+2 Amerigo Vespucci | Vespucci | Amerigo | Americo Vespucci
+2 John Cabot | Giovanni Caboto | Cabot
+2 Hernán Cortés | Hernan Cortes | Cortés | Cortes | Cortez | Hernando Cortez
+2 Francisco Pizarro | Pizarro | Pizzaro
+2 Bartolomeu Dias | Bartholomew Dias | Bartolomeu Diaz | Dias
+2 Henry the Navigator | Prince Henry the Navigator | Infante Henrique
+2 Francis Drake | Sir Francis Drake | Drake
+2 Walter Raleigh | Sir Walter Raleigh | Raleigh | Ralegh | Walter Raleigh
+2 Cosimo de' Medici | Cosimo de Medici | Cosimo Medici | Cosimo the Elder
+2 Catherine de' Medici | Catherine de Medici | Catherine Medici
+2 Pope Julius II | Julius II | Warrior Pope
+2 Pope Leo X | Leo X | Giovanni de' Medici
+2 Lucrezia Borgia | Borgia | Lucretia Borgia
+2 Cesare Borgia | Caesar Borgia
+2 Pope Alexander VI | Alexander VI | Rodrigo Borgia
+2 Isabella d'Este | Isabella d'Este | Isabella dEste
+2 Isabella I of Castile | Queen Isabella | Isabella of Castile | Isabella I
+2 Ferdinand II of Aragon | King Ferdinand | Ferdinand of Aragon
+2 Henry VIII | King Henry VIII | Henry the Eighth | Henry 8th
+2 Elizabeth I | Queen Elizabeth I | Elizabeth the First | Good Queen Bess | Virgin Queen
+2 Anne Boleyn | Ann Boleyn | Anne Bolyn
+2 Francis I of France | François I | Francois I | Francis I
+2 Charles V | Holy Roman Emperor Charles V | Charles V of Spain | Carlos I
+2 Philip II of Spain | Philip II | Felipe II
+2 Suleiman the Magnificent | Suleiman | Suleyman the Magnificent
+2 Girolamo Savonarola | Savonarola | Savanarola
+2 Pico della Mirandola | Giovanni Pico della Mirandola
+2 Marsilio Ficino | Ficino
+2 Baldassare Castiglione | Castiglione
+2 Ludovico Ariosto | Ariosto
+2 Torquato Tasso | Tasso
+2 Giordano Bruno
+2 Sofonisba Anguissola | Anguissola
+2 Artemisia Gentileschi | Gentileschi
+2 Lavinia Fontana
+2 Christine de Pizan | Christine de Pisan | de Pizan
+2 Josquin des Prez | Josquin | Josquin Desprez
+2 Giovanni Pierluigi da Palestrina | Palestrina | Pierluigi da Palestrina
+2 Thomas Tallis | Tallis
+2 William Byrd | Byrd
+2 Claudio Monteverdi | Monteverdi
+2 Caravaggio | Michelangelo Merisi | Carravaggio | Caravagio
+2 Peter Paul Rubens | Rubens | Reubens
+2 John Dowland | Dowland
+3 Fra Filippo Lippi | Filippo Lippi | Filippino Lippi | Lippi
+3 Benozzo Gozzoli | Gozzoli
+3 Luca della Robbia | Della Robbia
+3 Antonio Pollaiuolo | Pollaiuolo | Piero del Pollaiuolo
+3 Perugino | Pietro Perugino
+3 Pinturicchio | Pintoricchio
+3 Luca Signorelli | Signorelli
+3 Duccio | Duccio di Buoninsegna
+3 Simone Martini
+3 Cimabue | Cenni di Pepo
+3 Andrea del Sarto | Del Sarto
+3 Pontormo | Jacopo Pontormo
+3 Bronzino | Agnolo Bronzino
+3 Parmigianino | Parmigianino painter
+3 Rosso Fiorentino
+3 Giulio Romano
+3 Sebastiano del Piombo | Del Piombo
+3 Lorenzo Lotto
+3 Vittore Carpaccio | Carpaccio
+3 Antonello da Messina | Antonello
+3 Giambologna | Giovanni da Bologna | Jean de Boulogne
+3 Jacopo Sansovino | Sansovino
+3 Michelozzo | Michelozzo di Bartolomeo
+3 Bernardo Rossellino | Rossellino
+3 Baldassare Peruzzi | Peruzzi
+3 Antonio da Sangallo | Sangallo
+3 Giacomo della Porta | Della Porta
+3 Vignola | Giacomo da Vignola
+3 Hans Memling | Memling
+3 Hugo van der Goes | Van der Goes
+3 Robert Campin | Campin | Master of Flémalle
+3 Quentin Matsys | Quentin Massys | Matsys
+3 Lucas Cranach | Cranach | Lucas Cranach the Elder
+3 Matthias Grünewald | Grunewald | Grünewald
+3 Albrecht Altdorfer | Altdorfer
+3 Hans Baldung | Hans Baldung Grien
+3 Tilman Riemenschneider | Riemenschneider
+3 Veit Stoss | Wit Stwosz
+3 Jean Fouquet | Fouquet
+3 Jean Clouet | François Clouet | Clouet
+3 Nicholas Hilliard | Hilliard
+3 Inigo Jones
+3 Philip Sidney | Sir Philip Sidney
+3 Thomas Wyatt | Sir Thomas Wyatt | Wyatt
+3 Thomas Kyd | Kyd
+3 John Donne | Donne
+3 John Dee
+3 Thomas Cromwell
+3 Cardinal Wolsey | Thomas Wolsey | Wolsey
+3 William Tyndale | Tyndale
+3 Thomas Cranmer | Cranmer
+3 Mary Queen of Scots | Mary Stuart | Mary I of Scotland
+3 Mary I of England | Bloody Mary | Mary Tudor | Queen Mary I
+3 Lady Jane Grey | Jane Grey
+3 Catherine of Aragon | Katherine of Aragon
+3 Margaret of Austria | Margaret of Parma
+3 Marguerite de Navarre | Marguerite of Navarre | Margaret of Navarre
+3 Pierre de Ronsard | Ronsard
+3 Joachim du Bellay | Du Bellay
+3 Luís de Camões | Luis de Camoes | Camões | Camoens
+3 Garcilaso de la Vega | Garcilaso
+3 Teresa of Ávila | Teresa of Avila | St Teresa
+3 Ignatius of Loyola | Ignatius Loyola | Loyola
+3 Huldrych Zwingli | Zwingli
+3 Philip Melanchthon | Melanchthon
+3 Jan Hus | John Huss | Hus
+3 John Wycliffe | Wycliffe | Wyclif
+3 Nicholas of Cusa | Cusanus
+3 Lorenzo Valla | Valla
+3 Poggio Bracciolini | Poggio
+3 Leonardo Bruni | Bruni
+3 Coluccio Salutati | Salutati
+3 Manuel Chrysoloras | Chrysoloras
+3 Aldus Manutius | Aldo Manuzio | Manutius
+3 William Caxton | Caxton
+3 Luca Pacioli | Pacioli
+3 Gerolamo Cardano | Cardano | Girolamo Cardano
+3 Niccolò Tartaglia | Tartaglia
+3 Simon Stevin | Stevin
+3 François Viète | Francois Viete | Vieta
+3 John Napier | Napier
+3 William Gilbert
+3 Ambroise Paré | Ambroise Pare | Paré
+3 Gabriele Falloppio | Fallopius | Falloppio
+3 Michael Servetus | Servetus
+3 Conrad Gessner | Gessner
+3 Georgius Agricola
+3 Regiomontanus | Johannes Müller von Königsberg
+3 Martin Waldseemüller | Waldseemuller
+3 Abraham Ortelius | Ortelius
+3 Giovanni da Verrazzano | Verrazzano | Verrazano
+3 Jacques Cartier | Cartier
+3 Pedro Álvares Cabral | Pedro Alvares Cabral | Cabral
+3 Vasco Núñez de Balboa | Vasco Nunez de Balboa | Balboa
+3 Juan Ponce de León | Ponce de Leon
+3 Hernando de Soto | De Soto
+3 Francisco de Orellana | Orellana
+3 Martin Frobisher | Frobisher
+3 Henry Hudson
+3 Willem Barentsz | Barentsz | Barents
+3 Ludovico Sforza | Ludovico il Moro | Sforza
+3 Federico da Montefeltro | Montefeltro
+3 Sigismondo Malatesta | Malatesta
+3 Matthias Corvinus | Corvinus
+3 Maximilian I | Emperor Maximilian
+3 Pope Nicholas V | Nicholas V
+3 Pope Sixtus IV | Sixtus IV
+3 Pope Paul III | Paul III
+3 Vittoria Colonna | Colonna
+3 Veronica Franco | Veronica Franco poet
+3 Caterina Sforza
+3 Beatrice d'Este | Beatrice dEste
+3 Properzia de' Rossi | Properzia de Rossi
+3 Plautilla Nelli | Nelli
+3 Levina Teerlinc | Teerlinc
+3 Thomas Morley | Morley
+3 Orlando di Lasso | Orlande de Lassus | Lassus
+3 Guillaume Dufay | Dufay | Du Fay
+3 John Dunstable | Dunstable | Dunstaple
+3 Carlo Gesualdo | Gesualdo
+3 Andrea Gabrieli | Giovanni Gabrieli | Gabrieli
+6 Fra Bartolomeo | Baccio della Porta :: A Florentine friar-painter who burned some of his own work in Savonarola's bonfire of 1497, then returned to paint calm, grand altarpieces.
+x Leonardo DiCaprio | Leonardo Dicaprio | Teenage Mutant Ninja Turtles | Ninja Turtles | Splinter :: Named after the masters, but not one of them. Which real person?
+x Rembrandt | Vermeer | Rembrandt van Rijn | Johannes Vermeer :: A Dutch master of the Golden Age that came just after. The deep wants someone earlier.
+x Isaac Newton | Newton | Napoleon | Mozart | Bach :: That person came later than the Renaissance.

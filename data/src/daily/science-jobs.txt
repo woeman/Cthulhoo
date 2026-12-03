@@ -1,0 +1,188 @@
+id: science-jobs
+text: Name a job in science or engineering.
+category: science
+flavor: Lab coats, field notes and far too many goggles. One research vessel went looking for the bottom.
+rules: Any real job title in science, research, medicine research, engineering or technical lab work.
+---
+1 Scientist | Sientist | Scientest | Research scientist | Researcher
+1 Engineer | Enginear | Enginer | Engeneer
+1 Chemist | Kemist | Chemests
+1 Biologist | Biolagist | Biologest
+1 Physicist | Phisicist | Physisist | Physicsist
+1 Astronaut | Astronought | Astronot | Cosmonaut | Taikonaut
+1 Marine biologist | Marine scientist | Marine biolagist | Ocean scientist
+1 Astronomer | Astronamer | Astrophysicist
+2 Geologist | Geoligist
+2 Botanist | Plant scientist
+2 Zoologist | Zoo-ologist
+2 Palaeontologist | Paleontologist | Dinosaur scientist | Paleontologest
+2 Archaeologist | Archeologist | Archaeologest
+2 Meteorologist | Weather scientist | Climatologist | Climate scientist
+2 Volcanologist | Vulcanologist
+2 Seismologist
+2 Oceanographer
+2 Ecologist | Environmental scientist | Conservation scientist
+2 Microbiologist
+2 Geneticist | Genetic scientist
+2 Biochemist
+2 Neuroscientist | Brain scientist
+2+ Pharmacologist | Pharmacist
+2 Lab technician | Laboratory technician | Lab tech | Lab assistant | Laboratory assistant
+2+ Mathematician | Statistician
+2 Computer scientist
+2 Data scientist
+2 Forensic scientist | Forensic investigator | Crime scene investigator | CSI
+2 Civil engineer
+2 Mechanical engineer
+2 Electrical engineer
+2 Chemical engineer
+2 Aerospace engineer | Aeronautical engineer | Rocket scientist
+2 Software engineer
+2 Mining engineer
+2 Structural engineer
+2 Environmental engineer
+2 Biomedical engineer
+2 Robotics engineer | Roboticist
+2+ Nuclear physicist | Nuclear engineer
+2 Entomologist | Bug scientist
+2 Ornithologist | Bird scientist
+2 Herpetologist
+2 Primatologist
+2+ Marine engineer | Naval architect
+2 Psychologist
+2+ Medical researcher / Medical scientist | Pathologist
+2+ Epidemiologist | Virologist | Immunologist
+2+ Science teacher | Science communicator | Science journalist
+2 Park ranger | Wildlife officer | Conservation officer
+2 Vet | Veterinarian | Veterinary scientist
+3 Ichthyologist
+3 Mammalogist
+3 Malacologist
+3 Arachnologist
+3 Myrmecologist
+3 Lepidopterist
+3 Mycologist
+3 Phycologist
+3 Bryologist
+3 Dendrologist
+3 Lichenologist
+3 Cetologist
+3 Hydrologist
+3 Glaciologist
+3 Limnologist
+3 Speleologist | Cave scientist
+3 Geophysicist
+3 Geochemist
+3 Mineralogist
+3 Petrologist
+3 Gemmologist | Gemologist
+3 Crystallographer
+3+ Cartographer | Surveyor | Geodesist
+3 Geographer
+3 Soil scientist | Pedologist
+3 Agronomist | Agricultural scientist
+3 Horticulturist
+3 Food scientist | Food technologist
+3 Nutritionist | Dietitian
+3 Toxicologist
+3 Haematologist | Hematologist
+3 Histologist | Cytologist
+3 Embryologist
+3 Endocrinologist
+3 Physiologist
+3 Anatomist
+3 Bioinformatician
+3 Biotechnologist
+3 Biophysicist
+3 Molecular biologist
+3 Cell biologist
+3 Evolutionary biologist
+3 Taxonomist
+3 Parasitologist
+3 Bacteriologist
+3+ Radiographer | Radiologist | Sonographer
+3 Medical physicist
+3 Audiologist
+3 Optometrist
+3 Particle physicist
+3 Quantum physicist
+3 Theoretical physicist
+3 Cosmologist
+3 Astrobiologist
+3 Planetary scientist
+3 Space scientist
+3 Rocket engineer | Propulsion engineer
+3 Satellite engineer
+3 Mission controller | Flight controller | Flight director
+3 Telescope operator
+3 Analytical chemist
+3 Organic chemist
+3 Inorganic chemist
+3 Physical chemist
+3 Polymer scientist
+3 Materials scientist | Materials engineer
+3 Metallurgist
+3 Ceramic engineer
+3 Petroleum engineer
+3 Geotechnical engineer
+3 Hydraulic engineer
+3 Coastal engineer
+3 Transport engineer | Traffic engineer
+3 Acoustic engineer | Acoustician
+3 Optical engineer
+3 Electronics engineer
+3 Telecommunications engineer
+3 Agricultural engineer
+3 Industrial engineer
+3 Manufacturing engineer
+3 Process engineer
+3 Quality engineer
+3 Safety engineer
+3 Fire engineer
+3 Automotive engineer
+3 Railway engineer
+3 Biomedical scientist
+3 Clinical trial coordinator | Clinical researcher
+3 Research assistant
+3 Postdoc | Postdoctoral researcher
+3 PhD student
+3 Professor | Lecturer | Academic
+3 Lab manager
+3 Science technician | School lab technician
+3 Museum scientist | Natural history curator
+3 Zookeeper
+3 Wildlife biologist
+3 Fisheries scientist
+3 Marine park ranger
+3 Diver | Scientific diver | Research diver
+3 Submersible pilot | ROV pilot
+3 Hydrographer
+3 Forester | Forest scientist
+3 Arborist
+3 Storm chaser
+3 Weather forecaster
+3 Air quality scientist
+3 Water quality scientist
+3+ Patent examiner | Patent attorney
+3 Science policy adviser
+3 Chief Scientist
+3 Inventor
+3 Sound engineer
+3 Calibration technician
+3 Draftsperson | Draftsman | Drafter
+3 Genetic counsellor
+3 Forensic anthropologist
+3 Anthropologist
+3 Archaeobotanist
+3 Dendrochronologist
+3 Egyptologist
+3 Numismatist
+4 Pteridologist
+4 Oologist
+4 Nematologist
+4 Acarologist
+4 Coleopterist
+4 Selenologist
+6 Teuthologist :: A teuthologist is a scientist who studies squid, octopus and other cephalopods. The word comes from the Greek teuthis, meaning squid.
+x Science | Lab | Experiment :: name the job, not the subject or the place
+x Mad scientist :: lovely, but not a real job

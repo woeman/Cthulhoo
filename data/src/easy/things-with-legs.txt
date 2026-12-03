@@ -1,0 +1,98 @@
+id: things-with-legs
+text: Name something that has legs.
+category: misc
+flavor: Things with legs walk the seabed at night. Some have two, some have hundreds, and some are furniture.
+rules: Any animal, person or object with legs, like a dog, a spider or a table.
+---
+1 Table | Tables | Tabel | Dining table | Coffee table
+1 Chair | Chairs | Chare | Stool | Stools | Bar stool
+1 Dog | Dogs | Puppy | Puppies | Dogg
+1 Cat | Cats | Kitten | Kittens
+1 Spider | Spiders | Spyder | Huntsman | Tarantula
+1 Person | People | Human | Humans | Me | You | Man | Woman | Boy | Girl | Kid | Kids | Baby
+1 Horse | Horses | Pony | Ponies | Hors
+1 Bed | Beds | Bunk bed | Cot
+1 Insect | Insects | Bug | Bugs | Ant | Ants | Beetle | Beetles | Fly | Flies | Bee | Bees
+1 Cow | Cows | Bull | Calf
+1 Chicken | Chickens | Hen | Rooster | Chook | Chooks
+1 Bird | Birds | Duck | Ducks | Emu | Emus | Ostrich | Flamingo | Seagull | Magpie
+1 Pants | Trousers | Jeans | Shorts | Leggings | Tights | Trackies | Trackpants
+2 Elephant | Elephants | Elefant
+2 Giraffe | Giraffes | Girafe | Jiraffe
+2 Kangaroo | Kangaroos | Roo | Wallaby | Kangeroo
+2 Koala | Koalas | Kowala
+2 Lion | Lions | Tiger | Tigers | Cheetah | Leopard
+2 Bear | Bears | Polar bear | Panda
+2 Monkey | Monkeys | Gorilla | Chimpanzee | Ape | Orangutan
+2 Frog | Frogs | Toad
+2 Lizard | Lizards | Gecko | Skink | Goanna | Crocodile | Alligator | Dinosaur
+2 Turtle | Turtles | Tortoise
+2 Mouse | Mice | Rat | Rats | Guinea pig | Hamster | Rabbit | Bunny
+2 Pig | Pigs | Sheep | Goat | Goats | Lamb | Llama | Alpaca | Camel | Deer | Zebra
+2 Crab | Crabs | Lobster | Prawn | Prawns | Crayfish | Yabby
+2 Octopus | Octopuses | Octopi | Squid
+2 Centipede | Centipedes | Millipede | Millipedes
+2 Grasshopper | Cricket | Praying mantis | Cockroach | Ladybird | Butterfly | Caterpillar | Stick insect
+2 Scorpion | Scorpions | Tick | Mite
+2 Sofa | Couch | Lounge | Armchair | Ottoman | Footstool
+2 Piano | Grand piano | Piano stool
+2 Bench | Benches | Park bench | Picnic table
+2 Ladder | Step ladder | Stepladder
+2 Tripod | Camera tripod
+2 Easel | Easels
+2 Ironing board
+2 Trestle | Trestle table | Sawhorse | Saw horse
+2 Barbecue | BBQ | Barbie | Weber
+2 Bath | Clawfoot bath | Claw-foot bath | Bathtub
+2 Cupboard | Dresser | Chest of drawers | Wardrobe | Cabinet | Bedside table | TV unit
+2 Bookcase | Bookshelf
+2 Crib | Highchair | High chair | Playpen | Change table
+2 Cradle | Bassinet
+2 Clothes horse | Clothes airer | Drying rack
+2 Music stand | Microphone stand | Mic stand | Lamp | Floor lamp
+2 Telescope
+2 Trampoline
+2 Swing set | Swing | Climbing frame | Monkey bars
+2 Robot | Robots | Robot dog
+2 Doll | Dolls | Teddy bear | Teddy | Teddies | Action figure | Barbie | Lego man | Soft toy
+2 Statue | Statues | Mannequin | Scarecrow | Snowman | Gingerbread man
+2 Stockings | Socks | Jumpsuit | Onesie | Overalls | Pyjamas | PJs
+2 Lunar lander | Moon lander | Mars rover | Rover
+2 Walking stick | Crutches | Walking frame | Zimmer frame | Walker
+2 Pool table | Ping pong table | Table tennis table
+2 Baby | Toddler
+3 Daddy long legs | Harvestman
+3 Flea | Fleas | Louse | Lice | Nit
+3 Shrimp | Krill | Barnacle | Slater | Woodlouse
+3 Peacock | Turkey | Goose | Swan | Penguin | Owl | Parrot | Cockatoo | Kookaburra | Pelican
+3 Platypus | Echidna | Wombat | Possum | Quokka | Tasmanian devil | Dingo | Numbat | Bilby
+3 Hippo | Hippopotamus | Rhino | Rhinoceros | Moose | Bison | Buffalo | Okapi
+3 Wolf | Fox | Hyena | Meerkat | Badger | Otter | Beaver | Skunk | Raccoon | Hedgehog | Squirrel | Bat
+3 Axolotl | Newt | Salamander
+3 Antelope | Gazelle | Reindeer | Elk | Yak
+3 Milking stool | Three-legged stool
+3 Tea trolley | Trolley
+3 Hall table | Console table | Side table | Nesting tables
+3 Rocking chair | Deckchair | Deck chair | Beach chair | Camp chair | Director's chair
+3 Folding table | Card table
+3 Workbench | Work bench
+3 Desk chair | Office chair
+3 Garden chair | Sun lounger | Banana lounge
+3 Bird bath | Birdbath
+3 Gnome | Garden gnome
+3 Puppet | Marionette
+3 Pinocchio
+3 Bluey | Bingo
+3 Mickey Mouse | Peppa Pig | Spider-Man | Batman
+4 Walking fish | Mudskipper | Frogfish | Batfish
+6 Illacme plenipes :: A tiny Californian millipede with up to 750 legs. Lost to science for about 80 years, it was found again in 2005.
+2 Desk | Desks | School desk
+2~ Centaur | Giant | Troll | Alien | Monster | Dragon | Unicorn | Pegasus | Zombie :: Only in stories, but they do walk on legs, so the deep lets them past.
+3 Camel spider | Sun spider
+3 Sea spider
+3 Water strider | Pond skater
+3 Pylon | Power pylon | Electricity pylon | Transmission tower
+3 Water tower
+3 Walker robot | AT-AT | Mech
+x Snake | Fish | Worm | Snail | Slug | Jellyfish | Whale | Dolphin | Shark :: That animal has no legs.
+x Car | Bike | Train | Boat :: That has wheels or a hull, not legs.

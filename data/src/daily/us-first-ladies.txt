@@ -1,0 +1,69 @@
+id: us-first-ladies
+text: Name a First Lady of the United States.
+category: history
+flavor: Gowns in glass cases and portraits in long halls. In the empty White House at night, the old china rattles.
+rules: Any wife of a US president who served as First Lady, or a relative who acted as the official White House hostess.
+---
+1 Michelle Obama | Michelle | Michele Obama | Mrs Obama | Michelle Robinson Obama
+1 Jacqueline Kennedy | Jackie Kennedy | Jackie O | Jacqueline Kennedy Onassis | Jackie Onassis | Jackie | Jacquelin Kennedy | Jaqueline Kennedy
+1 Eleanor Roosevelt | Eleanor | Elenor Roosevelt | Eleanore Roosevelt | Eleanor Rosevelt
+1 Hillary Clinton | Hillary Rodham Clinton | Hillary | Hilary Clinton | Hillery Clinton | Hilary Rodham Clinton
+1 Melania Trump | Melania | Melanie Trump | Melania Knauss
+1 Martha Washington | Martha Dandridge Custis | Lady Washington
+1 Jill Biden | Dr Jill Biden | Jill Tracy Biden | Jill Jacobs
+1 Laura Bush | Laura Welch Bush
+1 Nancy Reagan | Nancy Davis | Nancy Regan
+2 Barbara Bush | Barbra Bush | Barbara Pierce Bush
+2 Abigail Adams | Abigail Smith Adams | Abigale Adams
+2 Dolley Madison | Dolly Madison | Dolley Payne Madison
+2 Mary Todd Lincoln | Mary Lincoln | Mary Todd
+2 Lady Bird Johnson | Claudia Johnson | Ladybird Johnson | Lady Bird
+2 Betty Ford | Elizabeth Ford | Betty Bloomer Ford
+2 Rosalynn Carter | Rosalyn Carter | Rosalind Carter | Rosalynn Smith Carter
+2 Pat Nixon | Patricia Nixon | Thelma Nixon
+2 Mamie Eisenhower | Mamie | Mamie Doud Eisenhower
+2 Bess Truman | Elizabeth Truman | Bess Wallace Truman
+2 Edith Wilson | Edith Bolling Wilson | Edith Galt Wilson
+2 Edith Roosevelt | Edith Kermit Roosevelt | Edith Carow Roosevelt
+2 Frances Cleveland | Frances Folsom Cleveland | Frankie Cleveland | Frances Folsom
+2 Grace Coolidge | Grace Goodhue Coolidge
+2 Lou Hoover | Lou Henry Hoover | Lou Henry
+2 Helen Taft | Nellie Taft | Helen Herron Taft
+2 Julia Grant | Julia Dent Grant
+2 Florence Harding | Florence Kling Harding | Flossie Harding
+3 Louisa Adams | Louisa Catherine Adams | Louisa Johnson Adams
+3 Elizabeth Monroe | Elizabeth Kortright Monroe
+3 Anna Harrison | Anna Symmes Harrison
+3 Letitia Tyler | Letitia Christian Tyler
+3 Julia Tyler | Julia Gardiner Tyler
+3 Sarah Polk | Sarah Childress Polk
+3 Margaret Taylor | Margaret Mackall Smith Taylor | Peggy Taylor
+3 Abigail Fillmore | Abigail Powers Fillmore
+3 Jane Pierce | Jane Means Appleton Pierce
+3 Eliza Johnson | Eliza McCardle Johnson
+3 Lucy Hayes | Lemonade Lucy | Lucy Webb Hayes
+3 Lucretia Garfield | Lucretia Rudolph Garfield | Crete Garfield
+3 Caroline Harrison | Caroline Scott Harrison
+3 Ida McKinley | Ida Saxton McKinley
+3 Ellen Wilson | Ellen Axson Wilson
+3 Martha Jefferson Randolph | Martha Randolph | Patsy Jefferson
+3 Emily Donelson | Emily Tennessee Donelson
+3 Sarah Yorke Jackson | Sarah Jackson
+3 Angelica Van Buren | Angelica Singleton Van Buren
+3 Priscilla Tyler | Priscilla Cooper Tyler
+3 Mary Arthur McElroy | Mary McElroy
+3 Rose Cleveland | Rose Elizabeth Cleveland
+3 Martha Patterson | Martha Johnson Patterson
+3 Mary Abigail Fillmore | Mary Fillmore | Abby Fillmore
+3 Jane Irwin Findlay | Jane Findlay
+3 Mary Taylor Bliss | Betty Taylor Bliss | Betty Bliss
+3 Margaret Woodrow Wilson | Margaret Wilson
+3 Mary Harrison McKee | Mary McKee
+6 Harriet Lane | Harriet Lane Johnston :: James Buchanan never married, so his niece ran the White House for him. Coast Guard ships and a children's clinic in Baltimore bear her name.
+3~ Rachel Jackson | Rachel Donelson Jackson :: She died months before her husband took office and never served, but lists often name her. The deep allows it.
+3~ Hannah Van Buren | Hannah Hoes Van Buren :: She died years before her husband became president, but lists often name her. The deep allows it.
+3~ Martha Jefferson | Martha Wayles Jefferson :: She died long before her husband became president, but lists often name her. The deep allows it.
+3~ Ellen Arthur | Ellen Herndon Arthur :: She died over a year before her husband became president, but lists often name her. The deep allows it.
+x Ivanka Trump | Ivanka | Chelsea Clinton | Malia Obama | Sasha Obama :: A president's daughter, not a First Lady.
+x Kamala Harris | Doug Emhoff | Second Lady | Second Gentleman :: The vice president's side of the house. Name a First Lady.
+x Princess Diana | Diana | Queen Elizabeth | Marilyn Monroe | Oprah | Oprah Winfrey :: Famous, but not a First Lady of the United States.

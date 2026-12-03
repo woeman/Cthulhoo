@@ -1,0 +1,350 @@
+# Name a famous cricketer.
+
+Question id: `famous-cricketers` · category: sport · source: `data/daily-more.json`
+
+Rules: Any international cricketer, men's or women's, past or present, by surname, full name or well-known nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (317 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Don Bradman — Bradman | Sir Donald Bradman | The Don | Donald Bradman | Don Bradmen | Bradmen
+- Shane Warne — Warne | Warnie | Shane Warn
+- Sachin Tendulkar — Tendulkar | Sachin | The Little Master | Sachin Tendulka | Tendulker
+- Ricky Ponting — Ponting | Punter | Rickie Ponting
+- Steve Smith — Steven Smith | Smudge | Steve Smyth
+- Virat Kohli — Kohli | Virat | King Kohli | Virat Kholi | Kholi
+- Pat Cummins — Cummins | Patrick Cummins | Pat Cummings
+- Glenn McGrath — McGrath | Pigeon | Glen McGrath
+- Adam Gilchrist — Gilchrist | Gilly | Adam Gillchrist
+- Ellyse Perry — Perry | Elyse Perry | Ellyse Perri | Ellise Perry
+
+### Tier 2: common (50)
+
+- David Warner — Warner | Davey Warner | Bull
+- Mitchell Starc — Starc | Mitch Starc | Mitchell Stark
+- Nathan Lyon — Lyon | Gazza | Nathan Lyons
+- Josh Hazlewood — Hazlewood | Josh Hazelwood
+- Travis Head — Head | Trav Head
+- Marnus Labuschagne — Labuschagne | Marnus | Marnus Labushane | Labushagne
+- Usman Khawaja — Khawaja | Uzzie | Usman Kawaja
+- Steve Waugh — Stephen Waugh | Tugga
+- Mark Waugh — Junior Waugh | Afghan
+- Allan Border — Border | AB | Alan Border
+- Dennis Lillee — Lillee | Dennis Lilly | Dennis Lillie
+- Jeff Thomson — Thommo | Jeff Thompson
+- Merv Hughes — Mervyn Hughes
+- Brett Lee — Binga
+- Michael Clarke — Clarke | Pup | Michael Clark
+- Matthew Hayden — Hayden | Haydos | Matt Hayden
+- Justin Langer — Langer | Alf
+- Mike Hussey — Michael Hussey | Mr Cricket | Hussey
+- Andrew Symonds — Symonds | Roy | Andrew Symons
+- Glenn Maxwell — Maxwell | Maxi | The Big Show | Glen Maxwell
+- Meg Lanning — Lanning | Megan Lanning
+- Alyssa Healy — Healy | Alissa Healy | Alyssa Healey
+- Ian Healy — Heals | Ian Healey
+- Brian Lara — Lara | The Prince of Trinidad
+- Viv Richards — Vivian Richards | Sir Viv | King Viv | The Master Blaster
+- Garfield Sobers — Garry Sobers | Gary Sobers | Sir Garfield Sobers | Sobers
+- Ian Botham — Botham | Beefy
+- Joe Root — Root | Rooty
+- Ben Stokes — Stokes | Stokesy
+- James Anderson — Jimmy Anderson | Anderson | Jimmy
+- Stuart Broad — Broad | Broady
+- Andrew Flintoff — Flintoff | Freddie Flintoff | Freddie | Fred Flintoff
+- MS Dhoni — Dhoni | Mahendra Singh Dhoni | Captain Cool | Mahi | Dhony
+- Rohit Sharma — Rohit | Hitman
+- Kapil Dev
+- Sunil Gavaskar — Gavaskar | Sunny Gavaskar
+- Muttiah Muralitharan — Muralitharan | Murali | Muralidharanlidaran
+- Imran Khan — Imran
+- Wasim Akram — Wasim | Akram | Wasim Akrum
+- Waqar Younis — Waqar | Waqar Yunis
+- Babar Azam — Babar
+- Kane Williamson — Williamson | Kane Willamson
+- Richard Hadlee — Sir Richard Hadlee | Hadlee | Paddles
+- Brendon McCullum — McCullum | Baz | Brendan McCullum
+- Jacques Kallis — Kallis | Jaques Kallis
+- AB de Villiers — De Villiers | ABD | Mr 360
+- Dale Steyn — Steyn | Dale Stein
+- Chris Gayle — Gayle | Universe Boss | Chris Gale
+- Jasprit Bumrah — Bumrah | Boom Boom Bumrah
+- W.G. Grace — William Gilbert Grace | The Doctor
+
+### Tier 3: known to fans (174)
+
+- Shane Watson — Watto
+- Michael Bevan — Bevo
+- Mark Taylor — Tubby Taylor
+- Damien Martyn
+- Jason Gillespie — Dizzy Gillespie
+- Stuart MacGill
+- Simon Katich
+- Phillip Hughes
+- Mitchell Johnson — Mitch Johnson
+- Mitchell Marsh — Mitch Marsh
+- Shaun Marsh
+- Rod Marsh
+- Geoff Marsh
+- Greg Chappell
+- Ian Chappell
+- Trevor Chappell
+- Richie Benaud — Benaud
+- Keith Miller — Nugget Miller
+- Ray Lindwall
+- Neil Harvey
+- Bill O'Reilly — Tiger O'Reilly
+- Clarrie Grimmett
+- Victor Trumper — Trumper
+- Bill Lawry
+- Bob Simpson
+- David Boon — Boonie
+- Dean Jones — Deano
+- Tim Paine
+- Cameron Green — Cam Green
+- Alex Carey
+- Scott Boland
+- Marcus Stoinis
+- Aaron Finch — Finchy
+- Adam Zampa — Zamps
+- Beth Mooney
+- Belinda Clark
+- Ash Gardner — Ashleigh Gardner
+- Annabel Sutherland
+- Megan Schutt
+- Tahlia McGrath
+- Karen Rolton
+- Cathryn Fitzpatrick
+- Jess Jonassen
+- Phoebe Litchfield
+- Sam Konstas
+- Josh Inglis
+- Jake Fraser-McGurk
+- Kerry O'Keeffe
+- Geoffrey Boycott — Geoff Boycott | Boycs
+- Graham Gooch — Goochie
+- David Gower
+- Mike Gatting — Gatt
+- Alastair Cook — Alistair Cook | Chef
+- Kevin Pietersen — KP
+- Graeme Swann
+- Monty Panesar
+- Michael Vaughan
+- Nasser Hussain
+- Alec Stewart
+- Jos Buttler
+- Jonny Bairstow
+- Harry Brook
+- Mark Wood
+- Jofra Archer
+- Fred Trueman — Fiery Fred
+- Jim Laker
+- Len Hutton
+- Jack Hobbs
+- Wally Hammond
+- Denis Compton
+- Derek Underwood — Deadly Underwood
+- Bob Willis
+- Shane Bond
+- Charlotte Edwards
+- Heather Knight
+- Nat Sciver-Brunt — Nat Sciver
+- Sophie Ecclestone
+- Rachael Heyhoe Flint — Rachel Heyhoe Flint
+- Darren Gough — Goughie
+- Andrew Strauss
+- Ollie Pope
+- Zak Crawley
+- Ben Duckett
+- Rahul Dravid — The Wall | Dravid
+- Sourav Ganguly — Dada | Ganguly
+- VVS Laxman — Laxman
+- Virender Sehwag — Sehwag
+- Anil Kumble — Kumble
+- Harbhajan Singh — Bhajji
+- Yuvraj Singh — Yuvi
+- Ravichandran Ashwin — Ashwin | R Ashwin
+- Ravindra Jadeja — Jadeja | Jaddu
+- Shubman Gill
+- Rishabh Pant — Pant
+- Hardik Pandya — Pandya
+- Mohammed Shami — Shami
+- Zaheer Khan
+- Smriti Mandhana — Mandhana
+- Mithali Raj
+- Jhulan Goswami
+- Harmanpreet Kaur
+- Yashasvi Jaiswal
+- Suryakumar Yadav — SKY
+- Gautam Gambhir
+- Bishan Singh Bedi
+- Mohammad Azharuddin — Azhar
+- Javed Miandad — Miandad
+- Inzamam-ul-Haq — Inzamam | Inzy
+- Shoaib Akhtar — Rawalpindi Express
+- Shahid Afridi — Boom Boom Afridi
+- Younis Khan
+- Saqlain Mushtaq
+- Mohammad Rizwan
+- Shaheen Afridi — Shaheen Shah Afridi
+- Hanif Mohammad
+- Abdul Qadir
+- Kumar Sangakkara — Sangakkara
+- Mahela Jayawardene — Jayawardene
+- Sanath Jayasuriya — Jayasuriya
+- Lasith Malinga — Malinga
+- Chaminda Vaas
+- Arjuna Ranatunga
+- Aravinda de Silva
+- Shakib Al Hasan — Shakib
+- Rashid Khan
+- Mohammad Nabi
+- Curtly Ambrose — Ambrose
+- Courtney Walsh
+- Malcolm Marshall
+- Michael Holding — Whispering Death
+- Joel Garner — Big Bird
+- Clive Lloyd
+- Gordon Greenidge
+- Desmond Haynes
+- Shivnarine Chanderpaul — Chanderpaul
+- Kieron Pollard — Pollard
+- Andre Russell — Dre Russ
+- Dwayne Bravo
+- Sunil Narine
+- Darren Sammy
+- Frank Worrell
+- Learie Constantine
+- Stafanie Taylor
+- Deandra Dottin
+- Graeme Smith
+- Hashim Amla — Amla
+- Shaun Pollock
+- Allan Donald — White Lightning
+- Makhaya Ntini
+- Jonty Rhodes — Rhodes
+- Hansie Cronje
+- Kagiso Rabada — Rabada
+- Quinton de Kock — De Kock
+- Faf du Plessis — Faf
+- Lance Klusener — Zulu
+- Graeme Pollock
+- Barry Richards
+- Dane van Niekerk
+- Marizanne Kapp
+- Martin Crowe
+- Stephen Fleming
+- Daniel Vettori — Vettori
+- Ross Taylor
+- Tim Southee — Southee
+- Trent Boult — Boult
+- Chris Cairns
+- Nathan Astle
+- Suzie Bates — Sophie Devine
+- Devon Conway
+- Rachin Ravindra
+- Andy Flower
+- Heath Streak
+- Kevin O'Brien
+- Ryan ten Doeschate
+
+### Tier 4: obscure (82)
+
+- Fred Spofforth — The Demon Spofforth
+- Stan McCabe
+- Bill Ponsford
+- Bert Oldfield
+- Arthur Morris
+- Lindsay Hassett
+- Alan Davidson
+- Bob Massie
+- Max Walker — Tangles
+- Kim Hughes
+- Craig McDermott
+- Bruce Reid
+- Terry Alderman
+- Paul Reiffel
+- Damien Fleming
+- Darren Lehmann — Boof
+- Brad Hogg
+- Peter Siddle
+- Ryan Harris — Rhino
+- Brad Haddin
+- Chris Rogers — Bucky Rogers
+- Ed Cowan
+- Joe Burns
+- Matthew Wade
+- Ashton Agar
+- Jack Russell
+- Ranji — Ranjitsinhji
+- Sydney Barnes
+- Hedley Verity
+- Wilfred Rhodes
+- Herbert Sutcliffe
+- Harold Larwood
+- Douglas Jardine
+- Basil D'Oliveira
+- Tony Greig
+- Derek Randall
+- Phil Tufnell — Tuffers
+- Angus Fraser
+- Marcus Trescothick — Banger
+- Paul Collingwood — Colly
+- Matt Prior
+- Ian Bell
+- Ravi Bopara
+- Moeen Ali — Mo
+- Adil Rashid
+- Chris Woakes
+- Lala Amarnath
+- Vinoo Mankad
+- Ravi Shastri
+- Javagal Srinath
+- Venkatesh Prasad
+- Dilip Vengsarkar
+- Polly Umrigar
+- Fazal Mahmood
+- Zaheer Abbas
+- Mushtaq Ahmed
+- Saeed Anwar
+- Rangana Herath
+- Ramnaresh Sarwan
+- Carl Hooper
+- Jeffrey Dujon
+- Andy Roberts
+- Wes Hall
+- Lance Gibbs
+- Sonny Ramadhin
+- Everton Weekes
+- Clyde Walcott
+- Rohan Kanhai
+- Mark Boucher
+- Herschelle Gibbs
+- Gary Kirsten
+- Bert Sutcliffe
+- John Reid
+- Glenn Turner
+- Lou Vincent
+- Enid Bakewell
+- Betty Wilson
+- Debbie Hockley
+- Lisa Sthalekar
+- Alex Blackwell
+- Lauren Bell
+- Mignon du Preez
+
+### Tier 6: rare jackpots (1)
+
+- Charles Bannerman
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Bat | Ball | Wicket | Stumps | Bowler | Batter | Umpire — "That is a piece of the game or a role, not a cricketer. Who is it?"
+- Ashes | Big Bash | IPL — "A competition, not a player. The deep wants a name."
