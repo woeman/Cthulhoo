@@ -668,6 +668,30 @@ export function drawDeepCreature(ink: Ink, kind: CreatureKind, k: number, seed: 
       return lastdiver(ink, k, T);
     case 'tide':
       return ringMaw(ink, k, T, 0.5, 200);
+    case 'cuttle':
+      return cuttle(ink, k, T);
+    case 'mantis':
+      return mantis(ink, k, T);
+    case 'pyrosome':
+      return pyrosome(ink, k, T);
+    case 'hatchet':
+      return hatchet(ink, k, T);
+    case 'giantsquid':
+      return giantsquid(ink, k, T);
+    case 'oarfish':
+      return oarfish(ink, k, T);
+    case 'faceless':
+      return faceless(ink, k, T);
+    case 'ghostshark':
+      return ghostshark(ink, k, T);
+    case 'bellman':
+      return bellman(ink, k, T);
+    case 'cradle':
+      return cradle(ink, k, T);
+    case 'puppet':
+      return puppet(ink, k, T);
+    case 'echo':
+      return echo(ink, k, T);
   }
 }
 
@@ -1519,4 +1543,402 @@ function lastdiver(ink: Ink, k: number, T: number) {
   hose.bezierCurveTo(-R * 0.8, -R * 2.2, R * 0.4, -R * 2.6, -R * 0.2, -R * 3.4);
   ink.stroke(hose, 1.2, 0.6);
   lamp(ink, drift + R * 0.4, -R * 1.45, 2.2, ink.f.pal.glow, 0.6 + 0.3 * Math.sin(T * 0.9));
+}
+
+// ------------------------------------------------------------ the third batch
+
+/** A body drawn as a run of points along a spine, with a width at each point: the outline of a fish or a worm. */
+function tube(pts: Array<[number, number]>, widths: number[]): Path2D {
+  const p = new Path2D();
+  const top: Array<[number, number]> = [];
+  const bot: Array<[number, number]> = [];
+  for (let i = 0; i < pts.length; i++) {
+    const [x, y] = pts[i];
+    const [nx, ny] = pts[Math.min(pts.length - 1, i + 1)];
+    const [px, py] = pts[Math.max(0, i - 1)];
+    let dx = nx - px;
+    let dy = ny - py;
+    const d = Math.hypot(dx, dy) || 1;
+    dx /= d;
+    dy /= d;
+    top.push([x - dy * widths[i], y + dx * widths[i]]);
+    bot.push([x + dy * widths[i], y - dx * widths[i]]);
+  }
+  p.moveTo(...top[0]);
+  top.forEach((q) => p.lineTo(...q));
+  for (let i = bot.length - 1; i >= 0; i--) p.lineTo(...bot[i]);
+  p.closePath();
+  return p;
+}
+
+/** Flamboyant cuttlefish: walking on its arms, bands of colour rolling over it. */
+function cuttle(ink: Ink, k: number, T: number) {
+  const R = k * 0.16;
+  const body = oval(0, -R * 0.2, R * 1.1, R * 0.5);
+  ink.fill(body, 0.85);
+  ink.stroke(body, 1, 0.95);
+  const fin = new Path2D();
+  for (let i = 0; i <= 20; i++) {
+    const u = i / 20;
+    const x = -R * 1.05 + u * R * 2.1;
+    const y = -R * 0.2 + Math.sqrt(Math.max(0, 1 - ((x / (R * 1.1)) ** 2))) * R * 0.55 + Math.sin(u * 14 - T * 4) * R * 0.04;
+    if (i === 0) fin.moveTo(x, y);
+    else fin.lineTo(x, y);
+  }
+  ink.stroke(fin, 0.6, 0.8);
+  const { ctx } = ink.f;
+  ctx.save();
+  ctx.clip(body);
+  for (let b = 0; b < 8; b++) {
+    const x = -R * 1.3 + (((b / 8 + T * 0.25) % 1) * R * 2.6);
+    const band = new Path2D();
+    band.moveTo(x, -R * 0.8);
+    band.quadraticCurveTo(x + R * 0.15, -R * 0.2, x, R * 0.4);
+    ink.stroke(band, 3, 0.55, hueTurn(ink.f.pal.accent, b * 40));
+  }
+  ctx.restore();
+  const arms = new Path2D();
+  for (let i = 0; i < 4; i++) {
+    const step = Math.sin(T * 1.6 + i * 1.5);
+    const bx = R * (0.7 + i * 0.12);
+    arms.moveTo(bx, 0);
+    arms.quadraticCurveTo(bx + R * 0.3, R * 0.3, bx + R * (0.4 + step * 0.1), R * 0.65);
+  }
+  for (let i = 0; i < 3; i++) {
+    arms.moveTo(R * 1.05, -R * 0.15 + i * R * 0.08);
+    arms.quadraticCurveTo(R * 1.4, -R * 0.2 + i * R * 0.1, R * 1.55, -R * 0.1 + i * R * 0.12);
+  }
+  ink.stroke(arms, 0.9, 0.95);
+  eyes(ink, [[R * 0.75, -R * 0.35, R * 0.08]]);
+}
+
+/** Mantis shrimp: armoured segments, club arms folded, eyes on stalks looking two ways. */
+function mantis(ink: Ink, k: number, T: number) {
+  const R = k * 0.14;
+  const segs = new Path2D();
+  for (let i = 0; i < 7; i++) {
+    const x = R * (0.9 - i * 0.32);
+    segs.addPath(oval(x, Math.sin(i * 0.5 + T) * R * 0.03, R * 0.2, R * (0.32 - i * 0.02)));
+  }
+  const tail = new Path2D();
+  tail.moveTo(-R * 1.15, 0);
+  tail.lineTo(-R * 1.6, -R * 0.3);
+  tail.lineTo(-R * 1.7, 0);
+  tail.lineTo(-R * 1.6, R * 0.3);
+  tail.closePath();
+  ink.fill(segs, 0.8);
+  const col = ink.f.invert > 0.35 ? hueTurn(ink.f.pal.accent, 120) : undefined;
+  ink.stroke(segs, 0.9, 0.95, col);
+  ink.stroke(tail, 0.9, 0.95, col);
+  const strike = Math.max(0, Math.sin(T * 0.7)) ** 12;
+  const club = new Path2D();
+  club.moveTo(R * 1.0, R * 0.2);
+  club.lineTo(R * (1.3 + strike * 0.6), R * 0.55);
+  club.lineTo(R * (1.6 + strike * 0.9), R * (0.35 - strike * 0.3));
+  ring(club, R * (1.6 + strike * 0.9), R * (0.35 - strike * 0.3), R * 0.08);
+  ink.stroke(club, 1.4, 1);
+  const stalks = new Path2D();
+  for (const s2 of [-1, 1]) {
+    const ex = R * (1.25 + Math.sin(T * 0.9 + s2) * 0.08);
+    const ey = -R * (0.5 + s2 * 0.12);
+    stalks.moveTo(R * 1.05, -R * 0.15);
+    stalks.lineTo(ex, ey);
+    stalks.addPath(oval(ex, ey, R * 0.09, R * 0.06, s2 * 0.5));
+  }
+  ink.stroke(stalks, 0.9, 1, ink.f.pal.glow);
+  if (strike > 0.5) lamp(ink, R * (1.65 + strike * 0.9), R * (0.35 - strike * 0.3), 3, ink.f.pal.glow, strike);
+}
+
+/** Pyrosome: a long sleeve of thousands of glowing animals; light ripples along it when touched. */
+function pyrosome(ink: Ink, k: number, T: number) {
+  const L = k * 0.75;
+  const W = k * 0.07;
+  const sleeve = new Path2D();
+  sleeve.moveTo(-L / 2, -W * 0.8);
+  sleeve.quadraticCurveTo(0, -W * 1.1, L / 2, -W);
+  sleeve.lineTo(L / 2, W);
+  sleeve.quadraticCurveTo(0, W * 1.1, -L / 2, W * 0.6);
+  sleeve.closePath();
+  ink.fill(sleeve, 0.5);
+  ink.stroke(sleeve, 0.9, 0.85);
+  ink.stroke(oval(L / 2, 0, W * 0.3, W), 0.9, 0.9);
+  for (let i = 0; i < 46; i++) {
+    const u = (i % 23) / 22;
+    const row = i < 23 ? -0.45 : 0.45;
+    const x = -L / 2 + u * L;
+    const y = row * W * (0.7 + u * 0.3);
+    const wave = Math.max(0, Math.sin(u * 9 - T * 3)) ** 3;
+    lamp(ink, x, y, 0.8 + wave, hueTurn(ink.f.pal.glow, 200), 0.25 + 0.75 * wave);
+  }
+}
+
+/** Hatchetfish: thin as a blade of silver, its belly a row of lights. */
+function hatchet(ink: Ink, k: number, T: number) {
+  const R = k * 0.12;
+  const p = new Path2D();
+  p.moveTo(R * 0.8, -R * 0.4);
+  p.lineTo(-R * 0.4, -R * 0.5);
+  p.lineTo(-R * 0.7, -R * 0.2);
+  p.lineTo(-R * 1.1, -R * 0.35);
+  p.lineTo(-R * 1.1, R * 0.05);
+  p.lineTo(-R * 0.7, -R * 0.05);
+  p.quadraticCurveTo(-R * 0.2, R * 0.9, R * 0.3, R * 0.6);
+  p.quadraticCurveTo(R * 0.75, R * 0.3, R * 0.8, -R * 0.4);
+  ink.fill(p, 0.85, ink.f.invert > 0.35 ? mix(ink.water, [0.8, 0.85, 0.9], 0.25) : undefined);
+  ink.stroke(p, 1, 0.95);
+  for (let i = 0; i < 9; i++) {
+    const u = i / 8;
+    lamp(ink, -R * 0.55 + u * R * 1.1, R * (0.1 + Math.sin(u * Math.PI) * 0.55), 0.9, ink.f.pal.glow, 0.6 + 0.3 * Math.sin(T + i));
+  }
+  eyes(ink, [[R * 0.45, -R * 0.2, R * 0.16]], 1);
+}
+
+/** Giant squid: you only see the eye, then the arms going away into the dark. */
+function giantsquid(ink: Ink, k: number, T: number) {
+  const R = k * 0.38;
+  const mantle = new Path2D();
+  mantle.moveTo(-R * 2.2, 0);
+  mantle.bezierCurveTo(-R * 1.4, -R * 0.55, -R * 0.2, -R * 0.6, R * 0.35, -R * 0.4);
+  mantle.lineTo(R * 0.35, R * 0.4);
+  mantle.bezierCurveTo(-R * 0.2, R * 0.6, -R * 1.4, R * 0.55, -R * 2.2, 0);
+  ink.fill(mantle, 0.92, mix(ink.water, [0, 0, 0], 0.4));
+  ink.stroke(mantle, 1.1, 0.9);
+  const arms = new Path2D();
+  for (let i = 0; i < 8; i++) {
+    const a = (i - 3.5) * 0.12;
+    arms.moveTo(R * 0.35, a * R * 2);
+    for (let s2 = 1; s2 <= 12; s2++) {
+      const u = s2 / 12;
+      arms.lineTo(R * (0.35 + u * 2.2), a * R * 2 * (1 + u) + Math.sin(T * 0.8 + i + u * 5) * R * 0.12 * u);
+    }
+  }
+  ink.stroke(arms, 1.3, 0.85);
+  const iris = new Path2D();
+  ring(iris, R * 0.05, -R * 0.05, R * 0.27);
+  ink.fill(iris, 0.95, [0, 0, 0]);
+  ink.stroke(iris, 1.6, 1, ink.f.pal.glow);
+  const look = Math.sin(T * 0.15) * R * 0.05;
+  const pupil = new Path2D();
+  ring(pupil, R * 0.05 + look, -R * 0.05, R * 0.12);
+  ink.stroke(pupil, 1, 0.9, ink.f.pal.accent);
+}
+
+/** Oarfish: a silver ribbon standing upright, a red crest along its whole length. */
+function oarfish(ink: Ink, k: number, T: number) {
+  const L = k * 1.1;
+  const pts: Array<[number, number]> = [];
+  const wd: number[] = [];
+  for (let i = 0; i <= 40; i++) {
+    const u = i / 40;
+    pts.push([Math.sin(u * 5 - T * 0.8) * k * 0.05 * u, -L * 0.5 + u * L]);
+    wd.push(k * 0.035 * (1 - u * 0.85) + k * 0.004);
+  }
+  const body = tube(pts, wd);
+  ink.fill(body, 0.85);
+  ink.stroke(body, 1, 0.95);
+  const crest = new Path2D();
+  for (let i = 0; i <= 40; i++) {
+    const [x, y] = pts[i];
+    crest.moveTo(x - wd[i], y);
+    crest.lineTo(x - wd[i] - k * (i < 4 ? 0.09 : 0.025) * (1 + Math.sin(T * 3 + i) * 0.2), y - k * 0.012);
+  }
+  ink.stroke(crest, 0.7, 0.95, hueTurn(ink.f.pal.accent, 350));
+  eyes(ink, [[pts[1][0] + wd[1] * 0.3, pts[1][1], k * 0.012]], 1);
+}
+
+/** The faceless cusk eel: soft, grey, and where a face should be, nothing. */
+function faceless(ink: Ink, k: number, T: number) {
+  const pts: Array<[number, number]> = [];
+  const wd: number[] = [];
+  for (let i = 0; i <= 30; i++) {
+    const u = i / 30;
+    pts.push([k * 0.35 - u * k * 0.8, Math.sin(u * 4 - T * 1.1) * k * 0.025 * u]);
+    wd.push(k * 0.07 * Math.sin(Math.min(1, u * 1.2 + 0.25) * Math.PI) * (1 - u * 0.5) + k * 0.004);
+  }
+  const body = tube(pts, wd);
+  ink.fill(body, 0.85);
+  ink.stroke(body, 1, 0.9);
+  const fin = new Path2D();
+  for (let i = 4; i <= 30; i++) {
+    fin.lineTo(pts[i][0], pts[i][1] - wd[i] - k * 0.015);
+  }
+  ink.stroke(fin, 0.5, 0.6);
+  // the snout where the face should be: smooth, two small holes
+  const nose = new Path2D();
+  ring(nose, k * 0.36, -k * 0.012, k * 0.005);
+  ring(nose, k * 0.36, k * 0.012, k * 0.005);
+  ink.stroke(nose, 0.6, 0.8);
+}
+
+/** Ghost shark: a huge pale eye, wing fins, a whip tail, and its lateral lines like stitches. */
+function ghostshark(ink: Ink, k: number, T: number) {
+  const R = k * 0.2;
+  const flap = Math.sin(T * 0.9) * 0.25;
+  const pts: Array<[number, number]> = [];
+  const wd: number[] = [];
+  for (let i = 0; i <= 30; i++) {
+    const u = i / 30;
+    pts.push([R * 1.2 - u * R * 3.6, Math.sin(u * 3 - T * 0.9) * R * 0.08 * u]);
+    wd.push(R * 0.38 * Math.sin(Math.min(1, u * 1.6 + 0.2) * Math.PI) * (1 - u * 0.7) + R * 0.01);
+  }
+  const body = tube(pts, wd);
+  const wing = new Path2D();
+  wing.moveTo(R * 0.6, R * 0.2);
+  wing.quadraticCurveTo(R * 0.2, R * (1.1 + flap), -R * 0.5, R * (0.9 + flap));
+  wing.quadraticCurveTo(-R * 0.1, R * 0.35, R * 0.1, R * 0.25);
+  ink.fill(body, 0.85);
+  ink.stroke(body, 1, 0.95);
+  ink.fill(wing, 0.7);
+  ink.stroke(wing, 0.9, 0.9);
+  const stitch = new Path2D();
+  for (let i = 3; i < 22; i++) {
+    const [x, y] = pts[i];
+    stitch.moveTo(x - R * 0.04, y - R * 0.05);
+    stitch.lineTo(x + R * 0.04, y + R * 0.05);
+  }
+  ink.stroke(stitch, 0.7, 0.8, ink.f.pal.accent);
+  eyes(ink, [[R * 0.85, -R * 0.1, R * 0.13]], 1, ink.f.pal.glow);
+}
+
+/** The Bellman: a tall robed figure, swinging a bell with no tongue. */
+function bellman(ink: Ink, k: number, T: number) {
+  const R = k * 0.25;
+  const robe = new Path2D();
+  robe.moveTo(0, -R * 1.3);
+  robe.bezierCurveTo(R * 0.3, -R * 1.2, R * 0.35, -R * 0.2, R * 0.55, R * 1.4);
+  robe.lineTo(-R * 0.55, R * 1.4);
+  robe.bezierCurveTo(-R * 0.35, -R * 0.2, -R * 0.3, -R * 1.2, 0, -R * 1.3);
+  ink.fill(robe, 0.93, mix(ink.water, [0, 0, 0], 0.5));
+  ink.stroke(robe, 1.1, 0.9);
+  const hood = new Path2D();
+  hood.moveTo(-R * 0.18, -R * 0.95);
+  hood.quadraticCurveTo(0, -R * 1.45, R * 0.18, -R * 0.95);
+  hood.quadraticCurveTo(0, -R * 0.85, -R * 0.18, -R * 0.95);
+  ink.fill(hood, 0.98, [0, 0, 0]);
+  const swing = Math.sin(T * 1.3) * 0.5;
+  const hx = R * 0.3;
+  const hy = -R * 0.35;
+  const bx = hx + Math.sin(swing) * R * 0.7;
+  const by = hy + Math.cos(swing) * R * 0.7;
+  const arm = new Path2D();
+  arm.moveTo(R * 0.15, -R * 0.6);
+  arm.lineTo(hx, hy);
+  arm.lineTo(bx, by - R * 0.15);
+  ink.stroke(arm, 1, 0.9);
+  const bell = new Path2D();
+  bell.moveTo(bx - R * 0.12, by - R * 0.15);
+  bell.quadraticCurveTo(bx - R * 0.14, by + R * 0.1, bx - R * 0.25, by + R * 0.2);
+  bell.lineTo(bx + R * 0.25, by + R * 0.2);
+  bell.quadraticCurveTo(bx + R * 0.14, by + R * 0.1, bx + R * 0.12, by - R * 0.15);
+  bell.closePath();
+  ink.fill(bell, 0.9);
+  ink.stroke(bell, 1.1, 1, ink.f.pal.accent);
+  const peal = Math.abs(Math.cos(T * 1.3));
+  if (peal > 0.9) {
+    const rings = new Path2D();
+    for (let j = 1; j < 4; j++) ring(rings, bx, by, R * 0.3 * j * (1 + (1 - peal) * 8));
+    ink.stroke(rings, 0.5, 0.4, ink.f.pal.accent);
+  }
+}
+
+/** The Empty Cradle: rocking slowly in open water, a blanket trailing like weed. */
+function cradle(ink: Ink, k: number, T: number) {
+  const R = k * 0.2;
+  const rock = Math.sin(T * 0.7) * 0.18;
+  const { ctx } = ink.f;
+  ctx.save();
+  ctx.rotate(rock);
+  const p = new Path2D();
+  p.moveTo(-R, -R * 0.2);
+  p.lineTo(-R * 0.85, R * 0.35);
+  p.lineTo(R * 0.85, R * 0.35);
+  p.lineTo(R, -R * 0.2);
+  p.moveTo(-R * 1.15, R * 0.35);
+  p.quadraticCurveTo(0, R * 0.75, R * 1.15, R * 0.35);
+  for (let i = 0; i < 9; i++) {
+    const x = -R * 0.85 + i * R * 0.21;
+    p.moveTo(x, -R * 0.15);
+    p.lineTo(x, R * 0.35);
+  }
+  p.moveTo(-R, -R * 0.2);
+  p.lineTo(R, -R * 0.2);
+  const hood = new Path2D();
+  hood.moveTo(R * 0.4, -R * 0.2);
+  hood.quadraticCurveTo(R * 0.9, -R * 0.9, R * 1.05, -R * 0.2);
+  ink.stroke(p, 1, 0.95);
+  ink.stroke(hood, 1, 0.9);
+  const cloth = new Path2D();
+  cloth.moveTo(-R * 0.8, -R * 0.1);
+  for (let i = 1; i <= 12; i++) cloth.lineTo(-R * (0.8 + i * 0.1), -R * 0.1 + R * 0.12 * i + Math.sin(T + i * 0.6) * R * 0.08);
+  ink.stroke(cloth, 1.6, 0.55);
+  ctx.restore();
+}
+
+/** The One on Strings: a jointed shape, too many limbs, hung from threads that go up out of sight. */
+function puppet(ink: Ink, k: number, T: number) {
+  const R = k * 0.25;
+  const top = -k * 1.2;
+  const joints: Array<[number, number]> = [];
+  const body: Array<[number, number]> = [
+    [0, -R * 0.9],
+    [0, -R * 0.2],
+    [0, R * 0.5],
+  ];
+  for (let i = 0; i < 6; i++) {
+    const s2 = i % 2 ? 1 : -1;
+    const lvl = Math.floor(i / 2);
+    const lift = Math.sin(T * 0.9 + i * 1.7) * 0.4;
+    joints.push([s2 * R * (0.45 + lvl * 0.1), -R * (0.6 - lvl * 0.55) - lift * R * 0.3]);
+    joints.push([s2 * R * (0.75 + lvl * 0.1), -R * (0.2 - lvl * 0.55) - lift * R * 0.6]);
+  }
+  const strings = new Path2D();
+  [body[0], ...joints.filter((_, i) => i % 2 === 1)].forEach(([x, y], i) => {
+    strings.moveTo(x, y);
+    strings.lineTo(x * 0.4 + Math.sin(T * 0.3 + i) * R * 0.05, top);
+  });
+  ink.stroke(strings, 0.4, 0.5);
+  const limbs = new Path2D();
+  limbs.moveTo(...body[0]);
+  body.forEach((p) => limbs.lineTo(...p));
+  for (let i = 0; i < 6; i++) {
+    const lvl = Math.floor(i / 2);
+    const [ax, ay] = body[Math.min(2, lvl)];
+    limbs.moveTo(ax, ay);
+    limbs.lineTo(...joints[i * 2]);
+    limbs.lineTo(...joints[i * 2 + 1]);
+  }
+  ink.stroke(limbs, 1.6, 0.95);
+  const knots = new Path2D();
+  [...body, ...joints].forEach(([x, y]) => ring(knots, x, y, R * 0.035));
+  ink.fill(knots, 0.9);
+  ink.stroke(knots, 0.8, 1);
+  const head = new Path2D();
+  head.addPath(oval(0, -R * 1.1, R * 0.16, R * 0.2));
+  ink.fill(head, 0.9);
+  ink.stroke(head, 1, 1);
+  eyes(ink, [[-R * 0.06, -R * 1.12, R * 0.035], [R * 0.06, -R * 1.12, R * 0.035]], 1, ink.f.pal.accent);
+}
+
+/** Your Echo: the outline of a diver, you, a breath behind, dotted like a trace on a chart. */
+function echo(ink: Ink, k: number, T: number) {
+  const R = k * 0.22;
+  const { ctx } = ink.f;
+  ctx.save();
+  ctx.setLineDash([R * 0.08, R * 0.06]);
+  const p = new Path2D();
+  ring(p, 0, -R * 1.0, R * 0.25);
+  p.moveTo(-R * 0.2, -R * 0.75);
+  p.quadraticCurveTo(-R * 0.4, 0, -R * 0.25, R * 0.4);
+  p.lineTo(-R * 0.35 + Math.sin(T) * R * 0.1, R * 1.3);
+  p.moveTo(R * 0.2, -R * 0.75);
+  p.quadraticCurveTo(R * 0.4, 0, R * 0.25, R * 0.4);
+  p.lineTo(R * 0.35 - Math.sin(T) * R * 0.1, R * 1.3);
+  p.moveTo(-R * 0.25, -R * 0.55);
+  p.lineTo(-R * 0.7, -R * 0.1 + Math.sin(T * 0.7) * R * 0.1);
+  p.moveTo(R * 0.25, -R * 0.55);
+  p.lineTo(R * 0.7, -R * 0.1 - Math.sin(T * 0.7) * R * 0.1);
+  const a = 0.45 + 0.35 * Math.sin(T * (TAU / 7));
+  ink.stroke(p, 1.1, a, ink.f.pal.glow);
+  ctx.restore();
+  lamp(ink, R * 0.12, -R * 1.25, 1.6, ink.f.pal.glow, a);
 }

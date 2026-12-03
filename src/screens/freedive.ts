@@ -861,13 +861,15 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   // Will's painted plates, from his comic, met once each on the way down; past the named
   // zones they come back in other inks, and some of them hang upside down
   const PLATES: Array<{ at: number; src: string }> = [
+    { at: 450, src: 'kelp-cathedral' },
     { at: 1000, src: 'doorway' },
     { at: 3600, src: 'empty-bed' },
+    { at: 4800, src: 'abyssal-snow' },
     { at: 6000, src: 'wall' },
     { at: 7700, src: 'causeway' },
     { at: 9500, src: 'towers' },
   ];
-  const DEEP_PLATES = ['causeway-linocut', 'towers-riso', 'causeway-pencil', 'empty-bed', 'towers-linocut', 'causeway-riso', 'wall', 'towers-oil', 'doorway'];
+  const DEEP_PLATES = ['causeway-linocut', 'towers-riso', 'abyssal-snow', 'causeway-pencil', 'empty-bed', 'towers-linocut', 'kelp-cathedral', 'causeway-riso', 'wall', 'towers-oil', 'doorway'];
   const PLATE_NEAR = 420;
   function plateNear(d: number): { at: number; src: string; flip: boolean } | null {
     for (const p of PLATES) if (Math.abs(d - p.at) <= PLATE_NEAR) return { ...p, flip: false };
@@ -1170,7 +1172,7 @@ export function freeDiveLogBody(onArchive: () => void): HTMLElement[] {
   );
   out.push(h('h3', { class: 'fd-log__h' }, `The bestiary · ${met} of ${CREATURES.length}`));
   const grid = h('ul', { class: 'fd-beasts' });
-  for (const c of CREATURES) {
+  for (const c of [...CREATURES].sort((a, b) => a.zone - b.zone)) {
     const s = kept.met[c.id] as Sighting | undefined;
     const pic = h('canvas', { class: `fd-beast__pic${s ? '' : ' unmet'}`, width: 240, height: 240, 'aria-hidden': 'true' });
     paintCreature(pic, c.id, !s);
@@ -1194,7 +1196,7 @@ export function freeDiveLogBody(onArchive: () => void): HTMLElement[] {
 
   out.push(h('h3', { class: 'fd-log__h' }, `Whispers collected · ${whisperCount(kept)} of ${totalWhispers()}`));
   const book = h('ol', { class: 'fd-whispers' });
-  for (const c of CREATURES) {
+  for (const c of [...CREATURES].sort((a, b) => a.zone - b.zone)) {
     const s = kept.met[c.id] as Sighting | undefined;
     for (const i of s?.heard ?? []) if (c.whispers[i]) book.append(h('li', {}, h('q', {}, c.whispers[i]), h('span', { class: 'fd-whispers__who' }, c.name)));
   }
@@ -1218,8 +1220,9 @@ function paintCreature(canvas: HTMLCanvasElement, id: CreatureKind, unmet: boole
   if (unmet) {
     ctx.filter = 'blur(3px) grayscale(1) brightness(0.5)';
   }
+  const PORTHOLE_SCALE: Partial<Record<CreatureKind, number>> = { siphonophore: 0.25, moray: 0.55, gulper: 0.5, giantsquid: 0.42, oarfish: 0.5, puppet: 0.55, lastdiver: 0.7, finger: 0.6, cantor: 0.6, faceless: 1.3, cradle: 0.8 };
   const tall = id === 'siphonophore' || id === 'herald' || id === 'alarm';
-  const thing: Thing = { key: id, kind: 'creature', creature: id, y: tall ? -w * 0.0 : 0, x: 0, s: id === 'siphonophore' ? 0.25 : id === 'moray' ? 0.55 : id === 'gulper' ? 0.5 : 0.95, layer: 1, seed: 7, flip: false, reach: 0 };
+  const thing: Thing = { key: id, kind: 'creature', creature: id, y: tall ? -w * 0.0 : 0, x: 0, s: PORTHOLE_SCALE[id] ?? 0.95, layer: 1, seed: 7, flip: false, reach: 0 };
   ctx.translate(0, id === 'herald' ? -hh * 0.18 : id === 'alarm' ? -hh * 0.25 : id === 'angler' ? hh * 0.05 : id === 'moray' ? 0 : 0);
   if (id === 'moray') {
     ctx.translate(w * 0.25, hh * 0.5);

@@ -17,7 +17,9 @@ export type CreatureKind =
   | 'snailfish' | 'amphipod' | 'xeno' | 'keeper'
   | 'chicken' | 'orphanlure' | 'steeple' | 'pavement'
   | 'hymnal' | 'listener' | 'mirroreel' | 'cantor'
-  | 'finger' | 'watchers' | 'lastdiver' | 'tide';
+  | 'finger' | 'watchers' | 'lastdiver' | 'tide'
+  | 'cuttle' | 'mantis' | 'pyrosome' | 'hatchet' | 'giantsquid' | 'oarfish'
+  | 'faceless' | 'ghostshark' | 'bellman' | 'cradle' | 'puppet' | 'echo';
 
 /** How a hostile comes for you: a head from above, a mouth from below, or a ring of teeth closing from every side. */
 export type Attack = 'above' | 'below' | 'ring';
@@ -616,6 +618,102 @@ export const CREATURES: Creature[] = [
     hostile: true,
     attack: 'ring',
     whispers: ['I breathe in a quarter of everything you breathe out. Now I am breathing in you.'],
+  },
+  {
+    id: 'cuttle',
+    name: 'The Walking Flame',
+    truly: 'A flamboyant cuttlefish. It walks on the sea floor on its arms and fins, and waves of colour run over its skin. Its flesh is poisonous.',
+    zone: 1,
+    weight: 2,
+    whispers: ['I do not swim. I walk, like you did once, before you came down here.', 'Every colour on me is a word. You are standing in the middle of a sentence.'],
+  },
+  {
+    id: 'mantis',
+    name: 'The Little Hammer',
+    truly: 'A peacock mantis shrimp. Its club strikes about as fast as a bullet leaves a pistol, and its eyes see kinds of light no human ever will.',
+    zone: 1,
+    weight: 2,
+    whispers: ['I can break the glass of your mask with one blow. I am choosing not to.', 'I see colours you have no names for. You are one of them.'],
+  },
+  {
+    id: 'pyrosome',
+    name: 'The Burning Sleeve',
+    truly: 'A pyrosome: one tube made of thousands of tiny animals, glowing when anything touches it. Some grow long enough for a diver to swim inside.',
+    zone: 2,
+    weight: 2,
+    whispers: ['We are thousands, and we are one, and we are glad you came. Touch us and we light up.', 'A diver once swam inside one of us. We did not mind. We do not mind anything.'],
+  },
+  {
+    id: 'hatchet',
+    name: 'The Silver Coin',
+    truly: 'A hatchetfish. The lights on its belly copy the faint light from above, so a hunter below sees no shadow at all.',
+    zone: 2,
+    weight: 3,
+    whispers: ['I wear the sky on my belly, so nothing below me knows I am here.', 'Look up. Do you see me? No. That is the trick.'],
+  },
+  {
+    id: 'giantsquid',
+    name: 'The Eye Like a Plate',
+    truly: 'A giant squid. Its eyes are about the size of dinner plates, the largest of any animal. It was first filmed alive in the deep in 2012.',
+    zone: 3,
+    weight: 1,
+    whispers: ['My eye is as wide as your face. It has been on you for some time.', 'For centuries they said I was a story. I let them.'],
+  },
+  {
+    id: 'oarfish',
+    name: 'The Serpent Standing Up',
+    truly: 'A giant oarfish, the longest bony fish: eight metres or more. It hangs upright in the water, and it is likely where sea serpent stories come from.',
+    zone: 4,
+    weight: 2,
+    whispers: ['I stand in the water like a word written down the page.', 'Sailors drew me with teeth and wings. I have neither. I have patience.'],
+  },
+  {
+    id: 'faceless',
+    name: 'The Faceless',
+    truly: 'A faceless cusk eel. Found once in 1874, then not seen again until 2017, four kilometres down off the coast of Australia.',
+    zone: 5,
+    weight: 2,
+    whispers: ['They lost me for a hundred and forty-three years. I was here the whole time.', 'I have no face to show you, so I borrowed yours. Do you mind?'],
+  },
+  {
+    id: 'ghostshark',
+    name: 'The Stitched Ghost',
+    truly: 'A ghost shark, or chimaera. Its family parted from the sharks about four hundred million years ago, and the lines along its sides look like stitches.',
+    zone: 6,
+    weight: 2,
+    whispers: ['I was sewn together before the first tree. The stitches have held.', 'My cousins took the sunlit water. I took this. I chose well.'],
+  },
+  {
+    id: 'bellman',
+    name: 'The Bellman',
+    truly: 'Not known to science. A figure ringing a bell with no clapper. What it said is true: sound travels about four times faster in water than in air.',
+    zone: 7,
+    weight: 2,
+    whispers: ['The bell has no tongue. You hear it anyway. That is how you know it is for you.', 'Down here a sound reaches you four times faster. Listen. It is already here.'],
+  },
+  {
+    id: 'cradle',
+    name: 'The Empty Cradle',
+    truly: 'Not known to science. A cradle, rocking. What it said is true: the deep sea stays at about two to four degrees all year round.',
+    zone: 8,
+    weight: 2,
+    whispers: ['It is always cold enough here to keep things. Nothing spoils. Nothing wakes.', 'Hush. Something is asleep in here, and it is nearly your size.'],
+  },
+  {
+    id: 'puppet',
+    name: 'The One on Strings',
+    truly: 'Not known to science. A jointed shape hanging from threads that go up into the dark. What it said is true: some male anglerfish fuse to the female and live joined to her for life.',
+    zone: 9,
+    weight: 2,
+    whispers: ['Some here join their bodies to another and never let go. I was joined to something above. I cannot see what.', 'The strings go up, and up. Do you have strings? Look.'],
+  },
+  {
+    id: 'echo',
+    name: 'Your Echo',
+    truly: 'Not known to science. Your own outline, a moment behind you. What it said is true: the last of the sunlight is gone by about a thousand metres.',
+    zone: 10,
+    weight: 2,
+    whispers: ['The sun gave up on you nine kilometres ago. I did not.', 'I am the shape you make in the dark. I will be here when you go.'],
   },
 ];
 
