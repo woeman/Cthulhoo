@@ -1,0 +1,1480 @@
+{
+ "id": "psychology-movie-monsters",
+ "text": "Name a famous monster from film or TV.",
+ "category": "culture",
+ "flavor": "The cinema flooded decades ago. The monsters on the screen kept playing, and some climbed down from it.",
+ "rules": "Any famous monster, creature or beast from a film or TV show, by name or by how it is known. Monster-movie villains are fine too.",
+ "answers": [
+  {
+   "answer": "Godzilla",
+   "aliases": [
+    "Gojira",
+    "Godzila",
+    "Godzillah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "King Kong",
+   "aliases": [
+    "Kong",
+    "King Kongg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frankenstein's monster",
+   "aliases": [
+    "Frankenstein",
+    "The Monster",
+    "Frankenstien",
+    "Frankenstein monster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dracula",
+   "aliases": [
+    "Count Dracula",
+    "Drakula"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Wolf Man",
+   "aliases": [
+    "Werewolf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Mummy",
+   "aliases": [
+    "Imhotep"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Alien",
+   "aliases": [
+    "Xenomorph",
+    "Xenomorf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Predator",
+   "aliases": [
+    "Yautja"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jaws",
+   "aliases": [
+    "Bruce",
+    "The shark from Jaws",
+    "Jaws shark"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sulley",
+   "aliases": [
+    "James P. Sullivan",
+    "Sully",
+    "Mike Wazowski",
+    "Mike",
+    "Wazowski"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Gremlins",
+   "aliases": [
+    "Gremlin",
+    "Stripe",
+    "Gizmo",
+    "Mogwai"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Creature from the Black Lagoon",
+   "aliases": [
+    "Gill-man",
+    "The Creature"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Blob",
+   "tier": 2
+  },
+  {
+   "answer": "Mothra",
+   "tier": 2
+  },
+  {
+   "answer": "King Ghidorah",
+   "aliases": [
+    "Ghidorah"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rodan",
+   "tier": 2
+  },
+  {
+   "answer": "Mechagodzilla",
+   "tier": 2
+  },
+  {
+   "answer": "Gamera",
+   "tier": 2
+  },
+  {
+   "answer": "The Kraken",
+   "tier": 2
+  },
+  {
+   "answer": "Medusa",
+   "tier": 2
+  },
+  {
+   "answer": "Cyclops",
+   "tier": 2
+  },
+  {
+   "answer": "The Thing",
+   "tier": 2
+  },
+  {
+   "answer": "Cloverfield monster",
+   "aliases": [
+    "Clawdia",
+    "Cloverfield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Demogorgon",
+   "tier": 2
+  },
+  {
+   "answer": "Vecna",
+   "aliases": [
+    "Henry Creel",
+    "One",
+    "Mind Flayer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pennywise",
+   "aliases": [
+    "It",
+    "Pennywise the Dancing Clown",
+    "Pennywise the clown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slimer",
+   "aliases": [
+    "Stay Puft Marshmallow Man",
+    "Stay Puft",
+    "Marshmallow Man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Babadook",
+   "aliases": [
+    "Mister Babadook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chucky",
+   "aliases": [
+    "Charles Lee Ray",
+    "Chuckie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "M3GAN",
+   "aliases": [
+    "Megan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Invisible Man",
+   "tier": 2
+  },
+  {
+   "answer": "The Phantom of the Opera",
+   "aliases": [
+    "Phantom",
+    "Erik"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nosferatu",
+   "aliases": [
+    "Count Orlok",
+    "Orlok"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dementors",
+   "aliases": [
+    "Dementor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Basilisk",
+   "tier": 2
+  },
+  {
+   "answer": "Aragog",
+   "aliases": [
+    "Acromantula"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shelob",
+   "tier": 2
+  },
+  {
+   "answer": "Balrog",
+   "aliases": [
+    "Durin's Bane"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gollum",
+   "aliases": [
+    "Sméagol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smaug",
+   "tier": 2
+  },
+  {
+   "answer": "Rancor",
+   "tier": 2
+  },
+  {
+   "answer": "Sarlacc",
+   "aliases": [
+    "Sarlacc pit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wampa",
+   "tier": 2
+  },
+  {
+   "answer": "Jabba the Hutt",
+   "aliases": [
+    "Jabba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Graboid",
+   "aliases": [
+    "Graboids",
+    "Tremors worm",
+    "Tremors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandworm",
+   "aliases": [
+    "Sandworms",
+    "Shai-Hulud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tyrannosaurus rex",
+   "aliases": [
+    "T. rex",
+    "Rexy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Indominus rex",
+   "aliases": [
+    "Indominus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Velociraptor",
+   "aliases": [
+    "Raptors",
+    "Raptor",
+    "Blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Gruffalo",
+   "tier": 2
+  },
+  {
+   "answer": "Wild Things",
+   "aliases": [
+    "Carol",
+    "KW"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrek",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An ogre with a good heart, but a movie monster all the same. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cookie Monster",
+   "tier": 2
+  },
+  {
+   "answer": "Grover",
+   "tier": 2
+  },
+  {
+   "answer": "Oscar the Grouch",
+   "aliases": [
+    "Oscar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Randall",
+   "aliases": [
+    "Randall Boggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monster from Monster House",
+   "aliases": [
+    "Monster House",
+    "Nebbercracker's house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frankenweenie",
+   "aliases": [
+    "Sparky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oogie Boogie",
+   "tier": 2
+  },
+  {
+   "answer": "Beetlejuice",
+   "aliases": [
+    "Betelgeuse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Headless Horseman",
+   "tier": 2
+  },
+  {
+   "answer": "Venom",
+   "tier": 2
+  },
+  {
+   "answer": "Davy Jones",
+   "tier": 2
+  },
+  {
+   "answer": "Chernabog",
+   "tier": 2
+  },
+  {
+   "answer": "Monstro",
+   "aliases": [
+    "Monstro the whale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jabberwocky",
+   "aliases": [
+    "Jabberwock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandersnatch",
+   "tier": 2
+  },
+  {
+   "answer": "The Hulk",
+   "tier": 2
+  },
+  {
+   "answer": "Jack Skellington",
+   "tier": 2
+  },
+  {
+   "answer": "Pumpkin King",
+   "tier": 2
+  },
+  {
+   "answer": "Kaiju",
+   "aliases": [
+    "Kaijus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Knifehead",
+   "aliases": [
+    "Leatherback",
+    "Otachi",
+    "Slattern",
+    "Pacific Rim kaiju"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zilla",
+   "tier": 2
+  },
+  {
+   "answer": "Anguirus",
+   "tier": 2
+  },
+  {
+   "answer": "Biollante",
+   "tier": 2
+  },
+  {
+   "answer": "Destoroyah",
+   "tier": 2
+  },
+  {
+   "answer": "Shin Godzilla",
+   "tier": 2
+  },
+  {
+   "answer": "Kong's Skullcrawlers",
+   "aliases": [
+    "Skullcrawlers",
+    "Skull Crawler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kumonga",
+   "tier": 2
+  },
+  {
+   "answer": "Megalon",
+   "tier": 2
+  },
+  {
+   "answer": "Hedorah",
+   "aliases": [
+    "Smog Monster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space Godzilla",
+   "tier": 2
+  },
+  {
+   "answer": "Minilla",
+   "aliases": [
+    "Minya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ultraman monsters",
+   "aliases": [
+    "Baltan",
+    "Alien Baltan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daimajin",
+   "tier": 2
+  },
+  {
+   "answer": "Gozer",
+   "tier": 3
+  },
+  {
+   "answer": "Vigo",
+   "tier": 3,
+   "aliases": [
+    "Vigo the Carpathian"
+   ]
+  },
+  {
+   "answer": "Zuul",
+   "tier": 3
+  },
+  {
+   "answer": "Gatekeeper",
+   "tier": 3
+  },
+  {
+   "answer": "Keymaster",
+   "tier": 3
+  },
+  {
+   "answer": "Mr Hyde",
+   "tier": 3,
+   "aliases": [
+    "Dr Jekyll and Mr Hyde"
+   ]
+  },
+  {
+   "answer": "The Fly",
+   "tier": 3,
+   "aliases": [
+    "Brundlefly"
+   ]
+  },
+  {
+   "answer": "The Hunchback",
+   "tier": 3,
+   "aliases": [
+    "Quasimodo"
+   ]
+  },
+  {
+   "answer": "The Bride of Frankenstein",
+   "tier": 3
+  },
+  {
+   "answer": "Igor",
+   "tier": 3
+  },
+  {
+   "answer": "Ymir",
+   "tier": 3,
+   "aliases": [
+    "20 Million Miles to Earth creature"
+   ]
+  },
+  {
+   "answer": "The Beast from 20,000 Fathoms",
+   "tier": 3
+  },
+  {
+   "answer": "It Came from Beneath the Sea octopus",
+   "tier": 3,
+   "aliases": [
+    "Giant octopus"
+   ]
+  },
+  {
+   "answer": "Them! ants",
+   "tier": 3,
+   "aliases": [
+    "Giant ants"
+   ]
+  },
+  {
+   "answer": "Tarantula",
+   "tier": 3
+  },
+  {
+   "answer": "The Deadly Mantis",
+   "tier": 3
+  },
+  {
+   "answer": "Gorgo",
+   "tier": 3
+  },
+  {
+   "answer": "Reptilicus",
+   "tier": 3
+  },
+  {
+   "answer": "Yongary",
+   "tier": 3
+  },
+  {
+   "answer": "Pulgasari",
+   "tier": 3
+  },
+  {
+   "answer": "The Host monster",
+   "tier": 3,
+   "aliases": [
+    "Gwoemul"
+   ]
+  },
+  {
+   "answer": "The Tingler",
+   "tier": 3
+  },
+  {
+   "answer": "The Monolith Monsters",
+   "tier": 3
+  },
+  {
+   "answer": "Q",
+   "tier": 3,
+   "aliases": [
+    "Quetzalcoatl from Q"
+   ]
+  },
+  {
+   "answer": "Ray Harryhausen skeletons",
+   "tier": 3,
+   "aliases": [
+    "Skeleton warriors"
+   ]
+  },
+  {
+   "answer": "Talos",
+   "tier": 3
+  },
+  {
+   "answer": "Hydra",
+   "tier": 3
+  },
+  {
+   "answer": "Harpies",
+   "tier": 3
+  },
+  {
+   "answer": "Calibos",
+   "tier": 3
+  },
+  {
+   "answer": "Ro-Man",
+   "tier": 3
+  },
+  {
+   "answer": "Robot Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Mars Attacks Martians",
+   "tier": 3,
+   "aliases": [
+    "Martians"
+   ]
+  },
+  {
+   "answer": "The Martian war machines",
+   "tier": 3,
+   "aliases": [
+    "Tripods"
+   ]
+  },
+  {
+   "answer": "Triffids",
+   "tier": 3
+  },
+  {
+   "answer": "The Pod people",
+   "tier": 3
+  },
+  {
+   "answer": "Body snatchers",
+   "tier": 3
+  },
+  {
+   "answer": "The Wendigo",
+   "tier": 3
+  },
+  {
+   "answer": "Pumpkinhead",
+   "tier": 3
+  },
+  {
+   "answer": "Critters",
+   "tier": 3,
+   "aliases": [
+    "Crites"
+   ]
+  },
+  {
+   "answer": "Ghoulies",
+   "tier": 3
+  },
+  {
+   "answer": "Munchies",
+   "tier": 3
+  },
+  {
+   "answer": "Hobgoblins",
+   "tier": 3
+  },
+  {
+   "answer": "Audrey II",
+   "tier": 3,
+   "aliases": [
+    "Audrey Two"
+   ]
+  },
+  {
+   "answer": "Killer Klowns",
+   "tier": 3,
+   "aliases": [
+    "Killer Klowns from Outer Space"
+   ]
+  },
+  {
+   "answer": "Killer tomatoes",
+   "tier": 3,
+   "aliases": [
+    "Attack of the Killer Tomatoes"
+   ]
+  },
+  {
+   "answer": "Sharknado",
+   "tier": 3
+  },
+  {
+   "answer": "Megalodon",
+   "tier": 3,
+   "aliases": [
+    "The Meg"
+   ]
+  },
+  {
+   "answer": "Mega Shark",
+   "tier": 3
+  },
+  {
+   "answer": "Piranha",
+   "tier": 3,
+   "aliases": [
+    "Piranhas"
+   ]
+  },
+  {
+   "answer": "Lake Placid crocodile",
+   "tier": 3
+  },
+  {
+   "answer": "Anaconda",
+   "tier": 3
+  },
+  {
+   "answer": "Arachnophobia spiders",
+   "tier": 3
+  },
+  {
+   "answer": "Eight Legged Freaks",
+   "tier": 3
+  },
+  {
+   "answer": "Mimic bugs",
+   "tier": 3,
+   "aliases": [
+    "Judas Breed"
+   ]
+  },
+  {
+   "answer": "Starship Troopers bugs",
+   "tier": 3,
+   "aliases": [
+    "Arachnids"
+   ]
+  },
+  {
+   "answer": "Bugs from Starship Troopers",
+   "tier": 3
+  },
+  {
+   "answer": "Facehugger",
+   "tier": 3,
+   "aliases": [
+    "Chestburster"
+   ]
+  },
+  {
+   "answer": "Alien Queen",
+   "tier": 3,
+   "aliases": [
+    "Xenomorph Queen"
+   ]
+  },
+  {
+   "answer": "Engineers",
+   "tier": 3
+  },
+  {
+   "answer": "Deacon",
+   "tier": 3
+  },
+  {
+   "answer": "Neomorph",
+   "tier": 3
+  },
+  {
+   "answer": "The Ring girl",
+   "tier": 3,
+   "aliases": [
+    "Samara",
+    "Sadako"
+   ]
+  },
+  {
+   "answer": "Kayako",
+   "tier": 3,
+   "aliases": [
+    "The Grudge"
+   ]
+  },
+  {
+   "answer": "Annabelle",
+   "tier": 3
+  },
+  {
+   "answer": "Valak",
+   "tier": 3,
+   "aliases": [
+    "The Nun"
+   ]
+  },
+  {
+   "answer": "Slender Man",
+   "tier": 3
+  },
+  {
+   "answer": "The Tall Man",
+   "tier": 3
+  },
+  {
+   "answer": "The Shape of Water creature",
+   "tier": 3,
+   "aliases": [
+    "Amphibian Man",
+    "The Asset"
+   ]
+  },
+  {
+   "answer": "Pan's Labyrinth Faun",
+   "tier": 3,
+   "aliases": [
+    "The Faun"
+   ]
+  },
+  {
+   "answer": "Pale Man",
+   "tier": 3
+  },
+  {
+   "answer": "Hellboy",
+   "tier": 3
+  },
+  {
+   "answer": "Abe Sapien",
+   "tier": 3
+  },
+  {
+   "answer": "Krampus",
+   "tier": 3
+  },
+  {
+   "answer": "The Grinch",
+   "tier": 3
+  },
+  {
+   "answer": "Large Marge",
+   "tier": 3
+  },
+  {
+   "answer": "Dianoga",
+   "tier": 3
+  },
+  {
+   "answer": "Exogorth",
+   "tier": 3,
+   "aliases": [
+    "Space slug"
+   ]
+  },
+  {
+   "answer": "Reek",
+   "tier": 3
+  },
+  {
+   "answer": "Acklay",
+   "tier": 3
+  },
+  {
+   "answer": "Nexu",
+   "tier": 3
+  },
+  {
+   "answer": "Zillo Beast",
+   "tier": 3
+  },
+  {
+   "answer": "Mynock",
+   "tier": 3
+  },
+  {
+   "answer": "Sando aqua monster",
+   "tier": 3
+  },
+  {
+   "answer": "Opee sea killer",
+   "tier": 3
+  },
+  {
+   "answer": "Rathtar",
+   "tier": 3,
+   "aliases": [
+    "Rathtars"
+   ]
+  },
+  {
+   "answer": "Mudhorn",
+   "tier": 3
+  },
+  {
+   "answer": "Krayt dragon",
+   "tier": 3
+  },
+  {
+   "answer": "Mothman",
+   "tier": 3
+  },
+  {
+   "answer": "Bigfoot",
+   "tier": 3
+  },
+  {
+   "answer": "Harry and the Hendersons",
+   "tier": 3,
+   "aliases": [
+    "Harry"
+   ]
+  },
+  {
+   "answer": "Yeti",
+   "tier": 3,
+   "aliases": [
+    "Abominable Snowman",
+    "Bumble"
+   ]
+  },
+  {
+   "answer": "Bumble the Abominable Snow Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Krang",
+   "tier": 3
+  },
+  {
+   "answer": "Rocksteady",
+   "tier": 3,
+   "aliases": [
+    "Bebop",
+    "Bebop and Rocksteady"
+   ]
+  },
+  {
+   "answer": "Godzooky",
+   "tier": 3
+  },
+  {
+   "answer": "Stitch",
+   "tier": 3
+  },
+  {
+   "answer": "Chupacabra",
+   "tier": 3
+  },
+  {
+   "answer": "The Langoliers",
+   "tier": 3
+  },
+  {
+   "answer": "Langolier",
+   "tier": 3
+  },
+  {
+   "answer": "The Mist creatures",
+   "tier": 3,
+   "aliases": [
+    "The Mist"
+   ]
+  },
+  {
+   "answer": "Lovecraft's Cthulhu",
+   "tier": 3,
+   "aliases": [
+    "Cthulhu"
+   ]
+  },
+  {
+   "answer": "Dagon",
+   "tier": 3
+  },
+  {
+   "answer": "The Deep Ones",
+   "tier": 3
+  },
+  {
+   "answer": "Shoggoth",
+   "tier": 3
+  },
+  {
+   "answer": "Leviathan",
+   "tier": 3
+  },
+  {
+   "answer": "The Abyss aliens",
+   "tier": 3,
+   "aliases": [
+    "NTIs"
+   ]
+  },
+  {
+   "answer": "The Thing from Another World",
+   "tier": 3
+  },
+  {
+   "answer": "It Follows entity",
+   "tier": 3
+  },
+  {
+   "answer": "The Entity",
+   "tier": 3
+  },
+  {
+   "answer": "Cujo",
+   "tier": 3
+  },
+  {
+   "answer": "Zombie",
+   "tier": 3,
+   "aliases": [
+    "Zombies"
+   ]
+  },
+  {
+   "answer": "Walkers",
+   "tier": 3
+  },
+  {
+   "answer": "Clickers",
+   "tier": 3
+  },
+  {
+   "answer": "Ghouls",
+   "tier": 3
+  },
+  {
+   "answer": "Vampires",
+   "tier": 3
+  },
+  {
+   "answer": "Count von Count",
+   "tier": 3,
+   "aliases": [
+    "The Count"
+   ]
+  },
+  {
+   "answer": "Herman Munster",
+   "tier": 3,
+   "aliases": [
+    "The Munsters"
+   ]
+  },
+  {
+   "answer": "Lurch",
+   "tier": 3
+  },
+  {
+   "answer": "Cousin Itt",
+   "tier": 3
+  },
+  {
+   "answer": "Grandpa Munster",
+   "tier": 3
+  },
+  {
+   "answer": "Eddie Munster",
+   "tier": 3
+  },
+  {
+   "answer": "Lily Munster",
+   "tier": 3
+  },
+  {
+   "answer": "Mavis",
+   "tier": 3,
+   "aliases": [
+    "Mavis Dracula"
+   ]
+  },
+  {
+   "answer": "Drac",
+   "tier": 3,
+   "aliases": [
+    "Count Dracula from Hotel Transylvania"
+   ]
+  },
+  {
+   "answer": "Murray the Mummy",
+   "tier": 3
+  },
+  {
+   "answer": "Wayne the werewolf",
+   "tier": 3
+  },
+  {
+   "answer": "Griffin the invisible man",
+   "tier": 3
+  },
+  {
+   "answer": "Blobby",
+   "tier": 3
+  },
+  {
+   "answer": "Waternoose",
+   "tier": 3,
+   "aliases": [
+    "Henry J. Waternoose"
+   ]
+  },
+  {
+   "answer": "Fungus",
+   "tier": 3
+  },
+  {
+   "answer": "Roz",
+   "tier": 3
+  },
+  {
+   "answer": "Celia Mae",
+   "tier": 3
+  },
+  {
+   "answer": "George Sanderson",
+   "tier": 3
+  },
+  {
+   "answer": "Art",
+   "tier": 3
+  },
+  {
+   "answer": "Squishy",
+   "tier": 3
+  },
+  {
+   "answer": "Terri and Terry",
+   "tier": 3
+  },
+  {
+   "answer": "Don Carlton",
+   "tier": 3
+  },
+  {
+   "answer": "Johnny Worthington",
+   "tier": 3
+  },
+  {
+   "answer": "Dean Hardscrabble",
+   "tier": 3
+  },
+  {
+   "answer": "Bob the blob",
+   "tier": 3,
+   "aliases": [
+    "B.O.B."
+   ]
+  },
+  {
+   "answer": "Insectosaurus",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Cockroach",
+   "tier": 3
+  },
+  {
+   "answer": "The Missing Link",
+   "tier": 3
+  },
+  {
+   "answer": "Ginormica",
+   "tier": 3
+  },
+  {
+   "answer": "Ickis",
+   "tier": 3,
+   "aliases": [
+    "Krumm",
+    "Oblina"
+   ]
+  },
+  {
+   "answer": "Aaahh!!! Real Monsters",
+   "tier": 3
+  },
+  {
+   "answer": "Boogeyman",
+   "tier": 3,
+   "aliases": [
+    "Bogeyman"
+   ]
+  },
+  {
+   "answer": "The Gruffalo's Child",
+   "tier": 3
+  },
+  {
+   "answer": "Fizzgig",
+   "tier": 3
+  },
+  {
+   "answer": "Skeksis",
+   "tier": 3
+  },
+  {
+   "answer": "Garthim",
+   "tier": 3
+  },
+  {
+   "answer": "Mystics",
+   "tier": 3,
+   "aliases": [
+    "urRu"
+   ]
+  },
+  {
+   "answer": "Ludo",
+   "tier": 3
+  },
+  {
+   "answer": "The Firey",
+   "tier": 3,
+   "aliases": [
+    "Fireys"
+   ]
+  },
+  {
+   "answer": "Goblin King",
+   "tier": 3,
+   "aliases": [
+    "Jareth"
+   ]
+  },
+  {
+   "answer": "The Nothing",
+   "tier": 3,
+   "aliases": [
+    "Gmork"
+   ]
+  },
+  {
+   "answer": "Rockbiter",
+   "tier": 3
+  },
+  {
+   "answer": "Morla",
+   "tier": 3
+  },
+  {
+   "answer": "Snuffleupagus",
+   "tier": 3,
+   "aliases": [
+    "Mr Snuffleupagus"
+   ]
+  },
+  {
+   "answer": "Desghidorah",
+   "tier": 4
+  },
+  {
+   "answer": "Battra",
+   "tier": 4
+  },
+  {
+   "answer": "Orga",
+   "tier": 4
+  },
+  {
+   "answer": "Megaguirus",
+   "tier": 4
+  },
+  {
+   "answer": "Kiryu",
+   "tier": 4
+  },
+  {
+   "answer": "Titanosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "Gabara",
+   "tier": 4
+  },
+  {
+   "answer": "Ebirah",
+   "tier": 4
+  },
+  {
+   "answer": "Kamacuras",
+   "tier": 4
+  },
+  {
+   "answer": "Varan",
+   "tier": 4
+  },
+  {
+   "answer": "Baragon",
+   "tier": 4
+  },
+  {
+   "answer": "Gezora",
+   "tier": 4
+  },
+  {
+   "answer": "Ganimes",
+   "tier": 4
+  },
+  {
+   "answer": "Kameba",
+   "tier": 4
+  },
+  {
+   "answer": "Guiron",
+   "tier": 4
+  },
+  {
+   "answer": "Gyaos",
+   "tier": 4
+  },
+  {
+   "answer": "Jiger",
+   "tier": 4
+  },
+  {
+   "answer": "Zigra",
+   "tier": 4
+  },
+  {
+   "answer": "Viras",
+   "tier": 4
+  },
+  {
+   "answer": "Barugon",
+   "tier": 4
+  },
+  {
+   "answer": "Legion",
+   "tier": 4
+  },
+  {
+   "answer": "Iris",
+   "tier": 4
+  },
+  {
+   "answer": "Gigan",
+   "tier": 4
+  },
+  {
+   "answer": "Manda",
+   "tier": 4
+  },
+  {
+   "answer": "Maguma",
+   "tier": 4
+  },
+  {
+   "answer": "Dogora",
+   "tier": 4
+  },
+  {
+   "answer": "Ookondoru",
+   "tier": 4
+  },
+  {
+   "answer": "Gorosaurus",
+   "tier": 4
+  },
+  {
+   "answer": "King Caesar",
+   "tier": 4
+  },
+  {
+   "answer": "Moguera",
+   "tier": 4
+  },
+  {
+   "answer": "Yog",
+   "tier": 4
+  },
+  {
+   "answer": "Muto",
+   "tier": 4,
+   "aliases": [
+    "MUTOs"
+   ]
+  },
+  {
+   "answer": "Shimo",
+   "tier": 4
+  },
+  {
+   "answer": "Skar King",
+   "tier": 4
+  },
+  {
+   "answer": "Rhedosaurus",
+   "tier": 6,
+   "lore": "The made-up dinosaur in The Beast from 20,000 Fathoms, 1953, animated by Ray Harryhausen. Its film helped inspire Godzilla the next year."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Shark",
+    "Spider",
+    "Robot"
+   ],
+   "reason": "A kind of creature, not a named monster. Which one?"
+  }
+ ],
+ "section": "Everyday mind"
+}

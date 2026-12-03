@@ -1,0 +1,1194 @@
+{
+ "id": "finance-telecom-companies",
+ "text": "Name a phone, mobile or internet provider.",
+ "category": "misc",
+ "flavor": "Cables run across the ocean floor, humming with a billion calls. Some nights, a call comes back.",
+ "rules": "Any real telecommunications company that sells phone, mobile or internet service, past or present, from any country.",
+ "answers": [
+  {
+   "answer": "Telstra",
+   "aliases": [
+    "Telecom Australia",
+    "Australian Telecommunications Commission",
+    "Telecom",
+    "Telstra Corporation",
+    "Telsta",
+    "Telstrar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Optus",
+   "aliases": [
+    "Singtel Optus",
+    "Optis",
+    "Obtus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vodafone",
+   "aliases": [
+    "Voda",
+    "Vodaphone",
+    "Vodafon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "TPG",
+   "aliases": [
+    "TPG Telecom",
+    "TPG Internet"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aussie Broadband",
+   "aliases": [
+    "Aussie BB"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Boost Mobile",
+   "aliases": [
+    "Boost"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Amaysim",
+   "aliases": [
+    "Amaysim Australia",
+    "Amaisim"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "NBN",
+   "aliases": [
+    "NBN Co",
+    "National Broadband Network"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "iiNet",
+   "aliases": [
+    "iiNet Limited"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Belong",
+   "tier": 2
+  },
+  {
+   "answer": "Dodo",
+   "tier": 2
+  },
+  {
+   "answer": "Vodafone Australia",
+   "aliases": [
+    "Vodafone Hutchison Australia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Felix Mobile",
+   "aliases": [
+    "Felix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lebara",
+   "tier": 2
+  },
+  {
+   "answer": "Lycamobile",
+   "aliases": [
+    "Lyca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Circles.Life",
+   "tier": 3
+  },
+  {
+   "answer": "Kogan Mobile",
+   "aliases": [
+    "Kogan Internet",
+    "Kogan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woolworths Mobile",
+   "aliases": [
+    "Woolies Mobile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aldi Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "Coles Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "Catch Connect",
+   "tier": 3
+  },
+  {
+   "answer": "Superloop",
+   "tier": 2
+  },
+  {
+   "answer": "Exetel",
+   "tier": 2
+  },
+  {
+   "answer": "Tangerine",
+   "aliases": [
+    "Tangerine Telecom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Southern Phone",
+   "tier": 2
+  },
+  {
+   "answer": "Mate",
+   "aliases": [
+    "Mate Mobile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moose Mobile",
+   "aliases": [
+    "Moose"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spintel",
+   "tier": 2
+  },
+  {
+   "answer": "Internode",
+   "tier": 2
+  },
+  {
+   "answer": "Primus",
+   "aliases": [
+    "Primus Telecom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AAPT",
+   "tier": 3
+  },
+  {
+   "answer": "Vocus",
+   "tier": 3
+  },
+  {
+   "answer": "Spark",
+   "aliases": [
+    "Spark New Zealand",
+    "Telecom New Zealand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "One NZ",
+   "aliases": [
+    "2degrees",
+    "Two Degrees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "AT&T",
+   "aliases": [
+    "American Telephone and Telegraph",
+    "ATT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Verizon",
+   "aliases": [
+    "Verizon Wireless",
+    "Verison"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "T-Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "Sprint",
+   "tier": 2
+  },
+  {
+   "answer": "Comcast",
+   "aliases": [
+    "Xfinity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charter",
+   "aliases": [
+    "Spectrum",
+    "Charter Communications"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BT",
+   "aliases": [
+    "British Telecom",
+    "British Telecommunications",
+    "BT Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EE",
+   "aliases": [
+    "Everything Everywhere"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "O2",
+   "aliases": [
+    "O two",
+    "Telefónica",
+    "Movistar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three",
+   "aliases": [
+    "Three UK",
+    "Hutchison 3G"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virgin Media",
+   "aliases": [
+    "Virgin Mobile",
+    "Virgin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sky",
+   "aliases": [
+    "Sky Broadband",
+    "Sky Mobile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "France Télécom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Deutsche Telekom",
+   "aliases": [
+    "Telekom",
+    "T-Systems"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "China Mobile",
+   "tier": 2
+  },
+  {
+   "answer": "China Telecom",
+   "tier": 3
+  },
+  {
+   "answer": "China Unicom",
+   "tier": 3
+  },
+  {
+   "answer": "NTT",
+   "aliases": [
+    "Nippon Telegraph and Telephone",
+    "NTT Docomo",
+    "Docomo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SoftBank",
+   "aliases": [
+    "Softbank Mobile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "KDDI",
+   "aliases": [
+    "au"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rakuten Mobile",
+   "aliases": [
+    "Rakuten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SK Telecom",
+   "aliases": [
+    "SKT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KT",
+   "aliases": [
+    "Korea Telecom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LG Uplus",
+   "tier": 3
+  },
+  {
+   "answer": "Singtel",
+   "aliases": [
+    "Singapore Telecommunications"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "StarHub",
+   "tier": 3
+  },
+  {
+   "answer": "M1",
+   "tier": 3
+  },
+  {
+   "answer": "Telkomsel",
+   "aliases": [
+    "Telkom Indonesia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indosat",
+   "aliases": [
+    "Indosat Ooredoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Globe Telecom",
+   "aliases": [
+    "Globe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PLDT",
+   "aliases": [
+    "Smart Communications",
+    "Smart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "AIS",
+   "aliases": [
+    "Advanced Info Service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "True",
+   "aliases": [
+    "True Corporation",
+    "dtac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viettel",
+   "tier": 3
+  },
+  {
+   "answer": "Maxis",
+   "aliases": [
+    "Celcom",
+    "Digi",
+    "CelcomDigi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jio",
+   "aliases": [
+    "Reliance Jio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Airtel",
+   "aliases": [
+    "Bharti Airtel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vodafone Idea",
+   "aliases": [
+    "Vi",
+    "Idea Cellular"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BSNL",
+   "aliases": [
+    "Bharat Sanchar Nigam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MTN",
+   "aliases": [
+    "MTN Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Safaricom",
+   "aliases": [
+    "M-Pesa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vodacom",
+   "tier": 3
+  },
+  {
+   "answer": "Telkom",
+   "aliases": [
+    "Telkom South Africa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Etisalat",
+   "aliases": [
+    "e&"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "du",
+   "tier": 3
+  },
+  {
+   "answer": "STC",
+   "aliases": [
+    "Saudi Telecom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zain",
+   "tier": 3
+  },
+  {
+   "answer": "Ooredoo",
+   "aliases": [
+    "Qtel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Türk Telekom",
+   "aliases": [
+    "Turkcell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telenor",
+   "tier": 3
+  },
+  {
+   "answer": "Telia",
+   "aliases": [
+    "TeliaSonera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swisscom",
+   "tier": 3
+  },
+  {
+   "answer": "KPN",
+   "tier": 3
+  },
+  {
+   "answer": "Proximus",
+   "aliases": [
+    "Belgacom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telecom Italia",
+   "aliases": [
+    "TIM"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iliad",
+   "aliases": [
+    "Free"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bouygues Telecom",
+   "aliases": [
+    "Bouygues"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SFR",
+   "tier": 3
+  },
+  {
+   "answer": "Eir",
+   "aliases": [
+    "Eircom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rogers",
+   "aliases": [
+    "Rogers Communications"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bell",
+   "aliases": [
+    "Bell Canada",
+    "BCE"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telus",
+   "tier": 2
+  },
+  {
+   "answer": "América Móvil",
+   "aliases": [
+    "Claro",
+    "Telcel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telmex",
+   "tier": 3
+  },
+  {
+   "answer": "Vivo",
+   "tier": 3
+  },
+  {
+   "answer": "Entel",
+   "tier": 3
+  },
+  {
+   "answer": "Digicel",
+   "tier": 3
+  },
+  {
+   "answer": "Liberty Global",
+   "aliases": [
+    "Liberty Latin America"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bell System",
+   "aliases": [
+    "Ma Bell",
+    "Bell Telephone Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starlink",
+   "aliases": [
+    "SpaceX Starlink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iridium",
+   "tier": 3
+  },
+  {
+   "answer": "Hutchison",
+   "aliases": [
+    "CK Hutchison",
+    "Hutchison Whampoa",
+    "Hutch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orange Australia",
+   "tier": 3
+  },
+  {
+   "answer": "Unwired",
+   "tier": 3
+  },
+  {
+   "answer": "Clear Networks",
+   "tier": 3
+  },
+  {
+   "answer": "Westnet",
+   "tier": 3
+  },
+  {
+   "answer": "Netspace",
+   "tier": 3
+  },
+  {
+   "answer": "OzEmail",
+   "tier": 3
+  },
+  {
+   "answer": "BigPond",
+   "aliases": [
+    "Telstra BigPond"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Engin",
+   "tier": 3
+  },
+  {
+   "answer": "Commander",
+   "aliases": [
+    "Commander Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macquarie Telecom",
+   "tier": 3
+  },
+  {
+   "answer": "Pivotel",
+   "tier": 3
+  },
+  {
+   "answer": "Aussat",
+   "tier": 3
+  },
+  {
+   "answer": "Foxtel",
+   "aliases": [
+    "Foxtel Broadband"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leaptel",
+   "tier": 3
+  },
+  {
+   "answer": "Launtel",
+   "tier": 3
+  },
+  {
+   "answer": "Swoop",
+   "tier": 3
+  },
+  {
+   "answer": "Origin Broadband",
+   "tier": 3
+  },
+  {
+   "answer": "Telcoinabox",
+   "tier": 3
+  },
+  {
+   "answer": "Buddy Telco",
+   "tier": 3
+  },
+  {
+   "answer": "Future Broadband",
+   "tier": 3
+  },
+  {
+   "answer": "Mint Telecom",
+   "tier": 3
+  },
+  {
+   "answer": "Uniti",
+   "aliases": [
+    "Uniti Wireless"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opticomm",
+   "tier": 3
+  },
+  {
+   "answer": "Crazy John's",
+   "tier": 3
+  },
+  {
+   "answer": "Vaya",
+   "tier": 3
+  },
+  {
+   "answer": "Hello Mobile",
+   "tier": 3
+  },
+  {
+   "answer": "Yomojo",
+   "tier": 3
+  },
+  {
+   "answer": "Numobile",
+   "tier": 3
+  },
+  {
+   "answer": "Tracfone",
+   "tier": 3
+  },
+  {
+   "answer": "Cricket Wireless",
+   "aliases": [
+    "Cricket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metro by T-Mobile",
+   "aliases": [
+    "MetroPCS"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "US Cellular",
+   "tier": 3
+  },
+  {
+   "answer": "Mint Mobile",
+   "tier": 3
+  },
+  {
+   "answer": "Google Fi",
+   "tier": 3
+  },
+  {
+   "answer": "Cox",
+   "aliases": [
+    "Cox Communications"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frontier",
+   "aliases": [
+    "Frontier Communications"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CenturyLink",
+   "aliases": [
+    "Lumen",
+    "Lumen Technologies",
+    "Qwest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Windstream",
+   "tier": 3
+  },
+  {
+   "answer": "MCI",
+   "aliases": [
+    "WorldCom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nextel",
+   "tier": 3
+  },
+  {
+   "answer": "Cingular",
+   "tier": 3
+  },
+  {
+   "answer": "Bell Atlantic",
+   "aliases": [
+    "NYNEX",
+    "Pacific Bell",
+    "BellSouth",
+    "Southwestern Bell",
+    "Ameritech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Western Union",
+   "tier": 3
+  },
+  {
+   "answer": "Giffgaff",
+   "tier": 3
+  },
+  {
+   "answer": "TalkTalk",
+   "tier": 3
+  },
+  {
+   "answer": "Plusnet",
+   "tier": 3
+  },
+  {
+   "answer": "Tesco Mobile",
+   "tier": 3
+  },
+  {
+   "answer": "Cable & Wireless",
+   "tier": 3
+  },
+  {
+   "answer": "Hyperoptic",
+   "tier": 3
+  },
+  {
+   "answer": "Community Fibre",
+   "tier": 3
+  },
+  {
+   "answer": "Openreach",
+   "tier": 3
+  },
+  {
+   "answer": "Orange UK",
+   "tier": 3
+  },
+  {
+   "answer": "One2One",
+   "tier": 3
+  },
+  {
+   "answer": "Cellnet",
+   "aliases": [
+    "BT Cellnet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mercury Communications",
+   "tier": 3
+  },
+  {
+   "answer": "Telefónica Germany",
+   "aliases": [
+    "O2 Germany"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "1&1",
+   "aliases": [
+    "1und1"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vodafone Germany",
+   "tier": 3
+  },
+  {
+   "answer": "Freenet",
+   "tier": 3
+  },
+  {
+   "answer": "Wind Tre",
+   "tier": 3
+  },
+  {
+   "answer": "Fastweb",
+   "tier": 3
+  },
+  {
+   "answer": "Vodafone Spain",
+   "tier": 3
+  },
+  {
+   "answer": "MasMovil",
+   "tier": 3
+  },
+  {
+   "answer": "NOS",
+   "tier": 3
+  },
+  {
+   "answer": "MEO",
+   "aliases": [
+    "Altice Portugal",
+    "Altice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elisa",
+   "tier": 3
+  },
+  {
+   "answer": "DNA",
+   "tier": 3
+  },
+  {
+   "answer": "Tele2",
+   "tier": 3
+  },
+  {
+   "answer": "Tele Danmark",
+   "aliases": [
+    "TDC",
+    "Nuuday"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magyar Telekom",
+   "tier": 3
+  },
+  {
+   "answer": "Play",
+   "tier": 3
+  },
+  {
+   "answer": "Plus",
+   "aliases": [
+    "Polkomtel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MegaFon",
+   "tier": 3
+  },
+  {
+   "answer": "MTS",
+   "aliases": [
+    "Mobile TeleSystems"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beeline",
+   "aliases": [
+    "VimpelCom",
+    "VEON"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kyivstar",
+   "tier": 3
+  },
+  {
+   "answer": "PCCW",
+   "aliases": [
+    "HKT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SmarTone",
+   "tier": 3
+  },
+  {
+   "answer": "Chunghwa Telecom",
+   "tier": 3
+  },
+  {
+   "answer": "Taiwan Mobile",
+   "tier": 3
+  },
+  {
+   "answer": "Far EasTone",
+   "tier": 3
+  },
+  {
+   "answer": "Mobifone",
+   "aliases": [
+    "VNPT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ufone",
+   "aliases": [
+    "PTCL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jazz",
+   "aliases": [
+    "Mobilink"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grameenphone",
+   "tier": 3
+  },
+  {
+   "answer": "Robi",
+   "tier": 3
+  },
+  {
+   "answer": "Dialog",
+   "aliases": [
+    "Dialog Axiata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ncell",
+   "tier": 3
+  },
+  {
+   "answer": "Axiata",
+   "tier": 3
+  },
+  {
+   "answer": "Smartfren",
+   "tier": 3
+  },
+  {
+   "answer": "XL Axiata",
+   "aliases": [
+    "XL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cell C",
+   "tier": 3
+  },
+  {
+   "answer": "Glo",
+   "aliases": [
+    "Globacom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orascom",
+   "tier": 3
+  },
+  {
+   "answer": "Inmarsat",
+   "tier": 3
+  },
+  {
+   "answer": "Intelsat",
+   "tier": 3
+  },
+  {
+   "answer": "Telesat",
+   "tier": 3
+  },
+  {
+   "answer": "Postmaster-General's Department",
+   "aliases": [
+    "PMG"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bell Telephone Company of Canada",
+   "tier": 4
+  },
+  {
+   "answer": "Overseas Telecommunications Commission",
+   "aliases": [
+    "OTC"
+   ],
+   "tier": 6,
+   "lore": "From 1946 Australia's overseas calls, telegrams and undersea cables were run by the OTC, which merged with Telecom Australia in 1992 to form what became Telstra."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Samsung",
+    "Nokia"
+   ],
+   "reason": "they make phones, but don't sell the phone service"
+  },
+  {
+   "answer": "Netflix",
+   "aliases": [
+    "Facebook",
+    "YouTube"
+   ],
+   "reason": "they run on the internet but don't connect you to it"
+  }
+ ],
+ "section": "Companies"
+}

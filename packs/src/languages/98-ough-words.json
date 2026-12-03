@@ -1,0 +1,558 @@
+{
+ "id": "languages-ough-words",
+ "text": "Name a word with \"ough\" in it.",
+ "category": "language",
+ "flavor": "Four letters, a dozen sounds. The deep has sighed through them all and still cannot agree.",
+ "rules": "Any English word spelled with the letters o-u-g-h together, in any position.",
+ "answers": [
+  {
+   "answer": "Though",
+   "tier": 1
+  },
+  {
+   "answer": "Through",
+   "aliases": [
+    "Throughs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thought",
+   "aliases": [
+    "Thoughts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rough",
+   "aliases": [
+    "Roughs",
+    "Rougher",
+    "Roughest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tough",
+   "aliases": [
+    "Tougher",
+    "Toughest"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Enough",
+   "tier": 1
+  },
+  {
+   "answer": "Cough",
+   "aliases": [
+    "Coughs",
+    "Coughing",
+    "Coughed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dough",
+   "aliases": [
+    "Doughs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bought",
+   "tier": 1
+  },
+  {
+   "answer": "Brought",
+   "tier": 1
+  },
+  {
+   "answer": "Fought",
+   "tier": 2
+  },
+  {
+   "answer": "Sought",
+   "aliases": [
+    "Sought-after"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ought",
+   "aliases": [
+    "Oughtn't",
+    "Oughta"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plough",
+   "aliases": [
+    "Ploughs",
+    "Ploughing",
+    "Ploughed"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bough",
+   "aliases": [
+    "Boughs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trough",
+   "aliases": [
+    "Troughs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Although",
+   "tier": 2
+  },
+  {
+   "answer": "Thorough",
+   "aliases": [
+    "Thoroughly",
+    "Thoroughness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drought",
+   "aliases": [
+    "Droughts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nought",
+   "aliases": [
+    "Noughts",
+    "Noughts and crosses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Borough",
+   "aliases": [
+    "Boroughs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doughnut",
+   "aliases": [
+    "Doughnuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Throughout",
+   "tier": 2
+  },
+  {
+   "answer": "Thoughtful",
+   "aliases": [
+    "Thoughtfully",
+    "Thoughtfulness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thoughtless",
+   "aliases": [
+    "Thoughtlessly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roughly",
+   "tier": 2
+  },
+  {
+   "answer": "Toughen",
+   "aliases": [
+    "Toughened",
+    "Toughness"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breakthrough",
+   "aliases": [
+    "Breakthroughs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Afterthought",
+   "tier": 2
+  },
+  {
+   "answer": "Coughing fit",
+   "aliases": [
+    "Cough drop",
+    "Cough mixture",
+    "Cough syrup"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sourdough",
+   "tier": 2
+  },
+  {
+   "answer": "Cookie dough",
+   "tier": 2
+  },
+  {
+   "answer": "Rough and tumble",
+   "tier": 2
+  },
+  {
+   "answer": "Drive-through",
+   "tier": 2
+  },
+  {
+   "answer": "Wrought",
+   "aliases": [
+    "Wrought iron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Overwrought",
+   "tier": 3
+  },
+  {
+   "answer": "Forethought",
+   "tier": 3
+  },
+  {
+   "answer": "Slough",
+   "aliases": [
+    "Sloughed",
+    "Sloughing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Furlough",
+   "aliases": [
+    "Furloughs",
+    "Furloughed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hiccough",
+   "aliases": [
+    "Hiccoughs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thoroughbred",
+   "aliases": [
+    "Thoroughbreds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thoroughfare",
+   "aliases": [
+    "Thoroughfares"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roughen",
+   "aliases": [
+    "Roughened"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roughage",
+   "tier": 3
+  },
+  {
+   "answer": "Roughneck",
+   "aliases": [
+    "Roughnecks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roughness",
+   "tier": 3
+  },
+  {
+   "answer": "Roughhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Roughshod",
+   "tier": 3
+  },
+  {
+   "answer": "Toughie",
+   "aliases": [
+    "Toughies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ploughman",
+   "aliases": [
+    "Ploughman's lunch",
+    "Ploughmen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ploughshare",
+   "aliases": [
+    "Ploughshares"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doughy",
+   "tier": 3
+  },
+  {
+   "answer": "Doughboy",
+   "tier": 3
+  },
+  {
+   "answer": "Walkthrough",
+   "tier": 3
+  },
+  {
+   "answer": "Run-through",
+   "tier": 3
+  },
+  {
+   "answer": "See-through",
+   "tier": 3
+  },
+  {
+   "answer": "Follow-through",
+   "tier": 3
+  },
+  {
+   "answer": "Pass-through",
+   "tier": 3
+  },
+  {
+   "answer": "Throughput",
+   "tier": 3
+  },
+  {
+   "answer": "Throughway",
+   "tier": 3
+  },
+  {
+   "answer": "Unthought",
+   "aliases": [
+    "Unthought-of"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Second thought",
+   "aliases": [
+    "Second thoughts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thoughtcrime",
+   "tier": 3
+  },
+  {
+   "answer": "Thought bubble",
+   "tier": 3
+  },
+  {
+   "answer": "Bethought",
+   "tier": 3
+  },
+  {
+   "answer": "Freethought",
+   "tier": 3
+  },
+  {
+   "answer": "Well-thought-out",
+   "tier": 3
+  },
+  {
+   "answer": "Overbought",
+   "tier": 3
+  },
+  {
+   "answer": "Unsought",
+   "tier": 3
+  },
+  {
+   "answer": "Rough diamond",
+   "aliases": [
+    "Rough copy",
+    "Rough draft",
+    "Rough sleeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tough luck",
+   "aliases": [
+    "Tough cookie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whooping cough",
+   "tier": 3
+  },
+  {
+   "answer": "Snowplough",
+   "aliases": [
+    "Snowploughs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lough",
+   "aliases": [
+    "Loughs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Clough",
+   "aliases": [
+    "Cloughs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sough",
+   "aliases": [
+    "Soughs",
+    "Soughing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hough",
+   "aliases": [
+    "Houghs"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Doughty",
+   "aliases": [
+    "Doughtily",
+    "Doughtiness"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Thoroughgoing",
+   "tier": 4
+  },
+  {
+   "answer": "Thoroughpaced",
+   "tier": 4
+  },
+  {
+   "answer": "Roughcast",
+   "tier": 4
+  },
+  {
+   "answer": "Roughrider",
+   "tier": 4
+  },
+  {
+   "answer": "Slough of Despond",
+   "tier": 5
+  },
+  {
+   "answer": "Brough",
+   "tier": 5
+  },
+  {
+   "answer": "Brougham",
+   "tier": 6,
+   "lore": "A light, closed horse-drawn carriage named after Lord Brougham. The word is usually said like broom."
+  },
+  {
+   "answer": "Chough",
+   "aliases": [
+    "Choughs"
+   ],
+   "tier": 6,
+   "lore": "A crow with a bright red beak and red legs. The Cornish chough is the emblem of Cornwall."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Taught",
+   "aliases": [
+    "Caught",
+    "Daughter",
+    "Laugh",
+    "Laughter",
+    "Naughty",
+    "Slaughter",
+    "Distraught",
+    "Haughty",
+    "Draught",
+    "Aught"
+   ],
+   "reason": "Close, but that's \"augh\", not \"ough\"."
+  },
+  {
+   "answer": "Donut",
+   "aliases": [
+    "Thru",
+    "Plow",
+    "Snowplow",
+    "Thruway"
+   ],
+   "reason": "The short spelling drops the \"ough\". So close."
+  },
+  {
+   "answer": "Bow",
+   "aliases": [
+    "Cow",
+    "Row",
+    "Tow",
+    "Now",
+    "Doe",
+    "Toe",
+    "Throw",
+    "Off",
+    "Cuff",
+    "Stuff"
+   ],
+   "reason": "It rhymes with an \"ough\" word, but has no \"ough\" in it."
+  },
+  {
+   "answer": "Word",
+   "aliases": [
+    "Words",
+    "Letters"
+   ],
+   "reason": "Which word? The deep wants one with \"ough\" in it."
+  }
+ ],
+ "section": "Word play"
+}

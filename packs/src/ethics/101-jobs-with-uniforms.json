@@ -1,0 +1,688 @@
+{
+ "id": "ethics-jobs-with-uniforms",
+ "text": "Name a job where people wear a uniform.",
+ "category": "misc",
+ "flavor": "Badges, caps and hi-vis vests. Down here the crew still wear the uniform of a ship that sank long ago.",
+ "rules": "Any job where workers usually wear a uniform, special outfit or work clothes that show what they do.",
+ "answers": [
+  {
+   "answer": "Police officer",
+   "aliases": [
+    "Police",
+    "Policeman",
+    "Policewoman",
+    "Cop",
+    "Copper",
+    "Officer",
+    "Constable",
+    "Detective",
+    "Pollice"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Firefighter",
+   "aliases": [
+    "Fireman",
+    "Firewoman",
+    "Firie",
+    "Firey",
+    "Fire brigade",
+    "Firefigher"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nurse",
+   "aliases": [
+    "Nurses",
+    "Nurce",
+    "Nursing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Doctor",
+   "aliases": [
+    "Surgeon",
+    "Doctors",
+    "Docter",
+    "Dr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soldier",
+   "aliases": [
+    "Army",
+    "Military",
+    "Sailor",
+    "Navy",
+    "Airman",
+    "Air force",
+    "Marine",
+    "Soilder",
+    "Solider"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pilot",
+   "aliases": [
+    "Airline pilot",
+    "Captain",
+    "Pilott"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Cook",
+    "Chefs",
+    "Shef"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Flight attendant",
+   "aliases": [
+    "Air hostess",
+    "Hostie",
+    "Steward",
+    "Stewardess",
+    "Cabin crew",
+    "Flight attendent"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paramedic",
+   "aliases": [
+    "Ambulance",
+    "Ambulance officer",
+    "Ambo",
+    "Paramedics",
+    "Paramedik"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Security guard",
+   "aliases": [
+    "Security",
+    "Bouncer",
+    "Guard",
+    "Securty guard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mail carrier",
+   "aliases": [
+    "Postie",
+    "Postman",
+    "Postwoman",
+    "Mail man",
+    "Post office worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus driver",
+   "aliases": [
+    "Driver",
+    "Train driver",
+    "Tram driver",
+    "Conductor",
+    "Ticket inspector",
+    "Transit officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeguard",
+   "aliases": [
+    "Lifesaver",
+    "Surf lifesaver",
+    "Clubbie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
+    "Waitress",
+    "Server",
+    "Waiting staff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shop assistant",
+   "aliases": [
+    "Checkout operator",
+    "Cashier",
+    "Retail worker",
+    "Supermarket worker",
+    "Shop worker",
+    "Sales assistant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fast food worker",
+   "aliases": [
+    "McDonald's worker",
+    "Maccas worker",
+    "Crew member",
+    "Kitchen hand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Builder",
+   "aliases": [
+    "Construction worker",
+    "Tradie",
+    "Labourer",
+    "Road worker",
+    "Traffic controller",
+    "Lollipop man"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Referee",
+   "aliases": [
+    "Umpire",
+    "Ref",
+    "Linesman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Athlete",
+   "aliases": [
+    "Sports player",
+    "Footballer",
+    "Cricketer",
+    "Netballer",
+    "Player"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judge",
+   "aliases": [
+    "Barrister",
+    "Lawyer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Priest",
+   "aliases": [
+    "Nun",
+    "Minister",
+    "Monk",
+    "Chaplain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mechanic",
+   "aliases": [
+    "Garage worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Janitor",
+    "Housekeeper",
+    "Maid",
+    "Caretaker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vet",
+   "aliases": [
+    "Vet nurse",
+    "Veterinarian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Dental nurse",
+    "Hygienist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacist",
+   "aliases": [
+    "Chemist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scientist",
+   "aliases": [
+    "Lab technician"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairdresser",
+   "aliases": [
+    "Barber",
+    "Beautician"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zookeeper",
+   "aliases": [
+    "Ranger",
+    "Park ranger",
+    "Wildlife carer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Train guard",
+   "aliases": [
+    "Station staff",
+    "Railway worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hotel worker",
+   "aliases": [
+    "Receptionist",
+    "Bellhop",
+    "Porter",
+    "Doorman",
+    "Concierge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Customs officer",
+   "aliases": [
+    "Border Force",
+    "Border Force officer",
+    "Immigration officer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prison officer",
+   "aliases": [
+    "Corrections officer",
+    "Jail guard",
+    "Prison guard",
+    "Warder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parking inspector",
+   "aliases": [
+    "Parking officer",
+    "Grey ghost",
+    "Brown bomber"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Delivery driver",
+   "aliases": [
+    "Courier",
+    "Delivery person",
+    "Truck driver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garbage collector",
+   "aliases": [
+    "Garbo",
+    "Rubbish collector",
+    "Bin man",
+    "Sanitation worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teacher",
+   "aliases": [
+    "PE teacher",
+    "Teacher's aide"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossing guard",
+   "aliases": [
+    "Lollipop lady",
+    "School crossing supervisor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Usher",
+   "aliases": [
+    "Cinema worker",
+    "Theatre usher",
+    "Box office"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheerleader",
+   "tier": 2
+  },
+  {
+   "answer": "Mascot",
+   "tier": 2
+  },
+  {
+   "answer": "Dancer",
+   "tier": 2
+  },
+  {
+   "answer": "Astronaut",
+   "tier": 2
+  },
+  {
+   "answer": "Sailor on a ship",
+   "aliases": [
+    "Ship's crew",
+    "Deckhand",
+    "Ship captain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guard at Buckingham Palace",
+   "aliases": [
+    "King's Guard",
+    "Queen's Guard",
+    "Royal guard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butcher",
+   "tier": 2
+  },
+  {
+   "answer": "Baker",
+   "tier": 2
+  },
+  {
+   "answer": "Factory worker",
+   "aliases": [
+    "Process worker",
+    "Food factory worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Miner",
+   "aliases": [
+    "Coal miner",
+    "Mine worker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Farmer",
+   "aliases": [
+    "Farmhand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clown",
+   "aliases": [
+    "Circus performer",
+    "Ringmaster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jockey",
+   "tier": 2
+  },
+  {
+   "answer": "Ski patrol",
+   "aliases": [
+    "Ski instructor",
+    "Ski patroller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pest controller",
+   "aliases": [
+    "Exterminator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electrician",
+   "aliases": [
+    "Plumber",
+    "Sparky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scout leader",
+   "aliases": [
+    "Guide leader",
+    "Cub leader"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SES volunteer",
+   "aliases": [
+    "SES",
+    "State Emergency Service",
+    "RFS",
+    "CFA",
+    "Rural Fire Service",
+    "Country Fire Authority"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coast guard",
+   "aliases": [
+    "Volunteer Marine Rescue",
+    "Water police"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beekeeper",
+   "tier": 3
+  },
+  {
+   "answer": "Fencer",
+   "tier": 3
+  },
+  {
+   "answer": "Diver",
+   "aliases": [
+    "Commercial diver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hazmat worker",
+   "aliases": [
+    "Bomb squad",
+    "Bomb disposal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air traffic controller",
+   "aliases": [
+    "Ground crew",
+    "Baggage handler",
+    "Airport worker",
+    "Ramp worker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cricket umpire",
+   "aliases": [
+    "Tennis umpire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Theme park worker",
+   "aliases": [
+    "Disneyland cast member",
+    "Cast member",
+    "Character performer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pharmacy assistant",
+   "tier": 3
+  },
+  {
+   "answer": "Choir member",
+   "aliases": [
+    "Chorister",
+    "Orchestra musician"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bandsman",
+   "aliases": [
+    "Marching band",
+    "Drum major"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chauffeur",
+   "aliases": [
+    "Limo driver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Butler",
+   "aliases": [
+    "Footman",
+    "Valet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Croupier",
+   "aliases": [
+    "Casino dealer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air marshal",
+   "aliases": [
+    "Sky marshal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bank teller",
+   "aliases": [
+    "Bank worker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toll booth worker",
+   "aliases": [
+    "Toll collector"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petrol station attendant",
+   "aliases": [
+    "Servo attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice cream seller",
+   "aliases": [
+    "Mr Whippy driver",
+    "Ice cream man"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tour guide",
+   "aliases": [
+    "Museum guide",
+    "Gallery attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pageboy",
+   "aliases": [
+    "Page"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Town crier",
+   "tier": 3
+  },
+  {
+   "answer": "Yeoman Warder",
+   "tier": 6,
+   "lore": "The Yeoman Warders, nicknamed Beefeaters, guard the Tower of London and still wear red and gold Tudor-style state dress on special days."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Uniform",
+   "aliases": [
+    "Hat",
+    "Badge",
+    "Hi-vis vest"
+   ],
+   "reason": "name the job, not the clothes"
+  },
+  {
+   "answer": "Superhero",
+   "aliases": [
+    "Batman",
+    "Spider-Man"
+   ],
+   "reason": "costumes, not uniforms, and not a real job"
+  }
+ ],
+ "section": "Society"
+}

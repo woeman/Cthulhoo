@@ -42,6 +42,10 @@
    "text": "说出一个著名的数或数学常数。",
    "rules": "任何在数学、科学或文化中著名的数，或有名称的数学或物理常数。"
   },
+  "statistics-netball-terms": {
+   "text": "说出一个无挡板篮球（netball）的术语、位置或规则。",
+   "rules": "任何无挡板篮球的位置、规则、判罚、技术、场地标线或行话，包括澳大利亚的说法。"
+  },
   "statistics-measuring-scales": {
    "text": "说出一种用来测量或评级的量表或指数。",
    "rules": "任何用来测量或排名的有名称的量表、评级或指数，从地震到辣椒辣度。"
@@ -361,6 +365,42 @@
   "statistics-measured-in-centimetres": {
    "text": "说出一样通常以厘米或毫米测量的东西。",
    "rules": "任何通常以厘米或毫米测量的东西。"
+  },
+  "statistics-things-at-a-sports-day": {
+   "text": "说出一样学校运动会或田径运动会上会看到的东西。",
+   "rules": "学校运动会、田径运动会或游泳运动会上的任何东西：比赛、项目、器材、人物或奖品。"
+  },
+  "statistics-things-at-the-olympics": {
+   "text": "说出一样在奥运会上会看到的东西。",
+   "rules": "任何在奥运会上会看到或找到的东西：运动项目、人物、奖牌、仪式、场地或传统。"
+  },
+  "statistics-ball-sports": {
+   "text": "说出一项英文名称中带有“ball”的运动。",
+   "rules": "任何通常英文名称中含有“ball”的运动，无论单独出现还是在长词中，所以 handball 和 beach volleyball 都算。桌上和街机游戏也算，但单独的 ball 不算。"
+  },
+  "statistics-winter-sports": {
+   "text": "说出一项冬季运动。",
+   "rules": "任何在雪上、冰上或冬季冰冷水中进行的运动，以及冬奥会上出现过的任何项目，包括表演项目。学校冬季的运动勉强算数并附提醒，但飞镖和斯诺克不算。"
+  },
+  "statistics-water-sports": {
+   "text": "说出一项水上运动。",
+   "rules": "任何在水中、水上或水下进行的运动，包括钓鱼，从奥运项目到河边沼泽的奇特消遣都算。在冰、雪或沙上的不算。"
+  },
+  "statistics-racket-bat-sports": {
+   "text": "说出一项用球拍或球棒进行的运动。",
+   "rules": "任何挥动器具击打球或羽毛球的运动都算，包括板拍。球棍、球杆和木槌不算。"
+  },
+  "statistics-team-sport-positions": {
+   "text": "说出一个团体运动中的位置。",
+   "rules": "任何团体运动中有名称的位置或角色，从足球、橄榄球到无挡板篮球、冰壶和赛艇。队长、教练、裁判和普通替补不算。"
+  },
+  "statistics-basketball-terms": {
+   "text": "说出一个篮球术语。",
+   "rules": "任何篮球中关于投篮、战术、位置、规则、犯规、球场或装备的词或短语。NBA、NBL、WNBA和校园用语都算。"
+  },
+  "statistics-golf-terms": {
+   "text": "说出一个高尔夫术语。",
+   "rules": "任何高尔夫的词或短语：成绩、击球、装备、球场或球手的俚语。"
   }
  }
 }

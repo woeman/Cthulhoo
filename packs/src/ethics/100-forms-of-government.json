@@ -1,0 +1,669 @@
+{
+ "id": "ethics-forms-of-government",
+ "text": "Name a form or system of government.",
+ "category": "history",
+ "flavor": "Who rules the abyss: one, few, many, or nobody at all? The deep has tried them all and kept none.",
+ "rules": "Any recognised way a country or state can be governed or organised, past or present, by its usual name.",
+ "answers": [
+  {
+   "answer": "Democracy",
+   "aliases": [
+    "Democrasy",
+    "Democracey",
+    "Demoracy",
+    "Democratic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Monarchy",
+   "aliases": [
+    "Monachy",
+    "Monarky",
+    "Monarchey",
+    "Kingdom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dictatorship",
+   "aliases": [
+    "Dictatorshp",
+    "Dictator",
+    "Dicatorship"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Republic",
+   "aliases": [
+    "Repubic",
+    "Republik",
+    "Repulic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Communism",
+   "aliases": [
+    "Communist",
+    "Comunism",
+    "Communist state",
+    "One-party communist state"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anarchy",
+   "aliases": [
+    "Anarchism",
+    "No government",
+    "Anarky"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Oligarchy",
+   "aliases": [
+    "Oligarchie",
+    "Oligarky",
+    "Oligachy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Theocracy",
+   "aliases": [
+    "Theocrasy",
+    "Theocricy",
+    "Religious rule"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Constitutional monarchy",
+   "aliases": [
+    "Parliamentary monarchy",
+    "Limited monarchy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Absolute monarchy",
+   "aliases": [
+    "Absolutism",
+    "Absolute rule"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parliamentary democracy",
+   "aliases": [
+    "Parliamentary system",
+    "Westminster system",
+    "Westminster",
+    "Parliamentary republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Presidential system",
+   "aliases": [
+    "Presidential republic",
+    "Presidential democracy",
+    "Presidentialism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Direct democracy",
+   "aliases": [
+    "Pure democracy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Representative democracy",
+   "aliases": [
+    "Indirect democracy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Federation",
+   "aliases": [
+    "Federal system",
+    "Federalism",
+    "Federal republic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Totalitarianism",
+   "aliases": [
+    "Totalitarian state",
+    "Totalitarian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Authoritarianism",
+   "aliases": [
+    "Authoritarian",
+    "Authoritarian regime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fascism",
+   "aliases": [
+    "Fascist state",
+    "Facism",
+    "Fashism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Socialism",
+   "aliases": [
+    "Socialist state"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aristocracy",
+   "aliases": [
+    "Aristocrasy",
+    "Rule by nobles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plutocracy",
+   "aliases": [
+    "Rule by the rich"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Autocracy",
+   "aliases": [
+    "Autocrat",
+    "Autocrasy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Military junta",
+   "aliases": [
+    "Junta",
+    "Military dictatorship",
+    "Military rule",
+    "Stratocracy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Empire",
+   "aliases": [
+    "Imperial rule",
+    "Imperialism"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feudalism",
+   "aliases": [
+    "Feudal system",
+    "Feudal monarchy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meritocracy",
+   "aliases": [
+    "Rule by merit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Technocracy",
+   "aliases": [
+    "Rule by experts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "One-party state",
+   "aliases": [
+    "Single-party state"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tribal government",
+   "aliases": [
+    "Chiefdom",
+    "Tribal council",
+    "Tribal chiefdom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colony",
+   "aliases": [
+    "Colonial rule",
+    "Colonialism",
+    "Protectorate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Confederation",
+   "aliases": [
+    "Confederacy",
+    "Confederal system"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Unitary state",
+   "aliases": [
+    "Unitary system",
+    "Unitary government"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "City-state",
+   "aliases": [
+    "Polis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kleptocracy",
+   "aliases": [
+    "Rule by thieves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Semi-presidential system",
+   "aliases": [
+    "Semi-presidential republic",
+    "Semi-presidentialism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elective monarchy",
+   "tier": 3
+  },
+  {
+   "answer": "Hereditary monarchy",
+   "tier": 3
+  },
+  {
+   "answer": "Diarchy",
+   "aliases": [
+    "Dyarchy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Triumvirate",
+   "tier": 3
+  },
+  {
+   "answer": "Tetrarchy",
+   "tier": 3
+  },
+  {
+   "answer": "Gerontocracy",
+   "aliases": [
+    "Rule by the old"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ochlocracy",
+   "aliases": [
+    "Mob rule",
+    "Mobocracy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Kakistocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Ergatocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Netocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Noocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Geniocracy",
+   "tier": 3
+  },
+  {
+   "answer": "Sortition",
+   "aliases": [
+    "Lottocracy",
+    "Demarchy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liquid democracy",
+   "aliases": [
+    "Delegative democracy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deliberative democracy",
+   "tier": 3
+  },
+  {
+   "answer": "Consensus democracy",
+   "aliases": [
+    "Consociationalism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social democracy",
+   "tier": 3
+  },
+  {
+   "answer": "Liberal democracy",
+   "tier": 3
+  },
+  {
+   "answer": "Illiberal democracy",
+   "aliases": [
+    "Hybrid regime",
+    "Managed democracy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "People's republic",
+   "aliases": [
+    "People's democratic republic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Islamic republic",
+   "tier": 3
+  },
+  {
+   "answer": "Caliphate",
+   "tier": 3
+  },
+  {
+   "answer": "Sultanate",
+   "tier": 3
+  },
+  {
+   "answer": "Emirate",
+   "tier": 3
+  },
+  {
+   "answer": "Khanate",
+   "tier": 3
+  },
+  {
+   "answer": "Shogunate",
+   "tier": 3
+  },
+  {
+   "answer": "Principality",
+   "tier": 3
+  },
+  {
+   "answer": "Duchy",
+   "tier": 3,
+   "aliases": [
+    "Grand duchy"
+   ]
+  },
+  {
+   "answer": "Viceroyalty",
+   "aliases": [
+    "Viceroy rule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dominion",
+   "aliases": [
+    "Commonwealth realm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commonwealth",
+   "tier": 3
+  },
+  {
+   "answer": "Free state",
+   "tier": 3
+  },
+  {
+   "answer": "Directorial system",
+   "aliases": [
+    "Directorial republic",
+    "Directory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Assembly-independent system",
+   "aliases": [
+    "Council system"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soviet republic",
+   "aliases": [
+    "Council republic",
+    "Soviet democracy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corporatism",
+   "aliases": [
+    "Corporate state",
+    "Corporatocracy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bureaucracy",
+   "aliases": [
+    "Rule by officials"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tyranny",
+   "aliases": [
+    "Despotism",
+    "Despot rule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benevolent dictatorship",
+   "aliases": [
+    "Enlightened absolutism",
+    "Enlightened despotism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Personalist dictatorship",
+   "aliases": [
+    "Cult of personality"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hereditary dictatorship",
+   "aliases": [
+    "Dynastic rule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puppet state",
+   "tier": 3
+  },
+  {
+   "answer": "Client state",
+   "tier": 3,
+   "aliases": [
+    "Vassal state"
+   ]
+  },
+  {
+   "answer": "Mandate",
+   "aliases": [
+    "Trust territory",
+    "League of Nations mandate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interim government",
+   "aliases": [
+    "Provisional government",
+    "Caretaker government",
+    "Transitional government"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Government in exile",
+   "tier": 3
+  },
+  {
+   "answer": "Minority government",
+   "tier": 3
+  },
+  {
+   "answer": "Coalition government",
+   "tier": 3
+  },
+  {
+   "answer": "Majority government",
+   "tier": 3
+  },
+  {
+   "answer": "Hung parliament",
+   "tier": 3
+  },
+  {
+   "answer": "Devolution",
+   "aliases": [
+    "Devolved government",
+    "Home rule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Local government",
+   "aliases": [
+    "Municipal government",
+    "Council"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anarcho-syndicalism",
+   "aliases": [
+    "Syndicalism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anarcho-capitalism",
+   "tier": 3
+  },
+  {
+   "answer": "Libertarianism",
+   "tier": 3
+  },
+  {
+   "answer": "Minarchism",
+   "tier": 3,
+   "aliases": [
+    "Night-watchman state"
+   ]
+  },
+  {
+   "answer": "Martial law",
+   "tier": 3
+  },
+  {
+   "answer": "Rule by decree",
+   "aliases": [
+    "Decree rule"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hierocracy",
+   "tier": 4
+  },
+  {
+   "answer": "Exarchate",
+   "tier": 4
+  },
+  {
+   "answer": "Polyarchy",
+   "tier": 4
+  },
+  {
+   "answer": "Heptarchy",
+   "tier": 4
+  },
+  {
+   "answer": "Thalassocracy",
+   "tier": 6,
+   "lore": "A thalassocracy is a state whose power rests on ruling the sea, like ancient Minoan Crete or the Venetian Republic."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Parliament",
+   "aliases": [
+    "Senate",
+    "Congress"
+   ],
+   "reason": "that is a part of a government, not a system of one"
+  },
+  {
+   "answer": "Capitalism",
+   "reason": "that is an economic system, not a form of government"
+  }
+ ],
+ "section": "Society"
+}

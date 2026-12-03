@@ -1,0 +1,819 @@
+{
+ "id": "anatomy-things-in-a-hospital",
+ "text": "Name something you would find in a hospital.",
+ "category": "science",
+ "flavor": "Clean white halls and a quiet beep in the night. Down here, the ship's doctor keeps odd hours.",
+ "rules": "Any person, room, machine or thing you would find in a hospital, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Doctor",
+   "aliases": [
+    "Doctors",
+    "Docter",
+    "Doc",
+    "Dr",
+    "GP",
+    "Surgeon",
+    "Surgeons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nurse",
+   "aliases": [
+    "Nurses",
+    "Nurce",
+    "Nursse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Beds",
+    "Hospital bed",
+    "Hospital beds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Patient",
+   "aliases": [
+    "Patients",
+    "Sick people",
+    "Sick person",
+    "Pashent"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wheelchair",
+   "aliases": [
+    "Wheelchairs",
+    "Weelchair"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ambulance",
+   "aliases": [
+    "Ambulances",
+    "Ambulence",
+    "Ambulanse",
+    "Ambo",
+    "Ambos",
+    "Paramedic",
+    "Paramedics"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Medicines",
+    "Medication",
+    "Pills",
+    "Tablets",
+    "Drugs",
+    "Medecine",
+    "Meds"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Needle",
+   "aliases": [
+    "Needles",
+    "Injection",
+    "Injections",
+    "Syringe",
+    "Syringes",
+    "Jab",
+    "Shot",
+    "Vaccine",
+    "Vaccination"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bandage",
+   "aliases": [
+    "Bandages",
+    "Band-Aid",
+    "Plaster",
+    "Plasters",
+    "Gauze",
+    "Dressing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stethoscope",
+   "aliases": [
+    "Stethescope",
+    "Stethoscop",
+    "Stephoscope",
+    "Stethascope"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Thermometer",
+   "aliases": [
+    "Thermometers",
+    "Temperature",
+    "Thermomiter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "X-rays",
+    "X-ray machine",
+    "Scan",
+    "Scans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plaster cast",
+   "aliases": [
+    "Cast",
+    "Casts",
+    "Broken arm",
+    "Broken leg",
+    "Sling",
+    "Splint"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crutches",
+   "aliases": [
+    "Crutch",
+    "Walking stick",
+    "Walker",
+    "Walking frame",
+    "Zimmer frame"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drip",
+   "aliases": [
+    "IV",
+    "IV drip",
+    "Intravenous drip",
+    "Cannula",
+    "Saline",
+    "Drip stand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mask",
+   "aliases": [
+    "Masks",
+    "Face mask",
+    "Surgical mask",
+    "Gloves",
+    "Rubber gloves",
+    "Gown",
+    "Hospital gown",
+    "Scrubs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heart monitor",
+   "aliases": [
+    "Monitor",
+    "Machine that beeps",
+    "Beeping machine",
+    "Heart rate monitor",
+    "ECG",
+    "EKG"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oxygen",
+   "aliases": [
+    "Oxygen mask",
+    "Oxygen tank",
+    "Ventilator",
+    "Breathing machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Operating theatre",
+   "aliases": [
+    "Operating room",
+    "Theatre",
+    "Surgery",
+    "Operation",
+    "Operations",
+    "OR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emergency",
+   "aliases": [
+    "Emergency room",
+    "ER",
+    "Emergency department",
+    "ED",
+    "A&E",
+    "Casualty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waiting room",
+   "aliases": [
+    "Waiting area",
+    "Reception",
+    "Front desk",
+    "Receptionist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Lifts",
+    "Elevator",
+    "Elevators"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Babies",
+    "Newborn",
+    "Newborns",
+    "Maternity ward",
+    "Nursery",
+    "Midwife",
+    "Midwives",
+    "Birth suite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ward",
+   "aliases": [
+    "Wards",
+    "Children's ward",
+    "Kids' ward",
+    "ICU",
+    "Intensive care",
+    "Room",
+    "Hospital room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stretcher",
+   "aliases": [
+    "Stretchers",
+    "Trolley",
+    "Gurney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blood",
+   "aliases": [
+    "Blood test",
+    "Blood bag",
+    "Blood bank",
+    "Blood transfusion",
+    "Blood pressure cuff",
+    "Blood pressure machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacy",
+   "aliases": [
+    "Chemist",
+    "Pharmacist",
+    "Dispensary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lab",
+   "aliases": [
+    "Laboratory",
+    "Microscope",
+    "Test tubes",
+    "Samples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Helicopter",
+   "aliases": [
+    "Rescue helicopter",
+    "Helipad",
+    "Flying doctor",
+    "Royal Flying Doctor Service",
+    "RFDS"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cafe",
+   "aliases": [
+    "Cafeteria",
+    "Canteen",
+    "Kiosk",
+    "Vending machine",
+    "Coffee machine",
+    "Hospital food",
+    "Jelly",
+    "Jelly cups",
+    "Custard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Get well card",
+    "Get well cards",
+    "Get well soon card",
+    "Balloons",
+    "Visitors",
+    "Grapes",
+    "Fruit basket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Toys",
+    "Play room",
+    "Games room",
+    "Clown doctor",
+    "Clown doctors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gift shop",
+   "aliases": [
+    "Newsagent",
+    "Shop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sick bag",
+   "aliases": [
+    "Bucket",
+    "Vomit bag",
+    "Kidney dish",
+    "Bedpan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand sanitiser",
+   "aliases": [
+    "Hand sanitizer",
+    "Hand gel",
+    "Soap",
+    "Sanitiser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tissues",
+   "aliases": [
+    "Tissue",
+    "Cotton balls",
+    "Cotton wool",
+    "Cotton buds",
+    "Swabs",
+    "Ice packs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clipboard",
+   "aliases": [
+    "Chart",
+    "Charts",
+    "Notes",
+    "Medical records",
+    "Files",
+    "Forms",
+    "Computer",
+    "Computers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Name band",
+   "aliases": [
+    "Wristband",
+    "Hospital bracelet",
+    "ID bracelet",
+    "Name tag",
+    "Name tags",
+    "Badge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Call button",
+   "aliases": [
+    "Buzzer",
+    "Nurse call button",
+    "Remote",
+    "TV",
+    "Television"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curtain",
+   "aliases": [
+    "Curtains",
+    "Privacy curtain",
+    "Screen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Weighing scales",
+    "Height chart",
+    "Eye chart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scalpel",
+   "aliases": [
+    "Scalpels",
+    "Scissors",
+    "Tweezers",
+    "Forceps",
+    "Stitches",
+    "Sutures",
+    "Clamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Defibrillator",
+   "aliases": [
+    "Defib",
+    "AED",
+    "Paddles",
+    "Shock paddles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Cleaners",
+    "Wardsman",
+    "Orderly",
+    "Porter",
+    "Security guard",
+    "Volunteers",
+    "Chaplain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Physio",
+    "Physiotherapist",
+    "Radiographer",
+    "Anaesthetist",
+    "Anesthetist",
+    "Paediatrician",
+    "Pediatrician",
+    "Cardiologist",
+    "Specialist",
+    "Specialists",
+    "Dietitian",
+    "Social worker",
+    "Psychologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car park",
+   "aliases": [
+    "Parking",
+    "Hospital car park",
+    "Drop-off zone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Signs",
+   "aliases": [
+    "Sign",
+    "Maps",
+    "Exit sign",
+    "Hospital sign",
+    "H sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corridor",
+   "aliases": [
+    "Corridors",
+    "Hallway",
+    "Hallways",
+    "Long corridor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hospital smell",
+   "aliases": [
+    "Disinfectant",
+    "Antiseptic",
+    "Bleach",
+    "Dettol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Pillows",
+    "Blanket",
+    "Blankets",
+    "Sheets",
+    "Hospital sheets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice chips",
+   "aliases": [
+    "Water jug",
+    "Cup of tea",
+    "Tea trolley",
+    "Meal tray",
+    "Tray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MRI",
+   "tier": 3,
+   "aliases": [
+    "MRI machine",
+    "MRI scanner"
+   ]
+  },
+  {
+   "answer": "CT scan",
+   "tier": 3,
+   "aliases": [
+    "CAT scan",
+    "CT scanner"
+   ]
+  },
+  {
+   "answer": "Ultrasound",
+   "tier": 3,
+   "aliases": [
+    "Ultrasound machine"
+   ]
+  },
+  {
+   "answer": "PET scan",
+   "tier": 3
+  },
+  {
+   "answer": "Incubator",
+   "tier": 3,
+   "aliases": [
+    "Humidicrib",
+    "Crib"
+   ]
+  },
+  {
+   "answer": "Bassinet",
+   "tier": 3,
+   "aliases": [
+    "Bassinets"
+   ]
+  },
+  {
+   "answer": "Breast pump",
+   "tier": 3
+  },
+  {
+   "answer": "Baby scales",
+   "tier": 3
+  },
+  {
+   "answer": "Dialysis machine",
+   "tier": 3,
+   "aliases": [
+    "Dialysis"
+   ]
+  },
+  {
+   "answer": "Heart-lung machine",
+   "tier": 3,
+   "aliases": [
+    "Bypass machine"
+   ]
+  },
+  {
+   "answer": "Infusion pump",
+   "tier": 3
+  },
+  {
+   "answer": "Pulse oximeter",
+   "tier": 3,
+   "aliases": [
+    "Oximeter",
+    "Finger clip"
+   ]
+  },
+  {
+   "answer": "Catheter",
+   "tier": 3
+  },
+  {
+   "answer": "Nasogastric tube",
+   "tier": 3,
+   "aliases": [
+    "Feeding tube"
+   ]
+  },
+  {
+   "answer": "Tourniquet",
+   "tier": 3
+  },
+  {
+   "answer": "Otoscope",
+   "tier": 3,
+   "aliases": [
+    "Ear scope"
+   ]
+  },
+  {
+   "answer": "Tongue depressor",
+   "tier": 3,
+   "aliases": [
+    "Paddle pop stick"
+   ]
+  },
+  {
+   "answer": "Reflex hammer",
+   "tier": 3,
+   "aliases": [
+    "Tendon hammer"
+   ]
+  },
+  {
+   "answer": "Sharps bin",
+   "tier": 3,
+   "aliases": [
+    "Sharps container"
+   ]
+  },
+  {
+   "answer": "Autoclave",
+   "tier": 3
+  },
+  {
+   "answer": "Steriliser",
+   "tier": 3,
+   "aliases": [
+    "Sterilizer"
+   ]
+  },
+  {
+   "answer": "Biohazard bin",
+   "tier": 3,
+   "aliases": [
+    "Yellow bin"
+   ]
+  },
+  {
+   "answer": "Triage",
+   "tier": 3
+  },
+  {
+   "answer": "Triage nurse",
+   "tier": 3
+  },
+  {
+   "answer": "Recovery room",
+   "tier": 3,
+   "aliases": [
+    "Recovery"
+   ]
+  },
+  {
+   "answer": "Chapel",
+   "tier": 3,
+   "aliases": [
+    "Prayer room"
+   ]
+  },
+  {
+   "answer": "Day surgery",
+   "tier": 3
+  },
+  {
+   "answer": "Hoist",
+   "tier": 3,
+   "aliases": [
+    "Patient lift"
+   ]
+  },
+  {
+   "answer": "Pressure mattress",
+   "tier": 3
+  },
+  {
+   "answer": "Bed rails",
+   "tier": 3,
+   "aliases": [
+    "Side rails"
+   ]
+  },
+  {
+   "answer": "Overbed table",
+   "tier": 3
+  },
+  {
+   "answer": "Hospital pass",
+   "tier": 3,
+   "aliases": [
+    "Visitor pass"
+   ]
+  },
+  {
+   "answer": "Medicare card",
+   "tier": 3
+  },
+  {
+   "answer": "Discharge papers",
+   "tier": 3,
+   "aliases": [
+    "Discharge"
+   ]
+  },
+  {
+   "answer": "Stem cells",
+   "tier": 3
+  },
+  {
+   "answer": "Plasma",
+   "tier": 3
+  },
+  {
+   "answer": "Platelets",
+   "tier": 3
+  },
+  {
+   "answer": "Bone marrow",
+   "tier": 3
+  },
+  {
+   "answer": "Sphygmomanometer",
+   "tier": 6,
+   "lore": "The proper name for the cuff and dial that measure your blood pressure. It squeezes your arm while the nurse listens with a stethoscope."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hotel",
+   "aliases": [
+    "School",
+    "Shopping centre"
+   ],
+   "reason": "That is a different building. Name something in a hospital."
+  }
+ ],
+ "section": "Health"
+}

@@ -1,0 +1,1246 @@
+{
+ "id": "finance-energy-companies",
+ "text": "Name an oil, gas or energy company.",
+ "category": "misc",
+ "flavor": "Black gold pumped from under the seabed. The rigs hum all night, and something below hums back.",
+ "rules": "Any real company that drills, refines or sells oil and gas, or makes and sells electricity, past or present.",
+ "answers": [
+  {
+   "answer": "Shell",
+   "aliases": [
+    "Royal Dutch Shell",
+    "Shell plc",
+    "Shel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "BP",
+   "aliases": [
+    "British Petroleum",
+    "Beyond Petroleum",
+    "BP Australia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "ExxonMobil",
+   "aliases": [
+    "Exxon",
+    "Mobil",
+    "Esso",
+    "Exon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chevron",
+   "aliases": [
+    "Caltex",
+    "Texaco",
+    "Chevron Corporation",
+    "Chevron Texaco",
+    "Shevron"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Saudi Aramco",
+   "aliases": [
+    "Aramco",
+    "Saudi Arabian Oil Company",
+    "Saudi Armco"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ampol",
+   "aliases": [
+    "Ampol Limited",
+    "Ampoll"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Woodside",
+   "aliases": [
+    "Woodside Energy",
+    "Woodside Petroleum"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "AGL",
+   "aliases": [
+    "AGL Energy",
+    "Australian Gas Light Company",
+    "Australian Gas Light"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Origin Energy",
+   "aliases": [
+    "Origin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Santos",
+   "aliases": [
+    "Santos Limited",
+    "South Australia Northern Territory Oil Search"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Viva Energy",
+   "aliases": [
+    "Viva"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EnergyAustralia",
+   "aliases": [
+    "TRUenergy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Energy",
+   "tier": 2
+  },
+  {
+   "answer": "Alinta",
+   "aliases": [
+    "Alinta Energy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simply Energy",
+   "tier": 2
+  },
+  {
+   "answer": "Powershop",
+   "tier": 2
+  },
+  {
+   "answer": "Momentum Energy",
+   "tier": 2
+  },
+  {
+   "answer": "Lumo Energy",
+   "aliases": [
+    "Lumo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amber Electric",
+   "aliases": [
+    "Amber"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snowy Hydro",
+   "aliases": [
+    "Snowy Hydro Limited",
+    "Snowy Mountains Hydro-Electric Authority",
+    "Snowy Mountains Authority"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Synergy",
+   "tier": 2
+  },
+  {
+   "answer": "Ausgrid",
+   "tier": 2
+  },
+  {
+   "answer": "Energex",
+   "aliases": [
+    "Ergon Energy",
+    "Energy Queensland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aurora Energy",
+   "aliases": [
+    "Aurora"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "TotalEnergies",
+   "aliases": [
+    "Total",
+    "Total SA"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ConocoPhillips",
+   "aliases": [
+    "Conoco",
+    "Phillips 66"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eni",
+   "aliases": [
+    "Agip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Equinor",
+   "aliases": [
+    "Statoil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petrobras",
+   "aliases": [
+    "Petróleo Brasileiro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gazprom",
+   "aliases": [
+    "Gasprom"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rosneft",
+   "tier": 2
+  },
+  {
+   "answer": "Lukoil",
+   "tier": 3
+  },
+  {
+   "answer": "PetroChina",
+   "aliases": [
+    "China National Petroleum Corporation",
+    "CNPC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sinopec",
+   "aliases": [
+    "China Petroleum and Chemical"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CNOOC",
+   "aliases": [
+    "China National Offshore Oil Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pemex",
+   "aliases": [
+    "Petróleos Mexicanos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Petronas",
+   "tier": 2
+  },
+  {
+   "answer": "ADNOC",
+   "aliases": [
+    "Abu Dhabi National Oil Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kuwait Petroleum",
+   "aliases": [
+    "KPC",
+    "Kuwait Petroleum Corporation",
+    "Q8"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Qatar Energy",
+   "aliases": [
+    "Qatar Petroleum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "National Iranian Oil Company",
+   "aliases": [
+    "NIOC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Repsol",
+   "tier": 2
+  },
+  {
+   "answer": "Occidental",
+   "aliases": [
+    "Occidental Petroleum",
+    "Oxy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marathon",
+   "aliases": [
+    "Marathon Oil",
+    "Marathon Petroleum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valero",
+   "tier": 2
+  },
+  {
+   "answer": "Halliburton",
+   "tier": 2
+  },
+  {
+   "answer": "Schlumberger",
+   "aliases": [
+    "SLB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baker Hughes",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf Oil",
+   "aliases": [
+    "Gulf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Standard Oil",
+   "aliases": [
+    "Standard Oil Company",
+    "Standard Oil Trust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Enron",
+   "tier": 2
+  },
+  {
+   "answer": "Tesla Energy",
+   "aliases": [
+    "Tesla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EDF",
+   "aliases": [
+    "Électricité de France"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "E.ON",
+   "tier": 3
+  },
+  {
+   "answer": "RWE",
+   "tier": 3
+  },
+  {
+   "answer": "Iberdrola",
+   "tier": 3
+  },
+  {
+   "answer": "Enel",
+   "tier": 3
+  },
+  {
+   "answer": "Engie",
+   "aliases": [
+    "GDF Suez"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ørsted",
+   "aliases": [
+    "DONG Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vattenfall",
+   "tier": 3
+  },
+  {
+   "answer": "National Grid",
+   "tier": 3
+  },
+  {
+   "answer": "British Gas",
+   "aliases": [
+    "Centrica"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Octopus Energy",
+   "aliases": [
+    "Octopus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SSE",
+   "aliases": [
+    "Scottish and Southern Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duke Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Exelon",
+   "tier": 3
+  },
+  {
+   "answer": "NextEra Energy",
+   "aliases": [
+    "NextEra",
+    "Florida Power & Light",
+    "FPL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Gas and Electric",
+   "aliases": [
+    "PG&E"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southern Company",
+   "tier": 3
+  },
+  {
+   "answer": "Dominion Energy",
+   "aliases": [
+    "Dominion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consolidated Edison",
+   "aliases": [
+    "Con Edison",
+    "ConEd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tokyo Electric Power Company",
+   "aliases": [
+    "TEPCO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kansai Electric",
+   "aliases": [
+    "KEPCO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "State Grid",
+   "aliases": [
+    "State Grid Corporation of China"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eskom",
+   "tier": 3
+  },
+  {
+   "answer": "Hydro-Québec",
+   "tier": 3
+  },
+  {
+   "answer": "Ontario Power Generation",
+   "aliases": [
+    "OPG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meridian Energy",
+   "aliases": [
+    "Meridian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Contact Energy",
+   "aliases": [
+    "Contact"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genesis Energy",
+   "aliases": [
+    "Genesis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mercury Energy",
+   "aliases": [
+    "Mercury NZ",
+    "Mercury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beach Energy",
+   "aliases": [
+    "Beach Petroleum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karoon",
+   "aliases": [
+    "Karoon Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cooper Energy",
+   "aliases": [
+    "Amplitude Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Strike Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Senex",
+   "aliases": [
+    "Senex Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oil Search",
+   "tier": 3
+  },
+  {
+   "answer": "Inpex",
+   "tier": 3
+  },
+  {
+   "answer": "Japex",
+   "tier": 3
+  },
+  {
+   "answer": "ENEOS",
+   "aliases": [
+    "JX Nippon Oil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Idemitsu",
+   "aliases": [
+    "Idemitsu Kosan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cosmo Oil",
+   "aliases": [
+    "Cosmo Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mitsubishi",
+   "tier": 3
+  },
+  {
+   "answer": "Mitsui",
+   "tier": 3
+  },
+  {
+   "answer": "Marubeni",
+   "tier": 3
+  },
+  {
+   "answer": "Pertamina",
+   "tier": 3
+  },
+  {
+   "answer": "PTT",
+   "aliases": [
+    "PTT Public Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indian Oil",
+   "aliases": [
+    "Indian Oil Corporation",
+    "IOCL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "ONGC",
+   "aliases": [
+    "Oil and Natural Gas Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reliance Industries",
+   "aliases": [
+    "Reliance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bharat Petroleum",
+   "aliases": [
+    "BPCL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hindustan Petroleum",
+   "aliases": [
+    "HPCL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adani Green",
+   "aliases": [
+    "Adani Power",
+    "Adani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tata Power",
+   "tier": 3
+  },
+  {
+   "answer": "OMV",
+   "tier": 3
+  },
+  {
+   "answer": "MOL",
+   "aliases": [
+    "MOL Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PKN Orlen",
+   "aliases": [
+    "Orlen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neste",
+   "tier": 3
+  },
+  {
+   "answer": "Galp",
+   "aliases": [
+    "Galp Energia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wintershall",
+   "aliases": [
+    "Wintershall Dea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harbour Energy",
+   "aliases": [
+    "Premier Oil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tullow Oil",
+   "aliases": [
+    "Tullow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cairn Energy",
+   "aliases": [
+    "Capricorn Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lundin",
+   "aliases": [
+    "Lundin Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aker BP",
+   "aliases": [
+    "Aker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vår Energi",
+   "tier": 3
+  },
+  {
+   "answer": "Maersk Oil",
+   "tier": 3
+  },
+  {
+   "answer": "Sonatrach",
+   "tier": 3
+  },
+  {
+   "answer": "Sonangol",
+   "tier": 3
+  },
+  {
+   "answer": "NNPC",
+   "aliases": [
+    "Nigerian National Petroleum Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Libyan National Oil Corporation",
+   "aliases": [
+    "NOC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PDVSA",
+   "aliases": [
+    "Petróleos de Venezuela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ecopetrol",
+   "tier": 3
+  },
+  {
+   "answer": "YPF",
+   "tier": 3
+  },
+  {
+   "answer": "Petroperu",
+   "tier": 3
+  },
+  {
+   "answer": "Suncor",
+   "aliases": [
+    "Suncor Energy",
+    "Petro-Canada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Imperial Oil",
+   "tier": 3
+  },
+  {
+   "answer": "Canadian Natural Resources",
+   "aliases": [
+    "CNRL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cenovus",
+   "aliases": [
+    "Husky Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enbridge",
+   "tier": 3
+  },
+  {
+   "answer": "TC Energy",
+   "aliases": [
+    "TransCanada"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kinder Morgan",
+   "tier": 3
+  },
+  {
+   "answer": "Williams Companies",
+   "aliases": [
+    "Williams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cheniere",
+   "aliases": [
+    "Cheniere Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "EOG Resources",
+   "aliases": [
+    "EOG"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pioneer Natural Resources",
+   "aliases": [
+    "Pioneer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devon Energy",
+   "aliases": [
+    "Devon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hess",
+   "aliases": [
+    "Hess Corporation",
+    "Amerada Hess"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diamondback Energy",
+   "aliases": [
+    "Diamondback"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chesapeake Energy",
+   "aliases": [
+    "Chesapeake",
+    "Expand Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Apache",
+   "aliases": [
+    "APA Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anadarko",
+   "tier": 3
+  },
+  {
+   "answer": "Sunoco",
+   "tier": 3
+  },
+  {
+   "answer": "Citgo",
+   "tier": 3
+  },
+  {
+   "answer": "Getty Oil",
+   "tier": 3
+  },
+  {
+   "answer": "Sinclair Oil",
+   "aliases": [
+    "Sinclair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amoco",
+   "tier": 3
+  },
+  {
+   "answer": "Arco",
+   "aliases": [
+    "Atlantic Richfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phillips Petroleum",
+   "tier": 3
+  },
+  {
+   "answer": "Unocal",
+   "aliases": [
+    "Union Oil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burmah Oil",
+   "aliases": [
+    "Burmah-Castrol",
+    "Castrol"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petrofina",
+   "aliases": [
+    "Fina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elf Aquitaine",
+   "aliases": [
+    "Elf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transocean",
+   "tier": 3
+  },
+  {
+   "answer": "Weatherford",
+   "tier": 3
+  },
+  {
+   "answer": "Saipem",
+   "tier": 3
+  },
+  {
+   "answer": "TechnipFMC",
+   "aliases": [
+    "Technip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wood",
+   "aliases": [
+    "John Wood Group",
+    "Wood Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vestas",
+   "tier": 3
+  },
+  {
+   "answer": "Siemens Gamesa",
+   "aliases": [
+    "Siemens Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brookfield Renewable",
+   "aliases": [
+    "Brookfield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neoen",
+   "tier": 3
+  },
+  {
+   "answer": "Tilt Renewables",
+   "tier": 3
+  },
+  {
+   "answer": "Squadron Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Fortescue Future Industries",
+   "aliases": [
+    "Fortescue Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CS Energy",
+   "aliases": [
+    "Stanwell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delta Electricity",
+   "tier": 3
+  },
+  {
+   "answer": "Jemena",
+   "tier": 3
+  },
+  {
+   "answer": "Ausnet",
+   "aliases": [
+    "AusNet Services"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Transgrid",
+   "tier": 3
+  },
+  {
+   "answer": "Powerlink",
+   "tier": 3
+  },
+  {
+   "answer": "Western Power",
+   "tier": 3
+  },
+  {
+   "answer": "Horizon Power",
+   "tier": 3
+  },
+  {
+   "answer": "Hydro Tasmania",
+   "tier": 3
+  },
+  {
+   "answer": "Endeavour Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Essential Energy",
+   "tier": 3
+  },
+  {
+   "answer": "SA Power Networks",
+   "tier": 3
+  },
+  {
+   "answer": "CitiPower",
+   "aliases": [
+    "Powercor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "United Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Evoenergy",
+   "aliases": [
+    "ActewAGL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacana Energy",
+   "aliases": [
+    "Power and Water Corporation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Globird",
+   "aliases": [
+    "GloBird Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumo",
+   "aliases": [
+    "Sumo Power"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dodo",
+   "aliases": [
+    "Dodo Power and Gas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kogan Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Ovo Energy",
+   "aliases": [
+    "OVO"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tango Energy",
+   "tier": 3
+  },
+  {
+   "answer": "1st Energy",
+   "aliases": [
+    "First Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diamond Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Enova Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Mojo Power",
+   "tier": 3
+  },
+  {
+   "answer": "Elysian Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Shell Energy",
+   "aliases": [
+    "ERM Power"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vector",
+   "tier": 3
+  },
+  {
+   "answer": "Trustpower",
+   "aliases": [
+    "Manawa Energy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nova Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Electric Kiwi",
+   "tier": 3
+  },
+  {
+   "answer": "Pulse Energy",
+   "tier": 3
+  },
+  {
+   "answer": "Bass Strait Oil Company",
+   "tier": 4
+  },
+  {
+   "answer": "Naftogaz",
+   "tier": 4
+  },
+  {
+   "answer": "KazMunayGas",
+   "tier": 4
+  },
+  {
+   "answer": "SOCAR",
+   "aliases": [
+    "State Oil Company of Azerbaijan"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Turkmengaz",
+   "tier": 4
+  },
+  {
+   "answer": "Qatargas",
+   "tier": 4
+  },
+  {
+   "answer": "Anglo-Persian Oil Company",
+   "tier": 6,
+   "lore": "BP began in 1909 as the Anglo-Persian Oil Company, after oil was struck in Persia (Iran) the year before at Masjed Soleyman."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Petrol",
+   "aliases": [
+    "Diesel",
+    "Gas",
+    "Oil"
+   ],
+   "reason": "those are the fuels, not the companies"
+  },
+  {
+   "answer": "7-Eleven",
+   "aliases": [
+    "Coles Express"
+   ],
+   "reason": "they run servos, but buy fuel from the big energy companies"
+  }
+ ],
+ "section": "Companies"
+}

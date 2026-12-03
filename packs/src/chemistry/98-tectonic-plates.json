@@ -1,0 +1,493 @@
+{
+ "id": "chemistry-tectonic-plates",
+ "text": "Name a tectonic plate.",
+ "category": "science",
+ "flavor": "The seafloor creeps a few centimetres a year. Where it slides under, the deep swallows it whole.",
+ "rules": "Any major, minor or micro tectonic plate, today or in the geological past. \"Plate\" is optional.",
+ "answers": [
+  {
+   "answer": "Pacific Plate",
+   "aliases": [
+    "Pacific"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "North American Plate",
+   "aliases": [
+    "North American",
+    "North America Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eurasian Plate",
+   "aliases": [
+    "Eurasian",
+    "Eurasia Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "African Plate",
+   "aliases": [
+    "African",
+    "Africa Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Indo-Australian Plate",
+   "aliases": [
+    "Indo-Australian",
+    "Australian-Indian Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Australian Plate",
+   "aliases": [
+    "Australian",
+    "Australia Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antarctic Plate",
+   "aliases": [
+    "Antarctic",
+    "Antarctica Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "South American Plate",
+   "aliases": [
+    "South American",
+    "South America Plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Indian Plate",
+   "aliases": [
+    "Indian",
+    "India Plate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nazca Plate",
+   "aliases": [
+    "Nazca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Philippine Sea Plate",
+   "aliases": [
+    "Philippine Plate",
+    "Philippine Sea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arabian Plate",
+   "aliases": [
+    "Arabian",
+    "Arabia Plate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caribbean Plate",
+   "aliases": [
+    "Caribbean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cocos Plate",
+   "aliases": [
+    "Cocos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juan de Fuca Plate",
+   "aliases": [
+    "Juan de Fuca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scotia Plate",
+   "aliases": [
+    "Scotia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Somali Plate",
+   "aliases": [
+    "Somalian Plate",
+    "Somali"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nubian Plate",
+   "aliases": [
+    "Nubia Plate",
+    "Nubian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anatolian Plate",
+   "aliases": [
+    "Anatolian",
+    "Turkish Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aegean Sea Plate",
+   "aliases": [
+    "Aegean Plate",
+    "Hellenic Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adriatic Plate",
+   "aliases": [
+    "Apulian Plate",
+    "Adria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iranian Plate",
+   "aliases": [
+    "Iran Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Okhotsk Plate",
+   "aliases": [
+    "Sea of Okhotsk Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amurian Plate",
+   "aliases": [
+    "Amur Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yangtze Plate",
+   "aliases": [
+    "South China Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunda Plate",
+   "aliases": [
+    "Sundaland Plate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burma Plate",
+   "aliases": [
+    "Burma Microplate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Caroline Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Mariana Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Bismarck Plate",
+   "aliases": [
+    "North Bismarck Plate",
+    "South Bismarck Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Solomon Sea Plate",
+   "aliases": [
+    "Solomon Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Woodlark Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Kermadec Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Tonga Plate",
+   "tier": 4
+  },
+  {
+   "answer": "New Hebrides Plate",
+   "aliases": [
+    "Vanuatu Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rivera Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Gorda Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Explorer Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Panama Plate",
+   "tier": 4
+  },
+  {
+   "answer": "North Andes Plate",
+   "aliases": [
+    "North Andean Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Altiplano Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Easter Plate",
+   "aliases": [
+    "Easter Microplate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Juan Fernández Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Galápagos Microplate",
+   "aliases": [
+    "Galapagos Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "South Sandwich Plate",
+   "aliases": [
+    "Sandwich Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shetland Plate",
+   "aliases": [
+    "South Shetland Plate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Okinawa Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Molucca Sea Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Banda Sea Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Timor Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Bird's Head Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Maoke Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Manus Plate",
+   "aliases": [
+    "Manus Microplate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Futuna Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Niuafo'ou Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Balmoral Reef Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Conway Reef Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Capricorn Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Sinai Plate",
+   "aliases": [
+    "Sinai Microplate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Plate",
+   "aliases": [
+    "Victoria Microplate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rovuma Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Lwandle Plate",
+   "tier": 4
+  },
+  {
+   "answer": "Danakil Plate",
+   "aliases": [
+    "Danakil Microplate"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kula Plate",
+   "tier": 5
+  },
+  {
+   "answer": "Izanagi Plate",
+   "tier": 5
+  },
+  {
+   "answer": "Phoenix Plate",
+   "aliases": [
+    "Aluk Plate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cimmerian Plate",
+   "aliases": [
+    "Cimmeria"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Avalonia",
+   "tier": 5
+  },
+  {
+   "answer": "Baltica",
+   "tier": 5
+  },
+  {
+   "answer": "Laurentia",
+   "tier": 5
+  },
+  {
+   "answer": "Siberia Plate",
+   "aliases": [
+    "Siberian Plate",
+    "Angaraland"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Farallon Plate",
+   "aliases": [
+    "Farallon"
+   ],
+   "tier": 6,
+   "lore": "A huge ancient plate that slid beneath North America for over 100 million years. Its leftovers include the Juan de Fuca, Cocos and Nazca plates."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ring of Fire",
+   "aliases": [
+    "Pacific Ring of Fire"
+   ],
+   "reason": "A ring of volcanoes around the Pacific, not a plate."
+  },
+  {
+   "answer": "Pangaea",
+   "aliases": [
+    "Pangea",
+    "Gondwana",
+    "Gondwanaland",
+    "Laurasia",
+    "Rodinia"
+   ],
+   "reason": "A supercontinent, made of many plates. Which plate?"
+  },
+  {
+   "answer": "San Andreas Fault",
+   "aliases": [
+    "Alpine Fault",
+    "Great Rift Valley",
+    "East African Rift",
+    "Mid-Atlantic Ridge"
+   ],
+   "reason": "A fault, rift or ridge where plates meet, not a plate itself."
+  },
+  {
+   "answer": "Crust",
+   "aliases": [
+    "Mantle",
+    "Core",
+    "Lithosphere",
+    "Continental plate",
+    "Oceanic plate"
+   ],
+   "reason": "A layer or a kind of plate. Which plate?"
+  },
+  {
+   "answer": "Atlantic Plate",
+   "aliases": [
+    "Atlantic"
+   ],
+   "reason": "The Atlantic floor is split between the American, Eurasian and African plates. There is no Atlantic plate."
+  }
+ ],
+ "section": "Physical science"
+}

@@ -1,0 +1,645 @@
+{
+ "id": "economics-baby-costs",
+ "text": "Name something you have to buy for a new baby.",
+ "category": "misc",
+ "flavor": "Tiny socks, tiny bottles, a very big bill. Something small cries in the deep, and it wants feeding.",
+ "rules": "Anything parents pay for when a baby arrives, from nappies and bottles to prams, cots and care.",
+ "answers": [
+  {
+   "answer": "Nappies",
+   "aliases": [
+    "Nappy",
+    "Diapers",
+    "Diaper",
+    "Napkins",
+    "Nappys",
+    "Napies",
+    "Disposable nappies",
+    "Cloth nappies",
+    "Modern cloth nappies",
+    "Pull-ups"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pram",
+   "aliases": [
+    "Stroller",
+    "Pushchair",
+    "Buggy",
+    "Prams",
+    "Strolla",
+    "Baby pram"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cot",
+   "aliases": [
+    "Crib",
+    "Bassinet",
+    "Cradle",
+    "Baby bed",
+    "Moses basket",
+    "Cott",
+    "Bassinette"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Car seat",
+   "aliases": [
+    "Baby seat",
+    "Capsule",
+    "Baby capsule",
+    "Booster seat",
+    "Baby car seat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clothes",
+   "aliases": [
+    "Baby clothes",
+    "Onesie",
+    "Onesies",
+    "Bodysuit",
+    "Romper",
+    "Jumpsuit",
+    "Socks",
+    "Booties",
+    "Beanie",
+    "Bonnet",
+    "Mittens",
+    "Singlet",
+    "Wondersuit",
+    "Onesy",
+    "Onsie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bottles",
+   "aliases": [
+    "Bottle",
+    "Baby bottle",
+    "Baby bottles",
+    "Teats",
+    "Bottel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Formula",
+   "aliases": [
+    "Baby formula",
+    "Milk formula",
+    "Infant formula",
+    "Formular",
+    "Milk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dummy",
+   "aliases": [
+    "Dummies",
+    "Pacifier",
+    "Soother",
+    "Binky",
+    "Dummie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wipes",
+   "aliases": [
+    "Baby wipes",
+    "Wet wipes",
+    "Wipe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Change table",
+   "aliases": [
+    "Changing table",
+    "Change mat",
+    "Changing mat",
+    "Nappy change table"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "High chair",
+   "aliases": [
+    "Feeding chair",
+    "Booster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby food",
+   "aliases": [
+    "Puree",
+    "Purees",
+    "Rice cereal",
+    "Pouches",
+    "Food pouches",
+    "Squeeze pouches",
+    "Jars of baby food"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bibs",
+   "aliases": [
+    "Bib",
+    "Burp cloths",
+    "Burp cloth",
+    "Spit cloths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blankets",
+   "aliases": [
+    "Blanket",
+    "Swaddle",
+    "Swaddles",
+    "Wraps",
+    "Wrap",
+    "Muslins",
+    "Muslin wraps",
+    "Sleeping bag",
+    "Baby sleeping bag",
+    "Sleep sack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toys",
+   "aliases": [
+    "Rattle",
+    "Rattles",
+    "Teddy",
+    "Soft toys",
+    "Teething toys",
+    "Teether",
+    "Teething ring",
+    "Play mat",
+    "Activity gym",
+    "Mobile",
+    "Baby gym"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bath",
+   "aliases": [
+    "Baby bath",
+    "Bath tub",
+    "Bath seat",
+    "Baby shampoo",
+    "Baby wash",
+    "Hooded towel",
+    "Bath toys",
+    "Bath thermometer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nappy bag",
+   "aliases": [
+    "Baby bag",
+    "Diaper bag",
+    "Changing bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby carrier",
+   "aliases": [
+    "Carrier",
+    "Sling",
+    "Ergobaby",
+    "Baby wrap",
+    "Baby Bjorn",
+    "Front pack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby monitor",
+   "aliases": [
+    "Monitor",
+    "Video monitor",
+    "Baby cam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breast pump",
+   "aliases": [
+    "Pump",
+    "Milk storage bags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steriliser",
+   "aliases": [
+    "Sterilizer",
+    "Bottle steriliser",
+    "Bottle warmer",
+    "Bottle brush",
+    "Bottle drying rack"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nappy rash cream",
+   "aliases": [
+    "Bum cream",
+    "Sudocrem",
+    "Bepanthen",
+    "Zinc cream",
+    "Barrier cream",
+    "Baby lotion",
+    "Moisturiser",
+    "Baby oil",
+    "Baby powder",
+    "Talc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Panadol",
+    "Baby Panadol",
+    "Nurofen",
+    "Thermometer",
+    "Teething gel",
+    "Saline drops",
+    "Nasal aspirator",
+    "Snot sucker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doctor",
+   "aliases": [
+    "Paediatrician",
+    "Pediatrician",
+    "GP",
+    "Maternal health nurse",
+    "Hospital",
+    "Hospital bills",
+    "Obstetrician",
+    "Midwife",
+    "Birth costs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Childcare",
+   "aliases": [
+    "Day care",
+    "Nanny",
+    "Babysitter",
+    "Family day care",
+    "Creche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bouncer",
+   "aliases": [
+    "Rocker",
+    "Baby bouncer",
+    "Swing",
+    "Baby swing",
+    "Rocking chair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Playpen",
+   "aliases": [
+    "Play yard",
+    "Portacot",
+    "Travel cot",
+    "Pack and play"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Safety gates",
+   "aliases": [
+    "Baby gate",
+    "Stair gate",
+    "Socket covers",
+    "Cupboard locks",
+    "Safety locks",
+    "Corner guards",
+    "Baby proofing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nursery",
+   "aliases": [
+    "Nursery furniture",
+    "Chest of drawers",
+    "Dresser",
+    "Wardrobe",
+    "Night light",
+    "Lamp",
+    "Blackout blinds",
+    "Curtains"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sheets",
+   "aliases": [
+    "Cot sheets",
+    "Mattress",
+    "Cot mattress",
+    "Mattress protector",
+    "Waterproof sheet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laundry",
+   "aliases": [
+    "Washing powder",
+    "Baby laundry liquid",
+    "Nappy bucket",
+    "Napisan",
+    "Laundry basket",
+    "Washing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shoes",
+   "aliases": [
+    "Baby shoes",
+    "First shoes",
+    "Pre-walkers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walker",
+   "aliases": [
+    "Baby walker",
+    "Jolly jumper",
+    "Jumperoo",
+    "Activity centre",
+    "Exersaucer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Books",
+   "aliases": [
+    "Board books",
+    "Baby books",
+    "Cloth books",
+    "Bath books"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photos",
+   "aliases": [
+    "Newborn photos",
+    "Photographer",
+    "Baby photoshoot",
+    "Baby album",
+    "Baby book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bigger car",
+   "aliases": [
+    "New car",
+    "Bigger house",
+    "Bigger home",
+    "Extra bedroom",
+    "Renovation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sippy cup",
+   "aliases": [
+    "Sippy cups",
+    "Spoons",
+    "Baby spoons",
+    "Baby bowls",
+    "Plates",
+    "Feeding set",
+    "Suction bowl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hats",
+   "aliases": [
+    "Sun hat",
+    "Sunscreen",
+    "Baby sunscreen",
+    "Pram shade",
+    "Sunshade",
+    "Pram cover",
+    "Mosquito net"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rain cover",
+   "aliases": [
+    "Pram liner",
+    "Footmuff",
+    "Pram blanket",
+    "Pram toys",
+    "Pram clips",
+    "Pram hooks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Breastfeeding pillow",
+   "aliases": [
+    "Feeding pillow",
+    "Nursing pillow",
+    "Nursing bra",
+    "Nipple cream",
+    "Breast pads",
+    "Nursing chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Swim nappies",
+   "aliases": [
+    "Swimming lessons",
+    "Baby swim class",
+    "Rash suit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baby classes",
+   "aliases": [
+    "Music classes",
+    "Mothers group",
+    "Playgroup",
+    "Baby gym classes",
+    "Gymbaroo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hearing test",
+   "aliases": [
+    "Vaccinations",
+    "Immunisations",
+    "Check-ups",
+    "Blue book"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christening",
+   "aliases": [
+    "Baptism",
+    "Naming day",
+    "Naming ceremony",
+    "Christening gown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baby shower",
+   "aliases": [
+    "Gender reveal",
+    "Push present",
+    "Birth announcement",
+    "Thank-you cards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pregnancy test",
+   "aliases": [
+    "Ultrasound",
+    "Scans",
+    "Maternity clothes",
+    "Antenatal classes",
+    "Birth classes",
+    "Prenatal vitamins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Life insurance",
+   "aliases": [
+    "Health insurance",
+    "Savings account",
+    "Education fund",
+    "Baby bonds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Time off work",
+   "aliases": [
+    "Parental leave",
+    "Maternity leave",
+    "Paternity leave",
+    "Lost wages"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "White noise machine",
+   "aliases": [
+    "White noise",
+    "Sleep aid",
+    "Sleep consultant",
+    "Sleep school"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nail clippers",
+   "aliases": [
+    "Baby nail scissors",
+    "Nail file",
+    "Hairbrush",
+    "Comb",
+    "Grooming kit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bumbo",
+   "aliases": [
+    "Floor seat",
+    "Baby seat chair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bottle prep machine",
+   "aliases": [
+    "Formula maker",
+    "Tommee Tippee Perfect Prep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cot mobile",
+   "aliases": [
+    "Musical mobile",
+    "Night projector"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hand-me-downs",
+   "aliases": [
+    "Second-hand gear",
+    "Op shop clothes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Layette",
+   "tier": 6,
+   "lore": "A layette is a full set of clothes, bedding and supplies bought for a newborn. The word comes from the old French laie, meaning a drawer or box."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Baby",
+   "aliases": [
+    "Love",
+    "Sleep"
+   ],
+   "reason": "you can't buy any of those (especially sleep)"
+  },
+  {
+   "answer": "Stork",
+   "reason": "storks don't really deliver babies, and they don't send a bill"
+  }
+ ],
+ "section": "Everyday economics"
+}

@@ -1,0 +1,791 @@
+{
+ "id": "statistics-things-at-a-sports-day",
+ "text": "Name something you see at a school sports day or athletics carnival.",
+ "category": "sport",
+ "flavor": "A whistle blows on a sunken oval. The egg-and-spoon race has been going for a hundred years.",
+ "rules": "Anything from a school sports day, athletics carnival or swimming carnival: races, events, gear, people or prizes.",
+ "answers": [
+  {
+   "answer": "Running race",
+   "aliases": [
+    "Race",
+    "Races",
+    "Running",
+    "Sprint",
+    "Sprints",
+    "100 metres",
+    "100m",
+    "200m",
+    "400m",
+    "800m"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Egg and spoon race",
+   "aliases": [
+    "Egg and spoon",
+    "Egg n spoon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sack race",
+   "aliases": [
+    "Sack races",
+    "Potato sack race",
+    "Hessian sack"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Three-legged race",
+   "aliases": [
+    "Three-legged"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ribbons",
+   "aliases": [
+    "Ribbon",
+    "First place ribbon",
+    "Place ribbons",
+    "Blue ribbon",
+    "Red ribbon",
+    "Ribbins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Relay",
+   "aliases": [
+    "Relays",
+    "Relay race",
+    "Baton",
+    "Relay baton"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tug of war",
+   "aliases": [
+    "Tug o war"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Long jump",
+   "aliases": [
+    "Sandpit",
+    "Long jump pit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "High jump",
+   "aliases": [
+    "High jump mat",
+    "High jump bar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Finish line",
+   "aliases": [
+    "Finishing line",
+    "Finish tape",
+    "Tape"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Medals",
+   "aliases": [
+    "Medal",
+    "Trophy",
+    "Trophies",
+    "Certificate",
+    "Certificates",
+    "Award",
+    "Awards",
+    "Champion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age champion",
+   "aliases": [
+    "Champion of the day",
+    "Sports champion",
+    "Overall champion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "House colours",
+   "aliases": [
+    "Houses",
+    "House",
+    "Sports houses",
+    "Teams",
+    "Team colours",
+    "Face paint",
+    "Zinc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cheering",
+   "aliases": [
+    "Cheers",
+    "War cry",
+    "War cries",
+    "Chants",
+    "Chanting",
+    "Banners",
+    "Pom poms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whistle",
+   "aliases": [
+    "Starting whistle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starter's gun",
+   "aliases": [
+    "Starting gun",
+    "Starting pistol",
+    "Clapper",
+    "Ready set go",
+    "On your marks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teachers",
+   "aliases": [
+    "Teacher",
+    "PE teacher",
+    "Sport teacher",
+    "Principal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parents",
+   "aliases": [
+    "Mums",
+    "Dads",
+    "Grandparents",
+    "Families"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Judges",
+   "aliases": [
+    "Timekeepers",
+    "Officials",
+    "Recorders",
+    "Clipboards",
+    "Clipboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stopwatch",
+   "aliases": [
+    "Timer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lanes",
+   "aliases": [
+    "Lane",
+    "Running lanes",
+    "Chalk lines",
+    "Lines",
+    "Line markings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oval",
+   "aliases": [
+    "Field",
+    "Track",
+    "Grass",
+    "Running track",
+    "School oval",
+    "Athletics track"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hurdles",
+   "aliases": [
+    "Hurdle",
+    "Mini hurdles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shot put",
+   "aliases": [
+    "Shot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Discus",
+   "aliases": [
+    "Discuss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Javelin",
+   "aliases": [
+    "Turbo javelin",
+    "Vortex",
+    "Vortex howler",
+    "Foam javelin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triple jump",
+   "aliases": [
+    "Hop step and jump"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cross country",
+   "aliases": [
+    "Fun run",
+    "Colour run"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obstacle course",
+   "aliases": [
+    "Obstacles",
+    "Tunnel",
+    "Hoops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow race",
+   "aliases": [
+    "Wheelbarrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Over and under",
+   "aliases": [
+    "Over-under",
+    "Tunnel ball",
+    "Leader ball",
+    "Captain ball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water relay",
+   "aliases": [
+    "Sponge relay",
+    "Bucket relay",
+    "Water balloon toss",
+    "Water balloons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beanbag",
+   "aliases": [
+    "Bean bags",
+    "Bean bag toss",
+    "Beanbag race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hula hoop",
+   "aliases": [
+    "Hula hoops",
+    "Hoop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skipping",
+   "aliases": [
+    "Skipping rope",
+    "Jump rope",
+    "Skipping race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dizzy bat",
+   "aliases": [
+    "Dizzy stick",
+    "Spin around"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Space hopper",
+   "aliases": [
+    "Space hoppers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cones",
+   "aliases": [
+    "Witches' hats",
+    "Markers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flags",
+   "aliases": [
+    "Flag",
+    "Bunting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tents",
+   "aliases": [
+    "Marquee",
+    "Gazebo",
+    "Shade tent",
+    "Shade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
+   "aliases": [
+    "Sunblock",
+    "Suncream",
+    "Sunnies",
+    "Hats",
+    "Hat",
+    "Bucket hat",
+    "Sun hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water bottle",
+   "aliases": [
+    "Water bottles",
+    "Drink bottle",
+    "Drinks",
+    "Water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice blocks",
+   "aliases": [
+    "Icy poles",
+    "Ice block",
+    "Icy pole",
+    "Zooper Doopers",
+    "Zooper dooper",
+    "Sundae"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sausage sizzle",
+   "aliases": [
+    "Sausages",
+    "Sausage",
+    "Snags",
+    "BBQ",
+    "Barbecue",
+    "Sausage in bread"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canteen",
+   "aliases": [
+    "Tuck shop",
+    "Food stall",
+    "Bake sale",
+    "Cupcakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oranges",
+   "aliases": [
+    "Orange slices",
+    "Fruit",
+    "Bananas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lunch",
+   "aliases": [
+    "Picnic",
+    "Picnic rug",
+    "Blanket",
+    "Chairs",
+    "Camp chairs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Uniform",
+   "aliases": [
+    "Sports uniform",
+    "House shirt",
+    "House t-shirt",
+    "Coloured shirt",
+    "Sports shirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Runners",
+   "aliases": [
+    "Sneakers",
+    "Sports shoes",
+    "Shoes",
+    "Spikes",
+    "Bare feet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Results",
+   "aliases": [
+    "Scoreboard",
+    "Points",
+    "Tally",
+    "Score"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microphone",
+   "aliases": [
+    "Loudspeaker",
+    "Megaphone",
+    "PA system",
+    "Announcer",
+    "Announcements"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First aid",
+   "aliases": [
+    "First aid tent",
+    "Ice pack",
+    "Band-aids",
+    "Nurse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tears",
+   "aliases": [
+    "Crying",
+    "Grazed knee",
+    "Grazes",
+    "Scraped knee",
+    "Falling over"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Winner",
+   "aliases": [
+    "Winners",
+    "First place",
+    "Second place",
+    "Third place",
+    "1st",
+    "2nd",
+    "3rd"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Podium",
+   "aliases": [
+    "Dais",
+    "Medal stand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photos",
+   "aliases": [
+    "Camera",
+    "Photographer",
+    "Phones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rain",
+   "aliases": [
+    "Rain delay",
+    "Sun",
+    "Hot day",
+    "Heatwave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swimming carnival",
+   "aliases": [
+    "Pool",
+    "Swimming pool",
+    "Swimming race",
+    "Freestyle",
+    "Backstroke",
+    "Breaststroke",
+    "Butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Novelty events",
+   "aliases": [
+    "Novelty race",
+    "Fun events",
+    "Dress up race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teacher's race",
+   "aliases": [
+    "Parents' race",
+    "Mums and dads race"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rotations",
+   "aliases": [
+    "Stations",
+    "Rotation",
+    "Activity stations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marshalling area",
+   "aliases": [
+    "Marshalling",
+    "Marshals",
+    "Lining up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Age groups",
+   "aliases": [
+    "Age group",
+    "8 years",
+    "Under 10s",
+    "Year groups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heats",
+   "aliases": [
+    "Heat",
+    "Final",
+    "Finals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "District carnival",
+   "aliases": [
+    "Zone carnival",
+    "Regional",
+    "State carnival"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Measuring tape",
+   "aliases": [
+    "Tape measure",
+    "Rake",
+    "Raking the sand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mascot",
+   "aliases": [
+    "Mascots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Speaker",
+    "Speakers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports captain",
+   "aliases": [
+    "House captain",
+    "Captains"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossbar",
+   "aliases": [
+    "High jump stand",
+    "Standards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scissor kick",
+   "aliases": [
+    "Scissors jump"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Take-off board",
+   "aliases": [
+    "Foul line",
+    "Foul"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shot circle",
+   "aliases": [
+    "Throwing circle",
+    "Sector lines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baton change",
+   "aliases": [
+    "Changeover zone",
+    "Handover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "False start",
+   "tier": 3
+  },
+  {
+   "answer": "Photo finish",
+   "tier": 3
+  },
+  {
+   "answer": "Personal best",
+   "aliases": [
+    "PB"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Record",
+   "aliases": [
+    "School record",
+    "Records"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honour board",
+   "tier": 3
+  },
+  {
+   "answer": "Spirit award",
+   "aliases": [
+    "Sportsmanship award",
+    "House spirit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lap",
+   "aliases": [
+    "Laps",
+    "Lap of the oval"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Duck walk race",
+   "aliases": [
+    "Crab walk",
+    "Crab race"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Leapfrog",
+   "tier": 3
+  },
+  {
+   "answer": "Piggyback race",
+   "tier": 3
+  },
+  {
+   "answer": "Frisbee",
+   "aliases": [
+    "Frisbee throw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fosbury flop",
+   "tier": 6,
+   "lore": "The backwards high-jump style Dick Fosbury used to win 1968 Olympic gold; before soft landing mats, jumpers had to land feet first."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Exams",
+   "aliases": [
+    "Homework",
+    "Spelling test"
+   ],
+   "reason": "That's a normal school day, not sports day."
+  }
+ ],
+ "section": "Stats in life"
+}

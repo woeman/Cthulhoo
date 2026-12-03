@@ -1,0 +1,767 @@
+{
+ "id": "marketing-bicycle-brands",
+ "text": "Name a brand of bicycle.",
+ "category": "misc",
+ "flavor": "A bell rings once on the seabed. Two wheels, no rider, still pedalling slowly toward the trench.",
+ "rules": "Any company or brand that makes or made complete bicycles, including BMX, e-bikes and kids' bikes, past or present.",
+ "answers": [
+  {
+   "answer": "Trek",
+   "aliases": [
+    "Treck",
+    "Trek Bikes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Giant",
+   "aliases": [
+    "Giant Bicycles",
+    "Giant Bikes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Specialized",
+   "aliases": [
+    "Specialised",
+    "Specialized Bikes",
+    "Specialzed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cannondale",
+   "aliases": [
+    "Canondale",
+    "Cannondal"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Malvern Star",
+   "aliases": [
+    "Malvern",
+    "Malvern Stars",
+    "Malven Star"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mongoose",
+   "aliases": [
+    "Mongoose Bikes"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Huffy",
+   "aliases": [
+    "Huffie"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Schwinn",
+   "aliases": [
+    "Schwin",
+    "Shwinn"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raleigh",
+   "aliases": [
+    "Raleigh Bikes",
+    "Raleigh Chopper",
+    "Rally"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scott",
+   "aliases": [
+    "Scott Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Merida",
+   "tier": 2
+  },
+  {
+   "answer": "Bianchi",
+   "aliases": [
+    "Bianchii"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pinarello",
+   "aliases": [
+    "Pinerello"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colnago",
+   "tier": 2
+  },
+  {
+   "answer": "Cervélo",
+   "tier": 2
+  },
+  {
+   "answer": "BMC",
+   "tier": 2
+  },
+  {
+   "answer": "Canyon",
+   "aliases": [
+    "Canyon Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orbea",
+   "tier": 2
+  },
+  {
+   "answer": "Santa Cruz",
+   "aliases": [
+    "Santa Cruz Bicycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GT",
+   "aliases": [
+    "GT Bicycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kona",
+   "tier": 2
+  },
+  {
+   "answer": "Marin",
+   "aliases": [
+    "Marin Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Felt",
+   "tier": 2
+  },
+  {
+   "answer": "Fuji",
+   "aliases": [
+    "Fuji Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cube",
+   "aliases": [
+    "Cube Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Focus",
+   "aliases": [
+    "Focus Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ridley",
+   "tier": 2
+  },
+  {
+   "answer": "Look",
+   "tier": 2
+  },
+  {
+   "answer": "Lapierre",
+   "tier": 2
+  },
+  {
+   "answer": "Brompton",
+   "tier": 2
+  },
+  {
+   "answer": "Dahon",
+   "tier": 2
+  },
+  {
+   "answer": "Tern",
+   "tier": 2
+  },
+  {
+   "answer": "Avanti",
+   "aliases": [
+    "Avanti Plus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Apollo",
+   "aliases": [
+    "Apollo Bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reid",
+   "aliases": [
+    "Reid Cycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Repco",
+   "aliases": [
+    "Repco bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diamondback",
+   "tier": 2
+  },
+  {
+   "answer": "Haro",
+   "tier": 2
+  },
+  {
+   "answer": "Redline",
+   "tier": 2
+  },
+  {
+   "answer": "Kuwahara",
+   "tier": 2
+  },
+  {
+   "answer": "Peugeot",
+   "tier": 2
+  },
+  {
+   "answer": "Liv",
+   "aliases": [
+    "Liv Cycling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polygon",
+   "tier": 2
+  },
+  {
+   "answer": "Norco",
+   "tier": 2
+  },
+  {
+   "answer": "Rocky Mountain",
+   "tier": 2
+  },
+  {
+   "answer": "Yeti",
+   "aliases": [
+    "Yeti Cycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pivot",
+   "aliases": [
+    "Pivot Cycles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ibis",
+   "tier": 2
+  },
+  {
+   "answer": "Surly",
+   "tier": 2
+  },
+  {
+   "answer": "Salsa",
+   "tier": 2
+  },
+  {
+   "answer": "Electra",
+   "tier": 2
+  },
+  {
+   "answer": "Gazelle",
+   "tier": 3
+  },
+  {
+   "answer": "Batavus",
+   "tier": 3
+  },
+  {
+   "answer": "VanMoof",
+   "tier": 3
+  },
+  {
+   "answer": "Rad Power Bikes",
+   "aliases": [
+    "Rad Power"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lekker",
+   "tier": 3
+  },
+  {
+   "answer": "Factor",
+   "tier": 3
+  },
+  {
+   "answer": "Argon 18",
+   "tier": 3
+  },
+  {
+   "answer": "Wilier",
+   "aliases": [
+    "Wilier Triestina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "De Rosa",
+   "tier": 3
+  },
+  {
+   "answer": "Cinelli",
+   "tier": 3
+  },
+  {
+   "answer": "Time",
+   "tier": 3
+  },
+  {
+   "answer": "Bottecchia",
+   "tier": 4
+  },
+  {
+   "answer": "Gios",
+   "tier": 4
+  },
+  {
+   "answer": "Olmo",
+   "tier": 4
+  },
+  {
+   "answer": "Basso",
+   "tier": 3
+  },
+  {
+   "answer": "Pashley",
+   "tier": 3
+  },
+  {
+   "answer": "Dawes",
+   "tier": 3
+  },
+  {
+   "answer": "Boardman",
+   "tier": 3
+  },
+  {
+   "answer": "Ribble",
+   "tier": 3
+  },
+  {
+   "answer": "Claud Butler",
+   "tier": 4
+  },
+  {
+   "answer": "Carrera",
+   "aliases": [
+    "Carrera bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hercules",
+   "tier": 3
+  },
+  {
+   "answer": "Hero",
+   "aliases": [
+    "Hero Cycles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Atlas",
+   "aliases": [
+    "Atlas Cycles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "BSA",
+   "aliases": [
+    "BSA bicycles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix",
+   "tier": 4
+  },
+  {
+   "answer": "Flying Pigeon",
+   "tier": 4
+  },
+  {
+   "answer": "Forever",
+   "tier": 4
+  },
+  {
+   "answer": "Motobécane",
+   "tier": 3
+  },
+  {
+   "answer": "Gitane",
+   "tier": 4
+  },
+  {
+   "answer": "Mercier",
+   "tier": 4
+  },
+  {
+   "answer": "Decathlon",
+   "aliases": [
+    "B'Twin",
+    "Triban",
+    "Rockrider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunn",
+   "tier": 3
+  },
+  {
+   "answer": "Commençal",
+   "tier": 3
+  },
+  {
+   "answer": "YT Industries",
+   "aliases": [
+    "YT"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Propain",
+   "tier": 4
+  },
+  {
+   "answer": "Nukeproof",
+   "tier": 3
+  },
+  {
+   "answer": "Transition",
+   "tier": 3
+  },
+  {
+   "answer": "Evil",
+   "tier": 3
+  },
+  {
+   "answer": "Devinci",
+   "tier": 3
+  },
+  {
+   "answer": "Guerrilla Gravity",
+   "tier": 4
+  },
+  {
+   "answer": "Niner",
+   "tier": 3
+  },
+  {
+   "answer": "Revel",
+   "tier": 4
+  },
+  {
+   "answer": "Orange",
+   "aliases": [
+    "Orange Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Whyte",
+   "tier": 3
+  },
+  {
+   "answer": "Vitus",
+   "tier": 3
+  },
+  {
+   "answer": "Genesis",
+   "tier": 3
+  },
+  {
+   "answer": "Kinesis",
+   "tier": 3
+  },
+  {
+   "answer": "Condor",
+   "tier": 3
+  },
+  {
+   "answer": "Bombtrack",
+   "tier": 3
+  },
+  {
+   "answer": "State Bicycle Co",
+   "aliases": [
+    "State Bicycle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pure Cycles",
+   "tier": 3
+  },
+  {
+   "answer": "Linus",
+   "tier": 3
+  },
+  {
+   "answer": "Woom",
+   "tier": 3
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frog Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Islabikes",
+   "tier": 3
+  },
+  {
+   "answer": "Strider",
+   "tier": 3
+  },
+  {
+   "answer": "Early Rider",
+   "tier": 3
+  },
+  {
+   "answer": "Kokua",
+   "aliases": [
+    "Like-a-bike"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Puky",
+   "tier": 3
+  },
+  {
+   "answer": "Moots",
+   "tier": 4
+  },
+  {
+   "answer": "Litespeed",
+   "tier": 4
+  },
+  {
+   "answer": "Lynskey",
+   "tier": 4
+  },
+  {
+   "answer": "Seven Cycles",
+   "tier": 4
+  },
+  {
+   "answer": "Mosaic",
+   "tier": 4
+  },
+  {
+   "answer": "Parlee",
+   "tier": 4
+  },
+  {
+   "answer": "Allied",
+   "tier": 4
+  },
+  {
+   "answer": "Open",
+   "aliases": [
+    "OPEN Cycle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "3T",
+   "tier": 3
+  },
+  {
+   "answer": "Storck",
+   "tier": 3
+  },
+  {
+   "answer": "Rose",
+   "aliases": [
+    "Rose Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stevens",
+   "tier": 3
+  },
+  {
+   "answer": "Ghost",
+   "tier": 3
+  },
+  {
+   "answer": "Haibike",
+   "tier": 3
+  },
+  {
+   "answer": "Riese & Müller",
+   "tier": 3
+  },
+  {
+   "answer": "Kalkhoff",
+   "tier": 3
+  },
+  {
+   "answer": "Corratec",
+   "tier": 4
+  },
+  {
+   "answer": "KTM",
+   "aliases": [
+    "KTM Bikes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chumba",
+   "tier": 4
+  },
+  {
+   "answer": "Turner",
+   "tier": 4
+  },
+  {
+   "answer": "Intense",
+   "tier": 3
+  },
+  {
+   "answer": "Foes",
+   "tier": 4
+  },
+  {
+   "answer": "Ellsworth",
+   "tier": 4
+  },
+  {
+   "answer": "Ritchey",
+   "tier": 3
+  },
+  {
+   "answer": "Fat Chance",
+   "tier": 4
+  },
+  {
+   "answer": "Klein",
+   "tier": 4
+  },
+  {
+   "answer": "Bridgestone",
+   "aliases": [
+    "Bridgestone Cycle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Panasonic",
+   "aliases": [
+    "Panasonic bicycles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Miyata",
+   "tier": 4
+  },
+  {
+   "answer": "Nishiki",
+   "tier": 4
+  },
+  {
+   "answer": "Centurion",
+   "tier": 4
+  },
+  {
+   "answer": "Univega",
+   "tier": 4
+  },
+  {
+   "answer": "Speedwell",
+   "aliases": [
+    "Speedwell bicycles"
+   ],
+   "tier": 6,
+   "lore": "A bicycle brand of Sydney firm Bennett & Wood, sold from the 1890s and for decades a big rival of Malvern Star."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Shimano",
+   "aliases": [
+    "SRAM",
+    "Campagnolo",
+    "Fox",
+    "RockShox",
+    "Continental",
+    "Schwalbe"
+   ],
+   "reason": "A parts or tyre maker, not a bike brand."
+  },
+  {
+   "answer": "Bicycle",
+   "aliases": [
+    "Bike",
+    "Mountain bike",
+    "Road bike",
+    "Penny-farthing",
+    "Tandem",
+    "Unicycle",
+    "Tricycle"
+   ],
+   "reason": "A kind of bike, not a brand."
+  },
+  {
+   "answer": "Tour de France",
+   "aliases": [
+    "Lycra",
+    "Peloton",
+    "Velodrome"
+   ],
+   "reason": "A race or a thing, not a brand."
+  }
+ ],
+ "section": "Brands"
+}

@@ -1,0 +1,748 @@
+{
+ "id": "chemistry-geological-periods",
+ "text": "Name a geological period, era, epoch or eon.",
+ "category": "science",
+ "flavor": "The rock remembers every age it slept through. Lay your ear to the seabed and count them.",
+ "rules": "Any named division of Earth's geological time scale: an eon, era, period, epoch or age, by its usual name.",
+ "answers": [
+  {
+   "answer": "Jurassic",
+   "aliases": [
+    "Jurassic Period",
+    "Jurrasic",
+    "Jurasic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cretaceous",
+   "aliases": [
+    "Cretaceous Period",
+    "Cretacious",
+    "Cretacous",
+    "Cretaceus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Triassic",
+   "aliases": [
+    "Triassic Period",
+    "Triasic",
+    "Tryassic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cambrian",
+   "aliases": [
+    "Cambrian Period",
+    "Cambrean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Permian",
+   "aliases": [
+    "Permian Period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carboniferous",
+   "aliases": [
+    "Carboniferous Period",
+    "Carbonifirous"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Devonian",
+   "aliases": [
+    "Devonian Period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silurian",
+   "aliases": [
+    "Silurian Period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ordovician",
+   "aliases": [
+    "Ordovician Period",
+    "Ordivician",
+    "Ordovicean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Precambrian",
+   "aliases": [
+    "Precambrian Time"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mesozoic",
+   "aliases": [
+    "Mesozoic Era",
+    "Age of Reptiles",
+    "Age of Dinosaurs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paleozoic",
+   "aliases": [
+    "Palaeozoic",
+    "Paleozoic Era",
+    "Palaeozoic Era"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cenozoic",
+   "aliases": [
+    "Cainozoic",
+    "Cenozoic Era",
+    "Age of Mammals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pleistocene",
+   "aliases": [
+    "Pleistocene Epoch",
+    "Pleistocine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Holocene",
+   "aliases": [
+    "Holocene Epoch",
+    "Holocine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthropocene",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A proposed epoch for the age of humans, voted down by geologists in 2024. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Quaternary",
+   "aliases": [
+    "Quaternary Period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tertiary",
+   "aliases": [
+    "Tertiary Period"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paleogene",
+   "aliases": [
+    "Palaeogene",
+    "Paleogene Period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neogene",
+   "aliases": [
+    "Neogene Period"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paleocene",
+   "aliases": [
+    "Palaeocene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eocene",
+   "tier": 3
+  },
+  {
+   "answer": "Oligocene",
+   "tier": 3
+  },
+  {
+   "answer": "Miocene",
+   "tier": 3
+  },
+  {
+   "answer": "Pliocene",
+   "tier": 3
+  },
+  {
+   "answer": "Hadean",
+   "aliases": [
+    "Hadean Eon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Archean",
+   "aliases": [
+    "Archaean",
+    "Archean Eon",
+    "Archaean Eon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proterozoic",
+   "aliases": [
+    "Proterozoic Eon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phanerozoic",
+   "aliases": [
+    "Phanerozoic Eon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mississippian",
+   "tier": 3
+  },
+  {
+   "answer": "Pennsylvanian",
+   "tier": 3
+  },
+  {
+   "answer": "Ediacaran",
+   "aliases": [
+    "Ediacaran Period",
+    "Vendian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cryogenian",
+   "tier": 3
+  },
+  {
+   "answer": "Tonian",
+   "tier": 4
+  },
+  {
+   "answer": "Stenian",
+   "tier": 4
+  },
+  {
+   "answer": "Ectasian",
+   "tier": 4
+  },
+  {
+   "answer": "Calymmian",
+   "tier": 4
+  },
+  {
+   "answer": "Statherian",
+   "tier": 4
+  },
+  {
+   "answer": "Orosirian",
+   "tier": 4
+  },
+  {
+   "answer": "Rhyacian",
+   "tier": 4
+  },
+  {
+   "answer": "Siderian",
+   "tier": 4
+  },
+  {
+   "answer": "Neoproterozoic",
+   "tier": 4
+  },
+  {
+   "answer": "Mesoproterozoic",
+   "tier": 4
+  },
+  {
+   "answer": "Paleoproterozoic",
+   "aliases": [
+    "Palaeoproterozoic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Eoarchean",
+   "aliases": [
+    "Eoarchaean"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Paleoarchean",
+   "aliases": [
+    "Palaeoarchean"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Mesoarchean",
+   "aliases": [
+    "Mesoarchaean"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Neoarchean",
+   "aliases": [
+    "Neoarchaean"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Fortunian",
+   "tier": 4
+  },
+  {
+   "answer": "Terreneuvian",
+   "tier": 4
+  },
+  {
+   "answer": "Furongian",
+   "tier": 4
+  },
+  {
+   "answer": "Lower Cretaceous",
+   "aliases": [
+    "Early Cretaceous"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Upper Cretaceous",
+   "aliases": [
+    "Late Cretaceous"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Early Jurassic",
+   "aliases": [
+    "Lower Jurassic",
+    "Lias"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Middle Jurassic",
+   "aliases": [
+    "Dogger"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Late Jurassic",
+   "aliases": [
+    "Upper Jurassic",
+    "Malm"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lopingian",
+   "tier": 4
+  },
+  {
+   "answer": "Guadalupian",
+   "tier": 4
+  },
+  {
+   "answer": "Cisuralian",
+   "tier": 4
+  },
+  {
+   "answer": "Llandovery",
+   "tier": 4
+  },
+  {
+   "answer": "Wenlock",
+   "tier": 4
+  },
+  {
+   "answer": "Ludlow",
+   "tier": 4
+  },
+  {
+   "answer": "Pridoli",
+   "tier": 4
+  },
+  {
+   "answer": "Maastrichtian",
+   "tier": 5
+  },
+  {
+   "answer": "Campanian",
+   "tier": 5
+  },
+  {
+   "answer": "Santonian",
+   "tier": 5
+  },
+  {
+   "answer": "Coniacian",
+   "tier": 5
+  },
+  {
+   "answer": "Turonian",
+   "tier": 5
+  },
+  {
+   "answer": "Cenomanian",
+   "tier": 5
+  },
+  {
+   "answer": "Albian",
+   "tier": 5
+  },
+  {
+   "answer": "Aptian",
+   "tier": 5
+  },
+  {
+   "answer": "Barremian",
+   "tier": 5
+  },
+  {
+   "answer": "Hauterivian",
+   "tier": 5
+  },
+  {
+   "answer": "Valanginian",
+   "tier": 5
+  },
+  {
+   "answer": "Berriasian",
+   "tier": 5
+  },
+  {
+   "answer": "Tithonian",
+   "tier": 5
+  },
+  {
+   "answer": "Kimmeridgian",
+   "tier": 5
+  },
+  {
+   "answer": "Oxfordian",
+   "tier": 5
+  },
+  {
+   "answer": "Callovian",
+   "tier": 5
+  },
+  {
+   "answer": "Bathonian",
+   "tier": 5
+  },
+  {
+   "answer": "Bajocian",
+   "tier": 5
+  },
+  {
+   "answer": "Aalenian",
+   "tier": 5
+  },
+  {
+   "answer": "Toarcian",
+   "tier": 5
+  },
+  {
+   "answer": "Pliensbachian",
+   "tier": 5
+  },
+  {
+   "answer": "Sinemurian",
+   "tier": 5
+  },
+  {
+   "answer": "Hettangian",
+   "tier": 5
+  },
+  {
+   "answer": "Rhaetian",
+   "tier": 5
+  },
+  {
+   "answer": "Norian",
+   "tier": 5
+  },
+  {
+   "answer": "Carnian",
+   "tier": 5
+  },
+  {
+   "answer": "Ladinian",
+   "tier": 5
+  },
+  {
+   "answer": "Anisian",
+   "tier": 5
+  },
+  {
+   "answer": "Olenekian",
+   "tier": 5
+  },
+  {
+   "answer": "Induan",
+   "tier": 5
+  },
+  {
+   "answer": "Changhsingian",
+   "tier": 5
+  },
+  {
+   "answer": "Wuchiapingian",
+   "tier": 5
+  },
+  {
+   "answer": "Capitanian",
+   "tier": 5
+  },
+  {
+   "answer": "Wordian",
+   "tier": 5
+  },
+  {
+   "answer": "Roadian",
+   "tier": 5
+  },
+  {
+   "answer": "Kungurian",
+   "tier": 5
+  },
+  {
+   "answer": "Artinskian",
+   "tier": 5
+  },
+  {
+   "answer": "Sakmarian",
+   "tier": 5
+  },
+  {
+   "answer": "Asselian",
+   "tier": 5
+  },
+  {
+   "answer": "Famennian",
+   "tier": 5
+  },
+  {
+   "answer": "Frasnian",
+   "tier": 5
+  },
+  {
+   "answer": "Givetian",
+   "tier": 5
+  },
+  {
+   "answer": "Eifelian",
+   "tier": 5
+  },
+  {
+   "answer": "Emsian",
+   "tier": 5
+  },
+  {
+   "answer": "Pragian",
+   "tier": 5
+  },
+  {
+   "answer": "Lochkovian",
+   "tier": 5
+  },
+  {
+   "answer": "Tremadocian",
+   "tier": 5
+  },
+  {
+   "answer": "Hirnantian",
+   "tier": 5
+  },
+  {
+   "answer": "Ypresian",
+   "tier": 5
+  },
+  {
+   "answer": "Lutetian",
+   "tier": 5
+  },
+  {
+   "answer": "Bartonian",
+   "tier": 5
+  },
+  {
+   "answer": "Priabonian",
+   "tier": 5
+  },
+  {
+   "answer": "Rupelian",
+   "tier": 5
+  },
+  {
+   "answer": "Chattian",
+   "tier": 5
+  },
+  {
+   "answer": "Aquitanian",
+   "tier": 5
+  },
+  {
+   "answer": "Burdigalian",
+   "tier": 5
+  },
+  {
+   "answer": "Langhian",
+   "tier": 5
+  },
+  {
+   "answer": "Serravallian",
+   "tier": 5
+  },
+  {
+   "answer": "Tortonian",
+   "tier": 5
+  },
+  {
+   "answer": "Messinian",
+   "tier": 5
+  },
+  {
+   "answer": "Zanclean",
+   "tier": 5
+  },
+  {
+   "answer": "Piacenzian",
+   "tier": 5
+  },
+  {
+   "answer": "Gelasian",
+   "tier": 5
+  },
+  {
+   "answer": "Calabrian",
+   "tier": 5
+  },
+  {
+   "answer": "Greenlandian",
+   "tier": 5
+  },
+  {
+   "answer": "Northgrippian",
+   "tier": 5
+  },
+  {
+   "answer": "Meghalayan",
+   "tier": 6,
+   "lore": "The age we live in now, begun about 4,200 years ago with a great drought. Its marker is a stalagmite from a cave in Meghalaya, India."
+  },
+  {
+   "answer": "Chibanian",
+   "tier": 6,
+   "lore": "An age of the Pleistocene named in 2020 after Chiba, Japan, where clay cliffs record the last flip of Earth's magnetic field."
+  },
+  {
+   "answer": "Ice Age",
+   "aliases": [
+    "Ice Ages",
+    "Last Ice Age",
+    "Last Glacial Period"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "Not a formal name on the rock chart, but everyone knows what you mean. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Stone Age",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An age of human tools, not of the rocks. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bronze Age",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An age of human history, not of the rocks. The deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Iron Age",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An age of human history, not of the rocks. Counted all the same."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Dinosaur",
+   "aliases": [
+    "Dinosaurs",
+    "T. rex",
+    "Fossil",
+    "Fossils",
+    "Trilobite",
+    "Mammoth"
+   ],
+   "reason": "A creature or fossil from the past, not a span of time."
+  },
+  {
+   "answer": "Victorian",
+   "aliases": [
+    "Medieval",
+    "Middle Ages",
+    "Renaissance",
+    "Roman",
+    "Viking Age"
+   ],
+   "reason": "An age of human history, not of the rocks."
+  },
+  {
+   "answer": "Era",
+   "aliases": [
+    "Period",
+    "Epoch",
+    "Eon",
+    "Age",
+    "Prehistoric"
+   ],
+   "reason": "Which one? The deep wants a name."
+  }
+ ],
+ "section": "Physical science"
+}

@@ -1,0 +1,647 @@
+{
+ "id": "languages-words-starting-with-z",
+ "text": "Name a word that starts with Z.",
+ "category": "language",
+ "flavor": "The last letter, the last zone, the last light. Past Z there is only the trench, and it has no name.",
+ "rules": "Any real English word, not a name, that begins with the letter Z. Plurals and other forms of one word count once.",
+ "answers": [
+  {
+   "answer": "Zebra",
+   "aliases": [
+    "Zebras",
+    "Zeebra",
+    "Zebbra",
+    "Zebrah"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zoo",
+   "aliases": [
+    "Zoos",
+    "Zu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zero",
+   "aliases": [
+    "Zeros",
+    "Zeroes",
+    "Zerro",
+    "Ziro"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zip",
+   "aliases": [
+    "Zips",
+    "Zipped",
+    "Zipping",
+    "Zipper",
+    "Zippers",
+    "Zipp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zombie",
+   "aliases": [
+    "Zombies",
+    "Zombi",
+    "Zomby",
+    "Zombee"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zone",
+   "aliases": [
+    "Zones",
+    "Zoned",
+    "Zoning"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zigzag",
+   "aliases": [
+    "Zigzags",
+    "Zigzagging"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zucchini",
+   "aliases": [
+    "Zucchinis",
+    "Zuchini",
+    "Zucchinni",
+    "Zuccini",
+    "Zuchinni",
+    "Zukini"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zoom",
+   "aliases": [
+    "Zooms",
+    "Zoomed",
+    "Zooming",
+    "Zoomm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zap",
+   "aliases": [
+    "Zaps",
+    "Zapped",
+    "Zapping",
+    "Zapper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zest",
+   "aliases": [
+    "Zesty",
+    "Zester",
+    "Zests",
+    "Zestful"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zinc",
+   "aliases": [
+    "Zink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeal",
+   "aliases": [
+    "Zealous",
+    "Zealously",
+    "Zeel",
+    "Zelous"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zany",
+   "aliases": [
+    "Zanier",
+    "Zaniest",
+    "Zaney",
+    "Zainy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zenith",
+   "aliases": [
+    "Zeniths",
+    "Zenath"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zodiac",
+   "aliases": [
+    "Zodiacs",
+    "Zodiak",
+    "Zodiac sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zilch",
+   "aliases": [
+    "Zilsh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zit",
+   "aliases": [
+    "Zits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zing",
+   "aliases": [
+    "Zings",
+    "Zinger",
+    "Zingy",
+    "Zinged"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zippy",
+   "aliases": [
+    "Zippier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zephyr",
+   "aliases": [
+    "Zephyrs",
+    "Zefir",
+    "Zephir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeppelin",
+   "aliases": [
+    "Zeppelins",
+    "Zepplin",
+    "Zeplin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zither",
+   "aliases": [
+    "Zithers",
+    "Zitha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ziggurat",
+   "aliases": [
+    "Ziggurats",
+    "Zigurat",
+    "Ziggarat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zoology",
+   "aliases": [
+    "Zoologist",
+    "Zoologists",
+    "Zoological",
+    "Zooology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zookeeper",
+   "aliases": [
+    "Zookeepers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zillion",
+   "aliases": [
+    "Zillions",
+    "Zilion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zen",
+   "aliases": [
+    "Zen-like"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zed",
+   "aliases": [
+    "Zeds",
+    "Zee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zealot",
+   "aliases": [
+    "Zealots",
+    "Zelot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zebu",
+   "aliases": [
+    "Zebus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zebrafish",
+   "tier": 2
+  },
+  {
+   "answer": "Zinnia",
+   "aliases": [
+    "Zinnias",
+    "Zinia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zircon",
+   "aliases": [
+    "Zirconia",
+    "Cubic zirconia",
+    "Zirconium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zygote",
+   "aliases": [
+    "Zygotes",
+    "Zigote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zeitgeist",
+   "aliases": [
+    "Zeitgiest",
+    "Zietgeist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zonk",
+   "aliases": [
+    "Zonked",
+    "Zonks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zooplankton",
+   "tier": 2
+  },
+  {
+   "answer": "Zoetrope",
+   "aliases": [
+    "Zoetropes",
+    "Zootrope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zoot suit",
+   "aliases": [
+    "Zoot suits",
+    "Zoot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zombify",
+   "aliases": [
+    "Zombified"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zorse",
+   "aliases": [
+    "Zorses",
+    "Zonkey",
+    "Zonkeys",
+    "Zebroid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zabaglione",
+   "aliases": [
+    "Zabaione",
+    "Zabalione"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ziti",
+   "aliases": [
+    "Zitis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zwieback",
+   "aliases": [
+    "Zweiback"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zori",
+   "aliases": [
+    "Zoris"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zydeco",
+   "tier": 3
+  },
+  {
+   "answer": "Zeroth",
+   "tier": 3
+  },
+  {
+   "answer": "Zonal",
+   "aliases": [
+    "Zonally"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zygomatic",
+   "aliases": [
+    "Zygomatic bone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoonosis",
+   "aliases": [
+    "Zoonotic",
+    "Zoonoses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoom lens",
+   "tier": 2
+  },
+  {
+   "answer": "ZIP code",
+   "tier": 2
+  },
+  {
+   "answer": "Zapateado",
+   "tier": 3
+  },
+  {
+   "answer": "Zarzuela",
+   "tier": 3
+  },
+  {
+   "answer": "Zakuski",
+   "aliases": [
+    "Zakuska"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zander",
+   "aliases": [
+    "Zanders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoysia",
+   "aliases": [
+    "Zoysia grass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zeolite",
+   "aliases": [
+    "Zeolites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zariba",
+   "aliases": [
+    "Zareba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zemstvo",
+   "tier": 3
+  },
+  {
+   "answer": "Zygomorphic",
+   "tier": 3
+  },
+  {
+   "answer": "Zoophyte",
+   "aliases": [
+    "Zoophytes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zooid",
+   "aliases": [
+    "Zooids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoea",
+   "aliases": [
+    "Zoeae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoic",
+   "tier": 3
+  },
+  {
+   "answer": "Zloty",
+   "aliases": [
+    "Zlotys",
+    "Zlote"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zabuton",
+   "tier": 3
+  },
+  {
+   "answer": "Zaibatsu",
+   "tier": 3
+  },
+  {
+   "answer": "Zamindar",
+   "aliases": [
+    "Zemindar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebrawood",
+   "tier": 3
+  },
+  {
+   "answer": "Zipline",
+   "aliases": [
+    "Ziplining"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zymology",
+   "tier": 3
+  },
+  {
+   "answer": "Zymase",
+   "tier": 3
+  },
+  {
+   "answer": "Zibet",
+   "aliases": [
+    "Zibeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoogeography",
+   "tier": 3
+  },
+  {
+   "answer": "Zootomy",
+   "tier": 3
+  },
+  {
+   "answer": "Zygoma",
+   "tier": 3
+  },
+  {
+   "answer": "Zugzwang",
+   "tier": 3
+  },
+  {
+   "answer": "Zax",
+   "aliases": [
+    "Zaxes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zeugma",
+   "aliases": [
+    "Zeugmas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zingara",
+   "aliases": [
+    "Zingaro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zircaloy",
+   "tier": 3
+  },
+  {
+   "answer": "Zygospore",
+   "tier": 3
+  },
+  {
+   "answer": "Zymogen",
+   "tier": 3
+  },
+  {
+   "answer": "Zarf",
+   "tier": 6,
+   "lore": "A holder, often of ornate metal, for a small handleless coffee cup; a short, strange word much loved by Scrabble players."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Xylophone",
+   "aliases": [
+    "X-ray",
+    "Xerox"
+   ],
+   "reason": "Starts with X, which can sound like Z."
+  },
+  {
+   "answer": "Czar",
+   "aliases": [
+    "Tsar",
+    "Pizza",
+    "Jazz",
+    "Buzz",
+    "Fizz"
+   ],
+   "reason": "Has a Z in it, but does not start with one."
+  },
+  {
+   "answer": "Zealand",
+   "aliases": [
+    "Zeus",
+    "Zanzibar",
+    "Zurich",
+    "Zimbabwe",
+    "Zambia",
+    "Zelda",
+    "Zoe",
+    "Zack"
+   ],
+   "reason": "A name or a place, not an ordinary word."
+  }
+ ],
+ "section": "Word play"
+}

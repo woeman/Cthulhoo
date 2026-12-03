@@ -1,0 +1,1195 @@
+{
+ "id": "chemistry-light-words",
+ "text": "Name a word to do with light and optics.",
+ "category": "science",
+ "flavor": "Sunlight gives up a few hundred metres down. Past that, the only glow comes from things with teeth.",
+ "rules": "Any real word, tool, effect, unit or idea from the science of light, colour, lenses and seeing.",
+ "answers": [
+  {
+   "answer": "Reflection",
+   "aliases": [
+    "Reflect",
+    "Reflecting",
+    "Reflexion",
+    "Refection"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Refraction",
+   "aliases": [
+    "Refract",
+    "Refracting",
+    "Refration"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rainbow",
+   "aliases": [
+    "Rainbows"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Miror"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lens",
+   "aliases": [
+    "Lenses",
+    "Lense"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prism",
+   "aliases": [
+    "Prisms",
+    "Prisim"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shadow",
+   "aliases": [
+    "Shadows",
+    "Shade"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spectrum",
+   "aliases": [
+    "Colour spectrum",
+    "Color spectrum",
+    "Visible spectrum",
+    "Spectrums"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Laser",
+   "aliases": [
+    "Lasers",
+    "Lazer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Light year",
+   "aliases": [
+    "Light years"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Speed of light",
+   "aliases": [
+    "300,000 km per second"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photon",
+   "aliases": [
+    "Photons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wavelength",
+   "aliases": [
+    "Wavelengths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frequency",
+   "tier": 2
+  },
+  {
+   "answer": "Colour",
+   "aliases": [
+    "Color",
+    "Colours",
+    "Colors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ROYGBIV",
+   "aliases": [
+    "Red orange yellow green blue indigo violet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White light",
+   "tier": 2
+  },
+  {
+   "answer": "Ultraviolet",
+   "aliases": [
+    "UV",
+    "UV light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Infrared",
+   "aliases": [
+    "IR"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "X-rays"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gamma rays",
+   "aliases": [
+    "Gamma ray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microwaves",
+   "aliases": [
+    "Microwave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radio waves",
+   "aliases": [
+    "Radio wave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electromagnetic spectrum",
+   "aliases": [
+    "EM spectrum",
+    "Electromagnetic radiation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Visible light",
+   "tier": 2
+  },
+  {
+   "answer": "Convex",
+   "aliases": [
+    "Convex lens",
+    "Converging lens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Concave",
+   "aliases": [
+    "Concave lens",
+    "Diverging lens",
+    "Concave mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Focus",
+   "aliases": [
+    "Focal point",
+    "Focal length"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magnifying glass",
+   "aliases": [
+    "Magnifier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microscope",
+   "aliases": [
+    "Microscopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Telescope",
+   "aliases": [
+    "Telescopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Binoculars",
+   "tier": 2
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Spectacles",
+    "Specs",
+    "Eyeglasses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contact lenses",
+   "aliases": [
+    "Contacts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camera",
+   "aliases": [
+    "Cameras",
+    "Pinhole camera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Periscope",
+   "aliases": [
+    "Periscopes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaleidoscope",
+   "tier": 2
+  },
+  {
+   "answer": "Eye",
+   "aliases": [
+    "Eyes",
+    "Retina",
+    "Pupil",
+    "Iris",
+    "Cornea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rods",
+   "aliases": [
+    "Cones",
+    "Rods and cones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Optic nerve",
+   "tier": 2
+  },
+  {
+   "answer": "Short-sighted",
+   "aliases": [
+    "Long-sighted",
+    "Myopia",
+    "Hyperopia",
+    "Nearsighted",
+    "Farsighted"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colour blindness",
+   "aliases": [
+    "Color blindness",
+    "Colourblind"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Optical illusion",
+   "aliases": [
+    "Illusion",
+    "Illusions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transparent",
+   "aliases": [
+    "Translucent",
+    "Opaque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glass",
+   "aliases": [
+    "Clear glass"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Absorption",
+   "aliases": [
+    "Absorb",
+    "Absorbs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scattering",
+   "aliases": [
+    "Scatter",
+    "Why the sky is blue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dispersion",
+   "aliases": [
+    "Disperse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diffraction",
+   "aliases": [
+    "Diffract"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interference",
+   "tier": 2
+  },
+  {
+   "answer": "Wave",
+   "aliases": [
+    "Waves",
+    "Light waves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Particle",
+   "aliases": [
+    "Wave-particle duality"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beam",
+   "aliases": [
+    "Ray",
+    "Rays",
+    "Light ray",
+    "Light beam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Angle of incidence",
+   "aliases": [
+    "Angle of reflection",
+    "Incidence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Normal",
+   "aliases": [
+    "Normal line"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Total internal reflection",
+   "tier": 2
+  },
+  {
+   "answer": "Optical fibre",
+   "aliases": [
+    "Optical fiber",
+    "Fibre optics",
+    "Fiber optics",
+    "Fibre optic cable"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brightness",
+   "aliases": [
+    "Intensity"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lux",
+   "aliases": [
+    "Lumen",
+    "Lumens",
+    "Candela",
+    "Candle power"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light bulb",
+   "aliases": [
+    "Lamp",
+    "Torch",
+    "Flashlight",
+    "LED"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fluorescent",
+   "aliases": [
+    "Fluorescence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phosphorescent",
+   "aliases": [
+    "Phosphorescence",
+    "Glow in the dark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bioluminescence",
+   "aliases": [
+    "Bioluminescent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Incandescent",
+   "aliases": [
+    "Incandescence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luminous",
+   "aliases": [
+    "Luminescence"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glare",
+   "tier": 2
+  },
+  {
+   "answer": "Reflector",
+   "aliases": [
+    "Reflectors",
+    "Cat's eyes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eclipse",
+   "aliases": [
+    "Solar eclipse",
+    "Lunar eclipse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunlight",
+   "aliases": [
+    "Sunshine",
+    "Daylight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moonlight",
+   "tier": 2
+  },
+  {
+   "answer": "Starlight",
+   "tier": 2
+  },
+  {
+   "answer": "Aurora",
+   "aliases": [
+    "Southern Lights",
+    "Northern Lights",
+    "Aurora Australis",
+    "Aurora Borealis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirage",
+   "aliases": [
+    "Mirages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Halo",
+   "aliases": [
+    "Sun halo",
+    "Moon halo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunset",
+   "aliases": [
+    "Sunrise",
+    "Red sky"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Primary colours",
+   "aliases": [
+    "Primary colors",
+    "Secondary colours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red",
+   "aliases": [
+    "Green",
+    "Blue",
+    "RGB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hologram",
+   "aliases": [
+    "Holograms",
+    "Holography"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Solar panel",
+   "aliases": [
+    "Solar power",
+    "Photovoltaic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Photosynthesis",
+   "tier": 2
+  },
+  {
+   "answer": "Isaac Newton",
+   "aliases": [
+    "Newton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Optics",
+   "aliases": [
+    "Optician",
+    "Optometrist",
+    "Ophthalmologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snell's law",
+   "tier": 3
+  },
+  {
+   "answer": "Refractive index",
+   "aliases": [
+    "Index of refraction"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Critical angle",
+   "tier": 3
+  },
+  {
+   "answer": "Plane mirror",
+   "aliases": [
+    "Convex mirror"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Virtual image",
+   "aliases": [
+    "Real image",
+    "Image"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inverted",
+   "aliases": [
+    "Upright",
+    "Lateral inversion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magnification",
+   "tier": 3
+  },
+  {
+   "answer": "Aperture",
+   "aliases": [
+    "F-stop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shutter",
+   "aliases": [
+    "Shutter speed",
+    "Exposure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Objective lens",
+   "aliases": [
+    "Eyepiece"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reflecting telescope",
+   "aliases": [
+    "Refracting telescope",
+    "Reflector telescope",
+    "Refractor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Newtonian telescope",
+   "aliases": [
+    "Cassegrain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lighthouse",
+   "aliases": [
+    "Fresnel lens",
+    "Fresnel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spectroscope",
+   "aliases": [
+    "Spectroscopy",
+    "Spectrometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Absorption lines",
+   "aliases": [
+    "Fraunhofer lines",
+    "Spectral lines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Redshift",
+   "aliases": [
+    "Blueshift",
+    "Doppler effect"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Polarisation",
+   "aliases": [
+    "Polarization",
+    "Polarised",
+    "Polaroid",
+    "Polarising sunglasses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coherent",
+   "aliases": [
+    "Coherent light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monochromatic",
+   "tier": 3
+  },
+  {
+   "answer": "Amplitude",
+   "tier": 3
+  },
+  {
+   "answer": "Electromagnetic wave",
+   "aliases": [
+    "Transverse wave"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Photoelectric effect",
+   "aliases": [
+    "Einstein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quantum",
+   "aliases": [
+    "Quanta",
+    "Quantum optics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Planck's constant",
+   "aliases": [
+    "Planck"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Christiaan Huygens",
+   "aliases": [
+    "Huygens",
+    "Huygens' principle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Young",
+   "aliases": [
+    "Double-slit experiment",
+    "Young's slits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Clerk Maxwell",
+   "aliases": [
+    "Maxwell",
+    "Maxwell's equations"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibn al-Haytham",
+   "aliases": [
+    "Alhazen",
+    "Book of Optics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camera obscura",
+   "tier": 3
+  },
+  {
+   "answer": "Ole Rømer",
+   "aliases": [
+    "Ole Roemer",
+    "Romer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Michelson-Morley experiment",
+   "aliases": [
+    "Michelson",
+    "Interferometer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Albert Michelson",
+   "tier": 3
+  },
+  {
+   "answer": "Ether",
+   "aliases": [
+    "Luminiferous aether",
+    "Aether"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corpuscles",
+   "aliases": [
+    "Corpuscular theory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Penumbra",
+   "aliases": [
+    "Umbra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tyndall effect",
+   "aliases": [
+    "Tyndall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rayleigh scattering",
+   "aliases": [
+    "Rayleigh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mie scattering",
+   "tier": 3
+  },
+  {
+   "answer": "Iridescence",
+   "aliases": [
+    "Iridescent",
+    "Structural colour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thin-film interference",
+   "aliases": [
+    "Soap bubble colours",
+    "Oil slick colours"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Birefringence",
+   "aliases": [
+    "Double refraction",
+    "Iceland spar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chromatic aberration",
+   "aliases": [
+    "Aberration"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achromatic lens",
+   "tier": 3
+  },
+  {
+   "answer": "Diffraction grating",
+   "aliases": [
+    "Grating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laser pointer",
+   "aliases": [
+    "Laser beam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "LIDAR",
+   "tier": 3
+  },
+  {
+   "answer": "Barcode scanner",
+   "tier": 3
+  },
+  {
+   "answer": "Night vision",
+   "tier": 3
+  },
+  {
+   "answer": "Thermal imaging",
+   "aliases": [
+    "Thermal camera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue light",
+   "tier": 3
+  },
+  {
+   "answer": "Tint",
+   "aliases": [
+    "Hue",
+    "Saturation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Complementary colours",
+   "aliases": [
+    "Complementary colors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Additive colour",
+   "aliases": [
+    "Subtractive colour",
+    "CMYK"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pigment",
+   "aliases": [
+    "Dye"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Colour wheel",
+   "aliases": [
+    "Color wheel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Afterimage",
+   "tier": 3
+  },
+  {
+   "answer": "Persistence of vision",
+   "tier": 3
+  },
+  {
+   "answer": "Blind spot",
+   "tier": 3
+  },
+  {
+   "answer": "Lens of the eye",
+   "aliases": [
+    "Crystalline lens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Astigmatism",
+   "tier": 3
+  },
+  {
+   "answer": "Cataract",
+   "aliases": [
+    "Cataracts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bifocals",
+   "aliases": [
+    "Varifocals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Night blindness",
+   "tier": 3
+  },
+  {
+   "answer": "Dark adaptation",
+   "tier": 3
+  },
+  {
+   "answer": "Glory",
+   "aliases": [
+    "Brocken spectre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sun dog",
+   "aliases": [
+    "Parhelion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Green flash",
+   "tier": 3
+  },
+  {
+   "answer": "Crepuscular rays",
+   "aliases": [
+    "God rays",
+    "Sunbeams"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moonbow",
+   "aliases": [
+    "Lunar rainbow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Double rainbow",
+   "aliases": [
+    "Supernumerary rainbow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fata Morgana",
+   "tier": 3
+  },
+  {
+   "answer": "Zodiacal light",
+   "tier": 3
+  },
+  {
+   "answer": "Airglow",
+   "tier": 3
+  },
+  {
+   "answer": "Light pollution",
+   "aliases": [
+    "Skyglow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speed of light in water",
+   "aliases": [
+    "Cherenkov radiation",
+    "Cherenkov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luminosity",
+   "tier": 3
+  },
+  {
+   "answer": "Candle",
+   "aliases": [
+    "Candlelight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lantern",
+   "aliases": [
+    "Lamp light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metamaterial",
+   "aliases": [
+    "Invisibility cloak"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Photonic crystal",
+   "tier": 4
+  },
+  {
+   "answer": "Evanescent wave",
+   "tier": 4
+  },
+  {
+   "answer": "Fermat's principle",
+   "tier": 4
+  },
+  {
+   "answer": "Brewster's angle",
+   "tier": 4
+  },
+  {
+   "answer": "Malus's law",
+   "tier": 4
+  },
+  {
+   "answer": "Abbe limit",
+   "aliases": [
+    "Diffraction limit"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Airy disk",
+   "aliases": [
+    "Airy disc"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lambert's cosine law",
+   "aliases": [
+    "Lambertian"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Etendue",
+   "tier": 4
+  },
+  {
+   "answer": "Purkinje effect",
+   "tier": 5
+  },
+  {
+   "answer": "Haidinger's brush",
+   "tier": 5
+  },
+  {
+   "answer": "Sunstone",
+   "aliases": [
+    "Viking sunstone"
+   ],
+   "tier": 6,
+   "lore": "Vikings may have used a crystal of Iceland spar to find the hidden sun on cloudy days, by its effect on polarised light."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Sound",
+   "aliases": [
+    "Echo",
+    "Noise"
+   ],
+   "reason": "A wave, but you hear it rather than see it."
+  }
+ ],
+ "section": "Physical science"
+}

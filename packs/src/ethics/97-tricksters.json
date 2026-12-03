@@ -1,0 +1,1074 @@
+{
+ "id": "ethics-tricksters",
+ "text": "Name a trickster from myth, folklore or fiction.",
+ "category": "myth",
+ "flavor": "The tide goes out, the tide comes in, and somebody has swapped your shoes. Laughter echoes up from the trench.",
+ "rules": "Any trickster figure, prankster god or sly troublemaker from mythology, folklore, fables, books, films or cartoons.",
+ "answers": [
+  {
+   "answer": "Loki",
+   "aliases": [
+    "Loke",
+    "Lokey"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Anansi",
+   "aliases": [
+    "Ananse",
+    "Kwaku Anansi",
+    "Anancy",
+    "Aunt Nancy",
+    "Anansi the spider"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coyote",
+   "aliases": [
+    "Old Man Coyote",
+    "Coyote the trickster"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Br'er Rabbit",
+   "aliases": [
+    "Brother Rabbit"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Puck",
+   "aliases": [
+    "Robin Goodfellow",
+    "Puk"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hermes",
+   "aliases": [
+    "Mercury"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bugs Bunny",
+   "aliases": [
+    "Bugs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "The Joker",
+   "aliases": [
+    "Joaker"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Reynard the Fox",
+   "aliases": [
+    "Reynard",
+    "Renard"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sun Wukong",
+   "aliases": [
+    "Monkey King"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Raven",
+   "aliases": [
+    "Raven the trickster",
+    "Yehl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Māui",
+   "aliases": [
+    "Maui the demigod",
+    "Maui-tikitiki-a-Taranga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitsune",
+   "aliases": [
+    "Fox spirit",
+    "Nine-tailed fox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tanuki",
+   "aliases": [
+    "Bake-danuki"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Krishna",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A mischievous butter thief as a boy, among much else. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Eshu",
+   "aliases": [
+    "Esu",
+    "Elegba",
+    "Legba",
+    "Papa Legba",
+    "Eleggua"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hare",
+   "aliases": [
+    "Kalulu",
+    "Sungura",
+    "Zomo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Till Eulenspiegel",
+   "aliases": [
+    "Eulenspiegel",
+    "Tyl Ulenspiegel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nasreddin",
+   "aliases": [
+    "Nasreddin Hodja",
+    "Mulla Nasruddin",
+    "Nasruddin",
+    "Juha",
+    "Goha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rumpelstiltskin",
+   "aliases": [
+    "Rumplestiltskin",
+    "Rumpelstilzchen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Puss in Boots",
+   "aliases": [
+    "Puss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack",
+   "aliases": [
+    "Jack and the Beanstalk",
+    "Jack the trickster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tom Sawyer",
+   "tier": 2
+  },
+  {
+   "answer": "Pippi Longstocking",
+   "aliases": [
+    "Pippi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fred and George Weasley",
+   "aliases": [
+    "Fred Weasley",
+    "George Weasley",
+    "Weasley twins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peeves",
+   "aliases": [
+    "Peeves the poltergeist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dennis the Menace",
+   "aliases": [
+    "Dennis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bart Simpson",
+   "aliases": [
+    "Bart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woody Woodpecker",
+   "tier": 2
+  },
+  {
+   "answer": "Jerry",
+   "aliases": [
+    "Jerry the mouse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tweety",
+   "aliases": [
+    "Tweety Bird",
+    "Tweety Pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Road Runner",
+   "tier": 2
+  },
+  {
+   "answer": "Daffy Duck",
+   "aliases": [
+    "Daffy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink Panther",
+   "tier": 2
+  },
+  {
+   "answer": "Mr Mxyzptlk",
+   "aliases": [
+    "Mxyzptlk",
+    "Mister Mxyzptlk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Q",
+   "aliases": [
+    "Q from Star Trek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beetlejuice",
+   "aliases": [
+    "Betelgeuse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Mask",
+   "aliases": [
+    "Stanley Ipkiss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Genie",
+   "aliases": [
+    "Genie from Aladdin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jack Sparrow",
+   "aliases": [
+    "Captain Jack Sparrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Cat in the Hat",
+   "tier": 2
+  },
+  {
+   "answer": "Fantastic Mr Fox",
+   "aliases": [
+    "Mr Fox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tom Kitten",
+   "tier": 2
+  },
+  {
+   "answer": "Peter Rabbit",
+   "tier": 2
+  },
+  {
+   "answer": "Horrid Henry",
+   "tier": 2
+  },
+  {
+   "answer": "Just William",
+   "aliases": [
+    "William Brown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilbo Baggins",
+   "aliases": [
+    "Bilbo"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Riddles in the dark, and a burglar by trade. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Merry and Pippin",
+   "aliases": [
+    "Merry",
+    "Pippin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "The Cheshire Cat",
+   "tier": 2
+  },
+  {
+   "answer": "Pan",
+   "aliases": [
+    "Faunus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eris",
+   "aliases": [
+    "Discordia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prometheus",
+   "tier": 2
+  },
+  {
+   "answer": "Sisyphus",
+   "tier": 2
+  },
+  {
+   "answer": "Autolycus",
+   "tier": 2
+  },
+  {
+   "answer": "Odysseus",
+   "aliases": [
+    "Ulysses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bricriu",
+   "aliases": [
+    "Bricriu Poison-Tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gwydion",
+   "tier": 2
+  },
+  {
+   "answer": "Hershel of Ostropol",
+   "aliases": [
+    "Hershele Ostropoler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pedro Urdemales",
+   "aliases": [
+    "Pedro de Urdemalas",
+    "Pedro Malasartes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Juan Bobo",
+   "tier": 2
+  },
+  {
+   "answer": "Ti Malice",
+   "aliases": [
+    "Ti Malis",
+    "Bouki and Malice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Ijapa",
+    "Mbe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leuk the Hare",
+   "aliases": [
+    "Leuk",
+    "Leuk-le-lièvre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kantjil",
+   "aliases": [
+    "Kancil",
+    "Sang Kancil",
+    "Mouse-deer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abu Nuwas",
+   "aliases": [
+    "Abunuwasi",
+    "Abu Nawas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wakdjunkaga",
+   "aliases": [
+    "Wakdjunkaga the Trickster",
+    "Winnebago trickster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iktomi",
+   "aliases": [
+    "Unktomi",
+    "Inktomi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanabozho",
+   "aliases": [
+    "Nanabush",
+    "Manabozho",
+    "Wenabozho",
+    "Nanabush the trickster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glooscap",
+   "aliases": [
+    "Gluskap",
+    "Glooskap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Veeho",
+   "aliases": [
+    "Wihio"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kokopelli",
+   "tier": 2
+  },
+  {
+   "answer": "Hlakanyana",
+   "tier": 2
+  },
+  {
+   "answer": "Pied Piper",
+   "tier": 3,
+   "aliases": [
+    "Pied Piper of Hamelin"
+   ]
+  },
+  {
+   "answer": "Dobby",
+   "tier": 3
+  },
+  {
+   "answer": "Mad Hatter",
+   "tier": 3
+  },
+  {
+   "answer": "Captain Underpants",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Thumb",
+   "tier": 3
+  },
+  {
+   "answer": "Mysterio",
+   "tier": 3
+  },
+  {
+   "answer": "Riddler",
+   "tier": 3
+  },
+  {
+   "answer": "Harley Quinn",
+   "tier": 3
+  },
+  {
+   "answer": "James Jesse",
+   "tier": 3
+  },
+  {
+   "answer": "Kuma Lisa",
+   "tier": 3,
+   "aliases": [
+    "Lisa Patrikeevna",
+    "Lisa the fox"
+   ]
+  },
+  {
+   "answer": "Kolobok",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan the Fool",
+   "tier": 3,
+   "aliases": [
+    "Ivanushka Durachok"
+   ]
+  },
+  {
+   "answer": "Bertoldo",
+   "tier": 3
+  },
+  {
+   "answer": "Marcolf",
+   "tier": 3,
+   "aliases": [
+    "Marcolphus"
+   ]
+  },
+  {
+   "answer": "Pierre Pathelin",
+   "tier": 3,
+   "aliases": [
+    "Maître Pathelin"
+   ]
+  },
+  {
+   "answer": "Scapin",
+   "tier": 3
+  },
+  {
+   "answer": "Figaro",
+   "tier": 3
+  },
+  {
+   "answer": "Harlequin",
+   "tier": 3,
+   "aliases": [
+    "Arlecchino"
+   ]
+  },
+  {
+   "answer": "Pulcinella",
+   "tier": 3,
+   "aliases": [
+    "Punch",
+    "Mr Punch"
+   ]
+  },
+  {
+   "answer": "Brighella",
+   "tier": 3
+  },
+  {
+   "answer": "Scaramouche",
+   "tier": 3
+  },
+  {
+   "answer": "Pwca",
+   "tier": 3,
+   "aliases": [
+    "Púca",
+    "Pooka",
+    "Phouka"
+   ]
+  },
+  {
+   "answer": "Will-o'-the-wisp",
+   "tier": 3
+  },
+  {
+   "answer": "Hob",
+   "tier": 3,
+   "aliases": [
+    "Hobgoblin"
+   ]
+  },
+  {
+   "answer": "Boggart",
+   "tier": 3
+  },
+  {
+   "answer": "Leprechaun",
+   "tier": 3
+  },
+  {
+   "answer": "Clurichaun",
+   "tier": 3
+  },
+  {
+   "answer": "Gremlin",
+   "tier": 3,
+   "aliases": [
+    "Gremlins"
+   ]
+  },
+  {
+   "answer": "Imp",
+   "tier": 3
+  },
+  {
+   "answer": "Hinzelmann",
+   "tier": 3
+  },
+  {
+   "answer": "Kobold",
+   "tier": 3
+  },
+  {
+   "answer": "Nisse",
+   "tier": 3,
+   "aliases": [
+    "Tomte"
+   ]
+  },
+  {
+   "answer": "Ratatoskr",
+   "tier": 3
+  },
+  {
+   "answer": "Heyoka",
+   "tier": 3
+  },
+  {
+   "answer": "Saci",
+   "tier": 3,
+   "aliases": [
+    "Saci-Pererê"
+   ]
+  },
+  {
+   "answer": "Curupira",
+   "tier": 3
+  },
+  {
+   "answer": "Duende",
+   "tier": 3
+  },
+  {
+   "answer": "El Pombero",
+   "tier": 3,
+   "aliases": [
+    "Pombero"
+   ]
+  },
+  {
+   "answer": "Tokoloshe",
+   "tier": 3
+  },
+  {
+   "answer": "Kaggen",
+   "tier": 3,
+   "aliases": [
+    "Cagn",
+    "Mantis"
+   ]
+  },
+  {
+   "answer": "Ture",
+   "tier": 3
+  },
+  {
+   "answer": "Bamapana",
+   "tier": 3
+  },
+  {
+   "answer": "Wurrunna",
+   "tier": 3
+  },
+  {
+   "answer": "Crow",
+   "tier": 3,
+   "aliases": [
+    "Waa",
+    "Wahn"
+   ]
+  },
+  {
+   "answer": "Eaglehawk and Crow",
+   "tier": 3
+  },
+  {
+   "answer": "Susanoo",
+   "tier": 3
+  },
+  {
+   "answer": "Kappa",
+   "tier": 3
+  },
+  {
+   "answer": "Tengu",
+   "tier": 3
+  },
+  {
+   "answer": "Huli jing",
+   "tier": 3
+  },
+  {
+   "answer": "Zhu Bajie",
+   "tier": 3,
+   "aliases": [
+    "Pigsy"
+   ]
+  },
+  {
+   "answer": "Ji Gong",
+   "tier": 3
+  },
+  {
+   "answer": "Dongfang Shuo",
+   "tier": 3
+  },
+  {
+   "answer": "Nezha",
+   "tier": 3
+  },
+  {
+   "answer": "Narada",
+   "tier": 3
+  },
+  {
+   "answer": "Shakuni",
+   "tier": 3
+  },
+  {
+   "answer": "Tenali Rama",
+   "tier": 3,
+   "aliases": [
+    "Tenali Raman"
+   ]
+  },
+  {
+   "answer": "Birbal",
+   "tier": 3
+  },
+  {
+   "answer": "Gopal Bhar",
+   "tier": 3
+  },
+  {
+   "answer": "Mulla Do Piaza",
+   "tier": 3
+  },
+  {
+   "answer": "Si Djeha",
+   "tier": 3
+  },
+  {
+   "answer": "Bahlul",
+   "tier": 3
+  },
+  {
+   "answer": "Uncle Tompa",
+   "tier": 3,
+   "aliases": [
+    "Aku Tonpa"
+   ]
+  },
+  {
+   "answer": "Aldar Kose",
+   "tier": 3
+  },
+  {
+   "answer": "Kemine",
+   "tier": 3
+  },
+  {
+   "answer": "Ferris Bueller",
+   "tier": 3
+  },
+  {
+   "answer": "Calvin",
+   "tier": 3,
+   "aliases": [
+    "Calvin and Hobbes"
+   ]
+  },
+  {
+   "answer": "Zack Morris",
+   "tier": 3
+  },
+  {
+   "answer": "Speedy Gonzales",
+   "tier": 3
+  },
+  {
+   "answer": "Heckle and Jeckle",
+   "tier": 3
+  },
+  {
+   "answer": "Screwy Squirrel",
+   "tier": 3
+  },
+  {
+   "answer": "Dennis the Menace UK",
+   "tier": 3,
+   "aliases": [
+    "Gnasher"
+   ]
+  },
+  {
+   "answer": "Minnie the Minx",
+   "tier": 3
+  },
+  {
+   "answer": "Roger the Dodger",
+   "tier": 3
+  },
+  {
+   "answer": "Blackadder",
+   "tier": 3,
+   "aliases": [
+    "Edmund Blackadder"
+   ]
+  },
+  {
+   "answer": "Del Boy",
+   "tier": 3,
+   "aliases": [
+    "Derek Trotter"
+   ]
+  },
+  {
+   "answer": "Arthur Daley",
+   "tier": 3
+  },
+  {
+   "answer": "Sergeant Bilko",
+   "tier": 3,
+   "aliases": [
+    "Bilko"
+   ]
+  },
+  {
+   "answer": "Arsène Lupin",
+   "tier": 3
+  },
+  {
+   "answer": "Lupin III",
+   "tier": 3,
+   "aliases": [
+    "Lupin the Third"
+   ]
+  },
+  {
+   "answer": "Carmen Sandiego",
+   "tier": 3
+  },
+  {
+   "answer": "Swiper",
+   "tier": 3,
+   "aliases": [
+    "Swiper the Fox"
+   ]
+  },
+  {
+   "answer": "Honest John",
+   "tier": 3,
+   "aliases": [
+    "J. Worthington Foulfellow"
+   ]
+  },
+  {
+   "answer": "Flynn Rider",
+   "tier": 3,
+   "aliases": [
+    "Eugene Fitzherbert"
+   ]
+  },
+  {
+   "answer": "Nick Wilde",
+   "tier": 3
+  },
+  {
+   "answer": "Stitch",
+   "tier": 3,
+   "aliases": [
+    "Experiment 626"
+   ]
+  },
+  {
+   "answer": "Feste",
+   "tier": 3
+  },
+  {
+   "answer": "Falstaff",
+   "tier": 3,
+   "aliases": [
+    "Sir John Falstaff"
+   ]
+  },
+  {
+   "answer": "Mr Mischief",
+   "tier": 3,
+   "aliases": [
+    "Little Miss Naughty",
+    "Little Miss Trouble",
+    "Mr Mischief and Little Miss Naughty"
+   ]
+  },
+  {
+   "answer": "Ratbag",
+   "tier": 3,
+   "aliases": [
+    "Ratbags"
+   ]
+  },
+  {
+   "answer": "The Fox from The Gruffalo",
+   "tier": 3,
+   "aliases": [
+    "Mouse from The Gruffalo",
+    "The Gruffalo's mouse",
+    "The Mouse"
+   ]
+  },
+  {
+   "answer": "Mrs Twit",
+   "tier": 3,
+   "aliases": [
+    "Mr Twit",
+    "The Twits"
+   ]
+  },
+  {
+   "answer": "George Kranky",
+   "tier": 3,
+   "aliases": [
+    "George's Marvellous Medicine"
+   ]
+  },
+  {
+   "answer": "The Fox and the Cat",
+   "tier": 3,
+   "aliases": [
+    "Fox and Cat from Pinocchio"
+   ]
+  },
+  {
+   "answer": "Mr. Toad",
+   "tier": 3,
+   "aliases": [
+    "Toad of Toad Hall"
+   ]
+  },
+  {
+   "answer": "Tibert",
+   "tier": 4,
+   "aliases": [
+    "Tybalt the cat"
+   ]
+  },
+  {
+   "answer": "Wisakedjak",
+   "tier": 4,
+   "aliases": [
+    "Wesakechak",
+    "Whiskey Jack"
+   ]
+  },
+  {
+   "answer": "Mink",
+   "tier": 4,
+   "aliases": [
+    "Mink trickster"
+   ]
+  },
+  {
+   "answer": "Blue Jay",
+   "tier": 4,
+   "aliases": [
+    "Blue Jay trickster"
+   ]
+  },
+  {
+   "answer": "Ictinike",
+   "tier": 4
+  },
+  {
+   "answer": "Napi",
+   "tier": 4,
+   "aliases": [
+    "Old Man Napi"
+   ]
+  },
+  {
+   "answer": "Sendeh",
+   "tier": 4
+  },
+  {
+   "answer": "Nihansan",
+   "tier": 4
+  },
+  {
+   "answer": "Syrdon",
+   "tier": 6,
+   "lore": "The scheming trickster of the Ossetian Nart sagas, whose cunning both saves and torments the Nart heroes again and again."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Zeus",
+   "aliases": [
+    "Thor",
+    "Odin",
+    "Athena"
+   ],
+   "reason": "Plenty of mischief, but they are not trickster figures in the stories."
+  }
+ ],
+ "section": "Society"
+}

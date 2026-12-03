@@ -1,0 +1,1605 @@
+{
+ "id": "statistics-water-sports",
+ "text": "Name a water sport.",
+ "category": "sport",
+ "flavor": "Down here everything is a water sport. Up there, they still think they can choose.",
+ "rules": "Any sport done in, on or under the water, fishing included, from the Olympic ones to the stranger pastimes of riverbanks and bogs. Anything on ice, snow or sand doesn't count.",
+ "answers": [
+  {
+   "answer": "Swimming",
+   "aliases": [
+    "Swim",
+    "Competitive swimming",
+    "Freestyle swimming",
+    "Masters swimming",
+    "Pool swimming",
+    "Lap swimming",
+    "Laps",
+    "Swimming laps",
+    "Swim meet",
+    "Swimming race",
+    "Swimming carnival"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Swimming carnival"
+     ],
+     "line": "Mostly ribbons and sunburn, but there's swimming in it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Diving",
+   "aliases": [
+    "Springboard diving",
+    "Platform diving",
+    "Highboard diving",
+    "Synchronised diving",
+    "Synchronized diving",
+    "Competitive diving",
+    "High board"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water polo",
+   "tier": 1
+  },
+  {
+   "answer": "Surfing",
+   "aliases": [
+    "Surf",
+    "Surfboarding",
+    "Longboard surfing",
+    "Wave surfing",
+    "Boardriding",
+    "Wave riding"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Windsurfing",
+   "aliases": [
+    "Boardsailing",
+    "Sailboarding",
+    "Windfoiling",
+    "Wave sailing",
+    "Windsurf"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kitesurfing",
+   "aliases": [
+    "Kiteboarding",
+    "Kite foiling",
+    "Kiting",
+    "Kitesurf",
+    "Kiteboard"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Water skiing",
+   "aliases": [
+    "Slalom waterskiing",
+    "Trick skiing",
+    "Water ski",
+    "Water ski jumping",
+    "Slalom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sailing",
+   "aliases": [
+    "Yachting",
+    "Yacht racing",
+    "Sailboat racing",
+    "Sail racing",
+    "Yacht sailing",
+    "Saiing",
+    "Fleet racing",
+    "Sailing regatta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rowing",
+   "aliases": [
+    "Crew",
+    "Sweep rowing",
+    "Competitive rowing",
+    "Rowing regatta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Canoeing",
+   "aliases": [
+    "Canoe",
+    "Paddling",
+    "Canadian canoeing",
+    "Whitewater canoeing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kayaking",
+   "aliases": [
+    "Kayak",
+    "Whitewater kayaking",
+    "River kayaking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rafting",
+   "aliases": [
+    "White-water rafting",
+    "River rafting"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scuba diving",
+   "aliases": [
+    "Scuba",
+    "Sub-aqua",
+    "Sub aqua diving",
+    "Drift diving",
+    "Deep-sea diving",
+    "Sport diving",
+    "Recreational diving",
+    "Reef diving",
+    "Night diving"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Paddleboarding",
+   "aliases": [
+    "Stand-up paddleboarding",
+    "SUP",
+    "Stand-up paddle",
+    "Stand-up paddling",
+    "Paddleboard racing",
+    "Board paddling",
+    "SUP yoga",
+    "Paddle board"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Synchronised swimming",
+   "aliases": [
+    "Synchronized swimming",
+    "Artistic swimming",
+    "Synchro",
+    "Water ballet"
+   ],
+   "tier": 1,
+   "lore": "It started out as water ballet, and was renamed artistic swimming in 2017."
+  },
+  {
+   "answer": "Bodyboarding",
+   "aliases": [
+    "Boogie boarding",
+    "Bodyboard",
+    "Boogie board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wakeboarding",
+   "aliases": [
+    "Cable wakeboarding",
+    "Skurfing",
+    "Wakeboard",
+    "Wateboarding",
+    "Wakerboarding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jet skiing",
+   "aliases": [
+    "Jet ski",
+    "Jet ski racing",
+    "Personal watercraft racing",
+    "Aquabike",
+    "Aquabike racing",
+    "Waverunning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Parasailing",
+   "aliases": [
+    "Parascending",
+    "Parakiting",
+    "Parasail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snorkelling",
+   "aliases": [
+    "Snorkeling",
+    "Snorkel",
+    "Skin diving"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Freediving",
+   "aliases": [
+    "Apnoea",
+    "Apnea",
+    "Breath-hold diving",
+    "Freedive",
+    "Free immersion",
+    "Static apnoea",
+    "Static apnea",
+    "Dynamic apnoea",
+    "Dynamic apnea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cliff diving",
+   "tier": 2
+  },
+  {
+   "answer": "Open water swimming",
+   "aliases": [
+    "Marathon swimming",
+    "Long-distance swimming",
+    "Ocean swimming",
+    "Endurance swimming",
+    "Open water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild swimming",
+   "aliases": [
+    "Outdoor swimming",
+    "Sea swimming",
+    "River swimming",
+    "Lake swimming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canoe slalom",
+   "aliases": [
+    "Slalom canoeing",
+    "Whitewater slalom",
+    "Kayak slalom",
+    "Slalom kayaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canoe sprint",
+   "aliases": [
+    "Sprint canoeing",
+    "Flatwater racing",
+    "Sprint kayaking",
+    "Kayak sprint",
+    "Flatwater canoeing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon boat racing",
+   "aliases": [
+    "Dragon boating",
+    "Dragon boat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinghy sailing",
+   "aliases": [
+    "Dinghy racing",
+    "Skiff sailing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Powerboat racing",
+   "aliases": [
+    "Powerboating",
+    "Motorboat racing",
+    "Speedboat racing",
+    "F1 powerboat",
+    "Formula 1 powerboat",
+    "Offshore powerboat racing",
+    "Electric boat racing",
+    "Motorboating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fishing",
+   "aliases": [
+    "Angling",
+    "Sport fishing",
+    "Game fishing",
+    "Coarse fishing",
+    "Match fishing",
+    "Carp fishing",
+    "Competitive fishing",
+    "Bass fishing",
+    "Salmon fishing",
+    "Pike fishing",
+    "Freshwater fishing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coasteering",
+   "tier": 2
+  },
+  {
+   "answer": "Canyoning",
+   "aliases": [
+    "Canyoneering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Triathlon",
+   "aliases": [
+    "Ironman",
+    "Ironman triathlon"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Two thirds of it happen on dry land. The deep only cares about the first third, but counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spearfishing",
+   "aliases": [
+    "Underwater fishing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lifesaving",
+   "aliases": [
+    "Lifesaving sport",
+    "Surf lifesaving",
+    "Pool lifesaving",
+    "Lifeguarding",
+    "Surf swimming",
+    "Surf ironman",
+    "Ironwoman",
+    "Surf ironwoman",
+    "Nippers",
+    "Surf carnival"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Nippers"
+     ],
+     "line": "Surf lifesaving for the under-14s. Small, but counted."
+    },
+    {
+     "said": [
+      "Surf carnival"
+     ],
+     "line": "A beach full of surf lifesaving races. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Underwater hockey",
+   "aliases": [
+    "Octopush",
+    "UWH"
+   ],
+   "tier": 3,
+   "lore": "Invented in Southsea in 1954 to keep divers busy in winter. Its first name, Octopush, came from eight-a-side teams and a stick called a pusher."
+  },
+  {
+   "answer": "High diving",
+   "tier": 3
+  },
+  {
+   "answer": "Sea kayaking",
+   "aliases": [
+    "Sea kayak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canoe polo",
+   "aliases": [
+    "Kayak polo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Outrigger canoeing",
+   "aliases": [
+    "Outrigger canoe racing",
+    "Outrigger",
+    "Va'a",
+    "Waka ama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sculling",
+   "aliases": [
+    "Single sculls",
+    "Double sculls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punting",
+   "aliases": [
+    "Punt racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kneeboarding",
+   "aliases": [
+    "Kneeboard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skimboarding",
+   "tier": 3
+  },
+  {
+   "answer": "Bodysurfing",
+   "tier": 3
+  },
+  {
+   "answer": "Big wave surfing",
+   "tier": 3
+  },
+  {
+   "answer": "Wingfoiling",
+   "aliases": [
+    "Winging",
+    "Wing foil",
+    "Wing surfing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wakesurfing",
+   "tier": 3
+  },
+  {
+   "answer": "Tubing",
+   "aliases": [
+    "Water tubing",
+    "River tubing",
+    "Towable tubing",
+    "Inner tubing"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Sitting in a rubber ring while something drags you about. A sport in the loosest sense. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fly fishing",
+   "aliases": [
+    "Fly angling",
+    "Tenkara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea fishing",
+   "aliases": [
+    "Sea angling",
+    "Deep-sea fishing",
+    "Big-game fishing",
+    "Surfcasting",
+    "Surf fishing",
+    "Rock fishing",
+    "Beach fishing",
+    "Shore fishing",
+    "Boat fishing",
+    "Marlin fishing",
+    "Tuna fishing",
+    "Saltwater fishing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cliff jumping",
+   "aliases": [
+    "Tombstoning",
+    "Bridge jumping",
+    "Pier jumping"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorge walking",
+   "aliases": [
+    "Ghyll scrambling",
+    "Gorge scrambling",
+    "River trekking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cave diving",
+   "aliases": [
+    "Cavern diving",
+    "Cenote diving"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice swimming",
+   "aliases": [
+    "Winter swimming",
+    "Cold water swimming",
+    "Cold water dipping",
+    "Sea dipping",
+    "Ice mile",
+    "Polar plunge",
+    "Polar bear swim",
+    "Polar bear plunge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Channel swimming",
+   "aliases": [
+    "Swimming the Channel",
+    "English Channel swimming"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Offshore sailing",
+   "aliases": [
+    "Ocean racing",
+    "Ocean sailing",
+    "Round-the-world sailing",
+    "Offshore yacht racing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catamaran sailing",
+   "aliases": [
+    "Catamaran racing",
+    "Catamaran",
+    "Hobie cat",
+    "Hobie",
+    "Cat sailing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boating",
+   "aliases": [
+    "Boat racing",
+    "Narrowboating",
+    "Canal boating",
+    "Pedalo",
+    "Pedal boat",
+    "Pedal boating",
+    "Paddle boat",
+    "Swan boat",
+    "Houseboating"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Being in a boat. The deep struggles to call it a sport, but here we are. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bog snorkelling",
+   "aliases": [
+    "Bog snorkeling"
+   ],
+   "tier": 3,
+   "lore": "Two lengths of a trench cut through a Welsh peat bog, flippers only. Proper swimming strokes are against the rules."
+  },
+  {
+   "answer": "Finswimming",
+   "aliases": [
+    "Monofin swimming"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Underwater rugby",
+   "aliases": [
+    "UWR"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Aquathlon",
+   "tier": 4
+  },
+  {
+   "answer": "Swimrun",
+   "tier": 4
+  },
+  {
+   "answer": "Barefoot skiing",
+   "aliases": [
+    "Barefoot waterskiing",
+    "Barefooting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tow-in surfing",
+   "aliases": [
+    "Tow surfing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Foiling",
+   "aliases": [
+    "Hydrofoiling",
+    "Foil surfing",
+    "Foilboarding",
+    "Surf foiling",
+    "Hydrofoil surfing",
+    "Pumpfoiling",
+    "Hydrofoil"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Flyboarding",
+   "aliases": [
+    "Flyboard",
+    "Water jetpacking",
+    "Jetpacking",
+    "Jetpack"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wakeskating",
+   "tier": 4
+  },
+  {
+   "answer": "Banana boating",
+   "aliases": [
+    "Banana boat",
+    "Banana boat riding"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Being towed along on an inflatable banana. Sport is a strong word. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "River surfing",
+   "aliases": [
+    "Standing wave surfing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Surf skiing",
+   "aliases": [
+    "Surfski",
+    "Surfski paddling",
+    "Canoe ocean racing",
+    "Ocean ski racing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Freestyle kayaking",
+   "aliases": [
+    "Playboating",
+    "Rodeo kayaking",
+    "Canoe freestyle",
+    "Freestyle canoeing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Canoe marathon",
+   "aliases": [
+    "Marathon canoeing",
+    "Marathon kayaking"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kayak cross",
+   "aliases": [
+    "Extreme slalom",
+    "Extreme canoe slalom"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coastal rowing",
+   "aliases": [
+    "Beach sprint rowing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ocean rowing",
+   "tier": 4
+  },
+  {
+   "answer": "Gig racing",
+   "aliases": [
+    "Pilot gig racing",
+    "Gig rowing",
+    "Cornish pilot gig racing"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Raft racing",
+   "tier": 4
+  },
+  {
+   "answer": "Packrafting",
+   "tier": 4
+  },
+  {
+   "answer": "Hydrospeed",
+   "aliases": [
+    "Riverboarding",
+    "White-water sledging",
+    "Body rafting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Match racing",
+   "tier": 4
+  },
+  {
+   "answer": "Hydroplane racing",
+   "aliases": [
+    "Hydroplane",
+    "Unlimited hydroplane racing",
+    "Hydroplaning"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kayak fishing",
+   "tier": 4
+  },
+  {
+   "answer": "Wreck diving",
+   "tier": 4
+  },
+  {
+   "answer": "Water jousting",
+   "aliases": [
+    "Nautical jousting",
+    "Joute nautique",
+    "Boat jousting"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Log rolling",
+   "aliases": [
+    "Birling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Water aerobics",
+   "aliases": [
+    "Aqua aerobics",
+    "Aquafit",
+    "Aqua fitness",
+    "Aqua Zumba",
+    "Aquarobics"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Exercise in a pool, to music. A sport, if the instructor says so. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Para swimming",
+   "aliases": [
+    "Paralympic swimming"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wildwater canoeing",
+   "aliases": [
+    "Wildwater racing",
+    "Downriver racing",
+    "Wildwater kayaking"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stone skimming",
+   "aliases": [
+    "Stone skipping",
+    "Skimming stones",
+    "Rock skipping",
+    "Ducks and drakes",
+    "Skimming"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Throwing a rock at a lake. There are world championships, apparently. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Indoor surfing",
+   "aliases": [
+    "Flowriding",
+    "Flowboarding"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Modern pentathlon",
+   "aliases": [
+    "Pentathlon"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "One event in five gets you wet. Generous. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Snake boat racing",
+   "aliases": [
+    "Snake boat race",
+    "Vallam kali"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Marco Polo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A pool game more than a sport, but nobody plays it on land. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Underwater football",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater orienteering",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater target shooting",
+   "tier": 5
+  },
+  {
+   "answer": "Underwater photography",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Taking pictures underwater. A sport by the deep's very loose standards. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Mermaiding",
+   "aliases": [
+    "Mermaid swimming"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Swimming in a fabric fish tail. The deep relates, and counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Water volleyball",
+   "tier": 5
+  },
+  {
+   "answer": "Water basketball",
+   "tier": 5
+  },
+  {
+   "answer": "Inner tube water polo",
+   "aliases": [
+    "Tube water polo"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "eFoiling",
+   "aliases": [
+    "Efoil"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Prone paddleboarding",
+   "aliases": [
+    "Prone paddling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Waveski surfing",
+   "aliases": [
+    "Waveski"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bellyboarding",
+   "tier": 5
+  },
+  {
+   "answer": "Tidal bore surfing",
+   "aliases": [
+    "Bore surfing",
+    "Bore riding"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surf kayaking",
+   "aliases": [
+    "Kayak surfing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Squirt boating",
+   "tier": 5
+  },
+  {
+   "answer": "Creeking",
+   "tier": 5
+  },
+  {
+   "answer": "Coracle racing",
+   "aliases": [
+    "Coracle",
+    "Coracling"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bathtub racing",
+   "aliases": [
+    "Tub racing"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Racing bathtubs on open water. The deep does not ask where the plug goes. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Gondola racing",
+   "tier": 5
+  },
+  {
+   "answer": "Pumpkin regatta",
+   "aliases": [
+    "Pumpkin boat racing",
+    "Giant pumpkin regatta"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Racing across a lake in a hollowed-out giant pumpkin. Real, and the deep is delighted. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cardboard boat racing",
+   "aliases": [
+    "Cardboard boat race"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Keelboat racing",
+   "aliases": [
+    "Keelboat sailing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Model yachting",
+   "aliases": [
+    "Radio sailing",
+    "Model yacht racing",
+    "Model boat racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Canoe sailing",
+   "tier": 5
+  },
+  {
+   "answer": "Drag boat racing",
+   "tier": 5
+  },
+  {
+   "answer": "Jet boat racing",
+   "aliases": [
+    "Jet sprint",
+    "Jetsprinting",
+    "Jet sprint boat racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cable skiing",
+   "aliases": [
+    "Cable waterskiing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Show skiing",
+   "aliases": [
+    "Water ski show"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Surf boat racing",
+   "aliases": [
+    "Surfboat rowing",
+    "Surf boats"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "IRB racing",
+   "aliases": [
+    "Inflatable rescue boat racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Noodling",
+   "aliases": [
+    "Hand fishing",
+    "Catfish noodling",
+    "Trout tickling",
+    "Fish tickling"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Catching catfish by putting your hand in their mouth. A sport, and a brave one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bowfishing",
+   "tier": 5
+  },
+  {
+   "answer": "Crabbing",
+   "aliases": [
+    "Crab fishing",
+    "Gillying"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Dangling bacon off a pier on a string. A sport, the seaside insists. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Ice diving",
+   "aliases": [
+    "Under-ice diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Technical diving",
+   "aliases": [
+    "Tech diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Snuba",
+   "tier": 5
+  },
+  {
+   "answer": "Aqua jogging",
+   "aliases": [
+    "Deep water running",
+    "Water running",
+    "Aqua running",
+    "Water walking"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Poohsticks",
+   "tier": 5
+  },
+  {
+   "answer": "Hovercraft racing",
+   "tier": 5
+  },
+  {
+   "answer": "Water zorbing",
+   "aliases": [
+    "Aqua zorbing",
+    "Water walking ball"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "River bugging",
+   "tier": 5
+  },
+  {
+   "answer": "Swamp soccer",
+   "aliases": [
+    "Swamp football"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ice canoeing",
+   "aliases": [
+    "Ice canoe racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paracanoe",
+   "aliases": [
+    "Paracanoeing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Raft building",
+   "tier": 5
+  },
+  {
+   "answer": "Dock diving",
+   "aliases": [
+    "Dock jumping",
+    "DockDogs"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dog surfing",
+   "tier": 5
+  },
+  {
+   "answer": "Submarine racing",
+   "aliases": [
+    "Human-powered submarine racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aquaplaning",
+   "aliases": [
+    "Aquaplane riding"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Underwater ice hockey",
+   "tier": 5
+  },
+  {
+   "answer": "Fixed-seat rowing",
+   "tier": 5
+  },
+  {
+   "answer": "Skiffing",
+   "aliases": [
+    "Skiff racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Speed sailing",
+   "tier": 5
+  },
+  {
+   "answer": "Water ski racing",
+   "aliases": [
+    "Ski racing"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Ski racing"
+     ],
+     "line": "On snow it wouldn't count. On a river it's water ski racing, and it does. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Para rowing",
+   "aliases": [
+    "Adaptive rowing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pond skimming",
+   "aliases": [
+    "Pond skim",
+    "Slush cup"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Watercross",
+   "aliases": [
+    "Snowmobile watercross",
+    "Snowmobile skipping"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jet surfing",
+   "aliases": [
+    "JetSurf",
+    "Motorised surfing",
+    "Motorized surfing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Plunging",
+   "aliases": [
+    "Plunge for distance",
+    "Plunge"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dødsing",
+   "aliases": [
+    "Death diving",
+    "Døds"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Manu jumping",
+   "aliases": [
+    "Manu",
+    "Manu diving"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Splashdiving",
+   "aliases": [
+    "Arschbombe",
+    "Bombing",
+    "Bomb diving",
+    "Bombs",
+    "Cannonball",
+    "Cannonballing",
+    "Belly flop",
+    "Belly flopping"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A competitive bomb dive, scored on the size of the splash. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Currach racing",
+   "aliases": [
+    "Curragh racing",
+    "Naomhóg racing"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zapcat racing",
+   "aliases": [
+    "Zapcat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Biathle",
+   "tier": 5
+  },
+  {
+   "answer": "Team racing",
+   "tier": 5
+  },
+  {
+   "answer": "Aqua cycling",
+   "aliases": [
+    "Aqua spinning"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cage diving",
+   "aliases": [
+    "Shark cage diving",
+    "Shark diving",
+    "Swimming with sharks"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Less a sport than paying to be shark bait. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Pearl diving",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A trade more than a sport, but it's all done under the water. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Fierljeppen",
+   "aliases": [
+    "Canal vaulting",
+    "Canal jumping",
+    "Ditch vaulting",
+    "Polsstokverspringen"
+   ],
+   "tier": 6,
+   "lore": "Vaulting across Dutch canals on a pole up to 13 metres long. The West Frisian name means 'far leaping'."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Ice hockey",
+   "aliases": [
+    "Curling",
+    "Figure skating",
+    "Ice skating",
+    "Speed skating",
+    "Skating",
+    "Bandy",
+    "Ice fishing",
+    "Ice yachting",
+    "Iceboating",
+    "Ice climbing",
+    "Bobsleigh",
+    "Luge",
+    "Skeleton"
+   ],
+   "reason": "That's done on ice, which doesn't count here."
+  },
+  {
+   "answer": "Skiing",
+   "aliases": [
+    "Snow skiing",
+    "Snowboarding",
+    "Snowkiting",
+    "Ski jumping"
+   ],
+   "reason": "That's on snow. Water skiing would be fine."
+  },
+  {
+   "answer": "Beach volleyball",
+   "aliases": [
+    "Beach football",
+    "Beach soccer",
+    "Beach rugby",
+    "Beach handball",
+    "Beach tennis",
+    "Footvolley",
+    "Beach flags",
+    "Beach cricket"
+   ],
+   "reason": "Played on the sand, not in the water."
+  },
+  {
+   "answer": "Sandboarding",
+   "aliases": [
+    "Land yachting",
+    "Land sailing",
+    "Sand yachting",
+    "Kite buggying"
+   ],
+   "reason": "That's on sand dunes, not water."
+  },
+  {
+   "answer": "Indoor rowing",
+   "aliases": [
+    "Rowing machine",
+    "Ergometer",
+    "Erg"
+   ],
+   "reason": "No water involved, just a machine."
+  },
+  {
+   "answer": "Breaststroke",
+   "aliases": [
+    "Butterfly",
+    "Backstroke",
+    "Front crawl",
+    "Crawl",
+    "Freestyle",
+    "Medley",
+    "Individual medley",
+    "Sidestroke",
+    "Doggy paddle",
+    "Dog paddle"
+   ],
+   "reason": "That's a stroke. The sport is swimming."
+  },
+  {
+   "answer": "Laser",
+   "aliases": [
+    "ILCA",
+    "Finn",
+    "49er",
+    "Optimist",
+    "Topper",
+    "Nacra 17",
+    "470"
+   ],
+   "reason": "That's a sailing class. The sport is sailing."
+  },
+  {
+   "answer": "The Boat Race",
+   "aliases": [
+    "America's Cup",
+    "Henley Regatta",
+    "Henley",
+    "Cowes Week",
+    "Regatta",
+    "Fastnet",
+    "Vendée Globe",
+    "Sydney to Hobart",
+    "Head of the River"
+   ],
+   "reason": "That's an event. Name the sport."
+  },
+  {
+   "answer": "Aquatics",
+   "aliases": [
+    "Water sports",
+    "Water sport"
+   ],
+   "reason": "That's the whole family. Name one sport."
+  },
+  {
+   "answer": "Water slide",
+   "aliases": [
+    "Water park",
+    "Lazy river",
+    "Sunbathing",
+    "Water fight",
+    "Water balloon fight",
+    "Water pistol fight",
+    "Wave pool",
+    "Cruising",
+    "Cruise",
+    "Cruise ship",
+    "Whale watching",
+    "Sandcastles",
+    "Sandcastle building",
+    "Building sandcastles"
+   ],
+   "reason": "Fun, but not a sport."
+  },
+  {
+   "answer": "Pool",
+   "aliases": [
+    "Billiards"
+   ],
+   "reason": "Played on a table, and kept well away from water."
+  },
+  {
+   "answer": "Jousting",
+   "reason": "That one's on horseback. Try it on water."
+  },
+  {
+   "answer": "Polo",
+   "aliases": [
+    "Horse polo"
+   ],
+   "reason": "Polo on horseback doesn't count. Water polo would."
+  },
+  {
+   "answer": "Swan upping",
+   "reason": "A royal count of swans on the Thames, not a sport."
+  },
+  {
+   "answer": "Duck diving",
+   "reason": "That's how a surfer slips under a wave, not a sport of its own."
+  },
+  {
+   "answer": "Mud racing",
+   "aliases": [
+    "Mud wrestling"
+   ],
+   "reason": "Mud isn't water, however hard it tries."
+  },
+  {
+   "answer": "Waterboarding",
+   "aliases": [
+    "Water torture"
+   ],
+   "reason": "That's a form of torture, not a sport."
+  },
+  {
+   "answer": "Swimming pool",
+   "reason": "That's the place, not the sport. The sport is swimming."
+  },
+  {
+   "answer": "Coxless four",
+   "aliases": [
+    "Coxless pair",
+    "Coxed four",
+    "Coxed pair",
+    "Eights",
+    "Eight"
+   ],
+   "reason": "That's a rowing boat class. The sport is rowing."
+  }
+ ],
+ "section": "Stats in life"
+}

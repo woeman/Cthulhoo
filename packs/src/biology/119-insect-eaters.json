@@ -1,0 +1,985 @@
+{
+ "id": "biology-insect-eaters",
+ "text": "Name an animal that eats insects.",
+ "category": "nature",
+ "flavor": "Crunch, snap, gone. In the dark water, small things are always somebody's supper.",
+ "rules": "Any animal that eats insects as a main part of its diet, whether it hunts them, licks them up or traps them.",
+ "answers": [
+  {
+   "answer": "Anteater",
+   "aliases": [
+    "Anteaters",
+    "Giant anteater",
+    "Anteeter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidnas",
+    "Ekidna",
+    "Echidner",
+    "Short-beaked echidna",
+    "Spiny anteater"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Frog",
+   "aliases": [
+    "Frogs",
+    "Toad",
+    "Toads",
+    "Tree frog",
+    "Cane toad",
+    "Frogg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards",
+    "Skink",
+    "Skinks",
+    "Blue-tongue",
+    "Blue-tongued lizard",
+    "Lizzard"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spider",
+   "aliases": [
+    "Spiders",
+    "Huntsman",
+    "Daddy long legs",
+    "Redback",
+    "Orb weaver",
+    "Spyder"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Microbat",
+    "Microbats",
+    "Insect-eating bat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds"
+   ],
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "A whole class rather than one animal, but most of them snack on bugs. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chameleon",
+   "aliases": [
+    "Chameleons",
+    "Chamelion",
+    "Chamelon",
+    "Kameleon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Geckoes",
+    "Gekko",
+    "House gecko"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aardvark",
+   "aliases": [
+    "Aardvarks",
+    "Ardvark",
+    "Aardvarc"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pangolin",
+   "aliases": [
+    "Pangolins",
+    "Pangolen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Numbat",
+   "aliases": [
+    "Numbats",
+    "Banded anteater",
+    "Numbatt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armadillo",
+   "aliases": [
+    "Armadillos",
+    "Armadilo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hedgehog",
+   "aliases": [
+    "Hedgehogs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shrew",
+   "aliases": [
+    "Shrews",
+    "Tree shrew",
+    "Elephant shrew",
+    "Sengi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mole",
+   "aliases": [
+    "Moles",
+    "Star-nosed mole",
+    "Golden mole"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meerkat",
+   "aliases": [
+    "Meerkats",
+    "Meercat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aardwolf",
+   "aliases": [
+    "Aardwolves",
+    "Ardwolf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Praying mantis",
+   "aliases": [
+    "Mantis",
+    "Mantises",
+    "Preying mantis",
+    "Praying mantid",
+    "Mantids"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragonfly",
+   "aliases": [
+    "Dragonflies",
+    "Damselfly",
+    "Damselflies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ladybird",
+   "aliases": [
+    "Ladybirds",
+    "Ladybug",
+    "Ladybugs",
+    "Lady beetle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venus flytrap",
+   "aliases": [
+    "Flytrap",
+    "Venus flytraps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pitcher plant",
+   "aliases": [
+    "Pitcher plants",
+    "Sundew",
+    "Sundews",
+    "Butterwort",
+    "Bladderwort",
+    "Carnivorous plant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swallow",
+   "aliases": [
+    "Swallows",
+    "Welcome swallow",
+    "Barn swallow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swift",
+   "aliases": [
+    "Swifts",
+    "Swiftlet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Woodpecker",
+   "aliases": [
+    "Woodpeckers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kookaburra",
+   "aliases": [
+    "Kookaburras",
+    "Kookabura"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magpie",
+   "aliases": [
+    "Magpies",
+    "Australian magpie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Willie wagtail",
+   "aliases": [
+    "Willy wagtail",
+    "Wagtail",
+    "Wagtails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fantail",
+   "aliases": [
+    "Fantails",
+    "Grey fantail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robin",
+   "aliases": [
+    "Robins",
+    "Red robin",
+    "Scarlet robin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bee-eater",
+   "aliases": [
+    "Rainbow bee-eater",
+    "Bee-eaters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flycatcher",
+   "aliases": [
+    "Flycatchers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wren",
+   "aliases": [
+    "Wrens",
+    "Fairy-wren",
+    "Blue wren",
+    "Superb fairy-wren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tawny frogmouth",
+   "aliases": [
+    "Frogmouth",
+    "Frogmouths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owl",
+   "aliases": [
+    "Owls",
+    "Owlet-nightjar",
+    "Boobook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nightjar",
+   "aliases": [
+    "Nightjars",
+    "Whip-poor-will",
+    "Nighthawk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chicken",
+   "aliases": [
+    "Chickens",
+    "Hen",
+    "Chooks",
+    "Chook"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Duck",
+   "aliases": [
+    "Ducks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Starlings",
+    "Myna",
+    "Mynas",
+    "Indian myna",
+    "Noisy miner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trout",
+   "aliases": [
+    "Trout fish",
+    "Rainbow trout",
+    "Brown trout"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish",
+   "aliases": [
+    "Archerfish",
+    "Mosquitofish",
+    "Gambusia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salamander",
+   "aliases": [
+    "Salamanders",
+    "Newt",
+    "Newts",
+    "Axolotl",
+    "Salamandar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
+   "aliases": [
+    "Blind snake",
+    "Thread snake",
+    "Green snake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tortoise",
+   "aliases": [
+    "Turtle",
+    "Box turtle",
+    "Turtles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dragon",
+   "aliases": [
+    "Bearded dragon",
+    "Beardie",
+    "Water dragon",
+    "Frill-necked lizard",
+    "Frillneck",
+    "Thorny devil"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarsier",
+   "aliases": [
+    "Tarsiers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bushbaby",
+   "aliases": [
+    "Galago"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys",
+    "Capuchin",
+    "Marmoset",
+    "Tamarin",
+    "Squirrel monkey"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chimpanzee",
+   "aliases": [
+    "Chimp",
+    "Chimps",
+    "Chimpanzees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bear",
+   "aliases": [
+    "Sloth bear",
+    "Sun bear",
+    "Black bear",
+    "Bears",
+    "Grizzly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Centipede",
+   "aliases": [
+    "Centipedes",
+    "Scolopendra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scorpion",
+   "aliases": [
+    "Scorpions",
+    "Scorpian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Assassin bug",
+   "aliases": [
+    "Assassin bugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Wasps",
+    "Hornet",
+    "Hornets",
+    "Paper wasp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants",
+    "Army ant",
+    "Army ants",
+    "Bull ant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ant lion",
+   "aliases": [
+    "Antlions",
+    "Doodlebug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lacewing",
+   "aliases": [
+    "Lacewings",
+    "Lacewing larva"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robber fly",
+   "aliases": [
+    "Robber flies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Platypuses",
+    "Platipus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandicoot",
+   "aliases": [
+    "Bandicoots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar glider",
+   "aliases": [
+    "Sugar gliders",
+    "Glider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dunnart",
+   "aliases": [
+    "Dunnarts",
+    "Antechinus",
+    "Antechinuses",
+    "Planigale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skunk",
+   "aliases": [
+    "Skunks",
+    "Raccoon",
+    "Racoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Badger",
+   "aliases": [
+    "Honey badger",
+    "Badgers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Opossum",
+   "aliases": [
+    "Opossums",
+    "Virginia opossum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
+   "aliases": [
+    "Bilbies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fox",
+   "aliases": [
+    "Bat-eared fox",
+    "Fennec fox",
+    "Fennec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Grasshopper mouse",
+    "Mice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Human",
+   "aliases": [
+    "Humans",
+    "People"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 3
+  },
+  {
+   "answer": "Tenrec",
+   "aliases": [
+    "Tenrecs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Solenodon",
+   "aliases": [
+    "Solenodons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desman",
+   "aliases": [
+    "Desmans",
+    "Pyrenean desman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tamandua",
+   "aliases": [
+    "Tamanduas",
+    "Silky anteater",
+    "Pygmy anteater"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kestrel",
+   "aliases": [
+    "Kestrels",
+    "Nankeen kestrel",
+    "Hobby"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pitta",
+   "aliases": [
+    "Pittas",
+    "Noisy pitta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Treecreeper",
+   "aliases": [
+    "Treecreepers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nuthatch",
+   "aliases": [
+    "Nuthatches"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tit",
+   "aliases": [
+    "Tits",
+    "Great tit",
+    "Blue tit",
+    "Chickadee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Warbler",
+   "aliases": [
+    "Warblers",
+    "Reed warbler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Honeyeater",
+   "aliases": [
+    "Honeyeaters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lyrebird",
+   "aliases": [
+    "Lyrebirds",
+    "Superb lyrebird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pardalote",
+   "aliases": [
+    "Pardalotes",
+    "Spotted pardalote"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thornbill",
+   "aliases": [
+    "Thornbills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drongo",
+   "aliases": [
+    "Drongos",
+    "Spangled drongo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo",
+   "aliases": [
+    "Cuckoos",
+    "Koel",
+    "Channel-billed cuckoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roller",
+   "aliases": [
+    "Dollarbird",
+    "Rollers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoopoe",
+   "aliases": [
+    "Hoopoes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxpecker",
+   "aliases": [
+    "Oxpeckers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cattle egret",
+   "aliases": [
+    "Egret",
+    "Egrets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibis",
+   "aliases": [
+    "Ibises",
+    "Bin chicken"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hornbill",
+   "aliases": [
+    "Hornbills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jacana",
+   "aliases": [
+    "Jacanas",
+    "Lotusbird"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bustard",
+   "aliases": [
+    "Bustards",
+    "Australian bustard",
+    "Plains turkey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipit",
+   "aliases": [
+    "Pipits",
+    "Lark",
+    "Skylark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antbird",
+   "aliases": [
+    "Antbirds",
+    "Antpitta",
+    "Antshrike"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horned lizard",
+   "aliases": [
+    "Horny toad",
+    "Horned toad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Moloch",
+   "aliases": [
+    "Thorny dragon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anole",
+   "aliases": [
+    "Anoles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tuatara",
+   "aliases": [
+    "Tuataras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Caecilian",
+   "aliases": [
+    "Caecilians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spitting spider",
+   "aliases": [
+    "Jumping spider",
+    "Jumping spiders",
+    "Wolf spider",
+    "Trapdoor spider"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Velvet worm",
+   "aliases": [
+    "Velvet worms",
+    "Peripatus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pseudoscorpion",
+   "aliases": [
+    "Pseudoscorpions",
+    "Book scorpion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water boatman",
+   "aliases": [
+    "Backswimmer",
+    "Water scorpion",
+    "Giant water bug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diving beetle",
+   "aliases": [
+    "Diving beetles",
+    "Tiger beetle",
+    "Ground beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glow-worm",
+   "aliases": [
+    "Glow worms",
+    "Fungus gnat larva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Waterwheel plant",
+   "aliases": [
+    "Aldrovanda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobra lily",
+   "aliases": [
+    "Darlingtonia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bolas spider",
+   "tier": 6,
+   "lore": "Swings a sticky ball on a silk thread and gives off a moth-like scent, so male moths fly straight to it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Cow",
+   "aliases": [
+    "Horse",
+    "Sheep",
+    "Rabbit",
+    "Kangaroo",
+    "Koala"
+   ],
+   "reason": "Plant-eaters. A bug in the grass is only ever a mouthful by accident."
+  },
+  {
+   "answer": "Insect",
+   "aliases": [
+    "Bug",
+    "Animal"
+   ],
+   "reason": "Too general. Which one eats them?"
+  }
+ ],
+ "section": "Animals"
+}

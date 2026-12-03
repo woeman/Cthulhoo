@@ -1,0 +1,3471 @@
+{
+ "id": "history-historic-battles",
+ "text": "Name a famous battle from before 1900.",
+ "category": "history",
+ "flavor": "Banners in the mud, drums across the field, and the sea fogs rolling in over the fallen standards.",
+ "rules": "Any real named land or sea battle or siege fought anywhere in the world before the year 1900.",
+ "answers": [
+  {
+   "answer": "Battle of Hastings",
+   "aliases": [
+    "Hastings",
+    "Battle of Hastings 1066",
+    "Hastings 1066",
+    "Battle of Hastins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Waterloo",
+   "aliases": [
+    "Waterloo",
+    "Battle of Waterlo",
+    "Waterlou"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Gettysburg",
+   "aliases": [
+    "Gettysburg",
+    "Battle of Gettisburg",
+    "Gettysberg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Trafalgar",
+   "aliases": [
+    "Trafalgar",
+    "Battle of Trafalger",
+    "Trafalger"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Thermopylae",
+   "aliases": [
+    "Thermopylae",
+    "Thermopoly",
+    "Thermopolae",
+    "Thermopyle",
+    "Battle of the 300",
+    "300 Spartans"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Agincourt",
+   "aliases": [
+    "Agincourt",
+    "Azincourt",
+    "Battle of Agincort"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of the Little Bighorn",
+   "aliases": [
+    "Little Bighorn",
+    "Custer's Last Stand",
+    "Battle of Little Big Horn",
+    "Battle of the Greasy Grass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Marathon",
+   "aliases": [
+    "Marathon",
+    "Battle of Marathon 490 BC"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Siege of Troy",
+   "aliases": [
+    "Trojan War",
+    "Fall of Troy",
+    "Battle of Troy"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Bunker Hill",
+   "aliases": [
+    "Bunker Hill",
+    "Breed's Hill"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Battle of Bosworth Field",
+   "aliases": [
+    "Bosworth",
+    "Battle of Bosworth",
+    "Bosworth Field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Culloden",
+   "aliases": [
+    "Culloden",
+    "Culloden Moor",
+    "Battle of Culodden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Bannockburn",
+   "aliases": [
+    "Bannockburn",
+    "Bannockburn 1314"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Stirling Bridge",
+   "aliases": [
+    "Stirling Bridge",
+    "Stirling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Crécy",
+   "aliases": [
+    "Crécy",
+    "Cressy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Poitiers",
+   "aliases": [
+    "Poitiers",
+    "Battle of Tours",
+    "Tours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Orléans",
+   "aliases": [
+    "Orléans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Naseby",
+   "aliases": [
+    "Naseby"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Marston Moor",
+   "aliases": [
+    "Marston Moor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Edgehill",
+   "aliases": [
+    "Edgehill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Boyne",
+   "aliases": [
+    "Boyne"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Blenheim",
+   "aliases": [
+    "Blenheim"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Austerlitz",
+   "aliases": [
+    "Austerlitz",
+    "Battle of the Three Emperors",
+    "Austerliz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Borodino",
+   "aliases": [
+    "Borodino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Leipzig",
+   "aliases": [
+    "Leipzig",
+    "Battle of the Nations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Jena",
+   "aliases": [
+    "Jena",
+    "Jena-Auerstedt",
+    "Battle of Jena-Auerstedt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Wagram",
+   "aliases": [
+    "Wagram"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Nile",
+   "aliases": [
+    "Battle of Aboukir Bay",
+    "Aboukir Bay",
+    "Nile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Pyramids",
+   "aliases": [
+    "Battle of Embabeh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Copenhagen",
+   "aliases": [
+    "Copenhagen 1801"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Salamanca",
+   "aliases": [
+    "Salamanca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Vitoria",
+   "aliases": [
+    "Vitoria"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Quatre Bras",
+   "aliases": [
+    "Quatre Bras"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Yorktown",
+   "aliases": [
+    "Siege of Yorktown",
+    "Yorktown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battles of Lexington and Concord",
+   "aliases": [
+    "Lexington and Concord",
+    "Lexington",
+    "Concord",
+    "Shot heard round the world"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Saratoga",
+   "aliases": [
+    "Saratoga",
+    "Battles of Saratoga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Trenton",
+   "aliases": [
+    "Trenton",
+    "Washington crossing the Delaware"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of New Orleans",
+   "aliases": [
+    "New Orleans 1815"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Alamo",
+   "aliases": [
+    "Alamo",
+    "Remember the Alamo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of San Jacinto",
+   "aliases": [
+    "San Jacinto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Antietam",
+   "aliases": [
+    "Antietam",
+    "Battle of Sharpsburg",
+    "Sharpsburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Bull Run",
+   "aliases": [
+    "Bull Run",
+    "First Bull Run",
+    "Manassas",
+    "First Manassas",
+    "Second Bull Run"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Fort Sumter",
+   "aliases": [
+    "Fort Sumter",
+    "Sumter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Shiloh",
+   "aliases": [
+    "Shiloh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Vicksburg",
+   "aliases": [
+    "Vicksburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Chancellorsville",
+   "aliases": [
+    "Chancellorsville"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Fredericksburg",
+   "aliases": [
+    "Fredericksburg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Chickamauga",
+   "aliases": [
+    "Chickamauga"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Appomattox Court House",
+   "aliases": [
+    "Appomattox"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Hampton Roads",
+   "aliases": [
+    "Monitor and Merrimack",
+    "Monitor vs Merrimack",
+    "Ironclads battle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Quebec",
+   "aliases": [
+    "Plains of Abraham",
+    "Battle of the Plains of Abraham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Lake Erie",
+   "aliases": [
+    "Lake Erie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Tippecanoe",
+   "aliases": [
+    "Tippecanoe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Isandlwana",
+   "aliases": [
+    "Isandlwana",
+    "Isandhlwana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Rorke's Drift",
+   "aliases": [
+    "Rorke's Drift"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Omdurman",
+   "aliases": [
+    "Omdurman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Adwa",
+   "aliases": [
+    "Adwa",
+    "Adowa",
+    "Battle of Adowa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charge of the Light Brigade",
+   "aliases": [
+    "Battle of Balaclava",
+    "Balaclava",
+    "Balaklava"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Sevastopol",
+   "aliases": [
+    "Sevastopol",
+    "Sebastopol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Inkerman",
+   "aliases": [
+    "Inkerman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Alma",
+   "aliases": [
+    "Alma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Solferino",
+   "aliases": [
+    "Solferino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Königgrätz",
+   "aliases": [
+    "Königgrätz",
+    "Battle of Sadowa",
+    "Sadowa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Sedan",
+   "aliases": [
+    "Sedan 1870"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Paris",
+   "aliases": [
+    "Siege of Paris 1870"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Gravelotte",
+   "aliases": [
+    "Gravelotte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Navarino",
+   "aliases": [
+    "Navarino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Lepanto",
+   "aliases": [
+    "Lepanto"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spanish Armada",
+   "aliases": [
+    "Defeat of the Spanish Armada",
+    "Battle of Gravelines",
+    "Gravelines",
+    "Armada"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Vienna",
+   "aliases": [
+    "Battle of Vienna",
+    "Vienna 1683",
+    "Siege of Vienna 1529"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fall of Constantinople",
+   "aliases": [
+    "Siege of Constantinople",
+    "Constantinople 1453"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Manzikert",
+   "aliases": [
+    "Manzikert",
+    "Malazgirt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Mohács",
+   "aliases": [
+    "Mohács"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Kosovo",
+   "aliases": [
+    "Kosovo Polje",
+    "Battle of Kosovo 1389"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Grunwald",
+   "aliases": [
+    "Grunwald",
+    "Battle of Tannenberg 1410",
+    "Zalgiris"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle on the Ice",
+   "aliases": [
+    "Battle of Lake Peipus",
+    "Lake Peipus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Kulikovo",
+   "aliases": [
+    "Kulikovo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Poltava",
+   "aliases": [
+    "Poltava"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Lützen",
+   "aliases": [
+    "Lützen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Breitenfeld",
+   "aliases": [
+    "Breitenfeld"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of White Mountain",
+   "aliases": [
+    "White Mountain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Rocroi",
+   "aliases": [
+    "Rocroi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Fontenoy",
+   "aliases": [
+    "Fontenoy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Rossbach",
+   "aliases": [
+    "Rossbach"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Leuthen",
+   "aliases": [
+    "Leuthen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Plassey",
+   "aliases": [
+    "Plassey",
+    "Palashi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Panipat",
+   "aliases": [
+    "Panipat",
+    "First Battle of Panipat",
+    "Third Battle of Panipat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Talikota",
+   "aliases": [
+    "Talikota"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Haldighati",
+   "aliases": [
+    "Haldighati"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Seringapatam",
+   "aliases": [
+    "Siege of Seringapatam",
+    "Seringapatam",
+    "Srirangapatna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Assaye",
+   "aliases": [
+    "Assaye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Lucknow",
+   "aliases": [
+    "Lucknow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Saragarhi",
+   "aliases": [
+    "Saragarhi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Red Cliffs",
+   "aliases": [
+    "Red Cliffs",
+    "Chibi",
+    "Battle of Chibi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Talas",
+   "aliases": [
+    "Talas",
+    "Battle of Talas River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Yamen",
+   "aliases": [
+    "Yamen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Sekigahara",
+   "aliases": [
+    "Sekigahara",
+    "Sekigahara 1600"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Nagashino",
+   "aliases": [
+    "Nagashino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Okehazama",
+   "aliases": [
+    "Okehazama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Dan-no-ura",
+   "aliases": [
+    "Dan-no-ura"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Bun'ei",
+   "aliases": [
+    "Battle of Kōan",
+    "Mongol invasions of Japan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Hansan Island",
+   "aliases": [
+    "Hansando",
+    "Battle of Hansando"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Myeongnyang",
+   "aliases": [
+    "Myeongnyang",
+    "Myongnyang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Yalu River",
+   "aliases": [
+    "Yalu River 1894",
+    "Yalu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Bạch Đằng",
+   "aliases": [
+    "Bach Dang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Gaugamela",
+   "aliases": [
+    "Gaugamela",
+    "Battle of Arbela",
+    "Arbela"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Issus",
+   "aliases": [
+    "Issus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Granicus",
+   "aliases": [
+    "Granicus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Hydaspes",
+   "aliases": [
+    "Hydaspes",
+    "Jhelum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Salamis",
+   "aliases": [
+    "Salamis",
+    "Battle of Salamis 480 BC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Plataea",
+   "aliases": [
+    "Plataea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Leuctra",
+   "aliases": [
+    "Leuctra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Chaeronea",
+   "aliases": [
+    "Chaeronea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Syracuse",
+   "aliases": [
+    "Syracuse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Kadesh",
+   "aliases": [
+    "Kadesh",
+    "Qadesh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Megiddo",
+   "aliases": [
+    "Megiddo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Cannae",
+   "aliases": [
+    "Cannae",
+    "Cannae 216 BC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Zama",
+   "aliases": [
+    "Zama"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Lake Trasimene",
+   "aliases": [
+    "Trasimene",
+    "Lake Trasimeno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Alesia",
+   "aliases": [
+    "Alesia",
+    "Siege of Alesia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Actium",
+   "aliases": [
+    "Actium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Pharsalus",
+   "aliases": [
+    "Pharsalus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Philippi",
+   "aliases": [
+    "Philippi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Teutoburg Forest",
+   "aliases": [
+    "Teutoburg Forest",
+    "Teutoburg",
+    "Varus disaster"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Masada",
+   "aliases": [
+    "Masada"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Jerusalem",
+   "aliases": [
+    "Fall of Jerusalem",
+    "Jerusalem 70 AD"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Carthage",
+   "aliases": [
+    "Fall of Carthage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Adrianople",
+   "aliases": [
+    "Adrianople"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Milvian Bridge",
+   "aliases": [
+    "Milvian Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of the Catalaunian Plains",
+   "aliases": [
+    "Catalaunian Plains",
+    "Battle of Chalons",
+    "Chalons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Stamford Bridge",
+   "aliases": [
+    "Stamford Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Brunanburh",
+   "aliases": [
+    "Brunanburh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Clontarf",
+   "aliases": [
+    "Clontarf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Maldon",
+   "aliases": [
+    "Maldon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Edington",
+   "aliases": [
+    "Edington",
+    "Ethandun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Hattin",
+   "aliases": [
+    "Hattin",
+    "Horns of Hattin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Acre",
+   "aliases": [
+    "Acre",
+    "Siege of Acre 1191"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Arsuf",
+   "aliases": [
+    "Arsuf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Siege of Antioch",
+   "aliases": [
+    "Antioch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Ain Jalut",
+   "aliases": [
+    "Ain Jalut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Legnica",
+   "aliases": [
+    "Legnica",
+    "Liegnitz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Kalka River",
+   "aliases": [
+    "Kalka",
+    "Battle of the Kalka River"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Las Navas de Tolosa",
+   "aliases": [
+    "Las Navas de Tolosa",
+    "Navas de Tolosa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Roncevaux Pass",
+   "aliases": [
+    "Roncevaux",
+    "Roncesvalles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Courtrai",
+   "aliases": [
+    "Battle of the Golden Spurs",
+    "Golden Spurs",
+    "Kortrijk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Sluys",
+   "aliases": [
+    "Sluys",
+    "Sluis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Towton",
+   "aliases": [
+    "Towton"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Tewkesbury",
+   "aliases": [
+    "Tewkesbury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Flodden",
+   "aliases": [
+    "Flodden",
+    "Flodden Field"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Pinkie",
+   "aliases": [
+    "Pinkie Cleugh",
+    "Battle of Pinkie Cleugh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Killiecrankie",
+   "aliases": [
+    "Killiecrankie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Prestonpans",
+   "aliases": [
+    "Prestonpans"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Sedgemoor",
+   "aliases": [
+    "Sedgemoor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Worcester",
+   "aliases": [
+    "Worcester"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Lewes",
+   "aliases": [
+    "Lewes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Evesham",
+   "aliases": [
+    "Evesham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Shrewsbury",
+   "aliases": [
+    "Shrewsbury"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Otterburn",
+   "aliases": [
+    "Otterburn",
+    "Chevy Chase"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Falkirk",
+   "aliases": [
+    "Falkirk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eureka Stockade",
+   "aliases": [
+    "Eureka Rebellion",
+    "Battle of the Eureka Stockade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Vinegar Hill",
+   "aliases": [
+    "Castle Hill convict rebellion",
+    "Vinegar Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Ruapekapeka",
+   "aliases": [
+    "Ruapekapeka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Gate Pā",
+   "aliases": [
+    "Gate Pa",
+    "Pukehinahina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Rangiriri",
+   "aliases": [
+    "Rangiriri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Ōrākau",
+   "aliases": [
+    "Orakau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Ayacucho",
+   "aliases": [
+    "Ayacucho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Boyacá",
+   "aliases": [
+    "Boyacá"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Carabobo",
+   "aliases": [
+    "Carabobo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Pichincha",
+   "aliases": [
+    "Pichincha"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Maipú",
+   "aliases": [
+    "Maipú"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Chacabuco",
+   "aliases": [
+    "Chacabuco"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Puebla",
+   "aliases": [
+    "Cinco de Mayo battle",
+    "Puebla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Chapultepec",
+   "aliases": [
+    "Chapultepec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Tenochtitlan",
+   "aliases": [
+    "Fall of Tenochtitlan",
+    "Siege of Tenochtitlan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Cajamarca",
+   "aliases": [
+    "Cajamarca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Manila Bay",
+   "aliases": [
+    "Manila Bay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Santiago de Cuba",
+   "aliases": [
+    "San Juan Hill",
+    "Battle of San Juan Hill",
+    "Kettle Hill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Battle of Qarqar",
+   "aliases": [
+    "Qarqar",
+    "Karkar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nineveh",
+   "aliases": [
+    "Fall of Nineveh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Opis",
+   "aliases": [
+    "Opis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Thymbra",
+   "aliases": [
+    "Thymbra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mycale",
+   "aliases": [
+    "Mycale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Artemisium",
+   "aliases": [
+    "Artemisium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Aegospotami",
+   "aliases": [
+    "Aegospotami"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Arginusae",
+   "aliases": [
+    "Arginusae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mantinea",
+   "aliases": [
+    "Mantinea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Sphacteria",
+   "aliases": [
+    "Sphacteria",
+    "Battle of Pylos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cunaxa",
+   "aliases": [
+    "Cunaxa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ipsus",
+   "aliases": [
+    "Ipsus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Raphia",
+   "aliases": [
+    "Raphia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Heraclea",
+   "aliases": [
+    "Heraclea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Asculum",
+   "aliases": [
+    "Asculum",
+    "Pyrrhic victory"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cynoscephalae",
+   "aliases": [
+    "Cynoscephalae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pydna",
+   "aliases": [
+    "Pydna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Magnesia",
+   "aliases": [
+    "Magnesia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Allia",
+   "aliases": [
+    "Allia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mylae",
+   "aliases": [
+    "Mylae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ecnomus",
+   "aliases": [
+    "Ecnomus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Trebia",
+   "aliases": [
+    "Trebia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ilipa",
+   "aliases": [
+    "Ilipa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Metaurus",
+   "aliases": [
+    "Metaurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Carrhae",
+   "aliases": [
+    "Carrhae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Aquae Sextiae",
+   "aliases": [
+    "Aquae Sextiae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Vercellae",
+   "aliases": [
+    "Vercellae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Arausio",
+   "aliases": [
+    "Arausio"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Watling Street",
+   "aliases": [
+    "Boudica's last battle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mons Graupius",
+   "aliases": [
+    "Mons Graupius"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mount Badon",
+   "aliases": [
+    "Mount Badon",
+    "Badon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Yarmouk",
+   "aliases": [
+    "Yarmouk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of al-Qadisiyyah",
+   "aliases": [
+    "Qadisiyyah",
+    "Qadisiya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nahavand",
+   "aliases": [
+    "Nahavand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Badr",
+   "aliases": [
+    "Badr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Uhud",
+   "aliases": [
+    "Uhud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Guadalete",
+   "aliases": [
+    "Guadalete"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Covadonga",
+   "aliases": [
+    "Covadonga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Lechfeld",
+   "aliases": [
+    "Lechfeld"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kleidion",
+   "aliases": [
+    "Kleidion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Myriokephalon",
+   "aliases": [
+    "Myriokephalon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Dorylaeum",
+   "aliases": [
+    "Dorylaeum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Montgisard",
+   "aliases": [
+    "Montgisard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Bouvines",
+   "aliases": [
+    "Bouvines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Muret",
+   "aliases": [
+    "Muret"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mohi",
+   "aliases": [
+    "Mohi",
+    "Battle of the Sajó River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Benevento",
+   "aliases": [
+    "Benevento"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tagliacozzo",
+   "aliases": [
+    "Tagliacozzo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Campaldino",
+   "aliases": [
+    "Campaldino"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Montaperti",
+   "aliases": [
+    "Montaperti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Laupen",
+   "aliases": [
+    "Laupen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Morgarten",
+   "aliases": [
+    "Morgarten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Sempach",
+   "aliases": [
+    "Sempach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nicopolis",
+   "aliases": [
+    "Nicopolis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ankara",
+   "aliases": [
+    "Ankara 1402"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Varna",
+   "aliases": [
+    "Varna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Castillon",
+   "aliases": [
+    "Castillon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Formigny",
+   "aliases": [
+    "Formigny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Verneuil",
+   "aliases": [
+    "Verneuil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Patay",
+   "aliases": [
+    "Patay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Grandson",
+   "aliases": [
+    "Grandson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Morat",
+   "aliases": [
+    "Murten",
+    "Battle of Murten"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nancy",
+   "aliases": [
+    "Nancy 1477"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fornovo",
+   "aliases": [
+    "Fornovo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Marignano",
+   "aliases": [
+    "Marignano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pavia",
+   "aliases": [
+    "Pavia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ravenna",
+   "aliases": [
+    "Ravenna 1512"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Chaldiran",
+   "aliases": [
+    "Chaldiran"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Marj Dabiq",
+   "aliases": [
+    "Marj Dabiq"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ridaniya",
+   "aliases": [
+    "Ridaniya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Preveza",
+   "aliases": [
+    "Preveza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Malta",
+   "aliases": [
+    "Great Siege of Malta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Rhodes",
+   "aliases": [
+    "Rhodes 1522"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Alcácer Quibir",
+   "aliases": [
+    "Battle of the Three Kings",
+    "Ksar el Kebir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nieuwpoort",
+   "aliases": [
+    "Nieuwpoort"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Turnhout",
+   "aliases": [
+    "Turnhout"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Leiden",
+   "aliases": [
+    "Leiden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Breda",
+   "aliases": [
+    "Breda"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Downs",
+   "aliases": [
+    "The Downs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Four Days' Battle",
+   "tier": 3
+  },
+  {
+   "answer": "Raid on the Medway",
+   "aliases": [
+    "Medway raid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Texel",
+   "aliases": [
+    "Texel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of La Hogue",
+   "aliases": [
+    "Barfleur and La Hogue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ramillies",
+   "aliases": [
+    "Ramillies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Oudenarde",
+   "aliases": [
+    "Oudenarde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Malplaquet",
+   "aliases": [
+    "Malplaquet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Almansa",
+   "aliases": [
+    "Almansa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Narva",
+   "aliases": [
+    "Narva"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Gangut",
+   "aliases": [
+    "Gangut",
+    "Hanko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mollwitz",
+   "aliases": [
+    "Mollwitz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Dettingen",
+   "aliases": [
+    "Dettingen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kolin",
+   "aliases": [
+    "Kolin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Zorndorf",
+   "aliases": [
+    "Zorndorf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kunersdorf",
+   "aliases": [
+    "Kunersdorf"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Minden",
+   "aliases": [
+    "Minden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Quiberon Bay",
+   "aliases": [
+    "Quiberon Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Lagos",
+   "aliases": [
+    "Lagos 1759"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Saintes",
+   "aliases": [
+    "Saintes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cape St Vincent",
+   "aliases": [
+    "Cape St Vincent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Camperdown",
+   "aliases": [
+    "Camperdown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Glorious First of June",
+   "aliases": [
+    "Glorious First of June"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Valmy",
+   "aliases": [
+    "Valmy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fleurus",
+   "aliases": [
+    "Fleurus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Rivoli",
+   "aliases": [
+    "Rivoli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Arcole",
+   "aliases": [
+    "Arcole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Lodi",
+   "aliases": [
+    "Lodi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Marengo",
+   "aliases": [
+    "Marengo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Hohenlinden",
+   "aliases": [
+    "Hohenlinden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ulm",
+   "aliases": [
+    "Ulm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Eylau",
+   "aliases": [
+    "Eylau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Friedland",
+   "aliases": [
+    "Friedland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Aspern-Essling",
+   "aliases": [
+    "Aspern",
+    "Essling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Talavera",
+   "aliases": [
+    "Talavera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Bussaco",
+   "aliases": [
+    "Bussaco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Albuera",
+   "aliases": [
+    "Albuera"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Badajoz",
+   "aliases": [
+    "Badajoz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Ciudad Rodrigo",
+   "aliases": [
+    "Ciudad Rodrigo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Corunna",
+   "aliases": [
+    "Corunna",
+    "A Coruña"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Bailén",
+   "aliases": [
+    "Bailén"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Dresden",
+   "aliases": [
+    "Dresden 1813"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ligny",
+   "aliases": [
+    "Ligny"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Wavre",
+   "aliases": [
+    "Wavre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Maida",
+   "aliases": [
+    "Maida"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Smolensk 1812",
+   "aliases": [
+    "Smolensk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Berezina",
+   "aliases": [
+    "Berezina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Maloyaroslavets",
+   "aliases": [
+    "Maloyaroslavets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Missolonghi",
+   "aliases": [
+    "Siege of Missolonghi",
+    "Missolonghi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Konya",
+   "aliases": [
+    "Konya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nizib",
+   "aliases": [
+    "Nizib"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Novara",
+   "aliases": [
+    "Novara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Custoza",
+   "aliases": [
+    "Custoza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Magenta",
+   "aliases": [
+    "Magenta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Calatafimi",
+   "aliases": [
+    "Calatafimi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Volturno",
+   "aliases": [
+    "Volturno"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Lissa",
+   "aliases": [
+    "Lissa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Dybbøl",
+   "aliases": [
+    "Dybbøl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mars-la-Tour",
+   "aliases": [
+    "Mars-la-Tour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Metz",
+   "aliases": [
+    "Metz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Plevna",
+   "aliases": [
+    "Siege of Plevna",
+    "Plevna",
+    "Pleven"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Shipka Pass",
+   "aliases": [
+    "Shipka Pass",
+    "Shipka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Geok Tepe",
+   "aliases": [
+    "Geok Tepe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Maiwand",
+   "aliases": [
+    "Maiwand"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kandahar",
+   "aliases": [
+    "Kandahar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Majuba Hill",
+   "aliases": [
+    "Majuba Hill",
+    "Majuba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ulundi",
+   "aliases": [
+    "Ulundi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Blood River",
+   "aliases": [
+    "Blood River",
+    "Ncome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tel el-Kebir",
+   "aliases": [
+    "Tel el-Kebir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Khartoum",
+   "aliases": [
+    "Khartoum",
+    "Fall of Khartoum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Abu Klea",
+   "aliases": [
+    "Abu Klea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Atbara",
+   "aliases": [
+    "Atbara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Dogali",
+   "aliases": [
+    "Dogali"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Spion Kop",
+   "aliases": [
+    "Spion Kop",
+    "Spioenkop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Mafeking",
+   "aliases": [
+    "Mafeking",
+    "Mahikeng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Ladysmith",
+   "aliases": [
+    "Ladysmith"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Magersfontein",
+   "aliases": [
+    "Magersfontein"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Colenso",
+   "aliases": [
+    "Colenso"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Elands River",
+   "aliases": [
+    "Elands River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Paardeberg",
+   "aliases": [
+    "Paardeberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Chillianwala",
+   "aliases": [
+    "Chillianwala",
+    "Chilianwala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Gujrat",
+   "aliases": [
+    "Gujrat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Sobraon",
+   "aliases": [
+    "Sobraon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ferozeshah",
+   "aliases": [
+    "Ferozeshah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mudki",
+   "aliases": [
+    "Mudki"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Meeanee",
+   "aliases": [
+    "Miani",
+    "Meeanee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Buxar",
+   "aliases": [
+    "Buxar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Wandiwash",
+   "aliases": [
+    "Wandiwash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pollilur",
+   "aliases": [
+    "Pollilur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Khanwa",
+   "aliases": [
+    "Khanwa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tarain",
+   "aliases": [
+    "Tarain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kalinga",
+   "aliases": [
+    "Kalinga War"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pratapgarh",
+   "aliases": [
+    "Pratapgarh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Saraighat",
+   "aliases": [
+    "Saraighat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Karnal",
+   "aliases": [
+    "Karnal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Changping",
+   "aliases": [
+    "Changping"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Gaixia",
+   "aliases": [
+    "Gaixia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Julu",
+   "aliases": [
+    "Julu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Feishui",
+   "aliases": [
+    "Fei River",
+    "Battle of Fei River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Guandu",
+   "aliases": [
+    "Guandu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Yiling",
+   "aliases": [
+    "Yiling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Xiangyang",
+   "aliases": [
+    "Siege of Xiangyang",
+    "Xiangyang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Lake Poyang",
+   "aliases": [
+    "Lake Poyang",
+    "Poyang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Shanhai Pass",
+   "aliases": [
+    "Shanhai Pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Sarhu",
+   "aliases": [
+    "Sarhu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tumu",
+   "aliases": [
+    "Tumu Crisis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ningyuan",
+   "aliases": [
+    "Ningyuan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Third Battle of Nanking",
+   "aliases": [
+    "Nanjing 1864"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Chuenpi",
+   "aliases": [
+    "Chuenpi",
+    "Bogue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Taku Forts",
+   "aliases": [
+    "Taku Forts",
+    "Dagu Forts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Weihaiwei",
+   "aliases": [
+    "Weihaiwei"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pyongyang 1894",
+   "aliases": [
+    "Pyongyang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ichi-no-Tani",
+   "aliases": [
+    "Ichi-no-Tani"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Yashima",
+   "aliases": [
+    "Yashima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kawanakajima",
+   "aliases": [
+    "Kawanakajima"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mikatagahara",
+   "aliases": [
+    "Mikatagahara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Osaka",
+   "aliases": [
+    "Osaka Castle siege"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Toba–Fushimi",
+   "aliases": [
+    "Toba-Fushimi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Hakodate",
+   "aliases": [
+    "Hakodate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Shiroyama",
+   "aliases": [
+    "Shiroyama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Noryang",
+   "aliases": [
+    "Noryang"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Haengju",
+   "aliases": [
+    "Haengju"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Salsu",
+   "aliases": [
+    "Salsu",
+    "Battle of Salsu River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ngọc Hồi-Đống Đa",
+   "aliases": [
+    "Battle of Dong Da",
+    "Dong Da",
+    "Ngoc Hoi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nong Sarai",
+   "aliases": [
+    "Nong Sarai"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ayutthaya",
+   "aliases": [
+    "Fall of Ayutthaya",
+    "Siege of Ayutthaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mactan",
+   "aliases": [
+    "Mactan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Malacca",
+   "aliases": [
+    "Capture of Malacca",
+    "Malacca 1511"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Diu",
+   "aliases": [
+    "Diu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ormuz",
+   "aliases": [
+    "Hormuz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Swally",
+   "aliases": [
+    "Swally"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Otumba",
+   "aliases": [
+    "Otumba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "La Noche Triste",
+   "aliases": [
+    "Noche Triste",
+    "Night of Sorrows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cusco",
+   "aliases": [
+    "Siege of Cusco",
+    "Cuzco"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Sacsayhuamán",
+   "aliases": [
+    "Sacsayhuaman"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Vilcabamba",
+   "aliases": [
+    "Vilcabamba"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Centla",
+   "aliases": [
+    "Centla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tucumán",
+   "aliases": [
+    "Tucumán"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Junín",
+   "aliases": [
+    "Junín"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Riachuelo",
+   "aliases": [
+    "Riachuelo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tuyutí",
+   "aliases": [
+    "Tuyuti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Curupayty",
+   "aliases": [
+    "Curupayty"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Iquique",
+   "aliases": [
+    "Iquique"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Angamos",
+   "aliases": [
+    "Angamos"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Arica",
+   "aliases": [
+    "Arica"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Tacna",
+   "aliases": [
+    "Tacna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Miraflores",
+   "aliases": [
+    "Miraflores"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Monte Caseros",
+   "aliases": [
+    "Caseros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pavón",
+   "aliases": [
+    "Pavon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Ituzaingó",
+   "aliases": [
+    "Ituzaingo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Vertières",
+   "aliases": [
+    "Vertières"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Crête-à-Pierrot",
+   "aliases": [
+    "Crete-a-Pierrot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fort Ticonderoga",
+   "aliases": [
+    "Ticonderoga",
+    "Capture of Fort Ticonderoga"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Brandywine",
+   "aliases": [
+    "Brandywine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Germantown",
+   "aliases": [
+    "Germantown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Monmouth",
+   "aliases": [
+    "Monmouth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cowpens",
+   "aliases": [
+    "Cowpens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kings Mountain",
+   "aliases": [
+    "Kings Mountain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Camden",
+   "aliases": [
+    "Camden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Guilford Court House",
+   "aliases": [
+    "Guilford Courthouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Long Island",
+   "aliases": [
+    "Battle of Brooklyn",
+    "Long Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Princeton",
+   "aliases": [
+    "Princeton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Chesapeake",
+   "aliases": [
+    "Battle of the Virginia Capes",
+    "Chesapeake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Flamborough Head",
+   "aliases": [
+    "Bonhomme Richard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fort McHenry",
+   "aliases": [
+    "Fort McHenry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Bladensburg",
+   "aliases": [
+    "Bladensburg",
+    "Burning of Washington"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Queenston Heights",
+   "aliases": [
+    "Queenston Heights"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Lundy's Lane",
+   "aliases": [
+    "Lundy's Lane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Thames",
+   "aliases": [
+    "Battle of Moraviantown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Plattsburgh",
+   "aliases": [
+    "Plattsburgh",
+    "Battle of Lake Champlain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Horseshoe Bend",
+   "aliases": [
+    "Horseshoe Bend"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fallen Timbers",
+   "aliases": [
+    "Fallen Timbers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Wabash",
+   "aliases": [
+    "St. Clair's Defeat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fort Necessity",
+   "aliases": [
+    "Fort Necessity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Monongahela",
+   "aliases": [
+    "Braddock's Defeat",
+    "Monongahela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Carillon",
+   "aliases": [
+    "Battle of Ticonderoga 1758"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Louisbourg",
+   "aliases": [
+    "Louisbourg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Goliad",
+   "aliases": [
+    "Goliad"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Palo Alto",
+   "aliases": [
+    "Palo Alto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Resaca de la Palma",
+   "aliases": [
+    "Resaca de la Palma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Buena Vista",
+   "aliases": [
+    "Buena Vista"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cerro Gordo",
+   "aliases": [
+    "Cerro Gordo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Veracruz",
+   "aliases": [
+    "Siege of Veracruz",
+    "Veracruz"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Spotsylvania",
+   "aliases": [
+    "Spotsylvania",
+    "Spotsylvania Court House"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Wilderness",
+   "aliases": [
+    "The Wilderness"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cold Harbor",
+   "aliases": [
+    "Cold Harbor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siege of Petersburg",
+   "aliases": [
+    "Petersburg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Franklin",
+   "aliases": [
+    "Franklin 1864"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Nashville",
+   "aliases": [
+    "Nashville 1864"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Atlanta",
+   "aliases": [
+    "Atlanta Campaign"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Mobile Bay",
+   "aliases": [
+    "Mobile Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fort Wagner",
+   "aliases": [
+    "Fort Wagner",
+    "Second Battle of Fort Wagner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Stones River",
+   "aliases": [
+    "Stones River",
+    "Murfreesboro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Perryville",
+   "aliases": [
+    "Perryville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Pea Ridge",
+   "aliases": [
+    "Pea Ridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Wilson's Creek",
+   "aliases": [
+    "Wilson's Creek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Glorieta Pass",
+   "aliases": [
+    "Glorieta Pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Cedar Creek",
+   "aliases": [
+    "Cedar Creek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Five Forks",
+   "aliases": [
+    "Five Forks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fort Donelson",
+   "aliases": [
+    "Fort Donelson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Chattanooga",
+   "aliases": [
+    "Lookout Mountain",
+    "Missionary Ridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Fort Henry",
+   "aliases": [
+    "Fort Henry"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Seven Pines",
+   "aliases": [
+    "Fair Oaks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seven Days Battles",
+   "aliases": [
+    "Seven Days"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Rosebud",
+   "aliases": [
+    "Rosebud"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Adobe Walls",
+   "aliases": [
+    "Adobe Walls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Beecher Island",
+   "aliases": [
+    "Beecher Island"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Bear Paw",
+   "aliases": [
+    "Bear Paw"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Big Hole",
+   "aliases": [
+    "Big Hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Apache Pass",
+   "aliases": [
+    "Apache Pass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of the Herrings",
+   "aliases": [
+    "Battle of Rouvray"
+   ],
+   "tier": 6,
+   "lore": "A 1429 fight near Orléans where French forces attacked an English supply convoy carrying barrels of salted herring for Lent. The English won."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Battle of Britain",
+   "aliases": [
+    "Battle of the Somme",
+    "Somme",
+    "Gallipoli",
+    "Stalingrad",
+    "D-Day",
+    "Pearl Harbor",
+    "Kokoda",
+    "Midway"
+   ],
+   "reason": "That battle was fought after 1900. Name an older one."
+  },
+  {
+   "answer": "Battle of Helm's Deep",
+   "aliases": [
+    "Helm's Deep",
+    "Battle of Hogwarts",
+    "Battle of Yavin",
+    "Battle of Winterfell"
+   ],
+   "reason": "A battle from a story, not one fought in the real world."
+  },
+  {
+   "answer": "Battle of the Bands",
+   "aliases": [
+    "Battle of the Sexes",
+    "Battle Royale",
+    "Battleship"
+   ],
+   "reason": "Not a real battle of war. Name one fought on a field or sea."
+  }
+ ],
+ "section": "Ancient worlds"
+}

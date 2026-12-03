@@ -1,0 +1,683 @@
+{
+ "id": "anatomy-diseases-named-after-places",
+ "text": "Name a disease or virus named after a place.",
+ "category": "science",
+ "flavor": "Each one carries the name of a river, forest or town on its back. The deep keeps a quieter list.",
+ "rules": "Any real illness, virus or medical syndrome whose name comes from a real place, such as a town, river, forest, country or region.",
+ "answers": [
+  {
+   "answer": "Ebola",
+   "aliases": [
+    "Ebola virus",
+    "Ebola virus disease",
+    "Ebolah",
+    "Ebolla"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Zika",
+   "aliases": [
+    "Zika virus",
+    "Zeka",
+    "Zika fever"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lyme disease",
+   "aliases": [
+    "Lyme",
+    "Lymes disease",
+    "Lime disease"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "West Nile virus",
+   "aliases": [
+    "West Nile",
+    "West Nile fever"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Spanish flu",
+   "aliases": [
+    "Spanish influenza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ross River virus",
+   "aliases": [
+    "Ross River fever",
+    "Ross River"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Japanese encephalitis",
+   "aliases": [
+    "Japanese encephalitis virus",
+    "JE"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "German measles",
+   "aliases": [
+    "Rubella",
+    "German meesles"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "MERS",
+   "aliases": [
+    "Middle East respiratory syndrome",
+    "Camel flu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hendra virus",
+   "aliases": [
+    "Hendra",
+    "Hendra virus disease"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Marburg virus",
+   "aliases": [
+    "Marburg",
+    "Marburg disease",
+    "Marberg virus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lassa fever",
+   "aliases": [
+    "Lassa",
+    "Lassa virus",
+    "Lasa fever"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rocky Mountain spotted fever",
+   "aliases": [
+    "Rocky Mountain fever",
+    "RMSF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coxsackie virus",
+   "aliases": [
+    "Coxsackie",
+    "Coxsakie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Norovirus",
+   "aliases": [
+    "Norwalk virus",
+    "Norwalk",
+    "Norwalk agent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hantavirus",
+   "aliases": [
+    "Hantaan virus",
+    "Hantaan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nipah virus",
+   "aliases": [
+    "Nipah",
+    "Nipa virus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Murray Valley encephalitis",
+   "aliases": [
+    "Murray Valley fever",
+    "MVE",
+    "Murray Valley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barmah Forest virus",
+   "aliases": [
+    "Barmah Forest",
+    "Barmah Forest fever"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hong Kong flu",
+   "aliases": [
+    "Hong Kong influenza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asian flu",
+   "aliases": [
+    "Asian influenza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Russian flu",
+   "aliases": [
+    "Russian influenza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rift Valley fever",
+   "aliases": [
+    "Rift Valley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crimean-Congo haemorrhagic fever",
+   "aliases": [
+    "Crimean-Congo hemorrhagic fever",
+    "Crimean-Congo fever",
+    "CCHF"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bornholm disease",
+   "aliases": [
+    "Bornholm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minamata disease",
+   "aliases": [
+    "Minamata"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Malta fever",
+   "aliases": [
+    "Brucellosis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Familial Mediterranean fever",
+   "aliases": [
+    "Mediterranean fever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Delhi belly",
+   "tier": 2
+  },
+  {
+   "answer": "Bali belly",
+   "tier": 2
+  },
+  {
+   "answer": "Newcastle disease",
+   "tier": 2
+  },
+  {
+   "answer": "Kunjin virus",
+   "aliases": [
+    "Kunjin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "St Louis encephalitis",
+   "tier": 2
+  },
+  {
+   "answer": "Venezuelan equine encephalitis",
+   "aliases": [
+    "Venezuelan encephalitis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colorado tick fever",
+   "tier": 2
+  },
+  {
+   "answer": "La Crosse encephalitis",
+   "aliases": [
+    "La Crosse virus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Powassan virus",
+   "aliases": [
+    "Powassan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Omsk haemorrhagic fever",
+   "aliases": [
+    "Omsk hemorrhagic fever",
+    "Omsk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kyasanur Forest disease",
+   "aliases": [
+    "Kyasanur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Argentine haemorrhagic fever",
+   "aliases": [
+    "Argentine hemorrhagic fever",
+    "Junin virus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bolivian haemorrhagic fever",
+   "aliases": [
+    "Bolivian hemorrhagic fever",
+    "Machupo virus",
+    "Machupo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Venezuelan haemorrhagic fever",
+   "aliases": [
+    "Guanarito virus",
+    "Guanarito"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sindbis virus",
+   "aliases": [
+    "Sindbis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Semliki Forest virus",
+   "aliases": [
+    "Semliki Forest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Usutu virus",
+   "aliases": [
+    "Usutu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oropouche virus",
+   "aliases": [
+    "Oropouche fever",
+    "Oropouche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mayaro virus",
+   "aliases": [
+    "Mayaro fever",
+    "Mayaro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bwamba virus",
+   "aliases": [
+    "Bwamba fever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reston virus",
+   "aliases": [
+    "Reston ebolavirus",
+    "Reston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sudan virus",
+   "aliases": [
+    "Sudan ebolavirus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bundibugyo virus",
+   "aliases": [
+    "Bundibugyo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taï Forest virus",
+   "aliases": [
+    "Côte d'Ivoire ebolavirus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lujo virus",
+   "aliases": [
+    "Lujo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sabiá virus",
+   "aliases": [
+    "Brazilian haemorrhagic fever"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heartland virus",
+   "aliases": [
+    "Heartland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bourbon virus",
+   "aliases": [
+    "Bourbon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menangle virus",
+   "aliases": [
+    "Menangle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian bat lyssavirus",
+   "aliases": [
+    "ABLV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Toscana virus",
+   "aliases": [
+    "Toscana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tahyna virus",
+   "aliases": [
+    "Ťahyňa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seoul virus",
+   "aliases": [
+    "Seoul hantavirus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Puumala virus",
+   "aliases": [
+    "Puumala"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dobrava virus",
+   "aliases": [
+    "Dobrava"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sin Nombre virus",
+   "aliases": [
+    "Four Corners virus",
+    "Sin Nombre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Andes virus",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Victoria Marburg virus",
+   "tier": 3
+  },
+  {
+   "answer": "Aleppo boil",
+   "aliases": [
+    "Aleppo button",
+    "Baghdad boil",
+    "Delhi boil",
+    "Oriental sore"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madura foot",
+   "aliases": [
+    "Maduramycosis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jamaican vomiting sickness",
+   "tier": 3
+  },
+  {
+   "answer": "Brazilian purpuric fever",
+   "tier": 3
+  },
+  {
+   "answer": "Gulf War syndrome",
+   "aliases": [
+    "Gulf War illness"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paris syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Stockholm syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Lima syndrome",
+   "tier": 3
+  },
+  {
+   "answer": "Hong Kong foot",
+   "tier": 3
+  },
+  {
+   "answer": "Rio Bravo virus",
+   "tier": 3
+  },
+  {
+   "answer": "Alkhurma haemorrhagic fever",
+   "aliases": [
+    "Alkhurma virus",
+    "Alkhurma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banna virus",
+   "tier": 3
+  },
+  {
+   "answer": "Chandipura virus",
+   "aliases": [
+    "Chandipura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kasokero virus",
+   "tier": 3
+  },
+  {
+   "answer": "Tanapox",
+   "tier": 3
+  },
+  {
+   "answer": "Pongola virus",
+   "tier": 3
+  },
+  {
+   "answer": "Nyando virus",
+   "tier": 3
+  },
+  {
+   "answer": "Wesselsbron virus",
+   "aliases": [
+    "Wesselsbron disease"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kumlinge virus",
+   "tier": 3
+  },
+  {
+   "answer": "Ilheus virus",
+   "tier": 3
+  },
+  {
+   "answer": "Rocio virus",
+   "aliases": [
+    "Rocio encephalitis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cache Valley virus",
+   "tier": 3
+  },
+  {
+   "answer": "Jamestown Canyon virus",
+   "tier": 3
+  },
+  {
+   "answer": "Keystone virus",
+   "tier": 3
+  },
+  {
+   "answer": "Everglades virus",
+   "tier": 3
+  },
+  {
+   "answer": "Highlands J virus",
+   "tier": 3
+  },
+  {
+   "answer": "Western equine encephalitis",
+   "tier": 3
+  },
+  {
+   "answer": "Eastern equine encephalitis",
+   "aliases": [
+    "Triple E",
+    "EEE"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lebombo virus",
+   "tier": 3
+  },
+  {
+   "answer": "Tioman virus",
+   "tier": 4
+  },
+  {
+   "answer": "Melaka virus",
+   "tier": 4
+  },
+  {
+   "answer": "Pulau virus",
+   "tier": 4
+  },
+  {
+   "answer": "Kampar virus",
+   "tier": 4
+  },
+  {
+   "answer": "Cedar virus",
+   "tier": 4
+  },
+  {
+   "answer": "Mojiang virus",
+   "tier": 4
+  },
+  {
+   "answer": "Sosuga virus",
+   "tier": 4
+  },
+  {
+   "answer": "Mal de Meleda",
+   "aliases": [
+    "Meleda disease"
+   ],
+   "tier": 6,
+   "lore": "A rare inherited skin condition named after the Croatian island of Mljet, once called Meleda, where many cases were found in one community."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Chickenpox",
+   "aliases": [
+    "Measles",
+    "Mumps"
+   ],
+   "reason": "A real illness, but not named after any place."
+  },
+  {
+   "answer": "Legionnaires' disease",
+   "reason": "Named after a group of veterans who met at a convention, not after a place."
+  }
+ ],
+ "section": "Health"
+}

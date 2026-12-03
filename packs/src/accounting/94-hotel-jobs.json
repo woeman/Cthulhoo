@@ -1,0 +1,694 @@
+{
+ "id": "accounting-hotel-jobs",
+ "text": "Name a job in a hotel or resort.",
+ "category": "misc",
+ "flavor": "The lobby is grand, the halls go on forever, and room 13 has not checked out since 1923.",
+ "rules": "Any job done by staff in a hotel, motel or resort, from the front desk to the kitchen to the roof.",
+ "answers": [
+  {
+   "answer": "Receptionist",
+   "aliases": [
+    "Front desk",
+    "Front desk clerk",
+    "Front desk agent",
+    "Recepcionist",
+    "Reseptionist",
+    "Front office"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Housekeeper",
+   "aliases": [
+    "Housekeeping",
+    "Room attendant",
+    "Maid",
+    "Chambermaid",
+    "Room cleaner",
+    "Housekeepr"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Concierge",
+   "aliases": [
+    "Consierge",
+    "Concierg",
+    "Conserge",
+    "Head concierge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bellhop",
+   "aliases": [
+    "Bellboy",
+    "Porter",
+    "Luggage porter",
+    "Bellman",
+    "Belhop"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Manager",
+   "aliases": [
+    "Hotel manager",
+    "General manager",
+    "GM",
+    "Duty manager",
+    "Night manager"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Cook",
+    "Head chef"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
+    "Waitress",
+    "Server",
+    "Waiting staff",
+    "Waitstaff"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cleaner",
+   "aliases": [
+    "Janitor",
+    "Public area cleaner"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Doorman",
+   "aliases": [
+    "Door attendant",
+    "Doorperson",
+    "Doormen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valet",
+   "aliases": [
+    "Car valet",
+    "Valet parking attendant",
+    "Valet attendant",
+    "Parking attendant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bartender",
+   "aliases": [
+    "Barman",
+    "Barmaid",
+    "Bar staff",
+    "Mixologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Room service attendant",
+   "aliases": [
+    "Room service",
+    "In-room dining",
+    "Room service waiter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lifeguard",
+   "aliases": [
+    "Pool attendant",
+    "Pool lifeguard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spa therapist",
+   "aliases": [
+    "Massage therapist",
+    "Masseuse",
+    "Masseur",
+    "Beauty therapist",
+    "Spa attendant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maintenance worker",
+   "aliases": [
+    "Maintenance",
+    "Handyman",
+    "Maintenance technician",
+    "Engineer",
+    "Hotel engineer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Security guard",
+   "aliases": [
+    "Security",
+    "Security officer",
+    "Bouncer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Night auditor",
+   "aliases": [
+    "Night audit",
+    "Night porter",
+    "Night clerk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reservations agent",
+   "aliases": [
+    "Reservations",
+    "Reservationist",
+    "Booking agent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Event coordinator",
+   "aliases": [
+    "Events manager",
+    "Event planner",
+    "Wedding coordinator",
+    "Functions coordinator",
+    "Conference manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laundry attendant",
+   "aliases": [
+    "Laundry worker",
+    "Launderer",
+    "Laundry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sous chef",
+   "tier": 2
+  },
+  {
+   "answer": "Pastry chef",
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen hand",
+   "tier": 2
+  },
+  {
+   "answer": "Dishwasher",
+   "tier": 2
+  },
+  {
+   "answer": "Barista",
+   "aliases": [
+    "Coffee maker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sommelier",
+   "aliases": [
+    "Wine waiter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gardener",
+   "aliases": [
+    "Groundskeeper",
+    "Landscaper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Executive housekeeper",
+   "aliases": [
+    "Head housekeeper",
+    "Housekeeping supervisor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Front office manager",
+   "aliases": [
+    "Front desk manager",
+    "Rooms division manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Food and beverage manager",
+   "aliases": [
+    "F&B manager",
+    "Restaurant manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sales manager",
+   "aliases": [
+    "Sales",
+    "Marketing manager",
+    "Revenue manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Butler",
+   "aliases": [
+    "Personal butler",
+    "Valet de chambre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Driver",
+   "aliases": [
+    "Shuttle driver",
+    "Chauffeur",
+    "Chauffer",
+    "Shofer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Entertainer",
+   "aliases": [
+    "Entertainment staff",
+    "Animator",
+    "Kids club leader",
+    "Kids club attendant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tour desk",
+   "aliases": [
+    "Tour guide",
+    "Tour desk agent",
+    "Activities coordinator"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fitness instructor",
+   "aliases": [
+    "Personal trainer",
+    "Gym instructor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guest relations officer",
+   "aliases": [
+    "Guest relations",
+    "Guest services agent",
+    "Guest experience manager"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Owner",
+   "aliases": [
+    "Hotelier",
+    "Proprietor",
+    "Innkeeper",
+    "Motel owner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turndown attendant",
+   "aliases": [
+    "Turndown service"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Minibar attendant",
+   "tier": 3
+  },
+  {
+   "answer": "Linen porter",
+   "aliases": [
+    "Linen room attendant",
+    "Linen keeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Houseman",
+   "aliases": [
+    "House porter",
+    "House attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lobby attendant",
+   "aliases": [
+    "Lobby ambassador"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bell captain",
+   "aliases": [
+    "Head porter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luggage storage attendant",
+   "aliases": [
+    "Cloakroom attendant",
+    "Coat check"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elevator operator",
+   "aliases": [
+    "Lift operator",
+    "Liftman",
+    "Lift attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Switchboard operator",
+   "aliases": [
+    "Telephone operator",
+    "PBX operator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Golf pro",
+   "tier": 3
+  },
+  {
+   "answer": "Tennis coach",
+   "tier": 3
+  },
+  {
+   "answer": "Ski instructor",
+   "tier": 3
+  },
+  {
+   "answer": "Dive instructor",
+   "tier": 3
+  },
+  {
+   "answer": "Water sports instructor",
+   "tier": 3
+  },
+  {
+   "answer": "Surf instructor",
+   "tier": 3
+  },
+  {
+   "answer": "Hairdresser",
+   "tier": 3,
+   "aliases": [
+    "Hair stylist"
+   ]
+  },
+  {
+   "answer": "Nail technician",
+   "tier": 3,
+   "aliases": [
+    "Manicurist"
+   ]
+  },
+  {
+   "answer": "Florist",
+   "tier": 3
+  },
+  {
+   "answer": "Accountant",
+   "aliases": [
+    "Finance manager",
+    "Payroll officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "HR manager",
+   "aliases": [
+    "Human resources",
+    "Recruiter",
+    "Training manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "IT technician",
+   "aliases": [
+    "IT support"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Purchasing officer",
+   "aliases": [
+    "Storekeeper",
+    "Store manager",
+    "Stores clerk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banquet captain",
+   "aliases": [
+    "Banquet server",
+    "Banqueting staff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Executive chef",
+   "aliases": [
+    "Culinary director"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Breakfast attendant",
+   "aliases": [
+    "Breakfast chef"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Casino dealer",
+   "aliases": [
+    "Croupier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shop assistant",
+   "aliases": [
+    "Gift shop attendant",
+    "Boutique attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Babysitter",
+   "aliases": [
+    "Nanny",
+    "Child minder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pet concierge",
+   "aliases": [
+    "Pet sitter",
+    "Dog walker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doctor on call",
+   "aliases": [
+    "Resort nurse",
+    "Nurse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Interpreter",
+   "aliases": [
+    "Translator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Resort manager",
+   "aliases": [
+    "Assistant manager",
+    "Deputy manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cluster manager",
+   "aliases": [
+    "Area manager",
+    "Regional manager"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pool bar attendant",
+   "aliases": [
+    "Swim-up bar attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beach attendant",
+   "aliases": [
+    "Beach butler",
+    "Cabana attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Housekeeping coordinator",
+   "aliases": [
+    "Housekeeping dispatcher"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inspector",
+   "aliases": [
+    "Room inspector",
+    "Floor supervisor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Upholsterer",
+   "tier": 3
+  },
+  {
+   "answer": "Painter",
+   "tier": 3
+  },
+  {
+   "answer": "Carpenter",
+   "tier": 3
+  },
+  {
+   "answer": "Electrician",
+   "tier": 3
+  },
+  {
+   "answer": "Plumber",
+   "tier": 3
+  },
+  {
+   "answer": "Pest controller",
+   "aliases": [
+    "Pest control"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Social media manager",
+   "tier": 3
+  },
+  {
+   "answer": "Photographer",
+   "tier": 3
+  },
+  {
+   "answer": "Mixology manager",
+   "aliases": [
+    "Bar manager",
+    "Head bartender"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Car park attendant",
+   "aliases": [
+    "Parking officer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bike hire attendant",
+   "aliases": [
+    "Rental attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ski valet",
+   "aliases": [
+    "Boot room attendant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Majordomo",
+   "tier": 4
+  },
+  {
+   "answer": "Voiturier",
+   "tier": 4
+  },
+  {
+   "answer": "Page boy",
+   "aliases": [
+    "Page"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Les Clefs d'Or",
+   "tier": 6,
+   "lore": "The best concierges belong to Les Clefs d'Or, a society founded in Paris in 1929, and wear crossed golden keys on their lapels as its badge."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Guest",
+   "aliases": [
+    "Tourist"
+   ],
+   "reason": "guests stay at the hotel; they don't work there"
+  },
+  {
+   "answer": "Travel agent",
+   "reason": "travel agents book hotels but don't work in them"
+  }
+ ],
+ "section": "Business life"
+}

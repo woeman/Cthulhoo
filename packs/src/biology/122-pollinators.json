@@ -1,0 +1,738 @@
+{
+ "id": "biology-pollinators",
+ "text": "Name an animal that pollinates flowers.",
+ "category": "nature",
+ "flavor": "Flower to flower, dust on its legs. Even the drowned gardens below once needed a visitor.",
+ "rules": "Any animal that carries pollen between flowers while feeding or visiting, by its common name.",
+ "answers": [
+  {
+   "answer": "Bee",
+   "aliases": [
+    "Bees",
+    "Honeybee",
+    "Honeybees",
+    "Bumblebee",
+    "Bumblebees",
+    "Native bee",
+    "Bea"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies",
+    "Butterflys",
+    "Buterfly",
+    "Monarch butterfly",
+    "Monarch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Moth",
+   "aliases": [
+    "Moths",
+    "Hawk moth",
+    "Sphinx moth",
+    "Hummingbird hawk-moth"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hummingbird",
+   "aliases": [
+    "Hummingbirds",
+    "Hummingbirb",
+    "Huming bird"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bat",
+   "aliases": [
+    "Bats",
+    "Fruit bat",
+    "Flying fox",
+    "Flying foxes",
+    "Nectar bat",
+    "Long-nosed bat"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Wasp",
+   "aliases": [
+    "Wasps",
+    "Fig wasp",
+    "Fig wasps",
+    "Hornet",
+    "Wassp"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Flies",
+    "Hoverfly",
+    "Hoverflies",
+    "Flower fly",
+    "Bee fly"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beetle",
+   "aliases": [
+    "Beetles",
+    "Flower beetle",
+    "Flower chafer",
+    "Scarab",
+    "Beatle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ant",
+   "aliases": [
+    "Ants"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Honeyeater",
+   "aliases": [
+    "Honeyeaters",
+    "New Holland honeyeater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lorikeet",
+   "aliases": [
+    "Lorikeets",
+    "Rainbow lorikeet",
+    "Lorrikeet",
+    "Musk lorikeet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunbird",
+   "aliases": [
+    "Sunbirds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wattlebird",
+   "aliases": [
+    "Wattlebirds",
+    "Red wattlebird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Friarbird",
+   "aliases": [
+    "Friarbirds",
+    "Noisy friarbird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White-eye",
+   "aliases": [
+    "Silvereye",
+    "Silvereyes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Possum",
+   "aliases": [
+    "Honey possum",
+    "Noolbenger",
+    "Pygmy possum",
+    "Pygmy possums"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar glider",
+   "aliases": [
+    "Sugar gliders",
+    "Glider"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemur",
+   "aliases": [
+    "Lemurs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gecko",
+   "aliases": [
+    "Geckos",
+    "Day gecko",
+    "Day geckos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lizard",
+   "aliases": [
+    "Lizards",
+    "Skink",
+    "Skinks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosquito",
+   "aliases": [
+    "Mosquitoes",
+    "Mosquitos",
+    "Mozzie",
+    "Mozzies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Midge",
+   "aliases": [
+    "Midges",
+    "Chocolate midge",
+    "Biting midge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thrip",
+   "aliases": [
+    "Thrips",
+    "Thunderbug",
+    "Thunderbugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blowfly",
+   "aliases": [
+    "Blowflies",
+    "Carrion fly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bird",
+   "aliases": [
+    "Birds"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A whole class, not one animal, but plenty of them sip nectar. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Carpenter bee",
+   "aliases": [
+    "Carpenter bees",
+    "Blue-banded bee",
+    "Teddy bear bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mason bee",
+   "aliases": [
+    "Mason bees",
+    "Leafcutter bee",
+    "Leafcutter bees",
+    "Sweat bee",
+    "Sweat bees",
+    "Stingless bee",
+    "Sugarbag bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orchid bee",
+   "aliases": [
+    "Orchid bees",
+    "Euglossine bee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarantula hawk",
+   "aliases": [
+    "Spider wasp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hummingbird moth",
+   "aliases": [
+    "Bee hawk-moth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yucca moth",
+   "aliases": [
+    "Yucca moths"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skipper",
+   "aliases": [
+    "Skippers",
+    "Skipper butterfly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swallowtail",
+   "aliases": [
+    "Swallowtails",
+    "Ulysses butterfly",
+    "Birdwing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouse",
+   "aliases": [
+    "Mice",
+    "Rodent",
+    "Rat",
+    "Rats"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monkey",
+   "aliases": [
+    "Monkeys",
+    "Marmoset",
+    "Tamarin",
+    "Capuchin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bushbaby",
+   "aliases": [
+    "Galago"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slug",
+   "aliases": [
+    "Slugs",
+    "Snail",
+    "Snails"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parrot",
+   "aliases": [
+    "Parrots",
+    "Kaka"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bellbird",
+   "aliases": [
+    "Bellbirds",
+    "Tui",
+    "Tuis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oriole",
+   "aliases": [
+    "Orioles",
+    "Baltimore oriole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tanager",
+   "aliases": [
+    "Tanagers",
+    "Honeycreeper",
+    "Honeycreepers",
+    "Hawaiian honeycreeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bananaquit",
+   "aliases": [
+    "Flowerpiercer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Myzomela",
+   "aliases": [
+    "Scarlet honeyeater",
+    "Scarlet myzomela"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spinebill",
+   "aliases": [
+    "Eastern spinebill",
+    "Western spinebill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regent honeyeater",
+   "aliases": [
+    "Blue-faced honeyeater",
+    "Bluey"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sunbird-asity",
+   "aliases": [
+    "Asity"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Starlings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mynah",
+   "aliases": [
+    "Myna",
+    "Mynas",
+    "Indian myna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spectacled flying fox",
+   "aliases": [
+    "Grey-headed flying fox",
+    "Black flying fox",
+    "Little red flying fox"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blossom bat",
+   "aliases": [
+    "Queensland blossom bat",
+    "Common blossom bat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lesser long-nosed bat",
+   "aliases": [
+    "Mexican long-tongued bat",
+    "Tube-lipped nectar bat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feathertail glider",
+   "aliases": [
+    "Pygmy glider",
+    "Acrobat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse lemur",
+   "aliases": [
+    "Mouse lemurs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aye-aye",
+   "tier": 3
+  },
+  {
+   "answer": "Kinkajou",
+   "aliases": [
+    "Kinkajous",
+    "Honey bear"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genet",
+   "aliases": [
+    "Genets",
+    "Civet",
+    "Civets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elephant shrew",
+   "aliases": [
+    "Sengi",
+    "Sengis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gerbil",
+   "aliases": [
+    "Gerbils",
+    "Namaqua rock mouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fungus gnat",
+   "aliases": [
+    "Fungus gnats",
+    "Gnat",
+    "Gnats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "March fly",
+   "aliases": [
+    "March flies",
+    "Horse fly",
+    "Tachinid fly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Soldier beetle",
+   "aliases": [
+    "Soldier beetles",
+    "Plague soldier beetle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jewel beetle",
+   "aliases": [
+    "Jewel beetles",
+    "Christmas beetle",
+    "Christmas beetles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Long-horned beetle",
+   "aliases": [
+    "Longhorn beetle",
+    "Longicorn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weevil",
+   "aliases": [
+    "Weevils",
+    "Palm weevil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thynnid wasp",
+   "aliases": [
+    "Thynnid wasps",
+    "Flower wasp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scoliid wasp",
+   "aliases": [
+    "Hairy flower wasp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cuckoo wasp",
+   "aliases": [
+    "Cuckoo wasps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sawfly",
+   "aliases": [
+    "Sawflies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lacewing",
+   "aliases": [
+    "Lacewings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cockroach",
+   "aliases": [
+    "Cockroaches",
+    "Roach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cricket",
+   "aliases": [
+    "Crickets",
+    "Weta",
+    "Raspy cricket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Katydid",
+   "aliases": [
+    "Katydids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owlet moth",
+   "aliases": [
+    "Noctuid",
+    "Bogong moth",
+    "Bogong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Underwing moth",
+   "tier": 3
+  },
+  {
+   "answer": "Day-flying moth",
+   "aliases": [
+    "Burnet moth",
+    "Burnet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zebra butterfly",
+   "aliases": [
+    "Heliconius",
+    "Postman butterfly",
+    "Longwing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cabbage white",
+   "aliases": [
+    "Cabbage white butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Painted lady",
+   "aliases": [
+    "Red admiral",
+    "Peacock butterfly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue butterfly",
+   "aliases": [
+    "Blues",
+    "Common blue",
+    "Grass blue"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mauritius day gecko",
+   "aliases": [
+    "Blue-tailed day gecko"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noronha skink",
+   "tier": 3
+  },
+  {
+   "answer": "Giraffe",
+   "aliases": [
+    "Giraffes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bulbul",
+   "aliases": [
+    "Bulbuls"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black-and-white ruffed lemur",
+   "tier": 6,
+   "lore": "Possibly the world's largest pollinator, it pokes its snout into traveller's palm flowers in Madagascar and carries the pollen off on its fur."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Wind",
+   "aliases": [
+    "Water",
+    "Breeze",
+    "Rain"
+   ],
+   "reason": "Wind and water move pollen too, but they are not animals."
+  },
+  {
+   "answer": "Flower",
+   "aliases": [
+    "Pollen",
+    "Nectar",
+    "Plant"
+   ],
+   "reason": "That is what gets pollinated, not the visitor."
+  },
+  {
+   "answer": "Insect",
+   "aliases": [
+    "Animal",
+    "Bug"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

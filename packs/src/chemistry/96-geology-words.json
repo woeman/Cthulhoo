@@ -1,0 +1,1393 @@
+{
+ "id": "chemistry-geology-words",
+ "text": "Name a word to do with geology.",
+ "category": "science",
+ "flavor": "Under the seabed the rock still moves, folds and melts. The deep is slow, but it is never still.",
+ "rules": "Any real word, process, landform, type of rock or idea from the study of rocks, the Earth's layers and how the land forms.",
+ "answers": [
+  {
+   "answer": "Volcano",
+   "aliases": [
+    "Volcanoes",
+    "Volcanos",
+    "Volcanic",
+    "Vulcano"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Earthquake",
+   "aliases": [
+    "Earthquakes",
+    "Quake",
+    "Tremor"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Lava",
+   "aliases": [
+    "Lava flow",
+    "Larva"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Magma",
+   "aliases": [
+    "Magma chamber"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Erosion",
+   "aliases": [
+    "Erode",
+    "Eroding",
+    "Errosion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fossil",
+   "aliases": [
+    "Fossils",
+    "Fosil",
+    "Fossilisation",
+    "Fossilization"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tectonic plates",
+   "aliases": [
+    "Plate tectonics",
+    "Tectonics",
+    "Plates",
+    "Tectonic plate",
+    "Techtonic plates"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sediment",
+   "aliases": [
+    "Sediments",
+    "Sedimentary",
+    "Sedimentry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Igneous",
+   "aliases": [
+    "Igneous rock",
+    "Ignious",
+    "Igneus"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Metamorphic",
+   "aliases": [
+    "Metamorphic rock",
+    "Metamorphism"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Crust",
+   "aliases": [
+    "Earth's crust"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mantle",
+   "tier": 2
+  },
+  {
+   "answer": "Core",
+   "aliases": [
+    "Inner core",
+    "Outer core"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Layers",
+   "aliases": [
+    "Strata",
+    "Stratum",
+    "Layer",
+    "Rock layers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weathering",
+   "aliases": [
+    "Weathered"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock cycle",
+   "tier": 2
+  },
+  {
+   "answer": "Mineral",
+   "aliases": [
+    "Minerals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crystal",
+   "aliases": [
+    "Crystals",
+    "Crystallisation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fault",
+   "aliases": [
+    "Fault line",
+    "Faults",
+    "San Andreas Fault"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Epicentre",
+   "aliases": [
+    "Epicenter",
+    "Focus",
+    "Hypocentre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Richter scale",
+   "aliases": [
+    "Richter",
+    "Magnitude",
+    "Moment magnitude"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seismic",
+   "aliases": [
+    "Seismic waves",
+    "Seismology",
+    "Seismograph",
+    "Seismometer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aftershock",
+   "aliases": [
+    "Aftershocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tsunami",
+   "aliases": [
+    "Tsunamis",
+    "Tidal wave"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eruption",
+   "aliases": [
+    "Erupt",
+    "Erupting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ash",
+   "aliases": [
+    "Volcanic ash",
+    "Ash cloud"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crater",
+   "aliases": [
+    "Craters",
+    "Caldera"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pyroclastic flow",
+   "aliases": [
+    "Pyroclastic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geyser",
+   "aliases": [
+    "Geysers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot spring",
+   "aliases": [
+    "Hot springs",
+    "Geothermal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hotspot",
+   "tier": 2
+  },
+  {
+   "answer": "Ring of Fire",
+   "aliases": [
+    "Pacific Ring of Fire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Continental drift",
+   "aliases": [
+    "Pangaea",
+    "Pangea",
+    "Gondwana",
+    "Gondwanaland",
+    "Supercontinent"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Subduction",
+   "aliases": [
+    "Subduction zone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rift",
+   "aliases": [
+    "Rift valley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mid-ocean ridge",
+   "aliases": [
+    "Ocean ridge",
+    "Spreading ridge",
+    "Seafloor spreading"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trench",
+   "aliases": [
+    "Ocean trench"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mountain building",
+   "aliases": [
+    "Orogeny",
+    "Uplift"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fold",
+   "aliases": [
+    "Folding",
+    "Folds",
+    "Anticline",
+    "Syncline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glacier",
+   "aliases": [
+    "Glaciers",
+    "Glaciation",
+    "Glacial"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Moraine",
+   "aliases": [
+    "Moraines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice age",
+   "aliases": [
+    "Ice ages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canyon",
+   "aliases": [
+    "Gorge",
+    "Valley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cave",
+   "aliases": [
+    "Caves",
+    "Cavern"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stalactite",
+   "aliases": [
+    "Stalactites",
+    "Stalagmite",
+    "Stalagmites",
+    "Stalegtite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Limestone",
+   "aliases": [
+    "Karst",
+    "Sinkhole",
+    "Sinkholes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandstone",
+   "aliases": [
+    "Shale",
+    "Mudstone",
+    "Conglomerate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Granite",
+   "aliases": [
+    "Basalt",
+    "Pumice",
+    "Obsidian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marble",
+   "aliases": [
+    "Slate",
+    "Schist",
+    "Gneiss",
+    "Quartzite"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ore",
+   "aliases": [
+    "Ores",
+    "Ore body",
+    "Vein",
+    "Seam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mining",
+   "aliases": [
+    "Mine",
+    "Quarry",
+    "Quarrying"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drilling",
+   "aliases": [
+    "Core sample",
+    "Drill core"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geologist",
+   "aliases": [
+    "Geologists",
+    "Geology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rock hammer",
+   "aliases": [
+    "Geologist's hammer",
+    "Hand lens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fossil fuel",
+   "aliases": [
+    "Fossil fuels",
+    "Coal",
+    "Oil",
+    "Natural gas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dinosaur fossils",
+   "aliases": [
+    "Dinosaur bones",
+    "Palaeontology",
+    "Paleontology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trace fossil",
+   "aliases": [
+    "Footprints",
+    "Fossil footprints"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Amber",
+   "aliases": [
+    "Petrified wood",
+    "Petrification"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geological time",
+   "aliases": [
+    "Geologic time",
+    "Deep time",
+    "Era",
+    "Period",
+    "Epoch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jurassic",
+   "aliases": [
+    "Cretaceous",
+    "Triassic",
+    "Cambrian",
+    "Precambrian"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carbon dating",
+   "aliases": [
+    "Radiometric dating",
+    "Dating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Half-life",
+   "tier": 2
+  },
+  {
+   "answer": "Deposition",
+   "aliases": [
+    "Deposit",
+    "Deposits"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Delta",
+   "aliases": [
+    "Deltas",
+    "Alluvial",
+    "Alluvium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floodplain",
+   "tier": 2
+  },
+  {
+   "answer": "Sand dune",
+   "aliases": [
+    "Dunes",
+    "Dune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Landslide",
+   "aliases": [
+    "Landslides",
+    "Mudslide",
+    "Rockfall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avalanche",
+   "tier": 2
+  },
+  {
+   "answer": "Soil",
+   "aliases": [
+    "Topsoil",
+    "Subsoil",
+    "Bedrock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clay",
+   "aliases": [
+    "Silt",
+    "Gravel",
+    "Sand",
+    "Boulder",
+    "Pebbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Outcrop",
+   "aliases": [
+    "Outcrops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Escarpment",
+   "aliases": [
+    "Cliff",
+    "Cliffs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plateau",
+   "aliases": [
+    "Mesa",
+    "Butte",
+    "Tableland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inselberg",
+   "aliases": [
+    "Monolith",
+    "Uluru",
+    "Bornhardt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dyke",
+   "aliases": [
+    "Dike",
+    "Sill"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Batholith",
+   "tier": 2
+  },
+  {
+   "answer": "Intrusion",
+   "aliases": [
+    "Intrusive",
+    "Extrusive"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cooling",
+   "aliases": [
+    "Crystallising"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pressure",
+   "aliases": [
+    "Heat and pressure"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Compaction",
+   "aliases": [
+    "Cementation",
+    "Lithification"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Physical weathering",
+   "aliases": [
+    "Chemical weathering",
+    "Freeze-thaw",
+    "Frost shattering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abrasion",
+   "aliases": [
+    "Attrition"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hardness",
+   "aliases": [
+    "Mohs scale",
+    "Mohs hardness scale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lustre",
+   "aliases": [
+    "Luster",
+    "Streak",
+    "Cleavage"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asthenosphere",
+   "tier": 3
+  },
+  {
+   "answer": "Lithosphere",
+   "tier": 3
+  },
+  {
+   "answer": "Moho",
+   "aliases": [
+    "Mohorovičić discontinuity",
+    "Mohorovicic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Discontinuity",
+   "tier": 3
+  },
+  {
+   "answer": "Convection currents",
+   "aliases": [
+    "Mantle convection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Convergent boundary",
+   "aliases": [
+    "Divergent boundary",
+    "Transform boundary",
+    "Plate boundary"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Collision zone",
+   "tier": 3
+  },
+  {
+   "answer": "Island arc",
+   "aliases": [
+    "Volcanic arc"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shield volcano",
+   "aliases": [
+    "Stratovolcano",
+    "Composite volcano",
+    "Cinder cone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lava tube",
+   "aliases": [
+    "Lava tubes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pahoehoe",
+   "aliases": [
+    "Aa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pillow lava",
+   "tier": 3
+  },
+  {
+   "answer": "Tephra",
+   "aliases": [
+    "Lapilli",
+    "Volcanic bomb"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lahar",
+   "aliases": [
+    "Lahars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fumarole",
+   "aliases": [
+    "Fumaroles",
+    "Solfatara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mud pot",
+   "aliases": [
+    "Mud pool",
+    "Mud volcano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Columnar jointing",
+   "aliases": [
+    "Basalt columns",
+    "Giant's Causeway",
+    "Organ Pipes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vesicles",
+   "aliases": [
+    "Vesicular"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porphyry",
+   "aliases": [
+    "Phenocryst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Foliation",
+   "aliases": [
+    "Foliated"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Contact metamorphism",
+   "aliases": [
+    "Regional metamorphism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hydrothermal",
+   "aliases": [
+    "Hydrothermal vent",
+    "Black smoker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Unconformity",
+   "aliases": [
+    "Siccar Point"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Principle of superposition",
+   "aliases": [
+    "Superposition"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uniformitarianism",
+   "aliases": [
+    "James Hutton",
+    "Hutton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catastrophism",
+   "tier": 3
+  },
+  {
+   "answer": "Index fossil",
+   "aliases": [
+    "Index fossils"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stromatolite",
+   "aliases": [
+    "Stromatolites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trilobite",
+   "aliases": [
+    "Trilobites",
+    "Ammonite",
+    "Ammonites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coprolite",
+   "aliases": [
+    "Coprolites"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mould and cast",
+   "aliases": [
+    "Cast fossil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lagerstätte",
+   "aliases": [
+    "Burgess Shale",
+    "Ediacara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Banded iron formation",
+   "aliases": [
+    "BIF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zircon",
+   "aliases": [
+    "Jack Hills zircon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isotope",
+   "aliases": [
+    "Isotopes",
+    "Radioactive decay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potassium-argon dating",
+   "aliases": [
+    "Uranium-lead dating"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stratigraphy",
+   "tier": 3
+  },
+  {
+   "answer": "Petrology",
+   "aliases": [
+    "Mineralogy",
+    "Geophysics",
+    "Geochemistry",
+    "Volcanology",
+    "Vulcanology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sedimentology",
+   "aliases": [
+    "Geomorphology",
+    "Hydrogeology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thin section",
+   "aliases": [
+    "Polarising microscope"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Geological map",
+   "aliases": [
+    "Geologic map"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cross-section",
+   "tier": 3
+  },
+  {
+   "answer": "Bore",
+   "aliases": [
+    "Borehole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aquifer",
+   "aliases": [
+    "Groundwater",
+    "Water table",
+    "Artesian",
+    "Great Artesian Basin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spring",
+   "aliases": [
+    "Seep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doline",
+   "aliases": [
+    "Cenote",
+    "Swallow hole"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tufa",
+   "aliases": [
+    "Travertine",
+    "Flowstone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Speleothem",
+   "aliases": [
+    "Speleology",
+    "Speleologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Talus",
+   "aliases": [
+    "Scree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regolith",
+   "aliases": [
+    "Laterite",
+    "Duricrust"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gibber",
+   "aliases": [
+    "Gibber plain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Salt lake",
+   "aliases": [
+    "Salt pan",
+    "Playa",
+    "Evaporite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cirque",
+   "aliases": [
+    "Arête",
+    "Horn",
+    "Corrie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Drumlin",
+   "aliases": [
+    "Esker",
+    "Erratic",
+    "Glacial erratic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Till",
+   "aliases": [
+    "Boulder clay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "U-shaped valley",
+   "aliases": [
+    "Hanging valley",
+    "Fjord"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meander",
+   "aliases": [
+    "Oxbow lake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alluvial fan",
+   "tier": 3
+  },
+  {
+   "answer": "Wave-cut platform",
+   "aliases": [
+    "Sea stack",
+    "Sea arch",
+    "Twelve Apostles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Longshore drift",
+   "tier": 3
+  },
+  {
+   "answer": "Rock arch",
+   "aliases": [
+    "Natural bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoodoo",
+   "aliases": [
+    "Hoodoos",
+    "Tor"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pinnacles",
+   "tier": 3
+  },
+  {
+   "answer": "Kimberlite",
+   "aliases": [
+    "Diamond pipe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Placer deposit",
+   "aliases": [
+    "Alluvial gold",
+    "Gold nugget"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gangue",
+   "aliases": [
+    "Tailings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Assay",
+   "tier": 3
+  },
+  {
+   "answer": "Prospecting",
+   "aliases": [
+    "Prospector",
+    "Fossicking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Seismic survey",
+   "aliases": [
+    "Seismic reflection"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "P-wave",
+   "aliases": [
+    "S-wave",
+    "P waves",
+    "S waves",
+    "Surface waves"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liquefaction",
+   "tier": 3
+  },
+  {
+   "answer": "Mercalli scale",
+   "aliases": [
+    "Modified Mercalli"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Foreshock",
+   "tier": 3
+  },
+  {
+   "answer": "Megathrust",
+   "tier": 3
+  },
+  {
+   "answer": "Strike-slip",
+   "aliases": [
+    "Normal fault",
+    "Reverse fault",
+    "Thrust fault"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horst",
+   "aliases": [
+    "Graben"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isostasy",
+   "aliases": [
+    "Isostatic rebound"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Craton",
+   "aliases": [
+    "Shield"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terrane",
+   "tier": 3
+  },
+  {
+   "answer": "Ophiolite",
+   "tier": 3
+  },
+  {
+   "answer": "Mélange",
+   "tier": 3
+  },
+  {
+   "answer": "Xenolith",
+   "tier": 3
+  },
+  {
+   "answer": "Pegmatite",
+   "tier": 3
+  },
+  {
+   "answer": "Geode",
+   "aliases": [
+    "Geodes",
+    "Thunder egg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Concretion",
+   "aliases": [
+    "Concretions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Conchoidal fracture",
+   "tier": 3
+  },
+  {
+   "answer": "Rodinia",
+   "tier": 4
+  },
+  {
+   "answer": "Laurasia",
+   "tier": 4
+  },
+  {
+   "answer": "Panthalassa",
+   "tier": 4
+  },
+  {
+   "answer": "Tethys Ocean",
+   "aliases": [
+    "Tethys"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Snowball Earth",
+   "tier": 4
+  },
+  {
+   "answer": "Great Oxidation Event",
+   "tier": 4
+  },
+  {
+   "answer": "Late Heavy Bombardment",
+   "tier": 4
+  },
+  {
+   "answer": "Hadean",
+   "aliases": [
+    "Archean",
+    "Proterozoic",
+    "Phanerozoic"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Golden spike",
+   "aliases": [
+    "GSSP"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Anthropocene",
+   "tier": 4
+  },
+  {
+   "answer": "Wadati-Benioff zone",
+   "aliases": [
+    "Benioff zone"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Large igneous province",
+   "aliases": [
+    "Flood basalt",
+    "Deccan Traps",
+    "Siberian Traps"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Komatiite",
+   "tier": 4
+  },
+  {
+   "answer": "Mylonite",
+   "tier": 4
+  },
+  {
+   "answer": "Migmatite",
+   "tier": 4
+  },
+  {
+   "answer": "Fulgurite",
+   "tier": 4
+  },
+  {
+   "answer": "Dropstone",
+   "tier": 4
+  },
+  {
+   "answer": "Varves",
+   "aliases": [
+    "Varve"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ventifact",
+   "aliases": [
+    "Dreikanter"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Yardang",
+   "tier": 5
+  },
+  {
+   "answer": "Zealandia",
+   "tier": 6,
+   "lore": "A mostly drowned continent around New Zealand; geologists recognised it officially in 2017, and about 94 per cent of it lies underwater."
+  },
+  {
+   "answer": "Rock",
+   "aliases": [
+    "Stone",
+    "Rocks"
+   ],
+   "tier": 2
+  }
+ ],
+ "section": "Physical science"
+}

@@ -1,0 +1,956 @@
+{
+ "id": "accounting-junk-drawer",
+ "text": "Name something you might find in the kitchen junk drawer.",
+ "category": "misc",
+ "flavor": "Every house has one drawer that nobody can close. The wreck's galley had one too, still jammed shut.",
+ "rules": "Any odds and ends people stash in that one messy drawer: tools, stationery, spare bits, keys and mystery cables.",
+ "answers": [
+  {
+   "answer": "Batteries",
+   "aliases": [
+    "Battery",
+    "Batterys",
+    "Battries",
+    "AA batteries",
+    "AAA batteries",
+    "Spare batteries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rubber bands",
+   "aliases": [
+    "Rubber band",
+    "Elastic bands",
+    "Lacky bands",
+    "Laggy bands",
+    "Gummy bands"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pens",
+   "aliases": [
+    "Pen",
+    "Biro",
+    "Biros",
+    "Ballpoint pen",
+    "Pens that don't work"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scissors",
+   "aliases": [
+    "Sissors",
+    "Scisors",
+    "Pair of scissors"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sticky tape",
+   "aliases": [
+    "Tape",
+    "Sellotape",
+    "Scotch tape",
+    "Durex tape",
+    "Sticky tap",
+    "Masking tape",
+    "Duct tape",
+    "Gaffer tape"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Keys",
+   "aliases": [
+    "Key",
+    "Spare keys",
+    "Spare key",
+    "Old keys",
+    "Mystery keys",
+    "Keyring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Takeaway menus",
+   "aliases": [
+    "Takeaway menu",
+    "Menus",
+    "Pizza menu",
+    "Menu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Matches",
+   "tier": 1,
+   "aliases": [
+    "Matchbox",
+    "Box of matches"
+   ]
+  },
+  {
+   "answer": "Lighter",
+   "tier": 1,
+   "aliases": [
+    "Lighters",
+    "BBQ lighter"
+   ]
+  },
+  {
+   "answer": "Pencils",
+   "tier": 1,
+   "aliases": [
+    "Pencil",
+    "Pencil stub"
+   ]
+  },
+  {
+   "answer": "Pencil sharpener",
+   "tier": 1,
+   "aliases": [
+    "Sharpener"
+   ]
+  },
+  {
+   "answer": "Paper clips",
+   "tier": 1,
+   "aliases": [
+    "Paperclip"
+   ]
+  },
+  {
+   "answer": "Bulldog clips",
+   "tier": 1,
+   "aliases": [
+    "Bulldog clip",
+    "Binder clips"
+   ]
+  },
+  {
+   "answer": "Coins",
+   "aliases": [
+    "Coin",
+    "Loose change",
+    "Change",
+    "Spare change",
+    "Foreign coins"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Twist ties",
+   "tier": 1,
+   "aliases": [
+    "Twist tie",
+    "Bag ties"
+   ]
+  },
+  {
+   "answer": "Bread tags",
+   "tier": 1,
+   "aliases": [
+    "Bread tag"
+   ]
+  },
+  {
+   "answer": "Bag clips",
+   "tier": 1,
+   "aliases": [
+    "Chip clips",
+    "Bag clip"
+   ]
+  },
+  {
+   "answer": "Screwdriver",
+   "aliases": [
+    "Screwdrivers",
+    "Phillips head",
+    "Flathead screwdriver"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Screws",
+   "tier": 2,
+   "aliases": [
+    "Screw"
+   ]
+  },
+  {
+   "answer": "Nails",
+   "tier": 2,
+   "aliases": [
+    "Nail"
+   ]
+  },
+  {
+   "answer": "Drawing pins",
+   "tier": 2,
+   "aliases": [
+    "Thumbtacks",
+    "Tacks",
+    "Pins"
+   ]
+  },
+  {
+   "answer": "Allen key",
+   "aliases": [
+    "Allen keys",
+    "Hex key",
+    "IKEA tool",
+    "Allen wrench"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Flashlight",
+    "Torches",
+    "Head torch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birthday candles",
+   "aliases": [
+    "Candles",
+    "Candle",
+    "Tea lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Notepad",
+   "tier": 2,
+   "aliases": [
+    "Notepads",
+    "Notebook",
+    "Scrap paper"
+   ]
+  },
+  {
+   "answer": "Post-it notes",
+   "tier": 2,
+   "aliases": [
+    "Post-its",
+    "Sticky notes"
+   ]
+  },
+  {
+   "answer": "Glue",
+   "tier": 2,
+   "aliases": [
+    "Glue stick",
+    "Super glue",
+    "Tube of glue"
+   ]
+  },
+  {
+   "answer": "Blu Tack",
+   "tier": 2,
+   "aliases": [
+    "Bluetac"
+   ]
+  },
+  {
+   "answer": "Stapler",
+   "aliases": [
+    "Staples",
+    "Staple remover"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tape measure",
+   "tier": 2,
+   "aliases": [
+    "Measuring tape"
+   ]
+  },
+  {
+   "answer": "Ruler",
+   "tier": 2,
+   "aliases": [
+    "Rulers"
+   ]
+  },
+  {
+   "answer": "Cables",
+   "tier": 2,
+   "aliases": [
+    "Cable",
+    "Cords",
+    "Mystery cables"
+   ]
+  },
+  {
+   "answer": "Charger",
+   "tier": 2,
+   "aliases": [
+    "Chargers",
+    "Phone charger",
+    "USB cable"
+   ]
+  },
+  {
+   "answer": "Extension cord",
+   "tier": 2
+  },
+  {
+   "answer": "Instruction manuals",
+   "aliases": [
+    "Instructions",
+    "Manuals",
+    "Warranty cards",
+    "Warranty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Receipts",
+   "aliases": [
+    "Receipt",
+    "Old receipts",
+    "Dockets",
+    "Docket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Light bulbs",
+   "aliases": [
+    "Light bulb",
+    "Globe",
+    "Globes",
+    "Spare light globe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fridge magnets",
+   "aliases": [
+    "Magnets",
+    "Magnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottle opener",
+   "tier": 2
+  },
+  {
+   "answer": "Can opener",
+   "tier": 2,
+   "aliases": [
+    "Tin opener"
+   ]
+  },
+  {
+   "answer": "Chopsticks",
+   "aliases": [
+    "Chopstick",
+    "Disposable chopsticks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soy sauce fish",
+   "tier": 2,
+   "aliases": [
+    "Soy fish",
+    "Soy sauce packets"
+   ]
+  },
+  {
+   "answer": "Sauce packets",
+   "tier": 2,
+   "aliases": [
+    "Ketchup packets",
+    "Tomato sauce sachets",
+    "Sachets"
+   ]
+  },
+  {
+   "answer": "Plastic cutlery",
+   "aliases": [
+    "Plastic forks",
+    "Plastic spoons",
+    "Plastic knives",
+    "Sporks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Straws",
+   "aliases": [
+    "Straw",
+    "Drinking straws"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birthday cards",
+   "aliases": [
+    "Cards",
+    "Greeting cards",
+    "Old cards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Envelopes",
+   "tier": 2,
+   "aliases": [
+    "Envelope"
+   ]
+  },
+  {
+   "answer": "Stamps",
+   "tier": 2,
+   "aliases": [
+    "Postage stamps"
+   ]
+  },
+  {
+   "answer": "Sunglasses",
+   "tier": 2,
+   "aliases": [
+    "Old sunglasses"
+   ]
+  },
+  {
+   "answer": "Glasses",
+   "tier": 2,
+   "aliases": [
+    "Reading glasses"
+   ]
+  },
+  {
+   "answer": "Hair ties",
+   "tier": 2,
+   "aliases": [
+    "Hair tie",
+    "Hair elastics"
+   ]
+  },
+  {
+   "answer": "Bobby pins",
+   "tier": 2,
+   "aliases": [
+    "Hair clips"
+   ]
+  },
+  {
+   "answer": "Safety pins",
+   "tier": 2,
+   "aliases": [
+    "Safety pin"
+   ]
+  },
+  {
+   "answer": "Needle and thread",
+   "tier": 2,
+   "aliases": [
+    "Sewing kit"
+   ]
+  },
+  {
+   "answer": "Buttons",
+   "tier": 2,
+   "aliases": [
+    "Spare buttons"
+   ]
+  },
+  {
+   "answer": "Bandaids",
+   "aliases": [
+    "Plasters",
+    "Bandages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Panadol",
+    "Paracetamol",
+    "Nurofen",
+    "Tablets",
+    "Painkillers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lip balm",
+   "aliases": [
+    "Chapstick",
+    "Lip balm tube"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hand cream",
+   "tier": 2,
+   "aliases": [
+    "Moisturiser"
+   ]
+  },
+  {
+   "answer": "Sunscreen",
+   "tier": 2
+  },
+  {
+   "answer": "Earbuds",
+   "aliases": [
+    "Earphones",
+    "Headphones",
+    "Old earphones"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Remote control",
+   "aliases": [
+    "Remote",
+    "Spare remote",
+    "Old remote"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Old phone",
+    "Old mobile",
+    "Broken phone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calculator",
+   "aliases": [
+    "Calculators"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "tier": 2,
+   "aliases": [
+    "Highlighters"
+   ]
+  },
+  {
+   "answer": "Markers",
+   "tier": 2,
+   "aliases": [
+    "Marker",
+    "Textas",
+    "Texta",
+    "Sharpie",
+    "Permanent marker"
+   ]
+  },
+  {
+   "answer": "Eraser",
+   "aliases": [
+    "Rubber",
+    "Erasers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "String",
+   "aliases": [
+    "Twine",
+    "Ball of string",
+    "Rope"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zip ties",
+   "aliases": [
+    "Cable ties",
+    "Zip tie",
+    "Cable tie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hammer",
+   "tier": 2
+  },
+  {
+   "answer": "Pliers",
+   "tier": 2
+  },
+  {
+   "answer": "Spanner",
+   "tier": 2,
+   "aliases": [
+    "Wrench"
+   ]
+  },
+  {
+   "answer": "Tools",
+   "tier": 2
+  },
+  {
+   "answer": "Gift cards",
+   "tier": 2,
+   "aliases": [
+    "Vouchers",
+    "Gift voucher"
+   ]
+  },
+  {
+   "answer": "Coupons",
+   "tier": 2
+  },
+  {
+   "answer": "Business cards",
+   "aliases": [
+    "Business card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Calendar",
+   "aliases": [
+    "Old calendar",
+    "Diary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pegs",
+   "aliases": [
+    "Clothes pegs",
+    "Peg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollies",
+   "tier": 2,
+   "aliases": [
+    "Lolly"
+   ]
+  },
+  {
+   "answer": "Chewing gum",
+   "tier": 2,
+   "aliases": [
+    "Gum"
+   ]
+  },
+  {
+   "answer": "Mints",
+   "tier": 2
+  },
+  {
+   "answer": "Toothpicks",
+   "tier": 2,
+   "aliases": [
+    "Toothpick"
+   ]
+  },
+  {
+   "answer": "Skewers",
+   "tier": 2,
+   "aliases": [
+    "Bamboo skewers"
+   ]
+  },
+  {
+   "answer": "Measuring spoons",
+   "aliases": [
+    "Measuring cups"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Padlock",
+   "aliases": [
+    "Lock",
+    "Combination lock",
+    "Bike lock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "USB stick",
+   "tier": 2,
+   "aliases": [
+    "Thumb drive",
+    "Flash drive",
+    "Memory stick"
+   ]
+  },
+  {
+   "answer": "SD card",
+   "tier": 2
+  },
+  {
+   "answer": "Playing cards",
+   "tier": 2,
+   "aliases": [
+    "Deck of cards",
+    "Uno cards"
+   ]
+  },
+  {
+   "answer": "Dice",
+   "tier": 2
+  },
+  {
+   "answer": "Toys",
+   "tier": 2,
+   "aliases": [
+    "Toy",
+    "Kids' toys"
+   ]
+  },
+  {
+   "answer": "Lego",
+   "tier": 2,
+   "aliases": [
+    "Lego pieces"
+   ]
+  },
+  {
+   "answer": "Marbles",
+   "tier": 2
+  },
+  {
+   "answer": "Bouncy ball",
+   "tier": 2
+  },
+  {
+   "answer": "Pet tags",
+   "tier": 2,
+   "aliases": [
+    "Dog tag"
+   ]
+  },
+  {
+   "answer": "Dog lead",
+   "tier": 2
+  },
+  {
+   "answer": "Poo bags",
+   "tier": 2
+  },
+  {
+   "answer": "Photos",
+   "aliases": [
+    "Photographs",
+    "Old photos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fuses",
+   "aliases": [
+    "Fuse",
+    "Fuse wire"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wall plugs",
+   "aliases": [
+    "Rawl plugs",
+    "Wall anchors"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Picture hooks",
+   "aliases": [
+    "Hooks",
+    "Command hooks",
+    "Picture hanging kit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shoe polish",
+   "tier": 3
+  },
+  {
+   "answer": "Shoelaces",
+   "tier": 3
+  },
+  {
+   "answer": "Seed packets",
+   "aliases": [
+    "Seeds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Washers",
+   "aliases": [
+    "O-rings",
+    "Tap washers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Corn holders",
+   "aliases": [
+    "Corn cob holders"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cake toppers",
+   "tier": 3
+  },
+  {
+   "answer": "Party hats",
+   "tier": 3
+  },
+  {
+   "answer": "Balloons",
+   "tier": 3
+  },
+  {
+   "answer": "Party poppers",
+   "tier": 3
+  },
+  {
+   "answer": "Funnel",
+   "aliases": [
+    "Funnels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pipe cleaners",
+   "tier": 3
+  },
+  {
+   "answer": "Googly eyes",
+   "tier": 3
+  },
+  {
+   "answer": "Glitter",
+   "tier": 3
+  },
+  {
+   "answer": "Stamp pad",
+   "aliases": [
+    "Ink pad",
+    "Rubber stamp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mouse trap",
+   "tier": 3
+  },
+  {
+   "answer": "Spare plug",
+   "aliases": [
+    "Bath plug",
+    "Sink plug"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bike pump",
+   "tier": 3,
+   "aliases": [
+    "Ball pump"
+   ]
+  },
+  {
+   "answer": "Pump needle",
+   "tier": 3,
+   "aliases": [
+    "Inflating needle"
+   ]
+  },
+  {
+   "answer": "Spare car key",
+   "tier": 3,
+   "aliases": [
+    "Car keys"
+   ]
+  },
+  {
+   "answer": "Garage remote",
+   "tier": 3
+  },
+  {
+   "answer": "Library card",
+   "aliases": [
+    "Membership cards"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Odd lids",
+   "aliases": [
+    "Lids",
+    "Lid with no container"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wishbone",
+   "aliases": [
+    "Wishbones"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SIM card",
+   "tier": 3,
+   "aliases": [
+    "Old SIM card"
+   ]
+  },
+  {
+   "answer": "SIM tool",
+   "tier": 3,
+   "aliases": [
+    "Sim ejector"
+   ]
+  },
+  {
+   "answer": "Spudger",
+   "tier": 6,
+   "lore": "A plastic prying stick that comes with phone repair kits; nobody remembers what it is for, so it lives in the junk drawer for ever."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fork",
+   "aliases": [
+    "Spoon",
+    "Knife",
+    "Cutlery"
+   ],
+   "reason": "That belongs in the cutlery drawer, not the junk drawer."
+  },
+  {
+   "answer": "Junk",
+   "aliases": [
+    "Stuff",
+    "Rubbish",
+    "Mess"
+   ],
+   "reason": "Too general. Which thing?"
+  }
+ ],
+ "section": "Business life"
+}

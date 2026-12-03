@@ -1,0 +1,617 @@
+{
+ "id": "anatomy-things-at-the-dentist",
+ "text": "Name something you might find or do at the dentist.",
+ "category": "science",
+ "flavor": "Open wide. Something down here has a great many teeth, and it has never once been to a check-up.",
+ "rules": "Any tool, person, treatment, object or thing you do at a dental visit, by its everyday or proper name.",
+ "answers": [
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Toothbrushes",
+    "Toothbrsh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toothpaste",
+   "aliases": [
+    "Toothpast"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Floss",
+   "aliases": [
+    "Dental floss",
+    "Flossing",
+    "Flos"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dentist",
+   "aliases": [
+    "Dentists",
+    "Dentis",
+    "Dental surgeon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teeth",
+   "aliases": [
+    "Tooth",
+    "Teath",
+    "Toothe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chair",
+   "aliases": [
+    "Dentist chair",
+    "Dental chair",
+    "Big chair",
+    "Reclining chair"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Drill",
+   "aliases": [
+    "Dental drill",
+    "Drilling"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Filling",
+   "aliases": [
+    "Fillings",
+    "Fillng"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Dental mirror",
+    "Little mirror",
+    "Mouth mirror"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "X-rays",
+    "Dental x-ray"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Check-up",
+   "aliases": [
+    "Clean",
+    "Cleaning",
+    "Teeth cleaning",
+    "Scale and clean"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Braces",
+   "aliases": [
+    "Brace",
+    "Brases"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Retainer",
+   "aliases": [
+    "Retainers",
+    "Plate",
+    "Invisalign",
+    "Aligners"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouthwash",
+   "aliases": [
+    "Rinse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cup",
+   "aliases": [
+    "Water cup",
+    "Paper cup",
+    "Spit",
+    "Spitting",
+    "Spit sink",
+    "Sink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bright light",
+   "aliases": [
+    "Light",
+    "Lamp",
+    "Dentist light"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bib",
+   "aliases": [
+    "Paper bib",
+    "Napkin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gloves",
+   "aliases": [
+    "Rubber gloves",
+    "Glove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mask",
+   "aliases": [
+    "Face mask",
+    "Masks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goggles",
+   "aliases": [
+    "Sunglasses",
+    "Safety glasses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Needle",
+   "aliases": [
+    "Injection",
+    "Numbing",
+    "Local anaesthetic",
+    "Anaesthetic",
+    "Anesthetic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pick",
+   "aliases": [
+    "Probe",
+    "Hook",
+    "Scaler",
+    "Explorer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Suction",
+   "aliases": [
+    "Sucker",
+    "Suction tube",
+    "Spit sucker",
+    "Straw"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water squirter",
+   "aliases": [
+    "Water spray",
+    "Air and water",
+    "Squirter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laughing gas",
+   "aliases": [
+    "Happy gas",
+    "Gas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cavity",
+   "aliases": [
+    "Cavities",
+    "Hole",
+    "Holes",
+    "Tooth decay",
+    "Decay",
+    "Cavaty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plaque",
+   "aliases": [
+    "Tartar",
+    "Calculus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gums",
+   "aliases": [
+    "Gum",
+    "Gingivitis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Root canal",
+   "aliases": [
+    "Root canal treatment"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crown",
+   "aliases": [
+    "Crowns",
+    "Cap"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bridge",
+   "aliases": [
+    "Dental bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Implant",
+   "aliases": [
+    "Dental implant",
+    "Implants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dentures",
+   "aliases": [
+    "False teeth",
+    "Denture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tooth extraction",
+   "aliases": [
+    "Pulling a tooth",
+    "Tooth out",
+    "Extraction",
+    "Pliers",
+    "Forceps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wisdom teeth",
+   "aliases": [
+    "Wisdom tooth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby teeth",
+   "aliases": [
+    "Baby tooth",
+    "Milk teeth",
+    "Wobbly tooth",
+    "Loose tooth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tooth Fairy",
+   "tier": 2
+  },
+  {
+   "answer": "Molars",
+   "aliases": [
+    "Molar",
+    "Incisors",
+    "Canines",
+    "Fangs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fluoride",
+   "aliases": [
+    "Fluoride treatment",
+    "Fluoride gel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fissure sealant",
+   "aliases": [
+    "Sealant",
+    "Sealants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitening",
+   "aliases": [
+    "Teeth whitening",
+    "Bleaching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Receptionist",
+   "aliases": [
+    "Front desk",
+    "Waiting room",
+    "Magazines"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dental nurse",
+   "aliases": [
+    "Nurse",
+    "Assistant",
+    "Dental assistant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hygienist",
+   "aliases": [
+    "Dental hygienist",
+    "Oral health therapist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orthodontist",
+   "aliases": [
+    "Ortho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sticker",
+   "aliases": [
+    "Stickers",
+    "Prize",
+    "Lollipop"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Appointment",
+   "aliases": [
+    "Booking",
+    "Reminder card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill",
+   "aliases": [
+    "Payment",
+    "Health fund",
+    "Medicare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tongue",
+   "aliases": [
+    "Lips",
+    "Mouth",
+    "Cheek"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Open wide",
+   "aliases": [
+    "Say ah",
+    "Ahh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sore",
+   "aliases": [
+    "Pain",
+    "Toothache",
+    "Ouch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mouthguard",
+   "tier": 2
+  },
+  {
+   "answer": "Tooth model",
+   "aliases": [
+    "Fake teeth",
+    "Model jaw",
+    "Teeth model"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Interdental brush",
+   "aliases": [
+    "Piksters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric toothbrush",
+   "tier": 2
+  },
+  {
+   "answer": "Bad breath",
+   "aliases": [
+    "Halitosis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar",
+   "aliases": [
+    "Lollies",
+    "Sweets",
+    "Candy",
+    "Soft drink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Polish",
+   "aliases": [
+    "Polishing",
+    "Prophy paste",
+    "Gritty paste"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bite block",
+   "aliases": [
+    "Bite wing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Impression",
+   "aliases": [
+    "Mould",
+    "Mold",
+    "Goo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amalgam",
+   "aliases": [
+    "Composite",
+    "White filling",
+    "Silver filling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Enamel",
+   "aliases": [
+    "Dentine",
+    "Dentin",
+    "Pulp",
+    "Nerve"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abscess",
+   "aliases": [
+    "Swelling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chipped tooth",
+   "aliases": [
+    "Broken tooth",
+    "Cracked tooth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Overbite",
+   "aliases": [
+    "Underbite",
+    "Crooked teeth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Headgear",
+   "tier": 3
+  },
+  {
+   "answer": "Rubber bands",
+   "aliases": [
+    "Elastics"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wire",
+   "aliases": [
+    "Wires",
+    "Brackets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spittoon",
+   "tier": 3
+  },
+  {
+   "answer": "Autoclave",
+   "aliases": [
+    "Steriliser",
+    "Sterilizer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Curing light",
+   "aliases": [
+    "UV curing light",
+    "Blue light"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lead apron",
+   "aliases": [
+    "Lead vest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dental key",
+   "tier": 6,
+   "lore": "An old tool shaped like a door key, used in the 1700s and 1800s to twist and pull teeth out."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Hairbrush",
+   "aliases": [
+    "Comb",
+    "Shampoo"
+   ],
+   "reason": "That is for the hairdresser, not the dentist."
+  }
+ ],
+ "section": "Health"
+}

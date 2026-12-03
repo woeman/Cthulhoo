@@ -1,0 +1,683 @@
+{
+ "id": "anatomy-things-your-body-can-do",
+ "text": "Name something your body can do.",
+ "category": "science",
+ "flavor": "Blink, breathe, wiggle your toes. Down here we do mostly one thing, very slowly: wait.",
+ "rules": "Any action or thing the human body does, on purpose or by itself, like run, sneeze, blink or grow.",
+ "answers": [
+  {
+   "answer": "Run",
+   "aliases": [
+    "Running",
+    "Ran",
+    "Sprint",
+    "Jog",
+    "Jogging"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Walk",
+   "aliases": [
+    "Walking",
+    "Stroll",
+    "Step"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jump",
+   "aliases": [
+    "Jumping",
+    "Hop",
+    "Hopping",
+    "Leap",
+    "Skip",
+    "Skipping"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Breathe",
+   "aliases": [
+    "Breathing",
+    "Breath",
+    "Inhale",
+    "Exhale",
+    "Breath in"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blink",
+   "aliases": [
+    "Blinking",
+    "Wink",
+    "Winking"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sneeze",
+   "aliases": [
+    "Sneezing",
+    "Achoo",
+    "Sneez"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sleep",
+   "aliases": [
+    "Sleeping",
+    "Nap",
+    "Snooze",
+    "Dream",
+    "Dreaming"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Eat",
+   "aliases": [
+    "Eating",
+    "Chew",
+    "Chewing",
+    "Bite",
+    "Swallow",
+    "Swallowing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Talk",
+   "aliases": [
+    "Talking",
+    "Speak",
+    "Speaking",
+    "Chat",
+    "Shout",
+    "Yell",
+    "Whisper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Swim",
+   "aliases": [
+    "Swimming",
+    "Float",
+    "Paddle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dance",
+   "aliases": [
+    "Dancing"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "See",
+   "aliases": [
+    "Look",
+    "Watch",
+    "Seeing",
+    "Hear",
+    "Listen",
+    "Hearing",
+    "Smell",
+    "Taste",
+    "Touch",
+    "Feel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sing",
+   "aliases": [
+    "Singing",
+    "Hum",
+    "Humming",
+    "Whistle",
+    "Whistling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laugh",
+   "aliases": [
+    "Laughing",
+    "Giggle",
+    "Chuckle",
+    "Smile",
+    "Smiling",
+    "Grin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cry",
+   "aliases": [
+    "Crying",
+    "Tears",
+    "Sob",
+    "Weep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yawn",
+   "aliases": [
+    "Yawning"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cough",
+   "aliases": [
+    "Coughing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiccup",
+   "aliases": [
+    "Hiccups",
+    "Hiccough",
+    "Hiccupping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burp",
+   "aliases": [
+    "Burping",
+    "Belch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fart",
+   "aliases": [
+    "Toot",
+    "Pass wind",
+    "Parp",
+    "Wind"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweat",
+   "aliases": [
+    "Sweating",
+    "Perspire"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shiver",
+   "aliases": [
+    "Shivering",
+    "Goosebumps",
+    "Goose pimples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grow",
+   "aliases": [
+    "Growing",
+    "Get taller",
+    "Grow hair",
+    "Grow nails"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heal",
+   "aliases": [
+    "Healing",
+    "Scab",
+    "Make a scab"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Think",
+   "aliases": [
+    "Thinking",
+    "Remember",
+    "Learn",
+    "Imagine",
+    "Dream up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Climb",
+   "aliases": [
+    "Climbing",
+    "Crawl",
+    "Crawling",
+    "Scramble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kick",
+   "aliases": [
+    "Kicking",
+    "Punch",
+    "Throw",
+    "Catch",
+    "Hit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clap",
+   "aliases": [
+    "Clapping",
+    "Snap",
+    "Click your fingers",
+    "Click fingers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wave",
+   "aliases": [
+    "Waving",
+    "Point",
+    "Pointing",
+    "Thumbs up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stretch",
+   "aliases": [
+    "Stretching",
+    "Bend",
+    "Bending",
+    "Twist",
+    "Twisting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sit",
+   "aliases": [
+    "Sitting",
+    "Stand",
+    "Standing",
+    "Lie down",
+    "Kneel",
+    "Squat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roll",
+   "aliases": [
+    "Rolling",
+    "Somersault",
+    "Cartwheel",
+    "Handstand",
+    "Forward roll"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balance",
+   "aliases": [
+    "Balancing",
+    "Stand on one leg"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wiggle",
+   "aliases": [
+    "Wiggle your toes",
+    "Wriggle",
+    "Shake",
+    "Shaking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
+    "Lifting",
+    "Carry",
+    "Push",
+    "Pull",
+    "Hold",
+    "Grab",
+    "Squeeze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Write",
+   "aliases": [
+    "Writing",
+    "Draw",
+    "Drawing",
+    "Type"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Read",
+   "aliases": [
+    "Reading"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Digest",
+   "aliases": [
+    "Digestion",
+    "Digesting"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pump blood",
+   "aliases": [
+    "Heartbeat",
+    "Beat",
+    "Circulate blood"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bleed",
+   "aliases": [
+    "Bleeding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blush",
+   "aliases": [
+    "Blushing",
+    "Go red"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Frown",
+   "aliases": [
+    "Frowning",
+    "Pout",
+    "Raise an eyebrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nod",
+   "aliases": [
+    "Nodding",
+    "Shake your head"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flex",
+   "aliases": [
+    "Flex muscles",
+    "Make a muscle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spit",
+   "aliases": [
+    "Spitting",
+    "Drool",
+    "Dribble",
+    "Lick",
+    "Licking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pee",
+   "aliases": [
+    "Wee",
+    "Poo",
+    "Go to the toilet",
+    "Use the toilet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fight germs",
+   "aliases": [
+    "Fight infection",
+    "Fever"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snore",
+   "aliases": [
+    "Snoring",
+    "Sleep talk",
+    "Sleepwalk",
+    "Sleepwalking"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wake up",
+   "aliases": [
+    "Waking up"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tickle",
+   "aliases": [
+    "Ticklish",
+    "Itch",
+    "Scratch",
+    "Scratching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feel pain",
+   "aliases": [
+    "Ouch",
+    "Hurt"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Feel hot",
+   "aliases": [
+    "Feel cold",
+    "Keep warm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hug",
+   "aliases": [
+    "Hugging",
+    "Cuddle",
+    "Kiss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Skate",
+   "aliases": [
+    "Ride a bike",
+    "Cycle",
+    "Ski",
+    "Surf"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hold your breath",
+   "tier": 2
+  },
+  {
+   "answer": "Tap",
+   "aliases": [
+    "Tapping",
+    "Drum",
+    "Stomp",
+    "Stamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gallop",
+   "aliases": [
+    "March",
+    "Tiptoe",
+    "Shuffle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Click your tongue",
+   "aliases": [
+    "Roll your tongue",
+    "Poke out your tongue",
+    "Stick out your tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cross your eyes",
+   "aliases": [
+    "Wiggle your ears",
+    "Wiggle your nose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crack knuckles",
+   "aliases": [
+    "Crack your knuckles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grow teeth",
+   "aliases": [
+    "Lose teeth",
+    "Lose baby teeth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make tears",
+   "aliases": [
+    "Make spit",
+    "Make sweat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Make blood",
+   "aliases": [
+    "Make bones",
+    "Make new skin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reflex",
+   "aliases": [
+    "Reflexes",
+    "Knee-jerk",
+    "Flinch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adrenaline",
+   "aliases": [
+    "Fight or flight"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dilate pupils",
+   "aliases": [
+    "Pupils get bigger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tan",
+   "aliases": [
+    "Sunburn",
+    "Freckle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pins and needles",
+   "tier": 3
+  },
+  {
+   "answer": "Cramp",
+   "aliases": [
+    "Get a cramp"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twitch",
+   "aliases": [
+    "Eye twitch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Regrow liver",
+   "aliases": [
+    "Regenerate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pull a face",
+   "aliases": [
+    "Make faces"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dive reflex",
+   "aliases": [
+    "Mammalian dive reflex"
+   ],
+   "tier": 6,
+   "lore": "Put your face in cold water and your heart rate slows on its own, saving oxygen, just like a seal."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Breathe underwater",
+    "Turn invisible"
+   ],
+   "reason": "Only in stories or with a machine. The body cannot do that by itself."
+  }
+ ],
+ "section": "Health"
+}

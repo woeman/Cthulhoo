@@ -1,0 +1,1811 @@
+{
+ "id": "finance-shopping-malls",
+ "text": "Name a famous shopping centre, mall, arcade or shopping street.",
+ "category": "geography",
+ "flavor": "Fluoro lights, food courts and a car park that goes down forever. Mind the lowest level.",
+ "rules": "Any real shopping centre, mall, arcade, bazaar, market hall or famous shopping street, past or present.",
+ "answers": [
+  {
+   "answer": "Chadstone",
+   "aliases": [
+    "Chadstone Shopping Centre",
+    "Chaddy",
+    "Chadston",
+    "Chadstone the Fashion Capital"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Westfield Bondi Junction",
+   "aliases": [
+    "Bondi Junction",
+    "Westfield Bondi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Queen Victoria Building",
+   "aliases": [
+    "QVB",
+    "Queen Vic Building"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mall of America",
+   "aliases": [
+    "Mall of Amercia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Dubai Mall",
+   "tier": 1
+  },
+  {
+   "answer": "Westfield Sydney",
+   "aliases": [
+    "Westfield Pitt Street",
+    "Westfield Sydney City"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Highpoint",
+   "aliases": [
+    "Highpoint Shopping Centre",
+    "Highpoint Maribyrnong"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pacific Fair",
+   "aliases": [
+    "Pacific Fair Shopping Centre"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Westfield Parramatta",
+   "aliases": [
+    "Parramatta Westfield"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Chermside",
+   "aliases": [
+    "Chermside"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Doncaster",
+   "aliases": [
+    "Doncaster Shoppingtown",
+    "Shoppingtown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Fountain Gate",
+   "aliases": [
+    "Fountain Gate"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Southland",
+   "aliases": [
+    "Southland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Knox",
+   "aliases": [
+    "Knox City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Hornsby",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Chatswood",
+   "tier": 3
+  },
+  {
+   "answer": "Chatswood Chase",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Miranda",
+   "aliases": [
+    "Miranda Fair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Penrith",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Liverpool",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Mt Druitt",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Garden City",
+   "aliases": [
+    "Garden City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Carindale",
+   "aliases": [
+    "Carindale"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Marion",
+   "aliases": [
+    "Marion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Tea Tree Plaza",
+   "aliases": [
+    "Tea Tree Plaza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Carousel",
+   "aliases": [
+    "Carousel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Innaloo",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Whitford City",
+   "tier": 3,
+   "aliases": [
+    "Whitford City"
+   ]
+  },
+  {
+   "answer": "Westfield London",
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Stratford City",
+   "tier": 2,
+   "aliases": [
+    "Westfield Stratford"
+   ]
+  },
+  {
+   "answer": "Macquarie Centre",
+   "aliases": [
+    "Macquarie Shopping Centre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Castle Towers",
+   "aliases": [
+    "Castle Hill Towers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rouse Hill Town Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Top Ryde City",
+   "aliases": [
+    "Top Ryde"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Broadway Sydney",
+   "aliases": [
+    "Broadway Shopping Centre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Strand Arcade",
+   "tier": 2
+  },
+  {
+   "answer": "Pitt Street Mall",
+   "tier": 2
+  },
+  {
+   "answer": "Melbourne Central",
+   "tier": 2
+  },
+  {
+   "answer": "Emporium Melbourne",
+   "aliases": [
+    "Emporium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bourke Street Mall",
+   "tier": 2
+  },
+  {
+   "answer": "The Block Arcade",
+   "tier": 2
+  },
+  {
+   "answer": "Royal Arcade",
+   "aliases": [
+    "Royal Arcade Melbourne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galleria",
+   "aliases": [
+    "Melbourne Galleria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Street Mall",
+   "tier": 2
+  },
+  {
+   "answer": "Rundle Mall",
+   "tier": 2
+  },
+  {
+   "answer": "Adelaide Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Hay Street Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Murray Street Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Robina Town Centre",
+   "aliases": [
+    "Robina"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunshine Plaza",
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Coomera",
+   "tier": 2
+  },
+  {
+   "answer": "Harbour Town",
+   "tier": 2,
+   "aliases": [
+    "Harbour Town Gold Coast"
+   ]
+  },
+  {
+   "answer": "Indooroopilly Shopping Centre",
+   "aliases": [
+    "Indooroopilly",
+    "Indro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Garden City Booragoon",
+   "aliases": [
+    "Booragoon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Karrinyup",
+   "aliases": [
+    "Karrinyup Shopping Centre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Belconnen",
+   "tier": 3
+  },
+  {
+   "answer": "Canberra Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Woden",
+   "tier": 3
+  },
+  {
+   "answer": "Casuarina Square",
+   "tier": 3
+  },
+  {
+   "answer": "Eastland",
+   "aliases": [
+    "Eastland Shopping Centre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Northland",
+   "aliases": [
+    "Northland Shopping Centre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Plenty Valley",
+   "aliases": [
+    "Plenty Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Werribee",
+   "aliases": [
+    "Werribee Plaza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "DFO",
+   "aliases": [
+    "Direct Factory Outlets",
+    "DFO Homebush",
+    "DFO South Wharf",
+    "DFO Moorabbin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birkenhead Point",
+   "aliases": [
+    "Birkenhead Point Outlet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Eastgardens",
+   "aliases": [
+    "Eastgardens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stockland Merrylands",
+   "tier": 3
+  },
+  {
+   "answer": "Stockland Shellharbour",
+   "tier": 3
+  },
+  {
+   "answer": "Stockland Green Hills",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvia Park",
+   "tier": 2
+  },
+  {
+   "answer": "Westfield Newmarket",
+   "aliases": [
+    "Newmarket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Commercial Bay",
+   "tier": 3
+  },
+  {
+   "answer": "Harrods",
+   "tier": 2
+  },
+  {
+   "answer": "Selfridges",
+   "tier": 2
+  },
+  {
+   "answer": "Covent Garden",
+   "aliases": [
+    "Covent Garden Market"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burlington Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Bluewater",
+   "tier": 3
+  },
+  {
+   "answer": "Trafford Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Meadowhall",
+   "tier": 3
+  },
+  {
+   "answer": "Bullring",
+   "aliases": [
+    "Bullring Birmingham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metrocentre",
+   "aliases": [
+    "MetroCentre Gateshead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lakeside",
+   "aliases": [
+    "Lakeside Thurrock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galeries Lafayette",
+   "tier": 2
+  },
+  {
+   "answer": "Printemps",
+   "tier": 3
+  },
+  {
+   "answer": "Le Bon Marché",
+   "aliases": [
+    "Bon Marche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forum des Halles",
+   "aliases": [
+    "Les Halles",
+    "Westfield Forum des Halles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galleria Vittorio Emanuele II",
+   "aliases": [
+    "Galleria Vittorio Emanuele",
+    "Vittorio Emanuele Gallery"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "KaDeWe",
+   "aliases": [
+    "Kaufhaus des Westens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mall of the Emirates",
+   "tier": 2
+  },
+  {
+   "answer": "Ibn Battuta Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Yas Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Bazaar",
+   "aliases": [
+    "Kapalıçarşı"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spice Bazaar",
+   "aliases": [
+    "Egyptian Bazaar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Istinye Park",
+   "tier": 3
+  },
+  {
+   "answer": "Cevahir",
+   "aliases": [
+    "Istanbul Cevahir"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Iran Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Avenues Mall",
+   "aliases": [
+    "The Avenues"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marina Bay Sands",
+   "aliases": [
+    "Shoppes at Marina Bay Sands"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ION Orchard",
+   "tier": 3
+  },
+  {
+   "answer": "VivoCity",
+   "tier": 3
+  },
+  {
+   "answer": "Orchard Road",
+   "tier": 3
+  },
+  {
+   "answer": "Siam Paragon",
+   "tier": 2
+  },
+  {
+   "answer": "CentralWorld",
+   "tier": 3
+  },
+  {
+   "answer": "IconSiam",
+   "tier": 3
+  },
+  {
+   "answer": "MBK Center",
+   "aliases": [
+    "MBK",
+    "Mah Boon Krong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chatuchak Market",
+   "aliases": [
+    "Chatuchak",
+    "JJ Market"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Terminal 21",
+   "tier": 3
+  },
+  {
+   "answer": "Suria KLCC",
+   "aliases": [
+    "KLCC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pavilion Kuala Lumpur",
+   "aliases": [
+    "Pavilion KL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mid Valley Megamall",
+   "aliases": [
+    "Mid Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "1 Utama",
+   "tier": 3
+  },
+  {
+   "answer": "SM Megamall",
+   "aliases": [
+    "Megamall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "SM Mall of Asia",
+   "aliases": [
+    "Mall of Asia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Indonesia",
+   "tier": 3
+  },
+  {
+   "answer": "Plaza Indonesia",
+   "tier": 3
+  },
+  {
+   "answer": "Pondok Indah Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Harbour City",
+   "tier": 3
+  },
+  {
+   "answer": "Times Square Hong Kong",
+   "aliases": [
+    "Times Square HK"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IFC Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Place",
+   "tier": 3
+  },
+  {
+   "answer": "Ladies' Market",
+   "tier": 3
+  },
+  {
+   "answer": "Taipei 101 Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Wangfujing",
+   "tier": 3
+  },
+  {
+   "answer": "Nanjing Road",
+   "tier": 3
+  },
+  {
+   "answer": "New South China Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Resources Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Global Harbor",
+   "tier": 3
+  },
+  {
+   "answer": "Raffles City",
+   "tier": 3
+  },
+  {
+   "answer": "IFS Chengdu",
+   "tier": 3
+  },
+  {
+   "answer": "Shibuya 109",
+   "aliases": [
+    "109"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ginza Six",
+   "aliases": [
+    "Ginza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Omotesando Hills",
+   "tier": 3
+  },
+  {
+   "answer": "Roppongi Hills",
+   "tier": 3
+  },
+  {
+   "answer": "Tokyo Midtown",
+   "tier": 3
+  },
+  {
+   "answer": "Lalaport",
+   "aliases": [
+    "LaLaport Tokyo-Bay"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aeon Mall",
+   "aliases": [
+    "Aeon Lake Town"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Canal City Hakata",
+   "tier": 3
+  },
+  {
+   "answer": "Lotte World Mall",
+   "aliases": [
+    "Lotte World"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "COEX Mall",
+   "aliases": [
+    "Starfield COEX"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Starfield Hanam",
+   "tier": 3
+  },
+  {
+   "answer": "Myeongdong",
+   "tier": 3
+  },
+  {
+   "answer": "Dongdaemun",
+   "aliases": [
+    "Doota"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Phoenix Marketcity",
+   "tier": 3
+  },
+  {
+   "answer": "Lulu Mall",
+   "tier": 3
+  },
+  {
+   "answer": "DLF Mall of India",
+   "tier": 3
+  },
+  {
+   "answer": "Select Citywalk",
+   "tier": 3
+  },
+  {
+   "answer": "Chandni Chowk",
+   "tier": 3
+  },
+  {
+   "answer": "West Edmonton Mall",
+   "tier": 2
+  },
+  {
+   "answer": "Eaton Centre",
+   "aliases": [
+    "Toronto Eaton Centre",
+    "CF Toronto Eaton Centre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yorkdale",
+   "tier": 3
+  },
+  {
+   "answer": "Square One",
+   "tier": 3
+  },
+  {
+   "answer": "Metrotown",
+   "tier": 3
+  },
+  {
+   "answer": "The Grove",
+   "tier": 3
+  },
+  {
+   "answer": "Rodeo Drive",
+   "tier": 2
+  },
+  {
+   "answer": "Beverly Center",
+   "tier": 3
+  },
+  {
+   "answer": "South Coast Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "King of Prussia",
+   "aliases": [
+    "King of Prussia Mall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aventura Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Sawgrass Mills",
+   "tier": 3
+  },
+  {
+   "answer": "Tysons Corner Center",
+   "aliases": [
+    "Tysons Corner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Roosevelt Field",
+   "tier": 3
+  },
+  {
+   "answer": "American Dream",
+   "tier": 3
+  },
+  {
+   "answer": "The Galleria Houston",
+   "aliases": [
+    "Houston Galleria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Water Tower Place",
+   "tier": 3
+  },
+  {
+   "answer": "Woodfield Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Ala Moana Center",
+   "aliases": [
+    "Ala Moana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fashion Show Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Caesars Forum Shops",
+   "aliases": [
+    "Forum Shops at Caesars"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Southdale Center",
+   "aliases": [
+    "Southdale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faneuil Hall",
+   "aliases": [
+    "Quincy Market"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Shops at Columbus Circle",
+   "tier": 3
+  },
+  {
+   "answer": "Hudson Yards",
+   "tier": 3
+  },
+  {
+   "answer": "Brookfield Place",
+   "tier": 3
+  },
+  {
+   "answer": "Oculus",
+   "aliases": [
+    "Westfield World Trade Center"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pike Place Market",
+   "tier": 2
+  },
+  {
+   "answer": "Centro Santa Fe",
+   "tier": 3
+  },
+  {
+   "answer": "Plaza Satélite",
+   "tier": 3
+  },
+  {
+   "answer": "Antara",
+   "tier": 3
+  },
+  {
+   "answer": "Shopping Iguatemi",
+   "aliases": [
+    "Iguatemi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "JK Iguatemi",
+   "tier": 3
+  },
+  {
+   "answer": "Galerías Pacífico",
+   "aliases": [
+    "Galerias Pacificas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Costanera Center",
+   "tier": 3
+  },
+  {
+   "answer": "Parque Arauco",
+   "tier": 3
+  },
+  {
+   "answer": "Sandton City",
+   "tier": 3
+  },
+  {
+   "answer": "Mall of Africa",
+   "tier": 3
+  },
+  {
+   "answer": "Canal Walk",
+   "tier": 3
+  },
+  {
+   "answer": "V&A Waterfront",
+   "aliases": [
+    "Victoria & Alfred Waterfront"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Menlyn Park",
+   "aliases": [
+    "Menlyn"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gateway Theatre of Shopping",
+   "aliases": [
+    "Gateway"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Two Rivers Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Mall of Egypt",
+   "tier": 3
+  },
+  {
+   "answer": "City Stars",
+   "tier": 3
+  },
+  {
+   "answer": "Arndale",
+   "aliases": [
+    "Manchester Arndale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brent Cross",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Shepherd's Bush",
+   "tier": 3
+  },
+  {
+   "answer": "Liverpool ONE",
+   "tier": 3
+  },
+  {
+   "answer": "St David's",
+   "aliases": [
+    "St David's Cardiff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buchanan Galleries",
+   "tier": 3
+  },
+  {
+   "answer": "Princes Square",
+   "tier": 3
+  },
+  {
+   "answer": "Silverburn",
+   "tier": 3
+  },
+  {
+   "answer": "Leeds Kirkgate Market",
+   "aliases": [
+    "Kirkgate Market"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Victoria Quarter",
+   "tier": 3
+  },
+  {
+   "answer": "Westquay",
+   "tier": 3
+  },
+  {
+   "answer": "Cabot Circus",
+   "tier": 3
+  },
+  {
+   "answer": "Highcross",
+   "tier": 3
+  },
+  {
+   "answer": "Grand Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Leadenhall Market",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Exchange",
+   "tier": 3
+  },
+  {
+   "answer": "Piccadilly Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Passage des Panoramas",
+   "tier": 3
+  },
+  {
+   "answer": "Galerie Vivienne",
+   "tier": 3
+  },
+  {
+   "answer": "Passage Jouffroy",
+   "tier": 3
+  },
+  {
+   "answer": "La Samaritaine",
+   "aliases": [
+    "Samaritaine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Galleria Umberto I",
+   "aliases": [
+    "Galleria Umberto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mall of Berlin",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Hamburg-Überseequartier",
+   "tier": 3
+  },
+  {
+   "answer": "Mall of Scandinavia",
+   "tier": 3
+  },
+  {
+   "answer": "Emporia",
+   "tier": 3
+  },
+  {
+   "answer": "Nordstan",
+   "tier": 3
+  },
+  {
+   "answer": "Fisketorvet",
+   "tier": 3
+  },
+  {
+   "answer": "Field's",
+   "tier": 3
+  },
+  {
+   "answer": "Kamppi",
+   "tier": 3
+  },
+  {
+   "answer": "Stockmann",
+   "tier": 3
+  },
+  {
+   "answer": "GUM",
+   "aliases": [
+    "GUM Moscow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aviapark",
+   "tier": 3
+  },
+  {
+   "answer": "Afimall",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Mall of the Netherlands",
+   "aliases": [
+    "Mall of the Netherlands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Magna Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "Galeries Royales Saint-Hubert",
+   "aliases": [
+    "Saint-Hubert Galleries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Centro Comercial Colombo",
+   "aliases": [
+    "Colombo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vasco da Gama",
+   "tier": 3
+  },
+  {
+   "answer": "La Maquinista",
+   "tier": 3
+  },
+  {
+   "answer": "Xanadú",
+   "tier": 3
+  },
+  {
+   "answer": "Parquesur",
+   "tier": 3
+  },
+  {
+   "answer": "Puerto Venecia",
+   "tier": 3
+  },
+  {
+   "answer": "El Corte Inglés",
+   "tier": 3
+  },
+  {
+   "answer": "Arkadia",
+   "tier": 3
+  },
+  {
+   "answer": "Złote Tarasy",
+   "tier": 3
+  },
+  {
+   "answer": "Palladium Prague",
+   "tier": 3
+  },
+  {
+   "answer": "Westend City Center",
+   "aliases": [
+    "WestEnd"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Belgrade Waterfront Galerija",
+   "aliases": [
+    "Galerija Belgrade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "Lavina Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Mega Silk Way",
+   "tier": 3
+  },
+  {
+   "answer": "Dordoi Bazaar",
+   "tier": 3
+  },
+  {
+   "answer": "Siab Bazaar",
+   "tier": 3
+  },
+  {
+   "answer": "Chorsu Bazaar",
+   "tier": 3
+  },
+  {
+   "answer": "Tehran Grand Bazaar",
+   "aliases": [
+    "Tehran Bazaar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Isfahan Grand Bazaar",
+   "aliases": [
+    "Isfahan Bazaar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tabriz Bazaar",
+   "tier": 3
+  },
+  {
+   "answer": "Khan el-Khalili",
+   "aliases": [
+    "Khan al-Khalili"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Souq Waqif",
+   "tier": 3
+  },
+  {
+   "answer": "Gold Souk",
+   "aliases": [
+    "Dubai Gold Souk"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mall of Qatar",
+   "tier": 3
+  },
+  {
+   "answer": "Villaggio Mall",
+   "tier": 3
+  },
+  {
+   "answer": "The Mall Athens",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Hall",
+   "tier": 3
+  },
+  {
+   "answer": "Sarona Market",
+   "tier": 3
+  },
+  {
+   "answer": "Azrieli Center",
+   "aliases": [
+    "Azrieli Mall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahane Yehuda",
+   "aliases": [
+    "Mahane Yehuda Market"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mamilla Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Morocco Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Garden City Mall Nairobi",
+   "tier": 3
+  },
+  {
+   "answer": "Ikeja City Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Accra Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Valley Fair",
+   "aliases": [
+    "Valley Fair"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield San Francisco Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Stanford Shopping Center",
+   "tier": 3
+  },
+  {
+   "answer": "Fashion Island",
+   "tier": 3
+  },
+  {
+   "answer": "Glendale Galleria",
+   "tier": 3
+  },
+  {
+   "answer": "The Americana at Brand",
+   "aliases": [
+    "Americana"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Del Amo Fashion Center",
+   "aliases": [
+    "Del Amo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Century City",
+   "aliases": [
+    "Century City"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Topanga",
+   "tier": 3
+  },
+  {
+   "answer": "Scottsdale Fashion Square",
+   "tier": 3
+  },
+  {
+   "answer": "Cherry Creek Shopping Center",
+   "tier": 3
+  },
+  {
+   "answer": "NorthPark Center",
+   "tier": 3
+  },
+  {
+   "answer": "Lenox Square",
+   "tier": 3
+  },
+  {
+   "answer": "Bal Harbour Shops",
+   "tier": 3
+  },
+  {
+   "answer": "Dadeland Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Destiny USA",
+   "tier": 3
+  },
+  {
+   "answer": "Garden State Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "Mall at Short Hills",
+   "aliases": [
+    "Short Hills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Natick Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Easton Town Center",
+   "tier": 3
+  },
+  {
+   "answer": "Galleria Dallas",
+   "tier": 3
+  },
+  {
+   "answer": "Woodbury Common",
+   "tier": 3
+  },
+  {
+   "answer": "Northgate Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Dixie Square Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Randall Park Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Rolling Acres Mall",
+   "tier": 3
+  },
+  {
+   "answer": "Roselands",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Burwood",
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Warringah Mall",
+   "aliases": [
+    "Warringah Mall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Kotara",
+   "aliases": [
+    "Kotara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Tuggerah",
+   "aliases": [
+    "Tuggerah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stockland Wetherill Park",
+   "aliases": [
+    "Wetherill Park"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bankstown Central",
+   "aliases": [
+    "Bankstown Square"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Hurstville",
+   "aliases": [
+    "Hurstville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield North Lakes",
+   "aliases": [
+    "North Lakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Helensvale",
+   "aliases": [
+    "Helensvale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield West Lakes",
+   "aliases": [
+    "West Lakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lakeside Joondalup",
+   "aliases": [
+    "Joondalup"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midland Gate",
+   "tier": 3
+  },
+  {
+   "answer": "Morley Galleria",
+   "aliases": [
+    "Galleria Morley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Airport West",
+   "aliases": [
+    "Airport West"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Westfield Geelong",
+   "aliases": [
+    "Geelong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pacific Epping",
+   "aliases": [
+    "Epping Plaza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Northcote Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "The Glen",
+   "aliases": [
+    "The Glen Shopping Centre"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Forest Hill Chase",
+   "tier": 3
+  },
+  {
+   "answer": "Box Hill Central",
+   "tier": 3
+  },
+  {
+   "answer": "Brandon Park",
+   "tier": 3
+  },
+  {
+   "answer": "Eastlands",
+   "aliases": [
+    "Eastlands Rosny Park"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat & Fiddle Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Centrepoint Arcade",
+   "aliases": [
+    "Centrepoint Mall Hobart"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Myer Centre",
+   "aliases": [
+    "Myer Centre Brisbane",
+    "Myer Centre Adelaide"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Regent Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Rundle Place",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Central Plaza",
+   "tier": 3
+  },
+  {
+   "answer": "Harbour Town Adelaide",
+   "tier": 3
+  },
+  {
+   "answer": "Imperial Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Capitol Arcade",
+   "tier": 3
+  },
+  {
+   "answer": "Centre Place",
+   "aliases": [
+    "Centre Way"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Howey Place",
+   "tier": 3
+  },
+  {
+   "answer": "Southgate",
+   "aliases": [
+    "Southgate Arts & Leisure"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "QV Melbourne",
+   "aliases": [
+    "QV"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Queen Victoria Market",
+   "aliases": [
+    "Queen Vic Market",
+    "Vic Market"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prahran Market",
+   "tier": 3
+  },
+  {
+   "answer": "South Melbourne Market",
+   "tier": 3
+  },
+  {
+   "answer": "Paddy's Markets",
+   "tier": 3
+  },
+  {
+   "answer": "Rocks Markets",
+   "tier": 3
+  },
+  {
+   "answer": "Salamanca Market",
+   "tier": 3
+  },
+  {
+   "answer": "Eumundi Markets",
+   "tier": 3
+  },
+  {
+   "answer": "Fremantle Markets",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Central Market",
+   "tier": 3
+  },
+  {
+   "answer": "Mindil Beach Sunset Market",
+   "aliases": [
+    "Mindil Beach Market"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stoa of Attalos",
+   "tier": 4
+  },
+  {
+   "answer": "Agora of Athens",
+   "aliases": [
+    "Ancient Agora"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Grainger Market",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Arcade Norwich",
+   "tier": 4
+  },
+  {
+   "answer": "Trajan's Market",
+   "aliases": [
+    "Mercati di Traiano",
+    "Markets of Trajan"
+   ],
+   "tier": 6,
+   "lore": "Built in Rome around 110 AD, Trajan's Market was a giant complex of shops and offices on several levels, often called the world's oldest shopping mall."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Coles",
+   "aliases": [
+    "Woolworths",
+    "Kmart",
+    "Myer"
+   ],
+   "reason": "those are shops, not the centre they sit in"
+  },
+  {
+   "answer": "Amazon",
+   "aliases": [
+    "eBay"
+   ],
+   "reason": "that's online shopping, not a centre you visit"
+  }
+ ],
+ "section": "Companies"
+}

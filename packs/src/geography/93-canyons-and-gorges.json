@@ -1,0 +1,1180 @@
+{
+ "id": "geography-canyons-and-gorges",
+ "text": "Name a canyon or gorge.",
+ "category": "geography",
+ "flavor": "Walls of red stone and a thin strip of sky. The river that cut this place still hums below.",
+ "rules": "Any real named canyon, gorge, ravine or chasm on Earth, or a famous one on another world.",
+ "answers": [
+  {
+   "answer": "Grand Canyon",
+   "aliases": [
+    "Grand Canyan",
+    "Grand Cannon",
+    "Grand Kanyon",
+    "Grande Canyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kings Canyon",
+   "aliases": [
+    "Kings Canyan",
+    "Watarrka"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Katherine Gorge",
+   "aliases": [
+    "Nitmiluk",
+    "Nitmiluk Gorge",
+    "Katharine Gorge",
+    "Kathrine Gorge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antelope Canyon",
+   "aliases": [
+    "Antelope Canyan",
+    "Upper Antelope Canyon",
+    "Lower Antelope Canyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fish River Canyon",
+   "aliases": [
+    "Fish River",
+    "Fish River Canyan"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cheddar Gorge",
+   "aliases": [
+    "Cheddar",
+    "Chedder Gorge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bryce Canyon",
+   "aliases": [
+    "Bryce",
+    "Bryce Canyan",
+    "Brice Canyon"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Grose Valley",
+   "aliases": [
+    "Grose Gorge",
+    "Grose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blue Mountains",
+   "aliases": [
+    "Blueys"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A whole range full of canyons rather than one, but the deep lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Copper Canyon",
+   "aliases": [
+    "Barranca del Cobre",
+    "Copper Canyan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Colca Canyon",
+   "aliases": [
+    "Colca",
+    "Colca Canyan",
+    "Cañón del Colca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cotahuasi Canyon",
+   "aliases": [
+    "Cotahuasi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yarlung Tsangpo Grand Canyon",
+   "aliases": [
+    "Yarlung Tsangpo",
+    "Tsangpo Gorge",
+    "Yarlung Zangbo Grand Canyon",
+    "Yarlung Zangbo",
+    "Tsangpo Canyon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger Leaping Gorge",
+   "aliases": [
+    "Hutiao Gorge",
+    "Tiger Leaping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Three Gorges",
+   "aliases": [
+    "Qutang Gorge",
+    "Wu Gorge",
+    "Xiling Gorge",
+    "Yangtze Gorges",
+    "Three Gorges of the Yangtze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kali Gandaki Gorge",
+   "aliases": [
+    "Kali Gandaki",
+    "Andha Galchi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Verdon Gorge",
+   "aliases": [
+    "Gorges du Verdon",
+    "Verdon",
+    "Grand Canyon du Verdon",
+    "Verdun Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Samaria Gorge",
+   "aliases": [
+    "Samaria",
+    "Samarian Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Vikos Gorge",
+   "aliases": [
+    "Vikos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tara River Canyon",
+   "aliases": [
+    "Tara Canyon",
+    "Tara Gorge",
+    "Tara"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blyde River Canyon",
+   "aliases": [
+    "Blyde River",
+    "Blyde Canyon",
+    "Motlatse Canyon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Olduvai Gorge",
+   "aliases": [
+    "Olduvai",
+    "Oldupai Gorge",
+    "Oldupai",
+    "Olduvi Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Black Canyon of the Gunnison",
+   "aliases": [
+    "Black Canyon",
+    "Gunnison Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Zion Canyon",
+   "aliases": [
+    "Zion",
+    "Zion National Park",
+    "Zyon Canyon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Canyon de Chelly",
+   "aliases": [
+    "Canyon de Shay",
+    "Canyon de Chelley"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hells Canyon",
+   "aliases": [
+    "Hells Canyan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glen Canyon",
+   "aliases": [
+    "Glen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marble Canyon",
+   "aliases": [
+    "Marble"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waimea Canyon",
+   "aliases": [
+    "Waimea",
+    "Waimea Canyan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Columbia River Gorge",
+   "aliases": [
+    "Columbia Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Royal Gorge",
+   "aliases": [
+    "Royal Gorge Bridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Palo Duro Canyon",
+   "aliases": [
+    "Palo Duro",
+    "Palo Dura Canyon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grand Canyon of the Yellowstone",
+   "aliases": [
+    "Yellowstone Canyon",
+    "Yellowstone Grand Canyon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Letchworth State Park",
+   "aliases": [
+    "Letchworth",
+    "Genesee River Gorge",
+    "Grand Canyon of the East"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Valles Marineris",
+   "aliases": [
+    "Vallis Marineris",
+    "Valles Marinaris",
+    "Mariner Valleys"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron Gates",
+   "aliases": [
+    "Iron Gate",
+    "Đerdap",
+    "Djerdap Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rhine Gorge",
+   "aliases": [
+    "Middle Rhine",
+    "Upper Middle Rhine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gorges du Tarn",
+   "aliases": [
+    "Tarn Gorge",
+    "Tarn Gorges"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aare Gorge",
+   "aliases": [
+    "Aareschlucht",
+    "Aare"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Avon Gorge",
+   "aliases": [
+    "Clifton Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karijini gorges",
+   "aliases": [
+    "Karijini",
+    "Dales Gorge",
+    "Hancock Gorge",
+    "Weano Gorge",
+    "Joffre Gorge",
+    "Knox Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Standley Chasm",
+   "aliases": [
+    "Angkerle Atwatye",
+    "Stanley Chasm"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kalbarri Gorge",
+   "aliases": [
+    "Kalbarri",
+    "Murchison River Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carnarvon Gorge",
+   "aliases": [
+    "Carnarvon",
+    "Carnarvan Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cataract Gorge",
+   "aliases": [
+    "Cataract",
+    "Launceston Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Windjana Gorge",
+   "aliases": [
+    "Windjana"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Geikie Gorge",
+   "aliases": [
+    "Danggu",
+    "Danggu Gorge",
+    "Geiki Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ormiston Gorge",
+   "aliases": [
+    "Ormiston",
+    "Ormston Gorge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simpsons Gap",
+   "aliases": [
+    "Rungutjirba"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bell Gorge",
+   "aliases": [
+    "Bell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "El Questro gorges",
+   "aliases": [
+    "Emma Gorge",
+    "El Questro"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Echidna Chasm",
+   "aliases": [
+    "Echidna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cathedral Gorge",
+   "aliases": [
+    "Purnululu",
+    "Bungle Bungles",
+    "Bungle Bungle Range"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lawn Hill Gorge",
+   "aliases": [
+    "Boodjamulla",
+    "Lawn Hill"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Porcupine Gorge",
+   "aliases": [
+    "Porcupine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cobbold Gorge",
+   "aliases": [
+    "Cobbold"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kanangra Walls",
+   "aliases": [
+    "Kanangra Gorge",
+    "Kanangra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wollemi gorges",
+   "aliases": [
+    "Wolgan Valley",
+    "Capertee Valley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ruby Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Trephina Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "N'Dhala Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Redbank Gorge",
+   "aliases": [
+    "Redbank"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Glen Helen Gorge",
+   "aliases": [
+    "Glen Helen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Serpentine Gorge",
+   "aliases": [
+    "Serpentine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ellery Creek Big Hole",
+   "aliases": [
+    "Ellery Creek"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brachina Gorge",
+   "aliases": [
+    "Brachina"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alligator Gorge",
+   "aliases": [
+    "Alligator"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Werribee Gorge",
+   "aliases": [
+    "Werribee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shoalhaven Gorge",
+   "aliases": [
+    "Bungonia Gorge",
+    "Bungonia Slot Canyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Claustral Canyon",
+   "aliases": [
+    "Claustral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wollangambe Canyon",
+   "aliases": [
+    "Wollangambe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skippers Canyon",
+   "aliases": [
+    "Skippers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kawarau Gorge",
+   "aliases": [
+    "Kawarau"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manawatu Gorge",
+   "aliases": [
+    "Te Āpiti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buller Gorge",
+   "aliases": [
+    "Buller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hokitika Gorge",
+   "aliases": [
+    "Hokitika"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Otira Gorge",
+   "aliases": [
+    "Otira"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taieri Gorge",
+   "aliases": [
+    "Taieri"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sumidero Canyon",
+   "aliases": [
+    "Cañón del Sumidero",
+    "Sumidero"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ihlara Valley",
+   "aliases": [
+    "Ihlara Gorge",
+    "Ihlara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saklıkent Gorge",
+   "aliases": [
+    "Saklikent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wadi Rum",
+   "aliases": [
+    "Valley of the Moon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Siq",
+   "aliases": [
+    "Al Siq",
+    "Petra Siq"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wadi Mujib",
+   "aliases": [
+    "Mujib",
+    "Arnon Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Todra Gorge",
+   "aliases": [
+    "Todgha Gorge",
+    "Todra",
+    "Todgha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dadès Gorge",
+   "aliases": [
+    "Dades"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ala Archa Gorge",
+   "aliases": [
+    "Ala Archa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charyn Canyon",
+   "aliases": [
+    "Charyn",
+    "Sharyn Canyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Taroko Gorge",
+   "aliases": [
+    "Taroko",
+    "Tarako Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kurobe Gorge",
+   "aliases": [
+    "Kurobe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Takachiho Gorge",
+   "aliases": [
+    "Takachiho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Canyon of Pennsylvania",
+   "aliases": [
+    "Pine Creek Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linville Gorge",
+   "aliases": [
+    "Linville"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New River Gorge",
+   "aliases": [
+    "New River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tallulah Gorge",
+   "aliases": [
+    "Tallulah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Red River Gorge",
+   "aliases": [
+    "Red River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Watkins Glen",
+   "aliases": [
+    "Watkins Glen Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ausable Chasm",
+   "aliases": [
+    "Ausable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flume Gorge",
+   "aliases": [
+    "Flume"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snake River Canyon",
+   "aliases": [
+    "Snake River"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Capitol Reef",
+   "aliases": [
+    "Capitol Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buckskin Gulch",
+   "aliases": [
+    "Buckskin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Paria Canyon",
+   "aliases": [
+    "Paria"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Coyote Gulch",
+   "aliases": [
+    "Coyote"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horseshoe Bend",
+   "tier": 3
+  },
+  {
+   "answer": "Canyonlands",
+   "aliases": [
+    "Canyonlands National Park",
+    "Island in the Sky"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Yosemite Valley",
+   "aliases": [
+    "Yosemite"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A valley carved by glaciers more than a gorge, but its sheer walls fool everyone. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Death Hollow",
+   "aliases": [
+    "Escalante Canyons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little Colorado River Gorge",
+   "aliases": [
+    "Little Colorado Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rio Grande Gorge",
+   "aliases": [
+    "Rio Grande"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Santa Elena Canyon",
+   "aliases": [
+    "Santa Elena"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Boquillas Canyon",
+   "aliases": [
+    "Boquillas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Canyon of the Stikine",
+   "aliases": [
+    "Stikine Canyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maligne Canyon",
+   "aliases": [
+    "Maligne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Johnston Canyon",
+   "aliases": [
+    "Johnston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Agawa Canyon",
+   "aliases": [
+    "Agawa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ouimet Canyon",
+   "aliases": [
+    "Ouimet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fraser Canyon",
+   "aliases": [
+    "Fraser"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Itaimbezinho Canyon",
+   "aliases": [
+    "Itaimbezinho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fortaleza Canyon",
+   "aliases": [
+    "Fortaleza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chicamocha Canyon",
+   "aliases": [
+    "Chicamocha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cañón del Pato",
+   "aliases": [
+    "Duck Canyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Talampaya Canyon",
+   "aliases": [
+    "Talampaya"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quebrada de Humahuaca",
+   "aliases": [
+    "Humahuaca"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quebrada de las Conchas",
+   "aliases": [
+    "Quebrada de Cafayate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gordale Scar",
+   "aliases": [
+    "Gordale"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ardèche Gorge",
+   "aliases": [
+    "Gorges de l'Ardèche",
+    "Ardeche"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gorges du Fier",
+   "aliases": [
+    "Fier Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Partnach Gorge",
+   "aliases": [
+    "Partnachklamm",
+    "Partnach"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Höllentalklamm",
+   "aliases": [
+    "Höllental Gorge",
+    "Hollental"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Liechtensteinklamm",
+   "aliases": [
+    "Liechtenstein Gorge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vintgar Gorge",
+   "aliases": [
+    "Vintgar",
+    "Blejski Vintgar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rugova Canyon",
+   "aliases": [
+    "Rugova"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Matka Canyon",
+   "aliases": [
+    "Matka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sićevo Gorge",
+   "tier": 3
+  },
+  {
+   "answer": "Bicaz Gorge",
+   "aliases": [
+    "Bicaz",
+    "Cheile Bicazului"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Turda Gorge",
+   "aliases": [
+    "Turda",
+    "Cheile Turzii"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dniester Canyon",
+   "aliases": [
+    "Dniester"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Okatse Canyon",
+   "aliases": [
+    "Okatse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Martvili Canyon",
+   "aliases": [
+    "Martvili"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sulak Canyon",
+   "aliases": [
+    "Sulak"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fjaðrárgljúfur",
+   "aliases": [
+    "Fjadrargljufur Canyon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ásbyrgi",
+   "tier": 3
+  },
+  {
+   "answer": "Jökulsárgljúfur",
+   "tier": 3
+  },
+  {
+   "answer": "Corrieshalloch Gorge",
+   "aliases": [
+    "Corrieshalloch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Devil's Bridge Gorge",
+   "aliases": [
+    "Mynach Falls",
+    "Devils Bridge"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lydford Gorge",
+   "aliases": [
+    "Lydford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Batoka Gorge",
+   "aliases": [
+    "Batoka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oribi Gorge",
+   "aliases": [
+    "Oribi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Blue Nile Gorge",
+   "aliases": [
+    "Blue Nile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hell's Gate Gorge",
+   "aliases": [
+    "Hells Gate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zhemchug Canyon",
+   "aliases": [
+    "Zhemchug"
+   ],
+   "tier": 6,
+   "lore": "Under the Bering Sea lies one of the largest submarine canyons on Earth, deeper than the Grand Canyon and carved into the continental shelf edge."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Canyon",
+   "aliases": [
+    "Gorge",
+    "Valley",
+    "Cliff",
+    "Ravine"
+   ],
+   "reason": "The deep wants a canyon with a name, not the word."
+  },
+  {
+   "answer": "Grand Canal",
+   "aliases": [
+    "Panama Canal",
+    "Suez Canal"
+   ],
+   "reason": "A canal is dug by people. The deep wants one cut by water or ice."
+  },
+  {
+   "answer": "Mariana Trench",
+   "aliases": [
+    "Marianas Trench"
+   ],
+   "reason": "An ocean trench is made where plates dive, not cut by a river. Close, but the deep wants a canyon."
+  }
+ ],
+ "section": "Landforms and places"
+}

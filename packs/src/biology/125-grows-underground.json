@@ -1,0 +1,689 @@
+{
+ "id": "biology-grows-underground",
+ "text": "Name a food that grows underground.",
+ "category": "food",
+ "flavor": "Pulled up from the dark soil, still cold. Not everything worth eating grows in the light.",
+ "rules": "Any edible root, tuber, bulb, corm, rhizome or underground pod or fungus, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Potato",
+   "aliases": [
+    "Potatoes",
+    "Potatos",
+    "Potatoe",
+    "Spud",
+    "Spuds",
+    "Tater",
+    "Taters",
+    "Pototo",
+    "Kipfler",
+    "Dutch cream",
+    "Desiree",
+    "King Edward",
+    "Russet",
+    "Maris Piper",
+    "Pink fir apple"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Carrot",
+   "aliases": [
+    "Carrots",
+    "Carot",
+    "Carrott",
+    "Carrotts",
+    "Baby carrots",
+    "Dutch carrots",
+    "Purple carrots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Onion",
+   "aliases": [
+    "Onions",
+    "Brown onion",
+    "Red onion",
+    "White onion",
+    "Spanish onion",
+    "Onyon",
+    "Oinion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sweet potato",
+   "aliases": [
+    "Sweet potatoes",
+    "Kumara",
+    "Yam",
+    "Sweet potatos",
+    "Sweet potatoe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Garlic",
+   "aliases": [
+    "Garlics",
+    "Garlick",
+    "Garlic bulb",
+    "Garlic clove",
+    "Black garlic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Beetroot",
+   "aliases": [
+    "Beetroots",
+    "Beet",
+    "Beets",
+    "Beatroot",
+    "Golden beetroot",
+    "Chioggia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Peanut",
+   "aliases": [
+    "Peanuts",
+    "Groundnut",
+    "Groundnuts",
+    "Monkey nut",
+    "Penut"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Radish",
+   "aliases": [
+    "Radishes",
+    "Raddish",
+    "Red radish"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ginger",
+   "aliases": [
+    "Ginger root",
+    "Gingers",
+    "Ginja"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Turnip",
+   "aliases": [
+    "Turnips",
+    "Turnup",
+    "Neeps"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Parsnip",
+   "aliases": [
+    "Parsnips",
+    "Parsnipp",
+    "Pasnip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swede",
+   "aliases": [
+    "Swedes",
+    "Rutabaga",
+    "Rutabagas",
+    "Yellow turnip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cassava",
+   "aliases": [
+    "Yuca",
+    "Manioc",
+    "Tapioca",
+    "Cassava root",
+    "Kasava",
+    "Mandioca"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taro",
+   "aliases": [
+    "Taro root",
+    "Dasheen",
+    "Eddo",
+    "Eddoes",
+    "Kalo",
+    "Talo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yam root",
+   "aliases": [
+    "True yam",
+    "Purple yam",
+    "Ube",
+    "Ube yam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leek",
+   "aliases": [
+    "Leeks",
+    "Leak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shallot",
+   "aliases": [
+    "Shallots",
+    "Eschalot",
+    "Eschallot",
+    "French shallot",
+    "Sholot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Spring onion",
+   "aliases": [
+    "Spring onions",
+    "Scallion",
+    "Scallions",
+    "Green onion",
+    "Green onions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turmeric",
+   "aliases": [
+    "Tumeric",
+    "Turmeric root",
+    "Termeric"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Horseradish",
+   "aliases": [
+    "Horseradish root"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wasabi",
+   "aliases": [
+    "Wasabi root",
+    "Japanese horseradish"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Celeriac",
+   "aliases": [
+    "Celery root",
+    "Celeriac root"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daikon",
+   "aliases": [
+    "Daikon radish",
+    "White radish",
+    "Mooli",
+    "Lobak"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jerusalem artichoke",
+   "aliases": [
+    "Sunchoke",
+    "Sunchokes",
+    "Jerusalem artichokes",
+    "Sunroot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Truffle",
+   "aliases": [
+    "Truffles",
+    "Black truffle",
+    "White truffle",
+    "Truffel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water chestnut",
+   "aliases": [
+    "Water chestnuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lotus root",
+   "aliases": [
+    "Lotus roots",
+    "Renkon",
+    "Lotus stem"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yacon",
+   "aliases": [
+    "Peruvian ground apple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jicama",
+   "aliases": [
+    "Yam bean",
+    "Mexican turnip",
+    "Sengkuang"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salsify",
+   "aliases": [
+    "Oyster plant",
+    "Scorzonera",
+    "Black salsify"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Burdock",
+   "aliases": [
+    "Burdock root",
+    "Gobo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Galangal",
+   "aliases": [
+    "Galingale",
+    "Blue ginger",
+    "Thai ginger",
+    "Lengkuas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arrowroot",
+   "aliases": [
+    "Arrowroot powder"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Liquorice root",
+   "aliases": [
+    "Licorice root",
+    "Liquorice",
+    "Licorice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Konjac",
+   "aliases": [
+    "Konnyaku",
+    "Konjac yam",
+    "Elephant yam",
+    "Devil's tongue"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Purple sweet potato",
+   "aliases": [
+    "Okinawan sweet potato"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ulluco",
+   "aliases": [
+    "Olluco",
+    "Papa lisa"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oca",
+   "aliases": [
+    "New Zealand yam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mashua",
+   "aliases": [
+    "Añu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chinese artichoke",
+   "aliases": [
+    "Crosne",
+    "Crosnes",
+    "Knotroot",
+    "Chorogi"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar beet",
+   "tier": 2
+  },
+  {
+   "answer": "Bambara groundnut",
+   "aliases": [
+    "Bambara nut",
+    "Bambara bean"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiger nut",
+   "aliases": [
+    "Tiger nuts",
+    "Chufa",
+    "Earth almond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wild garlic",
+   "aliases": [
+    "Ramsons",
+    "Ramps",
+    "Wild leek",
+    "Bear's garlic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pearl onion",
+   "aliases": [
+    "Pearl onions",
+    "Cocktail onions",
+    "Pickling onions",
+    "Silverskin onions"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elephant garlic",
+   "tier": 2
+  },
+  {
+   "answer": "Bush potato",
+   "tier": 3
+  },
+  {
+   "answer": "Bush onion",
+   "tier": 3,
+   "aliases": [
+    "Yalka"
+   ]
+  },
+  {
+   "answer": "Desert yam",
+   "tier": 3
+  },
+  {
+   "answer": "Kudzu",
+   "aliases": [
+    "Kudzu root",
+    "Kuzu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Skirret",
+   "aliases": [
+    "Skirrets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Parsley root",
+   "aliases": [
+    "Hamburg parsley",
+    "Root parsley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chervil root",
+   "aliases": [
+    "Tuberous chervil"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Earthnut pea",
+   "aliases": [
+    "Tuberous pea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hopniss",
+   "aliases": [
+    "Groundnut tuber",
+    "Potato bean",
+    "Apios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Camas",
+   "aliases": [
+    "Camas bulb",
+    "Quamash"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Biscuitroot",
+   "aliases": [
+    "Lomatium",
+    "Kouse"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arracacha",
+   "aliases": [
+    "White carrot",
+    "Peruvian parsnip"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maca",
+   "aliases": [
+    "Maca root",
+    "Peruvian ginseng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ginseng",
+   "aliases": [
+    "Ginseng root",
+    "Korean ginseng"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lily bulb",
+   "aliases": [
+    "Lily bulbs",
+    "Bai he"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malanga",
+   "aliases": [
+    "Yautia",
+    "Tannia",
+    "Cocoyam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Achira",
+   "aliases": [
+    "Queensland arrowroot",
+    "Edible canna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ensete",
+   "aliases": [
+    "False banana",
+    "Enset",
+    "Kocho"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mauka",
+   "aliases": [
+    "Chago"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prairie turnip",
+   "aliases": [
+    "Timpsila",
+    "Tipsin",
+    "Breadroot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bitterroot",
+   "aliases": [
+    "Lewisia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fingerroot",
+   "aliases": [
+    "Krachai",
+    "Chinese keys",
+    "Lesser galangal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zedoary",
+   "aliases": [
+    "White turmeric",
+    "Mango ginger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Desert truffle",
+   "aliases": [
+    "Terfez",
+    "Kalahari truffle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Burgundy truffle",
+   "aliases": [
+    "Périgord truffle",
+    "Alba truffle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pignut",
+   "aliases": [
+    "Earthnut",
+    "Conopodium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rampion",
+   "aliases": [
+    "Rampion root"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Murnong",
+   "aliases": [
+    "Yam daisy",
+    "Microseris"
+   ],
+   "tier": 6,
+   "lore": "A dandelion-like daisy whose sweet little tubers were a staple food for Aboriginal people in Victoria until sheep grazed them out."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Mushroom",
+   "aliases": [
+    "Mushrooms",
+    "Button mushroom"
+   ],
+   "reason": "The bit we eat pops up above the soil, unlike its buried cousin."
+  },
+  {
+   "answer": "Apple",
+   "aliases": [
+    "Banana",
+    "Orange",
+    "Strawberry",
+    "Tomato",
+    "Corn",
+    "Pumpkin"
+   ],
+   "reason": "Grows up in the sunshine, on a tree, bush or vine."
+  },
+  {
+   "answer": "Vegetable",
+   "aliases": [
+    "Root",
+    "Root vegetable",
+    "Tuber"
+   ],
+   "reason": "Too general. Which one?"
+  }
+ ],
+ "section": "Animals"
+}

@@ -1,0 +1,723 @@
+{
+ "id": "accounting-restaurant-things",
+ "text": "Name something you might find or see in a restaurant.",
+ "category": "misc",
+ "flavor": "A table for one, set for a guest who never arrives. The waiter has held that menu for a century.",
+ "rules": "Anything you would find, use or see in a restaurant, cafe or bistro, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Table",
+   "aliases": [
+    "Tables",
+    "Tabel",
+    "Dining table"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chair",
+   "aliases": [
+    "Chairs",
+    "Seats",
+    "Seat",
+    "Booth",
+    "Booths",
+    "Bench",
+    "Highchair",
+    "Bar stool",
+    "Stools"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Menu",
+   "aliases": [
+    "Menus",
+    "Menue",
+    "Specials board",
+    "Blackboard menu",
+    "Wine list",
+    "Drinks menu",
+    "QR code menu"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Plates",
+   "aliases": [
+    "Plate",
+    "Dishes",
+    "Bowls",
+    "Bowl",
+    "Side plate",
+    "Dinner plate"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Knife",
+   "aliases": [
+    "Knives",
+    "Fork",
+    "Forks",
+    "Spoon",
+    "Spoons",
+    "Cutlery",
+    "Silverware",
+    "Knife and fork",
+    "Teaspoon",
+    "Steak knife"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Glass",
+    "Wine glass",
+    "Wine glasses",
+    "Cups",
+    "Cup",
+    "Mugs",
+    "Tumblers",
+    "Water glass"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
+    "Waitress",
+    "Waiters",
+    "Server",
+    "Waitstaff",
+    "Host",
+    "Hostess",
+    "Maître d'",
+    "Sommelier"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Food",
+   "aliases": [
+    "Meals",
+    "Dinner",
+    "Lunch",
+    "Breakfast",
+    "Dessert",
+    "Entrée",
+    "Main course",
+    "Mains",
+    "Starter"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Chef",
+   "aliases": [
+    "Chefs",
+    "Cook",
+    "Cooks",
+    "Head chef",
+    "Kitchen hand",
+    "Dishwasher",
+    "Kitchen staff"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Napkin",
+   "aliases": [
+    "Napkins",
+    "Serviette",
+    "Serviettes",
+    "Napkin ring"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Tablecloth",
+   "aliases": [
+    "Tablecloths",
+    "Placemat",
+    "Placemats",
+    "Table runner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salt and pepper",
+   "aliases": [
+    "Salt",
+    "Pepper",
+    "Salt shaker",
+    "Pepper grinder",
+    "Pepper mill",
+    "Salt and pepper shakers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sauces",
+   "aliases": [
+    "Tomato sauce",
+    "Ketchup",
+    "Sauce bottle",
+    "Mustard",
+    "Condiments",
+    "Soy sauce",
+    "Chilli sauce",
+    "Vinegar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Water jug",
+   "aliases": [
+    "Jug",
+    "Water",
+    "Carafe",
+    "Water bottle",
+    "Sparkling water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candles",
+   "aliases": [
+    "Candle",
+    "Candlelight",
+    "Tea light",
+    "Lanterns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flowers",
+   "aliases": [
+    "Vase",
+    "Vase of flowers",
+    "Flower vase",
+    "Plants",
+    "Pot plants"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen",
+   "aliases": [
+    "Open kitchen",
+    "Pass",
+    "Oven",
+    "Pizza oven",
+    "Grill",
+    "Woodfired oven",
+    "Stove"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bar",
+   "aliases": [
+    "Counter",
+    "Coffee machine",
+    "Espresso machine",
+    "Barista"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drinks",
+   "aliases": [
+    "Soft drink",
+    "Juice",
+    "Wine",
+    "Beer",
+    "Cocktails",
+    "Mocktails",
+    "Milkshake",
+    "Coffee",
+    "Tea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bread",
+   "aliases": [
+    "Bread basket",
+    "Bread and butter",
+    "Garlic bread",
+    "Bread rolls",
+    "Butter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bill",
+   "aliases": [
+    "Check",
+    "Receipt",
+    "Docket",
+    "Bill folder",
+    "Cheque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "EFTPOS",
+   "aliases": [
+    "Card machine",
+    "Cash register",
+    "Till",
+    "Tip jar",
+    "Tips",
+    "Tipping",
+    "Tip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilets",
+   "aliases": [
+    "Toilet",
+    "Bathroom",
+    "Restroom",
+    "Loo",
+    "Ladies",
+    "Gents"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Customers",
+   "aliases": [
+    "Diners",
+    "People",
+    "Guests",
+    "Families",
+    "Couples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Reservation",
+   "aliases": [
+    "Booking",
+    "Bookings",
+    "Reserved sign",
+    "Reserved",
+    "Waitlist",
+    "Booking book"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Music",
+   "aliases": [
+    "Background music",
+    "Speakers",
+    "Live music",
+    "Band",
+    "Pianist",
+    "Piano",
+    "Violinist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lights",
+   "aliases": [
+    "Lighting",
+    "Lamps",
+    "Chandelier",
+    "Chandeliers",
+    "Fairy lights",
+    "Pendant lights"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paintings",
+   "aliases": [
+    "Art",
+    "Pictures",
+    "Photos",
+    "Mirrors",
+    "Mirror",
+    "Decorations"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tray",
+   "aliases": [
+    "Trays",
+    "Serving tray"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chopsticks",
+   "aliases": [
+    "Chopstick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice",
+   "aliases": [
+    "Ice bucket",
+    "Wine bucket",
+    "Ice cubes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toothpicks",
+   "aliases": [
+    "Toothpick",
+    "Mints",
+    "After-dinner mints",
+    "Fortune cookies",
+    "Fortune cookie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kids menu",
+   "aliases": [
+    "Colouring sheet",
+    "Crayons",
+    "Colouring in",
+    "Pencils",
+    "Activity sheet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Doggy bag",
+   "aliases": [
+    "Takeaway container",
+    "Takeaway box",
+    "Leftovers",
+    "Containers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Order pad",
+   "aliases": [
+    "Notepad",
+    "Order notepad",
+    "iPad",
+    "Tablet",
+    "Order docket",
+    "Buzzer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aprons",
+   "aliases": [
+    "Apron",
+    "Uniform",
+    "Chef's hat",
+    "Chef hat",
+    "Toque",
+    "Bow tie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cake display",
+   "aliases": [
+    "Dessert cabinet",
+    "Cake stand",
+    "Cabinet",
+    "Display fridge",
+    "Fridge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desserts",
+   "aliases": [
+    "Ice cream",
+    "Cake",
+    "Tiramisu",
+    "Pavlova",
+    "Sundae",
+    "Cheesecake",
+    "Pudding",
+    "Crème brûlée"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Soup",
+   "aliases": [
+    "Soup spoon",
+    "Salad",
+    "Pasta",
+    "Pizza",
+    "Steak",
+    "Fish",
+    "Chips",
+    "Burgers",
+    "Rice",
+    "Noodles",
+    "Curry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air conditioner",
+   "aliases": [
+    "Air con",
+    "Heater",
+    "Fans",
+    "Fan",
+    "Outdoor heater"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "View",
+    "Courtyard",
+    "Outdoor seating",
+    "Beer garden",
+    "Balcony",
+    "Terrace",
+    "Umbrellas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coat rack",
+   "aliases": [
+    "Coat hooks",
+    "Coat check",
+    "Cloakroom",
+    "Hat stand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sign",
+   "aliases": [
+    "Open sign",
+    "Neon sign",
+    "Closed sign",
+    "Exit sign",
+    "Opening hours"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fish tank",
+   "aliases": [
+    "Lobster tank",
+    "Aquarium",
+    "Live seafood tank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Teapot",
+   "aliases": [
+    "Milk jug",
+    "Sugar bowl",
+    "Sugar",
+    "Sugar sachets",
+    "Sweetener"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birthday cake",
+   "aliases": [
+    "Birthday candles",
+    "Singing happy birthday",
+    "Sparkler",
+    "Sparklers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bin",
+   "aliases": [
+    "Bins",
+    "Recycling",
+    "Compost bin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fire extinguisher",
+   "aliases": [
+    "Fire blanket",
+    "Smoke alarm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hand sanitiser",
+   "aliases": [
+    "Hand sanitizer",
+    "Hand wash",
+    "Soap",
+    "Paper towels"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mop",
+   "aliases": [
+    "Broom",
+    "Bucket",
+    "Cleaning cloth",
+    "Cloths",
+    "Spray bottle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wine rack",
+   "aliases": [
+    "Wine cellar",
+    "Wine fridge",
+    "Wine bottles",
+    "Corkscrew",
+    "Bottle opener"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lazy Susan",
+   "aliases": [
+    "Turntable"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot pot",
+   "aliases": [
+    "Barbecue grill",
+    "Table grill",
+    "Teppanyaki grill",
+    "Fondue pot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sushi train",
+   "aliases": [
+    "Conveyor belt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bread knife",
+   "aliases": [
+    "Cheese board",
+    "Cheese knife",
+    "Pizza cutter",
+    "Steak board"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gravy boat",
+   "aliases": [
+    "Sauce boat",
+    "Ramekin",
+    "Ramekins",
+    "Dipping bowl"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Finger bowl",
+   "aliases": [
+    "Lemon water bowl",
+    "Hot towel",
+    "Wet towel",
+    "Wet wipes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bib",
+   "aliases": [
+    "Lobster bib",
+    "Crab crackers",
+    "Nutcracker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Doorbell",
+   "aliases": [
+    "Bell",
+    "Service bell",
+    "Order bell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cash",
+   "aliases": [
+    "Coins",
+    "Money",
+    "Gift voucher",
+    "Gift card"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Food critic",
+   "aliases": [
+    "Reviewer",
+    "Michelin star",
+    "Hats",
+    "Chef's hats",
+    "Certificates",
+    "Awards on the wall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amuse-bouche",
+   "aliases": [
+    "Amuse-gueule"
+   ],
+   "tier": 6,
+   "lore": "A free bite-sized treat sent out by the chef before the meal. The name is French for \"amuse the mouth\"."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Restaurant",
+   "aliases": [
+    "Cafe",
+    "Bistro",
+    "Diner",
+    "McDonald's"
+   ],
+   "reason": "That is the place itself. What is inside?"
+  },
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Shower",
+    "Sofa bed"
+   ],
+   "reason": "That belongs in a hotel or a home, not a restaurant."
+  }
+ ],
+ "section": "Business life"
+}

@@ -1,0 +1,708 @@
+{
+ "id": "accounting-hotel-room-things",
+ "text": "Name something you might find in a hotel room.",
+ "category": "misc",
+ "flavor": "Room 1408 fathoms. Check-out is at ten, but the door only ever opens inward.",
+ "rules": "Anything you would expect to find in a hotel or motel room or its bathroom, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Bed",
+   "aliases": [
+    "Beds",
+    "Double bed",
+    "Queen bed",
+    "King bed",
+    "Single bed",
+    "Twin beds",
+    "Bunk bed"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Pillows",
+    "Pilow",
+    "Pillowcase"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "TV",
+   "aliases": [
+    "Television",
+    "Telly",
+    "Flat screen",
+    "Smart TV",
+    "Remote",
+    "Remote control",
+    "TV remote"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Towel",
+   "aliases": [
+    "Towels",
+    "Bath towel",
+    "Hand towel",
+    "Towl",
+    "Face washer",
+    "Flannel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Shower",
+   "aliases": [
+    "Showers",
+    "Bath",
+    "Bathtub",
+    "Spa bath",
+    "Spa"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Toilet",
+   "aliases": [
+    "Loo",
+    "Dunny",
+    "Bathroom",
+    "Ensuite",
+    "Washroom"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Minibar",
+   "aliases": [
+    "Mini fridge",
+    "Fridge",
+    "Bar fridge"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kettle",
+   "aliases": [
+    "Jug",
+    "Electric kettle",
+    "Tea and coffee",
+    "Tea bags",
+    "Coffee sachets",
+    "Instant coffee",
+    "Sugar sachets",
+    "Coffee pods",
+    "Coffee machine",
+    "Nespresso"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Soap",
+   "aliases": [
+    "Shampoo",
+    "Conditioner",
+    "Body wash",
+    "Little shampoo",
+    "Mini shampoo",
+    "Toiletries",
+    "Lotion",
+    "Shower gel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Key card",
+   "aliases": [
+    "Room key",
+    "Key",
+    "Card key",
+    "Swipe card"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blanket",
+   "aliases": [
+    "Blankets",
+    "Doona",
+    "Duvet",
+    "Quilt",
+    "Bedspread",
+    "Comforter",
+    "Throw",
+    "Sheets",
+    "Bed sheets",
+    "Linen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wardrobe",
+   "aliases": [
+    "Closet",
+    "Cupboard",
+    "Coat hangers",
+    "Hangers",
+    "Clothes hangers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Safe",
+   "aliases": [
+    "Room safe",
+    "In-room safe",
+    "Safety deposit box"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Telephone",
+    "Room phone",
+    "Hotel phone"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Desk",
+   "aliases": [
+    "Table",
+    "Chair",
+    "Desk chair",
+    "Armchair",
+    "Couch",
+    "Sofa",
+    "Lounge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamp",
+   "aliases": [
+    "Lamps",
+    "Bedside lamp",
+    "Reading lamp",
+    "Light",
+    "Lights",
+    "Light switch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curtains",
+   "aliases": [
+    "Blinds",
+    "Drapes",
+    "Blackout curtains",
+    "Shutters"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Window",
+   "aliases": [
+    "Windows",
+    "View",
+    "Balcony",
+    "Veranda"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mirror",
+   "aliases": [
+    "Mirrors",
+    "Full-length mirror",
+    "Makeup mirror"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair dryer",
+   "aliases": [
+    "Hair drier",
+    "Blow dryer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Iron",
+   "aliases": [
+    "Ironing board",
+    "Iron and ironing board"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bathrobe",
+   "aliases": [
+    "Robe",
+    "Dressing gown",
+    "Slippers",
+    "Hotel slippers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Do not disturb sign",
+   "aliases": [
+    "Do Not Disturb",
+    "DND sign",
+    "Please make up room sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bible",
+   "aliases": [
+    "Gideon Bible",
+    "Holy Bible"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Room service menu",
+   "aliases": [
+    "Menu",
+    "Room service",
+    "Breakfast menu"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wi-Fi",
+   "aliases": [
+    "Wifi password",
+    "Internet",
+    "Wi-fi card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Air conditioner",
+   "aliases": [
+    "Air con",
+    "AC",
+    "Heater",
+    "Fan",
+    "Ceiling fan",
+    "Thermostat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alarm clock",
+   "aliases": [
+    "Clock",
+    "Clock radio",
+    "Bedside clock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bedside table",
+   "aliases": [
+    "Nightstand",
+    "Side table",
+    "Bedside drawer",
+    "Drawers",
+    "Chest of drawers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Power point",
+   "aliases": [
+    "Power points",
+    "Power socket",
+    "Plug",
+    "USB port",
+    "Charger",
+    "Adapter",
+    "Power adapter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rubbish bin",
+   "aliases": [
+    "Bin",
+    "Wastepaper basket",
+    "Trash can"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toilet paper",
+   "aliases": [
+    "Toilet roll",
+    "Loo paper",
+    "Tissues",
+    "Tissue box",
+    "Kleenex"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glasses",
+   "aliases": [
+    "Cups",
+    "Mugs",
+    "Wine glasses",
+    "Water glasses",
+    "Tumblers",
+    "Teaspoons",
+    "Spoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bottled water",
+   "aliases": [
+    "Water bottles",
+    "Water",
+    "Complimentary water"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate on the pillow",
+   "aliases": [
+    "Pillow mint",
+    "Mints",
+    "Chocolates",
+    "Welcome treat",
+    "Cookies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Notepad",
+   "aliases": [
+    "Hotel notepad",
+    "Pen",
+    "Hotel pen",
+    "Pencil",
+    "Stationery",
+    "Envelope",
+    "Postcards"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luggage rack",
+   "aliases": [
+    "Suitcase stand",
+    "Suitcase rack",
+    "Luggage stand"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peephole",
+   "aliases": [
+    "Door chain",
+    "Chain lock",
+    "Lock",
+    "Deadlock",
+    "Door"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoke alarm",
+   "aliases": [
+    "Smoke detector",
+    "Sprinkler",
+    "Fire evacuation map",
+    "Evacuation plan",
+    "Fire exit sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shower cap",
+   "aliases": [
+    "Shower caps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Toothpaste",
+    "Dental kit",
+    "Shaving kit",
+    "Razor",
+    "Comb",
+    "Cotton buds",
+    "Cotton balls",
+    "Sewing kit",
+    "Vanity kit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Laundry bag",
+   "aliases": [
+    "Laundry list",
+    "Laundry service"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magazines",
+   "aliases": [
+    "Magazine",
+    "Brochures",
+    "Tourist brochures",
+    "Guide book",
+    "Local map",
+    "Map"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Artwork",
+   "aliases": [
+    "Painting",
+    "Paintings",
+    "Picture",
+    "Pictures",
+    "Art on the wall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carpet",
+   "aliases": [
+    "Rug",
+    "Floor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Microwave",
+   "aliases": [
+    "Toaster",
+    "Kitchenette",
+    "Sink",
+    "Stove",
+    "Hotplate",
+    "Dishes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sofa bed",
+   "aliases": [
+    "Fold-out bed",
+    "Rollaway bed",
+    "Cot",
+    "Baby cot",
+    "Portacot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scales",
+   "aliases": [
+    "Bathroom scales"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bath mat",
+   "aliases": [
+    "Shower mat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Basin",
+   "aliases": [
+    "Vanity",
+    "Tap",
+    "Taps"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shower curtain",
+   "aliases": [
+    "Shower screen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Umbrella",
+   "aliases": [
+    "Brolly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Feedback card",
+   "aliases": [
+    "Survey",
+    "Comment card",
+    "Guest book",
+    "Hotel directory",
+    "Compendium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snacks",
+   "aliases": [
+    "Pringles",
+    "Peanuts",
+    "Nuts",
+    "Chips",
+    "Lollies",
+    "Chocolate bar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mini bottles",
+   "aliases": [
+    "Tiny bottles",
+    "Soft drink",
+    "Juice",
+    "Wine",
+    "Beer",
+    "Champagne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluetooth speaker",
+   "aliases": [
+    "Speaker",
+    "Radio",
+    "iPod dock"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wake-up call",
+   "tier": 3
+  },
+  {
+   "answer": "Connecting door",
+   "aliases": [
+    "Adjoining door"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dressing table",
+   "aliases": [
+    "Makeup table"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ice bucket",
+   "aliases": [
+    "Ice"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Extra pillows",
+   "aliases": [
+    "Pillow menu",
+    "Spare blanket"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fruit bowl",
+   "aliases": [
+    "Fruit",
+    "Apples"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tea tray",
+   "aliases": [
+    "Tray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Air freshener",
+   "aliases": [
+    "Room spray",
+    "Candle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bottle opener",
+   "aliases": [
+    "Corkscrew"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shoe horn",
+   "aliases": [
+    "Shoe shine kit",
+    "Shoe polish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Housekeeping cart",
+   "aliases": [
+    "Trolley",
+    "Cleaner",
+    "Housekeeper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trouser press",
+   "aliases": [
+    "Corby trouser press"
+   ],
+   "tier": 6,
+   "lore": "A heated stand that presses creases into trousers overnight, once standard in British hotel rooms. Most guests have never used one."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pool",
+   "aliases": [
+    "Gym",
+    "Lobby",
+    "Reception",
+    "Lift",
+    "Elevator",
+    "Restaurant",
+    "Car park"
+   ],
+   "reason": "That is elsewhere in the hotel, not in your room."
+  },
+  {
+   "answer": "Hotel",
+   "aliases": [
+    "Motel",
+    "Holiday",
+    "Suitcase",
+    "Luggage"
+   ],
+   "reason": "Not something in the room itself. What did you find when you opened the door?"
+  }
+ ],
+ "section": "Business life"
+}

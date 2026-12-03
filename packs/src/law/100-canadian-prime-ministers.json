@@ -1,0 +1,228 @@
+{
+ "id": "law-canadian-prime-ministers",
+ "text": "Name a Prime Minister of Canada.",
+ "category": "history",
+ "flavor": "Ottawa in deep winter, a frozen river under a parliament. Something under the ice keeps the minutes.",
+ "rules": "Anyone who has served as Prime Minister of Canada, by surname or full name.",
+ "answers": [
+  {
+   "answer": "Justin Trudeau",
+   "aliases": [
+    "Trudeau",
+    "Justin Trudo",
+    "Justin Treaudeau"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pierre Trudeau",
+   "aliases": [
+    "Pierre Elliott Trudeau",
+    "Pierre Trudo",
+    "Trudeau Senior"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Stephen Harper",
+   "aliases": [
+    "Harper",
+    "Steven Harper"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mark Carney",
+   "aliases": [
+    "Carney",
+    "Mark Carny"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Jean Chrétien",
+   "aliases": [
+    "Chretien",
+    "Jean Cretien"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brian Mulroney",
+   "aliases": [
+    "Mulroney",
+    "Brian Mulrooney",
+    "Brian Mulrony"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "John A. Macdonald",
+   "aliases": [
+    "Sir John A. Macdonald",
+    "John A",
+    "John Macdonald",
+    "John McDonald"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kim Campbell",
+   "aliases": [
+    "Campbell",
+    "Kim Campbel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paul Martin",
+   "aliases": [
+    "Paul Martin Jr"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lester B. Pearson",
+   "aliases": [
+    "Lester Pearson",
+    "Mike Pearson",
+    "Pearson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Diefenbaker",
+   "aliases": [
+    "Diefenbaker",
+    "Dief",
+    "Dief the Chief",
+    "John Diefenbacker"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Joe Clark",
+   "aliases": [
+    "Clark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Turner",
+   "aliases": [
+    "Turner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Lyon Mackenzie King",
+   "aliases": [
+    "Mackenzie King",
+    "W. L. Mackenzie King"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wilfrid Laurier",
+   "aliases": [
+    "Laurier",
+    "Sir Wilfrid Laurier",
+    "Wilfred Laurier"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Borden",
+   "aliases": [
+    "Borden",
+    "Sir Robert Borden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis St. Laurent",
+   "aliases": [
+    "St Laurent",
+    "Uncle Louis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "R. B. Bennett",
+   "aliases": [
+    "Richard Bedford Bennett",
+    "Bennett"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Arthur Meighen",
+   "aliases": [
+    "Meighen",
+    "Arthur Meighan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Mackenzie",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Tupper",
+   "aliases": [
+    "Tupper",
+    "Sir Charles Tupper"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Thompson",
+   "aliases": [
+    "John Sparrow David Thompson",
+    "Sir John Thompson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Abbott",
+   "aliases": [
+    "Sir John Abbott",
+    "John Joseph Caldwell Abbott"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mackenzie Bowell",
+   "aliases": [
+    "Bowell",
+    "Sir Mackenzie Bowell"
+   ],
+   "tier": 6,
+   "lore": "Prime Minister from 1894 to 1896 while sitting in the Senate. In 1896 seven of his own ministers quit at once to force him out."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Pierre Poilievre",
+   "aliases": [
+    "Jagmeet Singh",
+    "Tommy Douglas",
+    "Jack Layton",
+    "Lucien Bouchard"
+   ],
+   "reason": "A Canadian party leader, never Prime Minister."
+  },
+  {
+   "answer": "Governor General",
+   "aliases": [
+    "Queen",
+    "King",
+    "Premier",
+    "Doug Ford",
+    "François Legault"
+   ],
+   "reason": "Not a Prime Minister of Canada. Which one?"
+  }
+ ],
+ "section": "Government"
+}

@@ -1,0 +1,630 @@
+{
+ "id": "psychology-sleepover-things",
+ "text": "Name something you would find or do at a sleepover.",
+ "category": "misc",
+ "flavor": "Torches under the blankets, whispered stories, and a knock on the window from somewhere below the sea floor.",
+ "rules": "Anything you would bring, eat, play or do at a sleepover or slumber party, by its everyday name.",
+ "answers": [
+  {
+   "answer": "Sleeping bag",
+   "aliases": [
+    "Sleeping bags",
+    "Swag"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
+    "Pillows",
+    "Pilow",
+    "Pillo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pyjamas",
+   "aliases": [
+    "Pajamas",
+    "PJs",
+    "Jammies",
+    "Jim-jams",
+    "Pyjama",
+    "Pajama",
+    "Pyjammas",
+    "Onesie",
+    "Nightie",
+    "Nightgown"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Movie",
+   "aliases": [
+    "Movies",
+    "Movie night",
+    "Watching a movie",
+    "Film",
+    "Films",
+    "DVD",
+    "Netflix"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Popcorn",
+   "aliases": [
+    "Popcorm"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pillow fight",
+   "aliases": [
+    "Pillow fights",
+    "Pilow fight"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Snacks",
+   "aliases": [
+    "Lollies",
+    "Candy",
+    "Chips",
+    "Chocolate",
+    "Junk food",
+    "Midnight snack",
+    "Midnight feast",
+    "Lolly",
+    "Sweets"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Games",
+   "aliases": [
+    "Board games",
+    "Card games",
+    "Video games",
+    "Playing games",
+    "Uno",
+    "Monopoly",
+    "Twister"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Friends",
+   "aliases": [
+    "Best friend",
+    "Best friends",
+    "Mates",
+    "Friend",
+    "BFF"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Torch",
+   "aliases": [
+    "Torches",
+    "Flashlight",
+    "Flashlights",
+    "Tourch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Teddy bear",
+   "aliases": [
+    "Teddy",
+    "Teddies",
+    "Soft toy",
+    "Stuffed animal",
+    "Plushie",
+    "Plushies",
+    "Toys",
+    "Soft toys",
+    "Teddy bare"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ghost stories",
+   "aliases": [
+    "Scary stories",
+    "Spooky stories",
+    "Telling stories",
+    "Stories",
+    "Campfire stories"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Truth or dare",
+   "tier": 2
+  },
+  {
+   "answer": "Blanket fort",
+   "aliases": [
+    "Fort",
+    "Pillow fort",
+    "Cubby",
+    "Cubby house",
+    "Tent",
+    "Blankets",
+    "Blanket",
+    "Doona",
+    "Duvet",
+    "Quilt",
+    "Mattress",
+    "Blow-up mattress",
+    "Air mattress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza",
+   "aliases": [
+    "Pizzas",
+    "Takeaway",
+    "Homemade pizza"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemonade",
+   "aliases": [
+    "Soft drink",
+    "Hot chocolate",
+    "Milkshake",
+    "Milo",
+    "Juice",
+    "Fizzy drink"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pancakes",
+   "aliases": [
+    "Breakfast",
+    "Waffles",
+    "Cereal",
+    "Bacon and eggs",
+    "Toast"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toothbrush",
+   "aliases": [
+    "Toothpaste",
+    "Toiletries",
+    "Brushing teeth",
+    "Wash bag"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Staying up late",
+   "aliases": [
+    "Staying up all night",
+    "All-nighter",
+    "Up past midnight",
+    "No sleep"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whispering",
+   "aliases": [
+    "Giggling",
+    "Laughing",
+    "Talking",
+    "Chatting",
+    "Gossip",
+    "Secrets",
+    "Telling secrets"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pranks",
+   "aliases": [
+    "Prank",
+    "Practical jokes",
+    "Toothpaste on the face",
+    "Shaving cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Makeovers",
+   "aliases": [
+    "Nail polish",
+    "Painting nails",
+    "Face masks",
+    "Hair braiding",
+    "Braids",
+    "Makeup",
+    "Pamper night",
+    "Spa night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karaoke",
+   "aliases": [
+    "Singing",
+    "Dancing",
+    "Dance party",
+    "Music",
+    "Playlist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mum",
+   "aliases": [
+    "Dad",
+    "Parents",
+    "Grown-ups",
+    "Friend's mum",
+    "Lights out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleeping",
+   "aliases": [
+    "Sleep",
+    "Falling asleep",
+    "Snoring",
+    "Dreaming"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dressing gown",
+   "aliases": [
+    "Robe",
+    "Slippers",
+    "Ugg boots",
+    "Uggs",
+    "Fluffy socks",
+    "Bed socks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hide and seek",
+   "aliases": [
+    "Sardines",
+    "Murder in the dark",
+    "Wink murder",
+    "Spotlight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cluedo",
+   "aliases": [
+    "Scrabble",
+    "Jenga",
+    "Connect Four",
+    "Guess Who",
+    "Pictionary",
+    "Charades"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mario Kart",
+   "aliases": [
+    "Minecraft",
+    "Fortnite",
+    "Nintendo Switch",
+    "PlayStation",
+    "Xbox",
+    "Just Dance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone",
+   "aliases": [
+    "Phones",
+    "iPad",
+    "Tablet",
+    "Selfies",
+    "Photos",
+    "TikTok dances"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy lights",
+   "aliases": [
+    "Night light",
+    "Lamp",
+    "Glow sticks",
+    "Glow-in-the-dark stars",
+    "Lava lamp"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Would you rather",
+   "aliases": [
+    "Never have I ever",
+    "Two truths and a lie",
+    "20 Questions",
+    "Spin the wheel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sleepover bag",
+   "aliases": [
+    "Overnight bag",
+    "Backpack",
+    "Bag",
+    "Suitcase"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ice cream",
+   "aliases": [
+    "Ice cream sundaes",
+    "Sundaes",
+    "Make your own sundae",
+    "Brownies",
+    "Cookies",
+    "Cupcakes",
+    "Baking",
+    "Cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marshmallows",
+   "aliases": [
+    "S'mores",
+    "Toasting marshmallows",
+    "Fairy bread",
+    "Hot dogs",
+    "Nachos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birthday",
+   "aliases": [
+    "Birthday party",
+    "Party",
+    "Slumber party",
+    "Pyjama party",
+    "Pajama party"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pets",
+   "aliases": [
+    "Dog",
+    "Cat",
+    "Family dog"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crafts",
+   "aliases": [
+    "Friendship bracelets",
+    "Bracelet making",
+    "Drawing",
+    "Colouring in",
+    "Slime",
+    "Making slime"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fortune teller",
+   "aliases": [
+    "Chatterbox",
+    "Cootie catcher",
+    "Paper fortune teller",
+    "MASH"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Magazines",
+   "aliases": [
+    "Books",
+    "Comics",
+    "Reading",
+    "Diary"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Camping",
+   "aliases": [
+    "Camp out",
+    "Backyard camping",
+    "Camping in the backyard",
+    "Tent in the lounge room"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Homesick",
+   "aliases": [
+    "Homesickness",
+    "Calling home",
+    "Missing mum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scary movie",
+   "aliases": [
+    "Horror movie",
+    "Scary film"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couch",
+   "aliases": [
+    "Lounge",
+    "Sofa",
+    "Bed",
+    "Bunk beds",
+    "Trundle bed",
+    "Floor",
+    "Lounge room floor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alarm clock",
+   "aliases": [
+    "Clock",
+    "Midnight",
+    "Waking up early",
+    "Sunrise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hairbrush",
+   "aliases": [
+    "Hair ties",
+    "Scrunchies",
+    "Headband"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charger",
+   "aliases": [
+    "Phone charger",
+    "Power bank"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quiz",
+   "aliases": [
+    "Personality quiz",
+    "Magazine quiz",
+    "Trivia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Prank calls",
+   "aliases": [
+    "Prank calling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Midnight swim",
+   "aliases": [
+    "Pool party",
+    "Spa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleep mask",
+   "aliases": [
+    "Eye mask",
+    "Ear plugs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hot water bottle",
+   "aliases": [
+    "Wheat bag",
+    "Heat pack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rolling sleeping bag race",
+   "aliases": [
+    "Sleeping bag race",
+    "Caterpillar race"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Flashlight tag",
+   "aliases": [
+    "Torch tag",
+    "Spotlight game"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shadow puppets",
+   "aliases": [
+    "Hand shadows"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sleep talking",
+   "aliases": [
+    "Sleepwalking",
+    "Talking in your sleep"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morning hair",
+   "aliases": [
+    "Bed hair",
+    "Bedhead"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Packed lunch",
+   "aliases": [
+    "Leftover pizza",
+    "Cold pizza"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypnic jerk",
+   "aliases": [
+    "Sleep start",
+    "Sleep twitch"
+   ],
+   "tier": 6,
+   "lore": "That sudden falling feeling and jolt as you drift off, often after a late night. Nobody is fully sure why the body does it."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "School",
+   "aliases": [
+    "Homework",
+    "Uniform",
+    "Bus"
+   ],
+   "reason": "Not tonight. That is Monday morning."
+  }
+ ],
+ "section": "Everyday mind"
+}

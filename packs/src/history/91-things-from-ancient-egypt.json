@@ -1,0 +1,1042 @@
+{
+ "id": "history-things-from-ancient-egypt",
+ "text": "Name something from ancient Egypt that is not a pharaoh or a god.",
+ "category": "history",
+ "flavor": "Sand over the tombs, the Nile in flood, a lamp guttering in a sealed chamber. Some curses are only stories.",
+ "rules": "Any place, building, object, word, custom, job or non-pharaoh person from ancient Egypt up to Roman times, or a famous discoverer of it.",
+ "answers": [
+  {
+   "answer": "Pyramids",
+   "aliases": [
+    "Pyramid",
+    "Great Pyramid",
+    "Pyramids of Giza",
+    "Great Pyramid of Giza",
+    "Giza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sphinx",
+   "aliases": [
+    "Great Sphinx",
+    "Great Sphinx of Giza"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mummy",
+   "aliases": [
+    "Mummies",
+    "Mummification",
+    "Mummified"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hieroglyphs",
+   "aliases": [
+    "Hieroglyphics",
+    "Heiroglyphics",
+    "Hieroglyphic"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Nile",
+   "aliases": [
+    "River Nile",
+    "Nile River"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Papyrus",
+   "tier": 1
+  },
+  {
+   "answer": "Sarcophagus",
+   "aliases": [
+    "Sarcophagi",
+    "Coffin"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Scarab",
+   "aliases": [
+    "Scarab beetle",
+    "Scarabs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Valley of the Kings",
+   "tier": 1
+  },
+  {
+   "answer": "Tutankhamun's tomb",
+   "aliases": [
+    "Tomb of Tutankhamun",
+    "King Tut's tomb",
+    "KV62"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rosetta Stone",
+   "tier": 2
+  },
+  {
+   "answer": "Book of the Dead",
+   "tier": 2
+  },
+  {
+   "answer": "Canopic jars",
+   "aliases": [
+    "Canopic jar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ankh",
+   "tier": 2
+  },
+  {
+   "answer": "Eye of Horus",
+   "aliases": [
+    "Wedjat",
+    "Eye of Ra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obelisk",
+   "aliases": [
+    "Obelisks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Temple",
+   "aliases": [
+    "Temples"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Karnak",
+   "aliases": [
+    "Karnak Temple"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luxor Temple",
+   "aliases": [
+    "Luxor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abu Simbel",
+   "tier": 2
+  },
+  {
+   "answer": "Valley of the Queens",
+   "tier": 2
+  },
+  {
+   "answer": "Thebes",
+   "tier": 2
+  },
+  {
+   "answer": "Memphis",
+   "tier": 2
+  },
+  {
+   "answer": "Alexandria",
+   "tier": 2
+  },
+  {
+   "answer": "Lighthouse of Alexandria",
+   "aliases": [
+    "Pharos"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Library of Alexandria",
+   "tier": 2
+  },
+  {
+   "answer": "Saqqara",
+   "aliases": [
+    "Step Pyramid",
+    "Pyramid of Djoser"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bent Pyramid",
+   "aliases": [
+    "Red Pyramid",
+    "Dahshur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Death mask",
+   "aliases": [
+    "Mask of Tutankhamun",
+    "Golden mask"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharaoh's crown",
+   "aliases": [
+    "Double crown",
+    "Pschent",
+    "Nemes",
+    "Nemes headdress",
+    "Crown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crook and flail",
+   "aliases": [
+    "Crook",
+    "Flail"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scribe",
+   "aliases": [
+    "Scribes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Priest",
+   "aliases": [
+    "Priests",
+    "High priest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Embalmer",
+   "aliases": [
+    "Embalming",
+    "Natron"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shabti",
+   "aliases": [
+    "Ushabti",
+    "Shabtis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cartouche",
+   "tier": 2
+  },
+  {
+   "answer": "Nefertiti bust",
+   "aliases": [
+    "Bust of Nefertiti"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nefertiti",
+   "tier": 2
+  },
+  {
+   "answer": "Howard Carter",
+   "aliases": [
+    "Carter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lord Carnarvon",
+   "aliases": [
+    "Carnarvon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curse of the pharaohs",
+   "aliases": [
+    "Mummy's curse",
+    "Tutankhamun curse"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Imhotep",
+   "tier": 2
+  },
+  {
+   "answer": "Kohl",
+   "aliases": [
+    "Eyeliner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Senet",
+   "tier": 2
+  },
+  {
+   "answer": "Chariot",
+   "aliases": [
+    "Chariots"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Felucca",
+   "aliases": [
+    "Reed boat",
+    "Solar barque",
+    "Khufu ship",
+    "Solar boat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nile flood",
+   "aliases": [
+    "Inundation",
+    "Akhet"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shaduf",
+   "aliases": [
+    "Shadoof"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nilometer",
+   "tier": 3
+  },
+  {
+   "answer": "Mastaba",
+   "tier": 3
+  },
+  {
+   "answer": "Pylon",
+   "tier": 3
+  },
+  {
+   "answer": "Hypostyle hall",
+   "tier": 3
+  },
+  {
+   "answer": "Colossi of Memnon",
+   "tier": 3
+  },
+  {
+   "answer": "Deir el-Bahari",
+   "aliases": [
+    "Mortuary Temple of Hatshepsut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ramesseum",
+   "tier": 3
+  },
+  {
+   "answer": "Medinet Habu",
+   "tier": 3
+  },
+  {
+   "answer": "Deir el-Medina",
+   "aliases": [
+    "Workers' village"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philae",
+   "aliases": [
+    "Temple of Philae"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edfu",
+   "aliases": [
+    "Temple of Edfu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kom Ombo",
+   "tier": 3
+  },
+  {
+   "answer": "Dendera",
+   "aliases": [
+    "Dendera zodiac"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abydos",
+   "tier": 3
+  },
+  {
+   "answer": "Amarna",
+   "aliases": [
+    "Akhetaten",
+    "Tell el-Amarna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Heliopolis",
+   "tier": 3
+  },
+  {
+   "answer": "Avaris",
+   "tier": 3
+  },
+  {
+   "answer": "Tanis",
+   "tier": 3
+  },
+  {
+   "answer": "Elephantine",
+   "tier": 3
+  },
+  {
+   "answer": "Aswan",
+   "tier": 3
+  },
+  {
+   "answer": "Nubia",
+   "aliases": [
+    "Kush",
+    "Nubians"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Punt",
+   "aliases": [
+    "Land of Punt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sinai",
+   "tier": 3
+  },
+  {
+   "answer": "Faiyum",
+   "aliases": [
+    "Fayum",
+    "Faiyum portraits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Upper Egypt",
+   "aliases": [
+    "Lower Egypt",
+    "Two Lands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Old Kingdom",
+   "tier": 3
+  },
+  {
+   "answer": "Middle Kingdom",
+   "tier": 3
+  },
+  {
+   "answer": "New Kingdom",
+   "tier": 3
+  },
+  {
+   "answer": "Ptolemaic dynasty",
+   "aliases": [
+    "Ptolemies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hyksos",
+   "tier": 3
+  },
+  {
+   "answer": "Sea Peoples",
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Kadesh",
+   "aliases": [
+    "Kadesh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Demotic",
+   "tier": 3
+  },
+  {
+   "answer": "Hieratic",
+   "tier": 3
+  },
+  {
+   "answer": "Coptic",
+   "tier": 3
+  },
+  {
+   "answer": "Ka",
+   "aliases": [
+    "Ba",
+    "Akh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Weighing of the heart",
+   "tier": 3
+  },
+  {
+   "answer": "Duat",
+   "aliases": [
+    "Underworld"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyramid Texts",
+   "aliases": [
+    "Coffin Texts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opening of the Mouth",
+   "tier": 3
+  },
+  {
+   "answer": "Vizier",
+   "tier": 3
+  },
+  {
+   "answer": "Nomarch",
+   "aliases": [
+    "Nome"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Overseer",
+   "tier": 3
+  },
+  {
+   "answer": "Farmer",
+   "aliases": [
+    "Farmers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Slaves",
+   "aliases": [
+    "Slavery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Djed pillar",
+   "aliases": [
+    "Djed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Was sceptre",
+   "aliases": [
+    "Was"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Uraeus",
+   "aliases": [
+    "Cobra crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Khepresh",
+   "aliases": [
+    "Blue crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hedjet",
+   "aliases": [
+    "White crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Deshret",
+   "aliases": [
+    "Red crown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "False beard",
+   "aliases": [
+    "Ceremonial beard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Linen",
+   "tier": 3
+  },
+  {
+   "answer": "Wig",
+   "aliases": [
+    "Wigs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amulet",
+   "aliases": [
+    "Amulets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Faience",
+   "tier": 3
+  },
+  {
+   "answer": "Electrum",
+   "tier": 3
+  },
+  {
+   "answer": "Lapis lazuli",
+   "tier": 3
+  },
+  {
+   "answer": "Beer",
+   "aliases": [
+    "Bread"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mehen",
+   "tier": 3
+  },
+  {
+   "answer": "Hounds and jackals",
+   "tier": 3
+  },
+  {
+   "answer": "Sistrum",
+   "tier": 3
+  },
+  {
+   "answer": "Water clock",
+   "aliases": [
+    "Clepsydra"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Calendar",
+   "aliases": [
+    "365-day calendar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cubit",
+   "aliases": [
+    "Royal cubit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rhind Papyrus",
+   "aliases": [
+    "Rhind Mathematical Papyrus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edwin Smith Papyrus",
+   "tier": 3
+  },
+  {
+   "answer": "Ebers Papyrus",
+   "tier": 3
+  },
+  {
+   "answer": "Westcar Papyrus",
+   "tier": 3
+  },
+  {
+   "answer": "Narmer Palette",
+   "tier": 3
+  },
+  {
+   "answer": "Palermo Stone",
+   "tier": 3
+  },
+  {
+   "answer": "Merneptah Stele",
+   "tier": 3
+  },
+  {
+   "answer": "Amarna letters",
+   "tier": 3
+  },
+  {
+   "answer": "Turin King List",
+   "aliases": [
+    "Abydos King List",
+    "King list"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cat mummies",
+   "aliases": [
+    "Animal mummies",
+    "Sacred cats"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibis",
+   "aliases": [
+    "Sacred ibis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crocodile mummies",
+   "tier": 3
+  },
+  {
+   "answer": "Apis bull",
+   "aliases": [
+    "Apis",
+    "Serapeum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lotus",
+   "aliases": [
+    "Blue lotus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nefertari",
+   "tier": 3
+  },
+  {
+   "answer": "Tiye",
+   "tier": 3
+  },
+  {
+   "answer": "Ankhesenamun",
+   "tier": 3
+  },
+  {
+   "answer": "Senenmut",
+   "tier": 3
+  },
+  {
+   "answer": "Hemiunu",
+   "tier": 3
+  },
+  {
+   "answer": "Amenhotep son of Hapu",
+   "tier": 3
+  },
+  {
+   "answer": "Ptahhotep",
+   "tier": 3
+  },
+  {
+   "answer": "Sinuhe",
+   "aliases": [
+    "Story of Sinuhe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manetho",
+   "tier": 3
+  },
+  {
+   "answer": "Herodotus",
+   "tier": 3
+  },
+  {
+   "answer": "Jean-François Champollion",
+   "aliases": [
+    "Champollion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Young",
+   "tier": 3
+  },
+  {
+   "answer": "Flinders Petrie",
+   "aliases": [
+    "Petrie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Giovanni Belzoni",
+   "aliases": [
+    "Belzoni"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Auguste Mariette",
+   "aliases": [
+    "Mariette"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zahi Hawass",
+   "aliases": [
+    "Hawass"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Napoleon in Egypt",
+   "aliases": [
+    "Napoleon's Egypt campaign"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KV5",
+   "tier": 3
+  },
+  {
+   "answer": "Tomb of Nefertari",
+   "aliases": [
+    "QV66"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tomb of Seti I",
+   "aliases": [
+    "KV17"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Royal Cache",
+   "aliases": [
+    "DB320"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grand Egyptian Museum",
+   "aliases": [
+    "Egyptian Museum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diary of Merer",
+   "aliases": [
+    "Merer",
+    "Wadi el-Jarf papyri"
+   ],
+   "tier": 6,
+   "lore": "The oldest known inscribed papyri, from about 2560 BC. An official named Merer logged his crew hauling limestone by boat for the Great Pyramid."
+  },
+  {
+   "answer": "Heqanakht letters",
+   "aliases": [
+    "Heqanakht"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tomb of Rekhmire",
+   "aliases": [
+    "Rekhmire"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tomb of Nakht",
+   "aliases": [
+    "Nakht"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tomb of Ti",
+   "aliases": [
+    "Mastaba of Ti"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Meidum",
+   "aliases": [
+    "Meidum Pyramid"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Abusir",
+   "tier": 4
+  },
+  {
+   "answer": "Giza workers' village",
+   "aliases": [
+    "Heit el-Ghurab"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Unfinished obelisk",
+   "tier": 4
+  },
+  {
+   "answer": "Wadi Hammamat",
+   "tier": 4
+  },
+  {
+   "answer": "Serabit el-Khadim",
+   "tier": 4
+  },
+  {
+   "answer": "Siwa Oasis",
+   "aliases": [
+    "Oracle of Amun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Kahun",
+   "aliases": [
+    "Lahun"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Medjay",
+   "tier": 4
+  },
+  {
+   "answer": "Deir el-Medina strike",
+   "aliases": [
+    "Workers' strike",
+    "First recorded strike"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ostracon",
+   "aliases": [
+    "Ostraca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Harkhuf",
+   "tier": 6,
+   "lore": "A governor of Aswan around 2250 BC who led trade trips into Nubia. His tomb records a letter from the boy king, thrilled to hear Harkhuf was bringing him a dancer."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Tutankhamun",
+   "aliases": [
+    "King Tut",
+    "Cleopatra",
+    "Ramesses II",
+    "Ramses",
+    "Hatshepsut",
+    "Akhenaten",
+    "Khufu",
+    "Cheops",
+    "Seti I",
+    "Thutmose III",
+    "Narmer"
+   ],
+   "reason": "A pharaoh. The deep wants anything else."
+  },
+  {
+   "answer": "Ra",
+   "aliases": [
+    "Re",
+    "Osiris",
+    "Isis",
+    "Horus",
+    "Anubis",
+    "Set",
+    "Seth",
+    "Thoth",
+    "Bastet",
+    "Amun",
+    "Ptah",
+    "Sobek",
+    "Hathor",
+    "Sekhmet"
+   ],
+   "reason": "An Egyptian god. The deep wants anything but."
+  },
+  {
+   "answer": "Egypt",
+   "aliases": [
+    "Egyptian",
+    "Egyptians",
+    "Cairo",
+    "Suez Canal"
+   ],
+   "reason": "Something from it, please, and from ancient times."
+  }
+ ],
+ "section": "Ancient worlds"
+}

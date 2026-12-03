@@ -1,0 +1,2053 @@
+{
+ "id": "marketing-food-companies",
+ "text": "Name a big food or drink company.",
+ "category": "food",
+ "flavor": "Factories the size of towns, feeding half the world. Down here, the menu is decided by something else.",
+ "rules": "Any real food or drink maker, past or present. A famous brand that began as its own company counts too.",
+ "answers": [
+  {
+   "answer": "Nestlé",
+   "aliases": [
+    "Nestlay",
+    "Nestley",
+    "Nesle"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Coca-Cola",
+   "aliases": [
+    "Coke",
+    "The Coca-Cola Company",
+    "Coca-Cola Amatil",
+    "Coca-Cola Europacific Partners"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "PepsiCo",
+   "aliases": [
+    "Pepsi"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kellogg's",
+   "aliases": [
+    "Kellogg",
+    "Kellanova",
+    "WK Kellogg",
+    "Kelogs",
+    "Kellog's"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Arnott's",
+   "aliases": [
+    "Arnott",
+    "Arnott's Biscuits",
+    "Arnots"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Cadbury",
+   "aliases": [
+    "Cadburys",
+    "Cadbery",
+    "Cadbry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kraft Heinz",
+   "aliases": [
+    "Kraft",
+    "Heinz",
+    "H. J. Heinz",
+    "Kraft Foods"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mars",
+   "aliases": [
+    "Mars Incorporated",
+    "Mars Inc",
+    "Mars Wrigley"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Unilever",
+   "aliases": [
+    "Unilevar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mondelēz",
+   "aliases": [
+    "Mondelez International"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danone",
+   "aliases": [
+    "Dannon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "General Mills",
+   "tier": 2
+  },
+  {
+   "answer": "Ferrero",
+   "aliases": [
+    "Ferrero Rocher company",
+    "Ferero"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hershey",
+   "aliases": [
+    "Hershey's",
+    "The Hershey Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lindt",
+   "aliases": [
+    "Lindt & Sprüngli"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "McCain",
+   "aliases": [
+    "McCain Foods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sanitarium",
+   "aliases": [
+    "Sanitarium Health Food Company",
+    "Weet-Bix company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Goodman Fielder",
+   "aliases": [
+    "Goodman Fielder Wattie's"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "George Weston Foods",
+   "aliases": [
+    "Tip Top",
+    "Weston"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Simplot",
+   "aliases": [
+    "Simplot Australia",
+    "Birds Eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SunRice",
+   "aliases": [
+    "Ricegrowers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bega",
+   "aliases": [
+    "Bega Cheese",
+    "Bega Group"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fonterra",
+   "tier": 2
+  },
+  {
+   "answer": "Saputo",
+   "aliases": [
+    "Devondale",
+    "Murray Goulburn",
+    "Devondale Murray Goulburn"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "a2 Milk",
+   "aliases": [
+    "a2 Milk Company",
+    "a2"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lion",
+   "aliases": [
+    "Lion Nathan",
+    "Lion Dairy",
+    "Dairy Farmers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Patties Foods",
+   "aliases": [
+    "Patties",
+    "Four'N Twenty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peters",
+   "aliases": [
+    "Peters Ice Cream",
+    "Froneri"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Streets",
+   "aliases": [
+    "Streets Ice Cream"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smith's",
+   "aliases": [
+    "The Smith's Snackfood Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Allen's",
+   "aliases": [
+    "Allen's Lollies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Darrell Lea",
+   "aliases": [
+    "Darrel Lea",
+    "Darell Lea"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bundaberg Brewed Drinks",
+   "aliases": [
+    "Bundaberg",
+    "Bundy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Schweppes",
+   "aliases": [
+    "Asahi Beverages"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Circle",
+   "tier": 2
+  },
+  {
+   "answer": "SPC",
+   "aliases": [
+    "SPC Ardmona",
+    "Shepparton Preserving Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Edgell",
+   "aliases": [
+    "Edgell-Birds Eye"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Masterfoods",
+   "tier": 2
+  },
+  {
+   "answer": "Uncle Tobys",
+   "tier": 2
+  },
+  {
+   "answer": "Bulla",
+   "aliases": [
+    "Bulla Dairy Foods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inghams",
+   "aliases": [
+    "Ingham"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steggles",
+   "aliases": [
+    "Baiada"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "JBS",
+   "aliases": [
+    "JBS Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tyson Foods",
+   "aliases": [
+    "Tyson"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cargill",
+   "tier": 2
+  },
+  {
+   "answer": "ADM",
+   "aliases": [
+    "Archer Daniels Midland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bunge",
+   "tier": 3
+  },
+  {
+   "answer": "Associated British Foods",
+   "aliases": [
+    "ABF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Twinings",
+   "tier": 3
+  },
+  {
+   "answer": "Campbell's",
+   "aliases": [
+    "Campbell Soup",
+    "Campbell Soup Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Conagra",
+   "tier": 3
+  },
+  {
+   "answer": "Hormel",
+   "tier": 3
+  },
+  {
+   "answer": "Smucker's",
+   "aliases": [
+    "J.M. Smucker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kikkoman",
+   "tier": 2
+  },
+  {
+   "answer": "Ajinomoto",
+   "tier": 3
+  },
+  {
+   "answer": "Nissin",
+   "aliases": [
+    "Nissin Foods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Meiji",
+   "tier": 3
+  },
+  {
+   "answer": "Morinaga",
+   "tier": 3
+  },
+  {
+   "answer": "Lotte",
+   "tier": 3
+  },
+  {
+   "answer": "CJ CheilJedang",
+   "aliases": [
+    "CJ"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nongshim",
+   "tier": 3
+  },
+  {
+   "answer": "Yakult",
+   "tier": 3
+  },
+  {
+   "answer": "Calbee",
+   "tier": 3
+  },
+  {
+   "answer": "Glico",
+   "aliases": [
+    "Ezaki Glico"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wilmar",
+   "aliases": [
+    "Wilmar International"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Indofood",
+   "aliases": [
+    "Indomie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Want Want",
+   "tier": 3
+  },
+  {
+   "answer": "Tingyi",
+   "aliases": [
+    "Master Kong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mengniu",
+   "tier": 3
+  },
+  {
+   "answer": "Yili",
+   "tier": 3
+  },
+  {
+   "answer": "Britannia",
+   "aliases": [
+    "Britannia Industries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amul",
+   "tier": 3
+  },
+  {
+   "answer": "Parle",
+   "aliases": [
+    "Parle Products",
+    "Parle Agro"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haldiram's",
+   "tier": 3
+  },
+  {
+   "answer": "Tata Consumer",
+   "aliases": [
+    "Tata Tea",
+    "Tetley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Barilla",
+   "tier": 3
+  },
+  {
+   "answer": "De Cecco",
+   "tier": 3
+  },
+  {
+   "answer": "Lavazza",
+   "tier": 3
+  },
+  {
+   "answer": "Illy",
+   "aliases": [
+    "illycaffè"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dr. Oetker",
+   "tier": 3
+  },
+  {
+   "answer": "Haribo",
+   "tier": 2
+  },
+  {
+   "answer": "Bahlsen",
+   "tier": 3
+  },
+  {
+   "answer": "Storck",
+   "tier": 3
+  },
+  {
+   "answer": "Lactalis",
+   "aliases": [
+    "Président",
+    "President cheese"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bel",
+   "aliases": [
+    "Bel Group",
+    "The Laughing Cow company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonduelle",
+   "tier": 3
+  },
+  {
+   "answer": "Arla",
+   "aliases": [
+    "Arla Foods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "FrieslandCampina",
+   "tier": 3
+  },
+  {
+   "answer": "Oatly",
+   "tier": 3
+  },
+  {
+   "answer": "Red Bull",
+   "aliases": [
+    "Red Bull GmbH"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Monster Beverage",
+   "aliases": [
+    "Monster"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Keurig Dr Pepper",
+   "aliases": [
+    "Dr Pepper Snapple",
+    "Keurig"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Suntory",
+   "aliases": [
+    "Suntory Holdings"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kirin",
+   "tier": 3
+  },
+  {
+   "answer": "Asahi",
+   "tier": 3
+  },
+  {
+   "answer": "Starbucks",
+   "tier": 2
+  },
+  {
+   "answer": "Nespresso",
+   "tier": 2
+  },
+  {
+   "answer": "Del Monte",
+   "tier": 2
+  },
+  {
+   "answer": "Dole",
+   "aliases": [
+    "Dole Food Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chiquita",
+   "tier": 3
+  },
+  {
+   "answer": "Ocean Spray",
+   "tier": 3
+  },
+  {
+   "answer": "Tropicana",
+   "tier": 3
+  },
+  {
+   "answer": "Bimbo",
+   "aliases": [
+    "Grupo Bimbo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pillsbury",
+   "tier": 3
+  },
+  {
+   "answer": "Quaker",
+   "aliases": [
+    "Quaker Oats",
+    "Quaker Oats Company"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Post",
+   "aliases": [
+    "Post Holdings",
+    "Post Consumer Brands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frito-Lay",
+   "tier": 2
+  },
+  {
+   "answer": "Fred Walker",
+   "aliases": [
+    "Fred Walker & Co"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MacRobertson's",
+   "aliases": [
+    "MacRobertson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoadley's",
+   "tier": 3
+  },
+  {
+   "answer": "Menz",
+   "tier": 3,
+   "aliases": [
+    "Menz FruChocs"
+   ]
+  },
+  {
+   "answer": "Haigh's",
+   "tier": 3
+  },
+  {
+   "answer": "Rosella",
+   "tier": 3
+  },
+  {
+   "answer": "IXL",
+   "aliases": [
+    "Henry Jones IXL"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aeroplane Jelly",
+   "aliases": [
+    "Aeroplane"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kia-Ora",
+   "tier": 3
+  },
+  {
+   "answer": "Cottee's",
+   "tier": 3
+  },
+  {
+   "answer": "Big Sister",
+   "tier": 3
+  },
+  {
+   "answer": "Laucke",
+   "aliases": [
+    "Laucke Flour Mills"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Allied Mills",
+   "aliases": [
+    "Allied Pinnacle"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Manildra",
+   "aliases": [
+    "Manildra Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "CSR",
+   "aliases": [
+    "CSR Sugar",
+    "Sucrogen",
+    "Wilmar Sugar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bundaberg Sugar",
+   "tier": 3
+  },
+  {
+   "answer": "MSF Sugar",
+   "tier": 3
+  },
+  {
+   "answer": "Mackay Sugar",
+   "tier": 3
+  },
+  {
+   "answer": "Defiance Mills",
+   "aliases": [
+    "Defiance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Buttercup",
+   "aliases": [
+    "Buttercup Bakeries"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noble Rise",
+   "aliases": [
+    "Mr Chen's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Mac's",
+   "tier": 3
+  },
+  {
+   "answer": "Herbert Adams",
+   "tier": 3
+  },
+  {
+   "answer": "Leggo's",
+   "tier": 3
+  },
+  {
+   "answer": "Maggi",
+   "tier": 3
+  },
+  {
+   "answer": "Heinz Watties",
+   "aliases": [
+    "Wattie's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hubbards",
+   "tier": 3
+  },
+  {
+   "answer": "Griffin's",
+   "tier": 3
+  },
+  {
+   "answer": "Whittaker's",
+   "tier": 3
+  },
+  {
+   "answer": "Kapiti",
+   "tier": 3
+  },
+  {
+   "answer": "Tasti",
+   "aliases": [
+    "Tasti Products"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bluebird",
+   "aliases": [
+    "Bluebird Foods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Freedom Foods",
+   "aliases": [
+    "Noumi"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carman's",
+   "tier": 3
+  },
+  {
+   "answer": "Brookfarm",
+   "tier": 3
+  },
+  {
+   "answer": "Bellamy's",
+   "aliases": [
+    "Bellamy's Organic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rafferty's Garden",
+   "tier": 3
+  },
+  {
+   "answer": "Bubs",
+   "aliases": [
+    "Bubs Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jalna",
+   "tier": 3
+  },
+  {
+   "answer": "Chobani",
+   "tier": 3
+  },
+  {
+   "answer": "Yoplait",
+   "tier": 3
+  },
+  {
+   "answer": "Gippsland Dairy",
+   "tier": 3
+  },
+  {
+   "answer": "Pauls",
+   "aliases": [
+    "Parmalat"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Norco",
+   "tier": 3
+  },
+  {
+   "answer": "Brownes",
+   "aliases": [
+    "Brownes Dairy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harvey Fresh",
+   "tier": 3
+  },
+  {
+   "answer": "Bannister Downs",
+   "tier": 3
+  },
+  {
+   "answer": "Riverina Fresh",
+   "tier": 3
+  },
+  {
+   "answer": "Barambah Organics",
+   "tier": 3
+  },
+  {
+   "answer": "King Island Dairy",
+   "tier": 3
+  },
+  {
+   "answer": "Tasmanian Heritage",
+   "tier": 3
+  },
+  {
+   "answer": "Weis",
+   "aliases": [
+    "Weis Frosty Fruits"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sara Lee",
+   "aliases": [
+    "Sara Lee Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hans",
+   "aliases": [
+    "Hans Continental Smallgoods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Primo Smallgoods",
+   "aliases": [
+    "Primo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Don",
+   "aliases": [
+    "Don Smallgoods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "KR Castlemaine",
+   "aliases": [
+    "Castlemaine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bertocchi",
+   "tier": 3
+  },
+  {
+   "answer": "Plumrose",
+   "tier": 3
+  },
+  {
+   "answer": "Beak & Johnston",
+   "tier": 3
+  },
+  {
+   "answer": "Teys",
+   "aliases": [
+    "Teys Australia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "NH Foods",
+   "aliases": [
+    "Nippon Ham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kilcoy Pastoral",
+   "tier": 3
+  },
+  {
+   "answer": "AACo",
+   "aliases": [
+    "Australian Agricultural Company"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Costa Group",
+   "aliases": [
+    "Costa"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Perfection Fresh",
+   "tier": 3
+  },
+  {
+   "answer": "Mitolo",
+   "tier": 3
+  },
+  {
+   "answer": "Oz Group",
+   "tier": 3
+  },
+  {
+   "answer": "Tassal",
+   "tier": 3
+  },
+  {
+   "answer": "Huon Aquaculture",
+   "aliases": [
+    "Huon"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Petuna",
+   "tier": 3
+  },
+  {
+   "answer": "John West",
+   "tier": 3
+  },
+  {
+   "answer": "Sirena",
+   "tier": 3
+  },
+  {
+   "answer": "Safcol",
+   "tier": 3
+  },
+  {
+   "answer": "Greenseas",
+   "tier": 3
+  },
+  {
+   "answer": "Thai Union",
+   "tier": 3
+  },
+  {
+   "answer": "Bumble Bee",
+   "tier": 3
+  },
+  {
+   "answer": "StarKist",
+   "tier": 3
+  },
+  {
+   "answer": "Rio Mare",
+   "aliases": [
+    "Bolton Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mowi",
+   "aliases": [
+    "Marine Harvest"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Maruha Nichiro",
+   "tier": 3
+  },
+  {
+   "answer": "Nippon Suisan",
+   "aliases": [
+    "Nissui"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charoen Pokphand",
+   "aliases": [
+    "CP Foods",
+    "CP Group"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "San Miguel",
+   "aliases": [
+    "San Miguel Food"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Universal Robina",
+   "aliases": [
+    "URC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Monde Nissin",
+   "tier": 3
+  },
+  {
+   "answer": "Mayora",
+   "tier": 3
+  },
+  {
+   "answer": "Garudafood",
+   "tier": 3
+  },
+  {
+   "answer": "Oishi",
+   "tier": 3
+  },
+  {
+   "answer": "Orion",
+   "tier": 3
+  },
+  {
+   "answer": "Binggrae",
+   "tier": 3
+  },
+  {
+   "answer": "Ottogi",
+   "tier": 3
+  },
+  {
+   "answer": "Paldo",
+   "tier": 3
+  },
+  {
+   "answer": "Samyang",
+   "tier": 3
+  },
+  {
+   "answer": "Uni-President",
+   "aliases": [
+    "President Enterprises"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wahaha",
+   "tier": 3
+  },
+  {
+   "answer": "Nongfu Spring",
+   "tier": 3
+  },
+  {
+   "answer": "Bright Dairy",
+   "tier": 3
+  },
+  {
+   "answer": "Feihe",
+   "tier": 3
+  },
+  {
+   "answer": "Foshan Haitian",
+   "aliases": [
+    "Haitian"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lee Kum Kee",
+   "tier": 3
+  },
+  {
+   "answer": "Amoy",
+   "tier": 3
+  },
+  {
+   "answer": "Kewpie",
+   "tier": 3
+  },
+  {
+   "answer": "Mizkan",
+   "tier": 3
+  },
+  {
+   "answer": "House Foods",
+   "tier": 3
+  },
+  {
+   "answer": "S&B Foods",
+   "aliases": [
+    "S&B"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kagome",
+   "tier": 3
+  },
+  {
+   "answer": "Nisshin Seifun",
+   "aliases": [
+    "Nisshin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Itoham",
+   "tier": 3
+  },
+  {
+   "answer": "Fujiya",
+   "tier": 3
+  },
+  {
+   "answer": "Bourbon",
+   "tier": 3
+  },
+  {
+   "answer": "Tirol",
+   "tier": 3
+  },
+  {
+   "answer": "Kracie",
+   "tier": 3
+  },
+  {
+   "answer": "Marico",
+   "tier": 3
+  },
+  {
+   "answer": "ITC",
+   "aliases": [
+    "ITC Foods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dabur",
+   "tier": 3
+  },
+  {
+   "answer": "MTR Foods",
+   "aliases": [
+    "MTR"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bikaji",
+   "tier": 3
+  },
+  {
+   "answer": "Mother Dairy",
+   "tier": 3
+  },
+  {
+   "answer": "Patanjali",
+   "tier": 3
+  },
+  {
+   "answer": "Olam",
+   "aliases": [
+    "Olam Food Ingredients"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tiger Brands",
+   "tier": 3
+  },
+  {
+   "answer": "Pioneer Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Tongaat Hulett",
+   "tier": 3
+  },
+  {
+   "answer": "Dangote",
+   "tier": 3
+  },
+  {
+   "answer": "Juhayna",
+   "tier": 3
+  },
+  {
+   "answer": "Almarai",
+   "tier": 3
+  },
+  {
+   "answer": "Savola",
+   "tier": 3
+  },
+  {
+   "answer": "Americana",
+   "tier": 3
+  },
+  {
+   "answer": "Ülker",
+   "tier": 3
+  },
+  {
+   "answer": "Pladis",
+   "tier": 3
+  },
+  {
+   "answer": "McVitie's",
+   "tier": 3
+  },
+  {
+   "answer": "Eti",
+   "tier": 3
+  },
+  {
+   "answer": "Şölen",
+   "tier": 3
+  },
+  {
+   "answer": "Torku",
+   "tier": 3
+  },
+  {
+   "answer": "Wedel",
+   "aliases": [
+    "E. Wedel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Orkla",
+   "tier": 3
+  },
+  {
+   "answer": "Fazer",
+   "tier": 3
+  },
+  {
+   "answer": "Valio",
+   "tier": 3
+  },
+  {
+   "answer": "Marabou",
+   "tier": 3
+  },
+  {
+   "answer": "Freia",
+   "tier": 3
+  },
+  {
+   "answer": "Toms",
+   "tier": 3
+  },
+  {
+   "answer": "Anthon Berg",
+   "tier": 3
+  },
+  {
+   "answer": "Cloetta",
+   "tier": 3
+  },
+  {
+   "answer": "Leaf",
+   "tier": 3
+  },
+  {
+   "answer": "Perfetti Van Melle",
+   "aliases": [
+    "Perfetti"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chupa Chups",
+   "tier": 3
+  },
+  {
+   "answer": "Ritter Sport",
+   "aliases": [
+    "Alfred Ritter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lambertz",
+   "tier": 3
+  },
+  {
+   "answer": "Katjes",
+   "tier": 3
+  },
+  {
+   "answer": "Trolli",
+   "tier": 3
+  },
+  {
+   "answer": "Zentis",
+   "tier": 3
+  },
+  {
+   "answer": "Müller",
+   "aliases": [
+    "Müllermilch"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ehrmann",
+   "tier": 3
+  },
+  {
+   "answer": "Zott",
+   "tier": 3
+  },
+  {
+   "answer": "Hochland",
+   "tier": 3
+  },
+  {
+   "answer": "Emmi",
+   "tier": 3
+  },
+  {
+   "answer": "Callebaut",
+   "aliases": [
+    "Barry Callebaut"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Valrhona",
+   "tier": 3
+  },
+  {
+   "answer": "Côte d'Or",
+   "tier": 3
+  },
+  {
+   "answer": "Neuhaus",
+   "tier": 3
+  },
+  {
+   "answer": "Godiva",
+   "tier": 3
+  },
+  {
+   "answer": "Leonidas",
+   "tier": 3
+  },
+  {
+   "answer": "Lotus Bakeries",
+   "aliases": [
+    "Lotus",
+    "Biscoff"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bonne Maman",
+   "aliases": [
+    "Andros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "St Michel",
+   "tier": 3
+  },
+  {
+   "answer": "LU",
+   "tier": 3
+  },
+  {
+   "answer": "Fleury Michon",
+   "tier": 3
+  },
+  {
+   "answer": "Lesieur",
+   "tier": 3
+  },
+  {
+   "answer": "Panzani",
+   "tier": 3
+  },
+  {
+   "answer": "Herta",
+   "tier": 3
+  },
+  {
+   "answer": "Savencia",
+   "tier": 3
+  },
+  {
+   "answer": "Mutti",
+   "tier": 3
+  },
+  {
+   "answer": "Cirio",
+   "tier": 3
+  },
+  {
+   "answer": "Granarolo",
+   "tier": 3
+  },
+  {
+   "answer": "Galbusera",
+   "tier": 3
+  },
+  {
+   "answer": "Loacker",
+   "tier": 3
+  },
+  {
+   "answer": "Balocco",
+   "tier": 3
+  },
+  {
+   "answer": "Perugina",
+   "tier": 3
+  },
+  {
+   "answer": "Novi",
+   "tier": 3
+  },
+  {
+   "answer": "Bauli",
+   "tier": 3
+  },
+  {
+   "answer": "Motta",
+   "tier": 3
+  },
+  {
+   "answer": "Rummo",
+   "tier": 3
+  },
+  {
+   "answer": "Garofalo",
+   "tier": 3
+  },
+  {
+   "answer": "Gallo",
+   "tier": 3
+  },
+  {
+   "answer": "Ebro Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Calvo",
+   "tier": 3
+  },
+  {
+   "answer": "Campofrío",
+   "tier": 3
+  },
+  {
+   "answer": "ElPozo",
+   "tier": 3
+  },
+  {
+   "answer": "Gullón",
+   "tier": 3
+  },
+  {
+   "answer": "Sumol + Compal",
+   "aliases": [
+    "Compal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tate & Lyle",
+   "tier": 3
+  },
+  {
+   "answer": "Warburtons",
+   "tier": 3
+  },
+  {
+   "answer": "Hovis",
+   "tier": 3
+  },
+  {
+   "answer": "Walkers",
+   "tier": 3
+  },
+  {
+   "answer": "Jacob's",
+   "tier": 3
+  },
+  {
+   "answer": "Tunnock's",
+   "tier": 3
+  },
+  {
+   "answer": "Baxters",
+   "tier": 3
+  },
+  {
+   "answer": "Quorn",
+   "tier": 3
+  },
+  {
+   "answer": "Bird's",
+   "aliases": [
+    "Bird's Custard"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hartley's",
+   "tier": 3
+  },
+  {
+   "answer": "Britvic",
+   "tier": 3
+  },
+  {
+   "answer": "Innocent",
+   "aliases": [
+    "Innocent Drinks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pukka",
+   "tier": 3
+  },
+  {
+   "answer": "Tyrrells",
+   "tier": 3
+  },
+  {
+   "answer": "Greggs",
+   "tier": 3
+  },
+  {
+   "answer": "Thorntons",
+   "tier": 3
+  },
+  {
+   "answer": "Rowntree's",
+   "aliases": [
+    "Rowntree"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fry's",
+   "aliases": [
+    "J. S. Fry & Sons"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Terry's",
+   "tier": 3
+  },
+  {
+   "answer": "Bassett's",
+   "tier": 3
+  },
+  {
+   "answer": "Mackintosh's",
+   "aliases": [
+    "Mackintosh"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Huntley & Palmers",
+   "tier": 3
+  },
+  {
+   "answer": "Peek Freans",
+   "tier": 3
+  },
+  {
+   "answer": "Crosse & Blackwell",
+   "tier": 3
+  },
+  {
+   "answer": "Lea & Perrins",
+   "tier": 3
+  },
+  {
+   "answer": "HP Sauce",
+   "tier": 3
+  },
+  {
+   "answer": "Colman's",
+   "tier": 3
+  },
+  {
+   "answer": "Hellmann's",
+   "tier": 3
+  },
+  {
+   "answer": "Knorr",
+   "tier": 3
+  },
+  {
+   "answer": "Ben & Jerry's",
+   "tier": 3
+  },
+  {
+   "answer": "Wall's",
+   "tier": 3
+  },
+  {
+   "answer": "Häagen-Dazs",
+   "tier": 3
+  },
+  {
+   "answer": "Baskin-Robbins",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Bell",
+   "tier": 3
+  },
+  {
+   "answer": "Breyers",
+   "tier": 3
+  },
+  {
+   "answer": "Dreyer's",
+   "aliases": [
+    "Edy's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tillamook",
+   "tier": 3
+  },
+  {
+   "answer": "Land O'Lakes",
+   "tier": 3
+  },
+  {
+   "answer": "Dean Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Borden",
+   "tier": 3
+  },
+  {
+   "answer": "Oscar Mayer",
+   "tier": 3
+  },
+  {
+   "answer": "Smithfield",
+   "tier": 3
+  },
+  {
+   "answer": "Perdue",
+   "tier": 3
+  },
+  {
+   "answer": "Pilgrim's Pride",
+   "aliases": [
+    "Pilgrim's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sanderson Farms",
+   "tier": 3
+  },
+  {
+   "answer": "Jimmy Dean",
+   "tier": 3
+  },
+  {
+   "answer": "Hillshire",
+   "aliases": [
+    "Hillshire Brands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nathan's Famous",
+   "aliases": [
+    "Nathan's"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hebrew National",
+   "tier": 3
+  },
+  {
+   "answer": "Nabisco",
+   "tier": 3
+  },
+  {
+   "answer": "Keebler",
+   "tier": 3
+  },
+  {
+   "answer": "Pepperidge Farm",
+   "tier": 3
+  },
+  {
+   "answer": "Sunshine Biscuits",
+   "tier": 3
+  },
+  {
+   "answer": "Little Debbie",
+   "aliases": [
+    "McKee Foods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hostess",
+   "aliases": [
+    "Hostess Brands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Entenmann's",
+   "tier": 3
+  },
+  {
+   "answer": "Flowers Foods",
+   "tier": 3
+  },
+  {
+   "answer": "Utz",
+   "aliases": [
+    "Utz Brands"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Snyder's-Lance",
+   "aliases": [
+    "Snyder's of Hanover"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herr's",
+   "tier": 3
+  },
+  {
+   "answer": "Wise",
+   "tier": 3
+  },
+  {
+   "answer": "Planters",
+   "tier": 3
+  },
+  {
+   "answer": "Blue Diamond",
+   "tier": 3
+  },
+  {
+   "answer": "Wonderful Company",
+   "aliases": [
+    "Wonderful Pistachios",
+    "POM Wonderful"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sun-Maid",
+   "tier": 3
+  },
+  {
+   "answer": "Welch's",
+   "tier": 3
+  },
+  {
+   "answer": "Mott's",
+   "tier": 3
+  },
+  {
+   "answer": "Minute Maid",
+   "tier": 3
+  },
+  {
+   "answer": "Snapple",
+   "tier": 3
+  },
+  {
+   "answer": "Arizona",
+   "aliases": [
+    "AriZona Beverages"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Celestial Seasonings",
+   "tier": 3
+  },
+  {
+   "answer": "Folgers",
+   "tier": 3
+  },
+  {
+   "answer": "Maxwell House",
+   "tier": 3
+  },
+  {
+   "answer": "Peet's",
+   "aliases": [
+    "Peet's Coffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "JDE Peet's",
+   "aliases": [
+    "Jacobs Douwe Egberts",
+    "Douwe Egberts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tchibo",
+   "tier": 3
+  },
+  {
+   "answer": "Melitta",
+   "tier": 3
+  },
+  {
+   "answer": "Segafredo",
+   "tier": 3
+  },
+  {
+   "answer": "Kimbo",
+   "tier": 3
+  },
+  {
+   "answer": "Vittoria",
+   "aliases": [
+    "Vittoria Coffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Timms",
+   "tier": 3
+  },
+  {
+   "answer": "Grinders",
+   "aliases": [
+    "Grinders Coffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Campos",
+   "aliases": [
+    "Campos Coffee"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bushells",
+   "tier": 3
+  },
+  {
+   "answer": "Dilmah",
+   "tier": 3
+  },
+  {
+   "answer": "T2",
+   "aliases": [
+    "T2 Tea"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Madura Tea",
+   "aliases": [
+    "Madura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nerada",
+   "tier": 3
+  },
+  {
+   "answer": "James Stedman",
+   "aliases": [
+    "Stedman-Henderson"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Plaistowe",
+   "aliases": [
+    "Plaistowe & Co"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Swallow & Ariell",
+   "tier": 6,
+   "lore": "Founded in Melbourne in 1854, Swallow & Ariell baked hard ship's biscuits for sailors and gold rush travellers, and later many sweet biscuits."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Woolworths",
+   "aliases": [
+    "Coles",
+    "Aldi"
+   ],
+   "reason": "those are supermarkets that sell food, not companies that mainly make it"
+  },
+  {
+   "answer": "McDonald's",
+   "aliases": [
+    "KFC",
+    "Subway"
+   ],
+   "reason": "fast food restaurants, not food manufacturers"
+  }
+ ],
+ "section": "Brands"
+}

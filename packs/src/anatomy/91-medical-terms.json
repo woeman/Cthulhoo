@@ -1,0 +1,1826 @@
+{
+ "id": "anatomy-medical-terms",
+ "text": "Name a medical word or term.",
+ "category": "science",
+ "flavor": "The ship's doctor wrote it all down in a careful hand. The ink ran, but a few of the long words survived.",
+ "rules": "Any real word doctors and nurses use about illness, the body or treatment, from everyday words like fever to long Latin and Greek ones.",
+ "answers": [
+  {
+   "answer": "Diagnosis",
+   "aliases": [
+    "Diagnose",
+    "Diagnosed",
+    "Diagnosys",
+    "Diagnoses"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Symptom",
+   "aliases": [
+    "Symptoms",
+    "Simptom",
+    "Symptons"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prescription",
+   "aliases": [
+    "Script",
+    "Prescribe",
+    "Perscription",
+    "Prescriptions"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fever",
+   "aliases": [
+    "Temperature",
+    "High temperature",
+    "Feaver"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Infection",
+   "aliases": [
+    "Infections",
+    "Infected",
+    "Infektion"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Vaccine",
+   "aliases": [
+    "Vaccination",
+    "Vaccinate",
+    "Immunisation",
+    "Immunization",
+    "Jab",
+    "Shot",
+    "Vacine"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antibiotics",
+   "aliases": [
+    "Antibiotic",
+    "Antibiodics"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blood pressure",
+   "aliases": [
+    "BP",
+    "High blood pressure",
+    "Hypertension",
+    "Low blood pressure"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Pulse",
+   "aliases": [
+    "Heart rate",
+    "Heartbeat",
+    "Pluse"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Surgery",
+   "aliases": [
+    "Operation",
+    "Surgical",
+    "Surgury"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Prognosis",
+   "tier": 2
+  },
+  {
+   "answer": "Chronic",
+   "aliases": [
+    "Acute"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benign",
+   "aliases": [
+    "Malignant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inflammation",
+   "aliases": [
+    "Inflamed",
+    "Swelling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Allergy",
+   "aliases": [
+    "Allergies",
+    "Allergic",
+    "Allergic reaction",
+    "Anaphylaxis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anaesthetic",
+   "aliases": [
+    "Anesthetic",
+    "Anaesthesia",
+    "Anesthesia",
+    "General anaesthetic",
+    "Local anaesthetic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Painkiller",
+   "aliases": [
+    "Painkillers",
+    "Analgesic",
+    "Analgesics"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dose",
+   "aliases": [
+    "Dosage",
+    "Overdose"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Side effect",
+   "aliases": [
+    "Side effects"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Placebo",
+   "aliases": [
+    "Placebo effect"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Contagious",
+   "aliases": [
+    "Infectious",
+    "Catching"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Epidemic",
+   "aliases": [
+    "Pandemic",
+    "Outbreak",
+    "Endemic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Virus",
+   "aliases": [
+    "Viral",
+    "Viruses"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bacteria",
+   "aliases": [
+    "Bacterial",
+    "Germs",
+    "Germ"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Immune system",
+   "aliases": [
+    "Immunity",
+    "Immune"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Antibodies",
+   "aliases": [
+    "Antibody",
+    "Antigen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "White blood cells",
+   "aliases": [
+    "Red blood cells",
+    "Platelets",
+    "Plasma"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fracture",
+   "aliases": [
+    "Broken bone",
+    "Break"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sprain",
+   "aliases": [
+    "Strain"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Concussion",
+   "tier": 2
+  },
+  {
+   "answer": "Bruise",
+   "aliases": [
+    "Bruising",
+    "Contusion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wound",
+   "aliases": [
+    "Laceration",
+    "Cut",
+    "Graze",
+    "Abrasion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stitches",
+   "aliases": [
+    "Sutures"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bandage",
+   "aliases": [
+    "Dressing",
+    "Plaster",
+    "Band-aid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cast",
+   "aliases": [
+    "Plaster cast",
+    "Splint",
+    "Sling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "X-ray",
+   "aliases": [
+    "X-rays",
+    "Radiograph"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "MRI",
+   "aliases": [
+    "Magnetic resonance imaging",
+    "CT scan",
+    "CAT scan",
+    "Ultrasound",
+    "Scan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Blood test",
+   "aliases": [
+    "Blood tests",
+    "Bloods"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biopsy",
+   "tier": 2
+  },
+  {
+   "answer": "Stethoscope",
+   "tier": 2
+  },
+  {
+   "answer": "Thermometer",
+   "tier": 2
+  },
+  {
+   "answer": "Syringe",
+   "aliases": [
+    "Needle",
+    "Injection",
+    "Injections"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "IV",
+   "aliases": [
+    "Drip",
+    "Intravenous"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oxygen mask",
+   "aliases": [
+    "Oxygen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Defibrillator",
+   "aliases": [
+    "Defib",
+    "AED"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "CPR",
+   "aliases": [
+    "Resuscitation",
+    "Cardiopulmonary resuscitation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "First aid",
+   "tier": 2
+  },
+  {
+   "answer": "Emergency",
+   "aliases": [
+    "Emergency department",
+    "ED",
+    "Emergency room",
+    "ER",
+    "A&E",
+    "Casualty"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "ICU",
+   "aliases": [
+    "Intensive care",
+    "Intensive care unit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ward",
+   "aliases": [
+    "Hospital ward"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Outpatient",
+   "aliases": [
+    "Inpatient",
+    "Patient",
+    "Patients"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Referral",
+   "aliases": [
+    "Specialist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "GP",
+   "aliases": [
+    "General practitioner",
+    "Doctor",
+    "Doctors"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nurse",
+   "aliases": [
+    "Nurses",
+    "Midwife"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paramedic",
+   "aliases": [
+    "Paramedics",
+    "Ambulance"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pharmacist",
+   "aliases": [
+    "Pharmacy",
+    "Chemist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tablet",
+   "aliases": [
+    "Tablets",
+    "Pill",
+    "Pills",
+    "Capsule",
+    "Capsules"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Syrup",
+   "aliases": [
+    "Cough syrup",
+    "Cough mixture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cream",
+   "aliases": [
+    "Ointment",
+    "Lotion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inhaler",
+   "aliases": [
+    "Puffer",
+    "Ventolin",
+    "Asthma puffer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insulin",
+   "tier": 2
+  },
+  {
+   "answer": "Paracetamol",
+   "aliases": [
+    "Ibuprofen",
+    "Aspirin",
+    "Panadol",
+    "Nurofen"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Asthma",
+   "tier": 2
+  },
+  {
+   "answer": "Diabetes",
+   "aliases": [
+    "Diabetic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cancer",
+   "aliases": [
+    "Tumour",
+    "Tumor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Heart attack",
+   "aliases": [
+    "Cardiac arrest",
+    "Stroke"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pneumonia",
+   "aliases": [
+    "Bronchitis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flu",
+   "aliases": [
+    "Influenza",
+    "Cold",
+    "Common cold"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rash",
+   "aliases": [
+    "Hives",
+    "Itch",
+    "Itchy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nausea",
+   "aliases": [
+    "Vomiting",
+    "Vomit",
+    "Spew"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Diarrhoea",
+   "aliases": [
+    "Diarrhea",
+    "Constipation"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dehydration",
+   "aliases": [
+    "Dehydrated"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Headache",
+   "aliases": [
+    "Migraine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sore throat",
+   "aliases": [
+    "Tonsillitis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dizziness",
+   "aliases": [
+    "Dizzy",
+    "Vertigo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fatigue",
+   "aliases": [
+    "Tired"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cough",
+   "aliases": [
+    "Coughing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sneeze",
+   "aliases": [
+    "Sneezing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pain",
+   "aliases": [
+    "Ache",
+    "Sore"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Swollen",
+   "tier": 2
+  },
+  {
+   "answer": "Faint",
+   "aliases": [
+    "Fainting",
+    "Unconscious",
+    "Passed out"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shock",
+   "tier": 2
+  },
+  {
+   "answer": "Bleeding",
+   "aliases": [
+    "Haemorrhage",
+    "Hemorrhage",
+    "Blood loss"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Clot",
+   "aliases": [
+    "Blood clot",
+    "Thrombosis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Transfusion",
+   "aliases": [
+    "Blood transfusion"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Organ donor",
+   "aliases": [
+    "Donor",
+    "Transplant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Recovery",
+   "aliases": [
+    "Rehabilitation",
+    "Rehab",
+    "Physio",
+    "Physiotherapy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Check-up",
+   "aliases": [
+    "Physical"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Healthy",
+   "aliases": [
+    "Health",
+    "Wellbeing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Medicine",
+   "aliases": [
+    "Medication",
+    "Medicines",
+    "Drugs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Remission",
+   "tier": 2
+  },
+  {
+   "answer": "Relapse",
+   "tier": 2
+  },
+  {
+   "answer": "Hereditary",
+   "aliases": [
+    "Genetic",
+    "Inherited"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Congenital",
+   "tier": 2
+  },
+  {
+   "answer": "Anatomy",
+   "aliases": [
+    "Physiology"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pathology",
+   "aliases": [
+    "Pathologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Radiology",
+   "aliases": [
+    "Radiologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cardiology",
+   "aliases": [
+    "Cardiologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paediatrics",
+   "aliases": [
+    "Pediatrics",
+    "Paediatrician",
+    "Pediatrician"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dermatology",
+   "aliases": [
+    "Dermatologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Neurology",
+   "aliases": [
+    "Neurologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Psychiatry",
+   "aliases": [
+    "Psychiatrist",
+    "Psychology",
+    "Psychologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oncology",
+   "aliases": [
+    "Oncologist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orthopaedics",
+   "aliases": [
+    "Orthopedics",
+    "Orthopaedic"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Obstetrics",
+   "aliases": [
+    "Gynaecology",
+    "Gynecology",
+    "Obstetrician"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Aetiology",
+   "aliases": [
+    "Etiology"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pathogen",
+   "aliases": [
+    "Pathogens"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Incubation period",
+   "aliases": [
+    "Incubation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asymptomatic",
+   "tier": 3
+  },
+  {
+   "answer": "Comorbidity",
+   "aliases": [
+    "Comorbidities"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Differential diagnosis",
+   "tier": 3
+  },
+  {
+   "answer": "Triage",
+   "tier": 3
+  },
+  {
+   "answer": "Vital signs",
+   "aliases": [
+    "Vitals",
+    "Obs",
+    "Observations"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Respiratory rate",
+   "aliases": [
+    "Breathing rate"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oxygen saturation",
+   "aliases": [
+    "Sats",
+    "Pulse oximeter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Systolic",
+   "aliases": [
+    "Diastolic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tachycardia",
+   "aliases": [
+    "Bradycardia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arrhythmia",
+   "aliases": [
+    "Atrial fibrillation",
+    "AF"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypotension",
+   "tier": 3
+  },
+  {
+   "answer": "Hypothermia",
+   "aliases": [
+    "Hyperthermia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypoglycaemia",
+   "aliases": [
+    "Hypoglycemia",
+    "Hypo",
+    "Hyperglycaemia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anaemia",
+   "aliases": [
+    "Anemia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oedema",
+   "aliases": [
+    "Edema"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sepsis",
+   "aliases": [
+    "Septicaemia",
+    "Septic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abscess",
+   "aliases": [
+    "Pus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cyst",
+   "aliases": [
+    "Cysts"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lesion",
+   "aliases": [
+    "Lesions"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ulcer",
+   "aliases": [
+    "Ulcers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Necrosis",
+   "aliases": [
+    "Gangrene"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ischaemia",
+   "aliases": [
+    "Ischemia"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Infarction",
+   "aliases": [
+    "Myocardial infarction",
+    "MI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Embolism",
+   "aliases": [
+    "Pulmonary embolism",
+    "Embolus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aneurysm",
+   "tier": 3
+  },
+  {
+   "answer": "Stenosis",
+   "tier": 3
+  },
+  {
+   "answer": "Atherosclerosis",
+   "aliases": [
+    "Arteriosclerosis",
+    "Plaque"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Angina",
+   "tier": 3
+  },
+  {
+   "answer": "Cholesterol",
+   "tier": 3
+  },
+  {
+   "answer": "Metabolism",
+   "aliases": [
+    "Metabolic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hormone",
+   "aliases": [
+    "Hormones",
+    "Endocrine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thyroid",
+   "aliases": [
+    "Hypothyroidism",
+    "Hyperthyroidism"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Autoimmune",
+   "tier": 3
+  },
+  {
+   "answer": "Inflammation markers",
+   "aliases": [
+    "CRP"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Metastasis",
+   "aliases": [
+    "Metastatic",
+    "Spread"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Carcinoma",
+   "aliases": [
+    "Sarcoma",
+    "Lymphoma",
+    "Leukaemia",
+    "Leukemia",
+    "Melanoma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chemotherapy",
+   "aliases": [
+    "Chemo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Radiotherapy",
+   "aliases": [
+    "Radiation therapy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Immunotherapy",
+   "tier": 3
+  },
+  {
+   "answer": "Palliative care",
+   "aliases": [
+    "Palliative"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Prophylaxis",
+   "aliases": [
+    "Prophylactic",
+    "Preventive"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Contraindication",
+   "aliases": [
+    "Contraindicated"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Adverse reaction",
+   "aliases": [
+    "Adverse event"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pharmacology",
+   "tier": 3
+  },
+  {
+   "answer": "Generic drug",
+   "aliases": [
+    "Generic",
+    "Brand name"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Over the counter",
+   "aliases": [
+    "OTC"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intramuscular",
+   "aliases": [
+    "IM",
+    "Subcutaneous",
+    "Oral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Topical",
+   "tier": 3
+  },
+  {
+   "answer": "Sedation",
+   "aliases": [
+    "Sedative",
+    "Sedated"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Intubation",
+   "aliases": [
+    "Ventilator",
+    "Life support"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Catheter",
+   "aliases": [
+    "Cannula"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Endoscope",
+   "aliases": [
+    "Endoscopy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Laparoscopy",
+   "aliases": [
+    "Keyhole surgery"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Incision",
+   "tier": 3
+  },
+  {
+   "answer": "Scalpel",
+   "tier": 3
+  },
+  {
+   "answer": "Forceps",
+   "tier": 3
+  },
+  {
+   "answer": "Sterile",
+   "aliases": [
+    "Sterilise",
+    "Sterilize",
+    "Antiseptic",
+    "Disinfectant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hygiene",
+   "aliases": [
+    "Hand hygiene",
+    "Hand washing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Quarantine",
+   "aliases": [
+    "Isolation"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Herd immunity",
+   "tier": 3
+  },
+  {
+   "answer": "Booster",
+   "aliases": [
+    "Booster shot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Epidemiology",
+   "aliases": [
+    "Epidemiologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Clinical trial",
+   "aliases": [
+    "Clinical trials",
+    "Double-blind"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Informed consent",
+   "aliases": [
+    "Consent"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Medical history",
+   "aliases": [
+    "History",
+    "Case notes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bilateral",
+   "aliases": [
+    "Unilateral"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anterior",
+   "aliases": [
+    "Posterior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lateral",
+   "aliases": [
+    "Medial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Proximal",
+   "aliases": [
+    "Distal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Superior",
+   "aliases": [
+    "Inferior"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Supine",
+   "aliases": [
+    "Prone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Abdomen",
+   "aliases": [
+    "Abdominal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thorax",
+   "aliases": [
+    "Thoracic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cranial",
+   "aliases": [
+    "Cranium"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Cardiac",
+   "tier": 3
+  },
+  {
+   "answer": "Pulmonary",
+   "tier": 3
+  },
+  {
+   "answer": "Renal",
+   "tier": 3
+  },
+  {
+   "answer": "Hepatic",
+   "tier": 3
+  },
+  {
+   "answer": "Gastric",
+   "aliases": [
+    "Gastrointestinal",
+    "GI"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neural",
+   "aliases": [
+    "Nervous system"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Musculoskeletal",
+   "tier": 3
+  },
+  {
+   "answer": "Cardiovascular",
+   "tier": 3
+  },
+  {
+   "answer": "Respiratory",
+   "tier": 3
+  },
+  {
+   "answer": "Dermal",
+   "aliases": [
+    "Epidermis",
+    "Dermis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hypertrophy",
+   "aliases": [
+    "Atrophy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benign tumour",
+   "tier": 3
+  },
+  {
+   "answer": "Malaise",
+   "tier": 3
+  },
+  {
+   "answer": "Lethargy",
+   "tier": 3
+  },
+  {
+   "answer": "Syncope",
+   "tier": 3
+  },
+  {
+   "answer": "Dyspnoea",
+   "aliases": [
+    "Dyspnea",
+    "Shortness of breath"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dysphagia",
+   "tier": 3
+  },
+  {
+   "answer": "Haematoma",
+   "aliases": [
+    "Hematoma"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Haemoglobin",
+   "aliases": [
+    "Hemoglobin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Erythrocyte",
+   "aliases": [
+    "Leucocyte",
+    "Leukocyte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neutrophil",
+   "aliases": [
+    "Lymphocyte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pyrexia",
+   "aliases": [
+    "Febrile"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Idiopathic",
+   "tier": 3
+  },
+  {
+   "answer": "Iatrogenic",
+   "tier": 3
+  },
+  {
+   "answer": "Nosocomial",
+   "aliases": [
+    "Hospital-acquired"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Zoonosis",
+   "aliases": [
+    "Zoonotic"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vector",
+   "aliases": [
+    "Vector-borne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mutation",
+   "aliases": [
+    "Variant"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Genome",
+   "aliases": [
+    "DNA"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antiviral",
+   "aliases": [
+    "Antivirals"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Antifungal",
+   "tier": 3
+  },
+  {
+   "answer": "Antihistamine",
+   "aliases": [
+    "Antihistamines"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Steroid",
+   "aliases": [
+    "Steroids",
+    "Corticosteroid",
+    "Cortisone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Diuretic",
+   "tier": 3
+  },
+  {
+   "answer": "Beta blocker",
+   "aliases": [
+    "Beta blockers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Anticoagulant",
+   "aliases": [
+    "Blood thinner",
+    "Warfarin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Statin",
+   "aliases": [
+    "Statins"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Opioid",
+   "aliases": [
+    "Opioids",
+    "Morphine",
+    "Codeine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Epinephrine",
+   "aliases": [
+    "Adrenaline",
+    "EpiPen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Saline",
+   "tier": 3
+  },
+  {
+   "answer": "Electrolytes",
+   "tier": 3
+  },
+  {
+   "answer": "ECG",
+   "aliases": [
+    "EKG",
+    "Electrocardiogram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "EEG",
+   "aliases": [
+    "Electroencephalogram"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Spirometry",
+   "aliases": [
+    "Peak flow"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Urinalysis",
+   "aliases": [
+    "Urine test"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pap smear",
+   "aliases": [
+    "Cervical screening"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mammogram",
+   "tier": 3
+  },
+  {
+   "answer": "Colonoscopy",
+   "tier": 3
+  },
+  {
+   "answer": "Hippocratic Oath",
+   "aliases": [
+    "Hippocrates"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bedside manner",
+   "tier": 3
+  },
+  {
+   "answer": "Second opinion",
+   "tier": 3
+  },
+  {
+   "answer": "Locum",
+   "tier": 3
+  },
+  {
+   "answer": "Registrar",
+   "aliases": [
+    "Resident",
+    "Intern"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Consultant",
+   "tier": 3
+  },
+  {
+   "answer": "Anaesthetist",
+   "aliases": [
+    "Anesthesiologist"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Surgeon",
+   "tier": 3
+  },
+  {
+   "answer": "Medicare",
+   "aliases": [
+    "Bulk billing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "PBS",
+   "aliases": [
+    "Pharmaceutical Benefits Scheme"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Borborygmi",
+   "aliases": [
+    "Borborygmus",
+    "Tummy rumbling"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Singultus",
+   "aliases": [
+    "Hiccups"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sternutation",
+   "tier": 4
+  },
+  {
+   "answer": "Rhinorrhoea",
+   "aliases": [
+    "Rhinorrhea",
+    "Runny nose"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Epistaxis",
+   "aliases": [
+    "Nosebleed"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pruritus",
+   "tier": 4
+  },
+  {
+   "answer": "Cephalgia",
+   "tier": 4
+  },
+  {
+   "answer": "Myalgia",
+   "aliases": [
+    "Arthralgia"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Emesis",
+   "tier": 4
+  },
+  {
+   "answer": "Pyrosis",
+   "aliases": [
+    "Heartburn"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Halitosis",
+   "aliases": [
+    "Bad breath"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hyperhidrosis",
+   "tier": 4
+  },
+  {
+   "answer": "Xerostomia",
+   "aliases": [
+    "Dry mouth"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Tinnitus",
+   "tier": 4
+  },
+  {
+   "answer": "Paraesthesia",
+   "aliases": [
+    "Paresthesia",
+    "Pins and needles"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Erythema",
+   "tier": 4
+  },
+  {
+   "answer": "Petechiae",
+   "tier": 4
+  },
+  {
+   "answer": "Cyanosis",
+   "tier": 4
+  },
+  {
+   "answer": "Jaundice",
+   "aliases": [
+    "Icterus"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Diaphoresis",
+   "tier": 4
+  },
+  {
+   "answer": "Sphenopalatine ganglioneuralgia",
+   "aliases": [
+    "Brain freeze",
+    "Ice-cream headache"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Defervescence",
+   "tier": 6,
+   "lore": "The moment a fever breaks and the body temperature falls back to normal, often with a burst of sweating."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Abracadabra",
+   "aliases": [
+    "Potion"
+   ],
+   "reason": "Sounds like a cure, but that is magic, not medicine."
+  }
+ ],
+ "section": "Health"
+}

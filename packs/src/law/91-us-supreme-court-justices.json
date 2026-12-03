@@ -1,0 +1,837 @@
+{
+ "id": "law-us-supreme-court-justices",
+ "text": "Name a Justice of the US Supreme Court, past or present.",
+ "category": "history",
+ "flavor": "Nine black robes, and a tenth hanging in a flooded cloakroom. The deep hears every appeal and grants none.",
+ "rules": "Anyone who has served on the Supreme Court of the United States, as Chief Justice or Associate Justice, by surname or full name.",
+ "answers": [
+  {
+   "answer": "Ruth Bader Ginsburg",
+   "aliases": [
+    "RBG",
+    "Ginsburg",
+    "Ruth Ginsburg",
+    "Notorious RBG",
+    "Ruth Bader Ginsberg",
+    "Ginsberg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "John Roberts",
+   "aliases": [
+    "Roberts",
+    "John G. Roberts",
+    "Chief Justice Roberts"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Clarence Thomas",
+   "aliases": [
+    "Clarance Thomas"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sonia Sotomayor",
+   "aliases": [
+    "Sotomayor",
+    "Sonya Sotomayor",
+    "Sonia Sotomayer"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Amy Coney Barrett",
+   "aliases": [
+    "Barrett",
+    "Amy Barrett",
+    "Amy Coney Barret"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Brett Kavanaugh",
+   "aliases": [
+    "Kavanaugh",
+    "Brett Kavanagh",
+    "Brett Cavanaugh"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Neil Gorsuch",
+   "aliases": [
+    "Gorsuch",
+    "Neil Gorsich"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Ketanji Brown Jackson",
+   "aliases": [
+    "Ketanji Jackson",
+    "KBJ"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Elena Kagan",
+   "aliases": [
+    "Kagan",
+    "Elena Kagen"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Samuel Alito",
+   "aliases": [
+    "Alito",
+    "Sam Alito",
+    "Samuel Alitto"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Antonin Scalia",
+   "aliases": [
+    "Scalia",
+    "Nino Scalia",
+    "Antonin Scallia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Sandra Day O'Connor",
+   "aliases": [
+    "O'Connor",
+    "Sandra O'Connor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thurgood Marshall",
+   "aliases": [
+    "Thurgood",
+    "Thurgood Marshal"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Marshall",
+   "aliases": [
+    "Chief Justice Marshall"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anthony Kennedy",
+   "aliases": [
+    "Kennedy",
+    "Tony Kennedy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stephen Breyer",
+   "aliases": [
+    "Breyer",
+    "Steven Breyer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "David Souter",
+   "aliases": [
+    "Souter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Paul Stevens",
+   "aliases": [
+    "Stevens",
+    "JP Stevens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earl Warren",
+   "aliases": [
+    "Warren"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Rehnquist",
+   "aliases": [
+    "Rehnquist",
+    "William Renquist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warren Burger",
+   "aliases": [
+    "Burger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Oliver Wendell Holmes",
+   "aliases": [
+    "Oliver Wendell Holmes Jr",
+    "Holmes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Louis Brandeis",
+   "aliases": [
+    "Brandeis"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William Howard Taft",
+   "aliases": [
+    "Taft"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Jay",
+   "aliases": [
+    "Jay"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roger Taney",
+   "aliases": [
+    "Taney"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Harry Blackmun",
+   "aliases": [
+    "Blackmun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William J. Brennan",
+   "aliases": [
+    "William Brennan",
+    "Brennan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Benjamin Cardozo",
+   "aliases": [
+    "Cardozo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Felix Frankfurter",
+   "aliases": [
+    "Frankfurter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hugo Black",
+   "aliases": [
+    "Black"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "William O. Douglas",
+   "aliases": [
+    "William Douglas",
+    "Douglas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lewis Powell",
+   "aliases": [
+    "Powell"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Byron White",
+   "aliases": [
+    "Whizzer White"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Potter Stewart",
+   "aliases": [
+    "Stewart"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charles Evans Hughes",
+   "aliases": [
+    "Hughes",
+    "Charles Hughes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salmon P. Chase",
+   "aliases": [
+    "Salmon Chase"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "John Marshall Harlan",
+   "aliases": [
+    "John Marshall Harlan II",
+    "John Marshall Harlan I",
+    "Harlan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abe Fortas",
+   "aliases": [
+    "Fortas"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Arthur Goldberg",
+   "aliases": [
+    "Goldberg"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harlan F. Stone",
+   "aliases": [
+    "Harlan Stone"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fred Vinson",
+   "aliases": [
+    "Vinson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert H. Jackson",
+   "aliases": [
+    "Robert Jackson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Story",
+   "aliases": [
+    "Story"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward Douglass White",
+   "aliases": [
+    "Edward White"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Melville Fuller",
+   "aliases": [
+    "Fuller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Morrison Waite",
+   "aliases": [
+    "Waite"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oliver Ellsworth",
+   "aliases": [
+    "Ellsworth"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tom C. Clark",
+   "aliases": [
+    "Tom Clark"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Charles Evans Whittaker",
+   "aliases": [
+    "Charles Whittaker",
+    "Whittaker"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Harold Burton",
+   "aliases": [
+    "Burton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sherman Minton",
+   "aliases": [
+    "Minton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Reed",
+   "aliases": [
+    "Reed"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frank Murphy",
+   "aliases": [
+    "Murphy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wiley Rutledge",
+   "aliases": [
+    "Wiley Rutledge Jr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James F. Byrnes",
+   "aliases": [
+    "James Byrnes",
+    "Byrnes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Owen Roberts",
+   "tier": 3
+  },
+  {
+   "answer": "George Sutherland",
+   "aliases": [
+    "Sutherland"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pierce Butler",
+   "aliases": [
+    "Butler"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Edward Terry Sanford",
+   "aliases": [
+    "Edward Sanford",
+    "Sanford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Clark McReynolds",
+   "aliases": [
+    "James McReynolds",
+    "McReynolds"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Willis Van Devanter",
+   "aliases": [
+    "Van Devanter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mahlon Pitney",
+   "aliases": [
+    "Pitney"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Hessin Clarke",
+   "aliases": [
+    "John Clarke"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph Rucker Lamar",
+   "aliases": [
+    "Joseph Lamar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lucius Quintus Cincinnatus Lamar",
+   "aliases": [
+    "Lucius Lamar",
+    "L. Q. C. Lamar"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William R. Day",
+   "aliases": [
+    "William Day"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Henry Moody",
+   "aliases": [
+    "William Moody"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horace Lurton",
+   "aliases": [
+    "Lurton"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rufus Peckham",
+   "aliases": [
+    "Peckham"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph McKenna",
+   "aliases": [
+    "McKenna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Josiah Brewer",
+   "aliases": [
+    "David Brewer",
+    "Brewer"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Billings Brown",
+   "aliases": [
+    "Henry Brown"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "George Shiras",
+   "aliases": [
+    "Shiras"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Howell Edmunds Jackson",
+   "aliases": [
+    "Howell Jackson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Horace Gray",
+   "aliases": [
+    "Gray"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Blatchford",
+   "aliases": [
+    "Blatchford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stanley Matthews",
+   "tier": 3
+  },
+  {
+   "answer": "William Burnham Woods",
+   "aliases": [
+    "William Woods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joseph P. Bradley",
+   "aliases": [
+    "Joseph Bradley",
+    "Bradley"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ward Hunt",
+   "aliases": [
+    "Hunt"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Strong",
+   "aliases": [
+    "Strong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Stephen Johnson Field",
+   "aliases": [
+    "Stephen Field",
+    "Field"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "David Davis",
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Freeman Miller",
+   "aliases": [
+    "Samuel Miller"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Noah Haynes Swayne",
+   "aliases": [
+    "Noah Swayne",
+    "Swayne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Archibald Campbell",
+   "aliases": [
+    "John Campbell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Benjamin Robbins Curtis",
+   "aliases": [
+    "Benjamin Curtis"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Robert Cooper Grier",
+   "aliases": [
+    "Robert Grier",
+    "Grier"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Levi Woodbury",
+   "aliases": [
+    "Woodbury"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Nelson",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Vivian Daniel",
+   "aliases": [
+    "Peter Daniel"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John McKinley",
+   "tier": 3
+  },
+  {
+   "answer": "John Catron",
+   "aliases": [
+    "Catron"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Philip P. Barbour",
+   "aliases": [
+    "Philip Barbour"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Henry Baldwin",
+   "tier": 3
+  },
+  {
+   "answer": "James Moore Wayne",
+   "aliases": [
+    "James Wayne"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John McLean",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Trimble",
+   "aliases": [
+    "Trimble"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smith Thompson",
+   "tier": 3
+  },
+  {
+   "answer": "Gabriel Duvall",
+   "aliases": [
+    "Duvall"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Todd",
+   "tier": 3
+  },
+  {
+   "answer": "Henry Brockholst Livingston",
+   "aliases": [
+    "Brockholst Livingston"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "Alfred Moore",
+   "tier": 3
+  },
+  {
+   "answer": "Bushrod Washington",
+   "tier": 3
+  },
+  {
+   "answer": "Samuel Chase",
+   "tier": 3
+  },
+  {
+   "answer": "William Paterson",
+   "aliases": [
+    "Paterson"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Iredell",
+   "aliases": [
+    "Iredell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "James Wilson",
+   "tier": 3
+  },
+  {
+   "answer": "John Blair",
+   "aliases": [
+    "John Blair Jr"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "William Cushing",
+   "aliases": [
+    "Cushing"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thomas Johnson",
+   "tier": 3
+  },
+  {
+   "answer": "Nathan Clifford",
+   "aliases": [
+    "Clifford"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "John Rutledge",
+   "tier": 6,
+   "lore": "Served briefly as Chief Justice in 1795 on a temporary appointment, until the Senate voted him down, the first Supreme Court nominee it rejected."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Merrick Garland",
+   "aliases": [
+    "Robert Bork",
+    "Harriet Miers"
+   ],
+   "reason": "A nominee who never made it onto the Court."
+  },
+  {
+   "answer": "Judge Judy",
+   "aliases": [
+    "Atticus Finch",
+    "Judge Dredd"
+   ],
+   "reason": "A judge from the screen or a book, not from the real Court."
+  },
+  {
+   "answer": "Chief Justice",
+   "aliases": [
+    "Justice",
+    "Judge",
+    "Supreme Court"
+   ],
+   "reason": "The title, not the person. Which Justice?"
+  }
+ ],
+ "section": "Government"
+}

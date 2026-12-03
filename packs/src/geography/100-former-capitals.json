@@ -1,0 +1,933 @@
+{
+ "id": "geography-former-capitals",
+ "text": "Name a city that used to be a capital.",
+ "category": "history",
+ "flavor": "Crowns move on and palaces empty. The old seats of power are quiet now, like everything down here.",
+ "rules": "Any real city that was once the capital of a country, kingdom or empire but no longer is.",
+ "answers": [
+  {
+   "answer": "Melbourne",
+   "aliases": [
+    "Melborne",
+    "Melbun",
+    "Melbs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Kyoto",
+   "aliases": [
+    "Heian-kyō",
+    "Kioto"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Rio de Janeiro",
+   "aliases": [
+    "Rio",
+    "Rio de Janero",
+    "Rio de Janiero"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Istanbul",
+   "aliases": [
+    "Constantinople",
+    "Byzantium",
+    "Istambul",
+    "Constantinopel"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Philadelphia",
+   "aliases": [
+    "Philly",
+    "Philedelphia",
+    "Philadelfia"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "New York",
+   "aliases": [
+    "New York City",
+    "NYC",
+    "New York Ciry"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Bonn",
+   "tier": 1
+  },
+  {
+   "answer": "St Petersburg",
+   "aliases": [
+    "Petrograd",
+    "Leningrad",
+    "St Petersberg"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Calcutta",
+   "aliases": [
+    "Kolkata",
+    "Kalkutta",
+    "Culcutta"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Karachi",
+   "aliases": [
+    "Karachie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lagos",
+   "tier": 2
+  },
+  {
+   "answer": "Almaty",
+   "aliases": [
+    "Alma-Ata",
+    "Almaty City"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Yangon",
+   "aliases": [
+    "Rangoon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nara",
+   "aliases": [
+    "Heijō-kyō"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Xi'an",
+   "aliases": [
+    "Chang'an"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanjing",
+   "aliases": [
+    "Nanking",
+    "Nanjin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Luoyang",
+   "tier": 2
+  },
+  {
+   "answer": "Kaifeng",
+   "tier": 2
+  },
+  {
+   "answer": "Hangzhou",
+   "aliases": [
+    "Hangchow",
+    "Lin'an"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turin",
+   "aliases": [
+    "Torino"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florence",
+   "aliases": [
+    "Firenze"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kraków",
+   "aliases": [
+    "Cracow",
+    "Krakau"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toledo",
+   "tier": 2
+  },
+  {
+   "answer": "Valladolid",
+   "tier": 2
+  },
+  {
+   "answer": "Winchester",
+   "tier": 2
+  },
+  {
+   "answer": "Turku",
+   "aliases": [
+    "Åbo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kaunas",
+   "tier": 2
+  },
+  {
+   "answer": "Auckland",
+   "aliases": [
+    "Aukland"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Kingston",
+   "tier": 2
+  },
+  {
+   "answer": "Montreal",
+   "tier": 2
+  },
+  {
+   "answer": "Quebec City",
+   "aliases": [
+    "Quebec"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Toronto",
+   "aliases": [
+    "York"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alexandria",
+   "aliases": [
+    "Alexandra"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Memphis",
+   "tier": 2
+  },
+  {
+   "answer": "Thebes",
+   "aliases": [
+    "Luxor",
+    "Waset"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Babylon",
+   "aliases": [
+    "Babylonia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Persepolis",
+   "tier": 2
+  },
+  {
+   "answer": "Isfahan",
+   "aliases": [
+    "Esfahan",
+    "Ispahan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Agra",
+   "tier": 2
+  },
+  {
+   "answer": "Hue",
+   "tier": 2
+  },
+  {
+   "answer": "Ayutthaya",
+   "aliases": [
+    "Ayuthaya",
+    "Ayudhya"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mandalay",
+   "tier": 2
+  },
+  {
+   "answer": "Kandy",
+   "tier": 2
+  },
+  {
+   "answer": "Cusco",
+   "aliases": [
+    "Cuzco",
+    "Qosqo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Salvador",
+   "aliases": [
+    "Salvador da Bahia",
+    "Bahia"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Abidjan",
+   "tier": 2
+  },
+  {
+   "answer": "Dar es Salaam",
+   "aliases": [
+    "Dar"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Quezon City",
+   "aliases": [
+    "Quezon"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coimbra",
+   "tier": 2
+  },
+  {
+   "answer": "Aachen",
+   "aliases": [
+    "Aix-la-Chapelle"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ravenna",
+   "tier": 2
+  },
+  {
+   "answer": "Karakorum",
+   "aliases": [
+    "Kharkhorum",
+    "Qaraqorum"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tenochtitlan",
+   "tier": 2
+  },
+  {
+   "answer": "Annapolis",
+   "tier": 3
+  },
+  {
+   "answer": "Trenton",
+   "tier": 3
+  },
+  {
+   "answer": "Princeton",
+   "tier": 3
+  },
+  {
+   "answer": "Baltimore",
+   "tier": 3
+  },
+  {
+   "answer": "Lancaster",
+   "tier": 3
+  },
+  {
+   "answer": "York Pennsylvania",
+   "tier": 3
+  },
+  {
+   "answer": "Okiato",
+   "aliases": [
+    "Old Russell",
+    "Russell"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fujiwara-kyō",
+   "aliases": [
+    "Fujiwara"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nagaoka-kyō",
+   "aliases": [
+    "Nagaoka"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Asuka",
+   "tier": 3
+  },
+  {
+   "answer": "Kamakura",
+   "tier": 3
+  },
+  {
+   "answer": "Anyang",
+   "aliases": [
+    "Yin",
+    "Yinxu"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chongqing",
+   "aliases": [
+    "Chungking"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Shenyang",
+   "aliases": [
+    "Mukden"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kaesong",
+   "aliases": [
+    "Gaeseong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gyeongju",
+   "aliases": [
+    "Kyongju"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Busan",
+   "aliases": [
+    "Pusan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hoa Lu",
+   "tier": 3
+  },
+  {
+   "answer": "Sukhothai",
+   "tier": 3
+  },
+  {
+   "answer": "Thonburi",
+   "tier": 3
+  },
+  {
+   "answer": "Bagan",
+   "aliases": [
+    "Pagan"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Amarapura",
+   "tier": 3
+  },
+  {
+   "answer": "Inwa",
+   "aliases": [
+    "Ava"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Malolos",
+   "tier": 3
+  },
+  {
+   "answer": "Yogyakarta",
+   "aliases": [
+    "Jogja",
+    "Jogjakarta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bursa",
+   "tier": 3
+  },
+  {
+   "answer": "Edirne",
+   "aliases": [
+    "Adrianople"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Vladimir",
+   "tier": 3
+  },
+  {
+   "answer": "Kharkiv",
+   "aliases": [
+    "Kharkov"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Guimarães",
+   "tier": 3
+  },
+  {
+   "answer": "Gniezno",
+   "tier": 3
+  },
+  {
+   "answer": "Płock",
+   "tier": 3
+  },
+  {
+   "answer": "Perth Scotland",
+   "tier": 3
+  },
+  {
+   "answer": "Scone",
+   "tier": 3
+  },
+  {
+   "answer": "Dunfermline",
+   "tier": 3
+  },
+  {
+   "answer": "Stirling",
+   "tier": 3
+  },
+  {
+   "answer": "Kilkenny",
+   "tier": 3
+  },
+  {
+   "answer": "Trondheim",
+   "aliases": [
+    "Nidaros"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bergen",
+   "tier": 3
+  },
+  {
+   "answer": "Sigtuna",
+   "tier": 3
+  },
+  {
+   "answer": "Uppsala",
+   "tier": 3
+  },
+  {
+   "answer": "Roskilde",
+   "tier": 3
+  },
+  {
+   "answer": "Esztergom",
+   "tier": 3
+  },
+  {
+   "answer": "Székesfehérvár",
+   "tier": 3
+  },
+  {
+   "answer": "Bratislava",
+   "aliases": [
+    "Pressburg",
+    "Pozsony"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Kragujevac",
+   "tier": 3
+  },
+  {
+   "answer": "Nafplio",
+   "aliases": [
+    "Nauplia",
+    "Nafplion"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Aegina",
+   "tier": 3
+  },
+  {
+   "answer": "Veliko Tarnovo",
+   "aliases": [
+    "Tarnovo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pliska",
+   "tier": 3
+  },
+  {
+   "answer": "Preslav",
+   "tier": 3
+  },
+  {
+   "answer": "Iași",
+   "aliases": [
+    "Jassy"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trakai",
+   "tier": 3
+  },
+  {
+   "answer": "Kernavė",
+   "tier": 3
+  },
+  {
+   "answer": "Amarna",
+   "aliases": [
+    "Akhetaten",
+    "Tell el-Amarna"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fustat",
+   "tier": 3
+  },
+  {
+   "answer": "Tabriz",
+   "tier": 3
+  },
+  {
+   "answer": "Qazvin",
+   "tier": 3
+  },
+  {
+   "answer": "Shiraz",
+   "tier": 3
+  },
+  {
+   "answer": "Pasargadae",
+   "tier": 3
+  },
+  {
+   "answer": "Susa",
+   "tier": 3
+  },
+  {
+   "answer": "Nineveh",
+   "tier": 3
+  },
+  {
+   "answer": "Ashur",
+   "aliases": [
+    "Assur"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Samarra",
+   "tier": 3
+  },
+  {
+   "answer": "Ctesiphon",
+   "tier": 3
+  },
+  {
+   "answer": "Fatehpur Sikri",
+   "tier": 3
+  },
+  {
+   "answer": "Anuradhapura",
+   "tier": 3
+  },
+  {
+   "answer": "Polonnaruwa",
+   "tier": 3
+  },
+  {
+   "answer": "Kandahar",
+   "tier": 3
+  },
+  {
+   "answer": "Zomba",
+   "tier": 3
+  },
+  {
+   "answer": "Entebbe",
+   "tier": 3
+  },
+  {
+   "answer": "Grand-Bassam",
+   "tier": 3
+  },
+  {
+   "answer": "Bingerville",
+   "tier": 3
+  },
+  {
+   "answer": "Belize City",
+   "tier": 3
+  },
+  {
+   "answer": "Comayagua",
+   "tier": 3
+  },
+  {
+   "answer": "León",
+   "tier": 3
+  },
+  {
+   "answer": "Cartago",
+   "tier": 3
+  },
+  {
+   "answer": "Antigua Guatemala",
+   "aliases": [
+    "Antigua"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bujumbura",
+   "tier": 3
+  },
+  {
+   "answer": "Zanzibar",
+   "aliases": [
+    "Stone Town"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Luang Prabang",
+   "tier": 3
+  },
+  {
+   "answer": "Angkor",
+   "aliases": [
+    "Yasodharapura"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Oudong",
+   "aliases": [
+    "Udong"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Milan",
+   "aliases": [
+    "Mediolanum",
+    "Milano"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trier",
+   "aliases": [
+    "Augusta Treverorum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nicomedia",
+   "aliases": [
+    "İzmit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pella",
+   "tier": 3
+  },
+  {
+   "answer": "Aksum",
+   "aliases": [
+    "Axum"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Gondar",
+   "aliases": [
+    "Gonder"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Marrakesh",
+   "aliases": [
+    "Marrakech"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fez",
+   "aliases": [
+    "Fès"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Meknes",
+   "tier": 3
+  },
+  {
+   "answer": "Kairouan",
+   "tier": 3
+  },
+  {
+   "answer": "Kumasi",
+   "tier": 3
+  },
+  {
+   "answer": "Mbanza Kongo",
+   "tier": 3
+  },
+  {
+   "answer": "Shimla",
+   "aliases": [
+    "Simla"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rawalpindi",
+   "tier": 4
+  },
+  {
+   "answer": "Benghazi",
+   "tier": 4
+  },
+  {
+   "answer": "Moulmein",
+   "aliases": [
+    "Mawlamyine"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pegu",
+   "aliases": [
+    "Bago"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pinya",
+   "tier": 4
+  },
+  {
+   "answer": "Thanjavur",
+   "aliases": [
+    "Tanjore"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vijayanagara",
+   "aliases": [
+    "Hampi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pataliputra",
+   "tier": 4
+  },
+  {
+   "answer": "Kannauj",
+   "aliases": [
+    "Kanauj"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Akkad",
+   "tier": 5
+  },
+  {
+   "answer": "Hattusa",
+   "aliases": [
+    "Hattusha"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Nimrud",
+   "aliases": [
+    "Kalhu"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dur-Sharrukin",
+   "aliases": [
+    "Khorsabad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mafeking",
+   "aliases": [
+    "Mahikeng",
+    "Mafikeng"
+   ],
+   "tier": 6,
+   "lore": "It was the capital of the Bechuanaland Protectorate, now Botswana, even though the town lay outside that territory, in South Africa."
+  }
+ ],
+ "traps": [
+  {
+   "answer": "Canberra",
+   "aliases": [
+    "Washington",
+    "London",
+    "Paris"
+   ],
+   "reason": "Still a capital today."
+  }
+ ],
+ "section": "Landforms and places"
+}
