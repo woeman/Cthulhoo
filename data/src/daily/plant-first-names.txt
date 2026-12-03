@@ -1,0 +1,131 @@
+id: plant-first-names
+text: Name a first name that is also a plant or flower.
+category: language
+flavor: In the drowned garden, the stones are carved with names. Each one is also something that once grew there.
+rules: Any first name in real use that is also the name of a plant, flower, tree, herb or spice.
+---
+1 Rose | Rosie | Rosa | Roses
+1 Lily | Lilly | Lili | Lillie | Lilies
+1 Daisy | Daisey | Daysie
+1 Poppy | Poppie
+1 Jasmine | Jasmin | Jazmin | Jazmine | Yasmin | Yasmine | Jessamine
+1 Violet | Violette | Violett
+1 Ivy | Ivey | Ivie
+1 Holly | Hollie | Holley
+1 Iris | Irys
+1 Willow | Willo
+2 Hazel | Hazle
+2 Heather | Hether
+2 Olive | Olivia | Oliv :: Olivia comes from the olive tree too.
+2 Laurel | Lauren | Laura | Lorelle :: Laura and Lauren come from laurel, the bay tree.
+2 Fern | Ferne
+2 Flora :: The Latin word for flowers and the Roman goddess of them.
+2 Erica | Erika :: Erica is the scientific name for heather.
+2 Ash | Ashley | Ashe
+2 Rowan | Rowen
+2 Basil | Basel
+2 Sage | Saige
+2 Juniper
+2 Magnolia
+2 Dahlia | Dalia | Dhalia
+2 Marigold
+2 Primrose | Prim
+2 Lavender | Lavendar
+2 Camellia | Camelia | Kamelia
+2 Azalea | Azaleah
+2 Peony | Peoni | Paeony
+2 Clover | Clova
+2 Myrtle | Mertle
+2 Cherry
+2 Blossom | Blossum
+2 Briar | Brier | Bryar
+2 Bryony | Briony
+2 Aspen
+2 Cedar | Ceder
+2 Oak | Oakley
+2 Linden | Lindon
+2 Alder
+2 Forest | Forrest
+2 Lotus
+2 Lilac | Lilak
+2 Petal
+2 Saffron | Safron
+2 Pepper
+2 Ginger | Ginja
+2 Rosemary | Rosmary | Rosemarie
+2 Bay
+2 Acacia
+2 Kowhai :: A golden-flowered New Zealand tree, also a Māori girls' name.
+2 Daphne :: The shrub is named after the nymph who became a laurel tree.
+2 Hyacinth | Hyacinthe | Jacinta | Jacinda :: Jacinta and Jacinda come from hyacinth.
+2 Zinnia | Zinia
+2 Calla | Calla lily
+2 Amaryllis | Amarylis
+2 Melissa :: Melissa is lemon balm, from the Greek for honeybee.
+2 Susan | Susanna | Susannah | Suzanne | Shoshana :: From the Hebrew word for lily.
+2 Linnea | Linnaea :: The twinflower, named after Carl Linnaeus.
+2 Senna
+2 Indigo
+3 Heath | Heathcliff
+3 Sorrel | Sorel
+3 Tansy | Tansey
+3 Lobelia
+3 Bluebell
+3 Viola :: Violas are little pansies, and Viola is a heroine in Shakespeare's Twelfth Night.
+3 Pansy
+3 Petunia
+3 Delphine | Delphinium
+3 Jonquil
+3 Leilani :: Hawaiian for heavenly flower.
+3 Kale
+3 Moss
+3 Reed
+3 Rush
+3 Valerian | Valerie :: Valerian is a herb; Valerie shares the Latin root.
+3 Zahra | Zahrah :: Arabic for flower or blossom.
+3 Hana | Hanako :: Japanese for flower.
+3 Sakura :: Japanese for cherry blossom.
+3 Ayame :: Japanese for iris.
+3 Yuri :: Japanese for lily, and also a Russian boy's name.
+3 Momo :: Japanese for peach.
+3 Kiku :: Japanese for chrysanthemum.
+3 Lan :: Chinese and Vietnamese for orchid.
+3 Mei :: Chinese for plum blossom.
+3 Lian | Lien :: Chinese and Vietnamese for lotus.
+3 Padma :: Sanskrit for lotus.
+3 Kamala :: Sanskrit for lotus.
+3 Pankaj :: Hindi for lotus, a boy's name.
+3 Neeraj :: Another Hindi lotus name.
+3 Kusum :: Sanskrit for flower.
+3 Malati | Malti :: A jasmine in Sanskrit.
+3 Chameli :: Hindi for jasmine.
+3 Gul | Gulnara | Gulshan :: Persian for rose or flower.
+3 Nasrin | Nesrin :: Persian for wild rose.
+3 Narges | Nargis | Nergis :: Persian for narcissus.
+3 Rhoda :: From the Greek word for rose.
+3 Rhodanthe :: Means rose flower; also an Aussie everlasting daisy.
+3 Anthea :: From the Greek for flowery.
+3 Chloe :: Greek for a green shoot.
+3 Phyllis :: From the Greek for foliage.
+3 Fleur :: French for flower.
+3 Liliana | Lilian | Lillian
+3 Jessamy :: An old form of jasmine.
+3 Ilana :: Hebrew for tree.
+3 Oren :: Hebrew for pine tree.
+3 Tamar :: Hebrew for date palm.
+3 Alon :: Hebrew for oak tree.
+3 Vered :: Hebrew for rose.
+3 Kalina :: Slavic for the guelder rose.
+3 Ruža | Ruza :: Slavic for rose.
+3 Lilja | Liljana :: Lily in Nordic and Slavic languages.
+3 Ffion :: Welsh for foxglove.
+3 Briallen :: Welsh for primrose.
+3 Rhosyn :: Welsh for rose.
+4 Amaranth
+4 Celandine
+4 Euphrasia
+4 Clementine
+2~ Marguerite | Margaret | Margot :: Margaret means pearl, but a marguerite is a daisy in French, so we'll allow it.
+6 Eirlys :: A Welsh girls' name meaning snowdrop, from eira, snow, and llys, plant. It first became popular in Wales in the 1900s.
+x Tree | Plant | Bush :: That is just the word for a plant. Name a person's name.
+x Grass | Weed | Cactus | Carrot | Potato :: A plant, but not really a first name.

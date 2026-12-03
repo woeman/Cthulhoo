@@ -42,7 +42,7 @@ easy: plant-parts, polar-animals, potato-dishes, rice-dishes, rodents, scary-wor
 easy: soft-drink-brands, sportswear-brands, supermarkets, superstitions, tech-companies, tennis-terms, vampires
 easy: vitamins, witches, yoga-poses
 hard: chinese-dynasties, eponymous-diseases, game-theory-games, hyperinflation, opec-members, eucalypts
-hard: cattle-breeds, sheep-breeds, chicken-breeds, polynesian-gods, trade-routes, unethical-experiments
+hard: cattle-breeds, sheep-breeds, chicken-breeds, trade-routes, unethical-experiments
 hard: economic-policies, shakespeare-coined-words, yiddish-loanwords, shipping-ports, telescopes
 hard: famous-diamonds, old-currencies, famous-canals, lovecraft-mythos
 
@@ -78,7 +78,7 @@ easy: animals-with-shells, baking-ingredients, black-and-white-animals, famous-a
 easy: frozen-foods, household-appliances, hobbies, made-of-glass, made-of-wood, party-games
 easy: movie-monsters, minecraft-things, things-with-strings, things-with-teeth, words-for-big
 easy: words-for-said, words-for-walk, words-for-friend, sour-foods, foods-on-a-stick, restaurant-jobs
-hard: african-myth, ancient-greek-cities, archaeological-finds, asteroids-and-dwarf-planets
+hard: ancient-greek-cities, archaeological-finds, asteroids-and-dwarf-planets
 hard: called-the-great, capes-and-headlands, famous-engineers, glaciers, insurance-companies
 hard: mining-companies, native-american-nations, nordic-cities, pharma-companies, roman-place-names
 hard: russian-rulers, shipping-companies, telecom-companies, un-agencies, us-first-ladies, tricksters
@@ -91,8 +91,17 @@ easy: nationalities, studio-ghibli, video-game-villains, famous-ships, world-cui
 hard: us-supreme-court-justices, australian-governors-general, australian-electorates, us-federal-agencies
 hard: founding-fathers, french-presidents, nz-prime-ministers, canadian-prime-ministers, things-from-ancient-persia
 hard: things-from-mesopotamia, things-from-the-ottoman-empire, diseases-named-after-places, surgical-operations
-hard: aztec-and-maya-gods, gulfs, old-city-names, former-capitals, swiss-companies, dutch-companies
+hard: gulfs, old-city-names, former-capitals, swiss-companies, dutch-companies
 hard: f1-circuits, tractor-brands, national-team-nicknames
+
+# more daily questions, batch 7, 3 Dec 2026
+easy: stews, fried-foods, spicy-foods, cheesy-foods, wrapped-foods, bags, coats-and-jackets, pants-and-shorts
+easy: types-of-homes, herd-animals, words-for-angry, words-for-good, words-for-sad, words-for-eat
+easy: words-for-delicious, dangerous-jobs, dream-jobs, sesame-street-characters, fictional-dinosaurs
+easy: fictional-fish, fictional-ghosts, fictional-teachers, famous-catchphrases, fictional-families
+easy: things-from-the-1950s, keyboard-keys, aesops-fables, fictional-kings-and-queens
+hard: canberra-suburbs, hobart-suburbs, scottish-monarchs, french-monarchs, famous-archaeologists
+hard: electronic-components, currency-subunits, trade-unions, mlb-teams, nfl-teams, chinese-loanwords
 
 # ---------------------------------------------------------------- class packs
 easy: anatomy-bones, anatomy-specialties

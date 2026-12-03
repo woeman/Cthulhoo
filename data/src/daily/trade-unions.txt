@@ -1,0 +1,183 @@
+id: trade-unions
+text: Name a trade union or union federation.
+category: history
+flavor: On the wharf of the drowned port, old union banners still sway in the current, stitched in faded gold.
+rules: Any real trade union, labour union or national union federation, past or present, by full name or initials.
+---
+1 ACTU | Australian Council of Trade Unions | Australian Council of Trade Union
+1 AWU | Australian Workers' Union | Australian Workers Union
+1 CFMEU | Construction, Forestry, Maritime, Mining and Energy Union | CFMMEU | Construction union | Construction Forestry Mining and Energy Union
+1 Teamsters | International Brotherhood of Teamsters | Teamster | The Teamsters | Teamsters Union
+1 AFL-CIO | American Federation of Labor | Congress of Industrial Organizations | AFL CIO | AFL | CIO
+1 Solidarity | Solidarność | Solidarnosc | Polish Solidarity
+1 TUC | Trades Union Congress | Trade Union Congress
+1 Unite | Unite the Union
+1 Unison
+1 Nurses' union | ANMF | Australian Nursing and Midwifery Federation | Nurses union | NSWNMA | NSW Nurses and Midwives' Association
+1 Teachers' union | AEU | Australian Education Union | Teachers Federation | NSW Teachers Federation | IEU | Independent Education Union
+2 MUA | Maritime Union of Australia | Wharfies union | Waterside Workers' Federation | WWF
+2 ETU | Electrical Trades Union | Electrical Trades Union of Australia
+2 TWU | Transport Workers' Union | Transport Workers Union
+2 SDA | Shop, Distributive and Allied Employees' Association | Shoppies | Shop assistants union | Retail union
+2 RAFFWU | Retail and Fast Food Workers Union
+2 UWU | United Workers Union | United Voice | Liquor, Hospitality and Miscellaneous Union | LHMU | National Union of Workers | NUW
+2 HSU | Health Services Union
+2 CPSU | Community and Public Sector Union
+2 ASU | Australian Services Union
+2 NTEU | National Tertiary Education Union
+2 AMWU | Australian Manufacturing Workers' Union | Manufacturing Workers Union | Metal Workers Union | AMWU union
+2 RTBU | Rail, Tram and Bus Union | Rail Tram and Bus Union
+2 MEAA | Media, Entertainment and Arts Alliance | Actors' Equity | Australian Journalists' Association
+2 Police Association | Police Federation of Australia | Police union
+2 Australian Medical Association | AMA :: The AMA is a professional body that also bargains for doctors, so the deep lets it count.
+2 Professionals Australia | APESMA
+2 Firefighters union | United Firefighters Union | UFU
+2 Australian Salaried Medical Officers' Federation | ASMOF
+2 Builders Labourers Federation | BLF | Builders Labourers' Federation | Green bans union
+2 Miners' Federation | Australian Coal and Shale Employees' Federation | Miners Federation
+2 Amalgamated Society of Engineers | ASE
+2 CTU | New Zealand Council of Trade Unions | NZCTU
+2 E tū | E tu | Etu union
+2 PSA | Public Service Association | NZ Public Service Association
+2 NZNO | New Zealand Nurses Organisation
+2 GMB | General, Municipal, Boilermakers
+2 RMT | National Union of Rail, Maritime and Transport Workers
+2 NUM | National Union of Mineworkers | Miners' union | Mineworkers union
+2+ NEU / National Education Union / NUT / National Union of Teachers | NASUWT
+2 Royal College of Nursing | RCN
+2 BMA | British Medical Association :: Strictly a professional body, but it acts as the doctors' union, so it counts.
+2 Usdaw | USDAW | Union of Shop, Distributive and Allied Workers
+2 CWU | Communication Workers Union
+2 FBU | Fire Brigades Union
+2 ASLEF | Associated Society of Locomotive Engineers and Firemen
+2 PCS | Public and Commercial Services Union
+2 Equity | British Equity
+2 Musicians' Union | MU | Musicians Union
+2 NUJ | National Union of Journalists
+2 Transport and General Workers' Union | TGWU | T&G
+2 UAW | United Auto Workers | United Automobile Workers
+2 SEIU | Service Employees International Union
+2 AFT | American Federation of Teachers
+2 NEA | National Education Association
+2 AFSCME | American Federation of State, County and Municipal Employees
+2 United Steelworkers | USW | Steelworkers union
+2 United Mine Workers | UMWA | United Mine Workers of America
+2 United Farm Workers | UFW | Cesar Chavez's union
+2 Screen Actors Guild | SAG | SAG-AFTRA | AFTRA
+2 Writers Guild of America | WGA | Writers Guild | Writers' Guild
+2 Directors Guild of America | DGA | Directors Guild
+2+ ILWU / International Longshore and Warehouse Union | ILA / International Longshoremen's Association / Longshoremen's union
+2 Industrial Workers of the World | IWW | Wobblies | Wobbly
+2 Knights of Labor | Noble and Holy Order of the Knights of Labor
+2+ Air Line Pilots Association / ALPA / Pilots union | AIPA / Australian and International Pilots Association
+2+ National Basketball Players Association / NBPA | AFL Players Association / AFLPA | Rugby League Players Association / RLPA
+2 American Federation of Musicians | AFM
+2 Canadian Labour Congress | CLC
+2 Unifor | CAW | Canadian Auto Workers
+2 CUPE | Canadian Union of Public Employees
+2 COSATU | Congress of South African Trade Unions
+2 NUMSA | National Union of Metalworkers of South Africa
+2 CGT | Confédération générale du travail | Confederation generale du travail | General Confederation of Labour
+2 CFDT | Confédération française démocratique du travail | French Democratic Confederation of Labour
+2 Force Ouvrière | Force Ouvriere | FO
+2 DGB | Deutscher Gewerkschaftsbund | German Trade Union Confederation
+2 IG Metall | IG Metal | IGMetall
+2 ver.di | Verdi | Vereinte Dienstleistungsgewerkschaft
+2+ CGIL / Italian General Confederation of Labour | CISL | UIL
+2+ UGT / Unión General de Trabajadores / Union General de Trabajadores | CCOO / Comisiones Obreras
+2 LO | Landsorganisationen | Swedish Trade Union Confederation | Norwegian Confederation of Trade Unions | Danish LO
+2 ITUC | International Trade Union Confederation
+2 Histadrut | General Federation of Labour in Israel
+2 SIPTU | Services, Industrial, Professional and Technical Union | ITGWU | Irish Transport and General Workers' Union
+2 Irish Congress of Trade Unions | ICTU
+2+ Rengo / Japanese Trade Union Confederation | Zenroren
+2+ KCTU / Korean Confederation of Trade Unions | FKTU
+2 All-China Federation of Trade Unions | ACFTU
+2+ CUT / Central Única dos Trabalhadores / Central Unica dos Trabalhadores | Força Sindical / Forca Sindical
+2 Kenya COTU | Central Organization of Trade Unions Kenya | COTU
+3 Grand National Consolidated Trades Union | GNCTU
+3~ Tolpuddle Martyrs | Tolpuddle :: The Dorset farm workers transported in 1834 for forming a union. Not a union name, but the deep honours them.
+3 Seamen's Union of Australia | Seamen's Union | SUA
+3 Federated Ironworkers' Association | FIA | Ironworkers union
+3 Australian Railways Union | ARU
+3 Federated Clerks Union | FCU | Clerks union
+3 Postal Workers Union | Australian Postal and Telecommunications Union | APTU
+3 Australian Federated Union of Locomotive Enginemen | AFULE | Locomotive Enginemen
+3 Plumbers Union | Plumbing Trades Employees Union | PTEU
+3 Australian Timber Workers Union | Timber Workers Union | FFTS
+3 Textile, Clothing and Footwear Union | TCFUA
+3 Finance Sector Union | FSU | Bank employees union
+3 Australian Meat Industry Employees Union | AMIEU | Meatworkers union
+3 Mining and Energy Union | MEU
+3 Hospital Employees Federation | HEF
+3+ Victorian Trades Hall Council / Trades Hall | Unions NSW / Labor Council of NSW | Queensland Council of Unions | Unions WA | SA Unions | Unions Tasmania | Unions ACT | Unions NT
+3+ Typographical Association | National Graphical Association / NGA | SOGAT
+3 Amalgamated Engineering Union | AEU UK | AEEU | Amicus
+3 Union of Construction, Allied Trades and Technicians | UCATT
+3 Educational Institute of Scotland | EIS
+3 Prison Officers Association | POA
+3 Police Federation of England and Wales | Police Federation
+3 British Airline Pilots Association | BALPA
+3 Professional Footballers' Association | PFA
+3 Bakers, Food and Allied Workers Union | BFAWU | Bakers union
+3+ International Ladies' Garment Workers' Union / ILGWU / Garment Workers Union | Amalgamated Clothing Workers
+3 Brotherhood of Sleeping Car Porters | Sleeping Car Porters | Pullman porters union
+3 Western Federation of Miners | WFM
+3 Communications Workers of America | CWA
+3 International Brotherhood of Electrical Workers | IBEW
+3 United Brotherhood of Carpenters | Carpenters union | UBC
+3 Laborers' International Union | LiUNA | LIUNA
+3 Hotel Employees and Restaurant Employees | HERE | UNITE HERE | Unite Here
+3 National Nurses United | NNU
+3+ MLBPA / Major League Baseball Players Association | NFLPA / NFL Players Association | NHLPA / NHL Players' Association
+3 IATSE | International Alliance of Theatrical Stage Employees
+3 American Federation of Government Employees | AFGE
+3+ NALC / National Association of Letter Carriers | APWU / American Postal Workers Union
+3 PATCO | Professional Air Traffic Controllers Organization
+3+ CSN / Confédération des syndicats nationaux | FTQ
+3 Unia | Swiss Unia | Syndicat Unia
+3 FNV | Federatie Nederlandse Vakbeweging | Dutch FNV
+3 ÖGB | OGB | Austrian Trade Union Federation
+3+ ABVV / FGTB | ACV / CSC
+3+ SAK / Central Organisation of Finnish Trade Unions | Akava | STTK
+3 ASÍ | ASI | Icelandic Confederation of Labour
+3+ Kommunal | IF Metall | Unionen | TCO | Saco
+3 Fellesforbundet | Norwegian United Federation of Trade Unions
+3 3F | United Federation of Danish Workers
+3+ GSEE / Greek General Confederation of Labour | ADEDY
+3+ DİSK / DISK | Türk-İş / Turk-Is | Hak-İş / Hak-Is
+3 Federation of Independent Trade Unions of Russia | FNPR
+3 CTM | Confederation of Mexican Workers | Confederación de Trabajadores de México
+3 Central de Trabajadores de la Argentina | CTA
+3+ INTUC | AITUC | CITU | Bharatiya Mazdoor Sangh / BMS | Hind Mazdoor Sabha / HMS
+3 Self-Employed Women's Association | SEWA
+3+ Trade Union Congress of the Philippines / TUCP | Kilusang Mayo Uno / KMU
+3 Malaysian Trades Union Congress | MTUC
+3 National Trades Union Congress | NTUC
+3+ Hong Kong Federation of Trade Unions / HKFTU | Hong Kong Confederation of Trade Unions / HKCTU
+3+ Nigeria Labour Congress / NLC | Trade Union Congress of Nigeria
+3 Ghana Trades Union Congress | Ghana TUC
+3+ Zambia Congress of Trade Unions | Zimbabwe Congress of Trade Unions
+3+ Fiji Trades Union Congress / FTUC | PNG Trade Union Congress
+3 World Federation of Trade Unions | WFTU
+3 International Transport Workers' Federation | ITF
+3+ Public Services International / PSI | Education International
+3+ IndustriALL / IndustriALL Global Union | UNI Global Union
+6 Operative Stonemasons' Society | Stonemasons union | Stonemasons :: On 21 April 1856 Melbourne's stonemasons downed tools and marched to Parliament, winning one of the world's first eight-hour working days.
+4 Amalgamated Society of Railway Servants | ASRS
+4+ National Union of Dock Labourers | Dockers' Union / Dock, Wharf, Riverside and General Labourers' Union
+4 Gasworkers union | National Union of Gasworkers and General Labourers
+4 Union of Women Matchmakers | Matchmakers' Union
+4 National Federation of Women Workers | NFWW
+4 Women's Trade Union League | WTUL
+4 Australian Labour Federation | ALF
+4 Victorian Allied Health Professionals Association | VAHPA
+4 Australian Writers' Guild | AWG
+4 Australian Society of Authors | ASA
+4 Australian Theatrical and Amusement Employees Association | ATAEA
+4 Australian Insurance Employees Union | AIEU
+4 Vehicle Builders Employees' Federation | VBEF
+4 Printing and Kindred Industries Union | PKIU
+4 Boilermakers' Society | Boilermakers union
+x Labor Party | Labour Party | ALP | Greens :: A political party, not a union, even if unions helped found it.
+x Fair Work Commission | Fair Work | Fair Work Ombudsman :: That is the umpire, not a union.

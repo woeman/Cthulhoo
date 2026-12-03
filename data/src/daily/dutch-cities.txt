@@ -1,0 +1,270 @@
+id: dutch-cities
+text: Name a city, town or village in the Netherlands.
+category: geography
+flavor: A whole country held back from the sea by dykes and stubbornness. The sea is patient. It remembers.
+rules: Any city, town or village in the European Netherlands, in English or Dutch spelling.
+---
+1 Amsterdam | Amsterdamn | Amsterdan | Amsterdamm
+1 Rotterdam | Roterdam | Rotterdamn | Rotterdamm
+1 The Hague | Den Haag | 's-Gravenhage | Hague | Den Hague | The Haag
+1 Utrecht | Utrect | Utrekt | Utretch
+1 Eindhoven | Eindhovan | Eindhofen
+1 Groningen | Groninggen | Groningan
+1 Maastricht | Maastrict | Mastricht | Maastrick
+1 Haarlem | Harlem
+1 Leiden | Leyden | Lieden
+1 Delft
+2 Tilburg | Tilberg
+2 Breda | Brida
+2 Nijmegen | Nimegen | Nijmegan | Nymegen | Nimwegen
+2 Arnhem | Arnham | Arnhemm
+2 Apeldoorn | Apeldorn
+2 Zwolle | Zwole
+2 Enschede | Enschedé | Enschade
+2 Almere | Almeer
+2 Amersfoort | Amersfort
+2 's-Hertogenbosch | Den Bosch | Hertogenbosch | Bois-le-Duc
+2 Dordrecht | Dordt | Dort | Dordrect
+2 Zaandam | Zaanstad | Zandam
+2 Hilversum | Hilversom
+2 Alkmaar | Alkmar
+2 Gouda | Gowda | Houda
+2 Edam | Eedam
+2 Volendam | Vollendam
+2 Marken
+2 Kinderdijk | Kinderdyk | Kinderdike
+2 Lisse
+2 Schiedam
+2 Vlaardingen
+2 Gorinchem | Gorkum
+2 Deventer
+2 Zutphen
+2 Venlo
+2 Roermond
+2 Heerlen
+2 Sittard
+2 Leeuwarden | Ljouwert | Leewarden
+2 Sneek | Snits
+2 Harlingen
+2 Den Helder | Helder
+2 Hoorn
+2 Enkhuizen
+2 Purmerend
+2 Lelystad | Lelistad
+2 Emmen
+2 Assen
+2 Hoogeveen
+2 Meppel
+2 Kampen
+2 Giethoorn | Giethorn | Gietoorn
+2 Middelburg | Middleburg
+2 Vlissingen | Flushing
+2 Goes
+2 Terneuzen
+2 Bergen op Zoom | Bergen-op-Zoom
+2 Roosendaal
+2 Oss
+2 Helmond
+2 Veldhoven
+2 Ede
+2 Wageningen
+2 Doetinchem
+2 Harderwijk
+2 Hengelo
+2 Almelo
+2 Oldenzaal
+2 Zandvoort | Zandfoort
+2 Scheveningen | Scheveningan
+2 Noordwijk | Noordwyk
+2 Katwijk
+2 Zoetermeer
+2 Alphen aan den Rijn | Alphen
+2 Spijkenisse
+2 Capelle aan den IJssel | Capelle
+2 Nieuwegein
+2 Zeist
+2 Amstelveen | Amstelvein
+2 Hoofddorp | Haarlemmermeer
+2 IJmuiden | Ijmuiden
+2 Beverwijk
+2 Heerhugowaard
+2 Den Burg | Texel
+2 Schiermonnikoog
+3 Bussum
+3 Naarden
+3 Huizen
+3 Laren
+3 Blaricum
+3 Weesp
+3 Muiden
+3 Monnickendam
+3 Broek in Waterland
+3 Medemblik
+3 Schagen
+3 Bergen
+3 Castricum
+3 Heiloo
+3 Uithoorn
+3 Aalsmeer
+3 Hillegom
+3 Sassenheim
+3 Oegstgeest
+3 Voorschoten
+3 Wassenaar
+3 Rijswijk
+3 Voorburg
+3 Leidschendam
+3 Pijnacker
+3 Nootdorp
+3 Naaldwijk
+3 Monster
+3 Maassluis
+3 Hellevoetsluis
+3 Brielle | Den Briel
+3 Rozenburg
+3 Barendrecht
+3 Ridderkerk
+3 Zwijndrecht
+3 Papendrecht
+3 Sliedrecht
+3 Alblasserdam
+3 Krimpen aan den IJssel | Krimpen
+3 Gouderak
+3 Oudewater
+3 Woerden
+3 Montfoort
+3 IJsselstein
+3 Houten
+3 Vianen
+3 Culemborg
+3 Tiel
+3 Leerdam
+3 Zaltbommel
+3 Heusden
+3 Waalwijk
+3 Kaatsheuvel
+3 Oosterhout
+3 Etten-Leur
+3 Zundert
+3 Hulst
+3 Sluis
+3 Zierikzee
+3 Veere
+3 Domburg
+3 Brouwershaven
+3 Yerseke
+3 Tholen
+3 Eersel
+3 Best
+3 Boxtel
+3 Vught
+3 Uden
+3 Veghel
+3 Cuijk
+3 Boxmeer
+3 Gennep
+3 Venray
+3 Weert
+3 Thorn
+3 Valkenburg
+3 Kerkrade
+3 Vaals
+3 Gulpen
+3 Geleen
+3 Brunssum
+3 Groesbeek
+3 Elst
+3 Bemmel
+3 Zevenaar
+3 Winterswijk
+3 Lochem
+3 Borculo
+3 Hattem
+3 Elburg
+3 Nijkerk
+3 Barneveld
+3 Putten
+3 Ermelo
+3 Nunspeet
+3 Epe
+3 Heerde
+3 Dalfsen
+3 Ommen
+3 Hardenberg
+3 Coevorden
+3 Raalte
+3 Rijssen
+3 Holten
+3 Markelo
+3 Delden
+3 Ootmarsum
+3 Denekamp
+3 Urk
+3 Emmeloord
+3 Dronten
+3 Zeewolde
+3 Steenwijk
+3 Blokzijl
+3 Vollenhove
+3 Genemuiden
+3 Staphorst
+3 Drachten
+3 Heerenveen
+3 Joure
+3 Bolsward
+3 Franeker
+3 Dokkum
+3 Workum
+3 Hindeloopen
+3 Stavoren
+3 Sloten
+3 IJlst
+3 Delfzijl
+3 Appingedam
+3 Winschoten
+3 Veendam
+3 Stadskanaal
+3 Hoogezand
+3 Bourtange
+3 Westerbork
+3 Orvelte
+3 Haren
+3 Zuidlaren
+3 Roden
+3 Leek
+3 Oosterwolde
+3 Elspeet
+3 Lemmer
+3 Woudrichem
+3 Heerewaarden
+3 Megen
+3 Ravenstein
+3 Grave
+3 Doesburg
+3 Deil
+3 Buren
+3 Wijk bij Duurstede
+3 Amerongen
+3 Doorn
+3 Driebergen
+3 Soest
+3 Baarn
+3 Bunschoten
+3 Spakenburg
+3 Loosdrecht
+3 Breukelen
+3 Maarssen
+3 De Bilt
+3 Bilthoven
+3 Hoek van Holland
+3 Kijkduin
+4 Den Hoorn
+4 Oudeschild
+4 De Koog
+4 West-Terschelling
+4 Hollum
+4 Nes
+6 Bronkhorst :: Often called the smallest city in the Netherlands: it was granted city rights in 1482 but has only about 150 residents.
+x Brussels | Antwerp | Bruges | Ghent :: Those are in Belgium, next door.
+x Holland :: Holland is a region (two provinces), not a single city.
+x Copenhagen :: That is in Denmark, a different low-lying land.

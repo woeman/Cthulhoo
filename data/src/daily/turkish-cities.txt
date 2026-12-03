@@ -1,0 +1,199 @@
+id: turkish-cities
+text: Name a city or town in Türkiye (Turkey).
+category: geography
+flavor: Where two continents meet across a narrow strait. The water between them is older than either name.
+rules: Any city, town, resort or famous ancient city site in Türkiye, by its modern name or a well-known historic name.
+---
+1 Istanbul | İstanbul | Constantinople | Byzantium | Instanbul | Istambul | Istanbol | Stamboul
+1 Ankara | Angora | Ancara
+1 Izmir | İzmir | Smyrna | Ismir | Izmer
+1 Antalya | Antalia | Antalaya | Adalia
+1 Bodrum | Halicarnassus | Bodrun
+1 Bursa | Brusa | Prusa
+1 Gallipoli | Gelibolu | Galipoli | Gallipolli
+1 Troy | Truva | Ilion | Ilium
+2 Adana | Addana
+2 Konya | Iconium | Konia
+2 Gaziantep | Antep | Aintab | Gazi Antep
+2 Kayseri | Caesarea | Kayseria
+2 Trabzon | Trebizond | Trabzan | Trapezus
+2 Samsun
+2 Mersin | İçel | Icel
+2 Diyarbakır | Diyarbakir | Diyarbekir | Amida
+2 Eskişehir | Eskisehir | Eskishehir
+2 Şanlıurfa | Sanliurfa | Urfa | Edessa
+2 Erzurum | Erzerum
+2 Van
+2 Kars
+2 Malatya | Malatia
+2 Denizli
+2 Pamukkale | Pamukale
+2 Çanakkale | Canakkale | Chanakkale | Chanak
+2 Edirne | Adrianople | Edirneh
+2 Kuşadası | Kusadasi | Kushadasi
+2 Selçuk | Selcuk | Ephesus | Efes
+2 Fethiye | Fetiye | Telmessos
+2 Marmaris | Marmeris
+2 Alanya | Alania
+2 Side
+2 Kemer
+2 Kaş | Kas
+2 Dalyan
+2 Göreme | Goreme
+2 Ürgüp | Urgup
+2 Nevşehir | Nevsehir
+2 Kocaeli | İzmit | Izmit | Nicomedia
+2 Sakarya | Adapazarı | Adapazari
+2 Hatay | Antakya | Antioch
+2 İskenderun | Iskenderun | Alexandretta
+2 Tarsus
+2 Sivas | Sebastea
+2 Tokat
+2 Amasya | Amasia
+2 Sinop | Sinope
+2 Rize
+2 Ordu
+2 Giresun
+2 Zonguldak
+2 Bolu
+2 Kahramanmaraş | Kahramanmaras | Maraş | Maras
+2 Elazığ | Elazig
+2 Batman
+2 Mardin
+2 Erzincan
+2 Ağrı | Agri
+2 Muğla | Mugla
+2 Aydın | Aydin
+2 Manisa | Magnesia
+2 Balıkesir | Balikesir
+2 Tekirdağ | Tekirdag
+2 Afyonkarahisar | Afyon
+2 Kütahya | Kutahya
+2 Isparta
+2 Burdur
+2 Uşak | Usak
+2 Bilecik
+2 Yalova
+2 İznik | Iznik | Nicaea
+2 Çorum | Corum
+2 Yozgat
+2 Kırıkkale | Kirikkale
+2 Kırşehir | Kirsehir
+2 Aksaray
+2 Niğde | Nigde
+2 Karaman
+2 Osmaniye
+2 Adıyaman | Adiyaman
+2 Siirt
+2 Bitlis
+2 Muş | Mus
+2 Hakkari
+2 Şırnak | Sirnak
+2 Bingöl | Bingol
+2 Tunceli | Dersim
+2 Artvin
+2 Ardahan
+2 Iğdır | Igdir
+2 Bayburt
+2 Gümüşhane | Gumushane
+2 Kastamonu
+2 Çankırı | Cankiri
+2 Karabük | Karabuk
+2 Bartın | Bartin
+2 Düzce | Duzce
+2 Kırklareli | Kirklareli
+2 Kilis
+3 Ayvalık | Ayvalik
+3 Çeşme | Cesme
+3 Alaçatı | Alacati
+3 Didim | Didyma
+3 Datça | Datca
+3 Göcek | Gocek
+3 Ölüdeniz | Oludeniz
+3 Kalkan
+3 Olympos | Olimpos
+3 Belek
+3 Manavgat
+3 Serik
+3 Akçakoca | Akcakoca
+3 Amasra
+3 Safranbolu
+3 Beypazarı | Beypazari
+3 Avanos
+3 Uçhisar | Uchisar
+3 Ortahisar
+3 Mustafapaşa | Mustafapasa
+3 Ihlara
+3 Derinkuyu
+3 Kaymaklı | Kaymakli
+3 Hasankeyf
+3 Midyat
+3 Doğubayazıt | Dogubayazit
+3 Ahlat
+3 Tatvan
+3 Ani
+3 Hopa
+3 Sürmene | Surmene
+3 Uzungöl | Uzungol
+3 Bandırma | Bandirma
+3 Gemlik
+3 Mudanya
+3 Bozcaada | Tenedos
+3 Gökçeada | Gokceada | Imbros
+3 Eceabat
+3 Assos | Behramkale
+3 Bergama | Pergamon | Pergamum
+3 Foça | Foca | Phocaea
+3 Tire
+3 Ödemiş | Odemis
+3 Nazilli
+3 Söke | Soke
+3 Milas | Mylasa
+3 Ula
+3 Köyceğiz | Koycegiz
+3 Ortaca
+3 Dalaman
+3 Elmalı | Elmali
+3 Finike
+3 Demre | Myra
+3 Anamur
+3 Silifke | Seleucia
+3 Erdemli
+3 Ceyhan
+3 Kozan
+3 Nizip
+3 Birecik
+3 Harran
+3 Halfeti
+3 Siverek
+3 Viranşehir | Viransehir
+3 Kızıltepe | Kiziltepe
+3 Cizre
+3 Silopi
+3 Nusaybin
+3 Ereğli | Eregli
+3 Akşehir | Aksehir
+3 Beyşehir | Beysehir
+3 Çatalhöyük | Catalhoyuk
+3 Polatlı | Polatli
+3 Gordion
+3 Hattusa | Boğazkale | Bogazkale
+3 Merzifon
+3 Ünye | Unye
+3 Fatsa
+3 Bafra
+3 Çarşamba | Carsamba
+3 Çorlu | Corlu
+3 Lüleburgaz | Luleburgaz
+3 Silivri
+3 Gebze
+3 Kadıköy | Kadikoy | Chalcedon
+3 Üsküdar | Uskudar | Scutari
+3 Beşiktaş | Besiktas
+3 Beyoğlu | Beyoglu | Pera
+3 Sarıyer | Sariyer
+3 Princes' Islands | Adalar | Büyükada | Buyukada
+6 Aphrodisias | Geyre :: An ancient city named after Aphrodite, famous for its marble sculpture school. It sits beside the village of Geyre and is a UNESCO World Heritage Site.
+x Athens | Thessaloniki :: Those are in Greece, across the Aegean.
+x Nicosia | Famagusta | Kyrenia :: Those are on Cyprus, not in Türkiye.
+x Baku | Tbilisi | Yerevan :: Those are capitals of Türkiye's eastern neighbours.

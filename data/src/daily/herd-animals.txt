@@ -1,0 +1,101 @@
+id: herd-animals
+text: Name an animal that lives in herds.
+category: nature
+flavor: Far below, something vast moves in a slow herd across the sea floor, and the ground trembles.
+rules: Any animal that usually lives or moves in a herd of its own kind, wild or farmed. Groups like "deer" count.
+---
+1 Cow | Cows | Cattle | Bull | Bulls | Calf | Calves | Steer | Cow herd
+1 Sheep | Ewe | Ewes | Ram | Rams | Lamb | Lambs | Sheeps | Sheap
+1 Horse | Horses | Pony | Ponies | Mare | Stallion | Foal | Brumby | Brumbies | Mustang | Mustangs | Wild horse | Wild horses
+1 Zebra | Zebras | Zebbra
+1 Elephant | Elephants | African elephant | Asian elephant | Elephent | Elefant
+1 Buffalo | Water buffalo | African buffalo | Cape buffalo | Buffaloes | Buffalos | Bufalo
+1 Bison | American bison | European bison | Wisent | Bisons
+1 Deer | Red deer | Fallow deer | White-tailed deer | Stag | Doe | Does | Dear | Deers
+1 Goat | Goats | Mountain goat | Billy goat | Nanny goat | Kid | Kids
+1 Wildebeest | Gnu | Gnus | Wildebeast | Wildabeest | Wildebeeste
+1 Giraffe | Giraffes | Giraf | Girafe | Jiraffe
+1 Reindeer | Caribou | Raindeer | Rain deer | Carribou
+1 Camel | Camels | Dromedary | Bactrian camel | Camal
+2 Antelope | Antelopes | Antilope | Antelop
+2 Gazelle | Gazelles | Thomson's gazelle | Grant's gazelle | Gazel
+2 Impala | Impalas | Impalla
+2 Springbok | Springboks | Springbuck
+2 Elk | Wapiti | Elks
+2~ Moose :: Moose are mostly loners, but they do gather in groups in winter. Fine.
+2 Yak | Yaks | Yack
+2 Llama | Llamas | Lama | Alpaca | Alpacas | Alpacca
+2 Vicuña | Vicuna | Guanaco | Guanacos
+2 Musk ox | Muskox | Musk oxen | Muskoxen
+2 Pig | Pigs | Hog | Hogs | Wild boar | Boar | Feral pig
+2 Donkey | Donkeys | Ass | Burro | Burros | Wild ass | Onager | Kulan
+2~ Kangaroo | Kangaroos | Roo | Roos | Mob of kangaroos | Red kangaroo | Grey kangaroo | Kangeroo :: A group of kangaroos is called a mob, but they count.
+2 Hippo | Hippopotamus | Hippos | Hippopotamuses | Hippopotami | Hippo herd
+2 Rhino | Rhinos | White rhino | Rhinoceros :: White rhinos gather in small groups called crashes.
+2 Oryx | Gemsbok | Arabian oryx | Scimitar oryx
+2 Eland | Elands | Common eland | Giant eland
+2 Kudu | Greater kudu | Koodoo
+2 Hartebeest | Red hartebeest | Kongoni
+2 Topi | Tsessebe
+2 Waterbuck | Waterbucks
+2 Kob | Uganda kob | Puku
+2 Nyala
+2 Sable antelope | Sable | Roan antelope | Roan
+2 Blackbuck | Blackbucks | Black buck
+2 Chital | Spotted deer | Axis deer
+2 Sambar | Sambar deer | Sambur
+2 Swamp deer | Barasingha
+2 Saiga | Saiga antelope
+2 Pronghorn | Pronghorns | Prong horn
+2 Ibex | Alpine ibex | Nubian ibex | Ibexes
+2 Chamois
+2 Bighorn sheep | Bighorn | Mouflon | Argali | Dall sheep
+2 Tahr | Himalayan tahr
+2 Markhor
+2 Takin
+2 Gaur | Indian bison | Gaurs
+2 Banteng
+2~ Dolphin | Dolphins | Pod of dolphins :: A group of dolphins is called a pod, not a herd, but close enough.
+2 Walrus | Walruses :: Gather in huge herds on the ice.
+2 Seal | Seals | Elephant seal | Fur seal | Harp seal :: Seal groups on land are sometimes called herds.
+2 Sea lion | Sea lions
+2 Manatee | Manatees | Dugong | Dugongs :: A group of dugongs can be called a herd.
+2 Capybara | Capybaras | Capibara
+2 Peccary | Peccaries | Javelina
+2 Ostrich | Ostriches | Ostrich herd :: Ostriches live in groups, sometimes called herds.
+2~ Emu | Emus | Mob of emus :: A mob rather than a herd, but fair dinkum close.
+2 Rhea | Rheas
+3 Przewalski's horse | Takhi | Przewalskis horse
+3 Kiang | Tibetan wild ass
+3 Grevy's zebra | Plains zebra | Mountain zebra | Quagga
+3 Lechwe | Red lechwe
+3 Reedbuck
+3 Bontebok | Blesbok
+3 Gerenuk
+3 Tibetan antelope | Chiru
+3 Goral
+3 Bharal | Blue sheep
+3 Urial
+3 Aoudad | Barbary sheep
+3 Pampas deer
+3 Marsh deer
+3 Sika deer | Sika
+3 Père David's deer | Pere David's deer | Milu
+3 Rusa deer | Rusa | Javan rusa
+3 Hog deer
+3 Thamin | Eld's deer
+3 Gayal | Mithun
+3 Zebu | Brahman cattle | Brahman
+3 Ankole | Ankole-Watusi | Watusi
+3 Highland cattle | Highland cow | Hairy coo
+3 Longhorn | Texas longhorn | Longhorns
+3 Aurochs :: The huge wild ancestor of cattle, extinct since 1627.
+3 Mammoth | Woolly mammoth | Mammoths :: Probably lived in family herds like elephants.
+3 Hadrosaur | Duck-billed dinosaur | Triceratops | Edmontosaurus | Maiasaura :: Fossil bonebeds show many plant-eating dinosaurs lived in herds.
+3 Sauropod | Brachiosaurus | Diplodocus | Apatosaurus | Brontosaurus
+3 Iguanodon
+3 Megaloceros | Irish elk | Giant deer
+6 Hirola :: A rare antelope of Kenya and Somalia with white "spectacles" round its eyes. Only a few hundred remain, living in small herds.
+x Lion | Lions | Wolf | Wolves :: That lives in a pride or a pack, not a herd.
+x Bird | Fish | Bee | Ant :: That lives in a flock, school, hive or colony, not a herd.
+x Cat | Tiger | Leopard | Bear | Koala :: That mostly lives alone.

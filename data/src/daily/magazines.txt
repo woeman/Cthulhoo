@@ -1,0 +1,237 @@
+id: magazines
+text: Name a magazine.
+category: culture
+flavor: A soggy stack sits in a sunken waiting room, every cover curling. The issues stopped arriving long ago.
+rules: Any real magazine, past or present, printed or online, for any audience; newspapers and comics do not count.
+---
+1 Time | Time Magazine | TIME | Time magazine | Tyme
+1 Vogue | Vogue magazine | Vouge | Voge | Teen Vogue
+1 National Geographic | Nat Geo | NatGeo | National Geographic Magazine | National Geographics | Nat Geographic
+1 Rolling Stone | Rolling Stone magazine | Rolling Stones magazine
+1 The Economist | Economist
+1 Cosmopolitan | Cosmo | Cosmopoliton
+1 Woman's Day | Womans Day | Women's Day | Woman's Day magazine
+1 New Idea | The New Idea
+1 Reader's Digest | Readers Digest | Reader's Digest magazine
+1 The New Yorker | New Yorker | The Newyorker
+1 Australian Women's Weekly | Women's Weekly | The Australian Women's Weekly | Womens Weekly | AWW
+2 Forbes | Forbes magazine
+2 Fortune | Fortune magazine
+2 Wired | Wired magazine
+2 Elle | Elle magazine | Ellé
+2 Harper's Bazaar | Harpers Bazaar | Harper's Bazar | Bazaar
+2 Vanity Fair | Vanity Fare
+2 GQ | Gentlemen's Quarterly
+2 Esquire | Esquire magazine
+2 Marie Claire | Marie Clare | Mary Claire
+2 Glamour | Glamour magazine | Glamor
+2 People | People magazine
+2 Newsweek | News Week
+2 Life | Life magazine
+2 Sports Illustrated | SI | Sports Ilustrated
+2 Scientific American | Sci Am
+2 New Scientist | The New Scientist
+2 Popular Mechanics | Pop Mechanics
+2 Popular Science | PopSci | Pop Sci
+2 Smithsonian | Smithsonian magazine
+2 The Atlantic | Atlantic | The Atlantic Monthly
+2 Billboard | Billboard magazine
+2 Variety | Variety magazine
+2 Entertainment Weekly | EW
+2+ TV Week | TV Guide | TV Soap
+2 Who | Who magazine | Who Weekly
+2+ Hello! / Hello / Hello magazine | OK! / OK magazine
+2 Dolly | Dolly magazine
+2 Girlfriend | Girlfriend magazine
+2 Smash Hits | Smash Hits magazine
+2 NME | New Musical Express
+2 Kerrang! | Kerrang
+2 Empire | Empire magazine
+2 Total Film | Total Film magazine
+2 Top Gear | Top Gear magazine
+2 Better Homes and Gardens | Better Homes & Gardens | BHG
+2 Good Housekeeping | Good Housekeeping magazine
+2+ Men's Health / Mens Health | Women's Health / Womens Health
+2 Runner's World | Runners World
+2 Private Eye | Private Eye magazine
+2 The Spectator | Spectator
+2 Mad | Mad magazine | MAD
+2~ The Beano | Beano :: Strictly a comic, but a weekly one sold beside the magazines, so the deep lets it in.
+2 K-Zone | Kzone | K Zone
+2 Total Girl | Total Girl magazine
+2 Mania | Mania magazine
+2 Nintendo Power | Nintendo Magazine
+2 Game Informer | Game Informer magazine
+2 PC Gamer | PC Gamer magazine
+2 Hyper | Hyper magazine
+2 Choice | Choice magazine
+2 The Monthly | Monthly
+2 Gourmet Traveller | Australian Gourmet Traveller | Gourmet Traveler
+2 Delicious | Delicious magazine | delicious.
+2 Donna Hay | Donna Hay magazine
+2 Bon Appétit | Bon Appetit | Bon Apetit
+2 Highlights | Highlights for Children
+2 National Geographic Kids | Nat Geo Kids
+2 Ranger Rick | Ranger Rick magazine
+2 Cosmos | Cosmos magazine
+2 Frankie | Frankie magazine
+2 The Big Issue | Big Issue
+2 Inside Sport | Inside Sport magazine
+2 Wheels | Wheels magazine
+2 Motor | Motor magazine
+2 Car and Driver | Car & Driver
+2 Road & Track | Road and Track
+2 Autocar | Autocar magazine
+2 Psychologies | Psychologies magazine
+2 Prevention | Prevention magazine
+2 Seventeen | Seventeen magazine | 17 magazine
+2 Tatler | Tatler magazine
+2 i-D | iD | i-D magazine
+2 Dazed | Dazed & Confused | Dazed and Confused
+2 The Face | Face magazine
+2 Monocle | Monocle magazine
+2 Wallpaper* | Wallpaper | Wallpaper magazine
+2 Vice | Vice magazine
+2 Jacobin | Jacobin magazine
+2 Mother Jones | Mother Jones magazine
+2 The Nation | Nation
+2 National Review | Nat Review
+2 The New Republic | New Republic | TNR
+2 Harper's Magazine | Harper's | Harpers
+2 The Week | The Week magazine
+2 New Statesman | The New Statesman
+2 Prospect | Prospect magazine
+2 The Bulletin | Bulletin | The Sydney Bulletin
+2 Time Out | Timeout
+3 Interview | Interview magazine
+3 W | W magazine
+3 InStyle | In Style
+3 Allure | Allure magazine
+3 Elle Decor | Elle Décor
+3 Architectural Digest | AD
+3 House & Garden | House and Garden
+3 Country Life | Country Life magazine
+3 Country Living | Country Living magazine
+3 Real Living | Real Living magazine
+3+ Home Beautiful | Inside Out | Belle
+3 Gardening Australia | Gardening Australia magazine
+3 Burke's Backyard | Burkes Backyard magazine
+3 ScienceNews | Science News
+3 Discover | Discover magazine
+3+ Astronomy / Astronomy magazine | Sky & Telescope / Sky and Telescope
+3 BBC Wildlife | BBC Wildlife magazine
+3 BBC Science Focus | Focus | BBC Focus
+3+ BBC Music Magazine | BBC Good Food | Radio Times
+3 Q | Q magazine
+3 Mojo | Mojo magazine
+3 Uncut | Uncut magazine
+3 Spin | Spin magazine
+3 Pitchfork | Pitchfork Media
+3 Juice | Juice magazine
+3 Countdown magazine | Countdown
+3 Cleo | Cleo magazine
+3 Shop Til You Drop | Shop Till You Drop
+3+ Famous / Famous magazine | NW
+3 That's Life | Thats Life | That's Life!
+3 Take 5 | Take Five | Take5
+3 Bella | Bella magazine
+3 Grazia | Grazia magazine
+3 Us Weekly | US Weekly
+3 In Touch | In Touch Weekly
+3 Star | Star magazine
+3 National Enquirer | The Enquirer
+3 TIME for Kids | Time for Kids
+3 Dot | Dot magazine
+3 The School Magazine | School Magazine
+3+ Dog World | Cat World | Your Dog | Your Cat | Dogs Life
+3 Horse & Hound | Horse and Hound
+3 Field & Stream | Field and Stream
+3 Outside | Outside magazine
+3+ Surfer / Surfer magazine | Tracks | Surfing Life
+3+ Thrasher / Thrasher magazine | Transworld Skateboarding
+3+ Bicycling | Cycling Weekly | Procycling
+3+ Golf Digest | Golf magazine | Golf Australia
+3 Ring | The Ring | Ring magazine
+3 Four Four Two | FourFourTwo | 442
+3+ Shoot / Shoot magazine | Match / Match magazine
+3+ Auto Express | Evo | What Car? / What Car
+3 Street Machine | Street Machine magazine
+3+ Two Wheels | Australian Motorcycle News / AMN
+3+ Fishing World | Modern Fishing
+3 Australian Geographic | Aus Geo | Oz Geographic
+3+ Wanderlust | Condé Nast Traveller / Conde Nast Traveller | Travel + Leisure / Travel and Leisure
+3+ Saveur | Food & Wine / Food and Wine | Gourmet
+3+ Cook's Illustrated / Cooks Illustrated | Taste of Home
+3 Super Food Ideas | Super Food Ideas magazine
+3 Edge | Edge magazine
+3 Retro Gamer | Retro Gamer magazine
+3+ Computer Gaming World | GamePro | Electronic Gaming Monthly / EGM
+3+ PC Magazine | PC World | Macworld | MacUser
+3+ APC / Australian Personal Computer | PC PowerPlay
+3 Byte | Byte magazine
+3+ Fast Company | Inc. / Inc magazine
+3 Bloomberg Businessweek | BusinessWeek | Business Week
+3 Harvard Business Review | HBR
+3 BRW | Business Review Weekly
+3 Money | Money magazine
+3 Kiplinger's | Kiplingers
+3 New York | New York magazine
+3 Texas Monthly | Texas Monthly magazine
+3 The Paris Review | Paris Review
+3 Granta | Granta magazine
+3 Poetry | Poetry magazine
+3 Meanjin | Meanjin Quarterly
+3 Overland | Overland magazine
+3 Quadrant | Quadrant magazine
+3 Griffith Review | The Griffith Review
+3 Island | Island magazine
+3 Punch | Punch magazine
+3 The Strand | The Strand Magazine | Strand Magazine
+3 Saturday Evening Post | The Saturday Evening Post
+3 Collier's | Colliers
+3 Look | Look magazine
+3 Picture Post | Picture Post magazine
+3 Paris Match | Paris-Match
+3+ Der Spiegel / Spiegel | Stern
+3+ Le Point | L'Express | L'Obs / Le Nouvel Observateur
+3 Hola! | Hola | ¡Hola!
+3+ Weird Tales | Amazing Stories | Astounding | Analog
+3+ Fangoria | Famous Monsters of Filmland | Starburst
+3 SFX | SFX magazine
+3 Sight & Sound | Sight and Sound
+3 Cahiers du Cinéma | Cahiers du Cinema
+3 Premiere | Premiere magazine
+4+ Artforum | Frieze | ARTnews | Art Monthly
+4 Aperture | Aperture magazine
+4 Domus | Domus magazine
+4 Dwell | Dwell magazine
+4 Kinfolk | Kinfolk magazine
+4 Cereal | Cereal magazine
+4+ The Believer | McSweeney's Quarterly Concern
+4+ n+1 | The Baffler | Lapham's Quarterly
+4+ Lucky Peach | Gastronomica
+4+ Wax Poetics | The Wire | Crack
+4+ Tape Op | Sound on Sound | Future Music
+4+ Guitar World | Guitar Player | Total Guitar
+4+ Modern Drummer | Rhythm
+4+ Rock Hard | Metal Hammer | Revolver | Decibel
+4+ Rugby World | Rugby League Week | Big League
+4 Footy Record | AFL Record
+4 The Australian Women's Mirror | Woman's Mirror
+4 Pix | People with Pix
+4 Walkabout | Walkabout magazine
+4 The Lone Hand | Lone Hand
+4 The Home | The Home magazine
+4 Smith's Weekly | Smiths Weekly
+4 Pol | Pol magazine
+4 Oz | Oz magazine
+4 Ms. | Ms magazine
+4+ Ebony | Jet
+4 Essence | Essence magazine
+4 Boys' Life | Scout Life
+4 Look and Learn | Look & Learn
+4+ Owl / Owl magazine | Chickadee
+4+ Kids Discover | Muse | Ask magazine
+6 The Gentleman's Magazine | Gentleman's Magazine | Gentlemans Magazine :: Launched in London in 1731 by Edward Cave, it was the first publication to call itself a magazine, borrowing the word for a storehouse.
+x The Age | Sydney Morning Herald | Herald Sun | The Australian | Daily Telegraph | New York Times | Washington Post | The Guardian | The Times :: That is a newspaper, not a magazine.
+x Marvel | DC Comics | Phantom :: A comic publisher or comic, not a magazine.

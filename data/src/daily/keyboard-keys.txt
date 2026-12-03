@@ -1,0 +1,105 @@
+id: keyboard-keys
+text: Name a key on a computer keyboard (not a letter or number).
+category: science
+flavor: Tap, tap, tap in the dark. One key on the board has never been pressed, and it is not for you.
+rules: Any named key on a standard computer, laptop or Mac keyboard, other than a plain letter or digit. Symbols count.
+---
+1 Enter | Return | Enter key | Return key | Entre
+1 Space bar | Spacebar | Space | Space key
+1 Shift | Shift key | Shfit
+1 Backspace | Back space | Backspace key
+1 Delete | Del | Delete key
+1 Caps Lock | Capslock | Caps | Caps lock key
+1 Tab | Tab key | Tabulator
+1 Escape | Esc | Escape key | Esc key
+1 Control | Ctrl | Control key | Ctrl key | Ctl
+1 Alt | Alt key | Alternate
+2 Arrow keys | Arrows | Arrow key | Cursor keys
+2 Up arrow | Up
+2 Down arrow | Down
+2 Left arrow | Left
+2 Right arrow | Right
+2 Home | Home key
+2 End | End key
+2 Page Up | PgUp | Page up key
+2 Page Down | PgDn | Page down key
+2 Insert | Ins | Insert key
+2 Print Screen | PrtScn | PrtSc | Print Scrn | PrintScreen | Prt Sc
+2 Scroll Lock | ScrLk | Scroll lock key
+2 Pause | Break | Pause/Break | Pause Break
+2 Num Lock | NumLk | Number lock | Numlock
+2 Windows key | Windows | Win key | Start key | Windows logo key | Super key
+2 Command | Cmd | Command key | Apple key | Cloverleaf
+2 Option | Option key | Opt
+2 Function key | Fn | Fn key
+2+ F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 | F11 | F12
+2 Function keys | F keys | F-keys
+2 Menu key | Context menu key | Application key
+2 AltGr | Alt Gr | Alt Graph
+2 Numpad | Number pad | Numeric keypad | Num pad | Keypad
+2 Numpad Enter
+2 Plus | Plus sign
+2 Minus | Hyphen | Dash | Minus sign
+2 Equals | Equals sign | Equal sign
+2 Asterisk | Star | Star key | Asterix
+2 Slash | Forward slash | Stroke
+2 Backslash | Back slash
+2 Full stop | Period | Dot | Fullstop
+2 Comma
+2 Semicolon | Semi-colon
+2 Colon
+2 Apostrophe | Single quote | Quote
+2 Quotation marks | Double quote | Speech marks | Quotes
+2 Question mark
+2 Exclamation mark | Exclamation point | Bang
+2 At sign | At | At symbol
+2 Hash | Hashtag | Pound sign | Number sign
+2 Dollar sign | Dollar
+2 Percent | Percent sign
+2 Caret | Hat
+2 Ampersand | And sign
+2 Brackets | Parentheses | Round brackets | Open bracket | Close bracket
+2 Square brackets | Square bracket
+2 Curly brackets | Braces | Curly braces
+2 Angle brackets | Less than | Greater than
+2 Underscore | Under score
+2 Tilde | Squiggle
+2 Backtick | Grave accent | Backquote | Grave
+2 Pipe | Vertical bar | Bar
+2 Pound | Pound sterling
+2 Euro | Euro sign
+2+ Volume up | Volume down | Mute
+2+ Brightness up | Brightness down
+2 Play-Pause | Play | Play pause | Media keys
+2 Power button | Power key | Power
+2 Eject | Eject key
+2 Touch ID | Fingerprint key
+2 Globe key | Globe
+2 Emoji key
+2 Copilot key
+2 Search key | Launcher key
+3 Clear | Clear key
+3 Help key
+3 Sleep key
+3 Wake key
+3 Compose key
+3 Meta key
+3 Fn Lock
+3 Mission Control key
+3 Launchpad key
+3 Dictation key
+3 Do Not Disturb key
+3 Spotlight key
+3 Calculator key
+3 Mail key
+3+ Browser back | Browser forward
+3 Section sign
+3 Plus-minus
+3 Yen sign
+3 Henkan | Muhenkan
+3 Kana key
+3 Hangul key
+3 Hanja key
+3+ F13 | F14 | F15 | F16 | F17 | F18 | F19 | F20 | F21 | F22 | F23 | F24
+6 SysRq | System Request | Sys Rq :: The System Request key, added by IBM in 1984 to talk straight to the operating system. Hardly anyone has ever pressed it.
+x Mouse | Trackpad :: That is a pointing device, not a key.

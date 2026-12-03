@@ -1,0 +1,107 @@
+id: animal-verbs
+text: Name an animal whose name is also a verb.
+category: language
+flavor: Down here the creatures do not just swim. They hound, they badger, and they worm their way in.
+rules: Any animal whose plain name is also an English verb with its own meaning, such as to badger someone.
+---
+1 Badger | To badger | Badgering | Bager | Badgr
+1 Duck | To duck | Ducking | Ducked
+1 Fish | To fish | Fishing | Fish for
+1 Bug | To bug | Bugging | Bugged
+1 Fly | To fly | Flying | Flies
+1 Wolf | To wolf | Wolf down | Wolfing
+1 Ferret | To ferret | Ferret out | Ferreting | Ferrit
+1 Monkey | To monkey | Monkey around | Monkeying | Monkey about
+1 Parrot | To parrot | Parroting | Parot
+1 Hound | To hound | Hounding | Hounded
+1 Bat | To bat | Batting | Bat an eyelid
+1 Dog | To dog | Dogged | Dogging | Dog someone
+2 Ape | To ape | Aping | Aped
+2 Fox | To fox | Foxed | Outfox | Out-fox
+2 Rat | To rat | Rat on | Rat out | Ratting
+2 Weasel | To weasel | Weasel out | Weaseling | Weaselling | Weasle
+2 Squirrel | To squirrel | Squirrel away | Squirreling | Squirrelling | Squirel
+2 Pig | To pig | Pig out | Pigging out
+2 Crow | To crow | Crowing | Crowed
+2 Crane | To crane | Craning | Crane your neck
+2 Swallow | To swallow | Swallowing | Swalow
+2 Snake | To snake | Snaking | Snaked
+2 Worm | To worm | Worm out | Worm your way | Worming
+2 Clam | To clam | Clam up | Clamming up
+2 Cow | To cow | Cowed | Cowing
+2 Goose | To goose | Goosed
+2 Hawk | To hawk | Hawking
+2 Horse | To horse | Horse around | Horsing around
+2 Leech | To leech | Leech off | Leeching
+2 Slug | To slug | Slugging | Slugged
+2 Hare | To hare | Hare off | Haring
+2 Buffalo | To buffalo | Buffaloed
+2 Lark | To lark | Lark about | Larking around | Larking
+2 Quail | To quail | Quailing
+2 Carp | To carp | Carping
+2 Flounder | To flounder | Floundering | Flownder
+2 Beaver | To beaver | Beaver away | Beavering
+2 Skunk | To skunk | Skunked
+2 Chicken | To chicken out | Chicken out | Chickened out
+2 Grouse | To grouse | Grousing
+2 Seal | To seal | Sealing | Sealed
+2 Steer | To steer | Steering
+2 Kid | To kid | Kidding | Kidded :: A kid is a baby goat.
+2 Lamb | To lamb | Lambing :: Ewes lamb in spring.
+2 Whale | To whale | Whaling | Whale on
+2 Rook | To rook | Rooked
+2 Mouse | To mouse | Mousing
+2 Snipe | To snipe | Sniping | Sniper
+2 Grub | To grub | Grubbing
+3 Gander | Take a gander | Have a gander :: A male goose, and also a look.
+3 Bullock | Bullocking | To bullock :: Aussie for hard physical work.
+3 Tick | To tick | Ticking | Ticked
+3 Skate | To skate | Skating | Skater
+3 Perch | To perch | Perching | Perched
+3 Smelt | To smelt | Smelting
+3 Pike | To pike | Piking | Pike out | Piked out :: Aussie: to pike is to back out.
+3 Sponge | To sponge | Sponging | Sponge off
+3 Crab | To crab | Crabbing | Crab walk
+3 Shrimp | To shrimp | Shrimping
+3 Prawn | To prawn | Prawning
+3 Lobster | Lobstering
+3 Oyster | Oystering
+3 Buck | To buck | Bucking | Bucked | Buck up
+3 Turtle | To turtle | Turtling | Turn turtle
+3 Pup | To pup | Pupping
+3 Whelp | To whelp | Whelping
+3 Foal | To foal | Foaling
+3 Kitten | To kitten | Kittening
+3 Fawn | To fawn | Fawning | Fawn over
+3 Drone | To drone | Droning
+3 Beetle | To beetle | Beetle off | Beetling | Beetle along
+3 Rabbit | To rabbit | Rabbit on | Rabbiting on :: British: to talk on and on.
+3 Yak | To yak | Yakking | Yak on :: To chatter on and on.
+3 Peacock | To peacock | Peacocking :: To strut and show off.
+3 Swan | To swan | Swan about | Swanning around | Swanning off
+3 Kite | To kite | Kiting :: To write a dodgy cheque.
+3 Rail | To rail | Railing against :: A rail is a marsh bird; to rail is to complain bitterly.
+3 Ram | To ram | Ramming | Rammed
+2 Bear | To bear | Bearing | Bear with | Bear up
+2 Bull | To bull | Bull through | Bulled
+2 Gull | To gull | Gulled
+2 Hog | To hog | Hogging | Hogged
+2 Louse | To louse up | Louse up | Loused up
+2~ Pigeon | Pigeonhole | To pigeonhole | Pigeonholed :: Strictly that is pigeonhole, not pigeon, but we will let it fly.
+2~ Bee | Beeline | Make a beeline :: Only as beeline, but close enough to buzz through.
+2~ Dove :: In American English dove is a past tense of dive, which is a verb form. Close enough.
+3~ Hen | Henpeck | Henpecked | To henpeck :: Only as henpeck, but we'll let it through.
+3~ Toad | Toady | To toady :: To toady is to suck up, from toad-eater. Close enough.
+3~ Calf | To calve | Calving :: Cows and glaciers calve. One letter off, but we'll allow it.
+3 Nag | To nag | Nagging | Nagged :: A nag is also an old horse.
+3 Hack | To hack | Hacking :: A hack is also a riding horse.
+3 Pony | Pony up | To pony up :: To pay up.
+3 Sow | To sow | Sowing :: A sow is a female pig; to sow is to plant seeds.
+3 Fry | To fry | Frying :: Baby fish are called fry.
+3 Raven | To raven | Ravening :: To raven is to eat hungrily.
+4 Bream | To bream :: To bream a ship was to clean its bottom by burning off weed.
+4 Kipper | To kipper | Kippered :: To kipper fish is to split, salt and smoke them.
+4 Pout | Eelpout :: A pout is also a fish.
+6 Cod | To cod | Codding :: Old British slang: to cod someone is to hoax them, and a "cod" version of something is a fake.
+x Bark | Purr | Moo | Roar | Hiss | Neigh | Howl | Chirp | Quack :: That is an animal noise, not an animal.
+x Run | Swim | Jump | Hop :: Something animals do, but name the animal.

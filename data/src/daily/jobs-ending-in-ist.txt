@@ -1,0 +1,211 @@
+id: jobs-ending-in-ist
+text: Name a job that ends in -ist.
+category: language
+flavor: Every trade down here ends the same way, with a hiss, like air escaping a diving helmet.
+rules: Any real job, profession or career whose usual English name ends in -ist, like dentist or florist.
+---
+1 Dentist | Dentists | Dentest | Dentis
+1 Scientist | Scientists | Sientist | Scienctist | Scientest
+1 Artist | Artists | Artest | Make-up artist | Makeup artist | Tattoo artist | Graphic artist
+1 Florist | Florists | Floriest | Flourist
+1 Pharmacist | Pharmacists | Farmacist | Pharmasist | Pharmicist
+1 Journalist | Journalists | Jounalist | Journelist | Journalest
+1 Receptionist | Receptionists | Recepcionist | Receptionest | Reseptionist
+1 Cyclist | Cyclists | Professional cyclist | Pro cyclist | Cyclest
+1 Physiotherapist | Physio | Physiotherapists | Physical therapist | Fisiotherapist | Physiotherapest
+1 Pianist | Pianists | Pianest
+1 Guitarist | Guitarists | Guitarest | Gitarist
+2 Therapist | Therapists | Therapest
+2 Psychologist | Psychologists | Psycologist | Phsychologist | Sychologist
+2 Psychiatrist | Psychiatrists | Psychiatrest | Psyciatrist | Sychiatrist
+2 Biologist | Biologists | Biologest
+2 Geologist | Geologists | Geologest
+2 Archaeologist | Archeologist | Archaeologists | Arkeologist | Archiologist
+2 Optometrist | Optometrists | Optomitrist | Optometrest
+2 Chemist | Chemists | Kemist
+2 Physicist | Physicists | Fysicist | Physisist
+2 Violinist | Violinists | Violenist
+2 Novelist | Novelists | Novellist
+2 Typist | Typists | Tipist
+2 Stylist | Hair stylist | Hairstylist | Fashion stylist | Stylists | Stilist
+2 Specialist | Specialists | Spesialist
+2 Economist | Economists | Econimist | Economest
+2 Machinist | Machinists | Mashinist
+2 Columnist | Columnists | Colomnist | Columist
+2 Cartoonist | Cartoonists | Cartoonest
+2 Nutritionist | Nutritionists | Nutricionist
+2 Anaesthetist | Anesthetist | Anaesthetists | Anestetist
+2 Orthodontist | Orthodontists | Orthodontest | Orthadontist
+2 Hygienist | Dental hygienist | Hygenist | Hygeinist
+2 Zoologist | Zoologists | Zoologest
+2 Meteorologist | Meterologist | Meteorologists | Metorologist
+2 Botanist | Botanists | Botanest
+2 Vocalist | Vocalists | Lead vocalist
+2 Lobbyist | Lobbyists | Lobbiest
+2 Strategist | Strategists | Political strategist
+2 Analyst | Analysts | Business analyst | Data analyst | Financial analyst | Analist
+2 Podiatrist | Podiatrists | Chiropodist | Podiatrest
+2 Cellist | Cellists
+2 Flautist | Flutist
+2 Soloist | Soloists
+2 Linguist | Linguists | Lingwist
+2 Satirist | Satirists
+2 Illusionist | Illusionists | Ilusionist
+2 Ventriloquist | Ventriloquists | Ventriliquist | Ventroloquist
+2 Hypnotist | Hypnotists | Hipnotist
+2 Taxidermist | Taxidermists | Taxadermist
+2 Manicurist | Manicurists | Pedicurist
+3 Accompanist | Accompanists
+3 Harpist | Harpists
+3 Organist | Organists | Church organist
+3 Bassist | Bass guitarist
+3 Saxophonist | Saxaphonist
+3 Trombonist | Trombonists
+3 Clarinettist | Clarinetist
+3 Oboist | Oboists
+3 Percussionist | Percussionists
+3 Keyboardist | Keyboardists
+3 Bassoonist | Bassoonists
+3 Lyricist | Lyricists
+3 Librettist | Librettists
+3 Essayist | Essayists
+3 Publicist | Publicists | Publisist
+3 Copyist | Copyists
+3 Cardiologist | Cardiologists
+3 Dermatologist | Dermatologists | Dermotologist
+3 Neurologist | Neurologists | Nuerologist
+3 Oncologist | Oncologists
+3 Radiologist | Radiologists | Radiolagist
+3 Pathologist | Pathologists | Speech pathologist
+3 Gynaecologist | Gynecologist | Gynaecologists | Gynocologist
+3 Ophthalmologist | Ophthalmologists | Opthalmologist | Opthamologist
+3 Audiologist | Audiologists
+3+ Endodontist | Periodontist | Prosthodontist
+3 Anthropologist | Anthropologists | Anthropoligist
+3 Sociologist | Sociologists | Sociologest
+3 Ecologist | Ecologists
+3 Seismologist | Seismologists | Siesmologist
+3 Volcanologist | Vulcanologist | Volcanologists
+3 Palaeontologist | Paleontologist | Palaeontologists | Paleontologest
+3 Marine biologist | Marine biologists
+3 Entomologist | Entomologists
+3 Ornithologist | Ornithologists
+3 Criminologist | Criminologists
+3 Toxicologist | Toxicologists
+3 Geneticist | Geneticists | Genetisist
+3 Naturalist | Naturalists
+3 Conservationist | Conservationists
+3 Environmentalist | Environmentalists
+3 Horticulturist | Horticulturalist | Horticulturists
+3 Agronomist | Agronomists
+3 Arborist | Arborists
+3 Apiarist | Apiarists
+3 Archivist | Archivists
+3 Genealogist | Genealogists
+3 Numismatist | Numismatists
+3 Philatelist | Philatelists
+3 Cosmetologist | Cosmetologists
+3 Trichologist | Trichologists
+3 Aromatherapist | Aromatherapists
+3 Hypnotherapist | Hypnotherapists
+3 Psychotherapist | Psychotherapists
+3 Occupational therapist | OT | Occupational therapists
+3 Speech therapist | Speech therapists
+3 Radiotherapist | Radiation therapist
+3 Physiologist | Exercise physiologist | Physiologists
+3 Pharmacologist | Pharmacologists
+3 Epidemiologist | Epidemiologists | Epidemologist
+3 Virologist | Virologists
+3 Microbiologist | Microbiologists
+3 Immunologist | Immunologists
+3 Haematologist | Hematologist
+3 Urologist | Urologists
+3 Allergist | Allergists
+3 Gastroenterologist | Gastroenterologists
+3 Rheumatologist | Rheumatologists
+3 Psychoanalyst | Psychoanalysts
+3 Hydrologist | Hydrologists
+3 Climatologist | Climatologists
+3 Glaciologist | Glaciologists
+3 Futurist | Futurists
+3 Industrialist | Industrialists
+3 Venture capitalist | Capitalist
+3 Evangelist | Tech evangelist | Brand evangelist
+3 Panellist | Panelist | Panellists
+3 Motorcyclist | Motorcyclists
+3 Balloonist | Hot air balloonist
+3 Parachutist | Parachutists
+3 Alpinist | Alpinists
+3 Pugilist | Pugilists
+3 Escapologist | Escape artist | Escapologists
+3 Contortionist | Contortionists | Contortianist
+3 Caricaturist | Caricaturists | Caricature artist
+3 Portraitist | Portrait artist
+3 Colourist | Colorist | Hair colourist
+3 Ceramicist | Ceramist
+3 Calligraphist
+3 Muralist | Muralists
+3 Diarist | Diarists
+3 Humorist | Humourist
+3 Dramatist | Dramatists
+3 Activist | Activists | Activest
+3 Unionist | Trade unionist
+3 Telephonist | Telephonists
+3 Druggist | Druggists
+3 Educationist | Educationalist
+3 Philologist | Philologists
+3 Etymologist | Etymologists
+3 Egyptologist | Egyptologists
+3+ Assyriologist | Sinologist | Japanologist
+3 Herpetologist | Herpetologists
+3 Ichthyologist | Ichthyologists
+3 Mycologist | Mycologists
+3 Primatologist | Primatologists
+3+ Mammalogist | Lepidopterist | Arachnologist | Malacologist | Myrmecologist
+3 Cosmologist | Cosmologists
+3 Astrophysicist | Astrophysicists
+3 Metallurgist | Metallurgists
+3+ Mineralogist | Petrologist | Gemmologist / Gemologist
+3 Oenologist | Enologist
+3 Horologist | Horologists
+3+ Systems analyst | Security analyst | Market analyst
+3+ Data scientist | Rocket scientist | Food scientist | Computer scientist
+4+ Pedologist | Speleologist | Limnologist | Dendrologist | Palynologist
+4 Phlebotomist | Phlebotomists
+4+ Neonatologist | Endocrinologist | Nephrologist | Pulmonologist | Hepatologist
+4+ Otolaryngologist | Otologist | Rhinologist
+4 Orthoptist | Orthoptists
+4+ Prosthetist | Orthotist | Pedorthist
+4+ Cytologist | Histologist | Embryologist | Serologist
+4+ Bacteriologist | Parasitologist | Protozoologist
+4+ Ethologist | Behaviourist / Behaviorist / Animal behaviourist
+4+ Agriculturist / Agriculturalist | Viticulturist | Pomologist
+4+ Silviculturist | Floriculturist | Aquaculturist
+4 Oceanologist | Oceanologists
+4+ Topologist | Algebraist
+4+ Ethnologist | Ethnomusicologist | Musicologist
+4+ Papyrologist | Epigraphist
+4+ Cryptologist | Cryptanalyst
+4 Graphologist | Graphologists
+4 Polygraphist | Polygraph examiner
+4+ Ufologist | Cryptozoologist
+4 Lapidarist | Lapidarists
+4 Enamellist | Enamelist
+4+ Miniaturist | Pastellist | Watercolourist / Watercolorist
+4+ Harpsichordist | Lutenist / Lutist | Violist | Mandolinist | Banjoist
+4+ Accordionist | Xylophonist | Vibraphonist | Timpanist | Tubist
+4+ Hornist | Cornetist / Cornettist
+4 Herbalist | Herbalists
+4+ Reflexologist | Acupuncturist
+4 Electrologist | Electrolysist
+4 Hymnist | Hymnodist
+4 Tobacconist | Tobacconists
+4 Artiste | Artistes
+5 Campanologist | Campanologists
+5 Vexillologist | Vexillologists
+5 Oologist | Oologists
+5+ Tegestologist | Deltiologist | Conchologist
+6 Sericulturist | Sericulturists :: A sericulturist raises silkworms for silk. A single cocoon is wound from one thread that can be close to a kilometre long.
+x Doctor | Nurse | Teacher | Lawyer | Plumber | Chef | Pilot | Engineer | Drummer :: That job does not end in -ist.
+x Chiropractor | Optician | Statistician | Actuary | Astronomer | Sculptor | Cartographer | Beautician :: So close to the hissing crowd, but it ends differently.
+x Finalist | Medallist | Motorist | Tourist :: Not a job, or not a real one. Which trade?

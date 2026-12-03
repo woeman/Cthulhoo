@@ -1,0 +1,314 @@
+# Name a famous rugby player, union or league.
+
+Question id: `rugby-players` · category: sport · source: `data/daily-more.json`
+
+Rules: Any famous rugby union or rugby league player (fifteens, sevens or thirteens), past or present, by name or famous nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (282 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Jonah Lomu — Lomu | Jonah Lomo | Johna Lomu
+- Richie McCaw — McCaw | Richie MacCaw | Ritchie McCaw
+- Dan Carter — DC | Daniel Carter
+- Jonny Wilkinson — Wilkinson | Johnny Wilkinson | Wilko | Jonny Wilkenson
+- Wally Lewis — The King | Walley Lewis
+- Johnathan Thurston — JT | Jonathan Thurston | Thurston | Johnathon Thurston
+- Darren Lockyer — Lockyer | Locky | Darren Lockier
+- Andrew Johns — Joey Johns | Joey | Andrew John
+- David Campese — Campese | Campo | David Campesi
+- John Eales — Eales | Nobody | John Eels
+
+### Tier 2: common (104)
+
+- Cameron Smith — Cam Smith | Cameron Smyth
+- Billy Slater — Slater | Billy the Kid
+- Cooper Cronk — Cronk | Cooper Kronk
+- Greg Inglis — GI | Inglis | Greg Ingles
+- Nathan Cleary — Cleary | Nathan Cleery
+- James Tedesco — Tedesco | Teddy | James Tedesko
+- Mal Meninga — Meninga | Big Mal | Mal Menninga
+- Brad Fittler — Freddy | Fittler | Freddie Fittler | Brad Fitler
+- Laurie Daley — Lozza | Laurie Daly
+- Allan Langer — Alfie | Alfie Langer | Alan Langer
+- Sonny Bill Williams — SBW | Sonny Bill | Sonny Williams
+- Israel Folau — Folau | Izzy Folau
+- Jarryd Hayne — Hayne | Jarrod Hayne
+- Benji Marshall — Benji | Benjy Marshall
+- Latrell Mitchell — Latrell | Latrel Mitchell
+- Kalyn Ponga — Ponga | Kalin Ponga
+- Payne Haas — Haas
+- Jason Taumalolo — Taumalolo
+- Shaun Johnson
+- Andrew Fifita — Fifita
+- Paul Gallen — Gallen
+- Petero Civoniceva — Civoniceva | Petero
+- Clive Churchill — Churchill | The Little Master
+- Reg Gasnier — Gasnier
+- Arthur Beetson — Artie Beetson | Beetson
+- Graeme Langlands — Changa | Changa Langlands
+- Andrew Ettingshausen — ET | Ettingshausen
+- Ricky Stuart — Sticky
+- Peter Sterling — Sterlo
+- Brett Kenny
+- Ellery Hanley
+- Martin Offiah — Chariots | Chariots Offiah
+- Sam Burgess — Slammin Sam
+- George Gregan — Gregan
+- Stephen Larkham — Larkham | Bernie
+- Tim Horan — Horan
+- Jason Little
+- Michael Lynagh — Lynagh | Noddy
+- Nick Farr-Jones — Farr-Jones
+- Mark Ella
+- Matt Giteau — Giteau | Gits
+- Michael Hooper — Hooper | Hoops
+- David Pocock — Pocock
+- Will Genia — Genia
+- Quade Cooper — Quade | Quaid Cooper
+- Kurtley Beale — Beale | Kurtly Beale
+- Stirling Mortlock — Mortlock
+- Chris Latham
+- Joe Roff
+- Phil Kearns
+- Tiana Penitani
+- Charlotte Caslick — Caslick
+- Ellia Green
+- Portia Woodman — Portia Woodman-Wickliffe
+- Beauden Barrett — Beaudy | Beauden Barret
+- Aaron Smith — Nugget
+- Kieran Read — Kieran Reid
+- Brodie Retallick
+- Sam Whitelock
+- Ma'a Nonu — Nonu
+- Conrad Smith
+- Julian Savea — The Bus
+- Christian Cullen
+- Sean Fitzpatrick — Fitzy
+- Colin Meads — Pinetree | Pinetree Meads
+- Michael Jones — The Iceman
+- Tana Umaga — Umaga
+- Zinzan Brooke — Zinny
+- Carlos Spencer — King Carlos
+- Ardie Savea
+- Rieko Ioane
+- Martin Johnson
+- Jason Robinson — Billy Whizz
+- Lawrence Dallaglio
+- Will Carling
+- Jeremy Guscott
+- Rory Underwood
+- Owen Farrell
+- Maro Itoje
+- Gareth Edwards
+- Shane Williams
+- Alun Wyn Jones — AWJ
+- Leigh Halfpenny
+- Sam Warburton
+- Brian O'Driscoll — BOD
+- Paul O'Connell
+- Johnny Sexton — Jonathan Sexton
+- Ronan O'Gara — ROG
+- Gavin Hastings
+- Stuart Hogg
+- Finn Russell
+- Francois Pienaar
+- Joost van der Westhuizen — Joost
+- Bryan Habana — Habana
+- Siya Kolisi — Kolisi
+- Cheslin Kolbe — Kolbe
+- Eben Etzebeth
+- Faf de Klerk — Faf
+- Handré Pollard
+- Antoine Dupont — Dupont
+- Serge Blanco
+- Sébastien Chabal — Chabal | The Caveman
+- Jonny May
+- Waisale Serevi — Serevi
+
+### Tier 3: known to fans (167)
+
+- Glen Ella
+- Gary Ella
+- Dally Messenger — The Master
+- Frank Burge
+- Harold Horder
+- Dave Brown
+- Johnny Raper — Chook
+- Ron Coote
+- Bob Fulton — Bozo
+- Tommy Raudonikis — Tom Raudonikis
+- Steve Rogers
+- Mick Cronin
+- Ray Price — Mr Perpetual Motion
+- Wayne Pearce
+- Royce Simmons
+- Steve Mortimer — Turvey
+- Gene Miles
+- Paul Vautin — Fatty
+- Gorden Tallis — The Raging Bull | Gordon Tallis
+- Shane Webcke
+- Glenn Lazarus — The Brick with Eyes
+- Steve Menzies — Beaver
+- Ruben Wiki
+- Stacey Jones — The Little General
+- Hazem El Masri — Hazem
+- Nathan Hindmarsh — Hindy
+- Danny Buderus — Bedsy
+- Steve Price
+- Craig Wing
+- Anthony Minichiello — Mini
+- Brett Stewart
+- Daly Cherry-Evans — DCE
+- Tom Trbojevic — Turbo
+- Jake Trbojevic
+- Josh Addo-Carr — The Foxx
+- Cameron Munster — Munster
+- Harry Grant
+- Reece Walsh
+- Nicho Hynes
+- Tom Dearden
+- Ali Brigginshaw
+- Jessica Sergis
+- Millie Boyle
+- Isabelle Kelly
+- Raecene McGregor
+- Tarryn Aiken
+- Ken Catchpole — Catchy
+- Simon Poidevin — Poido
+- David Wilson
+- Tim Gavin
+- Rod Kafer
+- Ben Tune
+- Toutai Kefu — Kefu
+- Owen Finegan
+- Nathan Sharpe
+- Dan Vickerman
+- Wycliff Palu
+- Adam Ashley-Cooper — AAC
+- Lote Tuqiri
+- Wendell Sailor — Dell
+- Mat Rogers
+- Drew Mitchell
+- Digby Ioane
+- Bernard Foley — Iceman Foley
+- Marika Koroibete
+- Taniela Tupou — Tongan Thor
+- Tate McDermott
+- Andrew Slack
+- Roger Gould
+- Peter FitzSimons
+- Wilson Whineray
+- Grant Fox
+- John Kirwan — JK
+- David Kirk
+- Buck Shelford — Wayne Shelford
+- Frank Bunce
+- Andrew Mehrtens — Mehrts
+- Justin Marshall
+- Jeff Wilson — Goldie
+- Doug Howlett
+- Joe Rokocoko — Rocky
+- Mils Muliaina
+- Jerome Kaino
+- Keven Mealamu
+- TJ Perenara
+- Sevu Reece
+- Will Jordan
+- Damian McKenzie
+- Richie Mo'unga
+- Barry John
+- Phil Bennett
+- JPR Williams
+- Mervyn Davies — Merv the Swerve
+- Gerald Davies
+- Ieuan Evans
+- Scott Gibbs
+- Neil Jenkins
+- George North
+- Jonathan Davies — Jiffy
+- Willie John McBride
+- Keith Wood
+- Rob Kearney
+- Tadhg Furlong
+- Peter Stringer
+- Andy Irvine
+- Gregor Townsend
+- Doddie Weir
+- Chris Paterson
+- Bill Beaumont
+- Dean Richards
+- Brian Moore — The Pitbull
+- Jason Leonard — The Fun Bus
+- Ben Cohen
+- Neil Back
+- Richard Hill
+- Matt Dawson
+- Danny Care
+- Courtney Lawes
+- Manu Tuilagi
+- Jean-Pierre Rives
+- Philippe Sella
+- Fabien Galthié
+- Thierry Dusautoir
+- Frédéric Michalak
+- Louis Bielle-Biarrey
+- Thomas Ramos
+- Danie Craven — Doc Craven
+- Naas Botha
+- Os du Randt
+- Victor Matfield
+- Bakkies Botha
+- John Smit
+- Percy Montgomery
+- Schalk Burger
+- Pieter-Steph du Toit
+- Makazole Mapimpi
+- Agustín Pichot
+- Juan Martín Hernández
+- Sergio Parisse
+- Martín Castrogiovanni
+- Jone Tawake
+- Rupeni Caucaunibuca
+- Semi Radradra
+- Jerry Tuwai
+- Dan Norton
+- Perry Baker
+- Carlin Isles
+- Ilona Maher
+- Michaela Blyde
+- Ruby Tui
+- Sarah Hirini
+- Emily Scarratt
+- Kevin Sinfield
+- Rob Burrow
+- Jamie Peacock
+- Adrian Morley
+- Garry Schofield
+- Alex Murphy
+- Billy Boston
+- Neil Fox
+- Jim Sullivan
+- Shaun Edwards
+- Andy Farrell
+- Paul Sculthorpe
+- Gareth Ellis
+- James Graham
+- Tommy Makinson
+
+### Tier 6: rare jackpots (1)
+
+- William Webb Ellis — Webb Ellis
+
+## Refused on purpose (4)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Lionel Messi | David Beckham | Tim Cahill — "A soccer star, not a rugby player."
+- Gary Ablett | Buddy Franklin | Leigh Matthews — "An AFL legend: that is Aussie rules, not rugby."
+- Tom Brady | Peyton Manning — "An American gridiron star, not a rugby player."
+- Ricky Ponting | Don Bradman — "A cricketer, not a rugby player."

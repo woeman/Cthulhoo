@@ -1,0 +1,111 @@
+id: ampersand-brands
+text: Name a company or brand with an ampersand (&) in its name.
+category: misc
+flavor: Two names, tied together by one curly knot, like a pair of anchors chained side by side.
+rules: Any real company, shop or brand whose name has an "&" (or "and" in its place), like M&M's or Marks & Spencer.
+---
+1 M&M's | M&Ms | M and Ms | M&M | M & M's | Eminems
+1 H&M | H and M | H & M | Hennes & Mauritz
+1 Marks & Spencer | Marks and Spencer | M&S | Marks & Sparks | M and S
+1 Ben & Jerry's | Ben and Jerry's | Ben & Jerrys | Ben and Jerrys
+1 Johnson & Johnson | Johnson and Johnson | J&J | J and J
+1 Procter & Gamble | Procter and Gamble | Proctor & Gamble | P&G | P and G
+1 AT&T | AT and T | ATT | AT & T
+1 Tiffany & Co. | Tiffany & Co | Tiffany and Co | Tiffany's
+1 Dolce & Gabbana | Dolce and Gabbana | D&G | Dolce & Gabanna
+1 Barnes & Noble | Barnes and Noble | B&N
+1 Black & Decker | Black and Decker | Black+Decker | Black + Decker
+1 Abercrombie & Fitch | Abercrombie and Fitch | A&F | Abercrombie
+2 Bath & Body Works | Bath and Body Works
+2 Bed Bath & Beyond | Bed Bath and Beyond
+2 A&W | A and W | A&W Root Beer | A&W Restaurants
+2 Arm & Hammer | Arm and Hammer
+2 Simon & Schuster | Simon and Schuster | S&S
+2 Allen & Unwin | Allen and Unwin
+2 Angus & Robertson | Angus and Robertson | A&R
+3 Faber & Faber | Faber and Faber
+3 Hodder & Stoughton | Hodder and Stoughton
+2 Tate & Lyle | Tate and Lyle
+2 Lea & Perrins | Lea and Perrins
+2 Fortnum & Mason | Fortnum and Mason | Fortnums
+4 Crosse & Blackwell | Crosse and Blackwell
+4 Huntley & Palmers | Huntley and Palmers
+2 Moët & Chandon | Moet & Chandon | Moet and Chandon
+2 Ernst & Young | Ernst and Young | EY
+2 Standard & Poor's | Standard and Poor's | S&P | S&P 500 | Standard & Poors
+3 Dun & Bradstreet | Dun and Bradstreet | D&B
+3 Marsh & McLennan | Marsh McLennan | Marsh and McLennan
+3 Smith & Nephew | Smith and Nephew
+3 Reckitt & Colman | Reckitt and Colman | Reckitt Benckiser
+3 Taylor & Francis | Taylor and Francis
+2 Bang & Olufsen | Bang and Olufsen | B&O
+3 Bell & Ross | Bell and Ross
+3 Van Cleef & Arpels | Van Cleef and Arpels
+3 Holland & Barrett | Holland and Barrett
+3 Jack & Jones | Jack and Jones
+2 Sass & Bide | Sass and Bide
+3 Sears, Roebuck & Co | Sears Roebuck | Sears, Roebuck and Company
+2 B&Q | B and Q | B & Q
+2 C&A | C and A | C & A
+2 P&O | P and O | P&O Cruises | P&O Ferries | Peninsular and Oriental
+3 Church & Dwight | Church and Dwight
+3 Dean & DeLuca | Dean and DeLuca
+2 Crate & Barrel | Crate and Barrel
+3 Lord & Taylor | Lord and Taylor
+4 Brown & Haley | Brown and Haley
+2 Green & Black's | Green and Black's | Green & Blacks
+2 Fisher & Paykel | Fisher and Paykel | F&P
+4 Smith & Caughey's | Smith and Caugheys
+4 Kirkcaldie & Stains | Kirkcaldie and Stains | Kirks
+3 David & Goliath | David and Goliath
+4 Grace & Co | W. R. Grace & Co | W. R. Grace
+3 Morgan & Co | J.P. Morgan & Co | JP Morgan & Co
+3 Coutts & Co | Coutts
+4 Hoare & Co | C. Hoare & Co
+3 Rothschild & Co | Rothschild and Co
+3 Allen & Overy | Allen and Overy | A&O
+4 Sullivan & Cromwell | Sullivan and Cromwell
+4 Davis Polk & Wardwell | Davis Polk | Davis Polk and Wardwell
+4 Arnold & Porter | Arnold and Porter
+3 Baker & McKenzie | Baker McKenzie | Baker and McKenzie
+3 Gilbert + Tobin | Gilbert & Tobin | Gilbert and Tobin
+3 King & Wood Mallesons | King and Wood Mallesons | KWM
+2 Slater & Gordon | Slater and Gordon
+2 Saatchi & Saatchi | Saatchi and Saatchi
+2 Ogilvy & Mather | Ogilvy and Mather | Ogilvy
+3 Young & Rubicam | Young and Rubicam | Y&R
+3 Wieden+Kennedy | Wieden & Kennedy | Wieden and Kennedy | W+K
+4 Coopers & Lybrand | Coopers and Lybrand
+3 Deloitte & Touche | Deloitte and Touche
+2 Bain & Company | Bain and Company | Bain & Co
+2 McKinsey & Company | McKinsey and Company | McKinsey & Co | McKinsey
+4 Booz & Company | Booz and Company | Booz & Co
+4 Kuhn, Loeb & Co | Kuhn Loeb
+4 Brown & Root | Brown and Root | Kellogg Brown & Root | KBR
+4 Babcock & Wilcox | Babcock and Wilcox
+2 Pratt & Whitney | Pratt and Whitney | P&W
+3 Briggs & Stratton | Briggs and Stratton
+2 Harland & Wolff | Harland and Wolff
+4 Beyer, Peacock & Company | Beyer Peacock
+4 Marshall & Snelgrove | Marshall and Snelgrove
+4 Dickins & Jones | Dickins and Jones
+6 Swan & Edgar | Swan and Edgar :: The corner of this Piccadilly Circus store was London's best-known meeting spot for over a century, until the shop closed in 1982.
+4 Debenham & Freebody | Debenham and Freebody
+4 Mappin & Webb | Mappin and Webb
+4 Garrard & Co | Garrard
+2 Thomas Cook & Son | Thomas Cook and Son
+2 W H Smith & Son | WHSmith | W. H. Smith | WH Smith
+2 John Lewis & Partners | John Lewis and Partners | John Lewis
+2 Waitrose & Partners | Waitrose and Partners | Waitrose
+2~ Bed Bath N' Table | Bed Bath n Table | Bed Bath & Table :: Strictly an N' rather than an &, but the deep lets this Aussie store through.
+2 Lindt & Sprüngli | Lindt and Sprungli | Lindt & Sprungli
+4 Peek Frean & Co | Peek Frean | Peek Freans
+4 Carr & Co | Carr's | Carrs
+4 McVitie & Price | McVitie's | McVities
+3 Jacob & Co | Jacob and Co
+4 Fry & Sons | J. S. Fry & Sons | Fry's
+4 Callard & Bowser | Callard and Bowser
+4 Barker & Dobson | Barker and Dobson
+4 Lyons & Co | J. Lyons & Co | Lyons
+x Rolls-Royce | Harley-Davidson | Mercedes-Benz | Hewlett-Packard | Coca-Cola | Goldman Sachs | Morgan Stanley :: Joined by a hyphen or a space, not an &.
+x Tom and Jerry | Salt and pepper | Fish and chips | Romeo and Juliet :: A famous pair, but not a company or brand.

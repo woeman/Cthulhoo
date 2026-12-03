@@ -1,0 +1,136 @@
+id: types-of-homes
+text: Name a type of home that people live in.
+category: misc
+flavor: Some homes stand on stilts, some float, some roll. Down here, the homes are full of water.
+rules: Any kind of house, building or shelter that people live in, past or present, by its everyday name.
+---
+1 House | Houses | Hous
+1 Apartment | Apartments | Appartment | Apartmint
+1 Flat | Flats | Block of flats
+1 Mansion | Mansions | Manshun | Manssion
+1 Cottage | Cottages | Cotage | Cottege
+1 Caravan | Caravans | Carravan | Carivan | Motorhome | Motor home | RV | Campervan | Camper van | Camper
+1 Igloo | Igloos | Iglu | Igloe
+1 Tent | Tents
+1 Cabin | Cabins | Log cabin | Log cabins | Cabbin
+1 Castle | Castles | Castel | Casle
+1 Palace | Palaces | Pallace
+1 Treehouse | Tree house | Tree houses | Treehouses
+1 Bungalow | Bungalows | Bungalo | Bungelow
+2 Townhouse | Town house | Townhouses | Terrace | Terrace house | Terraced house | Row house | Rowhouse
+2 Unit | Units | Granny flat | Granny flats | Studio | Studio apartment | Bedsit | Studio flat
+2 Villa | Villas | Vila
+2 Duplex | Semi | Semi-detached | Semi-detached house | Semi detached | Dual occupancy
+2 Penthouse | Penthouses | Pent house
+2 Houseboat | House boat | Houseboats | Narrowboat | Narrow boat | Canal boat
+2 Hut | Huts | Shack | Shed | Shanty
+2 Tipi | Teepee | Tepee | Tipis | Wigwam | Wickiup
+2 Yurt | Yurts | Ger | Yert
+2 Chalet | Chalets | Chalay | Ski chalet | Ski lodge | Lodge
+2 Farmhouse | Farm house | Homestead | Station homestead | Ranch house | Ranch
+2 Queenslander | Queenslanders | Queensland house | Queenslander house
+2 Federation house | Weatherboard | Weatherboard house | Fibro | Fibro house | Brick veneer :: Classic Aussie suburban styles.
+2 Hostel | Hostels | Youth hostel | Boarding house | Dorm | Dormitory | Dorms | Halls of residence
+2~ Hotel | Motel | Inn :: Mostly for visitors, but some people really do live in them. Fine.
+2 Retirement village | Nursing home | Retirement home | Aged care home | Care home
+2 Tiny house | Tiny home | Tiny houses
+2 Mobile home | Trailer | Trailer home | Manufactured home | Demountable | Donga | Transportable
+2 Condo | Condominium | Condos | Condo apartment
+2 Skyscraper | High-rise | Tower block | Apartment block | Highrise | High rise
+2 Manor | Manor house | Stately home | Country house | Estate
+2 Croft | Crofts | Croft house
+2 Barn conversion | Converted barn | Warehouse conversion | Loft | Lofts
+2 Cave house | Cave dwelling | Cave | Cave home :: Some people still live in caves, like in Coober Pedy and Matera.
+2 Dugout | Dugout home | Dug-out :: Coober Pedy's underground homes.
+2 Stilt house | Stilt houses | House on stilts | Pile dwelling
+2 Longhouse | Long house | Longhouses
+2 Thatched cottage | Thatched house
+2 Mud hut | Mud house | Rondavel | Rondavels | Adobe | Adobe house | Pueblo
+2 Bach | Crib :: Kiwi holiday shacks.
+2 Holiday house | Holiday home | Beach house | Beach shack | Weekender
+2 Lighthouse | Lighthouse keeper's cottage
+2 Bunker | Fallout shelter
+2 Tower | Tower house
+2 Detached house | Single-family home | Free-standing house
+2 Split-level | Split level house | Ranch-style
+2 McMansion | McMansions :: A big new house built to look grand.
+2 Two-storey house | Double-storey | Single-storey | Two storey | Double storey
+2 Shipping container home | Container home | Container house
+2 Earthship | Earth ship :: A home built of tyres, bottles and earth.
+2 Bothy | Bothies :: A basic Scottish mountain shelter.
+2 Hogan | Hogans :: A traditional Navajo dwelling.
+2 Wurley | Humpy | Gunyah | Wurly | Mia-mia | Mia mia :: Traditional Aboriginal shelters of bark and branches.
+2 Snow house | Snowhouse
+3 Brownstone | Brownstones
+3 Shotgun house | Shotgun shack
+3 Dogtrot house | Dog trot
+3 Cape Cod | Cape Cod house
+3 Craftsman house | Craftsman bungalow
+3 Saltbox | Saltbox house
+3 Sod house | Soddy | Sod hut
+3 Quonset hut | Nissen hut | Nissen huts | Quonset
+3 A-frame | A-frame house | A frame
+3 Geodesic dome | Dome house | Dome home
+3 Prefab | Prefab house | Prefabricated house | Kit home | Modular home
+3 Hacienda | Haciendas
+3 Finca
+3 Casita | Casitas
+3 Riad | Riads :: A Moroccan house built around a courtyard garden.
+3 Kasbah | Casbah | Ksar
+3 Trullo | Trulli :: The cone-roofed stone houses of Puglia, Italy.
+3 Palazzo | Palazzi
+3 Château | Chateau | Châteaux | Chateaux
+3 Schloss
+3 Dacha | Dachas :: A Russian country cottage.
+3 Izba | Isba :: A traditional Russian log house.
+3 Khrushchyovka :: Five-storey Soviet apartment blocks.
+3 Hanok | Hanoks :: A traditional Korean house.
+3 Minka | Machiya :: Traditional Japanese farmhouses and town houses.
+3 Siheyuan | Courtyard house :: A Chinese courtyard home.
+3 Tulou | Tulous :: Huge round earth homes of the Hakka people in China.
+3 Shophouse | Shophouses
+3 HDB flat | HDB | Hawker flat :: Singapore's public housing.
+3 Haveli | Havelis :: An Indian mansion around a courtyard.
+3 Bahay kubo | Nipa hut :: A Filipino stilt hut.
+3 Rumah | Rumah panggung
+3 Fale | Fales :: A Samoan open-sided house.
+3 Whare | Wharenui :: A Māori house.
+3 Bure | Bures :: A Fijian thatched house.
+3 Grass hut | Grass house | Thatched hut
+3 Blackhouse | Black house :: A traditional Scottish Highlands and Hebrides house.
+3 Council flat | Council house | Housing commission | Housing commission flat | Public housing | Social housing
+3 Maisonette | Maisonettes
+3 Garden flat | Basement flat
+3 Mews | Mews house
+3 Almshouse | Almshouses
+3 Vicarage | Rectory | Parsonage | Manse
+3 Gatehouse | Lodge house
+3 Pied-à-terre | Pied a terre
+3 Granny annexe | Annexe | Annex
+3 Sleep-out | Sleepout :: An Aussie and Kiwi enclosed verandah for sleeping.
+3 Cubby house | Cubby | Wendy house | Playhouse :: For kids, at least.
+3 Quinzhee | Quinzee :: A snow shelter dug out of a pile of snow.
+3 Lean-to | Lean to
+3 Bivouac | Bivvy | Bivvy bag
+3 Swag | Swags :: An Aussie canvas bedroll.
+3 Vardo | Romani wagon | Bow-top wagon | Bow top caravan | Wagon
+3 Covered wagon | Conestoga wagon
+3 Boat | Yacht | Liveaboard
+3 Floating home | Floating house
+3 Bunkhouse | Shearers' quarters
+3 Barracks | Army barracks
+3 Monastery | Convent | Abbey | Priory :: Monks and nuns live there.
+3 Crannog :: An ancient Scottish and Irish house built on an artificial island in a lake.
+3 Broch :: An Iron Age stone tower home in Scotland.
+3 Roundhouse | Round house :: An Iron Age British home.
+3 Pit house | Pithouse
+3 Cliff dwelling | Cliff dwellings
+3 Plank house
+3 Earth lodge
+3 Wattle and daub house
+3 Domus | Insula :: Roman houses and apartment blocks.
+4 Shikumen
+4 Kampung house
+6 Yaodong :: Cave homes dug into the soft loess hills of northern China, still home to millions of people.
+x Home | Room | Bedroom | Kitchen | Garage :: That is a home itself or a room. Name a type.
+x Nest | Burrow | Den | Hive | Kennel | Stable :: A home for animals, not people.

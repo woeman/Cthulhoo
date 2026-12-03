@@ -1,0 +1,160 @@
+id: electronic-components
+text: Name an electronic or electrical component.
+category: science
+flavor: Little parts with coloured stripes and silver legs. Wire them up wrong and something hums in the dark.
+rules: Any component or part used to build electric or electronic circuits, from a simple switch to a microchip.
+---
+1 Resistor | Resistors | Resister | Resistir
+1 Capacitor | Capacitors | Capaciter | Condenser | Cap
+1 Battery | Batteries | Cell | Batery | Battary
+1 LED | Light-emitting diode | Light emitting diode | LEDs
+1 Switch | Switches | Light switch | Toggle switch
+1 Wire | Wires | Cable | Lead | Jumper wire
+1 Transistor | Transistors | Transister
+1 Light bulb | Bulb | Globe | Lightbulb | Lamp | Filament lamp
+1 Diode | Diodes
+1 Microchip | Chip | Integrated circuit | IC | Silicon chip | Micro chip
+2 Fuse | Fuses
+2 Circuit breaker | Breaker | Safety switch | RCD
+2 Motor | Electric motor | DC motor | Motors
+2 Buzzer | Piezo buzzer | Beeper
+2 Speaker | Loudspeaker | Speakers
+2 Microphone | Mic
+2 Inductor | Coil | Inductors | Choke
+2 Transformer | Transformers
+2 Relay | Relays
+2 Potentiometer | Pot | Variable resistor | Rheostat
+2 Thermistor
+2 LDR | Light-dependent resistor | Photoresistor | Light dependent resistor
+2 Photodiode
+2 Solar cell | Solar panel | Photovoltaic cell | PV cell
+2 Breadboard
+2 Circuit board | PCB | Printed circuit board | Motherboard
+2 Push button | Pushbutton | Button | Push switch
+2 Reed switch
+2 Crocodile clip | Alligator clip | Croc clip
+2 Terminal | Terminal block
+2 Plug | Socket | Power point | Outlet | Power socket
+2 Connector | Connectors | Header pins
+2 Solder | Soldering
+2 Heat sink | Heatsink
+2 Fan | Cooling fan
+2 Microcontroller | Arduino | Raspberry Pi | Micro:bit
+2 Microprocessor | CPU | Processor
+2 Memory chip | RAM | ROM | EEPROM | Flash memory
+2 Logic gate | AND gate | OR gate | NOT gate | NAND gate | Logic gates
+2 Op-amp | Operational amplifier | Op amp
+2 Amplifier | Amp
+2 Oscillator | Crystal oscillator | Quartz crystal | Crystal
+2 Timer chip | 555 timer | 555
+2 Voltage regulator | Regulator
+2 Rectifier | Bridge rectifier
+2 Zener diode | Zener
+2 Thyristor | SCR
+2 Triac
+2 MOSFET | Mosfet | FET | Field-effect transistor
+2 Vacuum tube | Valve | Thermionic valve | Vacuum tubes
+2 Cathode ray tube | CRT
+2 Electromagnet | Solenoid
+2 Magnet | Magnets
+2 Sensor | Sensors
+2 Thermocouple
+2 Antenna | Aerial
+2 Electrode | Anode | Cathode
+2 Earth wire | Ground | Earth
+2 Neutral wire | Active wire | Live wire
+2 Insulator | Insulation | Insulating tape
+2 Conductor
+2 Generator | Dynamo | Alternator
+2 Servo | Servo motor
+2 Stepper motor | Stepper
+2 Piezoelectric crystal | Piezo
+2 Seven-segment display | 7-segment display
+2 LCD | Liquid crystal display | Screen | Display
+2 OLED
+2 Photocell
+2 Infrared sensor | IR sensor | PIR sensor | Motion sensor
+2 Ultrasonic sensor
+2 Accelerometer
+2 Gyroscope
+2 Hall effect sensor | Hall sensor
+2 Optocoupler | Opto-isolator
+2 Varistor
+2 Supercapacitor | Ultracapacitor
+2 Electrolytic capacitor
+2 Ceramic capacitor
+2 Variable capacitor | Trimmer
+2 Lithium-ion battery | Lithium battery | Li-ion
+2 Button cell | Coin cell | Watch battery
+2 AA battery | AAA battery | 9V battery
+2 Power supply | Power pack | Adaptor | Adapter | Charger
+2 Ammeter
+2 Voltmeter
+2 Galvanometer
+3 Varactor | Varicap
+3 Schottky diode
+3 Tunnel diode
+3 Laser diode
+3 Photomultiplier
+3 Phototransistor
+3 Darlington transistor | Darlington pair
+3 IGBT
+3 JFET
+3 BJT | Bipolar junction transistor
+3 NPN transistor | PNP transistor
+3 Triode | Pentode | Tetrode
+3 Magnetron
+3 Klystron
+3 Nixie tube
+3 Neon lamp | Neon bulb
+3 Dekatron
+3 Memristor
+3 Ferrite bead | Ferrite core
+3 Toroid | Toroidal transformer
+3 Balun
+3 Crystal earpiece | Earpiece
+3 Cat's whisker detector | Crystal radio detector
+3 Spark gap
+3 Voltaic pile
+3 Wheatstone bridge
+3 Strain gauge
+3 RTD | Resistance thermometer
+3 Photogate
+3 Encoder | Rotary encoder
+3 Joystick
+3 Keypad | Membrane keypad
+3 DIP switch
+3 Rocker switch
+3 Slide switch
+3 Tilt switch | Mercury switch
+3 Limit switch
+3 Microswitch
+3 Contactor
+3 Fuse holder
+3 Jumper | Jumper cap
+3 IC socket
+3 Shift register
+3 Multiplexer
+3 Flip-flop | Latch
+3 Counter chip
+3 ADC | Analogue-to-digital converter
+3 DAC | Digital-to-analogue converter
+3 FPGA
+3 ASIC
+3 GPU
+3 Bluetooth module
+3 Wi-Fi module
+3 RFID tag | RFID
+3 SIM card
+3 SD card | Memory card
+3 USB port | USB
+3 HDMI
+3 Ribbon cable
+3 Coaxial cable | Coax
+3 Fibre optic | Optical fibre | Fiber optic
+3 Veroboard | Stripboard
+3 Heat-shrink | Heat shrink tubing
+3 Electrical tape
+6 Leyden jar :: The first capacitor, made in the 1740s: a glass jar lined with metal foil that could store a startling static shock.
+x Electricity | Current :: That is what flows through the parts, not a part itself.
+x Volt | Ohm | Amp hour :: That is a unit of measurement, not a component.

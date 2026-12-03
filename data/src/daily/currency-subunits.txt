@@ -1,0 +1,90 @@
+id: currency-subunits
+text: Name a small unit of money that makes up part of a bigger one, like the cent.
+category: misc
+flavor: Small change sinks fastest. The trench floor is carpeted with the tiny coins of a hundred nations.
+rules: Any named fraction (subunit) of a currency, current or historic, such as 100 of them making one dollar.
+---
+1 Cent | Cents | Sent | Cent coin | Eurocent | Euro cent
+1 Penny | Pence | Pennies | Pennys | P | Pense
+1 Centavo | Centavos | Sentavo | Centavoes
+1 Centime | Centimes | Santime | Centeme
+1 Kopek | Kopeck | Kopeks | Kopecks | Kopeyka | Kopeika | Copeck
+1 Paisa | Paise | Paisas | Paysa | Pice
+1 Pfennig | Pfennigs | Pfenning | Fennig | Pfenig
+1 Céntimo | Centimo | Céntimos | Centimos | Sentimo
+1 Shilling | Shillings | Bob | Schilling
+1 Dime | Dimes | Disme
+2+~ Nickel / Nickels | Quarter / Quarters :: A coin rather than a unit of its own, but small change in your pocket counts down here.
+2 Farthing | Farthings | Farthin
+2 Halfpenny | Ha'penny | Hapenny | Half penny | Half-penny | Haypenny
+2 Fen | Fen coin | Chinese fen
+2 Jiao | Mao | Chinese jiao
+2 Sen | Malaysian sen | Japanese sen
+2 Satang | Thai satang | Satangs
+2 Fils | Fils coin
+2 Halala | Halalah | Halalas
+2 Piastre | Piaster | Qirsh | Ersh | Girsh | Piastres
+2 Agora | Agorot | Agoras
+2 Kuruş | Kurus | Kurush | Kurush coin
+2 Öre | Ore | Øre | Oere | Oere coin
+2 Grosz | Groszy | Grosze | Polish grosz
+2 Groschen | Austrian groschen | Grosschen
+2 Rappen | Swiss rappen | Rapen
+2 Centesimo | Centesimi | Centésimo | Centesimos
+2 Lepton | Lepta | Leptá
+2 Para | Paras | Yugoslav para | Ottoman para
+2 Chon | Jeon | Chun | Korean jeon
+2 Kobo | Nigerian kobo
+2 Pesewa | Pesewas | Ghanaian pesewa
+2 Anna | Annas | Indian anna
+2 Mill | Mil | Mills | Mils
+2 Sou | Sous | Sol | French sou
+2 Denier | Deniers
+2 Soldo | Soldi | Italian soldo
+2 Heller | Hellers | Haléř | Haler | Halier | Haléře
+2 Fillér | Filler | Fillér coin
+2 Stotinka | Stotinki | Stotinkas
+2 Ban | Bani | Romanian ban
+2 Kopiyka | Kopiyky | Kopiika | Ukrainian kopiyka
+2 Toea | PNG toea | Papua New Guinea toea
+2 Sentimo | Philippine sentimo
+3 Tetri | Georgian tetri
+3 Luma | Armenian luma
+3 Qəpik | Qepik | Gapik | Azerbaijani qəpik
+3 Tiyin | Tyiyn | Tiyn | Tïın | Tiyins
+3 Tenge | Turkmen tenge | Teňňe
+3 Diram | Dirams | Tajik diram
+3 Dirham | Dirhams | Qatari dirham | Libyan dirham
+3 Baisa | Baiza | Baisas | Omani baisa
+3 Millime | Millimes | Tunisian millime
+3 Poisha | Paisha | Bangladeshi poisha
+3 Pya | Pyas | Myanmar pya | Burmese pya
+3 Att | Laotian att | Lao att
+3 Hao | Xu | Vietnamese hao
+3 Chetrum | Chhertum | Bhutanese chetrum
+3 Laari | Laaree | Maldivian laari
+3 Pul | Puls | Afghan pul
+3 Mongo | Möngö | Mongolian mongo
+3 Thebe | Botswana thebe
+3 Ngwee | Zambian ngwee
+3 Tambala | Malawian tambala
+3 Butut | Bututs | Gambian butut
+3 Santim | Santims | Santimi | Ethiopian santim | Latvian santims | Moroccan santim
+3 Centas | Centai | Lithuanian centas
+3 Seniti | Tongan seniti
+3 Sene | Samoan sene
+3 Avo | Avos | Macanese avo
+3 Lisente | Sente | Lesotho sente
+3 Eyrir | Aurar | Icelandic eyrir
+3 Lipa | Lipe | Croatian lipa
+3 Deni | Macedonian deni
+3 Qindarka | Qintar | Qindar | Albanian qindarka
+3 Kreuzer | Kreutzer | Austrian kreuzer
+3 Obol | Obolus | Obols | Greek obol
+3 Rin | Japanese rin
+3 Cash | Wen | Chinese cash
+5 Khoums | Khoum | Mauritanian khoums
+4+~ Sixpence / Tanner | Threepence / Thruppence / Threepenny bit | Half crown / Halfcrown / Half-crown | Florin | Crown | Groat / Groats | Mite / Mites :: An old coin worth a handful of pennies or shillings, not a unit of its own, but the deep counts it.
+6 Iraimbilanja | Iraimbilanjas :: Madagascar's ariary is split into five iraimbilanja, not a hundred, so it is one of the last currencies on Earth that is not decimal.
+x Dollar | Pound | Euro | Yen | Rupee | Peso | Franc | Mark | Rouble | Yuan | Won :: That is the big unit itself. Name one of the smaller pieces it splits into.
+x Loonie | Toonie | Sovereign | Guinea :: A coin with its own nickname, but not a named unit of account.

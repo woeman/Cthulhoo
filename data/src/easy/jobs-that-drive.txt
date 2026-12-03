@@ -1,0 +1,84 @@
+id: jobs-that-drive
+text: Name a job where you drive a vehicle.
+category: misc
+flavor: Headlights crawl along the seabed road. Someone down here is always on a delivery run.
+rules: Any job where driving, riding or steering a car, truck, bus, train, boat, plane or machine is a big part of the work.
+---
+1 Truck driver | Truckie | Trucker | Truck drivers | Lorry driver | Truck drver | Truckdriver | Semi driver | Road train driver
+1 Bus driver | Bus drivers | Busdriver | Bus driva | School bus driver | Coach driver
+1 Taxi driver | Taxi | Cabbie | Cab driver | Cabby | Taxi drivers | Taxie driver | Taxi drvier
+1 Uber driver | Uber | Rideshare driver | Ride share driver | Didi driver | Ola driver | Lyft driver
+1 Pilot | Pilots | Airline pilot | Plane pilot | Pilote | Pliot | Helicopter pilot | Fighter pilot
+1 Train driver | Train drivers | Engine driver | Locomotive driver | Tram driver | Train conductor
+1 Delivery driver | Delivery man | Delivery person | Courier | Couriers | Parcel delivery | Delivery driva | Deliveryman
+1 Racing driver | Race car driver | Racecar driver | F1 driver | Formula One driver | Formula 1 driver | Racing drivers | Supercars driver | Rally driver | NASCAR driver
+1 Police officer | Police | Cop | Highway patrol | Police driver | Policeman | Policewoman | Copper
+1 Ambulance driver | Paramedic | Ambo | Ambulance officer | Paramedics | Parramedic
+1 Firefighter | Fire truck driver | Fireman | Firie | Fire engine driver | Firefighters
+1 Postie | Postman | Postwoman | Mail carrier | Mailman | Postal worker | Post man | Postie on a motorbike
+1 Garbage truck driver | Garbo | Garbage collector | Rubbish truck driver | Bin man | Binman | Garbageman | Garbage man
+1 Chauffeur | Chauffer | Shofur | Limo driver | Limousine driver | Private driver | Shofer
+2 Tractor driver | Farmer | Farmers | Tractor operator | Harvester driver | Header driver
+2 Forklift driver | Forklift operator | Fork lift driver | Forklifter
+2 Crane operator | Crane driver | Crane operater
+2 Bulldozer driver | Bulldozer operator | Dozer driver | Excavator operator | Digger driver | Earthmover | Plant operator
+2 Tow truck driver | Tow truck | Tow driver | Towie | Wrecker driver
+2 Ice cream van driver | Mr Whippy | Ice cream truck driver | Ice cream man | Mr Whippy driver
+2 Food truck owner | Food truck driver | Food van owner
+2 Driving instructor | Driving teacher | Driving instucter | Driving school
+2 Ship captain | Captain | Sea captain | Skipper | Boat captain | Ferry captain | Ferry driver
+2 Sailor | Sailors | Seaman | Deckhand | Boat driver
+2 Astronaut | Astronauts | Austronaut | Space shuttle pilot
+2~ Jockey | Jockeys | Jocky | Horse rider :: You ride rather than drive, but the deep counts it.
+2 Motorbike courier | Motorcycle courier | Bike courier | Food delivery rider | Uber Eats driver | Uber Eats | DoorDash driver | Menulog driver | Deliveroo rider
+2 Removalist | Removalists | Removal man | Mover | Moving truck driver | Removals
+2 Cement truck driver | Concrete truck driver | Concrete agitator driver | Cement mixer driver
+2 Tanker driver | Fuel tanker driver | Petrol tanker driver | Milk tanker driver
+2 Street sweeper driver | Street sweeper | Road sweeper
+2 Snowplough driver | Snow plow driver | Snowplough operator
+2 Monster truck driver | Monster truck | Stunt driver | Stunt man | Stuntman | Stunt woman
+2 Tour bus driver | Tour driver
+2 Army driver | Tank driver | Tank commander
+2 Security van driver | Armoured car driver | Cash van driver | Armaguard
+2 Valet | Valet parker | Valet parking | Parking valet
+2 Ride-on mower driver | Lawn mower man | Mower man
+2 Mine truck driver | Haul truck driver | Dump truck driver | Mining truck driver
+2 Golf cart driver | Buggy driver
+2 Rally co-driver | Co-driver | Navigator
+2 Kart racer | Go-kart racer | Karting driver
+2 Speedway rider | Motocross rider | MotoGP rider | Motorbike racer | Motorcycle racer | Superbike rider
+2 Bike messenger | Cycle courier | Pedicab driver | Rickshaw driver | Tuk-tuk driver | Tuk tuk driver
+2 Drone pilot | Drone operator
+2 Airport bus driver | Shuttle driver | Shuttle bus driver | Airport shuttle driver
+2 Baggage tractor driver | Tug driver | Ramp worker | Baggage handler
+2 Refueller | Aircraft refueller
+2 Tugboat captain | Tugboat driver | Tug master
+2 Water taxi driver | Water taxi | Gondolier | Gondola driver
+2 Harbour pilot | Marine pilot
+2 Crop duster | Crop-dusting pilot | Ag pilot | Agricultural pilot
+2 Flying doctor | Royal Flying Doctor | RFDS pilot
+3 Zamboni driver | Ice resurfacer driver | Ice resurfacing machine driver
+3 Grader driver | Road grader operator | Road roller driver | Steamroller driver
+3 Cherry picker operator | Elevating work platform operator | EWP operator
+3 Reach stacker driver | Straddle carrier driver | Container crane driver | Port driver
+3 Dog catcher | Ranger | Council ranger | Animal control officer
+3 Parking inspector | Parking officer | Grey ghost | Parking ranger
+3 Pizza delivery driver | Pizza delivery | Pizza guy | Domino's driver
+3 Milkman | Milko | Milk man | Milkie
+3 Bread delivery driver | Bread van driver | Baker's delivery
+3 Lunch van driver | Coffee van | Coffee van driver | Mobile coffee
+3 Mobile library driver | Bookmobile driver | Library van driver
+3 Camel driver | Camel train driver | Cameleer
+3 Horse and cart driver | Carriage driver | Coachman | Cart driver | Wagon driver
+3 Hot air balloon pilot | Balloonist | Balloon pilot
+3 Submarine captain | Submariner | Submarine driver
+3 Jet ski instructor | Jetski driver
+3 Rescue boat driver | Lifeguard | IRB driver | Inflatable rescue boat driver
+3 Speedboat driver | Ski boat driver | Water ski boat driver
+3 Chairlift operator | Ski lift operator | Snowcat driver | Piste basher driver
+3 Roller coaster operator | Ride operator | Dodgem operator
+4 Fire truck tillerman | Tillerman | Tiller driver
+4 Gritter driver | Salt truck driver
+4 Pace car driver | Safety car driver
+6 Bullocky | Bullock driver | Bullock team driver :: In colonial Australia, bullockies drove teams of bullocks hauling wool and timber, and were famous for colourful language.
+x Car | Truck | Bus | Train | Vehicle | Road | Licence | Driving :: That is the vehicle or the skill. What is the job?

@@ -1,0 +1,124 @@
+id: jobs-with-food
+text: Name a job that has to do with food.
+category: food
+flavor: Something is always cooking in the galley of the sunken liner, though nobody can say who is stirring the pot.
+rules: Any job that grows, catches, makes, cooks, sells, serves, delivers or studies food or drink.
+---
+1 Chef | Chefs | Head chef | Shef | Cheff | Executive chef | Sous chef | Pastry chef
+1 Cook | Cooks | Short order cook | Line cook | Kook
+1 Baker | Bakers | Bakker | Pastry cook
+1 Butcher | Butchers | Bucher | Butchur
+1 Farmer | Farmers | Dairy farmer | Wheat farmer | Fruit farmer | Vegetable farmer | Cattle farmer | Farmar
+1 Waiter | Waitress | Waiters | Waitstaff | Wait staff | Server | Waitor | Food server | Table waiter
+1 Barista | Baristas | Barrista | Coffee maker
+1 Fisherman | Fisher | Fishermen | Fisherwoman | Fishing | Commercial fisher | Fishman
+1 Grocer | Greengrocer | Fruit shop owner | Fruiterer | Fruit and veg shop | Grocers
+1 Checkout operator | Cashier | Checkout person | Supermarket worker | Checkout chick | Shelf stacker | Supermarket cashier
+1 Fast food worker | McDonald's worker | Maccas worker | Burger flipper | Crew member | Fast food crew
+1 Food delivery driver | Delivery driver | Uber Eats driver | Pizza delivery driver | Pizza delivery | DoorDash driver | Deliveroo rider | Menulog driver
+2 Kitchen hand | Kitchenhand | Dishwasher | Dish hand | Dishie | Dish pig | Scullery maid
+2 Bartender | Barman | Barmaid | Bar staff | Barkeep | Mixologist | Cocktail maker
+2 Pizza maker | Pizzaiolo | Pizza chef
+2 Cake decorator | Cake maker | Cake designer | Cake artist
+2 Chocolatier | Chocolate maker | Chocolatiere
+2 Confectioner | Lolly maker | Sweet maker | Candy maker
+2 Ice cream maker | Gelato maker | Gelataio | Ice cream seller | Ice cream man | Mr Whippy
+2 Cheesemaker | Cheese maker | Fromager | Cheese monger | Cheesemonger
+2 Winemaker | Wine maker | Vintner | Sommelier | Wine waiter | Viticulturist
+2 Brewer | Beer brewer | Brewers | Brewmaster | Brew master
+2 Food critic | Restaurant critic | Food reviewer | Food writer | Food blogger
+2 Food scientist | Food technologist | Flavour scientist | Food chemist
+2 Nutritionist | Dietitian | Dietician | Nutritionest
+2 Food stylist | Food photographer
+2 TV chef | Celebrity chef | MasterChef judge | Cooking show host
+2 Caterer | Catering | Caterers | Catering manager
+2 Restaurant owner | Restaurateur | Restauranteur | Cafe owner | Café owner | Restaurant manager
+2 Maître d' | Maitre d | Head waiter | Host | Hostess | Restaurant host
+2 Canteen worker | Canteen lady | Tuckshop lady | Lunch lady | School cook | Dinner lady
+2 Food truck owner | Food van owner | Food truck operator
+2 Market stall holder | Stallholder | Market seller | Farmers market seller
+2 Fishmonger | Fish seller | Fish shop owner | Fish and chip shop owner | Fishmongers
+2 Deli worker | Delicatessen worker | Deli owner | Deli assistant
+2 Sandwich maker | Sandwich artist | Subway worker
+2 Kebab shop owner | Kebab maker | Kebab man
+2 Sushi chef | Sushi maker | Itamae
+2 Pitmaster | BBQ chef | Barbecue chef | Grill cook | Griller
+2 Beekeeper | Bee keeper | Apiarist | Honey farmer
+2 Orchardist | Fruit grower | Apple grower | Fruit picker | Fruitpicker
+2 Market gardener | Vegetable grower | Veggie grower
+2 Rice farmer | Rice grower
+2 Grazier | Cattle station owner | Rancher | Stockman | Jackaroo | Jillaroo
+2 Dairy worker | Milker | Dairy hand | Milkmaid
+2 Poultry farmer | Chicken farmer | Egg farmer
+2 Pig farmer | Pig breeder
+2 Oyster farmer | Fish farmer | Aquaculture farmer | Prawn farmer | Mussel farmer
+2 Crab fisher | Cray fisherman | Lobster fisherman | Prawn trawler | Trawlerman
+2 Abattoir worker | Meatworker | Slaughterman | Boner | Meat packer
+2 Miller | Flour miller | Grain miller
+2 Food factory worker | Process worker | Packer | Food packer | Production line worker
+2 Food inspector | Health inspector | Food safety officer | Biosecurity officer
+2 Milkman | Milko | Milk man
+2 Room service attendant | Room service | Hotel waiter
+2 Flight attendant | Air hostess | Steward | Stewardess | Cabin crew
+2 Tea lady | Tea maker | Tea taster | Tea blender
+2 Coffee roaster | Coffee taster | Coffee grower | Coffee farmer
+2 Chocolate taster | Taste tester | Food taster | Ice cream taster
+2 Mushroom grower | Mushroom farmer | Mushroom picker
+2 Truffle hunter | Truffle farmer
+2+ Cocoa farmer | Sugar cane farmer / Cane farmer | Banana farmer | Mango farmer | Avocado farmer
+2+ Potato farmer | Strawberry farmer | Tomato grower
+2 Hunter | Hunters :: Hunters gather food the oldest way of all.
+2 Forager | Wild food forager | Bush tucker guide
+2 Cooking teacher | Cooking school teacher | Home economics teacher | Food tech teacher
+2 Recipe writer | Cookbook author | Cookbook writer | Food editor
+2 Food YouTuber | Food influencer | Mukbanger
+2 Supermarket manager | Grocery store manager | Store manager
+2 Vending machine filler | Vending machine operator
+3 Saucier | Sauce chef | Saucemaker
+3+ Rotisseur / Roast chef | Poissonnier / Fish chef | Garde manger | Commis chef / Commis
+3+ Boulanger | Pâtissier / Patissier
+3 Charcutier | Charcuterie maker | Smallgoods maker | Sausage maker
+3+ Noodle maker | Pasta maker | Dumpling maker
+3+ Tortilla maker | Bread maker
+3 Oyster shucker | Shucker
+3+ Chef de partie | Chef de cuisine | Expediter / Expeditor
+3+ Busser / Bus boy / Busboy | Food runner / Runner
+3 Barback | Glassie | Glassy | Glass collector
+3 Cicerone | Beer sommelier
+3 Tea master | Tea ceremony master
+3 Distiller | Distillers | Spirit maker
+3+ Cider maker / Cidermaker | Mead maker
+3 Juice bar worker | Smoothie maker | Juicer
+3+ Popcorn seller | Fairy floss maker / Candy floss maker | Show food seller
+3 Hot dog seller | Hot dog vendor | Street food vendor | Hawker
+3 Chef's apprentice | Apprentice chef | Apprentice baker | Apprentice butcher
+3 Food bank worker | Food bank volunteer | Soup kitchen volunteer | OzHarvest driver
+3 Wine taster | Wine judge | Master of Wine
+3 Flavourist | Flavorist
+3 Dog food taster | Pet food taster :: Yes, pet food makers really do pay people to taste-test.
+3 Agronomist | Agricultural scientist | Plant breeder
+3 Agricultural pilot | Crop duster
+3 Harvester driver | Header driver | Combine driver
+3+ Sheep farmer | Goat farmer | Deer farmer | Emu farmer | Crocodile farmer
+3 Seaweed farmer | Seaweed harvester
+3 Maple syrup farmer | Sugar maker
+3+ Saffron farmer | Vanilla farmer | Spice farmer / Spice trader
+3 Olive farmer | Olive grower | Olive oil maker
+3 Nut farmer | Macadamia farmer | Almond farmer
+3 Fruit packer | Packing shed worker
+3 Grocery delivery driver | Woolies delivery driver
+3 Cake shop owner | Patisserie owner
+3+ Doughnut maker / Donut maker | Bagel maker | Croissant maker
+3 Pie maker | Pie shop owner
+3 Egg grader | Egg candler
+3 Hospital food worker | Hospital kitchen worker | Hospital chef
+3 Army cook | Ship's cook | Galley cook | Cook on a ship
+3 Camp cook | Shearers' cook | Station cook
+4 Gastronome | Gastronomer | Gourmet
+4 Food historian | Food anthropologist
+4 Cellar door host | Cellar hand
+4 Fishwife | Fish wife
+4 Victualler | Licensed victualler | Purser
+4 Chef to the king | Royal chef | White House chef
+6 Royal food taster | Food taster for a king | King's taster :: At royal courts long ago, tasters sampled the king's food and drink first, to make sure nothing in it was poisoned.
+x Food | Eating | Restaurant | Kitchen | Cafe | Supermarket | Dinner :: That is the food or the place. What is the job?

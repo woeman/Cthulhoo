@@ -1,0 +1,317 @@
+# Name something or someone from the 1950s.
+
+Question id: `things-from-the-1950s` · category: history · source: `data/daily-more.json`
+
+Rules: Any real person, object, invention, fashion, event or craze that belongs to the years 1950 to 1959, anywhere in the world.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (286 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Elvis Presley — Elvis | The King | Elvis Presly | Elvis Pressley
+- Rock and roll — Rock 'n' roll | Rock and Roll music
+- Jukebox — Jukeboxes
+- Hula hoop — Hula hoops | Hoola hoop
+- Poodle skirt — Poodle skirts | Circle skirt
+- Milk bar — Milk bars | Milkshake | Milkshakes | Soda fountain | Malt shop
+- Drive-in — Drive-in cinema | Drive-in theatre | Drive-in movies
+- Television — TV | Black and white TV | Black-and-white television | Telly
+- Marilyn Monroe — Marilyn | Marylin Monroe | Marilyn Monro
+- Coronation of Elizabeth II — Coronation | Queen's coronation | 1953 coronation
+
+### Tier 2: common (189)
+
+- Queen Elizabeth II — Elizabeth II | The Queen | Young Queen
+- 1956 Melbourne Olympics — Melbourne Olympics | Melbourne 1956 | Friendly Games
+- Dawn Fraser — Fraser
+- Betty Cuthbert — Golden Girl
+- Shirley Strickland
+- Murray Rose
+- Johnny O'Keefe — JOK | The Wild One | Six O'Clock Rock
+- TCN-9 — Bruce Gyngell | Australian TV | Australian television
+- Holden FJ — FJ Holden | Holden FX | FX Holden | Holden
+- Snowy Mountains Scheme — Snowy Scheme | Snowy Hydro
+- Hills Hoist — Rotary clothesline
+- Victa mower — Victa | Lawn mower | Rotary mower
+- Esky
+- Ten-pound Poms — £10 Poms | Assisted migration | Migrants
+- Robert Menzies — Menzies | Ming
+- Petrov Affair — Petrov
+- Sputnik — Sputnik 1 | Sputnik 2 | Laika
+- Space Race
+- NASA
+- Polio vaccine — Salk vaccine | Jonas Salk | Salk | Sabin vaccine
+- DNA double helix — Double helix | DNA | Watson and Crick | Crick and Watson | Rosalind Franklin
+- Mount Everest climb — Edmund Hillary | Hillary | Tenzing Norgay | Tenzing | Everest 1953
+- Roger Bannister — Four-minute mile | Bannister
+- John Landy — Landy
+- Cold War
+- Korean War — Korea
+- Red Scare — McCarthyism | Joseph McCarthy | McCarthy
+- Iron Curtain
+- Duck and cover — Bomb shelter | Fallout shelter
+- Hydrogen bomb — H-bomb | Atomic tests
+- Dwight Eisenhower — Eisenhower | Ike | I Like Ike
+- Richard Nixon — Nixon
+- Winston Churchill — Churchill
+- Anthony Eden — Eden | Suez Crisis | Suez
+- Nikita Khrushchev — Khrushchev
+- Joseph Stalin — Stalin
+- Mao Zedong — Mao
+- Fidel Castro — Castro | Cuban Revolution | Che Guevara | Che
+- Rosa Parks — Montgomery bus boycott | Bus boycott
+- Martin Luther King Jr. — Martin Luther King | MLK
+- Brown v. Board of Education — Brown v Board
+- Little Rock Nine
+- Civil rights movement
+- European Economic Community — EEC | Treaty of Rome
+- Ghana independence — Kwame Nkrumah | Nkrumah
+- Disneyland
+- Walt Disney — Disney
+- Lady and the Tramp
+- Peter Pan film
+- Cinderella film
+- Sleeping Beauty film
+- Alice in Wonderland film
+- Mickey Mouse Club — Mouseketeers
+- I Love Lucy — Lucille Ball | Lucy
+- The Honeymooners
+- Leave It to Beaver
+- Lassie
+- The Lone Ranger
+- Davy Crockett — Coonskin cap
+- Superman TV — Adventures of Superman
+- The Goon Show — Goons | Spike Milligan
+- Hancock's Half Hour — Tony Hancock
+- Blue Peter
+- Andy Pandy
+- Muffin the Mule
+- Bill and Ben — Flower Pot Men
+- Sooty
+- Captain Pugwash
+- James Dean — Rebel Without a Cause
+- Marlon Brando — Brando | On the Waterfront
+- Grace Kelly
+- Audrey Hepburn — Hepburn | Roman Holiday
+- Doris Day
+- Frank Sinatra — Sinatra | Ol' Blue Eyes
+- Dean Martin
+- Bing Crosby
+- Nat King Cole
+- Chuck Berry
+- Little Richard
+- Buddy Holly — The Crickets
+- Jerry Lee Lewis
+- Fats Domino
+- Bill Haley — Rock Around the Clock | Bill Haley and His Comets
+- Ray Charles
+- Johnny Cash
+- Everly Brothers
+- Ricky Nelson
+- Cliff Richard
+- Lonnie Donegan — Skiffle
+- Miles Davis — Kind of Blue
+- Ella Fitzgerald
+- Billie Holiday
+- Louis Armstrong
+- Alfred Hitchcock — Hitchcock | Rear Window | Vertigo
+- Ben-Hur
+- Singin' in the Rain — Singing in the Rain | Gene Kelly
+- The Ten Commandments film
+- Godzilla
+- Seven Samurai — Akira Kurosawa
+- Some Like It Hot
+- Sci-fi B movies — Flying saucer films | The Day the Earth Stood Still
+- Flying saucers — UFOs | UFO craze
+- 3D glasses — 3D movies | 3-D films
+- Cinemascope — Widescreen
+- Charlie Brown — Peanuts | Snoopy | Charles Schulz
+- Dennis the Menace
+- Mad magazine — MAD | Alfred E. Neuman
+- The Cat in the Hat — Dr. Seuss
+- The Lion, the Witch and the Wardrobe — Narnia | C. S. Lewis
+- The Lord of the Rings — J. R. R. Tolkien | Tolkien
+- Charlotte's Web
+- Paddington Bear — Paddington | A Bear Called Paddington
+- Lord of the Flies
+- The Catcher in the Rye
+- James Bond novels — Casino Royale | Ian Fleming
+- Barbie — Barbie doll
+- Lego bricks — Lego
+- Frisbee — Pluto Platter
+- Mr. Potato Head
+- Play-Doh — Playdough
+- Matchbox cars — Matchbox
+- Scrabble
+- Yahtzee
+- Silly Putty
+- Pogo stick
+- Roller skates
+- Transistor radio — Transistor | Pocket radio
+- Vinyl records — LPs | 45s | Singles | Long-playing record
+- Record player — Turntable | Hi-fi | Stereo
+- Credit card — Diners Club
+- TV dinner — TV dinners | Swanson
+- Fish fingers — Fish sticks
+- Tupperware — Tupperware party
+- Nylon stockings — Nylons | Stockings
+- Sunglasses — Cat-eye glasses | Wayfarers | Ray-Ban Wayfarer
+- Leather jacket — Leather jackets
+- Blue jeans — Jeans | Denim
+- Teddy boys — Teddy boy | Teds
+- Greasers — Greaser
+- Quiff — Pompadour | Ducktail | DA haircut
+- Ponytail — Ponytails
+- Bobby socks — Bobby soxers | Bobby sox
+- Saddle shoes
+- Brothel creepers — Creepers
+- Petticoat — Petticoats | Crinoline petticoat
+- Twinset
+- Pillbox hat
+- Beatniks — Beat Generation | Jack Kerouac | On the Road | Allen Ginsberg
+- Cadillac — Pink Cadillac | Tail fins
+- Chevrolet Bel Air — Chevy Bel Air | Bel Air
+- Ford Thunderbird — Thunderbird
+- Volkswagen Beetle — VW Beetle | Beetle
+- Mini — Austin Mini | Morris Mini-Minor
+- Vespa — Lambretta | Scooter | Mods
+- Fiat 500
+- Citroën DS
+- Jet airliner — Comet | de Havilland Comet | Boeing 707
+- Hovercraft
+- Nuclear power station — Calder Hall
+- Computers — UNIVAC | Mainframe | Room-sized computer
+- Fortran
+- Integrated circuit — Microchip
+- Video recorder — Videotape | Ampex
+- Polaroid — Instant camera
+- Ballpoint pen — Biro | Bic | Bic Cristal
+- Velcro
+- Super Glue
+- Seat belts — Three-point seat belt
+- Pacemaker
+- Ernest Hemingway — The Old Man and the Sea
+- Eurovision Song Contest — Eurovision
+- Tour de France
+- FIFA World Cup — Pelé | Miracle of Bern
+- Real Madrid — Alfredo Di Stéfano | Di Stefano | European Cup
+- Stanley Matthews
+- Mickey Mantle
+- Joe DiMaggio
+- Jackie Robinson
+- Rocky Marciano
+- Sugar Ray Robinson
+- Ken Rosewall
+- Lew Hoad
+- Davis Cup
+- Richie Benaud
+- Peter Thomson
+- Jack Brabham
+- Juan Manuel Fangio — Fangio
+- Stirling Moss
+- Formula One — F1 World Championship
+
+### Tier 3: known to fans (86)
+
+- Patsy Cline
+- The Platters
+- The Coasters
+- The Drifters
+- Bo Diddley
+- Gene Vincent
+- Eddie Cochran
+- Ritchie Valens — La Bamba
+- Big Bopper
+- Pat Boone
+- Perry Como
+- Rosemary Clooney
+- Patti Page
+- Connie Francis
+- Peggy Lee
+- Harry Belafonte — Banana Boat Song | Calypso
+- Tito Puente — Mambo | Cha-cha-cha
+- Doo-wop
+- Sock hop — Sock hops
+- Hand jive
+- The Stroll
+- Bunny hop
+- American Bandstand — Dick Clark
+- Ed Sullivan Show — Ed Sullivan
+- The Twilight Zone
+- Gunsmoke
+- Howdy Doody
+- Kukla, Fran and Ollie
+- Captain Kangaroo
+- Ozzie and Harriet
+- Father Knows Best
+- Dragnet
+- Perry Mason
+- Bonanza
+- Rawhide
+- Zorro
+- Robin Hood TV — The Adventures of Robin Hood
+- Quatermass
+- Dixon of Dock Green
+- This Is Your Life
+- What's My Line
+- Pick a Box
+- In Melbourne Tonight — Graham Kennedy
+- Bob Dyer
+- The Argonauts
+- Smiley film
+- Jedda
+- The Shiralee
+- On the Beach
+- Barry Humphries — Edna Everage | Mrs Norm Everage
+- Slim Dusty — A Pub with No Beer
+- Col Joye
+- Albert Namatjira — Namatjira
+- Sidney Nolan
+- Russell Drysdale
+- Patrick White — The Tree of Man | Voss
+- Nevil Shute — A Town Like Alice
+- Ruth Park — The Harp in the South
+- Ray Lawler — Summer of the Seventeenth Doll
+- Sydney Opera House design — Jørn Utzon | Utzon
+- Woomera
+- Royal Tour 1954 — 1954 Royal Tour
+- Prince Philip
+- Princess Margaret
+- Festival of Britain — Royal Festival Hall
+- Clean Air Act
+- Rationing ends — End of rationing | Sweet rationing
+- Windrush generation — Windrush
+- Brutalism — Brutalist architecture
+- Googie architecture
+- Atomic Age design — Atomic age | Boomerang pattern
+- Formica
+- Fondue
+- Prawn cocktail
+- Spam
+- Chicken à la King
+- Jell-O salad — Jelly salad | Aspic
+- Coca-Cola — Coke
+- McDonald's — Ray Kroc
+- Burger King
+- KFC — Kentucky Fried Chicken | Colonel Sanders
+- Kellogg's Frosties — Frosted Flakes | Tony the Tiger
+- Pez
+- Bazooka Joe
+- Instant coffee — Nescafé
+- Espresso bar — Espresso | Coffee bar
+
+### Tier 6: rare jackpots (1)
+
+- Skylon
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Beatles | Beatlemania — "They hit the big time in the early 1960s."
+- Moon landing | Apollo 11 — "That came in 1969."
+- Charleston | Flappers — "That is the 1920s."

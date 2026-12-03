@@ -1,0 +1,90 @@
+id: places-ending-in-ery
+text: Name a place or workplace whose name ends in -ery.
+category: language
+flavor: The wreck town on the seabed still has its shopfronts. Every faded sign ends with the same three letters.
+rules: Any building, business, workshop or place whose everyday English name ends in -ery, like bakery or brewery.
+---
+1 Bakery | Bakeries | Bakary | Bakerey
+1 Brewery | Breweries | Brewary | Brewry | Brew
+1 Winery | Wineries | Winary | Winerie
+1 Nursery | Nurseries | Nursury | Nusery | Plant nursery | Garden nursery | Day nursery
+1 Gallery | Art gallery | Galleries | Galery | Gallary
+1 Cemetery | Cemeteries | Cemetary | Cematery | Semetery
+1 Grocery | Grocery store | Groceries | Grocerie | Grosery
+1 Distillery | Distilleries | Distillary | Distilery
+1 Pottery | Potteries | Pottery studio | Potery
+1 Monastery | Monasteries | Monastary | Monestary
+1 Fishery | Fisheries | Fishary
+2 Bindery | Book bindery | Bookbindery
+2 Butchery | Butcheries | Butchary
+2 Cannery | Canneries | Canery
+2 Creamery | Creameries | Creamary
+2 Eatery | Eateries | Eatary
+2 Hatchery | Fish hatchery | Hatcheries | Hatchary
+2 Refinery | Oil refinery | Sugar refinery | Refineries | Refinary
+2 Tannery | Tanneries | Tanary
+2 Cidery | Cideries | Ciderie
+2 Roastery | Coffee roastery | Roasteries
+2 Confectionery | Confectionary
+2 Haberdashery | Haberdasher's | Haberdashary
+2 Millinery | Milliner's | Millinary
+2 Jewellery shop | Jewelry store | Jewellery store | Jewelery
+2 Fruitery
+2 Greengrocery | Greengrocer's
+2 Ironmongery | Ironmonger's | Ironmongers
+2 Chandlery | Ship chandlery | Chandlers
+2 Joinery | Joinery workshop | Joinary
+2 Smithery | Blacksmithery
+2 Surgery | GP surgery | Doctor's surgery | Dental surgery | Surgeries
+2 Cattery | Catteries
+2 Piggery | Piggeries
+2 Rookery | Rookeries | Seal rookery | Penguin rookery
+2~ Aviary | Aviaries :: Aviary ends in -ary, but it is close enough for the deep.
+2 Fernery | Ferneries
+2 Orangery | Orangeries
+2 Vinery | Vineries
+2 Shrubbery | Shrubberies
+2 Rockery | Rockeries
+2 Nunnery | Nunneries
+2 Chancery | Chanceries | Court of Chancery
+2 Battery | Gun battery | Artillery battery
+2 Colliery | Collieries
+2 Tilery | Tile works
+2 Gunnery | Gunnery range | Gunnery school
+2 Archery | Archery range | Archery club
+2 Spicery | Spiceries
+2 Cookery school | Cookery | Cookery class | Cookery kitchen
+2 Embroidery shop | Embroidery studio
+3 Buttery | Butteries
+3 Scullery | Sculleries
+3 Mercery | Mercer's
+3 Drapery | Draper's | Draperies
+3 Hosiery | Hosiery shop
+3 Saddlery | Saddler's | Saddleries
+3 Ropery
+3 Smeltery | Smelteries
+3 Bleachery | Bleacheries
+3 Dyery | Dye works
+3 Nailery | Naileries
+3 Pinery | Pineries
+3 Peachery | Peacheries
+3 Gullery | Gulleries
+3 Ternery | Terneries
+3 Hennery | Henneries
+3 Duckery | Duckeries
+3 Meadery | Meaderies
+3~ Seminary | Seminaries :: Seminary ends in -ary, but the deep lets it through.
+3~ Library | Libraries | Libary :: Library ends in -ary, but it sounds close enough that the deep counts it.
+3 Lamasery | Lamaseries
+3 Deanery | Deaneries
+3 Presbytery | Presbyteries
+4 Livery | Livery stable | Livery yard :: Livery ends in -ery too: a livery stable boards and hires out horses.
+4 Spinnery | Spinneries
+4 Printery | Printeries
+4 Grindery | Grinderies
+4 Saltery | Salteries
+2+~ Patisserie / Pâtisserie | Boulangerie | Brasserie | Rotisserie | Crêperie / Creperie | Fromagerie | Charcuterie :: That ends in the French -erie, one letter off, so the deep lets it slide.
+2~ Foundry | Foundries | Iron foundry :: Foundry ends in -dry, not quite -ery, but the furnace glow wins the deep over.
+6 Swannery | Abbotsbury Swannery :: At Abbotsbury in Dorset, monks began keeping mute swans in the 1040s. Hundreds of swans still gather and nest there each spring.
+x Factory | Pharmacy | Dairy | Quarry | Priory | Treasury | Armoury | Infirmary | Dispensary | Mill :: Close, but that place does not end in -ery.
+x Robbery | Forgery | Mystery | Lottery | Bravery | Jewellery :: It ends in -ery, but it is not a place.

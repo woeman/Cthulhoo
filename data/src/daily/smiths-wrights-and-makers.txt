@@ -1,0 +1,129 @@
+id: smiths-wrights-and-makers
+text: Name a job ending in -smith, -wright or -maker.
+category: language
+flavor: Hammers ring faintly from the wreck of an old workshop. The craftsmen down here never put their tools away.
+rules: Any real job or craft whose English name ends in -smith, -wright or -maker, like blacksmith, playwright or dressmaker.
+---
+1 Blacksmith | Black smith | Blacksmiths | Blacksmyth
+1 Goldsmith | Gold smith | Goldsmiths
+1 Silversmith | Silver smith | Silversmiths
+1 Locksmith | Lock smith | Locksmiths | Locksmyth
+1 Playwright | Play wright | Playwrite | Playwrights | Play write
+1 Shipwright | Ship wright | Shipwrite | Shipwrights
+1 Wheelwright | Wheel wright | Wheelwrite | Wheelwrights
+1 Dressmaker | Dress maker | Dressmakers
+1 Shoemaker | Shoe maker | Shoemakers
+1 Watchmaker | Watch maker | Watchmakers
+1 Clockmaker | Clock maker | Clockmakers
+1 Filmmaker | Film maker | Film-maker | Filmmakers
+2 Gunsmith | Gun smith | Gunsmiths
+2 Tinsmith | Tin smith | Tinsmiths
+2 Coppersmith | Copper smith | Coppersmiths
+2 Swordsmith | Sword smith | Swordsmiths
+2 Bladesmith | Blade smith | Bladesmiths
+2 Wordsmith | Word smith | Wordsmiths
+2 Whitesmith | White smith | Whitesmiths
+2 Ironsmith | Iron smith
+2 Knifesmith | Knife smith | Knifemaker | Knife maker
+2 Arrowsmith | Arrow smith | Arrowmaker
+2 Cartwright | Cart wright | Cartwrights
+2 Millwright | Mill wright | Millwrights
+2 Wainwright | Wain wright | Wainwrights
+2 Boatwright | Boat wright | Boatwrights
+2 Toolmaker | Tool maker | Toolmakers
+2 Cabinetmaker | Cabinet maker | Cabinet-maker | Cabinetmakers
+2 Matchmaker | Match maker | Matchmakers
+2 Lawmaker | Law maker | Lawmakers
+2 Policymaker | Policy maker | Policy-maker
+2 Winemaker | Wine maker | Winemakers
+2 Cheesemaker | Cheese maker | Cheesemakers
+2 Glassmaker | Glass maker | Glassmakers
+2 Papermaker | Paper maker | Papermakers
+2 Printmaker | Print maker | Printmakers
+2 Mapmaker | Map maker | Mapmakers
+2 Toymaker | Toy maker | Toymakers
+2 Bookmaker | Bookie | Book maker | Bookmakers
+2 Homemaker | Home maker | Homemakers
+2 Sailmaker | Sail maker | Sailmakers
+2 Saddlemaker | Saddle maker
+2 Bootmaker | Boot maker | Bootmakers
+2 Hatmaker | Hat maker | Hatmakers
+2 Ropemaker | Rope maker | Ropemakers
+2 Candlemaker | Candle maker | Candlemakers
+2 Soapmaker | Soap maker | Soapmakers
+2 Basketmaker | Basket maker
+2 Brickmaker | Brick maker | Brickmakers
+2 Cakemaker | Cake maker | Cake makers
+2 Chocolate maker | Chocolatemaker
+2 Jewellery maker | Jewelry maker | Jewelmaker
+2 Keymaker | Key maker
+2+ Guitar maker | Violin maker | Instrument maker
+2 Piano maker | Pianomaker
+2 Bowmaker | Bow maker
+2 Peacemaker | Peace maker | Peacemakers
+2 Kingmaker | King maker | Kingmakers
+2 Rainmaker | Rain maker | Rainmakers
+2 Pattern maker | Patternmaker
+2 Model maker | Modelmaker
+2 Furniture maker | Furnituremaker
+2 Perfume maker | Perfumemaker
+2 Dollmaker | Doll maker | Dollmakers
+2 Puppet maker | Puppetmaker
+2 Mask maker | Maskmaker
+2 Costume maker | Costumemaker
+2 Wig maker | Wigmaker
+2 Glovemaker | Glove maker
+2 Pinmaker | Pin maker
+2 Nailmaker | Nail maker
+2 Needlemaker | Needle maker
+2 Lacemaker | Lace maker
+2 Quiltmaker | Quilt maker
+2 Tentmaker | Tent maker
+2 Barrel maker | Barrelmaker
+2 Clogmaker | Clog maker
+2 Spectacle maker | Spectaclemaker | Lens maker | Lensmaker
+2 Decision maker | Decision-maker | Decisionmaker
+2 Tastemaker | Taste maker
+2 Dealmaker | Deal maker | Deal-maker
+2 Playmaker | Play maker | Playmakers :: The player who sets up attacks in a team. A job on the field, so the deep counts it.
+3 Housewright | House wright
+3 Plowwright | Ploughwright | Plough wright
+3 Arkwright | Ark wright :: An old word for a maker of arks, wooden chests. Also the surname of the inventor Richard Arkwright.
+3 Bucklesmith | Buckle smith
+3 Anchorsmith | Anchor smith
+3 Chainsmith | Chain smith | Chainmaker
+3 Nailsmith | Nail smith
+3 Bronzesmith | Bronze smith
+3 Pewtersmith | Pewter smith
+3 Brass smith | Brasssmith
+3+ Songsmith / Song smith | Tunesmith / Tune smith
+3 Shoesmith | Shoe smith
+3 Coachmaker | Coach maker
+3 Mead maker | Meadmaker
+3 Cidermaker | Cider maker
+3 Sausage maker | Sausagemaker
+3 Candy maker | Candymaker
+3 Sweetmaker | Sweet maker
+3 Shirtmaker | Shirt maker
+3 Corsetmaker | Corset maker
+3 Wheelmaker | Wheel maker
+3 Glasswright | Glass wright
+3 Shipsmith | Ship smith
+3 Inkmaker | Ink maker
+3 Parchment maker | Parchmentmaker
+3 Fireworks maker | Firework maker
+3 Armoursmith | Armour smith | Armorsmith
+3 Mailmaker | Chainmail maker
+3 Shieldmaker | Shield maker
+6 Sievewright | Sieve wright | Sievemaker | Sieve maker :: A sievewright made sieves and riddles for sifting flour, grain and soil. The old trade lives on as a Scottish surname.
+4 Hookmaker | Hook maker | Fishhook maker
+4 Netmaker | Net maker
+4 Lockmaker | Lock maker
+4 Harnessmaker | Harness maker
+4 Collarmaker | Collar maker
+4 Whipmaker | Whip maker
+4 Comb maker | Combmaker
+4 Brushmaker | Brush maker
+4 Broommaker | Broom maker
+x Teacher | Baker | Builder | Carpenter | Plumber | Farrier | Cooper | Fletcher :: A fine trade, but it does not end in -smith, -wright or -maker.
+x Troublemaker | Noisemaker | Coffee maker | Holidaymaker | Merrymaker :: That ends in -maker, but it is not a job.

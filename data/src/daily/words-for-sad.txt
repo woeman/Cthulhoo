@@ -1,0 +1,85 @@
+id: words-for-sad
+text: Name a word that means sad.
+category: language
+flavor: The water is grey, the light is grey, and the whale song sounds a little lonely tonight.
+rules: Any English adjective or set phrase, including slang, that means sad, unhappy or low in spirits.
+---
+1 Unhappy | Unhapy | Un-happy | Not happy
+1 Upset | Upsett
+1 Miserable | Misrable | Miserible | Miserabel | Mizerable
+1 Depressed | Depresed | Depresst
+1 Gloomy | Glooomy | Gloomey
+1 Down | Feeling down | Down in the dumps | Low | Feeling low
+1 Blue | Feeling blue | Blues | Got the blues
+1 Heartbroken | Heart broken | Broken-hearted | Brokenhearted | Heart-broken
+1 Sorrowful | Sorrowfull | Sorowful | Full of sorrow
+1 Glum | Glumm
+2 Melancholy | Melancholic | Melencholy | Melancoly | Melonchally | Melancolly
+2 Dejected | Dejectid | Dejeted
+2 Downcast | Down-cast
+2 Despondent | Dispondent | Despondant
+2 Forlorn | Forlorne | Fourlorn
+2 Woeful | Woebegone | Woe-begone | Woefull | Full of woe
+2 Mournful | Mournfull | Mourning
+2 Grief-stricken | Grief stricken | Grieving | Grievous
+2 Crestfallen | Crest-fallen | Crestfalen
+2 Disheartened | Disheartend | Dishartened
+2 Discouraged | Discourajed
+2 Disappointed | Dissapointed | Disapointed | Disappointted
+2 Downhearted | Down-hearted
+2 Low-spirited | Low spirited | In low spirits
+2 Despairing | In despair | Desperate | Despair
+2 Wretched | Wrechted | Wreched
+2 Tearful | Teary | Teary-eyed | Weepy | Tearfull | Teery
+2 Crying | Weeping | Sobbing | In tears
+2 Lonely | Lonley | Lonesome | Alone
+2 Hurt | Hurting | Wounded
+2 Sombre | Somber | Sombre-faced
+2 Morose | Morrose | Morosse
+2 Sullen | Sulky | Sulking | Moody | Mopey | Mopy | Moping
+2 Bummed | Bummed out | Bum out | Bummer
+2 Gutted | Gutted mate | Devastated | Devestated | Crushed | Shattered
+2 Sad | Saddened | Sadder | So sad
+2 Sorry | Regretful | Rueful
+2 Dismal | Dreary | Bleak | Cheerless | Joyless
+2 Doleful | Dolorous | Dolefull
+2 Lugubrious | Lugubrius
+2 Heavy-hearted | Heavy hearted | Sick at heart | Heartsick | Heartsore
+2 Long-faced | Long face | Pulling a long face | Sad face | Sad-faced
+2 Down in the mouth | Down at the mouth
+2 Out of sorts | Not myself | Under a cloud
+2 Emo | In my feels | Feels | Sadge | Big sad | Sad boi | Sad girl
+2 Unsettled | Troubled | Distressed | Anguished | In anguish
+2 Inconsolable | Inconsoleable | Disconsolate | Disconsolute
+3 Desolate | Desolated
+3 Plaintive | Pensive | Wistful | Wistfull | Nostalgic | Homesick
+3 Lachrymose | Lacrimose | Lachrimose
+3 Elegiac | Elegaic
+3 Funereal
+3 Saturnine
+3 Atrabilious
+3 Dispirited | Dis-spirited
+3 Defeated | Beaten | Hopeless | Helpless
+3 Fed up | Over it | Jaded | Weary | World-weary
+3 Lovesick | Love-sick | Pining | Lovelorn
+3 Bereft | Bereaved
+3 Flat | Deflated | Empty | Numb
+3 Dreich :: A Scots word for dreary, grey and miserable weather, now used for moods too.
+3 Hangdog | Hang-dog
+3 Chapfallen | Chopfallen :: An old word for downcast, literally with your jaw hanging down.
+3 Mardy :: Northern English for moody, sulky and miserable.
+3 Sooky | Sook | Having a sook | Sookie :: Aussie for sulky or crybaby sad.
+3 Cut up | Cut up about it | Torn up
+3 Broken | Broken up | Falling apart
+3 Weltschmerz | Welt-schmerz :: German, "world pain": sadness at how the world falls short.
+3 Saudade :: Portuguese longing for something or someone far away.
+3 Triste | Tristesse :: French and Spanish for sad.
+3 Traurig :: German for sad.
+3 Kanashii :: Japanese for sad.
+4 Tristful :: An old English word for sad, from the French triste.
+4 Mumpish | In the mumps
+4 Doldrums | In the doldrums
+6 Hiraeth :: A Welsh word for homesick longing for a home you cannot return to, or that maybe never was.
+x Happy | Glad | Cheerful | Joyful | Content :: That is the opposite.
+x Angry | Mad | Cross | Scared | Bored | Tired :: A different feeling.
+x Cry | Tears | Sadness | Sorrow | Grief :: A noun or action. Name a word that describes a sad person.

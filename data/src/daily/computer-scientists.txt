@@ -1,0 +1,227 @@
+id: computer-scientists
+text: Name a famous computer scientist or computing pioneer.
+category: science
+flavor: They taught sand to think in ones and zeroes. Somewhere under the sea, a cable carries their every word.
+rules: Any real computer scientist, programmer, engineer or pioneer known for their work on computers, software or the internet.
+---
+1 Alan Turing | Turing | Alan Turin | Allan Turing | Alan Mathison Turing
+1 Ada Lovelace | Lovelace | Ada Byron | Countess of Lovelace | Ada Lovelase | Ada Loveless
+1 Charles Babbage | Babbage | Charles Babage | Charles Babbidge
+1 Tim Berners-Lee | Berners-Lee | Tim Berners Lee | Sir Tim Berners-Lee | TBL | Tim Burners-Lee
+1 Bill Gates | Gates | William Gates
+1 Steve Jobs | Jobs | Steven Jobs
+1 Steve Wozniak | Wozniak | Woz | Steve Wozniac
+1 Grace Hopper | Admiral Grace Hopper | Grace Murray Hopper | Amazing Grace
+1 Mark Zuckerberg | Zuckerberg | Mark Zuckerburg | Zuck
+1 John von Neumann | von Neumann | Von Neuman | John Von Newman
+2 Linus Torvalds | Torvalds | Linus Torvald
+2 Dennis Ritchie | Ritchie | Dennis Richie
+2 Ken Thompson
+2 Bjarne Stroustrup | Stroustrup
+2 Guido van Rossum | van Rossum | Guido
+2 James Gosling | Gosling
+2 Brendan Eich | Eich
+2 Larry Page
+2 Sergey Brin | Brin
+2 Paul Allen
+2 Vint Cerf | Vinton Cerf | Cerf
+2 Bob Kahn | Robert Kahn
+2 Claude Shannon | Shannon
+2 Donald Knuth | Knuth | Don Knuth
+2 Edsger Dijkstra | Dijkstra | Edsger Dykstra
+2 Margaret Hamilton
+2 Katherine Johnson
+2 Dorothy Vaughan
+2 Hedy Lamarr | Lamarr
+2 Konrad Zuse | Zuse
+2 Tommy Flowers
+2 John Mauchly | Mauchly
+2 J. Presper Eckert | Presper Eckert | Eckert
+2 ENIAC six | ENIAC programmers | Jean Bartik | Betty Holberton | Kay McNulty
+2 Herman Hollerith | Hollerith
+2 George Boole | Boole | Boolean
+2 Gottfried Leibniz | Leibniz | Leibnitz
+2 Blaise Pascal | Pascal
+2 Joseph Marie Jacquard | Jacquard | Jacquard loom
+2 Alonzo Church
+2 Kurt Gödel | Kurt Godel | Gödel
+2 John McCarthy | McCarthy
+2 Marvin Minsky | Minsky
+2 Geoffrey Hinton | Hinton
+2 Yann LeCun | LeCun
+2 Yoshua Bengio | Bengio
+2 Fei-Fei Li
+2 Andrew Ng
+2 Demis Hassabis | Hassabis
+2 Ilya Sutskever | Sutskever
+2 Sam Altman | Altman
+2 Jensen Huang
+2 Gordon Moore | Moore's law | Moore
+2 Robert Noyce | Noyce
+2 Jack Kilby | Kilby
+2 William Shockley | Shockley
+2 John Bardeen | Bardeen
+2 Walter Brattain | Brattain
+2 Federico Faggin | Faggin
+2 Ted Hoff
+2 Douglas Engelbart | Engelbart | Doug Engelbart
+2 Alan Kay
+2 Ivan Sutherland | Sutherland
+2 Ray Tomlinson | Tomlinson
+2 Larry Ellison | Ellison
+2 Michael Dell | Dell
+2 Jeff Bezos | Bezos
+2 Richard Stallman | Stallman | RMS
+2 Jimmy Wales
+2 Satoshi Nakamoto | Nakamoto
+2 Nolan Bushnell | Bushnell
+2 Ralph Baer | Baer
+2 Shigeru Miyamoto | Miyamoto
+2 John Carmack | Carmack
+2 Gabe Newell
+2 Markus Persson | Notch
+2 Tony Hoare | C. A. R. Hoare | Hoare
+2 Niklaus Wirth | Wirth
+2 John Backus | Backus
+2 Barbara Liskov | Liskov
+2 Frances Allen | Fran Allen
+2 Adele Goldberg
+2 Radia Perlman | Perlman | Mother of the Internet
+2 Karen Spärck Jones | Karen Sparck Jones
+2 Shafi Goldwasser
+2 Whitfield Diffie | Diffie
+2 Martin Hellman | Hellman
+2 Ron Rivest | Rivest
+2 Adi Shamir | Shamir
+2 Leonard Adleman | Adleman
+2 Phil Zimmermann
+2 Leslie Lamport | Lamport
+2 Butler Lampson
+2 Charles Thacker
+2 Bob Metcalfe | Robert Metcalfe | Metcalfe
+2 Ted Nelson
+2 Vannevar Bush
+2 J. C. R. Licklider | Licklider | Lick
+2 Paul Baran | Baran
+2 Donald Davies
+2 Larry Roberts
+2 Leonard Kleinrock | Kleinrock
+2 Marc Andreessen | Andreessen
+2 Jon Postel | Postel
+2 Ward Cunningham
+2 Kent Beck
+2 Martin Fowler
+2 Rob Pike
+2 Brian Kernighan | Kernighan
+2 Bill Joy
+2 Eric Schmidt
+2 Andy Hertzfeld
+2 Susan Kare
+2 Jef Raskin
+2 Steve Furber
+2 Sophie Wilson
+2 Clive Sinclair | Sir Clive Sinclair
+2 Jack Tramiel
+2 Maurice Wilkes | Wilkes
+2 Tom Kilburn | Kilburn
+2 Frederic Williams | Freddie Williams
+2 Christopher Strachey | Strachey
+2 John O'Sullivan
+3 Kathleen Booth
+3 Kathleen Antonelli
+3 Joan Clarke
+3 Gordon Welchman
+3 Bill Tutte | W. T. Tutte
+3 Max Newman
+3 Jean Sammet
+3 Mary Allen Wilkes
+3 Evelyn Berezin
+3 Annie Easley
+3 Mary Kenneth Keller
+3 Lynn Conway
+3 Carver Mead
+3 Seymour Cray | Cray
+3 Gene Amdahl | Amdahl
+3 Fred Brooks | The Mythical Man-Month
+3 Edgar Codd | Ted Codd | Codd
+3 Peter Chen
+3 Michael Stonebraker
+3 Jim Gray
+3 Jeff Dean
+3 Sanjay Ghemawat
+3 Doug Cutting
+3 Larry Wall | Perl
+3 Rasmus Lerdorf
+3 Yukihiro Matsumoto | Matz
+3 Anders Hejlsberg
+3 Chris Lattner
+3 Rich Hickey
+3 John Ousterhout
+3 Andrew Tanenbaum | Tanenbaum
+3 Bram Moolenaar
+3 Ken Iverson
+3 Jean Ichbiah
+3 Robin Milner
+3 Dana Scott
+3 Michael Rabin
+3 Stephen Cook
+3 Richard Karp
+3 Leonid Levin
+3 Juris Hartmanis
+3 Richard Stearns
+3 Robert Tarjan | Tarjan
+3 John Hopcroft
+3 Jeffrey Ullman
+3 Alfred Aho
+3 Peter Naur
+3 Ole-Johan Dahl
+3 Kristen Nygaard
+3 Edmund Clarke
+3 Amir Pnueli
+3 Judea Pearl
+3 Leslie Valiant
+3 Avi Wigderson
+3 Silvio Micali
+3 Tim Paterson
+3 Gary Kildall
+3 Dan Bricklin
+3 Bob Frankston
+3 Mitch Kapor
+3 Steve Russell | Spacewar!
+3 Alexey Pajitnov | Tetris
+3 Toru Iwatani | Pac-Man
+3 Hideo Kojima
+3 Roberta Williams
+3 Will Wright
+3 Sid Meier
+3 Richard Garriott
+3 Tim Sweeney
+3 Craig Newmark
+3 Pierre Omidyar
+3 Jack Dorsey
+3 Kevin Systrom
+3 Jan Koum
+3 Brian Acton
+3 Stewart Butterfield
+3 Drew Houston
+3 Melanie Perkins | Canva
+3 Mike Cannon-Brookes
+3 Scott Farquhar
+3 Tony Fadell
+3 Jony Ive
+3 Ray Kurzweil
+3 Joseph Weizenbaum | ELIZA
+3 Terry Winograd
+3 Rodney Brooks
+3 Cynthia Breazeal
+3 Daphne Koller
+3 Sebastian Thrun
+3 Richard Sutton
+3 Jürgen Schmidhuber
+3 Ian Goodfellow
+3 Alex Krizhevsky
+3 Ashish Vaswani
+3 Dario Amodei
+6 Trevor Pearcey | Pearcey | CSIRAC :: He built CSIRAC in Sydney, one of the first stored-program computers. In 1951 it became the first computer to play music.
+x Iron Man | Tony Stark :: A fictional genius, not a real computer scientist.
+x Thomas Edison :: Edison invented many things, but not the computer.
