@@ -1610,6 +1610,23 @@
   row-gap: 2px;
 }
 
+/* ESL help: the right spelling, said plainly. It needs a row of its own beside the hand,
+   or the grid drops it under the hand and squeezes the sealed line to one letter a row. */
+.sc-sealed.has-spell {
+  grid-template-areas: 'hand line' 'hand spell' 'hand sub';
+  row-gap: 2px;
+}
+
+.sc-sealed.has-lenient.has-spell {
+  grid-template-areas: 'hand line' 'hand lenient' 'hand spell' 'hand sub';
+}
+
+.sc-sealed > .esl-spell {
+  grid-area: spell;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
 .sc-sealed-lenient {
   grid-area: lenient;
   font-size: var(--step--1);
