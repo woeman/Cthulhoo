@@ -215,13 +215,22 @@ function nearness(input: string, form: string): Near | null {
   const limit = gentleAllowance(len);
   // the cap sits past limit + 2, so the sound-alike rule below can tell "a little further" from "far"
   const d = osaDistance(a, b, limit + 3);
-  if (d <= limit) return { d, sound: false };
   const sa = soundKey(a);
   const sb = soundKey(b);
+  if (d <= limit) {
+    // At the very edge of the allowance, a word that sounds nothing alike is another
+    // word ("Pliers" is not "Gliders", "Tagine" is not "Marine"). Measured on the bank
+    // (Dec 2026): this turned away wrong words and no learner's misspelling.
+    if (d === limit && limit >= 2 && osaDistance(sa, sb, 3) >= 3) return null;
+    return { d, sound: false };
+  }
   if (sa.length >= 3 && sb.length >= 3 && sa[0] === sb[0]) {
     const sd = osaDistance(sa, sb, 1);
-    // Sounding alike, and not too far apart in letters either.
-    if (sd <= (Math.min(sa.length, sb.length) >= 6 ? 1 : 0) && d <= limit + 2) return { d: d + 0.5, sound: true };
+    // Sounding alike, and not too far apart in letters either: the same sounds may be
+    // two letters further off, one sound out only one letter further (two in a long word).
+    if (sd === 0 && d <= limit + 2) return { d: d + 0.5, sound: true };
+    const shortest = Math.min(sa.length, sb.length);
+    if (sd === 1 && shortest >= 6 && d <= limit + (shortest >= 8 ? 2 : 1)) return { d: d + 0.5, sound: true };
   }
   return null;
 }
