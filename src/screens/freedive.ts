@@ -222,7 +222,8 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   const card = h('div', { class: 'fd-card', hidden: true });
   const flowEl = h('div', { class: 'fd-flow', 'aria-hidden': 'true' });
   const tapZone = h('button', { class: 'fd-offer', type: 'button', hidden: true, 'aria-label': 'Touch the tentacle and be taken deeper' });
-  const el = h('section', { class: 'screen fd-screen', 'aria-label': 'Free Dive' }, vista, canvas, veil, blots, bar, depthEl, banner, whisperEl, warnEl, flowEl, hint, tapZone, card);
+  const beast = h('img', { class: 'fd-vista fd-beast', src: 'freedive/m-siphon.webp', alt: '', 'aria-hidden': 'true', decoding: 'async' }) as HTMLImageElement;
+  const el = h('section', { class: 'screen fd-screen', 'aria-label': 'Free Dive' }, vista, beast, canvas, veil, blots, bar, depthEl, banner, whisperEl, warnEl, flowEl, hint, tapZone, card);
 
   // ------------------------------------------------------------ state
 
@@ -831,6 +832,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     depthNum.textContent = fmtMetres(cam);
     deepen(dt);
     placeVista();
+    placeBeast();
     const bd = backdropDepth(cam);
     env.backdrop(bd);
 
@@ -915,6 +917,99 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     vista.style.width = `${iw}px`;
     vista.style.transform = `translate(${(W - iw) / 2}px, ${top}px)${p.flip ? ' scaleY(-1)' : ''}`;
     vista.style.opacity = String(Math.min(1, Math.max(0, 1 - near / PLATE_NEAR) * 1.4));
+  }
+
+  // Will's eight monsters, painted for the dive: each is passed once on the way down,
+  // and each moves its own way: the drifter sinks past, the lamprey rises from under
+  // you, the coil is too big for the screen and slides across it, the eye opens.
+  type BeastWay = 'sink' | 'near' | 'side' | 'rise' | 'floor' | 'cross' | 'turn' | 'open';
+  const BEASTS: Array<{ at: number; src: string; way: BeastWay; size: number }> = [
+    { at: 1750, src: 'm-siphon', way: 'sink', size: 0.95 },
+    { at: 2850, src: 'm-angler', way: 'near', size: 1.05 },
+    { at: 4200, src: 'm-mimic', way: 'side', size: 0.8 },
+    { at: 5400, src: 'm-lamprey', way: 'rise', size: 1.1 },
+    { at: 6000, src: 'm-tripod', way: 'floor', size: 1.0 },
+    { at: 7200, src: 'm-coil', way: 'cross', size: 1.7 },
+    { at: 8400, src: 'm-spiral', way: 'turn', size: 1.15 },
+    { at: 10000, src: 'm-eye', way: 'open', size: 1.25 },
+  ];
+  const BEAST_NEAR = 260;
+  const beastsSeen = new Set<number>();
+  function beastNear(d: number) {
+    for (const b of BEASTS) if (Math.abs(d - b.at) <= BEAST_NEAR) return { ...b, flip: false };
+    if (d < 11000) return null;
+    // far down they come back, in no order, and some of them the wrong way up
+    const i = Math.round((d - 12750) / 1500);
+    const at = 12750 + i * 1500;
+    if (i < 0 || Math.abs(d - at) > BEAST_NEAR) return null;
+    return { ...BEASTS[hash(i * 577 + 3) % BEASTS.length], at, flip: i % 4 === 2 };
+  }
+  let beastSrc = 'm-siphon';
+  function placeBeast() {
+    const b = beastNear(cam);
+    if (!b) {
+      if (beast.style.opacity !== '0') beast.style.opacity = '0';
+      return;
+    }
+    if (b.src !== beastSrc) {
+      beastSrc = b.src;
+      beast.src = `freedive/${b.src}.webp`;
+    }
+    if (!beastsSeen.has(b.at) && Math.abs(cam - b.at) < BEAST_NEAR * 0.6) {
+      beastsSeen.add(b.at);
+      if (b.way === 'rise' || b.way === 'open' || b.way === 'cross') env.sound.leviathan();
+      else env.sound.rumble(0.5);
+    }
+    const u = (cam - b.at) / BEAST_NEAR; // -1 as it comes, 0 when it is with you, 1 as it goes
+    const aspect = beast.naturalWidth ? beast.naturalHeight / beast.naturalWidth : 1.5;
+    const base = Math.min(W * 0.95, H * 0.62 / aspect) * b.size;
+    let s = 1;
+    let x = (W - base) / 2;
+    let y = (H - base * aspect) / 2;
+    let rot = 0;
+    let sy = 1;
+    const sway = Math.sin(t * 0.4 + b.at) * 0.04;
+    switch (b.way) {
+      case 'sink': // it drifts down past you, slower than you fall
+        y += -u * H * 0.55;
+        x += Math.sin(t * 0.25) * W * 0.05 - W * 0.08;
+        rot = sway * 0.6;
+        break;
+      case 'near': // out of the dark, nearer, the lure first
+        s = 0.55 + 0.45 * (1 - Math.abs(u)) + Math.max(0, u) * 0.3;
+        y += -u * H * 0.25;
+        break;
+      case 'side': // it stands at the edge and watches you go by
+        x = W - base * 0.7;
+        y += -u * H * 0.45;
+        rot = sway;
+        break;
+      case 'rise': // from under you, mouth first
+        s = 0.7 + 0.5 * (1 - Math.abs(u));
+        y += H * 0.35 - (u + 1) * H * 0.3;
+        break;
+      case 'floor': // standing on the floor, very still
+        y = H * 0.55 - u * H * 0.5;
+        break;
+      case 'cross': // far too big; it slides across and never all of it shows
+        x = -base * 0.4 + (u + 1) * 0.5 * (W - base * 0.2) - base * 0.2;
+        y += -u * H * 0.2;
+        rot = -0.15 + u * 0.1;
+        break;
+      case 'turn': // a slow whirlpool of jaws
+        rot = t * 0.12;
+        y += -u * H * 0.35;
+        break;
+      case 'open': // the eye at the floor, opening as you come
+        sy = 0.15 + 0.85 * Math.min(1, Math.max(0, 1.3 - Math.abs(u) * 1.2));
+        y += H * 0.1 - u * H * 0.35;
+        break;
+    }
+    beast.style.width = `${base}px`;
+    beast.style.transformOrigin = '50% 50%';
+    beast.style.transform = `translate(${x}px, ${y}px) rotate(${rot}rad) scale(${s}, ${s * sy * (b.flip ? -1 : 1)})`;
+    const a = Math.min(1, Math.max(0, 1 - Math.abs(u)) * 1.6);
+    beast.style.opacity = String(a * 0.92);
   }
 
   // ------------------------------------------------------------ the deep going wrong
