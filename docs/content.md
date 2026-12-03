@@ -219,6 +219,10 @@ game's own matcher must give the same result for every input.
 - `&` becomes "and", `+` becomes "plus", `#` becomes "sharp", so C, C++ and C#
   stay different.
 - Any other punctuation becomes a space.
+- Spoken short forms are one with the long ones: "want to" is "wanna",
+  "going to" is "gonna", "got to" is "gotta", and likewise "outta", "lemme",
+  "gimme", "gotcha" and "dunno". So "I Want to Dance with Somebody" is the
+  Whitney Houston song however the bank spells it. Never list both forms.
 - A leading "the", "a" or "an" is dropped.
 
 The **key** is the tidied text with the spaces removed. So "New Zealand",
@@ -337,7 +341,9 @@ list the short form as an alias.
   (street, road, avenue, boulevard, lane), square, glacier, peninsula, cape,
   canyon (canyon, gorge), valley, forest, reef, harbour, volcano, range, canal,
   lighthouse, park ("national park" too), beach, plateau, dam, cave, airport,
-  lagoon, peak and crater. They are dropped from the start of a name (with an
+  lagoon, peak and crater. Three kinds that are not places work the same way:
+  trial ("Salem Witch Trials" is "Salem witch"), battle (battle, siege:
+  "Battle of Hastings" is "Hastings") and treaty. They are dropped from the start of a name (with an
   "of" or "the" after them: "Isle of Skye" is Skye) or from the end (with any
   small word left hanging before them)). A name is never cut down to place
   words alone: "Volcano Island" does not become "Island", though "Tower

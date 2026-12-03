@@ -50,6 +50,13 @@ interface Compiled {
   places: Set<string>;
 }
 
+/** Spoken short forms, so "I Wanna Dance with Somebody" and "I want to dance" are one title. */
+const SPOKEN_FORMS: Record<string, string> = {
+  'want to': 'wanna', 'going to': 'gonna', 'got to': 'gotta',
+  'out of': 'outta', 'let me': 'lemme', 'give me': 'gimme',
+  'got you': 'gotcha', 'dont know': 'dunno',
+};
+const SPOKEN = /\b(?:want to|going to|got to|out of|let me|give me|got you|dont know)\b/g;
 const APOSTROPHES = /['‘’ʻʼ`´]/g;
 /**
  * Chinese and Japanese letters a key keeps: kana (katakana read as hiragana, so
@@ -72,6 +79,7 @@ export function normalize(input: string): string {
   s = s.replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/#/g, ' sharp ');
   s = s.replace(KATAKANA, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
   s = s.replace(NOT_LETTER, ' ').trim();
+  s = s.replace(SPOKEN, (m: string) => SPOKEN_FORMS[m] ?? m);
   s = s.replace(/^(the|a|an) (?=\S)/, '');
   return s;
 }
@@ -548,6 +556,10 @@ const PLACE_KINDS: Record<string, string[]> = {
   lagoon: ['lagoon'],
   peak: ['peak'],
   crater: ['crater'],
+  // Not places, but the same habit: "Salem Witch Trials" said as "Salem witch", "Battle of Hastings" as "Hastings".
+  trial: ['trial', 'trials'],
+  battle: ['battle', 'battles', 'siege'],
+  treaty: ['treaty'],
 };
 const PLACE_KIND = new Map<string, string>();
 for (const [kind, words] of Object.entries(PLACE_KINDS)) for (const w of words) PLACE_KIND.set(w, kind);

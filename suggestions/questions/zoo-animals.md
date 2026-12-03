@@ -6,7 +6,7 @@ Rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2380 answers)
+## Accepted now (2381 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -606,7 +606,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
 - Owlet — Owlets
 
-### Tier 5: expert (1795)
+### Tier 5: expert (1796)
 
 - Antilopine Kangaroo — Antilopine wallaroo | Antelope kangaroo | Osphranter antilopinus
 - Spotted-tailed Quoll — Tiger Quoll | Spot-tailed Quoll | Tiger cat | Dasyurus maculatus
@@ -855,6 +855,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Argyrolagus
 - Pig-footed Bandicoot — Chaeropus
 - Monito del Monte — Dromiciops | Colocolo opossum
+- Civet — Civet cat | Civets | Palm civet | Asian palm civet | Common palm civet | Toddy cat | Luwak | Musang | African civet | Civit | Civett | Sivet
 - Rusty-spotted Cat — Prionailurus rubiginosus
 - Flat-headed Cat — Prionailurus planiceps
 - Asian Golden Cat — Temminck's Cat | Golden cat | Catopuma temminckii | Fire cat
