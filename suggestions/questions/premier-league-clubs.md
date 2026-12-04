@@ -12,14 +12,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (10)
 
-- Arsenal — Gunners | Arsenal London | Woolwich Arsenal | Royal Arsenal | Dial Square | Arsenal FC | Gooners | Emirates Stadium | Emirates | Highbury | Arsenal Stadium | Arsenal Women | Arsenal Ladies | Arsenal WFC
+- Arsenal — Gunners | Arsenal London | Woolwich Arsenal | Royal Arsenal | Dial Square | Arsenal FC | Gooners | Emirates Stadium | Emirates | Highbury | Arsenal Stadium | Arsenal Women | Arsenal Ladies | Arsenal WFC | Arsenal Gunners
 - Chelsea — CFC | Pensioners | Chelsea FC | Blues | Stamford Bridge | Chelsea Women | Chelsea FC Women | Chelsea Ladies
-- Liverpool — LFC | Liverpool FC | Reds | Anfield | Liverpool Women | Liverpool FC Women | Liverpool Ladies
+- Liverpool — LFC | Liverpool FC | Reds | Anfield | Liverpool Women | Liverpool FC Women | Liverpool Ladies | Pool
 - Manchester United — Man United | Man Utd | Man U | Manchester Utd | MUFC | Red Devils | Man Untied | Newton Heath | Manchester United FC | Man United FC | Man Utd FC | Manchester | United | Utd | Old Trafford | Theatre of Dreams | Manchester United Women | Man United Women | Man Utd Women
 - Manchester City — Man City | MCFC | Citizens | Cityzens | Manchester Cty | Ardwick | Ardwick AFC | Manchester City FC | Man City FC | City | Etihad Stadium | Etihad | City of Manchester Stadium | Maine Road | Manchester City Women | Man City Women
-- Tottenham Hotspur — Tottenham | Spurs | THFC | Lilywhites | Hotspur | Tottenham Hotspurs | Tottenham Hotspur FC | Tottenham FC | Spurs FC | Tottenham Hotspur Stadium | White Hart Lane | Tottenham Hotspur Women | Tottenham Women | Spurs Women
+- Tottenham Hotspur — Tottenham | Spurs | THFC | Lilywhites | Hotspur | Tottenham Hotspurs | Tottenham Hotspur FC | Tottenham FC | Spurs FC | Tottenham Hotspur Stadium | White Hart Lane | Tottenham Hotspur Women | Tottenham Women | Spurs Women | Cockerels
 - Everton — Toffees | EFC | St Domingo | St Domingo FC | Everton FC | Goodison Park | Goodison | Hill Dickinson Stadium | Bramley-Moore Dock | Everton Stadium | Everton Women | Everton Ladies
-- Newcastle United — Newcastle | Magpies | Toon | NUFC | Newcastle Utd | Newcastle United FC | Newcastle FC | Geordies | St James' Park | Newcastle United Women
+- Newcastle United — Newcastle | Magpies | Toon | NUFC | Newcastle Utd | Newcastle United FC | Newcastle FC | Geordies | St James' Park | Newcastle United Women | Toon Army
 - Aston Villa — Villa | AVFC | Villans | Aston Villa FC | Villa Park | Aston Villa Women
 - West Ham United — West Ham | Hammers | Irons | WHUFC | West Ham Utd | Thames Ironworks | West Ham United FC | West Ham FC | London Stadium | Boleyn Ground | Upton Park | West Ham United Women | West Ham Women
 
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brentford — Bees | Brentford FC | Gtech Community Stadium | Brentford Community Stadium | Griffin Park
 - Burnley — Clarets | Burnley FC | Turf Moor
 - Norwich City — Norwich | Canaries | NCFC | Norwich City FC | Norwich FC | Carrow Road
-- West Bromwich Albion — West Brom | WBA | Baggies | Throstles | West Bromwich | West Bromwich Albion FC | West Brom FC | The Hawthorns
+- West Bromwich Albion — West Brom | WBA | Baggies | Throstles | West Bromwich | West Bromwich Albion FC | West Brom FC | The Hawthorns | West Brom Albion
 - Stoke City — Stoke | Potters | Stoke City FC | Stoke FC | Bet365 Stadium | Britannia Stadium | Victoria Ground
 - Watford — Hornets | Watford FC | Vicarage Road
 - Sheffield United — Sheffield Utd | Sheff Utd | Sheff United | Blades | Sheffield United FC | Sheffield Utd FC | Sheffield | Bramall Lane
@@ -51,14 +51,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bolton Wanderers — Bolton | Trotters | Boton | Bolton Wanderers FC | Bolton FC | Toughsheet Community Stadium | University of Bolton Stadium | Reebok Stadium | Macron Stadium | Burnden Park
 - Portsmouth — Pompey | Portsmouth FC | Fratton Park
 - Birmingham City — Birmingham | Brum | BCFC | Small Heath | Birmingham City FC | Birmingham FC | St Andrew's | Birmingham City Women
-- Charlton Athletic — Charlton | Addicks | Charlton Athletic FC | Charlton FC | The Valley | Charlton Athletic Women
+- Charlton Athletic — Charlton | Addicks | Charlton Athletic FC | Charlton FC | The Valley | Charlton Athletic Women | Valiants
 - Queens Park Rangers — QPR | Hoops | Queens Park | R's | Queens Park Rangers FC | Loftus Road
 - Wigan Athletic — Wigan | Wigan Athletic FC | Wigan FC | Athletic | Latics | DW Stadium | JJB Stadium | Brick Community Stadium
 - Hull City — Hull | Tigers | Hull City AFC | Hull City FC | Hull FC | MKM Stadium | KCOM Stadium | KC Stadium | Boothferry Park
 - Derby County — Derby | Rams | Derby County FC | Derby FC | Pride Park | Baseball Ground
 - Coventry City — Coventry | Sky Blues | Singers FC | Singers | Coventry City FC | Coventry FC | CBS Arena | Ricoh Arena | Coventry Building Society Arena | Highfield Road
 - Sheffield Wednesday — Sheffield Wed | Sheff Wed | Sheff Wednesday | Wednesday | Owls | Sheffield Wednesday FC | Sheffield Wed FC | SWFC | Hillsborough
-- Swansea City — Swansea | Swans | Jacks | Swansea Town | Swansea City FC | Swansea FC | Liberty Stadium | Swansea.com Stadium | Vetch Field
+- Swansea City — Swansea | Swans | Jacks | Swansea Town | Swansea City FC | Swansea FC | Liberty Stadium | Swansea.com Stadium | Vetch Field | Swansea Jacks
 - Cardiff City — Cardiff | Bluebirds | Cardiff City FC | Cardiff FC | Cardiff City Stadium | Ninian Park
 - Reading — Royals | Reading FC | Madejski Stadium | Select Car Leasing Stadium | Elm Park
 - Luton Town — Luton | Hatters | Luton Town FC | Luton FC | Kenilworth Road
@@ -98,7 +98,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rotherham United | Rotherham — "Never in the Premier League."
 - Peterborough United | Peterborough | Posh — "Never in the Premier League."
 - Stockport County | Stockport — "Never in the Premier League."
-- Port Vale — "Never in the Premier League."
+- Port Vale | Grimsby Town | Grimsby | Hartlepool United | Hartlepool | Doncaster Rovers | Doncaster | Cheltenham Town | Cheltenham | Gillingham | Scunthorpe United | Scunthorpe | Carlisle United | Carlisle | Shrewsbury Town | Shrewsbury | Exeter City | Exeter | Cambridge United | Burton Albion | Barrow | Crewe Alexandra | Crewe | Tranmere Rovers | Tranmere | Wycombe Wanderers | Wycombe | Mansfield Town | Lincoln City | Colchester United | Colchester | Walsall | Salford City | Newport County | Forest Green Rovers | Sutton United | Morecambe | Fleetwood Town | Chesterfield | Rochdale | Stevenage | Harrogate Town — "Never in the Premier League."
 - Northampton Town | Northampton | Cobblers | Northampton Town FC — "Never in the Premier League. Their only top-flight season was 1965–66."
 - Boston United | Boston | Boston Utd — "Never in the Premier League."
 - Southend United | Southend | Shrimpers — "Never in the Premier League."

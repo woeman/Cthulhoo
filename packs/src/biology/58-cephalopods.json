@@ -864,7 +864,8 @@
   {
    "answer": "Atlantic White-spotted Octopus",
    "aliases": [
-    "Callistoctopus macropus"
+    "Callistoctopus macropus",
+    "White-spotted octopus"
    ],
    "tier": 5
   },
@@ -1366,7 +1367,9 @@
   {
    "answer": "Doctor Octopus",
    "aliases": [
-    "Doc Ock"
+    "Doc Ock",
+    "Otto Octavius",
+    "Octavius"
    ],
    "reason": "A comic-book villain with mechanical arms."
   },

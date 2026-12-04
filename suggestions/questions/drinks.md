@@ -6,7 +6,7 @@ Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1300 answers)
+## Accepted now (1305 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smoothie — Smoothies | Milkshake | Thickshake | Frappe | Frappuccino | Greek frappé | Café frappé | Nescafé frappé | Frape | Caramel frappé | Frappa | Frappucino | Caramel Frappuccino | Mocha Frappuccino | Java Chip Frappuccino | Frap
 - Cordial — Squash | Ribena | Kool-Aid | Tang
 - Energy drink — Red Bull | Monster | V | Mother | Gatorade | Powerade | Sports drink | Lucozade
-- Vodka — Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum | Vodka shot | Vodka shots | Mother's ruin | Ginebra | Ron | Rhum | Uisge beatha | Usquebaugh | Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Reposado tequila | Añejo tequila | Joven tequila | Tequila shot | Tequila shots | Weinbrand | Napoleon brandy | Grape brandy | Bourbon whiskey | Kentucky bourbon | Straight bourbon | Kentucky straight bourbon | Scotch whisky | Scottish whisky | Scotch ale | Wee heavy | Strong Scotch ale | Scotch beer
+- Vodka — Gin | Rum | Whisky | Whiskey | Tequila | Brandy | Bourbon | Scotch | Cognac | Spirits | Bundy | Bundaberg Rum | Vodka shot | Vodka shots | Mother's ruin | Ginebra | Ron | Rhum | Uisge beatha | Usquebaugh | Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Reposado tequila | Añejo tequila | Joven tequila | Tequila shot | Tequila shots | Weinbrand | Napoleon brandy | Grape brandy | Brandewijn | Bourbon whiskey | Kentucky bourbon | Straight bourbon | Kentucky straight bourbon | Scotch whisky | Scottish whisky | Scotch ale | Wee heavy | Strong Scotch ale | Scotch beer
 - Cocktail — Mojito | Margarita | Martini | Pina colada | Cosmopolitan | Daiquiri | Bloody Mary | Negroni | Espresso martini | Mai tai | Long Island iced tea | Aperol spritz | Spritz | Espresso martini cocktail | Espresso tini | Coffee martini | Mohito | Strawberry mojito | Classic mojito | Moheeto | Mojeeto | Moheto | Mojitos | Passionfruit mojito | Mango mojito | Raspberry mojito | Frozen margarita | Strawberry margarita | Marg | Margs | Spicy margarita | Cadillac margarita | Classic margarita | Margarita on the rocks | Mango margarita | Watermelon margarita | Tequila margarita | Mezcal margarita | Margie | Margy | Margaritas | Chilli margarita | Chili margarita | Coconut margarita | Frozen marg | Dirty martini | Vodka martini | Dry martini | Gin martini | Vodkatini | Gin and French | Wet martini | Perfect martini | Classic martini | Extra dry martini | Shaken not stirred | Bond martini | James Bond martini | Colada | Piña colada cocktail | Pina | Cosmo | Cosmo Royale | Cosmopolitan martini | Cosmo martini | Daquiri | Daiquiry | Strawberry daiquiri | Frozen daiquiri | Banana daiquiri | Classic daiquiri | Rum daiquiri | Dakiri | Dackery | Dakery | Daquiry | Mango daiquiri | Bloody Marys | Bloody Marie | Long Island | Long Island Tea | LIIT | Long Island Ice Tea | Long Island Iced Teas | Expresso martini | Vodka espresso | Classic Negroni | Mezcal Negroni | Spritz Veneziano | Venetian spritz | Aperol spritzer
 - Cider — Apple cider | Pear cider
 - Kombucha — Kefir | Booch | Kombucha tea | Booch tea
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ovaltine — Horlicks | Bournvita
 - Irn-Bru — Inca Kola | Tizer | Vimto | Mountain Dew | Tab | Fresca | Schweppes | Bundaberg
 - Tonic water — Tonic | Bitters | Angostura bitters | Angostura | Aromatic bitters
-- Absinthe — Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Pastis | Raki | Baileys Irish Cream | White sambuca | Black sambuca | Molinari | Sambuca Romana | Opal Nera | Sambuca shot | Absinth | Green Fairy | La Fée Verte | Absinthe verte | Absinthe blanche | La Bleue | Schnaps | Schnap | Snaps | Kahlua coffee liqueur | Lemoncello | Lemon liqueur | Limoncino | Crema di limoncello | Limoncello cream | Jäger | Jaeger | Jäger shot | Ricard | Pastis 51 | Lion's milk
+- Absinthe — Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Pastis | Raki | Baileys Irish Cream | White sambuca | Black sambuca | Molinari | Sambuca Romana | Opal Nera | Sambuca shot | Absinth | Green Fairy | La Fée Verte | Absinthe verte | Absinthe blanche | La Bleue | Schnaps | Schnap | Snaps | Ouzo 12 | Kahlua coffee liqueur | Lemoncello | Lemon liqueur | Limoncino | Crema di limoncello | Limoncello cream | Jäger | Jaeger | Jäger shot | Ricard | Pastis 51 | Lion's milk
 - Kava
 - Tepache — Agua fresca | Jamaica | Tamarind drink
 - Sarsaparilla
@@ -270,7 +270,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mezcal — Mescal | Agave spirit | Mezcal joven | Joven mezcal
 - Calvados
 - Pisco
-- Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make
+- Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make | Moonshine whiskey
 - Tia Maria
 - Cointreau
 - Grand Marnier — Grand Marnier Cordon Rouge
@@ -288,7 +288,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Irish cream — Irish cream liqueur | Cream liqueur
 - Fireball — Fireball whisky | Cinnamon whisky | Fireball Cinnamon Whisky
 - Armagnac
-- Cachaça — Pinga
+- Cachaça — Pinga | Caninha
 - Curaçao — Blue Curaçao | Orange curaçao
 - Drambuie
 - Frangelico — Hazelnut liqueur
@@ -328,10 +328,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bison grass vodka — Żubrówka | Bison vodka
 - Flavoured vodka — Flavored vodka | Vanilla vodka | Citrus vodka | Lemon vodka | Cherry vodka | Raspberry vodka | Orange vodka | Strawberry vodka | Apple vodka | Peach vodka | Mango vodka | Coconut vodka | Caramel vodka | Salted caramel vodka | Whipped cream vodka | Chocolate vodka | Coffee vodka | Honey vodka | Blackcurrant vodka | Passion fruit vodka | Watermelon vodka | Cucumber vodka | Grapefruit vodka | Lime vodka | Blueberry vodka | Pineapple vodka
 - Licor de café
-- Amarula
+- Amarula — Amarula Cream
 - Galliano — Galliano Vanilla | Galliano L'Autentico
 - Fernet-Branca — Fernet
-- Amaro — Amaro Nonino | Amaro Lucano
+- Amaro — Amaro Nonino | Amaro Lucano | Lucano
 - Becherovka
 - Chambord
 - Maraschino — Luxardo | Maraschino liqueur
@@ -416,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ordinary bitter — Ordinary | Session bitter | Session bitter beer
 - Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
 
-### Tier 5: expert (905)
+### Tier 5: expert (910)
 
 - Cortadito
 - Café de olla — Spiced coffee
@@ -988,7 +988,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Demerara rum — Demerara
 - Jamaican rum
 - Marc — Marc de Bourgogne | Marc de Champagne | Pomace brandy
-- Poire Williams — Williamine | Pear brandy | Williams pear brandy | Williams
+- Poire Williams — Williamine | Pear brandy | Williams pear brandy | Williams | Williamsbirne
 - Metaxa — Metaxa 12
 - Brandy de Jerez — Spanish brandy
 - Orujo — Aguardiente de orujo
@@ -997,7 +997,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Framboise — Raspberry eau de vie | Himbeergeist
 - Horilka
 - Samogon
-- Spirytus — Spirytus rektyfikowany | Rectified spirit
+- Spirytus — Spirytus rektyfikowany | Rectified spirit | Polish spirit
 - Grain alcohol — Grain spirit | Neutral grain spirit | Neutral spirit
 - Awamori
 - Arrack — Batavia arrack | Coconut arrack
@@ -1011,7 +1011,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Unicum — Zwack Unicum | Zwack
 - Underberg
 - Kümmel — Caraway liqueur
-- Krupnik — Honey liqueur
+- Krupnik — Honey liqueur | Krupnikas
 - Brennivín — Black Death
 - Riga Black Balsam — Black Balsam | Rīgas Melnais Balzams | Riga Balsam
 - Génépi — Génépy
@@ -1225,6 +1225,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aragh sagi — Aragh saghi
 - Quetsch — Quetsche
 - Comiteco
+- Cape Velvet
+- Chinchón — Anís de Chinchón
+- Seco Herrerano
+- Lochan Ora
+- Anesone
 - Pox
 - Mezcal de pechuga — Pechuga | Pechuga mezcal
 - Eisbock — Ice bock | Eisbock beer | Ice bock beer

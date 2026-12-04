@@ -100,7 +100,10 @@
     "Me",
     "Myself",
     "You",
-    "Us"
+    "Us",
+    "Jane Goodall",
+    "Dian Fossey",
+    "Biruté Galdikas"
    ],
    "tier": 2,
    "openSecret": true,
@@ -119,6 +122,14 @@
       "Caveman"
      ],
      "line": "A caveman is a human with poor housing. Counted."
+    },
+    {
+     "said": [
+      "Jane Goodall",
+      "Dian Fossey",
+      "Biruté Galdikas"
+     ],
+     "line": "Primatologists are primates too, like all of us. Counted as human."
     }
    ]
   },
@@ -660,7 +671,8 @@
    "aliases": [
     "Patas",
     "Hussar monkey",
-    "Red patas"
+    "Red patas",
+    "Erythrocebus"
    ],
    "tier": 3,
    "lore": "The fastest primate, able to sprint at about 55 km/h across the African grassland."
@@ -3774,7 +3786,9 @@
     "Marcel the monkey",
     "Grape Ape",
     "Magilla Gorilla",
-    "Mr Nilsson"
+    "Mr Nilsson",
+    "Mr. Teeny",
+    "Marcel"
    ],
    "reason": "A character from a book or cartoon, not a species."
   },
@@ -3838,6 +3852,31 @@
     "Simipour"
    ],
    "reason": "A Pokémon, not a primate of this world."
+  },
+  {
+   "answer": "Koala",
+   "aliases": [
+    "Koalas",
+    "Koala bear",
+    "Possum",
+    "Possums",
+    "Sugar glider",
+    "Cuscus",
+    "Opossum"
+   ],
+   "reason": "A marsupial, not a primate, for all its grip."
+  },
+  {
+   "answer": "Raccoon",
+   "aliases": [
+    "Raccoons",
+    "Meerkat",
+    "Meerkats",
+    "Red panda",
+    "Lemming",
+    "Binturong"
+   ],
+   "reason": "Not a primate. The deep checked the family tree."
   }
  ],
  "section": "Animals"

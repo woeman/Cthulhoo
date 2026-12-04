@@ -735,7 +735,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Macadamia — Queensland nut | Bush nut | Bauple nut | Mac nut | Macadamia nut | Bopple nut | Gympie nut | Hawaii nut | Hawaiian nut
 - Chestnut — Sweet chestnut | Spanish chestnut | Chinese chestnut | Marron | Roast chestnut | Roasted chestnut | Marron glacé | Castaña | Châtaigne
 - Pine nut — Pine kernel | Pignoli | Pignolia | Piñon | Pinyon | Cedar nut | Chilgoza | Chilgoza pine nut | Neoza
-- Nariyal
+- Nariyal — Coconut meat | Coconut flesh | Desiccated coconut | Shredded coconut
 - Acorn — Oak nut | Acorn nut
 - Black walnut — American black walnut | Eastern black walnut
 - Hickory nut — Shagbark hickory | Shellbark hickory | Shagbark | Shellbark | Mockernut | Hickory | Shagbark hickory nut | Shellbark hickory nut | Shagbark nut | Shellbark nut
@@ -2570,7 +2570,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spikenard — Nard
 - Chinquapin — Chinkapin
 - Heartnut — Japanese walnut
-- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut
+- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut | Bunya pine
 - Sacha inchi — Inca peanut | Inca inchi | Sacha peanut | Mountain peanut
 - Fox nut — Makhana | Phool makhana | Gorgon nut
 - Baru nut — Baru almond | Barukas | Baru

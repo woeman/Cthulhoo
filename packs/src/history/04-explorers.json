@@ -489,7 +489,8 @@
    "answer": "Henry the Navigator",
    "aliases": [
     "Prince Henry the Navigator",
-    "Infante Henrique"
+    "Infante Henrique",
+    "Prince Henry"
    ],
    "tier": 3
   },
@@ -1044,7 +1045,9 @@
   {
    "answer": "Isabella Bird",
    "aliases": [
-    "Bird"
+    "Bird",
+    "Isabella Bird Bishop",
+    "Isabella Bishop"
    ],
    "tier": 4
   },
@@ -1857,6 +1860,35 @@
    ]
   },
   {
+   "answer": "Bungaree",
+   "tier": 4,
+   "lore": "A Guringai man who sailed with Matthew Flinders around Australia, 1801–03, the first person born here to do it."
+  },
+  {
+   "answer": "Robyn Davidson",
+   "tier": 4,
+   "lore": "Walked about 2,700 km from Alice Springs to the Indian Ocean with four camels and a dog in 1977, and wrote Tracks."
+  },
+  {
+   "answer": "Ross Smith",
+   "aliases": [
+    "Sir Ross Smith",
+    "Ross and Keith Smith",
+    "Keith and Ross Smith"
+   ],
+   "tier": 4,
+   "lore": "Flew from England to Australia with his brother Keith in 1919, the first to do it, in under 28 days."
+  },
+  {
+   "answer": "Mau Piailug",
+   "aliases": [
+    "Mau",
+    "Pius Mau Piailug"
+   ],
+   "tier": 4,
+   "lore": "A master navigator from Satawal who steered Hōkūleʻa from Hawaiʻi to Tahiti in 1976 by the stars and swells alone."
+  },
+  {
    "answer": "Humphrey Gilbert",
    "aliases": [
     "Gilbert"
@@ -1902,7 +1934,8 @@
    "answer": "Antoine Bruni d'Entrecasteaux",
    "aliases": [
     "d'Entrecasteaux",
-    "Entrecasteaux"
+    "Entrecasteaux",
+    "Bruni d'Entrecasteaux"
    ],
    "tier": 5
   },
@@ -3372,6 +3405,152 @@
    ]
   },
   {
+   "answer": "Louis de Freycinet",
+   "aliases": [
+    "Freycinet",
+    "Louis Claude de Freycinet"
+   ],
+   "tier": 5,
+   "lore": "Charted much of Australia's coast with Baudin, then sailed round the world in the Uranie, 1817–20."
+  },
+  {
+   "answer": "Alexander Forrest",
+   "tier": 5,
+   "lore": "John Forrest's brother, who led an expedition across the Kimberley to the Overland Telegraph Line in 1879."
+  },
+  {
+   "answer": "Yuranigh",
+   "tier": 5,
+   "lore": "A Wiradjuri man who guided Thomas Mitchell's expedition into Queensland, 1845–46."
+  },
+  {
+   "answer": "Wylie",
+   "tier": 5,
+   "lore": "A Noongar man who crossed the Nullarbor with Edward John Eyre in 1841."
+  },
+  {
+   "answer": "Louis Hennepin",
+   "aliases": [
+    "Hennepin",
+    "Father Hennepin"
+   ],
+   "tier": 5,
+   "lore": "A friar with La Salle's expedition whose book of 1683 gave Europe its first description of Niagara Falls."
+  },
+  {
+   "answer": "Jan Carstensz",
+   "aliases": [
+    "Carstensz",
+    "Jan Carstenszoon"
+   ],
+   "tier": 5,
+   "lore": "A Dutch navigator who charted the Gulf of Carpentaria in 1623."
+  },
+  {
+   "answer": "Pieter Nuyts",
+   "aliases": [
+    "Nuyts"
+   ],
+   "tier": 5,
+   "lore": "The VOC official aboard the Gulden Zeepaert, which charted Australia's south coast in 1627."
+  },
+  {
+   "answer": "Mikhail Lazarev",
+   "aliases": [
+    "Lazarev"
+   ],
+   "tier": 5,
+   "lore": "Sailed with Bellingshausen on the Russian expedition that sighted Antarctica in 1820."
+  },
+  {
+   "answer": "Louis Bernacchi",
+   "aliases": [
+    "Bernacchi"
+   ],
+   "tier": 5,
+   "lore": "A physicist raised in Tasmania, on the first expedition to winter on the Antarctic mainland, 1898–1900."
+  },
+  {
+   "answer": "Jesse Martin",
+   "tier": 5,
+   "lore": "Sailed alone and nonstop around the world from Melbourne in 1998–99, setting out at 17."
+  },
+  {
+   "answer": "Jeannette Piccard",
+   "tier": 5,
+   "lore": "Flew a balloon into the stratosphere in 1934, the first woman to reach it."
+  },
+  {
+   "answer": "Thomas Button",
+   "tier": 5,
+   "lore": "A Welsh captain who explored Hudson Bay in 1612–13, looking for the Northwest Passage."
+  },
+  {
+   "answer": "Richard Spruce",
+   "aliases": [
+    "Spruce"
+   ],
+   "tier": 5,
+   "lore": "An English botanist who spent fifteen years in the Amazon and the Andes, 1849–64."
+  },
+  {
+   "answer": "Harry St John Philby",
+   "aliases": [
+    "St John Philby",
+    "Jack Philby"
+   ],
+   "tier": 5,
+   "lore": "Crossed Arabia's Empty Quarter in 1932, soon after Bertram Thomas."
+  },
+  {
+   "answer": "Charles Doughty",
+   "aliases": [
+    "Charles Montagu Doughty",
+    "Doughty"
+   ],
+   "tier": 5,
+   "lore": "Wandered Arabia in 1876–78 and wrote Travels in Arabia Deserta."
+  },
+  {
+   "answer": "Fanny Bullock Workman",
+   "aliases": [
+    "Fanny Workman"
+   ],
+   "tier": 5,
+   "lore": "An American mountaineer who explored the glaciers of the Karakoram in the early 1900s."
+  },
+  {
+   "answer": "Ynés Mexía",
+   "tier": 5,
+   "lore": "A Mexican-American botanist who collected some 145,000 plant specimens across the Americas from 1922."
+  },
+  {
+   "answer": "Osa Johnson",
+   "tier": 5,
+   "lore": "With her husband Martin, filmed the wildlife of Africa and Borneo in the 1920s and 30s."
+  },
+  {
+   "answer": "Nancy Bird Walton",
+   "aliases": [
+    "Nancy Bird"
+   ],
+   "tier": 5,
+   "lore": "A pioneering Australian aviator who flew an air ambulance across outback New South Wales in the 1930s."
+  },
+  {
+   "answer": "Keith Smith",
+   "aliases": [
+    "Sir Keith Smith"
+   ],
+   "tier": 5,
+   "lore": "Flew from England to Australia with his brother Ross in 1919, the first to do it."
+  },
+  {
+   "answer": "Nainoa Thompson",
+   "tier": 5,
+   "lore": "A Hawaiian navigator, taught by Mau Piailug, who led Hōkūleʻa's voyage around the world, 2014–17."
+  },
+  {
    "answer": "Jeanne Baret",
    "aliases": [
     "Jeanne Barret",
@@ -3425,7 +3604,9 @@
     "Nathan Drake",
     "Carl Fredricksen",
     "Charles Muntz",
-    "Christopher Robin"
+    "Christopher Robin",
+    "Diego",
+    "Go, Diego, Go!"
    ],
    "reason": "An explorer of fiction, not of history."
   },
@@ -3457,7 +3638,8 @@
     "Arthur Evans",
     "Leonard Woolley",
     "Mary Leakey",
-    "Louis Leakey"
+    "Louis Leakey",
+    "Lord Carnarvon"
    ],
    "reason": "An archaeologist, who dug rather than explored."
   },
@@ -3508,6 +3690,40 @@
   {
    "answer": "Benjamin Franklin",
    "reason": "A founding father, not an explorer. A Sir John of that name is another matter."
+  },
+  {
+   "answer": "Endeavour",
+   "aliases": [
+    "HMS Endeavour",
+    "HMB Endeavour",
+    "Erebus",
+    "HMS Erebus",
+    "Terror",
+    "HMS Terror",
+    "HMS Beagle",
+    "Santa Maria",
+    "Golden Hind",
+    "Hōkūleʻa",
+    "Fram",
+    "Endurance",
+    "Nimrod",
+    "Kon-Tiki"
+   ],
+   "reason": "A ship, not an explorer. Name who sailed her."
+  },
+  {
+   "answer": "Conquistador",
+   "aliases": [
+    "Conquistadors",
+    "Conquistadores",
+    "Explorer",
+    "Explorers",
+    "Navigator",
+    "Navigators",
+    "Viking",
+    "Vikings"
+   ],
+   "reason": "A kind of adventurer, not one of them. Name one."
   }
  ],
  "section": "World history",

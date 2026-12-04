@@ -6,7 +6,7 @@ Rules: Any type of spirit, such as gin or rum, and any liqueur, by type or by br
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (353 answers)
+## Accepted now (358 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rum — Ron | Rhum
 - Whisky — Whiskey | Uisge beatha | Usquebaugh
 - Tequila — Blanco tequila | Reposado | Añejo | Silver tequila | Gold tequila | Tequila blanco | Tequila reposado | Tequila añejo | Blanco | Plata | Joven | Extra añejo | Cristalino | Reposado tequila | Añejo tequila | Joven tequila | Tequila shot | Tequila shots
-- Brandy — Weinbrand | Napoleon brandy | Grape brandy
+- Brandy — Weinbrand | Napoleon brandy | Grape brandy | Brandewijn
 - Cognac
 - Baileys — Baileys Irish Cream
 - Amaretto — Disaronno | Amaretto di Saronno | Almond liqueur
@@ -33,12 +33,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rye whiskey — Rye | Rye whisky | American rye | Straight rye
 - Single malt — Single malt Scotch | Single malt whisky | Malt whisky | Malt
 - Mezcal — Mescal | Agave spirit | Mezcal joven | Joven mezcal
-- Ouzo
+- Ouzo — Ouzo 12
 - Grappa
 - Calvados
 - Pisco
 - Soju
-- Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make
+- Moonshine — Hooch | White lightning | White dog | White whiskey | Unaged whiskey | New make spirit | New make | Moonshine whiskey
 - Kahlúa — Kahlua coffee liqueur
 - Tia Maria
 - Cointreau
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (57)
 
 - Armagnac
-- Cachaça — Pinga
+- Cachaça — Pinga | Caninha
 - Curaçao — Blue Curaçao | Orange curaçao
 - Drambuie
 - Frangelico — Hazelnut liqueur
@@ -106,10 +106,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bison grass vodka — Żubrówka | Bison vodka
 - Flavoured vodka — Flavored vodka | Vanilla vodka | Citrus vodka | Lemon vodka | Cherry vodka | Raspberry vodka | Orange vodka | Strawberry vodka | Apple vodka | Peach vodka | Mango vodka | Coconut vodka | Caramel vodka | Salted caramel vodka | Whipped cream vodka | Chocolate vodka | Coffee vodka | Honey vodka | Blackcurrant vodka | Passion fruit vodka | Watermelon vodka | Cucumber vodka | Grapefruit vodka | Lime vodka | Blueberry vodka | Pineapple vodka
 - Coffee liqueur — Licor de café
-- Amarula
+- Amarula — Amarula Cream
 - Galliano — Galliano Vanilla | Galliano L'Autentico
 - Fernet-Branca — Fernet
-- Amaro — Amaro Nonino | Amaro Lucano
+- Amaro — Amaro Nonino | Amaro Lucano | Lucano
 - Becherovka
 - Chambord
 - Maraschino — Luxardo | Maraschino liqueur
@@ -132,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Demerara rum — Demerara
 - Jamaican rum
 - Marc — Marc de Bourgogne | Marc de Champagne | Pomace brandy
-- Poire Williams — Williamine | Pear brandy | Williams pear brandy | Williams
+- Poire Williams — Williamine | Pear brandy | Williams pear brandy | Williams | Williamsbirne
 - Metaxa — Metaxa 12
 - Brandy de Jerez — Spanish brandy
 - Orujo — Aguardiente de orujo
@@ -141,7 +141,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Framboise — Raspberry eau de vie | Himbeergeist
 - Horilka
 - Samogon
-- Spirytus — Spirytus rektyfikowany | Rectified spirit
+- Spirytus — Spirytus rektyfikowany | Rectified spirit | Polish spirit
 - Grain alcohol — Grain spirit | Neutral grain spirit | Neutral spirit
 - Awamori
 - Arrack — Batavia arrack | Coconut arrack
@@ -155,7 +155,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Unicum — Zwack Unicum | Zwack
 - Underberg
 - Kümmel — Caraway liqueur
-- Krupnik — Honey liqueur
+- Krupnik — Honey liqueur | Krupnikas
 - Brennivín — Black Death
 - Riga Black Balsam — Black Balsam | Rīgas Melnais Balzams | Riga Balsam
 - Génépi — Génépy
@@ -214,7 +214,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Potato vodka
 - Rice spirit — Rice liquor
 
-### Tier 5: expert (159)
+### Tier 5: expert (164)
 
 - Singani
 - Tsikoudia
@@ -375,6 +375,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aragh sagi — Aragh saghi
 - Quetsch — Quetsche
 - Comiteco
+- Cape Velvet
+- Chinchón — Anís de Chinchón
+- Seco Herrerano
+- Lochan Ora
+- Anesone
 
 ### Tier 6: rare jackpots (2)
 
@@ -392,12 +397,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Port | Sherry | Madeira | Marsala | Vermouth | Dry vermouth | Sweet vermouth | Lillet | Dubonnet | Cinzano | Noilly Prat | Cocchi Americano | Punt e Mes | Byrrh | Buckfast | Tonic wine | Ginger wine | Stone's | Stone's Ginger Wine | Amontillado | Fino | Oloroso | Manzanilla | Cream sherry | Pedro Ximénez | Tawny port | Ruby port | MD 20/20 | Mad Dog 20/20 | Commandaria | Mavrodaphne | Banyuls — "A fortified wine, not a spirit or a liqueur."
 - Sake | Beer | Wine | Cider | Mead | Perry | Pulque | Makgeolli | Kombucha | Palm wine | Champagne | Prosecco | Huangjiu | Shaoxing wine | Lager | Ale | Stout | Porter | Guinness | IPA | Pilsner | Rosé | Rosé wine | Red wine | White wine | Cava | Rice wine | Chicha | Kumis | Kvass | Tej | Palm toddy | Nihonshu | Tepache | Mulled wine | Glühwein | Toddy | Coconut toddy | Malt liquor | Hot sake — "Fermented, not distilled, so not a spirit."
 - Alcopop | Hard seltzer | WKD | Smirnoff Ice | Bacardi Breezer | Premix | Canned cocktail | Ready to drink | White Claw | VK | Four Loko | Mike's Hard Lemonade | Strong Zero | Chuhai | Reef | Truly — "A ready-mixed drink, not a spirit."
-- Smirnoff | Absolut | Grey Goose | Cîroc | Belvedere | Stolichnaya | Stoli | Russian Standard | Ketel One | Tito's | Finlandia | Skyy | Chopin | Glen's | Wyborowa | Sobieski | Koskenkorva | Eristoff | Beluga | Svedka | New Amsterdam | Smirnov | Pinnacle | Crystal Head | Nemiroff — "A brand of vodka, not a type."
-- Gordon's | Tanqueray | Bombay Sapphire | Bombay | Hendrick's | Beefeater | Sipsmith | Monkey 47 | The Botanist | Roku | Whitley Neill | Brockmans | Edinburgh Gin | Warner's | Malfy — "A brand of gin, not a type."
-- Bacardi | Captain Morgan | Havana Club | Mount Gay | Appleton | Appleton Estate | Kraken | Sailor Jerry | Lamb's | Wray & Nephew | Diplomático | Bumbu | Pusser's | Goslings | Myers's | Zacapa | Ron Zacapa | Don Papa | Old J | Dead Man's Fingers | Plantation | Brugal | El Dorado | Flor de Caña | Old Monk — "A brand of rum, not a type."
-- Jack Daniel's | Jim Beam | Maker's Mark | Wild Turkey | Buffalo Trace | Woodford Reserve | Bulleit | Four Roses | Evan Williams | Knob Creek | Pappy Van Winkle | Jameson | Bushmills | Tullamore Dew | Powers | Redbreast | Teeling | Johnnie Walker | Famous Grouse | Bell's | Grant's | Teacher's | Dewar's | Chivas Regal | Ballantine's | J&B | Whyte & Mackay | Glenfiddich | Glenlivet | Macallan | Glenmorangie | Laphroaig | Lagavulin | Talisker | Ardbeg | Bowmore | Highland Park | Oban | Dalmore | Monkey Shoulder | Crown Royal | Canadian Club | Suntory | Hibiki | Yamazaki | Nikka | Penderyn | Amrut | Paul John | McDowell's | Royal Stag | Officer's Choice | Blenders Pride | Imperial Blue | Kavalan — "A brand of whisky, not a type."
-- Hennessy | Rémy Martin | Courvoisier | Martell | Hine | Camus | Otard | Delamain | Frapin — "A brand of cognac, not a type."
-- Jose Cuervo | Cuervo | Patrón | Don Julio | Casamigos | Sauza | Olmeca | Espolòn | El Jimador | Herradura | Clase Azul | Moutai | Maotai | Kweichow Moutai | Jinro | Chamisul | Everclear — "A brand, not a type."
+- Smirnoff | Absolut | Grey Goose | Cîroc | Belvedere | Stolichnaya | Stoli | Russian Standard | Ketel One | Tito's | Finlandia | Skyy | Chopin | Glen's | Wyborowa | Sobieski | Koskenkorva | Eristoff | Beluga | Svedka | New Amsterdam | Smirnov | Pinnacle | Crystal Head | Nemiroff | Absolut Vodka | Smirnoff Vodka | Grey Goose Vodka | Belvedere Vodka | Ketel One Vodka | Tito's Vodka | Stolichnaya Vodka — "A brand of vodka, not a type."
+- Gordon's | Tanqueray | Bombay Sapphire | Bombay | Hendrick's | Beefeater | Sipsmith | Monkey 47 | The Botanist | Roku | Whitley Neill | Brockmans | Edinburgh Gin | Warner's | Malfy | Gordon's Gin | Tanqueray Gin | Hendrick's Gin | Bombay Gin | Bombay Sapphire Gin | Beefeater Gin — "A brand of gin, not a type."
+- Bacardi | Captain Morgan | Havana Club | Mount Gay | Appleton | Appleton Estate | Kraken | Sailor Jerry | Lamb's | Wray & Nephew | Diplomático | Bumbu | Pusser's | Goslings | Myers's | Zacapa | Ron Zacapa | Don Papa | Old J | Dead Man's Fingers | Plantation | Brugal | El Dorado | Flor de Caña | Old Monk | Bacardi Rum | Captain Morgan Rum | Kraken Rum | Sailor Jerry Rum | Havana Club Rum — "A brand of rum, not a type."
+- Jack Daniel's | Jim Beam | Maker's Mark | Wild Turkey | Buffalo Trace | Woodford Reserve | Bulleit | Four Roses | Evan Williams | Knob Creek | Pappy Van Winkle | Jameson | Bushmills | Tullamore Dew | Powers | Redbreast | Teeling | Johnnie Walker | Famous Grouse | Bell's | Grant's | Teacher's | Dewar's | Chivas Regal | Ballantine's | J&B | Whyte & Mackay | Glenfiddich | Glenlivet | Macallan | Glenmorangie | Laphroaig | Lagavulin | Talisker | Ardbeg | Bowmore | Highland Park | Oban | Dalmore | Monkey Shoulder | Crown Royal | Canadian Club | Suntory | Hibiki | Yamazaki | Nikka | Penderyn | Amrut | Paul John | McDowell's | Royal Stag | Officer's Choice | Blenders Pride | Imperial Blue | Kavalan | Jack Daniel's Whiskey | Jim Beam Bourbon | Jameson Whiskey | Jameson Irish Whiskey | Maker's Mark Bourbon | Wild Turkey Bourbon | Jack Daniel's Honey | Wild Turkey American Honey — "A brand of whisky, not a type."
+- Hennessy | Rémy Martin | Courvoisier | Martell | Hine | Camus | Otard | Delamain | Frapin | Hennessy Cognac | Rémy Martin Cognac — "A brand of cognac, not a type."
+- Jose Cuervo | Cuervo | Patrón | Don Julio | Casamigos | Sauza | Olmeca | Espolòn | El Jimador | Herradura | Clase Azul | Moutai | Maotai | Kweichow Moutai | Jinro | Chamisul | Everclear | Patrón Tequila | Jose Cuervo Tequila | Don Julio Tequila | Wuliangye — "A brand, not a type."
 - VSOP | XO | VS | Napoléon — "A grade of age, not a spirit."
 - Methylated spirits | Meths | Methanol | Surgical spirit | Rubbing alcohol | White spirit | Isopropyl alcohol — "Not for drinking, ever."
 - Angel's share — "The part that evaporates from the cask, sadly undrinkable."
@@ -407,4 +412,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Torres | Fundador | Ararat | Emperador | Asbach | Asbach Uralt | St-Rémy | Three Barrels | E&J | Christian Brothers | Paul Masson | Mansion House | Honey Bee | Vecchia Romagna | Stock 84 — "A brand of brandy, not a type."
 - Goon bag | Goon sack | Cask wine | Box wine | Chateau Cardboard — "Cask wine. Fermented, not distilled, and the deep has standards."
 - Bundaberg Rum | Bundaberg | Bundy Rum | Bundy Red | Bundaberg Red — "Queensland's favourite rum, but a brand, not a type. Rum would count."
-- Four Pillars | Four Pillars Gin | Archie Rose | Sullivans Cove | Starward | Hellyers Road | Limeburners | Lark Distillery | Lark Whisky | Never Never | Brookie's | Manly Spirits | Melbourne Gin Company | St Agnes | Beenleigh | Inner Circle | Cardrona | Scapegrace | Bass & Flinders | Hartshorn — "An Australian or New Zealand brand, not a type of spirit. Name what's in the bottle."
+- Four Pillars | Four Pillars Gin | Archie Rose | Sullivans Cove | Starward | Hellyers Road | Limeburners | Lark Distillery | Lark Whisky | Never Never | Brookie's | Manly Spirits | Melbourne Gin Company | St Agnes | Beenleigh | Inner Circle | Cardrona | Scapegrace | Bass & Flinders | Hartshorn | Starward Whisky — "An Australian or New Zealand brand, not a type of spirit. Name what's in the bottle."

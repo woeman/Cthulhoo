@@ -20405,7 +20405,13 @@
   },
   {
    "answer": "Nariyal",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Coconut meat",
+    "Coconut flesh",
+    "Desiccated coconut",
+    "Shredded coconut"
+   ]
   },
   {
    "answer": "Acorn",
@@ -20558,7 +20564,8 @@
     "Bunya pine nut",
     "Bunya",
     "Bunya bunya",
-    "Bunya bunya nut"
+    "Bunya bunya nut",
+    "Bunya pine"
    ]
   },
   {
