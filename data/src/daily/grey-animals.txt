@@ -1,0 +1,99 @@
+id: grey-animals
+text: Name an animal that is usually grey.
+category: nature
+flavor: Down here every creature fades to the colour of ash and old rope. Your torch makes them blink.
+rules: Any animal whose usual colour is mostly grey or silvery grey; grey breeds and varieties count too.
+---
+1 Elephant | Elephants | Elefant | Elephent
+1 Koala | Koalas | Koala bear | Kaola
+1 Rhinoceros | Rhino | Rhinos | Rhinocerous | Rhinoseros
+1 Hippopotamus | Hippo | Hippos | Hippopotamous
+1 Mouse | Mice | Grey mouse
+1 Wolf | Grey wolf | Gray wolf | Wolves
+1 Dolphin | Dolphins | Bottlenose dolphin | Dolfin
+1 Shark | Sharks | Grey nurse shark | Grey reef shark
+1 Pigeon | Pigeons | Rock dove | Pidgeon
+1 Kangaroo | Grey kangaroo | Eastern grey kangaroo | Western grey kangaroo | Kangeroo
+2 Donkey | Donkeys | Burro | Ass
+2 Rat | Rats | Brown rat
+2 Squirrel | Grey squirrel | Gray squirrel | Squirel
+2 Seal | Seals | Grey seal | Harbour seal | Fur seal
+2 Whale | Whales | Grey whale | Gray whale | Blue whale | Humpback whale | Minke whale
+2 Galah | Galahs
+2 Possum | Common brushtail possum | Brushtail possum | Grey possum | Opossum
+2 Gorilla | Silverback
+2 Wombat | Wombats
+2 Heron | Grey heron | White-faced heron
+2 Owl | Great grey owl | Barn owl
+2 Mule
+2 Cat | Russian Blue | British Shorthair | Grey cat | Korat | Chartreux
+2 Dog | Weimaraner | Greyhound | Grey dog | Schnauzer | Irish Wolfhound | Scottish Deerhound
+2 Horse | Grey horse | Dapple grey | Gray horse | Pony
+2 Rabbit | Grey rabbit | Bunny | Hare
+2 Chinchilla
+2 Manatee | Dugong | Sea cow
+2 Badger
+2 Raccoon | Racoon
+2 Lemur | Ring-tailed lemur
+2 Monkey | Grey langur | Vervet | Macaque
+2 Slug | Slugs
+2 Moth | Moths
+3 Spider | Huntsman | Huntsman spider
+3 Lizard | Bearded dragon | Blue-tongue lizard | Blue tongue
+2 Goose | Greylag goose | Geese
+2 Parrot | African grey | African grey parrot
+2 Cockatiel
+2 Gull | Seagull | Herring gull
+2 Crane | Grey crowned crane | Brolga | Sandhill crane
+2 Stingray | Ray
+2 Bat | Grey-headed flying fox | Flying fox | Fruit bat
+2 Aardvark
+2 Fox | Grey fox | Gray fox
+2 Mole
+2 Mullet
+3 Grey butcherbird | Butcherbird
+3 Grey shrike-thrush
+3 Grey fantail | Fantail
+3 Grey teal | Teal
+3 Grey goshawk
+3 Tawny frogmouth | Frogmouth
+3 Cape Barren goose
+3 Elephant seal
+3 Leopard seal
+3 Sea lion | Australian sea lion
+3 Mourning dove | Dove | Turtle dove
+3 Nuthatch
+3 Catbird | Grey catbird
+3 Mockingbird | Northern mockingbird
+3 Shoebill | Shoebill stork
+3 Marabou stork | Marabou
+3 Wallaby | Red-necked wallaby | Swamp wallaby
+3 Bilby | Greater bilby
+3 Sugar glider | Glider | Greater glider
+3 Dunnart
+3 Antechinus
+3 Sheep | Herdwick sheep
+3 Cattle | Brahman | Grey Brahman | Murray Grey | Brahman cattle
+3 Water buffalo | Buffalo
+3 Wildebeest | Gnu | Blue wildebeest
+3 Warthog | Wild boar | Boar
+3 Kudu | Greater kudu
+3 Woodlouse | Slater | Slaters | Pill bug
+3 Silverfish
+3 Housefly | Fly
+3 Barnacle | Barnacles
+3 Oyster
+3 Catfish
+3 Carp | Grass carp
+3 Grayling | Australian grayling
+3 Barracuda
+3 Narwhal
+3 Porpoise
+3 Hammerhead | Hammerhead shark
+3 Great white shark | Great white
+3 Basking shark
+3 Bull shark
+3~ Emu | Emus :: Emus are more greyish-brown than grey, but from a distance we will give you that.
+6 Manul | Pallas's cat | Pallas cat :: A fluffy, flat-faced grey wild cat of the Central Asian steppes. Unlike most small cats, its pupils are round, not slits.
+x Flamingo | Canary | Ladybird | Ladybug :: Lovely, but that animal is pink, yellow or red, not grey.
+x Grey :: That is the colour. Name an animal that wears it.

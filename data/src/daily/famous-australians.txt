@@ -1,0 +1,350 @@
+id: famous-australians
+text: Name a famous Australian.
+category: culture
+flavor: Sunburnt, salt-crusted and known the world over. The deep keeps a scrapbook of everyone who swam out too far.
+rules: Any well-known person born in Australia or famous as an Australian, from any field and any era.
+---
+1 Hugh Jackman | Jackman | Hugh Jackmen
+1 Nicole Kidman | Kidman | Nicole Kidmann
+1 Steve Irwin | The Crocodile Hunter | Crocodile Hunter | Steve Irwen
+1 Chris Hemsworth | Hemsworth | Chris Hemsworh
+1 Kylie Minogue | Kylie | Kylie Minoque
+1 Cate Blanchett | Blanchett | Kate Blanchett | Cate Blanchet
+1 Margot Robbie | Margot Robie | Margo Robbie
+1 Don Bradman | Bradman | Sir Donald Bradman | Donald Bradman | The Don
+1 Cathy Freeman | Freeman | Kathy Freeman
+2 Russell Crowe | Russel Crowe | Rusty Crowe
+2 Heath Ledger | Ledger
+2 Paul Hogan | Hoges | Crocodile Dundee
+2 Bindi Irwin | Bindi
+2 Robert Irwin
+2 Terri Irwin
+2 Liam Hemsworth
+2 Luke Hemsworth
+2 Rebel Wilson
+2 Naomi Watts
+2 Mel Gibson
+2 Eric Bana
+2 Geoffrey Rush
+2 Toni Collette | Toni Colette
+2 Isla Fisher
+2 Guy Pearce
+2 Sam Worthington
+2 Hugo Weaving
+2 Jacki Weaver
+2 Elle Macpherson | Elle McPherson | The Body
+2 Miranda Kerr
+2 Delta Goodrem
+2 Olivia Newton-John | Olivia Newton John | ONJ
+2 John Farnham | Farnsey | Johnny Farnham
+2 Keith Urban
+2 Sia
+2 Jessica Mauboy
+2 Dannii Minogue | Danni Minogue
+2 Barry Humphries | Dame Edna | Dame Edna Everage | Sir Les Patterson
+2 Ash Barty | Ashleigh Barty | Ashley Barty
+2 Ian Thorpe | Thorpie | The Thorpedo | Thorpedo
+2 Dawn Fraser
+2 Shane Warne | Warnie
+2 Ricky Ponting | Punter
+2 Evonne Goolagong | Evonne Goolagong Cawley | Goolagong
+2 Rod Laver
+2 Pat Cash
+2 Lleyton Hewitt | Leyton Hewitt | Rusty
+2 Nick Kyrgios | Kyrgios
+2 Adam Goodes
+3 Sam Kerr
+3 Tim Cahill
+3 Daniel Ricciardo | Ricciardo
+3 Mark Webber
+3 Peter Brock | Brocky
+3 Greg Norman | The Shark
+3 Kurt Fearnley
+3 Dylan Alcott
+3 Ned Kelly
+3 Dorothy Wall
+3 May Gibbs
+3 Mem Fox
+3 Andy Griffiths
+3 Bob Hawke | Hawkie
+3 Julia Gillard
+3 John Howard
+3 Kevin Rudd | Kevin07
+3 Paul Keating
+3 Edmund Barton | Sir Edmund Barton
+3 Gough Whitlam
+3 Robert Menzies | Menzies | Sir Robert Menzies
+3 Malcolm Turnbull
+3 Scott Morrison | ScoMo
+3 Anthony Albanese | Albo
+3 Tony Abbott
+3 Harold Holt
+3 Ben Lee
+3 Rove McManus | Rove
+3 Hamish Blake
+3 Andy Lee
+3 Kerri-Anne Kennerley
+3 Ray Martin
+3 Karl Stefanovic
+3 Bert Newton
+3 Daryl Somers
+3 Chris Lilley
+3 Adam Hills
+3 Tim Minchin
+3 Jimmy Barnes | Barnesy
+3 Kasey Chambers
+3 Troye Sivan
+3 Vance Joy
+3 Tina Arena
+3 Guy Sebastian
+3 Natalie Imbruglia
+3 Iggy Azalea
+3 The Kid Laroi | Kid Laroi
+3~ Bluey | Bluey Heeler :: Bluey is a cartoon dog, but she may be the most famous Australian of all. In she goes.
+3 Errol Flynn
+3 Peter Finch
+3 Judy Davis
+3 Yahoo Serious
+3 Bryan Brown
+3 Jack Thompson
+3 David Gulpilil | Gulpilil
+3 Deborah Mailman
+3 Ernie Dingo
+3 Miranda Tapsell
+3 Jacob Elordi
+3 Kodi Smit-McPhee
+3 Joel Edgerton
+3 Nash Edgerton
+3 Simon Baker
+3 Rose Byrne
+3 Mia Wasikowska
+3 Abbie Cornish
+3 Teresa Palmer
+3 Yvonne Strahovski
+3 Ruby Rose
+3 Jason Clarke
+3 Ben Mendelsohn
+3 Anthony LaPaglia
+3 Rachel Griffiths
+3 Baz Luhrmann | Luhrmann
+3 Peter Weir
+3 George Miller
+3 Phillip Noyce
+3 James Wan
+3 Leigh Whannell
+3 Germaine Greer
+3 Clive James
+3 Tim Winton
+3 Patrick White
+3 Banjo Paterson | A.B. Paterson | Andrew Barton Paterson
+3 Henry Lawson
+3 Dorothea Mackellar
+3 Miles Franklin
+3 Ruth Park
+3 Colleen McCullough
+3 Markus Zusak
+3 Morris Gleitzman
+3 Paul Jennings
+3 John Marsden
+3 Graeme Base
+3 Liane Moriarty
+3 Kate Grenville
+3 Jeannie Baker
+3 Aaron Blabey
+3 Oodgeroo Noonuccal | Kath Walker
+3 Albert Namatjira | Namatjira
+3 Sidney Nolan
+3 Tom Roberts
+3 Arthur Streeton
+3 Brett Whiteley
+3 Ken Done
+3 Ken Duncan
+3 Howard Florey
+3 Elizabeth Blackburn
+3 Fiona Stanley
+3 Fiona Wood
+3 Victor Chang
+3 Fred Hollows
+3 Graeme Clark
+3 Ian Frazer
+3 Barry Marshall
+3 Mark Oliphant
+3 Karl Kruszelnicki | Dr Karl | Doctor Karl
+3 Charles Kingsford Smith | Kingsford Smith | Smithy
+3 Nancy Bird Walton
+3 Andy Thomas
+3 Douglas Mawson | Sir Douglas Mawson
+3 Hubert Wilkins
+3 John Flynn | Flynn of the Inland
+3 Caroline Chisholm
+3 Mary MacKillop | Saint Mary MacKillop | Mary McKillop
+3 Edith Cowan
+3 Vida Goldstein
+3 Eddie Mabo | Koiki Mabo
+3 Neville Bonner
+3 Charles Perkins
+3 Vincent Lingiari
+3 Truganini
+3 Bennelong
+3 Pemulwuy
+3 Lionel Rose
+3 Shane Gould
+3 Herb Elliott
+3 Betty Cuthbert
+3 Raelene Boyle
+3 Murray Rose
+3 Kieren Perkins
+3 Grant Hackett
+3 Leisel Jones
+3 Libby Trickett
+3 Stephanie Rice
+3 Emma McKeon
+3 Ariarne Titmus
+3 Mollie O'Callaghan
+3 Kaylee McKeown
+3 Sally Pearson
+3 Jana Pittman
+3 Steve Hooker
+3 Anna Meares
+3 Cadel Evans
+3 Layne Beachley
+3 Mick Fanning
+3 Stephanie Gilmore
+3 Torah Bright
+3 Lydia Lassila
+3 Steven Bradbury
+3 Jack Brabham | Sir Jack Brabham
+3 Alan Jones
+3 Oscar Piastri | Piastri
+3 Casey Stoner
+3 Mick Doohan
+3 Wayne Gardner
+3 Jason Day
+3 Adam Scott
+3 Karrie Webb
+3 Minjee Lee
+3 Ken Rosewall
+3 Roy Emerson
+3 Margaret Court
+3 Patrick Rafter | Pat Rafter
+3 Sam Stosur
+3 Alex de Minaur | Demon
+3 Lauren Jackson
+3 Andrew Bogut
+3 Ben Simmons
+3 Patty Mills
+3 Josh Giddey
+3 Liz Ellis
+3 Steve Waugh
+3 Mark Waugh
+3 Dennis Lillee
+3 Allan Border
+3 Glenn McGrath
+3 Adam Gilchrist | Gilly
+3 Michael Clarke | Pup
+3 Steve Smith
+3 Pat Cummins
+3 Ellyse Perry
+3 Meg Lanning
+3 Belinda Clark
+3 Wally Lewis | The King
+3 Johnathan Thurston | JT
+3 Darren Lockyer
+3 Andrew Johns | Joey Johns
+3 Cameron Smith
+3 Billy Slater
+3 Greg Inglis
+3 Latrell Mitchell
+3 Mal Meninga
+3 David Campese | Campo
+3 John Eales
+3 George Gregan
+3 Ron Barassi
+3 Leigh Matthews
+3 Gary Ablett
+3 Tony Lockett | Plugger
+3 Lance Franklin | Buddy Franklin | Buddy
+3 Nicky Winmar
+3 Michael O'Loughlin
+3 Dustin Martin | Dusty
+3 Patrick Dangerfield
+3 Mark Viduka
+3 Harry Kewell
+3 Mile Jedinak
+3 Mary Fowler
+3 Caitlin Foord
+3 Ellie Carpenter
+3 Mackenzie Arnold
+3 Kerry Packer
+3 Rupert Murdoch
+3 Gina Rinehart
+3 Andrew Forrest | Twiggy Forrest | Twiggy
+3 Gerry Harvey
+3 Dick Smith
+3 Lang Hancock
+3 John Monash | Sir John Monash
+3 Simpson and his donkey | John Simpson Kirkpatrick | Jack Simpson
+3 Nancy Wake
+3 Weary Dunlop | Edward Dunlop
+3 Ian Kiernan
+3 Jessica Watson
+3 Kay Cottee
+3 Jesse Martin
+3 Kerri Pottharst
+3 Richard Roxburgh
+3 Magda Szubanski | Magda
+3 Jane Turner
+3 Gina Riley
+3 Shaun Micallef
+3 Tom Gleisner
+3 Steve Vizard
+3 Santo Cilauro
+3 Wil Anderson
+3 Charlie Pickering
+3 Celeste Barber
+3 Hannah Gadsby
+3 Kitty Flanagan
+3 Anh Do
+3 Maggie Beer
+3 Kylie Kwong
+3 Matt Preston
+3 Gary Mehigan
+3 George Calombaris
+3 Curtis Stone
+3 Adam Liaw
+3 Poh Ling Yeow | Poh
+3 Peter FitzSimons
+3 Leigh Sales
+3 Lisa Wilkinson
+3 Grant Denyer
+3 Shelley Craft
+3 Jennifer Hawkins
+3 Megan Gale
+3 Lara Bingle | Lara Worthington
+3 Peter Garrett
+3 Bon Scott
+3 Angus Young
+3 Malcolm Young
+3 Michael Hutchence
+3 Paul Kelly
+3 Archie Roach
+3 Gurrumul | Geoffrey Gurrumul Yunupingu
+3 Mandawuy Yunupingu
+3 Courtney Barnett
+3 Kevin Parker
+3 Jimmy Little
+3 Slim Dusty
+3 Lee Kernaghan
+3 Joan Sutherland | Dame Joan Sutherland | La Stupenda
+3 Nellie Melba | Dame Nellie Melba
+3 Percy Grainger
+3 Peter Allen
+3 Rick Springfield
+3 Reg Grundy
+3 Jack Charles
+3~ Phar Lap :: A racehorse born in New Zealand, but Australia adopted him completely. We'll allow it.
+6 Edwin Flack :: Australia's first Olympian. At Athens in 1896 this accountant won the 800 m and 1,500 m running races.
+6 Fanny Durack :: Won the 100 m freestyle at the 1912 Stockholm Olympics, the first Australian woman to win an Olympic swimming gold.
+x Kelly Slater :: An American surfer, though he has won at Bells Beach many times.
+x Keanu Reeves :: Born in Lebanon and raised in Canada.
+x Taika Waititi :: A New Zealander.

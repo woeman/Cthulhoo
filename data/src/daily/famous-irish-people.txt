@@ -1,0 +1,178 @@
+id: famous-irish-people
+text: Name a famous Irish person.
+category: culture
+flavor: Green hills roll down to a cold grey sea. The deep has heard a thousand Irish tales, and tells none.
+rules: Any well-known person born in Ireland or Northern Ireland, or famous as Irish, from any field and any era.
+---
+1 Oscar Wilde | Wilde | Oscar Wild
+1 Bono | Paul Hewson
+1 Liam Neeson | Neeson | Liam Neesen
+1 Conor McGregor | McGregor | The Notorious | Connor McGregor
+1 Colin Farrell | Colin Farell
+1 Pierce Brosnan | Brosnan | Pierce Brosnen
+1 James Joyce | Joyce
+1 Bram Stoker | Stoker
+2 Saoirse Ronan | Saoirse Ronnan | Sersha Ronan
+2 Cillian Murphy | Cillian Murphey | Killian Murphy
+2 Paul Mescal
+2 Jamie Dornan
+2 Brendan Gleeson
+2 Domhnall Gleeson
+2 Michael Fassbender
+2 Chris O'Dowd
+2 Barry Keoghan
+2 Ruth Negga
+2 Maureen O'Hara
+2 Richard Harris
+2 Peter O'Toole
+2 Kenneth Branagh
+2 Graham Norton
+2 Dara Ó Briain | Dara O Briain | Dara O'Briain
+2 Enya
+2 Sinéad O'Connor | Sinead O'Connor
+2 Bob Geldof | Sir Bob Geldof
+2 Van Morrison
+2 Niall Horan
+2 Hozier
+2 Dermot Kennedy
+2 W. B. Yeats | WB Yeats | Yeats | William Butler Yeats
+2 Jonathan Swift | Swift
+2 Samuel Beckett | Beckett
+2 George Bernard Shaw | Bernard Shaw | GBS
+2 Seamus Heaney | Heaney
+2 C. S. Lewis | CS Lewis | Clive Staples Lewis
+2 Roddy Doyle
+2 Eoin Colfer
+2 Sally Rooney
+2 Maeve Binchy
+2 Cecelia Ahern
+2 Rory McIlroy | Rory
+2 Shane Lowry
+2 Padraig Harrington
+2 Katie Taylor
+2 Roy Keane
+2 George Best | Bestie
+3 Robbie Keane
+3 Johnny Sexton
+3 Brian O'Driscoll | BOD
+3 Michael Collins
+3 Éamon de Valera | Eamon de Valera | Dev
+3 Daniel O'Connell | The Liberator
+3 Wolfe Tone | Theobald Wolfe Tone
+3 Mary Robinson
+3 Mary McAleese
+3 Leo Varadkar
+3 Ernest Shackleton | Shackleton | Sir Ernest Shackleton
+3 Arthur Guinness
+3 Robert Boyle
+3 Lord Kelvin | William Thomson
+3 Ernest Walton
+3 Jocelyn Bell Burnell
+3 Harry Ferguson
+3 John Philip Holland
+3 Francis Beaufort
+3 Kathleen Lonsdale
+3 Grace O'Malley | Granuaile | Gráinne Mhaol
+3 Brian Boru
+3 Saint Brigid | Saint Bridget | Brigid of Kildare
+3 Countess Markievicz | Constance Markievicz
+3 Charles Stewart Parnell | Parnell
+3 Patrick Pearse
+3 James Connolly
+3 John Hume
+3 Michael D. Higgins
+3 Enda Kenny
+3 Bertie Ahern
+3 Mary Lou McDonald
+3 Edmund Burke
+3 Oliver Goldsmith
+3 Laurence Sterne
+3 Sean O'Casey
+3 Brendan Behan
+3 John Millington Synge | JM Synge
+3 Frank McCourt
+3 Colm Tóibín | Colm Toibin
+3 John Banville
+3 Anna Burns
+3 Edna O'Brien
+3 Marian Keyes
+3 John Boyne
+3 Derek Landy
+3 Francis Bacon
+3 Jack B. Yeats
+3 Eileen Gray
+3 Gabriel Byrne
+3 Stephen Rea
+3 Daniel Day-Lewis
+3 Ciarán Hinds
+3 Aidan Gillen
+3 Kerry Condon
+3 Andrew Scott
+3 Nicola Coughlan
+3 Siobhán McSweeney
+3 Saoirse-Monica Jackson
+3 Jessie Buckley
+3 Robert Sheehan
+3 Colin Morgan
+3 Fiona Shaw
+3 Brenda Fricker
+3 Dylan Moran
+3 Tommy Tiernan
+3 Ardal O'Hanlon
+3 Dermot Morgan
+3 Terry Wogan | Sir Terry Wogan
+3 Gay Byrne | Gaybo
+3 Eamonn Holmes
+3 Christine Bleakley
+3 Laura Whitmore
+3 Nadine Coyle
+3 Ronan Keating
+3 Shane Filan
+3 Nicky Byrne
+3 Mary Black
+3 Christy Moore
+3 Phil Lynott
+3 Rory Gallagher
+3 Dolores O'Riordan
+3 Andrea Corr
+3 Damien Rice
+3 Imelda May
+3 Gary Lightbody
+3 Michael Flatley
+3 Shay Given
+3 Damien Duff
+3 Paul McGrath
+3 Pat Jennings
+3 Johnny Giles
+3 Seamus Coleman
+3 Keith Earls
+3 Paul O'Connell
+3 Ronan O'Gara
+3 Tadhg Furlong
+3 Darren Clarke
+3 Graeme McDowell
+3 Joey Dunlop
+3 Eddie Irvine
+3 Sonia O'Sullivan
+3 Eamonn Coghlan
+3 Barry McGuigan
+3 Carl Frampton
+3 Michael Carruth
+3 Kellie Harrington
+3 Rhys McClenaghan
+3 Ronnie Delany
+3 Stephen Roche
+3 Sean Kelly
+3 A. P. McCoy | Tony McCoy | AP McCoy
+3 Ruby Walsh
+3 Rachael Blackmore
+3 Alex Higgins | Hurricane Higgins
+3 Dennis Taylor
+3 Ken Doherty
+3 Henry Shefflin
+3 D. J. Carey | DJ Carey
+3~ Saint Patrick | St Patrick :: Born in Roman Britain, not Ireland, but Ireland's patron saint. Of course he counts.
+6 Annie Moore :: A teenager from Cork who, on 1 January 1892, was the very first immigrant processed at Ellis Island in New York.
+x Harry Potter :: A fictional English wizard.
+x Ed Sheeran :: English, born in Halifax, though his family has Irish roots.
+x Leprechaun :: A creature from folklore, not a real person.

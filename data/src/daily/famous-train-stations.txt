@@ -1,0 +1,137 @@
+id: famous-train-stations
+text: Name a famous railway station.
+category: geography
+flavor: Platform clocks, echoing halls and the last train out. Our line runs only one way, and only down.
+rules: Any real, well-known railway or metro station anywhere in the world, by its usual name.
+---
+1 Central Station | Central | Sydney Central | Central Sydney | Sydney Terminal | Centrel
+1 Flinders Street | Flinders Street Station | Flinders St | Flinders Station | Flinders
+1 Grand Central | Grand Central Terminal | Grand Central Station | Grand Central New York
+1 King's Cross | Kings Cross | King's Cross Station | London King's Cross | Kings X
+1 Paddington | Paddington Station | London Paddington
+1 Southern Cross | Southern Cross Station | Spencer Street
+1 Penn Station | Pennsylvania Station | New York Penn
+1 Waterloo | Waterloo Station | London Waterloo
+1 St Pancras | Saint Pancras | St Pancras International | St Pancreas
+1 Town Hall | Town Hall Station | Sydney Town Hall
+1 Roma Street | Roma Street Station | Roma St
+2 Victoria Station | London Victoria | Victoria
+2 Euston | Euston Station
+2 Liverpool Street | Liverpool Street Station
+2 Charing Cross | Charing Cross Station
+2 London Bridge | London Bridge Station
+2 Gare du Nord | Gare du Nord Paris
+2 Gare de Lyon
+2 Gare Saint-Lazare | Saint-Lazare | Gare St Lazare
+2 Gare de l'Est | Gare de lEst
+2 Gare Montparnasse | Montparnasse
+2 Tokyo Station | Tokyo
+2 Shinjuku | Shinjuku Station
+2 Shibuya | Shibuya Station
+2 Kyoto Station
+2 Union Station | Union Station Washington | Union Station Chicago | Union Station LA | Los Angeles Union Station
+2 Chhatrapati Shivaji Terminus | Victoria Terminus | CST | Mumbai CST
+2 Milano Centrale | Milan Central | Milan Centrale
+2 Roma Termini | Rome Termini | Termini
+2 Santa Maria Novella | Firenze SMN | Florence station
+2 Venezia Santa Lucia | Venice Santa Lucia | Santa Lucia
+2 Amsterdam Centraal | Amsterdam Central | Amsterdam Centraal Station
+2 Antwerp Central | Antwerpen-Centraal | Antwerp Centraal
+2 Berlin Hauptbahnhof | Berlin Hbf | Berlin Central
+2 Zurich Hauptbahnhof | Zurich HB | Zurich Central | Zürich HB
+2 Waverley | Edinburgh Waverley | Waverley Station
+2 Glasgow Central
+2 Atocha | Madrid Atocha | Atocha Station
+2 Circular Quay | Circular Quay Station
+2 Wynyard | Wynyard Station
+2 Parramatta | Parramatta Station
+2 Museum Station | Museum | St James | St James Station
+2 Adelaide Railway Station | Adelaide Station | Adelaide railway station
+2 Perth Station | Perth Railway Station | Perth Central
+2 Strathfield | Strathfield Station
+2 Central Station Brisbane | Brisbane Central
+2 Parliament Station | Parliament
+2 Melbourne Central | Melbourne Central Station
+3 Wellington Station | Wellington Railway Station
+3 Britomart | Britomart Transport Centre
+3 Marylebone | London Marylebone
+3 Fenchurch Street
+3 Cannon Street
+3 Moorgate
+3 Blackfriars | Blackfriars Station
+3 Clapham Junction
+3 Manchester Piccadilly | Piccadilly
+3 York Station | York
+3 Newcastle Central
+3 Bristol Temple Meads | Temple Meads
+3 Birmingham New Street | New Street
+3 Leipzig Hauptbahnhof | Leipzig Hbf
+3 Munich Hauptbahnhof | München Hbf | Munich Hbf
+3 Frankfurt Hauptbahnhof | Frankfurt Hbf
+3 Cologne Hauptbahnhof | Köln Hbf | Cologne Hbf
+3 Hamburg Hauptbahnhof | Hamburg Hbf
+3 Vienna Hauptbahnhof | Wien Hbf
+3 Prague Main Station | Praha hlavní nádraží | Prague Hlavni
+3 Keleti | Budapest Keleti
+3 Helsinki Central | Helsinki Railway Station
+3 Stockholm Central | Stockholm Centralstation
+3 Copenhagen Central | København H
+3 Oslo Central | Oslo S
+3 Brussels Central | Brussels-Central | Bruxelles-Central
+3 Brussels Midi | Bruxelles-Midi | Brussels South
+3 Liège-Guillemins | Liege-Guillemins | Liege station
+3 Rotterdam Centraal | Rotterdam Central
+3 Lisbon Oriente | Gare do Oriente | Oriente
+3 Rossio | Rossio Station
+3 São Bento | Sao Bento | Porto São Bento
+3 Barcelona Sants | Sants
+3 Estació de França | Estacio de Franca
+3 Napoli Centrale | Naples Central
+3 Kazansky | Kazansky station | Kazan station Moscow
+3 Komsomolskaya | Komsomolskaya metro
+3 Haydarpaşa | Haydarpasa
+3 Sirkeci | Sirkeci Station
+3 Howrah | Howrah Junction | Howrah Station
+3 New Delhi Station | New Delhi Railway Station
+3 Kuala Lumpur Sentral | KL Sentral
+3 Kuala Lumpur Railway Station | Old KL station
+3 Hua Lamphong | Bangkok Hua Lamphong
+3 Beijing South | Beijing West | Beijing Railway Station
+3 Shanghai Hongqiao | Hongqiao
+3 Hong Kong West Kowloon | West Kowloon
+3 Seoul Station
+3 Osaka Station | Umeda
+3 Ueno | Ueno Station
+3 Shinagawa
+3 Ikebukuro
+3 Harajuku Station | Harajuku
+3 Toronto Union Station | Union Station Toronto
+3 Gare Centrale Montreal | Montreal Central
+3 30th Street Station | Philadelphia 30th Street
+3 South Station | Boston South Station
+3 Denver Union Station
+3 Kansas City Union Station
+3 St. Louis Union Station | St Louis Union Station
+3 Retiro | Retiro Station
+3 Luz Station | Estação da Luz | Sao Paulo Luz
+3 Constitución | Constitucion
+3 Cape Town Station
+3 Park Station | Johannesburg Park Station
+3 Maputo Station | Maputo Railway Station
+3 Kandy Station
+3 Dunedin Railway Station | Dunedin Station
+3 Richmond Station | Richmond
+3 Redfern | Redfern Station
+3 Bondi Junction | Bondi Junction Station
+3 Martin Place | Martin Place Station
+3 Chatswood
+3 Hornsby
+3 Albury Station | Albury
+3 Kuranda Station | Kuranda
+3 Fortitude Valley | Fortitude Valley Station
+3 Ballarat Station
+3 Bendigo Station
+3 Michigan Central | Michigan Central Station
+6 Canfranc | Canfranc Station | Canfranc International :: A vast palace-like station high in the Spanish Pyrenees; it closed for decades after 1970 and has since reopened, partly as a grand hotel.
+x Hogwarts Express | Platform 9 3/4 | Platform Nine and Three Quarters :: That's from Harry Potter; the real station is King's Cross.
+x Thomas the Tank Engine | Thomas :: That's a train, not a station.

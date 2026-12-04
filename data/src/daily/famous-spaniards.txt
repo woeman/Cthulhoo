@@ -1,0 +1,113 @@
+id: famous-spaniards
+text: Name a famous Spanish person.
+category: culture
+flavor: Galleons once sailed from Spain heavy with gold. Much of it is still down here, and so are the sailors.
+rules: Any well-known person born in Spain or famous as Spanish, from any field and any era.
+---
+1 Rafael Nadal | Rafa Nadal | Nadal | Rafa | Raphael Nadal
+1 Pablo Picasso | Picasso | Pablo Picaso
+1 Salvador Dalí | Salvador Dali | Dali | Dalí
+1 Antonio Banderas | Banderas
+1 Penélope Cruz | Penelope Cruz
+1 Carlos Alcaraz | Alcaraz
+1 Enrique Iglesias | Enrique
+1 Julio Iglesias
+2 Antoni Gaudí | Antoni Gaudi | Gaudi | Gaudí
+2 Miguel de Cervantes | Cervantes
+2 Francisco Goya | Goya
+2 Diego Velázquez | Diego Velazquez | Velazquez
+2 Joan Miró | Joan Miro | Miro
+2 El Greco
+2~ Don Quixote :: A made-up knight from Cervantes's novel, but Spain's most famous man. We'll allow it.
+2 Hernán Cortés | Hernan Cortes | Cortes | Cortez
+2 Francisco Pizarro | Pizarro
+2~ Ferdinand Magellan | Magellan :: Portuguese-born, but he sailed for the King of Spain. We'll allow it.
+2 Queen Isabella | Isabella I | Isabella of Castile
+2 King Ferdinand | Ferdinand II | Ferdinand of Aragon
+2 King Felipe VI | Felipe VI | King Felipe
+2 Queen Letizia | Letizia
+2 King Juan Carlos | Juan Carlos I | Juan Carlos
+3 Francisco Franco | Franco
+2 El Cid | Rodrigo Díaz de Vivar
+2 Saint Teresa of Ávila | Teresa of Avila
+2 Ignatius of Loyola | Saint Ignatius
+2 Plácido Domingo | Placido Domingo
+2 José Carreras | Jose Carreras
+2 Montserrat Caballé | Montserrat Caballe
+2 Rosalía | Rosalia
+2 Alejandro Sanz
+2 Pau Gasol
+2 Marc Gasol
+2 Andrés Iniesta | Andres Iniesta | Iniesta
+2 Xavi | Xavi Hernández | Xavi Hernandez
+2 Sergio Ramos | Ramos
+2 Iker Casillas | Casillas
+2 Fernando Torres | Torres
+2 David Villa
+2 David Silva
+2 Gerard Piqué | Gerard Pique | Pique
+2 Sergio Busquets | Busquets
+2 Carles Puyol | Puyol
+2 Pep Guardiola | Guardiola
+2 Raúl | Raul Gonzalez | Raúl González
+2 Lamine Yamal | Yamal
+2 Pedri
+2 Rodri
+3 Aitana Bonmatí | Aitana Bonmati | Aitana
+3 Alexia Putellas | Alexia
+3 Unai Emery
+3 Luis Enrique
+3 Vicente del Bosque
+3 Mikel Arteta | Arteta
+3 Fernando Alonso | Alonso
+3 Carlos Sainz | Carlos Sainz Jr
+3 Marc Márquez | Marc Marquez | Marquez
+3 Jorge Lorenzo
+3 Dani Pedrosa
+3 Miguel Induráin | Miguel Indurain | Indurain
+3 Alberto Contador | Contador
+3 Seve Ballesteros | Severiano Ballesteros | Seve
+3 Sergio García | Sergio Garcia
+3 Jon Rahm | Rahm
+3 Arantxa Sánchez Vicario | Arantxa Sanchez Vicario
+3 Conchita Martínez | Conchita Martinez
+3 Garbiñe Muguruza | Garbine Muguruza | Muguruza
+3 Paula Badosa
+3 David Ferrer
+3 Carlos Moyá | Carlos Moya
+3 Mireia Belmonte
+3 Javier Bardem | Bardem
+3 Pedro Almodóvar | Pedro Almodovar | Almodovar
+3 Luis Buñuel | Luis Bunuel | Buñuel
+3 Úrsula Corberó | Ursula Corbero
+3 Álvaro Morte | Alvaro Morte
+3 Paz Vega
+3 Elsa Pataky
+3 Óscar Jaenada | Oscar Jaenada
+3 Juan Antonio Bayona | J. A. Bayona | JA Bayona
+3 Alejandro Amenábar | Alejandro Amenabar
+3 Paco de Lucía | Paco de Lucia
+3 Andrés Segovia | Andres Segovia
+3 Joaquín Rodrigo | Joaquin Rodrigo
+3 Isaac Albéniz | Isaac Albeniz
+3 Manuel de Falla | De Falla
+3 Pablo Casals | Pau Casals
+3 Federico García Lorca | Federico Garcia Lorca | Lorca
+3 Antonio Machado
+3 Santiago Ramón y Cajal | Ramon y Cajal | Santiago Ramon y Cajal
+3 Severo Ochoa
+3 Ferran Adrià | Ferran Adria
+3 José Andrés | Jose Andres
+3 Amancio Ortega
+3 Cristóbal Balenciaga | Cristobal Balenciaga | Balenciaga
+3 Paco Rabanne
+3 Manolo Blahnik
+3 Sara Montiel
+3 Lola Flores
+3 Joaquín Cortés | Joaquin Cortes
+3 Tamara Rojo
+3~ Christopher Columbus | Columbus | Cristóbal Colón :: Born in Genoa, Italy, but sailed for the Spanish crown. We'll allow it.
+6 Juan Sebastián Elcano | Juan Sebastian Elcano | Elcano :: Took charge after Magellan died, and in 1522 finished the first voyage around the world with only 18 men left.
+x Pedro Pascal :: Born in Chile and raised in the United States.
+x Shakira :: A Colombian singer.
+x Frida Kahlo :: A Mexican painter.

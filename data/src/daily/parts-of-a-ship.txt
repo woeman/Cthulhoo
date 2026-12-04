@@ -1,0 +1,82 @@
+id: parts-of-a-ship
+text: Name a part of a ship or boat.
+category: misc
+flavor: Bow, stern, keel and mast. Every part of a wreck ends up down here eventually, piece by piece.
+rules: Any named part, area, room or fitting of a ship or boat, from the hull to the rigging.
+---
+1 Deck | Decks | Main deck | Top deck | Poop deck | Upper deck
+1 Bow | Front | Prow | Bows
+1 Stern | Back | Rear | Aft
+1 Hull | Hul
+1 Mast | Masts | Main mast | Mainmast
+1 Sail | Sails | Mainsail | Jib | Spinnaker | Foresail
+1 Anchor | Ankor | Anker
+1 Rudder | Ruder
+1 Cabin | Cabins | Stateroom | Berth | Bunk
+1 Porthole | Port hole | Portholes | Port-hole
+1 Propeller | Propellor | Prop | Screw | Propellers
+1 Crow's nest | Crows nest | Lookout
+2 Keel | Keal
+2 Bridge | Wheelhouse | Pilothouse | Command bridge
+2 Wheel | Ship's wheel | Helm | Steering wheel | Tiller
+2 Galley | Ship's kitchen | Kitchen
+2 Port | Port side | Left side
+2 Starboard | Starboard side | Right side | Starbord
+2 Funnel | Smokestack | Chimney | Smoke stack
+2 Engine room | Engine | Engines | Boiler room
+2 Hold | Cargo hold
+2 Gangway | Gangplank | Gang plank
+2 Lifeboat | Lifeboats | Life raft | Dinghy | Tender
+2 Rigging | Ropes | Shrouds | Stays | Lines
+2 Boom
+2 Bilge | Bilges | Bilge pump
+2 Hatch | Hatches | Hatchway
+2 Railing | Rail | Railings | Guard rail | Gunwale | Gunnel
+2 Figurehead | Figure head
+2 Bowsprit
+2 Quarterdeck | Quarter deck
+2 Forecastle | Fo'c'sle | Focsle
+2 Mess | Mess hall | Mess deck | Wardroom
+2 Head | Heads | Ship's toilet
+2 Ladder | Companionway | Gangway ladder
+2 Bulkhead | Bulkheads
+2 Cleat | Cleats | Bollard | Bollards
+2 Winch | Winches | Capstan | Windlass
+2 Flag | Ensign | Flagpole | Jack | Pennant
+2 Cannon | Cannons | Gun deck
+2 Sonar | Radar | Radar mast
+2 Plank | Planks | Planking
+2 Lifebuoy | Life ring | Life preserver | Lifebelt
+3 Transom
+3 Bulwark | Bulwarks
+3 Waterline | Water line | Plimsoll line | Load line
+3 Ballast | Ballast tanks
+3 Davit | Davits
+3 Hawsehole | Hawse pipe | Hawse
+3 Yardarm | Yard | Yards
+3 Spar | Spars
+3 Gaff
+3 Sheet | Sheets
+3 Halyard | Halliard
+3 Ratlines
+3 Keelson
+3 Bulbous bow
+3 Bow thruster | Thruster
+3 Stabiliser | Stabilizer | Stabilisers
+3 Bilge keel
+3 Centreboard | Centerboard | Daggerboard
+3 Outrigger
+3 Cockpit
+3 Binnacle | Compass
+3 Brig | Ship's jail
+3 Sick bay | Infirmary
+3 Orlop deck | Orlop
+3 Chart room | Chart table
+3 Lazarette
+3 Scupper | Scuppers
+3 Fender | Fenders
+3 Mooring line | Mooring lines | Hawser
+3 Chain locker
+6 Taffrail :: The rail around the very back of a sailing ship's stern, often carved; old sailors hung a log line over it to measure speed.
+x Captain | Crew | Sailor | Bosun :: That's a person on board, not a part of the ship.
+x Ocean | Sea | Wave | Waves :: That's what the ship floats on, not part of it.

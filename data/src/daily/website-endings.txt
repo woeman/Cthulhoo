@@ -1,0 +1,138 @@
+id: website-endings
+text: Name a website ending, like the .com in a web address.
+category: science
+flavor: Every address online ends in a little tag. Down here, every address ends in the same dark water.
+rules: Any real domain ending used on the internet (country codes, .org-style endings, even city and brand ones); a dot is optional.
+---
+1 com | .com | dot com
+1 com.au | .com.au | dot com dot au | comau
+1 org | .org | dot org
+1 net | .net | dot net
+1 gov | .gov | dot gov
+1 edu | .edu | dot edu
+1 au | .au | dot au
+1 uk | .uk | dot uk
+1 co.uk | .co.uk | dot co dot uk | couk
+2 nz | .nz | dot nz
+2 co | .co | dot co
+2 io | .io | dot io
+2 ai | .ai | dot ai
+2 tv | .tv | dot tv
+2 info | .info | dot info
+2 biz | .biz | dot biz
+2 us | .us | dot us
+2 ca | .ca | dot ca
+2 de | .de | dot de
+2 fr | .fr | dot fr
+2 jp | .jp | dot jp
+2 cn | .cn | dot cn
+2 in | .in | dot in
+2 me | .me | dot me
+2 app | .app | dot app
+2 gov.au | .gov.au | dot gov dot au | govau
+2 edu.au | .edu.au | dot edu dot au | eduau
+2 org.au | .org.au | dot org dot au | orgau
+2 net.au | .net.au | dot net dot au | netau
+2 eu | .eu | dot eu
+2 shop | .shop | dot shop
+2 store | .store | dot store
+2 online | .online | dot online
+2 xyz | .xyz | dot xyz
+2 tech | .tech | dot tech
+2 blog | .blog | dot blog
+2 news | .news | dot news
+2 it | .it | dot it
+2 es | .es | dot es
+3 dev | .dev | dot dev
+3 site | .site | dot site
+3 mil | .mil | dot mil
+3 int | .int | dot int
+3 nl | .nl | dot nl
+3 ru | .ru | dot ru
+3 br | .br | dot br
+3 mx | .mx | dot mx
+3 ch | .ch | dot ch
+3 se | .se | dot se
+3 no | .no | dot no
+3 dk | .dk | dot dk
+3 fi | .fi | dot fi
+3 ie | .ie | dot ie
+3 be | .be | dot be
+3 at | .at | dot at
+3 pl | .pl | dot pl
+3 kr | .kr | dot kr
+3 sg | .sg | dot sg
+3 hk | .hk | dot hk
+3 za | .za | dot za
+3 fm | .fm | dot fm
+3 ly | .ly | dot ly
+3 gg | .gg | dot gg
+3 to | .to | dot to
+3 ws | .ws | dot ws
+3 cc | .cc | dot cc
+3 asn.au | .asn.au | dot asn dot au | asnau
+3 id.au | .id.au | dot id dot au | idau
+3 ac.uk | .ac.uk | dot ac dot uk | acuk
+3 pro | .pro | dot pro
+3 name | .name | dot name
+3 museum | .museum | dot museum
+3 aero | .aero | dot aero
+3 coop | .coop | dot coop
+3 jobs | .jobs | dot jobs
+3 travel | .travel | dot travel
+3 mobi | .mobi | dot mobi
+3 tel | .tel | dot tel
+3 club | .club | dot club
+3 live | .live | dot live
+3 art | .art | dot art
+3 music | .music | dot music
+3 games | .games | dot games
+3 google | .google | dot google
+3 apple | .apple | dot apple
+3 sydney | .sydney | dot sydney
+3 melbourne | .melbourne | dot melbourne
+3 london | .london | dot london
+3 nyc | .nyc | dot nyc
+3 berlin | .berlin | dot berlin
+3 tokyo | .tokyo | dot tokyo
+3 paris | .paris | dot paris
+3 africa | .africa | dot africa
+3 asia | .asia | dot asia
+3 cat | .cat | dot cat
+3 wiki | .wiki | dot wiki
+3 design | .design | dot design
+3 agency | .agency | dot agency
+3 email | .email | dot email
+3 cloud | .cloud | dot cloud
+3 page | .page | dot page
+3 bank | .bank | dot bank
+3 vegas | .vegas | dot vegas
+3 pizza | .pizza | dot pizza
+3 ninja | .ninja | dot ninja
+3 ph | .ph | dot ph
+3 my | .my | dot my
+3 th | .th | dot th
+3 vn | .vn | dot vn
+3 id | .id | dot id
+3 gr | .gr | dot gr
+3 pt | .pt | dot pt
+3 cz | .cz | dot cz
+3 hu | .hu | dot hu
+3 ro | .ro | dot ro
+3 tr | .tr | dot tr
+3 il | .il | dot il
+3 ae | .ae | dot ae
+3 sa | .sa | dot sa
+3 eg | .eg | dot eg
+3 ng | .ng | dot ng
+3 ke | .ke | dot ke
+3 ar | .ar | dot ar
+3 cl | .cl | dot cl
+3 pe | .pe | dot pe
+3 ve | .ve | dot ve
+3 uy | .uy | dot uy
+3 fj | .fj | dot fj
+6 nu | .nu | dot nu :: This is the ending for the Pacific island of Niue, but it is hugely popular in Sweden, Denmark and the Netherlands, where 'nu' means 'now'.
+x exe | .exe | jpg | .jpg | pdf | .pdf | doc | .docx | mp3 :: That's a file type ending, not a website ending.
+x www | http | https :: That's the start of a web address, not its ending.
+x Facebook | YouTube | Wikipedia :: That's a whole website; give the bit at the end of its address.

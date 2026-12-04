@@ -1,0 +1,64 @@
+id: foot-words
+text: Name a word that starts with "foot".
+category: language
+flavor: A trail of wet prints leads up from the waterline and stops at your cabin door.
+rules: Any real English word or common compound beginning with "foot", such as "football", written as one word or as two.
+---
+1 Football | Foot ball | Footbal | Footballs
+1 Footprint | Footprints | Foot print
+1 Footpath | Foot path | Footpaths
+1 Footstep | Footsteps | Foot step
+1 Footy | Footie
+1 Footwear | Foot wear
+1 Footballer | Footballers
+1 Footnote | Footnotes | Foot note
+2 Footage
+2 Foothill | Foothills
+2 Footstool | Foot stool
+2 Footbridge | Foot bridge
+2 Footrest | Foot rest
+2 Footlights
+2 Foothold | Foot hold
+2 Footloose
+2 Footman | Footmen
+2 Footsie | Footsy | Playing footsie
+2 Footsore
+2 Footfall
+2 Footer
+2 Footing
+2 Footwork
+2 Footbath | Foot bath
+2 Footboard
+2 Footlocker | Foot locker
+2 Footplate
+2 Footpad
+2 Footrace | Foot race
+2 Footsoldier | Foot soldier
+2 Footspa | Foot spa
+2 Footbrake | Foot brake
+2 Footwell
+2 Footpump | Foot pump
+2 Footmark
+2 Footed
+2 Footless
+2 Foot-and-mouth | Foot and mouth
+2 Footbag
+2 Footlong | Foot-long | Footlong sub
+2 Footslog | Footslogging
+3 Footcloth
+3 Footgear
+3 Footguard | Foot Guards
+3 Footpace
+3 Footrope
+3 Footwall
+3 Footstalk
+3 Footpound | Foot-pound
+3 Foot-candle | Footcandle
+3 Footslogger
+3 Foot massage | Foot rub
+3 Foot fault | Footfault
+3 Foot powder
+3 Foot pedal
+3 Footballing
+6 Footle :: A real word meaning to waste time on trivial things; "footling" means silly. Its origin is unclear, perhaps the old word "footer", to potter about.
+x Feet | Toe | Leg | Shoe :: Close, but that does not start with "foot".

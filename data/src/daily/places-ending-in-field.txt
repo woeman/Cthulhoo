@@ -1,0 +1,60 @@
+id: places-ending-in-field
+text: Name a real place whose name ends in "-field".
+category: geography
+flavor: Once it was just a clearing in the woods, a field. Now it's a town. The seabed has no fields, only silt.
+rules: Any real town, city, suburb or district whose name ends in "field", anywhere in the world.
+---
+1 Sheffield | Sheffeild | Shefield
+1 Springfield | Springfeild | Spring field
+1 Strathfield | Strathfeild | Strathfeld
+1 Fairfield | Fairfeild | Fair field
+1 Huddersfield | Huddersfeild | Hudersfield
+1 Wakefield | Wakefeild
+1 Ashfield | Ashfeild
+1 Chesterfield | Chesterfeild
+1 Smithfield | Smithfeild
+1 Bakersfield | Bakersfeild
+1 Mansfield | Mansfeild
+2 Macclesfield | Macclesfeild
+2 Lichfield | Litchfield
+2 Enfield | Enfeild
+2 Mayfield
+2 Petersfield
+2 Beaconsfield
+2 Hatfield
+2 Westfield
+2 Pittsfield
+2 Plainfield
+2 Bloomfield
+2 Northfield
+2 Greenfield
+2 Deerfield
+2 Brookfield
+2 Ridgefield
+2 Marshfield
+2 Clayfield
+2 Bellfield
+2 Driffield
+2 Mirfield
+2 Uckfield
+2 Lingfield
+2 Wingfield
+2 Heathfield
+2 Cranfield
+2 Highfield
+2 Winfield
+2 Lakefield
+2 Netherfield
+2 Englefield
+3 Canfield
+3 Huntingfield
+3 Elsfield
+3 Bramfield
+3 Hayfield
+3 Wethersfield
+3 Cuckfield
+3 Crowfield
+3 Sedgefield
+3 Stainfield
+6 Muirfield :: A Scottish golf links, home of the Honourable Company of Edinburgh Golfers, who wrote down one of golf's first sets of rules in 1744.
+x Field | Paddock | Football field | Oval :: That's a field itself; name a town or suburb whose name ends in -field.

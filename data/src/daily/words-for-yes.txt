@@ -1,0 +1,87 @@
+id: words-for-yes
+text: Name a word or phrase that means "yes".
+category: language
+flavor: You asked the voice in the radio static if it was coming aboard. It said yes in eleven different ways.
+rules: Any word or phrase for saying yes or agreeing, including slang, or the word for yes in another language.
+---
+1 Yeah | Yea | Yah | Ya | Yeh
+1 Yep | Yup | Yip | Yeap
+1 Okay | OK | O.K. | Ok | Okey | Okie | Okey-dokey | Okey dokey | Okie dokie | K | Kk
+1 Sure | Sure thing | For sure | Shore
+1 Of course | Ofcourse | Course
+1 Absolutely | Absolutly
+1 Definitely | Definately | Defo | Def
+1 Certainly | Certainley
+1 Alright | All right | Aight
+1 Aye | Aye aye | Aye aye captain
+2 Yes please | Yes sir | Yes ma'am
+2 Uh-huh | Uh huh | Mm-hmm | Mhm | Mmhmm
+2 Indeed
+2 Affirmative
+2 Correct | That's correct
+2 Right | Righto | Righty-ho | Right-oh | Righty-o
+2 Exactly | Exactamundo
+2 Totally
+2 Fine
+2 Agreed | I agree
+2 By all means
+2 You bet | You betcha | Betcha
+2 No problem | No worries | Too easy
+2 Gladly
+2 With pleasure
+2 Roger | Roger that | Copy that | Copy
+2 Yes sirree | Yessiree
+2 Sweet | Sweet as
+2 Cool
+2 Totes
+2 Deal
+2 Done
+2 Positively | Positive
+2 Undoubtedly | Without a doubt | No doubt
+2 Surely
+2 Naturally
+2 Obviously | Obvs
+2 True | Too true | So true
+2 Right on
+2 Good idea
+2 Go ahead
+2 Count me in | I'm in
+2 Why not
+2 Sounds good | Sounds great
+2 Thumbs up
+2 Yass | Yaas | Yasss | Yas
+2 Sí | Si
+2 Oui
+2 Ja
+2 Hai
+3 Yay | Yaaay
+3 Very well
+3 Quite so | Quite
+3 Just so
+3 Precisely
+3 Assuredly
+3 Unquestionably
+3 Amen
+3 Hear hear | Hear, hear
+3 Yeppers | Yepperoo
+3 Yeah nah yeah
+3 Ten-four | 10-4
+3 Wilco
+3 Ya-huh | Yuh-huh
+3 Bet
+3 Facts
+3 Fair enough
+3 I guess so | I suppose so | Guess so | Suppose so
+3 I think so | I believe so
+3 Too right | Too bloody right
+3 You're on
+3 Sold
+3 Da
+3 Jawohl
+3 Sim
+3 Ndiyo
+3 Ae
+6 Yebo :: Zulu for "yes", widely used in South African English. A cheerful "yebo yes" means a double yes.
+x No | Nope | Nah | Never :: That is the very opposite of yes.
+x Maybe | Perhaps :: Undecided: neither a yes nor a no.
+x Yes :: That is the word itself. Name another word for it.

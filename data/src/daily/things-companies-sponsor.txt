@@ -1,0 +1,71 @@
+id: things-companies-sponsor
+text: Name something that companies often sponsor.
+category: misc
+flavor: A logo on every jersey, a name on every stadium. The deep has quietly sponsored the tides for years.
+rules: Anything a business commonly pays to sponsor in exchange for its name or logo being shown, by its everyday name.
+---
+1 Sports teams | Sports team | Team | Teams | Football team | Footy team | Football club | Club | Clubs | Kids sports team
+1 Stadiums | Stadium | Stadium names | Arena | Arenas | Grounds | Naming rights | Sports ground
+1 Athletes | Athlete | Sportspeople | Sports stars | Players | Sportsmen | Sportswomen | Tennis players | Golfers
+1 Jerseys | Jersey | Uniforms | Team uniforms | Shirts | Football jerseys | Kits | Guernseys | Strips
+1 Events | Event | Sporting events | Tournaments | Tournament | Competitions | Competition | Cup | Championships
+1 TV shows | TV show | Television shows | Shows | Programs | Reality TV | Game shows | Weather report
+1 Concerts | Concert | Music festivals | Festival | Festivals | Tours | Music tours
+1 Charities | Charity | Charity events | Fundraisers | Fun runs | Fun run | Charity walks
+1 Races | Race | Car racing | Formula 1 | F1 | Motor racing | Horse races | Marathons | Marathon
+1 YouTubers | YouTube videos | Influencers | Podcasts | Podcast | Streamers | Content creators | Videos
+2 Schools | School events | School sport | School fete | School awards | School programs
+2 Scholarships | Scholarship | Bursaries | Prizes | Awards | Awards nights | Grants
+2 Art exhibitions | Exhibitions | Art galleries | Galleries | Museums | Museum exhibitions
+2 Theatre | Theatre shows | Plays | Musicals | Opera | Ballet | Orchestras | Symphony orchestra
+2 Film festivals | Film festival | Movie premieres | Films
+2 Conferences | Conference | Expos | Trade shows | Summits
+2 Olympics | Olympic Games | Commonwealth Games | World Cup | Paralympics
+2 Cricket | Test cricket | Cricket series | Big Bash
+2 Golf tournaments | Golf | Golf day | Golf days | Holes in one
+2 Tennis | Australian Open | Tennis tournaments
+2 Cycling teams | Cycling | Tour de France | Bike races
+2 Sailing | Yacht races | Sydney to Hobart | Yachts | Boats
+2 Surf lifesaving | Lifesavers | Surf clubs | Nippers
+2 Fireworks | New Year's Eve fireworks | Fireworks display
+2 Parades | Parade | Floats | Christmas parades | Mardi Gras
+2 Carols | Christmas carols | Carols by Candlelight | Christmas events
+2 Community events | Local events | Fetes | Street parties | Fairs | Markets | Royal Show
+2 Sports grounds | Fields | Ovals | Scoreboards | Scoreboard | Signs | Fences | Boundary signs
+2 Parks | Playgrounds | Gardens | Benches | Park benches | Bus shelters
+2 Bike share | Bikes | City bikes | Hire bikes
+2 Hospitals | Hospital wings | Children's hospitals | Research | Medical research | Hospital beds
+2 Rescue helicopters | Helicopters | Rescue services | Ambulances
+2 Websites | Web pages | Articles | Newsletters | Blogs | Ads
+2 Video games | Esports | Gaming tournaments | Gamers | Esports teams
+2 Animals | Zoo animals | Adopt an animal | Zoo enclosures | Zoos | Aquariums
+2 Roads | Highways | Adopt a highway | Bridges | Roundabouts | Gardens on roundabouts
+2 Trophies | Trophy | Medals | Medal ceremonies | Man of the match | Player of the match | MVP
+2 Space missions | Rockets | Space exploration
+2 Expeditions | Explorers | Mountain climbs | Antarctic expeditions
+2 Quiz nights | Trivia nights | Raffles | Raffle prizes | Prize draws
+2 Sports leagues | Leagues | League | Competition names | AFL | NRL | A-League | Premier League
+2 Junior sport | Little Athletics | Auskick | Kids' sport | Youth sport
+2 Swimming pools | Pools | Swim meets | Swimming carnivals
+2 Ski fields | Skiing | Snowboarding | Snowboarders | Surfers | Surfing | Skateboarders
+2 Racing cars | Race cars | Cars and drivers | Drivers | Racing drivers | Jockeys
+2 Horses | Racehorses | Horse racing | Melbourne Cup | Cups
+2 Bands | Musicians | Artists | Singers | Music videos
+2 Libraries | Reading programs | Book week | Writers' festivals | Literary prizes
+2 Science fairs | Science competitions | Robotics competitions | Maths competitions | Hackathons
+2 Television coverage | Broadcasts | Coverage | Radio shows | Commentary
+3 Half time | Half-time show | Halftime | Quarter time
+3 Replays | Instant replays | Goal of the week | Mark of the year | Try of the week
+3 Kiss cam | Big screen | Fan cam
+3 Pitch | Turf | Logos on the field | Ground logos
+3 Balloons | Hot air balloons | Blimps | Airships
+3 Statues | Public art | Murals | Sculptures | Sculpture by the Sea
+3 Beach clean-ups | Clean Up Australia | Tree planting | Tree planting days
+3 Seats | Stadium seats | Grandstands | Stands | Grandstand
+3 Weather segment | Weather forecast | Traffic report | Sports report | News segment
+3 Chairs at a university | University chair | Professorship | Lecture theatre | Lecture theatres
+3 Buildings | Building | Wings | Rooms | Hospital wing
+3 Spelling bee | Spelling bees | Debating | Debating competitions
+3 Bowl game | College bowl game | Rose Bowl
+6 Pro-Am | Pro Am | Pro-Am tournament :: A golf event where professionals play in teams with amateurs, often business guests of the sponsor. Pebble Beach's is famous.
+x Taxes | Tax | Wages :: Companies pay those, but they are not sponsorships.

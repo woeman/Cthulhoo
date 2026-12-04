@@ -1,0 +1,67 @@
+id: lost-property
+text: Name something that often ends up in lost property.
+category: misc
+flavor: A mountain of jumpers with no names on them. The deep has its own lost property box, and it is full.
+rules: Anything people commonly leave behind at school, on transport or at an event and that ends up in a lost property box or office.
+---
+1 Jumper | Jumpers | Sweater | School jumper | Pullover | Jersey | Cardigan | Hoodie | Jumpa
+1 Hat | Hats | School hat | Cap | Bucket hat | Beanie | Sun hat
+1 Drink bottle | Water bottle | Drink bottles | Water bottles | Bottle | Drinkbottle | Drink botle
+1 Lunchbox | Lunch box | Lunchboxes | Lunch boxes | Lunch bag
+1 Jacket | Jackets | Coat | Raincoat | Spray jacket | Rain jacket | Puffer jacket | Fleece
+1 Umbrella | Umbrellas | Brolly | Umberella | Umbrela
+1 Phone | Mobile phone | Mobile | Phones | Smartphone | Cell phone
+1 Keys | Key | Car keys | House keys | Keyring | Key ring
+1 Wallet | Wallets | Purse | Coin purse
+1 Glasses | Sunglasses | Sunnies | Reading glasses | Spectacles | Glasses case
+2 Shoes | Shoe | Sneakers | Runners | School shoes | Thongs | Sandals | Football boots | Boots
+2 Socks | Sock | Odd socks
+2 Towel | Towels | Beach towel | Swimming towel
+2 Swimmers | Bathers | Togs | Swimsuit | Goggles | Swimming cap | Swim cap
+2 Bag | Bags | School bag | Backpack | Handbag | Library bag | Sports bag | Gym bag | Tote bag
+2 Pencil case | Pencil cases | Pencils | Pens | Pen
+2 Books | Book | Library book | Textbook | Exercise book | Diary | Notebook
+2 Headphones | Earphones | Earbuds | AirPods | Air Pods
+2 Scarf | Scarves | Gloves | Mittens
+2 Charger | Phone charger | Chargers | Charging cable | Power bank
+2 Card | Bank card | Credit card | Opal card | Myki | Go card | Travel card | Student card | ID card | Library card
+2 Jewellery | Ring | Rings | Earrings | Necklace | Bracelet | Watch | Smartwatch
+2 Teddy bear | Teddy | Soft toy | Toy | Toys | Stuffed toy
+2 Ball | Balls | Football | Basketball | Soccer ball | Tennis ball
+2 Laptop | iPad | Tablet | Computer | Kindle | E-reader
+2 Shirt | Shirts | Polo shirt | Sports shirt | T-shirt | Uniform
+2 Shorts | Pants | Trackpants | Trackies | Tracksuit | Skirt | Dress
+2 Lunch | Food | Sandwich | Container | Containers | Tupperware
+2 Hair ties | Hair tie | Scrunchie | Hair clip | Headband | Hair band
+2 Pram | Stroller | Baby capsule | Car seat
+2 Suitcase | Luggage | Bag on a train | Carry-on
+2 Passport | Passports | Licence | Driver's licence | ID
+2 Sports gear | Shin pads | Shin guards | Mouthguard | Mouth guard | Cricket bat | Racquet | Tennis racquet | Hockey stick
+2 Musical instrument | Instrument | Violin | Guitar | Recorder | Clarinet | Trumpet
+2 Bike helmet | Helmet | Scooter helmet
+2 Scooter | Bike | Skateboard
+2 Baby's dummy | Dummy | Pacifier | Baby bottle | Baby blanket | Bib
+2 Blanket | Blankets | Pillow | Travel pillow | Neck pillow
+2 Hearing aid | Hearing aids
+2 Medication | Medicine | Asthma puffer | Puffer | Ventolin | EpiPen | Epipen
+2 Camera | Cameras | GoPro
+2 Sunscreen | Sun cream | Sunblock
+3 Dentures | False teeth | Retainer | Mouthguard case | Plate
+3 Crutches | Walking stick | Cane | Wheelchair
+3 Wedding ring | Engagement ring
+3 Cash | Money | Coins | Notes | Envelope of cash
+3 Shopping | Shopping bags | Groceries
+3 Artwork | Painting | School project | Assignment
+3 Lanyard | Lanyards | Name badge
+3 Plant | Pot plant | Flowers | Bunch of flowers
+3 Trophy | Medal | Award
+3 Birthday present | Present | Gift | Wrapped present
+3 Fishing rod | Surfboard | Boogie board | Wetsuit
+3 Cake | Birthday cake | Pie
+3 Live animal | Pet | Dog | Cat | Snake | Tortoise
+3 Life-size cut-out | Cardboard cut-out
+3 Gnome | Garden gnome
+3 Costume | Fancy dress | Mascot costume | Mascot head | Book week costume
+3 Puppet | Ventriloquist dummy | Ventriloquist's dummy
+6 Barrister's wig | Judge's wig | Horsehair wig | Court wig :: A barrister's horsehair wig is handmade and can cost thousands of dollars. They are still worn in some Australian and British courts.
+x Lost | Lost property | Lost and found | Box :: That is where things go, not what goes in it.

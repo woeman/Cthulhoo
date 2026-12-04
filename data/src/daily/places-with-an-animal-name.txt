@@ -1,0 +1,89 @@
+id: places-with-an-animal-name
+text: Name a real place with an animal in its name.
+category: geography
+flavor: Islands named for kangaroos, rivers named for swans. The deep is named for nothing; nothing named it.
+rules: Any real town, suburb, island, river, bay or landmark whose name contains an animal word, such as Kangaroo Island.
+---
+1 Kangaroo Island | KI | Kangaroo Is | Kangeroo Island
+1 Swan River | Swan River WA
+1 Emu Plains | Emu Plain
+1 Crows Nest | Crow's Nest | Crows Nest Sydney
+1 Swan Hill
+1 Eagle Farm | Eaglefarm
+1 Shark Bay | Sharks Bay
+1 Monkey Mia | Monkey Mea
+1 Turkey | Türkiye | Turkiye
+1 Canary Islands | Canaries | The Canaries | Canary Island
+1 Buffalo | Buffalo NY | Buffalo New York
+2 Kangaroo Point
+2 Kangaroo Valley
+2 Kangaroo Ground
+2 Emu Park
+2 Emu Bay
+2 Swan Valley
+2 Swansea
+2 Eaglehawk
+2 Hawks Nest | Hawk's Nest
+2 Cockatoo Island
+2 Seal Rocks
+2 Whale Beach
+2 Penguin | Penguin Tasmania
+2 Wombat | Wombat NSW
+2 Dingo | Dingo Queensland
+2 Snake Valley
+2 Bull Creek
+2 Deer Park
+2 Pelican Waters
+2 Birdsville
+2 Shark Island
+2 Goat Island
+2 Horseshoe Bay | Horse Shoe Bay
+2 Oxford
+2 Horsham
+2 Cowes
+2 Isle of Dogs
+2 Elephant and Castle
+2 Elephant Island
+2 Moose Jaw
+2 Bear Island | Bjørnøya
+2 Wolfsburg
+2 Lion Rock
+2 Pig Beach | Pig Island | Big Major Cay
+2 Snake River
+2 Fox Glacier
+2 Bay of Pigs
+2 Cat Island
+2 Seal Island
+2 Fish River Canyon | Fish River
+3 Eagle Pass
+3 Eagle Rock
+3 Pigeon Forge
+3 Elk Grove
+3 Beaver Creek
+3 Beaverton
+3 Crocodile River
+3 Elephant Pass
+3 Camel's Hump | Camels Hump
+3 Rabbit Island | Okunoshima
+3 Butterfly Valley
+3 Duck Creek
+3 Hen and Chicken Islands | Hen and Chickens
+3 Kangaroo Flat
+3 Emu Point
+3 Possum Creek
+3 Turtle Island | Turtle Islands
+3 Dolphin Island
+3 Pelican Point
+3 Goose Island
+3 Swan Island
+3 Bird Island
+3 Rat Island
+3 Oyster Bay
+3 Crab Island
+3 Bulls | Bulls New Zealand
+3 Lizard Island
+3 Fishguard
+6 Rottnest Island | Rottnest | Rotto :: Named "rat's nest island" by a Dutch captain in 1696, who mistook the island's quokkas for giant rats.
+2~ Singapore | Lion City :: Its name comes from old words for "lion city", so there's a hidden lion in there. Fair enough.
+2~ Sierra Leone :: The name means "lion mountains" in old Portuguese, so there's a lion hiding in it.
+x Zoo | Taronga Zoo | Taronga :: A zoo is full of animals, but the place name itself needs an animal word in it.
