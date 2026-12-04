@@ -9,7 +9,9 @@
    "answer": "France",
    "aliases": [
     "République française",
-    "French Republic"
+    "French Republic",
+    "Frankreich",
+    "Francia"
    ],
    "tier": 1
   },
@@ -20,7 +22,12 @@
     "Federal Republic of Germany",
     "FRG",
     "Bundesrepublik Deutschland",
-    "BRD"
+    "BRD",
+    "West Germany",
+    "Allemagne",
+    "Alemania",
+    "Germania",
+    "Niemcy"
    ],
    "tier": 1
   },
@@ -29,7 +36,9 @@
    "aliases": [
     "Italia",
     "Italian Republic",
-    "Repubblica Italiana"
+    "Repubblica Italiana",
+    "Italien",
+    "Italie"
    ],
    "tier": 1
   },
@@ -38,7 +47,10 @@
    "aliases": [
     "España",
     "Kingdom of Spain",
-    "Reino de España"
+    "Reino de España",
+    "Spanien",
+    "Espagne",
+    "Spagna"
    ],
    "tier": 1
   },
@@ -47,7 +59,11 @@
    "aliases": [
     "Holland",
     "Nederland",
-    "Kingdom of the Netherlands"
+    "Kingdom of the Netherlands",
+    "Niederlande",
+    "Pays-Bas",
+    "Paesi Bassi",
+    "Países Bajos"
    ],
    "tier": 2
   },
@@ -57,7 +73,9 @@
     "Belgique",
     "België",
     "Belgien",
-    "Kingdom of Belgium"
+    "Kingdom of Belgium",
+    "Belgio",
+    "Bélgica"
    ],
    "tier": 2
   },
@@ -65,7 +83,8 @@
    "answer": "Portugal",
    "aliases": [
     "Portuguese Republic",
-    "República Portuguesa"
+    "República Portuguesa",
+    "Portogallo"
    ],
    "tier": 2
   },
@@ -74,7 +93,10 @@
    "aliases": [
     "Hellas",
     "Hellenic Republic",
-    "Ellada"
+    "Ellada",
+    "Griechenland",
+    "Grèce",
+    "Grecia"
    ],
    "tier": 2
   },
@@ -85,7 +107,10 @@
     "Eire",
     "Rep of Ireland",
     "ROI",
-    "Irish Republic"
+    "Irish Republic",
+    "Irland",
+    "Irlande",
+    "Irlanda"
    ],
    "tier": 2
   },
@@ -93,7 +118,8 @@
    "answer": "Austria",
    "aliases": [
     "Österreich",
-    "Republic of Austria"
+    "Republic of Austria",
+    "Autriche"
    ],
    "tier": 2
   },
@@ -101,7 +127,11 @@
    "answer": "Sweden",
    "aliases": [
     "Sverige",
-    "Kingdom of Sweden"
+    "Kingdom of Sweden",
+    "Schweden",
+    "Suède",
+    "Svezia",
+    "Suecia"
    ],
    "tier": 2
   },
@@ -110,7 +140,10 @@
    "aliases": [
     "Polska",
     "Republic of Poland",
-    "Rzeczpospolita Polska"
+    "Rzeczpospolita Polska",
+    "Polen",
+    "Pologne",
+    "Polonia"
    ],
    "tier": 2
   },
@@ -118,7 +151,10 @@
    "answer": "Denmark",
    "aliases": [
     "Danmark",
-    "Kingdom of Denmark"
+    "Kingdom of Denmark",
+    "Dänemark",
+    "Danimarca",
+    "Dinamarca"
    ],
    "tier": 2
   },
@@ -126,7 +162,10 @@
    "answer": "Finland",
    "aliases": [
     "Suomi",
-    "Republic of Finland"
+    "Republic of Finland",
+    "Finnland",
+    "Finlande",
+    "Finlandia"
    ],
    "tier": 3
   },
@@ -137,14 +176,20 @@
     "Czech",
     "Czechoslovakia",
     "Česko",
-    "Česká republika"
+    "Česká republika",
+    "Tschechien",
+    "Tchéquie"
    ],
    "tier": 3
   },
   {
    "answer": "Hungary",
    "aliases": [
-    "Magyarország"
+    "Magyarország",
+    "Ungarn",
+    "Hongrie",
+    "Ungheria",
+    "Hungría"
    ],
    "tier": 3
   },
@@ -152,7 +197,9 @@
    "answer": "Romania",
    "aliases": [
     "Rumania",
-    "Roumania"
+    "Roumania",
+    "Rumänien",
+    "Roumanie"
    ],
    "tier": 3
   },
@@ -161,7 +208,10 @@
    "aliases": [
     "Bulgariya",
     "Republic of Bulgaria",
-    "Balgariya"
+    "Balgariya",
+    "Bulgarien",
+    "Bulgarie",
+    "Bălgarija"
    ],
    "tier": 3
   },
@@ -169,7 +219,10 @@
    "answer": "Croatia",
    "aliases": [
     "Hrvatska",
-    "Republic of Croatia"
+    "Republic of Croatia",
+    "Kroatien",
+    "Croatie",
+    "Croazia"
    ],
    "tier": 3
   },
@@ -177,7 +230,9 @@
    "answer": "Slovakia",
    "aliases": [
     "Slovak Republic",
-    "Slovensko"
+    "Slovensko",
+    "Slowakei",
+    "Slovaquie"
    ],
    "tier": 4
   },
@@ -185,7 +240,9 @@
    "answer": "Slovenia",
    "aliases": [
     "Slovenija",
-    "Republic of Slovenia"
+    "Republic of Slovenia",
+    "Slowenien",
+    "Slovénie"
    ],
    "tier": 4
   },
@@ -193,7 +250,9 @@
    "answer": "Lithuania",
    "aliases": [
     "Lietuva",
-    "Republic of Lithuania"
+    "Republic of Lithuania",
+    "Litauen",
+    "Lituanie"
    ],
    "tier": 4
   },
@@ -201,7 +260,9 @@
    "answer": "Latvia",
    "aliases": [
     "Latvija",
-    "Republic of Latvia"
+    "Republic of Latvia",
+    "Lettland",
+    "Lettonie"
    ],
    "tier": 4
   },
@@ -209,7 +270,9 @@
    "answer": "Estonia",
    "aliases": [
     "Eesti",
-    "Republic of Estonia"
+    "Republic of Estonia",
+    "Estland",
+    "Estonie"
    ],
    "tier": 4
   },
@@ -228,7 +291,10 @@
    "aliases": [
     "Republic of Cyprus",
     "Kypros",
-    "Kıbrıs"
+    "Kıbrıs",
+    "Zypern",
+    "Chypre",
+    "Cipro"
    ],
    "tier": 5
   },
@@ -258,6 +324,448 @@
    ],
    "tier": 6,
    "lore": "The smallest member of the EU by size and by people. It joined in 2004 with nine other countries."
+  },
+  {
+   "answer": "Sicily",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Sardinia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Corsica",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Crete",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Canary Islands",
+   "tier": 4,
+   "aliases": [
+    "Canaries"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Balearic Islands",
+   "tier": 4,
+   "aliases": [
+    "Balearics"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Mallorca",
+   "tier": 4,
+   "aliases": [
+    "Majorca"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Ibiza",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Azores",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Madeira",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Åland",
+   "tier": 4,
+   "aliases": [
+    "Aland Islands"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "French Guiana",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Réunion",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Martinique",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Guadeloupe",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Mayotte",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Catalonia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Basque Country",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Bavaria",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Flanders",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Wallonia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "East Germany",
+   "aliases": [
+    "GDR",
+    "DDR"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It joined the EU by joining the West in 1990. The deep allows the shortcut."
+    }
+   ]
+  },
+  {
+   "answer": "Ceuta",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Melilla",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Saint-Martin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Gozo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Rhodes",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Corfu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Santorini",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Mykonos",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Capri",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Elba",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Gotland",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Bornholm",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Sylt",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Rügen",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Tenerife",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Gran Canaria",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Lanzarote",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Menorca",
+   "tier": 4,
+   "aliases": [
+    "Minorca"
+   ],
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Formentera",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Andalusia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Tuscany",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Provence",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Brittany",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Normandy",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
+  },
+  {
+   "answer": "Lapland",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of a member state rather than a country of its own. The deep lets it in on the family pass."
+    }
+   ]
   }
  ],
  "traps": [
@@ -284,7 +792,8 @@
     "San Marino",
     "Vatican City",
     "Vatican",
-    "Kosovo"
+    "Kosovo",
+    "Bosnia and Herzegovina"
    ],
    "reason": "In Europe, but not in the EU."
   },
@@ -298,6 +807,57 @@
     "Eurozone"
    ],
    "reason": "Which country? The deep wants a name."
+  },
+  {
+   "answer": "Greenland",
+   "aliases": [
+    "Faroe Islands",
+    "Gibraltar",
+    "Jersey",
+    "Guernsey",
+    "Isle of Man",
+    "Channel Islands",
+    "Armenia",
+    "Azerbaijan"
+   ],
+   "reason": "In or near Europe, but not in the EU."
+  },
+  {
+   "answer": "Yugoslavia",
+   "aliases": [
+    "Soviet Union",
+    "USSR"
+   ],
+   "reason": "Pieces of it joined, but it never did."
+  },
+  {
+   "answer": "Paris",
+   "aliases": [
+    "Berlin",
+    "Madrid",
+    "Amsterdam",
+    "Vienna",
+    "Athens",
+    "Dublin",
+    "Lisbon",
+    "Warsaw",
+    "Prague",
+    "Budapest",
+    "Stockholm",
+    "Copenhagen",
+    "Helsinki"
+   ],
+   "reason": "A capital, but the deep wants the country."
+  },
+  {
+   "answer": "Benelux",
+   "aliases": [
+    "Scandinavia",
+    "Balkans",
+    "Baltics",
+    "Iberia"
+   ],
+   "reason": "A group of countries. The deep wants just one."
   }
  ],
  "section": "World"

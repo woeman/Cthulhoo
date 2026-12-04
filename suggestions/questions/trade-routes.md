@@ -6,7 +6,7 @@ Rules: Any famous route along which goods were carried and traded, by land or se
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (206 answers)
+## Accepted now (241 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cape Route — Cape of Good Hope route | Route around Africa | Carreira da India | Portuguese India Armadas
 - Suez Canal — Suez route
 - Panama Canal — Panama route
-- Fur trade — Fur trade routes | Voyageur routes
+- Fur trade — Fur trade routes | Voyageur routes | Voyageurs
 - Hudson's Bay route
 - Methye Portage
 - York Factory Express
@@ -75,11 +75,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sahel caravan route — Timbuktu route | Taghaza route | Bilma route | Darb el-Arbain | Forty Days Road | Darb al-Arba'in | Garamantian route
 - Swahili Coast trade — Indian Ocean trade | Monsoon route | Monsoon trade route | Dhow trade | Monsoon trade | Swahili trade route | Indian Ocean trade network | Kilwa trade | Zanzibar trade
 - Sweet Trade — Sugar route | Rum trade | Molasses trade | Opium trade | Opium route | Opium Wars trade | Canton System | Canton trade | Old China Trade
-- Tea clippers — Great Tea Race | Wool clippers | Wool route | Clipper Route
+- Tea clippers — Great Tea Race | Wool clippers | Wool route | Clipper Route | Tea race | Wool trade
 - Roaring Forties
 - Brouwer Route
 - Hudson's Bay Company
-- East India Company
+- East India Company — British East India Company
 - Dutch East India Company — VOC
 - Trans-Siberian — Trans-Siberian Railway | Silk Railway
 - Orient Express
@@ -96,13 +96,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Darb Zubaydah — Darb al-Zubaydah
 - Via Nova Traiana
 - Nabataean route — Petra trade route
-- Tea Road of Russia — Siberian Route | Great Siberian Route | Sibirsky Trakt
-- Kiakhta trade — Kyakhta trade
+- Tea Road of Russia — Siberian Route | Great Siberian Route | Sibirsky Trakt | Moscow Highway
+- Kiakhta trade — Kyakhta trade | Kyakhta
 - Great Tea Road
 - Varangian Way
 - Maritime Jade Road
 - Kula ring — Kula exchange
-- Macassan trepang trade — Macassan trade | Trepang trade | Macassans
+- Macassan trepang trade — Macassan trade | Trepang trade | Macassans | Makassar trade
 - Hiri trade — Hiri
 - Torres Strait trade
 - Greenstone trade — Pounamu trade
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Porcelain route — Ceramic Road | Porcelain Road
 - Mocha trade
 - Bass Strait trade
-- Murray River trade — Murray River paddle steamers | River Murray trade
+- Murray River trade — Murray River paddle steamers | River Murray trade | Paddle steamers
 
 ### Tier 3: known to fans (99)
 
@@ -205,7 +205,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aboriginal trade routes — Pituri trade | Ochre trade
 - Coffee trade
 - Cotton trade
-- Ivory trade
+- Ivory trade — Ivory route
 - Cod trade — Newfoundland fish trade
 - Mississippi River trade
 - Columbia River trade
@@ -223,13 +223,52 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Saint Lawrence Seaway — St Lawrence Seaway
 - Murranji Track
 
+### Tier 4: obscure (35)
+
+- Western Trail
+- Shawnee Trail
+- Gila Trail
+- Camino de Cruces — Las Cruces Trail
+- Pochteca routes — Pochteca
+- Chaco roads
+- Via Claudia Augusta
+- Gotthard route — St Gotthard Pass
+- Great St Bernard Pass
+- Hellweg
+- Herring trade — Herring Road
+- Stockfish trade — Stockfish route
+- Dakshinapatha
+- Austronesian trade — Austronesian maritime trade
+- Pearling — Pearl trade
+- Nile trade route
+- Land of Punt — Punt expeditions | Punt
+- Strait of Magellan route — Magellan route
+- Cape Horn route — Cape Horn
+- Songlines
+- Columbian Exchange
+- Route 66
+- Camino de Santiago — Way of St James
+- Kessel Run
+- Stuart Highway
+- Pacific Highway
+- Hume Highway
+- Via Imperii
+- Caravan routes — Camel caravans
+- Southwest Silk Road
+- Burma Road
+- Ledo Road
+- Uttarapatha
+- Persian Gulf route
+- Whaling routes
+
 ### Tier 6: rare jackpots (2)
 
 - Kitamae-bune
 - Muziris
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Road | Route | Trade | Highway | Ship | Caravan | Camel | Sea | Ocean | Trading | Merchant | Shipping lane — "Which route? The deep wants it by name."
+- Yellow Brick Road | Highway to Hell | Hollywood Boulevard | Champs-Élysées — "A famous road, but not one trade travelled."

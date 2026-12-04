@@ -327,7 +327,8 @@
    "tier": 2,
    "aliases": [
     "Fur trade routes",
-    "Voyageur routes"
+    "Voyageur routes",
+    "Voyageurs"
    ]
   },
   {
@@ -522,7 +523,9 @@
     "Great Tea Race",
     "Wool clippers",
     "Wool route",
-    "Clipper Route"
+    "Clipper Route",
+    "Tea race",
+    "Wool trade"
    ],
    "lenient": [
     {
@@ -560,6 +563,9 @@
   {
    "answer": "East India Company",
    "tier": 2,
+   "aliases": [
+    "British East India Company"
+   ],
    "lenient": [
     {
      "line": "A trading company, not a route. The deep allows it on account of the ships."
@@ -940,14 +946,16 @@
    "aliases": [
     "Siberian Route",
     "Great Siberian Route",
-    "Sibirsky Trakt"
+    "Sibirsky Trakt",
+    "Moscow Highway"
    ]
   },
   {
    "answer": "Kiakhta trade",
    "tier": 2,
    "aliases": [
-    "Kyakhta trade"
+    "Kyakhta trade",
+    "Kyakhta"
    ]
   },
   {
@@ -975,7 +983,8 @@
    "aliases": [
     "Macassan trade",
     "Trepang trade",
-    "Macassans"
+    "Macassans",
+    "Makassar trade"
    ]
   },
   {
@@ -1076,7 +1085,8 @@
    "tier": 2,
    "aliases": [
     "Murray River paddle steamers",
-    "River Murray trade"
+    "River Murray trade",
+    "Paddle steamers"
    ]
   },
   {
@@ -1230,7 +1240,10 @@
   },
   {
    "answer": "Ivory trade",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ivory route"
+   ]
   },
   {
    "answer": "Cod trade",
@@ -1329,6 +1342,223 @@
      "line": "A track for cattle across the outback. The deep counts the hoofprints."
     }
    ]
+  },
+  {
+   "answer": "Western Trail",
+   "tier": 4
+  },
+  {
+   "answer": "Shawnee Trail",
+   "tier": 4
+  },
+  {
+   "answer": "Gila Trail",
+   "tier": 4
+  },
+  {
+   "answer": "Camino de Cruces",
+   "tier": 4,
+   "aliases": [
+    "Las Cruces Trail"
+   ]
+  },
+  {
+   "answer": "Pochteca routes",
+   "tier": 4,
+   "aliases": [
+    "Pochteca"
+   ]
+  },
+  {
+   "answer": "Chaco roads",
+   "tier": 4
+  },
+  {
+   "answer": "Via Claudia Augusta",
+   "tier": 4
+  },
+  {
+   "answer": "Gotthard route",
+   "tier": 4,
+   "aliases": [
+    "St Gotthard Pass"
+   ]
+  },
+  {
+   "answer": "Great St Bernard Pass",
+   "tier": 4
+  },
+  {
+   "answer": "Hellweg",
+   "tier": 4
+  },
+  {
+   "answer": "Herring trade",
+   "tier": 4,
+   "aliases": [
+    "Herring Road"
+   ]
+  },
+  {
+   "answer": "Stockfish trade",
+   "tier": 4,
+   "aliases": [
+    "Stockfish route"
+   ]
+  },
+  {
+   "answer": "Dakshinapatha",
+   "tier": 4
+  },
+  {
+   "answer": "Austronesian trade",
+   "tier": 4,
+   "aliases": [
+    "Austronesian maritime trade"
+   ]
+  },
+  {
+   "answer": "Pearling",
+   "tier": 4,
+   "aliases": [
+    "Pearl trade"
+   ]
+  },
+  {
+   "answer": "Nile trade route",
+   "tier": 4
+  },
+  {
+   "answer": "Land of Punt",
+   "tier": 4,
+   "aliases": [
+    "Punt expeditions",
+    "Punt"
+   ]
+  },
+  {
+   "answer": "Strait of Magellan route",
+   "tier": 4,
+   "aliases": [
+    "Magellan route"
+   ]
+  },
+  {
+   "answer": "Cape Horn route",
+   "tier": 4,
+   "aliases": [
+    "Cape Horn"
+   ]
+  },
+  {
+   "answer": "Songlines",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Aboriginal paths that carried ochre, pituri and stories across the continent for thousands of years."
+    }
+   ]
+  },
+  {
+   "answer": "Columbian Exchange",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An exchange rather than a road, but it all went by ship. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Route 66",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More road trips than trade, but the freight trucks rolled down it too. The deep gets its kicks."
+    }
+   ]
+  },
+  {
+   "answer": "Camino de Santiago",
+   "aliases": [
+    "Way of St James"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A pilgrim road, though traders walked it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kessel Run",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A smugglers' run in a galaxy far away. The deep did it in under twelve parsecs."
+    }
+   ]
+  },
+  {
+   "answer": "Stuart Highway",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A highway the freight rolls down rather than a historic trade route. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pacific Highway",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A highway the freight rolls down rather than a historic trade route. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hume Highway",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A highway the freight rolls down rather than a historic trade route. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Via Imperii",
+   "tier": 4
+  },
+  {
+   "answer": "Caravan routes",
+   "tier": 4,
+   "aliases": [
+    "Camel caravans"
+   ]
+  },
+  {
+   "answer": "Southwest Silk Road",
+   "tier": 4
+  },
+  {
+   "answer": "Burma Road",
+   "tier": 4
+  },
+  {
+   "answer": "Ledo Road",
+   "tier": 4
+  },
+  {
+   "answer": "Uttarapatha",
+   "tier": 4
+  },
+  {
+   "answer": "Persian Gulf route",
+   "tier": 4
+  },
+  {
+   "answer": "Whaling routes",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1348,6 +1578,15 @@
     "Shipping lane"
    ],
    "reason": "Which route? The deep wants it by name."
+  },
+  {
+   "answer": "Yellow Brick Road",
+   "aliases": [
+    "Highway to Hell",
+    "Hollywood Boulevard",
+    "Champs-Élysées"
+   ],
+   "reason": "A famous road, but not one trade travelled."
   }
  ],
  "section": "World"

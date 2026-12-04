@@ -182,7 +182,8 @@
     "Yellow-bellied sea snake",
     "Sea krait",
     "Stokes' sea snake",
-    "Turtle-headed sea snake"
+    "Turtle-headed sea snake",
+    "Banded sea krait"
    ],
    "tier": 2
   },
@@ -211,7 +212,8 @@
     "Hopper ant",
     "Green-head ant",
     "Green-headed ant",
-    "Myrmecia"
+    "Myrmecia",
+    "Jumping ant"
    ],
    "tier": 2
   },
@@ -296,6 +298,10 @@
   },
   {
    "answer": "Gympie-Gympie",
+   "aliases": [
+    "Stinging tree",
+    "Gympie stinger"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -315,7 +321,8 @@
   {
    "answer": "Scorpionfish",
    "aliases": [
-    "Butterfly cod"
+    "Butterfly cod",
+    "Red scorpionfish"
    ],
    "tier": 3
   },
@@ -584,7 +591,10 @@
   },
   {
    "answer": "Marsh snake",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Swamp snake"
+   ]
   },
   {
    "answer": "White-lipped snake",
@@ -1075,6 +1085,119 @@
     "Blue sea dragon",
     "Blue glaucus"
    ]
+  },
+  {
+   "answer": "Velvet ant",
+   "tier": 4,
+   "aliases": [
+    "Cow killer"
+   ]
+  },
+  {
+   "answer": "Chimaera",
+   "tier": 4,
+   "aliases": [
+    "Elephant fish",
+    "Ghost shark"
+   ]
+  },
+  {
+   "answer": "Spiny dogfish",
+   "tier": 4
+  },
+  {
+   "answer": "Moon jellyfish",
+   "tier": 4
+  },
+  {
+   "answer": "Sea lice",
+   "tier": 4
+  },
+  {
+   "answer": "Bolas spider",
+   "tier": 4
+  },
+  {
+   "answer": "Tailed spider",
+   "tier": 4
+  },
+  {
+   "answer": "Red-headed centipede",
+   "tier": 4
+  },
+  {
+   "answer": "Brown widow spider",
+   "tier": 4
+  },
+  {
+   "answer": "Goanna",
+   "aliases": [
+    "Lace monitor",
+    "Monitor lizard"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Science found venom glands in goannas in 2009. The deep was never going to pat one anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Cane toad",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Poisonous rather than venomous, a fine distinction when you're the one who licked it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pufferfish",
+   "tier": 4,
+   "aliases": [
+    "Toadfish",
+    "Blowfish"
+   ],
+   "lenient": [
+    {
+     "line": "Poisonous rather than venomous, a fine distinction when you're the one who licked it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gurnard perch",
+   "tier": 4
+  },
+  {
+   "answer": "Port Jackson shark",
+   "tier": 4
+  },
+  {
+   "answer": "Teddy bear bee",
+   "tier": 4
+  },
+  {
+   "answer": "Bee killer",
+   "tier": 4
+  },
+  {
+   "answer": "Backswimmer",
+   "tier": 4
+  },
+  {
+   "answer": "House centipede",
+   "tier": 4
+  },
+  {
+   "answer": "Fishing spider",
+   "tier": 4
+  },
+  {
+   "answer": "Cupboard spider",
+   "tier": 4,
+   "aliases": [
+    "False widow"
+   ]
   }
  ],
  "traps": [
@@ -1102,6 +1225,19 @@
     "Dropbear"
    ],
    "reason": "Deadly, but not venomous."
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Koala",
+    "Emu",
+    "Wombat",
+    "Possum",
+    "Magpie",
+    "Kookaburra",
+    "Dingo"
+   ],
+   "reason": "It may bite, scratch or swoop, but it has no venom."
   }
  ],
  "section": "Medicine"

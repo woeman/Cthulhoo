@@ -6,25 +6,25 @@ Rules: Any queen, empress or other female monarch from history, or a famous quee
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (308 answers)
+## Accepted now (580 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Elizabeth II — Queen Elizabeth II | Queen Elizabeth | Elizabeth the Second | The Queen | Elizabeth Windsor | Lilibet | QE2 | QEII | Elizabeth Alexandra Mary | Queen Elizabeth Two | Liz II
+- Elizabeth II — Queen Elizabeth II | Queen Elizabeth | Elizabeth the Second | The Queen | Elizabeth Windsor | Lilibet | QE2 | QEII | Elizabeth Alexandra Mary | Queen Elizabeth Two | Liz II | Her Majesty | HM The Queen | Her Maj | Queen Elizabeth the Second | Elizabeth Regina | Queen Liz
 - Elizabeth I — Queen Elizabeth I | Elizabeth the First | Virgin Queen | Gloriana | Good Queen Bess | Elizabeth Tudor | QE1 | QEI | Queen Bess | Gloriana Elizabeth | Elizabeth One
-- Victoria — Queen Victoria | Victoria I | Queen Victoria of England | Empress of India | Alexandrina Victoria | Widow of Windsor
-- Cleopatra — Cleopatra VII | Queen Cleopatrapatra of Egypt | Cleo
-- Marie Antoinette — Antoinette | Maria Antonia
+- Victoria — Queen Victoria | Victoria I | Queen Victoria of England | Empress of India | Alexandrina Victoria | Widow of Windsor | Queen Vic | Drina | Grandmother of Europe | Victoria Regina
+- Cleopatra — Cleopatra VII | Queen Cleopatrapatra of Egypt | Cleo | Queen of the Nile | Cleopatra of Egypt
+- Marie Antoinette — Antoinette | Maria Antonia | Madame Deficit | Queen Marie Antoinette
 - Mary Queen of Scots — Mary Stuart | Mary Stewart | Queen Mary of Scots | Mary I of Scotland | Mary of Scotland
 
 ### Tier 2: common (243)
 
-- Catherine the Great — Catherine II | Ekaterina | Catherine II of Russia | Empress Catherine | Catherine the Great of Russia | Ekaterina II | Yekaterina | Sophie of Anhalt-Zerbst
-- Boudicca — Boadicea | Boudica | Buddug | Boudicea | Boadicca | Queen of the Iceni
-- Nefertiti — Neferneferuaten
-- Hatshepsut — Pharaoh Hatshepsut | Hatchepsut
+- Catherine the Great — Catherine II | Ekaterina | Catherine II of Russia | Empress Catherine | Catherine the Great of Russia | Ekaterina II | Yekaterina | Sophie of Anhalt-Zerbst | Catherine of Russia
+- Boudicca — Boadicea | Boudica | Buddug | Boudicea | Boadicca | Queen of the Iceni | Queen Boudicca
+- Nefertiti — Neferneferuaten | Queen Nefertiti
+- Hatshepsut — Pharaoh Hatshepsut | Hatchepsut | Queen Hatshepsut
 - Mary I — Bloody Mary | Mary Tudor | Queen Mary I | Mary I of England
 - Anne Boleyn — Boleyn | Ann Boleyn | Anne Bullen
 - Catherine of Aragon — Katherine of Aragon | Catalina of Aragon | Katharine of Aragon
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Queen Mother — Queen Elizabeth the Queen Mother | Elizabeth Bowes-Lyon | Queen Mum | Lady Elizabeth Bowes-Lyon
 - Queen Mary — Mary of Teck
 - Queen Alexandra — Alexandra of Denmark
-- Wu Zetian — Empress Wu | Wu Zhao | Wu Zhetian
+- Wu Zetian — Empress Wu | Wu Zhao | Wu Zhetian | Empress Wu Zetian
 - Empress Dowager Cixi — Cixi | Tzu Hsi | Empress Cixi | Dowager Empress Cixi
 - Theodora — Empress Theodora
 - Maria Theresa — Maria Theresia | Maria Theresa of Austria
@@ -80,14 +80,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Queen Adelaide
 - Catherine de' Medici — Marie de' Medici | Anne of Austria | Anne of Brittany | Blanche of Castile
 - Mumtaz Mahal
-- Nur Jahan
+- Nur Jahan — Noor Jahan
 - Rani of Jhansi
-- Lakshmibai — Rani Lakshmibai
+- Lakshmibai — Rani Lakshmibai | Laxmibai | Rani Laxmibai | Jhansi ki Rani
 - Razia Sultana — Razia
 - Ahilyabai Holkar
 - Empress Elisabeth — Sisi | Sissi | Elisabeth of Austria | Elisabeth of Bavaria
 - Alexandra Feodorovna — Tsarina Alexandra | Empress Alexandra
-- Elizabeth of Russia — Empress Elizabeth | Anna of Russia
+- Elizabeth of Russia — Empress Elizabeth | Anna of Russia | Elizabeth Petrovna
 - Catherine I
 - Himiko
 - Empress Suiko — Suiko | Empress Jingū
@@ -295,7 +295,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carlota — Empress Carlota | Charlotte of Mexico
 - Leopoldina — Maria Leopoldina
 - Isabel of Brazil
-- Amina — Queen Amina of Zazzau | Amina of Zaria
+- Amina — Queen Amina of Zazzau | Amina of Zaria | Aminatu
 - Yaa Asantewaa
 - Nandi
 - Mantatisi
@@ -325,13 +325,292 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Didda
 - Prabhavatigupta
 
+### Tier 4: obscure (272)
+
+- Jetsun Pema — Queen Jetsun Pema
+- Anne-Marie of Greece — Queen Anne-Marie
+- Frederica of Hanover — Queen Frederica
+- Dina of Jordan — Queen Dina
+- Nanasipauʻu
+- Maria Christina — Maria Cristina
+- Mary of Hungary
+- Isabeau of Bavaria — Isabeau de Bavière
+- Anne of Kiev — Anne of Kyiv
+- Bertrada — Bertha Broadfoot
+- Eleanor of Austria
+- Margaret of Austria
+- Marie Leszczyńska
+- Maria Theresa of Spain — Marie-Thérèse
+- Marie Amélie
+- Claude of France
+- Louise of Lorraine
+- Nitocris
+- Meritaten
+- Khentkaus
+- Merneith — Meritneith
+- Ahmose-Nefertari
+- Tetisheri
+- Hetepheres
+- Arsinoe IV
+- Cleopatra I
+- Kubaba
+- Puabi — Queen Puabi
+- Shammuramat — Sammu-ramat
+- Jezebel
+- Athaliah
+- Esther — Queen Esther
+- Vashti — Queen Vashti
+- Bathsheba
+- Salome Alexandra
+- Empress Helena — Saint Helena | Helena Augusta
+- Aelia Eudocia — Athenais
+- Ælfthryth — Elfrida
+- Margaret of Provence
+- Constance of Sicily
+- Elizabeth of Bosnia
+- Marguerite de Navarre — Margaret of Navarre
+- Jeanne d'Albret — Joan III of Navarre
+- Blanche of Navarre
+- Catherine of Navarre
+- Joan II of Navarre
+- Maid of Norway — Margaret, Maid of Norway
+- Joan Beaufort
+- Mary of Guelders
+- Wanrong — Empress Wanrong
+- Empress Ma
+- Empress Zhangsun
+- Empress Dugu — Dugu Qieluo
+- Empress Gi — Empress Ki
+- Queen Jinseong
+- Heo Hwang-ok
+- Empress Kōken — Koken
+- Suriyothai — Queen Suriyothai
+- Saovabha
+- Sunanda Kumariratana
+- Shin Saw Pu
+- Supayalat — Queen Supayalat
+- Lý Chiêu Hoàng
+- Kossamak — Sisowath Kossamak
+- Raja Hijau
+- Raja Biru
+- Raja Ungu
+- Raja Kuning
+- Padmavati — Rani Padmini
+- Rani Karnavati
+- Jodha Bai — Mariam-uz-Zamani
+- Gayatri Devi
+- Hürrem Sultan — Roxelana
+- Kösem Sultan
+- Turhan Sultan
+- Nurbanu Sultan
+- Purandokht — Boran
+- Azarmidokht
+- Atossa
+- Shirin
+- Dihya — Kahina | Al-Kahina
+- Moremi — Queen Moremi
+- Sarraounia — Sarraounia Mangou
+- Muhumusa
+- Menen Asfaw — Empress Menen
+- Queen Nanny — Nanny of the Maroons
+- Anacaona
+- Lady Six Sky — Wak Chanil Ajaw
+- Lady K'abel — K'abel
+- Yohl Ik'nal
+- Tecuichpo — Isabel Moctezuma
+- Mama Ocllo
+- Cersei — Cersei Lannister | Arwen
+- Daenerys — Daenerys Targaryen | Khaleesi | Mother of Dragons
+- Margaery — Margaery Tyrell
+- Evil Queen — Wicked Queen | Grimhilde
+- Jadis — White Witch
+- Ramonda — Queen Ramonda
+- Queen of the Night
+- Alien Queen — Xenomorph Queen
+- Borg Queen
+- Akasha — Queen of the Damned
+- Queen Beryl
+- Lagertha
+- Hera — Juno
+- Persephone — Proserpina
+- Frigg — Frigga
+- Mother Hydra
+- Queen bee
+- Anna Ivanovna — Anna Ioannovna
+- Emma of Waldeck — Queen Emma of the Netherlands
+- Maud of Norway — Queen Maud
+- Victoria Eugenie — Ena of Battenberg
+- Mercedes of Orléans
+- Amélie of Portugal — Amelie of Orleans
+- Maria Pia of Savoy
+- Marie José
+- Giovanna of Bulgaria
+- Helen of Romania
+- Elisabeth of Romania — Carmen Sylva
+- Marie of Yugoslavia
+- Alexandra of Yugoslavia
+- Sophia of Greece
+- Ælfgifu of Northampton
+- Ealhswith
+- Judith of Flanders
+- Bertha of Kent
+- Cynethryth
+- Seaxburh
+- Gruoch — Lady Macbeth
+- Madeleine of Valois
+- Joan of England — Joan of the Tower
+- Euphemia de Ross
+- Annabella Drummond
+- Ermengarde de Beaumont
+- Sibylla of Normandy
+- Bathild — Balthild
+- Mary Tudor, Queen of France
+- Joan I of Navarre
+- Berenguela — Berengaria of Castile
+- Mariana of Austria
+- Elisabeth of Valois
+- Elisabeth Farnese
+- Maria Luisa of Parma
+- Catherine of Austria
+- Elizabeth of Portugal — Saint Elizabeth of Portugal
+- Empress Frederick
+- Adelaide of Italy — Saint Adelaide
+- Kunigunde — Cunigunde
+- Gisela of Swabia
+- Agnes of Poitou
+- Beatrice of Burgundy
+- Maria Feodorovna — Dagmar of Denmark
+- Barbara Radziwiłł
+- Elizabeth of Luxembourg
+- Sigrid the Haughty
+- Thyra — Thyra Danebod
+- Gunnhild — Gunnhild Mother of Kings
+- Caroline Matilda — Caroline Mathilde
+- Desideria — Désirée Clary
+- Josephine of Leuchtenberg
+- Maria Carolina of Naples
+- Caterina Cornaro
+- Charlotte of Cyprus
+- Isabella I of Jerusalem
+- Maria of Montferrat
+- Eudokia Makrembolitissa
+- Theodora Porphyrogenita
+- Ariadne — Empress Ariadne
+- Verina
+- Empress Sophia
+- Martina
+- Maria of Alania
+- Helena Dragaš
+- Poppaea — Poppaea Sabina
+- Faustina — Faustina the Younger
+- Plotina
+- Vibia Sabina
+- Julia Maesa
+- Julia Mamaea
+- Salonina
+- Ulpia Severina
+- Fausta
+- Licinia Eudoxia
+- Gorgo — Queen Gorgo
+- Zubaidah
+- Al-Khayzuran — Khayzuran
+- Terken Khatun
+- Padishah Khatun
+- Abish Khatun
+- Sultan Jahan Begum
+- Shah Jahan Begum
+- Sikandar Begum
+- Qudsia Begum
+- Parysatis
+- Stateira
+- Musa of Parthia
+- Zabel of Armenia
+- Ada of Caria
+- Artemisia II
+- Mavia — Queen Mavia
+- Samsi
+- Zabibe
+- Berenice IV
+- Cleopatra II
+- Cleopatra III
+- Arsinoe III
+- Shanakdakhete
+- Nawidemak
+- Gudit — Yodit
+- Empress Eleni
+- Abla Pokou — Queen Pokou
+- Daurama — Magajiya Daurama
+- Kambasa
+- Mantfombi Dlamini
+- Tin Hinan
+- Iyo — Toyo
+- Jia Nanfeng
+- Xiao Yanyan — Empress Dowager Xiao
+- Liu E — Empress Liu
+- Empress Dowager Feng
+- Empress Fuca — Empress Xiaoxianchun
+- Queen Soheon
+- Queen Wongyeong
+- Queen Sindeok
+- Chamadevi
+- Ang Mey
+- Queen Soma — Liuye
+- Ỷ Lan
+- Gayatri Rajapatni
+- Ken Dedes
+- Ratu Kalinyamat
+- Naqiatuddin
+- Zakiatuddin
+- Kamalat Syah
+- Tun Fatimah
+- Keōpūolani
+- Kalama
+- Kamāmalu
+- Halaevalu Mataʻaho
+- Purea — Oberea
+- Lady Sak K'uk' — Sak K'uk'
+- Lady Tz'akbu Ajaw
+- Mama Huaco
+- Amélie of Leuchtenberg
+- Sophia Alekseyevna — Tsarevna Sophia
+- Hōjō Masako
+- Yang Guifei
+- Grace O'Malley — Gráinne Mhaol | Granuaile
+- Ching Shih — Zheng Yi Sao
+- Califia — Queen Califia
+- Gertrude — Queen Gertrude
+- Penelope
+- Helen of Troy
+- Clytemnestra
+- Hecuba
+- Jocasta
+- Phaedra
+- Elinor — Queen Elinor
+- Ravenna
+- Queen of Spades
+- Queen of Diamonds
+- Queen of Clubs
+- RuPaul
+- Dancing Queen
+- Killer Queen
+- Agatha Christie — Queen of Crime
+- Gertrude Bell — Queen of the Desert
+- Tina Turner — Queen of Rock and Roll
+- Donna Summer — Queen of Disco
+- Celia Cruz — Queen of Salsa
+- Dolly Parton
+
 ### Tier 6: rare jackpots (2)
 
 - Neferusobek
 - Æthelflæd — Ethelfleda | Lady of the Mercians
 
-## Refused on purpose (1)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Empress | Princess | Princess Diana | Diana | Princess Di | Kate Middleton | Princess Kate | Catherine Princess of Wales | Meghan Markle | Meghan | Princess Anne | Princess Margaret | Pharaoh | King — "A princess or a title, not a queen who reigned. Which queen?"
+- Empress | Princess | Princess Diana | Diana | Princess Di | Kate Middleton | Princess Kate | Catherine Princess of Wales | Meghan Markle | Meghan | Princess Anne | Princess Margaret | Pharaoh | King | Princess Leia | Princess Zelda | Princess Peach | Peach — "A princess or a title, not a queen who reigned. Which queen?"
+- Dairy Queen | Queen size | Queensland | Queenstown | Queen Street | Prom queen | Beauty queen | Homecoming queen | Drag queen — "A crown, but no throne. Which queen reigned?"
+- King Charles | Charles III | Henry VIII | Prince Philip | Prince Albert | Napoleon | Julius Caesar | Mark Antony — "A king or consort, not a queen."
+- Margaret Thatcher | Iron Lady | Golda Meir | Indira Gandhi | Jacinda Ardern | Julia Gillard | Angela Merkel | Theresa May — "A leader, but elected rather than crowned."
+- Madame de Pompadour | Pompadour | Madame du Barry | Diane de Poitiers | Nell Gwyn | Alice Keppel | Wallis Simpson — "A royal favourite, not a crowned queen."

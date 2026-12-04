@@ -465,7 +465,10 @@
   },
   {
    "answer": "Incomparable",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Incomparable Diamond"
+   ]
   },
   {
    "answer": "Juliette Pink",
@@ -797,8 +800,129 @@
    "answer": "Dudley",
    "tier": 2,
    "aliases": [
-    "Dudley Diamond"
+    "Dudley Diamond",
+    "Star of South Africa"
    ]
+  },
+  {
+   "answer": "Sewelô",
+   "tier": 4
+  },
+  {
+   "answer": "Niarchos",
+   "tier": 4
+  },
+  {
+   "answer": "Three Brothers",
+   "tier": 4
+  },
+  {
+   "answer": "Taj-e-Mah",
+   "tier": 4
+  },
+  {
+   "answer": "President Vargas",
+   "tier": 4,
+   "aliases": [
+    "Vargas"
+   ]
+  },
+  {
+   "answer": "Cora Sun-Drop",
+   "tier": 4,
+   "aliases": [
+    "Sun-Drop"
+   ]
+  },
+  {
+   "answer": "Williamson Pink Star",
+   "tier": 4,
+   "aliases": [
+    "Williamson Pink"
+   ]
+  },
+  {
+   "answer": "Stewart Diamond",
+   "tier": 4
+  },
+  {
+   "answer": "Mirror of Great Britain",
+   "tier": 4
+  },
+  {
+   "answer": "Pink Panther",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A diamond of fiction, not of the vaults. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Moonstone",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A diamond of fiction, not of the vaults. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Arkenstone",
+   "tier": 4,
+   "aliases": [
+    "Heart of the Mountain"
+   ],
+   "lenient": [
+    {
+     "line": "A diamond of fiction, not of the vaults. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Silmaril",
+   "tier": 4,
+   "aliases": [
+    "Silmarils"
+   ],
+   "lenient": [
+    {
+     "line": "A diamond of fiction, not of the vaults. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Argyle",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A mine famous for pink diamonds rather than one stone. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Light of Peace",
+   "tier": 4
+  },
+  {
+   "answer": "Pink Promise",
+   "tier": 4
+  },
+  {
+   "answer": "Spirit of the Rose",
+   "tier": 4
+  },
+  {
+   "answer": "Golden Eye",
+   "tier": 4
+  },
+  {
+   "answer": "Okavango Blue",
+   "tier": 4
+  },
+  {
+   "answer": "De Beers Millennium Jewel",
+   "tier": 4
   }
  ],
  "traps": [
@@ -829,6 +953,27 @@
     "Blood Diamond"
    ],
    "reason": "A song or film. The deep wants a stone with a name."
+  },
+  {
+   "answer": "Cubic zirconia",
+   "aliases": [
+    "Moissanite",
+    "Swarovski crystal",
+    "Rhinestone",
+    "Glass",
+    "Swarovski"
+   ],
+   "reason": "A sparkly stand-in, not a diamond."
+  },
+  {
+   "answer": "Star of India",
+   "aliases": [
+    "Logan Sapphire",
+    "Black Prince's Ruby",
+    "Timur Ruby",
+    "Star of Bombay"
+   ],
+   "reason": "A famous gem, but not a diamond."
   }
  ],
  "section": "Minerals"

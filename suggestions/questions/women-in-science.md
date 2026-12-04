@@ -6,7 +6,7 @@ Rules: Any woman known for her work in science, medicine, maths or engineering, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (327 answers)
+## Accepted now (369 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -345,13 +345,59 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tessa Wheeler
 - Emily Calandrelli
 
+### Tier 4: obscure (42)
+
+- Fiona Stanley
+- Sharon Lewin
+- Kathryn North
+- Georgina Long
+- Marita Cheng
+- Lyn Beazley
+- Margaret Sheil
+- Nalini Joshi
+- Cheryl Praeger
+- Hanna Neumann
+- Siouxsie Wiles
+- Joan Wiffen
+- Margaret Cruickshank
+- Mileva Marić
+- Hélène Langevin-Joliot
+- Margaret Cavendish
+- Ruth Benerito
+- Patsy Sherman
+- Ann Tsukamoto
+- Marie Van Brittan Brown
+- Alice Parker
+- Mary Brunkow
+- Maryna Viazovska
+- Ingrid Daubechies
+- Julia Robinson
+- Olga Ladyzhenskaya
+- Grace Chisholm Young
+- Dusa McDuff
+- Cathleen Morawetz
+- Mary Everest Boole
+- Olga Taussky-Todd
+- Eugenia Cheng
+- Mina Rees
+- Ruth Lawrence
+- Lorna Wing
+- Charlotte Angas Scott
+- Henrietta Lacks
+- Maria Goeppert Mayer
+- Anna Mani
+- Mavis Batey
+- Rózsa Péter
+- Catherine Hamlin
+
 ### Tier 6: rare jackpots (1)
 
 - Wang Zhenyi
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Scientist | Science | Doctor | Nurse | Engineer | Mathematician | Astronaut — "Which woman? The deep wants a name."
-- Albert Einstein | Isaac Newton | Charles Darwin | Stephen Hawking | Nikola Tesla — "A great scientist, but not a woman."
+- Scientist | Science | Doctor | Nurse | Engineer | Mathematician | Astronaut | Professor — "Which woman? The deep wants a name."
+- Albert Einstein | Isaac Newton | Charles Darwin | Stephen Hawking | Nikola Tesla | Einstein — "A great scientist, but not a woman."
+- Pierre Curie | Thomas Edison | Galileo | Alan Turing | Louis Pasteur | Alexander Fleming | Dr Karl | Karl Kruszelnicki | Neil deGrasse Tyson | Bill Nye | Brian Cox | David Attenborough | Carl Sagan — "A great scientist, but not a woman."

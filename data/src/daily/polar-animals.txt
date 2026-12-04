@@ -4,8 +4,8 @@ category: nature
 flavor: Life at the ends of the Earth, under ice and long night. The deep's coldest neighbours.
 rules: Any animal that lives in the Arctic or the Antarctic, on land, ice or sea, by its common name.
 ---
-1 Polar bear | Polar bears | Ice bear | White bear | Nanook | Nanuq
-1 Penguin | Penguins | Emperor penguin | Adélie penguin | Adelie penguin | King penguin | Chinstrap penguin | Gentoo penguin | Pengiun | Pengwin | Macaroni penguin | Rockhopper penguin | Royal penguin | Southern rockhopper penguins | Gentoo | Chinstrap | Adelie | Emperor
+1 Polar bear | Polar bears | Ice bear | White bear | Nanook | Nanuq | Arctic bear | Snow bear
+1 Penguin | Penguins | Emperor penguin | Adélie penguin | Adelie penguin | King penguin | Chinstrap penguin | Gentoo penguin | Pengiun | Pengwin | Macaroni penguin | Rockhopper penguin | Royal penguin | Southern rockhopper penguins | Gentoo | Chinstrap | Adelie | Emperor | Snares penguin | Erect-crested penguin | Yellow-eyed penguin | Hoiho | Fiordland penguin | Tawaki | Northern rockhopper penguin | Magellanic penguin
 1 Seal | Seals | Seal pup | Baby seal | Leopard seal | Harp seal | Weddell seal | Ringed seal | Bearded seal | Crabeater seal | Elephant seal | Southern elephant seal | Northern elephant seal | Ross seal | Grey seal | Harbour seal | Harbor seal | Common seal
 1 Walrus | Walruses | Walrusses | Pacific walrus | Atlantic walrus
 1 Arctic fox | Polar fox | White fox | Arctic foxes | Snow fox | Blue fox
@@ -30,7 +30,7 @@ rules: Any animal that lives in the Arctic or the Antarctic, on land, ice or sea
 2 Puffin | Atlantic puffin | Horned puffin | Tufted puffin
 2 Snow goose | Snow geese | Brent goose | Barnacle goose
 2 Ptarmigan | Rock ptarmigan | Willow ptarmigan
-2 Skua | South polar skua | Great skua | Jaeger | Pomarine skua
+2 Skua | South polar skua | Great skua | Jaeger | Pomarine skua | Arctic skua | Long-tailed skua | Parasitic jaeger | Long-tailed jaeger | Brown skua
 2 Petrel | Snow petrel | Giant petrel | Storm petrel | Wilson's storm petrel | Cape petrel | Fulmar | Northern fulmar | Southern fulmar | Prion | Southern giant petrel | Northern giant petrel
 2 Greenland shark | Sleeper shark
 2 Arctic char | Arctic charr
@@ -44,7 +44,7 @@ rules: Any animal that lives in the Arctic or the Antarctic, on land, ice or sea
 3 Sea butterfly | Sea angel | Pteropod | Clione
 3 Colossal squid
 3 Sea star | Starfish
-3 Arctic ground squirrel | Siksik
+3 Arctic ground squirrel | Siksik | Arctic squirrel
 3 Dall sheep
 3 Moose | Elk | Meese
 3 Gyrfalcon
@@ -63,8 +63,17 @@ rules: Any animal that lives in the Arctic or the Antarctic, on land, ice or sea
 3 Arctic jellyfish | Lion's mane jellyfish
 6 Belgica antarctica | Antarctic midge :: A wingless midge, the largest animal that lives only on land in Antarctica, at about 6 mm long. It can survive being frozen solid.
 x Animal | Bird | Fish | Whale | Mammal :: Which animal? The deep wants a name.
-x Mammoth | Woolly mammoth | Sabre-tooth tiger | Yeti :: Long gone, or never was. Not a polar animal today.
+x Mammoth | Woolly mammoth | Sabre-tooth tiger | Yeti | Steller's sea cow | Sea cow | Great auk :: Long gone, or never was. Not a polar animal today.
 # Widened 29 Nov 2026
 2+ Sea otter | Collared lemming | Brown lemming | Norway lemming | Vole / Tundra vole | Arctic shrew | Pika / Collared pika | Marmot / Alaska marmot | Red fox | Svalbard reindeer | Peary caribou | Arctic loon / Loon / Great northern diver / Red-throated loon | Sandhill crane | Tundra swan / Whistling swan / Bewick's swan | Whooper swan | Long-tailed duck / Oldsquaw | Harlequin duck | Brant | Emperor goose | Red phalarope / Phalarope | Sandpiper / Purple sandpiper | Knot / Red knot | Dunlin | Golden plover | Turnstone / Ruddy turnstone | Lapland longspur | Redpoll / Arctic redpoll / Hoary redpoll | Glaucous gull | Ross's gull | Sabine's gull | Kittiwake / Black-legged kittiwake | Herring gull | Kelp gull | Arctic gull | Rough-legged hawk / Rough-legged buzzard | Peregrine falcon | White-tailed eagle / Sea eagle | South Georgia pipit | Sooty albatross | Pintado petrel | Blue petrel | Diving petrel | Shearwater / Sooty shearwater | Brunnich's guillemot | Atlantic cod | Capelin | Arctic grayling | Halibut / Greenland halibut / Atlantic halibut | Lumpsucker / Lumpfish | Sculpin | Snailfish | Eelpout | Antarctic silverfish | Dragonfish / Antarctic dragonfish | Plunderfish | Notothenioid | Mackerel icefish | Arctic skate | Grey whale / Gray whale | Fin whale | Sei whale | Sperm whale | Southern right whale / Right whale | North Atlantic right whale | Pilot whale | Dolphin / White-beaked dolphin / Commerson's dolphin | Harbour porpoise / Porpoise / Dall's porpoise | Arnoux's beaked whale / Beaked whale | Copepod / Copepods / Calanus | Amphipod / Amphipods | Isopod / Giant isopod / Antarctic isopod | Sea anemone | Sea cucumber / Sea pig | Sea urchin | Brittle star | Nemertean worm / Ribbon worm / Giant ribbon worm | Polychaete | Glass sponge / Sponge | Soft coral | Feather star | Nudibranch | Antarctic scallop | Limpet / Antarctic limpet | Octopus / Antarctic octopus | Glacier squid | Hooked squid | Moon jellyfish | Comb jelly / Ctenophore | Salp / Salps | Snow flea | Arctic fritillary / Butterfly | Mite / Antarctic mite | Nematode | Rotifer | Snow scorpionfly | Ice crawler | Glacier flea | Wingless midge | Siberian husky / Husky / Sled dog / Huskies | Samoyed | Malamute / Alaskan malamute | Greenland dog | Inuit dog | Arctic horse / Yakutian horse
 # Widened 29 Nov 2026
 3+ Arctic mosquito / Mosquito / Mosquitoes | Grizzly bear / Brown bear / Grizzly | Arctic bumblebee / Bumblebee | Blackfly / Black fly
+# Widened 4 Dec 2026 (N37)
+4+ Antarctic prion | Antarctic petrel | Kerguelen petrel | White-chinned petrel | Arctic warbler | Bluethroat | Northern wheatear / Wheatear | Crystal krill / Ice krill | Antarctic minke whale | Southern bottlenose whale | Pygmy right whale | Spectacled porpoise | Arctic lamprey | Antarctic sea star | Antarctic sea urchin | Antarctic cod | Antarctic jellyfish | Stygiomedusa / Giant phantom jelly
+4+~ Humboldt penguin | African penguin | Galapagos penguin | Little penguin / Fairy penguin / Little blue penguin :: A penguin of warmer shores, nowhere near the ice. The deep lets the family in.
+4+~ Lynx / Canada lynx / Eurasian lynx | Snowshoe hare | Sable | Pine marten / Marten | Mink | Wood bison / Bison :: More forest than tundra, but it wanders north. The deep allows it.
+4+~ Shoggoth / Shoggoths | Elder Thing / Elder Things / Old Ones :: Lovecraft's Antarctic horrors, asleep beneath the Mountains of Madness. The deep knows them well.
+4+~ Pingu / Penguins of Madagascar / Skipper / Feathers McGraw / Kowalski | Mumble / Happy Feet | Iorek Byrnison / Armoured bear / Armored bear / Panserbjørn | Rudolph / Rudolph the Red-Nosed Reindeer | Tauntaun | Wampa :: A creature of fiction's cold ends. The deep allows it.
+x Snow leopard | Snow monkey | Japanese macaque | Yak :: Cold, but high in the mountains, not at the poles.
+x Lichen | Antarctic hair grass | Pearlwort | Snow algae | Algae :: A polar plant or alga, not an animal.
+4+ Antarctic tern | South Georgia shag | South Georgia pintail | Northern bottlenose whale | Sub-Antarctic fur seal | Snow sheep | Wolffish / Atlantic wolffish / Spotted wolffish | Greenland cod | Arctic flounder | Notothen / Emerald rockcod | Arctic krill | Wolf spider / Arctic wolf spider

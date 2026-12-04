@@ -6,18 +6,18 @@ Rules: Any company best known for computers, software, phones, chips, the intern
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (493 answers)
+## Accepted now (746 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Apple — Apple Inc | Apple Computer | Apple Computers | Apple Computer Inc | Apple Corp | Aple
-- Google — Alphabet | Google LLC | Googel | Gogle | Alphabet Inc | Google Inc
-- Microsoft — MS | MSFT | Microsoft Corporation | Micosoft | Mircosoft | Microsft
-- Amazon — Amazon Web Services | AWS | Amazon.com | Amazon Inc
-- Meta — Facebook | Meta Platforms | FB | Facebook Inc | Meta Inc | Facebook Meta
-- Samsung — Samsung Electronics | Samsung Group
+- Apple — Apple Inc | Apple Computer | Apple Computers | Apple Computer Inc | Apple Corp | Aple | iPhone | iPad | iPod | Macintosh | iTunes | Siri | Mac | MacBook | Apple Watch
+- Google — Alphabet | Google LLC | Googel | Gogle | Alphabet Inc | Google Inc | Android | Gmail | Google Chrome | Google Maps | Google Pixel | YouTube Music | Chrome | Pixel | Gemini | Google Gemini
+- Microsoft — MS | MSFT | Microsoft Corporation | Micosoft | Mircosoft | Microsft | Windows | Xbox | Bing | MSN | Outlook | Microsoft Office | Excel | Copilot | Microsoft Word | Word | Office | Microsoft Teams
+- Amazon — Amazon Web Services | AWS | Amazon.com | Amazon Inc | Kindle | Alexa | Amazon Echo | Prime Video | Amazon Prime | Echo
+- Meta — Facebook | Meta Platforms | FB | Facebook Inc | Meta Inc | Facebook Meta | Messenger | Threads | Llama
+- Samsung — Samsung Electronics | Samsung Group | Samsung Galaxy | Galaxy
 - Tesla — Tesla Inc | Tesla Motors
 
 ### Tier 2: common (200)
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - IBM — International Business Machines | Big Blue
 - Intel — Intel Corporation | Intel Corp
 - Nvidia — Invidia | Nvidea | Nvidia Corporation
-- Sony — Sony Corporation | Sony Group
+- Sony — Sony Corporation | Sony Group | PlayStation | Walkman
 - Netflix
 - Atlassian
 - Canva
@@ -37,16 +37,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anthropic — Claude
 - Huawei — Hauwei | Huawai | Hwawei
 - Xiaomi — Xiomi | Xaomi
-- Lenovo — Lenova
+- Lenovo — Lenova | ThinkPad
 - Uber — Uber Technologies
 - Airbnb — Air B&B
 - Spotify — Spotify Technology
-- Adobe — Adobe Systems | Adobe Inc
+- Adobe — Adobe Systems | Adobe Inc | Photoshop
 - Cisco — Cisco Systems | Cisco Inc
 - AMD — Advanced Micro Devices
-- Nintendo
-- Tencent
-- Alibaba — Alibaba Group
+- Nintendo — Nintendo Switch | Game Boy | Wii | Switch
+- Tencent — WeChat
+- Alibaba — Alibaba Group | Taobao | Tmall | AliExpress
 - ByteDance — TikTok
 - Olympus
 - Epson
@@ -204,7 +204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bethesda
 - CD Projekt
 - Unity Technologies
-- Niantic
+- Niantic — Pokémon Go
 - Zynga
 - Rovio Entertainment
 - Quora
@@ -280,7 +280,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Signal
 - Twitch
 - Roblox
-- Epic Games
+- Epic Games — Fortnite
 - Valve
 - Steam
 - Electronic Arts — EA
@@ -288,7 +288,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blizzard
 - Ubisoft
 - Rockstar — Take-Two
-- Mojang
+- Mojang — Minecraft
 - Afterpay
 - Xero
 - WiseTech — WiseTech Global
@@ -406,9 +406,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Booking.com
 - Zalando
 - Delivery Hero
-- Rovio
+- Rovio — Angry Birds
 - Supercell
-- King — King Digital
+- King — King Digital | Candy Crush
 - Arm Cambridge
 - Raspberry Pi
 - Dyson
@@ -453,7 +453,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cohere
 - Stability AI
 - Midjourney
-- xAI
+- xAI — Grok
 - Perplexity
 - Inflection
 - Scale AI
@@ -485,7 +485,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catch — Catch.com.au
 - Temple & Webster
 
-### Tier 4: obscure (25)
+### Tier 4: obscure (278)
 
 - Burroughs
 - Sperry — Sperry Rand
@@ -512,14 +512,269 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thinking Machines
 - Xerox PARC
 - Shockley Semiconductor
+- SpaceX — Starlink
+- Neuralink
+- Waymo
+- Cruise
+- Rivian
+- Lucid — Lucid Motors
+- NIO
+- Rocket Lab
+- Blue Origin
+- Anduril
+- Cursor — Anysphere
+- Replit
+- Vercel
+- Supabase
+- Netlify
+- Heroku
+- Linear
+- Retool
+- Plaid
+- Brex
+- Ramp
+- Rippling
+- Gusto
+- Deel
+- Toast
+- Datadog
+- MongoDB
+- Elastic
+- Confluent
+- HashiCorp
+- JetBrains
+- Docker
+- Canonical
+- SUSE
+- DocuSign
+- Box
+- Splunk
+- Nutanix
+- Pure Storage
+- Zendesk
+- Wayfair
+- Chewy
+- Carvana
+- Opendoor
+- Redfin
+- Nextdoor
+- Grubhub
+- Postmates
+- Bird
+- Lime
+- Aurora
+- Nuro
+- Adept
+- Pika
+- Suno
+- ElevenLabs
+- Jasper
+- DeepSeek
+- Moonshot AI — Kimi
+- Zhipu
+- MiniMax
+- iFlytek
+- SenseTime
+- Megvii
+- Hikvision
+- Dahua
+- CATL
+- Kuaishou
+- Bilibili
+- Weibo — Sina
+- Sohu
+- Trip.com — Ctrip
+- Didi — Didi Chuxing
+- Xiaohongshu — RedNote
+- Shein
+- Temu
+- Haier
+- Hisense
+- TCL
+- Midea
+- Meizu
+- Roku
+- Arlo
+- Anker
+- Belkin
+- Netgear
+- TP-Link
+- Ubiquiti
+- D-Link
+- Linksys
+- Vizio
+- JVC — JVC Kenwood
+- Pioneer
+- Onkyo
+- Denon
+- Marantz
+- Bang & Olufsen — B&O
+- Sennheiser
+- Shure
+- Jabra
+- Plantronics — Poly
+- Harman
+- JBL
+- Skullcandy
+- Pebble
+- Jawbone
+- Oura
+- Whoop
+- Withings
+- Wahoo
+- Strava
+- Zwift
+- Calm
+- Headspace
+- Noom
+- 23andMe
+- Illumina
+- Ask Jeeves — Ask.com
+- Lycos
+- Excite
+- AltaVista
+- Infoseek
+- GeoCities
+- Hotmail
+- ICQ
+- CompuServe
+- Prodigy
+- EarthLink
+- Digg
+- StumbleUpon
+- Foursquare
+- Clubhouse
+- BeReal
+- Periscope
+- Yik Yak
+- Vimeo
+- Dailymotion
+- Imgur
+- Pandora
+- Tidal
+- SoundCloud
+- Hulu
+- Kioxia
+- Murata
+- TDK
+- Keyence
+- Nidec
+- Omron
+- Advantest
+- DeNA
+- GREE
+- Mixi
+- Cygames
+- SNK
+- Taito
+- Hudson Soft
+- Namco
+- SK Telecom
+- KT
+- Nexon
+- Netmarble
+- Smilegate
+- Pearl Abyss
+- Quanta
+- Pegatron
+- Wistron
+- Compal
+- UMC
+- Realtek
+- Zoho
+- Freshworks
+- Byju's
+- Razorpay
+- PhonePe
+- Meesho
+- Nykaa
+- Dream11
+- Unacademy
+- InMobi
+- MakeMyTrip
+- Info Edge — Naukri
+- LTIMindtree — Mindtree
+- Cognizant
+- Accenture
+- Capgemini
+- Atos
+- DXC — DXC Technology
+- Kyndryl
+- Unisys
+- NCR
+- Diebold — Diebold Nixdorf
+- Lexmark
+- Zenith
+- RCA
+- Magnavox
+- Bolt
+- Wolt
+- Glovo
+- Just Eat — Just Eat Takeaway
+- Vinted
+- Criteo
+- Deezer
+- BlaBlaCar
+- Doctolib
+- Aleph Alpha
+- DeepL
+- Celonis
+- TeamViewer
+- Personio
+- Trade Republic
+- Wirecard
+- Qwant
+- Ecosia
+- Proton — ProtonMail
+- Nordic Semiconductor
+- u-blox
+- Telenor
+- Telia
+- Skyscanner
+- Inmos
+- Improbable
+- Wayve
+- Synthesia
+- Starling — Starling Bank
+- Checkout.com
+- GoCardless
+- TrueLayer
+- Mollie
+- Airtasker
+- Buildkite
+- Deputy
+- Go1
+- Zeller
+- hipages
+- Menulog
+- Leonardo.ai
+- Q-CTRL
+- PsiQuantum
+- Silicon Quantum Computing
+- Diraq
+- Fleet Space
+- Gilmour Space
+- Quantium
+- Harvey Norman
+- The Good Guys
+- Bing Lee
+- Trade Me
+- Weta — Weta FX | Weta Digital | Weta Workshop
+- Pushpay
+- Vend
+- Orion Health
+- Halter
+- Pixar
 
 ### Tier 6: rare jackpots (2)
 
 - Hewlett-Packard garage — HP Garage | Addison Avenue garage
 - Tabulating Machine Company — Computing-Tabulating-Recording Company | CTR
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Tech | Technology | Tech company | Big Tech | Startup | Silicon Valley | Computer | Phone | Internet | App | Software | AI | Robot | Social media — "Which company? The deep wants a name on the server farm."
+- Elon Musk | Bill Gates | Steve Jobs | Mark Zuckerberg | Jeff Bezos | Tim Cook | Sundar Pichai | Sam Altman | Jensen Huang | Satya Nadella | Larry Page | Sergey Brin | Steve Wozniak — "A tech titan, but the deep wants the company."
+- Disney | Coca-Cola | Toyota | Ford | McDonald's | Walmart — "A giant, but not a tech company."

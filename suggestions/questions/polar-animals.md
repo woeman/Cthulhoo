@@ -6,14 +6,14 @@ Rules: Any animal that lives in the Arctic or the Antarctic, on land, ice or sea
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (166 answers)
+## Accepted now (214 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Polar bear — Polar bears | Ice bear | White bear | Nanook | Nanuq
-- Penguin — Penguins | Emperor penguin | Adélie penguin | King penguin | Chinstrap penguin | Gentoo penguin | Pengiun | Pengwin | Macaroni penguin | Rockhopper penguin | Royal penguin | Southern rockhopper penguins | Gentoo | Chinstrap | Adelie | Emperor
+- Polar bear — Polar bears | Ice bear | White bear | Nanook | Nanuq | Arctic bear | Snow bear
+- Penguin — Penguins | Emperor penguin | Adélie penguin | King penguin | Chinstrap penguin | Gentoo penguin | Pengiun | Pengwin | Macaroni penguin | Rockhopper penguin | Royal penguin | Southern rockhopper penguins | Gentoo | Chinstrap | Adelie | Emperor | Snares penguin | Erect-crested penguin | Yellow-eyed penguin | Hoiho | Fiordland penguin | Tawaki | Northern rockhopper penguin | Magellanic penguin
 - Seal — Seals | Seal pup | Baby seal | Leopard seal | Harp seal | Weddell seal | Ringed seal | Bearded seal | Crabeater seal | Elephant seal | Southern elephant seal | Northern elephant seal | Ross seal | Grey seal | Harbour seal | Harbor seal | Common seal
 - Walrus — Walruses | Walrusses | Pacific walrus | Atlantic walrus
 - Arctic fox — Polar fox | White fox | Arctic foxes | Snow fox | Blue fox
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puffin — Atlantic puffin | Horned puffin | Tufted puffin
 - Snow goose — Snow geese | Brent goose | Barnacle goose
 - Ptarmigan — Rock ptarmigan | Willow ptarmigan
-- Skua — South polar skua | Great skua | Jaeger | Pomarine skua
+- Skua — South polar skua | Great skua | Jaeger | Pomarine skua | Arctic skua | Long-tailed skua | Parasitic jaeger | Long-tailed jaeger | Brown skua
 - Petrel — Snow petrel | Giant petrel | Storm petrel | Wilson's storm petrel | Cape petrel | Fulmar | Northern fulmar | Southern fulmar | Prion | Southern giant petrel | Northern giant petrel
 - Greenland shark — Sleeper shark
 - Arctic char — Arctic charr
@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea butterfly — Sea angel | Pteropod | Clione
 - Colossal squid
 - Sea star — Starfish
-- Arctic ground squirrel — Siksik
+- Arctic ground squirrel — Siksik | Arctic squirrel
 - Dall sheep
 - Moose — Elk | Meese
 - Gyrfalcon
@@ -184,13 +184,66 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arctic bumblebee — Bumblebee
 - Blackfly
 
+### Tier 4: obscure (48)
+
+- Antarctic prion
+- Antarctic petrel
+- Kerguelen petrel
+- White-chinned petrel
+- Arctic warbler
+- Bluethroat
+- Northern wheatear — Wheatear
+- Crystal krill — Ice krill
+- Antarctic minke whale
+- Southern bottlenose whale
+- Pygmy right whale
+- Spectacled porpoise
+- Arctic lamprey
+- Antarctic sea star
+- Antarctic sea urchin
+- Antarctic cod
+- Antarctic jellyfish
+- Stygiomedusa — Giant phantom jelly
+- Humboldt penguin
+- African penguin
+- Galapagos penguin
+- Little penguin — Fairy penguin | Little blue penguin
+- Lynx — Canada lynx | Eurasian lynx
+- Snowshoe hare
+- Sable
+- Pine marten — Marten
+- Mink
+- Wood bison — Bison
+- Shoggoth — Shoggoths
+- Elder Thing — Elder Things | Old Ones
+- Pingu — Penguins of Madagascar | Skipper | Feathers McGraw | Kowalski
+- Mumble — Happy Feet
+- Iorek Byrnison — Armoured bear | Armored bear | Panserbjørn
+- Rudolph — Rudolph the Red-Nosed Reindeer
+- Tauntaun
+- Wampa
+- Antarctic tern
+- South Georgia shag
+- South Georgia pintail
+- Northern bottlenose whale
+- Sub-Antarctic fur seal
+- Snow sheep
+- Wolffish — Atlantic wolffish | Spotted wolffish
+- Greenland cod
+- Arctic flounder
+- Notothen — Emerald rockcod
+- Arctic krill
+- Wolf spider — Arctic wolf spider
+
 ### Tier 6: rare jackpots (1)
 
 - Belgica antarctica — Antarctic midge
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Animal | Bird | Fish | Whale | Mammal — "Which animal? The deep wants a name."
-- Mammoth | Woolly mammoth | Sabre-tooth tiger | Yeti — "Long gone, or never was. Not a polar animal today."
+- Mammoth | Woolly mammoth | Sabre-tooth tiger | Yeti | Steller's sea cow | Sea cow | Great auk — "Long gone, or never was. Not a polar animal today."
+- Snow leopard | Snow monkey | Japanese macaque | Yak — "Cold, but high in the mountains, not at the poles."
+- Lichen | Antarctic hair grass | Pearlwort | Snow algae | Algae — "A polar plant or alga, not an animal."
