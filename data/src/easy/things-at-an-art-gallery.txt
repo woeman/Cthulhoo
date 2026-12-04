@@ -1,0 +1,50 @@
+id: things-at-an-art-gallery
+text: Name something you might see at an art gallery.
+category: culture
+flavor: A painting of a calm sea hangs in a quiet room. Look long enough and the waves move.
+rules: Anything you would see, do or find in an art gallery or art museum, from the art itself to the people and things around it.
+---
+1 Paintings | Painting | Pictures | Picture | Artwork | Artworks | Art | Pantings | Paintng
+1 Sculptures | Sculpture | Statue | Statues | Bust | Busts | Carving | Carvings | Sculpter | Sculptures in stone
+1 Frames | Frame | Picture frame | Picture frames | Gold frames
+1 Portraits | Portrait | Self-portrait | Self portrait | Faces
+1 Landscapes | Landscape | Seascapes | Seascape | Still life | Still lifes
+1 Artists | Artist | Painter | Painters | Sculptor | Sculptors
+1 Visitors | People | Tourists | School groups | Crowds | Students | Kids
+1 Guards | Guard | Security guard | Security | Attendants | Gallery attendant
+1 Tour guide | Guide | Guided tour | Tour | Tours | Docent | Audio guide | Audio tour | Headphones
+1 Gift shop | Shop | Souvenirs | Postcards | Posters | Art books
+2 Photographs | Photography | Photos | Photo | Camera | No photos sign | No flash sign
+2 Drawings | Drawing | Sketches | Sketch | Charcoal drawings | Pencil drawings
+2 Prints | Print | Etchings | Lithographs | Screen prints
+2 Plaques | Plaque | Labels | Label | Name cards | Captions | Information panels | Wall text
+2 Benches | Bench | Seats | Seating
+2 White walls | Walls | Rooms | Galleries | Halls | Exhibition rooms
+2 Lights | Spotlights | Lighting | Skylights
+2 Rope | Ropes | Barriers | Velvet rope | Do not touch | Do not touch signs | Glass cases | Display cases
+2 Exhibitions | Exhibition | Exhibit | Exhibits | Installation | Installations | Collection
+2 Modern art | Abstract art | Contemporary art | Pop art | Impressionism | Ancient art
+2 Mona Lisa | Starry Night | Sunflowers | The Scream | Blue Poles | Famous paintings
+2 Canvas | Canvases | Oil paint | Paint | Brushstrokes | Watercolours | Acrylics
+2 Map | Gallery map | Floor plan | Brochure | Catalogue | Program
+2 Café | Cafe | Coffee | Restaurant | Lunch
+2 Cloakroom | Lockers | Bag check | Toilets | Lifts | Stairs | Steps
+2 Tickets | Ticket | Ticket desk | Entry | Admission | Information desk | Front desk
+2 Students sketching | Sketchbooks | Sketchbook | Easel | Easels
+2 Video art | Screens | Projections | Light installation | Sound art
+2 Pottery | Ceramics | Vases | Vase | Bowls
+2 Tapestries | Tapestry | Textiles | Quilts | Weaving
+2 Aboriginal art | Dot paintings | Dot painting | Bark paintings | Indigenous art
+2 Masks | Jewellery | Gold | Ancient objects | Artefacts | Artifacts
+2 Glass art | Stained glass | Mosaics | Mosaic | Murals | Mural
+2 Curator | Curators | Conservator | Restorer | Gallery staff | Volunteers
+2 Quiet | Silence | Whispering | Echoes | Footsteps
+2 Openings | Opening night | Wine | Canapés | Art critics | Critic
+3 Archibald Prize | The Archibald | Archibald portraits
+3 Triptych | Diptych | Fresco | Frescoes
+3 Pedestal | Plinth | Plinths
+3 Thermometer | Humidity control | Climate control
+3 Price list | Sold sticker
+3 Gilt | Gold leaf
+6 Red dot | Red dots | Red dot sticker :: In commercial galleries a small red sticker beside a work means it has been sold, which is why artists dream of a show full of red dots.
+x Animals in cages | Rides | Roller coaster | Books to borrow :: That's another kind of place. What's in the gallery?

@@ -1,0 +1,56 @@
+id: pacific-countries
+text: Name a country with a coastline on the Pacific Ocean.
+category: geography
+flavor: The Pacific is the biggest, deepest thing on Earth. Its trenches go down further than Everest goes up.
+rules: Any country with a coast on the Pacific Ocean or one of its seas, such as the Coral, Tasman, Philippine, South China, East China or Japan seas.
+---
+1 Australia | Aussie | Straya | Austrailia | Oz
+1 New Zealand | NZ | Aotearoa | New Zeland | Newzealand
+1 Japan | Nippon | Japaan
+1 United States | USA | US | America | United States of America
+1 Canada | Kanada
+1 Chile | Chilie | Chilli
+1 Peru | Peroo
+1 Fiji | Fijji
+1 Mexico | México
+1 China | Chyna | PRC
+2 Philippines | Phillipines | Philipines
+2 Papua New Guinea | PNG | Papua New Ginea
+2 Indonesia | Indonisia
+2 South Korea | Korea | ROK
+2 North Korea | DPRK
+2 Russia | Rusia
+2 Vietnam | Viet Nam | Vietnaam
+2 Malaysia | Malasia
+2 Thailand | Tailand
+2 Cambodia | Kambodia
+2 Taiwan | Chinese Taipei | Formosa
+2 Ecuador | Equador
+2 Colombia | Columbia
+2 Panama
+2 Costa Rica
+2 Nicaragua
+2 El Salvador | Salvador
+2 Guatemala | Guatamala
+2 Honduras
+2 Samoa | Western Samoa
+2 Tonga
+2 Vanuatu | Vanatu
+2 Solomon Islands | Solomons
+3 Brunei | Brunei Darussalam
+3 Singapore | Singapor
+3 Kiribati | Kirribati
+3 Tuvalu | Tuvallu
+3 Nauru | Naoru
+3 Marshall Islands | Marshalls
+3 Micronesia | Federated States of Micronesia | FSM
+3 Palau | Belau
+3 Cook Islands
+3~ East Timor | Timor-Leste :: Its seas sit on the blurry line between the Pacific and Indian oceans. The deep gives it the benefit of the doubt.
+4~ French Polynesia | Tahiti | New Caledonia | Guam | American Samoa | Northern Mariana Islands | Pitcairn Islands | Pitcairn | Tokelau | Hawaii :: A territory or state rather than a country of its own, but deep in the Pacific. The deep allows it.
+4~ Hong Kong | Macau | Macao :: Part of China rather than a country of its own, but on the South China Sea. The deep allows it.
+6 Niue :: One of the biggest coral islands on Earth, nicknamed the Rock of Polynesia, and home to fewer than two thousand people.
+x Argentina | Brazil | Uruguay | Venezuela | South Africa :: That country faces the Atlantic, not the Pacific.
+x India | Sri Lanka | Bangladesh | Myanmar | Burma | Maldives :: That coast faces the Indian Ocean.
+x Bolivia | Paraguay | Laos | Mongolia | Nepal :: Landlocked, with no coast at all.
+x Country | Pacific | Ocean | Island :: The deep wants a country by name.

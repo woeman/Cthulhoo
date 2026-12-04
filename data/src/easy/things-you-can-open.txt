@@ -1,0 +1,70 @@
+id: things-you-can-open
+text: Name something you can open.
+category: misc
+flavor: A heavy hatch on the seabed, rusted shut for centuries. Something on the other side is knocking politely.
+rules: Any everyday thing that can be opened, from doors and boxes to packets, bottles and books.
+---
+1 Door | Doors | Front door | Back door | Car door | Dor
+1 Window | Windows | Windo | Windoe
+1 Box | Boxes | Cardboard box | Lunchbox | Lunch box | Box of chocolates
+1 Present | Presents | Gift | Gifts | Christmas present | Birthday present | Presant
+1 Book | Books | Bok
+1 Jar | Jars | Jam jar | Pickle jar | Jarr
+1 Bottle | Bottles | Water bottle | Drink bottle | Bottle of soft drink | Botle
+1 Can | Cans | Tin | Tins | Tin can | Can of soft drink | Soft drink can
+1 Gate | Gates | Garden gate | Front gate
+1 Fridge | Refrigerator | Freezer | Fridge door | Frige
+1 Eyes | Eye | Your eyes
+1 Mouth | Your mouth | Mouf
+1 Bag | Bags | Packet | Packets | Chip packet | Packet of chips | Bag of chips | Lolly bag | Chip bag
+1 Envelope | Envelopes | Letter | Letters | Mail | Envelop
+2 Drawer | Drawers | Draw | Draws
+2+ Cupboard / Cupboards / Cabinet | Pantry | Wardrobe / Closet
+2 Lid | Lids | Container | Tupperware | Plastic container
+2+ Oven | Microwave | Dishwasher | Washing machine
+2+ Suitcase / Suitcases / Luggage | Backpack / Schoolbag / School bag | Handbag / Purse
+2 Wallet | Wallets
+2 Umbrella | Umbrellas | Brolly
+2 Laptop | Computer | Laptop lid
+2+ Car boot / Boot / Trunk | Bonnet / Hood
+2 Curtains | Curtain | Blinds | Blind
+2 Tap | Taps | Faucet
+2+ Lock / Locks / Padlock | Safe / Vault
+2+ Treasure chest / Chest | Toy box / Toybox
+2 Mailbox | Letterbox | Letter box | Post box
+2+ Tent / Tent flap | Zip / Zipper
+2~ Shop | Store | Business | Restaurant | Café | Cafe :: You open a shop for the day rather than like a lid, but that counts.
+2+ App / Apps / Program | File / Files / Document / Folder | Email / Emails | Website / Tab / Browser
+2+ Coconut / Coconuts | Oyster / Oysters | Clam / Clams | Walnut / Nut / Pistachio / Peanut | Pea pod
+2+ Egg / Eggs | Easter egg / Chocolate egg / Kinder Surprise
+2+ Banana / Bananas | Orange | Pomegranate
+2 Milk carton | Carton | Juice box | Juice carton
+2 Parachute
+2 Flower | Flowers | Bud
+2 Shell | Shells | Seashell | Mussel
+2+ Garage / Garage door | Shed / Shed door
+2 Bin | Rubbish bin | Wheelie bin | Bin lid
+2 Card | Birthday card | Christmas card | Gift card
+2 Toilet lid | Toilet seat
+2 Sunroof | Car window
+2+ Hatch / Trapdoor / Trap door / Manhole | Porthole
+2 Doll house | Dollhouse
+2 Pencil case | Pencil cases
+2+ Locket | Jewellery box / Jewelry box | Music box
+2 Fan | Folding fan | Hand fan
+2+ Gift bag / Party bag | Show bag
+2 Mail parcel | Parcel | Package | Parcels
+3~ Conversation | Discussion | Debate | Meeting :: You open those with words rather than hands, but fair enough.
+3 Exhibition | Exhibit | Gallery
+3~ Show | Play | Concert | Season :: Shows open on opening night, so we will count it.
+3+ Floodgates / Floodgate | Lock gates / Canal lock
+3 Drawbridge | Bascule bridge | Bridge
+3 Advent calendar | Advent calendar door | Advent window
+3 Christmas cracker | Bonbon | Bon bon | Cracker
+3 Fortune cookie | Fortune cookies
+3 Piñata | Pinata
+3 Time capsule
+3 Matryoshka | Nesting dolls | Russian dolls | Babushka dolls
+6 Pandora's box :: In Greek myth, Pandora opened a jar (not a box) and let out all the troubles of the world; only hope was left inside. The box mistake came from a 1500s translation.
+x Wall | Floor | Brick :: Solid all the way through. Nothing to open there.
+x Close | Shut :: That is the opposite.

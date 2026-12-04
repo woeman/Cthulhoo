@@ -1,0 +1,99 @@
+id: new-york-landmarks
+text: Name a famous landmark or sight in New York City.
+category: geography
+flavor: The city that never sleeps has a harbour that never stops moving. Something old swims under the ferries.
+rules: Any famous building, monument, museum, park, street, bridge, district or sight in New York City's five boroughs.
+---
+1 Statue of Liberty | Lady Liberty | Liberty Island | Statue of Libety | Statue of Libertie
+1 Empire State Building | Empire State | Empire State Bulding | Empire States Building
+1 Times Square | Time Square | Times Sqaure | Times Squre
+1 Central Park | Centeral Park | Central Parc
+1 Brooklyn Bridge | Brooklin Bridge | Brookyln Bridge
+1 Chrysler Building | Chrystler Building | Crysler Building
+1 Rockefeller Center | Rockefeller Centre | Rockefeller Plaza | Top of the Rock | 30 Rock | Rockerfeller Center | Rockafeller Center
+1 One World Trade Center | Freedom Tower | World Trade Center | WTC | One World Trade | One World Trade Centre
+1 Broadway | Broadway theatres | Theater District | Theatre District | Broadwey
+2 Wall Street | Wallstreet | New York Stock Exchange | NYSE | Stock Exchange
+2 Fifth Avenue | 5th Avenue | Fifth Ave | 5th Ave
+2 Grand Central Terminal | Grand Central | Grand Central Station
+2 Metropolitan Museum of Art | The Met | Met Museum | Metropolitan Museum | Met Gala steps
+2 MoMA | Museum of Modern Art | Moma
+2 Guggenheim | Guggenheim Museum | Solomon R. Guggenheim Museum | Guggenhiem
+2 American Museum of Natural History | Natural History Museum | Museum of Natural History | AMNH
+2 Ellis Island | Ellis Island Immigration Museum
+2 9/11 Memorial | National September 11 Memorial | September 11 Memorial | 911 Memorial | Ground Zero
+2 Flatiron Building | Flatiron | Flat Iron Building
+2 High Line | The High Line | Highline
+2 Madison Square Garden | MSG | Madison Square Gardens
+2 Yankee Stadium | Yankees Stadium
+2 Coney Island | Luna Park | Cyclone roller coaster | Coney Island Cyclone | Nathan's Famous
+2 Chinatown | China Town
+2 Little Italy
+2 Harlem | Apollo Theater | Apollo Theatre
+2 Carnegie Hall | Carnegie
+2 Lincoln Center | Lincoln Centre | Metropolitan Opera | The Met Opera
+2 Radio City Music Hall | Radio City | Rockettes
+2 St Patrick's Cathedral | Saint Patrick's Cathedral | St Patricks Cathedral
+2 New York Public Library | NYPL | Public Library | Patience and Fortitude | Library lions
+2 United Nations | UN Headquarters | United Nations Headquarters | UN Building | UN
+2 Charging Bull | Wall Street Bull | The Bull | Bull statue | Fearless Girl
+2 Staten Island Ferry | Staten Island
+2+ Brooklyn | Queens | The Bronx / Bronx | Manhattan
+2 Macy's | Macys | Macy's Herald Square | Herald Square
+2 Washington Square Park | Washington Square Arch | Washington Square
+2 Greenwich Village | The Village | West Village | Greenwich Villiage
+2+ SoHo / Soho | Tribeca / TriBeCa | Nolita
+3 Manhattan Bridge | Williamsburg Bridge | Queensboro Bridge | 59th Street Bridge
+3 George Washington Bridge | GW Bridge | GWB
+3 Verrazzano-Narrows Bridge | Verrazzano Bridge | Verrazano Bridge | Verrazano-Narrows
+3 Hudson Yards | The Vessel | Vessel | Edge | The Edge
+3 Oculus | The Oculus | WTC Transportation Hub
+3 Bryant Park
+3 Tiffany & Co. | Tiffany's | Tiffanys | Breakfast at Tiffany's
+3 FAO Schwarz | Big piano
+3 Bronx Zoo | Central Park Zoo
+3 Barclays Center | Barclays Centre
+3 Citi Field | Shea Stadium | Flushing Meadows | Unisphere | US Open | Arthur Ashe Stadium
+3 Intrepid Museum | USS Intrepid | Intrepid Sea, Air & Space Museum
+3 Woolworth Building | Woolworth
+3 Dakota Building | The Dakota | Strawberry Fields | Imagine mosaic
+3 Bethesda Fountain | Bethesda Terrace | Bow Bridge | Belvedere Castle | Bethesda
+3 Hell's Kitchen | Hells Kitchen | Midtown
+3 Chelsea Market | Chelsea | Meatpacking District
+3 Katz's Delicatessen | Katz's Deli | Katz Deli
+3 Roosevelt Island Tramway | Roosevelt Island
+3 Governors Island | Little Island
+3 Battery Park | The Battery | Castle Clinton
+3 Prospect Park | Brooklyn Botanic Garden
+3 DUMBO | Dumbo | Brooklyn Heights | Brooklyn Bridge Park
+3 Stonewall Inn | Stonewall
+3 Whitney Museum | The Whitney | Frick Collection | The Frick | Cooper Hewitt
+3 Seagram Building | Lever House
+3 Trinity Church | St Paul's Chapel
+3 City Hall | New York City Hall | City Hall station
+3 Wonder Wheel | Coney Island Boardwalk
+3 Penn Station | Pennsylvania Station | Moynihan Train Hall
+3 Plaza Hotel | The Plaza | Waldorf Astoria | Chelsea Hotel | Hotel Chelsea
+3 New York Botanical Garden | Arthur Avenue
+3 Brooklyn Museum | Brooklyn Navy Yard
+3 Strand Bookstore | The Strand
+3 Union Square | Madison Square Park | Gramercy Park
+3 Ed Sullivan Theater | Ed Sullivan Theatre
+4 Federal Hall | George Washington statue
+4 Tenement Museum | Lower East Side
+4 The Cloisters | Met Cloisters | Fort Tryon Park
+4 Sphere | The Sphere | Koenig Sphere
+4 New Museum | MoMA PS1 | PS1
+4 Morgan Library | Morgan Library & Museum
+4 Grant's Tomb | Grants Tomb | General Grant National Memorial
+4 Brooklyn Promenade | Brooklyn Heights Promenade
+4 Whispering Gallery
+4 Fraunces Tavern
+4 Gracie Mansion
+6 Hess Triangle :: A tiny tiled triangle on a Greenwich Village footpath, a landlord's 1922 protest after the city took the rest of his building.
+x Golden Gate Bridge | Alcatraz :: That is in San Francisco, a whole continent away.
+x Hollywood Sign | Hollywood | Walk of Fame :: That is in Los Angeles.
+x White House | Lincoln Memorial | Capitol :: That is in Washington DC.
+x Liberty Bell :: That rings in Philadelphia.
+x Niagara Falls :: In New York State, but a long drive from the city itself.
+x New York | America | USA | Landmark | Skyscraper :: The deep wants a sight in New York City by name.

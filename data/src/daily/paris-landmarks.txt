@@ -1,0 +1,94 @@
+id: paris-landmarks
+text: Name a famous landmark or sight in Paris.
+category: geography
+flavor: The City of Light leans over its river at night. Something below the bridges watches the tourists back.
+rules: Any famous building, monument, museum, park, street, bridge, district or sight in Paris, by its English or French name.
+---
+1 Eiffel Tower | Tour Eiffel | La Tour Eiffel | Eifel Tower | Eiffle Tower | Eifell Tower
+1 Louvre | Louvre Museum | Musée du Louvre | Louvre Pyramid | The Pyramid | Louvre Palace | Lourve
+1 Notre-Dame | Notre Dame | Notre Dame Cathedral | Notre-Dame de Paris | Notre Dam | Noter Dame
+1 Arc de Triomphe | Arc de Triumph | Arch of Triumph | Arc de Triomph | Arc d'Triomphe
+1 Champs-Élysées | Champs Elysees | Champs Elysee | Avenue des Champs-Élysées | Shonz Elize | Champs Elyse
+1 Sacré-Cœur | Sacre Coeur | Sacre-Coeur | Sacred Heart | Basilica of the Sacred Heart | Sacre Cour
+1 Montmartre | Mont Martre | Montmarte
+1 Moulin Rouge | Moulan Rouge | Red Windmill
+1 Seine | River Seine | The Seine | Sein | Seine River
+2 Musée d'Orsay | Orsay | Orsay Museum | Musee d'Orsay | Musee dOrsay
+2 Centre Pompidou | Pompidou Centre | Pompidou | Beaubourg | Pompidou Center
+2 Panthéon | Pantheon
+2 Les Invalides | Invalides | Hôtel des Invalides | Napoleon's Tomb | Napoleons Tomb | Tomb of Napoleon
+2 Pont Neuf | Pont-Neuf
+2 Pont Alexandre III | Alexandre III Bridge | Pont Alexandre
+2 Place de la Concorde | Concorde | Luxor Obelisk | Obelisk
+2 Luxembourg Gardens | Jardin du Luxembourg | Luxembourg Palace | Luxembourg Garden
+2 Tuileries | Tuileries Garden | Jardin des Tuileries | Tuilleries
+2 Catacombs | Catacombs of Paris | Catacombes | Les Catacombes | Catacombes de Paris
+2 Palais Garnier | Opéra Garnier | Opera Garnier | Paris Opera | Opera House | Opéra de Paris
+2 Sainte-Chapelle | Sainte Chapelle | St Chapelle | Saint Chapelle
+2 Place de la Bastille | Bastille | July Column | Opéra Bastille
+2 Latin Quarter | Quartier Latin | Sorbonne
+2 Tour Montparnasse | Montparnasse Tower | Montparnasse
+2 La Défense | La Defense | Grande Arche | Grande Arche de la Défense
+2 Père Lachaise | Pere Lachaise | Père Lachaise Cemetery | Pere Lachaise Cemetery
+2 Versailles | Palace of Versailles | Château de Versailles | Chateau de Versailles | Versaille | Versales
+2 Le Marais | Marais | The Marais
+2 Galeries Lafayette | Galerie Lafayette | Lafayette
+2 Shakespeare and Company | Shakespeare & Company
+2 Pont des Arts | Love Lock Bridge | Love Locks Bridge | Love locks
+2 Trocadéro | Trocadero | Palais de Chaillot | Chaillot
+2 Île de la Cité | Ile de la Cite | Isle de la Cite
+3 Rodin Museum | Musée Rodin | Musee Rodin | The Thinker
+3 Musée de l'Orangerie | Orangerie | L'Orangerie | Water Lilies
+3 Conciergerie | La Conciergerie
+3 Place des Vosges | Vosges
+3 Hôtel de Ville | Hotel de Ville | Paris City Hall | City Hall
+3 Palais-Royal | Palais Royal | Colonnes de Buren | Buren Columns
+3 Grand Palais | Petit Palais
+3 Bois de Boulogne | Boulogne | Jardin d'Acclimatation
+3 Bois de Vincennes | Vincennes | Château de Vincennes
+3 Place Vendôme | Place Vendome | Vendôme Column
+3 Rue de Rivoli | Rivoli
+3 Canal Saint-Martin | Canal St Martin
+3 Île Saint-Louis | Ile Saint-Louis | Ile St Louis
+3 Pigalle | Place Pigalle
+3 Saint-Germain-des-Prés | Saint-Germain | St Germain | Saint Germain des Pres | Boulevard Saint-Germain
+3 Les Halles | Forum des Halles | Westfield Forum des Halles
+3 Arc du Carrousel | Carrousel
+3 Jardin des Plantes | Muséum national d'Histoire naturelle | Natural History Museum
+3 Parc de la Villette | La Villette | Cité des Sciences | Philharmonie de Paris | Géode | La Geode
+3 Parc des Buttes-Chaumont | Buttes-Chaumont | Buttes Chaumont
+3 Parc des Princes | Roland Garros | Stade Roland Garros | French Open
+3 Musée Picasso | Picasso Museum
+3 Musée Grévin | Grevin | Grévin Wax Museum
+3 Pont de l'Alma | Flame of Liberty | Flamme de la Liberté | Zouave
+3 Avenue Montaigne
+3 Place du Tertre | Tertre
+3 Lido | Le Lido | Crazy Horse | Folies Bergère | Folies Bergere
+3 Saint-Sulpice | St Sulpice | Church of Saint-Sulpice
+3 Saint-Eustache | St Eustache
+3 Paris Métro | Paris Metro | Metro | Métro | Art Nouveau metro entrance
+3 Les Deux Magots | Café de Flore | Cafe de Flore | Deux Magots
+3 Bateaux Mouches | Bateaux Parisiens | Seine river cruise
+3 Moulin de la Galette | Le Moulin de la Galette
+3 Le Mur des Je t'aime | Wall of Love | I Love You Wall
+3 Bibliothèque nationale | National Library | BnF | Bibliotheque Francois Mitterrand
+4 Musée du quai Branly | Quai Branly | Branly
+4 Musée Carnavalet | Carnavalet
+4 Musée de Cluny | Cluny | Lady and the Unicorn
+4 Petite Ceinture | Promenade plantée | Coulée verte | Coulee verte
+4 Fondation Louis Vuitton | Louis Vuitton Foundation
+4 Pont Mirabeau | Pont Bir-Hakeim | Bir-Hakeim
+4 Tour Saint-Jacques | Saint-Jacques Tower
+4 Passage des Panoramas | Covered passages | Galerie Vivienne | Passage Jouffroy
+4 Square du Vert-Galant | Vert-Galant
+4 Arènes de Lutèce | Arenes de Lutece
+5 Musée des Arts et Métiers | Arts et Métiers | Arts et Metiers | Foucault's Pendulum
+5 Point Zéro | Point Zero | Kilometre zero
+6 Île aux Cygnes Statue of Liberty | Statue of Liberty | Statue de la Liberté | Ile aux Cygnes :: A smaller Statue of Liberty stands on a thin island in the Seine, looking west towards her big sister in New York.
+2~ Disneyland Paris | Euro Disney | Disneyland :: Out at Marne-la-Vallée, not in the city itself, but it carries the name. The deep allows it.
+2~ Stade de France :: Just over the line in Saint-Denis, not Paris proper, but close enough for the deep.
+x Big Ben | Tower Bridge | London Eye :: A famous sight, but in London, not Paris.
+x Colosseum | Leaning Tower of Pisa | Trevi Fountain :: That one is in Italy.
+x Mont Saint-Michel | Mont St Michel | Carcassonne | Chartres :: Lovely, but hours away from Paris.
+x Brandenburg Gate :: That one is in Berlin.
+x Paris | France | Landmark | Croissant | Baguette :: The deep wants a sight in Paris by name.

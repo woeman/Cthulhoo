@@ -1,0 +1,128 @@
+id: deli-counter
+text: Name something you can buy at a deli counter.
+category: food
+flavor: Take a ticket and wait to be called. Number ninety-nine has been waiting at the deep's counter since 1952.
+rules: Any sliced meat, cheese, dip, salad, pickle or prepared food a supermarket deli or delicatessen sells over the counter.
+---
+1 Ham | Leg ham | Sliced ham | Shaved ham | Champagne ham | Honey ham | Smoked ham | Hamm
+1 Salami | Salamis | Hungarian salami | Danish salami | Mild salami | Hot salami | Salarmi
+1 Cheese | Cheeses | Sliced cheese | Tasty cheese | Cheddar | Swiss cheese
+1 Olives | Olive | Kalamata olives | Green olives | Black olives | Stuffed olives | Olivs
+1 Chicken | Roast chicken | BBQ chicken | Barbecue chicken | Hot chicken | Rotisserie chicken | Chook
+1 Prosciutto | Proscuitto | Prosciuto | Parma ham | Prosciutto di Parma
+1 Devon | Fritz | Polony | Bologna | Baloney | Luncheon meat | Strasburg | Belgium sausage
+1 Turkey | Sliced turkey | Turkey breast | Smoked turkey
+1 Dips | Dip | Hummus | Houmous | Hommus | Tzatziki | Taramasalata | Beetroot dip | Baba ganoush
+1 Coleslaw | Slaw | Cole slaw
+2 Pastrami | Pastrami beef
+2 Roast beef | Rare roast beef | Silverside | Corned beef | Beef
+2 Chorizo | Chorizos | Spanish chorizo
+2 Pepperoni | Peperoni
+2 Mortadella | Mortadella with pistachio
+2 Pancetta | Rolled pancetta
+2 Capocollo | Capicola | Coppa | Capocolla | Gabagool
+2 Bresaola
+2 Kabana | Cabanossi | Cabana | Kabanosy | Cabanossi sticks
+2 Kransky | Kranskies | Cheese kransky
+2 Frankfurts | Frankfurters | Saveloys | Cocktail frankfurts | Cheerios | Hot dogs
+2 Liverwurst | Liver sausage | Pâté | Pate | Terrine | Chicken liver pâté
+2 Bacon | Shortcut bacon | Middle bacon | Speck
+2 Camembert | Brie | Soft cheese | Double brie
+2 Feta | Fetta | Danish feta | Greek feta | Persian feta
+2 Parmesan | Parmigiano | Parmigiano Reggiano | Grana Padano | Pecorino | Parmesan cheese
+2 Mozzarella | Bocconcini | Buffalo mozzarella | Burrata | Fior di latte
+2 Haloumi | Halloumi | Haloumy
+2 Blue cheese | Gorgonzola | Stilton | Roquefort | Danish blue
+2 Gouda | Edam | Jarlsberg | Emmental | Gruyère | Gruyere | Havarti | Leerdammer | Colby | Provolone
+2 Cream cheese | Ricotta | Cottage cheese | Mascarpone | Labneh | Quark
+2 Goat's cheese | Goats cheese | Chèvre | Chevre
+2 Smoked salmon | Lox | Gravlax | Gravad lax
+2 Pickles | Pickled onions | Gherkins | Dill pickles | Cornichons | Sauerkraut
+2 Sundried tomatoes | Sun-dried tomatoes | Semi-dried tomatoes | Semi dried tomatoes | Sun dried tomatoes
+2 Marinated artichokes | Artichokes | Artichoke hearts
+2 Antipasto | Antipasti | Antipasto platter | Grazing platter | Platter | Cheese platter
+2 Marinated mushrooms | Mushrooms | Marinated vegetables | Chargrilled vegetables | Roast capsicum | Peppers
+2 Stuffed peppers | Stuffed vine leaves | Dolmades | Dolmas
+2 Potato salad | Pasta salad | Rice salad | Greek salad | Salads | Salad | Tabouli | Tabbouleh | Caesar salad
+2 Sushi | Sushi rolls | Hand rolls
+2 Spring rolls | Samosas | Curry puffs | Dim sims | Dim sum
+2 Quiche | Quiches | Frittata | Spanakopita | Pies
+2 Sausage rolls | Party pies | Pasties
+2 Arancini | Arancini balls | Rice balls
+2 Meatballs | Meat balls | Kofta
+2 Chicken wings | Wings | Drumsticks | Chicken nibbles | Nibbles
+2 Chicken schnitzel | Schnitzels | Schnitzel | Crumbed chicken
+2 Chicken tenders | Chicken nuggets | Chicken strips | Popcorn chicken
+2 Pizza slice | Pizza | Pizza slices
+2 Hot chips | Chips | Potato wedges | Wedges | Roast potatoes
+2 Sandwiches | Sandwich | Rolls | Wraps | Bagels | Subs | Baguettes
+2 Lasagne | Lasagna | Cannelloni
+2 Crackers | Water crackers | Lavosh | Grissini | Breadsticks | Rice crackers
+2 Bread | Sourdough | Turkish bread | Pita | Pita bread | Lebanese bread
+2 Pesto | Basil pesto
+2 Guacamole | Guac
+2 Garlic dip | Toum | Garlic sauce
+2 Tapenade | Olive tapenade
+2 Relish | Chutney | Tomato relish | Onion jam | Quince paste | Fig jam
+2 Anchovies | Anchovy | White anchovies | Boquerones
+2 Calamari | Squid | Salt and pepper squid | Marinated octopus | Octopus
+2 Prawns | Cooked prawns | Shrimp | King prawns
+2 Mussels | Marinated mussels
+2 Herring | Pickled herring | Rollmops
+2 Caviar | Roe | Salmon roe | Fish roe
+2 Smoked trout | Trout
+2 Biltong | Jerky | Beef jerky
+2 Jamón | Jamon | Jamón serrano | Serrano ham | Jamón ibérico | Iberico ham
+2 Salami sticks | Snack sticks | Pepperoni sticks
+2 Pork belly | Roast pork | Crackling | Porchetta | Char siu | BBQ pork
+2 Peking duck | Roast duck | Duck
+2 Pulled pork | Pulled beef | Brisket
+2 Bratwurst | Weisswurst | German sausage | Knackwurst
+2 Black pudding | Blood sausage | Morcilla
+2 Scotch eggs | Scotch egg | Boiled eggs | Devilled eggs | Egg salad
+2 Pork pie | Pork pies | Melton Mowbray pie | Game pie
+2 Falafel | Falafels
+2 Nuts | Mixed nuts | Pistachios | Almonds | Cashews | Macadamias
+2 Dried fruit | Dates | Dried apricots | Figs | Dried figs
+2 Lollies | Turkish delight | Halva | Halwa | Nougat | Baklava | Fudge
+2 Cakes | Cheesecake | Cannoli | Tiramisu | Brownies | Slices
+3 Nduja | 'Nduja | N'duja
+3 Soppressata | Sopressa | Sopressata
+3 Finocchiona
+3 Cacciatore | Cacciatori | Cacciatore salami
+3 Csabai | Csabai sausage
+3 Landjäger | Landjaeger | Landjager
+3 Kielbasa | Kiełbasa | Polish sausage
+3 Sucuk | Sujuk | Turkish sausage
+3 Pastirma | Basturma
+3 Lap cheong | Chinese sausage | Lap chong
+3 Head cheese | Brawn | Fromage de tête
+3 Rillettes | Pork rillettes
+3 Foie gras | Fois gras
+3 Manchego
+3 Taleggio
+3 Raclette
+3 Comté | Comte
+3 Wensleydale | Red Leicester | Double Gloucester | Cheshire cheese | Lancashire cheese
+3 Kefalograviera | Kasseri | Kefalotyri
+3 Paneer
+3 Smoked cheese | Smoked cheddar | Smoked gouda
+3 Muhammara
+3 Skordalia
+3 Eggplant dip | Melitzanosalata
+3 Pickled peppers | Peppadews | Peppadew | Cherry peppers
+3 Caperberries | Capers | Caper berries
+3 Giardiniera | Pickled vegetables | Torshi
+3 Kimchi
+3 Waldorf salad
+3 Gnocchi | Fresh pasta | Ravioli | Tortellini
+3 Empanadas | Empanada
+3 Kibbeh | Kibbe
+3 Pierogi | Pierogies | Perogies
+3 Knish | Knishes
+3 Reuben | Reuben sandwich
+3 Muffuletta
+3 Banh mi | Bánh mì
+3 Onigiri
+6 Lardo | Lardo di Colonnata :: Cured pork back fat from Italy, aged with herbs and salt for months in marble basins at Colonnata, the town whose quarries gave Michelangelo his marble.
+x Meat | Deli :: Too vague. Name what they slice or scoop for you.

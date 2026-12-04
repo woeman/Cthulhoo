@@ -1,0 +1,74 @@
+id: places-in-the-usa
+text: Name a place in the United States.
+category: geography
+flavor: Fifty states, two oceans and a lot of coastline. The deep has a soft spot for Florida's sunken wrecks.
+rules: Any state, city, town, national park, river, mountain, island or famous landmark in the United States.
+---
+1 New York | New York City | NYC | Big Apple | Manhattan
+1 Los Angeles | LA | L.A. | Los Angelos | Hollywood
+1 California | Califonia | Califronia | Cali
+1 Texas | Texis
+1 Florida | Flordia | Miami
+1 Hawaii | Hawai | Hawii | Honolulu
+1 Las Vegas | Vegas | Las Vagas
+1 Washington DC | Washington | DC | Washington D.C. | White House
+1 San Francisco | Frisco | San Fran | Golden Gate Bridge
+1 Chicago | Chicargo | Windy City
+2 Alaska | Anchorage
+2 Boston | Massachusetts | Massachussets
+2 Seattle | Washington State
+2 New Orleans | Louisiana | Nola
+2 Nashville | Tennessee | Memphis | Graceland
+2 Orlando | Disney World | Walt Disney World
+2 Disneyland | Anaheim
+2 Grand Canyon | Arizona | Phoenix
+2 Yellowstone | Yellowstone National Park | Old Faithful | Wyoming
+2 Yosemite | Yosemite National Park
+2 Statue of Liberty | Empire State Building | Times Square | Central Park | Brooklyn | Brooklyn Bridge
+2 Mount Rushmore | South Dakota
+2 Niagara Falls
+2 Death Valley | Mojave Desert
+2 Houston | Dallas | Austin | San Antonio | The Alamo
+2 Atlanta | Georgia
+2 Philadelphia | Pennsylvania | Pittsburgh | Liberty Bell
+2 Detroit | Michigan
+2 Denver | Colorado | Rocky Mountains | Rockies | Aspen
+2 Salt Lake City | Utah
+2 Portland | Oregon
+2 San Diego | Sacramento | Napa Valley | Malibu | Santa Monica | Beverly Hills | Silicon Valley
+2 Mississippi River | Mississippi | Missouri River | Colorado River | Hudson River
+2 Lake Michigan | Lake Superior | Great Lakes | Lake Tahoe
+2 Ohio | Cleveland | Columbus | Cincinnati
+2 Minnesota | Minneapolis
+2 Wisconsin | Milwaukee
+2 Illinois | Indiana | Indianapolis | Iowa | Kansas | Nebraska | Missouri | St Louis | Kansas City
+2 Kentucky | Louisville | Virginia | West Virginia | North Carolina | South Carolina | Charleston
+2 Alabama | Arkansas | Oklahoma | New Mexico | Santa Fe | Albuquerque | Nevada | Reno
+2 Maine | Vermont | New Hampshire | Rhode Island | Connecticut | New Jersey | Delaware | Maryland | Baltimore
+2 Montana | Idaho | North Dakota
+2 Key West | Florida Keys | Everglades | Tampa | Cape Canaveral | Kennedy Space Center
+2 Pearl Harbor | Pearl Harbour | Waikiki | Maui | Hawaiian Islands
+2 Route 66 | Hollywood Sign | Hollywood Walk of Fame | Golden Gate | Alcatraz
+2 Mount St. Helens | Mount Saint Helens | Mount Rainier | Denali
+2 Appalachian Mountains | Appalachians | Great Smoky Mountains | Blue Ridge Mountains
+2 Cape Cod | Martha's Vineyard | Nantucket | Hamptons | Long Island
+2 Gettysburg | Plymouth Rock | Jamestown | Williamsburg
+2 Hoover Dam | Lake Mead | Monument Valley | Arches National Park | Zion | Bryce Canyon
+2 Lincoln Memorial | Washington Monument | Capitol | Capitol Building | Pentagon
+2~ Puerto Rico | Guam :: A US territory rather than a state, but under the same flag.
+2 Atlantic City | Fort Lauderdale | Myrtle Beach
+2 Harvard | MIT | Yale | Princeton | Stanford
+3 Roswell | Area 51
+3 Sedona | Antelope Canyon | Horseshoe Bend
+3 Savannah | Charleston SC | Asheville
+3 Galveston | El Paso | Corpus Christi
+3 Juneau | Fairbanks | Kodiak
+3 Boise | Cheyenne | Bismarck | Pierre | Helena
+3 Tombstone | Deadwood | Dodge City
+3 Crater Lake | Olympic National Park | Glacier National Park | Grand Teton
+3 Mount Whitney | Pikes Peak | Mount Washington
+3 Okefenokee | Mammoth Cave | Carlsbad Caverns
+6 Monowi :: A village in Nebraska with a population of one; its only resident is the mayor, the clerk and the librarian.
+x Toronto | Vancouver | Montreal | Canada | Mexico City | Cancun | Mexico :: Close, but over the border.
+x London | Sydney | Paris | Tokyo :: A great city, but not in the United States.
+x America | USA | United States | North America :: The deep wants a place in the US.

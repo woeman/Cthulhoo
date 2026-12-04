@@ -1,0 +1,86 @@
+id: school-events
+text: Name an event that happens at school during the year.
+category: misc
+flavor: The bell rings across the drowned schoolyard. Somewhere below, a class is still lining up in the rain.
+rules: Any regular school event, day or occasion in a school year, by its everyday or Aussie name.
+---
+1 Assembly | Assemblies | School assembly | Assemby
+1 Sports day | Sports carnival | Athletics carnival | Athletics day | Sport carnival | Field day | Track and field day
+1 Swimming carnival | Swim carnival | Swimming day | Swimming gala | Swim meet | Swimming sports
+1 School camp | Camp | Year 6 camp | Year 9 camp | Camps
+1 Excursion | Excursions | Field trip | School trip | Field trips | Excurshon | Incursion
+1 Book Week | Book week parade | Book character parade | Book parade | Book day | World Book Day
+1 School disco | Disco | School dance | Social | Dance
+1 Parent-teacher interviews | Parent teacher interviews | Parent teacher night | Parent-teacher conference | Parents evening | Parent teacher meeting | Three-way conference
+1 Graduation | Year 6 graduation | Year 12 graduation | Grad | Graduation ceremony
+1 Exams | Exam week | Exam | Tests | Final exams | Mid-year exams | HSC | VCE | Year 12 exams
+2 School fete | Fete | Fair | School fair | Spring fair | Fête
+2 Cross country | Cross-country | Cross country run | Cross country carnival | X-country
+2 Presentation night | Presentation day | Speech night | Speech day | Awards night | Prize giving | Awards ceremony
+2 School photos | Photo day | School photo day | Class photo | Class photos
+2 First day of school | First day | First day back
+2 Last day of school | Last day | Muck-up day | Muck up day
+2 School concert | Concert | Christmas concert | End of year concert | Music night
+2 School play | Musical | School musical | School production | Drama night | Nativity play
+2 Open day | Open night | Open evening | Information night
+2 NAPLAN | Naplan | National tests | SATs | Standardised tests
+2 Harmony Day | Harmony week
+2 Anzac Day service | Anzac Day assembly | Remembrance Day | Anzac service | Remembrance Day service
+2 Mufti day | Free dress day | Casual clothes day | Dress-up day | Pyjama day | Crazy hair day | Odd socks day | Crazy sock day
+2 Science fair | Science week | Science expo
+2 Talent quest | Talent show | School talent show
+2 Fun run | Colour run | Walkathon | Readathon
+2 Grandparents Day | Grandparents' day
+2 Mother's Day stall | Father's Day stall | Mothers Day stall | Fathers Day stall
+2 Easter hat parade | Easter parade | Easter bonnet parade
+2 Halloween | Halloween party | Halloween dress-up
+2 Christmas party | End of year party | Class party | Breakup party
+2 Sausage sizzle | BBQ | Barbecue
+2 Bake sale | Cake stall | Cake sale
+2 Orientation day | Orientation | Transition day | Step-up day
+2 Leaders induction | Induction | Badge ceremony | Leadership assembly | Captains' assembly
+2 Formal | Year 12 formal | Senior formal | Prom | Debutante ball | Deb ball
+2 Swimming lessons | Learn to swim | Intensive swimming
+2 Interschool sport | Interschool | Gala day | Zone carnival | District carnival
+2 Spelling bee | Spelling competition | Maths competition | Maths olympiad | Tournament of Minds
+2 Debating | Debate | Public speaking competition
+2 Student council elections | SRC elections | Captain elections | School elections
+2 Clean Up Australia Day | Clean up day | Clean Up Day
+2 Earth Hour | Walk to School Day | Ride to School Day | National Ride2School Day
+2 Wear It Purple Day | Wear it purple | Jeans for Genes Day | Pink day | Footy colours day | Red Nose Day | Daffodil Day
+2 Life Education van | Healthy Harold
+2 Reconciliation Week | NAIDOC Week | NAIDOC
+2 Pupil free day | Staff development day | Curriculum day | Professional development day | PD day | Student free day | Teacher only day | Inset day
+2 Report day | Reports | Report cards
+2 Fire drill | Lockdown drill | Evacuation drill | Emergency drill | Drill
+2 Immunisations | Vaccinations | School vaccinations | Needles day | Dental van | Hearing test
+2 Year book | Yearbook
+2 Sports trials | Tryouts | Trials
+2 Chess club | Clubs day | Club day
+2 Music recital | Recital | Band night | Eisteddfod
+2 Art show | Art exhibition | Art expo
+2 Market day | Business day | Market stall day
+3 Duke of Edinburgh | Duke of Ed
+3 Work experience | Work placement
+3 Careers day | Careers expo | Careers night
+3 Schoolies
+3 Valedictory | Valedictory dinner | Valedictory assembly
+3 Retreat | School retreat | Year 12 retreat
+3 Swimming survival | Bronze medallion
+3 Reading challenge | Premier's Reading Challenge
+3 Maths week | Literacy week | Numeracy week
+3 Library week
+3 R U OK Day | R U OK? Day
+3 World Teachers' Day | Teachers' Day
+3 International Women's Day
+3 House competition | House day | House cup
+3 Swap day | Toy day | Show and tell | Show and share
+3 Pet day | Bring your pet to school
+3 Ag day | Agriculture show | School show
+3 Billycart race | Billy cart derby | Soapbox derby
+3 Teddy bears' picnic | Teddy bear picnic
+3 Hundredth day | 100 days of school
+6 Founders' Day :: Many older schools hold a yearly service or celebration on the day they were founded, often with old students, speeches and a special assembly.
+x Holidays | School holidays :: Holidays happen when school is out, not at school.
+x Birthday :: That is your day, wherever you spend it, not a school event.
+x Homework :: Every night, sadly, but not an event.

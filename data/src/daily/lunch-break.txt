@@ -1,0 +1,71 @@
+id: lunch-break
+text: Name something people do on their lunch break at work.
+category: misc
+flavor: Thirty minutes of daylight between meetings. Down here the lunch break lasts for ever, and nobody eats.
+rules: Any common thing workers do during a lunch or meal break, by its everyday description.
+---
+1 Eat lunch | Eat | Eating | Have lunch | Eat a sandwich | Lunch | Eat food | Eat at desk | Desk lunch
+1 Go for a walk | Walk | Walking | Take a walk | Stroll | Go walking
+1 Scroll on their phone | Phone | Use phone | Scroll | Scrolling | Social media | Check phone | Doomscroll | Instagram | TikTok
+1 Get a coffee | Coffee | Coffee run | Buy a coffee | Grab a coffee | Have a coffee | Coffee break
+1 Chat with coworkers | Chat | Talk | Gossip | Chat with colleagues | Socialise | Talk to workmates | Catch up with friends
+1 Read | Read a book | Reading | Read a magazine | Read the news | Read the paper | Newspaper
+1 Go to the gym | Gym | Work out | Workout | Exercise | Gym session | Lift weights
+1 Nap | Sleep | Have a nap | Power nap | Snooze | Kip | Shut-eye
+1 Go shopping | Shopping | Shop | Run errands | Errands | Do errands | Grocery shopping
+1 Buy lunch | Get takeaway | Takeaway | Food court | Get lunch | Order lunch | Uber Eats | Grab lunch
+2 Go for a run | Run | Running | Jog | Jogging
+2 Go for a swim | Swim | Swimming | Lap swimming
+2 Yoga | Do yoga | Pilates | Stretch | Stretching
+2 Call family | Call mum | Ring home | Phone a friend | Call a friend | Phone call | Phone calls | Ring a friend | Text | Texting
+2 Check emails | Emails | Email | Answer emails | Personal email
+2 Online shopping | Browse online | Shop online
+2 Online banking | Pay bills | Banking | Go to the bank | Bank
+2 Watch videos | YouTube | Watch YouTube | Watch Netflix | Watch a show | Watch TV | Netflix | Stream a show
+2 Play games | Games | Video games | Phone games | Mobile games | Candy Crush | Play cards | Cards | Card games
+2 Wordle | Crossword | Do the crossword | Sudoku | Puzzles | Word puzzles | Jigsaw | Word search
+2 Listen to music | Music | Listen to a podcast | Podcast | Podcasts | Audiobook | Radio
+2 Meditate | Meditation | Breathing exercises | Mindfulness | Pray | Prayer
+2 Sit in the sun | Sunbathe | Get some sun | Sit outside | Fresh air | Get fresh air | Sit in the park | Park
+2 Have a picnic | Picnic | Eat outside | Eat in the park
+2 Play sport | Kick a ball | Footy | Basketball | Touch footy | Soccer | Netball | Cricket | Ping pong | Table tennis | Pool | Darts | Foosball
+2 Go to a cafe | Cafe | Café | Restaurant | Go out for lunch | Lunch out | Pub lunch | Pub
+2 Heat up lunch | Microwave | Use the microwave | Queue for the microwave | Reheat leftovers | Leftovers
+2 Make a cup of tea | Tea | Cuppa | Tea break | Make tea | Brew
+2 Go to the doctor | Doctor | Dentist | Appointment | Doctor's appointment | Physio | Haircut | Hairdresser | Barber
+2 Post office | Post a parcel | Pick up a parcel | Collect a parcel | Post a letter | Mail
+2 Go home | Pop home | Walk the dog | Let the dog out | Feed the pets
+2 Study | Homework | Online course | Learn a language | Duolingo | Practise
+2 Work | Keep working | Work through lunch | Catch up on work | Answer calls | Skip lunch
+2 Meetings | Lunch meeting | Working lunch | Lunch and learn | Business lunch | Client lunch
+2 Write | Journal | Diary | Write a letter | Write a story
+2 Draw | Doodle | Sketch | Drawing | Paint | Knit | Knitting | Crochet | Sew | Craft
+2 Daydream | Stare into space | Look out the window | Relax | Chill | Rest | Do nothing | Unwind
+2 Brush teeth | Freshen up | Fix makeup | Do makeup | Change clothes | Shower
+2 Library | Go to the library | Borrow a book
+2 Plan the weekend | Book holidays | Plan a holiday | Look at holidays | Look at real estate | Browse houses | Real estate
+2 Look for a new job | Job hunt | Job hunting | Apply for jobs | Update CV | Update resume | LinkedIn
+2 Get fuel | Fill up the car | Petrol | Car wash | Move the car | Feed the meter | Parking
+2 Birthday cake | Office birthday | Cake in the staff room | Celebrate a birthday | Farewell | Morning tea
+3 Tai chi | Tai Chi
+3 Lunchtime concert | Concert | Busker | Watch buskers
+3 Museum | Art gallery | Gallery | Exhibition
+3 Feed the ducks | Feed birds | Feed pigeons | Feed the seagulls
+3 Practise an instrument | Guitar | Piano | Play music
+3 Choir | Lunchtime choir | Sing | Singing
+3 Book club | Lunchtime book club
+3 Chess | Play chess | Board games
+3 Gardening | Water the plants | Community garden
+3 Meal prep | Plan dinner | Order dinner | Online groceries
+3 Lunch with partner | Date | Lunch date | Meet a friend | Meet up | Meet friends
+3 Pick up dry cleaning | Dry cleaning | Laundry | Laundromat
+3 Get a massage | Massage | Get nails done | Manicure | Nails | Beauty appointment | Eyebrows
+3 Blood donation | Donate blood | Give blood
+3 Vote | Early voting | Pre-poll
+3 Fishing | Go fishing
+3 Surf | Surfing | Go for a surf
+3 Cycle | Bike ride | Ride a bike | Cycling
+3 Climb stairs | Stair climbing | Take the stairs
+3 Rock climbing | Bouldering | Climbing wall
+6 Inemuri :: Japanese for "sleeping while present": a doze at your desk or in a meeting, which in Japan is often read as a sign of working hard.
+x Lunch break | Break :: That is the time itself; what do people do with it?

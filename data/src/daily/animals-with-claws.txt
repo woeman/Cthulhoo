@@ -1,0 +1,105 @@
+id: animals-with-claws
+text: Name an animal with claws.
+category: nature
+flavor: Something scrapes slowly along the hull. Click, click, click. It wants to come aboard.
+rules: Any animal with real claws or pincers, by its everyday name or kind.
+---
+1 Cat | Cats | Kitten | Kitty | Kat
+1 Dog | Dogs | Puppy | Doggo
+1 Lion | Lions | Lioness | Lyon
+1 Tiger | Tigers | Tyger
+1 Bear | Bears | Grizzly bear | Grizzly | Polar bear | Brown bear | Black bear | Bare
+1 Crab | Crabs | Crabb | Hermit crab | Mud crab | Blue crab | King crab
+1 Lobster | Lobsters | Lobstar | Rock lobster
+1 Eagle | Eagles | Bald eagle | Wedge-tailed eagle | Wedgie | Golden eagle | Eagel
+1 Owl | Owls | Barn owl | Snowy owl | Owel
+1 Koala | Koalas | Koala bear
+2 Leopard | Leopards | Lepard
+2 Cheetah | Cheetahs | Cheeta
+2 Jaguar | Jaguars
+2+ Lynx / Lynxes | Bobcat
+2 Cougar | Puma | Mountain lion
+2 Panther | Black panther
+2+ Hawk / Hawks | Falcon / Falcons / Peregrine falcon | Kestrel
+2+ Vulture / Vultures | Condor
+2+ Kite / Kites | Osprey | Sea eagle
+2+ Parrot / Parrots | Cockatoo / Cockatoos | Galah | Macaw | Budgie | Rosella | Lorikeet
+2 Chicken | Chickens | Chook | Hen | Rooster
+2+ Emu / Emus | Ostrich | Cassowary
+2+ Kangaroo / Roo / Kangaroos | Wallaby
+2 Wombat | Wombats
+2 Possum | Possums | Opossum
+2 Echidna | Echidnas | Spiny anteater
+2 Platypus
+2 Sloth | Sloths | Three-toed sloth | Two-toed sloth
+2 Anteater | Ant eater | Giant anteater
+2 Armadillo | Armadillos
+2 Pangolin | Pangolins
+2 Aardvark
+2+ Badger / Badgers | Honey badger
+2 Wolverine
+2 Mole | Moles
+2+ Squirrel / Squirrels | Chipmunk
+2+ Mouse / Mice | Rat / Rats
+2 Raccoon | Racoon
+2 Fox | Foxes
+2 Wolf | Wolves
+2 Hyena | Hyaena
+2 Otter | Otters
+2+ Meerkat | Mongoose
+2+ Weasel | Ferret | Stoat | Mink
+2+ Lizard / Lizards | Goanna / Monitor lizard | Iguana | Gecko | Bearded dragon | Komodo dragon | Skink
+2+ Crocodile / Croc | Alligator / Gator
+2+ Turtle | Tortoise
+2 Scorpion | Scorpions
+2+ Crayfish / Crawfish | Yabby / Yabbies | Marron | Redclaw
+2 Earwig | Earwigs
+2 Tasmanian devil | Tassie devil
+2+ Quoll | Bandicoot | Bilby
+2+ Bat / Bats | Flying fox
+2+ Hedgehog | Porcupine
+2+ Panda | Red panda
+2+ Snow leopard | Clouded leopard
+2+ Ocelot | Serval | Caracal
+3 Coatimundi | Coati
+3 Kinkajou
+3 Binturong
+3 Fossa
+3 Tamandua
+3 Numbat
+3 Tree kangaroo
+3 Sugar glider
+3 Cuscus
+3 Pseudoscorpion
+3 Coconut crab | Robber crab
+3 Fiddler crab
+3 Spider crab | Japanese spider crab
+3 Soldier crab
+3 Moreton Bay bug | Balmain bug | Slipper lobster
+3 Secretary bird
+3 Harpy eagle
+3 Kookaburra
+3 Lyrebird
+3 Brush turkey
+3 Kiwi
+2+ Rabbit / Bunny | Hare | Hamster | Guinea pig | Gerbil
+2+ Praying mantis / Mantis | Mantis shrimp | Stag beetle
+2 Dinosaur | T. rex | Velociraptor | Raptor
+3 Chameleon
+3 Frilled lizard | Frill-necked lizard
+3 Gila monster
+3 Thorny devil
+3 Snapping turtle
+3 Aye-aye
+3 Fisher
+3 Marten
+3 Sun bear
+3 Sloth bear
+3 Spectacled bear
+3 Ringtail | Ring-tailed cat
+3 Civet
+3 Genet
+6 Hoatzin chick :: Young hoatzins, odd South American birds, are born with two claws on each wing, which they use to clamber back up branches if they fall into water.
+x Snake | Fish | Worm | Snail | Jellyfish :: No claws there at all.
+x Horse | Cow | Pig | Deer :: They have hooves, not claws.
+x Dragon | Griffin :: Claws aplenty, but only in stories.

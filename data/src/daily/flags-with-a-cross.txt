@@ -1,0 +1,56 @@
+id: flags-with-a-cross
+text: Name a country or place whose flag has a cross on it.
+category: geography
+flavor: Sailors read flags before they read faces. A cross on the mast meant friend, foe or plague ship.
+rules: Any country, nation, state or territory whose flag shows a cross of any kind, including a saltire or the crosses of the Union Jack.
+---
+1 Switzerland | Swiss | Swizerland | Switserland
+1 England | St George's Cross | St Georges Cross | Englund
+1 Scotland | Saltire | St Andrew's Cross | Scottland
+1 United Kingdom | UK | Union Jack | Union Flag | Great Britain | Britain
+1 Denmark | Dannebrog | Danmark
+1 Sweden | Sverige | Sweeden
+1 Norway | Norge | Norwey
+1 Finland | Suomi | Finnland
+1 Iceland | Ísland | Iseland
+1 Australia | Aussie | Straya | Austrailia
+1 New Zealand | NZ | New Zeland
+1 Greece | Hellas | Grece
+2 Fiji | Fijji
+2 Tuvalu | Tuvallu
+2 Georgia | Five Cross Flag | Sakartvelo
+2 Tonga | Tonnga
+2 Dominican Republic | Dominican Rep
+2 Dominica | Dominika
+2 Jamaica | Jamacia
+2 Malta | George Cross
+2 Burundi | Burrundi
+2 Northern Ireland | Ulster Banner | Ulster | St Patrick's Saltire | St Patrick's Cross
+2 Faroe Islands | Faroes | Merkið
+2 Åland | Aland | Åland Islands
+2~ Red Cross :: Not a country but a famous flag, the Swiss flag with its colours swapped. The deep allows it.
+2+ Jersey | Guernsey
+2+ Alabama | Florida | Maryland
+2 Nova Scotia
+2 Hawaii
+3 Basque Country | Ikurriña | Ikurrina | Euskadi
+3+ Shetland | Orkney
+3 Cornwall | St Piran's Flag | St Pirans flag
+3+ Bermuda | Cayman Islands | British Virgin Islands | Falkland Islands / Falklands | Montserrat | Anguilla | Turks and Caicos | Pitcairn Islands | Saint Helena | British Indian Ocean Territory | Cook Islands | Niue
+3+ Serbia | Slovakia :: The double or four-armed cross sits inside the coat of arms on the flag.
+3 Portugal :: Its armillary sphere holds the shield with five small quinas set in a cross shape. We will allow it.
+3 Quebec | Fleurdelisé
+3 Savoy
+3 Skåne | Scania
+3+ Tasmania | Victoria | New South Wales / NSW | Queensland | Western Australia | South Australia :: Each state flag carries the Union Jack.
+4 Kalmar Union
+4 Order of Malta | Knights of Malta | Sovereign Military Order of Malta
+4 Kingdom of Jerusalem | Jerusalem cross
+6 Martinique's old snake flag | Martinique :: Martinique's old civil flag showed a white cross with a coiled snake in each corner; it is still seen, though no longer official.
+3 Sardinia | Four Moors flag
+3 Bornholm
+4+ British Columbia | Ontario | Manitoba
+x Japan | Canada | Turkey | Brazil | South Korea :: A famous flag, but no cross on it.
+x Ireland | France | Italy | Germany | Belgium :: A plain flag of stripes, with no cross.
+x United States | USA | America :: Stars and stripes, but no cross; a few US state flags do have one.
+x Flag | Cross | Christian :: The deep wants a country or place by name.

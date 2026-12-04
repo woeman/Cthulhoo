@@ -1,0 +1,102 @@
+id: animals-with-four-legs
+text: Name an animal with four legs.
+category: nature
+flavor: Something on the seabed is walking toward you. You count the legs. Four. That is fine. That is normal.
+rules: Any animal that walks on four legs, wild, farm or pet, by its everyday name.
+---
+1 Dog | Dogs | Puppy | Puppies | Doggy | Doggie | Pup | Dogg
+1 Cat | Cats | Kitten | Kittens | Kitty | Pussycat | Kat
+1 Horse | Horses | Pony | Ponies | Foal | Hors
+1 Cow | Cows | Cattle | Bull | Calf | Ox | Kow | Oxen
+1 Pig | Pigs | Piglet | Hog | Pigg
+1 Sheep | Lamb | Ram | Ewe | Sheeps
+1 Goat | Goats | Kid | Billy goat | Gote
+1 Lion | Lions | Lioness | Lyon
+1 Tiger | Tigers | Tyger | Tigre
+1 Elephant | Elephants | Elefant | Elephent | Eliphant
+1 Giraffe | Giraffes | Girafe | Giraff | Jiraffe
+1 Zebra | Zebras | Zeebra
+1 Bear | Bears | Polar bear | Grizzly bear | Brown bear | Black bear
+1 Rabbit | Rabbits | Bunny | Bunnies | Rabit
+1 Mouse | Mice | Mouses | Mous
+2 Rat | Rats
+2 Hamster | Hamsters | Hampster
+2 Guinea pig | Guinea pigs | Ginny pig
+2 Fox | Foxes | Foxs
+2 Wolf | Wolves | Wolfs | Woolf
+2+ Deer / Deers / Stag / Dear | Reindeer | Moose | Elk
+2+ Donkey / Donkeys / Donky / Burro | Mule
+2 Camel | Camels | Camal | Dromedary
+2+ Llama / Llamas / Lama | Alpaca / Alpacas
+2 Hippo | Hippopotamus | Hippos | Hipo
+2 Rhino | Rhinoceros | Rhinos | Rino
+2+ Leopard / Leopards / Lepard | Jaguar | Panther | Cheetah / Cheeta | Cougar / Puma
+2+ Crocodile / Croc / Crocodiles / Crocodyle | Alligator / Gator
+2+ Lizard / Lizards | Gecko | Iguana | Goanna | Skink | Bearded dragon | Komodo dragon | Blue-tongue lizard / Blue tongue / Bluey
+2+ Turtle / Turtles | Tortoise / Tortoises / Tortise
+2+ Frog / Frogs | Toad / Toads / Cane toad
+2 Wombat | Wombats | Wombatt
+2 Koala | Koalas | Koala bear
+2 Possum | Possums | Opossum
+2 Echidna | Echidnas | Ekidna
+2 Platypus | Platypuses | Platipus
+2 Dingo | Dingos | Dingoes
+2 Tasmanian devil | Tassie devil
+2+ Squirrel / Squirrels | Chipmunk
+2+ Hedgehog / Hedgehogs | Porcupine
+2 Raccoon | Racoon | Raccoons
+2 Badger | Badgers
+2 Otter | Otters
+2+ Ferret / Ferrets | Weasel | Stoat
+2+ Panda / Pandas | Red panda
+2 Hyena | Hyenas
+2+ Buffalo | Bison
+2+ Antelope | Gazelle | Impala | Springbok | Wildebeest / Gnu
+2 Yak | Yaks
+2 Sloth | Sloths
+2+ Anteater / Ant eater | Armadillo | Pangolin
+2+ Meerkat / Meerkats | Mongoose
+2+ Bandicoot | Bilby | Quoll
+2+ Newt | Salamander | Axolotl
+2 Beaver | Beavers
+2+ Tapir | Okapi | Aardvark
+2+ Jackal | Coyote
+2+ Lynx | Bobcat | Ocelot | Serval
+2+ Gerbil | Chinchilla
+2+ Monkey / Monkeys | Gorilla | Chimpanzee / Chimp | Baboon | Lemur
+2~ Kangaroo | Wallaby | Roo :: They mostly bounce on two big back legs, but they do have four, so we will count it.
+2 Capybara | Capybaras
+3 Chameleon | Chameleons
+3 Gila monster
+3 Thorny devil
+3 Frill-necked lizard | Frilled lizard
+3 Mole | Moles
+3 Shrew
+3 Vole
+3 Wolverine
+3 Hare
+3 Pika
+3 Marmot | Groundhog
+3 Prairie dog
+3 Musk ox
+3 Warthog
+3 Wild boar
+3 Ibex
+3 Chamois
+3 Fennec fox
+3 Arctic fox
+3 Snow leopard
+3 Caracal
+3 Civet
+3 Genet
+3 Coati
+3 Kinkajou
+3 Binturong
+3 Numbat
+3 Quokka
+3 Pademelon
+3 Tree kangaroo
+6 Tuatara :: A lizard-like New Zealand reptile that is the last survivor of a group that lived alongside the dinosaurs; it has a third eye on top of its head as a baby.
+x Bird | Chicken | Duck | Penguin :: Two legs and two wings.
+x Spider | Ant | Beetle | Octopus :: Too many legs!
+x Snake | Fish | Worm :: No legs at all.

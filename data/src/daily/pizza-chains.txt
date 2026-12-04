@@ -1,0 +1,96 @@
+id: pizza-chains
+text: Name a pizza chain or pizza delivery brand.
+category: food
+flavor: Thirty minutes or it's free, they promised. Down here the delivery driver is still knocking, centuries late.
+rules: Any chain of pizza shops or restaurants, or a well-known frozen or supermarket pizza brand, from anywhere in the world.
+---
+1 Domino's | Dominos | Domino's Pizza | Dominoes | Dominos Pizza | Domino
+1 Pizza Hut | Pizzahut | Pizza Hutt | The Hut
+1 Papa John's | Papa Johns | Papa John | Papa Jon's
+1 Little Caesars | Little Caesar's | Little Ceasars | Little Caesar | Little Cesars
+1 Crust | Crust Pizza | Crust Gourmet Pizza
+1 Eagle Boys | Eagleboys | Eagle Boy's
+2 Pizza Express | PizzaExpress
+2 Sbarro | Sbaro | Sbarros
+2 California Pizza Kitchen | CPK
+2 Chuck E. Cheese | Chuck E Cheese | Chuckie Cheese | Chucky Cheese | Chuck-E-Cheese
+2 Papa Murphy's | Papa Murphys
+2 Marco's Pizza | Marcos Pizza | Marco's
+2 Round Table Pizza | Round Table
+2 Hungry Howie's | Hungry Howies
+2 Pizza Pizza
+2 Pizza Nova
+2 Boston Pizza
+2 Pizza Capers | Capers
+2 Pizza Haven
+2 Pizza Inn
+2 Godfather's Pizza | Godfathers Pizza | Godfather's
+2 Mod Pizza | MOD Pizza | Mod
+2 Blaze Pizza | Blaze
+2 Pieology
+2 &pizza | And Pizza
+2 Uno Pizzeria | Pizzeria Uno | Uno | Uno's
+2 Giordano's | Giordanos
+2 Lou Malnati's | Lou Malnatis | Malnati's
+2 Pizza Ranch
+2 Cicis | Cici's | Cici's Pizza
+2 Jet's Pizza | Jets Pizza | Jet's
+2 Pizzaville
+2 Zizzi | Zizi
+2 Prezzo | Prezo
+2~ Pizza Planet :: The Toy Story pizza place is fictional, but nobody turns away a delivery from that rocket van.
+2 Bertucci's | Bertuccis
+2 Donatos | Donatos Pizza
+2 Pizza 73
+2 Toppers Pizza | Toppers
+2 Rosati's | Rosatis
+2 Old Chicago | Old Chicago Pizza
+2 Mountain Mike's | Mountain Mikes
+2 Pizza Corner
+2 Yellow Cab Pizza | Yellow Cab
+2 Greenwich Pizza
+2 Pizza-La | Pizza La
+2 Telepizza | Tele Pizza
+2 Pizza Delight
+2 Peppes Pizza | Peppe's Pizza
+2 Dodo Pizza | Dodo
+3 Dr. Oetker | Dr Oetker | Ristorante | Casa di Mama | Dr Oetkar
+3 McCain Pizza | McCain | Pizza Pockets
+3 DiGiorno | Di Giorno | Digiorno
+3 Tombstone | Tombstone Pizza
+3 Red Baron | Red Baron Pizza
+3 Totino's | Totinos | Pizza Rolls | Totino's Pizza Rolls
+3 Ellio's | Ellios
+3 Freschetta
+3 Chicago Town | Chicago Town Pizza
+3 Goodfella's | Goodfellas Pizza | Goodfella's Pizza
+3 Wagner | Wagner Pizza
+3 Buitoni | Buitoni Pizza
+3 Jack's Pizza | Jacks Pizza
+3 Amy's | Amy's Kitchen
+3 Papa Gino's | Papa Ginos
+3 Pizza Patrón | Pizza Patron
+3 Sarpino's | Sarpinos
+3 Fox's Pizza Den | Fox's Pizza
+3 Ledo Pizza | Ledo
+3 Happy Joe's | Happy Joes
+3 Imo's Pizza | Imo's | Imos
+3 Grimaldi's | Grimaldis
+3 Ray's Pizza | Rays Pizza | Famous Ray's
+3 Joe's Pizza | Joes Pizza
+3 Pizzeria Regina | Regina Pizzeria
+3 Franco Manca
+3 Pizza Pilgrims
+3 Rudy's Pizza | Rudys
+3 Homeslice
+3 Pizza GoGo | Pizza Go Go
+3 La Porchetta | Laporchetta
+3 Fasta Pasta | Fasta Pasta Pizza
+3 Hell Pizza | Hell
+3 Sal's Authentic New York Pizza | Sal's Pizza | Sals Pizza
+3 400 Gradi | Quattrocento Gradi
+3 Pizza 4P's | Pizza 4Ps
+3 The Pizza Company
+x Pizzeria | Pizza shop | Pizza place | Takeaway :: That is the kind of shop, not the name of a chain.
+x Subway | McDonald's | KFC | Hungry Jack's | Burger King :: A fast-food giant, but pizza is not what made it famous.
+6 Shakey's | Shakeys | Shakey's Pizza :: Shakey's, opened in Sacramento in 1954, was one of the first pizza chains; today it is far bigger in the Philippines than in America.

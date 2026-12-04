@@ -1,0 +1,50 @@
+id: things-at-a-pet-shop
+text: Name something you might find at a pet shop.
+category: misc
+flavor: Puppies in the window, fish in glowing tanks. The deep keeps something out the back, not for sale.
+rules: Any animal, pet food, toy, cage, tank or supply you might see or buy in a pet shop.
+---
+1 Puppies | Puppy | Dog | Dogs | Pup | Pups | Doggy
+1 Kittens | Kitten | Cat | Cats | Kitty
+1 Fish | Goldfish | Gold fish | Fishes | Tropical fish | Betta | Fighting fish | Guppy | Guppies | Neon tetra
+1 Bird | Birds | Budgie | Budgies | Budgerigar | Canary | Parrot | Cockatiel | Lovebird | Finch | Finches
+1 Rabbit | Rabbits | Bunny | Bunnies
+1 Guinea pig | Guinea pigs | Guinea-pig | Ginny pig | Cavy
+1 Mouse | Mice | Rat | Rats | Hamster | Hamsters | Gerbil | Gerbils
+1 Pet food | Dog food | Cat food | Fish food | Bird seed | Birdseed | Food | Kibble | Biscuits | Seed
+1 Lead | Leash | Dog lead | Dog leash | Collar | Collars | Harness | Name tag | Tag
+1 Toys | Dog toys | Cat toys | Ball | Tennis ball | Squeaky toy | Chew toy | Rope toy | Frisbee
+2 Fish tank | Aquarium | Tank | Fishbowl | Fish bowl | Filter | Fish tank filter | Gravel | Pebbles | Aquarium plants
+2 Cage | Cages | Bird cage | Birdcage | Hutch | Rabbit hutch | Hamster cage | Enclosure
+2 Bed | Dog bed | Cat bed | Basket | Blanket | Kennel | Dog kennel
+2 Bowl | Bowls | Food bowl | Water bowl | Dish | Water bottle | Feeder
+2 Treats | Dog treats | Cat treats | Bones | Bone | Chews | Dental sticks | Rawhide
+2 Litter | Cat litter | Kitty litter | Litter box | Litter tray | Scooper
+2 Scratching post | Cat tree | Scratcher | Cat scratcher
+2 Hamster wheel | Wheel | Exercise wheel | Hamster ball | Tunnel | Tubes
+2 Brush | Comb | Grooming brush | Shampoo | Dog shampoo | Nail clippers | Grooming
+2 Flea treatment | Flea collar | Worming tablets | Wormer | Tick treatment | Vitamins
+2 Poo bags | Poop bags | Dog poo bags | Doggy bags | Pooper scooper
+2 Turtle | Turtles | Tortoise | Lizard | Lizards | Bearded dragon | Blue-tongue lizard | Gecko | Axolotl | Snake | Python
+2 Hay | Straw | Sawdust | Wood shavings | Bedding
+2 Pet carrier | Carrier | Cat carrier | Crate | Travel crate
+2 Coat | Dog coat | Jumper | Dog jumper | Costume | Booties
+2 Shop assistant | Staff | Shop worker | Shopkeeper | Groomer | Dog groomer | Vet
+2 Mirror | Bell | Swing | Perch | Ladder | Bird toys | Cuttlefish | Cuttlebone
+2 Catnip | Cat grass | Laser pointer | Feather wand | Wand toy
+2 Fish net | Net | Thermometer | Heater | Air pump | Bubbles | Castle | Ornament
+2 Price tags | Till | Cash register | Counter | Shopping bags
+2 Crickets | Mealworms | Worms | Live food | Frozen mice
+2 Hermit crab | Hermit crabs | Snails | Shrimp | Yabbies
+2 Ferret | Ferrets | Chinchilla | Rabbits and guinea pigs
+2 Puppy pen | Playpen | Pen | Window display | Shop window
+3 Hamster house | Igloo | Hideout | Hide
+3 Clicker | Training clicker | Whistle | Dog whistle
+3 Microchip | Microchipping | Registration
+3 Salt lick | Mineral block | Seed bell | Millet spray | Millet
+3 Heat lamp | UV lamp | Terrarium | Vivarium
+3 Pet insurance | Adoption | Adoption day | Rescue animals
+3 Pet ID tags | Engraving machine
+3 Doggy door | Pet door | Cat flap
+6 Sea monkeys | Brine shrimp :: Sold as 'Sea-Monkeys' since 1957, they are a hybrid of brine shrimp that hatch from dried eggs when added to water.
+x Lion | Tiger | Elephant | Giraffe | Zoo | Shark :: Too wild for a pet shop. Try the zoo.

@@ -1,0 +1,111 @@
+id: work-vehicles
+text: Name a vehicle that people use for their job.
+category: misc
+flavor: Engines idle on the wharf before dawn. One of the trucks went down with the pier and still runs its route.
+rules: Any vehicle mainly used for work: emergency, building, farming, delivery, transport or services.
+---
+1 Fire truck | Fire engine | Firetruck | Fire Engine | Fire appliance | Firetruk
+1 Ambulance | Ambulence | Ambulanse | Ambo
+1 Police car | Cop car | Patrol car | Police van | Paddy wagon | Divvy van | Squad car
+1 Garbage truck | Rubbish truck | Bin truck | Garbo truck | Bin lorry | Dustcart | Dustbin lorry | Trash truck | Garbage truk
+1 Tractor | Tracter | Tractors
+1 Taxi | Cab | Taxi cab | Taxicab | Uber
+1 Bus | School bus | Coach | Buses
+1 Tow truck | Tow-truck | Wrecker | Breakdown truck | Tow truk
+1 Forklift | Fork lift | Fork-lift | Forklift truck
+1 Delivery van | Van | Courier van | Mail van | Post van | Parcel van
+2 Bulldozer | Dozer | Bull dozer
+2 Excavator | Digger | Backhoe | Excavater | Mini excavator
+2 Crane | Mobile crane | Tower crane | Crane truck
+2 Cement mixer | Concrete mixer | Cement truck | Concrete truck | Agitator
+2 Dump truck | Tipper | Tipper truck | Dumper | Dumptruck | Tip truck
+2 Semi-trailer | Semi | Semitrailer | Prime mover | Truck | Lorry | Articulated lorry | 18-wheeler | Big rig | Truck and trailer
+2 Road train | Roadtrain
+2 Combine harvester | Harvester | Header | Combine
+2 Ute | Utility | Pick-up | Pickup truck | Pickup | Tradie ute | Work ute
+2 Ice cream van | Ice cream truck | Mr Whippy van | Ice-cream van
+2 Food truck | Food van | Coffee van | Burger van
+2 Postie bike | Postal motorbike | Honda CT110 | Mail bike
+2 Motorbike | Police motorbike | Courier bike | Dispatch bike
+2 Street sweeper | Road sweeper | Sweeper truck
+2 Cherry picker | Boom lift | Scissor lift | Elevated work platform | EWP
+2 Steamroller | Road roller | Roller | Steam roller
+2 Grader | Road grader | Motor grader
+2 Front loader | Loader | Wheel loader | Bobcat | Skid steer | Skid steer loader
+2 Tanker | Petrol tanker | Fuel tanker | Oil tanker truck | Water truck | Water tanker | Milk tanker
+2 Car carrier | Car transporter | Car hauler
+2 Hearse | Hearses
+2 Limousine | Limo | Stretch limo | Chauffeur car
+2 Tram | Streetcar | Trolley
+2 Train | Freight train | Locomotive | Goods train
+2 Helicopter | Chopper | Rescue helicopter | Medical helicopter | Air ambulance
+2 Plane | Aeroplane | Airplane | Cargo plane | Crop duster | Flying doctor plane | Seaplane
+2 Boat | Fishing boat | Trawler | Tugboat | Tug | Ferry | Barge | Lifeboat | Police boat | Pilot boat
+2 Rescue boat | Inflatable rescue boat | IRB | Jet ski | Rubber ducky
+2 Quad bike | Quad | ATV | Four-wheeler | Side-by-side | Buggy
+2 Golf cart | Golf buggy
+2 Armoured car | Armored car | Cash van | Security van | Armoured truck
+2 Army truck | Military truck | Tank | Jeep | Humvee | Troop carrier | APC
+2 Snowplough | Snowplow | Snow plough | Snowcat | Snow groomer | Piste basher
+2 Gritter | Gritting lorry | Salt truck
+2 Furniture van | Removal van | Removals truck | Moving truck | Pantechnicon
+2 Refrigerated truck | Reefer | Fridge truck | Freezer truck
+2 Livestock truck | Cattle truck | Stock truck | Horse float | Horse box | Horsebox
+2 Logging truck | Log truck | Timber truck
+2 Mining truck | Haul truck | Dump hauler | Mining dump truck
+2 Drilling rig | Drill rig | Boring machine | Tunnel boring machine | TBM
+2 Pile driver | Piling rig
+2 Paver | Asphalt paver | Road paver
+2 Trencher | Ditch witch
+2 Telehandler | Telescopic handler
+2 Pallet jack | Pallet truck
+2 Baggage tug | Baggage cart | Airport tug | Pushback tug | Aircraft tug
+2 Catering truck | Airport catering truck
+2 Fuel bowser truck | Refueller | Aircraft refueller
+2 Airport fire truck | Crash tender | ARFF truck
+2 Mail truck | Post truck
+2 Library bus | Mobile library | Bookmobile
+2 Breakdown van | Roadside assistance van | NRMA van | RACV van | AA van
+2 Rickshaw | Tuk-tuk | Tuk tuk | Auto rickshaw | Pedicab | Cycle rickshaw
+2 Cargo bike | Delivery bike | Bike courier | Bicycle courier
+2 Horse and cart | Cart | Wagon | Dray | Stagecoach | Carriage
+2 Milk float | Milk cart | Milk truck
+2 Vacuum truck | Sucker truck | Septic truck | Pump truck | Hydro excavation truck
+2 Hook-lift truck | Skip truck | Skip loader | Skip lorry | Roll-off truck
+2 Hovercraft
+2 Submarine
+2 Dredger | Dredge
+2 Icebreaker | Ice breaker
+2 Container ship | Cargo ship | Freighter | Oil tanker | Bulk carrier
+2 Fireboat | Fire boat
+3 Zamboni | Ice resurfacer | Ice resurfacing machine
+3 Line marker | Line-marking machine | Line painter
+3 Ride-on mower | Ride on mower | Lawn tractor | Sit-on mower
+3 Cotton picker | Cotton harvester
+3 Grape harvester | Sugar cane harvester | Cane harvester
+3 Hay baler | Baler
+3 Crop sprayer | Boom sprayer | Spray rig
+3 Seed drill | Air seeder | Planter
+3 Stump grinder
+3 Wood chipper | Woodchipper | Mulcher
+3 Concrete pump | Concrete pump truck | Boom pump
+3 Cable car | Gondola | Funicular
+3 Mine cart | Minecart
+3 Lunar rover | Mars rover | Rover | Moon buggy
+3 Space shuttle | Rocket
+3 Lifeguard truck | Beach patrol vehicle | Lifesaver buggy
+3 Ski-doo | Snowmobile | Skidoo
+3 Dog sled | Sled | Sledge | Dog sledge
+3 Air tanker | Water bomber | Firefighting plane | Helitak | Waterbomber
+3 Airship | Blimp
+3 Track maintenance vehicle | Hi-rail | Hi-rail truck | Railway maintenance vehicle
+3 Low loader | Lowboy | Float | Machinery float
+3 Escort vehicle | Pilot vehicle | Oversize escort
+3 Prison van | Prison bus | Police wagon | Black Maria
+3 Billboard truck | Advertising truck | Ad van
+3 Broadcast van | Outside broadcast van | OB van | Satellite truck | News van
+3 Camera car | Tracking vehicle | Camera crane car
+3 Tour bus | Tourist bus | Double-decker bus | Open-top bus | Hop-on hop-off bus
+3 Water taxi | Water-taxi | Vaporetto
+6 Mechanical horse | Scammell Scarab | Scarab :: A nimble three-wheeled tractor unit that British railways used from the 1930s to deliver goods around town, swapping trailers like a horse and cart.
+x Car | Bike | Vehicle :: Most people drive one, but name the kind used for the job.

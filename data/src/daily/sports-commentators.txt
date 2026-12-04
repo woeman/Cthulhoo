@@ -1,0 +1,146 @@
+id: sports-commentators
+text: Name a famous sports commentator.
+category: sport
+flavor: "And it's in!" echoes off the water. Down here, a voice calls every play, though no one is playing.
+rules: Any well-known TV or radio sports commentator, caller, presenter or expert analyst, past or present, from any country.
+---
+1 Richie Benaud | Benaud | Richie Benaurd | Richie Beno
+1 Bruce McAvaney | McAvaney | Bruce Mcavaney | Bruce McAveny
+1 Ray Warren | Rabbits | Rabbits Warren
+1 Rex Hunt | Rexy
+1 Dennis Cometti | Cometti
+1 Murray Walker | Murry Walker
+1 John Motson | Motty
+1 Tony Greig | Greigy
+1 Bill Lawry | Phanto | Bill Lawrie
+1 Eddie McGuire | Eddie
+1 Gary Lineker | Lineker
+1 Brian Taylor | BT
+2 Ian Chappell
+2 Mark Nicholas
+2 Ian Healy
+2 Michael Slater | Slats
+2 Kerry O'Keeffe | Skull | Kerry OKeeffe
+2 Jim Maxwell
+2 Shane Warne
+2 Brett Lee
+2 Isa Guha
+2 Mel Jones
+2 Adam Gilchrist
+2 Henry Blofeld | Blowers
+2 Jonathan Agnew | Aggers
+2 Brian Johnston | Johnners
+2 John Arlott
+2 Geoffrey Boycott
+2 David Gower
+2 Nasser Hussain
+2 Michael Atherton
+2 Harsha Bhogle
+2 Ravi Shastri
+2 Sunil Gavaskar
+2 Michael Holding
+2 Tony Cozier
+2 Lou Richards
+2 Jack Dyer
+2 Mike Williamson
+2 Drew Morphett
+2 Sandy Roberts
+2 Tim Lane
+2 Gerard Whateley
+2 Anthony Hudson
+2 Jason Bennett
+2 Garry Lyon
+2 Wayne Carey
+2 Jonathan Brown
+2 Leigh Matthews
+2 Robert Walls
+2 Kevin Bartlett
+2 Mick Molloy
+2 Phil Gould | Gus Gould | Gus
+2 Peter Sterling | Sterlo
+2 Andrew Johns | Joey Johns
+2 Paul Vautin | Fatty
+2 Andrew Voss | Vossy
+2 Matthew Johns
+2 Gordon Bray
+2 Greg Clark
+2 Tim Horan
+2 Phil Kearns
+2 Les Murray | Mr Football
+2 Johnny Warren
+3 Simon Hill
+3 Craig Foster
+3 Ned Zelić | Ned Zelic
+2 Martin Tyler
+3 Peter Drury
+3 Clive Tyldesley
+3 Barry Davies
+3 Kenneth Wolstenholme
+3 Alan Hansen
+3 Alan Shearer
+3 Jamie Carragher
+3 Gary Neville
+3 Roy Keane
+3 Micah Richards
+3 Ian Wright
+3 Jeff Stelling
+2 Des Lynam
+3 David Coleman | Colemanballs
+2 Peter Alliss
+2 John McEnroe
+3 Jim Courier
+3 Todd Woodbridge
+3 John Fitzgerald
+3 Martin Brundle
+3 James Allen
+3 David Croft | Crofty
+3 Mike Raymond
+3 Neil Crompton
+3 Leigh Diffey
+3 John Tapp | Johnny Tapp
+3 Ken Callander
+3 Greg Miles
+3 Matt Hill
+3 Bryan Martin
+3 Peter Donegan
+3 Joe Buck
+3 Al Michaels
+2 John Madden | Madden
+2 Howard Cosell | Cosell
+2 Vin Scully
+3 Marv Albert
+3 Mike Breen
+3 Bob Costas
+3 Jim Nantz
+3 Tony Romo
+3 Stephen A. Smith | Stephen A
+3 Charles Barkley
+3 Kenny Smith
+3 Shaquille O'Neal | Shaq
+3 Pat McAfee
+3 Kirk Herbstreit
+3 Lee Corso
+3 Chris Berman
+3 Dick Vitale | Dickie V
+3 Bill Walton
+3 Mike Tirico
+3 Doc Emrick
+3 Don Cherry
+3 Brian Moore
+3 Jonathan Pearce
+3 Guy Mowbray
+3 Steve Wilson
+3 Sid Waddell
+3 Ted Lowe | Whispering Ted
+3 Ray Stubbs
+3 Bill McLaren
+3 Eddie Butler
+3 Stuart Barnes
+3 Jim Rosenthal
+3 Hamish McLachlan
+3 Basil Zempilas
+2 Ken Sutcliffe
+4~ Cotton McKnight | Pepper Brooks | Ron Burgundy :: A character, not a real commentator. The deep gives it the mic anyway.
+6 Alan McGilvray :: The ABC's voice of cricket for about half a century, calling his first Test in the 1930s and retiring after the 1985 Ashes in England.
+6 Dan Maskell :: The BBC's voice of Wimbledon from 1951 to 1991, famous for the gentle exclamation 'Oh, I say!'
+x Commentator | Caller | Presenter | Pundit | Expert | Kayo | Fox Sports | Channel 9 :: Which commentator? Give a name.

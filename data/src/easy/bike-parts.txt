@@ -1,0 +1,74 @@
+id: bike-parts
+text: Name a part of a bicycle, or something you put on one.
+category: misc
+flavor: A rusted bike lies on the seabed, its back wheel still turning slowly in the current. Nobody is pedalling.
+rules: Any part of a bike, or an accessory people commonly fit to one, by its everyday name.
+---
+1 Wheel | Wheels | Front wheel | Back wheel | Rear wheel | Weel
+1 Pedals | Pedal | Peddles | Peddle
+1 Seat | Saddle | Bike seat | Seet | Sadle
+1 Handlebars | Handlebar | Handle bars | Handle bar | Handles | Bars | Handelbars
+1 Chain | Bike chain | Chains | Chane
+1 Brakes | Brake | Hand brake | Handbrake | Brake lever | Brake levers | Disc brakes | Breaks | Break
+1 Tyres | Tyre | Tires | Tire | Tyers
+2 Inner tube | Tube | Tubes
+1 Bell | Bike bell | Bel
+2 Horn | Bike horn
+1 Gears | Gear | Gear lever | Gear shifter | Shifter | Geers
+1 Frame | Bike frame | Fram
+1 Spokes | Spoke
+2 Spokey dokeys | Spokey dokes | Spoke beads
+1 Lights | Light | Front light | Back light | Headlight | Tail light | Bike light
+2 Reflector | Reflectors
+2 Helmet | Bike helmet | Helmit
+2 Basket | Bike basket | Front basket | Baskit
+2 Kickstand | Kick stand | Stand | Bike stand
+2 Mudguard | Mudguards | Mud guard | Fender | Fenders
+2 Training wheels | Trainer wheels | Stabilisers | Stabilizers
+2 Pump | Bike pump | Tyre pump
+2 Lock | Bike lock | D-lock | Chain lock | Padlock
+2 Drink bottle | Water bottle | Bottle cage | Bottle holder | Bidon
+2+ Fork / Forks / Front fork / Suspension fork | Suspension / Shocks / Shock absorbers
+2 Crank | Cranks | Crank arm | Crank arms
+2+ Chainring / Chain ring / Chainwheel / Front sprocket / Sprocket | Cog / Cogs / Gear cogs | Cassette
+2 Derailleur | Derailer | Derailleurs | Derailur
+2 Rim | Rims | Wheel rim
+2 Hub | Hubs | Wheel hub
+2 Valve | Tyre valve | Presta valve | Schrader valve
+2+ Grips / Handlebar grips / Handle grips | Streamers / Tassels
+2 Seat post | Seatpost | Seat stem | Seat clamp
+2 Stem | Handlebar stem
+2+ Axle / Axles | Bottom bracket
+2+ Brake pads / Brake pad | Cables / Cable / Brake cables / Gear cables
+2 Speedometer | Bike computer | Cycle computer | Odometer
+2+ Pannier / Panniers / Pannier bags | Saddlebag / Saddle bag | Rack / Bike rack / Carrier
+2+ Child seat / Baby seat / Kid seat | Trailer / Bike trailer
+2 Flag | Safety flag | Bike flag
+2 Mirror | Bike mirror | Rear-view mirror
+2 Chain guard | Chainguard | Guard
+2+ Toe clips | Clip-in pedals / Clipless pedals | Cleats
+2+ Motor / Electric motor | Battery / E-bike battery
+2 Pegs | Bike pegs | Stunt pegs
+2 Phone holder | Phone mount
+2 Quick release | Quick-release | QR skewer | Thru axle
+2+ Top tube / Crossbar / Cross bar | Down tube | Head tube
+2 Bearings | Ball bearings
+2+ Nuts / Bolts / Nuts and bolts | Allen key
+2 Chain oil | Oil | Grease | Lube
+2 Puncture kit | Patch kit | Repair kit
+3+ Chainstay / Chain stay | Seatstay / Seat stay
+3 Dropouts | Dropout
+3 Freewheel | Free wheel | Ratchet
+3 Headset
+3 Jockey wheel | Jockey wheels
+3 Dynamo | Hub dynamo
+3 Spoke nipples
+3+ Bar ends | Bar tape / Handlebar tape
+3 Coaster brake | Back-pedal brake | Backpedal brake
+3 Rotor | Disc rotor
+3 Callipers | Calipers | Brake calipers
+3 Tubeless tyre | Tubeless
+3 Bash guard | Bashguard
+6 Head badge :: The little metal emblem fixed to the front of a bike frame, below the handlebars; old bike makers riveted on fancy enamelled badges as their signature.
+x Steering wheel | Engine | Seatbelt | Windscreen :: That belongs in a car, not on a bike.
+x Bike | Bicycle | Ride :: That is the whole thing. Name a part of it.
