@@ -53,7 +53,14 @@
     "Soemmerring's gazelle",
     "Rhim gazelle",
     "Slender-horned gazelle",
-    "Cuvier's gazelle"
+    "Cuvier's gazelle",
+    "Dzeren",
+    "Arabian gazelle",
+    "Addra",
+    "Mhorr gazelle",
+    "Red gazelle",
+    "Queen of Sheba's gazelle",
+    "Saudi gazelle"
    ],
    "tier": 1
   },
@@ -99,7 +106,10 @@
    "aliases": [
     "Whitetail",
     "Virginia deer",
-    "Key deer"
+    "Key deer",
+    "Columbian white-tailed deer",
+    "Coues deer",
+    "Coues white-tailed deer"
    ],
    "tier": 2
   },
@@ -127,7 +137,12 @@
     "Barking deer",
     "Muntjak",
     "Reeves's muntjac",
-    "Indian muntjac"
+    "Indian muntjac",
+    "Giant muntjac",
+    "Roosevelt's muntjac",
+    "Fea's muntjac",
+    "Leaf muntjac",
+    "Truong Son muntjac"
    ],
    "tier": 2
   },
@@ -225,7 +240,8 @@
     "Gemsbuck",
     "Beisa oryx",
     "Fringe-eared oryx",
-    "White oryx"
+    "White oryx",
+    "Scimitar-horned oryx"
    ],
    "tier": 2
   },
@@ -436,7 +452,9 @@
    "answer": "Bushbuck",
    "aliases": [
     "Harnessed antelope",
-    "Imbabala"
+    "Imbabala",
+    "Harnessed bushbuck",
+    "Kéwel"
    ],
    "tier": 3
   },
@@ -680,7 +698,8 @@
     "Visayan spotted deer",
     "Calamian deer",
     "Bawean deer",
-    "Kuhl's deer"
+    "Kuhl's deer",
+    "Philippine spotted deer"
    ]
   },
   {
@@ -880,6 +899,87 @@
    ],
    "tier": 3,
    "lore": "Hunted out of South Africa by about 1800, the first large African mammal lost in historic times."
+  },
+  {
+   "answer": "Saola",
+   "aliases": [
+    "Asian unicorn"
+   ],
+   "tier": 3,
+   "lore": "Found in 1992 in the Annamite mountains of Laos and Vietnam, and so rarely seen it is called the Asian unicorn."
+  },
+  {
+   "answer": "Mouflon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep, kin to the antelope if not one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Argali",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep, kin to the antelope if not one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bighorn sheep",
+   "tier": 4,
+   "aliases": [
+    "Bighorn"
+   ],
+   "lenient": [
+    {
+     "line": "A wild sheep, kin to the antelope if not one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Dall sheep",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep, kin to the antelope if not one. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Prongs",
+   "aliases": [
+    "Stag Patronus",
+    "Harry's Patronus"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A stag of magic, not of the forest. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "White Hart",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A deer of legend. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ceryneian Hind",
+   "tier": 4,
+   "aliases": [
+    "Cerynitian Hind"
+   ],
+   "lenient": [
+    {
+     "line": "A deer of legend. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -894,7 +994,8 @@
     "Hind",
     "Antler",
     "Antlers",
-    "Venison"
+    "Venison",
+    "Hart"
    ],
    "reason": "Which kind? The deep wants a name."
   },
@@ -906,9 +1007,36 @@
     "Horse",
     "Giraffe",
     "Camel",
-    "Llama"
+    "Llama",
+    "Wallaby",
+    "Wombat",
+    "Alpaca",
+    "Vicuña",
+    "Guanaco"
    ],
    "reason": "A grazer, but not a deer or antelope."
+  },
+  {
+   "answer": "Bison",
+   "aliases": [
+    "Buffalo",
+    "Water buffalo",
+    "Yak",
+    "Cow"
+   ],
+   "reason": "Cattle, cousins of the antelope, but not close enough."
+  },
+  {
+   "answer": "Milwaukee Bucks",
+   "aliases": [
+    "John Deere",
+    "Dear John",
+    "Antelope Canyon",
+    "Chevrolet Impala",
+    "Impala car",
+    "Golden Hind"
+   ],
+   "reason": "A name borrowed from the herd, not the animal."
   }
  ],
  "section": "Animals"

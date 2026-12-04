@@ -6,15 +6,15 @@ Rules: Any adjective meaning scary, frightening, creepy or horrifying.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (275 answers)
+## Accepted now (324 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Scary — Scarey | Scarry
+- Scary — Scarey | Scarry | Scary as
 - Frightening — Frightning | Frighting
-- Creepy — Creepie
+- Creepy — Creepie | Creepy as
 - Spooky — Spookie | Spooky-ooky
 - Terrifying — Terrifiying | Terryfying
 - Horrifying — Horifying
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shuddery
 - Bone-chiller
 
-### Tier 3: known to fans (199)
+### Tier 3: known to fans (240)
 
 - Ghoulish
 - Spectral
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shocking
 - Startling
 - Harrowing
-- Bone-chilling
+- Bone-chilling — Bone-freezing
 - Heart-stopping
 - Nerve-racking — Nerve-wracking
 - Scarifying
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bestial
 - Inhuman
 - Unnatural
-- Unspeakable
+- Unspeakable — Unutterable
 - Unmentionable
 - Unnameable — Unnamable
 - Indescribable
@@ -266,8 +266,49 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Desolate
 - Forlorn
 - Bloody awful
+- Creeping
+- Dreaded
+- Direful
+- Forbidding
+- Disquieting
+- Paralysing — Paralyzing
+- Terror-inducing
+- Nightmare-inducing
+- Shudder-inducing
+- Fright-filled
+- Frightsome
+- Spooksome — Spookish
+- Creepish
+- Bone-rattling
+- Devilish
+- Demoniacal
+- Luciferian
+- Mephistophelian
+- Ungodly
+- Godless
+- Necromantic
+- Necrotic
+- Chthonic — Chthonian
+- Tartarean
+- Plutonian
+- Malicious
+- Vampiric — Vampirish
+- Werewolfish
+- Zombie-like — Zombified
+- Blood-soaked — Bloodstained | Blood-spattered
+- Sanguinary
+- Gothic
+- Claustrophobic
+- Oppressive
+- Brooding
+- Alien
+- Abnormal
+- Worrying
+- Perturbing
+- Discomfiting
+- Skeevy
 
-### Tier 4: obscure (26)
+### Tier 4: obscure (34)
 
 - Cthulhuesque
 - Lovecraftian
@@ -295,6 +336,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hair-whitening
 - Grave-cold
 - Witching-hour
+- Fell
+- Cosmic — Primordial
+- Heebie-jeebies
+- Willies
+- Hitchcockian
+- Lynchian
+- Poe-like — Poesque
+- Kafkaesque
 
 ### Tier 6: rare jackpots (1)
 

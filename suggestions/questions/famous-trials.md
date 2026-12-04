@@ -6,7 +6,7 @@ Rules: Any famous real trial or court case, by its usual name or the name of the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (398 answers)
+## Accepted now (580 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jesus — Trial of Jesus | Jesus Christ
 - Pontius Pilate — Pilate
 - Christ
-- Lindy Chamberlain — Chamberlain | Dingo trial | Azaria Chamberlain | A dingo took my baby | Dingo's got my baby | Michael Chamberlain | Azaria | Dingo baby
+- Lindy Chamberlain — Chamberlain | Dingo trial | Azaria Chamberlain | A dingo took my baby | Dingo's got my baby | Michael Chamberlain | Azaria | Dingo baby | Lindy
 - Ned Kelly — Kelly | Ned Kelly trial | Edward Kelly
 
 ### Tier 2: common (69)
@@ -97,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Leopold and Loeb — Leopold | Loeb
 - Lindbergh kidnapping — Bruno Hauptmann | Hauptmann | Lindbergh | Lindbergh baby
 
-### Tier 3: known to fans (315)
+### Tier 3: known to fans (323)
 
 - Slobodan Milošević
 - Milosevic
@@ -149,18 +149,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Walter Raleigh — Sir Walter Raleigh
 - Earl of Essex
 - Earl of Strafford — Strafford
-- Warren Hastings — Hastings | Hastings impeachment
+- Warren Hastings — Hastings | Hastings impeachment | Impeachment of Warren Hastings
 - Queen Caroline — Caroline of Brunswick
-- Titus Oates
+- Titus Oates — Popish Plot
 - Seven Bishops
 - John Peter Zenger — Zenger
-- Aaron Burr — Burr
+- Aaron Burr — Burr | Burr treason trial
 - Lincoln conspirators — Mary Surratt | Booth conspirators
-- Andrew Johnson impeachment
+- Andrew Johnson impeachment — Andrew Johnson
 - Mata Hari
 - Roger Casement — Casement
 - Nikolai Bukharin — Bukharin
-- Moscow Trials — Show trials | Great Purge trials | Stalin show trials
+- Moscow Trials — Show trials | Great Purge trials | Stalin show trials | Zinoviev | Kamenev
 - Slánský trial
 - Rajk trial
 - Gang of Four
@@ -174,11 +174,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cagliostro
 - Affair of the Poisons — La Voisin
 - Affair of the Necklace
-- Madame Lafarge
+- Madame Lafarge — Lafarge
 - Madeleine Smith
 - Florence Maybrick
 - Adelaide Bartlett
-- Frederick Bailey Deeming — Deeming
+- Frederick Bailey Deeming — Deeming | Frederick Deeming
 - Squizzy Taylor
 - Thorne kidnapping — Graeme Thorne
 - Tamam Shud — Somerton Man
@@ -218,7 +218,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Khalid Sheikh Mohammed — KSM | Guantanamo trials | 9/11 trials
 - Anders Breivik — Breivik
 - Brenton Tarrant — Tarrant | Christchurch
-- Dominique Pelicot — Pelicot | Gisèle Pelicot | Mazan trial
+- Dominique Pelicot — Pelicot | Gisèle Pelicot | Mazan trial | Mazan rape trial
 - Gerry Adams
 - Nelson Mandela Treason Trial
 - Steve Biko inquest
@@ -284,8 +284,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robert Hughes
 - Graham Ashton
 - Alan Jones
-- Geoffrey Rush — Rush v Nationwide
-- Rebel Wilson — Wilson v Bauer
+- Geoffrey Rush — Rush v Nationwide | Rush v Nationwide News
+- Rebel Wilson — Wilson v Bauer | Wilson v Bauer Media
 - Barnaby Joyce
 - Craig Thomson
 - Eddie Obeid — Obeid
@@ -297,11 +297,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lionel Murphy
 - Juni Morosi
 - Dismissal
-- Hilton bombing — Hilton Hotel bombing
-- Granny killer — John Glover
+- Hilton bombing — Hilton Hotel bombing | Ananda Marga | Tim Anderson
+- Granny killer — John Glover | John Wayne Glover
 - Moorhouse
 - Leigh Leigh
-- Anita Cobby — Cobby murder
+- Anita Cobby — Cobby murder | Cobby | Anita Cobby trial
 - Azaria inquest
 - Truscott — Steven Truscott
 - David Milgaard
@@ -337,9 +337,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Angela Cannings
 - Colin Pitchfork
 - Craig and Bentley
-- Christie — John Christie | Timothy Evans | 10 Rillington Place
+- Christie — John Christie | Timothy Evans | 10 Rillington Place | Rillington Place
 - Hanratty — James Hanratty | A6 murder
-- Oz trial — Oz obscenity trial
+- Oz trial — Oz obscenity trial | Oz magazine trial | Richard Neville
 - Spycatcher — Peter Wright
 - McLibel — McDonald's v Steel
 - Jonathan Aitken — Aitken
@@ -348,7 +348,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Max Clifford
 - Harry and Meghan
 - Prince Harry — Prince Harry v Mirror
-- Vardy — Coleen Rooney | Wagatha Christie | Rebekah Vardy
+- Vardy — Coleen Rooney | Wagatha Christie | Rebekah Vardy | Vardy v Rooney
 - Chicago Black Sox — Black Sox scandal | Shoeless Joe Jackson
 - Mumia Abu-Jamal — Mumia
 - Leonard Peltier — Peltier
@@ -411,18 +411,208 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juukan Gorge
 - Grenfell inquiry — Grenfell
 - Hillsborough inquest — Hillsborough | Hillsborough inquests
-- Post Office scandal — Post Office Horizon | Horizon | Bates v Post Office | Mr Bates
+- Post Office scandal — Post Office Horizon | Horizon | Bates v Post Office | Mr Bates | Post Office
 - Infected blood inquiry
 - Bloody Sunday
+- Eureka Stockade trial — Eureka trial | Eureka rebels trial | Eureka treason trial | Eureka Stockade
+- Tichborne claimant — Tichborne case | Tichborne | Arthur Orton | Wagga butcher
+- Tolpuddle Martyrs — Tolpuddle
+- El Chapo — Joaquín Guzmán | El Chapo trial
+- Amistad — United States v The Amistad | Amistad case
+- Emmett Till — Emmett Till trial
+- Re Canavan — Citizenship Seven | Section 44 | Dual citizenship crisis | Section 44 crisis
+- Toonen v Australia — Toonen
+
+### Tier 4: obscure (146)
+
+- Myall Creek massacre trials — Myall Creek | Myall Creek trials
+- Captain Moonlite — Andrew George Scott
+- Frank Gardiner
+- Louisa Collins
+- Ronald Ryan — Ronald Ryan trial
+- Jean Lee
+- Van Nguyen — Nguyen Tuong Van | Van Tuong Nguyen
+- Barlow and Chambers
+- Peter Greste — Al Jazeera trial
+- David Hicks
+- Witness K — Bernard Collaery | Collaery
+- David McBride
+- Richard Boyle
+- Sam Kerr — Sam Kerr trial
+- Jarryd Hayne — Hayne
+- Robert Farquharson — Farquharson
+- Julian Knight — Hoddle Street
+- Birnies — Catherine Birnie | David Birnie | Moorhouse murders
+- Claremont serial killer — Bradley Edwards | Claremont killings
+- Sef Gonzales
+- One.Tel — Jodee Rich | ASIC v Rich
+- Storm Financial
+- Kathy Jackson
+- Palmer v Western Australia — Clive Palmer
+- Cato Street Conspiracy
+- Bloody Assizes — Judge Jeffreys
+- Irving v Lipstadt — David Irving | Lipstadt
+- Gary Glitter
+- Philippe Pétain — Pétain
+- Pierre Laval
+- Vidkun Quisling — Quisling
+- Klaus Barbie — Butcher of Lyon
+- Maurice Papon
+- Danton
+- Charlotte Corday
+- Henri Landru — Landru
+- Jérôme Kerviel — Kerviel
+- Dominique Strauss-Kahn — Strauss-Kahn | DSK
+- Charlie Hebdo trial
+- Bataclan trial — November 13 trial
+- NSU trial — Beate Zschäpe
+- Stammheim — Stammheim trial | Baader-Meinhof | RAF trial
+- Reichstag fire trial — Van der Lubbe | Marinus van der Lubbe | Georgi Dimitrov | Dimitrov
+- White Rose — Sophie Scholl | Hans Scholl
+- Hitler trial — Beer Hall Putsch trial
+- Leipzig trials — Leipzig war crimes trials
+- Auschwitz trials — Frankfurt Auschwitz trials
+- Demjanjuk — Ivan Demjanjuk | John Demjanjuk
+- Bo Xilai
+- Liu Xiaobo
+- Najib Razak — 1MDB
+- Imelda Marcos
+- Trial of the Juntas — Juicio a las Juntas | Argentina 1985 | Jorge Videla | Videla
+- Manuel Noriega — Noriega
+- Carlos the Jackal
+- Nanavati case — Nanavati | K. M. Nanavati
+- Ajmal Kasab — Kasab
+- Indira Gandhi election case — Raj Narain
+- Kesavananda Bharati
+- Shah Bano
+- Bhopal trial — Bhopal
+- Zulfikar Ali Bhutto — Bhutto trial
+- Aum Shinrikyo — Shoko Asahara | Asahara
+- Carlos Ghosn — Ghosn
+- Jacob Zuma — Zuma
+- Ken Saro-Wiwa — Ogoni Nine
+- Jomo Kenyatta — Kapenguria Six
+- Boston Massacre trial
+- Haymarket trial — Haymarket | Haymarket affair
+- Leo Frank
+- Fatty Arbuckle — Roscoe Arbuckle
+- Alger Hiss
+- Hollywood Ten
+- Sam Sheppard — Dr Sam Sheppard
+- Jack Ruby
+- Sirhan Sirhan
+- James Earl Ray
+- Pentagon Papers — Daniel Ellsberg | New York Times v United States
+- My Lai — William Calley | Calley
+- Hillside Strangler
+- Dan White — Twinkie defense
+- John Hinckley — Hinckley
+- Bernhard Goetz — Subway vigilante
+- Dylann Roof
+- Ahmaud Arbery trial
+- WorldCom — Bernie Ebbers
+- Martin Shkreli
+- Michael Milken
+- Leona Helmsley
+- Robert Durst — The Jinx
+- Hunter Biden
+- Rod Blagojevich
+- Ross Ulbricht — Silk Road
+- Korematsu — Korematsu v United States
+- Tinker v Des Moines
+- New York Times v Sullivan
+- Lawrence v Texas
+- Mapp v Ohio
+- Terry v Ohio
+- Gibbons v Ogden
+- McCulloch v Maryland
+- Lochner v New York — Lochner
+- Griswold v Connecticut — Griswold
+- Kelo v New London
+- District of Columbia v Heller — DC v Heller
+- Shelby County v Holder — Shelby County
+- Texas v Johnson
+- Engel v Vitale
+- Bowers v Hardwick
+- Regents v Bakke — Bakke
+- Students for Fair Admissions — SFFA v Harvard
+- Trump v United States
+- Entick v Carrington
+- Rylands v Fletcher
+- Hadley v Baxendale
+- Salomon v Salomon
+- Wednesbury — Wednesbury case
+- M'Naghten — M'Naghten's case | McNaughton rules
+- R v Brown
+- Woolmington v DPP — Woolmington
+- Caparo v Dickman — Caparo
+- Hedley Byrne v Heller — Hedley Byrne
+- Miller case — R (Miller) v Secretary of State | Gina Miller
+- Kable v DPP — Kable
+- Re Wakim
+- Love v Commonwealth — Love and Thoms
+- Al-Kateb v Godwin — Al-Kateb
+- NZYQ
+- Pape v Commissioner of Taxation — Pape
+- Williams v Commonwealth — School chaplains case
+- Plaintiff M70 — Malaysia Solution case
+- Australian Capital Television — ACTV case
+- Sue v Hill
+- Roach v Electoral Commissioner
+- McGinty v Western Australia
+- Kartinyeri v Commonwealth — Hindmarsh Island bridge case | Hindmarsh Island
+- Yorta Yorta case — Yorta Yorta
+- Western Australia v Ward
+- Timber Creek case — Northern Territory v Griffiths
+- Sharma v Minister for the Environment
+- Briginshaw v Briginshaw — Briginshaw
+- Jaensch v Coffey
+- Rogers v Whitaker
+- Waltons Stores v Maher
+- Garcia v NAB
+- Commercial Bank v Amadio — Amadio
+
+### Tier 5: expert (28)
+
+- John Frost — Newport Rising
+- Young Irelanders
+- Clive Ponting
+- Sinyavsky–Daniel trial
+- Joseph Brodsky — Brodsky
+- Afzal Guru
+- Agartala Conspiracy Case
+- Tomoyuki Yamashita — Yamashita
+- Mohamed Morsi — Morsi
+- Delmas Treason Trial
+- Shrien Dewani
+- Gacaca courts — Gacaca
+- Laurent Gbagbo
+- Dominic Ongwen
+- Thomas Lubanga
+- Big Bill Haywood
+- Joe Hill
+- Ossian Sweet
+- Massie trial
+- Clay Shaw
+- Catonsville Nine
+- Tyco — Dennis Kozlowski
+- Raj Rajaratnam
+- Ivan Boesky
+- Bob Menendez
+- Kevin Mitnick
+- Aaron Swartz
+- Reality Winner
 
 ### Tier 6: rare jackpots (2)
 
 - Shark Arm case — Shark Arm | Shark Arm murder
 - Rupert Max Stuart — Max Stuart | Stuart case
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Trial | Court case | Case | Court | Lawsuit | Murder | Murder trial | Jury | Judge | Verdict | Inquest | Royal commission | Tribunal — "Which trial? The deep wants the name of the case or the accused."
 - Law and Order | Perry Mason | To Kill a Mockingbird | Atticus Finch | Tom Robinson | A Few Good Men | 12 Angry Men | Twelve Angry Men | Rumpole | Suits | My Cousin Vinny | Legally Blonde — "A trial from fiction. The deep wants one that really happened."
+- Jimmy Savile | Savile — "Never tried. He died before his crimes came out."
+- Edward Snowden | Snowden — "Charged, but never tried. He lives in Russia."

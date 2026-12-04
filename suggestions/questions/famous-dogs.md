@@ -6,7 +6,7 @@ Rules: Any named dog from history, film, TV, books, cartoons or the news, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (318 answers)
+## Accepted now (380 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Old Yeller — Ol' Yeller
 - Pongo — 101 Dalmatians | Dalmatians | One Hundred and One Dalmatians | Pongo and Missis | Missis
 - Perdita — Perdy
-- Lucky — Lucky from Bluey
+- Lucky — Lucky from Bluey | Pizza Dog | Lucky the Pizza Dog
 - Patch
 - Rolly
 - Penny
@@ -111,8 +111,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Belka and Strelka
 - Swansea Jack
 - Owney
-- Dog on the Tuckerbox
-- Bob the Railway Dog
+- Dog on the Tuckerbox — Gundagai dog
+- Bob the Railway Dog — Railway Bob
 - Nemo the war dog
 - Lucca — Lucca the Marine dog
 - Conan — Conan the hero dog
@@ -126,9 +126,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - King Tut
 - Dash the King Charles
 - Rufus Churchill
-- Susan the corgi — Willow | The Queen's corgis | Royal corgis | Corgis | Muick | Sandy | Candy | Vulcan
+- Susan the corgi — Willow | The Queen's corgis | Royal corgis | Corgis | Muick | Sandy | Candy | Vulcan | Susan | Dookie | Monty
 
-### Tier 3: known to fans (189)
+### Tier 3: known to fans (198)
 
 - Napoleon
 - Lafayette
@@ -248,14 +248,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dante — Dante from Coco
 - Pom Pom
 - Snowball II
-- Sam from I Am Legend
+- Sam from I Am Legend — Samantha
 - Shiloh
 - Skip — My Dog Skip
 - Jerry Lee
 - Fluke
 - Marmaduke
 - Dougal — Dougal the dog | The Magic Roundabout
-- Pudsey — Pudsey the dog
+- Pudsey — Pudsey the dog | Ashleigh and Pudsey
 - Wags the Dog — Wags
 - Bingo and Rolly — Puppy Dog Pals
 - Doggie Daddy — Augie Doggie
@@ -280,7 +280,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trixie Heeler — Trixie | Aunt Trixie
 - Nana Heeler
 - Bob Heeler
-- Rad Heeler — Rad
+- Rad Heeler — Rad | Uncle Rad
 - Chris Heeler — Bandit's mum
 - Rusty from Bluey
 - Indy
@@ -315,12 +315,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruby the rescue dog
 - Sniffer dog — Beagle Brigade
 - Kip the kelpie
-- Padfoot — Snuffles
+- Padfoot — Snuffles | Sirius Black | Sirius
 - Pal — Pal the collie
 - Old Blue — Bluey the cattle dog | Bluey the oldest dog
 - Bobi — Bobi the Rafeiro
+- Grandad Mort — Mort Heeler
+- Frisky
+- Brandy — Aunt Brandy
+- Wilfred
+- Fenton — Fenton the dog | Jesus Christ Fenton
+- Seymour — Seymour from Futurama
+- Mr Peanutbutter — Mister Peanutbutter
+- Ren Hoek — Ren
+- Timmy — Timmy the dog | Tim the dog
 
-### Tier 4: obscure (14)
+### Tier 4: obscure (64)
 
 - Garfield
 - Top Cat
@@ -336,6 +345,62 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wag the Dog
 - Hound Dog
 - Who Let the Dogs Out
+- Scamper
+- Shep — Old Shep
+- Petra
+- Goldie
+- Bonnie — Blue Peter dog | Blue Peter dogs
+- Mick the Miller
+- Yuki
+- Rob Roy
+- Asta
+- Copernicus
+- Georgette
+- Bruno
+- Little Brother
+- Belle
+- Marbles
+- Olaf
+- Cosmo — Cosmo the Spacedog
+- Lockjaw
+- Sprocket
+- Biscuit
+- Harry the Dirty Dog
+- Martha — Martha Speaks
+- Verdell
+- Otis — Otis the pug | Milo and Otis
+- Tracker
+- Ella
+- Ruff
+- Merrylegs
+- Fly — Fly from Babe
+- Dogmeat
+- Duck Hunt dog — Duck Hunt
+- Vincent — Vincent from Lost
+- Hank — Hank the Cowdog
+- Murray — Murray from Mad About You
+- Stella
+- Wellington
+- Shiro
+- Walter
+- Growlithe
+- Arcanine
+- Rockruff
+- Lycanroc
+- Lillipup
+- Yamper
+- Houndour
+- Snubbull
+- Mr Bigglesworth
+- Grumpy Cat
+- Puss in Boots
+- Cheshire Cat
+
+### Tier 5: expert (3)
+
+- Schnorbitz
+- Cadpig
+- Rex the Wonder Dog
 
 ### Tier 6: rare jackpots (3)
 
@@ -343,8 +408,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peritas
 - Owney the post office dog
 
-## Refused on purpose (1)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Dog | Doggo | Puppy | Pup | Good boy | Good girl | Rover | Fido | My dog | Lab | Labrador | Kelpie | Poodle | Dingo — "Which dog? The deep wants a name on the collar."
+- Dog | Doggo | Puppy | Pup | Good boy | Good girl | Rover | Fido | My dog | Lab | Labrador | Kelpie | Poodle | Dingo | Cattle dog | Greyhound | Bulldog | Chihuahua | German Shepherd | Beagle | Pug | Dachshund | Golden retriever | Border collie — "Which dog? The deep wants a name on the collar."
+- Hot dog | Corn dog | Sausage dog — "A dog you eat, not one you walk."
+- Coyote | Jackal | Hyena | Fox — "A wild cousin, not anyone's dog."
+- Mushu | Abu | Pascal | Rajah | Sebastian | Meeko | Flounder — "A Disney sidekick, but not a dog."

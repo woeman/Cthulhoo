@@ -19,7 +19,15 @@
     "Red spot king prawns",
     "Garlic prawns",
     "Shrimps",
-    "Shrimp cocktail"
+    "Shrimp cocktail",
+    "Glass prawns",
+    "Amaebi",
+    "Botan ebi",
+    "Sweet shrimp",
+    "Ebi nigiri",
+    "Prawn sandwich",
+    "Prawn roll",
+    "Prawn rolls"
    ],
    "tier": 1
   },
@@ -38,7 +46,12 @@
     "Pink salmon",
     "Lox",
     "Gravlax",
-    "Gravadlax"
+    "Gravadlax",
+    "Lomi salmon",
+    "Bagel and lox",
+    "Salmon bagel",
+    "Salmon sashimi",
+    "Salmon poke"
    ],
    "tier": 1
   },
@@ -52,7 +65,18 @@
     "Oysters Rockefeller",
     "Angasi oyster",
     "Native oyster",
-    "Natural oysters"
+    "Natural oysters",
+    "Coffin Bay oysters",
+    "Bluff oysters",
+    "Angasi",
+    "Sydney rock",
+    "Kilpatrick",
+    "Mornay oysters",
+    "Oysters mornay",
+    "Fried oysters",
+    "Kaki fry",
+    "Oyster shooter",
+    "Oyster shooters"
    ],
    "tier": 1
   },
@@ -74,7 +98,17 @@
     "Tuna casserole",
     "Tuna salad",
     "Tuna sandwich",
-    "Tuna melt"
+    "Tuna melt",
+    "Bluefin tuna",
+    "Toro",
+    "Otoro",
+    "Chutoro",
+    "Akami",
+    "Negitoro",
+    "Tuna tataki",
+    "Seared tuna",
+    "Tuna sashimi",
+    "Tuna poke"
    ],
    "tier": 1
   },
@@ -83,7 +117,8 @@
    "aliases": [
     "Barra",
     "Barramundy",
-    "Barrumundi"
+    "Barrumundi",
+    "Steamed barramundi"
    ],
    "tier": 1
   },
@@ -105,7 +140,10 @@
     "Crab legs",
     "Crab claws",
     "Crab meat",
-    "Mud crabs"
+    "Mud crabs",
+    "Dungeness",
+    "Stone crab claws",
+    "Crab sandwich"
    ],
    "tier": 1
   },
@@ -120,7 +158,11 @@
     "Tasmanian lobster",
     "Maine lobster",
     "Lobster tail",
-    "Crayfish tail"
+    "Crayfish tail",
+    "Lobster mornay",
+    "Lobster noodles",
+    "Ginger and shallot lobster",
+    "Lobster boil"
    ],
    "tier": 1
   },
@@ -131,7 +173,8 @@
     "Salt and pepper squid",
     "Calamari rings",
     "Squid rings",
-    "Fried calamari"
+    "Fried calamari",
+    "Crumbed calamari"
    ],
    "tier": 1
   },
@@ -151,7 +194,10 @@
     "Black mussels",
     "Green-lipped mussels",
     "Moules",
-    "Moules frites"
+    "Moules frites",
+    "Moules marinière",
+    "Cozze",
+    "Mussels in white wine"
    ],
    "tier": 2
   },
@@ -161,7 +207,11 @@
     "Scallop",
     "Saucer scallops",
     "Coquilles Saint-Jacques",
-    "Scallop pie"
+    "Scallop pie",
+    "Hotate",
+    "Scallop sashimi",
+    "Tasmanian scallop pie",
+    "Seared scallops"
    ],
    "tier": 2
   },
@@ -171,7 +221,9 @@
     "Baby octopus",
     "Grilled octopus",
     "Pulpo",
-    "Tako"
+    "Tako",
+    "Pulpo a la gallega",
+    "Polbo á feira"
    ],
    "tier": 2
   },
@@ -206,7 +258,12 @@
    "aliases": [
     "Black bream",
     "Yellowfin bream",
-    "Sea bream"
+    "Sea bream",
+    "Dorade",
+    "Daurade",
+    "Gilt-head bream",
+    "Madai",
+    "Tai"
    ],
    "tier": 2
   },
@@ -217,7 +274,14 @@
     "Cod fillet",
     "Salt cod",
     "Bacalao",
-    "Baccala"
+    "Baccala",
+    "Bacalhau",
+    "Klippfisk",
+    "Stockfish",
+    "Saltfish",
+    "Brandade",
+    "Bacalhau à Brás",
+    "Pastéis de bacalhau"
    ],
    "tier": 2
   },
@@ -225,7 +289,9 @@
    "answer": "Haddock",
    "aliases": [
     "Smoked haddock",
-    "Finnan haddie"
+    "Finnan haddie",
+    "Arbroath smokie",
+    "Arbroath smokies"
    ],
    "tier": 2
   },
@@ -279,7 +345,14 @@
     "Clam",
     "Vongole",
     "Littleneck",
-    "Vongole clams"
+    "Vongole clams",
+    "Lala",
+    "Lala clams",
+    "Akagai",
+    "Clams casino",
+    "Steamers",
+    "Steamed clams",
+    "Clambake"
    ]
   },
   {
@@ -287,21 +360,27 @@
    "tier": 2,
    "aliases": [
     "Pipi",
-    "Vongole pipis"
+    "Vongole pipis",
+    "Pippies",
+    "Pippis"
    ]
   },
   {
    "answer": "Cockles",
    "tier": 2,
    "aliases": [
-    "Cockle"
+    "Cockle",
+    "Kerang",
+    "Torigai"
    ]
   },
   {
    "answer": "Abalone",
    "aliases": [
     "Paua",
-    "Abalone steak"
+    "Abalone steak",
+    "Awabi",
+    "Paua fritters"
    ],
    "tier": 2
   },
@@ -310,7 +389,10 @@
    "aliases": [
     "Uni",
     "Sea urchins",
-    "Kina"
+    "Kina",
+    "Uni nigiri",
+    "Uni don",
+    "Sea urchin roe"
    ],
    "tier": 2
   },
@@ -327,7 +409,20 @@
     "Tobiko",
     "Masago",
     "Taramasalata",
-    "Bottarga"
+    "Bottarga",
+    "Mentaiko",
+    "Mentai",
+    "Tarako",
+    "Cod roe",
+    "Smoked cod roe",
+    "Lumpfish roe",
+    "Kazunoko",
+    "Karasumi",
+    "Beluga",
+    "Osetra",
+    "Oscietra",
+    "Sevruga",
+    "Herring roe"
    ],
    "tier": 2
   },
@@ -336,7 +431,9 @@
    "aliases": [
     "Sardine",
     "Pilchards",
-    "Pilchard"
+    "Pilchard",
+    "Iwashi",
+    "Sardines on toast"
    ],
    "tier": 2
   },
@@ -345,13 +442,20 @@
    "aliases": [
     "Anchovy",
     "Anchovy fillets",
-    "Boquerones"
+    "Boquerones",
+    "Ikan bilis",
+    "Gildas",
+    "Gilda"
    ],
    "tier": 2
   },
   {
    "answer": "Mackerel",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Saba",
+    "Saba shioyaki"
+   ]
   },
   {
    "answer": "Kingfish",
@@ -360,7 +464,11 @@
     "Hiramasa",
     "Yellowtail",
     "Amberjack",
-    "Hamachi"
+    "Hamachi",
+    "Buri",
+    "Kanpachi",
+    "Shima aji",
+    "Yellowtail sashimi"
    ]
   },
   {
@@ -410,7 +518,10 @@
   },
   {
    "answer": "Flounder",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Hirame"
+   ]
   },
   {
    "answer": "Sole",
@@ -510,7 +621,8 @@
    "aliases": [
     "Red herring",
     "Bloater",
-    "Buckling"
+    "Buckling",
+    "Sild"
    ]
   },
   {
@@ -608,7 +720,10 @@
     "Sea grapes",
     "Samphire",
     "Sea asparagus",
-    "Sea vegetables"
+    "Sea vegetables",
+    "Sea lettuce",
+    "Agar",
+    "Agar agar"
    ],
    "lenient": [
     {
@@ -655,7 +770,9 @@
   {
    "answer": "Cuttlefish",
    "aliases": [
-    "Sepia"
+    "Sepia",
+    "Cuttlefish ink",
+    "Sotong"
    ],
    "tier": 3
   },
@@ -665,7 +782,9 @@
     "Scampi",
     "Dublin Bay prawn",
     "Langoustines",
-    "Norway lobster"
+    "Norway lobster",
+    "Scampi tails",
+    "Shrimp scampi"
    ],
    "tier": 3
   },
@@ -677,7 +796,10 @@
     "Crayfish boil",
     "Crab boil",
     "Seafood boil",
-    "Low country boil"
+    "Low country boil",
+    "Mudbugs",
+    "Mudbug",
+    "Crawfish étouffée"
    ],
    "tier": 3
   },
@@ -688,7 +810,8 @@
     "Winkles",
     "Sea snails",
     "Periwinkle",
-    "Turban shell"
+    "Turban shell",
+    "Sazae"
    ]
   },
   {
@@ -717,7 +840,11 @@
     "Cebiche",
     "Kokoda",
     "Ika mata",
-    "Kinilaw"
+    "Kinilaw",
+    "Tiradito",
+    "Leche de tigre",
+    "Oka",
+    "Oka i'a"
    ]
   },
   {
@@ -741,7 +868,9 @@
    "tier": 3,
    "aliases": [
     "New England clam chowder",
-    "Manhattan clam chowder"
+    "Manhattan clam chowder",
+    "Manhattan chowder",
+    "Seafood chowder"
    ]
   },
   {
@@ -766,7 +895,12 @@
    "tier": 3,
    "aliases": [
     "Thai fish cakes",
-    "Tod man pla"
+    "Tod man pla",
+    "Kamaboko",
+    "Narutomaki",
+    "Chikuwa",
+    "Fish tofu",
+    "Otak-otak"
    ]
   },
   {
@@ -783,7 +917,11 @@
     "Spaghetti marinara",
     "Spaghetti alle vongole",
     "Spaghetti vongole",
-    "Linguine alle vongole"
+    "Linguine alle vongole",
+    "Marinara mix",
+    "Marinara",
+    "Seafood pasta",
+    "Seafood linguine"
    ]
   },
   {
@@ -798,14 +936,18 @@
   {
    "answer": "Shark",
    "aliases": [
-    "Shark fin"
+    "Shark fin",
+    "Shark fin soup"
    ],
    "tier": 3
   },
   {
    "answer": "Stingray",
    "aliases": [
-    "Skate"
+    "Skate",
+    "Sambal stingray",
+    "BBQ stingray",
+    "Ikan pari"
    ],
    "tier": 3
   },
@@ -826,6 +968,10 @@
   },
   {
    "answer": "Monkfish",
+   "aliases": [
+    "Monkfish liver",
+    "Ankimo"
+   ],
    "tier": 3
   },
   {
@@ -896,14 +1042,18 @@
     "Beer-battered fish",
     "Grilled fish",
     "Crumbed fish",
-    "Fish supper"
+    "Fish supper",
+    "Steamed fish",
+    "Sweet and sour fish",
+    "Ikan bakar"
    ]
   },
   {
    "answer": "Fish tacos",
    "tier": 2,
    "aliases": [
-    "Fish taco"
+    "Fish taco",
+    "Baja fish tacos"
    ]
   },
   {
@@ -942,7 +1092,12 @@
   },
   {
    "answer": "Fish curry",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Goan fish curry",
+    "Fish amok",
+    "Amok trey"
+   ]
   },
   {
    "answer": "Prawn curry",
@@ -981,7 +1136,9 @@
    "aliases": [
     "Prawn tempura",
     "Ebi",
-    "Ebi fry"
+    "Ebi fry",
+    "Ebi tempura",
+    "Fish tempura"
    ]
   },
   {
@@ -1018,7 +1175,8 @@
    "answer": "Conch",
    "tier": 3,
    "aliases": [
-    "Conch fritters"
+    "Conch fritters",
+    "Gong gong"
    ]
   },
   {
@@ -1037,7 +1195,8 @@
    "answer": "Geoduck",
    "tier": 3,
    "aliases": [
-    "Geoduck clam"
+    "Geoduck clam",
+    "Mirugai"
    ]
   },
   {
@@ -1077,7 +1236,8 @@
    "tier": 3,
    "aliases": [
     "Chili crab",
-    "Singapore chilli crab"
+    "Singapore chilli crab",
+    "Chilli mud crab"
    ]
   },
   {
@@ -1096,7 +1256,16 @@
     "Temaki",
     "Poke",
     "Poke bowl",
-    "Chirashi"
+    "Chirashi",
+    "Futomaki",
+    "Dragon roll",
+    "Rainbow roll",
+    "Philadelphia roll",
+    "Spicy tuna roll",
+    "Salmon avocado roll",
+    "Salmon onigiri",
+    "Tuna mayo onigiri",
+    "Tuna onigiri"
    ]
   },
   {
@@ -1151,7 +1320,9 @@
    "tier": 3,
    "aliases": [
     "Whitebait fritters",
-    "Whitebait fritter"
+    "Whitebait fritter",
+    "Shirasu",
+    "Whitebait omelette"
    ]
   },
   {
@@ -1168,14 +1339,19 @@
    "tier": 3,
    "aliases": [
     "Salmon rissoles",
-    "Salmon cakes"
+    "Salmon cakes",
+    "Salmon croquettes",
+    "Tuna patties",
+    "Fish rissoles",
+    "Tuna rissoles"
    ]
   },
   {
    "answer": "Fish burger",
    "tier": 3,
    "aliases": [
-    "Filet-O-Fish"
+    "Filet-O-Fish",
+    "Fish sandwich"
    ]
   },
   {
@@ -1195,7 +1371,10 @@
    "tier": 3,
    "aliases": [
     "Krupuk",
-    "Kerupuk"
+    "Kerupuk",
+    "Prawn chips",
+    "Krupuk udang",
+    "Keropok"
    ]
   },
   {
@@ -1203,7 +1382,10 @@
    "tier": 3,
    "aliases": [
     "Nuoc mam",
-    "Garum"
+    "Garum",
+    "Colatura",
+    "Patis",
+    "Nam pla"
    ]
   },
   {
@@ -1284,7 +1466,8 @@
    "aliases": [
     "Sea mullet",
     "Yellow-eye mullet",
-    "Mullet roe"
+    "Mullet roe",
+    "Rouget"
    ]
   },
   {
@@ -1546,7 +1729,8 @@
    "tier": 3,
    "aliases": [
     "Smelts",
-    "Capelin"
+    "Capelin",
+    "Shishamo"
    ]
   },
   {
@@ -1568,7 +1752,8 @@
    "answer": "Escolar",
    "tier": 3,
    "aliases": [
-    "Butterfish escolar"
+    "Butterfish escolar",
+    "Oilfish"
    ]
   },
   {
@@ -1649,7 +1834,8 @@
    "tier": 3,
    "aliases": [
     "Unadon",
-    "Kabayaki"
+    "Kabayaki",
+    "Hitsumabushi"
    ]
   },
   {
@@ -1665,7 +1851,10 @@
    "tier": 3,
    "aliases": [
     "Oyster omelet",
-    "O-a-chian"
+    "O-a-chian",
+    "Orh luak",
+    "Or luak",
+    "Oyster cake"
    ]
   },
   {
@@ -1740,6 +1929,307 @@
    "lenient": [
     {
      "line": "Seafood in name, at least. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Coconut prawns",
+   "tier": 3,
+   "aliases": [
+    "Coconut shrimp"
+   ]
+  },
+  {
+   "answer": "Popcorn shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Butter prawns",
+   "tier": 3
+  },
+  {
+   "answer": "Cereal prawns",
+   "tier": 3
+  },
+  {
+   "answer": "Salted egg prawns",
+   "tier": 3
+  },
+  {
+   "answer": "Drunken prawns",
+   "tier": 3
+  },
+  {
+   "answer": "Prawn sambal",
+   "tier": 3,
+   "aliases": [
+    "Sambal udang"
+   ]
+  },
+  {
+   "answer": "Prawn mee",
+   "tier": 3,
+   "aliases": [
+    "Hae mee",
+    "Har mee"
+   ]
+  },
+  {
+   "answer": "Marlin",
+   "tier": 3,
+   "aliases": [
+    "Blue marlin",
+    "Smoked marlin"
+   ]
+  },
+  {
+   "answer": "Sailfish",
+   "tier": 3
+  },
+  {
+   "answer": "Black cod",
+   "tier": 3,
+   "aliases": [
+    "Sablefish",
+    "Miso black cod"
+   ]
+  },
+  {
+   "answer": "Lamprey",
+   "tier": 3,
+   "aliases": [
+    "Lamprey pie"
+   ]
+  },
+  {
+   "answer": "Saury",
+   "tier": 3,
+   "aliases": [
+    "Pacific saury",
+    "Sanma"
+   ]
+  },
+  {
+   "answer": "Horse mackerel",
+   "tier": 3,
+   "aliases": [
+    "Jack mackerel",
+    "Aji"
+   ]
+  },
+  {
+   "answer": "Hokke",
+   "tier": 3,
+   "aliases": [
+    "Atka mackerel"
+   ]
+  },
+  {
+   "answer": "Fugu",
+   "aliases": [
+    "Pufferfish",
+    "Blowfish"
+   ],
+   "tier": 3,
+   "lore": "Served in Japan only by chefs licensed to cut away the poison, which no cooking destroys."
+  },
+  {
+   "answer": "Milt",
+   "tier": 4,
+   "aliases": [
+    "Shirako",
+    "Cod milt",
+    "Soft roe"
+   ]
+  },
+  {
+   "answer": "Fish maw",
+   "tier": 4,
+   "aliases": [
+    "Swim bladder"
+   ]
+  },
+  {
+   "answer": "Seafood congee",
+   "tier": 4,
+   "aliases": [
+    "Fish congee",
+    "Abalone congee"
+   ]
+  },
+  {
+   "answer": "Hairy crab",
+   "tier": 4,
+   "aliases": [
+    "Mitten crab",
+    "Chinese mitten crab"
+   ]
+  },
+  {
+   "answer": "Drunken crab",
+   "tier": 4
+  },
+  {
+   "answer": "Salted egg crab",
+   "tier": 4,
+   "aliases": [
+    "Salted egg yolk crab"
+   ]
+  },
+  {
+   "answer": "Squat lobster",
+   "tier": 4
+  },
+  {
+   "answer": "Kaisendon",
+   "tier": 4,
+   "aliases": [
+    "Seafood rice bowl",
+    "Chirashi don",
+    "Tekka don",
+    "Ikura don"
+   ]
+  },
+  {
+   "answer": "Salted fish",
+   "tier": 4,
+   "aliases": [
+    "Ham yu",
+    "Ikan masin"
+   ]
+  },
+  {
+   "answer": "Shrimp paste",
+   "tier": 4,
+   "aliases": [
+    "Belacan",
+    "Belachan",
+    "Blachan",
+    "Terasi",
+    "Kapi",
+    "Bagoong"
+   ]
+  },
+  {
+   "answer": "Pla ra",
+   "tier": 4,
+   "aliases": [
+    "Fesikh"
+   ]
+  },
+  {
+   "answer": "Escabeche",
+   "tier": 4,
+   "aliases": [
+    "Escovitch fish"
+   ]
+  },
+  {
+   "answer": "Ackee and saltfish",
+   "tier": 4
+  },
+  {
+   "answer": "Fish tea",
+   "tier": 4
+  },
+  {
+   "answer": "Fideuà",
+   "tier": 4
+  },
+  {
+   "answer": "Cataplana",
+   "tier": 4
+  },
+  {
+   "answer": "Vatapá",
+   "tier": 4
+  },
+  {
+   "answer": "Limpets",
+   "tier": 4,
+   "aliases": [
+    "Limpet"
+   ]
+  },
+  {
+   "answer": "Chitons",
+   "tier": 4,
+   "aliases": [
+    "Chiton"
+   ]
+  },
+  {
+   "answer": "Goose barnacles",
+   "tier": 4,
+   "aliases": [
+    "Percebes",
+    "Barnacles"
+   ]
+  },
+  {
+   "answer": "Sea squirt",
+   "tier": 4,
+   "aliases": [
+    "Sea pineapple",
+    "Hoya"
+   ]
+  },
+  {
+   "answer": "XO sauce",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A sauce with the sea hidden in it, dried scallops or anchovies. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Worcestershire sauce",
+   "tier": 4,
+   "aliases": [
+    "Worcester sauce"
+   ],
+   "lenient": [
+    {
+     "line": "A sauce with the sea hidden in it, dried scallops or anchovies. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fish stock",
+   "aliases": [
+    "Fish broth",
+    "Fumet"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Bones and heads simmered down. A seafood in liquid form, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Escargot",
+   "aliases": [
+    "Snails"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A snail of the garden, not the sea. The deep counts it, slowly."
+    }
+   ]
+  },
+  {
+   "answer": "Potato scallop",
+   "aliases": [
+    "Potato scallops",
+    "Potato cake"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "No scallop in it, only potato, but the fish shop sells it. The deep allows it."
     }
    ]
   }

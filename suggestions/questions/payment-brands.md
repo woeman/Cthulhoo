@@ -6,13 +6,13 @@ Rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (335 answers)
+## Accepted now (400 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Visa — Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza
+- Visa — Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza | Visa gift card
 - Mastercard — Master | Mastercard Debit | Maestro | Cirrus | Mastercard World | World Elite Mastercard | Mastercharge
 - American Express — Amex Gold
 - Amex — Amex card
@@ -35,14 +35,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cash App — Square Cash | Square | Block | Square reader | Square terminal
 - Stripe
 - JCB — Japan Credit Bureau | JCB card
-- UnionPay — China UnionPay | CUP
+- UnionPay — China UnionPay | CUP | UnionPay QuickPass | Cloud QuickPass | QuickPass
 - Alipay — Alipay HK | Ant Pay | Alipay plus
 - WeChat Pay — Weixin Pay | Tenpay | Weixin
 - BPAY
 - PayID — Osko | NPP | New Payments Platform
 - Bitcoin — Crypto | Crypto.com card | Coinbase Card | Binance Card | BTC | BNB
 
-### Tier 3: known to fans (303)
+### Tier 3: known to fans (305)
 
 - Humm — Hummgroup | Humm90
 - Flexigroup
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Go Mastercard
 - 28 Degrees — 28 Degrees Mastercard | 28 Degrees card | Coles Mastercard
 - Woolworths card
-- Qantas Money — Qantas card
+- Qantas Money — Qantas card | Qantas Amex | Qantas American Express | Qantas Travel Money
 - Virgin Money
 - Zelle
 - Wise
@@ -97,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - SmartRider
 - MetroCard
 - Amazon Pay
-- Shop Pay — Shopify Pay
+- Shop Pay — Shopify Pay | Shopify Payments
 - Meta Pay
 - Facebook Pay
 - Microsoft Pay
@@ -106,8 +106,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Visa Checkout
 - Barclaycard — Barclays card
 - Capital One
-- Chase Sapphire — Sapphire
-- Citi — Citibank card | Citi card
+- Chase Sapphire — Sapphire | Chase | Chase card
+- Citi — Citibank card | Citi card | Citibank
 - Amex Platinum — Platinum card
 - Gold card — Gold Amex
 - Bankcard — BankAmericard | BankAmericard Visa | Bankcard Australia
@@ -116,12 +116,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Up Bank
 - ING
 - Macquarie card
-- CommBank
+- CommBank — CommBank app | CommBank Yello
 - NetBank
 - Westpac
-- ANZ
+- ANZ — ANZ Plus | ANZ app
 - NAB
-- Bankwest
+- Bankwest — Bankwest Breeze | Breeze card
 - Suncorp
 - St George
 - Bendigo Bank
@@ -175,7 +175,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Napas
 - PromptPay
 - DuitNow
-- NETS
+- NETS — NETS FlashPay
 - EasyCard
 - Jaringan Prima
 - GPN
@@ -347,6 +347,77 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bitcoin ATM — Crypto ATM
 - ATM — Cash machine | Hole in the wall | Cashpoint | Redi teller | Handybank
 - Libra — Diem
+- IOU
+- Barter
+
+### Tier 4: obscure (44)
+
+- Macquarie — Macquarie Bank
+- Ubank
+- Zeller
+- Smartpay
+- SumUp
+- Westpac Presto — Presto
+- BPOINT
+- Airwallex
+- Travelex
+- Cash Passport — Travelex Cash Passport
+- Ultimate gift card — Ultimate card
+- Steam Wallet
+- Atome
+- Tabby
+- Tamara
+- Scalapay
+- Paidy
+- Uplift
+- Katapult
+- Alma
+- BACS
+- CHAPS
+- Bank Giro — Giro
+- JazzCash
+- Easypaisa
+- bKash
+- Nagad
+- Yoco
+- SnapScan
+- Zapper
+- Kaspi — Kaspi.kz
+- EZ-Link
+- JD Pay
+- T-money
+- Mada
+- Fitbit Pay
+- Garmin Pay
+- Monopoly money
+- Galleons — Gringotts
+- Bottle caps
+- Imperial credits
+- Latinum — Gold-pressed latinum
+- V-Bucks
+- Robux
+
+### Tier 5: expert (19)
+
+- 86 400
+- Limepay
+- eWAY
+- Pin Payments
+- Meeza
+- KNET
+- InstaPay
+- Przelewy24
+- Neosurf
+- WebMoney
+- iPass
+- Coins.ph
+- VNPay
+- Humo
+- UzCard
+- Clover
+- Elavon
+- Heartland Payment Systems
+- Lightspeed Payments
 
 ### Tier 6: rare jackpots (6)
 

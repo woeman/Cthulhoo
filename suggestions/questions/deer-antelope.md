@@ -6,7 +6,7 @@ Rules: Any species of deer, antelope, gazelle or their close kin, by common name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (101 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reindeer — Caribou | Rain deer | Barren-ground caribou | Woodland caribou
 - Red deer — Red stag | Scottish red deer | Monarch of the Glen
 - Moose — Elk | Eurasian elk | Alces
-- Gazelle — Gazelles | Thomson's gazelle | Grant's gazelle | Thomson gazelle | Tommy | Tommies | Grant gazelle | Dorcas gazelle | Goitered gazelle | Mongolian gazelle | Dama gazelle | Mountain gazelle | Speke's gazelle | Red-fronted gazelle | Soemmerring's gazelle | Rhim gazelle | Slender-horned gazelle | Cuvier's gazelle
+- Gazelle — Gazelles | Thomson's gazelle | Grant's gazelle | Thomson gazelle | Tommy | Tommies | Grant gazelle | Dorcas gazelle | Goitered gazelle | Mongolian gazelle | Dama gazelle | Mountain gazelle | Speke's gazelle | Red-fronted gazelle | Soemmerring's gazelle | Rhim gazelle | Slender-horned gazelle | Cuvier's gazelle | Dzeren | Arabian gazelle | Addra | Mhorr gazelle | Red gazelle | Queen of Sheba's gazelle | Saudi gazelle
 - Impala — Black-faced impala
 - Fallow deer — Fallow | Fallow buck | Fallow doe | White fallow deer
 
@@ -23,10 +23,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Roe deer — Roe | Roebuck | Siberian roe deer
 - Wapiti — American elk | Rocky Mountain elk | Roosevelt elk | Tule elk | Manitoban elk
-- White-tailed deer — Whitetail | Virginia deer | Key deer
+- White-tailed deer — Whitetail | Virginia deer | Key deer | Columbian white-tailed deer | Coues deer | Coues white-tailed deer
 - Mule deer — Black-tailed deer | Blacktail | Sitka deer
 - Sika deer — Sika | Japanese deer | Spotted sika
-- Muntjac — Barking deer | Muntjak | Reeves's muntjac | Indian muntjac
+- Muntjac — Barking deer | Muntjak | Reeves's muntjac | Indian muntjac | Giant muntjac | Roosevelt's muntjac | Fea's muntjac | Leaf muntjac | Truong Son muntjac
 - Chital — Spotted deer | Axis deer | Cheetal
 - Sambar — Sambar deer | Sambhar | Sambur
 - Rusa deer — Rusa | Javan rusa | Timor deer | Sunda sambar
@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pudu — Southern pudu | Northern pudu
 - Wildebeest — Gnu | Blue wildebeest | Black wildebeest | White-tailed gnu | Brindled gnu
 - Springbok — Springbuck
-- Oryx — Gemsbok | Arabian oryx | Scimitar oryx | Gemsbuck | Beisa oryx | Fringe-eared oryx | White oryx
+- Oryx — Gemsbok | Arabian oryx | Scimitar oryx | Gemsbuck | Beisa oryx | Fringe-eared oryx | White oryx | Scimitar-horned oryx
 - Kudu — Greater kudu | Lesser kudu | Koodoo
 - Eland — Common eland | Giant eland | Cape eland | Lord Derby eland
 - Pronghorn — Pronghorn antelope | American antelope | Prongbuck
@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nyala — Mountain nyala | Lowland nyala
 - Sable antelope — Sable | Giant sable | Palanca negra
 
-### Tier 3: known to fans (68)
+### Tier 3: known to fans (69)
 
 - Roan antelope — Roan
 - Hartebeest — Topi | Red hartebeest | Lichtenstein's hartebeest | Coke's hartebeest | Kongoni | Tsessebe | Sassaby | Bontebok | Blesbok | Hirola | Hunter's antelope | Tiang
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steenbok — Steinbok | Steenbuck
 - Waterbuck — Defassa waterbuck | Ellipsen waterbuck
 - Reedbuck — Mountain reedbuck | Bohor reedbuck | Southern reedbuck
-- Bushbuck — Harnessed antelope | Imbabala
+- Bushbuck — Harnessed antelope | Imbabala | Harnessed bushbuck | Kéwel
 - Sitatunga — Marshbuck
 - Lechwe — Red lechwe | Kafue lechwe | Nile lechwe | Mrs Gray's lechwe
 - Puku
@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rhebok — Grey rhebok | Vaal rhebok
 - Tibetan gazelle — Goa
 - Przewalski's gazelle
-- Philippine deer — Visayan spotted deer | Calamian deer | Bawean deer | Kuhl's deer
+- Philippine deer — Visayan spotted deer | Calamian deer | Bawean deer | Kuhl's deer | Philippine spotted deer
 - Thorold's deer — White-lipped deer
 - Schomburgk's deer
 - Barbary stag — Atlas deer
@@ -118,14 +118,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antelope jackrabbit — Jackalope
 - Megaloceros giganteus — Great elk
 - Bluebuck — Blue antelope
+- Saola — Asian unicorn
+
+### Tier 4: obscure (7)
+
+- Mouflon
+- Argali
+- Bighorn sheep — Bighorn
+- Dall sheep
+- Prongs — Stag Patronus | Harry's Patronus
+- White Hart
+- Ceryneian Hind — Cerynitian Hind
 
 ### Tier 6: rare jackpots (1)
 
 - Irish elk — Giant deer | Megaloceros
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Deer | Antelope | Doe | Stag | Buck | Fawn | Hind | Antler | Antlers | Venison — "Which kind? The deep wants a name."
-- Kangaroo | Goat | Sheep | Horse | Giraffe | Camel | Llama — "A grazer, but not a deer or antelope."
+- Deer | Antelope | Doe | Stag | Buck | Fawn | Hind | Antler | Antlers | Venison | Hart — "Which kind? The deep wants a name."
+- Kangaroo | Goat | Sheep | Horse | Giraffe | Camel | Llama | Wallaby | Wombat | Alpaca | Vicuña | Guanaco — "A grazer, but not a deer or antelope."
+- Bison | Buffalo | Water buffalo | Yak | Cow — "Cattle, cousins of the antelope, but not close enough."
+- Milwaukee Bucks | John Deere | Dear John | Antelope Canyon | Chevrolet Impala | Impala car | Golden Hind — "A name borrowed from the herd, not the animal."

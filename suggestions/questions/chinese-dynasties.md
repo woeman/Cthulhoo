@@ -6,14 +6,14 @@ Rules: Any dynasty or era of imperial China, from legend to the Qing, by its usu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (113 answers)
+## Accepted now (139 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Ming — Ming dynasty | Ming Empire | Great Ming | Ming China
-- Qing — Qing dynasty | Ching | Manchu | Manchu dynasty | Ching dynasty | Qing Empire | Great Qing | Manchu Qing | Qing China | Ching Empire
+- Ming — Ming dynasty | Ming Empire | Great Ming | Ming China | Ming vase | Ming vases
+- Qing — Qing dynasty | Ching | Manchu | Manchu dynasty | Ching dynasty | Qing Empire | Great Qing | Manchu Qing | Qing China | Ching Empire | Aisin Gioro | Manchus
 - Han — Han dynasty | Han Empire | Han China
 - Tang — Tang dynasty | Tang Empire | Tang China
 - Song — Song dynasty | Sung | Sung dynasty | Song Empire | Sung Empire | Song China
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (19)
 
-- Yuan — Yuan dynasty | Mongol dynasty | Kublai Khan | Yuan Empire | Great Yuan | Mongol Yuan | Kublai | Genghis Khan | Mongol Empire
+- Yuan — Yuan dynasty | Mongol dynasty | Kublai Khan | Yuan Empire | Great Yuan | Mongol Yuan | Kublai | Genghis Khan | Mongol Empire | Mongols | Mongol
 - Zhou — Zhou dynasty | Chou | Chou dynasty | Western Zhou | Eastern Zhou | Western Chou | Eastern Chou | Zhou Empire
 - Shang — Shang dynasty | Yin | Shang-Yin | Yin dynasty
 - Xia — Xia dynasty | Hsia | Hsia dynasty | Hsia Empire
@@ -37,17 +37,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wu — Eastern Wu | Wu kingdom | Kingdom of Wu | Sun Wu
 - Warring States — Warring States period
 - Spring and Autumn — Spring and Autumn period
-- Republic of China — ROC | People's Republic | PRC | Communist China
+- Republic of China — ROC | People's Republic | PRC | Communist China | Beiyang government | Kuomintang | KMT | Nationalist China | Nationalist government
 - Warring States era
 - Spring and Autumn era
 
-### Tier 3: known to fans (86)
+### Tier 3: known to fans (110)
 
 - Liao — Khitan | Liao dynasty | Khitan Liao | Kitan
 - Jurchen Jin — Later Jin
 - Western Xia — Tangut | Xi Xia | Tangut Xia | Western Hsia
 - Xin — Xin dynasty | Wang Mang | Hsin
-- Northern Wei — Tuoba Wei
+- Northern Wei — Tuoba Wei | Tuoba | Yuan Wei
 - Eastern Wei
 - Western Wei
 - Northern Qi
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Five Dynasties period
 - Ten Kingdoms
 - Sixteen Kingdoms period
-- Northern and Southern — Southern and Northern dynasties
+- Northern and Southern — Southern and Northern dynasties | Northern dynasties | Southern dynasties
 - Six Dynasties period
 - Zheng — Kingdom of Tungning | Tungning | Koxinga
 - Three Feudatories
@@ -125,19 +125,50 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dian — Dian kingdom
 - Gojoseon
 - Yellow Emperor — Huangdi | Three Sovereigns and Five Emperors | Five Emperors | Three Sovereigns
-- Nurhaci — Puyi | Last Emperor | Cixi | Empress Dowager Cixi | Kangxi | Qianlong
-- Hongwu — Yongle | Zhu Yuanzhang | Zheng He
+- Nurhaci — Puyi | Last Emperor | Cixi | Empress Dowager Cixi | Kangxi | Qianlong | Yongzheng | Shunzhi | Daoguang | Xianfeng | Tongzhi | Guangxu | Xuantong | Hong Taiji
+- Hongwu — Yongle | Zhu Yuanzhang | Zheng He | Jiajing | Wanli | Chongzhen | Jianwen
 - Terracotta Army — Terracotta Warriors | First Emperor
 - Taiwan — Republic of China on Taiwan
+- Northern Yan
+- Southern Yan
+- Western Yan
+- Southern Liang
+- Former Liang
+- Helian Xia — Xia of Helian
+- Gaochang
+- Yang Wu — Wu of Yang
+- Great Xi — Xi dynasty
+- Great Shun
+- Liu Bang — Emperor Gaozu of Han
+- Han Wudi — Emperor Wu of Han
+- Cao Cao
+- Liu Bei
+- Sun Quan
+- Zhuge Liang
+- Romance of the Three Kingdoms
+- Dynasty Warriors
+- Li Shimin — Tang Taizong | Emperor Taizong
+- Xuanzong — Emperor Xuanzong
+- Yang Guifei
+- Zhao Kuangyin — Song Taizu
+- Huizong — Emperor Huizong
+- Great Wall — Great Wall of China
+
+### Tier 4: obscure (2)
+
+- Manchukuo — Empire of Manchukuo
+- Grand Canal
 
 ### Tier 6: rare jackpots (2)
 
-- Hongxian — Empire of China 1915 | Yuan Shikai
+- Hongxian — Empire of China 1915 | Yuan Shikai | Empire of China
 - Taiping Heavenly Kingdom — Taiping | Heavenly Kingdom
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Dynasty | Emperor | Empire | China | Chinese | Chinese empire | Mandate of Heaven | Imperial China — "Which dynasty? The deep wants it by name."
-- Joseon | Goryeo | Tokugawa | Edo | Meiji | Mughal | Nguyen | Ly dynasty | Tran dynasty | Habsburg | Tudor | Romanov — "A dynasty, but not a Chinese one."
+- Dynasty | Emperor | Empire | China | Chinese | Chinese empire | Mandate of Heaven | Imperial China | Celestial Empire | Middle Kingdom | Zhongguo | Cathay | Dynasties — "Which dynasty? The deep wants it by name."
+- Joseon | Goryeo | Tokugawa | Edo | Meiji | Mughal | Nguyen | Ly dynasty | Tran dynasty | Habsburg | Tudor | Romanov | Silla | Baekje | Goguryeo | Later Le | Le dynasty | Ashikaga | Kamakura | Yamato | Gupta | Maurya | Ottoman | Safavid | Bourbon | Plantagenet | Windsor — "A dynasty, but not a Chinese one."
+- Xiongnu | Xianbei | Rouran | Gokturks | Uyghur Khaganate | Tibetan Empire | Tubo — "A people or empire beyond the Wall, not a Chinese dynasty, though some ruled in China later."
+- Luoyang | Kaifeng | Hangzhou | Nanjing | Beijing | Forbidden City — "A capital or palace of the emperors, not a dynasty."

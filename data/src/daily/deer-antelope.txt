@@ -7,15 +7,15 @@ rules: Any species of deer, antelope, gazelle or their close kin, by common name
 1 Reindeer | Caribou | Rain deer | Barren-ground caribou | Woodland caribou
 1 Red deer | Red stag | Scottish red deer | Monarch of the Glen
 1 Moose | Elk | Eurasian elk | Alces
-1 Gazelle | Gazelles | Thomson's gazelle | Grant's gazelle | Thomson gazelle | Tommy | Tommies | Grant gazelle | Dorcas gazelle | Goitered gazelle | Mongolian gazelle | Dama gazelle | Mountain gazelle | Speke's gazelle | Red-fronted gazelle | Soemmerring's gazelle | Rhim gazelle | Slender-horned gazelle | Cuvier's gazelle
+1 Gazelle | Gazelles | Thomson's gazelle | Grant's gazelle | Thomson gazelle | Tommy | Tommies | Grant gazelle | Dorcas gazelle | Goitered gazelle | Mongolian gazelle | Dama gazelle | Mountain gazelle | Speke's gazelle | Red-fronted gazelle | Soemmerring's gazelle | Rhim gazelle | Slender-horned gazelle | Cuvier's gazelle | Dzeren | Arabian gazelle | Addra | Mhorr gazelle | Red gazelle | Queen of Sheba's gazelle | Saudi gazelle
 1 Impala | Black-faced impala
 1 Fallow deer | Fallow | Fallow buck | Fallow doe | White fallow deer
 2 Roe deer | Roe | Roebuck | Siberian roe deer
 2 Wapiti | American elk | Rocky Mountain elk | Roosevelt elk | Tule elk | Manitoban elk
-2 White-tailed deer | Whitetail | Virginia deer | Key deer
+2 White-tailed deer | Whitetail | Virginia deer | Key deer | Columbian white-tailed deer | Coues deer | Coues white-tailed deer
 2 Mule deer | Black-tailed deer | Blacktail | Sitka deer
 2 Sika deer | Sika | Japanese deer | Spotted sika
-2 Muntjac | Barking deer | Muntjak | Reeves's muntjac | Indian muntjac
+2 Muntjac | Barking deer | Muntjak | Reeves's muntjac | Indian muntjac | Giant muntjac | Roosevelt's muntjac | Fea's muntjac | Leaf muntjac | Truong Son muntjac
 2 Chital | Spotted deer | Axis deer | Cheetal
 2 Sambar | Sambar deer | Sambhar | Sambur
 2 Rusa deer | Rusa | Javan rusa | Timor deer | Sunda sambar
@@ -26,7 +26,7 @@ rules: Any species of deer, antelope, gazelle or their close kin, by common name
 2 Pudu | Southern pudu | Northern pudu
 2 Wildebeest | Gnu | Blue wildebeest | Black wildebeest | White-tailed gnu | Brindled gnu
 2 Springbok | Springbuck
-2 Oryx | Gemsbok | Arabian oryx | Scimitar oryx | Gemsbuck | Beisa oryx | Fringe-eared oryx | White oryx
+2 Oryx | Gemsbok | Arabian oryx | Scimitar oryx | Gemsbuck | Beisa oryx | Fringe-eared oryx | White oryx | Scimitar-horned oryx
 2 Kudu | Greater kudu | Lesser kudu | Koodoo
 2 Eland | Common eland | Giant eland | Cape eland | Lord Derby eland
 2~ Pronghorn | Pronghorn antelope | American antelope | Prongbuck :: The pronghorn is not a true antelope, but everyone calls it one. The deep does too.
@@ -49,7 +49,7 @@ rules: Any species of deer, antelope, gazelle or their close kin, by common name
 3 Steenbok | Steinbok | Steenbuck
 3 Waterbuck | Defassa waterbuck | Ellipsen waterbuck
 3 Reedbuck | Mountain reedbuck | Bohor reedbuck | Southern reedbuck
-3 Bushbuck | Harnessed antelope | Imbabala
+3 Bushbuck | Harnessed antelope | Imbabala | Harnessed bushbuck | Kéwel
 3 Sitatunga | Marshbuck
 3 Lechwe | Red lechwe | Kafue lechwe | Nile lechwe | Mrs Gray's lechwe
 3 Puku
@@ -68,13 +68,20 @@ rules: Any species of deer, antelope, gazelle or their close kin, by common name
 3 Mountain goat | Rocky Mountain goat
 3+~ Rudolph / Rudolph the Red-Nosed Reindeer / Rudolf | Bambi / Faline / Ronno / The Great Prince / Great Prince of the Forest :: A famous deer by name. The deep allows it.
 6 Irish elk | Giant deer | Megaloceros :: An Ice Age deer with antlers up to 3.6 m across, the largest of any deer. It died out about 7,700 years ago, in Siberia.
-x Deer | Antelope | Doe | Stag | Buck | Fawn | Hind | Antler | Antlers | Venison :: Which kind? The deep wants a name.
-x Kangaroo | Goat | Sheep | Horse | Giraffe | Camel | Llama :: A grazer, but not a deer or antelope.
+x Deer | Antelope | Doe | Stag | Buck | Fawn | Hind | Antler | Antlers | Venison | Hart :: Which kind? The deep wants a name.
+x Kangaroo | Goat | Sheep | Horse | Giraffe | Camel | Llama | Wallaby | Wombat | Alpaca | Vicuña | Guanaco :: A grazer, but not a deer or antelope.
 # Widened 29 Nov 2026
 3+ Four-horned antelope / Chousingha | Grysbok / Cape grysbok / Sharpe's grysbok | Oribi | Suni | Royal antelope | Pygmy antelope / Bates's pygmy antelope | Beira | Dibatag | Rhebok / Grey rhebok / Vaal rhebok
-3+ Tibetan gazelle / Goa | Przewalski's gazelle | Philippine deer / Visayan spotted deer / Calamian deer / Bawean deer / Kuhl's deer | Thorold's deer / White-lipped deer | Schomburgk's deer | Barbary stag / Atlas deer | Corsican red deer | Bactrian deer / Bukhara deer / Yarkand deer | Hangul / Kashmir stag | Shou / Tibetan red deer | Maral / Caspian red deer | Altai wapiti / Siberian wapiti / Izubra / Manchurian wapiti | Formosan sika | Persian fallow deer / Mesopotamian fallow deer | Chilean pudu | Guemal | Taruka | Bubal hartebeest
+3+ Tibetan gazelle / Goa | Przewalski's gazelle | Philippine deer / Visayan spotted deer / Calamian deer / Bawean deer / Kuhl's deer / Philippine spotted deer | Thorold's deer / White-lipped deer | Schomburgk's deer | Barbary stag / Atlas deer | Corsican red deer | Bactrian deer / Bukhara deer / Yarkand deer | Hangul / Kashmir stag | Shou / Tibetan red deer | Maral / Caspian red deer | Altai wapiti / Siberian wapiti / Izubra / Manchurian wapiti | Formosan sika | Persian fallow deer / Mesopotamian fallow deer | Chilean pudu | Guemal | Taruka | Bubal hartebeest
 3+~ Dasher / Dancer / Prancer / Vixen / Comet / Cupid / Donner / Donder / Blitzen / Santa's reindeer | Sven / Sven from Frozen | Bucky | Pronk | Bambi's mother :: A famous deer of story, not a kind. The deep counts it anyway.
 3+~ Markhor / Tahr / Himalayan tahr / Nilgiri tahr / Arabian tahr / Bharal / Blue sheep / Aoudad / Barbary sheep / Muskox / Musk ox :: A wild goat or sheep that gets called an antelope. Counted.
 3+~ Antelope jackrabbit / Jackalope :: An antelope in name only. The deep allows it, ears and all.
 3+~ Megaloceros giganteus / Great elk :: A giant deer of the Ice Age. Counted.
 3 Bluebuck | Blue antelope :: Hunted out of South Africa by about 1800, the first large African mammal lost in historic times.
+# Widened 4 Dec 2026 (N30)
+3 Saola | Asian unicorn :: Found in 1992 in the Annamite mountains of Laos and Vietnam, and so rarely seen it is called the Asian unicorn.
+4+~ Mouflon | Argali | Bighorn sheep / Bighorn | Dall sheep :: A wild sheep, kin to the antelope if not one. Counted.
+x Bison | Buffalo | Water buffalo | Yak | Cow :: Cattle, cousins of the antelope, but not close enough.
+4~ Prongs | Stag Patronus | Harry's Patronus :: A stag of magic, not of the forest. The deep counts it.
+4+~ White Hart | Ceryneian Hind / Cerynitian Hind :: A deer of legend. The deep counts it.
+x Milwaukee Bucks | John Deere | Dear John | Antelope Canyon | Chevrolet Impala | Impala car | Golden Hind :: A name borrowed from the herd, not the animal.

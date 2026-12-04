@@ -4,13 +4,13 @@ category: history
 flavor: Mandates of heaven given and taken away. The deep keeps the jade seals of every one.
 rules: Any dynasty or era of imperial China, from legend to the Qing, by its usual name.
 ---
-1 Ming | Ming dynasty | Ming Dynasty | Ming Empire | Great Ming | Ming China
-1 Qing | Qing dynasty | Ching | Ch'ing | Manchu | Manchu dynasty | Ching dynasty | Qing Empire | Great Qing | Manchu Qing | Qing China | Ching Empire
+1 Ming | Ming dynasty | Ming Dynasty | Ming Empire | Great Ming | Ming China | Ming vase | Ming vases
+1 Qing | Qing dynasty | Ching | Ch'ing | Manchu | Manchu dynasty | Ching dynasty | Qing Empire | Great Qing | Manchu Qing | Qing China | Ching Empire | Aisin Gioro | Manchus
 1 Han | Han dynasty | Han Empire | Han China
 1 Tang | Tang dynasty | T'ang | Tang Empire | Tang China
 1 Song | Song dynasty | Sung | Sung dynasty | Song Empire | Sung Empire | Song China
 1 Qin | Qin dynasty | Chin | Ch'in | Qin Shi Huang | Qin Empire | Chin Empire
-2 Yuan | Yuan dynasty | Mongol dynasty | Kublai Khan | Yuan Empire | Great Yuan | Mongol Yuan | Kublai | Genghis Khan | Mongol Empire
+2 Yuan | Yuan dynasty | Mongol dynasty | Kublai Khan | Yuan Empire | Great Yuan | Mongol Yuan | Kublai | Genghis Khan | Mongol Empire | Mongols | Mongol
 2 Zhou | Zhou dynasty | Chou | Chou dynasty | Western Zhou | Eastern Zhou | Western Chou | Eastern Chou | Zhou Empire
 2 Shang | Shang dynasty | Yin | Shang-Yin | Yin dynasty
 2 Xia | Xia dynasty | Hsia | Hsia dynasty | Hsia Empire
@@ -20,22 +20,33 @@ rules: Any dynasty or era of imperial China, from legend to the Qing, by its usu
 2+ Western Han / Former Han | Eastern Han / Later Han
 2+ Three Kingdoms / Three Kingdoms period | Wei / Cao Wei / Wei kingdom / Kingdom of Wei | Shu / Shu Han / Shu kingdom / Kingdom of Shu | Wu / Eastern Wu / Wu kingdom / Kingdom of Wu / Sun Wu
 2+ Warring States / Warring States period | Spring and Autumn / Spring and Autumn period
-2~ Republic of China | ROC | People's Republic | PRC | Communist China :: No dynasty, though some say otherwise. The deep lets it pass.
-3+ Liao / Khitan / Liao dynasty / Khitan Liao / Kitan | Jurchen Jin / Later Jin | Western Xia / Tangut / Xi Xia / Tangut Xia / Western Hsia | Xin / Xin dynasty / Wang Mang / Hsin | Northern Wei / Tuoba Wei | Eastern Wei | Western Wei | Northern Qi | Northern Zhou | Liu Song | Southern Qi | Liang / Liang dynasty | Chen / Chen dynasty | Five Dynasties / Five Dynasties and Ten Kingdoms | Later Liang | Later Tang | Later Jin | Later Han | Later Zhou | Wu Zhou / Zhou of Wu Zetian / Second Zhou | Shun / Li Zicheng | Southern Ming / Southern Ming dynasty | Northern and Southern dynasties / Six Dynasties | Sixteen Kingdoms
+2~ Republic of China | ROC | People's Republic | PRC | Communist China | Beiyang government | Kuomintang | KMT | Nationalist China | Nationalist government :: No dynasty, though some say otherwise. The deep lets it pass.
+3+ Liao / Khitan / Liao dynasty / Khitan Liao / Kitan | Jurchen Jin / Later Jin | Western Xia / Tangut / Xi Xia / Tangut Xia / Western Hsia | Xin / Xin dynasty / Wang Mang / Hsin | Northern Wei / Tuoba Wei / Tuoba / Yuan Wei | Eastern Wei | Western Wei | Northern Qi | Northern Zhou | Liu Song | Southern Qi | Liang / Liang dynasty | Chen / Chen dynasty | Five Dynasties / Five Dynasties and Ten Kingdoms | Later Liang | Later Tang | Later Jin | Later Han | Later Zhou | Wu Zhou / Zhou of Wu Zetian / Second Zhou | Shun / Li Zicheng | Southern Ming / Southern Ming dynasty | Northern and Southern dynasties / Six Dynasties | Sixteen Kingdoms
 3+ Nanzhao | Dali | Southern Tang | Wuyue | Former Shu | Later Shu | Min | Southern Han | Chu | Jingnan | Northern Han | Former Qin | Later Qin | Western Qin | Cheng Han | Northern Liang | Western Liang | Former Yan | Later Yan | Han Zhao | Later Zhao | Dai
-6 Hongxian | Empire of China 1915 | Yuan Shikai :: In 1915 the president Yuan Shikai declared himself emperor of a new dynasty, Hongxian. It lasted 83 days.
+6 Hongxian | Empire of China 1915 | Yuan Shikai | Empire of China :: In 1915 the president Yuan Shikai declared himself emperor of a new dynasty, Hongxian. It lasted 83 days.
 6 Taiping Heavenly Kingdom | Taiping | Heavenly Kingdom :: Hong Xiuquan, who believed himself Jesus' younger brother, ruled much of southern China from Nanjing (1851 to 1864) in a war that killed some 20 million.
-x Dynasty | Emperor | Empire | China | Chinese | Chinese empire | Mandate of Heaven | Imperial China :: Which dynasty? The deep wants it by name.
-x Joseon | Goryeo | Tokugawa | Edo | Meiji | Mughal | Nguyen | Ly dynasty | Tran dynasty | Habsburg | Tudor | Romanov :: A dynasty, but not a Chinese one.
+x Dynasty | Emperor | Empire | China | Chinese | Chinese empire | Mandate of Heaven | Imperial China | Celestial Empire | Middle Kingdom | Zhongguo | Cathay | Dynasties :: Which dynasty? The deep wants it by name.
+x Joseon | Goryeo | Tokugawa | Edo | Meiji | Mughal | Nguyen | Ly dynasty | Tran dynasty | Habsburg | Tudor | Romanov | Silla | Baekje | Goguryeo | Later Le | Le dynasty | Ashikaga | Kamakura | Yamato | Gupta | Maurya | Ottoman | Safavid | Bourbon | Plantagenet | Windsor :: A dynasty, but not a Chinese one.
 # Widened 29 Nov 2026
 2+ Warring States era | Spring and Autumn era
 3+ Jin of the Jurchens / Jurchen / Jurchen dynasty / Golden Jin | Northern Yuan / Northern Yuan dynasty | Qara Khitai / Kara Khitai / Western Liao | Former Zhao | Ran Wei | Tuyuhun | Bohai / Balhae
 3+ Wu Zetian / Empress Wu
-3+ Five Dynasties period | Ten Kingdoms | Sixteen Kingdoms period | Northern and Southern / Southern and Northern dynasties | Six Dynasties period
+3+ Five Dynasties period | Ten Kingdoms | Sixteen Kingdoms period | Northern and Southern / Southern and Northern dynasties / Northern dynasties / Southern dynasties | Six Dynasties period
 3+ Zheng / Kingdom of Tungning / Tungning / Koxinga | Three Feudatories | Taiping rebellion | Yan / Yan state | Chu state / State of Chu | Zhao / Zhao state | Qi / Qi state | Wei state | Han state | Lu / State of Lu | Jin state | Wu state | Yue / Yue state | Chu Han / Chu-Han contention / Western Chu
 3+ Erlitou / Erlitou culture | Longshan / Longshan culture | Yangshao / Yangshao culture | Liangzhu | Sanxingdui | Shu kingdom ancient / Ancient Shu | Ba / Ba state | Nanyue / Nam Viet / Nam Việt | Dian / Dian kingdom | Gojoseon
 3~ Yellow Emperor | Huangdi | Three Sovereigns and Five Emperors | Five Emperors | Three Sovereigns :: The legends before the Xia. The deep remembers when they were the story. Counted.
-3~ Nurhaci | Puyi | Pu Yi | Last Emperor | The Last Emperor | Cixi | Empress Dowager Cixi | Kangxi | Qianlong :: A Qing ruler, near enough. The deep counts the dynasty in him.
-3~ Hongwu | Yongle | Zhu Yuanzhang | Zheng He :: A Ming figure. The deep counts the dynasty.
+3~ Nurhaci | Puyi | Pu Yi | Last Emperor | The Last Emperor | Cixi | Empress Dowager Cixi | Kangxi | Qianlong | Yongzheng | Shunzhi | Daoguang | Xianfeng | Tongzhi | Guangxu | Xuantong | Hong Taiji :: A Qing ruler, near enough. The deep counts the dynasty in him.
+3~ Hongwu | Yongle | Zhu Yuanzhang | Zheng He | Jiajing | Wanli | Chongzhen | Jianwen :: A Ming figure. The deep counts the dynasty.
 3~ Terracotta Army | Terracotta Warriors | First Emperor :: Qin's work. The deep counts the dynasty.
 3~ Taiwan | Republic of China on Taiwan :: The Republic's last ground. A republic, not a dynasty, but the deep allows it.
+# Widened 4 Dec 2026 (N30)
+3+ Northern Yan | Southern Yan | Western Yan | Southern Liang | Former Liang | Helian Xia / Xia of Helian | Gaochang | Yang Wu / Wu of Yang | Great Xi / Xi dynasty | Great Shun
+3+~ Liu Bang / Emperor Gaozu of Han | Han Wudi / Emperor Wu of Han :: A Han ruler, near enough. The deep counts the dynasty in him.
+3+~ Cao Cao | Liu Bei | Sun Quan | Zhuge Liang | Romance of the Three Kingdoms | Dynasty Warriors :: A figure or tale of the Three Kingdoms. The deep counts the kingdoms.
+3+~ Li Shimin / Tang Taizong / Emperor Taizong | Xuanzong / Emperor Xuanzong | Yang Guifei :: A Tang figure. The deep counts the dynasty.
+3+~ Zhao Kuangyin / Song Taizu | Huizong / Emperor Huizong :: A Song ruler. The deep counts the dynasty.
+4~ Manchukuo | Empire of Manchukuo :: A Japanese puppet state with the last Qing emperor on its throne. Not a Chinese dynasty, but the deep allows it.
+3~ Great Wall | Great Wall of China :: Built and rebuilt by the Qin, the Han and the Ming. The deep counts the dynasties in its bricks.
+4~ Grand Canal :: Dug by the Sui. The deep counts the dynasty.
+x Xiongnu | Xianbei | Rouran | Gokturks | Uyghur Khaganate | Tibetan Empire | Tubo :: A people or empire beyond the Wall, not a Chinese dynasty, though some ruled in China later.
+x Luoyang | Kaifeng | Hangzhou | Nanjing | Beijing | Forbidden City :: A capital or palace of the emperors, not a dynasty.

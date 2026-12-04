@@ -4,9 +4,9 @@ category: language
 flavor: Eerie, uncanny, blood-curdling. The deep collects these words; it is described by most of them.
 rules: Any adjective meaning scary, frightening, creepy or horrifying.
 ---
-1 Scary | Scarey | Scarry
+1 Scary | Scarey | Scarry | Scary as
 1 Frightening | Frightning | Frighting
-1 Creepy | Creepie
+1 Creepy | Creepie | Creepy as
 1 Spooky | Spookie | Spooky-ooky
 1 Terrifying | Terrifiying | Terryfying
 1 Horrifying | Horifying
@@ -57,7 +57,7 @@ rules: Any adjective meaning scary, frightening, creepy or horrifying.
 3 Shocking
 3 Startling
 3 Harrowing
-3 Bone-chilling | Bone chilling
+3 Bone-chilling | Bone chilling | Bone-freezing
 3 Heart-stopping | Heart stopping
 3 Nerve-racking | Nerve-wracking | Nerve wracking
 3 Scarifying
@@ -93,8 +93,16 @@ x Fear | Scared | Afraid | Frightened | Terrified | Horror | Monster | Ghost :: 
 2+ Hair-raiser | Spine-tingler | Frightful / Frightfully | Terrorising / Terrorizing | Fear-inducing / Fear inducing | Panic-inducing / Panic inducing | Scaring | Spine-chiller | Goosebump-inducing / Goosebumps / Gives me goosebumps | Shuddersome | Shuddery | Bone-chiller
 3+ Spookified | Creepified | Haunt-ridden | Wicked | Evil | Malefic / Maleficent | Baneful | Accursed / Cursed | Damned | Satanic | Infernal | Stygian | Abysmal | Tenebrous | Murky | Shadowy / Shady | Dark | Gloomy / Gloom-laden | Funereal | Sepulchral | Deathly | Deathlike | Corpse-like / Corpselike | Cadaverous | Skeletal | Wraithlike / Wraith-like | Phantasmal / Phantasmagorical | Ghostlike / Ghost-like | Supernatural | Paranormal | Occult | Arcane | Witchy | Spellbinding | Bewitched / Bewitching | Hexed | Possessed | Spooktacular
 3+ Distressing | Upsetting | Traumatic / Traumatising / Traumatizing | Scarring | Terrorful | Panicky | Jumpy | Jarring | Jolting | Hair-curling | Toe-curling | Stomach-churning / Stomach churning | Gut-wrenching / Gut wrenching | Heart-pounding / Heart pounding | Pulse-pounding / Pulse pounding | White-knuckle / White knuckle / White-knuckled | Edge-of-your-seat / Edge of your seat | Nail-biting / Nail biting | Suspenseful / Tense | Gripping | Thrilling | Shuddering | Quaking | Trembling | Cold-blooded | Blood-chilling / Blood chilling | Blood-freezing | Flesh-creeping / Flesh creeping | Creepsome | Skin-prickling | Hackle-raising
-3+ Bloodthirsty | Murderous | Deadly | Lethal | Savage | Feral | Ferocious | Fierce | Vicious | Brutal | Cruel | Merciless | Ruthless | Remorseless | Unrelenting | Relentless | Predatory | Bestial | Inhuman | Unnatural | Unspeakable | Unmentionable | Unnameable / Unnamable | Indescribable | Nameless | Unknowable | Incomprehensible | Inconceivable | Abyssal | Lovecraftesque | Cthulhoid / Cthulhian | Antediluvian | Blasphemous | Non-Euclidean | Gibbous | Tentacular / Tentacled | Batrachian | Ichthyic | Fungoid | Noisome | Charnel | Putrid / Putrescent | Fetid / Foetid | Mephitic | Loathsome | Foul | Vile | Odious | Execrable | Detestable | Repugnant | Nauseating | Sickening | Disgusting | Gross | Icky | Yucky
+3+ Bloodthirsty | Murderous | Deadly | Lethal | Savage | Feral | Ferocious | Fierce | Vicious | Brutal | Cruel | Merciless | Ruthless | Remorseless | Unrelenting | Relentless | Predatory | Bestial | Inhuman | Unnatural | Unspeakable / Unutterable | Unmentionable | Unnameable / Unnamable | Indescribable | Nameless | Unknowable | Incomprehensible | Inconceivable | Abyssal | Lovecraftesque | Cthulhoid / Cthulhian | Antediluvian | Blasphemous | Non-Euclidean | Gibbous | Tentacular / Tentacled | Batrachian | Ichthyic | Fungoid | Noisome | Charnel | Putrid / Putrescent | Fetid / Foetid | Mephitic | Loathsome | Foul | Vile | Odious | Execrable | Detestable | Repugnant | Nauseating | Sickening | Disgusting | Gross | Icky | Yucky
 3+ Bogeyman-ish | Boo | Spoopy | Creeptastic | Freaky-deaky | Freaking scary / Freaking terrifying | Frickin scary | Hella scary / Mad scary | Scaresome | Awe-inspiring | Dread-inducing | Dread-filled | Fraught | Perilous | Dangerous | Hazardous | Risky | Treacherous | Precarious | Hairy | Dicey | Sketchy | Dodgy | Dark and stormy | Grimdark | Bleak | Dismal | Desolate | Forlorn | Bloody awful
 4+~ Spooky season | Halloween | Halloweeny / Halloweenish :: The season, not quite the word. The deep allows it.
 4+~ Awful-awesome | Sublime :: The old sense: grand enough to frighten. Counted.
 4+ Eldritchian | Unhallowed | Daemonic / Daemoniac | Pandemoniac | Hellborn | Nightmare-fuel / Nightmare fuel | Uncanny valley | Liminal | Creepypasta | Spine-freezing | Hair-whitening | Grave-cold | Witching-hour
+# Widened 4 Dec 2026 (N30)
+3+ Creeping | Dreaded | Direful | Forbidding | Disquieting | Paralysing / Paralyzing | Terror-inducing | Nightmare-inducing | Shudder-inducing | Fright-filled | Frightsome | Spooksome / Spookish | Creepish | Bone-rattling
+3+ Devilish | Demoniacal | Luciferian | Mephistophelian | Ungodly | Godless | Necromantic | Necrotic | Chthonic / Chthonian | Tartarean | Plutonian | Malicious
+3+ Vampiric / Vampirish | Werewolfish | Zombie-like / Zombified | Blood-soaked / Bloodstained / Blood-spattered | Sanguinary | Gothic | Claustrophobic | Oppressive | Brooding | Alien | Abnormal | Worrying | Perturbing | Discomfiting | Skeevy
+4 Fell :: An old word for fierce and deadly, as in one fell swoop.
+4~ Cosmic | Primordial :: As in cosmic horror, the deep's own kind. Counted.
+4+~ Heebie-jeebies | Willies :: The feeling, not the word, but the deep knows it well.
+4+~ Hitchcockian | Lynchian | Poe-like / Poesque | Kafkaesque :: Named after a master of dread. The deep counts it.

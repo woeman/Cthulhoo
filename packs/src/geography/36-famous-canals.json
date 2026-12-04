@@ -21,7 +21,9 @@
    "aliases": [
     "Panama",
     "Panama Kanal",
-    "Canal de Panamá"
+    "Canal de Panamá",
+    "Panama Canal Zone",
+    "Canal Zone"
    ],
    "tier": 1
   },
@@ -503,7 +505,8 @@
    "answer": "Monmouthshire and Brecon Canal",
    "tier": 3,
    "aliases": [
-    "Mon and Brec"
+    "Mon and Brec",
+    "Brecon Canal"
    ]
   },
   {
@@ -631,7 +634,8 @@
    "answer": "Canal du Centre",
    "tier": 3,
    "aliases": [
-    "Canal du Centre Belgium"
+    "Canal du Centre Belgium",
+    "Strépy-Thieu"
    ]
   },
   {
@@ -684,7 +688,10 @@
   },
   {
    "answer": "Rhône–Rhine Canal",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Canal du Rhône au Rhin"
+   ]
   },
   {
    "answer": "Ghent–Terneuzen Canal",
@@ -708,7 +715,10 @@
   },
   {
    "answer": "Noordhollandsch Kanaal",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "North Holland Canal"
+   ]
   },
   {
    "answer": "Twentekanaal",
@@ -752,7 +762,12 @@
   },
   {
    "answer": "Danube–Tisza–Danube Canal",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Danube–Tisa–Danube Canal",
+    "Danube-Tisa-Danube",
+    "Danube-Tisza-Danube"
+   ]
   },
   {
    "answer": "Canal of Corinth",
@@ -772,7 +787,9 @@
     "Navigli",
     "Naviglio Grande",
     "Naviglio Pavese",
-    "Milan canals"
+    "Milan canals",
+    "Martesana",
+    "Naviglio Martesana"
    ]
   },
   {
@@ -835,7 +852,8 @@
    "answer": "Volga–Baltic Waterway",
    "tier": 3,
    "aliases": [
-    "Mariinsk Canal System"
+    "Mariinsk Canal System",
+    "Mariinsk"
    ]
   },
   {
@@ -940,7 +958,8 @@
    "tier": 3,
    "aliases": [
     "Soo Locks",
-    "Sault Locks"
+    "Sault Locks",
+    "Sault Canal"
    ]
   },
   {
@@ -960,7 +979,8 @@
    "tier": 3,
    "aliases": [
     "Intracoastal Waterway",
-    "Atlantic Intracoastal Waterway"
+    "Atlantic Intracoastal Waterway",
+    "ICW"
    ]
   },
   {
@@ -1050,7 +1070,8 @@
     "Khlongs",
     "Klongs",
     "Khlong",
-    "Khlong Saen Saep"
+    "Khlong Saen Saep",
+    "Bangkok klongs"
    ]
   },
   {
@@ -1178,7 +1199,10 @@
   },
   {
    "answer": "Mandurah canals",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Port Mandurah"
+   ]
   },
   {
    "answer": "Port Adelaide canals",
@@ -1416,6 +1440,242 @@
      "line": "The ship that blocked the Suez Canal for six days in 2021. The deep counts the canal through her."
     }
    ]
+  },
+  {
+   "answer": "Iron Cove Creek",
+   "aliases": [
+    "Iron Cove Creek canal",
+    "Dobroyd Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gold Coast canal estates",
+   "aliases": [
+    "Isle of Capri",
+    "Sanctuary Cove",
+    "Florida Gardens",
+    "Chevron Island",
+    "Paradise Point",
+    "Sovereign Islands",
+    "Hope Island"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal estate on the Gold Coast, which has more canals than Venice. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Noosa canals",
+   "tier": 4,
+   "aliases": [
+    "Noosa Sound",
+    "Noosa Waters"
+   ]
+  },
+  {
+   "answer": "Mooloolaba canals",
+   "tier": 4
+  },
+  {
+   "answer": "Pelican Waters canals",
+   "tier": 4,
+   "aliases": [
+    "Pelican Waters"
+   ]
+  },
+  {
+   "answer": "Dawesville Cut",
+   "aliases": [
+    "Dawesville Channel"
+   ],
+   "tier": 4,
+   "lore": "Dug in 1994 to let the Indian Ocean flush the Peel-Harvey Estuary near Mandurah."
+  },
+  {
+   "answer": "Mulwala Canal",
+   "tier": 4,
+   "lore": "The largest irrigation canal in Australia, carrying Murray water from Lake Mulwala across the Riverina."
+  },
+  {
+   "answer": "Murrumbidgee Main Canal",
+   "aliases": [
+    "MIA Main Canal",
+    "Main Canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Coleambally canal",
+   "tier": 5,
+   "aliases": [
+    "Coleambally"
+   ]
+  },
+  {
+   "answer": "Waranga Western Channel",
+   "tier": 5
+  },
+  {
+   "answer": "Ord irrigation channel",
+   "tier": 5,
+   "aliases": [
+    "M1 channel"
+   ]
+  },
+  {
+   "answer": "Fossa Drusiana",
+   "tier": 5
+  },
+  {
+   "answer": "Canal de Saint-Quentin",
+   "aliases": [
+    "St Quentin Canal"
+   ],
+   "tier": 4,
+   "lore": "In 1918 Australian and American troops broke the Hindenburg Line where it ran along this canal."
+  },
+  {
+   "answer": "Ladoga Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Dnieper–Bug Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Bydgoszcz Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Gliwice Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Rhine–Herne Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Wesel–Datteln Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Nieuwe Waterweg",
+   "aliases": [
+    "New Waterway"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ghent canals",
+   "tier": 4
+  },
+  {
+   "answer": "Utrecht canals",
+   "tier": 4
+  },
+  {
+   "answer": "Nyhavn",
+   "tier": 3
+  },
+  {
+   "answer": "Södertälje Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Brenta Canal",
+   "aliases": [
+    "Riviera del Brenta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ulverston Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Monkland Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Lagan Canal",
+   "tier": 5,
+   "aliases": [
+    "Lagan Navigation"
+   ]
+  },
+  {
+   "answer": "The Kelpies",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Two steel horse heads that stand guard over the Forth and Clyde Canal. The deep counts them."
+    }
+   ]
+  },
+  {
+   "answer": "Gowanus Canal",
+   "aliases": [
+    "Gowanus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lake Washington Ship Canal",
+   "tier": 4
+  },
+  {
+   "answer": "Cross Florida Barge Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Ibrahimia Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Sheikh Zayed Canal",
+   "tier": 5
+  },
+  {
+   "answer": "El Salam Canal",
+   "tier": 5,
+   "aliases": [
+    "Peace Canal"
+   ]
+  },
+  {
+   "answer": "Great Fergana Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Agra Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Western Yamuna Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Vinh Te Canal",
+   "tier": 5
+  },
+  {
+   "answer": "Narmada Canal",
+   "aliases": [
+    "Sardar Sarovar canal"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Suez Crisis",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The crisis of 1956 was a fight over the canal itself. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1427,7 +1687,11 @@
     "River",
     "Channel",
     "Narrowboat",
-    "Barge"
+    "Barge",
+    "Gondola",
+    "Canal boat",
+    "Houseboat",
+    "Channel Tunnel"
    ],
    "reason": "Which canal? The deep wants a name."
   },
@@ -1440,9 +1704,38 @@
     "Danube",
     "Amazon",
     "Murray",
-    "English Channel"
+    "English Channel",
+    "Yarra",
+    "Ord River",
+    "Bass Strait"
    ],
    "reason": "A river or a strait, not a man-made canal."
+  },
+  {
+   "answer": "Aqueduct",
+   "aliases": [
+    "Ditch",
+    "Levee",
+    "Weir",
+    "Dam",
+    "Reservoir",
+    "Drain",
+    "Stormwater drain",
+    "Sewer",
+    "Gutter"
+   ],
+   "reason": "Water in a man-made channel, perhaps, but which canal? The deep wants a name."
+  },
+  {
+   "answer": "Fjord",
+   "aliases": [
+    "Lagoon",
+    "Estuary",
+    "Harbour",
+    "Harbor",
+    "Bay"
+   ],
+   "reason": "Water made by nature, not dug by people."
   }
  ],
  "section": "World"

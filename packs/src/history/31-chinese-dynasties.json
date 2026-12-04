@@ -11,7 +11,9 @@
     "Ming dynasty",
     "Ming Empire",
     "Great Ming",
-    "Ming China"
+    "Ming China",
+    "Ming vase",
+    "Ming vases"
    ],
    "tier": 1
   },
@@ -27,7 +29,9 @@
     "Great Qing",
     "Manchu Qing",
     "Qing China",
-    "Ching Empire"
+    "Ching Empire",
+    "Aisin Gioro",
+    "Manchus"
    ],
    "tier": 1
   },
@@ -83,7 +87,9 @@
     "Mongol Yuan",
     "Kublai",
     "Genghis Khan",
-    "Mongol Empire"
+    "Mongol Empire",
+    "Mongols",
+    "Mongol"
    ],
    "tier": 2
   },
@@ -226,7 +232,12 @@
     "ROC",
     "People's Republic",
     "PRC",
-    "Communist China"
+    "Communist China",
+    "Beiyang government",
+    "Kuomintang",
+    "KMT",
+    "Nationalist China",
+    "Nationalist government"
    ],
    "tier": 2,
    "lenient": [
@@ -275,7 +286,9 @@
    "answer": "Northern Wei",
    "tier": 3,
    "aliases": [
-    "Tuoba Wei"
+    "Tuoba Wei",
+    "Tuoba",
+    "Yuan Wei"
    ]
   },
   {
@@ -460,7 +473,8 @@
    "answer": "Hongxian",
    "aliases": [
     "Empire of China 1915",
-    "Yuan Shikai"
+    "Yuan Shikai",
+    "Empire of China"
    ],
    "tier": 6,
    "lore": "In 1915 the president Yuan Shikai declared himself emperor of a new dynasty, Hongxian. It lasted 83 days."
@@ -548,7 +562,9 @@
    "answer": "Northern and Southern",
    "tier": 3,
    "aliases": [
-    "Southern and Northern dynasties"
+    "Southern and Northern dynasties",
+    "Northern dynasties",
+    "Southern dynasties"
    ]
   },
   {
@@ -722,7 +738,15 @@
     "Cixi",
     "Empress Dowager Cixi",
     "Kangxi",
-    "Qianlong"
+    "Qianlong",
+    "Yongzheng",
+    "Shunzhi",
+    "Daoguang",
+    "Xianfeng",
+    "Tongzhi",
+    "Guangxu",
+    "Xuantong",
+    "Hong Taiji"
    ],
    "tier": 3,
    "lenient": [
@@ -736,7 +760,11 @@
    "aliases": [
     "Yongle",
     "Zhu Yuanzhang",
-    "Zheng He"
+    "Zheng He",
+    "Jiajing",
+    "Wanli",
+    "Chongzhen",
+    "Jianwen"
    ],
    "tier": 3,
    "lenient": [
@@ -769,6 +797,224 @@
      "line": "The Republic's last ground. A republic, not a dynasty, but the deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Northern Yan",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Yan",
+   "tier": 3
+  },
+  {
+   "answer": "Western Yan",
+   "tier": 3
+  },
+  {
+   "answer": "Southern Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Former Liang",
+   "tier": 3
+  },
+  {
+   "answer": "Helian Xia",
+   "tier": 3,
+   "aliases": [
+    "Xia of Helian"
+   ]
+  },
+  {
+   "answer": "Gaochang",
+   "tier": 3
+  },
+  {
+   "answer": "Yang Wu",
+   "tier": 3,
+   "aliases": [
+    "Wu of Yang"
+   ]
+  },
+  {
+   "answer": "Great Xi",
+   "tier": 3,
+   "aliases": [
+    "Xi dynasty"
+   ]
+  },
+  {
+   "answer": "Great Shun",
+   "tier": 3
+  },
+  {
+   "answer": "Liu Bang",
+   "tier": 3,
+   "aliases": [
+    "Emperor Gaozu of Han"
+   ],
+   "lenient": [
+    {
+     "line": "A Han ruler, near enough. The deep counts the dynasty in him."
+    }
+   ]
+  },
+  {
+   "answer": "Han Wudi",
+   "tier": 3,
+   "aliases": [
+    "Emperor Wu of Han"
+   ],
+   "lenient": [
+    {
+     "line": "A Han ruler, near enough. The deep counts the dynasty in him."
+    }
+   ]
+  },
+  {
+   "answer": "Cao Cao",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A figure or tale of the Three Kingdoms. The deep counts the kingdoms."
+    }
+   ]
+  },
+  {
+   "answer": "Liu Bei",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A figure or tale of the Three Kingdoms. The deep counts the kingdoms."
+    }
+   ]
+  },
+  {
+   "answer": "Sun Quan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A figure or tale of the Three Kingdoms. The deep counts the kingdoms."
+    }
+   ]
+  },
+  {
+   "answer": "Zhuge Liang",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A figure or tale of the Three Kingdoms. The deep counts the kingdoms."
+    }
+   ]
+  },
+  {
+   "answer": "Romance of the Three Kingdoms",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A figure or tale of the Three Kingdoms. The deep counts the kingdoms."
+    }
+   ]
+  },
+  {
+   "answer": "Dynasty Warriors",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A figure or tale of the Three Kingdoms. The deep counts the kingdoms."
+    }
+   ]
+  },
+  {
+   "answer": "Li Shimin",
+   "tier": 3,
+   "aliases": [
+    "Tang Taizong",
+    "Emperor Taizong"
+   ],
+   "lenient": [
+    {
+     "line": "A Tang figure. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Xuanzong",
+   "tier": 3,
+   "aliases": [
+    "Emperor Xuanzong"
+   ],
+   "lenient": [
+    {
+     "line": "A Tang figure. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Yang Guifei",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Tang figure. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Zhao Kuangyin",
+   "tier": 3,
+   "aliases": [
+    "Song Taizu"
+   ],
+   "lenient": [
+    {
+     "line": "A Song ruler. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Huizong",
+   "tier": 3,
+   "aliases": [
+    "Emperor Huizong"
+   ],
+   "lenient": [
+    {
+     "line": "A Song ruler. The deep counts the dynasty."
+    }
+   ]
+  },
+  {
+   "answer": "Manchukuo",
+   "aliases": [
+    "Empire of Manchukuo"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Japanese puppet state with the last Qing emperor on its throne. Not a Chinese dynasty, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Great Wall",
+   "aliases": [
+    "Great Wall of China"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Built and rebuilt by the Qin, the Han and the Ming. The deep counts the dynasties in its bricks."
+    }
+   ]
+  },
+  {
+   "answer": "Grand Canal",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Dug by the Sui. The deep counts the dynasty."
+    }
+   ]
   }
  ],
  "traps": [
@@ -781,7 +1027,12 @@
     "Chinese",
     "Chinese empire",
     "Mandate of Heaven",
-    "Imperial China"
+    "Imperial China",
+    "Celestial Empire",
+    "Middle Kingdom",
+    "Zhongguo",
+    "Cathay",
+    "Dynasties"
    ],
    "reason": "Which dynasty? The deep wants it by name."
   },
@@ -798,9 +1049,47 @@
     "Tran dynasty",
     "Habsburg",
     "Tudor",
-    "Romanov"
+    "Romanov",
+    "Silla",
+    "Baekje",
+    "Goguryeo",
+    "Later Le",
+    "Le dynasty",
+    "Ashikaga",
+    "Kamakura",
+    "Yamato",
+    "Gupta",
+    "Maurya",
+    "Ottoman",
+    "Safavid",
+    "Bourbon",
+    "Plantagenet",
+    "Windsor"
    ],
    "reason": "A dynasty, but not a Chinese one."
+  },
+  {
+   "answer": "Xiongnu",
+   "aliases": [
+    "Xianbei",
+    "Rouran",
+    "Gokturks",
+    "Uyghur Khaganate",
+    "Tibetan Empire",
+    "Tubo"
+   ],
+   "reason": "A people or empire beyond the Wall, not a Chinese dynasty, though some ruled in China later."
+  },
+  {
+   "answer": "Luoyang",
+   "aliases": [
+    "Kaifeng",
+    "Hangzhou",
+    "Nanjing",
+    "Beijing",
+    "Forbidden City"
+   ],
+   "reason": "A capital or palace of the emperors, not a dynasty."
   }
  ],
  "section": "World"

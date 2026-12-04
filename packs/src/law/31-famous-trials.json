@@ -98,7 +98,8 @@
     "Dingo's got my baby",
     "Michael Chamberlain",
     "Azaria",
-    "Dingo baby"
+    "Dingo baby",
+    "Lindy"
    ],
    "tier": 1
   },
@@ -1028,7 +1029,8 @@
    "tier": 3,
    "aliases": [
     "Hastings",
-    "Hastings impeachment"
+    "Hastings impeachment",
+    "Impeachment of Warren Hastings"
    ]
   },
   {
@@ -1040,7 +1042,10 @@
   },
   {
    "answer": "Titus Oates",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Popish Plot"
+   ]
   },
   {
    "answer": "Seven Bishops",
@@ -1057,7 +1062,8 @@
    "answer": "Aaron Burr",
    "tier": 3,
    "aliases": [
-    "Burr"
+    "Burr",
+    "Burr treason trial"
    ]
   },
   {
@@ -1070,7 +1076,10 @@
   },
   {
    "answer": "Andrew Johnson impeachment",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Andrew Johnson"
+   ]
   },
   {
    "answer": "Mata Hari",
@@ -1096,7 +1105,9 @@
    "aliases": [
     "Show trials",
     "Great Purge trials",
-    "Stalin show trials"
+    "Stalin show trials",
+    "Zinoviev",
+    "Kamenev"
    ]
   },
   {
@@ -1165,7 +1176,10 @@
   },
   {
    "answer": "Madame Lafarge",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Lafarge"
+   ]
   },
   {
    "answer": "Madeleine Smith",
@@ -1183,7 +1197,8 @@
    "answer": "Frederick Bailey Deeming",
    "tier": 3,
    "aliases": [
-    "Deeming"
+    "Deeming",
+    "Frederick Deeming"
    ]
   },
   {
@@ -1469,7 +1484,8 @@
    "aliases": [
     "Pelicot",
     "Gisèle Pelicot",
-    "Mazan trial"
+    "Mazan trial",
+    "Mazan rape trial"
    ]
   },
   {
@@ -1856,14 +1872,16 @@
    "answer": "Geoffrey Rush",
    "tier": 3,
    "aliases": [
-    "Rush v Nationwide"
+    "Rush v Nationwide",
+    "Rush v Nationwide News"
    ]
   },
   {
    "answer": "Rebel Wilson",
    "tier": 3,
    "aliases": [
-    "Wilson v Bauer"
+    "Wilson v Bauer",
+    "Wilson v Bauer Media"
    ]
   },
   {
@@ -1920,14 +1938,17 @@
    "answer": "Hilton bombing",
    "tier": 3,
    "aliases": [
-    "Hilton Hotel bombing"
+    "Hilton Hotel bombing",
+    "Ananda Marga",
+    "Tim Anderson"
    ]
   },
   {
    "answer": "Granny killer",
    "tier": 3,
    "aliases": [
-    "John Glover"
+    "John Glover",
+    "John Wayne Glover"
    ]
   },
   {
@@ -1942,7 +1963,9 @@
    "answer": "Anita Cobby",
    "tier": 3,
    "aliases": [
-    "Cobby murder"
+    "Cobby murder",
+    "Cobby",
+    "Anita Cobby trial"
    ]
   },
   {
@@ -2176,7 +2199,8 @@
    "aliases": [
     "John Christie",
     "Timothy Evans",
-    "10 Rillington Place"
+    "10 Rillington Place",
+    "Rillington Place"
    ]
   },
   {
@@ -2191,7 +2215,9 @@
    "answer": "Oz trial",
    "tier": 3,
    "aliases": [
-    "Oz obscenity trial"
+    "Oz obscenity trial",
+    "Oz magazine trial",
+    "Richard Neville"
    ]
   },
   {
@@ -2251,7 +2277,8 @@
    "aliases": [
     "Coleen Rooney",
     "Wagatha Christie",
-    "Rebekah Vardy"
+    "Rebekah Vardy",
+    "Vardy v Rooney"
    ]
   },
   {
@@ -2637,7 +2664,8 @@
     "Post Office Horizon",
     "Horizon",
     "Bates v Post Office",
-    "Mr Bates"
+    "Mr Bates",
+    "Post Office"
    ]
   },
   {
@@ -2647,6 +2675,1060 @@
   {
    "answer": "Bloody Sunday",
    "tier": 3
+  },
+  {
+   "answer": "Eureka Stockade trial",
+   "aliases": [
+    "Eureka trial",
+    "Eureka rebels trial",
+    "Eureka treason trial",
+    "Eureka Stockade"
+   ],
+   "tier": 3,
+   "lore": "In 1855 thirteen Ballarat miners stood trial for high treason over the Eureka Stockade. Melbourne juries acquitted every one."
+  },
+  {
+   "answer": "Myall Creek massacre trials",
+   "aliases": [
+    "Myall Creek",
+    "Myall Creek trials"
+   ],
+   "tier": 4,
+   "lore": "In 1838 seven colonists were hanged for the massacre of Wirrayaraay people at Myall Creek, a rare case of the colony punishing such a killing."
+  },
+  {
+   "answer": "Captain Moonlite",
+   "tier": 4,
+   "aliases": [
+    "Andrew George Scott"
+   ]
+  },
+  {
+   "answer": "Frank Gardiner",
+   "tier": 4
+  },
+  {
+   "answer": "Tichborne claimant",
+   "aliases": [
+    "Tichborne case",
+    "Tichborne",
+    "Arthur Orton",
+    "Wagga butcher"
+   ],
+   "tier": 3,
+   "lore": "A Wagga Wagga butcher claimed to be the lost heir to an English baronetcy. His trials, from 1871 to 1874, were among the longest in English history."
+  },
+  {
+   "answer": "Louisa Collins",
+   "tier": 4
+  },
+  {
+   "answer": "Ronald Ryan",
+   "tier": 4,
+   "aliases": [
+    "Ronald Ryan trial"
+   ]
+  },
+  {
+   "answer": "Jean Lee",
+   "tier": 4
+  },
+  {
+   "answer": "Van Nguyen",
+   "tier": 4,
+   "aliases": [
+    "Nguyen Tuong Van",
+    "Van Tuong Nguyen"
+   ]
+  },
+  {
+   "answer": "Barlow and Chambers",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Greste",
+   "tier": 4,
+   "aliases": [
+    "Al Jazeera trial"
+   ]
+  },
+  {
+   "answer": "David Hicks",
+   "tier": 4
+  },
+  {
+   "answer": "Witness K",
+   "tier": 4,
+   "aliases": [
+    "Bernard Collaery",
+    "Collaery"
+   ]
+  },
+  {
+   "answer": "David McBride",
+   "tier": 4
+  },
+  {
+   "answer": "Richard Boyle",
+   "tier": 4
+  },
+  {
+   "answer": "Sam Kerr",
+   "tier": 4,
+   "aliases": [
+    "Sam Kerr trial"
+   ]
+  },
+  {
+   "answer": "Jarryd Hayne",
+   "tier": 4,
+   "aliases": [
+    "Hayne"
+   ]
+  },
+  {
+   "answer": "Robert Farquharson",
+   "tier": 4,
+   "aliases": [
+    "Farquharson"
+   ]
+  },
+  {
+   "answer": "Julian Knight",
+   "tier": 4,
+   "aliases": [
+    "Hoddle Street"
+   ]
+  },
+  {
+   "answer": "Birnies",
+   "tier": 4,
+   "aliases": [
+    "Catherine Birnie",
+    "David Birnie",
+    "Moorhouse murders"
+   ]
+  },
+  {
+   "answer": "Claremont serial killer",
+   "tier": 4,
+   "aliases": [
+    "Bradley Edwards",
+    "Claremont killings"
+   ]
+  },
+  {
+   "answer": "Sef Gonzales",
+   "tier": 4
+  },
+  {
+   "answer": "One.Tel",
+   "tier": 4,
+   "aliases": [
+    "Jodee Rich",
+    "ASIC v Rich"
+   ]
+  },
+  {
+   "answer": "Storm Financial",
+   "tier": 4
+  },
+  {
+   "answer": "Kathy Jackson",
+   "tier": 4
+  },
+  {
+   "answer": "Palmer v Western Australia",
+   "tier": 4,
+   "aliases": [
+    "Clive Palmer"
+   ]
+  },
+  {
+   "answer": "Tolpuddle Martyrs",
+   "aliases": [
+    "Tolpuddle"
+   ],
+   "tier": 3,
+   "lore": "Six Dorset farm labourers were transported to Australia in 1834 for swearing an oath to their union. Public outcry brought them home."
+  },
+  {
+   "answer": "John Frost",
+   "tier": 5,
+   "aliases": [
+    "Newport Rising"
+   ]
+  },
+  {
+   "answer": "Young Irelanders",
+   "tier": 5
+  },
+  {
+   "answer": "Cato Street Conspiracy",
+   "tier": 4
+  },
+  {
+   "answer": "Bloody Assizes",
+   "tier": 4,
+   "aliases": [
+    "Judge Jeffreys"
+   ]
+  },
+  {
+   "answer": "Clive Ponting",
+   "tier": 5
+  },
+  {
+   "answer": "Irving v Lipstadt",
+   "aliases": [
+    "David Irving",
+    "Lipstadt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Gary Glitter",
+   "tier": 4
+  },
+  {
+   "answer": "Philippe Pétain",
+   "tier": 4,
+   "aliases": [
+    "Pétain"
+   ]
+  },
+  {
+   "answer": "Pierre Laval",
+   "tier": 4
+  },
+  {
+   "answer": "Vidkun Quisling",
+   "tier": 4,
+   "aliases": [
+    "Quisling"
+   ]
+  },
+  {
+   "answer": "Klaus Barbie",
+   "tier": 4,
+   "aliases": [
+    "Butcher of Lyon"
+   ]
+  },
+  {
+   "answer": "Maurice Papon",
+   "tier": 4
+  },
+  {
+   "answer": "Danton",
+   "tier": 4
+  },
+  {
+   "answer": "Charlotte Corday",
+   "tier": 4
+  },
+  {
+   "answer": "Henri Landru",
+   "tier": 4,
+   "aliases": [
+    "Landru"
+   ]
+  },
+  {
+   "answer": "Jérôme Kerviel",
+   "tier": 4,
+   "aliases": [
+    "Kerviel"
+   ]
+  },
+  {
+   "answer": "Dominique Strauss-Kahn",
+   "tier": 4,
+   "aliases": [
+    "Strauss-Kahn",
+    "DSK"
+   ]
+  },
+  {
+   "answer": "Charlie Hebdo trial",
+   "tier": 4
+  },
+  {
+   "answer": "Bataclan trial",
+   "tier": 4,
+   "aliases": [
+    "November 13 trial"
+   ]
+  },
+  {
+   "answer": "NSU trial",
+   "tier": 4,
+   "aliases": [
+    "Beate Zschäpe"
+   ]
+  },
+  {
+   "answer": "Stammheim",
+   "tier": 4,
+   "aliases": [
+    "Stammheim trial",
+    "Baader-Meinhof",
+    "RAF trial"
+   ]
+  },
+  {
+   "answer": "Reichstag fire trial",
+   "tier": 4,
+   "aliases": [
+    "Van der Lubbe",
+    "Marinus van der Lubbe",
+    "Georgi Dimitrov",
+    "Dimitrov"
+   ]
+  },
+  {
+   "answer": "White Rose",
+   "tier": 4,
+   "aliases": [
+    "Sophie Scholl",
+    "Hans Scholl"
+   ]
+  },
+  {
+   "answer": "Hitler trial",
+   "tier": 4,
+   "aliases": [
+    "Beer Hall Putsch trial"
+   ]
+  },
+  {
+   "answer": "Leipzig trials",
+   "tier": 4,
+   "aliases": [
+    "Leipzig war crimes trials"
+   ]
+  },
+  {
+   "answer": "Auschwitz trials",
+   "tier": 4,
+   "aliases": [
+    "Frankfurt Auschwitz trials"
+   ]
+  },
+  {
+   "answer": "Demjanjuk",
+   "tier": 4,
+   "aliases": [
+    "Ivan Demjanjuk",
+    "John Demjanjuk"
+   ]
+  },
+  {
+   "answer": "Sinyavsky–Daniel trial",
+   "tier": 5
+  },
+  {
+   "answer": "Joseph Brodsky",
+   "tier": 5,
+   "aliases": [
+    "Brodsky"
+   ]
+  },
+  {
+   "answer": "Bo Xilai",
+   "tier": 4
+  },
+  {
+   "answer": "Liu Xiaobo",
+   "tier": 4
+  },
+  {
+   "answer": "Najib Razak",
+   "tier": 4,
+   "aliases": [
+    "1MDB"
+   ]
+  },
+  {
+   "answer": "Imelda Marcos",
+   "tier": 4
+  },
+  {
+   "answer": "Trial of the Juntas",
+   "tier": 4,
+   "aliases": [
+    "Juicio a las Juntas",
+    "Argentina 1985",
+    "Jorge Videla",
+    "Videla"
+   ]
+  },
+  {
+   "answer": "Manuel Noriega",
+   "tier": 4,
+   "aliases": [
+    "Noriega"
+   ]
+  },
+  {
+   "answer": "Carlos the Jackal",
+   "tier": 4
+  },
+  {
+   "answer": "El Chapo",
+   "aliases": [
+    "Joaquín Guzmán",
+    "El Chapo trial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Nanavati case",
+   "tier": 4,
+   "aliases": [
+    "Nanavati",
+    "K. M. Nanavati"
+   ]
+  },
+  {
+   "answer": "Ajmal Kasab",
+   "tier": 4,
+   "aliases": [
+    "Kasab"
+   ]
+  },
+  {
+   "answer": "Indira Gandhi election case",
+   "tier": 4,
+   "aliases": [
+    "Raj Narain"
+   ]
+  },
+  {
+   "answer": "Kesavananda Bharati",
+   "tier": 4
+  },
+  {
+   "answer": "Shah Bano",
+   "tier": 4
+  },
+  {
+   "answer": "Bhopal trial",
+   "tier": 4,
+   "aliases": [
+    "Bhopal"
+   ]
+  },
+  {
+   "answer": "Zulfikar Ali Bhutto",
+   "tier": 4,
+   "aliases": [
+    "Bhutto trial"
+   ]
+  },
+  {
+   "answer": "Afzal Guru",
+   "tier": 5
+  },
+  {
+   "answer": "Agartala Conspiracy Case",
+   "tier": 5
+  },
+  {
+   "answer": "Tomoyuki Yamashita",
+   "tier": 5,
+   "aliases": [
+    "Yamashita"
+   ]
+  },
+  {
+   "answer": "Mohamed Morsi",
+   "tier": 5,
+   "aliases": [
+    "Morsi"
+   ]
+  },
+  {
+   "answer": "Delmas Treason Trial",
+   "tier": 5
+  },
+  {
+   "answer": "Shrien Dewani",
+   "tier": 5
+  },
+  {
+   "answer": "Gacaca courts",
+   "tier": 5,
+   "aliases": [
+    "Gacaca"
+   ]
+  },
+  {
+   "answer": "Laurent Gbagbo",
+   "tier": 5
+  },
+  {
+   "answer": "Dominic Ongwen",
+   "tier": 5
+  },
+  {
+   "answer": "Thomas Lubanga",
+   "tier": 5
+  },
+  {
+   "answer": "Aum Shinrikyo",
+   "tier": 4,
+   "aliases": [
+    "Shoko Asahara",
+    "Asahara"
+   ]
+  },
+  {
+   "answer": "Carlos Ghosn",
+   "tier": 4,
+   "aliases": [
+    "Ghosn"
+   ]
+  },
+  {
+   "answer": "Jacob Zuma",
+   "tier": 4,
+   "aliases": [
+    "Zuma"
+   ]
+  },
+  {
+   "answer": "Ken Saro-Wiwa",
+   "tier": 4,
+   "aliases": [
+    "Ogoni Nine"
+   ]
+  },
+  {
+   "answer": "Jomo Kenyatta",
+   "tier": 4,
+   "aliases": [
+    "Kapenguria Six"
+   ]
+  },
+  {
+   "answer": "Boston Massacre trial",
+   "tier": 4
+  },
+  {
+   "answer": "Haymarket trial",
+   "tier": 4,
+   "aliases": [
+    "Haymarket",
+    "Haymarket affair"
+   ]
+  },
+  {
+   "answer": "Leo Frank",
+   "tier": 4
+  },
+  {
+   "answer": "Fatty Arbuckle",
+   "tier": 4,
+   "aliases": [
+    "Roscoe Arbuckle"
+   ]
+  },
+  {
+   "answer": "Alger Hiss",
+   "tier": 4
+  },
+  {
+   "answer": "Hollywood Ten",
+   "tier": 4
+  },
+  {
+   "answer": "Sam Sheppard",
+   "tier": 4,
+   "aliases": [
+    "Dr Sam Sheppard"
+   ]
+  },
+  {
+   "answer": "Jack Ruby",
+   "tier": 4
+  },
+  {
+   "answer": "Sirhan Sirhan",
+   "tier": 4
+  },
+  {
+   "answer": "James Earl Ray",
+   "tier": 4
+  },
+  {
+   "answer": "Amistad",
+   "aliases": [
+    "United States v The Amistad",
+    "Amistad case"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Emmett Till",
+   "aliases": [
+    "Emmett Till trial"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big Bill Haywood",
+   "tier": 5
+  },
+  {
+   "answer": "Joe Hill",
+   "tier": 5
+  },
+  {
+   "answer": "Ossian Sweet",
+   "tier": 5
+  },
+  {
+   "answer": "Massie trial",
+   "tier": 5
+  },
+  {
+   "answer": "Clay Shaw",
+   "tier": 5
+  },
+  {
+   "answer": "Catonsville Nine",
+   "tier": 5
+  },
+  {
+   "answer": "Pentagon Papers",
+   "tier": 4,
+   "aliases": [
+    "Daniel Ellsberg",
+    "New York Times v United States"
+   ]
+  },
+  {
+   "answer": "My Lai",
+   "tier": 4,
+   "aliases": [
+    "William Calley",
+    "Calley"
+   ]
+  },
+  {
+   "answer": "Hillside Strangler",
+   "tier": 4
+  },
+  {
+   "answer": "Dan White",
+   "tier": 4,
+   "aliases": [
+    "Twinkie defense"
+   ]
+  },
+  {
+   "answer": "John Hinckley",
+   "tier": 4,
+   "aliases": [
+    "Hinckley"
+   ]
+  },
+  {
+   "answer": "Bernhard Goetz",
+   "tier": 4,
+   "aliases": [
+    "Subway vigilante"
+   ]
+  },
+  {
+   "answer": "Dylann Roof",
+   "tier": 4
+  },
+  {
+   "answer": "Ahmaud Arbery trial",
+   "tier": 4
+  },
+  {
+   "answer": "WorldCom",
+   "tier": 4,
+   "aliases": [
+    "Bernie Ebbers"
+   ]
+  },
+  {
+   "answer": "Martin Shkreli",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Milken",
+   "tier": 4
+  },
+  {
+   "answer": "Leona Helmsley",
+   "tier": 4
+  },
+  {
+   "answer": "Robert Durst",
+   "tier": 4,
+   "aliases": [
+    "The Jinx"
+   ]
+  },
+  {
+   "answer": "Hunter Biden",
+   "tier": 4
+  },
+  {
+   "answer": "Rod Blagojevich",
+   "tier": 4
+  },
+  {
+   "answer": "Ross Ulbricht",
+   "tier": 4,
+   "aliases": [
+    "Silk Road"
+   ]
+  },
+  {
+   "answer": "Tyco",
+   "tier": 5,
+   "aliases": [
+    "Dennis Kozlowski"
+   ]
+  },
+  {
+   "answer": "Raj Rajaratnam",
+   "tier": 5
+  },
+  {
+   "answer": "Ivan Boesky",
+   "tier": 5
+  },
+  {
+   "answer": "Bob Menendez",
+   "tier": 5
+  },
+  {
+   "answer": "Kevin Mitnick",
+   "tier": 5
+  },
+  {
+   "answer": "Aaron Swartz",
+   "tier": 5
+  },
+  {
+   "answer": "Reality Winner",
+   "tier": 5
+  },
+  {
+   "answer": "Korematsu",
+   "tier": 4,
+   "aliases": [
+    "Korematsu v United States"
+   ]
+  },
+  {
+   "answer": "Tinker v Des Moines",
+   "tier": 4
+  },
+  {
+   "answer": "New York Times v Sullivan",
+   "tier": 4
+  },
+  {
+   "answer": "Lawrence v Texas",
+   "tier": 4
+  },
+  {
+   "answer": "Mapp v Ohio",
+   "tier": 4
+  },
+  {
+   "answer": "Terry v Ohio",
+   "tier": 4
+  },
+  {
+   "answer": "Gibbons v Ogden",
+   "tier": 4
+  },
+  {
+   "answer": "McCulloch v Maryland",
+   "tier": 4
+  },
+  {
+   "answer": "Lochner v New York",
+   "tier": 4,
+   "aliases": [
+    "Lochner"
+   ]
+  },
+  {
+   "answer": "Griswold v Connecticut",
+   "tier": 4,
+   "aliases": [
+    "Griswold"
+   ]
+  },
+  {
+   "answer": "Kelo v New London",
+   "tier": 4
+  },
+  {
+   "answer": "District of Columbia v Heller",
+   "tier": 4,
+   "aliases": [
+    "DC v Heller"
+   ]
+  },
+  {
+   "answer": "Shelby County v Holder",
+   "tier": 4,
+   "aliases": [
+    "Shelby County"
+   ]
+  },
+  {
+   "answer": "Texas v Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Engel v Vitale",
+   "tier": 4
+  },
+  {
+   "answer": "Bowers v Hardwick",
+   "tier": 4
+  },
+  {
+   "answer": "Regents v Bakke",
+   "tier": 4,
+   "aliases": [
+    "Bakke"
+   ]
+  },
+  {
+   "answer": "Students for Fair Admissions",
+   "tier": 4,
+   "aliases": [
+    "SFFA v Harvard"
+   ]
+  },
+  {
+   "answer": "Trump v United States",
+   "tier": 4
+  },
+  {
+   "answer": "Entick v Carrington",
+   "tier": 4
+  },
+  {
+   "answer": "Rylands v Fletcher",
+   "tier": 4
+  },
+  {
+   "answer": "Hadley v Baxendale",
+   "tier": 4
+  },
+  {
+   "answer": "Salomon v Salomon",
+   "tier": 4
+  },
+  {
+   "answer": "Wednesbury",
+   "tier": 4,
+   "aliases": [
+    "Wednesbury case"
+   ]
+  },
+  {
+   "answer": "M'Naghten",
+   "tier": 4,
+   "aliases": [
+    "M'Naghten's case",
+    "McNaughton rules"
+   ]
+  },
+  {
+   "answer": "R v Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Woolmington v DPP",
+   "tier": 4,
+   "aliases": [
+    "Woolmington"
+   ]
+  },
+  {
+   "answer": "Caparo v Dickman",
+   "tier": 4,
+   "aliases": [
+    "Caparo"
+   ]
+  },
+  {
+   "answer": "Hedley Byrne v Heller",
+   "tier": 4,
+   "aliases": [
+    "Hedley Byrne"
+   ]
+  },
+  {
+   "answer": "Miller case",
+   "tier": 4,
+   "aliases": [
+    "R (Miller) v Secretary of State",
+    "Gina Miller"
+   ]
+  },
+  {
+   "answer": "Re Canavan",
+   "aliases": [
+    "Citizenship Seven",
+    "Section 44",
+    "Dual citizenship crisis",
+    "Section 44 crisis"
+   ],
+   "tier": 3,
+   "lore": "In 2017 the High Court heard the cases of seven MPs with dual citizenship. Five were ruled never validly elected, the Deputy Prime Minister among them."
+  },
+  {
+   "answer": "Toonen v Australia",
+   "aliases": [
+    "Toonen"
+   ],
+   "tier": 3,
+   "lore": "In 1994 the UN Human Rights Committee found Tasmania's laws against gay sex breached human rights. They fell in 1997."
+  },
+  {
+   "answer": "Kable v DPP",
+   "tier": 4,
+   "aliases": [
+    "Kable"
+   ]
+  },
+  {
+   "answer": "Re Wakim",
+   "tier": 4
+  },
+  {
+   "answer": "Love v Commonwealth",
+   "tier": 4,
+   "aliases": [
+    "Love and Thoms"
+   ]
+  },
+  {
+   "answer": "Al-Kateb v Godwin",
+   "tier": 4,
+   "aliases": [
+    "Al-Kateb"
+   ]
+  },
+  {
+   "answer": "NZYQ",
+   "tier": 4
+  },
+  {
+   "answer": "Pape v Commissioner of Taxation",
+   "tier": 4,
+   "aliases": [
+    "Pape"
+   ]
+  },
+  {
+   "answer": "Williams v Commonwealth",
+   "tier": 4,
+   "aliases": [
+    "School chaplains case"
+   ]
+  },
+  {
+   "answer": "Plaintiff M70",
+   "tier": 4,
+   "aliases": [
+    "Malaysia Solution case"
+   ]
+  },
+  {
+   "answer": "Australian Capital Television",
+   "tier": 4,
+   "aliases": [
+    "ACTV case"
+   ]
+  },
+  {
+   "answer": "Sue v Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Roach v Electoral Commissioner",
+   "tier": 4
+  },
+  {
+   "answer": "McGinty v Western Australia",
+   "tier": 4
+  },
+  {
+   "answer": "Kartinyeri v Commonwealth",
+   "tier": 4,
+   "aliases": [
+    "Hindmarsh Island bridge case",
+    "Hindmarsh Island"
+   ]
+  },
+  {
+   "answer": "Yorta Yorta case",
+   "tier": 4,
+   "aliases": [
+    "Yorta Yorta"
+   ]
+  },
+  {
+   "answer": "Western Australia v Ward",
+   "tier": 4
+  },
+  {
+   "answer": "Timber Creek case",
+   "tier": 4,
+   "aliases": [
+    "Northern Territory v Griffiths"
+   ]
+  },
+  {
+   "answer": "Sharma v Minister for the Environment",
+   "tier": 4
+  },
+  {
+   "answer": "Briginshaw v Briginshaw",
+   "tier": 4,
+   "aliases": [
+    "Briginshaw"
+   ]
+  },
+  {
+   "answer": "Jaensch v Coffey",
+   "tier": 4
+  },
+  {
+   "answer": "Rogers v Whitaker",
+   "tier": 4
+  },
+  {
+   "answer": "Waltons Stores v Maher",
+   "tier": 4
+  },
+  {
+   "answer": "Garcia v NAB",
+   "tier": 4
+  },
+  {
+   "answer": "Commercial Bank v Amadio",
+   "tier": 4,
+   "aliases": [
+    "Amadio"
+   ]
   }
  ],
  "traps": [
@@ -2684,6 +3766,20 @@
     "Legally Blonde"
    ],
    "reason": "A trial from fiction. The deep wants one that really happened."
+  },
+  {
+   "answer": "Jimmy Savile",
+   "aliases": [
+    "Savile"
+   ],
+   "reason": "Never tried. He died before his crimes came out."
+  },
+  {
+   "answer": "Edward Snowden",
+   "aliases": [
+    "Snowden"
+   ],
+   "reason": "Charged, but never tried. He lives in Russia."
   }
  ],
  "section": "Case law"
