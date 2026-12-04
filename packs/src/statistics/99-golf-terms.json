@@ -8,18 +8,24 @@
   {
    "answer": "Birdie",
    "aliases": [
-    "Birdy"
+    "Birdy",
+    "Birdied"
    ],
    "tier": 1
   },
   {
    "answer": "Eagle",
+   "aliases": [
+    "Eagled"
+   ],
    "tier": 1
   },
   {
    "answer": "Bogey",
    "aliases": [
-    "Bogie"
+    "Bogie",
+    "Bogeyed",
+    "Bogeys"
    ],
    "tier": 1
   },
@@ -27,7 +33,8 @@
    "answer": "Par",
    "aliases": [
     "Pars",
-    "Level par"
+    "Level par",
+    "Parred"
    ],
    "tier": 1
   },
@@ -35,12 +42,17 @@
    "answer": "Hole in one",
    "aliases": [
     "Ace",
-    "Holed in one"
+    "Holed in one",
+    "HIO"
    ],
    "tier": 1
   },
   {
    "answer": "Fore",
+   "aliases": [
+    "Fore left",
+    "Fore right"
+   ],
    "tier": 1
   },
   {
@@ -59,7 +71,10 @@
     "Tee shot",
     "Tees",
     "Tee peg",
-    "Teeing off"
+    "Teeing off",
+    "Tee up",
+    "Teed off",
+    "Golf tee"
    ],
    "tier": 1
   },
@@ -105,7 +120,8 @@
     "Pot bunker",
     "Greenside bunker",
     "Fairway bunker",
-    "Sand bunker"
+    "Sand bunker",
+    "Sand pit"
    ],
    "tier": 2
   },
@@ -123,7 +139,8 @@
   {
    "answer": "Out of bounds",
    "aliases": [
-    "OB"
+    "OB",
+    "OOB"
    ],
    "tier": 2
   },
@@ -164,7 +181,8 @@
    "answer": "Handicap",
    "aliases": [
     "Handicapper",
-    "Handicap index"
+    "Handicap index",
+    "HCP"
    ],
    "tier": 2
   },
@@ -265,18 +283,27 @@
   },
   {
    "answer": "Draw",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Baby draw"
+   ]
   },
   {
    "answer": "Fade",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Power fade",
+    "Cut shot"
+   ]
   },
   {
    "answer": "Shank",
    "aliases": [
     "Shanks",
     "Shanked",
-    "Hosel rocket"
+    "Hosel rocket",
+    "Socket",
+    "Socketed"
    ],
    "tier": 2
   },
@@ -342,6 +369,10 @@
   },
   {
    "answer": "Links",
+   "aliases": [
+    "Links course",
+    "Links golf"
+   ],
    "tier": 3
   },
   {
@@ -385,7 +416,10 @@
   },
   {
    "answer": "Stableford",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Stableford points"
+   ]
   },
   {
    "answer": "Scramble",
@@ -444,6 +478,11 @@
   },
   {
    "answer": "The Masters",
+   "aliases": [
+    "US Masters",
+    "Masters Tournament",
+    "Augusta Masters"
+   ],
    "tier": 3
   },
   {
@@ -492,7 +531,8 @@
   {
    "answer": "Lip out",
    "aliases": [
-    "Lipped out"
+    "Lipped out",
+    "Horseshoe"
    ],
    "tier": 3
   },
@@ -502,6 +542,9 @@
   },
   {
    "answer": "Three-putt",
+   "aliases": [
+    "Three-jack"
+   ],
    "tier": 3
   },
   {
@@ -533,7 +576,10 @@
   {
    "answer": "Plugged ball",
    "aliases": [
-    "Fried egg"
+    "Fried egg",
+    "Plugged lie",
+    "Buried lie",
+    "Embedded ball"
    ],
    "tier": 3
   },
@@ -548,7 +594,9 @@
   {
    "answer": "Golf cart",
    "aliases": [
-    "Buggy"
+    "Buggy",
+    "Golf buggy",
+    "Cart"
    ],
    "tier": 3
   },
@@ -604,6 +652,9 @@
   },
   {
    "answer": "Worm burner",
+   "aliases": [
+    "Grass cutter"
+   ],
    "tier": 3
   },
   {
@@ -691,7 +742,8 @@
    "answer": "Course rating",
    "tier": 3,
    "aliases": [
-    "Slope rating"
+    "Slope rating",
+    "Slope"
    ]
   },
   {
@@ -798,7 +850,10 @@
   },
   {
    "answer": "Flop shot",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Flop"
+   ]
   },
   {
    "answer": "Bump and run",
@@ -947,7 +1002,9 @@
    "answer": "Yardage book",
    "tier": 3,
    "aliases": [
-    "Yardage marker"
+    "Yardage marker",
+    "Yardage",
+    "150 marker"
    ]
   },
   {
@@ -958,7 +1015,9 @@
    "answer": "Pin position",
    "tier": 3,
    "aliases": [
-    "Pin sheet"
+    "Pin sheet",
+    "Pin placement",
+    "Hole location"
    ]
   },
   {
@@ -1021,7 +1080,10 @@
   },
   {
    "answer": "Island green",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "17th at Sawgrass"
+   ]
   },
   {
    "answer": "Postage stamp",
@@ -1033,7 +1095,10 @@
   },
   {
    "answer": "Road Hole",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Road hole bunker"
+   ]
   },
   {
    "answer": "Swilcan Bridge",
@@ -1475,6 +1540,190 @@
   {
    "answer": "Bite",
    "tier": 3
+  },
+  {
+   "answer": "Four-putt",
+   "tier": 3
+  },
+  {
+   "answer": "Chip-in",
+   "tier": 3
+  },
+  {
+   "answer": "Lob shot",
+   "tier": 3,
+   "aliases": [
+    "Lob"
+   ]
+  },
+  {
+   "answer": "Rake",
+   "tier": 3,
+   "aliases": [
+    "Bunker rake"
+   ]
+  },
+  {
+   "answer": "Ball washer",
+   "tier": 3
+  },
+  {
+   "answer": "Tee marker",
+   "tier": 3,
+   "aliases": [
+    "Tee markers"
+   ]
+  },
+  {
+   "answer": "Lift, clean and place",
+   "tier": 3,
+   "aliases": [
+    "Preferred lies",
+    "Winter rules"
+   ]
+  },
+  {
+   "answer": "Stroke index",
+   "tier": 3
+  },
+  {
+   "answer": "World Handicap System",
+   "tier": 3,
+   "aliases": [
+    "WHS"
+   ]
+  },
+  {
+   "answer": "Golf widow",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger line",
+   "tier": 3
+  },
+  {
+   "answer": "Short game",
+   "tier": 3
+  },
+  {
+   "answer": "Long game",
+   "tier": 3
+  },
+  {
+   "answer": "Course management",
+   "tier": 3
+  },
+  {
+   "answer": "Swing thought",
+   "tier": 3
+  },
+  {
+   "answer": "Sky ball",
+   "tier": 3,
+   "aliases": [
+    "Skied",
+    "Pop-up"
+   ]
+  },
+  {
+   "answer": "Headcover",
+   "tier": 3,
+   "aliases": [
+    "Putter cover"
+   ]
+  },
+  {
+   "answer": "Mallet putter",
+   "tier": 3
+  },
+  {
+   "answer": "Shaft flex",
+   "tier": 3,
+   "aliases": [
+    "Stiff shaft",
+    "Regular flex"
+   ]
+  },
+  {
+   "answer": "Lie angle",
+   "tier": 3
+  },
+  {
+   "answer": "Forged irons",
+   "tier": 3,
+   "aliases": [
+    "Muscle back"
+   ]
+  },
+  {
+   "answer": "Hogan's Bridge",
+   "tier": 3
+  },
+  {
+   "answer": "Rae's Creek",
+   "tier": 3
+  },
+  {
+   "answer": "Hell Bunker",
+   "tier": 3
+  },
+  {
+   "answer": "Church Pews",
+   "tier": 3
+  },
+  {
+   "answer": "Valley of Sin",
+   "tier": 3
+  },
+  {
+   "answer": "Butler Cabin",
+   "tier": 3
+  },
+  {
+   "answer": "Magnolia Lane",
+   "tier": 3
+  },
+  {
+   "answer": "Champions Dinner",
+   "tier": 3
+  },
+  {
+   "answer": "Par 3 Contest",
+   "tier": 3
+  },
+  {
+   "answer": "Crow's Nest",
+   "tier": 3
+  },
+  {
+   "answer": "Halfway house",
+   "tier": 3,
+   "aliases": [
+    "Halfway hut"
+   ]
+  },
+  {
+   "answer": "Buzzard",
+   "tier": 3
+  },
+  {
+   "answer": "Mini golf",
+   "tier": 3,
+   "aliases": [
+    "Putt-putt",
+    "Crazy golf"
+   ]
+  },
+  {
+   "answer": "Disc golf",
+   "tier": 3,
+   "aliases": [
+    "Frisbee golf"
+   ]
+  },
+  {
+   "answer": "Footgolf",
+   "tier": 3
   }
  ],
  "traps": [
@@ -1486,6 +1735,32 @@
     "Score"
    ],
    "reason": "Which term? The deep wants a word from golf."
+  },
+  {
+   "answer": "Tiger Woods",
+   "aliases": [
+    "Jack Nicklaus",
+    "Greg Norman",
+    "Rory McIlroy",
+    "Adam Scott",
+    "Cameron Smith",
+    "Phil Mickelson",
+    "Scottie Scheffler",
+    "Karrie Webb",
+    "Minjee Lee"
+   ],
+   "reason": "A golfer, not a golf term."
+  },
+  {
+   "answer": "Home run",
+   "aliases": [
+    "Touchdown",
+    "Wicket",
+    "Hat-trick",
+    "Slam dunk",
+    "Checkmate"
+   ],
+   "reason": "A word from another game."
   }
  ],
  "section": "Stats in life"

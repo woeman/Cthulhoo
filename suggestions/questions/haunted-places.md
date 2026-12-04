@@ -6,62 +6,62 @@ Rules: Any real building, ship, town or site with a famous reputation for ghosts
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (313 answers)
+## Accepted now (465 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Tower of London — London Tower
-- Port Arthur — Port Arthur Historic Site | Port Arthur prison | Port Arthur penal colony
-- Monte Cristo Homestead — Monte Cristo | Monte Cristo Junee | Junee | Monte Cristo homestead Junee
-- The Stanley Hotel — Stanley Hotel Colorado | Estes Park
-- Amityville — Amityville Horror house | 112 Ocean Avenue | Amityville house | Amityville Horror
+- Tower of London — London Tower | The Tower | Bloody Tower | White Tower | Traitors' Gate
+- Port Arthur — Port Arthur Historic Site | Port Arthur prison | Port Arthur penal colony | Port Arthur ghost tour | Port Arthur Tasmania
+- Monte Cristo Homestead — Monte Cristo | Monte Cristo Junee | Junee | Monte Cristo homestead Junee | Monte Cristo House | Monte Cristo mansion
+- The Stanley Hotel — Stanley Hotel Colorado | Estes Park | The Stanley | Stanley Hotel Estes Park
+- Amityville — Amityville Horror house | 112 Ocean Avenue | Amityville house | Amityville Horror | Amityville New York | 108 Ocean Avenue
 
 ### Tier 2: common (27)
 
 - Edinburgh Castle — Edinburgh
-- Edinburgh Vaults — Mary King's Close | Blair Street Vaults | South Bridge Vaults | Edinburgh underground vaults
-- Hampton Court — Hampton Court Palace
-- Borley Rectory
-- Pendle Hill
-- Glamis Castle
+- Edinburgh Vaults — Mary King's Close | Blair Street Vaults | South Bridge Vaults | Edinburgh underground vaults | The Vaults | Real Mary King's Close | Niddry Street Vaults
+- Hampton Court — Hampton Court Palace | Hampton Court Palace ghost | Catherine Howard's ghost | Haunted Gallery
+- Borley Rectory — Borley | Most haunted house in England
+- Pendle Hill — Pendle | Pendle witches
+- Glamis Castle — Glamis
 - Paris Catacombs — Catacombs of Paris | Catacombs
-- Poveglia — Poveglia Island
-- Bran Castle — Dracula's Castle | Castle Dracula
-- Eastern State Penitentiary — Eastern State
+- Poveglia — Poveglia Island | Poveglia island Venice | Plague island
+- Bran Castle — Dracula's Castle | Castle Dracula | Bran | Dracula Castle
+- Eastern State Penitentiary — Eastern State | Eastern State Pen | ESP Philadelphia
 - Alcatraz — Alcatraz Island | Alcatraz prison | The Rock
-- Winchester Mystery House — Winchester House | Winchester Mansion
-- Lizzie Borden House — Lizzie Borden Bed and Breakfast | Fall River
+- Winchester Mystery House — Winchester House | Winchester Mansion | Sarah Winchester house | Winchester Mystery Mansion
+- Lizzie Borden House — Lizzie Borden Bed and Breakfast | Fall River | Lizzie Borden B&B | Lizzie Borden's house | Borden house
 - Myrtles Plantation — The Myrtles
-- Waverly Hills Sanatorium — Waverly Hills | Waverly Hills Sanitorium
-- Queen Mary — RMS Queen Mary
-- Gettysburg — Gettysburg battlefield
-- The White House
-- Hotel del Coronado — Del Coronado
+- Waverly Hills Sanatorium — Waverly Hills | Waverly Hills Sanitorium | Waverly | Waverly Hills Sanatorium Louisville
+- Queen Mary — RMS Queen Mary | Queen Mary Long Beach | RMS Queen Mary Long Beach
+- Gettysburg — Gettysburg battlefield | Gettysburg Battlefield ghosts | Devil's Den
+- The White House — Lincoln Bedroom
+- Hotel del Coronado — Del Coronado | The Del | Coronado
 - LaLaurie Mansion — LaLaurie House | Lalaurie
 - New Orleans — French Quarter
 - Salem
 - Sleepy Hollow
-- Quarantine Station — North Head Quarantine Station | Q Station | Manly Quarantine Station
-- Old Melbourne Gaol — Melbourne Gaol | Melbourne Jail | Old Melbourne Jail
-- Fremantle Prison — Fremantle Gaol | Fremantle
+- Quarantine Station — North Head Quarantine Station | Q Station | Manly Quarantine Station | Quarantine Station Manly | Q Station Manly
+- Old Melbourne Gaol — Melbourne Gaol | Melbourne Jail | Old Melbourne Jail | Melbourne Old Gaol | Old Melbourne Goal
+- Fremantle Prison — Fremantle Gaol | Fremantle | Fremantle jail | Freo Prison
 - Old Geelong Gaol — Geelong Gaol
 
-### Tier 3: known to fans (280)
+### Tier 3: known to fans (422)
 
-- Boggo Road Gaol — Boggo Road
-- Beechworth Lunatic Asylum — Beechworth Asylum
-- Aradale — Aradale Lunatic Asylum | Ararat asylum
-- Picton — Picton tunnel | Mushroom Tunnel | Mushroom Tunnel Picton | Redbank Range tunnel
+- Boggo Road Gaol — Boggo Road | Boggo Road Jail | Boggo Road Prison
+- Beechworth Lunatic Asylum — Beechworth Asylum | Mayday Hills | Mayday Hills asylum | Beechworth
+- Aradale — Aradale Lunatic Asylum | Ararat asylum | Aradale Asylum | Aradale Mental Hospital
+- Picton — Picton tunnel | Mushroom Tunnel | Mushroom Tunnel Picton | Redbank Range tunnel | Picton Mushroom Tunnel | Picton ghost tour
 - Old Adelaide Gaol — Adelaide Gaol
 - Parramatta Female Factory
 - Hobart Penitentiary
 - Richmond Gaol
 - Cockatoo Island — Cockatoo
 - Maitland Gaol
-- J Ward
-- Hellfire Club
+- J Ward — J Ward Ararat
+- Hellfire Club — Montpelier Hill | Hellfire Club Dublin
 - Leap Castle
 - Charleville Castle
 - Loftus Hall
@@ -70,28 +70,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jamaica Inn
 - Ancient Ram Inn
 - Pluckley
-- Highgate Cemetery — Highgate
+- Highgate Cemetery — Highgate | Highgate Vampire
 - Bodmin Jail — Bodmin Gaol
-- Raynham Hall — The Brown Lady
+- Raynham Hall — The Brown Lady | Brown Lady of Raynham
 - Culloden
 - Blickling Hall
 - Château de Brissac
 - Bhangarh Fort — Bhangarh
-- Island of the Dolls — Isla de las Muñecas
-- Hoia Baciu Forest — Hoia-Baciu
+- Island of the Dolls — Isla de las Muñecas | Doll Island
+- Hoia Baciu Forest — Hoia-Baciu | Hoia Forest
 - Akershus Fortress
-- Pripyat — Chernobyl | Chernobyl exclusion zone
+- Pripyat — Chernobyl | Chernobyl exclusion zone | Chernobyl Pripyat | Prypiat
 - Hashima — Gunkanjima | Battleship Island | Hashima Island
-- Changi — Changi Prison
+- Changi — Changi Prison | Changi Chapel
 - Mary Celeste
 - Flying Dutchman
 - Bermuda Triangle
-- Haunted house — Haunted mansion
+- Haunted house — Haunted mansion | Haunted hotel
 - Overlook Hotel
 - Hill House
 - Bly Manor
-- Sedlec Ossuary — Bone church | Kutna Hora
-- Fisher's Ghost Creek — Campbelltown
+- Sedlec Ossuary — Bone church | Kutna Hora | Kutna Hora ossuary | Bone Church Kutna Hora
+- Fisher's Ghost Creek — Campbelltown | Fisher's Ghost | Fred Fisher's ghost
 - Old Dubbo Gaol
 - Princess Theatre — Princess Theatre Melbourne
 - Hyde Park Barracks
@@ -262,7 +262,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lake Lanier
 - Clinton Road
 - Gore Orphanage
-- Mount Washington Hotel
+- Mount Washington Hotel — Mount Washington | Omni Mount Washington
 - Omni Grove Park Inn
 - Biltmore Estate
 - Lake Ronkonkoma
@@ -330,6 +330,161 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lady Lovibond
 - Octavius
 - Baychimo — SS Baychimo
+- Enfield — Enfield poltergeist | Enfield haunting | 284 Green Street | Enfield house
+- 30 East Drive — Pontefract | Black Monk of Pontefract | Pontefract poltergeist
+- Conjuring House — Conjuring farmhouse | Perron farmhouse | Arnold Estate | Harrisville | Old Arnold Estate
+- Warrens' Occult Museum — Warren Occult Museum | Occult Museum | Warrens' museum
+- Fort East Martello — East Martello | Key West Martello
+- Annabelle — Annabelle doll | Robert the Doll | Robert the doll Key West
+- Edgehill — Edgehill battlefield | Ghost battle of Edgehill
+- Antietam — Antietam battlefield | Bloody Lane
+- Hinton Ampner
+- Hydesville — Fox sisters' cottage | Fox sisters
+- Craig-y-Nos Castle — Craig y Nos
+- Overtoun Bridge — Dog suicide bridge | Overtoun
+- Holyrood Palace — Holyroodhouse | Palace of Holyroodhouse | Holyrood Abbey
+- Dalhousie Castle
+- Comlongon Castle
+- Borthwick Castle
+- Cawdor Castle
+- Eilean Donan
+- Melrose Abbey
+- Skaill House
+- Brodie Castle
+- Dover Castle
+- Pevensey Castle
+- Corfe Castle
+- Hellfire Caves — West Wycombe caves
+- Ham House
+- Felbrigg Hall
+- Belgrave Hall
+- Cock Lane
+- Golden Fleece York — Golden Fleece
+- Ye Olde Trip to Jerusalem
+- Galleries of Justice — Nottingham Galleries of Justice
+- Littledean Jail
+- Derby Gaol
+- Cane Hill
+- Severalls Hospital
+- Denbigh Asylum
+- Bodelwyddan Castle
+- Cardiff Castle
+- Chepstow Castle
+- St Michan's Church — St Michan's
+- Marsh's Library
+- Duckett's Grove
+- Renvyle House
+- Castle Leslie
+- The Rocks Sydney — The Rocks
+- Norfolk Island — Kingston Norfolk Island
+- Sarah Island
+- Isle of the Dead
+- Ross Female Factory
+- Richmond Bridge
+- Theatre Royal Hobart
+- Craig's Royal Hotel
+- Sovereign Hill
+- Werribee Mansion — Werribee Park Mansion
+- Shamrock Hotel Bendigo
+- Point Nepean
+- Hanging Rock
+- Peel Island
+- St Helena Island
+- Old Windmill Brisbane — Old Windmill
+- Z Ward — Glenside
+- Adelaide Arcade
+- Martindale Hall
+- North Kapunda Hotel
+- West Terrace Cemetery
+- Rottnest Island — Rottnest | Rottnest Quod
+- Fremantle Round House — Round House Fremantle
+- Fannie Bay Gaol
+- Hydro Majestic — Hydro Majestic Hotel
+- Carrington Hotel
+- Old Government House Parramatta
+- Parramatta Gaol
+- Old Sydney Hospital — Sydney Hospital
+- Min Min light — Min Min | Boulia
+- Fairmont Banff Springs — Banff Springs Hotel
+- Casa Loma
+- Keg Mansion
+- Hockey Hall of Fame
+- Mackenzie House
+- Château Frontenac
+- Craigdarroch Castle
+- Fort Garry Hotel
+- Hatley Castle
+- Screaming Tunnel
+- Old Montreal
+- Fort Henry
+- Franklin Castle
+- Joshua Ward House
+- Baker Mansion
+- Kehoe House
+- Glensheen Mansion
+- Marshall House
+- Bonaventure Cemetery
+- Colonial Park Cemetery
+- Moon River Brewing
+- Sloss Furnaces
+- Lake Shawnee Amusement Park
+- Brown Palace Hotel
+- Cheesman Park
+- Copper Queen Hotel
+- Birdcage Theatre
+- Hotel Galvez
+- Queen Anne Hotel
+- Preston Castle
+- Point Lookout Lighthouse — Point Lookout
+- Emily's Bridge
+- Bunny Man Bridge
+- Resurrection Cemetery — Resurrection Mary
+- Centralia
+- Athens Lunatic Asylum — The Ridges
+- Kings Park Psychiatric Center
+- Riverview Hospital
+- Toys R Us Sunnyvale
+- House of the Seven Gables
+- Witch House Salem — Salem Witch House
+- Fort Delaware
+- Castillo de San Marcos
+- Ryman Auditorium
+- Belchite
+- Kolmanskop
+- Recoleta Cemetery — Recoleta
+- Palacio de Lecumberri — Lecumberri
+- Beelitz-Heilstätten — Beelitz
+- Lier Psychiatric Hospital — Lier Hospital
+- Hospital del Tórax
+- Castle of Bouzov — Bouzov
+- Burg Eltz
+- Haw Par Villa
+- Fort Canning
+- Penang War Museum
+- Villa Nabila
+- Murray House
+- Bride's Pool
+- Nam Koo Terrace
+- High Street Haunted House — Sai Ying Pun Community Complex
+- Kiyotaki Tunnel
+- Masakado's Head Mound — Kubizuka
+- Sathorn Unique Tower — Ghost Tower
+- Manila Film Center
+- Laperal White House
+- Bhoot Bangla
+
+### Tier 4: obscure (10)
+
+- Hogwarts
+- Crimson Peak — Allerdale Hall
+- Eel Marsh House
+- House of Usher
+- Hell House — Belasco House
+- Silent Hill
+- Luigi's Mansion
+- Hollywood Tower Hotel — Tower of Terror
+- Canterville Chase — Canterville
+- Whipstaff Manor
 
 ### Tier 6: rare jackpots (1)
 
@@ -339,4 +494,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Graveyard | Cemetery | Castle | Prison | Asylum | Hospital | Church | Forest | House — "Which place? The deep wants a name."
+- Graveyard | Cemetery | Castle | Prison | Asylum | Hospital | Church | Forest | House | Crypt | Tomb | Morgue | Mansion | Hotel | School | Lighthouse | Tunnel | Ghost town | Abandoned building | Old house | Attic | Basement | Cellar | Mental asylum | Psychiatric hospital | Battlefield | Mine | Theatre | Pub | Inn | Gaol | Jail | Haunted forest — "Which place? The deep wants a name."

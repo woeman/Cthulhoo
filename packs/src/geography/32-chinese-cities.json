@@ -14,14 +14,20 @@
     "Beijin",
     "Beiping",
     "Khanbaliq",
-    "Dadu"
+    "Dadu",
+    "Pekin",
+    "Peping",
+    "Cambaluc",
+    "Peking City",
+    "Beijing City"
    ],
    "tier": 1
   },
   {
    "answer": "Shanghai",
    "aliases": [
-    "Shangai"
+    "Shangai",
+    "Shanghai City"
    ],
    "tier": 1
   },
@@ -29,14 +35,19 @@
    "answer": "Hong Kong",
    "aliases": [
     "HK",
-    "Kowloon"
+    "Kowloon",
+    "Hong Kong SAR",
+    "Victoria City",
+    "Heung Kong",
+    "Xianggang"
    ],
    "tier": 1
   },
   {
    "answer": "Shenzhen",
    "aliases": [
-    "Shenzen"
+    "Shenzen",
+    "Shumchun"
    ],
    "tier": 2
   },
@@ -44,18 +55,26 @@
    "answer": "Guangzhou",
    "aliases": [
     "Canton",
-    "Kwangchow"
+    "Kwangchow",
+    "Kwangchou",
+    "Guangchow"
    ],
    "tier": 2
   },
   {
    "answer": "Wuhan",
+   "aliases": [
+    "Hankou",
+    "Hankow",
+    "Wuchang"
+   ],
    "tier": 2
   },
   {
    "answer": "Chengdu",
    "aliases": [
-    "Chengtu"
+    "Chengtu",
+    "Chengdo"
    ],
    "tier": 2
   },
@@ -63,7 +82,8 @@
    "answer": "Xi'an",
    "aliases": [
     "Sian",
-    "Chang'an"
+    "Chang'an",
+    "Hsi-an"
    ],
    "tier": 2
   },
@@ -71,54 +91,71 @@
    "answer": "Macau",
    "aliases": [
     "Macao",
-    "Macao SAR"
+    "Macao SAR",
+    "Aomen",
+    "Ou Mun"
    ],
    "tier": 2
   },
   {
    "answer": "Chongqing",
    "aliases": [
-    "Chungking"
+    "Chungking",
+    "Chongching",
+    "Chungching"
    ],
    "tier": 2
   },
   {
    "answer": "Tianjin",
    "aliases": [
-    "Tientsin"
+    "Tientsin",
+    "Tianjing"
    ],
    "tier": 2
   },
   {
    "answer": "Nanjing",
    "aliases": [
-    "Nanking"
+    "Nanking",
+    "Nanching",
+    "Jinling",
+    "Jiankang",
+    "Nanjin"
    ],
    "tier": 2
   },
   {
    "answer": "Hangzhou",
    "aliases": [
-    "Hangchow"
+    "Hangchow",
+    "Quinsay",
+    "Kinsay"
    ],
    "tier": 2
   },
   {
    "answer": "Suzhou",
    "aliases": [
-    "Soochow"
+    "Soochow",
+    "Suchow"
    ],
    "tier": 3
   },
   {
    "answer": "Harbin",
+   "aliases": [
+    "Haerbin",
+    "Kharbin"
+   ],
    "tier": 3
   },
   {
    "answer": "Qingdao",
    "aliases": [
     "Tsingtao",
-    "Tsingtau"
+    "Tsingtau",
+    "Chingtao"
    ],
    "tier": 3
   },
@@ -126,14 +163,16 @@
    "answer": "Dalian",
    "aliases": [
     "Dairen",
-    "Port Dalny"
+    "Port Dalny",
+    "Dalny"
    ],
    "tier": 3
   },
   {
    "answer": "Xiamen",
    "aliases": [
-    "Amoy"
+    "Amoy",
+    "Hsiamen"
    ],
    "tier": 3
   },
@@ -161,7 +200,9 @@
   {
    "answer": "Shenyang",
    "aliases": [
-    "Mukden"
+    "Mukden",
+    "Fengtian",
+    "Moukden"
    ],
    "tier": 3
   },
@@ -171,6 +212,9 @@
   },
   {
    "answer": "Zhengzhou",
+   "aliases": [
+    "Chengchow"
+   ],
    "tier": 3
   },
   {
@@ -182,12 +226,16 @@
   },
   {
    "answer": "Ningbo",
+   "aliases": [
+    "Ningpo"
+   ],
    "tier": 3
   },
   {
    "answer": "Fuzhou",
    "aliases": [
-    "Foochow"
+    "Foochow",
+    "Fuchow"
    ],
    "tier": 3
   },
@@ -203,14 +251,17 @@
    "answer": "Urumqi",
    "aliases": [
     "Wulumuqi",
-    "Urumchi"
+    "Urumchi",
+    "Tihwa",
+    "Dihua"
    ],
    "tier": 3
   },
   {
    "answer": "Kashgar",
    "aliases": [
-    "Kashi"
+    "Kashi",
+    "Kashghar"
    ],
    "tier": 3
   },
@@ -220,14 +271,23 @@
   },
   {
    "answer": "Luoyang",
+   "aliases": [
+    "Loyang"
+   ],
    "tier": 3
   },
   {
    "answer": "Kaifeng",
+   "aliases": [
+    "Bianliang"
+   ],
    "tier": 3
   },
   {
    "answer": "Datong",
+   "aliases": [
+    "Tatung"
+   ],
    "tier": 3
   },
   {
@@ -240,6 +300,9 @@
   },
   {
    "answer": "Dali",
+   "aliases": [
+    "Xiaguan"
+   ],
    "tier": 3
   },
   {
@@ -279,6 +342,9 @@
   },
   {
    "answer": "Changchun",
+   "aliases": [
+    "Hsinking"
+   ],
    "tier": 3
   },
   {
@@ -290,6 +356,9 @@
   },
   {
    "answer": "Shijiazhuang",
+   "aliases": [
+    "Shihkiachwang"
+   ],
    "tier": 3
   },
   {
@@ -301,6 +370,9 @@
   },
   {
    "answer": "Xining",
+   "aliases": [
+    "Sining"
+   ],
    "tier": 3
   },
   {
@@ -311,12 +383,18 @@
    "answer": "Hohhot",
    "aliases": [
     "Huhhot",
-    "Huhehaote"
+    "Huhehaote",
+    "Huhehot",
+    "Kweisui",
+    "Guisui"
    ],
    "tier": 3
   },
   {
    "answer": "Guiyang",
+   "aliases": [
+    "Kweiyang"
+   ],
    "tier": 3
   },
   {
@@ -353,6 +431,9 @@
   },
   {
    "answer": "Baotou",
+   "aliases": [
+    "Paotow"
+   ],
    "tier": 3
   },
   {
@@ -361,6 +442,9 @@
   },
   {
    "answer": "Yichang",
+   "aliases": [
+    "Ichang"
+   ],
    "tier": 3
   },
   {
@@ -385,7 +469,10 @@
   },
   {
    "answer": "Qiqihar",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Tsitsihar"
+   ]
   },
   {
    "answer": "Mudanjiang",
@@ -397,7 +484,10 @@
   },
   {
    "answer": "Baoding",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Paoting"
+   ]
   },
   {
    "answer": "Handan",
@@ -409,11 +499,18 @@
   },
   {
    "answer": "Yantai",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Chefoo",
+    "Zhifu"
+   ]
   },
   {
    "answer": "Weihai",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Weihaiwei"
+   ]
   },
   {
    "answer": "Linyi",
@@ -441,7 +538,10 @@
   },
   {
    "answer": "Zhenjiang",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Chinkiang"
+   ]
   },
   {
    "answer": "Huzhou",
@@ -457,7 +557,11 @@
   },
   {
    "answer": "Quanzhou",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Zaitun",
+    "Zayton"
+   ]
   },
   {
    "answer": "Zhangzhou",
@@ -473,7 +577,10 @@
   },
   {
    "answer": "Jiujiang",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Kiukiang"
+   ]
   },
   {
    "answer": "Wuhu",
@@ -485,7 +592,10 @@
   },
   {
    "answer": "Huangshan",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Tunxi"
+   ]
   },
   {
    "answer": "Xiangyang",
@@ -493,11 +603,18 @@
   },
   {
    "answer": "Jingzhou",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Shashi",
+    "Jiangling"
+   ]
   },
   {
    "answer": "Yueyang",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Yochow"
+   ]
   },
   {
    "answer": "Hengyang",
@@ -525,7 +642,10 @@
   },
   {
    "answer": "Jiangmen",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Kongmoon"
+   ]
   },
   {
    "answer": "Zhongshan",
@@ -537,7 +657,10 @@
   },
   {
    "answer": "Beihai",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Pakhoi"
+   ]
   },
   {
    "answer": "Zunyi",
@@ -585,7 +708,10 @@
   },
   {
    "answer": "Yan'an",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Yenan"
+   ]
   },
   {
    "answer": "Tianshui",
@@ -597,7 +723,11 @@
   },
   {
    "answer": "Golmud",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Ge'ermu",
+    "Golmo"
+   ]
   },
   {
    "answer": "Karamay",
@@ -605,15 +735,27 @@
   },
   {
    "answer": "Turpan",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Turfan",
+    "Tulufan"
+   ]
   },
   {
    "answer": "Hotan",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Khotan",
+    "Hetian"
+   ]
   },
   {
    "answer": "Shigatse",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Xigaze",
+    "Rikaze"
+   ]
   },
   {
    "answer": "Kaili",
@@ -625,7 +767,12 @@
   },
   {
    "answer": "Jinghong",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Xishuangbanna",
+    "Banna",
+    "Sipsongpanna"
+   ]
   },
   {
    "answer": "Kangbashi",
@@ -681,7 +828,10 @@
   },
   {
    "answer": "Wuzhou",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Wuchow"
+   ]
   },
   {
    "answer": "Yulin",
@@ -733,11 +883,18 @@
   },
   {
    "answer": "Pu'er",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Simao",
+    "Szemao"
+   ]
   },
   {
    "answer": "Tengchong",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Tengyueh"
+   ]
   },
   {
    "answer": "Shangri-La",
@@ -816,7 +973,11 @@
   },
   {
    "answer": "Wanzhou",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Wanhsien",
+    "Wanxian"
+   ]
   },
   {
    "answer": "Fuling",
@@ -1047,7 +1208,10 @@
   },
   {
    "answer": "Zhangjiakou",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kalgan"
+   ]
   },
   {
    "answer": "Langfang",
@@ -1375,7 +1539,11 @@
   },
   {
    "answer": "Dandong",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Antung",
+    "Andong"
+   ]
   },
   {
    "answer": "Jinzhou",
@@ -1383,7 +1551,10 @@
   },
   {
    "answer": "Yingkou",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Newchwang"
+   ]
   },
   {
    "answer": "Fuxin",
@@ -1415,7 +1586,11 @@
   },
   {
    "answer": "Lushun",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Port Arthur",
+    "Ryojun"
+   ]
   },
   {
    "answer": "Jixi",
@@ -1447,7 +1622,10 @@
   },
   {
    "answer": "Nyingchi",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Linzhi"
+   ]
   },
   {
    "answer": "Qamdo",
@@ -1462,7 +1640,10 @@
   },
   {
    "answer": "Gyantse",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gyangze"
+   ]
   },
   {
    "answer": "Tsetang",
@@ -1481,7 +1662,10 @@
   },
   {
    "answer": "Korla",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kuerle"
+   ]
   },
   {
    "answer": "Aksu",
@@ -1491,7 +1675,9 @@
    "answer": "Yining",
    "tier": 3,
    "aliases": [
-    "Ghulja"
+    "Ghulja",
+    "Kuldja",
+    "Kulja"
    ]
   },
   {
@@ -1563,6 +1749,623 @@
   {
    "answer": "Sansha",
    "tier": 3
+  },
+  {
+   "answer": "Jiyuan",
+   "tier": 3
+  },
+  {
+   "answer": "Gongyi",
+   "tier": 3
+  },
+  {
+   "answer": "Xinzheng",
+   "tier": 3
+  },
+  {
+   "answer": "Shouguang",
+   "tier": 3
+  },
+  {
+   "answer": "Zoucheng",
+   "tier": 3
+  },
+  {
+   "answer": "Longkou",
+   "tier": 3
+  },
+  {
+   "answer": "Laizhou",
+   "tier": 3
+  },
+  {
+   "answer": "Rongcheng",
+   "tier": 3
+  },
+  {
+   "answer": "Jimo",
+   "tier": 3
+  },
+  {
+   "answer": "Jiaozhou",
+   "tier": 3,
+   "aliases": [
+    "Kiaochow"
+   ]
+  },
+  {
+   "answer": "Zhuozhou",
+   "tier": 3
+  },
+  {
+   "answer": "Dingzhou",
+   "tier": 3
+  },
+  {
+   "answer": "Renqiu",
+   "tier": 3
+  },
+  {
+   "answer": "Shanhaiguan",
+   "tier": 3
+  },
+  {
+   "answer": "Jiexiu",
+   "tier": 3
+  },
+  {
+   "answer": "Xiaoyi",
+   "tier": 3
+  },
+  {
+   "answer": "Fenyang",
+   "tier": 3
+  },
+  {
+   "answer": "Wutaishan",
+   "tier": 3,
+   "aliases": [
+    "Wutai"
+   ]
+  },
+  {
+   "answer": "Xilinhot",
+   "tier": 3
+  },
+  {
+   "answer": "Ulanhot",
+   "tier": 3
+  },
+  {
+   "answer": "Arxan",
+   "tier": 3,
+   "aliases": [
+    "Arshan"
+   ]
+  },
+  {
+   "answer": "Dongsheng",
+   "tier": 3
+  },
+  {
+   "answer": "Wafangdian",
+   "tier": 3
+  },
+  {
+   "answer": "Pulandian",
+   "tier": 3
+  },
+  {
+   "answer": "Xingcheng",
+   "tier": 3
+  },
+  {
+   "answer": "Meihekou",
+   "tier": 3
+  },
+  {
+   "answer": "Tumen",
+   "tier": 3
+  },
+  {
+   "answer": "Gongzhuling",
+   "tier": 3
+  },
+  {
+   "answer": "Suifenhe",
+   "tier": 3
+  },
+  {
+   "answer": "Wudalianchi",
+   "tier": 3
+  },
+  {
+   "answer": "Hulin",
+   "tier": 3
+  },
+  {
+   "answer": "Hailin",
+   "tier": 3
+  },
+  {
+   "answer": "Ning'an",
+   "tier": 3
+  },
+  {
+   "answer": "Acheng",
+   "tier": 3
+  },
+  {
+   "answer": "Jinjiang",
+   "tier": 3
+  },
+  {
+   "answer": "Shishi",
+   "tier": 3
+  },
+  {
+   "answer": "Cixi",
+   "tier": 3
+  },
+  {
+   "answer": "Yuyao",
+   "tier": 3
+  },
+  {
+   "answer": "Zhuji",
+   "tier": 3
+  },
+  {
+   "answer": "Dongyang",
+   "tier": 3
+  },
+  {
+   "answer": "Rui'an",
+   "tier": 3
+  },
+  {
+   "answer": "Yueqing",
+   "tier": 3
+  },
+  {
+   "answer": "Taicang",
+   "tier": 3
+  },
+  {
+   "answer": "Jishou",
+   "tier": 3
+  },
+  {
+   "answer": "Liuyang",
+   "tier": 3
+  },
+  {
+   "answer": "Liling",
+   "tier": 3
+  },
+  {
+   "answer": "Ruijin",
+   "tier": 3
+  },
+  {
+   "answer": "Jinggangshan",
+   "tier": 3
+  },
+  {
+   "answer": "Xiantao",
+   "tier": 3
+  },
+  {
+   "answer": "Tianmen",
+   "tier": 3
+  },
+  {
+   "answer": "Qianjiang",
+   "tier": 3
+  },
+  {
+   "answer": "Wudangshan",
+   "tier": 3,
+   "aliases": [
+    "Wudang"
+   ]
+  },
+  {
+   "answer": "Wuyuan",
+   "tier": 3
+  },
+  {
+   "answer": "Xingyi",
+   "tier": 3
+  },
+  {
+   "answer": "Duyun",
+   "tier": 3
+  },
+  {
+   "answer": "Renhuai",
+   "tier": 3,
+   "aliases": [
+    "Maotai",
+    "Moutai"
+   ]
+  },
+  {
+   "answer": "Lincang",
+   "tier": 3
+  },
+  {
+   "answer": "Chuxiong",
+   "tier": 3
+  },
+  {
+   "answer": "Mengzi",
+   "tier": 3
+  },
+  {
+   "answer": "Gejiu",
+   "tier": 3
+  },
+  {
+   "answer": "Jianshui",
+   "tier": 3
+  },
+  {
+   "answer": "Wenshan",
+   "tier": 3
+  },
+  {
+   "answer": "Mangshi",
+   "tier": 3,
+   "aliases": [
+    "Luxi"
+   ]
+  },
+  {
+   "answer": "Langzhong",
+   "tier": 3
+  },
+  {
+   "answer": "Xichang",
+   "tier": 3
+  },
+  {
+   "answer": "Barkam",
+   "tier": 3,
+   "aliases": [
+    "Ma'erkang"
+   ]
+  },
+  {
+   "answer": "Guanghan",
+   "tier": 3
+  },
+  {
+   "answer": "Songpan",
+   "tier": 3
+  },
+  {
+   "answer": "Jiuzhaigou",
+   "tier": 3
+  },
+  {
+   "answer": "Huayin",
+   "tier": 3
+  },
+  {
+   "answer": "Hancheng",
+   "tier": 3
+  },
+  {
+   "answer": "Lintong",
+   "tier": 3
+  },
+  {
+   "answer": "Jinchang",
+   "tier": 3
+  },
+  {
+   "answer": "Baiyin",
+   "tier": 3
+  },
+  {
+   "answer": "Hezuo",
+   "tier": 3
+  },
+  {
+   "answer": "Xiahe",
+   "tier": 3
+  },
+  {
+   "answer": "Yumen",
+   "tier": 3
+  },
+  {
+   "answer": "Lingwu",
+   "tier": 3
+  },
+  {
+   "answer": "Qingtongxia",
+   "tier": 3
+  },
+  {
+   "answer": "Wuzhishan",
+   "tier": 3
+  },
+  {
+   "answer": "Dongfang",
+   "tier": 3
+  },
+  {
+   "answer": "Lingshui",
+   "tier": 3
+  },
+  {
+   "answer": "Dongxing",
+   "tier": 3
+  },
+  {
+   "answer": "Yongchuan",
+   "tier": 3
+  },
+  {
+   "answer": "Hechuan",
+   "tier": 3
+  },
+  {
+   "answer": "Jiangjin",
+   "tier": 3
+  },
+  {
+   "answer": "Fengjie",
+   "tier": 3
+  },
+  {
+   "answer": "Wujiaqu",
+   "tier": 3
+  },
+  {
+   "answer": "Alashankou",
+   "tier": 3
+  },
+  {
+   "answer": "Khorgas",
+   "tier": 3,
+   "aliases": [
+    "Horgos"
+   ]
+  },
+  {
+   "answer": "Fukang",
+   "tier": 3
+  },
+  {
+   "answer": "Tashkurgan",
+   "tier": 3
+  },
+  {
+   "answer": "Shannan",
+   "tier": 3,
+   "aliases": [
+    "Lhoka"
+   ]
+  },
+  {
+   "answer": "Shiquanhe",
+   "tier": 3,
+   "aliases": [
+    "Ngari"
+   ]
+  },
+  {
+   "answer": "Tingri",
+   "tier": 3
+  },
+  {
+   "answer": "Zhangmu",
+   "tier": 3
+  },
+  {
+   "answer": "Tsuen Wan",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sha Tin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tuen Mun",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Yuen Long",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tai Po",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tseung Kwan O",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tung Chung",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mong Kok",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Causeway Bay",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lantau",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Taipa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Coloane",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cotai",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A town or district of Hong Kong or Macau rather than the city itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zhouzhuang",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal town rather than a city, but the deep lets it drift in."
+    }
+   ]
+  },
+  {
+   "answer": "Tongli",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal town rather than a city, but the deep lets it drift in."
+    }
+   ]
+  },
+  {
+   "answer": "Xitang",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal town rather than a city, but the deep lets it drift in."
+    }
+   ]
+  },
+  {
+   "answer": "Nanxun",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal town rather than a city, but the deep lets it drift in."
+    }
+   ]
+  },
+  {
+   "answer": "Luzhi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal town rather than a city, but the deep lets it drift in."
+    }
+   ]
+  },
+  {
+   "answer": "Zhujiajiao",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A canal town rather than a city, but the deep lets it drift in."
+    }
+   ]
+  },
+  {
+   "answer": "Xanadu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Kublai Khan's summer capital, now grassy ruins in Inner Mongolia. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kowloon Walled City",
+   "aliases": [
+    "Walled City"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Torn down in 1994, once the most crowded place on Earth. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fengdu",
+   "aliases": [
+    "Fengdu Ghost City",
+    "Ghost City",
+    "Ghost City of Fengdu"
+   ],
+   "tier": 6,
+   "lore": "A town on the Yangtze known as the Ghost City, its hillside temples built for judging the dead. Pilgrims cross its bridges holding one breath."
   }
  ],
  "traps": [
@@ -1577,7 +2380,17 @@
     "Inner Mongolia",
     "Manchuria",
     "Yangtze",
-    "Great Wall"
+    "Great Wall",
+    "Shaanxi",
+    "Jiangsu",
+    "Heilongjiang",
+    "Forbidden City",
+    "Terracotta Army",
+    "Three Gorges",
+    "Three Gorges Dam",
+    "West Lake",
+    "The Bund",
+    "Potala Palace"
    ],
    "reason": "A province, region or landmark, not a city."
   },
@@ -1589,9 +2402,27 @@
     "Singapore",
     "Ulaanbaatar",
     "Pyongyang",
-    "Hanoi"
+    "Hanoi",
+    "Vladivostok",
+    "Kathmandu",
+    "Bangkok",
+    "Kuala Lumpur",
+    "Manila",
+    "Osaka",
+    "Kyoto"
    ],
    "reason": "A great city, but not in China."
+  },
+  {
+   "answer": "Cathay",
+   "aliases": [
+    "Middle Kingdom"
+   ],
+   "reason": "An old name for China itself, not a city."
+  },
+  {
+   "answer": "Chinatown",
+   "reason": "A neighbourhood far from China, not a city in it."
   }
  ],
  "section": "World"

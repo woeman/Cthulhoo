@@ -12,7 +12,9 @@
     "Black cat crossing your path",
     "Black cat crossing the road",
     "Black cat bad luck",
-    "Seeing a black cat"
+    "Seeing a black cat",
+    "Black cat crossing",
+    "Cat crossing your path"
    ],
    "tier": 1
   },
@@ -34,7 +36,9 @@
     "Mirror",
     "Seven years bad luck",
     "Break a mirror",
-    "Seven years of bad luck"
+    "Seven years of bad luck",
+    "Broken mirrors",
+    "Mirror breaking"
    ],
    "tier": 1
   },
@@ -43,7 +47,9 @@
    "aliases": [
     "Friday 13th",
     "Friday the thirteenth",
-    "Friday the 13"
+    "Friday the 13",
+    "Friday thirteenth",
+    "Friday the 13th bad luck"
    ],
    "tier": 1
   },
@@ -54,7 +60,9 @@
     "Knocking on wood",
     "Touching wood",
     "Knock wood",
-    "Touch wood for luck"
+    "Touch wood for luck",
+    "Knock on wood for luck",
+    "Touching wood for luck"
    ],
    "tier": 1
   },
@@ -73,7 +81,8 @@
    "aliases": [
     "Clover",
     "Lucky clover",
-    "Four-leafed clover"
+    "Four-leafed clover",
+    "Four-leaved clover"
    ],
    "tier": 1
   },
@@ -95,7 +104,10 @@
     "Spilt salt",
     "Throw salt over your shoulder",
     "Salt over the shoulder",
-    "Spilling the salt"
+    "Spilling the salt",
+    "Throwing salt",
+    "Salt over your shoulder",
+    "Spilled salt"
    ],
    "tier": 2
   },
@@ -105,7 +117,9 @@
     "Umbrella indoors",
     "Umbrella",
     "Umbrella inside",
-    "Open umbrella inside"
+    "Open umbrella inside",
+    "Opening an umbrella inside",
+    "Umbrella in the house"
    ],
    "tier": 2
   },
@@ -117,7 +131,9 @@
     "Triskaidekaphobia",
     "Unlucky thirteen",
     "No 13th floor",
-    "Thirteenth floor"
+    "Thirteenth floor",
+    "No row 13",
+    "Row 13"
    ],
    "tier": 2
   },
@@ -171,7 +187,8 @@
     "Sneezing",
     "Saying bless you",
     "God bless you",
-    "Gesundheit"
+    "Gesundheit",
+    "Bless u"
    ],
    "tier": 2
   },
@@ -193,7 +210,9 @@
    "aliases": [
     "Unlucky four",
     "Tetraphobia",
-    "Four is unlucky"
+    "Four is unlucky",
+    "Unlucky number 4",
+    "Unlucky number four"
    ],
    "tier": 2
   },
@@ -210,7 +229,8 @@
    "aliases": [
     "Itchy hand",
     "Itchy right hand",
-    "Itchy left hand"
+    "Itchy left hand",
+    "Itchy palms"
    ],
    "tier": 2
   },
@@ -252,7 +272,8 @@
    "answer": "Bad luck comes in threes",
    "aliases": [
     "Things come in threes",
-    "Third time lucky"
+    "Third time lucky",
+    "Deaths come in threes"
    ],
    "tier": 2
   },
@@ -272,7 +293,9 @@
     "Nazar",
     "Evil eye charm",
     "Nazar boncuk",
-    "Mati"
+    "Mati",
+    "Malocchio",
+    "Evil eye bracelet"
    ],
    "tier": 2
   },
@@ -283,7 +306,9 @@
     "Something borrowed, something blue",
     "Something old, something new",
     "Catching the bouquet",
-    "Bouquet toss"
+    "Bouquet toss",
+    "Something borrowed",
+    "Something blue"
    ],
    "tier": 2
   },
@@ -333,6 +358,9 @@
   },
   {
    "answer": "Break a leg",
+   "aliases": [
+    "Never say good luck in a theatre"
+   ],
    "tier": 3
   },
   {
@@ -494,7 +522,8 @@
     "Lucky charm",
     "Lucky jersey",
     "Lucky socks",
-    "Playoff beard"
+    "Playoff beard",
+    "Lucky pen"
    ],
    "tier": 3
   },
@@ -523,7 +552,8 @@
   {
    "answer": "First footing",
    "aliases": [
-    "First foot"
+    "First foot",
+    "Tall dark stranger"
    ],
    "tier": 3
   },
@@ -1092,7 +1122,8 @@
    "answer": "Right eye twitching",
    "tier": 3,
    "aliases": [
-    "Eye twitching"
+    "Eye twitching",
+    "Left eye twitching"
    ]
   },
   {
@@ -1170,6 +1201,358 @@
   {
    "answer": "St Swithin's Day",
    "tier": 3
+  },
+  {
+   "answer": "Thirteen at dinner",
+   "tier": 3,
+   "aliases": [
+    "Thirteen at table"
+   ]
+  },
+  {
+   "answer": "Hamsa",
+   "tier": 3,
+   "aliases": [
+    "Hand of Fatima",
+    "Hamsa hand"
+   ]
+  },
+  {
+   "answer": "Wishing at 11:11",
+   "tier": 3,
+   "aliases": [
+    "11:11"
+   ]
+  },
+  {
+   "answer": "Ring on a string",
+   "tier": 3,
+   "aliases": [
+    "Wedding ring test",
+    "Pendulum over the belly"
+   ]
+  },
+  {
+   "answer": "Carrying high or low",
+   "tier": 3,
+   "aliases": [
+    "Bump shape"
+   ]
+  },
+  {
+   "answer": "Bloody Mary in the mirror",
+   "tier": 3,
+   "aliases": [
+    "Bloody Mary"
+   ]
+  },
+  {
+   "answer": "Whistling in a theatre",
+   "tier": 3
+  },
+  {
+   "answer": "Giving a clock as a gift",
+   "tier": 3,
+   "aliases": [
+    "Gifting a clock",
+    "Clock as a gift"
+   ]
+  },
+  {
+   "answer": "Sharing a pear",
+   "tier": 3,
+   "aliases": [
+    "Splitting a pear"
+   ]
+  },
+  {
+   "answer": "Writing a name in red ink",
+   "tier": 3,
+   "aliases": [
+    "Red ink names"
+   ]
+  },
+  {
+   "answer": "Hungry ghost month",
+   "tier": 3,
+   "aliases": [
+    "Ghost month"
+   ]
+  },
+  {
+   "answer": "Sleeping facing north",
+   "tier": 3,
+   "aliases": [
+    "Kitamakura"
+   ]
+  },
+  {
+   "answer": "Daruma doll",
+   "tier": 3,
+   "aliases": [
+    "Daruma"
+   ]
+  },
+  {
+   "answer": "Teru teru bozu",
+   "tier": 3
+  },
+  {
+   "answer": "Omamori",
+   "tier": 3
+  },
+  {
+   "answer": "Seaweed soup before exams",
+   "tier": 3
+  },
+  {
+   "answer": "Lemon and chillies",
+   "tier": 3,
+   "aliases": [
+    "Nimbu mirchi"
+   ]
+  },
+  {
+   "answer": "Adding one rupee to a gift",
+   "tier": 3,
+   "aliases": [
+    "Shagun"
+   ]
+  },
+  {
+   "answer": "Sitting before a journey",
+   "tier": 3,
+   "aliases": [
+    "Sit on the luggage"
+   ]
+  },
+  {
+   "answer": "Shaking hands across a threshold",
+   "tier": 3,
+   "aliases": [
+    "Threshold handshake"
+   ]
+  },
+  {
+   "answer": "Even number of flowers",
+   "tier": 3,
+   "aliases": [
+    "Even flowers"
+   ]
+  },
+  {
+   "answer": "Spitting three times",
+   "tier": 3,
+   "aliases": [
+    "Spit over your left shoulder",
+    "Ftou ftou"
+   ]
+  },
+  {
+   "answer": "Never celebrate a birthday early",
+   "tier": 3,
+   "aliases": [
+    "Early birthday"
+   ]
+  },
+  {
+   "answer": "Cornicello",
+   "tier": 3,
+   "aliases": [
+    "Corno",
+    "Italian horn"
+   ]
+  },
+  {
+   "answer": "Bread upside down",
+   "tier": 3,
+   "aliases": [
+    "Upside-down bread"
+   ]
+  },
+  {
+   "answer": "Suitcase around the block",
+   "tier": 3,
+   "aliases": [
+    "Walking with a suitcase at New Year"
+   ]
+  },
+  {
+   "answer": "Yellow underwear",
+   "tier": 3,
+   "aliases": [
+    "Lucky yellow underwear"
+   ]
+  },
+  {
+   "answer": "Turning your money at the new moon",
+   "tier": 3
+  },
+  {
+   "answer": "Decorations down by Twelfth Night",
+   "tier": 3,
+   "aliases": [
+    "Twelfth Night"
+   ]
+  },
+  {
+   "answer": "Stirring the Christmas pudding",
+   "tier": 3,
+   "aliases": [
+    "Stir-up Sunday"
+   ]
+  },
+  {
+   "answer": "Coin in the Christmas pudding",
+   "tier": 3,
+   "aliases": [
+    "Sixpence in the pudding"
+   ]
+  },
+  {
+   "answer": "Twelve mince pies",
+   "tier": 3
+  },
+  {
+   "answer": "Kissing under the mistletoe",
+   "tier": 3,
+   "aliases": [
+    "Mistletoe"
+   ]
+  },
+  {
+   "answer": "Pennies from heaven",
+   "tier": 3,
+   "aliases": [
+    "Dimes from heaven"
+   ]
+  },
+  {
+   "answer": "Unlucky opals",
+   "tier": 3,
+   "aliases": [
+    "Opals are unlucky"
+   ]
+  },
+  {
+   "answer": "Uluru rocks curse",
+   "tier": 3,
+   "aliases": [
+    "Taking rocks from Uluru"
+   ]
+  },
+  {
+   "answer": "Stopping the clocks",
+   "tier": 3,
+   "aliases": [
+    "Stopping clocks at a death"
+   ]
+  },
+  {
+   "answer": "Opening a window when someone dies",
+   "tier": 3
+  },
+  {
+   "answer": "Telling the bees",
+   "tier": 3
+  },
+  {
+   "answer": "Dreaming of teeth falling out",
+   "tier": 3
+  },
+  {
+   "answer": "Redheads on a ship",
+   "tier": 3
+  },
+  {
+   "answer": "Rats leaving a sinking ship",
+   "tier": 3,
+   "aliases": [
+    "Rats leaving a ship"
+   ]
+  },
+  {
+   "answer": "St Elmo's fire",
+   "tier": 3
+  },
+  {
+   "answer": "Flying Dutchman",
+   "tier": 3
+  },
+  {
+   "answer": "Don't count your money at the table",
+   "tier": 3
+  },
+  {
+   "answer": "Seeing a cardinal",
+   "tier": 3,
+   "aliases": [
+    "Cardinals are visitors from heaven"
+   ]
+  },
+  {
+   "answer": "Pull out a grey hair and two grow back",
+   "tier": 3
+  },
+  {
+   "answer": "Ouija board",
+   "aliases": [
+    "Ouija"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A parlour game more than a superstition, but nobody plays it alone at night. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Astrology",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A whole system of belief more than one superstition, but the deep reads its stars. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Horoscope",
+   "tier": 3,
+   "aliases": [
+    "Horoscopes"
+   ],
+   "lenient": [
+    {
+     "line": "A whole system of belief more than one superstition, but the deep reads its stars. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Star signs",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A whole system of belief more than one superstition, but the deep reads its stars. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Turning it off and on again",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Half fix, half ritual. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Blowing on the cartridge",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Half fix, half ritual. The deep lets it in."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1183,7 +1566,12 @@
     "Unlucky",
     "Curse",
     "Omen",
-    "Charm"
+    "Charm",
+    "Legend",
+    "Folklore",
+    "Old wives' tale",
+    "Tradition",
+    "Ritual"
    ],
    "reason": "Which superstition? The deep wants a few words."
   }
