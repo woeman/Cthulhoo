@@ -6,16 +6,16 @@ Rules: Any famous horse race, flat, jumps or harness, from anywhere, by its name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (268 answers)
+## Accepted now (353 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Melbourne Cup — The Cup | Melb Cup | The race that stops a nation | Lexus Melbourne Cup
+- Melbourne Cup — The Cup | Melb Cup | The race that stops a nation | Lexus Melbourne Cup | Cup Day | Melbourne Cup Day | Emirates Melbourne Cup | Flemington Cup | Melbourne Cup race
 - Kentucky Derby — Run for the Roses
-- Grand National — Aintree Grand National | The National | Randox Grand National
-- Cox Plate — W. S. Cox Plate
+- Grand National — Aintree Grand National | The National | Randox Grand National | Aintree | Aintree races
+- Cox Plate — W. S. Cox Plate | Moonee Valley Cox Plate | Cox Plate Day
 - Golden Slipper — Golden Slipper Stakes | The Slipper
 - Caulfield Cup
 - The Everest
@@ -43,14 +43,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stradbroke Handicap — The Stradbroke
 - Australian Derby
 - Victoria Derby — VRC Derby | Derby Day
-- VRC Oaks — Oaks
+- VRC Oaks — Oaks | Oaks Day | Crown Oaks
 - Epsom Oaks — Oaks Stakes
-- Queen Elizabeth Stakes
+- Queen Elizabeth Stakes — Queen Elizabeth
 - Caulfield Guineas
 - Golden Rose
 - Blue Diamond Stakes — Blue Diamond
 - Lightning Stakes
-- Newmarket Handicap
+- Newmarket Handicap — Newmarket
 - Moonee Valley Cup
 - Adelaide Cup
 - Perth Cup
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Launceston Cup
 - Darwin Cup
 - Alice Springs Cup
-- Birdsville Races — Birdsville Cup
+- Birdsville Races — Birdsville Cup | Birdsville
 - Wellington Cup
 - Auckland Cup
 - New Zealand Derby — NZ Derby
@@ -72,37 +72,37 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Irish Derby
 - Irish Grand National
-- 2000 Guineas — Two Thousand Guineas
-- 1000 Guineas — One Thousand Guineas
+- 2000 Guineas — Two Thousand Guineas | Guineas
+- 1000 Guineas — One Thousand Guineas | Caulfield 1000 Guineas
 - St Leger — St Leger Stakes | Doncaster St Leger
 - King George VI and Queen Elizabeth Stakes — King George | King George VI Stakes
 - King George VI Chase — King George Chase
 - Champion Hurdle
-- Scottish Grand National
-- Welsh Grand National
+- Scottish Grand National — Scottish National
+- Welsh Grand National — Welsh National | Coral Welsh Grand National
 - Prix du Jockey Club — French Derby
 - Prix de Diane — French Oaks
-- Pegasus World Cup
-- Santa Anita Handicap
+- Pegasus World Cup — Pegasus
+- Santa Anita Handicap — Santa Anita | Big Cap
 - Travers Stakes
-- Melbourne Cup Carnival — Spring Carnival | Spring Racing Carnival
+- Melbourne Cup Carnival — Spring Carnival | Spring Racing Carnival | Stakes Day | Flemington Carnival | Melbourne Spring Racing Carnival
 - Palio di Siena — Palio | Il Palio
 - Naadam — Naadam horse race
 - Pardubice — Velká Pardubická
 - Maryland Hunt Cup
 - King's Plate — Queen's Plate
-- Durban July
+- Durban July — Vodacom Durban July | Hollywoodbets Durban July | The July
 - Tenno Sho
 - Arima Kinen
 - Singapore Gold Cup
 
-### Tier 4: obscure (189)
+### Tier 4: obscure (272)
 
 - Saudi Cup
-- Mongolia Derby
+- Mongolia Derby — Mongol Derby
 - The Championships — Sydney Autumn Carnival
 - Coronation Cup
-- Eclipse Stakes — Coral-Eclipse
+- Eclipse Stakes — Coral-Eclipse | Eclipse
 - Juddmonte International — International Stakes
 - Sussex Stakes
 - Queen Anne Stakes
@@ -126,7 +126,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lincoln Handicap — The Lincoln
 - Stewards' Cup
 - Goodwood Cup
-- Glorious Goodwood
+- Glorious Goodwood — Goodwood
 - Royal Hunt Cup
 - Wokingham Stakes
 - Northumberland Plate
@@ -135,16 +135,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Irish Champion Stakes
 - Irish 2000 Guineas
 - Irish St Leger
-- Galway Plate
-- Punchestown Gold Cup
+- Galway Plate — Galway Races | Galway Festival | Galway
+- Punchestown Gold Cup — Punchestown | Punchestown Festival
 - Champion Chase — Queen Mother Champion Chase
 - Stayers' Hurdle
 - Ryanair Chase
 - Supreme Novices' Hurdle
 - Arkle Chase — Arkle
 - Triumph Hurdle
-- Foxhunter Chase
-- Hennessy Gold Cup — Ladbrokes Trophy
+- Foxhunter Chase — Fox Hunters | Foxhunters' Chase
+- Hennessy Gold Cup — Ladbrokes Trophy | Hennessy
 - Betfred Bowl
 - Tingle Creek
 - Becher Chase
@@ -156,7 +156,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prix de l'Abbaye
 - Grand Prix de Paris
 - Prix d'Amérique
-- Deutsches Derby — German Derby
+- Deutsches Derby — German Derby | Hamburg Derby
 - Grosser Preis von Baden
 - Derby Italiano — Italian Derby
 - Gran Premio del Jockey Club
@@ -242,7 +242,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Werribee Cup
 - Mornington Cup
 - Pakenham Cup
-- Warrnambool Cup — Grand Annual | Warrnambool Grand Annual
+- Warrnambool Cup — Grand Annual | Warrnambool Grand Annual | Warrnambool | Warrnambool Carnival
 - Great Eastern Steeplechase
 - Grand National Steeplechase
 - Grand National Hurdle
@@ -287,15 +287,102 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golden Nugget
 - Breeders Crown
 - Shergar Cup
+- The Big Dance
+- King Charles III Stakes — King Charles III | King Charles Stakes
+- The Gong — Kembla Grange Gong | The Kembla Gong
+- Sydney Stakes
+- William Reid Stakes
+- Devonport Cup
+- Tasmanian Derby
+- Tasmanian Oaks
+- Carbine Club Stakes
+- Bart Cummings Handicap — The Bart Cummings
+- Bong Bong Picnic Races — Bong Bong | Picnic races
+- British Champions Day — Champions Day | QIPCO British Champions Day
+- Grand Sefton
+- Midlands Grand National
+- Eider Chase
+- Imperial Cup
+- Greatwood Hurdle
+- Betfair Chase
+- Charlie Hall Chase
+- Paddy Power Gold Cup — Mackeson Gold Cup | Mackeson
+- Whitbread Gold Cup — bet365 Gold Cup
+- Champion Bumper
+- National Hunt Chase
+- Kim Muir
+- Cross Country Chase
+- Coral Cup
+- Pertemps Final
+- County Hurdle
+- Albert Bartlett
+- Turners Novices' Chase — Turners
+- Mares' Hurdle
+- Ballymore Novices' Hurdle
+- Fred Winter
+- Martin Pipe
+- Prix Ganay
+- Prix Vermeille
+- Prix de l'Opéra
+- Prix du Cadran
+- Prix de la Forêt
+- Prix Royal-Oak
+- Grand Prix de Saint-Cloud
+- Prix d'Ispahan
+- Prix Rothschild
+- Prix Maurice de Gheest
+- Prix du Moulin
+- Louisiana Derby
+- Risen Star Stakes — Risen Star
+- Rebel Stakes
+- Fountain of Youth Stakes — Fountain of Youth
+- Holy Bull Stakes — Holy Bull
+- Hopeful Stakes
+- Champagne Stakes
+- Spinaway Stakes — Spinaway
+- Alabama Stakes
+- Acorn Stakes
+- Coaching Club American Oaks
+- Metropolitan Handicap — Met Mile
+- Suburban Handicap
+- Brooklyn Handicap
+- Del Mar Futurity
+- Clark Handicap
+- Stephen Foster Handicap — Stephen Foster
+- Cigar Mile
+- Breeders' Cup Turf
+- Breeders' Cup Mile
+- Breeders' Cup Sprint
+- Breeders' Cup Distaff
+- Breeders' Cup Juvenile
+- Virginia Gold Cup
+- Iroquois Steeplechase
+- Cane Pace
+- Messenger Stakes
+- Yonkers Trot
+- All American Futurity
+- J&B Met — Cape Town Met | Sun Met
+- Kenya Derby
+- Gran Premio Brasil
+- Gran Premio José Pedro Ramírez — Gran Premio Internacional José Pedro Ramírez
+- Swedish Derby
+- Norsk Derby — Norwegian Derby
+- White Turf — St Moritz White Turf
+- Dublin Racing Festival
+- Boxing Day races
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (4)
 
 - Kiplingcotes Derby
 - Chester Cup — Roodee
+- Laytown Races — Laytown
+- Tevis Cup
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Horse | Horse racing | Racing | Jockey | Trainer | Punt | Betting | Racecourse | Racetrack | Flemington | Randwick | Rosehill | Caulfield racecourse | Moonee Valley — "A racecourse or the sport, not a race. Which race?"
-- Phar Lap | Makybe Diva | Winx | Black Caviar | Red Rum | Secretariat | Seabiscuit | Frankel — "A famous horse, not a race. Which race did it win?"
+- Horse | Horse racing | Racing | Jockey | Trainer | Punt | Betting | Racecourse | Racetrack | Flemington | Randwick | Rosehill | Caulfield racecourse | Moonee Valley | Leopardstown | Kempton | Kempton Park | Longchamp | ParisLongchamp | Churchill Downs | Pimlico | Saratoga | Sha Tin | Happy Valley | Meydan | Curragh | Sandown | Sandown Park | Haydock | Haydock Park | Newbury | Ripon | Musselburgh | Ellerslie | Trentham | Riccarton | Eagle Farm | Morphettville | Belmont Park | Deauville | Chantilly | Keeneland | Del Mar | Tokyo Racecourse — "A racecourse or the sport, not a race. Which race?"
+- Phar Lap | Makybe Diva | Winx | Black Caviar | Red Rum | Secretariat | Seabiscuit | Frankel | Kingston Town | Might and Power | Sunline | Lonhro | Northerly | So You Think | Verry Elleegant | Nature Strip | Desert Orchid | Kauto Star | Denman | Best Mate | Golden Miller | Nijinsky | Sea the Stars | Enable | Dancing Brave | Mill Reef | Brigadier Gerard | Galileo | Northern Dancer | Man o' War | American Pharoah | Justify | War Admiral | Citation | Affirmed | Seattle Slew | Zenyatta | Flightline | Barbaro | Carbine | Bernborough | Tulloch | Rain Lover | Think Big | Gunsynd | Octagonal | Saintly | Efficient | Fiorente | Almandin | Rekindling | Cross Counter | Vow and Declare | Twilight Payment | Gold Trip | Without a Fight | Anamoe | Golden Sixty | Romantic Warrior | Equinox | Deep Impact | Almond Eye | Tiger Roll — "A famous horse, not a race. Which race did it win?"
+- Rachael Blackmore | Frankie Dettori | Gai Waterhouse | Chris Waller | Damien Oliver | James McDonald | Kerrin McEvoy | Michelle Payne | Lester Piggott | Tony McCoy | AP McCoy | Ruby Walsh | Willie Shoemaker | Hugh Bowman | Tommy Smith — "A jockey or a trainer, not a race. Which race did they win?"
+- Camel Cup | Camel race | Camel races — "Camels, not horses. The deep checked the humps."

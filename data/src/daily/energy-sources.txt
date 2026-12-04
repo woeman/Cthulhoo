@@ -4,60 +4,83 @@ category: science
 flavor: Coal, sun, wind and atoms split in half. The deep still runs on the oldest one: pressure and darkness.
 rules: Any fuel or source used to make power or heat, renewable or not.
 ---
-1 Solar | Solar power | Solar energy | Sun | Sunlight | Solar panels | Photovoltaic | PV | Solar PV | Rooftop solar
-1 Wind | Wind power | Wind energy | Wind turbines | Wind farm | Offshore wind
-1 Coal | Coal power | Bituminous coal
-1 Nuclear | Nuclear power | Nuclear energy | Nuclear fission | Fission | Uranium | Atomic energy | Atomic power
-1 Oil | Petroleum | Crude oil | Petrol | Gasoline | Diesel | Crude | Fuel oil | Heating oil | Black gold
-1 Gas | Natural gas | LNG | Methane | Liquefied natural gas | CNG | Town gas
-1 Hydro | Hydroelectric | Hydroelectricity | Hydropower | Water | Dams | Hydro power | Hydroelectric power | Water power | Water wheel
-2 Geothermal | Geothermal energy | Geothermal power | Hot rocks
+1 Solar | Solar power | Solar energy | Sun | Sunlight | Solar panels | Photovoltaic | PV | Solar PV | Rooftop solar | Sunshine
+1 Wind | Wind power | Wind energy | Wind turbines | Wind farm | Offshore wind | Windmill | Windmills | Sail | Sails
+1 Coal | Coal power | Bituminous coal | Coal-fired power | Coal power station | Coal-fired power station | Thermal coal | Coking coal | Metallurgical coal | Steaming coal
+1 Nuclear | Nuclear power | Nuclear energy | Nuclear fission | Fission | Uranium | Atomic energy | Atomic power | Nuclear reactor | Reactor | Small modular reactor | SMR | Breeder reactor | Atom | Atoms | Nucular
+1 Oil | Petroleum | Crude oil | Petrol | Gasoline | Diesel | Crude | Fuel oil | Heating oil | Black gold | Diesel generator | Avgas | Hydrocarbons
+1 Gas | Natural gas | LNG | Methane | Liquefied natural gas | CNG | Town gas | Gas-fired power | Gas power station
+1 Hydro | Hydroelectric | Hydroelectricity | Hydropower | Water | Dams | Hydro power | Hydroelectric power | Water power | Water wheel | Watermill | Snowy Hydro | Snowy Mountains Scheme | Hoover Dam | Three Gorges Dam | Three Gorges
+2 Geothermal | Geothermal energy | Geothermal power | Hot rocks | Volcano | Volcanoes | Volcanic heat | Magma | Hot springs | Earth's heat
 2 Tidal | Tidal power | Tidal energy | Tides | Tidal stream
 2 Wave | Wave power | Wave energy | Waves
-2 Biomass | Biofuel | Biofuels | Bioenergy | Wood pellets | Pellets
+2 Biomass | Biofuel | Biofuels | Bioenergy | Wood pellets | Pellets | Sawdust | Crop residue | Crop waste | Rice husk | Rice husks | Coconut husk | Coconut shells | Corn cobs | Jatropha | Miscanthus
 2 Wood | Firewood | Timber | Logs | Wood fire
 2 Hydrogen | Green hydrogen | Fuel cell | Hydrogen fuel cell | Blue hydrogen
-2 Nuclear fusion | Fusion | Fusion power
-2 Ethanol | Bioethanol | E10 | E85
+2 Nuclear fusion | Fusion | Fusion power | Tokamak
+2 Ethanol | Bioethanol | E10 | E85 | Corn ethanol | Sugarcane ethanol | Corn | Maize
 2 Biodiesel
-2 Biogas
+2 Biogas | Marsh gas | Swamp gas
 2 Batteries | Battery | Lithium battery | Lithium-ion battery | Battery storage
 2 Food | Calories | Kilojoules
-2 Kerosene | Paraffin | Jet fuel | Lamp oil
+2 Kerosene | Paraffin | Jet fuel | Lamp oil | Coal oil
 2 LPG | Propane | Butane | Autogas | Liquefied petroleum gas | Bottled gas
 2 Charcoal
-2 Peat
-2 Muscle power | Human power | Pedal power | Elbow grease
-2 Animal power | Horses | Oxen | Horse power
+2 Peat | Turf
+2 Muscle power | Human power | Pedal power | Elbow grease | Muscle | Muscles
+2 Animal power | Horses | Oxen | Horse power | Ox
 2 Coal seam gas | Fracking | Shale gas | Coal seam | CSG | Coalbed methane
 2 Oil sands | Tar sands | Shale oil | Bitumen | Oil shale
 3 Thorium
 3 Plutonium
 3 Lignite | Brown coal
 3 Anthracite | Black coal | Coke
-3 Dung | Cow dung | Manure | Cow pats
-3 Tallow
+3 Dung | Cow dung | Manure | Cow pats | Buffalo chips | Bison chips | Cow chips | Dried dung | Cow pat
+3 Tallow | Lard | Ghee
 3 Landfill gas
-3 Waste-to-energy | Rubbish | Garbage | Incineration
+3 Waste-to-energy | Rubbish | Garbage | Incineration | Waste
 3 Ocean thermal energy | OTEC | Ocean thermal energy conversion
-3 Osmotic power | Blue energy | Salinity gradient
+3 Osmotic power | Blue energy | Salinity gradient | Osmotic
 3 Pumped hydro | Snowy 2.0 | Pumped storage
 3 Concentrated solar | Solar thermal | CSP | Concentrated solar power
 3 Solar hot water
 3 Heat pump
-3 Static electricity
-3 Lightning
+3 Static electricity | Static
+3 Lightning | Thunderstorms | Thunderstorm
 3 Compressed air
 3 Flywheel
 3~ Dark energy :: A cosmic mystery, not something we can plug into. The deep lets you dream.
 3~ Hamster wheel :: Small, furry and unreliable. The deep allows it.
-3 Piezoelectricity | Piezoelectric
-3 Radioisotope | RTG | Radioisotope thermoelectric generator
+3 Piezoelectricity | Piezoelectric | Piezo
+3 Radioisotope | RTG | Radioisotope thermoelectric generator | Radioactive decay | Radioactivity
 3 Methane hydrate | Fire ice
 3 Algae fuel | Algae
 3 Bagasse | Sugar cane
 3 Ammonia
 6 Whale oil | Sperm oil | Spermaceti :: Oil from whales lit the lamps of the 1800s and sent whalers to every ocean. The deep remembers what it cost the whales.
-x Energy | Power | Electricity | Fuel | Power station | Power plant | Grid | Renewable | Renewables | Fossil fuel | Fossil fuels :: Which source? The deep wants a name.
+x Energy | Power | Electricity | Fuel | Power station | Power plant | Grid | Renewable | Renewables | Fossil fuel | Fossil fuels | Electric | Electrical :: Which source? The deep wants a name.
 # Widened 29 Nov 2026
-4+ Uranium-235 / U-235 | Deuterium | Tritium | Helium-3 | Antimatter | Candle / Candles / Wax | Beeswax | Whale blubber | Seal oil | Fish oil | Vegetable oil / Used cooking oil / Cooking oil | Palm oil | Canola oil / Rapeseed oil | Straw | Switchgrass | Wood chips | Camel dung | Yak dung | Sewage / Sewage gas | Methanol | Butanol | Synthetic fuel / Synfuel / E-fuel / E-fuels | Sustainable aviation fuel / SAF | Biochar | Coal gas | Coke oven gas | Producer gas | Water gas | Acetylene | Naphtha | Bunker fuel | Heavy fuel oil | Gunpowder / Black powder | Rocket fuel / Liquid hydrogen / Liquid oxygen | Space solar / Space-based solar power | Kite power / Airborne wind | Run-of-river | Micro hydro | Dynamo / Hand crank / Wind-up | Fire | Steam / Steam power | Flow battery
+4+ Uranium-235 / U-235 | Deuterium / Heavy water | Tritium | Helium-3 | Antimatter | Candle / Candles / Wax / Candle wax | Beeswax | Whale blubber | Seal oil | Fish oil | Vegetable oil / Used cooking oil / Cooking oil / Olive oil | Palm oil | Canola oil / Rapeseed oil | Straw | Switchgrass | Wood chips | Camel dung | Yak dung | Sewage / Sewage gas / Poo power | Methanol | Butanol | Synthetic fuel / Synfuel / E-fuel / E-fuels | Sustainable aviation fuel / SAF | Biochar | Coal gas | Coke oven gas | Producer gas | Water gas | Acetylene | Naphtha | Bunker fuel | Heavy fuel oil | Gunpowder / Black powder | Rocket fuel / Liquid hydrogen / Liquid oxygen | Space solar / Space-based solar power | Kite power / Airborne wind | Run-of-river | Micro hydro | Dynamo / Hand crank / Wind-up | Fire | Steam / Steam power | Flow battery
+# Widened 4 Dec 2026 (N34)
+3+ Ocean energy / Ocean power / Marine energy | Thermoelectric / Seebeck effect | Body heat | Waste heat | Cogeneration / Combined heat and power
+2~ Heat | Thermal :: Heat is energy, so the deep won't argue. It would still like to know where it came from.
+3~ Gravity :: It drives hydro and the tides. The deep counts it.
+3~ Moon :: The moon pulls the tides about. The deep counts it.
+3~ Photosynthesis :: How plants catch the sun's energy, and where all food begins. The deep counts it.
+3+~ Glucose | Carbohydrates / Carbs | Fat | ATP | Protein :: The body's fuel. The deep counts it.
+3~ Coffee | Caffeine :: Feels like energy, though it is mostly borrowed from tomorrow. The deep allows it.
+4~ Energy drink | Energy drinks | Red Bull :: It gives you wings, or so the can says. The deep allows it.
+3+~ Bicycle | Treadmill | Hamster / Hamsters | Donkey | Camel | Elephant :: Muscle by another name. The deep counts it.
+3+~ Clockwork / Spring | Rubber band / Elastic :: Stored up by hand and let go slowly. The deep counts it.
+4+~ Potato battery | Lemon battery | Lemon | Potato :: Good for a science fair, if not a city. The deep counts it.
+3+~ Lithium | Supercapacitor / Capacitor :: Stores power rather than making it. The deep counts it.
+4~ Electric eel :: Up to 860 volts, if you can get it to hold still. The deep counts it.
+4~ Black hole :: In theory a spinning one can be tapped for power. The deep is working on it.
+4+~ Dark matter | Hawking radiation | Zero-point energy / Vacuum energy | Dyson sphere :: Real physics, or a dream of it, but nobody has drawn a watt yet. The deep lets you dream.
+3~ Cold fusion :: Never shown to work. The deep keeps a jar of heavy water ready, just in case.
+4~ Cow farts | Cow burps :: Mostly burps, in truth, but it's methane either way. The deep holds its breath and counts it.
+6 Strontium-90 | Strontium :: The Soviet Union lit remote Arctic lighthouses with strontium-90 generators. Scrap hunters later stripped some of them.
+x Perpetual motion | Perpetual motion machine :: No such thing. The deep has been trying for a very long time.
+x Kinetic energy | Potential energy | Chemical energy | Thermal energy | Electrical energy | Mechanical energy :: A form of energy, not a source. Where does it come from?
+x Generator | Generators | Turbine | Turbines :: A machine that turns energy into power, not a source. What drives it?
+x Magnets | Magnetism | Magnet :: Magnets turn motion into power, but they don't supply it. What turns them?

@@ -11,7 +11,8 @@
     "Red gum",
     "River gum",
     "Eucalyptus camaldulensis",
-    "Murray red gum"
+    "Murray red gum",
+    "Red river gum"
    ],
    "tier": 1
   },
@@ -41,7 +42,8 @@
    "aliases": [
     "Corymbia aparrerinja",
     "Eucalyptus papuana",
-    "Corymbia papuana"
+    "Corymbia papuana",
+    "Corymbia bella"
    ],
    "tier": 1
   },
@@ -83,7 +85,9 @@
    "aliases": [
     "Corymbia maculata",
     "Corymbia citriodora variegata",
-    "Eucalyptus maculata"
+    "Eucalyptus maculata",
+    "Corymbia henryi",
+    "Large-leaved spotted gum"
    ],
    "tier": 2
   },
@@ -115,7 +119,13 @@
     "Silver-leaved ironbark",
     "Eucalyptus sideroxylon",
     "Eucalyptus paniculata",
-    "Mugga"
+    "Mugga",
+    "Eucalyptus tricarpa",
+    "Eucalyptus crebra",
+    "Eucalyptus fibrosa",
+    "Broad-leaved ironbark",
+    "Gum-topped ironbark",
+    "Beyer's ironbark"
    ],
    "tier": 2
   },
@@ -127,7 +137,12 @@
     "Messmate stringybark",
     "Brown stringybark",
     "Yellow stringybark",
-    "Eucalyptus obliqua"
+    "Eucalyptus obliqua",
+    "Eucalyptus baxteri",
+    "Eucalyptus macrorhyncha",
+    "Mealy stringybark",
+    "Silver stringybark",
+    "Narrow-leaved stringybark"
    ],
    "tier": 2
   },
@@ -141,7 +156,13 @@
     "Black box",
     "Coast grey box",
     "Eucalyptus melliodora",
-    "Eucalyptus albens"
+    "Eucalyptus albens",
+    "Eucalyptus largiflorens",
+    "Eucalyptus moluccana",
+    "Eucalyptus bosistoana",
+    "Long-leaved box",
+    "Peppermint box",
+    "Eucalyptus odorata"
    ],
    "tier": 2
   },
@@ -151,7 +172,15 @@
     "Blue mallee",
     "Red mallee",
     "Bull mallee",
-    "Eucalyptus polybractea"
+    "Eucalyptus polybractea",
+    "Eucalyptus socialis",
+    "Eucalyptus dumosa",
+    "Eucalyptus oleosa",
+    "Eucalyptus incrassata",
+    "Oil mallee",
+    "Green mallee",
+    "Sand mallee",
+    "Coastal white mallee"
    ],
    "tier": 2
   },
@@ -166,6 +195,11 @@
   },
   {
    "answer": "Yellow gum",
+   "aliases": [
+    "Eucalyptus leucoxylon",
+    "South Australian blue gum",
+    "SA blue gum"
+   ],
    "tier": 2
   },
   {
@@ -182,7 +216,8 @@
     "Smooth-barked apple",
     "Angophora costata",
     "Angophora",
-    "Rusty gum"
+    "Rusty gum",
+    "Angophora leiocarpa"
    ],
    "tier": 2
   },
@@ -241,6 +276,9 @@
   },
   {
    "answer": "Sugar gum",
+   "aliases": [
+    "Eucalyptus cladocalyx"
+   ],
    "tier": 3
   },
   {
@@ -303,7 +341,13 @@
     "Eucalyptus radiata",
     "Eucalyptus dives",
     "Eucalyptus nicholii",
-    "Peppermint gum"
+    "Peppermint gum",
+    "Eucalyptus amygdalina",
+    "Eucalyptus tenuiramis",
+    "Eucalyptus pulchella",
+    "Tasmanian silver peppermint",
+    "Swamp peppermint",
+    "White peppermint"
    ],
    "tier": 3
   },
@@ -313,7 +357,12 @@
     "Red bloodwood",
     "Corymbia gummifera",
     "Corymbia opaca",
-    "Desert bloodwood"
+    "Desert bloodwood",
+    "Corymbia terminalis",
+    "Corymbia trachyphloia",
+    "Corymbia ptychocarpa",
+    "Brown bloodwood",
+    "Swamp bloodwood"
    ],
    "tier": 3
   },
@@ -342,6 +391,9 @@
   },
   {
    "answer": "Moort",
+   "aliases": [
+    "Eucalyptus platypus"
+   ],
    "tier": 3
   },
   {
@@ -369,10 +421,16 @@
   },
   {
    "answer": "Red mahogany",
+   "aliases": [
+    "Eucalyptus resinifera"
+   ],
    "tier": 3
   },
   {
    "answer": "Grey gum",
+   "aliases": [
+    "Eucalyptus punctata"
+   ],
    "tier": 3
   },
   {
@@ -381,14 +439,24 @@
   },
   {
    "answer": "Gungurru",
+   "aliases": [
+    "Eucalyptus caesia"
+   ],
    "tier": 3
   },
   {
    "answer": "Mallet",
+   "aliases": [
+    "Eucalyptus spathulata",
+    "Swamp mallet"
+   ],
    "tier": 3
   },
   {
    "answer": "Bangalay",
+   "aliases": [
+    "Eucalyptus botryoides"
+   ],
    "tier": 3
   },
   {
@@ -436,7 +504,8 @@
    "answer": "Shining gum",
    "tier": 4,
    "aliases": [
-    "Eucalyptus nitens"
+    "Eucalyptus nitens",
+    "Errinundra shining gum"
    ]
   },
   {
@@ -497,7 +566,10 @@
   },
   {
    "answer": "River peppermint",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus elata"
+   ]
   },
   {
    "answer": "Blakely's red gum",
@@ -527,7 +599,10 @@
   },
   {
    "answer": "Yellow bloodwood",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Corymbia eximia"
+   ]
   },
   {
    "answer": "Leichhardt's rusty jacket",
@@ -597,19 +672,31 @@
   },
   {
    "answer": "Blue mallet",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus gardneri"
+   ]
   },
   {
    "answer": "Brown mallet",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus astringens"
+   ]
   },
   {
    "answer": "Swamp yate",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus occidentalis"
+   ]
   },
   {
    "answer": "Bushy yate",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus lehmannii"
+   ]
   },
   {
    "answer": "Coastal moort",
@@ -667,7 +754,10 @@
   },
   {
    "answer": "Powderbark wandoo",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus accedens"
+   ]
   },
   {
    "answer": "Darwin stringybark",
@@ -702,11 +792,17 @@
   },
   {
    "answer": "Gully gum",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus smithii"
+   ]
   },
   {
    "answer": "Kangaroo Island narrow-leaved mallee",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Kangaroo Island mallee"
+   ]
   },
   {
    "answer": "Eucalyptus kitsoniana",
@@ -733,11 +829,17 @@
   },
   {
    "answer": "Dwarf apple",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Angophora hispida"
+   ]
   },
   {
    "answer": "Narrow-leaved apple",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Angophora bakeri"
+   ]
   },
   {
    "answer": "Rough-barked apple",
@@ -752,7 +854,10 @@
   },
   {
    "answer": "Blue box",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus baueriana"
+   ]
   },
   {
    "answer": "Western grey box",
@@ -775,7 +880,208 @@
   },
   {
    "answer": "Pink bloodwood",
+   "tier": 4,
+   "aliases": [
+    "Corymbia intermedia"
+   ]
+  },
+  {
+   "answer": "Baby blue",
+   "aliases": [
+    "Baby blue eucalyptus",
+    "Baby blue gum",
+    "Silver-leaved mountain gum",
+    "Eucalyptus pulverulenta"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black sallee",
+   "aliases": [
+    "Eucalyptus stellulata"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tingiringi gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus glaucescens"
+   ]
+  },
+  {
+   "answer": "Mountain swamp gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus camphora"
+   ]
+  },
+  {
+   "answer": "Strzelecki gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus strzeleckii"
+   ]
+  },
+  {
+   "answer": "Maiden's gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus maidenii"
+   ]
+  },
+  {
+   "answer": "Eurabbie",
+   "tier": 4,
+   "aliases": [
+    "Victorian blue gum",
+    "Eucalyptus bicostata"
+   ]
+  },
+  {
+   "answer": "Marble gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus gongylocarpa"
+   ]
+  },
+  {
+   "answer": "Lemon-flowered gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus woodwardii"
+   ]
+  },
+  {
+   "answer": "Morrisby's gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus morrisbyi"
+   ]
+  },
+  {
+   "answer": "Urn gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus urnigera"
+   ]
+  },
+  {
+   "answer": "Pink gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus fasciculosa"
+   ]
+  },
+  {
+   "answer": "Timor mountain gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus urophylla"
+   ]
+  },
+  {
+   "answer": "Dunn's white gum",
    "tier": 4
+  },
+  {
+   "answer": "Round-leaved mallee",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus orbifolia"
+   ]
+  },
+  {
+   "answer": "Twin-leaf mallee",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus gamophylla"
+   ]
+  },
+  {
+   "answer": "Book-leaf mallee",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus kruseana",
+    "Kruse's mallee"
+   ]
+  },
+  {
+   "answer": "Prickly bark",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus todtiana"
+   ]
+  },
+  {
+   "answer": "Large-fruited mallee",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus youngiana"
+   ]
+  },
+  {
+   "answer": "Dundas mahogany",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus brockwayi"
+   ]
+  },
+  {
+   "answer": "Strickland's gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus stricklandii"
+   ]
+  },
+  {
+   "answer": "Broad-leaved apple",
+   "tier": 4,
+   "aliases": [
+    "Angophora subvelutina"
+   ]
+  },
+  {
+   "answer": "Coolabah apple",
+   "tier": 4,
+   "aliases": [
+    "Angophora melanoxylon"
+   ]
+  },
+  {
+   "answer": "Heart-leaved silver gum",
+   "tier": 4,
+   "aliases": [
+    "Eucalyptus cordata"
+   ]
+  },
+  {
+   "answer": "Buxton gum",
+   "tier": 4,
+   "aliases": [
+    "Buxton silver gum",
+    "Eucalyptus crenulata"
+   ]
+  },
+  {
+   "answer": "Tree of Knowledge",
+   "tier": 6,
+   "lore": "A ghost gum at Barcaldine, Queensland, where striking shearers met in 1891, a birth of the Labor Party. Someone poisoned it in 2006."
+  },
+  {
+   "answer": "Dig Tree",
+   "tier": 6,
+   "lore": "The coolibah on Cooper Creek where Burke and Wills's men buried supplies in 1861 and carved DIG in its trunk. It still stands."
+  },
+  {
+   "answer": "El Grande",
+   "tier": 6,
+   "lore": "A Tasmanian swamp gum about 79 m tall, the biggest tree in Australia by volume, until a forestry burn killed it in 2003."
+  },
+  {
+   "answer": "Separation Tree",
+   "tier": 6,
+   "lore": "A river red gum in Melbourne's Botanic Gardens where crowds marked Victoria's split from New South Wales in 1850. Vandals ringbarked it in 2010."
   }
  ],
  "traps": [
@@ -791,9 +1097,23 @@
     "Bottlebrush",
     "Paperbark",
     "Tea tree",
-    "Waratah"
+    "Waratah",
+    "Corymbia",
+    "Eucalyptus tree",
+    "Melaleuca"
    ],
    "reason": "A plant of the bush, but which gum? The deep wants a species."
+  },
+  {
+   "answer": "Turpentine",
+   "aliases": [
+    "Brush box",
+    "Lophostemon",
+    "Tristania",
+    "Water gum",
+    "Tristaniopsis"
+   ],
+   "reason": "A cousin of the gums in the myrtle family, but not a eucalypt."
   }
  ],
  "section": "Plants"

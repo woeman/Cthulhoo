@@ -7,6 +7,10 @@
  "answers": [
   {
    "answer": "The Wolf of Wall Street",
+   "aliases": [
+    "Wolf of Wall St",
+    "The Wolf"
+   ],
    "tier": 1
   },
   {
@@ -15,7 +19,8 @@
     "Wall Street Money Never Sleeps",
     "Money Never Sleeps",
     "Gordon Gekko",
-    "Wall Street 2"
+    "Wall Street 2",
+    "Wall St"
    ],
    "tier": 1
   },
@@ -108,7 +113,9 @@
   {
    "answer": "Steve Jobs",
    "aliases": [
-    "Jobs"
+    "Jobs",
+    "Steve Jobs movie",
+    "Steve Jobs film"
    ],
    "tier": 2
   },
@@ -609,7 +616,10 @@
   },
   {
    "answer": "Capitalism: A Love Story",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Capitalism"
+   ]
   },
   {
    "answer": "Roger & Me",
@@ -1007,6 +1017,725 @@
   {
    "answer": "Cash McCall",
    "tier": 4
+  },
+  {
+   "answer": "The Gambler",
+   "tier": 3
+  },
+  {
+   "answer": "All the Money in the World",
+   "tier": 3
+  },
+  {
+   "answer": "Kinky Boots",
+   "tier": 3
+  },
+  {
+   "answer": "Big Business",
+   "tier": 3
+  },
+  {
+   "answer": "The Million Pound Note",
+   "tier": 3
+  },
+  {
+   "answer": "Waking Ned",
+   "aliases": [
+    "Waking Ned Devine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mississippi Grind",
+   "tier": 4
+  },
+  {
+   "answer": "The Cooler",
+   "tier": 4
+  },
+  {
+   "answer": "Croupier",
+   "tier": 4
+  },
+  {
+   "answer": "Ferrari",
+   "tier": 4
+  },
+  {
+   "answer": "Coco Before Chanel",
+   "tier": 4
+  },
+  {
+   "answer": "Unfrosted",
+   "tier": 4
+  },
+  {
+   "answer": "Dallas Buyers Club",
+   "tier": 4
+  },
+  {
+   "answer": "Money for Nothing",
+   "tier": 4
+  },
+  {
+   "answer": "The Price of Everything",
+   "tier": 4
+  },
+  {
+   "answer": "Generation Wealth",
+   "tier": 4
+  },
+  {
+   "answer": "The Queen of Versailles",
+   "tier": 4
+  },
+  {
+   "answer": "Born Rich",
+   "tier": 4
+  },
+  {
+   "answer": "Who Killed the Electric Car?",
+   "tier": 4
+  },
+  {
+   "answer": "The True Cost",
+   "tier": 4
+  },
+  {
+   "answer": "Inequality for All",
+   "tier": 4
+  },
+  {
+   "answer": "The Last Days of Lehman Brothers",
+   "tier": 4
+  },
+  {
+   "answer": "Tommy Boy",
+   "tier": 4
+  },
+  {
+   "answer": "Draft Day",
+   "tier": 4
+  },
+  {
+   "answer": "Million Dollar Arm",
+   "tier": 4
+  },
+  {
+   "answer": "A Civil Action",
+   "tier": 4
+  },
+  {
+   "answer": "Norma Rae",
+   "tier": 4
+  },
+  {
+   "answer": "The Associate",
+   "tier": 4
+  },
+  {
+   "answer": "Toni Erdmann",
+   "tier": 4
+  },
+  {
+   "answer": "Guru",
+   "tier": 4
+  },
+  {
+   "answer": "Rocket Singh",
+   "tier": 4,
+   "aliases": [
+    "Rocket Singh: Salesman of the Year"
+   ]
+  },
+  {
+   "answer": "The Big Bull",
+   "tier": 4
+  },
+  {
+   "answer": "Corporate",
+   "tier": 4
+  },
+  {
+   "answer": "Default",
+   "tier": 4
+  },
+  {
+   "answer": "Tampopo",
+   "tier": 4
+  },
+  {
+   "answer": "Hagetaka",
+   "tier": 4
+  },
+  {
+   "answer": "Gold",
+   "tier": 4
+  },
+  {
+   "answer": "Ladies in Black",
+   "tier": 4
+  },
+  {
+   "answer": "Death of a Salesman",
+   "tier": 4
+  },
+  {
+   "answer": "Salesman",
+   "tier": 4
+  },
+  {
+   "answer": "Cadillac Man",
+   "tier": 4
+  },
+  {
+   "answer": "Used Cars",
+   "tier": 4
+  },
+  {
+   "answer": "The Man in the Gray Flannel Suit",
+   "tier": 4,
+   "aliases": [
+    "The Man in the Grey Flannel Suit"
+   ]
+  },
+  {
+   "answer": "Desk Set",
+   "tier": 4
+  },
+  {
+   "answer": "Gung Ho",
+   "tier": 4
+  },
+  {
+   "answer": "The Bonfire of the Vanities",
+   "tier": 4
+  },
+  {
+   "answer": "The Hummingbird Project",
+   "tier": 4
+  },
+  {
+   "answer": "Rising Sun",
+   "tier": 4
+  },
+  {
+   "answer": "Made in Dagenham",
+   "tier": 4
+  },
+  {
+   "answer": "The Man in the White Suit",
+   "tier": 4
+  },
+  {
+   "answer": "I'm All Right Jack",
+   "tier": 4
+  },
+  {
+   "answer": "Local Hero",
+   "tier": 4
+  },
+  {
+   "answer": "The Bank",
+   "tier": 4
+  },
+  {
+   "answer": "You Can't Take It with You",
+   "tier": 4
+  },
+  {
+   "answer": "Gold Diggers of 1933",
+   "tier": 4
+  },
+  {
+   "answer": "Christmas in July",
+   "tier": 4
+  },
+  {
+   "answer": "Mildred Pierce",
+   "tier": 4
+  },
+  {
+   "answer": "Putney Swope",
+   "tier": 4
+  },
+  {
+   "answer": "Le Capital",
+   "tier": 4,
+   "aliases": [
+    "Capital"
+   ]
+  },
+  {
+   "answer": "Two Days, One Night",
+   "tier": 4
+  },
+  {
+   "answer": "Human Capital",
+   "tier": 4,
+   "aliases": [
+    "Il capitale umano"
+   ]
+  },
+  {
+   "answer": "Inside Bill's Brain",
+   "tier": 4
+  },
+  {
+   "answer": "Requiem for the American Dream",
+   "tier": 4
+  },
+  {
+   "answer": "Sour Grapes",
+   "tier": 4
+  },
+  {
+   "answer": "The Other Guys",
+   "tier": 4
+  },
+  {
+   "answer": "The Boss",
+   "tier": 4
+  },
+  {
+   "answer": "Money Talks",
+   "tier": 4
+  },
+  {
+   "answer": "For Love or Money",
+   "tier": 4
+  },
+  {
+   "answer": "It Could Happen to You",
+   "tier": 4
+  },
+  {
+   "answer": "Lottery Ticket",
+   "tier": 4
+  },
+  {
+   "answer": "Pain & Gain",
+   "tier": 4
+  },
+  {
+   "answer": "The Greatest Showman",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "P.T. Barnum selling a show, loudly and in song. The deep counts the box office."
+    }
+   ]
+  },
+  {
+   "answer": "Saving Mr Banks",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A rights deal over Mary Poppins, with a bank manager for a father. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Town",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Heat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Point Break",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Dog Day Afternoon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Logan Lucky",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Den of Thieves",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "The Lavender Hill Mob",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "The Ladykillers",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Money Heist",
+   "tier": 4,
+   "aliases": [
+    "La Casa de Papel"
+   ],
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Baby Driver",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Widows",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Triple Frontier",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "The Score",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "Reservoir Dogs",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist: money, if not business. The deep lets it get away."
+    }
+   ]
+  },
+  {
+   "answer": "No Country for Old Men",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Fargo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Ransom",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Bonnie and Clyde",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Rat Race",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "It's a Mad, Mad, Mad, Mad World",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Dumb and Dumber",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Two Hands",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A chase after a pile of cash. The deep counts the cash."
+    }
+   ]
+  },
+  {
+   "answer": "Horrible Bosses",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Office revenge more than business, but there's a boss in every frame. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Slumdog Millionaire",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A quiz show for twenty million rupees drives the whole story. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Monsters, Inc.",
+   "aliases": [
+    "Monsters Incorporated"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A power company that runs on screams. The deep knows the business well."
+    }
+   ]
+  },
+  {
+   "answer": "Ratatouille",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A restaurant to run and a rat in the kitchen. The deep counts it as small business."
+    }
+   ]
+  },
+  {
+   "answer": "The Lego Movie",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The villain is called Lord Business. The deep read the name and counted it."
+    }
+   ]
+  },
+  {
+   "answer": "Annie",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Daddy Warbucks has the billions and the orphan wins him over. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kenny",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A man and his portaloo business. The deep counts it, holding its nose."
+    }
+   ]
+  },
+  {
+   "answer": "The Lorax",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The Once-ler's business, biggering and biggering. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Despicable Me",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Gru borrows from the Bank of Evil. The deep keeps an account there too."
+    }
+   ]
+  },
+  {
+   "answer": "The Boss Baby",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A baby in a suit, sent by a company. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Scam 1992",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Playlist",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dirty Money",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Black Monday",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Halt and Catch Fire",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Silicon Valley",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Office",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bad Banks",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Selfridge",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Gilded Age",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dallas",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yellowstone",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A series rather than a film, but it's all business. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1022,6 +1751,10 @@
     "Hollywood"
    ],
    "reason": "Which film? The deep wants a title."
+  },
+  {
+   "answer": "Million Dollar Baby",
+   "reason": "A boxing film, despite the title. Which money film?"
   }
  ],
  "section": "Money in culture"

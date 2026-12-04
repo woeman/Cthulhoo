@@ -6,76 +6,157 @@ Rules: Any dish where rice is the main part, from any cuisine, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (209 answers)
+## Accepted now (297 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Fried rice — Egg fried rice | Special fried rice | Chinese fried rice | Yangzhou fried rice | Yang Chow fried rice | Pork fried rice | Chicken fried rice | Prawn fried rice | Shrimp fried rice | Kimchi fried rice | Chow fan
-- Risotto — Mushroom risotto | Risotto alla milanese | Risotto Milanese | Seafood risotto | Pumpkin risotto | Risoto
+- Fried rice — Egg fried rice | Special fried rice | Chinese fried rice | Yangzhou fried rice | Yang Chow fried rice | Pork fried rice | Chicken fried rice | Prawn fried rice | Shrimp fried rice | Kimchi fried rice | Chow fan | Nasi goreng kampung | Hokkien fried rice | Fujian fried rice | Cantonese fried rice | Bacon and egg fried rice | Salted fish fried rice | Combination fried rice | Spam fried rice | Com chien | Egg rice | Tomato egg rice
+- Risotto — Mushroom risotto | Risotto alla milanese | Risotto Milanese | Seafood risotto | Pumpkin risotto | Risoto | Risotto ai funghi | Risotto nero | Risotto primavera
 - Paella — Paella valenciana | Seafood paella | Paella de marisco | Paeya | Paela
-- Sushi — Nigiri | Maki | Sushi roll | California roll | Temaki | Chirashi | Chirashizushi | Inari | Inarizushi | Uramaki
+- Sushi — Nigiri | Maki | Sushi roll | California roll | Temaki | Chirashi | Chirashizushi | Inari | Inarizushi | Uramaki | Hand roll | Hosomaki | Futomaki | Gunkan | Gunkan maki | Oshizushi | Pressed sushi | Dragon roll | Rainbow roll | Spicy tuna roll | Philadelphia roll | Tuna roll | Avocado roll | Kappa maki | Tekka maki | Sushi train | Sushi bake | Sushi burrito
 - Biryani — Biriyani | Chicken biryani | Biriani | Briyani | Hyderabadi biryani | Lamb biryani | Mutton biryani | Veg biryani | Vegetable biryani | Dum biryani
 
-### Tier 2: common (26)
+### Tier 2: common (28)
 
 - Jambalaya — Jumbalaya | Cajun jambalaya | Creole jambalaya
 - Nasi goreng — Indonesian fried rice
-- Pilaf — Pilau | Pulao | Pilav | Pilaff | Pilaw | Polow
-- Congee — Jook | Rice porridge | Juk | Conjee | Kanji | Lugaw | Arroz caldo | Okayu | Cháo
-- Rice pudding — Rice custard | Arroz con leche | Rice pud | Riz au lait | Creamed rice | Sutlac
+- Pilaf — Pilau | Pulao | Pilav | Pilaff | Pilaw | Polow | Perloo | Purloo | Perlo
+- Congee — Jook | Rice porridge | Juk | Conjee | Kanji | Lugaw | Arroz caldo | Okayu | Cháo | Xi fan | Zhou | Goto | Jeonbokjuk | Zosui
+- Rice pudding — Rice custard | Arroz con leche | Rice pud | Riz au lait | Creamed rice | Sutlac | Rizogalo | Risalamande | Ris a la Malaga | Riz a l'imperatrice | Roz bel laban | Riz bi haleeb | Zerde
 - Bibimbap
 - Kedgeree
 - Arancini — Arancine | Arancino | Supplì
-- Onigiri — Rice ball | Omusubi | Musubi
-- Donburi — Oyakodon | Gyudon | Katsudon | Tendon | Unadon | Kaisendon | Butadon | Chirashi don
+- Onigiri — Rice ball | Omusubi | Musubi | Yaki onigiri
+- Donburi — Oyakodon | Gyudon | Katsudon | Tendon | Unadon | Kaisendon | Butadon | Chirashi don | Unagi don | Unaju | Tekkadon | Ikura don
 - Mexican rice — Spanish rice | Arroz rojo | Red rice
 - Arroz con pollo
 - Jollof rice — Jollof | Jolof | Joloff
 - Gumbo
 - Dirty rice — Cajun rice
-- Red beans and rice — Rice and peas | Rice and beans | Gallo pinto | Arroz con frijoles
+- Red beans and rice — Rice and peas | Rice and beans | Gallo pinto | Arroz con frijoles | Peas and rice | Pigeon peas and rice
 - Nasi lemak
 - Hainanese chicken rice — Chicken rice | Khao man gai | Nasi ayam | Hainan chicken rice
 - Claypot rice
-- Sticky rice — Glutinous rice | Mango sticky rice | Khao niao | Khao niao mamuang
+- Sticky rice — Glutinous rice | Mango sticky rice | Khao niao | Khao niao mamuang | Black sticky rice | Khao lam
 - Lo mai gai — Zongzi | Sticky rice parcel | Lo mai kai | Joong
-- Khao pad — Thai fried rice | Pineapple fried rice | Khao phat
+- Khao pad — Thai fried rice | Pineapple fried rice | Khao phat | Thai basil fried rice | Khao pad kra pao | Khao pad krapow
 - Nasi campur — Nasi padang | Nasi uduk | Nasi kuning
 - Tahdig — Tadig
-- Kabsa — Mandi | Machboos | Kabsah | Majboos
+- Kabsa — Mandi | Machboos | Kabsah | Majboos | Nasi arab
 - Mujaddara
+- Poha — Kanda poha | Aval | Beaten rice | Flattened rice | Chiwda | Chivda
+- Dal bhat — Dal chawal | Daal chawal | Dal bhaat
 
-### Tier 3: known to fans (25)
+### Tier 3: known to fans (104)
 
 - Koshari
-- Dolma — Dolmades | Stuffed vine leaves | Stuffed grape leaves | Sarma
+- Dolma — Dolmades | Stuffed vine leaves | Stuffed grape leaves | Sarma | Warak enab | Warak dawali | Yaprak sarma | Mahshi
 - Stuffed peppers — Stuffed capsicum
 - Rice salad
 - Kimbap — Gimbap
 - Omurice
-- Curry and rice — Japanese curry rice | Kare raisu
+- Curry and rice — Japanese curry rice | Kare raisu | Curry rice | Rice and curry | Japanese curry | Katsu curry | Chicken katsu curry | Katsu kare | Curry with rice
 - Ochazuke
 - Kheer — Payasam | Firni | Phirni
-- Khichdi — Kitchari | Kichri | Khichri | Khichuri
+- Khichdi — Kitchari | Kichri | Khichri | Khichuri | Kichadi | Khichadi | Kichdi
 - Lemon rice — Curd rice | Tamarind rice | Puliyogare | Thayir sadam | Puliyodarai
 - Idli
 - Dosa
 - Arroz negro — Black rice | Black rice paella | Arròs negre
 - Risi e bisi
 - Rice paper rolls — Summer rolls | Fresh spring rolls | Gỏi cuốn
-- Rice cakes — Tteok
+- Rice cakes — Tteok | Nian gao
 - Tteokbokki
-- Mochi
+- Mochi — Ohagi | Botamochi | Mochi ice cream
 - Hoppin' John
 - Loco moco
 - Spam musubi
 - Poke bowl — Poke
 - Burrito bowl
 - Chocolate crackles — Rice bubble slice
+- Nasi tomato
+- Nasi gurih
+- Nasi pecel
+- Nasi rawon
+- Nasi jinggo
+- Nasi babi guling — Nasi Bali
+- Nasi rames
+- Nasi kerabu biru
+- Arroz con coco
+- Rajma chawal — Rajma rice
+- Kadhi chawal
+- Sambar rice — Sambar sadam
+- Rasam rice
+- Tomato rice
+- Mint rice — Pudina rice
+- Vangi bath
+- Chitranna
+- Muthanjan
+- Appam — Hoppers | Egg hoppers
+- String hoppers — Idiyappam
+- Puttu
+- Pitha
+- Uttapam
+- Banh xeo
+- Banh cuon
+- Rice noodle rolls — Cheung fun
+- Pho
+- Pad thai
+- Char kway teow
+- Bun cha
+- Singapore noodles
+- Mee hoon — Bee hoon
+- Rice noodles
+- Rice vermicelli — Vermicelli
+- Puffed rice
+- Jhal muri
+- Bhel puri
+- Murmura
+- Tangyuan — Glutinous rice balls
+- Eight treasure rice — Babao fan
+- Ondeh ondeh
+- Klepon
+- Sekihan
+- Chimaki
+- Mixed rice — Economy rice | Cai fan
+- Banana leaf rice
+- Khao kha mu
+- Khao moo daeng
+- Com hen
+- Madfoon
+- Zurbian
+- Saleeg
+- Muhallebi
+- Rijsttafel
+- Arroz verde
+- Arroz blanco
+- Wali na maharage
+- Benachin
+- Bariis
+- Tacu tacu
+- Arroz junto
+- Asopao
+- Locrio
+- La bandera
+- Arroz carreteiro
+- Baião de dois
+- Galinhada
+- Casado
+- Plate lunch
+- Teriyaki chicken rice — Teriyaki bowl
+- Bandeja paisa
+- Pabellón criollo
+- Feijoada
+- Yassa
+- Burrito
+- Bento
+- Vary amin'anana
+- Rice soup
+- Pad kra pao — Pad krapow | Pad kaprao | Kra pao
 
-### Tier 4: obscure (152)
+### Tier 4: obscure (159)
 
 - Arroz con gandules
 - Moros y cristianos
@@ -133,7 +214,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bukhari rice
 - Saffron rice
 - Sarmale
-- Golubtsy — Cabbage rolls
+- Golubtsy — Cabbage rolls | Golabki
 - Gemista — Yemista
 - Spanakorizo
 - Timballo di riso
@@ -145,13 +226,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boudin — Boudin blanc
 - Étouffée
 - Crawfish étouffée
-- Chicken and rice
+- Chicken and rice — Chicken over rice
 - Chicken bog
 - Charleston red rice
 - Rice and gravy
 - Cook-up rice
 - Pelau
-- Rice crackers — Senbei
+- Rice crackers — Senbei | Arare
 - Daifuku
 - Dango
 - Kiritanpo
@@ -214,8 +295,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bibingka
 - Puto
 - Suman
-- Sinangag — Garlic fried rice
-- Silog — Tapsilog | Longsilog
+- Sinangag — Garlic fried rice | Garlic rice
+- Silog — Tapsilog | Longsilog | Tocilog
 - Bringhe
 - Java rice
 - Mohinga
@@ -229,13 +310,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ghapama
 - Rice Krispie treats
 - Insalata di riso
+- Rice-a-Roni
+- Makgeolli
+- Rice wine
+- Amazake
+- Sikhye
+- Horchata
+- Steamed rice — Boiled rice
 
 ### Tier 6: rare jackpots (1)
 
 - Plov — Osh
 
-## Refused on purpose (1)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Rice | Brown rice | White rice | Basmati | Jasmine rice | Grain | Bowl — "Plain rice. Which dish? The deep wants a name."
+- Rice | Brown rice | White rice | Basmati | Jasmine rice | Grain | Bowl | Arroz | Gohan — "Plain rice. Which dish? The deep wants a name."
+- Cauliflower rice — "That's cauliflower in disguise. Not a grain of rice in it."
+- Sashimi — "That's the fish without the rice. Sushi is the one on rice."
+- Banh mi — "A baguette, not rice. Which rice dish?"
+- Rice Krispies | Rice bubbles | Rice Bubbles cereal — "A breakfast cereal, not a rice dish. Melt it into squares with marshmallow and the deep will think again."

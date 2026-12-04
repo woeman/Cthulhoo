@@ -14,7 +14,10 @@
    "aliases": [
     "The Office US",
     "The Office UK",
-    "The Office Australia"
+    "The Office Australia",
+    "Stromberg",
+    "Le Bureau",
+    "La Oficina"
    ],
    "tier": 1
   },
@@ -283,6 +286,10 @@
   {
    "answer": "Who Wants to Be a Millionaire",
    "tier": 2,
+   "aliases": [
+    "Millionaire Hot Seat",
+    "Hot Seat"
+   ],
    "lenient": [
     {
      "line": "A game for money more than about it. The deep plays along."
@@ -511,6 +518,9 @@
   },
   {
    "answer": "Open All Hours",
+   "aliases": [
+    "Still Open All Hours"
+   ],
    "tier": 3
   },
   {
@@ -740,7 +750,11 @@
   },
   {
    "answer": "Ugly Betty",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Yo soy Betty, la fea",
+    "Betty la fea"
+   ]
   },
   {
    "answer": "Lipstick Jungle",
@@ -821,7 +835,10 @@
   },
   {
    "answer": "The Larry Sanders Show",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Larry Sanders"
+   ]
   },
   {
    "answer": "Episodes",
@@ -1284,6 +1301,362 @@
   {
    "answer": "Cybill",
    "tier": 4
+  },
+  {
+   "answer": "Squid Game",
+   "tier": 2
+  },
+  {
+   "answer": "The Studio",
+   "tier": 3
+  },
+  {
+   "answer": "Hacks",
+   "tier": 3
+  },
+  {
+   "answer": "Call My Agent!",
+   "tier": 3,
+   "aliases": [
+    "Dix pour cent"
+   ]
+  },
+  {
+   "answer": "Ten Percent",
+   "tier": 3
+  },
+  {
+   "answer": "Black Monday",
+   "tier": 3
+  },
+  {
+   "answer": "Painkiller",
+   "tier": 3
+  },
+  {
+   "answer": "Rosehaven",
+   "tier": 3
+  },
+  {
+   "answer": "Very Small Business",
+   "tier": 3
+  },
+  {
+   "answer": "The Librarians",
+   "tier": 3
+  },
+  {
+   "answer": "Trollied",
+   "tier": 3
+  },
+  {
+   "answer": "Stath Lets Flats",
+   "tier": 3
+  },
+  {
+   "answer": "Peter Kay's Car Share",
+   "tier": 3,
+   "aliases": [
+    "Car Share"
+   ]
+  },
+  {
+   "answer": "Phoenix Nights",
+   "tier": 3
+  },
+  {
+   "answer": "Lovejoy",
+   "tier": 3
+  },
+  {
+   "answer": "Minder",
+   "tier": 3
+  },
+  {
+   "answer": "Hotel Babylon",
+   "tier": 3
+  },
+  {
+   "answer": "Night Court",
+   "tier": 3
+  },
+  {
+   "answer": "Barney Miller",
+   "tier": 3
+  },
+  {
+   "answer": "Wings",
+   "tier": 3
+  },
+  {
+   "answer": "Becker",
+   "tier": 3
+  },
+  {
+   "answer": "Newhart",
+   "tier": 3
+  },
+  {
+   "answer": "Misaeng",
+   "tier": 3,
+   "aliases": [
+    "Incomplete Life"
+   ]
+  },
+  {
+   "answer": "Itaewon Class",
+   "tier": 3
+  },
+  {
+   "answer": "Reborn Rich",
+   "tier": 3
+  },
+  {
+   "answer": "Hanzawa Naoki",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Banks",
+   "tier": 3
+  },
+  {
+   "answer": "Devils",
+   "tier": 3
+  },
+  {
+   "answer": "Exit",
+   "tier": 3
+  },
+  {
+   "answer": "Velvet",
+   "tier": 3
+  },
+  {
+   "answer": "Cable Girls",
+   "tier": 3,
+   "aliases": [
+    "Las chicas del cable"
+   ]
+  },
+  {
+   "answer": "Auf Wiedersehen, Pet",
+   "tier": 3
+  },
+  {
+   "answer": "Homes Under the Hammer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Property Ladder",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "A Place in the Sun",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Relocation Relocation",
+   "tier": 3,
+   "aliases": [
+    "Location Location Location Relocation"
+   ],
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "House Hunters",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Love It or List It",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Buying Beverly Hills",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Selling Tampa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Selling the OC",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Luxe Listings Sydney",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "House Rules",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Property is money. The deep has a bidding paddle."
+    }
+   ]
+  },
+  {
+   "answer": "Inside the Factory",
+   "tier": 3
+  },
+  {
+   "answer": "How It's Made",
+   "tier": 3
+  },
+  {
+   "answer": "Undercover Billionaire",
+   "tier": 3
+  },
+  {
+   "answer": "Jeopardy!",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Tipping Point",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Supermarket Sweep",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Beat the Chasers",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Pointless",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Bullseye",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game for money more than about it. The deep plays along."
+    }
+   ]
+  },
+  {
+   "answer": "Hell's Kitchen",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A kitchen is a workplace, and Gordon is the worst boss in it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "SpongeBob SquarePants",
+   "aliases": [
+    "SpongeBob"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Mr Krabs would sell his own shell for a dollar. The deep counts the Krusty Krab."
+    }
+   ]
+  },
+  {
+   "answer": "DuckTales",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Scrooge McDuck swims in a money bin. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "King of the Hill",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Hank sells propane and propane accessories. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Futurama",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Planet Express is a delivery company, after a fashion. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1302,6 +1675,19 @@
     "Docuseries"
    ],
    "reason": "Which show? The deep wants a title."
+  },
+  {
+   "answer": "Bloomberg",
+   "aliases": [
+    "CNBC",
+    "Sky News",
+    "Sky Business",
+    "Bloomberg TV",
+    "ABC",
+    "BBC",
+    "ITV"
+   ],
+   "reason": "A channel, not a show. Which show?"
   }
  ],
  "section": "The profession"

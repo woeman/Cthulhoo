@@ -15,7 +15,13 @@
     "Calfornia",
     "Californa",
     "California gold rush 1849",
-    "1848"
+    "1848",
+    "Golden State",
+    "Cali gold rush",
+    "Sacramento",
+    "San Francisco",
+    "James Marshall",
+    "John Sutter"
    ]
   },
   {
@@ -59,14 +65,17 @@
    "answer": "Bendigo",
    "tier": 1,
    "aliases": [
-    "Bendigo gold rush"
+    "Bendigo gold rush",
+    "Bendigo goldfields"
    ]
   },
   {
    "answer": "Eureka",
    "tier": 1,
    "aliases": [
-    "Eureka Stockade"
+    "Eureka Stockade",
+    "Eureka Rebellion",
+    "Peter Lalor"
    ]
   },
   {
@@ -80,7 +89,12 @@
     "1897",
     "1898",
     "Chilkoot Pass",
-    "Skagway"
+    "Skagway",
+    "White Pass",
+    "Dyea",
+    "Skookum Jim",
+    "George Carmack",
+    "Klondike stampede"
    ]
   },
   {
@@ -92,7 +106,10 @@
   },
   {
    "answer": "Dawson City",
-   "tier": 1
+   "tier": 1,
+   "aliases": [
+    "Dawson"
+   ]
   },
   {
    "answer": "Bonanza Creek",
@@ -109,12 +126,18 @@
     "Kalgorlie",
     "Kalgoolie",
     "Super Pit",
-    "1893"
+    "1893",
+    "Western Australia",
+    "Boulder",
+    "Eastern Goldfields"
    ]
   },
   {
    "answer": "Coolgardie",
-   "tier": 1
+   "tier": 1,
+   "aliases": [
+    "Arthur Bayley"
+   ]
   },
   {
    "answer": "Golden Mile",
@@ -134,13 +157,17 @@
   },
   {
    "answer": "Ophir",
-   "tier": 1
+   "tier": 1,
+   "aliases": [
+    "Edward Hargraves"
+   ]
   },
   {
    "answer": "New South Wales gold rush",
    "tier": 1,
    "aliases": [
-    "NSW gold rush"
+    "NSW gold rush",
+    "New South Wales"
    ]
   },
   {
@@ -168,7 +195,8 @@
     "Witwatersrandt",
     "South Africa",
     "South African gold rush",
-    "1886"
+    "1886",
+    "George Harrison"
    ]
   },
   {
@@ -203,7 +231,10 @@
   },
   {
    "answer": "Gabriels Gully",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Gabriel Read"
+   ]
   },
   {
    "answer": "Arrowtown",
@@ -245,14 +276,17 @@
    "tier": 2,
    "aliases": [
     "Gympie gold rush",
-    "Queensland gold rush"
+    "Queensland gold rush",
+    "Queensland",
+    "James Nash"
    ]
   },
   {
    "answer": "Palmer River",
    "tier": 2,
    "aliases": [
-    "Palmer River gold rush"
+    "Palmer River gold rush",
+    "Cooktown"
    ]
   },
   {
@@ -281,7 +315,8 @@
     "Pikes Peak Gold Rush",
     "Pikes Peak or Bust",
     "Cherry Creek",
-    "Denver"
+    "Denver",
+    "Colorado"
    ],
    "tier": 2
   },
@@ -291,7 +326,8 @@
     "Black Hills Gold Rush",
     "Deadwood",
     "Dakota gold rush",
-    "Homestake"
+    "Homestake",
+    "South Dakota"
    ],
    "tier": 2
   },
@@ -324,7 +360,9 @@
     "Georgia Gold Rush",
     "Dahlonega",
     "Carolina gold rush",
-    "Reed Gold Mine"
+    "Reed Gold Mine",
+    "North Carolina gold rush",
+    "North Carolina"
    ],
    "tier": 2
   },
@@ -408,7 +446,8 @@
     "Serra Pelada",
     "Garimpo",
     "Garimpeiros",
-    "Yanomami gold rush"
+    "Yanomami gold rush",
+    "Tapajos"
    ],
    "tier": 2,
    "lore": "A gold rush of the 1980s that drew 100,000 men into one open pit in the Brazilian jungle."
@@ -532,12 +571,18 @@
    "tier": 2,
    "aliases": [
     "Pine Creek",
-    "Halls Creek"
+    "Halls Creek",
+    "Northern Territory",
+    "Northern Territory gold rush",
+    "NT gold rush"
    ]
   },
   {
    "answer": "Kimberley gold rush",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Kimberley"
+   ]
   },
   {
    "answer": "Murchison",
@@ -761,7 +806,10 @@
   },
   {
    "answer": "Tasmania gold rush",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Tasmania"
+   ]
   },
   {
    "answer": "Beaconsfield",
@@ -793,7 +841,8 @@
     "South Australian gold rush",
     "Barossa goldfields",
     "Jupiter Creek",
-    "Teetulpa"
+    "Teetulpa",
+    "South Australia"
    ],
    "tier": 2
   },
@@ -841,13 +890,18 @@
    "aliases": [
     "Wicklow gold rush",
     "Croghan Kinsella",
-    "Gold Mines River"
+    "Gold Mines River",
+    "Wicklow",
+    "Irish gold rush"
    ],
    "tier": 2
   },
   {
    "answer": "Scotland",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Scottish gold rush"
+   ]
   },
   {
    "answer": "Kildonan",
@@ -884,14 +938,16 @@
     "Lapland gold rush",
     "Ivalo",
     "Lemmenjoki",
-    "Tankavaara"
+    "Tankavaara",
+    "Lapland"
    ],
    "tier": 2
   },
   {
    "answer": "Choco",
    "aliases": [
-    "Colombia gold rush"
+    "Colombia gold rush",
+    "Colombia"
    ],
    "tier": 2
   },
@@ -916,6 +972,11 @@
   {
    "answer": "Crypto gold rush",
    "tier": 2,
+   "aliases": [
+    "Crypto",
+    "Cryptocurrency",
+    "NFTs"
+   ],
    "lenient": [
     {
      "line": "A gold rush in spirit only. The deep is generous with metaphors."
@@ -1130,7 +1191,8 @@
    "answer": "Wind River",
    "tier": 3,
    "aliases": [
-    "South Pass"
+    "South Pass",
+    "Wyoming"
    ]
   },
   {
@@ -1180,11 +1242,19 @@
   },
   {
    "answer": "Madre de Dios",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Peru",
+    "Peru gold rush"
+   ]
   },
   {
    "answer": "Mount Kare",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Papua New Guinea",
+    "PNG gold rush"
+   ]
   },
   {
    "answer": "Porgera",
@@ -1208,7 +1278,10 @@
   },
   {
    "answer": "Kalimantan gold rush",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Borneo"
+   ]
   },
   {
    "answer": "Nevada City",
@@ -1247,13 +1320,17 @@
   },
   {
    "answer": "Oregon gold rush",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Oregon"
+   ]
   },
   {
    "answer": "Arizona gold rush",
    "tier": 4,
    "aliases": [
-    "Wickenburg"
+    "Wickenburg",
+    "Arizona"
    ]
   },
   {
@@ -1550,6 +1627,382 @@
   {
    "answer": "Karangahake Gorge",
    "tier": 4
+  },
+  {
+   "answer": "Warrandyte",
+   "tier": 3,
+   "aliases": [
+    "Anderson's Creek"
+   ]
+  },
+  {
+   "answer": "Buninyong",
+   "tier": 3
+  },
+  {
+   "answer": "Golden Point",
+   "tier": 3
+  },
+  {
+   "answer": "Eaglehawk",
+   "tier": 3
+  },
+  {
+   "answer": "Blackwood",
+   "tier": 3
+  },
+  {
+   "answer": "Chewton",
+   "tier": 3
+  },
+  {
+   "answer": "Fryerstown",
+   "tier": 3
+  },
+  {
+   "answer": "Menzies",
+   "tier": 3
+  },
+  {
+   "answer": "Laverton",
+   "tier": 3
+  },
+  {
+   "answer": "Meekatharra",
+   "tier": 3
+  },
+  {
+   "answer": "Wiluna",
+   "tier": 3
+  },
+  {
+   "answer": "Kambalda",
+   "tier": 3
+  },
+  {
+   "answer": "Kookynie",
+   "tier": 3
+  },
+  {
+   "answer": "Broad Arrow",
+   "tier": 3
+  },
+  {
+   "answer": "Yilgarn",
+   "tier": 3
+  },
+  {
+   "answer": "Rocky River",
+   "tier": 3
+  },
+  {
+   "answer": "Tibooburra",
+   "tier": 3,
+   "aliases": [
+    "Mount Browne",
+    "Milparinka"
+   ]
+  },
+  {
+   "answer": "Bingara",
+   "tier": 3
+  },
+  {
+   "answer": "Mudgee",
+   "tier": 3
+  },
+  {
+   "answer": "Naseby",
+   "tier": 3
+  },
+  {
+   "answer": "St Bathans",
+   "tier": 3
+  },
+  {
+   "answer": "Clyde",
+   "tier": 3
+  },
+  {
+   "answer": "Alexandra",
+   "tier": 3
+  },
+  {
+   "answer": "Charleston",
+   "tier": 3
+  },
+  {
+   "answer": "Okarito",
+   "tier": 3
+  },
+  {
+   "answer": "Lyell",
+   "tier": 3
+  },
+  {
+   "answer": "Queenstown",
+   "tier": 3
+  },
+  {
+   "answer": "Majorca",
+   "tier": 4
+  },
+  {
+   "answer": "Tarcoola",
+   "tier": 4
+  },
+  {
+   "answer": "The Granites",
+   "tier": 4
+  },
+  {
+   "answer": "Tanami",
+   "tier": 4
+  },
+  {
+   "answer": "Lisle",
+   "tier": 4
+  },
+  {
+   "answer": "Hemlo",
+   "tier": 4
+  },
+  {
+   "answer": "Beauce",
+   "tier": 4,
+   "aliases": [
+    "Beauce gold rush"
+   ]
+  },
+  {
+   "answer": "Oatman",
+   "tier": 4
+  },
+  {
+   "answer": "Virginia gold rush",
+   "tier": 4,
+   "aliases": [
+    "Virginia"
+   ]
+  },
+  {
+   "answer": "Kakamega",
+   "tier": 4
+  },
+  {
+   "answer": "Sahara gold rush",
+   "tier": 4
+  },
+  {
+   "answer": "Diwalwal",
+   "tier": 4,
+   "aliases": [
+    "Philippines"
+   ]
+  },
+  {
+   "answer": "Mongolia",
+   "tier": 4
+  },
+  {
+   "answer": "Sado",
+   "tier": 4,
+   "aliases": [
+    "Sado Island"
+   ]
+  },
+  {
+   "answer": "La Rinconada",
+   "tier": 6,
+   "lore": "The highest town on Earth, 5,100 m up in the Peruvian Andes. Miners there work a month unpaid, then keep what ore they can carry in a day."
+  },
+  {
+   "answer": "Paint Your Wagon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A musical set in a California gold-rush camp. The deep sings along and counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Klondike bar",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An ice-cream bar named for the rush. The deep counts it, sticky fingers and all."
+    }
+   ]
+  },
+  {
+   "answer": "Chaplin's The Gold Rush",
+   "aliases": [
+    "Charlie Chaplin",
+    "Chaplin"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Chaplin ate his boot in a Klondike cabin. The deep counts the film."
+    }
+   ]
+  },
+  {
+   "answer": "Silver rush",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Opal rush",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Coober Pedy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Lightning Ridge",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Diamond rush",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Big Hole",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Oil rush",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Oil boom",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Uranium rush",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Lithium rush",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Lithium boom",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Mining boom",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush, though not for gold. The deep is not fussy about what people dig for."
+    }
+   ]
+  },
+  {
+   "answer": "Oklahoma Land Rush",
+   "aliases": [
+    "Land rush",
+    "Land Run"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rush for land, not gold, in 1889. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tulip mania",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A rush for riches, if not for gold. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "South Sea Bubble",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A rush for riches, if not for gold. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "Railway mania",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A rush for riches, if not for gold. The deep is generous with metaphors."
+    }
+   ]
+  },
+  {
+   "answer": "Mississippi Bubble",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A rush for riches, if not for gold. The deep is generous with metaphors."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1570,6 +2023,10 @@
     "Fossicking"
    ],
    "reason": "Which rush? The deep wants a place or a year."
+  },
+  {
+   "answer": "Fort Knox",
+   "reason": "Where America keeps its gold, not where anyone rushed for it."
   }
  ],
  "section": "World"

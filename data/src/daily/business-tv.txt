@@ -5,7 +5,7 @@ flavor: Boardrooms, pitches and quarterly earnings, broadcast into the drowned l
 rules: Any TV series, drama, comedy or reality show set mainly around a business, an office, a workplace or money.
 ---
 1 Succession
-1 The Office | Office | The Office US | The Office UK | The Office Australia
+1 The Office | Office | The Office US | The Office UK | The Office Australia | Stromberg | Le Bureau | La Oficina
 1 Shark Tank | Shark Tank US
 1 The Apprentice | Apprentice | Celebrity Apprentice | The Apprentice UK | The Apprentice Australia
 1 Mad Men
@@ -36,7 +36,7 @@ rules: Any TV series, drama, comedy or reality show set mainly around a business
 2+~ The Block | Grand Designs | Selling Houses Australia | Location Location Location | Selling Sunset | Property Brothers :: Property is money. The deep has a bidding paddle.
 2 Gruen | Gruen Transfer | The Gruen Transfer
 2+ Kitchen Nightmares / Ramsay's Kitchen Nightmares / Gordon Ramsay's Kitchen Nightmares | Hotel Hell | Bar Rescue | The Profit | Undercover Boss | Restaurant Impossible | Mary Queen of Shops
-2+~ Who Wants to Be a Millionaire | Millionaire | Deal or No Deal | The Price Is Right | Price is Right | Wheel of Fortune | Family Feud | The Chase | Million Dollar Minute | Million Pound Drop | Sale of the Century | Temptation :: A game for money more than about it. The deep plays along.
+2+~ Who Wants to Be a Millionaire / Millionaire Hot Seat / Hot Seat | Millionaire | Deal or No Deal | The Price Is Right | Price is Right | Wheel of Fortune | Family Feud | The Chase | Million Dollar Minute | Million Pound Drop | Sale of the Century | Temptation :: A game for money more than about it. The deep plays along.
 2~ The Simpsons | Simpsons :: Homer works at a nuclear plant. The deep counts it, barely.
 2 Bob's Burgers | Bobs Burgers
 2~ Brooklyn Nine-Nine | Brooklyn 99 | B99 :: A police workplace comedy. The deep lets the Nine-Nine in.
@@ -53,7 +53,7 @@ rules: Any TV series, drama, comedy or reality show set mainly around a business
 3 Fawlty Towers
 3 Only Fools and Horses | Del Boy | Only Fools
 3 Are You Being Served | Are You Being Served?
-3 Open All Hours
+3 Open All Hours | Still Open All Hours
 3 Black Books
 3 Dinnerladies | dinnerladies
 3 Absolutely Fabulous | Ab Fab
@@ -80,8 +80,20 @@ rules: Any TV series, drama, comedy or reality show set mainly around a business
 3 Workin' Moms | Workin Moms
 3+ Car SOS | Wheeler Dealers | Pawn Stars | Storage Wars | American Pickers | Bargain Hunt | Antiques Roadshow | Flog It | Cash in the Attic | Million Dollar Listing
 3+ Mad Money | The Money Programme | Inside Business / Business Sunday / Lateline Business
-3+ The Hour | Lou Grant | Murphy Brown | Designing Women | Ugly Betty | Lipstick Jungle | Pan Am | The Playboy Club | Mr Robot | Devs | StartUp | Betas | Billion Dollar Buyer | Secret Millionaire | The Millionaire Matchmaker | Executive Stress | The Brittas Empire | The Rag Trade | Trevor's World of Sport | The Hollow Men
+3+ The Hour | Lou Grant | Murphy Brown | Designing Women | Ugly Betty / Yo soy Betty, la fea / Betty la fea | Lipstick Jungle | Pan Am | The Playboy Club | Mr Robot | Devs | StartUp | Betas | Billion Dollar Buyer | Secret Millionaire | The Millionaire Matchmaker | Executive Stress | The Brittas Empire | The Rag Trade | Trevor's World of Sport | The Hollow Men
 6 Howards' Way | Howards Way :: A BBC Sunday-night drama (1985 to 1990) of boatyards, fashion houses and boardroom feuds on the River Hamble, often called the soap of the Thatcher years.
 x TV | TV show | Show | Series | Sitcom | Reality TV | Reality show | Netflix | Stan | Binge | Docuseries :: Which show? The deep wants a title.
 # Widened 29 Nov 2026
-4+ Workaholics | Party Down | Peep Show | Extras | The Larry Sanders Show | Episodes | Entourage | Ballers | House of Lies | Dopesick | The Playlist | Dirty Money | American Greed | The Hotel Inspector | Million Dollar Listing LA | Flip or Flop | Fixer Upper | Below Deck | Deadliest Catch | Ice Road Truckers | Gold Rush | Outback Truckers | Outback Opal Hunters | Aussie Gold Hunters | Border Security | Airport | Airline | The Good Wife | The Good Fight | Boston Legal | Ally McBeal | LA Law | Damages | Janet King | Crownies | All Saints | Kath & Kim / Kath and Kim | Housos | Upper Middle Bogan | Colin from Accounts | The Newsreader | Fat Tony & Co | Diary of an Uber Driver | Aunty Donna's Coffee Café / Coffee Cafe | Trailer Park Boys | Die Höhle der Löwen | Tigers of Money | Golden Balls | Cash Cab | Rich House, Poor House | Back to the Floor | The Checkout | Money Talks | Squawk Box | Fast Money | Shark Tank India | Young Apprentice | Junior Apprentice | The Apprentice: You're Fired / You're Fired | The Paradise | Upstairs Downstairs | Downton Abbey | The Gilded Age | Falcon Crest | Knots Landing | Empire | Power | Weeds | The Wire | Gomorrah | McMafia | Top Boy | Snowfall | Griselda | Money Heist / La Casa de Papel | Hustle | Leverage | White Collar | Suits LA | Pearson | Franklin & Bash | Kitchen Confidential | Archer | Detroiters | The Repair Shop | Dickinson's Real Deal | Hardcore Pawn | Storage Hunters | Auction Hunters | Barter Kings | American Restoration | Counting Cars | Fast N' Loud | West Coast Customs | American Chopper / Orange County Choppers | Duck Dynasty | Cake Boss | Ace of Cakes | DC Cupcakes | Say Yes to the Dress | Ink Master | Project Runway | The Hills | Emily in Paris | Younger | The Bold Type | Girlboss | Halston | The Newsroom / Newsroom | Sports Night | Studio 60 on the Sunset Strip / Studio 60 | The Mary Tyler Moore Show / Mary Tyler Moore | Frasier | Just Shoot Me | Spin City | Cybill
+4+ Workaholics | Party Down | Peep Show | Extras | The Larry Sanders Show / Larry Sanders | Episodes | Entourage | Ballers | House of Lies | Dopesick | The Playlist | Dirty Money | American Greed | The Hotel Inspector | Million Dollar Listing LA | Flip or Flop | Fixer Upper | Below Deck | Deadliest Catch | Ice Road Truckers | Gold Rush | Outback Truckers | Outback Opal Hunters | Aussie Gold Hunters | Border Security | Airport | Airline | The Good Wife | The Good Fight | Boston Legal | Ally McBeal | LA Law | Damages | Janet King | Crownies | All Saints | Kath & Kim / Kath and Kim | Housos | Upper Middle Bogan | Colin from Accounts | The Newsreader | Fat Tony & Co | Diary of an Uber Driver | Aunty Donna's Coffee Café / Coffee Cafe | Trailer Park Boys | Die Höhle der Löwen | Tigers of Money | Golden Balls | Cash Cab | Rich House, Poor House | Back to the Floor | The Checkout | Money Talks | Squawk Box | Fast Money | Shark Tank India | Young Apprentice | Junior Apprentice | The Apprentice: You're Fired / You're Fired | The Paradise | Upstairs Downstairs | Downton Abbey | The Gilded Age | Falcon Crest | Knots Landing | Empire | Power | Weeds | The Wire | Gomorrah | McMafia | Top Boy | Snowfall | Griselda | Money Heist / La Casa de Papel | Hustle | Leverage | White Collar | Suits LA | Pearson | Franklin & Bash | Kitchen Confidential | Archer | Detroiters | The Repair Shop | Dickinson's Real Deal | Hardcore Pawn | Storage Hunters | Auction Hunters | Barter Kings | American Restoration | Counting Cars | Fast N' Loud | West Coast Customs | American Chopper / Orange County Choppers | Duck Dynasty | Cake Boss | Ace of Cakes | DC Cupcakes | Say Yes to the Dress | Ink Master | Project Runway | The Hills | Emily in Paris | Younger | The Bold Type | Girlboss | Halston | The Newsroom / Newsroom | Sports Night | Studio 60 on the Sunset Strip / Studio 60 | The Mary Tyler Moore Show / Mary Tyler Moore | Frasier | Just Shoot Me | Spin City | Cybill
+# Widened 4 Dec 2026 (N34)
+2 Squid Game
+3+ The Studio | Hacks | Call My Agent! / Dix pour cent | Ten Percent | Black Monday | Painkiller | Rosehaven | Very Small Business | The Librarians | Trollied | Stath Lets Flats | Peter Kay's Car Share / Car Share | Phoenix Nights | Lovejoy | Minder | Hotel Babylon | Night Court | Barney Miller | Wings | Becker | Newhart | Misaeng / Incomplete Life | Itaewon Class | Reborn Rich | Hanzawa Naoki | Bad Banks | Devils | Exit | Velvet | Cable Girls / Las chicas del cable | Auf Wiedersehen, Pet
+3+~ Homes Under the Hammer | Property Ladder | A Place in the Sun | Relocation Relocation / Location Location Location Relocation | House Hunters | Love It or List It | Buying Beverly Hills | Selling Tampa | Selling the OC | Luxe Listings Sydney | House Rules :: Property is money. The deep has a bidding paddle.
+3+ Inside the Factory | How It's Made | Undercover Billionaire
+3+~ Jeopardy! | Tipping Point | Supermarket Sweep | Beat the Chasers | Pointless | Bullseye :: A game for money more than about it. The deep plays along.
+3~ Hell's Kitchen :: A kitchen is a workplace, and Gordon is the worst boss in it. The deep counts it.
+3~ SpongeBob SquarePants | SpongeBob :: Mr Krabs would sell his own shell for a dollar. The deep counts the Krusty Krab.
+3~ DuckTales :: Scrooge McDuck swims in a money bin. The deep counts it.
+3~ King of the Hill :: Hank sells propane and propane accessories. The deep counts it.
+3~ Futurama :: Planet Express is a delivery company, after a fashion. The deep counts it.
+x Bloomberg | CNBC | Sky News | Sky Business | Bloomberg TV | ABC | BBC | ITV :: A channel, not a show. Which show?

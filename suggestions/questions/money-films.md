@@ -6,14 +6,14 @@ Rules: Any film, drama or documentary, whose story turns on money, markets, busi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (210 answers)
+## Accepted now (327 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- The Wolf of Wall Street
-- Wall Street — Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko | Wall Street 2
+- The Wolf of Wall Street — Wolf of Wall St | The Wolf
+- Wall Street — Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko | Wall Street 2 | Wall St
 - The Big Short
 - The Social Network
 - Margin Call
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dumb Money
 - Air
 - BlackBerry
-- Steve Jobs — Jobs
+- Steve Jobs — Jobs | Steve Jobs movie | Steve Jobs film
 - Pirates of Silicon Valley
 - The Founder
 - Joy
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Richie Rich
 - Indecent Proposal
 
-### Tier 3: known to fans (106)
+### Tier 3: known to fans (113)
 
 - Sabrina
 - Citizen Kane
@@ -132,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cosmopolis
 - Two for the Money
 - Freakonomics
-- Capitalism: A Love Story
+- Capitalism: A Love Story — Capitalism
 - Roger & Me
 - Food Inc
 - The Money Pit
@@ -162,8 +162,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arthur
 - Crazy Rich Asians
 - Clueless
+- The Gambler
+- All the Money in the World
+- Kinky Boots
+- Big Business
+- The Million Pound Note
+- Waking Ned — Waking Ned Devine
+- Monsters, Inc. — Monsters Incorporated
 
-### Tier 4: obscure (64)
+### Tier 4: obscure (174)
 
 - Floored
 - The China Hustle
@@ -229,14 +236,125 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Syriana
 - Wall Street Warriors
 - Cash McCall
+- Mississippi Grind
+- The Cooler
+- Croupier
+- Ferrari
+- Coco Before Chanel
+- Unfrosted
+- Dallas Buyers Club
+- Money for Nothing
+- The Price of Everything
+- Generation Wealth
+- The Queen of Versailles
+- Born Rich
+- Who Killed the Electric Car?
+- The True Cost
+- Inequality for All
+- The Last Days of Lehman Brothers
+- Tommy Boy
+- Draft Day
+- Million Dollar Arm
+- A Civil Action
+- Norma Rae
+- The Associate
+- Toni Erdmann
+- Guru
+- Rocket Singh — Rocket Singh: Salesman of the Year
+- The Big Bull
+- Corporate
+- Default
+- Tampopo
+- Hagetaka
+- Gold
+- Ladies in Black
+- Death of a Salesman
+- Salesman
+- Cadillac Man
+- Used Cars
+- The Man in the Gray Flannel Suit — The Man in the Grey Flannel Suit
+- Desk Set
+- Gung Ho
+- The Bonfire of the Vanities
+- The Hummingbird Project
+- Rising Sun
+- Made in Dagenham
+- The Man in the White Suit
+- I'm All Right Jack
+- Local Hero
+- The Bank
+- You Can't Take It with You
+- Gold Diggers of 1933
+- Christmas in July
+- Mildred Pierce
+- Putney Swope
+- Le Capital — Capital
+- Two Days, One Night
+- Human Capital — Il capitale umano
+- Inside Bill's Brain
+- Requiem for the American Dream
+- Sour Grapes
+- The Other Guys
+- The Boss
+- Money Talks
+- For Love or Money
+- It Could Happen to You
+- Lottery Ticket
+- Pain & Gain
+- The Greatest Showman
+- Saving Mr Banks
+- The Town
+- Heat
+- Point Break
+- Dog Day Afternoon
+- Logan Lucky
+- Den of Thieves
+- The Lavender Hill Mob
+- The Ladykillers
+- Money Heist — La Casa de Papel
+- Baby Driver
+- Widows
+- Triple Frontier
+- The Score
+- Reservoir Dogs
+- No Country for Old Men
+- Fargo
+- Ransom
+- Bonnie and Clyde
+- Rat Race
+- It's a Mad, Mad, Mad, Mad World
+- Dumb and Dumber
+- Two Hands
+- Horrible Bosses
+- Slumdog Millionaire
+- Ratatouille
+- The Lego Movie
+- Annie
+- Kenny
+- The Lorax
+- Despicable Me
+- The Boss Baby
+- Scam 1992
+- The Playlist
+- Dirty Money
+- Black Monday
+- Halt and Catch Fire
+- Silicon Valley
+- The Office
+- Bad Banks
+- Mr Selfridge
+- The Gilded Age
+- Dallas
+- Yellowstone
 
 ### Tier 6: rare jackpots (2)
 
 - Greed — Greed 1924
 - Metropolis
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Film | Movie | Documentary | Money | Business | Wall Street film | Netflix | Hollywood — "Which film? The deep wants a title."
+- Million Dollar Baby — "A boxing film, despite the title. Which money film?"

@@ -11,7 +11,12 @@
     "The Cup",
     "Melb Cup",
     "The race that stops a nation",
-    "Lexus Melbourne Cup"
+    "Lexus Melbourne Cup",
+    "Cup Day",
+    "Melbourne Cup Day",
+    "Emirates Melbourne Cup",
+    "Flemington Cup",
+    "Melbourne Cup race"
    ],
    "tier": 1
   },
@@ -27,14 +32,18 @@
    "aliases": [
     "Aintree Grand National",
     "The National",
-    "Randox Grand National"
+    "Randox Grand National",
+    "Aintree",
+    "Aintree races"
    ],
    "tier": 1
   },
   {
    "answer": "Cox Plate",
    "aliases": [
-    "W. S. Cox Plate"
+    "W. S. Cox Plate",
+    "Moonee Valley Cox Plate",
+    "Cox Plate Day"
    ],
    "tier": 1
   },
@@ -191,7 +200,9 @@
    "answer": "VRC Oaks",
    "tier": 2,
    "aliases": [
-    "Oaks"
+    "Oaks",
+    "Oaks Day",
+    "Crown Oaks"
    ]
   },
   {
@@ -203,6 +214,9 @@
   },
   {
    "answer": "Queen Elizabeth Stakes",
+   "aliases": [
+    "Queen Elizabeth"
+   ],
    "tier": 2
   },
   {
@@ -226,7 +240,10 @@
   },
   {
    "answer": "Newmarket Handicap",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Newmarket"
+   ]
   },
   {
    "answer": "Moonee Valley Cup",
@@ -268,7 +285,8 @@
    "answer": "Birdsville Races",
    "tier": 2,
    "aliases": [
-    "Birdsville Cup"
+    "Birdsville Cup",
+    "Birdsville"
    ]
   },
   {
@@ -310,14 +328,16 @@
    "answer": "2000 Guineas",
    "tier": 3,
    "aliases": [
-    "Two Thousand Guineas"
+    "Two Thousand Guineas",
+    "Guineas"
    ]
   },
   {
    "answer": "1000 Guineas",
    "tier": 3,
    "aliases": [
-    "One Thousand Guineas"
+    "One Thousand Guineas",
+    "Caulfield 1000 Guineas"
    ]
   },
   {
@@ -349,11 +369,18 @@
   },
   {
    "answer": "Scottish Grand National",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Scottish National"
+   ]
   },
   {
    "answer": "Welsh Grand National",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Welsh National",
+    "Coral Welsh Grand National"
+   ]
   },
   {
    "answer": "Prix du Jockey Club",
@@ -371,10 +398,17 @@
   },
   {
    "answer": "Pegasus World Cup",
+   "aliases": [
+    "Pegasus"
+   ],
    "tier": 3
   },
   {
    "answer": "Santa Anita Handicap",
+   "aliases": [
+    "Santa Anita",
+    "Big Cap"
+   ],
    "tier": 3
   },
   {
@@ -385,7 +419,10 @@
    "answer": "Melbourne Cup Carnival",
    "aliases": [
     "Spring Carnival",
-    "Spring Racing Carnival"
+    "Spring Racing Carnival",
+    "Stakes Day",
+    "Flemington Carnival",
+    "Melbourne Spring Racing Carnival"
    ],
    "tier": 3,
    "lenient": [
@@ -434,6 +471,11 @@
   },
   {
    "answer": "Durban July",
+   "aliases": [
+    "Vodacom Durban July",
+    "Hollywoodbets Durban July",
+    "The July"
+   ],
    "tier": 3
   },
   {
@@ -454,6 +496,9 @@
   },
   {
    "answer": "Mongolia Derby",
+   "aliases": [
+    "Mongol Derby"
+   ],
    "tier": 4
   },
   {
@@ -489,7 +534,8 @@
    "answer": "Eclipse Stakes",
    "tier": 4,
    "aliases": [
-    "Coral-Eclipse"
+    "Coral-Eclipse",
+    "Eclipse"
    ]
   },
   {
@@ -598,7 +644,10 @@
   },
   {
    "answer": "Glorious Goodwood",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Goodwood"
+   ]
   },
   {
    "answer": "Royal Hunt Cup",
@@ -634,11 +683,20 @@
   },
   {
    "answer": "Galway Plate",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Galway Races",
+    "Galway Festival",
+    "Galway"
+   ]
   },
   {
    "answer": "Punchestown Gold Cup",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Punchestown",
+    "Punchestown Festival"
+   ]
   },
   {
    "answer": "Champion Chase",
@@ -672,13 +730,18 @@
   },
   {
    "answer": "Foxhunter Chase",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Fox Hunters",
+    "Foxhunters' Chase"
+   ]
   },
   {
    "answer": "Hennessy Gold Cup",
    "tier": 4,
    "aliases": [
-    "Ladbrokes Trophy"
+    "Ladbrokes Trophy",
+    "Hennessy"
    ]
   },
   {
@@ -729,7 +792,8 @@
    "answer": "Deutsches Derby",
    "tier": 4,
    "aliases": [
-    "German Derby"
+    "German Derby",
+    "Hamburg Derby"
    ]
   },
   {
@@ -1086,7 +1150,9 @@
    "tier": 4,
    "aliases": [
     "Grand Annual",
-    "Warrnambool Grand Annual"
+    "Warrnambool Grand Annual",
+    "Warrnambool",
+    "Warrnambool Carnival"
    ]
   },
   {
@@ -1273,6 +1339,431 @@
   {
    "answer": "Shergar Cup",
    "tier": 4
+  },
+  {
+   "answer": "The Big Dance",
+   "tier": 4
+  },
+  {
+   "answer": "King Charles III Stakes",
+   "aliases": [
+    "King Charles III",
+    "King Charles Stakes"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Gong",
+   "aliases": [
+    "Kembla Grange Gong",
+    "The Kembla Gong"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sydney Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "William Reid Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Devonport Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Tasmanian Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Carbine Club Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Bart Cummings Handicap",
+   "tier": 4,
+   "aliases": [
+    "The Bart Cummings"
+   ]
+  },
+  {
+   "answer": "Bong Bong Picnic Races",
+   "aliases": [
+    "Bong Bong",
+    "Picnic races"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A day of country races, not one race. The deep packs a hamper and counts it."
+    }
+   ]
+  },
+  {
+   "answer": "British Champions Day",
+   "aliases": [
+    "Champions Day",
+    "QIPCO British Champions Day"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A day of big races at Ascot, not one race. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Grand Sefton",
+   "tier": 4
+  },
+  {
+   "answer": "Midlands Grand National",
+   "tier": 4
+  },
+  {
+   "answer": "Eider Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Imperial Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Greatwood Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Betfair Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Charlie Hall Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Paddy Power Gold Cup",
+   "tier": 4,
+   "aliases": [
+    "Mackeson Gold Cup",
+    "Mackeson"
+   ]
+  },
+  {
+   "answer": "Whitbread Gold Cup",
+   "tier": 4,
+   "aliases": [
+    "bet365 Gold Cup"
+   ]
+  },
+  {
+   "answer": "Champion Bumper",
+   "tier": 4
+  },
+  {
+   "answer": "National Hunt Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Kim Muir",
+   "tier": 4
+  },
+  {
+   "answer": "Cross Country Chase",
+   "tier": 4
+  },
+  {
+   "answer": "Coral Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Pertemps Final",
+   "tier": 4
+  },
+  {
+   "answer": "County Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Bartlett",
+   "tier": 4
+  },
+  {
+   "answer": "Turners Novices' Chase",
+   "tier": 4,
+   "aliases": [
+    "Turners"
+   ]
+  },
+  {
+   "answer": "Mares' Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Ballymore Novices' Hurdle",
+   "tier": 4
+  },
+  {
+   "answer": "Fred Winter",
+   "tier": 4
+  },
+  {
+   "answer": "Martin Pipe",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Ganay",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Vermeille",
+   "tier": 4
+  },
+  {
+   "answer": "Prix de l'Opéra",
+   "tier": 4
+  },
+  {
+   "answer": "Prix du Cadran",
+   "tier": 4
+  },
+  {
+   "answer": "Prix de la Forêt",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Royal-Oak",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Prix de Saint-Cloud",
+   "tier": 4
+  },
+  {
+   "answer": "Prix d'Ispahan",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Rothschild",
+   "tier": 4
+  },
+  {
+   "answer": "Prix Maurice de Gheest",
+   "tier": 4
+  },
+  {
+   "answer": "Prix du Moulin",
+   "tier": 4
+  },
+  {
+   "answer": "Louisiana Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Risen Star Stakes",
+   "tier": 4,
+   "aliases": [
+    "Risen Star"
+   ]
+  },
+  {
+   "answer": "Rebel Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Fountain of Youth Stakes",
+   "tier": 4,
+   "aliases": [
+    "Fountain of Youth"
+   ]
+  },
+  {
+   "answer": "Holy Bull Stakes",
+   "tier": 4,
+   "aliases": [
+    "Holy Bull"
+   ]
+  },
+  {
+   "answer": "Hopeful Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Champagne Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Spinaway Stakes",
+   "tier": 4,
+   "aliases": [
+    "Spinaway"
+   ]
+  },
+  {
+   "answer": "Alabama Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Acorn Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Coaching Club American Oaks",
+   "tier": 4
+  },
+  {
+   "answer": "Metropolitan Handicap",
+   "tier": 4,
+   "aliases": [
+    "Met Mile"
+   ]
+  },
+  {
+   "answer": "Suburban Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "Brooklyn Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "Del Mar Futurity",
+   "tier": 4
+  },
+  {
+   "answer": "Clark Handicap",
+   "tier": 4
+  },
+  {
+   "answer": "Stephen Foster Handicap",
+   "tier": 4,
+   "aliases": [
+    "Stephen Foster"
+   ]
+  },
+  {
+   "answer": "Cigar Mile",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders' Cup Turf",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders' Cup Mile",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders' Cup Sprint",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders' Cup Distaff",
+   "tier": 4
+  },
+  {
+   "answer": "Breeders' Cup Juvenile",
+   "tier": 4
+  },
+  {
+   "answer": "Virginia Gold Cup",
+   "tier": 4
+  },
+  {
+   "answer": "Iroquois Steeplechase",
+   "tier": 4
+  },
+  {
+   "answer": "Cane Pace",
+   "tier": 4
+  },
+  {
+   "answer": "Messenger Stakes",
+   "tier": 4
+  },
+  {
+   "answer": "Yonkers Trot",
+   "tier": 4
+  },
+  {
+   "answer": "All American Futurity",
+   "tier": 4
+  },
+  {
+   "answer": "J&B Met",
+   "tier": 4,
+   "aliases": [
+    "Cape Town Met",
+    "Sun Met"
+   ]
+  },
+  {
+   "answer": "Kenya Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Premio Brasil",
+   "tier": 4
+  },
+  {
+   "answer": "Gran Premio José Pedro Ramírez",
+   "tier": 4,
+   "aliases": [
+    "Gran Premio Internacional José Pedro Ramírez"
+   ]
+  },
+  {
+   "answer": "Swedish Derby",
+   "tier": 4
+  },
+  {
+   "answer": "Norsk Derby",
+   "tier": 4,
+   "aliases": [
+    "Norwegian Derby"
+   ]
+  },
+  {
+   "answer": "White Turf",
+   "aliases": [
+    "St Moritz White Turf"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Horses racing on a frozen Swiss lake. A meeting, not one race, but the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Laytown Races",
+   "aliases": [
+    "Laytown"
+   ],
+   "tier": 6,
+   "lore": "Run on the strand at Laytown, Ireland, since 1868, when the tide allows. The only beach races in Europe under the official rules."
+  },
+  {
+   "answer": "Tevis Cup",
+   "tier": 6,
+   "lore": "A 100-mile ride across California's Sierra Nevada in a single day, run since 1955. Every rider who finishes in time wins a silver buckle."
+  },
+  {
+   "answer": "Dublin Racing Festival",
+   "tier": 4
+  },
+  {
+   "answer": "Boxing Day races",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Kempton's King George VI Chase is the big one. The deep counts the day out."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1291,7 +1782,37 @@
     "Randwick",
     "Rosehill",
     "Caulfield racecourse",
-    "Moonee Valley"
+    "Moonee Valley",
+    "Leopardstown",
+    "Kempton",
+    "Kempton Park",
+    "Longchamp",
+    "ParisLongchamp",
+    "Churchill Downs",
+    "Pimlico",
+    "Saratoga",
+    "Sha Tin",
+    "Happy Valley",
+    "Meydan",
+    "Curragh",
+    "Sandown",
+    "Sandown Park",
+    "Haydock",
+    "Haydock Park",
+    "Newbury",
+    "Ripon",
+    "Musselburgh",
+    "Ellerslie",
+    "Trentham",
+    "Riccarton",
+    "Eagle Farm",
+    "Morphettville",
+    "Belmont Park",
+    "Deauville",
+    "Chantilly",
+    "Keeneland",
+    "Del Mar",
+    "Tokyo Racecourse"
    ],
    "reason": "A racecourse or the sport, not a race. Which race?"
   },
@@ -1304,9 +1825,92 @@
     "Red Rum",
     "Secretariat",
     "Seabiscuit",
-    "Frankel"
+    "Frankel",
+    "Kingston Town",
+    "Might and Power",
+    "Sunline",
+    "Lonhro",
+    "Northerly",
+    "So You Think",
+    "Verry Elleegant",
+    "Nature Strip",
+    "Desert Orchid",
+    "Kauto Star",
+    "Denman",
+    "Best Mate",
+    "Golden Miller",
+    "Nijinsky",
+    "Sea the Stars",
+    "Enable",
+    "Dancing Brave",
+    "Mill Reef",
+    "Brigadier Gerard",
+    "Galileo",
+    "Northern Dancer",
+    "Man o' War",
+    "American Pharoah",
+    "Justify",
+    "War Admiral",
+    "Citation",
+    "Affirmed",
+    "Seattle Slew",
+    "Zenyatta",
+    "Flightline",
+    "Barbaro",
+    "Carbine",
+    "Bernborough",
+    "Tulloch",
+    "Rain Lover",
+    "Think Big",
+    "Gunsynd",
+    "Octagonal",
+    "Saintly",
+    "Efficient",
+    "Fiorente",
+    "Almandin",
+    "Rekindling",
+    "Cross Counter",
+    "Vow and Declare",
+    "Twilight Payment",
+    "Gold Trip",
+    "Without a Fight",
+    "Anamoe",
+    "Golden Sixty",
+    "Romantic Warrior",
+    "Equinox",
+    "Deep Impact",
+    "Almond Eye",
+    "Tiger Roll"
    ],
    "reason": "A famous horse, not a race. Which race did it win?"
+  },
+  {
+   "answer": "Rachael Blackmore",
+   "aliases": [
+    "Frankie Dettori",
+    "Gai Waterhouse",
+    "Chris Waller",
+    "Damien Oliver",
+    "James McDonald",
+    "Kerrin McEvoy",
+    "Michelle Payne",
+    "Lester Piggott",
+    "Tony McCoy",
+    "AP McCoy",
+    "Ruby Walsh",
+    "Willie Shoemaker",
+    "Hugh Bowman",
+    "Tommy Smith"
+   ],
+   "reason": "A jockey or a trainer, not a race. Which race did they win?"
+  },
+  {
+   "answer": "Camel Cup",
+   "aliases": [
+    "Camel race",
+    "Camel races"
+   ],
+   "reason": "Camels, not horses. The deep checked the humps."
   }
  ],
  "section": "Money in culture"

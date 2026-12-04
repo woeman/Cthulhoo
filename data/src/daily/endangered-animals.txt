@@ -4,23 +4,23 @@ category: nature
 flavor: Creatures on the edge, counted one by one. The deep has taken many already; it would rather not take more.
 rules: Any animal listed as threatened, endangered or critically endangered, worldwide or in Australia, by its common name.
 ---
-1 Tiger | Tigers | Bengal tiger | Sumatran tiger | Amur tiger | Siberian tiger | Malayan tiger | Indochinese tiger | South China tiger | Tigre
+1 Tiger | Tigers | Bengal tiger | Sumatran tiger | Amur tiger | Siberian tiger | Malayan tiger | Indochinese tiger | South China tiger | Tigre | Sunda tiger
 1 Giant panda | Panda | Panda bear
 1 Orangutan | Orangutans | Bornean orangutan | Sumatran orangutan | Orangutang
-1 Rhino | Rhinoceros | Black rhino | White rhino | Javan rhino | Sumatran rhino | Northern white rhino | Indian rhino | Greater one-horned rhinoceros | Rhinocerous
-1 Elephant | African elephant | Asian elephant | Elephants | African forest elephant | Forest elephant | Bornean elephant | Indian elephant
-1 Koala | Koalas
+1 Rhino | Rhinoceros | Black rhino | White rhino | Javan rhino | Sumatran rhino | Northern white rhino | Indian rhino | Greater one-horned rhinoceros | Rhinocerous | Black rhinoceros | White rhinoceros | Javan rhinoceros | Sumatran rhinoceros | Rhinoceroses
+1 Elephant | African elephant | Asian elephant | Elephants | African forest elephant | Forest elephant | Bornean elephant | Indian elephant | Sri Lankan elephant
+1 Koala | Koalas | Koala bear | Koala bears
 2 Gorilla | Mountain gorilla | Western gorilla | Eastern gorilla | Western lowland gorilla | Eastern lowland gorilla | Cross River gorilla | Silverback
 2 Snow leopard
 2 Polar bear
-2 Blue whale
+2 Blue whale | Pygmy blue whale
 2 Sea turtle | Hawksbill turtle | Green turtle | Leatherback | Loggerhead | Turtle | Green sea turtle | Hawksbill | Leatherback turtle | Loggerhead turtle | Kemp's ridley | Olive ridley | Flatback turtle
-2 Chimpanzee | Chimp | Bonobo | Pygmy chimpanzee
+2 Chimpanzee | Chimp | Bonobo | Pygmy chimpanzee | Western chimpanzee
 2 Red panda
-2 Pangolin | Pangolins | Chinese pangolin | Scaly anteater
+2 Pangolin | Pangolins | Chinese pangolin | Scaly anteater | Ground pangolin | Tree pangolin | Indian pangolin | Philippine pangolin | Giant pangolin
 2 Vaquita
 2 Amur leopard | Leopard | Far Eastern leopard | Arabian leopard
-2 Cheetah
+2 Cheetah | Saharan cheetah | Northwest African cheetah
 2 Tasmanian devil
 2 Bilby | Greater bilby
 2 Cassowary
@@ -32,23 +32,23 @@ rules: Any animal listed as threatened, endangered or critically endangered, wor
 2 Sumatran elephant
 2 Red wolf | Ethiopian wolf
 2 African wild dog | Painted dog | Hunting dog | Painted wolf | Cape hunting dog | Wild dog
-2 Lion
+2 Lion | West African lion
 2 Grevy's zebra
 2 Okapi
-2 Bactrian camel | Wild camel
+2 Bactrian camel | Wild camel | Wild Bactrian camel
 2 Saola
 2 Gharial
 3 Philippine eagle
 3 Whooping crane
 3 California condor | Condor
 3 Kiwi
-3 Hector's dolphin | Maui dolphin
+3 Hector's dolphin | Maui dolphin | Maui's dolphin
 3 North Atlantic right whale | Right whale | Southern right whale
 3 Sei whale | Fin whale
 3 Dugong
-3 Manatee
+3 Manatee | Florida manatee | West Indian manatee | Amazonian manatee
 3 Hawaiian monk seal | Mediterranean monk seal | Monk seal
-3 Great white shark | Whale shark | Hammerhead | Scalloped hammerhead | Hammerhead shark | Great hammerhead
+3 Great white shark | Whale shark | Hammerhead | Scalloped hammerhead | Hammerhead shark | Great hammerhead | Great white
 3 Coral | Staghorn coral | Elkhorn coral
 3~ Platypus :: Listed as near threatened, and endangered in South Australia. The deep counts it.
 3 Spotted-tailed quoll | Northern quoll | Quoll
@@ -66,14 +66,14 @@ rules: Any animal listed as threatened, endangered or critically endangered, wor
 3 Mahogany glider
 3 Black-flanked rock-wallaby | Yellow-footed rock-wallaby | Rock wallaby
 3 Malleefowl
-3 Carnaby's cockatoo
+3 Carnaby's cockatoo | Carnaby's black cockatoo
 3 Eastern bristlebird
 3 Plains-wanderer
-3 Spotted handfish | Handfish | Red handfish
+3 Spotted handfish | Handfish | Red handfish | Ziebell's handfish
 3 Murray cod
 3 Golden lion tamarin
 3 Hyacinth macaw | Spix's macaw
-3 Iberian lynx
+3 Iberian lynx | Lynx
 3 European mink
 3 Hirola
 3 Addax
@@ -89,7 +89,66 @@ rules: Any animal listed as threatened, endangered or critically endangered, wor
 3 Sunda pangolin
 3 Asiatic lion
 6 Lord Howe Island stick insect | Tree lobster :: Thought extinct after rats reached Lord Howe in 1918, a few were found in 2001 on Ball's Pyramid, a sea stack, living under one bush.
-x Dodo | Thylacine | Tasmanian tiger | Woolly mammoth | Mammoth | Passenger pigeon | Dinosaur | Quagga :: Not endangered any more: it is gone for good.
+x Dodo | Thylacine | Tasmanian tiger | Woolly mammoth | Mammoth | Passenger pigeon | Dinosaur | Quagga | Golden toad | Gastric-brooding frog | Steller's sea cow | Great auk | Caribbean monk seal | Sea mink | Western black rhino | Bramble Cay melomys | Christmas Island pipistrelle | Pinta Island tortoise | Lonesome George :: Not endangered any more: it is gone for good.
 x Animal | Endangered | Extinct | Species | Wildlife :: Which animal? The deep wants a name.
 # Widened 29 Nov 2026
-4+ Lemur / Ring-tailed lemur | Aye-aye | Indri | Sifaka / Silky sifaka | Cotton-top tamarin | Snub-nosed monkey / Golden snub-nosed monkey | Tonkin snub-nosed monkey | Siamang | Gibbon / Hainan gibbon / Lar gibbon | Slow loris | Tarsier | Drill | Mandrill | Barbary macaque | Celebes crested macaque / Crested black macaque | Muriqui | Spider monkey | Howler monkey | Galápagos tortoise / Galapagos tortoise | Radiated tortoise | Ploughshare tortoise | Komodo dragon | Chinese alligator | Philippine crocodile | Cuban crocodile | Orinoco crocodile | Siamese crocodile | Tuatara | Olm | Hellbender | Golden mantella | Panamanian golden frog | Baiji / Yangtze river dolphin | Irrawaddy dolphin | Ganges river dolphin | Amazon river dolphin / Boto / Pink river dolphin | Sperm whale | Steller sea lion | Australian sea lion | Galápagos penguin / Galapagos penguin | African penguin | Yellow-eyed penguin / Hoiho | Emperor penguin | Takahē / Takahe | Kea | Kākā / Kaka | Kiwi bird / North Island brown kiwi / Rowi / Little spotted kiwi | Black robin | Black stilt / Kakī | Mauritius kestrel | Pink pigeon | Lear's macaw | Great green macaw | Kākāriki / Orange-fronted parakeet | Bali myna / Bali starling | Javan hawk-eagle | Harpy eagle | Steller's sea eagle | Spoon-billed sandpiper | Christmas Island frigatebird | Albatross / Wandering albatross / Amsterdam albatross | Shoebill | Northern bald ibis / Bald ibis | Crested ibis | Red-crowned crane | Siberian crane | Kagu | Helmeted hornbill | Great Indian bustard | Bengal florican | Vulture / White-backed vulture / Hooded vulture / Rüppell's vulture | Andean condor | Saiga / Saiga antelope | Scimitar oryx / Scimitar-horned oryx | Arabian oryx | Dama gazelle | Mountain bongo / Bongo | Tamaraw | Anoa | Banteng | Gaur | Wild water buffalo | Przewalski's horse / Przewalski horse / Takhi | Mountain zebra | Wild ass / African wild ass / Somali wild ass | Hippopotamus / Hippo | Giraffe / Reticulated giraffe | Mountain tapir / Malayan tapir / Tapir | Sun bear | Sloth bear | Asiatic black bear / Moon bear | Spectacled bear / Andean bear | Clouded leopard | Fishing cat | Flat-headed cat | Asiatic cheetah | Dhole | Darwin's fox | Island fox | Sea otter | Giant otter | Fossa | Hispaniolan solenodon / Solenodon | Golden-rumped elephant shrew | Riverine rabbit | Volcano rabbit | Pygmy rabbit | Kangaroo rat | Vancouver Island marmot | Bumblebee bat / Kitti's hog-nosed bat | Flying fox / Spectacled flying fox / Grey-headed flying fox | Ghost bat | Southern bent-wing bat | Christmas Island flying fox | Woylie / Brush-tailed bettong | Northern bettong | Burrowing bettong / Boodie | Western quoll / Chuditch | Eastern quoll | Greater glider | Western ringtail possum | Long-footed potoroo | Quokka | Golden bandicoot | Eastern barred bandicoot | Western barred bandicoot | Dibbler | Julia Creek dunnart | Kangaroo Island dunnart | Sandhill dunnart | Brush-tailed rock-wallaby | Proserpine rock-wallaby | Banded hare-wallaby / Mala | Rufous hare-wallaby | Tree kangaroo / Lumholtz's tree-kangaroo / Bennett's tree-kangaroo / Goodfellow's tree-kangaroo | Christmas Island shrew | Smoky mouse | Pookila / New Holland mouse | Heath mouse | Golden-shouldered parrot | Western ground parrot | Princess parrot | Glossy black cockatoo | Red-tailed black cockatoo | Baudin's cockatoo | Gang-gang cockatoo | Superb parrot | Southern cassowary | Helmeted honeyeater | Eungella honeyeater | Painted honeyeater | Black-throated finch | Star finch | Hooded plover | Eastern curlew / Far eastern curlew | Australasian bittern | Red goshawk | Mallee emu-wren | Western bristlebird | Noisy scrub-bird | Coxen's fig parrot | Lord Howe woodhen | Norfolk Island green parrot | Christmas Island hawk-owl | Abbott's booby | Grey-headed albatross | Trout cod | Macquarie perch | Australian lungfish / Queensland lungfish | Speartooth shark | Sawfish / Largetooth sawfish / Green sawfish | Manta ray / Giant manta ray | Angel shark | Shortfin mako / Mako shark | Oceanic whitetip shark / Whitetip shark | Basking shark | Bluefin tuna / Southern bluefin tuna / Atlantic bluefin tuna | European eel | Sturgeon / Beluga sturgeon / Chinese sturgeon / Lake sturgeon | Paddlefish | Mekong giant catfish | Humphead wrasse / Napoleon wrasse | Seahorse | Totoaba | Devils Hole pupfish / Pupfish | Coelacanth | Gooty sapphire tarantula | Monarch butterfly | Rusty patched bumblebee | Queen Alexandra's birdwing | Richmond birdwing | Bogong moth | Giant Gippsland earthworm | Blue-throated macaw | Grauer's gorilla | Tibetan antelope / Chiru | Javan leopard | Sri Lankan leopard | Persian leopard | Hedgehog | Puffin / Atlantic puffin | Turtle dove | Grey parrot / African grey parrot | Lesser prairie chicken | Greater sage-grouse | Florida panther | Grizzly bear | Gopher tortoise | Desert tortoise | Bog turtle | Pallid sturgeon | Hawaiian crow / ʻAlalā | Nene / Hawaiian goose | Kiwikiu | Puaiohi
+4+ Lemur / Ring-tailed lemur / Ruffed lemur / Black-and-white ruffed lemur / Red ruffed lemur / Mouse lemur / Golden bamboo lemur / Greater bamboo lemur / Bamboo lemur | Aye-aye | Indri | Sifaka / Silky sifaka | Cotton-top tamarin | Snub-nosed monkey / Golden snub-nosed monkey | Tonkin snub-nosed monkey | Siamang | Gibbon / Hainan gibbon / Lar gibbon / Hoolock gibbon / Black crested gibbon / Cao-vit gibbon | Slow loris / Javan slow loris / Pygmy slow loris | Tarsier | Drill | Mandrill | Barbary macaque | Celebes crested macaque / Crested black macaque | Muriqui | Spider monkey / Brown spider monkey | Howler monkey | Galápagos tortoise / Galapagos tortoise | Radiated tortoise | Ploughshare tortoise / Angonoka | Komodo dragon | Chinese alligator | Philippine crocodile | Cuban crocodile | Orinoco crocodile | Siamese crocodile | Tuatara | Olm | Hellbender | Golden mantella | Panamanian golden frog | Baiji / Yangtze river dolphin | Irrawaddy dolphin / Snubfin dolphin / Australian snubfin dolphin | Ganges river dolphin | Amazon river dolphin / Boto / Pink river dolphin | Sperm whale | Steller sea lion | Australian sea lion | Galápagos penguin / Galapagos penguin | African penguin | Yellow-eyed penguin / Hoiho | Emperor penguin | Takahē / Takahe | Kea | Kākā / Kaka | Kiwi bird / North Island brown kiwi / Rowi / Little spotted kiwi | Black robin | Black stilt / Kakī | Mauritius kestrel | Pink pigeon | Lear's macaw | Great green macaw | Kākāriki / Orange-fronted parakeet | Bali myna / Bali starling | Javan hawk-eagle | Harpy eagle | Steller's sea eagle | Spoon-billed sandpiper | Christmas Island frigatebird | Albatross / Wandering albatross / Amsterdam albatross | Shoebill | Northern bald ibis / Bald ibis | Crested ibis | Red-crowned crane | Siberian crane | Kagu | Helmeted hornbill | Great Indian bustard | Bengal florican | Vulture / White-backed vulture / Hooded vulture / Rüppell's vulture / Egyptian vulture / Indian vulture / Cape vulture / Lappet-faced vulture | Andean condor | Saiga / Saiga antelope | Scimitar oryx / Scimitar-horned oryx | Arabian oryx | Dama gazelle / Mhorr gazelle | Mountain bongo / Bongo | Tamaraw | Anoa | Banteng | Gaur | Wild water buffalo | Przewalski's horse / Przewalski horse / Takhi | Mountain zebra | Wild ass / African wild ass / Somali wild ass | Hippopotamus / Hippo | Giraffe / Reticulated giraffe | Mountain tapir / Malayan tapir / Tapir | Sun bear | Sloth bear | Asiatic black bear / Moon bear | Spectacled bear / Andean bear | Clouded leopard / Sunda clouded leopard | Fishing cat | Flat-headed cat | Asiatic cheetah | Dhole | Darwin's fox | Island fox | Sea otter | Giant otter | Fossa | Hispaniolan solenodon / Solenodon | Golden-rumped elephant shrew | Riverine rabbit | Volcano rabbit | Pygmy rabbit | Kangaroo rat / Giant kangaroo rat | Vancouver Island marmot | Bumblebee bat / Kitti's hog-nosed bat | Flying fox / Spectacled flying fox / Grey-headed flying fox | Ghost bat | Southern bent-wing bat | Christmas Island flying fox | Woylie / Brush-tailed bettong | Northern bettong | Burrowing bettong / Boodie | Western quoll / Chuditch | Eastern quoll | Greater glider | Western ringtail possum | Long-footed potoroo | Quokka | Golden bandicoot | Eastern barred bandicoot | Western barred bandicoot | Dibbler | Julia Creek dunnart | Kangaroo Island dunnart | Sandhill dunnart | Brush-tailed rock-wallaby | Proserpine rock-wallaby | Banded hare-wallaby / Mala | Rufous hare-wallaby | Tree kangaroo / Lumholtz's tree-kangaroo / Bennett's tree-kangaroo / Goodfellow's tree-kangaroo | Christmas Island shrew | Smoky mouse | Pookila / New Holland mouse | Heath mouse | Golden-shouldered parrot | Western ground parrot / Ground parrot | Princess parrot | Glossy black cockatoo | Red-tailed black cockatoo | Baudin's cockatoo | Gang-gang cockatoo / Gang gang | Superb parrot | Southern cassowary | Helmeted honeyeater | Eungella honeyeater | Painted honeyeater | Black-throated finch | Star finch | Hooded plover | Eastern curlew / Far eastern curlew | Australasian bittern | Red goshawk | Mallee emu-wren | Western bristlebird | Noisy scrub-bird | Coxen's fig parrot | Lord Howe woodhen | Norfolk Island green parrot | Christmas Island hawk-owl | Abbott's booby | Grey-headed albatross | Trout cod | Macquarie perch | Australian lungfish / Queensland lungfish | Speartooth shark | Sawfish / Largetooth sawfish / Green sawfish / Smalltooth sawfish | Manta ray / Giant manta ray | Angel shark | Shortfin mako / Mako shark | Oceanic whitetip shark / Whitetip shark | Basking shark | Bluefin tuna / Southern bluefin tuna / Atlantic bluefin tuna | European eel | Sturgeon / Beluga sturgeon / Chinese sturgeon / Lake sturgeon / Gulf sturgeon | Paddlefish | Mekong giant catfish | Humphead wrasse / Napoleon wrasse / Napoleon fish | Seahorse | Totoaba | Devils Hole pupfish / Pupfish | Coelacanth | Gooty sapphire tarantula / Peacock tarantula | Monarch butterfly / Monarch | Rusty patched bumblebee | Queen Alexandra's birdwing / Birdwing butterfly / Birdwing | Richmond birdwing | Bogong moth | Giant Gippsland earthworm | Blue-throated macaw | Grauer's gorilla | Tibetan antelope / Chiru | Javan leopard | Sri Lankan leopard | Persian leopard | Hedgehog | Puffin / Atlantic puffin | Turtle dove | Grey parrot / African grey parrot | Lesser prairie chicken | Greater sage-grouse | Florida panther | Grizzly bear / Grizzly | Gopher tortoise | Desert tortoise | Bog turtle | Pallid sturgeon | Hawaiian crow / ʻAlalā | Nene / Hawaiian goose | Kiwikiu | Puaiohi
+# Widened 4 Dec 2026 (N34)
+2+~ Whale / Whales / Bowhead whale / Narwhal / Minke whale | Shark / Sharks / Tiger shark | Dolphin / Dolphins | Penguin / Penguins | Tortoise / Tortoises | Sea lion / Sea lions | Otter / Otters :: Which one? Plenty of them are in trouble, so the deep counts it.
+2+~ Frog / Frogs | Bee / Bees / Honey bee | Bumblebee | Bat / Bats | Eagle / Eagles / Golden eagle | Crocodile / Crocodiles | Alligator | Parrot / Parrots | Salamander | Zebra / Zebras :: Not every one, but enough are endangered that the deep counts it.
+3+~ Bandicoot / Bandicoots | Wombat / Wombats | Wallaby / Wallabies | Possum / Possums :: Not every kind, but some are close to gone. The deep counts it.
+3~ Orca | Killer whale | Southern resident orca | Southern resident killer whale :: Its Southern Resident pods off Seattle are listed as endangered. The deep counts it, from a respectful distance.
+3~ Beluga | Beluga whale :: The Cook Inlet belugas of Alaska are critically endangered. The deep counts it.
+3~ Humpback whale | Humpback :: Endangered until the end of whaling let it bounce back. The deep counts it, and sings along.
+3~ Grey whale | Gray whale | Western grey whale | Western gray whale :: Its western Pacific population is endangered. The deep counts it.
+4 Rice's whale | Gulf of Mexico whale
+3~ Wolf | Wolves | Grey wolf | Gray wolf | Iberian wolf :: The grey wolf is safe enough, but the red and Ethiopian wolves are not. The deep counts it.
+3~ Jaguar | Jaguars :: Near threatened, and gone from much of its old range. The deep counts it.
+3~ Wolverine :: Listed as threatened in the lower 48 United States since 2023. The deep counts it.
+3 Walrus | Walruses
+3~ Bison | European bison | Wisent | American bison | Buffalo :: Near threatened now, after coming back from a few hundred animals. The deep counts it.
+3 Caribou | Reindeer | Woodland caribou | Mountain caribou
+3 Chinchilla | Chinchillas | Short-tailed chinchilla | Long-tailed chinchilla
+4~ European rabbit | Rabbit | Rabbits :: Endangered in its native Spain and Portugal. Australia would happily send some back.
+4~ Red squirrel :: Endangered in Britain, where the grey squirrel pushed it out. The deep counts it.
+4~ Scottish wildcat | Wildcat :: Down to a few hundred in the Highlands, if any are still pure. The deep counts it.
+4+~ Water vole | Hazel dormouse / Dormouse :: Endangered in Britain if not the world. The deep counts it.
+4+ Gobi bear | Marsican bear / Marsican brown bear | Bornean bay cat / Bay cat | Andean cat / Andean mountain cat | Black-footed cat | Kouprey | Walia ibex / Ethiopian ibex | Nubian ibex | Dorcas gazelle | Slender-horned gazelle / Rhim gazelle | Cuvier's gazelle | Golden monkey | Red colobus / Zanzibar red colobus | Lion-tailed macaque | Pig-tailed macaque | Woolly monkey / Yellow-tailed woolly monkey | Uakari / Bald uakari | Pied tamarin
+4 Giant sable antelope | Giant sable | Palanca
+4~ Sable antelope :: Least concern as a species, but its giant Angolan form is critically endangered. The deep counts it.
+4~ Yak | Wild yak :: The wild yak is vulnerable. The tame ones are doing fine. The deep counts it.
+4+ Great hornbill / Hornbill / Rhinoceros hornbill | Military macaw | Red-fronted macaw | Hihi / Stitchbird | Chatham Island taiko / Taiko / Magenta petrel | Bermuda petrel / Cahow | Black-capped petrel | Forest owlet | Snowy owl | Echo parakeet / Mauritius parakeet | Tooth-billed pigeon / Manumea | Akikiki | Palila | Hawaiian honeycreeper | Javan green magpie | Sumatran laughingthrush | Straw-headed bulbul | Sociable lapwing | Oriental stork | Saker falcon | Steppe eagle | Madagascar fish eagle | Regent parrot | Fairy tern / Australian fairy tern | Rufous scrub-bird
+4~ Macaw | Macaws | Scarlet macaw :: Not every macaw, but most are in trouble and a few are nearly gone. The deep counts it.
+3~ Bald eagle :: Endangered in the lower 48 states until a ban on DDT let it bounce back. The deep counts it.
+3~ Wedge-tailed eagle | Tasmanian wedge-tailed eagle | Wedgie :: Endangered in Tasmania, where only a few hundred pairs nest. The deep counts it.
+3~ Black cockatoo | Black cockatoos :: Three of the West Australian kinds are endangered. The deep counts it.
+4+~ Bush stone-curlew / Bush thick-knee | Little tern | Brolga | Jabiru / Black-necked stork :: Endangered in parts of Australia if not the whole country. The deep counts it.
+3 Green and golden bell frog | Golden bell frog
+4+ Baw Baw frog | Spotted tree frog | Mountain chicken / Mountain chicken frog | Lake Titicaca water frog / Titicaca frog / Titicaca water frog | Kihansi spray toad | Wyoming toad | Purple frog | Hula painted frog
+4~ Ivory-billed woodpecker :: Last seen for sure in 1944, though some swear it still hangs on in the swamps. The deep counts it.
+4+ Mary River turtle | Bellinger River turtle | Pig-nosed turtle | Burmese star tortoise | Spider tortoise | Egyptian tortoise | Yangtze giant softshell turtle / Swinhoe's softshell turtle | Golden coin turtle | Painted terrapin | River terrapin / Batagur | False gharial / Tomistoma | Blue iguana / Grand Cayman blue iguana | Fiji crested iguana | Marine iguana | Pygmy blue-tongue lizard | Grassland earless dragon | Antiguan racer | Lister's gecko | King cobra
+4+ Atlantic cod / Cod | Australian grayling | Red-finned blue-eye | Northern river shark | Wedgefish / Guitarfish / Bowmouth guitarfish | Devil ray / Mobula | Japanese eel / American eel / Eel / Eels | Huchen / Danube salmon | Asian arowana / Dragon fish | Giant barb | Mahseer / Golden mahseer | Banggai cardinalfish | Giant freshwater stingray
+4~ Orange roughy :: Fished nearly out in the 1990s, and now listed as conservation dependent. The deep counts it.
+4+ Franklin's bumblebee | Giant weta / Weta / Wetapunga | Giant clam | Fan mussel / Noble pen shell | Freshwater pearl mussel | Horseshoe crab / Tri-spine horseshoe crab | Abalone / White abalone / Black abalone | Partula snail | Hawaiian tree snail / Achatinella | Karner blue butterfly / Karner blue | Miami blue
+3~ Great Barrier Reef | Coral reef | Coral reefs :: A home more than an animal, but its corals are animals and many are in trouble. The deep counts it.
+4+ Giant armadillo | Marine otter | Hairy-nosed otter | Asian small-clawed otter / Small-clawed otter | Marbled polecat | Key deer | Utah prairie dog | Mexican prairie dog | Hutia | Salt marsh harvest mouse | Amami rabbit | Sumatran striped rabbit | Hispid hare | Indiana bat | Gray bat / Grey bat | Mariana fruit bat | Rodrigues flying fox | Livingstone's fruit bat | Indus river dolphin | Tucuxi | Humpback dolphin / Australian humpback dolphin / Atlantic humpback dolphin | Taiwanese white dolphin | Burrunan dolphin | New Zealand sea lion / Hooker's sea lion | Galápagos sea lion | Galápagos fur seal | Guadalupe fur seal
+4~ Harbour porpoise | Harbor porpoise :: Critically endangered in the Baltic, where only a few hundred are left. The deep counts it.
+x Kangaroo | Kangaroos | Eastern grey kangaroo :: Plentiful, not endangered. Tree kangaroos are another story.
+x Emu :: Common across the mainland, though two island kinds are long gone.
+3+ Rockhopper penguin / Rockhopper / Southern rockhopper penguin / Northern rockhopper penguin | Macaroni penguin | Humboldt penguin
+4+ Erect-crested penguin | Japanese giant salamander | Sierra Nevada bighorn sheep
+3+~ Marbled cat | Rusty-spotted cat | Markhor | Mohua / Yellowhead | Gila monster | Maned wolf | Albert's lyrebird | Lyrebird :: Near threatened, one step short of the list. The deep counts it.
+4~ Echidna | Echidnas :: Common in Australia, but its long-beaked cousins in New Guinea are critically endangered. The deep counts it.
+4~ Fruit bat | Fruit bats | Flying foxes :: Several flying foxes are threatened, the spectacled flying fox among them. The deep counts it.
+4~ Butterfly | Butterflies :: Many are threatened, the monarch among them. The deep counts it.
+4~ Stingray | Stingrays :: Many rays are threatened. The deep counts it.
+4~ Rattlesnake | Rattlesnakes :: Several are threatened, the Aruba Island rattlesnake among them. The deep counts it.
+4~ Fur seal | Fur seals :: Hunted nearly to nothing once, and the Galápagos fur seal is endangered still. The deep counts it.
+4~ Canada lynx :: Listed as threatened in the United States, though plentiful in Canada. The deep counts it.
+4~ Ocelot :: Endangered in the United States, though common further south. The deep counts it.
+4~ Puma | Cougar | Mountain lion :: Common across the Americas, but the Florida panther is endangered. The deep counts it.
+4~ Ibex :: The Walia ibex of Ethiopia is endangered. The deep counts it.
+4~ Arctic fox :: Endangered in Scandinavia, if common further north. The deep counts it.
+4~ Pine marten :: Nearly wiped out in Britain and still rare there. The deep counts it.
+4~ Brown bear :: Plentiful in places, but the Gobi bear is critically endangered. The deep counts it.
+4~ Black bear :: The Asiatic black bear is vulnerable. The deep counts it.

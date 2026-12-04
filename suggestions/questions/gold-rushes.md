@@ -6,33 +6,33 @@ Rules: Any famous gold rush, by the place it happened or its usual name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (309 answers)
+## Accepted now (371 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (25)
 
-- California — California Gold Rush | Californian gold rush | Califonia | Calfornia | Californa | California gold rush 1849 | 1848
+- California — California Gold Rush | Californian gold rush | Califonia | Calfornia | Californa | California gold rush 1849 | 1848 | Golden State | Cali gold rush | Sacramento | San Francisco | James Marshall | John Sutter
 - 49ers
 - Forty-Niners
 - Sutter's Mill
 - Gold Rush of 1849 — 1849
 - Victoria — Victorian gold rush | Ballaarat | Ballerat | 1851 | Sovereign Hill
 - Ballarat — Ballarat gold rush
-- Bendigo — Bendigo gold rush
-- Eureka — Eureka Stockade
-- Klondike — Klondike Gold Rush | Klondyke | Klondike gold rush 1896 | 1896 | 1897 | 1898 | Chilkoot Pass | Skagway
+- Bendigo — Bendigo gold rush | Bendigo goldfields
+- Eureka — Eureka Stockade | Eureka Rebellion | Peter Lalor
+- Klondike — Klondike Gold Rush | Klondyke | Klondike gold rush 1896 | 1896 | 1897 | 1898 | Chilkoot Pass | Skagway | White Pass | Dyea | Skookum Jim | George Carmack | Klondike stampede
 - Yukon — Yukon Gold Rush
-- Dawson City
+- Dawson City — Dawson
 - Bonanza Creek
-- Kalgoorlie — Kalgoorlie gold rush | Western Australian gold rush | WA gold rush | Kalgoorli | Kalgorlie | Kalgoolie | Super Pit | 1893
-- Coolgardie
+- Kalgoorlie — Kalgoorlie gold rush | Western Australian gold rush | WA gold rush | Kalgoorli | Kalgorlie | Kalgoolie | Super Pit | 1893 | Western Australia | Boulder | Eastern Goldfields
+- Coolgardie — Arthur Bayley
 - Golden Mile
 - Paddy Hannan
 - Hannan's
 - Bathurst
-- Ophir
-- New South Wales gold rush — NSW gold rush
+- Ophir — Edward Hargraves
+- New South Wales gold rush — NSW gold rush | New South Wales
 - Hill End
 - Sofala
 - Turon
@@ -40,14 +40,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (144)
 
-- Witwatersrand — Witwatersrand Gold Rush | Witswatersrand | Witwatersrandt | South Africa | South African gold rush | 1886
+- Witwatersrand — Witwatersrand Gold Rush | Witswatersrand | Witwatersrandt | South Africa | South African gold rush | 1886 | George Harrison
 - Johannesburg
 - Joburg
 - Rand
 - Transvaal gold rush
 - Egoli
 - Otago — Otago Gold Rush | Central Otago | Otago goldfields | 1861
-- Gabriels Gully
+- Gabriels Gully — Gabriel Read
 - Arrowtown
 - Dunstan
 - West Coast NZ — West Coast gold rush
@@ -56,19 +56,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thames
 - Coromandel
 - Thames goldfield
-- Gympie — Gympie gold rush | Queensland gold rush
-- Palmer River — Palmer River gold rush
+- Gympie — Gympie gold rush | Queensland gold rush | Queensland | James Nash
+- Palmer River — Palmer River gold rush | Cooktown
 - Charters Towers
 - Mount Morgan — Mt Morgan
 - Canoona
 - Croydon Queensland
-- Pikes Peak — Colorado Gold Rush | Pikes Peak Gold Rush | Pikes Peak or Bust | Cherry Creek | Denver
-- Black Hills — Black Hills Gold Rush | Deadwood | Dakota gold rush | Homestake
+- Pikes Peak — Colorado Gold Rush | Pikes Peak Gold Rush | Pikes Peak or Bust | Cherry Creek | Denver | Colorado
+- Black Hills — Black Hills Gold Rush | Deadwood | Dakota gold rush | Homestake | South Dakota
 - Fraser Canyon — Fraser River | Fraser Canyon Gold Rush
 - Cariboo — Cariboo Gold Rush
 - Barkerville
 - British Columbia gold rush
-- Georgia — Georgia Gold Rush | Dahlonega | Carolina gold rush | Reed Gold Mine
+- Georgia — Georgia Gold Rush | Dahlonega | Carolina gold rush | Reed Gold Mine | North Carolina gold rush | North Carolina
 - Alaska — Alaskan gold rush
 - Nome — Nome Gold Rush
 - Fairbanks
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kolyma
 - Yakutia
 - Aldan
-- Amazon — Serra Pelada | Garimpo | Garimpeiros | Yanomami gold rush
+- Amazon — Serra Pelada | Garimpo | Garimpeiros | Yanomami gold rush | Tapajos
 - Montana
 - Bannack
 - Virginia City
@@ -99,8 +99,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Victorian goldfields — Goldfields
 - The diggings
 - Arltunga
-- Tennant Creek — Pine Creek | Halls Creek
-- Kimberley gold rush
+- Tennant Creek — Pine Creek | Halls Creek | Northern Territory | Northern Territory gold rush | NT gold rush
+- Kimberley gold rush — Kimberley
 - Murchison
 - Cue
 - Mount Magnet
@@ -156,36 +156,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peak Hill
 - Cobar
 - Mount Drysdale
-- Tasmania gold rush
+- Tasmania gold rush — Tasmania
 - Beaconsfield
 - Lefroy
 - Mathinna
 - Mount Lyell
 - Waratah
 - Pieman River
-- Echunga — South Australian gold rush | Barossa goldfields | Jupiter Creek | Teetulpa
+- Echunga — South Australian gold rush | Barossa goldfields | Jupiter Creek | Teetulpa | South Australia
 - Ghana — Gold Coast | Ashanti | Gold Coast colony
 - Barberton
 - Pilgrim's Rest
 - Lydenburg
 - De Kaap
 - Kolar — Kolar Gold Fields | Wynaad gold rush | Wayanad
-- Ireland — Wicklow gold rush | Croghan Kinsella | Gold Mines River
-- Scotland
+- Ireland — Wicklow gold rush | Croghan Kinsella | Gold Mines River | Wicklow | Irish gold rush
+- Scotland — Scottish gold rush
 - Kildonan — Kildonan gold rush
 - Helmsdale
 - Sutherland gold rush
 - Baile an Or
 - Wales — Dolgellau | Clogau | Welsh gold | Dolaucothi
-- Finnish Lapland — Lapland gold rush | Ivalo | Lemmenjoki | Tankavaara
-- Choco — Colombia gold rush
+- Finnish Lapland — Lapland gold rush | Ivalo | Lemmenjoki | Tankavaara | Lapland
+- Choco — Colombia gold rush | Colombia
 - El Dorado
 - Bitcoin
-- Crypto gold rush
+- Crypto gold rush — Crypto | Cryptocurrency | NFTs
 - Dot-com boom
 - AI gold rush
 
-### Tier 3: known to fans (49)
+### Tier 3: known to fans (90)
 
 - Kumara
 - Ross
@@ -232,22 +232,63 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Klamath
 - Siskiyou
 - Florence
-- Wind River — South Pass
+- Wind River — South Pass | Wyoming
 - Atlantic City Wyoming
 - Rogue River — Jacksonville
 - Bald Mountain
+- Warrandyte — Anderson's Creek
+- Buninyong
+- Golden Point
+- Eaglehawk
+- Blackwood
+- Chewton
+- Fryerstown
+- Menzies
+- Laverton
+- Meekatharra
+- Wiluna
+- Kambalda
+- Kookynie
+- Broad Arrow
+- Yilgarn
+- Rocky River
+- Tibooburra — Mount Browne | Milparinka
+- Bingara
+- Mudgee
+- Naseby
+- St Bathans
+- Clyde
+- Alexandra
+- Charleston
+- Okarito
+- Lyell
+- Queenstown
+- Paint Your Wagon
+- Silver rush
+- Opal rush
+- Coober Pedy
+- Lightning Ridge
+- Diamond rush
+- Big Hole
+- Oil rush
+- Oil boom
+- Uranium rush
+- Lithium rush
+- Lithium boom
+- Mining boom
+- Oklahoma Land Rush — Land rush | Land Run
 
-### Tier 4: obscure (89)
+### Tier 4: obscure (109)
 
 - New Zealand gold rush — NZ gold rush
 - Canadian gold rush — Canada
-- Madre de Dios
-- Mount Kare
+- Madre de Dios — Peru | Peru gold rush
+- Mount Kare — Papua New Guinea | PNG gold rush
 - Porgera
 - Wau — Bulolo | Edie Creek
 - Jebel Amer
 - Las Claritas
-- Kalimantan gold rush
+- Kalimantan gold rush — Borneo
 - Nevada City
 - Grass Valley
 - Placerville — Hangtown
@@ -256,8 +297,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rich Bar
 - Weaverville
 - Jacksonville Oregon
-- Oregon gold rush
-- Arizona gold rush — Wickenburg
+- Oregon gold rush — Oregon
+- Arizona gold rush — Wickenburg | Arizona
 - Lynx Creek
 - Randsburg
 - Holcomb Valley
@@ -328,14 +369,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Greymouth
 - Waiuta
 - Karangahake Gorge
+- Majorca
+- Tarcoola
+- The Granites
+- Tanami
+- Lisle
+- Hemlo
+- Beauce — Beauce gold rush
+- Oatman
+- Virginia gold rush — Virginia
+- Kakamega
+- Sahara gold rush
+- Diwalwal — Philippines
+- Mongolia
+- Sado — Sado Island
+- Klondike bar
+- Chaplin's The Gold Rush — Charlie Chaplin | Chaplin
+- Tulip mania
+- South Sea Bubble
+- Railway mania
+- Mississippi Bubble
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Lambing Flat — Burrangong
 - Welcome Stranger — Moliagul
+- La Rinconada
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Gold | Gold rush | Rush | Mining | Mine | Gold mine | Panning | Nugget | Prospecting | Digger | Diggers | Miner | Fossicking — "Which rush? The deep wants a place or a year."
+- Fort Knox — "Where America keeps its gold, not where anyone rushed for it."

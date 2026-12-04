@@ -6,81 +6,81 @@ Rules: Any person named in the Old Testament or Hebrew Bible, by any common Engl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (331 answers)
+## Accepted now (357 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Adam
-- Eve
-- Noah — Noach | Nuh | Noe
-- Moses — Moshe | Mosheh | Musa | Moises
-- Abraham — Abram | Avraham | Ibrahim | Father Abraham
-- David — King David | Dawid | Dovid
-- Goliath — Goliath of Gath | Goliah
+- Adam — Adam and Eve
+- Eve — Hawwa | Chava | Mother Eve
+- Noah — Noach | Nuh | Noe | Noah's Ark | Noah and the ark
+- Moses — Moshe | Mosheh | Musa | Moises | Moses the lawgiver | Moshe Rabbenu | Prophet Moses
+- Abraham — Abram | Avraham | Ibrahim | Father Abraham | Abraham the patriarch
+- David — King David | Dawid | Dovid | Daud | Dawood
+- Goliath — Goliath of Gath | Goliah | Jalut
 
 ### Tier 2: common (34)
 
 - Solomon — King Solomon | Shlomo | Sulaiman | Salomon
-- Jonah — Jonas | Yonah | Yunus
-- Samson — Shimshon
+- Jonah — Jonas | Yonah | Yunus | Jonah and the whale | Prophet Jonah
+- Samson — Shimshon | Samson the strongman
 - Delilah — Dalila
-- Cain
-- Abel
+- Cain — Cain and Abel | Kayin | Qayin
+- Abel — Habil | Hevel
 - Isaac — Yitzhak | Itzhak | Ishaq | Isaak
-- Jacob — Israel | Yaakov | Yakov
-- Joseph — Yosef | Yusuf
-- Daniel
+- Jacob — Israel | Yaakov | Yakov | Yaqub | Yaqoob | Yakub | Jacob's ladder
+- Joseph — Yosef | Yusuf | Joseph and his brothers | Joseph with the coat | Joseph and the coat of many colours
+- Daniel — Belteshazzar | Daniel in the lions' den | Prophet Daniel
 - Esther — Queen Esther | Hadassah
-- Ruth
-- Job
-- Elijah — Elias | Eliyahu | Ilyas
-- Isaiah — Isaias | Yeshayahu
-- Jeremiah — Jeremias | Yirmiyahu
-- Ezekiel — Ezechiel
+- Ruth — Rut
+- Job — Ayyub | Iyov
+- Elijah — Elias | Eliyahu | Ilyas | Prophet Elijah | Elijah the prophet | Elijah the Tishbite
+- Isaiah — Isaias | Yeshayahu | Prophet Isaiah | Isaiah the prophet
+- Jeremiah — Jeremias | Yirmiyahu | Prophet Jeremiah | Jeremiah the prophet
+- Ezekiel — Ezechiel | Yehezkel | Yechezkel | Prophet Ezekiel
 - Methuselah — Methusaleh | Methusela | Metushelach
 - Sarah — Sarai | Sara
 - Rebecca — Rebekah | Rivka | Rivkah
-- Rachel
+- Rachel — Rachael
 - Leah
-- Aaron
+- Aaron — Harun | Haroun
 - Miriam
-- Joshua
+- Joshua — Yehoshua | Joshua son of Nun | Joshua bin Nun | Yehoshua bin Nun
 - Gideon
 - Deborah
-- Samuel
-- Saul — King Saul
-- Jonathan
+- Samuel — Prophet Samuel
+- Saul — King Saul | Talut
+- Jonathan — Yehonatan | Yonatan
 - Bathsheba
 - Uriah — Uriah the Hittite
-- Absalom
-- Jezebel
+- Absalom — Avshalom
+- Jezebel — Izevel
 
 ### Tier 3: known to fans (65)
 
-- Ahab — King Ahab
-- Elisha
-- Nebuchadnezzar — Nebuchadrezzar | Nebuchadnezzer
-- Belshazzar
+- Ahab — King Ahab | Achab
+- Elisha — Al-Yasa | Eliseus | Elisha the prophet | Prophet Elisha
+- Nebuchadnezzar — Nebuchadrezzar | Nebuchadnezzer | Nabuchodonosor
+- Belshazzar — Baltasar | Baltassar
 - Shadrach
 - Meshach
 - Abednego
-- Pharaoh
-- Lot — Lot's wife
+- Pharaoh — Firaun | Firawn
+- Lot — Lot's wife | Lut
 - Esau
-- Ishmael
+- Ishmael — Ismail
 - Hagar
 - Seth
-- Enoch
+- Enoch — Idris
 - Lamech
-- Shem
+- Shem — Sem
 - Ham
 - Japheth
 - Nimrod
 - Melchizedek — Melchisedech | Melchizedeck
 - Benjamin
-- Judah
+- Judah — Yehudah | Yehuda
 - Reuben
 - Levi
 - Simeon
@@ -93,45 +93,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dinah
 - Tamar
 - Potiphar — Potiphar's wife
-- Balaam
+- Balaam — Bilam
 - Rahab
 - Caleb
 - Manoah
-- Naomi
+- Naomi — Noemi
 - Boaz
-- Hannah
+- Hannah — Chana | Channah
 - Eli
 - Jesse
 - Michal
 - Abigail
-- Nathan
+- Nathan — Natan | Nathan the prophet | Prophet Nathan
 - Joab
 - Rehoboam
 - Jeroboam
-- Hezekiah
-- Josiah
+- Hezekiah — Chizkiyahu | Hizkiyahu
+- Josiah — Yoshiyahu
 - Manasseh
-- Ezra
-- Nehemiah
+- Ezra — Uzair | Esdras
+- Nehemiah — Nechemya | Nehemya
 - Mordecai
 - Haman
-- Ahasuerus — Xerxes | King Xerxes
+- Ahasuerus — Xerxes | King Xerxes | Achashverosh | Ahashverosh
 - Cyrus — Cyrus the Great
 - Darius
 - Hosea
 - Joel
 - Amos
-- Obadiah
-- Micah
+- Obadiah — Abdias
+- Micah — Micheas | Michaeas
 - Nahum
 
-### Tier 4: obscure (224)
+### Tier 4: obscure (250)
 
 - Habakkuk
-- Zephaniah
-- Haggai
+- Zephaniah — Sophonias
+- Haggai — Aggeus | Aggaeus
 - Zechariah
-- Malachi
+- Malachi — Malachias
 - Queen of Sheba — Sheba
 - Jael
 - Sisera
@@ -141,8 +141,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Achan
 - Korah
 - Zipporah — Sepphora
-- Jethro
-- Phinehas
+- Jethro — Yitro | Reuel
+- Phinehas — Pinchas | Pinhas
 - Naaman
 - Gehazi
 - Athaliah
@@ -189,7 +189,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perez
 - Zerah
 - Asenath
-- Jochebed
+- Jochebed — Moses' mother | Moses's mother | Mother of Moses
 - Amram
 - Shiphrah
 - Puah
@@ -351,6 +351,32 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mattathias
 - Antiochus Epiphanes — Antiochus
 - Eleazar the martyr
+- Noah's wife — Emzara | Wife of Noah
+- Lot's daughters — Daughters of Lot
+- Job's wife — Wife of Job
+- Pharaoh's daughter — Bithiah | Bithia | Daughter of Pharaoh
+- Jephthah's daughter
+- Naboth
+- Achish
+- Rabshakeh
+- Nebuzaradan
+- Shelah
+- Gershom
+- Zeruiah
+- Merab
+- Elisheba
+- Basemath — Bashemath
+- Mehetabel
+- Ramesses — Ramses | Ramesses II | Rameses | Ramses II
+- Gabriel — Angel Gabriel
+- Michael — Archangel Michael | Michael the Archangel
+- Raphael — Archangel Raphael
+- Ben Sira — Sirach | Jesus ben Sira | Ben Sirach
+- Heliodorus
+- Qoheleth — Kohelet | Koheleth | The Preacher
+- Micah the Ephraimite — Micah of Ephraim
+- Dhul-Kifl
+- Shuayb — Shuaib
 
 ### Tier 6: rare jackpots (1)
 
@@ -360,5 +386,5 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Jesus | Mary | Peter | Paul | Judas | John the Baptist | Pontius Pilate | Lazarus — "From the New Testament, not the Old."
+- Jesus | Mary | Peter | Paul | Judas | John the Baptist | Pontius Pilate | Lazarus | Herod | King Herod | Herod the Great | Matthew | Luke | Thomas | Andrew | Mary Magdalene | Martha | Nicodemus | Barabbas | Zacchaeus | Elizabeth — "From the New Testament, not the Old."
 - Bible | Old Testament | Genesis | Exodus | Prophet | King | Israelite — "Which person? The deep wants a name."

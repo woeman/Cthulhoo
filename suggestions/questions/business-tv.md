@@ -6,21 +6,21 @@ Rules: Any TV series, drama, comedy or reality show set mainly around a business
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (250 answers)
+## Accepted now (307 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Succession
-- The Office — The Office US | The Office UK | The Office Australia
+- The Office — The Office US | The Office UK | The Office Australia | Stromberg | Le Bureau | La Oficina
 - Shark Tank — Shark Tank US
 - The Apprentice — Celebrity Apprentice | The Apprentice UK | The Apprentice Australia
 - Mad Men
 - Billions
 - Suits
 
-### Tier 2: common (56)
+### Tier 2: common (57)
 
 - Dragons' Den
 - Industry
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Undercover Boss
 - Restaurant Impossible
 - Mary Queen of Shops
-- Who Wants to Be a Millionaire
+- Who Wants to Be a Millionaire — Millionaire Hot Seat | Hot Seat
 - Millionaire
 - Deal or No Deal
 - The Price Is Right
@@ -78,8 +78,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ER
 - House
 - The Pitt
+- Squid Game
 
-### Tier 3: known to fans (70)
+### Tier 3: known to fans (126)
 
 - 30 Rock
 - Veep
@@ -93,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fawlty Towers
 - Only Fools and Horses — Del Boy | Only Fools
 - Are You Being Served
-- Open All Hours
+- Open All Hours — Still Open All Hours
 - Black Books
 - Dinnerladies
 - Absolutely Fabulous — Ab Fab
@@ -136,7 +137,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lou Grant
 - Murphy Brown
 - Designing Women
-- Ugly Betty
+- Ugly Betty — Yo soy Betty, la fea | Betty la fea
 - Lipstick Jungle
 - Pan Am
 - The Playboy Club
@@ -151,6 +152,62 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Brittas Empire
 - The Rag Trade
 - Trevor's World of Sport
+- The Studio
+- Hacks
+- Call My Agent! — Dix pour cent
+- Ten Percent
+- Black Monday
+- Painkiller
+- Rosehaven
+- Very Small Business
+- The Librarians
+- Trollied
+- Stath Lets Flats
+- Peter Kay's Car Share — Car Share
+- Phoenix Nights
+- Lovejoy
+- Minder
+- Hotel Babylon
+- Night Court
+- Barney Miller
+- Wings
+- Becker
+- Newhart
+- Misaeng — Incomplete Life
+- Itaewon Class
+- Reborn Rich
+- Hanzawa Naoki
+- Bad Banks
+- Devils
+- Exit
+- Velvet
+- Cable Girls — Las chicas del cable
+- Auf Wiedersehen, Pet
+- Homes Under the Hammer
+- Property Ladder
+- A Place in the Sun
+- Relocation Relocation — Location Location Location Relocation
+- House Hunters
+- Love It or List It
+- Buying Beverly Hills
+- Selling Tampa
+- Selling the OC
+- Luxe Listings Sydney
+- House Rules
+- Inside the Factory
+- How It's Made
+- Undercover Billionaire
+- Jeopardy!
+- Tipping Point
+- Supermarket Sweep
+- Beat the Chasers
+- Pointless
+- Bullseye
+- Hell's Kitchen
+- SpongeBob SquarePants — SpongeBob
+- DuckTales
+- King of the Hill
+- Futurama
 
 ### Tier 4: obscure (116)
 
@@ -158,7 +215,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Party Down
 - Peep Show
 - Extras
-- The Larry Sanders Show
+- The Larry Sanders Show — Larry Sanders
 - Episodes
 - Entourage
 - Ballers
@@ -275,8 +332,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Howards' Way
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - TV | TV show | Show | Series | Sitcom | Reality TV | Reality show | Netflix | Stan | Binge | Docuseries — "Which show? The deep wants a title."
+- Bloomberg | CNBC | Sky News | Sky Business | Bloomberg TV | ABC | BBC | ITV — "A channel, not a show. Which show?"

@@ -16,7 +16,8 @@
     "Photovoltaic",
     "PV",
     "Solar PV",
-    "Rooftop solar"
+    "Rooftop solar",
+    "Sunshine"
    ],
    "tier": 1
   },
@@ -27,7 +28,11 @@
     "Wind energy",
     "Wind turbines",
     "Wind farm",
-    "Offshore wind"
+    "Offshore wind",
+    "Windmill",
+    "Windmills",
+    "Sail",
+    "Sails"
    ],
    "tier": 1
   },
@@ -35,7 +40,14 @@
    "answer": "Coal",
    "aliases": [
     "Coal power",
-    "Bituminous coal"
+    "Bituminous coal",
+    "Coal-fired power",
+    "Coal power station",
+    "Coal-fired power station",
+    "Thermal coal",
+    "Coking coal",
+    "Metallurgical coal",
+    "Steaming coal"
    ],
    "tier": 1
   },
@@ -48,7 +60,15 @@
     "Fission",
     "Uranium",
     "Atomic energy",
-    "Atomic power"
+    "Atomic power",
+    "Nuclear reactor",
+    "Reactor",
+    "Small modular reactor",
+    "SMR",
+    "Breeder reactor",
+    "Atom",
+    "Atoms",
+    "Nucular"
    ],
    "tier": 1
   },
@@ -63,7 +83,10 @@
     "Crude",
     "Fuel oil",
     "Heating oil",
-    "Black gold"
+    "Black gold",
+    "Diesel generator",
+    "Avgas",
+    "Hydrocarbons"
    ],
    "tier": 1
   },
@@ -75,7 +98,9 @@
     "Methane",
     "Liquefied natural gas",
     "CNG",
-    "Town gas"
+    "Town gas",
+    "Gas-fired power",
+    "Gas power station"
    ],
    "tier": 1
   },
@@ -89,7 +114,13 @@
     "Dams",
     "Hydroelectric power",
     "Water power",
-    "Water wheel"
+    "Water wheel",
+    "Watermill",
+    "Snowy Hydro",
+    "Snowy Mountains Scheme",
+    "Hoover Dam",
+    "Three Gorges Dam",
+    "Three Gorges"
    ],
    "tier": 1
   },
@@ -98,7 +129,13 @@
    "aliases": [
     "Geothermal energy",
     "Geothermal power",
-    "Hot rocks"
+    "Hot rocks",
+    "Volcano",
+    "Volcanoes",
+    "Volcanic heat",
+    "Magma",
+    "Hot springs",
+    "Earth's heat"
    ],
    "tier": 2
   },
@@ -128,7 +165,17 @@
     "Biofuels",
     "Bioenergy",
     "Wood pellets",
-    "Pellets"
+    "Pellets",
+    "Sawdust",
+    "Crop residue",
+    "Crop waste",
+    "Rice husk",
+    "Rice husks",
+    "Coconut husk",
+    "Coconut shells",
+    "Corn cobs",
+    "Jatropha",
+    "Miscanthus"
    ],
    "tier": 2
   },
@@ -156,7 +203,8 @@
    "answer": "Nuclear fusion",
    "aliases": [
     "Fusion",
-    "Fusion power"
+    "Fusion power",
+    "Tokamak"
    ],
    "tier": 2
   },
@@ -165,7 +213,11 @@
    "aliases": [
     "Bioethanol",
     "E10",
-    "E85"
+    "E85",
+    "Corn ethanol",
+    "Sugarcane ethanol",
+    "Corn",
+    "Maize"
    ],
    "tier": 2
   },
@@ -175,6 +227,10 @@
   },
   {
    "answer": "Biogas",
+   "aliases": [
+    "Marsh gas",
+    "Swamp gas"
+   ],
    "tier": 2
   },
   {
@@ -200,7 +256,8 @@
    "aliases": [
     "Paraffin",
     "Jet fuel",
-    "Lamp oil"
+    "Lamp oil",
+    "Coal oil"
    ],
    "tier": 2
   },
@@ -221,6 +278,9 @@
   },
   {
    "answer": "Peat",
+   "aliases": [
+    "Turf"
+   ],
    "tier": 2
   },
   {
@@ -228,7 +288,9 @@
    "aliases": [
     "Human power",
     "Pedal power",
-    "Elbow grease"
+    "Elbow grease",
+    "Muscle",
+    "Muscles"
    ],
    "tier": 2
   },
@@ -237,7 +299,8 @@
    "aliases": [
     "Horses",
     "Oxen",
-    "Horse power"
+    "Horse power",
+    "Ox"
    ],
    "tier": 2
   },
@@ -290,12 +353,21 @@
    "aliases": [
     "Cow dung",
     "Manure",
-    "Cow pats"
+    "Cow pats",
+    "Buffalo chips",
+    "Bison chips",
+    "Cow chips",
+    "Dried dung",
+    "Cow pat"
    ],
    "tier": 3
   },
   {
    "answer": "Tallow",
+   "aliases": [
+    "Lard",
+    "Ghee"
+   ],
    "tier": 3
   },
   {
@@ -307,7 +379,8 @@
    "aliases": [
     "Rubbish",
     "Garbage",
-    "Incineration"
+    "Incineration",
+    "Waste"
    ],
    "tier": 3
   },
@@ -323,7 +396,8 @@
    "answer": "Osmotic power",
    "aliases": [
     "Blue energy",
-    "Salinity gradient"
+    "Salinity gradient",
+    "Osmotic"
    ],
    "tier": 3
   },
@@ -354,10 +428,17 @@
   },
   {
    "answer": "Static electricity",
+   "aliases": [
+    "Static"
+   ],
    "tier": 3
   },
   {
    "answer": "Lightning",
+   "aliases": [
+    "Thunderstorms",
+    "Thunderstorm"
+   ],
    "tier": 3
   },
   {
@@ -389,7 +470,8 @@
   {
    "answer": "Piezoelectricity",
    "aliases": [
-    "Piezoelectric"
+    "Piezoelectric",
+    "Piezo"
    ],
    "tier": 3
   },
@@ -397,7 +479,9 @@
    "answer": "Radioisotope",
    "aliases": [
     "RTG",
-    "Radioisotope thermoelectric generator"
+    "Radioisotope thermoelectric generator",
+    "Radioactive decay",
+    "Radioactivity"
    ],
    "tier": 3
   },
@@ -444,7 +528,10 @@
   },
   {
    "answer": "Deuterium",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Heavy water"
+   ]
   },
   {
    "answer": "Tritium",
@@ -463,7 +550,8 @@
    "tier": 4,
    "aliases": [
     "Candles",
-    "Wax"
+    "Wax",
+    "Candle wax"
    ]
   },
   {
@@ -487,7 +575,8 @@
    "tier": 4,
    "aliases": [
     "Used cooking oil",
-    "Cooking oil"
+    "Cooking oil",
+    "Olive oil"
    ]
   },
   {
@@ -525,7 +614,8 @@
    "answer": "Sewage",
    "tier": 4,
    "aliases": [
-    "Sewage gas"
+    "Sewage gas",
+    "Poo power"
    ]
   },
   {
@@ -647,6 +737,372 @@
   {
    "answer": "Flow battery",
    "tier": 4
+  },
+  {
+   "answer": "Ocean energy",
+   "tier": 3,
+   "aliases": [
+    "Ocean power",
+    "Marine energy"
+   ]
+  },
+  {
+   "answer": "Thermoelectric",
+   "tier": 3,
+   "aliases": [
+    "Seebeck effect"
+   ]
+  },
+  {
+   "answer": "Body heat",
+   "tier": 3
+  },
+  {
+   "answer": "Waste heat",
+   "tier": 3
+  },
+  {
+   "answer": "Cogeneration",
+   "tier": 3,
+   "aliases": [
+    "Combined heat and power"
+   ]
+  },
+  {
+   "answer": "Heat",
+   "aliases": [
+    "Thermal"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Heat is energy, so the deep won't argue. It would still like to know where it came from."
+    }
+   ]
+  },
+  {
+   "answer": "Gravity",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "It drives hydro and the tides. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Moon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The moon pulls the tides about. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Photosynthesis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "How plants catch the sun's energy, and where all food begins. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Glucose",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The body's fuel. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Carbohydrates",
+   "tier": 3,
+   "aliases": [
+    "Carbs"
+   ],
+   "lenient": [
+    {
+     "line": "The body's fuel. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The body's fuel. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "ATP",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The body's fuel. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Protein",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The body's fuel. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Coffee",
+   "aliases": [
+    "Caffeine"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Feels like energy, though it is mostly borrowed from tomorrow. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Energy drink",
+   "aliases": [
+    "Energy drinks",
+    "Red Bull"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It gives you wings, or so the can says. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bicycle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Muscle by another name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Treadmill",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Muscle by another name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hamster",
+   "tier": 3,
+   "aliases": [
+    "Hamsters"
+   ],
+   "lenient": [
+    {
+     "line": "Muscle by another name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Donkey",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Muscle by another name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Camel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Muscle by another name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Elephant",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Muscle by another name. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Clockwork",
+   "tier": 3,
+   "aliases": [
+    "Spring"
+   ],
+   "lenient": [
+    {
+     "line": "Stored up by hand and let go slowly. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rubber band",
+   "tier": 3,
+   "aliases": [
+    "Elastic"
+   ],
+   "lenient": [
+    {
+     "line": "Stored up by hand and let go slowly. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Potato battery",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Good for a science fair, if not a city. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lemon battery",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Good for a science fair, if not a city. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lemon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Good for a science fair, if not a city. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Potato",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Good for a science fair, if not a city. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lithium",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Stores power rather than making it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Supercapacitor",
+   "tier": 3,
+   "aliases": [
+    "Capacitor"
+   ],
+   "lenient": [
+    {
+     "line": "Stores power rather than making it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Electric eel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Up to 860 volts, if you can get it to hold still. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Black hole",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In theory a spinning one can be tapped for power. The deep is working on it."
+    }
+   ]
+  },
+  {
+   "answer": "Dark matter",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Real physics, or a dream of it, but nobody has drawn a watt yet. The deep lets you dream."
+    }
+   ]
+  },
+  {
+   "answer": "Hawking radiation",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Real physics, or a dream of it, but nobody has drawn a watt yet. The deep lets you dream."
+    }
+   ]
+  },
+  {
+   "answer": "Zero-point energy",
+   "tier": 4,
+   "aliases": [
+    "Vacuum energy"
+   ],
+   "lenient": [
+    {
+     "line": "Real physics, or a dream of it, but nobody has drawn a watt yet. The deep lets you dream."
+    }
+   ]
+  },
+  {
+   "answer": "Dyson sphere",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Real physics, or a dream of it, but nobody has drawn a watt yet. The deep lets you dream."
+    }
+   ]
+  },
+  {
+   "answer": "Cold fusion",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Never shown to work. The deep keeps a jar of heavy water ready, just in case."
+    }
+   ]
+  },
+  {
+   "answer": "Cow farts",
+   "aliases": [
+    "Cow burps"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Mostly burps, in truth, but it's methane either way. The deep holds its breath and counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Strontium-90",
+   "aliases": [
+    "Strontium"
+   ],
+   "tier": 6,
+   "lore": "The Soviet Union lit remote Arctic lighthouses with strontium-90 generators. Scrap hunters later stripped some of them."
   }
  ],
  "traps": [
@@ -662,9 +1118,46 @@
     "Renewable",
     "Renewables",
     "Fossil fuel",
-    "Fossil fuels"
+    "Fossil fuels",
+    "Electric",
+    "Electrical"
    ],
    "reason": "Which source? The deep wants a name."
+  },
+  {
+   "answer": "Perpetual motion",
+   "aliases": [
+    "Perpetual motion machine"
+   ],
+   "reason": "No such thing. The deep has been trying for a very long time."
+  },
+  {
+   "answer": "Kinetic energy",
+   "aliases": [
+    "Potential energy",
+    "Chemical energy",
+    "Thermal energy",
+    "Electrical energy",
+    "Mechanical energy"
+   ],
+   "reason": "A form of energy, not a source. Where does it come from?"
+  },
+  {
+   "answer": "Generator",
+   "aliases": [
+    "Generators",
+    "Turbine",
+    "Turbines"
+   ],
+   "reason": "A machine that turns energy into power, not a source. What drives it?"
+  },
+  {
+   "answer": "Magnets",
+   "aliases": [
+    "Magnetism",
+    "Magnet"
+   ],
+   "reason": "Magnets turn motion into power, but they don't supply it. What turns them?"
   }
  ],
  "section": "Sustainability"
