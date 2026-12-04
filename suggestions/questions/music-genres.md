@@ -6,7 +6,7 @@ Rules: Any genre or style of music, from classical and folk to the newest corner
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (825 answers)
+## Accepted now (853 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hip-hop — Hip-hop music
 - Rap — Rapping | Rap music | Rapping music | Battle rap | Freestyle rap | Battle rapping
 - Blues — Blues music
-- Country — Country and western | C&W | Country music | Country and western music | C&W music
+- Country — Country and western | C&W | Country music | Country and western music | C&W music | Australian country | Aussie country | Australian country music
 - Reggae — Reggae music
 - Heavy metal — Metal | Heavy metal music | Metal music
 - Punk — Punk music
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Death metal — Death metal music
 - Glam rock — Glam rock music | Glam | Glam music
 - Prog rock — Progressive rock | Prog | Prog rock music | Progressive rock music | Prog music
-- Psychedelic rock — Psychedelia | Psychedelic | Psych rock | Psychedelic rock music | Psychedelia music | Psychedelic music | Psych rock music
+- Psychedelic rock — Psychedelia | Psychedelic | Psych rock | Psychedelic rock music | Psychedelia music | Psychedelic music | Psych rock music | Psych
 - Bluegrass — Bluegrass music
 - Salsa — Salsa music
 - Reggaeton — Reggaeton music | Reggaeton romántico
@@ -78,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rave — Rave music
 - Musical theatre — Musical theater | Musicals | Show tunes | Broadway | Musical theatre music | Musical theater music | Musicals music | Show tunes music | Broadway music
 - Baroque — Baroque music
-- Bossa nova — Bossa nova music
+- Bossa nova — Bossa nova music | Bossa
 - Synth-pop — Electropop synth | Synth-pop music | Electropop synth music
 - Garage — Garage music | Garage house | Garage house music
 - Classic rock — Classic rock music
@@ -202,7 +202,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Film score — Soundtrack | Film music | Movie soundtrack | Soundtracks | Film score music | Soundtrack music | Movie soundtrack music | Soundtracks music
 - Video game music — Game music | VGM | VGM music
 - Elevator music — Muzak | Lift music | Muzak music | Background music | Hold music | On-hold music
-- Lounge — Lounge music | Loungecore | Lounge music revival
+- Lounge — Lounge music | Loungecore | Lounge music revival | Cocktail music | Cocktail lounge music
 - New-age — Meditation music | New-age music | Relaxation music | Spa music | Yoga music | Healing music
 - Noise — Noise music | Japanoise | Japanoise music
 - Experimental — Experimental music
@@ -216,13 +216,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oldies — Golden oldies | Oldies music | Golden oldies music
 - Ballad — Ballads | Ballad music | Ballads music
 
-### Tier 4: obscure (218)
+### Tier 4: obscure (227)
 
 - Acid rock — Acid rock music
 - Art rock — Art rock music
 - AOR — Album-oriented rock | AOR music | Album-oriented rock music
 - Arena rock — Stadium rock | Arena rock music | Stadium rock music
-- Screamo — Screamo music
+- Screamo — Screamo music | Skramz
 - Noise rock — Noise rock music
 - Math rock — Math rock music
 - Stoner rock — Stoner rock music | Stoner metal
@@ -325,7 +325,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Children's music — Nursery rhymes | Kids' music | Nursery rhymes music
 - Novelty songs — Novelty | Novelty music | Parody | Parody songs | Comedy songs | Parody music
 - Comedy music
-- Exotica — Exotica music
+- Exotica — Exotica music | Tiki | Tiki music
 - Musique concrète — Musique concrète music
 - Avant-garde — Avant-garde jazz | Avant-garde music | Avant-garde jazz music
 - Serialism — Twelve-tone | Dodecaphony | Serialism music | Twelve-tone music | Dodecaphony music
@@ -428,7 +428,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Congolese rumba — Rumba congolaise | African rumba | Congolese rumba music | Rumba congolaise music | African rumba music | Congo music | Congolese music | Congo
 - Punjabi pop — Punjabi music | Punjabi pop music
 - Indian pop — Hindi pop | Indian pop music | Hindi pop music
-- Hawaiian music — Hawaiian | Slack-key | Slack-key music | Slack-key guitar
+- Hawaiian music — Hawaiian | Slack-key | Slack-key music | Slack-key guitar | Hula music
 - Art song — Lieder | Lied | Mélodie | Art song music | Lieder music | Lied music | Mélodie music
 - Sacred music — Church music | Religious music
 - Oratorio — Oratorio music
@@ -436,8 +436,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nasheed — Nasheeds | Anasheed | Nasheed music | Nasheeds music | Anasheed music
 - Lambada — Lambada music
 - Aboriginal music — Indigenous music | Indigenous Australian music | Aboriginal Australian music | Yolngu music | First Nations music | Didgeridoo music | Didgeridoo songs
+- Powerviolence
+- Dunedin sound
+- Newgrass — Progressive bluegrass
+- Swamp rock
+- Nuevo tango — Tango nuevo
+- Christian metal — White metal
+- Swing revival — Neo-swing | Retro swing
+- Junkanoo
+- Reggae fusion
 
-### Tier 5: expert (408)
+### Tier 5: expert (427)
 
 - Coldwave — Coldwave music
 - Drone metal — Drone metal music
@@ -475,7 +484,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cloud rap — Cloud rap music
 - Nerdcore — Nerdcore music
 - Dembow — Dembow music
-- Quiet storm — Quiet storm music
+- Quiet storm — Quiet storm music | Slow jam | Slow jams
 - Jump blues — Jump blues music | Jump jive
 - Spiritual jazz — Spiritual jazz music
 - Stride — Stride piano | Stride music | Stride piano music
@@ -563,7 +572,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hardtek — Hardtekk | Hardtek music | Hardtekk music
 - Frenchcore — Frenchcore music
 - Rawstyle — Rawstyle music
-- Melbourne bounce — Melbourne bounce music
+- Melbourne bounce — Melbourne bounce music | Melbourne shuffle
 - Organic house — Organic house music
 - Stutter house — Stutter house music
 - Digicore — Digicore music
@@ -699,7 +708,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Torres Strait Islander music — Torres Strait music
 - Desert reggae
 - Pacific music — Pacific Island music | Pacific Islander music | Pasifika | Pasifika music | Polynesian music | Island music | Fijian music | Samoan music | Tongan music | Melanesian music
-- Pacific reggae — Island reggae | Aotearoa reggae | Pasifika reggae | Pacific roots reggae
+- Pacific reggae — Island reggae | Aotearoa reggae | Pasifika reggae | Pacific roots reggae | Jawaiian | Jawaiian music
 - Māori music — Waiata
 - Kapa haka — Haka
 - Hapa haole
@@ -847,6 +856,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mugham — Mugam
 - Cantorial music — Cantorial | Hazzanut | Chazzanut
 - Indonesian pop — Indo pop | Pop Indonesia
+- Genge — Genge music
+- Township jazz
+- Harsh noise wall — HNW
+- Power electronics
+- Emoviolence
+- Avant-prog — Avant-progressive rock | Avant-garde prog
+- Marrabenta
+- Country gospel
+- Bouyon
+- Cadence-lypso
+- Deep soul
+- Ghetto house
+- Tropical bass — Global bass
+- Digital cumbia — Electro cumbia | Cumbia digital
+- Kwassa kwassa
+- Wassoulou
+- Palm-wine music — Palm-wine
+- Zamrock
+- Jit — Jit jive
 
 ### Tier 6: rare jackpots (2)
 
@@ -858,12 +886,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Music | Songs | Genre | Live music | Mainstream — "Which genre? The deep wants a name."
-- Guitar | Piano | Drums | Violin | Bagpipes | Saxophone | Ukulele | Synthesizer | Banjo | Trumpet — "An instrument, not a genre."
-- The Beatles | Queen | ABBA | Elvis | Beyoncé | Taylor Swift | Oasis | Coldplay | Metallica — "A band, not a genre."
+- Guitar | Piano | Drums | Violin | Bagpipes | Saxophone | Ukulele | Synthesizer | Banjo | Trumpet | Cello | Clarinet | Harmonica | Accordion | Trombone | Xylophone | Kazoo | Tambourine | Theremin — "An instrument, not a genre."
+- The Beatles | Queen | ABBA | Elvis | Beyoncé | Taylor Swift | Oasis | Coldplay | Metallica | The Wiggles | AC/DC | Midnight Oil | INXS | Cold Chisel | Crowded House | Tame Impala | Hilltop Hoods | The Seekers | Bee Gees | Men at Work | Powderfinger | Silverchair | Savage Garden | 5 Seconds of Summer | 5SOS | Skyhooks | Hunters & Collectors | The Easybeats | Spiderbait | Gang of Youths | King Gizzard and the Lizard Wizard | King Gizzard | Lime Cordiale | Empire of the Sun | The Presets | Split Enz | Six60 — "A band, not a genre."
 - Mozart | Beethoven | Bach | Chopin | Vivaldi — "A composer, not a genre. Classical would count."
-- Fugue | Aria | Overture | National anthem — "A form of composition, not a genre. Classical would count."
+- Fugue | Aria | Overture | National anthem | Anthem — "A form of composition, not a genre. Classical would count."
 - Boy band | Girl band | Supergroup | Tribute act — "A kind of group, not a genre. Pop would count."
-- Eurovision | Glastonbury | Woodstock | The Proms | BBC Proms | Top of the Pops | MTV — "A place to hear music, not a genre."
+- Eurovision | Glastonbury | Woodstock | The Proms | BBC Proms | Top of the Pops | MTV | Splendour in the Grass | Big Day Out | Falls Festival | Groovin the Moo | Laneway | Bluesfest | Tamworth Country Music Festival | Woodford Folk Festival | Soundwave | Stereosonic | Countdown — "A place to hear music, not a genre."
 - Def Jam | Sub Pop | Factory Records | Island Records | EMI | Sony Music | Rough Trade — "A record label, not a genre."
 - Spotify | iTunes | Apple Music | YouTube | SoundCloud | Radio | Vinyl | CD | MP3 — "A way of listening, not a genre."
 - Karaoke | Busking | Beatboxing | DJing | Remix | Cover — "Something you do with music, not a genre."

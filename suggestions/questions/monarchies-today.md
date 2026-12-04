@@ -32,12 +32,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Morocco — Maroc | Morroco | Kingdom of Morocco | Moroccan
 - Luxembourg — Luxemburg | Grand Duchy of Luxembourg | Lëtzebuerg | Luxembourger | Luxembourgish | Kingdom of Luxembourg
 - Liechtenstein — Lichtenstein | Principality of Liechtenstein | Liechtensteiner | Kingdom of Liechtenstein
-- New Zealand — NZ | Aotearoa | Dominion of New Zealand | New Zealander | Kiwi | Kingdom of New Zealand
+- New Zealand — NZ | Aotearoa | Dominion of New Zealand | New Zealander | Kiwi | Kingdom of New Zealand | Kiwiland | Godzone | Enzed | Shaky Isles
 - Bhutan — Druk Yul | Kingdom of Bhutan | Bhutanese
 
 ### Tier 3: known to fans (13)
 
-- Brunei — Brunei Darussalam | Bruneian | Kingdom of Brunei | Sultanate of Brunei
+- Brunei — Brunei Darussalam | Bruneian | Kingdom of Brunei | Sultanate of Brunei | Nation of Brunei | Nation of Brunei, the Abode of Peace
 - Vatican City — Vatican | Holy See | Vatican City State | Vatican State | State of the Vatican City | Città del Vaticano | State of Vatican City | City of the Vatican | Holy See Vatican
 - Qatar — State of Qatar | Qatari | Kingdom of Qatar | Emirate of Qatar
 - United Arab Emirates — UAE | Emirates | Emirati
@@ -69,9 +69,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 6: rare jackpots (2)
 
 - Tuvalu — Tuvalu islands | Ellice Islands | Tuvaluan
-- Papua New Guinea — PNG | Papua | New Guinea | Papua New Guinean
+- Papua New Guinea — PNG | Papua | New Guinea | Papua New Guinean | Independent State of Papua New Guinea
 
-## Refused on purpose (78)
+## Refused on purpose (82)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -122,19 +122,19 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sikkim — "A kingdom until it joined India in 1975."
 - Zanzibar — "Its sultan was overthrown in 1964."
 - Benin | Dahomey — "A republic. The old Kingdom of Benin, whose oba still reigns, lies in Nigeria."
-- Samoa — "Its head of state is elected for five-year terms, so it isn't counted as a monarchy."
+- Samoa | Western Samoa — "Its head of state is elected for five-year terms, so it isn't counted as a monarchy."
 - San Marino — "A republic, led by two captains regent who change every six months."
 - Vanuatu — "A republic since independence in 1980."
 - Prussia | Bavaria | Holy Roman Empire | Byzantine Empire | Byzantium | Mughal Empire | Persian Empire | Kingdom of the Two Sicilies | Papal States | Hejaz | Sardinia | Bohemia | Kingdom of England | Kingdom of Scotland | Kingdom of Great Britain | Saxony | Hyderabad | Manchukuo | Kingdom of Prussia — "A monarchy of the past, no longer a country."
-- Zulu Kingdom | Zululand | KwaZulu | Buganda | Ashanti | Asante | Bunyoro | Wallis and Futuna | Yogyakarta | Kingdom of Benin — "A kingdom within a larger country, not a sovereign state."
+- Zulu Kingdom | Zululand | KwaZulu | Buganda | Ashanti | Asante | Bunyoro | Wallis and Futuna | Yogyakarta | Kingdom of Benin | Zulu | Zulu nation | Bunyoro-Kitara | Tooro — "A kingdom within a larger country, not a sovereign state."
 - Johor | Kedah | Selangor | Perak | Pahang | Kelantan | Terengganu | Negeri Sembilan | Perlis | Dubai | Abu Dhabi | Sharjah | Fujairah | Ras Al Khaimah | Umm Al Quwain — "A state with its own ruler, inside a larger federation. Name the whole country."
 - Jersey | Guernsey | Isle of Man | Channel Islands | Sark | Alderney — "A Crown Dependency, not a sovereign state, though the King reigns there."
-- Bermuda | Gibraltar | Falkland Islands | Falklands | Cayman Islands | Turks and Caicos | British Virgin Islands | Anguilla | Montserrat | Saint Helena | Pitcairn Islands | Tokelau | Norfolk Island | Puerto Rico — "A dependent territory, not a sovereign state in its own right."
+- Bermuda | Gibraltar | Falkland Islands | Falklands | Cayman Islands | Turks and Caicos | British Virgin Islands | Anguilla | Montserrat | Saint Helena | Pitcairn Islands | Tokelau | Norfolk Island | Puerto Rico | Pitcairn | New Caledonia | French Polynesia | Tahiti | Christmas Island | Cocos Islands | Cocos (Keeling) Islands | Coral Sea Islands | American Samoa | Northern Mariana Islands | US Virgin Islands | Ascension Island | Tristan da Cunha | Heard Island | Australian Antarctic Territory — "A dependent territory, not a sovereign state in its own right."
 - Greenland | Faroe Islands | Faroes — "Part of the Danish Realm. Name the whole kingdom."
 - Aruba | Curaçao | Sint Maarten | Bonaire — "Part of the Kingdom of the Netherlands. Name the whole kingdom."
 - Cook Islands | Niue — "Self-governing in free association with New Zealand, it shares that country's monarch but isn't counted as a sovereign state."
-- Sealand | Principality of Sealand | Seborga | Hutt River | Hutt River Province | Principality of Hutt River — "A self-proclaimed micronation, not a recognised country."
-- Genovia | Wakanda | Narnia | Ruritania | Zamunda | Arendelle | Westeros | Florin | Gondor | Grand Fenwick | Latveria — "A kingdom of fiction."
+- Sealand | Principality of Sealand | Seborga | Hutt River | Hutt River Province | Principality of Hutt River | Kingdom of the Coral Sea Islands | Gay and Lesbian Kingdom of the Coral Sea Islands | Atlantium | Empire of Atlantium | Principality of Seborga | Liberland | Molossia | Republic of Molossia — "A self-proclaimed micronation, not a recognised country."
+- Genovia | Wakanda | Narnia | Ruritania | Zamunda | Arendelle | Westeros | Florin | Gondor | Grand Fenwick | Latveria | Andalasia | Far Far Away | Agrabah | Guilder | Aldovia | Lilliput | Camelot | Asgard | Hyrule | Mushroom Kingdom | Duchy of Grand Fenwick — "A kingdom of fiction."
 - Commonwealth | Commonwealth of Nations | British Commonwealth — "A family of nations, most of them republics."
 - Commonwealth realms — "A whole group of countries. Name one of them."
 - Scandinavia — "A region of three kingdoms. Name one of them."
@@ -147,9 +147,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Switzerland — "A federal republic, governed by a council of seven."
 - Dominica — "A republic since its independence in 1978."
 - Dominican Republic — "A republic, as its name says."
-- Cyprus | Botswana | Singapore | Kiribati | Nauru | Seychelles | Zimbabwe | Bangladesh | Cameroon | Namibia | Mozambique — "A republic from the day of its independence."
+- Cyprus | Botswana | Singapore | Kiribati | Nauru | Seychelles | Zimbabwe | Bangladesh | Cameroon | Namibia | Mozambique | Indonesia | Philippines | Timor-Leste | East Timor | Marshall Islands | Micronesia | Federated States of Micronesia | Israel | Chile — "A republic from the day of its independence."
 - Tanzania — "Tanganyika, its mainland, was briefly a realm. Tanzania has always been a republic."
 - Taiwan | Republic of China — "Governed as a republic, with an elected president."
 - Mongolia — "Its last monarch, the Bogd Khan, died in 1924."
 - Monarchy | Monarchies | Kingdom | Kingdoms | Constitutional monarchy | Absolute monarchy | Realm | Principality | Sultanate | Grand Duchy — "That's the kind of country. Name one."
 - King Charles | Charles III | King Charles III | The King | Queen | Queen Elizabeth | Emperor | Pope | Sultan | Emir | Grand Duke | Prince | The Crown — "A monarch, not a country. Name a country they reign over."
+- Tibet — "A region governed by China, not a sovereign state."
+- Kīngitanga | Kiingitanga | Māori King | Māori Queen | Maori King Movement — "The Māori King leads a movement within a country, not a sovereign state."
+- Hong Kong — "Part of China, a republic, since 1997."
+- Order of Malta | Sovereign Military Order of Malta | Knights of Malta | Knights Hospitaller | Malta Order — "A sovereign order of knights, with no country of its own."

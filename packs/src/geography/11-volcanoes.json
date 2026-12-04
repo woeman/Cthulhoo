@@ -1821,9 +1821,22 @@
     "Mount Wollumbin",
     "Wollumbin Volcano",
     "Tweed Volcano",
-    "Tweed Shield Volcano"
+    "Tweed Shield Volcano",
+    "Mount Tamborine",
+    "Tamborine Mountain",
+    "Tamborine"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Mount Tamborine",
+      "Tamborine Mountain",
+      "Tamborine"
+     ],
+     "line": "Tamborine is a plateau of old lava, not a volcano. The Tweed Volcano spilled it, so it counts as that."
+    }
+   ]
   },
   {
    "answer": "Budj Bim",
@@ -3789,6 +3802,61 @@
    "tier": 5
   },
   {
+   "answer": "Mount Shadwell",
+   "aliases": [
+    "Shadwell"
+   ],
+   "tier": 5,
+   "lore": "A volcano by Mortlake in Victoria's Western District, rich in olivine."
+  },
+  {
+   "answer": "Mount Kolor",
+   "tier": 5,
+   "lore": "A scoria cone by Penshurst in western Victoria."
+  },
+  {
+   "answer": "Newer Volcanics Province",
+   "aliases": [
+    "Newer Volcanic Province",
+    "Newer Volcanics",
+    "Victorian volcanic plains",
+    "Western Victorian volcanic plains"
+   ],
+   "tier": 5,
+   "lore": "More than 400 small volcanoes across western Victoria and south-east South Australia, the youngest a few thousand years old."
+  },
+  {
+   "answer": "Ebor Volcano",
+   "tier": 5,
+   "lore": "The worn-down remains of a shield volcano by Ebor in northern New South Wales."
+  },
+  {
+   "answer": "Focal Peak",
+   "aliases": [
+    "Focal Peak volcano"
+   ],
+   "tier": 5,
+   "lore": "The old central vent of a shield volcano in south-east Queensland's Scenic Rim."
+  },
+  {
+   "answer": "Takarunga",
+   "aliases": [
+    "Mount Victoria",
+    "Takarunga Mount Victoria"
+   ],
+   "tier": 5,
+   "lore": "A small cone in Devonport, one of the fifty-odd volcanoes of the Auckland volcanic field."
+  },
+  {
+   "answer": "Te Pane o Mataaho",
+   "aliases": [
+    "Māngere Mountain",
+    "Mount Mangere"
+   ],
+   "tier": 5,
+   "lore": "Māngere Mountain, one of the best-kept volcanic cones of Auckland."
+  },
+  {
    "answer": "Ol Doinyo Lengai",
    "aliases": [
     "Lengai"
@@ -4061,6 +4129,13 @@
     "Yellowstone Old Faithful"
    ],
    "reason": "A geyser, not a volcano, though the same underground heat drives it."
+  },
+  {
+   "answer": "Lava flow",
+   "aliases": [
+    "Molten rock"
+   ],
+   "reason": "What a volcano spills, not a volcano. Name one."
   }
  ],
  "decoys": [

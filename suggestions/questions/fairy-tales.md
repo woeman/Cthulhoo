@@ -6,7 +6,7 @@ Rules: Any fairy tale or folk tale, traditional or literary, from the Grimms, Pe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (635 answers)
+## Accepted now (637 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -39,7 +39,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thumbelina — Thumbelisa | Tommelise | Inchelina | Thumblina | Thumbalina | Little Tiny | Little Tiny, or Thumbelina
 - The Little Match Girl — The Little Match Seller | The Match Girl | The Little Matchstick Girl
 - The Pied Piper of Hamelin — Pied Piper | The Ratcatcher of Hamelin
-- The Elves and the Shoemaker — The Shoemaker and the Elves | The Elves
+- The Elves and the Shoemaker — The Shoemaker and the Elves | The Elves | The Elves and the Cobbler
 - Bluebeard — Barbe bleue | La Barbe bleue
 - Tom Thumb — Thumbling | Tom Thumbe | Thumbthick
 - The Twelve Dancing Princesses — The Shoes That Were Danced to Pieces | The Worn-Out Dancing Shoes | The Dancing Princesses | The Twelve Princesses
@@ -105,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Akbar and Birbal — Akbar Birbal | Birbal | Akbar and Birbal Stories | Akbar-Birbal Tales
 - The Sorcerer's Apprentice — Der Zauberlehrling
 
-### Tier 4: obscure (100)
+### Tier 4: obscure (101)
 
 - The Girl Without Hands — The Handless Maiden | The Maiden Without Hands | The Armless Maiden
 - Faithful John — Trusty John | Faithful Johannes
@@ -207,8 +207,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiddalik — Tiddalick | Tiddalik the Frog | Tiddalick the Frog
 - The Spirit in the Bottle — The Spirit in the Glass Bottle
 - One-Eye, Two-Eyes and Three-Eyes — Little One-Eye, Little Two-Eyes and Little Three-Eyes | Little Two-Eyes
+- The Swan Maiden — The Swan Maidens
 
-### Tier 5: expert (447)
+### Tier 5: expert (448)
 
 - The Mouse, the Bird and the Sausage
 - Clever Gretel
@@ -298,7 +299,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Vinegar — The Story of Mr Vinegar
 - The Laidly Worm — The Laidly Worm of Spindleston Heugh
 - Soria Moria Castle — Soria Moria
-- The Lad Who Went to the North Wind
+- The Lad Who Went to the North Wind — The Boy Who Went to the North Wind
 - The Mastermaid
 - The Three Princesses of Whiteland
 - The Cat on the Dovrefell
@@ -657,17 +658,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Everything in Its Proper Place
 - The Story of the Year
 - She Was Good for Nothing
+- Why the Sky Is Far Away — Why the Sky Is So Far Away | Why the Sky Is Far Away from the Earth
 
 ### Tier 6: rare jackpots (2)
 
 - The Three Princes of Serendip — The Three Princes of Serendippo | Three Princes of Sarandib
 - The Buried Moon — The Dead Moon
 
-## Refused on purpose (40)
+## Refused on purpose (45)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- The Tortoise and the Hare | The Hare and the Tortoise | The Boy Who Cried Wolf | The Ant and the Grasshopper | The Fox and the Grapes | The Lion and the Mouse | The Town Mouse and the Country Mouse | The Goose That Laid the Golden Eggs | The North Wind and the Sun | The Crow and the Pitcher | The Wolf in Sheep's Clothing | The Fox and the Crow | The Dog and His Reflection | The Grasshopper and the Ant | The Ant and the Dove | The Mouse and the Lion | The Country Mouse and the Town Mouse | The City Mouse and the Country Mouse | Sour Grapes | The Thirsty Crow | The Fox and the Stork | The Frog and the Ox | The Dog in the Manger | The Milkmaid and Her Pail | The Fox and the Goat | The Wolf and the Crane | The Frogs Who Desired a King | Androcles and the Lion | The Wind and the Sun — "One of Aesop's fables, not a fairy tale."
+- The Tortoise and the Hare | The Hare and the Tortoise | The Boy Who Cried Wolf | The Ant and the Grasshopper | The Fox and the Grapes | The Lion and the Mouse | The Town Mouse and the Country Mouse | The Goose That Laid the Golden Eggs | The North Wind and the Sun | The Crow and the Pitcher | The Wolf in Sheep's Clothing | The Fox and the Crow | The Dog and His Reflection | The Grasshopper and the Ant | The Ant and the Dove | The Mouse and the Lion | The Country Mouse and the Town Mouse | The City Mouse and the Country Mouse | Sour Grapes | The Thirsty Crow | The Fox and the Stork | The Frog and the Ox | The Dog in the Manger | The Milkmaid and Her Pail | The Fox and the Goat | The Wolf and the Crane | The Frogs Who Desired a King | Androcles and the Lion | The Wind and the Sun | Androcles | Belling the Cat | The Oak and the Reed | The Lion's Share — "One of Aesop's fables, not a fairy tale."
 - Panchatantra | Jataka tales | Hitopadesha | The Monkey and the Crocodile | The Blue Jackal | The Lion and the Rabbit | The Talkative Tortoise | The Loyal Mongoose — "Indian fables, not fairy tales."
 - Humpty Dumpty | Old Mother Hubbard | Little Bo Peep | Jack and Jill | Little Miss Muffet | Three Blind Mice | Old King Cole | Simple Simon | Little Boy Blue | Hey Diddle Diddle | Baa Baa Black Sheep | Mary Had a Little Lamb | The Grand Old Duke of York | Hickory Dickory Dock | Little Jack Horner | Georgie Porgie | The Old Woman Who Lived in a Shoe | There Was an Old Woman Who Lived in a Shoe | Twinkle Twinkle Little Star | Ring a Ring o' Roses | Ring Around the Rosie | Sing a Song of Sixpence | Who Killed Cock Robin | The House That Jack Built | Wee Willie Winkie | Jack Sprat | Mary Mary Quite Contrary | Pop Goes the Weasel | London Bridge Is Falling Down | Incy Wincy Spider | Itsy Bitsy Spider | Rock-a-bye Baby | Oranges and Lemons | Polly Put the Kettle On | The Muffin Man | Doctor Foster | Solomon Grundy | Peter Piper | Goosey Goosey Gander | Ding Dong Bell | Tom Tom the Piper's Son | Little Tommy Tucker | Three Little Kittens — "A nursery rhyme, not a fairy tale."
 - Mother Goose | Tales of Mother Goose | Mother Goose Tales — "Perrault's tales went out under her name, but which tale?"
@@ -680,24 +682,24 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - The Little Prince | Le Petit Prince — "A novella by Antoine de Saint-Exupéry."
 - The Hobbit | The Lord of the Rings — "A novel by J. R. R. Tolkien."
 - A Christmas Carol — "A ghost story by Charles Dickens."
-- Shrek | Enchanted | Into the Woods — "A film or a show that sends fairy tales up, not a fairy tale itself."
+- Shrek | Enchanted | Into the Woods | Shrek the Musical | Shrek 2 | Hoodwinked — "A film or a show that sends fairy tales up, not a fairy tale itself."
 - Frozen — "A Disney film, loosely based on The Snow Queen."
 - Tangled — "A Disney film of Rapunzel."
 - Maleficent — "A film, and the villain of Sleeping Beauty."
 - Moana | Encanto | Brave | Zootopia — "A Disney film, not a fairy tale."
-- Prince Charming | Fairy Godmother | Big Bad Wolf | Wicked Stepmother | Evil Queen | Seven Dwarfs | Wicked Witch | Belle | The Beast | Ariel | Tinker Bell | Geppetto | Jiminy Cricket | Captain Hook | Genie — "A character, not a tale. Which tale?"
+- Prince Charming | Fairy Godmother | Big Bad Wolf | Wicked Stepmother | Evil Queen | Seven Dwarfs | Wicked Witch | Belle | The Beast | Ariel | Tinker Bell | Geppetto | Jiminy Cricket | Captain Hook | Genie | Ivan Tsarevich | Jack Frost — "A character, not a tale. Which tale?"
 - Pandora's Box | King Midas | Midas | Icarus | Orpheus and Eurydice | Medusa | Perseus | Theseus and the Minotaur | Narcissus | Persephone | Hercules | Heracles | Jason and the Argonauts | Jason and the Golden Fleece | The Golden Fleece | Odysseus | The Odyssey | Trojan Horse | Prometheus | Daedalus and Icarus | Demeter and Persephone | Hades and Persephone | Pygmalion | Arachne | Echo and Narcissus | Baucis and Philemon | Atalanta | Pegasus — "A Greek myth, not a fairy tale."
 - Robin Hood | Maid Marian | Little John | Friar Tuck | Sheriff of Nottingham | Robin Hood and Little John — "Robin Hood's ballads and legends don't count here."
 - The Call of Cthulhu | Cthulhu — "A horror story by H. P. Lovecraft, not a fairy tale."
 - Narnia | The Lion, the Witch and the Wardrobe | The Chronicles of Narnia — "Novels by C. S. Lewis."
 - The Canterville Ghost — "A comic ghost story by Oscar Wilde, not one of his fairy tales."
-- The Gruffalo | The Very Hungry Caterpillar | Where the Wild Things Are | The Paper Bag Princess | The Tiger Who Came to Tea | Room on the Broom | The Snail and the Whale | Stick Man | The Cat in the Hat | Green Eggs and Ham | The Stinky Cheese Man | Possum Magic | Where Is the Green Sheep? | Wombat Stew | Edward the Emu | Diary of a Wombat | Pig the Pug | The Very Cranky Bear | Hairy Maclary | Hairy Maclary from Donaldson's Dairy | Peter Rabbit | The Tale of Peter Rabbit | The Little Engine That Could | Snugglepot and Cuddlepie | Blinky Bill — "A picture book, not a fairy tale."
+- The Gruffalo | The Very Hungry Caterpillar | Where the Wild Things Are | The Paper Bag Princess | The Tiger Who Came to Tea | Room on the Broom | The Snail and the Whale | Stick Man | The Cat in the Hat | Green Eggs and Ham | The Stinky Cheese Man | Possum Magic | Where Is the Green Sheep? | Wombat Stew | Edward the Emu | Diary of a Wombat | Pig the Pug | The Very Cranky Bear | Hairy Maclary | Hairy Maclary from Donaldson's Dairy | Peter Rabbit | The Tale of Peter Rabbit | The Little Engine That Could | Snugglepot and Cuddlepie | Blinky Bill | The Grinch | How the Grinch Stole Christmas | The Polar Express | The Three Little Wolves and the Big Bad Pig | Koala Lou | Grug | The Bunyip of Berkeley's Creek | Magic Beach | Animalia | Where the Forest Meets the Sea | Mr Archimedes' Bath | Who Sank the Boat? | Hattie and the Fox | Thelma the Unicorn | Guess How Much I Love You | Dear Zoo | We're Going on a Bear Hunt | Each Peach Pear Plum | Owl Babies | The Rainbow Fish | Giraffes Can't Dance | Are We There Yet? — "A picture book, not a fairy tale."
 - The Legend of Sleepy Hollow | Sleepy Hollow | The Headless Horseman — "A ghost story by Washington Irving, not a fairy tale."
 - King Arthur | Merlin | Camelot | Excalibur | The Sword in the Stone | Lancelot | Guinevere | The Holy Grail | Sir Gawain and the Green Knight | The Green Knight | Knights of the Round Table — "From the legends of King Arthur, which don't count here."
 - Beowulf | Gilgamesh | The Epic of Gilgamesh | The Kalevala | The Nibelungenlied | The Song of Roland — "An epic poem, not a fairy tale."
 - A Little Princess | The Secret Garden | Sara Crewe — "A novel by Frances Hodgson Burnett."
 - Swan Lake | The Swan Princess — "A ballet and the films made from it, not a fairy tale, though it borrows from them."
-- The Princess Bride | Stardust | Coraline | The NeverEnding Story | Howl's Moving Castle | Ella Enchanted | The Princess and the Goblin | At the Back of the North Wind | The Wind in the Willows | The Wonderful Adventures of Nils | The Magic Pudding | Winnie-the-Pooh | Seven Little Australians | Dot and the Kangaroo | The Muddle-Headed Wombat — "A novel, not a fairy tale."
+- The Princess Bride | Stardust | Coraline | The NeverEnding Story | Howl's Moving Castle | Ella Enchanted | The Princess and the Goblin | At the Back of the North Wind | The Wind in the Willows | The Wonderful Adventures of Nils | The Magic Pudding | Winnie-the-Pooh | Seven Little Australians | Dot and the Kangaroo | The Muddle-Headed Wombat | Charlie and the Chocolate Factory | Matilda | The BFG | James and the Giant Peach | Fantastic Mr Fox | Watership Down | Black Beauty | Heidi | Anne of Green Gables | Little Women | Pollyanna | Charlotte's Web | Stuart Little | The Ocean at the End of the Lane | Journey to the West | Harry Potter — "A novel, not a fairy tale."
 - Spirited Away | Labyrinth | Pan's Labyrinth | Ever After | Mirror Mirror | Snow White and the Huntsman | Three Hazelnuts for Cinderella | Three Wishes for Cinderella | Princess Mononoke — "A film, not a fairy tale."
 - Wicked | Wicked: For Good — "A novel, a musical and two films spun from Oz, not a fairy tale."
 - Struwwelpeter | Shockheaded Peter | Slovenly Peter | Max and Moritz — "Cautionary tales in verse, not fairy tales."
@@ -707,3 +709,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - La Fontaine | Jean de La Fontaine | Ivan Krylov | Krylov | Aesop | Aesop's Fables — "Fables, and the writers who told them, don't count here."
 - Fairy tale | Fairy story | Folk tale | Once upon a time | Happily ever after — "Which one? The deep wants a title."
 - Poisoned apple | Magic mirror | Gingerbread house | Pumpkin carriage | Magic beans — "A thing from a tale, not the tale itself. Which tale?"
+- Rudolph the Red-Nosed Reindeer | Rudolph | Frosty the Snowman | Frosty | Jingle Bells | Santa Claus Is Coming to Town — "A Christmas song or story, not a fairy tale."
+- The Night Before Christmas | 'Twas the Night Before Christmas | A Visit from St. Nicholas | A Visit from Saint Nicholas — "A Christmas poem, not a fairy tale."
+- The Owl and the Pussycat | The Jumblies | The Pobble Who Has No Toes — "A nonsense poem by Edward Lear, not a fairy tale."
+- The Gift of the Magi — "A short story by O. Henry, not a fairy tale."
+- Revolting Rhymes | Roald Dahl's Revolting Rhymes — "Roald Dahl's verse twists on old tales. Name a tale he twisted."

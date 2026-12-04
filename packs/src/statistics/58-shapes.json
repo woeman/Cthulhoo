@@ -140,7 +140,8 @@
    "aliases": [
     "Circular cylinder",
     "Right circular cylinder",
-    "Cylindrical"
+    "Cylindrical",
+    "Cylinda"
    ],
    "tier": 1,
    "lenient": [
@@ -1222,6 +1223,9 @@
   },
   {
    "answer": "Star polygon",
+   "aliases": [
+    "Polygram"
+   ],
    "tier": 4
   },
   {
@@ -2470,6 +2474,14 @@
     "100000-gon"
    ],
    "tier": 4
+  },
+  {
+   "answer": "L-shape",
+   "aliases": [
+    "L-shaped"
+   ],
+   "tier": 4,
+   "lore": "A six-sided figure shaped like the letter L, a favourite of area problems."
   },
   {
    "answer": "Cissoid",
@@ -3875,6 +3887,11 @@
    ]
   },
   {
+   "answer": "Gyroid",
+   "tier": 5,
+   "lore": "An endlessly repeating curved surface that splits space into two tangled mazes."
+  },
+  {
    "answer": "Gömböc",
    "tier": 6,
    "lore": "A shape that always rights itself, like a tortoise. Two Hungarian mathematicians proved such a shape could exist and made one in 2006."
@@ -3942,6 +3959,13 @@
     "Golden ratio"
    ],
    "reason": "A number, not a shape."
+  },
+  {
+   "answer": "Bermuda Triangle",
+   "aliases": [
+    "Devil's Triangle"
+   ],
+   "reason": "A stretch of sea with a spooky name, not a shape."
   }
  ],
  "section": "Graphs"

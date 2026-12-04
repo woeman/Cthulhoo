@@ -46,7 +46,8 @@
     "Virgin",
     "Virgin Airlines",
     "Virgin Air",
-    "Virgin Airways"
+    "Virgin Airways",
+    "VS"
    ],
    "tier": 1
   },
@@ -57,7 +58,8 @@
     "Emirates Airline",
     "Emirates SkyCargo",
     "Emirates Airways",
-    "Emirates Air"
+    "Emirates Air",
+    "EK"
    ],
    "tier": 1
   },
@@ -69,14 +71,16 @@
     "Lufthansa German Airlines",
     "Lufthansa CityLine",
     "Lufthansa Airways",
-    "Lufthansa Air"
+    "Lufthansa Air",
+    "LH"
    ],
    "tier": 1
   },
   {
    "answer": "Air France",
    "aliases": [
-    "Air France Cargo"
+    "Air France Cargo",
+    "AF"
    ],
    "tier": 1
   },
@@ -90,7 +94,8 @@
     "KLM Cityhopper",
     "KLM Cargo",
     "KLM Air",
-    "KLM Airways"
+    "KLM Airways",
+    "KL"
    ],
    "tier": 1,
    "lore": "Founded in 1919, it is the oldest airline still flying under its original name."
@@ -142,7 +147,10 @@
     "Quantis",
     "Kantas",
     "Qantas Freight",
-    "Quantas"
+    "Quantas",
+    "Flying Kangaroo",
+    "Spirit of Australia",
+    "QF"
    ],
    "tier": 1,
    "lore": "Its name began as an acronym: Queensland and Northern Territory Aerial Services."
@@ -208,7 +216,8 @@
     "Qatar Airways Cargo",
     "Qatar Air",
     "Qatar Airlines",
-    "Qatar Cargo"
+    "Qatar Cargo",
+    "QR"
    ],
    "tier": 2
   },
@@ -218,7 +227,8 @@
     "Etihad Airways",
     "Etihad Airlines",
     "Etihad Cargo",
-    "Etihad Air"
+    "Etihad Air",
+    "EY"
    ],
    "tier": 2
   },
@@ -229,7 +239,8 @@
     "Singapore Air",
     "Singapore Airlines Cargo",
     "Singapore",
-    "Singapore Airways"
+    "Singapore Airways",
+    "SQ"
    ],
    "tier": 2
   },
@@ -240,7 +251,8 @@
     "Cathay Pacific Airways",
     "Cathay Pacific Airlines",
     "Cathay Airlines",
-    "Cathay Airways"
+    "Cathay Airways",
+    "CX"
    ],
    "tier": 2
   },
@@ -335,7 +347,8 @@
     "Turkish Cargo",
     "Türk Hava Yolları",
     "Turkish Air",
-    "Turkish Airways"
+    "Turkish Airways",
+    "TK"
    ],
    "tier": 2
   },
@@ -396,7 +409,8 @@
     "Tasman Empire Airways",
     "Tasman Empire Airways Limited",
     "Air New Zealand Link",
-    "TEAL"
+    "TEAL",
+    "NZ"
    ],
    "tier": 2
   },
@@ -408,7 +422,8 @@
     "V Australia",
     "Pacific Blue",
     "Virgin Australia Airlines",
-    "Virgin Australia Airways"
+    "Virgin Australia Airways",
+    "VA"
    ],
    "tier": 2
   },
@@ -584,7 +599,9 @@
    "aliases": [
     "Jetstar Airways",
     "Jetstar Asia",
-    "Jetstar Airlines"
+    "Jetstar Airlines",
+    "JQ",
+    "Jetstar Airways Australia"
    ],
    "tier": 2
   },
@@ -1370,7 +1387,9 @@
     "Continental Express",
     "Continental Micronesia",
     "Continental Airways",
-    "Continental Air"
+    "Continental Air",
+    "Air Micronesia",
+    "Air Mike"
    ],
    "tier": 3
   },
@@ -1473,7 +1492,8 @@
     "Ansett Australia",
     "Ansett Airlines",
     "Ansett Airways",
-    "Ansett Air"
+    "Ansett Air",
+    "Ansett-ANA"
    ],
    "tier": 3
   },
@@ -3900,6 +3920,10 @@
   },
   {
    "answer": "Myanmar Airways International",
+   "aliases": [
+    "Myanmar Airways",
+    "MAI"
+   ],
    "tier": 5
   },
   {
@@ -4099,7 +4123,8 @@
    "answer": "Compass Airlines",
    "aliases": [
     "Compass Airways",
-    "Compass Air"
+    "Compass Air",
+    "Compass"
    ],
    "tier": 5
   },
@@ -6518,9 +6543,11 @@
    "answer": "Sriwijaya Air",
    "aliases": [
     "Sriwijaya Airlines",
-    "Sriwijaya Airways"
+    "Sriwijaya Airways",
+    "Sriwijaya"
    ],
-   "tier": 5
+   "tier": 5,
+   "lore": "An Indonesian airline based in Jakarta."
   },
   {
    "answer": "Super Air Jet",
@@ -6992,7 +7019,8 @@
    "answer": "Australian National Airways",
    "aliases": [
     "Australian National Airlines",
-    "Australian National Air"
+    "Australian National Air",
+    "ANA Australia"
    ],
    "tier": 5
   },
@@ -7125,6 +7153,9 @@
   },
   {
    "answer": "Airlines of New South Wales",
+   "aliases": [
+    "Airlines of NSW"
+   ],
    "tier": 5
   },
   {
@@ -7133,7 +7164,11 @@
   },
   {
    "answer": "Sunstate Airlines",
-   "tier": 5
+   "aliases": [
+    "Sunstate"
+   ],
+   "tier": 5,
+   "lore": "A Queensland regional airline, later folded into QantasLink."
   },
   {
    "answer": "Southern Australia Airlines",
@@ -7190,7 +7225,8 @@
    "aliases": [
     "Cobham Aviation",
     "Cobham Aviation Services",
-    "National Jet"
+    "National Jet",
+    "Cobham"
    ],
    "tier": 5
   },
@@ -7204,6 +7240,94 @@
   {
    "answer": "Pel-Air",
    "tier": 5
+  },
+  {
+   "answer": "FlyPelican",
+   "aliases": [
+    "Pelican Airlines"
+   ],
+   "tier": 5,
+   "lore": "A regional airline from Newcastle, New South Wales, flying since 2014."
+  },
+  {
+   "answer": "Aeropelican",
+   "aliases": [
+    "Aeropelican Air Services"
+   ],
+   "tier": 5,
+   "lore": "A small airline that flew between Newcastle's Belmont airfield and Sydney from 1968."
+  },
+  {
+   "answer": "Skippers Aviation",
+   "aliases": [
+    "Skippers"
+   ],
+   "tier": 5,
+   "lore": "A Perth airline flying to Western Australia's mining towns."
+  },
+  {
+   "answer": "Nexus Airlines",
+   "aliases": [
+    "Nexus"
+   ],
+   "tier": 5,
+   "lore": "A regional airline launched in Western Australia in 2023."
+  },
+  {
+   "answer": "Flight West Airlines",
+   "aliases": [
+    "Flight West"
+   ],
+   "tier": 5,
+   "lore": "A Queensland regional airline of the 1980s and 1990s."
+  },
+  {
+   "answer": "Airlines of South Australia",
+   "tier": 5,
+   "lore": "An Ansett regional airline flying out of Adelaide from 1959."
+  },
+  {
+   "answer": "Air Whitsunday",
+   "tier": 5,
+   "lore": "Seaplanes flying out to the Whitsunday Islands and the Great Barrier Reef."
+  },
+  {
+   "answer": "Hardy Aviation",
+   "tier": 5,
+   "lore": "A Darwin airline serving remote Northern Territory communities."
+  },
+  {
+   "answer": "Brindabella Airlines",
+   "tier": 5,
+   "lore": "A Canberra regional airline that flew until 2013."
+  },
+  {
+   "answer": "Kiwi Regional Airlines",
+   "aliases": [
+    "Kiwi Regional"
+   ],
+   "tier": 5,
+   "lore": "A short-lived New Zealand regional airline, flying in 2015 and 2016."
+  },
+  {
+   "answer": "Air Loyauté",
+   "tier": 5,
+   "lore": "New Caledonia's domestic airline, flying to the Loyalty Islands."
+  },
+  {
+   "answer": "Eagle Airways",
+   "tier": 5,
+   "lore": "A New Zealand regional airline that flew as Air New Zealand Link."
+  },
+  {
+   "answer": "Air Timor",
+   "tier": 5,
+   "lore": "A small airline of Timor-Leste, flying from Dili."
+  },
+  {
+   "answer": "Armavia",
+   "tier": 5,
+   "lore": "Armenia's national airline until 2013."
   },
   {
    "answer": "Aéropostale",
@@ -7296,7 +7420,16 @@
     "Charles de Gaulle",
     "Dubai International",
     "Heathrow Airport",
-    "Manchester Airport"
+    "Manchester Airport",
+    "Sydney Airport",
+    "Kingsford Smith Airport",
+    "Tullamarine",
+    "Melbourne Airport",
+    "Brisbane Airport",
+    "Perth Airport",
+    "Adelaide Airport",
+    "Auckland Airport",
+    "Western Sydney Airport"
    ],
    "reason": "An airport, not an airline."
   },
@@ -7351,12 +7484,18 @@
    "answer": "Oceanic Airlines",
    "aliases": [
     "Oceanic",
-    "Ajira Airways"
+    "Ajira Airways",
+    "Oceanic Flight 815",
+    "Oceanic 815"
    ],
    "reason": "Fictional: it flies only in films and on television, Lost among them."
   },
   {
    "answer": "Virgin Galactic",
+   "aliases": [
+    "SpaceX",
+    "Blue Origin"
+   ],
    "reason": "A space-tourism company, not an airline."
   },
   {
@@ -7371,6 +7510,31 @@
     "RFDS"
    ],
    "reason": "An air ambulance, and an Australian treasure, but not an airline."
+  },
+  {
+   "answer": "Velocity",
+   "aliases": [
+    "Velocity Frequent Flyer",
+    "Qantas Frequent Flyer",
+    "Frequent flyer",
+    "Qantas Points",
+    "KrisFlyer",
+    "Skywards",
+    "AAdvantage",
+    "Asia Miles"
+   ],
+   "reason": "A frequent flyer scheme, not an airline."
+  },
+  {
+   "answer": "Boeing 737",
+   "aliases": [
+    "737",
+    "747",
+    "A320",
+    "Airbus A320",
+    "Aeroplane"
+   ],
+   "reason": "A plane, not an airline."
   }
  ],
  "section": "Brands"

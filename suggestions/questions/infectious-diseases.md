@@ -6,7 +6,7 @@ Rules: Any disease caused by a germ, in people, animals or plants, under any nam
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (331 answers)
+## Accepted now (335 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,8 +15,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Common cold — Cold | Head cold | Rhinovirus | Colds | Upper respiratory tract infection | URTI | URI
 - Influenza — Flu | Flu virus | Grippe | La grippe | Asian flu | Hong Kong flu | Russian flu | Seasonal flu | Flu A | Flu B | H3N2 | Influenza A | Influenza B
 - COVID-19 — Covid | Coronavirus | SARS-CoV-2 | Corona | Long Covid | Covid-19 virus | Omicron | Delta variant | Covid pneumonia | Rona | Da rona | Delta | Omicron variant
-- Chickenpox — Varicella
-- Measles — Rubeola
+- Chickenpox — Varicella | Chicken pocks
+- Measles — Rubeola | Morbilli
 - Malaria — Ague | Marsh fever | Paludism | Roman fever | Plasmodium | Malaria fever | Blackwater fever
 - Tuberculosis — TB | Consumption | Phthisis | White plague | Great white plague | Pulmonary tuberculosis | Mycobacterium tuberculosis
 - HIV/AIDS — HIV | AIDS | HIV virus | Human immunodeficiency virus | Acquired immunodeficiency syndrome | Acquired immune deficiency syndrome | AIDS virus
@@ -105,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lassa fever — Lassa | Lassa virus
 - Marburg virus disease — Marburg | Marburg fever | Marburg virus
 - Hantavirus — Hantavirus pulmonary syndrome
-- West Nile fever — West Nile virus | West Nile
+- West Nile fever — West Nile virus | West Nile | Kunjin | Kunjin virus | Kunjin disease
 - Chikungunya
 - MERS — Middle East respiratory syndrome | Camel flu
 - Creutzfeldt-Jakob disease — CJD | Variant CJD | vCJD | Creutzfeldt-Jakob
@@ -148,7 +148,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trench fever
 - Paratyphoid
 - Shigellosis — Shigella
-- Meningococcal disease — Meningococcal septicaemia | Meningococcal septicemia | Meningococcus | Meningococcal meningitis | MenB | MenC | Neisseria meningitidis
+- Meningococcal disease — Meningococcal septicaemia | Meningococcal septicemia | Meningococcus | Meningococcal meningitis | MenB | MenC | Neisseria meningitidis | Meningococcal | Meningo
 - Necrotising fasciitis — Necrotizing fasciitis | Flesh-eating disease | Flesh-eating bacteria
 - Toxic shock syndrome — TSS | Toxic shock
 - Yaws — Framboesia
@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trichinosis — Trichinellosis | Trichinella
 - Mange — Sarcoptic mange | Demodectic mange
 - Nipah virus — Nipah
-- Japanese encephalitis
+- Japanese encephalitis — Japanese B encephalitis
 - Tick-borne encephalitis
 - Kuru
 - Scrapie
@@ -188,7 +188,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cat flu — Feline flu | Feline calicivirus | Feline herpesvirus
 - Squirrelpox — Squirrelpox virus
 
-### Tier 5: expert (163)
+### Tier 5: expert (167)
 
 - Sweating sickness — English sweat | English sweating sickness | Sudor anglicus
 - Scrofula — King's evil
@@ -232,9 +232,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kyasanur Forest disease
 - Omsk haemorrhagic fever — Omsk hemorrhagic fever
 - Oropouche fever — Oropouche
-- Ross River fever — Ross River virus
+- Ross River fever — Ross River virus | Ross River | RRV | Ross River disease | Epidemic polyarthritis
 - Mayaro fever — Mayaro virus | Mayaro
-- Murray Valley encephalitis
+- Murray Valley encephalitis — Australian encephalitis | Australian X disease | MVE
 - Eastern equine encephalitis — Triple E | EEE
 - Western equine encephalitis
 - Venezuelan equine encephalitis
@@ -306,7 +306,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grey mould — Gray mold | Botrytis
 - Damping off
 - Cordyceps — Ophiocordyceps | Zombie ant fungus
-- H. pylori infection — H. pylori | Helicobacter pylori | Stomach ulcer | Peptic ulcer | Gastric ulcer
+- H. pylori infection — H. pylori | Helicobacter pylori | Stomach ulcer | Peptic ulcer | Gastric ulcer | Helicobacter | Helicobacter infection
 - Tooth decay — Dental caries | Caries
 - Gum disease — Periodontitis | Gingivitis | Periodontal disease
 - Lungworm — Lungworms
@@ -353,6 +353,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phytophthora dieback — Dieback | Jarrah dieback | Phytophthora cinnamomi
 - Queensland tick typhus — Tick typhus | Rickettsia australis
 - Usutu virus — Usutu
+- Swimmer's itch — Cercarial dermatitis
+- Tropical ulcer — Tropical phagedenic ulcer
+- Parainfluenza — Human parainfluenza | Parainfluenza virus | HPIV
+- Human metapneumovirus — Metapneumovirus | HMPV
 
 ### Tier 6: rare jackpots (2)
 

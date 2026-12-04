@@ -6,13 +6,13 @@ Rules: Any fungus, wild or cultivated, as a group or a single species: mushrooms
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (370 answers)
+## Accepted now (373 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (13)
 
-- Button Mushroom — Button | White mushroom | White button mushroom | Common mushroom | Cultivated mushroom | Champignon | Champignon de Paris | Agaricus bisporus | Paris mushroom
+- Button Mushroom — Button | White mushroom | White button mushroom | Common mushroom | Cultivated mushroom | Champignon | Champignon de Paris | Agaricus bisporus | Paris mushroom | Cup mushroom | Cup mushrooms
 - Portobello — Portabella | Portobella | Portabello | Flat mushroom | Open cap mushroom | Portobello fungus | Portobello mushroom
 - Shiitake — Shitake | Black forest mushroom | Chinese black mushroom | Xianggu | Lentinula edodes | Lentinus edodes | Shiitake fungus | Shiitake mushroom
 - Oyster Mushroom — Oyster | Pearl oyster | Grey oyster | Tree oyster | Hiratake | Dhingri | Pleurotus | Pleurotus ostreatus | Gray oyster
@@ -32,12 +32,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Field Mushroom — Meadow mushroom | Agaricus campestris | Rosé des prés | Prataiolo
 - Enoki — Enokitake | Golden needle mushroom | Enoki fungus | Enoki mushroom
 - Maitake — Hen of the woods | Sheep's head | Ram's head | Grifola frondosa | Maitake fungus | Maitake mushroom
-- King Oyster — King trumpet | French horn mushroom | Eryngii | Eringi | Pleurotus eryngii | King Oyster fungus | King Oyster mushroom
+- King Oyster — King trumpet | French horn mushroom | Eryngii | Eringi | Pleurotus eryngii | King Oyster fungus | King Oyster mushroom | King brown | King brown mushroom | King browns
 - Matsutake — Pine mushroom | Tricholoma matsutake | Matsutake fungus | Matsutake mushroom | American matsutake | White matsutake | Tricholoma magnivelare | Tricholoma murrillianum | Songi
 - Wood Ear — Black fungus | Cloud ear | Tree ear | Kikurage | Auricularia | Wood Ear fungus | Wood Ear mushroom | Ear fungus | Mu er | Mook yee
 - Lion's Mane — Monkey head mushroom | Pom pom mushroom | Bearded tooth | Hericium erinaceus | Hericium | Lion's Mane fungus | Lion's Mane mushroom | Monkey head | Monkey's head | Hou tou gu | Houtou | Yamabushitake
 - Reishi — Lingzhi | Ganoderma | Ganoderma lucidum | Reishi fungus | Reishi mushroom | Lacquered bracket | Varnish shelf | Hemlock varnish shelf | Hemlock reishi
-- Cordyceps — Cordyceps militaris | Scarlet caterpillar club | Cordyceps fungus | Cordyceps mushroom
+- Cordyceps — Cordyceps militaris | Scarlet caterpillar club | Cordyceps fungus | Cordyceps mushroom | Last of Us fungus | Last of Us cordyceps
 - Chicken of the Woods — Sulphur shelf | Chicken mushroom | Chicken fungus | Laetiporus | Laetiporus sulphureus | Sulfur shelf | Laetiporus sulfureus | Chicken of the Woods fungus | Chicken of the Woods mushroom
 - Puffball — Puffball fungus | Puffball mushroom
 - Giant Puffball — Calvatia gigantea | Giant Puffball fungus | Giant Puffball mushroom
@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parasol Mushroom — Parasol | Macrolepiota procera | Coulemelle | Mazza di tamburo
 - Destroying Angel — Death angel | Amanita virosa | Amanita bisporigera | Amanita ocreata | Destroying Angel fungus | Destroying Angel mushroom
 - Liberty Cap — Psilocybe semilanceata | Liberty Cap fungus | Liberty Cap mushroom
-- Black Truffle — Périgord truffle | Perigord black truffle | French black truffle | Tuber melanosporum | Black Truffle fungus | Tartufo nero | Truffe noire | Tasmanian truffle | Australian truffle
+- Black Truffle — Périgord truffle | Perigord black truffle | French black truffle | Tuber melanosporum | Black Truffle fungus | Tartufo nero | Truffe noire | Tasmanian truffle | Australian truffle | Canberra truffle | Canberra black truffle
 - White Truffle — Alba truffle | Piedmont truffle | Italian white truffle | Tuber magnatum | White Truffle fungus | Tartufo bianco
 - Bolete — Boletus | Bolete fungus | Bolete mushroom
 - Bracket Fungus — Bracket | Polypore | Shelf fungus | Conk | Shelf mushroom
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mildew — Mildew fungus
 - Rust — Rust fungus | Rose rust | Leek rust | Hollyhock rust | Mint rust | Bean rust | Pear rust | Plum rust | Crown rust | Corn rust | Common rust | Fuchsia rust | Pelargonium rust | Geranium rust | Asparagus rust | Oat rust | Sunflower rust
 - Lichen — Lichen fungus | Crustose lichen | Foliose lichen | Fruticose lichen
-- Turkey Tail — Trametes versicolor | Coriolus | Turkey Tail fungus | Turkey Tail mushroom
+- Turkey Tail — Trametes versicolor | Coriolus | Turkey Tail fungus | Turkey Tail mushroom | Trametes
 - Jelly Ear — Judas's ear | Judas ear | Auricularia auricula-judae | Jelly Ear fungus | Jelly Ear mushroom
 
 ### Tier 3: known to fans (66)
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Witches' Butter — Witch's butter | Tremella mesenterica | Witches' Butter fungus | Witches' Butter mushroom
 - Jelly Fungus — Jelly fungi
 - Straw Mushroom — Paddy straw mushroom | Volvariella volvacea
-- Beech Mushroom — Shimeji | Bunashimeji | Hon-shimeji | Brown beech mushroom | White beech mushroom | Hypsizygus
+- Beech Mushroom — Shimeji | Bunashimeji | Hon-shimeji | Brown beech mushroom | White beech mushroom | Hypsizygus | Brown beech | White beech
 - Nameko — Pholiota nameko | Nameko fungus | Nameko mushroom
 - Black Trumpet — Horn of plenty | Trumpet of death | Trompette de la mort | Black chanterelle | Craterellus cornucopioides | Black Trumpet fungus | Black Trumpet mushroom
 - Hedgehog Mushroom — Hedgehog | Hedgehog fungus | Wood hedgehog | Pied de mouton | Sweet tooth | Hydnum repandum
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - King Alfred's Cakes — Cramp balls | Daldinia concentrica | King Alfred's Cakes fungus
 - Scarlet Elf Cup — Scarlet elf cap | Sarcoscypha | Scarlet Elf Cup fungus | Scarlet Elf Cup mushroom | Ruby elf cup | Sarcoscypha coccinea | Sarcoscypha austriaca
 - Orange Peel Fungus — Orange peel | Aleuria aurantia
-- Coral Fungus — Clavaria | Ramaria
+- Coral Fungus — Clavaria | Ramaria | Coral mushroom
 - Birch Polypore — Razor strop | Birch bracket | Fomitopsis betulina | Piptoporus betulinus | Birch Polypore fungus | Birch Polypore mushroom
 - Tinder Fungus — Hoof fungus | Amadou | Tinder conk | Fomes fomentarius | Tinder polypore | Horse's hoof fungus | Horse hoof fungus | Ice man fungus
 - Chaga — Inonotus obliquus | Clinker polypore | Chaga fungus | Chaga mushroom
@@ -124,7 +124,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chytrid — Chytrid fungus | Bd | Batrachochytrium | Batrachochytrium dendrobatidis | Chytridiomycota | Chytridiomycete | Chytridiomycosis | Amphibian chytrid
 - Dutch Elm Disease — Dutch elm fungus | Ophiostoma | Dutch Elm Disease fungus
 - Ash Dieback — Chalara | Chalara ash dieback | Hymenoscyphus fraxineus | Ash Dieback fungus
-- Zombie-ant Fungus — Zombie fungus | Ophiocordyceps | Ophiocordyceps unilateralis
+- Zombie-ant Fungus — Zombie fungus | Ophiocordyceps | Ophiocordyceps unilateralis | Ant fungus
 - Blue Cheese Mould — Penicillium roqueforti | Roquefort mould | Stilton mould | Blue Cheese Mold | Roquefort mold | Stilton mold | Blue Cheese Mould fungus
 - Dry Rot — Dry rot fungus | Serpula lacrymans
 - Reindeer Lichen — Reindeer moss | Caribou moss | Cladonia rangiferina | Reindeer Lichen fungus
@@ -158,14 +158,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grisette — Amanita vaginata | Grisette fungus | Grisette mushroom
 - Tawny Grisette — Amanita fulva | Tawny Grisette fungus | Tawny Grisette mushroom
 - False Death Cap — Citron amanita | Amanita citrina | False Death Cap fungus | False Death Cap mushroom
-- Ghost Fungus — Omphalotus nidiformis | Ghost mushroom | Ghost mushrooms
+- Ghost Fungus — Omphalotus nidiformis | Ghost mushroom | Ghost mushrooms | Australian ghost fungus | Ghost fungi
 - Indigo Milk Cap — Blue milk cap | Lactarius indigo | Indigo Milk Cap fungus | Indigo Milk Cap mushroom
-- Veiled Lady — Bamboo fungus | Bamboo pith | Long net stinkhorn | Phallus indusiatus | Veiled Lady fungus | Veiled Lady mushroom
+- Veiled Lady — Bamboo fungus | Bamboo pith | Long net stinkhorn | Phallus indusiatus | Veiled Lady fungus | Veiled Lady mushroom | Veiled stinkhorn
 - Octopus Stinkhorn — Devil's fingers | Clathrus archeri | Octopus Stinkhorn fungus | Octopus Stinkhorn mushroom
-- Basket Stinkhorn — Latticed stinkhorn | Red cage | Clathrus ruber | Basket Stinkhorn fungus | Basket Stinkhorn mushroom
+- Basket Stinkhorn — Latticed stinkhorn | Red cage | Clathrus ruber | Basket Stinkhorn fungus | Basket Stinkhorn mushroom | Clathrus
 - Candlesnuff Fungus — Candlesnuff | Stag's horn fungus | Xylaria hypoxylon
 - Earth Tongue — Geoglossum | Earth Tongue fungus | Earth Tongue mushroom
-- Yellow Brain — Golden jelly fungus | Yellow brain fungus | Yellow Brain mushroom
+- Yellow Brain — Golden jelly fungus | Yellow brain fungus | Yellow Brain mushroom | Golden jelly | Yellow jelly fungus
 - Snow Fungus — Silver ear | White jelly fungus | Yin er | Tremella fuciformis | Tremella | White fungus | Bai mu er | Silver ear fungus
 - Artist's Bracket — Artist's conk | Ganoderma applanatum | Artist's Bracket fungus | Artist's Bracket mushroom
 - Giant Polypore — Black-staining polypore | Meripilus giganteus | Meripilus | Giant Polypore fungus | Giant Polypore mushroom
@@ -216,7 +216,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sunburst Lichen — Common orange lichen | Yellow scale | Xanthoria | Xanthoria parietina | Sunburst Lichen fungus | Orange lichen | Yellow wall lichen | Golden shield lichen | Maritime sunburst lichen
 - Milky Mushroom — Milky white mushroom | Calocybe indica
 
-### Tier 5: expert (173)
+### Tier 5: expert (176)
 
 - Blue Oyster — Blue Oyster fungus | Blue Oyster mushroom
 - Phoenix Oyster — Indian oyster | Pleurotus pulmonarius | Phoenix Oyster fungus | Phoenix Oyster mushroom | Lung oyster
@@ -249,7 +249,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lemon Disco — Bisporella citrina | Calycina citrina | Lemon Disco fungus | Lemon Disco mushroom
 - Elfin Saddle — Helvella | Elfin Saddle fungus | Elfin Saddle mushroom | White saddle | Black saddle | Helvella crispa | Helvella lacunosa
 - Bitter Oyster — Panellus stipticus | Bitter Oyster fungus | Bitter Oyster mushroom
-- Bleeding Bonnet — Mycena haematopus | Bleeding Bonnet fungus | Bleeding Bonnet mushroom
+- Bleeding Bonnet — Mycena haematopus | Bleeding Bonnet fungus | Bleeding Bonnet mushroom | Bleeding fairy helmet | Bleeding mycena | Burgundydrop bonnet
 - Lilac Bonnet — Mycena pura | Lilac Bonnet fungus | Lilac Bonnet mushroom
 - Fairy Inkcap — Fairies' bonnets | Coprinellus disseminatus | Fairy Inkcap fungus | Fairy Inkcap mushroom
 - Glistening Inkcap — Mica cap | Coprinellus micaceus | Glistening Inkcap fungus | Glistening Inkcap mushroom
@@ -391,6 +391,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scarlet bracket — Pycnoporus | Pycnoporus coccineus | Scarlet bracket fungus
 - Beech orange — Cyttaria gunnii | Myrtle orange
 - Orange jelly fungus — Orange jelly | Dacryopinax spathularia
+- Cinnabar polypore — Pycnoporus cinnabarinus | Cinnabar bracket
+- Vermilion grisette — Amanita xanthocephala
+- Pixie's parasol — Pixie's parasol mushroom | Mycena interrupta
 
 ### Tier 6: rare jackpots (3)
 
@@ -398,13 +401,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cladosporium sphaerospermum — Chernobyl fungus | Radiotrophic fungus | Cladosporium sphaerospermum fungus
 - Ourasphaira — Ourasphaira giraldae | Ourasphaira fungus
 
-## Refused on purpose (29)
+## Refused on purpose (31)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Mushroom | Fungus | Fungi | Funghi — "That's the question. Which one?"
 - Toadstool — "A name for any mushroom, usually a poisonous one. Which one?"
-- Wild mushrooms | Edible mushroom | Poisonous mushroom | Poison mushroom | Glowing mushroom | Bioluminescent mushroom | Bioluminescent fungus — "That's a description, not a kind. Which one?"
+- Wild mushrooms | Edible mushroom | Poisonous mushroom | Poison mushroom | Glowing mushroom | Bioluminescent mushroom | Bioluminescent fungus | Glow-in-the-dark mushroom | Glow-in-the-dark fungus | Glowing fungus — "That's a description, not a kind. Which one?"
 - Foxfire | Fairy fire — "The glow of some fungi in rotting wood, not a fungus itself. Name one that glows."
 - Moss | Spanish moss | Sphagnum | Liverwort | Fern | Brackens | Club moss | Peyote | Ayahuasca — "A plant, not a fungus."
 - Algae | Alga | Seaweed | Kelp | Pond scum | Irish moss | Sea moss | Noris | Kombu | Wakame — "Algae, not a fungus, though lichens keep some inside them."
@@ -421,7 +424,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Blue cheese | Stilton | Roquefort | Gorgonzola | Danish Blue | Camembert | Brie — "A cheese, not a fungus, though a mould ripens it."
 - Antibiotic — "A drug, not a fungus. Name the mould the first one came from."
 - LSD — "A drug, not a fungus, though it was first made from one."
-- Toad | Toadette | Toadsworth | Captain Toad | Super Mushroom | 1-Up Mushroom | Mega Mushroom | Goomba | Toad from Mario — "A character from the Mario games, not a fungus."
+- Toad | Toadette | Toadsworth | Captain Toad | Super Mushroom | 1-Up Mushroom | Mega Mushroom | Goomba | Toad from Mario | Super Mario mushroom — "A character from the Mario games, not a fungus."
 - Clicker | Bloater — "An infected monster from The Last of Us. The real fungus behind it counts, though."
 - Parasect | Shroomish | Breloom | Foongus | Amoonguss | Morelull | Shiinotic | Brute Bonnet | Toedscool | Toedscruel — "A Pokémon, not a fungus of this world."
 - Mi-go | Fungi from Yuggoth | Yuggoth — "A creature from H. P. Lovecraft's stories, not a real fungus."
@@ -431,3 +434,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Muscimol | Ibotenic acid — "A drug found in some mushrooms, not a fungus in itself."
 - Ghost pipe | Indian pipe | Ghost plant | Corpse plant | Monotropa | Snow plant — "A pale flowering plant that feeds off fungi, not a fungus itself."
 - Litmus — "A dye made from lichens, not a lichen itself. Name the lichen."
+- Truffle oil — "Oil, usually scented with a lab-made truffle flavour. Not a fungus."
+- Mushroom coral — "A coral, which is an animal, not a fungus."

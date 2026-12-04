@@ -98,7 +98,8 @@
   {
    "answer": "Chickenpox",
    "aliases": [
-    "Varicella"
+    "Varicella",
+    "Chicken pocks"
    ],
    "tier": 1,
    "lore": "Nothing to do with chickens. The name may come from the chickpea."
@@ -106,7 +107,8 @@
   {
    "answer": "Measles",
    "aliases": [
-    "Rubeola"
+    "Rubeola",
+    "Morbilli"
    ],
    "tier": 1,
    "lore": "So contagious that about nine in ten people without immunity who are near a case will catch it."
@@ -946,7 +948,10 @@
    "answer": "West Nile fever",
    "aliases": [
     "West Nile virus",
-    "West Nile"
+    "West Nile",
+    "Kunjin",
+    "Kunjin virus",
+    "Kunjin disease"
    ],
    "tier": 3
   },
@@ -1248,7 +1253,9 @@
     "Meningococcal meningitis",
     "MenB",
     "MenC",
-    "Neisseria meningitidis"
+    "Neisseria meningitidis",
+    "Meningococcal",
+    "Meningo"
    ],
    "tier": 4
   },
@@ -1353,6 +1360,9 @@
   },
   {
    "answer": "Japanese encephalitis",
+   "aliases": [
+    "Japanese B encephalitis"
+   ],
    "tier": 4
   },
   {
@@ -1780,7 +1790,11 @@
   {
    "answer": "Ross River fever",
    "aliases": [
-    "Ross River virus"
+    "Ross River virus",
+    "Ross River",
+    "RRV",
+    "Ross River disease",
+    "Epidemic polyarthritis"
    ],
    "tier": 5
   },
@@ -1794,6 +1808,11 @@
   },
   {
    "answer": "Murray Valley encephalitis",
+   "aliases": [
+    "Australian encephalitis",
+    "Australian X disease",
+    "MVE"
+   ],
    "tier": 5
   },
   {
@@ -2243,7 +2262,9 @@
     "Helicobacter pylori",
     "Stomach ulcer",
     "Peptic ulcer",
-    "Gastric ulcer"
+    "Gastric ulcer",
+    "Helicobacter",
+    "Helicobacter infection"
    ],
    "tier": 5,
    "lore": "In 1984 Barry Marshall drank a flask of it to prove it harms the stomach, and came down with gastritis. He later shared a Nobel Prize for it."
@@ -2558,6 +2579,41 @@
     "Usutu"
    ],
    "tier": 5
+  },
+  {
+   "answer": "Swimmer's itch",
+   "aliases": [
+    "Cercarial dermatitis"
+   ],
+   "tier": 5,
+   "lore": "An itchy rash from the larvae of bird and snail parasites that burrow into swimmers' skin."
+  },
+  {
+   "answer": "Tropical ulcer",
+   "aliases": [
+    "Tropical phagedenic ulcer"
+   ],
+   "tier": 5,
+   "lore": "A painful skin ulcer of the tropics, caused by a mix of bacteria."
+  },
+  {
+   "answer": "Parainfluenza",
+   "aliases": [
+    "Human parainfluenza",
+    "Parainfluenza virus",
+    "HPIV"
+   ],
+   "tier": 5,
+   "lore": "A family of viruses behind colds, croup and bronchiolitis in children."
+  },
+  {
+   "answer": "Human metapneumovirus",
+   "aliases": [
+    "Metapneumovirus",
+    "HMPV"
+   ],
+   "tier": 5,
+   "lore": "A cold-like virus found in 2001, a cause of chest infections in small children."
   },
   {
    "answer": "Devil facial tumour disease",

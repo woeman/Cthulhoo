@@ -253,7 +253,8 @@
    "answer": "The Elves and the Shoemaker",
    "aliases": [
     "The Shoemaker and the Elves",
-    "The Elves"
+    "The Elves",
+    "The Elves and the Cobbler"
    ],
    "tier": 2
   },
@@ -1424,6 +1425,14 @@
    "tier": 4
   },
   {
+   "answer": "The Swan Maiden",
+   "aliases": [
+    "The Swan Maidens"
+   ],
+   "tier": 4,
+   "lore": "A tale told the world over: a man hides a swan maiden's feather robe, and she must stay with him until she finds it."
+  },
+  {
    "answer": "The Mouse, the Bird and the Sausage",
    "tier": 5
   },
@@ -1851,6 +1860,9 @@
   },
   {
    "answer": "The Lad Who Went to the North Wind",
+   "aliases": [
+    "The Boy Who Went to the North Wind"
+   ],
    "tier": 5
   },
   {
@@ -3770,6 +3782,15 @@
    "tier": 5
   },
   {
+   "answer": "Why the Sky Is Far Away",
+   "aliases": [
+    "Why the Sky Is So Far Away",
+    "Why the Sky Is Far Away from the Earth"
+   ],
+   "tier": 5,
+   "lore": "A Nigerian tale: once the sky hung low enough to break off and eat, until people grew greedy."
+  },
+  {
    "answer": "The Three Princes of Serendip",
    "aliases": [
     "The Three Princes of Serendippo",
@@ -3818,7 +3839,11 @@
     "The Wolf and the Crane",
     "The Frogs Who Desired a King",
     "Androcles and the Lion",
-    "The Wind and the Sun"
+    "The Wind and the Sun",
+    "Androcles",
+    "Belling the Cat",
+    "The Oak and the Reed",
+    "The Lion's Share"
    ],
    "reason": "One of Aesop's fables, not a fairy tale."
   },
@@ -3995,7 +4020,10 @@
    "answer": "Shrek",
    "aliases": [
     "Enchanted",
-    "Into the Woods"
+    "Into the Woods",
+    "Shrek the Musical",
+    "Shrek 2",
+    "Hoodwinked"
    ],
    "reason": "A film or a show that sends fairy tales up, not a fairy tale itself."
   },
@@ -4036,7 +4064,9 @@
     "Geppetto",
     "Jiminy Cricket",
     "Captain Hook",
-    "Genie"
+    "Genie",
+    "Ivan Tsarevich",
+    "Jack Frost"
    ],
    "reason": "A character, not a tale. Which tale?"
   },
@@ -4129,7 +4159,29 @@
     "The Tale of Peter Rabbit",
     "The Little Engine That Could",
     "Snugglepot and Cuddlepie",
-    "Blinky Bill"
+    "Blinky Bill",
+    "The Grinch",
+    "How the Grinch Stole Christmas",
+    "The Polar Express",
+    "The Three Little Wolves and the Big Bad Pig",
+    "Koala Lou",
+    "Grug",
+    "The Bunyip of Berkeley's Creek",
+    "Magic Beach",
+    "Animalia",
+    "Where the Forest Meets the Sea",
+    "Mr Archimedes' Bath",
+    "Who Sank the Boat?",
+    "Hattie and the Fox",
+    "Thelma the Unicorn",
+    "Guess How Much I Love You",
+    "Dear Zoo",
+    "We're Going on a Bear Hunt",
+    "Each Peach Pear Plum",
+    "Owl Babies",
+    "The Rainbow Fish",
+    "Giraffes Can't Dance",
+    "Are We There Yet?"
    ],
    "reason": "A picture book, not a fairy tale."
   },
@@ -4199,7 +4251,23 @@
     "Winnie-the-Pooh",
     "Seven Little Australians",
     "Dot and the Kangaroo",
-    "The Muddle-Headed Wombat"
+    "The Muddle-Headed Wombat",
+    "Charlie and the Chocolate Factory",
+    "Matilda",
+    "The BFG",
+    "James and the Giant Peach",
+    "Fantastic Mr Fox",
+    "Watership Down",
+    "Black Beauty",
+    "Heidi",
+    "Anne of Green Gables",
+    "Little Women",
+    "Pollyanna",
+    "Charlotte's Web",
+    "Stuart Little",
+    "The Ocean at the End of the Lane",
+    "Journey to the West",
+    "Harry Potter"
    ],
    "reason": "A novel, not a fairy tale."
   },
@@ -4294,6 +4362,45 @@
     "Magic beans"
    ],
    "reason": "A thing from a tale, not the tale itself. Which tale?"
+  },
+  {
+   "answer": "Rudolph the Red-Nosed Reindeer",
+   "aliases": [
+    "Rudolph",
+    "Frosty the Snowman",
+    "Frosty",
+    "Jingle Bells",
+    "Santa Claus Is Coming to Town"
+   ],
+   "reason": "A Christmas song or story, not a fairy tale."
+  },
+  {
+   "answer": "The Night Before Christmas",
+   "aliases": [
+    "'Twas the Night Before Christmas",
+    "A Visit from St. Nicholas",
+    "A Visit from Saint Nicholas"
+   ],
+   "reason": "A Christmas poem, not a fairy tale."
+  },
+  {
+   "answer": "The Owl and the Pussycat",
+   "aliases": [
+    "The Jumblies",
+    "The Pobble Who Has No Toes"
+   ],
+   "reason": "A nonsense poem by Edward Lear, not a fairy tale."
+  },
+  {
+   "answer": "The Gift of the Magi",
+   "reason": "A short story by O. Henry, not a fairy tale."
+  },
+  {
+   "answer": "Revolting Rhymes",
+   "aliases": [
+    "Roald Dahl's Revolting Rhymes"
+   ],
+   "reason": "Roald Dahl's verse twists on old tales. Name a tale he twisted."
   }
  ],
  "section": "Word play"

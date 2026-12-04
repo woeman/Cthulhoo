@@ -8278,7 +8278,8 @@
     "Hefe beer",
     "Weizen beer",
     "Weisse beer",
-    "Weiss beer"
+    "Weiss beer",
+    "Hefeweisse"
    ]
   },
   {
@@ -8528,7 +8529,9 @@
    "aliases": [
     "Fruit",
     "Fruit lager",
-    "Fruit lager beer"
+    "Fruit lager beer",
+    "Mango beer",
+    "Mango ale"
    ]
   },
   {
@@ -8762,7 +8765,9 @@
     "Continental lager beer",
     "European lager beer",
     "Australian lager",
-    "International lager"
+    "International lager",
+    "Aussie lager",
+    "Golden lager"
    ]
   },
   {
@@ -9565,7 +9570,12 @@
    "tier": 5,
    "aliases": [
     "Karakuchi",
-    "Karakuchi beer"
+    "Karakuchi beer",
+    "Dry lager",
+    "Extra dry",
+    "Super dry",
+    "Japanese dry lager",
+    "Dry lager beer"
    ]
   },
   {
@@ -9763,6 +9773,10 @@
    "aliases": [
     "Tiswin"
    ]
+  },
+  {
+   "answer": "Rye wine",
+   "tier": 5
   },
   {
    "answer": "Sahti",
