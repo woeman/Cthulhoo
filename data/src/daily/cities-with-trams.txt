@@ -1,0 +1,229 @@
+id: cities-with-trams
+text: Name a city where you can ride a tram (or light rail) today.
+category: geography
+flavor: Ding ding! Rails in the road and wires overhead. Our trams run on the seabed, and nobody gets off.
+rules: Any city with a working tram, streetcar or light-rail line today, including heritage and tourist trams.
+---
+1 Melbourne | Melb | Melbs | Melborne | Melbourn
+1 Adelaide | Adeliade | Adelade
+1 Sydney | Sidney | Sydney light rail
+1 Gold Coast | Goldie | G:link | Surfers Paradise
+1 Canberra | Canbera
+1 San Francisco | SF | San Fran | San Fransisco
+1 Amsterdam | Amsterdamn
+1 Lisbon | Lisboa | Lisbonne
+1 Hong Kong | HK | Hongkong
+1 Toronto | Torronto
+1 Vienna | Wien
+2 Newcastle | Newcastle NSW
+2 Parramatta
+2 Bendigo
+2 Ballarat
+2 Christchurch | Chch
+2 Prague | Praha
+2 Zurich | Zürich
+2 Budapest
+2 Berlin
+2 Munich | München
+2 Milan | Milano
+2 Rome | Roma
+2 Brussels | Bruxelles
+2 Oslo
+2 Stockholm
+2 Helsinki
+2 Dublin | Luas
+2 Edinburgh
+2 Manchester | Metrolink
+2 Paris
+2 Istanbul
+2 New Orleans | NOLA
+2 Portland
+2 Dubai
+2 Jerusalem
+2 Hiroshima
+3 Nagasaki
+2 Tokyo
+3 Kolkata | Calcutta
+2 Moscow
+2 St Petersburg | Saint Petersburg
+3 Warsaw
+3 Krakow | Kraków
+3 Basel
+3 Geneva | Genève
+3 Bern | Berne
+3 Frankfurt
+3 Cologne | Köln
+3 Dresden
+3 Leipzig
+3 Düsseldorf | Dusseldorf
+3 Stuttgart
+3 Hanover | Hannover
+3 Bremen
+3 Lyon
+3 Bordeaux
+3 Nice
+3 Strasbourg
+3 Montpellier
+2 Barcelona
+2 Madrid
+3 Valencia
+2 Porto
+3 Athens
+3 Antwerp | Antwerpen
+3 Ghent | Gent
+3 The Hague | Den Haag
+3 Rotterdam
+3 Utrecht
+3 Gothenburg | Göteborg
+3 Tallinn
+3 Riga
+3 Wrocław | Wroclaw
+3 Gdańsk | Gdansk
+3 Poznań | Poznan
+3 Łódź | Lodz
+3 Bratislava
+3 Zagreb
+3 Sarajevo
+3 Sofia
+3 Bucharest
+3 Belgrade
+3 Kyiv | Kiev
+3 Lviv
+3 Odesa | Odessa
+3 Minsk
+3 Brno
+3 Ostrava
+3 Plzeň | Plzen
+3 Graz
+3 Linz
+3 Innsbruck
+3 Gmunden
+3 Copenhagen | København
+3 Aarhus
+3 Odense
+3 Bergen
+3 Trondheim
+3 Norrköping
+3 Luxembourg
+3 Nottingham
+3 Sheffield
+3 Birmingham
+3 Croydon | London Tramlink | Tramlink
+3 London
+3 Turin | Torino
+3 Florence | Firenze
+3 Naples | Napoli
+3 Messina
+3 Palermo
+3 Cagliari
+3 Padua | Padova
+3 Bergamo
+3 Grenoble
+3 Nantes
+3 Marseille
+3 Toulouse
+3 Lille
+3 Rouen
+3 Le Mans
+3 Angers
+3 Tours
+3 Reims
+3 Dijon
+3 Brest
+3 Caen
+3 Le Havre
+3 Orléans | Orleans
+3 Mulhouse
+3 Saint-Étienne | Saint-Etienne
+3 Zaragoza
+3 Bilbao
+3 Seville | Sevilla
+3 Vitoria-Gasteiz | Vitoria
+3 Tenerife | Santa Cruz de Tenerife
+3 Murcia
+3 Alicante
+3 Málaga | Malaga
+3 Almada
+3 Karlsruhe
+3 Freiburg
+3 Mannheim
+3 Heidelberg
+3 Nuremberg | Nürnberg
+3 Würzburg | Wurzburg
+3 Augsburg
+3 Erfurt
+3 Rostock
+3 Magdeburg
+3 Potsdam
+3 Chemnitz
+3 Halle
+3 Kassel
+3 Darmstadt
+3 Mainz
+3 Bonn
+3 Essen
+3 Dortmund
+3 Duisburg
+3 Bochum
+3 Kazan
+3 Yekaterinburg
+3 Novosibirsk
+3 Seattle
+3 Los Angeles | LA
+3 San Diego
+3 Sacramento
+3 San Jose
+3 Denver
+3 Dallas
+3 Houston
+3 Phoenix
+3 Tucson
+3 Salt Lake City
+3 Minneapolis
+3 Philadelphia
+3 Boston
+3 Pittsburgh
+3 Baltimore
+3 Charlotte
+3 Kansas City
+3 Cincinnati
+3 Detroit
+3 Atlanta
+3 Washington | Washington DC
+3 Calgary
+3 Edmonton
+3 Ottawa
+3 Mexico City
+3 Rio de Janeiro | Rio
+3 Buenos Aires
+3 Medellín | Medellin
+3 Kumamoto
+3 Kagoshima
+3 Matsuyama
+3 Kochi
+3 Okayama
+3 Hakodate
+3 Sapporo
+3 Toyama
+3 Kyoto
+3 Osaka
+3 Utsunomiya
+3 Tel Aviv
+3 Casablanca
+3 Rabat
+3 Algiers
+3 Oran
+3 Tunis
+3 Addis Ababa
+3 Shanghai
+3 Guangzhou
+3 Tianjin
+3 Dalian
+3 Changchun
+3 Shenyang
+3 Kaohsiung
+3 New Taipei | Tamsui | Danhai
+6 Blackpool :: One of the oldest electric tramways in the world, running along the seaside promenade since 1885.
+3 Venice | Venezia | Mestre
+x Brisbane :: Brisbane's old trams stopped in 1969; it has buses, trains and ferries now (the nearest trams are on the Gold Coast).
+x Perth :: Perth's last trams ran in 1958; today it has trains, buses and ferries.

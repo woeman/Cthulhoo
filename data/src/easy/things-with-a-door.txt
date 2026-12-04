@@ -1,0 +1,103 @@
+id: things-with-a-door
+text: Name something that has a door.
+category: misc
+flavor: Every way out of this cabin opens onto more dark water. Knock first. Something inside might answer.
+rules: Any building, room, vehicle, appliance or piece of furniture that has a door (or doors), by its everyday name.
+---
+1 House | Houses | Home | Hous | Flat | Apartment | Unit | Townhouse
+1 Car | Cars | Car door | Ute | Van | Kar
+1 Fridge | Refrigerator | Freezer | Fridge door | Frige | Fride
+1 Oven | Ovens | Oven door | Stove | Ovan
+1 Microwave | Microwave oven | Microwaive | Micro
+1 Cupboard | Cupboards | Cubbard | Cuboard | Kitchen cupboard | Pantry
+1 Wardrobe | Wardrobes | Closet | Robe | Built-in robe | Warddrobe | Wardrob
+1 Room | Bedroom | Bathroom | Classroom | Kitchen | Rooms
+1 Shop | Shops | Store | Supermarket
+1 School | Schools | Skool
+1 Bus | Buses | Busses
+1 Train | Trains | Tram | Trams
+1 Plane | Aeroplane | Airplane | Aircraft | Jet | Plain
+1 Washing machine | Washer | Dryer | Clothes dryer | Tumble dryer
+1 Dishwasher | Dish washer
+2 Shed | Garden shed | Sheds
+2 Garage | Garages | Garage door
+2 Cabinet | Cabinets | Bathroom cabinet | Filing cabinet | Display cabinet
+2 Shower | Shower screen | Shower door
+2 Toilet | Toilets | Toilet cubicle | Cubicle | Dunny | Loo | Portaloo
+2 Lift | Elevator | Lifts | Elevators
+2 Truck | Trucks | Lorry
+2 Taxi | Cab
+2 Ambulance | Fire truck | Fire engine | Police car
+2 Cubby house | Cubbyhouse | Cubby | Playhouse | Treehouse | Tree house
+2 Dollhouse | Doll's house | Dolls house
+2 Kennel | Dog kennel | Doghouse | Dog house | Rabbit hutch
+2 Birdhouse | Bird box | Nest box
+2 Chicken coop | Hen house | Henhouse | Coop
+2 Barn | Stable | Stables
+2 Church | Temple | Mosque | Synagogue
+2 Castle | Palace | Fort
+2 Hospital | Hospitals
+2 Office | Offices | Office building
+2 Hotel | Motel | Hotel room
+2 Library | Libraries
+2 Restaurant | Cafe | Café
+2 Bank | Bank vault | Vault | Safe
+2 Tent | Tents | Caravan | Camper van | Campervan | Motorhome
+2 Boat | Ship | Cabin | Ferry | Yacht
+2 Submarine | Sub
+2 Spaceship | Rocket | Space shuttle | Space station
+2 Helicopter | Chopper
+2 Cage | Bird cage | Birdcage | Pet cage
+2 Gate | Gates | Front gate
+2 Cuckoo clock | Clock
+2 Advent calendar
+2 Locker | Lockers
+2 Letterbox | Mailbox | Post box
+2 Dresser | Sideboard | Buffet | TV cabinet
+2 Bookcase | Glass-fronted bookcase
+2 Fireplace | Wood heater | Wood stove | Pot belly stove | Combustion heater
+2 Phone box | Phone booth | Telephone box
+2 Tardis | TARDIS | Police box
+2 Photo booth
+2 Changing room | Change room | Fitting room
+2 Airlock
+2 Pet flap | Cat flap | Dog door
+2 Barbecue | BBQ | Hooded barbecue | Pizza oven
+2 Toy oven | Toy kitchen
+2 Hut | Log cabin | Shack
+2 Skyscraper | Building | Tower
+2 Stadium
+2 Cinema | Theatre | Movie theatre
+2 Police station | Fire station
+2 Shopping centre | Mall
+2 Hobbit hole | Hobbit house
+2 Gingerbread house
+2 Tractor | Combine harvester
+2 Rubbish truck | Garbage truck
+2 Horse float | Horse trailer | Trailer
+3 Hatch | Trapdoor | Trap door
+3 Wine fridge | Bar fridge | Mini fridge | Minibar
+3 Sauna | Steam room
+3 Cool room | Walk-in freezer | Cold room
+3 Kiln
+3 Furnace
+3 Incubator
+3 Safe deposit box
+3 Armoire
+3 Cloakroom
+3 Grandfather clock
+3 Glovebox | Glove box | Glove compartment
+3 Car boot | Boot | Hatchback | Tailgate
+3 Space capsule
+3 Lunar module
+3 Bathysphere | Diving bell
+3 Pigeon loft
+3 Aviary
+3 Greenhouse | Glasshouse
+3 Conservatory
+3 Lighthouse
+3 Windmill
+3 Bunker
+6 Dumbwaiter | Dumb waiter :: A small lift for carrying food and dishes between floors, behind its own little doors. Thomas Jefferson had them built at Monticello.
+x Door | Doors | Handle | Hinge | Knob :: That is the door itself. Name something that has one.
+x Tree | Rock | Ball | Pencil | Cup | Book :: That has no door at all.

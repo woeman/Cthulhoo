@@ -1,0 +1,290 @@
+# Name a famous American.
+
+Question id: `famous-americans` · category: culture · source: `data/daily-more.json`
+
+Rules: Any well-known person born in the United States or famous as an American, from any field and any era.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (257 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Abraham Lincoln — Lincoln | Abe Lincoln | Honest Abe | Abraham Lincon
+- George Washington — Washington
+- Barack Obama — Obama | Barak Obama
+- Michael Jordan — MJ | Air Jordan | Micheal Jordan
+- Oprah Winfrey — Oprah | Opra Winfrey
+- Martin Luther King — Martin Luther King Jr | MLK | Dr King | Martin Luther King Junior
+- Elvis Presley — Elvis | The King of Rock and Roll | Elvis Presly
+- Taylor Swift — Taylor | Tay Tay
+- Walt Disney — Disney | Walt Disny
+- Tom Hanks — Hanks
+
+### Tier 2: common (40)
+
+- Neil Armstrong — Armstrong
+- Marilyn Monroe — Marilyn Munroe | Marylin Monroe
+- Benjamin Franklin — Ben Franklin
+- Thomas Jefferson — Jefferson
+- Theodore Roosevelt — Teddy Roosevelt | Roosevelt | Theodore Rosevelt
+- Franklin D. Roosevelt — FDR | Franklin Roosevelt
+- John F. Kennedy — JFK | John Kennedy | Jack Kennedy
+- Ronald Reagan — Reagan | Ronald Regan
+- Donald Trump — Trump
+- Joe Biden — Biden
+- Bill Clinton — Clinton
+- Hillary Clinton — Hilary Clinton
+- Michelle Obama
+- George W. Bush — George Bush | Dubya
+- Kamala Harris
+- Thomas Edison — Edison | Thomas Alva Edison
+- Henry Ford
+- The Wright Brothers — Orville Wright | Wilbur Wright
+- Amelia Earhart — Earhart | Amelia Earheart
+- Rosa Parks
+- Harriet Tubman
+- Frederick Douglass — Frederick Douglas
+- Helen Keller
+- Steve Jobs — Jobs
+- Bill Gates — Gates
+- Mark Zuckerberg — Zuckerberg | Mark Zuckerburg
+- Jeff Bezos — Bezos
+- Warren Buffett — Warren Buffet
+- Muhammad Ali — Cassius Clay | Mohammed Ali
+- Babe Ruth
+- Serena Williams — Serena
+- Venus Williams
+- LeBron James — LeBron
+- Kobe Bryant — Kobe
+- Stephen Curry — Steph Curry
+- Michael Phelps — Phelps
+- Simone Biles — Biles
+- Tiger Woods — Tiger
+- Tom Brady
+- Jesse Owens
+
+### Tier 3: known to fans (206)
+
+- Carl Lewis
+- Mike Tyson
+- Beyoncé — Queen B | Beyonce Knowles
+- Michael Jackson — Jacko | The King of Pop
+- Madonna
+- Lady Gaga — Gaga
+- Frank Sinatra — Sinatra | Ol' Blue Eyes
+- Louis Armstrong — Satchmo
+- Bob Dylan
+- Johnny Cash
+- Dolly Parton — Dolly
+- Bruce Springsteen — The Boss
+- Billie Eilish
+- Ariana Grande
+- Katy Perry
+- Selena Gomez
+- Miley Cyrus
+- Britney Spears
+- Kim Kardashian
+- Leonardo DiCaprio — Leo DiCaprio | DiCaprio
+- Brad Pitt
+- Angelina Jolie
+- Tom Cruise
+- Will Smith
+- Denzel Washington
+- Morgan Freeman
+- Meryl Streep
+- Julia Roberts
+- Jennifer Aniston
+- Jennifer Lawrence
+- Jennifer Lopez — J.Lo
+- Robert Downey Jr — Robert Downey Junior | RDJ
+- Scarlett Johansson
+- Johnny Depp
+- Harrison Ford
+- Clint Eastwood
+- John Wayne — The Duke
+- Marlon Brando
+- James Dean
+- Judy Garland
+- Shirley Temple
+- Dwayne Johnson — The Rock
+- Jim Carrey
+- Robin Williams
+- Adam Sandler
+- Eddie Murphy
+- Steven Spielberg — Spielberg
+- George Lucas
+- Stephen King
+- Mark Twain — Samuel Clemens
+- Ernest Hemingway — Hemingway
+- Edgar Allan Poe — Poe | Edgar Allen Poe
+- Dr. Seuss — Theodor Geisel
+- Harper Lee
+- Maya Angelou
+- Elon Musk — Musk
+- Albert Einstein — Einstein
+- John Adams
+- James Madison
+- Ulysses S. Grant — Ulysses Grant
+- Dwight Eisenhower — Eisenhower | Ike
+- Richard Nixon — Nixon
+- Jimmy Carter
+- Andrew Jackson
+- Alexander Hamilton — Hamilton
+- Paul Revere
+- Betsy Ross
+- Pocahontas
+- Sitting Bull
+- Davy Crockett
+- Daniel Boone
+- Buffalo Bill — William Cody
+- Annie Oakley
+- Wyatt Earp
+- Lewis and Clark — Meriwether Lewis | William Clark
+- Susan B. Anthony
+- Eleanor Roosevelt
+- Jackie Kennedy — Jacqueline Kennedy | Jackie O
+- Robert F. Kennedy — Bobby Kennedy | RFK
+- Malcolm X
+- John Lewis
+- Ruth Bader Ginsburg — RBG
+- Sally Ride
+- Buzz Aldrin — Aldrin
+- John Glenn
+- Alan Shepard
+- Katherine Johnson
+- Nikola Tesla
+- Alexander Graham Bell
+- Jonas Salk
+- Carl Sagan
+- Richard Feynman
+- Neil deGrasse Tyson
+- Bill Nye — Bill Nye the Science Guy
+- George Washington Carver
+- Samuel Morse
+- Eli Whitney
+- J. Robert Oppenheimer — Oppenheimer | Robert Oppenheimer
+- Rachel Carson
+- Andy Warhol — Warhol
+- Georgia O'Keeffe
+- Jackson Pollock
+- Norman Rockwell
+- Charles Schulz
+- Jim Henson
+- Stan Lee
+- Frank Lloyd Wright
+- Henry David Thoreau — Thoreau
+- Walt Whitman
+- Emily Dickinson
+- Robert Frost
+- F. Scott Fitzgerald — Scott Fitzgerald
+- John Steinbeck
+- Herman Melville
+- Louisa May Alcott
+- Laura Ingalls Wilder
+- Toni Morrison
+- Judy Blume
+- Suzanne Collins
+- Rick Riordan
+- John Green
+- Jeff Kinney
+- Dav Pilkey
+- Ray Bradbury
+- Isaac Asimov
+- Martha Washington
+- Ben Affleck
+- Matt Damon
+- Jack Nicholson
+- Al Pacino
+- Robert De Niro
+- Sylvester Stallone — Sly Stallone
+- Arnold Schwarzenegger — Arnie | Arnold Schwarzeneger
+- Bruce Willis
+- Samuel L. Jackson — Sam Jackson
+- Sandra Bullock
+- Reese Witherspoon
+- Emma Stone
+- Zendaya
+- Timothée Chalamet
+- Chris Evans
+- Chris Pratt
+- Jack Black
+- Ben Stiller
+- Owen Wilson
+- Will Ferrell
+- Steve Carell
+- Tina Fey
+- Amy Poehler
+- Jimmy Fallon
+- Jimmy Kimmel
+- Ellen DeGeneres — Ellen
+- David Letterman
+- Johnny Carson
+- Jerry Seinfeld — Seinfeld
+- Bob Ross
+- Mr Rogers — Fred Rogers
+- Martha Stewart
+- Kanye West — Ye
+- Prince
+- Stevie Wonder
+- Aretha Franklin
+- Whitney Houston
+- Mariah Carey
+- Cher
+- Ray Charles
+- Chuck Berry
+- Jimi Hendrix
+- Kurt Cobain
+- Eminem — Marshall Mathers
+- Jay-Z
+- Snoop Dogg
+- Bruno Mars
+- Justin Timberlake
+- Olivia Rodrigo
+- Pharrell Williams
+- Jackie Robinson
+- Lou Gehrig
+- Joe DiMaggio
+- Derek Jeter
+- Shaquille O'Neal — Shaq
+- Magic Johnson
+- Larry Bird
+- Kareem Abdul-Jabbar
+- Wilt Chamberlain
+- Caitlin Clark
+- Andre Agassi
+- Pete Sampras
+- John McEnroe
+- Billie Jean King
+- Chris Evert
+- Coco Gauff
+- Jack Nicklaus
+- Arnold Palmer
+- Mark Spitz
+- Katie Ledecky
+- Florence Griffith Joyner — Flo-Jo
+- Lance Armstrong
+- Tony Hawk
+- Shaun White
+- Kelly Slater
+- Jake Paul
+- MrBeast — Jimmy Donaldson
+- Al Capone
+- Bonnie and Clyde — Bonnie Parker | Clyde Barrow
+- Harry Houdini — Houdini
+
+### Tier 6: rare jackpots (1)
+
+- Bessie Coleman
+
+## Refused on purpose (5)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Charlie Chaplin — "Born in London, and never took American citizenship."
+- Usain Bolt — "A Jamaican sprinter."
+- Keanu Reeves — "Born in Lebanon and raised in Canada."
+- Wayne Gretzky — "A Canadian ice hockey legend."
+- Audrey Hepburn — "Born in Belgium, and a British subject."

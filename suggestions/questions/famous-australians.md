@@ -1,0 +1,372 @@
+# Name a famous Australian.
+
+Question id: `famous-australians` · category: culture · source: `data/daily-more.json`
+
+Rules: Any well-known person born in Australia or famous as an Australian, from any field and any era.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (341 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Hugh Jackman — Jackman | Hugh Jackmen
+- Nicole Kidman — Kidman | Nicole Kidmann
+- Steve Irwin — The Crocodile Hunter | Steve Irwen
+- Chris Hemsworth — Hemsworth | Chris Hemsworh
+- Kylie Minogue — Kylie | Kylie Minoque
+- Cate Blanchett — Blanchett | Kate Blanchett | Cate Blanchet
+- Margot Robbie — Margot Robie | Margo Robbie
+- Don Bradman — Bradman | Sir Donald Bradman | Donald Bradman | The Don
+- Cathy Freeman — Freeman | Kathy Freeman
+
+### Tier 2: common (40)
+
+- Russell Crowe — Russel Crowe | Rusty Crowe
+- Heath Ledger — Ledger
+- Paul Hogan — Hoges | Crocodile Dundee
+- Bindi Irwin — Bindi
+- Robert Irwin
+- Terri Irwin
+- Liam Hemsworth
+- Luke Hemsworth
+- Rebel Wilson
+- Naomi Watts
+- Mel Gibson
+- Eric Bana
+- Geoffrey Rush
+- Toni Collette — Toni Colette
+- Isla Fisher
+- Guy Pearce
+- Sam Worthington
+- Hugo Weaving
+- Jacki Weaver
+- Elle Macpherson — Elle McPherson | The Body
+- Miranda Kerr
+- Delta Goodrem
+- Olivia Newton-John — ONJ
+- John Farnham — Farnsey | Johnny Farnham
+- Keith Urban
+- Sia
+- Jessica Mauboy
+- Dannii Minogue — Danni Minogue
+- Barry Humphries — Dame Edna | Dame Edna Everage | Sir Les Patterson
+- Ash Barty — Ashleigh Barty | Ashley Barty
+- Ian Thorpe — Thorpie | The Thorpedo
+- Dawn Fraser
+- Shane Warne — Warnie
+- Ricky Ponting — Punter
+- Evonne Goolagong — Evonne Goolagong Cawley | Goolagong
+- Rod Laver
+- Pat Cash
+- Lleyton Hewitt — Leyton Hewitt | Rusty
+- Nick Kyrgios — Kyrgios
+- Adam Goodes
+
+### Tier 3: known to fans (290)
+
+- Sam Kerr
+- Tim Cahill
+- Daniel Ricciardo — Ricciardo
+- Mark Webber
+- Peter Brock — Brocky
+- Greg Norman — The Shark
+- Kurt Fearnley
+- Dylan Alcott
+- Ned Kelly
+- Dorothy Wall
+- May Gibbs
+- Mem Fox
+- Andy Griffiths
+- Bob Hawke — Hawkie
+- Julia Gillard
+- John Howard
+- Kevin Rudd — Kevin07
+- Paul Keating
+- Edmund Barton — Sir Edmund Barton
+- Gough Whitlam
+- Robert Menzies — Menzies | Sir Robert Menzies
+- Malcolm Turnbull
+- Scott Morrison — ScoMo
+- Anthony Albanese — Albo
+- Tony Abbott
+- Harold Holt
+- Ben Lee
+- Rove McManus — Rove
+- Hamish Blake
+- Andy Lee
+- Kerri-Anne Kennerley
+- Ray Martin
+- Karl Stefanovic
+- Bert Newton
+- Daryl Somers
+- Chris Lilley
+- Adam Hills
+- Tim Minchin
+- Jimmy Barnes — Barnesy
+- Kasey Chambers
+- Troye Sivan
+- Vance Joy
+- Tina Arena
+- Guy Sebastian
+- Natalie Imbruglia
+- Iggy Azalea
+- The Kid Laroi
+- Bluey — Bluey Heeler
+- Errol Flynn
+- Peter Finch
+- Judy Davis
+- Yahoo Serious
+- Bryan Brown
+- Jack Thompson
+- David Gulpilil — Gulpilil
+- Deborah Mailman
+- Ernie Dingo
+- Miranda Tapsell
+- Jacob Elordi
+- Kodi Smit-McPhee
+- Joel Edgerton
+- Nash Edgerton
+- Simon Baker
+- Rose Byrne
+- Mia Wasikowska
+- Abbie Cornish
+- Teresa Palmer
+- Yvonne Strahovski
+- Ruby Rose
+- Jason Clarke
+- Ben Mendelsohn
+- Anthony LaPaglia
+- Rachel Griffiths
+- Baz Luhrmann — Luhrmann
+- Peter Weir
+- George Miller
+- Phillip Noyce
+- James Wan
+- Leigh Whannell
+- Germaine Greer
+- Clive James
+- Tim Winton
+- Patrick White
+- Banjo Paterson — A.B. Paterson | Andrew Barton Paterson
+- Henry Lawson
+- Dorothea Mackellar
+- Miles Franklin
+- Ruth Park
+- Colleen McCullough
+- Markus Zusak
+- Morris Gleitzman
+- Paul Jennings
+- John Marsden
+- Graeme Base
+- Liane Moriarty
+- Kate Grenville
+- Jeannie Baker
+- Aaron Blabey
+- Oodgeroo Noonuccal — Kath Walker
+- Albert Namatjira — Namatjira
+- Sidney Nolan
+- Tom Roberts
+- Arthur Streeton
+- Brett Whiteley
+- Ken Done
+- Ken Duncan
+- Howard Florey
+- Elizabeth Blackburn
+- Fiona Stanley
+- Fiona Wood
+- Victor Chang
+- Fred Hollows
+- Graeme Clark
+- Ian Frazer
+- Barry Marshall
+- Mark Oliphant
+- Karl Kruszelnicki — Dr Karl
+- Charles Kingsford Smith — Kingsford Smith | Smithy
+- Nancy Bird Walton
+- Andy Thomas
+- Douglas Mawson — Sir Douglas Mawson
+- Hubert Wilkins
+- John Flynn — Flynn of the Inland
+- Caroline Chisholm
+- Mary MacKillop — Saint Mary MacKillop | Mary McKillop
+- Edith Cowan
+- Vida Goldstein
+- Eddie Mabo — Koiki Mabo
+- Neville Bonner
+- Charles Perkins
+- Vincent Lingiari
+- Truganini
+- Bennelong
+- Pemulwuy
+- Lionel Rose
+- Shane Gould
+- Herb Elliott
+- Betty Cuthbert
+- Raelene Boyle
+- Murray Rose
+- Kieren Perkins
+- Grant Hackett
+- Leisel Jones
+- Libby Trickett
+- Stephanie Rice
+- Emma McKeon
+- Ariarne Titmus
+- Mollie O'Callaghan
+- Kaylee McKeown
+- Sally Pearson
+- Jana Pittman
+- Steve Hooker
+- Anna Meares
+- Cadel Evans
+- Layne Beachley
+- Mick Fanning
+- Stephanie Gilmore
+- Torah Bright
+- Lydia Lassila
+- Steven Bradbury
+- Jack Brabham — Sir Jack Brabham
+- Alan Jones
+- Oscar Piastri — Piastri
+- Casey Stoner
+- Mick Doohan
+- Wayne Gardner
+- Jason Day
+- Adam Scott
+- Karrie Webb
+- Minjee Lee
+- Ken Rosewall
+- Roy Emerson
+- Margaret Court
+- Patrick Rafter — Pat Rafter
+- Sam Stosur
+- Alex de Minaur — Demon
+- Lauren Jackson
+- Andrew Bogut
+- Ben Simmons
+- Patty Mills
+- Josh Giddey
+- Liz Ellis
+- Steve Waugh
+- Mark Waugh
+- Dennis Lillee
+- Allan Border
+- Glenn McGrath
+- Adam Gilchrist — Gilly
+- Michael Clarke — Pup
+- Steve Smith
+- Pat Cummins
+- Ellyse Perry
+- Meg Lanning
+- Belinda Clark
+- Wally Lewis — The King
+- Johnathan Thurston — JT
+- Darren Lockyer
+- Andrew Johns — Joey Johns
+- Cameron Smith
+- Billy Slater
+- Greg Inglis
+- Latrell Mitchell
+- Mal Meninga
+- David Campese — Campo
+- John Eales
+- George Gregan
+- Ron Barassi
+- Leigh Matthews
+- Gary Ablett
+- Tony Lockett — Plugger
+- Lance Franklin — Buddy Franklin | Buddy
+- Nicky Winmar
+- Michael O'Loughlin
+- Dustin Martin — Dusty
+- Patrick Dangerfield
+- Mark Viduka
+- Harry Kewell
+- Mile Jedinak
+- Mary Fowler
+- Caitlin Foord
+- Ellie Carpenter
+- Mackenzie Arnold
+- Kerry Packer
+- Rupert Murdoch
+- Gina Rinehart
+- Andrew Forrest — Twiggy Forrest | Twiggy
+- Gerry Harvey
+- Dick Smith
+- Lang Hancock
+- John Monash — Sir John Monash
+- Simpson and his donkey — John Simpson Kirkpatrick | Jack Simpson
+- Nancy Wake
+- Weary Dunlop — Edward Dunlop
+- Ian Kiernan
+- Jessica Watson
+- Kay Cottee
+- Jesse Martin
+- Kerri Pottharst
+- Richard Roxburgh
+- Magda Szubanski — Magda
+- Jane Turner
+- Gina Riley
+- Shaun Micallef
+- Tom Gleisner
+- Steve Vizard
+- Santo Cilauro
+- Wil Anderson
+- Charlie Pickering
+- Celeste Barber
+- Hannah Gadsby
+- Kitty Flanagan
+- Anh Do
+- Maggie Beer
+- Kylie Kwong
+- Matt Preston
+- Gary Mehigan
+- George Calombaris
+- Curtis Stone
+- Adam Liaw
+- Poh Ling Yeow — Poh
+- Peter FitzSimons
+- Leigh Sales
+- Lisa Wilkinson
+- Grant Denyer
+- Shelley Craft
+- Jennifer Hawkins
+- Megan Gale
+- Lara Bingle — Lara Worthington
+- Peter Garrett
+- Bon Scott
+- Angus Young
+- Malcolm Young
+- Michael Hutchence
+- Paul Kelly
+- Archie Roach
+- Gurrumul — Geoffrey Gurrumul Yunupingu
+- Mandawuy Yunupingu
+- Courtney Barnett
+- Kevin Parker
+- Jimmy Little
+- Slim Dusty
+- Lee Kernaghan
+- Joan Sutherland — Dame Joan Sutherland | La Stupenda
+- Nellie Melba — Dame Nellie Melba
+- Percy Grainger
+- Peter Allen
+- Rick Springfield
+- Reg Grundy
+- Jack Charles
+- Phar Lap
+
+### Tier 6: rare jackpots (2)
+
+- Edwin Flack
+- Fanny Durack
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Kelly Slater — "An American surfer, though he has won at Bells Beach many times."
+- Keanu Reeves — "Born in Lebanon and raised in Canada."
+- Taika Waititi — "A New Zealander."

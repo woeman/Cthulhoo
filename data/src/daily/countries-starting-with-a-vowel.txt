@@ -1,0 +1,47 @@
+id: countries-starting-with-a-vowel
+text: Name a country whose name starts with a vowel (A, E, I, O or U).
+category: geography
+flavor: A, E, I, O, U: five open mouths. The sea has a sixth vowel, and it is only ever a long, low moan.
+rules: Any country of today whose usual English name begins with A, E, I, O or U.
+---
+1 Australia | Austrailia | Australa | Aussie | Oz
+1 America | United States | USA | United States of America | US | The States | Amercia
+1 Italy | Itally | Italia
+1 India | Indea
+1 Egypt | Egipt | Eygpt
+1 Ireland | Irland | Eire
+1 England | Englund | Englend
+1 Argentina | Argentena | Argintina
+1 Austria | Austira | Osterreich
+1 Indonesia | Indonisia | Indonesa
+2 United Kingdom | UK | Britain | Great Britain | U.K.
+2 Iceland | Island | Icland
+2 Ukraine | Ukrane | Ukrain | The Ukraine
+2 Uruguay | Urugay | Uraguay
+2 Ethiopia | Ethopia | Ethiopa
+2 Ecuador | Equador | Ecuidor
+2 Iran | Persia
+2 Iraq | Irak
+2 Israel | Isreal
+2 Afghanistan | Afganistan | Afghanastan
+2 Albania | Albana
+2 Algeria | Algiera | Algera
+2 Uganda | Ugonda
+2 United Arab Emirates | UAE | Emirates | The Emirates
+2 Oman | Omaan
+2 Estonia | Estona
+2 El Salvador | Salvador
+2 Angola | Angolla
+2 Armenia | Armania
+2 Andorra | Andora
+3 Azerbaijan | Azerbaijian | Azerbajan | Azerbaidjan
+3 Uzbekistan | Usbekistan | Uzbekhistan
+3 Eritrea | Eritria
+3 Eswatini | Swaziland | Eswatani
+6 Equatorial Guinea | Equitorial Guinea :: The only African country with Spanish as an official language, and its capital, Malabo, sits on an island rather than the mainland.
+3 Antigua and Barbuda | Antigua | Antigua & Barbuda
+3 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire | Cote dIvoire
+3 East Timor | Timor-Leste | Timor Leste | Timor
+x Asia | Africa | Europe | Antarctica | Oceania | Americas :: That's a continent or region, not a country.
+x Uzbek | Afghan | Irish | Italian | Indian :: That's a nationality; name the country.
+x Scotland | Wales | Spain | Germany :: That one doesn't start with a vowel.

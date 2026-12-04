@@ -1,0 +1,100 @@
+id: medical-inventions
+text: Name a medical invention or discovery.
+category: science
+flavor: Clever tools that see inside us, fix hearts and help us hear. The deep has no doctors, only patience.
+rules: Any machine, tool, device, treatment, test or medicine that was invented or discovered and changed medicine.
+---
+1 Stethoscope | Stethescope | Stethoscopes | Stethascope
+1 X-ray | X-rays | Xray | X ray | X-ray machine
+1 Vaccine | Vaccines | Vaccination | Immunisation | Immunization | Jab
+1 Penicillin | Penecillin | Penicilin | Antibiotics | Antibiotic
+1 Pacemaker | Pace maker | Heart pacemaker
+1 Bionic ear | Cochlear implant | Cochlear | Cochlea implant
+1 Insulin | Insulin injection
+1 Anaesthetic | Anesthetic | Anaesthesia | Anesthesia | General anaesthetic | Ether | Chloroform
+1 Thermometer | Clinical thermometer | Digital thermometer | Ear thermometer
+1 Syringe | Hypodermic needle | Hypodermic syringe | Needle
+1 Band-Aid | Bandaid | Band aid | Sticking plaster | Plaster | Adhesive bandage
+1 MRI | MRI scanner | MRI machine | Magnetic resonance imaging
+2 CT scanner | CT scan | CAT scan | CAT scanner
+2 Ultrasound | Ultrasound scanner | Sonogram
+2 ECG | EKG | Electrocardiogram | Heart monitor
+2 Defibrillator | AED | Defib
+2 Wheelchair | Wheel chair
+2 Hearing aid | Hearing aids
+2 Glasses | Spectacles | Eyeglasses | Reading glasses
+2 Contact lenses | Contact lens | Contacts
+2 Dentures | False teeth
+2 Braces | Dental braces | Orthodontic braces
+2 Prosthetic limb | Prosthetic | Artificial limb | Prosthesis | Prosthetic leg | Prosthetic arm
+2 Crutches | Crutch
+2 Plaster cast | Cast | Fibreglass cast
+2 Blood transfusion | Transfusion | Blood bank | Blood types
+2 Organ transplant | Heart transplant | Transplant | Kidney transplant
+3 Heart-lung machine | Bypass machine
+3 Artificial heart
+2 Incubator | Baby incubator | Humidicrib
+2 Blood pressure cuff | Sphygmomanometer | Blood pressure monitor
+2 Microscope | Microscopes
+2 Scalpel
+2 Surgical gloves | Rubber gloves | Medical gloves
+2 Surgical mask | Face mask | Mask
+2 Inhaler | Puffer | Asthma puffer | Ventolin
+2 EpiPen | Epi pen | Adrenaline autoinjector
+3 Insulin pump
+2 IVF | In vitro fertilisation | Test tube baby
+2 Laser eye surgery | LASIK | Laser surgery
+3 Keyhole surgery | Laparoscopy | Endoscope | Endoscopy
+3 Robotic surgery | Surgical robot | Da Vinci robot
+2 Aspirin
+2 Paracetamol | Panadol | Tylenol | Acetaminophen
+3 Antiseptic | Disinfectant | Carbolic acid | Lister
+3 Autoclave | Sterilisation | Sterilization
+3 Polio vaccine | Salk vaccine
+3 Smallpox vaccine
+2 Spray-on skin | Spray on skin
+3 CPAP machine | CPAP
+3 HPV vaccine | Cervical cancer vaccine | Gardasil
+2 Ambulance | Ambulances
+3 Stretcher
+3 Splint | Splints
+3 Pulse oximeter | Oximeter
+3 Rabies vaccine
+3 Iron lung
+3 Bionic eye
+3 Ophthalmoscope
+3 Otoscope | Auriscope | Ear scope
+3 Reflex hammer | Patella hammer
+3 Tongue depressor | Paddle pop stick
+3 Nebuliser | Nebulizer
+3 Stent | Heart stent
+3 Hip replacement | Artificial hip | Knee replacement
+3 Skin graft
+3 Morphine
+3 Local anaesthetic | Local anesthetic | Novocaine | Lidocaine
+3 Antihistamine | Antihistamines
+3 Oral rehydration | Hydralyte | Rehydration salts
+3 Germ theory
+3 DNA test | DNA testing | Genetic test
+3 Blood test | Blood tests
+3 PET scan | PET scanner
+3 Mammogram
+3 Pap smear | Pap test
+3 Insulin pen
+3 Glucose meter | Blood sugar monitor | Glucometer
+3 Dialysis | Haemodialysis | Dialysis machine | Kidney dialysis
+3 Electron microscope
+3 Laser
+3 Radiotherapy | Radiation therapy
+3 Chemotherapy | Chemo
+3 Antivenom | Anti-venom
+3 Ice pack | Cold pack
+3 Bandage | Crepe bandage | Elastic bandage
+3 Sutures | Stitches
+3 Surgical staples
+3 Hospital bed
+3 Walking frame | Zimmer frame | Walker
+3 Mobility scooter
+6 Artificial kidney | Kolff kidney | Rotating drum kidney :: Willem Kolff built the first working artificial kidney in 1943 from sausage skins, orange juice cans and a washing machine.
+x Doctor | Nurse | Hospital | Surgeon :: That's a person or place, not an invention.
+x Medicine | Medicines :: Too general; name a particular invention or discovery.

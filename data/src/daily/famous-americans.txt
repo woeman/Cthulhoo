@@ -1,0 +1,268 @@
+id: famous-americans
+text: Name a famous American.
+category: culture
+flavor: Stars and stripes, bright lights and big dreams. Every one of them is known down here, even in the dark.
+rules: Any well-known person born in the United States or famous as an American, from any field and any era.
+---
+1 Abraham Lincoln | Lincoln | Abe Lincoln | Honest Abe | Abraham Lincon
+1 George Washington | Washington
+1 Barack Obama | Obama | Barak Obama
+1 Michael Jordan | MJ | Air Jordan | Micheal Jordan
+1 Oprah Winfrey | Oprah | Opra Winfrey
+1 Martin Luther King | Martin Luther King Jr | MLK | Dr King | Martin Luther King Junior
+1 Elvis Presley | Elvis | The King of Rock and Roll | Elvis Presly
+1 Taylor Swift | Taylor | Tay Tay
+1 Walt Disney | Disney | Walt Disny
+1 Tom Hanks | Hanks
+2 Neil Armstrong | Armstrong
+2 Marilyn Monroe | Marilyn Munroe | Marylin Monroe
+2 Benjamin Franklin | Ben Franklin
+2 Thomas Jefferson | Jefferson
+2 Theodore Roosevelt | Teddy Roosevelt | Roosevelt | Theodore Rosevelt
+2 Franklin D. Roosevelt | FDR | Franklin Roosevelt
+2 John F. Kennedy | JFK | John Kennedy | Jack Kennedy
+2 Ronald Reagan | Reagan | Ronald Regan
+2 Donald Trump | Trump
+2 Joe Biden | Biden
+2 Bill Clinton | Clinton
+2 Hillary Clinton | Hilary Clinton
+2 Michelle Obama
+2 George W. Bush | George Bush | Dubya
+2 Kamala Harris
+2 Thomas Edison | Edison | Thomas Alva Edison
+2 Henry Ford
+2 The Wright Brothers | Wright Brothers | Orville Wright | Wilbur Wright
+2 Amelia Earhart | Earhart | Amelia Earheart
+2 Rosa Parks
+2 Harriet Tubman
+2 Frederick Douglass | Frederick Douglas
+2 Helen Keller
+2 Steve Jobs | Jobs
+2 Bill Gates | Gates
+2 Mark Zuckerberg | Zuckerberg | Mark Zuckerburg
+2 Jeff Bezos | Bezos
+2 Warren Buffett | Warren Buffet
+2 Muhammad Ali | Cassius Clay | Mohammed Ali
+2 Babe Ruth
+2 Serena Williams | Serena
+2 Venus Williams
+2 LeBron James | LeBron | Lebron
+2 Kobe Bryant | Kobe
+2 Stephen Curry | Steph Curry
+2 Michael Phelps | Phelps
+2 Simone Biles | Biles
+2 Tiger Woods | Tiger
+2 Tom Brady
+2 Jesse Owens
+3 Carl Lewis
+3 Mike Tyson
+3 Beyoncé | Beyonce | Queen B | Beyonce Knowles
+3 Michael Jackson | Jacko | The King of Pop
+3 Madonna
+3 Lady Gaga | Gaga
+3 Frank Sinatra | Sinatra | Ol' Blue Eyes
+3 Louis Armstrong | Satchmo
+3 Bob Dylan
+3 Johnny Cash
+3 Dolly Parton | Dolly
+3 Bruce Springsteen | The Boss
+3 Billie Eilish
+3 Ariana Grande
+3 Katy Perry
+3 Selena Gomez
+3 Miley Cyrus
+3 Britney Spears
+3 Kim Kardashian
+3 Leonardo DiCaprio | Leo DiCaprio | DiCaprio | Leonardo Di Caprio
+3 Brad Pitt
+3 Angelina Jolie
+3 Tom Cruise
+3 Will Smith
+3 Denzel Washington
+3 Morgan Freeman
+3 Meryl Streep
+3 Julia Roberts
+3 Jennifer Aniston
+3 Jennifer Lawrence
+3 Jennifer Lopez | J.Lo | JLo
+3 Robert Downey Jr | Robert Downey Junior | RDJ
+3 Scarlett Johansson
+3 Johnny Depp
+3 Harrison Ford
+3 Clint Eastwood
+3 John Wayne | The Duke
+3 Marlon Brando
+3 James Dean
+3 Judy Garland
+3 Shirley Temple
+3 Dwayne Johnson | The Rock
+3 Jim Carrey
+3 Robin Williams
+3 Adam Sandler
+3 Eddie Murphy
+3 Steven Spielberg | Spielberg
+3 George Lucas
+3 Stephen King
+3 Mark Twain | Samuel Clemens
+3 Ernest Hemingway | Hemingway
+3 Edgar Allan Poe | Poe | Edgar Allen Poe
+3 Dr. Seuss | Dr Seuss | Theodor Geisel
+3 Harper Lee
+3 Maya Angelou
+3 Elon Musk | Musk
+3 Albert Einstein | Einstein
+3 John Adams
+3 James Madison
+3 Ulysses S. Grant | Ulysses Grant
+3 Dwight Eisenhower | Eisenhower | Ike
+3 Richard Nixon | Nixon
+3 Jimmy Carter
+3 Andrew Jackson
+3 Alexander Hamilton | Hamilton
+3 Paul Revere
+3 Betsy Ross
+3 Pocahontas
+3 Sitting Bull
+3 Davy Crockett
+3 Daniel Boone
+3 Buffalo Bill | William Cody
+3 Annie Oakley
+3 Wyatt Earp
+3 Lewis and Clark | Meriwether Lewis | William Clark
+3 Susan B. Anthony | Susan B Anthony
+3 Eleanor Roosevelt
+3 Jackie Kennedy | Jacqueline Kennedy | Jackie O
+3 Robert F. Kennedy | Bobby Kennedy | RFK
+3 Malcolm X
+3 John Lewis
+3 Ruth Bader Ginsburg | RBG
+3 Sally Ride
+3 Buzz Aldrin | Aldrin
+3 John Glenn
+3 Alan Shepard
+3 Katherine Johnson
+3 Nikola Tesla
+3 Alexander Graham Bell
+3 Jonas Salk
+3 Carl Sagan
+3 Richard Feynman
+3 Neil deGrasse Tyson
+3 Bill Nye | Bill Nye the Science Guy
+3 George Washington Carver
+3 Samuel Morse
+3 Eli Whitney
+3 J. Robert Oppenheimer | Oppenheimer | Robert Oppenheimer
+3 Rachel Carson
+3 Andy Warhol | Warhol
+3 Georgia O'Keeffe
+3 Jackson Pollock
+3 Norman Rockwell
+3 Charles Schulz
+3 Jim Henson
+3 Stan Lee
+3 Frank Lloyd Wright
+3 Henry David Thoreau | Thoreau
+3 Walt Whitman
+3 Emily Dickinson
+3 Robert Frost
+3 F. Scott Fitzgerald | Scott Fitzgerald
+3 John Steinbeck
+3 Herman Melville
+3 Louisa May Alcott
+3 Laura Ingalls Wilder
+3 Toni Morrison
+3 Judy Blume
+3 Suzanne Collins
+3 Rick Riordan
+3 John Green
+3 Jeff Kinney
+3 Dav Pilkey
+3 Ray Bradbury
+3 Isaac Asimov
+3 Martha Washington
+3 Ben Affleck
+3 Matt Damon
+3 Jack Nicholson
+3 Al Pacino
+3 Robert De Niro
+3 Sylvester Stallone | Sly Stallone
+3 Arnold Schwarzenegger | Arnie | Arnold Schwarzeneger
+3 Bruce Willis
+3 Samuel L. Jackson | Samuel L Jackson | Sam Jackson
+3 Sandra Bullock
+3 Reese Witherspoon
+3 Emma Stone
+3 Zendaya
+3 Timothée Chalamet | Timothee Chalamet
+3 Chris Evans
+3 Chris Pratt
+3 Jack Black
+3 Ben Stiller
+3 Owen Wilson
+3 Will Ferrell
+3 Steve Carell
+3 Tina Fey
+3 Amy Poehler
+3 Jimmy Fallon
+3 Jimmy Kimmel
+3 Ellen DeGeneres | Ellen
+3 David Letterman
+3 Johnny Carson
+3 Jerry Seinfeld | Seinfeld
+3 Bob Ross
+3 Mr Rogers | Fred Rogers
+3 Martha Stewart
+3 Kanye West | Ye
+3 Prince
+3 Stevie Wonder
+3 Aretha Franklin
+3 Whitney Houston
+3 Mariah Carey
+3 Cher
+3 Ray Charles
+3 Chuck Berry
+3 Jimi Hendrix
+3 Kurt Cobain
+3 Eminem | Marshall Mathers
+3 Jay-Z | Jay Z
+3 Snoop Dogg
+3 Bruno Mars
+3 Justin Timberlake
+3 Olivia Rodrigo
+3 Pharrell Williams
+3 Jackie Robinson
+3 Lou Gehrig
+3 Joe DiMaggio
+3 Derek Jeter
+3 Shaquille O'Neal | Shaq
+3 Magic Johnson
+3 Larry Bird
+3 Kareem Abdul-Jabbar
+3 Wilt Chamberlain
+3 Caitlin Clark
+3 Andre Agassi
+3 Pete Sampras
+3 John McEnroe
+3 Billie Jean King
+3 Chris Evert
+3 Coco Gauff
+3 Jack Nicklaus
+3 Arnold Palmer
+3 Mark Spitz
+3 Katie Ledecky
+3 Florence Griffith Joyner | Flo-Jo | Flo Jo
+3 Lance Armstrong
+3 Tony Hawk
+3 Shaun White
+3 Kelly Slater
+3 Jake Paul
+3 MrBeast | Mr Beast | Jimmy Donaldson
+3 Al Capone
+3 Bonnie and Clyde | Bonnie Parker | Clyde Barrow
+3 Harry Houdini | Houdini
+6 Bessie Coleman :: The first African American woman, and first Native American woman, to earn a pilot's licence, in France in 1921.
+x Charlie Chaplin :: Born in London, and never took American citizenship.
+x Usain Bolt :: A Jamaican sprinter.
+x Keanu Reeves :: Born in Lebanon and raised in Canada.
+x Wayne Gretzky :: A Canadian ice hockey legend.
+x Audrey Hepburn :: Born in Belgium, and a British subject.

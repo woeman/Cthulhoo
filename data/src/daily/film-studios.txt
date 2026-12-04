@@ -1,0 +1,123 @@
+id: film-studios
+text: Name a film studio or film production company.
+category: culture
+flavor: A roaring lion, a spotlit mountain, a lamp that hops. The deep has a logo too, but you only see it once.
+rules: Any company, past or present, that makes or releases feature films, including animation studios and streaming services' film arms.
+---
+1 Disney | Walt Disney Studios | Walt Disney Pictures | Walt Disney | Disney Studios | Disny
+1 Pixar | Pixar Animation Studios | Pixar Studios | Pixer
+1 Warner Bros. | Warner Bros | Warner Brothers | Warners | WB | Warner Bros Pictures
+1 Universal | Universal Pictures | Universal Studios
+1 Paramount | Paramount Pictures | Paramount Studios | Paramont
+1 DreamWorks | DreamWorks Animation | DreamWorks Pictures | Dreamworks SKG | Dream Works
+1 Sony Pictures | Sony | Columbia | Columbia Pictures | Sony Pictures Entertainment
+1 20th Century Fox | 20th Century Studios | Twentieth Century Fox | Fox | 20th Century
+1 MGM | Metro-Goldwyn-Mayer | Metro Goldwyn Mayer
+1 Marvel Studios | Marvel
+2 Lucasfilm | Lucas Film | Lucasfilms
+2 Studio Ghibli | Ghibli
+2 Illumination | Illumination Entertainment
+2 Aardman | Aardman Animations | Aardman Studios
+2 Netflix | Netflix Studios
+2 Lionsgate | Lions Gate
+2 Blue Sky Studios | Blue Sky
+2 Sony Pictures Animation
+2 Walt Disney Animation Studios | Disney Animation
+2 DC Studios | DC Films | DC
+2 New Line Cinema | New Line
+2 Miramax
+2 A24
+2 Pathé | Pathe
+2 Village Roadshow | Village Roadshow Pictures
+2 Amazon MGM Studios | Amazon Studios | Amazon
+2 Apple TV+ | Apple Studios | Apple Original Films | Apple
+2 Laika | Laika Studios
+2 Legendary Pictures | Legendary
+2 Blumhouse | Blumhouse Productions
+2 Touchstone Pictures | Touchstone
+2 Hammer Films | Hammer | Hammer Horror
+2 Ealing Studios | Ealing
+2 Pinewood Studios | Pinewood
+2 Fox Searchlight | Searchlight Pictures | Searchlight
+2 Focus Features
+2 Summit Entertainment | Summit
+2 United Artists
+2 RKO Pictures | RKO
+2 Castle Rock Entertainment | Castle Rock
+2 Amblin Entertainment | Amblin
+2 Bad Robot
+2 Working Title | Working Title Films
+2 Eon Productions | Eon
+2 Hanna-Barbera | Hanna Barbera
+2 Cartoon Saloon
+2 Animal Logic
+2 Weta | Weta Digital | Weta Workshop | Weta FX
+2 Industrial Light & Magic | ILM | Industrial Light and Magic
+2 Toho
+3 Toei | Toei Animation
+3~ Bollywood :: The nickname for India's Hindi film industry, not one company. We'll allow it.
+3 Yash Raj Films
+3 Roadshow Films | Roadshow
+3 Studio Canal | StudioCanal | Canal+
+3 BBC Films
+3 Film4 | Channel 4 Films
+3 Gaumont
+3 EuropaCorp
+3 Constantin Film
+3 Babelsberg | Studio Babelsberg
+3 Cinecittà | Cinecitta
+3 Shaw Brothers | Shaw Brothers Studio
+3 Golden Harvest
+3 CJ Entertainment | CJ ENM
+3 Mosfilm
+3 Studio Trigger | Trigger
+3 Madhouse
+3 Kyoto Animation | KyoAni
+3 CoMix Wave Films | CoMix Wave
+3 Production I.G | Production IG
+3 Sunrise | Bandai Namco Filmworks
+3 Nickelodeon Movies | Nickelodeon
+3 Walden Media
+3 Skydance | Skydance Media
+3 Annapurna Pictures | Annapurna
+3 Neon
+3 Plan B Entertainment | Plan B
+3 Imagine Entertainment | Imagine
+3 Happy Madison
+3 Spyglass Entertainment | Spyglass
+3 Relativity Media | Relativity
+3 STX Entertainment | STX
+3 Orion Pictures | Orion
+3 Carolco | Carolco Pictures
+3 TriStar Pictures | TriStar | Tri-Star
+3 Screen Gems
+3 Dimension Films
+3 Rankin/Bass | Rankin Bass
+3 Fleischer Studios | Fleischer
+3 Republic Pictures
+3 Selznick International | Selznick
+3 Goldwyn Pictures | Samuel Goldwyn
+3 First National
+3 Keystone Studios | Keystone
+3 Biograph | American Mutoscope and Biograph
+3 Edison Studios | Edison Manufacturing
+3 Vitagraph
+3 Essanay
+3 Star Film | Star Film Company
+3 Kennedy Miller Mitchell | Kennedy Miller
+3 Goalpost Pictures
+3 See-Saw Films | See Saw Films
+3 Ludo Studio
+3 Flying Bark Productions | Flying Bark
+3 Rising Sun Pictures
+3 Paramount Animation
+3 Warner Bros. Animation | Warner Animation Group
+3 Skydance Animation
+3 Reel FX | Reel FX Animation
+3 ShadowMachine
+3 Pacific Data Images | PDI
+3 Sony Pictures Classics
+3 Disneynature
+6 Black Maria :: Thomas Edison's tar-paper film studio in New Jersey, built in 1893. The whole building turned on a track to follow the sun.
+x Hollywood :: A place where many studios are, not a studio itself.
+x Oscars | Academy Awards :: Film awards, not a company that makes films.

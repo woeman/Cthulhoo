@@ -1,0 +1,62 @@
+id: things-on-a-bus
+text: Name something you might find on a bus.
+category: misc
+flavor: The wheels go round and round, the doors hiss open. Our bus only stops at the bottom of the sea.
+rules: Any part, fitting, person or everyday thing you might see on or in a city bus or school bus.
+---
+1 Seats | Seat | Seatbelts | Seat belts | Seatbelt | Bus seats
+1 Driver | Bus driver | The driver | Drivers
+1 Wheels | Wheel | Tyres | Tires | Tyre
+1 Windows | Window | Windscreen | Windshield
+1 Doors | Door | Back door | Front door
+1 Bell | Stop button | Stop bell | Buzzer | Press to stop | Button
+1 Passengers | Passenger | People | Kids | Students | Commuters
+1 Steering wheel | Wheel to steer
+1 Opal card reader | Card reader | Opal reader | Myki reader | Ticket machine | Tap on | Tap off
+1 Handles | Handrails | Hand rails | Rails | Straps | Poles | Hand straps | Grab handles
+2 Ticket | Tickets | Bus ticket | Opal card | Myki | Go card | Bus pass
+2 Bags | Backpack | School bag | Schoolbag | Luggage | Suitcase
+2 Sign | Destination sign | Route number | Bus number | Screen | Next stop sign
+2 Mirror | Mirrors | Side mirror | Rear-view mirror
+2 Engine | Motor | Exhaust
+2 Horn | Bus horn
+2 Lights | Headlights | Indicator | Blinker | Indicators
+2 Wipers | Windscreen wipers | Windshield wipers
+2 Air conditioning | Air con | Aircon | Heater | Vents
+2 Emergency exit | Emergency hatch | Emergency door | Emergency hammer | Hammer
+2 Fire extinguisher
+2 Wheelchair space | Wheelchair ramp | Ramp | Priority seat | Priority seating | Kneeling bus
+2 Pram | Stroller | Pushchair
+2 Phone | Phones | Headphones | Earbuds | Mobile
+2 Rubbish | Litter | Chip packet | Wrappers | Gum | Chewing gum
+2 Map | Route map | Timetable
+2 Floor | Steps | Stairs | Aisle | Upstairs | Top deck
+2 Bike rack | Bike | Bikes
+2 Advertisements | Ads | Adverts | Posters | Signs
+2 Camera | CCTV | Security camera
+2 Speaker | Announcements | Next stop announcement
+2 Teacher | Teachers | School kids | Excursion
+2 Sleeping passenger | Someone asleep | Sleeping person
+2 Water bottle | Drink | Snacks
+2 Number plate | Licence plate | Rego plate
+2 Brakes | Brake | Accelerator | Pedals | Gearstick | Gear stick
+2 Dashboard | Speedometer | Driver's cabin
+2 Fold-down seats | Fold down seat | Flip-up seat
+2 USB charger | Charging port | USB port | Phone charger
+2 Wi-Fi | WiFi | Free Wi-Fi
+3 Fare box | Coin slot | Fare | Money
+3 Driver's screen | Driver's window | Driver's door
+3 Ventilation hatch | Roof hatch | Sunroof
+3 Bumper | Bumpers
+3 Fuel tank | Petrol tank | Diesel tank | Battery | Batteries
+3 Bendy section | Articulated bus | Bendy bus | Concertina
+3 Graffiti | Scratched windows | Window scratchings
+3 Lost property | Umbrella | Lost umbrella | Jacket
+3 Guide dog | Assistance dog | Dog
+3 Fogged-up window | Foggy windows | Window fog
+3 Inspector | Ticket inspector | Transport officer
+3 Tour guide | Microphone | Tour bus
+3 School bus sign | Bus stop sign
+6 Pantograph :: Some electric buses have a folding arm on the roof that reaches up to overhead bars at certain stops to recharge in just a few minutes.
+x Bus stop | Shelter | Timetable post :: That's at the bus stop, not on the bus itself.
+x Train | Tram | Plane :: That's a different kind of transport.

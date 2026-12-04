@@ -1,0 +1,54 @@
+id: identity-documents
+text: Name a document or card that can prove who you are.
+category: misc
+flavor: Name, photo, date of birth. The deep holds a stack of passports that nobody came back to collect.
+rules: Any official card or paper commonly accepted to prove your identity, age or address, by its everyday name.
+---
+1 Passport | Passports | Pasport | Passpot
+1 Driver's licence | Drivers licence | Driver's license | Drivers license | Driving licence | Licence | License | Learner's permit | Learners permit | L plates licence | Provisional licence | P plates
+1 Birth certificate | Birth cert | Birth certificates | Berth certificate
+1 Medicare card | Medicare | Medicare card number | Medicare Card
+1 Student ID | Student card | Student ID card | School ID | Student identity card | Uni card
+1 Proof of age card | Proof-of-age card | Photo card | Photo ID | Keypass | Key pass | ID card | Identity card | National ID card
+1 Bank card | Debit card | Credit card | EFTPOS card | Visa card | Mastercard
+1 Utility bill | Electricity bill | Gas bill | Water bill | Phone bill | Bill with your address | Council rates notice | Rates notice
+1 Citizenship certificate | Certificate of citizenship | Citizenship papers | Naturalisation certificate
+1 Bank statement | Bank statements | Bank letter
+2 Visa | Visa grant notice | Visa grant | Travel visa | Immigration papers | ImmiCard
+2 Marriage certificate | Marriage cert | Marriage licence | Change of name certificate | Name change certificate
+2 Health care card | Concession card | Pension card | Pensioner concession card | Seniors card | Seniors Card
+2 Tax file number | TFN | Tax return | Tax assessment | Notice of assessment | Payslip
+2 Work ID | Employee ID | Staff card | Work pass | Security pass | Lanyard | Name badge
+2 Boat licence | Fishing licence | Pilot's licence | Recreational licence
+2 Working with Children Check | WWCC | Blue card | Police check | Police clearance
+2 Library card | Library membership card
+2 Gym membership card | Membership card | Club card | Membership
+2 Digital ID | myGov ID | MyID | myGovID | Digital driver's licence | Digital licence | Service NSW app
+2 Defence ID | Military ID | Army ID | ADF ID card
+2 Police ID | Police badge | Warrant card
+2 Vehicle registration | Car rego papers | Rego papers | Registration papers
+2 Rental agreement | Lease | Tenancy agreement | Mortgage papers
+2 Electoral enrolment | Electoral roll | Voter card | Voter ID card | Voter registration
+2 Social security card | Social Security number | SSN
+2 Green card | Permanent resident card | Residence permit | Resident card
+2 Immunisation record | Immunisation history | Vaccination certificate | Blue book | Baby book
+2 Overseas passport | Foreign passport
+2 Travel document | Refugee travel document | Certificate of identity | Emergency passport
+2 Centrelink card | Centrelink letter | Centrelink statement
+2 Private health card | Health insurance card | Health fund card
+2 Insurance policy | Insurance papers | Insurance certificate
+2 Diploma | Degree certificate | Academic transcript | Testamur
+2 Fingerprint | Fingerprints | Thumbprint | Face ID | Biometrics | Iris scan
+2 Signature | Signatures
+3 Statutory declaration | Stat dec | Statutory dec
+3 Deed poll | Deed of change of name
+3 Seaman's book | Seafarer's ID | Discharge book
+3 Diplomatic passport | Diplomatic ID
+3 Adoption certificate | Adoption papers
+3 Mobility card | Disability parking permit | Companion card
+3 Baptism certificate | Baptismal certificate
+3 Hospital ID band | Hospital wristband | Wristband
+3 Dog tags | Dog tag | Identity discs
+3 Laissez-passer | Laissez passer
+6 Nansen passport | Nansen pass :: An identity paper for stateless refugees created in 1922 by Norwegian explorer Fridtjof Nansen for the League of Nations. Over 50 countries accepted it.
+x Name | Address | Date of birth | Face :: That is a detail about you. The deep wants the document that proves it.

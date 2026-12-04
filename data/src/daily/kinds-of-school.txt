@@ -1,0 +1,79 @@
+id: kinds-of-school
+text: Name a kind of school or place of learning.
+category: misc
+flavor: Little schools, big schools, schools of fish. The deep runs one too, and nobody graduates.
+rules: Any type of school, college or place of education, described by its kind (not the name of one particular school).
+---
+1 Primary school | Primary | Elementary school | Grade school | Junior school | Primery school
+1 High school | Secondary school | Secondary | High | Middle school | Senior school | Highschool
+1 Preschool | Pre-school | Kindergarten | Kindy | Kinder | Nursery school | Nursery | Day care | Childcare | Pre-K
+1 University | Uni | College | Varsity | Universty | Unversity
+1 Public school | State school | Government school | Comprehensive school | Comprehensive
+1 Private school | Independent school | Fee-paying school | Prep school | Preparatory school
+1 Boarding school | Boarding | Boarding house | Bording school
+1 Catholic school | Religious school | Faith school | Church school | Christian school | Parochial school | Islamic school | Jewish school | Anglican school
+1 TAFE | Trade school | Technical college | Vocational school | Tech | Polytechnic | Community college
+1 Homeschool | Home school | Homeschooling | Home schooling | Home education | Unschooling
+2 Selective school | Selective high school | Grammar school | Gifted school | Magnet school | Opportunity class | OC
+2 Boys' school | Boys school | All-boys school | Girls' school | Girls school | Single-sex school | All-girls school
+2 Co-ed school | Coed school | Coeducational school | Mixed school
+2 Montessori | Montessori school
+2 Steiner school | Waldorf school | Steiner | Waldorf
+2 Distance education | School of the Air | Correspondence school | Online school | Virtual school | Distance ed
+2 Sports school | Sports high school | Sports academy
+2 Performing arts school | Performing arts high school | Drama school | Stage school | Theatre school
+2 Music school | Conservatorium | Conservatory | Con
+2 Art school | Art college | School of art | Design school
+2 Language school | Saturday school | Community language school | Ethnic school | English school | ELICOS
+2 Driving school | Driving lessons
+2 Dance school | Ballet school | Dance academy
+2 Swim school | Swimming school
+2 Flight school | Flying school | Aviation school | Pilot school
+2 Cooking school | Culinary school | Cookery school | Chef school
+2 Law school | Law faculty
+2 Medical school | Med school | School of medicine
+2 Business school | B-school | Business college
+2 Military academy | Military school | Naval academy | Royal Military College | Duntroon | Cadet school
+2 Police academy | Police college
+2 Seminary | Theological college | Bible college | Yeshiva | Madrasa | Madrassa
+2 Special school | Special needs school | Special education school | Support unit | SSP
+2 Charter school | Academy school | Free school
+2 Summer school | Holiday school | Vacation school | Holiday program
+2 Sunday school
+2 Night school | Evening classes | Adult education | Continuing education | Evening school
+2 Senior college | Sixth form | Sixth form college | Year 11 and 12 college
+2 Online course | MOOC | E-learning | Online uni | Open university | Open University
+2 Tutoring college | Coaching college | Tutoring centre | Cram school | Kumon centre
+2 Hospital school | School in hospital
+2 Outdoor school | Forest school | Bush school | Nature school
+2 Agricultural college | Ag college | Agricultural high school | Farm school
+2 Finishing school
+2 Bilingual school | Immersion school | International school | IB school | French school | German school
+2 One-room school | One-teacher school | Village school | Small school
+2 Public university | Private university | Ivy League | Red brick university
+2 Teachers' college | Teacher's college | Teachers college | Normal school
+2 Vet school | Veterinary school
+2 Dental school
+2 Nursing school | Nursing college
+2 Film school
+2 Hairdressing school | Beauty school | Barber school
+2 Circus school
+2 Ski school
+2 Surf school
+2 Riding school | Pony club
+2 Dog school | Puppy school | Obedience school
+3 Hedge school
+3 Ragged school | Ragged schools
+3 Infant school | Infants school | Infants
+3 Kura kaupapa | Kura kaupapa Māori | Kura kaupapa Maori
+3 Gymnasium | Gymnasium school
+3 Lycée | Lycee
+3 Folk high school | Folkehøjskole | Folkhögskola
+3 Sudbury school | Democratic school
+3 Reggio Emilia | Reggio Emilia school
+3 Mechanics' institute | Mechanics institute | School of Arts
+3 Charity school
+3 Cathedral school | Choir school
+3 Lancasterian school | Monitorial school
+6 Dame school | Dame schools :: A small private school run by a local woman in her own home, teaching young children their letters for a few pennies a week, common in 1700s and 1800s Britain.
+x School of fish | Shoal | School bus | Classroom :: That is not a kind of school you learn at.

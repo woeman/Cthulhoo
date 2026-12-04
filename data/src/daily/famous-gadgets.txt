@@ -1,0 +1,112 @@
+id: famous-gadgets
+text: Name a famous gadget, by its brand or model name.
+category: science
+flavor: Clicks, beeps and tiny glowing screens. The deep keeps a drawer of old gadgets nobody can charge.
+rules: Any well-known named electronic gadget or device, past or present, such as a phone, music player, console, camera or smart speaker.
+---
+1 iPhone | I phone | Iphone | Apple iPhone | iFone
+1 iPod | I pod | Ipod | iPod Nano | iPod Shuffle | iPod Touch | iPod Classic
+1 Walkman | Sony Walkman | Walk man | Walkmen
+1 iPad | I pad | Ipad | iPad Mini | iPad Pro
+1 Game Boy | Gameboy | Nintendo Game Boy | Game Boy Color | Game Boy Advance | GBA
+1 Kindle | Amazon Kindle | Kindel
+1 Apple Watch | iWatch
+1 AirPods | Air Pods | Airpod | AirPods Pro
+1 Tamagotchi | Tamagochi | Tamagotchy | Tamagatchi
+1 Nintendo Switch | Switch | Switch 2 | Nintendo Switch 2
+1 BlackBerry | Blackberry phone | Black Berry
+1 Nokia 3310 | 3310 | Nokia brick | Nokia
+2 PlayStation | Playstation | PS1 | PS2 | PS3 | PS4 | PS5 | PlayStation 5 | Play Station | Sony PlayStation
+2 Xbox | X box | Xbox 360 | Xbox One | Xbox Series X
+2 Nintendo Wii | Wii | Wii U | Nintendo Wee
+2 Nintendo DS | DS | 3DS | Nintendo 3DS | DS Lite
+2 Fitbit | Fit bit | Fitbet
+2 GoPro | Go Pro | GoPro camera
+2 Roomba | Robot vacuum Roomba | Rumba
+2 Polaroid | Polaroid camera | Polaroid instant camera | Polariod
+2 Discman | Sony Discman | Disc man | Discmen
+2 MacBook | Macbook | MacBook Air | MacBook Pro | Mac Book
+2 iMac | I mac | Imac
+2 Macintosh | Apple Macintosh | Mac
+2 Amazon Echo | Echo | Alexa | Echo Dot
+2 Google Home | Google Nest | Nest | Nest Mini | Google Home Mini
+2 Samsung Galaxy | Galaxy | Galaxy S | Galaxy Note | Galaxy Fold | Galaxy Z Flip
+2 Google Pixel | Pixel
+2 Motorola Razr | Razr | Razor phone | Moto Razr
+2 Segway | Segway scooter | Segue
+2 Palm Pilot | PalmPilot | Palm
+2 Thermomix | Thermo mix | Thermomics
+2 Nespresso | Nespresso machine | Nespreso
+2 Furby | Furbie | Furbee
+2 Commodore 64 | C64 | Commodore
+2 Atari 2600 | Atari
+2 Nintendo 64 | N64
+2 Super Nintendo | SNES | Super NES
+2 Nintendo Entertainment System | NES
+2 Sega Mega Drive | Mega Drive | Sega Genesis | Genesis
+2 PSP | PlayStation Portable
+2 Meta Quest | Oculus | Oculus Rift | Oculus Quest | Quest 3
+2 Instax | Fujifilm Instax | Instax Mini
+2 Dyson | Dyson vacuum | Dyson Airblade | Dyson Supersonic | Dyson Airwrap
+2 Beats | Beats headphones | Beats by Dre
+2 Chromecast | Google Chromecast
+2 Apple TV
+2 Fire TV Stick | Fire Stick | Firestick | Amazon Fire Stick
+2 SodaStream | Soda Stream | Sodastream
+2 AirTag | Air Tag
+3 Steam Deck
+3 Game Gear | Sega Game Gear
+3 Sega Dreamcast | Dreamcast
+3 Sega Master System | Master System
+3 Game & Watch | Game and Watch | Nintendo Game & Watch
+3 Virtual Boy | Nintendo Virtual Boy
+3 Kinect | Xbox Kinect
+3 PS Vita | PlayStation Vita | Vita
+3 Apple Vision Pro | Vision Pro
+3 Google Glass
+3 Apple Newton | Newton MessagePad
+3 Zune | Microsoft Zune
+3 MiniDisc | Mini Disc | MiniDisc player
+3 Betamax
+3 Sony Trinitron | Trinitron
+3 Speak & Spell | Speak and Spell
+3 Simon | Simon game
+3 Bop It | Bop-It
+3 LeapPad | LeapFrog
+3 VTech
+3 Sony Aibo | Aibo
+3 Casio calculator watch | Casio | Casio watch | G-Shock | Casio G-Shock
+3 Pebble | Pebble watch
+3 Garmin | Garmin watch | Garmin GPS
+3 TomTom | Tom Tom
+3 Flip camera | Flip video | Flip Mino
+3 Kodak Brownie | Brownie camera | Kodak
+3 Leica | Leica camera
+3 Raspberry Pi | Rasberry Pi
+3 Arduino
+3 ThinkPad | IBM ThinkPad | Lenovo ThinkPad
+3 Microsoft Surface | Surface | Surface Pro
+3 Chromebook | Chrome book
+3 Kobo | Kobo eReader
+3 Nook | Barnes & Noble Nook
+3 Motorola DynaTAC | DynaTAC | Brick phone
+3 Danger Hiptop | T-Mobile Sidekick | Sidekick
+3 HomePod | Apple HomePod
+3 Sonos | Sonos speaker
+3 Bose QuietComfort | Bose | Bose headphones
+3 Nest thermostat | Nest Learning Thermostat
+3 Ring doorbell | Ring | Ring video doorbell
+3 DJI drone | DJI | DJI Mavic | Mavic
+3 Instant Pot | InstantPot
+3 Nutribullet | NutriBullet | Nutri Bullet
+3 Tile | Tile tracker
+3 Galaxy Watch | Samsung Galaxy Watch
+3 Nintendo Wii Fit | Wii Fit | Balance Board
+3 iPod Mini
+3 Creative Zen | Zen MP3 player
+3 Nokia N-Gage | N-Gage
+3 Rabbit R1
+3 Humane AI Pin | AI Pin
+6 Sinclair C5 :: A battery-powered one-seat electric tricycle launched in Britain in 1985; it was meant to change how people got around but flopped within a year.
+x Phone | Mobile | Laptop | Computer | Camera | TV | Television | Tablet | Smartwatch :: That's a kind of gadget; name a famous one, like a brand or model.
+x Apple | Samsung | Sony | Microsoft :: That's the company; name one of its gadgets.

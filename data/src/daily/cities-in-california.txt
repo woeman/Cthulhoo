@@ -1,0 +1,162 @@
+id: cities-in-california
+text: Name a city or town in California.
+category: geography
+flavor: Sunshine, freeways and a cold Pacific swell. Out past the kelp, the coast goes dark very quickly.
+rules: Any real city or town in the US state of California; well-known districts like Hollywood get a lenient pass.
+---
+1 Los Angeles | LA | L.A. | Los Angelas | Los Angles | Los Angelos | City of Angels
+1 San Francisco | SF | San Fran | Frisco | San Fransisco | San Francisko | Sanfrancisco
+1 San Diego | Sandiego | San Deigo
+1 Sacramento | Sacremento | Sacramanto
+1 San Jose | San José | Sanjose
+1 Malibu | Malibou
+1 Beverly Hills | Beverley Hills | Beverly Hill
+1 Santa Monica | Santa Monika
+1 Long Beach | Longbeach
+1 Oakland | Oakland CA | Okland
+1~ Hollywood | Hollywod :: Strictly a district of Los Angeles, not its own city, but the sign says Hollywood.
+2 Anaheim | Annaheim | Anahiem
+2 Fresno | Fresnoe
+2 Palm Springs | Palm Spring
+2 Berkeley | Berkley | Berkely
+2 Pasadena | Passadena
+2 Santa Barbara | Santa Barbra
+2 Palo Alto | Paloalto
+2 Bakersfield | Bakersfeild
+2 Riverside
+2 Santa Ana
+2 Irvine | Irvin
+2 Stockton
+2 Santa Cruz | Santacruz
+2 Monterey | Monterrey | Monteray
+2 Carmel | Carmel-by-the-Sea | Carmel by the Sea
+2 Napa | Napa Valley
+2 Sonoma
+2 Burbank
+2 Cupertino | Cupertono
+2 Mountain View
+2 Huntington Beach | Huntington
+2 Newport Beach
+2 Laguna Beach | Laguna
+2 Santa Clara
+2 San Bernardino | San Bernadino | San Berdoo
+2 Modesto
+2 Glendale
+2 Fremont
+2 Sausalito | Sausilito
+2~ Venice | Venice Beach :: Venice is a beach neighbourhood of Los Angeles, not its own city, but we'll wave it through.
+2~ Silicon Valley :: That's a nickname for a whole region near San Jose rather than one town, but fair enough.
+3 Sunnyvale
+3 Menlo Park
+3 Redwood City
+3 San Mateo
+3 Daly City
+3 Hayward
+3 Alameda
+3 Richmond
+3 Concord
+3 Walnut Creek
+3 Livermore
+3 Pleasanton
+3 Vallejo
+3 Petaluma
+3 Santa Rosa
+3 Healdsburg
+3 Calistoga
+3 Yountville
+3 St. Helena | Saint Helena | St Helena
+3 Mill Valley
+3 Half Moon Bay
+3 Los Gatos
+3 Saratoga
+3 Gilroy
+3 Salinas
+3 Watsonville
+3 Pacific Grove
+3 Seaside
+3 San Luis Obispo | SLO
+3 Paso Robles
+3 Pismo Beach | Pismo
+3 Morro Bay
+3 Santa Maria
+3 Lompoc
+3 Ventura | San Buenaventura
+3 Oxnard
+3 Camarillo
+3 Thousand Oaks
+3 Simi Valley
+3 Calabasas
+3 West Hollywood | WeHo
+3 Culver City
+3 Inglewood
+3 Torrance
+3 Compton
+3 Manhattan Beach
+3 Hermosa Beach
+3 Redondo Beach
+3 El Segundo
+3 Downey
+3 Whittier
+3 Fullerton
+3 Orange
+3 Costa Mesa
+3 Garden Grove
+3 Mission Viejo
+3 San Clemente
+3 Dana Point
+3 Pomona
+3 Claremont
+3 Ontario
+3 Fontana
+3 Rancho Cucamonga | Cucamonga
+3 Corona
+3 Moreno Valley
+3 Temecula
+3 Murrieta
+3 Palm Desert
+3 Indio
+3 Lancaster
+3 Palmdale
+3 Victorville
+3 Barstow
+3 Needles
+3 Oceanside
+3 Carlsbad
+3 Escondido
+3 Encinitas
+3 Del Mar
+3 Coronado
+3 Chula Vista
+3 El Cajon
+3 La Mesa
+3 National City
+3 El Centro
+3 Davis
+3 Chico
+3 Redding
+3 Eureka
+3 Arcata
+3 Crescent City
+3 Ukiah
+3 Fort Bragg
+3 Merced
+3 Visalia
+3 Tulare
+3 Lodi
+3 Truckee
+3 South Lake Tahoe | Lake Tahoe
+3 Mammoth Lakes | Mammoth
+3 Arcadia
+3 Monrovia
+3 Lakewood
+3 Carson
+3 Cerritos
+3 Norwalk
+3~ La Jolla :: La Jolla is a seaside district of San Diego, not its own town, but close enough.
+3~ Bel Air | Bel-Air :: Bel Air is a neighbourhood of Los Angeles, not a separate city, but we'll allow it.
+3~ Big Sur :: Mostly wild coastline with a few homes and inns, but there's a small community there.
+6 Solvang :: Founded by Danish settlers in 1911, this little town is full of Danish-style windmills, half-timbered houses and bakeries.
+x Las Vegas | Vegas | Phoenix | Reno :: That's just over the border in Nevada or Arizona, not in California.
+x Portland | Seattle :: That's further north, in Oregon or Washington state.
+x Yosemite | Death Valley :: That's a national park, not a city or town.
+x California | Cali :: That's the whole state; name a town in it.

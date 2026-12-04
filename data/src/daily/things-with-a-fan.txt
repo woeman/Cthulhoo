@@ -1,0 +1,68 @@
+id: things-with-a-fan
+text: Name a machine or appliance that has a fan inside it.
+category: science
+flavor: Whirr, hum, rattle. Somewhere below, something enormous turns its blades and stirs the cold water.
+rules: Any machine, appliance, vehicle or device with a spinning fan in or on it to move air, cool it down or blow.
+---
+1 Laptop | Laptops | Lap top | Notebook computer
+1 Computer | PC | Desktop computer | Desktop | Gaming PC | Computer tower
+1 Air conditioner | Air con | Aircon | AC | Air-conditioner | Split system | Ducted air con | Reverse cycle
+1 Hair dryer | Hairdryer | Blow dryer | Hair drier | Blow-dryer
+1 Heater | Fan heater | Space heater | Ducted heating | Electric heater
+1 Car | Cars | Car engine | Radiator | Car radiator
+1 Oven | Fan-forced oven | Fan forced oven | Convection oven
+1 Air fryer | Airfryer | Air frier
+1 Vacuum cleaner | Vacuum | Vacuum cleaners | Hoover | Dyson | Vaccum | Stick vacuum
+1 Range hood | Rangehood | Kitchen exhaust | Extractor fan | Exhaust fan | Cooker hood
+2 Bathroom fan | Bathroom exhaust | Bathroom extractor
+2 Clothes dryer | Dryer | Tumble dryer | Tumble drier
+2 Fridge | Refrigerator | Freezer | Frost-free fridge | Fridge freezer
+2 Microwave | Microwave oven
+2 Game console | Gaming console | PlayStation | Xbox | Console | PS5
+2 Leaf blower | Blower | Leafblower
+2 Hand dryer | Hand drier | Dyson Airblade
+2 Air purifier | Air cleaner | Air filter machine
+2 Dehumidifier
+2 Evaporative cooler | Swamp cooler | Evap cooler
+2 Projector | Data projector
+2 Jet engine | Jet plane | Jet | Turbofan | Plane | Aeroplane | Airplane
+2 Hovercraft
+2 Airboat | Fan boat | Swamp boat
+2 Inflatable castle | Bouncy castle | Jumping castle | Bounce house | Inflatable
+2 Server | Servers | Data centre | Data center
+2 Graphics card | GPU | Video card
+2 Power supply | Computer power supply | PSU
+2 Heat pump | Heat pump hot water
+2 Toaster oven | Benchtop oven
+2 Fog machine | Smoke machine
+2 Air mattress pump | Electric pump | Air pump
+2 Wind tunnel
+2 Motorbike | Motorcycle
+2 Truck | Bus | Lorry
+3 Dishwasher | Dish washer
+3 Incubator | Egg incubator
+3 Greenhouse | Glasshouse
+3 Cooling tower
+3 Tunnel ventilation | Road tunnel | Mine ventilation
+3 Wood heater | Wood fire | Pellet heater
+3 Gas heater | Gas log fire
+3 Electric car | EV | Tesla
+3 Train | Tram
+3 Paramotor | Powered paraglider
+3 Ventilator | Breathing machine
+3 Robot vacuum | Roomba
+3 3D printer | 3-D printer
+3 Laser printer | Printer
+3 Television | TV | Plasma TV
+3 Amplifier | Amp
+3 Electric drill | Drill | Power drill | Angle grinder | Power tools
+3 Popcorn machine | Popcorn maker
+3 Spray booth | Paint booth
+3 Hydroponics | Grow tent
+6 Combine harvester :: Its big fan blows the light chaff and straw away while the heavier grain falls through the sieves: a trick farmers once did by hand in the wind.
+1~ Fan | Ceiling fan | Desk fan | Pedestal fan | Box fan | Tower fan :: A fan is a fan itself rather than a thing with one inside, but we'd never argue with a fan.
+3~ Peacock | Fantail :: A peacock has a fan of tail feathers, not a whirring one, but that's a lovely answer.
+3~ Footy team | Football team | Pop star | Celebrity | Band :: Fans of the other kind! Not what we meant, but we'll let it through.
+3~ Wind turbine | Windmill :: Wind turns its blades, the opposite of a fan, but it looks like a giant one.
+3~ Helicopter | Drone :: Those spin rotors and propellers rather than a fan, but it's close.
+x Air | Wind | Breeze :: That's what a fan moves; name the machine with the fan.

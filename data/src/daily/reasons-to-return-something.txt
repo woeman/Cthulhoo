@@ -1,0 +1,61 @@
+id: reasons-to-return-something
+text: Name a reason someone might return something to a shop.
+category: misc
+flavor: Wrong size, wrong colour, wrong in ways the receipt cannot explain. The deep has a strict no-refunds policy.
+rules: Any common reason a shopper might take an item back for a refund, exchange or repair, in a few words.
+---
+1 Wrong size | Too small | Too big | Doesn't fit | Does not fit | Didn't fit | Too tight | Too loose | Too short | Too long | Bad fit
+1 Broken | Faulty | Doesn't work | Does not work | Not working | Defective | Stopped working | Broke | Damaged
+1 Changed my mind | Change of mind | Changed mind | Don't want it | Don't like it | Didn't like it | Don't need it | Buyer's remorse
+1 Wrong colour | Wrong color | Don't like the colour | Colour is different
+1 Unwanted gift | Unwanted present | Didn't like the gift | Gift I don't want | Duplicate gift | Got two | Already have one | Double gift
+1 Arrived damaged | Damaged in the post | Damaged in delivery | Smashed | Cracked | Dented | Scratched | Torn | Ripped
+1 Wrong item | Wrong thing | Wrong product | Wrong order | Not what I ordered | Sent the wrong one
+1 Missing parts | Missing pieces | Parts missing | Bits missing | Incomplete
+1 Expired | Out of date | Past use-by | Past use by date | Past best before | Gone off | Mouldy | Off | Stale
+1 Not as described | Doesn't match the picture | Not like the picture | Looks different | Not as advertised | Misleading
+2 Found it cheaper | Cheaper elsewhere | Better price | Price match | Saw it on sale | Went on sale
+2 Poor quality | Bad quality | Cheap | Badly made | Falling apart | Fell apart | Low quality
+2 Stained | Stain | Marked | Dirty | Has a mark | Has a stain
+2 Wrong model | Wrong version | Wrong style | Wrong type | Wrong flavour | Wrong scent
+2 Too expensive | Couldn't afford it | Overspent | Spent too much | Can't afford
+2 Recalled | Product recall | Recall | Safety recall | Unsafe | Dangerous
+2 Doesn't suit me | Didn't suit | Looks bad on me | Unflattering
+2 Not compatible | Doesn't fit my phone | Wrong charger | Wrong plug | Doesn't fit the car | Wrong part | Incompatible
+2 Allergy | Allergic reaction | Allergic | Caused a rash | Irritation
+2 Uncomfortable | Not comfortable | Hurts | Gives me blisters | Itchy | Scratchy
+2 Shrank | Shrunk | Shrank in the wash | Colour ran | Faded | Pilling | Bobbled
+2 Too heavy | Too light | Too loud | Too noisy | Too quiet | Too slow | Too bright
+2 Under warranty | Warranty claim | Warranty repair | Guarantee | Guaranteed
+2 Leaking | Leaks | Leaky | Spilled | Leaked
+2 Battery dead | Flat battery | Battery doesn't hold charge | Won't charge | Won't turn on
+2 Late delivery | Arrived too late | Took too long | Missed the event | Arrived after the party
+2 Bought two by mistake | Bought by mistake | Double order | Ordered twice | Accidental purchase | Clicked by mistake
+2 Kids didn't like it | Child didn't like it | Partner didn't like it | Wife didn't like it | Husband didn't like it
+2 Doesn't match | Doesn't go with my outfit | Doesn't match the room | Clashes
+2 Smells | Smells bad | Funny smell | Bad smell
+2 Bent | Warped | Wonky | Crooked
+2 Too hard | Too complicated | Couldn't use it | Hard to use | Couldn't figure it out
+2 Not needed anymore | Plans changed | Trip cancelled | Event cancelled | Party cancelled
+2 Pests | Bugs in it | Weevils | Insects | Foreign object | Hair in it
+2 Wrong quantity | Short changed | Too few | Not enough | Wrong amount
+2 Missing instructions | No manual | No instructions
+2 Second-hand | Already used | Used | Opened before | Not new
+2 Price wrong | Overcharged | Charged twice | Charged the wrong price | Wrong price
+3 Software bug | Glitch | Glitchy | Crashes | Keeps crashing
+3 Dead pixels | Dead pixel | Screen flicker | Flickering screen
+3 Counterfeit | Fake | Knock-off | Not genuine | Not the real brand
+3 Moved house | Moving overseas | Moving house
+3 No room | Too big for the house | Doesn't fit in the car | Doesn't fit through the door | Too big for the space
+3 Cooling-off period | Cooling off period | Cooling off
+3 Not fit for purpose | Unfit for purpose
+3 Lemon | It's a lemon | Lemon car
+3 Unsafe for kids | Choking hazard | Small parts | Sharp edges
+3 Not waterproof | Leaked in the rain | Not as waterproof
+3 Too spicy | Tastes bad | Tastes funny | Bad taste | Tastes off
+3 Hole | Holes | Has a hole | Moth holes
+3 Zip broke | Broken zip | Button fell off | Seam split | Split seam
+3 Wobbly | Unstable | Wobbles | Rocks
+3 Peeling | Flaking | Rusting | Rust | Rusty
+6 Not of acceptable quality | Acceptable quality | Consumer guarantee | Consumer guarantees :: The Australian Consumer Law gives an automatic guarantee that goods are of acceptable quality, so a faulty item can be returned even with no store warranty.
+x Receipt | Refund | Exchange | Store credit :: That is how you return it. The deep asked why.

@@ -1,0 +1,68 @@
+id: early-morning-jobs
+text: Name a job where people often start work before sunrise.
+category: misc
+flavor: While the town sleeps, the ovens are already hot. The deep has always kept the early shift.
+rules: Any job whose workers commonly start in the dark, very early in the morning, by its everyday name.
+---
+1 Baker | Bakers | Bakery worker | Pastry chef | Bakker
+1 Farmer | Farmers | Dairy farmer | Dairy farmhand | Milker | Farmhand | Farm hand
+1 Postie | Postman | Postwoman | Mail carrier | Mail sorter | Postal worker | Mailman
+1 Garbage collector | Garbo | Garbos | Bin man | Binman | Rubbish collector | Sanitation worker | Bin truck driver | Garbage truck driver
+1 Fisherman | Fisher | Fishermen | Fisherwoman | Commercial fisher | Trawlerman | Fishing boat crew
+1 Newsreader | Breakfast TV host | Breakfast presenter | TV presenter | News presenter | Weather presenter | Morning show host
+1 Radio DJ | Breakfast radio host | Breakfast DJ | Radio host | Radio presenter | Breakfast announcer | DJ
+1 Barista | Baristas | Coffee maker | Cafe worker | Cafe owner | Barrista
+1 Nurse | Nurses | Doctor | Doctors | Hospital worker | Paramedic | Ambulance officer
+1 Pilot | Pilots | Flight attendant | Cabin crew | Air hostess | Airline crew
+2 Milkman | Milko | Milk delivery | Milk truck driver
+2 Newspaper delivery | Paperboy | Papergirl | Paper round | Paper run | Newsagent | Newspaper deliverer
+2 Market stallholder | Market trader | Stallholder | Fruit and veg seller | Fruiterer | Greengrocer
+2 Fish market worker | Fishmonger | Seafood seller | Auctioneer at the fish market
+2 Truck driver | Truckie | Trucker | Delivery driver | Courier | Van driver
+2 Bus driver | Bus drivers | Train driver | Tram driver | Ferry driver | Ferry master
+2 Cleaner | Cleaners | Office cleaner | Janitor | Custodian
+2 Construction worker | Builder | Tradie | Tradesperson | Concreter | Concrete pourer | Bricklayer | Labourer | Roofer
+2 Personal trainer | Fitness instructor | Gym instructor | PT | Bootcamp instructor | Swimming coach
+2 Jockey | Jockeys | Trackwork rider | Horse trainer | Strapper | Stable hand
+2 Security guard | Security | Night watchman | Guard
+2 Police officer | Police | Cop | Firefighter | Firie | Fireman | Emergency worker
+2 Soldier | Soldiers | Army | Military | Navy | Sailor
+2 Chef | Chefs | Cook | Breakfast cook | Short-order cook | Kitchen hand
+2 Butcher | Butchers | Meatworker | Abattoir worker
+2 Miner | Miners | FIFO worker | Fly-in fly-out
+2 Shelf stacker | Shelf packer | Night filler | Supermarket worker | Grocery stocker
+2 Warehouse worker | Picker | Packer | Forklift driver | Storeman
+2 Hotel staff | Hotel receptionist | Night auditor | Room service
+2 Hospital cook | Hospital cleaner | Wardsperson
+2 Lifeguard | Life guard | Surf lifesaver | Pool lifeguard
+2 Gardener | Groundskeeper | Greenkeeper | Turf manager | Landscaper
+2 Street sweeper | Street cleaner | Road sweeper
+2 Shift worker | Factory worker | Process worker | Machine operator | Production worker
+2 Flower seller | Florist | Flower market trader
+2 Zookeeper | Zoo keeper | Animal keeper | Dog walker
+2 Midwife | Midwives
+2 Air traffic controller | Air traffic control | Baggage handler | Ground crew | Airport worker
+2 Taxi driver | Uber driver | Rideshare driver | Cabbie
+2 Road worker | Roadworks crew | Traffic controller | Lollipop person | Road crew
+2 Surgeon | Surgeons | Theatre nurse | Anaesthetist
+2 Journalist | Reporter | News producer | Morning news producer
+2 Ski instructor | Ski patrol | Snow groomer | Snowmaker | Lift operator
+2 Harbour pilot | Tugboat crew | Port worker | Wharfie | Dock worker
+3 Shearer | Shearers | Shed hand | Rouseabout
+3 Rice farmer | Fruit picker | Vegetable picker | Mushroom picker
+3 Monk | Monks | Nun | Nuns
+3 Astronomer | Astronomers
+3 Hot air balloon pilot | Balloon pilot | Balloonist
+3 Photographer | Landscape photographer | Wedding photographer
+3 Weather observer | Meteorologist
+3 Dog sledder | Musher
+3 Oyster farmer | Pearl farmer | Prawn trawler
+3 Lighthouse keeper | Lightkeeper
+3 Tour guide | Sunrise tour guide | Safari guide
+3 Coffee roaster | Roaster
+3 Milk tanker driver | Tanker driver
+3 Cattle drover | Drover | Stockman | Stockwoman | Jackaroo | Jillaroo
+3 Rower | Rowing coach | Rowers
+3 Mountain guide | Climbing guide | Sherpa
+6 Knocker-upper | Knocker upper | Knocker-up :: Before alarm clocks were cheap, people in British mill towns paid a knocker-upper to tap on their bedroom window with a long stick at a set hour.
+x Night owl | Vampire | Owl :: That is up late, not early. The deep wants a job that starts before sunrise.

@@ -1,0 +1,108 @@
+id: parts-of-a-book
+text: Name a part of a book.
+category: culture
+flavor: The pages swell and stick in the damp, but the story stays inside. Some books down here read you back.
+rules: Any physical part of a printed book, or any section a book is commonly divided into, front to back.
+---
+1 Cover | Front cover | Back cover | Covers | Book cover
+1 Page | Pages | Paige
+1 Spine | Book spine | Spines
+1 Chapter | Chapters | Chapter heading | Chapter title | Chaptor
+1 Title | Book title | Name of the book
+1 Contents | Table of contents | Contents page | TOC | Content page
+1 Index | Indexes | Indices | Indecks
+1 Blurb | Back-cover blurb | Blurbs | Blerb
+2 Title page | Titlepage | Half-title | Half title page
+2 Author | Author's name | Writer
+2 Glossary | Glossery | Glosary
+2 Dedication | Dedications | Dedication page
+2 Acknowledgements | Acknowledgments | Thanks | Acknowledgement page
+2 Introduction | Intro
+2 Preface
+2 Foreword | Forward | Forword
+2 Prologue | Prolog
+2 Epilogue | Epilog
+2 Appendix | Appendices | Appendixes
+2 Bibliography | References | Reference list | Works cited
+2 Illustrations | Illustration | Pictures | Images
+2 Page numbers | Page number | Folio | Numbers
+2 Dust jacket | Dust cover | Jacket | Book jacket
+2 Barcode | ISBN | ISBN number
+2 Copyright page | Copyright | Imprint page | Copyright notice
+2 Paragraph | Paragraphs
+2 Words | Text | Sentences
+2 Heading | Headings | Subheading | Subheadings
+2 Footnote | Footnotes
+2 Endnotes | Endnote
+2 Caption | Captions
+2 Margin | Margins
+2 Bookmark | Ribbon bookmark | Ribbon marker | Ribbon
+2 Endpapers | Endpaper | End paper | End papers
+2 Hardcover | Hard cover | Hardback | Hard back
+2 Paperback | Soft cover | Softcover
+2 Author biography | About the author | Author bio
+2 Publisher | Publisher's logo | Publisher's name
+2 Map | Maps
+2 Diagram | Diagrams | Charts | Tables
+2 Photographs | Photos
+2 Part | Parts | Section | Sections | Part one | Book one
+2 Conclusion
+2 Summary | Chapter summary
+2 Afterword
+2 Quotes | Review quotes | Reviews | Praise
+2 Price | Price tag | Price sticker
+3 Front matter | Prelims | Preliminaries
+3 Back matter | End matter
+3 Frontispiece
+3 Epigraph
+3 Colophon
+3 Errata | Erratum | Corrigenda
+3 Gutter
+3 Header | Running head | Running header
+3 Footer | Running foot
+3 Recto | Right-hand page
+3 Verso | Left-hand page
+3 Leaf | Leaves
+3 Signature | Gathering | Quire
+3 Binding | Stitching | Sewing | Glue
+3 Boards | Book boards
+3 Hinge | Joint
+3 Headband | Headbands | Tailband
+3 Fore-edge | Fore edge
+3 Head | Top edge
+3 Tail | Bottom edge
+3 Gilt edges | Gilding | Gilt
+3 Flyleaf | Flyleaves | Fly leaf
+3 Pastedown | Paste-down
+3 Bookplate | Ex libris
+3 Spine label | Call number | Library sticker
+3 Flap | Flaps | Front flap | Back flap | Jacket flap
+3 Drop cap | Drop capital | Initial | Illuminated letter
+3 Plate | Plates | Colour plates
+3 Chapter number | Chapter numbers
+3 Cliffhanger | Cliff hanger
+3 Ornament | Dinkus | Section break | Asterism
+3 Cast of characters | Dramatis personae | List of characters
+3 Family tree
+3 Timeline
+3 List of illustrations | List of figures
+3 Abbreviations | List of abbreviations
+3 Notes | Notes on sources
+3 Author's note
+3 Translator's note
+3 Reading group questions | Discussion questions | Book club questions
+3 Excerpt | Sneak peek | Preview chapter | Extract
+3 Also by | Also by this author | Other books by
+3 Series name | Series number
+3 Edition | Edition number | First edition
+3 Printing line | Number line | Printer's key
+3 Cataloguing data | CIP data | Catalogue record
+3 Award sticker | Medal sticker | Sticker
+3 Embossing | Foil
+3 Library pocket | Date stamp | Due date slip
+3 Pop-up | Pop-ups | Flaps to lift | Lift-the-flap
+3 Clasp | Lock | Book lock
+6 Fore-edge painting | Fore edge painting :: A hidden picture painted on the page edges, invisible when the book is shut and seen only when the pages are fanned out.
+x Bookshelf | Shelf :: Holds books, but is not part of one.
+x Library :: A place full of books, not a part of one.
+x Pen | Pencil :: Used to write a book, not part of it.
