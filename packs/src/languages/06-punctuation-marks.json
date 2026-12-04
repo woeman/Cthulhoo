@@ -71,7 +71,8 @@
     "Raised comma",
     "High comma",
     "Flying comma",
-    "Top comma"
+    "Top comma",
+    "Elision mark"
    ],
    "tier": 1,
    "lore": "The Apostrophe Protection Society closed in 2019. Its founder, then 95, said ignorance and laziness had won."
@@ -222,7 +223,8 @@
     "Stroke symbol",
     "Forward stroke",
     "Separatrix",
-    "Shilling mark"
+    "Shilling mark",
+    "Front slash"
    ],
    "tier": 2
   },
@@ -1277,6 +1279,22 @@
   {
    "answer": "Comma splice",
    "reason": "A mistake with commas, not a mark of its own."
+  },
+  {
+   "answer": "Noun",
+   "aliases": [
+    "Verb",
+    "Adjective",
+    "Adverb",
+    "Pronoun",
+    "Preposition",
+    "Conjunction",
+    "Part of speech",
+    "Grammar",
+    "Sentence",
+    "Clause"
+   ],
+   "reason": "A part of speech, not a mark on the page."
   }
  ],
  "section": "Languages",

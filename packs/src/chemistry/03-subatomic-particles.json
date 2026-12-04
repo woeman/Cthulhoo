@@ -125,7 +125,8 @@
     "Mu lepton",
     "Mu particle",
     "Mu",
-    "Mesotron"
+    "Mesotron",
+    "Negative muon"
    ],
    "tier": 2,
    "lore": "So unexpected that the physicist Isidor Rabi is said to have asked, 'Who ordered that?'"
@@ -219,7 +220,8 @@
    "aliases": [
     "Nucleus",
     "Nucleus of an atom",
-    "Nucleus of the atom"
+    "Nucleus of the atom",
+    "Atomic nuclei"
    ],
    "tier": 2
   },
@@ -370,7 +372,8 @@
     "K zero",
     "K plus",
     "K minus",
-    "Strange meson"
+    "Strange meson",
+    "Kaon zero"
    ],
    "tier": 3,
    "lore": "Its odd behaviour gave physicists the idea of 'strangeness', and so led to the strange quark."
@@ -393,6 +396,9 @@
   },
   {
    "answer": "Tachyon",
+   "aliases": [
+    "Tachyons"
+   ],
    "tier": 3,
    "lore": "A hypothetical particle that could only travel faster than light. The less energy it had, the faster it would go."
   },
@@ -896,7 +902,8 @@
    "aliases": [
     "Dibaryon",
     "H dibaryon",
-    "Sexaquark"
+    "Sexaquark",
+    "d-star hexaquark"
    ],
    "tier": 5
   },
@@ -1207,6 +1214,14 @@
    "tier": 5
   },
   {
+   "answer": "Oh-My-God particle",
+   "aliases": [
+    "OMG particle"
+   ],
+   "tier": 5,
+   "lore": "A cosmic ray caught over Utah in 1991, most likely a single proton, with the punch of a well-thrown cricket ball."
+  },
+  {
    "answer": "Magnetic monopole",
    "aliases": [
     "Monopole",
@@ -1278,7 +1293,10 @@
     "Plutonium",
     "Deuterium",
     "Tritium",
-    "Isotope"
+    "Isotope",
+    "Radium",
+    "Nitrogen",
+    "Lithium"
    ],
    "reason": "A kind of atom, too big to be subatomic."
   },

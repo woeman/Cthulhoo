@@ -6,7 +6,7 @@ Rules: Any kind of bird, wild or tame, by its everyday name or its species. Bird
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (631 answers)
+## Accepted now (640 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Robin — Robins | Robin redbreast | European robin | American robin
 - Sparrow — Sparrows | House sparrow
-- Eagle — Eagles | Bald eagle | Golden eagle | Wedge-tailed eagle | Wedgie | Aquila | American Eagle | American Bald Eagle | Haliaeetus leucocephalus | Berkut | Aquila chrysaetos | Eaglehawk | Wedge-tail | Aquila audax
+- Eagle — Eagles | Bald eagle | Golden eagle | Wedge-tailed eagle | Wedgie | Aquila | American Eagle | American Bald Eagle | Haliaeetus leucocephalus | Berkut | Aquila chrysaetos | Eaglehawk | Wedge-tail | Aquila audax | Wedgy | Wedgey | Wedgie eagle | Wedgy eagle | Wedgetail eagle | Wedge-tailed
 - Parrot — Parrots | Polly
 - Pigeon — Pigeons | Dove | Doves | Rock dove | Rock pigeon | Turtle dove | Wood pigeon
 - Owl — Owls | Barn owl | Snowy owl | Tawny owl | Hoot owl | Ullu | Strigiformes | Strigidae | Strigid | Western Barn Owl | American Barn Owl | Common Barn Owl | Tyto | White owl | Australian barn owl | Tyto alba | Tytonidae | Tytonid | Brown Owl | Strix aluco | Arctic Owl | Bubo scandiacus | Nyctea scandiaca | Snowy | Snow owl | Great Horned Owl | Tiger Owl | Horned owl | Bubo virginianus
@@ -189,7 +189,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swallow-tailed Kite
 - Mississippi Kite
 - Black-winged Kite — Elanus | Elanus caeruleus
-- Brahminy Kite — Red-backed Sea Eagle
+- Brahminy Kite — Red-backed Sea Eagle | Brahminy
 - Whistling Kite
 - White-tailed Kite
 - Haast's Eagle — Harpagornis | Pouakai | Hokioi | Hieraaetus moorei
@@ -212,7 +212,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tengmalm's Owl — Boreal Owl
 - Ural Owl
 - Morepork — Ruru | Morepork owl
-- Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
+- Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl | Mopoak
 - Owlet — Owlets
 - Rhea — Nandu | Rhea bird | Rea | Ria | Reah
 - Moa — Dinornithiformes | Moa bird | Moah
@@ -236,7 +236,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Terror Bird — Terror birds | Phorusrhacid | Phorusrhacos | Phorusrhacidae
 - Ratite — Ratites
 
-### Tier 5: expert (416)
+### Tier 5: expert (425)
 
 - Bee hummingbird
 - Passenger pigeon
@@ -269,7 +269,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Argentavis — Argentavis magnificens | Giant Teratorn
 - White-bellied Sea Eagle — White-breasted Sea Eagle
 - Pallas's Fish Eagle — Pallas's Sea Eagle
-- Little Eagle
+- Little Eagle — Australian little eagle
 - Lesser Spotted Eagle
 - Greater Spotted Eagle
 - Indian Spotted Eagle
@@ -300,7 +300,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Short-tailed Hawk
 - Grey Hawk — Gray Hawk
 - Roadside Hawk
-- Common Black Hawk — Black hawk | Buteogallus anthracinus
+- Common Black Hawk — Black hawk | Buteogallus anthracinus | Mangrove black hawk
 - Great Black Hawk
 - Savanna Hawk
 - Crane Hawk
@@ -318,7 +318,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pale Chanting Goshawk
 - Gabar Goshawk
 - Crested Goshawk
-- Black Sparrowhawk — Black Goshawk
+- Black Sparrowhawk — Black Goshawk | Great sparrowhawk
 - Levant Sparrowhawk
 - Japanese Sparrowhawk
 - Besra
@@ -403,7 +403,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Solitary Eagle — Black Solitary Eagle
 - Chaco Eagle — Crowned Solitary Eagle
 - Gurney's Eagle
-- Sanford's Sea Eagle
+- Sanford's Sea Eagle — Solomons sea eagle | Solomon sea eagle
 - Madagascar Fish Eagle
 - Grey-headed Fish Eagle — Gray-headed Fish Eagle
 - Lesser Fish Eagle
@@ -537,9 +537,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Himalayan Wood Owl — Himalayan owl | Strix nivicolum
 - Hume's Hawk-Owl — Ninox obscura
 - Christmas Island Hawk-Owl — Christmas boobook | Ninox natalis
-- Papuan Hawk-Owl — Uroglaux dimorpha
+- Papuan Hawk-Owl — Uroglaux dimorpha | Papuan boobook
 - Tawny-bellied Screech Owl — Megascops watsonii
 - Jalca Horned Owl — Bubo jalca
+- Black Honey Buzzard
+- Long-tailed Honey Buzzard
+- Chestnut-shouldered Goshawk — Chestnut-shouldered hawk
+- Norfolk Island Boobook — Norfolk Island owl | Norfolk boobook | Norfolk Island morepork
+- Lord Howe Boobook — Lord Howe Island boobook | Lord Howe owl
+- Cuban Pygmy Owl
+- Unspotted Saw-whet Owl — Unspotted saw-whet
+- Golden Masked Owl — New Britain masked owl
+- Sulawesi Masked Owl
 - Palm-nut Vulture — Vulturine Fish Eagle
 - Black-thighed Falconet
 - Laughing Falcon — Herpetotheres

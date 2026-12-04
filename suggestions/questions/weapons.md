@@ -6,7 +6,7 @@ Rules: Any weapon worked by muscle, string or counterweight, from any land, even
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (383 answers)
+## Accepted now (396 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,8 +14,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Sword — Swords | Sword and shield
 - Bow — Bow and arrow | Bow and arrows | Arrow | Arrows | Bows and arrows | Warbow | Compound bow | Arrowhead | Arrowheads | Poison arrow | Poisoned arrow | Broadhead
-- Spear — Spears | Throwing spear | Stabbing spear | Aboriginal spear | Fishing spear | Barbed spear | Gidgee | Spearhead | Spear point
-- Axe — Ax | Battle-axe | Battle ax | War axe | Hand axe | Stone axe | Axes | Great axe | Executioner's axe | Headsman's axe | Broad axe
+- Spear — Spears | Throwing spear | Stabbing spear | Aboriginal spear | Fishing spear | Barbed spear | Gidgee | Spearhead | Spear point | Hunting spear
+- Axe — Ax | Battle-axe | Battle ax | War axe | Hand axe | Stone axe | Axes | Great axe | Executioner's axe | Headsman's axe | Broad axe | Flint axe
 - Crossbow — Quarrel | Crossbow bolt | Bolt | Crossbow bolts | Chinese crossbow | Windlass crossbow | Hand crossbow
 - Longbow — English longbow | Welsh longbow | Yew bow
 - Catapult — Catapults | Torsion catapult | Siege catapult
@@ -41,15 +41,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sling — Shepherd's sling
 - Scimitar
 - Rapier
-- Sabre — Saber | Cavalry sabre | Cavalry saber
+- Sabre — Saber | Cavalry sabre | Cavalry saber | Szabla
 - Cutlass — Cutlas | Pirate sword
 - Broadsword
 - Longsword
 - Claymore — Claidheamh mòr | Scottish sword | Highland sword
 - Gladius — Roman sword
 - Tomahawk — Tommyhawk | Stone tomahawk | Native American axe
-- Boomerang — Kylie | Throwing stick | Hunting boomerang | Killer boomerang | Non-returning boomerang | Returning boomerang | War boomerang | Hunting stick
-- Shuriken — Throwing star | Ninja star | Throwing stars
+- Boomerang — Kylie | Throwing stick | Hunting boomerang | Killer boomerang | Non-returning boomerang | Returning boomerang | War boomerang | Hunting stick | Rabbit stick
+- Shuriken — Throwing star | Ninja star | Throwing stars | Hira-shuriken | Shaken
 - Nunchaku — Nunchucks | Nunchuks | Nunchuku | Numchucks | Nunchucku
 - Quarterstaff — Staff | Staves | Fighting staff
 - Slingshot — Shanghai
@@ -112,7 +112,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (85)
 
-- Estoc — Tuck
+- Estoc — Tuck | Panzerstecher
 - Messer — Langes Messer | Grosses Messer
 - Backsword
 - Flamberge — Flame-bladed sword | Flame blade
@@ -123,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seax — Sax | Scramasax | Saex
 - Francisca — Frankish axe
 - Bearded axe
-- Dane axe — Viking axe | Danish axe
+- Dane axe — Viking axe | Danish axe | Long axe
 - Labrys — Double-headed axe | Double axe | Bipennis
 - Pollaxe — Poleaxe | Poleax
 - Bardiche — Berdysh
@@ -141,7 +141,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sica
 - Pugio
 - Cestus — Caestus
-- Poniard
+- Poniard — Poignard
 - Rondel dagger — Rondel
 - Misericorde
 - Main-gauche — Parrying dagger | Left-hand dagger
@@ -162,15 +162,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kanabō
 - Jitte — Jutte
 - Tessen — War fan | Iron fan
-- Yumi — Daikyū | Japanese bow
+- Yumi — Daikyū | Japanese bow | Yumi bow
 - Jian — Chinese sword | Chinese straight sword
 - Dao — Chinese sabre | Broadsword dao
 - Guan dao — Kwan dao | Yanyuedao | Green Dragon Crescent Blade
-- Hook sword — Hook swords | Tiger hook swords | Shuang gou | Tiger hook
+- Hook sword — Hook swords | Tiger hook swords | Shuang gou | Tiger hook | Shuangouqian
 - Butterfly sword — Butterfly swords | Hudiedao | Butterfly knife | Butterfly knives
 - Meteor hammer — Meteor ball
 - Rope dart — Shengbiao
-- Chain whip — Nine-section whip | Jiujiebian
+- Chain whip — Nine-section whip | Jiujiebian | Whip chain
 - Three-section staff — Sanjiegun
 - Karambit — Kerambit
 - Parang — Golok
@@ -180,7 +180,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Knobkerrie — Knobkierie | Knobkerry | Knopkierie | Iwisa
 - Arbalest — Arbalist | Arblast | Arbalète
 - Horse bow — Mongol bow | Mongolian bow | Scythian bow | Turkish bow
-- Staff sling — Fustibalus | Stave sling
+- Staff sling — Fustibalus | Stave sling | Sling staff
 - Scorpion — Scorpio
 - War pick — Horseman's pick | Military pick
 - Garrotte — Garrote | Garotte
@@ -198,7 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trishula — Trishul | Trisula
 - War horse — Destrier | Charger | Horse | Horses
 
-### Tier 5: expert (204)
+### Tier 5: expert (217)
 
 - Spontoon — Half-pike
 - Ranseur
@@ -248,7 +248,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barong
 - Eskrima sticks — Escrima sticks | Arnis sticks | Kali sticks | Fighting sticks | Eskrima | Arnis
 - Ji
-- Qiang
+- Qiang — Chinese spear
 - Dagger-axe — Ge
 - Emei piercers — Emeici | Emei daggers
 - Wind and fire wheels
@@ -276,7 +276,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Patu
 - Nulla nulla — Nullah nullah | Nulla | Aboriginal club
 - Waddy
-- Shark-tooth sword — Shark's tooth sword
+- Shark-tooth sword — Shark's tooth sword | Kiribati sword
 - Gastraphetes — Belly bow
 - Self bow
 - Springald — Espringal
@@ -288,7 +288,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Valaška — Shepherd's axe
 - Fokos
 - Uchigatana
-- Ninjatō — Ninja sword | Ninjaken
+- Ninjatō — Ninja sword | Ninjaken | Shinobigatana
 - Sjambok
 - Knout
 - Nagaika — Nagaika whip
@@ -404,6 +404,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kalis
 - Parashu
 - Sparth axe
+- Hankyū
+- Shovel-nosed spear — Shovel nose spear
+- Huitzauhqui
+- Cuauhololli — Cuauholloli
+- Tlahuitolli — Aztec bow
+- Jedburgh axe
+- Ōtsuchi
+- Ankus — Elephant goad
+- Sosun pattah — Sosun patta
+- Khyber knife — Choora | Salawar yataghan
+- Billao
+- Anelace — Anlace
+- Quillon dagger
 
 ### Tier 6: rare jackpots (3)
 
@@ -411,24 +424,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Leiomano — Shark-tooth club
 - Claw of Archimedes — Archimedes' claw | Ship shaker
 
-## Refused on purpose (17)
+## Refused on purpose (20)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Gun | Guns | Firearm | Firearms | Musket | Arquebus | Harquebus | Matchlock | Wheellock | Flintlock | Blunderbuss | Pistol | Rifle | Revolver | Shotgun | Machine gun | Hand cannon | Handgonne | Musketoon | Carbine | AK-47 | Sniper rifle | Sniper | Uzi | Handgun | Bullet | Bullets — "Gunpowder's own child, and the end of the age the deep asked for."
-- Cannon | Cannons | Bombard | Culverin | Mortar | Falconet | Swivel gun | Artillery | Mons Meg — "It fires with gunpowder, so it belongs to the age of guns."
+- Gun | Guns | Firearm | Firearms | Musket | Arquebus | Harquebus | Matchlock | Wheellock | Flintlock | Blunderbuss | Pistol | Rifle | Revolver | Shotgun | Machine gun | Hand cannon | Handgonne | Musketoon | Carbine | AK-47 | Sniper rifle | Sniper | Uzi | Handgun | Bullet | Bullets | Submachine gun | Assault rifle | Kalashnikov | M16 | AR-15 | Tommy gun | Thompson | Thompson submachine gun | Glock 17 | Colt 45 | Desert Eagle | Luger | Beretta | Derringer | Gatling gun | Gatling | Minigun | Maxim gun | Lewis gun | Bren gun | Lee-Enfield | Enfield | Martini-Henry | Winchester | Springfield | M1 Garand | FN FAL | Steyr AUG | Austeyr | Owen gun | Walther PPK | Smith & Wesson | Magnum | .44 Magnum | Sawn-off shotgun | Sawed-off shotgun | Double-barrel shotgun | Pump-action shotgun | Starting pistol | Flare gun | Six-shooter — "Gunpowder's own child, and the end of the age the deep asked for."
+- Cannon | Cannons | Bombard | Culverin | Mortar | Falconet | Swivel gun | Artillery | Mons Meg | Howitzer | Field gun — "It fires with gunpowder, so it belongs to the age of guns."
 - Fire lance — "A Chinese gunpowder weapon: the ancestor of every gun."
-- Rocket | Hwacha | Rocket arrow | Fire rocket — "The first rockets ran on gunpowder."
-- Bomb | Grenade | Hand grenade | Petard | Gunpowder | Black powder | Dynamite | TNT | Landmine | Mine — "It runs on gunpowder, or worse."
+- Rocket | Hwacha | Rocket arrow | Fire rocket | RPG | Rocket launcher | Rocket-propelled grenade | Grenade launcher — "The first rockets ran on gunpowder."
+- Bomb | Grenade | Hand grenade | Petard | Gunpowder | Black powder | Dynamite | TNT | Landmine | Mine | Hydrogen bomb | Pipe bomb | IED | Dirty bomb | Car bomb | C4 | Claymore mine | Cluster bomb — "It runs on gunpowder, or worse."
 - Bayonet — "Made to fix on the end of a musket, so it can't come before gunpowder."
 - Lightsaber | Phaser | Blaster | Ray gun | Laser | Laser gun — "A weapon of the far future, or a long time ago in a galaxy far away."
-- Taser | Stun gun | Pepper spray | Mace spray | Drone | Missile | Nuclear bomb | Atom bomb | Flamethrower | Switchblade | Flick knife | Baseball bat | Bazooka | Nuclear weapon | Atomic bomb | Torpedo | Submarine | Fighter jet | Chainsaw | Molotov cocktail | Molotov | Napalm | Balisong | Cricket bat | Golf club | Hockey stick — "Far too modern."
+- Taser | Stun gun | Pepper spray | Mace spray | Drone | Missile | Nuclear bomb | Atom bomb | Flamethrower | Switchblade | Flick knife | Baseball bat | Bazooka | Nuclear weapon | Atomic bomb | Torpedo | Submarine | Fighter jet | Chainsaw | Molotov cocktail | Molotov | Napalm | Balisong | Cricket bat | Golf club | Hockey stick | Battleship | Tear gas | Chemical weapon | Biological weapon | Speargun | ICBM | Cruise missile | Scud | Scud missile | Patriot missile | Exocet | Hellfire missile | Stinger missile | Tomahawk missile | Javelin missile — "Far too modern."
 - Excalibur | Mjolnir | Andúril | Narsil | Glamdring | Gungnir | Kusanagi | Durendal | Joyeuse | Gáe Bulg | Gae Bolg | Sword in the stone | Master Sword | Zulfiqar | Sudarshan Chakra | Gandiva | Brahmastra | Vajra | Pinaka | Thor's hammer | Trojan Horse | Wooden horse | Taming Sari — "A particular legendary weapon. Name the kind of weapon."
-- Shield | Shields | Buckler | Targe | Scutum | Aspis | Pavise | Kite shield | Armour | Armor | Helmet | Chainmail | Plate armour | Gauntlet | Parrying shield | Hielaman | Heilaman — "Armour, not a weapon, though plenty of shields were swung at people."
-- Rock | Rocks | Stone | Stones | Brick | Stick | Sticks | Sticks and stones — "Sticks and stones are a start, but the deep wants a weapon made for the job."
+- Shield | Shields | Buckler | Targe | Scutum | Aspis | Pavise | Kite shield | Armour | Armor | Helmet | Chainmail | Plate armour | Gauntlet | Parrying shield | Hielaman | Heilaman | Chimalli | Captain America's shield | Vibranium shield — "Armour, not a weapon, though plenty of shields were swung at people."
+- Rock | Rocks | Stone | Stones | Brick | Stick | Sticks | Sticks and stones | Frying pan | Candlestick | Lead pipe | Rope | Spanner | Wrench — "Sticks and stones are a start, but the deep wants a weapon made for the job."
 - Fists | Fist | Bare hands | Teeth | Bare fists | Bare knuckles | Punch | Headbutt | Martial arts — "Bare hands are not a weapon. Not officially."
 - Weapon | Weapons | Blade | Blades | Polearm | Polearms | Pole weapon | Siege engine | Siege weapon | Siege engines | Missile weapon | Projectile | Edged weapon | Bladed weapon — "Which weapon? The deep wants a name."
-- Magic wand — "Magic, not a weapon. Probably."
+- Magic wand | Elder Wand — "Magic, not a weapon. Probably."
 - Poison | Hemlock | Arsenic — "Deadly, but it needs something to carry it. Name what delivered it."
 - Didgeridoo | Didge | Bullroarer | Clapsticks — "An instrument, not a weapon, however it is played."
-- Pen — "Mightier than the sword, they say. The deep still wants the sword."
+- Pen | Tongue | Sharp tongue — "Mightier than the sword, they say. The deep still wants the sword."
+- Batarang | Keyblade | Gunblade | Portal gun | BFG | Infinity Gauntlet — "From comics, films or games. Name a weapon from history."
+- Nerf gun | Nerf blaster | Water pistol | Water gun | Super Soaker | Cap gun | Spud gun | Potato gun | Potato cannon | Paintball gun | Toy gun | Popgun — "A toy, and the deep is not afraid of it."
+- Air rifle | Air gun | BB gun | Pellet gun | Air pistol | Airsoft gun — "No gunpowder in it, but air guns came along long after the first muskets."

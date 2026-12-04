@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comma — Oxford comma | Serial comma | Harvard comma
 - Question mark — Interrogation mark | Interrogation point | Query | Eroteme | Question | Interrogation | Question sign
 - Exclamation mark — Exclamation point | Exclamation | Bang | Shriek | Screamer | Pling | Excitement mark | Exclamation sign
-- Apostrophe — Possessive apostrophe | Grocer's apostrophe | Greengrocer's apostrophe | Raised comma | High comma | Flying comma | Top comma
+- Apostrophe — Possessive apostrophe | Grocer's apostrophe | Greengrocer's apostrophe | Raised comma | High comma | Flying comma | Top comma | Elision mark
 - Colon — Full colon | Double dot | Two dots
 - Semicolon — Half colon | Semi | Dot comma | Point-virgule | Punto y coma
 - Quotation marks — Quotation mark | Quotation | Quote marks | Quotes | Speech marks | Inverted commas | Single quotes | Double quotes | Single quotation marks | Double quotation marks | Smart quotes | Curly quotes | Scare quotes | Low quotation marks | German quotation marks | Talking marks | Double inverted commas | Single inverted commas | 66 and 99 | 66 99 | 66s and 99s | Speaking marks | Open quote | Close quote | Open quotes | Close quotes | Opening quote | Closing quote | Low quote | Upside-down comma | Low-9 quotation mark | German quotes
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (11)
 
 - Ellipsis — Ellipses | Dot dot dot | Three dots | Suspension points | Points of ellipsis | Ellipsis points | Trailing dots | Suspension dots | Three periods | Three full stops
-- Slash — Forward slash | Stroke | Oblique | Oblique stroke | Slant | Solidus | Virgule | Diagonal | Whack | Stroke symbol | Forward stroke | Separatrix | Shilling mark
+- Slash — Forward slash | Stroke | Oblique | Oblique stroke | Slant | Solidus | Virgule | Diagonal | Whack | Stroke symbol | Forward stroke | Separatrix | Shilling mark | Front slash
 - Asterisk — Star | Asterix | Star symbol | Little star | Star key | Asteriscus | Low asterisk
 - Ampersand — And sign | And symbol | Amp | And | Epershand | And per se and
 - Square brackets — Box brackets | Crotchets | Hard brackets | Closed brackets
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Percontation point — Rhetorical question mark
 - Diple
 
-## Refused on purpose (16)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -170,3 +170,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tick | Check mark | Tick mark | Cross — "A mark for checking things off, not punctuation."
 - Air quotes — "A gesture with the fingers, not a mark on the page."
 - Comma splice — "A mistake with commas, not a mark of its own."
+- Noun | Verb | Adjective | Adverb | Pronoun | Preposition | Conjunction | Part of speech | Grammar | Sentence | Clause — "A part of speech, not a mark on the page."

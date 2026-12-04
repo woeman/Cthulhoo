@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Didascalia — Ethiopic Didascalia | Didesqelya
 - Josippon — Yosippon | Sefer Yosippon | Pseudo-Josephus | Joseph ben Gorion | Zena Ayhud
 
-## Refused on purpose (23)
+## Refused on purpose (26)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -127,13 +127,16 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Dead Sea Scrolls — "Ancient manuscripts holding the oldest known copies of many Bible books. Not a book themselves."
 - The Book of Eli — "A film, not scripture."
 - 2 Enoch | Slavonic Enoch | 3 Enoch | Hebrew Enoch | Enoch 2 | Enoch 3 — "No church counts this one as scripture, unlike its older namesake."
-- Book of Jasher | Jasher | Book of Jashar — "A lost book the Bible mentions, but not part of it."
+- Book of Jasher | Jasher | Book of Jashar | Book of the Wars of the Lord | Wars of the Lord — "A lost book the Bible mentions, but not part of it."
 - Septuagint | Vulgate | King James Version | King James Bible | KJV | Douay-Rheims | King James | NIV | New International Version | ESV | English Standard Version | NKJV | New King James | New King James Version | RSV | Revised Standard Version | NASB | NLT | New Living Translation | Good News Bible | Good News Translation | Geneva Bible | Tyndale Bible | Wycliffe Bible | Luther Bible | Authorised Version | Authorized Version | Jerusalem Bible | New Jerusalem Bible | Amplified Bible | Living Bible | Peshitta | Targum — "A translation of the Bible, not a book in it."
 - Bhagavad Gita | Gita | Vedas | Rig Veda | Upanishads | Ramayana | Mahabharata — "Hindu scripture, not part of the Bible."
 - Hezekiah | Book of Hezekiah | Hezekiah 3:16 | Hesitations | Book of Hesitations | 1 Hesitations | 2 Hesitations | First Hesitations | Second Hesitations | Opinions | 2 Opinions | First Opinions | Second Opinions — "The oldest trick in Bible trivia: there is no such book. Hezekiah was a king of Judah."
-- Abraham | Jesus Christ | Christ | Saint Paul | Apostle Paul | Adam | Eve | Adam and Eve | Jacob | Joseph | David | King David | Goliath | David and Goliath | Samson | Samson and Delilah | Delilah | Elijah | Lazarus | Pontius Pilate | Pilate | Virgin Mary | Mary Magdalene | Aaron | Cain | Cain and Abel | Methuselah | God — "In the Bible, but no book of it carries that name."
+- Abraham | Jesus Christ | Christ | Saint Paul | Apostle Paul | Adam | Eve | Adam and Eve | Jacob | Joseph | David | King David | Goliath | David and Goliath | Samson | Samson and Delilah | Delilah | Elijah | Lazarus | Pontius Pilate | Pilate | Virgin Mary | Mary Magdalene | Aaron | Cain | Cain and Abel | Methuselah | God | St Paul — "In the Bible, but no book of it carries that name."
 - Jerusalem | Bethlehem | Nazareth | Galilee | Canaan | Egypt | Babylon | Sodom | Gomorrah | Sodom and Gomorrah | Jericho | Sinai | Mount Sinai | Calvary | Golgotha | Gethsemane | Israel | Zion | Garden of Eden | Babel | Tower of Babel | Armageddon | Promised Land | Holy Land | Heaven | Hell — "A place in the Bible, not one of its books."
 - Ten Commandments | 10 Commandments | Commandments | Decalogue | Lord's Prayer | Our Father | Hail Mary | Sermon on the Mount | Beatitudes | Golden Rule | Nativity | Christmas story | Creation | Noah's Ark | The Flood | Great Flood | Last Supper | Crucifixion | Resurrection | Good Samaritan | Prodigal Son | Parables | Burning Bush | Ark of the Covenant | Magnificat — "Found in the Bible, but a passage, a prayer or a story rather than a whole book."
 - Bible | Holy Bible | The Good Book | Scripture | Scriptures | Holy Scripture | Word of God | Christian Bible | Catholic Bible | Protestant Bible | Hebrew Bible | Hebrew Scriptures | Jewish Bible | Tanakh | Tanach — "The whole library. Name one of its books."
 - Shepherd of Hermas | Hermas | The Shepherd | Didache | Epistle of Barnabas | Barnabas | Laodiceans | Epistle to the Laodiceans | Gospel of Peter | Apocalypse of Peter | Acts of Paul | Acts of Paul and Thecla | Acts of Peter | Acts of John | Acts of Thomas | Gospel of Nicodemus | Gospel of the Hebrews | Gospel of James | Protoevangelium of James | Infancy Gospel of Thomas — "An early Christian writing that never won a lasting place in the Bible."
 - Book of Common Prayer | Common Prayer | Prayer book | Missal | Hymnal | Hymn book | Hymns | Catechism | Rosary | Siddur | Haggadah | Breviary | Book of Hours — "A prayer book, not a book of the Bible."
+- Tao Te Ching | Dao De Jing — "The Taoist classic of Laozi, not part of the Bible."
+- Testament of Abraham | Apocalypse of Abraham | Lives of the Prophets | Book of Giants — "A Jewish writing from around the time of Jesus, kept out of the Bible."
+- Kebra Nagast | Kebra Negast — "Ethiopia's royal epic of Solomon and Sheba, not a book of the Bible."

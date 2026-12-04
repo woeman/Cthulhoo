@@ -56,7 +56,8 @@
     "Barbed spear",
     "Gidgee",
     "Spearhead",
-    "Spear point"
+    "Spear point",
+    "Hunting spear"
    ],
    "tier": 1
   },
@@ -73,7 +74,8 @@
     "Great axe",
     "Executioner's axe",
     "Headsman's axe",
-    "Broad axe"
+    "Broad axe",
+    "Flint axe"
    ],
    "tier": 1
   },
@@ -278,7 +280,8 @@
    "aliases": [
     "Saber",
     "Cavalry sabre",
-    "Cavalry saber"
+    "Cavalry saber",
+    "Szabla"
    ],
    "tier": 2
   },
@@ -334,7 +337,8 @@
     "Non-returning boomerang",
     "Returning boomerang",
     "War boomerang",
-    "Hunting stick"
+    "Hunting stick",
+    "Rabbit stick"
    ],
    "tier": 2,
    "lore": "The returning kind was mostly for sport. The heavy hunting boomerang, the kylie, was made not to come back.",
@@ -352,7 +356,9 @@
    "aliases": [
     "Throwing star",
     "Ninja star",
-    "Throwing stars"
+    "Throwing stars",
+    "Hira-shuriken",
+    "Shaken"
    ],
    "tier": 2
   },
@@ -763,7 +769,8 @@
   {
    "answer": "Estoc",
    "aliases": [
-    "Tuck"
+    "Tuck",
+    "Panzerstecher"
    ],
    "tier": 4
   },
@@ -840,7 +847,8 @@
    "answer": "Dane axe",
    "aliases": [
     "Viking axe",
-    "Danish axe"
+    "Danish axe",
+    "Long axe"
    ],
    "tier": 4
   },
@@ -945,6 +953,9 @@
   },
   {
    "answer": "Poniard",
+   "aliases": [
+    "Poignard"
+   ],
    "tier": 4
   },
   {
@@ -1080,7 +1091,8 @@
    "answer": "Yumi",
    "aliases": [
     "Daikyū",
-    "Japanese bow"
+    "Japanese bow",
+    "Yumi bow"
    ],
    "tier": 4
   },
@@ -1115,7 +1127,8 @@
     "Hook swords",
     "Tiger hook swords",
     "Shuang gou",
-    "Tiger hook"
+    "Tiger hook",
+    "Shuangouqian"
    ],
    "tier": 4
   },
@@ -1147,7 +1160,8 @@
    "answer": "Chain whip",
    "aliases": [
     "Nine-section whip",
-    "Jiujiebian"
+    "Jiujiebian",
+    "Whip chain"
    ],
    "tier": 4
   },
@@ -1232,7 +1246,8 @@
    "answer": "Staff sling",
    "aliases": [
     "Fustibalus",
-    "Stave sling"
+    "Stave sling",
+    "Sling staff"
    ],
    "tier": 4
   },
@@ -1608,6 +1623,9 @@
   },
   {
    "answer": "Qiang",
+   "aliases": [
+    "Chinese spear"
+   ],
    "tier": 5
   },
   {
@@ -1749,7 +1767,8 @@
   {
    "answer": "Shark-tooth sword",
    "aliases": [
-    "Shark's tooth sword"
+    "Shark's tooth sword",
+    "Kiribati sword"
    ],
    "tier": 5
   },
@@ -1814,7 +1833,8 @@
    "answer": "Ninjatō",
    "aliases": [
     "Ninja sword",
-    "Ninjaken"
+    "Ninjaken",
+    "Shinobigatana"
    ],
    "tier": 5
   },
@@ -2387,6 +2407,85 @@
    "tier": 5
   },
   {
+   "answer": "Hankyū",
+   "tier": 5,
+   "lore": "The Japanese short bow, for shooting from horseback or in close quarters."
+  },
+  {
+   "answer": "Shovel-nosed spear",
+   "aliases": [
+    "Shovel nose spear"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Huitzauhqui",
+   "tier": 5,
+   "lore": "An Aztec wooden club, edged with obsidian."
+  },
+  {
+   "answer": "Cuauhololli",
+   "aliases": [
+    "Cuauholloli"
+   ],
+   "tier": 5,
+   "lore": "An Aztec mace with a ball of wood or stone on the end."
+  },
+  {
+   "answer": "Tlahuitolli",
+   "aliases": [
+    "Aztec bow"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jedburgh axe",
+   "tier": 5
+  },
+  {
+   "answer": "Ōtsuchi",
+   "tier": 5,
+   "lore": "A Japanese war mallet."
+  },
+  {
+   "answer": "Ankus",
+   "aliases": [
+    "Elephant goad"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sosun pattah",
+   "aliases": [
+    "Sosun patta"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Khyber knife",
+   "aliases": [
+    "Choora",
+    "Salawar yataghan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Billao",
+   "tier": 5,
+   "lore": "The Somali dagger, with a three-pronged pommel."
+  },
+  {
+   "answer": "Anelace",
+   "aliases": [
+    "Anlace"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Quillon dagger",
+   "tier": 5
+  },
+  {
    "answer": "Goedendag",
    "aliases": [
     "Godendag",
@@ -2443,7 +2542,48 @@
     "Uzi",
     "Handgun",
     "Bullet",
-    "Bullets"
+    "Bullets",
+    "Submachine gun",
+    "Assault rifle",
+    "Kalashnikov",
+    "M16",
+    "AR-15",
+    "Tommy gun",
+    "Thompson",
+    "Thompson submachine gun",
+    "Glock 17",
+    "Colt 45",
+    "Desert Eagle",
+    "Luger",
+    "Beretta",
+    "Derringer",
+    "Gatling gun",
+    "Gatling",
+    "Minigun",
+    "Maxim gun",
+    "Lewis gun",
+    "Bren gun",
+    "Lee-Enfield",
+    "Enfield",
+    "Martini-Henry",
+    "Winchester",
+    "Springfield",
+    "M1 Garand",
+    "FN FAL",
+    "Steyr AUG",
+    "Austeyr",
+    "Owen gun",
+    "Walther PPK",
+    "Smith & Wesson",
+    "Magnum",
+    ".44 Magnum",
+    "Sawn-off shotgun",
+    "Sawed-off shotgun",
+    "Double-barrel shotgun",
+    "Pump-action shotgun",
+    "Starting pistol",
+    "Flare gun",
+    "Six-shooter"
    ],
    "reason": "Gunpowder's own child, and the end of the age the deep asked for."
   },
@@ -2457,7 +2597,9 @@
     "Falconet",
     "Swivel gun",
     "Artillery",
-    "Mons Meg"
+    "Mons Meg",
+    "Howitzer",
+    "Field gun"
    ],
    "reason": "It fires with gunpowder, so it belongs to the age of guns."
   },
@@ -2470,7 +2612,11 @@
    "aliases": [
     "Hwacha",
     "Rocket arrow",
-    "Fire rocket"
+    "Fire rocket",
+    "RPG",
+    "Rocket launcher",
+    "Rocket-propelled grenade",
+    "Grenade launcher"
    ],
    "reason": "The first rockets ran on gunpowder."
   },
@@ -2485,7 +2631,15 @@
     "Dynamite",
     "TNT",
     "Landmine",
-    "Mine"
+    "Mine",
+    "Hydrogen bomb",
+    "Pipe bomb",
+    "IED",
+    "Dirty bomb",
+    "Car bomb",
+    "C4",
+    "Claymore mine",
+    "Cluster bomb"
    ],
    "reason": "It runs on gunpowder, or worse."
   },
@@ -2531,7 +2685,22 @@
     "Balisong",
     "Cricket bat",
     "Golf club",
-    "Hockey stick"
+    "Hockey stick",
+    "Battleship",
+    "Tear gas",
+    "Chemical weapon",
+    "Biological weapon",
+    "Speargun",
+    "ICBM",
+    "Cruise missile",
+    "Scud",
+    "Scud missile",
+    "Patriot missile",
+    "Exocet",
+    "Hellfire missile",
+    "Stinger missile",
+    "Tomahawk missile",
+    "Javelin missile"
    ],
    "reason": "Far too modern."
   },
@@ -2581,7 +2750,10 @@
     "Gauntlet",
     "Parrying shield",
     "Hielaman",
-    "Heilaman"
+    "Heilaman",
+    "Chimalli",
+    "Captain America's shield",
+    "Vibranium shield"
    ],
    "reason": "Armour, not a weapon, though plenty of shields were swung at people."
   },
@@ -2594,7 +2766,13 @@
     "Brick",
     "Stick",
     "Sticks",
-    "Sticks and stones"
+    "Sticks and stones",
+    "Frying pan",
+    "Candlestick",
+    "Lead pipe",
+    "Rope",
+    "Spanner",
+    "Wrench"
    ],
    "reason": "Sticks and stones are a start, but the deep wants a weapon made for the job."
   },
@@ -2633,6 +2811,9 @@
   },
   {
    "answer": "Magic wand",
+   "aliases": [
+    "Elder Wand"
+   ],
    "reason": "Magic, not a weapon. Probably."
   },
   {
@@ -2654,7 +2835,50 @@
   },
   {
    "answer": "Pen",
+   "aliases": [
+    "Tongue",
+    "Sharp tongue"
+   ],
    "reason": "Mightier than the sword, they say. The deep still wants the sword."
+  },
+  {
+   "answer": "Batarang",
+   "aliases": [
+    "Keyblade",
+    "Gunblade",
+    "Portal gun",
+    "BFG",
+    "Infinity Gauntlet"
+   ],
+   "reason": "From comics, films or games. Name a weapon from history."
+  },
+  {
+   "answer": "Nerf gun",
+   "aliases": [
+    "Nerf blaster",
+    "Water pistol",
+    "Water gun",
+    "Super Soaker",
+    "Cap gun",
+    "Spud gun",
+    "Potato gun",
+    "Potato cannon",
+    "Paintball gun",
+    "Toy gun",
+    "Popgun"
+   ],
+   "reason": "A toy, and the deep is not afraid of it."
+  },
+  {
+   "answer": "Air rifle",
+   "aliases": [
+    "Air gun",
+    "BB gun",
+    "Pellet gun",
+    "Air pistol",
+    "Airsoft gun"
+   ],
+   "reason": "No gunpowder in it, but air guns came along long after the first muskets."
   }
  ],
  "section": "World"

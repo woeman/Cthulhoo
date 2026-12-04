@@ -6,7 +6,7 @@ Rules: Any island that is part of Greece today, inhabited or not, by its English
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (151 answers)
+## Accepted now (152 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telendos — Telendos Island
 - Pserimos — Pserimos Island
 
-### Tier 5: expert (67)
+### Tier 5: expert (68)
 
 - Agathonisi — Agathonissi | Agathonisi Island
 - Arki — Arkoi | Arki Island
@@ -173,13 +173,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bourtzi
 - Ioannina Island — Nisi Ioanninon
 - Agios Achilleios
+- Venetiko — Venetiko island
 
 ### Tier 6: rare jackpots (2)
 
 - Gavdos — Gavdhos | Gaudos | Gotzo | Gavdos Island
 - Antikythera — Antikythira | Antikithira | Cerigotto | Antikythera Island
 
-## Refused on purpose (43)
+## Refused on purpose (46)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -194,20 +195,23 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Prinkipo | Büyükada | Princes' Islands — "The Princes' Islands, off Istanbul, are Turkish."
 - Peloponnese | Peloponnesus | Peloponnisos | Morea — "A peninsula. The Corinth Canal cut it off in 1893, but it isn't counted as an island."
 - Mount Athos | Athos | Agion Oros | Holy Mountain — "A peninsula of monasteries, not an island."
-- Halkidiki | Chalkidiki | Chalcidice | Kassandra | Sithonia | Pelion | Mani | Attica — "A peninsula of the mainland, not an island."
-- Kavos | Malia | Oia | Faliraki | Chania | Rethymno | Hersonissos | Elounda | Laganas | Rhodes Town | Corfu Town | Kos Town | Mykonos Town | Zakynthos Town | Agios Nikolaos | Argostoli | Paleokastritsa | Kardamena | Sidari | Kassiopi | Parikia — "A town on a Greek island, not an island of its own."
+- Halkidiki | Chalkidiki | Chalcidice | Kassandra | Sithonia | Pelion | Mani | Attica | Methana — "A peninsula of the mainland, not an island."
+- Kavos | Malia | Oia | Faliraki | Chania | Rethymno | Hersonissos | Elounda | Laganas | Rhodes Town | Corfu Town | Kos Town | Mykonos Town | Zakynthos Town | Agios Nikolaos | Argostoli | Paleokastritsa | Kardamena | Sidari | Kassiopi | Parikia | Perissa — "A town on a Greek island, not an island of its own."
 - Heraklion | Iraklio | Iraklion | Heraklio — "The biggest city on Crete, not an island of its own."
 - Atlantis — "A legend told by Plato. Some say the eruption of Santorini inspired it."
-- Ogygia — "Calypso's island in the Odyssey. No one knows where it was."
+- Ogygia | Calypso's island — "Calypso's island in the Odyssey. No one knows where it was."
 - Aeaea — "Circe's island in the Odyssey. No one knows where it was."
 - Scheria — "The Phaeacians' island in the Odyssey. Some think it was Corfu."
 - Kalokairi | Mamma Mia island | Mamma Mia — "Made up for Mamma Mia! The film was shot on Skopelos and Skiathos."
 - Cyclades | Dodecanese | Ionian Islands | Sporades | Northern Sporades | Saronic Islands | Argo-Saronic Islands | Aegean Islands | North Aegean Islands | Small Cyclades | Lesser Cyclades | Heptanese | Diapontia Islands | Greek Islands — "A group of islands. Name one of them."
 - Rhode Island — "A US state, though its name may have come from a Greek island."
 - Easter Island | Rapa Nui — "Chilean, far out in the Pacific."
-- Aegean Sea | Ionian Sea | Libyan Sea | Cretan Sea — "A sea, not an island."
+- Aegean Sea | Ionian Sea | Libyan Sea | Cretan Sea | Ionian | Mediterranean | Mediterranean Sea — "A sea, not an island."
 - Athens | Thessaloniki | Nafplio | Meteora | Olympus | Mount Olympus | Delphi | Corinth | Olympia | Mycenae | Piraeus | Kalamata | Thermopylae | Epidaurus | Macedonia | Thessaly — "On the mainland. The deep wants an island."
-- Navagio | Navagio Beach | Shipwreck Beach | Shipwreck Cove | Myrtos Beach | Paradise Beach | Super Paradise | Porto Katsiki | Sarakiniko | Samaria Gorge — "A famous sight on a Greek island, not an island of its own."
+- Navagio | Navagio Beach | Shipwreck Beach | Shipwreck Cove | Myrtos Beach | Paradise Beach | Super Paradise | Porto Katsiki | Sarakiniko | Samaria Gorge | Palace of Knossos — "A famous sight on a Greek island, not an island of its own."
 - Hawaii | Tasmania | Maldives | Bora Bora | Tahiti | Phuket | Jamaica | Iceland | Manhattan — "An island, but a long way from Greece."
 - Themyscira | Paradise Island — "Fiction: the island of Wonder Woman and her Amazons."
+- Greece | Hellas | Ellada — "The whole country. Name one of its islands."
+- Turkey | Türkiye — "Greece's neighbour across the Aegean, and no island."
+- Thrinacia | Thrinakia — "The island of the Sun god's cattle in the Odyssey. Some put it at Sicily."
 - Refused without a reason (near misses of real answers): Paris | Samoa | Syria | Regina | Vigo | Argentina | Malaysia | Catalonia | Korea | Kangaroo Island | Kish Island | Amelia Island | Bear Island | Devon Island | Chiloé Island | Marajó Island

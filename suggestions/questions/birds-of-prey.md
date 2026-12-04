@@ -6,7 +6,7 @@ Rules: Any raptor, living or extinct, as a group or a single species: eagles, ha
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (422 answers)
+## Accepted now (431 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tawny Eagle
 - Verreaux's Eagle
 - Black Eagle — Indian black eagle | Ictinaetus malaiensis
-- Wedge-tailed Eagle — Wedgie | Eaglehawk | Wedge-tail | Aquila audax
+- Wedge-tailed Eagle — Wedgie | Eaglehawk | Wedge-tail | Aquila audax | Wedgy | Wedgey | Wedgie eagle | Wedgy eagle | Wedgetail eagle | Wedge-tailed
 - Philippine Eagle — Monkey-eating Eagle | Great Philippine Eagle | Haribon | Pithecophaga | Pithecophaga jefferyi
 - Steller's Sea Eagle — Steller's Eagle | Pacific Sea Eagle | Kamchatka sea eagle | Kamchatkan sea eagle | Haliaeetus pelagicus
 - African Fish Eagle — African Sea Eagle | African eagle
@@ -112,7 +112,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swallow-tailed Kite
 - Mississippi Kite
 - Black-winged Kite — Elanus | Elanus caeruleus
-- Brahminy Kite — Red-backed Sea Eagle
+- Brahminy Kite — Red-backed Sea Eagle | Brahminy
 - Whistling Kite
 - White-tailed Kite
 - Haast's Eagle — Harpagornis | Pouakai | Hokioi | Hieraaetus moorei
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tengmalm's Owl — Boreal Owl
 - Ural Owl
 - Morepork — Ruru | Morepork owl
-- Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl
+- Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl | Mopoak
 - Owlet — Owlets
 
 ### Tier 4: obscure (156)
@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Argentavis — Argentavis magnificens | Giant Teratorn
 - White-bellied Sea Eagle — White-breasted Sea Eagle
 - Pallas's Fish Eagle — Pallas's Sea Eagle
-- Little Eagle
+- Little Eagle — Australian little eagle
 - Lesser Spotted Eagle
 - Greater Spotted Eagle
 - Indian Spotted Eagle
@@ -200,7 +200,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Short-tailed Hawk
 - Grey Hawk — Gray Hawk
 - Roadside Hawk
-- Common Black Hawk — Black hawk | Buteogallus anthracinus
+- Common Black Hawk — Black hawk | Buteogallus anthracinus | Mangrove black hawk
 - Great Black Hawk
 - Savanna Hawk
 - Crane Hawk
@@ -218,7 +218,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pale Chanting Goshawk
 - Gabar Goshawk
 - Crested Goshawk
-- Black Sparrowhawk — Black Goshawk
+- Black Sparrowhawk — Black Goshawk | Great sparrowhawk
 - Levant Sparrowhawk
 - Japanese Sparrowhawk
 - Besra
@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yellow-headed Vulture — Yellow-headed vultures
 - Yellow-billed Kite — Milvus aegyptius
 
-### Tier 5: expert (144)
+### Tier 5: expert (153)
 
 - Javan Hawk-Eagle
 - Cassin's Hawk-Eagle
@@ -306,7 +306,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Solitary Eagle — Black Solitary Eagle
 - Chaco Eagle — Crowned Solitary Eagle
 - Gurney's Eagle
-- Sanford's Sea Eagle
+- Sanford's Sea Eagle — Solomons sea eagle | Solomon sea eagle
 - Madagascar Fish Eagle
 - Grey-headed Fish Eagle — Gray-headed Fish Eagle
 - Lesser Fish Eagle
@@ -440,9 +440,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Himalayan Wood Owl — Himalayan owl | Strix nivicolum
 - Hume's Hawk-Owl — Ninox obscura
 - Christmas Island Hawk-Owl — Christmas boobook | Ninox natalis
-- Papuan Hawk-Owl — Uroglaux dimorpha
+- Papuan Hawk-Owl — Uroglaux dimorpha | Papuan boobook
 - Tawny-bellied Screech Owl — Megascops watsonii
 - Jalca Horned Owl — Bubo jalca
+- Black Honey Buzzard
+- Long-tailed Honey Buzzard
+- Chestnut-shouldered Goshawk — Chestnut-shouldered hawk
+- Norfolk Island Boobook — Norfolk Island owl | Norfolk boobook | Norfolk Island morepork
+- Lord Howe Boobook — Lord Howe Island boobook | Lord Howe owl
+- Cuban Pygmy Owl
+- Unspotted Saw-whet Owl — Unspotted saw-whet
+- Golden Masked Owl — New Britain masked owl
+- Sulawesi Masked Owl
 
 ### Tier 6: rare jackpots (3)
 
@@ -450,12 +459,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Black-thighed Falconet
 - Laughing Falcon — Herpetotheres
 
-## Refused on purpose (29)
+## Refused on purpose (31)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Raptor | Bird of prey | Birds of prey — "That is what every one of them is. Name one."
-- Velociraptor | Utahraptor | Deinonychus — "A feathered dinosaur, not a bird of prey."
+- Velociraptor | Utahraptor | Deinonychus | Archaeopteryx | Microraptor — "A feathered dinosaur, not a bird of prey."
 - Shrike | Butcherbird | Great grey shrike | Red-backed shrike — "A songbird that hunts like a hawk, but it isn't a raptor."
 - Skua | Great skua | Bonxie | Jaeger — "A pirate of the seabird world, but a cousin of the gulls, not a raptor."
 - Gull | Seagull | Herring gull — "A seabird and a scavenger, but not a raptor."
@@ -482,4 +491,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tawny frogmouth | Frogmouth | Owlet-nightjar — "Not an owl, though it looks like one: a cousin of the nightjars."
 - Kakapo | Owl parrot — "A flightless parrot of New Zealand, once called the owl parrot. Not a raptor."
 - Hedwig — "Harry Potter's owl. Name her species."
-- Emu | Cassowary | Ibis | Bin chicken | Cockatoo | Galah | Lyrebird | Brolga | Currawong | Magpie-lark | Peewee | Lorikeet | Rosella | Budgerigar | Parrot | Pigeon | Sparrow | Duck | Swan | Penguin | Ostrich | Mockingbird | Robin — "A bird, but not a bird of prey."
+- Emu | Cassowary | Ibis | Bin chicken | Cockatoo | Galah | Lyrebird | Brolga | Currawong | Magpie-lark | Peewee | Lorikeet | Rosella | Budgerigar | Parrot | Pigeon | Sparrow | Duck | Swan | Penguin | Ostrich | Mockingbird | Robin | Albatross | Toucan | Hornbill — "A bird, but not a bird of prey."
+- Errol | Pigwidgeon — "The Weasleys' ancient owl, from Harry Potter. Name a real bird."
+- Falcon 9 | Falcon Heavy — "A SpaceX rocket. It lands better than most birds, but it isn't one."

@@ -56,7 +56,9 @@
     "Herd of seahorses",
     "Herd of dinosaurs",
     "Herd of wrens",
-    "Bachelor herd"
+    "Bachelor herd",
+    "Herd of rabbits",
+    "Herd of dolphins"
    ],
    "tier": 1
   },
@@ -409,10 +411,19 @@
   {
    "answer": "Unkindness",
    "aliases": [
-    "Unkindness of ravens"
+    "Unkindness of ravens",
+    "Unkindness of crows"
    ],
    "tier": 2,
-   "lore": "Of ravens, said to come from an old belief that ravens neglect their young."
+   "lore": "Of ravens, said to come from an old belief that ravens neglect their young.",
+   "lenient": [
+    {
+     "said": [
+      "Unkindness of crows"
+     ],
+     "line": "The unkindness belongs to ravens; crows go about as a murder. Close kin, so counted."
+    }
+   ]
   },
   {
    "answer": "Conspiracy",
@@ -465,7 +476,11 @@
     "Mob of cows",
     "Mob of camels",
     "Mob of koalas",
-    "Mob of dingoes"
+    "Mob of dingoes",
+    "Mob of possums",
+    "Mob of goats",
+    "Mob of brumby",
+    "Mob of magpies"
    ],
    "tier": 2
   },
@@ -490,7 +505,8 @@
     "Nest of hornets",
     "Nest of mice",
     "Nest of rabbits",
-    "Nest of mouse"
+    "Nest of mouse",
+    "Nest of rattlesnakes"
    ],
    "tier": 2
   },
@@ -596,7 +612,9 @@
    "aliases": [
     "Plague of locusts",
     "Plague of rats",
-    "Plague of mice"
+    "Plague of mice",
+    "Plague of grasshoppers",
+    "Plague of frogs"
    ],
    "tier": 2
   },
@@ -642,7 +660,8 @@
    "answer": "Prickle",
    "aliases": [
     "Prickle of porcupines",
-    "Prickle of hedgehogs"
+    "Prickle of hedgehogs",
+    "Prickle of echidnas"
    ],
    "tier": 3
   },
@@ -691,9 +710,18 @@
   {
    "answer": "Parade",
    "aliases": [
-    "Parade of elephants"
+    "Parade of elephants",
+    "Parade of echidnas"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Parade of echidnas"
+     ],
+     "line": "Echidnas trail one another in a line in the mating season, which is near enough a parade. Counted."
+    }
+   ]
   },
   {
    "answer": "Memory",
@@ -734,7 +762,8 @@
     "Bevy of swans",
     "Bevy of otters",
     "Bevy of larks",
-    "Bevy of deer"
+    "Bevy of deer",
+    "Bevy of roe deer"
    ],
    "tier": 3
   },
@@ -835,7 +864,8 @@
    "aliases": [
     "Rumba",
     "Rhumba of rattlesnakes",
-    "Rumba of rattlesnakes"
+    "Rumba of rattlesnakes",
+    "Rhumba of snakes"
    ],
    "tier": 3
   },
@@ -937,7 +967,9 @@
     "Cloud of bats",
     "Cloud of grasshoppers",
     "Cloud of starlings",
-    "Cloud of locusts"
+    "Cloud of locusts",
+    "Cloud of mosquitoes",
+    "Cloud of mosquitos"
    ],
    "tier": 3
   },
@@ -1277,7 +1309,9 @@
   {
    "answer": "Camp",
    "aliases": [
-    "Camp of bats"
+    "Camp of bats",
+    "Camp of flying foxes",
+    "Camp of fruit bats"
    ],
    "tier": 4
   },
@@ -1294,7 +1328,8 @@
    "aliases": [
     "Leash of greyhounds",
     "Leash of foxes",
-    "Leash of hounds"
+    "Leash of hounds",
+    "Leash of deer"
    ],
    "tier": 4
   },
@@ -1417,7 +1452,8 @@
   {
    "answer": "Congress",
    "aliases": [
-    "Congress of baboons"
+    "Congress of baboons",
+    "Congress of salamanders"
    ],
    "tier": 4
   },
@@ -1785,9 +1821,20 @@
    "answer": "Train",
    "aliases": [
     "Train of camels",
-    "Train of jackdaws"
+    "Train of jackdaws",
+    "Train of echidnas",
+    "Echidna train"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Train of echidnas",
+      "Echidna train"
+     ],
+     "line": "An echidna train is a line of males trailing one female in the mating season. Counted."
+    }
+   ]
   },
   {
    "answer": "Corps",
@@ -1806,7 +1853,8 @@
   {
    "answer": "Span",
    "aliases": [
-    "Span of mules"
+    "Span of mules",
+    "Span of oxen"
    ],
    "tier": 5
   },
@@ -2031,7 +2079,8 @@
   {
    "answer": "Court",
    "aliases": [
-    "Court of kangaroos"
+    "Court of kangaroos",
+    "Court of wallabies"
    ],
    "tier": 5
   },
@@ -2097,7 +2146,8 @@
   {
    "answer": "Rake",
    "aliases": [
-    "Rake of colts"
+    "Rake of colts",
+    "Rake of mules"
    ],
    "tier": 5
   },
@@ -2796,6 +2846,53 @@
    "lore": "For eagles and hawks: the word for the nest stands for the birds that share it."
   },
   {
+   "answer": "Grind of whales",
+   "aliases": [
+    "Grind of pilot whales",
+    "Grind of blackfish"
+   ],
+   "tier": 5,
+   "lore": "A school of pilot whales, in the old word of the Faroe Islands."
+  },
+  {
+   "answer": "Flink of cows",
+   "aliases": [
+    "Flink of cattle"
+   ],
+   "tier": 5,
+   "lore": "A dozen cows or more, in a very old word."
+  },
+  {
+   "answer": "Glide",
+   "aliases": [
+    "Glide of flying fish"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cuddle of koalas",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Koalas keep to themselves, and nobody ever settled their group word. Cuddle is the one Australians reach for. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Maelstrom",
+   "aliases": [
+    "Maelstrom of salamanders"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mission",
+   "aliases": [
+    "Mission of monkeys"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Singular",
    "aliases": [
     "Singular of boars"
@@ -3041,7 +3138,9 @@
    "answer": "Fleet",
    "aliases": [
     "Armada",
-    "Flotilla"
+    "Flotilla",
+    "Fleet of ships",
+    "Fleet of cars"
    ],
    "reason": "Ships come in fleets. Animals don't."
   },
@@ -3084,6 +3183,22 @@
     "Subspecies"
    ],
    "reason": "A rank in the classification of life, not a word for a gathering."
+  },
+  {
+   "answer": "Deck of cards",
+   "aliases": [
+    "Bunch of flowers",
+    "Bouquet of flowers",
+    "Bunch of grapes",
+    "Library of books",
+    "Board of directors",
+    "Bevy of beauties",
+    "Pack of cards",
+    "Pack of lies",
+    "Bundle of sticks",
+    "Flight of stairs"
+   ],
+   "reason": "A collective noun, but not one for animals."
   }
  ],
  "section": "Word play"
